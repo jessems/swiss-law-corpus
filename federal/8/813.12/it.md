@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20160201-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’utilizzazione di biocidi
 813.12
 
 (Ordinanza sui biocidi, OBioc)
-del 18 maggio 2005 (Stato 1° febbraio 2016)
+del 18 maggio 2005 (Stato 1° ottobre 2016)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -3876,9 +3876,9 @@ ordine alfabetico, dal nome comune del principio attivo (prima colonna).
 Nuovo testo giusta il n. I dell’O dell’UFSP del 2 nov. 2009 (RU 2009 5401). Aggiornato dai n. I delle O dell’UFSP del 28 apr. 2010 (RU 2010 1863), del
 26 ott. 2010 (RU 2010 4925), del 4 apr. 2011 (RU 2011 1403) del 16 set. 2011(RU 2011 4383), del 26 mar. 2012 (RU 2012 1517), dell’11 ott. 2012 (RU 2012
 5549), del 21 gen. 2013 (RU 2013 315), dell’11 giu. 2013 (RU 2013 1711), del 27 gen. 2014 (RU 2014 369), dal n. II cpv. 2 dell’O del 20 giu. 2014 (RU 2014
-2073) e dai n. I delle O dell’UFSP del 17 nov. 2014 (RU 2014 3871), del 7 ago. 2015 (RU 2015 2803) e del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016
-317).
-209 Cfr. nota relativa all’art. 1b cpv. 3.
+2073), dai n. I delle O dell’UFSP del 17 nov. 2014 (RU 2014 3871), del 7 ago. 2015 (RU 2015 2803), del 13 gen. 2016 (RU 2016 317) e del 15 ago. 2016, in
+vigore dal 1° ott. 2016 (RU 2016 3037).
+209 Cfr. nota a piè di pagina nota relativa all’art. 1b cpv. 3.
 
 53
 
@@ -3967,6 +3967,26 @@ Nome comune
 Denominazione IUPAC
 Numeri di identificazione
 
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+di fissare nuove concentrazioni massime o nuovi
+valori massimi o di modificare quelli esistenti in
+conformità all’OSoE213 o all’OLALA214, nonché
+adottare le opportune misure di riduzione dei rischi
+intese a garantire che le concentrazioni massime o i
+valori massimi applicabili non siano superati;
+3. se del caso, sono adottate misure per proteggere le
+api mellifere.
 2-metilisotiazol- 2-metilisotiazol-3(2H)3(2H)-one
 one
 N. CE: 220-239-6
@@ -3980,35 +4000,15 @@ N. CAS: 2682-20-4
 RS 817.021.23
 RS 916.307.1
 
-Grado minimo di
-purezza del principio
-attivo
-
 95 % p/p
 
-Data di iscrizione
-
 1° ottobre 2016
-
-Scadenza
-dell’iscrizione
 
 30 settembre
 2026
 
-Tipo di Disposizioni specifiche
-prodotto
-
 13
 
-di fissare nuove concentrazioni massime o nuovi
-valori massimi o di modificare quelli esistenti in
-conformità all’OSoE213 o all’OLALA214, nonché
-adottare le opportune misure di riduzione dei rischi
-intese a garantire che le concentrazioni massime o i
-valori massimi applicabili non siano superati;
-3. se del caso, sono adottate misure per proteggere le
-api mellifere.
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
@@ -4077,8 +4077,8 @@ ma soggetto all’umidità o a contatto con acqua dolce, a
 meno che non vengano forniti dati che dimostrino che
 il prodotto soddisferà i requisiti degli articoli 11 e 17
 OBioc, se necessario applicando opportune misure di
-riduzione del rischio. L’omologazione è soggetta alle
-seguenti condizioni:
+riduzione del rischio.
+L’omologazione è soggetta alle seguenti condizioni:
 1. Per i prodotti omologati per usi industriali o
 professionali devono essere definite procedure
 operative sicure e i prodotti devono essere utilizzati
@@ -4118,7 +4118,8 @@ N. CAS: 64359-81-5
 
 950 g/kg
 
-1° gennaio 2016 31 dicembre 2025 21
+1° gennaio 2016 31 dicembre
+2025
 
 57
 
@@ -4127,6 +4128,8 @@ dell’iscrizione
 
 Tipo di Disposizioni specifiche
 prodotto
+
+21
 
 La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
 eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
@@ -4154,7 +4157,7 @@ contenente 4,5-dicloro-2-ottil-2H- isotiazol-3-one
 sia raccolto per il riutilizzo o lo smaltimento;
 4. per i prodotti che possono lasciare residui negli
 alimenti o nei mangimi, si verifica la necessità di
-fissare nuove concentrazioni massime o nuovi valo-
+fissare nuove concentrazioni massime o nuovi
 
 813.12
 
@@ -4162,46 +4165,46 @@ Prodotti chimici
 
 Nome comune
 
-5-cloro-2-(4clorofenossi)fenolo
-(DCPP)
-
-58
-
 Denominazione IUPAC
 Numeri di identificazione
-
-5-cloro-2-(4clorofenossi)fenolo
-N. CE: 429-290-0
-N. CAS: 3380-30-1
 
 Grado minimo di
 purezza del principio
 attivo
-
-995 g/kg
 
 Data di iscrizione
 
 Scadenza
 dell’iscrizione
 
-1° dicembre 2016 30 novembre
-2026
-
 Tipo di Disposizioni specifiche
 prodotto
 
-1
-
-ri massimi o di modificare quelli esistenti in conformità all’OSoE o all’OLALA, nonché si adottano
-le opportune misure di riduzione dei rischi intese a
-garantire che le concentrazioni massime o i valori
-massimi applicabili non siano superati. Se un articolo è stato trattato con 4,5-dicloro-2-ottil-2Hisotiazol-3-one o contiene intenzionalmente uno o
+valori massimi o di modificare quelli esistenti in
+conformità all’OSoE o all’OLALA, nonché si adottano le opportune misure di riduzione dei rischi intese a garantire che le concentrazioni massime o i
+valori massimi applicabili non siano superati. Se un
+articolo è stato trattato con 4,5-dicloro-2-ottil-2Hisotiazol-3-one o contiene intenzionalmente uno o
 più biocidi contenenti 4,5-dicloro-2-ottil-2H- isotiazol-3-one e se necessario a causa della possibilità
 di contatto con la pelle e di rilascio di 4,5-dicloro2-ottil-2H-isotiazol-3-one nell’ambiente nelle normali condizioni d’impiego, la persona responsabile
 dell’immissione sul mercato di tale articolo trattato
 provvede a che l’etichetta rechi le informazioni sul
 rischio di sensibilizzazione cutanea, nonché le informazioni di cui all’articolo 58 paragrafo 3 secondo comma del regolamento (UE) n. 528/2012.
+5-cloro-2-(4clorofenossi)fenolo
+(DCPP)
+
+58
+
+5-cloro-2-(4clorofenossi)fenolo
+N. CE: 429-290-0
+N. CAS: 3380-30-1
+
+995 g/kg
+
+1° dicembre 2016 30 novembre
+2026
+
+1
+
 Il 5-cloro-2-(4-clorofenossi)fenolo è considerato
 candidato alla sostituzione in conformità dell’articolo
 10 paragrafo 1 lettera d) del regolamento (UE) n.
@@ -4239,6 +4242,8 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+le informazioni elencate nell’articolo 58 paragrafo 3
+secondo comma del regolamento (UE) n. 528/2012.
 5-cloro-2-(4clorofenossi)fenolo
 (DCPP)
 
@@ -4253,24 +4258,6 @@ N. CAS: 3380-30-1
 
 2
 
-5-cloro-2-(4clorofenossi)
-fenolo (DCPP)
-
-5-cloro-2-(4clorofenossi)fenolo
-N. CE: 429-290-0
-N. CAS: 3380-30-1
-
-995 g/kg
-
-1° dicembre 2016 30 novembre
-2026
-
-4
-
-59
-
-le informazioni elencate nell’articolo 58 paragrafo 3
-secondo comma del regolamento (UE) n. 528/2012.
 Il 5-cloro-2-(4-clorofenossi)fenolo è considerato
 candidato alla sostituzione in conformità dell’articolo
 10 paragrafo 1 lettera d) del regolamento (UE) n.
@@ -4293,13 +4280,26 @@ il responsabile dell’immissione sul mercato di un
 articolo trattato con 5-cloro-2-(4-clorofenossi)fenolo o
 contenente 5-cloro-2-(4-clorofenossi)fenolo garantisce
 che l’etichetta rechi le informazioni elencate
-nell’articolo 58 paragrafo 3 secondo comma del
-regolamento (UE) n. 528/2012.
-Il 5-cloro-2-(4-clorofenossi)fenolo è considerato
-candidato alla sostituzione in conformità dell’articolo
-10 paragrafo 1 lettera d) del regolamento (UE)
-n. 528/2012.
+nell’articolo 58 paragrafo 3 secondo comma del regolamento (UE) n. 528/2012.
+
+5-cloro-2-(4clorofenossi)
+fenolo (DCPP)
+
+5-cloro-2-(4clorofenossi)fenolo
+N. CE: 429-290-0
+N. CAS: 3380-30-1
+
+995 g/kg
+
+1° dicembre 2016 30 novembre
+2026
+
+4
+
+Il 5-cloro-2-(4-clorofenossi)fenolo è considerato candidato alla sostituzione in conformità dell’articolo 10 paragrafo 1 lettera d) del regolamento (UE) n. 528/2012.
 Nel valutare il prodotto occorre prestare particolare
+
+59
 
 813.12
 
@@ -4365,10 +4365,6 @@ O sui biocidi
 
 Nome comune
 
-Abamectina
-
-61
-
 Denominazione IUPAC
 Numeri di identificazione
 
@@ -4377,6 +4373,21 @@ purezza del principio
 attivo
 
 Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+articolo trattato con 5-cloro-2-(4-clorofenossi)fenolo o
+contenente 5-cloro-2-(4-clorofenossi)fenolo garantisce
+che l’etichetta rechi le informazioni elencate
+nell’articolo 58 paragrafo 3 secondo comma del
+regolamento (UE) n. 528/2012.
+Abamectina
+
+61
 
 Il principio attivo 1° luglio 2013
 L’abamectina è una
@@ -4399,21 +4410,10 @@ max. 80 g/kg
 ]pentacosa- 10,14,16,22tetraene-6-spiro-2'-(5',6'diidro- 2'H-piran)-12-il
 2,6-dideossi-4-O-(2,6dideossi-3-O-metil-α-Larabino-esopiranosil)-3O-metil-α-Larabinoesopiranoside
 
-Scadenza
-dell’iscrizione
-
 30 giugno 2023
-
-Tipo di Disposizioni specifiche
-prodotto
 
 18
 
-articolo trattato con 5-cloro-2-(4-clorofenossi)fenolo o
-contenente 5-cloro-2-(4-clorofenossi)fenolo garantisce
-che l’etichetta rechi le informazioni elencate
-nell’articolo 58 paragrafo 3 secondo comma del
-regolamento (UE) n. 528/2012.
 Nell’esaminare la domanda di omologazione di un
 prodotto a norma degli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel particolare
@@ -4502,8 +4502,8 @@ usi o gli scenari di esposizione e i rischi per i gruppi di
 persone e le matrici ambientali che non sono stati
 esaminati in maniera rappresentativa nell’ambito della
 valutazione dei rischi effettuata dall’UE.
-L’omologazione è soggetta alla seguente condizione: le
-etichette dei biocidi contenenti acetato di (Z,E)tetradeca-9,12-dienile devono indicare che tali prodotti
+L’omologazione è soggetta alla seguente condizione:
+le etichette dei biocidi contenenti acetato di (Z,E)tetradeca-9,12-dienile devono indicare che tali prodotti
 non vanno utilizzati in locali in cui si trovano prodotti
 alimentari o mangimi sfusi.
 
@@ -4518,16 +4518,21 @@ attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
 valutazione, a livello dall’UE, del rischio del principio
-attivo. L’omologazione è soggetta alle seguenti condizioni:
+attivo.
+L’omologazione è soggetta alle seguenti condizioni:
 1. per gli utilizzatori industriali o professionali devono
 essere stabilite procedure operative sicure e misure
-organizzative idonee. Se l’esposizione non può essere ridotta a livelli accettabili con altri mezzi, i
-prodotti devono essere usati indossando gli opportuni dispositivi di protezione individuale;
-2. per i prodotti che rischiano di lasciare residui negli
-alimenti o nei mangimi, gli SV devono verificare la
-necessità di fissare nuove concentrazioni massime o
-nuovi valori massimi o di modificare quelli esistenti
-in conformità all’OSoE o all’OLALA, nonché adottare le opportune misure di riduzione dei rischi in-
+organizzative idonee. Se l’esposizione non può
+essere ridotta a livelli accettabili con altri mezzi,
+i prodotti devono essere usati indossando gli
+opportuni dispositivi di protezione individuale;
+2. per i prodotti che rischiano di lasciare residui
+negli alimenti o nei mangimi, gli SV devono
+verificare la necessità di fissare nuove
+concentrazioni massime o nuovi valori massimi o
+di modificare quelli esistenti in conformità
+all’OSoE o all’OLALA, nonché adottare le
+opportune misure di riduzione dei rischi intese a
 
 63
 
@@ -4556,11 +4561,17 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-tese a garantire che le concentrazioni massime o i
-valori massimi applicabili non siano superati.
+garantire che le concentrazioni massime o i valori
+massimi applicabili non siano superati.
 Acido benzoico Acido benzencarbossilico 990 g/kg
 N. CE: 200-618-2
 N. CAS: 65-85-0
+
+218
+
+64
+
+RS 817.023.21
 
 1° luglio 2015
 
@@ -4573,7 +4584,8 @@ attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
 valutazione, a livello dall’UE, del rischio del principio
-attivo. L’omologazione è soggetta alle seguenti condizioni:
+attivo.
+L’omologazione è soggetta alle seguenti condizioni:
 1. per gli utilizzatori industriali o professionali devono
 essere stabilite procedure operative sicure e misure
 organizzative idonee. Se l’esposizione non può essere ridotta a livelli accettabili con altri mezzi, i
@@ -4589,12 +4601,7 @@ entrare in contatto con materiali e oggetti destinati a
 venire a contatto con le derrate alimentari ai sensi
 dell’ordinanza del DFI del 23 novembre 2005218
 sui materiali e gli oggetti, a meno che non siano
-
-218
-
-64
-
-RS 817.023.21
+stati determinati limiti specifici relativi alla cessione di acido benzoico nelle derrate alimentari o non
 
 813.12
 
@@ -4617,7 +4624,6 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-stati determinati limiti specifici relativi alla cessione di acido benzoico nelle derrate alimentari o non
 abbia stabilito, a norma di tale ordinanza, che tali
 limiti non sono necessari.
 Acido borico
@@ -4660,6 +4666,8 @@ mezzi, i rischi per gli utilizzatori industriali o professionali;
 matrice suolo e della matrice acqua, possono essere
 omologati prodotti per il trattamento in situ di legno
 in ambienti esterni o di legno destinato a essere
+esposto agli agenti atmosferici solo se sono forniti
+dati che dimostrano la conformità ai requisiti di cui
 
 813.12
 
@@ -4667,54 +4675,53 @@ Prodotti chimici
 
 Nome comune
 
-Acido
-bromoacetico
-
-66
-
 Denominazione IUPAC
 Numeri di identificazione
-
-2-bromo-ethanoic acid
-N. CE.: 201-175-8
-N. CAS: 79-08-3
 
 Grado minimo di
 purezza del principio
 attivo
 
-946 g/kg
-
 Data di iscrizione
-
-1° luglio 2015
 
 Scadenza
 dell’iscrizione
 
-30 giugno 2025
-
 Tipo di Disposizioni specifiche
 prodotto
 
-4
-
-esposto agli agenti atmosferici solo se sono forniti
-dati che dimostrano la conformità ai requisiti di cui
 agli articoli 11 e 17 OBioc, se del caso con
 l’adozione di opportune misure di riduzione del rischio.
-In particolare, le etichette o le schede di dati di
-sicurezza relative ai prodotti omologati per uso industriale specificano che, dopo il trattamento, il legno deve essere conservato in un luogo riparato o
-su ripiani rigidi impermeabili al fine di evitare lo
-scolo diretto del prodotto nel suolo o nelle acque e
-che gli eventuali scoli devono essere raccolti a fini
-di riutilizzo o smaltimento.
+In particolare, le etichette o le schede di dati di sicurezza relative ai prodotti omologati per uso industriale
+specificano che, dopo il trattamento, il legno deve
+essere conservato in un luogo riparato o su ripiani
+rigidi impermeabili al fine di evitare lo scolo diretto del
+prodotto nel suolo o nelle acque e che gli eventuali
+scoli devono essere raccolti a fini di riutilizzo o smaltimento.
+Acido
+bromoacetico
+
+66
+
+2-bromo-ethanoic acid
+N. CE.: 201-175-8
+N. CAS: 79-08-3
+
+946 g/kg
+
+1° luglio 2015
+
+30 giugno 2025
+
+4
+
 La valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
 valutazione, a livello dall’UE, del rischio del principio
-attivo. L’omologazione è soggetta alle seguenti condizioni:
+attivo.
+L’omologazione è soggetta alle seguenti condizioni:
 1. per gli utilizzatori industriali o professionali devono
 essere stabilite procedure operative sicure e misure
 organizzative idonee. Se l’esposizione non può essere ridotta a livelli accettabili con altri mezzi, i
@@ -4724,6 +4731,7 @@ alimenti o nei mangimi, gli SV devono verificare la
 necessità di fissare nuove concentrazioni massime o
 nuovi valori massimi o di modificare quelli esistenti
 in conformità all’OSoE o all’OLALA, nonché adottare le opportune misure di riduzione dei rischi intese a garantire che le concentrazioni massime o i
+valori massimi applicabili non siano superati;
 
 813.12
 
@@ -4734,38 +4742,18 @@ Nome comune
 Denominazione IUPAC
 Numeri di identificazione
 
-Acido cloridrico Acido cloridrico
-N. CAS: non applicabile
-(n. a.)
-N. CE: 231-595-7
-
-219
-
-67
-
 Grado minimo di
 purezza del principio
 attivo
 
-999 g/kg
-
-Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3
-
 Data di iscrizione
-
-1° maggio 2014
 
 Scadenza
 dell’iscrizione
 
-30 aprile 2024
-
 Tipo di Disposizioni specifiche
 prodotto
 
-2
-
-valori massimi applicabili non siano superati;
 3. i prodotti contenenti acido bromoacetico non
 devono entrare in contatto con materiali e oggetti
 destinati a venire a contatto con le derrate alimentari ai sensi dell’ordinanza del DFI del 23 novembre
@@ -4779,6 +4767,25 @@ la persona responsabile dell’immissione sul mercato di tale articolo trattato 
 rechi le informazioni sul rischio di sensibilizzazione cutanea, nonché le informazioni di cui
 all’articolo 58, paragrafo 3, secondo comma, del
 regolamento (UE) n. 528/2012219
+Acido cloridrico Acido cloridrico
+N. CAS: non applicabile
+(n. a.)
+N. CE: 231-595-7
+
+219
+
+67
+
+999 g/kg
+
+Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3
+
+1° maggio 2014
+
+30 aprile 2024
+
+2
+
 Nell’esaminare la domanda di omologazione di un
 prodotto a norma degli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel particolare prodotto, gli usi o gli scenari di esposizione e i rischi per i
@@ -4786,7 +4793,7 @@ gruppi di persone e le matrici ambientali che non sono
 stati esaminati in maniera rappresentativa nell’ambito
 della valutazione dei rischi effettuata dall’UE. Gli SV
 provvedono affinché le omologazioni di prodotti per
-uso non professionale siano subordinate alla condizio-
+uso non professionale siano subordinate alla condizione che l’imballaggio sia progettato in modo da mini-
 
 813.12
 
@@ -4809,7 +4816,7 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-ne che l’imballaggio sia progettato in modo da minimizzare l’esposizione dell’utilizzatore, a meno che
+mizzare l’esposizione dell’utilizzatore, a meno che
 nella domanda di omologazione del prodotto non si
 possa dimostrare che i rischi per la salute umana
 possono essere ridotti a livelli accettabili con altri
@@ -4850,9 +4857,10 @@ stabilite procedure operative sicure e misure organizzative idonee; qualora l’
 ridotta a livelli accettabili con altri mezzi, i prodotti
 sono usati indossando gli opportuni dispositivi di
 protezione individuale; per i prodotti che possono
-lasciare residui negli alimenti o nei mangimi, si verifica la necessità di fissare nuove concentrazioni massime
-o nuovi valori massimi o di modificare quelli esistenti
-in conformità all’OSoE220 o all’OLALA221, nonché si
+lasciare residui negli alimenti o nei mangimi, si verifica
+la necessità di fissare nuove concentrazioni massime o
+nuovi valori massimi o di modificare quelli esistenti in
+conformità all’OSoE220 o all’OLALA221, nonché si
 adottano le opportune misure di riduzione dei rischi
 intese a garantire che le concentrazioni massime o i
 valori massimi applicabili non siano superati; i biocidi
@@ -4868,6 +4876,24 @@ Nome comune
 Denominazione IUPAC
 Numeri di identificazione
 
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+derrate alimentari ai sensi dell’ordinanza del DFI del
+23 novembre 2005222 sui materiali e gli oggetti, a
+meno che il DFI non abbia determinato limiti specifici
+relativi alla cessione di acido decanoico ai prodotti
+alimentari o non abbia stabilito, a norma del suddetto
+regolamento, che tali limiti non sono necessari.
 Acido decanoico Acido n-decanoico
 N. CE: 206-376-4
 N. CAS: 334-48-5
@@ -4878,33 +4904,15 @@ N. CAS: 334-48-5
 
 RS 817.023.21
 
-Grado minimo di
-purezza del principio
-attivo
-
 985 g/kg
-
-Data di iscrizione
 
 1° settembre
 2015
 
-Scadenza
-dell’iscrizione
-
 31 agosto 2025
-
-Tipo di Disposizioni specifiche
-prodotto
 
 18
 
-derrate alimentari ai sensi dell’ordinanza del DFI del
-23 novembre 2005222 sui materiali e gli oggetti, a
-meno che il DFI non abbia determinato limiti specifici
-relativi alla cessione di acido decanoico ai prodotti
-alimentari o non abbia stabilito, a norma del suddetto
-regolamento, che tali limiti non sono necessari.
 La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
 eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
 dei rischi, a livello dell’UE, del principio attivo.
@@ -4918,10 +4926,10 @@ livelli accettabili con altri mezzi; per i prodotti che
 possono lasciare residui negli alimenti o nei mangimi,
 si verifica la necessità di fissare nuove concentrazioni
 massime o nuovi valori massimi o di modificare quelli
-esistenti in conformità all’OSoE o all’OLALA,
-nonché si adottano le opportune misure di riduzione dei
-rischi intese a garantire che le concentrazioni massime
-o i valori massimi applicabili non siano superati.
+esistenti in conformità all’OSoE o all’OLALA, nonché
+si adottano le opportune misure di riduzione dei rischi
+intese a garantire che le concentrazioni massime o i
+valori massimi applicabili non siano superati.
 
 813.12
 
@@ -4973,12 +4981,15 @@ N. CAS: 143-07-7
 
 19
 
-La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
-eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
-dei rischi, a livello dell’UE, del principio attivo.
+La valutazione del prodotto presta particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione dei rischi, a livello dell’UE, del principio
+attivo.
 
-Acido nonano- Acido nonanoico
-ico, acido pelar- N. CE: 203-931-2
+Acido nonanoi- Acido nonanoico
+co, acido pelar- N. CE: 203-931-2
 gonico
 N. CAS: 112-05-0
 
@@ -4994,8 +5005,8 @@ persone e le matrici ambientali che non sono stati
 esaminati in maniera rappresentativa nell’ambito della
 valutazione dei rischi effettuata dall’UE.
 
-Acido nonano- Acido nonanoico
-ico, acido pelar- N. CE: 203-931-2
+Acido nonanoi- Acido nonanoico
+co, acido pelar- N. CE: 203-931-2
 gonico
 N. CAS: 112-05-0
 
@@ -5007,12 +5018,12 @@ La valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
-valutazione del rischio, a livello dall’UE, della sostanza attiva. L’omologazione è soggetta alle seguenti
-condizioni:
+valutazione del rischio, a livello dall’UE, della sostanza
+attiva.
+L’omologazione è soggetta alle seguenti condizioni:
 1. a meno che nella domanda di omologazione del
 prodotto non si possa dimostrare che i rischi per la
 salute umana possono essere ridotti a livelli accettabili con altri mezzi, le omologazioni sono soggette alle seguenti condizioni:
-a. istruzioni per l’uso volte a informare sulle
 
 70
 
@@ -5045,9 +5056,10 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+a. istruzioni per l’uso volte a informare sulle
 modalità per minimizzare l’esposizione ad aerosol,
 b. l’omologazione di prodotti per utenti non professionali è soggetta a un imballaggio elaborato
-per minimizzare l’esposizione dell’utilizzatore,
+per minimizzare l’esposizione dell’utilizzatore;
 2. l’omologazione di prodotti utilizzati come alghicidi
 all’esterno per il trattamento curativo di materiali
 edili è subordinato a procedure per l’utilizzo sicuro
@@ -5080,12 +5092,12 @@ possa essere ridotta a livelli accettabili con altri
 mezzi, i prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
 2. per i prodotti che possono lasciare residui negli
 alimenti o nei mangimi, si verifica la necessità di
-fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in conformità all’OSoE o all’OLALA, nonché si adottano
-le opportune misure di riduzione dei rischi intese a
-garantire che le concentrazioni massime o i valori
-massimi applicabili non siano superati;
-3. i prodotti biocidi contenenti acido ottanoico non
-sono incorporati in materiali e oggetti destinati a
+fissare nuove concentrazioni massime o nuovi
+valori massimi o di modificare quelli esistenti in
+conformità all’OSoE o all’OLALA, nonché si
+adottano le opportune misure di riduzione dei rischi
+intese a garantire che le concentrazioni massime o i
+valori massimi applicabili non siano superati;
 
 813.12
 
@@ -5108,7 +5120,18 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+3. i prodotti biocidi contenenti acido ottanoico non
+sono incorporati in materiali e oggetti destinati a
+venire a contatto con le derrate alimentari ai sensi
+dell’ordinanza del DFI del 23 novembre 2005 sui
+materiali e gli oggetti, a meno che il DFI non abbia
+determinato limiti specifici relativi alla cessione di
+acido ottanoico ai prodotti alimentari o non abbia
+stabilito, a norma del suddetto regolamento, che tali
+limiti non sono necessari.
 Acido ottanico
+
+72
 
 Acido n-ottanoico
 N. CE: 204-677-5
@@ -5123,7 +5146,387 @@ N. CAS: 124-07-2
 
 18
 
+La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
+eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
+dei rischi, a livello dell’UE, del principio attivo.
+L’omologazione è soggetta alle seguenti condizioni:
+1. l’omologazione di prodotti per uso non professionale è subordinata alla condizione che l’imballaggio
+sia progettato in modo da minimizzare
+l’esposizione dell’utilizzatore, a meno che nella
+domanda di omologazione del prodotto non si possa
+dimostrare che i rischi per la salute umana possono
+essere ridotti a livelli accettabili con altri mezzi;
+2. per i prodotti che possono lasciare residui negli
+alimenti o nei mangimi, si verifica la necessità di
+fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in conformità all’OSoE o all’OLALA, nonché si adottano
+le opportune misure di riduzione dei rischi intese a
+garantire che le concentrazioni massime o i valori
+massimi applicabili non siano superati.
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Acido peracetico Acido perossietanoico
+N. CE: 201-186-8
+N. CAS: 79-21-0
+
+La specifica si basa 1° ottobre 2017
+sulle materie prime
+perossido di idrogeno e acido acetico
+utilizzate per
+produrre l’acido
+peracetico.
+Acido peracetico in
+una soluzione
+acquosa contenente
+acido acetico e
+perossido di idrogeno.
+
+30 settembre
+2027
+
+1
+
+Acido peracetico Acido perossietanoico
+N. CE: 201-186-8 N.
+CAS: 79-21-0
+
+La specifica si basa 1° ottobre 2017
+sulle materie prime
+perossido di
+idrogeno e acido
+acetico utilizzate
+per produrre l’acido
+peracetico.
+Acido peracetico in
+una soluzione
+acquosa contenente
+acido acetico e
+perossido di
+idrogeno.
+
+30 settembre
+2027
+
+2
+
+73
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. a causa della presenza di perossido di idrogeno, le
+disposizioni del regolamento (UE) n. 98/2013 relative allʼimmissione sul mercato di precursori di
+esplosivi vanno considerate a titolo complementare;
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. a causa della presenza di perossido di idrogeno, le
+disposizioni del regolamento (UE) n. 98/2013
+relative allʼimmissione sul mercato di precursori di
+esplosivi vanno considerate a titolo complementare;
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere
+ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+protezione individuale;
+3. in considerazione dei rischi identificati per le acque
+di superficie, non devono essere autorizzati i
+prodotti per la disinfezione delle acque reflue,
+tranne qualora si possa dimostrare che i rischi
+possono essere ridotti a un livello accettabile.
+Acido peracetico Acido perossietanoico
+N. CE: 201-186-8
+N. CAS: 79-21-0
+
+74
+
+La specifica si basa 1° ottobre 2017
+sulle materie prime
+perossido di
+idrogeno e acido
+acetico utilizzate
+per produrre l’acido
+peracetico.
+Acido peracetico in
+una soluzione
+acquosa contenente
+acido acetico e perossido di idrogeno.
+
+30 settembre
+2027
+
+3
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. a causa della presenza di perossido di idrogeno, le
+disposizioni del regolamento (UE) n. 98/2013 relative allʼimmissione sul mercato di precursori
+di esplosivi vanno considerate a titolo complementare;
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere
+ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale.
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Acido
+peracetico
+
+Acido perossietanoico
+N. CE: 201-186-8
+N. CAS: 79-21-0
+
+La specifica si basa 1° ottobre 2017
+sulle materie prime
+perossido di idrogeno e acido acetico
+utilizzate per
+produrre l’acido
+peracetico.
+Acido peracetico in
+una soluzione
+acquosa contenente
+acido acetico e
+perossido di idrogeno.
+
+30 settembre
+2027
+
+4
+
+223
+
+75
+
+RS 817.023.21
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. a causa della presenza di perossido di idrogeno, le
+disposizioni del regolamento (UE) n. 98/2013
+relative allʼimmissione sul mercato di precursori
+di esplosivi vanno considerate a titolo
+complementare;
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale;
+3. i biocidi contenenti acido peracetico non sono
+incorporati in materiali e oggetti destinati a venire a
+contatto con le derrate alimentari ai sensi
+dell’ordinanza del DFI del 23 novembre 2005223
+sui materiali e gli oggetti, a meno che il DFI non
+abbia determinato limiti specifici relativi alla cessione di acido peracetico ai prodotti alimentari o
+non abbia stabilito, a norma della suddetta ordinanza, che tali limiti non sono necessari.
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Acido peracetico Acido perossietanoico
+N. CE: 201-186-8
+N. CAS: 79-21-0
+
+La specifica si basa 1° ottobre 2017
+sulle materie prime
+perossido di idrogeno e acido acetico
+utilizzate per
+produrre l’acido
+peracetico.
+Acido peracetico in
+una soluzione
+acquosa contenente
+acido acetico e
+perossido di idrogeno.
+
+30 settembre
+2027
+
+5
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. a causa della presenza di perossido di idrogeno, le
+disposizioni del regolamento (UE) n. 98/2013 relative allʼimmissione sul mercato di precursori di
+esplosivi vanno considerate a titolo complementare;
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale.
+
+Acido peracetico Acido perossietanoico
+N. CE: 201-186-8
+N. CAS: 79-21-0
+
+La specifica si basa 1° ottobre 2017
+sulle materie prime
+perossido di idrogeno e acido acetico
+utilizzate per
+produrre l’acido
+peracetico.
+Acido peracetico in
+una soluzione
+acquosa contenente
+acido acetico e
+perossido di idrogeno.
+
+30 settembre
+2027
+
+6
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. a causa della presenza di perossido di idrogeno, le
+disposizioni del regolamento (UE) n. 98/2013 relative allʼimmissione sul mercato di precursori di
+esplosivi vanno considerate a titolo complementare;
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+
+76
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+idonee. Qualora l’esposizione non possa essere
+ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale.
 Acroleina
+
+77
 
 Acrilaldeide
 N. CE: 203-453-4
@@ -5138,75 +5541,10 @@ N. CAS: 107-02-8
 
 12
 
-72
-
-venire a contatto con le derrate alimentari ai sensi
-dell’ordinanza del DFI del 23 novembre 2005 sui
-materiali e gli oggetti, a meno che il DFI non abbia
-determinato limiti specifici relativi alla cessione di
-acido ottanoico ai prodotti alimentari o non abbia
-stabilito, a norma del suddetto regolamento, che tali
-limiti non sono necessari.
-La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
-eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
-dei rischi, a livello dell’UE, del principio attivo.
-L’omologazione è soggetta alle seguenti condizioni:
-1. l’omologazione di prodotti per uso non professionale è subordinata alla condizione che
-l’imballaggio sia progettato in modo da minimizzare l’esposizione dell’utilizzatore, a meno che nella
-domanda di omologazione del prodotto non si possa
-dimostrare che i rischi per la salute umana possono
-essere ridotti a livelli accettabili con altri mezzi;
-2. per i prodotti che possono lasciare residui negli
-alimenti o nei mangimi, si verifica la necessità di
-fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in conformità all’OSoE o all’OLALA, nonché si adottano
-le opportune misure di riduzione dei rischi intese a
-garantire che le concentrazioni massime o i valori
-massimi applicabili non siano superati.
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 valutano, se pertinente per quel prodotto particolare, i
-gruppi di persone che possono essere esposti al prodot-
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-ALFAcipermetrina
-
-73
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-Massa di reazione di (S)- 930 g/kg Somma
-α-ciano-3-fenossibenzil- degli isomeri in un
-(1R, 3R)-3-(2,2 dicloro- rapporto di 1:1
-vinil)-2,2-dimetilciclopropanocarbossilato e di
-(R) -α-ciano-3fenossibenzil-(1S, 3S)-3(2,2-diclorovinil)-2,2dimetilciclopropanocarbossilato (1: 1)
-N. CE: n. d.
-N. CAS: 67375-30-8
-
-Data di iscrizione
-
-1° luglio 2016
-
-Scadenza
-dell’iscrizione
-
-30 giugno 2026
-
-Tipo di Disposizioni specifiche
-prodotto
-
-18
-
-to e l’uso o gli scenari di esposizione che non sono stati
+gruppi di persone che possono essere esposti al prodotto e l’uso o gli scenari di esposizione che non sono stati
 esaminati in maniera rappresentativa nell’ambito della
 valutazione dei rischi effettuata dall’UE.
 L’omologazione è soggetta alle seguenti condizioni:
@@ -5222,6 +5560,44 @@ definizione di procedure operative sicure, salvo se
 nella domanda di omologazione per il prodotto si
 può dimostrare che i rischi per gli utilizzatori industriali o professionali possono essere ridotti a livelli
 accettabili con altri mezzi.
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Alfacipermetrina
+
+Massa di reazione di (S)- 930 g/kg Somma
+α-ciano-3-fenossibenzil- degli isomeri in un
+(1R, 3R)-3-(2,2 dicloro- rapporto di 1:1
+vinil)-2,2-dimetilciclopropanocarbossilato e di
+(R) -α-ciano-3fenossibenzil-(1S, 3S)-3(2,2-diclorovinil)-2,2dimetilciclopropanocarbossilato (1: 1)
+N. CE: n. d.
+N. CAS: 67375-30-8
+
+1° luglio 2016
+
+30 giugno 2026
+
+18
+
 La valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
@@ -5232,52 +5608,27 @@ Le omologazioni per i biocidi sono soggette alle
 seguenti condizioni:
 1. per gli utilizzatori professionali sono stabilite
 procedure operative sicure e misure organizzative
-idonee. Qualora l’esposizione non possa essere
-ridotta a livelli accettabili con altri mezzi, i prodotti
-
-813.12
-
-Prodotti chimici
-
-Nome comune
-
-Alfa-cloraloso
-
-74
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-(R)-1,2-O-(2,2,2- tricloroe-825 g/kg
-tilidene)- α-Dglucofuranoso
-N. CE: 240-016-7
-N. CAS: 15879-93-3
-
-Data di iscrizione
-
-1° luglio 2011
-
-Scadenza
-dell’iscrizione
-
-30 giugno 2021
-
-Tipo di Disposizioni specifiche
-prodotto
-
-14
-
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
 sono usati indossando gli opportuni dispositivi di
-protezione individuale,
+protezione individuale;
 2. per prevenire i rischi per il comparto acquatico, per
 il trattamento di superfici soggette a una regolare
 pulitura a umido, i prodotti sono utilizzati unicamente per trattare crepe e fenditure, a meno che non
 possa essere dimostrato nella domanda di omologazione del prodotto che i rischi per il comparto
 acquatico possono essere ridotti a un livello accettabile.
+
+Alfa-cloraloso
+
+(R)-1,2-O-(2,2,2- tricloroetilidene)- α-Dglucofuranoso
+N. CE: 240-016-7
+N. CAS: 15879-93-3
+
+1° luglio 2011
+
+30 giugno 2021
+
+14
+
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti
@@ -5287,6 +5638,32 @@ nell’ambito della valutazione dei rischi effettuata dalla
 UE.
 Prima che l’ON rilasci l’omologazione per il prodotto,
 gli OE valutano i rischi e successivamente assicurano
+
+78
+
+825 g/kg
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 che siano prese opportune misure o che siano imposte
 condizioni specifiche per ridurre i rischi rilevati.
 L’omologazione del prodotto può essere concessa solo
@@ -5299,71 +5676,40 @@ l’adozione di opportune misure di riduzione del rischio.
 L’omologazione è soggetta alle seguenti condizioni:
 1. la concentrazione nominale del principio attivo nei
 prodotti non deve eccedere 40 g/kg e sono omologati solo prodotti pronti all’uso;
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Anidride borica Triossido di diboro
-N. CE: 215-125-8
-N. CAS: 1303- 86-2
-
-Grado minimo di
-purezza del principio
-attivo
-
-975 g/kg
-
-Data di iscrizione
-
-1° settembre
-2011
-
-Scadenza
-dell’iscrizione
-
-31 agosto 2021
-
-Tipo di Disposizioni specifiche
-prodotto
-
-8
-
 2. i prodotti devono contenere un agente repulsivo e
 un colorante;
 3. sono omologati solo prodotti da utilizzarsi in
 scatole per esche a chiusura protetta e resistenti alle
 manomissioni.
+Anidride borica Triossido di diboro
+N. CE: 215-125-8
+N. CAS: 1303- 86-2
+
+79
+
+975 g/kg
+
+1° settembre
+2011
+
+31 agosto 2021
+
+8
+
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti
-al prodotto, nonché l’uso o gli scenari di esposizione
-che non sono stati esaminati in maniera rappresentativa
-nell’ambito della valutazione dei rischi effettuata dalla
-UE.
+devono valutare, se pertinente per quel prodotto
+particolare, i gruppi di persone che possono essere
+esposti al prodotto, nonché l’uso o gli scenari di
+esposizione che non sono stati esaminati in maniera
+rappresentativa nell’ambito della valutazione dei rischi
+effettuata dalla UE.
 Nel rilasciare l’omologazione per il prodotto, gli SV
 valutano i rischi e successivamente assicurano che
 siano prese opportune misure o che siano imposte
 condizioni specifiche per ridurre i rischi rilevati.
 L’omologazione del prodotto può essere concessa solo
 se nella domanda si dimostra che è possibile ridurre i
-rischi a livelli accettabili.
-L’omologazione è soggetta alle seguenti condizioni:
-1. i prodotti omologati per usi industriali e professionali devono essere utilizzati indossando gli
-opportuni dispositivi di protezione individuale, a
-meno che la domanda di omologazione non dimostri che è possibile ridurre a un livello accettabile,
-con altri mezzi, i rischi per gli utilizzatori industriali o professionali;
-2. in considerazione dei rischi rilevati a carico della
-matrice suolo e della matrice acqua, possono essere
-omologati prodotti per il trattamento in situ di legno
-in ambienti esterni o di legno destinato a essere
-
-75
 
 813.12
 
@@ -5371,38 +5717,33 @@ Prodotti chimici
 
 Nome comune
 
-Azoto
-
-76
-
 Denominazione IUPAC
 Numeri di identificazione
-
-Azoto
-N. CE: 231-783-9
-N. CAS: 7727-37-9
 
 Grado minimo di
 purezza del principio
 attivo
 
-999 g/kg
-
 Data di iscrizione
-
-1° settembre
-2011
 
 Scadenza
 dell’iscrizione
 
-31 agosto 2021
-
 Tipo di Disposizioni specifiche
 prodotto
 
-18
-
+rischi a livelli accettabili.
+L’omologazione è soggetta alle seguenti condizioni:
+1. i prodotti omologati per usi industriali e professionali devono essere utilizzati indossando gli
+opportuni dispositivi di protezione individuale, a
+meno che la domanda di omologazione non
+dimostri che è possibile ridurre a un livello
+accettabile, con altri mezzi, i rischi per gli
+utilizzatori industriali o professionali;
+2. in considerazione dei rischi rilevati a carico della
+matrice suolo e della matrice acqua, possono essere
+omologati prodotti per il trattamento in situ di legno
+in ambienti esterni o di legno destinato a essere
 esposto agli agenti atmosferici solo se sono forniti
 dati che dimostrano la conformità ai requisiti di cui
 agli articoli 11 e 17 OBioc, se del caso con
@@ -5415,6 +5756,23 @@ o su ripiani rigidi impermeabili al fine di evitare lo
 scolo diretto del prodotto nel suolo o nelle acque, e
 che gli eventuali scoli devono essere raccolti a fini
 di riutilizzo o smaltimento.
+Azoto
+
+80
+
+Azoto
+N. CE: 231-783-9
+N. CAS: 7727-37-9
+
+999 g/kg
+
+1° settembre
+2011
+
+31 agosto 2021
+
+18
+
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel prodotto
@@ -5422,17 +5780,6 @@ particolare, i gruppi di persone che possono essere
 esposti al prodotto, nonché l’uso o gli scenari di
 esposizione che non sono stati esaminati in maniera
 rappresentativa nell’ambito della valutazione dei rischi
-effettuata dalla UE. Prima che l’ON rilasci
-l’omologazione per il prodotto, gli OE valutano i rischi
-e successivamente assicurano che siano prese opportune misure o che siano imposte condizioni specifiche
-per ridurre i rischi rilevati. L’omologazione del prodotto può essere concessa solo se nella domanda si dimostra che è possibile ridurre i rischi a livelli accettabili.
-L’omologazione è soggetta alle seguenti
-condizioni:
-1. i prodotti possono essere venduti unicamente a
-professionisti appositamente formati e possono
-essere utilizzati solo da questi ultimi;
-2. per garantire la minimizzazione dei rischi devono
-essere istituiti metodi e sistemi di lavoro sicuri che
 
 813.12
 
@@ -5455,10 +5802,28 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-Bacillus sphaeri- Non pertinente
+effettuata dalla UE. Prima che l’ON rilasci
+l’omologazione per il prodotto, gli OE valutano i rischi
+e successivamente assicurano che siano prese
+opportune misure o che siano imposte condizioni
+specifiche per ridurre i rischi rilevati. L’omologazione
+del prodotto può essere concessa solo se nella domanda
+si dimostra che è possibile ridurre i rischi a livelli
+accettabili.
+L’omologazione è soggetta alle seguenti condizioni:
+1. i prodotti possono essere venduti unicamente a
+professionisti appositamente formati e possono
+essere utilizzati solo da questi ultimi;
+2. per garantire la minimizzazione dei rischi devono
+essere istituiti metodi e sistemi di lavoro sicuri che
+prevedano, se del caso, la disponibilità di
+dispositivi di protezione individuale.
+Bacillus sphaeri- non pertinente
 cus sierotipo
 H5a5b, ceppo
 2362, ABTS1743
+
+81
 
 Impurezze non
 rilevanti
@@ -5467,34 +5832,14 @@ rilevanti
 
 30 giugno 2026
 
-Bacillus thurin- Non pertinente
-giensis subsp.
-israelensis
-Serotype H14,
-
-Impurezze non
-rilevanti
-
-1° ottobre 2013
-
-30 settembre 202318
-
-223
-224
-
-77
-
-RS 817.021.23
-RS 916.307.1
-
 18
 
-prevedano, se del caso, la disponibilità di dispositivi di protezione individuale.
-La valutazione deve prestare particolare attenzione alle
-esposizioni, ai rischi e all’efficacia attribuiti a eventuali
-usi contemplati dalla domanda di omologazione ma
-non presi in considerazione nella valutazione del
-rischio, a livello dell’UE, del principio attivo.
+La valutazione deve prestare particolare attenzione
+alle esposizioni, ai rischi e all’efficacia attribuiti a
+eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, del principio
+attivo.
 Le omologazioni per i biocidi sono soggette alle
 seguenti condizioni:
 1. per gli utilizzatori professionali si stabiliscono
@@ -5503,18 +5848,7 @@ idonee; qualora l’esposizione non possa essere ridotta a livelli accettabili c
 sono usati indossando gli opportuni dispositivi di
 protezione individuale;
 2. per i prodotti che possono lasciare residui negli
-alimenti o nei mangimi, occorre esaminare la necessità di fissare nuove concentrazioni massime o
-nuovi valori massimi o di modificare quelli esistenti
-in conformità all'OSoE223 o all'OLAlA224, nonché
-adottare le opportune misure di riduzione del
-rischio intese a garantire che le concentrazioni
-massime o i valori massimi applicabili non siano
-superati.
-Nell’esaminare la domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel particolare
-prodotto, gli usi o gli scenari di esposizione e i rischi
-per i gruppi di persone e le matrici ambientali che non
+alimenti o nei mangimi, occorre esaminare la neces-
 
 813.12
 
@@ -5537,23 +5871,45 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-ceppo AM65-52
-
+sità di fissare nuove concentrazioni massime o
+nuovi valori massimi o di modificare quelli esistenti
+in conformità all'OSoE224 o all'OLAlA225, nonché
+adottare le opportune misure di riduzione del
+rischio intese a garantire che le concentrazioni
+massime o i valori massimi applicabili non siano
+superati.
 Bacillus thurin- non pertinente
 giensis subsp.
-israelensis,
-sierotipo H14,
-ceppo SA3 A
+israelensis
+Serotype H14,
+ceppo AM65-52
 
+224
 225
 226
 
-78
+82
 
 RS 817.021.23
 RS 916.307.1
+RS 817.021.23
 
-sono stati esaminati in maniera rappresentativa
+Impurezze non
+rilevanti
+
+1° ottobre 2013
+
+30 settembre
+2023
+
+18
+
+Nell’esaminare la domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel particolare
+prodotto, gli usi o gli scenari di esposizione e i rischi
+per i gruppi di persone e le matrici ambientali che
+nonsono stati esaminati in maniera rappresentativa
 nell’ambito della valutazione dei rischi effettuata
 dall’UE. I prodotti omologati per uso professionale
 devono essere utilizzati indossando gli opportuni
@@ -5567,13 +5923,46 @@ possono lasciare residui negli alimenti o nei mangimi,
 gli SV devono verificare la necessità di fissare nuove
 concentrazioni massime o nuovi valori massimi o di
 modificare quelli esistenti in conformità all’ordinanza
-del 26 giugno 1995225 sulle sostanze estranee e sui
+del 26 giugno 1995226 sulle sostanze estranee e sui
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 componenti (OSoE) o all’ordinanza del 26 ottobre
-2011226 sul libro dei prodotti destinati
-all’alimentazione animale (OLALA), nonché adottare
-le opportune misure di riduzione del rischio intese a
-garantire che le concentrazioni massime o i valori
-massimi applicabili non siano superati.
+2011227 sul libro dei prodotti destinati all’alimentazione animale (OLALA), nonché adottare le opportune
+misure di riduzione del rischio intese a garantire che le
+concentrazioni massime o i valori massimi applicabili
+non siano superati.
+Bacillus thurin- non pertinente
+giensis subsp.
+israelensis,
+sierotipo H14,
+ceppo SA3 A
+
+227
+
+83
+
+RS 916.307.1
+
 Impurezze non
 rilevanti
 
@@ -5588,35 +5977,52 @@ attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti agli eventuali usi contemplati dalla domanda
 di omologazione ma non presi in considerazione nella
 valutazione del rischio, a livello dell’UE, del principio
-attivo. Le omologazioni per i biocidi sono subordinate
-alle seguenti condizioni:
+attivo.
+Le omologazioni per i biocidi sono subordinate alle
+seguenti condizioni:
 1. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere
+ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati indossando gli opportuni dispositivi di
+protezione individuale;
+2. per i prodotti che possono lasciare residui negli
+alimenti o nei mangimi, occorre verificare la
+necessità di fissare nuove concentrazioni massime o
+nuovi valori massimi o di modificare quelli esistenti
+in conformità all’OSoE o all’OLAlA, nonché
+adottare le opportune misure di riduzione del
+rischio intese a garantire che le concentrazioni
+massime o i valori massimi applicabili non siano
+superati.
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
 
-Bendiocarb
-
-79
-
 Denominazione IUPAC
 Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Bendiocarb
 
 2,2-dimethyl-1,3benzodioxol-4-yl
 methylcarbamate
 N. CAS: 22781-23-3
 N. CE: 245-216-8
 
-Grado minimo di
-purezza del principio
-attivo
-
 970 g/kg
 
-Data di iscrizione
+1° febbraio 2014 31 gennaio 2024 18
+
+84
 
 Scadenza
 dell’iscrizione
@@ -5624,19 +6030,6 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° febbraio 2014 31 gennaio 2024 18
-
-procedure operative sicure e misure organizzative
-idonee. Qualora l’esposizione non possa essere
-ridotta a livelli accettabili con altri mezzi, i prodotti
-sono usati indossando gli opportuni dispositivi di
-protezione individuale;
-2. per i prodotti che possono lasciare residui negli
-alimenti o nei mangimi, occorre verificare la necessità di fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in
-conformità all’OSoE o all’OLAlA, nonché adottare
-le opportune misure di riduzione del rischio intese a
-garantire che le concentrazioni massime o i valori
-massimi applicabili non siano superati.
 La valutazione del rischio effettuata dall’UE non
 prende in considerazione tutti gli usi potenziali ma
 riguarda per esempio solo l’uso professionale ed
@@ -5653,17 +6046,20 @@ L’omologazione è soggetta alle seguenti condizioni:
 1. non possono essere omologati prodotti per il
 trattamento di superfici soggette a una regolare pulitura a umido, diverse da fessure e fenditure o trattamenti localizzati, a meno che non siano presentati
 dati che dimostrino che il prodotto soddisferà i requisiti degli articoli 11 e 17 OBioc, se necessario
-applicando opportune misure di riduzione del ri-
+applicando opportune misure di riduzione del rischio;
+2. i prodotti omologati per usi industriali o professionali devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno che nella relativa domanda di omologazione non
+venga dimostrato che i rischi per gli utenti industriali o professionali possono essere ridotti a livelli
+accettabili con altri mezzi;
+3. se del caso, vengono adottate misure volte a evitare
+che le api bottinatrici abbiano accesso alle arnie
+trattate rimuovendo i favi o bloccando l’entrata alle
+arnie.
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
-
-Bifentrin
-
-80
 
 Denominazione IUPAC
 Numeri di identificazione
@@ -5672,10 +6068,243 @@ Grado minimo di
 purezza del principio
 attivo
 
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Bifenil-2-olo
+
+Orto-fenilfenolo
+N. CE: 201-993-5
+N. CAS: 90-43-7
+
+995 g/kg
+
+1° luglio 2017
+
+30 giugno 2027
+
+1
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati nella domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+
+Bifenil-2-olo
+
+Orto-fenilfenolo
+N. CE: 201-993-5
+N. CAS: 90-43-7
+
+995 g/kg
+
+1° luglio 2017
+
+30 giugno 2027
+
+2
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati nella domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+per gli utilizzatori professionali sono stabilite procedure operative sicure e misure organizzative idonee.
+Qualora l’esposizione non possa essere ridotta a livelli
+accettabili con altri mezzi, i prodotti sono usati con gli
+opportuni dispositivi di protezione individuale.
+
+Bifenil-2-olo
+
+Orto-fenilfenolo
+N. CE: 201-993-5
+N. CAS: 90-43-7
+
+995 g/kg
+
+1° luglio 2017
+
+30 giugno 2027
+
+4
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati nella domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. per gli utilizzatori industriali o professionali sono
+stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
+essere ridotta a livelli accettabili con altri mezzi, i
+
+85
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+prodotti sono usati con gli opportuni dispositivi di
+protezione individuale;
+2. in considerazione dei rischi rilevati per le acque di
+superficie e i comparti sedimenti e suolo, i biocidi
+non sono autorizzati per la disinfezione su larga
+scala, tranne qualora si possa dimostrare che i rischi
+possono essere ridotti a un livello accettabile;
+3. per i prodotti che possono lasciare residui negli
+alimenti o nei mangimi, gli SV verificano la necessità di fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in
+conformità all’OSoE228 o all’OLALA229, nonché
+di adottare le opportune misure di riduzione del rischio intese a garantire che le concentrazioni massime o i valori massimi applicabili non siano superati;
+4. i biocidi contenenti bifenil-2-olo non sono incorporati in materiali e oggetti destinati a venire a contatto con le derrate alimentari ai sensi dell’ordinanza
+del DFI del 23 novembre 2005 sui materiali e gli
+oggetti, a meno che il DFI non abbia determinato
+limiti specifici relativi alla cessione di bifenil-2-olo
+ai prodotti alimentari o non abbia stabilito, a norma
+della suddetta ordinanza, che tali limiti non sono
+necessari.
+Bifenil-2-olo
+
+228
+229
+
+86
+
+Orto-fenilfenolo
+N. CE: 201-993-5
+N. CAS: 90-43-7
+
+RS 817.021.23
+RS 916.307.1
+
+995 g/kg
+
+1° luglio 2017
+
+30 giugno 2027
+
+6
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati nella domanda di
+omologazione ma non presi in considerazione nella
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. per gli utilizzatori industriali o professionali sono
+stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
+essere ridotta a livelli accettabili con altri mezzi, i
+prodotti sono usati con gli opportuni dispositivi di
+protezione individuale;
+2. in considerazione dei rischi rilevati per il comparto
+acquatico i biocidi non sono autorizzati per la conservazione di fluidi di lavaggio e pulizia e di altri
+detergenti per uso professionale, tranne qualora si
+possa dimostrare che i rischi possono essere ridotti
+a un livello accettabile.
+Bifenil-2-olo
+
+87
+
+Orto-fenilfenolo
+N. CE: 201-993-5
+N. CAS: 90-43-7
+
+995 g/kg
+
+1° luglio 2017
+
+30 giugno 2027
+
+13
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati nella domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+per gli utilizzatori industriali o professionali sono
+stabilite procedure operative sicure e misure
+organizzative idonee. Qualora l’esposizione non possa
+essere ridotta a livelli accettabili con altri mezzi, i
+prodotti sono usati con gli opportuni dispositivi di
+protezione individuale.
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Bifentrin
+
 2- metilbifenil-3-ilmetil 911 g/kg
 (1RS)-cis-3-[(Z)-2-cloro3,3,3-trifluoroprop-1-enil]2,2-dimetilciclopropanocarbossilato
 N. CE: n.d.
 N. CAS: 82657-04-3
+
+88
+
+Grado minimo di
+purezza del principio
+attivo
 
 Data di iscrizione
 
@@ -5687,14 +6316,6 @@ prodotto
 
 1° febbraio 2013 31 gennaio 2023 8
 
-schio,
-2. i prodotti omologati per usi industriali o professionali devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno che nella relativa domanda di omologazione non
-venga dimostrato che i rischi per gli utenti industriali o professionali possono essere ridotti a livelli
-accettabili con altri mezzi,
-3. se del caso, vengono adottate misure volte a evitare
-che le api bottinatrici abbiano accesso alle arnie
-trattate rimuovendo i favi o bloccando l’entrata alle
-arnie.
 Nell’esaminare la domanda di omologazione di un
 prodotto a norma degli articoli 11 e 17 OBioc, gli SV
 valutano, se pertinente per quel particolare prodotto, gli
@@ -5707,51 +6328,11 @@ L’omologazione è soggetta alle seguenti condizioni:
 professionale, a meno che nella domanda di omologazione non venga dimostrato che i rischi per gli
 utenti non professionali possono essere ridotti a
 livelli accettabili in conformità agli articoli 11 e 17
-OBioc,
+OBioc;
 2. i prodotti omologati per uso industriale o professionale devono essere utilizzati indossando idonei
 dispositivi di protezione individuale, a meno che
 nella domanda di omologazione non venga dimostrato che i rischi per gli utenti industriali o professionali possono essere ridotti a livelli accettabili
-con altri mezzi,
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Biossido di
-carbonio
-
-81
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Biossido di carbonio
-N. CE: 204-696-9
-N. CAS: 124-38-9
-
-Grado minimo di
-purezza del principio
-attivo
-
-990 ml/l
-
-Data di iscrizione
-
-1° novembre
-2009
-
-Scadenza
-dell’iscrizione
-
-31 ottobre 2019
-
-Tipo di Disposizioni specifiche
-prodotto
-
-14
-
+con altri mezzi;
 3. devono essere prese idonee misure di riduzione del
 rischio per proteggere la matrice suolo e la matrice
 acqua. In particolare, le etichette e, se del caso, le
@@ -5759,13 +6340,51 @@ schede di sicurezza relative ai prodotti omologati
 specificano che, dopo il trattamento, il legno deve
 essere conservato in un luogo riparato e/o su sostegni rigidi impermeabili al fine di evitare lo scolo
 diretto di residui sul suolo o nelle acque e gli eventuali scoli devono essere raccolti ai fini del loro
-riutilizzo o smaltimento,
+riutilizzo o smaltimento;
 4. non sono omologati prodotti per il trattamento in
 situ di legno in esterno o per il trattamento di legno
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 che sarà continuamente esposto agli agenti atmosferici o che sarà protetto dalle intemperie ma soggetto
 all’umidità, a meno che non vengano forniti dati
 che dimostrino che il prodotto soddisferà i requisiti
 degli articoli 11 e 17 OBioc, se necessario applicando opportune misure di riduzione del rischio.
+Biossido di
+carbonio
+
+Biossido di carbonio
+N. CE: 204-696-9
+N. CAS: 124-38-9
+
+990 ml/l
+
+1° novembre
+2009
+
+31 ottobre 2019
+
+14
+
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 valutano le situazioni di utilizzo o di esposizione
@@ -5781,6 +6400,45 @@ Le omologazioni dei prodotti possono essere concesse
 solo se nelle domande si dimostra che è possibile
 ridurre i rischi a livelli accettabili.
 
+Biossido di
+carbonio
+
+Biossido di carbonio
+N. CE: 204-696-9
+N. CAS: 124-38-9
+
+999 ml/L
+
+1° giugno 2015
+
+31 maggio 2025 15
+
+Disposizioni specifiche per la Svizzera: non possono
+essere omologati biocidi del tipo di prodotto 15 (avicidi: prodotti usati per il controllo degli uccelli, senza
+respingerli né attirarli) in Svizzera secondo l’art. 4,
+tranne a scopo di ricerca e sviluppo e in situazioni
+eccezionali.
+
+990 ml/l
+
+1° novembre
+2012
+
+31 ottobre 2022
+
+Nell’esaminare la domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+valutano, se pertinente per quel prodotto particolare, gli
+usi o gli scenari di esposizione e i rischi per i gruppi di
+persone e le matrici ambientali che non sono stati
+
+Biossido di
+carbonio
+
+89
+
+18
+
 813.12
 
 Prodotti chimici
@@ -5799,46 +6457,9 @@ Data di iscrizione
 Scadenza
 dell’iscrizione
 
-Biossido di
-carbonio
-
-Biossido di carbonio
-N. CE: 204-696-9
-N. CAS: 124-38-9
-
-999 ml/L
-
-1° giugno 2015
-
-31 maggio 2025 15
-
-990 ml/l
-
-1° novembre
-2012
-
-31 ottobre 2022
-
-Biossido di
-carbonio
-
-82
-
 Tipo di Disposizioni specifiche
 prodotto
 
-18
-
-Disposizioni specifiche per la Svizzera: non possono
-essere omologati biocidi del tipo di prodotto 15 (avicidi: prodotti usati per il controllo degli uccelli, senza
-respingerli né attirarli) in Svizzera secondo l’art. 4,
-tranne a scopo di ricerca e sviluppo e in situazioni
-eccezionali.
-Nell’esaminare la domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-valutano, se pertinente per quel prodotto particolare, gli
-usi o gli scenari di esposizione e i rischi per i gruppi di
-persone e le matrici ambientali che non sono stati
 esaminati in maniera rappresentativa nell’ambito della
 valutazione dei rischi effettuata dall’UE.
 Nel rilasciare l’omologazione per il prodotto, gli SV
@@ -5854,34 +6475,10 @@ operatori per rendere minimi i rischi, anche
 mediante opportuni dispositivi di protezione individuale, se necessario;
 3. si adottano misure idonee a proteggere le persone
 presenti, come l’allontanamento.
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
 bis[1-cicloesil1,2-di(idrossikO)diazenioato
 (2-)]-rame (CuHDO)
 
-Brodifacum
-
-83
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
+90
 
 bis[1-cicloesil-1,2981 g/kg
 di(idrossikO)diazenioato(2- )]-rame
@@ -5895,13 +6492,6 @@ N. CAS: 312600-89-8
 
 8
 
-3-[3’-(4’-bromobifenil-4- 950 g/kg
-il)-1,2,3,4-tetraidro-1naftil]-4-idrossicumarina
-N. CE: 259-980-5
-N. CAS: 56073-10-0
-
-1° febbraio 2012 31 gennaio 2017 14
-
 La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
 eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
 dei rischi, a livello dell’UE, del principio attivo.
@@ -5912,22 +6502,11 @@ livelli accettabili con altri mezzi, i prodotti sono
 usati indossando gli opportuni dispositivi di protezione individuale;
 2. sono prese idonee misure di riduzione del rischio
 per proteggere il comparto suolo. In particolare le
-etichette e, se del caso, le schede di sicurezza relative ai prodotti omologati specificano che l’applicazione in ambito industriale deve avvenire
-all’interno di un’area isolata o su sostegni rigidi
-impermeabili con bunding, che subito dopo il trattamento il legno deve essere conservato in un luogo
-riparato e/o su sostegni rigidi impermeabili per evitare lo scolo diretto di residui sul suolo o nelle acque e per consentire la raccolta degli eventuali scoli
-al fine del loro riutilizzo o smaltimento.
-L’omologazione è soggetta alle seguenti condizioni:
-1. la concentrazione nominale del principio attivo nei
-prodotti non deve eccedere 50 mg/kg e sono omologati solo prodotti pronti all’uso;
-2. i prodotti devono contenere un agente repulsivo e,
-se del caso, un colorante;
-3. i prodotti non devono essere utilizzati come polvere
-tracciante;
+etichette e, se del caso, le schede di sicurezza relative ai prodotti omologati specificano che l’applica-
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
@@ -5940,41 +6519,77 @@ attivo
 
 Data di iscrizione
 
-30 giugno 2018
+Scadenza
+dell’iscrizione
 
 Tipo di Disposizioni specifiche
 prodotto
 
+zione in ambito industriale deve avvenire
+all’interno di un’area isolata o su sostegni rigidi
+impermeabili con bunding, che subito dopo il trattamento il legno deve essere conservato in un luogo
+riparato e/o su sostegni rigidi impermeabili per evitare lo scolo diretto di residui sul suolo o nelle acque e per consentire la raccolta degli eventuali scoli
+al fine del loro riutilizzo o smaltimento.
+Brodifacoum
+
+91
+
+3-[3’-(4’-bromobifenil-4- 950 g/kg
+il)-1,2,3,4-tetraidro-1naftil]-4-idrossicumarina
+N. CE: 259-980-5
+N. CAS: 56073-10-0
+
+1° febbraio 2012 30 giugno 2018
+
+14
+
+L’omologazione è soggetta alle seguenti condizioni:
+1. la concentrazione nominale del principio attivo nei
+prodotti non deve eccedere 50 mg/kg e sono omologati solo prodotti pronti all’uso;
+2. i prodotti devono contenere un agente repulsivo e,
+se del caso, un colorante;
+3. i prodotti non devono essere utilizzati come polvere
+tracciante;
+4. l’esposizione primaria e secondaria per l’uomo, gli
+animali non bersaglio e l’ambiente deve essere
+ridotta al minimo studiando e adottando tutte le misure di riduzione del rischio idonee e disponibili.
+Tali misure comprendono in particolare la destinazione a uso esclusivamente professionale, la definizione di un limite massimo per le dimensioni
+dell’imballaggio e l’obbligo di utilizzare scatole per
+esche a chiusura protetta e resistenti alle manomissioni.
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
 Bromadiolone
 
-969 g/kg
-3-[3-(4′-bromo[1,1′bifenil]-4-il)-3-idrossi-1fenilpropil]-4-idrossi-2H1- benzopiran-2-one
-N. CE: 249-205-9
-N. CAS: 28772-56-7
+Carbonato
+basico di rame
 
-Carbonato di
-didecildimetilammonio
-
-Massa di reazione di
-Peso della materia 1° febbraio 2013 31 gennaio 2023 8
-carbonato di N,N-didecil- secca: 740 g/kg
-N,N- dimetilammonio e
-bicarbonato di N,Ndidecil-N,N- dimetilammonio
-
-84
-
-1° luglio 2011
+Data di iscrizione
 
 Scadenza
 dell’iscrizione
 
+Tipo di Disposizioni specifiche
+prodotto
+
+3-[3-(4′-bromo[1,1′969 g/kg
+bifenil]-4-il)-3-idrossi-1fenilpropil]-4-idrossi-2H1- benzopiran-2-one
+N. CE: 249-205-9
+N. CAS: 28772-56-7
+
+1° luglio 2011
+
+30 giugno 2018
+
 14
 
-4. l’esposizione primaria e secondaria per l’uomo, gli
-animali non bersaglio e l’ambiente deve essere ridotta al minimo studiando e adottando tutte le misure di riduzione del rischio idonee e disponibili.
-Tali misure comprendono in particolare la destinazione a uso esclusivamente professionale, la definizione di un limite massimo per le dimensioni
-dell’imballaggio e l’obbligo di utilizzare scatole per
-esche a chiusura protetta e resistenti alle manomissioni.
 L’omologazione è soggetta alle seguenti condizioni:
 1. la concentrazione nominale del principio attivo nei
 prodotti non deve eccedere 50 mg/kg e sono omologati solo prodotti pronti all’uso;
@@ -5988,12 +6603,35 @@ ridotte al minimo studiando e adottando tutte le misure di riduzione del rischio
 esclusivamente professionale, la definizione di una
 dimensione massima per l’imballaggio e l’obbligo
 di utilizzare scatole esche sigillate e sicure.
-La valutazione dei rischi effettuata dall’UE non ha
-considerato tutti gli usi potenziali; alcuni, come l’uso
-da parte di utenti non professionali, sono stati esclusi.
+
+Carbonato di rame(II)957 g/kg
+idrossido di rame(II) (1:1)
+
+1° febbraio 2014 31 gennaio 2024 8
+
 Nell’esaminare la domanda di omologazione di un
-prodotto secondo gli articoli 11 e 17 OBioc, gli SV
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel particolare
+prodotto, gli usi o gli scenari di esposizione e i rischi
+per i gruppi di persone e le matrici ambientali che non
+sono stati esaminati in maniera rappresentativa
+nell’ambito della valutazione dei rischi effettuata
+dall’UE.
+L’omologazione è soggetta alle seguenti condizioni:
+1. non possono essere omologati prodotti per il
+trattamento per immersione, a meno che non siano
+stati presentati dati nella domanda di omologazione
+del prodotto che dimostrino che il trattamento soddisfa i requisiti degli articoli 11 e 17 OBioc, se necessario applicando opportune misure di riduzione
+del rischio;
+
+N. CE: 235-113-6
+N. CAS: 12069-69-1
+
+92
+
+Grado minimo di
+purezza del principio
+attivo
 
 813.12
 
@@ -6003,11 +6641,6 @@ Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
-
-N. CE: 451-900-9
-N. CAS: 894406-76-9
-
-85
 
 Grado minimo di
 purezza del principio
@@ -6021,21 +6654,79 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+2. per i prodotti omologati per usi industriali devono
+essere definite procedure operative sicure e i prodotti devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
+che nella relativa domanda di omologazione non
+venga dimostrato che i rischi per gli utenti industriali possono essere ridotti a livelli accettabili con
+altri mezzi;
+3. le etichette e, se del caso, le schede di sicurezza
+relative ai prodotti omologati specificano che, dopo
+il trattamento, il legno deve essere conservato in un
+luogo riparato e/o su sostegni rigidi impermeabili,
+al fine di evitare lo scolo diretto di residui sul suolo
+o nelle acque, e gli eventuali scoli devono essere
+raccolti ai fini del loro riutilizzo o smaltimento;
+4. possono essere omologati prodotti per il trattamento
+del legno destinato a costruzioni all’aperto sovrastanti l’acqua o ad essa vicine o per il trattamento
+del legno a contatto con acqua dolce,se vengono
+forniti dati che dimostrano che il prodotto soddisferà i requisiti degli articoli 11 e 17 OBioc, se necessario applicando opportune misure di riduzione del
+rischio.
+Carbonato di
+didecildimetilammonio
+
+93
+
+Peso della materia 1° febbraio 2013 31 gennaio 2023 8
+Massa di reazione di
+carbonato di N,N-didecil- secca: 740 g/kg
+N,N- dimetilammonio e
+bicarbonato di N,Ndidecil-N,N- dimetilammonio
+N. CE: 451-900-9
+N. CAS: 894406-76-9
+
+La valutazione dei rischi effettuata dall’UE non ha
+considerato tutti gli usi potenziali; alcuni, come l’uso
+da parte di utenti non professionali, sono stati esclusi.
+Nell’esaminare la domanda di omologazione di un
+prodotto secondo gli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel particolare
 prodotto, gli usi o gli scenari di esposizione e i rischi
 per i gruppi di persone e le matrici ambientali che non
 sono stati esaminati in maniera rappresentativa
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 nell’ambito della valutazione dei rischi effettuata
 dall’UE.
 L’omologazione è soggetta alle seguenti condizioni:
 1. per gli utenti industriali sono definite procedure
-operative sicure e i prodotti sono utilizzati indossando gli opportuni dispositivi di protezione indivi
-duale, a meno che nella relativa domanda di omologazione non venga dimostrato che i rischi possono essere ridotti a livelli accettabili con altri mezzi,
+operative sicure e i prodotti sono utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno che nella relativa domanda di omologazione non venga dimostrato che i rischi
+possono essere ridotti a livelli accettabili con altri
+mezzi;
 2. le etichette e, se del caso, le schede di sicurezza
 relative ai prodotti omologati specificano che
 l’applicazione in ambito industriale deve avvenire
-all’interno di un’area isolata o su ripiani rigidi
-impermeabili dotati di sistemi di contenimento; che,
-subito dopo il trattamento, il legno deve essere conservato in un luogo riparato e/o su ripiani rigidi impermeabili e che gli eventuali scoli di prodotti utilizzati devono essere raccolti ai fini del loro riutilizzo o smaltimento,
+all’interno di un’area isolata o su ripiani rigidi impermeabili dotati di sistemi di contenimento; che,
+subito dopo il trattamento, il legno deve essere conservato in un luogo riparato e/o su ripiani rigidi impermeabili e che gli eventuali scoli di prodotti utilizzati devono essere raccolti ai fini del loro riutilizzo o smaltimento;
 3. non possono essere omologati prodotti per il
 trattamento del legno destinato a costruzioni
 all’aperto sovrastanti l’acqua o ad essa vicine o per
@@ -6045,9 +6736,11 @@ non vengano forniti dati che dimostrino che il prodotto soddisferà i requisiti 
 OBioc, se necessario applicando opportune misure
 di riduzione del rischio.
 
+94
+
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
@@ -6092,35 +6785,31 @@ che devono essere utilizzati come fumiganti siano
 subordinate alle seguenti condizioni:
 1. i prodotti sono forniti unicamente a professionisti
 appositamente formati e possono essere utilizzati
-solo da questi ultimi,
+solo da questi ultimi;
 2. sono definite procedure operative sicure per gli
 utenti e per le persone presenti nelle vicinanze
-durante la fumigazione e l’aerazione,
+durante la fumigazione e l’aerazione;
 3. i prodotti devono essere utilizzati indossando gli
 opportuni dispositivi di protezione individuale,
 compresi ove opportuno, apparecchi autorespiratori
-e indumenti a tenuta stagna ai gas,
+e indumenti a tenuta stagna ai gas;
 4. è vietato il rientro nei locali sottoposti a fumigazione finché la concentrazione atmosferica non
 abbia raggiunto, mediante ventilazione, livelli sicuri
-per gli utenti e per le persone presenti nelle vicinanze,
+per gli utenti e per le persone presenti nelle vicinanze;
 5. occorre evitare, mediante una zona di esclusione,
 che l’esposizione durante e dopo la ventilazione
 superi i livelli di sicurezza per gli utenti e per le
-persone presenti nelle vicinanze,
+persone presenti nelle vicinanze;
 6. prima della fumigazione, gli alimenti e gli elementi
 porosi che presentano un potenziale di assorbimento del principio attivo, salvo il legno da trattare,
 
-86
+95
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
-
-Cipermetrina
-
-87
 
 Denominazione IUPAC
 Numeri di identificazione
@@ -6129,15 +6818,7 @@ Grado minimo di
 purezza del principio
 attivo
 
-Cipermetrina
-920 g/kg
-(cis:trans/40:60) Denominazione IUPAC: (RS)-αcyano-3phenoxybenzyl(1RS)- cis,trans-3-(2,2dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
-N. CE: 257-842-9
-N. CAS: 52315-07-8
-
 Data di iscrizione
-
-1° giugno 2015
 
 Scadenza
 dell’iscrizione
@@ -6145,19 +6826,31 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-31 maggio 2025 8
-
 devono essere rimossi dai locali da sottoporre a
 fumigazione o protetti dall’assorbimento con mezzi
 adeguati; i suddetti locali devono essere protetti
 contro l’accensione accidentale.
+Cipermetrina
+
+96
+
+Cipermetrina
+920 g/kg
+(cis:trans/40:60) Denominazione IUPAC: (RS)-αcyano-3phenoxybenzyl(1RS)- cis,trans-3-(2,2dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+N. CE: 257-842-9
+N. CAS: 52315-07-8
+
+1° giugno 2015
+
+31 maggio 2025 8
+
 La valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
-valutazione del rischio, a livello dall’UE, della
-sostanza attiva. L’omologazione è soggetta alle
-seguenti condizioni:
+valutazione del rischio, a livello dall’UE, della sostanza
+attiva.
+L’omologazione è soggetta alle seguenti condizioni:
 1. definizione di procedure operative sicure e di
 adeguate misure organizzative per gli utilizzatori
 industriali e/o professionali e uso dei prodotti con
@@ -6178,12 +6871,10 @@ su sostegni rigidi impermeabili per evitare lo
 scolo diretto di residui sul suolo o nelle acque e
 per consentire la raccolta degli eventuali scoli al
 fine del loro riutilizzo o smaltimento,
-b. non devono essere omologati prodotti per il
-trattamento industriale, per immersione o
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
@@ -6194,29 +6885,16 @@ Grado minimo di
 purezza del principio
 attivo
 
-cis-tricos-9- ene cis-tricos-9-ene; (Z)-tricos- 801 g/kg
-(muscalure)
-9-ene
-N. CE: 248-505-7
-N. CAS: 27519-02-4
-
-88
-
 Data di iscrizione
-
-1° ottobre 2014
 
 Scadenza
 dell’iscrizione
 
-30 settembre
-2024
-
 Tipo di Disposizioni specifiche
 prodotto
 
-19
-
+b. non devono essere omologati prodotti per il
+trattamento industriale, per immersione o
 polverizzazione, del legno destinato ad essere
 esposto agli agenti atmosferici, a meno che non
 vengano forniti dati che dimostrino che il
@@ -6231,6 +6909,21 @@ non vengano forniti dati che dimostrino che il
 prodotto non presenta rischi inaccettabili, se
 necessario applicando opportune misure
 correttive.
+cis-tricos-9- ene cis-tricos-9-ene; (Z)-tricos-801 g/kg
+(muscalure)
+9-ene
+N. CE: 248-505-7
+N. CAS: 27519-02-4
+
+97
+
+1° ottobre 2014
+
+30 settembre
+2024
+
+19
+
 La valutazione dei rischi effettuata dall’UE non ha
 considerato i possibili usi e scenari di esposizione.
 Alcuni di essi, come l’uso all’aria aperta e l’esposizione di alimenti o mangimi, sono stati esclusi.
@@ -6245,19 +6938,13 @@ dall’UE.
 Per i prodotti contenenti cis-tricos-9-ene che possono
 lasciare residui negli alimenti o nei mangimi, gli SV
 devono verificare la necessità di fissare nuove
+concentrazioni massime o nuovi valori massimi o di
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
-
-Clorfenapir
-
-227
-228
-
-89
 
 Denominazione IUPAC
 Numeri di identificazione
@@ -6265,6 +6952,25 @@ Numeri di identificazione
 Grado minimo di
 purezza del principio
 attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+modificare quelli esistenti in conformità all’OSoE230 o
+all’OLALA231, nonché adottare le opportune misure di
+riduzione dei rischi intese a garantire che le concentrazioni massime o i valori massimi applicabili non siano
+superati.
+Clorfenapir
+
+230
+231
+
+98
 
 4-bromo-2- (4-clorofenil)- 940 g/kg
 1-etossimetil-5trifluorometilpirrol-3carbonitrile
@@ -6274,25 +6980,12 @@ N. CAS: 122453-73-0
 RS 817.021.23
 RS 916.307.1
 
-Data di iscrizione
-
 1° maggio 2015
-
-Scadenza
-dell’iscrizione
 
 30 aprile 2025
 
-Tipo di Disposizioni specifiche
-prodotto
-
 8
 
-concentrazioni massime o nuovi valori massimi o di
-modificare quelli esistenti in conformità all’OSoE227 o
-all’OLALA228, nonché adottare le opportune misure di
-riduzione dei rischi intese a garantire che le concentrazioni massime o i valori massimi applicabili non siano
-superati.
 Nell’ambito della valutazione dei rischi a livello
 dall’UE non sono stati considerati tutti gli utilizzi e gli
 scenari di esposizione. Nell’esaminare la domanda di
@@ -6301,8 +6994,8 @@ e 17 OBioc, gli SV devono valutare, se pertinente per
 quel particolare prodotto, gli usi o gli scenari di esposizione e i rischi per i gruppi di persone e le matrici
 ambientali che non sono stati esaminati in maniera
 rappresentativa nell’ambito della valutazione dei rischi
-effettuata a livello dall’UE. L’omologazione è soggetta
-alle seguenti condizioni:
+effettuata a livello dall’UE.
+L’omologazione è soggetta alle seguenti condizioni:
 1. procedure operative sicure devono essere istituite
 per gli utilizzatori industriali o professionali e i
 prodotti devono essere utilizzati con adeguati dispositivi di protezione individuale, a meno che nella domanda di omologazione di un prodotto si possa dimostrare che i rischi possono essere ridotti a un
@@ -6313,40 +7006,24 @@ accettabile;
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
-Clorofacinone
-
-90
-
 Denominazione IUPAC
 Numeri di identificazione
-
-Clorofacinone
-N. CE: 223-003-0
-N. CAS: 3691-35-8
 
 Grado minimo di
 purezza del principio
 attivo
 
-978 g/kg
-
 Data di iscrizione
-
-1° luglio 2011
 
 Scadenza
 dell’iscrizione
 
-30 giugno 2018
-
 Tipo di Disposizioni specifiche
 prodotto
-
-14
 
 3. le etichette e, se del caso, le schede di sicurezza
 relative ai prodotti omologati specificano che
@@ -6360,6 +7037,22 @@ dall’applicazione del prodotto devono essere raccolti ai fini del loro riutili
 trattamento del legno destinato ad essere utilizzato
 all’esterno, salvo qualora siano forniti dati che dimostrano che il prodotto soddisfa i requisiti di cui
 agli articoli 11 e 17 OBioc, se necessario applicando misure appropriate di mitigazione del rischio.
+Clorofacinone
+
+99
+
+Clorofacinone
+N. CE: 223-003-0
+N. CAS: 3691-35-8
+
+978 g/kg
+
+1° luglio 2011
+
+30 giugno 2018
+
+14
+
 L’omologazione è soggetta alle seguenti condizioni:
 1. la concentrazione nominale del principio attivo nei
 prodotti diversi dalla polvere tracciante non deve
@@ -6372,31 +7065,19 @@ se del caso, un colorante;
 4. l’esposizione primaria e secondaria per le persone,
 gli animali non interessati e l’ambiente devono essere ridotte al minimo studiando e adottando tutte le
 misure di riduzione del rischio opportune e disponibili. Tali misure comprendono tra l’altro l’uso
-esclusivamente professionale, la definizione di una
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
 
-Cloruro di alchil Nomenclatura IUPAC:
-(C12-16) dimetil- n. a.
-benzilammonio; N. CE: 270-325-2
-C12-16 ADBAC
-N. CAS: 68424-85-1
-
-91
-
 Grado minimo di
 purezza del principio
 attivo
-
-Peso a secco: 940
-g/kg
 
 Data di iscrizione
 
@@ -6406,10 +7087,22 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° febbraio 2015 31 gennaio 2025 8
-
+esclusivamente professionale, la definizione di una
 dimensione massima per l’imballaggio e l’obbligo
 di utilizzare scatole esche sigillate e sicure.
+Cloruro di alchil Nomenclatura IUPAC:
+(C12-16) dimetil- n. a.
+benzilammonio; N. CE: 270-325-2
+C12-16 ADBAC
+N. CAS: 68424-85-1
+
+100
+
+Peso a secco: 940
+g/kg
+
+1° febbraio 2015 31 gennaio 2025 8
+
 La valutazione del rischio a livello dell’UE non prende
 in esame tutti gli usi potenziali e gli scenari di esposizione, in quanto sono stati esclusi alcuni usi e scenari
 di esposizione, come l’uso da parte di non professionisti e l’esposizione di alimenti o mangimi. Nell’esaminare la domanda di omologazione di un prodotto a
@@ -6421,42 +7114,34 @@ maniera rappresentativa nell’ambito della valutazione
 dei rischi effettuata a livello dell’UE.
 L’omologazione è soggetta alle seguenti condizioni:
 1. per gli utenti industriali o professionali occorre
-stabilire procedure operative sicure e i prodotti devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno che nella relativa domanda di omologazione non venga
-dimostrato che i rischi possono essere ridotti a livelli accettabili con altri mezzi,
-2. i prodotti non possono essere usati per il trattamento di legno con il quale i bambini possono entrare a
-diretto contatto, tranne qualora nella domanda di
-omologazione venga dimostrato che i rischi possono essere ridotti a livelli accettabili,
+stabilire procedure operative sicure e i prodotti
+devono essere utilizzati indossando gli opportuni
+dispositivi di protezione individuale, a meno che
+nella relativa domanda di omologazione non venga
+dimostrato che i rischi possono essere ridotti a
+livelli accettabili con altri mezzi;
+2. i prodotti non possono essere usati per il
+trattamento di legno con il quale i bambini possono
+entrare a diretto contatto, tranne qualora nella
+domanda di omologazione venga dimostrato che i
+rischi possono essere ridotti a livelli accettabili;
 3. le etichette e, se del caso, le schede di sicurezza
 relative ai prodotti omologati specificano che
 l’applicazione in ambito industriale o professionale
-deve avvenire all’interno di un’area isolata o su sostegni rigidi impermeabili con bunding, che subito
-dopo il trattamento il legno deve essere conservato
+deve avvenire all’interno di un’area isolata o su so-
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
-
-Cloruro di
-didecildimetilammonio
-DDAC
-
-92
 
 Denominazione IUPAC
 Numeri di identificazione
 
-Cloruro di N,N-didecilN,N-dimetilammonio
-N. CE: 230-525-2
-N. CAS: 7173-51-5
-
 Grado minimo di
 purezza del principio
 attivo
-
-Peso secco: 870
-g/kg
 
 Data di iscrizione
 
@@ -6466,11 +7151,11 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° febbraio 2015 31 gennaio 2025 8
-
+stegni rigidi impermeabili con bunding, che subito
+dopo il trattamento il legno deve essere conservato
 su sostegni rigidi impermeabili al fine di evitare lo
 scolo diretto di residui sul suolo o nelle acque e che
-gli eventuali scoli dei prodotti utilizzati devono essere raccolti ai fini del loro riutilizzo o smaltimento,
+gli eventuali scoli dei prodotti utilizzati devono essere raccolti ai fini del loro riutilizzo o smaltimento;
 4. i prodotti per il trattamento del legno destinato a
 costruzioni all’aperto sovrastanti l’acqua o ad essa
 vicine o per il trattamento del legno a contatto con
@@ -6480,6 +7165,21 @@ possono essere omologati soltanto se sono forniti
 dati che dimostrino la conformità del prodotto alle
 disposizioni degli articoli 11 e 17 OBioc, se necessario mediante l’applicazione di idonee misure di
 riduzione del rischio.
+Cloruro di
+didecildimetilammonio
+DDAC
+
+101
+
+Cloruro di N,N-didecilN,N-dimetilammonio
+N. CE: 230-525-2
+N. CAS: 7173-51-5
+
+Peso secco: 870
+g/kg
+
+1° febbraio 2015 31 gennaio 2025 8
+
 Nell’ambito della valutazione a livello dell’UE non
 sono stati considerati tutti gli utilizzi e gli scenari di
 esposizione; in quanto sono stati esclusi alcuni usi e
@@ -6494,65 +7194,7 @@ esaminati in maniera rappresentativa nell’ambito della
 valutazione dei rischi effettuata a livello dell’UE.
 L’omologazione è soggetta alle seguenti condizioni:
 1. per gli utenti industriali o professionisti devono
-essere definite procedure operative sicure e i prodotti devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
-che nella relativa domanda di omologazione non
-venga dimostrato che i rischi possono essere ridotti
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Clotianidina
-
-93
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-(E)-1-(2-cloro-1,3-tiazol- 950 g/kg
-5-ilmetil)-3-metil-2-nitroguanidina
-N. CE: 433-460-1
-N. CAS: 210880-92-5
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
-1° febbraio 2010 31 gennaio 2020 8
-
-a livelli accettabili con altri mezzi,
-2. i prodotti non possono essere usati per il trattamento di legno con il quale i bambini potrebbero entrare
-in contatto, tranne qualora nella domanda di omologazione venga dimostrato che i rischi possono
-essere ridotti a livelli accettabili,
-3. le etichette e, se del caso, le schede di sicurezza
-relative ai prodotti omologati specificano che
-l’applicazione in ambito industriale o professionale
-deve avvenire all’interno di un’area isolata o su sostegni rigidi impermeabili con bunding, che subito
-dopo il trattamento il legno deve essere conservato
-in un luogo riparato e/o su sostegni rigidi impermeabili e che gli eventuali scoli di prodotti utilizzati devono essere raccolti ai fini del loro riutilizzo o
-smaltimento,
-4. non possono essere omologati prodotti per il trattamento del legno destinato a costruzioni all’aperto
-sovrastanti l’acqua o ad essa vicine o per il trattamento del legno a contatto con l’acqua dolce, esposto continuamente agli agenti atmosferici o soggetto frequentemente all’umidità, a meno che non
-vengano forniti dati che dimostrino che il prodotto
-soddisferà i requisiti degli articoli 11 e 17 OBioc,
-se necessario applicando opportune misure di riduzione del rischio.
-Nell’esaminare la domanda di omologazione di un
-prodotto secondo gli articoli 11 e 17 OBioc, gli SV
-valutano le situazioni di utilizzo o di esposizione e i
-gruppi di persone che potrebbero essere esposti al
-prodotto e di cui non si è tenuto sufficientemente conto
-nella valutazione dei rischi effettuata dalla UE.
-Nel rilasciare l’omologazione per il prodotto, gli SV
+essere definite procedure operative sicure e i
 
 813.12
 
@@ -6560,10 +7202,6 @@ Prodotti chimici
 
 Nome comune
 
-Clotianidina
-
-94
-
 Denominazione IUPAC
 Numeri di identificazione
 
@@ -6571,26 +7209,72 @@ Grado minimo di
 purezza del principio
 attivo
 
-(E)-1-(2-cloro-1,3-tiazol- 93 % p/p
-5- ilmetil)-3-metil-2nitroguanidina
-N. CE: 433-460-1
-N. CAS: 210880-92-5
-
 Data di iscrizione
-
-1° ottobre 2016
 
 Scadenza
 dell’iscrizione
 
-30 settembre
-2026
-
 Tipo di Disposizioni specifiche
 prodotto
 
-18
+prodotti devono essere utilizzati indossando gli
+opportuni dispositivi di protezione individuale, a
+meno che nella relativa domanda di omologazione
+non venga dimostrato che i rischi possono essere
+ridotti a livelli accettabili con altri mezzi;
+2. i prodotti non possono essere usati per il
+trattamento di legno con il quale i bambini
+potrebbero entrare in contatto, tranne qualora nella
+domanda di omologazione venga dimostrato che i
+rischi possono essere ridotti a livelli accettabili;
+3. le etichette e, se del caso, le schede di sicurezza
+relative ai prodotti omologati specificano che
+l’applicazione in ambito industriale o professionale
+deve avvenire all’interno di un’area isolata o su
+sostegni rigidi impermeabili con bunding, che
+subito dopo il trattamento il legno deve essere
+conservato in un luogo riparato e/o su sostegni
+rigidi impermeabili e che gli eventuali scoli di
+prodotti utilizzati devono essere raccolti ai fini del
+loro riutilizzo o smaltimento;
+4. non possono essere omologati prodotti per il
+trattamento del legno destinato a costruzioni
+all’aperto sovrastanti l’acqua o ad essa vicine o per
+il trattamento del legno a contatto con l’acqua
+dolce, esposto continuamente agli agenti
+atmosferici o soggetto frequentemente all’umidità,
+a meno che non vengano forniti dati che dimostrino
+che il prodotto soddisferà i requisiti degli articoli 11
+e 17 OBioc, se necessario applicando opportune
+misure di riduzione del rischio.
 
+102
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Clotianidina
+
+(E)-1-(2-cloro-1,3-tiazol- 950 g/kg
+5-ilmetil)-3-metil-2-nitroguanidina
+N. CE: 433-460-1
+N. CAS: 210880-92-5
+
+1° febbraio 2010 31 gennaio 2020 8
+
+Nell’esaminare la domanda di omologazione di un
+prodotto secondo gli articoli 11 e 17 OBioc, gli SV
+valutano le situazioni di utilizzo o di esposizione e i
+gruppi di persone che potrebbero essere esposti al
+prodotto e di cui non si è tenuto sufficientemente conto
+nella valutazione dei rischi effettuata dalla UE.
+Nel rilasciare l’omologazione per il prodotto, gli SV
 valutano i rischi. Successivamente, l’ON per i prodotti
 chimici garantisce che siano prese opportune misure o
 che siano imposte condizioni specifiche per ridurre i
@@ -6610,9 +7294,63 @@ specificare che, subito dopo il trattamento, il legno
 deve essere conservato su ripiani rigidi impermeabili al fine di evitare lo scolo diretto del prodotto
 nel suolo, e che gli scoli devono essere raccolti a
 fini di riutilizzo o smaltimento.
+
+Clotianidina
+
+(E)-1-(2-cloro-1,3-tiazol- 93 % p/p
+5- ilmetil)-3-metil-2nitroguanidina
+
+1° ottobre 2016
+
 La clotianidina è considerata candidata alla
 sostituzione in conformità dell’articolo 10 paragrafo 1
 lettera d) del regolamento (UE) n. 528/2012.
+
+103
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+30 settembre
+2026
+
+Tipo di Disposizioni specifiche
+prodotto
+
+18
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+N. CE: 433-460-1
+N. CAS: 210880-92-5
+
+104
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a usi contemplati dalla domanda di
@@ -6621,46 +7359,6 @@ valutazione dei rischi, a livello dell’UE, del principio
 attivo.
 L’omologazione di biocidi è soggetta alle seguenti
 condizioni:
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Creosoto
-
-95
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Creosoto
-N. CE: 232-287-5
-N. CAS: 8001-58-9
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Creosoto di grado B 1° maggio 2013
-o di grado C come
-specificato nella
-norma europea EN
-13991:2003
-
-Scadenza
-dell’iscrizione
-
-30 aprile 2018
-
-Tipo di Disposizioni specifiche
-prodotto
-
-8
-
 1. per gli utilizzatori industriali o professionali sono
 stabilite procedure operative sicure e appropriate
 misure organizzative. Qualora l’esposizione non
@@ -6686,14 +7384,104 @@ necessità di fissare nuove concentrazioni massime o
 nuovi valori massimi o di modificare quelli esistenti
 in conformità all’OSoE o all’OLALA e vanno
 adottate le opportune misure di riduzione del
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 rischio intese a garantire che le concentrazioni
 massime o i valori massimi applicabili non siano
 superati.
-I biocidi contenenti creosoto possono essere omologati
-unicamente per usi per i quali lo Stato contraente che
-concede l’omologazione conclude che non esistono
-alternative adeguate sulla base di un’analisi della
-fattibilità tecnica ed economica della sostituzione,
+C(M)IT/MIT
+(3:1)
+
+Massa di reazione di 5cloro-2-metil-2H- isotiazol-3-one e 2- metil-2Hisotiazol-3- one (3:1)
+N. CE: n.d.
+N. CAS: 55965-84-9
+
+579 g/kg (peso a
+1° luglio 2017
+secco teorico
+calcolato).
+La sostanza attiva è
+fabbricata come
+concentrato tecnico
+(TK) con diversi
+solventi e stabilizzanti.
+
+30 giugno 2027
+
+2
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alla seguente
+condizione:
+per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta
+a livelli accettabili con altri mezzi, i prodotti sono usati
+con gli opportuni dispositivi di protezione individuale.
+L’immissione sul mercato degli articoli trattati è
+soggetta alla seguente condizione:
+la persona responsabile dell’immissione sul mercato
+diun articolo contenente C(M)IT/MIT (3:1) o trattato
+con tale prodotto garantisce che l’etichetta rechi le
+informazioni elencate all’articolo 58 paragrafo 3
+secondo comma del regolamento (UE) n. 528/2012.
+
+C(M)IT/MIT
+(3:1)
+
+579 g/kg (peso a
+Massa di reazione di 51° luglio 2017
+secco teorico
+cloro-2-metil-2Hisotiazol-3-one e 2- metil- calcolato).
+2H-isotiazol-3- one (3:1) La sostanza attiva è
+N. CE: n.d.
+fabbricata come
+N. CAS: 55965-84-9
+concentrato tecnico
+(TK) con diversi
+solventi e
+stabilizzanti.
+
+30 giugno 2027
+
+4
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. per gli utilizzatori professionali sono stabilite
+
+105
 
 813.12
 
@@ -6716,10 +7504,471 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere
+ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di
+protezione individuale;
+2. in considerazione dei rischi identificati per gli
+utilizzatori professionali, i biocidi sono caricati solo
+tramite sistemi automatizzati, tranne qualora si
+possa dimostrare che i rischi possono essere ridotti
+a un livello accettabile con altri mezzi;
+3. per i prodotti che possono lasciare residui negli
+alimenti o nei mangimi, gli SV verificano la
+necessità di fissare nuove concentrazioni massime o
+nuovi valori massimi o di modificare quelli esistenti
+in conformità all’OSoE o all’OLALA, nonché di
+adottare le opportune misure di riduzione del
+rischio intese a garantire che le concentrazioni
+massime o i valori massimi applicabili non siano
+superati;
+4. i biocidi contenenti C(M)IT/MIT (3:1) non sono
+incorporati in materiali e oggetti destinati a venire a
+contatto con le derrate alimentari ai sensi
+dell’ordinanza del DFI del 23 novembre 2005 sui
+materiali e gli oggetti, a meno che il DFI non abbia
+determinato limiti specifici relativi alla cessione di
+C(M)IT/MIT (3:1) ai prodotti alimentari o non
+abbia stabilito, a norma della suddetta ordinanza,
+che tali limiti non sono necessari.
+L’immissione sul mercato degli articoli trattati è
+soggetta alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo contenente C(M)IT/MIT (3:1) o trattato con
+tale prodotto garantisce che l’etichetta rechi le
+
+106
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+C(M)IT/MIT
+(3:1)
+
+107
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Massa di reazione di 5cloro-2-metil-2H- isotiazol-3-one e 2- metil-2Hisotiazol-3- one (3:1)
+N. CE: n.d.
+N. CAS: 55965-84-9
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+579 g/kg (peso a
+1° luglio 2017
+secco teorico
+calcolato).
+La sostanza attiva è
+fabbricata come
+concentrato tecnico
+(TK) con diversi
+solventi e stabilizzanti.
+
+Scadenza
+dell’iscrizione
+
+30 giugno 2027
+
+Tipo di Disposizioni specifiche
+prodotto
+
+6
+
+informazioni elencate all’articolo 58 paragrafo 3
+secondo comma del regolamento (UE) n. 528/2012.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. per gli utilizzatori industriali o professionali sono
+stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
+essere ridotta a livelli accettabili con altri mezzi, i
+prodotti sono usati con gli opportuni dispositivi di
+protezione individuale;
+2. in considerazione dei rischi per l’ambiente, i biocidi
+non devono essere utilizzati per la preservazione
+dei fluidi di lavorazione della pasta di cellulosa e
+della carta, tranne qualora si possa dimostrare che i
+rischi possono essere ridotti a un livello accettabile.
+L’immissione sul mercato di articoli trattati è soggetta
+alle seguenti condizioni:
+1. in considerazione dei rischi identificati per la salute
+umana, le miscele trattate con C(M)IT/MIT (3:1) o
+contenenti tale prodotto e immesse sul mercato per
+l’uso da parte del pubblico non devono contenere
+C(M)IT/MIT (3:1) a una concentrazione che determini la classificazione come sensibilizzante della
+pelle, tranne qualora l’esposizione possa essere evitata con mezzi diversi dall’uso di dispositivi di protezione individuale;
+2. in considerazione dei rischi identificati per la salute
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+umana, i detergenti liquidi trattati con C(M)IT/MIT
+(3:1) o contenenti tale prodotto e immessi sul
+mercato per l’uso da parte di utilizzatori
+professionali non devono contenere C(M)IT/MIT
+(3:1) a una concentrazione che determini la
+classificazione come sensibilizzante della pelle,
+tranne qualora l’esposizione possa essere evitata
+con mezzi diversi dall’uso di dispositivi di
+protezione individuale;
+3. in considerazione dei rischi identificati per la salute
+umana, le miscele trattate con C(M)IT/MIT (3:1) o
+contenenti tale prodotto diverse dai detergenti liquidi e immesse sul mercato per l’uso da parte di
+utilizzatori professionali non devono contenere
+C(M)IT/MIT (3:1) a una concentrazione che determini la classificazione come sensibilizzante della
+pelle, tranne qualora l’esposizione possa essere evitata anche indossando dispositivi di protezione individuale;
+4. la persona responsabile dell’immissione sul
+mercato di un articolo contenente C(M)IT/MIT
+(3:1) o trattato con tale prodotto garantisce che
+l’etichetta rechi le informazioni elencate all’articolo
+58 paragrafo 3 secondo comma del regolamento
+(UE) n. 528/2012.
+C(M)IT/MIT
+(3:1)
+
+108
+
+Massa di reazione di 5cloro-2-metil-2H- isotiazol-3-one e 2- metil-2Hisotiazol-3- one (3:1)
+N. CE: n.d.
+N. CAS: 55965-84-9
+
+579 g/kg (peso a
+secco teorico
+calcolato).
+La sostanza attiva
+è fabbricata come
+concentrato
+tecnico (TK) con
+
+1° luglio 2017
+
+30 giugno 2027
+
+11
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+diversi solventi e
+stabilizzanti.
+
+109
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+condizioni:
+1. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere
+ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di
+protezione individuale;
+2. in considerazione dei rischi identificati per
+l’ambiente, i prodotti non devono essere autorizzati
+per la preservazione del liquido di sviluppo
+fotografico, per la preservazione della soluzione per
+il trattamento del legno e per l’uso in sistemi di
+raffreddamento a ricircolo aperto di grandi
+dimensioni, tranne qualora si possa dimostrare
+che i rischi possono essere ridotti a un livello
+accettabile;
+3. in considerazione dei rischi identificati per
+l’ambiente, e tranne qualora si possa dimostrare che
+i rischi possono essere ridotti a un livello accettabile, le etichette e, se del caso, le schede dei dati di
+sicurezza devono indicare che:
+a. per gli usi in sistemi di raffreddamento a ricircolo aperto di piccole dimensioni sono predisposte
+misure di riduzione del rischio di contaminazione diretta del comparto terrestre per deposizione
+atmosferica,
+b. per usi diversi da quelli specificati alla condizione 2), il rilascio di acque reflue dalle strutture deve essere diretto a un impianto di depurazione delle acque.
+L’immissione sul mercato degli articoli trattati è
+soggetta alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+un articolo contenente C(M)IT/MIT (3:1) o trattato con
+tale prodotto garantisce che l’etichetta rechi le informazioni elencate all’articolo 58 paragrafo 3 secondo
+comma del regolamento (UE) n. 528/2012.
+C(M)IT/MIT
+(3:1)
+
+110
+
+Massa di reazione di 5cloro-2-metil-2H- isotiazol-3-one e 2- metil-2Hisotiazol-3- one (3:1)
+N. CE: n.d.
+N. CAS: 55965-84-9
+
+579 g/kg (peso a
+1° luglio 2017
+secco teorico
+calcolato).
+La sostanza attiva è
+fabbricata come
+concentrato tecnico
+(TK) con diversi
+solventi e stabilizzanti.
+
+30 giugno 2027
+
+12
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale;
+2. in considerazione dei rischi identificati per
+l’ambiente, i prodotti non devono essere autorizzati
+per l’uso negli impianti off-shore, tranne qualora si
+possa dimostrare che i rischi possono essere ridotti
+a un livello accettabile;
+3. in considerazione dei rischi identificati per la salute
+umana, le etichette o le schede di dati di sicurezza
+dei prodotti autorizzati per l’uso negli impianti offshore devono indicare che il fango di perforazione
+non deve contenere C(M)IT/MIT (3:1) a una concentrazione che determini la classificazione come
+sensibilizzante della pelle, tranne qualora si possano stabilire procedure operative sicure e misure organizzative idonee;
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+4. in considerazione dei rischi identificati per
+l’ambiente, le etichette o le schede di dati di sicurezza dei prodotti autorizzati per l’uso nelle cartiere
+devono indicare che è necessario diluire opportunamente gli scarichi industriali rilasciati nei corsi
+d’acqua dalle strutture dopo il trattamento meccanico/chimico o dopo il trattamento in un impianto di
+depurazione delle acque reflue, tranne qualora si
+possa dimostrare che i rischi possono essere ridotti
+a un livello accettabile con altri mezzi.
+L’immissione sul mercato degli articoli trattati è
+soggetta alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo contenente C(M)IT/MIT (3:1) o trattato con
+tale prodotto garantisce che l’etichetta rechi le informazioni elencate all’articolo 58 paragrafo 3 secondo
+comma del regolamento (UE) n. 528/2012.
+C(M)IT/MIT
+(3:1)
+
+111
+
+Massa di reazione di 5cloro-2-metil-2H- isotiazol-3-one e 2- metil-2Hisotiazol-3- one (3:1)
+N. CE: n.d.
+N. CAS: 55965-84-9
+
+579 g/kg (peso a
+1° luglio 2017
+secco teorico
+calcolato).
+La sostanza attiva è
+fabbricata come
+concentrato tecnico
+(TK) con diversi
+solventi e stabilizzanti.
+
+30 giugno 2027
+
+13
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale;
+2. in considerazione dei rischi identificati per gli
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+utilizzatori professionali, il carico dei prodotti nei
+fluidi utilizzati nella lavorazione dei metalli deve
+essere automatizzato o semiautomatizzato, tranne
+qualora si possa dimostrare che i rischi possono essere ridotti a un livello accettabile con altri mezzi;
+3. in considerazione dei rischi identificati per gli
+utilizzatori professionali, le etichette e, se del caso,
+le schede di dati di sicurezza devono indicare che i
+prodotti non devono essere impiegati nei fluidi utilizzati nella lavorazione dei metalli a una concentrazione che determini la classificazione come sensibilizzante della pelle, tranne qualora si possa
+dimostrare che i rischi possono essere ridotti a un
+livello accettabile con altri mezzi.
+L’immissione sul mercato degli articoli trattati è
+soggetta alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo contenente C(M)IT/MIT (3:1) o trattato con
+tale prodotto garantisce che l’etichetta rechi le informazioni elencate all’articolo 58 paragrafo 3 secondo
+comma del regolamento (UE) n. 528/2012.
+Creosoto
+
+112
+
+Creosoto
+N. CE: 232-287-5
+N. CAS: 8001-58-9
+
+Creosoto di grado B 1° maggio 2013
+o di grado C come
+specificato nella
+norma europea EN
+13991:2003
+
+30 aprile 2018
+
+8
+
+I biocidi contenenti creosoto possono essere omologati
+unicamente per usi per i quali lo Stato contraente che
+concede l’omologazione conclude che non esistono
+alternative adeguate sulla base di un’analisi della
+fattibilità tecnica ed economica della sostituzione,
 chiesta al richiedente, nonché di qualsiasi altra informazione disponibile. Gli Stati contraenti che omologano tali prodotti sul loro territorio presentano alla
 Commissione una relazione entro il 31 luglio 2016
 nella quale giustificano la loro conclusione che non
-esistono alternative adeguate e spiegano come promuovono lo sviluppo di alternative. La Commissione
+esistono alternative adeguate e spiegano come pro-
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+muovono lo sviluppo di alternative. La Commissione
 renderà pubbliche tali relazioni. Prima di rinnovare
 l’iscrizione nel presente allegato, il principio attivo è
 oggetto di una valutazione comparativa del rischio.
@@ -6734,81 +7983,19 @@ dall’UE.
 L’omologazione è soggetta alle seguenti condizioni:
 1. il creosoto può essere utilizzato solo alle condizioni
 menzionate nell’allegato XVII, voce 31, colonna 2,
-punto 2 del regolamento (CE) n. 1907/2006229;
+punto 2 del regolamento (CE) n. 1907/2006232;
 2. il creosoto non deve essere utilizzato per il trattamento del legno destinato agli usi elencati nell’allegato XVII, voce 31, colonna 2, punto 3, del regolamento (CE) n. 1907/2006;
 3. sono prese idonee misure di riduzione del rischio
 per proteggere i lavoratori, compresi i fabbricanti,
-dall’esposizione durante il trattamento e la manipolazione del legno trattato in conformità del re-
-
-229
-
-96
-
-Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n.3.
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Cumatetralil
-
-230
-
-97
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Cumatetralil
-N. CE: 227-424-0
-N. CAS: 5836-29-3
-
-Grado minimo di
-purezza del principio
-attivo
-
-980 g/kg
-
-Data di iscrizione
-
-1° luglio 2011
-
-Scadenza
-dell’iscrizione
-
-30 giugno 2018
-
-Tipo di Disposizioni specifiche
-prodotto
-
-14
-
-golamento (CE) n. 1907/2006 e della direttiva 2004/37/CE230
+dall’esposizione durante il trattamento e la manipolazione del legno trattato in conformità del regolamento (CE) n. 1907/2006 e della direttiva 2004/37/CE233;
 4. sono prese idonee misure di riduzione del rischio
 per proteggere la matrice suolo e la matrice acqua.
-In particolare, le etichette e, ove pertinente, le
-schede di sicurezza relative ai prodotti omologati
-specificano che, dopo il trattamento, il legno deve
-essere conservato in un luogo riparato o su sostegni
-rigidi impermeabili al fine di evitare lo scolo diretto
-di residui sul suolo o nelle acque e per consentire la
-raccolta degli eventuali scoli al fine del loro riutilizzo o smaltimento.
-L’omologazione è soggetta alle seguenti condizioni:
-1. la concentrazione nominale del principio attivo nei
-prodotti diversi dalla polvere tracciante non deve
-eccedere 375 mg/kg e sono omologati solo prodotti
-pronti all’uso;
-2. i prodotti devono contenere un agente repulsivo e,
-se del caso, un colorante;
-3. l’esposizione primaria e secondaria per l’uomo, gli
-animali non interessati e l’ambiente devono essere
-ridotte al minimo studiando e adottando tutte le misure di riduzione del rischio opportune e disponibili. Tali misure comprendono in particolare l’uso
-esclusivamente professionale del prodotto, la definizione di una dimensione massima per
-l’imballaggio e l’obbligo di utilizzare scatole esche
-sigillate e sicure.
+232
+233
 
+113
+
+Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n.3.
 Direttiva 2004/37/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004, sulla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad
 agenti cancerogeni o mutageni durante il lavoro (sesta direttiva particolare ai sensi dell’articolo 16, paragrafo 1, della direttiva 89/391/CEE del Consiglio)
 (versione codificata), GU L 158 del 30.4.2004, pag. 50
@@ -6828,14 +8015,84 @@ attivo
 
 Data di iscrizione
 
-Cyproconazolo (2RS,3RS;2RS,3SR)-2-(4- 940 g/kg
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+In particolare, le etichette e, ove pertinente, le
+schede di sicurezza relative ai prodotti omologati
+specificano che, dopo il trattamento, il legno deve
+essere conservato in un luogo riparato o su sostegni
+rigidi impermeabili al fine di evitare lo scolo diretto
+di residui sul suolo o nelle acque e per consentire la
+raccolta degli eventuali scoli al fine del loro riutilizzo o smaltimento.
+Cumatetralil
+
+Cumatetralil
+N. CE: 227-424-0
+N. CAS: 5836-29-3
+
+1° luglio 2011
+
+30 giugno 2018
+
+14
+
+L’omologazione è soggetta alle seguenti condizioni:
+1. la concentrazione nominale del principio attivo nei
+prodotti diversi dalla polvere tracciante non deve
+eccedere 375 mg/kg e sono omologati solo prodotti
+pronti all’uso;
+2. i prodotti devono contenere un agente repulsivo e,
+se del caso, un colorante;
+3. l’esposizione primaria e secondaria per l’uomo, gli
+animali non interessati e l’ambiente devono essere
+ridotte al minimo studiando e adottando tutte le misure di riduzione del rischio opportune e disponibili. Tali misure comprendono in particolare l’uso
+esclusivamente professionale del prodotto, la definizione di una dimensione massima per
+l’imballaggio e l’obbligo di utilizzare scatole esche
+sigillate e sicure.
+
 1° novembre
+Cyproconazolo (2RS,3RS;2RS,3SR)-2-(4- 940 g/kg
 clorofenil)-3-ciclopropil-1- Il ciproconazolo ha 2015
 (1H- 1,2,4-triazol-1due diastereomeri.
 il)butan-2-olo
 (Diastereomero A:
-N. CE: N/A
+
+31 ottobre 2020
+
+8
+
+Il ciproconazolo è considerato un candidato alla sostituzione in conformità dell’articolo 10 paragrafo 1
+lettere a e d del regolamento (UE) n. 528/2012234. La
+valutazione del prodotto deve prestare particolare
+
+234
+
+114
+
+980 g/kg
+
+Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio del 22 maggio 2012 relativo alla messa a disposizione sul mercato e all’uso dei biocidi,
+GU L 167 del 27.06.2012, pag. 1.
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
 430 – 500 g/kg,
+N. CE: N/A
 Diastereomero B:
 N. CAS: 94361-06-5
 470 – 550 g/kg).
@@ -6854,9 +8111,9 @@ ciascuno dei quali è una
 miscela esatta 1:1 degli
 enantiomeri.
 
-231
+115
 
-98
+Data di iscrizione
 
 Scadenza
 dell’iscrizione
@@ -6864,20 +8121,12 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-31 ottobre 2020
-
-8
-
-Il ciproconazolo è considerato un candidato alla
-sostituzione in conformità dell’articolo 10 paragrafo 1
-lettere a e d del regolamento (UE) n. 528/2012231. La
-valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
 valutazione del rischio, a livello unionale, della
-sostanza attiva. L’omologazione è soggetta alle
-seguenti condizioni:
+sostanza attiva.
+L’omologazione è soggetta alle seguenti condizioni:
 1. per gli utilizzatori industriali devono essere stabilite
 procedure operative sicure e misure organizzative
 idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
@@ -6894,60 +8143,56 @@ a le etichette e, se del caso, le schede di dati di
 sicurezza relative ai prodotti omologati devono
 specificare che l’applicazione in ambito
 industriale deve avvenire all’interno di un’area
-
-Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio del 22 maggio 2012 relativo alla messa a disposizione sul mercato e all’uso dei biocidi,
-GU L 167 del 27.06.2012, pag. 1.
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Dazomet
-
-99
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Tetraidro-3,5-dimetil1,3,5-tiadiazina -2-tione
-N. CE: 208-576-7
-N. CAS: 533-74-4
-
-Grado minimo di
-purezza del principio
-attivo
-
-960 g/kg
-
-Data di iscrizione
-
-1° agosto 2012
-
-Scadenza
-dell’iscrizione
-
-31 luglio 2022
-
-Tipo di Disposizioni specifiche
-prodotto
-
-8
-
 isolata o su sostegni rigidi impermeabili con
 bunding, che subito dopo il trattamento il legno
 deve essere conservato in un luogo riparato e/o
 su sostegni rigidi impermeabili per evitare lo
 scolo diretto di residui nel suolo o nelle acque e
 per consentire la raccolta degli eventuali scoli al
-fine del loro riutilizzo o smaltimento;
-b non devono essere omologati prodotti per il trattamento industriale di legno che sarà esposto
+fine del loro riutilizzo o smaltimento,
+b non devono essere omologati prodotti per il trat-
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+tamento industriale di legno che sarà esposto
 agli agenti atmosferici o per il trattamento del
 legno destinato a costruzioni all’aperto, a meno
 che non vengano forniti dati che dimostrino che
 il prodotto non presenta rischi inaccettabili, se
 necessario applicando opportune misure correttive.
+Dazomet
+
+Tetraidro-3,5-dimetil1,3,5-tiadiazina -2-tione
+N. CE: 208-576-7
+N. CAS: 533-74-4
+
+960 g/kg
+
+1° agosto 2012
+
+31 luglio 2022
+
+8
+
 Nell’esaminare la domanda di omologazione di un
 prodotto a norma degli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel prodotto particolare, gli usi o gli scenari di esposizione e i rischi per i
@@ -6963,10 +8208,34 @@ industriali o professionali devono essere utilizzati
 indossando gli opportuni dispositivi di protezione
 individuale, a meno che nella domanda di omologazione per il prodotto non venga dimostrato che i rischi per
 gli utenti industriali o professionali possono essere
+ridotti a livelli accettabili con altri mezzi.
+
+Deltametrina
+
+(S)-alfa-ciano-3- fenossi- 985 g/kg
+benzil (1R,3R)-3-(2,2dibromovinyl)-2,2- dimetilciclopropano carbossilato
+N. CAS: 52918-63-5
+
+1° ottobre 2013
+
+30 settembre
+2023
+
+18
+
+Nell’esaminare la domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel particolare
+prodotto, gli usi o gli scenari di esposizione e i rischi
+per i gruppi di persone e le matrici ambientali che non
+sono stati esaminati in maniera rappresentativa
+nell’ambito della valutazione dei rischi effettuata
+
+116
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
@@ -6985,25 +8254,6 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-ridotti a livelli accettabili con altri mezzi.
-Deltametrina
-
-(S)-alfa-ciano-3- fenossi- 985 g/kg
-benzil (1R,3R)-3-(2,2dibromovinyl)-2,2- dimetilciclopropano carbossilato
-N. CAS: 52918-63-5
-N. CE: 258-256-6
-
-1° ottobre 2013
-
-30 settembre 202318
-
-Nell’esaminare la domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel particolare
-prodotto, gli usi o gli scenari di esposizione e i rischi
-per i gruppi di persone e le matrici ambientali che non
-sono stati esaminati in maniera rappresentativa
-nell’ambito della valutazione dei rischi effettuata
 dall’UE. Non sono omologati prodotti per il trattamento di interni che determinino emissioni verso gli
 impianti di depurazione tali da rappresentare un rischio
 inaccettabile secondo la valutazione del rischio a
@@ -7012,17 +8262,28 @@ che dimostrino che il prodotto può soddisfare i requisiti
 degli articoli 11 e 17 OBioc, se necessario applicando
 opportune misure di riduzione del rischio.
 
+N. CE: 258-256-6
+
 Diclofluanide
 
 N-(Diclorofluorometiltio)-N’,N’-dimetilNfenilsulfamide
 N. CE: 214-118-7
 N. CAS: 1085-98-9
 
+Difenacum
+
+3-(3-bifenil-4- il-1,2,3,4- 960 g/kg
+tetraidro-1-naftyl)-4idrossicumarina
+N. CE: 259-978-4
+N. CAS: 56073-07-5
+
+117
+
+> 96 % p/p
+
 1° marzo 2009
 
-28 febbraio 2019
-
-8
+28 febbraio 2019 8
 
 L’omologazione è soggetta alle seguenti condizioni:
 1. i prodotti omologati per uso industriale o professionale devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale;
@@ -7035,24 +8296,30 @@ essere conservato su ripiani rigidi impermeabili al
 fine di evitare lo scolo diretto del prodotto nel suolo, e che gli scoli devono essere raccolti a fini di
 riutilizzo o smaltimento.
 
-100
+1° aprile 2010
 
-> 96 % p/p
+30 giugno 2018
+
+L’omologazione è soggetta alle seguenti condizioni:
+1. la concentrazione nominale del principio attivo nei
+prodotti non deve eccedere 75 mg/kg e sono omologati solo prodotti pronti all’uso;
+2. i prodotti devono contenere un agente repulsivo e,
+se del caso, un colorante;
+3. i prodotti non devono essere utilizzati come polvere
+tracciante;
+4. l’esposizione primaria e secondaria per le persone,
+gli animali non bersaglio e l’ambiente devono
+
+14
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
-
-Difenacum
-
-Difetialone
-
-101
 
 Grado minimo di
 purezza del principio
@@ -7066,41 +8333,24 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-3-(3-bifenil-4- il-1,2,3,4- 960 g/kg
-tetraidro-1-naftyl)-4idrossicumarina
-N. CE: 259-978-4
-N. CAS: 56073-07-5
-
-1° aprile 2010
-
-30 giugno 2018
-
-14
+essere ridotte al minimo studiando e adottando tutte
+le misure di riduzione del rischio opportune e disponibili. Tali misure comprendono tra l’altro la
+destinazione ad uso esclusivamente professionale,
+stabilendo un limite massimo per le dimensioni dell’imballaggio e introducendo l’obbligo di utilizzare
+scatole per esche a chiusura protetta e resistenti alle
+manomissioni.
+Difetialone
 
 976 g/kg
-3-[3-(4’-bromo[1,1’bifenil]-4-il)-1,2,3,4-tetraidro-1-naftil]-4-idrossi-2H1-benzotiopiran-2-one
+3-[3-(4’-bromo[1,1’bifenil]-4-il)-1,2,3,4-tetraidro-1-naftil]-4-idrossi2H-1-benzotiopiran-2-one
 N. CE: n.a.
 N. CAS: 104653-34-1
 
 1° novembre
 2009
 
-30 giugno 2018
-
 14
 
-L’omologazione è soggetta alle seguenti condizioni:
-1. la concentrazione nominale del principio attivo nei
-prodotti non deve eccedere 75 mg/kg e sono omologati solo prodotti pronti all’uso;
-2. i prodotti devono contenere un agente repulsivo e,
-se del caso, un colorante;
-3. i prodotti non devono essere utilizzati come polvere
-tracciante;
-4. l’esposizione primaria e secondaria per le persone,
-gli animali non bersaglio e l’ambiente devono essere ridotte al minimo studiando e adottando tutte le
-misure di riduzione del rischio opportune e disponibili. Tali misure comprendono tra l’altro la destinazione ad uso esclusivamente professionale, stabilendo un limite massimo per le dimensioni dell’imballaggio e introducendo l’obbligo di utilizzare
-scatole per esche a chiusura protetta e resistenti alle
-manomissioni.
 L’omologazione è soggetta alle seguenti condizioni:
 1. la concentrazione nominale del principio attivo nei
 prodotti non deve eccedere lo 0,0025 % p/p e sono
@@ -7112,35 +8362,43 @@ tracciante;
 4. l’esposizione primaria e secondaria per l’uomo, gli
 animali non bersaglio e l’ambiente devono essere
 ridotte al minimo studiando e adottando tutte le misure di riduzione del rischio opportune e disponibili. Tali misure comprendono in particolare la destinazione a uso esclusivamente professionale del
-
-813.12
-
-Prodotti chimici
-
-Nome comune
+prodotto, la definizione della dimensione massima
+per l’imballaggio e l’obbligo di utilizzare scatole
+per esche sigillate e sicure.
 
 Diflubenzuron
-
-232
-233
-
-102
-
-Denominazione IUPAC
-Numeri di identificazione
 
 1-(4-clorofenil)-3-(2,6difluorobenzoil) urea
 N. CE: 252-529-3
 N. CAS: 35367-38-5
 
-RS 817.021.23
-RS 916.307.1
+1° febbraio 2015 31 gennaio 2025 18
+
+Nell’ambito della valutazione a livello dell’UE non
+sono stati considerati tutti gli utilizzi e gli scenari di
+esposizione. Alcuni usi e scenari di esposizione, come
+l’uso all’aria aperta, l’uso da parte di non professionisti
+e l’esposizione di bestiame sono stati esclusi.
+Nell’esaminare la domanda di omologazione di un
+
+118
+
+960 g/kg
+
+30 giugno 2018
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
 
 Grado minimo di
 purezza del principio
 attivo
-
-960 g/kg
 
 Data di iscrizione
 
@@ -7150,17 +8408,6 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° febbraio 2015 31 gennaio 2025 18
-
-prodotto, la definizione della dimensione massima
-per l’imballaggio e l’obbligo di utilizzare scatole
-per esche sigillate e sicure.
-Nell’ambito della valutazione a livello dell’UE non
-sono stati considerati tutti gli utilizzi e gli scenari di
-esposizione. Alcuni usi e scenari di esposizione, come
-l’uso all’aria aperta, l’uso da parte di non professionisti
-e l’esposizione di bestiame sono stati esclusi.
-Nell’esaminare la domanda di omologazione di un
 prodotto a norma degli articoli 11 e 17 OBioc, gli SV
 valutano, se pertinente per quel particolare prodotto, gli
 usi o gli scenari di esposizione e i rischi per i gruppi di
@@ -7171,7 +8418,7 @@ prodotti contenenti diflubenzuron che possono lasciare
 residui negli alimenti o nei mangimi, gli SV devono
 verificare la necessità di fissare nuove concentrazioni
 massime o nuovi valori massimi o di modificare quelli
-esistenti in conformità all’OSoE232 o all’OLAlA233,
+esistenti in conformità all’OSoE235 o all’OLAlA236,
 prestando particolare attenzione al metabolita genotossico 4-cloroanilina (PCA) in vivo, nonché adottare le
 opportune misure di riduzione dei rischi intese a
 garantire che le concentrazioni massime o i valori
@@ -7180,37 +8427,35 @@ L’omologazione è soggetta alle seguenti condizioni, a
 meno che nella domanda di omologazione del prodotto
 non si possa dimostrare che i rischi per gli ecosistemi
 acquatici e terrestri possono essere ridotti a livelli
+accettabili:
+1. gli utenti professionali devono indossare gli opportuni dispositivi di protezione individuale;
+2. le informazioni relative al prodotto devono specificare che quest’ultimo, prima dell’applicazione sui
+seminativi, deve essere utilizzato unicamente su
+concime secco che sia stato sottoposto a un compostaggio aerobico completo a opera di professionisti
+del settore;
+
+235
+236
+
+119
+
+RS 817.021.23
+RS 916.307.1
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
 
-Dinotefuran
-
-234
-
-103
-
 Denominazione IUPAC
 Numeri di identificazione
-
-(RS)-1-metil-2-nitro-3(tetraidro-3furilmetil)guanidina
-N. CE: n. d.
-N. CAS: 165252-70-0
 
 Grado minimo di
 purezza del principio
 attivo
 
-991 g/kg
-
-Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-
 Data di iscrizione
-
-1° giugno 2015
 
 Scadenza
 dell’iscrizione
@@ -7218,18 +8463,28 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-31 maggio 2022 18
-
-accettabili:
-1. gli utenti professionali devono indossare gli opportuni dispositivi di protezione individuale,
-2. le informazioni relative al prodotto devono specificare che quest’ultimo, prima dell’applicazione sui
-seminativi, deve essere utilizzato unicamente su
-concime secco che sia stato sottoposto a un compostaggio aerobico completo a opera di professionisti
-del settore,
 3. i prodotti non devono essere utilizzati nei sistemi
 idrici.
+Dinotefuran
+
+237
+
+120
+
+(RS)-1-metil-2-nitro-3(tetraidro-3furilmetil)guanidina
+N. CE: n. d.
+N. CAS: 165252-70-0
+
+991 g/kg
+
+Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
+
+1° giugno 2015
+
+31 maggio 2022 18
+
 Il dinotefuran è considerato un candidato alla sostituzione ai sensi dell’articolo 10, paragrafo 1, lettera d del
-regolamento (UE) n. 528/2012234. La valutazione del
+regolamento (UE) n. 528/2012237. La valutazione del
 prodotto deve prestare particolare attenzione alle
 esposizioni, ai rischi e all’efficacia attribuiti a eventuali
 usi contemplati dalla domanda di omologazione ma
@@ -7244,12 +8499,9 @@ i prodotti sono usati indossando gli opportuni dispositivi di protezione individ
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
 
 Data di iscrizione
 
@@ -7262,10 +8514,7 @@ prodotto
 Diossido di
 Diossido di silicio
 800 g/kg
-silicio amorfo
-N.
-CE:
-231-545-4
+silicio amorfo N. CE: 231-545-4
 sintetico (nano)
 N. CAS: 112926-00-8
 La presente approvazione
@@ -7289,66 +8538,49 @@ alle esposizioni, ai rischi e all’efficacia attribuiti a
 eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
 dei rischi, a livello dell’UE, del principio attivo.
 
-Estratto di
-margosa
+Esaflumuron
 
-1° maggio 2014
+1° aprile 2017
 
-30 aprile 2024
+31 marzo 2022
 
 18
 
-Nell’esaminare la domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel particolare prodotto, gli usi o gli scenari di esposizione e i rischi per i
-gruppi di persone e le matrici ambientali che non sono
-stati esaminati in maniera rappresentativa nell’ambito
-della valutazione dei rischi effettuata dall’UE.
+L’esaflumuron è considerato un candidato alla sostituzione in conformità dell’articolo 10 paragrafo 1 lettere a) e d) del regolamento (UE) n. 528/2012.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, del principio
+attivo. Inoltre, conformemente all’allegato VI punto 10
+del regolamento (UE) n. 528/2012 nel valutare il
+prodotto occorre anche esaminare se le condizioni
+dell’articolo 5 paragrafo 2 del regolamento (UE)
+n. 528/2012 possono essere rispettate.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. i prodotti possono essere autorizzati per l’impiego
+nella Svizzera solo qualora sia soddisfatta almeno
+una delle condizioni di cui all’articolo 5 paragrafo 2
+del regolamento (UE) n. 528/2012;
 
-Nomenclatura IUPAC:
-n. a.
+121
+
+Denominazione IUPAC
+Numeri di identificazione
 
 Grado minimo di
 purezza del principio
 attivo
 
-1 000 g/kg
-
-N. CAS: 84696-25-3
-N. CE: 283-644-7
-Descrizione: estratto di
-margosa ricavato dai semi
-dell’Azadirachta indica
-mediante acqua e un
-successivo trattamento con
-solventi organici.
-Etil butil acetilamino propionato
-
-104
-
-N-acetil-N-butil-β- alani- 990 g/kg
-nato di etile
-N. CE: 257-835-0
-N. CAS: 52304-36-6
-
-Gli SV si assicurano che le omologazioni siano subordinate a misure adeguate di riduzione dei rischi per la
-protezione delle acque di superficie, i sedimenti e gli
-artropodi non bersaglio.
-1° novembre
-2015
-
-31 ottobre 2025
-
-19
-
-La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
-eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
-dei rischi, a livello dell’UE, del principio attivo.
-L’omologazione è soggetta alle seguenti condizioni:
+1-[3,5-dicloro-4984 g/kg
+(1,1,2,2-tetrafluoroetossi)f
+enil]-3-(2,6- difluorobenzoil)urea N. CE: 401-4001
+N. CAS: 86479-06-3
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
 
@@ -7367,24 +8599,112 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-l’esposizione primaria degli esseri umani al prodotto è
-ridotta al minimo studiando e adottando misure idonee
-di riduzione del rischio, tra cui rientrano eventuali
-istruzioni relative alla quantità di prodotto da applicare
-sulla pelle umana e alla frequenza delle applicazioni.
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale;
+3. poiché l’esaflumuron è considerato molto persistente, molto bioaccumulabile e tossico, l’esposizione
+degli animali non bersaglio e dell’ambiente dovrebbe essere ridotta al minimo tenendo presente e
+applicando tutte le opportune misure di attenuazione del rischio. Ciò include la restrizione al solo uso
+professionale e l’obbligo di utilizzare contenitori
+per esche protetti.
+L’immissione sul mercato degli articoli trattati è
+subordinata alla condizione seguente:
+il responsabile dell’immissione sul mercato di un
+articolo che è stato trattato con esaflumuron o che
+contiene tale sostanza garantisce che l’etichetta comunichi le informazioni elencate all’articolo 58 paragrafo
+3 secondo comma del regolamento (UE) n. 528/2012.
+Estratto di
+margosa
+
+Nomenclatura IUPAC:
+n. a.
+N. CAS: 84696-25-3
+N. CE: 283-644-7
+Descrizione: estratto di
+margosa ricavato dai semi
+dell’Azadirachta indica
+mediante acqua e un
+successivo trattamento con
+solventi organici.
+
+122
+
+1 000 g/kg
+
+1° maggio 2014
+
+30 aprile 2024
+
+18
+
+Nell’esaminare la domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel particolare prodotto, gli usi o gli scenari di esposizione e i rischi per i
+gruppi di persone e le matrici ambientali che non sono
+stati esaminati in maniera rappresentativa nell’ambito
+della valutazione dei rischi effettuata dall’UE.
+Gli SV si assicurano che le omologazioni siano subordinate a misure adeguate di riduzione dei rischi per la
+protezione delle acque di superficie, i sedimenti e gli
+artropodi non bersaglio.
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Etil butil acetilamino propionato
+
 Etofenprox
 
-105
+123
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+N-acetil-N-butil-β- alani- 990 g/kg
+nato di etile
+N. CE: 257-835-0
+N. CAS: 52304-36-6
+
+1° novembre
+2015
+
+31 ottobre 2025
+
+19
+
+La valutazione del prodotto presta particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione dei rischi, a livello dell’UE, del principio
+attivo. L’omologazione è soggetta alle seguenti
+condizioni: l’esposizione primaria degli esseri umani al
+prodotto è ridotta al minimo studiando e adottando
+misure idonee di riduzione del rischio, tra cui rientrano
+eventuali istruzioni relative alla quantità di prodotto da
+applicare sulla pelle umana e alla frequenza delle
+applicazioni.
 
 3-fenossibenzil-2-(4etossifenil)-2-metilpropiletere
 N. CE: 407-980-2
 N. CAS: 80844-07-1
 
-970 g/kg
-
-1° febbraio 2010 31 gennaio 2020
-
-8
+1° febbraio 2010 31 gennaio 2020 8
 
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
@@ -7402,12 +8722,10 @@ rischi a livelli accettabili.
 L’omologazione è soggetta alle seguenti condizioni:
 1. in considerazione del rischio rilevato per gli utilizzatori, i prodotti possono essere utilizzati tutto
 l’anno solo se sono forniti dati relativi
-all’assorbimento cutaneo che dimostrino l’assenza
-di rischi inaccettabili derivanti dall’esposizione
-cronica;
-2. i prodotti destinati all’uso industriale devono essere
-utilizzati con gli opportuni dispositivi di protezione
-individuali.
+all’assorbimento cutaneo che dimostrino
+l’assenza di rischi inaccettabili derivanti
+
+970 g/kg
 
 813.12
 
@@ -7417,12 +8735,6 @@ Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
-
-Etofenprox
-
-Fenoxicarb
-
-106
 
 Grado minimo di
 purezza del principio
@@ -7436,6 +8748,14 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+dall’esposizione cronica;
+2. i prodotti destinati all’uso industriale devono essere
+utilizzati con gli opportuni dispositivi di protezione
+individuali.
+Etofenprox
+
+124
+
 3-fenossibenzil-2-(4970 g/kg
 etossifenil)-2- metilpropiletere
 N. CE: 407-980-2
@@ -7446,15 +8766,6 @@ N. CAS: 80844-07-1
 30 giugno 2025
 
 18
-
-[2-(4- fenossifenossi)
-etil]carbammato di etile
-N. CE: 276-696-7
-N. CAS: 72490-01-8
-
-1° febbraio 2013 31 gennaio 2023 8
-
-960 g/kg
 
 L’etofenprox è considerato un candidato alla sostituzione in conformità dell’articolo 10, paragrafo 1, del
 regolamento (UE) n. 528/2012. La valutazione del
@@ -7476,6 +8787,33 @@ necessità di fissare nuove concentrazioni massime o
 nuovi valori massimi o di modificare quelli esistenti
 in conformità all’OSoE o all’OLALA, nonché adottare le opportune misure di riduzione dei rischi intese a garantire che le concentrazioni massime o i
 valori massimi applicabili non siano superati.
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Fenoxicarb
+
+[2-(4- fenossifenossi)
+etil]carbammato di etile
+N. CE: 276-696-7
+N. CAS: 72490-01-8
+
+960 g/kg
+
+1° febbraio 2013 31 gennaio 2023 8
+
 Nell’esaminare la domanda di omologazione di un
 prodotto a norma degli articoli 11 e 17 OBioc, gli SV
 valutano, se pertinente per quel particolare prodotto, gli
@@ -7485,32 +8823,38 @@ esaminati in maniera rappresentativa nell’ambito della
 valutazione dei rischi effettuata dall’UE.
 L’omologazione è soggetta alle seguenti condizioni:
 1. devono essere prese idonee misure di riduzione del
-
-813.12
-
-O sui biocidi
-
-Nome comune
+rischio per proteggere la matrice suolo e la matrice
+acqua. In particolare, le etichette e, se del caso, le
+schede di sicurezza relative ai prodotti omologati
+specificano che, dopo il trattamento, il legno deve
+essere conservato in un luogo riparato o su sostegni
+rigidi impermeabili al coperto, al fine di evitare lo
+scolo diretto di residui sul suolo o nelle acque, e gli
+eventuali scoli devono essere raccolti ai fini del loro riutilizzo o smaltimento;
+2. non possono essere omologati prodotti per il
+trattamento del legno destinato a costruzioni
+all’aperto sovrastanti l’acqua o ad essa vicine, a
+meno che non vengano forniti dati che dimostrino
+che il prodotto soddisferà i requisiti degli articoli 11
+e 17 OBioc, se necessario applicando opportune
+misure di riduzione del rischio.
 
 Fenpropimorf
 
-107
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-930 g/kg
-(+/-)-cis-4-[3-(p-terzbutilfenil)-2-metilpropil]2,6-dimetilmorfolina
+(+/-)-cis-4-[3-(p-terz930 g/kg
+butilfenil)-2-metilpropil]2,6-dimetilmorfolina
 N. CE: 266-719-9
 N. CAS: 67564-91-4
 
-Data di iscrizione
-
 1° luglio 2011
+
+Nell’esaminare la domanda di omologazione di un
+prodotto secondo gli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti
+al prodotto, nonché l’uso o gli scenari di esposizione
+che non sono stati esaminati in maniera rappresentativa
+
+125
 
 Scadenza
 dell’iscrizione
@@ -7522,41 +8866,54 @@ prodotto
 
 8
 
-rischio per proteggere la matrice suolo e la matrice
-acqua. In particolare, le etichette e, se del caso, le
-schede di sicurezza relative ai prodotti omologati
-specificano che, dopo il trattamento, il legno deve
-essere conservato in un luogo riparato o su sostegni
-rigidi impermeabili al coperto, al fine di evitare lo
-scolo diretto di residui sul suolo o nelle acque, e gli
-eventuali scoli devono essere raccolti ai fini del loro riutilizzo o smaltimento,
-2. non possono essere omologati prodotti per il
-trattamento del legno destinato a costruzioni
-all’aperto sovrastanti l’acqua o ad essa vicine, a
-meno che non vengano forniti dati che dimostrino
-che il prodotto soddisferà i requisiti degli articoli 11
-e 17 OBioc, se necessario applicando opportune
-misure di riduzione del rischio.
-Nell’esaminare la domanda di omologazione di un
-prodotto secondo gli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti
-al prodotto, nonché l’uso o gli scenari di esposizione
-che non sono stati esaminati in maniera rappresentativa
-nell’ambito della valutazione dei rischi effettuata dalla
-UE.
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+nell’ambito della valutazione dei rischi effettuata
+dalla UE.
 Nel rilasciare l’omologazione per il prodotto, gli SV
 valutano i rischi e successivamente assicurano che
 siano prese opportune misure o che siano imposte
 condizioni specifiche per ridurre i rischi rilevati.
 L’omologazione del prodotto può essere concessa solo
 se nella domanda si dimostra che è possibile ridurre i
-rischi a livelli accettabili. L’omologazione è soggetta
-alle seguenti condizioni:
-1. alla luce delle constatazioni fatte durante la valuta-
+rischi a livelli accettabili.
+L’omologazione è soggetta alle seguenti condizioni:
+1. alla luce delle constatazioni fatte durante la valutazione del rischio, i prodotti omologati per uso industriale devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a
+meno che la domanda di omologazione non
+dimostri che è possibile ridurre a un livello accettabile, con altri mezzi, i rischi per gli utilizzatori
+industriali;
+2. in considerazione dei rischi rilevati a carico della
+matrice suolo e della matrice acqua, occorre prendere opportune misure di riduzione del rischio al
+fine di tutelare dette matrici. In particolare, le etichette o le schede di dati di sicurezza relative ai
+prodotti omologati per uso industriale specificano
+che, dopo il trattamento, il legno deve essere conservato in un luogo riparato o su ripiani rigidi impermeabili al fine di evitare lo scolo diretto del prodotto nel suolo o nelle acque, e che gli eventuali
+scoli devono essere raccolti a fini di riutilizzo o
+smaltimento.
+
+126
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
@@ -7589,29 +8946,8 @@ N. CAS: 120068-37-3
 30 settembre
 2023
 
-Flocoumafen
-
-955 g/kg
-4-idrossi-3[(1RS,3RS;1RS,3RS)1,2,3,4-tetraidro-3-[4-(4-
-
-1° ottobre 2011
-
-30 settembre 201614
-
-108
-
 18
 
-zione del rischio, i prodotti omologati per uso industriale devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno che la domanda di omologazione non dimostri
-che è possibile ridurre a un livello accettabile, con
-altri mezzi, i rischi per gli utilizzatori industriali;
-2. in considerazione dei rischi rilevati a carico della
-matrice suolo e della matrice acqua, occorre prendere opportune misure di riduzione del rischio al
-fine di tutelare dette matrici. In particolare, le etichette o le schede di dati di sicurezza relative ai
-prodotti omologati per uso industriale specificano
-che, dopo il trattamento, il legno deve essere conservato in un luogo riparato o su ripiani rigidi impermeabili al fine di evitare lo scolo diretto del prodotto nel suolo o nelle acque, e che gli eventuali
-scoli devono essere raccolti a fini di riutilizzo o
-smaltimento.
 Nella valutazione del rischio a livello unionale sono
 stati presi in considerazione soltanto gli utilizzi in
 luoghi interni normalmente inaccessibili, dopo
@@ -7622,9 +8958,95 @@ devono valutare, se pertinente per quel particolare prodotto, gli usi o gli scen
 gruppi di persone e le matrici ambientali che non sono
 stati esaminati in maniera rappresentativa nell’ambito
 della valutazione dei rischi effettuata dall’UE.
+
+Flocoumafen
+
+4-idrossi-3955 g/kg
+[(1RS,3RS;1RS,3RS)1,2,3,4-tetraidro-3-[4-(4trifluorometilbenzilossi)fenil]-1naftil]cumarina
+N. CE: 421-960-0
+N. CAS: 90035-08-8
+
+1° ottobre 2011
+
+30 giugno 2018
+
+14
+
 L’omologazione è soggetta alle seguenti condizioni:
 1. la concentrazione nominale del principio attivo nei
-prodotti non deve superare 50 mg/kg e sono omo-
+prodotti non deve superare 50 mg/kg e sono omologati solo prodotti pronti all’uso;
+2. i prodotti devono contenere un agente repulsivo e,
+se del caso, un colorante;
+3. i prodotti non devono essere utilizzati come polvere
+tracciante;
+4. l’esposizione primaria e secondaria per l’uomo, gli
+animali non bersaglio e l’ambiente deve essere
+ridotta al minimo studiando e adottando tutte le misure di riduzione del rischio idonee e disponibili.
+Tali misure comprendono in particolare la destinazione a uso esclusivamente professionale, la definizione di un limite massimo per le dimensioni
+dell’imballaggio e l’obbligo di utilizzare scatole per
+esche a chiusura protetta e resistenti alle manomissioni.
+
+127
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Flufenoxuron
+
+960 g/kg
+1-[4-(2-chloro-alpha,
+alpha,alpha- trifluoro-paratolyloxy)-2- fluorophenyl]3-(2,6difluorobenzoyl)urea
+N. CE: 417-680-3
+N. CAS: 101463-69-8
+
+128
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+1° febbraio 2014 31 gennaio 2017 8
+
+Prima della sua iscrizione nel presente allegato, il
+flufenoxuron è oggetto di una valutazione comparativa
+del rischio.
+La valutazione del rischio effettuata dall’UE riguarda il
+trattamento del legno non destinato all’uso in locali di
+stabulazione per animali né a entrare in contatto con
+alimenti o mangimi. I prodotti non sono omologati per
+gli usi o gli scenari di esposizione non adeguatamente
+esaminati nella valutazione del rischio effettuata
+dall’UE.
+L’omologazione è soggetta alle seguenti condizioni:
+1. i prodotti sono utilizzati solo per il trattamento di
+legno destinato all’uso in interni;
+2. per i prodotti omologati per usi industriali e/o
+professionali devono essere definite procedure operative sicure e i prodotti devono essere utilizzati
+indossando gli opportuni dispositivi di protezione
+individuale, a meno che nella relativa domanda di
+omologazione non si dimostri che i rischi per gli
+utenti industriali o professionali possono essere ridotti a livelli accettabili con altri mezzi;
+3. devono essere prese idonee misure di riduzione del
+rischio per proteggere la matrice suolo e la matrice
+acqua. In particolare, le etichette e, se del caso, le
+schede di sicurezza relative ai prodotti omologati
+specificano che, dopo il trattamento, il legno deve
+essere conservato in un luogo riparato e/o su sostegni rigidi impermeabili, al fine di evitare lo scolo
+diretto di residui sul suolo o nelle acque, e gli eventuali scoli devono essere raccolti ai fini del loro riutilizzo o smaltimento.
 
 813.12
 
@@ -7641,56 +9063,71 @@ attivo
 
 Data di iscrizione
 
+Fluoruro di
+solforile
+
+difluoruro di solforile
+N. CE: 220-281-5
+N. CAS: 2699-79-8
+
+> 994 g/kg
+
+1° gennaio 2009 31 dicembre
+2018
+
+8
+
+L’omologazione è soggetta alle seguenti condizioni:
+1. il prodotto è venduto unicamente a professionisti
+appositamente formati e può essere utilizzato solo
+da questi ultimi;
+2. sono previste misure opportune per ridurre i rischi
+per gli operatori e le persone presenti nelle vicinanze;
+3. sono monitorate le concentrazioni di fluoruro di
+solforile negli strati superiori della troposfera;
+4. i titolari dell’omologazione devono trasmettere le
+relazioni sul monitoraggio di cui al punto 3 all’ON
+per i prodotti chimici ogni 5 anni, a decorrere dal 1°
+gennaio 2009.
+
+Fluoruro di
+solforile
+
+difluoruro di solforile
+N. CE: 220-281-5
+N. CAS: 2699-79-8
+
+994 g/kg
+
+1° luglio 2011
+
+18
+
+L’omologazione è soggetta alle seguenti condizioni:
+1. il prodotto è venduto unicamente a professionisti
+appositamente formati e può essere utilizzato solo
+da questi ultimi;
+2. devono essere prese opportune misure per proteggere i fumigatori e le persone presenti nelle vicinanze durante la fumigazione e il rilascio del gas in
+edifici o altri spazi recintati sottoposti al trattamento;
+3. le etichette o le schede di dati di sicurezza relative
+ai prodotti specificano che, prima della fumigazione
+di un’area recintata, occorre togliere ogni genere
+alimentare;
+4. sono monitorate le concentrazioni di fluoruro di
+solforile negli strati superiori della troposfera;
+5. gli SV provvedono a che i titolari delle omologazioni trasmettano direttamente agli SV, ogni 5 anni,
+e per la prima volta al più tardi 5 anni dopo
+l’ottenimento dell’omologazione, una relazione sul
+
+129
+
 Scadenza
 dell’iscrizione
 
+30 giugno 2021
+
 Tipo di Disposizioni specifiche
 prodotto
-
-trifluorometilbenzilossi)fenil]-1naftil]cumarina
-N. CE: 421-960-0
-N. CAS: 90035-08-8
-
-Flufenoxuron
-
-109
-
-960 g/kg
-1-[4-(2-chloro-alpha,
-alpha,alpha- trifluoro-paratolyloxy)-2- fluorophenyl]3-(2,6difluorobenzoyl)urea
-N. CE: 417-680-3
-N. CAS: 101463-69-8
-
-1° febbraio 2014 31 gennaio 2017 8
-
-logati solo prodotti pronti all’uso;
-2. i prodotti devono contenere un agente repulsivo e,
-se del caso, un colorante;
-3. i prodotti non devono essere utilizzati come polvere
-tracciante;
-4. l’esposizione primaria e secondaria per l’uomo, gli
-animali non bersaglio e l’ambiente deve essere
-ridotta al minimo studiando e adottando tutte le misure di riduzione del rischio idonee e disponibili.
-Tali misure comprendono in particolare la destinazione a uso esclusivamente professionale, la definizione di un limite massimo per le dimensioni
-dell’imballaggio e l’obbligo di utilizzare scatole per
-esche a chiusura protetta e resistenti alle manomissioni.
-Prima della sua iscrizione nel presente allegato, il
-flufenoxuron è oggetto di una valutazione comparativa
-del rischio.
-La valutazione del rischio effettuata dall’UE riguarda il
-trattamento del legno non destinato all’uso in locali di
-stabulazione per animali né a entrare in contatto con
-alimenti o mangimi. I prodotti non sono omologati per
-gli usi o gli scenari di esposizione non adeguatamente
-esaminati nella valutazione del rischio effettuata
-dall’UE.
-L’omologazione è soggetta alle seguenti condizioni:
-1. i prodotti sono utilizzati solo per il trattamento di
-legno destinato all’uso in interni,
-2. per i prodotti omologati per usi industriali e/o
-professionali devono essere definite procedure operative sicure e i prodotti devono essere utilizzati
-indossando gli opportuni dispositivi di protezione
-individuale, a meno che nella relativa domanda di
 
 813.12
 
@@ -7713,70 +9150,54 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-Fluoruro di
-solforile
+monitoraggio di cui al punto 4. Il limite di rivelabilità per l’analisi è di almeno 0,5 ppt (pari a 2,1 ng di
+fluoruro di solforile/m3 di troposfera).
+Folpet
 
-difluoruro di solforile
-N. CE: 220-281-5
-N. CAS: 2699-79-8
+130
 
-> 994 g/kg
+N-(triclorometiltio)
+ftalimmide
+N. CE: 205-088-6
+N. CAS: 133-07-3
 
-1° gennaio 2009 31 dicembre 2018 8
+940 g/kg
 
-Fluoruro di
-solforile
+1° gennaio 2016 31 dicembre
+2025
 
-difluoruro di solforile
-N. CE: 220-281-5
-N. CAS: 2699-79-8
+6
 
-994 g/kg
-
-1° luglio 2011
-
-110
-
-30 giugno 2021
-
-18
-
-omologazione non si dimostri che i rischi per gli
-utenti industriali o professionali possono essere ridotti a livelli accettabili con altri mezzi,
-3. devono essere prese idonee misure di riduzione del
-rischio per proteggere la matrice suolo e la matrice
-acqua. In particolare, le etichette e, se del caso, le
-schede di sicurezza relative ai prodotti omologati
-specificano che, dopo il trattamento, il legno deve
-essere conservato in un luogo riparato e/o su sostegni rigidi impermeabili, al fine di evitare lo scolo
-diretto di residui sul suolo o nelle acque, e gli eventuali scoli devono essere raccolti ai fini del loro riutilizzo o smaltimento.
-L’omologazione è soggetta alle seguenti condizioni:
-1. il prodotto è venduto unicamente a professionisti
-appositamente formati e può essere utilizzato solo
-da questi ultimi;
-2. sono previste misure opportune per ridurre i rischi
-per gli operatori e le persone presenti nelle vicinanze;
-3. sono monitorate le concentrazioni di fluoruro di
-solforile negli strati superiori della troposfera;
-4. i titolari dell’omologazione devono trasmettere le
-relazioni sul monitoraggio di cui al punto 3 all’ON
-per i prodotti chimici ogni 5 anni, a decorrere dal 1°
-gennaio 2009.
-L’omologazione è soggetta alle seguenti condizioni:
-1. il prodotto è venduto unicamente a professionisti
-appositamente formati e può essere utilizzato solo
-da questi ultimi;
-2. devono essere prese opportune misure per proteggere i fumigatori e le persone presenti nelle vici-
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+autorizzazione ma non presi in considerazione nella
+valutazione del rischio, a livello dellʼUE, relativa al
+principio attivo.
+Le omologazioni relative ai biocidi sono soggette alle
+seguenti condizioni:
+1. per gli utilizzatori industriali sono stabilite procedure operative sicure e misure organizzative idonee.
+Qualora l’esposizione non possa essere ridotta a
+livelli accettabili con altri mezzi, i prodotti sono
+usati indossando gli opportuni dispositivi di protezione individuale;
+2. considerati i rischi per il comparto suolo, le etichette e, se disponibili, le schede di dati di sicurezza
+indicano che è necessario adottare misure atte a
+proteggere il suolo durante l’applicazione
+all’esterno delle miscele preservate, per prevenire le
+perdite e minimizzare le emissioni nell’ambiente, a
+meno che non venga dimostrato che i rischi possono essere ridotti a livelli accettabili con altri mezzi;
+3. considerati i rischi per il comparto suolo, i prodotti
+non possono essere autorizzati per la preservazione
+di miscele destinate a essere applicate all’esterno
+mediante polverizzazione, a meno che non venga
+dimostrato che i rischi possono essere ridotti a livelli accettabili.
+L’immissione sul mercato degli articoli trattati è
 
 813.12
 
 O sui biocidi
 
 Nome comune
-
-Folpet
-
-111
 
 Denominazione IUPAC
 Numeri di identificazione
@@ -7785,40 +9206,37 @@ Grado minimo di
 purezza del principio
 attivo
 
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+subordinata alla condizione seguente:
+il responsabile dell’immissione sul mercato di un
+articolo trattato con folpet o contenente tale prodotto
+garantisce che l’etichetta comunichi le informazioni
+elencate all’articolo 58 paragrafo 3 secondo comma del
+regolamento (UE) n. 528/2012.
+Folpet
+
+131
+
 N940 g/kg
 (triclorometiltio)ftalimmid
 e
 N. CE: 205-088-6
 N. CAS: 133-07-3
 
-Data di iscrizione
-
 1° ottobre 2016
-
-Scadenza
-dell’iscrizione
 
 30 settembre
 2026
 
-Tipo di Disposizioni specifiche
-prodotto
-
 7
 
-nanze durante la fumigazione e il rilascio del gas in
-edifici o altri spazi recintati sottoposti al trattamento;
-3. le etichette o le schede di dati di sicurezza relative
-ai prodotti specificano che, prima della fumigazione
-di un’area recintata, occorre togliere ogni genere
-alimentare;
-4. sono monitorate le concentrazioni di fluoruro di
-solforile negli strati superiori della troposfera;
-5. gli SV provvedono a che i titolari delle omologazioni trasmettano direttamente agli SV, ogni 5 anni,
-e per la prima volta al più tardi 5 anni dopo
-l’ottenimento dell’omologazione, una relazione sul
-monitoraggio di cui al punto 4. Il limite di rivelabilità per l’analisi è di almeno 0,5 ppt (pari a 2,1 ng di
-fluoruro di solforile/m3 di troposfera).
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
@@ -7836,46 +9254,6 @@ protezione individuale;
 2. considerati i rischi per il comparto suolo, le
 etichette e, se disponibili, le schede di dati di
 sicurezza indicano che è necessario adottare misure
-
-813.12
-
-Prodotti chimici
-
-Nome comune
-
-Folpet
-
-112
-
-Denominazione IUPAC
-Numeri di identificazione
-
-N-(triclorometiltio)
-ftalimmide
-N. CE: 205-088-6
-N. CAS: 133-07-3
-
-Grado minimo di
-purezza del principio
-attivo
-
-940 g/kg
-
-Data di iscrizione
-
-1° ottobre 2016
-
-Scadenza
-dell’iscrizione
-
-30 settembre
-2026
-
-Tipo di Disposizioni specifiche
-prodotto
-
-9
-
 atte a proteggere il suolo nel corso
 dell’applicazione all’esterno con pennello delle
 miscele con sostanze preservanti per prevenire le
@@ -7885,6 +9263,28 @@ possono essere ridotti a livelli accettabili con altri
 mezzi;
 3. considerati i rischi per il comparto suolo, i prodotti
 non possono essere autorizzati quali sostanze
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 preservanti per miscele destinate a essere applicate
 all’esterno mediante polverizzazione, a meno che
 non venga dimostrato che i rischi possono essere
@@ -7896,6 +9296,24 @@ un articolo trattato con folpet o contenente folpet
 assicura che l’etichetta rechi le informazioni di cui
 nell’articolo 58 paragrafo 3 del regolamento (UE)
 n. 528/2012.
+Folpet
+
+132
+
+N-(triclorometiltio)
+ftalimmide
+N. CE: 205-088-6
+N. CAS: 133-07-3
+
+940 g/kg
+
+1° ottobre 2016
+
+30 settembre
+2026
+
+9
+
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
@@ -7905,8 +9323,17 @@ attivo.
 L’omologazione di biocidi è soggetta alle seguenti
 condizioni:
 per gli utilizzatori industriali sono stabilite procedure
-operative sicure e misure organizzative idonee.
-Qualora l’esposizione non possa essere ridotta a livelli
+operative sicure e misure organizzative idonee. Qualora
+l’esposizione non possa essere ridotta a livelli
+accettabili con altri mezzi, i prodotti sono usati con gli
+opportuni dispositivi di protezione individuale.
+L’immissione sul mercato degli articoli trattati è
+subordinata alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo trattato con folpet o contenente folpet
+garantisce che l’etichetta rechi le informazioni elencate
+nell’articolo 58 paragrafo 3 secondo comma del
+regolamento (UE) n. 528/2012.
 
 813.12
 
@@ -7917,44 +9344,177 @@ Nome comune
 Denominazione IUPAC
 Numeri di identificazione
 
+Grado minimo di
+purezza del principio
+attivo
+
+Formaldeide
+N,N-metilenbismorfolina 92,1 % p/p
+rilasciata dalla N. CE: 227-062-3
+N,NN. CAS: 5625-90-1
+metilenbismorfolina (nel seguito
+«MBM»)
+
+133
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+1° aprile 2017
+
+31 marzo 2022
+
+6
+
+La MBM è considerata candidata alla sostituzione in
+conformità dell’articolo 10 paragrafo 1 lettera a) del
+regolamento (UE) n. 528/2012.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, del principio
+attivo. A norma dell’allegato VI punto 10 del regolamento (UE) n. 528/2012, la valutazione del prodotto
+deve inoltre comprendere una valutazione intesa ad
+accertare se le condizioni di cui all’articolo 5 paragrafo
+2 del regolamento (UE) n. 528/2012 possono essere
+rispettate.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. i prodotti possono essere autorizzati per l’impiego
+nella Svizzera solo qualora sia soddisfatta almeno
+una delle condizioni di cui all’articolo 5 paragrafo 2
+del regolamento (UE) n. 528/2012;
+2. per gli utilizzatori professionali si stabiliscono
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale;
+3. in considerazione dei rischi per gli utilizzatori
+professionali, la miscelazione e il carico di prodotti
+in recipienti di formulazione devono essere automatizzati tranne qualora si possa dimostrare che la potenziale esposizione della pelle, degli occhi e delle
+vie respiratorie alla MBM può essere ridotta a livelli accettabili con altri mezzi.
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+L’immissione sul mercato di articoli trattati è soggetta
+alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo trattato con MBM o contenente MBM
+assicura che l’etichetta rechi le informazioni di cui
+all’articolo 58 paragrafo 3 secondo comma del regolamento (UE) n. 528/2012.
+Formaldeide
+N,N-metilenbismorfolina 92,1 % p/p
+rilasciata dalla N. CE: 227-062-3
+N,NN. CAS: 5625-90-1
+metilenbismorfolina (nel seguito
+«MBM»)
+
+134
+
+1° aprile 2017
+
+31 marzo 2022
+
+13
+
+La MBM è considerata candidata alla sostituzione in
+conformità dell’articolo 10 paragrafo 1 lettera a) del
+regolamento (UE) n. 528/2012.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, del principio
+attivo. A norma dell’allegato VI punto 10 del regolamento (UE) n. 528/2012, la valutazione del prodotto
+deve inoltre comprendere una valutazione intesa ad
+accertare se le condizioni di cui all’articolo 5 paragrafo
+2 del regolamento (UE) n. 528/2012 possono essere
+rispettate.
+Le omologazioni di biocidi sono soggette alle seguenti
+condizioni:
+1. i prodotti possono essere autorizzati per l’impiego
+nella Svizzera solo qualora sia soddisfatta almeno
+una delle condizioni di cui all’articolo 5 paragrafo 2
+del regolamento (UE) n. 528/2012;
+2. per gli utilizzatori professionali si stabiliscono
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere
+ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+protezione individuale;
+3. in considerazione dei rischi per gli utilizzatori
+professionali, la miscelazione e il carico di prodotti
+in recipienti di formulazione devono essere automatizzati tranne qualora si possa dimostrare che la potenziale esposizione della pelle, degli occhi e delle
+vie respiratorie alla MBM può essere ridotta a livelli accettabili con altri mezzi.
+L’immissione sul mercato di articoli trattati è soggetta
+alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo trattato con MBM o contenente MBM
+assicura che l’etichetta rechi le informazioni di cui
+all’articolo 58 paragrafo 3 secondo comma del regolamento (UE) n. 528/2012.
 Fosfuro
 Fosfuro d’alluminio
 d’alluminio che N. CE: 244-088-0
 rilascia fosfina
 N. CAS: 20859-73-8
 
-113
-
-Grado minimo di
-purezza del principio
-attivo
+135
 
 830 g/kg
-
-Data di iscrizione
 
 1° settembre
 2011
 
-Scadenza
-dell’iscrizione
-
 31 agosto 2021
-
-Tipo di Disposizioni specifiche
-prodotto
 
 14
 
-accettabili con altri mezzi, i prodotti sono usati con gli
-opportuni dispositivi di protezione individuale.
-L’immissione sul mercato degli articoli trattati è
-subordinata alla seguente condizione:
-la persona responsabile dell’immissione sul mercato di
-un articolo trattato con folpet o contenente folpet
-garantisce che l’etichetta rechi le informazioni elencate
-nell’articolo 58 paragrafo 3 secondo comma del
-regolamento (UE) n. 528/2012.
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 valutano, se pertinente per quel prodotto particolare, gli
@@ -7972,11 +9532,6 @@ L’omologazione è soggetta alle seguenti condizioni:
 1. e forniti unicamente sotto forma di prodotti pronti
 per l’uso a professionisti appositamente formati e
 possono essere utilizzati soltanto da questi ultimi;
-2. in considerazione dei rischi rilevati a carico degli
-operatori, occorre prendere le opportune misure per
-ridurre i rischi. Tali misure comprendono in particolare l’uso degli opportuni dispositivi di protezione individuale e di apparecchi respiratori, l’uso di
-applicatori e la presentazione del prodotto in un
-formato idoneo a mantenere l’esposizione
 
 813.12
 
@@ -7986,6 +9541,118 @@ Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+2. in considerazione dei rischi rilevati a carico degli
+operatori, occorre prendere le opportune misure per
+ridurre i rischi. Tali misure comprendono in particolare l’uso degli opportuni dispositivi di protezione individuale e di apparecchi respiratori, l’uso di
+applicatori e la presentazione del prodotto in un
+formato idoneo a mantenere l’esposizione
+dell’operatore entro un livello accettabile. Per l’uso
+in interni, le misure comprendono anche la protezione degli operatori e dei lavoratori durante la fumigazione, la protezione dei lavoratori al rientro
+(dopo la fumigazione) e la protezione dei presenti
+nelle vicinanze da eventuali fuoriuscite di gas;
+3. per i prodotti contenenti fosfuro di alluminio che
+potrebbero lasciare residui nelle derrate alimentari,
+le etichette o le schede di sicurezza dei prodotti
+omologati devono riportare istruzioni per l’uso, ad
+esempio il rispetto di periodi di attesa, che garantiscano il rispetto delle disposizioni dell’ordinanza
+del 26 giugno 1995238 sulle sostanze estranee e sui
+componenti (OSoE).
+Fosfuro
+Fosfuro d’alluminio
+d’alluminio che N. CE: 244-088-0
+rilascia fosfina
+N. CAS: 20859-73-8
+
+238
+
+136
+
+RS 817.021.23
+
+830 g/kg
+
+1° febbraio 2012 31 gennaio 2022 18
+
+Nell’esaminare la domanda di omologazione di un
+prodotto secondo gli articoli 11 e 17 OBioc, gli SV
+valutano, se pertinente per quel prodotto particolare, gli
+usi o gli scenari di esposizione e i rischi per i gruppi di
+persone e le matrici ambientali che non sono stati
+esaminati in maniera rappresentativa nell’ambito della
+valutazione dei rischi effettuata dall’UE. In particolare,
+se rilevante, gli SV valutano l’uso in ambienti esterni.
+Nel rilasciare l’omologazione per il prodotto, gli SV
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+assicurano che siano svolte adeguate prove sui residui
+per consentire di valutare i rischi per i consumatori e
+che siano prese opportune misure o che siano imposte
+condizioni specifiche per ridurre i rischi rilevati.
+L’omologazione è soggetta alle seguenti condizioni:
+1. e forniti unicamente sotto forma di prodotti pronti
+per l’uso a professionisti appositamente formati e
+possono essere utilizzati soltanto da questi ultimi;
+2. in considerazione dei rischi rilevati a carico degli
+operatori, occorre prendere le opportune misure per
+ridurre i rischi. Tali misure comprendono in particolare l’uso degli opportuni dispositivi di protezione individuale e di apparecchi respiratori, l’uso di
+applicatori e la presentazione del prodotto in un
+formato idoneo a mantenere l’esposizione
+dell’operatore entro un livello accettabile. Per l’uso
+in interni, le misure comprendono anche la protezione degli operatori e dei lavoratori durante la fumigazione, la protezione dei lavoratori al rientro
+(dopo la fumigazione) e la protezione dei presenti
+nelle vicinanze da eventuali fuoriuscite di gas;
+3. per i prodotti contenenti fosfuro di alluminio che
+potrebbero lasciare residui nelle derrate alimentari,
+le etichette o le schede di sicurezza dei prodotti
+omologati devono riportare istruzioni per l’uso, ad
+esempio il rispetto di periodi di attesa, che garantiscano il rispetto delle disposizioni dell’ordinanza
+del 26 giugno 1995239 sulle sostanze estranee e sui
+componenti (OSoE).
+
+239
+
+137
+
+RS 817.021.23
+
+813.12
+
+Prodotti chimici
+
+Nome comune
 
 Grado minimo di
 purezza del principio
@@ -8009,143 +9676,27 @@ N. CAS: 20859-73-8
 
 1° luglio 2015
 
-Fosfuro
-Fosfuro d’alluminio
-d’alluminio che N. CE: 244-088-0
-rilascia fosfina
-N. CAS: 20859-73-8
-
-830 g/kg
-
-1° febbraio 2012 31 gennaio 2022 18
-
-235
-
-114
-
-RS 817.021.23
-
 30 giugno 2025
 
 20
 
-dell’operatore entro un livello accettabile. Per l’uso
-in interni, le misure comprendono anche la protezione degli operatori e dei lavoratori durante la fumigazione, la protezione dei lavoratori al rientro
-(dopo la fumigazione) e la protezione dei presenti
-nelle vicinanze da eventuali fuoriuscite di gas;
-3. per i prodotti contenenti fosfuro di alluminio che
-potrebbero lasciare residui nelle derrate alimentari,
-le etichette o le schede di sicurezza dei prodotti
-omologati devono riportare istruzioni per l’uso, ad
-esempio il rispetto di periodi di attesa, che garantiscano il rispetto delle disposizioni dell’ordinanza
-del 26 giugno 1995235 sulle sostanze estranee e sui
-componenti (OSoE).
 Disposizioni specifiche per la Svizzera: i biocidi del
 tipo di prodotto 20 (prodotti usati per il controllo di
 altri vertebrati) non possono essere omologati in
 Svizzera secondo l’articolo 4, tranne a scopo di ricerca
 e sviluppo e in situazioni eccezionali.
-Nell’esaminare la domanda di omologazione di un
-prodotto secondo gli articoli 11 e 17 OBioc, gli SV
-valutano, se pertinente per quel prodotto particolare, gli
-usi o gli scenari di esposizione e i rischi per i gruppi di
-persone e le matrici ambientali che non sono stati
-esaminati in maniera rappresentativa nell’ambito della
-valutazione dei rischi effettuata dall’UE. In particolare,
-se rilevante, gli SV valutano l’uso in ambienti esterni.
-Nel rilasciare l’omologazione per il prodotto, gli SV
-assicurano che siano svolte adeguate prove sui residui
-
-813.12
-
-O sui biocidi
-
-Nome comune
 
 Fosfuro
 di magnesio
-236
-
-115
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Difosfuro di trimagnesio
-N. CE: 235-023-7
-
-RS 817.021.23
-
-Grado minimo di
-purezza del principio
-attivo
-
-880 g/kg
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
-1° febbraio 2012 31 gennaio 2022 18
-
-per consentire di valutare i rischi per i consumatori e
-che siano prese opportune misure o che siano imposte
-condizioni specifiche per ridurre i rischi rilevati.
-L’omologazione è soggetta alle seguenti condizioni:
-1. e forniti unicamente sotto forma di prodotti pronti
-per l’uso a professionisti appositamente formati e
-possono essere utilizzati soltanto da questi ultimi;
-2. in considerazione dei rischi rilevati a carico degli
-operatori, occorre prendere le opportune misure per
-ridurre i rischi. Tali misure comprendono in particolare l’uso degli opportuni dispositivi di protezione individuale e di apparecchi respiratori, l’uso di
-applicatori e la presentazione del prodotto in un
-formato idoneo a mantenere l’esposizione
-dell’operatore entro un livello accettabile. Per l’uso
-in interni, le misure comprendono anche la protezione degli operatori e dei lavoratori durante la fumigazione, la protezione dei lavoratori al rientro
-(dopo la fumigazione) e la protezione dei presenti
-nelle vicinanze da eventuali fuoriuscite di gas;
-3. per i prodotti contenenti fosfuro di alluminio che
-potrebbero lasciare residui nelle derrate alimentari,
-le etichette o le schede di sicurezza dei prodotti
-omologati devono riportare istruzioni per l’uso, ad
-esempio il rispetto di periodi di attesa, che garantiscano il rispetto delle disposizioni dell’ordinanza del
-26 giugno 1995236 sulle sostanze estranee e sui
-componenti (OSoE).
-Nell’esaminare la domanda di omologazione di un
-prodotto secondo gli articoli 11 e 17 OBioc, gli SV
-
-813.12
-
-Prodotti chimici
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
 che rilascia
 fosfina
 
-N. CAS: 12057-74-8
+880 g/kg
 
-116
+1° febbraio 2012 31 gennaio 2022 18
 
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
+Nell’esaminare la domanda di omologazione di un
+prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 valutano, se pertinente per quel prodotto particolare, gli
 usi o gli scenari di esposizione e i rischi per le matrici e
 i gruppi di persone che non sono stati esaminati in
@@ -8163,19 +9714,20 @@ appositamente formati e possono essere utilizzati
 soltanto da questi ultimi;
 2. in considerazione dei rischi rilevati a carico degli
 operatori, occorre prendere le opportune misure per
-ridurre i rischi. Tali misure comprendono in
-particolare l’uso degli opportuni dispositivi di
-protezione individuale e di apparecchi respiratori,
-l’uso di applicatori e la presentazione del
-prodotto in un formato idoneo a mantenere
-l’esposizione dell’operatore entro un livello
-accettabile. Per l’uso in interni, le misure comprendono anche la protezione degli operatori e dei
-lavoratori durante la fumigazione, la protezione dei
-lavoratori al rientro (dopo la fumigazione) e la protezione dei presenti nelle vicinanze da eventuali
-fuoriuscite di gas;
-3. per i prodotti contenenti fosfuro di magnesio che
-potrebbero lasciare residui nelle derrate alimentari,
-le etichette o le schede di sicurezza dei prodotti
+ridurre i rischi. Tali misure comprendono in particolare l’uso degli opportuni dispositivi di protezione individuale e di apparecchi respiratori, l’uso di
+applicatori e la presentazione del prodotto in un
+formato idoneo a mantenere l’esposizione
+dell’operatore entro un livello accettabile. Per l’uso
+in interni, le misure comprendono anche la prote-
+
+138
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Difosfuro di trimagnesio
+N. CE: 235-023-7
+N. CAS: 12057-74-8
 
 813.12
 
@@ -8185,7 +9737,7 @@ Nome comune
 
 Glutaraldeide
 
-117
+139
 
 Denominazione IUPAC
 Numeri di identificazione
@@ -8214,6 +9766,13 @@ prodotto
 
 2
 
+zione degli operatori e dei lavoratori durante la
+fumigazione, la protezione dei lavoratori al rientro
+(dopo la fumigazione) e la protezione dei presenti
+nelle vicinanze da eventuali fuoriuscite di gas;
+3. per i prodotti contenenti fosfuro di magnesio che
+potrebbero lasciare residui nelle derrate alimentari,
+le etichette o le schede di sicurezza dei prodotti
 omologati devono riportare istruzioni per l’uso, ad
 esempio il rispetto di periodi di attesa, che garantiscano il rispetto delle disposizioni dell’OSoE.
 La glutaraldeide è considerata una candidata alla
@@ -8235,11 +9794,7 @@ protezione individuale;
 2. in considerazione dei rischi per gli utilizzatori
 professionali, i prodotti non possono essere applicati mediante stesura (con una spugnata ecc.), tranne
 qualora si possa dimostrare che i rischi possono essere ridotti a un livello accettabile.
-L’immissione sul mercato di articoli trattati è subordinata alla seguente condizione:
-la persona responsabile dell’immissione sul mercato di
-un articolo trattato con glutaraldeide o contenente
-glutaraldeide assicura che l’etichetta rechi le informazioni di cui nell’articolo 58 paragrafo 3 secondo
-comma del regolamento (UE) n. 528/2012.
+L’immissione sul mercato di articoli trattati è subordi-
 
 813.12
 
@@ -8262,7 +9817,14 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+nata alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo trattato con glutaraldeide o contenente
+glutaraldeide assicura che l’etichetta rechi le informazioni di cui nell’articolo 58 paragrafo 3 secondo
+comma del regolamento (UE) n. 528/2012.
 Glutaraldeide
+
+140
 
 1,5-pentandiale
 N. CE: 203-856-5
@@ -8275,8 +9837,6 @@ secco (95 %)
 2026
 
 3
-
-118
 
 La glutaraldeide è considerata una candidata alla
 sostituzione in conformità dell’articolo 10 paragrafo 1
@@ -8304,13 +9864,6 @@ nuovi valori massimi o di modificare quelli esistenti
 in conformità all’OSoE o all’OLALA e vanno
 adottate le opportune misure di riduzione del
 rischio intese a garantire che le concentrazioni
-massime o i valori massimi applicabili non siano
-superati.
-L’immissione sul mercato di articoli trattati è
-subordinata alla seguente condizione:
-la persona responsabile dell’immissione sul mercato di
-un articolo trattato con glutaraldeide o contenente
-glutaraldeide assicura che l’etichetta rechi le
 
 813.12
 
@@ -8318,16 +9871,8 @@ O sui biocidi
 
 Nome comune
 
-Glutaraldeide
-
-119
-
 Denominazione IUPAC
 Numeri di identificazione
-
-1,5-pentandiale
-N. CE: 203-856-5
-N. CAS: 111-30-8
 
 Grado minimo di
 purezza del principio
@@ -8335,22 +9880,37 @@ attivo
 
 Data di iscrizione
 
-950 g/kg di peso a 1° ottobre 2016
-secco (95 %)
-
 Scadenza
 dell’iscrizione
-
-30 settembre
-2026
 
 Tipo di Disposizioni specifiche
 prodotto
 
-4
-
+massime o i valori massimi applicabili non siano
+superati.
+L’immissione sul mercato di articoli trattati è
+subordinata alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo trattato con glutaraldeide o contenente
+glutaraldeide assicura che l’etichetta rechi le
 informazioni di cui nell’articolo 58 paragrafo 3
 secondo comma del regolamento (UE) n. 528/2012.
+Glutaraldeide
+
+141
+
+1,5-pentandiale
+N. CE: 203-856-5
+N. CAS: 111-30-8
+
+950 g/kg di peso a 1° ottobre 2016
+secco (95 %)
+
+30 settembre
+2026
+
+4
+
 La glutaraldeide è considerata una candidata alla
 sostituzione in conformità dell’articolo 10 paragrafo 1
 lettera b) del regolamento (UE) n. 528/2012.
@@ -8368,14 +9928,11 @@ essere ridotta a livelli accettabili con altri mezzi, i
 prodotti sono usati con gli opportuni dispositivi di
 protezione individuale;
 2. per i prodotti che possono lasciare residui negli
-alimenti o nei mangimi, occorre verificare la necessità di fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in
-conformità all’OSoE o all’OLALA e vanno adottate le opportune misure di riduzione del rischio intese a garantire che le concentrazioni massime o i valori massimi applicabili non siano superati;
-3. i biocidi contenenti glutaraldeide non devono essere
-incorporati in materiali e oggetti destinati a venire a
-contatto con le derrate alimentari ai sensi
-dell’ordinanza del DFI del 23 novembre 2005 sui
-materiali e gli oggetti, a meno che il DFI non abbia
-determinato limiti specifici relativi alla cessione di
+alimenti o nei mangimi, occorre verificare la
+necessità di fissare nuove concentrazioni massime o
+nuovi valori massimi o di modificare quelli esistenti
+in conformità all’OSoE o all’OLALA e vanno
+adottate le opportune misure di riduzione del
 
 813.12
 
@@ -8383,16 +9940,8 @@ Prodotti chimici
 
 Nome comune
 
-Glutaraldeide
-
-120
-
 Denominazione IUPAC
 Numeri di identificazione
-
-1,5-pentandiale
-N. CE: 203-856-5
-N. CAS: 111-30-8
 
 Grado minimo di
 purezza del principio
@@ -8400,20 +9949,21 @@ attivo
 
 Data di iscrizione
 
-950 g/kg di peso a 1° ottobre 2016
-secco (95 %)
-
 Scadenza
 dell’iscrizione
-
-30 settembre
-2026
 
 Tipo di Disposizioni specifiche
 prodotto
 
-6
-
+rischio intese a garantire che le concentrazioni
+massime o i valori massimi applicabili non siano
+superati;
+3. i biocidi contenenti glutaraldeide non devono essere
+incorporati in materiali e oggetti destinati a venire a
+contatto con le derrate alimentari ai sensi
+dell’ordinanza del DFI del 23 novembre 2005 sui
+materiali e gli oggetti, a meno che il DFI non abbia
+determinato limiti specifici relativi alla cessione di
 glutaraldeide nei prodotti alimentari o non abbia
 stabilito, a norma della suddetta ordinanza, che tali
 limiti non sono necessari.
@@ -8422,6 +9972,22 @@ la persona responsabile dell’immissione sul mercato di
 un articolo trattato con glutaraldeide o contenente
 glutaraldeide assicura che l’etichetta rechi le informazioni di cui nell’articolo 58 paragrafo 3 secondo
 comma del regolamento (UE) n. 528/2012.
+Glutaraldeide
+
+142
+
+1,5-pentandiale
+N. CE: 203-856-5
+N. CAS: 111-30-8
+
+950 g/kg di peso a 1° ottobre 2016
+secco (95 %)
+
+30 settembre
+2026
+
+6
+
 La glutaraldeide è considerata una candidata alla
 sostituzione in conformità dell’articolo 10 paragrafo 1
 lettera b) del regolamento (UE) n. 528/2012.
@@ -8435,6 +10001,28 @@ L’omologazione di biocidi è soggetta alle seguenti
 condizioni:
 1. per gli utilizzatori industriali o professionali sono
 stabilite procedure operative sicure e misure
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 organizzative idonee. Qualora l’esposizione non
 possa essere ridotta a livelli accettabili con altri
 mezzi, i prodotti sono usati con gli opportuni
@@ -8445,44 +10033,6 @@ non devono contenere glutaraldeide a una
 concentrazione che determini la classificazione
 come sensibilizzante della pelle, a meno che
 l’esposizione non possa essere ridotta a un livello
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Glutaraldeide
-
-121
-
-Denominazione IUPAC
-Numeri di identificazione
-
-1,5-pentandiale
-N. CE: 203-856-5
-N. CAS: 111-30-8
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-950 g/kg di peso a 1° ottobre 2016
-secco (95 %)
-
-Scadenza
-dell’iscrizione
-
-30 settembre
-2026
-
-Tipo di Disposizioni specifiche
-prodotto
-
-11
-
 accettabile con mezzi diversi dall’uso di dispositivi
 di protezione individuale;
 3. in considerazione dei rischi per l’ambiente, i
@@ -8506,6 +10056,46 @@ contenente glutaraldeide assicura che l’etichetta
 rechi le informazioni di cui all’articolo 58 paragrafo
 3 secondo comma del regolamento (UE)
 n. 528/2012.
+
+143
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Glutaraldeide
+
+1,5-pentandiale
+N. CE: 203-856-5
+N. CAS: 111-30-8
+
+950 g/kg di peso a 1° ottobre 2016
+secco (95 %)
+
+30 settembre
+2026
+
+11
+
+144
+
 La glutaraldeide è considerata una candidata alla
 sostituzione in conformità dell’articolo 10 paragrafo 1
 lettera b) del regolamento (UE) n. 528/2012.
@@ -8516,44 +10106,6 @@ omologazione ma non presi in considerazione nella
 valutazione dei rischi, a livello dell’UE, del principio
 attivo.
 L’omologazione di biocidi è soggetta alle seguenti
-
-813.12
-
-Prodotti chimici
-
-Nome comune
-
-Glutaraldeide
-
-122
-
-Denominazione IUPAC
-Numeri di identificazione
-
-1,5-pentandiale
-N. CE: 203-856-5
-N. CAS: 111-30-8
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-950 g/kg di peso a 1° ottobre 2016
-secco (95 %)
-
-Scadenza
-dell’iscrizione
-
-30 settembre
-2026
-
-Tipo di Disposizioni specifiche
-prodotto
-
-12
-
 condizioni:
 1. per gli utilizzatori industriali o professionali sono
 stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
@@ -8570,16 +10122,7 @@ possono essere ridotti a un livello accettabile.
 L’immissione sul mercato di articoli trattati è subordinata alla seguente condizione:
 la persona responsabile dell’immissione sul mercato di
 un articolo trattato con glutaraldeide o contenente
-glutaraldeide assicura che l’etichetta rechi le informazioni di cui all’articolo 58 paragrafo 3 secondo comma
-del regolamento (UE) n. 528/2012.
-La glutaraldeide è considerata una candidata alla
-sostituzione in conformità dell’articolo 10 paragrafo 1
-lettera b) del regolamento (UE) n. 528/2012.
-Nel valutare il prodotto occorre prestare particolare
-attenzione alle esposizioni, ai rischi e all’efficacia
-attribuiti a eventuali usi contemplati dalla domanda di
-omologazione ma non presi in considerazione nella
-valutazione dei rischi, a livello dell’UE, del principio
+glutaraldeide assicura che l’etichetta rechi le informa-
 
 813.12
 
@@ -8590,17 +10133,9 @@ Nome comune
 Denominazione IUPAC
 Numeri di identificazione
 
-Idrossido di rame Idrossido di rame (II)
-N. CE: 243-815-9
-N. CAS: 20427-59-2
-
-123
-
 Grado minimo di
 purezza del principio
 attivo
-
-965 g/kg
 
 Data di iscrizione
 
@@ -8610,8 +10145,32 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° febbraio 2014 31 gennaio 2024 8
+zioni di cui all’articolo 58 paragrafo 3 secondo comma
+del regolamento (UE) n. 528/2012.
+Glutaraldeide
 
+145
+
+1,5-pentandiale
+N. CE: 203-856-5
+N. CAS: 111-30-8
+
+950 g/kg di peso a 1° ottobre 2016
+secco (95 %)
+
+30 settembre
+2026
+
+12
+
+La glutaraldeide è considerata una candidata alla
+sostituzione in conformità dell’articolo 10 paragrafo 1
+lettera b) del regolamento (UE) n. 528/2012.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione dei rischi, a livello dell’UE, del principio
 attivo.
 L’omologazione di biocidi è soggetta alle seguenti
 condizioni:
@@ -8630,6 +10189,41 @@ la persona responsabile dell’immissione sul mercato di
 un articolo trattato con glutaraldeide o contenente
 glutaraldeide assicura che l’etichetta rechi le informazioni di cui all’articolo 58 paragrafo 3 secondo comma
 del regolamento (UE) n. 528/2012.
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Idrossido di
+rame
+
+Idrossido di rame (II)
+N. CE: 243-815-9
+N. CAS: 20427-59-2
+
+965 g/kg
+
+1° febbraio 2014 31 gennaio 2024 8
+
+146
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 Nell’esaminare la domanda di omologazione di un
 prodotto a norma degli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel particolare
@@ -8641,67 +10235,23 @@ dall’UE.
 L’omologazione è soggetta alle seguenti condizioni:
 1. non possono essere omologati prodotti per il
 trattamento per immersione, a meno che non siano
-
-813.12
-
-Prodotti chimici
-
-Nome comune
-
-Imidacloprid
-
-124
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-(2E)-1-[(6-cloropiridin-3- 970 g/kg
-il)metil]-Nnitroimidazolidin-2immina
-N. CE: 428-040-8
-
-Data di iscrizione
-
-1° luglio 2013
-
-Scadenza
-dell’iscrizione
-
-30 giugno 2023
-
-Tipo di Disposizioni specifiche
-prodotto
-
-18
-
 stati presentati dati nella domanda di omologazione
 del prodotto che dimostrino che il trattamento soddisfa i requisiti degli articoli 11 e 17 OBioc, se necessarioapplicando opportune misure di riduzione
-del rischio,
+del rischio;
 2. per i prodotti omologati per usi industriali devono
 essere definite procedure operative sicure e i prodotti devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
 che nella relativa domanda di omologazione non
 venga dimostrato che i rischi per gli utenti industriali possono essere ridotti a livelli accettabili con
-altri mezzi,
+altri mezzi;
 3. le etichette e, se del caso, le schede di sicurezza
 relative ai prodotti omologati specificano che, dopo
 il trattamento, il legno deve essere conservato in un
 luogo riparato e/o su sostegni rigidi impermeabili,
 al fine di evitare lo scolo diretto di residui sul suolo
 o nelle acque, e gli eventuali scoli devono essere
-raccolti ai fini del loro riutilizzo o smaltimento,
+raccolti ai fini del loro riutilizzo o smaltimento;
 4. possono essere omologati prodotti per il trattamento
-del legno destinato a costruzioni all’aperto sovrastanti l’acqua o ad essa vicine, se vengono forniti
-dati che dimostrano che il prodotto soddisferà i requisiti degli articoli 11 e 17 OBioc, se necessario
-applicando opportune misure di riduzione del rischio.
-Nell’esaminare la domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel particolare
-prodotto, gli usi o gli scenari di esposizione e i rischi
-per i gruppi di persone e le matrici ambientali che non
-sono stati esaminati in maniera rappresentativa
+del legno destinato a costruzioni all’aperto sovra-
 
 813.12
 
@@ -8724,6 +10274,30 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+stanti l’acqua o ad essa vicine, se vengono forniti
+dati che dimostrano che il prodotto soddisferà i requisiti degli articoli 11 e 17 OBioc, se necessario
+applicando opportune misure di riduzione del rischio.
+Imidacloprid
+
+147
+
+(2E)-1-[(6-cloropiridin-3- 970 g/kg
+il)metil]-Nnitroimidazolidin-2immina
+N. CE: 428-040-8
+N. CAS: 138261-41-3
+
+1° luglio 2013
+
+30 giugno 2023
+
+18
+
+Nell’esaminare la domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel particolare
+prodotto, gli usi o gli scenari di esposizione e i rischi
+per i gruppi di persone e le matrici ambientali che non
+sono stati esaminati in maniera rappresentativa
 nell’ambito della valutazione dei rischi effettuata
 dall’UE. Non possono essere omologati prodotti per
 l’uso in locali di stabulazione per animali quando non
@@ -8744,35 +10318,6 @@ all’OLALA, nonché adottare le opportune misure di
 riduzione del rischio intese a garantire che le concentrazioni massime o i valori massimi applicabili non
 siano superati.
 
-N. CAS: 138261-41-3
-
-796 g/kg
-Indoxacarb
-Massa di reazione di
-(massa di reazio- carbossilato di metil (S)- e
-ne degli enan- metil(R)- 7-cloro-2,3,4a,5tiomeri S:R
-tetraidro-2- [metossicarbo75:25)
-nil-(4trifluorometossifenil)
-carbamoil]indeno(1,2e)(1,3,4)oxadiazina- 4a
-(questa voce copre la
-massa di reazione 75:25
-degli enantiomeri S e R)
-
-125
-
-1° gennaio 2010 31 dicembre 2019 18
-
-Nell’esaminare la domanda di omologazione di un
-prodotto secondo gli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti
-al prodotto nonché l’uso o gli scenari di esposizione
-che non sono stati esaminati in maniera rappresentativa
-nell’ambito della valutazione dei rischi effettuata dalla
-UE.
-Prima che l’ON rilasci l’omologazione per il prodotto,
-gli OE valutano i rischi e successivamente assicurano
-che siano prese opportune misure o che siano imposte
-
 813.12
 
 Prodotti chimici
@@ -8786,50 +10331,47 @@ Grado minimo di
 purezza del principio
 attivo
 
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
+796 g/kg
+Indoxacarb
+Massa di reazione di
+(massa di reazio- carbossilato di metil (S)- e
+ne degli enan- metil(R)- 7-cloro-2,3,4a,5tiomeri S:R
+tetraidro-2- [metossicarbo75:25)
+nil-(4trifluorometossifenil)
+carbamoil]indeno(1,2e)(1,3,4)oxadiazina- 4a
+(questa voce copre la
+massa di reazione 75:25
+degli enantiomeri S e R)
 N. CE: n.d.
 N. CAS: enantiomero S:
 173584-44-6; enantiomero
 R: 185608-75-7
 
-995 g/kg di iodio Per 1° settembre
-Iodio (incluso il Iodio
-il polivinilpirpolivinilpirroli- N. CE: 231-442-4
-2015
-rolidone iodio: il
-done iodio)
-N. CAS: 7553-56-2
-tenore di iodio ha
-Denominazione IUPAC: una purezza pari a
-Polivinilpirrolidone iodio 995 g/kg
-N. CE: n. p.
-N. CAS: 25655-41-8
-Iodio (incluso il Iodio
-995 g/kg di iodio 1° settembre
-polivinilpirroli- N. CE: 231-442-4
-Per il polivinilpir- 2015
-done iodio)
-rolidone iodio: il
-N. CAS: 7553-56-2
-tenore di iodio ha
+148
 
-126
+Data di iscrizione
 
-31 agosto 2025
+Scadenza
+dell’iscrizione
 
-1
+1° gennaio 2010 31 dicembre
+2019
 
-31 agosto 2025
+Tipo di Disposizioni specifiche
+prodotto
 
-3
+18
 
+Nell’esaminare la domanda di omologazione di un
+prodotto secondo gli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti
+al prodotto nonché l’uso o gli scenari di esposizione
+che non sono stati esaminati in maniera rappresentativa
+nell’ambito della valutazione dei rischi effettuata dalla
+UE.
+Prima che l’ON rilasci l’omologazione per il prodotto,
+gli OE valutano i rischi e successivamente assicurano
+che siano prese opportune misure o che siano imposte
 condizioni specifiche per ridurre i rischi rilevati.
 L’omologazione del prodotto può essere concessa solo
 se nella domanda si dimostra che è possibile ridurre i
@@ -8846,12 +10388,6 @@ accessibili a neonati, bambini o animali da compagnia;
 3. i prodotti non utilizzati devono essere adeguatamente smaltiti e non riversati nelle canalizzazioni.
 Per usi non professionali sono autorizzati solo prodotti
 pronti all’uso.
-La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
-eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
-dei rischi, a livello dell’UE, del principio attivo.
-
-La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
-eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
 
 813.12
 
@@ -8859,25 +10395,32 @@ O sui biocidi
 
 Nome comune
 
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
 Scadenza
 dell’iscrizione
 
 Tipo di Disposizioni specifiche
 prodotto
 
+995 g/kg di iodio Per 1° settembre
+Iodio (incluso il Iodio
+il polivinilpirpolivinilpirroli- N. CE: 231-442-4
+2015
+rolidone iodio: il
+done iodio)
+N. CAS: 7553-56-2
+tenore di iodio ha
 Denominazione IUPAC: una purezza pari a
 Polivinilpirrolidone iodio 995 g/kg
 N. CE: n. p.
 N. CAS: 25655-41-8
+
+31 agosto 2025
+
+1
+
+La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
+eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
+dei rischi, a livello dell’UE, del principio attivo.
 
 Iodio (incluso il Iodio
 polivinilpirroli- N. CE: 231-442-4
@@ -8888,8 +10431,6 @@ Polivinilpirrolidone iodio
 N. CE: n. p.
 N. CAS: 25655-41-8
 
-127
-
 995 g/kg di iodio 1° settembre
 Per il polivinilpir- 2015
 rolidone iodio: il
@@ -8897,6 +10438,12 @@ tenore di iodio ha
 una purezza pari a
 995 g/kg
 
+31 agosto 2025
+
+3
+
+La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
+eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
 dei rischi, a livello dell’UE, del principio attivo.
 L’omologazione è soggetta alle seguenti condizioni:
 per i prodotti che possono lasciare residui negli alimenti o nei mangimi, si verifica la necessità di fissare
@@ -8905,6 +10452,22 @@ o di modificare quelli esistenti in conformità all’OSoE
 o all’OLALA, nonché si adottano le opportune misure
 di riduzione dei rischi intese a garantire che le concentrazioni massime o i valori massimi applicabili non
 siano superati.
+
+Iodio (incluso il Iodio
+polivinilpirroli- N. CE: 231-442-4
+done iodio)
+N. CAS: 7553-56-2
+Denominazione IUPAC:
+Polivinilpirrolidone iodio
+N. CE: n. p.
+
+995 g/kg di iodio 1° settembre
+Per il polivinilpir- 2015
+rolidone iodio: il
+tenore di iodio ha
+una purezza pari a
+995 g/kg
+
 31 agosto 2025
 
 4
@@ -8915,18 +10478,17 @@ dei rischi, a livello dell’UE, del principio attivo.
 L’omologazione è soggetta alle seguenti condizioni:
 1. per i prodotti che possono lasciare residui negli
 alimenti o nei mangimi, si verifica la necessità di
-fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in conformità all’OSoE o all’OLALA, nonché si adottano
-le opportune misure di riduzione dei rischi intese a
-garantire che le concentrazioni massime o i valori
-massimi applicabili non siano superati;
-2. i prodotti contenenti iodio non entrano in contatto
-con materiali e oggetti destinati a venire a contatto
-con le derrate alimentari ai sensi dell’ordinanza del
-DFI del 23 novembre 2005 sui materiali e gli
-oggetti, a meno che il DFI non abbia determinato
-limiti specifici relativi alla cessione di iodio nei
-prodotti alimentari o non abbia stabilito, a norma
-del suddetto regolamento, che tali limiti non sono
+
+149
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
 
 813.12
 
@@ -8949,17 +10511,32 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in conformità all’OSoE o all’OLALA, nonché si adottano
+le opportune misure di riduzione dei rischi intese a
+garantire che le concentrazioni massime o i valori
+massimi applicabili non siano superati;
+2. i prodotti contenenti iodio non entrano in contatto
+con materiali e oggetti destinati a venire a contatto
+con le derrate alimentari ai sensi dell’ordinanza del
+DFI del 23 novembre 2005 sui materiali e gli
+oggetti, a meno che il DFI non abbia determinato
+limiti specifici relativi alla cessione di iodio nei
+prodotti alimentari o non abbia stabilito, a norma
+del suddetto regolamento, che tali limiti non sono
 necessari.
+
+N. CAS: 25655-41-8
+
 995 g/kg di iodio
 Iodio (incluso il Iodio
-polivinilpirroli- N. CE: 231-442-4 N.
+polivinilpirroli- N. CE: 231-442-4
 Per il polivinilpirdone iodio)
-CAS: 7553-56-2 Deno- rolidone iodio: il
+rolidone iodio: il
+N. CAS: 7553-56-2
 tenore di iodio ha
-minazione IUPAC:
-Polivinilpirrolidone iodio una purezza pari a
+Denominazione IUPAC: una purezza pari a
+Polivinilpirrolidone iodio 995 g/kg
 N. CE: n. p.
-995 g/kg
 N. CAS: 25655-41-8
 
 1° settembre
@@ -8988,15 +10565,8 @@ IPBC
 L’omologazione è soggetta alle seguenti condizioni:
 1. in considerazione dei rischi di utilizzo rilevati, i
 prodotti omologati per uso industriale o professionale devono essere utilizzati con gli opportuni dispositivi di protezione individuale, a meno che la
-domanda di omologazione non dimostri che è possibile ridurre a un livello accettabile, con altri mezzi, i rischi per gli utilizzatori industriali/professionali;
-2. visti i rischi evidenziati per il suolo e l’ambiente
-acquatico, è necessario adottare misure adeguate di
-riduzione del rischio per la tutela di queste matrici.
-In particolare, le etichette o le schede di dati di sicurezza dei prodotti ai quali è stata rilasciata
-un’omologazione per uso industriale devono indicare che, subito dopo il trattamento, il legno trattato
-deve essere conservato in un luogo riparato o su
 
-128
+150
 
 3-iodio-2-propinilbutilcarbammato
 N. CE: 259-627-5
@@ -9025,11 +10595,20 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+domanda di omologazione non dimostri che è possibile ridurre a un livello accettabile, con altri mezzi, i rischi per gli utilizzatori industriali/professionali;
+2. visti i rischi evidenziati per il suolo e l’ambiente
+acquatico, è necessario adottare misure adeguate di
+riduzione del rischio per la tutela di queste matrici.
+In particolare, le etichette o le schede di dati di sicurezza dei prodotti ai quali è stata rilasciata
+un’omologazione per uso industriale devono indicare che, subito dopo il trattamento, il legno trattato
+deve essere conservato in un luogo riparato o su
 ripiani rigidi e impermeabili al fine di evitare lo
 scolo diretto del prodotto nel suolo e nelle acque, e
 che lo scolo deve essere raccolto a fini di riutilizzo
 o smaltimento.
 IPBC
+
+151
 
 3-iodo-2-propinilbutilcarbammato
 N. CE: 259-627-5
@@ -9047,8 +10626,9 @@ La valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
-valutazione del rischio, a livello dall’UE, della sostanza attiva. L’omologazione è soggetta alle seguenti
-condizioni:
+valutazione del rischio, a livello dall’UE, della sostanza
+attiva.
+L’omologazione è soggetta alle seguenti condizioni:
 1. definizione di procedure operative sicure e di
 adeguate misure organizzative per gli utilizzatori
 industriali e/o professionali e uso dei prodotti con
@@ -9058,6 +10638,28 @@ accettabili con altri mezzi;
 2. se un articolo è stato trattato con IPBC o contiene
 intenzionalmente tale sostanza e se necessario a
 causa della possibilità di contatto con la pelle e di
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 rilascio del IPBC nell’ambiente nelle normali condizioni d’impiego, la persona responsabile
 dell’immissione sul mercato di tale articolo trattato
 provvede a che l’etichetta rechi le informazioni sul
@@ -9065,11 +10667,13 @@ rischio di sensibilizzazione cutanea, nonché le
 informazioni di cui all’articolo 58, paragrafo 3,
 secondo comma, del regolamento (UE)
 n. 528/2012.
-
 IPBC
+
+152
 
 Butilcarbammato di 3iodo-2-propinile
 N. CE: 259-627-5
+N. CAS: 55406-53-6
 
 980 g/kg
 
@@ -9084,34 +10688,6 @@ N. CE: 259-627-5
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
-
-129
-
-813.12
-
-Prodotti chimici
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-N. CAS: 55406-53-6
-
-130
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
 omologazione ma non presi in considerazione nella
 valutazione dei rischi, a livello dell’UE, del principio
 attivo.
@@ -9128,8 +10704,6 @@ L’immissione sul mercato di articoli trattati è soggetta
 alla seguente condizione:
 il responsabile dell’immissione sul mercato di un
 articolo trattato con IPBC o contenente IPBC garantisce che l’etichetta rechi le informazioni elencate
-nell’articolo 58 paragrafo 3 secondo comma del
-regolamento (UE) n. 528/2012.
 
 813.12
 
@@ -9139,18 +10713,6 @@ Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
-
-K-HDO
-
-977 g/kg
-1-ossido di cicloesilidrossidiazene, sale di
-potassio (questa voce
-comprende anche le forme
-idrate del K-HDO)
-N. CE: non disponibile
-N. CAS: 66603-10-9
-
-131
 
 Grado minimo di
 purezza del principio
@@ -9164,12 +10726,37 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+K-HDO
+
+977 g/kg
+1-ossido di cicloesilidrossidiazene, sale di
+potassio (questa voce
+comprende anche le forme
+idrate del K-HDO)
+N. CE: n. d.
+N. CAS: 66603-10-9
+
 1° luglio 2010
 
 30 giugno 2020
 
 8
 
+Lambdacialotrina
+
+Massa di reazione di (R)- 900 g/kg
+alfa-ciano-3- fenossibenziol-(1S,3S)-3-[(Z)2-cloro3,3,3-trifluoropropenil)2,2-
+
+1° ottobre 2013
+
+30 settembre
+2023
+
+18
+
+153
+
+nell’articolo 58 paragrafo 3 secondo comma del regolamento (UE) n. 528/2012.
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 valutano l’uso o gli scenari di esposizione nonché i
@@ -9191,6 +10778,11 @@ mezzi, i rischi per gli utilizzatori;
 3. considerato il rischio rilevato per i bambini in
 tenera età, i prodotti non devono essere utilizzati
 per il trattamento di legno che possa entrare direttamente in contatto con i bambini in tenera età.
+Nell’esaminare la domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel particolare
+prodotto, gli usi o gli scenari di esposizione e i rischi
+per i gruppi di persone e le matrici ambientali che non
 
 813.12
 
@@ -9200,16 +10792,6 @@ Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
-
-Lambdacialotrina
-
-Massa di reazione di (R)- 900 g/kg
-alfa-ciano-3- fenossibenziol-(1S,3S)-3-[(Z)2-cloro3,3,3-trifluoropropenil)2,2dimetilciclopropanocarbossilato e di (S)-alfaciano-3-fenossibenziol
-(Z)-(1R,3R)-3- (2-cloro3,3,3-trifluoropropenil]2,2- dimetilciclopropanocarbossilato (1:1)
-N. CAS: 91465-08-6
-N. CE: 415-130-7
-
-132
 
 Grado minimo di
 purezza del principio
@@ -9223,15 +10805,6 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° ottobre 2013
-
-30 settembre 202318
-
-Nell’esaminare la domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel particolare
-prodotto, gli usi o gli scenari di esposizione e i rischi
-per i gruppi di persone e le matrici ambientali che non
 sono stati esaminati in maniera rappresentativa
 nell’ambito della valutazione dei rischi effettuata
 dall’UE. Non sono omologati i prodotti la cui applicazione determina emissioni inevitabili verso impianti di
@@ -9251,23 +10824,17 @@ all’OLALA, nonché adottare le opportune misure di
 riduzione del rischio intese a garantire che le concentrazioni massime o i valori massimi applicabili non
 siano superati.
 
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
+dimetilciclopropanocarbossilato e di (S)-alfaciano-3-fenossibenziol
+(Z)-(1R,3R)-3- (2-cloro3,3,3-trifluoropropenil]2,2- dimetilciclopropanocarbossilato (1:1)
+N. CAS: 91465-08-6
+N. CE: 415-130-7
 
 Medetomidina
 
+154
+
 (RS)-4-[1-(2,3dimetilfenil)etil]-1Himidazolo
-N. CE: non disponibile
+N. CE: n. d.
 N. CAS: 86347-14-0
 
 99,5 % p/p.
@@ -9281,16 +10848,6 @@ enantiomeri R e S:
 desmedetomidina e
 levomedetomidina.
 
-133
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
 21
 
 La medetomidina è considerata un candidato alla
@@ -9302,6 +10859,28 @@ attribuiti a usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
 valutazione dei rischi, a livello dell’UE, del principio
 attivo.
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 L’omologazione di biocidi è soggetta alle seguenti
 condizioni:
 1. per gli utilizzatori industriali o professionali devono
@@ -9325,6 +10904,18 @@ ultime non siano completamente asciutte;
 sicurezza specificano che le attività di applicazione,
 manutenzione e riparazione devono avvenire
 all’interno di un’area isolata, su sostegni rigidi
+impermeabili dotati di sistemi di contenimento o sul
+suolo coperto da un materiale impermeabile, allo
+scopo di prevenire perdite e minimizzare le
+emissioni nell’ambiente, e che le perdite o i rifiuti
+eventuali contenenti medetomidina devono essere
+raccolti ai fini del loro riutilizzo o smaltimento;
+5. per i prodotti che possono lasciare residui negli
+alimenti o nei mangimi, occorre verificare la
+necessità di fissare nuove concentrazioni massime o
+nuovi valori massimi o di modificare quelli esistenti
+
+155
 
 813.12
 
@@ -9347,16 +10938,6 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-impermeabili dotati di sistemi di contenimento o sul
-suolo coperto da un materiale impermeabile, allo
-scopo di prevenire perdite e minimizzare le
-emissioni nell’ambiente, e che le perdite o i rifiuti
-eventuali contenenti medetomidina devono essere
-raccolti ai fini del loro riutilizzo o smaltimento;
-5. per i prodotti che possono lasciare residui negli
-alimenti o nei mangimi, occorre verificare la
-necessità di fissare nuove concentrazioni massime o
-nuovi valori massimi o di modificare quelli esistenti
 in conformità all’OSoE o all’OLALA e vanno
 adottate le opportune misure di riduzione del
 rischio intese a garantire che le concentrazioni
@@ -9369,38 +10950,12 @@ articolo trattato con medetomidina o contenente
 medetomidina garantisce che l’etichetta rechi le
 informazioni elencate nell’articolo 58 paragrafo 3
 secondo comma del regolamento (UE) n. 528/2012.
-
-134
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
 Metil nonil
 chetone
 
 Undecan-2-one
 N. CAS: 112-12-9
 N. CE: 203-937-5
-
-975 g/kg
 
 1° maggio 2014
 
@@ -9412,7 +10967,7 @@ La valutazione del rischio effettuata dall’UE è stata
 compiuta in base all’uso in ambiente chiuso da parte di
 utilizzatori non professionali. Nell’esaminare la domanda di omologazione di un prodotto a norma degli
 articoli 11 e 17 OBioc, gli SV devono valutare, se
-pertinente per quel particolare prodotto, gli usi o gli
+pertinen§te per quel particolare prodotto, gli usi o gli
 scenari di esposizione e i rischi per i gruppi di persone
 e le matrici ambientali che non sono stati esaminati in
 maniera rappresentativa nell’ambito della valutazione
@@ -9420,21 +10975,18 @@ dei rischi effettuata dall’UE.
 
 Metofluthrin
 
-Il principio attivo è 1° maggio 2011
 Isomero RTZ:
-conforme ad en2,3,5,6-tetrafluoro-4trambe le purezze
+Il principio attivo 1° maggio 2011
+è conforme ad
+2,3,5,6-tetrafluoro-4entrambe le purezze
 (metossimetil)benzil(1R,3R)-2,2-dimetil-3-(Z)- minime seguenti:
 (prop-1-nil)ciclopropan- Isomero RTZ
 carbossilato
 754 g/kg
-N. CE: n.p.
+N. CE: n. p.
 Somma di tutti gli
-isomeri
 N. CAS: 240494-71-7
-Somma di tutti gli isomeri: 930 g/kg
-2,3,5,6-tetrafluoro-4(metossimetil)benzil (EZ)(1RS,3RS;1SR,3SR)-2,2dimetil-3-prop-1-enilciclo-propancarbossilato
-N. CE: n.p.
-N. CAS: 240494-70-6
+isomeri
 
 30 aprile 2021
 
@@ -9448,86 +11000,9 @@ persone e le matrici ambientali che non sono stati
 esaminati in maniera rappresentativa nell’ambito della
 valutazione dei rischi effettuata dall’UE.
 
-N,N-dietil-m-
+156
 
-N,N-dietil-m-toluammide 970 g/kg
-
-31 luglio 2022
-
-19
-
-L’omologazione è soggetta alle seguenti condizioni:
-
-135
-
-1° agosto 2012
-
-813.12
-
-Prodotti chimici
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-toluammide
-
-N. CE: 205-149-7
-N. CAS: 134-62-3
-
-Ossido di rame
-(II)
-
-Ossido di rame (II)
-N. CE: 215-269-1
-N. CAS: 1317-38-0
-
-136
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
-1. l’esposizione primaria degli esseri umani deve
-essere ridotta al minimo studiando e adottando
-misure idonee di riduzione del rischio e, se del caso, fornendo istruzioni relative alla quantità e alla
-frequenza di applicazione del prodotto sulla pelle;
-2. le etichette dei prodotti destinati all’applicazione
-sulla pelle, sui capelli o sugli indumenti devono
-indicare che il prodotto è soggetto a restrizioni
-quando è utilizzato su bambini di età compresa tra
-due e 12 anni e che non è destinato all’uso sui bambini di età inferiore a due anni, a meno che nella
-domanda di omologazione del prodotto venga
-dimostrato che il prodotto sarà conforme alle diposizioni di cui agli articoli 11 e 17 OBioc;
-3. i prodotti devono contenere un deterrente contro
-l’ingestione.
-976 g/kg
-
-1° febbraio 2014 31 gennaio 2024 8
-
-Nell’esaminare la domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel particolare
-prodotto, gli usi o gli scenari di esposizione e i rischi
-per i gruppi di persone e le matrici ambientali che non
-sono stati esaminati in maniera rappresentativa
-nell’ambito della valutazione dei rischi effettuata
-dall’UE.
-L’omologazione è soggetta alle seguenti
-condizioni:
-1. per i prodotti omologati per usi industriali devono
-essere definite procedure operative sicure e i prodotti devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
-che nella relativa domanda di omologazione non
-venga dimostrato che i rischi per gli utenti industri-
+975 g/kg
 
 813.12
 
@@ -9550,24 +11025,124 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-ali possono essere ridotti a livelli accettabili con
-altri mezzi,
+1° agosto 2012
+
+31 luglio 2022
+
+19
+
+Somma di tutti gli isomeri: 930 g/kg
+2,3,5,6-tetrafluoro-4(metossimetil)benzil (EZ)(1RS,3RS;1SR,3SR)-2,2dimetil-3-prop-1-enilciclo-propancarbossilato
+N. CE: n. p.
+N. CAS: 240494-70-6
+N,N-dietil-mtoluammide
+
+157
+
+N,N-dietil-m-toluammide 970 g/kg
+N. CE: 205-149-7
+N. CAS: 134-62-3
+
+L’omologazione è soggetta alle seguenti condizioni:
+1. l’esposizione primaria degli esseri umani deve
+essere ridotta al minimo studiando e adottando
+misure idonee di riduzione del rischio e, se del caso, fornendo istruzioni relative alla quantità e alla
+frequenza di applicazione del prodotto sulla pelle;
+2. le etichette dei prodotti destinati all’applicazione
+sulla pelle, sui capelli o sugli indumenti devono
+indicare che il prodotto è soggetto a restrizioni
+quando è utilizzato su bambini di età compresa tra
+due e 12 anni e che non è destinato all’uso sui bambini di età inferiore a due anni, a meno che nella
+domanda di omologazione del prodotto venga
+dimostrato che il prodotto sarà conforme alle diposizioni di cui agli articoli 11 e 17 OBioc;
+3. i prodotti devono contenere un deterrente contro
+l’ingestione.
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Ossido di rame
+(II)
+
+Ossido di rame (II)
+N. CE: 215-269-1
+N. CAS: 1317-38-0
+
+976 g/kg
+
+1° febbraio 2014 31 gennaio 2024 8
+
+158
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Nell’esaminare la domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel particolare
+prodotto, gli usi o gli scenari di esposizione e i rischi
+per i gruppi di persone e le matrici ambientali che non
+sono stati esaminati in maniera rappresentativa
+nell’ambito della valutazione dei rischi effettuata
+dall’UE.
+L’omologazione è soggetta alle seguenti condizioni:
+1. per i prodotti omologati per usi industriali devono
+essere definite procedure operative sicure e i prodotti devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
+che nella relativa domanda di omologazione non
+venga dimostrato che i rischi per gli utenti industriali possono essere ridotti a livelli accettabili con
+altri mezzi;
 2. le etichette e, se del caso, le schede di sicurezza
 relative ai prodotti omologati specificano che, dopo
 il trattamento, il legno deve essere conservato in un
 luogo riparato e/o su sostegni rigidi impermeabili,
 al fine di evitare lo scolo diretto di residui sul suolo
 o nelle acque, e gli eventuali scoli devono essere
-raccolti ai fini del loro riutilizzo o smaltimento,
+raccolti ai fini del loro riutilizzo o smaltimento;
 3. possono essere omologati prodotti per il trattamento
-del legno destinato a costruzioni all’aperto sovrastanti l’acqua o ad essa vicine o per il trattamento del legno a contatto con acqua dolce, se vengono
-forniti dati che dimostrano che il prodotto soddisferà i requisiti degli articoli 11 e 17 OBioc, se necessario applicando opportune misure di riduzione
-del rischio.
+del legno destinato a costruzioni all’aperto sovrastanti l’acqua o ad essa vicine o per il trattamento
+del legno a contatto con acqua dolce, se vengono
+forniti dati che dimostrano che il prodotto soddisferà i requisiti degli articoli 11 e 17 OBioc, se necessario applicando opportune misure di riduzione del
+rischio.
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 Ottaborato di
 disodio
 tetraidrato
-
-137
 
 Ottaborato di disodio
 tetraidrato
@@ -9583,6 +11158,8 @@ N. CAS: 12280-03-4
 
 8
 
+159
+
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti
@@ -9596,6 +11173,21 @@ che siano prese opportune misure o che siano imposte
 condizioni specifiche per ridurre i rischi rilevati.
 L’omologazione del prodotto può essere concessa solo
 se nella domanda si dimostra che è possibile ridurre i
+rischi a livelli accettabili.
+L’omologazione è soggetta alle seguenti condizioni:
+1. i prodotti omologati per usi industriali e professionali devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
+che la domanda di omologazione non dimostri che
+è possibile ridurre a un livello accettabile, con altri
+mezzi, i rischi per gli utilizzatori industriali o professionali;
+2. in considerazione dei rischi rilevati a carico della
+matrice suolo e della matrice acqua, possono essere
+omologati prodotti per il trattamento in situ di legno
+in ambienti esterni o di legno destinato a essere
+esposto agli agenti atmosferici solo se sono forniti
+dati che dimostrino la conformità ai requisiti di cui
+agli articoli 11 e 17 OBioc, se del caso con
+l’adozione di opportune misure di riduzione del rischio. In particolare, le etichette o le schede di dati
+di sicurezza relative ai prodotti omologati per uso
 
 813.12
 
@@ -9618,61 +11210,23 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-rischi a livelli accettabili.
-L’omologazione è soggetta alle seguenti condizioni:
-1. i prodotti omologati per usi industriali e professionali devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
-che la domanda di omologazione non dimostri che
-è possibile ridurre a un livello accettabile, con altri
-mezzi, i rischi per gli utilizzatori industriali o professionali;
-2. in considerazione dei rischi rilevati a carico della
-matrice suolo e della matrice acqua, possono essere
-omologati prodotti per il trattamento in situ di legno
-in ambienti esterni o di legno destinato a essere
-esposto agli agenti atmosferici solo se sono forniti
-dati che dimostrino la conformità ai requisiti di cui
-agli articoli 11 e 17 OBioc, se del caso con
-l’adozione di opportune misure di riduzione del rischio. In particolare, le etichette o le schede di dati
-di sicurezza relative ai prodotti omologati per uso
 industriale specificano che, dopo il trattamento, il
 legno deve essere conservato in un luogo riparato o
 su ripiani rigidi impermeabili al fine di evitare lo
 scolo diretto del prodotto nel suolo o nelle acque, e
 che gli eventuali scoli devono essere raccolti a fini
 di riutilizzo o smaltimento.
-
-138
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
 Permetrina
 
-3-fenossibenzil
+160
+
 930 g/kg
+3-fenossibenzil
 (1RS,3RS;1RS,3SR)-3(2,2-diclorovinil)-2,2dimetilciclopropancarbossilato
 N. CE: 258-067-9
-N. CAS: 52645-53-1 Il
-rapporto cis-trans è 25:75.
-
-139
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
+N. CAS: 52645-53-1
+Il rapporto cis-trans è
+25:75.
 
 1° maggio 2016
 
@@ -9692,24 +11246,24 @@ seguenti condizioni:
 essere stabilite procedure operative sicure e misure
 organizzative idonee. Qualora l’esposizione non
 possa essere ridotta a livelli accettabili con altri
-mezzi, i prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
+mezzi, i prodotti sono usati indossando gli
+opportuni dispositivi di protezione individuale;
 2. sono prese idonee misure di riduzione del rischio
-per proteggere i comparti suolo e acqua. In particolare le etichette e, se del caso, le schede di dati di
-sicurezza relative ai prodotti omologati devono
-specificare che l’applicazione in ambito industriale
-deve avvenire all’interno di un’area isolata o su sostegni rigidi impermeabili con bunding, che subito
-dopo il trattamento il legno deve essere conservato
-in un luogo riparato e/o su sostegni rigidi impermeabili per evitare lo scolo diretto di residui nel
-suolo o nelle acque e che eventuali residui risultanti
-dall’applicazione del prodotto devono essere raccolti al fine del loro riutilizzo o smaltimento;
-3. l’omologazione di prodotti per il legno frequentemente esposto agli agenti atmosferici può essere
-concessa solo se sono presentati dati attestanti che
-il prodotto soddisfa i requisiti degli articoli 11 e
-17 OBioc, se necessario applicando opportune misure di riduzione del rischio;
+per proteggere i comparti suolo e acqua. In
+particolare le etichette e, se del caso, le schede di
+dati di sicurezza relative ai prodotti omologati
+devono specificare che l’applicazione in ambito
+industriale deve avvenire all’interno di un’area
+isolata o su sostegni rigidi impermeabili con
+bunding, che subito dopo il trattamento il legno
+deve essere conservato in un luogo riparato e/o su
+sostegni rigidi impermeabili per evitare lo scolo
+diretto di residui nel suolo o nelle acque e che
+eventuali residui risultanti dall’applicazione del
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
@@ -9728,6 +11282,11 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+prodotto devono essere raccolti al fine del loro riutilizzo o smaltimento;
+3. l’omologazione di prodotti per il legno frequentemente esposto agli agenti atmosferici può essere
+concessa solo se sono presentati dati attestanti che
+il prodotto soddisfa i requisiti degli articoli 11 e
+17 OBioc, se necessario applicando opportune misure di riduzione del rischio;
 4. L’omologazione di prodotti per il trattamento di
 costruzioni all’aperto sovrastanti l’acqua o ad essa
 vicine o per il trattamento del legno destinato ai
@@ -9738,18 +11297,18 @@ trattati, si applica la seguente condizione: se un articolo è stato trattato co
 pelle e di rilascio della permetrina nell'ambiente
 nelle normali condizioni d'impiego, la persona responsabile dell’immissione sul mercato di tale articolo provvede a che l’etichetta rechi le informazioni sul rischio di sensibilizzazione cutanea, nonché
 le informazioni di cui all’articolo 58, paragrafo 3,
-secondo comma del regolamento (UE) n.
-528/2012237.
+secondo comma del regolamento (UE)
+n. 528/2012240.
 
-237
+240
 
-140
+161
 
 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
 
@@ -9758,14 +11317,15 @@ Numeri di identificazione
 
 Permetrina
 
-3-fenossibenzil
 930 g/kg
+3-fenossibenzil
 (1RS,3RS;1RS,3SR)-3(2,2-diclorovinil)-2,2dimetilciclopropancarbossilato
 N. CE: 258-067-9
-N. CAS: 52645-53-1 Il
-rapporto cis-trans è 25:75.
+N. CAS: 52645-53-1
+Il rapporto cis-trans è
+25:75.
 
-141
+162
 
 Grado minimo di
 purezza del principio
@@ -9812,7 +11372,7 @@ nelle normali condizioni d’impiego, la persona re-
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
@@ -9834,33 +11394,37 @@ prodotto
 sponsabile dell’immissione sul mercato di tale articolo provvede a che l’etichetta rechi le informazioni sul rischio di sensibilizzazione cutanea, nonché
 le informazioni di cui all’articolo 58, paragrafo 3,
 secondo comma del regolamento (UE)
-n. 528/2012238.
+n. 528/2012241.
 Perossido di
 idrogeno
 
-238
+241
 
-142
+163
 
 Perossido di idrogeno
 N. CE: 231-765-0
 N. CAS: 7722-84-1
 
-Il principio attivo 1° febbraio 2017 31 gennaio 2027 1
+Il principio attivo 1° febbraio 2017 31 gennaio
+2027
 così come prodotto
 è una soluzione
 acquosa contenente
 350- < 700 g/kg
 (35- < 70 % in
 peso) di perossido
-di idrogeno. Specifica del peso a secco
-teorico (calcolato):
-la purezza minima
-del perossido di
-idrogeno è di 99,5
-% in peso.
+di idrogeno.
+Specifica del peso a
+secco teorico
+(calcolato): la
+purezza minima del
+perossido di idrogeno è di 99,5 % in
+peso.
 
 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
+
+1
 
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
@@ -9875,65 +11439,6 @@ relative all’immissione sul mercato e all’uso di precursori di esplosivi van
 2. per gli utilizzatori professionali sono stabilite
 procedure operative sicure e misure organizzative
 idonee per la manipolazione di prodotti concentrati.
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-Perossido di
-idrogeno
-
-Perossido di idrogeno
-N. CE: 231-765-0
-N. CAS: 7722-84-1
-
-Il principio attivo 1° febbraio 2017 31 gennaio 2027 2
-così come prodotto
-è una soluzione
-acquosa contenente
-350- < 700 g/kg
-(35- < 70 % in
-peso) di perossido
-di idrogeno. Specifica del peso a secco
-teorico (calcolato):
-la purezza minima
-del perossido di
-idrogeno è di 99,5
-% in peso.
-
-143
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
-Nel valutare il prodotto occorre prestare particolare
-attenzione alle esposizioni, ai rischi e all’efficacia
-attribuiti a eventuali usi contemplati dalla domanda di
-omologazione ma non presi in considerazione nella
-valutazione dei rischi, a livello dell’UE, del principio
-attivo.
-L’omologazione di biocidi è soggetta alle seguenti
-condizioni:
-1. le disposizioni del regolamento (UE) n. 98/2013
-relative all’immissione sul mercato e all’uso di precursori di esplosivi vanno considerate a titolo complementare;
-2. per gli utilizzatori professionali sono stabilite
-procedure operative sicure e misure organizzative
-idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
-sono usati con gli opportuni dispositivi di protezione individuale.
 
 813.12
 
@@ -9955,8 +11460,9 @@ Perossido di idrogeno
 N. CE: 231-765-0
 N. CAS: 7722-84-1
 
-Il principio attivo 1° febbraio 2017 31 gennaio 2027 3
+Il principio attivo 1° febbraio 2017 31 gennaio
 così come prodotto
+2027
 è una soluzione
 acquosa contenente
 350- < 700 g/kg
@@ -9969,15 +11475,7 @@ del perossido di
 idrogeno è di 99,5
 % in peso.
 
-144
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
+2
 
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
@@ -9994,6 +11492,53 @@ procedure operative sicure e misure organizzative
 idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
 sono usati con gli opportuni dispositivi di protezione individuale.
 
+Perossido di
+idrogeno
+
+Perossido di idrogeno
+N. CE: 231-765-0
+N. CAS: 7722-84-1
+
+Il principio attivo 1° febbraio 2017 31 gennaio
+così come prodotto
+2027
+è una soluzione
+acquosa contenente
+350- < 700 g/kg
+(35- < 70 % in
+peso) di perossido
+di idrogeno. Specifica del peso a secco
+teorico (calcolato):
+la purezza minima
+del perossido di
+idrogeno è di 99,5
+% in peso.
+
+3
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione dei rischi, a livello dell’UE, del principio
+attivo.
+L’omologazione di biocidi è soggetta alle seguenti
+condizioni:
+1. le disposizioni del regolamento (UE) n. 98/2013
+relative all’immissione sul mercato e all’uso di precursori di esplosivi vanno considerate a titolo complementare;
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+
+164
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 813.12
 
 O sui biocidi
@@ -10007,15 +11552,28 @@ Grado minimo di
 purezza del principio
 attivo
 
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale.
 Perossido di
 idrogeno
+
+165
 
 Perossido di idrogeno
 N. CE: 231-765-0
 N. CAS: 7722-84-1
 
-Il principio attivo 1° febbraio 2017 31 gennaio 2027 4
+Il principio attivo 1° febbraio 2017 31 gennaio
 così come prodotto
+2027
 è una soluzione
 acquosa contenente
 350- < 700 g/kg
@@ -10028,15 +11586,7 @@ del perossido di
 idrogeno è di 99,5
 % in peso.
 
-145
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
+4
 
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
@@ -10082,8 +11632,9 @@ Perossido di idrogeno
 N. CE: 231-765-0
 N. CAS: 7722-84-1
 
-Il principio attivo 1° febbraio 2017 31 gennaio 2027 5
+Il principio attivo 1° febbraio 2017 31 gennaio
 così come prodotto
+2027
 è una soluzione
 acquosa contenente
 350- < 700 g/kg
@@ -10096,15 +11647,7 @@ del perossido di
 idrogeno è di 99,5
 % in peso.
 
-146
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
+5
 
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
@@ -10120,6 +11663,53 @@ relative all’immissione sul mercato e all’uso di precursori di esplosivi van
 procedure operative sicure e misure organizzative
 idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
 sono usati con gli opportuni dispositivi di protezione individuale.
+
+Perossido di
+idrogeno
+
+Perossido di idrogeno
+N. CE: 231-765-0
+N. CAS: 7722-84-1
+
+Il principio attivo 1° febbraio 2017 31 gennaio
+così come prodotto
+2027
+è una soluzione
+acquosa contenente
+350- < 700 g/kg
+(35- < 70 % in
+peso) di perossido
+di idrogeno. Specifica del peso a secco
+teorico (calcolato):
+la purezza minima
+del perossido di
+idrogeno è di 99,5
+% in peso.
+
+6
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione dei rischi, a livello dell’UE, del principio
+attivo.
+L’omologazione di biocidi è soggetta alle seguenti
+condizioni:
+1. le disposizioni del regolamento (UE) n. 98/2013
+relative all’immissione sul mercato e all’uso di precursori di esplosivi vanno considerate a titolo complementare;
+2. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+
+166
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
 
 813.12
 
@@ -10134,72 +11724,66 @@ Grado minimo di
 purezza del principio
 attivo
 
-Perossido di
-idrogeno
-
-Perossido di idrogeno
-N. CE: 231-765-0
-N. CAS: 7722-84-1
-
-Il principio attivo 1° febbraio 2017 31 gennaio 2027 6
-così come prodotto
-è una soluzione
-acquosa contenente
-350- < 700 g/kg
-(35- < 70 % in
-peso) di perossido
-di idrogeno. Specifica del peso a secco
-teorico (calcolato):
-la purezza minima
-del perossido di
-idrogeno è di 99,5
-% in peso.
-
-Piriproxifene
-
-4-fenossifenil (RS)-2-(2- 970 g/kg
-piridilosi)propiletere
-N. CE: 429-800-1
-N. CAS: 95737-68-1
-
-147
-
 Data di iscrizione
+
+PHMB (1600; CoPo956 g/kg (specifica 1° luglio 2017
+1.8) [cloridrato li(bisiminoimidocarbonil, del peso a secco
+di poliesametile- esametilene idrocloride), calcolato).
+ne biguanide
+Il principio attivo
+(iminoimidocarbonil,
+con un peso
+esametilene idrocloride) così come prodotto
+N. CE: n.d.
+molecolare
+è una soluzione
+medio numerale N. CAS: 27083-27-8 e
+acquosa contenente
+(Mn) di 1600 e 32289-58-0
+il 20 % p/p di
+un indice di
+PHMB (1600; 1.8)
+polidispersità
+(PDI) di 1.8]
+
+167
 
 Scadenza
 dell’iscrizione
 
+30 giugno 2024
+
 Tipo di Disposizioni specifiche
 prodotto
 
-1° febbraio 2015 31 gennaio 2025 18
+2
 
+idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
+sono usati con gli opportuni dispositivi di protezione individuale.
+Il PHMB (1600; 1.8) è considerato candidato alla
+sostituzione in conformità dell’articolo 10 paragrafo 1
+lettera d) del regolamento (UE) n. 528/2012.
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
-valutazione dei rischi, a livello dell’UE, del principio
-attivo.
-L’omologazione di biocidi è soggetta alle seguenti
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo.
+Le omologazioni di biocidi sono soggette alle seguenti
 condizioni:
-1. le disposizioni del regolamento (UE) n. 98/2013
-relative all’immissione sul mercato e all’uso di precursori di esplosivi vanno considerate a titolo complementare;
-2. per gli utilizzatori professionali sono stabilite
-procedure operative sicure e misure organizzative
-idonee. Qualora l’esposizione non possa essere ridotta a livelli accettabili con altri mezzi, i prodotti
-sono usati con gli opportuni dispositivi di protezione individuale.
-Nell’ambito della valutazione a livello dell’UE non
-sono stati considerati tutti gli usi e gli scenari di esposizione. Sono stati esclusi taluni usi e scenari di esposizione, come l’uso da parte di non professionisti.
-Nell’esaminare la domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-valutano, se pertinente per quel particolare prodotto, gli
-usi o gli scenari di esposizione e i rischi per i gruppi di
-persone e le matrici ambientali che non sono stati
-esaminati in maniera rappresentativa nell’ambito della
-valutazione dei rischi effettuata a livello dell’UE. Per i
-prodotti contenenti piriproxifene che possono lasciare
-residui negli alimenti o nei mangimi, gli SV devono
-verificare la necessità di fissare nuove concentrazioni
+1. per gli utilizzatori industriali o professionali sono
+stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
+essere ridotta a un livello accettabile con altri mezzi, i prodotti sono usati con gli opportuni dispositivi
+di protezione individuale;
+2. in considerazione dei rischi identificati per la salute
+umana e per l’ambiente, i prodotti non devono essere autorizzati per il trattamento delle piscine tranne
+qualora si possa dimostrare che i rischi possono essere ridotti a un livello accettabile;
+3. in considerazione dei rischi identificati per la salute
+umana e per l’ambiente, i prodotti non devono essere autorizzati per la disinfezione per immersione
+delle attrezzature mediche tranne qualora si possa
+dimostrare che i rischi possono essere ridotti a un
+livello accettabile;
+4. in considerazione dei rischi identificati per la salute
 
 813.12
 
@@ -10222,44 +11806,59 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-massime o nuovi valori massimi o di modificare quelli
-esistenti in conformità all’OSoE o all’OLALA, nonché
-adottare le opportune misure di riduzione del rischio
-intese a garantire che le concentrazioni massime o i
-valori massimi applicabili non siano superati.
-L’omologazione è soggetta alle seguenti condizioni:
-1. i prodotti omologati per uso professionale devono
-essere utilizzati indossando gli opportuni dispositivi
-di protezione individuale, a meno che nella domanda di omologazione per il prodotto non venga dimostrato che i rischi possono essere ridotti a livelli
-accettabili con altri mezzi,
-2. i prodotti non sono omologati per l’uso diretto nelle
-acque superficiali, a meno che nella domanda di
-omologazione del prodotto non si possa dimostrare
-che i rischi possono essere ridotti a livelli accettabili,
-3. i prodotti destinati a essere utilizzati negli impianti
-di trattamento dei rifiuti sono soggetti ad adeguate
-misure di riduzione del rischio al fine di evitare di
-contaminare la zona esterna all’impianto di trattamento dei rifiuti.
-Polvere di
-pannocchie di
-granturco
+umana, le salviette pronte all’uso non devono essere autorizzate per gli utilizzatori non professionali
+tranne qualora si possa dimostrare che i rischi possono essere ridotti a un livello accettabile;
+5. in considerazione dei rischi identificati per la salute
+umana, le etichette e, se del caso, le schede di dati
+di sicurezza delle salviette pronte all’uso devono
+indicare che l’utilizzo è limitato alle aree non accessibili al pubblico tranne qualora si possa dimostrare che i rischi possono essere ridotti a un livello
+accettabile con altri mezzi.
+L’immissione sul mercato degli articoli trattati è
+subordinata alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo che è stato trattato con PHMB (1600; 1.8) o
+che contiene tale sostanza garantisce che l’etichetta
+rechi le informazioni elencate all’articolo 58 paragrafo
+3 secondo comma del regolamento (UE) n. 528/2012.
+PHMB (1600; CoPo956 g/kg (specifica 1° luglio 2017
+1.8) [cloridrato li(bisiminoimidocarbonil, del peso a secco
+di poliesametile- esametilene idrocloride), calcolato).
+(iminoimidocarbonil,
+ne biguanide
+Il principio attivo
+esametilene idrocloride) così come prodotto
+con un peso
+N. CE: n.d.
+molecolare
+è una soluzione
+medio numerale N. CAS: 27083-27-8 e
+acquosa contenente
+(Mn) di 1600 e 32289-58-0
+il 20 % p/p di
+un indice di
+PHMB (1600; 1.8)
+polidispersità
+(PDI) di 1.8]
 
-148
+168
 
-Non attribuito
+30 giugno 2024
 
-1000 g/kg
+3
 
-1° febbraio 2015 31 gennaio 2025 14
-
-Nell’esaminare domanda di omologazione di un
-prodotto a norma degli articoli 11 e 17 OBioc, gli SV
-devono valutare, se pertinente per quel particolare
-prodotto, gli usi o gli scenari di esposizione e i rischi
-per i gruppi di persone e le matrici ambientali che non
-sono stati esaminati in maniera rappresentativa
-nell’ambito della valutazione dei rischi effettuata a
-livello dall’UE.
+Il PHMB (1600; 1.8) è considerato candidato alla
+sostituzione in conformità dell’articolo 10 paragrafo 1
+lettera d) del regolamento (UE) n. 528/2012.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo. Le omologazioni di biocidi sono
+soggette alle seguenti condizioni:
+1. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta a un livello accettabile con altri mezzi, i pro-
 
 813.12
 
@@ -10282,6 +11881,329 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+dotti sono usati con gli opportuni dispositivi di protezione individuale;
+2. in considerazione dei rischi identificati per la salute
+umana, i prodotti non devono essere autorizzati per
+la disinfezione per immersione delle attrezzature
+tranne qualora si possa dimostrare che i rischi possono essere ridotti a un livello accettabile. In caso
+di omologazione dei prodotti inoltre, in considerazione dei rischi identificati per l’ambiente, le etichette e, se del caso, le schede di dati di sicurezza
+devono indicare che non è consentita l’immissione
+negli impianti di depurazione delle acque reflue
+tranne qualora si possa dimostrare che i rischi possono essere ridotti a un livello accettabile con altri
+mezzi;
+3. in considerazione dei rischi identificati per la salute
+umana, le etichette e, se del caso, le schede di dati
+di sicurezza delle salviette pronte all’uso devono
+indicare che l’utilizzo è limitato alle aree non accessibili al pubblico tranne qualora si possa dimostrare che i rischi possono essere ridotti a un livello
+accettabile con altri mezzi;
+4. per i prodotti che possono lasciare residui negli
+alimenti o nei mangimi, gli SV verificano la
+necessità di fissare nuove concentrazioni massime o
+nuovi valori massimi o di modificare quelli esistenti
+in conformità all’OSoE o all’OLALA, nonché di
+adottare le opportune misure di riduzione del rischio intese a garantire che le concentrazioni massime o i valori massimi applicabili non siano superati.
+L’immissione sul mercato degli articoli trattati è
+subordinata alla seguente condizione:
+
+169
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+la persona responsabile dell’immissione sul mercato di
+un articolo che è stato trattato con PHMB (1600; 1.8) o
+che contiene tale sostanza garantisce che l’etichetta
+rechi le informazioni elencate all’articolo 58 paragrafo
+3 secondo comma del regolamento (UE) n. 528/2012.
+PHMB (1600; CoPo956 g/kg (specifica 1° luglio 2017
+1.8) [cloridrato li(bisiminoimidocarbonil, del peso a secco
+di poliesametile- esametilene idrocloride), calcolato).
+ne biguanide
+Il principio attivo
+(iminoimidocarbonil,
+con un peso
+esametilene idrocloride) così come prodotto
+N. CE: n.d.
+molecolare
+è una soluzione
+medio numerale N. CAS: 27083-27-8 e
+acquosa contenente
+(Mn) di 1600 e 32289-58-0
+il 20 % p/p di
+un indice di
+PHMB (1600; 1.8)
+polidispersità
+(PDI) di 1.8]
+
+170
+
+30 giugno 2027
+
+4
+
+Il PHMB (1600; 1.8) è considerato candidato alla
+sostituzione in conformità all’articolo 10 paragrafo 1
+lettera d) del regolamento (UE) n. 528/2012.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo. Le omologazioni di biocidi sono
+soggette alle seguenti condizioni:
+1. per gli utilizzatori professionali sono stabilite
+procedure operative sicure e misure organizzative
+idonee. Qualora l’esposizione non possa essere ridotta a un livello accettabile con altri mezzi, i prodotti sono usati con gli opportuni dispositivi di protezione individuale;
+2. in considerazione dei rischi rilevati per la salute
+umana e per i comparti acquatico e del suolo, i prodotti non devono essere autorizzati per la disinfezione per immersione degli utensili, a meno che
+non si possa dimostrare che i rischi possono essere
+ridotti a un livello accettabile;
+3. in considerazione dei rischi rilevati per la salute
+umana e per il comparto acquatico, i prodotti non
+devono essere autorizzati per la disinfezione mediante stesura (con una spugnata ecc.) delle superfici, a meno che non si possa dimostrare che i rischi
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+possono essere ridotti a un livello accettabile;
+4. in considerazione dei rischi rilevati per la salute
+umana, le etichette e, se del caso, le schede di dati
+di sicurezza delle salviette pronte all’uso devono
+indicare che l’uso è limitato alle aree non accessibili al pubblico, a meno che non si possa dimostrare
+che i rischi possono essere ridotti a un livello accettabile con altri mezzi;
+5. per i prodotti che possono lasciare residui negli
+alimenti o nei mangimi, gli SV verificano la necessità di fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in
+conformità all’OSoE o all’OLALA, nonché di adottare le opportune misure di riduzione del rischio
+intese a garantire che le concentrazioni massime o i
+valori massimi applicabili non siano superati;
+6. i biocidi contenenti PHMB (1600; 1.8) non sono
+incorporati in materiali e oggetti destinati a venire a
+contatto con le derrate alimentari ai sensi
+dell’ordinanza del DFI del 23 novembre 2005 sui
+materiali e gli oggetti, a meno che il DFI non abbia
+determinato limiti specifici relativi alla cessione di
+PHMB (1600; 1.8) ai prodotti alimentari o non abbia stabilito, a norma della suddetta ordinanza, che
+tali limiti non sono necessari.
+L’immissione sul mercato degli articoli trattati è
+subordinata alla condizione seguente:
+il responsabile dell’immissione sul mercato di un
+articolo che è stato trattato con PHMB (1600; 1.8) o
+che contiene tale sostanza garantisce che l’etichetta
+comunichi le informazioni elencate all’articolo 58
+paragrafo 3 secondo comma del regolamento (UE)
+n. 528/2012.
+
+171
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+PHMB (1600; CoPo956 g/kg (specifica 1° luglio 2017
+1.8) [cloridrato li(bisiminoimidocarbonil, del peso a secco
+di poliesametile- esametiylene idrocloride), calcolato).
+(iminoimidocarbonil,
+ne biguanide
+Il principio attivo
+esametilene idrocloride) così come prodotto
+con un peso
+N. CE: n.d.
+molecolare
+è una soluzione
+medio numerale N. CAS: 27083-27-8 e
+acquosa contenente
+(Mn) di 1600 e 32289-58-0
+il 20 % p/p di
+un indice di
+PHMB (1600; 1.8)
+polidispersità
+(PDI) di 1.8]
+
+172
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+30 giugno 2024
+
+11
+
+Il PHMB (1600; 1.8) è considerato candidato alla
+sostituzione in conformità dell’articolo 10 paragrafo 1
+lettera d) del regolamento (UE) n. 528/2012.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, relativa al
+principio attivo. Le omologazioni di biocidi sono
+soggette alle seguenti condizioni:
+1. per gli utilizzatori industriali o professionali sono
+stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
+essere ridotta a un livello accettabile con altri mezzi, i prodotti sono usati con gli opportuni dispositivi
+di protezione individuale;
+2. in considerazione dei rischi identificati per la salute
+umana, le etichette e, se del caso, le schede di dati
+di sicurezza devono indicare che il caricamento del
+prodotto nel sistema di raffreddamento deve essere
+automatizzato, che la pompa deve essere risciacquata prima della pulizia e che un adeguato dispositivo di protezione individuale deve essere indossato
+durante la fase della pulizia tranne qualora si possa
+dimostrare che i rischi possono essere ridotti a un
+livello accettabile con altri mezzi;
+3. in considerazione dei rischi identificati per le acque,
+i sedimenti e il suolo, le etichette e, se del caso, le
+schede di dati di sicurezza devono indicare che i
+liquidi residui a seguito del drenaggio del sistema
+di ricircolo a circuito chiuso devono essere smaltiti
+come rifiuti pericolosi tranne qualora si possa dimostrare, al momento dell’omologazione, che i ri-
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+schi possono essere ridotti a un livello accettabile
+con altri mezzi.
+L’immissione sul mercato degli articoli trattati è
+subordinata alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+un articolo che è stato trattato con PHMB (1600; 1.8) o
+che contiene tale sostanza garantisce che l’etichetta
+rechi le informazioni elencate all’articolo 58 paragrafo
+3 secondo comma del regolamento (UE) n. 528/2012.
+Piriproxifene
+
+173
+
+4-fenossifenil (RS)-2-(2- 970 g/kg
+piridilosi)propiletere
+N. CE: 429-800-1
+N. CAS: 95737-68-1
+
+1° febbraio 2015 31 gennaio
+2025
+
+18
+
+Nell’ambito della valutazione a livello dell’UE non
+sono stati considerati tutti gli usi e gli scenari di esposizione. Sono stati esclusi taluni usi e scenari di esposizione, come l’uso da parte di non professionisti.
+Nell’esaminare la domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+valutano, se pertinente per quel particolare prodotto, gli
+usi o gli scenari di esposizione e i rischi per i gruppi di
+persone e le matrici ambientali che non sono stati
+esaminati in maniera rappresentativa nell’ambito della
+valutazione dei rischi effettuata a livello dell’UE. Per i
+prodotti contenenti piriproxifene che possono lasciare
+residui negli alimenti o nei mangimi, gli SV devono
+verificare la necessità di fissare nuove concentrazioni
+massime o nuovi valori massimi o di modificare quelli
+esistenti in conformità all’OSoE o all’OLALA, nonché
+adottare le opportune misure di riduzione del rischio
+intese a garantire che le concentrazioni massime o i
+valori massimi applicabili non siano superati.
+L’omologazione è soggetta alle seguenti condizioni:
+1. i prodotti omologati per uso professionale devono
+essere utilizzati indossando gli opportuni dispositivi
+di protezione individuale, a meno che nella doman-
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Polvere di
+pannocchie di
+granturco
+
+Non attribuito
+
+1000 g/kg
+
+1° febbraio 2015 31 gennaio 2025 14
+
 Propan-2-olo
 
 2-propanolo
@@ -10292,16 +12214,57 @@ N. CAS: 67-63-0
 
 1° luglio 2016
 
+174
+
 30 giugno 2026
 
 1
 
+da di omologazione per il prodotto non venga dimostrato che i rischi possono essere ridotti a livelli
+accettabili con altri mezzi;
+2. i prodotti non sono omologati per l’uso diretto nelle
+acque superficiali, a meno che nella domanda di
+omologazione del prodotto non si possa dimostrare
+che i rischi possono essere ridotti a livelli accettabili;
+3. i prodotti destinati a essere utilizzati negli impianti
+di trattamento dei rifiuti sono soggetti ad adeguate
+misure di riduzione del rischio al fine di evitare di
+contaminare la zona esterna all’impianto di trattamento dei rifiuti.
+Nell’esaminare domanda di omologazione di un
+prodotto a norma degli articoli 11 e 17 OBioc, gli SV
+devono valutare, se pertinente per quel particolare
+prodotto, gli usi o gli scenari di esposizione e i rischi
+per i gruppi di persone e le matrici ambientali che non
+sono stati esaminati in maniera rappresentativa
+nell’ambito della valutazione dei rischi effettuata a
+livello dall’UE.
 La valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
 valutazione dei rischi, a livello dell’UE, del principio
 attivo.
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
 
 Propan-2-olo
 
@@ -10347,15 +12310,26 @@ attivo.
 Le omologazioni per i biocidi sono soggette alle
 seguenti condizioni:
 1. per i prodotti che possono lasciare residui negli
-alimenti o nei mangimi occorre esaminare la necessità di fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in
-conformità all'OSoE o all’OLAlA nonché adottare
-le opportune misure di riduzione del rischio intese a
-garantire che le concentrazioni massime o i valori
-massimi applicabili non siano superati;
+alimenti o nei mangimi occorre esaminare la
+necessità di fissare nuove concentrazioni massime o
+nuovi valori massimi o di modificare quelli esistenti
+in conformità all'OSoE o all’OLAlA nonché
+adottare le opportune misure di riduzione del
+rischio intese a garantire che le concentrazioni
+massime o i valori massimi applicabili non siano
+superati;
 2. i biocidi contenenti propan-2-olo non devono essere
 incorporati in materiali e oggetti destinati a venire a
+contatto con le derrate alimentari ai sensi
+dell’ordinanza del DFI del 23 novembre 2005242
+sui materiali e gli oggetti, a meno che il DFI non
+abbia determinato limiti specifici relativi alla
 
-149
+242
+
+175
+
+RS 817.023.21
 
 813.12
 
@@ -10378,24 +12352,79 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-contatto con le derrate alimentari ai sensi
-dell’ordinanza del DFI del 23 novembre 2005239
-sui materiali e gli oggetti, a meno che il DFI non
-abbia determinato limiti specifici relativi alla cessione di propan-2-olo ai prodotti alimentari o non
-abbia stabilito, in virtù di tale ordinanza, che tali
-limiti non sono necessari.
+cessione di propan-2-olo ai prodotti alimentari o
+non abbia stabilito, in virtù di tale ordinanza, che
+tali limiti non sono necessari.
 Propiconazolo
 
-239
+176
 
-150
+1-[[2-(2,4-diclorofenil)4-propil-1,3-diossolan2-il]metil]-1H-1,2,4triazolo
+N. CE: 262-104-4
+N. CAS: 60207-90-1
+
+960 g/kg
+
+1° dicembre 2016 30 novembre
+2026
+
+7
+
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
+dei rischi, a livello dell’UE, del principio attivo.
+L’omologazione è soggetta alle seguenti condizioni:
+1. per gli utilizzatori industriali o professionali devono
+essere definite procedure operative sicure e misure
+organizzative adeguate. Qualora l’esposizione non
+possa essere ridotta a livelli accettabili con altri
+mezzi, i prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
+2. considerati i rischi per il comparto suolo le etichette
+e, se disponibili, le schede di dati di sicurezza devono indicare quali misure vanno adottate per proteggere il suolo in caso di applicazione esterna di
+miscele preservate per prevenire le perdite e minimizzare le emissioni nell’ambiente, a meno che non
+venga dimostrato che i rischi possono essere ridotti
+a livelli accettabili con altri mezzi;
+3. considerati i rischi per il comparto acquatico i
+prodotti non devono essere autorizzati quali sostanze preservanti per miscele destinate a essere applicate su superfici minerali all’esterno, a meno che
+non venga dimostrato che i rischi possono essere
+ridotti a livelli accettabili con altri mezzi.
+L’immissione sul mercato di articoli trattati è subordinata alla seguente condizione:
+la persona responsabile dell’immissione sul mercato di
+
+813.12
+
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+un articolo trattato con propiconazolo o contenente
+propiconazolo deve assicurare che l’etichetta rechi le
+informazioni di cui all’articolo 58 paragrafo 3 secondo
+comma del regolamento (UE) n. 528/2012.
+Propiconazolo
+
+177
 
 1-[[2-(2,4-dicloro-fenil)-4- 930 g/kg
 propil-1,3-diossolan-2il]metil]- 1H-1,2,4-triazolo
 N. CE: 262-104-4
 N. CAS: 60207-90-1
-
-RS 817.023.21
 
 1° aprile 2010
 
@@ -10418,19 +12447,38 @@ rigido e impermeabile per evitare lo scolo diretto
 del prodotto nel suolo e nelle acque, e che
 l’eventuale scolo deve essere raccolto a fini di riutilizzo o smaltimento;
 3. possono inoltre essere rilasciate omologazioni di
+prodotti per il trattamento in situ di legno in ambienti esterni e di legno destinato a essere esposto
+ad agenti atmosferici, solo se sono forniti dati che
+dimostrino la conformità ai requisiti di cui agli articoli 11 e 17 OBioc, se del caso con l’adozione di
+opportune misure di riduzione del rischio.
 
 813.12
 
-O sui biocidi
+Prodotti chimici
 
 Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
 
+Propiconazolo
+
+1-[[2-(2,4-diclorofenil)-4- 930 g/kg
+propil-1,3-diossolan-2il]metil]-1H-1,2,4-triazolo
+N. CE: 262-104-4
+N. CAS: 60207-90-1
+
+Pythium oligan- non pertinente
+drum, ceppo M1
+
+178
+
 Grado minimo di
 purezza del principio
 attivo
+
+Impurezze non
+rilevanti
 
 Data di iscrizione
 
@@ -10440,37 +12488,19 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-prodotti per il trattamento in situ di legno in ambienti esterni e di legno destinato a essere esposto
-ad agenti atmosferici, solo se sono forniti dati che
-dimostrino la conformità ai requisiti di cui agli articoli 11 e 17 OBioc, se del caso con l’adozione di
-opportune misure di riduzione del rischio.
-Propiconazolo
-
-1-[[2-(2,4-diclorofenil)-4- 930 g/kg
-propil-1,3-diossolan-2il]metil]-1H-1,2,4-triazolo
-N. CE: 262-104-4
-N. CAS: 60207-90-1
-
 1° giugno 2015
-
-Propiconazolo
-
-1-[[2-(2,4-diclorofenil)- 4- 960 g/kg
-
-1° dicembre 2016 30 novembre
-
-151
 
 31 maggio 2025 9
 
-7
+1° gennaio 2016 31 dicembre 2025 10
 
 La valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
 omologazione ma non presi in considerazione nella
-valutazione del rischio, a livello dall’UE, della sostanza attiva. L’omologazione è soggetta alle seguenti
-condizioni:
+valutazione del rischio, a livello dall’UE, della sostanza
+attiva.
+L’omologazione è soggetta alle seguenti condizioni:
 1. definizione di procedure operative sicure e di
 adeguate misure organizzative per gli utilizzatori
 industriali o professionali e uso dei prodotti con
@@ -10485,21 +12515,20 @@ informazioni sul rischio di sensibilizzazione cutanea, nonché le informazioni d
 paragrafo 3, secondo comma, del regolamento (UE)
 n. 528/2012.
 Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
+dei rischi, a livello dell’UE, del principio attivo.
+L’omologazione di biocidi è soggetta alle seguenti
+condizioni:
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
-
-propil-1,3-diossolan- 2il]metil]-1H-1,2,4-triazolo
-N. CE: 262-104-4
-N. CAS: 60207-90-1
-
-152
 
 Grado minimo di
 purezza del principio
@@ -10510,73 +12539,30 @@ Data di iscrizione
 Scadenza
 dell’iscrizione
 
-2026
-
 Tipo di Disposizioni specifiche
 prodotto
 
-attenzione alle esposizioni, ai rischi e all’efficacia
-attribuiti a usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
-dei rischi, a livello dell’UE, del principio attivo.
-L’omologazione è soggetta alle seguenti condizioni:
-1. per gli utilizzatori industriali o professionali devono
-essere definite procedure operative sicure e misure
-organizzative adeguate. Qualora l’esposizione non
-possa essere ridotta a livelli accettabili con altri
-mezzi, i prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
-2. considerati i rischi per il comparto suolo le etichette
-e, se disponibili, le schede di dati di sicurezza devono indicare quali misure vanno adottate per proteggere il suolo in caso di applicazione esterna di
-miscele preservate per prevenire le perdite e minimizzare le emissioni nell’ambiente, a meno che non
-venga dimostrato che i rischi possono essere ridotti
-a livelli accettabili con altri mezzi;
-3. considerati i rischi per il comparto acquatico i
-prodotti non devono essere autorizzati quali sostanze preservanti per miscele destinate a essere applicate su superfici minerali all’esterno, a meno che
-non venga dimostrato che i rischi possono essere
-ridotti a livelli accettabili con altri mezzi.
-L’immissione sul mercato di articoli trattati è subordinata alla seguente condizione:
-la persona responsabile dell’immissione sul mercato di
-un articolo trattato con propiconazolo o contenente
-propiconazolo deve assicurare che l’etichetta rechi le
-informazioni di cui all’articolo 58 paragrafo 3 secondo
-comma del regolamento (UE) n. 528/2012.
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Pythium oligan- Non pertinente
-drum, ceppo M1
-
-Impurezze non
-rilevanti
-
-1° gennaio 2016 31 dicembre 2025 10
-
-Nel valutare il prodotto occorre prestare particolare
-attenzione alle esposizioni, ai rischi e all’efficacia
-attribuiti a usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
-dei rischi, a livello dell’UE, del principio attivo.
-L’omologazione di biocidi è soggetta alle seguenti
-condizioni:
 1. per gli utilizzatori industriali o professionali sono
 stabilite procedure operative sicure e misure organizzative idonee;
-2. Qualora l’esposizione non possa essere ridotta a
+2. qualora l’esposizione non possa essere ridotta a
 livelli accettabili con altri mezzi, i prodotti sono
 usati indossando gli opportuni dispositivi di protezione individuale.
-
 Rame piritione
+
+179
+
+bis(1-idrossi-1H-piridin2-tionato-O,S)rame
+N. CE: 238-984-0
+N. CAS: 14915-37-8
 
 950 g/kg
 
 1° ottobre 2016
+
+31 dicembre
+2025
+
+21
 
 Nel valutare il prodotto occorre prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
@@ -10593,26 +12579,11 @@ stabilite procedure operative sicure e misure organizzative idonee. Qualora l’
 essere ridotta a livelli accettabili con altri mezzi, i
 prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
 3. le etichette e, se disponibili, le istruzioni d’uso
-
-153
-
-Denominazione IUPAC
-Numeri di identificazione
-
-bis(1-idrossi-1H-piridin2-tionato-O,S)rame
-N. CE: 238-984-0
-N. CAS: 14915-37-8
-
-Scadenza
-dell’iscrizione
-
-31 dicembre
-2025
-
-Tipo di Disposizioni specifiche
-prodotto
-
-21
+specificano che i bambini devono essere tenuti lontani dalle superfici trattate fino a che queste ultime
+non siano completamente asciutte;
+4. le etichette e, se disponibili, le schede di sicurezza
+specificano che le attività di applicazione, manutenzione e riparazione devono avvenire all’interno
+di un’area isolata, su sostegni rigidi impermeabili
 
 813.12
 
@@ -10635,19 +12606,55 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-specificano che i bambini devono essere tenuti lontani dalle superfici trattate fino a che queste ultime
-non siano completamente asciutte;
-4. le etichette e, se disponibili, le schede di sicurezza
-specificano che le attività di applicazione, manutenzione e riparazione devono avvenire all’interno
-di un’area isolata, su sostegni rigidi impermeabili
 con bunding allo scopo di prevenire perdite dirette
 e ridurre al minimo le emissioni nell’ambiente, affinché qualsiasi perdita o rifiuto contenente rame
 piritione sia raccolto per il riutilizzo o lo smaltimento;
 5. per i prodotti che possono lasciare residui negli
 alimenti o nei mangimi, occorre verificare la necessità di fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in
 conformità all’OSoE o all’OLALA e vanno adottate le opportune misure di riduzione del rischio intese a garantire che le concentrazioni massime o i valori massimi applicabili non siano superati.
+S-metoprene
 
-154
+Isopropil-(2E,4E,7S)-11- 950 g/kg
+metossi-3,7,11-trimetil2,4-dodecadienoato
+N. CE: n. p.
+N. CAS: 65733-16-6
+
+1° settembre
+2015
+
+31 agosto 2025
+
+18
+
+La valutazione del prodotto deve prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, della sostanza
+attiva. L’omologazione è soggetta alle seguenti condizioni: per i prodotti che possono lasciare residui negli
+alimenti o nei mangimi, si verifica la necessità di
+fissare nuove concentrazioni massime o nuovi valori
+massimi o di modificare quelli esistenti in conformità
+all’OSoE o all’OLALA, nonché si adottano le opportune misure di riduzione dei rischi intese a garantire che
+le concentrazioni massime o i valori massimi applicabili non siano superati.
+
+Solfato di rame Solfato di rame pentaidrato999 g/kg
+pentaidrato
+N. CE: 231-847-6 (3)
+N. CAS: 7758-99-8
+
+1° luglio 2015
+
+30 giugno 2025
+
+2
+
+La valutazione del prodotto deve prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+
+180
 
 813.12
 
@@ -10662,11 +12669,6 @@ Grado minimo di
 purezza del principio
 attivo
 
-S-metoprene
-
-Isopropil-(2E,4E,7S)-11- 950 g/kg
-metossi-3,7,11-trimetil2,4-dodecadienoato
-
 Data di iscrizione
 
 Scadenza
@@ -10675,109 +12677,33 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° settembre
-2015
-
-31 agosto 2025
-
-18
-
-La valutazione del prodotto deve prestare particolare
-attenzione alle esposizioni, ai rischi e all’efficacia
-attribuiti a eventuali usi contemplati dalla domanda di
-omologazione ma non presi in considerazione nella
-valutazione del rischio, a livello dell’UE, della sostanza attiva. L’omologazione è soggetta alle seguenti
-condizioni: per i prodotti che possono lasciare residui
-negli alimenti o nei mangimi, si verifica la necessità di
-fissare nuove concentrazioni massime o nuovi valori
-massimi o di modificare quelli esistenti in conformità
-all’OSoE o all’OLALA, nonché si adottano le opportune misure di riduzione dei rischi intese a garantire che
-le concentrazioni massime o i valori massimi applicabili non siano superati.
-
-1° luglio 2015
-
-30 giugno 2025
-
-2
-
-La valutazione del prodotto deve prestare particolare
-attenzione alle esposizioni, ai rischi e all’efficacia
-attribuiti a eventuali usi contemplati dalla domanda di
-omologazione ma non presi in considerazione nella
-valutazione del rischio, a livello dell’UE, della sostanza attiva.
+valutazione del rischio, a livello dell’UE, della sostanza
+attiva.
 L’omologazione è soggetta alle seguenti condizioni:
 definizione di procedure operative sicure e di adeguate
 misure organizzative per gli utilizzatori industriali e/o
 professionali e uso dei prodotti con opportuni dispositivi di protezione individuale, se i rischi non possono
 essere ridotti a livelli accettabili con altri mezzi.
-
-8
-
-Nel valutare il prodotto occorre prestare particolare
-attenzione alle esposizioni, ai rischi e all’efficacia
-attribuiti a usi contemplati dalla domanda di
-omologazione ma non presi in considerazione nella
-
-N. CE: n. p.
-N. CAS: 65733-16-6
-
-Solfato di rame Solfato di rame
-pentaidrato
-pentaidrato
-N. CE: 231-847-6 (3)
-N. CAS: 7758-99-8
-
 Sorbato di
 potassio
 
-155
-
-999 g/kg
+181
 
 sale di potassio dell’acido 990 g/kg
 2,4-esadienoico (1:1), (2E,
 4E)
 N. CE: 246-376-1
+N. CAS: 24634-61-5
 
 1° dicembre 2016 30 novembre
 2026
 
-813.12
+8
 
-Prodotti chimici
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
-N. CAS: 24634-61-5
-
-Spinosad
-
-N. CE: 434-300-1 N. CAS: 850 g/kg
-168316-95-8
-Lo spinosad è una miscela
-al 50-95 % di spinosyn A e
-al 5-50 % di spinosyn D
-Spinosyn A
-
-156
-
-valutazione dei rischi, a livello dell’UE, del principio
-attivo.
+Nel valutare il prodotto occorre prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
+dei rischi, a livello dell’UE, del principio attivo.
 L’omologazione di biocidi è soggetta alle seguenti
 condizioni:
 1. per gli utilizzatori industriali o professionali devono
@@ -10797,9 +12723,49 @@ b. subito dopo il trattamento il legno deve essere
 conservato in un luogo riparato e/o su sostegni
 rigidi impermeabili per evitare lo scolo diretto
 di residui nel suolo o nelle acque,
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
 c. eventuali residui risultanti dall’applicazione del
 prodotto devono essere raccolti al fine del loro
 riutilizzo o smaltimento.
+Spinosad
+
+182
+
+N. CE: 434-300-1 N. CAS: 850 g/kg
+168316-95-8
+Lo spinosad è una miscela
+al 50-95 % di spinosyn A e
+al 5-50 % di spinosyn D
+Spinosyn A
+(2R,3aS,5aR,5bS,9S,13S,1
+4R,16aS, 16bR)-2-[(6desossi-2,3,4-tri-O-metilα-L-mannopiranosil)ossi]13- [[(2R,5S,6R)-5-(dimetilamino)tetraidro-6-metil2H-piran-2-il]ossi]-9-etil2,3,3a,5a,5b,6,9,10,11,12,1
+3,14,16a, 16btetradecaidro-14-metil-1Has-indacene[3,2d]ossaciclododecin-7,15dione
+N. CAS: 131929-60-7
+Spinosyn D
+(2S,3aR,5aS,5bS,9S,13S,1
+4R,16aS, 16bS)-2-[(6desossi-2,3,4-tri-O-metilα-L-mannopiranosil)ossi]13- [[(2R,5S,6R)-5(dimetilamino)tetraidro-6metil-2H-piran-2-il]ossi]-
+
 1° novembre
 2012
 
@@ -10815,38 +12781,6 @@ per i gruppi di persone e le matrici ambientali che non
 sono stati esaminati in maniera rappresentativa
 nell’ambito della valutazione dei rischi effettuata
 dall’UE.
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-(2R,3aS,5aR,5bS,9S,13S,1
-4R,16aS, 16bR)-2-[(6desossi-2,3,4-tri-O-metilα-L-mannopiranosil)ossi]13- [[(2R,5S,6R)-5(dimetilamino)tetraidro-6metil-2H-piran-2-il]ossi]9-etil2,3,3a,5a,5b,6,9,10,11,12,1
-3,14,16a, 16btetradecaidro-14-metil-1Has-indacene[3,2d]ossaciclododecin-7,15dione N. CAS: 131929-607
-Spinosyn D
-(2S,3aR,5aS,5bS,9S,13S,1
-4R,16aS, 16bS)-2-[(6desossi-2,3,4-tri-O-metilα-L-mannopiranosil)ossi]13- [[(2R,5S,6R)-5(dimetilamino)tetraidro-6metil-2H-piran-2-il]ossi]9-etil2,3,3a,5a,5b,6,9,10,11,12,1
-3,14,16a, 16btetradecaidro-4,14-dimetil1H- as-indacene[3,2d]ossaciclododecin- 7,15dione N. CAS: 131929-630
-
-157
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
 L’omologazione è soggetta alle seguenti condizioni:
 1. l’omologazione è subordinata ad adeguate misure
 di limitazione dei rischi. In particolare i prodotti
@@ -10865,6 +12799,64 @@ superate.
 
 813.12
 
+O sui biocidi
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+1° aprile 2010
+
+31 marzo 2020
+
+8
+
+9-etil2,3,3a,5a,5b,6,9,10,11,12,1
+3,14,16a, 16btetradecaidro-4,14-dimetil1H- as-indacene[3,2d]ossaciclododecin- 7,15dione
+N. CAS: 131929-63-0
+Tebuconazolo
+
+183
+
+1-(4-clorofenil)-4,4950 g/kg
+dimetil-3-(1,2,4-triazol-1ilmetil) pentan-3-olo
+N. CE: 403-640-2
+N. CAS: 107534-96-3
+
+L’omologazione è soggetta alle seguenti condizioni:
+1. visti i rischi evidenziati per il suolo e l’ambiente
+acquatico, è necessario adottare misure adeguate di
+riduzione del rischio per la tutela di queste
+matrici.In particolare, le etichette o le schede di dati
+di sicurezza dei prodotti ai quali è stata rilasciata
+un’omologazione per uso industriale devono indicare che, subito dopo il trattamento, il legno deve
+essere stoccato in un luogo riparato o su un ripiano
+rigido e impermeabile, per evitare lo scolo diretto
+nel suolo e nelle acque, e che l’eventuale scolo deve
+essere raccolto a fini di riutilizzo o smaltimento.
+2. possono essere rilasciate omologazioni di prodotti
+per il trattamento in situ di legno in ambienti esterni
+e di legno destinato a essere esposto ad agenti
+atmosferici, solo se sono forniti dati che dimostrino
+la conformità ai requisiti di cui agli articoli 11 e 17
+OBioc, se del caso con l’adozione di opportune
+misure di riduzione del rischio.
+
+813.12
+
 Prodotti chimici
 
 Nome comune
@@ -10876,7 +12868,7 @@ Tebuconazolo
 
 Tebuconazolo
 
-158
+184
 
 Grado minimo di
 purezza del principio
@@ -10891,33 +12883,6 @@ Tipo di Disposizioni specifiche
 prodotto
 
 1-(4-clorofenil)-4,4950 g/kg
-dimetil-3-(1,2,4-triazol-1ilmetil) pentan-3-olo N.
-CE: 403-640-2 N. CAS:
-107534-96-3
-
-1° aprile 2010
-
-31 marzo 2020
-
-8
-
-L’omologazione è soggetta alle seguenti condizioni:
-1. visti i rischi evidenziati per il suolo e l’ambiente
-acquatico, è necessario adottare misure adeguate di
-riduzione del rischio per la tutela di queste matrici.
-In particolare, le etichette o le schede di dati di sicurezza dei prodotti ai quali è stata rilasciata
-un’omologazione per uso industriale devono indicare che, subito dopo il trattamento, il legno deve
-essere stoccato in un luogo riparato o su un ripiano
-rigido e impermeabile, per evitare lo scolo diretto
-nel suolo e nelle acque, e che l’eventuale scolo deve essere raccolto a fini di riutilizzo o smaltimento.
-2. possono essere rilasciate omologazioni di prodotti
-per il trattamento in situ di legno in ambienti esterni
-e di legno destinato a essere esposto ad agenti atmosferici, solo se sono forniti dati che dimostrino la
-conformità ai requisiti di cui agli articoli 11 e 17
-OBioc, se del caso con l’adozione di opportune
-misure di riduzione del rischio.
-
-1-(4-clorofenil)-4,4950 g/kg
 dimetil- 3-(1,2,4-triazol-1ilmetil)pentan-3-olo
 N. CE: 403-640-2
 N. CAS: 107534-96-3
@@ -10928,15 +12893,45 @@ N. CAS: 107534-96-3
 
 7
 
-Il tebuconazolo è considerato un candidato alla sostituzione in conformità dell’articolo 10, paragrafo 1,
-lettera d) del regolamento (UE) n. 528/2012. La valutazione del prodotto deve prestare particolare attenzione
-alle esposizioni, ai rischi e all’efficacia attribuiti a
-eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione,
-a livello dall’UE, del rischio del principio attivo.
+Il tebuconazolo è considerato un candidato alla sostituzione in conformità dell’articolo 10, paragrafo 1, lettera
+d) del regolamento (UE) n. 528/2012. La valutazione
+del prodotto deve prestare particolare attenzione alle
+esposizioni, ai rischi e all’efficacia attribuiti a eventuali
+usi contemplati dalla domanda di omologazione ma
+non presi in considerazione nella valutazione, a livello
+dall’UE, del rischio del principio attivo.
 L’omologazione è soggetta alle seguenti condizioni:
 per gli utilizzatori industriali devono essere stabilite
 procedure operative sicure e misure organizzative
 idonee. Qualora l’esposizione non possa essere ridotta
+a livelli accettabili con altri mezzi, i prodotti devono
+essere usati indossando gli opportuni dispositivi di
+protezione individuale.
+
+1-(4-clorofenil)-4,4950 g/kg
+dimetil- 3-(1,2,4-triazol-1ilmetil)pentan-3-olo
+N. CE: 403-640-2
+N. CAS: 107534-96-3
+
+1° luglio 2015
+
+30 giugno 2025
+
+10
+
+Il tebuconazolo è considerato un candidato alla
+sostituzione in conformità dell’articolo 10, paragrafo 1,
+lettera d) del regolamento (UE) n. 528/2012. La valutazione del prodotto deve prestare particolare attenzione
+alle esposizioni, ai rischi e all’efficacia attribuiti a
+eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione,
+a livello dall’UE, del rischio del principio attivo.
+Le omologazioni sono soggette alle seguenti condizioni:
+1. per gli utilizzatori industriali o professionali devono
+essere stabilite procedure operative sicure e misure
+organizzative idonee. Qualora l’esposizione non
+possa essere ridotta a livelli accettabili con altri mezzi, i prodotti devono essere usati indossando
+gli opportuni dispositivi di protezione individuale;
+2. alla luce dei rischi per il comparto suolo, il tebuco-
 
 813.12
 
@@ -10959,47 +12954,24 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-a livelli accettabili con altri mezzi, i prodotti devono
-essere usati indossando gli opportuni dispositivi di
-protezione individuale.
-Tebuconazolo
-
-950 g/kg
-1-(4-clorofenil)-4,4dimetil- 3-(1,2,4-triazol-1ilmetil)pentan-3-olo
-N. CE: 403-640-2
-N. CAS: 107534-96-3
-
-1° luglio 2015
-
-30 giugno 2025
-
-10
-
-Il tebuconazolo è considerato un candidato alla
-sostituzione in conformità dell’articolo 10, paragrafo 1,
-lettera d) del regolamento (UE) n. 528/2012. La valutazione del prodotto deve prestare particolare attenzione
-alle esposizioni, ai rischi e all’efficacia attribuiti a
-eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione,
-a livello dall’UE, del rischio del principio attivo. Le
-omologazioni sono soggette alle seguenti condizioni:
-1. per gli utilizzatori industriali o professionali devono
-essere stabilite procedure operative sicure e misure
-organizzative idonee. Qualora l’esposizione non
-possa essere ridotta a livelli accettabili con altri mezzi, i prodotti devono essere usati indossando
-gli opportuni dispositivi di protezione individuale;
-2. alla luce dei rischi per il comparto suolo, il tebuconazolo non deve essere utilizzato in sigillanti per
+nazolo non deve essere utilizzato in sigillanti per
 giunti verticali su muri esterni di edifici residenziali
 (ad esempio tra due case), a meno che nella relativa
 domanda di omologazione non venga dimostrato
 che i rischi possono essere ridotti a livelli accettabili con altri mezzi.
-
 Tetraborato di
 disodio
+
+185
 
 Tetraborato di disodio
 990 g/kg
 N. CE: 215-540-4
 N. CAS (anidro): 1330-434
+N. CAS (pentaidrato):
+12179-04-3
+N. CAS (decaidrato):
+1303-96-4
 
 1° settembre
 2011
@@ -11012,40 +12984,9 @@ Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV
 devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti
 al prodotto, nonché l’uso o gli scenari di esposizione
-
-159
-
-813.12
-
-Prodotti chimici
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-N. CAS (pentaidrato):
-12179-04-3
-N. CAS (decaidrato):
-1303-96-4
-
-160
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
 che non sono stati esaminati in maniera rappresentativa
-nell’ambito della valutazione dei rischi effettuata dalla
-UE.
+nell’ambito della valutazione dei rischi effettuata
+dalla UE.
 Prima che l’ON rilasci l’omologazione per il prodotto,
 gli SV valutano i rischi e successivamente assicurano
 che siano prese opportune misure o che siano imposte
@@ -11062,41 +13003,6 @@ professionali;
 2. in considerazione dei rischi rilevati a carico della
 matrice suolo e della matrice acqua, non possono
 essere omologati prodotti per il trattamento in situ
-di legno in ambienti esterni o di legno destinato a
-essere esposto agli agenti atmosferici a meno che
-non siano presentati dati che dimostrino la conformità ai requisiti di cui agli articoli 11 e 17 OBioc,
-se del caso con l’adozione di opportune misure di
-riduzione dei rischi. In particolare, le etichette o le
-schede di dati di sicurezza relative ai prodotti omologati per uso industriale specificano che, dopo il
-trattamento, il legno deve essere conservato in un
-luogo riparato o su ripiani rigidi impermeabili al
-fine di evitare lo scolo diretto del prodotto nel suolo
-o nelle acque, e che gli eventuali scoli devono
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
-essere raccolti a fini di riutilizzo o smaltimento.
-
-161
 
 813.12
 
@@ -11107,15 +13013,6 @@ Nome comune
 Denominazione IUPAC
 Numeri di identificazione
 
-Thiacloprid
-
-(Z)-3-(6-cloro-3- piridil- 975 g/kg
-metile)-1,3- tiazolidin-2ilidenecianamide
-N. CE: n.d.
-N. CAS: 111988-49-9
-
-162
-
 Grado minimo di
 purezza del principio
 attivo
@@ -11128,7 +13025,30 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° gennaio 2010 31 dicembre 2019 8
+di legno in ambienti esterni o di legno destinato a
+essere esposto agli agenti atmosferici a meno che
+non siano presentati dati che dimostrino la conformità ai requisiti di cui agli articoli 11 e 17 OBioc,
+se del caso con l’adozione di opportune misure di
+riduzione dei rischi. In particolare, le etichette o le
+schede di dati di sicurezza relative ai prodotti omologati per uso industriale specificano che, dopo il
+trattamento, il legno deve essere conservato in un
+luogo riparato o su ripiani rigidi impermeabili al
+fine di evitare lo scolo diretto del prodotto nel suolo
+o nelle acque, e che gli eventuali scoli devono
+essere raccolti a fini di riutilizzo o smaltimento.
+Thiacloprid
+
+186
+
+(Z)-3-(6-cloro-3- piridil- 975 g/kg
+metile)-1,3- tiazolidin-2ilidenecianamide
+N. CE: n.d.
+N. CAS: 111988-49-9
+
+1° gennaio 2010 31 dicembre
+2019
+
+8
 
 Nell’esaminare la domanda di omologazione di un
 prodotto secondo gli articoli 11 e 17 OBioc, gli SV devono valutare, se pertinente per quel prodotto particolare, i gruppi di persone che possono essere esposti al
@@ -11144,12 +13064,7 @@ L’omologazione del prodotto può essere concessa solo
 se nella domanda si dimostra che è possibile ridurre i
 rischi a livelli accettabili.
 L’omologazione è soggetta alle seguenti condizioni:
-1. alla luce delle constatazioni fatte durante la valutazione del rischio, i prodotti omologati per usi industriali o professionali devono essere utilizzati indossando gli opportuni dispositivi di protezione
-individuale, a meno che la domanda di omologazione del prodotto non dimostri che è possibile ridurre a un livello accettabile, con altri mezzi, i rischi per gli utilizzatori industriali o professionali;
-2. in considerazione dei rischi rilevati a carico della
-matrice suolo e della matrice acqua, occorre prendere opportune misure di riduzione del rischio al
-fine di tutelare dette matrici. In particolare, le etichette o le schede di dati di sicurezza relative ai
-prodotti omologati per uso industriale debbono specificare che, dopo il trattamento, il legno deve essere conservato in un luogo riparato o su ripiani rigidi
+1. alla luce delle constatazioni fatte durante la valutazione del rischio, i prodotti omologati per usi industriali o professionali devono essere utilizzati in-
 
 813.12
 
@@ -11172,6 +13087,14 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+dossando gli opportuni dispositivi di protezione individuale, a meno che la domanda di omologazione
+del prodotto non dimostri che è possibile ridurre a
+un livello accettabile, con altri mezzi, i rischi per gli
+utilizzatori industriali o professionali;
+2. in considerazione dei rischi rilevati a carico della
+matrice suolo e della matrice acqua, occorre prendere opportune misure di riduzione del rischio al
+fine di tutelare dette matrici. In particolare, le etichette o le schede di dati di sicurezza relative ai
+prodotti omologati per uso industriale debbono specificare che, dopo il trattamento, il legno deve essere conservato in un luogo riparato o su ripiani rigidi
 impermeabili al fine di evitare lo scolo diretto del
 prodotto sul suolo o nelle acque, e che gli eventuali
 scoli devono essere raccolti a fini di riutilizzo o
@@ -11186,7 +13109,7 @@ se del caso, di opportune misure di riduzione del
 rischio.
 Thiamethoxam
 
-163
+187
 
 Thiamethoxam
 N. CE: 428-650-4
@@ -11203,14 +13126,6 @@ N. CAS: 153719-23-4
 L’omologazione è soggetta alle seguenti condizioni:
 1. in considerazione dei rischi di utilizzo rilevati, i
 prodotti omologati per uso industriale o professionale devono essere utilizzati con gli opportuni dispositivi di protezione individuale, a meno che la
-domanda di omologazione non dimostri che è possibile ridurre a un livello accettabile, con altri mezzi, i rischi per gli utilizzatori industriali o professionali;
-2. visti i rischi evidenziati per il suolo e l’ambiente
-acquatico, è necessario adottare misure adeguate
-per la tutela di queste matrici. In particolare, le etichette o le schede di dati di sicurezza dei prodotti
-per i quali è stata rilasciata un’omologazione per
-uso industriale devono indicare che, subito dopo il
-trattamento, il legno trattato deve essere stoccato in
-un luogo riparato o su un ripiano duro e impermeabile per evitare lo scolo diretto del prodotto nel suo-
 
 813.12
 
@@ -11233,7 +13148,14 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-lo o nelle acque, e che gli eventuali scoli devono
+domanda di omologazione non dimostri che è possibile ridurre a un livello accettabile, con altri mezzi, i rischi per gli utilizzatori industriali o professionali;
+2. visti i rischi evidenziati per il suolo e l’ambiente
+acquatico, è necessario adottare misure adeguate
+per la tutela di queste matrici. In particolare, le etichette o le schede di dati di sicurezza dei prodotti
+per i quali è stata rilasciata un’omologazione per
+uso industriale devono indicare che, subito dopo il
+trattamento, il legno trattato deve essere stoccato in
+un luogo riparato o su un ripiano duro e impermeabile per evitare lo scolo diretto del prodotto nel suolo o nelle acque, e che gli eventuali scoli devono
 essere raccolti a fini di riutilizzo o smaltimento;
 3. non devono inoltre essere rilasciate omologazioni
 di prodotti per il trattamento in situ del legno in
@@ -11241,7 +13163,7 @@ ambienti esterni e di legno destinato a essere esposto agli agenti atmosferici, 
 l’adozione di opportune misure di riduzione del rischio.
 Thiamethoxam
 
-164
+188
 
 Thiamethoxam
 N. CE: 428-650-4
@@ -11260,17 +13182,6 @@ valutano, se pertinente per quel particolare prodotto, gli
 usi o gli scenari di esposizione e i rischi per i gruppi di
 persone e le matrici ambientali che non sono stati
 esaminati in maniera rappresentativa nell’ambito della
-valutazione dei rischi effettuata a livello dell’UE. Non
-possono essere omologati prodotti per l’applicazione a
-pennello, a meno che non si dimostri, sulla base di dati
-concreti, che il prodotto soddisfa i requisiti di cui agli
-articoli 11 e 17 OBioc, eventualmente applicando
-opportune misure di riduzione del rischio se necessario.
-Per i prodotti contenenti tiametoxam che possono
-lasciare residui negli alimenti o nei mangimi, gli SV
-devono verificare la necessità di fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in conformità all’OSoE o
-all’OLALA, nonché adottare le opportune misure di
-riduzione del rischio intese a garantire che le concen-
 
 813.12
 
@@ -11293,7 +13204,17 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-trazioni massime o i valori massimi applicabili non
+valutazione dei rischi effettuata a livello dell’UE. Non
+possono essere omologati prodotti per l’applicazione a
+pennello, a meno che non si dimostri, sulla base di dati
+concreti, che il prodotto soddisfa i requisiti di cui agli
+articoli 11 e 17 OBioc, eventualmente applicando
+opportune misure di riduzione del rischio se necessario.
+Per i prodotti contenenti tiametoxam che possono
+lasciare residui negli alimenti o nei mangimi, gli SV
+devono verificare la necessità di fissare nuove concentrazioni massime o nuovi valori massimi o di modificare quelli esistenti in conformità all’OSoE o
+all’OLALA, nonché adottare le opportune misure di
+riduzione del rischio intese a garantire che le concentrazioni massime o i valori massimi applicabili non
 siano superati. Non sono omologati i prodotti la cui
 applicazione determina emissioni inevitabili verso
 impianti di depurazione o direttamente nelle acque
@@ -11307,12 +13228,34 @@ essere usati indossando gli opportuni dispositivi di
 protezione individuale, a meno che nella domanda
 di omologazione per il prodotto non si dimostri che
 i rischi per gli utenti professionali possono essere
-ridotti a livelli accettabili con altri mezzi,
+ridotti a livelli accettabili con altri mezzi;
 2. se del caso, si adottano misure volte a proteggere le
 api mellifere.
-Tiabendazolo
 
-165
+189
+
+813.12
+
+Prodotti chimici
+
+Nome comune
+
+Denominazione IUPAC
+Numeri di identificazione
+
+Grado minimo di
+purezza del principio
+attivo
+
+Data di iscrizione
+
+Scadenza
+dell’iscrizione
+
+Tipo di Disposizioni specifiche
+prodotto
+
+Tiabendazolo
 
 2-(tiazol-4-il)benzimidazolo
 N. CE: 205-725-8
@@ -11326,25 +13269,45 @@ N. CAS: 148-79-8
 
 8
 
+190
+
 L’omologazione è soggetta alle seguenti condizioni:
 1. alla luce delle constatazioni fatte durante la valutazione del rischio, i prodotti omologati per uso industriale o professionale, con riguardo ai trattamenti a
 doppio vuoto e per immersione, devono essere utilizzati con gli adeguati dispositivi di protezione individuale, a meno che la domanda di omologazione
 del prodotto non dimostri che è possibile ridurre a
 un livello accettabile, con altri mezzi, i rischi per gli
-utilizzatori industriali o professionali.
+utilizzatori industriali o professionali;
 2. visti i rischi evidenziati per il suolo e l’ambiente
 acquatico, è necessario adottare misure adeguate di
 riduzione del rischio per la tutela di queste matrici.
 In particolare, le etichette o le schede di dati di sicurezza dei prodotti ai quali è stata rilasciata
+un’omologazione per uso industriale devono indicare che, subito dopo il trattamento, il legno deve
+essere stoccato in un luogo riparato o su un ripiano
+duro e impermeabile, per evitare scoli diretti di
+prodotto nel suolo e nelle acque, e che eventuali
+scoli devono essere raccolti a fini di riutilizzo o
+smaltimento;
+3. non devono essere rilasciate omologazioni di
+prodotti per il trattamento in situ di legno in ambienti esterni e di legno destinato a essere esposto
+agli agenti atmosferici, a meno che non siano stati
+presentati dati sufficienti a dimostrare la conformità
+del prodotto ai requisiti di cui agli articoli 11 e 17
+OBioc, se del caso con l’adozione di opportune misure di riduzione del rischio.
 
 813.12
 
-Prodotti chimici
+O sui biocidi
 
 Nome comune
 
 Denominazione IUPAC
 Numeri di identificazione
+
+Tolilfluanide
+
+Tolilfluanide
+
+191
 
 Grado minimo di
 purezza del principio
@@ -11358,22 +13321,6 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-un’omologazione per uso industriale devono indicare che, subito dopo il trattamento, il legno deve
-essere stoccato in un luogo riparato o su un ripiano
-duro e impermeabile, per evitare scoli diretti di
-prodotto nel suolo e nelle acque, e che eventuali
-scoli devono essere raccolti a fini di riutilizzo o
-smaltimento.
-3. non devono essere rilasciate omologazioni di
-prodotti per il trattamento in situ di legno in ambienti esterni e di legno destinato a essere esposto
-agli agenti atmosferici, a meno che non siano stati
-presentati dati sufficienti a dimostrare la conformità
-del prodotto ai requisiti di cui agli articoli 11 e 17
-OBioc, se del caso con l’adozione di opportune misure di riduzione del rischio.
-Tolilfluanide
-
-166
-
 960 g/kg
 Dicloro-N[(dimetilammino) solfonil]fluoro- N- (ptolil)metansolfenammide/
 Tolilfluanide
@@ -11383,6 +13330,15 @@ N. CAS: 731-27-1
 1° ottobre 2011
 
 30 settembre 20218
+
+N-(Diclorofluorometiltio)- 960 g/kg
+N′,N′-dimetil-N-ptolilsulfamide
+N. CE: 211-986-9
+N. CAS: 731-27-1
+
+1° luglio 2016
+
+31 dicembre 2025 21
 
 I prodotti non possono essere omologati per il trattamento in situ di legno in ambienti esterni o di legno
 destinato a essere esposto agli agenti atmosferici.
@@ -11395,48 +13351,12 @@ un livello accettabile con altri mezzi;
 2. in considerazione dei rischi rilevati a carico della
 matrice suolo e della matrice acqua, occorre prendere opportune misure di riduzione del rischio al
 fine di tutelare dette matrici. In particolare, le etichette o le schede di dati di sicurezza relative ai
-
-813.12
-
-O sui biocidi
-
-Nome comune
-
-Denominazione IUPAC
-Numeri di identificazione
-
-Grado minimo di
-purezza del principio
-attivo
-
-Data di iscrizione
-
-Scadenza
-dell’iscrizione
-
-Tipo di Disposizioni specifiche
-prodotto
-
 prodotti omologati per uso industriale o professionale specificano che, dopo il trattamento, il legno
 deve essere conservato in un luogo riparato o su
-ripiani rigidi
-impermeabili al fine di evitare lo scolo diretto del
-prodotto nel suolo o nelle acque, e che gli eventuali
-scoli devono essere raccolti a fini di riutilizzo o
-smaltimento.
-Tolilfluanide
-
-167
-
-N-(Diclorofluorometiltio)- 960 g/kg
-N′,N′-dimetil-N-ptolilsulfamide
-N. CE: 211-986-9
-N. CAS: 731-27-1
-
-1° luglio 2016
-
-31 dicembre 2025 21
-
+ripiani rigidi impermeabili al fine di evitare lo scolo
+diretto del prodotto nel suolo o nelle acque, e che
+gli eventuali scoli devono essere raccolti a fini di
+riutilizzo o smaltimento.
 La valutazione del prodotto deve prestare particolare
 attenzione alle esposizioni, ai rischi e all’efficacia
 attribuiti a eventuali usi contemplati dalla domanda di
@@ -11444,18 +13364,6 @@ omologazione ma non presi in considerazione nella
 valutazione del rischio, a livello dell’UE, del principio
 attivo. Qualora i prodotti contenenti tolilfluanide
 fossero quindi omologati per l'uso ad opera di utilizzatori non professionali, chiunque immetta sul mercato
-tali prodotti è tenuto a garantire che i prodotti siano
-forniti con gli appositi guanti protettivi.
-Le omologazioni sono soggette alle seguenti condizioni:
-1. i prodotti contenenti tolilfluanide non possono
-essere omologati o utilizzati per controllare la formazione e la fissazione di organismi incrostanti su
-imbarcazioni d’acqua dolce;
-2. per gli utilizzatori industriali o professionali sono
-stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
-essere ridotta a livelli accettabili con altri mezzi, i
-prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
-3. le etichette e, se del caso, le istruzioni per l’uso
-specificano che i bambini devono essere tenuti lon-
 
 813.12
 
@@ -11478,7 +13386,18 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-tani dalle superfici trattate fino a che queste ultime
+tali prodotti è tenuto a garantire che i prodotti siano
+forniti con gli appositi guanti protettivi.
+Le omologazioni sono soggette alle seguenti condizioni:
+1. i prodotti contenenti tolilfluanide non possono
+essere omologati o utilizzati per controllare la formazione e la fissazione di organismi incrostanti su
+imbarcazioni d’acqua dolce;
+2. per gli utilizzatori industriali o professionali sono
+stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
+essere ridotta a livelli accettabili con altri mezzi, i
+prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
+3. le etichette e, se del caso, le istruzioni per l’uso
+specificano che i bambini devono essere tenuti lontani dalle superfici trattate fino a che queste ultime
 non siano completamente asciutte;
 4. le etichette e, se del caso, le schede dei dati di
 sicurezza relative ai prodotti omologati specificano
@@ -11489,17 +13408,8 @@ che le perdite o i rifiuti eventuali contenenti tolilfluanide devono essere racc
 5. per i prodotti che possono lasciare residui negli
 alimenti o nei mangimi, occorre esaminare la necessità di fissare nuove concentrazioni massime o
 nuovi valori massimi o di modificare quelli esistenti
-in conformità all’OSoE o all’OLAlA, nonché adottare le opportune misure di riduzione del rischio
-intese a garantire che le concentrazioni massime o i
-valori massimi applicabili non siano superati. Per
-gli articoli trattati, si applica la seguente condizione: se un articolo è stato trattato con uno o più biocidi contenenti tolilfluanide o vi sono stati incorporati intenzionalmente uno o più biocidi contenenti
-tale sostanza, e se necessario a causa della possibilità di contatto con la pelle e di rilascio del tolilfluanide nell’ambiente nelle normali condizioni
-d’impiego, la persona responsabile dell’immissione
-sul mercato di tale articolo provvede a che
-l’etichetta rechi le informazioni sul rischio di sensibilizzazione cutanea, nonché le informazioni di cui
-all’articolo 58, paragrafo 3, secondo comma del
 
-168
+192
 
 813.12
 
@@ -11522,12 +13432,21 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-regolamento (UE) n. 528/2012240.
+in conformità all’OSoE o all’OLAlA, nonché adottare le opportune misure di riduzione del rischio
+intese a garantire che le concentrazioni massime o i
+valori massimi applicabili non siano superati. Per
+gli articoli trattati, si applica la seguente condizione: se un articolo è stato trattato con uno o più biocidi contenenti tolilfluanide o vi sono stati incorporati intenzionalmente uno o più biocidi contenenti
+tale sostanza, e se necessario a causa della possibilità di contatto con la pelle e di rilascio del tolilfluanide nell’ambiente nelle normali condizioni
+d’impiego, la persona responsabile dell’immissione
+sul mercato di tale articolo provvede a che
+l’etichetta rechi le informazioni sul rischio di sensibilizzazione cutanea, nonché le informazioni di cui
+all’articolo 58, paragrafo 3, secondo comma del
+regolamento (UE) n. 528/2012243.
 Tralopyril
 
-240
+243
 
-169
+193
 
 4-bromo-2-(4-clorofenil) - 975 g/kg
 5- (trifluorometil)-1Hpirrol-3- carbonitrile
@@ -11553,18 +13472,6 @@ non professionali, chiunque immetta sul mercato
 prodotti contenenti tralopyril destinati a utilizzatori non
 professionali è tenuto a garantire che i prodotti siano
 forniti con gli appositi guanti protettivi.
-Le omologazioni per i biocidi sono soggette alle
-seguenti condizioni:
-1. per gli utilizzatori industriali o professionali vanno
-stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
-essere ridotta a livelli accettabili con altri mezzi, i
-prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
-2. le etichette e, se del caso, le istruzioni per l’uso
-specificano che i bambini devono essere tenuti lontani dalle superfici trattate fino a che queste ultime
-non siano completamente asciutte;
-3. le etichette e, se del caso, le schede di dati di
-sicurezza relative ai prodotti omologati specificano
-che le attività di applicazione, manutenzione e riparazione devono avvenire all’interno di un’area isolata, su sostegni rigidi impermeabili con bunding o
 
 813.12
 
@@ -11587,6 +13494,18 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
+Le omologazioni per i biocidi sono soggette alle
+seguenti condizioni:
+1. per gli utilizzatori industriali o professionali vanno
+stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
+essere ridotta a livelli accettabili con altri mezzi, i
+prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
+2. le etichette e, se del caso, le istruzioni per l’uso
+specificano che i bambini devono essere tenuti lontani dalle superfici trattate fino a che queste ultime
+non siano completamente asciutte;
+3. le etichette e, se del caso, le schede di dati di
+sicurezza relative ai prodotti omologati specificano
+che le attività di applicazione, manutenzione e riparazione devono avvenire all’interno di un’area isolata, su sostegni rigidi impermeabili con bunding o
 sul suolo coperto da un materiale impermeabile,
 allo scopo di prevenire perdite e minimizzare le
 emissioni nell’ambiente, e che eventuali perdite o
@@ -11598,33 +13517,8 @@ nuovi valori massimi o di modificare quelli esistenti
 in conformità all'OSoE o all’OLAlA, nonché adottare le opportune misure di riduzione del rischio
 intese a garantire che le concentrazioni massime o i
 valori massimi applicabili non siano superati.
-Transflutrina
 
-170
-
-2,3,5,6-tetrafluorobenzil 965 g/kg di configu- 1° novembre
-razione 1R-trans
-2015
-(1R,3S)-3-(2,2diclorovinil)- 2,2dimetilciclopropancarbossilato o 2,3,5,6tetrafluorobenzil (1R)trans-3-(2,2-diclorovinil)2,2- dimetilciclopropancarbossilato
-N. CE: 405-060-5
-N. CAS: 118712-89-3
-
-31 ottobre 2025
-
-18
-
-La valutazione del prodotto deve prestare particolare
-attenzione alle esposizioni, ai rischi e all’efficacia
-attribuiti a eventuali usi contemplati dalla domanda di
-omologazione ma non presi in considerazione nella
-valutazione del rischio, a livello dell’UE, della sostanza attiva. L’omologazione è soggetta alla seguente
-condizione: tenuto conto dei rischi per le matrici
-ambientali (acqua, sedimenti e suolo), non è consentito
-l’uso della transflutrina in vaporizzatori per impiego in
-ambienti chiusi o in spirali insetticide, a meno che nella
-domanda di omologazione per il prodotto non sia
-dimostrato che i rischi possono essere ridotti a livelli
-accettabili.
+194
 
 813.12
 
@@ -11635,6 +13529,15 @@ Nome comune
 Denominazione IUPAC
 Numeri di identificazione
 
+Transflutrina
+
+2,3,5,6-tetrafluorobenzil 965 g/kg di configu- 1° novembre
+(1R,3S)-3-(2,2razione 1R-trans
+2015
+diclorovinil)- 2,2dimetilciclopropancarbossilato o 2,3,5,6tetrafluorobenzil (1R)trans-3-(2,2-diclorovinil)2,2- dimetilciclopropancarbossilato
+N. CE: 405-060-5
+N. CAS: 118712-89-3
+
 Warfarin
 
 (RS)-4-idrossi-3-(3- ossi- 990 g/kg
@@ -11642,7 +13545,7 @@ Warfarin
 N. CE: 201-377-6
 N. CAS: 81-81-2
 
-171
+195
 
 Grado minimo di
 purezza del principio
@@ -11656,7 +13559,24 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-1° febbraio 2012 31 gennaio 2017 14
+31 ottobre 2025
+
+18
+
+La valutazione del prodotto deve prestare particolare
+attenzione alle esposizioni, ai rischi e all’efficacia
+attribuiti a eventuali usi contemplati dalla domanda di
+omologazione ma non presi in considerazione nella
+valutazione del rischio, a livello dell’UE, della sostanza
+attiva. L’omologazione è soggetta alla seguente condizione: tenuto conto dei rischi per le matrici ambientali
+(acqua, sedimenti e suolo), non è consentito l’uso della
+transflutrina in vaporizzatori per impiego in ambienti
+chiusi o in spirali insetticide, a meno che nella domanda di omologazione per il prodotto non sia dimostrato
+che i rischi possono essere ridotti a livelli accettabili.
+
+1° febbraio 2012 30 giugno 2018
+
+14
 
 L’omologazione è soggetta alle seguenti condizioni:
 1. la concentrazione nominale del principio attivo non
@@ -11665,8 +13585,8 @@ prodotti pronti per l’uso;
 2. i prodotti devono contenere un agente repulsivo e,
 se del caso, un colorante;
 3. l’esposizione primaria e secondaria per l’uomo, gli
-animali non bersaglio e l’ambiente deve essere ridotta al minimo studiando e adottando tutte le
-misure di riduzione del rischio idonee e disponibili.
+animali non bersaglio e l’ambiente deve essere
+ridotta al minimo studiando e adottando tutte le misure di riduzione del rischio idonee e disponibili.
 Tali misure comprendono in particolare la destinazione a uso esclusivamente professionale, la definizione di un limite massimo per le dimensioni
 dell’imballaggio e l’obbligo di utilizzare scatole per
 esche a chiusura protetta e resistenti alle manomissioni.
@@ -11715,7 +13635,8 @@ esche a chiusura protetta e resistenti alle manomissioni.
 
 Zineb
 
-1° gennaio 2016 31 dicembre 2025 21
+1° gennaio 2016 31 dicembre
+2025
 
 La valutazione del prodotto presta particolare attenzione alle esposizioni, ai rischi e all’efficacia attribuiti a
 eventuali usi contemplati dalla domanda di omologazione ma non presi in considerazione nella valutazione
@@ -11725,14 +13646,16 @@ L’omologazione è soggetta alle seguenti condizioni:
 1. per gli utilizzatori industriali o professionali sono
 stabilite procedure operative sicure e misure organizzative idonee. Qualora l’esposizione non possa
 essere ridotta a livelli accettabili con altri mezzi, i
-prodotti sono usati indossando gli opportuni dispo-
+prodotti sono usati indossando gli opportuni dispositivi di protezione individuale;
 
-172
+196
 
 etilenebis (ditiocarbamma- 940 g/kg
 to) (polimerico) di zinco
 N. CE: 235-180-1
 N. CAS: 12122-67-7
+
+21
 
 813.12
 
@@ -11755,35 +13678,39 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-sitivi di protezione individuale;
 2. le etichette e, se del caso, le istruzioni per l’uso
-specificano che i bambini devono essere tenuti lontani dalle superfici trattate fino a che queste ultime
-non siano completamente asciutte;
+specificano che i bambini devono essere tenuti
+lontani dalle superfici trattate fino a che queste
+ultime non siano completamente asciutte;
 3. le etichette e, se del caso, le schede di sicurezza
-relative ai prodotti omologati specificano che le attività di applicazione, manutenzione e riparazione
+relative ai prodotti omologati specificano che le
+attività di applicazione, manutenzione e riparazione
 devono avvenire all’interno di un’area isolata, su
-sostegni rigidi impermeabili con bunding o sul suolo coperto da un materiale impermeabile allo scopo
-di prevenire perdite e minimizzare le emissioni
-nell’ambiente, affinché qualsiasi perdita o rifiuto
-contenente zineb sia raccolto per il riutilizzo o lo
-smaltimento;
+sostegni rigidi impermeabili con bunding o sul
+suolo coperto da un materiale impermeabile allo
+scopo di prevenire perdite e minimizzare le
+emissioni nell’ambiente, affinché qualsiasi perdita
+o rifiuto contenente zineb sia raccolto per il
+riutilizzo o lo smaltimento;
 4. per i prodotti che possono lasciare residui negli
 alimenti o nei mangimi, si verifica la necessità di
 fissare nuove concentrazioni massime o nuovi
 valori massimi o di modificare quelli esistenti in
 conformità all’OSoE o all’OLALA, nonché si
-adottano le opportune misure di riduzione dei rischi
-intese a garantire che le concentrazioni massime o i
-valori massimi applicabili non siano superati. Se un
-articolo è stato trattato con zineb o contiene intenzionalmente tale sostanza e se necessario a causa
-della possibilità di contatto con la pelle e di rilascio
-dello zineb nell’ambiente nelle normali condizioni
-d’impiego, la persona responsabile dell’immissione
-sul mercato di tale articolo trattato provvede a che
-l’etichetta rechi le informazioni sul rischio di sensibilizzazione cutanea, nonché le informazioni di cui
-all’articolo 58 paragrafo 3 secondo comma del re-
+adottano le opportune misure di riduzione dei
+rischi intese a garantire che le concentrazioni
+massime o i valori massimi applicabili non siano
+superati. Se un articolo è stato trattato con zineb o
+contiene intenzionalmente tale sostanza e se
+necessario a causa della possibilità di contatto con
+la pelle e di rilascio dello zineb nell’ambiente nelle
+normali condizioni d’impiego, la persona
+responsabile dell’immissione sul mercato di tale
+articolo trattato provvede a che l’etichetta rechi le
+informazioni sul rischio di sensibilizzazione
+cutanea, nonché le informazioni di cui
 
-173
+197
 
 813.12
 
@@ -11806,11 +13733,12 @@ dell’iscrizione
 Tipo di Disposizioni specifiche
 prodotto
 
-golamento (UE) n. 528/2012241.
+all’articolo 58 paragrafo 3 secondo comma del
+regolamento (UE) n. 528/2012244.
 
-241
+244
 
-174
+198
 
 Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei
 biocidi, GU L 167 del 27.6.2012, pag. 1.
@@ -11819,11 +13747,11 @@ biocidi, GU L 167 del 27.6.2012, pag. 1.
 
 O sui biocidi
 
-Allegato 3242
+Allegato 3245
 (art. 2 cpv. 5)
 
 Equivalenze di termini, atti normativi e disposizioni particolari
-Ai fini della corretta interpretazione del regolamento (UE) n. 528/2012243, al quale
+Ai fini della corretta interpretazione del regolamento (UE) n. 528/2012246, al quale
 la presente ordinanza fa riferimento, vanno applicate le seguenti equivalenze di termini, atti normativi e disposizioni particolari:
 
 1
@@ -11895,14 +13823,14 @@ Microorganisme
 
 Microorganismes selon l’art. 2, al. 2, let. d
 
-242
+245
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014 (RU 2014 2073). Aggiornato dal
 n. II dell’O del 5 giu. 2015 (RU 2015 1985) e dal n. 4 dell’all. 6 all’O del 4 dic. 2015 sui
 rifiuti, in vigore dal 1° gen. 2016 (RU 2015 5699).
-243 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
+246 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
-175
+199
 
 813.12
 
@@ -11982,14 +13910,14 @@ Legislazione sulla protezione dei lavoratori
 
 Direttiva 2008/98/CE
 
-Ordinanza del 4 dicembre 2015244 sui rifiuti
-e ordinanza del 22 giugno 2005245 sul
+Ordinanza del 4 dicembre 2015247 sui rifiuti
+e ordinanza del 22 giugno 2005248 sul
 traffico di rifiuti
 
-244
-245
+247
+248
 
-176
+200
 
 RS 814.600
 RS 814.610
@@ -12004,15 +13932,15 @@ Atti normativi e singole disposizioni del diritto svizzero
 
 Regolamento (CE) n. 850/2004
 
-Allegati 1.1, 1.9 e 1.16 ORRPChim246
+Allegati 1.1, 1.9 e 1.16 ORRPChim249
 
 Regolamento (CE) n. 689/2008
 
-Ordinanza PIC del 10 novembre 2004247
+Ordinanza PIC del 10 novembre 2004250
 
 Art. 31 del regolamento UE-REACH
 
-Art. 20 OPChim248
+Art. 20 OPChim251
 
 Art. 59 del regolamento UE-REACH
 
@@ -12027,25 +13955,25 @@ Allegato V del regolamento (UE) n.
 
 Allegato 10
 
-246
-247
-248
+249
+250
+251
 
 RS 814.81
 RS 814.82
 RS 813.11
 
-177
+201
 
 813.12
 
 Prodotti chimici
 
-Allegato 4249
+Allegato 4252
 
-249
+252
 
-178
+202
 
 Abrogato dal n. II cpv. 1 dell’O del 28 feb. 2007, con effetto dal 1° apr. 2007
 (RU 2007 851).
@@ -12054,7 +13982,7 @@ Abrogato dal n. II cpv. 1 dell’O del 28 feb. 2007, con effetto dal 1° apr. 20
 
 O sui biocidi
 
-Allegato 5250
+Allegato 5253
 (art. 14 cpv. 2 lett. a)
 
 Domanda di omologazione OE o OnE
@@ -12078,7 +14006,7 @@ Requisiti per i documenti
 Disposizioni generali
 
 1 I documenti sono presentati all’organo di notifica sotto forma di documenti tecnici.
-2 I requisiti degli allegati al regolamento (UE) n. 528/2012251 devono essere soddisfatti secondo lo stato attuale della scienza e della tecnica.
+2 I requisiti degli allegati al regolamento (UE) n. 528/2012254 devono essere soddisfatti secondo lo stato attuale della scienza e della tecnica.
 
 2.2
 
@@ -12112,13 +14040,13 @@ l’articolo 20 paragrafo 1 lettera a punto ii del regolamento (UE) n. 528/2012.
 
 esigere dal richiedente i seguenti documenti:
 
-250
+253
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014 (RU 2014 2073). Aggiornato dal
 n. II dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-251 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
+254 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
-179
+203
 
 813.12
 
@@ -12151,7 +14079,7 @@ Metodi di identificazione e determinazione prescritti
 
 1 Le identificazioni e le determinazioni devono essere eseguite secondo i metodi
 
-descritti nel regolamento (CE) n. 440/2008252.
+descritti nel regolamento (CE) n. 440/2008255.
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utiliz-
 
 zare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
@@ -12159,12 +14087,12 @@ zare metodi riconosciuti a livello internazionale; tali metodi devono essere mot
 
 a.
 
-in conformità con la direttiva 2010/63/UE253; e
+in conformità con la direttiva 2010/63/UE256; e
 
 b.
 
 rispettando i principi e i requisiti della buona prassi di laboratorio secondo
-l’articolo 43 capoversi 4 e 5 OPChim254.
+l’articolo 43 capoversi 4 e 5 OPChim257.
 
 4 Il capoverso 3 non si applica alle identificazioni e determinazioni avviate prima del
 
@@ -12177,30 +14105,29 @@ Altri metodi di identificazione e determinazione
 1 Se prima dell’entrata in vigore della presente ordinanza sono stati ottenuti altri
 
 risultati in merito a identificazione e determinazione mediante metodi diversi da
-quelli previsti nell’allegato V della direttiva 67/548/CEE255, occorre decidere, caso
+quelli previsti nell’allegato V della direttiva 67/548/CEE258, occorre decidere, caso
 per caso, se tali dati siano sufficienti per gli scopi della presente ordinanza o se sia
-
-252
+necessario eseguire nuove identificazioni e determinazioni secondo il regolamento
+(UE) n. 440/2008.
+255
 
 Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei
 metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del
 Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione
 delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1; modificato da ultimo
 dal regolamento (CE) n. 260/2014, GU L 81 del 19.3.2014, pag. 1.
-253 Direttiva 2010/63/UE del Parlamento europeo e del Consiglio, del 22 settembre 2010,
+256 Direttiva 2010/63/UE del Parlamento europeo e del Consiglio, del 22 settembre 2010,
 sulla protezione degli animali utilizzati a fini scientifici, GU L 276 del 20.10.2010,
 pag. 33.
-254 RS 813.11
-255 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 1.
+257 RS 813.11
+258 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 1.
 
-180
+204
 
 O sui biocidi
 
 813.12
 
-necessario eseguire nuove identificazioni e determinazioni secondo il regolamento
-(UE) n. 440/2008.
 2 Gli esperimenti su vertebrati devono essere limitati al minimo.
 
 3
@@ -12230,13 +14157,13 @@ caratteristiche del biocida di un’autorità competente di uno Stato membro del
 dell’AELS secondo l’articolo 22 paragrafo 2 del regolamento (UE) n. 528/2012
 nonché il rapporto di valutazione con le conclusioni secondo l’articolo 30 paragrafo 3 del regolamento (UE) n. 528/2012, rispettivamente secondo l’articolo 8 paragrafo 1 del regolamento (UE) n. 528/2012 per i principi attivi.
 
-181
+205
 
 813.12
 
 Prodotti chimici
 
-Allegato 6256
+Allegato 6259
 (art. 14 cpv. 2 lett. b)
 
 Domanda di omologazione semplificata
@@ -12264,7 +14191,7 @@ la composizione completa del biocida;
 e.
 
 un sommario delle caratteristiche del biocida secondo l’articolo 20 paragrafo
-1 lettera a punto ii del regolamento (UE) n. 528/2012257;
+1 lettera a punto ii del regolamento (UE) n. 528/2012260;
 
 f.
 
@@ -12293,19 +14220,19 @@ b.
 modelli di imballaggio, progetti di etichettatura e di fogli illustrativi nonché
 uno schizzo di etichetta.
 
-256
+259
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014 (RU 2014 2073). Aggiornato dal
 n. II dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-257 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3
+260 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3
 
-182
+206
 
 813.12
 
 O sui biocidi
 
-Allegato 7258
+Allegato 7261
 (art. 14 cpv. 2 lett. c e 14a)
 
 Domanda di riconoscimento di un’omologazione
@@ -12325,7 +14252,7 @@ b.
 
 per il riconoscimento di un’omologazione dell’Unione:
 1. un sommario delle caratteristiche del biocida secondo l’articolo 20
-paragrafo 1 lettera a punto ii del regolamento (UE) n. 528/2012259,
+paragrafo 1 lettera a punto ii del regolamento (UE) n. 528/2012262,
 2. la lettera di accesso ai principi attivi contenuti nel biocida,
 3. rapporti di valutazione emanati da autorità dell’UE o dell’AELS o il
 parere dell’ECHA in merito all’omologazione del biocida, per quanto
@@ -12365,23 +14292,23 @@ il rapporto di valutazione finale e il sommario delle caratteristiche del biocid
 dal richiedente i documenti secondo gli allegati II, III e IV del regolamento (UE) n.
 528/2012.
 
-258
+261
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
-259 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
+262 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
-183
+207
 
 813.12
 
 Prodotti chimici
 
-Allegato 7bis260
+Allegato 7bis263
 
-260
+263
 
-184
+208
 
 Introdotto dal n. II cpv. 2 dell’O del 22 apr. 2009 (RU 2009 1759). Abrogato dal n. II cpv.
 3 dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
@@ -12390,7 +14317,7 @@ Introdotto dal n. II cpv. 2 dell’O del 22 apr. 2009 (RU 2009 1759). Abrogato d
 
 O sui biocidi
 
-Allegato 8261
+Allegato 8264
 (art. 14 cpv. 2 lett. d)
 
 Domanda di omologazione ON
@@ -12461,20 +14388,20 @@ Requisiti supplementari
 1 Un’omologazione ON è rilasciata solo se le persone che forniscono i principi attivi
 
 contenuti nel biocida figurano nell’elenco di cui all’articolo 95 paragrafo 1 del
-regolamento (UE) n. 528/2012262 o se sono presentati i seguenti documenti:
+regolamento (UE) n. 528/2012265 o se sono presentati i seguenti documenti:
 a.
 
 una copia della decisione dell’Agenzia europea per le sostanze chimiche
 sull’iscrizione nel suddetto elenco delle persone che forniscono i principi attivi contenuti nel biocida;
 
-261
+264
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014 (RU 2014 2073). Aggiornato dal
 n. II dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985) e correzione del 17
 nov. 2015 (RU 2015 4481).
-262 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
+265 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
-185
+209
 
 813.12
 b.
@@ -12482,7 +14409,7 @@ b.
 Prodotti chimici
 
 la documentazione secondo l’allegato II del regolamento (UE) n. 528/2012 o
-secondo l’allegato IIA, IVA e, se del caso, IIIA della direttiva 98/8/CE263;
+secondo l’allegato IIA, IVA e, se del caso, IIIA della direttiva 98/8/CE266;
 
 c.
 
@@ -12495,7 +14422,7 @@ l’articolo 28 è scaduta.
 
 2 Ai dati relativi a principi attivi esistenti ammessi per il tipo di prodotto corrispon-
 
-dente secondo l’allegato II del regolamento (UE) n. 1062/2014264, compresi i dati
+dente secondo l’allegato II del regolamento (UE) n. 1062/2014267, compresi i dati
 che non prevedono esperimenti su vertebrati, si applica l’articolo 29a.
 3 I capoversi 1 e 2 non si applicano ai biocidi contenenti principi attivi delle catego-
 
@@ -12514,7 +14441,7 @@ che comprovano i dati di cui al N. 1;
 
 b.
 
-i dati secondo l’allegato II del regolamento (CE) n. 1896/2000265;
+i dati secondo l’allegato II del regolamento (CE) n. 1896/2000268;
 
 c.
 
@@ -12538,24 +14465,24 @@ Metodi di identificazione e determinazione prescritti
 
 1 Le identificazioni e le determinazioni devono essere eseguite secondo i metodi
 
-descritti nel regolamento (CE) n. 440/2008266.
+descritti nel regolamento (CE) n. 440/2008269.
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utiliz-
 
 zare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
 3 Nei casi pertinenti, le identificazioni e le determinazioni vanno eseguite:
 
-263
-264
-265
+266
+267
+268
 
 Cfr. nota a piè di pagina relativa all’art. 28 cpv. 4.
 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
 Regolamento (CE) n. 1896/2000 della Commissione, del 7 settembre 2000, concernente
 la prima fase del programma di cui all’articolo 16, paragrafo 2, della direttiva 98/8/CE del
 Parlamento europeo e del Consiglio sui biocidi, GU L 228 del 8.9.2000, pag. 6; modificato dal ultimo dal regolamento (CE) n. 2032/2003, GU L 307 del 24.11.2003, pag. 1.
-266 Cfr. nota a piè di pagina relativa all’all.5 n. 2.3 cpv. 1.
+269 Cfr. nota a piè di pagina relativa all’all.5 n. 2.3 cpv. 1.
 
-186
+210
 
 O sui biocidi
 
@@ -12563,12 +14490,12 @@ O sui biocidi
 
 a.
 
-in conformità con la direttiva 2010/63/UE267; e
+in conformità con la direttiva 2010/63/UE270; e
 
 b.
 
 rispettando i principi e i requisiti della buona prassi di laboratorio di cui
-all’articolo 43 capoversi 4 e 5 OPChim268.
+all’articolo 43 capoversi 4 e 5 OPChim271.
 
 4 Il capoverso 3 non si applica alle identificazioni e determinazioni avviate prima del
 
@@ -12581,27 +14508,27 @@ Altri metodi di identificazione e determinazione
 1 Se prima dell’entrata in vigore della presente ordinanza sono stati ottenuti altri
 
 risultati in merito a identificazione e determinazione mediante metodi diversi da
-quelli previsti nell’allegato V della direttiva 67/548/CEE269, occorre decidere, caso
+quelli previsti nell’allegato V della direttiva 67/548/CEE272, occorre decidere, caso
 per caso, se tali dati siano sufficienti per gli scopi della presente ordinanza o se sia
 necessario eseguire nuove identificazioni e determinazioni secondo il regolamento
 (CE) 440/2008.
 2 Gli esperimenti su vertebrati devono essere limitati al minimo.
 
-267
+270
 
 Direttiva 2010/63/UE del Parlamento europeo e del Consiglio, del 22 settembre 2010,
 sulla protezione degli animali utilizzati a fini scientifici, GU L 276 del 20.10.2010,
 pag. 33.
-268 RS 813.11
-269 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 1.
+271 RS 813.11
+272 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 1.
 
-187
+211
 
 813.12
 
 Prodotti chimici
 
-Allegato 8a270
+Allegato 8a273
 (art. 14 cpv. 2 lett. e)
 
 Domanda di omologazione per il commercio parallelo
@@ -12653,9 +14580,9 @@ il nome e il N. di omologazione del prodotto di riferimento.
 di notifica può richiedere una traduzione delle parti essenziali delle
 istruzioni per l’uso originali di cui al capoverso 1 lettera d.
 
-270
+273
 
-188
+212
 
 Introdotto dal n. II cpv. 4 dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
@@ -12664,20 +14591,20 @@ Introdotto dal n. II cpv. 4 dell’O del 20 giu. 2014, in vigore dal 15 lug. 201
 
 O sui biocidi
 
-Allegato 9271
+Allegato 9274
 
-271
+274
 
 Abrogato dal n. II cpv. 3 dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014
 (RU 2014 2073).
 
-189
+213
 
 813.12
 
 Prodotti chimici
 
-Allegato 10272
+Allegato 10275
 (art. 2 cpv. 1 lett. b, 4 cpv. 1 e 50 cpv. 3 lett. a nonché all. 6–8)
 
 Tipi di prodotto
@@ -12734,9 +14661,9 @@ b.
 Prodotti usati per disinfettare i materiali e le superfici associati al ricovero o
 al trasporto degli animali.
 
-272
+275
 
-190
+214
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014 (RU 2014 2073). Aggiornato dal
 n. II dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
@@ -12807,7 +14734,7 @@ polimerizzati
 Prodotti usati per la preservazione di materiali fibrosi o polimerizzati quali
 cuoio, gomma, carta o prodotti tessili, mediante il controllo del deterioramento microbiologico;
 
-191
+215
 
 813.12
 b.
@@ -12866,7 +14793,7 @@ altri invertebrati
 Prodotti usati per il controllo di molluschi, vermi e invertebrati, non contemplati in
 altri tipi di prodotti, senza respingerli né attirarli.
 
-192
+216
 
 813.12
 
@@ -12912,10 +14839,10 @@ Fluidi usati nell’imbalsamazione e nella tassidermia
 Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di animali o
 di loro parti.
 
-193
+217
 
 813.12
 
-194
+218
 
 Prodotti chimici
