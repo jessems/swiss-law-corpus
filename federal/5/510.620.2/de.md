@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/760"
 title: "Verordnung des VBS vom 20. November 2009 über die Gebühren des Bundesamtes für Landestopografie (GebV-swisstopo)"
 short: "GebV-swisstopo"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/760/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-760-20100101-de-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/760/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-760-20161001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des VBS
 über die Gebühren des Bundesamtes für Landestopografie
 (GebV-swisstopo)
-vom 20. November 2009 (Stand am 1. Januar 2010)
+vom 20. November 2009 (Stand am 1. Oktober 2016)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS),
@@ -22,6 +22,7 @@ gestützt auf Artikel 46a der Geoinformationsverordnung vom 21. Mai 20081
 (GeoIV)
 sowie Artikel 29 Absatz 1 der Landesvermessungsverordnung vom 21. Mai 20082,
 verordnet:
+
 Art. 1
 
 Gegenstand
@@ -72,7 +73,7 @@ SR 510.626
 510.620.2
 Art. 4
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 Gebührenbefreiung
 
@@ -112,21 +113,15 @@ Veröffentlichungen in Forschungsberichten und in qualifizierenden Arbeiten
 dergleichen) bis zu einer Auflage von 100 Exemplaren oder als statische
 Einzelbilder in öffentlichen Netzen;
 
-g.
-
-Veröffentlichungen in der Tagespresse zur Erläuterung des Tagesgeschehens
-bis zu einer Bildgrösse von 3,2 dm2 (Format A5) oder als statische Einzelbilder in öffentlichen Netzen bis zu einer Grösse von 500 000 Pixel;
-
-h.
-
-nicht kommerzielle Veröffentlichungen auf Homepages bis zu einer Grösse
-von 500 000 Pixel als statisches Einzelbild.
-
+g.3 Veröffentlichungen in der Tagespresse zur Erläuterung des Tagesgeschehens;
+h.4 Veröffentlichungen auf Internetseiten bis zu einer Grösse von 2 000 000 Pixel als statisches Einzelbild oder als Einbindung einer kleinen dynamischen
+Karte (iFrame mit dem Kartenviewer map.geo.admin.ch des Bundesamtes
+für Landestopografie) in eine beliebige Internetseite.
 Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 28. November 19913 über die Abgabe und den
+Die Verordnung des EMD vom 28. November 19915 über die Abgabe und den
 Verkauf von Landeskarten wird aufgehoben.
 Art. 7
 
@@ -136,12 +131,18 @@ Auf der Grundlage des bisherigen Rechts vertraglich vereinbarte Zahlungskonditio
 2014.
 
 3
+4
+5
 
 2
 
+Fassung gemäss Ziff. I der V des VBS vom 12. Aug. 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 3031).
+Fassung gemäss Ziff. I der V des VBS vom 12. Aug. 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 3031).
 [AS 1992 90]
 
-Gebühren des Bundesamtes für Landestopografie
+Gebühren des Bundesamtes für Landestopografie. V des VBS
 
 Art. 8
 
@@ -155,9 +156,9 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
 510.620.2
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
-Anhang
+Anhang6
 
 Tarife
 1
@@ -174,23 +175,28 @@ Franken
 Luftbilder
 Satellitenbilder
 Orthofotos
-Topografisches Landschaftsmodell
-(Abgabeform > 1:100 000)
-Topografisches Landschaftsmodell
-(Abgabeform ≤ 1:100 000)
+Topografisches Landschaftsmodell (Abgabeform > 1:100 000)
+Topografisches Landschaftsmodell (Abgabeform ≤ 1:100 000)
+Digitales Kartografisches Modell 25
+Digitales Kartografisches Modell 50
+Digitales Kartografisches Modell 100
+Digitales Kartografisches Modell 200
+Digitales Kartografisches Modell 500
+Digitales Kartografisches Modell 1000
+Schneesportrouten
 Hoheitsgrenzen
 Höhendaten
 Geografische Namen
+Landeskarte 1:10 000
 Landeskarte 1:25 000
 Landeskarte 1:50 000
 Landeskarte 1:100 000
 Landeskarte 1:200 000
 Landeskarte 1:300 000
 Landeskarte 1:500 000
-Landeskarte 1:1 Mio.
+Landeskarte 1:1Mio.
 ICAO-Karte der Schweiz
 Segelflugkarte der Schweiz
-Luftfahrthinderniskarte der Schweiz
 Historische Karten der Schweiz
 Geologischer Atlas 1:25 000
 
@@ -202,12 +208,19 @@ Fläche in km2
 0.15
 0.15
 0.15
-0.50
+0.45
 
 Fläche in km2
 
-0.025
+0.0025
 
+Fläche in km2
+Fläche in km2
+Fläche in km2
+Fläche in km2
+Fläche in km2
+Fläche in km2
+Fläche in km2
 Objekt
 Mio. Matrixpunkte
 Objekt
@@ -224,37 +237,46 @@ Mega-Pixel
 Mega-Pixel
 Mega-Pixel
 
+0.45
+0.1125
+0.028
+0.0025
+0.00
+0.00
+0.02
 0.00
 5.00
-0.0001
+0.00
+0.05
 0.25
 0.25
 0.25
-0.125
 0.125
 0.125
 0.00
+0.00
 0.125
 0.125
-0.25
 0.125
 0.25
 
-Mega-Pixel
-Mega-Pixel
-Mega-Pixel
-Mega-Pixel
-Mega-Pixel
-Mega-Pixel
-Mega-Pixel
+6
 
-0.25
-0.125
-0.125
-0.125
-0.125
-0.25
-0.25
+4
+
+Bereinigt gemäss Ziff. II der V des VBS vom 12. Aug. 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 3031).
+
+Gebühren des Bundesamtes für Landestopografie. V des VBS
+
+510.620.2
+
+Leistung
+
+Informationseinheit
+
+Ansatz /
+Franken
 
 Geologische Spezialkarten
 1:10 000–1:100 000
@@ -264,34 +286,38 @@ Geologische Übersichtskarten 1:500 000
 Geophysikalische Übersichtskarten 1:500 000
 Geophysikalische Spezialkarten
 Gravimetrischer Atlas 1:100 000
-
-4
-
-510.620.2
-
-Gebühren des Bundesamtes für Landestopografie
-
-Leistung
-
-Informationseinheit
-
-Ansatz /
-Franken
-
 Geotechnische Übersichtskarten 1:500 000
 Geotechnische Karten 1:200 000
-Hydrogeologische Karten 1:100' 00
+Hydrogeologische Karten 1:100 000
 
 Mega-Pixel
 Mega-Pixel
 Mega-Pixel
+Mega-Pixel
+Mega-Pixel
+Mega-Pixel
+Mega-Pixel
+Mega-Pixel
+Mega-Pixel
+Mega-Pixel
 
+0.25
 0.125
+0.125
+0.00
+0.00
+0.25
+0.25
+0.00
 0.125
 0.25
 
 Für analoge kartografische Anwendungen entspricht die Fläche von 1 dm2 der Informationsmenge von 4 Mega-Pixel.
 Bei direkter Nutzung gilt als Berechnungsgrundlage der Ausgangsmassstab.
+Bei Luftbildern, Satellitenbildern und Orthofotos werden pro km2 höchstens
+16 Mega-Pixel verrechnet.
+Bei Höhendaten werden pro km2 höchstens 0.25 Mio Matrixpunkte verrechnet.
+Bei Landeskarten werden pro km2 höchstens 4 Mega-Pixel verrechnet.
 Leistung
 
 Informationseinheit
@@ -299,57 +325,52 @@ Informationseinheit
 Ansatz /
 Franken
 
-Karten der mineralischen Rohstoffe der Schweiz
-1:200 000
+Karten der mineralischen Rohstoffe
+Mega-Pixel
+der Schweiz 1:200 000
 Geologische Landschaftsmodelle
 (Abgabeform ≥ 1:25 000)
+Fläche in km2
 Geologische Landschaftsmodelle
 (Abgabeform ≤ 1:50 000 und ≥ 1:100 000)
+Fläche in km2
 Geologische Landschaftsmodelle
 (Abgabeform ≤ 1:200 000)
+Fläche in km2
 Geodaten in Form von Bildern (Geodienst)
-Koordinaten und Höhen der geodätischen
-Bezugsrahmen (LFP1 und HFP1)
-Koordinaten und Höhen der Landesgrenze
-Schwerewerte der Schwerestationen des Landesschwerenetzes
-Geoidundulationen und Lotabweichungen aus
-dem Geoidmodell der Schweiz
-Messdaten des GNSS-Netzes
-(AGNES / swipos)
-
 Mega-Pixel
+Koordinaten und Höhen der geodätischen Bezugs- Messwert
+rahmen (LFP1 und HFP1)
+Koordinaten und Höhen der Landesgrenze
+Messwert
+Schwerewerte der Schwerestationen des Landes- Messwert
+schwerenetzes
+Geoidundulationen und Lotabweichungen
+Messwert
+aus dem Geoidmodell der Schweiz
 
 0.125
 
-Fläche in km2
-
 0.1
-
-Fläche in km2
-
 0.05
-
-Fläche in km2
-Mega-Pixel
-Messwert
-
 0.0025
 0.20
 0.00
-
-Messwert
-Messwert
-
 0.00
 0.00
-
-Messwert
-
 2.00
 
-Minute
+5
 
-0.50
+510.620.2
+
+Leistung
+
+Militärische Organisation und Verwaltung
+
+Informationseinheit
+
+Messdaten des GNSS-Netzes (AGNES / swipos) Minute
 
 2
 2.1
@@ -367,12 +388,6 @@ Faktor 1
 Faktor 0.5
 Faktor 0.25
 Faktor 0.1
-
-5
-
-510.620.2
-
-Organisation und Verwaltung
 
 Nutzbarkeit der Geodaten:
 Unbeschränkt und umfassend nutzbar
@@ -424,10 +439,21 @@ Faktor 0.1
 Nutzbarkeit der Geodaten:
 Unbeschränkt und umfassend nutzbar
 Beschränkt nutzbar
-Gering nutzbar
 
 Faktor 1
 Faktor 0.5
+
+6
+
+Ansatz /
+Franken
+
+0.50
+
+Gebühren des Bundesamtes für Landestopografie. V des VBS
+
+Gering nutzbar
+
 Faktor 0.25
 
 Grad der Umarbeitung:
@@ -440,10 +466,6 @@ Faktor 1
 Faktor 0.5
 Faktor 0.25
 Faktor 0.1
-
-6
-
-Gebühren des Bundesamtes für Landestopografie
 
 3
 
@@ -489,7 +511,13 @@ gewerblicher Nutzung
 Der allgemeine Rabattfaktor R ist abhängig von der Konstante k, dem kleinsten
 möglichen Rabattfaktor r und der Auflage a. Er wird wie folgt berechnet:
 R = (r*a+k) / (a + k)
+
+7
+
+510.620.2
 a.
+
+Militärische Organisation und Verwaltung
 
 Rabattfaktor R für Auflagen von analogen Ausgaben
 R = 1, wenn a < 10 000
@@ -498,12 +526,7 @@ R = vertragliche Regelung, wenn a grösser als 100 000
 k = 80 000
 r = 0.10
 
-7
-
-510.620.2
 b.
-
-Organisation und Verwaltung
 
 Rabattfaktor R für Auflagen von digitalen Ausgaben (CD, DVD etc.)
 R = 1, wenn a < 5000
@@ -550,12 +573,11 @@ l = Anzahl Anschlüsse
 
 Rabatte für Anschlüsse gelten nur innerhalb derselben Firma.
 Ab 50 Anschlüssen erfolgt eine vertragliche Regelung.
-
 8
 
 510.620.2
 
-Gebühren des Bundesamtes für Landestopografie
+Gebühren des Bundesamtes für Landestopografie. V des VBS
 
 5
 5.1
@@ -566,46 +588,33 @@ Analoge Karten und Atlanten
 Leistung
 
 Gebühr / Tarif
-Ansatz pro Stück /
-Franken
+Ansatz pro Stück / Franken
 
 Analoge Landeskarten
-LK 1:25 000
-LK 1:50 000
-LK 1:100 000
-LK 1:200 000
-LK 1:300 000
-LK 1:500 000
-LK 1:1 000 000
-Landeskarten-Zusammensetzungen
-1:25 000, 1:50 000, 1:100 000
+1:10 000 bis 1:1 000 000
+
+8.00 bis 20.00
+
+Zusammensetzungen
+
+8.00 bis 35.00
+
 Spezialkarten
-Gemeindekarte der Schweiz
 ICAO-Karte der Schweiz 1:500 000
 Segelflugkarte der Schweiz 1:300 000
-Luftfahrthinderniskarte der Schweiz 1:100 000
+Weitere amtliche Spezialkarten
 
-13.00
-
-13.00
-16.70
-11.15
-11.15
-
-23.25
-
-20.45
-26.00
+10.00 bis 26.00
+10.00 bis 26.00
+10.00 bis 30.00
 
 Nationale Atlanten
-Atlas der Schweiz interaktiv
 Klimaatlas der Schweiz Einzellieferung
 Klimaatlas der Schweiz
 Klimaatlas der Schweiz, gebunden
 Hydrologischer Atlas der Schweiz Einzellieferung
 Hydrologischer Atlas der Schweiz
 
-230.50
 52.05
 260.20
 362.45
@@ -622,18 +631,6 @@ Geologische Spezialkarten, div. Massstäbe
 46.45
 27.90 bis 55.80
 37.20 bis 139.40
-
-9
-
-510.620.2
-
-Organisation und Verwaltung
-
-Leistung
-
-Gebühr / Tarif
-Ansatz pro Stück /
-Franken
 
 Geophysikalische Karten
 Geophysikalische Übersichtskarten 1:500 000
@@ -655,53 +652,53 @@ Karten der mineralischen Rohstoffe der Schweiz 1:200 000
 37.20 bis 46.45
 41.80
 
+9
+
+510.620.2
+
 5.2
+
+Militärische Organisation und Verwaltung
 
 Veröffentlichung von Geobasisdaten
 
 Für die gewerbliche Nutzung in der Form der Veröffentlichung von Geobasisdaten
 wird in den nachfolgenden Ausnahmefällen eine Pauschalgebühr erhoben:
 Digitale Geobasisdaten:
-Einzelne statische Ausschnitte in öffentlichen Netzen (Internet)
-bis max. 0.5 Mio. Pixel pro Ausschnitt pro Kalenderjahr
-
 Franken
 
-50.00
+Filme, Videos und bewegte 3D-Visualisierungen von Geodaten und
+Derivaten
+Kurz (kürzer als 2 Minuten)
+Lang (2 Minuten und länger)
+
+100.00
+200.00
 
 Analoge Geobasisdaten:
 a.
 
 Veröffentlichung von Geobasisdaten für nicht kommerzielle Veranstaltungen, Nachdrucke in Prospekten und Büchern, Veröffentlichung von Luftbildern und Orthofotos sowie Derivate von Geobasisdaten, pro Ausschnitt bis
-zu einer Auflage von 10 000 Exemplaren.
+zu einer Auflage von 5000 Exemplaren.
 Fläche max. 12.5 dm2 (A3)
-
-Nicht kommerzielle sportliche Veranstaltungen, Vereinsanlässe und dgl.
-Nicht zusammenhängende Ausschnitte in Gratisprospekten
-und ähnlichen nicht kommerziellen Druckerzeugnissen
-Nicht zusammenhängende Ausschnitte in Büchern,
-Broschüren und Karten
-Derivate von Geobasisdaten
 
 Gebühr höchstens /
 Franken
 
-200.00
+Nicht kommerzielle sportliche Veranstaltungen, Vereins100.00
+anlässe und dgl.
+Nicht zusammenhängende Ausschnitte in Gratisprospekten
+und ähnlichen nicht kommerziellen Druckerzeugnissen
+250.00
+Nicht zusammenhängende Ausschnitte in Büchern, Broschüren und Karten
 500.00
-1000.00
-1000.00
-
-Bei Auflagen über 10 000 Exemplaren wird die Pauschalgebühr bis auf das
-Fünffache erhöht. Für grössere Ausschnitte oder Bilder gilt der normale Tarif.
-10
-
-510.620.2
-
-Gebühren des Bundesamtes für Landestopografie
-
+Derivate von Geobasisdaten
+500.00
+Bei Auflagen über 5000 Exemplaren wird die Pauschalgebühr bis auf das
+Zehnfache erhöht. Für grössere Ausschnitte oder Bilder gilt der normale Tarif.
 b.
 
-Veröffentlichung von Geobasisdaten in Zeitungen und Zeitschriften Gebühr
+Veröffentlichung von Geobasisdaten in Zeitungen und Zeitschriften: Gebühr
 bis zu einer Auflage von 100 000 Exemplaren pro 3.2 dm2 max. 100 Franken. Bei Auflagen über 100 000 Exemplaren wird die Pauschalgebühr bis
 auf das Fünffache erhöht. Für Ausschnitte in Zeitschriften mit einer Kartenfläche von über 12,5 dm2 gilt der normale Tarif.
 
@@ -713,8 +710,15 @@ Hälfte reduziert.
 5.3
 a.
 
+10
+
 Software
 Modell- und Transformationsparameter der Bezugsysteme und -rahmen (Lage, Höhe, 3D)
+
+510.620.2
+
+Gebühren des Bundesamtes für Landestopografie. V des VBS
+
 Franken
 
 Geoid der Schweiz (Rastermodell)
@@ -760,13 +764,7 @@ Die Nutzung des Geodienstes des amtlichen Ortschaftenverzeichnisses ist kostenlo
 Für alle anderen Formen der Nutzung wird eine Pauschalgebühr von 100 Franken
 erhoben.
 
-11
-
-510.620.2
-
 5.6
-
-Organisation und Verwaltung
 
 Amtliche Leistungen der Sammlungen und
 der geologischen Informationsstelle
@@ -795,8 +793,13 @@ Nachträgliche Einwilligung
 Für das Verfahren der nachträglichen Einwilligung zur Nutzung (Art. 27 GeoIV)
 wird zusätzlich zur Gebühr für die Nutzung eine pauschale Bearbeitungsgebühr nach
 Zeitaufwand von 100 bis 400 Franken erhoben.
+11
+
+510.620.2
 
 5.9
+
+Militärische Organisation und Verwaltung
 
 Verfügung der Vernichtung oder Einziehung
 
