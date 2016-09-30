@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.611"
 title: "Reglement zur Verordnung über das Übersetzungswesen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/17578/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/199242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4057"
 format: "pdf"
 ---
@@ -14,15 +14,15 @@ format: "pdf"
 140.611
 
 Reglement zur Verordnung über das Übersetzungswesen
-Vom 17. September 2014 (Stand 1. Januar 2015)
+Vom 17. September 2014 (Stand 1. Oktober 2016)
 
 Die Fachgruppe Übersetzungswesen (kurz: Fachgruppe),
-gestützt auf § 3 Absatz 3 der Verordnung vom 7. Mai 20131) über das Übersetzungswesen,
+gestützt auf § 3 Abs. 3 der Verordnung vom 7. Mai 20131) über das Übersetzungswesen,
 erlässt das nachfolgende Reglement:
 § 1
 Vertretung der Fachgruppe nach aussen (§ 5 der Verordnung)
 1
-Die bzw. der Vorsitzende der Fachgruppe vertritt die Fachgruppe nach aus sen.
+Die bzw. der Vorsitzende der Fachgruppe vertritt die Fachgruppe nach aussen.
 2
 Im Rahmen ihrer Aufgaben (§ 7 der Verordnung) obliegt der Koordinationsstelle die Vertretung der Fachgruppe.
 § 2
@@ -38,16 +38,18 @@ Im Übersetzerverzeichnis werden nur Daten natürlicher Personen aufgeführt.
 § 3
 Aufnahmeverfahren (§ 10 der Verordnung)
 1
-Die Bewerbung gemäss § 10 Absatz 1 dieser Verordnung hat auf dem von
-der Koordinationsstelle zur Verfügung gestellten offiziellen Formular zu erfolgen. Neben einem aktuellen Strafregisterauszug sind die Nachweise bezüglich
-der Sprachkenntnisse (Deutsch mindestens Niveau C2), die Erklärung bezüglich der Pflichten sowie die Entbindung vom Amtsgeheimnis für Polizei, Staatsanwaltschaft, Gerichte, Betreibungsämter und Kindes- und Erwachsenenschutzbehörden beizulegen.
+Die Bewerbung gemäss § 10 Abs. 1 dieser Verordnung hat auf dem von der
+Koordinationsstelle zur Verfügung gestellten offiziellen Formular zu erfolgen.
+Neben einem aktuellen Strafregisterauszug sind die Nachweise bezüglich der
+Sprachkenntnisse (Deutsch mindestens Niveau C2), die Erklärung bezüglich
+der Pflichten sowie die Entbindung vom Amtsgeheimnis für Polizei, Staatsanwaltschaft, Gerichte, Betreibungsämter und Kindes- und Erwachsenenschutzbehörden beizulegen.
 2
 Sind diese formalen Anforderungen erfüllt und besteht Bedarf an Übersetzerinnen oder Übersetzern bezüglich der von der Bewerberin bzw. dem Bewerber
 beantragten Arbeitssprachen, führt eine Delegation der Fachgruppe, wenn
 möglich unter Beizug eines Gerichtspräsidiums oder einer Staatsanwältin bzw.
 eines Staatsanwalts, mit der Bewerberin bzw. dem Bewerber ein persönliches
 Gespräch.
-1) GS 38.0117, SGS 140.61
+1) SGS 140.61
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -59,7 +61,7 @@ GS 2014.122
 
 3
 
-Ergibt dieses Gespräch, dass die Bewerberin bzw. der Bewerber für die Aufgabe als Übersetzerin bzw. Übersetzer geeignet ist, wird sie bzw. er zum Zu lassungskurs und zur Prüfung zugelassen.
+Ergibt dieses Gespräch, dass die Bewerberin bzw. der Bewerber für die Aufgabe als Übersetzerin bzw. Übersetzer geeignet ist, wird sie bzw. er zum Zulassungskurs und zur Prüfung zugelassen.
 4
 Nach Bestehen der Prüfung wird die Bewerberin bzw. der Bewerber in das
 Übersetzerverzeichnis aufgenommen.
@@ -70,14 +72,16 @@ Die fachlichen und persönlichen Voraussetzungen umfassen neben den Voraussetzun
 § 5
 Zulassungskurs, Prüfung, Kosten (§ 10 der Verordnung)
 1
-Der Zulassungskurs ist für die Teilnehmenden kostenpflichtig, die von der
-oder dem Teilnehmenden zu tragenden Kosten betragen CHF 350.
+Der Zulassungskurs ist für die Teilnehmenden kostenpflichtig. Die von der
+oder dem Teilnehmenden zu tragenden Kurskosten betragen CHF 350.–. *
 2
 Die von den Teilnehmenden zu tragenden Prüfungskosten betragen
-CHF 100.
+CHF 100.–.
 3
 Der Zulassungskurs kann auch in den Kantonen Zürich oder Zug absolviert
 werden.
+4
+Die Prüfung kann einmal wiederholt werden. Sofern ein überwiegendes öffentliches Interesse besteht, erteilt die Fachgruppe Übersetzungswesen auf Ersuchen hin die Bewilligung zu einer weiteren Wiederholung der Prüfung. *
 § 6
 Löschung (§ 14 der Verordnung)
 1
@@ -91,12 +95,11 @@ der Fachgruppe sowie Mitteilungen gemäss § 15 Absatz 1 Buchstabe b zukommen.
 § 8
 Entschädigung (§ 22 der Verordnung)
 1
-Die Übersetzerin bzw. der Übersetzer wird für die tatsächliche Einsatzzeit sowie maximal für zweimal eine halbe Stunde Wegzeit gemäss den Ansätzen der
+Die Übersetzerin bzw. der Übersetzer wird für die tatsächliche Einsatzzeit sowie maximal für 2-mal eine halbe Stunde Wegzeit gemäss den Ansätzen der
 Verordnung vom 12. März 20131) über die Vergütung von Mandaten an unselbständig Erwerbende entschädigt.
 2
 Separate Reisespesen werden keine vergütet, sie sind Bestandteil der Wegzeitentschädigung.
-
-1) GS 38.0081, SGS 153.18
+1) SGS 153.18
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -109,24 +112,24 @@ GS 2014.122
 § 9
 Entschädigung bei verkürztem Einsatz
 1
-Umfasst der geplante Einsatz einen Tag (8 Stunden), dauert der tatsächliche
-Einsatz aber weniger als einen halben Tag (4 Stunden), wird eine Pauschale
-von CHF 300 vergütet.
+Umfasst der geplante Einsatz 1 Tag (8 Stunden), dauert der tatsächliche Einsatz aber weniger als einen halben Tag (4 Stunden), wird eine Pauschale von
+CHF 300.– vergütet.
 § 10
 Entschädigung bei Ausfall
 1
 Wird einer Übersetzerin oder einem Übersetzer weniger als 24 Stunden vor
-einem maximal eintägigen Einsatz mitgeteilt, dass der Einsatz entfällt, wird die
-vorgesehene Einsatzzeit vergütet, maximal aber eine Pauschale von 300 Franken.
+einem maximal 1-tägigen Einsatz mitgeteilt, dass der Einsatz entfällt, wird die
+vorgesehene Einsatzzeit vergütet, maximal aber eine Pauschale von
+CHF 300.–.
 2
 Entfällt ein Einsatz von mehr als 1 Tag Dauer und macht die Übersetzerin
 bzw. der Übersetzer glaubhaft geltend, dass ihr bzw. ihm dadurch ein Erwerbsausfall entsteht, so wird 1 Tag vollumfänglich und von der verbleibenden geplanten Einsatzzeit die Hälfte entschädigt.
 3
 Im Maximum können 5 Arbeitstage entschädigt werden.
 § 11
-Erhöhter Ansatz 1)
+Erhöhter Ansatz2)
 1
-Der erhöhte Stundenansatz von CHF 90 kann von der auftraggebenden Behörde in begründeten Einzelfällen angewendet werden. Die Begründung ist der
+Der erhöhte Stundenansatz von CHF 90.– kann von der auftraggebenden Behörde in begründeten Einzelfällen angewendet werden. Die Begründung ist der
 Koordinationsstelle mitzuteilen.
 2
 Der erhöhte Ansatz für sämtliche Einsätze kann einer Übersetzerin bzw. einem Übersetzer auf deren bzw. dessen Antrag hin durch die Fachgruppe
@@ -134,7 +137,7 @@ gewährt werden, sofern alle nachfolgenden Voraussetzungen erfüllt sind:
 a.
 Hochschulabschluss in der entsprechenden Sprache;
 b.
-seit mindestens 5 Jahren im Übersetzerverzeichnis des Kantons Basel-Landschaft eingetragen;
+seit mindestens 5 Jahren im Übersetzerverzeichnis des Kantons BaselLandschaft eingetragen;
 c.
 mindestens 20 Einsätze in den letzten beiden Jahren vor Antragstellung;
 d.
@@ -146,13 +149,8 @@ Abwicklung der Entschädigung
 1
 Die auftraggebenden Stellen reichen das offizielle Abrechnungsformular unmittelbar nach dem Einsatz bei der Koordinationsstelle ein und lösen damit die
 entsprechende Auszahlung aus. Sie stellen der Übersetzerin bzw. dem Übersetzer eine Kopie des Formulars zu.
-§ 13
 
-Ausschluss-, Ausstands- oder Ablehnungsgründe (§ 20 Absatz 3 der Verordnung)
-1
-Der Verhaltenskodex der Richterinnen und Richter des Kantonsgerichts gilt
-sinngemäss. Der Anschein der Befangenheit genügt als Ausstandsgrund.
-1) § 17 Absatz 2 der Verordnung vom12. März 2013 über die Vergütung von Mandaten an unselbständig Erwerbende.
+2) § 17 Abs. 2 der Verordnung vom12. März 2013 über die Vergütung von Mandaten an unselbständig Erwerbende.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -162,16 +160,23 @@ GS 2014.122
 
 140.611
 
+§ 13
+
+Ausschluss-, Ausstands- oder Ablehnungsgründe (§ 20 Abs. 3
+der Verordnung)
+1
+Der Verhaltenskodex der Richterinnen und Richter des Kantonsgerichts gilt
+sinngemäss. Der Anschein der Befangenheit genügt als Ausstandsgrund.
 § 14
 Übergangsregeln (§ 24 der Verordnung)
 1
 Übersetzerinnen und Übersetzer, die am 31. Dezember 2014 in der Dolmetscherliste der Gerichte eingetragen waren, werden in das neue Übersetzerverzeichnis übernommen.
 2
-Sie haben bis 31. Dezember 2016 die Voraussetzungen gemäss § 3 dieses
+Sie haben bis 31. Dezember 2017 die Voraussetzungen gemäss § 3 dieses
 Reglements zu erfüllen. Andernfalls werden sie aus administrativen Gründen
 gemäss § 14 der Verordnung aus dem Übersetzerverzeichnis gestrichen. Auf
 das Absolvieren eines Zulassungskurses kann verzichtet werden, wenn alle
-übrigen Voraussetzungen erfüllt sind.
+übrigen Voraussetzungen erfüllt sind. *
 § 15
 Inkrafttreten
 1
@@ -206,6 +211,36 @@ Erstfassung
 
 GS 2014.122
 
+16.09.2016
+
+01.10.2016
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2016.052
+
+16.09.2016
+
+01.10.2016
+
+§ 5 Abs. 4
+
+eingefügt
+
+GS 2016.052
+
+16.09.2016
+
+01.10.2016
+
+§ 14 Abs. 2
+
+geändert
+
+GS 2016.052
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.122
@@ -234,6 +269,36 @@ Erlass
 Erstfassung
 
 GS 2014.122
+
+§ 5 Abs. 1
+
+16.09.2016
+
+01.10.2016
+
+geändert
+
+GS 2016.052
+
+§ 5 Abs. 4
+
+16.09.2016
+
+01.10.2016
+
+eingefügt
+
+GS 2016.052
+
+§ 14 Abs. 2
+
+16.09.2016
+
+01.10.2016
+
+geändert
+
+GS 2016.052
 
 * Änderungstabellen am Schluss des Erlasses
 
