@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI)"
 short: "BPI"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20151001-de-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20161001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundes
 361
 
 (BPI)
-vom 13. Juni 2008 (Stand am 1. Oktober 2015)
+vom 13. Juni 2008 (Stand am 1. Oktober 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 57 Absatz 2 und 173 Absatz 2 der Bundesverfassung1,
@@ -186,6 +186,7 @@ Einschränkung des Auskunftsrechts beim System Bundesdelikte
 eine Person Auskunft darüber, ob die Bundeskriminalpolizei (BKP)
 Daten über sie im System Bundesdelikte nach Artikel 11 bearbeitet, so schiebt
 fedpol diese Auskunft auf:
+a.
 
 3
 4
@@ -196,9 +197,12 @@ fedpol diese Auskunft auf:
 7
 8
 
+wenn und soweit betreffend der über sie bearbeiteten Daten überwiegende,
+in den Akten zu begründende Interessen der Strafverfolgung an einer
+Geheimhaltung bestehen; oder
 SR 235.1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 SR 142.20
 Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit
@@ -211,12 +215,6 @@ Siehe Anhang 2 Ziff. I 2.
 361
 
 Polizeikoordination und Dienstleistungen
-
-a.
-
-wenn und soweit betreffend der über sie bearbeiteten Daten überwiegende,
-in den Akten zu begründende Interessen der Strafverfolgung an einer
-Geheimhaltung bestehen; oder
 
 b.
 
@@ -258,6 +256,14 @@ Gesuches über diese Tatsache.
 
 erheblicher, nicht wiedergutzumachender Schaden erwächst, so kann der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte empfehlen, dass fedpol ausnahmsweise sofort Auskunft erteilen solle, wenn und soweit damit keine Gefährdung der inneren oder der äusseren Sicherheit verbunden ist.
 
+2. Abschnitt: Polizeilicher Informationssystem-Verbund
+Art. 9
+
+Grundsatz
+
+1 Fedpol betreibt einen Informationssystem-Verbund; dieser umfasst folgende Infor-
+
+mationssysteme:
 9
 
 4
@@ -268,14 +274,6 @@ Polizeiliche Informationssysteme des Bundes. BG
 
 361
 
-2. Abschnitt: Polizeilicher Informationssystem-Verbund
-Art. 9
-
-Grundsatz
-
-1 Fedpol betreibt einen Informationssystem-Verbund; dieser umfasst folgende Infor-
-
-mationssysteme:
 a.
 
 das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes
@@ -322,6 +320,10 @@ und die Sektion Polizeisysteme der Hauptabteilung Dienste;
 11
 12
 
+13
+
+14
+
 b.
 
 die Bundesanwaltschaft;
@@ -330,9 +332,18 @@ c.
 
 die Polizei- und Strafverfolgungsbehörden der Kantone;
 
+d.13
+
+fedpol und der Nachrichtendienst des Bundes (NDB)14 zur Erstellung von
+Analysen und für die Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern, welche die innere oder äussere Sicherheit der Schweiz gefährden.
+
 SR 312.0
 Siehe Anhang 2 Ziff. I 2.
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Ausdruck gemäss Ziff. I 5 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft
+seit 1. Jan. 2010 (AS 2009 6921). Diese Änd. wurde im ganzen Text vorgenommen.
 
 5
 
@@ -340,8 +351,6 @@ Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
 
 Polizeikoordination und Dienstleistungen
 
-d.13 fedpol und der Nachrichtendienst des Bundes (NDB)14 zur Erstellung von
-Analysen und für die Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern, welche die innere oder äussere Sicherheit der Schweiz gefährden.
 5 Der Zugriff auf Daten aus einem bestimmten Strafverfahren kann mit Entscheid
 
 der Bundesanwaltschaft eingeschränkt werden.
@@ -385,36 +394,33 @@ oder im Rahmen anderer in zwischenstaatlichen Abkommen vorgesehener Strukturen p
 den. Der Zugriff auf einzelne dieser Datenkategorien kann auf einen bestimmten
 Benutzerkreis beschränkt werden. Zudem kann das Erscheinen der Daten im Nationalen Polizeiindex (Art. 17) unterdrückt werden, wenn wichtige Interessen der
 Strafverfolgung dies erfordern.
-
-13
-
-14
-
-15
-
-6
-
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-Ausdruck gemäss Ziff. I 5 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft
-seit 1. Jan. 2010 (AS 2009 6921). Diese Änd. wurde im ganzen Text vorgenommen.
-SR 360
-
-Polizeiliche Informationssysteme des Bundes. BG
-
-361
-
 5 Zugriff auf diese Daten mittels Abrufverfahren haben:
 
 a.16 die BKP, die Abteilungen Einsatz und Fahndung sowie Operative Polizeizusammenarbeit bei der Hauptabteilung Internationale Polizeikooperation
 und die Sektion Polizeisysteme der Hauptabteilung Dienste;
 b.
 
+15
+16
+
+17
+
+6
+
 das Nationale Zentralbüro Interpol Bern, das SIRENE-Büro, die nationale
 Europol-Kontaktstelle und das Bundesamt für Justiz (BJ) zur Erfüllung der
 ihm gemäss Rechtshilfegesetz vom 20. März 198117 übertragenen Aufgaben;
 
+SR 360
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+SR 351.1
+
+Polizeiliche Informationssysteme des Bundes. BG
+
 c.
+
+361
 
 die Polizeidienste der Kantone und die vom Bundesrat bestimmten Bundesbehörden, die im Rahmen ihrer gesetzlichen Aufgaben mit der BKP zusammenarbeiten;
 
@@ -451,33 +457,19 @@ System internationale und interkantonale Polizeikooperation
 Dieses dient:
 a.
 
-16
-
-17
-18
-
 zum Austausch:
 1. von kriminalpolizeilichen Informationen,
 2. von Informationen zu strafbaren Handlungen, die nicht der Bundesgerichtsbarkeit unterliegen,
 3. von Informationen zur Suche nach Vermissten,
 4. von Informationen zur Identifizierung von Unbekannten;
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-SR 351.1
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-
-7
-
-361
-
-Polizeikoordination und Dienstleistungen
 
 b.
 
 zur Kooperation der Polizeiorgane des Bundes mit den kantonalen und ausländischen Polizeiorganen.
 
 2 Das System enthält:
+
+18
 
 a.
 
@@ -489,8 +481,17 @@ b.
 
 Daten, die im Rahmen der Koordination nationaler und internationaler
 Ermittlungen im Sinne von Artikel 2 Buchstabe b des Bundesgesetzes vom
-7. Oktober 199419 über kriminalpolizeiliche Zentralstellen des Bundes bearbeitet werden.
 
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+
+7
+
+361
+
+Polizeikoordination und Dienstleistungen
+
+7. Oktober 199419 über kriminalpolizeiliche Zentralstellen des Bundes bearbeitet werden.
 3 Es enthält Daten über Personen, die fedpol gemeldet worden sind:
 
 a.
@@ -517,14 +518,6 @@ oder im Rahmen anderer in zwischenstaatlichen Abkommen vorgesehener Strukturen p
 
 a.20 die BKP, die Abteilungen Einsatz und Fahndung sowie Operative Polizeizusammenarbeit bei der Hauptabteilung Internationale Polizeikooperation
 und die Sektion Polizeisysteme der Hauptabteilung Dienste;
-
-19
-20
-
-21
-
-8
-
 b.
 
 das Nationale Zentralbüro Interpol Bern, das SIRENE-Büro, die nationale
@@ -534,15 +527,7 @@ c.
 
 die Polizeidienste der Kantone und die vom Bundesrat bestimmten Bundesbehörden, die im Rahmen ihrer Aufgaben mit der BKP zusammenarbeiten.
 
-SR 360
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-SR 351.1
-
-Polizeiliche Informationssysteme des Bundes. BG
-
 Art. 13
-
-361
 
 System zur Unterstützung der Ermittlungen der Kantone im Bereich
 ihrer Strafverfolgungskompetenzen
@@ -554,6 +539,22 @@ Bereich ihrer Strafverfolgungskompetenzen.
 
 Vorermittlungen und gerichtspolizeilichen Ermittlungen im Bereich ihrer Strafverfolgungskompetenzen sammeln. Die Datenbearbeitung dieser Daten richtet sich
 nach kantonalem Recht.
+
+19
+20
+
+21
+
+8
+
+SR 360
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+SR 351.1
+
+Polizeiliche Informationssysteme des Bundes. BG
+
+361
+
 3 Jeder Kanton kann für seine eigenen Daten den Polizei- und Strafverfolgungs-
 
 behörden des Bundes und der Kantone, die im Rahmen ihrer Tätigkeiten mit dem
@@ -591,16 +592,7 @@ und die Sektion Polizeisysteme der Hauptabteilung Dienste;
 23
 24
 
-SR 363
-SR 311.0
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-
-9
-
-361
-
-Polizeikoordination und Dienstleistungen
+25
 
 b.
 
@@ -611,6 +603,18 @@ c.
 
 der mit der Führung des automatisierten Polizeifahndungssystems betraute
 Dienst zur Identitätsabklärung der zu ausschreibenden Personen.
+
+SR 363
+SR 311.0
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+SR 351.1
+
+9
+
+361
+
+Polizeikoordination und Dienstleistungen
 
 3. Abschnitt: Andere polizeiliche Informationssysteme
 Art. 15
@@ -631,24 +635,24 @@ c.
 
 Ermittlung des Aufenthaltes vermisster Personen;
 
-d.27
-
-Durchführung von Fernhalte- und Zwangsmassnahmen gegenüber Ausländerinnen und Ausländern nach Artikel 121 Absatz 2 der Bundesverfassung,
-dem AuG28 und dem Asylgesetz vom 26. Juni 199829;
-
-dbis.30 systematischer Abgleich der Daten des Passagier-Informationssystems mit
+d.27 Durchführung von Fernhalte- und Zwangsmassnahmen gegenüber Ausländerinnen und Ausländern nach Artikel 121 Absatz 2 der Bundesverfassung,
+nach Artikel 66a oder 66abis des Strafgesetzbuchs28 oder Artikel 49a oder
+49abis des Militärstrafgesetzes vom 13. Juni 192729, nach dem Ausländergesetz vom 16. Dezember 200530 oder nach dem Asylgesetz vom 26. Juni
+199831;
+dbis.32 systematischer Abgleich der Daten des Passagier-Informationssystems mit
 dem automatisierten Polizeifahndungssystem nach Artikel 104a Absatz 4
 AuG;
 
-25
 26
 27
 
 28
 29
 30
-
 31
+32
+
+33
 
 10
 
@@ -668,13 +672,15 @@ Gegenständen;
 
 h.
 
-Meldungen von Personen, gegen die eine Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes vom 21. März 199731 über Massnahmen zur
+Meldungen von Personen, gegen die eine Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes vom 21. März 199733 über Massnahmen zur
 Wahrung der inneren Sicherheit (BWIS) verfügt wurde;
 
-SR 351.1
 Fassung gemäss BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725, 2012 7501; BBl 2006 7001).
-Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit
-1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. März 2015 (Umsetzung von Art. 121
+Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft
+seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+SR 311.0
+SR 321.0
 SR 142.20
 SR 142.31
 Eingefügt durch Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit
@@ -685,7 +691,7 @@ Polizeiliche Informationssysteme des Bundes. BG
 
 361
 
-i.32 Verhinderung von internationaler Kindesentführung, auf Anordnung einer
+i.34 Verhinderung von internationaler Kindesentführung, auf Anordnung einer
 richterlichen Behörde oder der Kindesschutzbehörde;
 j.
 
@@ -695,7 +701,7 @@ Sicherheit;
 k.
 
 Überprüfung von Personen in einem Straf- oder Massnahmenvollzug, die
-eine Straftat im Sinne von Artikel 64 Absatz 1 des Strafgesetzbuches33
+eine Straftat im Sinne von Artikel 64 Absatz 1 des Strafgesetzbuches35
 begangen haben.
 
 2 Das System enthält die der Identifikation gesuchter Personen und Sachen dienen-
@@ -722,22 +728,22 @@ die Bundesanwaltschaft, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe a;
 d.
 
 die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach
-dem Übereinkommen vom 25. Oktober 198034 über die zivilrechtlichen
+dem Übereinkommen vom 25. Oktober 198036 über die zivilrechtlichen
 Aspekte internationaler Kindesentführung, zur Erfüllung der Aufgaben nach
 Absatz 1 Buchstaben c und i;
 
 e.
 
 das BJ, im Rahmen der Anwendung des Rechtshilfegesetzes vom 20. März
-198135, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
+198137, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
 
-f.36 das SEM, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben d und dbis;
+f.38 das SEM, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben d und dbis;
 
-32
-33
 34
 35
 36
+37
+38
 
 g.
 
@@ -803,11 +809,11 @@ Migrations- und Arbeitsmarktbehörden, zwecks Abklärung, ob eine ausländische 
 
 h.
 
-die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 200137,
+die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 200139,
 zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung
 der Ausstellung eines Ausweises;
 
-i.38 der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des BWIS;
+i.40 der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des BWIS;
 j.
 
 weitere vom Bundesrat durch Verordnung bezeichnete Justiz- und Verwaltungsbehörden.
@@ -826,8 +832,8 @@ Nationaler Teil des Schengener Informationssystems
 den nationalen Teil des Schengener Informationssystems (N-SIS). Das N-SIS ist ein
 automatisiertes Datenverarbeitungssystem zur Speicherung internationaler Ausschreibungen.
 
-37
-38
+39
+40
 
 12
 
@@ -846,20 +852,20 @@ a.
 Verhaftung von Personen, oder, wenn eine Verhaftung nicht möglich ist,
 Ermittlung ihres Aufenthaltes zu Zwecken der Strafuntersuchung, des Strafoder Massnahmenvollzugs oder zwecks Auslieferung;
 
-b.39 Anordnung und Überprüfung von Einreiseverboten gegenüber Personen, die
-nicht Angehörige eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen40 gebunden ist;
+b.41 Anordnung und Überprüfung von Einreiseverboten gegenüber Personen, die
+nicht Angehörige eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen42 gebunden ist;
 c.
 
 Ermittlung des Aufenthaltes vermisster Personen;
 
-d.41 Anhaltung und Gewahrsamnahme von Personen im Interesse ihres eigenen
+d.43 Anhaltung und Gewahrsamnahme von Personen im Interesse ihres eigenen
 Schutzes oder zwecks Kindes- oder Erwachsenenschutzmassnahmen, fürsorgerischer Unterbringung sowie zur Gefahrenabwehr;
 
-39
-
-40
-
 41
+
+42
+
+43
 
 e.
 
@@ -884,16 +890,13 @@ Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepfl
 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
 Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei
 der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.31);
-Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem
-Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen
-Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur
-Gründung der Europäischen Gemeinschaft basieren (SR 0.362.33); Abk. vom 17. Dez.
-2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem
-Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstandes und über die Kriterien und Verfahren zur Bestimmung des zuständigen
-Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.362.32); Prot. vom 28. Febr. 2008 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen
-zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der
-Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-(SR 0.362.311).
+Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile
+des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren (SR 0.362.33); Abk. vom 17. Dez. 2004
+zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstandes und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für
+die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR
+0.362.32); Prot. vom 28. Febr. 2008 zwischen der Schweizerischen Eidgenossenschaft,
+der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der
+Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.311).
 Fassung gemäss BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725, 2012 7501; BBl 2006 7001).
 
 13
@@ -902,8 +905,8 @@ Fassung gemäss BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kinde
 
 Polizeikoordination und Dienstleistungen
 
-i.42 systematischer Abgleich der Daten des Passagier-Informationssystems mit
-dem N-SIS nach Artikel 104a Absatz 4 AuG43.
+i.44 systematischer Abgleich der Daten des Passagier-Informationssystems mit
+dem N-SIS nach Artikel 104a Absatz 4 AuG45.
 3 Das System enthält erkennungsdienstliche Daten über Personen, Fahrzeuge und
 
 gesuchte Gegenstände.
@@ -930,7 +933,7 @@ e.
 
 die Strafvollzugsbehörden;
 
-f.44 die Militärjustizbehörden und der NDB;
+f.46 die Militärjustizbehörden und der NDB;
 g.
 
 das SEM;
@@ -955,23 +958,23 @@ die Aufgaben nach Absatz 2 Buchstaben c und d wahrnehmen.
 5 Die folgenden Stellen haben zur Erfüllung der Aufgaben nach Absatz 2 mittels
 
 Abrufverfahren Zugriff auf Daten im N-SIS:
-a.45 fedpol, der NDB, die Bundesanwaltschaft, das BJ, die Polizei- und Strafverfolgungsbehörden der Kantone und die Zoll- und Grenzbehörden;
+a.47 fedpol, der NDB, die Bundesanwaltschaft, das BJ, die Polizei- und Strafverfolgungsbehörden der Kantone und die Zoll- und Grenzbehörden;
 b.
 
 das SEM, die schweizerischen diplomatischen Vertretungen im Ausland und
 die Migrationsbehörden der Kantone und Gemeinden, soweit diese Behörden die Daten zur Kontrolle der Ausschreibungen nach Absatz 2 Buchstabe
 b benötigen;
 
-bbis.46 das SEM zur Erfüllung der Aufgaben nach Absatz 2 Buchstabe i;
+bbis.48 das SEM zur Erfüllung der Aufgaben nach Absatz 2 Buchstabe i;
 c.
-42
-
-43
 44
 
 45
-
 46
+
+47
+
+48
 
 14
 
@@ -996,7 +999,7 @@ die entsprechenden Berechtigungen haben.
 7 Daten aus dem automatisierten Polizeifahndungssystem und aus dem zentralen
 
 Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni
-200347 über das Informationssystem für den Ausländer- und den Asylbereich dürfen,
+200349 über das Informationssystem für den Ausländer- und den Asylbereich dürfen,
 soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt
 werden.
 8 Der Bundesrat regelt, gestützt auf die Schengen-Assoziierungsabkommen:
@@ -1039,7 +1042,7 @@ die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.
 
 9 Hinsichtlich der Rechte nach Absatz 8 Buchstaben e und f bleiben Artikel 18 des
 
-BWIS48 und Artikel 8 vorbehalten.
+BWIS50 und Artikel 8 vorbehalten.
 Art. 17
 
 Nationaler Polizeiindex
@@ -1047,9 +1050,12 @@ Nationaler Polizeiindex
 1 Fedpol betreibt in Zusammenarbeit mit den Strafverfolgungs- und Polizeibehörden
 
 des Bundes und der Kantone den nationalen Polizeiindex (Index). Der Index informiert darüber, ob Daten zu einer bestimmten Person bearbeitet werden:
+a.
 
-47
-48
+49
+50
+
+in den Informationssystemen der kantonalen Polizeibehörden;
 
 SR 142.51
 SR 120
@@ -1059,10 +1065,6 @@ SR 120
 361
 
 Polizeikoordination und Dienstleistungen
-
-a.
-
-in den Informationssystemen der kantonalen Polizeibehörden;
 
 b.
 
@@ -1105,11 +1107,6 @@ stammen.
 
 4 Zugriff auf diese Daten mittels eines automatisierten Abrufverfahrens haben:
 
-49
-50
-
-16
-
 a.
 
 die BKP;
@@ -1142,7 +1139,7 @@ Dienst;
 h.
 
 das BJ, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom
-20. März 198149;
+20. März 198151;
 
 i.
 
@@ -1158,8 +1155,17 @@ die Militärjustizbehörden;
 
 l.
 
-die Behörde, die nach Artikel 21 Absatz 1 BWIS50 mit der Durchführung
+die Behörde, die nach Artikel 21 Absatz 1 BWIS52 mit der Durchführung
 von Personensicherheitsprüfungen betraut ist.
+
+5 Der Bundesrat ist ermächtigt, den Umfang des Zugriffs im Index für die Benutzen-
+
+den nach Absatz 4 einzuschränken. Diese Einschränkung kann sowohl den Umfang
+der in Absatz 3 aufgeführten Daten wie auch die Systeme nach Absatz 1 betreffen.
+51
+52
+
+16
 
 SR 351.1
 SR 120
@@ -1168,10 +1174,6 @@ Polizeiliche Informationssysteme des Bundes. BG
 
 361
 
-5 Der Bundesrat ist ermächtigt, den Umfang des Zugriffs im Index für die Benutzen-
-
-den nach Absatz 4 einzuschränken. Diese Einschränkung kann sowohl den Umfang
-der in Absatz 3 aufgeführten Daten wie auch die Systeme nach Absatz 1 betreffen.
 6 Fedpol kann gestützt auf die Angaben der Dienststelle, die Urheberin der Informa-
 
 tion ist, die Daten zusammenführen, die der gleichen Person zugeordnet werden
@@ -1219,9 +1221,9 @@ Stellen.
 
 Zugriff auf dieses System mittels automatisiertem Abrufverfahren ist den
 Mitarbeitenden von fedpol und dem BJ zur Erfüllung der ihm im Rahmen des
-Rechtshilfegesetzes vom 20. März 198151 übertragenen Aufgaben vorbehalten.
+Rechtshilfegesetzes vom 20. März 198153 übertragenen Aufgaben vorbehalten.
 
-51
+53
 
 SR 351.1
 
@@ -1283,9 +1285,9 @@ Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 5. Dezember 200852
+Datum des Inkrafttretens: 5. Dezember 200854
 
-52
+54
 
 18
 
@@ -1299,9 +1301,9 @@ Anhang 1
 
 Änderung bisherigen Rechts
 Die folgenden Bundesgesetze werden wie folgt geändert:
-…53
+…55
 
-53
+55
 
 Die Änderungen können unter AS 2008 4989 konsultiert werden.
 
@@ -1313,21 +1315,10 @@ Polizeikoordination und Dienstleistungen
 
 Anhang 2
 (Art. 21)
+…56
 
-I. Koordination mit der Strafprozessordnung
-1. …54
-2. Mit Inkrafttreten der StPO55 lauten die Artikel 7 Absatz 4 und Artikel 10 Absatz 3
-BPI wie folgt:
-…
-
-II. …56
-
-54
-55
 56
 
 20
 
-Die Koordinationsbestimmungen können unter AS 2008 4989 konsultiert werden.
-Die StPO ist am 1. Jan. 2011 in Kraft getreten.
 Die Koordinationsbestimmungen können unter AS 2008 4989 konsultiert werden.
