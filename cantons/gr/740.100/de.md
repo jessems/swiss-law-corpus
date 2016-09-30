@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.100"
 title: "Kantonale Jagdprüfungsverordnung"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/42662/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/42663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8025"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.100
 
 Kantonale Jagdprüfungsverordnung (KJPV)
-Vom 27. März 2007 (Stand 1. Dezember 2013)
+Vom 27. März 2007 (Stand 1. Oktober 2016)
 
 Gestützt auf Art. 36 und Art. 36a des kantonalen Jagdgesetzes vom 4. Juni 19891)
 von der Regierung erlassen am 27. März 2007
@@ -59,7 +59,7 @@ BR 740.000
 Art. 4a *
 Waffen- und Schiessausbildung
 1
-Voraussetzung für die Zulassung zur Waffen- und Schiessprüfung ist eine Waffenund Schiessausbildung. Diese umfasst 25 Stunden.
+Voraussetzung für die Zulassung zur Waffen- und Schiessprüfung ist eine Waffenund Schiessausbildung. Diese umfasst 18 Stunden. *
 2
 Die Kursanbieter haben eine Präsenzliste zu führen und den Prüfungskandidaten
 den Besuch der Ausbildung schriftlich zu bestätigen.
@@ -79,7 +79,7 @@ Fr. 120.–
 c) * Theoretische Prüfung Wild und Jagd
 Fr. 120.–
 3
-Unterbricht ein Kandidat die Prüfung für mehr als ein Jahr, hat er bei einer Wiederaufnahme der Prüfung die volle Gebühr zu entrichten.
+…*
 4
 Prüfungsgebühren werden nur zurückerstattet, wenn der Kandidat wegen höherer
 Gewalt verhindert ist, an der Prüfung teilzunehmen.
@@ -143,11 +143,12 @@ Die praktische Waffenhandhabungsprüfung beinhaltet den sicheren Umgang mit
 Waffen und wird von einem dafür ausgebildeten Prüfungsexperten abgenommen.
 2
 Kandidaten, welche vorgängig die praktische Waffenhandhabungsprüfung bestanden haben, werden zur Schiessprüfung zugelassen. Die Durchführung der Schiessprüfung erfolgt durch den verantwortlichen Schiessleiter. Für das Schiessen gilt folgende Regelung:
-a)
-Gemsscheibe mit Zehnereinteilung (DJV-4, stehender Gemsbock), Distanz
-100 m: 2 Probeschüsse (liegend) und 6 für die Passe zählende Schüsse; 3
-Schüsse liegend frei oder aufgelegt, 3 Schüsse sitzend oder kniend frei oder
-angestrichen; Mindestanforderung 6 Treffer im 8er- bis 10er-Ring (ohne Probeschüsse).
+a) * Gemsscheibe mit Zehnereinteilung (DJV-4, stehender Gemsbock), Distanz
+100 m. Das Schiessen wird mit Zeitangabe kommandiert; Zeitlimite pro
+Schuss 60 Sekunden; 2 Probeschüsse (liegend) und 6 für die Passe zählende
+Schüsse; 3 Schüsse liegend frei oder aufgelegt, 3 Schüsse sitzend oder kniend
+frei oder angestrichen; Mindestanforderung 6 Treffer im 8er- bis 10er-Ring
+(ohne Probeschüsse).
 b)
 Automatische Kipphasenanlagen gleichen Typs mit drei Kippsegmenten: 2
 Probeschüsse und 10 für die Passe zählende Schüsse auf den laufenden Hasen;
@@ -174,20 +175,16 @@ Die theoretische Prüfung Wild und Jagd wird von einer Kommission abgenommen,
 die aus einem Obmann und vier Experten besteht. Es werden nur Kandidaten zuge lassen, welche bereits an der Waffen- und Schiessprüfung teilgenommen haben.
 2
 Die Prüfung umfasst folgende Fächer:
-a)
-Wild und Umwelt: Das Wild in seinem Lebensraum, die Wildtiere als Glieder
+a) * Wild und Umwelt: Das Wild in seinem Lebensraum, die Wildtiere als Glieder
 von Lebensgemeinschaften, die Wildbestände und ihre Zusammensetzung, die
-Regulation der Bestände durch die Jagd, die Grundzüge der Jagdplanung und
-die Ökologie der Wildlebensräume;
+Regulation der Bestände durch die Jagd, die Grundzüge der Jagdplanung, die
+Ökologie der Wildlebensräume, Hegemassnahmen, Erhaltung und Pflege der
+Lebensräume sowie Wildschadenverhütung;
 b)
 Wildkunde: Jagdbare und geschützte Wildarten, Erkennungsmerkmale,
 Lebensweise und Fortpflanzung, Altersbestimmung, Zuwachs und Abgang,
 Krankheit, Fährten- und Spurenkunde;
-c)
-Jagdkunde und Hege: Aufgabe des Jägers, weidmännische Ausübung der
-Jagd, Ausrüstung, Jagdmethoden, Ansprechen, Verhalten vor und nach dem
-Schuss, Nachsuche, Jagdhunde, Aufbrechen und Behandlung des erlegten
-Wildes, Hegemassnahmen, Erhaltung und Pflege der Lebensräume, Wildschadenverhütung;
+c) * Jagdkunde: Aufgabe des Jägers, weidmännische Ausübung der Jagd, Ausrüstung, Jagdmethoden, Ansprechen, Verhalten vor und nach dem Schuss, Nachsuche, Jagdhunde, Aufbrechen und Behandlung des erlegten Wildes;
 d)
 Gesetzeskunde: Eidgenössische und kantonale Jagdgesetzgebung.
 Art. 14
@@ -225,12 +222,10 @@ in keinem Fach mit einer Note unter 3 bewertet worden ist; und
 4
 
 740.100
-c)
-
-in den drei Fächern Wild und Umwelt, Wildkunde sowie Jagdkunde und Hege
-nicht mehr als eine Note unter 4 hat.
+c) * in den drei Fächern Wild und Umwelt, Wildkunde sowie Jagdkunde nicht
+mehr als eine Note unter 4 hat.
 Für die Berechnung der Durchschnittsnote zählen die Fächer Wild und Umwelt,
-Wildkunde sowie Jagdkunde und Hege doppelt und das Fach Gesetzeskunde einfach.
+Wildkunde sowie Jagdkunde doppelt und das Fach Gesetzeskunde einfach.
 Art. 16
 Wiederholung der Prüfungen
 1
@@ -283,6 +278,13 @@ Beschluss
 05.11.2013
 05.11.2013
 05.11.2013
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
 
 6
 
@@ -295,6 +297,13 @@ Inkrafttreten
 01.12.2013
 01.12.2013
 01.12.2013
+01.10.2016
+01.10.2016
+01.10.2016
+01.10.2016
+01.10.2016
+01.10.2016
+01.10.2016
 
 Element
 Erlass
@@ -305,6 +314,13 @@ Art. 5 Abs. 2, a)
 Art. 5 Abs. 2, b)
 Art. 5 Abs. 2, c)
 Art. 15 Abs. 3
+Art. 4a Abs. 1
+Art. 5 Abs. 3
+Art. 11 Abs. 2, a)
+Art. 13 Abs. 2, a)
+Art. 13 Abs. 2, c)
+Art. 15 Abs. 3
+Art. 15 Abs. 3, c)
 
 Änderung
 Erstfassung
@@ -315,9 +331,22 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
 
 740.100
 
@@ -327,30 +356,51 @@ Erlass
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 4a
+Art. 4a Abs. 1
 Art. 5 Abs. 2, a)
 Art. 5 Abs. 2, b)
 Art. 5 Abs. 2, c)
+Art. 5 Abs. 3
+Art. 11 Abs. 2, a)
+Art. 13 Abs. 2, a)
+Art. 13 Abs. 2, c)
 Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 3, c)
 
 Beschluss
 27.03.2007
 17.11.2009
 17.11.2009
 05.11.2013
+03.05.2016
 05.11.2013
 05.11.2013
 05.11.2013
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
 05.11.2013
+03.05.2016
+03.05.2016
 
 Inkrafttreten
 01.06.2007
 01.01.2010
 01.01.2010
 01.12.2013
+01.10.2016
 01.12.2013
 01.12.2013
 01.12.2013
+01.10.2016
+01.10.2016
+01.10.2016
+01.10.2016
 01.12.2013
+01.10.2016
+01.10.2016
 
 Änderung
 Erstfassung
@@ -361,8 +411,21 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
 
 7
