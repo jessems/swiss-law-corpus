@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.110"
 title: "Regolamento sulla polizia"
 lang: "it"
-version: "2015-10-09"
-source: "https://www.lexfind.ch/tolv/120154/it"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/120156/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21747"
 format: "pdf"
 ---
@@ -399,20 +399,22 @@ personale, tenendo conto della situazione familiare e delle richieste degli agen
 14
 procedura.
 5) obblighi di residenza
-1Gli agenti risiedono nel Cantone; il Dipartimento autorizza eccezioni per la bassa
+1Gli agenti risiedono nel Cantone o in Mesolcina.15
 Art. 30
-Mesolcina.
 2Per circostanze eccezionali e per ordine di un ufficiale, gli agenti possono essere tenuti a restare
 di picchetto in sede o sui luoghi d’intervento durante il riposo tra due turni di lavoro.
-6) colloqui e reclami
+
 12
 
 Cpv. modificato dal R 23.6.2009; in vigore dal 26.6.2009 - BU 2009, 286.
 Art. introdotto dal R 7.6.2011; in vigore dal 10.6.2011 - BU 2011, 341.
 14
 Cpv. modificato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
+15
+Cpv. modificato dal R 29.9.2016; in vigore dal 1.10.2016 - BU 2016, 409.
 13
 
+6) colloqui e reclami
 1Ogni agente può chiedere ai propri superiori un colloquio personale, che dev’essere
 Art. 31
 tempestivamente concesso.
@@ -422,7 +424,6 @@ reclamo scritto per via di servizio.
 3Il comandante provvede affinché ogni reclamo sia evaso correttamente, e trasmette al
 Dipartimento i reclami contro il proprio operato.
 4È sempre data la facoltà di interporre reclamo direttamente all’autorità di nomina.
-
 7) protezione giuridica e morale
 1Nel legittimo esercizio delle sue funzioni, l’agente di polizia è protetto dalla legge e
 Art. 32
@@ -457,10 +458,10 @@ servizi dell’amministrazione, e da docenti e specialisti esterni alla pubblica
 ultimi sono incaricati dal Dipartimento e retribuiti secondo risoluzione speciale.
 5Gli aspiranti-gendarmi sono assimilati a dipendenti dello Stato con incarico revocabile in ogni
 tempo in caso di inidoneità o per motivi gravi.
-15
+16
 
 2) dichiarazione di fedeltà
-16
+17
 Art. 35
 Gli agenti di polizia vengono nominati dopo aver dichiarato la propria fedeltà alla
 Costituzione e alle leggi ed aver confermato di adempiere coscienziosamente tutti i doveri imposti
@@ -475,12 +476,15 @@ reparti-scuola;
 dai periodi di pratica presso altri servizi o corpi di polizia;
 dalla promozione dell’attività sportiva attinente al servizio di polizia nel tempo libero e, in
 misura corrispondente a quella dall’art. 30c) LORD, durante il servizio;
-dai periodici tiri di allenamento.
-15
 16
+17
 
 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+
+-
+
+dai periodici tiri di allenamento.
 
 2Il perfezionamento e la specializzazione secondo le necessità del corpo costituiscono un obbligo
 
@@ -542,18 +546,17 @@ preliminari se viene a conoscenza di possibili infrazioni ai doveri di servizio 
 inchiesta disciplinare, riservati i casi nei quali, d’intesa con la Cancelleria dello Stato e il
 Dipartimento, il procedimento sia subito trasmesso al Consiglio di Stato, o sia da esso avocato.
 3Sono per il resto applicabili le disposizioni degli art. 21-22 LORD.
-2) competenze per le sanzioni disciplinari
 
+2) competenze per le sanzioni disciplinari
 1Possono infliggere le sanzioni disciplinari previste dall’art. 32 LORD:
 Art. 44
 il comandante: l’ammonimento e la multa sino a fr. 500.--;
 il Dipartimento: l’ammonimento, la multa e il trasferimento all’interno del Corpo;
-17
+18
 il Consiglio di Stato: tutte le sanzioni.
 2Sanzioni a carico di ufficiali sono di esclusiva competenza del Dipartimento o del Consiglio di
 Stato.
-3...18
-
+3...19
 3) rapporti con l’autorità giudiziaria
 Art. 45
 Il comandante scambia direttamente le informazioni con le autorità giudiziarie per
@@ -594,40 +597,38 @@ personale del Corpo di polizia.
 Capitolo IV
 Polizie comunali
 I. In generale
-19
+20
 1) statuto degli agenti di polizia comunali
-1
+1Possono denominarsi e sono riconosciuti agenti di polizia soltanto i funzionari
 Art. 50
-Possono denominarsi e sono riconosciuti agenti di polizia soltanto i funzionari
 comunali:
 a) impiegati a pieno tempo per mansioni di polizia locale o assimilabili;
 b) che hanno ricevuto una formazione di base riconosciuta dal Dipartimento;
-c) che prestano servizio esterno con l’uniforme prescritta.
-17
+18
 
 Cpv. modificato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modifica: BU 1993,
 73.
-18
+19
 Cpv. abrogato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582; precedente modifica: BU
 1999, 87.
-19
+20
 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 
+c) che prestano servizio esterno con l’uniforme prescritta.
 2Il funzionario dirigente comunale preposto ad almeno tre agenti di polizia riconosciuti è assimilato
-
 ad essi anche senza i requisiti del capoverso precedente.
 3Gli agenti di polizia comunale dispongono del porto d’arma, previa la sola registrazione presso il
 competente ufficio cantonale.
 4Le denominazioni gendarmeria e pubblica sicurezza sono riservate alla sola polizia cantonale.
-20
+21
 
 2) compiti assistenti di polizia
-21
+22
 Art. 51
 Agli assistenti di polizia possono essere attribuiti, oltre a quelli previsti dall’art. 27c lett.
 a) della legge, i compiti di prossimità, centrale operativa, sportello e amministrazione come pure
 supporto logistico.
-22
+23
 
 Art. 52
 
@@ -641,33 +642,33 @@ Art. 54
 
 …
 
-23
-
 24
 
 25
+
+26
 
 Capitolo IVbis
 Competenze della polizia nella procedura penale
 Interrogatori
 (art. 142 cpv. 2 CPP)
-26
+27
 Art. 54a Sono abilitati a interrogare imputati, persone informate sui fatti e testimoni:
 a) tutti gli agenti della polizia cantonale;
 b) tutti gli agenti dei corpi di polizia comunale strutturati nell’ambito delle competenze loro
 attribuite, in particolare in virtù dell’Allegato 2 del regolamento della legge sulla collaborazione
-27
+28
 fra la Polizia cantonale e le Polizie comunali del 27 giugno 2012;
 c) i funzionari degli altri organi pubblici con compiti di sicurezza, limitatamente alle
 contravvenzioni.
 Arresto provvisorio
 (art. 219 cpv. 5 CPP e art. 7 cpv. 2 LPol)
-28
+29
 Art. 54b Sono autorizzati a ordinare l’arresto oltre le tre ore i quadri superiori della polizia
 cantonale, segnatamente, gli ufficiali, i commissari-capo e gli aiutanti.
 Collaborazione con il Ministero pubblico
 (art. 307 CPP e art. 2 cpv. 2 e 3 LPol)
-29
+30
 Art. 54c La polizia cantonale si organizza in modo autonomo per garantire l’esecuzione efficace
 delle istruzioni del Ministero pubblico e degli atti di cui all’articolo 2 capoverso 3 LPol.
 Capitolo V
@@ -680,26 +681,26 @@ II. Entrata in vigore
 Art. 56
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore con effetto retroattivo al 1° gennaio 1990.
-20
+21
 
 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
-22
-Art. abrogato dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
 23
 Art. abrogato dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
 24
-Art. abrogato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
+Art. abrogato dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
 25
-Capitolo introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+Art. abrogato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 26
-Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+Capitolo introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
 27
-Lett. modificata dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
-28
 Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+28
+Lett. modificata dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
 29
 Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
-21
+30
+Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+22
 
 Pubblicato nel BU 1990, 63.
