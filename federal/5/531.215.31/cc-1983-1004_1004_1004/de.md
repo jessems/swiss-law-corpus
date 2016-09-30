@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Arzneimitteln"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20140901-de-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20161001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 531.215.31
 
-vom 6. Juli 1983 (Stand am 1. September 2014)
+vom 6. Juli 1983 (Stand am 1. Oktober 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52, 55 und 57 des Landesversorgungsgesetzes
@@ -144,7 +144,7 @@ Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
 Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
 (AS 2004 1361).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Pflichtlagerhaltung von Arzneimitteln. V
 
@@ -218,19 +218,13 @@ ATC-Code21
 Warenbezeichnung
 
 A07A
-
-Intestinale Antiinfektiva
-
 J01
-
-Antibiotika zur systemischen Anwendung
-
 J02
-
-Antimykotika zur systemischen Anwendung
-
 J04A
 
+Intestinale Antiinfektiva
+Antibiotika zur systemischen Anwendung
+Antimykotika zur systemischen Anwendung
 Medikamente zur Behandlung der Tuberkulose
 
 ATCvet-Code22
@@ -238,25 +232,18 @@ ATCvet-Code22
 Warenbezeichnung
 
 QA07A
-
-Intestinale Antiinfektiva
-
 QG51
 
+Intestinale Antiinfektiva
 Antiinfektiva und Antiseptika zum intrauterinen
 Gebrauch
+Antibakterielle Mittel zum systemischen Gebrauch
+Antibakterielle Mittel zur intramammären Anwendung
+Antiprotozoika
 
 QJ01
-
-Antibakterielle Mittel zum systemischen Gebrauch
-
 QJ51
-
-Antibakterielle Mittel zur intramammären Anwendung
-
 QP51
-
-Antiprotozoika
 
 2. Virostatika
 ATC-Code
@@ -267,6 +254,19 @@ J05AH
 
 Neuraminidase-Hemmer
 
+3. Starke Analgetika und Opiate
+ATC-Code
+
+Warenbezeichnung
+
+N02AA01
+N02AA03
+N02AA04
+
+Morphin
+Hydromorphon
+Nicomorphin
+
 20
 
 21
@@ -276,8 +276,9 @@ Neuraminidase-Hemmer
 4
 
 Eingefügt durch Ziff. II 3 der V vom 17. Okt. 2001 (AS 2001 3294). Fassung gemäss
-Ziff. I der V des WBF vom 22. Mai 2013 (AS 2013 1633). Bereinigt gemäss Ziff. I der V
-des WBF vom 25. Juni 2014, in Kraft seit 1. Sept. 2014 (AS 2014 2305).
+Ziff. I der V des WBF vom 22. Mai 2013 (AS 2013 1633). Bereinigt gemäss Ziff. I der
+V des WBF vom 25. Juni 2014 (AS 2014 2305) und vom 25. Mai 2016, in Kraft seit
+1. Okt. 2016 (AS 2016 1671).
 Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf
 Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug
 Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no >
@@ -291,70 +292,72 @@ Pflichtlagerhaltung von Arzneimitteln. V
 
 531.215.31
 
-3. Starke Analgetika und Opiate
 ATC-Code
 
 Warenbezeichnung
 
-N02AA01
-
-Morphin
-
-N02AA03
-
-Hydromorphon
-
-N02AA04
-
-Nicomorphin
-
 N02AA05
-
-Oxycodon
-
 N02AA51
-
-Morphin, Kombinationen
-
 N02AA55
-
-Oxycodon, Kombinationen
-
 N02AB02
-
-Pethidin
-
 N02AB03
-
-Fentanyl
-
 N02AB52
-
-Pethidin, Kombinationen, exkl. Psycholeptika
-
 N02AB72
-
-Pethidin, Kombinationen mit Psycholeptika
-
 N02AC52
-
-Methadon, Kombinationen, exkl. Psycholeptika
-
 N02AG01
-
-Morphin und Spasmolytika
-
 N02AG03
-
-Pethidin und Spasmolytika
-
 N02AG04
-
-Hydromorphon und Spasmolytika
-
 N07BC02
 
+Oxycodon
+Morphin, Kombinationen
+Oxycodon, Kombinationen
+Pethidin
+Fentanyl
+Pethidin, Kombinationen, exkl. Psycholeptika
+Pethidin, Kombinationen mit Psycholeptika
+Methadon, Kombinationen, exkl. Psycholeptika
+Morphin und Spasmolytika
+Pethidin und Spasmolytika
+Hydromorphon und Spasmolytika
 Methadon
+
+4. Impfstoffe
+ATC-Code
+
+Warenbezeichnung
+
+J07AG
+J07AH07
+
+Haemophilus-influenzae-B-Impfstoffe
+Meningokokkus C, gereinigtes Polysaccharid-Antigen,
+konjugiert
+Meningokokken A, C, Y, W-135, tetravalent, gereinigtes Polysaccharid-Antigen, konjugiert
+Pertussis-Impfstoffe
+Pneumokokken, gereinigtes Polysaccharid-Antigen,
+konjugiert
+Tetanus-Impfstoffe
+Hepatitis-Impfstoffe
+Masern-Impfstoffe
+Poliomyelitis-Impfstoffe (Kombinationen mit
+Di/Te/Per oder Hib unter J07CA)
+Tollwut-Impfstoffe
+Varicella, lebend abgeschwächt
+Papillomvirus-Impfstoffe
+Bakterielle und virale Impfstoffe, kombiniert
+
+J07AH08
+J07AJ
+J07AL02
+J07AM
+J07BC
+J07BD
+J07BF
+J07BG
+J07BK01
+J07BM
+J07CA
 
 5
 

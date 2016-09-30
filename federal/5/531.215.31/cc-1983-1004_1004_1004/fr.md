@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de médicaments"
 lang: "fr"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20140901-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de médicaments1
 
 531.215.31
 
-du 6 juillet 1983 (Etat le 1er septembre 2014)
+du 6 juillet 1983 (Etat le 1er octobre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52, 55 et 57 de la loi du 8 octobre 1982
@@ -36,15 +36,13 @@ la première fois une marchandise en circulation
 1 Est tenue de constituer une réserve, toute personne qui, en tant que société com-
 
 merciale ou productrice, importe ou transforme en Suisse des marchandises mentionnées dans l’annexe et, à ce titre, les met pour la première fois en circulation.
-2 Toute
+2 Toute personne soumise à l’obligation de constituer une réserve est tenue de con-
 
-personne soumise à l’obligation de constituer une réserve est tenue de
-conclure, avec l’Office fédéral pour l’approvisionnement économique du pays
-(OFAE), un contrat de stockage obligatoire (art. 8, al. 5, LAP). L’OFAE peut
-exempter cette personne de l’obligation de conclure un contrat à condition qu’elle
-s’engage par écrit à fournir des prestations financières identiques à celles résultant
-d’un contrat de stockage obligatoire.
-
+clure, avec l’Office fédéral pour l’approvisionnement économique du pays (OFAE),
+un contrat de stockage obligatoire (art. 8, al. 5, LAP). L’OFAE peut exempter cette
+personne de l’obligation de conclure un contrat à condition qu’elle s’engage par écrit
+à fournir des prestations financières identiques à celles résultant d’un contrat de
+stockage obligatoire.
 3 Toute personne soumise à l’obligation de constituer une réserve doit stocker, sur le
 
 territoire douanier suisse et pendant la durée du contrat, les marchandises mentionnées dans l’annexe.
@@ -147,7 +145,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1361).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 Constitution de réserves obligatoires de médicaments. O
@@ -280,8 +278,9 @@ inhibiteurs de la neuraminidase
 4
 
 Introduite par le ch. II 3 de l’O du 17 oct. 2001 (RO 2001 3294). Nouvelle teneur selon
-le ch. I de l’O du DEFR du 22 mai 2013 (RO 2013 1633). Mise à jour selon le ch. I de
-l’O du DEFR du 25 juin 2014, en vigueur depuis le 1er sept. 2014 (RO 2014 2305).
+le ch. I de l’O du DEFR du 22 mai 2013 (RO 2013 1633). Mise à jour selon le ch. I des
+O du DEFR du 25 juin 2014 (RO 2014 2305) et du 25 mai 2016, en vigueur depuis le
+1er oct. 2016 (RO 2016 1671).
 Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être
 consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour
 la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante:
@@ -359,10 +358,73 @@ N07BC02
 
 méthadone
 
+4. Vaccins
+Code ATC
+
+Désignation de la marchandise
+
+J07AG
+
+vaccins contre l’haemophilus influenzae B
+
+J07AH07
+
+méningocoque C, antigène polysaccharidique purifié,
+conjugué
+
+J07AH08
+
+méningocoques A, C, Y, W-135, antigènes polysaccharidiques tétravalents conjugués et purifiés
+
+J07AJ
+
+vaccins contre la coqueluche
+
+J07AL02
+
+pneumocoques, antigène polysaccharidique purifié,
+conjugué
+
+J07AM
+
+vaccins contre le tétanos
+
+J07BC
+
+vaccins contre l’hépatite
+
+J07BD
+
+vaccins antirougeoleux
+
+J07BF
+
+vaccins poliomyélitiques (associations aux di/té/co
+ou HiB voir J07CA)
 5
 
 531.215.31
 
-6
-
 Approvisionnement économique
+
+Code ATC
+
+Désignation de la marchandise
+
+J07BG
+
+vaccins contre la rage
+
+J07BK01
+
+varicelle, vivant atténué
+
+J07BM
+
+vaccins contre les virus du papillome humain
+
+J07CA
+
+vaccins bactériens et viraux combinés
+
+6
