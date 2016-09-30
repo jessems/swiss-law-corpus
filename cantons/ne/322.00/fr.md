@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.00"
 title: "Arrêté concernant les infractions pouvant être sanctionnées selon un tarif"
 lang: "fr"
-version: "2015-07-24"
-source: "https://www.lexfind.ch/tolv/62201/fr"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/62202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11755"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les infractions pouvant être sanctionnées
 selon un tarif
 
 Etat au
-24 juillet 2015
+er
+1 octobre 2016
 
 Le procureur général de la République et Canton de Neuchâtel,
 vu l’article 6, alinéa 2, de la loi d’introduction du code de procédure pénale
