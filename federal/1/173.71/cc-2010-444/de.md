@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG)"
 short: "StBOG"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20121201-de-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20161001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.71
 
 (Strafbehördenorganisationsgesetz, StBOG)
-vom 19. März 2010 (Stand am 1. Dezember 2012)
+vom 19. März 2010 (Stand am 1. Oktober 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 123 Absatz 1, 173 Absatz 2 und 191a Absätze 1 und 3
@@ -65,6 +65,14 @@ c.
 die kantonalen Zwangsmassnahmengerichte, wenn sie für den Bund tätig
 werden.
 
+Art. 3
+
+Verfahrenssprache
+
+1 Die Verfahrenssprache ist Deutsch, Französisch oder Italienisch.
+2 Die Bundesanwaltschaft bestimmt die Verfahrenssprache bei der Eröffnung der
+
+Untersuchung. Sie berücksichtigt dabei namentlich:
 AS 2010 3267
 1
 SR 101
@@ -76,16 +84,9 @@ SR 312.0
 1
 
 173.71
-Art. 3
 
 Eidgenössische richterliche Behörden
 
-Verfahrenssprache
-
-1 Die Verfahrenssprache ist Deutsch, Französisch oder Italienisch.
-2 Die Bundesanwaltschaft bestimmt die Verfahrenssprache bei der Eröffnung der
-
-Untersuchung. Sie berücksichtigt dabei namentlich:
 a.
 
 die Sprachkenntnisse der Verfahrensbeteiligten;
@@ -148,14 +149,7 @@ wahr, so unterstehen sie der Aufsicht und den Weisungen der Bundesanwaltschaft.
 2 Gegen Verfügungen und Verfahrenshandlungen der kantonalen Polizeikräfte kann
 
 beim Bundesstrafgericht Beschwerde geführt werden.
-
-2
-
-Strafbehördenorganisationsgesetz
-
 Art. 6
-
-173.71
 
 Haftung für Schäden
 
@@ -163,6 +157,16 @@ Haftung für Schäden
 
 Schäden der Organe nach Artikel 4, welche diese bei der Wahrnehmung polizeilicher Aufgaben im Bereich der Bundesgerichtsbarkeit widerrechtlich verursacht
 haben.
+4
+
+2
+
+SR 170.32
+
+Strafbehördenorganisationsgesetz
+
+173.71
+
 2 Hat der Bund Ersatz geleistet, so steht ihm der Rückgriff auf den Kanton zu, in
 
 dessen Dienst die Person steht, welche den Schaden verursacht hat. Das Verfahren
@@ -213,17 +217,6 @@ Stellvertretende Bundesanwälte oder Bundesanwältinnen
 1 Der Bundesanwalt oder die Bundesanwältin hat zwei Stellvertreter oder Stellver-
 
 treterinnen (Stellvertretender Bundesanwalt oder Stellvertretende Bundesanwältin).
-
-4
-
-SR 170.32
-
-3
-
-173.71
-
-Eidgenössische richterliche Behörden
-
 2 Der Stellvertretende Bundesanwalt oder die Stellvertretende Bundesanwältin hat
 
 im Vertretungsfall alle Befugnisse des Bundesanwalts oder der Bundesanwältin.
@@ -232,7 +225,13 @@ Art. 11
 Leitende Staatsanwälte und Staatsanwältinnen
 
 Die Leitenden Staatsanwälte und Staatsanwältinnen führen je eine Einheit der Bundesanwaltschaft.
+
+3
+
+173.71
 Art. 12
+
+Eidgenössische richterliche Behörden
 
 Staatsanwälte und Staatsanwältinnen
 
@@ -292,14 +291,7 @@ der Bundesanwalt oder die Bundesanwältin.
 2 Das Gleiche gilt für die Beschränkung und den Rückzug von Rechtsmitteln sowie
 
 für die Umwandlung von Berufungen in Anschlussberufungen.
-
-4
-
-Strafbehördenorganisationsgesetz
-
 Art. 16
-
-173.71
 
 Verwaltung
 
@@ -307,7 +299,13 @@ Verwaltung
 2 Sie richtet ihre Dienste ein und stellt das nötige Personal an.
 3 Sie führt eine eigene Rechnung.
 
+4
+
+Strafbehördenorganisationsgesetz
+
 Art. 17
+
+173.71
 
 Berichterstattung, Voranschlag und Rechnung
 
@@ -361,6 +359,16 @@ Orientierung der Öffentlichkeit
 Der Bundesanwalt oder die Bundesanwältin erlässt Weisungen über die Orientierung
 der Öffentlichkeit über hängige Verfahren.
 
+3. Abschnitt:
+Wahl, Amtsdauer, Amtsenthebung und personalrechtliche Stellung
+Art. 20
+
+Wahl und Amtsdauer
+
+1 Die Vereinigte Bundesversammlung wählt den Bundesanwalt oder die Bundes-
+
+anwältin und die Stellvertretenden Bundesanwälte oder Bundesanwältinnen.
+
 5
 
 SR 173.110
@@ -371,15 +379,6 @@ SR 173.110
 
 Eidgenössische richterliche Behörden
 
-3. Abschnitt:
-Wahl, Amtsdauer, Amtsenthebung und personalrechtliche Stellung
-Art. 20
-
-Wahl und Amtsdauer
-
-1 Die Vereinigte Bundesversammlung wählt den Bundesanwalt oder die Bundes-
-
-anwältin und die Stellvertretenden Bundesanwälte oder Bundesanwältinnen.
 1bis Wählbar ist, wer in eidgenössischen Angelegenheiten stimmberechtigt ist.6
 2 Der Bundesanwalt oder die Bundesanwältin wählt die übrigen Staatsanwälte und
 
@@ -428,15 +427,6 @@ Wahl und Zusammensetzung der Aufsichtsbehörde
 
 6
 
-Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. März 2011
-(AS 2011 349; BBl 2010 4101 4133).
-Zweiter Satz eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. März 2011
-(AS 2011 349; BBl 2010 4101 4133).
-
-Strafbehördenorganisationsgesetz
-
-173.71
-
 a.
 
 je einem Richter oder einer Richterin des Bundesgerichts und des Bundesstrafgerichts;
@@ -450,7 +440,16 @@ c.
 drei Fachpersonen, die weder einem eidgenössischen Gericht angehören
 noch in einem kantonalen Anwaltsregister eingetragen sein dürfen.
 
+Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. März 2011
+(AS 2011 349; BBl 2010 4101 4133).
+Zweiter Satz eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. März 2011
+(AS 2011 349; BBl 2010 4101 4133).
+
+Strafbehördenorganisationsgesetz
+
 Art. 24
+
+173.71
 
 Unvereinbarkeit
 
@@ -501,17 +500,7 @@ Ausstand
 
 Die Bestimmungen der StPO8 über den Ausstand einer in einer Strafbehörde tätigen
 Person gelten für die Mitglieder der Aufsichtsbehörde sinngemäss.
-
-8
-
-SR 312.0
-
-7
-
-173.71
 Art. 29
-
-Eidgenössische richterliche Behörden
 
 Aufsicht und Weisungsbefugnisse der Aufsichtsbehörde
 
@@ -522,6 +511,17 @@ keit.
 
 nehmung ihrer Aufgaben erlassen. Ausgeschlossen sind Weisungen im Einzelfall
 betreffend Einleitung, Durchführung und Abschluss eines Verfahrens, die Vertretung der Anklage vor Gericht und die Ergreifung von Rechtsmitteln.
+
+8
+
+SR 312.0
+
+7
+
+173.71
+
+Eidgenössische richterliche Behörden
+
 3 Sie überprüft die Einhaltung der Weisungen und trifft nötigenfalls Massnahmen
 
 gegenüber der Bundesanwaltschaft.
@@ -560,16 +560,6 @@ Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember
 
 schlag und ihre Rechnung sowie den Entwurf für den Voranschlag und die Rechnung der Bundesanwaltschaft. Der Bundesrat leitet diese unverändert der Bundesversammlung zu.
 
-9
-
-8
-
-SR 172.021
-
-Strafbehördenorganisationsgesetz
-
-173.71
-
 3. Titel: Gerichtsbehörden
 1. Kapitel: Bundesstrafgericht
 1. Abschnitt: Sitz, Zusammensetzung und Aufsicht
@@ -581,6 +571,17 @@ Sitz
 2 Das Bundesstrafgericht kann seine Verhandlungen an einem anderen Ort durchfüh-
 
 ren, wenn die Umstände es rechtfertigen.
+
+9
+
+8
+
+SR 172.021
+
+Strafbehördenorganisationsgesetz
+
+173.71
+
 3 Der Bundesrat ist ermächtigt, mit dem Kanton Tessin einen Vertrag über dessen
 
 finanzielle Beteiligung an den Kosten der Errichtung des Bundesstrafgerichts abzuschliessen.
@@ -622,16 +623,6 @@ Behörden übertragen hat.
 22. März 197410 über das Verwaltungsstrafrecht dem Bundesstrafgericht überwiesen
 hat.
 
-10
-
-SR 313.0
-
-9
-
-173.71
-
-Eidgenössische richterliche Behörden
-
 Art. 36
 
 Besetzung
@@ -641,6 +632,18 @@ Besetzung
 
 Fällen von Artikel 19 Absatz 2 StPO11. Er oder sie kann einen anderen Richter oder
 eine andere Richterin damit betrauen.
+
+10
+11
+
+SR 313.0
+SR 312.0
+
+9
+
+173.71
+
+Eidgenössische richterliche Behörden
 
 3. Abschnitt: Beschwerdekammern
 Art. 37
@@ -654,7 +657,6 @@ welche die StPO12 die Beschwerdeinstanz oder das Bundesstrafgericht als zuständ
 bezeichnet.
 2 Sie entscheiden zudem über:
 
-11
 12
 13
 14
@@ -662,6 +664,8 @@ bezeichnet.
 16
 17
 18
+19
+20
 
 10
 
@@ -696,19 +700,6 @@ e.
 
 Anstände, die ihnen das Bundesgesetz vom 21. März 199718 über Massnahmen zur Wahrung der inneren Sicherheit zum Entscheid zuweist;
 
-SR 312.0
-SR 312.0
-SR 351.1
-SR 351.20
-SR 351.6
-SR 351.93
-SR 313.0
-SR 120
-
-Strafbehördenorganisationsgesetz
-
-173.71
-
 f.
 
 Anstände, die ihnen das Bundesgesetz vom 7. Oktober 199419 über kriminalpolizeiliche Zentralstellen des Bundes zum Entscheid zuweist;
@@ -718,7 +709,21 @@ g.
 Konflikte über die Zuständigkeit nach dem Bundesgesetz vom 8. Juni 192320
 betreffend die Lotterien und die gewerbsmässigen Wetten.
 
+SR 312.0
+SR 351.1
+SR 351.20
+SR 351.6
+SR 351.93
+SR 313.0
+SR 120
+SR 360
+SR 935.51
+
+Strafbehördenorganisationsgesetz
+
 Art. 38
+
+173.71
 
 Besetzung
 
@@ -761,9 +766,9 @@ der Beschwerdekammern
 1 Für Revision, Erläuterung und Berichtigung von Entscheiden der Beschwerde-
 
 kammern nach Artikel 3726 Absatz 2 gelten die Artikel 121–129 des Bundesgerichtsgesetzes vom 17. Juni 200527 sinngemäss.
+2 Nicht als Revisionsgründe gelten Gründe, welche die Partei, die um Revision
+nachsucht, bereits mit einer Beschwerde gegen den Entscheid der Beschwerdekammer hätte geltend machen können.
 
-19
-20
 21
 22
 23
@@ -772,8 +777,6 @@ kammern nach Artikel 3726 Absatz 2 gelten die Artikel 121–129 des Bundesgerich
 26
 27
 
-SR 360
-SR 935.51
 SR 312.0
 SR 313.0
 SR 172.021
@@ -787,9 +790,6 @@ SR 173.110
 173.71
 
 Eidgenössische richterliche Behörden
-
-2 Nicht als Revisionsgründe gelten Gründe, welche die Partei, die um Revision
-nachsucht, bereits mit einer Beschwerde gegen den Entscheid der Beschwerdekammer hätte geltend machen können.
 
 5. Abschnitt: Richter und Richterinnen
 Art. 41
@@ -847,13 +847,6 @@ Unvereinbarkeit aufgrund eines Amts oder einer Tätigkeit
 
 rat noch dem Bundesgericht angehören und in keinem anderen Arbeitsverhältnis mit
 dem Bund stehen.
-
-12
-
-Strafbehördenorganisationsgesetz
-
-173.71
-
 2 Sie dürfen keine Tätigkeit ausüben, welche die Erfüllung der Amtspflichten, die
 
 Unabhängigkeit oder das Ansehen des Gerichts beeinträchtigt.
@@ -863,8 +856,14 @@ keine Titel und Orden ausländischer Behörden annehmen.
 4 Sie dürfen Dritte nicht berufsmässig vor Gericht vertreten.
 5 Richter und Richterinnen mit einem vollen Pensum dürfen kein Amt eines Kantons
 bekleiden und keine andere Erwerbstätigkeit ausüben. Sie dürfen auch nicht als
-Mitglied der Geschäftsleitung, der Verwaltung, der Aufsichtsstelle oder der Revisionsstelle eines wirtschaftlichen Unternehmens tätig sein.
 
+12
+
+Strafbehördenorganisationsgesetz
+
+173.71
+
+Mitglied der Geschäftsleitung, der Verwaltung, der Aufsichtsstelle oder der Revisionsstelle eines wirtschaftlichen Unternehmens tätig sein.
 Art. 45
 
 Andere Beschäftigungen
@@ -908,7 +907,22 @@ Amtsdauer
 sie das 68. Altersjahr vollenden.28
 3 Frei gewordene Stellen werden für den Rest der Amtsdauer wieder besetzt.
 
+Art. 49
+
+Amtsenthebung
+
+Die Bundesversammlung kann einen Richter oder eine Richterin vor Ablauf der
+Amtsdauer des Amtes entheben, wenn er oder sie:
+
 28
+
+a.
+
+vorsätzlich oder grob fahrlässig Amtspflichten schwer verletzt hat; oder
+
+b.
+
+die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 
 Fassung gemäss Ziff. I 3 des BG vom 16. März 2012 (Änderung des Höchstalters für
 Richter und Richterinnen), in Kraft seit 1. Dez. 2012 (AS 2012 5647;
@@ -919,20 +933,6 @@ BBl 2011 8995 9013).
 173.71
 
 Eidgenössische richterliche Behörden
-
-Art. 49
-
-Amtsenthebung
-
-Die Bundesversammlung kann einen Richter oder eine Richterin vor Ablauf der
-Amtsdauer des Amtes entheben, wenn er oder sie:
-a.
-
-vorsätzlich oder grob fahrlässig Amtspflichten schwer verletzt hat; oder
-
-b.
-
-die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 
 Art. 5029
 
@@ -974,23 +974,15 @@ Gesamtgericht
 a. 30 den Erlass von Reglementen über die Organisation und die Verwaltung des
 Gerichts, die Geschäftsverteilung, die Information, die Verfahrenskosten
 sowie die Entschädigungen nach Artikel 73;
-b.
 
 29
 30
 
 14
 
-den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten
-oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
+b.
 
-Aufgehoben durch Anhang Ziff. 6 des BG vom 17. Juni 2011 (Gesuche um Aufhebung
-der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-
-Strafbehördenorganisationsgesetz
-
-173.71
+den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
 
 c.
 
@@ -1004,6 +996,14 @@ die Verabschiedung des Geschäftsberichts zuhanden der Bundesversammlung;
 e.
 
 die Bestellung der Kammern und die Wahl ihrer Präsidenten und Präsidentinnen auf Antrag der Verwaltungskommission;
+
+Aufgehoben durch Anhang Ziff. 6 des BG vom 17. Juni 2011 (Gesuche um Aufhebung
+der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+
+Strafbehördenorganisationsgesetz
+
+173.71
 
 f.
 
@@ -1074,12 +1074,7 @@ c.
 die Anstellung der Gerichtsschreiber und Gerichtsschreiberinnen und deren
 Zuteilung an die Kammern auf Antrag der Kammern;
 
-15
-
-173.71
 d.
-
-Eidgenössische richterliche Behörden
 
 die Bereitstellung genügender wissenschaftlicher und administrativer
 Dienstleistungen;
@@ -1096,8 +1091,12 @@ g.
 
 sämtliche weiteren Verwaltungsgeschäfte, die nicht in die Zuständigkeit des
 Gesamtgerichts fallen.
+15
 
+173.71
 Art. 55
+
+Eidgenössische richterliche Behörden
 
 Bestellung der Kammern
 
@@ -1145,13 +1144,6 @@ Gerichtsschreiber und Gerichtsschreiberinnen
 1 Die Gerichtsschreiber und Gerichtsschreiberinnen wirken bei der Instruktion der
 
 Fälle und bei der Entscheidfindung mit. Sie haben beratende Stimme.
-
-16
-
-Strafbehördenorganisationsgesetz
-
-173.71
-
 2 Sie erarbeiten unter der Verantwortung eines Richters oder einer Richterin Refe-
 
 rate und redigieren die Entscheide des Bundesstrafgerichts.
@@ -1165,7 +1157,13 @@ Verwaltung
 2 Es richtet seine Dienste ein und stellt das nötige Personal an.
 3 Es führt eine eigene Rechnung.
 
+16
+
+Strafbehördenorganisationsgesetz
+
 Art. 61
+
+173.71
 
 Generalsekretär oder Generalsekretärin
 
@@ -1207,19 +1205,7 @@ erfolgen.
 4 Für die Gerichtsberichterstattung kann das Bundesstrafgericht eine Akkreditierung
 
 vorsehen.
-31
-32
-
-Eingefügt durch Ziff. II 3 des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der
-elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
-SR 172.010
-
-17
-
-173.71
 Art. 64
-
-Eidgenössische richterliche Behörden
 
 Öffentlichkeitsprinzip
 
@@ -1231,6 +1217,21 @@ desstrafgericht, soweit dieses administrative Aufgaben erfüllt.
 Artikeln 13–15 des Öffentlichkeitsgesetzes vom 17. Dezember 2004 durchgeführt
 wird. In diesem Fall erlässt es die Stellungnahme zu einem Gesuch um Zugang zu
 amtlichen Dokumenten in Form einer beschwerdefähigen Verfügung.
+
+31
+32
+33
+
+Eingefügt durch Ziff. II 3 des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der
+elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
+SR 172.010
+SR 152.3
+
+17
+
+173.71
+
+Eidgenössische richterliche Behörden
 
 2. Kapitel: Kantonale Zwangsmassnahmengerichte
 Art. 65
@@ -1259,26 +1260,15 @@ desrat. Zur Wahrung der Interessen des Landes kann er sie verweigern.
 
 nahmen.
 Art. 67
-1 Richtet
 
 Straftaten von Mitgliedern der Bundesanwaltschaft
 
+1 Richtet
+
 sich die Strafverfolgung wegen Straftaten im Zusammenhang mit der
 amtlichen Tätigkeit gegen einen Leitenden Staatsanwalt, eine Leitende Staatsanwältin, einen Staatsanwalt oder eine Staatsanwältin, so bezeichnet die Aufsichtsbehörde ein Mitglied der Bundesanwaltschaft oder ernennt einen ausserordentlichen
-
-33
-34
-
-18
-
-SR 152.3
-SR 312.0
-
-Strafbehördenorganisationsgesetz
-
-173.71
-
 Staatsanwalt oder eine ausserordentliche Staatsanwältin für die Leitung des Verfahrens.
+
 2 Bis
 
 zur Bezeichnung oder Ernennung trifft die Bundesanwaltschaft sichernde
@@ -1292,7 +1282,17 @@ Mitteilungsrechte und -pflichten
 tone über ihre Strafverfahren informieren, soweit diese zur Erfüllung ihrer gesetzlichen Aufgabe auf die Information zwingend angewiesen sind.
 2 Vorbehalten bleiben Mitteilungsrechte und -pflichten aus anderen Bundesgesetzen.
 
+34
+
+18
+
+SR 312.0
+
+Strafbehördenorganisationsgesetz
+
 Art. 69
+
+173.71
 
 Zustellung durch Veröffentlichung
 
@@ -1344,13 +1344,6 @@ die Entschädigungen an Parteien, die amtliche Verteidigung, den unentgeltlichen
 2 Die Gebühr richtet sich nach Umfang und Schwierigkeit der Sache, Art der Pro-
 
 zessführung und finanzieller Lage der Parteien sowie nach dem Kanzleiaufwand.
-
-19
-
-173.71
-
-Eidgenössische richterliche Behörden
-
 3 Es gilt ein Gebührenrahmen von 200–100 000 Franken für jedes der folgenden
 
 Verfahren:
@@ -1380,6 +1373,11 @@ gemeinnützige Arbeit;
 b.
 
 Freiheitsstrafen;
+19
+
+173.71
+
+Eidgenössische richterliche Behörden
 
 c.
 
@@ -1401,6 +1399,7 @@ g.
 
 Friedensbürgschaften;
 
+gbis.35 Landesverweisungen;
 h.
 
 Berufsverbote;
@@ -1409,7 +1408,7 @@ i.
 
 Fahrverbote.
 
-2 Die Strafbehörde des Bundes bestimmt in Anwendung der Artikel 31–36 StPO35
+2 Die Strafbehörde des Bundes bestimmt in Anwendung der Artikel 31–36 StPO36
 
 im Entscheid, welcher Kanton für den Vollzug zuständig ist.
 3 Der zuständige Kanton erlässt die Verfügungen über den Vollzug.
@@ -1431,21 +1430,18 @@ wenn nicht die Kantone zuständig sind.
 hebung betraut ist.
 3 Sie kann für die Einziehung und Verwertung Dritte beiziehen.
 
-35
-
-20
-
-SR 312.0
-
-Strafbehördenorganisationsgesetz
-
 Art. 76
-
-173.71
 
 Nachträgliche Entscheide
 
 Nachträgliche Entscheide, die nicht dem Gericht zustehen, werden getroffen:
+
+35
+
+36
+
+20
+
 a.
 
 von der nach kantonalem Recht zuständigen Stelle, wenn ein Entscheid der
@@ -1454,6 +1450,15 @@ Strafbehörden des Bundes durch einen Kanton vollzogen wird;
 b.
 
 von der Bundesanwaltschaft in den andern Fällen.
+
+Eingefügt durch Anhang Ziff. 4 des BG vom 20. März 2015 (Umsetzung von Art. 121
+Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft
+seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+SR 312.0
+
+Strafbehördenorganisationsgesetz
+
+173.71
 
 5. Titel: Schlussbestimmungen
 Art. 77
@@ -1471,7 +1476,7 @@ bisherigem Recht gewählt worden sind, richtet sich nach bisherigem Recht.
 2 Für die Zusammenarbeit zwischen dem Bundesstrafgericht und dem EFD gilt bis
 
 zum Abschluss der Vereinbarung nach Artikel 62 Absatz 3 sinngemäss die gestützt
-auf Artikel 25a Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 200536 abgeschlossene Vereinbarung vom 6. Juli 200737 zwischen dem Bundesgericht und dem
+auf Artikel 25a Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 200537 abgeschlossene Vereinbarung vom 6. Juli 200738 zwischen dem Bundesgericht und dem
 Bundesrat über die Zusammenarbeit im Bereich der Infrastruktur.
 Art. 79
 
@@ -1480,11 +1485,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 201138
+Inkrafttreten: 1. Januar 201139
 
-36
 37
 38
+39
 
 SR 173.110
 BBl 2007 5259
@@ -1504,20 +1509,20 @@ I
 Die nachstehenden Bundesgesetze werden aufgehoben:
 1.
 
-Bundesstrafgerichtsgesetz vom 4. Oktober 200239;
+Bundesstrafgerichtsgesetz vom 4. Oktober 200240;
 
 2.
 
-Bundesgesetz vom 21. Juni 200240 über den Sitz des Bundesstrafgerichts
+Bundesgesetz vom 21. Juni 200241 über den Sitz des Bundesstrafgerichts
 und des Bundesverwaltungsgerichts.
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…41
+…42
 
-39
 40
 41
+42
 
 22
 
