@@ -3,43 +3,46 @@ jurisdiction: "SZ"
 number: "631.130"
 title: "Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die Hochschule Rapperswil"
 lang: "de"
-version: "2001-10-01"
-source: "https://www.lexfind.ch/tolv/81625/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/81628/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16560"
 format: "pdf"
 ---
 
 631.130
 Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die Hochschule
-1
-Rapperswil
-(Vom 25. April 2001)
+Rapperswil 1
+(Vom 21. Oktober 2015) 2
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf die §§ 42 und 40 Buchstabe e der Kantonsverfassung, nach Einsicht in Bericht und Vorlage des Regierungsrates sowie in den Text der Vereinbarung,
+gestützt auf § 49 der Kantonsverfassung, nach Einsicht in Bericht und Vorlage
+des Regierungsrates sowie in den Text der Vereinbarung,
 
 beschliesst:
-1. Der Kanton Schwyz tritt der Interkantonalen Vereinbarung über die Hoch2
-schule Rapperswil (HSR) vom 19. September 2000 bei.
-2. Der Kantonsratsbeschluss betreffend den Beitritt zur Vereinbarung über das
-Interkantonale Technikum Rapperswil (Ingenieurschule) vom 16. Oktober
-3
-1968 wird bei Zustandekommen dieser Vereinbarung aufgehoben.
-3. Der Regierungsrat wird mit dem Vollzug beauftragt.
-4. Dieser Beschluss wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt. Er wird mit dem Vereinbarungstext im Amts4
-blatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+1.
+
+Der Kanton Schwyz tritt der Vereinbarung über die Hochschule Rapperswil
+vom 26. Mai 2015 bei.
+
+2.
+
+Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+3.
+
+Dieser Beschluss wird der Volksabstimmung unterbreitet. Er wird mit dem
+Vereinbarungstext im Amtsblatt veröffentlicht und nach Inkrafttreten3 in die
+Gesetzsammlung aufgenommen.
 
 1
 
-Abl 2001 726.
-SRSZ 631.130.1
+GS 24-53.
+Angenommen in der Volksabstimmung vom 28. Februar 2016 mit 37 982 Ja gegen 22 707
+Nein (Abl 2016 502).
 3
-GS 15-531.
-4
-1. Oktober 2001 (Abl 2001 1551).
+1. Oktober 2016 (Abl 2017 258).
 2
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 1
