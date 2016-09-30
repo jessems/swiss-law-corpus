@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2038/show_as_json"
+version: "2016-10-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2280/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 09.07.2003 (Stand 01.01.2015)
+Vom 09.07.2003 (Stand 01.10.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -780,6 +780,12 @@ beschliesst:
 
 ###### § 91 \* …
 
+###### § 91a \* Landesverweisung
+
+<sup>1</sup> Das Amt für Migration und Integration Kanton Aargau (MIKA) ist zuständig für den Vollzug der Landesverweisungen (Art. 66a und 66a<sup>bis</sup> StGB) und für den Entscheid über den Aufschub des Vollzugs der obligatorischen Landesverweisung (Art. 66d StGB).
+
+<sup>2</sup> Das Amt für Justizvollzug teilt dem MIKA den Zeitpunkt der bedingten oder endgültigen Entlassung aus dem Sanktionenvollzug rechtzeitig mit.
+
 # 11. Strafregister
 
 ###### § 92 \* 1. Eintragende Behörden
@@ -1159,6 +1165,7 @@ Pfirter
 | 29.10.2014 | 01.01.2015 | § 89a | eingefügt | 2014/6-09 |
 | 29.10.2014 | 01.01.2015 | § 90 | Titel geändert | 2014/6-09 |
 | 29.10.2014 | 01.01.2015 | § 90 Abs. 1 | geändert | 2014/6-09 |
+| 09.03.2016 | 01.10.2016 | § 91a | eingefügt | 2016/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1372,6 +1379,7 @@ Pfirter
 | § 90 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 90 Abs. 1 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-09 |
 | § 91 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 351 |
+| § 91a | 09.03.2016 | 01.10.2016 | eingefügt | 2016/5-02 |
 | § 92 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 366 |
 | § 92 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 94 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
