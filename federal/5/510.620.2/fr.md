@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/760"
 title: "Ordonnance du DDPS du 20 novembre 2009 sur les émoluments de l'Office fédéral de topographie (OEmol-swisstopo)"
 short: "OEmol-swisstopo"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/760/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-760-20100101-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/760/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-760-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ format: "pdf"
 Ordonnance du DDPS
 sur les émoluments de l’Office fédéral de topographie
 (OEmol-swisstopo)
-du 20 novembre 2009 (Etat le 1er janvier 2010)
+du 20 novembre 2009 (Etat le 1er octobre 2016)
 
-Le Département fédéral de la défense, de la protection de la population et
-des sports (DDPS),
+Le Département fédéral de la défense, de la protection de la population
+et des sports (DDPS),
 vu l’art. 46a de l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)1,
 vu l’art. 29, al. 1 de l’ordonnance du 21 mai 2008 sur la mensuration nationale2,
 arrête:
+
 Art. 1
 
 Objet
@@ -48,8 +49,8 @@ des rapports de recherche ou des travaux qualifiants (comme les travaux de dipl�
 de master, ou les thèses de doctorat).
 2 L’Office fédéral de topographie peut renoncer à percevoir des émoluments pour
 
-certaines prestations officielles ou pour certaines catégories de prestations officielles, pour une durée déterminée ou non. Cette disposition s’applique notamment aux
-prestations officielles servant aux fins:
+certaines prestations officielles ou pour certaines catégories de prestations officielles, pour une durée déterminée ou non. Cette disposition s’applique notamment
+aux prestations officielles servant aux fins:
 a.
 
 de promotion de l’Office fédéral de topographie;
@@ -69,7 +70,7 @@ RS 510.626
 510.620.2
 Art. 4
 
-Organisation et administration
+Organisation et administration militaires
 
 Exemption d’émoluments
 
@@ -112,42 +113,41 @@ f.
 pour un tirage inférieur à 100 exemplaires ou sous forme d’images statiques
 isolées sur des réseaux publics;
 
-g.
-
-à la publication dans la presse quotidienne pour commenter l’actualité quotidienne jusqu’à une taille d’image de 3.2 dm2 (format A5) ou sous forme
-d’images statiques isolées sur des réseaux publics jusqu’à une taille de
-500 000 pixels;
-
-h.
-
-à la publication sans visée commerciale sur des sites Internet jusqu’à une
-taille de 500 000 pixels sous forme d’images statiques isolées.
-
+g.3 à la publication dans la presse quotidienne pour commenter l’actualité quotidienne;
+h.4 à la publication d’images statiques isolées d’une taille maximale de 2 millions de pixels sur des sites Internet ou à l’intégration d’une petite carte
+dynamique (iFrame avec le visualiseur de cartes map.geo.admin.ch de
+l’Office fédéral de topographie) sur quelque site Internet que ce soit.
 Art. 6
 
 Abrogation du droit en vigueur
 
 L’ordonnance du DMF du 28 novembre 1991 concernant la remise et la vente des
-cartes nationales3 est abrogée.
+cartes nationales5 est abrogée.
+
+3
+4
+5
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 août 2016, en vigueur depuis le
+1er oct. 2016 (RO 2016 3031).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 août 2016, en vigueur depuis le
+1er oct. 2016 (RO 2016 3031).
+[RO 1992 90]
+
+Emoluments de l’Office fédéral de topographie
+
 Art. 7
+
+510.620.2
 
 Dispositions transitoires
 
 Les conditions de paiement conclues par contrat sur la base du droit actuellement en
 vigueur s’appliquent jusqu’au terme du contrat concerné, mais au plus tard jusqu’au
 31 décembre 2014.
-
-3
-
-2
-
-[RO 1992 90]
-
-Emoluments de l’Office fédéral de topographie
-
 Art. 8
-
-510.620.2
 
 Entrée en vigueur
 
@@ -157,9 +157,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2010.
 
 510.620.2
 
-Organisation et administration
+Organisation et administration militaires
 
-Annexe
+Annexe6
 
 Tarifs
 1
@@ -170,19 +170,27 @@ Prestation
 
 Unité d’information
 
-Prix unitaire/
+Prix unitaire /
 Francs
 
 Photos aériennes
 Images satellite
 Orthophotos
-Modèle topographique du paysage
-(Remise à une échelle > 1:100 000)
-Modèle topographique du paysage
-(Remise à une échelle ≤ 1:100 000)
+Modèle topographique du paysage (Remise à
+une échelle > 1:100 000)
+Modèle topographique du paysage (Remise à
+une échelle ≤ 1:100 000)
+Modèle cartographique numérique 25
+Modèle cartographique numérique 50
+Modèle cartographique numérique 100
+Modèle cartographique numérique 200
+Modèle cartographique numérique 500
+Modèle cartographique numérique 1000
+Itinéraires de sports d’hiver
 Limites territoriales
 Données altimétriques
 Noms géographiques
+Carte nationale au 1:10 000
 Carte nationale au 1:25 000
 Carte nationale au 1:50 000
 Carte nationale au 1:100 000
@@ -192,8 +200,6 @@ Carte nationale au 1:500 000
 Carte nationale au 1:1 000 000
 Carte OACI de la Suisse
 Carte de vol à voile de la Suisse
-Carte des obstacles à la navigation aérienne
-de la Suisse
 Cartes historiques de la Suisse
 Atlas géologique au 1:25 000
 
@@ -205,36 +211,41 @@ Surface en km2
 0,15
 0,15
 0,15
-0,50
 
-Surface en km2
-
-0,025
-
-Cartes géologiques spéciales
-1:10 000–1:100 000
-1:200 000–1:500 000
-Carte géologique générale au 1:200 000
-Cartes géologiques synoptiques au 1:500 000
-Cartes géophysiques synoptiques au 1:500 000
-Cartes géophysiques spéciales
-Atlas gravimétrique au 1:100 000
+6
 
 4
 
+0,45
+Surface en km2
+0,0025
+Surface en km2
+0,45
+Surface en km2
+0,1125
+Surface en km2
+0,028
+Surface en km2
+0,0025
+Surface en km2
+0,00
+Surface en km2
+0,00
+Surface en km2
+0,02
 Objet
 0,00
 Mio de pts matriciels 5,00
 Objet
-0,0001
+0,00
+Mégapixel
+0,05
 Mégapixel
 0,25
 Mégapixel
 0,25
 Mégapixel
 0,25
-Mégapixel
-0,125
 Mégapixel
 0,125
 Mégapixel
@@ -242,32 +253,18 @@ Mégapixel
 Mégapixel
 0,00
 Mégapixel
+0,00
+Mégapixel
+0,125
+Mégapixel
 0,125
 Mégapixel
 0,125
 Mégapixel
 0,25
-Mégapixel
-Mégapixel
 
-0,125
-0,25
-
-Mégapixel
-Mégapixel
-Mégapixel
-Mégapixel
-Mégapixel
-Mégapixel
-Mégapixel
-
-0,25
-0,125
-0,125
-0,125
-0,125
-0,25
-0,25
+Mise à jour selon le ch. II de l’O du DDPS du 12 août 2016, en vigueur depuis le
+1er oct. 2016 (RO 2016 3031).
 
 510.620.2
 
@@ -277,9 +274,17 @@ Prestation
 
 Unité d’information
 
-Prix unitaire/
+Prix unitaire /
 Francs
 
+Cartes géologiques spéciales
+1:10 000–1:100 000
+1:200 000–1:500 000
+Carte géologique générale au 1:200 000
+Cartes géologiques synoptiques au 1:500 000
+Cartes géophysiques synoptiques au 1:500 000
+Cartes géophysiques spéciales
+Atlas gravimétrique au 1:100 000
 Cartes géotechniques synoptiques au 1:500 000
 Cartes géotechniques au 1:200 000
 Cartes hydrogéologiques au 1:100 000
@@ -287,20 +292,36 @@ Cartes hydrogéologiques au 1:100 000
 Mégapixel
 Mégapixel
 Mégapixel
+Mégapixel
+Mégapixel
+Mégapixel
+Mégapixel
+Mégapixel
+Mégapixel
+Mégapixel
 
+0,25
 0,125
+0,125
+0,00
+0,00
+0,25
+0,25
+0,00
 0,125
 0,25
 
 Pour les applications cartographiques analogiques, une surface de 1 dm2 correspond
-à la quantité d’informations contenues au sein de 4 mégapixels. En cas d’utilisation
-directe, l’échelle initiale sert de base de calcul.
+à la quantité d’informations contenues au sein de 4 mégapixels.
+En cas d’utilisation directe, l’échelle initiale sert de base de calcul.
+Pour les photos aériennes, les images satellite et les orthophotos, 16 mégapixels sont
+décomptés au plus par km2.
+Pour les données altimétriques, 250 000 points matriciels sont décomptés au plus par
+km2.
+Pour les cartes nationales, 4 mégapixels sont décomptés au plus par km2.
 Prestation
 
 Unité d’information
-
-Prix unitaire/
-Francs
 
 Cartes des ressources minérales de la Suisse
 au 1:200 000
@@ -318,13 +339,13 @@ Valeurs gravimétriques des stations du réseau
 gravimétrique national
 Cotes du géoïde et déviations de la verticale
 issues du modèle du géoïde de la Suisse
-Données mesurées du réseau GNSS
-(AGNES/swipos)
 
 Mégapixel
 
-0,125
+Prix unitaire /
+Francs
 
+0,125
 Surface en km2
 
 0,1
@@ -339,121 +360,164 @@ Valeur mesurée
 
 0,0025
 0,20
-0,00
 
 Valeur mesurée
 Valeur mesurée
 
 0,00
 0,00
+0,00
 
 Valeur mesurée
-
 2,00
+5
+
+510.620.2
+
+Organisation et administration militaires
+
+Prestation
+
+Unité d’information
+
+Données mesurées du réseau GNSS
+(AGNES/swipos)
 
 Minute
 
-0,50
-
 2
 2.1
+
+0,50
 
 Rabais
 Usage privé
 
 Fonctionnalité des géodonnées:
 Fonctionnalité complète
-Fonctionnalité réduite
-Fonctionnalité fortement réduite
-Tirage analogique
 
 Coefficient 1
+
+Fonctionnalité réduite
+
 Coefficient 0,5
+
+Fonctionnalité fortement réduite
+
 Coefficient 0,25
+
+Tirage analogique
+
 Coefficient 0,1
-
-5
-
-510.620.2
-
-Organisation et administration
 
 Utilisabilité des géodonnées:
 Utilisables intégralement et sans restriction
-Utilisables de manière limitée
-Peu utilisables
 
 Coefficient 1
+
+Utilisables de manière limitée
+
 Coefficient 0,5
+
+Peu utilisables
+
 Coefficient 0,25
 
 Degré de transformation:
 Transformation réduite ou inexistante (< 25%)
-Géodonnées transformées (25 %–75 %)
-Transformation de grande ampleur (> 75 %)
 
 Coefficient 1
+
+Géodonnées transformées (25 %–75 %)
+
 Coefficient 0,5
+
+Transformation de grande ampleur (> 75 %)
+
 Coefficient 0,25
 
 Abonnements:
 Abonnés
 
-Coefficient 0,3
-
 2.2
+
+Coefficient 0,3
 
 Utilisation à des fins commerciales
 
 Importance des géodonnées dans le produit final:
 Grande (> 75 %)
+
 Coefficient 1
+
 Moyenne (25 %–75 %)
+
 Coefficient 0,5
+
 Faible (< 25 %)
+
 Coefficient 0,25
+
 Fonctionnalité des géodonnées:
 Fonctionnalité complète
+
+Coefficient 1
+
 Fonctionnalité réduite
+
+Coefficient 0,5
+
 Fonctionnalité fortement réduite
+
+Coefficient 0,25
+
 Tirage analogique
 
-Coefficient 1
-Coefficient 0,5
-Coefficient 0,25
-Coefficient 0,1
-
-Utilisabilité des géodonnées:
-Utilisables intégralement et sans restriction
-Utilisables de manière limitée
-Peu utilisables
-
-Coefficient 1
-Coefficient 0,5
-Coefficient 0,25
-
-Degré de transformation:
-Transformation réduite ou inexistante (< 25%)
-Géodonnées transformées (25 %–75 %)
-Forte transformation (76 %–90 %)
-Transformation de grande ampleur (> 90 %)
-
-Coefficient 1
-Coefficient 0,5
-Coefficient 0,25
 Coefficient 0,1
 
 6
 
-Emoluments de l’Office fédéral de topographie
-
-3
+Prix unitaire /
+Francs
 
 510.620.2
 
+Emoluments de l’Office fédéral de topographie
+
+Utilisabilité des géodonnées:
+Utilisables intégralement et sans restriction
+
+Coefficient 1
+
+Utilisables de manière limitée
+
+Coefficient 0,5
+
+Peu utilisables
+
+Coefficient 0,25
+
+Degré de transformation:
+Transformation réduite ou inexistante (< 25%)
+
+Coefficient 1
+
+Géodonnées transformées (25 %–75 %)
+
+Coefficient 0,5
+
+Forte transformation (76 %–90 %)
+
+Coefficient 0,25
+
+Transformation de grande ampleur (> 90 %)
+
+Coefficient 0,1
+
+3
+
 Frais variables de préparation
-Emolument/
-Francs
+Emolument/Francs
 
 Service de téléchargement
 Service de consultation (image)
@@ -469,8 +533,8 @@ De 5,00 à 500,00 par commande
 0,00
 
 Rabais quantitatifs
-Rabais quantitatif pour des unités d’information
-en cas d’utilisation à des fins commerciales
+Rabais quantitatif pour des unités d’information en cas
+d’utilisation à des fins commerciales
 
 Le coefficient de rabais général R dépend de la constante k, du plus petit coefficient
 de rabais possible r et du nombre d’unités d’information a. Il est calculé à l’aide de
@@ -483,10 +547,16 @@ R = régi par contrat si a est supérieur à 3000 MPx
 k = 400
 r = 0,40
 
+7
+
+510.620.2
+
 4.2
 
-Rabais quantitatif pour de gros tirages en cas d’utilisation
-à des fins commerciales
+Organisation et administration militaires
+
+Rabais quantitatif pour de gros tirages en cas d’utilisation à des
+fins commerciales
 
 Le coefficient de rabais général R dépend de la constante k, du plus petit coefficient
 de rabais possible r et du tirage a. Il est calculé à l’aide de la formule suivante:
@@ -494,26 +564,32 @@ R = (r*a+k) / (a + k)
 a.
 
 Coefficient de rabais R pour des tirages analogiques
-R = 1 si a < 10 000
-R = (r*a+k) / (a + k), si a est compris entre 10 000 et 100 000
-R = régi par contrat si a est supérieur à 100 000
-k = 80 000
-r = 0,10
-
-7
-
-510.620.2
-
-Organisation et administration
+R =
+1 si a < 10 000
+R =
+(r*a+k) / (a + k), si a est compris entre 10 000 et 100 000
+R =
+régi par contrat si a est supérieur à 100 000
+k =
+80 000
+r
+=
+0,10
 
 b.
 
 Coefficient de rabais R pour des tirages numériques (CD, DVD, etc.)
-R = 1 si a < 5000
-R = (r*a+k) / (a + k), si a est compris entre 5000 et 50 000
-R = régi par contrat si a est supérieur à 50 000
-k = 40 000
-r = 0,10
+R =
+1 si a < 5000
+R =
+(r*a+k) / (a + k), si a est compris entre 5000 et 50 000
+R =
+régi par contrat si a est supérieur à 50 000
+k =
+40 000
+r
+=
+0,10
 
 c.
 
@@ -521,19 +597,24 @@ Rabais quantitatif pour des transactions
 Le coefficient de rabais général R dépend de la constante k, du plus petit
 coefficient de rabais possible r et du nombre de transactions a. Il est calculé
 à l’aide de la formule suivante:
-R = 1 si a < 100 000
-R = (r*a+k) / (a + k), si a est compris entre 100 000 et 20 000 000
-R = régi par contrat si a est supérieur à 20 000 000
-k = 500 000
-r = 0,20
+R =
+1 si a < 100 000
+R =
+(r*a+k) / (a + k), si a est compris entre 100 000 et 20 000 000
+R =
+régi par contrat si a est supérieur à 20 000 000
+k =
+500 000
+r
+=
+0,20
 
 4.3
 a.
 
-b.
+8
 
-Rabais quantitatif pour les unités d’information
-du réseau GNSS
+Rabais quantitatif pour les unités d’information du réseau GNSS
 Rabais au prorata du temps (en minutes)
 Nombre de minutes
 
@@ -545,6 +626,12 @@ Coefficient
 1,0
 0,0, cf. b)
 
+510.620.2
+
+Emoluments de l’Office fédéral de topographie
+
+b.
+
 Rabais au prorata des connexions
 p = jg x √l
 où
@@ -555,12 +642,6 @@ l = nombre de connexions
 Les rabais au prorata des connexions ne s’appliquent qu’au sein d’une même entreprise.
 Au-delà de 50 connexions, le coefficient de rabais est régi par contrat.
 
-8
-
-510.620.2
-
-Emoluments de l’Office fédéral de topographie
-
 5
 5.1
 
@@ -569,48 +650,34 @@ Cartes analogiques et atlas
 
 Prestation
 
-Emolument/tarif
-Prix unitaire/
-Francs
+Emolument / tarif
+Prix unitaire / Francs
 
 Cartes nationales analogiques
-CN 1:25 000
-CN 1:50 000
-CN 1:100 000
-CN 1:200 000
-CN 1:300 000
-CN 1:500 000
-CN 1:1 000 000
-Assemblages de cartes nationales
-1:25 000, 1:50 000, 1:100 000
+Du 1:10 000 au 1:1 000 000
+
+De 8,00 à 20,00
+
+Assemblages
+
+De 8,00 à 35,00
+
 Cartes spéciales
-Carte des communes de la Suisse
 Carte OACI de la Suisse au 1:500 000
 Carte de vol à voile de la Suisse au 1:300 000
-Carte des obstacles à la navigation aérienne de la Suisse
-au 1:100 000
+Autres cartes spéciales officielles
 
-13,00
-
-13,00
-16,70
-11,15
-11,15
-
-23,25
-
-20,45
-26,00
+De 10,00 à 26,00
+De 10,00 à 26,00
+De 10,00 à 30,00
 
 Atlas nationaux
-Atlas de la Suisse interactif
-Atlas climatologique de la Suisse – livraison individuelle
+Atlas climatologique de la Suisse, livraison individuelle
 Atlas climatologique de la Suisse
 Atlas climatologique de la Suisse, relié
 Atlas hydrologique de la Suisse, livraison individuelle
 Atlas hydrologique de la Suisse
 
-230,50
 52,05
 260,20
 362,45
@@ -632,13 +699,12 @@ De 37,20 à 139,40
 
 510.620.2
 
-Organisation et administration
+Organisation et administration militaires
 
 Prestation
 
-Emolument/tarif
-Prix unitaire/
-Francs
+Emolument / tarif
+Prix unitaire / Francs
 
 Cartes géophysiques
 Cartes géophysiques synoptiques au 1:500 000
@@ -667,48 +733,57 @@ Publication de géodonnées de base
 Pour l’utilisation à des fins commerciales sous forme de publication de géodonnées
 de base, un émolument forfaitaire est perçu dans les cas suivants:
 Géodonnées de base numériques:
-Extraits statiques isolés sur des réseaux publics (Internet) jusqu’à
-un maximum de 0,5 million de pixels par extrait et par année civile
-
 Francs
 
-50,00
+Films, vidéos et visualisations animées en 3D de géodonnées et
+de produits dérivés
+Courte durée (inférieure à 2 minutes)
+Durée plus longue (2 minutes et plus)
+
+100,00
+200,00
 
 Géodonnées de base analogiques:
 a.
 
-Publication de géodonnées de base pour des manifestations sans but commercial, reproductions au sein de prospectus et de livres, publication de photos aériennes et d’orthophotos comme de produits dérivés de géodonnées de
-base, par extrait jusqu’à un tirage de 10 000 exemplaires.
+Publication de géodonnées de base pour des manifestations sans but
+commercial, reproductions au sein de prospectus et de livres, publication de
+photos aériennes et d’orthophotos comme de produits dérivés de géodonnées
+de base, par extrait jusqu’à un tirage de 5000 exemplaires.
 Surface max. 12,5 dm2 (A3)
-
-Emolument
-maximal/
-Francs
 
 Manifestations sportives, à caractère associatif et autres
 semblables sans but commercial
-200,00
-Extraits non contigus au sein de prospectus gratuits et autres
-produits d’édition similaires sans but commercial
-500,00
-Extraits non contigus au sein de livres, de brochures et de cartes 1000,00
+Extraits non contigus au sein de prospectus gratuits et
+autres produits d’édition similaires sans but commercial
+Extraits non contigus au sein de livres, de brochures et
+de cartes
 Produits dérivés de géodonnées de base
-1000,00
-Pour des tirages supérieurs à 10 000 exemplaires, l’émolument forfaitaire
-peut être quintuplé. Le tarif normal s’applique pour des extraits de taille supérieure ou des images.
 10
+
+Emolument
+maximal / Francs
+
+100,00
+250,00
+500,00
+500,00
 
 510.620.2
 
 Emoluments de l’Office fédéral de topographie
 
+Pour des tirages supérieurs à 5000 exemplaires, l’émolument forfaitaire peut
+être décuplé. Le tarif normal s’applique pour des extraits de taille supérieure
+ou des images.
 b.
 
-Publication de géodonnées de base au sein de journaux et de périodiques.
+Publication de géodonnées de base au sein de journaux et de périodiques:
 Emolument jusqu’à un tirage de 100 000 exemplaires, par surface de
 3,2 dm2 au maximum 100 francs. Pour des tirages supérieurs à 100 000
 exemplaires, l’émolument forfaitaire peut être quintuplé. Le tarif normal
-s’applique pour des extraits au sein de périodiques, couvrant une surface supérieure à 12,5 dm2.
+s’applique pour des extraits au sein de périodiques, couvrant une surface
+supérieure à 12,5 dm2.
 
 c.
 
@@ -740,15 +815,7 @@ Programmes
 
 5.4
 
-557,60
-278,80
-
-Francs
-
-de 0,00 à max. 6000,00
-
 Rapports et études
-Exemplaire/Francs
 
 Rapports, études, aides et publications isolées sous forme
 imprimée ou copiée sur papier, CD ou par téléchargement,
@@ -756,33 +823,43 @@ selon l’ampleur et la qualité
 
 5.5
 
+557,60
+278,80
+
+Francs
+
+de 0,00 à max. 6000,00
+
+Exemplaire/Francs
+
 de 0,00 à 150,00
 
 Répertoire officiel des localités
 
 L’utilisation du géoservice du répertoire officiel des localités est gratuite. Un émolument forfaitaire de 100 francs est perçu pour toutes les autres formes d’utilisation.
 
-5.6
-
-Prestations officielles relevant des fonds documentaires et
-du service d’information géologique
-
-Recours aux fonds documentaires et au service d’information géologique
-(par consultation ou mandat de recherche)
-Renseignements et assistance par heure
-
-Francs
-
-30,00
-140,00
-
 11
 
 510.620.2
 
-5.7
+5.6
 
-Organisation et administration
+Organisation et administration militaires
+
+Prestations officielles relevant des fonds documentaires et du
+service d’information géologique
+Francs
+
+Recours aux fonds documentaires et au service d’information géologique
+(par consultation ou mandat de recherche)
+
+30,00
+
+Renseignements et assistance par heure
+
+140,00
+
+5.7
 
 Modification d’autorisation et de licences
 
