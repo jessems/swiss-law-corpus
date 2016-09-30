@@ -4,683 +4,332 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-811-20150101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20161001/de/xml/fedlex-data-admin-ch-eli-cc-2004-811-20161001-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Verwendung von DNA-Profilen
-im Strafverfahren und zur Identifizierung
-von unbekannten oder vermissten Personen
-
 363
+
+Bundesgesetz <br>über die Verwendung von DNA-Profilen <br>im Strafverfahren und zur Identifizierung <br>von unbekannten oder vermissten Personen
 
 (DNA-Profil-Gesetz)
-vom 20. Juni 2003 (Stand am 1. Januar 2015)
+
+vom 20. Juni 2003 (Stand am 1. Oktober 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 119 und 123 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 8. November 20002,
+
+gestützt auf die Artikel 119 und 123 Absatz 1 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 8. November 2000[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand und Zweck
+###### Art. 1 Gegenstand und Zweck
 
-1 Dieses Gesetz regelt:
+<sup>1</sup>
 
-a.
+Dieses Gesetz regelt:
 
-die Verwendung von DNA-Profilen in Strafverfahren;
+- a. die Verwendung von DNA-Profilen in Strafverfahren;
+- b. die Bearbeitung von DNA-Profilen in einem Informationssystem des Bundes;
+- c. die Identifizierung von unbekannten, vermissten oder toten Personen ausserhalb von Strafverfahren mit Hilfe des Vergleichs von DNA-Profilen.[^3]
 
-b.
+<sup>2</sup>
 
-die Bearbeitung von DNA-Profilen in einem Informationssystem des Bundes;
+Es bezweckt insbesondere die Verbesserung der Effizienz der Strafverfolgung; diese soll namentlich erreicht werden, indem:
 
-c.
+- a.
+  mit Hilfe des Vergleichs von DNA-Profilen:
+  - 1. verdächtige Personen identifiziert und weitere Personen vom Tatverdacht entlastet werden,
+  - 2. durch systematische Auswertung biologischen Materials Tatzusammenhänge und damit insbesondere organisiert operierende Tätergruppen sowie Serien- und Wiederholungstäter rascher erkannt werden,
+  - 3. die Beweisführung unterstützt wird;
+- b. DNA-Profile im Rahmen der Rechtshilfe und der polizeilichen Amtshilfe verglichen werden können.
 
-die Identifizierung von unbekannten, vermissten oder toten Personen ausserhalb von Strafverfahren mit Hilfe des Vergleichs von DNA-Profilen.3
+<sup>3</sup> …[^4]
 
-2 Es bezweckt insbesondere die Verbesserung der Effizienz der Strafverfolgung;
+###### Art. 1a[^5] Geltungsbereich
 
-diese soll namentlich erreicht werden, indem:
-a.
+Ist die Verfolgung oder Beurteilung einer Straftat durch die Strafprozessordnung vom 5. Oktober 2007[^6] geregelt, so sind die für Strafverfahren geltenden Bestimmungen des 2. Abschnittes dieses Gesetzes nicht anwendbar.
 
-mit Hilfe des Vergleichs von DNA-Profilen:
-1. verdächtige Personen identifiziert und weitere Personen vom Tatverdacht entlastet werden,
-2. durch systematische Auswertung biologischen Materials Tatzusammenhänge und damit insbesondere organisiert operierende Tätergruppen
-sowie Serien- und Wiederholungstäter rascher erkannt werden,
-3. die Beweisführung unterstützt wird;
+###### Art. 2 DNA-Profil und Verwendungszweck
 
-b.
+<sup>1</sup> Das DNA-Profil ist die für ein Individuum spezifische Buchstaben- Zahlen-Kombination, die mit Hilfe molekularbiologischer Techniken aus den nicht-codierenden Abschnitten der Erbsubstanz DNA gewonnen wird.
 
-DNA-Profile im Rahmen der Rechtshilfe und der polizeilichen Amtshilfe
-verglichen werden können.
+<sup>2</sup> Bei der DNA-Analyse darf weder nach dem Gesundheitszustand noch nach anderen persönlichen Eigenschaften mit Ausnahme des Geschlechtes der betroffenen Person geforscht werden.
 
-3 …4
+<sup>3</sup> Das DNA-Profil und das zugrundeliegende Analysematerial dürfen zu keinen anderen als den in diesem Gesetz vorgesehenen Zwecken (Art. 1) verwendet werden.
 
-AS 2004 5269
-1
-SR 101
-2
-BBl 2001 29
-3
-Fassung gemäss Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-4
-Aufgehoben durch Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009,
-mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+# 2. Abschnitt: Probenahme und DNA-Analyse
 
-1
+###### Art. 3 Probenahme und DNA-Analyse in Strafverfahren
 
-363
+<sup>1</sup>
 
-Polizeikoordination und Dienstleistungen
+Zur Aufklärung eines Verbrechens oder eines Vergehens kann folgenden Personen (betroffene Personen) eine Probe, zum Beispiel ein Wangenschleimhautabstrich, zum Zweck der DNA-Analyse genommen werden:
 
-Art. 1a5
+- a. verdächtigen Personen;
+- b. anderen Personen, insbesondere Opfern und Tatortberechtigten, soweit dies erforderlich ist, um ihre Spuren von den Spuren verdächtiger Personen zu unterscheiden.
 
-Geltungsbereich
+<sup>2</sup> Bei Massenuntersuchungen, die zur Aufklärung eines Verbrechens vorgenommen werden, kann Personen, die bestimmte, in Bezug auf die Tatbegehung festgestellte Merkmale aufweisen, zum Zweck der DNA-Analyse eine Probe, zum Beispiel ein Wangenschleimhautabstrich, genommen werden, um sie als mögliche Täter erkennen oder ausschliessen zu können.
 
-Ist die Verfolgung oder Beurteilung einer Straftat durch die Strafprozessordnung
-vom 5. Oktober 20076 geregelt, so sind die für Strafverfahren geltenden Bestimmungen des 2. Abschnittes dieses Gesetzes nicht anwendbar.
-Art. 2
+<sup>3</sup> Ausser im Falle einer Massenuntersuchung wird auf die Analyse der Probe verzichtet, solange noch nicht feststeht, dass die Voraussetzungen für die Aufnahme des DNA-Profils in das Informationssystem (Art. 11) erfüllt sind.
 
-DNA-Profil und Verwendungszweck
+###### Art. 4 Spurenerhebung und Probenahme bei toten Personen
 
-1 Das DNA-Profil ist die für ein Individuum spezifische Buchstaben- Zahlen-Kom-
+Aus tatrelevantem biologischem Material (Spuren) und aus Proben toter Personen wird ein DNA-Profil erstellt, wenn konkrete Anhaltspunkte dafür bestehen, dass dies der Aufklärung eines Verbrechens oder eines Vergehens dienen kann.
 
-bination, die mit Hilfe molekularbiologischer Techniken aus den nicht-codierenden
-Abschnitten der Erbsubstanz DNA gewonnen wird.
-2 Bei der DNA-Analyse darf weder nach dem Gesundheitszustand noch nach ande-
+###### Art. 5 Probenahme und DNA-Analyse bei verurteilten Personen
 
-ren persönlichen Eigenschaften mit Ausnahme des Geschlechtes der betroffenen
-Person geforscht werden.
-3 Das
+Unmittelbar nach Rechtskraft des Urteils kann eine Probe genommen und ein DNA-Profil erstellt werden von Personen:
 
-DNA-Profil und das zugrundeliegende Analysematerial dürfen zu keinen
-anderen als den in diesem Gesetz vorgesehenen Zwecken (Art. 1) verwendet werden.
+- a.[^7] die wegen eines vorsätzlich begangenen Verbrechens zu einer Freiheitsstrafe oder zu einem Freiheitsentzug von mehr als einem Jahr verurteilt worden sind;
+- b. die wegen eines vorsätzlich begangenen Verbrechens oder Vergehens gegen Leib und Leben oder die sexuelle Integrität verurteilt worden sind; oder
+- c.[^8] gegenüber denen eine therapeutische Massnahme (Art. 59–63 des Strafgesetzbuches, StGB[^9]), eine Verwahrung (Art. 64 StGB) oder eine Unterbringung (Art. 15 des Jugendstrafgesetzes vom 20. Juni 2003[^10]) angeordnet worden ist.
 
-2. Abschnitt: Probenahme und DNA-Analyse
-Art. 3
+###### Art. 6 Identifizierung ausserhalb von Strafverfahren
 
-Probenahme und DNA-Analyse in Strafverfahren
+<sup>1</sup>
 
-1 Zur Aufklärung eines Verbrechens oder eines Vergehens kann folgenden Personen
+Ausserhalb eines Strafverfahrens kann, wenn die Identifikation auf anderem Weg nicht möglich ist, ein DNA-Profil erstellt werden von:
 
-(betroffene Personen) eine Probe, zum Beispiel ein Wangenschleimhautabstrich,
-zum Zweck der DNA-Analyse genommen werden:
-a.
+- a. Toten;
+- b. Personen, die wegen ihres Alters, eines Unfalls, dauernder Krankheit, Behinderung, physischer Störung oder Bewusstseinsstörung über ihre Identität nicht Auskunft geben können.
 
-verdächtigen Personen;
+<sup>2</sup> Von diesen Personen können auch biologische Materialien analysiert werden, wenn dies der Identifizierung dienen kann.
 
-b.
+<sup>3</sup> Für eine spätere Identifizierung kann biologisches Material von vermissten Personen analysiert werden.
 
-anderen Personen, insbesondere Opfern und Tatortberechtigten, soweit dies
-erforderlich ist, um ihre Spuren von den Spuren verdächtiger Personen zu
-unterscheiden.
+<sup>4</sup> Von mutmasslichen Verwandten der zu identifizierenden Personen können DNA-Profile für Vergleichszwecke erstellt werden, wenn sie der Erstellung schriftlich zustimmen.
 
-2 Bei Massenuntersuchungen, die zur Aufklärung eines Verbrechens vorgenommen
+###### Art. 7 Anordnende Behörden
 
-werden, kann Personen, die bestimmte, in Bezug auf die Tatbegehung festgestellte
-Merkmale aufweisen, zum Zweck der DNA-Analyse eine Probe, zum Beispiel ein
-Wangenschleimhautabstrich, genommen werden, um sie als mögliche Täter erkennen oder ausschliessen zu können.
-3 Ausser im Falle einer Massenuntersuchung wird auf die Analyse der Probe ver-
+<sup>1</sup>
 
-zichtet, solange noch nicht feststeht, dass die Voraussetzungen für die Aufnahme des
-DNA-Profils in das Informationssystem (Art. 11) erfüllt sind.
+Polizei, Strafuntersuchungsbehörden und Strafgerichte (anordnende Behörden) können anordnen:
 
-5
-6
+- a. die nicht invasive Probenahme bei Personen (Art. 3 Abs. 1) sowie die Analyse der Probe zur Erstellung eines DNA-Profils;
+- b. die Analyse von Spuren und von Proben toter Personen zur Erstellung eines DNA-Profils (Art. 4).
 
-2
+<sup>2</sup> Ordnet die Polizei eine Probenahme an, so informiert sie die betreffende Person über ihr Recht, diesen Entscheid bei der Strafuntersuchungsbehörde anzufechten. Bei einer Anfechtung wird die Entnahme nur vorgenommen, wenn die Strafuntersuchungsbehörde den Entscheid bestätigt.
 
-Eingefügt durch Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-SR 312.0
+<sup>3</sup>
 
-DNA-Profil-Gesetz
+Richterliche Behörden entscheiden über:
 
-Art. 4
+- a. die Durchführung von Massenuntersuchungen (Art. 3 Abs. 2);
+- b. die invasive Probenahme und die Analyse der Probe zur Erstellung eines DNA-Profils.
 
-363
+<sup>4</sup> Die urteilende Behörde entscheidet über die Probenahme und die Analyse zur Erstellung eines DNA-Profils von verurteilten Personen (Art. 5).
 
-Spurenerhebung und Probenahme bei toten Personen
+<sup>5</sup> Ist für die Identifizierung nach Artikel 6 eine andere Untersuchungsbehörde zuständig, so kann auch diese die Probenahme und Analyse zur Erstellung eines DNA-Profils anordnen.
 
-Aus tatrelevantem biologischem Material (Spuren) und aus Proben toter Personen
-wird ein DNA-Profil erstellt, wenn konkrete Anhaltspunkte dafür bestehen, dass dies
-der Aufklärung eines Verbrechens oder eines Vergehens dienen kann.
-Art. 5
+# 3. Abschnitt: Organisation der DNA-Analyse
 
-Probenahme und DNA-Analyse bei verurteilten Personen
+###### Art. 8 DNA-Analyse
 
-Unmittelbar nach Rechtskraft des Urteils kann eine Probe genommen und ein DNAProfil erstellt werden von Personen:
-a.7 die wegen eines vorsätzlich begangenen Verbrechens zu einer Freiheitsstrafe
-oder zu einem Freiheitsentzug von mehr als einem Jahr verurteilt worden
-sind;
-b.
+<sup>1</sup> Das Eidgenössische Justiz- und Polizeidepartement (Departement) bestimmt diejenigen Labors, die zu DNA-Analysen nach diesem Gesetz befugt sind.
 
-die wegen eines vorsätzlich begangenen Verbrechens oder Vergehens gegen
-Leib und Leben oder die sexuelle Integrität verurteilt worden sind; oder
+<sup>2</sup> Die anordnende Behörde lässt die Analyse in einem Labor nach Absatz 1 durchführen.
 
-c.8 gegenüber denen eine therapeutische Massnahme (Art. 59–63 des Strafgesetzbuches, StGB9), eine Verwahrung (Art. 64 StGB) oder eine Unterbringung (Art. 15 des Jugendstrafgesetzes vom 20. Juni 200310) angeordnet
-worden ist.
-Art. 6
+<sup>3</sup> Die Probe wird mit einer Prozesskontrollnummer anonymisiert, die auch für die Personalien und für die anderen erkennungsdienstlichen Daten (Fotos, Fingerabdrücke) verwendet wird.
 
-Identifizierung ausserhalb von Strafverfahren
+<sup>4</sup> Dem Labor werden zusammen mit der Probe nur diejenigen Daten bekanntgegeben, die es für die Erstellung des DNA-Profils und die Beurteilung von dessen Beweiswert benötigt, namentlich Angaben über Rassenzugehörigkeit der betroffenen Person, Tatort und Fundort von Spuren.
 
-1 Ausserhalb eines Strafverfahrens kann, wenn die Identifikation auf anderem Weg
+###### Art. 9 Vernichtung der Proben
 
-nicht möglich ist, ein DNA-Profil erstellt werden von:
-a.
+<sup>1</sup>
 
-Toten;
+Die anordnende Behörde veranlasst die Vernichtung der Probe, die einer Person genommen wurde:
 
-b.
+- a. wenn bereits ein DNA-Profil der betroffenen Person erstellt worden ist;
+- b. drei Monate nach der Probenahme, wenn sie keine Analyse veranlasst hat;
+- c. wenn die betroffene Person als Täter ausgeschlossen werden kann;
+- d. nach der Identifizierung der Person in den Fällen von Artikel 6.
 
-Personen, die wegen ihres Alters, eines Unfalls, dauernder Krankheit,
-Behinderung, physischer Störung oder Bewusstseinsstörung über ihre Identität nicht Auskunft geben können.
+<sup>2</sup> Das Labor vernichtet die einer Person genommene Probe, sobald das daraus erstellte DNA-Profil die qualitativen Anforderungen für die Aufnahme in das DNA‑Profil-Informationssystem (Art. 10–13) erfüllt, jedoch spätestens drei Monate nach dem Eingang der Probe im Labor.
 
-2 Von
+# 4. Abschnitt: DNA-Profil-Informationssystem
 
-diesen Personen können auch biologische Materialien analysiert werden,
-wenn dies der Identifizierung dienen kann.
+###### Art. 10 Grundsatz
 
-3 Für eine spätere Identifizierung kann biologisches Material von vermissten Perso-
+<sup>1</sup> Das DNA-Profil-Informationssystem ermöglicht den Vergleich von DNA-Profilen zum Zwecke der Strafverfolgung und der Identifizierung unbekannter oder vermisster Personen.
 
-nen analysiert werden.
-4 Von mutmasslichen Verwandten der zu identifizierenden Personen können DNA-
+<sup>2</sup> Das Informationssystem wird ausschliesslich durch den Bund betrieben.
 
-Profile für Vergleichszwecke erstellt werden, wenn sie der Erstellung schriftlich
-zustimmen.
+###### Art. 11 Aufnahme in das Informationssystem
 
-7
-8
-9
-10
+<sup>1</sup>
 
-Fassung gemäss Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-Fassung gemäss Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-SR 311.0
-SR 311.1
+In das Informationssystem werden die DNA-Profile aufgenommen von:
 
-3
+- a. Personen, die als Täter oder Teilnehmer eines Verbrechens oder Vergehens verdächtigt werden (Art. 3);
+- b. verurteilten Personen (Art. 5);
+- c. Spuren und toten Personen (Art. 4)
 
-363
+<sup>2</sup>
 
-Polizeikoordination und Dienstleistungen
+In das Informationssystem aufgenommen werden zudem die DNA-Profile von:
 
-Art. 7
+- a. nicht identifizierten lebenden und toten Personen (Art. 6 Abs. 1);
+- b. biologischen Materialien, die vermissten Personen zugeordnet werden können (Art. 6 Abs. 3);
+- c. Verwandten von toten oder vermissten Personen, die ausserhalb des Strafverfahrens zu identifizieren sind (Art. 6 Abs. 4).
 
-Anordnende Behörden
+<sup>3</sup> Falls eine der unter den Absätzen 1 und 2 dieses Artikels vorgesehenen Bedingungen erfüllt ist, werden in das Informationssystem die DNA-Profile aufgenommen, die im Rahmen der internationalen Zusammenarbeit aus dem Ausland übermittelt und in schweizerischen Verfahren benötigt werden (Art. 13).
 
-1 Polizei,
+<sup>4</sup>
 
-Strafuntersuchungsbehörden und Strafgerichte (anordnende Behörden)
-können anordnen:
-a.
+Nicht in das Informationssystem aufgenommen werden die DNA-Profile von:
 
-die nicht invasive Probenahme bei Personen (Art. 3 Abs. 1) sowie die Analyse der Probe zur Erstellung eines DNA-Profils;
+- a. identifizierten Opfern (Art. 3 Abs. 1 Bst. b);
+- b. tatortberechtigten Personen, deren Spuren von Täterspuren unterschieden werden müssen (Art. 3 Abs. 1 Bst. b);
+- c. Personen, die in einer Massenuntersuchung als Täter ausgeschlossen worden sind (Art. 3 Abs. 2);
+- d. verdächtigten Personen, bei denen sich herausgestellt hat, dass sie als Täter des in Frage stehenden Verbrechens oder Vergehens ausgeschlossen werden können;
+- e. Personen, die in ein Verfahren verwickelt waren, das eingestellt worden ist.
 
-b.
+###### Art. 12 Verantwortliche Bundesbehörde
 
-die Analyse von Spuren und von Proben toter Personen zur Erstellung eines
-DNA-Profils (Art. 4).
+<sup>1</sup> Der Bundesrat bezeichnet das Bundesamt, das im Sinne des Bundesgesetzes vom 19. Juni 1992[^11] über den Datenschutz für das Informationssystem verantwortlich ist (Bundesamt).
 
-2 Ordnet die Polizei eine Probenahme an, so informiert sie die betreffende Person
+<sup>2</sup> Die anerkannten Labors können online an das Informationssystem angeschlossen werden. Das Departement entscheidet über den Anschluss.
 
-über ihr Recht, diesen Entscheid bei der Strafuntersuchungsbehörde anzufechten.
-Bei einer Anfechtung wird die Entnahme nur vorgenommen, wenn die Strafuntersuchungsbehörde den Entscheid bestätigt.
-3 Richterliche Behörden entscheiden über:
+###### Art. 13 Internationale Zusammenarbeit
 
-a.
+<sup>1</sup> Das Bundesamt kann im Rahmen der Interpol-Zusammenarbeit nach den Artikeln 351<sup>ter</sup> und 351<sup>quinquies</sup> des StGB[^12] ausländische Ersuchen um Überprüfung der DNA-Profile vermitteln und schweizerische Gesuche stellen.
 
-die Durchführung von Massenuntersuchungen (Art. 3 Abs. 2);
+<sup>2</sup> Die internationale Zusammenarbeit setzt voraus, dass die Bedingungen für die Probenahme nach diesem Gesetz erfüllt sind und die Vergleichbarkeit der DNA-Profile gesichert ist.
 
-b.
+# 5. Abschnitt: Bearbeitung weiterer Daten
 
-die invasive Probenahme und die Analyse der Probe zur Erstellung eines
-DNA-Profils.
+###### Art. 14
 
-4 Die urteilende Behörde entscheidet über die Probenahme und die Analyse zur
+<sup>1</sup> Die anordnende Behörde teilt dem Bundesamt die bekannten Personalien sowie Tatort- und Fundortangaben mit (weitere Daten).
 
-Erstellung eines DNA-Profils von verurteilten Personen (Art. 5).
-5 Ist
+<sup>2</sup> Das Bundesamt bearbeitet diese weiteren Daten in einem vom DNA-Profil-Informationssystem getrennten Informationssystem.
 
-für die Identifizierung nach Artikel 6 eine andere Untersuchungsbehörde
-zuständig, so kann auch diese die Probenahme und Analyse zur Erstellung eines
-DNA-Profils anordnen.
+<sup>3</sup> Die DNA-Profile werden mittels der Prozesskontrollnummer mit den weiteren Daten verknüpft. Diese Verknüpfung darf nur vom Bundesamt vorgenommen werden.
 
-3. Abschnitt: Organisation der DNA-Analyse
-Art. 8
+# 6. Abschnitt: Datenschutz
 
-DNA-Analyse
+###### Art. 15 Recht auf Auskunft
 
-1 Das Eidgenössische Justiz- und Polizeidepartement (Departement) bestimmt die-
+<sup>1</sup> Die anordnende Behörde informiert die betroffene Person vor der Probenahme über die Aufnahme ihres DNA-Profils in das Informationssystem, über ihre Auskunftsrechte und über die Voraussetzungen der Löschung.
 
-jenigen Labors, die zu DNA-Analysen nach diesem Gesetz befugt sind.
-2 Die anordnende Behörde lässt die Analyse in einem Labor nach Absatz 1 durch-
+<sup>2</sup> Jede Person hat das Recht, beim Bundesamt darüber Auskunft zu verlangen, ob unter ihrem Namen ein DNA-Profil im Informationssystem aufgenommen ist.
 
-führen.
-3 Die Probe wird mit einer Prozesskontrollnummer anonymisiert, die auch für die
+<sup>3</sup> Das Auskunftsrecht sowie die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft richten sich nach den Artikeln 8 und 9 des Bundesgesetzes vom 19. Juni 1992[^13] über den Datenschutz.
 
-Personalien und für die anderen erkennungsdienstlichen Daten (Fotos, Fingerabdrücke) verwendet wird.
-4 Dem Labor werden zusammen mit der Probe nur diejenigen Daten bekanntgege-
+###### Art. 16 Löschung der DNA-Profile von Personen
 
-ben, die es für die Erstellung des DNA-Profils und die Beurteilung von dessen
-Beweiswert benötigt, namentlich Angaben über Rassenzugehörigkeit der betroffenen Person, Tatort und Fundort von Spuren.
-Art. 9
+<sup>1</sup>
 
-Vernichtung der Proben
+Das Bundesamt löscht die DNA-Profile, die nach den Artikeln 3 und 5 von Personen erstellt worden sind:
 
-1 Die anordnende Behörde veranlasst die Vernichtung der Probe, die einer Person
+- a. sobald die betroffene Person im Verlaufe des Verfahrens als Täter ausgeschlossen werden kann;
+- b. nach dem Tod der betroffenen Person;
+- c. sobald das betreffende Verfahren mit einem Freispruch rechtskräftig abgeschlossen worden ist;
+- d. ein Jahr nach der definitiven Einstellung des Verfahrens;
+- e.[^14] fünf Jahre nach Ablauf der Probezeit bei bedingtem oder teilbedingtem Strafvollzug;
+- f.[^15] fünf Jahre nach der Zahlung einer Geldstrafe, nach der Beendigung einer gemeinnützigen Arbeit oder nach dem Vollzug einer entsprechenden Umwandlungsstrafe;
+- g.[^16] fünf Jahre nach der Erteilung eines Verweises, nach der Bezahlung einer Busse oder der Beendigung einer persönlichen Leistung nach den Artikeln 22–24 JStG[^17];
+- h.[^18] fünf Jahre nach der Probezeit bei bedingtem Vollzug einer Busse, einer persönlichen Leistung oder eines Freiheitsentzuges nach Artikel 35 JStG;
+- i.[^19] fünf Jahre nach dem Vollzug einer Schutzmassnahme gemäss den Artikeln 12–14 JStG;
+- j.[^20] zehn Jahre nach dem Vollzug eines Freiheitsentzuges nach Artikel 25 JStG;
+- k.[^21] zehn Jahre nach der Beendigung des Vollzugs einer Unterbringung nach Artikel 15 JStG;
+- l.[^22] zehn Jahre nach dem Ende eines Tätigkeitsverbots oder eines Kontakt- und Rayonverbots nach Artikel 67 beziehungsweise 67b StGB[^23], Artikel 50 beziehungsweise 50b des Militärstrafgesetzes vom 13. Juni 1927<sup>[^24]</sup> oder Artikel 16a JStG, unter Vorbehalt einer späteren Löschung nach Absatz 4.
 
-genommen wurde:
+<sup>2</sup> In den Fällen nach Absatz 1 Buchstaben c und d wird das DNA-Profil nicht gelöscht, wenn der Freispruch oder die Verfahrenseinstellung wegen Schuldunfähigkeit des Täters erfolgte.
 
-4
+<sup>3</sup> Das Bundesamt löscht alle DNA-Profile, die nicht bereits nach Absatz 1 gelöscht worden sind, nach 30 Jahren. Vorbehalten bleibt eine spätere Löschung nach Absatz 4.
 
-DNA-Profil-Gesetz
+<sup>4</sup> Beim Vollzug einer Freiheitsstrafe, bei Verwahrung, bei therapeutischen Massnahmen oder bei Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^25] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^26] löscht das Bundesamt das DNA-Profil 20 Jahre nach der Entlassung aus der Freiheitsstrafe oder der Verwahrung beziehungsweise nach dem Vollzug der therapeutischen Massnahme oder der Landesverweisung.[^27]
 
-363
+###### Art. 17 Zustimmungsbedürftige Löschungen
 
-a.
+<sup>1</sup> In den Fällen nach Artikel 16 Absätze 1 Buchstaben e–k und 4 holt das Bundesamt die Zustimmung der zuständigen richterlichen Behörde ein.[^28] Diese kann die Zustimmung verweigern, wenn der konkrete Verdacht auf ein nicht verjährtes Verbrechen oder Vergehen nicht behoben ist oder eine Wiederholungstat befürchtet wird.
 
-wenn bereits ein DNA-Profil der betroffenen Person erstellt worden ist;
+<sup>2</sup> Auf die Einholung der Zustimmung einer ausländischen Behörde kann verzichtet werden.
 
-b.
+###### Art. 18 Löschung der DNA-Profile von Spuren und von Proben <br>toter Personen
 
-drei Monate nach der Probenahme, wenn sie keine Analyse veranlasst hat;
+Das Bundesamt löscht die DNA-Profile, die nach Artikel 4 aus Spuren oder Proben toter Personen erstellt worden sind:
 
-c.
+- a. auf Verlangen der anordnenden Behörde; diese verlangt die Löschung, sobald die Spur einer Person zugeordnet werden kann, die als Täter ausgeschlossen worden ist;
+- b. von Amtes wegen nach 30 Jahren, ausgenommen bei unverjährbaren Straftaten.
 
-wenn die betroffene Person als Täter ausgeschlossen werden kann;
+###### Art. 19 Löschung der DNA-Profile, die ausserhalb von Strafverfahren <br>erstellt wurden
 
-d.
+DNA-Profile, die nach Artikel 6 ausserhalb von Strafverfahren erstellt worden sind, werden gelöscht, sobald die betroffene Person identifiziert ist, in jedem Fall aber nach 50 Jahren.
 
-nach der Identifizierung der Person in den Fällen von Artikel 6.
+# 7. Abschnitt: Finanzierung
 
-2 Das
+###### Art. 20
 
-Labor vernichtet die einer Person genommene Probe, sobald das daraus
-erstellte DNA-Profil die qualitativen Anforderungen für die Aufnahme in das
-DNA-Profil-Informationssystem (Art. 10–13) erfüllt, jedoch spätestens drei Monate
-nach dem Eingang der Probe im Labor.
+<sup>1</sup> Der Bund trägt die Kosten der Einrichtung und des Betriebs des Informationssystems.
 
-4. Abschnitt: DNA-Profil-Informationssystem
-Art. 10
+<sup>2</sup> Die anordnende Behörde trägt die Kosten der Probeerhebung und -übermittlung sowie der Analysen und der Auswertung.
 
-Grundsatz
+# 8. Abschnitt: Schlussbestimmungen
 
-1 Das DNA-Profil-Informationssystem ermöglicht den Vergleich von DNA-Profilen
-
-zum Zwecke der Strafverfolgung und der Identifizierung unbekannter oder vermisster Personen.
-2 Das Informationssystem wird ausschliesslich durch den Bund betrieben.
-
-Art. 11
-
-Aufnahme in das Informationssystem
-
-1 In das Informationssystem werden die DNA-Profile aufgenommen von:
-
-a.
-
-Personen, die als Täter oder Teilnehmer eines Verbrechens oder Vergehens
-verdächtigt werden (Art. 3);
-
-b.
-
-verurteilten Personen (Art. 5);
-
-c.
-
-Spuren und toten Personen (Art. 4)
-
-2 In das Informationssystem aufgenommen werden zudem die DNA-Profile von:
-
-a.
-
-nicht identifizierten lebenden und toten Personen (Art. 6 Abs. 1);
-
-b.
-
-biologischen Materialien, die vermissten Personen zugeordnet werden können (Art. 6 Abs. 3);
-
-c.
-
-Verwandten von toten oder vermissten Personen, die ausserhalb des Strafverfahrens zu identifizieren sind (Art. 6 Abs. 4).
-
-3 Falls eine der unter den Absätzen 1 und 2 dieses Artikels vorgesehenen Bedingun-
-
-gen erfüllt ist, werden in das Informationssystem die DNA-Profile aufgenommen,
-die im Rahmen der internationalen Zusammenarbeit aus dem Ausland übermittelt
-und in schweizerischen Verfahren benötigt werden (Art. 13).
-4 Nicht in das Informationssystem aufgenommen werden die DNA-Profile von:
-
-a.
-
-identifizierten Opfern (Art. 3 Abs. 1 Bst. b);
-
-b.
-
-tatortberechtigten Personen, deren Spuren von Täterspuren unterschieden
-werden müssen (Art. 3 Abs. 1 Bst. b);
-
-5
-
-363
-
-Polizeikoordination und Dienstleistungen
-
-c.
-
-Personen, die in einer Massenuntersuchung als Täter ausgeschlossen worden
-sind (Art. 3 Abs. 2);
-
-d.
-
-verdächtigten Personen, bei denen sich herausgestellt hat, dass sie als Täter
-des in Frage stehenden Verbrechens oder Vergehens ausgeschlossen werden
-können;
-
-e.
-
-Personen, die in ein Verfahren verwickelt waren, das eingestellt worden ist.
-
-Art. 12
-
-Verantwortliche Bundesbehörde
-
-1 Der Bundesrat bezeichnet das Bundesamt, das im Sinne des Bundesgesetzes vom
-
-19. Juni 199211 über den Datenschutz für das Informationssystem verantwortlich ist
-(Bundesamt).
-2 Die anerkannten Labors können online an das Informationssystem angeschlossen
-
-werden. Das Departement entscheidet über den Anschluss.
-Art. 13
-
-Internationale Zusammenarbeit
-
-1 Das Bundesamt kann im Rahmen der Interpol-Zusammenarbeit nach den Artikeln
-
-351ter und 351quinquies des StGB12 ausländische Ersuchen um Überprüfung der DNAProfile vermitteln und schweizerische Gesuche stellen.
-2 Die internationale Zusammenarbeit setzt voraus, dass die Bedingungen für die
-
-Probenahme nach diesem Gesetz erfüllt sind und die Vergleichbarkeit der DNAProfile gesichert ist.
-
-5. Abschnitt: Bearbeitung weiterer Daten
-Art. 14
-1 Die anordnende Behörde teilt dem Bundesamt die bekannten Personalien sowie
-
-Tatort- und Fundortangaben mit (weitere Daten).
-2 Das Bundesamt bearbeitet diese weiteren Daten in einem vom DNA-Profil-Infor-
-
-mationssystem getrennten Informationssystem.
-3 Die DNA-Profile werden mittels der Prozesskontrollnummer mit den weiteren
-
-Daten verknüpft. Diese Verknüpfung darf nur vom Bundesamt vorgenommen werden.
-
-11
-12
-
-6
-
-SR 235.1
-SR 311.0
-
-DNA-Profil-Gesetz
-
-363
-
-6. Abschnitt: Datenschutz
-Art. 15
-
-Recht auf Auskunft
-
-1 Die anordnende Behörde informiert die betroffene Person vor der Probenahme
-
-über die Aufnahme ihres DNA-Profils in das Informationssystem, über ihre Auskunftsrechte und über die Voraussetzungen der Löschung.
-2 Jede Person hat das Recht, beim Bundesamt darüber Auskunft zu verlangen, ob
-
-unter ihrem Namen ein DNA-Profil im Informationssystem aufgenommen ist.
-3 Das Auskunftsrecht sowie die Verweigerung, die Einschränkung oder das Auf-
-
-schieben der Auskunft richten sich nach den Artikeln 8 und 9 des Bundesgesetzes
-vom 19. Juni 199213 über den Datenschutz.
-Art. 16
-
-Löschung der DNA-Profile von Personen
-
-1 Das Bundesamt löscht die DNA-Profile, die nach den Artikeln 3 und 5 von Per-
-
-sonen erstellt worden sind:
-a.
-
-sobald die betroffene Person im Verlaufe des Verfahrens als Täter ausgeschlossen werden kann;
-
-b.
-
-nach dem Tod der betroffenen Person;
-
-c.
-
-sobald das betreffende Verfahren mit einem Freispruch rechtskräftig abgeschlossen worden ist;
-
-d.
-
-ein Jahr nach der definitiven Einstellung des Verfahrens;
-
-e.14 fünf Jahre nach Ablauf der Probezeit bei bedingtem oder teilbedingtem
-Strafvollzug;
-f.15 fünf Jahre nach der Zahlung einer Geldstrafe, nach der Beendigung einer
-gemeinnützigen Arbeit oder nach dem Vollzug einer entsprechenden
-Umwandlungsstrafe;
-g.16 fünf Jahre nach der Erteilung eines Verweises, nach der Bezahlung einer
-Busse oder der Beendigung einer persönlichen Leistung nach den Artikeln 22–24 JStG17;
-h.18 fünf Jahre nach der Probezeit bei bedingtem Vollzug einer Busse, einer persönlichen Leistung oder eines Freiheitsentzuges nach Artikel 35 JStG;
-
-13
-14
-15
-16
-17
-18
-
-SR 235.1
-Fassung gemäss Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-Fassung gemäss Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-Eingefügt durch Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-SR 311.1
-Eingefügt durch Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-
-7
-
-363
-
-Polizeikoordination und Dienstleistungen
-
-i.19 fünf Jahre nach dem Vollzug einer Schutzmassnahme gemäss den Artikeln 12–14 JStG;
-j.20 zehn Jahre nach dem Vollzug eines Freiheitsentzuges nach Artikel 25 JStG;
-k.21 zehn Jahre nach der Beendigung des Vollzugs einer Unterbringung nach
-Artikel 15 JStG;
-l.22 zehn Jahre nach dem Ende eines Tätigkeitsverbots oder eines Kontakt- und
-Rayonverbots nach Artikel 67 beziehungsweise 67b StGB23, Artikel 50 beziehungsweise 50b des Militärstrafgesetzes vom 13. Juni 192724 oder Artikel
-16a JStG, unter Vorbehalt einer späteren Löschung nach Absatz 4.
-2 In den Fällen nach Absatz 1 Buchstaben c und d wird das DNA-Profil nicht
-
-gelöscht, wenn der Freispruch oder die Verfahrenseinstellung wegen Schuldunfähigkeit des Täters erfolgte.
-3 Das Bundesamt löscht alle DNA-Profile, die nicht bereits nach Absatz 1 gelöscht
-
-worden sind, nach 30 Jahren. Vorbehalten bleibt eine spätere Löschung nach
-Absatz 4.
-4 Beim
-
-Vollzug einer Freiheitsstrafe, bei Verwahrung oder bei therapeutischen
-Massnahmen löscht das Bundesamt das DNA-Profil 20 Jahre nach der Entlassung
-aus der Freiheitsstrafe oder der Verwahrung beziehungsweise nach dem Vollzug der
-therapeutischen Massnahme.
-Art. 17
-
-Zustimmungsbedürftige Löschungen
-
-1 In den Fällen nach Artikel 16 Absätze 1 Buchstaben e–k und 4 holt das Bundesamt
-
-die Zustimmung der zuständigen richterlichen Behörde ein.25 Diese kann die
-Zustimmung verweigern, wenn der konkrete Verdacht auf ein nicht verjährtes Verbrechen oder Vergehen nicht behoben ist oder eine Wiederholungstat befürchtet
-wird.
-2 Auf die Einholung der Zustimmung einer ausländischen Behörde kann verzichtet
-
-werden.
-
-19
-20
-21
-22
-
-23
-24
-25
-
-8
-
-Eingefügt durch Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-Eingefügt durch Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-Eingefügt durch Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-Eingefügt durch Anhang Ziff. 4 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot
-und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055;
-BBl 2012 8819).
-SR 311.0
-SR 321.0
-Fassung gemäss Anhang Ziff. 3 der Jugenstrafprozessordnung vom 20. März 2009, in
-Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-
-DNA-Profil-Gesetz
-
-Art. 18
-
-363
-
-Löschung der DNA-Profile von Spuren und von Proben
-toter Personen
-
-Das Bundesamt löscht die DNA-Profile, die nach Artikel 4 aus Spuren oder Proben
-toter Personen erstellt worden sind:
-a.
-
-auf Verlangen der anordnenden Behörde; diese verlangt die Löschung,
-sobald die Spur einer Person zugeordnet werden kann, die als Täter ausgeschlossen worden ist;
-
-b.
-
-von Amtes wegen nach 30 Jahren, ausgenommen bei unverjährbaren Straftaten.
-
-Art. 19
-
-Löschung der DNA-Profile, die ausserhalb von Strafverfahren
-erstellt wurden
-
-DNA-Profile, die nach Artikel 6 ausserhalb von Strafverfahren erstellt worden sind,
-werden gelöscht, sobald die betroffene Person identifiziert ist, in jedem Fall aber
-nach 50 Jahren.
-
-7. Abschnitt: Finanzierung
-Art. 20
-1 Der Bund trägt die Kosten der Einrichtung und des Betriebs des Informations-
-
-systems.
-2 Die anordnende Behörde trägt die Kosten der Probeerhebung und -übermittlung
-
-sowie der Analysen und der Auswertung.
-
-8. Abschnitt: Schlussbestimmungen
-Art. 21
-
-Vollzug in den Kantonen
+###### Art. 21 Vollzug in den Kantonen
 
 Die Kantone sorgen für den Vollzug dieses Gesetzes in ihrem Bereich.
-Art. 22
 
-Vollzug beim Bund
+###### Art. 22 Vollzug beim Bund
 
 Der Bundesrat erlässt die Vollzugsbestimmungen; darin regelt er insbesondere:
-a.
 
-die Datenbearbeitung nach diesem Gesetz; insbesondere die Eingabe von
-Daten in das Informationssystem;
+- a. die Datenbearbeitung nach diesem Gesetz; insbesondere die Eingabe von Daten in das Informationssystem;
+- b. die Einzelheiten der Identifizierung unbekannter lebender oder toter sowie vermisster Personen;
+- c. die Organisation und die Abläufe der Erstellung von DNA-Profilen;
+- d. die Voraussetzungen und das Verfahren für die Anerkennung der Labors;
+- e. die Mitteilung des Verfahrensabschlusses an das Bundesamt;
+- f. die Aufnahme von im Ausland erstellten DNA-Profilen.
 
-b.
+###### Art. 23 Übergangsbestimmungen
 
-die Einzelheiten der Identifizierung unbekannter lebender oder toter sowie
-vermisster Personen;
+<sup>1</sup> Dieses Gesetz findet auch Anwendung auf die gestützt auf die Verordnung vom 31. Mai 2000[^29] über das DNA-Profil-Informationssystem (EDNA-Verordnung) bereits im Informationssystem aufgenommenen DNA-Profile.
 
-c.
+<sup>2</sup> Die provisorische Anerkennung der Labors nach Artikel 20 der EDNA-Verordnung behält ihre Gültigkeit während zweier Jahre nach dem Inkrafttreten dieses Gesetzes.
 
-die Organisation und die Abläufe der Erstellung von DNA-Profilen;
+<sup>3</sup> Von Personen, die vor Inkrafttreten dieses Gesetzes entweder zu einer unbedingten Freiheitsstrafe von mehr als einem Jahr verurteilt worden sind, oder gegenüber denen eine freiheitsentziehende Massnahme nach den Artikeln 59, 61 oder 64 StGB[^30] angeordnet worden ist, kann eine Probe genommen sowie ein DNA-Profil erstellt und in das Informationssystem aufgenommen werden, solange die Freiheitsstrafe oder die freiheitsentziehende Massnahme andauert, jedoch längstens bis ein Jahr nach Inkrafttreten dieses Gesetzes.
 
-d.
+###### Art. 24 Referendum und Inkrafttreten
 
-die Voraussetzungen und das Verfahren für die Anerkennung der Labors;
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-9
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-363
+Datum des Inkrafttretens: 1. Januar 2005[^31]
 
-Polizeikoordination und Dienstleistungen
-
-e.
-
-die Mitteilung des Verfahrensabschlusses an das Bundesamt;
-
-f.
-
-die Aufnahme von im Ausland erstellten DNA-Profilen.
-
-Art. 23
-
-Übergangsbestimmungen
-
-1 Dieses
-
-Gesetz findet auch Anwendung auf die gestützt auf die Verordnung
-vom 31. Mai 200026 über das DNA-Profil-Informationssystem (EDNA-Verordnung)
-bereits im Informationssystem aufgenommenen DNA-Profile.
-
-2 Die provisorische Anerkennung der Labors nach Artikel 20 der EDNA-Verord-
-
-nung behält ihre Gültigkeit während zweier Jahre nach dem Inkrafttreten dieses
-Gesetzes.
-3 Von Personen, die vor Inkrafttreten dieses Gesetzes entweder zu einer unbedingten
-
-Freiheitsstrafe von mehr als einem Jahr verurteilt worden sind, oder gegenüber
-denen eine freiheitsentziehende Massnahme nach den Artikeln 59, 61 oder 64
-StGB27 angeordnet worden ist, kann eine Probe genommen sowie ein DNA-Profil
-erstellt und in das Informationssystem aufgenommen werden, solange die Freiheitsstrafe oder die freiheitsentziehende Massnahme andauert, jedoch längstens bis ein
-Jahr nach Inkrafttreten dieses Gesetzes.
-Art. 24
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 200528
-
-26
-27
-28
-
-10
-
-[AS 2000 1715, 2002 111 Art. 19 Ziff. 1]
-SR 311.0
-BRB vom 3. Dez. 2004
+[^1]: SR 101
+[^2]: BBl 2001 29
+[^3]: Fassung gemäss Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^4]: Aufgehoben durch Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, mit Wirkung seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^5]: Eingefügt durch Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^6]: SR 312.0
+[^7]: Fassung gemäss Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^8]: Fassung gemäss Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^9]: SR 311.0
+[^10]: SR 311.1
+[^11]: SR 235.1
+[^12]: SR 311.0
+[^13]: SR 235.1
+[^14]: Fassung gemäss Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^15]: Fassung gemäss Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^16]: Eingefügt durch Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^17]: SR 311.1
+[^18]: Eingefügt durch Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^19]: Eingefügt durch Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^20]: Eingefügt durch Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^21]: Eingefügt durch Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^22]: Eingefügt durch Anhang Ziff. 4 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^23]: SR 311.0
+[^24]: SR 321.0
+[^25]: SR 311.0
+[^26]: SR 321.0
+[^27]: Fassung gemäss Anhang Ziff. I des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+[^28]: Fassung gemäss Anhang Ziff. 3 der Jugendstrafprozessordnung vom 20. März 2009, in Kraft seit 1. Jan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^29]: [AS 2000 1715, 2002 111 Art. 19 Ziff. 1]
+[^30]: SR 311.0
+[^31]: BRB vom 3. Dez. 2004
