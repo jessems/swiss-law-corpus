@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/265/versions/2747/show_as_json"
+version: "2016-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/265/versions/3020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Ve
 
 (Justiz-Kostenverordnung, JusKV)
 
-vom 26.03.2013 (Stand 01.06.2013)
+vom 26.03.2013 (Stand 01.10.2016)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -143,6 +143,8 @@ beschliesst:
 ###### § 13 Erstinstanzliche Verfahren
 
 <sup>1</sup> In erstinstanzlichen Verfahren beträgt die Gebühr 300 bis 4000 Franken.
+
+<sup>2</sup> In Verfahren vor der Schätzungskommission gemäss Enteignungsgesetz beträgt die Gebühr 300 bis 20 000 Franken. \*
 
 ###### § 14 Rechtsmittelverfahren
 
@@ -354,7 +356,7 @@ beschliesst:
 
 ###### § 40 Inkrafttreten
 
-<sup>1</sup> Die Verordnung tritt am 1. Juni 2013 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. Juni 2013 in Kraft.[^11] Sie ist zu veröffentlichen.
 
 G 2013 116
 
@@ -363,12 +365,14 @@ G 2013 116
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.03.2013 | 01.06.2013 | Erstfassung | G 2013 116 |
+| § 13 Abs. 2 | 19.09.2016 | 01.10.2016 | eingefügt | G 2016-43 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.03.2013 | 01.06.2013 | Erlass | Erstfassung | G 2013 116 |
+| 19.09.2016 | 01.10.2016 | § 13 Abs. 2 | eingefügt | G 2016-43 |
 
 [^1]: SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189)
 [^2]: SRL Nr. 40
@@ -380,3 +384,4 @@ G 2013 116
 [^8]: G 2010 450 (SRL Nr. 265)
 [^9]: G 1976 187 (SRL Nr. 46)
 [^10]: G 2003 334 (SRL Nr. 265)
+[^11]: Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes vom 14. Mai 2012 durch das Kantonsgericht bestätigt am 10. Juni 2013.
