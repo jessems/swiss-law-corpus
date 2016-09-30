@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "416.1"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121793/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/121796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22000"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a. die Absolvierung einer berufsbezogenen, nicht staatlich anerkannten Ausbildun
 mindestens drei Jahren,
 b. eine vierjährige Erwerbstätigkeit nach erfüllter Schulpflicht ohne
 gleichzeitige Ausbildung.
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 1
 
@@ -149,7 +149,7 @@ dung im Ausland werden Beiträge ausgerichtet, sofern diese an einer Weiterbildu
 staatlichen oder staatlich anerkannten universitären Hochschule oder im Ausland
 Fachhochschule erfolgt.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 3
 
@@ -249,7 +249,7 @@ anderen Studienfach erworben werden kann als der Bachelor.
 Master eines gestuften Ausbildungsganges, so gilt der Master als erster
 ordentlicher Abschluss.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 5
 
@@ -346,7 +346,7 @@ Elternteils einer Person in Ausbildung gilt
 1. als Ehepartnerin bzw. Ehepartner dieses Elternteils
 2. als Stiefelternteil der Person in Ausbildung.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 7
 
@@ -425,7 +425,7 @@ dungsbedingten Kosten wird ein nach Ausbildungsstand abgestufter,
 pauschalierter Grundbetrag festgelegt (Ziff. 1.1–1.3 Anhang).
 2 Zuschläge werden gemäss den §§ 35–40 gewährt.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 9
 
@@ -524,7 +524,7 @@ e. gemeinnützige Zuwendungen, soweit sie Fr. 300 übersteigen.
 Zusatzleistungen zur AHV und IV hinzugerechnet, welche die Eltern
 während der Bemessungsperiode für sich und die mit ihnen zusammenlebenden Kinder beziehen.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 11
 
@@ -620,7 +620,7 @@ a. das 25. Altersjahr vollendet hat oder
 b. während mindestens zweier Jahre aufgrund eigener Erwerbstätigkeit finanziell unabhängig war und dabei mit Ausnahme berufsbegleitender Weiterbildungen nicht in Ausbildung stand.
 3 § 2 Abs. 2 und 3 gelten sinngemäss.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 13
 
@@ -674,9 +674,8 @@ Stipendienverordnung
 
 b. Nettoeinkommen aus Ausbildungsverhältnis (Lehre, Praktikum),
 c. Erwerbsersatzleistungen (ALV, EO, Krankentaggelder),
-d. Behördlich festgelegte oder anerkannte Unterhaltsbeiträge zugunsten von Kindern unter der elterlichen Sorge der Person in Ausbildung,
-e. Kleinkinderbetreuungsbeiträge gemäss kantonalem Gesetz. Leben
-die Eltern zusammen, erfolgt die Anrechnung je zur Hälfte.
+d. Behördlich festgelegte oder anerkannte Unterhaltsbeiträge zugunsten von Kindern unter der elterlichen Sorge der Person in Ausbildung.
+e. . . .11
 2 Als Nettoeinkommen gilt der Bruttolohn nach Abzug von AHV/
 IV/EO- und ALV-Prämien, der laufenden Beiträge an Personalvorsorgeeinrichtungen sowie der Prämien an die obligatorische Nichtberufsunfallversicherung (Nettolohn II).
 § 57. 1 Alle übrigen Einkünfte der Person in Ausbildung während Übrige
@@ -704,7 +703,7 @@ oder
 b. die Bildung von Rückstellungen vor Beginn der Ausbildung zumutbar gewesen wäre.
 2 § 43 Abs. 2 gilt sinngemäss.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 15
 
@@ -796,7 +795,7 @@ vereinbart, bevor diese oder dieser gemahnt wurde, so ist der Verzugszins ab Zus
 5 Gerät die Schuldnerin oder der Schuldner mit der Ratenzahlung
 in Verzug, wird die gesamte Schuld zur Rückzahlung fällig.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 17
 
@@ -886,7 +885,7 @@ kantonale Steueramt und die Steuerbehörden der Gemeinden. Sie Behörden
 haben dem Amt für Jugend und Berufsberatung die zur Prüfung der
 Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden Personen bekannt zu geben.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 19
 
@@ -968,7 +967,7 @@ Verordnung, soweit Gesetz und Verordnung keine andere Zuständigkeit vorsehen.
 § 88. 1 Hat die Bemessungsperiode vor dem Inkrafttreten dieser ÜbergangsVerordnung begonnen, bleibt bis zu deren Ende das alte Recht anwend- bestimmungen
 bar.
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 21
 
@@ -1010,6 +1009,8 @@ In Kraft seit 1. Januar 2007.
 9 Fassung gemäss RRB vom 7. November 2012 (OS 67, 608; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
 10 Aufgehoben durch RRB vom 7. November 2012 (OS 67, 608; ABl 2012-1116). In Kraft seit 1. Januar 2013.
+11 Aufgehoben durch RRB vom 9. März 2016 (OS 71, 114; ABl 2016-03-18). In
+Kraft seit 1. Oktober 2016.
 2
 
 22
@@ -1091,7 +1092,7 @@ Ermittlung
 2.12 Freibetrag Vermögen Eltern- mit Stiefelternteil
 200 000
 
-1. 1. 13 - 79
+1. 10. 16 - 94
 
 23
 
