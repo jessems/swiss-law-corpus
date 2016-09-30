@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/1602/show_as_json"
+version: "2016-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/1603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 01.01.2016)
+Vom 25.09.2001 (Stand 01.10.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -160,7 +160,7 @@ beschliesst:
 
 ###### § 15 Weitere notwendige Aufwendungen (§ 6 Abs. 1 SHG)
 
-<sup>1</sup> Als weitere notwendige Aufwendungen gelten insbesondere:
+<sup>1</sup> Als weitere notwendige Aufwendungen können unter Beachtung des Individualisierungsgrundsatzes, des Verhältnismässigkeitsprinzips und des Wirtschaftlichkeitsprinzips insbesondere erbracht werden: \*
 
 - a. \* Mietzinsdepot für die Wohnung in der Niederlassungsgemeinde,
 - b. zweckmässige Wohnausstattung,
@@ -617,6 +617,7 @@ GS 34.0262
 | 24.11.2015 | 01.01.2016 | § 29 Abs. 1 | geändert | GS 2015.072 |
 | 24.11.2015 | 01.01.2016 | § 31a | eingefügt | GS 2015.072 |
 | 15.12.2015 | 01.01.2016 | § 9 Abs. 2<sup>bis</sup> | geändert | GS 2015.087 |
+| 30.08.2016 | 01.10.2016 | § 15 Abs. 1 | geändert | GS 2016.038 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -672,6 +673,7 @@ GS 34.0262
 | § 14b | 05.09.2006 | 01.01.2007 | aufgehoben | GS 35.981 |
 | § 14c | 05.09.2006 | 01.01.2007 | aufgehoben | GS 35.981 |
 | § 14d | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
+| § 15 Abs. 1 | 30.08.2016 | 01.10.2016 | geändert | GS 2016.038 |
 | § 15 Abs. 1, Bst. a. | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 15 Abs. 1, Bst. c<sup>bis</sup>. | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
 | § 15 Abs. 1, Bst. d. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
