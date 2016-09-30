@@ -1,307 +1,215 @@
 ---
 jurisdiction: "VS"
 number: "823.100"
-title: "Reglement zum Ausführungsgesetz betreffend die entsandten Arbeitnehmer (EntsG) und die Schwarzarbeit (BGSA)"
+title: "Verordnung zum Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit"
 lang: "de"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/99023/de"
+version: "2016-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/823.100/versions/1451/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19381"
-format: "pdf"
+format: "lexwork"
 ---
 
 823.100
--1-
 
-Reglement
-zum Ausführungsgesetz betreffend die entsandten
-Arbeitnehmer (EntsG) und die Schwarzarbeit
-(BGSA)
-vom 19. Dezember 2007
+Verordnung<br>zum Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit
+
+vom 14.09.2016 (Stand 01.10.2016)
+
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 57 Absatz 1 der Kantonsverfassung vom 8. März 1907 und
-Artikel 88 des Gesetzes über die Organisation der Räte und die Beziehungen
-zwischen den Gewalten vom 28. März 1996;
-eingesehen das Ausführungsgesetz zum Bundesgesetz über die minimalen
-Arbeits- und Lohnbedingungen für in die Schweiz entsandte
-Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen und
-zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom
-14. März 2007;
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
-beschliesst:
 
-1. Abschnitt:
+eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
 
-Kantonale tripartite Kommission
-(Kommission)
+eingesehen Artikel 21 des Ausführungsgesetzes zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit vom 12. Mai 2016;
 
-Art. 1
-Zusammensetzung
-1
-Die Kommission setzt sich zusammen aus 30 Mitgliedern, je zehn
-Arbeitgeber- und zehn Arbeitnehmervertretern sowie zehn Vertretern des
-Staates.
-2
-In der Kommission vertreten sind Dienststellen des Staates mit Verbindung
-zum Arbeitsmarkt, insbesondere die Dienststelle für Industrie, Handel und
-Arbeit, die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse, die
-Dienststelle für Fremdenkontrolle, die Steuerverwaltung, die Dienststelle für
-Sozialwesen, die Ausgleichskasse, die SUVA und die Kantonspolizei. Ein
-Vertreter der Gemeinden sitzt ebenfalls in der Kommission.
-3
-Auf Vorschlag der betroffenen Parteien ernennt der Staatsrat die
-Kommissionsmitglieder für die Dauer der Amtsperiode. Diese dauert vier
-Jahre und beginnt am ersten Januar nach der Erneuerung des Staatsrats. Die
-Mitglieder der Kommission können für mehrere aufeinander folgende
-Perioden ernannt werden.
-Art. 2
-Organisation
-1
-Die Kommission bestimmt aus ihrem Kreis, nach dem Grundsatz der
-Rotation, einen Präsidenten und einen Vizepräsidenten für die Dauer der
-Amtsperiode.
-2
-Der Präsident, in dessen Abwesenheit der Vizepräsident, leitet die Arbeiten
-der Kommission und vertritt diese nach aussen.
+eingesehen die Artikel 360a bis 360f OR;
 
-823.100
--2Die Kommission ist mit einem Exekutivbüro ausgestattet (nachfolgend
-Büro).
-4
-Die Kommission kann externe Experten beiziehen. Sie kann zur Abklärung
-von besonderen Fragen Gruppen oder Ausschüsse bilden.
-5
-Die Kommission respektive das Büro werden von einem Sekretariat
-verbeiständet.
-3
+eingesehen Artikel 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (AVEG);
 
-Art. 3
-Funktionsweise und Aufgaben
-1
-Die Kommission tagt auf Einberufung des Büros mindestens zwei Mal pro
-Jahr. Auf ausdrückliches Verlangen von zehn Mitgliedern versammelt sie sich
-ebenfalls. Die Einladung und Traktandenliste werden mindestens eine Woche
-im Voraus zugestellt. Die Beratungen der Kommission sind nicht öffentlich.
-Über die Sitzungen der Kommission wird Protokoll geführt.
-2
-Die Kommission ist beschlussfähig, wenn mindestens die Hälfte ihrer
-Mitglieder anwesend ist. Sie kann das Quorum anders regeln. Jedes Mitglied
-der Kommission verfügt über eine Stimme. Die Beschlüsse werden mit dem
-Mehr der abgegebenen Stimmen gefasst.
-3
-Die Kommission muss namentlich:
-a) die Mitglieder des Büros bezeichnen und dessen Aufgaben festlegen,
-sofern diese nicht bereits in diesem Reglement beschrieben sind;
-b) einmal jährlich, auf Vorschlag des Büros, die Ziele, die Prioritäten und die
-Aktionspläne festlegen;
-c) jedes Jahr dem Staatsrat und dem Bund einen Tätigkeitsbericht
-unterbreiten;
-d) sich periodisch über die Koordination der Tätigkeiten der verschiedenen
-Kontrollorgane äussern;
-e) für eine gute Zusammenarbeit zwischen allen Kontrollorganen und den
-anderen beteiligten Behörden und Organisationen besorgt sein.
-Art. 4
-Büro
-1
-Die Kommission bestimmt aus den Reihen ihrer Mitglieder ein Büro, das aus
-sechs Personen besteht und tripartitisch zusammengesetzt ist. Der Präsident,
-in dessen Abwesenheit der Vizepräsident, leitet das Büro.
-2
-Das Büro erfüllt namentlich folgende Aufgaben:
-a) die laufenden Geschäfte besorgen;
-b) einmal jährlich die Ziele, die Prioritäten und die Aktionspläne erarbeiten;
-c) jährlich einen Bericht zuhanden der Kommission erstellen;
-d) die
-kantonale
-Beschäftigungsinspektion
-(nachfolgend
-Beschäftigungsinspektion) mit Untersuchungen im Rahmen der
-Arbeitsmarktbeobachtung sowie Kontrollen, welche auf die Einhaltung der
-durch Normalarbeitsverträge festgelegten Mindestlöhne bei den entsandten
-Arbeitnehmern abzielen, betrauen;
-e) die Tätigkeiten der Kommission im Rahmen der Arbeitsmarktbeobachtung
-mit denjenigen der Arbeitsmarktbeobachtung koordinieren.
+auf Antrag des Departements für Gesundheit, Soziales und Kultur,
 
-823.100
--3-
+verordnet:[^1]
 
-2. Abschnitt:
+# 1 Kantonale tripartite Kommission
 
-Weitere zuständige Behörden
+###### Art. 1 Zusammensetzung
 
-Art. 5
-Staatsrat
-Der Staatsrat kann mit den Sozialpartnern und den paritätischen Organen
-Zusammenarbeitsvereinbarungen,
-namentlich
-Leistungsvereinbarungen,
-abschliessen.
-Art. 6
-Departement
-1
-Die zuständige Behörde für die Behandlung von Streitfällen, die sich aus
-dem Vollzug der Kontrollen durch die Kommission im Sinne von Artikel
-360b Absatz 5 OR ergeben, ist das Departement für Gesundheit, Sozialwesen
-und Energie.
-2
-Der Departementsvorsteher stellt den mit der Ausübung der Kontrollen
-betrauten Personen eine Legitimationskarte aus, die es ihnen erlaubt, sich über
-ihre Funktion auszuweisen.
-Art. 7
+<sup>1</sup> Die kantonale tripartite Kommission (nachstehend: Kommission) ist aus 30 Mitgliedern zusammengesetzt, nämlich aus je zehn Arbeitgeber- und zehn Arbeitnehmervertretern sowie zehn Vertretern des Staates.
 
-Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse
-(Dienststelle)
-1
-Die Dienststelle sorgt dafür, dass die mit den Kontrollen betrauten Personen
-über die erforderlichen Kenntnisse und Fähigkeiten in der
-Arbeitsmarktkontrolle verfügen.
-2
-Die Dienststelle ist die Sanktionsbehörde gemäss Artikel 13 BGSA. Die
-Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege sind anwendbar.
-3
-Sie übt namentlich die nachfolgend aufgeführten weiteren Aufgaben aus:
-a) gemeinsam mit der Kommission die Zusammenarbeitsvereinbarungen mit
-den Sozialpartnern und den paritätischen Organen sowie die
-Leistungsvereinbarungen mit dem Bund zuhanden des Staatsrats
-erarbeiten;
-b) den Departementsvorsteher bei der Beurteilung von Streitfällen
-verbeiständen, die sich ergeben aus dem Vollzug der Kontrollen durch die
-Kommission im Sinne von Artikel 360b Absatz 5 OR.
-Art. 8
-Beschäftigungsinspektion
-1
-Sie
-a) amtet als Sekretariat der Kommission;
-b) führt für die Kommission die Kontrollaufgaben im Bereich der entsandten
-Arbeitnehmer sowie die Aufgaben der Arbeitsmarktbeobachtung durch;
-c) ist das kantonale Kontrollorgan im Bereich der Schwarzarbeit gemäss
-BGSA;
-d) führt für die Sozialpartner bzw. die paritätischen Organe die Kontrollen
-durch,
-die
-ihr
-durch
-die
-abgeschlossenen
-Zusammenarbeitsvereinbarungen, namentlich Leistungsvereinbarungen,
-zwischen diesen und dem Kanton übertragen werden.
-2
-Wird ein Mitglied der Beschäftigungsinspektion wegen einer in Ausübung
-des Dienstes erfolgten Handlung in ein Zivil-, Straf- oder
-Verwaltungsverfahren verwickelt, garantiert ihm der Staat in der Regel den
-Beistand eines Rechtsanwaltes.
+<sup>2</sup> Die Vertreter des Staates in der Kommission stammen aus den öffentlichen Dienststellen mit Bezug zum Arbeitsmarkt, insbesondere der Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse, der Dienststelle für Industrie, Handel und Arbeit, der Dienststelle für Bevölkerung und Migration, der Steuerverwaltung, der Dienststelle für Sozialwesen, der Ausgleichskasse des Kantons Wallis und der Kantonspolizei. Ein Vertreter der Gemeinden nimmt ebenfalls in der Kommission Einsitz.
 
-823.100
--4Art. 9
-Dienststelle für Industrie, Handel und Arbeit
-1
-Die Dienststelle für Industrie, Handel und Arbeit erfasst die Meldungen der
-entsandten Arbeitnehmer und der selbstständigen Dienstleister. Sie legt der
-Kommission regelmässig Rechenschaft ab über die Anzahl der Dienstleister,
-deren Tätigkeitstypus und die betreffenden Erwerbszweige.
-2
-Zwecks Beobachtung der Lohn- und Arbeitsbedingungen in
-Wirtschaftszweigen, welche ein Dumping-Risiko bergen, führt sie ebenfalls
-im Auftrag der Kommission Studien durch.
+<sup>3</sup> Auf Vorschlag der betroffenen Parteien ernennt der Staatsrat die Kommissionsmitglieder für die Dauer der Amtsperiode. Diese dauert vier Jahre und beginnt am ersten Januar nach der Erneuerung des Staatsrates. Die Mitglieder der Kommission können für mehrere aufeinander folgende Perioden ernannt werden.
 
-3. Abschnitt:
+###### Art. 2 Organisation
 
-Weitere Bestimmungen
+<sup>1</sup> Die Kommission bestimmt aus ihrem Kreis, grundsätzlich durch Rotation, einen Präsidenten und einen Vizepräsidenten für die Dauer der Amtsperiode.
 
-Art. 10
-Zusammenarbeit zwischen den Behörden und den Organisationen
-1
-Die Beschäftigungsinspektion wirkt als Drehscheibe und koordiniert als
-solche die Tätigkeiten der Kontrollorgane und deren Zusammenarbeit mit den
-anderen beteiligten Behörden und Organisationen. Zu diesem Zweck
-bezeichnet jede beteiligte Behörde oder Organisation Kontaktpersonen.
-2
-Relevante Informationen müssen der Beschäftigungsinspektion gemeldet
-werden - wie etwa die behaupteten Verstösse und die Kontrollergebnisse welche diese ihrerseits an die zuständigen Behörden weiterleitet. Ein
-Exemplar
-sämtlicher
-rechtskräftigen
-Entscheide
-wird
-der
-Beschäftigungsinspektion übermittelt, welche ebenfalls über die tatsächlich
-einkassierten Bussen, Kosten und Gebühren informiert wird.
-Art. 10a 1 Weitervergabe von Aufträgen und Solidarhaftung
-1
+<sup>2</sup> Der Präsident, in dessen Abwesenheit der Vizepräsident, leitet die Arbeiten der Kommission und vertritt diese nach aussen.
 
-Die ständigen Listen hinsichtlich des Zugangs zum öffentlichen
-Beschaffungswesen sind als Berufsregister im Sinne des Artikels 8b Absatz 1
-Buchstabe d der Verordnung über die in die Schweiz entsandten
-Arbeitnehmerinnen und Arbeitnehmer anerkannt.
-2
-Der Subunternehmer, der nicht in den ständigen Listen eingetragen ist, hat,
-unabhängig des Auftrags, seinem Angebot das entsprechende durch die
-Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse erstellte
-Formular (B oder C), ausgefüllt und unterzeichnet mit den dazugehörenden
-aktuellen Bestätigungen, beizulegen. Er verpflichtet sich, die Bestimmungen
-betreffend den Arbeitnehmerschutz sowie die Arbeits- und Lohnbedingungen
-am Arbeitsausführungsort einzuhalten, es sei denn, er unterliege dem
-Gesamtarbeitsvertrag der entsprechenden Branche an seinem Geschäfts- oder
-Wohnsitz in der Schweiz, und mit mindestens der Bezahlung der
-Sozialabgaben in Ordnung zu sein.
-3
-Die kantonalen Beschäftigungsinspektion und Arbeitsinspektion liefern zu
-den ständigen Listen die nötigen Daten für ihre Aktualisierung.
-4
-Die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse kann,
-unabhängig des Auftrags, jedes weitere Mittel bestimmen, welches allen
-Unternehmen erlaubt, jederzeit den Nachweis zu erbringen, dass sie und ihre
-Subunternehmer die Arbeits- und Lohnbedingungen, welchen sie unterstellt
-sind, einhalten.
-5
-Die Eintragung in den ständigen Listen derjenigen Unternehmen, die der
-Sorgfaltspflicht zuwider handeln, kann sistiert oder gestrichen werden.
+<sup>3</sup> Die Kommission verfügt über ein Exekutivbüro (nachstehend: Büro).
 
-823.100
--5Art. 11
-Tarif der Gebühren und Kosten
-Der Staatsrat setzt auf dem Beschlusswege die mit der Tätigkeit der
-Beschäftigungsinspektion verbundenen Gebühren und Kosten fest.
-Art. 12
-Entschädigung
-1
-Die Mitglieder der Kommission und des Büros werden gemäss den
-Bestimmungen des Beschlusses über die Kommissionsentschädigungen vom
-23. Juni 1999 entschädigt.
-2
-Die Vergütung der von der Kommission beauftragten Dritten regelt der
-Staatsrat auf dem Beschlusswege.
-3
-Der Betrag und die Modalitäten des Anspruchs auf Tragung der Kosten, die
-den Sozialpartnern aus dem Vollzug des EntsG zusätzlich zum üblichen
-Vollzug der Gesamtarbeitsverträge entstehen, werden vom Staatsrat auf dem
-Beschlusswege festgesetzt.
+<sup>4</sup> Die Kommission kann externe Experten beiziehen. Sie kann zur Abklärung von besonderen Fragen Gruppen oder Unterkommissionen bilden.
 
-4. Abschnitt:
+<sup>5</sup> Die Kommission respektive das Büro werden von einem Sekretariat unterstützt.
 
-Schlussbestimmungen
+###### Art. 3 Funktionsweise und Aufgaben
 
-Art. 13
-Aufhebung
-Sämtliche von diesem Reglement abweichenden Bestimmungen sind
-aufgehoben.
-Art. 14
-Inkrafttreten
-Das vorliegende Reglement tritt am 1. Januar 2008 in Kraft.
-So beschlossen im Staatsrat zu Sitten, den 19. Dezember 2007
-Der Präsident des Staatsrats: Jean-Jacques Rey-Bellet
-Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-1
+<sup>1</sup> Die Kommission tagt auf Einberufung des Büros mindestens einmal pro Jahr. Auf ausdrückliches Verlangen von zehn Mitgliedern kann sie sich ebenfalls versammeln. Die Einladung und die Traktandenliste werden mindestens eine Woche im Voraus zugestellt. Die Beratungen der Kommission sind nicht öffentlich. Über die Sitzungen der Kommission wird Protokoll geführt.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>2</sup> Die Kommission ist beschlussfähig, wenn mindestens die Hälfte ihrer Mitglieder anwesend ist.
 
-Änderung vom 5. November 2014
+<sup>3</sup> Jedes Mitglied der Kommission verfügt über eine nicht übertragbare Stimme. Die Beschlüsse werden mit dem Mehr der abgegebenen Stimmen gefasst.
 
-Veröffentlichung
-GS/VS 2008, 323
-Abl. Nr. 47/2014
+<sup>4</sup> Die Kommission muss namentlich:
 
-Inkrafftreten
-01.01.2008
-01.11.2014
+- a) die Mitglieder des Büros bezeichnen und dessen Aufgaben festlegen, sofern sich diese nicht bereits aus der vorliegenden Verordnung ergeben;
+- b) einmal jährlich, auf Vorschlag des Büros, die Ziele, Prioritäten und Aktionspläne festlegen;
+- c) dem Staatsrat zwingende Normalarbeitsverträge im Sinne von Artikel 360a OR oder erleichterte Allgemeinverbindlicherklärungen im Sinne von Artikel 1a AVEG vorlegen;
+- d) dem Staatsrat und dem Bund jährlich einen Tätigkeitsbericht unterbreiten;
+- e) sich periodisch über die Koordination der Tätigkeiten der verschiedenen Kontrollorgane äussern;
+- f) um eine gute Zusammenarbeit zwischen allen Kontrollorganen und den anderen beteiligten Behörden und Organisationen besorgt sein.
+
+###### Art. 4 Bureau
+
+<sup>1</sup> Die Kommission bestimmt unter ihren Mitgliedern ein Büro, das aus sechs Personen besteht und tripartitisch zusammengesetzt ist. Der Präsident, in seiner Abwesenheit der Vizepräsident, leitet das Büro.
+
+<sup>2</sup> Das Büro erfüllt namentlich folgende Aufgaben:
+
+- a) besorgt die laufenden Geschäfte;
+- b) erarbeitet einmal jährlich die Ziele, die Prioritäten und die Aktionspläne;
+- c) erstellt die Jahresberichte zuhanden der Kommission;
+- d) betraut die kantonale Beschäftigungsinspektion (nachstehend: Beschäftigungsinspektion) mit Untersuchungen vor Ort im Rahmen der Arbeitsmarktbeobachtung sowie Kontrollen, die auf die Einhaltung der durch Normalarbeitsverträge festgelegten Mindestlöhne bei den entsandten Arbeitnehmern abzielen;
+- e) betraut die Arbeitsmarktbeobachtung Wallis (nachstehend: ABW), die der Dienststelle für Industrie, Handel und Arbeit angegliedert ist, mit wissenschaftlichen Untersuchungen im Rahmen der Arbeitsmarktbeobachtung.
+
+# 2 Weitere zuständige Behörden
+
+###### Art. 5 Staatsrat
+
+<sup>1</sup> Der Staatsrat kann, gegen Entgelt, mit den Sozialpartnern und den paritätischen Organen Zusammenarbeitsvereinbarungen, namentlich Leistungsvereinbarungen, abschliessen.
+
+###### Art. 6 Departement
+
+<sup>1</sup> Zuständig für die Behandlung von Streitfällen, die sich aus dem Vollzug der Kontrollen durch die Kommission im Sinne von Artikel 360b Absatz 5 OR ergeben, ist das Departement, dem die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse (nachstehend: Dienststelle) angegliedert ist.
+
+<sup>2</sup> Der Departementsvorsteher stellt den mit der Durchführung der Kontrollen betrauten Personen eine Legitimationskarte aus, mit der sie sich über ihre Funktion ausweisen können.
+
+###### Art. 7 Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse
+
+<sup>1</sup> Die Dienststelle führt das Sekretariat der Kommission und ihres Büros.
+
+<sup>2</sup> Werden Missbräuche im Sinne von Artikel 360a Absatz 1 OR festgestellt, so führt sie auf Rechnung der Kommission gemäss Artikel 360b Absatz 3 OR die Schlichtungsverfahren mit den betroffenen Arbeitgebern durch.
+
+<sup>3</sup> Sie achtet darauf, dass die mit den Kontrollen betrauten Personen über Kenntnisse und Kompetenzen im Bereich der Arbeitsmarktkontrollen verfügen.
+
+<sup>4</sup> Nebst den Aufgaben im Zusammenhang mit den Kontrollen und Sanktionen erfüllt sie die folgenden weiteren Aufgaben:
+
+- a) ausarbeiten der Zusammenarbeitsvereinbarungen mit den Sozialpartnern und den paritätischen Organen;
+- b) prüfen der Leistungsvereinbarungen mit dem Bund und abgeben einer Vormeinung dazu zuhanden des Staatsrates;
+- c) unterstützen des Departementsvorstehers bei der Beurteilung von Streitfällen, die sich aus dem Vollzug der Kontrollen durch die Kommission im Sinne von Artikel 360b Absatz 5 OR ergeben.
+
+###### Art. 8 Beschäftigungsinspektion
+
+<sup>1</sup> Die Beschäftigungsinspektion:
+
+- a) führt für die Kommission die Kontrollaufgaben gemäss Entsendegesetz vom 8. Oktober 1999 (EntsG) sowie die Aufgaben der Arbeitsmarktbeobachtung durch;
+- b) ist das kantonale Kontrollorgan im Bereich der Schwarzarbeit gemäss Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSA);
+- c) führt die Kontrollen durch, die ihr durch Zusammenarbeitsvereinbarungen, namentlich Leistungsvereinbarungen, zwischen dem Kanton und den paritätischen Organen übertragen werden.
+
+###### Art. 9 Dienststelle für Industrie, Handel und Arbeit
+
+<sup>1</sup> Die Dienststelle für Industrie, Handel und Arbeit erfasst die Meldungen der entsandten Arbeitnehmer und der selbstständigen Dienstleistungserbringer.
+
+<sup>2</sup> Auf Anfrage hin informiert sie die Kommission über die Zahl der Dienstleistungserbringer, deren Status, deren Tätigkeitsbereiche und die betroffenen Beschäftigungszweige.
+
+<sup>3</sup> Sie führt durch ihre ABW im Rahmen der Arbeitsmarktbeobachtung wissenschaftliche Untersuchungen durch.
+
+# 3 Weitere Bestimmungen
+
+###### Art. 10 Zusammenarbeit zwischen den Behörden und den Organisationen
+
+<sup>1</sup> Die Beschäftigungsinspektion koordiniert die Tätigkeiten der Kontrollorgane und deren Zusammenarbeit mit den anderen betroffenen Behörden und Organisationen. Zu diesem Zweck bezeichnet jede beteiligte Behörde oder Organisation Kontaktpersonen.
+
+<sup>2</sup> Die Gemeindepolizeien koordinieren ihre Kontrolltätigkeiten im Bereich der Schwarzarbeit mit jenen der Beschäftigungsinspektion. Im Rahmen dieser Kontrollen interveniert die Kantonspolizei nur subsidiär. Um zu vermeiden, dass eine Untersuchung der Beschäftigungsinspektion gestört wird, informieren sie diese vorgängig über eine vorgesehene Intervention an einem Arbeitsort. Wenn es die Interessen einer laufenden Untersuchung erfordern, kann die Beschäftigungsinspektion verlangen, dass sie eine geplante Kontrolle aufschieben. \*
+
+<sup>3</sup> Die in die Bekämpfung der Schwarzarbeit oder in die Kontrolle der ausländischen Unternehmen oder Selbstständigerwerbenden involvierten Dienststellen und Institutionen, ebenso wie die Strafverfolgungsbehörden, stellen der Beschäftigungsinspektion ihre Entscheide, die in Anwendung des BGSA und des EntsG gefasst wurden, in Kopie zu. Sie informieren sie insbesondere über die fakturierten und einkassierten Bussen und Gebühren.
+
+<sup>4</sup> Die paritätischen Berufskommissionen informieren die Beschäftigungsinspektion über ihre Entscheide, die infolge der Kontrollen, die von Letzterer in Anwendung einer Zusammenarbeitsvereinbarung zwischen ihr und dem Kanton durchgeführt wurden, gefällt worden sind. Sie stellen ihr ebenfalls eine Kopie der Entscheide zu, die sie in Anwendung des EntsG gefällt haben.
+
+<sup>5</sup> Die Beschäftigungsinspektion ist befugt, den Behörden, mit denen sie zusammenarbeitet einschliesslich den Auftraggebern, die Daten, die sie aus den Verfahren ihres Kompetenzbereiches erhält, zu übermitteln.
+
+###### Art. 11 Arbeitsmarktbeobachtung
+
+<sup>1</sup> Die Arbeitsmarktbeobachtung läuft in verschiedenen Phasen ab:
+
+- a) nach Anhörung ihrer Mitglieder schlägt die Kommission dem Staatsrat anhand der Empfehlungen der eidgenössischen tripartiten Kommission die Prioritäten nach Berufen oder Branchen vor;
+- b) der Staatsrat bestätigt die Vorschläge der Kommission;
+- c) grundsätzlich sammelt die Beschäftigungsinspektion die Informationen bei einer repräsentativen Stichprobe von Unternehmen;
+- d) liegt der Verdacht auf Lohndumping vor, beauftragt die Kommission die ABW mit der Durchführung einer wissenschaftlichen Untersuchung;
+- e) Die ABW analysiert den Auftrag und schlägt dem Büro, nach vorgängiger Anhörung der Dienststelle, ein Analyseraster, in Abhängigkeit der vorgängig durch das Büro festgelegten Ziele, vor;
+- f) das Büro validiert das Analyseraster;
+- g) die ABW erfasst die nützlichen statistischen Daten und wertet diese direkt aus. Sie führt ihre Analysen auf der Grundlage der so erhobenen Daten durch, erstellt einen Bericht und übermittelt diesen, nachdem er vorgängig der Dienststelle zur Vormeinung unterbreitet worden ist, dem Büro zur Validierung;
+- h) die Kommission fällt ihre Entscheide auf der Grundlage der ihr von der ABW, in anonymisierter Form, übermittelten Berichte.
+
+<sup>2</sup> Bei Schwierigkeiten, die notwendigen Informationen zu erhalten, kann der Kommissionspräsident von der Dienststelle verlangen, dass sie direkt bei den Unternehmen Nachforschungen anstellt.
+
+# 4 Kontrollkosten und Gebühren
+
+###### Art. 12 Auslagen
+
+<sup>1</sup> Die Dienststelle kann für die Kontrollen, die sie im Rahmen ihrer Befugnisse in Anwendung des EntsG und des BGSA durchführt, Gebühren zum folgenden Tarif erheben:
+
+- a) Untersuchungskosten: 150 Franken pro Stunde;
+- b) Reisespesen: 70 Rappen für jeden gefahrenen Kilometer;
+- c) Interventionskosten Dritter: gemäss Abrechnung des berufsspezifischen Tarifs.
+
+<sup>2</sup> Die anderen durch das Verfahren verursachten Auslagen werden zu ihrem effektiven Betrag in Rechnung gestellt. Wenn sie 300 Franken nicht übersteigen, können sie durch einen Pauschalbetrag ersetzt werden.
+
+<sup>3</sup> Sind die Kosten angesichts der Bedeutung des Falls unverhältnismässig, so können sie reduziert werden.
+
+###### Art. 13 Gebühren
+
+<sup>1</sup> Für alle in Anwendung des EntsG und des BGSA gefällten Entscheide erhebt die zuständige Dienststelle eine Gebühr zwischen 100 und 2'000 Franken.
+
+<sup>2</sup> Die Gebühr wird anhand des Umfangs und der Komplexität des Dossiers festgelegt.
+
+###### Art. 14 Entschädigung
+
+<sup>1</sup> Die Mitglieder der tripartiten Kommission und des Büros werden auf der Grundlage des Beschlusses über die Kommissionsentschädigungen vom 18. Juni 2008 entschädigt.
+
+<sup>2</sup> Die Entschädigung, auf welche die paritätischen Berufskommissionen für die Durchführung der Kontrollen gemäss dem EntsG Anrecht haben, basiert auf dem diesbezüglichen Entschädigungskonzept des SECO. Im Rahmen einer Zusammenarbeitsvereinbarung zwischen dem Staat und den paritätischen Organen kann diese Entschädigung Gegenstand eines jährlichen Pauschalbetrags bilden, der anhand der in den drei Jahren vor Abschluss der besagten Vereinbarung durchgeführten Anzahl Kontrollen berechnet wird.
+
+###### Art. 15 Leistungsvereinbarungen
+
+<sup>1</sup> Handelt die Beschäftigungsinspektion aufgrund einer Leistungsvereinbarung, so erstellt sie anhand der Bestimmungen von Artikel 12 der vorliegenden Verordnung eine Kostenberechnung zuhanden der zuständigen Behörde.
+
+###### Art. 16 Anpassung an die Teuerung
+
+<sup>1</sup> Die oben aufgeführten Beträge werden jeweils angepasst, wenn sich der Landesindex der Konsumentenpreise ab Inkrafttreten der vorliegenden Verordnung um zehn Punkte verändert (Basisindex Dezember 2015 = 100 Punkte).
+
+###### Art. 17 Aufhebungsklausel
+
+<sup>1</sup> Die vorliegende Verordnung hebt alle ihr zuwiderlaufenden Bestimmungen auf, insbesondere:
+
+- a) das Reglement zum Ausführungsgesetz betreffend die entsandten Arbeitnehmer und die Schwarzarbeit vom 19. Dezember 2007;
+- b) den Beschluss über die Kontrollkosten und Gebühren betreffend die entsandten Arbeitnehmer und die Schwarzarbeit vom 3. November 2010.
+
+###### Art. 18 Inkrafttreten
+
+<sup>1</sup> Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am 1. Oktober 2016 in Kraft.
+
+CSW BO/Abl. 39/2016
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 14.09.2016 | 01.10.2016 | Erlass | Erstfassung | BO/Abl. 39/2016 |
+| 12.10.2016 | 01.10.2016 | Art. 10 Abs. 2 | geändert | BO/Abl. 43/2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 14.09.2016 | 01.10.2016 | Erstfassung | BO/Abl. 39/2016 |
+| Art. 10 Abs. 2 | 12.10.2016 | 01.10.2016 | geändert | BO/Abl. 43/2016 |
+
+[^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
