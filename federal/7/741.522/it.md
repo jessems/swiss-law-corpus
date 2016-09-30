@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Ordinanza del 28 settembre 2007 che disciplina l'esercizio della professione di maestro conducente (Ordinanza sui maestri conducenti, OMaeC)"
 short: "OMaeC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20140101-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di maestro conducente
 741.522
 
 (Ordinanza sui maestri conducenti, OMaeC)
-del 28 settembre 2007 (Stato 1° gennaio 2014)
+del 28 settembre 2007 (Stato 1° ottobre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3, 25 capoverso 2 lettera c, 103 capoverso 1 e
@@ -58,16 +58,6 @@ inoltre il tempo durante il quale il maestro conducente esercita un’attività
 lucrativa presso un altro datore di lavoro nonché la durata di un’attività
 lucrativa indipendente;
 
-RU 2007 5023
-1
-RS 741.01
-
-1
-
-741.522
-
-Circolazione stradale
-
 e.
 
 lezioni di guida: corsi di formazione teorica e pratica impartiti ad allievi
@@ -77,7 +67,18 @@ dell’ordinanza del 27 ottobre 19762 sull’ammissione alla circolazione
 (OAC); le lezioni di guida includono anche l’insegnamento col sussidio di
 simulatori di guida;
 
+RU 2007 5023
+1
+RS 741.01
+2
+RS 741.51
+
+1
+
+741.522
 f.3
+
+Circolazione stradale
 
 pratica di formazione: corsi di formazione per allievi conducenti descritti
 nei moduli B7, A7 e C7 dell’allegato 1 e svolti sotto la sorveglianza degli
@@ -122,13 +123,6 @@ Art. 4
 Categorie di abilitazioni
 
 Sono rilasciate abilitazioni a maestro conducente per le seguenti categorie:
-
-2
-3
-4
-
-2
-
 a.
 
 Categoria A
@@ -144,20 +138,9 @@ e BE, della sottocategoria B1 nonché della categoria
 speciale F; formazione per il permesso per il trasporto professionale di persone conformemente all’articolo 25 OAC4
 con questi veicoli;
 
-RS 741.51
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4705).
-RS 741.51
-
-741.522
-
-O sui maestri conducenti
-
 c.
 
 Categoria C
-
-Art. 5
 
 Veicoli a motore e combinazioni di veicoli delle categorie C,
 D, CE e DE, delle sottocategorie C1, D1, C1E e D1E;
@@ -165,9 +148,24 @@ formazione per il permesso per il trasporto professionale
 di persone conformemente all’articolo 25 OAC con veicoli
 della categoria C e della sottocategoria C1.
 
+Art. 5
+
 Requisiti
 
 1 L’abilitazione a maestro conducente della categoria B è rilasciata a chi:
+
+3
+4
+
+2
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+RS 741.51
+
+O sui maestri conducenti
+
+741.522
 
 a.5 è in possesso di un attestato professionale federale di «maestro conducente»
 (modulo B), se include le competenze di cui all’allegato 1 numero 1;
@@ -209,6 +207,16 @@ numero 3.
 4 Chi intende impartire lezioni di guida con combinazioni di veicoli deve essere in
 
 possesso delle licenze di condurre corrispondenti.
+Art. 6
+
+Rilascio dell’abilitazione a maestro conducente
+
+1 L’abilitazione a maestro conducente è rilasciata dal Cantone di domicilio.
+2 L’abilitazione a maestro conducente per le persone domiciliate all’estero è rilasciata dal Cantone nel quale esse svolgono prevalentemente la loro attività.
+3 L’abilitazione a maestro conducente è di durata illimitata ed è valida per tutta la
+
+Svizzera.
+4 L’abilitazione a maestro conducente è iscritta nella licenza di condurre.
 
 5
 6
@@ -226,20 +234,9 @@ Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 201
 3
 
 741.522
-Art. 6
+Art. 79
 
 Circolazione stradale
-
-Rilascio dell’abilitazione a maestro conducente
-
-1 L’abilitazione a maestro conducente è rilasciata dal Cantone di domicilio.
-2 L’abilitazione a maestro conducente per le persone domiciliate all’estero è rilasciata dal Cantone nel quale esse svolgono prevalentemente la loro attività.
-3 L’abilitazione a maestro conducente è di durata illimitata ed è valida per tutta la
-
-Svizzera.
-4 L’abilitazione a maestro conducente è iscritta nella licenza di condurre.
-
-Art. 79
 
 Attestati professionali federali
 
@@ -277,6 +274,16 @@ Veicoli per la scuola guida
 
 essere conformi alle prescrizioni concernenti i veicoli per gli esami (allegato 12
 numero V OAC11).
+2 Nei veicoli per la scuola guida della categoria B devono essere messe a disposi-
+
+zione del maestro conducente le stesse installazioni con comando a pedale
+dell’allievo conducente, nei veicoli per la scuola guida delle categorie C e D nonché
+delle sottocategorie C1 e D1 un doppio pedale del freno e della frizione. Fanno
+eccezione i veicoli di riserva.
+3 Il capoverso 2 non si applica alle lezioni di guida su veicoli adattati alle disabilità
+
+fisiche degli allievi conducenti portatori di handicap fisici e ammessi alla circolazione dall’autorità d’ammissione. È sufficiente che il veicolo sia dotato di un freno di
+stazionamento ad azione progressiva facilmente raggiungibile dal maestro conducente.
 
 9
 10
@@ -293,16 +300,6 @@ O sui maestri conducenti
 
 741.522
 
-2 Nei veicoli per la scuola guida della categoria B devono essere messe a disposi-
-
-zione del maestro conducente le stesse installazioni con comando a pedale
-dell’allievo conducente, nei veicoli per la scuola guida delle categorie C e D nonché
-delle sottocategorie C1 e D1 un doppio pedale del freno e della frizione. Fanno
-eccezione i veicoli di riserva.
-3 Il capoverso 2 non si applica alle lezioni di guida su veicoli adattati alle disabilità
-
-fisiche degli allievi conducenti portatori di handicap fisici e ammessi alla circolazione dall’autorità d’ammissione. È sufficiente che il veicolo sia dotato di un freno di
-stazionamento ad azione progressiva facilmente raggiungibile dal maestro conducente.
 4 I veicoli per la scuola guida devono essere muniti di specchi retrovisori supplementari per offrire al maestro conducente una visuale simile a quella dell’allievo
 conducente. Fanno eccezione gli specchi d’accostamento e quelli anteriori.
 5 Sui
@@ -345,13 +342,7 @@ di 55 ore.
 
 indipendenti che dipendenti, possono impartire giornalmente ammonta mediamente
 a nove ore e non può superare 11 ore, da compensare entro sei mesi.
-
-5
-
-741.522
 Art. 15
-
-Circolazione stradale
 
 Mezzi di controllo
 
@@ -372,7 +363,12 @@ anche le lezioni teoriche.
 
 2 I mezzi di controllo vanno compilati regolarmente e tenuti aggiornati.
 
+5
+
+741.522
 Art. 16
+
+Circolazione stradale
 
 Doveri dei proprietari di aziende di scuola guida
 
@@ -415,16 +411,6 @@ presso la sede della scuola guida o della succursale.
 Sezione 4: ...
 Art. 17 a 2112
 
-12
-
-6
-
-Abrogati dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4705).
-
-O sui maestri conducenti
-
-741.522
-
 Sezione 5: Perfezionamento professionale
 Art. 22
 
@@ -434,6 +420,11 @@ Obbligo di seguire corsi di perfezionamento professionale
 
 devono seguire, entro cinque anni e come minimo durante cinque giornate di sette
 ore, corsi di perfezionamento professionale nelle seguenti materie:
+
+12
+
+6
+
 a.
 
 aspetti psicopedagogici dell’insegnamento della guida;
@@ -454,7 +445,13 @@ e.
 
 comportamento responsabile nel traffico e percezione dei pericoli;
 
+Abrogati dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4705).
+
+O sui maestri conducenti
+
 f.
+
+741.522
 
 guida rispettosa dell’ambiente e orientata al risparmio energetico.
 
@@ -490,17 +487,6 @@ maestri conducenti che si sono annunciati presso di essi come pure le loro insta
 
 mento professionale da parte dei maestri conducenti annunciati, gli organizzatori dei
 corsi e il loro regolare svolgimento.
-13
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4705).
-
-7
-
-741.522
-
-Circolazione stradale
-
 3 I Cantoni presso cui i maestri conducenti sono annunciati trasmettono eventual-
 
 mente una notifica anche ai loro rispettivi Cantoni di residenza.
@@ -515,7 +501,21 @@ Esame di controllo
 
 Se durante un’ispezione le lezioni di guida risultano lacunose, l’autorità cantonale
 può disporre che il maestro conducente sostenga un esame di controllo.
+
+13
+14
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+
+7
+
+741.522
 Art. 26
+
+Circolazione stradale
 
 Ammonimento e revoca a tempo determinato dell’abilitazione
 a maestro conducente
@@ -533,13 +533,17 @@ b.
 in caso di recidiva, una revoca dell’abilitazione a maestro conducente fino a
 che viene recuperata la formazione entro il termine di proroga.
 
-2 Se il maestro conducente non osserva il divieto di consumare bevande alcoliche, le
+2 Se il maestro conducente non osserva il divieto di guidare sotto l’influsso dell’alcol
 
-prescrizioni sull’esercizio della professione (art. 8–16) o sulla formazione di guida
-conformemente all’OAC15, l’autorità cantonale dispone:
+secondo l’articolo 2a capoverso 1 lettera e dell’ordinanza del 13 novembre 196215
+sulle norme della circolazione stradale, le prescrizioni sull’esercizio della professione (art. 8–16) o sulla formazione di guida conformemente all’OAC16, l’autorità
+cantonale dispone:17
 
-14
 15
+16
+17
+18
+19
 
 8
 
@@ -547,10 +551,12 @@ a.
 
 un ammonimento:
 1. nei casi di lieve gravità,
-2. se durante l’attività professionale il maestro conducente ha un tasso
-alcolemico pari o superiore allo 0,10 per mille, ma inferiore allo
-0,50 per mille, oppure se ha nell’organismo una quantità di alcol che
-determina una tale concentrazione;
+2.18 se durante la guida il maestro conducente:
+– presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 mg/l ma inferiore a 0,25 mg/l
+– presenta un tasso alcolemico pari o superiore allo 0,10 per mille
+ma inferiore allo 0,50 per mille, oppure
+– ha nell’organismo una quantità di alcol tale da determinare un
+tasso alcolemico di cui al secondo trattino;
 
 b.
 
@@ -559,12 +565,20 @@ una revoca a tempo determinato dell’abilitazione a maestro conducente:
 2. nei casi di lieve gravità, se nei due anni precedenti l’abilitazione è stata
 revocata o è stato disposto un altro provvedimento ai sensi del presente
 articolo,
-3. se durante l’attività professionale il maestro conducente ha un tasso
-alcolemico pari o superiore allo 0,50 per mille oppure se ha nell’organismo una quantità di alcol che determina una tale concentrazione.
+3.19 se durante la guida il maestro conducente:
+– presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,25 mg/l
+– presenta un tasso alcolemico pari o superiore allo 0,50 per mille,
+oppure
+– ha nell’organismo una quantità di alcol tale da determinare un tasso alcolemico di cui al secondo trattino.
 
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4705).
+RS 741.11
 RS 741.51
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2633).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2633).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016
+(RU 2015 2633).
 
 O sui maestri conducenti
 
@@ -579,7 +593,7 @@ L’abilitazione a maestro conducente è revocata per un periodo indeterminato s
 a.
 
 il maestro conducente non è più in possesso del permesso per il trasporto
-professionale di persone conformemente all’articolo 25 OAC16 o non è più
+professionale di persone conformemente all’articolo 25 OAC20 o non è più
 garantito, per altri motivi, lo svolgimento sicuro delle corse di scuola guida;
 a seconda del caso, l’abilitazione di maestro conducente può essere limitata
 a singole categorie o alle lezioni teoriche;
@@ -617,7 +631,7 @@ Disposizioni penali
 
 1 È punito con una multa chiunque:
 
-a.17 violi le disposizioni concernenti la durata del lavoro e la durata delle lezioni
+a.21 violi le disposizioni concernenti la durata del lavoro e la durata delle lezioni
 pratiche;
 b.
 
@@ -644,8 +658,8 @@ impartisca lezioni pratiche di guida o segua praticanti in formazione nonostante
 2 È punito con una multa il detentore di una scuola guida con personale dipendente
 
 che induce un maestro conducente a commettere un atto punibile ai sensi del capoverso 1 o che non l’abbia impedito nei limiti delle sue possibilità.
-16
-17
+20
+21
 
 RS 741.51
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
@@ -678,7 +692,7 @@ in formato carta di credito oppure richiedere un licenza di condurre in formato 
 di credito entro un anno dall’entrata in vigore della presente ordinanza. Per le licenze della precedente categoria I vengono rilasciate le licenze della categoria B, per
 quelle della precedente categoria II quelle della categoria C e per quelle della precedente categoria IV quella della categoria A, senza necessità di sostenere un esame né
 seguire formazioni supplementari. Inoltre va assegnato il permesso per il trasporto
-professionale di persone conformemente all’articolo 25 OAC18 e iscritto nella licenza di condurre. Restano validi i permessi e le limitazioni (p.es. lezioni di guida senza
+professionale di persone conformemente all’articolo 25 OAC22 e iscritto nella licenza di condurre. Restano validi i permessi e le limitazioni (p.es. lezioni di guida senza
 corsi di teoria della circolazione) in vigore.
 2 I titolari delle licenze della precedente categoria III mantengono il loro titolo e
 
@@ -707,7 +721,7 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° gennaio 2008.
 2 L’allegato 2 della presente ordinanza rimane in vigore fino al 31 dicembre 2009.
 
-18
+22
 
 10
 
@@ -717,7 +731,7 @@ RS 741.51
 
 O sui maestri conducenti
 
-Allegato 119
+Allegato 123
 (art. 5)
 
 1. Attestato professionale di «maestro conducente»:
@@ -789,7 +803,7 @@ formare in modo completo cinque allievi
 conducenti e di prepararli in modo adeguato
 agli esami.
 
-19
+23
 
 Nuovo testo giusta il n. II dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4705).
@@ -918,9 +932,9 @@ dell’impatto sull’ambiente.
 
 Circolazione stradale
 
-Allegato 220
+Allegato 224
 
-20
+24
 
 14
 
