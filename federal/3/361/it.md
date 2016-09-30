@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20151001-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-698-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 361
 
 (LSIP)
-del 13 giugno 2008 (Stato 1° ottobre 2015)
+del 13 giugno 2008 (Stato 1° ottobre 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2 e 173 capoverso 2 della Costituzione federale1;
@@ -87,8 +87,8 @@ ad altre autorità svizzere e straniere. I dati personali possono essere trattat
 misura in cui e fintantoché l’adempimento dei compiti legali lo richiede.
 Art. 4
 
-Trattamento di dati nell’ambito della cooperazione internazionale
-di polizia
+Trattamento di dati nell’ambito della cooperazione internazionale di
+polizia
 
 1 Nell’ambito della cooperazione internazionale di polizia con le autorità estere e le
 
@@ -206,7 +206,7 @@ informazione:
 
 RS 235.1
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
 gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 RS 142.20
 Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di
@@ -660,9 +660,13 @@ c.
 
 individuare il luogo di dimora di persone scomparse;
 
-d.28 eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale, la
-LStr29 e la legge del 26 giugno 199830 sull’asilo;
-dbis.31 confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente
+d.28
+
+eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale, l’articolo 66a o 66abis del Codice penale29 o l’articolo 49a o 49abis del Codice
+penale militare del 13 giugno 192730, la legge federale del 16 dicembre
+200531 sugli stranieri e la legge del 26 giugno 199832 sull’asilo;
+
+dbis.33 confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente
 all’articolo 104a capoverso 4 LStr;
 
 26
@@ -674,8 +678,10 @@ all’articolo 104a capoverso 4 LStr;
 29
 30
 31
-
 32
+33
+
+34
 
 10
 
@@ -696,7 +702,7 @@ ricercare veicoli e oggetti smarriti o rubati;
 h.
 
 segnalare le persone nei confronti delle quali è stato pronunciato un divieto
-di recarsi in un Paese determinato ai sensi dell’articolo 24c della legge federale del 21 marzo 199732 sulle misure per la salvaguardia della sicurezza
+di recarsi in un Paese determinato ai sensi dell’articolo 24c della legge federale del 21 marzo 199734 sulle misure per la salvaguardia della sicurezza
 interna (LMSI);
 
 Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
@@ -705,9 +711,11 @@ diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (
 Nuovo testo giusta il n. 16a dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti,
 diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725,
 2012 7501; FF 2006 6391).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di
-diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in
-vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+Nuovo testo giusta il n. 8 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv.
+3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016
+(RU 2016 2329; FF 2013 5163).
+RS 311.0
+RS 321.0
 RS 142.20
 RS 142.31
 Introdotta dal n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e
@@ -719,7 +727,7 @@ Sistemi d’informazione di polizia della Confederazione. LF
 
 361
 
-i.33 prevenire il rapimento internazionale di minori, previo ordine di un’autorità
+i.35 prevenire il rapimento internazionale di minori, previo ordine di un’autorità
 giudiziaria o dell’autorità di protezione dei minori;
 j.
 
@@ -729,7 +737,7 @@ sicurezza.
 
 k.
 
-controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 del Codice penale34.
+controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 del Codice penale36.
 
 2 Il sistema contiene i dati che permettono di identificare le persone e gli oggetti
 
@@ -756,23 +764,23 @@ secondo il capoverso 1 lettera a;
 d.
 
 l’Autorità centrale in materia di rapimento internazionale dei minori secondo
-la Convenzione del 25 ottobre 198035 sugli aspetti civili del rapimento internazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1
+la Convenzione del 25 ottobre 198037 sugli aspetti civili del rapimento internazionale dei minori, per l’adempimento dei compiti secondo il capoverso 1
 lettere c ed i;
 
 e.
 
-l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 198136 sull’assistenza internazionale in materia penale, per
+l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 198138 sull’assistenza internazionale in materia penale, per
 l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
 
-f.37 la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere d e
+f.39 la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere d e
 dbis;
 
-33
-
-34
 35
+
 36
 37
+38
+39
 
 g.
 
@@ -849,10 +857,10 @@ se uno straniero è iscritto nel sistema d’informazione;
 
 h.
 
-le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 200138
+le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 200140
 sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
 
-i.39 il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli
+i.41 il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli
 conformemente alla LMSI;
 j.
 
@@ -875,8 +883,8 @@ sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni int
 2 Il N-SIS serve a sostenere gli uffici federali e cantonali nell’adempimento dei
 
 compiti seguenti:
-38
-39
+40
+41
 
 12
 
@@ -894,14 +902,14 @@ a.
 arrestare una persona o, se ciò non è possibile, individuarne il luogo di dimora per un’inchiesta penale, eseguire una pena oppure una misura o procedere
 all’estradizione;
 
-b.40 ordinare e controllare i divieti d’entrata nei confronti di persone che non
+b.42 ordinare e controllare i divieti d’entrata nei confronti di persone che non
 sono cittadini di uno Stato vincolato da un accordo di associazione alla
-normativa di Schengen41;
+normativa di Schengen43;
 c.
 
 individuare il luogo di dimora di persone scomparse;
 
-d.42 trattenere e prendere in custodia una persona per garantirne l’incolumità, per
+d.44 trattenere e prendere in custodia una persona per garantirne l’incolumità, per
 applicarle una misura di protezione dei minori o degli adulti, per ricoverarla
 a scopo di assistenza o per prevenire minacce;
 e.
@@ -924,23 +932,23 @@ h.
 
 verificare se i veicoli loro presentati possono essere immatricolati;
 
-i.43
+i.45
 
-confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N-SIS, conformemente all’articolo 104a capoverso 4 LStr44.
+confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N-SIS, conformemente all’articolo 104a capoverso 4 LStr46.
 
 3 Il sistema contiene dati segnaletici relativi alle persone, ai veicoli e agli altri
 
 oggetti ricercati.
-
-40
-
-41
 
 42
 
 43
 
 44
+
+45
+
+46
 
 Nuovo testo giusta il n. 3 dell’all. alla LF del 20 giu. 2014 (Violazioni dell’obbligo di
 diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in
@@ -994,7 +1002,7 @@ e.
 
 le autorità preposte all’esecuzione delle pene;
 
-f.45 le autorità della giustizia militare e il SIC;
+f.47 le autorità della giustizia militare e il SIC;
 g.
 
 la SEM;
@@ -1015,14 +1023,14 @@ incaricate di svolgere i compiti di cui al capoverso 2 lettere c e d.
 5 I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai dati
 che figurano nel N-SIS per svolgere i compiti di cui al capoverso 2:
 
-a.46 fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale
+a.48 fedpol, il SIC, il Ministero pubblico della Confederazione, l’Ufficio federale
 di giustizia, le autorità di polizia e di perseguimento penale dei Cantoni nonché le autorità doganali e di confine;
 b.
 
 la SEM, le rappresentanze diplomatiche svizzere all’estero nonché le autorità cantonali e comunali competenti nel settore della migrazione, nella misura
 in cui necessitano di tali dati per controllare le segnalazioni di cui al capoverso 2 lettera b;
 
-bbis.47 la SEM, in relazione all’adempimento dei compiti di cui al capoverso 2 lettera i;
+bbis.49 la SEM, in relazione all’adempimento dei compiti di cui al capoverso 2 lettera i;
 c.
 
 gli uffici cantonali della circolazione stradale.
@@ -1034,11 +1042,11 @@ zando altri sistemi d’informazione di polizia, nella misura in cui gli utenti 
 
 polizia e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1
 
-45
-
-46
-
 47
+
+48
+
+49
 
 14
 
@@ -1056,7 +1064,7 @@ Sistemi d’informazione di polizia della Confederazione. LF
 
 361
 
-della legge federale del 20 giugno 200348 sul sistema d’informazione per il settore
+della legge federale del 20 giugno 200350 sul sistema d’informazione per il settore
 degli stranieri e dell’asilo possono essere trasferiti nel N-SIS per via informatizzata.
 8 Basandosi sugli accordi di associazione alla normativa di Schengen, il Consiglio
 
@@ -1100,7 +1108,7 @@ dati.
 
 9 Per quanto attiene ai diritti di cui al capoverso 8 lettere e ed f, sono fatti salvi
 
-l’articolo 18 LMSI49 e l’articolo 8 della presente legge.
+l’articolo 18 LMSI51 e l’articolo 8 della presente legge.
 Art. 17
 
 Registro nazionale di polizia
@@ -1130,8 +1138,8 @@ nel N-SIS (art. 16).
 le procedure di assistenza giudiziaria e amministrativa.
 3 Il registro contiene le seguenti informazioni:
 
-48
-49
+50
+51
 
 RS 142.51
 RS 120
@@ -1199,7 +1207,7 @@ polizia;
 h.
 
 l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli
-dalla legge federale del 20 marzo 198150 sull’assistenza internazionale in
+dalla legge federale del 20 marzo 198152 sull’assistenza internazionale in
 materia penale;
 
 i.
@@ -1217,7 +1225,7 @@ le autorità della giustizia militare;
 l.
 
 l’autorità incaricata di effettuare i controlli di sicurezza conformemente
-all’articolo 21 capoverso 1 LMSI51.
+all’articolo 21 capoverso 1 LMSI53.
 
 5 Il Consiglio federale può limitare l’accesso al registro da parte degli utenti menzionati nel capoverso 4. La limitazione può concernere sia la quantità dei dati di cui
 al capoverso 3, sia i sistemi di cui al capoverso 1.
@@ -1228,8 +1236,8 @@ riunire i dati relativi a una medesima persona.
 
 sistemi d’informazione di cui al capoverso 1. L’iscrizione che la concerne è cancellata automaticamente quando essa non figura più nei sistemi d’informazione di cui al
 capoverso 1.
-50
-51
+52
+53
 
 16
 
@@ -1285,7 +1293,7 @@ scomparse.
 6 L’accesso a questo sistema mediante procedura di richiamo informatizzata è riser-
 
 vato al personale di fedpol e all’Ufficio federale di giustizia, per l’adempimento dei
-compiti conferitigli dalla legge federale del 20 marzo 198152 sull’assistenza internazionale in materia penale.
+compiti conferitigli dalla legge federale del 20 marzo 198154 sull’assistenza internazionale in materia penale.
 
 Sezione 4: Disposizioni finali
 Art. 19
@@ -1294,7 +1302,7 @@ Disposizioni esecutive
 
 Per ogni sistema d’informazione di polizia il Consiglio federale disciplina:
 
-52
+54
 
 a.
 
@@ -1351,9 +1359,9 @@ Entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 5 dicembre 200853
+Data dell’entrata in vigore: 5 dicembre 200855
 
-53
+55
 
 18
 
@@ -1367,9 +1375,9 @@ Allegato 1
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
-…54
+…56
 
-54
+56
 
 Le mod. possono essere consultate alla RU 2008 4989.
 
@@ -1381,22 +1389,10 @@ Coordinamento e prestazioni di servizio della polizia
 
 Allegato 2
 (art. 21)
-
-I. Coordinamento con il Codice di procedura penale
-1. ... 55
-2. All’entrata in vigore del CPP56 gli articoli 7 capoverso 4 e 10 capoverso 3 LSIP
-ricevono il tenore seguente:
-...
-
-II. ...
 ...57
 
-55
-56
 57
 
 20
 
-Le disp. di coordinamento possono essere consultate alla RU 2008 4989.
-Il CPP entra in vigore il 1° gen. 2011.
 Le disp. di coordinamento possono essere consultate alla RU 2008 4989.
