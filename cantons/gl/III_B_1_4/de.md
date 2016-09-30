@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/4"
 title: "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2009-12-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/4/versions/1050/show_as_json"
+version: "2016-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/4/versions/1903/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6732"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III B/1/4
 
 Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
 
-Vom 04.05.1986 (Stand 01.12.2009)
+Vom 04.05.1986 (Stand 01.10.2016)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1986)
 
@@ -59,7 +59,7 @@ Vom 04.05.1986 (Stand 01.12.2009)
 
 <sup>1</sup> Bewilligungsgesuche für den Erwerb von Grundstücken durch Personen im Ausland sind schriftlich und begründet bei der Bewilligungsbehörde einzureichen.
 
-<sup>2</sup> Diese ist berechtigt, die zur Beurteilung der Gesuche nötigen Aufschlüsse zu verlangen und die gemäss Artikel 24 des Bundesgesetzes festgelegte Rechts- und Amtshilfe in Anspruch zu nehmen. Ferner hat die Bewilligungsbehörde die Stellungnahme der Ortsgemeinde, in der das Grundstück liegt, einzuholen.
+<sup>2</sup> Diese ist berechtigt, die zur Beurteilung der Gesuche nötigen Aufschlüsse zu verlangen und die gemäss Artikel 24 des Bundesgesetzes festgelegte Rechts- und Amtshilfe in Anspruch zu nehmen. Ferner hat die Bewilligungsbehörde die Stellungnahme der Gemeinde, in der das Grundstück liegt, einzuholen. \*
 
 ###### Art. 7 Grundbuch und Handelsregister
 
@@ -95,7 +95,7 @@ Vom 04.05.1986 (Stand 01.12.2009)
 
 ###### Art. 12
 
-<sup>1</sup> Dieses Vollziehungsgesetz tritt nach Genehmigung durch den Bundesrat in Kraft.
+<sup>1</sup> Dieses Vollziehungsgesetz ist der zuständigen Bundesbehörde zur Kenntnis zu bringen. \*
 
 <sup>2</sup> Auf diesen Zeitpunkt hin wird das Vollziehungsgesetz vom 6. Mai 1962 zum Bundesbeschluss vom 23. März 1961 über den Erwerb von Grundstücken durch Personen im Ausland aufgehoben.
 
@@ -103,19 +103,9 @@ Vom 04.05.1986 (Stand 01.12.2009)
 
 ###### Art. A1-1
 
-<sup>1</sup> Orte, die nach Artikel 9 Absatz 3 des Bundesgesetzes zur Förderung des Fremdenverkehrs des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen:
+<sup>1</sup> … \*
 
-- a. Elm
-- b. Matt
-- c. Engi
-- d. Linthal
-- e. Braunwald
-- f. Rüti
-- g. Luchsingen
-- h. Schwanden
-- i. Schwändi
-- k. Filzbach
-- l. Mühlehorn
+<sup>2</sup> Sämtliche Orte im Kanton Glarus bedürfen im Sinne von Artikel 1 Absatz 2 zur Förderung des Fremdenverkehrs, des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland. \*
 
 Änderungen (Anhang):
 
@@ -152,6 +142,10 @@ SBE III/1 22
 | 07.05.2006 | 07.05.2006 | Art. 9 Abs. 1 | geändert | SBE X/1 31 |
 | 07.05.2006 | 07.05.2006 | Art. 9 Abs. 2 | geändert | SBE X/1 31 |
 | 04.05.2008 | 01.01.2009 | Art. 10 | aufgehoben | SBE X/7 515 |
+| 06.09.2016 | 01.10.2016 | Art. 6 Abs. 2 | geändert | SBE 2016 25 |
+| 06.09.2016 | 01.10.2016 | Art. 12 Abs. 1 | geändert | SBE 2016 25 |
+| 06.09.2016 | 01.10.2016 | Art. A1-1 Abs. 1 | aufgehoben | SBE 2016 25 |
+| 06.09.2016 | 01.10.2016 | Art. A1-1 Abs. 2 | eingefügt | SBE 2016 25 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -164,6 +158,7 @@ SBE III/1 22
 | Art. 5 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 240 |
 | Art. 5 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 31 |
 | Art. 6 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 31 |
+| Art. 6 Abs. 2 | 06.09.2016 | 01.10.2016 | geändert | SBE 2016 25 |
 | Art. 8 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 31 |
 | Art. 9 | 07.05.2006 | 07.05.2006 | Sachüberschrift geänd. | SBE X/1 31 |
 | Art. 9 Abs. 1 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 240 |
@@ -174,3 +169,6 @@ SBE III/1 22
 | Art. 10 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 240 |
 | Art. 10 | 04.05.2008 | 01.01.2009 | aufgehoben | SBE X/7 515 |
 | Art. 11 Abs. 2 | 03.05.1987 | 01.10.1987 | aufgehoben | SBE III/3 240 |
+| Art. 12 Abs. 1 | 06.09.2016 | 01.10.2016 | geändert | SBE 2016 25 |
+| Art. A1-1 Abs. 1 | 06.09.2016 | 01.10.2016 | aufgehoben | SBE 2016 25 |
+| Art. A1-1 Abs. 2 | 06.09.2016 | 01.10.2016 | eingefügt | SBE 2016 25 |
