@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/2078/show_as_json"
+version: "2016-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/2135/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 21.06.2011 (Stand 01.06.2016)
+vom 21.06.2011 (Stand 01.10.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -44,10 +44,8 @@ als Verordnung:[^3]
 
 <sup>1</sup> Die Kantonsapotheke ist neben der Erfüllung der Vollzugsaufgaben zuständig für:
 
-- a) Sicherstellung der Versorgung des Kantonsspitals mit:
-  -  Arzneimitteln durch Beschaffung und Herstellung;
-  -  Reagenzien und Chemikalien;
-- b) Sicherstellung der Belieferung der Spitalverbunde und Psychiatrieverbunde mit Arzneimitteln zu günstigen Bedingungen;
+- a)\* …
+- b)\* …
 - c) Vermittlung von Informationen über den sicheren Umgang mit Arzneimitteln;
 - d) Beschaffung und Lagerung von Arzneimitteln für Katastrophen und Notlagen.
 
@@ -388,6 +386,8 @@ nGS 46–93
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–93 | 21.06.2011 | 01.09.2011 |
 | Art. 2a | eingefügt | 47–47 | 24.01.2012 | *keine Angabe* |
+| Art. 2a, Abs. 1, a) | aufgehoben | 2016-076 | 05.04.2016 | 01.10.2016 |
+| Art. 2a, Abs. 1, b) | aufgehoben | 2016-076 | 05.04.2016 | 01.10.2016 |
 | Art. 33 | aufgehoben | 2016-046 | 30.06.2015 | 01.06.2016 |
 | Art. 33, Abs. 2 | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
 | Art. 34 | aufgehoben | 2016-046 | 30.06.2015 | 01.06.2016 |
@@ -421,6 +421,8 @@ nGS 46–93
 | 30.06.2015 | 01.06.2016 | Art. 35 | aufgehoben | 2016-046 |
 | 30.06.2015 | 01.06.2016 | Art. 36 | aufgehoben | 2016-046 |
 | 30.06.2015 | 01.06.2016 | Art. 37 | aufgehoben | 2016-046 |
+| 05.04.2016 | 01.10.2016 | Art. 2a, Abs. 1, a) | aufgehoben | 2016-076 |
+| 05.04.2016 | 01.10.2016 | Art. 2a, Abs. 1, b) | aufgehoben | 2016-076 |
 
 [^1]: SR 812.21.
 [^2]: sGS 311.1.
