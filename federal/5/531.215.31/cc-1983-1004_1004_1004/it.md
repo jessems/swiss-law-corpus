@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20140901-it-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20161001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20161001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ obbligatorie di medicamenti1
 
 531.215.31
 
-del 6 luglio 1983 (Stato 1° settembre 2014)
+del 6 luglio 1983 (Stato 1° ottobre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52, 55 e 57 della legge dell’8 ottobre 19822
@@ -30,8 +30,8 @@ Le merci elencate in allegato sottostanno alla costituzione di scorte obbligator
 assicurare l’approvvigionamento del Paese con medicamenti.
 Art. 25
 
-Costituzione di scorte obbligatorie da parte di chi mette per la
-prima volta merci in circolazione
+Costituzione di scorte obbligatorie da parte di chi mette per la prima
+volta merci in circolazione
 
 1 È tenuta alla costituzione di scorte obbligatorie la persona che mette per la prima
 
@@ -197,7 +197,7 @@ scorte di antibiotici è abrogato.
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1361).
 La designazione dell’unità amministrativa è adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1361).
@@ -281,8 +281,9 @@ inibitori della neuramidasi
 4
 
 Introdotto dal n. II 3 dell’O del 17 ott. 2001 (RU 2001 3294). Nuovo testo giusta il n. I
-dell’O del DEFR del 22 mag. 2013 (RU 2013 1633). Aggiornato dal n. I dell’O del DEFR
-del 25 giu. 2014, in vigore dal 1° set. 2014 (RU 2014 2305).
+dell’O del DEFR del 22 mag. 2013 (RU 2013 1633). Aggiornato dai n. I delle O del
+DEFR del 25 giu. 2014 (RU 2014 2305) e del 25 mag. 2016, in vigore dal 1° ott. 2016
+(RU 2016 1671).
 Il codice ATC (Sistema di Classificazione Anatomico Terapeutico e Chimico) può essere
 consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre
 for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
@@ -360,10 +361,74 @@ N07BC02
 
 metadone
 
+4. Vaccini
+Codice ATC
+
+Designazione della merce
+
+J07AG
+
+vaccino contro l’Haemophilus influenzae di tipo B
+
+J07AH07
+
+meningococco C, antigene polisaccaridico purificato,
+coniugato
+
+J07AH08
+
+meningococco A, C, Y, W-135, antigene polisaccaridico tetravalente coniugato e purificato
+
+J07AJ
+
+vaccino contro la pertosse
+
+J07AL02
+
+pneumococchi, antigene polisaccaridico purificato,
+coniugato
+
+J07AM
+
+vaccino contro il tetano
+
+J07BC
+
+vaccino contro l’epatite
+
+J07BD
+
+vaccino contro il morbillo
+
+J07BF
+
+vaccino contro la poliomielite (combinazioni con
+Di-Ter-Per o Hib, vedere J07CA)
+
 5
 
 531.215.31
 
-6
-
 Approvvigionamento economico
+
+Codice ATC
+
+Designazione della merce
+
+J07BG
+
+vaccino contro la rabbia
+
+J07BK01
+
+vaccino contro la varicella, vivo attenuato
+
+J07BM
+
+vaccino contro il virus del papilloma umano
+
+J07CA
+
+vaccini virali e batterici combinati
+
+6
