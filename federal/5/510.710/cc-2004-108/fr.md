@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordonnance du 11 février 2004 sur la circulation militaire (OCM)"
 short: "OCM"
 lang: "fr"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20160215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20160215-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la circulation militaire
 510.710
 
 (OCM)
-du 11 février 2004 (Etat le 15 février 2016)
+du 11 février 2004 (Etat le 1er octobre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 8, 30, al. 4, 43, 55, 57, 106 de la loi fédérale du 19 décembre 1958
@@ -159,9 +159,9 @@ Nouvelle expression selon le ch. I de l’O du 14 juin 2013, en vigueur depuis l
 1er juil. 2013 (RO 2013 1801). Il a été tenu compte de cette mod. dans tout le texte.
 Abrogée par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 
-Circulation militaire. O
-
 510.710
+
+Circulation militaire. O
 
 b.
 
@@ -181,7 +181,9 @@ Base logistique de l’armée;
 
 e.12
 
-FOAP log Formation d’application de la logistique;
+FOAP log
+
+Formation d’application de la logistique;
 
 f.
 
@@ -190,6 +192,19 @@ OCRNA
 Office de la circulation et de la navigation de l’armée.
 
 2 Les textes légaux cités ci-après sont désignés par les abréviations suivantes:
+
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
 
 a.
 
@@ -201,20 +216,21 @@ b.
 
 SDR
 
-Ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route14;
+Ordonnance du 29 novembre 2002 relative au transport des
+marchandises dangereuses par route14;
 
 c.
 
 ADR
 
-Accord européen du 30 septembre 1957 concernant le transport
-international des marchandises dangereuses sur route15;
+Accord européen du 30 septembre 1957 concernant le transport international des marchandises dangereuses sur route15;
 
 d.
 
 LAAM
 
-Loi fédérale du 3 février 1995 sur l’armée et l’administration militaire16;
+Loi fédérale du 3 février 1995 sur l’armée et l’administration
+militaire16;
 
 e.
 
@@ -242,19 +258,6 @@ OETV
 Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers20;
 
 i.21 OVCC
-
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
 
 Ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs22.
 
@@ -440,7 +443,7 @@ consultation préalable.
 
 l’OCRNA octroie des dérogations à l’interdiction pour les véhicules
 transportant des marchandises dangereuses ou de nature à altérer les eaux, il doit au
-préalable consulter l’OFROU .
+préalable consulter l’OFROU.
 Art. 1725
 
 Signalisation routière militaire
@@ -517,21 +520,15 @@ Catégories d’autorisations de conduire militaire27
 1 Les autorisations de conduire militaire sont délivrées pour les catégories princi-
 
 pales suivantes:
-
-Code
-
 a.
 
 motocycles;
 
-910
-
 b.
 
-voitures automobiles légères dont le poids total n’excède pas
-3500 kg;
+voitures automobiles légères dont le poids total n’excède pas 3500 kg; 920
 
-920
+910
 
 c.
 
@@ -541,8 +538,8 @@ voitures automobiles lourdes dont le poids total excède 3500 kg;
 
 d.
 
-véhicules automobiles dont la vitesse maximale n’excède pas les
-45 km/h;
+véhicules automobiles dont la vitesse maximale
+n’excède pas les 45 km/h;
 
 940
 
@@ -566,7 +563,7 @@ véhicules spéciaux;
 
 h.
 
-remorques.
+remorques
 
 E
 
@@ -649,7 +646,11 @@ e.32 lorsque, au cours des deux dernières années, le permis de conduire civil 
 catégorie A, A1, B, B1, C, C1, D ou D1 ne leur a jamais été retiré:
 1. pour une durée de plus de trois mois, ou
 2. pour la conduite en état d’ivresse ou sous l’effet de stupéfiants.
+Art. 24
 
+Examen d’aptitude
+
+1 La conduite de véhicules est soumise à l’un des examens d’aptitude suivants:
 28
 29
 30
@@ -669,13 +670,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 
 Circulation militaire. O
 
-Art. 24
-
 510.710
-
-Examen d’aptitude
-
-1 La conduite de véhicules est soumise à l’un des examens d’aptitude suivants:
 
 a.
 
@@ -721,6 +716,10 @@ teurs pour les autorisations de conduire des catégories 910, 930 ou 930E doit �
 titulaire de l’autorisation d’enseigner la conduite de la catégorie correspondante.37
 1bis L’exercice de la profession et le perfectionnement des moniteurs de conduite
 engagés exclusivement dans l’armée sont réglés par l’OCRNA.38
+2 Les accompagnateurs engagés dans l’instruction à la conduite doivent être déten-
+
+teurs de l’autorisation de conduire militaire ou du permis de conduire civil de la
+catégorie correspondante et avoir suivi une formation appropriée.
 
 33
 34
@@ -745,14 +744,9 @@ Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 
 9
 
 510.710
+Art. 28
 
 Organisation et administration
-
-2 Les accompagnateurs engagés dans l’instruction à la conduite doivent être déten-
-
-teurs de l’autorisation de conduire militaire ou du permis de conduire civil de la
-catégorie correspondante et avoir suivi une formation appropriée.
-Art. 28
 
 Auto-école, instruction à la conduite
 
@@ -800,23 +794,26 @@ Art. 31
 
 avec l’OFROU et sur la base de l’ordonnance du 27 octobre 1976 réglant
 l’admission des personnes et des véhicules à la circulation routière40.
+2 Des
+
+experts de la circulation militaire font passer les examens de conduite.
+L’OCRNA nomme les experts après avoir consulté la FOAP log.41
+
 39
 40
+41
 
 10
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
 RS 741.51
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5653).
 
 Circulation militaire. O
 
 510.710
-
-2 Des
-
-experts de la circulation militaire font passer les examens de conduite.
-L’OCRNA nomme les experts après avoir consulté la FOAP log.41
 
 3 Les responsables de la circulation et du transport sont également habilités à faire
 
@@ -864,19 +861,21 @@ aux prescriptions civiles, les détenteurs d’une autorisation de
 conduire militaire pour la catégorie principale 930 sont convoqués par l’autorité
 civile compétente à un contrôle médical par un médecin-conseil. S’ils ne sont pas ou
 plus assujettis à l’obligation de se soumettre à un contrôle médical civil, l’OCRNA
+les convoquera tous les cinq ans à un contrôle médical effectué par le médecin de
+troupe jusqu’au terme du service militaire obligatoire.45
 
-41
 42
 43
 44
+45
 
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5653).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Nouvelle teneur selon le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1695).
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5653).
 
 11
 
@@ -884,8 +883,6 @@ Nouvelle teneur selon le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er
 
 Organisation et administration
 
-les convoquera tous les cinq ans à un contrôle médical effectué par le médecin de
-troupe jusqu’au terme du service militaire obligatoire.45
 2 L’OCRNA convoque, tous les cinq ans et jusqu’à leur libération de l’obligation de
 
 servir, les détenteurs d’une autorisation de conduire militaire pour les catégories
@@ -910,8 +907,8 @@ doit permettre de se familiariser avec le véhicule.
 3 Les commandants de troupe sont responsables de l’exécution.
 
 Section 5
-Retrait du permis de conduire civil et de l’autorisation de
-conduire militaire
+Retrait du permis de conduire civil et de l’autorisation de conduire
+militaire
 Art. 37
 
 Retrait du permis de conduire civil
@@ -925,8 +922,10 @@ délai au commandant de troupe.49
 
 taire, le commandant de troupe, les organes de la police militaire ou de la justice
 militaire en informent l’OCRNA.
+3 L’OCRNA informe les autorités administratives civiles compétentes du canton de
 
-45
+domicile.
+
 46
 47
 48
@@ -934,8 +933,6 @@ militaire en informent l’OCRNA.
 
 12
 
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5653).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
@@ -947,12 +944,9 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 
 Circulation militaire. O
 
-510.710
-
-3 L’OCRNA informe les autorités administratives civiles compétentes du canton de
-
-domicile.
 Art. 38
+
+510.710
 
 Retrait de l’autorisation de conduire
 
@@ -996,6 +990,10 @@ Véhicules à chenilles
 1 Il n’est pas nécessaire d’équiper les véhicules à chenilles d’enregistreurs de don-
 
 nées ni de tachygraphes.54
+2 L’obligation de contrôle périodique est supprimée pour les véhicules à chenilles; le
+
+contrôle périodique est remplacé par des contrôles techniques réguliers dans le cadre
+de la maintenance.
 
 50
 51
@@ -1016,14 +1014,9 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 13
 
 510.710
+Art. 41
 
 Organisation et administration
-
-2 L’obligation de contrôle périodique est supprimée pour les véhicules à chenilles; le
-
-contrôle périodique est remplacé par des contrôles techniques réguliers dans le cadre
-de la maintenance.
-Art. 41
 
 Autres véhicules
 
@@ -1320,11 +1313,9 @@ Avant le départ, le conducteur explique aux skieurs remorqués le comportement 
 observer.73
 
 Section 4
-
-Véhicules spéciaux et transports exceptionnels
-
 Art. 54
 
+Véhicules spéciaux et transports exceptionnels
 Autorisation
 
 1 Les déplacements de véhicules blindés à roues et de véhicules militaires spéciaux
@@ -1510,12 +1501,10 @@ prescriptions ADR83.
 
 Chapitre 6
 Section 1
+Art. 60
 
 Règles concernant la circulation des véhicules
 Aptitude à conduire
-
-Art. 60
-
 Aptitude à conduire du conducteur
 
 1 Toute
@@ -1627,10 +1616,12 @@ Consommation d’alcool et de stupéfiants
 devra conduire un véhicule à moteur durant un service militaire ou une activité
 militaire hors du service ne doit consommer aucune boisson alcoolisée pendant les
 six heures qui précèdent le début de la course.92
-2 Il ne doit en aucun cas conduire de véhicule s’il présente une alcoolémie de
+2 Il
 
-0,10 ‰ ou plus ou s’il a, dans l’organisme, une quantité d’alcool correspondant à ce
-taux.
+ne doit en aucun cas conduire de véhicule s’il présente une concentration
+d’alcool dans l’air expiré de 0,05 mg/l ou plus ou un taux d’alcool dans le sang de
+0,10 pour mille ou plus, ou s’il a une quantité d’alcool dans l’organisme entraînant
+ce taux d’alcool dans le sang.93
 
 3 Le conducteur est dans tous les cas réputé inapte à la conduite lorsqu’il a consom-
 
@@ -1640,32 +1631,30 @@ mé des stupéfiants.
 tion de médicaments ou d’autres substances susceptibles d’entraver l’aptitude à
 conduire, et informer son supérieur de la diminution de son aptitude à conduire.
 Dans ce cas, le conducteur n’est pas autorisé à prendre le volant.
-Art. 63a93
+Art. 63a94
 
 Procédure
 
-La violation de l’interdiction de consommer de l’alcool est constatée par les autorités militaires compétentes conformément aux directives de la législation civile sur la
-circulation routière. Sont réservés les art. 63b et 63c.
-Art. 63b94
+1 Les autorités militaires compétentes constatent la violation de l’interdiction de
 
-Acceptation des résultats du contrôle au moyen de l’éthylomètre
+consommer de l’alcool conformément aux directives de la législation civile sur la
+circulation routière.
+2 Si le contrôle de l’alcool dans l’air expiré est effectué au moyen d’un éthylotest
+conformément à l’art. 11 de l’ordonnance du 28 mars 2007 sur le contrôle de la
+circulation routière95, la violation de l’interdiction de consommer de l’alcool est
+considérée comme constatée lorsque le résultat inférieur des deux mesures correspond à une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus, mais de
+moins de 0,40 mg/l et que le conducteur reconnaît ce résultat par voie de signature.
 
-La violation de l’interdiction de consommer de l’alcool est constatée lorsque le
-résultat le plus bas des deux mesures au moyen de l’éthylomètre correspond à une
-alcoolémie de 0,10 ‰ ou plus, mais de moins de 0,80 ‰ et que le chauffeur reconnaît ce résultat.
-Art. 63c95
-
-Analyse de sang
-
-Il y a lieu d’ordonner une analyse de sang lorsque le résultat le plus bas des deux
-mesures au moyen de l’éthylomètre correspond à une alcoolémie de 0,10 ‰ ou plus,
-mais de moins de 0,80 ‰ et que le chauffeur ne reconnaît pas ce résultat.
+Art. 63b96
+Art. 63c97
 
 91
 92
 93
 94
 95
+96
+97
 
 22
 
@@ -1673,12 +1662,15 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 (RO 2008 5653).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
+Nouvelle teneur selon le ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016
+(RO 2015 2585).
 Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le
-ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5653).
-Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5653).
+ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+RS 741.013
+Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Abrogé par le ch. II de
+l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
+Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Abrogé par le ch. II de
+l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
 
 Circulation militaire. O
 
@@ -1700,7 +1692,7 @@ présente ordonnance ne prévoie pas de dérogations ou de compléments.
 lorsque des besoins militaires l’exigent et que les mesures nécessaires ont été prises
 pour garantir la sécurité et pour préserver l’intérêt des autres usagers de la route. Ces
 exceptions ne peuvent en aucun cas être appliquées sur les autoroutes et les semiautoroutes.
-Art. 6596
+Art. 6598
 
 Vitesses maximales
 
@@ -1736,14 +1728,14 @@ les formations de plus de 30 voitures automobiles ou des fractions de formations
 
 b.
 
-les véhicules blindés à roues, les véhicules spéciaux et les transports exceptionnels qui dépassent les dimensions et poids mentionnés à l’art. 54.97
+les véhicules blindés à roues, les véhicules spéciaux et les transports exceptionnels qui dépassent les dimensions et poids mentionnés à l’art. 54.99
 
 2 Les exercices de combat, le jalonnement, les défilés et la construction de lignes
 
 sont interdits sur les autoroutes et les semi-autoroutes.
 
-96
-97
+98
+99
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1782,7 +1774,7 @@ Art. 68
 
 1 De jour, les véhicules à moteur militaires circulent avec les feux de croisement ou
 
-les feux de circulation diurne allumés.98
+les feux de circulation diurne allumés.100
 2 De nuit, les véhicules militaires ne peuvent circuler sans éclairage que dans les en-
 
 droits interdits à la circulation civile et pour autant que toutes les mesures de sécurité
@@ -1799,7 +1791,7 @@ cet effet et barrés. La troupe s’assure au moyen d’une signalisation et de 
 qu’aucun véhicule civil et qu’aucune personne civile ne puisse y avoir accès. Des
 secteurs barrés doivent être définis pour les troupes à pied impliquées dans
 l’exercice si celles-ci ne disposent pas de lunettes à amplificateur de lumière.
-Art. 7099
+Art. 70101
 
 Ceintures de sécurité
 
@@ -1810,19 +1802,18 @@ Ceintures de sécurité
 
 nilles sont dispensés de cette obligation.
 
-98
-99
+100
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
+101 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
 
 24
 
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
-
 Circulation militaire. O
 
-Art. 70a100
+Art. 70a102
 
 510.710
 
@@ -1883,7 +1874,7 @@ Lorsque la troupe pose des lignes téléphoniques ou des conduites d’eau le lo
 route ou à travers la route, elle doit prendre les mesures de sécurité et de signalisation nécessaires. Lorsque les conduites sont posées le long de la route, une signalisation n’est nécessaire que lorsque les conduites rétrécissent la route ou entravent la
 circulation. Une régulation de la circulation est en outre obligatoire sur les pontons.
 
-100
+102
 
 Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1977,23 +1968,23 @@ remis pour analyse à un institut reconnu par le DETEC.
 
 Chapitre 8 Accidents de la circulation
 Section 1
-Conservation des moyens de preuve, recours à la police et
-à la justice militaire
+Conservation des moyens de preuve, recours à la police et à
+la justice militaire
 Art. 79
 
-Enregistreur de données; tachygraphe101
+Enregistreur de données; tachygraphe103
 
 1 Lors de tout accident devant être déclaré, le support de données ou le feuillet du
 
 tachygraphe doit, le cas échéant, être démonté et saisi sur le lieu de l’accident avant
-tout enlèvement ou déplacement du véhicule.102
+tout enlèvement ou déplacement du véhicule.104
 2 Ils doivent être immédiatement envoyés pour examen au Centre de dommages du
 
 DDPS.
 3 Il appartient à la troupe de monter un nouveau support de données dans le véhicule
 
 avant toute nouvelle utilisation, mais au plus tard après 48 heures.
-Art. 80103
+Art. 80105
 
 Recours au juge d’instruction militaire et à la police
 
@@ -2022,13 +2013,13 @@ c.
 
 les faits sont peu clairs ou contestées.
 
-101
+103
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-102 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+104 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-103 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+105 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 
 27
@@ -2037,7 +2028,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 
 Organisation et administration
 
-Section 2104 Règlement des dommages
+Section 2106 Règlement des dommages
 Art. 81
 
 Responsabilité de la Confédération, participation aux frais
@@ -2059,7 +2050,7 @@ Section 3
 
 Annonces et remise en état
 
-Art. 83105
+Art. 83107
 
 Déclaration d’accident et avis de sinistre
 
@@ -2095,7 +2086,7 @@ lorsqu’un dommage a été causé par des tiers.
 
 «Déclaration d’accident/Avis de sinistre»:
 
-104
+106
 
 a.
 
@@ -2112,7 +2103,7 @@ c.
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
-105 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+107 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 
 28
@@ -2124,7 +2115,7 @@ Circulation militaire. O
 4 Lorsqu’un véhicule privé est utilisé pour les besoins du service, le conducteur doit
 en outre informer sa propre assurance automobile.
 
-Art. 84106
+Art. 84108
 Art. 85
 
 Accidents graves; information aux proches
@@ -2136,8 +2127,8 @@ délai au moyen du formulaire approprié.
 2 Il est de la responsabilité du commandant compétent d’informer immédiatement
 
 les proches de militaires blessés ou décédés.
-Art. 86107
-Art. 87108
+Art. 86109
+Art. 87110
 
 Remise en état
 
@@ -2150,7 +2141,7 @@ Chapitre 9
 
 Dispositions finales
 
-Art. 88109
+Art. 88111
 
 Exécution et application de la présente ordonnance
 
@@ -2165,19 +2156,19 @@ Art. 89
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)110 est abrogée.
+L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)112 est abrogée.
 
-106
-107
 108
+109
+110
 
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
-109 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+111 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-110 [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
+112 [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
 
 29
 
@@ -2189,13 +2180,13 @@ Organisation et administration
 Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit.
-…111
+…113
 Art. 91
 
 Dispositions transitoires
 
 1 Le permis de conduite militaire de couleur rouge conserve sa validité.
-2 à 4 …112
+2 à 4 …114
 5 Les remorques militaires mises en service avant le 1er janvier 1995 ne sont pas
 équipées de cales.
 6 Il n’est pas nécessaire de compléter l’équipement des véhicules militaires autorisés
@@ -2207,7 +2198,7 @@ en vertu de l’ancien droit restent valables.
 res déjà en service, pour autant que les véhicules tracteurs autorisés et la vitesse
 maximale permise soient mentionnés sur une plaque fixée à la remorque. Le permis
 de circulation est déposé au lieu de remise de la remorque.
-Art. 91a113
+Art. 91a115
 
 Dispositions transitoires sur les modifications du 12 novembre 2008
 
@@ -2217,30 +2208,12 @@ fois après le 1er janvier 2004, doivent être équipés d’un enregistreur de 
 d’un tachygraphe avant le 31 décembre 2010.
 2 Les véhicules militaires mis en circulation avant le 1er janvier 2000 ne nécessitent
 
-pas de certificat d’agrément selon l’ADR114 pour les transports en colis de marchandises dangereuses.
-3 …115
+pas de certificat d’agrément selon l’ADR116 pour les transports en colis de marchandises dangereuses.
+3 …117
 4 Les voitures à huit places PUCH/MBG ainsi que les véhicules militaires de la classe
 
 N2 mis en circulation avant le 1er mars 2006 et équipés de sièges disposés perpendiculairement au sens de la marche ne doivent pas être équipés de ceintures abdominales.
-
-111
-112
-113
-
-Les mod. peuvent être consultées au RO 2004 945.
-Abrogés par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5653).
-Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5653).
-114 RS 0.741.621
-115 Abrogé par le ch. I de l’O du 27 mai 2015, avec effet au 1er juil. 2015 (RO 2015 1695).
-
-30
-
-Circulation militaire. O
-
-Art. 91b116
-
-510.710
+Art. 91b118
 
 Disposition transitoire relative à la modification du 27 mai 2015
 
@@ -2248,19 +2221,36 @@ Sauf spécification contraire dans le permis de circulation, les véhicules mili
 bâchés munis d’un moteur à allumage par compression et d’un poids total excédant
 3,5 tonnes, les remorques pour superstructures interchangeables mobiles de 9,6 t à
 2 essieux Lanz+Marti avec superstructure C625 bâchée ainsi que les remorques
+113
+114
+115
+
+Les mod. peuvent être consultées au RO 2004 945.
+Abrogés par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5653).
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5653).
+116 RS 0.741.621
+117 Abrogé par le ch. I de l’O du 27 mai 2015, avec effet au 1er juil. 2015 (RO 2015 1695).
+118 Introduit par le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1695).
+
+30
+
+Circulation militaire. O
+
+510.710
+
 bâchées des types 85 et 87 peuvent être utilisés jusqu’au 31 décembre 2022 comme
-unités de transport EX/II selon l’ADR117.
+unités de transport EX/II selon l’ADR119.
 Art. 92
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2004.
 
-116
+119
 
-Introduit par le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1695).
-117 RS 0.741.621
+RS 0.741.621
 
 31
 
@@ -2268,7 +2258,7 @@ Introduit par le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2
 
 Organisation et administration militaires
 
-Annexe 1118
+Annexe 1120
 (art. 41, al. 2 et 58)
 
 Dispositions relatives au transport des marchandises dangereuses
@@ -2283,22 +2273,22 @@ Champ d’application et applicabilité
 1101
 
 La classification et le transport de marchandises dangereuses sont en principe réglés dans l’ordonnance du 29 novembre 2002
-relative au transport de marchandises dangereuses par route (SDR)119.
+relative au transport de marchandises dangereuses par route (SDR)121.
 
 1102
 
 Les annexes 1 et 2 de la présente ordonnance s’appliquent:
 
-118
-119
 120
+121
+122
 
 32
 
 a.
 
 à la troupe durant le service militaire lorsque celle-ci intervient en tant qu’expéditeur, transporteur, destinataire, chargeur,
-emballeur ou déchargeur de marchandises dangereuses au sens du chap. 1.4 de l’ADR120;
+emballeur ou déchargeur de marchandises dangereuses au sens du chap. 1.4 de l’ADR122;
 
 b.
 
@@ -2340,7 +2330,7 @@ au transport de marchandises dangereuses ne figurant pas à l’annexe 2;
 e.
 
 pour les mouvements de déchets, et plus particulièrement de déchets spéciaux ou d’autres déchets soumis à contrôle, à des
-entreprises d’élimination civiles au sens de l’ordonnance du 22 juin 2005 sur les mouvements de déchets121.
+entreprises d’élimination civiles au sens de l’ordonnance du 22 juin 2005 sur les mouvements de déchets123.
 
 1104
 
@@ -2361,7 +2351,7 @@ la SDR et à l’ADR, de même que les conducteurs de tels véhicules.
 L’OCRNA est compétent pour accorder, avec le consentement de l’OFROU, des dérogations, en particulier aux prescriptions
 concernant le mode de transport des marchandises, les véhicules à employer à cet effet ainsi que le marquage des colis, des conteneurs, des véhicules et des groupes électrogènes.
 
-121
+123
 
 33
 
@@ -2502,7 +2492,7 @@ Restrictions de transport par les autorités compétentes
 1601
 
 Dans les tunnels munis du signal «tunnel» (art. 45, al. 3, et annexe 2, ch. 4.07, de l’O du 5 sept. 1979 sur la signalisation routière,
-OSR122), les véhicules transportant des marchandises dangereuses au-delà de la limite libre ne doivent circuler que sur la voie de
+OSR124), les véhicules transportant des marchandises dangereuses au-delà de la limite libre ne doivent circuler que sur la voie de
 droite.
 
 1602
@@ -2520,7 +2510,7 @@ autorisation unique pour traverser, avec des marchandises dangereuses excédant 
 partie 10, tableau 10B. Le cas échéant, elle peut ordonner des mesures opérationnelles particulières (p. ex. traversée à des heures
 déterminées, traversée en convois accompagnés ou utilisation de dispositifs d’avertissement précis).
 
-122
+124
 
 36
 
@@ -2538,7 +2528,7 @@ Transport de matières radioactives
 
 Le matériel militaire comportant des matières radioactives qui peuvent être transportées en tant que colis exceptés conformément à
 la SDR/ADR et les objets homologués par l’Office fédéral de la santé publique (OFSP) en vertu de l’art. 128 de l’ordonnance du
-22 juin 1994 sur la radioprotection123 ne sont pas soumis aux prescriptions de transport de la classe 7 de la SDR/ADR.
+22 juin 1994 sur la radioprotection125 ne sont pas soumis aux prescriptions de transport de la classe 7 de la SDR/ADR.
 
 1702
 
@@ -2586,7 +2576,7 @@ Classification
 La classification des marchandises dangereuses (attribution des numéros ONU, des codes de classification et des éventuels groupes
 d’emballages) se fonde sur l’ADR.
 
-123
+125
 
 37
 
@@ -2678,7 +2668,7 @@ a.
 
 le barillet ne doit contenir que des munitions UN0328 CARTOUCHES A PROJECTILE INERTE POUR ARMES (CAN
 AV 20MM 92 CART EX 97), 1.2C ou UN0339 CARTOUCHES A PROJECTILE INERTE POUR ARMES (CAN AV
-20MM 92 CART MWK 92 ), 1.4C;
+20MM 92 CART MWK 92), 1.4C;
 
 b.
 
@@ -2731,9 +2721,11 @@ Procédures d’expédition
 Toute personne qui expédie des marchandises dangereuses est tenue de s’assurer que le transport sera effectué conformément aux
 prescriptions de la présente ordonnance, en particulier en ce qui concerne l’emballage, l’interdiction de chargement en commun,
 l’obligation d’emporter avec soi les consignes écrites et, le cas échéant, le document de transport.
-Signalisation et étiquetage
 
 5200
+
+Signalisation et étiquetage
+
 5201
 
 La signalisation et l’étiquetage ne sont pas exigés pour le transport de munitions dans leurs emballages d’origine conformément
@@ -2743,16 +2735,25 @@ aux sections 5.2.1 et 5.2.2 SDR/ADR.
 
 En dérogation aux dispositions de la SDR et de l’ADR, les marchandises de la classe 1 peuvent être identifiées dans l’armée par les
 étiquettes de danger suivantes:
-1.1B pour le groupe de compatibilité B des divisions 1.1, 1.2 et 1.4;
-1.1E pour les groupes de compatibilité C, D, E et G de la division 1.1;
-1.2E pour les groupes de compatibilité C, D, E et G des divisions 1.2 et 1.4, pour les groupes de compatibilité C et G de la
-division 1.3 ainsi que pour le groupe de compatibilité S de la division 1.4;
 
 40
+
+1.1B
+
+pour le groupe de compatibilité B des divisions 1.1, 1.2 et 1.4;
+
+1.1E
+
+pour les groupes de compatibilité C, D, E et G de la division 1.1;
 
 510.710
 
 Circulation militaire. O
+
+1.2E
+
+pour les groupes de compatibilité C, D, E et G des divisions 1.2 et 1.4, pour les groupes de compatibilité C et G de la
+division 1.3 ainsi que pour le groupe de compatibilité S de la division 1.4;
 
 1.2H
 
@@ -2778,7 +2779,7 @@ Prescriptions relatives à la construction des emballages et des citernes et aux
 Les prescriptions de la SDR et de l’ADR relatives à la construction et au contrôle des emballages, des grands récipients pour vrac
 (GRV), des grands emballages et des citernes sont applicables par analogie. Armasuisse est habilitée à procéder à l’agrément des
 emballages. Elle peut, en accord avec l’un des organismes d’évaluation de la conformité désignés à l’art. 15 de l’ordonnance du
-31 octobre 2012 sur les contenants de marchandises dangereuses124, autoriser des dérogations à la SDR et à l’ADR.
+31 octobre 2012 sur les contenants de marchandises dangereuses126, autoriser des dérogations à la SDR et à l’ADR.
 
 Partie 7
 
@@ -2796,10 +2797,8 @@ Interdictions de chargement en commun
 7201
 
 Les colis munis d’étiquettes de danger différentes ne doivent pas être chargés en commun dans le même véhicule ou conteneur à
-moins que le chargement en commun ne soit autorisé selon le tableau ci-après se fondant sur les étiquettes de danger dont ils sont
-munis.
 
-124
+126
 
 41
 
@@ -2809,6 +2808,8 @@ RS 930.111.4
 
 Organisation et administration militaires
 
+moins que le chargement en commun ne soit autorisé selon le tableau ci-après se fondant sur les étiquettes de danger dont ils sont
+munis.
 Classe 1
 Classe 1
 
@@ -2902,7 +2903,8 @@ S
 
 ●
 
-Chargement en commun autorisé
+Chargement en commun
+autorisé
 
 Classes 2 à 9
 LQ
@@ -3388,26 +3390,40 @@ des unités de transport EX/II et peuvent être engagés comme telles.
 
 50
 
-510.710
-
 Circulation militaire. O
 
 Partie 10
 10A
 
+510.710
+
 Tronçons routiers soumis à des restrictions
 Tronçons routiers à proximité d’eaux protégées
-Liste des tronçons routiers sur lesquels le transport de certaines marchandises dangereuses est interdit ou restreint (voir annexe 2,
-colonne 11).
-AG Baden/Dättwil, route communale «Täfernstrasse» (longueur env. 250 m);
-AG Frick–Oeschgen, route communale «Oeschgerstrasse» (longueur env. 600 m);
-AG Route cantonale 335, «Brunnenrainstrasse», tronçon compris entre «Berghof» (point 663) et le bâtiment du «Restaurant
-Waldegg»;
-AG Route cantonale 420, tronçon compris entre Mülligen, longueur 400 m, et Birmenstorf, longueur 500 m1;
-AG Reinach, route communale «Brüggelmoosstrasse» (longueur 400 m);
-AG Spreitenbach, route communale «Müslistrasse» (longueur 250 m);
 
-51
+Liste des tronçons routiers sur lesquels le transport de certaines marchandises dangereuses est interdit ou restreint (voir annexe 2, colonne 11).
+AG
+
+Baden/Dättwil, route communale «Täfernstrasse» (longueur env. 250 m);
+
+AG
+
+Frick–Oeschgen, route communale «Oeschgerstrasse» (longueur env. 600 m);
+
+AG
+
+Route cantonale 335, «Brunnenrainstrasse», tronçon compris entre «Berghof» (point 663) et le bâtiment du «Restaurant Waldegg»;
+
+AG
+
+Route cantonale 420, tronçon compris entre Mülligen, longueur 400 m, et Birmenstorf, longueur 500 m1;
+
+AG
+
+Reinach, route communale «Brüggelmoosstrasse» (longueur 400 m);
+
+AG
+
+Spreitenbach, route communale «Müslistrasse» (longueur 250 m);
 
 BE
 
@@ -3415,8 +3431,7 @@ Belp, pont sur la Gürbe – bifurcation Auhaus/Giessenhof (longueur 1,3 km);
 
 BE
 
-Route cantonale 1315, Gimmiz–Aarberg (longueur 3 km), y compris l’embranchement en direction de Kappelen (longueur
-env. 1 km);
+Route cantonale 1315, Gimmiz–Aarberg (longueur 3 km), y compris l’embranchement en direction de Kappelen (longueur env. 1 km);
 
 BE
 
@@ -3428,43 +3443,38 @@ Seedorf, route communale Räbhalen–bifurcation Holteren/Ruchwil (longueur 300 
 
 BL
 
-Itingen, «Sonnenbergweg/Weiermattweg» (tronçon compris entre le raccordement T2 et la limite de la commune de Sissach,
-longueur 750 m);
+Itingen, «Sonnenbergweg/Weiermattweg» (tronçon compris entre le raccordement T2 et la limite de la commune de Sissach, longueur
+750 m);
 
 BL
 
-Muttenz, «Rheinfelderstrasse» (tronçon compris entre l’embranchement «Auhafen» et le raccordement à Hagnau, longueur
-2,4 km);
+Muttenz, «Rheinfelderstrasse» (tronçon compris entre l’embranchement «Auhafen» et le raccordement à Hagnau, longueur 2,4 km);
 
 BL
 
 Sissach, «Grienmattweg» (tronçon compris entre le «Stebligerweg» et le «Icktenweg», longueur 800 m);
 
-Organisation et administration militaires
+BS
 
-52
+Bâle et Riehen, «Riehenstrasse»–«Äussere Baselstrasse» (tronçon compris entre la «Fasanenstrasse/Allmendstrasse» et la «Rauracherstrasse», longueur env. 1 km);
+
+BS
+
+Riehen, «Äussere Baselstrasse» (tronçon compris entre la «Rauracherstrasse» et la «Bäumlihofstrasse», longueur env. 200 m)1;
+
+BS
+
+Riehen, «Rauracherstrasse» (tronçon compris entre la «Äussere Baselstrasse» et la «Bäumlihofstrasse», longueur env. 200 m)1;
+
+51
+
+Organisation et administration militaires
 
 510.710
 
 BS
 
-Bâle et Riehen, «Riehenstrasse»–«Äussere Baselstrasse» (tronçon compris entre la «Fasanenstrasse/Allmendstrasse» et la
-«Rauracherstrasse», longueur env. 1 km);
-
-BS
-
-Riehen, «Äussere Baselstrasse» (tronçon compris entre la «Rauracherstrasse» et la «Bäumlihofstrasse», longueur env.
-200 m)1;
-
-BS
-
-Riehen, «Rauracherstrasse» (tronçon compris entre la «Äussere Baselstrasse» et la «Bäumlihofstrasse», longueur env.
-200 m)1;
-
-BS
-
-Riehen, «Weilstrasse» (tronçon compris entre la «Lörracherstrasse» et le poste de douane de la «Weilstrasse», longueur env.
-800 m);
+Riehen, «Weilstrasse» (tronçon compris entre la «Lörracherstrasse» et le poste de douane de la «Weilstrasse», longueur env. 800 m);
 
 GE
 
@@ -3518,18 +3528,29 @@ SO
 
 Granges, Granges–Romont, «route de Romont» (longueur 400 m);
 
-510.710
-
-Circulation militaire. O
-
 SG
 
 Route de jonction Valens–Vasön (longueur 2300 m);
 
-VD Route cantonale 26, Le Brassus–carrefour de Grand-Fuey (longueur 11 km)1;
-VD Route cantonale 289, Orny–Bavois, par Entreroches (longueur 2200 m);
+VD
+
+Route cantonale 26, Le Brassus–carrefour de Grand-Fuey (longueur 11 km)1;
+
+VD
+
+Route cantonale 289, Orny–Bavois, par Entreroches (longueur 2200 m);
+
 1
 2
+
+52
+
+Riverains autorisés
+Sur ces tronçons routiers, le transport de tels liquides est interdit uniquement s’il est effectué au moyen de véhicules-citernes.
+
+510.710
+
+Circulation militaire. O
 
 10B
 
@@ -3560,7 +3581,7 @@ RC Lugano
 RC Crissier
 RC Martigny–Aoste
 
-Seelisberg125
+Seelisberg127
 Saint-Gothard
 San Bernardino
 Giratoire de la gare de Frauenfeld
@@ -3571,13 +3592,10 @@ Grand Saint-Bernard
 
 a
 
-125
-126
+127
+128
 
 53
-
-Riverains autorisés
-Sur ces tronçons routiers, le transport de tels liquides est interdit uniquement s’il est effectué au moyen de véhicules-citernes.
 
 Catégorie de tunnel
 (1.9.5.2 ADR)
@@ -3592,7 +3610,7 @@ E
 E
 
 Les restrictions s’appliquent toute la journée le samedi, le dimanche et les jours fériés mentionnés à l’art. 91, al. 1, de l’O du 13 nov. 1962 sur
-les règles de la circulation routière126. Les autres jours, elles sont valables entre 17 h 00 et 07 h 00.
+les règles de la circulation routière128. Les autres jours, elles sont valables entre 17 h 00 et 07 h 00.
 
 A l’issue des travaux de réfection en cours au tunnel du Seelisberg (N2 Stans-Flüelen), le DDPS radie ce tunnel de la liste qui figure à l’annexe 1, partie 10B.
 RS 741.11
@@ -3601,7 +3619,7 @@ RS 741.11
 
 Organisation et administration militaires
 
-Annexe 2127
+Annexe 2129
 (art. 58)
 
 Liste des marchandises et quantités autorisées
@@ -3635,8 +3653,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -3709,7 +3726,7 @@ E
 E
 E
 
-127
+129
 
 54
 
@@ -3732,8 +3749,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -4014,8 +4030,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 (1)
@@ -4261,8 +4276,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -4509,8 +4523,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -4775,8 +4788,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -5049,8 +5061,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -5338,8 +5349,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 (1)
@@ -5589,8 +5599,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -5862,8 +5871,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -6117,8 +6125,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 (1)
@@ -6391,8 +6398,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -6639,8 +6645,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -6892,8 +6897,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -7418,8 +7422,7 @@ E
 
 68
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 510.710
@@ -7438,8 +7441,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 (1)
@@ -7697,8 +7699,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -7950,8 +7951,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -8203,8 +8203,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -8456,8 +8455,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -8710,8 +8708,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -8978,8 +8975,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -9250,8 +9246,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -9521,8 +9516,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 (1)
@@ -9777,8 +9771,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -10035,8 +10028,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -10288,8 +10280,7 @@ Classe
 Code de
 classification
 
-Etiquettes Limite libre Multi–
-de danger marchandise plicaisolée (kg)
+Etiquettes Limite libre Multide danger marchandise plicaisolée (kg)
 teur
 
 MEN par
@@ -10547,9 +10538,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -10654,8 +10643,8 @@ BUTANE
 DIOXYDE DE CARBONE
 DIFLUORO-1,1 ÉTHANE
 (GAZ RÉFRIGÉRANT R 152a)
-EXTINCTEURS contenant un gaz comprimé ou
-liquéfié
+EXTINCTEURS contenant un gaz comprimé
+ou liquéfié
 HÉLIUM COMPRIMÉ
 HYDROGÈNE COMPRIMÉ
 AZOTE COMPRIMÉ
@@ -10778,9 +10767,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -11055,9 +11042,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -11350,9 +11335,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -11624,9 +11607,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -11661,8 +11642,8 @@ illimité
 1950
 1950
 
-ALLUMETTES DE SÛRETÉ (à frottoir, en
-carnets ou pochettes)
+ALLUMETTES DE SÛRETÉ (à frottoir,
+en carnets ou pochettes)
 AÉROSOLS, asphyxiants
 AÉROSOLS, corrosifs
 
@@ -11739,7 +11720,7 @@ AÉROSOLS, toxiques, inflammables, corrosifs
 5TC
 2.2
 + 6.1
-8
++8
 5TF
 2.1
 + 6.1
@@ -11835,9 +11816,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -11920,8 +11899,8 @@ LIQUIDE INFLAMMABLE, N.S.A.
 3
 ACIDE NITRIQUE, à l’exclusion de l’acide
 8
-nitrique fumant rouge, contenant au moins 65 %
-mais au plus 70 % d’acide nitrique
+nitrique fumant rouge, contenant au moins
+65 % mais au plus 70 % d’acide nitrique
 
 1971
 1974
@@ -12041,9 +12020,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -12284,9 +12261,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -12344,6 +12319,8 @@ C1
 
 E
 
+CF1
+
 II
 
 2920
@@ -12354,9 +12331,9 @@ d’acide ou ÉLECTROLYTE ACIDE POUR
 ACCUMULATEURS
 ACCUMULATEURS électriques INVERSABLES 8
 REMPLIS D’ÉLECTROLYTE LIQUIDE
-HYDROGÉNOSULFATES EN SOLUTION
+HYDROGÉNOSULFATES EN
 8
-AQUEUSE
+SOLUTION AQUEUSE
 MATIÈRES RADIOACTIVES, QUANTITÉS
 7
 LIMITÉES EN COLIS EXCEPTÉ
@@ -12407,8 +12384,6 @@ III
 88
 
 3077
-
-CF1
 
 (9)
 
@@ -12508,9 +12483,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -12663,9 +12636,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 
@@ -12901,9 +12872,7 @@ teur
 
 Code de restriction Interdiction de
 en tunnels
-circuler à
-proximité d’eaux
-protégées
+circuler à proximité d’eaux protégées
 
 (1)
 

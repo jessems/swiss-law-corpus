@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Verordnung vom 11. Februar 2004 über den militärischen Strassenverkehr (VMSV)"
 short: "VMSV"
 lang: "de"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20160215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20160215-de-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20161001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.710
 
 (VMSV)
-vom 11. Februar 2004 (Stand am 15. Februar 2016)
+vom 11. Februar 2004 (Stand am 1. Oktober 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2, 8, 30 Absatz 4, 43, 55, 57, 106 des
@@ -343,8 +343,8 @@ Behörde zu richten.
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
-Fassung gemäss Anhang 4 Ziff. II 3 der Nationalstrassenverordnung vom 7. Nov.
-2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
+Fassung gemäss Anhang 4 Ziff. II 3 der Nationalstrassenverordnung vom
+7. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5957).
 
 Militärischer Strassenverkehr. V
 
@@ -1579,10 +1579,11 @@ Alkohol- und Betäubungsmittelkonsum
 
 dienst oder für die ausserdienstlichen militärischen Tätigkeiten ein Motorfahrzeug
 führen muss, darf ab sechs Stunden vor Antritt der Fahrt keinen Alkohol trinken.90
-2 Er oder sie darf kein Motorfahrzeug führen, wenn er oder sie eine Blutalkohol-
+2 Er oder sie darf kein Motorfahrzeug führen, wenn er oder sie eine Atemalkohol-
 
-konzentration von 0,10 Promille oder mehr aufweist oder eine Alkoholmenge im
-Körper hat, die zu einer solchen Blutalkoholkonzentration führt.
+konzentration von 0,05 mg/l oder mehr oder eine Blutalkoholkonzentration von
+0,10 Promille oder mehr aufweist oder eine Alkoholmenge im Körper hat, die zu
+einer solchen Blutalkoholkonzentration führt.91
 3 Die Fahrunfähigkeit gilt in jedem Fall als erwiesen, wenn Betäubungsmittel
 
 konsumiert wurden.
@@ -1590,22 +1591,22 @@ konsumiert wurden.
 
 beeinträchtigen können, muss der Fahrzeugführer oder die Fahrzeugführerin dies
 dem Truppenarzt oder der Truppenärztin unverzüglich melden und den Vorgesetzten oder die Vorgesetzte über eine Einschränkung der Fahrfähigkeit informieren. In diesem Fall darf er oder sie als Fahrer oder Fahrerin nicht eingesetzt werden.
-Art. 63a91
+Art. 63a92
 
 Verfahren
 
-Für die Feststellung der Missachtung des Alkoholverbotes gelten für die zuständigen militärischen Behörden die Vorgaben der zivilen Strassenverkehrsgesetzgebung. Vorbehalten bleiben die Artikel 63b und 63c.
-Art. 63b92
+1 Für die Feststellung der Missachtung des Alkoholverbotes gelten für die zustän-
 
-Anerkennung des Ergebnisses der Atem-Alkoholprobe
+digen militärischen Behörden die Vorgaben der zivilen Strassenverkehrsgesetzgebung.
+2 Wird die Atemalkoholprobe mit einem Testgerät nach Artikel 11 Strassenver-
 
-Die Missachtung des Alkoholverbotes gilt als festgestellt, wenn der tiefere Wert
-der beiden Atem-Alkoholmessungen einer Blutalkoholkonzentration von 0,10
-88
+kehrsabgabeverordnung vom 28. März 200793 durchgeführt, gilt die Missachtung
+des Alkoholverbotes als festgestellt, wenn der tiefere Wert der beiden Atemalko88
 89
 90
 91
 92
+93
 
 22
 
@@ -1615,23 +1616,20 @@ Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
+Fassung gemäss Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016
+(AS 2015 2585).
 Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Fassung gemäss
-Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1801).
-Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5653).
+Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+SR 741.013
 
 Militärischer Strassenverkehr. V
 
 510.710
 
-Promille und mehr, aber weniger als 0,80 entspricht und der Fahrzeugführer oder
-die Fahrzeugführerin diesen Wert anerkennt.
-Art. 63c93
-
-Blutuntersuchung
-
-Eine Blutuntersuchung ist anzuordnen, wenn der tiefere Wert der beiden AtemAlkoholmessungen einer Blutalkoholkonzentration von 0,10 Promille und mehr,
-aber weniger als 0,80 entspricht und der Fahrzeugführer oder die Fahrzeugführerin das Ergebnis der Messungen nicht anerkennt.
+holmessungen einer Atemalkoholkonzentration von 0,05 oder mehr, aber weniger
+als 0,40 mg/l entspricht und der Fahrzeugführer oder die Fahrzeugführerin diesen
+Wert unterschriftlich anerkennt.
+Art. 63b und 63c94
 
 2. Abschnitt: Verkehrsregeln
 Art. 64
@@ -1645,7 +1643,7 @@ diese Verordnung keine Ausnahmen oder Ergänzungen vorsieht.
 
 werden, wenn militärische Bedürfnisse es erfordern und die nötigen Sicherheitsmassnahmen sowie Vorkehrungen im Interesse des übrigen Verkehrs getroffen
 worden sind. Dies ist jedoch ausgeschlossen auf Autostrassen und Autobahnen.
-Art. 6594
+Art. 6595
 
 Höchstgeschwindigkeiten
 
@@ -1674,30 +1672,28 @@ Autobahnen und Autostrassen
 1 Nur mit einer Bewilligung des SVSAA dürfen auf Autostrassen und Autobahnen
 
 verkehren:
+a.
 
-93
 94
+95
 
-Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5653).
+Verbände von mehr als 30 Motorwagen sowie Teile von Verbänden, die
+sich innerhalb einer Stunde folgen und zusammen mehr als 30 Motorwagen umfassen;
+
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008 (AS 2008 5653). Aufgehoben durch
+Ziff. II der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2016 (AS 2015 2585).
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 
 23
 
 510.710
+b.
 
 Militärische Organisation und Verwaltung
 
-a.
-
-Verbände von mehr als 30 Motorwagen sowie Teile von Verbänden, die
-sich innerhalb einer Stunde folgen und zusammen mehr als 30 Motorwagen umfassen;
-
-b.
-
 gepanzerte Radfahrzeuge, Ausnahmefahrzeuge und Ausnahmetransporte,
-welche die Masse und Gewichte nach Artikel 54 überschreiten.95
+welche die Masse und Gewichte nach Artikel 54 überschreiten.96
 
 2 Gefechtsübungen,
 
@@ -1723,7 +1719,7 @@ Art. 68
 
 Beleuchtung
 
-1 Militärmotorfahrzeuge verkehren tagsüber mit Abblend- oder Tagfahrlicht.96
+1 Militärmotorfahrzeuge verkehren tagsüber mit Abblend- oder Tagfahrlicht.97
 2 Militärfahrzeuge
 
 dürfen nachts ohne Licht nur dort fahren, wo kein ziviler
@@ -1739,8 +1735,8 @@ Signalisation und Plantons sicherzustellen, dass keine zivilen Fahrzeuge oder
 Personen Zutritt haben. Für in die Übung einbezogene Truppen zu Fuss sind
 entsprechende Sperrzonen auszuscheiden, sofern sie selber über keine Restlichtverstärkbrillen verfügen.
 
-95
 96
+97
 
 24
 
@@ -1751,7 +1747,7 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 
 Militärischer Strassenverkehr. V
 
-Art. 7097
+Art. 7098
 
 510.710
 
@@ -1763,7 +1759,7 @@ tragen.
 2 Von dieser Pflicht ausgenommen sind der Kommandant und der Rückwärtsbe-
 
 obachter von gepanzerten Raupenfahrzeugen.
-Art. 70a98
+Art. 70a99
 
 Helm und Schutzausrüstung
 
@@ -1811,8 +1807,8 @@ muss der Verkehr gemäss Artikel 9 geregelt werden.
 mindestens mit einer retroreflektierenden Leuchtweste und zwei reflektierenden
 Beinstulpen, Verkehrsregelungsorgane zusätzlich mit weissen Handschuhen mit
 Manschetten oder Armstulpen und nachts mit Stablampen ausgerüstet sein.
-97
 98
+99
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
@@ -1920,13 +1916,13 @@ Institut zur Analyse zugestellt wird.
 Sicherstellen von Beweismitteln; Beizug von Polizei und Militärjustiz
 Art. 79
 
-Datenaufzeichnungsgerät; Fahrtschreiber99
+Datenaufzeichnungsgerät; Fahrtschreiber100
 
 1 Bei
 
 jedem meldepflichtigen Verkehrsunfall muss, falls vorhanden, vor der
 Fahrzeugbergung oder -verschiebung der Datenträger oder das Einlageblatt des
-Fahrtschreibers auf der Unfallstelle ausgebaut bzw. sichergestellt werden.100
+Fahrtschreibers auf der Unfallstelle ausgebaut bzw. sichergestellt werden.101
 
 2 Für die Auswertung sind diese unverzüglich an das Schadenzentrum VBS zu
 
@@ -1934,7 +1930,7 @@ senden.
 3 Die Truppe ist verantwortlich, dass vor der Weiterverwendung des Fahrzeuges,
 
 spätestens jedoch nach 48 Stunden, ein neuer Datenträger eingebaut wird.
-Art. 80101
+Art. 80102
 
 Beizug des militärischen Untersuchungsrichters
 oder der militärischen Untersuchungsrichterin und der Polizei
@@ -1951,13 +1947,13 @@ b.
 die Schadensumme 50 000 Franken übersteigt.
 
 2 Die militärische oder die zivile Polizei ist beizuziehen, wenn:
-99
+100
 
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
-100 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+101 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
-101 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+102 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 
 27
@@ -1978,7 +1974,7 @@ c.
 
 der Sachverhalt unklar oder bestritten ist.
 
-2. Abschnitt:102 Schadenregulierung
+2. Abschnitt:103 Schadenregulierung
 Art. 81
 1 Die Schadenregulierung erfolgt durch das Schadenzentrum VBS. Bei der bewil-
 
@@ -1998,7 +1994,7 @@ Art. 82
 Aufgehoben
 
 3. Abschnitt: Meldewesen und Instandsetzung
-Art. 83103
+Art. 83104
 
 Unfall- und Schadenmeldungen
 
@@ -2033,11 +2029,11 @@ ein Schaden durch Dritte verursacht worden ist.
 leitet die Meldung mit dem Formular «Unfallmeldung/Schadenanzeige»
 innert fünf Tagen weiter:
 
-102
+103
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
-103 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+104 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
 
 28
@@ -2064,7 +2060,7 @@ an die Militärversicherung, wenn Angehörige der Armee verletzt oder getötet w
 
 oder die Fahrzeugführerin zudem die eigene Motorfahrzeugversicherung zu
 informieren.
-Art. 84104
+Art. 84105
 Art. 85
 
 Schwere Unfälle; Benachrichtigung der Angehörigen
@@ -2079,8 +2075,8 @@ Formular umgehend zu bestätigen.
 
 unverzügliche Benachrichtigung der Angehörigen von verletzten oder getöteten
 Militärpersonen verantwortlich.
-Art. 86105
-Art. 87106
+Art. 86106
+Art. 87107
 
 Instandsetzung
 
@@ -2089,7 +2085,7 @@ von 14 Tagen repariert werden. Vorbehalten bleiben anderslautende Weisungen
 der Untersuchungsorgane, des SVSAA oder des Schadenzentrums VBS.
 
 9. Kapitel: Schlussbestimmungen
-Art. 88107
+Art. 88108
 
 Vollzug, Durchführung dieser Verordnung
 
@@ -2098,15 +2094,15 @@ Vollzug, Durchführung dieser Verordnung
 Wirken sich diese auf den zivilen Verkehr aus, so ist die Zustimmung des ASTRA
 einzuholen.
 
-104
+105
 
 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1801).
-105 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
+106 Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 (AS 2013 1801).
-106 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+107 Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1801).
-107 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+108 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
 
 29
@@ -2122,20 +2118,20 @@ Art. 89
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. August 1994108 über den militärischen Strassenverkehr
+Die Verordnung vom 17. August 1994109 über den militärischen Strassenverkehr
 (VMSV) wird aufgehoben.
 Art. 90
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…109
+…110
 Art. 91
 
 Übergangsbestimmungen
 
 1 Der militärische eosinrote Führerausweis behält seine Gültigkeit.
-2–4 …110
+2–4 …111
 5 Vor dem 1. Januar 1995 im Verkehr gesetzte Militäranhänger werden nicht mit
 einem Unterlegkeil ausgerüstet.
 6 Militärfahrzeuge, die vor dem 1. Juli 1983 erstmals zum Verkehr zugelassen
@@ -2147,7 +2143,7 @@ Zulassungen behalten ihre Gültigkeit.
 nicht mitgeführt werden, sofern die zulässigen Zugfahrzeuge und die erlaubte
 Höchstgeschwindigkeit auf einer Tafel am Anhänger vermerkt sind. Der Ausweis
 wird bei der Abgabestelle des Anhängers hinterlegt.
-Art. 91a111
+Art. 91a112
 
 Übergangsbestimmungen zur Änderung vom 12. November 2008
 
@@ -2160,21 +2156,21 @@ Datenaufzeichnungsgerät oder Fahrtschreiber auszurüsten.
 2 Militärfahrzeuge, die vor dem 1. Januar 2000 in Verkehr gesetzt wurden, benöti-
 
 gen für Gefahrguttransporte im Stückgutverkehr keine Zulassungsbescheinigung
-gemäss ADR112.
-3 …113
+gemäss ADR113.
+3 …114
 
-108
 109
 110
+111
 
 [AS 1994 2211, 1996 158, 1997 2779 Ziff. II 29, 1998 1796 Art. 1 Ziff. 1]
 Die Änderungen können unter AS 2004 945 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 12. Nov. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 5653).
-111 Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+112 Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5653).
-112 SR 0.741.621
-113 Aufgehoben durch Ziff. I der V vom 27. Mai 2015, mit Wirkung seit 1. Juli 2015
+113 SR 0.741.621
+114 Aufgehoben durch Ziff. I der V vom 27. Mai 2015, mit Wirkung seit 1. Juli 2015
 (AS 2015 1695).
 
 30
@@ -2187,24 +2183,24 @@ Militärischer Strassenverkehr. V
 
 vor dem 1. März 2006 in Verkehr gesetzt wurden und mit quer zur Fahrtrichtung
 angeordneten Sitzbänken ausgerüstet sind, müssen nicht mit Beckengurten nachgerüstet werden.
-Art. 91b114
+Art. 91b115
 
 Übergangsbestimmung zur Änderung vom 27. Mai 2015
 
 Sofern nicht anders im Fahrzeugausweis spezifiziert, können Militärfahrzeuge mit
 Kompressionszündung über 3,5 Tonnen Gesamtgewicht, Wechselaufbauanhänger
-9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger der Typen 85 und 87 allesamt mit Plane bis 31. Dezember 2022 als EX/IIBeförderungseinheiten gemäss ADR115 verwendet werden.
+9,6 Tonnen zweiachsig Lanz+Marti mit C625-Aufbau sowie Sachentransportanhänger der Typen 85 und 87 allesamt mit Plane bis 31. Dezember 2022 als EX/IIBeförderungseinheiten gemäss ADR116 verwendet werden.
 Art. 92
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2004 in Kraft.
 
-114
+115
 
 Eingefügt durch Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1695).
-115 SR 0.741.621
+116 SR 0.741.621
 
 31
 
@@ -2212,7 +2208,7 @@ Eingefügt durch Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015
 
 Militärische Organisation und Verwaltung
 
-Anhang 1116
+Anhang 1117
 (Art. 41 Abs. 2 und 58)
 
 Vorschriften für die Beförderung gefährlicher Güter
@@ -2225,7 +2221,7 @@ Geltungsbereich und Anwendbarkeit
 1101
 
 Die Klassifizierung und die Beförderung gefährlicher Güter richten sich grundsätzlich nach der Verordnung vom 29. November
-2002117 über die Beförderung gefährlicher Güter auf der Strasse (SDR).
+2002118 über die Beförderung gefährlicher Güter auf der Strasse (SDR).
 
 1102
 
@@ -2233,15 +2229,15 @@ Die Anhänge 1 und 2 der vorliegenden Verordnung gelten für:
 
 1103
 
-116
 117
 118
+119
 
 32
 
 a.
 
-die Truppe im Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR118 als Absenderin, Beförderin, Empfängerin, Verladerin, Verpackerin oder Entladerin von gefährlichen Gütern beteiligt ist;
+die Truppe im Militärdienst, wenn diese im Sinne von Kapitel 1.4 ADR119 als Absenderin, Beförderin, Empfängerin, Verladerin, Verpackerin oder Entladerin von gefährlichen Gütern beteiligt ist;
 
 b.
 
@@ -2279,7 +2275,7 @@ wenn gefährliche Güter befördert werden, die in Anhang 2 nicht aufgeführt si
 
 e.
 
-für den Verkehr mit Abfällen, namentlich Sonder- und anderen kontrollpflichtigen Abfällen, zu zivilen Entsorgungsunternehmen im Sinne der Verordnung vom 22. Juni 2005119 über den Verkehr mit Abfällen.
+für den Verkehr mit Abfällen, namentlich Sonder- und anderen kontrollpflichtigen Abfällen, zu zivilen Entsorgungsunternehmen im Sinne der Verordnung vom 22. Juni 2005120 über den Verkehr mit Abfällen.
 
 1104
 
@@ -2304,7 +2300,7 @@ Freistellungen in Zusammenhang mit der Art der Beförderungsdurchführung
 
 Die Vorschriften der Anhänge 1 und 2 gelten nicht für:
 
-119
+120
 
 33
 
@@ -2423,7 +2419,7 @@ Beförderungseinschränkungen durch die zuständigen Behörden
 
 1601
 
-Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und Anhang 2 Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 1979120; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen
+Fahrzeuge, die gefährliche Güter über der Freigrenze befördern, dürfen in den mit dem Signal «Tunnel» (Art. 45 Abs. 3 und Anhang 2 Ziff. 4.07 der Signalisationsverordnung vom 5. Sept. 1979121; SSV) bezeichneten Tunnels nur auf dem rechten Fahrstreifen
 verkehren.
 
 1602
@@ -2440,7 +2436,7 @@ Tunnels kann das SVSAA in begründeten Ausnahmefällen und im Einvernehmen mit d
 Einzelbewilligung für die Beförderung gefährlicher Güter erteilen. Dabei können besondere betriebliche Massnahmen angeordnet
 werden (u.a. Durchfahrt während bestimmten Uhrzeiten, Durchfahrt in Konvois mit Begleitfahrzeugen oder Verwendung besonderer Warnvorrichtungen).
 
-120
+121
 
 35
 
@@ -2457,7 +2453,7 @@ Beförderung von radioaktiven Stoffen
 1701
 
 Armeematerial mit radioaktiven Stoffen, welches gemäss SDR/ADR als freigestelltes Versandstück befördert werden kann, und
-Gegenstände, die nach Artikel 128 der Strahlenschutzverordnung vom 22. Juni 1994121 vom Bundesamt für Gesundheit (BAG)
+Gegenstände, die nach Artikel 128 der Strahlenschutzverordnung vom 22. Juni 1994122 vom Bundesamt für Gesundheit (BAG)
 zugelassen sind, unterliegen nicht den Transportvorschriften nach SDR/ADR, Klasse 7.
 
 1702
@@ -2477,7 +2473,7 @@ Behörde, die das Visum bzw. die Bewilligung erteilt
 Strassenverkehrs- und Schifffahrtsamt der Armee (SVSAA)
 CH-3003 Bern
 
-121
+122
 
 36
 
@@ -2548,15 +2544,14 @@ c.
 
 Zum Transport sind die Entleerungsstutzen mit Gummikappen oder mittels Verschlusseinrichtungen dicht verschlossen.
 
-d.
-
-Die Tanks sind in stapelbaren Transportrahmen oder -umschliessungen so befestigt, dass sie sich unter normalen Beförde-
-
 Militärische Organisation und Verwaltung
 
 510.710
 
-rungsbedingungen nicht lösen oder bewegen können.
+d.
+
+Die Tanks sind in stapelbaren Transportrahmen oder -umschliessungen so befestigt, dass sie sich unter normalen Beförderungsbedingungen nicht lösen oder bewegen können.
+
 e.
 
 Die Tanks werden mit dicht verschlossenen Tanköffnungen oder, sofern dies möglich ist, in gedeckten Fahrzeugen oder in
@@ -2679,13 +2674,13 @@ Teil 6
 Bau- und Prüfvorschriften für Verpackungen und Tanks
 6100
 
-122
+123
 
 40
 
 Die Bau- und Prüfvorschriften der SDR und des ADR für Verpackungen, Grosspackmittel (IBC), Grossverpackungen und Tanks
 gelten sinngemäss. Die armasuisse ist ermächtigt, Verpackungen zu prüfen. Sie kann mit Zustimmung einer nach Artikel 15 der
-Gefahrgutumschliessungsverordnung vom 31. Oktober 2012122 bezeichneten Konformitätsbewertungsstelle Ausnahmen von der
+Gefahrgutumschliessungsverordnung vom 31. Oktober 2012123 bezeichneten Konformitätsbewertungsstelle Ausnahmen von der
 SDR und vom ADR bewilligen.
 
 SR 930.111.4
@@ -3268,9 +3263,7 @@ Sofern nicht anders im Fahrzeugausweis spezifiziert, gelten Militärmotorfahrzeu
 
 Teil 10
 Strassenstrecken mit Beförderungseinschränkungen
-10A
-
-Strassenstrecken in der Nähe geschützter Gewässer
+10A Strassenstrecken in der Nähe geschützter Gewässer
 Liste der Strassenstrecken, auf denen die Beförderung bestimmter gefährlicher Güter verboten oder eingeschränkt ist (Anhang 2
 Spalte 11).
 AG
@@ -3283,7 +3276,6 @@ AG
 Kantonsstrasse 420, Strecke zwischen Mülligen, Länge 400 m und Birmenstorf, Länge 500 m1;
 AG
 Reinach, «Brüggelmoosstrasse» (Länge 400 m);
-
 49
 
 Militärische Organisation und Verwaltung
@@ -3386,7 +3378,7 @@ KS Lugano
 KS Crissier
 KS Martigny–Aosta
 
-Seelisberg123
+Seelisberg124
 St. Gotthard
 San Bernardino
 Kreisel Bahnhof Frauenfeld
@@ -3397,7 +3389,7 @@ Grosser St. Bernhard
 
 a
 
-123
+124
 
 Kantonsstrasse 2233, Strasse südlich von Boveresse bis nördlich von Môtiers, Bahnhofplatz (Länge 950 m)1;
 Grenchen, Grenchen–Romont, «Romontstrasse» (Länge 400 m);
@@ -3417,7 +3409,7 @@ E
 E
 E
 
-Die Beschränkungen gelten an Samstagen, Sonntagen und an den in Art. 91 Abs. 1 der Verkehrsregelnverordnung vom 13. Nov. 1962124
+Die Beschränkungen gelten an Samstagen, Sonntagen und an den in Art. 91 Abs. 1 der Verkehrsregelnverordnung vom 13. Nov. 1962125
 erwähnten Feiertagen ganztags. An den übrigen Tagen gelten sie von 17:00 Uhr bis 07:00 Uhr.
 
 Das VBS streicht den Seelisbergtunnel (N2 Stans–Flüelen) nach Abschluss der gegenwärtigen Sanierungsarbeiten aus der Liste in Anhang 1 Teil 10B
@@ -3427,7 +3419,7 @@ Das VBS streicht den Seelisbergtunnel (N2 Stans–Flüelen) nach Abschluss der g
 
 Militärische Organisation und Verwaltung
 
-Anhang 2125
+Anhang 2126
 (Art. 58)
 
 Liste der zugelassenen Güter und Mengen
@@ -3536,8 +3528,8 @@ E
 E
 E
 
-124
 125
+126
 
 52
 
