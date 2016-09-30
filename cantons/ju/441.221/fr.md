@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "441.221"
 title: "Ordonnance concernant les bibliothèques et la promotion de la lecture publique"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/46788/fr"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/46790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8794"
 format: "pdf"
 ---
@@ -17,11 +17,11 @@ publique
 du 27 octobre 1987
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 18 et 19 de la loi du 9 novembre 1978 sur l'école primaire 1),
+vu l'article 64 de la loi du 20 décembre 1990 sur l'école obligatoire1),
 vu les articles 2, 4, 7, 10, alinéa 2, 11 et suivants de la loi du 9 novembre
 1978 sur l'encouragement des activités culturelles2),
-vu les articles 74, lettre e, et 76, lettre e, du décret d'organisation du
-Gouvernement et de l'administration cantonale du 25 octobre 1990 16),17)
+vu l'article 42, lettre e, du décret d'organisation du Gouvernement et de
+l'administration cantonale du 27 avril 201616),26)
 arrête :
 
 CHAPITRE PREMIER : Généralités
@@ -31,14 +31,19 @@ Article premier L'Etat mène, avec la collaboration des autres collectivités
 publiques et des institutions culturelles, une politique concertée de promotion
 de la lecture publique.
 
+Terminologie
+
+Art. 1a28) Les termes utilisés dans la présente ordonnance pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
+
 Tâches de l'Etat
-a) activités de
+a) Activités de
 l'Etat
 
 Art. 2 L'Etat peut prendre à sa charge les tâches de promotion de la lecture
 publique que commande l'intérêt public.
 
-b) encouragement de l'Etat
+b) Encouragement de l'Etat
 
 Art. 3 L'Etat encourage les initiatives et les efforts des autres collectivités et
 des institutions d'utilité publique en matière de bibliothèque et de lecture.
@@ -52,17 +57,17 @@ a) établissement d'un réseau de bibliothèques dans le Canton;
 b) soutien de la Bibliothèque cantonale jurassienne;
 c) développement de bibliothèques spécialisées dans les établissements et
 institutions que la législation place sous l'autorité immédiate de l'Etat;
-d) conclusion d'accords ou de conventions avec des cantons ou institutions
-de manière à étendre et à diversifier l'offre en matière de lecture.
 
 1
 
 441.221
-
+d) conclusion d'accords ou de conventions avec des cantons ou institutions
+de manière à étendre et à diversifier l'offre en matière de lecture.
 Organisation
 
-Art. 518) La politique de promotion de la lecture publique est confiée au
-Département de la Formation, de la Culture et des Sports (dénommé ciaprès : "Département").
+Art. 518)27) La politique de promotion de la lecture publique est confiée au
+département auquel est rattaché l'Office de la culture (dénommé ci-après :
+"Département").
 
 Tâches du
 Département
@@ -80,10 +85,12 @@ communes et dans des établissements tels que les hôpitaux, les homes,
 les prisons, etc.;
 d) harmonisation des techniques bibliothéconomiques;
 e) …13).
-Coordination
+Commission des
+bibliothèques
+a) Tâches
 
-Art. 74) 1 Le Gouvernement nomme une commission de coordination dont les
-tâches sont les suivantes :
+Art. 74)27) 1 Le Gouvernement nomme une commission des bibliothèques
+dont les tâches sont les suivantes :
  elle soumet aux autorités cantonales et communales des stratégies visant à
 développer le secteur des bibliothèques et à promouvoir la lecture dans le
 canton du Jura;
@@ -98,39 +105,60 @@ faveur de la lecture;
 la recherche fondamentale en matière de lecture et de documentation;
  elle aide la Bibliothèque cantonale à remplir sa mission de centre de service
 et d'information à l'égard des autres bibliothèques et centres documentaires;
- elle est renseignée et consultée sur toutes les questions relatives à la lecture
-publique et à la diffusion de l'information.
-2 La commission de coordination est composée de neuf membres; elle est
-
-représentative des bibliothèques et de leurs usagers.
+elle la soutient dans ses missions de base, dans son développement et dans
+son évolution;
+ elle élabore le règlement de la Bibliothèque cantonale qui est soumis au
+Département pour approbation;
+ elle adresse au Département ses propositions relatives à l'organisation, à la
+gestion et au développement de la Bibliothèque cantonale jurassienne;
 
 2
 
 441.221
+ elle est renseignée et consultée sur toutes les questions relatives à la lecture
+publique et à la diffusion de l'information.
+2
 
-3 En font partie d'office :
+La commission des bibliothèques présente annuellement un bilan et une
+feuille de route au chef de l'Office de la culture.
+b) Composition
 
-a)10) pour l'Office de la culture, le bibliothécaire cantonal, qui en assume la
-vice-présidence;
-b)
-un représentant du Service de l'information et de la communication;
-c)
-un représentant du Service de l'enseignement de la préscolarité et de la
-scolarité obligatoire;
-d)
-un représentant du Centre jurassien d'enseignement et de formation.
-Les autres membres sont choisis parmi les responsables, les professionnels
-et les usagers des bibliothèques.18)
-4
+Art. 7a28) 1 La commission des bibliothèques est composée de huit membres.
+2
 
-A l'exception des membres d'office, les membres de la commission sont
-désignés pour la législature et rééligibles deux fois consécutivement. Le
-Gouvernement peut renommer des membres plus de deux fois pour des
-motifs justifiés.20)24)
-4bis Sous réserve de l'alinéa 3, lettre a, ci-dessus, la commission se constitue
+Les membres sont nommés par le Gouvernement pour la durée de la
+législature. En font partie :
+a) pour l'Office de la culture, le bibliothécaire cantonal, qui en assume la
+présidence;
+b) un représentant du Service de l'enseignement;
+c) un représentant du Centre jurassien d'enseignement et de formation;
+d) le responsable de la Bibliothèque municipale de Delémont;
+e) le responsable de la Bibliothèque municipale de Porrentruy;
+f) un représentant des bibliothèques communales et scolaires;
+g) le responsable du Bibliobus de l'Université populaire jurassienne;
+h) le responsable des médiathèques de la HEP-BEJUNE.
+3 Les membres sont soumis au secret de fonction au sens de l'article 25 de la
 
-elle-même.11)
-5 La Bibliothèque cantonale assume le secrétariat de la commission.
+loi du 22 septembre 2010 sur le personnel de l'Etat30).
+4 La Bibliothèque cantonale assume le secrétariat de la commission.
+
+c) Fonctionnement
+
+Art. 7b28) 1 La commission se réunit aussi souvent que nécessaire, mais au
+moins une fois par année.
+2 Les frais de fonctionnement de la commission sont imputés au budget et aux
+
+comptes de l'Office de la culture.
+3
+
+Au surplus, les dispositions relatives aux commissions cantonales
+s'appliquent à la commission, notamment l'ordonnance du 11 novembre 1980
+concernant la durée des mandats et les indemnités journalières et de
+déplacement des membres de commissions cantonales31).
+
+3
+
+441.221
 
 CHAPITRE II : Activités spécifiques à l'Etat en matière de bibliothèques
 et de lecture publique
@@ -155,11 +183,6 @@ mémoire du patrimoine intellectuel jurassien.
 des ressources documentaires et des instruments de travail intéressant tous
 les domaines de l'activité humaine pour encourager l'information, la formation
 et la recherche.
-
-3
-
-441.221
-
 3 Bibliothèque patrimoniale, elle recueille, conserve et met en valeur toutes les
 
 publications, sous quelque forme qu'elles se présentent, intéressant le Jura et
@@ -181,11 +204,15 @@ Art. 1014) 1 La Bibliothèque cantonale jurassienne est intégrée, en qualité 
 membre fondateur, au Réseau des bibliothèques neuchâteloises et
 jurassiennes (ci-après : "RBNJ"). Son directeur siège au sein du Comité de
 direction du réseau.
+
+4
+
+441.221
+
 2
 
 La Bibliothèque cantonale jurassienne est membre du Réseau des
-bibliothèques de Suisse occidentale (ci-après : "RERO"). Son directeur siège
-au Conseil des directeurs des grandes bibliothèques romandes (CDROM).
+bibliothèques de Suisse occidentale (ci-après : "RERO").27)
 3
 
 La Bibliothèque cantonale jurassienne peut, avec l'accord
@@ -211,44 +238,11 @@ catalogue des réseaux RBNJ et RERO.
 
 coordonne et assume le suivi des unités documentaires qui existent
 dans les services de l'administration.
-
-4
-
-441.221
 4
 
 Elle est prestataire de services et d'informations à l'égard des autres
 bibliothèques et centres documentaires actifs dans le canton.
-Commission
-a) tâches
-
-Art. 13 Le Gouvernement nomme une commission de la Bibliothèque
-cantonale jurassienne dont les tâches sont les suivantes :
-a)14) elle propose au Département les moyens susceptibles de remplir les
-missions qui lui sont dévolues par l'article 9;
-b)14) elle fait des propositions au Gouvernement relatives à l'organisation, à
-la gestion et au développement de la Bibliothèque cantonale
-jurassienne;
-c)
-elle élabore un règlement, soumis à l'approbation du Département.
-
-b) composition
-
-Art. 14 1 La commission de la Bibliothèque cantonale jurassienne se
-compose de neuf membres.
-2 En font partie d'office :
-
-a) le chef de l'Office de la culture12), qui en assume la présidence;
-b) deux représentants de la Ville de Porrentruy, proposés par le Conseil
-municipal;
-c) deux représentants de la Société jurassienne d'Emulation, proposés par le
-Comité directeur.
-3 A l'exception du président, les membres de la commission sont désignés
-
-pour une période législative et sont rééligibles deux fois consécutivement.14)
-4 Le bibliothécaire cantonal assume le secrétariat de la commission. Il a voix
-
-consultative.14)
+Art. 13 et 1429)
 SECTION 2 : Bibliothèques placées sous l'autorité immédiate de l'Etat
 Missions
 
@@ -267,7 +261,7 @@ d'ouvrages pour l'ensemble des services administratifs.
 
 441.221
 
-c) harmonisation;
+Harmonisation;
 accès
 
 Art. 1618) 1 Les techniques bibliothéconomiques appliquées dans l'ensemble
@@ -279,7 +273,7 @@ Bibliothèque des
 écoles
 moyennes
 supérieures
-a) principe
+a) Principe
 
 Art. 17 1 Chacune des écoles moyennes supérieures dispose d'une
 bibliothèque réunissant l'ensemble des ouvrages destinés aux enseignants et
@@ -288,7 +282,7 @@ aux élèves.
 
 Dans certains cas, des établissements voisins peuvent s'unir pour ne
 constituer qu'une seule bibliothèque.
-b) gestion
+b) Gestion
 
 Art. 18 La gestion de la bibliothèque d'une école moyenne supérieure est
 assumée par un bibliothécaire dont le statut, la durée du travail et le cahier
@@ -306,8 +300,9 @@ Lectures suivies
 
 Art. 20 1 La pratique dite des "lectures suivies" est encouragée dans toutes
 les classes de la scolarité obligatoire.
-2 Le Département conclut des accords assurant aux écoles jurassiennes la
+2 Le Département conclut des accords assurant aux écoles
 
+jurassiennes la
 libre mise à disposition de services de lectures suivies organisés dans
 d'autres cantons.
 3
@@ -544,10 +539,10 @@ Le chancelier : Joseph Boinay
 
 1)
 
-Voir actuellement art. 64 de la loi scolaire du 20 décembre 1990, en vigueur depuis le 1er
-août 1991 (RSJU 410.11)
-2) RSJU 443.1
-3) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+RSJU 410.11
+RSJU 443.1
+3) Nouvelle dénomination selon le décret d'organisation du
+Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111)
 4) Nouvelle teneur selon le ch. I de l'ordonnance du 5 octobre 1999, en vigueur depuis le 1 er
@@ -583,9 +578,21 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 23) RSJU 621
 24) Nouvelle teneur selon le ch. I de l'ordonnance du 26 janvier 2016, en vigueur depuis le
 1er janvier 2016
-25) Nouvelle dénomination selon l'article 68, lettre a, du décret d’organisation du
-Gouvernement et de l’administration cantonale, en vigueur depuis le 1er août 2012 (RSJU
+25) Nouvelle dénomination selon l'article 68, lettre a, du décret d’organisation
+du
+Gouvernement et de l’administration cantonale, en vigueur depuis le 1 er août 2012 (RSJU
 172.111)
+26) Nouvelle teneur du préambule selon le ch. I de l'ordonnance du 23 août 2016, en vigueur
+depuis le 1er octobre 2016
+27) Nouvelle teneur selon le ch. I de l'ordonnance du 23 août 2016, en vigueur depuis le
+1er octobre 2016
+28) Introduit par le ch. I de l'ordonnance du 23 août 2016, en vigueur depuis le 1 er octobre
+2016
+29) Abrogés par le ch. I de l'ordonnance du 23 août 2016, en vigueur depuis le 1 er octobre
+2016
+30) RSJU 173.11
+31) RSJU 172.356
+2)
 
 11
 
