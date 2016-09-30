@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/15824/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/15829/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Basel-Landschaft
-Vom 17. Mai 1984 (Stand 1. Juli 2015)
-
+Vom 17. Mai 1984 (Stand 1. Oktober 2016)
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition
 und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am
@@ -41,10 +40,7 @@ Demokratische Staatsform
 Die Staatsgewalt beruht auf der Gesamtheit des Volkes.
 2
 Sie wird durch die Stimmberechtigten und durch die Behörden ausgeübt.
-§ 3
-Interkantonale und regionale Zusammenarbeit
-1
-Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Interesse liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
+
 1) In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet,
 § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24quinquies der Bundesverfassung vom 29. Mai 1874 (Art. 90 der
 Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit
@@ -58,12 +54,27 @@ GS 29.276
 
 100
 
+§ 3
+Interkantonale und regionale Zusammenarbeit
+1
+Die Behörden des Kantons Basel-Landschaft streben in der Region und der
+Nordwestschweiz eine Verstärkung der Zusammenarbeit an. Sie arbeiten zur
+Erfüllung gemeinsamer oder regionaler Aufgaben mit den Behörden anderer
+Kantone, – insbesondere der Kantone Basel-Stadt, Aargau, Solothurn und Jura
+–, der Gemeinden in der Region und des benachbarten Auslands zusammen. *
 2
-
-Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt
-Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
+Die Behörden des Kantons Basel-Landschaft sind bestrebt, mit Behörden des
+In- und Auslandes, der Region und insbesondere der Nordwestschweiz Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen. *
 3
+Die Behörden des Kantons Basel-Landschaft wirken darauf hin, für Vorhaben
+von regionalem, kantons- und länderübergreifendem Interesse die Unterstützung des Bundes zu erreichen. *
+4
 Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen.
+Dazu kann der Regierungsrat – gegebenenfalls auch gemeinsam mit Behörden
+betroffener Kantone und Gebietskörperschaften – geeignete Massnahmen ergreifen und insbesondere auch Studien in Auftrag geben, die dazu dienen, den
+Zusammenarbeitsauftrag gemäss den Absätzen 1 bis 3 zu simulieren. *
+5
+Die demokratischen Mitwirkungsrechte sind zu gewährleisten. *
 § 4
 Bindung an Recht und Gesetz
 1
@@ -87,7 +98,15 @@ staatlicher Gewalt.
 Freiheitsrechte
 1
 Der Staat schützt die Freiheitsrechte.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+3
+
+100
+
 Gewährleistet sind insbesondere:
 a.
 das Recht auf Leben, körperliche und geistige Unversehrtheit und Bewegungsfreiheit,
@@ -111,18 +130,11 @@ die Niederlassungsfreiheit,
 k.
 das Recht auf freie Wahl und Ausübung eines Berufes und auf freie
 wirtschaftliche Betätigung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
 3
-
-100
-
-3
-
 Das Eigentum und vermögenswerte Rechte sind geschützt. Kanton und
 Gemeinden fördern die Bildung von Privateigentum zur Selbstnutzung.
+2
+
 § 7
 Rechtsgleichheit
 1
@@ -146,7 +158,14 @@ Kanton und Gemeinden fördern die Rechtskenntnis und sorgen für die Erteilung u
 Die Parteien haben in allen Fällen Anspruch auf rechtliches Gehör, auf eine
 faire Behandlung und auf einen begründeten, mit einer Rechtsmittelbelehrung
 versehenen Entscheid innert angemessener Frist.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
 4
+
+100
+
 Jeder, dem die Bewegungsfreiheit entzogen wird, hat Anspruch:
 a.
 auf unverzügliche und verständliche Unterrichtung über die Gründe dieser
@@ -155,6 +174,8 @@ b. * auf rechtliches Gehör vor einer gesetzlich bestimmten Instanz innert der
 vom Gesetz bezeichneten Frist seit der Festnahme,
 c.
 auf Überprüfung des Freiheitsentzuges durch ein Gericht.
+4
+
 § 10
 Eingaben an Behörden
 1
@@ -167,15 +188,6 @@ Rückwirkungsverbot
 1
 Die Rückwirkung von Erlassen ist unzulässig, wenn sie zeitlich übermässig
 zurückgreift oder zu einer unverhältnismässigen Belastung führt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-4
-
-100
-
 § 12
 Inkrafttreten von Erlassen
 1
@@ -204,6 +216,15 @@ Die Grundrechte müssen in der ganzen Rechtsordnung zur Geltung kommen.
 Wer Grundrechte ausübt, hat die Grundrechte anderer zu achten.
 3
 Niemand darf Grundrechte durch Missbrauch seiner Machtstellung beeinträchtigen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+5
+
+100
+
 § 15
 Schranken der Grundrechte
 1
@@ -214,21 +235,12 @@ schwerwiegende Einschränkungen müssen im Gesetz ausdrücklich vorgesehen sein.
 Gefahr.
 3
 Grundrechte von Personen, die in einem besonderen Abhängigkeitsverhältnis
-zum Staat stehen, dürfen zusätzlich nur soweit eingeschränkt werden, als es
+zum Staat stehen, dürfen zusätzlich nur so weit eingeschränkt werden, als es
 das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde
 liegt.
 4
 Verhaftungen, Durchsuchungen und Beschlagnahmungen dürfen nur in den
 vom Gesetz vorgesehenen Fällen und Formen vorgenommen werden. Folterungen und andere menschenunwürdige Behandlungen sind in keinem Fall zulässig.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-5
-
-100
-
 2.3 Sozialrechte
 § 16
 Existenzgarantie und soziale Sicherheit
@@ -255,6 +267,15 @@ Ferien und ausreichender Erholungsmöglichkeiten gelangt,
 d.
 jeder eine angemessene Wohnung zu tragbaren Bedingungen finden
 kann und als Mieter vor Missbräuchen geschützt ist.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+6
+
+100
+
 2.4 Bürgerrecht
 § 18
 Erwerb und Verlust
@@ -274,14 +295,6 @@ Persönliche Pflichten
 1
 Jeder hat die Pflichten zu erfüllen, die ihm die Rechtsordnung des Bundes,
 des Kantons und der Gemeinde auferlegt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-6
-
-100
 
 3 Volksrechte
 3.1 Stimmrecht
@@ -306,9 +319,19 @@ b.
 Wahlvorschläge einzureichen, sich an Wahlen zu beteiligen und in öffentliche Ämter gewählt zu werden,
 c.
 Volksbegehren einzuleiten und zu unterzeichnen.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+7
+
+100
+
 Jeder Stimmberechtigte hat Anspruch darauf, dass bei Wahlen und Abstimmungen der freie Wille der Gesamtheit der Stimmberechtigten zuverlässig und
 unverfälscht zum Ausdruck gelangen kann.
+2
+
 § 23
 Ausübung
 1
@@ -327,14 +350,6 @@ Wahlen in Bundesorgane
 Das Volk wählt an der Urne die basellandschaftlichen Mitglieder des Nationalrates und des Ständerates.
 2
 Die Mitglieder beider Rate werden für die gleiche Amtsdauer gewählt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-7
-
-100
-
 § 25
 Wahlen in Organe des Kantons und der Bezirke
 1
@@ -365,6 +380,14 @@ durch die Gemeindeversammlung vorsehen.
 Die Gemeinden können in der Gemeindeordnung vorsehen, dass Mitglieder
 ihrer Behörden nach Ablauf einer bestimmten Amtszeit für die nächstfolgende
 Amtsperiode nicht wiederwählbar sind. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+8
+
+100
+
 § 27
 Wahlverfahren
 1
@@ -388,14 +411,6 @@ Das Begehren auf Totalrevision der Verfassung darf weder Richtlinien noch
 einen Entwurf enthalten.
 5
 Das Recht der Stimmberechtigten, Initiativbegehren in den Gemeinden einzureichen, richtet sich nach den Bestimmungen des Gesetzes und der Gemeindeordnung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-8
-
-100
-
 § 29
 Verfahren
 1
@@ -417,17 +432,28 @@ Der obligatorischen Volksabstimmung unterliegen:
 a.
 Verfassungsänderungen und Staatsverträge mit verfassungsänderndem
 Inhalt;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+9
+
+100
+
 b.
+
 Gesetze und Staatsverträge mit gesetzeswesentlichem Inhalt, die der
 Landrat mit weniger als vier Fünfteln der anwesenden Mitglieder beschliesst oder die er durch separaten Beschluss der obligatorischen
 Volksabstimmung unterstellt;
-c.
 formulierte Initiativbegehren und gegenübergestellte Gegenvorschläge;
-d.
 nichtformulierte Initiativbegehren, die der Landrat ablehnt, gegenübergestellte Gegenvorschläge sowie Vorlagen, die der Landrat aufgrund nichtformulierter Initiativbegehren ausarbeitet;
-e.
 Beschlüsse der Gemeindeversammlung und des Einwohnerrates nach
 den Bestimmungen des Gesetzes und der Gemeindeordnung.
+
+c.
+d.
+e.
+
 § 31
 Fakultative Abstimmungen
 1
@@ -437,25 +463,15 @@ durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbi
 b.
 Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als
 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von
-mehr als 50'000 Franken.
+mehr als 50'000 Franken,
 c. * Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht
 der obligatorischen Volksabstimmung unterliegen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-9
-
-100
-
 2
-
 Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
+3
 Beschlüsse der Gemeindeversammlung und des Einwohnerrates unterliegen
 der fakultativen Volksabstimmung nach den Bestimmungen des Gesetzes und
 der Gemeindeordnung.
-3
-
 § 32
 Besondere Abstimmungen
 1
@@ -473,7 +489,14 @@ Verfahren bei Mehrfachabstimmungen
 Das Gesetz regelt das Verfahren bei Mehrfachabstimmungen, insbesondere
 bei der gleichzeitigen Abstimmung über Volksbegehren und Gegenvorschlag
 sowie bei Grundsatzabstimmungen mit Varianten.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+10
+
+100
+
 Es sind folgende Richtlinien zu beachten:
 a.
 Das Verfahren soll einfach und verständlich sein sowie Missbräuche ausschliessen.
@@ -482,6 +505,8 @@ Mit der Stimmabgabe soll der Stimmberechtigte zum Ausdruck bringen
 können, welche der verschiedenen Vorlagen er vorzieht.
 3
 Eine Vorlage bedarf zu ihrer Annahme der Mehrheit der gültigen Stimmen.
+2
+
 3.5 Mitwirkung bei der Meinungsbildung
 § 34
 Anhörung
@@ -499,16 +524,7 @@ Politische Parteien und Organisationen
 1
 Die politischen Parteien und Organisationen wirken bei der Meinungs- und
 Willensbildung des Volkes mit.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-10
-
-100
-
 2
-
 Der Kanton fördert die politischen Parteien in der Erfüllung dieser Aufgabe,
 sofern ihr Aufbau demokratischen Grundsätzen entspricht, sie sich über die regelmässige und gesamthafte Betätigung in einem erheblichen Teil des Kantons
 ausweisen und über die Herkunft und Verwendung ihrer Mittel öffentlich Rechenschaft ablegen.
@@ -525,7 +541,14 @@ sind Ausgaben für Investitionen, die den Betrag von einer Million Franken über
 Gerichtliche Kontrolle
 1
 Jeder Stimmberechtigte kann wegen Verletzung des Stimmrechts beim Verfassungsgericht Beschwerde führen.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+11
+
 Insbesondere kann angefochten werden:
 a.
 die Verletzung des Stimmrechts,
@@ -535,6 +558,8 @@ c.
 die Missachtung von Volksbegehren durch den Landrat,
 d.
 die unzulässige Übertragung von Befugnissen des Volkes an andere Organe.
+2
+
 3.7 Ausführungsbestimmungen
 § 38
 Ausführungsbestimmungen
@@ -542,16 +567,8 @@ Ausführungsbestimmungen
 Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der
 Volksrechte sowie über politische Parteien.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-11
 4 Gliederung des Kantons
 4.1 Kantonsgebiet und Hauptort
-
 § 39
 Kantonsgebiet
 1
@@ -579,6 +596,14 @@ Der Kanton ist in die Bezirke Arlesheim, Laufen, Liestal, Sissach und Waldenburg
 Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Bezirken.
 Gemeinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt
 werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+12
+
+100
+
 § 42 *
 Zivilgerichtskreise
 1
@@ -595,22 +620,13 @@ Die Wahl der Mitglieder der Zivilkreisgerichte wird innerhalb der Zivilgerichtsk
 3
 Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise und
 der Zivilgerichtskreise.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-12
-
-100
-
 4.3 Gemeinden
 § 44
 Stellung und Aufgaben
 1
 Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
 2
-Die Einwohnergemeinden erfüllen die Aufgaben von lokaler Bedeutung, soweit diese nicht in die Zuständigkeit anderer Organisationen fallen, und die ihnen vom Kanton übertragenen Obliegenheiten.
+Die Einwohnergemeinden erfüllen die Aufgaben von lokaler Bedeutung, soweit diese nicht in die Zuständigkeit anderer Organisationen fallen, und die ih nen vom Kanton übertragenen Obliegenheiten.
 3
 Die Bürgergemeinden verleihen das Bürgerrecht, fördern das Kulturleben,
 verwalten das Bürgergut und bewirtschaften ihre Waldungen. Sie arbeiten mit
@@ -631,7 +647,14 @@ Bestand
 1
 Für den Zusammenschluss oder die Aufteilung von Einwohnergemeinden
 sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden beziehungsweise der betroffenen Gemeindeteile sowie die Regelung durch das Gesetz erforderlich. *
-1bis
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+13
+
+100
+
 Für Grenzänderungen sind die an der Urne ermittelte Zustimmung der
 betroffenen Gemeinden sowie die Genehmigung des Landrates erforderlich. *
 2
@@ -644,21 +667,14 @@ bedarf der Mehrheit von zwei Dritteln der Stimmenden.
 Besteht keine Bürgergemeinde, so kann durch Urnenabstimmung eine solche
 gegründet werden, wenn dies die Einwohnergemeinde und zwei Drittel der an
 der Abstimmung teilnehmenden Bürger beschliessen.
+1bis
+
 § 47
 Organisation
 1
 Die Einwohnergemeinden legen im Rahmen von Verfassung und Gesetz ihre
 Organisation in einer Gemeindeordnung fest.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-13
-
-100
-
 2
-
 In der ordentlichen Gemeindeorganisation werden die Volksrechte an der
 Urne und in der Gemeindeversammlung, in der ausserordentlichen Gemeindeorganisation an der Urne und durch den Einwohnerrat ausgeübt.
 3
@@ -693,6 +709,13 @@ die Volksbegehren.
 3
 Bei der Vorbereitung von Erlassen und Beschlüssen des Landrates und des
 Regierungsrates sind die betroffenen Gemeinden rechtzeitig anzuhören.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+14
+
+100
 
 5 Kantonale Behörden und ihre Funktionen
 5.1 Allgemeine Bestimmungen
@@ -702,15 +725,6 @@ Mitglieder der kantonalen Behörden werden durch Wahl auf Amtsperiode bestimmt.
 2
 Mitarbeiterinnen und Mitarbeiter des Kantons werden in der Regel durch öffentlich-rechtlichen Vertrag angestellt, soweit nicht Verfassung oder Gesetz die
 Wahl auf Amtsperiode vorsehen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-14
-
-100
-
 § 50 *
 Voraussetzungen der Wahl oder Anstellung
 1
@@ -730,7 +744,8 @@ des Kantonsgerichts können nur einer dieser Behörden angehören. *
 Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber
 der erstinstanzlichen Gerichte, Mitglieder von Behörden selbständiger kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können dem Landrat nicht angehören. *
 3
-Das Nähere bestimmt das Gesetz. Es kann weitere Unvereinbarkeiten für andere Behörden festlegen.
+Das Nähere bestimmt das Gesetz. Es kann weitere Unvereinbarkeiten für
+andere Behörden festlegen.
 § 52 *
 Verwandtenausschluss
 1
@@ -752,17 +767,6 @@ eingetragene Partnerinnen und eingetragene Partner,
 h.
 Personen in eingetragener Partnerschaft und Geschwister der Partnerin
 oder des Partners dieser Personen,
-i.
-Eltern von Personen in eingetragener Partnerschaft und die Partnerin
-oder der Partner dieser Personen,
-k.
-Personen in eingetragener Partnerschaft und Kinder der Partnerin oder
-des Partners dieser Personen.
-§ 53 *
-Amtsperiode
-1
-Die Amtsperiode der Behördenmitglieder sowie der gewählten Mitarbeiterinnen und Mitarbeiter beträgt vier Jahre.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -771,6 +775,19 @@ GS 29.276
 
 100
 
+i.
+
+Eltern von Personen in eingetragener Partnerschaft und die Partnerin
+oder der Partner dieser Personen,
+Personen in eingetragener Partnerschaft und Kinder der Partnerin oder
+des Partners dieser Personen.
+
+k.
+
+§ 53 *
+Amtsperiode
+1
+Die Amtsperiode der Behördenmitglieder sowie der gewählten Mitarbeiterinnen und Mitarbeiter beträgt vier Jahre.
 § 54
 Amtszeitbeschränkung
 1
@@ -808,13 +825,6 @@ Amtsgelübde
 1
 Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und
 Gesetz.
-§ 60
-Verantwortlichkeiten
-1
-Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der
-Mitarbeiterinnen und Mitarbeiter gegenüber Kanton und Gemeinden. *
-2
-Für Äusserungen im Landrat und in seinen Kommissionen können die Mitglieder des Landrates rechtlich nicht belangt werden. Der Landrat ist jedoch befugt, mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder die Straffreiheit aufzuheben, wenn diese offensichtlich missbraucht wird.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -824,11 +834,18 @@ GS 29.276
 
 100
 
+§ 60
+Verantwortlichkeiten
+1
+Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der
+Mitarbeiterinnen und Mitarbeiter gegenüber Kanton und Gemeinden. *
+2
+Für Äusserungen im Landrat und in seinen Kommissionen können die Mitglieder des Landrates rechtlich nicht belangt werden. Der Landrat ist jedoch befugt, mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder die Straffrei heit aufzuheben, wenn diese offensichtlich missbraucht wird.
 5.2 Landrat
 § 61
 Stellung
 1
-Der Landrat ist die gesetzgebende Behörde des Kantons. Er übt die Oberaufsicht über alle Behörden und Organe aus, die kantonale Aufgaben wahrnehmen.
+Der Landrat ist die gesetzgebende Behörde des Kantons. Er übt die Oberaufsicht über alle Behörden und Organe aus, die kantonale Aufgaben wahrneh men.
 2
 Er besteht aus 90 Mitgliedern. *
 § 62
@@ -862,15 +879,6 @@ zum endgültigen Abschluss ermächtigt ist.
 2
 Erfordern Staatsverträge Verfassungs- oder Gesetzesänderungen, so nimmt
 der Landrat diese gleichzeitig mit der Genehmigung vor.
-3
-Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den
-Vertragsverhandlungen begleitend beraten.
-§ 65
-Planung
-1
-Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten,
-insbesondere das Regierungsprogramm und den Finanzplan. Er erlässt die
-kantonalen Richtpläne.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -879,15 +887,24 @@ GS 29.276
 
 100
 
-2
+Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den
+Vertragsverhandlungen begleitend beraten.
+3
 
+§ 65
+Planung
+1
+Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten,
+insbesondere das Regierungsprogramm und den Finanzplan. Er erlässt die
+kantonalen Richtpläne.
+2
 Die erteilte Genehmigung bindet den Landrat und alle angesprochenen Behörden. Abweichungen vom Plan bedürfen einer Planänderung.
 3
 Der Landrat nimmt Kenntnis vom Jahresprogramm des Regierungsrates.
 § 66
 Finanzbeschlüsse
 1
-Der Landrat
+Der Landrat:
 a.
 beschliesst unter Vorbehalt der Zuständigkeit des Volkes über neue Ausgaben,
 b.
@@ -897,7 +914,7 @@ nimmt die Staatsrechnung ab.
 § 67
 Weitere Zuständigkeiten
 1
-Der Landrat
+Der Landrat:
 a.
 genehmigt die jährlichen Amtsberichte des Regierungsrates, der kantonalen Gerichte und der selbständigen Verwaltungsbetriebe,
 b.
@@ -917,6 +934,15 @@ g.
 übt das Recht der Begnadigung und der Amnestieerteilung aus.
 2
 Weitere Zuständigkeiten können dem Landrat durch Gesetz eingeräumt werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+18
+
+100
+
 § 68
 Konstituierung
 1
@@ -930,16 +956,7 @@ Verhandlungen bestellen.
 2
 Durch Gesetz können bestimmte Entscheidungsbefugnisse des Landrates auf
 Kommissionen übertragen werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-18
-
-100
-
 3
-
 Die Mitglieder des Landrates können Fraktionen bilden. An Fraktionen sowie
 an Gruppierungen, die nicht Fraktionsstärke erreichen, können Beiträge ausgerichtet werden.
 § 70
@@ -973,16 +990,6 @@ Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
 2
 Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen
 Finanzplan und berichtet am Ende der Amtsperiode über die Ausführung.
-3
-Er hält die jährlichen Ziele und Hauptaufgaben von Regierungsrat und Verwaltung im Jahresprogramm fest und legt es dem Landrat gleichzeitig mit dem
-Voranschlag zur Kenntnisnahme vor.
-4
-Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates.
-§ 74
-Rechtsetzung
-1
-Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen,
-Gesetzen und Dekreten vor.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -992,8 +999,18 @@ GS 29.276
 
 100
 
-2
+Er hält die jährlichen Ziele und Hauptaufgaben von Regierungsrat und Verwaltung im Jahresprogramm fest und legt es dem Landrat gleichzeitig mit dem
+Voranschlag zur Kenntnisnahme vor.
+4
+Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates.
+3
 
+§ 74
+Rechtsetzung
+1
+Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen,
+Gesetzen und Dekreten vor.
+2
 Er erlässt Verordnungen auf der Grundlage und im Rahmen der Gesetze und
 Staatsverträge, soweit nicht durch Gesetz ausnahmsweise der Landrat zum Erlass ausführender Bestimmungen ermächtigt ist.
 3
@@ -1031,7 +1048,16 @@ a.
 wahrt die öffentliche Ordnung und Sicherheit,
 b.
 vertritt den Kanton nach innen und nach aussen,
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+20
+
+100
+
 c.
+
 pflegt die Beziehungen mit den Behörden des Bundes und anderer
 Kantone,
 d.
@@ -1043,15 +1069,6 @@ f.
 verleiht das Kantonsbürgerrecht an Schweizer.
 2
 Weitere Zuständigkeiten können dem Regierungsrat durch Gesetz eingeräumt werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-20
-
-100
-
 § 78
 Kollegialbehörde
 1
@@ -1089,9 +1106,15 @@ Das Gesetz regelt:
 a.
 die Grundzüge der Organisation des Regierungsrates und der kantonalen
 Verwaltung,
-*
-b.
-die Grundzüge des Personalrechts,
+b. * die Grundzüge des Personalrechts,
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+21
+
+100
+
 c.
 das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 2
@@ -1102,16 +1125,7 @@ Stellung und Unabhängigkeit
 1
 Alle Gerichte sind nur an das Recht gebunden und in ihren Entscheidungen
 unabhängig.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-21
-
-100
-
 2
-
 Sie leiten die Justizverwaltung. Durch Gesetz können sie zum Erlass von
 Ausführungsbestimmungen ermächtigt werden. *
 3
@@ -1151,15 +1165,6 @@ Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 a. * das Steuer- und Enteignungsgericht,
 b. * ...
 c. * ...
-d. * das Kantonsgericht;
-e. * das Zwangsmassnahmengericht.
-2
-Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Kantonsgericht entscheidet das Kantonsgericht. *
-§ 86
-Verfassungsgerichtsbarkeit
-1
-Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1168,8 +1173,15 @@ GS 29.276
 
 100
 
+d. * das Kantonsgericht;
+e. * das Zwangsmassnahmengericht.
 2
-
+Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Kantonsgericht entscheidet das Kantonsgericht. *
+§ 86
+Verfassungsgerichtsbarkeit
+1
+Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt. *
+2
 Das Kantonsgericht beurteilt als Verfassungsgericht: *
 a.
 Beschwerden wegen Verletzung von verfassungsmässigen Rechten, namentlich von Grundrechten und Volksrechten,
@@ -1210,11 +1222,6 @@ Er ist nicht an Weisungen anderer Behörden gebunden.
 3
 Sein Amt ist nicht vereinbar mit der Ausübung eines anderen Berufes oder
 Gewerbes oder einer leitenden Stellung in einer politischen Partei.
-§ 89
-Aufgaben
-1
-Der Ombudsman gibt seine Ansicht über die von ihm untersuchten Angele genheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1223,8 +1230,11 @@ GS 29.276
 
 100
 
+§ 89
+Aufgaben
+1
+Der Ombudsman gibt seine Ansicht über die von ihm untersuchten Angele genheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
 2
-
 Er kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch
 aufheben.
 3
@@ -1257,12 +1267,6 @@ Katastrophenvorsorge
 1
 Kanton und Gemeinden treffen Massnahmen zur Katastrophenvorsorge und
 zur Aufrechterhaltung der wichtigen Staatsfunktionen in Notlagen.
-6.3 Bildung und Kultur
-§ 94
-Grundsätze des Schulwesens
-1
-Die Schule sorgt in Verbindung mit den Eltern für eine den Anlagen und den
-Fähigkeiten der Schüler entsprechende Erziehung und Bildung. Das Unterrichtsangebot ist für Schülerinnen und Schüler gleich.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1272,8 +1276,13 @@ GS 29.276
 
 100
 
+6.3 Bildung und Kultur
+§ 94
+Grundsätze des Schulwesens
+1
+Die Schule sorgt in Verbindung mit den Eltern für eine den Anlagen und den
+Fähigkeiten der Schüler entsprechende Erziehung und Bildung. Das Unterrichtsangebot ist für Schülerinnen und Schüler gleich.
 2
-
 Die Beziehungen zwischen den Schulbehörden, Lehrern, Schülern und Eltern
 sind von gegenseitiger Achtung der Rechte und der Persönlichkeit getragen.
 3
@@ -1305,7 +1314,7 @@ Berufs- und Erwachsenenbildung
 1
 Der Kanton gewährleistet und unterstützt die berufliche Aus- und Weiterbildung.
 2
-Er übt die Aufsicht über das Berufsbildungswesen aus und fördert die Allgemeinbildung der Lehrlinge.
+Er übt die Aufsicht über das Berufsbildungswesen aus und fördert die Allge meinbildung der Lehrlinge.
 3
 Kanton und Gemeinden fördern die Erwachsenenbildung.
 § 98
@@ -1314,23 +1323,22 @@ Hoch- und Fachschulen
 Der Kanton leistet einen angemessenen Beitrag an das schweizerische Hochund Fachschulwesen sowie an die wissenschaftliche Forschung.
 2
 Er sorgt für den Zugang zu schweizerischen Hoch- und Fachschulen.
-3
-Er beteiligt sich im Rahmen des Gesetzes an der Universität Basel.
-§ 99
-Nichtstaatliche Schulen
-1
-Nichtstaatliche Schulen unterstehen der Aufsicht des Kantons.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
 
-25
-
 100
 
-2
+25
+3
 
+Er beteiligt sich im Rahmen des Gesetzes an der Universität Basel.
+
+§ 99
+Nichtstaatliche Schulen
+1
+Nichtstaatliche Schulen unterstehen der Aufsicht des Kantons.
+2
 Dieser kann nichtstaatliche Schulen inner- und ausserhalb des Kantons unterstützen.
 § 100
 Ausgleichende Massnahmen
@@ -1367,6 +1375,15 @@ zur Selbsthilfe.
 3
 Sie können Vorsorge- und Fürsorgeeinrichtungen schaffen oder unterstützen
 sowie die Leistungen des Bundes für die soziale Sicherheit ergänzen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+26
+
+100
+
 § 104
 Arbeit
 1
@@ -1377,17 +1394,8 @@ Kanton und Gemeinden treffen Vorkehren, Arbeitslosigkeit zu vermeiden und
 deren Folgen zu mildern. Sie sorgen insbesondere für Arbeitsvermittlung.
 3
 Der Kanton trifft und unterstützt Massnahmen zur beruflichen Umschulung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-26
 4
-
-100
-
 Er kann bei Streitigkeiten zwischen den Sozialpartnern vermitteln.
-
 § 105
 Behinderte
 1
@@ -1427,14 +1435,6 @@ von Energiespar- und Umweltschutzmassnahmen an bestehendem Wohneigentum im Kanto
 5
 Er erlässt insbesondere Vorschriften über die massvolle Festsetzung der
 Eigenmietwerte. *
-§ 107
-Familie, Jugend, Alter
-1
-Kanton und Gemeinden schützen Familie, Eltern- und Mutterschaft.
-2
-Sie nehmen sich in Zusammenarbeit mit privaten Organisationen der Belange
-von Jugend und Alter an.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1443,6 +1443,13 @@ GS 29.276
 
 100
 
+§ 107
+Familie, Jugend, Alter
+1
+Kanton und Gemeinden schützen Familie, Eltern- und Mutterschaft.
+2
+Sie nehmen sich in Zusammenarbeit mit privaten Organisationen der Belange
+von Jugend und Alter an.
 § 108
 Ausländer
 1
@@ -1478,15 +1485,6 @@ Der Kanton sorgt für die Ausbildung von Spitalpersonal, beteiligt sich an der
 medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 5
 Kanton und Gemeinden fördern die allgemeine sportliche Betätigung.
-6.6 Umwelt und Energie
-§ 112
-Grundsätze des Umweltschutzes
-1
-Kanton und Gemeinden streben ein auf die Dauer ausgewogenes Verhältnis
-zwischen den Naturkräften und ihrer Erneuerungsfähigkeit einerseits sowie ihrer Beanspruchung durch den Menschen anderseits an.
-2
-Sie schützen den Menschen und seine natürliche Umwelt vor schädlichen
-und lästigen Einwirkungen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1496,8 +1494,16 @@ GS 29.276
 
 100
 
+6.6 Umwelt und Energie
+§ 112
+Grundsätze des Umweltschutzes
+1
+Kanton und Gemeinden streben ein auf die Dauer ausgewogenes Verhältnis
+zwischen den Naturkräften und ihrer Erneuerungsfähigkeit einerseits sowie ihrer Beanspruchung durch den Menschen anderseits an.
+2
+Sie schützen den Menschen und seine natürliche Umwelt vor schädlichen
+und lästigen Einwirkungen.
 3
-
 Namentlich sind Erde, Luft und Wasser rein zu halten, die Schönheit und
 Eigenart der Landschaft zu bewahren, die Tier- und Pflanzenwelt mit ausrei chenden Lebensräumen zu schützen und der Lärm einzudämmen.
 4
@@ -1521,16 +1527,10 @@ Energieversorgung
 Kanton und Gemeinden fördern eine sichere, volkswirtschaftlich optimale und
 umweltgerechte Versorgung mit Energie sowie deren sparsame und wirtschaftliche Verwendung.
 2
-Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolitik enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen
-Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.1)
+Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energie politik enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen
+Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden. 1)
 3
 Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen und nötigenfalls solche Anlagen selbst erstellen und betreiben.
-6.7 Raumordnung und Verkehr
-§ 116
-Raumplanung
-1
-Kanton und Gemeinden stellen die geordnete Besiedlung des Landes, die
-zweckmässige Nutzung des Bodens und die Erhaltung von Erholungsraum sicher.
 
 1) Satz 2 unter dem Vorbehalt von Art. 24quinquies der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
 
@@ -1542,8 +1542,13 @@ GS 29.276
 
 100
 
+6.7 Raumordnung und Verkehr
+§ 116
+Raumplanung
+1
+Kanton und Gemeinden stellen die geordnete Besiedlung des Landes, die
+zweckmässige Nutzung des Bodens und die Erhaltung von Erholungsraum sicher.
 2
-
 Der Kanton erlässt Richtpläne, welche die Planungsziele des Kantons oder
 einer Region darstellen und die Planungsmassnahmen von Kanton und
 Gemeinden aufeinander abstimmen, sowie Detailpläne zur Verwirklichung der
@@ -1585,7 +1590,6 @@ Sie sorgen für eine umweltgerechte, volkswirtschaftlich möglichst günstige
 Verkehrsordnung.
 3
 Der Kanton fördert zusammen mit den Gemeinden den öffentlichen Verkehr.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1648,10 +1652,10 @@ GS 29.276
 
 100
 
-3
-
 Die Einwohnergemeinden üben die Aufsicht über den Wald im Rahmen ihrer
 Gebietshoheit aus.
+3
+
 § 125
 Wirtschaftspolizeiliche Vorschriften
 1
@@ -1672,7 +1676,7 @@ Kanton und Gemeinden können diese Befugnis selbst wahrnehmen oder Dritten über
 Kantonalbank
 1
 Der Kanton unterhält eine Kantonalbank, die namentlich der Mittelbeschaffung und der Förderung der wirtschaftlichen und sozialen Entwicklung dient.
-§ 127a * Rheinhäfen 1)
+§ 127a * Rheinhäfen1)
 1
 Der Kanton unterhält Rheinhäfen. Das Gesetz bestimmt das Hafengebiet und
 dessen Nutzung.
@@ -1689,8 +1693,9 @@ Finanzhaushalt und Finanzplanung
 1
 Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. Auf die Dauer soll er ausgeglichen sein.
 2
-Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abge stimmte Finanzplanung.
-1) In der Volksabstimmung vom 6. Dezember 1992 angenommen; mit Bundesbeschluss vom 14. Dezember 1993 gewährleistet (GS 31.539).
+Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte Finanzplanung.
+1) In der Volksabstimmung vom 6. Dezember 1992 angenommen; mit Bundesbeschluss vom 14. Dezember 1993
+gewährleistet (GS 31.539).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1700,11 +1705,11 @@ GS 29.276
 
 100
 
-3
-
 Alle Aufgaben und Ausgaben sind vor der entsprechenden Beschlussfassung
 und in der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie
 auf ihre finanziellen Auswirkungen und deren Tragbarkeit hin zu prüfen.
+3
+
 § 130
 Einnahmen
 1
@@ -1759,7 +1764,6 @@ Sie erheben diese Steuern nach kantonalem Recht. Sie setzen den Steuerfuss inner
 3
 Weitere Steuern der Gemeinden bedürfen einer Grundlage in der kantonalen
 Gesetzgebung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1874,9 +1878,9 @@ GS 29.276
 
 100
 
+Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
 3
 
-Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
 § 141
 Rechtspflege
 1
@@ -1965,7 +1969,6 @@ Fakultatives Referendum
 1
 Wird ein Begehren auf Volksabstimmung nach altem Recht gestellt, so beträgt die Frist acht Wochen, auch wenn sie vor dem Inkrafttreten der neuen
 Verfassung zu laufen begonnen hat.
-
 1) In der Volksabstimmung vom 4. November 1984 angenommen.
 2) Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel 24quinquies der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf
 beruhenden Bundesgesetzgebung (BBI 1986 II 681).
@@ -2001,7 +2004,7 @@ Behörden, die durch die Verfassung neu geschaffen werden, sind ohne Verzug zu w
 § 153
 Verfassungsgerichtsbarkeit
 1
-Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbarkeit gilt für das Verfahren sinngemäss das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen1).
+Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbarkeit gilt für das Verfahren sinngemäss das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen 1).
 § 154
 Verfassungsrechtliche Grundlage
 1
@@ -2736,6 +2739,66 @@ Inhalt geändert
 
 GS 2014.098
 
+15.01.2015
+
+01.10.2016
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2016.053
+
+15.01.2015
+
+01.10.2016
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2016.053
+
+15.01.2015
+
+01.10.2016
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2016.053
+
+15.01.2015
+
+01.10.2016
+
+§ 3 Abs. 4
+
+eingefügt
+
+GS 2016.053
+
+15.01.2015
+
+01.10.2016
+
+§ 3 Abs. 5
+
+eingefügt
+
+GS 2016.053
+
+15.01.2015
+
+01.10.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.053
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -2774,6 +2837,56 @@ GS 29.276
 eingefügt
 
 GS 30.92
+
+§ 3 Abs. 1
+
+15.01.2015
+
+01.10.2016
+
+geändert
+
+GS 2016.053
+
+§ 3 Abs. 2
+
+15.01.2015
+
+01.10.2016
+
+geändert
+
+GS 2016.053
+
+§ 3 Abs. 3
+
+15.01.2015
+
+01.10.2016
+
+geändert
+
+GS 2016.053
+
+§ 3 Abs. 4
+
+15.01.2015
+
+01.10.2016
+
+eingefügt
+
+GS 2016.053
+
+§ 3 Abs. 5
+
+15.01.2015
+
+01.10.2016
+
+eingefügt
+
+GS 2016.053
 
 § 9 Abs. 4, lit. b.
 
@@ -3085,6 +3198,23 @@ geändert
 
 GS 38.109
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+42
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 83 Abs. 1, lit. c.
 
 22.02.2001
@@ -3134,23 +3264,6 @@ GS 34.158
 aufgehoben
 
 GS 34.158
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-42
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 85 Abs. 1, lit. d.
 
@@ -3418,10 +3531,11 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.059
 
+dert
 Anhang 1
 
 10.04.2014
@@ -3431,6 +3545,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2014.098
+
+Anhang 1
+
+15.01.2015
+
+01.10.2016
+
+Inhalt geändert
+
+GS 2016.053
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3466,13 +3590,13 @@ In Kraft seit
 
 Bemerkungen
 
-13.02.2014
+15.01.2015
 
-2014.059
+2016.053
 
-01.01.2015
+01.10.2016
 
-LRV 2013-198
+LRV 2014-265, Regio-Kooperation
 
 10.04.2014
 
@@ -3481,6 +3605,14 @@ LRV 2013-198
 01.07.2015
 
 LRV 2012/018
+
+13.02.2014
+
+2014.059
+
+01.01.2015
+
+LRV 2013-198
 
 05.09.2013
 
@@ -3608,6 +3740,7 @@ LRV 2000-017
 
 LRV 1998-143
 
+2
 12.11.1998
 
 33.1308
@@ -3616,7 +3749,6 @@ LRV 1998-143
 
 LRV 1998-103
 
-2
 11.06.1998
 
 33.498
