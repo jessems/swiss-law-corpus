@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "228"
 title: "Verordnung über die Grundbuchgebühren"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/228/versions/2817/show_as_json"
+version: "2016-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/228/versions/2895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10515"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Grundbuchgebühren
 
 (Grundbuchgebührentarif, GBGT)
 
-vom 18.05.2015 (Stand 01.06.2015)
+vom 18.05.2015 (Stand 01.10.2016)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -164,9 +164,9 @@ beschliesst:
 
 <sup>3</sup> Ab der zweiten Mahnung wird eine Gebühr von Fr. 40.– erhoben.
 
-###### § 17 Anteilmässiger Bezug
+###### § 17 Grundstücke in mehreren Grundbuchkreisen \*
 
-<sup>1</sup> Befinden sich die Grundstücke in mehreren Grundbuchkreisen, sind die Gebühren anteilmässig zu beziehen.
+<sup>1</sup> Befinden sich Grundstücke in mehreren Grundbuchkreisen, werden alle Gebühren durch jenes Grundbuchamt bezogen, bei dem die Anmeldung vollzogen wird. \*
 
 ###### § 18 Beschwerde
 
@@ -195,12 +195,16 @@ G 2015 174
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 18.05.2015 | 01.06.2015 | Erstfassung | G 2015 174 |
+| § 17 | 19.09.2016 | 01.10.2016 | Titel geändert | G 2016-44 |
+| § 17 Abs. 1 | 19.09.2016 | 01.10.2016 | geändert | G 2016-44 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 18.05.2015 | 01.06.2015 | Erlass | Erstfassung | G 2015 174 |
+| 19.09.2016 | 01.10.2016 | § 17 | Titel geändert | G 2016-44 |
+| 19.09.2016 | 01.10.2016 | § 17 Abs. 1 | geändert | G 2016-44 |
 
 [^1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 200 (G 2015 1). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
