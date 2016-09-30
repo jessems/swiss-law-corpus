@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "416.1"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/416.1-079.html"
+version: "2016-10-01"
+source: "https://zh.odat.ch/cc/416.1-094.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22000"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -483,8 +483,8 @@ Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für[^3]
 - a. Nettoeinkommen aus unselbstständiger oder selbstständiger Nebenerwerbstätigkeit,
 - b. Nettoeinkommen aus Ausbildungsverhältnis (Lehre, Praktikum),
 - c. Erwerbsersatzleistungen (ALV, EO, Krankentaggelder),
-- d. Behördlich festgelegte oder anerkannte Unterhaltsbeiträge zugunsten von Kindern unter der elterlichen Sorge der Person in Ausbildung,
-- e. Kleinkinderbetreuungsbeiträge gemäss kantonalem Gesetz. Leben die Eltern zusammen, erfolgt die Anrechnung je zur Hälfte.
+- d. Behördlich festgelegte oder anerkannte Unterhaltsbeiträge zugunsten von Kindern unter der elterlichen Sorge der Person in Ausbildung.
+- e. . . .[^7]
 
 <sup>2</sup> Als Nettoeinkommen gilt der Bruttolohn nach Abzug von AHV/ IV/EO- und ALV-Prämien, der laufenden Beiträge an Personalvorsorgeeinrichtungen sowie der Prämien an die obligatorische Nichtberufsunfallversicherung (Nettolohn II).
 
@@ -547,7 +547,7 @@ Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für[^3]
 
 <sup>2</sup> Das Vermögen der Ehepartnerin oder des Ehepartners bleibt unberücksichtigt.
 
-###### § 64[^7]
+###### § 64[^8]
 
 # 5. Abschnitt: Rückerstattung
 
@@ -612,7 +612,7 @@ Auf Gesuch der Schuldnerin oder des Schuldners kann eine zinslose Stundung gewä
 
 <sup>2</sup> Die Frist steht still, solange die Schuldnerin oder der Schuldner im Ausland wohnt.
 
-<sup>3</sup> Für die Unterbrechung der Verjährung gelten Art. 135–138 OR[^8] sinngemäss.
+<sup>3</sup> Für die Unterbrechung der Verjährung gelten Art. 135–138 OR[^9] sinngemäss.
 
 ## B. Darlehen
 
@@ -652,7 +652,7 @@ Zahlt eine Darlehensnehmerin oder ein Darlehensnehmer die Schuld freiwillig vorz
 
 <sup>2</sup> Die Frist steht still, solange die Schuldnerin oder der Schuldner im Ausland wohnt.
 
-<sup>3</sup> Für die Unterbrechung der Verjährung gelten Art. 135–138 OR[^8] sinngemäss.
+<sup>3</sup> Für die Unterbrechung der Verjährung gelten Art. 135–138 OR[^9] sinngemäss.
 
 # 6. Abschnitt: Verfahren
 
@@ -746,7 +746,7 @@ Das Amt für Jugend und Berufsberatung vollzieht diese Verordnung, soweit Gesetz
 
 (OS 61, 487)
 
-Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare[^9] gilt § 27 a sinngemäss für registrierte Partnerinnen und Partner.
+Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare[^10] gilt § 27 a sinngemäss für registrierte Partnerinnen und Partner.
 
 # Anhang: Bemessungsansätze
 
@@ -771,8 +771,8 @@ Fr./Jahr
 
 (§§ 41–54)
 
-- 2.1 [^10] Freibetrag Eltern 50 000
-- 2.2 [^10] Freibetrag je Elternteil bei separater Ermittlung 36 000
+- 2.1 [^11] Freibetrag Eltern 50 000
+- 2.2 [^11] Freibetrag je Elternteil bei separater Ermittlung 36 000
 - 2.3 Freibetrag je Geschwister 6 000
 - 2.4 Freibetrag Wohnkosten je Kind im elterlichen Haushalt 3 000
 - 2.5 Maximaler Freibetrag Wohnkosten bei mehr als vier Kindern im elterlichen Haushalt 12 000
@@ -814,7 +814,8 @@ Fr./Jahr
 [^4]: LS 410.1.
 [^5]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 487; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^6]: SR 210.
-[^7]: Aufgehoben durch RRB vom 7. November 2012 (OS 67, 608; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^8]: SR 220.
-[^9]: In Kraft bis 1. Januar 2010.
-[^10]: Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit 1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
+[^7]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 114; ABl 2016-03-18). In Kraft seit 1. Oktober 2016.
+[^8]: Aufgehoben durch RRB vom 7. November 2012 (OS 67, 608; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^9]: SR 220.
+[^10]: In Kraft bis 1. Januar 2010.
+[^11]: Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit 1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
