@@ -4,8 +4,8 @@ sr: "442.125"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/458"
 title: "Verordnung des EDI vom 5. Juli 2016 über das Förderungskonzept für die Unterstützung von Organisationen kulturell tätiger Laien"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/458/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-458-20160901-de-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/458/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-458-20161001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ von Organisationen kulturell tätiger Laien
 
 442.125
 
-vom 5. Juli 2016 (Stand am 1. September 2016)
+vom 5. Juli 2016 (Stand am 1. Oktober 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 28 Absatz 1 des Kulturförderungsgesetzes
@@ -64,8 +64,7 @@ Kulturförderung
 
 c.
 
-über eine Finanzsituation verfügen, die eine langfristige Ausübung der
-Tätigkeiten erlaubt;
+über eine Finanzsituation verfügen, die eine langfristige Ausübung der Tätigkeiten erlaubt;
 
 d.
 
@@ -99,9 +98,9 @@ Zeiten erreichbar ist.
 4. Abschnitt: Bemessung der Beiträge
 Art. 4
 1 Massgeblich für die Bemessung der Beiträge ist die Zahl der vertretenen Aktiven.
-2 Die Beiträge betragen höchstens 25 Prozent der Kosten für die laufende Geschäfts-
+2 Die Beiträge betragen höchstens 50 Prozent der Kosten für die laufende Geschäfts-
 
-tätigkeit der Organisation im Sinne von Artikel 2 Absatz 1.
+tätigkeit der Organisation im Sinne von Artikel 2 Absatz 1.2
 
 5. Abschnitt: Verfahren und weitere Bestimmungen
 Art. 5
@@ -123,6 +122,11 @@ ab. Darin werden insbesondere die Höhe der Betriebsbeiträge und die zu erbring
 
 2
 
+2
+
+Fassung gemäss Ziff. I der V des EDI vom 6. Sept. 2016, in Kraft seit 1. Okt. 2016
+(AS 2016 3175).
+
 Förderungskonzept für die Unterstützung von Organisationen
 kulturell tätiger Laien. V des EDI
 
@@ -143,8 +147,7 @@ dem BAK alle notwendigen Auskünfte in Zusammenhang mit der Geschäftstätigkeit
 
 c.
 
-dem BAK wesentliche Änderungen bezüglich der Geschäftstätigkeit der
-Organisation oder der Zahl der vertretenen Aktiven unverzüglich mitzuteilen.
+dem BAK wesentliche Änderungen bezüglich der Geschäftstätigkeit der Organisation oder der Zahl der vertretenen Aktiven unverzüglich mitzuteilen.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 7
@@ -152,7 +155,7 @@ Art. 7
 Übergangsbestimmung
 
 Für Verfahren, die bei Inkrafttreten dieser Verordnung nicht abgeschlossen sind, gilt
-die Verordnung des EDI vom 25. November 20152 über das Förderungskonzept
+die Verordnung des EDI vom 25. November 20153 über das Förderungskonzept
 2016 für die Unterstützung von Organisationen kulturell tätiger Laien.
 Art. 8
 
@@ -160,7 +163,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2016 in Kraft.
 
-2
+3
 
 [AS 2015 5609]
 

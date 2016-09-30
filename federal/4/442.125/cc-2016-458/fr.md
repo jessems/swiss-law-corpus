@@ -4,8 +4,8 @@ sr: "442.125"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/458"
 title: "Ordonnance du DFI du 5 juillet 2016 relative au régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/458/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-458-20160901-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/458/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-458-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 relative au régime d’encouragement des organisations
 d’amateurs actifs dans le domaine culturel
-du 5 juillet 2016 (Etat le 1er septembre 2016)
+du 5 juillet 2016 (Etat le 1er octobre 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 28, al. 1, de la loi du 11 décembre 2009 sur l’encouragement de la culture1,
@@ -107,9 +107,9 @@ Art. 4
 1 Le nombre de membres actifs représentés est déterminant pour le calcul des contri-
 
 butions.
-2 Les contributions ne peuvent excéder 25 % des coûts de l’activité courante de
+2 Les contributions ne peuvent excéder 50 % des coûts de l’activité courante de
 
-l’organisation au sens de l’art. 2, al. 1.
+l’organisation au sens de l’art. 2, al. 1.2
 
 Section 5
 
@@ -132,6 +132,11 @@ d’encouragement.
 contrat définit notamment le montant des contributions d’exploitation et les prestations à fournir.
 
 2
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 6 sept. 2016, en vigueur depuis le
+1er oct. 2016 (RO 2016 3175).
 
 Régime d’encouragement des organisations d’amateurs actifs
 dans le domaine culturel. O du DFI
@@ -165,14 +170,14 @@ Art. 7
 Disposition transitoire
 
 Les procédures non closes au moment de l’entrée en vigueur de la présente ordonnance sont régies par l’ordonnance du DFI du 25 novembre 2015 instituant un
-régime d’encouragement des organisations d’amateurs actifs dans le domaine culturel pour l’année 20162.
+régime d’encouragement des organisations d’amateurs actifs dans le domaine culturel pour l’année 20163.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2016.
 
-2
+3
 
 [RO 2015 5609]
 
