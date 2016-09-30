@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2013-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/4196/show_as_json"
+version: "2016-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/4640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Personalrecht
 
 (Personalrechtsverordnung; PRV)
 
-Vom 25.06.2007 (Stand 01.06.2013)
+Vom 25.06.2007 (Stand 01.10.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -78,7 +78,7 @@ beschliesst:
   -  den Geschäftsleiter oder die Geschäftsleiterin der Ausgleichskasse des Kantons Solothurn und der Invalidenversicherungs-Stelle des Kantons Solothurn sowie für den Direktor oder die Direktorin der Solothurnischen Gebäudeversicherung und der Kantonalen Pensionskasse Solothurn;
   -  den Direktor oder die Direktorin der land- und hauswirtschaftlichen Schule Wallierhof;
   -  die Angehörigen des Polizeikorps;
-  -  die Lehrpersonen an den Mittel- und Berufsschulen;
+  -  die Lehrpersonen an den kantonalen Schulen;
 - b) die Gerichtsverwaltungskommission für die Arbeitnehmenden der Gerichte;
 - c) die Solothurner Spitäler AG für die Arbeitnehmenden der Spitäler;
 - d) die Ausgleichskasse des Kantons Solothurn, die Invalidenversicherungs-Stelle des Kantons Solothurn, die Solothurnische Gebäudeversicherung und die Kantonale Pensionskasse Solothurn für die ihnen unterstellten Arbeitnehmenden;
@@ -115,7 +115,7 @@ beschliesst:
 
 <sup>1</sup> Die zur Durchführung des Auswahlverfahrens zuständige Dienststelle unterbreitet dem Personalamt auf dem Dienstweg den begründeten Anstellungsantrag, soweit die Anstellung nicht in ihre Kompetenzen fällt.
 
-<sup>2</sup> Wenn der Regierungsrat für die Anstellung zuständig ist, unterbreitet das Personalamt dem Regierungsrat auf dem Dienstweg den Anstellungsantrag zusammen mit einem Vorschlag zur Festsetzung des Lohnen.
+<sup>2</sup> Wenn der Regierungsrat für die Anstellung zuständig ist, unterbreitet das Personalamt dem Regierungsrat auf dem Dienstweg den Anstellungsantrag zusammen mit einem Vorschlag zur Festsetzung des Lohnes.
 
 <sup>3</sup> Die Gerichte sowie die Gerichtsverwaltung unterbreiten ihren Anstellungsantrag der Gerichtsverwaltungskommission. Vorgängig holen sie beim Personalamt einen Vorschlag zur Festsetzung des Lohnes ein.
 
@@ -160,6 +160,8 @@ beschliesst:
 ###### § 16 <sup>bis</sup>\* Aufsichts- und Weisungsrecht
 
 <sup>1</sup> Zur Gewährleistung der einheitlichen Anwendung der personalrechtlichen Bestimmungen hat das Personalamt gegenüber den dezentralen Anstellungsbehörden und den Ämtern ein Aufsichts- und Weisungsrecht.
+
+<sup>2</sup> Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass von Weisungen an.\*
 
 ## 3.2. Verwaltung und kantonale Anstalten
 
@@ -210,7 +212,7 @@ beschliesst:
 - h) den Entscheid über einen zusätzlichen Lohnnachgenuss (§ 49 Abs. 2 StPG);
 - i) den Entscheid über den Rechtsbeistand (§ 207 Abs. 3 GAV);
 - j) die Zustimmung über den Beizug einer externen Fachperson durch die Vertrauensperson (§ 220 Abs. 4 Bst. c GAV);
-- k) die ausnahmsweise Erhöhung des Grundlohnes um höchstens 10 Prozent (§ 240 Bst. b GAV);
+- k)\* die ausnahmsweise Erhöhung des Grundlohnes um höchstens 20 Prozent (§ 240 Bst. b GAV);
 - l) die Ausrichtung einer Funktionszulage (§ 140 Abs. 2 GAV);
 - m) die Ermächtigung zur Aussage vor Gericht (§ 39 Abs. 4 StPG);
 - n) alle Entscheide, die nach bisherigem Recht von den Spitälern getroffen wurden, wie:
@@ -221,6 +223,7 @@ beschliesst:
   -  die Anstellung von Praktikanten und Praktikantinnen in den Spitälern (§ 325 GAV);
   -  die Sicherstellung eines geordneten Dienstbetriebes im Sinne von § 71 GAV;
   -  die Festlegung des Stichtages nach § 79 Absatz 1 GAV.
+- o)\* den Erlass von Weisungen über Inhalt und Form der Stellenbeschreibung sowie über das Stelleninserat.
 
 <sup>3</sup> Die Solothurner Spitäler AG regelt die internen Zuständigkeiten in einem Reglement.
 
@@ -228,9 +231,11 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann Abgangsentschädigungen beschliessen.
 
-###### § 21 Besondere Anstellungsbedingungen für Chefärzte und Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen
+###### § 21 Zusätzlich vertragliche Regelungen für den oder die CEO, den ärztlichen Direktor oder die ärztliche Direktorin, die Chefärzte und die Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen\*
 
-<sup>1</sup> Der Regierungsrat beschliesst die besonderen Anstellungsbedingungen für den Direktionspräsidenten oder die Direktionspräsidentin, den ärztlichen Direktor oder die ärztliche Direktorin, die Chefärzte und die Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen in Abweichung vom GAV auf Vorschlag der Solothurner Spitäler AG (§ 2 Abs. 3 und § 45<sup>bis</sup> Abs. 2 StPG).\*
+<sup>1</sup> Der Regierungsrat beschliesst zusätzlich vertragliche Regelungen für den oder die CEO und für den ärztlichen Direktor oder die ärztliche Direktorin in Abweichung vom GAV auf Vorschlag der Solothurner Spitäler AG (§ 45<sup>bis</sup> Abs. 2 StPG).\*
+
+<sup>2</sup> Das kantonale Spital kann mit den Chefärzten oder den Chefärztinnen sowie den leitenden Ärzten oder den leitenden Ärztinnen zusätzlich vertragliche Regelungen treffen (§ 2 Abs. 3 StPG).\*
 
 ###### § 22 Prämien für die obligatorische Nichtberufsunfallversicherung
 
@@ -246,7 +251,7 @@ beschliesst:
 
 ###### § 25 Weisungen des Personalamtes
 
-<sup>1</sup> Die Befugnis des Personalamtes, Weisungen über den wesentlichen Inhalt des Anstellungsvertrages (§ 38 Abs. 3 GAV), über Inhalt und Form der Stellenbeschreibung (§ 6 Abs. 2) sowie über das Stelleninserat (§ 9 Abs. 2) zu erlassen, gilt auch gegenüber der Solothurner Spitäler AG.
+<sup>1</sup> Die Befugnis des Personalamtes, Weisungen über den wesentlichen Inhalt des Anstellungsvertrages (§ 38 Abs. 3 GAV) zu erlassen, gilt auch gegenüber der Solothurner Spitäler AG.\*
 
 <sup>2</sup> Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass solcher Weisungen an.
 
@@ -356,6 +361,14 @@ GS 102, 133
 | 29.11.2011 | 01.08.2012 | § 13 Abs. 6 | geändert | GS 2011, 62 |
 | 29.11.2011 | 01.08.2012 | § 16 Abs. 3 | geändert | GS 2011, 62 |
 | 28.05.2013 | 01.06.2013 | § 17 Abs. 1, b<sup>bis</sup>) | eingefügt | GS 2013, 18 |
+| 05.07.2016 | 01.10.2016 | § 8 Abs. 1, a), 5. | geändert | GS 2016, 23 |
+| 05.07.2016 | 01.10.2016 | § 16 <sup>bis</sup> Abs. 2 | eingefügt | GS 2016, 23 |
+| 05.07.2016 | 01.10.2016 | § 19 Abs. 2, k) | geändert | GS 2016, 23 |
+| 05.07.2016 | 01.10.2016 | § 19 Abs. 2, o) | eingefügt | GS 2016, 23 |
+| 05.07.2016 | 01.10.2016 | § 21 | Sachüberschrift geändert | GS 2016, 23 |
+| 05.07.2016 | 01.10.2016 | § 21 Abs. 1 | geändert | GS 2016, 23 |
+| 05.07.2016 | 01.10.2016 | § 21 Abs. 2 | eingefügt | GS 2016, 23 |
+| 05.07.2016 | 01.10.2016 | § 25 Abs. 1 | geändert | GS 2016, 23 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -366,13 +379,21 @@ GS 102, 133
 | § 5 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 5 Abs. 2 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 5 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 8 Abs. 1, a), 5. | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
 | § 8 Abs. 1, f) | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 13 Abs. 6 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13 Abs. 7 | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
 | § 16 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 16 <sup>bis</sup> | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
+| § 16 <sup>bis</sup> Abs. 2 | 05.07.2016 | 01.10.2016 | eingefügt | GS 2016, 23 |
 | § 17 Abs. 1, b<sup>bis</sup>) | 28.05.2013 | 01.06.2013 | eingefügt | GS 2013, 18 |
+| § 19 Abs. 2, k) | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
+| § 19 Abs. 2, o) | 05.07.2016 | 01.10.2016 | eingefügt | GS 2016, 23 |
+| § 21 | 05.07.2016 | 01.10.2016 | Sachüberschrift geändert | GS 2016, 23 |
 | § 21 Abs. 1 | 28.06.2011 | 01.11.2011 | geändert | GS 2011, 33 |
+| § 21 Abs. 1 | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
+| § 21 Abs. 2 | 05.07.2016 | 01.10.2016 | eingefügt | GS 2016, 23 |
+| § 25 Abs. 1 | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
 
 [^1]: BGS 126.1.
 [^2]: BGS 126.3.
