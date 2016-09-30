@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.510"
 title: "Verordnung über den Justizvollzug im Kanton Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51936/it"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/51938/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9806"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'esecuzione giudiziaria nel Cantone dei
 Grigioni (Ordinanza sull'esecuzione giudiziaria)
-del 22 dicembre 2009 (stato 1 gennaio 2013)
+del 22 dicembre 2009 (stato 1 ottobre 2016)
 
 emanata dal Governo il 22 dicembre 2009
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 3 della legge sull'esecuzione
@@ -32,6 +32,9 @@ Per il resto l'Ufficio è competente per l'assistenza riabilitativa, per il cont
 norme di condotta e per l'assistenza sociale a persone che hanno commesso reati nel
 Cantone dei Grigioni, per la consulenza a persone che esercitano violenza e per altri
 compiti assegnatigli per legge, ordinanza o direttiva.
+3
+L'Ufficio della migrazione e del diritto civile è competente per l'esecuzione
+dell'espulsione. *
 Art. 2
 Esecuzione di decisioni penali
 1
@@ -40,8 +43,6 @@ a)
 esegue le pene detentive pronunciate da tribunali e autorità di perseguimento
 penale grigionesi, il lavoro di pubblica utilità ordinato, le misure ambulatoriali
 e stazionarie, l'internamento, nonché le pene detentive e le misure la cui espiazione è iniziata anticipatamente;
-b)
-si occupa dell'assistenza riabilitativa e controlla le norme di condotta imposte;
 1)
 2)
 
@@ -53,11 +54,13 @@ CSC 350.500
 1
 
 350.510
+b)
 c)
 d)
 e)
 f)
 
+si occupa dell'assistenza riabilitativa e controlla le norme di condotta imposte;
 su incarico della Procura dei minorenni esegue tutte le misure protettive e le
 pene, salvo le multe conformemente alla legge federale sul diritto penale mi norile1);
 su incarico della Procura dei minorenni accompagna i minori condannati con
@@ -100,8 +103,6 @@ d)
 soppressione di misure stazionarie (art. 62c CP);
 e)
 disposizione del trattamento stazionario se necessario per dare inizio al trattamento ambulatoriale (art. 63 cpv. 3 CP);
-f)
-soppressione del trattamento ambulatoriale (art. 63a CP);
 1)
 2)
 3)
@@ -117,6 +118,7 @@ CSC 350.500
 RS 311.0
 
 350.510
+f)
 g)
 h)
 i)
@@ -129,16 +131,17 @@ o)
 p)
 q)
 
+soppressione del trattamento ambulatoriale (art. 63a CP);
 concessione della liberazione condizionale e definitiva dall'internamento
 (art. 64a CP);
 esecuzione della pena detentiva in forma di semiprigionia o di esecuzione per
-giorni (art. 77b e art 79 cpv. 2 CP1));
+giorni (art. 77b e art 79 cpv. 2 CP3));
 concessione della liberazione condizionale dall'esecuzione della pena (art. 86
 CP);
 determinazione del periodo di prova e norme di condotta in caso di liberazione
 con la condizionale dall'esecuzione delle pene e dall'esecuzione delle misure
 stazionarie (art. 87 CP);
-interruzione dell'esecuzione (art. 90 e 92 CP e art. 19 LEG2));
+interruzione dell'esecuzione (art. 90 e 92 CP e art. 19 LEG4));
 sospensione della pena (art. 9 dell'ordinanza sul Codice penale e sul Codice
 penale militare);
 determinazione dell'idoneità alla detenzione (art. 17 LEG);
@@ -154,7 +157,7 @@ Proposte d'esecuzione
 L'Ufficio inoltra ai tribunali e alle autorità di perseguimento penale competenti delle proposte in particolare per le decisioni seguenti:
 a)
 decisione successiva all'interruzione del lavoro di utilità pubblica (art. 39
-CP3));
+CP5));
 b)
 protrazione della misura stazionaria (art. 59 cpv. 4 CP e art. 60 cpv. 4 CP);
 c)
@@ -170,14 +173,10 @@ protrazione del trattamento ambulatoriale (art. 63 cpv. 4 CP);
 g)
 decisione successiva alla soppressione del trattamento ambulatoriale per mancanza di prospettive di successo o raggiungimento della durata massima
 (art. 63b cpv. 2-5 CP);
-h)
-protrazione del periodo di prova, dell'assistenza riabilitativa e delle norme di
-condotta per internati liberati condizionalmente, per ovviare al rischio che
-l'autore commetta nuovi reati ai sensi dell'articolo 64 cpv. 1 CP (art. 64a cpv. 2
-CP);
-1)
-2)
+
 3)
+4)
+5)
 
 RS 311.0
 CSC 350.500
@@ -186,6 +185,8 @@ RS 311.0
 3
 
 350.510
+h)
+
 i)
 j)
 k)
@@ -194,6 +195,10 @@ m)
 n)
 o)
 
+protrazione del periodo di prova, dell'assistenza riabilitativa e delle norme di
+condotta per internati liberati condizionalmente, per ovviare al rischio che
+l'autore commetta nuovi reati ai sensi dell'articolo 64 cpv. 1 CP (art. 64a cpv. 2
+CP);
 modifica della sanzione (art. 65 CP1));
 protrazione del periodo di prova, dell'assistenza riabilitativa e delle norme di
 condotta per internati liberati condizionalmente, che hanno commesso reati ai
@@ -229,12 +234,6 @@ b)
 il reclutamento, l'istruzione e l'accompagnamento di collaboratori volontari
 che assistono condannati e detenuti. I volontari assistono le persone loro affidate a titolo onorifico. Le spese in contanti possono essere indennizzate.
 
-1.3. PENITENZIARI NEL CANTONE DEI GRIGIONI
-Art. 9
-Penitenziari
-1
-L'Ufficio gestisce il Penitenziario Sennhof a Coira e il Penitenziario Realta a Cazis.
-
 1)
 2)
 
@@ -244,6 +243,11 @@ RS 311.0
 RS 311.1
 
 350.510
+1.3. PENITENZIARI NEL CANTONE DEI GRIGIONI
+Art. 9
+Penitenziari
+1
+L'Ufficio gestisce il Penitenziario Sennhof a Coira e il Penitenziario Realta a Cazis.
 Art. 10
 Penitenziario Sennhof
 1
@@ -296,15 +300,13 @@ b)
 condannati all'internamento;
 c)
 condannati all'esecuzione di misure stazionarie, fino a quando non vi è la possibilità di un collocamento in un'istituzione adeguata;
-d)
-persone in carcerazione preliminare, in vista del rinvio forzato e cautelativa;
-e) * in casi urgenti, persone ricoverate a scopo di assistenza dall'autorità di protezione degli adulti; la permanenza deve di regola essere soltanto di breve durata.
-
 5
 
 350.510
+d)
+persone in carcerazione preliminare, in vista del rinvio forzato e cautelativa;
+e) * in casi urgenti, persone ricoverate a scopo di assistenza dall'autorità di protezione degli adulti; la permanenza deve di regola essere soltanto di breve durata.
 4
-
 È fatta salva l'esecuzione di misure penali in base al Concordato, per quanto il penitenziario sia adatto a questo tipo di esecuzione.
 
 2. Procedura per l'esecuzione
@@ -317,21 +319,35 @@ Alla procedura d'esecuzione nel diritto penale minorile sono applicabili per ana
 2.2. TRASMISSIONE DELLE DECISIONI, ESAME
 PRELIMINARE E COMUNICAZIONI
 Art. 13
-Trasmissione delle decisioni
+Trasmissione delle decisioni all'Ufficio *
 1
 I tribunali e le autorità penali trasmettono senza indugio all'Ufficio le loro sentenze,
-decisioni di esecuzione e mandati penali.
+le loro decisioni di esecuzione e i loro decreti d'accusa. *
 2
 Se è stata allestita una perizia psichiatrica, questa deve essere trasmessa all'Ufficio.
 3
 L'Ufficio può richiedere ai tribunali e alle autorità penali ulteriore documentazione
 e atti d'istruttoria.
+Art. 13a *
+
+Trasmissione delle decisioni all'Ufficio della migrazione e del diritto
+civile
+1
+I tribunali e le autorità penali trasmettono senza indugio all'Ufficio della migrazio ne e del diritto civile le loro sentenze, le loro decisioni di esecuzione e i loro decreti
+d'accusa passati in giudicato per la cui esecuzione è competente l'Ufficio della migrazione e del diritto civile.
+2
+In questi casi l'Ufficio della migrazione e del diritto civile può richiedere ai tribu nali e alle autorità penali ulteriore documentazione e atti d'istruttoria.
 Art. 14
 Esame preliminare
 1
 L'Ufficio esamina la propria competenza, l'esecutorietà e la questione di sanzioni
 pendenti in altri Cantoni e disciplina l'assunzione o la cessione dell'esecuzione.
+
+6
+
+350.510
 2
+
 Per chiarire la questione dell'assunzione dell'esecuzione di sentenze penali straniere, l'Ufficio richiede una dichiarazione d'esecutorietà al tribunale. È responsabile
 quel tribunale che avrebbe giudicato il fatto se fosse stato commesso in Svizzera.
 Art. 15
@@ -344,17 +360,11 @@ all'esecuzione di pene e di misure stazionarie;
 b)
 al RIPOL (sistema di ricerca informatizzato di polizia) il passaggio a un regime aperto di persone soggette all'esecuzione di pene e di misure stazionarie,
 condannate per aver commesso un reato pericoloso per la collettività;
-
-6
-
-350.510
 c)
-
-d)
-
 alla Polizia scientifica, la cancellazione del profilo del DNA realizzato, quando una persona è stata condannata all'espiazione di una pena detentiva senza la
 condizionale, di lavoro di pubblica utilità, di una prestazione personale, di una
 misura o di una misura di protezione;
+d)
 a terzi previa richiesta scritta, il passaggio a un regime aperto nei confronti di
 delinquenti.
 
@@ -375,7 +385,12 @@ Tipo, forma e durata dell'esecuzione
 1
 L'Ufficio stabilisce il luogo, il periodo, nonché il tipo e la forma del lavoro di pubblica utilità da prestare. Esso può vincolare il lavoro di pubblica utilità a condizioni e
 oneri.
+
+7
+
+350.510
 2
+
 Per settimana devono di regola essere prestate almeno otto ore di lavoro di pubblica utilità. Il lavoro di pubblica utilità deve essere prestato entro un periodo di al massimo due anni e in caso di contravvenzioni entro un anno. Il periodo inizia con il primo giorno di lavoro.
 Art. 19
 Modalità dell'esecuzione
@@ -389,12 +404,7 @@ notifica all'Ufficio irregolarità e problemi nello svolgimento del lavoro.
 Il lavoro di pubblica utilità va prestato a titolo gratuito. Il condannato si assume le
 spese personali necessarie per svolgere il lavoro di pubblica utilità, segnatamente le
 spese per recarsi al lavoro e le spese di vitto.
-
-7
-
-350.510
 4
-
 Per quanto riguarda le condizioni quadro per lo svolgimento del lavoro di pubblica
 utilità, si applicano le direttive della Commissione della Svizzera orientale per l'ese cuzione delle pene concernenti l'esecuzione di lavoro di pubblica utilità.
 Art. 20
@@ -420,6 +430,14 @@ Sospensione
 1
 Se nei confronti del condannato viene avviata un'inchiesta penale per un delitto o
 un crimine e se egli si trova in detenzione preventiva, l'esecuzione del lavoro di pubblica utilità può essere sospesa al massimo per sei mesi.
+
+1)
+
+8
+
+RS 311.0
+
+350.510
 Art. 23
 Cessazione
 1
@@ -441,14 +459,6 @@ si trova per oltre sei mesi in detenzione preventiva.
 L'Ufficio comunica la cessazione del lavoro di pubblica utilità al tribunale o
 all'autorità che lo ha ordinato, motivandola e indicando il numero di ore di lavoro di
 pubblica utilità prestate.
-
-1)
-
-8
-
-RS 311.0
-
-350.510
 Art. 24
 Conclusione
 1
@@ -479,7 +489,11 @@ b)
 il condannato ha il diritto di presenza in Svizzera;
 c)
 durante l'espiazione della pena il condannato può continuare a lavorare o seguire una formazione riconosciuta nella misura di almeno il 50 percento. Il lavoro domestico ed educativo, nonché i programmi occupazionali per i disoccupati sono equiparati;
+9
+
+350.510
 d)
+
 il condannato può garantire il rispetto delle condizioni quadro della semiprigionia e il regolamento interno dell'istituzione d'esecuzione.
 2
 L'Ufficio può rilasciare l'autorizzazione con condizioni o con oneri.
@@ -497,10 +511,6 @@ a)
 i proventi rimanenti non coprirebbero il minimo vitale o
 b)
 verrebbe compromesso l'adempimento dei suoi obblighi assistenziali legali.
-
-9
-
-350.510
 Art. 28
 
 Regolamentazioni comuni
@@ -529,6 +539,14 @@ periodo d'esecuzione già iniziato viene concluso.
 La nuova pena non può essere scontata in regime di esecuzione per giorni. Non è
 possibile l'espiazione in semiprigionia, se già la prima pena è stata espiata in questa
 forma. È fatto salvo l'articolo 44 capoverso 3 della presente ordinanza.
+
+1)
+
+10
+
+RS 311.0
+
+350.510
 Art. 30
 
 Esecuzione ordinaria
@@ -548,14 +566,6 @@ Art. 31
 Sono considerate chiuse le istituzioni d'esecuzione o sezioni di istituzioni d'esecuzione che per via della loro struttura e della loro gestione sono atte a evitare fughe o
 pericoli per terzi. Se non entrano in considerazione altre forme d'esecuzione, le pene
 detentive e l'internamento vengono scontati in regime chiuso.
-
-1)
-
-10
-
-RS 311.0
-
-350.510
 Art. 32
 Lavoro e alloggio in esternato
 1
@@ -583,7 +593,11 @@ d'inizio dell'espiazione della pena, il luogo d'esecuzione, nonché ulteriori de
 come il tempo di lavoro, di presenza e di assenza, la partecipazione alle spese, ecc.
 Nel fare questo tiene conto del luogo di domicilio e di lavoro o di formazione del
 condannato.
+11
+
+350.510
 3
+
 L'istituzione d'esecuzione impartisce norme di condotta da osservare per il lavoro
 esterno all'istituzione d'esecuzione e stipula gli accordi necessari con i datori di lavoro e i collocati.
 4
@@ -602,14 +616,9 @@ Su domanda del condannato, l'Ufficio può posticipare l'inizio dell'espiazione d
 pena se in questo modo:
 a)
 possono essere evitati notevoli rischi per la salute o altri notevoli svantaggi irreparabili e
-11
-
-350.510
 b)
-
 non viene né messa in dubbio l'esecuzione della pena né esistono rischi elevati
 per terzi.
-
 Art. 36
 4. Arresto e accompagnamento da parte della polizia
 1
@@ -632,7 +641,12 @@ Art. 38
 Mandato d'esecuzione e obbligo d'informazione
 1
 L'Ufficio decide in quale istituzione d'esecuzione avviene l'esecuzione.
+
+12
+
+350.510
 2
+
 Esso mette a disposizione dell'istituzione incaricata dell'esecuzione il mandato
 d'esecuzione provvisto dei principali dati dell'esecuzione, nonché una copia della
 sentenza motivata, eventuali perizie psichiatriche e le altre informazioni necessarie
@@ -653,7 +667,7 @@ Art. 40
 A chi sconta una pena detentiva in regime di esecuzione per giorni non vengono
 concessi né congedi né uscite.
 
-12
+13
 
 350.510
 Art. 41
@@ -702,10 +716,10 @@ un crimine, l'esecuzione della semiprigionia può essere sospesa e in caso di un
 1)
 2)
 
-CSC 350.500
-CSC 350.500
+14
 
-13
+CSC 350.500
+CSC 350.500
 
 350.510
 Art. 45
@@ -753,7 +767,7 @@ presso un datore di lavoro privato.
 Affari personali, professionali e giuridici devono essere regolati durante l'orario di
 lavoro, il congedo o le uscite.
 
-14
+15
 
 350.510
 Art. 48
@@ -804,9 +818,9 @@ Commissione della Svizzera orientale per l'esecuzione delle pene concernenti la 
 
 1)
 
-CSC 350.500
+16
 
-15
+CSC 350.500
 
 350.510
 Art. 51
@@ -853,15 +867,16 @@ non sono più pericolosi o
 b)
 terzi possono essere protetti in misura sufficiente da un pericolo residuo, mediante misure di accompagnamento.
 
-1)
+2.6. MISURE TERAPEUTICHE
+2.6.1. Avvio dell'esecuzione
 
-16
+1)
 
 RS 311.0
 
+17
+
 350.510
-2.6. MISURE TERAPEUTICHE
-2.6.1. Avvio dell'esecuzione
 Art. 54
 
 Misure ambulatoriali
@@ -901,22 +916,23 @@ e istituzioni terapeutiche statali o in istituzioni private riconosciute.
 2
 Se esiste il pericolo che il condannato si dia alla fuga o commetta nuovi reati, secondo l'articolo 59 CP la misura viene attuata in un'istituzione psichiatrica o d'esecuzione delle misure chiusa oppure in un'istituzione d'esecuzione chiusa che disponga
 di una relativa offerta terapeutica.
-
-1)
-2)
-
-RS 311.0
-RS 311.0
-
-17
-
-350.510
 3
-
 Le misure secondo l'articolo 61 CP3) per i giovani uomini adulti vengono attuate in
 un centro di misure per giovani adulti. Per questa misura, di regola le giovani donne
 adulte vengono collocate nelle istituzioni d'esecuzione a Hindelbank o in un'altra
 istituzione per l'esecuzione delle misure prevista a questo scopo.
+
+1)
+2)
+3)
+
+18
+
+RS 311.0
+RS 311.0
+RS 311.0
+
+350.510
 Art. 57
 2. Regolamentazione dell'esecuzione
 1
@@ -950,18 +966,15 @@ Per lo svolgimento e le condizioni quadro di terapie stazionarie della dipendenz
 fanno stato le direttive della Commissione della Svizzera orientale per l'esecuzione
 delle pene concernenti l'esecuzione di terapie stazionarie della dipendenza.
 
-3)
-
-18
-
-RS 311.0
-
-350.510
 2.6.2. Svolgimento e conclusione
 Art. 61
 Consulenza sociale
 1
 Allo scopo di promuovere l'integrazione sociale del condannato l'Ufficio può completare l'esecuzione della misura con una consulenza sociale.
+
+19
+
+350.510
 Art. 62
 Consulenza sociale
 1
@@ -1003,18 +1016,19 @@ Interruzione dell'esecuzione della misura
 1
 L'autorizzazione dell'interruzione della misura secondo l'articolo 92 CP1) può essere vincolata a condizioni sul comportamento, sull'ulteriore trattamento, sul luogo di
 dimora, sull'obbligo di notifica, nonché alla disposizione di una sorveglianza o assistenza.
-1)
-
-RS 311.0
-
-19
-
-350.510
 Art. 66
 Delinquenti pericolosi
 1
 La determinazione della pericolosità pubblica e la procedura per l'esecuzione si
 conformano all'articolo 53 della presente ordinanza.
+
+1)
+
+20
+
+RS 311.0
+
+350.510
 Art. 67
 Inattuabilità della misura
 1
@@ -1054,18 +1068,7 @@ All'istituzione d'esecuzione vengono messi a disposizione a seconda del motivo d
 entrata:
 a)
 la sentenza penale motivata per iscritto e passata in giudicato;
-
-1)
-2)
-
-20
-
-RS 311.0
-CSC 350.500
-
-350.510
 b)
-
 in caso di carcerazione di sicurezza, il dispositivo scritto della sentenza o la
 decisione scritta dell'autorità competente;
 c) * in caso di persone ricoverate a scopo di assistenza la decisione di ricovero;
@@ -1073,7 +1076,18 @@ d)
 perizie psichiatriche esistenti;
 e)
 un estratto recente del casellario giudiziale.
+
+1)
+2)
+
+RS 311.0
+CSC 350.500
+
+21
+
+350.510
 3
+
 In caso di collocamento per ordine della polizia non basato su una decisione scritta
 di un ufficio competente, il Comando di polizia oppure in casi urgenti l'agente di polizia che esegue il collocamento deve consegnare all'istituzione d'esecuzione il rapporto sull'arresto. Quale allegato al rapporto sull'arresto deve essere consegnato un
 elenco in duplice copia degli effetti personali del collocato, firmato dallo stesso.
@@ -1108,18 +1122,18 @@ Piano d'esecuzione
 Dopo l'entrata ed effettuati i necessari accertamenti, per ogni collocato che deve
 scontare una pena o misura viene allestito un piano d'esecuzione. Se la permanenza è
 inferiore ai sei mesi, viene allestito un piano d'esecuzione semplice.
+2
+Il piano d'esecuzione deve in particolare contenere indicazioni sul collocamento,
+sull'occupazione lavorativa interna, sulla formazione e sul perfezionamento, sull'elaborazione del delitto, sulle misure di assistenza particolari o sulla necessità di terapia, sulla riparazione del danno, sulle relazioni con il mondo esterno e sulla preparazione alla vita in libertà.
 1)
+
+22
 
 CSC 350.500
 
-21
-
 350.510
-2
-
-Il piano d'esecuzione deve in particolare contenere indicazioni sul collocamento,
-sull'occupazione lavorativa interna, sulla formazione e sul perfezionamento, sull'elaborazione del delitto, sulle misure di assistenza particolari o sulla necessità di terapia, sulla riparazione del danno, sulle relazioni con il mondo esterno e sulla preparazione alla vita in libertà.
 3
+
 Per il resto fanno stato le direttive della Commissione della Svizzera Orientale per
 l'esecuzione delle pene concernenti la pianificazione dell'esecuzione.
 Art. 74
@@ -1156,26 +1170,25 @@ c)
 l'inventario delle celle o delle camere;
 d)
 l'ordine del giorno, la consumazione dei pasti, gli orari di lavoro e di forma zione, il tempo libero, nonché la libertà di movimento all'interno dell'istituzione d'esecuzione;
-
-22
+e)
+il versamento e l'impiego della retribuzione o dello stipendio, nonché l'importo massimo che viene versato in contanti;
+f)
+il possesso di denaro in contanti;
+g)
+l'acquisto, il possesso e l'utilizzo di libri, riviste, apparecchi elettronici e il noleggio di apparecchi elettronici;
+h)
+l'acquisto di oggetti per l'uso proprio;
+i)
+cosa e quanto i collocati possono ricevere da terzi;
+23
 
 350.510
-e)
-f)
-g)
-h)
-i)
 j)
 k)
 l)
 m)
 n)
 
-il versamento e l'impiego della retribuzione o dello stipendio, nonché l'importo massimo che viene versato in contanti;
-il possesso di denaro in contanti;
-l'acquisto, il possesso e l'utilizzo di libri, riviste, apparecchi elettronici e il noleggio di apparecchi elettronici;
-l'acquisto di oggetti per l'uso proprio;
-cosa e quanto i collocati possono ricevere da terzi;
 l'igiene e il fumo;
 le attività sportive e altre attività del tempo libero;
 le visite mediche, dentarie e psichiatriche, nonché l'assistenza spirituale;
@@ -1208,22 +1221,23 @@ Obbligo al lavoro, formazione professionale e perfezionamento
 1
 A norma di legge (art. 81 CP)1) ogni detenuto è obbligato al lavoro. Fatti salvi la semiprigionia, nonché l'alloggio e il lavoro in esternato, il lavoro viene di regola svolto
 nelle aziende dell'istituzione d'esecuzione.
-1)
-
-RS 311.0
-
-23
-
-350.510
 2
-
 Nei limiti delle sue possibilità l'istituzione d'esecuzione provvede a offerte per la
 formazione e il perfezionamento personali dei collocati.
 3
 La partecipazione a misure di formazione e di perfezionamento è obbligatoria per i
 collocati che svolgono un apprendistato, una formazione professionale di base con
 attestato o un corso di qualificazione professionale.
+
+1)
+
+24
+
+RS 311.0
+
+350.510
 4
+
 L'Ufficio sostiene programmi e progetti nell'ambito della promozione della formazione. Esso può delegare all'istituzione d'esecuzione la determinazione dei contenuti,
 la strutturazione e l'organizzazione.
 Art. 80
@@ -1255,12 +1269,7 @@ eventi particolari la retribuzione può essere inferiore al minimo, cosa che va 
 In caso di arresto e di rifiuto del lavoro non viene versata alcuna retribuzione, in
 caso di inabilità al lavoro di cui il collocato non ha colpa viene versato il minimo, ad
 ogni modo non più di quanto l'interessato percepiva prima di diventare inabile al la voro.
-
-24
-
-350.510
 3
-
 La retribuzione viene ripartita in modo proporzionale tra il conto vincolato e il conto libero, nonché usata per la riparazione del danno:
 a) * tra il 30 e il 50 per cento della retribuzione viene accreditato al conto vincolato e versato o eccezionalmente consegnato in contanti il giorno della liberazione al collocato, oppure al curatore o al Servizio di esecuzione o di assistenza
 riabilitativa a favore del collocato, secondo gli accordi presi con i competenti
@@ -1269,6 +1278,10 @@ autorità competenti. In caso di divergenze decide la direzione dell'istituzione
 d'esecuzione;
 b)
 la parte rimanente della retribuzione viene accreditata al conto libero.
+
+25
+
+350.510
 Art. 83
 Utilizzo del credito in caso di fuga o di decesso
 1
@@ -1301,12 +1314,7 @@ Art. 86
 Medicamenti e generi voluttuari
 1
 Sono vietati il consumo, il possesso e il commercio di alcol, medicamenti non prescritti e di stupefacenti o sostanze dagli effetti simili.
-
-25
-
-350.510
 2
-
 L'istituzione d'esecuzione provvede ai controlli necessari (analisi delle urine, del
 sangue, della saliva, test del palloncino). In caso di risultato positivo le spese per il
 test sono a carico del collocato.
@@ -1319,7 +1327,12 @@ Art. 88
 Cura del corpo e promozione della salute
 1
 I collocati sono tenuti alla regolare igiene del corpo.
+
+26
+
+350.510
 2
+
 L'istituzione d'esecuzione adotta misure volte alla promozione della salute, alla
 prevenzione di rischi per la salute e alla protezione contro malattie trasmissibili. I
 collocati sono tenuti ad assumersi la propria responsabilità.
@@ -1350,10 +1363,6 @@ consenso all'Ufficio collocante. In casi urgenti la direzione dell'istituzione d
 2
 In caso di collocati per i quali esiste il rischio di fuga o che sono pericolosi per la
 collettività, deve essere garantita la sorveglianza.
-
-26
-
-350.510
 Art. 91
 Assicurazioni
 1
@@ -1361,6 +1370,10 @@ L'istituzione d'esecuzione provvede all'assicurazione malattia del collocato pre
 2
 Il collocato è responsabile per il pagamento dei contributi per l'assicurazione malattia e infortuni. Lo stesso vale per l'assicurazione per la vecchiaia e per i superstiti
 (AVS) e l'assicurazione per l'invalidità (AI).
+
+27
+
+350.510
 Art. 92
 Consulenza sociale
 1
@@ -1393,12 +1406,7 @@ Libri, giornali, abbonamenti
 1
 L'istituzione d'esecuzione mette a disposizione dei collocati una selezione di libri e
 giornali.
-
-27
-
-350.510
 2
-
 Con il consenso dell'istituzione d'esecuzione, i collocati possono acquistare libri a
 proprie spese, segnatamente testi didattici e letteratura specialistica. Lo stesso vale
 per gli abbonamenti a giornali o riviste, che devono essere consegnati direttamente
@@ -1407,6 +1415,10 @@ dall'editore.
 È vietato acquistare, possedere e trasmettere a terzi libri, giornali e riviste il cui
 contenuto non è conforme alle prescrizioni legali. L'istituzione d'esecuzione può in
 ogni momento eseguire dei controlli.
+
+28
+
+350.510
 Art. 96
 
 Radio e televisione, apparecchi informatici e per la riproduzione audio
@@ -1442,18 +1454,17 @@ che concernono altri detenuti.
 3
 La posta in arrivo atta ad esercitare sul destinatario un influsso pregiudizievole per
 l'ordine e la sicurezza nell'istituzione d'esecuzione viene rispedita al mittente.
-
-28
-
-350.510
 4
-
 Il collocato può ricevere e spedire pacchi postali secondo le istruzioni della direzio ne dell'istituzione d'esecuzione. I pacchi in uscita e quelli in arrivo sono sottoposti a
 controllo.
 Art. 99
 Telefono
 1
 I collocati sono autorizzati a effettuare telefonate secondo le istruzioni della direzione dell'istituzione d'esecuzione. Le telefonate possono essere controllate.
+
+29
+
+350.510
 Art. 100
 Visite
 1
@@ -1488,16 +1499,21 @@ Diritto di voto e di elezione
 I collocati possono esercitare il diritto di voto e di elezione. Essi devono procurarsi
 per proprio conto il materiale elettorale e di voto.
 
-29
-
-350.510
 3.7. ESECUZIONE DI MISURE DISCIPLINARI
 Art. 102
 Sospensione condizionale
 1
 Se il comportamento finora tenuto dal collocato lo giustifica, l'esecuzione della
 sanzione disciplinare conformemente all'articolo 38 LEG1)può essere sospesa, fissando un periodo di prova compreso tra uno e sei mesi. Per la durata del periodo di pro va possono essere presi accordi particolari ed emanate norme di condotta.
+1)
+
+30
+
+CSC 350.500
+
+350.510
 2
+
 Se durante il periodo di prova il collocato commette un'altra infrazione disciplinare
 o non rispetta il piano d'esecuzione o accordi particolari, si procede all'esecuzione
 della sanzione disciplinare. In casi lievi può essere pronunciato un ammonimento e il
@@ -1525,14 +1541,6 @@ scrivere né ricevere lettere. È fatto salvo il contatto con le autorità e il 
 legale.
 3
 La direzione dell'istituzione d'esecuzione può concedere agevolazioni dell'esecu zione dell'arresto. Se motivi particolari, segnatamente di salute, lo richiedono, l'arresto può essere eseguito in una cella normale con un'attrezzatura ridotta.
-
-1)
-
-30
-
-CSC 350.500
-
-350.510
 Art. 105
 3. Trasferimento per l'esecuzione dell'arresto
 1
@@ -1544,7 +1552,12 @@ Procedura disciplinare
 1
 Una volta accertata la fattispecie, al collocato viene data la possibilità di prendere
 posizione. La fattispecie e la presa di posizione devono essere fissate per iscritto.
+
+31
+
+350.510
 2
+
 La decisione disciplinare viene presa valutando ampiamente in particolare la gravità oggettiva dell'infrazione disciplinare, la condotta finora tenuta durante l'esecuzione e i moventi. La sanzione deve essere proporzionata all'infrazione disciplinare
 commessa ed essere atta ad evitare future violazioni della disciplina dell'istituzione
 d'esecuzione.
@@ -1574,14 +1587,6 @@ nel Cantone dei Grigioni1)e al capitolo III della presente ordinanza, nella misu
 cui di seguito non vengano adottate regolamentazioni divergenti.
 2
 L'esecuzione della carcerazione in vista d'estradizione avviene secondo le disposizioni sulla carcerazione preventiva e di sicurezza, nella misura in cui l'autorità collocante non emani prescrizioni divergenti.
-
-1)
-
-CSC 350.500
-
-31
-
-350.510
 Art. 109
 Carceri giudiziarie, altre instituzioni
 1
@@ -1593,6 +1598,14 @@ La carcerazione preventiva e di sicurezza può essere eseguita anche in altre is
 L'assistenza alle persone incarcerate avviene nei penitenziari da parte del personale
 dell'istituzione, in tutti gli altri luoghi da parte della Polizia cantonale o del personale
 della relativa clinica.
+
+1)
+
+32
+
+CSC 350.500
+
+350.510
 Art. 110
 Ammissione e liberazione
 1
@@ -1630,12 +1643,7 @@ Art. 113
 Lavoro
 1
 Le persone incarcerate non sono tenute a lavorare.
-
-32
-
-350.510
 2
-
 L'autorità collocante può autorizzare le persone incarcerate a svolgere un'attività
 adeguata nella loro cella o nella loro camera, o, nel caso dell'espiazione in un penitenziario, presso i posti di lavoro in loco. Per questi lavori viene versata l'usuale retribuzione.
 Art. 114
@@ -1648,7 +1656,11 @@ Per i rapporti con il rappresentante legale fa stato l'articolo 85 capoverso 5 L
 3
 Si possono ricevere visite solo in casi motivati e con l'autorizzazione dell'autorità
 collocante. Questa definisce il numero dei partecipanti, nonché il momento e la durata della visita e decide se debba essere presente un controllore.
+33
+
+350.510
 4
+
 Con l'autorizzazione dell'autorità collocante, le persone incarcerate possono procurarsi a proprie spese libri, riviste, giornali e materiale per un'occupazione in cella,
 nel rispetto del regolamento interno.
 Art. 115
@@ -1675,13 +1687,6 @@ Nei penitenziari sono applicabili i rimedi giuridici secondo l'art. 46 segg. LEG
 Alle decisioni e alle disposizioni dell'autorità collocante si applica per analogia
 l'art. 47 seg. LEG.
 
-1)
-
-CSC 350.500
-
-33
-
-350.510
 5. Disposizioni transitorie e finali
 Art. 117
 Abrogazione del diritto previgente
@@ -1689,12 +1694,24 @@ Abrogazione del diritto previgente
 Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
 1.
 Ordinanza sulla custodia e il trattamento degli imputati in carcere preventivo
-del 9 dicembre 19741) (CSC 350.450)
+del 9 dicembre 19742) (CSC 350.450)
 2.
-Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni del 12 dicembre 20062) (CSC 350.460)
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni del 12 dicembre 20063) (CSC 350.460)
+
+1)
+2)
+3)
+
+34
+
+CSC 350.500
+AGS 1974, 670; AGS 1995, 3283; FUC 2001_722; FUC 2007_1052
+FUC 2006_5085
+
+350.510
 Art. 118
 
-Modifica del diritto previgente3)
+Modifica del diritto previgente2)
 
 Art. 119
 Disposizione transitoria
@@ -1702,29 +1719,25 @@ Disposizione transitoria
 Fino all'entrata in vigore della legge federale di diritto processuale penale minorile,
 le seguenti proposte d'esecuzione conformemente all'articolo 7 della presente ordinanza saranno decise dal Servizio di esecuzione e di assistenza riabilitativa:
 n)
-soppressione e sostituzione delle misure protettive (art. 12 segg. DPMin 4));
+soppressione e sostituzione delle misure protettive (art. 12 segg. DPMin 3));
 o)
 liberazione condizionale (art. 27 segg. DPMin).
 Art. 120
 Entrata in vigore
 1
-La presente ordinanza entra in vigore 5) insieme alla legge sull'esecuzione giudiziaria nel Cantone dei Grigioni6)
+La presente ordinanza entra in vigore 4) insieme alla legge sull'esecuzione giudiziaria nel Cantone dei Grigioni5)
 
-1)
 2)
 3)
 4)
 5)
-6)
 
-34
-
-AGS 1974, 670; AGS 1995, 3283; FUC 2001_722; FUC 2007_1052
-FUC 2006_5085
 Le modifiche del diritto previgente non vengono indicate.
 RS 311.1
 1° gennaio 2010
 CSC 350.500
+
+35
 
 350.510
 
@@ -1738,6 +1751,12 @@ Decisione
 11.12.2012
 11.12.2012
 11.12.2012
+20.09.2016
+20.09.2016
+20.09.2016
+20.09.2016
+
+36
 
 Entrata in vigore
 01.01.2010
@@ -1748,6 +1767,10 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2016
+01.10.2016
+01.10.2016
+01.10.2016
 
 Elemento
 atto normativo
@@ -1758,6 +1781,10 @@ Art. 11 cpv. 3, e)
 Art. 69 cpv. 2, c)
 Art. 82 cpv. 3, a)
 Art. 84
+Art. 1 cpv. 3
+Art. 13
+Art. 13 cpv. 1
+Art. 13a
 
 Cambiamento
 prima versione
@@ -1768,43 +1795,58 @@ modifica
 modifica
 modifica
 revisione totale
+introduzione
+modifica titolo
+modifica
+introduzione
 
 Rimando AGS
--
-
-35
+2016-021
+2016-021
+2016-021
+2016-021
 
 350.510
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 3
 Art. 4 cpv. 3
 Art. 10 cpv. 3, e)
 Art. 11 cpv. 2, c)
 Art. 11 cpv. 3, e)
+Art. 13
+Art. 13 cpv. 1
+Art. 13a
 Art. 69 cpv. 2, c)
 Art. 82 cpv. 3, a)
 Art. 84
 
-36
-
 Decisione
 22.12.2009
+20.09.2016
 15.11.2011
 11.12.2012
 11.12.2012
 11.12.2012
+20.09.2016
+20.09.2016
+20.09.2016
 11.12.2012
 11.12.2012
 11.12.2012
 
 Entrata in vigore
 01.01.2010
+01.10.2016
 01.12.2011
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2016
+01.10.2016
+01.10.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1812,12 +1854,22 @@ Entrata in vigore
 Cambiamento
 prima versione
 introduzione
+introduzione
 modifica
 modifica
 modifica
+modifica titolo
+modifica
+introduzione
 modifica
 modifica
 revisione totale
 
 Rimando AGS
+2016-021
+2016-021
+2016-021
+2016-021
 -
+
+37

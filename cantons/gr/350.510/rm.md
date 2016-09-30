@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.510"
 title: "Verordnung über den Justizvollzug im Kanton Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51936/rm"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/51938/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9806"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun davart l'execuziun giudiziala en il chantun
 Grischun (ordinaziun davart l'execuziun giudiziala;
 OExeG)
-dals 22-12-2009 (versiun dals 01-01-2013)
+dals 22-12-2009 (versiun dals 01-10-2016)
 
 sa basond sin l'art. 45 da la constituziun chantunala 1) e sin l'art. 3 da la lescha davart
 l'execuziun giudiziala en il chantun Grischun2)
@@ -34,6 +34,8 @@ Ultra da quai è l'uffizi cumpetent per l'assistenza da reabilitaziun, per la co
 da las directivas e per l'assistenza sociala da delinquentas e da delinquents en il
 chantun Grischun, per la cussegliaziun da persunas violentas e per autras
 incumbensas che al vegnan delegadas tras leschas, tras ordinaziuns u tras directivas.
+3
+L'uffizi da migraziun e da dretg civil è cumpetent per l'execuziun da l'expulsiun. *
 
 1)
 2)
@@ -347,10 +349,10 @@ confurm al senn ils artitgels 13 fin 68 da questa ordinaziun.
 2.2. CONSEGNA DA LAS DECISIUNS ED EXAMINAZIUN
 PRELIMINARA DA LAS ANNUNZIAS
 Art. 13
-Consegna da las decisiuns
+Consegna da las decisiuns a l'uffizi *
 1
 Las dretgiras e las autoritads penalas tramettan immediatamain a l'uffizi lur
-sentenzias, lur decisiuns d'execuziun e lur mandats penals.
+sentenzias, lur decisiuns d'execuziun e lur mandats penals. *
 2
 Sch'igl è vegnida fatga in'expertisa psichiatrica, sto er quella vegnir tramessa a
 l'uffizi.
@@ -361,6 +363,16 @@ las autoritads penalas.
 6
 
 350.510
+Art. 13a *
+Consegna da las decisiuns a l'uffizi da migraziun e da dretg civil
+1
+Las dretgiras e las autoritads penalas tramettan immediatamain a l'uffizi da
+migraziun e da dretg civil lur sentenzias, lur decisiuns d'execuziun e lur mandats
+penals legalmain valaivels, sche l'uffizi da migraziun e da dretg civil è cumpetent
+per lur execuziun.
+2
+En quests cas po l'uffizi da migraziun e da dretg civil dumandar ulteriurs
+documents ed acts d'inquisiziun tar las dretgiras e tar las autoritads penalas.
 Art. 14
 Examinaziun preliminara
 1
@@ -400,6 +412,10 @@ Regulaziun d'execuziun
 Sche l'autoritad da persecuziun penala u la dretgira permetta da cumenzar
 anticipadamain cun l'execuziun, procura l'uffizi per la realisaziun e per las
 regulaziuns d'execuziun necessarias.
+
+7
+
+350.510
 Art. 17
 Facilitaziuns da l'execuziun
 1
@@ -408,9 +424,6 @@ facilitaziuns da l'execuziun vegnir ordinadas mo excepziunalmain e cun il
 consentiment da l'inquisitura u da l'inquisitur cumpetent u – suenter l'accusaziun –
 da la presidenta u dal president da la dretgira cumpetenta.
 
-7
-
-350.510
 2.4. LAVUR D'UTILITAD PUBLICA
 Art. 18
 Gener, furma e durada da l'execuziun
@@ -454,11 +467,6 @@ Art. 21
 Adattaziun e midada da la regulaziun d'execuziun
 1
 Mintga midada da la regulaziun d'execuziun dovra il consentiment da l'uffizi.
-2
-Per motivs impurtants po l'uffizi interrumper l'execuziun da la lavur d'utilitad
-publica e prolungar correspundentamain la durada da l'engaschament en il rom da la
-durada maximala da 2 onns.
-
 1)
 
 8
@@ -466,6 +474,11 @@ durada maximala da 2 onns.
 CS 311.0
 
 350.510
+2
+
+Per motivs impurtants po l'uffizi interrumper l'execuziun da la lavur d'utilitad
+publica e prolungar correspundentamain la durada da l'engaschament en il rom da la
+durada maximala da 2 onns.
 Art. 22
 Suspensiun
 1
@@ -513,12 +526,13 @@ fin 4 emnas vegnir exequids a dis.
 2
 L'uffizi divida il chasti che privescha da la libertad en maximalmain quatter parts
 d'execuziun che crodan sin dis da paus u da vacanzas da la persuna sentenziada.
-3
-L'execuziun a dis sto vegnir exequida entaifer 3 mais.
-
 9
 
 350.510
+3
+
+L'execuziun a dis sto vegnir exequida entaifer 3 mais.
+
 Art. 26
 
 Mesa-praschunia
@@ -2029,6 +2043,10 @@ Conclus
 11-12-2012
 11-12-2012
 11-12-2012
+20-09-2016
+20-09-2016
+20-09-2016
+20-09-2016
 
 Entrada en vigur
 01-01-2010
@@ -2039,6 +2057,10 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2013
+01-10-2016
+01-10-2016
+01-10-2016
+01-10-2016
 
 Element
 relasch
@@ -2049,6 +2071,10 @@ Art. 11 al. 3, e)
 Art. 69 al. 2, c)
 Art. 82 al. 3, a)
 Art. 84
+Art. 1 al. 3
+Art. 13
+Art. 13 al. 1
+Art. 13a
 
 Modificaziun
 emprima versiun
@@ -2059,9 +2085,16 @@ midada
 midada
 midada
 revisiun totala
+integraziun
+midada dal titel
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2016-021
+2016-021
+2016-021
+2016-021
 
 37
 
@@ -2070,10 +2103,14 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 3
 Art. 4 al. 3
 Art. 10 al. 3, e)
 Art. 11 al. 2, c)
 Art. 11 al. 3, e)
+Art. 13
+Art. 13 al. 1
+Art. 13a
 Art. 69 al. 2, c)
 Art. 82 al. 3, a)
 Art. 84
@@ -2082,20 +2119,28 @@ Art. 84
 
 Conclus
 22-12-2009
+20-09-2016
 15-11-2011
 11-12-2012
 11-12-2012
 11-12-2012
+20-09-2016
+20-09-2016
+20-09-2016
 11-12-2012
 11-12-2012
 11-12-2012
 
 Entrada en vigur
 01-01-2010
+01-10-2016
 01-12-2011
 01-01-2013
 01-01-2013
 01-01-2013
+01-10-2016
+01-10-2016
+01-10-2016
 01-01-2013
 01-01-2013
 01-01-2013
@@ -2103,12 +2148,20 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 integraziun
+integraziun
 midada
 midada
 midada
+midada dal titel
+midada
+integraziun
 midada
 midada
 revisiun totala
 
 Publicaziun en la CUL
+2016-021
+2016-021
+2016-021
+2016-021
 -
