@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "714.11"
 title: "Schiffahrtsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81956/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/238250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16627"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Gesetzessammlung des Kantons St.Gallen
 714.11
 
 Schiffahrtsverordnung
-vom 25. April 1980 (Stand 30. Oktober 2007)
+vom 25. April 1980 (Stand 1. Oktober 2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
-in Anwendung von Art. 3 des Gesetzes über die Schiffahrt auf öffentlichen Gewässern vom 21. Juni 19651, in Ausführung der Bundesgesetzgebung über die Binnenschiffahrt2, in Anwendung internationaler 3 und interkantonaler4 Abkommen über
+in Anwendung von Art. 3 des Gesetzes über die Schiffahrt auf öffentlichen Gewässern vom 21. Juni 19651, in Ausführung der Bundesgesetzgebung über die Binnenschiffahrt2, in Anwendung internationaler3 und interkantonaler4 Abkommen über
 die Schiffahrt auf Grenzgewässern
 als Verordnung:5
 
@@ -29,9 +29,7 @@ Art. 1
 
 Zuständigkeit
 
-Soweit diese Verordnung nichts anderes bestimmt, übt das Strassenverkehrs- und
-Schiffahrtsamt die Befugnisse aus, die die eidgenössische und die interkantonale
-Gesetzgebung über die Schiffahrt6, 7 den Kantonen zuweisen.
+Soweit diese Verordnung nichts anderes bestimmt, übt das Strassenverkehrsund Schiffahrtsamt die Befugnisse aus, die die eidgenössische und die interkantonale Gesetzgebung über die Schiffahrt6, 7 den Kantonen zuweisen.
 1
 
 2
@@ -45,8 +43,7 @@ Organisation
 
 Im Strassenverkehrs- und Schiffahrtsamt besteht eine Abteilung für Schiffahrt.
 
-Sie besorgt die Geschäfte in ihrem Aufgabenbereich selbständig nach allgemeinen
-Weisungen des Sicherheits- und Justizdepartementes.
+Sie besorgt die Geschäfte in ihrem Aufgabenbereich selbständig nach allgemeinen Weisungen des Sicherheits- und Justizdepartementes.
 2
 
 1
@@ -80,15 +77,14 @@ Art. 3
 
 Auskunft aus dem Schiffsregister8
 
-Das Register der Namen der Halter und der Kennzeichen der Schiffe kann einge sehen werden.
+Das Register der Namen der Halter und der Kennzeichen der Schiffe kann eingesehen werden.
 1
 
 2
 
 Es kann veröffentlicht werden.
 
-Der Versicherer wird bekanntgegeben, wenn ein zureichendes Interesse glaubhaft
-gemacht wird.
+Der Versicherer wird bekanntgegeben, wenn ein zureichendes Interesse glaubhaft gemacht wird.
 3
 
 Art. 4*
@@ -104,7 +100,7 @@ Strassenverkehrs- und Schiffahrtsamtes durch.
 2
 
 Art. 5
-Verfügungen über Schiffe und Schiffsführer können mit Rekurs bei der Verwaltungsrekurskommission angefochten werden. 10
+Verfügungen über Schiffe und Schiffsführer können mit Rekurs bei der Verwaltungsrekurskommission angefochten werden.10
 1
 
 III. Verkehrsanordnungen
@@ -114,8 +110,7 @@ Art. 6
 
 Begriff
 
-Verkehrsanordnungen sind Massnahmen, die durch Verbots- und Gebotszeichen
-sowie andere Schiffahrtszeichen mit Vorschriftscharakter 11 angezeigt werden.
+Verkehrsanordnungen sind Massnahmen, die durch Verbots- und Gebotszeichen sowie andere Schiffahrtszeichen mit Vorschriftscharakter11 angezeigt werden.
 1
 
 Art. 7
@@ -145,7 +140,8 @@ Art. 8
 
 Öffentliche Bekanntmachung
 
-Dauernde Verkehrsanordnungen werden im kantonalen Amtsblatt 12 und im amtlichen Publikationsorgan der Ufergemeinde veröffentlicht.
+Dauernde Verkehrsanordnungen werden im kantonalen Amtsblatt12 und im
+amtlichen Publikationsorgan der Ufergemeinde veröffentlicht.
 1
 
 Beginn und Ende der Rekursfrist richten sich nach der Veröffentlichung im
@@ -171,7 +167,7 @@ Art. 11
 
 Schiffahrtszeichen ohne Vorschriftscharakter
 
-Schiffahrtszeichen ohne Vorschriftscharakter 13 dürfen nur mit Ermächtigung des
+Schiffahrtszeichen ohne Vorschriftscharakter13 dürfen nur mit Ermächtigung des
 Strassenverkehrs- und Schiffahrtsamtes angebracht werden.
 1
 
@@ -182,15 +178,23 @@ Art. 12
 
 Sturmwarndienst
 
-Der Kanton unterhält zusammen mit den anderen Uferstaaten und Uferkantonen
-für den Bodensee, den Zürichsee und den Walensee einen Sturmwarndienst. 15
+Der Kanton unterhält zusammen mit den anderen Uferstaaten und Uferkantonen für den Bodensee, den Zürichsee und den Walensee einen Sturmwarndienst.15
 1
+
+Art. 13*
+1
+
+Seerettungsdienst
+a) Zuständigkeit und Organisation16
+
+Die Ufergemeinden unterhalten den Seerettungsdienst.
 
 12
 13
 
 14
 15
+16
 
 Art. 7 GGA, sGS 0.1.
 Anhang 4 der eidgV über die Schiffahrt auf schweizerischen Gewässern (Binnenschiffahrtsverordnung) vom 8. November 1978, SR 747.201.1; Anlage B der eidgV der Internationalen
@@ -200,19 +204,12 @@ Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Wal
 sGS 714.51.
 Vgl. Art. 20 ff. der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und
 dem Walensee, sGS 714.51.
+Vgl. Art. 23 ff. der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und
+dem Walensee, sGS 714.51.
 
 3
 
 714.11
-Art. 13*
-
-Seerettungsdienst
-a) Zuständigkeit und Organisation16
-
-1
-
-Die Ufergemeinden unterhalten den Seerettungsdienst.
-
 2
 
 Sie können mit anderen Gemeinwesen und mit Privaten zusammenarbeiten.
@@ -253,32 +250,34 @@ Der Staat leistet an die Kosten des Seerettungsdienstes einen Beitrag von 75 Pro
 
 Vorbehalten bleibt die Krediterteilung durch den Grossen Rat.
 
-16
-17
-18
-
-4
-
-Vgl. Art. 23 ff. der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und
-dem Walensee, sGS 714.51.
-Art. 26 Abs. 2 des BG über die Binnenschiffahrt vom 3. Oktober 1975, SR 747.201; vgl. Art.
-23 Abs. 2 der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem
-Walensee, sGS 714.51.
-Vgl. Art. 25 und 26 der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee
-und dem Walensee, sGS 714.51.
-
-714.11
 Art. 17
 
 e) Rettungskosten
 
-Aus Seenot geretteten Personen werden in der Regel keine Kosten auferlegt, wenn
-sie die Vorschriften über die Schiffahrt beachtet und den Anordnungen der Seepolizei und des Seerettungsdienstes Folge geleistet haben. 19
+Aus Seenot geretteten Personen werden in der Regel keine Kosten auferlegt,
+wenn sie die Vorschriften über die Schiffahrt beachtet und den Anordnungen der
+Seepolizei und des Seerettungsdienstes Folge geleistet haben.19
 1
 
 2
 
 Die Kosten der Bergung von Sachen können dem Eigentümer auferlegt werden.
+
+17
+18
+19
+
+4
+
+Art. 26 Abs. 2 des BG über die Binnenschiffahrt vom 3. Oktober 1975, SR 747.201; vgl. Art.
+23 Abs. 2 der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem
+Walensee, sGS 714.51.
+Vgl. Art. 25 und 26 der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee
+und dem Walensee, sGS 714.51.
+Vgl. Art. 29 der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und
+dem Walensee, sGS 714.51.
+
+714.11
 
 V. Hafenanlagen
 Art. 18
@@ -295,7 +294,8 @@ Art. 19*
 
 Hafenordnung
 
-Wer einen dem allgemeinen Verkehr offenstehenden Hafen betreibt, hat eine Hafenordnung zu erlassen. Diese bedarf der Genehmigung des Sicherheits- und Justizdepartementes.
+Wer einen dem allgemeinen Verkehr offenstehenden Hafen betreibt, hat eine
+Hafenordnung zu erlassen.*
 1
 
 Art. 20*
@@ -318,22 +318,8 @@ Art. 21
 Rettungsgeräte
 
 Bei Häfen und Landungsanlagen, die dem allgemeinen Verkehr offenstehen, sind
-Rettungsstangen und Rettungsringe mit Wurfleine gut sichtbar anzubringen. 21
+Rettungsstangen und Rettungsringe mit Wurfleine gut sichtbar anzubringen.21
 1
-
-19
-20
-21
-
-Vgl. Art. 29 der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und
-dem Walensee, sGS 714.51.
-Art. 9 GNG, sGS 751.1.
-Vgl. Art. 26 Abs. 2 der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee
-und dem Walensee, sGS 714.51.
-
-5
-
-714.11
 
 VI. Verschiedene Bestimmungen
 Art. 22
@@ -346,6 +332,18 @@ Der Regierungsrat kann die Schiffahrt auf öffentlichen Gewässern verbieten ode
 einschränken und die Zahl der auf einem Gewässer zugelassenen Schiffe begrenzen, soweit das öffentliche Interesse oder der Schutz wichtiger Rechtsgüter es erfordern.22 Die betroffenen Ufergemeinden sind anzuhören.
 1
 
+20
+21
+22
+
+Art. 9 GNG, sGS 751.1.
+Vgl. Art. 26 Abs. 2 der Interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee
+und dem Walensee, sGS 714.51.
+Art. 3 Abs. 2 des BG über die Binnenschiffahrt vom 3. Oktober 1975, SR 747.201.
+
+5
+
+714.11
 Art. 23
 
 Seegfrörni
@@ -359,7 +357,7 @@ Art. 24
 Bodensee
 a) Segelgeräte
 
-Segelgeräte von der Art des Windsurfers und Jugendjollen dürfen in der 500-mUferzone verwendet werden. 23
+Segelgeräte von der Art des Windsurfers und Jugendjollen dürfen in der 500-mUferzone verwendet werden.23
 1
 
 Ihre Verwendung ist jedoch untersagt:
@@ -382,33 +380,36 @@ Strand- und Schlauchboote sowie ähnliche Vergnügungs- und Spielgeräte unter
 2,5 m Länge dürfen innerhalb der Uferzone von 150 m verwendet werden. Sie dürfen mit keinem Motor ausgerüstet sein.25
 1
 
-22
+Art. 25bis*
+
+Zürichsee
+
+Die Uferzone von 50 m ist auf dem Obersee von der Spitze des Hörnli (Koordinaten 708 900/230 450) bis zur Kormoraninsel (Koordinaten 707 250/230 850) für
+die Schiffahrt gesperrt26. Ausgenommen sind die Anlieger für die Zu- und Wegfahrt.
+1
+
+2
+
+Die anerkannten besonderen Fischereirechte27 bleiben vorbehalten.
+
 23
 24
 25
+26
+27
 
 6
 
-Art. 3 Abs. 2 des BG über die Binnenschiffahrt vom 3. Oktober 1975, SR 747.201.
 Art. 16.02 Abs. 5 der eidgV der Internationalen Schiffahrtskommission über die Schiffahrt
 auf dem Bodensee (Bodensse-Schiffahrts-Ordnung) vom 13. Januar 1976, SR 747.223.1.
 Abschnitt VI und Art. 6.01 ff. der eidgV der Internationalen Schiffahrtskommission über die
 Schiffahrt auf dem Bodensee (Bodensse-Schiffahrts-Ordnung) vom 13. Januar 1976, SR
 747.223.1.
 Vgl. Art. 42 der eidgV über die Schiffahrt auf schweizerischen Gewässern (Binnenschiffahrtsverordnung) vom 8. November 1978, SR 747.201.1.
+Vgl. Art. 3 Abs. 2 des BG über die Binnenschiffahrt vom 3. Oktober 1975, SR 747.201.
+Art. 1 Abs. 1 des G über das Fischereiregal, sGS 854.1.
 
 714.11
-Art. 25bis*
-
-Zürichsee
-
-Die Uferzone von 50 m ist auf dem Obersee von der Spitze des Hörnli (Koordinaten 708 900/230 450) bis zur Kormoraninsel (Koordinaten 707 250/230 850) für
-die Schiffahrt gesperrt 26. Ausgenommen sind die Anlieger für die Zu- und Wegfahrt.
-1
-
-2
-
-Die anerkannten besonderen Fischereirechte 27 bleiben vorbehalten.
 
 VII. Schlussbestimmungen
 Art. 26
@@ -442,8 +443,11 @@ f) die Verordnung über die Schiffahrt in der Uferzone und das Wasserskifahren
 auf dem st.gallischen Teil des Bodensees vom 26. Juni 1962.34
 1
 
-26
-27
+Art. 29
+1
+
+Diese Verordnung wird ab 1. Juni 1980 angewendet.
+
 28
 29
 30
@@ -452,8 +456,6 @@ auf dem st.gallischen Teil des Bodensees vom 26. Juni 1962.34
 33
 34
 
-Vgl. Art. 3 Abs. 2 des BG über die Binnenschiffahrt vom 3. Oktober 1975, SR 747.201.
-Art. 1 Abs. 1 des G über das Fischereiregal, sGS 854.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 bGS 3, 283; nGS 1, 43; nGS 5, 91; nGS 7, 64 (sGS 714.3).
 bGS 3, 296 (sGS 714.31).
@@ -465,14 +467,6 @@ nGS 2, 350 (sGS 714.7).
 7
 
 714.11
-Art. 29
-1
-
-8
-
-Diese Verordnung wird ab 1. Juni 1980 angewendet.
-
-714.11
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
@@ -481,6 +475,7 @@ Art. 2
 Art. 4
 Art. 13
 Art. 19
+Art. 19, Abs. 1
 Art. 20
 Art. 25bis
 
@@ -491,6 +486,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -499,6 +495,7 @@ nGS-Fundstelle
 42–101
 42–101
 42–101
+2016-097
 42–101
 17-56
 
@@ -508,6 +505,7 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+06.09.2016
 30.10.2007
 10.08.1982
 
@@ -517,6 +515,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2016
 keine Angabe
 keine Angabe
 
@@ -528,6 +527,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
 15-18
@@ -537,6 +537,7 @@ nGS-Fundstelle
 42–101
 42–101
 42–101
+2016-097
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -547,6 +548,9 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+06.09.2016
+
+8
 
 Vollzugsbeginn
 01.06.1980
@@ -556,6 +560,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2016
 
 Bestimmung
 Erlass
@@ -565,5 +570,4 @@ Art. 4
 Art. 13
 Art. 19
 Art. 20
-
-9
+Art. 19, Abs. 1
