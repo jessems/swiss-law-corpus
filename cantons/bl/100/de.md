@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2015-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/1626/show_as_json"
+version: "2016-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/1864/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.07.2015)
+Vom 17.05.1984 (Stand 01.10.2016)
 
 Das Baselbieter Volk,
 
@@ -39,11 +39,15 @@ gibt sich folgende Verfassung:[^1]
 
 ###### § 3 Interkantonale und regionale Zusammenarbeit
 
-<sup>1</sup> Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Interesse liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
+<sup>1</sup> Die Behörden des Kantons Basel-Landschaft streben in der Region und der Nordwestschweiz eine Verstärkung der Zusammenarbeit an. Sie arbeiten zur Erfüllung gemeinsamer oder regionaler Aufgaben mit den Behörden anderer Kantone, – insbesondere der Kantone Basel-Stadt, Aargau, Solothurn und Jura –, der Gemeinden in der Region und des benachbarten Auslands zusammen. \*
 
-<sup>2</sup> Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
+<sup>2</sup> Die Behörden des Kantons Basel-Landschaft sind bestrebt, mit Behörden des In- und Auslandes, der Region und insbesondere der Nordwestschweiz Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen. \*
 
-<sup>3</sup> Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen.
+<sup>3</sup> Die Behörden des Kantons Basel-Landschaft wirken darauf hin, für Vorhaben von regionalem, kantons- und länderübergreifendem Interesse die Unterstützung des Bundes zu erreichen. \*
+
+<sup>4</sup> Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen. Dazu kann der Regierungsrat – gegebenenfalls auch gemeinsam mit Behörden betroffener Kantone und Gebietskörperschaften – geeignete Massnahmen ergreifen und insbesondere auch Studien in Auftrag geben, die dazu dienen, den Zusammenarbeitsauftrag gemäss den Absätzen 1 bis 3 zu simulieren. \*
+
+<sup>5</sup> Die demokratischen Mitwirkungsrechte sind zu gewährleisten. \*
 
 ###### § 4 Bindung an Recht und Gesetz
 
@@ -150,7 +154,7 @@ gibt sich folgende Verfassung:[^1]
 
 <sup>2</sup> Einschränkungen der Grundrechte bedürfen einer gesetzlichen Grundlage; schwerwiegende Einschränkungen müssen im Gesetz ausdrücklich vorgesehen sein. Vorbehalten bleiben Fälle ernster, unmittelbarer und offensichtlicher Gefahr.
 
-<sup>3</sup> Grundrechte von Personen, die in einem besonderen Abhängigkeitsverhältnis zum Staat stehen, dürfen zusätzlich nur soweit eingeschränkt werden, als es das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
+<sup>3</sup> Grundrechte von Personen, die in einem besonderen Abhängigkeitsverhältnis zum Staat stehen, dürfen zusätzlich nur so weit eingeschränkt werden, als es das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
 
 <sup>4</sup> Verhaftungen, Durchsuchungen und Beschlagnahmungen dürfen nur in den vom Gesetz vorgesehenen Fällen und Formen vorgenommen werden. Folterungen und andere menschenunwürdige Behandlungen sind in keinem Fall zulässig.
 
@@ -301,7 +305,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 <sup>1</sup> Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unterbreitet:
 
 - a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbindliche Planungsbeschlüsse des Landrates von grundsätzlicher Bedeutung,
-- b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 50'000 Franken.
+- b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 50'000 Franken,
 - c. \* Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen.
 
 <sup>2</sup> Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
@@ -601,7 +605,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 ###### § 66 Finanzbeschlüsse
 
-<sup>1</sup> Der Landrat
+<sup>1</sup> Der Landrat:
 
 - a. beschliesst unter Vorbehalt der Zuständigkeit des Volkes über neue Ausgaben,
 - b. setzt im Rahmen des Finanzplanes den jährlichen Voranschlag fest,
@@ -609,7 +613,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 ###### § 67 Weitere Zuständigkeiten
 
-<sup>1</sup> Der Landrat
+<sup>1</sup> Der Landrat:
 
 - a. genehmigt die jährlichen Amtsberichte des Regierungsrates, der kantonalen Gerichte und der selbständigen Verwaltungsbetriebe,
 - b. übt die Mitwirkungsrechte aus, die den Kantonen in der Bundesverfassung eingeräumt werden,
@@ -1379,7 +1383,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2184)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3222)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1451,6 +1455,12 @@ GS 29.276
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.059 |
 | 10.04.2014 | 01.07.2015 | § 68 Abs. 1 | geändert | GS 2014.098 |
 | 10.04.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2014.098 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 1 | geändert | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 2 | geändert | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 3 | geändert | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 4 | eingefügt | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 5 | eingefügt | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | Anhang 1 | Inhalt geändert | GS 2016.053 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1458,6 +1468,11 @@ GS 29.276
 |---|---|---|---|---|
 | Erlass | 17.05.1984 | 01.01.1987 | Erstfassung | GS 29.276 |
 | § 1 Abs. 3 | 21.03.1988 | 01.11.1989 | eingefügt | GS 30.92 |
+| § 3 Abs. 1 | 15.01.2015 | 01.10.2016 | geändert | GS 2016.053 |
+| § 3 Abs. 2 | 15.01.2015 | 01.10.2016 | geändert | GS 2016.053 |
+| § 3 Abs. 3 | 15.01.2015 | 01.10.2016 | geändert | GS 2016.053 |
+| § 3 Abs. 4 | 15.01.2015 | 01.10.2016 | eingefügt | GS 2016.053 |
+| § 3 Abs. 5 | 15.01.2015 | 01.10.2016 | eingefügt | GS 2016.053 |
 | § 9 Abs. 4, Bst. b. | 12.03.2009 | 01.01.2011 | geändert | GS 37.112 |
 | § 25 Abs. 1, Bst. c. | 22.03.2012 | 01.04.2014 | geändert | GS 38.109 |
 | § 26 Abs. 3 | 12.11.1998 | 01.09.2000 | geändert | GS 33.1308 |
@@ -1522,6 +1537,7 @@ GS 29.276
 | § 157 | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.112 |
 | Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.059 |
 | Anhang 1 | 10.04.2014 | 01.07.2015 | Inhalt geändert | GS 2014.098 |
+| Anhang 1 | 15.01.2015 | 01.10.2016 | Inhalt geändert | GS 2016.053 |
 
 [^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 [^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
