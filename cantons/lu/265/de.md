@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/55513/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/55517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10458"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Kosten in Zivil-, Straf- und
 verwaltungsgerichtlichen Verfahren
 (Justiz-Kostenverordnung, JusKV)
-vom 26. März 2013 (Stand 1. Juni 2013)
+vom 26. März 2013 (Stand 1. Oktober 2016)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf § 94 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai
@@ -279,6 +279,10 @@ In den übrigen Verfahren beträgt die Gebühr 300 bis 5000 Franken.
 Erstinstanzliche Verfahren
 In erstinstanzlichen Verfahren beträgt die Gebühr 300 bis 4000 Franken.
 
+2
+
+In Verfahren vor der Schätzungskommission gemäss Enteignungsgesetz beträgt die Gebühr 300 bis 20 000 Franken. *
+
 § 14
 
 Rechtsmittelverfahren
@@ -322,15 +326,15 @@ Oberstaatsanwaltschaft
 Die Oberstaatsanwaltschaft bezieht für Entscheide eine Gebühr von 200 bis 2000 Franken.
 1
 
+6
+
+Nr. 265
+
 § 17
 1
 
 Jugendgericht
 Im Verfahren vor Jugendgericht beträgt die Gerichtsgebühr 300 bis 2000 Franken.
-
-6
-
-Nr. 265
 
 § 18
 
@@ -681,19 +685,20 @@ sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 2003 10 anwendbar
 § 40
 1
 
-Inkrafttreten
-Die Verordnung tritt am 1. Juni 2013 in Kraft. Sie ist zu veröffentlichen.
-
-Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes vom 14. Mai
-2012 durch das Kantonsgericht bestätigt am 10. Juni 2013.
-
 8
 9
 10
+11
+
+Inkrafttreten
+
+Die Verordnung tritt am 1. Juni 2013 in Kraft. 11 Sie ist zu veröffentlichen.
 
 G 2010 450 (SRL Nr. 265)
 G 1976 187 (SRL Nr. 46)
 G 2003 334 (SRL Nr. 265)
+Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes vom 14. Mai 2012 durch
+das Kantonsgericht bestätigt am 10. Juni 2013.
 
 12
 
@@ -702,18 +707,23 @@ Nr. 265
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 13 Abs. 2
 
 Beschlussdatum
 26.03.2013
+19.09.2016
 
 Inkrafttreten
 01.06.2013
+01.10.2016
 
 Änderung
 Erstfassung
+eingefügt
 
 Fundstelle G
 G 2013 116
+G 2016-43
 
 Nr. 265
 
@@ -722,15 +732,20 @@ Nr. 265
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 26.03.2013
+19.09.2016
 
 Inkrafttreten
 01.06.2013
+01.10.2016
 
 Element
 Erlass
+§ 13 Abs. 2
 
 Änderung
 Erstfassung
+eingefügt
 
 Fundstelle G
 G 2013 116
+G 2016-43
