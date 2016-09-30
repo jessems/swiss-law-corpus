@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/80962/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/80965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.31
 Verordnung über das Personalrecht
 (Personalrechtsverordnung; PRV)
-Vom 25. Juni 2007 (Stand 1. Juni 2013)
+Vom 25. Juni 2007 (Stand 1. Oktober 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 54 des Gesetzes über das Staatspersonal vom 27. September
@@ -105,8 +105,8 @@ Kantonalen Pensionskasse Solothurn;
 den Direktor oder die Direktorin der land- und hauswirtschaftlichen Schule Wallierhof;
 4.
 die Angehörigen des Polizeikorps;
-5.
-die Lehrpersonen an den Mittel- und Berufsschulen;
+5.*
+die Lehrpersonen an den kantonalen Schulen;
 b)
 die Gerichtsverwaltungskommission für die Arbeitnehmenden der
 Gerichte;
@@ -169,7 +169,7 @@ Anstellungsantrag
 Die zur Durchführung des Auswahlverfahrens zuständige Dienststelle unterbreitet dem Personalamt auf dem Dienstweg den begründeten Anstellungsantrag, soweit die Anstellung nicht in ihre Kompetenzen fällt.
 2
 Wenn der Regierungsrat für die Anstellung zuständig ist, unterbreitet das
-Personalamt dem Regierungsrat auf dem Dienstweg den Anstellungsantrag zusammen mit einem Vorschlag zur Festsetzung des Lohnen.
+Personalamt dem Regierungsrat auf dem Dienstweg den Anstellungsantrag zusammen mit einem Vorschlag zur Festsetzung des Lohnes.
 3
 Die Gerichte sowie die Gerichtsverwaltung unterbreiten ihren Anstellungsantrag der Gerichtsverwaltungskommission. Vorgängig holen sie
 beim Personalamt einen Vorschlag zur Festsetzung des Lohnes ein.
@@ -188,12 +188,8 @@ Der Kantonsrat wählt die in Artikel 75 Absatz 1 der Kantonsverfassung
 aufgeführten Beamten oder Beamtinnen sowie den Ratssekretär oder die
 Ratssekretärin.
 2
-Das Personalamt stellt die Angestellten der Verwaltung, der
-selbständigen Anstalten und der kantonalen Schulen an, wenn der Lohn
-im Rahmen der Lohnklassen 1 bis 23 (§ 239 GAV) festgesetzt wird. Stimmt
-das Personalamt dem Antrag des Departements nicht zu, entscheidet der
-Regierungsrat. Wird der Lohn in einer höheren Lohnklasse festgesetzt, ist
-für die Anstellung der Regierungsrat zuständig.
+Das Personalamt stellt die Angestellten der Verwaltung, der selbständigen Anstalten und der kantonalen Schulen an, wenn der Lohn im Rahmen
+der Lohnklassen 1 bis 23 (§ 239 GAV) festgesetzt wird. Stimmt das Personalamt dem Antrag des Departements nicht zu, entscheidet der Regierungsrat. Wird der Lohn in einer höheren Lohnklasse festgesetzt, ist für die Anstellung der Regierungsrat zuständig.
 3
 Die Gerichtsverwaltungskommission stellt die Angestellten der Gerichte
 und der Gerichtsverwaltung an.
@@ -243,6 +239,8 @@ BGS 124.11.
 § 16 bis* Aufsichts- und Weisungsrecht
 1
 Zur Gewährleistung der einheitlichen Anwendung der personalrechtlichen Bestimmungen hat das Personalamt gegenüber den dezentralen Anstellungsbehörden und den Ämtern ein Aufsichts- und Weisungsrecht.
+2
+Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass von Weisungen an.*
 
 3.2. Verwaltung und kantonale Anstalten
 § 17
@@ -338,8 +336,8 @@ den Entscheid über den Rechtsbeistand (§ 207 Abs. 3 GAV);
 j)
 die Zustimmung über den Beizug einer externen Fachperson durch
 die Vertrauensperson (§ 220 Abs. 4 Bst. c GAV);
-k)
-die ausnahmsweise Erhöhung des Grundlohnes um höchstens 10
+k)*
+die ausnahmsweise Erhöhung des Grundlohnes um höchstens 20
 Prozent (§ 240 Bst. b GAV);
 l)
 die Ausrichtung einer Funktionszulage (§ 140 Abs. 2 GAV);
@@ -370,6 +368,7 @@ die Sicherstellung eines geordneten Dienstbetriebes im Sinne
 von § 71 GAV;
 7.
 die Festlegung des Stichtages nach § 79 Absatz 1 GAV.
+o)* den Erlass von Weisungen über Inhalt und Form der Stellenbeschreibung sowie über das Stelleninserat.
 3
 Die Solothurner Spitäler AG regelt die internen Zuständigkeiten in einem
 Reglement.
@@ -379,12 +378,18 @@ Abgangsentschädigung
 Der Regierungsrat kann Abgangsentschädigungen beschliessen.
 § 21
 
-Besondere Anstellungsbedingungen für Chefärzte und Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen
+Zusätzlich vertragliche Regelungen für den oder die CEO, den
+ärztlichen Direktor oder die ärztliche Direktorin, die Chefärzte
+und die Chefärztinnen sowie für Leitende Ärzte und Leitende
+Ärztinnen*
 1
-Der Regierungsrat beschliesst die besonderen Anstellungsbedingungen
-für den Direktionspräsidenten oder die Direktionspräsidentin, den ärztlichen Direktor oder die ärztliche Direktorin, die Chefärzte und die Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen in Abweichung
-vom GAV auf Vorschlag der Solothurner Spitäler AG (§ 2 Abs. 3 und § 45bis
+Der Regierungsrat beschliesst zusätzlich vertragliche Regelungen für den
+oder die CEO und für den ärztlichen Direktor oder die ärztliche Direktorin
+in Abweichung vom GAV auf Vorschlag der Solothurner Spitäler AG (§ 45 bis
 Abs. 2 StPG).*
+2
+Das kantonale Spital kann mit den Chefärzten oder den Chefärztinnen
+sowie den leitenden Ärzten oder den leitenden Ärztinnen zusätzlich vertragliche Regelungen treffen (§ 2 Abs. 3 StPG).*
 § 22
 Prämien für die obligatorische Nichtberufsunfallversicherung
 1
@@ -404,12 +409,14 @@ GAV).
 Weisungen des Personalamtes
 1
 Die Befugnis des Personalamtes, Weisungen über den wesentlichen Inhalt
-des Anstellungsvertrages (§ 38 Abs. 3 GAV), über Inhalt und Form der Stel lenbeschreibung (§ 6 Abs. 2) sowie über das Stelleninserat (§ 9 Abs. 2) zu
-erlassen, gilt auch gegenüber der Solothurner Spitäler AG.
+des Anstellungsvertrages (§ 38 Abs. 3 GAV) zu erlassen, gilt auch gegenüber der Solothurner Spitäler AG.*
 2
 Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass solcher
 Weisungen an.
 
+7
+
+126.31
 4. Vermögensrechtliche Bestimmungen
 § 26
 Verpflegung in staatlichen Anstalten und Betrieben
@@ -419,9 +426,7 @@ verlangen dafür einen die Grenzkosten deckenden Preis. Die Anstalts- bzw.
 Betriebsleitung kann Ausnahmen bewilligen.
 2
 Allfällige Vergünstigungen aufgrund des Gesamtarbeitsvertrags sind vorbehalten.
-7
 
-126.31
 5. Information und Organisation bei
 Ausserkrafttreten des GAV
 5.1. Information
@@ -457,6 +462,9 @@ Die Vorberatung aller Besoldungs- und Personalfragen grundsätzlicher
 Natur umfasst insbesondere:
 a)
 Stellungnahme zur geplanten Änderung und Einführung von Gesetzen und Verordnungen im Personalwesen;
+8
+
+126.31
 b)
 Beurteilung der Einreihungs- und Einstufungspraxis;
 c)
@@ -471,10 +479,6 @@ Die Personalkommission besteht aus neun Mitgliedern.
 Die Kommission konstituiert sich selbst.
 3
 Das Personalamt führt das Sekretariat.
-
-8
-
-126.31
 § 32
 Aufgaben der Personalkommission (§ 52 StPG)
 1
@@ -509,11 +513,19 @@ Jedes Mitglied kann, unter Angabe der Traktanden, die Einberufung einer Sitzung 
 Mit Arbeitnehmenden, die am 31. Juli 2001 im Dienst des Kantons stan den, wird kein Anstellungsvertrag nach § 18 Absatz 3 des Staatspersonalgesetzes abgeschlossen, sofern das Anstellungsverhältnis nicht geändert
 wird.
 2
-Mit Lehrpersonen an der Volksschule, die am 31. Juli 2001 in einem An stellungsverhältnis standen, muss kein neuer Anstellungsvertrag geschlossen werden, sofern das Anstellungsverhältnis nicht geändert wird.
+Mit Lehrpersonen an der Volksschule, die am 31. Juli 2001 in einem Anstellungsverhältnis standen, muss kein neuer Anstellungsvertrag geschlossen werden, sofern das Anstellungsverhältnis nicht geändert wird.
 § 34
 Aufhebung bisherigen Rechts
 1
 Die Verordnung über den Vollzug des Personalrechts durch die Solothurner Spitäler AG vom 20. Dez. 20051) ist aufgehoben.
+
+1)
+
+GS 100, 310 (BGS 817.113).
+
+9
+
+126.31
 § 35
 Inkrafttreten
 1
@@ -523,11 +535,7 @@ Die Einspruchsfrist ist am 20. September 2007 unbenutzt abgelaufen.
 Inkrafttreten am 1. September 2007.
 Publiziert im Amtsblatt vom 14. Dezember 2007.
 
-1)
-
-GS 100, 310 (BGS 817.113).
-
-9
+10
 
 126.31
 * Änderungstabelle - Nach Beschluss
@@ -565,6 +573,20 @@ Element
 01.08.2012
 01.06.2013
 
+05.07.2016
+
+01.10.2016
+
+05.07.2016
+05.07.2016
+05.07.2016
+05.07.2016
+
+01.10.2016
+01.10.2016
+01.10.2016
+01.10.2016
+
 § 5 Abs. 1
 § 5 Abs. 2
 § 5 Abs. 3
@@ -573,8 +595,24 @@ Element
 § 16 Abs. 3
 § 17 Abs. 1,
 bbis)
+§ 8 Abs. 1, a),
+5.
+§ 16 bis Abs. 2
+§ 19 Abs. 2, k)
+§ 19 Abs. 2, o)
+§ 21
 
-10
+05.07.2016
+05.07.2016
+05.07.2016
+
+01.10.2016
+01.10.2016
+01.10.2016
+
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 25 Abs. 1
 
 Änderung
 eingefügt
@@ -595,6 +633,25 @@ GS 2011, 33
 GS 2011, 33
 GS 2011, 33
 GS 2011, 62
+
+geändert
+
+GS 2016, 23
+
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+
+GS 2016, 23
+GS 2016, 23
+GS 2016, 23
+GS 2016, 23
+
 GS 2011, 62
 GS 2011, 62
 GS 2011, 62
@@ -602,6 +659,12 @@ GS 2011, 62
 GS 2011, 62
 GS 2011, 62
 GS 2013, 18
+
+GS 2016, 23
+GS 2016, 23
+GS 2016, 23
+
+11
 
 126.31
 * Änderungstabelle - Nach Artikel
@@ -614,18 +677,42 @@ Beschluss
 Inkrafttreten
 01.08.2012
 
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 8 Abs. 1, a),
+5.
+§ 8 Abs. 1, f)
+§ 13 Abs. 6
+§ 13 Abs. 7
+§ 16 Abs. 3
+§ 16 bis
+§ 16 bis Abs. 2
+§ 17 Abs. 1,
+bbis)
+§ 19 Abs. 2, k)
+§ 19 Abs. 2, o)
+§ 21
+
+29.11.2011
+29.11.2011
+29.11.2011
+05.07.2016
+
+§ 21 Abs. 1
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 25 Abs. 1
+
+12
+
 GS Fundstelle
 GS 2011, 62
 
 01.08.2012
 01.08.2012
 01.08.2012
-01.08.2012
-01.08.2012
-01.11.2011
-01.08.2012
-01.11.2011
-01.06.2013
+01.10.2016
 
 Änderung
 Sachüberschrift
@@ -633,50 +720,77 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+
+29.11.2011
+29.11.2011
+28.06.2011
+29.11.2011
+28.06.2011
+05.07.2016
+28.05.2013
+
+01.08.2012
+01.08.2012
+01.11.2011
+01.08.2012
+01.11.2011
+01.10.2016
+01.06.2013
+
 aufgehoben
 geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
 
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 8 Abs. 1, f)
-§ 13 Abs. 6
-§ 13 Abs. 7
-§ 16 Abs. 3
-§ 16 bis
-§ 17 Abs. 1,
-bbis)
-§ 21 Abs. 1
-
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-28.06.2011
-29.11.2011
-28.06.2011
-28.05.2013
-28.06.2011
-
-01.11.2011
-
-geändert
-
-GS 2011, 33
-
-GS 2011, 62
-GS 2011, 62
-GS 2011, 62
 GS 2011, 62
 GS 2011, 62
 GS 2011, 33
 GS 2011, 62
 GS 2011, 33
+GS 2016, 23
 GS 2013, 18
 
-11
+05.07.2016
+05.07.2016
+05.07.2016
+
+01.10.2016
+01.10.2016
+01.10.2016
+
+GS 2016, 23
+GS 2016, 23
+GS 2016, 23
+
+28.06.2011
+05.07.2016
+05.07.2016
+05.07.2016
+
+01.11.2011
+01.10.2016
+01.10.2016
+01.10.2016
+
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+GS 2011, 62
+GS 2011, 62
+GS 2011, 62
+GS 2016, 23
+
+GS 2011, 33
+GS 2016, 23
+GS 2016, 23
+GS 2016, 23
