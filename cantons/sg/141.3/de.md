@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/80028/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/80030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Juni 2016)
+vom 7. Dezember 1951 (Stand 1. Oktober 2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -299,8 +299,9 @@ zugunsten des Staates);
 141.3
 bbis) kantonale Gesetzgebung der Verwaltungsrechtspflege;
 c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
-d) Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über
-die Handhabung der Polizei in den Gemeinden, Genehmigung der Polizeireglemente der Gemeinden, Vollzug des eidgenössischen Waffenrechts);
+d)* Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über
+die Handhabung der Polizei in den Gemeinden, Vollzug des eidgenössischen
+Waffenrechts);
 dbis) Koordination des Bevölkerungsschutzes;
 dter) Militärverwaltung und Wehrpflichtersatzabgabe;
 dquater)Zivilschutz und Kulturgüterschutz;
@@ -687,6 +688,7 @@ keine Angabe
 
 141.3
 Bestimmung
+Art. 26, Abs. 1, d)
 Art. 26, Abs. 1, l)
 Art. 26bis
 Art. 27
@@ -703,6 +705,7 @@ Art. 36bis
 Art. 37
 
 Änderungstyp
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -719,6 +722,7 @@ eingefügt
 aufgehoben
 
 nGS-Fundstelle
+2016-084
 2016-055
 46–95
 9, 881
@@ -735,6 +739,7 @@ nGS-Fundstelle
 32-38
 
 Erlassdatum
+06.09.2016
 17.05.2016
 21.06.2011
 17.12.1974
@@ -751,6 +756,7 @@ Erlassdatum
 05.05.1997
 
 Vollzugsbeginn
+01.10.2016
 01.06.2016
 keine Angabe
 keine Angabe
@@ -769,7 +775,6 @@ keine Angabe
 Änderungstyp
 Grunderlass
 eingefügt
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -816,7 +821,6 @@ GS 20, 74
 32–38
 32–38
 32–38
-32–38
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -843,11 +847,9 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
-05.05.1997
 
 Vollzugsbeginn
 01.01.1952
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -895,12 +897,12 @@ Art. 17
 Art. 18
 Art. 19
 Art. 29
-Art. 30
 
 11
 
 141.3
 Erlassdatum
+05.05.1997
 05.05.1997
 05.05.1997
 05.05.1997
@@ -930,6 +932,7 @@ Erlassdatum
 15.12.2015
 17.05.2016
 17.05.2016
+06.09.2016
 
 12
 
@@ -949,6 +952,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.09.2009
 01.09.2009
 keine Angabe
@@ -963,8 +967,10 @@ keine Angabe
 01.02.2016
 01.06.2016
 01.06.2016
+01.10.2016
 
 Bestimmung
+Art. 30
 Art. 31
 Art. 32
 Art. 33
@@ -994,12 +1000,14 @@ Art. 25, Abs. 1, o)
 Art. 25, Abs. 1, p)
 Art. 24, Abs. 1, f)
 Art. 26, Abs. 1, l)
+Art. 26, Abs. 1, d)
 
 Änderungstyp
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1025,8 +1033,10 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 
 nGS-Fundstelle
+32–38
 32–38
 32–38
 32–38
@@ -1056,3 +1066,4 @@ nGS-Fundstelle
 2016-033
 2016-055
 2016-055
+2016-084
