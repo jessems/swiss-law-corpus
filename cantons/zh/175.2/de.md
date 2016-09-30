@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/122644/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/122649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 1
 
@@ -131,7 +131,7 @@ net.
 2 Erlasse, ausgenommen die Kantonsverfassung3 und kantonale
 Gesetze, werden mit einer Rechtsmittelbelehrung veröffentlicht.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 3
 
@@ -165,7 +165,7 @@ wird,
 b. den Verfahrensbeteiligten angezeigt wird, dass sie innert zehn
 Tagen seit der Mitteilung schriftlich eine Begründung verlangen
 können; die Rechtsmittelfrist beginnt mit der Zustellung des begründeten Entscheides zu laufen,
-c. den Verfahrenbeteiligten angezeigt wird, dass sie innert 30 Tagen
+c. den Verfahrensbeteiligten angezeigt wird, dass sie innert 30 Tagen
 seit der Mitteilung bei der anordnenden Behörde Einsprache erheben können.
 
 Einspracheverfahren
@@ -192,7 +192,7 @@ c. die Widerrechtlichkeit von Handlungen feststellt.
 2 Die Behörde erlässt eine Anordnung.
 § 10 d.49 1 Gegen erstinstanzliche Handlungen des Regierungs- b. In Stimmrates, welche die politische Stimmberechtigung der Bürgerinnen und rechtssachen
 Bürger oder Volkswahlen oder Volksabstimmungen betreffen, kann
-bei ihm innert fünf Tagen Einsprache erhoben werden. § 21a gilt sinngemäss.
+bei ihm innert fünf Tagen Einsprache erhoben werden. § 21 a gilt sinngemäss.
 2 Bei entsprechenden Handlungen anderer staatlicher Organe gilt
 § 19 Abs. 1 lit. c.
 § 11. 1 Der Tag der Eröffnung einer Frist oder der Tag der Mittei- Fristen
@@ -217,7 +217,7 @@ a. VerfahrensGebühren in einer Verordnung19.
 kosten und
 Kostenauflage
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 5
 
@@ -306,7 +306,7 @@ d. Erlasse, ausgenommen die Kantonsverfassung und kantonale Gesetze.
 a. des Regierungsrates,
 b. des Kantonsrates, seiner Geschäftsleitung und der Verwaltungskommission der Geschäftsleitung.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 7
 
@@ -402,7 +402,7 @@ kreises und die Kandidierenden,
 b. politische Parteien und Gruppierungen, die im betreffenden Wahloder Abstimmungskreis tätig sind,
 c. betroffene Gemeindebehörden.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 9
 
@@ -467,9 +467,9 @@ Rechtsmitteln kann sie darauf verzichten.
 Vorbehalten bleibt § 9.
 § 26 b.49 1 Die Vorinstanz und die am vorinstanzlichen Verfahren c. SchriftenBeteiligten erhalten Gelegenheit zur schriftlichen Vernehmlassung. wechsel
 Die Vorinstanz kann hierzu verpflichtet werden.
-2 Die Vernehmlassungsfrist soll in der Regel nicht länger als die
-Rechtsmittelfrist sein und nur einmal höchstens um die gleiche Dauer
-erstreckt werden.
+2 Die Vernehmlassungsfrist beträgt 30 Tage. In Stimmrechtssachen
+beträgt die Frist fünf Tage. Wurde die Rekursfrist abgekürzt, ist die
+Vernehmlassungsfrist entsprechend abzukürzen.59
 3 Die Rekursinstanz kann einen weiteren Schriftenwechsel anordnen oder die Beteiligten zu einer mündlichen Verhandlung vorladen.
 4 Die Rekursinstanz stellt die Vernehmlassungen den andern Verfahrensbeteiligten zu.
 § 26 c.49 Verfügt die Rekursinstanz über gerichtliche Unabhängig- d. Zeugeneinvernahme
@@ -497,7 +497,7 @@ vorbehalten.
 mung wird nur dann angeordnet, wenn Gründe für die Annahme be- und -abstimstehen, dass die Unregelmässigkeit den Ausgang der Wahl oder Ab- mungen
 stimmung mit einer gewissen Wahrscheinlichkeit beeinflusst hat.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 11
 
@@ -586,7 +586,7 @@ der. Mit der Wahl der teilamtlichen Mitglieder legt er deren Beschäfti- Verwalt
 Gericht ein Vorschlagsrecht zu.50
 2 Die Amtsdauer beträgt sechs Jahre.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 13
 
@@ -689,7 +689,7 @@ Kantonsrates.
 § 40 a.40 Soweit gesetzlich nichts anderes vorgesehen ist, richtet Wahl- und
 sich das Verfahren für Wahlen und Abstimmungen bei Geschäften der AbstimmungsJustizverwaltung nach den entsprechenden Bestimmungen für die verfahren
 Gemeindebehörden.
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 15
 
@@ -784,8 +784,9 @@ und 21 a.
 lit. a und b sowie Abs. 2 erhoben werden.
 2 Die Rüge der Unangemessenheit ist nur zulässig, wenn ein Gesetz
 dies vorsieht.
+§ 51.51
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 17
 
@@ -793,7 +794,6 @@ dies vorsieht.
 
 Verwaltungsrechtspflegegesetz (VRG)
 
-§ 51.51
 Neue
 Vorbringen
 
@@ -840,9 +840,9 @@ Bericht erstatten.
 
 c. Schriftenwechsel50
 
-§ 58. Die Vorinstanz und die am Verfahren Beteiligten erhalten
-Gelegenheit zur schriftlichen Vernehmlassung. Das Verwaltungsgericht
-kann einen weitern Schriftenwechsel anordnen.
+§ 58.59 Die Vorinstanz und die am Verfahren Beteiligten erhalten
+Gelegenheit zur schriftlichen Vernehmlassung. Für die Vernehmlassungsfrist gilt § 26 b Abs. 2 sinngemäss. Das Verwaltungsgericht kann
+einen weiteren Schriftenwechsel anordnen.
 
 d. Mündliche
 Verhandlung
@@ -851,6 +851,7 @@ Verhandlung
 mündliche Verhandlung angeordnet werden. Diese kann neben der
 schriftlichen Vernehmlassung durchgeführt werden oder auch an deren
 Stelle treten.50
+
 18
 
 Für die aufschiebende Wirkung gilt § 25 Abs. 1–3 sinn-
@@ -890,7 +891,7 @@ Bei offensichtlich unzulässigen, gegenstandslos gewordenen, offen- Mitteilung d
 sichtlich unbegründeten oder offensichtlich begründeten Rechtsmitteln Entscheids
 kann der Entscheid summarisch begründet werden.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 19
 
@@ -991,7 +992,7 @@ träge in tatsächlicher und rechtlicher Hinsicht frei.
 Vorschriften
 verfahren vor Verwaltungsgericht sinngemäss anwendbar.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 21
 
@@ -1081,7 +1082,7 @@ b. die Behörden mit richterlicher Unabhängigkeit, soweit sie nicht
 im Bereich der Justizverwaltung tätig sind;
 48
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 23
 
@@ -1177,7 +1178,7 @@ Gesetz über die Erbschafts- und Schenkungssteuer vom 26. April 1936
 sowie das Gesetz über die Billettsteuer vom 16. Dezember 1934 werden dahin abgeändert, dass anstelle der Oberrekurskommission das
 Verwaltungsgericht tritt.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 25
 
@@ -1266,7 +1267,7 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 30 Text siehe OS 40, 566 ff.
 2
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 27
 
@@ -1343,7 +1344,9 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 58 Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister
 vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+59 Fassung gemäss G vom 17. August 2015 (OS 71, 233; ABl 2015-01-23). In Kraft
+seit 1. Oktober 2016.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 29
