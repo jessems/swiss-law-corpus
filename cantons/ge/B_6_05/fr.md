@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2016-06-18"
-source: "https://www.lexfind.ch/tolv/176017/fr"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/176018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -729,7 +729,7 @@ Art. 78(46) Statuts
 Art. 79(46) Décisions de l’Association des communes genevoises sujettes à opposition des conseils municipaux
 1 Les conseils municipaux des communes peuvent s’opposer aux décisions de l’Association des communes genevoises portant sur :
 a) la modification de ses statuts;
-b) le montant des contributions annuelles des communes en sa faveur;
+b) la modification du montant des contributions annuelles des communes en sa faveur; (49)
 c) les domaines de subventionnement du Fonds intercommunal, prises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale
 et le développement de l’intercommunalité, du 3 avril 2009.
 2 Les décisions précitées sont invalidées si, dans les 45 jours suivant leur communication aux communes, elles sont rejetées par les conseils municipaux :
@@ -1023,9 +1023,11 @@ a. : 7
 
 47. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2)
 48. n. : 2/3; n.t. : 2/2
+49. n.t. : 79/1b
 
 27.11.2015 27.11.2015
 22.04.2016 18.06.2016
+03.06.2016 01.10.2016
 
 23.03.2001 19.05.2001
 05.04.2001 02.06.2003
