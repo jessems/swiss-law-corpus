@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug und die Bewährungshilfe"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/341.11/versions/897/show_as_json"
+version: "2016-10-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/341.11/versions/959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2690"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Straf- und Massnahmenvollzug und die Bewährungshilfe
 
-vom 16.12.2014 (Stand 01.01.2015)
+vom 16.12.2014 (Stand 01.10.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -56,6 +56,12 @@ verordnet:
 - e) die Anordnung der Bewährungshilfe und die Erteilung von Weisungen während der Probezeit.
 
 <sup>4</sup> Die Vollzugsbehörde überwacht die ambulanten Massnahmen sowie die richterlichen Weisungen. Die Vollzugsbehörde kann die Überwachung der Weisungen an die mit der Bewährungshilfe betraute Stelle delegieren, wenn neben der Weisung auch eine Bewährungshilfe angeordnet worden ist.
+
+###### Art. 4a \* b<sup>bis</sup>) Amt für Inneres
+
+<sup>1</sup> Das Amt für Inneres vollzieht die Landesverweisungen.
+
+<sup>2</sup> Es entscheidet über den Aufschub des Vollzugs einer Landesverweisung.
 
 ###### Art. 5 c) Jugendanwaltschaft
 
@@ -267,12 +273,14 @@ Lf. Nr. / Abl. 1279 / 2014, S. 1413
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | 1279 / 2014, S. 1413 |
+| 13.09.2016 | 01.10.2016 | Art. 4a | eingefügt | 1313 / 2016, S. 1204 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | 1279 / 2014, S. 1413 |
+| Art. 4a | 13.09.2016 | 01.10.2016 | eingefügt | 1313 / 2016, S. 1204 |
 
 [^1]: JVG (bGS 341.1)
 [^2]: Ostschweizer Strafvollzugskonkordat (bGS 341.2)
