@@ -3,717 +3,1462 @@ jurisdiction: "VS"
 number: "822.1"
 title: "Kantonales Arbeitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/97449/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/97451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19148"
 format: "pdf"
 ---
 
 822.1
--1-
 
 Kantonales Arbeitsgesetz
-vom 16. November 1966
+(kArG)
+vom 12.05.2016 (Stand 01.10.2016)
+
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 14, 30 und 64 der Kantonsverfassung;
-eingesehen das Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie,
-Gewerbe und Handel und seine Vollzugsverordnungen;
-eingesehen die Botschaft des Staatsrates vom 2. Juni 1966;
-verordnet:
-
-1. Teil:
-
-Vollzug des eidgenössischen Arbeitsgesetzes
-
-1. Behörden und Vollzugsorgane
-Art. 1 1
-
-Zuständigkeit des Kantons
-
-1
-
-Der Staatsrat, übt im Rahmen seiner Zuständigkeit, die Oberaufsicht über
-den Vollzug des Bundesgesetzes vom 13. März 1964 betreffend die Arbeit in
-Industrie, Gewerbe und Handel (nachstehend Arbeitsgesetz genannt), sowie
-der einschlägigen Bundesverordnungen und kantonalen Bestimmungen durch
-den Kanton und Gemeinden aus.
-2
-Der Staatsrat bestimmt auf dem Beschlusswege das Departement und die
-zuständigen Ämter, die befugt sind, alle Entscheide zu treffen, die in die
-Zuständigkeit des Kantons fallen, vorausgesetzt, dass dieses Gesetz nicht eine
-andere Behörde zuständig erklärt.
-Art. 2 1
-
-Zuständigkeit der Gemeinden
+eingesehen das Bundesgesetz über die Gleichstellung von Frau und Mann
+vom 24. März 1995 (Gleichstellungsgesetz);
+eingesehen das Bundesgesetz über die Allgemeinverbindlicherklärung von
+Gesamtarbeitsverträgen vom 28. September 1956;
+eingesehen den zehnten Titel des Schweizerischen Obligationenrechts vom
+30. März 1911 (OR);
+eingesehen die Schweizerische Zivilprozessordnung vom 19. Dezember
+2008 (ZPO);
+eingesehen die Artikel 30 bis 35 des Bundesgesetzes betreffend die Arbeit
+in den Fabriken vom 18. Juni 1914;
+eingesehen das Bundesgesetz über die Arbeit in Industrie, Gewerbe und
+Handel vom 13. März 1964 (Arbeitsgesetz, ArG) und seine Ausführungsverordnungen;
+eingesehen das Bundesgesetz über die Information und Mitsprache der
+Arbeitnehmerinnen und Arbeitnehmer in den Betrieben vom 17. Dezember
+1993 (Mitwirkungsgesetz);
+eingesehen das Bundesgesetz über die Heimarbeit vom 20. März 1981
+(HArG) und seine Vollzugsverordnung vom 20. Dezember 1982 (HArGV);
+eingesehen den sechsten Titel des Bundesgesetzes über die Unfallversicherung vom 20. März 1981 (UVG);
+eingesehen die Verordnung über Gefahrgutbeauftragte für die Beförderung
+gefährlicher Güter auf Strasse, Schiene und Gewässern vom 15. Juni 2001
+(GGBV);
+eingesehen das Bundesgesetz über explosionsgefährliche Stoffe vom 25.
+März 1977 und seine Vollziehungsverordnung;
+eingesehen die eidgenössische Verordnung über den Schutz von Störfällen
+vom 27. Februar 1991;
+eingesehen die eidgenössische Verordnung über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen vom
+* Änderungstabellen am Schluss des Erlasses
 
 1
-
-Die Gemeinden erfüllen im Einvernehmen mit dem Departement diejenigen
-Aufgaben, die ihnen dieses Gesetz oder die Ausführungsbestimmungen
-zuweisen.
-2
-Auf dem Beschlusswege erlässt und bezeichnet der Staatsrat die Aufgaben
-der Gemeinden.
-
-2. Verzeichnis der Betriebe
-Art. 3 1
-1
-
-Verzeichnis der nichtindustriellen Betriebe
-
-Die Gemeinden erstellen ein Verzeichnis der nichtindustriellen Betriebe, die
-dem Arbeitsgesetz unterstellt sind. Dieses Verzeichnis muss ständig
-nachgeführt werden.
-2
-Die Eintragungen ins Verzeichnis sowie deren Abänderungen sind dem
-zuständigen Amt schriftlich mitzuteilen.
 
 822.1
--2Bestehen Zweifel über die Anwendung des Arbeitsgesetzes auf einen nicht
-industriellen Betrieb oder auf gewisse Arbeitnehmer industrieller oder
-nichtindustrieller Betriebe, so unterbreiten die Gemeinden ihren Vorschlag der
-Dienststelle, die entscheidet.
-4
-Der Arbeitgeber hat die Gemeindeverwaltung von der Gründung,
-Übertragung, Wiederöffnung oder Schliessung der Unternehmung sowie über
-Änderungen in der Art des Betriebes in Kenntnis zu setzen.
-5
-Die Absätze1 bis 4 dieses Artikels sind auf die in Artikel 2, Absatz 1 des
-Arbeitsgesetzes erwähnten Bundesbetriebe nicht anwendbar.
+25. August 1999;
+eingesehen die eidgenössische Verordnung über die Arbeits- und Ruhezeit
+der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni
+1995 (ARV 1);
+eingesehen die eidgenössische Verordnung über die Arbeits- und Ruhezeit
+der berufsmässigen Führer von leichten Personentransportfahrzeugen und
+schweren Personenwagen vom 6. Mai 1981 (ARV 2);
+eingesehen die eidgenössische Verordnung über die Verhütung von Unfällen und Berufskrankheiten vom 19. Dezember 1983 (VUV);
+eingesehen die eidgenössische Verordnung über den Umgang mit Organismen in geschlossenen Systemen vom 9. Mai 2012;
+eingesehen Artikel 5 Absatz 2 Buchstabe a des kantonalen Gesetzes über
+die Rechtspflege vom 11. Februar 2009;
+eingesehen Artikel 10 Absatz 1 Buchstabe j des kantonalen Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 24. März 1998;
+eingesehen das Gesetz betreffend den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 8.
+Mai 2003;
+eingesehen das Ausführungsgesetz zum Bundesgesetz über die minimalen
+Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (EntsG) und zum
+Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom
+12. Mai 2016 (BGSA);
+auf Antrag des Staatsrates,
+verordnet: 1)
+
+1 Allgemeine Bestimmungen
+Art. 1
+
+Zweck und Geltungsbereich
+
+Das vorliegende Gesetz regelt den Vollzug von Bundesrecht und ergänzt
+dieses in den folgenden Bereichen:
+1
+
+a)
+b)
+c)
+1)
+
+2
+
+Prävention von Berufsrisiken und Förderung von Gesundheit und Sicherheit am Arbeitsplatz;
+Arbeitsverhältnisse und Erhaltung des sozialen Friedens;
+Schlichtung individueller Arbeitskonflikte;
+
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
+
+822.1
+d)
+e)
+f)
+
+Schlichtung kollektiver Arbeitskonflikte;
+entsandte Arbeitnehmer und Bekämpfung der Schwarzarbeit;
+ständige Listen betreffend den Zugang zum öffentlichen Beschaffungswesen (Vorqualifikation).
+
+Es definiert die Rolle der Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse und der anderen Behörden, die von der Umsetzung der diesbezüglichen Gesetze betroffen sind, sowie ihre Zusammenarbeit.
+2
+
+Art. 2
+
+Behörden
+
+Die folgenden Behörden sind mit der Anwendung der eingangs erwähnten
+Bestimmungen beauftragt, sofern dies nicht ausdrücklich einer anderen Behörde vorbehalten ist:
+1
+
+a)
+
+b)
+c)
+
+d)
+e)
+f)
+
+die Dienststelle für Arbeitnehmerschutz und Arbeitsverhältnisse (nachstehend: Dienststelle), wenn es um Gesetze über die Sicherheit der
+Arbeitnehmer und den Schutz der physischen und psychischen Gesundheit, die Bekämpfung von Schwarzarbeit, die Umsetzung der
+flankierenden Massnahmen zur Personenfreizügigkeit, die Führung
+der ständigen Listen und die Betreuung der Arbeitsbeziehungen geht;
+die beratenden Kommissionen, wenn es um Normalarbeitsverträge
+geht, sofern es solche gibt;
+das Arbeitsgericht und die Schlichtungsbehörde, wenn es um die Regelung individueller Arbeitskonflikte geht, welche die in der ZPO festgelegten Streitwertgrenze in Sachen vereinfachtes Verfahren nicht
+übersteigen;
+die kantonale Schlichtungskommission, wenn es um Streitigkeiten
+geht, die dem Gleichstellungsgesetz unterstehen;
+das Kantonale Einigungsamt, wenn es um die Regelung kollektiver
+Arbeitskonflikte geht;
+die Gemeinden, wenn es um die Aufgaben geht, die ihnen das vorliegende Gesetz und die entsprechenden Anwendungsbestimmungen
+übertragen.
+
+Art. 3
+
+Mitwirkungspflicht
+
+Die Dienststelle ist befugt, von den Arbeitgebern alle zum Vollzug des vorliegenden Gesetzes nötigen Auskünfte und Unterlagen zu verlangen, insbesondere alle Betriebsreglemente und Firmenverträge. Diese Unterlagen
+müssen in einer Amtssprache vorgelegt werden.
+1
+
 3
 
+822.1
+Sind die notwendigen Dokumente nicht oder nicht mehr vorhanden, muss
+der Arbeitgeber das Einhalten der gesetzlichen Bestimmungen beweisen,
+sofern er nicht den Nachweis zu erbringen vermag, dass ihn am Verlust der
+Unterlagen kein Verschulden trifft.
+2
+
+Die Verletzung der Mitwirkungspflicht wird unter Vorbehalt der eidgenössischen Bestimmungen nach den Sanktionsbestimmungen des vorliegenden
+Gesetzes geahndet.
+3
+
+Die Zusammenarbeit zwischen der Dienststelle, den anderen Departementen und Dienststellen des Staates, den Gemeinden und den anderen
+zuständigen Instanzen muss gewährleistet sein, beispielsweise in Sachen
+Fremdenpolizei, öffentliches Beschaffungswesen, Schuld- und Konkursbetreibung oder Gebäude- und Baustellensicherheit.
+4
+
+Diese Zusammenarbeit ermöglicht der Dienststelle ausserdem, von den
+vorgenannten Instanzen die Zustellung jedes sachdienlichen Dokuments
+beziehungsweise den Zugriff darauf zu verlangen.
+5
+
+Die Empfänger materieller oder finanzieller Hilfe, zum Beispiel in Form einer Subvention, können aufgefordert werden, der Dienststelle alle Dokumente einzureichen, welche die Einhaltung der Lohn-, Arbeits- und Sicherheitsbedingungen am Arbeitsplatz belegen.
+6
+
+2 Arbeitsinspektion
+2.1 Gesundheitsschutz und Arbeitssicherheit
 Art. 4
-Industrielle Betriebe 5/I VI/20.b
-1
-Das zuständige Amt beantragt dem Bundesamt für Industrie, Gewerbe und
-Arbeit die Unterstellung von Betrieben oder Betriebsteilen unter die
-besonderen Bestimmungen für industrielle Betriebe. Es beantragt ebenfalls die
-Abänderung oder Aufhebung der Unterstellung.
-2
-Es führt das kantonale Verzeichnis der industriellen Betriebe und
-benachrichtigt die Gemeinden über die Eintragungen, welche sie betreffen.
 
-3. Gesundheitsvorsorge und Unfallverhütung
-Art. 5 1
+Allgemeine Zuständigkeiten der Dienststelle
 
-Zuständigkeit und Pflichten
-
+Die Dienststelle ist die zuständige Behörde für den Vollzug des ArG und
+des sechsten Titels des UVG.
 1
 
-In der Gesundheitsvorsorge und Unfallverhütung werden die allgemeinen
-Fragen, die in die Zuständigkeit des Kantons fallen, durch die zuständige
-Dienststelle behandelt. Sie hat die Aufgabe, in Zusammenarbeit mit den
-anderen interessierten Abteilungen des Staates, in den industriellen und nicht
-industriellen Betrieben die Einrichtungen und Vorsichtsmassnahmen zum
-Schutze des Lebens und der Gesundheit der Arbeitnehmer, zu kontrollieren.
-Das Einschalten der Kantonspolizei ist nur zur Durchsetzung eines
-Zwangsmittels und in Fällen höherer Gewalt zulässig.
+Sie hat den Auftrag, die Anlagen, die Organisation und die getroffenen
+Massnahmen zur Gewährleistung des Schutzes der physischen und
+psychischen Gesundheit und der Sicherheit der Arbeitnehmer zu kontrollieren. Sie informiert die Arbeitgeber und -nehmer auf geeignete Art und Weise über Gesundheitsschutz und Arbeitssicherheit.
 2
-Sie kann die Massnahmen vorschreiben, die nach der Erfahrung notwendig,
-nach dem Stande der Technik anwendbar und den Verhältnissen des Betriebes
-angemessen sind.
 
-4. Baupläne und Betriebsbewilligung
-A. Nichtindustrielle Unternehmen
+Sie trägt gegebenenfalls dem Beitritt zu einer Branchenlösung und deren
+Umsetzungsgrad Rechnung.
+3
+
+4
+
+822.1
+4
+
+Sie ist befugt:
+
+a)
+b)
+c)
+d)
+e)
+
+sämtliche Betriebe, die Gegenstand einer Kontrolle durch die Inspektion sein können, ohne Voranmeldung frei zu betreten;
+von den Arbeitgebern sämtliche notwendigen Unterlagen und Auskünfte zu verlangen;
+die Arbeitnehmer ohne die Gegenwart Dritter zu befragen;
+die nützlichen Aufzeichnungen vorzunehmen (Messungen, Bilder) und
+sämtliche notwendigen Dokumente oder Materialien mitzunehmen;
+im Zweifelsfall über die Anwendbarkeit des ArG zu entscheiden.
+
+Art. 5
+
+Hygiene und Unfallverhütung
+
+Die Dienststelle ist mit der Verhütung von Unfällen und Berufskrankheiten
+beauftragt.
+1
+
+Die Kantonspolizei und die Dienststelle sind die zuständigen kantonalen
+Organe für die Kontrolle der Handhabung und Lagerung explosiver Stoffe.
+Die Ausführungsmodalitäten werden auf dem Verordnungsweg geregelt.
+2
+
+Werden Leben oder Gesundheit von Arbeitnehmern oder die Nachbarschaft des Betriebs durch Missachtung von Sicherheitsvorschriften ernsthaft gefährdet, kann die Dienststelle nach schriftlicher Mahnung die Benützung von Räumen oder Anlagen untersagen und in besonders schweren
+Fällen den Betrieb bis zur Behebung des sicherheitswidrigen Zustands
+schliessen; sie kann insbesondere die Beschlagnahme von Materialien und
+Gegenständen verfügen.
+3
+
+Die Kantonspolizei unterstützt die in den Artikeln 47 bis 51 der eidgenössischen Verordnung über die Verhütung von Unfällen und Berufskrankheiten
+bezeichneten Durchführungsorgane. Bei einem Unfall oder einem anderen
+Schaden in einem Betrieb oder auf einer Baustelle, bei dem ein Arzt benötigt wurde oder ein Verletzter geborgen werden musste, informiert die
+Kantonspolizei die Behörden umgehend auf geeignetem Weg.
+4
+
+Die Dienststelle zieht Arbeitsärzte, Hygienespezialisten und Ergonomen
+bei, um die Behandlung der Aspekte im Zusammenhang mit der Prävention
+von Berufsrisiken zu gewährleisten.
+5
+
 Art. 6
 
-Errichtung, Umänderung oder Vergrösserung von nicht
-industriellen Unternehmen
+Verzeichnis der Betriebe und Unterstellung
+
+Die vom Staatsrat bezeichnete Dienststelle erstellt ein Verzeichnis der industriellen Betriebe und aktualisiert dieses.
 1
-Die baupolizeiliche Behörde holt für jedes auf Errichtung, Umänderung oder
-Vergrösserung eines nicht industriellen Betriebes eingereichte Baugesuch, die
-Vormeinung des zuständigen Amtes ein.
-2
-Das interessierte Amt kann verlangen, dass mit der Erteilung der
-Baubewilligung, in Anwendung von Artikel 6 des Arbeitsgesetzes besondere
-Bedingungen verbunden werden.
+
+5
 
 822.1
--3-
+Die Dienststelle führt das Verfahren zur Unterstellung industrieller Betriebe oder Betriebsteile im Sinne der Verordnung 4 zum ArG.
+2
 
-B. Industrielle Unternehmen
+2.2 Bau und Einrichtung von Arbeitsräumen und Arbeitsplätzen
 Art. 7
-Plangenehmigung 8/1 71.c
-1
-Die Gesuche um Plangenehmigung betreffend Errichtung, Umänderung oder
-Vergrösserung von industriellen Betrieben sind an das zuständige Amt,
-zusammen mit den in Artikel 23 und 24 der Verordnung I des Bundesrates
-verlangten Unterlagen zu richten.
-2
-Vorbehalten bleiben die Vorschriften des Bundes, des Kantons und der
-Gemeinden, namentlich jene betreffend das Bauwesen, die Feuerpolizei, das
-Gesundheitswesen und die Wasserpolizei.
-Art. 8
-Betriebsbewilligung 8/3
-1
-Die Gesuche um Betriebsbewilligung sind vor Aufnahme der Tätigkeit dem
-zuständigen Amt einzureichen.
-2
-Dieses Erfordernis gilt sowohl für Neubauten als auch für Umgestaltungen
-oder Betriebserweiterungen.
-Art. 9
-Entscheid 8
-1
-Der Entscheid über Plangenehmigung und Betriebsbewilligung obliegt dem
-Departement, welches der Gemeinde hievon Mitteilung macht.
-2
-Das Departement kann, wenn besondere Umstände es rechtfertigen,
-provisorische Bewilligungen erteilen.
-3
-Die entsprechende Gebühr wird auf dem Verordnungswege festgesetzt.
 
-5. Arbeits- und Ruhezeit
-Art. 10 1
+Prüfung der Pläne nicht industrieller Betriebe
+
+Sämtliche Vorhaben für den Bau, den Umbau oder die Einrichtung von
+Räumlichkeiten oder Infrastruktur, die für die Nutzung durch einen Betrieb
+bestimmt sind, auch wenn noch nicht feststeht, für welche Tätigkeit, müssen der Dienststelle zur Vormeinung unterbreitet werden.
+1
+
+Die Vormeinung der Dienststelle kann Empfehlungen für besondere
+Schutzmassnahmen enthalten, welche für die Einhaltung der Normen in
+Sachen Gesundheitsschutz und Arbeitssicherheit sowie zur Prävention von
+Störfällen im Sinne von Artikel 25 des vorliegenden Gesetzes notwendig
+sind.
+2
+
+Die zuständige Behörde der betroffenen Gemeinde oder die kantonale
+Baukommission nimmt diese Bedingungen in die Baubewilligung auf.
+3
+
+Art. 8
+
+Genehmigung der Pläne industrieller oder vergleichbarer
+Betriebe
+
+Der Bau, der Umbau oder die Erweiterung eines industriellen oder vergleichbaren Betriebs muss vorgängig durch die Dienststelle gemäss dem in
+Artikel 7 beziehungsweise 8 ArG vorgesehenen Genehmigungsverfahren
+geprüft werden.
+1
+
+Bei Vorhaben mit bedeutenden Auswirkungen auf die Umwelt konsultiert
+die Dienststelle die kantonale Dienststelle für Umweltschutz, unabhängig
+davon, ob das Vorhaben dem kantonalen Baugesetz untersteht oder nicht.
+2
+
+Die Genehmigung der Dienststelle kann unter der Auflage erteilt werden,
+dass besondere Schutzmassnahmen zu treffen sind.
+3
+
+Der Plangenehmigungsentscheid nennt die Auflagen der Dienststelle, der
+Dienststelle für Umweltschutz, der Schweizerischen Unfallversicherungsanstalt (nachstehend: SUVA) sowie die Auflagen zur Verhütung von Störfällen
+gemäss Artikel 25 des vorliegenden Gesetzes.
+4
+
+6
+
+822.1
+Art. 9
+
+Betriebsbewilligung
+
+Die Dienststelle erteilt nach Rücksprache mit der SUVA die Betriebsbewilligung für industrielle oder vergleichbare Betriebe oder Betriebsteile.
+1
+
+Diese Anforderung gilt sowohl für neue Anlagen als auch für Umbauten
+oder Erweiterungen.
+2
+
+3
+
+Die Betriebsbewilligung muss vor Betriebsbeginn vorgelegt werden.
+
+Die Dienststelle kann provisorische Betriebsbewilligungen erteilen, wenn
+besondere Umstände es rechtfertigen.
+4
+
+Art. 10
+
+Entscheide
+
+Die Dienststelle entscheidet über Plangenehmigung und Betriebsbewilligung und informiert die betroffenen Gemeinden darüber.
+1
+
+Diese Entscheide sind gebührenpflichtig, wobei die Höhe der Gebühren
+im Ausführungsreglement zum vorliegenden Gesetz festgelegt wird.
+2
+
+Art. 11
+
+Sicherheit der Installationen
+
+Die Dienststelle achtet darauf, dass die Betriebe Installationen und technische Geräte benutzen, die den Sicherheitsnormen entsprechen.
+1
+
+2.3 Arbeits- und Ruhezeit
+Art. 12
+
+Arbeitszeitkontrolle
+
+Unter Vorbehalt der im ArG vorgesehenen Ausnahmen muss jeder Arbeitgeber der Dienststelle jederzeit eine detaillierte Aufstellung der Arbeits- und
+Ruhezeiten aller Arbeitnehmer vorweisen können.
+1
+
+Die diesbezüglichen Verstösse werden gemäss ArG und Artikel 68 des
+vorliegenden Gesetzes geahndet.
+2
+
+Art. 13
 
 Stundenplan
 
+Der atypische Stundenplan der industriellen Betriebe muss vom Arbeitgeber erstellt werden. Ein Exemplar ist umgehend durch Anschlag allen
+Arbeitnehmern bekannt zu geben.
 1
 
-Der Stundenplan der industriellen Betriebe ist vom Arbeitgeber in drei
-Exemplaren anzufertigen, wovon eines sofort anzuschlagen ist.
-2
-Zwei Exemplare sind der zuständigen kantonalen Behörde zuzustellen, die
-prüft, ob der vorgeschlagene Stundenplan den Bestimmungen des
-Arbeitsgesetzes entspricht und ein Exemplar der betreffenden Gemeinde
-zustellt.
-Art. 11 1
-Aus den Verzeichnissen oder anderen geeigneten Unterlagen, die der
-Arbeitgeber den Vollzugs- und Aufsichtsbehörden zur Verfügung zu halten
-hat, müssen namentlich ersichtlich sein:
-a) die von den einzelnen Arbeitnehmern in den einzelnen Zahltagsperioden
-und insgesamt im Laufe des Kalenderjahres geleistete Überzeit- und
-Hilfsarbeit;
-b) die gewährten wöchentlichen Ruhetage, soweit diese nicht regelmässig auf
-einen Sonntag fallen.
+7
 
 822.1
--4Art. 12
-
-1
-
-Bewilligungen betreffend die Arbeitszeit
-
-1
-
-Die Bewilligungen betreffend die Arbeitszeit, die in die Zuständigkeit des
-Kantons fallen, werden von der zuständigen Dienststelle erteilt.
+Die Stundenpläne für Grossbaustellen, deren Arbeiter mehrheitlich vor Ort
+oder durch ihren Arbeitgeber untergebracht sind, sind der Dienststelle zur
+Genehmigung zu unterbreiten.
 2
-Es können dafür Gebühren erhoben werden, die durch Staatsratsbeschluss
-festgelegt werden.
+
+Der Arbeitgeber gibt die genehmigten Stundenpläne allen Arbeitnehmern
+durch Anschlag oder auf andere geeignete Weise bekannt.
 3
-Gegen die Entscheide der zuständigen Dienststelle kann gemäss Artikel 19
-dieses Gesetzes Beschwerde erhoben werden.
-Art. 13 1
+
+Art. 14
+
+Bewilligungen und Ausnahmen
+
+Die vorübergehenden Bewilligungen und Ausnahmen (Nachtarbeit, Sonntagsarbeit, Arbeit an Feiertagen oder ununterbrochener Betrieb), die in die
+Zuständigkeit des Kantons fallen, werden von der Dienststelle erteilt.
+1
+
+Dauernde oder regelmässig wiederkehrende Bewilligungen und Ausnahmen werden von der zuständigen eidgenössischen Behörde erteilt.
+2
+
+Diese Entscheide sind den Arbeitnehmern regelmässig auf geeignetem
+Weg bekannt zu geben.
+3
+
+Die Dienststelle stellt den betroffenen Gemeinden und der Polizei eine Kopie der erlassenen Entscheide zu.
+4
+
+Vorbehalten sind die abweichenden Regelungen des ArG, insbesondere
+die in der Verordnung 2 zum ArG vorgesehenen Ausnahmen.
+5
+
+Art. 15
 
 Feiertage
 
+Die acht den Sonntagen gleichgestellten kantonalen Feiertage gemäss Artikel 20a Absatz 1 ArG werden vom Staatsrat festgelegt.
 1
 
-Die gemäss Artikel 18 des Arbeitsgesetzes den Sonntagen gleichgestellten
-Feiertage sind auf acht festgesetzt.
-2
-Sie werden vom Staatsrat im Einverständnis mit den kirchlichen
-Oberbehörden auf dem Beschlusswege festgelegt.
-
-6. Sonderschutz der jugendlichen und weiblichen Arbeitnehmer
-Art. 14 1
-
-Jugendliche vor dem erfüllten 15. Altersjahr
-
+2.4 Betriebsordnung
+Art. 16
+Industrielle Betriebe müssen der Dienststelle ihre Betriebsordnung sowie
+deren Änderungen vorlegen.
 1
 
-Die dem Arbeitsgesetz unterstellten Betriebe dürfen im schulpflichtigen
-Alter befindliche oder von der Schulpflicht befreite Jugendliche unter 15
-Jahren nur mit ausdrücklicher Bewilligung des zuständigen Amtes
-beschäftigen.
+Die Dienststelle prüft, ob die Betriebsordnung mit dem ArG und den vorliegenden Bestimmungen übereinstimmt.
 2
-Bewilligungsgesuche dieser Art sind vom Arbeitgeber, unter Beilage der
-schriftlichen Einwilligung des Inhabers der elterlichen Gewalt, einzureichen.
-Im Gesuche müssen das Geburtsdatum des Jugendlichen sowie die Arbeit, in
-welcher er beschäftigt werden soll, angegeben werden.
+
+Falls die Betriebsordnung nicht mit den vorliegenden Bestimmungen übereinstimmt, handelt die Dienststelle gemäss dem Verfahren, das im ArG definiert ist.
 3
-Vor Erteilung der Bewilligung zur Beschäftigung eines Jugendlichen im
-schulpflichtigen Alter, kann die Behörde die Vormeinung des Schulinspektors
-einholen. Handelt es sich um die vorzeitige Aufnahme einer regelmässigen
-Beschäftigung durch einen schulentlassenen Jugendlichen, ist dem Gesuche
-ausserdem ein ärztliches Zeugnis darüber beizulegen, dass weder Krankheit,
-noch Gebrechen oder Entwicklungsstörungen der vorgesehenen Tätigkeit des
-Jugendlichen entgegenstehen.
-4
-Aufgehoben.
-Art. 15
-Vorbehalt im Hinblick auf besondere Richtlinien 30-31
-Im Rahmen der eidgenössischen Gesetzgebung kann der Staatsrat betreffend
-die Beschäftigung von Jugendlichen im schulpflichtigen Alter besondere
-Massnahmen treffen.
 
-7. Betriebsordnung
-Art. 16 1
-1
-
-Betriebsordnung
-
-Jede Betriebsordnung oder deren Abänderung sind der zuständigen
-Dienststelle zuzustellen. Im Falle der Unterlassung finden die in Artikel 43
-dieses Gesetzes vorgesehenen Strafen Anwendung.
-
-822.1
--5Die Dienststelle prüft, ob die Betriebsordnung mit dem eidgenössischen
-Arbeitsgesetz und den vorliegenden Bestimmungen übereinstimmt.
-3
-Für die Prüfung der Betriebsordnung kann eine Gebühr erhoben werden,
-deren Höhe durch Staatsratsbeschluss festgelegt wird.
-2
-
-8. Verwaltungsverfügungen und Verwaltungsmassnahmen
-Art. 17 1 Verwaltungsmassnahmen
-Die in den Artikeln 52 und 53 des Arbeitsgesetzes vorgesehenen
-Verwaltungsmassnahmen werden durch die Dienststelle angeordnet.
-Art. 18 1 Anzeigen
-Anzeigen betreffend Missachtung von Bestimmungen des Arbeitsgesetzes,
-einer Ausführungsbestimmung oder einer amtlichen Verfügung sind bei der
-Dienststelle einzureichen.
-Art. 19 1
-
-Beschwerden
-
-1
-
-Gegen Entscheide der Dienststelle kann innert 30 Tagen nach ihrer
-Eröffnung beim Staatsrat Beschwerde erhoben werden.
-2
-Zur Anwendung kommt das Gesetz über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege.
-3
-Gegen die Entscheide des Staatsrats kann bei der öffentlichrechtlichen
-Abteilung des Kantonsgerichtes Beschwerde eingereicht werden.
-Art. 20 1 Strafverfolgung
-Die Strafverfolgung der Übertretungen erfolgt gemäss den Bestimmungen der
-kantonalen Strafprozessordnung oder gemäss den Artikeln 34h bis 34l des
-Gesetzes über das Verwaltungsverfahren und der Verwaltungsrechtspflege.
-
-2. Teil:
-
-Besondere Bestimmungen
-
-9. Bezahlte Ferien
-Art. 21 1
-
-Aufgehoben.
-
-10. Unterkünfte und soziale Wohlfahrt
-Art. 22 1 Hausgemeinschaft
-Die Arbeitgeber, die ihren Arbeitnehmern Kost und/oder Unterkunft
-gewähren, sind verpflichtet, für eine ausreichende Ernährung zu sorgen sowie
-eine angemessene und saubere Unterkunft für die Ruhezeit zur Verfügung zu
-stellen.
-Art. 23
-Arbeiterdorf Arbeiterkantine
-1
-Ist die Errichtung von Kantinen oder gemeinsamen Schlafunterkünften
-notwendig, sind die Einrichtungen so zu gestalten, dass sie den Arbeitern
-
-822.1
--6möglichst angemessene Wohn- und Aufenthaltsbedingungen sichern.
-2
-Um eine würdige und geziemende Entfaltung der sich daselbst bildenden
-menschlichen Gemeinschaften zu gewährleisten, ist den religiösen Fragen und
-den sozialen, ärztlichen und kulturellen Problemen der Arbeiter besondere
-Aufmerksamkeit zu schenken.
-Art. 24
-Unterkünfte
-1
-Arbeitnehmer, die ausserhalb des Wohnortes der Arbeit obliegen, sowie
-Gastarbeiter, die nicht in Hausgemeinschaft oder in gemeinsamen
-Unterkünften wohnen, sollen die Möglichkeit haben, sich eine den
-Vorschriften der Hygiene und Sicherheit entsprechende Unterkunft zu
-verschaffen.
-2
-Die Arbeitnehmer, welche die ihnen vom Arbeitgeber oder Bauherrn zur
-Verfügung gestellte Unterkunft nicht benützen, sind gehalten sich eine solche
-zu besorgen, die den in Absatz 1 vorgesehenen Vorschriften entspricht.
-Art. 25
-Ausführungsbestimmungen
-Der Staatsrat erlässt durch Verordnung die Ausführungsbestimmungen zu den
-Artikeln 22, 23 und 24.
-
-11. Reglemente über die Öffnungszeiten von Läden und anderen
-Geschäften
-Art. 26 1
-Aufgehoben.
-Art. 27 1
-Aufgehoben.
-
-12. Berufsregister
-Art. 28 2
-Aufgehoben.
-
-13. Zivilstreitigkeiten
-Art. 29 1,5 Arbeitsgericht a) Grundsätze
-1
-
-Zur Beurteilung von Streitigkeiten aus dem Arbeitsverhältnis, die einen
-Streitwert von 30'000 Franken nicht übersteigen und von denjenigen nach
-dem Bundesgesetz über die Gleichstellung wird, für das ganze Gebiet des
-Kantons, ein nicht ständiges Arbeitsgericht eingerichtet.
-2
-Das Arbeitsgericht ist ebenfalls zuständig für Feststellungsklagen die, im
-Sinne von Artikel 357b des Obligationenrechts, von den Vertragsparteien
-eines Gesamtarbeitsvertrages eingereicht werden.
-
-822.1
--7Art. 30
-
-1,5
-
-b) Organisation
-
-1
-
-Der Staatsrat ernennt zu Beginn jeder Amtsperiode die Mitglieder des
-Arbeitsgerichtes.
-2
-Das Arbeitsgericht setzt sich aus einem Präsidenten und zwei
-Präsidenten-Stellvertretern,
-die
-alle
-einen
-Universitätstitel
-der
-Rechtswissenschaft besitzen müssen, aus je einem Beisitzer der Arbeitgeberund Arbeitnehmerseite sowie je drei Ersatzpersonen der Arbeitgeber und der
-Arbeitnehmer zusammen. Es wird von Schreibern, die grundsätzlich einen
-Universitätstitel der Rechtswissenschaft besitzen, verbeiständet.
-3
-Mindestens ein Präsident und ein Beisitzer jeder Funktion ist deutscher
-Muttersprache.
-4
-Das Arbeitsgericht tagt rechtsgültig in Dreierbesetzung mit Beteiligung des
-Präsidenten oder dessen Stellvertreters und kann mehrere Abteilungen bilden.
-Der Staatsrat kann notfalls und zu jeder Zeit eigens hierfür bestimmte Richter
-ernennen, wenn der Präsident, die Präsidenten-Stellvertreter oder andere
-Mitglieder nicht tagen können.
-45
-Eine Kammer kann ihrem Präsidenten die Kompetenz delegieren,
-Instruktionsentscheide zu treffen oder Beweismittel aufzunehmen.
-6
-Das Sekretariat und die Gerichtskanzlei werden von der zuständigen
-Dienststelle gewährleistet.
-7
-Betreffend den Ausstand sind die Bestimmungen der Schweizerischen
-Zivilprozessordnung sinngemäss anwendbar.
-Art. 31 1,5 Schlichtung
-1
-
-In Streitigkeiten, die unter Artikel 29 des vorliegenden Gesetzes fallen, und
-unter Vorbehalt der Zuständigkeit der Kantonalen Schlichtungskommission
-für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung (Art. 32),
-wird der Schlichtungsversuch (Art. 201 Abs. 1 der Schweizerischen
-Zivilprozessordnung) durch einen Beamten der Dienststelle durchgeführt.
-2
-Der Beamte der Dienststelle nimmt die übrigen Aufgaben wahr, die die
-Schweizerische Zivilprozessordnung der Schlichtungsbehörde vorbehält (Art.
-210 Abs. 1 lit. c sowie 212 der Schweizerischen Zivilprozessordnung), und
-erteilt den Parteien Rechtsberatung.
-3
-Der Beamte der Dienststelle, welcher als Schlichtungsbehörde amtet (Abs. 1
-und 2), kann anschliessend in derselben Streitigkeit nicht die Aufgabe eines
-Gerichtsschreibers des Arbeitsgerichts wahrnehmen.
-Art. 31a bis 31d 5
-Aufgehoben.
-Art. 32 1,3,5
-
-Kantonale Schlichtungsstelle für Streitigkeiten nach dem
-Bundesgesetz über die Gleichstellung
-1
-Für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung ist eine
-Schlichtungskommission zuständig, die für das ganze Gebiet des Kantons die
-in den Artikeln 201, 210 Absatz 1 Buchstabe a sowie 212 der
-Schweizerischen Zivilprozessordnung vorgesehenen Aufgaben erfüllt.
-
-822.1
--8Sie hat ihren Sitz in Sitten; sie kann ihre Schlichtungsverhandlungen an
-jedem beliebigen Ort des Kantons abhalten.
-3
-Der Staatsrat ernennt zu Beginn jeder Amtsperiode einen Präsidenten, zwei
-Präsidenten-Stellvertreter,
-die
-alle
-einen
-Universitätstitel
-der
-Rechtswissenschaft besitzen müssen, sowie zwölf Mitglieder der
-Kommission.
-4
-Der Präsident oder ein Präsidenten-Stellvertreter und mindestens vier
-Mitglieder müssen deutscher Sprache sein.
-5
-Die Kommission tagt in der Besetzung von fünf Mitgliedern, einem
-Präsident oder einem Präsidenten-Stellvertreter sowie vier nicht ständigen
-Mitgliedern der Arbeitgeber- und der Arbeitnehmerseite (Art. 200 Abs. 2 der
-Schweizerischen Zivilprozessordnung).
-6
-Die Kommission kann ihrem Präsidenten oder Präsidenten-Stellvertreter die
-Kompetenz delegieren, Instruktionsentscheide zu treffen oder Beweismittel
-aufzunehmen.
-7
-Das Sekretariat und die Gerichtskanzlei werden von der zuständigen
-Dienststelle gewährleistet.
 8
-Betreffend den Ausstand sind die Bestimmungen der Schweizerischen
-Zivilprozessordnung sinngemäss anwendbar.
+
+822.1
+2.5 Heimarbeit
+Art. 17
+
+Zuständigkeit
+
+Mit Ausnahme der Fälle, für welche die Zuständigkeit ausdrücklich einer
+anderen Behörde übertragen ist, ist die Dienststelle die zuständige kantonale Behörde für die Anwendung des HArG und der HArGV.
+1
+
+Sie kann andere Dienststellen zur Mitarbeit heranziehen, insbesondere
+die Dienststelle für Industrie, Handel und Arbeit.
 2
 
-Art. 32a bis Art. 32c 5
-(Aufgehoben in Anwendung von Art. 11 Abs. 1 EGZPO vom 11. Februar
-2009)
-Art. 33 1,5 Unabhängigkeit
-Das Arbeitsgericht, die Kantonale Schlichtungskommission für Streitigkeiten
-nach dem Bundesgesetz für Gleichstellung, deren Sekretariat und
-Gerichtsschreiberei sind unabhängig.
-Art. 34 1,5 Entschädigung
-Die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der
-Kantonalen Schlichtungskommission für Streitigkeiten nach dem
-Bundesgesetz über die Gleichstellung werden mit Beschluss des Staatsrates
-festgesetzt.
-Art. 34a 1,5
+Art. 18
 1
+
+Befugnisse
+
+Die Dienststelle hat insbesondere folgende Befugnisse:
+
+a)
+b)
+c)
+d)
+
+e)
+f)
+g)
+
+in Zweifelsfällen über die Anwendung des Gesetzes zu entscheiden;
+die Bescheinigung über die Eintragung im Arbeitgeberregister auszustellen;
+bei Arbeitgebern und Heimarbeitnehmern Kontrollen vornehmen und
+sie bei Bedarf beraten;
+die Einhaltung der im 2. Abschnitt HArG und im 2. Abschnitt HArGV
+enthaltenen Vorschriften durch die Arbeitgeber und Heimarbeiter zu
+überwachen;
+die Bewilligung um Ausnahme von der zeitlichen Begrenzung der Ausgabe von Heimarbeit zu erteilen;
+ihren Jahresbericht an das Staatssekretariat für Wirtschaft (nachstehend: SECO) abzugeben;
+die Beitragsgesuche gestützt auf die Verordnung über die Förderung
+der Heimarbeit zuhanden des zuständigen eidgenössischen Amtes zu
+begutachten.
+
+Die Bestimmungen des kantonalen Subventionsgesetzes sind auf alle im
+vorliegenden Gesetz vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Gesetzes bleiben
+nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes nicht widersprechen.
+2
+
+9
+
+822.1
+2.6 Sonderschutz
+Art. 19
+
+Schutz der Mutterschaft und der Familie
+
+Schwangere Frauen, stillende Mütter und Arbeitnehmer mit Familienpflichten unterstehen besonderem Schutz gemäss Bundesrecht.
+1
+
+Die Dienststelle stellt den Arbeitgebern eine diesbezügliche Dokumentation zur Verfügung und erteilt entsprechende Auskunft.
+2
+
+Art. 20
+
+Schutz jugendlicher Arbeitnehmer
+
+Die Beschäftigung Jugendlicher unter 15 Jahren ist unter Vorbehalt der
+Ausnahmen gemäss eidgenössischem Recht (Berufswahlvorbereitung und
+leichte Arbeiten) verboten.
+1
+
+Die Ausnahmen vom Grundsatz des Verbots der Beschäftigung von Jugendlichen sind bewilligungspflichtig. Die Dienststelle bewilligt sie auf Antrag des Arbeitgebers.
+2
+
+Bevor die Beschäftigung eines schulpflichtigen Jugendlichen bewilligt wird,
+kann die Behörde die Vormeinung der Schuldirektion der besuchten Schule
+einholen. Handelt es sich um die vorzeitige Aufnahme einer regelmässigen
+Beschäftigung durch einen schulentlassenen Jugendlichen, muss ausserdem ärztlich belegt werden, dass weder Krankheit noch Gebrechen oder
+Wachstumsstörungen gegen die vorgesehene Tätigkeit sprechen.
+3
+
+Art. 21
+1
+
+Kontrolle der Arbeitsbedingungen Jugendlicher
+
+Die Dienststelle ergreift Massnahmen, um:
+
+a)
+b)
+c)
+
+den Schutz der Jugendlichen bei der Einstellung zu gewährleisten;
+die Anwendung der eidgenössischen Bestimmungen zum Schutz jugendlicher Arbeitnehmer sicherzustellen;
+die Arbeitsbedingungen Jugendlicher, die nicht den oben genannten
+eidgenössischen Bestimmungen unterstehen, zu kontrollieren.
+
+Art. 22
+
+Einstellung Jugendlicher und Bewilligungsentzug
+
+Im Hinblick auf die Einstellung eines jugendlichen Arbeitnehmers muss der
+Arbeitgeber:
+1
+
+a)
+
+10
+
+eine Altersbestätigung verlangen, die ausserdem bezeugt, dass der
+Jugendliche aus der obligatorischen Schulpflicht entlassen ist;
+
+822.1
+b)
+c)
+
+das ärztliche Zeugnis gemäss Artikel 9 Absatz 2 der Verordnung 5
+zum ArG verlangen;
+bei einem ausländischen Staatsbürger sicherstellen, dass die Sonderbedingungen erfüllt sind, und gegebenenfalls die notwendigen Massnahmen ergreifen.
+
+Die Dienststelle kann dem Arbeitgeber das Recht, Jugendliche einzustellen oder zu beschäftigen, entziehen, wenn dieser gegen seine rechtlichen
+Pflichten verstösst.
+2
+
+Art. 23
+
+Kontrolle der Arbeitsbedingungen für Auszubildende
+
+Die Dienststelle überprüft in Zusammenarbeit mit der Dienststelle für
+Berufsbildung die Einhaltung der Arbeitsbedingungen Auszubildender.
+1
+
+Am Vortag des Berufsschulbesuchs darf der Auszubildende nicht nach 20
+Uhr im Ausbildungsbetrieb beschäftigt gewesen sein und muss über eine
+ununterbrochene Ruhezeit von zwölf Stunden verfügt haben.
+2
+
+Die Berufsschule und die Prüfungen sind Bestandteil der Arbeitszeit.
+Wenn sie ausserhalb des normalen Arbeitsplans des Auszubildenden stattfinden, muss der Betrieb dem Auszubildenden entsprechende Freizeit
+gewähren, ohne Lohnabzug oder Kompensation der aus diesem Grund
+verpassten Stunden.
+3
+
+Art. 24
+
+Kontrolle der Berufschauffeure und des Transports gefährlicher
+Güter
+
+Die Dienststelle ist dafür zuständig, zu kontrollieren, dass die Betriebe die
+ARV 1, die ARV 2 und die GGBV einhalten.
+1
+
+Die für die Ahndung von festgestellten Verstössen zuständige Behörde
+wird vom Staatsrat bestimmt.
+2
+
+Die Dienststelle stellt Arbeitsbücher und Sonderbewilligungen zur Befreiung von der Aufstellung über die Arbeits-, Lenk- und Ruhezeit gemäss Artikel 16 ARV 1 und Artikel 21 ARV 2 aus. Sie führt die notwendigen Kontrollen durch.
+3
+
+Die Dienststelle stellt Baumaschinenführerausweise aus, nimmt die notwendigen Kontrollen vor und spricht, wenn nötig, die entsprechenden Strafen aus. Die Bedingungen für die Erlangung der Führerausweise und die
+Höhe der Bussen werden vom Staatsrat festgelegt.
+4
+
+11
+
+822.1
+Art. 25
+
+Schutz vor Störfällen und biologische Sicherheit
+
+Die Dienststelle ist dafür zuständig, in Zusammenarbeit und Koordination
+mit den anderen zuständigen Behörden und Organen die stationären Anlagen der Betriebe, die Organisation und die Vorkehrungen zur Gewährleistung der Einhaltung der folgenden eidgenössischen Verordnungen zu
+kontrollieren:
+1
+
+a)
+b)
+c)
+d)
+2
+
+Verordnung über den Schutz vor Störfällen (StFV);
+Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (GGBV);
+Verordnung über den Umgang mit Organismen in geschlossenen
+Systemen (ESV);
+Verordnung über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV).
+
+Sie zieht die Dienste eines spezialisierten Labors bei.
+
+Die kantonale Kommission für den Schutz vor Störfällen und die Dienststelle befinden über die Aspekte in ihrem Zuständigkeitsbereich, insbesondere im Rahmen des Plangenehmigungsverfahrens.
+3
+
+Die Dienststelle kann zu diesem Zweck sämtliche Massnahmen vorschreiben, die erfahrungsgemäss notwendig sind, die aufgrund des Stands der
+Technik angewendet werden können und die den Betriebsbedingungen des
+Unternehmens angepasst sind.
+4
+
+Die Dienststelle ordnet alle notwendigen vorsorglichen Massnahmen oder
+Vollstreckungsmassnahmen an. Wenn nötig, zieht sie Dritte bei oder wendet Zwangsvollstreckungsmassnahmen gemäss dem vorliegenden Gesetz
+an.
+5
+
+6
+
+Das Verfahren wird vom Staatsrat festgelegt.
+
+Art. 26
+
+Unterkunft und soziale Wohlfahrt
+
+Alle Arbeitgeber, die ihren Arbeitnehmern Unterkunft mit oder ohne Verpflegung gewähren, sind verpflichtet, diesen angemessene und saubere
+Räumlichkeiten sowie gegebenenfalls eine in quantitativer sowie qualitativer
+Hinsicht adäquate Verpflegung anzubieten, unabhängig davon, ob sie dem
+ArG unterstehen oder nicht.
+1
+
+Die Mindestanforderungen an die Unterkunft werden vom Staatsrat festgelegt.
+2
+
+12
+
+822.1
+Besondere Aufmerksamkeit ist der sozialmedizinischen Betreuung der
+Arbeitnehmer zu schenken, wenn diese an einem abgeschiedenen Ort untergebracht sind.
+3
+
+Auf Anfrage der Dienststelle muss der Arbeitgeber den Beweis erbringen
+können, dass die genannten Bedingungen erfüllt sind, unter Androhung der
+Massnahmen und Sanktionen gemäss dem 7. Kapitel des vorliegenden Gesetzes. Zudem ist die Dienststelle befugt, die Nutzung nicht konformer
+Räumlichkeiten zu verbieten.
+4
+
+Die Dienststelle tauscht alle notwendigen Informationen im Zusammenhang mit den ausgeführten Kontrollen anderer kantonaler Dienststellen
+und der betroffenen Gemeinden aus.
+5
+
+3 Kantonale Beschäftigungsinspektion und ständige Listen
+Art. 27
+
+Verweis
+
+Die Zuständigkeiten der kantonalen Beschäftigungsinspektion sind Gegenstand eines separaten Erlasses.
+1
+
+Die Führung ständiger Listen im Rahmen des öffentlichen Beschaffungswesens von vorqualifizierten Unternehmen und Leistungserbringern wird in
+einer Verordnung geregelt.
+2
+
+Die für die Vorqualifikation der beruflichen Fähigkeiten und die Kontrolle
+der Einhaltung der sozialen und wirtschaftlichen Bedingungen durch die
+Auftragnehmer notwendigen Auskünfte, die bei den Kontrollen der kantonalen Beschäftigungsinspektion und der kantonalen Arbeitsinspektion sowie
+anderer Sozialinstitutionen eingeholt werden, werden in den ständigen Listen eingetragen. Die Bestimmungen des Gesetzes über die Information der
+Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) müssen beachtet werden.
+3
+
+Art. 28
+
+Weitervergabe von Aufträgen und Solidarhaftung
+
+Die ständigen Listen hinsichtlich des Zugangs zum öffentlichen Beschaffungswesen sind als Berufsregister im Sinne von Artikel 8b Absatz 1 Buchstabe d der eidgenössischen Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer anerkannt. Sie werden der Öffentlichkeit durch das Amtsblatt und das Internet zugänglich gemacht.
+1
+
+13
+
+822.1
+Unabhängig von der Art der Beschaffung stellt der Subunternehmer, der
+nicht in den ständigen Listen eingetragen ist, seinem Auftraggeber zusammen mit dem Angebot das entsprechende von der Dienststelle erstellte Formular, ausgefüllt und unterzeichnet, sowie die verlangten aktuellen Bestätigungen zu. Er verpflichtet sich, die Bestimmungen bezüglich Arbeitnehmerschutz, Arbeitsbedingungen und, unter der Voraussetzung, dass er einem
+Gesamtarbeitsvertrag der betroffenen Branche unterworfen ist, bezüglich
+Löhne am Einsatzort oder am Ort, an dem er seinen Sitz oder seine Niederlassung in der Schweiz hat, einzuhalten und er legt dar, dass er zumindest die Sozialversicherungsabgaben bezahlt hat.
+2
+
+Unabhängig von der Art der Beschaffung legt die Dienststelle anderweitige
+Massnahmen fest, durch die ein Unternehmen jederzeit den Beweis erbringen kann, dass es und seine Subunternehmer die Arbeits- und Lohnbedingungen einhalten, denen sie unterworfen sind. Die Dienststelle ist befugt,
+alle zur Kontrolle notwendigen Daten zu erhalten und weiterzuleiten.
+3
+
+Der Eintrag in den ständigen Listen derjenigen Unternehmen, die der
+Sorgfaltspflicht zuwiderhandeln, kann sistiert oder gestrichen werden.
+4
+
+4 Arbeitsbeziehungen
+Art. 29
+
+Förderung der Sozialpartnerschaft
+
+Die Dienststelle steht den Sozialpartnern zur Verfügung, namentlich für
+den Abschluss von Gesamtarbeitsverträgen (nachstehend: GAV), aber
+auch beim Erlass von Normalarbeitsverträgen (nachstehend: NAV) durch
+den Staatsrat.
+1
+
+Sie achtet auf die Vermeidung von Streitigkeiten bezüglich Arbeits- oder
+Lohnbedingungen.
+2
+
+Art. 30
+
+Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
+
+Der Staatsrat veröffentlicht die Beschlüsse zur Allgemeinverbindlicherklärung der GAV und bezeichnet die besonderen Kontrollorgane gemäss Artikel 6 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
+1
+
+Art. 31
+
+Normalarbeitsverträge
+
+Der Staatsrat erlässt die NAV gemäss den Artikeln 359 und folgende,
+360a und 360b OR.
+1
+
+14
+
+822.1
+Die Dienststelle ist für das vorangehende Annahme- oder Änderungsverfahren zuständig.
+2
+
+Die Dienststelle kann dem Staatsrat gemäss Artikel 359a Absatz 2 OR die
+Ernennung einer beratenden Kommission vorschlagen.
+3
+
+Art. 32
+
+Information und Dokumentation
+
+Die Dienststelle macht den Text der allgemeinverbindlich erklärten GAV
+und der im Kanton geltenden NAV öffentlich verfügbar.
+1
+
+5 Zivilrechtsstreitigkeiten
+Art. 33
+
+Begriffserklärung
+
+Zivilrechtsstreitigkeiten im Sinne des vorliegenden Kapitels beziehen sich
+auf:
+1
+
+a)
+b)
+c)
+d)
+
+den zehnten Titel des OR (Arbeitsvertrag), insbesondere auf die Artikel 357b und 360d OR (Feststellungsklage);
+das Bundesgesetz über Arbeitsvermittlung und Personalverleih;
+das Gleichstellungsgesetz;
+das Mitwirkungsgesetz.
+
+5.1 Schlichtungsbehörde in arbeitsrechtlichen Streitigkeiten
+Art. 34
+
+Organisation
+
+In Fällen, die in die Zuständigkeit des Arbeitsgerichts fallen, wird das
+Schlichtungsverfahren von einem Mitarbeiter der Dienststelle durchgeführt.
+1
+
+Art. 35
+
+Sitz und Verfahren
+
+Die Schlichtungsbehörde hat ihren Sitz in Sitten. Sie kann beschliessen,
+ihre Sitzungen an einem beliebigen anderen Ort im Kanton abzuhalten.
+1
+
+Die Tätigkeit der Schlichtungsbehörde wird durch die Artikel 197 und folgende ZPO geregelt.
+2
+
+15
+
+822.1
+Die Schlichtungsbehörde entscheidet über ihre Zuständigkeit (Art. 59
+ZPO) sowie über Gesuche um unentgeltliche Rechtspflege und über Beweismittel in den Fällen, in denen sie für den Urteilsvorschlag oder Entscheid zuständig ist (Art. 210 und 212 ZPO).
+3
+
+5.1.1 Kantonale Schlichtungskommission für Streitigkeiten nach dem
+Gleichstellungsgesetz
+Art. 36
+
+Organisation
+
+Für Streitigkeiten nach dem Gleichstellungsgesetz ernennt der Staatsrat
+zu Beginn jeder Amtsperiode die 15 Mitglieder der kantonalen Schlichtungskommission.
+1
+
+2
+
+Die Kommission setzt sich wie folgt zusammen:
+
+a)
+b)
+
+ein Präsident und zwei stellvertretende Präsidenten, die alle einen
+Universitätstitel der Rechtswissenschaften besitzen;
+zwölf weitere Mitglieder.
+
+Fünf Mitglieder, darunter der Präsident oder ein stellvertretender Präsident, müssen deutschsprachig sein.
+3
+
+Art. 37
+
+Sitz und Verfahren
+
+Die Kommission hat ihren Sitz in Sitten. Sie kann beschliessen, ihre Verhandlungen an einem anderen Ort im Kanton abzuhalten.
+1
+
+Die Kommission tagt in der Besetzung von fünf Mitgliedern, darunter der
+Präsident oder ein stellvertretender Präsident und vier nicht ständige Mitglieder in paritätischer Vertretung (Art. 200 Abs. 2 ZPO).
+2
+
+Die Kommission kann ihrem Präsidenten oder stellvertretenden Präsidenten die Kompetenz delegieren, Beweisverfügungen zu fällen oder Beweismittel aufzunehmen.
+3
+
+5.2 Arbeitsgericht
+Art. 38
+
+Organisation
+
+Für die Beurteilung von Zivilrechtsstreitigkeiten im Sinne des vorliegenden
+Kapitels wird ein nicht ständiges Arbeitsgericht für das ganze Kantonsgebiet
+geschaffen.
+1
+
+16
+
+822.1
+Der Staatsrat ernennt zu Beginn jeder Amtsperiode die Mitglieder des
+Arbeitsgerichts. Dieses setzt sich wie folgt zusammen:
+2
+
+a)
+
+b)
+
+vier Präsidenten, darunter ein Doyen, die grundsätzlich alle im Besitz
+eines Anwaltspatents sind. Personen mit einer abgeschlossenen Universitätsausbildung sind wählbar, vorausgesetzt, sie können eine ausreichende praktische Erfahrung ausweisen;
+acht beisitzende Richter, die paritätisch die Arbeitgeber- und die
+Arbeitnehmerseite vertreten.
+
+Mindestens ein Präsident und ein Beisitzer jeder Funktion müssen
+deutschsprachig sein.
+3
+
+Wenn die Präsidenten oder die anderen Mitglieder nicht tagen können,
+kann der Staatsrat bei Bedarf jederzeit Ersatzrichter ad hoc ernennen, um
+sie zu vertreten.
+4
+
+Das Arbeitsgericht wird von Gerichtsschreibern mit einer abgeschlossenen
+juristischen Universitätsausbildung unterstützt.
+5
+
+Art. 39
+1
+
+Sitz und Verfahren
+
+Das Arbeitsgericht hat seinen Sitz in Sitten.
+
+Für französischsprachige Angelegenheiten tagt es in Sitten, für deutschsprachige in Visp. Es kann ausserdem beschliessen, an einem anderen Ort
+im Wallis zu tagen.
+2
+
+Das Arbeitsgericht tagt rechtsgültig in Dreierbesetzung unter Beteiligung
+eines Präsidenten und von zwei beisitzenden Richtern, welche paritätisch
+die Arbeitgeber- und die Arbeitnehmerseite vertreten.
+3
+
+Der Gerichtspräsident hat die Kompetenz, Beweisverfügungen zu erlassen, superprovisorische oder provisorische Entscheide zu fällen und eine
+Angelegenheit zu untersuchen.
+4
+
+5
+
+Die Beratungen des Gerichts sind nicht öffentlich (Art. 54 Abs. 2 ZPO).
+
+Art. 40
+
+Zuständigkeit
+
+Die Zuständigkeit des Arbeitsgerichts beschränkt sich auf Streitfälle, welche den in der ZPO vorgesehenen Streitwert in Sachen vereinfachtes Ver fahren nicht übersteigen. Es gibt weder eine Streitwertgrenze für Streitfälle
+nach dem Gleichstellungsgesetz noch für Feststellungsklagen sowie Klagen zur Gültigerklärung von Konventionalstrafen.
+1
+
+17
+
+822.1
+Art. 41
+
+Prozesskosten
+
+Beruflich qualifizierte Vertreter haben Anrecht auf eine Entschädigung gemäss Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden (GTar). Diese wird in Form einer Pauschalentschädigung je nach Komplexität der Angelegenheit und der erbrachten Leistung festgelegt.
+1
+
+5.3 Gemeinsame Bestimmungen
+Art. 42
+
+Kanzlei und Sekretariat
+
+Die Dienststelle führt die Kanzlei und das Sekretariat des Arbeitsgerichts,
+der Schlichtungsbehörde in arbeitsrechtlichen Streitigkeiten und der kantonalen Schlichtungskommission für Streitfälle nach dem Gleichstellungsgesetz.
+1
+
+Solange keine Litispendenz gegeben ist, fungiert die Dienststelle ausserdem als ständige Anlaufstelle für Auskünfte zum Arbeitsrecht.
+2
+
+Der Gerichtsschreiber der Dienststelle, der Rechtsauskünfte erteilt hat,
+kann in der gleichen Angelegenheit nicht als Gerichtsschreiber vor dem
+Arbeitsgericht tätig sein.
+3
+
+Der Schlichter, der Rechtsauskünfte erteilt hat, kann, sofern er zuständig
+ist, in der gleichen Angelegenheit keinen Entscheid fällen.
+4
+
+Art. 43
+
+Unabhängigkeit
+
+Die Schlichtungsbehörde, das Arbeitsgericht und die kantonale Schlichtungskommission für Streitfälle nach dem Gleichstellungsgesetz, ihr Sekretariat und ihre Kanzlei sind unabhängig.
+1
+
+Der Mitarbeiter der Dienststelle, der den Schlichtungsversuch geführt hat,
+kann in der gleichen Angelegenheit nicht als Schreiber des Arbeitsgerichts
+tätig sein.
+2
+
+Art. 44
 
 Verfahrenssprache
 
-Die Schriften sowie die mündlichen oder schriftlichen Interventionen der
-Parteien oder deren Beauftragter können auf deutsch oder französisch
-gemacht werden.
-2
-Das Arbeitsgericht und die Kantonale Schlichtungskommission für
-Streitigkeiten nach dem Bundesgesetz über die Gleichstellung eröffnen ihre
-Mitteilungen, Entscheide oder Urteile in der gemeinsamen Sprache der
-Parteien, sofern es sich um die deutsche oder französische Sprache handelt.
-Mangels gemeinsamer Sprache hat die Sprache des Arbeitnehmers Vorrang,
-sofern es sich um eine der beiden Amtssprachen handelt. In den übrigen
-Fällen entscheidet das Gericht oder die Kommission.
+Das Verfahren wird in einer der beiden Amtssprachen des Kantons geführt
+(Art. 129 ZPO).
+1
+
+18
 
 822.1
--91,5
-
-Art. 34b
-Fristenberechnung
-Das Gesetz über die Rechtspflege ist für die Fristenberechnung anwendbar.
-Art. 34c 5 Vertragliche Vertretung
-Die gewerbsmässig qualifizierten Vertreter sind befugt, die Parteien vor den
-besonderen Miet- und Arbeitsgerichtsbehörden zu vertreten.
-
-14. Kantonales Einigungsamt
-Art. 35 1
-
-Kantonales Einigungsamt
-
-1
-
-Um Kollektivstreitigkeiten schlichten zu können, wird ein kantonales
-Einigungsamt geschaffen. Dieses Amt umfasst:
-a) als ständige Mitglieder: den Präsidenten, je zwei Vertreter der
-Arbeitgeber- und Arbeitnehmerschaft sowie fünf Ersatzmänner. Sie
-werden vom Staatsrat für die Amtsperiode gewählt;
-b) als nicht ständige Mitglieder: je einen oder zwei Arbeitgeber- oder
-Arbeitnehmervertreter, die von den beteiligten Parteien, in gleicher Zahl,
-für jede Kollektivstreitigkeit vorgeschlagen werden.
+Die Schlichtungsbehörde, das Arbeitsgericht und die kantonale Kommission für Streitfälle nach dem Gleichstellungsgesetz eröffnen ihre Mitteilungen,
+Entscheide oder Urteile in der gemeinsamen Sprache der Parteien, entweder Deutsch oder Französisch.
 2
-Die an einer Kollektivstreitigkeit beteiligten Parteien werden vom Sekretariat
-eingeladen, innert Wochenfrist drei Kandidaten vorzuschlagen. Je nach
-Wichtigkeit des Konfliktes ernennt der Staatsrat einen bis zwei der von
-Parteien vorgeschlagenen Kandidaten als nicht ständige Mitglieder des
-Einigungsamtes. Die Ernennung erlischt mit der Beilegung des Streitfalles.
-3
-Das Sekretariat wird von der zuständigen Dienststelle versehen.
-Art. 36 1
-1
 
-Das Einigungsamt wird durch das Sekretariat einberufen. Das Einigungsamt
-oder das Sekretariat können von Amtes wegen oder auf Begehren von
-Beteiligten oder von Behörden tätig werden.
-2
-Die Vertretung ist ausgeschlossen. Die Parteien können sich durch
-berufsmässige Auftragnehmer oder durch Vertreter eines anerkannten
-Verbandes der Arbeitgeber oder Arbeitnehmer verbeiständen lassen.
+Mangels gemeinsamer Sprache hat die Sprache des Arbeitnehmers Vorrang, sofern es sich um eine der beiden Amtssprachen handelt.
 3
-Gesuche sind mit einer kurzen Begründung beim Sekretariat des
-Einigungsamtes schriftlich einzureichen. Es ist von den Gesuchstellern zu
-unterzeichnen. Die Gegenpartei wird von diesem Gesuch sofort in Kenntnis
-gesetzt. Vor der Einberufung des Einigungsamtes kann das Sekretariat, wenn
-es ihm zweckdienlich erscheint, oder wenn es darum ersucht wird, von sich
-aus bereits eine Einigung versuchen. Zwischen der Hinterlegung des Gesuches
-und der Sitzung des Einigungsamtes sollten nicht mehr als 60 Tage
-verstreichen.
+
 4
-Alle aus irgendeinem Grunde vorgeladenen Personen sind unter Straffolge
-von 500 bis 2000 Franken, ausgesprochen durch die Dienststelle, verpflichtet,
-zu erscheinen und alle zur Sache gehörenden Auskünfte zu erteilen. Fälle
-höherer Gewalt sind vorbehalten.
 
-822.1
-- 10 1
+In den übrigen Fällen entscheiden die oben genannten Behörden.
 
-Art. 37
-Zuständigkeiten
-Das Kantonale Einigungsamt hat folgende Befugnisse:
-a) Es vermittelt in Kollektivstreitigkeiten, welche durch die gegensätzlichen
-Interessen der Arbeitnehmer und Arbeitgeber entstehen können, in bezug
-auf die Arbeitsbedingungen sowie auf die Auslegung und den Vollzug der
-Gesamt- und Normalarbeitsverträge.
-b) Es schreitet ein bei Nichteinigung in Kollektivstreitigkeiten und gibt seine
-Schlussfolgerungen den Parteien bekannt. Diese verfügen über eine Frist
-von 15 Tagen, um sie anzunehmen. Bei Nichtannahme werden die
-Schlussfolgerungen im kantonalen Amtsblatt veröffentlicht.
-c) Auf Ersuchen der Parteien entscheidet es in Kollektivstreitigkeiten durch
-Schiedsspruch, der für die Parteien verbindlich ist.
-Art. 38 1 Abwesenheit einer Partei
-Ist eine der Parteien bei den Verhandlungen abwesend, wird die anwesende
-Partei vom Einigungsamt angehört. Dieses stützt seine Schlussfolgerungen auf
-die vorgebrachten Sachverhalte und veranlasst die Veröffentlichung im
-Amtsblatt.
-Art. 39 1 Unabhängigkeit in der Beurteilung
-Das Einigungsamt ist an die Anträge der Parteien nicht gebunden.
-Art. 40
-Streik und Aussperrung
-1
-Solange das Verfahren vor dem kantonalen Einigungsamt zur Beilegung
-eines Arbeitskonfliktes wie in diesem Gesetze vorgesehen, nicht durchgeführt
-ist, sind die teilweise oder gänzliche Arbeitsniederlegung und jeder öffentliche
-Streikaufruf an das Volk sowie jede Aussperrung verboten. Die Fehlbaren
-werden mit Bussen von 100 Franken bis 10 000 Franken belegt. Die Strafe
-wird durch das Einigungsamt ausgesprochen.
-2
-Gegen Herausgeber und Drucker der Aufrufe können die gleichen Strafen
-verhängt werden.
-Art. 41
-Entschädigung
-1
-Das Verfahren vor dem Einigungsamt ist kostenlos. Die Kosten gehen zu
-Lasten des Staates.
-2
-Die Mitglieder werden gemäss Ansätzen, die vom Staatsrat festgelegt
-werden, entschädigt.
-
-15. Freie Einigungsstelle
-Art. 42
-Freie Einigungsstelle
-1
-Die Arbeitgeber und Arbeitnehmer desselben Berufszweiges können
-gemeinsam eine freie Einigungsstelle errichten, die ihnen gegenüber das
-kantonale Einigungsamt ersetzt.
-2
-Sie kann sich nach Belieben organisieren und Schiedssprüche fällen. Diese
-sind dem Sekretariat des kantonalen Einigungsamtes mitzuteilen.
-
-822.1
-- 11 -
-
-3. Teil:
-
-Straf- und Schlussbestimmungen
-
-16. Strafbestimmungen
-Art. 43 1
-
-Bussen
-
-1
-
-Zuwiderhandlungen gegen die Vorschriften dieses Gesetzes, die nicht
-strafrechtlich verfolgt wurden, werden von der Dienststelle mit Bussen von
-100 bis 5000 Franken belegt.
-2
-Das Verfahren richtet sich nach den Artikeln 34h und 34l des Gesetzes über
-das Verwaltungsverfahren und die Verwaltungsrechtspflege.
-3
-Aufgehoben.
-
-17. Schlussbestimmungen
-Art. 44
-Aufgehobene Bestimmungen
-Alle kantonalen Bestimmungen, die im Widerspruch mit dem Arbeitsgesetz,
-den eidgenössischen Verordnungen sowie diesem Gesetze stehen, werden
-aufgehoben, im besondern:
-a) das kantonale Gesetz betreffend den Arbeiterschutz vom 18. Januar 1933;
-(1765)
-b) die Vollziehungsverordnung vom 25. Juni 1937 zum Gesetze vom 18.
-Januar 1933 betreffend den Arbeiterschutz; (1766)
-c) die Vollziehungsverordnung vom 5. Oktober 1945 betreffend Abänderung
-und Ergänzung der Vollziehungsverordnung vom 25. Juni 1937 zum
-Gesetz vom 18. Januar 1933 betreffend den Arbeiterschutz; (1767)
-d) Vollziehungsgesetz vom 20. Mai 1921 zum Bundesgesetz vom 18. Juni
-1914 betreffend die Arbeit in den Fabriken und sein
-Ausführungsreglement vom 7. Februar 1922; (1753; 1754)
-e) Reglement vom 7. Februar 1922 betreffend Festsetzung der
-Amtsbefugnisse des kantonalen Inspektors der Fabriken; (1752)
-f) Beschluss vom 9. Oktober 1923 betreffend die Vollziehung des
-Bundesgesetzes vom 31. März 1922 und die bezügliche
-Vollziehungsverordnung vom 15. Juni 1923 über die Beschäftigung der
-jugendlichen und weiblichen Personen in den Gewerben; (1755)
-g) Beschluss des Departementes des Innern betreffend die wöchentliche
-Ruhezeit in den Verkehrssaison-Betrieben vom 24. Dezember 1946;
-(1004);
-h) Beschluss vom 6. Juli 1949 betreffend Sonntagsruhe und wöchentliche
-Ruhezeit in Bäckerei-, Patisserie- und Konfiseriebetrieben. (1005)
 Art. 45
-Inkrafttreten
+
+Berufsmässige Vertretung
+
+Beruflich qualifizierte Vertreter, die im Namen eines Arbeitnehmer- oder
+Arbeitgeberverbands handeln, sind befugt, die Parteien in Angelegenheiten
+zum Arbeitsvertrag vor den besonderen Behörden zu vertreten (Art. 68
+Abs. 2 Bst. d ZPO).
 1
-Das vorliegende Gesetz wird gemäss Artikel 30 der Kantonsverfassung der
-Volksabstimmung unterbreitet.
-2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-3
-Er erlässt alle übrigen Vorschriften, die für den Vollzug notwendig sind.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 16.
-November 1966.
+
+Art. 46
+
+Fristwahrung
+
+Das Gesetz über die Rechtspflege ist für die Fristenberechnung anwendbar.
+1
+
+Art. 47
+
+Entschädigungen
+
+Die Entschädigungen der Mitglieder des Arbeitsgerichts und der kantonalen Schlichtungskommission für Streitigkeiten nach dem Gleichstellungsgesetz werden vom Staatsrat festgelegt.
+1
+
+6 Kollektive Streitigkeiten
+6.1 Einigungsamt
+Art. 48
+
+Begriffserklärung und Zuständigkeit
+
+Als kollektive Arbeitsstreitigkeiten gelten Differenzen zwischen einem oder
+mehreren Arbeitgebern oder ihren Verbänden einerseits und den Gewerkschaften oder Arbeitnehmerverbänden andererseits betreffend die Arbeitsbedingungen sowie die Ausarbeitung, Anwendung und Interpretation eines
+GAV.
+1
+
+19
 
 822.1
-- 12 Der Präsident: Jos. Gaudard
-Die Schriftführer: H. Parchet, W. Perrig
-Titel und Änderungen
-Arbeitsgesetz vom 16. November 1966
-1
-Änderung vom 14. Februar 1995: n. W.: Art.
-1-3, 5, 10-13, 16-20, 22, 29-39, 43; n.: Art.
-31a-d, 32a-c; a.: Art. 14, Abs. 4, 21, 26, 27
+Es wird ein kantonales Einigungsamt (nachstehend: KEA) eingerichtet,
+das die Aufgabe hat, kollektive Arbeitsstreitigkeiten zu regeln (Schlichtung)
+und in Angelegenheiten zu entscheiden, wenn es von den Parteien dazu ermächtigt wurde (Schiedsspruch).
 2
-G betreffend das öffentliche
-Beschaffungswesen vom 23. Juni 1998: a.:
-Art. 28
+
+Das KEA ist nicht zuständig, wenn eine Partei nachweist, dass im GAV ein
+Schlichtungsorgan oder schiedsrichterliches Organ zwischen den Parteien
+bestimmt wird, vorausgesetzt, dass ein solches Organ konstituiert wurde
+und es innert nützlicher Frist handelt.
 3
-Zivilprozessordnung vom 24. März 1998: n.
-W.: Art. 31a, 32 Abs. 4, 32c Abs. 2
+
+Art. 49
+1
+
+Zusammensetzung
+
+Das KEA umfasst:
+
+a)
+
+b)
+
+zehn ständige Mitglieder, welche der Staatsrat zu Beginn jeder Amtsperiode ernennt, nämlich:
+1.
+zwei Präsidenten, darunter ein Doyen,
+2.
+acht Beisitzer zur paritätischen Vertretung der Arbeitgeber- und
+Arbeitnehmerseite;
+vier nicht ständige Mitglieder, welche die beteiligten Parteien vorschlagen und der Staatsrat ernennt:
+1.
+zwei Arbeitgebervertreter,
+2.
+Zwei Arbeitnehmervertreter.
+
+Die Präsidenten müssen grundsätzlich im Besitz eines Anwaltspatents
+sein. Wählbar sind Personen mit einer abgeschlossenen juristischen Universitätsausbildung, vorausgesetzt, sie können eine ausreichende praktische Erfahrung ausweisen.
+2
+
+Unter den ständigen Mitgliedern müssen mindestens ein Präsident und
+zwei Beisitzer jeder Funktion deutschsprachig sein.
+3
+
+Das KEA tagt rechtsgültig in Fünferbesetzung mit einem Präsidenten,
+zwei ständigen und zwei nicht ständigen Beisitzern, die paritätisch die
+Arbeitgeber- und die Arbeitnehmerseite vertreten. Die Funktion der nicht
+ständigen Mitglieder endet mit dem Rückzug des Gesuchs, der Einigung
+oder dem Schiedsspruch.
 4
-Änderung vom 11. Oktober 2006: n.W.: Art.
-32c
+
+Bei Ausstand kann der Staatsrat einen oder mehrere Suppleanten ernennen.
 5
-Änderung vom 11. Februar 2009: a.: Art.
-31a-31d, Art. 32a-32c; n.: Art. 34c; n.W.: art.
-29-34, 34a-34b
-a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
 
-Powered by TCPDF (www.tcpdf.org)
+Die Dienststelle führt das Sekretariat des KEA. Sie stellt einen Sekretär
+zur Verfügung und bietet einen präventiven Auskunftsdienst für juristische
+Fragen an.
+6
 
-Veröffentlichung
-GS/VS 1967, 15
-GS/VS 1995, 22
+20
 
-Inkrafftreten
-1.7.1967
-1.12.1995
+822.1
+Art. 50
 
-GS/VS 1998, 178
+Vorverfahren
 
-1.7.1998
+Das KEA greift von Amtes wegen oder auf ein schriftlich begründetes Gesuch einer der Parteien einer Kollektivstreitigkeit ein. Das Gesuch muss
+das Rechtsbegehren enthalten.
+1
 
-GS/VS 1998, 92
+Vor der förmlichen Einberufung des KEA bietet die Dienststelle ihre Guten
+Dienste für einen Schlichtungsversuch an.
+2
 
-1.1.1999
+Bei einer Einigung unterzeichnen die Parteien und die Dienststelle ein
+Protokoll. Wird keine Einigung erzielt, werden die Parteien vom KEA vorgeladen.
+3
 
-Abl. Nr. 43/2006
+Der Präsident kann in zweiter Linie versuchen, allein eine vorzeitige Einigung zwischen den Parteien zu erreichen. Hierzu lädt er die Parteien zu einer informellen Diskussion ein. Bei einer Einigung unterzeichnen die Parteien und der Präsident ein Protokoll. Wird keine Einigung erzielt, werden die
+Parteien vom KEA vorgeladen und das Verfahren wird fortgesetzt.
+4
 
-1.1.2007
+Wird beim KEA ein Gesuch eingereicht, informiert der Sekretär die Gegenpartei über dessen Inhalt und erteilt ihr eine kurze Frist zur Stellungnahme.
+5
 
-Abl. Nr. 28/2010
+Art. 51
 
-1.1.2011
+Verfahren vor dem KEA
+
+Das KEA hört die Parteien gemeinsam oder getrennt an und untersucht
+die Angelegenheit.
+1
+
+Das KEA kann nur rechtsgültig verhandeln, wenn alle Mitglieder anwesend sind. Es fällt seine Entscheide unter Ausschluss der Öffentlichkeit mit
+Stimmenmehrheit.
+2
+
+Bei einer Einigung wird diese in einem Protokoll festgehalten, das von beiden Parteien, dem Präsidenten und dem Sekretär unterzeichnet wird.
+3
+
+Wird keine Einigung erzielt, richtet das KEA seinen Schlichtungsvorschlag
+an die Parteien und setzt ihnen eine Frist zur Stellungnahme. Die Stellungnahmen werden der jeweiligen Gegenpartei mitgeteilt.
+4
+
+Wird der Vorschlag von einer oder von beiden Parteien abgelehnt oder
+bleibt eine Partei der Verhandlung fern, kann das KEA, nachdem es der
+Partei oder den Parteien eine Frist zur Stellungnahme gesetzt hat, die Veröffentlichung des Sachverhalts unter Angabe der angeführten Begründungen und seiner Entscheidung im kantonalen Amtsblatt veranlassen.
+5
+
+21
+
+822.1
+6.1.1 Schiedsinstanz
+Art. 52
+
+Zuständigkeit
+
+Das KEA kann von den Parteien einer Kollektivstreitigkeit als Schiedsinstanz berufen werden, wenn diese beschliessen, die Angelegenheit durch
+einen bindenden Schiedsspruch beizulegen.
+1
+
+Art. 53
+
+Zusammensetzung
+
+Das Schiedsgericht setzt sich aus drei Schiedsrichtern zusammen, nämlich aus dem Präsidenten des KEA oder gegebenenfalls einem stellvertretenden Präsidenten und zwei Schiedsrichtern, die jeweils durch die beiden
+Parteien aus den Beisitzern bestimmen werden.
+1
+
+Unterlässt es eine Partei, ihren Schiedsrichter innerhalb der angesetzten
+Frist zu bestimmen, wird dieser gemäss den Artikeln 353 und folgende ZPO
+ernannt.
+2
+
+Die Parteien können die schiedsrichterliche Entscheidung durch den Präsidenten allein verlangen.
+3
+
+Die Dienststelle führt die Kanzlei des Schiedsgerichts. Sie stellt einen Sekretär zur Verfügung. Er kann die Dienste eines spezialisierten Mitarbeiters
+hinzuziehen.
+4
+
+Art. 54
+1
+
+Kosten
+
+Das Schiedsgericht wird vom Staat entlöhnt.
+
+Die anderen Kosten gehen zulasten der Parteien. Die Aufteilung wird vom
+Gericht festgelegt, das überdies einen Vorschuss für die voraussichtlichen
+Verfahrenskosten verfügen und die Durchführung des Verfahrens davon
+abhängig machen kann.
+2
+
+Leistet eine Partei den von ihr verlangten Vorschuss nicht, kann die andere Partei die gesamten Kosten vorschiessen oder auf das Schiedsverfahren
+verzichten. In diesen Fällen sind die Parteien nicht mehr an das Schlichtungsabkommen für das Streitverhältnis gebunden.
+3
+
+22
+
+822.1
+6.2 Gemeinsame Bestimmungen
+Art. 55
+
+Mitwirkungspflicht
+
+Der Sekretär sammelt alle notwendigen Informationen und Dokumente
+und stellt sie dem KEA sowie dem Schiedsgericht zur Verfügung, damit diese ihre Aufgaben erfüllen können.
+1
+
+Die beteiligten Parteien sind verpflichtet, dem Sekretär alle verlangten Informationen und Dokumente zu übergeben, unter Bussandrohung bis zu
+5'000 Franken. Die Busse wird von der Dienststelle ausgesprochen.
+2
+
+Art. 56
+
+Erscheinungspflicht
+
+Jede vorgeladene Person ist unter Androhung einer Ordnungsbusse von
+500 bis 2'000 Franken verpflichtet, zu erscheinen und alle sachdienlichen
+Auskünfte zu erteilen. Die Busse wird von der Dienststelle ausgesprochen.
+Vorbehalten bleiben Fälle höherer Gewalt.
+1
+
+Art. 57
+
+Amtsgeheimnis
+
+Die Mitglieder des Amts sind über alle Informationen und Dokumente, von
+denen sie durch die Verhandlungen des KEA Kenntnis erlangen, sowie über
+dessen Entscheide zur Verschwiegenheit verpflichtet.
+1
+
+Art. 58
+
+Streik und Aussperrung
+
+Während der Dauer des Einigungs- oder Schiedsverfahrens besteht für
+die beteiligten Arbeitgeber und Arbeitnehmer und deren Verbände die
+Pflicht, den Arbeitsfrieden zu wahren und sich jeder Kampfmassnahme zu
+enthalten.
+1
+
+In jedem Fall sind die teilweise oder gänzliche Arbeitsniederlegung und jeder öffentliche Aufruf zu Streik sowie Aussperrung (Lock-out) vom Zeitpunkt
+der Bekanntgabe der Einigungs- oder Schiedsstelle an die Parteien während 45 Tagen verboten. Das Einigungs- oder Schiedsamt kann diese Frist
+mittels eines einstimmigen Entscheids verlängern.
+2
+
+Bei Nichteinhaltung des in Absatz 2 vorgesehenen Verbots kann die
+Dienststelle gegen den Verfasser und den Herausgeber des öffentlichen
+Aufrufs zu Streik oder Aussperrung (Lock-out) eine Busse von 100 bis
+10'000 Franken verhängen. Die bei Verletzung der Friedenspflicht vorgesehenen Konventionalstrafen bleiben vorbehalten.
+3
+
+23
+
+822.1
+Art. 59
+
+Unentgeltlichkeit des Verfahrens
+
+Unter Vorbehalt von Artikel 54 des vorliegenden Gesetzes ist das Verfahren vor dem KEA kostenlos.
+1
+
+2
+
+Es werden keine Entschädigungen zugesprochen.
+
+Bei bös- oder mutwilligem Vorgehen können der schuldigen Partei allerdings die Verfahrenskosten sowie Entschädigungen auferlegt werden.
+3
+
+Art. 60
+
+Entschädigung
+
+Die Mitglieder des KEA erhalten eine Entschädigung. Dabei wird der Beschluss betreffend die Entschädigungen der Mitglieder des Arbeitsgerichts
+und der kantonalen Schlichtungskommission für Streitigkeiten nach dem
+Gleichstellungsgesetz analog angewendet.
+1
+
+Art. 61
+
+Ergänzendes Recht
+
+Die Regeln der ZPO sind analog anwendbar, sofern sie den Bestimmungen des vorliegenden Kapitels nicht widersprechen.
+1
+
+7 Kosten, Massnahmen, Rechtsweg und Sanktionen
+Art. 62
+
+Kosten
+
+Die Dienststelle ist befugt, für die Erfüllung ihrer gesetzlichen Aufgaben,
+insbesondere für ihre Kontrollaufgaben, die aus Gebühren und Auslagen
+zusammengesetzten Kosten zu erheben.
+1
+
+2
+
+Der Kostentarif wird vom Staatsrat festgesetzt.
+
+Vorbehalten bleibt Artikel 64, bei dem das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) zur Anwendung kommt.
+3
+
+Art. 63
+
+Beschwerden und Anzeigen
+
+Beschwerden oder Anzeigen betreffend Missachtung einer Bestimmung,
+die in den Anwendungsbereich des vorliegenden Gesetzes fällt, einer Ausführungsbestimmung oder einer amtlichen Verfügung sind an die Dienststelle zu richten.
+1
+
+24
+
+822.1
+Art. 64
+
+Entscheide und Verwaltungsmassnahmen
+
+Die von der eidgenössischen und kantonalen Gesetzgebung gemäss dem
+Anwendungsbereich des vorliegenden Gesetzes vorgesehenen Entscheide
+und Verwaltungsmassnahmen werden von der Dienststelle gefällt beziehungsweise getroffen.
+1
+
+2
+
+Das Verfahren richtet sich nach den Bestimmungen des VVRG.
+
+Art. 65
+
+Beizug Dritter
+
+Falls notwendig, kann die Dienststelle auf Kosten des betroffenen Betriebs
+für das Zusammenstellen von Unterlagen, die Ausarbeitung von Vorschlägen oder Expertisen Dritte beauftragen, sofern das Gesetz dies vorsieht.
+1
+
+2
+
+Diese Notwendigkeit ist insbesondere in folgenden Fällen gegeben:
+
+a)
+b)
+
+bei unmittelbarer Gefahr;
+wenn trotz erfolgloser Mahnung die Unterlagen immer noch unvollständig sind oder den Anforderungen der Dienststelle nicht entsprechen.
+
+Art. 66
+
+Verwaltungszwang
+
+Zeigen die Kontrollen unrechtmässige Zustände auf, erlässt die Dienststelle die notwendigen Massnahmen unter Einräumung angemessener
+Fristen. Leistet der Betrieb diesen Massnahmen trotz Mahnung keine Folge, werden sie auf Kosten des Betriebs von Amtes wegen vollstreckt.
+1
+
+Besteht allerdings eine ernste Gefahr für das Leben oder die Gesundheit
+der Arbeitnehmer, trifft die Dienststelle sofort die notwendigen Massnahmen. Sie informiert die betroffenen Personen und die zuständigen Behörden innert kürzester Frist.
+2
+
+Die Kantonspolizei ist die zuständige Behörde für das Ergreifen von Verwaltungszwangsmassnahmen gemäss Artikel 68 VUV und Artikel 52 ArG.
+3
+
+Die Dienststelle oder die SUVA kann für die Anwendung eines Zwangsmittels sowie bei höherer Gewalt das Einschreiten der Kantonspolizei verlangen.
+4
+
+Art. 67
+
+Rechtsweg
+
+Gegen Entscheide der Dienststelle kann innert 30 Tagen nach ihrer Eröff nung Einsprache bei der Dienststelle erhoben werden.
+1
+
+25
+
+822.1
+Gegen Einspracheentscheide kann innert 30 Tagen Beschwerde beim
+Kantonsgericht erhoben werden.
+2
+
+3
+
+Das Verfahren richtet sich nach den Bestimmungen des VVRG.
+
+Art. 68
+
+Verwaltungsstrafen
+
+Die Dienststelle ahndet die von der eidgenössischen und kantonalen Gesetzgebung sowie ihren Ausführungsbestimmungen vorgesehenen Übertretungen mit einer Busse bis zu 30'000 Franken.
+1
+
+2
+
+In erster Instanz sind anwendbar:
+
+a)
+b)
+
+die Bestimmungen der StPO für die vom Bundesrecht vorgesehenen
+Übertretungen;
+das VVRG für die gemäss kantonalem Recht geregelten Übertretungen. Für die Zwangsmassnahmen bleibt jedoch die StPO vorbehalten.
+
+Die Bestimmungen der StPO sind im Fall von Übertretungen, die sowohl
+nach eidgenössischem als auch nach kantonalem Recht strafbar sind, anwendbar.
+3
+
+Ein Einzelrichter des Kantonsgerichts entscheidet über Beschwerden,
+Berufungen und Revisionsgesuche gegen die Urteile, die eine Übertretung
+ahnden. Die Bestimmungen der StPO hinsichtlich der Rechtswege sind
+ohne gegenteilige Bestimmung anwendbar.
+4
+
+Art. 69
+
+Vergehen
+
+Die Verfolgung der von der eidgenössischen oder kantonalen Gesetzgebung vorgesehenen Vergehen erfolgt durch die ordentlichen Strafbehörden
+in Anwendung der StPO.
+1
+
+Der Dienststelle kommt im Verfahren Parteistellung zu. Die Strafbehörde
+hat der Dienststelle in den Verfahren, die auf ihre Anzeige hin durchgeführt
+wurden, die Polizeiberichte mitzuteilen und die Entscheide zu eröffnen.
+2
+
+8 Anwendungs-, Übergangs- und Schlussbestimmungen
+Art. 70
+
+Anwendungsbestimmungen
+
+Der Staatsrat erlässt alle für die Anwendung des vorliegenden Gesetzes
+notwendigen Bestimmungen.
+1
+
+26
+
+822.1
+Art. 71
+1
+
+Aufgehobene und geänderte Bestimmungen
+
+Aufgehoben sind:
+
+a)
+b)
+c)
+
+das kantonale Arbeitsgesetz vom 16. November 1966;
+das kantonale Gesetz betreffend die Anwendung des Bundesgesetzes über die Heimarbeit;
+Artikel 10 Absatz 1 Buchstabe j des kantonalen Einführungsgesetzes
+zum Schweizerischen Zivilgesetzbuch.
+
+Art. 72
+
+Inkrafttreten
+
+Das vorliegende Gesetz, das in Ausführung von Bundesrecht erlassen
+wird, untersteht nicht dem fakultativen Referendum, mit Ausnahme der Artikel 26 und 34 bis 61.
+1
+
+2
+
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+27
+
+822.1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+12.05.2016
+
+28
+
+Inkrafttreten
+01.10.2016
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 23/2016,
+39/2016
+
+822.1
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+12.05.2016
+
+Inkrafttreten
+01.10.2016
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 23/2016,
+39/2016
+
+29
