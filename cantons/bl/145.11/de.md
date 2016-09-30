@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/962/show_as_json"
+version: "2016-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/1566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.01.2015)
+Vom 23.10.1984 (Stand 01.10.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -227,7 +227,7 @@ beschliesst:
 
 ###### § 13 \* Amt für Migration
 
-<sup>1</sup> Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt.
+<sup>1</sup> Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt. Es ist auch zuständig für den Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a-d des Schweizerischen Strafgesetzbuches[^10]. \*
 
 <sup>2</sup> Es umfasst folgende Abteilungen:
 
@@ -289,7 +289,7 @@ beschliesst:
 
 ###### § 19a \* Aufgaben der Staatsanwaltschaft
 
-<sup>1</sup> Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen Strafprozessordnung[^10] sowie dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^11].
+<sup>1</sup> Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen Strafprozessordnung[^11] sowie dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^12].
 
 ###### § 19b \* Administrative Zuordnung sowie Leitung
 
@@ -315,7 +315,7 @@ beschliesst:
 
 ###### § 19e \* Geschäftsleitung
 
-<sup>1</sup> Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^12].
+<sup>1</sup> Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^13].
 
 <sup>2</sup> Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten Staatsanwalt geleitet.
 
@@ -323,11 +323,11 @@ beschliesst:
 
 ###### § 19g \* Sachliche Zuständigkeit
 
-<sup>1</sup> Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen Strafgesetzbuchs[^13], des Nebenstrafrechts des Bundes sowie gemäss den kantonalen Gesetzen zuständig.
+<sup>1</sup> Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen Strafgesetzbuchs[^14], des Nebenstrafrechts des Bundes sowie gemäss den kantonalen Gesetzen zuständig.
 
 <sup>2</sup> Die Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität ist, unter Vorbehalt der Zuständigkeit der Bundesorgane, zuständig für:
 
-- a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^14];
+- a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^15];
 - b. die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen, deren Organisationsgrad jener einer blossen Bande deutlich übersteigt und nicht gleichzeitig der Wirtschaftskriminalität zugeordnet werden können;
 - c. Verfahren, in denen eine verdeckte Ermittlung angeordnet wird.
 
@@ -343,7 +343,7 @@ beschliesst:
 - c. Übertretungen und
 - d. Vergehen, sofern
   -  sie mit wenig Untersuchungshandlungen verbunden sind und
-  -  voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Artikel 201-205 der Schweizerischen Strafprozessordnung[^15]) erforderlich sind und
+  -  voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Artikel 201-205 der Schweizerischen Strafprozessordnung[^16]) erforderlich sind und
   -  voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung oder Einstellungsverfügung erledigt werden können.
 
 ###### § 19h \* Abweichende sachliche Zuständigkeiten
@@ -362,9 +362,9 @@ beschliesst:
 
 ###### § 21 Änderungen bisherigen Rechts
 
-<sup>1</sup> Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung vom 19. September 1978[^16] wird wie folgt geändert: ...[^17]
+<sup>1</sup> Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung vom 19. September 1978[^17] wird wie folgt geändert: ...[^18]
 
-<sup>2</sup> Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom 10. Dezember 1974[^18] wird wie folgt geändert: ...[^19]
+<sup>2</sup> Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom 10. Dezember 1974[^19] wird wie folgt geändert: ...[^20]
 
 ###### § 22 Inkrafttreten
 
@@ -453,6 +453,7 @@ GS 28.710
 | 28.10.2014 | 01.01.2015 | § 5 Abs. 4 | geändert | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 11 Abs. 1 | geändert | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 11 Abs. 2 | geändert | GS 2014.107 |
+| 05.07.2016 | 01.10.2016 | § 13 Abs. 1 | geändert | GS 2016.032 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -519,6 +520,7 @@ GS 28.710
 | § 12a Abs. 1, Bst. b. | 17.01.2012 | 01.01.2012 | geändert | GS 37.815 |
 | § 12b | 08.11.2011 | 01.01.2012 | eingefügt | GS 37.684 |
 | § 13 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
+| § 13 Abs. 1 | 05.07.2016 | 01.10.2016 | geändert | GS 2016.032 |
 | § 14 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
 | § 14 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | GS 37.684 |
 | § 15 | 04.06.2013 | 01.07.2013 | totalrevidiert | GS 38.138 |
@@ -545,13 +547,14 @@ GS 28.710
 [^7]: GS 33.140, SGS 211.1A
 [^8]: GS 31.262, SGS 110
 [^9]: SR 210
-[^10]: SR 312.0
-[^11]: GS 37.85, SGS 250
+[^10]: SR 311.0, Stand 1. Oktober 2016.
+[^11]: SR 312.0
 [^12]: GS 37.85, SGS 250
-[^13]: SR 311.0
-[^14]: SR 812.121
-[^15]: SR 312.0
-[^16]: SGS 145.51, GS 26.779
-[^17]: GS 28.717, SGS
-[^18]: SGS 145.31, GS 25.671
-[^19]: GS 28.717
+[^13]: GS 37.85, SGS 250
+[^14]: SR 311.0
+[^15]: SR 812.121
+[^16]: SR 312.0
+[^17]: SGS 145.51, GS 26.779
+[^18]: GS 28.717, SGS
+[^19]: SGS 145.31, GS 25.671
+[^20]: GS 28.717
