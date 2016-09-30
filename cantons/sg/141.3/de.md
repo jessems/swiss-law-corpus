@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/2102/show_as_json"
+version: "2016-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/2154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement der Regierung und der Staatskanzlei\*
 
 (GeschR)
 
-vom 07.12.1951 (Stand 01.06.2016)
+vom 07.12.1951 (Stand 01.10.2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -204,7 +204,7 @@ verordnen:[^1]
 - b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen zugunsten des Staates);
 - b<sup>bis</sup>) kantonale Gesetzgebung der Verwaltungsrechtspflege;
 - c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
-- d) Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über die Handhabung der Polizei in den Gemeinden, Genehmigung der Polizeireglemente der Gemeinden, Vollzug des eidgenössischen Waffenrechts);
+- d)\* Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über die Handhabung der Polizei in den Gemeinden, Vollzug des eidgenössischen Waffenrechts);
 - d<sup>bis</sup>) Koordination des Bevölkerungsschutzes;
 - d<sup>ter</sup>) Militärverwaltung und Wehrpflichtersatzabgabe;
 - d<sup>quater</sup>) Zivilschutz und Kulturgüterschutz;
@@ -356,6 +356,7 @@ nGS GS 20, 74
 | Art. 25, Abs. 1, o) | geändert | 2016-033 | 15.12.2015 | 01.02.2016 |
 | Art. 25, Abs. 1, p) | eingefügt | 2016-033 | 15.12.2015 | 01.02.2016 |
 | Art. 26 | geändert | 46–46 | 23.11.2010 | *keine Angabe* |
+| Art. 26, Abs. 1, d) | geändert | 2016-084 | 06.09.2016 | 01.10.2016 |
 | Art. 26, Abs. 1, l) | eingefügt | 2016-055 | 17.05.2016 | 01.06.2016 |
 | Art. 26<sup>bis</sup> | geändert | 46–95 | 21.06.2011 | *keine Angabe* |
 | Art. 27 | aufgehoben | 9, 881 | 17.12.1974 | *keine Angabe* |
@@ -428,6 +429,7 @@ nGS GS 20, 74
 | 15.12.2015 | 01.02.2016 | Art. 25, Abs. 1, p) | eingefügt | 2016-033 |
 | 17.05.2016 | 01.06.2016 | Art. 24, Abs. 1, f) | geändert | 2016-055 |
 | 17.05.2016 | 01.06.2016 | Art. 26, Abs. 1, l) | eingefügt | 2016-055 |
+| 06.09.2016 | 01.10.2016 | Art. 26, Abs. 1, d) | geändert | 2016-084 |
 
 [^1]: Abgekürzt GeschR. GS 20, 74; bGS 1, 118; nGS 7, 421; nGS 19–75; nGS 39–100. In Vollzug ab 1. Januar 1952.
 [^2]: SR 943.1.
