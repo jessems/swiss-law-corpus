@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.210"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2014-02-16"
-source: "https://www.lexfind.ch/tolv/20672/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/20674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4734"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Justizvollzugsverordnung
 
 Verordnung über den Justizvollzug (Justizvollzugsverordnung,
 JVV)
-Vom 11. Februar 2014 (Stand 16. Februar 2014)
+Vom 11. Februar 2014 (Stand 1. Oktober 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 372 ff. des Schweizerischen Strafgesetzbuchs
 (StGB) vom 21. Dezember 1937 1), Art. 235 Abs. 5 der Schweizerischen
@@ -28,7 +28,7 @@ Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März
 2010 6), § 2 Abs. 1 des Gesetzes über den Vollzug der Strafurteile
 (Strafvollzugsgesetz) vom 13. Dezember 2007 7) und das Konkordat
 der Kantone der Nordwest- und Innerschweiz über den Vollzug von
-Strafen und Massnahmen vom 5. Mai 2006 8)
+Strafen und Massnahmen vom 5. Mai 2006 8),
 beschliesst:
 
 1. Teil: Allgemeines
@@ -91,7 +91,7 @@ e)
 Bewährungshilfe.
 1
 
-1.2.2. Zuständigkeiten der einzelnen Abteilungen
+1.2.2. Zuständigkeit 9)
 § 3.
 
 Strafvollzug
@@ -126,7 +126,12 @@ Personen im vorzeitigen Straf- und Massnahmenvollzug und
 verurteilten Personen im Straf- und Massnahmenvollzug;
 1
 
+9)
+
 2
+
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
 
 Justizvollzugsverordnung
 
@@ -237,7 +242,19 @@ bei Personen während der Strafuntersuchung sowie bei Inhaftierten in den kanton
 nicht über einen eigenen Sozialdienst verfügen.
 1
 
+§ 7a. 10)
+
+Migrationsamt
+
+Das Migrationsamt ist zuständig für den Vollzug der Landesverweisungen nach den Art. 66a ff. StGB und den Art. 49a ff. des Militärstrafgesetzes vom 13. Juni 1927.
+1
+
+10)
+
 4
+
+Eingefügt am 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
 
 Justizvollzugsverordnung
 
@@ -309,8 +326,9 @@ Strafe in der Halbgefangenschaft oder im Arbeitsexternat verbüssen,
 haben für die von ihnen benötigten Medikamente ein ärztliches Zeugnis vorzuweisen.
 3
 Die Leitung der Vollzugseinrichtung kann jederzeit Effekten-,
-Raum- und Personenkontrollen durch das zuständige Personal anordnen. Weiter können Urin-, Atemluft- und Blutproben sowie Kontrollen von Körperöffnungen angeordnet werden. Bei positivem Befund
-werden die Kosten der eingewiesenen Person übertragen.
+Raum- und Personenkontrollen durch das zuständige Personal anordnen. Weiter können Urin-, Atemluft-, Haar- und Blutproben sowie
+Kontrollen von Körperöffnungen angeordnet werden. Bei positivem
+Befund werden die Kosten der eingewiesenen Person übertragen. 11)
 4
 Zellenkontrollen erfolgen grundsätzlich in Anwesenheit der eingewiesenen Person. In begründeten Fällen kann die Kontrolle auch in
 Abwesenheit der eingewiesenen Person durchgeführt werden. Die
@@ -349,23 +367,28 @@ erstellt zu jedem Neueintritt ein Protokoll mit Signalement sowie ein
 Verzeichnis der abgenommenen und abgegebenen Gegenstände.
 3
 Die eingewiesene Person hat sich mit einem amtlichen Ausweispapier mit Lichtbild auszuweisen.
-4
-Das Personal der Vollzugseinrichtung klärt die eingewiesene Person
-über ihre Rechte und Pflichten auf, gibt ihr auf Wunsch je ein Exemplar der Justizvollzugsverordnung, der Hausordnung und der Merkblätter leihweise ab. Die Hausordnung und die Merkblätter sind,
-wenn möglich, in einer für die eingewiesene Person verständlichen
-Sprache auszuhändigen.
 1
 
+11)
+
 6
+
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
 
 Justizvollzugsverordnung
 
 258.210
 
+Das Personal der Vollzugseinrichtung klärt die eingewiesene Person
+über ihre Rechte und Pflichten auf, gibt ihr auf Wunsch je ein Exemplar der Justizvollzugsverordnung, der Hausordnung und der Merkblätter leihweise ab. Die Hausordnung und die Merkblätter sind,
+wenn möglich, in einer für die eingewiesene Person verständlichen
+Sprache auszuhändigen.
+5
 Jede neu eintretende Person kann zur Abklärung allfälliger Beeinträchtigungen der Gesundheit einer medizinischen Untersuchung
 durch den medizinischen Dienst der Vollzugseinrichtung unterzogen
 werden.
-5
+4
 
 § 14.
 
@@ -409,6 +432,12 @@ Vollzugskosten
 Die Vollzugskosten gehen zu Lasten des Justiz- und Sicherheitsdepartements, sofern sie nicht anderen Kantonen, dem Bund, Drittstaaten oder der eingewiesenen Person in Rechnung gestellt werden können.
 1
 
+7
+
+258.210
+
+Strafvollzug · Gefängniswesen
+
 2.1.4. Unterbringung und Effekten
 § 17.
 
@@ -416,14 +445,7 @@ Unterbringung
 
 Die eingewiesene Person wird in einer Einzel- oder Gruppenzelle
 untergebracht. Es besteht kein Anspruch auf eine Einzelzelle.
-1
-
-7
-
-258.210
-
-Strafvollzug · Gefängniswesen
-
+2
 Unmündige inhaftierte Personen werden in der Jugendabteilung des
 Untersuchungsgefängnisses Basel-Stadt untergebracht. Für sie gilt ein
 besonderes Haftregime dessen Ausgestaltung in der Hausordnung
@@ -432,7 +454,7 @@ und den spezifischen Merkblättern festgelegt wird.
 Bei von der Verfahrensleitung angezeigter Kollusionsgefahr können
 Unmündige von Erwachsenen getrennt in einer anderen Abteilung
 untergebracht werden.
-2
+1
 
 § 18.
 
@@ -470,11 +492,6 @@ den medizinischen Dienst der Vollzugseinrichtung stellen. Die Entscheidung über
 Erscheint es angezeigt, erfolgt eine weitergehende medizinische Untersuchung durch eine Ärztin bzw. einen Arzt der Vollzugseinrichtung
 oder auf deren bzw. dessen Anordnung durch eine Spezialärztin bzw.
 einen Spezialarzt vor Ort oder in einer medizinischen Institution.
-5
-Für die Erfüllung ärztlicher Aufgaben kann der Bereich Bevölkerungsdienste und Migration Leistungsvereinbarungen mit geeigneten
-im Gesundheitswesen tätigen Personen und Organisationen des öffentlichen oder des privaten Rechts abschliessen.
-6
-Bei Bedarf wird die eingewiesene Person in ein Spital oder eine psychiatrische Klinik überwiesen. Die öffentliche Sicherheit muss gewahrt bleiben.
 1
 
 8
@@ -483,6 +500,11 @@ Justizvollzugsverordnung
 
 258.210
 
+Für die Erfüllung ärztlicher Aufgaben kann der Bereich Bevölkerungsdienste und Migration Leistungsvereinbarungen mit geeigneten
+im Gesundheitswesen tätigen Personen und Organisationen des öffentlichen oder des privaten Rechts abschliessen.
+6
+Bei Bedarf wird die eingewiesene Person in ein Spital oder eine psychiatrische Klinik überwiesen. Die öffentliche Sicherheit muss gewahrt bleiben.
+7
 Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar
 sind. Eine weitergehende Behandlung kann nach Vorliegen einer
 Kostengutsprache bewilligt werden. Die Ärztin bzw. der Arzt der Vollzugseinrichtung bezeichnet die Zahnärztin bzw. den Zahnarzt.
@@ -492,7 +514,7 @@ auszurichten.
 9
 Die Kosten für die ärztliche Behandlung von Krankheiten, insbesondere solcher, die schon vor der Einweisung bestanden haben, werden
 den Betroffenen belastet.
-7
+5
 
 § 20.
 
@@ -533,7 +555,14 @@ Trinken verweigert.
 Die Ärztin bzw. der Arzt der Vollzugseinrichtung klärt die eingewiesene Person über die Risiken längeren Fastens auf. Können sich die
 Ärztin bzw. der Arzt und die eingewiesene Person nicht klar und sicher verständigen, wird eine Übersetzerin bzw. ein Übersetzer oder
 eine andere geeignete Hilfsperson beigezogen.
-3
+1
+
+9
+
+258.210
+
+Strafvollzug · Gefängniswesen
+
 Wenn die eingewiesene Person unterschriftlich bestätigt, dass sie medizinische Zwangsmassnahmen, namentlich eine zwangsweise künstliche Ernährung, auch bei Verlust des Bewusstseins ablehnt, wird dieser
 Wunsch respektiert, solange von einer freien Willensbestimmung und
 Urteilsfähigkeit ausgegangen werden kann. Die Einweisung in ein
@@ -543,15 +572,10 @@ eine Kopie der schriftlichen Bestätigung.
 Trotz der geäusserten Verweigerung der Nahrungsaufnahme werden
 der eingewiesenen Person dreimal täglich die Mahlzeiten angeboten
 und wird der jederzeitige Zugang zu Getränken sichergestellt.
-1
+3
 
-9
-
-258.210
 § 24.
 1
-
-Strafvollzug · Gefängniswesen
 
 Versicherung
 
@@ -595,12 +619,6 @@ f)
 bei Flucht der eingewiesenen Person nach Ablauf von fünf
 Jahren zur Speisung eines Fürsorgefonds oder einer Stiftung
 zur Unterstützung von eingewiesenen oder entlassenen Personen. Das Weitere wird in einem Reglement geregelt.
-3
-Tritt während des Vollzugs eine krankheits- oder unfallbedingte
-Arbeitsunfähigkeit ein, beträgt die Entschädigung ab dem dritten Tag
-50% des letzten ausbezahlten Arbeitsentgelts. Ein Arztzeugnis ist vorzuweisen.
-4
-Kann keine Arbeit angeboten werden, erhält die eingewiesene Person ein Taschengeld. Beginn der Auszahlung und Höhe des Taschengelds werden durch die Leitung der Vollzugseinrichtung festgelegt.
 1
 
 10
@@ -608,6 +626,13 @@ Kann keine Arbeit angeboten werden, erhält die eingewiesene Person ein Tascheng
 Justizvollzugsverordnung
 
 258.210
+
+Tritt während des Vollzugs eine krankheits- oder unfallbedingte
+Arbeitsunfähigkeit ein, beträgt die Entschädigung ab dem dritten Tag
+50% des letzten ausbezahlten Arbeitsentgelts. Ein Arztzeugnis ist vorzuweisen.
+4
+Kann keine Arbeit angeboten werden, erhält die eingewiesene Person ein Taschengeld. Beginn der Auszahlung und Höhe des Taschengelds werden durch die Leitung der Vollzugseinrichtung festgelegt.
+3
 
 2.1.7. Spaziergang und Sport
 § 27.
@@ -658,15 +683,6 @@ Die eingewiesene Person hat Anspruch darauf, Briefe zu empfangen
 und auf eigene Kosten zu versenden.
 2
 Die Leitung der Vollzugseinrichtung kann aus Gründen der Sicherheit und bei Verdacht auf strafbare Handlungen eine Behältniskontrolle anordnen; dabei ist das Schriftgeheimnis zu wahren.
-3
-Ist die eingewiesene Person mittellos, übernimmt die zuständige Abteilung die Kosten für den inländischen Postversand.
-1
-
-§ 33.
-
-Telefon und weitere Kommunikationsmittel
-
-Die eingewiesene Person hat die Möglichkeit, auf eigene Kosten Telefongespräche zu führen.
 1
 
 11
@@ -675,13 +691,22 @@ Die eingewiesene Person hat die Möglichkeit, auf eigene Kosten Telefongespräch
 
 Strafvollzug · Gefängniswesen
 
+Ist die eingewiesene Person mittellos, übernimmt die zuständige Abteilung die Kosten für den inländischen Postversand.
+3
+
+§ 33.
+
+Telefon und weitere Kommunikationsmittel
+
+Die eingewiesene Person hat die Möglichkeit, auf eigene Kosten Telefongespräche zu führen.
+2
 Die Kommunikation der eingewiesenen Personen kann aus Sicherheitsgründen auf Anordnung der Leitung der Vollzugseinrichtung
 überwacht oder aufgezeichnet werden. Geschieht die Kontrolle ohne
 Kenntnis der eingewiesenen Person, so ist sie nachträglich zu informieren.
 3
 Der Besitz und die Benützung von privaten Mobiltelefonen und
 Funkrufempfängern sowie von anderen privaten Kommunikationsund Datenübermittlungsgeräten sind verboten.
-2
+1
 
 § 34.
 
@@ -720,22 +745,21 @@ nichts übergeben oder von ihr entgegennehmen. Die Übergabe von
 Waren hat gemäss der Regelung in § 35 via Porte der Vollzugseinrichtung zu erfolgen.
 1
 
-§ 37.
-
-Ausschluss von Besucherinnen bzw. Besuchern
-
-Personen, deren Kontakt mit eingewiesenen Personen den Vollzugszweck erheblich gefährdet, werden zum Besuch nicht zugelassen.
-1
-
 12
 
 Justizvollzugsverordnung
 
+§ 37.
+
 258.210
 
+Ausschluss von Besucherinnen bzw. Besuchern
+
+Personen, deren Kontakt mit eingewiesenen Personen den Vollzugszweck erheblich gefährdet, werden zum Besuch nicht zugelassen.
+2
 Personen, die gegen die Besuchsregelungen verstossen haben oder
 die Sicherheit und Ordnung des Betriebs der Vollzugseinrichtung erheblich gefährden, können bis zu drei Monaten von Besuchen ausgeschlossen werden. Wird nach der Anordnung eines Besuchsausschlusses erneut gegen die Besuchsregelungen verstossen, kann die betreffende Person dauernd von Besuchen ausgeschlossen werden. Ehegattinnen und Ehegatten, eingetragene Partnerinnen bzw. Partner, Lebenspartnerinnen bzw. -partner, Kinder, Eltern und Geschwister dürfen nicht dauernd vom Besuch ausgeschlossen werden.
-2
+1
 
 § 38.
 
@@ -782,12 +806,6 @@ h)
 Beschaffung, Vermittlung oder Besitz unerlaubter Gegenstände wie Waffen, Schriftstücke, Bargeld, Medikamente, Betäubungsmittel und psychotrope Stoffe oder Alkohol;
 i)
 Sachbeschädigung;
-j)
-Aneignung fremden Eigentums;
-k)
-Geld- oder Warenspiele;
-l)
-Arbeitsverweigerung;
 1
 
 13
@@ -796,8 +814,15 @@ Arbeitsverweigerung;
 
 Strafvollzug · Gefängniswesen
 
+j)
+Aneignung fremden Eigentums;
+k)
+Geld- oder Warenspiele;
+l)
+Arbeitsverweigerung;
 m)
 weiteres deliktisches oder ungebührliches Verhalten.
+4
 Versuch, Anstiftung sowie Gehilfenschaft zu Pflichtverletzungen im
 Sinne von Abs. 3 können ebenfalls disziplinarisch bestraft werden.
 5
@@ -836,8 +861,6 @@ Zumessung der einzelnen Disziplinarmassnahmen näher aus.
 Nach Abklärung des Sachverhalts und Gewährung des rechtlichen
 Gehörs verfügt die Leitung der Vollzugseinrichtung die entsprechende Disziplinarmassnahme. Die Verfügung ist schriftlich zu verfassen,
 als Verfügung zu bezeichnen, zu begründen und mit einer Rechtsmittelbelehrung zu versehen. Sie wird der eingewiesenen Person mündlich eröffnet. Der Empfang ist unterschriftlich zu bestätigen.
-4
-
 § 40.
 
 Arrest
@@ -956,13 +979,13 @@ Zum Vollzug der ambulanten Massnahme während des Freiheitsentzugs wird in der R
 Anwendbare Bestimmungen
 
 Für die Zeit, während der sich die betroffene Person in der in § 2
-Abs. 3 lit. d bezeichneten Vollzugseinrichtung aufhält, sind die §§ 8-40
-sinngemäss anwendbar, mit Ausnahme der §§ 26 Abs. 4 und 33 Abs. 3.
-Zudem gelten die nachfolgenden Bestimmungen, welche den §§ 8-40
-vorgehen.
+Abs. 2 lit. d bezeichneten Vollzugseinrichtung aufhält, sind die §§ 8-40
+sinngemäss anwendbar, mit Ausnahme der §§ 26 Abs. 4, 33 Abs. 3 und
+34 Abs. 1. Zudem gelten die nachfolgenden Bestimmungen, welche
+den §§ 8-40 vorgehen. 12)
 1
 
-2.3.1. Wohn- und Arbeitsexternat
+2.3.1. Arbeitsexternat 13)
 § 51.
 
 Phasenplan
@@ -971,24 +994,31 @@ Der Vollzug des Arbeitsexternats erfolgt für sämtliche freiheitsentziehende St
 nach einem individuell festzulegenden Phasenplan, der eine schrittweise Übertragung vermehrter Verantwortung und Freiheiten vorsieht.
 1
 
+12)
+
+13)
+
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+
+16
+
+Justizvollzugsverordnung
+
 § 52.
+
+258.210
 
 Verwendung des Einkommens
 
 Das Erwerbseinkommen ist von der Arbeitgeberin bzw. dem Arbeitgeber vollumfänglich auf ein von der Vollzugseinrichtung eröffnetes
 Gehaltskonto zu überweisen und wird durch die Vollzugseinrichtung
 anhand eines individuell erstellten Budgetplans verwaltet.
-1
-
-16
-
-Justizvollzugsverordnung
-
-258.210
-
+2
 Vom Einkommen sind insbesondere in Abzug zu bringen:
-a)
-ein Pensionskostenanteil;
+a) 14) ein Vollzugskostenanteil;
 b)
 Taschengeld;
 c)
@@ -1004,7 +1034,7 @@ Verhältnisse in der Lage ist.
 4
 Allfällige Rückstellungen können beim Austritt der eingewiesenen
 Person den zuständigen Behörden wie etwa Institutionen des Strafund Massnahmenvollzugs, der Bewährungshilfe oder Vormundschaftsbehörde übergeben werden.
-2
+1
 
 § 53.
 
@@ -1038,6 +1068,17 @@ die eingewiesene Person in der Vollzugseinrichtung aufzuhalten.
 Arbeitsausfälle zur Erledigung dringender, persönlicher Angelegenheiten müssen durch die Vollzugseinrichtung bewilligt werden.
 1
 
+14)
+
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+
+17
+
+258.210
+
+Strafvollzug · Gefängniswesen
+
 2.3.2. Halbgefangenschaft
 § 56.
 
@@ -1052,12 +1093,7 @@ Das der eingewiesenen Person belassene Einkommen wird von ihr
 selbst verwaltet.
 1
 
-17
-
-258.210
 § 57.
-
-Strafvollzug · Gefängniswesen
 
 Wechsel des Arbeitsplatzes
 
@@ -1109,7 +1145,13 @@ Der Ausgang bzw. Urlaub ist am Stück zu beziehen.
 Die eingewiesene Person verbringt ihre übrige Freizeit in der Vollzugseinrichtung. Vorbehalten bleiben besondere Regelungen.
 1
 
+18
+
+Justizvollzugsverordnung
+
 § 61.
+
+258.210
 
 Lernprogramme
 
@@ -1123,18 +1165,11 @@ StGB berücksichtigt.
 
 Anwendungsbereich und Dauer
 
-Electronic Monitoring kann als Alternative zum Normalvollzug von
-Freiheitsstrafen in Höhe von 20 Tagen bis zwölf Monaten oder als
-Vollzugsstufe am Ende oder an Stelle des Arbeitsexternats für die
-Dauer von einem Monat bis zu zwölf Monaten zur Anwendung gelangen.
-1
-
-18
-
-Justizvollzugsverordnung
-
-258.210
-
+Electronic Monitoring kann für den Vollzug einer Freiheitsstrafe von
+20 Tagen bis zu zwölf Monaten oder anstelle des Arbeitsexternates
+oder des Wohn- und Arbeitsexternats für die Dauer von mindestens
+drei bis höchstens zwölf Monaten zur Anwendung gelangen. 15)
+2
 Bei nach Jugendstrafrecht zu beurteilenden oder beurteilten Personen kann Electronic Monitoring durch die zuständige Stelle auch als
 Ersatzmassnahme für Untersuchungs- oder Sicherheitshaft sowie im
 Vollzug von Schutzmassnahmen und Freiheitsentzügen angeordnet
@@ -1143,7 +1178,7 @@ werden.
 Bei durch Jugendstrafbehörden als Ersatzmassnahme angeordnetem
 Electronic Monitoring gelten die §§ 63 ff. sinngemäss. Die Funktion
 der Vollzugseinrichtung wird durch die Jugendanwaltschaft wahrgenommen.
-2
+1
 
 § 63.
 
@@ -1163,38 +1198,47 @@ die verurteilte Person über eine Wohnung verfügt und bereit
 ist, den zuständigen Mitarbeiterinnen bzw. Mitarbeitern im
 Rahmen des Electronic Monitoring Programms Zugang zu
 dieser zu gewähren;
-d)
-die Wohnung der verurteilten Person über einen Telefonanschluss verfügt und die verurteilte Person die technisch bedingten Verbindungsgebühren übernimmt, soweit sie dazu
-unter Berücksichtigung ihrer finanziellen Verhältnisse in der
-Lage ist;
+d) 16) die Wohnung der verurteilten Person über einen Telefonanschluss oder ein technisch ausreichendes Mobilfunknetz verfügt und die verurteilte Person die technisch bedingten Verbindungsgebühren übernimmt, soweit sie dazu unter Berücksichtigung ihrer finanziellen Verhältnisse in der Lage ist;
 e)
 das schriftliche Einverständnis aller mit der verurteilten Person in derselben Wohnung lebenden erwachsenen Personen
 vorliegt;
-f)
-die verurteilte Person körperlich und geistig in der Lage ist,
-einem angemessenen Arbeits-, Ausbildungs- oder Beschäftigungsprogramm nachzugehen;
-g)
-die verurteilte Person eine Arbeits- bzw. Ausbildungsstelle
-oder – etwa im Falle invalider oder mit Erziehungsaufgaben
-betrauter Personen – eine geeignete anderweitige Tagesstruktur aufweist und sich schriftlich damit einverstanden erklärt,
-dass die betreffenden Stellen über den Vollzug der Freiheitsstrafe in Form des Electronic Monitoring informiert werden;
-h)
-die verurteilte Person bereit ist, sich einem im Voraus vereinbarten Tages- und Wochenablauf zu unterziehen und anzunehmen ist, sie werde der Belastung des Vollzugs der Freiheitsstrafe in Form des Electronic Monitoring gewachsen sein
-und das entgegengebrachte Vertrauen nicht missbrauchen;
-i)
-keine zu vollziehende ausländerrechtliche Entfernungsmassnahme über die verurteilte Person ausgesprochen worden ist;
-j)
-die verurteilte Person, die aus einer anderen Form des Strafvollzugs ins Electronic Monitoring übertritt, sich während des
-bisherigen Vollzugs bewährt hat.
 1
+
+15)
+
+16)
+
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
 
 19
 
 258.210
+f)
+g)
+
+h)
+
+i)
+j)
+
 § 64.
 
 Strafvollzug · Gefängniswesen
 
+die verurteilte Person körperlich und geistig in der Lage ist,
+einem angemessenen Arbeits-, Ausbildungs- oder Beschäftigungsprogramm nachzugehen;
+die verurteilte Person eine Arbeits- bzw. Ausbildungsstelle
+oder – etwa im Falle invalider oder mit Erziehungsaufgaben
+betrauter Personen – eine geeignete anderweitige Tagesstruktur aufweist und sich schriftlich damit einverstanden erklärt,
+dass die betreffenden Stellen über den Vollzug der Freiheitsstrafe in Form des Electronic Monitoring informiert werden;
+die verurteilte Person bereit ist, sich einem im Voraus vereinbarten Tages- und Wochenablauf zu unterziehen und anzunehmen ist, sie werde der Belastung des Vollzugs der Freiheitsstrafe in Form des Electronic Monitoring gewachsen sein
+und das entgegengebrachte Vertrauen nicht missbrauchen;
+keine zu vollziehende ausländerrechtliche Entfernungsmassnahme über die verurteilte Person ausgesprochen worden ist;
+die verurteilte Person, die aus einer anderen Form des Strafvollzugs ins Electronic Monitoring übertritt, sich während des
+bisherigen Vollzugs bewährt hat.
 Bewilligungsverfahren und Programm
 
 Die Abteilung Strafvollzug kann der verurteilten Person auf deren
@@ -1202,9 +1246,9 @@ Antrag hin den ganzen oder teilweisen Vollzug einer Freiheitsstrafe in
 Form des Electronic Monitoring bewilligen.
 2
 Das Gesuch, eine Strafe ganz oder teilweise in Form des Electronic
-Monitoring zu verbüssen, ist spätestens 30 Tage vor Strafantritt bzw.
+Monitoring zu verbüssen, ist spätestens 60 Tage vor Strafantritt bzw.
 vor dem beabsichtigten Übertritt ins Electronic Monitoring Programm schriftlich bei der Abteilung Strafvollzug einzureichen, welche
-nach Prüfung der formellen Voraussetzungen das Gesuch der Vollzugseinrichtung zur Stellungnahme überweist.
+nach Prüfung der formellen Voraussetzungen das Gesuch der Vollzugseinrichtung zur Stellungnahme überweist. 17)
 3
 Sind die Rahmenbedingungen erfüllt, unterzeichnen die verurteilte
 Person und die Vollzugseinrichtung eine Vollzugsvereinbarung. Darin
@@ -1220,14 +1264,23 @@ Betreuung, Verzicht auf alkoholische Getränke, Schadensdeckung und
 Einkommensverwaltung.
 1
 
+17)
+
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+
+20
+
+Justizvollzugsverordnung
+
 § 65.
+
+258.210
 
 Vollzug
 
 Während der Dauer der Strafverbüssung in Form des Electronic Monitoring wird die betroffene Person durch eine Mitarbeiterin bzw.
-einen Mitarbeiter der Vollzugseinrichtung betreut. Die psychosoziale
-Beratung und Betreuung durch die Bewährungshilfe Basel-Stadt oder
-durch freiwillige Organisationen wird beibehalten.
+einen Mitarbeiter der Vollzugseinrichtung betreut. 18)
 2
 Während der gesamten Dauer der Strafverbüssung in Form des Electronic Monitoring ist den Anweisungen der zuständigen Mitarbeiterin
 bzw. des zuständigen Mitarbeiters der Vollzugseinrichtung Folge zu
@@ -1241,26 +1294,11 @@ Person dies unverzüglich der zuständigen Mitarbeiterin bzw. dem zuständigen M
 Es besteht kein Anspruch auf Freizeit ausserhalb der Wohnung zur
 freien Verfügung. Die Gewährung von Freizeit ausserhalb der Wohnung zur freien Verfügung bemisst sich progressiv nach der zu durchlaufenden Progressionsphase des Electronic Monitoring.
 5
-Freizeit ausserhalb der Wohnung zur freien Verfügung richtet sich
-nach folgendem Progressionsplan, wobei öffentliche Feiertage als
-Sonntage gelten:
-a)
-erstes und zweites Wochenende: 5 Stunden samstags und 5
-Stunden sonntags;
-b)
-drittes und viertes Wochenende: 8 Stunden samstags und 8
-Stunden sonntags;
-1
-
-20
-
-Justizvollzugsverordnung
-
-258.210
-
-c)
-
-vom fünften Wochenende an: von Freitag 17.00 Uhr bis Montag 08.00 Uhr.
+Freizeiten ausserhalb der Wohnungen zur freien Verfügung richten
+sich nach dem von der Vollzugseinrichtung festzulegenden Progressionsplan. 19)
+a) 20) …
+b) 21) …
+c) 22) …
 6
 Beim Übertritt in das Electronic Monitoring Programm im Rahmen
 der Verbüssung einer längeren Freiheitsstrafe wird mit derjenigen
@@ -1275,7 +1313,30 @@ bewilligt werden.
 8
 Geht die betroffene Person an Samstagen oder Sonntagen einer
 Arbeit nach, kann die Freizeit ausserhalb der Wohnung zur freien Verfügung auf andere Wochentage gelegt werden.
+1
+
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+19)
+Fassung vom 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+20)
+Aufgehoben am 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+21)
+Aufgehoben am 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+22)
+Aufgehoben am 13. September 2016, wirksam seit 1. Oktober 2016 (KB
+17.09.2016)
+18)
+
+21
+
+258.210
 § 66.
+
+Strafvollzug · Gefängniswesen
 
 Verwarnung, stufenweise Rückversetzung und Abbruch
 
@@ -1305,12 +1366,6 @@ Die verurteilte Person hat während der Dauer der Strafverbüssung
 in Form des Electronic Monitoring selbst für ihren Versicherungsschutz zu sorgen.
 1
 
-21
-
-258.210
-
-Strafvollzug · Gefängniswesen
-
 2.3.4. Gemeinnützige Arbeit
 § 68.
 
@@ -1337,7 +1392,14 @@ Verfahren
 
 Nach Urteilseingang setzt die Vollzugseinrichtung der verurteilten
 Person eine Frist an, sich zu melden.
-2
+1
+
+22
+
+Justizvollzugsverordnung
+
+258.210
+
 Die Vollzugseinrichtung hört die verurteilte Person an und bestimmt
 sodann die Art, die Form und den Zeitraum der zu leistenden gemeinnützigen Arbeit und kann diese an Auflagen und Bedingungen knüpfen. Angeordnete Lernprogramme werden an die Strafe angerechnet.
 3
@@ -1347,7 +1409,7 @@ Einsatzbetrieb bestätigen.
 4
 Bei Nichteinhaltung der gesetzten Fristen und einer erfolglosen
 Mahnung ergeht die Meldung über die Undurchführbarkeit an die zuständige Behörde.
-1
+2
 
 § 70.
 
@@ -1371,17 +1433,10 @@ Die verurteilte Person trägt die Kosten für Arbeitsweg und Mahlzeiten selbst.
 Überwachung
 
 Der Einsatzbetrieb überwacht die Ausführung der Arbeit und meldet der Vollzugseinrichtung unverzüglich allfällige Unregelmässigkeiten. Nach Beendigung der gemeinnützigen Arbeit erstattet der Einsatzbetrieb der Vollzugseinrichtung Bericht über den geleisteten Einsatz.
-1
-
-22
-
-Justizvollzugsverordnung
-
-258.210
-
+2
 Die Vollzugseinrichtung kann am Arbeitplatz die Einhaltung der
 Vollzugsbedingungen kontrollieren.
-2
+1
 
 § 72.
 
@@ -1390,6 +1445,12 @@ Meldung bei Nichtantreten und Abbruch
 Wird die gemeinnützige Arbeit nicht angetreten oder muss sie abgebrochen werden, teilt die Vollzugseinrichtung dies der zuständigen
 Behörde unter Angabe der Gründe und der geleisteten Arbeitsstunden mit.
 1
+
+23
+
+258.210
+
+Strafvollzug · Gefängniswesen
 
 3. Teil: Untersuchungs- und Sicherheitshaft
 § 73.
@@ -1436,21 +1497,14 @@ Allgemeine Besuchsregelung
 
 Für Besuche einer Person in Untersuchungshaft ist eine Bewilligung
 der Verfahrensleitung erforderlich.
-1
-
-23
-
-258.210
-
-Strafvollzug · Gefängniswesen
-
+2
 Besuche einer Person in Untersuchungshaft sollen im ersten Monat
 in der Regel nicht länger als eine halbe Stunde pro Woche dauern.
 Danach ist für Besuche mindestens eine Stunde pro Woche einzuräumen. Während des Besuchs darf nicht über ein hängiges Verfahren gesprochen werden.
 3
 Die Abs.1 und 2 gelten nicht für bevollmächtigte Anwältinnen bzw.
 Anwälte. Sie haben innerhalb der Besuchszeiten unbeschränkten Zugang zu ihren Mandantinnen bzw. Mandanten.
-2
+1
 
 § 78.
 
@@ -1460,7 +1514,13 @@ Die Präsidentinnen bzw. Präsidenten des Strafgerichts, des Jugendgerichts sowi
 Fortgangs der hängigen Strafverfahren.
 1
 
+24
+
+Justizvollzugsverordnung
+
 § 79.
+
+258.210
 
 Telefon
 
@@ -1491,14 +1551,7 @@ Kontrolle unterzogen. In begründeten Fällen kann für den Briefverkehr mit Anw
 Nach Beseitigung der Kollusionsgefahr unterliegen auch Briefe an
 private Vormundspersonen, Beistände sowie Schutzaufseherinnen
 bzw. Schutzaufseher keiner inhaltlichen Beschränkung mehr.
-1
-
-24
-
-Justizvollzugsverordnung
-
-258.210
-
+6
 Ausgehende Briefe sind mit Ausnahme der Anwalts- und Behördenpost unverschlossen der Aufsicht abzugeben. Die Absenderin oder der
 Absender sowie die Adressatin oder der Adressat und deren Adresse
 müssen klar ersichtlich sein. Die Absenderin oder der Absender sowie
@@ -1507,7 +1560,7 @@ die Adressatin oder der Adressat und deren Adresse müssen klar ersichtlich sein
 Die inhaftierte Person ist verpflichtet, den ausgehenden Briefverkehr
 mit Anwältinnen oder Anwälten sowie mit Behörden mit einem gut
 sichtbaren Vermerk «Anwaltspost» resp. «Behördenpost» zu versehen.
-6
+1
 
 § 81.
 
@@ -1515,10 +1568,17 @@ Eigener Lesestoff
 
 Der Bücherbezug sowie das Abonnieren und Bestellen von Zeitungen und Zeitschriften können von der Leitung der Vollzugseinrichtung oder der Verfahrensleitung beschränkt oder untersagt werden,
 wenn dadurch der Haftzweck gefährdet würde.
-2
+1
+
+25
+
+258.210
+
+Strafvollzug · Gefängniswesen
+
 Die sich in Untersuchungshaft befindende Person darf eigene Bücher nur mit Zustimmung der Verfahrensleitung mitbringen. Letztere
 ist für die Kontrolle der Bücher zuständig.
-1
+2
 
 § 82.
 
@@ -1550,12 +1610,7 @@ nach den §§ 8-40 mit Ausnahme der §§ 15, 17 Abs. 2 und 3, 19 Abs. 9
 und 26 Abs. 2 lit. c und d. Zudem gelten die nachfolgenden Bestimmungen, welche den §§ 8-40 vorgehen.
 1
 
-25
-
-258.210
 § 85.
-
-Strafvollzug · Gefängniswesen
 
 Unterbringung
 
@@ -1582,7 +1637,13 @@ Spaziergang
 Die eingewiesene Person hat Anspruch darauf, sich täglich mindestens zwei Stunden im Spazierhof der Vollzugseinrichtung aufzuhalten.
 1
 
+26
+
+Justizvollzugsverordnung
+
 § 88.
+
+258.210
 
 Arbeit
 
@@ -1615,13 +1676,7 @@ betreffend die Beschaffung von Dokumenten, sowie für solche mit
 Anwältinnen bzw. Anwälten werden vom Kanton Basel-Stadt übernommen.
 1
 
-26
-
-Justizvollzugsverordnung
-
 § 91.
-
-258.210
 
 Briefverkehr
 
@@ -1658,7 +1713,12 @@ Verfügungen gestützt auf diese Verordnung können beim Justiz- und
 Sicherheitsdepartement angefochten werden.
 1
 
+27
+
+258.210
 § 95.
+
+Strafvollzug · Gefängniswesen
 
 Aufsichtsrechtliche Anzeige
 
@@ -1681,9 +1741,10 @@ Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung,
 StVV) vom 19. Januar 2010, die Verordnung über das Untersuchungsgefängnis vom 14. November 2000 und die Verordnung über das Ausschaffungsgefängnis vom 14. November 2000 aufgehoben.
 1
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 9)
-9)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 23)
+
+23)
 
 Wirksam seit 16. 2. 2014.
 
-27
+28
