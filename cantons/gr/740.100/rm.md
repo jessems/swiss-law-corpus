@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.100"
 title: "Kantonale Jagdprüfungsverordnung"
 lang: "rm"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/42662/rm"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/42663/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8025"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart ils examens da chatscha
 (OCECh)
-dals 27-03-2007 (versiun dals 01-12-2013)
+dals 27-03-2007 (versiun dals 01-10-2016)
 
 sa basond sin l'art. 36 e sin l'art. 36a da la lescha chantunala da chatscha dals 4 da
 zercladur 1989 1)
@@ -67,7 +67,7 @@ Art. 4a *
 Scolaziun d'armas e da tir
 1
 La premissa per l'admissiun a l'examen davart las armas ed a l'examen da tir è ina
-scolaziun d'armas e da tir. Ella cumpiglia 25 uras.
+scolaziun d'armas e da tir. Ella cumpiglia 18 uras. *
 2
 Ils purschiders dal curs ston manar ina glista da preschientscha e ston confermar en
 scrit a las candidatas ed als candidats ch'ellas ed els han frequentà la scolaziun.
@@ -88,8 +88,7 @@ fr. 120.–
 c) * examen da teoria davart la selvaschina e davart la chatscha
 fr. 120.–
 3
-Sch'ina candidata u in candidat interrumpa l'examen per passa in onn, sto ella u el
-pajar la taxa cumplaina, sch'ella u el reprenda l'examen.
+…*
 4
 Taxas d'examen vegnan restituidas mo, sche la candidata u il candidat è impedì da
 prender part a l'examen pervia da pussanza superiura.
@@ -163,12 +162,12 @@ Las candidatas ed ils candidats che han reussì ordavant l'examen pratic davart 
 manipulaziun da l'arma vegnan admess a l'examen da tir. L'examen da tir vegn
 realisà da la manadra u dal manader da tir responsabel. Per il tir vala la suandanta
 regulaziun:
-a)
-schiba da chamutsch cun partiziun da diesch (DJV-4, buc da chamutsch en
-pe), distanza 100 m: 2 culps d'emprova (giaschent) e 6 culps che quintan per
-la seria; 3 culps giaschent libramain u pusà si, 3 culps sesent u en schanuglias
-libramain u pusà si; pretensiun minimala 6 nodas entaifer ils rudels dad 8 fin
-10 (senza culps d'emprova);
+a) * schiba da chamutsch cun partiziun da diesch (DJV-4, buc da chamutsch en
+pe), distanza 100 m. I vegn cumandà da trair cun indicaziun dal temp; limita
+da temp per culp 60 secundas; 2 culps d'emprova (giaschent) e 6 culps che
+quintan per la seria; 3 culps giaschent libramain u pusà si, 3 culps sesent u en
+schanuglias libramain u pusà cunter; pretensiun minimala 6 nodas entaifer ils
+rudels dad 8 fin 10 (senza culps d'emprova);
 
 3
 
@@ -200,24 +199,22 @@ vegnan admess mo candidatas e candidats che han gia fatg l'examen davart las arm
 e l'examen da tir.
 2
 L'examen cumpiglia ils suandants roms:
-a)
-Selvaschina ed ambient: la selvaschina en ses spazi da viver, ils animals
+a) * Selvaschina ed ambient: la selvaschina en ses spazi da viver, ils animals
 selvadis sco elements da biocenosas, ils effectivs da selvaschina e lur
 cumposiziun, la regulaziun dals effectivs tras la chatscha, las caracteristicas da
-la planisaziun da chatscha e l'ecologia dals spazis da viver da la selvaschina.
+la planisaziun da chatscha, l'ecologia dals spazis da viver da la selvaschina, las
+mesiras da tgira, il mantegniment e la tgira dals spazis da viver sco er la
+prevenziun da donns da selvaschina.
 b)
 Enconuschientschas da la selvaschina: las spezias da selvaschina permessas e
 protegidas, ils segns distinctivs, la moda da viver e la reproducziun, la
 definiziun da la vegliadetgna, l'augment e la perdita, las malsognas, las
 enconuschientschas da fastizs e da passidas.
-c)
-Enconuschientschas da la chatscha e da la tgira: l'incumbensa da la
-chatschadra u dal chatschader, l'ir a chatscha en moda adequata, l'equipament,
-las metodas da chatscha, il giuditgar, sche la selvaschina è permessa per la
-chatscha, il cumportament avant e suenter il culp, la tschertga posteriura, ils
-chauns da chatscha, il sbuttatschar ed il tractar la selvaschina sajettada, las
-mesiras da tgira, il mantegniment e la tgira dals spazis da viver, la prevenziun
-da donns da selvaschina.
+c) * Enconuschientschas da la chatscha: l'incumbensa da la chatschadra u dal
+chatschader, l'ir a chatscha en moda adequata, l'equipament, las metodas da
+chatscha, il giuditgar, sche la selvaschina è permessa per la chatscha, il
+cumportament avant e suenter il culp, la tschertga posteriura, ils chauns da
+chatscha, il sbuttatschar ed il tractar la selvaschina sajettada.
 d)
 Enconuschientschas da las leschas: la legislaziun da chatscha federala e
 chantunala.
@@ -258,14 +255,12 @@ a)
 obtegna ina nota media suffizienta;
 b)
 n'è betg vegnì valità cun ina nota sut 3 en nagin rom; e
-c)
-n'ha betg dapli ch'ina nota sut 4 en ils trais roms "selvaschina ed ambient",
-"enconuschientschas da la selvaschina" sco er "enconuschientaschas da la
-chatscha e da la tgira".
+c) * n'ha betg dapli ch'ina nota sut 4 en ils trais roms "selvaschina ed ambient",
+"enconuschientschas da la selvaschina" ed "enconuschientschas da la
+chatscha".
 Per calcular la media da las notas vegnan ils roms "selvaschina ed ambient",
-"enconuschientschas da la selvaschina" sco er "enconuschientschas da la chatscha e
-da la tgira" quintads 2 giadas ed il rom "enconuschientschas da las leschas" mo ina
-giada.
+"enconuschientschas da la selvaschina" sco er "enconuschientschas da la chatscha"
+quintads 2 giadas ed il rom "enconuschientschas da las leschas" mo ina giada.
 Art. 16
 Repetiziun dals examens
 1
@@ -328,6 +323,13 @@ Conclus
 05-11-2013
 05-11-2013
 05-11-2013
+03-05-2016
+03-05-2016
+03-05-2016
+03-05-2016
+03-05-2016
+03-05-2016
+03-05-2016
 
 Entrada en vigur
 01-06-2007
@@ -338,6 +340,13 @@ Entrada en vigur
 01-12-2013
 01-12-2013
 01-12-2013
+01-10-2016
+01-10-2016
+01-10-2016
+01-10-2016
+01-10-2016
+01-10-2016
+01-10-2016
 
 Element
 relasch
@@ -348,6 +357,13 @@ Art. 5 al. 2, a)
 Art. 5 al. 2, b)
 Art. 5 al. 2, c)
 Art. 15 al. 3
+Art. 4a al. 1
+Art. 5 al. 3
+Art. 11 al. 2, a)
+Art. 13 al. 2, a)
+Art. 13 al. 2, c)
+Art. 15 al. 3
+Art. 15 al. 3, c)
 
 Modificaziun
 emprima versiun
@@ -358,9 +374,22 @@ midada
 midada
 midada
 midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
 
 7
 
@@ -372,10 +401,17 @@ relasch
 Art. 3 al. 1
 Art. 3 al. 2
 Art. 4a
+Art. 4a al. 1
 Art. 5 al. 2, a)
 Art. 5 al. 2, b)
 Art. 5 al. 2, c)
+Art. 5 al. 3
+Art. 11 al. 2, a)
+Art. 13 al. 2, a)
+Art. 13 al. 2, c)
 Art. 15 al. 3
+Art. 15 al. 3
+Art. 15 al. 3, c)
 
 8
 
@@ -384,20 +420,34 @@ Conclus
 17-11-2009
 17-11-2009
 05-11-2013
+03-05-2016
 05-11-2013
 05-11-2013
 05-11-2013
+03-05-2016
+03-05-2016
+03-05-2016
+03-05-2016
 05-11-2013
+03-05-2016
+03-05-2016
 
 Entrada en vigur
 01-06-2007
 01-01-2010
 01-01-2010
 01-12-2013
+01-10-2016
 01-12-2013
 01-12-2013
 01-12-2013
+01-10-2016
+01-10-2016
+01-10-2016
+01-10-2016
 01-12-2013
+01-10-2016
+01-10-2016
 
 Modificaziun
 emprima versiun
@@ -408,6 +458,19 @@ midada
 midada
 midada
 midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
+2016-005
