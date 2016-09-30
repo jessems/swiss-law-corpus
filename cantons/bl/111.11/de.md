@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/13372/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/13374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 111.11
 
 Anmeldungs- und Registerverordnung (ARV)
-Vom 13. Mai 2014 (Stand 1. Juli 2016)
+Vom 13. Mai 2014 (Stand 1. Oktober 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -833,6 +833,16 @@ Inhalt geändert
 
 GS 2016.035
 
+27.09.2016
+
+01.10.2016
+
+Anhang II
+
+Inhalt geändert
+
+GS 2016.050
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -1172,6 +1182,16 @@ Inhalt geändert
 
 GS 2016.035
 
+Anhang II
+
+27.09.2016
+
+01.10.2016
+
+Inhalt geändert
+
+GS 2016.050
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -1243,7 +1263,7 @@ u. Todesdatum.
 
 1
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
 Anhang II 1: Abfragerechte
 A.
@@ -1307,11 +1327,11 @@ A.1.3.4
 
 1
 
-Stand 23. August 2016 (wg. GS 2016.035), in Kraft seit 1. Juli 2016.
+Stand 1. Oktober 2016 (wg. GS 2016.050), in Kraft seit 1. Oktober 2016.
 
 2
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
 Protokollierung: vollständig
 Personalamt
@@ -1387,7 +1407,7 @@ Protokollierung: vollständig
 
 3
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
 A.4.2.2 Administrative Dienste
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
@@ -1451,7 +1471,7 @@ A.4.6.4
 
 A.4.6.5
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
 k, l, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG (Korrespondenzsprache und
 Haushaltsnummer) sowie § 2 Absatz 3 Buchstaben a, b, c und d und Absatz 4
@@ -1498,7 +1518,7 @@ Protokollierung: vollständig
 
 5
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
 A.4.6.6 Abteilung Zivilstandsamt
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
@@ -1555,7 +1575,7 @@ Kantonaler Personenidentifikator: keine Bekanntgabe
 
 6
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
 Protokollierung: vollständig
 A.5.7.2 Abteilung Behindertenangebote
@@ -1624,7 +1644,7 @@ Leitung des Krebsregisters beider Basel
 
 7
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
 H.
 H.1
@@ -1698,7 +1718,7 @@ L.6
 
 L.7
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
 Verwaltungen der Einwohnergemeinden
 Einwohnerkontrollen
@@ -1719,8 +1739,7 @@ Protokollierung: vollständig
 Gemeindepolizei
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle
-Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e, f, g, h, j, o und u
-RHG
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e, f, g, h, i, j, k (ohne Trennung und Auflösungsgrund), m, o und u RHG sowie § 2 Absatz 3 Buchstabe a ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Kindergarten und Primarschule
@@ -1744,7 +1763,6 @@ Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 Bereich Hundehaltung
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
-Zugängliche Datenstände: der aktuelle
 
 9
 
@@ -1760,8 +1778,9 @@ L.12
 
 L.13
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
+Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e, f, g, h (ohne Geburtsort), j, o, p, r und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
@@ -1810,13 +1829,17 @@ Zugängliche Datenstände: der aktuelle
 Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, e, f, g, h (ohne
 Geburtsort), j, o, p, r und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
-Protokollierung: vollständig
 
 10
 
-Anhang zu SGS 111.11, Stand 23.08.2016
+Anhang zu SGS 111.11, Stand 01.10.2016
 
+Protokollierung: vollständig
 M.
+M.1
+M.2
+M.3
+M.3.1
 
 Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckverbände der Einwohnergemeinden
 Gemeinsame Behörden der Einwohnergemeinden
@@ -1829,11 +1852,6 @@ Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, c, d, e, f, g, h
 k, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG (Haushaltsnummer) sowie § 2 Absatz 3 Buchstabe b ARG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-
-M.1
-M.2
-M.3
-M.3.1
 
 N.
 
