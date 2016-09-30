@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "226a"
 title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/226a/versions/2727/show_as_json"
+version: "2016-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/226a/versions/2894/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10519"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Führung des Grundbuchs mittels Informatik \*
 
 (IT-Grundbuch-Verordnung)
 
-vom 13.12.1996 (Stand 01.06.2015)
+vom 13.12.1996 (Stand 01.10.2016)
 
 Das Obergericht des Kantons Luzern,
 
@@ -37,9 +37,11 @@ beschliesst:
 
 <sup>1</sup> In einem Hilfsregister dürfen auch dinglich oder real obligatorisch berechtigte oder am Eintragungsverfahren beteiligte Personen geführt werden.
 
-###### § 4 \* Aufnahme von Grundstücken
+###### § 4 \* Aufnahme von Grundstücken und kantonalen Rechten \*
 
 <sup>1</sup> Das Kantonsgericht[^4] erlässt eine Weisung darüber, ob Miteigentumsanteile an Grundstücken von Ehegatten oder eingetragenen Partnern sowie an Autoabstellplätzen und dergleichen als Grundstücke im informatisierten Grundbuch aufzunehmen sind.
+
+<sup>2</sup> Das Kantonsgericht erlässt eine Weisung über die Darstellung von kantonalen Rechten im informatisierten Grundbuch. \*
 
 ###### § 5 Datenbezug
 
@@ -83,6 +85,8 @@ G 1997 33
 | § 1 | 09.06.2009 | 11.10.2009 | geändert | G 2009 281 |
 | § 2 Abs. 1 | 18.06.2012 | 01.12.2012 | geändert | G 2012 241 |
 | § 4 | 09.06.2009 | 11.10.2009 | geändert | G 2009 281 |
+| § 4 | 19.09.2016 | 01.10.2016 | Titel geändert | G 2016-44 |
+| § 4 Abs. 2 | 19.09.2016 | 01.10.2016 | eingefügt | G 2016-44 |
 | § 6 | 19.05.2005 | 01.07.2005 | geändert | G 2005 122 |
 | § 6 Abs. 1 | 18.06.2012 | 01.12.2012 | geändert | G 2012 241 |
 | § 6a | 09.06.2009 | 11.10.2009 | eingefügt | G 2009 281 |
@@ -106,6 +110,8 @@ G 1997 33
 | 18.06.2012 | 01.12.2012 | § 6 Abs. 1 | geändert | G 2012 241 |
 | 18.06.2012 | 01.12.2012 | § 7 Abs. 2 | geändert | G 2012 241 |
 | 18.05.2015 | 01.06.2015 | Ingress | geändert | G 2015 173 |
+| 19.09.2016 | 01.10.2016 | § 4 | Titel geändert | G 2016-44 |
+| 19.09.2016 | 01.10.2016 | § 4 Abs. 2 | eingefügt | G 2016-44 |
 
 [^1]: SRL Nr. 200 (G 2015 1)
 [^2]: SR 211.432.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
