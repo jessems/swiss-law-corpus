@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Loi fédérale du 19 mars 2010 sur l'organisation des autorités pénales de la Confédération (Loi sur l'organisation des autorités pénales, LOAP)"
 short: "LOAP"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20121201-fr-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20161001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur l’organisation des autorités pénales de la Confédération
 (Loi sur l’organisation des autorités pénales, LOAP)*
-du 19 mars 2010 (Etat le 1er décembre 2012)
+du 19 mars 2010 (Etat le 1er octobre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 123, al. 1, 173, al. 2, et 191a, al. 1 et 3, de la Constitution1,
@@ -65,6 +65,14 @@ c.
 les tribunaux cantonaux des mesures de contrainte, lorsqu’ils agissent au
 nom de la Confédération.
 
+Art. 3
+
+Langue de la procédure
+
+1 La langue de la procédure est le français, l’italien ou l’allemand.
+2 Le Ministère public de la Confédération détermine la langue de la procédure à
+
+l’ouverture de l’instruction. Il prend notamment en compte:
 RO 2010 3267
 *
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
@@ -81,14 +89,6 @@ RS 312.0
 
 Autorités judiciaires fédérales
 
-Art. 3
-
-Langue de la procédure
-
-1 La langue de la procédure est le français, l’italien ou l’allemand.
-2 Le Ministère public de la Confédération détermine la langue de la procédure à
-
-l’ouverture de l’instruction. Il prend notamment en compte:
 a.
 
 les connaissances linguistiques des participants à la procédure;
@@ -160,7 +160,7 @@ recours devant le Tribunal pénal fédéral.
 
 2
 
-Organisation des autorités pénales
+L sur l’organisation des autorités pénales
 
 Art. 6
 
@@ -225,6 +225,11 @@ financiers et de l’infrastructure.
 3 Le procureur général édicte un règlement sur l’organisation et l’administration du
 
 Ministère public de la Confédération.
+Art. 10
+
+Procureurs généraux suppléants
+
+1 Le procureur général a deux substituts (procureurs généraux suppléants).
 
 4
 
@@ -233,13 +238,9 @@ RS 170.32
 3
 
 173.71
-Art. 10
 
 Autorités judiciaires fédérales
 
-Procureurs généraux suppléants
-
-1 Le procureur général a deux substituts (procureurs généraux suppléants).
 2 Les
 
 procureurs généraux suppléants jouissent des mêmes compétences que le
@@ -309,19 +310,19 @@ le procureur général.
 2 Les personnes visées à l’al. 1 peuvent restreindre les recours à certains aspects, les
 
 retirer ou transformer les appels en appels joints.
-
-4
-
-Organisation des autorités pénales
-
 Art. 16
-
-173.71
 
 Administration
 
 1 Le Ministère public de la Confédération s’administre lui-même.
 2 Il constitue ses services et engage le personnel nécessaire.
+
+4
+
+L sur l’organisation des autorités pénales
+
+173.71
+
 3 Il tient sa propre comptabilité.
 
 Art. 17
@@ -461,7 +462,7 @@ Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er mars 
 Phrase introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er mars 2011
 (RO 2011 349; FF 2010 3737 3763).
 
-Organisation des autorités pénales
+L sur l’organisation des autorités pénales
 
 c.
 
@@ -581,9 +582,7 @@ salaire.
 Tribunal administratif fédéral; la procédure est régie par la loi fédérale du
 20 décembre 1968 sur la procédure administrative9.
 4 L’autorité de surveillance soumet au Conseil fédéral son projet de budget et ses
-comptes ainsi que le projet de budget et les comptes du Ministère public de la
-Confédération. Le Conseil fédéral les transmet sans changements à l’Assemblée
-fédérale.
+comptes ainsi que le projet de budget et les comptes du Ministère public de la Confédération. Le Conseil fédéral les transmet sans changements à l’Assemblée fédérale.
 
 9
 
@@ -591,7 +590,7 @@ fédérale.
 
 RS 172.021
 
-Organisation des autorités pénales
+L sur l’organisation des autorités pénales
 
 Titre 3
 Chapitre 1
@@ -754,7 +753,7 @@ RS 120
 RS 360
 RS 935.51
 
-Organisation des autorités pénales
+L sur l’organisation des autorités pénales
 
 Section 4
 
@@ -831,9 +830,9 @@ RS 312.0
 RS 313.0
 RS 172.021
 RS 172.220.1
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 RS 173.110
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 
 11
 
@@ -880,8 +879,7 @@ Incompatibilité à raison de la fonction ou d’une activité
 
 1 Les juges ne peuvent être membres de l’Assemblée fédérale ou du Conseil fédéral
 
-ou juges au Tribunal fédéral ni exercer aucune autre fonction au service de la
-Confédération.
+ou juges au Tribunal fédéral ni exercer aucune autre fonction au service de la Confédération.
 2 Ils ne peuvent exercer aucune activité susceptible de nuire à l’exercice de leur
 
 fonction de juge, à l’indépendance du tribunal ou à sa réputation.
@@ -903,17 +901,18 @@ Autres activités
 pour exercer une activité à l’extérieur du tribunal.
 2 Le Tribunal pénal fédéral fixe les conditions de l’autorisation dans un règlement.
 
-12
-
-Organisation des autorités pénales
-
 Art. 46
-
-173.71
 
 Taux d’occupation, rapports de travail et traitement
 
 1 Les juges ordinaires peuvent exercer leur fonction à plein temps ou à temps partiel.
+
+12
+
+L sur l’organisation des autorités pénales
+
+173.71
+
 2 La Cour plénière peut, pour de justes motifs, autoriser un juge à modifier son taux
 
 d’occupation pendant sa période de fonction pour autant que le total des postes reste
@@ -965,23 +964,6 @@ Art. 51
 Règlement
 
 Le Tribunal pénal fédéral édicte un règlement sur son organisation et son administration.
-
-28
-
-29
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 (Augmentation de l'âge
-maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255
-8273).
-Abrogé par le ch. 6 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-
-13
-
-173.71
-
-Autorités judiciaires fédérales
-
 Art. 52
 
 Présidence
@@ -990,10 +972,20 @@ Présidence
 
 plénière:
 a.
+28
+29
 
 le président du Tribunal pénal fédéral;
+Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 (Augmentation de l'âge maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647; FF 2011 8255 8273).
+Abrogé par le ch. 6 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
 
+13
+
+173.71
 b.
+
+Autorités judiciaires fédérales
 
 le vice-président du Tribunal pénal fédéral.
 
@@ -1059,21 +1051,15 @@ d’exercer les autres tâches que la loi lui attribue.
 participation de deux tiers au moins des juges.
 4 Les juges exerçant leur fonction à temps partiel disposent d’une voix.
 
-30
-
-14
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
-Organisation des autorités pénales
-
 Art. 54
-
-173.71
 
 Commission administrative
 
 1 La Commission administrative se compose:
+
+30
+
+14
 
 a.
 
@@ -1086,6 +1072,11 @@ du vice-président du Tribunal pénal fédéral;
 c.
 
 de trois autres juges au plus.
+Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+L sur l’organisation des autorités pénales
+
+173.71
 
 2 Le secrétaire général participe aux séances de la Commission administrative avec
 
@@ -1108,7 +1099,8 @@ la loi n’attribue pas cette compétence à une autre autorité;
 
 c.
 
-d’engager les greffiers et de les affecter aux cours sur proposition de celles-ci;
+d’engager les greffiers et de les affecter aux cours sur proposition de
+celles-ci;
 
 d.
 
@@ -1151,13 +1143,7 @@ vent être reconduits deux fois dans leur fonction.
 2 En cas d’empêchement, le président est remplacé par le doyen de fonction et, à
 
 ancienneté égale, par le doyen d’âge.
-
-15
-
-173.71
 Art. 57
-
-Autorités judiciaires fédérales
 
 Vote
 
@@ -1168,6 +1154,13 @@ voix.
 2 En cas d’égalité des voix, celle du président est prépondérante; s’il s’agit d’une
 
 nomination ou d’un engagement, le sort en décide.
+
+15
+
+173.71
+
+Autorités judiciaires fédérales
+
 3 L’abstention est exclue lorsque le Tribunal pénal fédéral rend un prononcé.
 
 Art. 58
@@ -1220,14 +1213,14 @@ convention.
 
 16
 
-Organisation des autorités pénales
+L sur l’organisation des autorités pénales
 
 Art. 62a31
 
 173.71
 
-Protection des données lors de l’utilisation
-de l’infrastructure électronique
+Protection des données lors de l’utilisation de
+l’infrastructure électronique
 
 1 Les art. 57i à 57q de la loi du 21 mars 1997 sur l’organisation du gouvernement et
 
@@ -1288,11 +1281,12 @@ RS 312.0
 
 Autorités judiciaires fédérales
 
-4 La
+4 La Confédération indemnise les cantons lorsqu’un tribunal des mesures de con-
 
-Confédération indemnise les cantons lorsqu’un tribunal des mesures de
-contrainte statue dans une affaire relevant de la juridiction fédérale. L’indemnisation
-a lieu cas par cas; elle est calculée en fonction du montant que le tribunal des mesures de contrainte fixerait pour les frais de procédure dans une affaire similaire relevant de la juridiction cantonale, augmenté d’un quart.
+trainte statue dans une affaire relevant de la juridiction fédérale. L’indemnisation a
+lieu cas par cas; elle est calculée en fonction du montant que le tribunal des mesures
+de contrainte fixerait pour les frais de procédure dans une affaire similaire relevant
+de la juridiction cantonale, augmenté d’un quart.
 
 Titre 4
 
@@ -1346,7 +1340,7 @@ membres de la Police judiciaire fédérale de procéder à l’audition de témo
 
 18
 
-Organisation des autorités pénales
+L sur l’organisation des autorités pénales
 
 Art. 71
 
@@ -1444,21 +1438,24 @@ g.
 
 cautionnements préventifs;
 
-h.
-
-interdictions d’exercer une profession;
 19
 
 173.71
-i.
 
 Autorités judiciaires fédérales
+
+gbis.35 expulsions;
+h.
+
+interdictions d’exercer une profession;
+
+i.
 
 interdictions de conduire.
 
 2 L’autorité pénale de la Confédération désigne dans son prononcé le canton compé-
 
-tent en matière d’exécution, en application des art. 31 à 36 CPP35.
+tent en matière d’exécution, en application des art. 31 à 36 CPP36.
 3 Le canton compétent rend les ordonnances en matière d’exécution.
 4 Il peut garder le produit de l’exécution des amendes et des peines pécuniaires.
 5 La Confédération l’indemnise pour les frais d’exécution des sanctions privatives de
@@ -1509,21 +1506,25 @@ Dispositions transitoires
 
 ont été nommés par le Conseil fédéral sur la base de l’ancien droit est déterminée
 selon l’ancien droit.
-
 35
+
+36
 
 20
 
+Introduite par le ch. 4 de l’annexe à la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121,
+al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016
+(RO 2016 2329; FF 2013 5373).
 RS 312.0
 
-Organisation des autorités pénales
+L sur l’organisation des autorités pénales
 
 173.71
 
 2 La convention du 6 juillet 2007 entre le Tribunal fédéral et le Conseil fédéral sur la
 
-collaboration dans le domaine de l’infrastructure36 visée à l’art. 25a, al. 3, de la loi
-du 17 juin 2005 sur le Tribunal fédéral37 règle par analogie la collaboration entre le
+collaboration dans le domaine de l’infrastructure37 visée à l’art. 25a, al. 3, de la loi
+du 17 juin 2005 sur le Tribunal fédéral38 règle par analogie la collaboration entre le
 Tribunal pénal fédéral et le Département fédéral des finances jusqu’à la conclusion
 de la convention visée à l’art. 62, al. 3, de la présente loi.
 Art. 79
@@ -1533,11 +1534,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er janvier 201138
+Date de l’entrée en vigueur: 1er janvier 201139
 
-36
 37
 38
+39
 
 FF 2007 4991
 RS 173.110
@@ -1557,20 +1558,20 @@ I
 Les lois mentionnées ci-après sont abrogées:
 1.
 
-la loi du 4 octobre 2002 sur le Tribunal pénal fédéral39;
+la loi du 4 octobre 2002 sur le Tribunal pénal fédéral40;
 
 2.
 
 la loi fédérale du 21 juin 2002 sur le siège du Tribunal pénal fédéral et celui
-du Tribunal administratif fédéral40.
+du Tribunal administratif fédéral41.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-…41
+…42
 
-39
 40
 41
+42
 
 22
 
