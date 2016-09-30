@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.12"
 title: "Verordnung über den Vollzug der strafrechtlichen Sanktionen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/19877/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/19881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4588"
 format: "pdf"
 ---
@@ -38,11 +38,12 @@ Art. 2
 
 Amt für Straf- und Massnahmenvollzug und Gefängnisse
 
-1 Das Amt für Straf- und Massnahmenvollzug und Gefängnisse (das Amt)
+1
 
-ist zuständig für den Vollzug der Strafen und Massnahmen, die von den
-zuständigen Strafbehörden in Anwendung des Bundesrechts und des
-Konkordats über den strafrechtlichen Freiheitsentzug an Erwachsenen
+Das Amt für Straf- und Massnahmenvollzug und Gefängnisse (das
+ASMVG) ist zuständig für den Vollzug der Strafen und Massnahmen, die
+von den zuständigen Strafbehörden in Anwendung des Bundesrechts und
+des Konkordats über den strafrechtlichen Freiheitsentzug an Erwachsenen
 angeordnet werden.
 2 Es übt in dieser Eigenschaft namentlich folgende Aufgaben und
 Befugnisse aus:
@@ -99,14 +100,21 @@ Spezialgesetzgebung und das Konkordatsrecht übertragen werden.
 
 Vollzug der strafrechtlichen Sanktionen – V
 
-Art. 4
+Art. 3a
 
 340.12
 
+Amt für Bevölkerung und Migration
+
+1 Das Amt für Bevölkerung und Migration (das BMA) ist für den Vollzug
+
+der gerichtlichen Landesverweisungen zuständig, die ihm vom ASMVG
+zugewiesen werden, und erlässt die entsprechenden Entscheide.
+2 Sobald das entsprechende Datum feststeht, teilt ihm das ASMVG mit, ab
+wann die Landesverweisung vollzogen werden kann.
+Art. 4
 Strafvollstreckungsbefehl
-
 1
-
 Die
 Anordnung
 der
@@ -154,6 +162,12 @@ Die Verordnung vom 9. Juli 2002 zur Bezeichnung der
 Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei
 (SGF 122.0.13) wird wie folgt geändert:
 …
+3
+
+Vollzug der strafrechtlichen Sanktionen – V
+
+340.12
+
 Art. 8
 
 c) Einführung des Schweizerischen Zivilgesetzbuches –
@@ -162,13 +176,6 @@ Gemäss Artikel 24 des Gesetzes vom 16. Oktober 2001 über die
 Veröffentlichung der Erlasse ersetzen die Vollzugsorgane für die amtlichen
 Publikationen die Bezeichnung «Amt für Strafvollzug» durch die
 Bezeichnung «Amt für Straf- und Massnahmenvollzug»:
-
-3
-
-Vollzug der strafrechtlichen Sanktionen – V
-
-340.12
-
 a) in den Artikeln 109 und 140 des Einführungsgesetzes vom
 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den
 Kanton Freiburg (SGF 210.1);
@@ -190,9 +197,7 @@ c) die Verordnung vom 9. Dezember 2002 über den Strafvollzug (SGF
 d) der Beschluss vom 11. Juli 1972 betreffend den Einzug von Bussen
 (SGF 340.61).
 Art. 10
-
 Inkrafttreten
-
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 4
