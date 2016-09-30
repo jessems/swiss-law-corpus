@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/4"
 title: "Verordnung über die Aufnahme in die Kantonsschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/4/versions/1779/show_as_json"
+version: "2016-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/4/versions/1905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6932"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/4/4
 
 Verordnung über die Aufnahme in die Kantonsschule \*
 
-Vom 06.06.1995 (Stand 01.08.2015)
+Vom 06.06.1995 (Stand 01.10.2016)
 
 Der Regierungsrat,
 
@@ -47,7 +47,7 @@ verordnet:
 
 <sup>3</sup> Der Eintritt in die 4. Klasse der Fachmittelschule (FMS) setzt die Absolvierung der 3. Klasse der Sekundarschule oder eine gleichwertige Ausbildung voraus. \*
 
-###### Art. 4 \* Eignung für die Unterstufe des Gymnasiums
+###### Art. 4 \* Eignung für das Gymnasium \*
 
 <sup>1</sup> Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen Lehrmittel der glarnerischen Schulen massgebend.
 
@@ -55,7 +55,7 @@ verordnet:
 
 <sup>3</sup> Die Anforderungen sind erfüllt, wenn bei einer möglichen Gesamtpunktezahl von 42 mindestens 30 Punkte erreicht werden.
 
-###### Art. 4a \* Eignung für die 3. Klasse des Gymnasiums und die Fachmittelschule
+###### Art. 4a \* Eignung für die Fachmittelschule \*
 
 <sup>1</sup> Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen Lehrmittel der glarnerischen Schulen massgebend.
 
@@ -63,15 +63,17 @@ verordnet:
 
 <sup>3</sup> Die Anforderungen sind erfüllt, wenn bei einer möglichen Gesamtpunktezahl von 36 mindestens 27 Punkte erreicht werden.
 
-###### Art. 5 \* Beurteilung der abgebenden Schule für die Unterstufe des Gymnasiums
+###### Art. 5 \* Beurteilung der abgebenden Schule für das Gymnasium \*
 
 <sup>1</sup> Die Lernenden bringen aus der abgebenden Schule eine Beurteilung der Fachleistung mit.
 
-<sup>2</sup> Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses.
+<sup>2</sup> Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Es zählen grundsätzlich die Fächer, welche am Gymnasium promotionswirksam sind. \*
 
-<sup>3</sup> Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. Über Einzelheiten entscheidet die Schulleitung. \*
+<sup>3</sup> Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. \*
 
-###### Art. 5a \* Beurteilung der abgebenden Schule für die 3. Klasse des Gymnasiums und die Fachmittelschule
+<sup>4</sup> Über Einzelheiten entscheidet die Schulleitung. \*
+
+###### Art. 5a \* Beurteilung der abgebenden Schule für die Fachmittelschule \*
 
 <sup>1</sup> Die Schülerinnen und Schüler bringen aus der abgebenden Schule eine Beurteilung mit, die sich aus den drei Noten für
 
@@ -79,21 +81,23 @@ verordnet:
 - b. Arbeitsverhalten,
 - c. Schüler-/Schülerinnenpersönlichkeit zu gleichen Teilen zusammensetzt.
 
-<sup>2</sup> Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Dabei zählen im Bereich Mathematik nur die Noten in Arithmetik/Algebra und Geometrie, im musisch-handwerklichen Bereich lediglich die Noten in Musik/Singen, Zeichnen und Sport.
+<sup>2</sup> Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Es zählen grundsätzlich die Fächer, welche an der Fachmittelschule promotionswirksam sind.
+
+\*
 
 <sup>3</sup> Die Note «Arbeitsverhalten» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens die Einstellung zum Lernen.
 
 <sup>4</sup> Die Note «Schüler-/Schülerinnenpersönlichkeit» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens vor allem Sozialverhalten und Motivation.
 
-<sup>5</sup> Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. Über Einzelheiten entscheidet die Schulleitung.
+<sup>5</sup> Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. \*
+
+<sup>6</sup> Über Einzelheiten entscheidet die Schulleitung. \*
 
 ###### Art. 6 Aufnahmeprüfung
 
-<sup>1</sup> Schriftliche Prüfungsfächer für die 1. und die 3. Klasse sind Deutsch und Mathematik. Die mündliche Prüfung besteht in einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und Umwelt, Musik, Bildnerisches Gestalten oder Sport durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. \*
+<sup>1</sup> Schriftliche Prüfungsfächer für das Gymnasium sowie für die Fachmittelschule sind Deutsch und Mathematik. Die mündliche Prüfung besteht aus einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und Umwelt, Musik oder Bildnerisches Gestalten durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. \*
 
-<sup>2</sup> … \*
-
-<sup>3</sup> Schriftlich geprüft wird für die FMS in Deutsch und in einem Aufnahmetest. Die mündliche Prüfung besteht in einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und Umwelt, Musik, Bildnerisches Gestalten oder Sport durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. \*
+<sup>2–3</sup> … \*
 
 <sup>4</sup> Die Wahlarbeit wird nicht benotet.
 
@@ -105,7 +109,7 @@ verordnet:
 
 <sup>2</sup> Die Aufnahmeprüfung ist nicht öffentlich. Sie wird in der Regel von den Lehrkräften der Kantonsschule und der abgebenden Stufen durchgeführt. \*
 
-<sup>3</sup> Für Lernende mit Wohnsitz im Kanton Glarus ist die Aufnahmeprüfung kostenlos. Für Lernende mit ausserkantonalem Wohnsitz und bei Doppelanmeldungen (Gymnasium / FMS) beträgt die Prüfungsgebühr 200 Franken. \*
+<sup>3</sup> Für Lernende aus dem Kanton Glarus ist die Aufnahmeprüfung kostenlos. Für ausserkantonale Lernende beträgt die Prüfungsgebühr 200 Franken. \*
 
 ###### Art. 8 Entscheidungsinstanz
 
@@ -191,6 +195,19 @@ SBE VI/1 98
 | 16.06.2015 | 01.08.2015 | Art. 7 Abs. 1a | eingefügt | SBE 2015 18 |
 | 16.06.2015 | 01.08.2015 | Art. 7 Abs. 2 | geändert | SBE 2015 18 |
 | 16.06.2015 | 01.08.2015 | Art. 7 Abs. 3 | geändert | SBE 2015 18 |
+| 27.09.2016 | 01.10.2016 | Art. 4 | Sachüberschrift geänd. | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 4a | Sachüberschrift geänd. | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 5 | Sachüberschrift geänd. | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 5 Abs. 2 | geändert | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 5 Abs. 3 | geändert | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 5 Abs. 4 | eingefügt | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 5a | Sachüberschrift geänd. | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 5a Abs. 2 | geändert | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 5a Abs. 5 | geändert | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 5a Abs. 6 | eingefügt | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 6 Abs. 1 | geändert | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 6 Abs. 3 | aufgehoben | SBE 2016 27 |
+| 27.09.2016 | 01.10.2016 | Art. 7 Abs. 3 | geändert | SBE 2016 27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -204,15 +221,27 @@ SBE VI/1 98
 | Art. 3 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
 | Art. 3 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 | Art. 4 | 18.10.2005 | 01.01.2006 | totalrevidiert | SBE IX/5 260 |
+| Art. 4 | 27.09.2016 | 01.10.2016 | Sachüberschrift geänd. | SBE 2016 27 |
 | Art. 4a | 18.10.2005 | 01.01.2006 | eingefügt | SBE IX/5 260 |
+| Art. 4a | 27.09.2016 | 01.10.2016 | Sachüberschrift geänd. | SBE 2016 27 |
 | Art. 5 | 13.06.2000 | 01.08.2000 | totalrevidiert | SBE VII/5 191 |
 | Art. 5 | 18.10.2005 | 01.01.2006 | totalrevidiert | SBE IX/5 260 |
+| Art. 5 | 27.09.2016 | 01.10.2016 | Sachüberschrift geänd. | SBE 2016 27 |
+| Art. 5 Abs. 2 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
 | Art. 5 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
+| Art. 5 Abs. 3 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
+| Art. 5 Abs. 4 | 27.09.2016 | 01.10.2016 | eingefügt | SBE 2016 27 |
 | Art. 5a | 18.10.2005 | 01.01.2006 | eingefügt | SBE IX/5 260 |
+| Art. 5a | 27.09.2016 | 01.10.2016 | Sachüberschrift geänd. | SBE 2016 27 |
+| Art. 5a Abs. 2 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
+| Art. 5a Abs. 5 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
+| Art. 5a Abs. 6 | 27.09.2016 | 01.10.2016 | eingefügt | SBE 2016 27 |
 | Art. 6 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 6 Abs. 1 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
 | Art. 6 Abs. 2 | 04.07.2013 | 01.08.2013 | aufgehoben | SBE 2013 30 |
 | Art. 6 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
 | Art. 6 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 6 Abs. 3 | 27.09.2016 | 01.10.2016 | aufgehoben | SBE 2016 27 |
 | Art. 7 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 | Art. 7 Abs. 1 | 16.06.2015 | 01.08.2015 | geändert | SBE 2015 18 |
 | Art. 7 Abs. 1a | 16.06.2015 | 01.08.2015 | eingefügt | SBE 2015 18 |
@@ -220,6 +249,7 @@ SBE VI/1 98
 | Art. 7 Abs. 2 | 16.06.2015 | 01.08.2015 | geändert | SBE 2015 18 |
 | Art. 7 Abs. 3 | 04.07.2013 | 01.08.2013 | eingefügt | SBE 2013 30 |
 | Art. 7 Abs. 3 | 16.06.2015 | 01.08.2015 | geändert | SBE 2015 18 |
+| Art. 7 Abs. 3 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
 | Art. 8a | 14.12.2004 | 01.01.2005 | eingefügt | SBE IX/3 181 |
 | Art. 8a | 23.10.2007 | 01.04.2006 | aufgehoben | SBE X/6 370 |
 | Art. 8a Abs. 2 | 18.10.2005 | 01.01.2006 | geändert | SBE IX/5 260 |
