@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.305"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/21015/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/21019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4798"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ Geoinformationsverordnung
 214.305
 
 Geoinformationsverordnung (KGeoIV)
-Vom 7. August 2012 (Stand 1. November 2013)
+Vom 7. August 2012 (Stand 1. Oktober 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Geoinformationsgesetz (KGeoIG) vom 16. November 2011 1),
 beschliesst:
 
 A. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Gegenstand
 
@@ -28,7 +28,7 @@ Diese Verordnung regelt den Vollzug des allgemeinen Teils des Geoinformationsges
 allgemeinen Teils des kantonalen Geoinformationsgesetzes.
 1
 
-§ 2.
+§ 2
 
 Geobasisdaten und andere Geodaten
 
@@ -46,15 +46,28 @@ zuständige Fachstelle,
 c)
 verbindliche Festlegungen gemäss dieser Verordnung.
 3
-Die anderen Geodaten des Kantons (nachfolgend: andere
-Geodaten) werden mit folgenden Informationen im Anhang 3 aufgeführt:
+Die anderen Geodaten des Kantons (nachfolgend: andere Geodaten) werden mit folgenden Informationen im Anhang 3 aufgeführt:
 a)
 zuständige Fachstelle,
 b)
 verbindliche Festlegungen gemäss dieser Verordnung.
+4
+Für den Beschluss über Anpassungen der Anhänge 1-3 ist die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements zuständig. Die GIS-Koordination (§ 26) kann als Fachgremium zu den Anpassungen Stellung nehmen. 2)
 1
 
-§ 3.
+1)
+2)
+
+SG 214.300.
+Eingefügt am 20. September 2016, wirksam seit 1. Oktober 2016 (KB
+24.09.2016)
+
+1
+
+214.305
+§ 3
+
+Sachenrecht: Spezielle Erlasse
 
 Bezugsrahmen und Bezugssystem
 
@@ -62,21 +75,10 @@ Der Lage- und Höhenbezug der Geobasisdaten richtet sich nach den
 für die Geobasisdaten des Bundesrechts geltenden Vorschriften und
 technischen Normen.
 2
-Der Lagebezug der amtlichen Vermessung richtet sich nach dem Lagebezugssystem CH1903+ mit dem Lagebezugsrahmen LV95. 2)
+Der Lagebezug der amtlichen Vermessung richtet sich nach dem Lagebezugssystem CH1903+ mit dem Lagebezugsrahmen LV95. 3)
 1
 
-1)
-2)
-
-SG 214.300.
-§ 3 Abs. 2 beigefügt durch RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
-
-1
-
-214.305
-§ 4.
-
-Sachenrecht: Spezielle Erlasse
+§ 4
 
 Geodatenmodelle
 
@@ -90,7 +92,7 @@ Das Geodatenmodell richtet sich nach den für die Geobasisdaten
 des Bundesrechts geltenden Vorschriften und technischen Normen.
 1
 
-§ 5.
+§ 5
 
 Darstellungsmodelle
 
@@ -99,7 +101,7 @@ diese. Die Beschreibung legt insbesondere den Detaillierungsgrad, die
 Signaturen und die Legenden fest.
 1
 
-§ 6.
+§ 6
 
 Geometadaten
 
@@ -108,7 +110,7 @@ Alle Geobasisdaten und andere Geodaten werden durch die zuständige Fachstelle m
 Geometadaten werden zusammen mit den Geodaten, die sie beschreiben, verwaltet, nachgeführt, zugänglich gemacht und archiviert.
 1
 
-§ 7.
+§ 7
 
 Geodienste
 
@@ -124,42 +126,46 @@ entsprechend bezeichneten Geobasisdaten und andere Geodaten.
 Weitere Geodienste können bei Bedarf angeboten werden.
 1
 
-§ 8.
+§ 8
 
 Nachführung und Historisierung
 
 Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen
 über Zeitpunkt und Art der Nachführung der Geobasisdaten des
 kantonalen Rechts, so erstellt die zuständige Fachstelle ein Nachführungskonzept.
-2
-Geobasisdaten, die eigentümerinnen- und eigentümer- oder behördenverbindliche Beschlüsse abbilden, werden so historisiert, dass jeder Rechtszustand mit hinreichender Sicherheit und vertretbarem
-Aufwand innert nützlicher Frist rekonstruiert werden kann.
 1
 
-§ 9.
+3)
+
+2
+
+§ 3 Abs. 2 beigefügt durch RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
+
+Geoinformationsverordnung
+
+214.305
+
+Geobasisdaten, die eigentümerinnen- und eigentümer- oder behördenverbindliche Beschlüsse abbilden, werden so historisiert, dass jeder Rechtszustand mit hinreichender Sicherheit und vertretbarem
+Aufwand innert nützlicher Frist rekonstruiert werden kann.
+2
+
+§ 9
 
 Archivierung
 
 Liegt die Zuständigkeit für einen Geodatensatz gemäss § 2 bei einer
 Stelle des Kantons, so richtet sich die Archivierung nach dem Gesetz
 über das Archivwesen.
-1
-
 2
-
-Geoinformationsverordnung
-
-214.305
-
 Liegt die Zuständigkeit für einen Geodatensatz gemäss § 2 bei der
 Gemeinde, so stellt diese die Archivierung sicher.
 3
 Das Staatsarchiv erarbeitet zusammen mit den zuständigen Fachstellen und der Fachstelle Geoinformation ein entsprechendes Archivierungskonzept.
 4
 Die Zuständigkeit für archivierte Geodaten obliegt dem Staatsarchiv.
-2
+1
 
-§ 10.
+§ 10
 
 Datenlieferungspflicht
 
@@ -168,17 +174,15 @@ aktualisierten Geobasisdaten und anderen Geodaten zeitnah und in
 vorgegebener Qualität kostenlos an die Fachstelle für Geoinformation.
 1
 
-§ 11.
+§ 11
 
 Weiterführende Vorschriften
 
-Die Informatik-Konferenz des Kantons Basel-Stadt kann auf Antrag
-der GIS-Koordination (§ 26) für die Geobasisdaten und die anderen
-Geodaten weiterführende Vorschriften betreffend technische Anforderungen und Normen erlassen.
+Die Konferenz für Organisation und Informatik des Kantons BaselStadt kann auf Antrag der GIS-Koordination (§ 26) für die Geobasisdaten und die anderen Geodaten weiterführende Vorschriften betreffend technische Anforderungen und Normen erlassen. 4)
 1
 
 B. Zugang
-§ 12.
+§ 12
 
 Grundsatz
 
@@ -186,7 +190,7 @@ Der Zugang zu den Geobasisdaten und den anderen Geodaten wird
 nach den Bestimmungen des KGeoIG, des Informations- und Datenschutzgesetzes und dem Gesetz über das Archivwesen festgelegt.
 1
 
-§ 13.
+§ 13
 
 Zugangsberechtigungsstufen
 
@@ -199,7 +203,17 @@ beschränkt öffentlich zugänglich: Zugangsberechtigungsstufe
 B.
 1
 
-§ 14.
+4)
+
+Fassung vom 20. September 2016, wirksam seit 1. Oktober 2016 (KB
+24.09.2016)
+
+3
+
+214.305
+§ 14
+
+Sachenrecht: Spezielle Erlasse
 
 Zugangsberechtigungsstufe A
 
@@ -208,12 +222,7 @@ Zu Geobasisdaten und anderen Geodaten der Zugangsberechtigungsstufe A wird grund
 Der Zugang wird im Einzelfall oder generell für Teile des Datensatzes eingeschränkt, aufgeschoben oder verweigert, wenn die Voraussetzungen gemäss § 29 des Informations- und Datenschutzgesetzes erfüllt sind.
 1
 
-3
-
-214.305
-§ 15.
-
-Sachenrecht: Spezielle Erlasse
+§ 15
 
 Zugangsberechtigungsstufe B
 
@@ -230,7 +239,7 @@ durch rechtliche, organisatorische oder technische Massnahmen gewahrt werden kö
 1
 
 C. Nutzung
-§ 16.
+§ 16
 
 Einwilligung zur Nutzung
 
@@ -248,7 +257,7 @@ Die Einwilligung zur Nutzung gilt vorbehältlich der Einhaltung der
 Vorschriften des Informations- und Datenschutzgesetzes.
 1
 
-§ 17.
+§ 17
 
 Verfahren
 
@@ -260,7 +269,7 @@ oder andere Geodaten widerrechtlich genutzt, so wird das Verfahren
 zur Erteilung der Einwilligung nachträglich von Amtes wegen durchgeführt.
 1
 
-§ 18.
+§ 18
 
 Datenabgabe
 
@@ -270,7 +279,13 @@ Vermessungsamt oder durch die zuständige Fachstelle, sofern die
 Einwilligung zur Nutzung gewährt werden kann.
 1
 
-§ 19.
+4
+
+Geoinformationsverordnung
+
+§ 19
+
+214.305
 
 Quellenangabe
 
@@ -280,13 +295,7 @@ Die zuständige Fachstelle kann in begründeten Fällen auf die Pflicht
 zur Quellenangabe verzichten.
 1
 
-4
-
-Geoinformationsverordnung
-
-§ 20.
-
-214.305
+§ 20
 
 Datenaustausch unter Behörden
 
@@ -297,12 +306,12 @@ Durch eine Vereinbarung wird die angemessene Beteiligung der
 Gemeinden an der Bereitstellung von Geodaten und GIS-Basisleistungen geregelt.
 3
 Gegenüber ausserkantonalen schweizerischen Behörden und Behörden des angrenzenden Auslands kommt der erleichterte Austausch
-von Geobasisdaten des Bundesrechts, des kantonalen Rechts und anderer Geodaten zur Anwendung, soweit diese Gegenrecht gewähren.
-Die Art. 37 bis 42a der Verordnung über Geoinformation (Geoinformationsverordnung, GeoIV) vom 21. Mai 2008 gelten sinngemäss.
+von Geobasisdaten des Bundesrechts, des kantonalen Rechts und
+anderer Geodaten zur Anwendung, soweit diese Gegenrecht gewähren. Die Art. 37 bis 42a der Verordnung über Geoinformation (Geoinformationsverordnung, GeoIV) vom 21. Mai 2008 gelten sinngemäss.
 1
 
 D. Gebühren
-§ 21.
+§ 21
 
 Bereitstellungsgebühr für öffentliche Geodaten
 
@@ -322,9 +331,9 @@ d)
 die Versandkosten.
 1
 
-§ 22.
+§ 22
 
-Bereitstellungsgebühr für beschränkt öffentliche Geodaten 3)
+Bereitstellungsgebühr für beschränkt öffentliche Geodaten 5)
 
 Beim Bezug über einen direkten elektronischen Zugriff werden folgende Gebühren verlangt:
 a)
@@ -332,23 +341,23 @@ für die einmalige Einrichtung der Zugriffsberechtigung max.
 CHF 250
 b)
 für den nutzungsbezogenen Beitrag an den Betrieb des elektronischen Zugriffs.
-2
-Beim Bezug über eine Abgabestelle werden zusätzlich zu den Bereitstellungsgebühren in § 21 für jeden beschränkt öffentlichen Datensatz
-max. CHF 150 erhoben. 4)
 1
 
-3)
-4)
+5)
 
 § 22 Titel in der Fassung des RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
-§ 22 Abs. 2 in der Fassung des RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
 
 5
 
 214.305
-§ 23.
 
 Sachenrecht: Spezielle Erlasse
+
+Beim Bezug über eine Abgabestelle werden zusätzlich zu den Bereitstellungsgebühren in § 21 für jeden beschränkt öffentlichen Datensatz
+max. CHF 150 erhoben. 6)
+2
+
+§ 23
 
 Weitere Gebührenbestimmungen
 
@@ -360,7 +369,7 @@ Für anerkannte Bildungsinstitutionen kann die Bereitstellungsgebühr reduziert 
 1
 
 E. Organisation
-§ 24.
+§ 24
 
 Zuständige Fachstellen
 
@@ -368,7 +377,7 @@ Die in den Anhängen 1 bis 3 aufgeführten Fachstellen sind zuständig
 für die ihnen zugeordneten Daten, die entsprechenden GIS-Applikationen und GIS-Projekte und stellen die Koordination mit der Fachstelle für Geoinformation sicher.
 1
 
-§ 25.
+§ 25
 
 Fachstelle für Geoinformation
 
@@ -384,7 +393,7 @@ c)
 die Koordination mit anderen Behörden und Gremien.
 1
 
-§ 26.
+§ 26
 
 GIS-Koordination
 
@@ -394,10 +403,24 @@ Fachstellen, der Gemeinden und der Fachstelle für Geoinformation.
 Sie stellt die Koordination und den Informationsaustausch sicher.
 3
 Sie bereitet den Leistungsauftrag für die GIS-Basisleistungen sowie
-technische und organisatorische Weisungen zu Handen der Informatik-Konferenz vor.
+technische und organisatorische Weisungen zu Handen der Konferenz
+für Organisation und Informatik vor. 7)
 1
 
-§ 27.
+6)
+7)
+
+6
+
+§ 22 Abs. 2 in der Fassung des RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
+Fassung vom 20. September 2016, wirksam seit 1. Oktober 2016 (KB
+24.09.2016)
+
+Geoinformationsverordnung
+
+§ 27
+
+214.305
 
 Meldung von Luftaufnahmen
 
@@ -409,14 +432,63 @@ Die zuständigen Fachstellen melden diese Flüge vorgängig dem
 Grundbuch- und Vermessungsamt.
 1
 
-6
+§ 27a 8)
 
-Geoinformationsverordnung
+Umgang mit nicht mehr benötigten Informationen
+
+Nicht mehr benötigte Informationen, welche aus einem Fachsystem
+stammen und darin erhalten bleiben, sind zu vernichten.
+2
+Entstehen durch eine Kombination von Daten aus einem oder mehreren Fachsystemen neue Informationen, ist die Zugehörigkeit der
+einzelnen Daten festzustellen und diese den gemäss § 24 zuständigen
+Fachstellen zurückzugeben. Ist eine Rückgabe nicht möglich, sind die
+Informationsbestände unter Berücksichtigung der Regelung von § 16
+des Informations- und Datenschutzgesetzes zu vernichten.
+3
+Bestehen gegenüber den Informationen aus der Geodateninfrastruktur Abhängigkeiten von anderen Datensystemen oder Datennutzern,
+sind angemessene Fristen bis zur Vernichtung der Informationen der
+Geodateninfrastruktur vorzusehen.
+1
+
+§ 27b 9)
+
+Übertragung der Bearbeitung auf Dritte
+
+Das zuständige öffentliche Organ gemäss § 25 kann das Bearbeiten
+von Informationen unter Einhaltung der Voraussetzungen gemäss § 7
+des Informations- und Datenschutzgesetzes Dritten übertragen.
+1
+
+§ 27c 10)
+
+Auflösung der Geodateninfrastruktur
+
+Wird die Geodateninfrastruktur aufgelöst, sind die darin enthaltenen
+Informationsbestände den gemäss § 24 zuständigen Fachstellen zurückzugeben.
+2
+Ist eine Rückgabe nicht möglich, sind die Informationsbestände unter Berücksichtigung der Regelung von § 16 des Informations- und
+Datenschutzgesetzes zu vernichten.
+1
+
+Eingefügt am 20. September 2016, wirksam seit 1. Oktober 2016 (KB
+24.09.2016)
+Eingefügt am 20. September 2016, wirksam seit 1. Oktober 2016 (KB
+24.09.2016)
+10)
+Eingefügt am 20. September 2016, wirksam seit 1. Oktober 2016 (KB
+24.09.2016)
+8)
+
+9)
+
+7
 
 214.305
 
+Sachenrecht: Spezielle Erlasse
+
 F. Übergangsbestimmungen
-§ 28.
+§ 28
 
 Fristen
 
@@ -424,18 +496,18 @@ Die Geobasisdaten des kantonalen Rechts haben bis zum 1. Januar
 2021 den qualitativen und technischen Anforderungen des KGeoIG
 und dieser Verordnung zu entsprechen.
 2
-… 5)
+… 11)
 1
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. September 2012
 wirksam.
 
-5)
+11)
+
+8
 
 § 28 Abs. 2 aufgehoben durch RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
-
-7
 
 Geoinformationsverordnung
 
@@ -2619,7 +2691,8 @@ ja
 
 Grundbuch (Erweiterung nach kantonalem
 Recht), übrige Daten (Erweiterung von 8)
-Parzellenplan (Basisplan BP-AV-BS) (Erweiterung von 52)
+Parzellenplan (Basisplan BP-AV-BS)
+(Erweiterung von 52)
 Grundbuchplan BS (Erweiterungen und
 Mehranforderungen gemäss DM.01-AVBS) (Erweiterung von 51)
 Orthofotos (kantonal)
@@ -3213,23 +3286,30 @@ WSU-AUE
 
 B
 
-49-BS
-
-Solarkataster
-
-SG 772.120 § 10
-
 WSU-AUE
 
 A
 
+49-BS
+
 18)
+
+19)
 
 6
 
 Sachenrecht: Spezielle Erlasse
 
+Solarkataster
+
 Kantonspolizei
+Diese Verordnung ist aufgehoben (KB 02.09.2017).
+
+SG 772.120
+
+19)
+
+§ 10
 
 Zuständigkeit
 Gemeinde
@@ -3258,7 +3338,7 @@ Nahbereich Fernwärme
 
 SG 772.600 § 3
 
-WSU-IWB19)
+WSU-IWB20)
 
 A
 
@@ -3270,7 +3350,7 @@ Langsamverkehr
 
 SG 780.100 § 13
 
-BVD-MOB20)
+BVD-MOB21)
 
 A
 
@@ -3294,7 +3374,7 @@ Radonpotential
 
 SG 780.100 § 40
 
-GD-KL21)
+GD-KL22)
 
 A
 
@@ -3371,9 +3451,9 @@ A
 
 ja
 
-19)
 20)
 21)
+22)
 
 Industrielle Werke Basel
 Amt für Mobilität
@@ -3402,7 +3482,7 @@ Zuständige Fachstelle oder Aufsichtsbehörde
 
 SG 789.100 § 6
 
-BVD-SF22)
+BVD-SF23)
 
 SG 789.100 § 6
 SG 789.110 § 4 Abs. 3
@@ -3497,7 +3577,7 @@ ja
 
 Gebietseinteilung Arbeitsinspektorat
 
-WSU-AWA23)
+WSU-AWA24)
 
 A
 
@@ -3516,7 +3596,7 @@ SG 812.100 § 1 Abs. 2, §
 SG 911.600 § 21
 SG 911.610 § 23
 
-WSU-AfW24)
+WSU-AfW25)
 
 A
 
@@ -3524,9 +3604,9 @@ ja
 
 61-BS
 
-22)
 23)
 24)
+25)
 
 8
 
