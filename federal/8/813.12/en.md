@@ -4,8 +4,8 @@ sr: "813.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 lang: "en"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20160201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20160201-en-pdf-a.pdf"
+version: "2016-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20161001/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20161001-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,7 @@ Ordinance
 on the Placing on the Market and Handling of
 Biocidal Products
 (Ordinance on Biocidal Products, OBP)
-of 18 May 2005 (Status as of 1 February 2016)
-
-Please note: this translation does not yet include the amendments of 1.10.2016
+of 18 May 2005 (Status as of 1 October 2016)
 
 The Swiss Federal Council,
 based on the Chemicals Act of 15 December 20001 (ChemA),
@@ -173,7 +171,7 @@ Secretariat for Economic Affairs (SECO).
 treaty, responsibilities shall be governed, not by this Ordinance, but by the treaty,
 insofar as responsibilities are regulated by the latter.
 6 The Notification Authority shall publicise on its website13 the responsibilities
-arising from the international treaty. 14
+arising from the international treaty.14
 
 Art. 215
 
@@ -571,7 +569,7 @@ authorisation AL based on a comprehensive evaluation of the biocidal product: fo
 1. contain at least one active substance listed in Annex 2, and
 2. otherwise contain only active substances listed in Annex 1;
 
-b. 38 authorisation AnL based on a comprehensive evaluation of the biocidal product and its active substances: for biocidal products containing at least one active substance which is not listed either in Annex 1 or in Annex 2 or included in the list of notified active substances for use in biocidal products
+b.38 authorisation AnL based on a comprehensive evaluation of the biocidal product and its active substances: for biocidal products containing at least one active substance which is not listed either in Annex 1 or in Annex 2 or included in the list of notified active substances for use in biocidal products
 referred to in Regulation (EU) No 1062/201439 (list of notified active substances);
 
 36
@@ -734,13 +732,15 @@ e.
 
 for recognition:
 
-f.
-
-for recognition of a Union author- for as long as the Union authorisation is
-isation:
+for as long as the national authorisation is
 valid;
 
-for as long as the national authorisation is
+f.
+
+for recognition of a
+Union authorisation:
+
+for as long as the Union authorisation is
 valid;
 
 11
@@ -762,24 +762,32 @@ would normally have expired;
 
 h.
 
-for the placing on the market of a for as long as the authorisation is valid in
-biocidal product authorised under the EU or EFTA Member State;
-a simplified procedure in an EU
-or EFTA Member State:
+for the placing on the market of
+a biocidal product authorised
+under a simplified procedure in
+an EU or EFTA Member State:
+
+for as long as the authorisation is valid in
+the EU or EFTA Member State;
 
 i.
 
-for the placing on the market of a for as long as the authorisation for the
-product within a biocidal product biocidal product family is valid;
-family:
+for the placing on the market
+of a product within a biocidal
+product family:
+
+for as long as the authorisation for the
+biocidal product family is valid;
 
 j.
 
-for release for purposes of research and development:
+for release for purposes of
+research and development:
+
+for the declared test duration;
 
 k.44 for simplified authorisation:
 
-for the declared test duration;
 10 years.
 
 2 After expiry of the authorisation in accordance with paragraph 1 letters a, b and e–
@@ -954,7 +962,7 @@ e.
 Existing or, where appropriate, newly specified maximum concentrations,
 maximum residue levels or specific migration limits in or on food or feed, in
 accordance with the following provisions, are complied with:
-1. Article 34 paragraph 2 and Article 48 paragraph 1 letter e of the FUO54,
+1. Article 34 paragraph 2 and Article 48 paragraph 1 letter e of the FUO54;
 2. Article 36 paragraph 1 of the FsO55.
 
 2 Biocidal products with active substances listed in Annex 1 or 2 must additionally
@@ -1209,11 +1217,11 @@ conditions are met:
 
 a.
 
-All the active substances contained in the biocidal product are listed in Annex I and satisfy any restriction specified in that Annex.
+all the active substances contained in the biocidal product are listed in Annex I and satisfy any restriction specified in that Annex;
 
 b.
 
-The biocidal product does not contain any substance of concern.
+the biocidal product does not contain any substance of concern;
 
 Inserted by No. I of the Ordinance of 20 June 2014, in force since 15 July 2014
 (AS 2014 2073).
@@ -1227,15 +1235,15 @@ Biocidal Products Ordinance
 
 c.
 
-The biocidal product does not contain any nanomaterials.
+the biocidal product does not contain any nanomaterials;
 
 d.
 
-The biocidal product is sufficiently effective.
+the biocidal product is sufficiently effective;
 
 e.
 
-The handling of the biocidal product and its intended use do not require personal protective equipment.
+the handling of the biocidal product and its intended use do not require personal protective equipment.
 
 Section 371
 Conditions for Recognition, Authorisation AN and Authorisation for
@@ -1354,9 +1362,9 @@ Biocidal Products Ordinance
 813.12
 
 Section 3b74
-Declaration Requirements for Biocidal Products from the EU or EFTA
-Authorised under the Simplified Procedure and for Biocidal Product
-Families
+Declaration Requirements for Biocidal Products from the EU or
+EFTA Authorised under the Simplified Procedure and for Biocidal
+Product Families
 Art. 13c
 
 Biocidal products from the EU or EFTA authorised under the
@@ -1813,15 +1821,17 @@ an EU or EFTA Member State:
 
 30 days
 
-biocidal products within an authorised biocidal product family:
+biocidal products within an authorised biocidal product
+family:
 
 30 days
 
-biocidal products released for purposes of research and development:
+biocidal products released for purposes of research and
+development:
 
 45 days
 
-3 If the Notification Authority asks for additional documents, the time limit “clock”
+3 If the Notification Authority asks for additional documents, the time limit «clock»
 
 shall be stopped until the additional information has been submitted. Altogether, the
 clock shall be stopped for no more than 180 days, unless a longer period is justified
@@ -2113,7 +2123,7 @@ b.
 
 2 months before the expiry of a simplified authorisation;
 
-c. 92 550 days before the expiry of a recognition;
+c.92 550 days before the expiry of a recognition;
 d.
 
 1 month before the expiry of an authorisation for exceptional situations.
@@ -2141,7 +2151,7 @@ appropriate, previous assessment remain valid and any supporting information.
 
 See footnote to Art. 1b para. 3.
 Amended by No. I of the Ordinance of 5 June 2015, in force since 1 July 2015
-(AS 2015 1985)
+(AS 2015 1985).
 Amended by No. I of the Ordinance of 5 June 2015, in force since 1 July 2015
 (AS 2015 1985).
 Amended by No. I of the Ordinance of 5 June 2015, in force since 1 July 2015
@@ -2360,7 +2370,7 @@ p. 1; last amended by Directive 2013/44/EU, OJ L 204 of 31 July 2013, p. 49.
 Chemicals
 
 reference is made to the previous notifiers, this shall be understood as the data
-owners. 105
+owners.105
 2 When making advance enquiries, the applicant must provide evidence that he
 
 intends to apply for an authorisation himself.
@@ -2381,7 +2391,7 @@ the Civil Procedure Code109.
 
 Notification Authority accordingly, at the earliest one month after receipt of the
 information specified in Article 32 paragraph 2 letter b of the ChemO. At the same
-time, the applicant shall inform the data owner. 110
+time, the applicant shall inform the data owner.110
 5 At the earliest 60 days after being informed by the applicant, the Notification
 
 Authority shall inform the parties that it will use the data for the benefit of the applicant, provided that the latter can demonstrate that he:
@@ -2619,7 +2629,7 @@ names and addresses of persons involved in testing on vertebrates.
 4 Data on biocidal products and active substances which is classified as confidential
 
 by the Notification Authority shall be treated as confidential by the enforcement
-authorities in accordance with Articles 73-76 of the ChemO120.121
+authorities in accordance with Articles 73–76 of the ChemO120.121
 
 118
 119
@@ -2628,8 +2638,8 @@ SR 814.81
 Amended by No. I of the Ordinance of 20 June 2014, in force since 15 July 2014
 (AS 2014 2073).
 120 SR 813.11
-121 Amended by No. I of the Ordinance of 5 June 2015, in force since 1 July 2015 (
-AS 2015 1985).
+121 Amended by No. I of the Ordinance of 5 June 2015, in force since 1 July 2015
+(AS 2015 1985).
 
 37
 
@@ -2807,8 +2817,8 @@ Labelling
 1 The label must not be misleading in respect of the risks from the biocidal product
 
 to human health, animal health or the environment or its efficacy. It must not, in any
-case, mention the indications “low-risk biocidal product”, “non-toxic”, “harmless”,
-“natural”, “environmentally friendly”, “animal friendly” or similar indications.
+case, mention the indications «low-risk biocidal product», «non-toxic», «harmless»,
+«natural», «environmentally friendly», «animal friendly» or similar indications.
 2 Biocidal products and active substances for use in biocidal products must be la-
 
 belled:133
@@ -2819,7 +2829,7 @@ in accordance with the summary of the biocidal product characteristics referred 
 b.
 
 in accordance with Articles 10 und 93 paragraph 1 letter b of the ChemO134
-mutatis mutandis; where the ChemO refers: 135
+mutatis mutandis; where the ChemO refers:135
 1. to the manufacturer, this shall be understood for the purposes of this
 Ordinance as the authorisation holder,
 2. to dangerous substances and preparations, this shall be understood for
@@ -2858,7 +2868,7 @@ for first aid;
 g.
 
 the nanomaterials contained in the product, if any, and any specific related
-risks, and, following each reference to nanomaterials, the word “nano” in
+risks, and, following each reference to nanomaterials, the word «nano» in
 brackets;
 
 Amended by No. I of the Ordinance of 20 June 2014, in force since 15 July 2014
@@ -2880,8 +2890,8 @@ Biocidal Products Ordinance
 
 h.
 
-if accompanied by a leaflet: the sentence “Read attached instructions before
-use” and, where applicable, warnings for vulnerable groups;
+if accompanied by a leaflet: the sentence «Read attached instructions before
+use» and, where applicable, warnings for vulnerable groups;
 
 i.
 
@@ -2965,12 +2975,12 @@ of or containing genetically modified microorganisms must be appropriately label
 
 a.
 
-“aus gentechnisch verändertem X/produit à partir de X modifié par génie
-génétique/da X modificato/a con tecnologia genetica”; or
+«aus gentechnisch verändertem X/produit à partir de X modifié par génie
+génétique/da X modificato/a con tecnologia genetica»; or
 
 b.
 
-“aus genetisch verändertem X/produit à partir de X génétiquement modifié/da X geneticamente modificato/a”.
+«aus genetisch verändertem X/produit à partir de X génétiquement modifié/da X geneticamente modificato/a».
 
 3 The information specified in Article 38 paragraph 4 letter b shall be indicated on
 
@@ -3210,12 +3220,11 @@ shall be clearly distinguishable and legible in relation to the whole advertisem
 
 a.
 
-“Use biocides safely”; the word “biocides” may be replaced with a reference
-to the product type according to Annex 10;
+«Use biocides safely»; the word «biocides» may be replaced with a reference to the product type according to Annex 10;
 
 b.
 
-“Always read the label and product information before use”.
+«Always read the label and product information before use».
 
 4 Anyone who advertises dangerous biocidal products which the general public can
 
@@ -3223,7 +3232,7 @@ purchase without seeing the labelling beforehand must indicate their hazardous
 properties in a comprehensible and clearly legible or audible manner.
 5 Otherwise, Article 60 and, for samples, Article 68 of the ChemO164 apply mutatis
 
-mutandis. 165
+mutandis.165
 
 159
 160
@@ -3277,19 +3286,24 @@ Assessment authorities
 The assessment authorities for biocidal products are:
 a.
 
-the Federal Office of Public Health (FOPH): for matters concerning the protection of human life and health;
+the FOPH: for matters concerning the protection of human life and health;
 
 b.
 
-the Federal Office for the Environment (FOEN): for matters concerning protection of the environment and indirect protection of human beings;
+the FOEN: for matters concerning protection of the environment and indirect
+protection of human beings;
 
 c.
 
-the State Secretariat for Economic Affairs (SECO): for matters concerning
-the protection of workers;
+the SECO: for matters concerning the protection of workers;
 
-d.172 the Federal Office for Agriculture (FOAG): for agronomic matters;
-e.173 the Federal Food Safety and Veterinary Office (FSVO): for matters concerning food safety and animal health.
+d.172 the FOAG: for agronomic matters;
+e.173 the FSVO: for matters concerning food safety and animal health.
+Art. 53
+
+Duties of the Notification Authority and cooperation
+
+1 The Notification Authority has the following duties:
 
 166
 167
@@ -3318,13 +3332,7 @@ Amended by No. I of the Ordinance of 20 June 2014, in force since 15 July 2014
 
 Biocidal Products Ordinance
 
-Art. 53
-
 813.12
-
-Duties of the Notification Authority and cooperation
-
-1 The Notification Authority has the following duties:
 
 a.
 
@@ -3371,6 +3379,7 @@ Toxicological Information Centre
 
 Article 79 of the ChemO181 applies with regard to the Toxicological Information
 Centre.
+
 174
 
 Inserted by No. I of the Ordinance of 20 June 2014, in force since 15 July 2014
@@ -3559,7 +3568,7 @@ Section 4
 Passing-on of Data
 
 Art. 61191
-Articles 74-76 of the ChemO192 apply mutatis mutandis to the passing-on of data
+Articles 74–76 of the ChemO192 apply mutatis mutandis to the passing-on of data
 concerning biocidal products.
 
 Chapter 8 Final Provisions
@@ -3940,7 +3949,7 @@ Annex 2209
 List of approved active substances according to Art. 9 of the regulation (EU) No. 528/2012210
 (Union list of approved active substances)
 Explanatory notes
-1 The date on which the inclusion of the substance takes effect is given in the column “Date of inclusion” column.
+1 The date on which the inclusion of the substance takes effect is given in the column «Date of inclusion» column.
 2 The approved active substances in the Union list are sorted as follows: first special characters, then numbers in ascending order, then letters in
 alphabetical order.
 
@@ -3949,7 +3958,8 @@ alphabetical order.
 Amended by No I of the FOPH Ordinance of 2 November 2009 (AS 2009 5401). Revised in accordance with No I of the FOPH Ordinance of 28 April 2010
 (AS 2010 1863), of 26 Oct. 2010 (AS 2010 4925), of 4 April 2011 (AS 2011 1403), of 16 Sept. 2011 (AS 2011 4383), of 26 March 2012 (AS 2012 1517), of
 11 Oct. 2012 (AS 2012 5549), of 21 January 2013 (AS 2013 315), of 11 June 2013 (AS 2013 1711), of 27 January 2014 (AS 2014 369), No II para. 2 of the
-Ordinance of 20 June 2014 (AS 2014 2073), No. I of the Ordinance of 17 November 2014 (AS 2014 3871), of 7 August 2015 (AS 2015 2803) and of 13 January 2016, in force since 1 February 2016 (AS 2016 317).
+Ordinance of 20 June 2014 (AS 2014 2073), No. I of the Ordinance of 17 November 2014 (AS 2014 3871), of 7 August 2015 (AS 2015 2803), of
+13 January 2016 (AS 2016 317) and of 15 August 2016, in force since 1 October 2016 (AS 2016 3037).
 210 See footnote to Art. 1b para. 3.
 
 56
@@ -3963,20 +3973,21 @@ Common name
 IUPAC211 name
 Identification numbers
 
-1R-trans phenothrin
+1R-trans
+phenothrin
 
 1R-trans phenothrin
 1 September 2015 31 August 2025 18
-89 % w/w of 1RIUPAC name: 3trans phenothrin
-phenoxybenzyl(1R,3R)2,2-dimethyl-3-(2methylprop-1enyl)cyclopropanecarbox
-ylate
+89 % w/w of 1RIUPAC name:
+trans phenothrin
+3-phenoxybenzyl(1R,3R)2,2-dimethyl-3-(2methylprop-1-enyl)cyclopropanecarboxylate
 EC No: 247-431-2
 CAS No: 26046-85-5
 Sum of all isomers:
+IUPAC name:
 95,5 % w/w for the
-IUPAC name: (3sum of all isomers
-Phenoxyphenyl)methyl
-2,2-dimethyl-3-(2methylprop-1enyl)cyclopropane-1carboxylate
+(3-Phenoxyphenyl)sum of all isomers
+methyl 2,2-dimethyl-3-(2methylprop-1enyl)cyclopropane-1carboxylate
 EC No: 247-404-5
 CAS No: 26002-80-2
 
@@ -3991,7 +4002,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 The Union level risk assessment did not address all
@@ -4040,7 +4051,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 ponents Ordinance of 26 June 1995214 (XCO) or
@@ -4057,13 +4068,16 @@ protect honey bees.
 
 58
 
-IUPAC Name: 295 % w/w
-methylisothiazol-3 (2H)one
+IUPAC Name:
+2-methylisothiazol-3
+(2H)-one
 EC No: 220-239-6
 CAS No: 2682-20-4
 
 SR 817.021.23
 SR 916.307.1
+
+95 % w/w
 
 1 October 2016
 
@@ -4107,7 +4121,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 shall be used in semi-automated or automated machines unless it can be demonstrated that risks can
@@ -4118,11 +4132,11 @@ The person responsible for the placing on the market of
 a treated article treated with or incorporating 2methylisothiazol-3(2H)-one shall ensure that the label
 of that treated article provides the information listed in
 the second subparagraph of Article 58(3) of the Regulation (EU) No 528/2012.
-950 g/kg
-4,5-Dichlor-2- 4,5-Dichloro-2octyl-2Hoctylisothiazol-3(2H)-one
+4,5-Dichlor-2- 4,5-Dichloro-2950 g/kg
+octyl-2Hoctylisothiazol-3(2H)-one
 isothiazol-3-one EC No: 264-843-8
-CAS No: 64359-81-5
 (DCOIT)
+CAS No: 64359-81-5
 
 59
 
@@ -4167,7 +4181,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 demonstrated in the application for product authorisation that risks to industrial or professional users
@@ -4179,15 +4193,12 @@ both, to prevent direct losses to soil or water, and
 that any losses from the application of the product
 shall be collected for reuse or disposal.
 4,5-Dichloro-2- IUPAC Name:
-octyl-2H4,5-Dichloro-2isothiazol-3-one octylisothiazol-3(2H)-
-
-one
+950 g/kg
+octyl-2H4,5-Dichloro-2isothiazol-3-one octylisothiazol-3(2H)-one
 EC No: 264-843-8
 CAS No: 64359-81-5
 
 60
-
-950 g/kg
 
 1 January 2016
 
@@ -4230,7 +4241,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 maintenance and repair activities shall be conducted
@@ -4240,12 +4251,10 @@ impermeable material to prevent losses and minimize emissions to the environment
 losses or waste containing 4,5-Dichloro-2-octyl2H-isothiazol-3-one shall be collected for reuse or
 disposal.
 4. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 Where an article has been treated with or intentionally
 incorporates one or more biocidal products containing
 4,5-Dichloro-2-octyl-2H-isothiazol-3-one and where
@@ -4276,15 +4285,18 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-5-Chloro-2-(4- IUPAC Name: 5-Chloro- 995 g/kg
-2-(4chlorophenoxy)phenol chlorophenoxy)phenol EC
+IUPAC Name:
+995 g/kg
+5-Chloro-25-Chloro-2-(4(4-chlorophenoxy)phenol chlorophenoxy)phenol EC
 (DCPP)
 No: 429-290-0
+CAS No: 3380-30-1
 
 1 December 2016 30 November
+2026
 
 1
 
@@ -4304,12 +4316,15 @@ treated article provides the information listed in the
 second subparagraph of Article 58(3) of the Regulation
 (EU) No 528/2012.
 
-5-Chloro-2-(4- IUPAC Name: 5-Chloro- 995 g/kg
-2-(4chlorophenoxy)phenol chlorophenoxy)phenol EC
+IUPAC Name:
+5-Chloro-2995 g/kg
+5-Chloro-2-(4(4-chlorophenoxy)phenol chlorophenoxy)phenol EC
 (DCPP)
 No: 429-290-0
+CAS No: 3380-30-1
 
 1 December 2016 30 November
+2026
 
 2
 
@@ -4329,15 +4344,7 @@ with appropriate personal protective equipment where
 exposure cannot be reduced to an acceptable level by
 other means.
 
-2026
-
-CAS No: 3380-30-1
-
-CAS No: 3380-30-1
-
 62
-
-2026
 
 813.12
 
@@ -4356,7 +4363,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 The placing on the market of treated articles is subject
@@ -4365,20 +4372,18 @@ The person responsible for the placing on the market of
 a treated article treated with or incorporating 5-Chloro2-(4-chloro-phenoxy)phenol shall ensure that the label
 of that treated article provides the information listed in
 the second subparagraph of Article 58(3) of the Regulation (EU) No 528/2012.
-5-Chloro-2-(4- IUPAC Name: 5-Chloro- 995 g/kg
-2-(4chlorophenoxy)phenol chlorophenoxy)phenol EC
+IUPAC Name:
+995 g/kg
+5-Chloro-25-Chloro-2-(4(4-chlorophenoxy)phenol chlorophenoxy)phenol EC
 (DCPP)
 No: 429-290-0
-
 CAS No: 3380-30-1
 
 216
-217
 
 63
 
-SR 817.021.23
-SR 916.307.1
+SR 817.023.21
 
 1 December 2016 30 November
 2026
@@ -4394,10 +4399,14 @@ uses covered by an application for authorisation, but
 not addressed in the Union level risk assessment of the
 active substance. The authorisations of biocidal products are subject to the following conditions:
 1. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995216 (XCO) or Feedstuffs Book Ordinance of 26 October 2011217 (FsBO) shall be verified, and any appropriate risk mitigation measures
-shall be taken to ensure that the applicable MRLs
-are not exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+2. Products shall not be incorporated in materials and
+articles in the sense of the ordinance of the FDHA
+of 23 November 2005216 intended to come into
+contact with food, unless specific limits on the migration of of 5-Chloro-2-(4-chloro-phenoxy)phenol
 
 813.12
 
@@ -4416,13 +4425,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-2. Products shall not be incorporated in materials and
-articles in the sense of the ordinance of the FDHA
-of 23 Novembre 2005218 intended to come into
-contact with food, unless specific limits on the migration of of 5-Chloro-2-(4-chloro-phenoxy)phenol
 into food are established or it was determined pursuant to that ordinance that such limits are not necessary.
 The placing on the market of treated articles is subject
 to the following condition:
@@ -4432,8 +4437,6 @@ of that treated article provides the information listed in
 the second subparagraph of Article 58(3) of the Regulation (EU) No 528/2012.
 Abamectin
 
-218
-
 64
 
 Abamectin is a mixture The active substance 1 July 2013
@@ -4442,20 +4445,20 @@ shall comply with all
 avermectin B 1b
 the following puriAbamectin:
 ties:
-Abamectin: miniIUPAC name: n.a.
-mum 900 g/kg
+IUPAC name: n.a.
+Abamectin: minimum 900 g/kg
 EC No: n.a.
 Avermectin B 1a:
 CAS No: 71751-41-2
 Avermectin B 1a:
 minimum 830 g/kg
-IUPAC name:
 Avermectin B 1b:
+IUPAC name:
 (10E,14E,16E,22Z)maximum 80 g/kg
 (1R,4S,5'S,6S,6'R,8R,12S
-,13S,20R,21R,24S)- 6'-
-
-SR 817.023.21
+,13S,20R,21R,24S)-6'[(S)-secbutyl]-21,24dihydroxy- 5',11,13,22tetramethyl-2-oxo-3,7,19trioxatetracyclo[15.6.1.14,8 .020,24
+]pentacosa- 10,14,16,22tetraene-6-spiro-2'-(5',6'dihydro-2'H-pyran)-12-yl
+2,6-dideoxy-4-O- (2,6-
 
 30 June 2023
 
@@ -4472,42 +4475,6 @@ Products applied in such a way that emission to a
 sewage treatment plant cannot be prevented shall not
 be authorised for those application rates for which the
 EU level risk assessment showed unacceptable risks,
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-[(S)-secbutyl]-21,24dihydroxy- 5',11,13,22tetramethyl-2-oxo-3,7,19trioxatetracyclo[15.6.1.14,8 .020,24
-]pentacosa- 10,14,16,22tetraene-6-spiro-2'-(5',6'dihydro-2'H-pyran)-12-yl
-2,6-dideoxy-4-O- (2,6dideoxy-3-O-methyl-α-Larabino- hexopyranosyl)3-O-methyl-α-Larabinohexopyranoside
-EC No: 265-610-3
-CAS No: 65195-55-3
-Avermectin B 1b:
-IUPAC name:
-(10E,14E,16E,22Z)(1R,4S,5'S,6S,6'R,8R,12S
-,13S,20R,21R,24S)21,24-dihydroxy-6'isopropyl-5',11,13,22tetramethyl-2-oxo-3,7,19trioxatetracyclo[15.6.1.14,8 .020,24
-]pentacosa- 10,14,16,22tetraene-6-spiro-2'-(5',6'dihydro-2'H-pyran)-12-yl
-
-2,6-dideoxy-4-O-(2,6dideoxy-3-O-methyl-αL-arabinohexopyranosyl)-3-O-
-
-65
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
 unless data are submitted demonstrating that the
 product will meet the requirements of Articles 11 and
 17 OBP, if necessary by the application of appropriate
@@ -4519,7 +4486,7 @@ and children.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -4534,13 +4501,23 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-methyl-α-L- arabinohexopyranoside
+dideoxy-3-O-methyl-α-Larabino- hexopyranosyl)3-O-methyl-α-Larabinohexopyranoside
+EC No: 265-610-3
+CAS No: 65195-55-3
+Avermectin B 1b:
+IUPAC name:
+(10E,14E,16E,22Z)(1R,4S,5'S,6S,6'R,8R,12S
+,13S,20R,21R,24S)21,24-dihydroxy-6'isopropyl-5',11,13,22tetramethyl-2-oxo-3,7,19trioxatetracyclo[15.6.1.14,8 .020,24
+]pentacosa- 10,14,16,22tetraene-6-spiro-2'-(5',6'dihydro-2'H-pyran)-12-yl
+2,6-dideoxy-4-O-(2,6dideoxy-3-O-methyl-α- Larabino-hexopyranosyl)3-O-methyl-α-L- arabinohexopyranoside
 EC No: 265-611-9 CAS
 No: 65195-56-4
 Acrolein
+
+65
 
 Acrylaldehyde
 EC No: 203-453-4
@@ -4550,29 +4527,50 @@ CAS No: 107-02-8
 
 1 September 2010 31 August 2020 12
 
+When assessing an application for authorisation of a
+product in accordance with Articles 11 and 17 OBP,
+the assessment authorities shall assess, where relevant
+for the particular product, the populations that may be
+exposed to the product and the use or exposure scenarios that have not been representatively addressed in the
+
+813.12
+
+Chemicals
+
+Common name
+
 Alkyl (C12-16)
 dimethylbenzyl
 ammonium
 chloride;
 C12-16-ADBAC
 
+66
+
+IUPAC211 name
+Identification numbers
+
 IUPAC name:
 Not applicable
 EC No: 270-325-2
 CAS No: 68424-85-1
 
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
 Dry weight:
 940 g/kg
 
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 1 February 2015 31 January 2025 8
 
-66
-
-When assessing an application for authorisation of a
-product in accordance with Articles 11 and 17 OBP,
-the assessment authorities shall assess, where relevant
-for the particular product, the populations that may be
-exposed to the product and the use or exposure scenarios that have not been representatively addressed in the
 EU level risk assessment. Authorisation is subject to
 the following conditions:
 1. Waste waters containing acrolein shall be monitored prior to discharge, unless it can be demonstrated that risks for the environment can be reduced by other means. Where necessary in view of
@@ -4588,6 +4586,14 @@ potential uses and exposure scenarios; certain uses and
 exposure scenarios, such as use by non-professionals
 and exposure of food or feed, were excluded. When
 assessing an application for authorisation of a product
+in accordance with Articles 11 and 17 OBP, the assessment authorities shall assess, where relevant for the
+particular product, those uses or exposure scenarios
+and those risks to human populations and to environmental compartments that have not been representatively addressed in the Union level risk assessment.
+Authorisation is subject to the following conditions:
+1. For industrial or professional users safe operational
+procedures shall be established, and products shall
+be used with appropriate personal protective
+equipment, unless it can be demonstrated in the ap-
 
 813.12
 
@@ -4606,17 +4612,10 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-in accordance with Articles 11 and 17 OBP, the assessment authorities shall assess, where relevant for the
-particular product, those uses or exposure scenarios
-and those risks to human populations and to environmental compartments that have not been representatively addressed in the Union level risk assessment.
-Authorisation is subject to the following conditions:
-1. For industrial or professional users safe operational
-procedures shall be established, and products shall
-be used with appropriate personal protective
-equipment, unless it can be demonstrated in the application for product authorisation that risks can be
+plication for product authorisation that risks can be
 reduced to an acceptable level by other means.
 2. Products shall not be used for treatment of wood
 with which children may enter in direct contact, unless it can be demonstrated in the application for
@@ -4635,7 +4634,9 @@ product shall be collected for reuse or disposal.
 wood that will be in contact with fresh water or
 used for outdoor constructions near or above water,
 continually exposed to the weather or subject to
-frequentwetting, unless data is submitted to demon-
+frequent wetting, unless data is submitted to
+demonstrate that the product will meet the requirements of Article 11 and 17 OBP, if necessary by the
+application of appropriate mitigation measures.
 
 67
 
@@ -4653,14 +4654,6 @@ active substance in the
 biocidal product as placed
 on the market212
 
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-strate that the product will meet the requirements of
-Article 11 and 17 OBP, if necessary by the application of appropriate mitigation measures.
 Alphachloralose (R)-1,2-O-(2,2,2825 g/kg
 Trichloroethylidene)- αD-glucofuranose
 EC no.: 240-016-7
@@ -4669,6 +4662,12 @@ CAS no.: 15879-93-3
 68
 
 1 July 2011
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
 
 30 June 2021
 
@@ -4718,19 +4717,21 @@ rovinyl)-2,2dimethylcyclopropanecarboxylate and (R)-αcyano-3-phenoxybenzyl(1S,3
 EC No: Not available
 CAS No: 67375-30-8
 
-Aluminium phosphide
 Aluminium
-EC no.: 244-088-0
 phosphide
-releasing phos- CAS no.: 20859-73-8
-phine
+releasing
+phosphine
+
+Aluminium phosphide
+EC no.: 244-088-0
+CAS no.: 20859-73-8
 
 69
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 30 June 2026
@@ -4739,7 +4740,7 @@ type
 
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
-uses co- vered by an application for authorisation, but
+uses covered by an application for authorisation, but
 not addressed in the Union level risk assessment of the
 active substance.
 For biocidal products, authorisations are subject to the
@@ -4751,7 +4752,7 @@ an acceptable level by other means, products shall
 be used with appropriate personal protective
 equipment.
 2. To prevent risks for the aquatic compartment, for
-the treament of surfaces prone to frequent wet
+the treatment of surfaces prone to frequent wet
 cleaning, products shall only be used to treat crack
 and crevices, unless it can be demonstrated in the
 application for product authorisation that risks for
@@ -4794,7 +4795,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 that adequate residue trials are provided to allow
@@ -4816,12 +4817,29 @@ workers during fumigation, the protection of workers at re-entry (after fumigati
 may lead to residues in food or feed, labels and/or
 safety data sheets for authorised products must contain instructions for use, such as the adherence to
 waiting periods, which ensure compliance with the
-provisions laid down in Xenobiotic Substances and
-Components Ordinance of 26 June 1995219 (XCO).
-
-219 RS 817.021.23
+provisions laid down in the XCO.
+Aluminium
+phosphide
+releasing
+phosphine
 
 70
+
+Aluminium phosphide
+EC no.: 244-088-0
+CAS no.: 20859-73-8
+
+830 g/kg
+
+1 September 2011 31 August 2021 14
+
+When assessing an application for authorisation of a
+product in accordance with Articles 11 and 17 OBP,
+the assessment authorities shall assess, when relevant
+for the particular product, those uses or exposure
+scenarios and those risks to human populations and
+environmental compartments that have not been
+representatively addressed in the EU level risk assess-
 
 813.12
 
@@ -4832,37 +4850,18 @@ Common name
 IUPAC211 name
 Identification numbers
 
-Aluminium phosphide
-Aluminium
-phosphide
-EC no.: 244-088-0
-releasing phos- CAS no.: 20859-73-8
-phine
-
-71
-
 Minimum purity of the Date of inclusion
 active substance in the
 biocidal product as placed
 on the market212
 
-830 g/kg
-
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-1 September 2011 31 August 2021 14
-
-When assessing an application for authorisation of a
-product in accordance with Articles 11 and 17 OBP,
-the assessment authorities shall assess, when relevant
-for the particular product, those uses or exposure
-scenarios and those risks to human populations and
-environmental compartments that have not been
-representatively addressed in the EU level risk assessment.
+ment.
 Before the notification authority grants the product
 authorisation, the assessment authorities shall assess
 the risks and subsequently ensure that appropriate
@@ -4879,6 +4878,12 @@ Authorisation is subject to the following conditions:
 2. In view of the risks identified for operators, appropriate risk mitigation measures must be applied.
 These include, amongst others, the use of appropriate personal protective equipment, the use of applicators and the presentation of the product in a form
 designed to reduce operator exposure to an acceptable level.
+3. In view of the risks identified for terrestrial nontarget species, appropriate risk reduction measures
+must be applied. These include, amongst others, the
+non-treatment of areas where other burrowing
+mammals than the target species are present.
+
+71
 
 813.12
 
@@ -4889,38 +4894,21 @@ Common name
 IUPAC211 name
 Identification numbers
 
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-3. In view of the risks identified for terrestrial nontarget species, appropriate risk reduction measures
-must be applied. These include, amongst others, the
-non-treatment of areas where other burrowing
-mammals than the target species are present.
 Aluminium
 phosphide
-releasing phosphine
+releasing
+phosphine
 
 IUPAC Name: Alumini- 830 g/kg
 um phosphide
 EC No: 244-088-0
 CAS No: 20859-73-8
-
-Bacillus sphaeri- Not applicable
-cus 2362 sero-
-
-type H5a5b,
-strain
-ABTS1743
-
-72
 
 1 July 2015
 
@@ -4931,8 +4919,14 @@ ABTS1743
 Biocidal products of the product type 20 (control of
 other vertebrates) are not authorized in Switzerland
 according to article 4 OBP, except for purposes of
-research and development and in order to deale with
+research and development and in order to deal with
 exceptional situations.
+
+Bacillus
+Not applicable
+sphaericus 2362
+serotype H5a5b,
+strain ABTS1743
 
 No relevant impuri- 1 July 2016
 ties
@@ -4955,47 +4949,17 @@ an acceptable level by other means, products shall
 be used with appropriate personal protective
 equipment.
 2. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-26 June 1995220 (XCO) or Feedstuffs Book Ordinance of 26 October 2011221 (FsBO) shall be verified, and any appropriate risk mitigation measures
-shall be taken to ensure that the applicable MRLs
-are not exceeded.
-Bacillus thurin- Not applicable
-
-giensis subsp.
-israelensis
+Bacillus
+Not applicable
+thuringiensis
+subsp. israelensis
 Serotype H14,
 Strain AM65-52
-
-220
-221
-222
-
-73
-
-SR 817.021.23
-SR 916.307.1
-SR 817.021.23
 
 No relevant impuri- 1 October 2013
 ties
@@ -5011,21 +4975,17 @@ the assessment authorities shall assess, when relevant
 for the particular product, those uses or exposure
 scenarios and those risks to human populations and
 environmental compartments that have not been
-representatively addressed in the EU level risk assessment.
-Products authorised for professional use shall be used
-with appropriate personal protective equipment, unless
-it can be demonstrated in the application for product
-authorisation that risks to professional users can be
-reduced to an acceptable level by other means.
-For products containing Bacillus thuringiensis subsp.
-israelensis Serotype H14, Strain AM65-52 that may
-lead to residues in food or feed, the assessment authorities shall verify the need to set new or to amend existing maximum residue levels (MRLs) according to the
-Xenobiotic Substances and Components Ordinance of
-26 June 1995222 (XCO) or Feedstuffs Book Ordinance
+
+72
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -5040,21 +5000,29 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-of 26 October 2011223 (FsBO), and take any appropriate risk mitigation measures ensuring that the applicable MRLs are not exceeded.
-Bacillus thurin- Not applicable
-giensis subsp.
-israelensis
+representatively addressed in the EU level risk assessment.
+Products authorised for professional use shall be used
+with appropriate personal protective equipment, unless
+it can be demonstrated in the application for product
+authorisation that risks to professional users can be
+reduced to an acceptable level by other means.
+For products containing Bacillus thuringiensis subsp.
+israelensis Serotype H14, Strain AM65-52 that may
+lead to residues in food or feed, the assessment authorities shall verify the need to set new or to amend existing maximum residue levels (MRLs) according to the
+XCO or FsBO, and take any appropriate risk mitigation
+measures ensuring that the applicable MRLs are not
+exceeded.
+Bacillus
+Not applicable
+thuringiensis
+subsp. israelensis
 Serotype H14,
 Strain SA3A
 
-223
-
-74
-
-SR 916.307.1
+73
 
 No relevant impuri- 1 July 2016
 ties
@@ -5077,31 +5045,17 @@ an acceptable level by other means, products shall
 be used with appropriate personal protective
 equipment.
 2. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
 IUPAC211 name
 Identification numbers
-
-Basic copper
-carbonate
-
-Copper(II) carbonate957 g/kg
-copper(II) hydroxide (1:1)
-EC No: 235-113-6
-CAS No: 12069-69-1
-
-75
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -5111,8 +5065,20 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
+
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+Basic copper
+carbonate
+
+74
+
+Copper(II) carbonate957 g/kg
+copper(II) hydroxide (1:1)
+EC No: 235-113-6
+CAS No: 12069-69-1
 
 1 February 2014 31 January 2024 8
 
@@ -5141,12 +5107,10 @@ prevent direct losses to soil or water, and that any
 losses from the application of the product shall be
 collected for reuse or disposal.
 4. Products shall not be authorised for treatment of
-wood that will be used in outdoor constructions
-near or above water, or for the treatment of wood in
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -5161,15 +5125,17 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+wood that will be used in outdoor constructions
+near or above water, or for the treatment of wood in
 direct contact with fresh water, unless data is submitted to demonstrate that the product will meet the
 requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate mitigation
 measures.
 Bendiocarb
 
-76
+75
 
 2,2-dimethyl-1,3970 g/kg
 benzodioxol-4-yl methylcarbamate
@@ -5198,12 +5164,10 @@ use shall be used with appropriate personal protective equipment, unless it can 
 application for product authorisation that risks to
 industrial or professional users can be reduced to an
 acceptable level by other means.
-3. Where relevant, measures shall be taken to prevent
-foraging bees from gaining access to treated nests
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -5218,16 +5182,18 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+3. Where relevant, measures shall be taken to prevent
+foraging bees from gaining access to treated nests
 by removing the combs or blocking the nest entrances.
 Benzoic acid
 
-77
+76
 
-IUPAC Name: Benzoic
-acid
+IUPAC Name:
+Benzoic acid
 EC No: 200-618-2
 CAS No: 65-85-0
 
@@ -5249,16 +5215,14 @@ Authorisations are subject to the following conditions:
 procedures and appropriate organizational measures
 shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
 2. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -5273,13 +5237,13 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 Benzoic acid
 
-IUPAC Name: Benzoic
-acid
+IUPAC Name:
+Benzoic acid
 EC No: 200-618-2
 CAS No: 65-85-0
 
@@ -5289,7 +5253,11 @@ CAS No: 65-85-0
 
 4
 
-78
+217
+
+77
+
+SR 817.023.21
 
 1 July 2015
 
@@ -5303,16 +5271,14 @@ Authorisations are subject to the following conditions:
 procedures and appropriate organizational measures
 shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
 2. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 3. Products containing benzoic acid shall not be
 incorporated in materials and articles in the sense of
-the ordinance of the FDHA of 23 Novembre
-2005224 intended to come into contact with food,
+the ordinance of the FDHA of 23 November
+2005217 intended to come into contact with food,
 unless specific limits on the migration of benzoic
 acid into food are established or it was determined
 pursuant to that ordinance that such limits are not
@@ -5320,7 +5286,7 @@ necessary.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -5329,16 +5295,13 @@ Identification numbers
 
 Bifenthrin
 
-IUPAC name: 2911 g/kg
-methylbiphenyl-3ylmethyl (1RS)-cis-3[(Z)-2-chloro- 3,3,3trifluoroprop-1- enyl]-2,2dimethylcyclopropanecarboxylate
+IUPAC name:
+911 g/kg
+2-methylbiphenyl-3ylmethyl (1RS)-cis-3[(Z)-2-chloro- 3,3,3trifluoroprop-1- enyl]-2,2dimethylcyclopropanecarboxylate
 EC No: n.a.
 CAS No: 82657-04-3
 
-224
-
-79
-
-SR 817.023.21
+78
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -5348,7 +5311,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 1 February 2013 31 January 2023 8
@@ -5379,6 +5342,101 @@ freshly treated timber shall be stored after treatment
 under shelter or on impermeable hardstanding, or
 both, to prevent direct losses to soil or water, and
 that any losses from the application of the product
+shall be collected for reuse or disposal.
+4. Products shall not be authorised for the in situ
+treatment of wood outdoors, or for treatment of
+wood that will be either continually exposed to the
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+weather or protected from the weather but subject
+to frequent wetting, unless data have been submitted demonstrating that the product will meet the
+requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
+Biphenyl-2-ol
+
+Ortho-phenylphenol
+EC No: 201-993-5
+CAS No: 90-43-7
+
+995 g/kg
+
+1 July 2017
+
+30 June 2027
+
+1
+
+Biphenyl-2-ol
+
+Ortho-phenylphenol
+EC No: 201-993-5
+CAS No: 90-43-7
+
+995 g/kg
+
+1 July 2017
+
+30 June 2027
+
+2
+
+Biphenyl-2-ol
+
+Ortho-phenylphenol
+EC No: 201-993-5
+CAS No: 90-43-7
+
+995 g/kg
+
+1 July 2017
+
+30 June 2027
+
+4
+
+79
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following condition: For professional users, safe
+operational procedures and appropriate organisational
+measures shall be established.
+Products shall be used with appropriate personal
+protective equipment where exposure cannot be reduced to an acceptable level by other means.
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
 
 813.12
 
@@ -5397,25 +5455,208 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-shall be collected for reuse or disposal.
-4. Products shall not be authorised for the in situ
-treatment of wood outdoors, or for treatment of
-wood that will be either continually exposed to the
-weather or protected from the weather but subject
-to frequent wetting, unless data have been submitted demonstrating that the product will meet the
-requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
-Boric acid
+1. For industrial or professional users, safe operational
+procedures and appropriate organisational measures
+shall be established. Products shall be used with
+appropriate personal protective equipment where
+exposure cannot be reduced to an acceptable level
+by other means.
+2. In view of the risks identified for the surface water,
+sediment and soil compartments, biocidal products
+shall not be authorised for large scale disinfection,
+unless it can be demonstrated that risks can be reduced to an acceptable level.
+3. For products that may lead to residues in food or
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+4. Products shall not be incorporated in materials and
+articles intended to come into contact in the sense
+of the ordinance of the FDHA of 23 November
+2005, unless the Commission has established specific limits on the migration of biphenyl-2-ol into
+food or it has been established pursuant to that
+Regulation that such limits are not necessary.
+Biphenyl-2-ol
 
 80
+
+Ortho-phenylphenol
+EC No: 201-993-5
+CAS No: 90-43-7
+
+995 g/kg
+
+1 July 2017
+
+30 June 2027
+
+6
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. For industrial or professional users, safe operational
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+procedures and appropriate organisational measures
+shall be established. Products shall be used with
+appropriate personal protective equipment where
+exposure cannot be reduced to an acceptable level
+by other means.
+2. In view of the risks identified for the aquatic
+compartment, biocidal products shall not be authorised for the preservation of washing and cleaning
+fluids and other detergents for professional use, unless it can be demonstrated that risks can be reduced to an acceptable level.
+Biphenyl-2-ol
+
+Ortho-phenylphenol
+EC No: 201-993-5
+CAS No: 90-43-7
+
+995 g/kg
+
+1 July 2017
+
+13
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following condition:
+For industrial or professional users, safe operational
+procedures and appropriate organisational measures
+shall be established. Products shall be used with
+appropriate personal protective equipment where
+exposure cannot be reduced to an acceptable level by
+other means.
+
+Boric acid
 
 Boric acid
 EC no.: 233-139-2
 CAS no.: 10043-35-3
 
 990 g/kg
+
+1 September 2011 31 August 2021 8
+
+When assessing an application for authorisation of a
+product in accordance with Articles 11 and 17 OBP,
+the assessment authorities shall assess, when relevant
+for the particular product, those populations that may
+be exposed to the product and those use or exposure
+scenarios that have not been representatively addressed
+in the EU level risk assessment.
+
+81
+
+30 June 2027
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+Before the notification authority grants the product
+authorisation, the assessment authorities shall assess
+the risks and subsequently ensure that appropriate
+measures are taken or specific conditions imposed in
+order to mitigate the identified risks.
+Product authorisation can only be granted where the
+application demonstrates that risks can be reduced to
+acceptable levels.
+Authorisation is subject to the following conditions:
+1. Products authorised for industrial and professional
+use must be used with appropriate personal protective equipment, unless it can be demonstrated in the
+application for product authorisation that risks to
+industrial or professional users can be reduced to an
+acceptable level by other means.
+2. In view of the risks identified for the soil and
+aquatic compartments, products shall not be authorised for the in situ treatment of wood outdoors or
+for wood that will be exposed to weathering, unless
+data is submitted to demonstrate that the product
+will meet the requirements of Articles 11 and 17
+OBP, if necessary by the application of appropriate
+risk mitigation measures. In particular, labels or
+safety-data sheets of products authorised for industrial use shall indicate that freshly treated timber
+must be stored after treatment under shelter or on
+impermeable hard standing to prevent direct losses
+to soil or water and that any losses must be collected for reuse or disposal.
+
+82
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Boric oxide
+
+Diboron trioxide
+EC no.: 215-125-8
+CAS no.: 1303-86-2
+
+975 g/kg
+
+83
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
 
 1 September 2011 31 August 2021 8
 
@@ -5440,27 +5681,6 @@ use must be used with appropriate personal protective equipment, unless it can b
 application for product authorisation that risks to
 industrial or professional users can be reduced to an
 acceptable level by other means.
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
 2. In view of the risks identified for the soil and
 aquatic compartments, products shall not be authorised for the in situ treatment of wood outdoors or
 for wood that will be exposed to weathering, unless
@@ -5469,39 +5689,6 @@ will meet the requirements of Articles 11 and 17
 OBP, if necessary by the application of appropriate
 risk mitigation measures. In particular, labels or
 safety-data sheets of products authorised for industrial use shall indicate that freshly treated timber
-must be stored after treatment under shelter or on
-impermeable hard standing to prevent direct losses
-to soil or water and that any losses must be collected for reuse or disposal.
-Boric oxide
-
-81
-
-Diboron trioxide
-EC no.: 215-125-8
-CAS no.: 1303-86-2
-
-975 g/kg
-
-1 September 2011 31 August 2021 8
-
-When assessing an application for authorisation of a
-product in accordance with Articles 11 and 17 OBP,
-the assessment authorities shall assess, when relevant
-for the particular product, those populations that may
-be exposed to the product and those use or exposure
-scenarios that have not been representatively addressed
-in the EU level risk assessment.
-Before the notification authority grants the product
-authorisation, the assessment authorities shall assess
-the risks and subsequently ensure that appropriate
-measures are taken or specific conditions imposed in
-order to mitigate the identified risks.
-Product authorisation can only be granted where the
-application demonstrates that risks can be reduced to
-acceptable levels.
-Authorisation is subject to the following conditions:
-1. Products authorised for industrial and professional
-use must be used with appropriate personal protec-
 
 813.12
 
@@ -5520,34 +5707,22 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-tive equipment, unless it can be demonstrated in the
-application for product authorisation that risks to
-industrial or professional users can be reduced to an
-acceptable level by other means.
-2. In view of the risks identified for the soil and
-aquatic compartments, products shall not be authorised for the in situ treatment of wood outdoors or
-for wood that will be exposed to weathering, unless
-data is submitted to demonstrate that the product
-will meet the requirements of Articles 11 and 17
-OBP, if necessary by the application of appropriate
-risk mitigation measures. In particular, labels or
-safety-data sheets of products authorised for industrial use shall indicate that freshly treated timber
 must be stored after treatment under shelter or on
 impermeable hard standing to prevent direct losses
 to soil or water and that any losses must be collected for reuse or disposal.
 Brodifacoum
-
-82
 
 3-[3-(4'-bromobiphenyl- 950 g/kg
 4-yl)-1,2,3,4-tetrahydro1-napthyl]-4hydroxycoumarin
 EC No: 259-980-5
 CAS No: 56073-10-0
 
-1 February 2012 31 January 2017 14
+1 February 2012 30 June 2018
+
+14
 
 Authorisation is subject to the following conditions:
 1. The nominal concentration of the active substance
@@ -5559,6 +5734,33 @@ appropriate, a dye.
 4. Primary as well as secondary exposure of humans,
 non-target animals and the environment are minimised, by considering and applying all appropriate
 and available risk mitigation measures. These include, amongst others, the restriction to professional use only, setting an upper limit to the package
+size and laying down obligations to use tamper resistant and secured bait boxes.
+
+Bromadiolone
+
+3-[3-(4’-Bromo[1,1’969 g/kg
+biphenyl]-4-yl)-3hydroxy-1-phenylpropyl]4-hydroxy-2H-1benzopyran-2-one
+EC no.: 249-205-9
+CAS no.: 28772-56-7
+
+1 July 2011
+
+14
+
+Authorisation is subject to the following conditions:
+1. The nominal concentration of the active substance
+in the products shall not exceed 50 mg/kg and only
+ready-for-use products shall be authorised.
+2. Products shall contain an aversive agent and, where
+appropriate, a dye.
+3. Products shall not be used as tracking powder.
+4. Primary as well as secondary exposure of humans,
+non-target animals and the environment are minimised, by considering and applying all appropriate
+and available risk mitigation measures. These include, amongst others, the restriction to profession-
+
+84
+
+30. Juni 2018
 
 813.12
 
@@ -5577,42 +5779,22 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+al use only, setting an upper limit to the package
 size and laying down obligations to use tamper resistant and secured bait boxes.
-Bromadiolone
-
-3-[3-(4’-Bromo[1,1’969 g/kg
-biphenyl]-4-yl)-3hydroxy-1-phenylpropyl]4-hydroxy-2H-1benzopyran-2-one
-EC no.: 249-205-9
-CAS no.: 28772-56-7
-
-1 July 2011
-
-30. Juni 2018
-
-14
-
-Authorisation is subject to the following conditions:
-1. The nominal concentration of the active substance
-in the products shall not exceed 50 mg/kg and only
-ready-for-use products shall be authorised.
-2. Products shall contain an aversive agent and, where
-appropriate, a dye.
-3. Products shall not be used as tracking powder.
-4. Primary as well as secondary exposure of humans,
-non-target animals and the environment are minimised, by considering and applying all appropriate
-and available risk mitigation measures. These include, amongst others, the restriction to professional use only, setting an upper limit to the package
-size and laying down obligations to use tamper resistant and secured bait boxes.
-
 Bromoacetic
 acid
+
+85
 
 IUPAC Name:
 2-bromo-ethanoic acid
 EC No: 201-175-8
 CAS No: 79-08-3
+
+946 g/kg
 
 1 July 2015
 
@@ -5630,11 +5812,20 @@ Authorisations are subject to the following condition:
 procedures and appropriate organisational measures
 shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
 2. For products that may lead to residues in food or
-feed, the need to set new or to amend existing max-
-
-83
-
-946 g/kg
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+3. Products containing bromoacetic acid shall not be
+incorporated in materials and articles in the sense of
+the ordinance of the FDHA of 23 November 2005
+intended to come into contact with food, unless
+specific limits on the migration of bromoacetic acid
+into food are established or it has been established
+pursuant to that ordinance that such limits are not
+necessary.
+Where a treated article has been treated with or intentionally incorporates bromoacetic acid, and where
+necessary due to the possibility of skin contact as well
 
 813.12
 
@@ -5653,58 +5844,15 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-imum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
-3. Products containing bromoacetic acid shall not be
-incorporated in materials and articles in the sense of
-the ordinance of the FDHA of 23 Novembre 2005
-intended to come into contact with food, unless
-specific limits on the migration of bromoacetic acid
-into food are established or it has been established
-pursuant to that ordinance that such limits are not
-necessary.
-Where a treated article has been treated with or intentionally incorporates bromoacetic acid, and where
-necessary due to the possibility of skin contact as well
 as the release of bromoacetic acid under normal conditions of use, the person responsible for placing the
 treated article on the market shall ensure that the label
 provides information on the risk of skin sensitisation,
 as well as the information referred to in the second
 subparagraph of Article 58(3) of Regulation (EU) No
-528/2012225.
-
-225
-
-84
-
-See footnote to Art. 1b para. 3.
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
+528/2012218.
 Carbon dioxide Carbon dioxide
 EC no.: 204-696-9
 CAS no.: 124-38-9
@@ -5727,104 +5875,28 @@ application demonstrates that risks can be reduced to
 acceptable levels.
 
 Carbon dioxide Carbon dioxide
-EC no: 204-696-9 CAS
-no: 124-38-9
+EC no: 204-696-9
+CAS no: 124-38-9
 
 999 mL/L
 
 1 June 2015
-
-15
 
 Specific provision for Switzerland: Biocidal products
 of product type 15 (avicides: products used for the
 control of birds, by means other than repulsion or
 attraction) are not to be authorised according to article
 4 OPB, except in order to be used for purposes of
-research and development and to deal with exceptional
-situations.
 
-Carbon dioxide Carbon dioxide
-EC no.: 204-696-9
-CAS no.: 124-38-9
-
-990 ml/l
-
-1 November 2012 31 October 2022 18
-
-When assessing an application for authorisation of a
-product in accordance with Articles 11 and 17 OBP,
-the assessment authorities shall assess, when relevant
-for the particular product, those uses or exposure
-scenarios and those risks to to human populations and
-environmental compartments that have not been
-representatively addressed in the EU level risk assessment.
-
-85
-
-31 May 2025
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-Before the notification authority grants the product
-authorisation, the assessment authorities shall assess
-the risks and subsequently ensure that appropriate
-measures are taken or specific conditions imposed in
-order to mitigate the identified risks.
-Authorisation is subject to the following conditions:
-1. Product shall only be sold to and used by professionals trained to use them.
-2. Appropriate measures to protect operators shall be
-taken to ensure minimum risk, including the availability of personal protective equipment if necessary.
-3. Appropriate measures shall be taken to protect
-bystanders, such as exclusion from the treatment
-area during fumigation.
-Chlorfenapyr
+218
 
 86
 
-IUPAC name: 4-bromo 940 g/kg
--2-(4-chlorophenyl)-1ethoxymethyl-5trifluoromethylpyrrole-3carbonitrile
-EC No: Not allocated
-CAS No: 122453-73-0
+See footnote to Art. 1b para. 3.
 
-1 May 2015
+31 May 2025
 
-30 April 2025
-
-8
-
-The Union level risk assessment did not address all
-potential uses and exposure scenarios. When assessing
-the application for authorisation of a product in accordance with Articles 11 and 17 OBP, the assessment
-authorities shall assess, where relevant for the particular product, those uses or exposure scenarios and those
-risks to human populations and to environmental
-compartments that have not been representatively
-addressed in the Union level risk assessment.
-Authorisation is subject to the following conditions:
-1. for industrial or professional users safe operational
-procedures shall be established, and products shall
-be used with appropriate personal protective
-equipment, unless it can be demonstrated in the application for product authorisation that risks can be
-reduced to an acceptable level by other means;
-2. products shall not be authorised for nonprofessional users, unless it can be demonstrated in
+15
 
 813.12
 
@@ -5843,9 +5915,89 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+research and development and to deal with exceptional
+situations.
+Carbon dioxide Carbon dioxide
+EC no.: 204-696-9
+CAS no.: 124-38-9
+
+Chlorfenapyr
+
+87
+
+990 ml/l
+
+IUPAC name: 4-bromo 940 g/kg
+-2-(4-chlorophenyl)-1ethoxymethyl-5trifluoromethylpyrrole-3carbonitrile
+EC No: Not allocated
+CAS No: 122453-73-0
+
+1 November 2012 31 October 2022 18
+
+When assessing an application for authorisation of a
+product in accordance with Articles 11 and 17 OBP,
+the assessment authorities shall assess, when relevant
+for the particular product, those uses or exposure
+scenarios and those risks to to human populations and
+environmental compartments that have not been
+representatively addressed in the EU level risk assessment.
+Before the notification authority grants the product
+authorisation, the assessment authorities shall assess
+the risks and subsequently ensure that appropriate
+measures are taken or specific conditions imposed in
+order to mitigate the identified risks.
+Authorisation is subject to the following conditions:
+1. Product shall only be sold to and used by professionals trained to use them.
+2. Appropriate measures to protect operators shall be
+taken to ensure minimum risk, including the availability of personal protective equipment if necessary.
+3. Appropriate measures shall be taken to protect
+bystanders, such as exclusion from the treatment
+area during fumigation.
+
+1 May 2015
+
+The Union level risk assessment did not address all
+potential uses and exposure scenarios. When assessing
+the application for authorisation of a product in accordance with Articles 11 and 17 OBP, the assessment
+authorities shall assess, where relevant for the particular product, those uses or exposure scenarios and those
+risks to human populations and to environmental
+
+30 April 2025
+
+8
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+compartments that have not been representatively
+addressed in the Union level risk assessment.
+Authorisation is subject to the following conditions:
+1. for industrial or professional users safe operational
+procedures shall be established, and products shall
+be used with appropriate personal protective
+equipment, unless it can be demonstrated in the application for product authorisation that risks can be
+reduced to an acceptable level by other means;
+2. products shall not be authorised for nonprofessional users, unless it can be demonstrated in
 the application for product authorisation that risks
 can be reduced to an acceptable level;
 3. labels and, where provided, safety data sheets of
@@ -5862,11 +6014,27 @@ wood that will be used outdoors, unless data is
 submitted to demonstrate that the product will meet
 the requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate mitigation
 measures.
+
+88
+
+813.12
+
+Biocidal Products Ordinance
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 Chlorophacinone Chlorophacinone
 EC No: 223-003-0
 CAS No: 3691-35-8
-
-87
 
 978 g/kg
 
@@ -5887,36 +6055,13 @@ be placed on the market for use by trained professionals.
 appropriate, a dye.
 4. Primary as well as secondary exposure of humans,
 non-target animals and the environment are minimised, by considering and applying all appropriate
-and available risk mitigation measures. These include, amongst others, the restriction to profession-
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-al use only, setting an upper limit to the package
+and available risk mitigation measures. These include, amongst others, the restriction to professional use only, setting an upper limit to the package
 size and laying down obligations to use tamper resistant and secured bait boxes.
+
 cis-tricos-9-ene cis-Tricos-9-ene; (Z)(Muscalure)
 Tricos-9-ene
 EC No: 248-505-7
 CAS No: 27519-02-4
-
-88
 
 801 g/kg
 
@@ -5939,31 +6084,22 @@ compartments that have not been representatively
 addressed in the Union level risk assessment.
 For products containing cis-tricos-9-ene that may lead
 to residues in food or feed, the assessment authorities
-shall verify the need to set new or to amend existing
-maximum residue levels (MRLs) according to the
-Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance of
-26 October 2011 (FsBO), and take any appropriate risk
-mitigation measures ensuring that the applicable MRLs
-are not exceeded.
+
+Common name
+
+89
+
+IUPAC211 name
+Identification numbers
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
 IUPAC211 name
 Identification numbers
-
-Clothianidin
-
-(E)-1-(2-Chloro-1,3950 g/kg
-thiazol-5-ylmethyl)-3methyl-2-nitroguanidine
-EC no.: 433-460-1
-CAS no.: 210880-92-5
-
-89
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -5973,8 +6109,22 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
+
+shall verify the need to set new or to amend existing
+maximum residue levels (MRLs) according to the XCO
+or FsBO, and take any appropriate risk mitigation
+measures ensuring that the applicable MRLs are not
+exceeded.
+Clothianidin
+
+90
+
+(E)-1-(2-Chloro-1,3950 g/kg
+thiazol-5-ylmethyl)-3methyl-2-nitroguanidine
+EC no.: 433-460-1
+CAS no.: 210880-92-5
 
 1 February 2010 31 January 2020 8
 
@@ -6002,38 +6152,38 @@ measures.
 2. Labels or safety-data sheets of products authorised
 for industrial use shall indicate that freshly treated
 timber must be stored after treatment on impermeable hard standing to prevent direct losses to soil and
-that any losses must be collected for reuse or disposal.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
 IUPAC211 name
 Identification numbers
 
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+that any losses must be collected for reuse or disposal.
 Clothianidin
+
+91
 
 (E)-1-(2-Chloro-1,393 % w/w
 thiazol-5-ylmethyl)-3methyl-2-nitroguanidine
 EC no.: 433-460-1
 CAS no.: 210880-92-5
 
-90
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
 1 October 2016
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
 
 30 September
 2026
@@ -6065,9 +6215,101 @@ housings others than for beef cattle, unless it can be
 demonstrated that risks to the environment can be
 reduced to an acceptable level.
 4. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO), shall be verified, and
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO, shall be verified, and any appropriate risk
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+C(M)IT/MIT
+(3:1)
+
+Reaction mass of 5chloro-2-methyl-2hisothiazol-3-one and 2methyl-2h-isothiazol-3one (3:1)
+EC No: n/a
+CAS No: 55965-84-9
+
+579 g/kg (theoretical 1 July 2017
+calculated dry
+weight).
+The active substance
+is manufactured as a
+technical concentrate
+(TK) with different
+solvents and stabilisers.
+
+30 June 2027
+
+2
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following condition:
+For professional users, safe operational procedures and
+appropriate organisational measures shall be established. Products shall be used with appropriate personal
+protective equipment where exposure cannot be reduced to an acceptable level by other means.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating
+C(M)IT/MIT (3:1) shall ensure that the label of that
+treated article provides the information listed in the
+second subparagraph of Article 58(3) of Regulation
+(EU) No 528/2012.
+
+C(M)IT/MIT
+(3:1)
+
+Reaction mass of 5chloro-2-methyl-2hisothiazol-3-one and 2methyl-2h-isothiazol-3one (3:1)
+EC No: n/a
+CAS No: 55965-84-9
+
+579 g/kg (theoretical 1 July 2017
+calculated dry
+weight).
+The active substance
+is manufactured as a
+technical concentrate
+(TK) with different
+solvents and stabilisers.
+
+30 June 2027
+
+4
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+
+92
 
 813.12
 
@@ -6086,18 +6328,405 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
-Copper hydrox- Copper (II) hydroxide
-ide
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+2. In view of the risks identified for professional
+users, biocidal products shall only be loaded by automated systems, unless it can be demonstrated that
+risks can be reduced to an acceptable level by other
+means.
+3. For products that may lead to residues in food or
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+4. Products shall not be incorporated in materials and
+articles in the sense of the ordinance of the FDHA
+of 23 November 2005 intended to come into contact
+with food, unless specific limits on the migration of
+C(M)IT/MIT (3:1) into food are established or it
+was determined pursuant to that ordinance that such
+limits are not necessary.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating
+C(M)IT/MIT (3:1) shall ensure that the label of that
+treated article provides the information listed in the
+second subparagraph of Article 58(3) of Regulation
+(EU) No 528/2012.
+
+93
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+C(M)IT/MIT
+(3:1)
+
+Reaction mass of 5chloro-2-methyl-2hisothiazol-3-one and 2methyl-2h-isothiazol-3one (3:1)
+EC No: n/a
+CAS No: 55965-84-9
+
+579 g/kg (theoreti- 1 July 2017
+cal calculated dry
+weight).
+The active substance
+is manufactured as a
+technical concentrate
+(TK) with different
+solvents and stabilisers.
+
+30 June 2027
+
+6
+
+94
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. For industrial or professional users, safe operational
+procedures and appropriate organisational measures
+shall be established. Products shall be used with
+appropriate personal protective equipment where
+exposure cannot be reduced to an acceptable level
+by other means.
+2. In view of the risks to the environment, biocidal
+products shall not be used to preserve pulp and paper processing fluids, unless it can be demonstrated
+that risks can be reduced to an acceptable level.
+The placing on the market of treated articles is subject
+to the following conditions:
+1. In view of the risks identified for human health,
+mixtures treated with or incorporating C(M)IT/MIT
+(3:1) and placed on the market for use by the general public shall not contain C(M)IT/MIT (3:1) at a
+concentration triggering classification as skin sensitiser, unless exposure can be avoided by other
+means than the wearing of personal protective
+equipment.
+2. In view of the risks identified for human health,
+liquid detergents treated with or incorporating
+C(M)IT/MIT (3:1) and placed on the market for use
+by professional users shall not contain C(M)IT/MIT
+(3:1) at a concentration triggering classification as
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+skin sensitiser, unless exposure can be avoided by
+other means than the wearing of personal protective
+equipment.
+3. In view of the risks identified for human health,
+mixtures treated with or incorporating C(M)IT/MIT
+(3:1), other than liquid detergents, and placed on
+the market for use by professional users shall not
+contain C(M)IT/MIT (3:1) at a concentration triggering classification as skin sensitiser, unless exposure can be avoided, including by the wearing of
+personal protective equipment.
+4. The person responsible for the placing on the
+market of a treated article treated with or incorporating C(M)IT/MIT (3:1) shall ensure that the label
+of that treated article provides the information listed
+in the second subparagraph of Article 58(3) of Regulation (EU) No 528/2012.
+C(M)IT/MIT
+(3:1)
+
+95
+
+Reaction mass of 5chloro-2-methyl-2hisothiazol-3-one and 2methyl-2h-isothiazol-3one (3:1)
+EC No: n/a
+CAS No: 55965-84-9
+
+579 g/kg (theoreti- 1 July 2017
+cal calculated dry
+weight).
+The active substance
+is manufactured as a
+technical concentrate
+(TK) with different
+solvents and stabilisers.
+
+30 June 2027
+
+11
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+2. In view of the risks identified for the environment,
+products shall not be authorised for the preservation
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+of photographic processing liquid, preservation of
+wood treatment solution and for the use in large
+open recirculating cooling systems unless it can be
+demonstrated that risks can be reduced to an acceptable level.
+3. In view of risks identified for the environment, and
+unless it can be demonstrated that risks can be reduced to an acceptable level, labels and, where provided, safety data sheet of products shall indicate
+that:
+(a) For uses in small open recirculating cooling systems, risk mitigation measures shall be in place
+to reduce the direct contamination of terrestrial
+compartment via air deposition.
+(b) For uses other than those specified under condition 2 release of waste water from the facilities
+shall be directed to a sewage treatment plant.
+The placing on the market of treated articles is subject
+to the following condition: The person responsible for
+the placing on the market of a treated article treated
+with or incorporating C(M)IT/MIT (3:1) shall ensure
+that the label of that treated article provides the information listed in the second subparagraph of Article
+58(3) of Regulation (EU) No 528/2012. 12
+C(M)IT/MIT
+(3:1)
+
+96
+
+Reaction mass of 5chloro-2-methyl-2hisothiazol-3-one and 2methyl-2h-isothiazol-3one (3:1)
+EC No: n/a
+CAS No: 55965-84-9
+
+579 g/kg (theoreti- 1 July 2017
+cal calculated dry
+weight).
+The active substance
+is manufactured as a
+technical concentrate
+(TK) with different
+solvents and stabilis-
+
+30 June 2027
+
+12
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+ers.
+
+97
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+1. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+2. In view of the risks identified for the environment,
+products shall not be authorised for use in off-shore
+installations, unless it can be demonstrated that
+risks can be reduced to an acceptable level.
+3. In view of the risks identified for human health,
+labels or safety data sheets of products authorised
+for off-shore installations shall indicate that drilling
+mud shall not contain C(M)IT/MIT (3:1) at a concentration triggering classification as skin sensitiser, unless safe operational procedures and appropriate organisational measures can be established for
+workers.
+4. In view of the risks identified for the environment,
+labels or safety data sheets of products authorised
+for use in paper mills shall indicate the need for an
+appropriate dilution of the industrial release from
+the facilities into the watercourse after mechanical/chemical treatment or after treatment in a sewage treatment plant, unless it can be demonstrated
+that risks can be reduced to an acceptable level by
+other means.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating
+C(M)IT/MIT (3:1) shall ensure that the label of that
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+treated article provides the information listed in the
+second subparagraph of Article 58(3) of Regulation
+(EU) No 528/2012.
+C(M)IT/MIT
+(3:1)
+
+98
+
+Reaction mass of 5chloro-2-methyl-2hisothiazol-3-one and 2methyl-2h-isothiazol-3one (3:1)
+EC No: n/a
+CAS No: 55965-84-9
+
+579 g/kg (theoretical 1 July 2017
+calculated dry
+weight).
+The active substance
+is manufactured as a
+technical concentrate
+(TK) with different
+solvents and stabilisers.
+
+30 June 2027
+
+13
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+2. In view of the risks identified for professional
+users, loading of the products into metalworking
+fluids shall be semi-automated or automated, unless
+it can be demonstrated that risks can be reduced to
+an acceptable level by other means.
+3. In view§ of the risks identified for professional
+users, labels and, where provided, safety data sheets
+shall indicate that the products shall not be used in
+metal working fluids at a concentration triggering
+classification as skin sensitiser, unless it can be
+demonstrated that risks can be reduced to an acceptable level by other means.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+a treated article treated with or incorporating
+C(M)IT/MIT (3:1) shall ensure that the label of that
+treated article provides the information listed in the
+second subparagraph of Article 58(3) of Regulation
+(EU) No 528/2012.
+Copper
+hydroxide
+
+99
+
+Copper (II) hydroxide
 EC No: 243-815-9
 CAS No: 20427-59-2
-
-91
 
 965 g/kg
 
@@ -6125,8 +6754,6 @@ risks to industrial users can be reduced to an acceptable level by other means.
 3. Labels and, where provided, safety data sheets of
 products authorised shall indicate that freshly treated timber shall be stored after treatment under shelter or on impermeable hard standing, or both, to
 prevent direct losses to soil or water, and that any
-losses from the application of the product shall be
-collected for reuse or disposal.
 
 813.12
 
@@ -6145,9 +6772,11 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+losses from the application of the product shall be
+collected for reuse or disposal.
 4. Products shall not be authorised for treatment of
 wood that will be used in outdoor constructions
 near or above water, unless data is submitted to
@@ -6156,7 +6785,7 @@ the application of appropriate mitigation measures.
 Copper (II)
 oxide
 
-92
+100
 
 Copper (II) oxide
 EC No: 215-269-1
@@ -6187,8 +6816,6 @@ prevent direct losses to soil or water, and that any
 losses from the application of the product shall be
 collected for reuse or disposal.
 3. Products shall not be authorised for treatment of
-wood that will be used in outdoor constructions
-near or above water or for the treatment of wood in
 
 813.12
 
@@ -6207,20 +6834,24 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+wood that will be used in outdoor constructions
+near or above water or for the treatment of wood in
 contact with fresh water, unless data is submitted to
 demonstrate that the product will meet the requirements of Articles 11 and 17 OBP, if necessary by
 the application of appropriate mitigation measures.
-Copper pyrithi- bis(1-hydroxy-1H950 g/kg
-one
+Copper
+pyrithione
+
+101
+
+bis(1-hydroxy-1H950 g/kg
 pyridine-2-thionato-O,S)
 copper
 EC No: 238-984-0
 CAS No: 14915-37-8
-
-93
 
 1 October 2016
 
@@ -6254,7 +6885,6 @@ minimise emissions to the environment, and that
 any losses or waste containing copper pyrithione
 shall be collected for reuse or disposal.
 5. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xe-
 
 813.12
 
@@ -6273,19 +6903,17 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-nobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO), shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO, shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 Copper sulphate IUPAC Name: copper
 pentahydrate
 sulphate pentahydrate
-EC No: 231-847-6226
+EC No: 231-847-6219
 CAS No: 7758-99-8
 
 999 g/kg
@@ -6326,15 +6954,15 @@ shall be authorised.
 2. Products shall contain an aversive agent and, where
 appropriate, a dye.
 3. Primary as well as secondary exposure of humans,
-non-target animals and the environment are mini-
+non-target animals and the environment are minimised, by considering and applying all appropriate
 
 Coumatetralyl
 EC no.: 227-424-0
 CAS no.: 5836-29-3
 
-226 Only copper sulphate pentahydrate should be considered under this EC number
+219 Only copper sulphate pentahydrate should be considered under this EC number
 
-94
+102
 
 813.12
 
@@ -6353,16 +6981,15 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-mised, by considering and applying all appropriate
 and available risk mitigation measures. These include, amongst others, the restriction to professional use only, setting an upper limit to the package
 size and laying down obligations to use secured bait
 boxes.
 Creosote
 
-95
+103
 
 Creosote
 EC No: 232-287-5
@@ -6398,6 +7025,7 @@ environmental compartments that have not been
 representatively addressed at the EU level risk assessment.
 Authorisation is subject to the following conditions:
 1. Creosote may only be used under the conditions
+mentioned in point 2 of the second column of entry
 
 813.12
 
@@ -6416,12 +7044,11 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-mentioned in point 2 of the second column of entry
 No 31 in Annex XVII to Regulation (EC) No
-1907/2006227
+1907/2006220
 2. Creosote shall not be used for the treatment of
 wood intended for those uses referred to in point 3
 of the second column of entry No 31 in Annex
@@ -6430,7 +7057,7 @@ XVII to Regulation (EC) No 1907/2006.
 to protect workers, including down-stream users,
 from exposure during treatment and handling of
 treated wood in compliance with Regulation (EC)
-No 1907/2006 and Directive 2004/37/EC228.
+No 1907/2006 and Directive 2004/37/EC221.
 4. Appropriate risk mitigation measures shall be taken
 to protect the soil and aquatic compartments. In
 particular, labels and, where provided, safety data
@@ -6439,14 +7066,29 @@ freshly treated timber must be stored after treatment
 under shelter or on impermeable hard standing, or
 both, to prevent direct losses to soil or water and
 that any losses must be collected for reuse or disposal.
+Cu-HDO
 
-227 See footnote to Art. 2 para. 2 let. a no. 3.
-228 Directive 2004/37/EC of the European Parliament and of the Council of 29 April 2004 on the protection of workers from the risks related to exposure to carcino-
+981 g/kg
+IUPAC Name:
+bis(N-cyclohexyldiazenium-dioxy)-copper
+EC no: N/A
+CAS no: 312600-89-8
+
+1 September 2015 31 August 2025 8
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+
+220 See footnote to Art. 2 para. 2 let. a no. 3.
+221 Directive 2004/37/EC of the European Parliament and of the Council of 29 April 2004 on the protection of workers from the risks related to exposure to carcino-
 
 gens or mutagens at work (Sixth individual Directive within the meaning of Article 16(1) of Council Directive 89/391/EEC) (codified version) OJ L 158,
 30.4.2004, p. 50–76
 
-96
+104
 
 813.12
 
@@ -6457,16 +7099,6 @@ Common name
 IUPAC211 name
 Identification numbers
 
-Cu-HDO
-
-IUPAC Name:
-981 g/kg
-bis(N-cyclohexyldiazenium-dioxy)-copper
-EC no: N/A
-CAS no: 312600-89-8
-
-97
-
 Minimum purity of the Date of inclusion
 active substance in the
 biocidal product as placed
@@ -6475,16 +7107,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-1 September 2015 31 August 2025 8
-
-The product assessment shall pay particular attention to
-the exposures, the risks and the efficacy linked to any
-uses covered by an application for authorisation, but
-not addressed in the Union level risk assessment of the
-active substance.
 Authorisation is subject to the following conditions:
 1. For industrial users, safe operational procedures
 and appropriate organisational measures shall be
@@ -6503,17 +7128,9 @@ after treatment under shelter or on impermeable
 hard standing, or both, to prevent direct losses to
 soil or water, and that any losses from the application of the product shall be collected for reuse or
 disposal.
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
 Cypermethrin
+
+105
 
 Cypermethrin
 920 g/kg
@@ -6523,20 +7140,7 @@ IUPAC Name:
 EC No: 257-842-9
 CAS No: 52315-07-8
 
-98
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
 1 June 2015
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
 
 31 May 2025
 
@@ -6552,6 +7156,27 @@ Authorisations are subject to the following conditions:
 procedures and appropriate organisational measures
 shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
 2. Appropriate risk mitigation measures shall be taken
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 to protect the soil and aquatic compartments. In
 particular:
 a. Labels and, where provided, safety data sheets
@@ -6567,6 +7192,15 @@ submitted to demonstrate that the product will
 not present unacceptable risks, if necessary by
 the application of appropriate mitigation
 measures.
+c. Products shall not be authorised for treatment of
+outdoor constructions near or above water, or
+for treatment of wood that will be used for outdoor constructions near or above water, unless
+data is submitted to demonstrate that the product
+will not present unacceptable risks, if necessary
+by the application of appropriate mitigation
+measures.
+
+106
 
 813.12
 
@@ -6577,29 +7211,7 @@ Common name
 IUPAC211 name
 Identification numbers
 
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-c. Products shall not be authorised for treatment of
-outdoor constructions near or above water, or
-for treatment of wood that will be used for outdoor constructions near or above water, unless
-data is submitted to demonstrate that the product
-will not present unacceptable risks, if necessary
-by the application of appropriate mitigation
-measures.
 Cyproconazole
-
-229
-
-99
 
 IUPAC Name:
 940 g/kg
@@ -6619,9 +7231,31 @@ Diastereomer A: enantiomeric pair, where the 2hydroxy group and the 3hydrogen ar
 the same side (2S, 3S and
 2R, 3R).
 Diastereomer B: enantiomeric pair, where the 2hydroxy group and 3hydrogen are located on
+opposite sides (2R, 3S
+and 2S, 3R).
+Technical cyproconazole
+is ca 1:1 mixture of the
+two diasteriomers, each of
+which is exactly a 1:1
+mixture of the enantiomers.
+
+222
+
+107
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
 
 Cyproconazole is considered a candidate for substitution in accordance with Article 10(1)(a) and (d) of
-Regulation (EU) No 528/2012229.
+Regulation (EU) No 528/2012222.
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
 uses covered by an application for authorisation, but
@@ -6637,7 +7271,13 @@ equipment.
 2. Products shall not be authorised for industrial use
 by double vacuum impregnation, unless data is
 submitted to demonstrate that the product will not
-present unacceptable risks, if necessary by the ap-
+present unacceptable risks, if necessary by the application of appropriate mitigation measures.
+3. Appropriate risk mitigation measures shall be taken
+to protect the soil and aquatic compartments. In
+particular:
+a. Labels and, where provided, safety data sheets
+of products authorised shall indicate that industrial application shall be conducted within a
+contained area or on impermeable hard standing
 
 Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May 2012 concerning the making available on the market and use of
 biocidal products, OJ L 167 of 27 June 2012, p. 1.
@@ -6659,33 +7299,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-opposite sides (2R, 3S
-and 2S, 3R).
-Technical cyproconazole
-is ca 1:1 mixture of the
-two diasteriomers, each of
-which is exactly a 1:1
-mixture of the enantiomers.
-
-Dazomet
-
-100
-
-Tetrahydro-3,5-dimethyl- 960 g/kg
-1,3,5-thiadiazine-2-thione
-EC No: 208-576-7
-CAS No: 533-74-4
-
-plication of appropriate mitigation measures.
-3. Appropriate risk mitigation measures shall be taken
-to protect the soil and aquatic compartments. In
-particular:
-a. Labels and, where provided, safety data sheets
-of products authorised shall indicate that industrial application shall be conducted within a
-contained area or on impermeable hard standing
 with bunding, that freshly treated timber shall
 be stored after treatment under shelter or on impermeable hard standing, or both, to prevent direct losses to soil or water, and that any losses
 from the application of the product shall be collected for reuse or disposal.
@@ -6697,6 +7313,15 @@ submitted to demonstrate that the product will
 not present unacceptable risks, if necessary by
 the application of appropriate mitigation
 measures.
+Dazomet
+
+108
+
+Tetrahydro-3,5-dimethyl- 960 g/kg
+1,3,5-thiadiazine-2-thione
+EC No: 208-576-7
+CAS No: 533-74-4
+
 1 August 2012
 
 31 July 2022
@@ -6710,7 +7335,12 @@ for the particular product, those uses or exposure
 scenarios and those risks to compartments and populations that have not been representatively addressed in
 the EU level risk assessment. In particular, where
 relevant, the assessment authorities shall assess any
-other use than professional use outdoors for the reme-
+other use than professional use outdoors for the remedial treatment of wooden poles by insertion of granules.
+Authorisation is subject to the following condition:
+Products authorised for industrial and/or professional
+use shall be used with appropriate personal protective
+equipment, unless it can be demonstrated in the application for product authorisation that risks to industrial
+and/or professional users can be reduced to an accepta-
 
 813.12
 
@@ -6729,22 +7359,17 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-dial treatment of wooden poles by insertion of granules.
-Authorisation is subject to the following condition:
-Products authorised for industrial and/or professional
-use shall be used with appropriate personal protective
-equipment, unless it can be demonstrated in the application for product authorisation that risks to industrial
-and/or professional users can be reduced to an acceptable level by others means.
+ble level by others means.
 DDACarbonate Reaction mass of N,NDidecyl-N,Ndimethylammonium
 Carbonate and N,NDidecyl-N,Ndimethylammonium
 Bicarbonate
 EC No: 451-900-9
 CAS No: 894406-76-9
 
-101
+109
 
 Dry weight:
 740 g/kg
@@ -6770,6 +7395,13 @@ application shall be conducted within a contained
 area or on impermeable hard standing with
 bunding, that freshly treated timber shall be stored
 after treatment under shelter or on impermeable
+hard standing, or both, to prevent direct losses to
+soil or water, and that any losses from the application of the product shall be collected for reuse or
+disposal;
+3. products shall not be authorised for treatment of
+wood that will be in contact with fresh water or
+used for outdoor constructions near or above water,
+or for treatment by dipping of wood that will be
 
 813.12
 
@@ -6788,26 +7420,18 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-hard standing, or both, to prevent direct losses to
-soil or water, and that any losses from the application of the product shall be collected for reuse or
-disposal;
-3. products shall not be authorised for treatment of
-wood that will be in contact with fresh water or
-used for outdoor constructions near or above water,
-or for treatment by dipping of wood that will be
 continually exposed to the weather or subject to
 frequent wetting, unless data is submitted to
 demonstrate that the product will meet the requirements of Articles 11 and 17 OBP, if necessary by
 the application of appropriate mitigation measures.
 Decanoic acid
 
-102
+110
 
 IUPAC Name:
-
 n-Decanoic acid
 EC No: 206-376-4
 CAS No: 334-48-5
@@ -6829,8 +7453,17 @@ shall be used with appropriate personal protective
 equipment.
 For products that may lead to residues in food or feed,
 the need to set new or to amend existing maximum
-residue levels (MRLs) according to the Xenobiotic
-Substances and Components Ordinance of 26 June
+residue levels (MRLs) according to the XCO or FsBO
+shall be verified, and any appropriate risk mitigation
+measures shall be taken to ensure that the applicable
+MRLs are not exceeded.
+Biocidal products containing decanoic acid shall not be
+incorporated in materials and articles intended to come
+into contact with food in the sense of the ordinance of
+the FDHA of 23 November 2005 unless the FDHA has
+established specific limits on the migration of decanoic
+acid into food or it has been established pursuant to
+that Regulation that such limits are not necessary.
 
 813.12
 
@@ -6846,41 +7479,12 @@ active substance in the
 biocidal product as placed
 on the market212
 
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-1995230 (XCO) or Feedstuffs Book Ordinance of 26
-October 2011231 (FsBO) shall be verified, and any
-appropriate risk mitigation measures shall be taken to
-ensure that the applicable MRLs are not exceeded.
-Biocidal products containing decanoic acid shall not be
-incorporated in materials and articles intended to come
-into contact with food in the sense of the ordinance of
-the FDHA of 23 Novembre 2005232 unless the FDHA
-has established specific limits on the migration of
-decanoic acid into food or it has been established
-pursuant to that Regulation that such limits are not
-necessary.
 Decanoic acid
 
-230
-231
-232
-
-103
-
 IUPAC Name:
-
 n-Decanoic acid
 EC No: 206-376-4
 CAS No: 334-48-5
-
-SR 817.021.23
-SR 916.307.1
-SR 817.023.21
 
 985 g/kg
 
@@ -6900,6 +7504,58 @@ human health can be reduced to acceptable levels by
 other means.
 For products that may lead to residues in food or feed,
 the need to set new or to amend existing maximum
+residue levels (MRLs) according to the XCO or FsBO
+shall be verified, and any appropriate risk mitigation
+measures shall be taken to ensure that the applicable
+MRLs are not exceeded.
+
+Decanoic acid
+
+IUPAC Name:
+n-Decanoic acid
+EC No: 206-376-4
+CAS No: 334-48-5
+
+985 g/kg
+
+1 September 2015 31 August 2025 19
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+
+Deltamethrin
+
+(S)-α-cyano-3985 g/kg
+phenoxybenzyl (1R,3R)3-(2,2-dibromovinyl)-2,2dimethylcyclopropane
+carboxylate
+CAS-No: 52918-63-5
+EC No: 258-256-6
+
+1 October 2013
+
+When assessing an application for authorisation of a
+product in accordance with Articles 11 and 17 OBP,
+the assessment authorities shall assess, when relevant
+for the particular product, those uses or exposure
+scenarios and those risks to human populations and
+environmental compartments that have not been
+representatively addressed in the EU level risk assess-
+
+111
+
+Expiry date of
+inclusion
+
+30 September
+2023
+
+Product Specific provisions213
+type
+
+18
 
 813.12
 
@@ -6918,79 +7574,23 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-residue levels (MRLs) according to the Xenobiotic
-Substances and Components Ordinance of 26 June
-1995 (XCO) or Feedstuffs Book Ordinance of 26
-October 2011 (FsBO) shall be verified, and any appropriate risk mitigation measures shall be taken to ensure
-that the applicable MRLs are not exceeded.
-Decanoic acid
-
-IUPAC Name:
-
-Deltamethrin
-
-(S)-α-cyano-3985 g/kg
-phenoxybenzyl (1R,3R)3-(2,2-dibromovinyl)-2,2dimethylcyclopropane
-carboxylate
-
-n-Decanoic acid
-EC No: 206-376-4
-CAS No: 334-48-5
-
-CAS-No: 52918-63-5
-EC No: 258-256-6
-
-104
-
-985 g/kg
-
-1 September 2015 31 August 2025 19
-
-The product assessment shall pay particular attention to
-the exposures, the risks and the efficacy linked to any
-uses covered by an application for authorisation, but
-not addressed in the Union level risk assessment of the
-active substance.
-
-1 October 2013
-
-When assessing an application for authorisation of a
-product in accordance with Articles 11 and 17 OBP,
-the assessment authorities shall assess, when relevant
-for the particular product, those uses or exposure
-scenarios and those risks to human populations and
-environmental compartments that have not been
-representatively addressed in the EU level risk assessment.
+ment.
 Products shall not be authorised for indoor treatments
 resulting in sewage treatment plant emissions of the
 scale for which the EU level risk assessment showed
 unacceptable risks, unless data are submitted demonstrating that the product will meet the requirements of
 Articles 11 and 17 OBP, if necessary by the application
 of appropriate risk mitigation measures
-
-30 September
-2023
-
-18
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
 Dichlofluanid
 
-N-(Dichlorofluoromethyl- > 96% w/w
-thio)-N’,N’-dimethyl-Nphenylsulfamide
+N-(Dichlorofluoromethylthio)-N’,N’dimethyl-Nphenylsulfamide
 EC no.: 214-118-7
 CAS no.: 1085-98-9
+
+> 96% w/w
 
 1 March 2009
 
@@ -7015,6 +7615,9 @@ Chloride
 EC No: 230-525-2
 CAS No: 7173-51-5
 
+Dry weight: 870
+g/kg
+
 1 February 2015 31 January 2025 8
 
 The Union level risk assessment did not address all
@@ -7024,33 +7627,13 @@ and exposure of food or feed, were excluded. When
 assessing the application for authorisation of a product
 in accordance with Articles 11 and 17 OBP, the assessment authorities shall assess, where relevant for the
 particular product, those uses or exposure scenarios
-and those risks to human populations and to environmental compartments that have not been representatively addressed in the Union level risk assessment.
-Authorisation is subject to the following conditions:
-1. For industrial or professional users safe operational
-procedures shall be established, and products shall
-be used with appropriate personal protective
-equipment, unless it can be demonstrated in the application for product authorisation that risks can be
-reduced to an acceptable level by other means.
+and those risks to human populations and to environmental compartments that have not been representa-
 
-105
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Dry weight: 870
-g/kg
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
+112
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -7065,9 +7648,16 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+tively addressed in the Union level risk assessment.
+Authorisation is subject to the following conditions:
+1. For industrial or professional users safe operational
+procedures shall be established, and products shall
+be used with appropriate personal protective
+equipment, unless it can be demonstrated in the application for product authorisation that risks can be
+reduced to an acceptable level by other means.
 2. Products shall not be used for treatment of wood
 with which children may enter in direct contact, unless it can be demonstrated in the application for
 product authorisation that risks can be reduced to an
@@ -7088,35 +7678,12 @@ continually exposed to the weather or subject to
 frequent wetting, unless data is submitted to
 demonstrate that the product will meet the requirements of Articles 11 and 17 OBP, if necessary by
 the application of appropriate mitigation measures.
-Difenacoum
 
-106
-
-3-(3-biphenyl-4-yl1,2,3,4-tetrahydro-1naphthyl)-4hydroxycoumarin
-EC no.: 259-978-4
-CAS no.: 56073-07-5
-
-960 g/kg
-
-1 April 2010
-
-30 June 2018
-
-14
-
-Authorisation is subject to the following conditions:
-1. The nominal concentration of the active substance
-in the products shall not exceed 75 mg/kg and only
-ready-for-use products shall be authorised.
-2. Products shall contain an aversive agent and, where
-appropriate, a dye.
-3. Products shall not be used as tracking powder.
-4. Primary as well as secondary exposure of humans,
-non-target animals and the environment are minimised, by considering and applying all appropriate
+113
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -7131,15 +7698,37 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+Difenacoum
+
+3-(3-biphenyl-4-yl1,2,3,4-tetrahydro-1naphthyl)-4hydroxycoumarin
+EC no.: 259-978-4
+CAS no.: 56073-07-5
+
+960 g/kg
+
+30 June 2018
+
+14
+
+Authorisation is subject to the following conditions:
+1. The nominal concentration of the active substance
+in the products shall not exceed 75 mg/kg and only
+ready-for-use products shall be authorised.
+2. Products shall contain an aversive agent and, where
+appropriate, a dye.
+3. Products shall not be used as tracking powder.
+4. Primary as well as secondary exposure of humans,
+non-target animals and the environment are minimised, by considering and applying all appropriate
 and available risk mitigation measures. These include, amongst others, the restriction to professional use only, setting an upper limit to the package
 size and laying down obligations to use tamper resistant and secured bait boxes.
+
 Difethialone
 
-3-[3-(4’976 g/kg
-bromo[1,1’biphenyl]-4yl)-1,2,3,4tetrahydronaphth-1-yl]-4hydroxy-2H-1benzothiopyran-2-one
+3-[3-(4’-bromo976 g/kg
+[1,1’biphenyl]-4-yl)1,2,3,4-tetrahydronaphth1-yl]-4-hydroxy-2H-1benzothiopyran-2-one
 EC no.: n/a
 CAS no.: 104653-34-1
 
@@ -7160,12 +7749,38 @@ and available risk mitigation measures. These include, amongst others, the restr
 size and laying down obligations to use secured bait
 boxes.
 
+114
+
+1 April 2010
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
 Diflubenzuron
 
 1-(4-chlorophenyl)-3960 g/kg
 (2,6-difluorobenzoyl)urea
 EC No: 252-529-3
 CAS No: 35367-38-5
+
+115
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
 
 1 February 2015 31 January 2025 18
 
@@ -7178,40 +7793,15 @@ for the particular product, those uses or exposure
 scenarios and those risks to human populations and to
 environmental compartments that have not been
 representatively addressed in the Union level risk
-
-107
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
 assessment.
 For products containing diflubenzuron that may lead to
 residues in food or feed, the assessment authorities
 shall verify the need to set new or to amend existing
-maximum residue levels (MRLs) according to the
-Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance of
-26 October 2011 (FsBO), with special consideration to
-the in vivo genotoxic metabolite PCA, and take any
-appropriate risk mitigation measures ensuring that the
-applicable MRLs are not exceeded.
+maximum residue levels (MRLs) according to the XCO
+or FsBO, with special consideration to the in vivo
+genotoxic metabolite PCA, and take any appropriate
+risk mitigation measures ensuring that the applicable
+MRLs are not exceeded.
 The assessment authorities shall ensure that authorisations are subject to the following conditions unless it
 can be demonstrated in the application for product
 authorisation that the risks can be reduced to an acceptable level:
@@ -7222,43 +7812,30 @@ that products shall only be used on dry manure, and
 that the manure must undergo complete aerobic
 composting by professionals prior to application on
 arable land.
-3. Products shall not be used in water systems.
-
-108
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
 IUPAC211 name
 Identification numbers
 
-Dinotefuran
-
-(RS)-1-methyl-2-nitro-3- 991 g/kg
-(tetrahydro-3furylmethyl)guanidine
-EC No: Not available
-CAS No: 165252-70-0
-
-Disodium ocDisodium octaborate
-taborate tetrahy- tetrahydrate
-drate
-EC no.: 234-541-0
-CAS no.: 12280-03-4
-
-233
-
-109
-
-See footnote to Art. 1b para. 3.
-
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
+
+Dinotefuran
+
+(RS)-1-methyl-2-nitro-3- 991 g/kg
+(tetrahydro-3-furylmethyl)guanidine
+EC No: Not available
+CAS No: 165252-70-0
+
+1 June 2015
 
 31 May 2022
 
@@ -7266,7 +7843,7 @@ type
 
 Dinotefuran is considered a candidate for substitution
 in accordance with Article 10(1)(d) of Regulation (EU)
-No 528/2012.233
+No 528/2012.223
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
 uses covered by an application for authorisation, but
@@ -7280,6 +7857,15 @@ exposure cannot be reduced to an acceptable level by
 other means, products shall be used with appropriate
 personal protective equipment.
 
+Disodium
+octaborate
+tetrahydrate
+
+Disodium octaborate
+tetrahydrate
+EC no.: 234-541-0
+CAS no.: 12280-03-4
+
 1 September 2011 31 August 2021 8
 
 When assessing an application for authorisation of a
@@ -7293,78 +7879,21 @@ Before the notification authority grants the product
 authorisation, the assessment authorities shall assess
 the risks and subsequently ensure that appropriate
 measures are taken or specific conditions imposed in
-order to mitigate the identified risks.
 
 Minimum purity of the Date of inclusion
 active substance in the
 biocidal product as placed
 on the market212
+
+3. Products shall not be used in water systems.
+
+223
+
+116
+
+See footnote to Art. 1b para. 3.
 
 975 g/kg
-
-1 June 2015
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-Product authorisation can only be granted where the
-application demonstrates that risks can be reduced to
-acceptable levels.
-Authorisation is subject to the following conditions:
-1. Products authorised for industrial and professional
-use must be used with appropriate personal protective equipment, unless it can be demonstrated in the
-application for product authorisation that risks to
-industrial or professional users can be reduced to an
-acceptable level by other means.
-2. In view of the risks identified for the soil and
-aquatic compartments, products shall not be authorised for the in situ treatment of wood outdoors or
-for wood that will be exposed to weathering, unless
-data is submitted to demonstrate that the product
-will meet the requirements of Articles 11 and 17
-OBP, if necessary by the application of appropriate
-risk mitigation measures. In particular, labels or
-safety-data sheets of products authorised for industrial use shall indicate that freshly treated timber
-must be stored after treatment under shelter or on
-impermeable hard standing to prevent direct losses
-to soil or water and that any losses must be collected for reuse or disposal.
-Disodium tetra- Disodium tetraborate
-990 g/kg
-borate
-EC no.: 215-540-4
-CAS no. (anhydrous):
-1330-43-4
-CAS no. (pentahydrate):
-12267-73-1
-CAS no. (decahydrate):
-
-110
-
-1 September 2011 31 August 2021 8
-
-When assessing an application for authorisation of a
-product in accordance with Articles 11 and 17 OBP,
-the assessment authorities shall assess, when relevant
-for the particular product, those populations that may
-be exposed to the product and those use or exposure
-scenarios that have not been representatively addressed
-in the EU level risk assessment.
 
 813.12
 
@@ -7375,9 +7904,74 @@ Common name
 IUPAC211 name
 Identification numbers
 
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+order to mitigate the identified risks.
+Product authorisation can only be granted where the
+application demonstrates that risks can be reduced to
+acceptable levels.
+Authorisation is subject to the following conditions:
+1. Products authorised for industrial and professional
+use must be used with appropriate personal protective equipment, unless it can be demonstrated in the
+application for product authorisation that risks to
+industrial or professional users can be reduced to an
+acceptable level by other means.
+2. In view of the risks identified for the soil and
+aquatic compartments, products shall not be authorised for the in situ treatment of wood outdoors or
+for wood that will be exposed to weathering, unless
+data is submitted to demonstrate that the product
+will meet the requirements of Articles 11 and 17
+OBP, if necessary by the application of appropriate
+risk mitigation measures. In particular, labels or
+safety-data sheets of products authorised for industrial use shall indicate that freshly treated timber
+must be stored after treatment under shelter or on
+impermeable hard standing to prevent direct losses
+to soil or water and that any losses must be collected for reuse or disposal.
+Disodium
+tetraborate
+
+117
+
+Disodium tetraborate
+990 g/kg
+EC no.: 215-540-4
+CAS no. (anhydrous):
+1330-43-4
+CAS no. (pentahydrate):
+12267-73-1
+CAS no. (decahydrate):
+
+1 September 2011 31 August 2021 8
+
+When assessing an application for authorisation of a
+product in accordance with Articles 11 and 17 OBP,
+the assessment authorities shall assess, when relevant
+for the particular product, those populations that may
+be exposed to the product and those use or exposure
+scenarios that have not been representatively addressed
+in the EU level risk assessment.
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
 1303-96-4
 
-111
+118
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -7387,7 +7981,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 Before the notification authority grants the product
@@ -7418,7 +8012,7 @@ to soil or water and that any losses must be collected for reuse or disposal.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -7430,15 +8024,10 @@ active substance in the
 biocidal product as placed
 on the market212
 
-Expiry date of
-inclusion
+Ethylbutylacetylaminopropionate
 
-Product Specific provisions 213
-type
-
-Ethyl butylaIUPAC Name:
-cetylaminopropi- 3-(N-acetyl-Nonate
-butyl)aminopropionic
+IUPAC Name:
+3-(N-acetyl-Nbutyl)aminopropionic
 acid ethyl ester
 EC no: 257-835-0
 CAS no: 52304-36-6
@@ -7460,6 +8049,10 @@ instructions on the amount and the frequency with
 which the product may be applied to human skin.
 
 Etofenprox
+
+3-phenoxybenzyl-2-(4ethoxyphenyl)-2methylpropylether
+EC no.: 407-980-2
+CAS no.: 80844-07-1
 
 970 g/kg
 
@@ -7483,15 +8076,17 @@ cannot be used year round unless dermal absorption
 data is provided to demonstrate that there are no
 unacceptable risks from chronic exposure.
 
-112
+119
 
-3-phenoxybenzyl-2-(4ethoxyphenyl)-2methylpropylether
-EC no.: 407-980-2
-CAS no.: 80844-07-1
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -7506,7 +8101,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 2. Products intended for industrial use must be used
@@ -7537,12 +8132,10 @@ Authorisations are subject to the following conditions:
 procedures and appropriate organizational measures
 shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
 2. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 
 Fenoxycarb
 
@@ -7560,14 +8153,16 @@ product in accordance with Articles 11 and 17 OBP,
 the assessment authorities shall assess, where relevant
 for the particular product, those uses or exposure
 scenarios and those risks to human populations and
+environmental compartments that have not been
+representatively addressed in the EU level risk assessment.
 
-113
+120
 
 30 June 2025
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -7582,11 +8177,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-environmental compartments that have not been
-representatively addressed in the EU level risk assessment.
 Authorisation is subject to the following conditions:
 1. Appropriate risk mitigation measures shall be taken
 to protect the soil and aquatic compartments. In
@@ -7606,7 +8199,7 @@ Fenpropimorph (+/-)-cis-4-[3-(p-tertbutylphenyl)-2methylpropyl]-2,6dimethylmorph
 EC no.: 266-719-9
 CAS no.: 67564-91-4
 
-114
+121
 
 930 g/kg
 
@@ -7628,10 +8221,13 @@ authorisation, the assessment authorities shall assess
 the risks and subsequently ensure that appropriate
 measures are taken or specific conditions imposed in
 order to mitigate the identified risks.
+Product authorisation can only be granted where the
+application demonstrates that risks can be reduced to
+acceptable levels.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -7646,12 +8242,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-Product authorisation can only be granted where the
-application demonstrates that risks can be reduced to
-acceptable levels.
 Authorisation is subject to the following conditions:
 1. In view of the assumptions made during the risk
 assessment, products authorised for industrial use
@@ -7668,12 +8261,12 @@ standing to prevent direct losses to soil or water and
 that any losses must be collected for reuse or disposal.
 Fipronil
 
-115
+122
 
 (±)-5-amino-1-(2,6950 g/kg
-dichloro-α,α,α,- trifluorop-tolyl)-4- trifluoromethylsulfinylpyrazole-3carbonitrile (1:1) EC No:
-424-610-5 CAS No:
-120068-37-3
+dichloro-α,α,α,- trifluorop-tolyl)-4- trifluoromethylsulfinylpyrazole-3carbonitrile (1:1)
+EC No: 424-610-5
+CAS No: 120068-37-3
 
 1 October 2013
 
@@ -7695,7 +8288,7 @@ level risk assessment
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -7710,7 +8303,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 Flocoumafen
@@ -7721,8 +8314,7 @@ CAS No 90035-08-8
 
 955 g/kg
 
-30 September
-2016
+30 June 2018
 
 14
 
@@ -7761,9 +8353,77 @@ intended for indoor use.
 2. For products authorised for industrial or professional use safe operational procedures shall be established, and products shall be used with appropriate
 personal protective equipment unless it can be
 
-116
+123
 
 1 October 2011
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+demonstrated in the application for product authorisation that risks to industrial or professional users
+can be reduced to an acceptable level by other
+means.
+3. Appropriate risk mitigation measures shall be taken
+to protect the soil and aquatic compartments. In
+particular, labels and, where provided, safety data
+sheets of authorised products shall indicate that
+freshly treated timber shall be stored after treatment
+under shelter or on impermeable hard standing, or
+both, to prevent direct losses to soil or water, and
+that any losses from the application of the product
+shall be collected for reuse or disposal.
+Folpet
+
+124
+
+N-(trichloromethylthio)
+phthalimide
+EC No: 205-088-6
+CAS No: 133-07-3
+
+940 g/kg
+
+1 January 2016
+
+31 December
+2025
+
+6
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union-level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. For industrial users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+2. In view of the risks to the soil compartment, labels
+and, where provided, safety data sheets of products
+shall indicate that measures shall be taken to protect
+the soil during the outdoor application of the preserved mixtures to prevent losses and minimise
+emissions to the environment, unless it can be
 
 813.12
 
@@ -7782,31 +8442,27 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-demonstrated in the application for product authorisation that risks to industrial or professional users
-can be reduced to an acceptable level by other
-means.
-3. Appropriate risk mitigation measures shall be taken
-to protect the soil and aquatic compartments. In
-particular, labels and, where provided, safety data
-sheets of authorised products shall indicate that
-freshly treated timber shall be stored after treatment
-under shelter or on impermeable hard standing, or
-both, to prevent direct losses to soil or water, and
-that any losses from the application of the product
-shall be collected for reuse or disposal.
+demonstrated that risks can be reduced to an acceptable level by other means.
+3. In view of the risks to the soil compartment, products shall not be authorised for preservation of mixtures to be applied outdoor by spraying, unless it
+can be demonstrated that risks can be reduced to an
+acceptable level.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating folpet
+shall ensure that the label of that treated article provides the information listed in the second subparagraph
+of Article 58(3) of Regulation (EU) No 528/2012.
 Folpet
 
-117
+125
 
-N-(trichloromethylthio)
+N-(trichloromethylthio)- 940 g/kg
 phthalimide
 EC n°: 205-088-6
 CAS n°: 133-07-3
-
-940 g/kg
 
 1 October 2016
 
@@ -7832,7 +8488,6 @@ and, where provided, safety data sheets of products
 shall indicate that measures shall be taken to protect
 the soil during the outdoor application by brushing
 of the preserved mixtures to prevent losses and
-minimise emissions to the environment, unless it
 
 813.12
 
@@ -7851,9 +8506,10 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+minimise emissions to the environment, unless it
 can be demonstrated that risks can be reduced to an
 acceptable level by other means.
 3. In view of the risks to the soil compartment, products shall not be authorised for preservation of mixtures to be applied outdoor by spraying, unless it
@@ -7867,14 +8523,12 @@ shall ensure that the label of that treated article provides the information lis
 of Article 58(3) of the Regulation (EU) No 528/2012.
 Folpet
 
-118
+126
 
-N-(trichloromethylthio)
+N-(trichloromethylthio)- 940 g/kg
 phthalimide
 EC n°: 205-088-6
 CAS n°: 133-07-3
-
-940 g/kg
 
 1 October 2016
 
@@ -7897,7 +8551,7 @@ The placing on the market of treated articles is subject
 to the following condition:
 The person responsible for the placing on the market of
 a treated article treated with or incorporating folpet
-shall ensure that the label of that treated article provides the information listed in the second subparagraph
+shall ensure that the label of that treated article pro-
 
 813.12
 
@@ -7916,8 +8570,151 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
+
+vides the information listed in the second subparagraph
+of Article 58(3) of the Regulation (EU) No 528/2012.
+Formaldehyde N,N-Methylenebisreleased from
+morpholine
+N,N- MethEC No: 227-062-3
+ylenebismorpho- CAS No: 5625-90-1
+line (hereafter
+referred to as
+«MBM»)
+
+127
+
+92,1 % w/w
+
+1 April 2017
+
+31 March 2022
+
+6
+
+MBM is considered a candidate for substitution in
+accordance with Article 10(1)(a) of Regulation (EU)
+No 528/2012. The product assessment shall pay particular attention to the exposures, the risks and the efficacy linked to any uses covered by an application for
+authorisation, but not addressed in the Union level risk
+assessment of the active substance. In addition, pursuant to point 10 of Annex VI to Regulation (EU) No
+528/2012, the product assessment shall include an
+evaluation as to whether the conditions of Article 5(2)
+of Regulation (EU) No 528/2012 can be satisfied.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. Products shall only be authorised for use in Member States where at least one of the conditions set in
+Article 5(2) of Regulation (EU) No 528/2012 is
+met.
+2. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+3. In view of the risks to professional users, mixing
+and loading of products to formulation vessels shall
+be automated, unless it can be demonstrated that
+potential exposure of skin, eye and respiratory
+tracts to MBM can be reduced to an acceptable level by other means.
+The placing on the market of treated articles is subject
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating MBM
+shall ensure that the label of that treated article provides the information listed in the second subparagraph
+of Article 58(3) of Regulation (EU) No 528/2012.
+Formaldehyde N,N92,1 % w/w
+released from
+Methylenebismorpholine
+N,N- MethEC No: 227-062-3
+ylenebismorpho- CAS No: 5625-90-1
+line (hereafter
+referred to as
+«MBM»)
+
+128
+
+1 April 2017
+
+31 March 2022
+
+13
+
+MBM is considered a candidate for substitution in
+accordance with Article 10(1)(a) of Regulation (EU)
+No 528/2012. The product assessment shall pay particular attention to the exposures, the risks and the efficacy linked to any uses covered by an application for
+authorisation, but not addressed in the Union level risk
+assessment of the active substance. In addition, pursuant to point 10 of Annex VI to Regulation (EU) No
+528/2012, the product assessment shall include an
+evaluation as to whether the conditions of Article 5(2)
+of Regulation (EU) No 528/2012 can be satisfied.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. Products shall only be authorised for use in Member States where at least one of the conditions set in
+Article 5(2) of Regulation (EU) No 528/2012 is
+met.
+2. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+3. In view of the risks to professional users, mixing
+and loading of products to formulation vessels shall
+be automated, unless it can be demonstrated that
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+potential exposure of skin, eye and respiratory
+tracts to MBM can be reduced to an acceptable level by other means.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating MBM
+shall ensure that the label of that treated article provides the information listed in the second subparagraph
+of Article 58(3) of Regulation (EU) No 528/2012.
+Glutaraldehyde 1,5-pentanedial
+EC No: 203-856-5
+CAS No: 111-30-8
+
+129
 
 950 g/kg dry weight 1 October 2016
 (95 %)
@@ -7926,13 +8723,6 @@ type
 2026
 
 2
-
-of Article 58(3) of the Regulation (EU) No 528/2012.
-Glutaraldehyde 1,5-pentanedial
-EC No: 203-856-5
-CAS No: 111-30-8
-
-119
 
 Glutaraldehyde is considered a candidate for substitution in accordance with Article 10(1)(b) of Regulation
 (EU) No 528/2012.
@@ -7954,10 +8744,6 @@ cannot be applied by wiping unless it can be
 demonstrated that risks can be reduced to an acceptable level.
 The placing on the market of treated articles is subject
 to the following condition:
-The person responsible for the placing on the market of
-a treated article treated with or incorporating glutaraldehyde shall ensure that the label of that treated article
-provides the information listed in the second subparagraph of Article 58(3) of Regulation (EU) No
-528/2012.
 
 813.12
 
@@ -7968,12 +8754,6 @@ Common name
 IUPAC211 name
 Identification numbers
 
-Glutaraldehyde 1,5-pentanedial
-EC No: 203-856-5
-CAS No: 111-30-8
-
-120
-
 Minimum purity of the Date of inclusion
 active substance in the
 biocidal product as placed
@@ -7982,8 +8762,18 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
+
+The person responsible for the placing on the market of
+a treated article treated with or incorporating glutaraldehyde shall ensure that the label of that treated article
+provides the information listed in the second subparagraph of Article 58(3) of Regulation (EU) No
+528/2012.
+Glutaraldehyde 1,5-pentanedial
+EC No: 203-856-5
+CAS No: 111-30-8
+
+130
 
 950 g/kg dry weight 1 October 2016
 (95 %)
@@ -8012,15 +8802,11 @@ by other means.
 professionals.
 3. For products that may lead to residues in food or
 feed, the assessment authorities shall verify the
-need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic
-Substances and Components Ordinance of 26 June
-1995 (XCO) or Feedstuffs Book Ordinance of 26
-October 2011 (FsBO), and any appropriate risk mitigation measures shall be taken to ensure that the
-applicable MRLs are not exceeded.
+need to set new or to amend existing maximum residue levels (MRLs) according to the XCO or FsBO,
+and any appropriate risk mitigation measures shall
+be taken to ensure that the applicable MRLs are not
+exceeded.
 The placing on the market of treated articles is subject
-to the following condition:
-The person responsible for the placing on the market of
-a treated article treated with or incorporating glutaraldehyde shall ensure that the label of that treated article
 
 813.12
 
@@ -8039,16 +8825,19 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating glutaraldehyde shall ensure that the label of that treated article
 provides the information listed in the second subparagraph of Article 58(3) of Regulation (EU) No
 528/2012.
 Glutaraldehyde 1,5-pentanedial
 EC No: 203-856-5
 CAS No: 111-30-8
 
-121
+131
 
 950 g/kg dry weight 1 October 2016
 (95 %)
@@ -8073,15 +8862,13 @@ exposure cannot be reduced to an acceptable level
 by other means.
 2. For products that may lead to residues in food or
 feed, the assessment authorities shall verify the
-need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic
-Substances and Components Ordinance of 26 June
-1995 (XCO) or Feedstuffs Book Ordinance of 26
-October 2011 (FsBO), and any appropriate risk mitigation measures shall be taken to ensure that the
-applicable MRLs are not exceeded.
+need to set new or to amend existing maximum residue levels (MRLs) according to the XCO or FsBO,
+and any appropriate risk mitigation measures shall
+be taken to ensure that the applicable MRLs are not
+exceeded.
 3. Products shall not be incorporated in materials and
 articles intended to come into contact with food in
-the sense of the ordinance of the FDHA of 23 Novembre 2005, unless the FDHA has established
-specific limits on the migration of glutaraldehyde
+the sense of the ordinance of the FDHA of 23 No-
 
 813.12
 
@@ -8100,9 +8887,11 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+vember 2005, unless the FDHA has established
+specific limits on the migration of glutaraldehyde
 into food or it has been established pursuant to that
 Regulation that such limits are not necessary.
 The placing on the market of treated articles is subject
@@ -8115,7 +8904,7 @@ Glutaraldehyde 1,5-pentanedial
 EC No: 203-856-5
 CAS No: 111-30-8
 
-122
+132
 
 950 g/kg dry weight 1 October 2016
 (95 %)
@@ -8142,8 +8931,6 @@ by other means.
 intended for non-professional users shall not contain glutaraldehyde at a concentration triggering
 classification as skin sensitiser, unless exposure can
 be reduced to an acceptable level by other means
-than the wearing of personal protective equipment.
-3. In view of the risks to the environment, products
 
 813.12
 
@@ -8162,9 +8949,11 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+than the wearing of personal protective equipment.
+3. In view of the risks to the environment, products
 shall not be authorised for preservation of drilling
 and cementing fluids unless it can be demonstrated
 that risks can be reduced to an acceptable level.
@@ -8182,7 +8971,7 @@ Glutaraldehyde 1,5-pentanedial
 EC No: 203-856-5
 CAS No: 111-30-8
 
-123
+133
 
 950 g/kg dry weight 1 October 2016
 (95 %)
@@ -8203,8 +8992,6 @@ conditions:
 procedures and appropriate organisational measures
 shall be established. Products shall be used with
 appropriate personal protective equipment where
-exposure cannot be reduced to an acceptable level
-by other means.
 
 813.12
 
@@ -8223,9 +9010,11 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+exposure cannot be reduced to an acceptable level
+by other means.
 2. In view of the risks to the soil and surface water,
 products shall not be authorised for use in small
 open recirculating cooling systems, unless it can be
@@ -8243,7 +9032,7 @@ Glutaraldehyde 1,5-pentanedial
 EC No: 203-856-5
 CAS No: 111-30-8
 
-124
+134
 
 950 g/kg dry weight 1 October 2016
 (95 %)
@@ -8264,8 +9053,6 @@ conditions:
 procedures and appropriate organisational measures
 shall be established. Products shall be used with
 appropriate personal protective equipment where
-exposure cannot be reduced to an acceptable level
-by other means.
 
 813.12
 
@@ -8284,9 +9071,11 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+exposure cannot be reduced to an acceptable level
+by other means.
 2. In view of the risks to the environment, products
 shall not be authorised for use in pulp or paper mills
 which are not connected to a wastewater treatment
@@ -8298,6 +9087,99 @@ The person responsible for the placing on the market of
 a treated article treated with or incorporating glutaraldehyde shall ensure that the label of that treated article
 provides the information listed in the second subparagraph of Article 58(3) of Regulation (EU) No
 528/2012.
+Hexaflumuron
+
+135
+
+1-[3,5-dichloro-4(1,1,2,2- tetrafluoroethoxy)phenyl]- 3-(2,6difluorobenzoyl)urea
+EC No: 401-400-1
+CAS No: 86479-06-3
+
+984 g/kg
+
+1 April 2017
+
+31 March 2022
+
+18
+
+Hexaflumuron is considered a candidate for substitution in accordance with Article 10(1)(a) and (d) of
+Regulation (EU) No 528/2012.
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+In addition, pursuant to point 10 of Annex VI to
+Regulation (EU) No 528/2012, the product assessment
+shall include an evaluation as to whether the conditions
+of Article 5(2) of Regulation (EU) No 528/2012 can be
+satisfied.
+The authorisations of bsiocidal products are subject to
+the following conditions:
+1. Products shall only be authorised for use in Member States where at least one of the conditions set in
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+Article 5(2) of Regulation (EU) No 528/2012 is
+met.
+2. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+3. As hexaflumuron is considered to be very persistent, very bioaccumulative and toxic, exposure of
+non-target animals and the environment should be
+minimised by considering and applying all appropriate risk mitigation measures. These include the
+restriction to professional use only and the obligation to use confined bait stations.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating hexaflumuron shall ensure that the label of that treated
+article provides the information listed in the second
+subparagraph of Article 58(3) of Regulation (EU) No
+528/2012.
+
+136
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 Hydrochloric
 acid
 
@@ -8331,8 +9213,20 @@ CAS No: 74-90-8
 and 18 product in accordance with Articles 11 and 17 OBP,
 the assessment authorities shall assess, where relevant
 for the particular product, those uses or exposure
+scenarios and those risks to human populations and to
+environmental compartments that have not been
+representatively addressed in the Union level risk
+assessment.
+Authorisations of products for use as a fumigant are
+subject to the following conditions:
+1. product shall only be supplied to and used by
+professionals adequately trained to use them;
+2. safe operational procedures during fumigation and
+venting shall be established for operators and bystanders;
+3. products shall be used with adequate personal
+protective equipment including, where appropriate,
 
-125
+137
 
 When assessing the application for authorisation of a
 product in accordance with Articles 11 and 17 OBP,
@@ -8364,21 +9258,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-scenarios and those risks to human populations and to
-environmental compartments that have not been
-representatively addressed in the Union level risk
-assessment.
-Authorisations of products for use as a fumigant are
-subject to the following conditions:
-1. product shall only be supplied to and used by
-professionals adequately trained to use them;
-2. safe operational procedures during fumigation and
-venting shall be established for operators and bystanders;
-3. products shall be used with adequate personal
-protective equipment including, where appropriate,
 self-contained breathing apparatus and gas-tight
 clothing;
 4. re-entry into fumigated spaces shall be prohibited
@@ -8394,25 +9276,10 @@ either be removed from the space to be fumigated
 or protected from absorption by adequate means,
 and the space to be fumigated shall be protected
 against accidental ignition.
-
-126
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
 Hydrogen
 peroxide
+
+138
 
 Hydrogen peroxide
 EC No: 231-765-0
@@ -8444,6 +9311,20 @@ marketing and use of explosive precursors.
 2. For professional users, safe operational procedures
 and appropriate organisational measures shall be
 established for the handling of concentrated products.
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
 
 Hydrogen
 peroxide
@@ -8481,28 +9362,6 @@ established. Products shall be used with appropriate
 personal protective equipment where exposure cannot be reduced to an acceptable level by other
 means.
 
-127
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
 Hydrogen
 peroxide
 
@@ -8525,14 +9384,6 @@ hydrogen peroxide is
 995 g/kg (99,5 % by
 weight).
 
-128
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
 uses covered by an application for authorisation, but
@@ -8547,9 +9398,17 @@ established. Products shall be used with appropriate
 personal protective equipment where exposure cannot be reduced to an acceptable level by other
 means.
 
+139
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -8583,16 +9442,12 @@ hydrogen peroxide is
 995 g/kg (99,5 % by
 weight).
 
-234
-
-129
-
-SR 817.023.21
+140
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 The product assessment shall pay particular attention to
@@ -8610,12 +9465,15 @@ personal protective equipment where exposure cannot be reduced to an acceptable 
 means.
 3. Products shall not be incorporated in materials and
 articles in the sense of the ordinance of the FDHA
-of 23 Novembre 2005234 intended to come into
-contact with food, unless specific limits on the migration of hydrogen peroxide into food are established or it was determined pursuant to that ordinance that such limits are not necessary.
+of 23 November 2005 intended to come into contact
+with food, unless specific limits on the migration of
+hydrogen peroxide into food are established or it
+was determined pursuant to that ordinance that such
+limits are not necessary.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -8699,17 +9557,17 @@ established. Products shall be used with appropriate
 personal protective equipment where exposure cannot be reduced to an acceptable level by other
 means.
 
-130
+141
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -8723,7 +9581,7 @@ Imidacloprid
 EC No: 428-040-8
 CAS No: 138261-41-3
 
-131
+142
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -8735,7 +9593,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 30 June 2023
@@ -8762,15 +9620,14 @@ mitigation measures shall be taken to minimise the
 potential exposure of infants and children.
 For products containing imidacloprid that may lead to
 residues in food or feed, assessment authorities shall
-verify the need to set new or amended existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of 26 June
-1995 (XCO) or Feedstuffs Book Ordinance of 26
-October 2011 (FsBO), and take any appropriate risk
-mitigation measures ensuring that the applicable MRLs
-are not exceeded.
+verify the need to set new or amended existing maximum residue levels (MRLs) according to the XCO or
+FsBO, and take any appropriate risk mitigation
+measures ensuring that the applicable MRLs are not
+exceeded.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -8791,9 +9648,11 @@ mass of the S and R
 enantiomers)
 EC no.: n/a
 CAS no.: S-enantiomer:
-173584-44-6 and Renantiomer: 185608-75-7
+173584-44-6 and
+R-enantiomer:
+185608-75-7
 
-132
+143
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -8805,7 +9664,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 31 December
@@ -8841,7 +9700,7 @@ authorised.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -8853,12 +9712,17 @@ active substance in the
 biocidal product as placed
 on the market212
 
-Iodine (including polyvinylpyrrolidone
-iodine)
+Expiry date of
+inclusion
 
-IUPAC Name:
+Product Specific provisions213
+type
+
 Iodine
-EC No: 231-442-4
+IUPAC Name:
+(including poly- Iodine
+vinylpyrrolidone EC No: 231-442-4
+iodine)
 CAS No: 7553-56-2
 IUPAC Name:
 Polyvinylpyrrolidone
@@ -8878,12 +9742,11 @@ uses covered by an application for authorisation, but
 not addressed in the Union level risk assessment of the
 active substance.
 
-Iodine (including polyvinylpyrrolidone
-iodine)
-
-IUPAC Name:
 Iodine
-EC No: 231-442-4
+IUPAC Name:
+(including poly- Iodine
+vinylpyrrolidone EC No: 231-442-4
+iodine)
 CAS No: 7553-56-2
 IUPAC Name:
 Polyvinylpyrrolidone
@@ -8905,79 +9768,12 @@ active substance.
 Authorisations are subject to the following conditions:
 For products that may lead to residues in food or feed,
 the need to set new or to amend existing maximum
-residue levels (MRLs) according to the Xenobiotic
-Substances and Components Ordinance of 26 June
-1995 (XCO) or Feedstuffs Book Ordinance of 26
-October 2011 (FsBO) shall be verified, and any appropriate risk mitigation measures shall be taken to ensure
-that the applicable MRLs are not exceeded.
+residue levels (MRLs) according to the XCO or FsBO
+shall be verified, and any appropriate risk mitigation
+measures shall be taken to ensure that the applicable
+MRLs are not exceeded.
 
-133
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Iodine (including polyvinylpyrrolidone
-iodine)
-
-IUPAC Name:
-Iodine
-EC No: 231-442-4
-CAS No: 7553-56-2
-IUPAC Name:
-Polyvinylpyrrolidone
-iodine
-EC No: n.a.,
-CAS No: 25655-41-8
-
-995 g/kg of iodine 1 September 2015 31 August 2025 4
-For polyvinylpyrrolidone iodine:
-the iodine content
-shall have a purity of
-995 g/kg
-
-134
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-The product assessment shall pay particular attention to
-the exposures, the risks and the efficacy linked to any
-uses covered by an application for authorisation, but
-not addressed in the Union level risk assessment of the
-active substance.
-Authorisations are subject to the following conditions:
-1. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
-2. Products containing iodine shall not be incorporated
-in materials and articles intended to come into contact with food in the sense of the ordinance of the
-FDHA of 23 Novembre 2005, unless the FDHA has
-established specific limits on the migration of iodine into food or it has been established pursuant to
-that Regulation that such limits are not necessary.
+144
 
 813.12
 
@@ -8993,12 +9789,52 @@ active substance in the
 biocidal product as placed
 on the market212
 
-Iodine (including polyvinylpyrrolidone
-iodine)
+Expiry date of
+inclusion
 
-IUPAC Name:
+Product Specific provisions213
+type
+
 Iodine
-EC No: 231-442-4
+IUPAC Name:
+(including poly- Iodine
+vinylpyrrolidone EC No: 231-442-4
+iodine)
+CAS No: 7553-56-2
+IUPAC Name:
+Polyvinylpyrrolidone
+iodine
+EC No: n.a.,
+CAS No: 25655-41-8
+
+995 g/kg of iodine 1 September 2015 31 August 2025 4
+For polyvinylpyrrolidone iodine:
+the iodine content
+shall have a purity of
+995 g/kg
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+Authorisations are subject to the following conditions:
+1. For products that may lead to residues in food or
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+2. Products containing iodine shall not be incorporated
+in materials and articles intended to come into contact with food in the sense of the ordinance of the
+FDHA of 23 November 2005, unless the FDHA has
+established specific limits on the migration of iodine into food or it has been established pursuant to
+that Regulation that such limits are not necessary.
+
+Iodine
+IUPAC Name:
+(including poly- Iodine
+vinylpyrrolidone EC No: 231-442-4
+iodine)
 CAS No: 7553-56-2
 IUPAC Name:
 Polyvinylpyrrolidone
@@ -9012,27 +9848,6 @@ the iodine content
 shall have a purity of
 995 g/kg
 
-IPBC
-
-3-iodo-2-propynyl butyl- 980 g/kg
-carbamate
-EC no: 259-627-5
-CAS no.: 55406-53-6
-
-135
-
-1 July 2010
-
-Expiry date of
-inclusion
-
-30 June 2020
-
-Product Specific provisions 213
-type
-
-8
-
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
 uses covered by an application for authorisation, but
@@ -9042,6 +9857,44 @@ Authorisations are subject to the following condition:
 For professional users, safe operational procedures and
 appropriate organizational measures shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used
 with appropriate personal protective equipment.
+
+145
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+IPBC
+
+3-iodo-2-propynyl butyl- 980 g/kg
+carbamate
+EC no: 259-627-5
+CAS no.: 55406-53-6
+
+146
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+1 July 2010
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+30 June 2020
+
+8
+
 Authorisation is subject to the following conditions:
 1. In view of the assumptions made during the risk
 assessment, products authorised for industrial or
@@ -9059,7 +9912,7 @@ that any losses must be collected for reuse or disposal.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -9084,12 +9937,12 @@ IUPAC Name:
 EC No: 259-627-5
 CAS No: 55406-53-6
 
-136
+147
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 30 June 2025
@@ -9135,7 +9988,7 @@ on the market212
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -9150,7 +10003,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 personal protective equipment where exposure cannot be reduced to an acceptable level by other
@@ -9167,7 +10020,7 @@ shall ensure that the label of that treated article provides the information lis
 of Article 58(3) of the Regulation (EU) No 528/2012.
 K-HDO
 
-137
+148
 
 Cyclohexylhydroxydi977 g/kg
 azene
@@ -9199,7 +10052,7 @@ personal protective equipment, unless the applica-
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -9214,7 +10067,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 tion for product authorisation demonstrates that
@@ -9225,14 +10078,14 @@ shall not be used for the treatment of wood that may
 enter in direct contact with infants.
 LambdaCyhalothrin
 
-138
+149
 
 Reaction mass of (R)-α- 900 g/kg
 cyano- 3-phenoxybenzyl
-(1S,3S)-3-[(Z)-2- chloro3,3,3-trifluoropro- penyl]2,2dimethylcyclopropanecarboxylate and (S)-αcyano-3-phenoxybenzyl
-(1R,3R)-3-[(Z)-2-chloro3,3,3- trifluoropropenyl]2,2- dimethylcyclopropanecarboxylate (1:1)
-CAS-No: 91465-08-6 EC
-No: 415-130-7
+(1S,3S)-3-[(Z)-2- chloro3,3,3-trifluoropro- penyl]2,2-dimethylcyclopropanecarboxylate
+and (S)-α-cyano-3phenoxybenzyl (1R,3R)3-[(Z)-2-chloro-3,3,3trifluoropropenyl]-2,2dimethylcyclopropanecarboxylate (1:1)
+CAS-No: 91465-08-6
+EC No: 415-130-7
 
 1 October 2013
 
@@ -9264,7 +10117,7 @@ exceeded.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -9295,7 +10148,8 @@ active substance.
 
 Magnesium
 phosphide
-releasing phosphine
+releasing
+phosphine
 
 Trimagnesium diphosphide
 EC No: 235-023-7
@@ -9329,73 +10183,13 @@ the use of applicators and the presentation of the
 product in a form designed to reduce the exposure
 of operators to an acceptable level. For indoor use,
 
-139
+150
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-those include also the protection of operators and
-workers during fumigation, the protection of workers at re-entry (after fumigation period) and the protection of bystanders against leaking of gas.
-3. For products containing magnesium phosphide that
-may lead to residues in food or feed, labels and/or
-safety data sheets for authorised products must contain instructions for use, such as the adherence to
-waiting periods, which ensure compliance with the
-provisions laid down in the Xenobiotic Substances
-and Components Ordinance of 26 June 1995
-(XCO).
-Margosa extract IUPAC name: Not appli- 1 000 g/kg
-cable
-CAS-No: 84696-25-3
-EC No: 283-644-7
-Description: margosa
-extract from the kernels of
-Azadirachta indica
-extracted with water and
-further processed with
-organic solvents
-
-140
-
-1 May 2014
-
-30 April 2024
-
-18
-
-When assessing the application for authorisation of a
-product in accordance with Articles 11 and 17 OBP,
-the assessment authorities shall assess, where relevant
-for the particular product, those uses or exposure
-scenarios and those risks to human populations and to
-environmental compartments that have not been
-representatively addressed in the Union level risk
-assessment.
-The assessment authorities shall ensure that authorisations are subject to appropriate risk mitigation
-measures for the protection of surface water, sediment
-and non-target arthropods.
 
 813.12
 
@@ -9414,14 +10208,37 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+those include also the protection of operators and
+workers during fumigation, the protection of workers at re-entry (after fumigation period) and the protection of bystanders against leaking of gas.
+3. For products containing magnesium phosphide that
+may lead to residues in food or feed, labels and/or
+safety data sheets for authorised products must contain instructions for use, such as the adherence to
+waiting periods, which ensure compliance with the
+provisions laid down in the XCO.
+Margosa extract IUPAC name:
+1 000 g/kg
+Not applicable
+CAS-No: 84696-25-3
+EC No: 283-644-7
+Description: margosa
+extract from the kernels of
+Azadirachta indica
+extracted with water and
+further processed with
+organic solvents
+
 Medetomidine
+
+151
 
 (RS)-4-[1-(2,3dimethylphenyl)ethyl]1H-imidazole
 EC No: not available
 CAS No: 86347-14-0
+
+1 May 2014
 
 99,5 % w/w. Me1 January 2016
 detomidine is
@@ -9429,12 +10246,26 @@ manufactured as a
 racemic mixture of
 R and S enantiomers: dexmedetomidine and levomedetomidine.
 
+30 April 2024
+
+18
+
+When assessing the application for authorisation of a
+product in accordance with Articles 11 and 17 OBP,
+the assessment authorities shall assess, where relevant
+for the particular product, those uses or exposure
+scenarios and those risks to human populations and to
+environmental compartments that have not been
+representatively addressed in the Union level risk
+assessment.
+The assessment authorities shall ensure that authorisations are subject to appropriate risk mitigation
+measures for the protection of surface water, sediment
+and non-target arthropods.
+
 31 December
 2022
 
 21
-
-141
 
 Medetomidine is considered a candidate for substitution in accordance with Article 10(1)(d) and (f) of
 Regulation (EU) No 528/2012. The product assessment
@@ -9444,6 +10275,27 @@ application for authorisation, but not addressed in the
 Union level risk assessment of the active substance.
 The authorisations of biocidal products are subject to
 the following conditions:
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 1. For industrial or professional users, safe operational
 procedures and appropriate organisational measures
 shall be established. Products shall be used with
@@ -9467,10 +10319,19 @@ standing with bunding or on soil covered with an
 impermeable material to prevent direct losses and
 minimise emissions to the environment, and that
 any losses or waste containing medetomidine shall
+be collected for reuse or disposal.
+5. For products that may lead to residues in food or
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO, shall be verified, and any appropriate riskmitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+The placing on the market of treated articles is subject
+to the following condition: The person responsible for
+
+152
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -9485,28 +10346,18 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-be collected for reuse or disposal.
-5. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO, shall be verified, and
-any appropriate risk-mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
-The placing on the market of treated articles is subject
-to the following condition: The person responsible for
 the placing on the market of a treated article treated
 with or incorporating medetomidine shall ensure that
 the label of that treated article provides the information
 listed in the second subparagraph of Article 58(3) of
 the Regulation (EU) No 528/2012.
-Methyl nonyl
-ketone
+Methyl
+nonylketone
 
-142
+153
 
 Undecan-2-one
 CAS No: 112-12-9
@@ -9531,19 +10382,14 @@ addressed in the Union level risk assessment.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
-
-Metofluthrin
 
 IUPAC211 name
 Identification numbers
 
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
+Metofluthrin
 
 RTZ isomer:2,3,5,6The active substance 1 May 2011
 tetrafluoro-4shall comply with
@@ -9559,18 +10405,25 @@ Sum of all isomers:2,3,5,6-tetrafluoro4-(methoxymethyl)benzyl
 (EZ)(1RS,3RS;1SR,3SR)-2,2dimethyl-3-prop-1enylcyclopropanecarboxylate
 EC No: n.a.
 CAS No: 240494-70-6
-N,N-diethylN,N-diethyl-m-toluamide 970 g/kg
-1 August 2012
-meta-toluamide EC No: 205-149-7
-CAS No: 134-62-3
-(DEET)
 
-143
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+N,N-diethylN,N-diethyl-m-toluamide 970 g/kg
+meta-toluamide EC No: 205-149-7
+(DEET)
+CAS No: 134-62-3
+
+154
+
+1 August 2012
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 30 April 2021
@@ -9597,11 +10450,11 @@ the product on human skin;
 human skin, hair or clothing shall indicate that the
 product is intended only for restricted use on children between two and twelve years old, and that it
 is not intended for use on children less than two
-years old, unless it can be demonstrated in the application for product authorisation that the product
+years old, unless it can be demonstrated in the ap-
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -9616,15 +10469,16 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+plication for product authorisation that the product
 will meet the requirements of Articles 11 and 17
 OBP without such measures;
 3. products must contain deterrents for ingestion.
 Nitrogen
 
-144
+155
 
 Nitrogen
 EC no.: 231-783-9
@@ -9658,7 +10512,7 @@ necessary.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -9673,13 +10527,15 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-Nonanoic acid, IUPAC name: Nonanoic 896 g/kg
-Pelargonic acid acid
+Nonanoic acid, IUPAC name:
+Pelargonic acid Nonanoic acid
 EC No: 203-931-2
 CAS No: 112-05-0
+
+896 g/kg
 
 1 February 2013 31 January 2023 19
 
@@ -9691,10 +10547,12 @@ scenarios and those risks to human populations and
 environmental compartments that have not been
 representatively addressed in the EU level risk assessment.
 
-Nonanoic acid, IUPAC Name: Nonanoic 896 g/kg
-Pelargonic acid acid
+Nonanoic acid, IUPAC Name:
+Pelargonic acid Nonanoic acid
 EC No: 203-931-2
 CAS No: 112-05-0
+
+896 g/kg
 
 1 October 2015
 
@@ -9715,7 +10573,7 @@ users are subject to the packaging being designed to minimise user exposure.
 outdoor remedial treatment of construction materials shall be subject to safe operating procedures and
 risk mitigation measures in order to protect the environment.
 
-145
+156
 
 30 September
 2025
@@ -9724,7 +10582,7 @@ risk mitigation measures in order to protect the environment.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -9745,12 +10603,12 @@ CAS No: 124-07-2
 
 993 g/kg
 
-146
+157
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 1 September 2015 31 August 2025 4
@@ -9765,20 +10623,18 @@ Authorisations are subject to the following conditions:
 procedures and appropriate organizational measures
 shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
 2. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to XCO or
+FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 3. Biocidal products containing octanoic acid shall not
 be incorporated in materials and articles intended to
-come into contact with food in the sense of the ordinance of the FDHA of 23 Novembre 2005, unless
+come into contact with food in the sense of the ordinance of the FDHA of 23 November 2005, unless
 the FDHA has established specific limits on the migration of octanoic acid into food or it has been established pursuant to that Regulation that such limits are not necessary.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -9799,22 +10655,39 @@ CAS No: 124-07-2
 
 993 g/kg
 
-Permethrin
+Peracetic acid
 
-IUPAC Name: 3930 g/kg
-phenoxybenzyl
-(1RS,3RS;1RS,3SR)-3(2,2- dichlorovinyl)-2,2dimethylcyclopropanecarboxylate EC No: 258067-9 CAS No: 5264553-1 The cis:trans ratio is
-25:75.
+Peroxyethanoic acid
+EC No: 201-186-8
+CAS No: 79-21-0
 
-147
+The specification is 1 October 2017
+based on the starting
+materials hydrogen
+peroxide and acetic
+acid which are used
+to manufacture
+peracetic acid.
+Peracetic acid in an
+aqueous solution
+containing acetic
+acid and hydrogen
+peroxide.
+
+158
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 1 September 2015 31 August 2025 18
+
+30 September
+2027
+
+1
 
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
@@ -9828,75 +10701,21 @@ in the application for product authorisation that
 risks for human health can be reduced to acceptable
 levels by other means.
 2. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
-
-1 May 2016
-
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
 uses covered by an application for authorisation, but
 not addressed in the Union level risk assessment of the
 active substance.
-For biocidal products, authorisations are subject to the
-following conditions:
-1. For industrial or professional users, safe operational
-procedures and appropriate organizational measures
-shall be established. Where exposure cannot be re-
-
-30 April 2026
-
-8
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-duced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
-2. Appropriate risk mitigation measures shall be taken
-to protect the soil and aquatic compartments. In
-particular: labels and, where provided, safety data
-sheets of products authorised shall indicate that industrial application shall be conducted within a
-contained area or on impermeable hard standing
-with bunding, that freshly treated timber shall be
-stored after treatment under shelter or on impermeable hardstanding, or both, to prevent direct losses
-to soil or water, and that any losses from the application of the product shall be collected for reuse or
-disposal.
-3. Products shall not be authorised for wood that will
-be exposed to frequent weathering unless data is
-submitted to demonstrate that the product will meet
-the requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
-4. Products shall not be authorized for treatment of
-outdoor constructions near or above water or for the
-treatment of wood that will be used for outdoor
-constructions near or above water, unless data are
-submitted to demonstrate that the product will not
-present unacceptable risks, if necessary by the application of appropriate mitigation measures.
-For treated articles, the following condition applies:
-Where a treated article has been treated with or intentionally incorporates permethrin, and where necessary
-due to the possibility of skin contact as well as the
-
-148
+The authorisations of biocidal products are subject to
+the following conditions:
+1. Due to the presence of hydrogen peroxide, authorisations of biocidal products shall be without prejudice to Regulation (EU) No 98/2013.
+2. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established.
 
 813.12
 
@@ -9915,23 +10734,367 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
+Peracetic acid
+
+Peroxyethanoic acid
+EC No: 201-186-8
+CAS No: 79-21-0
+
+The specification is 1 October 2017
+based on the starting
+materials hydrogen
+peroxide and acetic
+acid which are used
+to manufacture
+peracetic acid.
+Peracetic acid in an
+aqueous solution
+containing acetic
+acid and hydrogen
+peroxide.
+
+30 September
+2027
+
+2
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. Due to the presence of hydrogen peroxide, authorisations of biocidal products shall be without prejudice to Regulation (EU) No 98/2013.
+2. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+3. In view of the risks identified for the surface water,
+products for waste water disinfection shall not be
+authorised, unless it can be demonstrated that risks
+can be reduced to an acceptable level.
+
+Peracetic acid
+
+Peroxyethanoic acid
+EC No: 201-186-8
+CAS No: 79-21-0
+
+The specification is 1 October 2017
+based on the starting
+materials hydrogen
+peroxide and acetic
+acid which are used
+to manufacture
+peracetic acid.
+Peracetic acid in an
+aqueous solution
+containing acetic
+acid and hydrogen
+
+30 September
+2027
+
+3
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. Due to the presence of hydrogen peroxide, authorisations of biocidal products shall be without prejudice to Regulation (EU) No 98/2013.
+2. For professional users, safe operational procedures
+
+159
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+peroxide.
+
+Peracetic acid
+
+160
+
+Peroxyethanoic acid
+EC No: 201-186-8
+CAS No: 79-21-0
+
+The specification is 1 October 2017
+based on the starting
+materials hydrogen
+peroxide and acetic
+acid which are used
+to manufacture
+peracetic acid.
+Peracetic acid in an
+aqueous solution
+containing acetic
+acid and hydrogen
+peroxide.
+
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+30 September
+2027
+
+4
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. Due to the presence of hydrogen peroxide, authorisations of biocidal products shall be without prejudice to Regulation (EU) No 98/2013.
+2. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+3. Products shall not be incorporated in materials and
+articles intended to come into contact with food in
+the sense of the Ordinance of the FDHA of 23 November 2005, unless the FDHA has established
+specific limits on the migration of peracetic acid
+into food or it has been established pursuant to that
+Regulation that such limits are not necessary.
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+Peracetic acid
+
+Peroxyethanoic acid
+EC No: 201-186-8
+CAS No: 79-21-0
+
+The specification is 1 October 2017
+based on the starting
+materials hydrogen
+peroxide and acetic
+acid which are used
+to manufacture
+peracetic acid.
+Peracetic acid in an
+aqueous solution
+containing acetic
+acid and hydrogen
+peroxide.
+
+30 September
+2027
+
+5
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. Due to the presence of hydrogen peroxide, authorisations of biocidal products shall be without prejudice to Regulation (EU) No 98/2013.
+2. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+
+Peracetic acid
+
+Peroxyethanoic acid
+EC No: 201-186-8
+CAS No: 79-21-0
+
+The specification is 1 October 2017
+based on the starting
+materials hydrogen
+peroxide and acetic
+acid which are used
+to manufacture
+peracetic acid.
+Peracetic acid in an
+aqueous solution
+containing acetic
+acid and hydrogen
+peroxide.
+
+30 September
+2027
+
+6
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. Due to the presence of hydrogen peroxide, authorisations of biocidal products shall be without prejudice to Regulation (EU) No 98/2013.
+2. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+
+161
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Permethrin
+
+IUPAC Name:
+930 g/kg
+3-phenoxybenzyl
+(1RS,3RS;1RS,3SR)-3(2,2- dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+EC No: 258-067-9
+CAS No: 52645-53-1
+The cis:trans ratio is
+25:75.
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+30 April 2026
+
+8
+
+means.
+
+162
+
+1 May 2016
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+For biocidal products, authorisations are subject to the
+following conditions:
+1. For industrial or professional users, safe operational
+procedures and appropriate organizational measures
+shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
+2. Appropriate risk mitigation measures shall be taken
+to protect the soil and aquatic compartments. In
+particular: labels and, where provided, safety data
+sheets of products authorised shall indicate that industrial application shall be conducted within a
+contained area or on impermeable hard standing
+with bunding, that freshly treated timber shall be
+stored after treatment under shelter or on impermeable hardstanding, or both, to prevent direct losses
+to soil or water, and that any losses from the application of the product shall be collected for reuse or
+disposal.
+3. Products shall not be authorised for wood that will
+be exposed to frequent weathering unless data is
+submitted to demonstrate that the product will meet
+the requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+4. Products shall not be authorized for treatment of
+outdoor constructions near or above water or for the
+treatment of wood that will be used for outdoor
+constructions near or above water, unless data are
+submitted to demonstrate that the product will not
+present unacceptable risks, if necessary by the application of appropriate mitigation measures.
+For treated articles, the following condition applies:
+Where a treated article has been treated with or intentionally incorporates permethrin, and where necessary
+due to the possibility of skin contact as well as the
 release of permethrin under normal conditions of use,
 the person responsible for placing the article on the
 market shall ensure that the label provides information
 on the risk of skin sensitisation, as well as the information referred to in the second subparagraph of
-Article 58(3) of Regulation (EU) No 528/2012235.
+Article 58(3) of Regulation (EU) No 528/2012224.
 Permethrin
 
-235
+224
 
-149
+163
 
-IUPAC Name: 3930 g/kg
-phenoxybenzyl
-(1RS,3RS;1RS,3SR)-3(2,2- dichlorovinyl)-2,2dimethylcyclopropanecarboxylate EC No: 258067-9 CAS No: 5264553-1 The cis:trans ratio is
+IUPAC Name:
+930 g/kg
+3-phenoxybenzyl
+(1RS,3RS;1RS,3SR)-3(2,2- dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+EC No: 258-067-9
+CAS No: 52645-53-1
+The cis:trans ratio is
 25:75.
 
 See footnote to Art. 1b para. 3..
@@ -9951,15 +11114,7 @@ For biocidal products, authorisations are subject to the
 following conditions:
 1. For industrial or professional users, safe operational
 procedures and appropriate organisational measures
-shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
-2. Appropriate risk mitigation measures shall be taken
-to protect the soil and aquatic compartments. Labels
-and, where provided, safety data sheets of products
-authorised shall indicate such measures required. In
-particular, products authorised for the application to
-textile fibres or other materials to control insect
-damage shall indicate that freshly treated fibres and
-other appropriate materials shall be stored to prevent direct losses to soil or water, and that any loss-
+shall be established. Where exposure cannot be reduced to an acceptable level by other means, prod-
 
 813.12
 
@@ -9978,10 +11133,18 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-es from the application of the product shall be collected for reuse or disposal.
+ucts shall be used with appropriate personal protective equipment.
+2. Appropriate risk mitigation measures shall be taken
+to protect the soil and aquatic compartments. Labels
+and, where provided, safety data sheets of products
+authorised shall indicate such measures required. In
+particular, products authorised for the application to
+textile fibres or other materials to control insect
+damage shall indicate that freshly treated fibres and
+other appropriate materials shall be stored to prevent direct losses to soil or water, and that any losses from the application of the product shall be collected for reuse or disposal.
 For treated articles, the following condition applies:
 Where a treated article has been treated with or intentionally incorporates permethrin, and where necessary
 due to the possibility of skin contact as well as the
@@ -9989,22 +11152,426 @@ release of permethrin under normal conditions of use,
 the person responsible for placing the article on the
 market shall ensure that the label provides information
 on the risk of skin sensitisation, as well as the information referred to in the second subparagraph of
-Article 58(3) of Regulation (EU) No 528/2012236.
+Article 58(3) of Regulation (EU) No 528/2012225.
+PHMB (1600;
+1.8) (polyhexamethylene
+biguanide
+hydrochloride
+225
+
+164
+
+CoPoly(bisiminoimidocarbonyl, hexamethylene hydrochloride),
+(iminoimidocarbonyl,
+hexamethylene hydro-
+
+See footnote to Art. 1b para. 3.
+
+956 g/kg (calculated 1 July 2017
+dry weight specification). The active
+substance as manufactured is an
+
+30 June 2024
+
+2
+
+PHMB (1600; 1.8) is considered a candidate for
+substitution in accordance with Article 10(1)(d) of
+Regulation (EU) No 528/2012.
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+with a mean
+chloride)
+aqueous solution of
+number-average EC No: n.a.
+20 % w/w of PHMB
+molecular
+CAS No: 27083-27-8 and (1600; 1.8)
+weight (Mn) of 32289-58-0
+1600 and a mean
+polydispersity
+(PDI) of 1.8)
+
+165
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance. The authorisations of biocidal products are subject to the following conditions.
+1. For industrial or professional users, safe operational
+procedures and appropriate organisational measures
+shall be established. Products shall be used with
+appropriate personal protective equipment where
+exposure cannot be reduced to an acceptable level
+by other means.
+2. In view of the risks identified for human health and
+the environment, products shall not be authorised
+for the treatment of swimming pools, unless it can
+be demonstrated that risks can be reduced to an acceptable level.
+3. In view of the risks identified for human health and
+the environment, products shall not be authorised
+for disinfection of medical equipment by dipping,
+unless it can be demonstrated that risks can be reduced to an acceptable level.
+4. In view of the risks identified for human health,
+ready-to-use wipes shall not be authorised for nonprofessionals, unless it can be demonstrated that
+risks can be reduced to an acceptable level.
+5. In view of the risks identified for human health,
+labels, and where provided, safety data sheets of
+ready-to-use wipes shall indicate that the use is restricted to areas not accessible to the general public,
+unless it can be demonstrated that risks can be reduced to an acceptable level by other means.
+The placing on the market of treated articles is subject
+to the following condition:
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+The person responsible for the placing on the market of
+a treated article treated with or incorporating PHMB
+(1600; 1.8) shall ensure that the label of that treated
+article provides the information listed in the second
+subparagraph of Article 58(3) of Regulation (EU) No
+528/2012.
+PHMB
+CoPoly(bisiminoimi956 g/kg (calculated 1 July 2017
+(1600; 1.8)
+docarbonyl, hexameth- dry weight specifica(polyhexameth- ylene hydrochloride),
+tion). The active
+ylene biguanide (iminoimidocarbonyl,
+substance as manuhydrochloride hexamethylene hydrofactured is an
+with a mean
+chloride)
+aqueous solution of
+number-average EC No: n.a.
+20 % w/w of PHMB
+molecular
+CAS No: 27083-27-8 and (1600; 1.8)
+weight (Mn) of 32289-58-0
+1600 and a mean
+polydispersity
+(PDI) of 1.8)
+
+166
+
+30 June 2024
+
+3
+
+PHMB (1600; 1.8) is considered a candidate for
+substitution in accordance with Article 10(1)(d) of
+Regulation (EU) No 528/2012.
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance. The authorisations of biocidal products are subject to the following conditions.
+1. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+2. In view of the risks identified for human health,
+products shall not be authorised for disinfection of
+equipment by dipping, unless it can be demonstrated that risks can be reduced to an acceptable level.
+In addition, in case products are authorised, in view
+of the risks identified for the environment, labels,
+and where provided, safety data sheets shall indicate that no release to sewage treatment plants shall
+be allowed, unless it can be demonstrated that risks
+can be reduced to an acceptable level by other
+means.
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+3. In view of the risks identified for human health,
+labels, and where provided, safety data sheets of
+ready-to-use wipes shall indicate that the use is restricted to areas not accessible to the general public,
+unless it can be demonstrated that risks can be reduced to an acceptable level by other means.
+4. For products that may lead to residues in food or
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating PHMB
+(1600; 1.8) shall ensure that the label of that treated
+article provides the information listed in the second
+subparagraph of Article 58(3) of Regulation (EU) No
+528/2012.
+PHMB
+CoPoly(bisiminoimi956 g/kg (calculated 1 July 2017
+(1600; 1.8)
+docarbonyl, hexameth- dry weight specifica(polyhexaylene hydrochloride),
+tion). The active
+methylene
+(iminoimidocarbonyl,
+substance as manubiguanide
+hexamethylene hydrofactured is an
+hydrochloride chloride)
+aqueous solution of
+with a mean
+EC No: n.a.
+20 % w/w of PHMB
+number-average CAS No: 27083-27-8 and (1600; 1.8)
+molecular
+32289-58-0
+weight (Mn) of
+1600 and a mean
+polydispersity
+
+167
+
+30 June 2027
+
+4
+
+PHMB (1600; 1.8) is considered a candidate for
+substitution in accordance with Article 10(1)(d) of
+Regulation (EU) No 528/2012.
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. For professional users, safe operational procedures
+and appropriate organisational measures shall be
+
+813.12
+
+Chemicals
+
+Common name
+
+(PDI) of 1.8)
+
+168
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+established. Products shall be used with appropriate
+personal protective equipment where exposure cannot be reduced to an acceptable level by other
+means.
+2. In view of the risks identified for human health and
+the aquatic and soil compartments, products shall
+not be authorised for use as disinfectant of utensils
+by dipping, unless it can be demonstrated that risks
+can be reduced to an acceptable level.
+3. In view of the risks identified for human health and
+the aquatic compartment, products shall not be authorised for surface disinfection by mopping, unless
+it can be demonstrated that risks can be reduced to
+an acceptable level.
+4. In view of the risks identified for human health,
+labels, and where provided, safety data sheets of
+ready-to-use wipes shall indicate that the use is restricted to areas not accessible to the general public,
+unless it can be demonstrated that risks can be reduced to an acceptable level by other means.
+5. For products that may lead to residues in food or
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
+6. Products shall not be incorporated in materials and
+articles intended to come into contact with food in
+the sense of the ordinance of the FDHA of 23 November 2005, unless specific limits on the migration of PHMB (1600; 1.8) into food are established
+or it was determined pursuant to that ordinance that
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+such limits are not necessary.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating PHMB
+(1600; 1.8) shall ensure that the label of that treated
+article provides the information listed in the second
+subparagraph of Article 58(3) of Regulation (EU) No
+528/2012.
+PHMB
+CoPoly(bisiminoimi956 g/kg (calculated 1 July 2017
+(1600; 1.8)
+docarbonyl, hexameth- dry weight specifica(polyhexaylene hydrochloride),
+tion). The active
+methylene
+(iminoimidocarbonyl,
+substance as manubiguanide
+hexamethylene hydrofactured is an
+hydrochloride chloride)
+aqueous solution of
+with a mean
+EC No: n.a.
+20 % w/w of PHMB
+number-average CAS No: 27083-27-8 and (1600; 1.8)
+molecular
+32289-58-0
+weight (Mn) of
+1600 and a mean
+polydispersity
+(PDI) of 1.8)
+
+169
+
+30 June 2024
+
+11
+
+PHMB (1600; 1.8) is considered a candidate for
+substitution in accordance with Article 10(1)(d) of
+Regulation (EU) No 528/2012.
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+The authorisations of biocidal products are subject to
+the following conditions:
+1. For industrial or professional users, safe operational
+procedures and appropriate organisational measures
+shall be established. Products shall be used with
+appropriate personal protective equipment where
+exposure cannot be reduced to an acceptable level
+by other means.
+2. In view of the risks identified for human health,
+labels and, where provided, safety data sheets shall
+indicate that loading of product into the cooling
+system shall be automated, that the pump shall be
+rinsed before cleaning and that appropriate personal
+protective equipment shall be worn during the
+cleaning phase, unless it can be demonstrated that
+
+813.12
+
+Chemicals
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+risks can be reduced to an acceptable level by other
+means.
+3. In view of the risks identified for water, sediments
+and soil, labels and, where provided, safety data
+sheets shall indicate that disposal of preserved liquids following drainage of the closed recirculating
+system shall be handled as hazardous waste, unless
+it can be demonstrated at product authorisation that
+risks to the environment can be reduced to an acceptable level by other means.
+The placing on the market of treated articles is subject
+to the following condition:
+The person responsible for the placing on the market of
+a treated article treated with or incorporating PHMB
+(1600; 1.8) shall ensure that the label of that treated
+article provides the information listed in the second
+subparagraph of Article 58(3) of Regulation (EU) No
+528/2012.
 Potassium
 sorbate
 
-236
-
-150
+170
 
 2,4-Hexadienoic acid,
-990 g/kg
-potassium salt (1:1), (2E,
-4E)
+potassium salt (1:1),
+(2E, 4E)
 EC No: 246-376-1
 CAS No: 24634-61-5
 
-See footnote to Art. 1b para. 3..
+990 g/kg
 
 1 December 2016 30 November
 2026
@@ -10024,8 +11591,6 @@ exposure cannot be reduced to an acceptable level
 by other means.
 2. Appropriate risk mitigation measures shall be taken
 to protect the groundwater. In particular labels and,
-where provided, safety data sheets of products shall
-indicate that:
 
 813.12
 
@@ -10041,49 +11606,13 @@ active substance in the
 biocidal product as placed
 on the market212
 
-Product Specific provisions 213
+Product Specific provisions213
 type
-
-Powdered corn
-cob
-
-Not allocated
-
-Propan-2-ol
-
-99 % w/w
-2-Propanol
-EC No: 200-661-7 CAS
-No: 67-63-0
-
-1 July 2016
-
-30 June 2026
-
-1
-
-Propan-2-ol
-
-2-Propanol
-99 % w/w
-EC No: 200-661-7 CAS
-No: 67-63-0
-
-1 July 2016
-
-30 June 2026
-
-2
-
-151
-
-1 000 g/kg
-
-Expiry date of
-inclusion
 
 1 February 2015 31 January 2025 14
 
+where provided, safety data sheets of products shall
+indicate that:
 a. industrial application shall be conducted within
 a contained area or on impermeable hard standing with bunding;
 b. freshly treated timber shall be stored after
@@ -10100,16 +11629,56 @@ scenarios and those risks to human populations and to
 environmental compartments that have not been
 representatively addressed in the Union level risk
 assessment.
+
+Powdered corn
+cob
+
+Not allocated
+
+Propan-2-ol
+
+2-Propanol
+99 % w/w
+EC No: 200-661-7 CAS
+No: 67-63-0
+
+1 July 2016
+
+30 June 2026
+
+1
+
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
 uses covered by an application for authorisation, but
 not addressed in the Union level risk assessment of the
 active substance.
+
+Propan-2-ol
+
+99 % w/w
+2-Propanol
+EC No: 200-661-7 CAS
+No: 67-63-0
+
+1 July 2016
+
+30 June 2026
+
+2
+
 The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
 uses covered by an application for authorisation, but
 not addressed in the Union level risk assessment of the
 active substance.
+
+171
+
+1 000 g/kg
+
+Expiry date of
+inclusion
 
 813.12
 
@@ -10127,23 +11696,20 @@ Propan-2-ol
 EC No: 200-661-7 CAS
 No: 67-63-0
 
-237
-
-152
-
-SR 817.023.21
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
 1 July 2016
+
+Propiconazole
+
+1-[[2-(2,4-dichlorophenyl)-4-propyl-1,3dioxolan-2-yl]methyl]1H- 1,2,4-triazole
+EC No: 262-104-4
+CAS No: 60207-90-1
+
+172
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 30 June 2026
@@ -10158,50 +11724,17 @@ active substance.
 For biocidal products, authorisations are subject to the
 following conditions:
 1. for products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded;
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded;
 2. biocidal products containing propan-2-ol shall not
 be incorporated in materials and articles intended to
-come into contact with food in the sense of the ordinance of the FDHA of 23 Novembre 2005237 unless the FDHA has established specific limits on the
-migration of propan-2-ol into food or it has been
-established pursuant to that Regulation that such
-limits are not necessary.
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Propiconazole
-
-1-[[2-(2,4960 g/kg
-dichlorophenyl)-4-propyl1,3-dioxolan-2yl]methyl]-1H- 1,2,4triazole
-EC No: 262-104-4
-CAS No: 60207-90-1
-
-153
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
+come into contact with food in the sense of the ordinance of the FDHA of 23 November 2005 unless
+the FDHA has established specific limits on the migration of propan-2-ol into food or it has been established pursuant to that Regulation that such limits are not necessary.
 
 1 December 2016 30 November
 2026
-
-Product Specific provisions 213
-type
 
 7
 
@@ -10214,6 +11747,34 @@ active substance. The authorisations of biocidal products are subject to the fol
 procedures and appropriate organizational measures
 shall be established. Products shall be used with
 appropriate personal protective equipment where
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+960 g/kg
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 exposure cannot be reduced to an acceptable level
 by other means.
 2. In view of the risks to the soil compartment, labels
@@ -10234,6 +11795,30 @@ with or incorporating propiconazole shall ensure that
 the label of that treated article provides the information
 listed in the second subparagraph of Article 58(3) of
 the Regulation (EU) No 528/2012.
+Propiconazole
+
+173
+
+1-[[2-(2,4-dichlorophenyl)-4-propyl-1,3dioxolan-2-yl]methyl]1H-1,2,4-triazole
+EC no.: 262-104-4
+CAS no.: 60207-90-1
+
+930 g/kg
+
+1 April 2010
+
+31 March 2020
+
+8
+
+Authorisation is subject to the following conditions:
+1. In view of the assumptions made during the risk
+assessment, products authorised for industrial or
+professional use must be used with appropriate personal protective equipment, unless it can be demonstrated in the application for product authorisation
+that risks to industrial or professional users can be
+reduced to an acceptable level by other means.
+2. In view of the risks identified for the soil and
+aquatic compartments, appropriate risk mitigation
 
 813.12
 
@@ -10252,33 +11837,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-Propiconazole
-
-1-[[2-(2,4-dichlorophenyl)-4-propyl-1,3dioxolan-2-yl]methyl]1H-1,2,4-triazole
-EC no.: 262-104-4
-CAS no.: 60207-90-1
-
-930 g/kg
-
-31 March 2020
-
-8
-
-154
-
-1 April 2010
-
-Authorisation is subject to the following conditions:
-1. In view of the assumptions made during the risk
-assessment, products authorised for industrial or
-professional use must be used with appropriate personal protective equipment, unless it can be demonstrated in the application for product authorisation
-that risks to industrial or professional users can be
-reduced to an acceptable level by other means.
-2. In view of the risks identified for the soil and
-aquatic compartments, appropriate risk mitigation
 measures must be taken to protect those compartments. In particular, labels or safety data sheets of
 products authorised for industrial use shall indicate
 that freshly treated timber must be stored after
@@ -10289,34 +11850,17 @@ that any losses must be collected for reuse or disposal.
 situ treatment of wood outdoors or for wood that
 will be exposed to weathering unless data is submitted to demonstrate that the product will meet the
 requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
 Propiconazole
 
-1-[[2-(2,4dichlorophenyl)-4propyl-1,3-dioxolan-2yl]methyl]-1H-1,2,4triazole
+174
+
+1-[[2-(2,4-dichlorophenyl)-4-propyl-1,3dioxolan-2-yl]methyl]1H-1,2,4-triazole
 EC No: 262-104-4
 CAS No: 60207-90-1
 
 930 g/kg
+
+1 June 2015
 
 31 May 2025
 
@@ -10336,18 +11880,41 @@ intentionally incorporates propiconazole, and where
 necessary due to the possibility of skin contact as
 well as the release of propiconazole under normal
 conditions of use, the person responsible for placing
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 the treated article on the market shall ensure that
 the label provides information on the risk of skin
 sensitisation, as well as the information referred to
 in the second subparagraph of Article 58(3) of Regulation (EU) No 528/2012.
-
 Pyriproxyfen
 
-4-phenoxyphenyl (RS)-2- 970 g/kg
-(2-pyridyloxy)propyl
+175
+
+4-phenoxyphenyl (RS)2-(2-pyridyloxy)propyl
 ether
 EC No: 429-800-1
 CAS No: 95737-68-1
+
+970 g/kg
 
 1 February 2015 31 January 2025 18
 
@@ -10359,10 +11926,24 @@ authorisation of a product in accordance with Articles
 11 and 17 OBP, the assessment authorities shall assess,
 where relevant for the particular product, those uses or
 exposure scenarios and those risks to human populations and to environmental compartments that have not
-
-155
-
-1 June 2015
+been representatively addressed in the Union level risk
+assessment.
+For products containing pyriproxyfen that may lead to
+residues in food or feed, the assessment authorities
+shall verify the need to set new or to amend existing
+maximum residue levels (MRLs) according to the XCO
+or FsBO, and take any appropriate risk mitigation
+measures ensuring that the applicable MRLs are not
+exceeded.
+Authorisation is subject to the following conditions:
+1. Products authorised for professionals shall be used
+with appropriate personal protective equipment,
+unless it can be demonstrated in the application for
+product authorisation that risks can be reduced to an
+acceptable level by other means.
+2. Products shall not be authorised for direct use on
+surface water, unless it can be demonstrated in the
+application for product authorisation that risks can
 
 813.12
 
@@ -10381,63 +11962,28 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-been representatively addressed in the Union level risk
-assessment.
-For products containing pyriproxyfen that may lead to
-residues in food or feed, the assessment authorities
-shall verify the need to set new or to amend existing
-maximum residue levels (MRLs) according to the
-Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance of
-26 October 2011 (FsBO), and take any appropriate risk
-mitigation measures ensuring that the applicable MRLs
-are not exceeded.
-Authorisation is subject to the following conditions:
-1. Products authorised for professionals shall be used
-with appropriate personal protective equipment,
-unless it can be demonstrated in the application for
-product authorisation that risks can be reduced to an
-acceptable level by other means.
-2. Products shall not be authorised for direct use on
-surface water, unless it can be demonstrated in the
-application for product authorisation that risks can
 be reduced to an acceptable level.
 3. Products intended to be used in waste treatment
 facilities shall be subject to appropriate risk mitigation measures to avoid contamination of the area
 outside the waste treatment site.
+Pythium
+oligandrum
+strain M1
 
-156
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Pythium oliNot applicable
-gandrum strain
-M1
+Not applicable
 
 S-methoprene
 
-157
+IUPAC Name:
+950 g/kg
+Isopropyl-(2E,4E,7S)-11methoxy-3,7,11trimethyl-2,4dodecadienoate
+EC No: N/A
+CAS No: 65733-16-6
 
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
+176
 
 No relevant impuri- 1 January 2016
 ties
@@ -10468,21 +12014,14 @@ active substance.
 Authorisations are subject to the following condition:
 For products that may lead to residues in food or feed,
 the need to set new or to amend existing maximum
-residue levels (MRLs) according to the Xenobiotic
-Substances and Components Ordinance of 26 June
-1995 (XCO) or Feedstuffs Book Ordinance of 26
-October 2011 (FsBO) shall be verified, and any appropriate risk mitigation measures shall be taken to ensure
-that the applicable MRLs are not exceeded.
-
-IUPAC Name:
-950 g/kg
-Isopropyl-(2E,4E,7S)-11methoxy-3,7,11trimethyl-2,4dodecadienoate
-EC No: N/A
-CAS No: 65733-16-6
+residue levels (MRLs) according to the XCO or FsBO
+shall be verified, and any appropriate risk mitigation
+measures shall be taken to ensure that the applicable
+MRLs are not exceeded.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -10506,7 +12045,7 @@ Spinosyn D
 (2S,3aR,5aS,5bS,9S,13S,
 14R,16aS,16bS)-2-[(6deoxy-2,3,4-tri-O-methylα-L-mannopyranosyl)oxy]-13[[(2R,5S,6R)-5(dimethyla-
 
-158
+177
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -10516,7 +12055,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 1 November 2012 31 October 2022 18
@@ -10539,39 +12078,30 @@ means.
 2. For products containing spinosad that may lead to
 residues in food or feed, the assessment authorithies
 shall verify the need to set new and/or amended existing maximum residue levels (MRLs) according
-to the Xenobiotic Substances and Components Ordinance of 26 June 1995 (XCO) or Feedstuffs Book
-Ordinance of 26 October 2011 (FsBO), and take
-any appropriate risk mitigation measures ensuring
-that the applicable MRLs are not exceeded.
+to the XCO or FsBO, and take any appropriate risk
+mitigation measures ensuring that the applicable
+MRLs are not exceeded.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
-Common name
-
-IUPAC211 name
-Identification numbers
-
-mino)tetrahydro-6methyl-2H-pyran-2yl]oxy]-9-ethyl2,3,3a,5a,5b,6,9,10,11,12,
-13,14,16a,16btetradecahydro-4,14dimethyl-1H-asindaceno[3,2d]oxacyclododecin-7,15dione
-CAS No: 131929-63-0
-Sulfuryl fluoride Sulfuryl difluoride
-> 994 g/kg
-EC no.: 220-281-5
-CAS no.: 2699-79-8
-
-Sulfuryl fluoride Sulfuryl difluoride
-EC no.: 220-281-5
-CAS no.: 2699-79-8
-
-159
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
 
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
+
+Sulfuryl fluoride Sulfuryl difluoride
+EC no.: 220-281-5
+CAS no.: 2699-79-8
+
+> 994 g/kg
 
 1 January 2009
 
@@ -10592,6 +12122,12 @@ monitoring referred to in point 3 to the Notification
 Authority every fifth year, starting from 1 January
 2009.
 
+Sulfuryl fluoride Sulfuryl difluoride
+EC no.: 220-281-5
+CAS no.: 2699-79-8
+
+994 g/kg
+
 1 July 2011
 
 30 June 2021
@@ -10607,12 +12143,94 @@ buildings or other enclosures must be taken.
 indicate that, prior to fumigation of any enclosure,
 all food items must be removed.
 
+Common name
+
+IUPAC211 name
+Identification numbers
+
+mino)tetrahydro-6methyl-2H-pyran-2yl]oxy]-9-ethyl2,3,3a,5a,5b,6,9,10,11,12,
+13,14,16a,16btetradecahydro-4,14dimethyl-1H-asindaceno[3,2d]oxacyclododecin-7,15dione
+CAS No: 131929-63-0
+
+178
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
 Minimum purity of the Date of inclusion
 active substance in the
 biocidal product as placed
 on the market212
 
-994 g/kg
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+4. Concentrations of sulfuryl fluoride in remote
+tropospheric air are monitored.
+5. Authorisation holders shall submit reports of the
+monitoring referred to in point 4 directly to the Notification Authority every fifth year, starting at the
+latest five years after authorisation. The limit of detection for the analysis shall be at least 0.5 ppt
+(equivalent to 2.1 ng sulfuryl fluoride/m3 of tropospheric air).
+Synthetic
+amorphous
+silicon dioxide
+(nano)
+
+800 g/kg
+IUPAC Name:
+Silicon dioxide
+EC No: 231-545-4
+CAS No: 112926-00-8
+This approval covers
+synthetic amorphous
+silicon dioxide as a
+nanomaterial in the form
+of stable aggregated
+particles of particle size >
+1 μm, with primary
+particles of nanosize.
+
+1 November 2015 31 October 2025 18
+
+The product assessment shall pay particular attention to
+the exposures, the risks and the efficacy linked to any
+uses covered by an application for authorisation, but
+not addressed in the Union level risk assessment of the
+active substance.
+
+Tebuconazole
+
+1-(4-chlorophenyl)-4,4- 950 g/kg
+dimethyl-3-(1,2,4-triazol1-ylmethyl)pentan-3-ol
+EC no.: 403-640-2
+CAS no.: 107534-96-3
+
+1 April 2010
+
+Authorisation is subject to the following conditions:
+1. In view of the risks identified for the soil and
+aquatic compartments, appropriate risk mitigation
+measures must be taken to protect those compartments. In particular, labels or safety data sheets of
+products authorised for industrial use shall indicate
+that freshly treated timber must be stored after
+treatment under shelter or on impermeable hard
+standing to prevent direct losses to soil or water and
+that any losses must be collected for reuse or dis-
+
+179
+
+31 March 2020
+
+8
 
 813.12
 
@@ -10631,90 +12249,22 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-4. Concentrations of sulfuryl fluoride in remote
-tropospheric air are monitored.
-5. Authorisation holders shall submit reports of the
-monitoring referred to in point 4 directly to the Notification Authority every fifth year, starting at the
-latest five years after authorisation. The limit of detection for the analysis shall be at least 0.5 ppt
-(equivalent to 2.1 ng sulfuryl fluoride/m3 of tropospheric air).
-Synthetic amor- IUPAC Name:
-800 g/kg
-phous silicon
-Silicon dioxide
-dioxide (nano) EC No: 231-545-4
-CAS No: 112926-00-8
-This approval covers
-synthetic amorphous
-silicon dioxide as a
-nanomaterial in the form
-of stable aggregated
-particles of particle size >
-1 μm, with primary
-particles of nanosize.
-
-160
-
-1 November 2015 31 October 2025 18
-
-The product assessment shall pay particular attention to
-the exposures, the risks and the efficacy linked to any
-uses covered by an application for authorisation, but
-not addressed in the Union level risk assessment of the
-active substance.
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
+posal.
+2. Products cannot be authorised for the in situ treatment of wood outdoors or for wood that will be in
+continuous contact with water unless data is submitted to demonstrate that the product will meet the
+requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
 Tebuconazole
 
-1-(4-chlorophenyl)-4,4- 950 g/kg
-dimethyl-3-(1,2,4-triazol1-ylmethyl)pentan-3-ol
-EC no.: 403-640-2
-CAS no.: 107534-96-3
-
-Tebuconazole
+180
 
 IUPAC Name:
 950 g/kg
 1-(4-chlorophenyl)-4,4dimethyl-3-(1,2,4-triazol1-ylmethyl)pentan-3-ol
 EC No: 403-640-2
 CAS No: 107534-96-3
-
-161
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-1 April 2010
-
-31 March 2020
-
-8
-
-Authorisation is subject to the following conditions:
-1. In view of the risks identified for the soil and
-aquatic compartments, appropriate risk mitigation
-measures must be taken to protect those compartments. In particular, labels or safety data sheets of
-products authorised for industrial use shall indicate
-that freshly treated timber must be stored after
-treatment under shelter or on impermeable hard
-standing to prevent direct losses to soil or water and
-that any losses must be collected for reuse or disposal.
-2. Products cannot be authorised for the in situ treatment of wood outdoors or for wood that will be in
-continuous contact with water unless data is submitted to demonstrate that the product will meet the
-requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
 
 1 July 2015
 
@@ -10730,38 +12280,19 @@ but not addressed in the Union level risk assessment of
 the active substance.
 Authorisations are subject to the following condition:
 For industrial users, safe operational procedures and
-appropriate organisational measures shall be established. Where exposure cannot be reduced to an ac-
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
+appropriate organisational measures shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used
+with appropriate personal protective equipment.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
 IUPAC211 name
 Identification numbers
 
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-ceptable level by other means, products shall be used
-with appropriate personal protective equipment.
 Tebuconazole
-
-162
 
 IUPAC Name:
 950 g/kg
@@ -10769,7 +12300,20 @@ IUPAC Name:
 EC No: 403-640-2
 CAS No: 107534-96-3
 
+181
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
 1 July 2015
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
 
 30 June 2025
 
@@ -10795,7 +12339,7 @@ level by other means.
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -10810,7 +12354,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 Thiabendazole
@@ -10821,13 +12365,11 @@ CAS no.: 148-79-8
 
 985 g/kg
 
+1 July 2010
+
 30 June 2020
 
 8
-
-163
-
-1 July 2010
 
 Authorisation is subject to the following conditions:
 1. In view of the assumptions made during the risk
@@ -10854,14 +12396,39 @@ demonstrate that the product will meet the requirements of Articles 11 and 17 OB
 the application of appropriate risk mitigation
 measures.
 
+Thiacloprid
+
+(Z)-3-(6-chloro-3pyridylmethyl)-1,3thiazolidin-2ylidencyanamide
+
+975 g/kg
+
+1 January 2010
+
+31 December
+2019
+
+8
+
+When assessing an application for authorisation of a
+product in accordance with Articles 11 and 17 OBP,
+the assessment authorities shall assess, when relevant
+for the particular product, those populations that may
+
+182
+
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
 IUPAC211 name
 Identification numbers
+
+EC no.: n/a
+CAS no.: 111988-49-9
+
+183
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -10871,28 +12438,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-Thiacloprid
-
-(Z)-3-(6-chloro-3pyridylmethyl)-1,3thiazolidin-2ylidencyanamide
-EC no.: n/a
-CAS no.: 111988-49-9
-
-975 g/kg
-
-31 December
-2019
-
-8
-
-1 January 2010
-
-When assessing an application for authorisation of a
-product in accordance with Articles 11 and 17 OBP,
-the assessment authorities shall assess, when relevant
-for the particular product, those populations that may
 be exposed to the product and those use or exposure
 scenarios that have not been representatively addressed
 in the EU level risk assessment.
@@ -10917,12 +12465,14 @@ products authorised for industrial use shall indicate
 that freshly treated timber must be stored after
 treatment under shelter or on impermeable hard
 standing to prevent direct losses to soil or water and
-
-164
+that any losses must be collected for reuse or disposal.
+3. Products shall not be authorised for the in situ
+treatment of wooden structures near water, where
+direct losses to the aquatic compartment cannot be
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -10937,13 +12487,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-that any losses must be collected for reuse or disposal.
-3. Products shall not be authorised for the in situ
-treatment of wooden structures near water, where
-direct losses to the aquatic compartment cannot be
 prevented, or for wood that will be in contact with
 surface water, unless data have been submitted to
 demonstrate that the product will meet the requirements of Articles 11 and 17 OBP, if necessary by
@@ -10951,7 +12497,7 @@ the application of appropriate risk mitigation
 measures.
 Thiamethoxam
 
-165
+184
 
 Thiamethoxam
 EC no.: 428-650-4
@@ -10981,7 +12527,68 @@ standing to prevent direct losses to soil or water and
 that any losses must be collected for reuse or disposal.
 3. In addition, products shall not be authorised for the
 in situ treatment of wood outdoors or for wood that
-will be exposed to weathering, unless data is sub-
+will be exposed to weathering, unless data is submitted to demonstrate that the product will meet the
+requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Thiamethoxam
+
+Thiamethoxam
+EG-Nr.: 428-650-4
+CAS-Nr.: 153719-23-4
+
+980 g/kg
+
+185
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
+1 February 2015 31 January 2025 18
+
+The Union level risk assessment did not address all
+potential uses; certain uses, such as outdoor application
+and use by non-professionals, were excluded. When
+assessing the application for authorisation of a product
+in accordance with Articles 11 and 17 OBP, the assessment authorities shall assess, where relevant for the
+particular product, those uses or exposure scenarios
+and those risks to human populations and to environmental compartments that have not been representatively addressed in the Union level risk assessment.
+Products shall not be authorised for application by
+brushing, unless data are submitted demonstrating that
+the product will meet the requirements of Articles 11
+and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
+For products containing thiamethoxam that may lead to
+residues in food or feed, the assessment authorities
+shall verify the need to set new or to amend existing
+maximum residue levels (MRLs) according to the XCO
+or FsBO, and take any appropriate risk mitigation
+measures ensuring that the applicable MRLs are not
+exceeded.
+Products applied in such a way that emission via a
+sewage treatment plant or directly to surface water
+cannot be prevented shall not be authorised, unless data
+are submitted demonstrating that the product will meet
+the requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation
+measures.
+Authorisation is subject to the following conditions:
+1. Products authorised for professional use shall be
+used with appropriate personal protective equip-
 
 813.12
 
@@ -11000,84 +12607,20 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-mitted to demonstrate that the product will meet the
-requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
-Thiamethoxam
-
-166
-
-Thiamethoxam
-EG-Nr.: 428-650-4
-CAS-Nr.: 153719-23-4
-
-980 g/kg
-
-1 February 2015 31 January 2025 18
-
-The Union level risk assessment did not address all
-potential uses; certain uses, such as outdoor application
-and use by non-professionals, were excluded. When
-assessing the application for authorisation of a product
-in accordance with Articles 11 and 17 OBP, the assessment authorities shall assess, where relevant for the
-particular product, those uses or exposure scenarios
-and those risks to human populations and to environmental compartments that have not been representatively addressed in the Union level risk assessment.
-Products shall not be authorised for application by
-brushing, unless data are submitted demonstrating that
-the product will meet the requirements of Articles 11
-and 17 OBP, if necessary by the application of appropriate risk mitigation measures.
-For products containing thiamethoxam that may lead to
-residues in food or feed, the assessment authorities
-shall verify the need to set new or to amend existing
-maximum residue levels (MRLs) according to the
-Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance of
-26 October 2011 (FsBO), and take any appropriate risk
-mitigation measures ensuring that the applicable MRLs
-are not exceeded.
-Products applied in such a way that emission via a
-sewage treatment plant or directly to surface water
-cannot be prevented shall not be authorised, unless data
-are submitted demonstrating that the product will meet
-
-813.12
-
-Biocidal Products Ordinance
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
-the requirements of Articles 11 and 17 OBP, if necessary by the application of appropriate risk mitigation
-measures.
-Authorisation is subject to the following conditions:
-1. Products authorised for professional use shall be
-used with appropriate personal protective equipment, unless it can be demonstrated in the application for product authorisation that risks to professional users can be reduced to an acceptable level
+ment, unless it can be demonstrated in the application for product authorisation that risks to professional users can be reduced to an acceptable level
 by other means.
 2. Where appropriate, measures shall be taken to
 protect honey bees.
 Tolylfluanid
 
-167
-
-Dichloro-N960 g/kg
-[(dimethylamino)sulphonyl]fluoro-N(ptolyl)methanesulphenamide
+Dichloro-N[(dimethylamino)sulphonyl]fluoroN-(p-tolyl)methanesulphenamide
 EC No: 211-986-9
 CAS No: 731-27-1
+
+960 g/kg
 
 1 October 2011
 
@@ -11099,37 +12642,14 @@ measures must be taken to protect those compartments. In particular, labels and/
 of products authorised for industrial or professional
 use shall indicate that freshly treated timber must be
 stored after treatment under shelter and/or on impermeable hard standing to prevent direct losses to
-
-813.12
-
-Chemicals
-
-Common name
-
-IUPAC211 name
-Identification numbers
-
-Minimum purity of the Date of inclusion
-active substance in the
-biocidal product as placed
-on the market212
-
-Expiry date of
-inclusion
-
-Product Specific provisions 213
-type
-
 soil or water and that any losses must be collected
 for reuse or disposal.
+
 Tolylfluanid
 
-168
+Dichloro-N-[(dimethylamino)sulphonyl]fluoro-N(p-tolyl)methane-
 
-Dichloro-N960 g/kg
-[(dimethylamino)sulphonyl]fluoro-N(ptolyl)methanesulphenamide
-EC No: 211-986-9
-CAS No: 731-27-1
+960 g/kg
 
 1 July 2016
 
@@ -11142,6 +12662,35 @@ The product assessment shall pay particular attention to
 the exposures, the risks and the efficacy linked to any
 uses covered by an application for authorisation, but
 not addressed in the Union level risk assessment of the
+
+186
+
+813.12
+
+Biocidal Products Ordinance
+
+Common name
+
+IUPAC211 name
+Identification numbers
+
+sulphenamide
+EC No: 211-986-9
+CAS No: 731-27-1
+
+187
+
+Minimum purity of the Date of inclusion
+active substance in the
+biocidal product as placed
+on the market212
+
+Expiry date of
+inclusion
+
+Product Specific provisions213
+type
+
 active substance. In the event that products containing
 tolylfluanid are subsequently authorised for use by
 non-professional users, persons making products
@@ -11162,11 +12711,14 @@ products authorised shall indicate that application,
 maintenance and repair activities shall be conducted
 within a contained area, on an impermeable hard
 standing with bunding or on soil covered with an
-impermeable material to prevent losses and mini-
+impermeable material to prevent losses and minimise emissions to the environment, and that any
+losses or waste containing tolylfluanid shall be collected for reuse or disposal.
+5. For products that may lead to residues in food or
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -11181,18 +12733,12 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-mise emissions to the environment, and that any
-losses or waste containing tolylfluanid shall be collected for reuse or disposal.
-5. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 For treated articles, the following condition applies:
 where a treated article has been treated with or intentionally incorporates one or more biocidal products
 containing tolylfluanid, and where necessary due to the
@@ -11206,7 +12752,7 @@ subparagraph of Article 58(3) of Regulation (EU) No
 528/2012.
 Tralopyril
 
-169
+188
 
 IUPAC Name: 4-bromo- 975 g/kg
 2-(4-chlorophenyl)-5(trifluoromethyl)-1Hpyrrole-3- carbonitrile EC
@@ -11226,10 +12772,14 @@ not addressed in the Union level risk assessment of the
 active substance. In the event that products containing
 tralopyril are subsequently authorised for use in nonprofessional antifouling products, persons making
 products containing tralopyril available on the market
+for non-professional users shall ensure that the products are supplied with appropriate gloves. Authorisations are subject to the following conditions:
+1. For industrial or professional users, safe operational
+procedures and appropriate organisational measures
+shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -11244,13 +12794,9 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-for non-professional users shall ensure that the products are supplied with appropriate gloves. Authorisations are subject to the following conditions:
-1. For industrial or professional users, safe operational
-procedures and appropriate organisational measures
-shall be established. Where exposure cannot be reduced to an acceptable level by other means, products shall be used with appropriate personal protective equipment.
 2. Labels and, where provided, instructions for use
 shall indicate that children shall be kept away until
 treated surfaces are dry.
@@ -11262,18 +12808,16 @@ standing with bunding or on soil covered with an
 impermeable material to prevent losses and minimise emissions to the environment, and that any
 losses or waste containing tralopyril shall be collected for reuse or disposal.
 4. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the Xenobiotic Substances and Components Ordinance of
-26 June 1995 (XCO) or Feedstuffs Book Ordinance
-of 26 October 2011 (FsBO) shall be verified, and
-any appropriate risk mitigation measures shall be
-taken to ensure that the applicable MRLs are not
-exceeded.
+feed, the need to set new or to amend existing maximum residue levels (MRLs) according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
+the applicable MRLs are not exceeded.
 
-170
+189
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -11304,7 +12848,7 @@ demonstrated in the application for product authorisation that risks can be redu
 
 Warfarin
 
-(RS)-4-hydroxy-3(3-oxo-1phenylbutyl)coumarin
+(RS)-4-hydroxy-3-(3oxo-1-phenylbutyl)coumarin
 EC No: 201-377-6
 CAS No: 81-81-2
 
@@ -11321,7 +12865,7 @@ amongst others, the possibility of restriction to professional use only, setting
 package size and laying down obligations to use
 tamper resistant and secured bait boxes.
 
-171
+190
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -11333,35 +12877,51 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+1 February 2012 30 June 2018
+
+Product Specific provisions213
 type
 
-1 February 2012 31 January 2017 14
+14
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
 IUPAC211 name
 Identification numbers
 
+Warfarin
+sodium
+
+Sodium 2-oxo-3-(3-oxo- 910 g/kg
+1-phenylbutyl)chromen4-olate
+EC No: 204-929-4
+CAS No: 129-06-6
+
+(Z,E)-tetradeca- (9Z,12E)-Tetradeca-9,
+9, 12-dienyl
+12-dien-1-yl acetate
+acetate
+EC No: n.a.
+CAS No: 30507-70-1
+
+191
+
 Minimum purity of the Date of inclusion
 active substance in the
 biocidal product as placed
 on the market212
 
+977 g/kg
+
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
-
-Warfarin sodium Sodium 2-oxo-3-(3-oxo- 910 g/kg
-1-phenylbutyl)chromen-4olate
-EC No: 204-929-4
-CAS No: 129-06-6
 
 1 February 2012 31 January 2017 14
 
@@ -11378,12 +12938,6 @@ amongst others, the possibility of restriction to professional use only, setting
 package size and laying down obligations to use
 tamper resistant and secured bait boxes.
 
-(Z,E)-tetradeca- (9Z,12E)-Tetradeca9, 12-dienyl
-9, 12-dien-1-yl acetate
-acetate
-EC No: n.a.
-CAS No: 30507-70-1
-
 1 February 2013 31 January 2023 19
 
 When assessing an application for authorisation of a
@@ -11398,13 +12952,9 @@ Labels for biocidal products containing (Z,E)- tetradeca-9,12-dienyl acetate sha
 shall not be used in spaces where un-packaged food or
 feed is kept.
 
-172
-
-977 g/kg
-
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Common name
 
@@ -11415,12 +12965,11 @@ Zineb
 
 IUPAC Name:
 940 g/kg
-Zinc ethylenebis(dithiocarbamate)
-(polymeric)
+Zinc ethylenebis(dithiocarbamate) (polymeric)
 EC No: 235-180-1
 CAS No: 12122-67-7
 
-173
+192
 
 Minimum purity of the Date of inclusion
 active substance in the
@@ -11432,7 +12981,7 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
 31 December
@@ -11464,12 +13013,13 @@ impermeable material to prevent losses and minimise emissions to the environment
 losses or waste containing zineb shall be collected
 for reuse or disposal.
 4. For products that may lead to residues in food or
-feed, the need to set new or to amend existing maximum residue levels (MRLs according to the Xenobiotic Substances and Components Ordinance of 26
-June 1995 (XCO) or Feedstuffs Book Ordinance of
+feed, the need to set new or to amend existing maximum residue levels (MRLs according to the XCO
+or FsBO shall be verified, and any appropriate risk
+mitigation measures shall be taken to ensure that
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
 Common name
 
@@ -11484,12 +13034,10 @@ on the market212
 Expiry date of
 inclusion
 
-Product Specific provisions 213
+Product Specific provisions213
 type
 
-26 October 2011 (FsBO) shall be verified, and any
-appropriate risk mitigation measures shall be taken
-to ensure that the applicable MRLs are not exceeded.
+the applicable MRLs are not exceeded.
 Where a treated article has been treated with or intentionally incorporates zineb, and where necessary due to
 the possibility of skin contact as well as the release of
 zineb under normal conditions of use, the person
@@ -11499,18 +13047,18 @@ risk of skin sensitisation, as well as the information
 referred to in the second subparagraph of Article 58(3)
 of Regulation (EU) No 528/2012.
 
-174
+193
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
-Annex 3238
+Annex 3226
 (Art. 2 para. 5)
 
 Correspondences between expressions, legislation and
 individual provisions
-For the correct interpretation of Regulation (EU) No 528/2012239, to which reference
+For the correct interpretation of Regulation (EU) No 528/2012227, to which reference
 is made in this Ordinance, the following correspondences between expressions,
 legislation and individual provisions apply:
 
@@ -11552,23 +13100,23 @@ paragraph 2 letter e
 Receiving/evaluating competent authority Notification Authority/assessment authorities
 Simplified authorisation procedure
 
+226
+
 Simplified authorisation
 
-238
-
-Amended by No. II para. 1 of the Ordinance of 20 June 2014, (AS 2014 2073). Corrected
-in accordance with No. 2 of the Ordinance of 5 June 2015 (AS 2015 1985) and Annex 6
+Amended by No. II para. 1 of the Ordinance of 20 June 2014, (AS 2014 2073). Revised in
+accordance with No. II of the Ordinance of 5 June 2015 (AS 2015 1985) and Annex 6
 No. 4 of the Waste Ordinance of 4 December 2015, in force since 1 January 2016
 (AS 2015 5699).
-239 See footnote to Art. 1b para. 3.
+227 See footnote to Art. 1b para. 3.
 
-175
+194
 
 813.12
 
-2
+Biocidal Products Ordinance
 
-Chemicals
+2
 
 Swiss provisions corresponding to EU legislation cited in
 Regulation (EU) No 528/2012 and to individual EU provisions
@@ -11589,21 +13137,21 @@ Legislation on the protection of workers
 
 Directive 2008/98/EC
 
-Waste Ordinance of 4 December 2015240 ;
-Ordinance of 22 June 2005241 on the
+Waste Ordinance of 4 December 2015228 ;
+Ordinance of 22 June 2005229 on the
 Movement of Wastes
 
 Regulation (EC) No 850/2004
 
-Annexes 1.1, 1.9 and 1.16 ORRChem242
+Annexes 1.1, 1.9 and 1.16 ORRChem230
 
 Regulation (EC) No 689/2008
 
-PIC Ordinance of 10 November 2004243
+PIC Ordinance of 10 November 2004231
 
 Art. 31 of the REACH Regulation
 
-Art. 20 ChemO244
+Art. 20 ChemO232
 
 Art. 59 of the REACH Regulation
 
@@ -11618,13 +13166,11 @@ No 528/2012
 
 Annex 10
 
-240
-241
-242
-243
-244
-
-176
+228
+229
+230
+231
+232
 
 SR 814.600
 SR 814.610
@@ -11632,23 +13178,26 @@ SR 814.81
 SR 814.82
 SR 813.11
 
-Biocidal Products Ordinance
-
-813.12
-Annex 4245
-
-245
-
-Repealed by No. II para. 1 of the Ordinance of 28 Feb. 2007, with effect from
-1 April 2007 (AS 2007 851).
-
-177
+195
 
 813.12
 
 Chemicals
 
-Annex 5246
+Annex 4233
+
+233
+
+196
+
+Repealed by No. II para. 1 of the Ordinance of 28 Feb. 2007, with effect from
+1 April 2007 (AS 2007 851).
+
+813.12
+
+Biocidal Products Ordinance
+
+Annex 5234
 (Art. 14 para. 2 let. a)
 
 Application for authorisation AL or AnL
@@ -11675,7 +13224,7 @@ General provisions
 1 The documents must be presented to the Notification Authority in the form of
 
 technical dossiers.
-2 The requirements of the Annexes to Regulation (EU) No 528/2012247 must be met
+2 The requirements of the Annexes to Regulation (EU) No 528/2012235 must be met
 
 in accordance with the latest scientific and technical developments.
 
@@ -11704,18 +13253,18 @@ for classification and labelling, Articles 35 and 38 of the present Ordinance ap
 graph 1 of Regulation (EU) No 528/2012, evidence must be provided that the provisions concerning exceptions specified in Article 5 paragraph 2 of Regulation (EU)
 No 528/2012 are applicable.
 
-246
+234
 
-Amended by No. II para. 1 of the Ordinance of 20 June 2014, (AS 2014 2073). Corrected
-in accordance with No. 2 of the Ordinance of 5 June 2015, in force since 1 July 2015
+Amended by No. II para. 1 of the Ordinance of 20 June 2014, (AS 2014 2073). Revised in
+accordance with No. II of the Ordinance of 5 June 2015, in force since 1 July 2015
 (AS 2015 1985).
-247 See footnote to Art. 1b para. 3.
+235 See footnote to Art. 1b para. 3.
 
-178
-
-Biocidal Products Ordinance
+197
 
 813.12
+
+Chemicals
 
 4 For biocidal products, a summary of the product characteristics must be presented
 
@@ -11750,7 +13299,7 @@ Prescribed methods of detection and identification
 
 1 Detection and identification must be carried out using the methods described in
 
-Regulation (EC) No 440/2008248.
+Regulation (EC) No 440/2008236.
 2 If a method is inappropriate or is not described, internationally recognised methods
 
 should be used as far as possible; these must be justified.
@@ -11758,42 +13307,42 @@ should be used as far as possible; these must be justified.
 
 a.
 
-in accordance with Directive 2010/63/EU 249; and
+in accordance with Directive 2010/63/EU237; and
 
 b.
 
 in compliance with the principles and requirements of Good Laboratory
-Practice specified in Article 43 paragraphs 4 and 5 of the ChemO250.
+Practice specified in Article 43 paragraphs 4 and 5 of the ChemO238.
 
 4 Paragraph 3 does not apply to detection and identification tests which were started
 
 before 1 March 2000.
 
-248
+236
 
 Commission Regulation (EC) No 440/2008 of 30 May 2008 laying down test methods
 pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH),
 OJ L 142 of 31 May 2008, p. 1; last amended by Regulation (EC) No 260/2014, OJ L 81
 of 19 March 2014, p. 1.
-249 Directive 2010/63/EU of the European Parliament and of the Council of 22 September
+237 Directive 2010/63/EU of the European Parliament and of the Council of 22 September
 2010 on the protection of animals used for scientific purposes, OJ L 276 of 20 October
 2010, p. 33.
-250 SR 813.11
+238 SR 813.11
 
-179
+198
 
-813.12
+Biocidal Products Ordinance
 
 2.4
 
-Chemicals
+813.12
 
 Other methods of detection and identification
 
 1 Where detection and identification data exist that were generated before the com-
 
 mencement of this Ordinance by methods other than those laid down in Annex V to
-Directive 67/548/EEC251, the adequacy of such data for the purposes of this Ordinance, or the need to conduct new detection and identification tests in accordance
+Directive 67/548/EEC239, the adequacy of such data for the purposes of this Ordinance, or the need to conduct new detection and identification tests in accordance
 with to Regulation (EC) 440/2008, must be determined on a case-by-case basis.
 2 Testing on vertebrates must be minimised.
 
@@ -11803,6 +13352,9 @@ Letter of access and reference
 
 If the Notification Authority is already in possession of the complete documentation
 specified in Numbers 1 and 2, the applicant may:
+
+4
+
 a.
 
 submit a letter of access; or
@@ -11810,8 +13362,6 @@ submit a letter of access; or
 b.
 
 if the data protection period specified in Article 28 has expired: make reference to the documentation.
-
-4
 
 Assessment and conclusions of an EU or EFTA Member State
 
@@ -11823,16 +13373,17 @@ No 528/2012, or, for active substances, in accordance with Article 8 paragraph 1
 Regulation (EU) No 528/2012, from the competent authority of an EU or EFTA
 Member State.
 
-251
-
-180
+239
 
 See footnote to Art. 2 para. 2 let. a no. 1.
 
-Biocidal Products Ordinance
+199
 
 813.12
-Annex 6252
+
+Chemicals
+
+Annex 6240
 (Art. 14 para. 2 let. b)
 
 Application for simplified authorisation
@@ -11861,7 +13412,7 @@ full composition of the biocidal product;
 
 e.
 
-a summary of the biocidal product characteristics in accordance with Article 20 paragraph 1 letter a point ii of Regulation (EU) No 528/2012253;
+a summary of the biocidal product characteristics in accordance with Article 20 paragraph 1 letter a point ii of Regulation (EU) No 528/2012241;
 
 f.
 
@@ -11889,20 +13440,20 @@ b.
 samples of packaging, drafts for labelling and for leaflets, as well as a draft
 label.
 
-252
+240
 
-Amended by No. II para. 1 of the Ordinance of 20 June 2014, (AS 2014 2073). Corrected
-in accordance with No. 2 of the Ordinance of 5 June 2015, in force since 1 July 2015
+Amended by No. II para. 1 of the Ordinance of 20 June 2014, (AS 2014 2073). Revised in
+accordance with No. II of the Ordinance of 5 June 2015, in force since 1 July 2015
 (AS 2015 1985).
-253 See footnote to Art. 1b para. 3.
+241 See footnote to Art. 1b para. 3.
 
-181
+200
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
-Annex 7254
+Annex 7242
 (Art. 14 para. 2 let. c and Art. 14a)
 
 Application for recognition of an authorisation
@@ -11923,7 +13474,7 @@ b.
 for recognition of a Union authorisation:
 1. a summary of the biocidal product characteristics in accordance with
 Article 20 paragraph 1 letter a point ii of Regulation (EU)
-No 528/2012255,
+No 528/2012243,
 2. a letter of access for the active substances contained in the biocidal
 product,
 3. assessment reports from EU or EFTA authorities or the ECHA opinion
@@ -11957,45 +13508,44 @@ b.
 
 the final assessment report and summary of the biocidal product characteristics.
 
-254
+242
 
-Amended by No. II para. 1 of the Ordinance of 20 June 2014, (AS 2014 2073). Corrected
-in accordance with No. 2 of the Ordinance of 5 June 2015, in force since 1 July 2015
+Amended by No. II para. 1 of the Ordinance of 20 June 2014, (AS 2014 2073). Revised in
+accordance with No. II of the Ordinance of 5 June 2015, in force since 1 July 2015
 (AS 2015 1985).
-255 See footnote to Art. 1b para. 3.
+243 See footnote to Art. 1b para. 3.
 
-182
-
-Biocidal Products Ordinance
+201
 
 813.12
+
+Chemicals
 
 4 The Notification Authority may request from the applicant, for the biocidal product
 
 and the active substances contained therein, the documents specified in Annexes II,
 III and IV to Regulation (EU) No 528/2012.
 
-183
+202
+
+Biocidal Products Ordinance
 
 813.12
+Annex 7bis 244
 
-Chemicals
-
-Annex 7bis 256
-
-256
-
-184
+244
 
 Inserted by No. II para. 3 of the Ordinance of 22 April 2009 (AS 2009 1759). Repealed
 by No. II para. 3 of the Ordinance of 20 June 2014, with effect from 15 July 2014
 (AS 2014 2073).
 
+203
+
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
-Annex 8257
+Annex 8245
 (Art. 14 para. 2 let. d)
 
 Application for authorisation AN
@@ -12066,20 +13616,20 @@ Additional requirements
 1 An authorisation AN shall only be granted if the persons supplying the active
 
 substances contained in the biocidal product are included in the list specified in
-Article 95 paragraph 1 of Regulation (EU) No 528/2012258 or if the following documents are submitted:
+Article 95 paragraph 1 of Regulation (EU) No 528/2012246 or if the following documents are submitted:
 
-257
+245
 
-Amended by No. II para. 1 of the Ordinance of 20 June 2014 (AS 2014 2073). Corrected
-in accordance with No. 2 of the Ordinance of 5 June 2015, in force since 1 July 2015
-(AS 2015 1985) and according to correction from 17 November 2015 (AS 2015 1985).
-258 See footnote to Art. 1b para. 3.
+Amended by No. II para. 1 of the Ordinance of 20 June 2014 (AS 2014 2073). Revised in
+accordance with No. II of the Ordinance of 5 June 2015, in force since 1 July 2015
+(AS 2015 1985) and the correction of 17 November 2015 (AS 2015 1985).
+246 See footnote to Art. 1b para. 3.
 
-185
+204
+
+Biocidal Products Ordinance
 
 813.12
-
-Chemicals
 
 a.
 
@@ -12089,7 +13639,7 @@ the biocidal product;
 b.
 
 documents complying with Annex II to Regulation (EU) No 528/2012 or
-with Annex IIA or IVA and, where relevant, IIIA to Directive 98/8/EC 259;
+with Annex IIA or IVA and, where relevant, IIIA to Directive 98/8/EC247;
 
 c.
 
@@ -12102,7 +13652,7 @@ expired.
 
 2 For data on existing active substances listed in combination with a product type in
 
-Annex II to Regulation (EC) No 1062/2014260 – including data not involving tests
+Annex II to Regulation (EC) No 1062/2014248 – including data not involving tests
 on vertebrates –Article 29a applies.
 3 Paragraphs 1 and 2 do not apply to biocidal products containing only active sub-
 
@@ -12122,7 +13672,7 @@ the information specified in Number 1;
 
 b.
 
-information specified in Annex II to Regulation (EC) No 1896/2000261;
+information specified in Annex II to Regulation (EC) No 1896/2000249;
 
 c.
 
@@ -12143,24 +13693,24 @@ ed and of the methods used or a bibliographical reference to those methods.
 Methods of detection and identification
 Prescribed methods of detection and identification
 
-1 As a general rule, detection and identification must be carried out using the methods described in Regulation (EC) No 440/2008262.
+1 As a general rule, detection and identification must be carried out using the methods described in Regulation (EC) No 440/2008250.
 
-259
-260
-261
+247
+248
+249
 
 See footnote to Art. 28 para. 4.
 See footnote to Art. 7 para. 1 let. b.
 Commission Regulation (EC) No 1896/2000 of 7 September 2000 on the first phase of
 the programme referred to in Article 16(2) of Directive 98/8/EC of the European Parliament and of the Council on biocidal products, OJ L 228 of 8 September 2000, p. 6; last
 amended by Regulation (EC) No 2032/2003, OJ L 307 of 24 November 2003, p. 1.
-262 See footnote to Annex 5 No. 2.3 para. 1.
+250 See footnote to Annex 5 No. 2.3 para. 1.
 
-186
-
-Biocidal Products Ordinance
+205
 
 813.12
+
+Chemicals
 
 2 If a method is inappropriate or is not described, internationally recognised methods
 
@@ -12169,12 +13719,12 @@ should be used as far as possible; these must be justified.
 
 a.
 
-in accordance with Directive 2010/63/EU263; and
+in accordance with Directive 2010/63/EU251; and
 
 b.
 
 in compliance with the principles and requirements of Good Laboratory
-Practice specified in Article 43 paragraphs 4 and 5 of the ChemO264.
+Practice specified in Article 43 paragraphs 4 and 5 of the ChemO252.
 
 4 Paragraph 3 does not apply to detection and identification tests which were started
 
@@ -12187,25 +13737,25 @@ Other methods of detection and identification
 1 Where detection and identification data exist that were generated before the com-
 
 mencement of this Ordinance by methods other than those laid down in Annex V to
-Directive 67/548/EEC265, the adequacy of such data for the purposes of this Ordinance, or the need to conduct new detection and identification tests in accordance
+Directive 67/548/EEC253, the adequacy of such data for the purposes of this Ordinance, or the need to conduct new detection and identification tests in accordance
 with Regulation (EC) 440/2008, must be determined on a case-by-case basis.
 2 Testing on vertebrates must be minimised.
 
-263
+251
 
 Directive 2010/63/EU of the European Parliament and of the Council of 22 September
 2010 on the protection of animals used for scientific purposes, OJ L 276 of 20 October
 2010, p. 33.
-264 SR 813.11
-265 See footnote to Art. 2 para. 2 let. a no. 1.
+252 SR 813.11
+253 See footnote to Art. 2 para. 2 let. a no. 1.
 
-187
+206
 
 813.12
 
-Chemicals
+Biocidal Products Ordinance
 
-Annex 8a266
+Annex 8a254
 (Art. 14 para. 2 let. e)
 
 Application for authorisation for parallel trade
@@ -12256,31 +13806,32 @@ name and authorisation number of the reference product.
 
 original instructions for use referred to in paragraph 1 letter d.
 
-266
-
-188
+254
 
 Inserted by No. II para. 4 of the Ordinance of 20 June 2014, in force since 15 July 2014
 (AS 2014 2073).
 
-Biocidal Products Ordinance
-
-813.12
-Annex 9267
-
-267
-
-Repealed by No. II para. 3 of the Ordinance of 20 June 2014, with effect from
-15 July 2014 (AS 2014 2073).
-
-189
+207
 
 813.12
 
 Chemicals
 
-Annex 10268
-(Art. 2 para. 1 let. b, Art. 4 para. 1 and Art. 50 para. 3 let. a, and Annexes 6–8)
+Annex 9255
+
+255
+
+208
+
+Repealed by No. II para. 3 of the Ordinance of 20 June 2014, with effect from
+15 July 2014 (AS 2014 2073).
+
+Biocidal Products Ordinance
+
+813.12
+
+Annex 10256
+(Art. 2 para. 1 let. b, 4 para. 1, 50 para. 3 let. a, and Annexes 6–8)
 
 Product types
 Main group 1: Disinfectants
@@ -12292,10 +13843,6 @@ Human hygiene biocidal products
 Products in this group are biocidal products used for human hygiene purposes,
 applied on or in contact with human skin or scalps for the primary purpose of disinfecting the skin or scalp.
 Product type 2:
-
-Disinfectants and algaecides not intended for direct application
-to humans or animals
-
 a.
 
 Products used for the disinfection of surfaces, materials, equipment and furniture which are not used for direct contact with food or feeding stuffs. Usage areas include, inter alia, swimming pools, aquariums, bathing and other
@@ -12333,21 +13880,24 @@ housing or transportation of animals.
 Product type 4:
 a.
 
-268
+256
 
-190
+Disinfectants and algaecides not intended for direct application
+to humans or animals
 
 Food and feed area biocidal products
 
 Products used for the disinfection of equipment, containers, consumption
 utensils, surfaces or pipework associated with the production, transport,
-Amended by No. II para. 1 of the Ordinance of 20 June 2014,(AS 2014 2073). Corrected
-in accordance with No. 2 of the Ordinance of 5 June 2015, in force since 1 July 2015
+Amended by No. II para. 1 of the Ordinance of 20 June 2014,(AS 2014 2073). Revised in
+accordance with No. II of the Ordinance of 5 June 2015, in force since 1 July 2015
 (AS 2015 1985).
 
-Biocidal Products Ordinance
+209
 
 813.12
+
+Chemicals
 
 storage or consumption of food or feed or drinks (including drinking water)
 for humans and animals.
@@ -12415,12 +13965,13 @@ Construction material preservatives
 
 Products used for preservation of masonry, composite materials or other construction materials other than wood by the control of microbiological and algal attack.
 
-191
+210
 
-813.12
+Biocidal Products Ordinance
+
 Product type 11:
 
-Chemicals
+813.12
 
 Preservatives for liquid-cooling and processing systems
 
@@ -12479,13 +14030,12 @@ such as birds, fish and rodents), by repelling or attracting, including those th
 used for human or veterinary hygiene either directly on the skin or indirectly in the
 environment of humans or animals.
 
-192
-
-Biocidal Products Ordinance
-
-Product type 20:
+211
 
 813.12
+Product type 20:
+
+Chemicals
 
 Control of other vertebrates
 
@@ -12507,10 +14057,4 @@ Embalming and taxidermist fluids
 Products used for the disinfection and preservation of human or animal corpses, or
 parts thereof.
 
-193
-
-813.12
-
-194
-
-Chemicals
+212
