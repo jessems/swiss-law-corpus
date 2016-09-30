@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.1"
 title: "Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/122480/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/122484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22094"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ geregelt sind, sind die Bestimmungen des kantonalen Rechts über die und Verfahr
 Organisation des Steueramtes, der Gemeindesteuerämter, des Steuerrekursgerichts und des Verwaltungsgerichts sowie über das Verfahren
 vor diesen Behörden sinngemäss auf die Bundessteuerbehörden anwendbar.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 1
 
@@ -66,57 +66,60 @@ Rechtsprechung zur direkten Bundessteuer.
 2 . . .13
 
 Dienstabteilung
-Bundessteuer7
+Inkasso
 
-§ 6. Der Dienstabteilung Bundessteuer7 kommen zu:
+§ 6.15 Der Dienstabteilung Inkasso kommen zu:
 a. die Mitwirkung bei der Veranlagung nach Massgabe der Vorschriften dieser Verordnung,
-b. die Führung des Registers der Steuerpflichtigen (Art. 122 DBG),
-c.8
-d.10 die Erhebung von Beschwerden gegen Veranlagungsverfügungen
+b.10 die Erhebung von Beschwerden gegen Veranlagungsverfügungen
 und Einspracheentscheide beim Steuerrekursgericht (Art. 141
 Abs. 1 DBG),
-e. der gesamte Steuerbezug (Art. 160 ff. DBG),
-f.
-die Durchführung des Steuererklärungsverfahrens und die Veranlagung der Steuer für natürliche Personen ohne Staatssteuerpflicht (Art. 3 Abs. 5 DBG),
-g. die Durchführung des Steuererklärungsverfahrens für die direkte
-Bundessteuer und ab Kalenderjahr 2000 auch für die Staats- und
-Gemeindesteuern bei juristischen Personen,
-h. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG),
-i.13
-j.13
-k. der Entscheid über die Rückforderung von bezahlten Steuern
+c. der gesamte Steuerbezug (Art. 160 ff. DBG),
+d. der Entscheid über die Rückforderung von bezahlten Steuern
 (Art. 168 Abs. 3 DBG),
-l.13
-m. der Entscheid über die Löschung im Handelsregister (Art. 171
-DBG),
-n. der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG),
-o. die Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten (Art. 174 DBG),
+e. die Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten gemäss Art. 174 Abs. 1 Bst. a DBG,
+f.9 die Vertretung des Staates in diesen Verfahren vor Gericht und
+die Ergreifung von Rechtsmitteln, soweit diese Verordnung keine
+andere Stelle für zuständig erklärt.
 
+Gruppe
+Bezugsdienste
+
+§ 6 a. 1 Der Gruppe Bezugsdienste kommen zu:15
+a. der Entscheid über einen Steuererlass,
+b. die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und 173
+DBG),
+c. Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten
+gemäss Art. 174 Abs. 1 Bst. b und c DBG,
+d. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG).
+2 Der Gruppe Bezugsdienste können weitere Aufgaben im Bereiche
+des Steuerbezugs zugewiesen werden.
+
+Dienstabteilung
+Akten- und
+Datenpflege
+
+§ 6 b.14 Der Dienstabteilung Akten- und Datenpflege kommen zu:
+a. die Führung des Registers der Steuerpflichtigen (Art. 122 DBG),
+b. die Vorbereitung des Veranlagungsverfahrens von natürlichen Personen ohne Staatssteuerpflicht (Art. 3 Abs. 5 DBG),
 2
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
-p.
-q.
-r.
-s.9
-
 634.1
 
-die Festsetzung des Pauschalanteils des Bundes am Quellensteuerertrag (Art. 17 Abs. 2 QStV5),
-die Abrechnung mit dem Bund (Art. 196 DBG),
-die Repartition der kantonalen Anteile an der direkten Bundessteuer (Art. 111 Abs. 2 und 197 DBG),
-die Vertretung des Staates in diesen Verfahren vor Gericht und
-die Ergreifung von Rechtsmitteln, soweit diese Verordnung keine
-andere Stelle für zuständig erklärt.
-
-§ 6 a.11 1 Der Gruppe Bezugsdienste kommen zu:
-Gruppe
-a. der Entscheid über einen Steuererlass; vorbehalten bleibt § 10 lit. g, Bezugsdienste
-b. die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und 173
-DBG).
-2 Der Gruppe Bezugsdienste können weitere Aufgaben im Bereiche
-des Steuerbezugs zugewiesen werden.
+c. die Durchführung des Steuererklärungsverfahrens für juristische
+Personen,
+d. der Entscheid über die Löschung im Handelsregister (Art. 171
+DBG),
+e. der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG).
+§ 6 c.14 Der Dienstabteilung Rechnungswesen und Controlling Dienstabteilung
+Rechnungskommen zu:
+wesen und
+a. die Festsetzung des Pauschalanteils des Bundes am Quellensteuer- Controlling
+ertrag (Art. 17 Abs. 2 Verordnung des EFD vom 19. Oktober 1993
+über die Quellensteuer bei der direkten Bundessteuer5),
+b. die Abrechnung mit dem Bund (Art. 196 DBG),
+c. die Repartition der kantonalen Anteile an der direkten Bundessteuer (Art. 111 Abs. 2 und 197 DBG).
 § 7.7 Den Divisionen und der Dienstabteilung Inventarkontrolle/ Divisionen und
 Dienstabteilung
 Erbschaftssteuer kommen zu:
@@ -133,20 +136,24 @@ Steuerrekursgericht.
 § 8. Der Dienstabteilung Spezialdienste7 kommen zu:
 Dienstabteilung
 7
-a. die Einleitung des Nachsteuer- und Bussenverfahrens wegen Steuer- Spezialdienste
-hinterziehung, die Ermittlung der Nachsteuergrundlagen sowie die
-Festsetzung von Nachsteuern und Bussen wegen Steuerhinterziehung (Art. 175, 176, 177, 178 und 181 DBG),
-b. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von Quellensteuern (Art. 188 Abs. 1 DBG),
-c. der Erlass von Haftungsverfügungen (Art. 177 Abs. 1 und 179
-Abs. 1 DBG),
+a. die Einleitung des Nachsteuer- und Bussenverfahrens wegen Spezialdienste
+Steuerhinterziehung, die Ermittlung der Nachsteuergrundlagen
+sowie die Festsetzung von Nachsteuern und Bussen wegen Steuerhinterziehung (Art. 175, 176, 177, 178 und 181 DBG),
+b. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von
+Quellensteuern (Art. 188 Abs. 1 DBG),
+c.15 der Erlass von Haftungsverfügungen (Art. 177 Abs. 1 DBG),
 d.7 die Vertretung des Staates in diesen Verfahren vor Strafuntersuchungsbehörden, vor Gerichten und die Ergreifung der Rechtsmittel.
-1. 1. 16 - 91
+
+1. 10. 16 - 94
 
 3
 
 634.1
 Dienstabteilung
 Recht
+
+Dienstabteilung
+Quellensteuer7
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
@@ -161,31 +168,30 @@ beim Bundesgericht (Art. 146 DBG),
 c. die Vertretung des Staates im Beschwerdeverfahren vor dem Verwaltungsgericht und dem Bundesgericht, soweit diese Verordnung keine andere Stelle für zuständig erklärt.
 a.
 
-Dienstabteilung
-Quellensteuer7
+a.
+b.
+c.
+d.
 
-§ 10. Der Dienstabteilung Quellensteuer7 kommen zu:
-a. der Bezug der Quellensteuern für natürliche und juristische Personen,
-b. die Veranlagung des Bundessteueranteils nach Massgabe der Quellensteuerverordnungen I2 und II3,
-c. die Vertretung des Kantons bei der Festsetzung der Ansätze für die
+e.
+
+§ 10. Der Dienstabteilung Quellensteuer7 kommen zu:15
+die Veranlagung des Bundessteueranteils nach Massgabe der Quellensteuerverordnungen I2 und II3,
+die Vertretung des Kantons bei der Festsetzung der Ansätze für die
 Quellenbesteuerung natürlicher Personen (Art. 85 Abs. 2 DBG),
-d. der Erlass von Haftungsverfügungen (Art. 88 Abs. 3, 92 Abs. 4 und
+der Erlass von Haftungsverfügungen (Art. 88 Abs. 3, 92 Abs. 4 und
 100 Abs. 2 DBG),
-e. die Vertretung des Kantons bei der Festlegung von Bezugsminima
+die Vertretung des Kantons bei der Festlegung von Bezugsminima
 bei der Erhebung der Quellensteuer von Künstlern, Sportlern und
 Referenten (Art. 92 Abs. 5 DBG),
-f.
-die Erstellung der jährlichen Abrechnungen über die Quellensteuern (Art. 89 und 101 DBG),
-g.12 der Entscheid über den Erlass von Quellensteuern.
+die Erstellung der jährlichen Abrechnungen über die Quellensteuern (Art. 89 und 101 DBG).
+
+g.16
 h.13
+Übrige Organisationseinheiten
 
-Übrige Dienstabteilungen
-
-§ 11.9 Die Dienstabteilungen Wertschriften und Logistik sowie
-die Gruppe Inspektorat stehen der Dienstabteilung Bundessteuer und
-den Divisionen einschliesslich der Dienstabteilung Inventarkontrolle/
-Erbschaftssteuer im Rahmen ihrer Aufgaben und Befugnisse auch für
-die Belange der direkten Bundessteuer zur Verfügung.
+§ 11.15 Die übrigen Organisationseinheiten des kantonalen Steueramtes stehen den in §§ 6–10 aufgeführten Organisationseinheiten im
+Rahmen ihrer Aufgaben und Befugnisse auch für die Belange der direkten Bundessteuer zur Verfügung.
 
 III. Gemeinden
 Zuständigkeit
@@ -193,6 +199,10 @@ Zuständigkeit
 § 12.9 Den Gemeindesteuerämtern kommen zu:
 a. die Durchführung des Steuererklärungsverfahrens gegenüber den
 in der Gemeinde steuerpflichtigen natürlichen Personen,
+b. die Veranlagung der direkten Bundessteuer von in der Gemeinde
+unbeschränkt steuerpflichtigen natürlichen Personen und von in
+der Gemeinde beschränkt steuerpflichtigen natürlichen Personen
+mit Wohnsitz im Ausland,
 
 4
 
@@ -200,15 +210,11 @@ Verordnung über die Durchführung der direkten Bundessteuer
 
 634.1
 
-b. die Veranlagung der direkten Bundessteuer von in der Gemeinde
-unbeschränkt steuerpflichtigen natürlichen Personen und von in
-der Gemeinde beschränkt steuerpflichtigen natürlichen Personen
-mit Wohnsitz im Ausland,
-c. die Meldung der provisorischen oder definitiven Bundessteuerfaktoren natürlicher Personen an die Dienstabteilung Bundessteuer7,
+c. die Meldung der provisorischen oder definitiven Bundessteuerfaktoren natürlicher Personen an die Dienstabteilung Inkasso15,
 d. die Beschaffung von Informationen und die Veranlagung gemäss
 den Weisungen des Steueramtes,
 e. die Meldung von Mutationen gemäss Weisungen des Steueramtes,
-f. die Mitwirkung beim Steuerbezug nach den besonderen Weisungen der Dienstabteilung Bundessteuer7,
+f. die Mitwirkung beim Steuerbezug nach den besonderen Weisungen der Dienstabteilung Inkasso15,
 g. die Aufnahme des Steuerinventars und die Siegelung beim Tode
 von Steuerpflichtigen (Art. 159 Abs. 1 DBG),
 h. die Mitwirkung bei der Erhebung der Quellensteuern nach Massgabe der Quellensteuerverordnungen I2 und II3.
@@ -226,23 +232,21 @@ Verwaltungsgericht erhoben werden (Art. 167 g Abs. 1 DBG).
 
 C. Ordentliches Veranlagungsverfahren
 I. Vorbereitungsverfahren
-§ 15. Die Meldungen über Mutationen werden für die steuer- Register
+§ 15.15 Die Meldungen über Mutationen werden für die steuer- Register
 pflichtigen natürlichen Personen mit Wohnsitz im Kanton von den
 Gemeindesteuerämtern, für alle übrigen Steuerpflichtigen von der
-Dienstabteilung Bundessteuer7 erstellt.
+Dienstabteilung Akten- und Datenpflege erstellt.
+§ 16.15 Die Grundbuchämter melden der Dienstabteilung Akten- Meldepflicht
+und Datenpflege den Erwerb von Liegenschaften durch im Ausland der Grundbuchämter
+domizilierte natürliche und juristische Personen.
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 5
 
 634.1
-Meldepflicht
-der Grundbuchämter
 
 Verordnung über die Durchführung der direkten Bundessteuer
-
-§ 16. Die Grundbuchämter melden der Dienstabteilung Bundessteuer7 den Erwerb von Liegenschaften durch im Ausland domizilierte
-natürliche und juristische Personen.
 
 II. Steuererklärung
 Öffentliche
@@ -253,11 +257,10 @@ Aufforderung
 Zustellung
 der Formulare
 
-§ 18. Die Formulare für die Steuererklärungen werden zugestellt:
-a. den natürlichen Personen, die am Ende der Steuerperiode Wohnsitz im Kanton haben, durch die Gemeindesteuerämter,
-b. den natürlichen Personen, die am Ende der Steuerperiode Wohnsitz in einem anderen Kanton haben, durch die Dienstabteilung
-Bundessteuer7,
-c. allen übrigen mutmasslich Steuerpflichtigen durch die Dienstabteilung Bundessteuer7.
+§ 18.15 Die Formulare für die Steuererklärungen werden zugestellt:
+a. den natürlichen Personen durch die Gemeindesteuerämter,
+b. den juristischen Personen durch die Dienstabteilung Akten- und
+Datenpflege.
 
 Rückgabe,
 Fristerstreckung
@@ -270,34 +273,36 @@ III. Veranlagung
 Eröffnung der
 Veranlagung
 
-§ 20.9 Die Dienstabteilung Bundessteuer, die Division, die Dienstabteilung Inventarkontrolle/Erbschaftssteuer oder das Gemeindesteueramt eröffnet den Steuerpflichtigen das Ergebnis der Veranlagung
+§ 20.9 Die Dienstabteilung Inkasso15, die Division, die Dienstabteilung Inventarkontrolle/Erbschaftssteuer oder das Gemeindesteueramt eröffnet den Steuerpflichtigen das Ergebnis der Veranlagung
 (Steuerfaktoren, Steuersätze, Beteiligungsabzug und Steuerbeträge).
 
 IV. Einsprache
 Verfahren und
 Register
 
-§ 21.9 1 Einsprachen sind bei den Zentralen Diensten der Dienstabteilung Logistik einzureichen.
-2 Die Zentralen Dienste führen das Register über die Einsprachen
-und übermitteln sie der zuständigen Division zur Prüfung und Entscheidung.
+§ 21.15 1 Einsprachen sind bei der Dienstabteilung Akten- und
+Datenpflege einzureichen.
+2 Die Dienstabteilung Akten- und Datenpflege führt das Register
+über Einsprachen und übermittelt sie der zuständigen Division oder
+Dienstabteilung zur Prüfung und Entscheidung.
+3 Erhebt der Einsprecher eine Sprungbeschwerde oder gelangt die
+zuständige Division oder Dienstabteilung zur Überzeugung, eine solche
+sei zweckmässig, holt diese die erforderliche Zustimmung ein und leitet die Sache an das Steuerrekursgericht weiter (Art. 132 Abs. 2 DBG).
+
+Einspracheentscheid
+
+§ 22.7 1 Die Dienstabteilung Inkasso15, die Division oder die
+Dienstabteilung Inventarkontrolle/Erbschaftssteuer eröffnet den Einspracheentscheid dem Einsprecher.
+2 Sie stellt der Eidgenössischen Steuerverwaltung eine weitere
+Ausfertigung des Entscheids zu, wenn diese bei der Veranlagung
+mitgewirkt oder die Eröffnung des Einspracheentscheids verlangt hat
+(Art. 135 Abs. 2 DBG).
 
 6
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
 634.1
-
-3 Erhebt der Einsprecher eine Sprungbeschwerde oder gelangt die
-Veranlagungsbehörde zur Überzeugung, eine solche sei zweckmässig,
-holt diese die erforderliche Zustimmung ein und übergibt die Sache an
-die Dienstabteilung Bundessteuer zur Weiterleitung an das Steuerrekursgericht (Art. 132 Abs. 2 DBG).10
-
-§ 22.7 1 Die Dienstabteilung Bundessteuer, die Division oder die EinspracheDienstabteilung Inventarkontrolle/Erbschaftssteuer eröffnet den Ein- entscheid
-spracheentscheid dem Einsprecher.
-2 Sie stellt der Eidgenössischen Steuerverwaltung eine weitere
-Ausfertigung des Entscheids zu, wenn diese bei der Veranlagung
-mitgewirkt oder die Eröffnung des Einspracheentscheids verlangt hat
-(Art. 135 Abs. 2 DBG).
 
 D.8
 §§ 23 und 24.8
@@ -309,46 +314,40 @@ kantonalen Verfahrensvorschriften (Art. 139 Abs. 2 DBG).
 
 F. Steuerbezug
 § 26. Die direkte Bundessteuer wird durch die Dienstabteilung Bezugsbehörde
-Bundessteuer7 bezogen. Sie kann die Gemeindesteuerämter zur Mitwirkung heranziehen.
-§ 27. Die Dienstabteilung Bundessteuer7 gibt auf den Zeitpunkt Aufforderung
-der Fälligkeit der Steuer die allgemeinen Fälligkeits- und Zahlungs- zur Zahlung
-termine sowie die kantonalen Einzahlungsstellen öffentlich bekannt
-(Art. 163 Abs. 3 DBG).
+Inkasso15 bezogen. Sie kann die Gemeindesteuerämter zur Mitwirkung
+heranziehen.
+§ 27. Die Dienstabteilung Inkasso15 gibt auf den Zeitpunkt der Fäl- Aufforderung
+ligkeit der Steuer die allgemeinen Fälligkeits- und Zahlungstermine zur Zahlung
+sowie die kantonalen Einzahlungsstellen öffentlich bekannt (Art. 163
+Abs. 3 DBG).
 § 28.9 Zahlstellen sind die Zürcher Kantonalbank mit ihren Filia- Zahlstellen
 len und die Poststellen (Art. 163 Abs. 3 DBG).
+§ 29.15 1 Die Grundbuchämter dürfen die Übertragung des Eigen- Eintrag
+tums an einer Liegenschaft einer im Ausland ansässigen natürlichen oder im Grundbuch
+juristischen Person im Grundbuch erst mit schriftlicher Zustimmung der
+Dienstabteilung Akten- und Datenpflege vornehmen (Art. 172 Abs. 1
+DBG).
+2 Die Dienstabteilung Akten- und Datenpflege bescheinigt dem Veräusserer zuhanden des Grundbuchamtes die Zustimmung zum Eintrag
+oder die Ablehnung (Art. 172 Abs. 2 und 3 DBG).
+§ 30.15 1 Das Handelsregisteramt gibt der Dienstabteilung Akten- Löschung
+und Datenpflege von jeder Anmeldung der Löschung einer juristischen einer Firma im
+Handelsregister
+Person Kenntnis (Art. 171 DBG).
+2 Das Handelsregisteramt darf eine juristische Person im Handelsregisteramt erst löschen, wenn ihm die Dienstabteilung Akten- und
+Datenpflege angezeigt hat, dass die geschuldete Steuer bezahlt oder
+sichergestellt ist (Art. 171 DBG).
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 7
 
 634.1
+Abrechnung
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
-Eintrag
-im Grundbuch
-
-§ 29. 1 Die Grundbuchämter dürfen die Übertragung des Eigentums an einer Liegenschaft einer im Ausland ansässigen natürlichen
-oder juristischen Person im Grundbuch erst mit schriftlicher Zustimmung der Dienstabteilung Bundessteuer7 vornehmen (Art. 172 Abs. 1
-DBG).
-2 Die Dienstabteilung Bundessteuer7 bescheinigt dem Veräusserer
-zuhanden des Grundbuchamtes die Zustimmung zum Eintrag oder die
-Ablehnung (Art. 172 Abs. 2 und 3 DBG).
-
-Löschung
-einer Firma im
-Handelsregister
-
-§ 30. 1 Das Handelsregisteramt gibt der Dienstabteilung Bundessteuer7 von jeder Anmeldung der Löschung einer juristischen Person
-Kenntnis (Art. 171 DBG).
-2 Das Handelsregisteramt darf eine juristische Person im Handelsregister erst löschen, wenn ihm die Dienstabteilung Bundessteuer7
-angezeigt hat, dass die geschuldete Steuer bezahlt oder sichergestellt
-ist (Art. 171 DBG).
-
-Abrechnung
-
-§ 31. Die Dienstabteilung Bundessteuer7 schliesst ihre Rechnung
-auf Jahresende ab.
+§ 31.15 Die Dienstabteilung Rechnungswesen und Controlling
+schliesst ihre Rechnung auf Jahresende ab.
 
 G. Schlussbestimmungen
 Aufhebung bisherigen Rechts
@@ -368,18 +367,17 @@ Steuerrekurskommissionen weiterbearbeitet.
 2 Der zweistufige Instanzenzug gemäss §§ 13 Abs. 1 und 14 Abs. 1
 gilt ab der Steuerperiode, die im Kalenderjahr 2001 endet. Für Beschwerden gegen Veranlagungen für frühere Steuerperioden sind die
 Steuerrekurskommissionen als einzige Beschwerdeinstanz zuständig.
+3 Der einstufige Instanzenzug gemäss § 14 Abs. 2 gilt für Nachsteuer- und Bussenverfahren, die entweder die Steuerperioden ab 2001
+oder sowohl solche als auch frühere Steuerperioden betreffen. Soweit
+Verfahren ausschliesslich Steuerperioden vor 2001 zugrunde liegen,
+sind die Steuerrekurskommissionen als einzige Beschwerdeinstanz
+zuständig.
 
 8
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
 634.1
-
-3 Der einstufige Instanzenzug gemäss § 14 Abs. 2 gilt für Nachsteuer- und Bussenverfahren, die entweder die Steuerperioden ab 2001
-oder sowohl solche als auch frühere Steuerperioden betreffen. Soweit
-Verfahren ausschliesslich Steuerperioden vor 2001 zugrunde liegen,
-sind die Steuerrekurskommissionen als einzige Beschwerdeinstanz
-zuständig.
 
 Übergangsbestimmung zur Änderung vom 28. August 2013
 (OS 68, 381)
@@ -408,8 +406,14 @@ Kraft seit 1. Januar 2016.
 Kraft seit 1. Januar 2016.
 13 Aufgehoben durch RRB vom 25. Februar 2015 (OS 70, 113; ABl 2015-03-06).
 In Kraft seit 1. Januar 2016.
+14 Eingefügt durch RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09). In
+Kraft seit 1. Oktober 2016.
+15 Fassung gemäss RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09). In
+Kraft seit 1. Oktober 2016.
+16 Aufgehoben durch RRB vom 24. August 2016 (OS 71, 393; ABl 2016-09-09).
+In Kraft seit 1. Oktober 2016.
 2
 
-1. 1. 16 - 91
+1. 10. 16 - 94
 
 9
