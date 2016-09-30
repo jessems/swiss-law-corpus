@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/1770/de"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/1771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug von Strafen und Massnahmen
 (Strafvollzugsverordnung, SMV)
-Vom 9. Juli 2003 (Stand 1. Januar 2015)
+Vom 9. Juli 2003 (Stand 1. Oktober 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 9 des Gesetzes über die Organisation des Regierungsrates und der
@@ -131,11 +131,12 @@ Die Organe der Bewährungshilfe übernehmen die in dieser Verordnung genannten
 Aufgaben.
 § 9
 8. Oberstaatsanwaltschaft *
-1
 Der Oberstaatsanwaltschaft obliegt die Funktion der kantonalen Koordinationsstelle für die Bearbeitung der Daten im Strafregister. *
 2
 Sie überwacht den Vollzug der bei bedingten Strafen erteilten Weisungen (Art. 94
 StGB). *
+1
+
 § 10 *
 
 …
@@ -191,6 +192,7 @@ Soweit der vorhandene Platz ausreicht, können auch Jugendliche aus anderen Kant
 Die Organisation des Jugendheims Aarburg wird durch separate Verordnung geregelt.
 § 14
 4. Bezirksgefängnisse
+1
 In die Bezirksgefängnisse werden aufgenommen:
 a) * Personen in Untersuchungs- und Sicherheitshaft;
 b) * Personen, die eine Freiheitsstrafe bis zu einem Monat zu verbüssen haben;
@@ -203,7 +205,6 @@ f) * …
 Das Departement Volkswirtschaft und Inneres bezeichnet diejenigen Bezirksgefängnisse, in denen Freiheitsstrafen in der Form des tageweisen Vollzugs und der
 Halbgefangenschaft und solche von über einem Monat Dauer im Normalvollzug
 verbüsst werden können. *
-1
 
 4
 
@@ -224,7 +225,7 @@ von Aufgaben und Finanzen bleiben vorbehalten. *
 Massnahmen gemäss Art. 59 und 60 StGB werden in der Regel in der Psychiatrischen Klinik Königsfelden vollzogen, sofern die öffentliche Sicherheit nicht gefährdet ist.
 2
 Die Vollzugsbehörde kann Verurteilte zum Vollzug von Massnahmen gemäss
-Art. 59 und 60 StGB auch in andere geeignete Anstalten einweisen.
+Art. 59 und 60 StGB auch in andere geeignete Anstalten einweisen. *
 
 4. Verfahren der Einweisung
 § 17
@@ -429,7 +430,6 @@ Der tageweise Vollzug hat innerhalb einer Zeitspanne von sechs Monaten zu erfolg
 1
 24 Stunden Inhaftierung entsprechen einem Vollzugstag.
 § 36 * 5. Gesuch und Entscheid
-1
 Das Gesuch, die Strafe im tageweisen Vollzug zu verbüssen, ist innerhalb von
 20 Tagen nach der Ankündigung des Strafvollzugs schriftlich bei der Vollzugsbehörde einzureichen.
 2
@@ -438,6 +438,7 @@ Die Vollzugsbehörde entscheidet schriftlich über das Gesuch und legt die Vollz
 Wird das Gesuch abgelehnt, ordnet die Vollzugsbehörde die Strafverbüssung im
 Normalvollzug an, wenn die Voraussetzungen für die Halbgefangenschaft nicht
 erfüllt sind.
+1
 
 9
 
@@ -856,12 +857,12 @@ Die Vollzugsanstalt überwacht die Einhaltung des Vollzugsplans und passt diesen
 bei Bedarf an. Sie teilt der Vollzugsbehörde die wesentlichen Elemente der Vollzugsplanung mit und meldet, wenn diese nicht eingehalten oder angepasst wurden.
 § 66
 5. Arbeit und Ausbildung
+1
 Die Gefangenen im Normalvollzug sind zur Arbeit oder Ausbildung verpflichtet,
 wenn die Vollzugsanstalt über ein entsprechendes Angebot verfügt. Der Arbeitseinsatz kann nur ausserhalb der Vollzugsanstalt geleistet werden, wenn die Voraussetzungen für das Arbeitsexternat erfüllt sind. *
 2
 Für die geleistete Arbeit beziehungsweise für an deren Stelle besuchte Aus- beziehungsweise Weiterbildung erhalten die Gefangenen ein angemessenes Entgelt beziehungsweise eine angemessene Vergütung. Die Vollzugsanstalt bestimmt die Höhe des Entgelts oder der Vergütung anhand der erbrachten Leistung und unter Berücksichtigung der Richtlinien des Strafvollzugskonkordats über das Arbeitsentgelt.
 Sie legt die Art der Auszahlung oder Gutschrift fest. *
-1
 
 18
 
@@ -879,9 +880,9 @@ zur Bezahlung der gerichtlich festgesetzten Wiedergutmachungsansprüche der
 Geschädigten und der gestützt darauf entstandenen Regressansprüche Dritter;
 d)
 zur Bezahlung der Verfahrenskosten in von Gefangenen verursachten Beschwerdeverfahren.
-
 § 67
 6. Gesundheit und Betreuung
+1
 Die Gefangenen erhalten während des Vollzugs eine ausreichende medizinische
 Grundversorgung, die in der Regel durch die Amtsärztin oder den Amtsarzt gewährleistet wird. Bei einer Einweisung in ein Spital muss die öffentliche Sicherheit gewahrt bleiben. *
 2
@@ -893,8 +894,6 @@ und die Pflicht zur angemessenen Körperpflege.
 4
 Die Gefangenen werden vom Kanton in genügendem Umfang gegen die Folgen
 von Unfällen und Invalidität versichert, soweit sie nicht bereits über eine ausreichende Versicherung verfügen.
-1
-
 § 68
 
 7. Kontakt zur Aussenwelt
@@ -1015,8 +1014,10 @@ Die Disziplinargewalt gegenüber Gefangenen in den Bezirksgefängnissen obliegt
 dem Amt für Justizvollzug. *
 2
 Gefangene in der Justizvollzugsanstalt Lenzburg und Insassen des Jugendheims
-Aarburg sowie anderer anerkannter Einrichtungen des Jugendstraf- und -massnahmenvollzugs unterliegen der Disziplinargewalt der Direktorin oder des Direktors.
-Sie oder er kann die Disziplinargewalt an Mitarbeitende delegieren. Von der Delegation ausgenommen ist die Arreststrafe. *
+Aarburg sowie anderer anerkannter Einrichtungen des Jugendstraf- und
+-massnahmenvollzugs unterliegen der Disziplinargewalt der Direktorin oder des
+Direktors. Sie oder er kann die Disziplinargewalt an Mitarbeitende delegieren. Von
+der Delegation ausgenommen ist die Arreststrafe. *
 
 21
 
@@ -1057,7 +1058,6 @@ schriftlich mit.
 Die Bewährungshilfe erstreckt sich auf alle Personen, die ihr durch die Gerichte,
 die Jugendanwaltschaft, die Strafvollzugsbehörden oder die Begnadigungsbehörde
 unterstellt werden.
-
 1
 
 22
@@ -1080,12 +1080,11 @@ nicht ausdrücklich einer anderen Behörde zugewiesen ist.
 1
 
 § 81 * 4. Informationsaustausch
+1
 Die unterstellende Behörde leitet den zuständigen Organen der Bewährungshilfe
 rechtzeitig die erforderlichen Unterlagen weiter.
 2
 Durch ein geeignetes Berichtswesen ist zu gewährleisten, dass die Organe der Bewährungshilfe die unterstellende Behörde hinreichend über den Verlauf der Bewährungshilfe orientieren.
-1
-
 § 82 * 5. Missachtung der Bewährungshilfe und Weisungen
 1
 Entzieht sich die betroffene Person der Bewährungshilfe oder handelt sie einer ihr
@@ -1158,10 +1157,8 @@ Die Vollzugsbehörde sorgt für die Überwachung der Einhaltung des Tätigkeitsv
 einholen. *
 3
 Die verurteilte Person hat der Vollzugsbehörde den Wechsel des Wohnsitzes und
-des Arbeitsplatzes beziehungsweise der beruflichen Tätigkeit gemäss Art. 67a Abs.
-1 StGB unaufgefordert und ohne Verzug zu melden. Dasselbe gilt für den Eintritt in
-Vereine oder andere Organisationen zur Ausübung ausserberuflicher Tätigkeiten
-gemäss Art. 67a Abs. 1 StGB sowie für Änderungen des bisherigen Tätigkeitsgebiets beziehungsweise der bisherigen Funktion in entsprechenden Organisationen. *
+des Arbeitsplatzes beziehungsweise der beruflichen Tätigkeit gemäss Art. 67a
+Abs. 1 StGB unaufgefordert und ohne Verzug zu melden. Dasselbe gilt für den Eintritt in Vereine oder andere Organisationen zur Ausübung ausserberuflicher Tätigkeiten gemäss Art. 67a Abs. 1 StGB sowie für Änderungen des bisherigen Tätigkeitsgebiets beziehungsweise der bisherigen Funktion in entsprechenden Organisationen. *
 § 89a * b) Kontakt- und Rayonverbot
 1
 Die Gerichte melden ein verhängtes Kontakt- und Rayonverbot (Art. 67b StGB)
@@ -1181,15 +1178,22 @@ trägt das Fahrverbot in das Fahrberechtigungsregister ein.
 
 …
 
+§ 91a * Landesverweisung
+1
+Das Amt für Migration und Integration Kanton Aargau (MIKA) ist zuständig für
+den Vollzug der Landesverweisungen (Art. 66a und 66abis StGB) und für den Entscheid über den Aufschub des Vollzugs der obligatorischen Landesverweisung
+(Art. 66d StGB).
+2
+Das Amt für Justizvollzug teilt dem MIKA den Zeitpunkt der bedingten oder endgültigen Entlassung aus dem Sanktionenvollzug rechtzeitig mit.
+
+25
+
+253.111
 11. Strafregister
 § 92 * 1. Eintragende Behörden
 1
 Die Strafjustiz- und Strafvollzugsbehörden (Staatsanwaltschaft, Jugendanwaltschaft, Gerichte und das Amt für Justizvollzug) sowie die Koordinationsstelle tragen
 Verurteilungen und nachträgliche Entscheide direkt (online) ins automatische Strafregister (Register) beim Bundesamt für Justiz (Bundesamt) ein. *
-
-25
-
-253.111
 § 93
 2. Koordinationsstelle
 1
@@ -1229,7 +1233,6 @@ die Umstände es rechtfertigen, ganz oder teilweise erlassen werden.
 Das Kostgeld für den Vollzug in der Justizvollzugsanstalt Lenzburg und für den
 Vollzug ausserkantonaler Urteile in den Bezirksgefängnissen richtet sich nach den
 Beschlüssen des Strafvollzugskonkordats. *
-
 26
 
 253.111
@@ -2477,6 +2480,8 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
+29.10.2014
+09.03.2016
 
 34
 
@@ -2515,6 +2520,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
+01.10.2016
 
 Element
 § 69 Abs. 1
@@ -2544,6 +2551,7 @@ Element
 § 6 Abs. 1
 § 88 Abs. 1
 § 15 Abs. 1
+§ 16 Abs. 2
 § 89
 § 89 Abs. 1
 § 89 Abs. 2
@@ -2551,6 +2559,7 @@ Element
 § 89a
 § 90
 § 90 Abs. 1
+§ 91a
 
 Änderung
 geändert
@@ -2580,6 +2589,7 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -2587,6 +2597,7 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2010/5-12
@@ -2623,6 +2634,8 @@ AGS 2014/6-9
 AGS 2014/6-9
 AGS 2014/6-9
 AGS 2014/6-9
+AGS 2014/6-9
+AGS 2016/5-2
 
 253.111
 
@@ -2671,6 +2684,7 @@ Ingress
 § 15 Abs. 1
 § 15 Abs. 1
 § 16
+§ 16 Abs. 2
 § 17 Abs. 1
 § 17 Abs. 1
 § 17 Abs. 2
@@ -2688,7 +2702,6 @@ Ingress
 Titel 5.1.
 § 23
 § 23 Abs. 1
-§ 23 Abs. 2
 § 23 Abs. 2
 
 Beschluss
@@ -2735,6 +2748,7 @@ Beschluss
 23.06.2010
 05.12.2012
 22.11.2006
+29.10.2014
 22.11.2006
 23.06.2010
 10.08.2005
@@ -2753,7 +2767,6 @@ Beschluss
 22.11.2006
 22.11.2006
 10.08.2005
-23.06.2010
 
 Inkrafttreten
 01.01.2009
@@ -2799,6 +2812,7 @@ Inkrafttreten
 01.01.2011
 01.08.2013
 01.01.2007
+01.01.2015
 01.01.2007
 01.01.2011
 01.09.2005
@@ -2817,7 +2831,6 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.09.2005
-01.01.2011
 
 Änderung
 geändert
@@ -2867,6 +2880,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -2879,7 +2893,6 @@ geändert
 aufgehoben
 aufgehoben
 Titel geändert
-geändert
 geändert
 geändert
 
@@ -2927,6 +2940,7 @@ AGS 2005 S. 362
 AGS 2010/5-12
 AGS 2013/1-17
 AGS 2006 S. 338
+AGS 2014/6-9
 AGS 2006 S. 339
 AGS 2010/5-12
 AGS 2005 S. 362
@@ -2945,12 +2959,12 @@ AGS 2006 S. 339
 AGS 2006 S. 339
 AGS 2006 S. 339
 AGS 2005 S. 362
-AGS 2010/5-12
 
 35
 
 253.111
 Element
+§ 23 Abs. 2
 § 23 Abs. 3
 § 24 Abs. 1
 § 24 Abs. 2
@@ -3017,11 +3031,11 @@ Titel 5bis.4.
 § 51 Abs. 3
 § 52 Abs. 1
 § 52 Abs. 1, lit. b)
-§ 52 Abs. 2
 
 36
 
 Beschluss
+23.06.2010
 22.11.2006
 22.11.2006
 22.11.2006
@@ -3088,9 +3102,9 @@ Beschluss
 22.11.2006
 22.11.2006
 22.11.2006
-22.11.2006
 
 Inkrafttreten
+01.01.2011
 01.01.2007
 01.01.2007
 01.01.2007
@@ -3157,10 +3171,10 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
 
 Änderung
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3223,12 +3237,12 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
 
 AGS Fundstelle
+AGS 2010/5-12
 AGS 2006 S. 339
 AGS 2006 S. 339
 AGS 2006 S. 339
@@ -3295,10 +3309,10 @@ AGS 2006 S. 344
 AGS 2006 S. 344
 AGS 2006 S. 344
 AGS 2006 S. 344
-AGS 2006 S. 344
 
 253.111
 Element
+§ 52 Abs. 2
 § 53 Abs. 1
 § 53 Abs. 4
 § 53 Abs. 5
@@ -3365,9 +3379,9 @@ Titel 10.
 § 88 Abs. 2
 § 88 Abs. 2
 § 89
-§ 89
 
 Beschluss
+22.11.2006
 10.08.2005
 22.11.2006
 22.11.2006
@@ -3434,9 +3448,9 @@ Beschluss
 22.11.2006
 23.06.2010
 22.11.2006
-29.10.2014
 
 Inkrafttreten
+01.01.2007
 01.09.2005
 01.01.2007
 01.01.2007
@@ -3503,10 +3517,10 @@ Inkrafttreten
 01.01.2007
 01.01.2011
 01.01.2007
-01.01.2015
 
 Änderung
 geändert
+geändert
 eingefügt
 eingefügt
 totalrevidiert
@@ -3572,9 +3586,9 @@ geändert
 geändert
 geändert
 totalrevidiert
-Titel geändert
 
 AGS Fundstelle
+AGS 2006 S. 344
 AGS 2005 S. 363
 AGS 2006 S. 345
 AGS 2006 S. 345
@@ -3641,12 +3655,12 @@ AGS 2012/5-9
 AGS 2006 S. 350
 AGS 2010/5-12
 AGS 2006 S. 351
-AGS 2014/6-9
 
 37
 
 253.111
 Element
+§ 89
 § 89 Abs. 1
 § 89 Abs. 1
 § 89 Abs. 2
@@ -3657,6 +3671,7 @@ Element
 § 90 Abs. 1
 § 90 Abs. 1
 § 91
+§ 91a
 § 92
 § 92 Abs. 1
 § 94 Abs. 2
@@ -3685,6 +3700,7 @@ Element
 38
 
 Beschluss
+29.10.2014
 23.06.2010
 29.10.2014
 29.10.2014
@@ -3695,6 +3711,7 @@ Beschluss
 23.06.2010
 29.10.2014
 22.11.2006
+09.03.2016
 10.08.2005
 23.06.2010
 30.05.2012
@@ -3721,6 +3738,7 @@ Beschluss
 23.06.2010
 
 Inkrafttreten
+01.01.2015
 01.01.2011
 01.01.2015
 01.01.2015
@@ -3731,6 +3749,7 @@ Inkrafttreten
 01.01.2011
 01.01.2015
 01.01.2007
+01.10.2016
 01.09.2005
 01.01.2011
 01.01.2013
@@ -3757,6 +3776,7 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+Titel geändert
 geändert
 geändert
 geändert
@@ -3767,6 +3787,7 @@ Titel geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 totalrevidiert
 geändert
 geändert
@@ -3793,6 +3814,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2014/6-9
 AGS 2010/5-12
 AGS 2014/6-9
 AGS 2014/6-9
@@ -3803,6 +3825,7 @@ AGS 2014/6-9
 AGS 2010/5-12
 AGS 2014/6-9
 AGS 2006 S. 351
+AGS 2016/5-2
 AGS 2005 S. 366
 AGS 2010/5-12
 AGS 2012/6-7
