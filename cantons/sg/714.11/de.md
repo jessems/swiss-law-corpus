@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "714.11"
 title: "Schiffahrtsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/714.11/versions/1606/show_as_json"
+version: "2016-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/714.11/versions/2164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16627"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schiffahrtsverordnung
 
-vom 25.04.1980 (Stand 30.10.2007)
+vom 25.04.1980 (Stand 01.10.2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -133,7 +133,7 @@ als Verordnung:[^5]
 
 ###### Art. 19\* Hafenordnung
 
-<sup>1</sup> Wer einen dem allgemeinen Verkehr offenstehenden Hafen betreibt, hat eine Hafenordnung zu erlassen. Diese bedarf der Genehmigung des Sicherheits- und Justizdepartementes.
+<sup>1</sup> Wer einen dem allgemeinen Verkehr offenstehenden Hafen betreibt, hat eine Hafenordnung zu erlassen.\*
 
 ###### Art. 20\* Kantonaler Bodenseehafen
 
@@ -217,6 +217,7 @@ nGS 15-18
 | Art. 4 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 13 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 19 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 19, Abs. 1 | geändert | 2016-097 | 06.09.2016 | 01.10.2016 |
 | Art. 20 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 25<sup>bis</sup> | eingefügt | 17-56 | 10.08.1982 | *keine Angabe* |
 
@@ -231,6 +232,7 @@ nGS 15-18
 | 30.10.2007 | *keine Angabe* | Art. 13 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 19 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 20 | geändert | 42–101 |
+| 06.09.2016 | 01.10.2016 | Art. 19, Abs. 1 | geändert | 2016-097 |
 
 [^1]: sGS 714.1.
 [^2]: SR 747.2.
