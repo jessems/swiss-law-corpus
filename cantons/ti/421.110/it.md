@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "421.110"
 title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca"
 lang: "it"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/124829/it"
+version: "2016-10-01"
+source: "https://www.lexfind.ch/tolv/124832/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22395"
 format: "pdf"
 ---
@@ -57,19 +57,24 @@ membri e coordina le linee strategiche della politica universitaria cantonale, n
 competenze e dell’autonomia dei rispettivi organi decisionali.
 2La Divisione della cultura e degli studi universitari (di seguito DCSU) ne assume i compiti di
 segretariato.
+
 1
+
+Rettore USI
+2
+Art. 3a
+Il rettore dell’USI viene designato dal Consiglio di Stato nel Consiglio dell’USI tra i
+membri di nomina governativa.
+3
 
 Capitolo terzo
 Affiliazione e associazione di enti terzi
-
-1
-
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+4
 
 Procedura di affiliazione
-2
+5
 1L’affiliazione di una facoltà, di un dipartimento o di un istituto a USI o SUPSI è valutata
-Art. 3a
+Art. 3b
 in prima istanza dal Consiglio dell’USI o dal Consiglio della SUPSI. In tale procedura il consiglio
 tiene conto dei requisiti di cui agli art. 13 e 16 della legge.
 2L’accordo di affiliazione per essere valido deve essere approvato preliminarmente dal Consiglio
@@ -80,9 +85,9 @@ regola attraverso i contratti di prestazioni della scuola affiliante, che devono
 modificati. I contributi cantonali sono versati in modo integrale dall’ente affiliante all’ente affiliato
 secondo quanto specificato nell’accordo di affiliazione.
 Procedura di associazione
-3
+6
 1L’associazione di un istituto pubblico o privato all’USI o alla SUPSI è valutata in prima
-Art. 3b
+Art. 3c
 istanza dal Consiglio dell’USI o dal Consiglio della SUPSI tenendo conto dei requisiti di cui all’art.
 16 della legge o di requisiti equivalenti.
 2La proposta di associazione viene comunicata dal Consiglio dell’USI o dal Consiglio della SUPSI
@@ -91,7 +96,7 @@ al Consiglio di Stato, al quale spetta la ratifica definitiva.
 4Eventuali contributi cantonali vengono versati direttamente all’ente associato attraverso un
 contratto di prestazioni specifico.
 Capitolo quarto
-4
+7
 Protezione della denominazione
 Denominazioni tutelate
 Art. 4
@@ -104,7 +109,7 @@ c) ateneo;
 d) politecnico (sostantivo e aggettivo);
 e) alta scuola (o altre accezioni corrispondenti ai termini «Hochschule» oppure «haute école»);
 f) facoltà;
-5
+8
 g) …
 Effetti dell’autorizzazione
 1È vietato usare le denominazioni tutelate senza autorizzazione da parte delle scuole e
@@ -112,7 +117,30 @@ Art. 5
 degli istituti che sul territorio cantonale offrono in proprio, attraverso terzi o per conto di terzi ed in
 forma completa o parziale, corsi di livello terziario volti all’ottenimento di titoli universitari (bachelor,
 master, dottorato).
+1
+
+Nota marginale modificata dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente
+modifica: BU 2016, 340.
+2
+Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU
+2016, 340.
+3
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+4
+Nota marginale modificata dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente
+modifica: BU 2016, 340.
+5
+Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU
+2016, 340.
+6
+Art. introdotto dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415.
+7
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+8
+Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
+
 2L’utilizzo senza autorizzazione delle denominazioni tutelate è precluso ai soggetti di cui al cpv. 1
+
 nelle forme seguenti:
 a) nella definizione principale;
 b) nelle definizioni secondarie;
@@ -126,20 +154,8 @@ l’esame preliminare.
 2L’autorizzazione provvisoria è valida al massimo per due anni e può venire rinnovata per
 giustificati motivi. A tal fine il titolare informa il Consiglio di Stato sullo stato della procedura di
 accreditamento.
-2
-
-Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-4
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-5
-Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
-3
-
 3L’autorizzazione provvisoria è revocata se la decisione di accreditamento è negativa.
-4L’autorizzazione provvisoria deve essere esplicitamente dichiarata come
-
-tale nella
+4L’autorizzazione provvisoria deve essere esplicitamente dichiarata come tale nella
 comunicazione a terzi secondo la formulazione indicata nella decisione del Consiglio di Stato.
 Autorizzazione definitiva
 1L’autorizzazione definitiva è concessa dal Consiglio di Stato quando l’autorità di
@@ -181,6 +197,7 @@ pubblicato sul sito Internet dell’amministrazione cantonale.
 a) la denominazione e la sede;
 b) lo status dell’autorizzazione;
 c) lo status di accreditamento istituzionale.
+
 Vigilanza
 Art. 12
 Il Dipartimento vigila affinché siano rispettate le prescrizioni in materia di protezione
@@ -193,13 +210,8 @@ c) chiede alle scuole o agli istituti l’immediata rettifica delle informazioni
 ingannevoli fornite a terzi;
 d) segnala all’autorità penale i casi di cui all’art. 14 cpv. 10 della legge.
 Capitolo quinto
-6
+9
 Istituti di ricerca
-
-6
-
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-
 Modalità per i contributi
 1I contributi di cui all’art. 16 cpv. 3 della legge possono essere erogati:
 Art. 13
@@ -223,7 +235,7 @@ Art. 15
 La valorizzazione dei risultati della ricerca deve essere prevista espressamente dallo
 statuto dell’Istituto che richiede i contributi cantonali.
 Capitolo sesto
-7
+10
 Contenzioso
 Autorità di ricorso
 Art. 16
@@ -232,7 +244,7 @@ in ultima istanza dagli organi o dalle autorità dell’USI o della SUPSI nonch�
 in applicazione della legge e del regolamento, è dato ricorso al Tribunale cantonale
 amministrativo.
 Capitolo settimo
-8
+11
 Norme finali
 Abrogazione
 Art. 17
@@ -242,15 +254,16 @@ abrogato.
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-9
+12
 esecutivi ed entra immediatamente in vigore.
+9
+
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+11
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+12
+Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
+10
 
 Pubblicato nel BU 2014, 109.
-
-7
-
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-9
-Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
-8
