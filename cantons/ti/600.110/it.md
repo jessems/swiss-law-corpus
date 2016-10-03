@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "600.110"
 title: "Regolamento sulla gestione finanziaria dello Stato"
 lang: "it"
-version: "2015-06-16"
-source: "https://www.lexfind.ch/tolv/122152/it"
+version: "2016-10-04"
+source: "https://www.lexfind.ch/tolv/122154/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22044"
 format: "pdf"
 ---
@@ -243,7 +243,7 @@ amministrative.
 3Riservato il cpv. 2, l’unità amministrativa richiedente è responsabile per:
 a) la messa a disposizione delle informazioni e delle risorse umane e finanziarie necessarie alla
 16
-realizzazione di progetti specifici e della successiva gestione operativa.
+realizzazione di progetti specifici e della successiva gestione operativa;
 b) la definizione dei prodotti o servizi e la scelta dei settori ai quali applicare la contabilità
 analitica e di conseguenza sottoporre ai rilevamenti operativi.
 4L’implementazione della contabilità analitica si basa sul modello di riferimento e le
@@ -353,7 +353,6 @@ all’altro sono autorizzati dalla Sezione delle finanze unicamente per voci di 
 24
 gruppo contabile (gruppo del piano contabile a due cifre).
 IV. Piano finanziario e preventivo
-Piano finanziario
 20
 
 Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
@@ -366,15 +365,14 @@ Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Cpv. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 21
 
+Piano finanziario
 25
-
 1Il piano finanziario comprende la proiezione dei dati riferiti al conto economico e al
 Art. 17
 conto degli investimenti.
 2…
 3Il piano finanziario degli investimenti è suddiviso in settori.
 4I dati di piano finanziario devono essere congruenti con quelli del progetto di preventivo.
-
 Progetto di preventivo
 26
 1Le richieste di credito da inserire nel progetto di preventivo sono motivate in forma
@@ -494,7 +492,6 @@ a) dell’esistenza di una base legale sufficiente;
 b) dell’applicazione dei principi della parsimonia, dell’economicità, della causalità e della
 compensazione dei vantaggi e segnatamente:
 1. per le entrate:
-
 28
 29
 
@@ -544,6 +541,21 @@ c) dei sussidi e contributi esigibili da terzi.
 loro applicate.
 3La Sezione delle finanze è competente per emanare direttive ai servizi dello Stato per quanto
 attiene le modalità di fatturazione, incasso e restituzioni.
+Incasso elettronico
+33
+Art. 27a 1Per incasso elettronico si intende la ricezione di somme provenienti da pagamenti
+eseguiti con mezzi elettronici attraverso Internet.
+2L’incasso elettronico è effettuato tramite l’apposita piattaforma gestita dalla Sezione delle finanze.
+3La piattaforma raccoglie dagli utenti nome, cognome, ragione sociale, indirizzo, numero di
+telefono, indirizzo di posta elettronica e gli ulteriori dati personali necessari all’erogazione delle
+prestazioni.
+4Gli utenti eseguono il pagamento tramite un fornitore di servizi esterno, che elabora i dati relativi
+al pagamento, comunica alla piattaforma l’esito delle transazioni e accredita il loro importo.
+5La piattaforma rende accessibile al servizio interessato i dati necessari all’erogazione delle
+prestazioni acquistate dall’utente.
+6I dati personali sono conservati per un periodo massimo di 10 anni.
+7La sicurezza è garantita da adeguati provvedimenti tecnici e organizzativi, secondo lo stato
+attuale della tecnica.
 Responsabilità dei pagamenti
 Art. 28
 I Dipartimenti e per delega i servizi loro subordinati sono responsabili dei pagamenti a
@@ -553,6 +565,16 @@ caso, rifiutano o riducono la pretesa;
 b) propongono, o per delega decidono, il pagamento attestando l’esistenza della base legale e
 del credito di preventivo indicandoli espressamente nella proposta o nella decisione;
 c) dispongono l’esecuzione tempestiva del pagamento tramite la Sezione delle finanze.
+30
+
+Lett. modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+Nota marginale modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+32
+Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+33
+Art. introdotto dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
+31
+
 Responsabilità degli inventari
 1Gli inventari sono tenuti dai seguenti servizi:
 Art. 29
@@ -569,22 +591,13 @@ g) tutti gli altri servizi che non dipendono dai servizi centrali per gli acquis
 2Gli istituti, le aziende e gli altri servizi sono responsabili dei beni in loro possesso.
 3Ogni servizio competente è tenuto a definire delle specifiche direttive sulla tenuta degli inventari
 che dovranno essere approvate dalla Sezione delle finanze.
-30
-
-Lett. modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-Nota marginale modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-32
-Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-31
-
 4La Sezione delle finanze è competente per definire la soglia di materialità per l’attivazione a
-
-bilancio degli inventari gestiti localmente ai sensi dell’art. 5 cpv. 2.
-
-33
-
-Archiviazione dei documenti contabili
 34
+bilancio degli inventari gestiti localmente ai sensi dell’art. 5 cpv. 2.
+35
+
+Conservazione dei documenti contabili
+36
 1Le unità amministrative, previa riproduzione da parte della Sezione delle finanze,
 Art. 30
 devono conservare i documenti contabili in modo sistematico e sicuro per almeno 3 anni. Tali
@@ -607,10 +620,10 @@ Consiglio di Stato; le liberalità che comportano oneri d’investimento, di ges
 sproporzionate al loro valore economico, storico o culturale sono rifiutate.
 2Le proposte dei terzi devono essere verificate dall’istanza competente a preavvisare l’acquisto a
 titolo oneroso dell’oggetto della liberalità.
-35
+37
 
 Abbandono amministrativo dei crediti
-36
+38
 1L’abbandono amministrativo di un credito, e la conseguente contabilizzazione
 Art. 32
 dell’importo a perdita, è di regola attestato dall’esito di una procedura esecutiva.
@@ -624,9 +637,22 @@ b) stabilire l’importo al disotto del quale si rinuncia all’avvio della proc
 8’000.– per singolo caso.
 5L’abbandono amministrativo dei crediti non preclude un’eventuale riavvio della procedura
 d’incasso qualora il debitore sia nuovamente reperibile o solvibile.
-6Sono riservate le disposizioni di leggi o regolamenti speciali.
-Condono dei crediti
+34
+
+Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+Nota marginale modificata dal R 29.9.2016; in vigore dal 4.10.2016 - BU 2016, 414.
+36
+Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 37
+Nota marginale modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+38
+Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+35
+
+6Sono riservate le disposizioni di leggi o regolamenti speciali.
+
+Condono dei crediti
+39
 Art. 32a 1Al debitore caduto nel bisogno, per il quale il pagamento di quanto dovuto sarebbe
 oltremodo gravoso e al quale è stato concesso un condono per imposte da parte della Divisione
 delle contribuzioni, per il tramite dell’Ufficio esazione e condoni, può essere condonato il proprio
@@ -639,21 +665,7 @@ oggetto del condono.
 4La Divisione delle risorse è competente per decidere il condono dei crediti oltre fr. 4000.– e sino
 ad un importo massimo di fr. 8000.– per singolo caso, sentita l’unità amministrativa che ha
 emesso la fattura oggetto del condono nonché sentita la Sezione delle finanze.
-
-33
-
-Cpv. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-35
-Nota marginale modificata dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-36
-Art. modificato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-37
-Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
-34
-
 5Il Consiglio di Stato è competente per decidere il condono dei crediti oltre fr. 8000.– per singolo
-
 caso, sentita l’unità amministrativa che ha emesso la fattura oggetto del condono, la Divisione
 delle risorse nonché la Sezione delle finanze.
 6Contro la decisione di condono è data facoltà di reclamo entro 30 giorni all’autorità di condono e
@@ -666,22 +678,26 @@ può essere ridotta fino a un terzo e, in caso di colpa grave, aumentata fino al
 condonato in modo ingiustificato.
 9Sono riservate le disposizioni di leggi o regolamenti speciali.
 VII. Disposizioni abrogative e finali
-Art. 33…
+Art. 33
 
-38
+40
+
+…
 
 Abrogazioni
 1È abrogato il regolamento di applicazione della Legge sulla gestione finanziaria dello
 Art. 34
 Stato del 26 giugno 1990.
 2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
-39
+41
 entra immediatamente in vigore.
 
 Pubblicato nel BU 2005, 1.
 
-38
 39
 
+Art. introdotto dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
 Art. abrogato dal R 9.6.2015; in vigore dal 16.6.2015 - BU 2015, 306.
+41
 Entrata in vigore: 4 gennaio 2005 - BU 2005, 1.
+40
