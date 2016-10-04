@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11.01"
 title: "Règlement d'application de la loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2014-08-27"
-source: "https://www.lexfind.ch/tolv/178658/fr"
+version: "2016-10-05"
+source: "https://www.lexfind.ch/tolv/178659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31727"
 format: "pdf"
 ---
@@ -149,20 +149,21 @@ Le département des finances émet un préavis sur les arrêtés du Conseil d'Et
 de gestion financière de l'Etat.
 
 Chapitre IV Référentiel comptable, contrôle des états
-Art. 17 Référentiel comptable
-1 Sous réserve des dispositions du règlement sur l'établissement des états financiers, du 6 novembre 2013, les entités qui reçoivent de l'Etat de Genève une subvention (monétaire et
-non monétaire) annuelle supérieure à 200 000 F présentent leurs états financiers conformément aux « Swiss GAAP RPC ». Ces entités sont tenues d'appliquer l'intégralité de ces
-recommandations. Elles peuvent choisir de se conformer aux normes IPSAS moyennant l'accord du département concerné. (4)
-2 Les entités qui reçoivent de l'Etat une subvention (monétaire et non monétaire) inférieure ou égale à 200 000 F peuvent être tenues, sur demande du département concerné, de
-présenter leurs comptes en conformité avec les normes « Swiss GAAP RPC ».
+Art. 17(5) Référentiel comptable
+1 Sous réserve des dispositions du règlement sur l'établissement des états financiers, du 10 décembre 2014, les entités qui reçoivent de l'Etat de Genève une subvention monétaire
+annuelle supérieure à 200 000 F présentent leurs états financiers conformément aux normes « Swiss GAAP RPC », complétées le cas échéant par les directives d'application édictées
+par l'Etat de Genève. Ces entités sont tenues d'appliquer l'intégralité de ces recommandations. Elles peuvent choisir de se conformer aux normes IPSAS moyennant l'accord du
+département concerné.
+2 Les entités qui reçoivent de l'Etat une subvention monétaire inférieure ou égale à 200 000 F peuvent néanmoins être tenues, sur demande du département concerné, de présenter
+leurs comptes en conformité avec les normes « Swiss GAAP RPC ».
 Art. 18 Révision et organe de révision
-1 Les entités qui reçoivent des indemnités et des aides financières annuelles supérieures à 1 million de francs font l’objet d’un contrôle ordinaire au sens des articles 728a et 728b du
-code des obligations, applicables par analogie à titre de droit cantonal supplétif.(1)
-2 Les entités qui reçoivent des indemnités et des aides financières annuelles inférieures ou égales à 1 million de francs font l’objet d’un contrôle restreint au sens de l'article 729a du
-code des obligations, applicable par analogie à titre de droit cantonal supplétif. Demeurent réservées des dispositions spécifiques de droit cantonal ou fédéral applicables à ces entités.
-Le département concerné peut en outre demander la mise en œuvre d'un contrôle ordinaire.(1)
-3 En vertu du principe de proportionnalité, les entités qui reçoivent une subvention (monétaire et non monétaire) inférieure à 50 000 F peuvent recourir à des vérificateurs aux comptes.
-Le département concerné peut exiger un autre type de contrôle.
+1 Les entités qui reçoivent une subvention monétaire annuelle supérieure à 2 millions de francs font l’objet d’un contrôle ordinaire au sens des articles 728a et 728b du code des
+obligations, applicables par analogie à titre de droit cantonal supplétif.(5)
+2 Les entités qui reçoivent une subvention monétaire annuelle inférieure ou égale à 2 millions de francs font l’objet d’un contrôle restreint au sens de l'article 729a du code des
+obligations, applicable par analogie à titre de droit cantonal supplétif. Demeurent réservées des dispositions spécifiques de droit cantonal ou fédéral applicables à ces entités. Le
+département concerné peut en outre demander la mise en œuvre d'un contrôle ordinaire.(5)
+3 En vertu du principe de proportionnalité, les associations qui reçoivent une subvention monétaire annuelle inférieure à 100 000 F peuvent recourir à un vérificateur aux comptes. Le
+département concerné peut exiger un autre type de contrôle.(5)
 4 La vérification des états financiers porte notamment sur le respect de l'article 17 de la loi relatif aux montants non dépensés.
 5 Une disposition cantonale ou fédérale ou une demande expresse du département concerné peut régler la durée du mandat de l’organe de révision.
 Art. 19 Traitement du résultat
@@ -211,14 +212,17 @@ Entrée en vigueur
 06.11.2013
 28.05.2014
 20.08.2014
+28.09.2016
 
 19.12.2012
 01.01.2014
 01.06.2014
 27.08.2014
+05.10.2016
 
 Modifications :
 1. n.t. : 18/1, 18/2
 2. n. : (d. : 4/1l-m >> 4/1m-n) 4/1l
 3. n.t. : 2°cons.
 4. n.t. : 1°cons., 1/2, 17/1
+5. n.t. : 17, 18/1, 18/2, 18/3
