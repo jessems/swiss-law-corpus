@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Übereinkommen vom 23. November 1972 zum Schutz des Kultur- und Naturgutes der Welt"
 lang: "de"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20130531-de-pdf-a.pdf"
+version: "2016-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20161005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20161005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19752
 Schweizerische Ratifikationsurkunde hinterlegt am 17. September 1975
 In Kraft getreten für die Schweiz am 17. Dezember 1975
 
-(Stand am 31. Mai 2013)
+(Stand am 5. Oktober 2016)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, die vom 17. Oktober bis 21. November 1972 in Paris zu
@@ -86,9 +86,10 @@ Im Sinne dieses Übereinkommens gelten als «Naturgut»:
 – Teile der Natur, die aus physikalischen und biologischen Formationen oder
 Formationsgruppen bestehen, die in ästhetischer oder wissenschaftlicher Hinsicht von aussergewöhnlichem universellem Wert sind;
 – geologische und physiographische Formationen und genau abgegrenzte Gebiete, die den Lebensraum bedrohter Tier- und Pflanzenarten bilden, die in wissenschaftlicher Hinsicht oder im Hinblick auf ihre Erhaltung von aussergewöhnlichem universellem Wert sind;
+
 2
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 0.451.41
 
@@ -158,7 +159,7 @@ Tagung der Generalkonferenz nach dem Zeitpunkt stattfindet, an dem das Übereink
 
 4
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 0.451.41
 
@@ -240,7 +241,7 @@ und 4 bezeichneten Listen aufgenommen oder möglicherweise für eine Aufnahme
 geeignet ist, gestellten Anträge auf internationale Unterstützung entgegen und prüft
 6
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 0.451.41
 
@@ -321,7 +322,7 @@ Beiträge zu zahlen, deren Höhe nach einem einheitlichen, für alle Staaten gel
 Schlüssel errechnet und von der Generalversammlung der Vertragsstaaten festgesetzt wird, die während der Tagungen der Generalkonferenz der Organisation der
 8
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 0.451.41
 
@@ -397,7 +398,7 @@ und 4 dieses Übereinkommens aufwerfen;
 
 10
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 0.451.41
 
@@ -462,7 +463,7 @@ spanischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich is
 
 12
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 0.451.41
 
@@ -525,7 +526,7 @@ der Charta der Vereinten Nationen3 beim Sekretariat der Vereinten Nationen regis
 
 SR 0.120
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 0.451.41
 
@@ -550,7 +551,7 @@ René Maheu
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 31. Mai 20134
+Geltungsbereich am 5. Oktober 20164
 Vertragsstaaten
 
 Ratifikation
@@ -572,6 +573,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahamas
 Bahrain
 Bangladesch
 Barbados
@@ -583,15 +585,15 @@ Bhutan
 Bolivien
 Bosnien und Herzegowina
 Botsuana
-Brasiliena
+Brasilien a
 Brunei
-Bulgariena
+Bulgarien a
 Burkina Faso
 Burundi
 Chile
-China
-Hongkongb
-Macauc
+China*
+Hongkong b
+Macau c
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
@@ -618,6 +620,8 @@ Côte d’Ivoire
 1977
 22. August
 1974
+15. Mai
+2014
 28. Mai
 1991
 3. August
@@ -682,6 +686,8 @@ Côte d’Ivoire
 6. Oktober
 1977
 17. Dezember 1975
+15. August
+2014
 28. August
 1991
 3. November 1983
@@ -727,12 +733,13 @@ Côte d’Ivoire
 16
 
 AS 1975 2223, 1978 305, 1980 672, 1981 552, 1982 252 1312, 1983 141, 1984 230,
-1985 743, 1986 514, 1987 840, 1989 183, 1990 1300, 2004 3899, 2006 3269, 2010 2187
-und 2013 1593. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+1985 743, 1986 514, 1987 840, 1989 183, 1990 1300, 2004 3899, 2006 3269, 2010 2187,
+2013 1593 und 2016 3531. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.451.41
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 Vertragsstaaten
 
@@ -742,8 +749,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Dänemarka
-Deutschlanda
+Dänemark a
+Deutschland a
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -753,7 +760,7 @@ Eritrea
 Estland
 Fidschi
 Finnland
-Frankreicha
+Frankreich a
 Gabun
 Gambia
 Georgien
@@ -765,7 +772,7 @@ Guinea
 Guinea-Bissau
 Guyana
 Haiti
-Heiliger Stuhla
+Heiliger Stuhl a
 Honduras
 Indien
 Indonesien
@@ -782,7 +789,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
-Kap Verdea
+Kap Verde a
 Kasachstan
 Katar
 Kenia
@@ -983,7 +990,7 @@ Mauritius
 Mazedonien
 Mexiko
 Mikronesien
-Moldaua
+Moldau a
 Monaco
 Mongolei
 Montenegro
@@ -991,7 +998,7 @@ Mosambik
 Myanmar
 Namibia
 Nepal
-Neuseelanda
+Neuseeland a
 Nicaragua
 
 3. Juli
@@ -1146,7 +1153,7 @@ Nicaragua
 
 0.451.41
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 Vertragsstaaten
 
@@ -1163,8 +1170,8 @@ Sint Maarten
 Niger
 Nigeria
 Niue
-Norwegena
-Omana
+Norwegen a
+Oman a
 Österreich
 Pakistan
 Palästina
@@ -1361,8 +1368,9 @@ Inkrafttreten
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
-Südafrikaa
+Südafrika a
 Sudan
+Südsudan*
 Suriname
 Swasiland
 Syrien
@@ -1385,7 +1393,7 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigte Staatena
+Vereinigte Staaten a
 Vereinigtes Königreich
 Akrotiri und Dhekelia
 Anguilla
@@ -1396,7 +1404,7 @@ Gebiete (Südgeorgien und
 Südliche Sandwich-Inseln)
 Gibraltar
 Insel Man
-Jerseyd
+Jersey d
 Kaimaninseln
 Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
@@ -1412,6 +1420,8 @@ Henderson und Pitcairn)
 1997
 6. Juni
 1974
+9. März
+2016
 23. Oktober
 1997
 30. November 2005 B
@@ -1473,6 +1483,8 @@ Henderson und Pitcairn)
 10. Oktober
 1997
 17. Dezember 1975
+9. Juni
+2016
 23. Januar
 1998
 28. Februar
@@ -1559,7 +1571,7 @@ Henderson und Pitcairn)
 
 0.451.41
 
-Schutz des Kultur- und Naturgutes der Welt
+Schutz des Kultur- und Naturgutes der Welt. Übereink.
 
 Vertragsstaaten
 
@@ -1570,12 +1582,6 @@ Turks- und Caicosinseln
 Vietnam
 Zentralafrikanische Republik
 Zypern
-*
-
-a
-b
-
-c
 
 Ratifikation
 Beitritt (B)
@@ -1603,23 +1609,22 @@ Inkrafttreten
 1981
 17. Dezember 1975
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe
-conventions & recommandations) eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieser Vertragsstaat betrachtet sich durch die Bestimmungen des Art. 16 Abs. 1 des
-Übereink. nicht als gebunden.
-Vom 29. Aug. 1984 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen
+für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe conventions & recommandations) eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+a Dieser Vertragsstaat betrachtet sich durch die Bestimmungen des Art. 16 Abs. 1 des Übereink. nicht als gebunden.
+b Vom 29. Aug. 1984 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 9. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 30. Juli 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
+c Vom 30. Juli 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 11. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
+Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erklärung vom 11. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
+der SAR Macau anwendbar.
 
 21
 
