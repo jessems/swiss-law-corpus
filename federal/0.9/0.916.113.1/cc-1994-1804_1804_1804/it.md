@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accordo internazionale sullo zucchero del 1992, del 20 marzo 1992 (con All.)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20160101-it-pdf-a.pdf"
+version: "2016-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20161005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20161005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approvato dall’Assemblea federale il 28 settembre 19932
 Applicato a titolo provvisorio dalla Svizzera dal 20 gennaio 1993
 Ratificato dalla Svizzera con strumento depositato il 27 gennaio 1994
 
-(Stato 1° gennaio 2016)
+(Stato 5 ottobre 2016)
 
-Capitolo I
+Capitolo I:
 Obiettivi
 Art. 1
 
@@ -50,7 +50,7 @@ d)
 incoraggiare l’aumento della domanda di zucchero, segnatamente per nuove
 utilizzazioni.
 
-Capitolo II
+Capitolo II:
 Definizioni
 Art. 2
 
@@ -121,7 +121,7 @@ zucchero del 1977;
 che comprende lo zucchero commercializzato sul mercato libero o in base ad
 accordi speciali come quelli definiti al capitolo IX dell’Accordo internazionale sullo zucchero del 1977.
 
-Capitolo III
+Capitolo III:
 Organizzazione internazionale dello zucchero
 Art. 3
 
@@ -140,7 +140,7 @@ composizione, i suoi poteri e le sue funzioni sono definiti nel presente Accordo
 
 RU 1991 454
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 Art. 4
 
@@ -211,7 +211,7 @@ paragrafo 5 del presente articolo.
 l’accordo di cui al paragrafo 4 del presente articolo con il governo del Paese nel
 quale l’Organizzazione trasferirà la sua sede.
 
-Capitolo IV
+Capitolo IV:
 Consiglio internazionale dello zucchero
 Art. 7
 
@@ -244,7 +244,7 @@ Presidente e vicepresidente del Consiglio
 
 4
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 0.916.113.1
 
@@ -351,7 +351,7 @@ per i prodotti di base.
 paragrafo 1 del presente articolo, l’Organizzazione non svolge il ruolo di agente esecutivo e non assume alcun impegno finanziario a titolo di garanzie prestate dai
 6
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 0.916.113.1
 
@@ -380,7 +380,7 @@ legale è costituito dalla presenza di più della metà dei Membri, purché i Me
 dell’articolo 11 e conformemente alle disposizioni dell’articolo 25. Ogni Membro
 rappresentato giusta l’articolo 12 paragrafo 2 è considerato come presente.
 
-Capitolo V
+Capitolo V:
 Comitato amministrativo
 Art. 18
 
@@ -444,7 +444,7 @@ disposizioni del presente articolo, un Membro può ritirare i propri voti a suo 
 per il resto dell’anno. Egli può attribuirli ad un altro Membro del Comitato amministrativo, al quale non può però ritirarli durante il resto dell’anno. Il Membro del
 8
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 0.916.113.1
 
@@ -512,7 +512,7 @@ rappresentino almeno i due terzi del totale dei voti di tutti i membri del Comit
 
 Produzione agricola
 
-Capitolo VI
+Capitolo VI:
 Direttore esecutivo e personale
 Art. 23
 
@@ -538,7 +538,7 @@ responsabili unicamente verso l’Organizzazione. I Membri sono tenuti a rispett
 carattere esclusivamente internazionale delle funzioni del Direttore esecutivo e del
 personale e non devono cercare di influenzarli nello svolgimento dei loro compiti.
 
-Capitolo VII
+Capitolo VII:
 Finanze
 Art. 24
 
@@ -558,7 +558,7 @@ Adozione del bilancio amministrativo e contributi dei Membri
 
 10
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 2. a)
 
@@ -677,7 +677,7 @@ bilancio amministrativo per il periodo che va fino all’inizio di questo primo 
 
 12
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 0.916.113.1
 
@@ -715,7 +715,7 @@ Il più presto possibile dopo la fine di ciascun esercizio, i conti finanziari
 dell’Organizzazione per tale esercizio, certificati da un controllore indipendente,
 sono presentati al Consiglio per essere approvati e pubblicati.
 
-Capitolo VIII
+Capitolo VIII:
 Impegno generale dei membri
 Art. 28
 
@@ -751,7 +751,7 @@ Gli obblighi finanziari di ogni Membro nei confronti dell’Organizzazione e deg
 altri Membri riguardano unicamente i contributi ai bilanci amministrativi adottati dal
 Consiglio nell’ambito del presente Accordo.
 
-Capitolo IX
+Capitolo IX:
 Informazione e studi
 Art. 32
 
@@ -778,7 +778,7 @@ all’articolo 32.
 
 14
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 0.916.113.1
 
@@ -806,7 +806,7 @@ studio di altri problemi approvati dal Consiglio.
 4. Il Consiglio esamina ogni anno un progetto relativo ad un programma di lavoro,
 accompagnato da valutazioni concernenti le risorse necessarie e stabilito dal Direttore esecutivo.
 
-Capitolo X
+Capitolo X:
 Ricerca e sviluppo
 Art. 34
 
@@ -817,7 +817,7 @@ necessaria assistenza sia per la ricerca nell’ambito dell’economia zuccherie
 la diffusione di risultati ottenuti in questo settore. A tal fine, il Consiglio può cooperare con organizzazioni internazionali e con organismi di ricerca, a condizione che
 non debba assumere alcun obbligo finanziario supplementare.
 
-Capitolo XI
+Capitolo XI:
 Preparazione di un nuovo accordo
 Art. 35
 
@@ -834,7 +834,7 @@ Conferenza delle Nazioni Unite sul commercio e lo sviluppo a riunire una confere
 
 Produzione agricola
 
-Capitolo XII
+Capitolo XII:
 Disposizioni finali
 Art. 36
 
@@ -883,7 +883,7 @@ sempre che a tale data siano stati depositati gli strumenti di ratifica, di acce
 approvazione, o le notifiche di applicazione provvisoria a nome di governi che
 16
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 0.916.113.1
 
@@ -987,7 +987,7 @@ Questo Acc. è stato prorogato dalle Ris. del Consiglio internazionale dello zuc
 fino al 31 dic. 2015 (RU 2013 2105) e del 25 giu. 2015 fino al 31 dic. 2017 (RU 2015
 2643).
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
 0.916.113.1
 
@@ -1157,9 +1157,9 @@ dell’Acc. internazionale sullo zucchero del 1987.
 
 0.916.113.1
 
-Acc. internazionale del 1992 sullo Zucchero
+Acc. internazionale del 1992 sullo zucchero
 
-Campo d’applicazione del 18 dicembre 20126
+Campo d’applicazione il 5 ottobre 20166
 Stati partecipanti
 
 Ratifica
@@ -1197,13 +1197,13 @@ Indonesia
 Iran
 Kenya
 Lettonia
+Madagascar
 Malawi
 Marocco
 Maurizio
 Messico
 Moldova
 Mozambico
-Nicaragua
 
 9 luglio
 24 dicembre
@@ -1237,13 +1237,13 @@ Nicaragua
 29 aprile
 6 novembre
 7 luglio
+29 aprile
 13 settembre
 8 aprile
 18 dicembre
 16 giugno
 9 giugno
 18 gennaio
-29 gennaio
 
 6
 
@@ -1281,13 +1281,13 @@ Entrata in vigore
 2002 A
 1995 A
 1994 A
+2014 A
 1993 A
 2009 A
 1992
 1997 A
 1998 A
 2005 A
-2010 A
 
 9 luglio
 10 dicembre
@@ -1321,13 +1321,13 @@ Entrata in vigore
 29 aprile
 10 dicembre
 10 dicembre
+29 aprile
 10 dicembre
 8 aprile
 10 dicembre
 16 giugno
 9 giugno
 18 gennaio
-29 gennaio
 
 2009
 1996
@@ -1361,16 +1361,16 @@ Entrata in vigore
 2002
 1996
 1996
+2014
 1996
 2009
 1996
 1997
 1998
 2005
-2010
 
-RU 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435 e
-2013 197.
+RU 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435,
+2013 197 e 2016 3533.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1385,18 +1385,19 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Nicaragua
 Nigeria
 Pakistan
 Paraguay
 Romania
 Russia
 Serbia
+Sri Lanka
 Sudafrica
 Svizzera
 Swaziland
 Tanzania
 Thailandia
-Trinidad e Tobago
 Tunisia
 Turchia
 Ucraina
@@ -1407,18 +1408,19 @@ Vietnam
 Zambia
 Zimbabwe
 
+29 gennaio
 19 ottobre
 22 gennaio
 19 settembre
 10 dicembre
 7 gennaio
 14 maggio
+6 agosto
 22 dicembre
 27 gennaio
 23 dicembre
 31 ottobre
 8 aprile
-9 settembre
 11 gennaio
 21 gennaio
 28 ottobre
@@ -1431,17 +1433,18 @@ Zimbabwe
 
 Entrata in vigore
 
+2010 A
 1999 A
 2002 A
 2005 A
 1999 A
 2003 A
 2002 A
+2013 A
 1992
 1994
 1992
 2002 A
-1993
 1993
 2007 A
 1998 A
@@ -1453,17 +1456,18 @@ Entrata in vigore
 2000
 1994 A
 
+29 gennaio
 19 ottobre
 22 gennaio
 19 settembre
 10 dicembre
 7 gennaio
 14 maggio
+6 agosto
 10 dicembre
 10 dicembre
 10 dicembre
 31 ottobre
-10 dicembre
 10 dicembre
 11 gennaio
 21 gennaio
@@ -1475,17 +1479,18 @@ Entrata in vigore
 21 giugno
 10 dicembre
 
+2010
 1999
 2002
 2005
 1999
 2003
 2002
+2013
 1996
 1996
 1996
 2002
-1996
 1996
 2007
 1998
