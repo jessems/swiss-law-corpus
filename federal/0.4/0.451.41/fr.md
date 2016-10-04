@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convention du 23 novembre 1972 pour la protection du patrimoine mondial culturel et naturel"
 lang: "fr"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20130531-fr-pdf-a.pdf"
+version: "2016-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20161005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20161005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 19 juin 19751
 Instrument de ratification déposé par la Suisse le 17 septembre 1975
 Entrée en vigueur pour la Suisse le 17 décembre 1975
 
-(Etat le 31 mai 2013)
+(Etat le 5
+
+octobre 2016)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
 science et la culture, réunie à Paris du 17 octobre au 21 novembre 1972, en sa
@@ -89,9 +91,6 @@ valeur universelle exceptionnelle du point de vue historique, esthétique, ethno
 
 Art. 2
 Aux fins de la présente Convention sont considérés comme «patrimoine naturel»:
-
-2
-
 –
 
 les monuments naturels constitués par des formations physiques et biologiques ou par des groupes de telles formations qui ont une valeur universelle
@@ -109,13 +108,14 @@ ou de la conservation,
 les sites naturels ou les zones naturelles strictement délimitées, qui ont une
 valeur universelle exceptionnelle du point de vue de la science, de la conservation ou de la beauté naturelle.
 
-Protection du patrimoine mondial culturel et naturel
-
-0.451.41
-
 Art. 3
 Il appartient à chaque Etat partie à la présente Convention d’identifier et de délimiter
 les différents biens situés sur son territoire et visés aux art. 1 et 2 ci-dessus.
+2
+
+Protection du patrimoine mondial culturel et naturel. Conv.
+
+0.451.41
 
 II. Protection nationale et protection internationale
 du patrimoine culturel et naturel
@@ -143,6 +143,12 @@ et financières adéquates pour l’identification, la protection, la conservati
 la mise en valeur et la réanimation de ce patrimoine; et
 (e) de favoriser la création ou le développement de centres nationaux ou régionaux de formation dans le domaine de la protection, de la conservation et de
 la mise en valeur du patrimoine culturel et naturel et d’encourager la recherche scientifique dans ce domaine.
+Art. 6
+1. En respectant pleinement la souveraineté des Etats sur le territoire desquels est
+situé le patrimoine culturel et naturel visé aux art. 1 et 2, et sans préjudice des droits
+réels prévus par la législation nationale sur ledit patrimoine, les Etats parties à la
+présente Convention reconnaissent qu’il constitue un patrimoine universel pour la
+protection duquel la communauté internationale tout entière a le devoir de coopérer.
 
 3
 
@@ -150,12 +156,6 @@ la mise en valeur du patrimoine culturel et naturel et d’encourager la recherc
 
 Protection de la nature et du paysage
 
-Art. 6
-1. En respectant pleinement la souveraineté des Etats sur le territoire desquels est
-situé le patrimoine culturel et naturel visé aux art. 1 et 2, et sans préjudice des droits
-réels prévus par la législation nationale sur ledit patrimoine, les Etats parties à la
-présente Convention reconnaissent qu’il constitue un patrimoine universel pour la
-protection duquel la communauté internationale tout entière a le devoir de coopérer.
 2. Les Etats parties s’engagent en conséquence, et conformément aux dispositions
 de la présente Convention, à apporter leur concours à l’identification, à la protection,
 à la conservation et à la mise en valeur du patrimoine culturel et naturel visé aux
@@ -188,14 +188,16 @@ différentes régions et cultures du monde.
 sites (ICOMOS), et un représentant de l’Union internationale pour la conservation
 de la nature et de ses ressources (UICN), auxquels peuvent s’ajouter, à la demande
 des Etats parties réunis en assemblée générale au cours des sessions ordinaires de la
-Conférence générale de l’Organisation des Nations Unies pour l’éducation, la scien4
+Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
+science et la culture, des représentants d’autres organisations intergouvernementales
+ou non gouvernementales ayant des objectifs similaires.
 
-Protection du patrimoine mondial culturel et naturel
+4
+
+Protection du patrimoine mondial culturel et naturel. Conv.
 
 0.451.41
 
-ce et la culture, des représentants d’autres organisations intergouvernementales ou
-non gouvernementales ayant des objectifs similaires.
 Art. 9
 1. Les Etats membres du Comité du patrimoine mondial exercent leur mandat
 depuis la fin de la session ordinaire de la Conférence générale au cours de laquelle
@@ -228,17 +230,16 @@ Une mise à jour de la liste doit être diffusée au moins tous les deux ans.
 3. L’inscription d’un bien sur la liste du patrimoine mondial ne peut se faire qu’avec
 le consentement de l’Etat intéressé. L’inscription d’un bien situé sur un territoire
 faisant l’objet de revendication de souveraineté ou de juridiction de la part de plusieurs Etats ne préjuge en rien les droits des parties au différend.
-
+4. Le Comité établit, met à jour et diffuse, chaque fois que les circonstances
+l’exigent, sous le nom de «liste du patrimoine mondial en péril», une liste des biens
+figurant sur la liste du patrimoine mondial pour la sauvegarde desquels de grands
+travaux sont nécessaires et pour lesquels une assistance a été demandée aux termes
 5
 
 0.451.41
 
 Protection de la nature et du paysage
 
-4. Le Comité établit, met à jour et diffuse, chaque fois que les circonstances
-l’exigent, sous le nom de «liste du patrimoine mondial en péril», une liste des biens
-figurant sur la liste du patrimoine mondial pour la sauvegarde desquels de grands
-travaux sont nécessaires et pour lesquels une assistance a été demandée aux termes
 de la présente Convention. Cette liste contient une estimation du coût des opérations.
 Ne peuvent figurer sur cette liste que des biens du patrimoine culturel et naturel qui
 sont menacés de dangers graves et précis, tels que menace de disparition due à une
@@ -272,18 +273,19 @@ valeur ou la réanimation de ces biens.
 article peuvent aussi avoir pour objet l’identification de biens du patrimoine culturel
 et naturel défini aux art. 1 et 2, lorsque des recherches préliminaires ont permis
 d’établir que ces dernières méritaient d’être poursuivies.
-
-6
-
-Protection du patrimoine mondial culturel et naturel
-
-0.451.41
-
 3. Le Comité décide de la suite à donner à ces demandes, détermine, le cas échéant,
 la nature et l’importance de son aide et autorise la conclusion, en son nom, des
 arrangements nécessaires avec le gouvernement intéressé.
 4. Le Comité fixe un ordre de priorité pour ses interventions. Il le fait en tenant
-compte de l’importance respective des biens à sauvegarder pour le patrimoine mondial culturel et naturel, de la nécessité d’assurer l’assistance internationale aux biens
+compte de l’importance respective des biens à sauvegarder pour le patrimoine mon-
+
+6
+
+Protection du patrimoine mondial culturel et naturel. Conv.
+
+0.451.41
+
+dial culturel et naturel, de la nécessité d’assurer l’assistance internationale aux biens
 les plus représentatifs de la nature ou du génie et de l’histoire des peuples du monde
 et de l’urgence des travaux à entreprendre, de l’importance des ressources des Etats
 sur le territoire desquels se trouvent les biens menacés et en particulier de la mesure
@@ -311,16 +313,17 @@ du Conseil international des monuments et des sites (ICOMOS), et de l’Union in
 domaines de leurs compétences et de leurs possibilités respectives, prépare la documentation du Comité, l’ordre du jour de ses réunions et assure l’exécution de ses
 décisions.
 
+IV. Fonds pour la protection du patrimoine mondial culturel et naturel
+Art. 15
+1. Il est créé un fonds pour la protection du patrimoine mondial culturel et naturel
+de valeur universelle exceptionnelle, dénommé «Le Fonds du patrimoine mondial».
+
 7
 
 0.451.41
 
 Protection de la nature et du paysage
 
-IV. Fonds pour la protection du patrimoine mondial culturel et naturel
-Art. 15
-1. Il est créé un fonds pour la protection du patrimoine mondial culturel et naturel
-de valeur universelle exceptionnelle, dénommé «Le Fonds du patrimoine mondial».
 2. Le Fonds est constitué en fonds de dépôt, conformément aux dispositions du
 règlement financier de l’Organisation des Nations Unies pour l’éducation, la science
 et la culture.
@@ -328,9 +331,8 @@ et la culture.
 (a) les contributions obligatoires et les contributions volontaires des Etats parties à la présente Convention;
 (b) les versements, dons ou legs que pourront faire:
 (i) d’autres Etats,
-(ii) l’Organisation des Nations Unies pour l’éducation, la science et la
-culture, les autres organisations du système des Nations Unies, notamment le Programme de développement des Nations Unies et d’autres
-organisations intergouvernementales,
+(ii) l’Organisation des Nations Unies pour l’éducation, la science et la culture, les autres organisations du système des Nations Unies, notamment
+le Programme de développement des Nations Unies et d’autres organisations intergouvernementales,
 (iii) des organismes publics ou privés ou des personnes privées;
 (c) tout intérêt dû sur les ressources du Fonds;
 (d) le produit des collectes et les recettes des manifestations organisées au profit
@@ -353,17 +355,18 @@ présents et votants qui n’ont pas fait la déclaration visée au par. 2 du pr
 En aucun cas, la contribution obligatoire des Etats parties à la convention ne pourra
 dépasser 1 % de sa contribution au budget ordinaire de l’Organisation des Nations
 Unies pour l’éducation, la science et la culture.
-8
-
-Protection du patrimoine mondial culturel et naturel
-
-0.451.41
-
 2. Toutefois, tout Etat visé à l’art. 31 ou à l’art. 32 de la présente Convention peut,
 au moment du dépôt de ses instruments de ratification, d’acceptation ou d’adhésion,
 déclarer qu’il ne sera pas lié par les dispositions du par. 1 du présent article.
 3. Un Etat partie à la Convention ayant fait la déclaration visée au par. 2 du présent
 article, peut à tout moment retirer ladite déclaration moyennant notification au
+
+8
+
+Protection du patrimoine mondial culturel et naturel. Conv.
+
+0.451.41
+
 Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et
 la culture. Toutefois, le retrait de la déclaration n’aura d’effet sur la contribution
 obligatoire due par cet Etat qu’à partir de la date de l’assemblée générale des Etats
@@ -387,12 +390,6 @@ mondial sous les auspices de l’Organisation des Nations Unies pour l’éducat
 science et la culture. Ils facilitent les collectes faites à ces fins par des organismes
 mentionnés au par. 3, art. 15.
 
-9
-
-0.451.41
-
-Protection de la nature et du paysage
-
 V. Conditions et modalités de l’assistance internationale
 Art. 19
 Tout Etat partie à la présente Convention peut demander une assistance internationale en faveur de biens du patrimoine culturel ou naturel de valeur universelle
@@ -401,7 +398,13 @@ d’information et les documents prévus à l’art. 21 dont il dispose et dont 
 besoin pour prendre sa décision.
 Art. 20
 Sous réserve des dispositions du par. 2 de l’art. 13, de l’al. (c) de l’art. 22, et de l’art.
-23, l’assistance internationale prévue par la présente Convention ne peut être accordée qu’à des biens du patrimoine culturel et naturel que le Comité du patrimoine
+23, l’assistance internationale prévue par la présente Convention ne peut être accor9
+
+0.451.41
+
+Protection de la nature et du paysage
+
+dée qu’à des biens du patrimoine culturel et naturel que le Comité du patrimoine
 mondial a décidé ou décide de faire figurer sur l’une des listes visées aux par. 2 et 4
 de l’art. 11.
 Art. 21
@@ -424,13 +427,6 @@ protection, la conservation, la mise en valeur et la réanimation du patrimoine
 culturel et naturel, tel qu’il est défini aux par. 2 et 4 de l’art. 11 de la présente Convention;
 (b) mise à la disposition d’experts, de techniciens et de main-d’œuvre qualifiée
 pour veiller à la bonne exécution du projet approuvé;
-
-10
-
-Protection du patrimoine mondial culturel et naturel
-
-0.451.41
-
 (c) formation de spécialistes de tous niveaux dans le domaine de l’identification,
 de la protection, de la conservation, de la mise en valeur et de la réanimation
 du patrimoine culturel et naturel;
@@ -442,6 +438,13 @@ terme;
 non remboursables.
 Art. 23
 Le Comité du patrimoine mondial peut également fournir une assistance internationale à des centres nationaux ou régionaux de formation de spécialistes de tous
+
+10
+
+Protection du patrimoine mondial culturel et naturel. Conv.
+
+0.451.41
+
 niveaux dans le domaine de l’identification, de la protection, de la conservation, de
 la mise en valeur et de la réanimation du patrimoine culturel et naturel.
 Art. 24
@@ -459,12 +462,6 @@ qu’ils concluent les conditions dans lesquelles sera exécuté un programme ou
 pour lequel est fournie une assistance internationale au titre de la présente Convention. Il incombe à l’Etat qui reçoit cette assistance internationale de continuer à protéger, conserver et mettre en valeur les biens ainsi sauvegardés, conformément aux
 conditions définies dans l’accord.
 
-11
-
-0.451.41
-
-Protection de la nature et du paysage
-
 VI. Programmes éducatifs
 Art. 27
 1. Les Etats parties à la présente Convention s’efforcent par tous les moyens appropriés, notamment par des programmes d’éducation et d’information, de renforcer le
@@ -476,6 +473,12 @@ Art. 28
 Les Etats parties à la présente Convention qui reçoivent une assistance internationale
 en application de la Convention prennent les mesures nécessaires pour faire connaître l’importance des biens qui ont fait l’objet de cette assistance et le rôle que cette
 dernière a joué.
+
+11
+
+0.451.41
+
+Protection de la nature et du paysage
 
 VII. Rapports
 Art. 29
@@ -497,12 +500,6 @@ Art. 31
 1. La présente Convention sera soumise à la ratification ou à l’acceptation des Etats
 membres de l’Organisation des Nations Unies pour l’éducation, la science et la
 culture, conformément à leurs procédures constitutionnelles respectives.
-12
-
-Protection du patrimoine mondial culturel et naturel
-
-0.451.41
-
 2. Les instruments de ratification ou d’acceptation seront déposés auprès du Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la
 culture.
 Art. 32
@@ -516,6 +513,12 @@ La présente Convention entrera en vigueur trois mois après la date du dépôt 
 vingtième instrument de ratification, d’acceptation ou d’adhésion mais uniquement à
 l’égard des Etats qui auront déposé leurs instruments respectifs de ratification,
 d’acceptation ou d’adhésion à cette date ou antérieurement. Elle entrera en vigueur
+12
+
+Protection du patrimoine mondial culturel et naturel. Conv.
+
+0.451.41
+
 pour chaque autre Etat trois mois après le dépôt de son instrument de ratification,
 d’acceptation ou d’adhésion.
 Art. 34
@@ -533,19 +536,14 @@ Art. 35
 Convention.
 2. La dénonciation sera notifiée par un instrument écrit déposé auprès du Directeur
 général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
-
-13
-
-0.451.41
-
-Protection de la nature et du paysage
-
 3. La dénonciation prendra effet 12 mois après réception de l’instrument de dénonciation. Elle ne modifiera en rien les obligations financières à assumer par l’Etat
 dénonciateur jusqu’à la date à laquelle le retrait prendra effet.
 Art. 36
-Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture informera les Etats membres de l’Organisation, les Etats non membres visés à l’art. 32, ainsi que l’Organisation des Nations Unies, du dépôt de tous
-les instruments de, ratification, d’acceptation ou d’adhésion mentionnés aux art. 31
-et 32, de même que des dénonciations prévues à l’art. 35.
+Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la
+science et la culture informera les Etats membres de l’Organisation, les Etats non
+membres visés à l’art. 32, ainsi que l’Organisation des Nations Unies, du dépôt de
+tous les instruments de, ratification, d’acceptation ou d’adhésion mentionnés aux
+art. 31 et 32, de même que des dénonciations prévues à l’art. 35.
 Art. 37
 1. La présente Convention pourra être revisée par la Conférence générale de
 l’Organisation des Nations Unies pour l’éducation, la science et la culture. La révision ne liera cependant que les Etats qui deviendront parties à la Convention portant
@@ -553,6 +551,12 @@ révision.
 2. Au cas où la Conférence générale adopterait une nouvelle convention portant
 révision totale ou partielle de la présente Convention et à moins que la nouvelle
 convention n’en dispose autrement, la présente Convention cesserait d’être ouverte à
+13
+
+0.451.41
+
+Protection de la nature et du paysage
+
 la ratification, à l’acceptation ou à l’adhésion, à partir de la date d’entrée en vigueur
 de la nouvelle convention portant révision.
 Art. 38
@@ -582,9 +586,9 @@ RS 0.120
 
 0.451.41
 
-Protection du patrimoine mondial culturel et naturel
+Protection du patrimoine mondial culturel et naturel. Conv.
 
-Champ d’application le 31 mai 20133
+Champ d’application le 5 octobre 20163
 Etats parties
 
 Ratification
@@ -607,6 +611,7 @@ Australie
 Autriche
 Azerbaïdjan
 Bangladesh
+Bahamas
 Bahreïn
 Barbade
 Bélarus
@@ -617,9 +622,9 @@ Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
-Brésila
+Brésil a
 Brunéi
-Bulgariea
+Bulgarie a
 Burkina Faso
 Burundi
 Cambodge
@@ -627,7 +632,7 @@ Cameroun
 Canada
 Cap-Vert a
 Chili
-Chine
+Chine*
 
 20 mars
 10 juillet
@@ -644,6 +649,7 @@ Chine
 18 décembre
 16 décembre
 3 août
+15 mai
 28 mai
 9 avril
 12 octobre
@@ -685,6 +691,7 @@ Entrée en vigueur
 1992
 1993
 1983
+2014
 1991
 2002
 1988
@@ -722,6 +729,7 @@ Entrée en vigueur
 18 mars
 16 mars
 3 novembre
+15 août
 28 août
 9 juillet
 12 janvier
@@ -759,6 +767,7 @@ Entrée en vigueur
 1993
 1994
 1983
+2014
 1991
 2002
 1989
@@ -783,7 +792,7 @@ Entrée en vigueur
 
 RO 1975 2223, 1978 305, 1980 672, 1981 552, 1982 252 1312, 1983 141, 1984 230,
 1985 743, 1986 514, 1987 840, 1989 183, 1990 1300, 2004 3899, 2006 3269, 2010 2187,
-RO 2013 1593.
+2013 1593, 2016 3531.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -801,7 +810,7 @@ Déclaration de
 succession (S)
 
 Hong Kong b
-Macaoc
+Macao c
 Chypre
 Colombie
 Comores
@@ -1031,7 +1040,7 @@ Entrée en vigueur
 
 0.451.41
 
-Protection du patrimoine mondial culturel et naturel
+Protection du patrimoine mondial culturel et naturel. Conv.
 
 Etats parties
 
@@ -1270,9 +1279,9 @@ Entrée en vigueur
 
 0.451.41
 
-Protection de la nature et du paysage
-
 Etats parties
+
+Protection de la nature et du paysage
 
 Ratification
 Adhésion (A)
@@ -1280,68 +1289,92 @@ Déclaration de
 succession (S)
 
 Nicaragua
+17 décembre
 Niger
+23 décembre
 Nigéria
+23 octobre
 Nioué
+23 janvier
 Norvège a
+12 mai
 Nouvelle-Zélande
+22 novembre
 Oman a
+6 octobre
 Ouganda
+20 novembre
 Ouzbékistan
+13 janvier
 Pakistan
+23 juillet
 Palaos
+11 juin
 Palestine
+8 décembre
 Panama
+3 mars
 Papouasie-Nouvelle-Guinée
+28 juillet
 Paraguay
+27 avril
 Pays-Bas
+26 août
 Aruba
+22 mars
 Curaçao
+26 août
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
+26 août
 Sint Maarten
+26 août
 Pérou
+24 février
 Philippines
+19 septembre
 Pologne
+29 juin
 Portugal
+30 septembre
 Qatar
+12 septembre
 République centrafricaine
+22 décembre
 République dominicaine
+12 février
 République tchèque
+26 mars
 Roumanie
+16 mai
 Royaume-Uni
+29 mai
 Akrotiri et Dhekelia
+29 mai
 Anguilla
+29 mai
 Bermudes
+29 mai
 Gibraltar
+29 mai
 Ile de Man
+29 mai
 Iles Cayman
+29 mai
 Iles Falkland et dépendances
-(Géorgie du Sud et îles
-Sandwich du Sud)
+(Géorgie du Sud et îles Sandwich
+du Sud)
+29 mai
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
+29 mai
 Iles Turques et Caïques
+29 mai
 Iles Vierges britanniques
+29 mai
+18
 
-17 décembre
-23 décembre
-23 octobre
-23 janvier
-12 mai
-22 novembre
-6 octobre
-20 novembre
-13 janvier
-23 juillet
-11 juin
-8 décembre
-3 mars
-28 juillet
-27 avril
-26 août
-22 mars
-26 août
+Entrée en vigueur
 
 1979
 1974
@@ -1400,25 +1433,6 @@ Iles Vierges britanniques
 1992
 1992
 
-26 août
-26 août
-24 février
-19 septembre
-29 juin
-30 septembre
-12 septembre
-22 décembre
-12 février
-26 mars
-16 mai
-29 mai
-29 mai
-29 mai
-29 mai
-29 mai
-29 mai
-29 mai
-
 1992
 1992
 1982
@@ -1476,17 +1490,11 @@ Iles Vierges britanniques
 1984
 1984
 
-29 mai
-
 1984
 
 29 août
 
 1984
-
-29 mai
-29 mai
-29 mai
 
 1984
 1984
@@ -1499,14 +1507,10 @@ Iles Vierges britanniques
 1984
 1984
 1984
-
-18
-
-Entrée en vigueur
 
 0.451.41
 
-Protection du patrimoine mondial culturel et naturel
+Protection du patrimoine mondial culturel et naturel. Conv.
 
 Etats parties
 
@@ -1520,8 +1524,7 @@ Entrée en vigueur
 Jersey
 Montserrat
 Sainte-Hélène et dépendances
-(Ascension et Tristan da
-Cunha)
+(Ascension et Tristan da Cunha)
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
@@ -1540,6 +1543,7 @@ Singapour
 Slovaquie
 Slovénie
 Soudan
+Soudan du Sud*
 Sri Lanka
 Suède
 Suisse
@@ -1593,6 +1597,7 @@ Vietnam
 31 mars
 5 novembre
 6 juin
+9 mars
 6 juin
 22 janvier
 17 septembre
@@ -1634,6 +1639,7 @@ Vietnam
 1993 S
 1992 S
 1974
+2016
 1980
 1985
 1975
@@ -1675,6 +1681,7 @@ Vietnam
 1er janvier
 25 juin
 17 décembre
+9 juin
 6 septembre
 22 avril
 17 décembre
@@ -1716,6 +1723,7 @@ Vietnam
 1993
 1991
 1975
+2016
 1980
 1985
 1975
@@ -1758,15 +1766,6 @@ Zimbabwe
 4 juin
 16 août
 
-*
-
-a
-b
-
-c
-
-20
-
 Entrée en vigueur
 
 1980
@@ -1778,22 +1777,23 @@ Entrée en vigueur
 4 septembre 1984
 16 novembre 1982
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO):
-www.unesco.org > Ressources > Conventions et recommandations ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-Cet Etat partie ne se considère pas lié par les dispositions de l’art. 16 par. 1
-de la Convention.
-Du 29 août 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
+l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir «conventions
+et recommandations») ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a Cet Etat partie ne se considère pas lié par les dispositions de l’art. 16 par. 1 de la
+Convention.
+b Du 29 août 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 9 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 30 juillet 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
+c Du 30 juillet 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
 d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 11 oct. 1999, la Convention est également
-applicable à la RAS Macao à partir du 20 déc. 1999.
+En vertu de la déclaration chinoise du 11 oct. 1999, la Convention est également applicable
+à la RAS Macao à partir du 20 déc. 1999.
+
+20

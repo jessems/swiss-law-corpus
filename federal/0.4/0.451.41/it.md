@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convenzione del 23 novembre 1972 per la protezione del patrimonio mondiale culturale e naturale"
 lang: "it"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20130531-it-pdf-a.pdf"
+version: "2016-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20161005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20161005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 19 giugno 19752
 Istrumento di ratificazione depositato il 17 settembre 1975
 Entrata in vigore per la Svizzera il 17 dicembre 1975
 
-(Stato 31 maggio 2013)
+(Stato 5 ottobre 2016)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura, riunita a Parigi dal 17 ottobre al 21 novembre 1972 in diciassettesima sessione,
@@ -44,13 +44,14 @@ eccezionale che esige la loro preservazione come elementi del patrimonio mondial
 dell’umanità,
 Considerato che dinanzi all’ampiezza e alla gravità dei nuovi pericoli spetta alla
 collettività internazionale di partecipare alla protezione del patrimonio culturale e
-
+naturale di valore universale eccezionale mediante un’assistenza collettiva che, senza
+sostituirsi all’azione dello Stato interessato, la completerà efficacemente,
 RU 1975 2223; FF 1974 II 541
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
+Dal testo originale francese.
 Art. 1 cpv. 1 del DF del 19 giu. 1975 (RU 1975 2221).
+
+1
+2
 
 1
 
@@ -58,8 +59,6 @@ Art. 1 cpv. 1 del DF del 19 giu. 1975 (RU 1975 2221).
 
 Protezione della natura e del paesaggio
 
-naturale di valore universale eccezionale mediante un’assistenza collettiva che, senza
-sostituirsi all’azione dello Stato interessato, la completerà efficacemente,
 Considerato che è indispensabile adottare a tal fine nuove disposizioni convenzionali
 per attuare un efficace sistema di protezione collettiva del patrimonio culturale di
 valore universale eccezionale, organizzato permanentemente e secondo metodi
@@ -109,14 +108,15 @@ eccezionale dall’aspetto scientifico, conservativo o estetico naturale.
 Art. 3
 Spetta a ciascuno Stato partecipe della presente Convenzione di identificare e delimitare i differenti beni situati sul suo territorio e menzionati negli articoli 1 e 2 qui
 sopra.
+
 2
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
 0.451.41
 
-II. Protezione nazionale e protezione internazionale
-del patrimonio culturale e naturale
+II. Protezione nazionale e protezione internazionale del patrimonio
+culturale e naturale
 Art. 4
 Ciascuno Stato partecipe della presente Convenzione riconosce che l’obbligo di
 garantire l’identificazione, protezione, conservazione, valorizzazione e trasmissione
@@ -205,7 +205,7 @@ Nazioni Unite per l’educazione, la scienza e la cultura, rappresentanti d’al
 
 4
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
 0.451.41
 
@@ -291,7 +291,7 @@ degli accordi necessari con il governo interessato.
 
 6
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
 0.451.41
 
@@ -325,8 +325,8 @@ Consiglio internazionale dei monumenti dei siti (ICOMOS) e dell’Unione interna
 delle loro competenze e possibilità rispettive, prepara la documentazione e l’ordine
 del giorno delle riunioni del Comitato e garantisce l’esecuzione delle costei decisioni.
 
-IV. Fondo per la protezione del patrimonio
-mondiale, culturale e naturale
+IV. Fondo per la protezione del patrimonio mondiale, culturale e
+naturale
 Art. 15
 1. È istituito un fondo per la protezione del patrimonio mondiale, culturale e naturale
 di valore universale eccezionale, denominato «Fondo del patrimonio mondiale».
@@ -390,7 +390,7 @@ presente articolo.
 
 8
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
 0.451.41
 
@@ -486,7 +486,7 @@ f.
 
 concessione, in casi eccezionali e specialmente motivati, di sussidi non rimborsabili.
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
 0.451.41
 
@@ -558,7 +558,7 @@ Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 scienza e la cultura.
 12
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
 0.451.41
 
@@ -641,9 +641,9 @@ RS 0.120
 
 0.451.41
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
-Campo d’applicazione il 31 maggio 20134
+Campo d’applicazione il 5 ottobre 20164
 Stati partecipanti
 
 Ratifica
@@ -665,6 +665,7 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bahama
 Bahrein
 Bangladesh
 Barbados
@@ -676,15 +677,15 @@ Bhutan
 Bolivia
 Bosnia e Erzegovina
 Botswana
-Brasilea
+Brasile a
 Brunei
-Bulgariaa
+Bulgaria a
 Burkina Faso
 Burundi
 Cambogia
 Camerun
 Canada
-Capo Verdea
+Capo Verde a
 Ceca, Repubblica
 Ciad
 Cile
@@ -708,6 +709,8 @@ Cile
 1974
 18 dicembre 1992
 16 dicembre 1993
+15 maggio
+2014
 28 maggio
 1991
 3 agosto
@@ -762,6 +765,7 @@ Cile
 17 dicembre
 18 marzo
 16 marzo
+15 agosto
 28 agosto
 3 novembre
 9 luglio
@@ -800,6 +804,7 @@ Cile
 1975
 1993
 1994
+2014
 1991
 1983
 2002
@@ -825,8 +830,8 @@ Cile
 1980
 
 RU 1975 2223, 1978 305, 1980 672, 1981 552, 1982 252 1312, 1983 141, 1984 230, 1985
-743, 1986 514, 1987 840, 1989 183, 1990 1300, 2004 3899, 2006 3269, 2010 2187 e 2013
-1593.
+743, 1986 514, 1987 840, 1989 183, 1990 1300, 2004 3899, 2006 3269, 2010 2187, 2013
+1593 e 2016 3531.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -844,8 +849,8 @@ Dichiarazione di
 successione (S)
 
 Cina*
-Hong Kongb
-Macaoc
+Hong Kong b
+Macao c
 Cipro
 Colombia
 Comore
@@ -857,7 +862,7 @@ Costa Rica
 Côte d’Ivoire
 Croazia
 Cuba
-Danimarcaa
+Danimarca a
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -870,11 +875,11 @@ Etiopia
 Figi
 Filippine
 Finlandia
-Franciaa
+Francia a
 Gabon
 Gambia
 Georgia
-Germaniaa
+Germania a
 Ghana
 Giamaica
 Giappone
@@ -1074,7 +1079,7 @@ Entrata in vigore
 
 0.451.41
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
 Stati partecipanti
 
@@ -1120,7 +1125,7 @@ Mauritania
 Maurizio
 Messico
 Micronesia
-Moldovaa
+Moldova a
 Monaco
 Mongolia
 Montenegro
@@ -1313,9 +1318,9 @@ Entrata in vigore
 
 0.451.41
 
-Stati partecipanti
-
 Protezione della natura e del paesaggio
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -1323,89 +1328,61 @@ Dichiarazione di
 successione (S)
 
 Nepal
-20 giugno
 Nicaragua
-17 dicembre
 Niger
-23 dicembre
 Nigeria
-23 ottobre
 Niue
-23 gennaio
-Norvegiaa
-12 maggio
+Norvegia a
 Nuova Zelanda
-22 novembre
-Omana
-6 ottobre
+Oman a
 Paesi Bassi
-26 agosto
 Aruba
-22 marzo
 Curaçao
-26 agosto
-Parte caraibica
-(Bonaire, Sant’Eustachio e Saba) 26 agosto
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
-26 agosto
 Pakistan
-23 luglio
 Palau
-11 giugno
 Palestina
-8 dicembre
 Panama
-3 marzo
 Papua Nuova Guinea
-28 luglio
 Paraguay
-27 aprile
 Perù
-24 febbraio
 Polonia
-29 giugno
 Portogallo
-30 settembre
 Qatar
-12 settembre
 Regno Unito
-29 maggio
 Akrotiri e Dhekelia
-29 maggio
 Anguilla
-29 maggio
 Bermuda
-29 maggio
 Gibilterra
-29 maggio
 Isola di Man
-29 maggio
 Isole Caimane
-29 maggio
 Isole Falkland e dipendenze
 (Georgia del Sud e Isole
 Sandwich del Sud)
-29 maggio
 Isole Turche e Caicos
-29 maggio
 Isole Vergini britanniche
-29 maggio
 Jersey
-29 febbraio
 Montserrat
-29 maggio
 Sant’Elena e dipendenze
-(Ascension e Tristan da Cunha) 29 maggio
-gruppo Pitcairn (Ducie,
-Oeno, Henderson e Pitcairn)
-29 maggio
+(Ascension e Tristan da Cunha)
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
 Rep. Centrafricana
-22 dicembre
 Romania
-16 maggio
-18
 
-Entrata in vigore
+20 giugno
+17 dicembre
+23 dicembre
+23 ottobre
+23 gennaio
+12 maggio
+22 novembre
+6 ottobre
+26 agosto
+22 marzo
+26 agosto
 
 1978
 1979
@@ -1442,6 +1419,26 @@ Entrata in vigore
 1992
 1992
 1992
+
+26 agosto
+26 agosto
+23 luglio
+11 giugno
+8 dicembre
+3 marzo
+28 luglio
+27 aprile
+24 febbraio
+29 giugno
+30 settembre
+12 settembre
+29 maggio
+29 maggio
+29 maggio
+29 maggio
+29 maggio
+29 maggio
+29 maggio
 
 1992
 1992
@@ -1503,6 +1500,12 @@ Entrata in vigore
 1984
 1984
 
+29 maggio
+29 maggio
+29 maggio
+29 febbraio
+29 maggio
+
 1984
 1984
 1984
@@ -1521,11 +1524,17 @@ Entrata in vigore
 1996
 1984
 
+29 maggio
+
 1984
 
 29 agosto
 
 1984
+
+29 maggio
+22 dicembre
+16 maggio
 
 1984
 1980
@@ -1539,9 +1548,13 @@ Entrata in vigore
 1981
 1990
 
+18
+
+Entrata in vigore
+
 0.451.41
 
-Protezione del patrimonio mondiale culturale e naturale
+Protezione del patrimonio mondiale culturale e naturale. Conv.
 
 Stati partecipanti
 
@@ -1558,7 +1571,7 @@ Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
 San Marino
-Santa Sedea
+Santa Sede a
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1570,9 +1583,10 @@ Slovacchia
 Slovenia
 Spagna
 Sri Lanka
-Stati Unitia
-Sudafricaa
+Stati Uniti a
+Sudafrica a
 Sudan
+Sudan del Sud*
 Suriname
 Svezia
 Svizzera
@@ -1593,7 +1607,6 @@ Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
-Vietnam
 
 28 dicembre
 12 ottobre
@@ -1618,6 +1631,7 @@ Vietnam
 7 dicembre
 10 luglio
 6 giugno
+9 marzo
 23 ottobre
 22 gennaio
 17 settembre
@@ -1638,7 +1652,6 @@ Vietnam
 13 gennaio
 13 giugno
 30 ottobre
-19 ottobre
 
 Entrata in vigore
 
@@ -1665,6 +1678,7 @@ Entrata in vigore
 1973
 1997
 1974
+2016
 1997
 1985
 1975
@@ -1685,7 +1699,6 @@ Entrata in vigore
 1993 S
 2002
 1990
-1987
 
 28 marzo
 12 gennaio
@@ -1710,6 +1723,7 @@ Entrata in vigore
 17 dicembre
 10 ottobre
 17 dicembre
+9 giugno
 23 gennaio
 22 aprile
 17 dicembre
@@ -1730,7 +1744,6 @@ Entrata in vigore
 21 dicembre
 13 settembre
 30 gennaio
-19 gennaio
 
 2001
 1989
@@ -1755,6 +1768,7 @@ Entrata in vigore
 1975
 1997
 1975
+2016
 1998
 1985
 1975
@@ -1775,7 +1789,6 @@ Entrata in vigore
 1991
 2002
 1991
-1988
 19
 
 0.451.41
@@ -1789,51 +1802,48 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+19 ottobre
 7 ottobre
 4 giugno
 16 agosto
 
-*
-
-a
-b
-
-c
-
-20
-
 Entrata in vigore
 
+1987
 1980
 1984
 1982
 
+19 gennaio
 7 gennaio
 4 settembre
 16 novembre
 
+1988
 1981
 1984
 1982
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la
-scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «conventions et recommandations») od ottenere alla Direzione del diritto internazionale pubblico (DDIP),
-Sezione trattati internazionali, 3003 Berna.
-Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1
+* Riserve e dichiarazioni
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
+la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+a Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1
 della Conv.
-Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+b Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-Dal 30 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una
-dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese del 11 ott. 1999, la Conv. è applicabile anche alla RAS Macao
-dal 20 dic. 1999.
+c Dal 30 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 11 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20
+dic. 1999.
+
+20
