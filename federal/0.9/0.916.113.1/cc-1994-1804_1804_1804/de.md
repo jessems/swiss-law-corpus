@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20160101-de-pdf-a.pdf"
+version: "2016-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20161005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20161005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 28. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1994
 Endgültig in Kraft getreten für die Schweiz am 10. Dezember 1996
 
-(Stand am 1. Januar 2016)
+(Stand am 5. Oktober 2016)
 
 Kapitel I
 Ziele des Übereinkommens
@@ -130,8 +130,7 @@ von 1973, 1977, 1984 und 19873 fortgeführt wurde, bleibt zur Anwendung dieses
 Übereinkommens und zur Überwachung seiner Durchführung mit den in diesem
 Übereinkommen genannten Bestimmungen über Mitgliedschaft, Befugnisse und
 Aufgaben weiterhin tätig.
-2. Die Organisation hat ihren Sitz in London, sofern der Rat durch besondere
-Abstimmung nichts anderes beschliesst.
+2. Die Organisation hat ihren Sitz in London, sofern der Rat durch besondere Abstimmung nichts anderes beschliesst.
 3
 
 2
@@ -153,8 +152,7 @@ Art. 5
 
 Mitgliedschaft zwischenstaatlicher Organisationen
 
-Jede Bezugnahme in diesem Übereinkommen auf eine «Regierung» oder auf
-«Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Wirtschaftsgemeinschaft und auf jede andere zwischenstaatliche Organisation, die für das Aushandeln, den Abschluss und die Anwendung internationaler Übereinkünfte, insbesondere von Rohstoffübereinkommen, verantwortlich ist. Entsprechend gilt jede
+Jede Bezugnahme in diesem Übereinkommen auf eine «Regierung» oder auf «Regierungen» gilt gleichzeitig als Bezugnahme auf die Europäische Wirtschaftsgemeinschaft und auf jede andere zwischenstaatliche Organisation, die für das Aushandeln, den Abschluss und die Anwendung internationaler Übereinkünfte, insbesondere von Rohstoffübereinkommen, verantwortlich ist. Entsprechend gilt jede
 Bezugnahme in diesem Übereinkommen auf die Unterzeichnung, die Ratifizierung,
 die Annahme oder die Genehmigung oder die Notifikation der vorläufigen Anwendung oder auf den Beitritt hinsichtlich einer solchen zwischenstaatlichen Organisation gleichzeitig als Bezugnahme auf die Unterzeichnung, die Ratifizierung, die
 Annahme oder die Genehmigung oder die Notifikation der vorläufigen Anwendung
@@ -202,8 +200,7 @@ Absatz 4 abschliesst und
 
 b)
 
-dass es bis zum Abschluss eines solchen Abkommens die in Absatz 5
-genannten Befreiungen gewährt.
+dass es bis zum Abschluss eines solchen Abkommens die in Absatz 5 genannten Befreiungen gewährt.
 
 7. Der Rat trägt dafür Sorge, dass er das Abkommen gemäss Absatz 4 mit der
 Regierung des Landes abschliesst, in das der Sitz der Organisation verlegt werden
@@ -314,8 +311,7 @@ Art. 13
 
 Beschlüsse des Rates
 
-1. Alle Beschlüsse und Empfehlungen des Rates werden grundsätzlich einvernehmlich gefasst bzw. abgegeben. Wird kein Einvernehmen erzielt, so kommen die
-Beschlüsse und Empfehlungen durch Abstimmung mit einfacher Mehrheit zustande,
+1. Alle Beschlüsse und Empfehlungen des Rates werden grundsätzlich einvernehmlich gefasst bzw. abgegeben. Wird kein Einvernehmen erzielt, so kommen die Beschlüsse und Empfehlungen durch Abstimmung mit einfacher Mehrheit zustande,
 sofern dieses Übereinkommen hiefür nicht die besondere Abstimmung vorsieht.
 2. Bei der Berechnung der für einen Beschluss des Rates erforderlichen Stimmenzahl werden die Stimmen der sich enthaltenden Mitglieder nicht berücksichtigt;
 zudem gelten diese Mitglieder nicht als «abstimmend» im Sinne der Begriffsbestimmungen 4 bzw. 5 des Artikels 2. Nimmt ein Mitglied den Artikel 12 Absatz 2 in
@@ -331,8 +327,8 @@ Zusammenarbeit mit anderen Organisationen
 1. Der Rat trifft alle geeigneten Massnahmen zur Konsultation oder Zusammenarbeit mit der Handels- und Entwicklungskonferenz der Vereinten Nationen
 (UNCTAD), der Ernährungs- und Landwirtschaftsorganisation (FAO) und anderen
 in Betracht kommenden Sonderorganisationen der Vereinten Nationen und zwischenstaatlichen Organisationen.
-2. Der Rat informiert die UNCTAD unter Berücksichtigung ihrer besonderen
-Bedeutung für den internationalen Handel in angemessener Weise über seine Tätigkeit und seine Arbeitsprogramme.
+2. Der Rat informiert die UNCTAD unter Berücksichtigung ihrer besonderen Bedeutung für den internationalen Handel in angemessener Weise über seine Tätigkeit
+und seine Arbeitsprogramme.
 3. Der Rat kann ferner alle geeigneten Massnahmen treffen, um wirksame Verbindungen zu den internationalen Organisationen von Zuckererzeugern, -händlern und
 -verarbeitern zu unterhalten.
 
@@ -413,8 +409,7 @@ Jahr den grössten Finanzbeitrag leisten und die nach dem Verfahren des Artikels
 Absätze 1 und 2 benannt wurden, werden in den Ausschuss berufen.
 2. Die Wahl der acht zusätzlichen Exekutivausschussmitglieder erfolgt im Rat.
 Jedes wahlberechtigte Mitglied gemäss Artikel 18 Absätze 1, 2 und 3 gibt alle
-Stimmen, die ihm nach Artikel 11 und Artikel 25 zustehen, für einen einzigen Kandidaten ab. Stimmen, zu deren Abgabe ein Mitglied nach Artikel 12 Absatz 2
-ermächtigt ist, können auch für einen anderen Bewerber abgegeben werden. Die acht
+Stimmen, die ihm nach Artikel 11 und Artikel 25 zustehen, für einen einzigen Kandidaten ab. Stimmen, zu deren Abgabe ein Mitglied nach Artikel 12 Absatz 2 ermächtigt ist, können auch für einen anderen Bewerber abgegeben werden. Die acht
 Kandidaten, die die meisten Stimmen auf sich vereinen, sind gewählt.
 3. Wird einem Mitglied des Exekutivausschusses die Ausübung seines Stimmrechts
 nach einer der diesbezüglichen Vorschriften dieses Übereinkommens entzogen, so
@@ -470,8 +465,7 @@ die Empfehlung von Änderungen nach Artikel 44;
 
 f)
 
-die Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach
-Artikel 45.
+die Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach Artikel 45.
 
 2. Der Rat kann jederzeit eine Übertragung von Befugnissen auf den Exekutivausschuss rückgängig machen.
 Art. 21
@@ -529,8 +523,7 @@ Ausgaben
 1. Die Ausgaben für die Vertreter beim Rat, beim Exekutivausschuss und bei allen
 Ausschüssen des Rates oder des Exekutivausschusses werden von den betreffenden
 Mitgliedern getragen.
-2. Die für die Durchführung dieses Übereinkommens erforderlichen Ausgaben werden aus den nach Artikel 25 festgesetzten jährlichen Beiträgen der Mitglieder
-bestritten. Verlangt jedoch ein Mitglied besondere Dienstleistungen, so kann der Rat
+2. Die für die Durchführung dieses Übereinkommens erforderlichen Ausgaben werden aus den nach Artikel 25 festgesetzten jährlichen Beiträgen der Mitglieder bestritten. Verlangt jedoch ein Mitglied besondere Dienstleistungen, so kann der Rat
 dieses Mitglied auffordern, die Kosten selbst zu übernehmen.
 3. Zur Anwendung dieses Übereinkommens wird eine geeignete Rechnungslegung
 geführt.
@@ -572,8 +565,8 @@ mehr als sechs Stimmen verteilt.
 3. Die Stimmenzahl wird alljährlich nach Massgabe des folgenden Verfahrens angepasst:
 a)
 
-Jedes Jahr, einschliesslich des Jahres des Inkrafttretens dieses Übereinkommens, wird zum Zeitpunkt der Veröffentlichung des Zuckerjahrbuchs der
-Internationalen Zucker-Organisation für jedes Mitglied eine Menge berechnet, die sich wie folgt zusammensetzt:
+Jedes Jahr, einschliesslich des Jahres des Inkrafttretens dieses Übereinkommens, wird zum Zeitpunkt der Veröffentlichung des Zuckerjahrbuchs der Internationalen Zucker-Organisation für jedes Mitglied eine Menge berechnet,
+die sich wie folgt zusammensetzt:
 35 Prozent der Ausfuhren des Mitglieds nach dem freien Markt
 zuzüglich
 15 Prozent der Gesamtausfuhren des Mitglieds im Wege von Sondervereinbarungen
@@ -590,9 +583,7 @@ Mitgliedern zum Zeitpunkt der Berechnung mitgeteilt.
 b)
 
 Ab dem zweiten Jahr des Inkrafttretens dieses Übereinkommens werden die
-Stimmen jedes Mitglieds alljährlich entsprechend der Veränderung ihres
-Anteils an der Gesamtmenge aller Mitglieder gegenüber dem jeweiligen
-Vorjahresanteil angepasst.
+Stimmen jedes Mitglieds alljährlich entsprechend der Veränderung ihres Anteils an der Gesamtmenge aller Mitglieder gegenüber dem jeweiligen Vorjahresanteil angepasst.
 
 11
 
@@ -601,8 +592,7 @@ c)
 
 Landwirtschaftliche Produktion
 
-Für Mitglieder mit nur sechs Stimmen erfolgt erst dann eine Anpassung
-gemäss Buchstabe b, wenn ihr Anteil an der Gesamtmenge aller Mitglieder
+Für Mitglieder mit nur sechs Stimmen erfolgt erst dann eine Anpassung gemäss Buchstabe b, wenn ihr Anteil an der Gesamtmenge aller Mitglieder
 0,3 Prozent übersteigt.
 
 4. Die Stimmenzahl von nach Inkrafttreten dieses Übereinkommens etwa beitretenden Mitgliedern wird nach Massgabe des gemäss den vorstehenden Absätzen 2 und
@@ -710,9 +700,7 @@ Art. 29
 
 Arbeitsbedingungen
 
-Die Mitglieder tragen dafür Sorge, dass in der Zuckerwirtschaft ihrer Länder
-angemessene Arbeitsbedingungen aufrechterhalten werden, und bemühen sich, den
-Lebensstandard der Land- und Industriearbeiter in den verschiedenen Zweigen der
+Die Mitglieder tragen dafür Sorge, dass in der Zuckerwirtschaft ihrer Länder angemessene Arbeitsbedingungen aufrechterhalten werden, und bemühen sich, den Lebensstandard der Land- und Industriearbeiter in den verschiedenen Zweigen der
 Zuckerproduktion sowie denjenigen der Anbauer von Zuckerrohr und Zuckerrüben
 weitestmöglich zu verbessern.
 Art. 30
@@ -1126,7 +1114,7 @@ als Mitglied der mit dem Übereinkommen von 1987 gegründeten Internationalen Zu
 
 Landwirtschaftliche Produktion
 
-Geltungsbereich am 18. Dezember 20128
+Geltungsbereich am 5. Oktober 20168
 Vertragsstaaten
 
 Ratifikation
@@ -1164,6 +1152,7 @@ Korea (Süd-)
 Kroatien
 Kuba
 Lettland
+Madagaskar
 Malawi
 Marokko
 Mauritius
@@ -1172,7 +1161,6 @@ Moldau
 Mosambik
 Nicaragua
 Nigeria
-Pakistan
 
 20. Oktober
 1998 B
@@ -1225,6 +1213,8 @@ Pakistan
 1994
 7. Juli
 1994 B
+29. April
+2014 B
 13. September 1993 B
 8. April
 2009 B
@@ -1239,8 +1229,6 @@ Pakistan
 2010 B
 19. Oktober
 1999 B
-22. Januar
-2002 B
 
 20. Oktober
 1998
@@ -1285,6 +1273,8 @@ Pakistan
 2008
 10. Dezember 1996
 10. Dezember 1996
+29. April
+2014
 10. Dezember 1996
 8. April
 2009
@@ -1299,15 +1289,14 @@ Pakistan
 2010
 19. Oktober
 1999
-22. Januar
-2002
 
 8
 
 22
 
-AS 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435 und
-2013 197. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435,
+2013 197 und 2016 3533. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.916.113.1
 
@@ -1320,6 +1309,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Pakistan
 Paraguay
 Philippinen
 Rumänien
@@ -1328,11 +1318,11 @@ Sambia
 Schweiz
 Serbien
 Simbabwe
+Sri Lanka
 Südafrika
 Swasiland
 Tansania
 Thailand
-Trinidad und Tobago
 Tschad
 Tunesien
 Türkei
@@ -1342,6 +1332,8 @@ Ungarn
 Vereinigte Arabische Emirate
 Vietnam
 
+22. Januar
+2002 B
 19. September 2005 B
 14. November 1996 B
 10. Dezember 1999 B
@@ -1354,13 +1346,14 @@ Vietnam
 14. Mai
 2002 B
 14. Dezember 1994 B
+6. August
+2013 B
 22. Dezember 1992
 23. Dezember 1992
 31. Oktober
 2002 B
 8. April
 1993
-9. September 1993
 11. Dezember 2007 B
 11. Januar
 2007 B
@@ -1376,6 +1369,8 @@ Vietnam
 2007 B
 16. November 2000 B
 
+22. Januar
+2002
 19. September 2005
 10. Dezember 1996
 10. Dezember 1999
@@ -1387,11 +1382,12 @@ Vietnam
 14. Mai
 2002
 10. Dezember 1996
+6. August
+2013
 10. Dezember 1996
 10. Dezember 1996
 31. Oktober
 2002
-10. Dezember 1996
 10. Dezember 1996
 11. Dezember 2007
 11. Januar

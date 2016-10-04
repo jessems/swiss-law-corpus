@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20160101-fr-pdf-a.pdf"
+version: "2016-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20161005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20161005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19931
 Instrument de ratification déposé par la Suisse le 27 janvier 1994
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(Etat le 1er janvier 2016)
+(Etat le 5 octobre 2016)
 
 Chapitre premier
 Art. 1
@@ -1148,13 +1148,20 @@ sucre, 1992, mais est inclus en sa qualité de Membre de
 l’Organisation internationale du sucre créée en vertu de
 l’Accord international de 1987 sur le sucre
 
-Champ d’application le 18 décembre 20127
+21
+
+0.916.113.1
+
+Production agricole
+
+Champ d’application le 5 octobre 20167
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afrique du Sud
+Argentine
 Australie
 Barbade
 Bélarus
@@ -1171,8 +1178,29 @@ Cuba
 Egypte
 Emirats arabes unis
 Equateur
+Ethiopie
+Fidji
+Ghana
+Guatemala
+Guyana
+Honduras
+Hongrie
+Inde
+Indonésie
+Iran
+Jamaïque
+Kenya
+Lettonie
+Madagascar
+Malawi
+Maroc
+Maurice
+Mexique
+Moldova
+Mozambique
 
 22 décembre
+9 juillet
 24 décembre
 27 mars
 27 septembre
@@ -1189,12 +1217,35 @@ Equateur
 20 octobre
 11 mai
 29 décembre
+8 août
+21 décembre
+28 août
+31 mai
+24 décembre
+27 octobre
+19 mars
+20 janvier
+12 mai
+29 avril
+23 mars
+6 novembre
+7 juillet
+29 avril
+13 septembre
+8 avril
+18 décembre
+16 juin
+9 juin
+18 janvier
 
 7
+
+22
 
 Entrée en vigueur
 
 1992
+2009
 1992
 2007 A
 1993 A
@@ -1211,8 +1262,29 @@ Entrée en vigueur
 1998 A
 2007 A
 1993 A
+2002 A
+1992
+2008 A
+2006
+1992
+1998 A
+1993
+1993
+2011 A
+2002 A
+1993
+1995 A
+1994 A
+2014 A
+1993 A
+2009 A
+1992
+1997 A
+1998 A
+2005 A
 
 10 décembre
+9 juillet
 10 décembre
 27 mars
 10 décembre
@@ -1229,8 +1301,29 @@ Entrée en vigueur
 20 octobre
 11 mai
 10 décembre
+8 août
+10 décembre
+28 août
+31 mai
+10 décembre
+27 octobre
+10 décembre
+10 décembre
+12 mai
+29 avril
+10 décembre
+10 décembre
+10 décembre
+29 avril
+10 décembre
+8 avril
+10 décembre
+16 juin
+9 juin
+18 janvier
 
 1996
+2009
 1996
 2007
 1996
@@ -1247,41 +1340,43 @@ Entrée en vigueur
 1998
 2007
 1996
+2002
+1996
+2008
+2006
+1996
+1998
+1996
+1996
+2011
+2002
+1996
+1996
+1996
+2014
+1996
+2009
+1996
+1997
+1998
+2005
 
 RO 1994 1804, 1999 1406, 2001 2746, 2003 2451, 2005 2643, 2007 3625, 2009 3435,
-2013 197. Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
-
-21
+2013 197, 2016 3533.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.916.113.1
 
-Production agricole
+Ac. International de 1992 sur le sucre
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Ethiopie
-Fidji
-Ghana
-Guatemala
-Guyana
-Honduras
-Hongrie
-Inde
-Iran
-Jamaïque
-Kenya
-Lettonie
-Malawi
-Maroc
-Maurice
-Mexique
-Moldova
-Mozambique
 Nigéria
+Nicaragua
 Ouganda
 Pakistan
 Paraguay
@@ -1290,12 +1385,12 @@ Roumanie
 Russie
 République dominicaine
 Serbie
+Sri Lanka
 Suisse
 Swaziland
 Tanzanie
 Tchad
 Thaïlande
-Trinité-et-Tobago
 Tunisie
 Turquie
 Ukraine
@@ -1304,25 +1399,8 @@ Vietnam
 Zambie
 Zimbabwe
 
-8 août
-21 décembre
-28 août
-31 mai
-24 décembre
-27 octobre
-19 mars
-20 janvier
-29 avril
-23 mars
-6 novembre
-7 juillet
-13 septembre
-8 avril
-18 décembre
-16 juin
-9 juin
-18 janvier
 19 octobre
+29 janvier
 9 mars
 22 janvier
 19 septembre
@@ -1331,12 +1409,12 @@ Zimbabwe
 7 janvier
 19 mars
 14 mai
+6 août
 27 janvier
 23 décembre
 31 octobre
 11 décembre
 8 avril
-9 septembre
 11 janvier
 21 janvier
 28 octobre
@@ -1347,25 +1425,8 @@ Zimbabwe
 
 Entrée en vigueur
 
-2002 A
-1992
-2008 A
-2006
-1992
-1998 A
-1993
-1993
-2002 A
-1993
-1995 A
-1994 A
-1993 A
-2009 A
-1992
-1997 A
-1998 A
-2005 A
 1999 A
+2010 A
 2007 A
 2002 A
 2005 A
@@ -1374,11 +1435,11 @@ Entrée en vigueur
 2003 A
 1998
 2002 A
+2013 A
 1994
 1992
 2002 A
 2007 A
-1993
 1993
 2007 A
 1998 A
@@ -1388,25 +1449,8 @@ Entrée en vigueur
 2000
 1994 A
 
-8 août
-10 décembre
-28 août
-31 mai
-10 décembre
-27 octobre
-10 décembre
-10 décembre
-29 avril
-10 décembre
-10 décembre
-10 décembre
-10 décembre
-8 avril
-10 décembre
-16 juin
-9 juin
-18 janvier
 19 octobre
+29 janvier
 9 mars
 22 janvier
 19 septembre
@@ -1415,11 +1459,11 @@ Entrée en vigueur
 7 janvier
 19 mars
 14 mai
+6 août
 10 décembre
 10 décembre
 31 octobre
 11 décembre
-10 décembre
 10 décembre
 11 janvier
 21 janvier
@@ -1429,29 +1473,8 @@ Entrée en vigueur
 21 juin
 10 décembre
 
-Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
-El Salvador
-22
-
-2002
-1996
-2008
-2006
-1996
-1998
-1996
-1996
-2002
-1996
-1996
-1996
-1996
-2009
-1996
-1997
-1998
-2005
 1999
+2010
 2007
 2002
 2005
@@ -1460,11 +1483,11 @@ El Salvador
 2003
 1998
 2002
+2013
 1996
 1996
 2002
 2007
-1996
 1996
 2007
 1998
@@ -1474,10 +1497,8 @@ El Salvador
 2000
 1996
 
-Ac. International de 1992 sur le sucre
-
-0.916.113.1
-
+Les Etats suivants appliquent l’accord selon l’art. 39 à titre provisoire:
+El Salvador
 Panama
 Soudan
 
