@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2016-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160610-it-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161011-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 10 giugno 2016)
+dell’8 giugno 2012 (Stato 11 ottobre 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -1477,11 +1477,10 @@ interessate dalle sanzioni finanziarie
 28
 
 L’all. non é pubblicato nella RU (RU 2013 255 583 1369 3675, 2014 1891 2477 2941
-4699, 2015 807 987 1681 2081 2227, 2016 267 e 1779). È possibile ordinare il contenuto
-dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
-consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
-www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli
-all’esportazione e sanzioni > Sanzioni/Embarghi.
+4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
+cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
+> Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 Provvedimenti nei confronti della Siria. O
 
@@ -1496,12 +1495,10 @@ doganale:
 Designazione delle merci
 
 0101 21 00
-
-Cavalli di razza pura
-
 ex 1604 31 00,
 ex 1604 32 00
 
+Cavalli di razza pura
 Caviale e suoi succedanei; nel caso dei succedanei del caviale, se i
 prezzi di vendita sono superiori a 25 CHF per 100 grammi
 
@@ -1551,8 +1548,8 @@ ex 9370
 30
 
 Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
-Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore a
-90 CH per 50 ml, e cosmetici, compresi prodotti di bellezza e per il
+Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore
+a 90 CH per 50 ml, e cosmetici, compresi prodotti di bellezza e per il
 trucco, il cui prezzo unitario di vendita è superiore a 90 CHF ciascuno
 Pelletteria, selleria, articoli da viaggio, borsette e articoli simili, il cui
 prezzo unitario di vendita è superiore a 250 CHF
@@ -1604,8 +1601,9 @@ ex 9405 91
 ex 8603,
 ex 8605 00 00,
 ex 8702,
-ex 8703, ex 8711,
-ex 8712 00,
+ex 8703, ex
+8711, ex 8712
+00,
 ex 8716 10,
 ex 8716 40 00,
 ex 8716 80 00,
@@ -1619,22 +1617,24 @@ ex 8802 40 00,
 ex 8805 10,
 ex 8901 10,
 ex 8903
-ex 9101, ex 9102,
-ex 9103, ex 9104,
-ex 9105, ex 9108,
-ex 9109, ex 9110,
-ex 9111, ex 9112,
-ex 9113, ex 9114
+ex 9101, ex
+9102, ex 9103,
+ex 9104, ex
+9105, ex 9108,
+ex 9109, ex
+9110, ex 9111,
+ex 9112, ex
+9113, ex 9114
 
 Articoli di cristallo al piombo il cui prezzo unitario di vendita è superiore a 250 CHF
 
-Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone, e
-loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
+Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone,
+e loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
 superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di vendita
 sono superiori a 20 000 CHF
 
-Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a
-1000 CHF
+Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore
+a 1000 CHF
 
 97
 
@@ -1648,9 +1648,6 @@ ex 6112 39,
 ex 6112 41,
 ex 6112 49,
 ex 6113 00,
-ex 6114,
-ex 6210 20 00,
-ex 6210 30 00,
 
 Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
 
@@ -1661,6 +1658,9 @@ Provvedimenti nei confronti della Siria. O
 Voce di tariffa
 doganale:
 
+ex 6114,
+ex 6210 20 00,
+ex 6210 30 00,
 ex 6210 40 00,
 ex 6210 50 00,
 ex 6211 11 00,
@@ -1696,9 +1696,9 @@ ex 9504 90 80
 
 Designazione delle merci
 
-Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi per
-casinò ed i giochi azionati da monete o banconote, se il prezzo unitario
-di vendita è superiore a 600 CHF
+Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi
+per casinò ed i giochi azionati da monete o banconote, se il prezzo
+unitario di vendita è superiore a 600 CHF
 
 31
 

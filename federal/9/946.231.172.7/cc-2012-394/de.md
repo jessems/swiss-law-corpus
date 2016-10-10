@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2016-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160610-de-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161011-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 10. Juni 2016)
+vom 8. Juni 2012 (Stand am 11. Oktober 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -1475,9 +1475,8 @@ Finanzsanktionen richten
 28
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2013 255 583 1369 3675, 2014 1891
-2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779). Der Text kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433). Der Text kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen gegenüber Syrien. V
 

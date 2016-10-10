@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2016-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160610-fr-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161011-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 10 juin 2016)
+du 8 juin 2012 (Etat le 11 octobre 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -92,8 +92,8 @@ Restrictions des échanges
 
 Art. 2
 
-Interdiction de fournir des biens d’équipement militaires
-et des biens utilisés à des fins de répression interne
+Interdiction de fournir des biens d’équipement militaires et des biens
+utilisés à des fins de répression interne
 
 1 La vente, la fourniture, l’exportation et le transit de biens d’équipement militaires
 de toute sorte, y compris les armes et les munitions, les véhicules et les équipements
@@ -1032,8 +1032,8 @@ même colorés
 
 2713
 
-Coke de pétrole, bitume de pétrole et autres résidus des huiles
-de pétrole ou de minéraux bitumineux
+Coke de pétrole, bitume de pétrole et autres résidus des huiles de
+pétrole ou de minéraux bitumineux
 
 2714
 
@@ -1042,8 +1042,8 @@ asphaltites et roches asphaltiques
 
 2715.0000
 
-Mélanges bitumineux à base d’asphalte ou de bitume naturels,
-de bitume de pétrole, de goudron minéral ou de brai de goudron
+Mélanges bitumineux à base d’asphalte ou de bitume naturels, de
+bitume de pétrole, de goudron minéral ou de brai de goudron
 minéral (mastics bitumineux, cut-backs, par exemple)
 
 16
@@ -1583,7 +1583,7 @@ par les sanctions financières
 29
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 583 1369 3675, 2014 1891 2477
-2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779).
+2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433).
 L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
 économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
@@ -1965,16 +1965,20 @@ d’huiles de pétrole ou de minéraux bitumineux).
 3811 21 00
 3811 29 00
 3811 90 90
+7
+3811 21 00
+3811 29 00
+3811 90 90
 
 32
 
 Inhibiteurs d’oxydation
 Inhibiteurs d’oxydation utilisés dans les additifs pour huiles
-lubrifiantes:
+lubrifiantes:.
 – inhibiteurs d’oxydation contenant des huiles de pétrole;
 – autres inhibiteurs d’oxydation;
 Inhibiteurs d’oxydation pour d’autres liquides utilisés aux
-mêmes fins que les huiles minérales.
+mêmes fins que les huiles minérales
 Additifs dissipateurs statiques
 Additifs dissipateurs statiques pour huiles lubrifiantes:
 – contenant des huiles de pétrole;
@@ -1987,6 +1991,12 @@ Désactivateurs de métaux pour huiles lubrifiantes:
 – autres;
 Désactivateurs de métaux pour d’autres liquides utilisés aux
 mêmes fins que les huiles minérales.
+Additifs biocides
+Additifs biocides pour huiles lubrifiantes:
+– contenant des huiles de pétrole;
+– autres;
+Additifs biocides pour d’autres liquides utilisés aux mêmes
+fins que les huiles minérales.
 
 Introduite par le ch. II de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015
 (RO 2015 639).
@@ -1999,10 +2009,6 @@ Ch.
 
 No du tarif
 
-7
-3811 21 00
-3811 29 00
-3811 90 90
 8
 3811 21 00
 3811 29 00
@@ -2023,12 +2029,6 @@ Commerce extérieur
 
 Désignation
 
-Additifs biocides
-Additifs biocides pour huiles lubrifiantes:
-– contenant des huiles de pétrole;
-– autres;
-Additifs biocides pour d’autres liquides utilisés aux mêmes
-fins que les huiles minérales.
 Additifs améliorant la stabilité thermique
 Améliorants de stabilité thermique pour huiles lubrifiantes:
 – contenant des huiles de pétrole;
@@ -2041,8 +2041,8 @@ Inhibiteurs de corrosion pour huiles lubrifiantes:
 – autres;
 Inhibiteurs de corrosion pour d’autres liquides utilisés aux
 mêmes fins que les huiles minérales.
-Additifs antiglace pour systèmes d’alimentation (additifs
-antigel)
+Additifs antiglace pour systèmes d’alimentation
+(additifs antigel)
 Additifs antiglace pour systèmes d’alimentation pour huiles
 lubrifiantes:
 – contenant des huiles de pétrole;
