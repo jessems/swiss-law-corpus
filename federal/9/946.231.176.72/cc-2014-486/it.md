@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2016-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20160323/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20160323-it-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20161011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20161011-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 23 marzo 2016)
+del 27 agosto 2014 (Stato 11 ottobre 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -64,8 +64,10 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 20
 Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059).
 5
-Il contenuto degli allegati 2 e 3 OBDI non è pubblicato nella. Può essere consultato sul
-sito www.seco.admin.ch > Temi > Politica economica esterna > Controlli delle esportazioni > Prodotti industriali > Legge e elenchi dei beni.
+Il contenuto degli all. 2 e 3 OBDI non è pubblicato nella. Può essere consultato sul sito:
+www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli
+all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi
+dei beni.
 6
 RS 946.202.1
 
@@ -1522,10 +1524,11 @@ mercati monetari e finanziari
 
 28
 
-L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 2803 4059). È possibile
-ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi.
+L’all. non é pubblicato nella RU (RU 2014 4059). È possibile ordinare il contenuto
+dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica economica
+esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni /
+Embarghi.
 
 21
 
@@ -1543,10 +1546,12 @@ finanziarie
 
 22
 
-L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821 e 2016 995).
-È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821, 2016 995 e
+3435). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della
+SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+Svizzera.
 
 Istituzione di provvedimenti per impedire l’aggiramento delle
 sanzioni internazionali in relazione alla situazione in Ucraina. O
@@ -1564,8 +1569,8 @@ duplice impiego e a beni militari speciali
 Introdotto dal n. II cpv. 3 dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059). L’all. non è pubblicato nella RU. È possibile ordinare il contenuto
 dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
-consultarlo sul sito www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi.
+consultarlo sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione
+economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
 
 23
 

@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2016-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20160323/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20160323-de-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20161011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20161011-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 27. August 2014 (Stand am 23. März 2016)
+vom 27. August 2014 (Stand am 11. Oktober 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1
@@ -65,7 +65,7 @@ Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014
 (AS 2014 4059).
 5
 Der Text der Anhänge 2 und 3 GKV wird in der AS nicht veröffentlicht. Der Inhalt der
-Anhänge kann unter www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen und Güterlisten eingesehen werden.
+Anhänge kann unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten eingesehen werden.
 6
 SR 946.202.1
 
@@ -1263,9 +1263,9 @@ die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen
 
 28
 
-Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (AS 2014 4059). Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Der Anhang wird in der AS nicht veröffentlicht (AS 2014 4059). Der Text kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
 
 21
 
@@ -1283,9 +1283,9 @@ gegen die sich die Finanzmassnahmen richten
 
 22
 
-Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (AS 2014 4059 4701,
-2015 809 1015 3821, 2016 995). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen >
-Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Der Anhang wird in der AS nicht veröffentlicht (AS 2014 4059 4701, 2015 809 1015
+3821, 2016 995 3435). Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg
+36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen zur Vermeidung der Umgehung internationaler
 Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
@@ -1302,9 +1302,9 @@ unterliegen
 30
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014
-(AS 2014 4059). Der Anhang und seine Änd. werden in der AS nicht veröffentlicht. Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+(AS 2014 4059). Der Anhang wird in der AS nicht veröffentlicht. Der Text kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Expertkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
 
 23
 
