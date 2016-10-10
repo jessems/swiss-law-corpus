@@ -4,17 +4,17 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2016-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20160323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20160323-fr-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20161011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20161011-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.176.72
 Ordonnance
-instituant des mesures visant à empêcher le contournement
-de sanctions internationales en lien avec
-la situation en Ukraine
-du 27 août 2014 (Etat le 23 mars 2016)
+instituant des mesures visant à empêcher le
+contournement de sanctions internationales en lien
+avec la situation en Ukraine
+du 27 août 2014 (Etat le 11 octobre 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -67,7 +67,9 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12
 (RO 2014 4059).
 5
 Les annexes 2 et 3 OCB ne sont pas publiées au RO. Elles peuvent être consultées sur le
-site du SECO: www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits industriels > Bases légales et listes des biens.
+site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique >
+Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques
+> Bases légales et listes des biens.
 6
 RS 946.202.1
 
@@ -566,8 +568,8 @@ Platine, sous formes brutes ou mi-ouvrées, ou en poudre
 
 7111 00 00
 
-Plaqué ou doublé de platine sur métaux communs, sur argent ou
-sur or, sous formes brutes ou mi-ouvrées
+Plaqué ou doublé de platine sur métaux communs, sur argent ou sur
+or, sous formes brutes ou mi-ouvrées
 
 7112
 
@@ -588,8 +590,8 @@ Ouvrages en fonte, fer ou acier
 
 8
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 6 mars 2015, en vigueur depuis le 6 mars
-2015 (RO 2015 809).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 6 mars 2015, en vigueur depuis le
+6 mars 2015 (RO 2015 809).
 
 Mesures visant à empêcher le contournement de sanctions internationales
 en lien avec la situation en Ukraine. O
@@ -627,9 +629,8 @@ Etain et ouvrages en étain
 81
 
 Autres métaux communs; cermets; ouvrages en ces matières
-Outils interchangeables pour outillage à main, mécanique ou non,
-ou pour machines-outils (à emboutir, à estamper, à poinçonner, à
-tarauder, à fileter, à percer, à aléser, à brocher, à fraiser, à tourner, à
+Outils interchangeables pour outillage à main, mécanique ou non, ou
+pour machines-outils (à emboutir, à estamper, à poinçonner, à tarauder, à fileter, à percer, à aléser, à brocher, à fraiser, à tourner, à
 visser, par exemple), y compris les filières pour l’étirage ou le filage
 (extrusion) des métaux, ainsi que les outils de forage ou de sondage:
 
@@ -722,8 +723,8 @@ un ventilateur à moteur et des dispositifs propres à modifier la température 
 
 8416
 
-Brûleurs pour l’alimentation des foyers, à combustibles liquides,
-à combustibles solides pulvérisés ou à gaz; foyers automatiques, y
+Brûleurs pour l’alimentation des foyers, à combustibles liquides, à
+combustibles solides pulvérisés ou à gaz; foyers automatiques, y
 compris leurs avant-foyers, leurs grilles mécaniques, leurs dispositifs
 mécaniques pour l’évacuation des cendres et dispositifs similaires
 
@@ -753,9 +754,9 @@ la filtration ou l’épuration des liquides ou des gaz
 
 Machines à laver la vaisselle; machines et appareils servant à nettoyer ou à sécher les bouteilles ou autres récipients; machines et
 appareils à remplir, fermer, boucher ou étiqueter les bouteilles,
-boîtes, sacs ou autres contenants; machines et appareils à capsuler
-les bouteilles, pots, tubes et contenants analogues; autres machines
-et appareils à empaqueter ou à emballer les marchandises (y compris
+boîtes, sacs ou autres contenants; machines et appareils à capsuler les
+bouteilles, pots, tubes et contenants analogues; autres machines et
+appareils à empaqueter ou à emballer les marchandises (y compris
 les machines et appareils à emballer sous film thermorétractable);
 machines et appareils à gazéifier les boissons
 
@@ -768,8 +769,8 @@ sensibles à un poids de 5 cg ou moins; poids pour toutes balances
 8424
 
 Appareils mécaniques (même à main) à projeter, disperser ou pulvériser des matières liquides ou en poudre; extincteurs, même chargés;
-pistolets aérographes et appareils similaires; machines et appareils
-à jet de sable, à jet de vapeur et appareils à jet similaires
+pistolets aérographes et appareils similaires; machines et appareils à
+jet de sable, à jet de vapeur et appareils à jet similaires
 
 8425
 
@@ -829,8 +830,8 @@ la fabrication du vin, du cidre, des jus de fruits ou de boissons similaires
 
 8436
 
-Autres machines et appareils pour l’agriculture, l’horticulture,
-la sylviculture, l’aviculture ou l’apiculture, y compris les germoirs
+Autres machines et appareils pour l’agriculture, l’horticulture, la
+sylviculture, l’aviculture ou l’apiculture, y compris les germoirs
 comportant des dispositifs mécaniques ou thermiques et les couveuses et éleveuses pour l’aviculture
 
 8437
@@ -841,18 +842,18 @@ légumes secs; machines et appareils pour la minoterie ou le traitement des cér
 8439
 
 Machines et appareils pour la fabrication de la pâte de matières
-fibreuses cellulosiques ou pour la fabrication ou le finissage
-du papier ou du carton
+fibreuses cellulosiques ou pour la fabrication ou le finissage du
+papier ou du carton
 
 8440
 
-Machines et appareils pour le brochage ou la reliure, y compris
-les machines à coudre les feuillets
+Machines et appareils pour le brochage ou la reliure, y compris les
+machines à coudre les feuillets
 
 8441
 
-Autres machines et appareils pour le travail de la pâte à papier,
-du papier ou du carton, y compris les coupeuses de tous types
+Autres machines et appareils pour le travail de la pâte à papier, du
+papier ou du carton, y compris les coupeuses de tous types
 
 11
 
@@ -880,22 +881,22 @@ cylindres et autres organes imprimants du no 8442; autres imprimantes, machines 
 
 8444 00 00
 
-Machines pour le filage (extrusion), l’étirage, la texturation ou
-le tranchage des matières textiles synthétiques ou artificielles
+Machines pour le filage (extrusion), l’étirage, la texturation ou le
+tranchage des matières textiles synthétiques ou artificielles
 
 8445
 
-Machines pour la préparation des matières textiles; machines pour
-la filature, le doublage ou le retordage des matières textiles et autres
-machines et appareils pour la fabrication des fils textiles; machines
-à bobiner (y compris les canetières) ou à dévider les matières textiles
+Machines pour la préparation des matières textiles; machines pour la
+filature, le doublage ou le retordage des matières textiles et autres
+machines et appareils pour la fabrication des fils textiles; machines à
+bobiner (y compris les canetières) ou à dévider les matières textiles
 et machines pour la préparation des fils textiles en vue de leur utilisation sur les machines des nos 8446 ou 8447
 
 8447
 
-Machines et métiers à bonneterie, de couture-tricotage, à guipure,
-à tulle, à dentelle, à broderie, à passementerie, à tresses, à filet ou
-à touffeter
+Machines et métiers à bonneterie, de couture-tricotage, à guipure, à
+tulle, à dentelle, à broderie, à passementerie, à tresses, à filet ou à
+touffeter
 
 8448
 
@@ -905,15 +906,13 @@ casse-trames, mécanismes de changement de navettes, par exemple);
 parties et accessoires reconnaissables comme étant exclusivement ou
 principalement destinés aux machines de la présente position ou des
 nos 8444, 8445, 8446 ou 8447 (broches, ailettes, garnitures de cardes,
-peignes, barrettes, filières, navettes, lisses et cadres de lisses,
-aiguilles, platines, crochets, par exemple)
+peignes, barrettes, filières, navettes, lisses et cadres de lisses, aiguilles, platines, crochets, par exemple)
 
 8449 00 00
 
-Machines et appareils pour la fabrication ou le finissage du feutre
-ou des nontissés, en pièce ou en forme, y compris les machines et
-appareils pour la fabrication de chapeaux en feutre; formes
-de chapellerie
+Machines et appareils pour la fabrication ou le finissage du feutre ou
+des nontissés, en pièce ou en forme, y compris les machines et
+appareils pour la fabrication de chapeaux en feutre; formes de chapellerie
 
 8450
 
@@ -921,9 +920,9 @@ Machines à laver le linge, même avec dispositif de séchage
 
 8452
 
-Machines à coudre, autres que les machines à coudre les feuillets
-du no 8440; meubles, embases et couvercles spécialement conçus
-pour machines à coudre; aiguilles pour machines à coudre
+Machines à coudre, autres que les machines à coudre les feuillets du
+no 8440; meubles, embases et couvercles spécialement conçus pour
+machines à coudre; aiguilles pour machines à coudre
 
 8453
 
@@ -970,8 +969,8 @@ de métal
 
 Machines (y compris les unités d’usinage à glissières) à percer,
 aléser, fraiser, fileter ou tarauder les métaux par enlèvement de
-matière, autres que les tours (y compris les centres de tournage)
-du no 8458
+matière, autres que les tours (y compris les centres de tournage) du
+no 8458
 
 8460
 
@@ -1026,9 +1025,9 @@ Désignation
 
 Parties et accessoires reconnaissables comme étant exclusivement ou
 principalement destinés aux machines des nos 8456 à 8465, y compris les porte-pièces et porte-outils, les filières à déclenchement
-automatique, les dispositifs diviseurs et autres dispositifs spéciaux
-se montant sur machines-outils; porte-outils pour outils ou outillage
-à main, de tous types
+automatique, les dispositifs diviseurs et autres dispositifs spéciaux se
+montant sur machines-outils; porte-outils pour outils ou outillage à
+main, de tous types
 
 8467
 
@@ -1310,8 +1309,8 @@ n’excédant pas 1000 volts; connecteurs pour fibres optiques, faisceaux ou câ
 Tableaux, panneaux, consoles, pupitres, armoires et autres supports
 comportant plusieurs appareils des nos 8535 ou 8536, pour la commande ou la distribution électrique, y compris ceux incorporant des
 instruments ou appareils du chapitre 90 ainsi que les appareils de
-commande numérique, autres que les appareils de commutation
-du no 8517
+commande numérique, autres que les appareils de commutation du
+no 8517
 
 8538
 
@@ -1359,8 +1358,8 @@ dénommés ni compris ailleurs dans le présent chapitre
 Fils, câbles (y compris les câbles coaxiaux) et autres conducteurs
 isolés pour l’électricité (même laqués ou oxydés anodiquement),
 munis ou non de pièces de connexion; câbles de fibres optiques,
-constitués de fibres gainées individuellement, même comportant
-des conducteurs électriques ou munis de pièces de connexion
+constitués de fibres gainées individuellement, même comportant des
+conducteurs électriques ou munis de pièces de connexion
 
 8545
 
@@ -1530,9 +1529,9 @@ Instruments et appareils pour la régulation ou le contrôle automatiques
 
 9033 00 00
 
-Parties et accessoires non dénommés ni compris ailleurs dans
-le présent chapitre, pour machines, appareils, instruments ou articles
-du chapitre 90
+Parties et accessoires non dénommés ni compris ailleurs dans le
+présent chapitre, pour machines, appareils, instruments ou articles du
+chapitre 90
 
 20
 
@@ -1551,7 +1550,8 @@ restrictions sur les marchés monétaire et financier
 
 Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
 secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos.
 
 21
 
@@ -1569,9 +1569,9 @@ mesures financières
 
 22
 
-Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 4059 4701, 2015 809
-1015 3821, 2016 995). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes >
-Politique économique extérieure > Sanctions/Embargos.
+Cette annexe n’est pas publiée au RO (2014 4059 4701, 2015 809 1015 3821, 2016 995
+3435). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et
+Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
 
 Mesures visant à empêcher le contournement de sanctions internationales
 en lien avec la situation en Ukraine. O
@@ -1589,7 +1589,8 @@ biens à double usage et les biens militaires spécifiques
 Introduite par le ch. II al. 3 de l’O du 12 nov. 2014, en vigueur depuis le 1er nov. 2014.
 Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
 secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos.
 
 23
 
