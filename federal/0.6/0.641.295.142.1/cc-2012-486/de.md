@@ -4,8 +4,8 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Vereinbarung vom 12. Juli 2012 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zum Vertrag betreffend die Mehrwertsteuer im Fürstentum Liechtenstein (mit Anlagen)"
 lang: "de"
-version: "2012-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20120817/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20120817-de-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20161011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20161011-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ die Mehrwertsteuer im Fürstentum Liechtenstein
 Abgeschlossen am 12. Juli 2012
 In Kraft getreten durch Notenaustausch am 17. August 2012
 
-(Stand am 17. August 2012)
+(Stand am 11. Oktober 2016)
 
 Der Schweizerische Bundesrat
 und
@@ -29,6 +29,7 @@ in Ausführung des Vertrages vom 28. Oktober 19941 zwischen der Schweizerischen
 Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die Mehrwertsteuer
 im Fürstentum Liechtenstein, nachstehend als Vertrag bezeichnet,
 haben Folgendes vereinbart:
+
 Art. 1
 
 Anwendbares Recht
@@ -174,7 +175,7 @@ eines anderen Untersuchungsverfahrens in Frage stellt. Die Auskunft wird durch d
 Steuerverwaltungen der beiden Vertragsstaaten erteilt, sobald der Grund für die
 Verweigerung, Einschränkung oder Aufschiebung einer Auskunft weggefallen ist,
 ausser dies ist unmöglich oder nur mit einem unverhältnismässigen Aufwand möglich.
-Art. 12
+Art. 122
 
 Rechtsprechung durch das Bundesgericht
 
@@ -182,18 +183,24 @@ Letztinstanzliche liechtensteinische Entscheidungen über materielle Vorschrifte
 Mehrwertsteuerrechts können innert 30 Tagen nach Zustellung mit Beschwerde in
 öffentlich-rechtlichen Angelegenheiten beim Schweizerischen Bundesgericht angefochten werden. Das Verfahren richtet sich nach schweizerischem Recht. Von der
 Anfechtung ausgenommen sind steuerstrafrechtliche Entscheidungen.
+
+2
+
+4
+
+Die Berichtigung vom 11. Okt. 2016 betrifft nur die französische und italienische Sprache
+(AS 2016 3415).
+
+Mehrwertsteuer. Vereinb. mit Liechtenstein
+
 Art. 13
+
+0.641.295.142.1
 
 Gemischte Kommission
 
 (1) Die beiden Vertragsstaaten setzen eine Gemischte Kommission ein zur Behandlung von Fragen, die mit der Auslegung und Anwendung des Vertrages sowie dieser
 Vereinbarung zusammenhängen.
-4
-
-Mehrwertsteuer. Vereinb. mit Liechtenstein
-
-0.641.295.142.1
-
 (2) Die Gemischte Kommission besteht aus drei schweizerischen und drei liechtensteinischen Mitgliedern, die sich von Sachverständigen begleiten lassen können.
 (3) Die Gemischte Kommission tritt bei Bedarf, mindestens aber einmal jährlich,
 zusammen. Die Delegationsleitenden können die Kommission durch Ersuchen an
@@ -225,12 +232,10 @@ Art. 15
 
 Inkrafttreten und Geltungsdauer
 
-(1) Diese Vereinbarung ersetzt die Vereinbarung vom 28. November 19942. Sie tritt
-dreissig Tage nach dem Tag in Kraft, an dem die Vertragsparteien einander mitgeteilt haben, dass die innerstaatlichen Voraussetzungen für das Inkrafttreten erfüllt
-sind. Massgebend ist der Tag des Eingangs der letzten Mitteilung.
-(2) Diese Vereinbarung bleibt so lange in Kraft wie der Vertrag.
+(1) Diese Vereinbarung ersetzt die Vereinbarung vom 28. November 19943. Sie tritt
+dreissig Tage nach dem Tag in Kraft, an dem die Vertragsparteien einander mitge-
 
-2
+3
 
 [AS 1996 1217, 2009 7107]
 
@@ -240,6 +245,9 @@ sind. Massgebend ist der Tag des Eingangs der letzten Mitteilung.
 
 Indirekte Steuern
 
+teilt haben, dass die innerstaatlichen Voraussetzungen für das Inkrafttreten erfüllt
+sind. Massgebend ist der Tag des Eingangs der letzten Mitteilung.
+(2) Diese Vereinbarung bleibt so lange in Kraft wie der Vertrag.
 Zu Urkund dessen haben die Bevollmächtigten diese Vereinbarung mit ihren Unterschriften versehen.
 Geschehen in Bern, in doppelter Ausführung in deutscher Sprache, am 12. Juli 2012.
 
@@ -266,23 +274,23 @@ Buchstaben a, b und d–l, die Artikel 19 und 20, Artikel 21 Absatz 1, Absatz 2 
 1–5 und Absatz 6 Buchstaben a–c, die Artikel 25–36, Artikel 37 Absätze 1, 2, 3
 erster Satz, 4 und 5, die Artikel 38–49, Artikel 63, die Artikel 107 und 108, Artikel
 112 Absätze 1, 2 erster Satzteil und 3, die Artikel 113–115 sowie Artikel 116 Absatz
-2 des Bundesgesetzes vom 12. Juni 20093 über die Mehrwertsteuer einschliesslich
+2 des Bundesgesetzes vom 12. Juni 20094 über die Mehrwertsteuer einschliesslich
 der gestützt darauf erlassenen Ausführungsverordnungen.
 
 Anlage II
 Vorschriften zur Einfuhrsteuer
-Artikel 50–62 und 64 des Bundesgesetzes vom 12. Juni 20094 über die Mehrwertsteuer.
+Artikel 50–62 und 64 des Bundesgesetzes vom 12. Juni 20095 über die Mehrwertsteuer.
 
-Anlage III5
+Anlage III6
 Regelung der Kassenzuweisungen
-Anlage IV6
+Anlage IV7
 Verteilung der Mehrwertsteuererträge
 
-3
 4
 5
-
 6
+
+7
 
 SR 641.20
 SR 641.20

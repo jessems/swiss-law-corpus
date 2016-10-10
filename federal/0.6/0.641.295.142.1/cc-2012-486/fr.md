@@ -4,8 +4,8 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Accord du 12 juillet 2012 entre la Confédération suisse et la Principauté de Liechtenstein concernant le Traité relatif à la taxe sur la valeur ajoutée dans la Principauté de Liechtenstein (avec appendices)"
 lang: "fr"
-version: "2012-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20120817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20120817-fr-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20161011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20161011-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Traduction1
 
 Accord
-entre la Confédération suisse et la Principauté
-de Liechtenstein concernant le Traité relatif à la taxe sur
-la valeur ajoutée dans la Principauté de Liechtenstein
+entre la Confédération suisse et la Principauté de
+Liechtenstein concernant le Traité relatif à la taxe sur la
+valeur ajoutée dans la Principauté de Liechtenstein
 Conclu le 12 juillet 2012
 Entré en vigueur par échange de notes le 17 août 2012
 
-(Etat le 17 août 2012)
+(Etat le 11 octobre 2016)
 
 Le Conseil fédéral suisse
 et
@@ -28,6 +28,7 @@ le Gouvernement de la Principauté de Liechtenstein,
 désireux de compléter le Traité du 28 octobre 1994 entre la Confédération suisse et
 la Principauté de Liechtenstein relatif à la taxe sur la valeur ajoutée dans la Principauté de Liechtenstein2, (Traité),
 sont convenus de ce qui suit:
+
 Art. 1
 
 Droit applicable
@@ -52,8 +53,7 @@ les Etats contractants.
 
 RO 2012 4147
 1
-Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
-recueil.
+Texte original allemand.
 2
 RS 0.641.295.142
 
@@ -110,7 +110,7 @@ fédéral des finances.
 
 2
 
-TVA. Ac. avec le Liechtenstein
+Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
 
 Art. 8
 
@@ -153,18 +153,19 @@ d’application.
 (4) Les différends survenant dans le cadre de l’entraide mutuelle entre les administrations fiscales des Etats contractants sont soumis à une commission mixte. Si
 celleci ne parvient pas à un règlement du différend, les Etats contractants agissent
 par la voie diplomatique.
-
-3
-
-0.641.295.142.1
 Art. 11
-
-Impôts indirects
 
 Protection des données
 
 (1) Les Etats contractants s’échangent les données nécessaires à l’application du
 présent Accord.
+
+3
+
+0.641.295.142.1
+
+Impôts indirects
+
 (2) Les données échangées entre les Etats contractants en vertu du présent Accord
 sont traitées et sécurisées conformément aux dispositions sur la protection des données en vigueur dans les Etats contractants.
 Subséquemment:
@@ -185,8 +186,9 @@ les données transmises ne peuvent être traitées que par les autorités compé
 (3) Les données transmises ne peuvent être conservées que le temps nécessaire à
 l’exécution de la tâche pour laquelle elles ont été demandées.
 (4) Les Etats contractants s’engagent à documenter la réception, la transmission et
-la mise à disposition des données et à protéger les données échangées par des mesures techniques et organisationnelles de nature à prévenir tout usage non-autorisé. Les
-autorités compétentes pour la protection des données des Etats contractants contrôlent la manière dont ces dernières sont utilisées.
+la mise à disposition des données et à protéger les données échangées par des mesures techniques et organisationnelles de nature à prévenir tout usage non-autorisé.
+Les autorités compétentes pour la protection des données des Etats contractants
+contrôlent la manière dont ces dernières sont utilisées.
 (5) Toute personne concernée qui en fait la demande doit être informée des données
 qui la concernent et sur l’utilisation qui en est faite. Les autorités fiscales des Etats
 contractants peuvent refuser de donner les renseignements, restreindre l’étendue des
@@ -195,22 +197,15 @@ instruction pénale ou une autre procédure d’instruction. Les renseignements 
 fournis par les administrations fiscales des Etats contractants dès que les motifs
 justifiant le refus, la restriction ou l’ajournement disparaissent, pour autant que cela
 ne s’avère pas impossible ou ne nécessite pas un travail disproportionné.
-Art. 12
+Art. 123
 
 Compétence du Tribunal fédéral suisse
 
 Les décisions prises en dernière instance par un tribunal du Liechtenstein et concernant des dispositions de droit matériel régissant la TVA peuvent faire l’objet d’un
-recours de droit administratif, dans les 30 jours suivant leur notification, devant le
-Tribunal fédéral. La procédure est régie par le droit suisse. Il n’y a pas de recours
+recours en matière de droit public, dans les 30 jours suivant leur notification, devant
+le Tribunal fédéral. La procédure est régie par le droit suisse. Il n’y a pas de recours
 possible contre des décisions rendues dans le domaine pénal fiscal.
-
-4
-
-TVA. Ac. avec le Liechtenstein
-
 Art. 13
-
-0.641.295.142.1
 
 Commission mixte
 
@@ -218,6 +213,16 @@ Commission mixte
 différends relevant de l’interprétation ou de l’application du Traité ou du présent
 Accord.
 (2) La commission mixte se compose de trois représentants suisses et de trois représentants liechtensteinois, qui peuvent se faire accompagner de spécialistes.
+3
+
+4
+
+Erratum du 11 oct. 2016 (RO 2016 3415).
+
+Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
+
+0.641.295.142.1
+
 (3) Elle se réunit en cas de nécessité, mais au moins une fois par an. Le chef d’une
 délégation de représentants peut demander au chef de l’autre délégation la convocation de la commission, qui doit se réunir dans les deux mois suivant la réception de
 la demande.
@@ -226,8 +231,7 @@ Art. 14
 
 Tribunal arbitral
 
-(1) Le Tribunal arbitral est constitué, au cas par cas, à la demande d’un Etat
-contractant. Pour ce faire, chaque Etat contractant désigne un arbitre, qui désigne,
+(1) Le Tribunal arbitral est constitué, au cas par cas, à la demande d’un Etat contractant. Pour ce faire, chaque Etat contractant désigne un arbitre, qui désigne,
 d’entente avec l’autre arbitre, un troisième arbitre de nationalité différente. Celui-ci
 exerce la présidence du tribunal et doit être mandaté par les gouvernements des Etats
 contractants. Les arbitres des Etats contractants sont désignés dans les deux mois et
@@ -248,12 +252,14 @@ Art. 15
 
 Entrée en vigueur et durée de validité
 
-(1) Le présent Accord remplace l’Accord du 28 novembre 19943. Il entre en vigueur
+(1) Le présent Accord remplace l’Accord du 28 novembre 19944. Il entre en vigueur
 30 jours après la date à laquelle chaque Etat contractant a communiqué à l’autre que
 les conditions internes pour l’entrée en vigueur sont remplies. La date qui fait foi est
 celle de la réception de la dernière communication.
 (2) Le présent Accord reste en vigueur aussi longtemps que le Traité.
-3
+En foi de quoi, les plénipotentiaires apposent leur signature au bas du présent Accord.
+Fait à Berne, en double exemplaire, en langue allemande, le 12 juillet 2012.
+4
 
 [RO 1996 1217, 2009 7107]
 
@@ -262,9 +268,6 @@ celle de la réception de la dernière communication.
 0.641.295.142.1
 
 Impôts indirects
-
-En foi de quoi, les plénipotentiaires apposent leur signature au bas du présent Accord.
-Fait à Berne, en double exemplaire, en langue allemande, le 12 juillet 2012.
 
 Pour le
 Conseil fédéral suisse:
@@ -278,7 +281,7 @@ Hubert Büchel
 
 6
 
-TVA. Ac. avec le Liechtenstein
+Taxe sur la valeur ajoutée. Ac. avec le Liechtenstein
 
 0.641.295.142.1
 
@@ -289,21 +292,21 @@ et 17; art. 18, al. 1, 2, let. a, b et d à l; art. 19 et 20; art. 21, al. 1, 2,
 26 à 29, et al. 3 à 5; art. 22 et 23; art. 24, al. 1 à 5, 6, let. a à c; art. 25 à 36; art. 37,
 al. 1, 2, 3, 1re phrase, 4 et 5; art. 38 à 49; art. 63; art. 107 et 108; art. 112, al. 1, 2,
 1re partie de phrase, et 3; art. 113 à 115; art. 116, al. 2 de la loi du 12 juin 2009 sur la
-TVA4 , y compris les ordonnances d’exécution y relatives.
+TVA5 , y compris les ordonnances d’exécution y relatives.
 
 Appendice II
 Dispositions relatives à l’impôt sur les importations
-Les art. 50 à 62 et 64 de la loi du 12 juin 2009 sur la TVA5.
+Les art. 50 à 62 et 64 de la loi du 12 juin 2009 sur la TVA6.
 
-Appendice III6
+Appendice III7
 Réglementation des versements à la caisse
-Appendice IV7
+Appendice IV8
 Répartition des recettes de la TVA
 
-4
 5
 6
 7
+8
 
 RS 641.20
 RS 641.20

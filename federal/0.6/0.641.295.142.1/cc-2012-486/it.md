@@ -4,8 +4,8 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Accordo del 12 luglio 2012 tra la Confederazione Svizzera e il Principato del Liechtenstein relativo al Trattato concernente l'imposta sul valore aggiunto nel Principato del Liechtenstein (con all.)"
 lang: "it"
-version: "2012-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20120817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20120817-it-pdf-a.pdf"
+version: "2016-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20161011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-486-20161011-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ sul valore aggiunto nel Principato del Liechtenstein
 Concluso il 12 luglio 2012
 Entrato in vigore il mediante scambio di note il 17 agosto 2012
 
-(Stato 17 agosto 2012)
+(Stato 11 ottobre 2016)
 
 Il Consiglio federale svizzero
 e
@@ -29,6 +29,7 @@ in esecuzione del Trattato del 28 ottobre 19942, stipulato tra la Confederazione
 Svizzera e il Principato del Liechtenstein, concernente l’imposta sul valore aggiunto
 nel Principato del Liechtenstein, di seguito denominato «Trattato»,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Diritto applicabile
@@ -56,8 +57,7 @@ Imposizione di gruppo e stabilimenti d’impresa
 Stati contraenti.
 RU 2012 4147
 1
-Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
-Raccolta.
+Dal testo originale tedesco.
 2
 RS 0.641.295.142
 
@@ -116,7 +116,7 @@ l’Amministrazione delle contribuzioni del Liechtenstein la versa nella cassa c
 I dettagli sono stabiliti nell’Allegato III al presente Accordo.
 2
 
-IVA. Acc. con il Liechtenstein
+Imposta sul valore aggiunto. Acc. con il Liechtenstein
 
 Art. 9
 
@@ -185,16 +185,15 @@ comunicazione delle informazioni, nella misura in cui l’interesse pubblico pre
 un’istruzione penale o di un’altra procedura d’inchiesta. Appena cessano i motivi di
 rifiuto, limitazione o differimento, le amministrazioni delle contribuzioni dei due
 Stati contraenti forniscono le informazioni, a meno che ciò sia impossibile, o possibile soltanto con mezzi sproporzionati.
-Art. 12
+Art. 123
 
 Potere giurisdizionale del Tribunale federale
 
 Le decisioni prese in ultima istanza da un tribunale del Liechtenstein in merito a
 prescrizioni materiali concernenti la legislazione in materia di IVA possono essere
-impugnate con ricorso di diritto pubblico al Tribunale federale svizzero, entro il
-termine di 30 giorni dalla loro notificazione. La procedura è disciplinata dal diritto
-svizzero. Sono eccettuate dall’impugnazione le decisioni di diritto penale in materia
-fiscale.
+impugnate con ricorso in materia di diritto pubblico dinanzi al Tribunale federale
+svizzero, entro il termine di 30 giorni dalla loro notificazione. La procedura è disciplinata dal diritto svizzero. Sono eccettuate dall’impugnazione le decisioni di diritto
+penale in materia fiscale.
 Art. 13
 
 Commissione mista
@@ -213,14 +212,18 @@ Tribunale arbitrale
 
 (1) Il Tribunale arbitrale è composto di caso in caso, tenuto conto che ogni Stato
 contraente nomina un membro e che i due membri designano di comune intesa il
-cittadino di un terzo Stato come presidente, il quale sarà nominato dai Governi degli
-Stati contraenti. I membri sono nominati entro un termine di due mesi, il presidente
+3
+
 4
+
+Correzione dell’11 ott. 2016 (RU 2016 3415).
+
+Imposta sul valore aggiunto. Acc. con il Liechtenstein
 
 0.641.295.142.1
 
-IVA. Acc. con il Liechtenstein
-
+cittadino di un terzo Stato come presidente, il quale sarà nominato dai Governi degli
+Stati contraenti. I membri sono nominati entro un termine di due mesi, il presidente
 entro un termine di tre mesi, dopo che uno Stato contraente abbia comunicato
 all’altro che intende sottoporre la vertenza a un Tribunale arbitrale.
 (2) In caso di inosservanza dei termini menzionati nel capoverso 1 e in mancanza di
@@ -235,7 +238,7 @@ Art. 15
 
 Entrata in vigore e durata di validità
 
-(1) Il presente Accordo sostituisce quello del 28 novembre 19943. Esso entra in
+(1) Il presente Accordo sostituisce quello del 28 novembre 19944. Esso entra in
 vigore il trentesimo giorno successivo alla data in cui le parti contraenti notificano di
 aver adempiuto le rispettive procedure costituzionali necessarie per l’entrata in
 vigore. È determinante il giorno di ricezione dell’ultima notifica.
@@ -253,7 +256,7 @@ Samuel Tanner
 
 Hubert Büchel
 
-3
+4
 
 [RU 1996 1217, 2009 7107]
 
@@ -269,32 +272,32 @@ Articolo 1 capoversi 1, 2 lettere a e b e 3; articolo 3; articoli 5–14; artico
 articoli 22 e 23; articolo 24 capoversi 1–5 e 6 lettere a–c; articoli 25–36; articolo 37
 capoversi 1, 2, 3 primo periodo, 4 e 5; articoli 38–49; articolo 63; articoli 107 e 108;
 articolo 112 capoversi 1, 2 prima parte del periodo e 3; articoli 113–115 nonché
-articolo 116 capoverso 2 della legge federale del 12 giugno 20094 concernente
+articolo 116 capoverso 2 della legge federale del 12 giugno 20095 concernente
 l’imposta sul valore aggiunto, comprese le relative ordinanze d’esecuzione.
 
 Allegato II
 Disposizioni concernenti l’imposta sull’importazione
-Articoli 50–62 e 64 della legge federale del 12 giugno 20095 concernente l’imposta
+Articoli 50–62 e 64 della legge federale del 12 giugno 20096 concernente l’imposta
 sul valore aggiunto.
 
-Allegato III6
+Allegato III7
 Regolamentazione dei versamenti alla cassa comune
-Allegato IV7
+Allegato IV8
 Ripartizione delle entrate IVA
 
-4
 5
 6
-
 7
+
+8
 
 6
 
 RS 641.20
 RS 641.20
-Non pubblicato nella RU. Può venir visionato presso all’Amministrazione federale delle
+Non pubblicato nella RU. Può essere visionato presso l’Amministrazione federale delle
 contribuzioni, Divisione principale TVA, Stato maggiore Legislazione, Schwarztorstrasse
 50, 3003 Berna.
-Non pubblicato nella RU. Può venir visionato presso all’Amministrazione federale delle
+Non pubblicato nella RU. Può essere visionato presso l’Amministrazione federale delle
 contribuzioni, Divisione principale TVA, Stato maggiore Legislazione, Schwarztorstrasse
 50, 3003 Berna.
