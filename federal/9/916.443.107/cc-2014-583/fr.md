@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2016-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160903/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160903-fr-pdf-a.pdf"
+version: "2016-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20161012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20161012-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains Etats
 membres de l’Union européenne1
-du 21 octobre 2014 (Etat le 3 septembre 2016)
+du 21 octobre 2014 (Etat le 12 octobre 2016)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -222,7 +222,7 @@ d’Īslīce, de Gailīši, de Brunava et de Ceraukste;
 
 dans la municipalité (novads) de Dobele, les communes rurales (pagasti) de
 Biksti, de Zebrene, d’Annenieki, de Naudīte, de Penkule, d’Auri et de
-Krimūnas, de Dobele, de Berze, la partie des communes rurales de Jaunbērze situées à l’ouest de la route P98, ainsi que la ville (pilsēta) de Dobele;
+Krimūnas, de Dobele, de Berze, la partie des communes rurales de Jaunbērze situées à l’Ouest de la route P98, ainsi que la ville (pilsēta) de Dobele;
 
 –
 
@@ -270,15 +270,14 @@ la municipalité (novads) de Stopiņi;
 
 la municipalité (novads) de Tērvete;
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 2 sept. 2016, en vigueur depuis le
-3 sept. 2016 (RO 2016 3015).
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
 –
 
 la ville (pilsēta) de Bauska;
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 oct. 2016, en vigueur depuis le
+12 oct. 2016 (RO 2016 3417).
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
@@ -310,7 +309,7 @@ les conseils des seniors (seniūnijos) de Klovainiai, de Rozalimas et de Pakruoj
 
 dans la commune (rajono savivaldybė, municipalité de district) de
 Panevežys, la partie du conseil des seniors (seniūnija) de Krekenava située à
-l’ouest de la rivière Nevėžis;
+l’Ouest de la rivière Nevėžis;
 
 –
 
@@ -356,24 +355,23 @@ Dans la voïvodie (województwo) de Podlachie:
 –
 
 dans le district (powiat) d’Augustów, les communes (gminy) d’Augustów
-avec la ville d’Augustów, de Nowinka, de Płaska, de Sztabin et de Bargłów
-Kościelny;
-
-5
-
-916.443.107
-
-Production agricole
+avec la ville d’Augustów, de Lipsk, de Nowinka, de Płaska, de Sztabin et de
+Bargłów Kościelny;
 
 –
 
 dans le district (powiat) de Bielsk Podlaski, les communes (gminy) de
 Brańsk avec la ville de Brańsk, de Boćki, de Rudka et de Wyszki, la partie
-de la commune (gmina) de Bielsk Podlaski située à l’ouest de la ligne formée par la route n° 19 (allant vers le nord à partir de la ville de Bielsk Podlaski) et prolongée par la limite orientale de la ville de Bielsk Podlaski et la
-route n° 66 (allant vers le sud à partir de la ville de Bielsk Podlaski), la ville
-de Bielsk Podlaski, la partie de la commune (gmina) d’Orla située à l’ouest
-de la route n° 66;
+de la commune (gmina) de Bielsk Podlaski située à l’Ouest de la ligne for5
 
+916.443.107
+
+Production agricole
+
+mée par la route n° 19 (allant vers le Nord à partir de la ville de Bielsk Podlaski) et prolongée par la limite orientale de la ville de Bielsk Podlaski et la
+route n° 66 (allant vers le Sud à partir de la ville de Bielsk Podlaski), la ville
+de Bielsk Podlaski, la partie de la commune (gmina) d’Orla située à l’Ouest
+de la route n° 66;
 –
 
 dans le district (powiat) de Białystok, les communes (gminy) de Choroszcz,
@@ -396,7 +394,7 @@ de Korycin;
 –
 
 dans le district (powiat) d’Hajnówka, les parties des communes (gminy) de
-Kleszczele et de Czeremcha situées à l’ouest de la route n° 66;
+Kleszczele et de Czeremcha situées à l’Ouest de la route n° 66;
 
 –
 
@@ -431,9 +429,6 @@ le district (powiat) de Wysokie Mazowieckie;
 le district (powiat) de Zambrów;
 
 dans la voïvodie de Mazovie:
-
-6
-
 –
 
 dans le district (powiat) de Sokołów, les communes (gminy) de Ceranów, de
@@ -463,15 +458,17 @@ dans le district (powiat) de Łosice, les communes (gminy) d’Olszanka, de
 
 le district (powiat) d’Ostrów Mazowiecka;
 
+dans la voïvodie de Lublin:
+–
+
+6
+
+dans le district (powiat) de Włodawa, la commune (gmina) de Hanna;
+
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
 
 916.443.107
-
-dans la voïvodie de Lublin:
-–
-
-dans le district (powiat) de Włodawa, la commune (gmina) de Hanna;
 
 –
 
@@ -513,7 +510,7 @@ la ville (linn) de Viljandi;
 –
 
 le comté (maakond) d’Harjumaa [sauf la partie de la commune (vald) de
-Kuusalu située au sud de la route n° 1 (E20), la commune (vald) d’Aegviidu
+Kuusalu située au Sud de la route n° 1 (E20), la commune (vald) d’Aegviidu
 et la commune (vald) d’Anija];
 
 –
@@ -538,43 +535,44 @@ le comté (maakond) de Raplamaa;
 
 –
 
-la partie de la commune (vald) de Kuusalu située au nord de la route n° 1
+la partie de la commune (vald) de Kuusalu située au Nord de la route n° 1
 (E20);
 
 –
 
-la partie de la commune (vald) de Pärsti située à l’ouest de la route n° 24126;
+la partie de la commune (vald) de Pärsti située à l’Ouest de la route n°
+24126;
 
 –
 
-la partie de la commune (vald) de Suure-Jaani située à l’ouest de la route
+la partie de la commune (vald) de Suure-Jaani située à l’Ouest de la route
 n° 49;
 
 –
 
-la partie de la commune (vald) de Tamsalu située au nord-est de la ligne de
+la partie de la commune (vald) de Tamsalu située au Nord-Est de la ligne de
 chemin de fer Tallinn-Tartu;
 
 –
 
-la partie de la commune (vald) de Tartu située à l’est de la ligne de chemin
+la partie de la commune (vald) de Tartu située à l’Est de la ligne de chemin
 de fer Tallinn-Tartu;
 
+–
+
+la partie de la commune (vald) de Viiratsi située à l’Ouest de la ligne définie
+par la partie occidentale de la route n° 92 jusqu’au croisement avec la route
+n° 155, puis de la route n° 155 jusqu’au croisement avec la route n° 24156,
 7
 
 916.443.107
 
-8
-
 Production agricole
 
-–
-
-la partie de la commune (vald) de Viiratsi située à l’ouest de la ligne définie
-par la partie occidentale de la route n° 92 jusqu’au croisement avec la route
-n° 155, puis de la route n° 155 jusqu’au croisement avec la route n° 24156,
 puis de la route n° 24156 jusqu’à la traversée de la rivière Verilaske et enfin
 de la rivière Verilaske à la frontière méridionale de la commune;
+
+8
 
 –
 
@@ -696,9 +694,6 @@ la commune (vald) de Salme;
 
 la commune (vald) de Sõmeru;
 
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
 –
 
 la commune (vald) de Torgu;
@@ -706,6 +701,9 @@ la commune (vald) de Torgu;
 –
 
 la commune (vald) de Vara;
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
@@ -735,7 +733,7 @@ Mežotne, de Code, de Dāviņi et de Vecsaule;
 
 –
 
-dans la municipalité (novads) de Dobele, la partie de la commune rurale (pagasts) de Jaunbērze située à l’est de la route P98;
+dans la municipalité (novads) de Dobele, la partie de la commune rurale (pagasts) de Jaunbērze située à l’Est de la route P98;
 
 –
 
@@ -804,12 +802,6 @@ la municipalité (novads) de Babīte;
 
 la municipalité (novads) de Baldone;
 
-9
-
-916.443.107
-
-10
-
 –
 
 la municipalité (novads) de Baltinava;
@@ -817,6 +809,12 @@ la municipalité (novads) de Baltinava;
 –
 
 la municipalité (novads) de Carnikava;
+
+9
+
+916.443.107
+
+10
 
 –
 
@@ -946,11 +944,6 @@ la municipalité (novads) de Pārgauja;
 
 la municipalité (novads) de Pļaviņas;
 
-Production agricole
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
 –
 
 la municipalité (novads) de Priekuļi;
@@ -958,6 +951,11 @@ la municipalité (novads) de Priekuļi;
 –
 
 la municipalité (novads) de Rauna;
+
+Production agricole
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
@@ -1038,7 +1036,7 @@ Les zones suivantes en Lituanie:
 
 dans la commune (rajono savivaldybė, municipalité de district) d’Anykščiai,
 les conseils des seniors (seniūnijos) de Kavarskas, de Kurkliai et la partie
-d’Anykščiai située au sud-ouest de la route n° 121 et de la route n° 119;
+d’Anykščiai située au Sud-Ouest de la route n° 121 et de la route n° 119;
 
 –
 
@@ -1055,6 +1053,11 @@ les conseils des seniors (seniūnijos) d’Akademijos, d’Alšėnų, de Babtų,
 Batniavos, de Čekiškės, de Domeikavos, d’Ežerėlio, de Garliavos, de Garliavos apylinkių, de Kačerginės, de Kulautuvos, de Linksmakalnio, de Raudondvario, de Ringaudų, de Rokų, de Samylų, de Taurakiemio, d’Užliedžių,
 de Vilkijos, de Vilkijos apylinkių et de Zapyškio;
 
+–
+
+dans la commune (rajono savivaldybė, municipalité de district) de Kėdainiai,
+les conseils des seniors (seniūnijos) de Josvainių et de Pernaravos;
+
 11
 
 916.443.107
@@ -1065,16 +1068,9 @@ Production agricole
 
 –
 
-dans la commune (rajono savivaldybė, municipalité de district) de Kėdainiai,
-les conseils des seniors (seniūnijos) de Josvainių, de Pernaravos, de Krakių,
-de Dotnuvos, de Gudžiūnų, de Surviliškio, de Vilainių, de Truskavos, de
-Šėtos et de Kėdainių miesto;
-
-–
-
 dans la commune (rajono savivaldybė, municipalité de district) de
 Panevėžys, les conseils des seniors (seniūnijos) de Karsakiškio, de Naujamiesčio, de Paįstrio, de Panevėžio, de Ramygalos, de Smilgių, d’Upytės, de
-Vadoklių et de Velžio et la partie du conseil des seniors (seniūnija) de Krekenavos située à l’est de la rivière Nevėžis;
+Vadoklių et de Velžio et la partie du conseil des seniors (seniūnija) de Krekenavos située à l’Est de la rivière Nevėžis;
 
 –
 
@@ -1098,10 +1094,10 @@ Merkinės;
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Vilnius,
-les parties des conseils des seniors (seniūnija) de Sudervė et de Dūkštai situées au nord-est de la route n° 171, les conseils des seniors (seniūnijos) de
+les parties des conseils des seniors (seniūnija) de Sudervė et de Dūkštai situées au Nord-Est de la route n° 171, les conseils des seniors (seniūnijos) de
 Maišiagala, de Zujūnų, d’Avižienių, de Riešės, de Paberžės, de Nemenčinės,
 de Nemenčinės (ville), de Sužionių, de Buivydžių, de Bezdonių, de Lavoriškių, de Mickūnų, de Šatrininkų, de Kalvelių, de Nemėžių, de Rudaminos,
-de Rūkainių, de Medininkų, de Marijampolio, de Pagirių, de Juodšilių;
+de Rūkainių, de Medininkų, de Marijampolio, de Pagirių et de Juodšilių;
 
 –
 
@@ -1148,11 +1144,6 @@ la municipalité simple (savivaldybė) de Druskininkai;
 
 la commune (rajono savivaldybė, municipalité de district) d’Ignalina;
 
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-916.443.107
-
 –
 
 la commune (rajono savivaldybė, municipalité de district) de Lazdijai;
@@ -1164,6 +1155,11 @@ la commune (rajono savivaldybė, municipalité de district) de Molėtai;
 –
 
 la commune (rajono savivaldybė, municipalité de district) de Rokiškis;
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
+916.443.107
 
 –
 
@@ -1209,21 +1205,17 @@ Sokółka et de Szudziałowo;
 
 –
 
-dans le district (powiat) d’Augustów, la commune (gminy) de Lipsk;
-
-–
-
 dans le district (powiat) d’Hajnówka, la commune (gmina) de Dubicze Cerkiewne, les parties des communes (gminy) de Kleszczele et de Czeremcha
-situées à l’est de la route n° 66;
+situées à l’Est de la route n° 66;
 
 –
 
 dans le district (powiat) de Bielsk Podlaski, la partie de la commune (gmina)
-de Bielsk Podlaski située à l’est de la ligne formée par la route n° 19 (allant
-vers le nord à partir de la ville de Bielsk Podlaski) et prolongée par la limite
-orientale de la ville de Bielsk Podlaski et la route n° 66 (allant vers le sud à
-partir de la ville de Bielsk Podlaski), la partie de la commune (gmina) d’Orla
-située à l’est de la route n° 66.
+de Bielsk Podlaski située à l’Est de la ligne formée par la route n° 19 (allant
+vers le Nord à partir de la ville de Bielsk Podlaski) et prolongée par la limite
+orientale de la ville de Bielsk Podlaski et la route n° 66 (allant vers le Sud à
+partir de la ville de Bielsk Podlaski) et la partie de la commune (gmina)
+d’Orla située à l’Est de la route n° 66.
 
 3
 3.1
@@ -1241,13 +1233,6 @@ la ville (linn) d’Elva;
 –
 
 la ville (linn) de Võhma;
-13
-
-916.443.107
-
-14
-
-Production agricole
 
 –
 
@@ -1264,32 +1249,39 @@ le comté (maakond) de Valgamaa;
 –
 
 le comté (maakond) de Võrumaa;
+13
 
+916.443.107
 –
 
-la partie de la commune (vald) de Kuusalu située au sud de la route n° 1
+14
+
+Production agricole
+
+la partie de la commune (vald) de Kuusalu située au Sud de la route n° 1
 (E20);
 
 –
 
-la partie de la commune (vald) de Pärsti située à l’est de la route n° 24126;
+la partie de la commune (vald) de Pärsti située à l’Est de la route n° 24126;
 
 –
 
-la partie de la commune (vald) de Suure-Jaani située à l’est de la route n° 49;
+la partie de la commune (vald) de Suure-Jaani située à l’Est de la route n°
+49;
 
 –
 
-la partie de la commune (vald) de Tamsalu située au sud-ouest de la ligne de
-chemin de fer Tallinn-Tartu;
+la partie de la commune (vald) de Tamsalu située au Sud-Ouest de la ligne
+de chemin de fer Tallinn-Tartu;
 
 –
 
-la partie de la commune (vald) de Tartu située à l’ouest de la ligne de chemin de fer Tallinn-Tartu;
+la partie de la commune (vald) de Tartu située à l’Ouest de la ligne de chemin de fer Tallinn-Tartu;
 
 –
 
-la partie de la commune (vald) de Viiratsi située à l’est de la ligne définie
+la partie de la commune (vald) de Viiratsi située à l’Est de la ligne définie
 par la partie occidentale de la route n° 92 jusqu’au croisement avec la route
 n° 155, puis de la route n° 155 jusqu’au croisement avec la route n° 24156,
 puis de la route n° 24156 jusqu’à la traversée de la rivière Verilaske et enfin
@@ -1371,9 +1363,6 @@ la commune (vald) de Tähtvere;
 
 la commune (vald) de Tarvastu;
 
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
 –
 
 la commune (vald) de Ülenurme;
@@ -1385,6 +1374,9 @@ la commune (vald) de Väike-Maarja;
 –
 
 la commune (vald) de Valjala.
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
 3.2
 
@@ -1490,9 +1482,7 @@ la municipalité (novads) de Streņči;
 –
 
 la municipalité (novads) de Valka;
-15
 
-916.443.107
 –
 
 la municipalité (novads) de Vārkava;
@@ -1508,7 +1498,9 @@ la municipalité (novads) de Zilupe;
 –
 
 la ville (pilsēta) d’Ainaži;
+15
 
+916.443.107
 –
 
 la ville (pilsēta) de Salacgrīva;
@@ -1536,7 +1528,7 @@ Les zones suivantes en Lituanie:
 dans la commune (rajono savivaldybė, municipalité de district) d’Anykščiai,
 les conseils des seniors (seniūnijos) de Debeikių, de Skiemonių, de Viešintų,
 d’Andrioniškio, de Svėdasų, de Troškūnų, de Traupio et la partie du conseil
-des seniors (seniūnija) d’Anykščiai située au nord-est de la route n° 121 et
+des seniors (seniūnija) d’Anykščiai située au Nord-Est de la route n° 121 et
 de la route n° 119;
 
 –
@@ -1567,7 +1559,9 @@ les conseils des seniors (seniūnijos) de Vandžiogalos, de Lapių, de Karmėlav
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Kėdainiai,
-le conseil des seniors (seniūnija) de Pelėdnagių;
+les conseils des seniors (seniūnija) de Pelėdnagių, de Krakių, de Dotnuvos,
+de Gudžiūnų, de Surviliškio, de Vilainių, de Truskavos, de Šėtos et de
+Kėdainių miesto;
 
 –
 
@@ -1585,6 +1579,12 @@ dans la commune (rajono savivaldybė, municipalité de district) de
 Šalčininkai, les conseils des seniors (seniūnijos) de Baltosios Vokės, de
 Pabarės, de Dainavos et de Kalesninkų;
 
+–
+
+dans la commune (rajono savivaldybė, municipalité de district) de Varėna,
+les conseils des seniors (seniūnijos) de Valkininkų, de Jakėnų, de Matuizų,
+de Varėnos et de Vydenių;
+
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
 
@@ -1592,14 +1592,8 @@ présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
-dans la commune (rajono savivaldybė, municipalité de district) de Varėna,
-les conseils des seniors (seniūnijos) de Valkininkų, de Jakėnų, de Matuizų,
-de Varėnos et de Vydenių;
-
-–
-
 dans la commune (rajono savivaldybė, municipalité de district) de Vilnius,
-les parties des conseils des seniors (seniūnijos) de Sudervė et de Dūkštai situées au sud-ouest de la route n° 171;
+les parties des conseils des seniors (seniūnijos) de Sudervė et de Dūkštai situées au Sud-Ouest de la route n° 171;
 
 –
 
