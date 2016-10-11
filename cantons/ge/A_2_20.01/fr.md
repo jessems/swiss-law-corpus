@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2016-08-03"
-source: "https://www.lexfind.ch/tolv/179776/fr"
+version: "2016-10-12"
+source: "https://www.lexfind.ch/tolv/179777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ d) (34)
 e) la commission consultative instituée par le règlement sur la passation des marchés publics.
 Art. 3 (34) Département de l’instruction publique, de la culture et du sport
 Dépendent du département de l’instruction publique, de la culture et du sport :
-a) la commission consultative et de suivi de l'école inclusive;
+a) la commission consultative de l'école inclusive; (39)
 b) la commission consultative du Fonds cantonal d'art contemporain;
 c) le conseil consultatif du sport;
 d) la commission cantonale d’aide au sport;
@@ -105,8 +105,8 @@ c) la commission d'urbanisme;
 d) la commission d'architecture;
 e) la chambre des architectes et des ingénieurs;
 f) (34)
-g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 
+g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la commission consultative sur les questions énergétiques;
 i) la commission du standard énergétique;
 j) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
@@ -276,8 +276,8 @@ par analogie en ce qui concerne le remboursement aux membres de la commission de
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 10 (31).
 Art. 29 Membres de la fonction publique
-Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 
+Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
 indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
@@ -408,9 +408,11 @@ Entrée en vigueur
 
 27.07.2016
 27.07.2016
+05.10.2016
 
 03.08.2016
 03.08.2016
+12.10.2016
 
 Modifications :
 1. n. : 7/k
@@ -456,3 +458,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 37. n. : 4/ii, ( d. : 24/10 >> 24/11) 24/10
 38. n.t. : 3/e
+39. n.t. : 3/a
