@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2016-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160903/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160903-it-pdf-a.pdf"
+version: "2016-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20161012/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20161012-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 3 settembre 2016)
+del 21 ottobre 2014 (Stato 12 ottobre 2016)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -257,23 +257,23 @@ il comune (novads) di Tērvetes;
 
 la cittadina (pilsēta) di Bauska;
 
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 2 set. 2016, in vigore dal 3 set. 2016
-(RU 2016 3015).
+–
+
+la città (republikas pilsēta) di Jelgava;
+
+Nuovo testo giusta il n. I dellʼO dellʼUSAV dell’11 ott. 2016, in vigore dal 12 ott. 2016
+(RU 2016 3417).
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
-la città (republikas pilsēta) di Jelgava;
-
-–
-
-la città (republikas pilsēta) di Jūrmala.
-
 1.3
 
 916.443.107
+
+la città (republikas pilsēta) di Jūrmala.
 
 Lituania
 
@@ -332,8 +332,8 @@ Le seguenti zone in Polonia:
 Il voivodato della Podlachia:
 –
 
-i comuni (gminy) di Augustów, con la città di Augustów, Nowinka, Plaska,
-Sztabin e Bargłów Kościelny nella provincia (powiat) di Augustów;
+i comuni (gminy) di Augustów, con la città di Augustów, Lipsk, Nowinka,
+Plaska, Sztabin e Bargłów Kościelny nella provincia (powiat) di Augustów;
 
 –
 
@@ -349,6 +349,7 @@ situata a ovest della strada n. 66;
 i comuni (gminy) di Choroszcz, Juchnowiec Kościelny, Suraż, Turośń
 Kościelna, Tykocin, Łapy, Poświętne, Zawady e Dobrzyniewo Duże nella
 provincia (powiat) di Białystok;
+
 5
 
 916.443.107
@@ -1012,7 +1013,7 @@ Vilkijos, Vilkijos apylinkių e Zapyškio;
 –
 
 nel comune distrettuale (rajono savivaldybė) di Kėdainiai, le frazioni
-(seniūnijos) di Josvainių, Pernaravos, Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių, Truskavos, Šėtos e Kėdainių miesto;
+(seniūnijos) di Josvainių e di Pernaravos;
 
 –
 
@@ -1038,7 +1039,9 @@ nel comune distrettuale (rajono savivaldybė) di Varėna, le frazioni (seniūnij
 
 nel comune distrettuale (rajono savivaldybė) di Vilnius, le parti delle frazioni (seniūnijos) di Sudervė e Dūkštai situate a nord-est della strada n. 171, le
 frazioni (seniūnijos) di Maišiagala, Zujūnų, Avižienių, Riešės, Paberžės,
-Nemenčinės, Nemenčinės miesto, Sužionių, Buivydžių, Bezdonių, Lavo11
+Nemenčinės, Nemenčinės miesto, Sužionių, Buivydžių, Bezdonių, Lavo-
+
+11
 
 916.443.107
 
@@ -1146,28 +1149,24 @@ Dwór, Sidra, Sokółka e Szudziałowo nella provincia (powiat) di Sokółka;
 
 –
 
-il comune (gmina) di Lipsk nella provincia (powiat) di Augustów;
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
-916.443.107
-
-–
-
 il comune (gmina) di Dubicze Cerkiewne, le parti del comune (gminy) di
 Kleszczele e Czeremcha situate a est della strada n. 66, nella provincia
 (powiat) di Hajnówka;
 
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
 –
+
+3
+3.1
+
+916.443.107
 
 la parte del comune (gmina) di Bielsk Podlaski situata a est della linea tracciata dalla strada n. 19 (a nord della città di Bielsk Podlaski) e prolungata dal
 confine orientale della città di Bielsk Podlaski e dalla strada numero 66 (a
 sud della città di Bielsk Podlaski), la parte del comune di Orla situata a est
 della strada n. 66, nella provincia (powiat) di Bielsk.
-
-3
-3.1
 
 Rischio riconducibile alle aziende suinicole infette dal virus della
 peste suina africana e alla popolazione di suini selvatici infetta da
@@ -1245,9 +1244,7 @@ il comune (vald) di Kolga-Jaani;
 –
 
 il comune (vald) di Konguta;
-13
 
-916.443.107
 –
 
 il comune (vald) di Kõo;
@@ -1259,7 +1256,9 @@ il comune (vald) di Laeva;
 –
 
 il comune (vald) di Laimjala;
+13
 
+916.443.107
 –
 
 il comune (vald) di Nõo;
@@ -1376,9 +1375,6 @@ il comune (novads) di Dagdas;
 
 il comune (novads) di Daugavpils;
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
 –
 
 il comune (novads) di Kārsavas;
@@ -1390,6 +1386,9 @@ il comune (novads) di Krāslavas;
 –
 
 il comune (novads) di Ludzas;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -1480,12 +1479,6 @@ Blauzdžiai, Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai, Martyniški
 
 il comune distrettuale (rajono savivaldybė) di Kaišiadorys;
 
-15
-
-916.443.107
-
-Produzione agricola
-
 –
 
 nel comune distrettuale (rajono savivaldybė) di Kaunas, le frazioni (seniūnijos) di Vandžiogalos, Lapių, Karmėlavos e Neveronių;
@@ -1493,7 +1486,12 @@ nel comune distrettuale (rajono savivaldybė) di Kaunas, le frazioni (seniūnijo
 –
 
 nel comune distrettuale (rajono savivaldybė) di Kėdainiai, la frazione
-(seniūnija) di Pelėdnagių;
+(seniūnija) di Pelėdnagių, Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių, Truskavos, Šėtos e Kėdainių miesto;
+15
+
+916.443.107
+
+Produzione agricola
 
 –
 

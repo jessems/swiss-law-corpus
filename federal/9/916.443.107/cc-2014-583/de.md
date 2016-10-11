@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2016-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160903/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160903-de-pdf-a.pdf"
+version: "2016-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20161012/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20161012-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 3. September 2016)
+vom 21. Oktober 2014 (Stand am 12. Oktober 2016)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -275,8 +275,8 @@ Jelgava republikas pilsēta;
 
 Jūrmala republikas pilsēta.
 
-Fassung gemäss Ziff. I der V des BLV vom 2. Sept. 2016, in Kraft seit 3. Sept. 2016
-(AS 2016 3015).
+Fassung gemäss Ziff. I der V des BLV vom 11. Okt. 2016, in Kraft seit 12. Okt. 2016
+(AS 2016 3417).
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
@@ -345,7 +345,8 @@ Die folgenden Gebiete in Polen:
 In der województwo podlaskie:
 –
 
-im powiat augustowski die gminy Augustów mit der Stadt Augustów, Nowinka, Płaska, Sztabin und Bargłów Kościelny;
+im powiat augustowski die gminy Augustów mit der Stadt Augustów, Lipsk,
+Nowinka, Płaska, Sztabin und Bargłów Kościelny;
 
 –
 
@@ -1028,8 +1029,7 @@ Samylų, Taurakiemio, Užliedžių, Vilkijos, Vilkijos apylinkių und Zapyškio;
 
 –
 
-im Kėdainiai rajono savivaldybė die seniūnijos Josvainių, Pernaravos, Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių, Truskavos, Šėtos und
-Kėdainių miesto;
+im Kėdainiai rajono savivaldybė die seniūnijos Josvainių und Pernaravos;
 
 –
 
@@ -1070,9 +1070,7 @@ im Uteno rajono savivaldybė die seniūnijos Sudeikių, Utenos, Utenos miesto, K
 –
 
 im Alytus miesto savivaldybė die seniūnijos Pivašiūnų, Punios, Daugų, Alovės, Nemunaičio, Raitininkų, Miroslavo, Krokialaukio, Simno und Alytaus;
-11
 
-916.443.107
 –
 
 Kaunas miesto savivaldybė;
@@ -1080,7 +1078,9 @@ Kaunas miesto savivaldybė;
 –
 
 Panevėžys miesto savivaldybė;
+11
 
+916.443.107
 –
 
 Prienai miesto savivaldybė;
@@ -1145,9 +1145,6 @@ Polen
 
 Die folgenden Gebiete in Polen:
 In der województwo podlaskie:
-
-12
-
 –
 
 im powiat białostocki die gminy Czarna Białostocka, Gródek, Michałowo,
@@ -1159,10 +1156,6 @@ im powiat sokólski die gminy Dąbrowa Białostocka, Janów, Krynki, Kuźnica, N
 
 –
 
-im powiat augustowski die gmina Lipsk;
-
-–
-
 die gmina Dubicze Cerkiewne, im powiat hajnowski die Teile der gminy
 Kleszczele und Czeremcha, die östlich der Strasse Nr. 66 gelegen sind;
 
@@ -1171,16 +1164,12 @@ Kleszczele und Czeremcha, die östlich der Strasse Nr. 66 gelegen sind;
 der Teil der gmina Podlaski, der östlich der Linie gelegen ist, die durch die
 Strasse Nr. 19 (verlässt die Stadt Bielsk Podlaski in nördlicher Richtung)
 gebildet und durch die östliche Grenze der Stadt Bielsk Podlaski und die
-Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher Richtung) verlängert wird, im powiat bielski der Teil der gmina Orla, der östlich der Strasse Nr. 66 gelegen ist.
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher Richtung) verlängert wird, im powiat bielski der Teil der gmina Orla, der östlich der
+Strasse Nr. 66 gelegen ist.
 
 3
 
 3.1
-
-916.443.107
 
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
 Schweinepest infizierte Schweinehaltungsbetriebe und
@@ -1189,6 +1178,11 @@ Gebiete mit instabiler epidemiologischer Lage
 Estland
 
 Die folgenden Gebiete in Estland:
+12
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
 
 Elva linn;
@@ -1204,6 +1198,8 @@ Jõgevamaa maakond;
 –
 
 Järvamaa maakond;
+
+916.443.107
 
 –
 
@@ -1291,9 +1287,6 @@ Puhja vald;
 
 Rakke vald;
 
-13
-
-916.443.107
 –
 
 Rannu vald;
@@ -1317,7 +1310,9 @@ Tähtvere vald;
 –
 
 Tarvastu vald;
+13
 
+916.443.107
 –
 
 Ülenurme vald;
@@ -1425,9 +1420,6 @@ Riebiņu novads;
 
 Rūjienas novads;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Strenču novads;
@@ -1451,6 +1443,9 @@ Zilupes novads;
 –
 
 Ainaži pilsēta;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -1498,7 +1493,8 @@ im Kaunas rajono savivaldybė die seniūnijos Vandžiogalos, Lapių, Karmėlavos
 
 –
 
-im Kėdainiai rajono savivaldybė die seniūnija Pelėdnagių;
+im Kėdainiai rajono savivaldybė die seniūnija Pelėdnagių, Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių, Truskavos, Šėtos und Kėdainių
+miesto;
 
 –
 
@@ -1531,9 +1527,6 @@ im Utena rajono savivaldybė die seniūnijos Užpalių, Vyžuonų und Leliūnų;
 
 Elektrėnai savivaldybė;
 
-15
-
-916.443.107
 –
 
 Jonava miesto savivaldybė;
@@ -1549,6 +1542,10 @@ Kupiškis rajono savivaldybė;
 –
 
 Trakai rajono savivaldybė.
+
+15
+
+916.443.107
 
 3.4
 
