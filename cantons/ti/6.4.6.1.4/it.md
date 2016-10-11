@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2016-07-06"
-source: "https://www.lexfind.ch/tolv/123946/it"
+version: "2016-10-12"
+source: "https://www.lexfind.ch/tolv/123952/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -653,6 +653,13 @@ remunerazione delle prestazioni dei chiropratici - 6 luglio 2016 (BU 2016, 392).
 DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ente ospedaliero cantonale e la
 Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per la riabilitazione stazionaria - 6 luglio
 2016 (BU 2016, 393).
+DE conc. la tariffa provvisionale a partire dal 1° luglio 2015 per il rimborso delle prestazioni
+accessorie secondo l’Elenco dei mezzi e degli apparecchi (EMAp, allegato 2 OPre) per persone
+degenti presso un istituto per anziani e affiliate ad un assicuratore malattie rappresentato da
+tarifsuisse - 12 ottobre 2016 (BU 2016, 418).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ente ospedaliero cantonale e la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per le cure somatico-acute - 29 settembre
+2016 (BU 2016, 459).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
