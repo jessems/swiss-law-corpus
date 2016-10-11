@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/172516/fr"
+version: "2016-10-12"
+source: "https://www.lexfind.ch/tolv/172517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -263,24 +263,32 @@ par négligence grave, dans l’exercice de leur activité au service de l’Eta
 Art. 27 Responsabilité pénale
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent statut, les membres du corps enseignant qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
-Art. 27A(28)Prise en charge des frais de procédure et honoraires d'avocat
+Art. 27A(35)Prise en charge des frais de procédure et honoraires d'avocat
 1 Les frais de procédure et honoraires d'avocat effectifs à la charge d'un membre du personnel en raison d'une procédure de nature civile, pénale ou administrative initiée contre lui par
-des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par l'Etat pour autant que, cumulativement :
-a) la procédure ne soit pas initiée par l'Etat lui-même;
-b) le membre du personnel n'ait pas commis de faute grave et intentionnelle.
+des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par la HES-SO Genève pour autant que, cumulativement :
+a) le membre du personnel concerné ait obtenu au préalable l'accord du directeur général de la HES-SO Genève ou de la personne déléguée par lui quant à ladite prise en
+charge;
+b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
+c) la procédure ne soit pas initiée par la HES-SO Genève elle-même.
 2 Les frais de procédure et honoraires d'avocat effectifs liés à une procédure initiée par un membre du personnel en relation avec son activité professionnelle sont également pris en
 charge pour autant que, cumulativement :
-a) le membre du personnel concerné ait obtenu au préalable l'accord du chef de département, quant à la procédure à intenter;
-b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
-c) la procédure ne soit pas dirigée contre l'Etat.
+a) le membre du personnel concerné ait obtenu au préalable l'accord du directeur général de la HES-SO Genève ou de la personne déléguée par lui, quant à la procédure à
 
-3 La prise en charge des frais de procédure et honoraires d'avocat intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du chef du
-département.
-4 La prise en charge s'élève au maximum aux montants à la charge du membre du personnel, sur la base de justificatifs détaillés. Le département revoit en particulier l'exactitude, la
-pertinence et la quotité des demandes de provisions et des factures produites. Il peut demander au membre du personnel concerné de les faire taxer.
-5 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à la couverture de ceux-ci par une éventuelle assurance de l'Etat ou du membre du personnel
+intenter;
+b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
+c) la procédure ne soit pas dirigée contre la HES-SO Genève.
+3 Les frais de procédure et honoraires d'avocat liés à une procédure initiée par un membre du personnel contre un autre membre du personnel ne sont pas pris en charge.
+4 La prise en charge des frais de procédure et honoraires d'avocat intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du directeur général
+de la HES-SO Genève.
+5 La prise en charge s'élève au maximum à 100 000 F par cas, comprenant :
+a) les frais de procédure;
+b) les honoraires d'avocat jusqu'à un tarif horaire de maximum 300 F et un montant maximal de 25 000 F par instance.
+6 Dans des cas exceptionnels, un montant supérieur à 100 000 F par cas peut être alloué après accord du directeur général de la HES-SO Genève.
+7 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à leur couverture par une éventuelle assurance de la HES-SO Genève ou du membre du personnel
 concerné, par un syndicat ou une association professionnelle ou par un autre tiers.
-6 Les dépens judiciairement alloués au membre du personnel sont cédés à l'Etat. Ceux auxquels le membre du personnel est condamné sont remboursés par l'Etat.
+8 La personne bénéficiaire de la prise en charge cède à la HES-SO Genève les dépens qui lui ont été alloués. La HES-SO Genève procède par compensation sur le traitement selon
+l'article 45. La HES-SO Genève rembourse à la personne bénéficiaire les dépens auxquels cette dernière a été condamnée.
+9 Les modalités de la prise en charge des frais de procédure et honoraires d'avocat sont fixées dans une directive.
 
 Chapitre VI Congés et vacances
 Art. 28 Principe
@@ -379,6 +387,7 @@ Les membres du corps enseignant ont droit à un congé paternité de 2 semaines,
 Art. 32 Congés syndicaux
 1 Un congé sans retenue de traitement, de 5 jours ouvrables au maximum par année, peut être accordé aux membres du corps enseignant mandatés par les associations
 professionnelles pour représenter ces dernières à une réunion d’ordre syndical ou pour participer à des travaux de commissions constituées par les associations professionnelles.
+
 2 Les membres du corps enseignant qui entendent bénéficier de ces congés doivent adresser leur demande à la direction de leur école au moins 10 jours à l’avance, sauf cas
 d’urgence.
 Art. 33 Congés extraordinaires
@@ -386,7 +395,6 @@ Art. 33 Congés extraordinaires
 n’excédant pas 2 semaines.
 2 Elle ou il peut, si la bonne marche du service le permet et sur préavis du département, accorder un congé d'une année sans traitement à tout membre du corps professoral nommé
 depuis 1 an au moins, renouvelable deux fois au cours d'une carrière. (12)
-
 3 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir par la voie de service à la direction générale de la Haute école de Genève avant le 15 mai. (5)
 4 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités de même que la progression du droit aux vacances sont interrompues. Elles reprennent dès
 le retour en fonction.(14)
@@ -502,6 +510,7 @@ Art. 40(1) Absence de la formation didactique exigée
 En principe, seuls les candidates et candidats au bénéfice de la formation didactique certifiée ou attestée peuvent être engagés. Si la candidate ou le candidat ne répond pas à cette
 exigence, elle ou il peut être engagé une classe en dessous de sa classe de traitement.
 Art. 41 Traitements applicables au corps professoral
+
 Les traitements applicables sont basés sur l’échelle des traitements selon les classifications suivantes :
 a) professeure ou professeur HES, avec qualifications didactiques certifiées ou attestées : classe 25;
 b) chargée ou chargé de cours HES, avec qualifications didactiques certifiées ou attestées : classe 23;
@@ -509,7 +518,6 @@ c) chargée ou chargé d'enseignement HES, avec qualifications didactiques certi
 d) professeure ou professeur invité HES : classe 25.(1)
 Art. 42 Traitements applicables au corps intermédiaire
 Les traitements applicables au corps intermédiaire sont basés sur l’échelle des traitements selon les classifications suivantes :
-
 a) adjointe ou adjoint scientifique : classe 19;
 b) accompagnatrice ou accompagnateur HEM : classe 17; (13)
 c) assistante ou assistant HES :
@@ -575,9 +583,9 @@ acquises au moment de la démission.
 2 A la condition que la classe de traitement de la fonction précédemment occupée ait été atteinte, l’article 39 du présent règlement s’applique à la personne ayant interrompu son
 activité à l’Etat pour assumer exclusivement des tâches éducatives. Le traitement ainsi obtenu ne peut être inférieur à celui découlant de l’application de l’article 36, respectivement 37,
 du présent règlement.
-Art. 45 Compensation
-L’Etat ne peut compenser le traitement avec une créance contre le membre du corps enseignant que dans la mesure où le traitement est saisissable; toutefois, les créances dérivant
-d’un dommage causé intentionnellement peuvent être compensées sans restriction.
+Art. 45(35) Compensation
+La HES-SO Genève ne peut compenser le traitement avec une créance contre le membre du corps enseignant que dans la mesure où le traitement est saisissable; toutefois, les
+créances dérivant d’un dommage causé intentionnellement peuvent être compensées sans restriction.
 Art. 46 Absence pour cause de maladie ou d’accident
 1 Pendant la première année de service, le traitement est :
 a) réduit de moitié, en cas d’absence continue ou discontinue pour cause de maladie justifiée excédant :
@@ -633,7 +641,6 @@ visées à l'article 48, alinéa 1, lettre c. L'intéressé est informé de l'en
 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
-
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 7 Les statuts de la caisse de prévoyance sont réservés.
 Art. 50 Suspension provisoire(9)
@@ -706,6 +713,7 @@ personnes qui auront connaissance de ces résultats.
 5 Les documents et renseignements obtenus sur les candidats en application de l’alinéa 2 sont détruits à la fin de la procédure d’engagement, sauf accord explicite contraire de la
 personne concernée. Une éventuelle conservation ne saurait excéder 1 an pour un candidat non retenu.
 Art. 58(26)
+
 Art. 59 Maintien du salaire en cas de maladie professionnelle
 Les maladies professionnelles à caractère temporaire, d’origine physique ou mentale, ne peuvent conduire à la suppression ou à la diminution du salaire, dans les limites des articles 46
 et 51 du présent règlement.
@@ -713,7 +721,6 @@ Art. 60 Exercice d’un mandat électif
 1 L’exercice d’un mandat électif est garanti. Ses conditions font l’objet d’un accord entre l’enseignante ou l’enseignant, sa direction et la conseillère ou le conseiller d’Etat chargé du
 département.
 2 Cet accord fixe notamment le temps de congé nécessaire et une éventuelle réduction de traitement.
-
 Art. 61 Dossier administratif
 1 Tout membre du corps enseignant peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé ou fait acte de
 candidature à un autre poste de l’administration.
@@ -787,12 +794,12 @@ Genève.(12)
 2 A condition que l’éloignement de son domicile ne porte pas préjudice à l’accomplissement de sa charge, le Conseil d’Etat peut accorder aux membres du corps professoral HES une
 dérogation, notamment en raison de l’enseignement qu’ils dispensent dans une HES située dans un autre canton, ou en région frontalière, de la propriété d’immeubles antérieure à
 l’engagement, de contraintes familiales graves, du taux d’activité réduit ou de la fin prochaine des rapports de service.
+
 Art. 70 Etat de santé
 1 Le membre du corps professoral HES est soumis, avant son engagement, à un examen médical pratiqué sous la responsabilité du médecin-conseil de l’Etat. Il peut en tout temps,
 après son engagement, être soumis à un examen semblable.
 2 Le médecin-conseil remet à l'intéressé, à la direction générale de la Haute Ecole de Genève, à la directrice ou au directeur d'école, ainsi qu'à la caisse de prévoyance, une attestation
 d'aptitude, d'aptitude sous condition ou d'inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.(2)
-
 Art. 71(2) Engagement
 Le membre du corps enseignant professoral HES est engagé par la directrice ou le directeur d'école, d'entente avec la direction générale de la Haute Ecole de Genève, conformément
 aux conditions-cadres intercantonales.
@@ -871,6 +878,7 @@ Art. 82 Mise à la retraite
 3 Le membre du corps enseignant qui atteint la limite d'âge peut rester en fonction jusqu'à la fin de l'année académique en cours. (5)
 Art. 83(9) Suppression d’emploi
 1 En cas de diminution des possibilités d'emploi d'un membre du corps professoral nommé dans le domaine de l'enseignement et de recherche concerné, le département prend en
+
 charge les frais de recyclage qu'il impose à l'intéressé.
 2 Lorsque pour des motifs de réorganisation ou de restructuration du domaine d'enseignement ou de recherche, l'emploi occupé par un membre du corps professoral nommé est
 supprimé, le Conseil d'Etat peut résilier les rapports de service.
@@ -878,7 +886,6 @@ supprimé, le Conseil d'Etat peut résilier les rapports de service.
 4 Le membre du corps professoral est entendu.
 5 En cas de résiliation, le membre du corps professoral reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base
 par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le
-
 nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire.
 6 Le délai de résiliation est de 4 mois pour la fin d'un mois.
 7 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
@@ -957,12 +964,12 @@ HES dans le domaine de la recherche.
 2 Dans le cadre de ses responsabilités, il participe à la définition des objectifs, des contenus et plans d’études, des méthodes et moyens d’enseignement en collaboration avec la ou les
 directions d’école et les membres du corps enseignant, y compris ceux d’autres établissements HES.
 3 Il participe au choix des méthodes d’évaluation et à leur mise en œuvre.
+
 4 Il participe à l’élaboration et à la mise en oeuvre des mesures de la gestion de qualité et contribue, en particulier par ses suggestions, à l’amélioration des prestations d’enseignement
 aux étudiantes et étudiants et du suivi de leur formation dans l’optique de leur réussite.
 Art. 89B(1) Autres caractéristiques liées à la fonction
 1 Pour son enseignement HES, la ou le chargé d'enseignement HES est rattaché administrativement à une école genevoise HES.
 2 La ou le chargé d'enseignement HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
-
 Art. 89C(1) Inscription publique avant engagement
 1 Lorsqu'une fonction permanente de chargée ou de chargé d'enseignement HES est à pourvoir, la direction générale de la Haute école de Genève ouvre une inscription publique qui
 doit permettre aux candidates et candidats de prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la
@@ -1038,12 +1045,12 @@ Art. 98 Responsabilités
 1 L’assistante ou l’assistant de recherche HES est un diplômé récent , engagé pour collaborer à des projets de recherche appliquée ou artistique et au transfert de technologies sous la
 direction d’une ou d’un professeur HES.
 2 Il est notamment chargé des contacts avec les mandants pour tout ce qui concerne l'exécution des travaux convenus, ainsi que de la participation à la gestion administrative et
+
 financière du projet. (5)
 3 Il peut être amené à faciliter l’intégration à l’enseignement des résultats des projets auxquels il contribue. (5)
 Art. 99 Autres caractéristiques liées à la fonction
 1 L'engagement de l'assistante ou de l’assistant de recherche HES est lié à un ou plusieurs projets de recherche appliquée ou de recherche artistique, financés par un tiers. (13)
 2 Il consacre tout son temps au projet en question sous la direction du responsable de projet ou son représentant.
-
 3 La durée de son engagement, de trois ans au maximum, ainsi que le taux d’activité sont déterminés par la nature et l’étendue du projet.
 4 Un congé maternité ou le congé parental d’une année au maximum peut, le cas échéant, être déduit de la durée maximale du mandat.
 
@@ -1113,12 +1120,12 @@ Les litiges éventuels pouvant naître entre une ou un vacataire, une remplaçan
 
 Titre IV Commission paritaire
 Art. 102 Constitution
+
 Il est institué un organe paritaire sous la dénomination « commission paritaire ».
 Art. 103 Compétences
 1 La commission paritaire a pour but de garantir l’application objective du statut du corps enseignant HES; elle favorise l’application de la jurisprudence des tribunaux ou des organes
 de recours, ainsi que de toute mesure que l’expérience ou les circonstances rendent opportune.
 2 Elle a notamment pour mission de :
-
 a) veiller à la diffusion de toute information concernant les écoles HES, d’une part, et les associations professionnelles, d’autre part;
 b) favoriser l'échange de l’information entre les directions d’enseignement, d'école, ainsi qu’entre celles-ci et les administrations fédérales, régionales et cantonales; (1)
 c) examiner les problèmes généraux relatifs à la formation et au perfectionnement professionnels;
@@ -1251,6 +1258,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 32. n.t. : 105/1
 33. n.t. : 10°cons., 52A/1, 61/4, 64/3, 101G/2
 34. n.t. : 106/3f, 106/8g
+35. n.t. : 27A, 45
 
 22.10.2003 30.10.2003
 
@@ -1289,6 +1297,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 16.12.2015
 20.01.2016
 27.07.2016
+05.10.2016
 
 01.01.2009
 09.04.2009
@@ -1311,3 +1320,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 19.12.2015
 27.01.2016
 29.08.2016
+12.10.2016
