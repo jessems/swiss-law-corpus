@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160818/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160818-it-pdf-a.pdf"
+version: "2016-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161013/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161013-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 18 agosto 2016)
+del 18 novembre 2015 (Stato 13 ottobre 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -61,8 +61,6 @@ per le uova da cova di animali di cui alla lettera c, una garanzia attestante
 che provengono da effettivi i cui animali:
 1. non sono stati vaccinati,
 2. sono stati vaccinati con un vaccino inattivato, oppure
-3. sono stati vaccinati almeno 30 giorni prima della produzione delle uova
-da cova se hanno ricevuto un vaccino vivo.
 
 RU 2015 5251
 1
@@ -71,8 +69,12 @@ RS 916.443.10
 1
 
 916.443.106
+3.
 
 Produzione agricola
+
+sono stati vaccinati almeno 30 giorni prima della produzione delle uova
+da cova se hanno ricevuto un vaccino vivo.
 
 2 Le garanzie sanitarie di cui al capoverso 1 lettere a e b sono riconosciute solo se
 
@@ -268,7 +270,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del 14 
 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 31 mar. 2016 (RU 2016
 1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016 (RU 2016 1661), del 21 giu.
 2016 (RU 2016 2261), del 30 giu. 2016 (RU 2016 2309), dell’11 lug. 2016 (RU 2016
-2557) e dell’11 ago. 2016, in vigore dal 18 ago. 2016 (RU 2016 2911).
+2557), dell’11 ago. 2016 (RU 2016 2911) e dell’11 ott. 2016, in vigore dal 13 ott. 2016
+(RU 2016 3437).
 
 4
 
@@ -292,8 +295,8 @@ relativa alle condizioni di polizia sanitaria e alla certificazione
 veterinaria cui è subordinata la reintroduzione di cavalli registrati per
 corse, competizioni e manifestazioni culturali dopo un’esportazione
 temporanea, GU L 86 del 6.4.1993, pag. 1; modificata da ultimo dalla
-decisione di esecuzione (UE) 2015/2301, GU L 324 del 10.12.2015,
-pag. 38.
+decisione di esecuzione (UE) 2016/1775, GU L 271 del 6.10.2016,
+pag. 9.
 
 8.
 
@@ -342,10 +345,10 @@ che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazion
 e preparazioni di carni e che abroga la decisione 97/29/CE, GU L 240
 del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2015/216, GU L 36 del 12.2.2015, pag. 11.
 
-13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consin. 999/2001
-glio, del 22 maggio 2001, recante disposizioni per la prevenzione, il
+13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Conn. 999/2001
+siglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il
 controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal
-regolamento (UE) 2015/1162, GU L 188 del 16.7.2015, pag. 3.
+regolamento (UE) 2016/1396, GU L 225 del 19.8.2016, pag. 76.
 14. Regolamento (CE) Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consin. 178/2002
 glio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali
 della legislazione alimentare, istituisce l’Autorità europea per la
@@ -490,13 +493,7 @@ sulla protezione degli animali durante il trasporto e le operazioni
 correlate che modifica le direttive 64/432/CEE e 93/119/CE e il
 regolamento (CE) n. 1255/97, versione della GU L 3 del 5.1.2005,
 pag. 1.
-31. Decisione
-2005/64/CE
-
-Decisione 2005/64/CE della Commissione, del 26 gennaio 2005, che
-attua la direttiva 92/65/CEE del Consiglio relativamente alle condizioni di importazione di gatti, cani e furetti destinati a istituti o centri
-omologati, versione della GU L 27 del 29.1.2005, pag. 48.
-
+31. ...
 32. Decisione
 2005/290/CE
 
@@ -506,6 +503,11 @@ specie bovina e di carni fresche della specie porcina provenienti dal
 Canada e recante modifica della decisione 2004/639/CE; pag. 34;
 modificato da ultimo dalla decisione di esecuzione 2011/630/UE,
 GU L 247 del 24.9.2011, pag. 32.
+
+33. Regolamento (CE) Regolamento (CE) n. 2073/2005 della Commissione, del 15 novembre
+n. 2073/2005
+2005, sui criteri microbiologici applicabili ai prodotti alimentari,
+GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) n. 217/2014, GU L 69 del 8.3.2014, pag. 93.
 
 7
 
@@ -518,10 +520,6 @@ Produzione agricola
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
 
-33. Regolamento (CE) Regolamento (CE) n. 2073/2005 della Commissione, del 15 novembre
-n. 2073/2005
-2005, sui criteri microbiologici applicabili ai prodotti alimentari,
-GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) n. 217/2014, GU L 69 del 8.3.2014, pag. 93.
 34. Regolamento (CE) Regolamento (CE) n. 2074/2005 della Commissione, del
 n. 2074/2005
 5 dicembre 2005, recante modalità di attuazione relative a taluni
@@ -586,6 +584,14 @@ gasteropodi marini e prodotti della pesca, GU L 320 del 18.11.2006,
 pag. 53; modificata da ultimo dalla decisione di esecuzione
 2014/472/UE, GU L 212 del 18.7.2014, pag. 19.
 
+41. Decisione
+2007/25/CE
+
+Decisione 2007/25/CE della Commissione, del 22 dicembre 2006,
+relativa a talune misure di protezione contro l’influenza aviaria ad alta
+patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29; modificata da ultimo dalla decisione di esecuzione (UE) 2015/2225,
+GU L 316 del 2.12.2015, pag. 14.
+
 8
 
 Importazione, transito ed esportazione di animali
@@ -597,14 +603,6 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
-
-41. Decisione
-2007/25/CE
-
-Decisione 2007/25/CE della Commissione, del 22 dicembre 2006,
-relativa a talune misure di protezione contro l’influenza aviaria ad alta
-patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29; modificata da ultimo dalla decisione di esecuzione (UE) 2015/2225,
-GU L 316 del 2.12.2015, pag. 14.
 
 42. Decisione
 2007/82/CE
@@ -640,7 +638,7 @@ che definisce le condizioni sanitarie e di polizia sanitaria nonché i
 modelli dei certificati per le importazioni da paesi terzi di prodotti a
 base di carne e stomaci, vesciche e intestini trattati destinati al
 consumo umano e abroga la decisione 2005/432/CE, GU L 312 del
-30.11.2007, pag. 49; modificata da ultimo dalla decisione di esecuzione (UE) 2016/887, GU L 148 del 4.6.2016, pag. 6.
+30.11.2007, pag. 49; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1781, GU L 272 del 7.10.2016, pag. 88.
 
 46. Decisione
 2008/636/CE
@@ -665,18 +663,6 @@ transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
 (UE) 2016/433, GU L 76 del 23.3.2016, pag. 29.
-
-9
-
-916.443.106
-
-Produzione agricola
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
 50. Decisione
 2008/866/CE
 
@@ -695,15 +681,24 @@ Consiglio per quanto riguarda le prescrizioni in materia di quarantena
 degli animali d’acquacoltura, versione della GU L 337 del 16.12.2008,
 pag. 94.
 
-52. Regolamento (CE) Regolamento (CE) n. 1251/2008 della Commissione, del 12 dicembre
+9
+
+916.443.106
+
+Atto normativo di base UE
+
+Produzione agricola
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
+52. Regolamento (CE) Regolamento (CE) n. 1251/2008 della Commissione, del
 n. 1251/2008
-2008, recante modalità di esecuzione della direttiva 2006/88/CE per
-quanto riguarda le condizioni e le certificazioni necessarie per
-l’immissione sul mercato e l’importazione nella Comunità di animali
-d’acquacoltura e i relativi prodotti e che stabilisce un elenco di specie
-vettrici, GU L 337 del 16.12.2008, pag. 41; modificato da ultimo dal
-regolamento di esecuzione (UE) n. 25/2014, GU L 9 del 14.1.2014,
-pag. 5.
+12 dicembre 2008, recante modalità di esecuzione della direttiva
+2006/88/CE per quanto riguarda le condizioni e le certificazioni
+necessarie per l’immissione sul mercato e l’importazione nella Comunità di animali d’acquacoltura e i relativi prodotti e che stabilisce un
+elenco di specie vettrici, GU L 337 del 16.12.2008, pag. 41; modificato da ultimo dal regolamento di esecuzione 2016/1096, GU L 182 del
+7.7.2016, pag. 28.
 53. Regolamento (CE) Regolamento (CE) n. 1252/2008 della Commissione, del 12 dicembre
 n. 1252/2008
 2008, che deroga al regolamento (CE) n. 1251/2008 e sospende le
@@ -743,18 +738,6 @@ importazioni in provenienza dai paesi terzi di pollame e uova da cova,
 GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011,
 pag. 105.
 
-10
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-916.443.106
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
 58. Decisione
 2010/57/UE
 
@@ -771,6 +754,19 @@ e carni fresche e che definisce le condizioni di certificazione
 veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
 regolamento di esecuzione (UE) 2016/1248, GU L 204 del 29.7.2016,
 pag. 112.
+
+10
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+Atto normativo di base UE
+
+916.443.106
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
@@ -783,7 +779,7 @@ Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
 relativa a misure urgenti da applicare alle partite di prodotti
 dell’acquicoltura importati dall’India e destinati al consumo umano,
 GU L 174 del 9.7.2010, pag. 51; modificata da ultimo dalla decisione
-di esecuzione 2012/690/UE, GU L 308 del 8.11.2012, pag. 21.
+di esecuzione (UE) 2016/1774, GU L 271 del 6.10.2016, pag. 7.
 
 62. Decisione
 2010/471/UE
@@ -824,17 +820,6 @@ dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
 (UE) 2016/601, GU L 103 del 19.4.2016, pag. 43.
 
-11
-
-916.443.106
-
-Produzione agricola
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
 66. Decisione di
 esecuzione
 2011/630/UE
@@ -851,6 +836,18 @@ transito attraverso di essa di alcuni prodotti composti e che modifica la
 decisione 2007/275/CE nonché il regolamento (CE) n. 1162/2009,
 GU L 12 del 14.1.2012, pag. 1; modificato da ultimo dal regolamento
 di esecuzione (UE) n. 468/2012, GU L 144 del 5.6.2012, pag. 1.
+
+11
+
+916.443.106
+
+Produzione agricola
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 68. Decisione di
 esecuzione
 2012/137/UE
@@ -899,8 +896,9 @@ Decisione di esecuzione 2013/503/UE della Commissione,
 dell’11 ottobre 2013, relativa al riconoscimento di parti dell’Unione
 come indenni dalla varroasi nelle api e che stabilisce le garanzie
 complementari richieste per gli scambi all’interno dell’Unione e per le
-importazioni a tutela della loro indennità da tale malattia, versione
-della GU L 273 del 15.10.2013, pag. 38.
+importazioni a tutela della loro indennità da tale malattia, GU L 273
+del 15.10.2013, pag. 38; modificata da ultimo dalla decisione di
+esecuzione (UE) 2015/266, GU L 45 del 19.2.2015, pag. 16.
 
 73. Decisione di
 esecuzione
@@ -916,23 +914,14 @@ di certificati sanitari per tali importazioni, versione della GU L 281 del
 n. 1079/2013
 2013, che fissa disposizioni transitorie per l’applicazione dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004 del Parlamento europeo e
 del Consiglio, versione della GU L 292 del 1.11.2013, pag. 10.
-
-12
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-Atto normativo di base UE
-
-916.443.106
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
 75. ...
 76. Regolamento di
 esecuzione (UE)
 n. 750/2014
+
+77. ...
+
+12
 
 Regolamento di esecuzione (UE) n. 750/2014 della Commissione, del
 10 luglio 2014, recante misure di protezione in relazione alla diarrea
@@ -941,7 +930,16 @@ sanitaria per l’introduzione nell’Unione di animali della specie suina,
 GU L 203 del 11.7.2014, pag. 91; modificato da ultimo dal regolamento di esecuzione (UE) 2015/1746, GU L 256 del 1.10.2015,
 pag. 5.
 
-77. ...
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 78. Regolamento di
 esecuzione (UE)
 2015/262
