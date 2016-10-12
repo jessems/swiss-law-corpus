@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2016-07-02"
-source: "https://www.lexfind.ch/tolv/173919/fr"
+version: "2016-10-13"
+source: "https://www.lexfind.ch/tolv/173920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -88,12 +88,15 @@ urbains que le stationnement, sous ses deux formes :
 a) lors de la création d’un parking en ouvrage à usage public, la récupération d’espaces publics s’opère en supprimant un nombre équivalent de places à usage public sur voirie;
 b) lors de projets urbains supprimant des places à usage public sur voirie, celles-ci font l’objet d’une compensation pour un nombre équivalent, le cas échéant dans un parking en
 ouvrage à usage public. A titre exceptionnel, il est possible de compenser jusqu’à 20% des places par des stationnements destinés aux véhicules deux-roues motorisés.
-2 Sous réserve des dérogations prévues à l’article 7 de la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016, le principe de compensation est appliqué de manière impérative
-dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses.(32)
-3 Le principe de compensation est appliqué de manière impérative dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses. (30)
+2 Lorsque des places de stationnement supprimées sont compensées dans des parkings en ouvrage à usage public existants, il faut s’assurer que :
+a) le nombre de places qu’il est possible de compenser n’excède pas 0,5% de l’offre de référence par année. L’offre de référence de stationnement à usage public pour les zones
+denses est celle de 2011. Le nombre de places est précisé dans le règlement;
+b) le taux d’occupation maximal de 80% n’est pas dépassé plus de 20 jours par année. (33)
+3 Sous réserve des dérogations prévues à l’article 7 de la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016, le principe de compensation est appliqué de manière impérative
+dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses.(33)
+
 4 La compensation s’effectue dans le périmètre d’influence concerné, si possible à moins de 500 mètres de rayon, mais au maximum à 750 mètres.
 5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
-
 Art. 7C (21) Taxes de parcage sur la voie publique
 1 Aux endroits où le parcage est de durée limitée, des parcomètres peuvent être installés pour contrôler la durée autorisée du stationnement des véhicules motorisés. (32)
 2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 F par
@@ -174,10 +177,10 @@ Art. 14 Rôle
 Le groupe de travail interdépartemental émet un préavis sur les projets de réglementation locale du trafic et des travaux d’aménagements routiers.
 
 Section 2(12) Conseil des déplacements
+
 Art. 15(12) Composition
 Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en
 désigne le président.
-
 Art. 16(12) Rôle
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les
 questions importantes intéressant le domaine de la circulation.
@@ -291,6 +294,7 @@ Entrée en vigueur
 28.01.2016
 15.05.2016
 05.06.2016
+13.10.2016
 
 03.09.2012
 04.03.2013
@@ -303,6 +307,7 @@ Entrée en vigueur
 30.03.2016
 15.05.2016
 02.07.2016
+13.10.2016
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -339,3 +344,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3
 31. n.t. : rectification selon 7C/1, B 2 05 (cons., 1)
 32. n.t. : 7B/2, 7C/1
+33. n.t. : rectification selon 216A/3a, B 1 01 (7B/2, 7B/3)
