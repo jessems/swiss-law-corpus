@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160818/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160818-de-pdf-a.pdf"
+version: "2016-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161013/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161013-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 11. August 2016)
+vom 18. November 2015 (Stand am 13. Oktober 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -58,6 +58,9 @@ d.
 für Bruteier von Tieren nach Buchstabe c: eine Garantie, dass diese aus Herden stammen, deren Tiere:
 1. nicht geimpft worden sind,
 2. mit einem inaktivierten Impfstoff geimpft worden sind, oder
+3. mindestens 30 Tage vor der Gewinnung der Bruteier geimpft worden
+sind, falls die Impfung mit einem lebenden Impfstoff vorgenommen
+wurde.
 
 AS 2015 5251
 1
@@ -66,13 +69,8 @@ SR 916.443.10
 1
 
 916.443.106
-3.
 
 Landwirtschaftliche Produktion
-
-mindestens 30 Tage vor der Gewinnung der Bruteier geimpft worden
-sind, falls die Impfung mit einem lebenden Impfstoff vorgenommen
-wurde.
 
 2 Die Gesundheitsgarantien nach Absatz 1 Buchstaben a und b werden nur aner-
 
@@ -109,6 +107,12 @@ Pflicht zur grenztierärztlichen Kontrolle
 
 Die Positionen des Zolltarifs, zu denen eine grenztierärztliche Kontrolle der Sendungen vorgeschrieben ist, richten sich nach Anhang I der Entscheidung
 2007/275/EG2.
+Art. 7
+
+Kennzeichnung der äussersten Verpackung von Tierprodukten
+(Art. 20 und 39 Bst. d EDAV-DS)
+
+Die massgebenden Erlasse der EU über die Kennzeichnung der äussersten Verpackung von Tierprodukten sind in Anhang 5 aufgeführt.
 
 2
 
@@ -121,15 +125,9 @@ geändert durch Durchführungsbeschluss 2012/31/EU, ABl. L 21 vom 24.1.2012, S. 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
 
-Art. 7
+Art. 8
 
 916.443.106
-
-Kennzeichnung der äussersten Verpackung von Tierprodukten
-(Art. 20 und 39 Bst. d EDAV-DS)
-
-Die massgebenden Erlasse der EU über die Kennzeichnung der äussersten Verpackung von Tierprodukten sind in Anhang 5 aufgeführt.
-Art. 8
 
 Gesundheitsbescheinigungen
 (Art. 21 und 39 Bst. d EDAV-DS)
@@ -252,8 +250,8 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 31. März 2016
 (AS 2016 1047), vom 21. April 2016 (AS 2016 1203), vom 27. Mai 2016
 (AS 2016 1661), vom 21. Juni 2016 (AS 2016 2261), vom 30. Juni 2016 (AS 2016 2309),
-vom 11. Juli 2016 (AS 2016 2557) und vom 11. Aug. 2016, in Kraft seit 18. Aug. 2016
-(AS 2016 2911).
+vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911) und vom
+11. Okt. 2016, in Kraft seit 13. Okt. 2016 (AS 2016 3437).
 
 4
 
@@ -290,8 +288,7 @@ Entscheidung 93/195/EWG der Kommission vom 2. Februar 1993
 über die tierseuchenrechtlichen Bedingungen und die Beurkundung
 für die Wiedereinfuhr von registrierten Renn-, Turnier- und für
 kulturelle Veranstaltungen bestimmten Pferden nach vorübergehender
-Ausfuhr, ABl. L 86 vom 6.4.1993, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU) 2015/2301, ABl. L 324 vom 10.12.2015,
-S. 38.
+Ausfuhr, ABl. L 86 vom 6.4.1993, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1775, ABl. L 271 vom 6.10.2016, S. 9.
 
 8.
 
@@ -357,7 +354,8 @@ Nr. 999/2001
 
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
 Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
-und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) 2015/1162, ABl. L 188 vom 16.7.2015, S. 3.
+und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch
+Verordnung (EU) 2016/1396, ABl. L 225 vom 19.8.2016, S. 76.
 
 14. Verordnung (EG)
 Nr. 178/2002
@@ -512,6 +510,8 @@ den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sow
 93/119/EG und der Verordnung (EG) Nr. 1255/97, Fassung gemäss
 ABl. L 3 vom 5.1.2005, S. 1.
 
+31. …
+
 7
 
 916.443.106
@@ -522,15 +522,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-31. Entscheidung
-2005/64/EG
-
-Entscheidung 2005/64/EG der Kommission vom 26. Januar 2005 zur
-Umsetzung der Richtlinie 92/65/EWG des Rates hinsichtlich der
-Einfuhrbedingungen für Katzen, Hunde und Frettchen für zugelassene
-Einrichtungen, Institute oder Zentren, Fassung gemäss ABl. L 27 vom
-29.1.2005, S. 48.
 
 32. Entscheidung
 2005/290/EG
@@ -598,6 +589,14 @@ mit Sonderbedingungen für die Einfuhr von Fischereierzeugnissen aus
 den Vereinigten Staaten von Amerika, Fassung gemäss ABl. L 71
 vom 10.3.2006, S. 17.
 
+39. Richtlinie
+2006/88/EG
+
+Richtlinie 2006/88/EG des Rates vom 24. Oktober 2006 mit Gesundheits- und Hygienevorschriften für Tiere in Aquakultur und Aquakulturerzeugnisse und zur Verhütung und Bekämpfung bestimmter
+Wassertierkrankheiten, ABl. L 328 vom 24.11.2006, S. 14; zuletzt
+geändert durch Durchführungsrichtlinie 2014/22/EU, ABl. L 44 vom
+14.2.2014, S. 45.
+
 8
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
@@ -609,14 +608,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-39. Richtlinie
-2006/88/EG
-
-Richtlinie 2006/88/EG des Rates vom 24. Oktober 2006 mit Gesundheits- und Hygienevorschriften für Tiere in Aquakultur und Aquakulturerzeugnisse und zur Verhütung und Bekämpfung bestimmter
-Wassertierkrankheiten, ABl. L 328 vom 24.11.2006, S. 14; zuletzt
-geändert durch Durchführungsrichtlinie 2014/22/EU, ABl. L 44 vom
-14.2.2014, S. 45.
 
 41. Entscheidung
 2007/25/EG
@@ -668,8 +659,8 @@ Entscheidung 2007/777/EG der Kommission vom 29. November 2007
 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der
 Musterveterinärbescheinigungen für die Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den
 menschlichen Verzehr aus Drittländern sowie zur Aufhebung der Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49; zuletzt
-geändert durch Durchführungsbeschluss (EU) 2016/887, ABl. L 148
-vom 4.6.2016, S. 6.
+geändert durch Durchführungsbeschluss (EU) 2016/1781, ABl. L 272
+vom 7.10.2016, S. 88.
 
 46. Entscheidung
 2008/636/EG
@@ -680,6 +671,13 @@ Einfuhren von Eizellen und Embryonen von Schweinen zulassen,
 Fassung gemäss ABl. L 206 vom 2.8.2008, S. 32.
 
 47. …
+48. Entscheidung
+2008/698/EG
+
+Entscheidung 2008/698/EG der Kommission vom 8. August 2008
+über die vorübergehende Zulassung und die Einfuhr registrierter
+Pferde aus Südafrika in die Gemeinschaft, Fassung gemäss
+ABl. L 235 vom 2.9.2008, S. 16.
 
 9
 
@@ -691,14 +689,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-48. Entscheidung
-2008/698/EG
-
-Entscheidung 2008/698/EG der Kommission vom 8. August 2008
-über die vorübergehende Zulassung und die Einfuhr registrierter
-Pferde aus Südafrika in die Gemeinschaft, Fassung gemäss
-ABl. L 235 vom 2.9.2008, S. 16.
 
 49. Verordnung (EG)
 Nr. 798/2008
@@ -731,12 +721,13 @@ L 337 vom 16.12.2008, S. 94.
 52. Verordnung (EG)
 Nr. 1251/2008
 
-Verordnung (EG) Nr. 1251/2008 der Kommission vom 12. Dezember
-2008 zur Durchführung der Richtlinie 2006/88/EG des Rates hinsichtlich der Bedingungen und Bescheinigungsvorschriften für das Inverkehrbringen und die Einfuhr in die Gemeinschaft von Tieren in
-Aquakultur und Aquakulturerzeugnissen sowie zur Festlegung einer
-Liste von Überträgerarten, ABl. L 337 vom 16.12.2008, S. 41; zuletzt
-geändert durch Durchführungsverordnung (EU) Nr. 25/2014, ABl. L 9
-vom 14.1.2014, S. 5.
+Verordnung (EG) Nr. 1251/2008 der Kommission vom
+12. Dezember 2008 zur Durchführung der Richtlinie 2006/88/EG des
+Rates hinsichtlich der Bedingungen und Bescheinigungsvorschriften
+für das Inverkehrbringen und die Einfuhr in die Gemeinschaft von
+Tieren in Aquakultur und Aquakulturerzeugnissen sowie zur Festlegung einer Liste von Überträgerarten, ABl. L 337 vom 16.12.2008,
+S. 41; zuletzt geändert durch Durchführungsverordnung (EU)
+2016/1096, ABl. L 182 vom 7.7.2016, S. 28.
 
 53. Verordnung (EG)
 Nr. 1252/2008
@@ -835,7 +826,7 @@ menschlichen Verzehr in die Europäische Union, ABl. L 175 vom
 Beschluss 2010/381/EU der Kommission vom 8. Juli 2010 über
 Sofortmassnahmen für aus Indien eingeführte Sendungen mit zum
 menschlichen Verzehr bestimmten Aquakulturerzeugnissen,
-ABl. L 174 vom 9.7.2010, S. 51; zuletzt geändert durch Durchführungsbeschluss 2012/690/EU, ABl. L 308 vom 8.11.2012, S. 21.
+ABl. L 174 vom 9.7.2010, S. 51; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1774, ABl. L 271 vom 6.10.2016, S. 7.
 
 62. Beschluss
 2010/471/EU
@@ -958,8 +949,9 @@ Durchführungsbeschluss 2013/503/EU der Kommission vom
 11. Oktober 2013 zur Anerkennung von Teilen der Union als frei von
 Varroose bei Bienen und zur Festlegung zusätzlicher, für den Handel
 innerhalb der Union und für Einfuhren erforderlicher Garantien zum
-Schutz des varroosefreien Status dieser Gebiete, Fassung gemäss
-ABl. L 273 vom 15.10.2013, S. 38.
+Schutz des varroosefreien Status dieser Gebiete, ABl. L 273 vom
+15.10.2013, S. 38; zuletzt geändert durch Durchführungsbeschluss
+(EU) 2015/266, ABl. L 45 vom 19.2.2015, S. 16.
 
 73. Durchführungsbeschluss
 2013/519/EU
