@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "143.110"
 title: "Regolamento della legge di applicazione alla legislazione federale in materia di persone straniere"
 lang: "it"
-version: "2012-04-06"
-source: "https://www.lexfind.ch/tolv/101555/it"
+version: "2016-10-14"
+source: "https://www.lexfind.ch/tolv/101556/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19777"
 format: "pdf"
 ---
@@ -21,16 +21,16 @@ giugno 1998,
 decreta:
 TITOLO I
 Autorità competenti
-Sezione della popolazione
 2
-(art. 2)
+
+Sezione della popolazione (art. 2)
 3
 Art. 1
 Il Dipartimento delle istituzioni, Sezione della popolazione, è incaricato dell’esecuzione
 della legislazione federale e cantonale in materia di cittadini stranieri.
-Ufficio della migrazione
 4
-(art. 2, 3, 5 e 6)
+
+Ufficio della migrazione (art. 2, 3, 5 e 6)
 1La Sezione della popolazione, Ufficio della migrazione (in seguito: Ufficio), è
 Art. 2
 competente a:
@@ -57,7 +57,10 @@ rilascio del visto (OEV);
 o) preavvisare le osservazioni sui ricorsi inerenti la Legge federale sugli stranieri (LStr);
 p) assumere il segretariato della Commissione consultiva del mercato del lavoro;
 5
-q) emanare le necessarie direttive per le segnalazioni d’ufficio alle autorità.
+q) emanare le necessarie direttive per le segnalazioni d’ufficio alle autorità;
+r) eseguire l’esecuzione dell’espulsione penale (art. 66a, 66a bis CP e 49a, 49a bis CPM) ed
+6
+esaminare la sua effettiva attuazione.
 2Per gli accertamenti del caso, l’Ufficio si avvale in particolare della collaborazione della Polizia
 cantonale e dei Comuni.
 Polizia cantonale (art. 2)
@@ -65,7 +68,6 @@ Art. 3
 La Polizia cantonale è competente per:
 a) svolgere le perquisizioni personali e degli alloggi ai sensi della legislazione federale in materia
 di persone straniere;
-
 1
 
 Titolo modificato dal R 4.4.2012; in vigore dal 6.4.2012 - BU 2012, 137.
@@ -76,9 +78,9 @@ Art. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
 Nota marginale modificata dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
 5
 Cpv. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+6
+Lett. introdotta dal R 12.10.2016; in vigore dal 14.10.2016 - BU 2016, 420.
 2
-
-1
 
 b)
 c)
@@ -90,7 +92,7 @@ prostituzione UE-AELS;
 accompagnare in modo forzato lo straniero, su ordine dell’Ufficio, in caso di mancata
 collaborazione senza sufficiente giustificazione;
 confiscare e mettere al sicuro i documenti di viaggio ai sensi dell’art. 121 LStr.
-6
+7
 emanare le misure di allontanamento e respingimento ai sensi degli art. 64-64f LStr.
 TITOLO II
 Organi consultivi
@@ -100,7 +102,7 @@ Commissione consultiva del mercato del lavoro
 1La Commissione consultiva del mercato del lavoro è competente per preavvisare il
 Art. 4
 rilascio, il rinnovo, la modifica, il rifiuto di permessi di lavoro inoltrati da cittadini provenienti da
-7
+8
 Romania e Bulgaria (UE-2) come pure da cittadini extra UE/AELS.
 2Essa è composta da un massimo di 8 membri e rispettivi supplenti di cui 2 in rappresentanza
 dello Stato, 3 dei rappresentanti padronali e 3 dei sindacati.
@@ -133,34 +135,28 @@ Domande nominative
 1Le domande nominative concernenti le persone straniere che intendono esercitare
 Art. 8
 un’attività lucrativa sono presentate su moduli ufficiali al competente Servizio regionale degli
-8
+9
 stranieri.
 2È autorizzato ad iniziare la propria attività in attesa della decisione da parte dell’Ufficio ogni
 cittadino UE-AELS che chiede di esercitare un’attività lucrativa dipendente con assunzione di
 impiego in Svizzera o indipendente.
-Domande nominative di assunzione d’impiego
-9
-in Svizzera per cittadini UE-2
-1
-Art. 9
-I cittadini UE-2 che intendono esercitare un’attività lucrativa dipendente necessitano di
-10
-un permesso dal primo giorno di lavoro.
-6
+
+7
 
 Lett. introdotta dal R 4.4.2012; in vigore dal 6.4.2012 - BU 2012, 137.
 Cpv. modificato dal R 4.4.2012; in vigore dal 6.4.2012 - BU 2012, 137.
-8
-Cpv. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
 9
-Nota marginale modificata dal R 4.4.2012; in vigore dal 6.4.2012 - BU 2012, 137.
-7
+Cpv. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+8
 
-2
-
-2L’inizio
-
-dell’attività è subordinato all’intimazione della decisione inerente l’ottenimento del
+Domande nominative di assunzione d’impiego
+10
+in Svizzera per cittadini UE-2
+1I cittadini UE-2 che intendono esercitare un’attività lucrativa dipendente necessitano di
+Art. 9
+11
+un permesso dal primo giorno di lavoro.
+2L’inizio dell’attività è subordinato all’intimazione della decisione inerente l’ottenimento del
 permesso di lavoro o subordinatamente all’inizio previsto dal contratto di lavoro.
 Istanze preventive
 Art. 10
@@ -184,7 +180,7 @@ dipendenti.
 TITOLO V
 Notifiche
 Comuni (art. 3 e 5)
-11
+12
 Art. 13
 Gli uffici del controllo abitanti sono tenuti a notificare, entro 30 giorni, ai Servizi regionali
 degli stranieri:
@@ -205,6 +201,15 @@ L’Ufficio percepisce per la propria attività i rispettivi emolumenti massimi 
 dall’Ordinanza (OEmol-LStr).
 Capitolo secondo
 Norme comuni
+
+10
+
+Nota marginale modificata dal R 4.4.2012; in vigore dal 6.4.2012 - BU 2012, 137.
+Cpv. modificato dal R 4.4.2012; in vigore dal 6.4.2012 - BU 2012, 137.
+12
+Art. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+11
+
 Tassa di cancelleria (art. 8)
 Art. 15
 Per le spese ed i lavori di cancelleria (decisione di proroga di un termine di partenza,
@@ -214,14 +219,6 @@ a fr. 500.-- a copertura dei costi.
 Cumulo (art. 7 e 8)
 Art. 16
 Le tasse sono tra loro cumulabili.
-10
-11
-
-Cpv. modificato dal R 4.4.2012; in vigore dal 6.4.2012 - BU 2012, 137.
-Art. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
-
-3
-
 TITOLO VII
 Sanzioni
 Sanzioni (art. 12)
@@ -242,13 +239,11 @@ del 2 luglio 2002.
 Entrata in vigore
 Art. 19
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-12
+13
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2009, 288.
 
-12
+13
 
 Entrata in vigore: 26 giugno 2009 - BU 2009, 288.
-
-4
