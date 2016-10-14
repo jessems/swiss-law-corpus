@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161001-fr-pdf-a.pdf"
+version: "2016-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er octobre 2016)
+du 26 octobre 2011 (Etat le 15 octobre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la
@@ -8966,8 +8966,8 @@ Contingent tarifaire
 62
 
 Mise à jour selon le ch. I des O du 23 mai 2012 (RO 2012 3437), du 20 mai 2015
-(RO 2015 1759) et le ch. I de l’O de l’OFAG du 25 août 2016, en vigueur depuis le
-15 sept. 2016 (RO 2016 3069).
+(RO 2015 1759) et le ch. I de l’O de l’OFAG du 23 sept. 2016, en vigueur depuis le
+15 oct. 2016 (RO 2016 3243).
 Applicable à partir du 1er juil. 2012.
 
 O sur les importations agricoles
@@ -9263,8 +9263,9 @@ Désignation de la marchandise
 
 14
 
-Pommes de terre, y compris pommes de terre de semence et produits à base de pommes de terre, dont:
-Pommes de terre, pommes de terre de semence inclues
+Pommes de terre, y compris pommes de terre de
+semence et produits à base de pommes de terre, dont:
+Pommes de terre, pommes de terre de semence incluses
 Augmentation temporaire du contingent tarifaire pour
 les pommes de terre destinées à la transformation [2]
 Augmentation temporaire du contingent tarifaire pour
@@ -9299,6 +9300,7 @@ contingent tarifaire
 14.1.4
 14.1.5
 14.1.6
+14.1.7
 14.2
 
 Production agricole
@@ -9313,6 +9315,8 @@ Augmentation temporaire du contingent tarifaire pour
 les pommes de terre de semence [6]
 Augmentation temporaire du contingent tarifaire pour
 les pommes de terre destinées à la transformation [7]
+Augmentation temporaire du contingent tarifaire pour
+les pommes de terre destinées à la transformation [8]
 Produits à base de pommes de terre
 
 Contingent tarifaire
@@ -9322,6 +9326,7 @@ Contingent tarifaire
 8 500
 3 500
 10 000
+15 000
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9334,6 +9339,7 @@ L’importation à partir de zones franches conformément au règlement du
 [5] valable du 15 avril 2016 au 15 juin 2016
 [6] valable du 1er février 2016 au 31 décembre 2016
 [7] valable du 15 septembre 2016 au 31 décembre 2016
+[8] valable du 15 octobre 2016 au 31 décembre 2016
 
 8. Marché des légumes frais
 Numéro du
