@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161013/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161013-it-pdf-a.pdf"
+version: "2016-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 13 ottobre 2016)
+del 18 novembre 2015 (Stato 15 ottobre 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -61,6 +61,8 @@ per le uova da cova di animali di cui alla lettera c, una garanzia attestante
 che provengono da effettivi i cui animali:
 1. non sono stati vaccinati,
 2. sono stati vaccinati con un vaccino inattivato, oppure
+3. sono stati vaccinati almeno 30 giorni prima della produzione delle uova
+da cova se hanno ricevuto un vaccino vivo.
 
 RU 2015 5251
 1
@@ -69,12 +71,8 @@ RS 916.443.10
 1
 
 916.443.106
-3.
 
 Produzione agricola
-
-sono stati vaccinati almeno 30 giorni prima della produzione delle uova
-da cova se hanno ricevuto un vaccino vivo.
 
 2 Le garanzie sanitarie di cui al capoverso 1 lettere a e b sono riconosciute solo se
 
@@ -270,8 +268,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del 14 
 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 31 mar. 2016 (RU 2016
 1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016 (RU 2016 1661), del 21 giu.
 2016 (RU 2016 2261), del 30 giu. 2016 (RU 2016 2309), dell’11 lug. 2016 (RU 2016
-2557), dell’11 ago. 2016 (RU 2016 2911) e dell’11 ott. 2016, in vigore dal 13 ott. 2016
-(RU 2016 3437).
+2557), dell’11 ago. 2016 (RU 2016 2911), dell’11 ott. 2016 (RU 2016 3437) e del 13 ott.
+2016, in vigore dal 15 ott. 2016 (RU 2016 3441).
 
 4
 
@@ -991,8 +989,9 @@ di paesi terzi e territori dai quali gli Stati membri autorizzano
 l’introduzione nell’Unione di determinati prodotti di origine animale
 destinati al consumo umano e alla determinazione delle specifiche dei
 certificati, recante modifica del regolamento (CE) n. 2074/2005 e
-abrogazione della decisione 2003/812/CE GU L 126 del 14.5.2016,
-pag. 13.
+abrogazione della decisione 2003/812/CE, GU L 126 del 14.5.2016,
+pag. 13; modificato da ultimo dal regolamento di esecuzione (UE)
+2016/1793, GU L 274 del 11.10.2016, pag. 48.
 
 13
 
@@ -1027,8 +1026,8 @@ soltanto se rispondono ai requisiti definiti nell’articolo 1 della decisione
 
 14
 
-Aggiornato dal n. I dell’O dell’USAV dell’11 lug. 2016, in vigore dal 13 lug. 2016
-(RU 2016 2557).
+Aggiornato dai n. I delle O dell’USAV dell’11 lug. 2016 (RU 2016 2557) e del 13 ott.
+2016, in vigore dal 15 ott. 2016 (RU 2016 3441).
 Decisione 2004/558/CE della Commissione, del 15 luglio 2004, che stabilisce le modalità
 d’applicazione della direttiva 64/432/CEE del Consiglio per quanto riguarda le garanzie
 complementari per gli scambi intracomunitari di animali della specie bovina in relazione
@@ -1037,8 +1036,8 @@ decisione di esecuzione (UE) 2016/1101, GU L 182 del 7.7.2016, pag. 51.
 Decisione 2008/185/CE della Commissione, del 21 febbraio 2008, che stabilisce garanzie
 supplementari per la malattia di Aujeszky negli scambi intracomunitari di suini, e fissa i
 criteri relativi alle informazioni da fornire su tale malattia, GU L 59 del 4.3.2008, pag. 19;
-modificata da ultimo dalla decisione di esecuzione (UE) 2015/398, GU L 66
-dell’11.3.2015, pag. 16.
+modificata da ultimo dalla decisione di esecuzione (UE) 2016/1782, GU L 272 del
+7.10.2016, pag. 90.
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI

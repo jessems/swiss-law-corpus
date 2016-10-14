@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161013/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161013-fr-pdf-a.pdf"
+version: "2016-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 13 octobre 2016)
+du 18 novembre 2015 (Etat le 15 octobre 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -260,8 +260,8 @@ Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), d
 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 31 mars 2016
 (RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661), du
 21 juin 2016 (RO 2016 2261), du 30 juin 2016 (RO 2016 2309), du 11 juil. 2016
-(RO 2016 2557), du 11 août 2016 (RO 2016 2911) et du 11 oct. 2016, en vigueur depuis
-le 13 oct. 2016 (RO 2016 3437).
+(RO 2016 2557), du 11 août 2016 (RO 2016 2911), du 11 oct. 2016 (RO 2016 3437) et du
+13 oct. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3441).
 
 4
 
@@ -1042,8 +1042,8 @@ Acte législatif de l’UE
 Titre et date de publication du texte législatif et de l’acte modificateur
 
 82. Règlement
-d’exécution
-(UE) 2016/759
+d’exécution (UE)
+2016/759
 
 Règlement d’exécution (UE) 2016/759 de la Commission du
 28 avril 2016 établissant les listes des pays tiers, parties de pays tiers
@@ -1051,8 +1051,9 @@ et territoires en provenance desquels les États membres doivent
 autoriser l’introduction dans l’Union de certains produits d’origine
 animale destinés à la consommation humaine, fixant les exigences en
 matière de certification, modifiant le règlement (CE) no 2074/2005 et
-abrogeant la décision 2003/812/CE, version du JO L 126 du
-14.5.2016, p. 13.
+abrogeant la décision 2003/812/CE, JO L 126 du 14.5.2016, p. 13;
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 2016/1793, JO L 274 du 11.10.2016, p 48.
 
 14
 
@@ -1085,8 +1086,8 @@ Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. b, 
 
 7
 
-Mise à jour selon le ch. I de l’O de l’OSAV du 11 juil. 2016, en vigueur depuis le
-13 juil. 2016 (RO 2016 2557).
+Mise à jour selon le ch. I de l’O de l’OSAV du 11 juil. 2016 (RO 2016 2557) et du
+13 oct. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3441).
 Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive
 64/432/CEE du Conseil en ce qui concerne des garanties additionnelles pour les échanges
 intracommunautaires de bovins en rapport avec la rhinotrachéite infectieuse bovine et
@@ -1096,8 +1097,8 @@ no 2016/1101, JO L 182 du 7.7.2016, p. 51.
 Décision 2008/185/CE de la Commission du 21 février 2008 établissant des garanties
 supplémentaires concernant la maladie d’Aujeszky pour les porcs destinés aux échanges
 intracommunautaires et fixant les critères relatifs aux renseignements à fournir sur cette
-maladie, JO L 59 du 4.3.2008, p. 19 ; modifiée en dernier lieu par la décision d’exécution
-(UE) no 2015/398, JO L 66 du 11.3.2015, p. 16.
+maladie, JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la décision d’exécution
+(UE) no 2016/1782, JO L 272 du 7.10.2016, p. 90.
 
 15
 
