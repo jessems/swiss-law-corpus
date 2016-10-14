@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-10-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161013/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161013-de-pdf-a.pdf"
+version: "2016-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 13. Oktober 2016)
+vom 18. November 2015 (Stand am 15. Oktober 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -250,8 +250,9 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 31. März 2016
 (AS 2016 1047), vom 21. April 2016 (AS 2016 1203), vom 27. Mai 2016
 (AS 2016 1661), vom 21. Juni 2016 (AS 2016 2261), vom 30. Juni 2016 (AS 2016 2309),
-vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911) und vom
-11. Okt. 2016, in Kraft seit 13. Okt. 2016 (AS 2016 3437).
+vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911), vom
+11. Okt. 2016 (AS 2016 3437) und vom 13. Okt. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3441).
 
 4
 
@@ -299,7 +300,7 @@ Entscheidung 93/196/EWG der Kommission vom 5. Februar 1993
 über die tierseuchenrechtlichen Bedingungen und die Beurkundung
 für die Einfuhr von Schlachtequiden, ABl. L 86 vom 6.4.1993, S. 7;
 zuletzt geändert durch Durchführungsbeschluss (EU) 2015/1009,
-ABl. L 161 vom 26.6.2015, S. 2.
+ABl. L 161 vom 26.6.2015, S. 22.
 
 9.
 
@@ -1027,9 +1028,11 @@ Publikationsdaten
 
 Durchführungsverordnung (EU) 2016/759 der Kommission vom
 28. April 2016 zur Erstellung der Listen der Drittländer, Teile von
-Drittländern und Gebiete, aus denen die Mitgliedstaaten die Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den menschlichen Verzehr in die Union zulassen, zur Festlegung der Bescheinigungsanforderungen, zur Änderung der Verordnung (EG)
+Drittländern und Gebiete, aus denen die Mitgliedstaaten die Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den
+mensch¬lichen Verzehr in die Union zulassen, zur Festlegung der
+Bescheinigungsanforderungen, zur Änderung der Verordnung (EG)
 Nr. 2074/2005 und zur Aufhebung der Entscheidung 2003/812/EG,
-Fassung gemäss ABl. L 126 vom 14.5.2016, S. 13.
+ABl. L 126 vom 14.5.2016, S. 13; zuletzt geändert durch Durchführungsverordnung (EU) 2016/1793, ABl. L 274 vom 11.10.2016, S. 48.
 
 14
 
@@ -1062,8 +1065,8 @@ erfüllt sind.
 
 7
 
-Bereinigt gemäss Ziff. I der V des BLV vom 11. Juli 2016, in Kraft seit 13. Juli 2016
-(AS 2016 2557).
+Bereinigt gemäss Ziff. I der V des BLV vom 11. Juli 2016 (AS 2016 2557) und vom
+13. Okt. 2016, in Kraft seit 15. Okt. 2016 (AS 2016 3441).
 Entscheidung 2004/558/EG der Kommission vom 15. Juli 2004 zur Umsetzung der
 Richtlinie 64/432/EWG des Rates hinsichtlich ergänzender Garantien im innergemeinschaftlichen Handel mit Rindern in Bezug auf die infektiöse bovine Rhinotracheitis und
 der Genehmigung der von einigen Mitgliedstaaten vorgelegten Tilgungsprogramme,
@@ -1072,7 +1075,7 @@ ABl. L 249 vom 23.7.2004, S. 20; zuletzt geändert durch Durchführungsbeschluss
 Entscheidung 2008/185/EG der Kommission vom 21. Februar 2008 zur Festlegung
 zusätzlicher Garantien für den innergemeinschaftlichen Handel mit Schweinen hinsichtlich der Aujeszky-Krankheit und der Kriterien für die Informationsübermittlung,
 ABl. L 59 vom 4.3.2008, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/398, ABl. L 66 vom 11.3.2015, S. 16.
+2016/1782, ABl. L 272 vom 7.10.2016, S. 90.
 
 15
 
