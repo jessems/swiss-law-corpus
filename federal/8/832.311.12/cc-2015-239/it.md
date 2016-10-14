@@ -4,8 +4,8 @@ sr: "832.311.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/239"
 title: "Ordinanza del 15 aprile 2015 sulla sicurezza dei lavoratori nei lavori in condizioni di sovrappressione"
 lang: "it"
-version: "2016-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160414-it-pdf-a.pdf"
+version: "2016-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20161015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20161015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ in condizioni di sovrappressione
 
 832.311.12
 
-del 15 aprile 2015 (Stato 14 aprile 2016)
+del 15 aprile 2015 (Stato 15 ottobre 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 83 capoverso 1 della legge federale del 20 marzo 19811
@@ -346,6 +346,8 @@ ultimi possano adempiere tempestivamente il proprio compito.
 4 I tecnici devono aver concluso una formazione specifica al proprio compito esterna
 
 o interna all’azienda. La formazione deve essere documentata in forma scritta.
+5 I compiti dei tecnici possono essere svolti anche dal direttore.5
+
 Art. 13
 
 Statuto del direttore e dei tecnici nei confronti dell’azienda
@@ -377,6 +379,17 @@ Art. 15
 Condizioni per l’esecuzione dei lavori
 
 Finché i lavoratori operano in condizioni di sovrappressione, devono essere rispettate le seguenti condizioni:
+
+5
+
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016 (RU 2016 3239).
+
+5
+
+832.311.12
+
+Assicurazione contro le malattie e gli infortuni
+
 a.
 
 il direttore e i tecnici devono essere presenti sul cantiere o sul luogo
@@ -386,11 +399,17 @@ b.
 
 i medici del lavoro devono essere sempre raggiungibili attraverso la rete di
 comunicazione vocale.
-5
 
-832.311.12
+Art. 15a6
 
-Assicurazione contro le malattie e gli infortuni
+Disposizioni particolari per gli interventi in immersione dei
+lavoratori subacquei della polizia e di salvataggio
+
+Un capo intervento, presente in loco, si assume la responsabilità durante gli interventi in immersione forensi, di salvataggio, di ricerca e di recupero, segnatamente
+dinamici, svolti dai lavoratori subacquei della polizia e di salvataggio, nonché durante la rispettiva formazione di base in immersione subacquea, la formazione continua
+e le immersioni di allenamento dei lavoratori subacquei della polizia e di salvataggio. In difetto d’altra disposizione, durante la preparazione e lo svolgimento di simili
+interventi in immersione il capo intervento è considerato direttore e tecnico. Egli può
+anche fare parte della squadra dei lavoratori subacquei.
 
 Sezione 4: Requisiti del personale e formazione
 Art. 16
@@ -419,7 +438,7 @@ sono formate per i lavori in condizioni di sovrappressione.
 
 2 Quale prova della conformità al requisito di cui al capoverso 1 lettera b sono
 
-richieste una visita d’entrata secondo l’articolo 72 OPI5 nonché le visite di controllo
+richieste una visita d’entrata secondo l’articolo 72 OPI7 nonché le visite di controllo
 secondo l’articolo 73 OPI.
 3 Se vi sono riserve sullo stato di salute di una persona, il medico del lavoro che l’ha
 
@@ -428,6 +447,18 @@ visitata stabilisce a quali condizioni essa può eseguire determinati lavori in 
 
 che rappresentano un pericolo per loro stessi durante i lavori in condizioni di sovrappressione. In caso di eventi medici quali infortuni, operazioni e gravi malattie
 deve essere informato e, se necessario, consultato il medico del lavoro.
+6
+7
+
+6
+
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016 (RU 2016 3239).
+RS 832.30
+
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
+
+832.311.12
+
 5 Le persone di oltre 50 anni possono lavorare in condizioni di sovrappressione
 
 soltanto per il 50 per cento del tempo di permanenza di norma ammesso. Esse possono svolgere soltanto lavori di vigilanza oppure lavori fisici leggeri. La Suva può
@@ -445,11 +476,6 @@ scritta.
 2 La formazione deve essere incentrata sui lavori in condizioni di sovrappressione e
 
 comprendere almeno i temi seguenti:
-
-5
-
-6
-
 a.
 
 influssi dei lavori in condizioni di sovrappressione sul corpo umano e ripercussioni per la salute;
@@ -458,13 +484,7 @@ b.
 
 pericoli particolari dei lavori previsti e appropriata gestione di tali pericoli;
 
-RS 832.30
-
-Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
-
 c.
-
-832.311.12
 
 basi giuridiche nell’ambito della sicurezza del lavoro e della protezione della
 salute.
@@ -506,6 +526,12 @@ forma scritta.
 
 metodi di lavoro, il contesto o gli impianti sul luogo di lavoro.
 
+7
+
+832.311.12
+
+Assicurazione contro le malattie e gli infortuni
+
 Sezione 5: Assistenza medica e camera di decompressione
 Art. 20
 
@@ -533,12 +559,7 @@ a.
 durante i lavori di costruzione in aria compressa: se la pressione di lavoro è
 uguale o superiore a 0,7 bar;
 
-7
-
-832.311.12
 b.
-
-Assicurazione contro le malattie e gli infortuni
 
 durante i lavori in immersione: se a causa dei previsti tempi di esposizione
 sono necessarie decompressioni di oltre 15 minuti.
@@ -571,6 +592,23 @@ grado di preparare e manovrare la camera di decompressione in base alle istruzio
 del medico del lavoro. Il tecnico deve essere presente durante la decompressione.
 4 Il medico del lavoro deve essere raggiungibile in tempi ragionevoli.
 
+8
+
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
+
+Art. 22a8
+
+832.311.12
+
+Garanzia delle prime cure mediche durante gli interventi in
+immersione dei lavoratori subacquei della polizia e di salvataggio
+
+Le prime cure mediche durante gli interventi in immersione dei lavoratori subacquei
+della polizia e di salvataggio devono essere garantite dalla disponibilità in loco di
+una camera di decompressione secondo l’articolo 21 o da un piano di salvataggio
+equivalente, segnatamente ossigenoterapia normobarica in loco e trasporto in un
+centro medico specializzato nella malattia da decompressione.
+
 Sezione 6: Documentazioni
 Art. 23
 
@@ -580,9 +618,6 @@ Documentazione degli impieghi
 
 ratore. Per ogni impiego in condizioni di sovrappressione, la documentazione deve
 contenere i seguenti dati:
-
-8
-
 a.
 
 nome e funzione del lavoratore;
@@ -619,11 +654,7 @@ i.
 
 regole di decompressione utilizzate;
 
-Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
-
 j.
-
-832.311.12
 
 eventi particolari dal punto di vista della salute.
 
@@ -639,7 +670,7 @@ il medico del lavoro;
 
 c.
 
-gli organi esecutivi della legge del 13 marzo 19646 sul lavoro;
+gli organi esecutivi della legge del 13 marzo 19649 sul lavoro;
 
 d.
 
@@ -647,7 +678,18 @@ la Suva.
 
 3 Il datore di lavoro deve conservare la documentazione per almeno dieci anni.
 
+8
+9
+
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016 (RU 2016 3239).
+RS 822.11
+
+9
+
+832.311.12
 Art. 24
+
+Assicurazione contro le malattie e gli infortuni
 
 Fascicolo sanitario
 
@@ -658,7 +700,7 @@ un fascicolo sanitario.
 
 a.
 
-gli esiti delle visite mediche di cui agli articoli 72–74 OPI7;
+gli esiti delle visite mediche di cui agli articoli 72–74 OPI10;
 
 b.
 
@@ -694,18 +736,6 @@ Documento personale
 1 Per i lavori di costruzione in aria compressa e per i lavori in immersione per i quali
 
 sono necessarie decompressioni superiori a 15 minuti in ragione dei previsti tempi di
-6
-7
-
-RS 822.11
-RS 832.30
-
-9
-
-832.311.12
-
-Assicurazione contro le malattie e gli infortuni
-
 esposizione, il lavoratore è tenuto a portare su di sé al di fuori del luogo di lavoro,
 fino a sette giorni dopo l’ultima esposizione in condizioni di sovrappressione, un
 documento personale.
@@ -713,6 +743,16 @@ documento personale.
 
 sovrappressione e come contattare i servizi di soccorso e il medico del lavoro in caso
 di emergenza.
+
+10
+
+10
+
+RS 832.30
+
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
+
+832.311.12
 
 Capitolo 3:
 Disposizioni speciali concernenti i lavori di costruzione in aria
@@ -771,13 +811,8 @@ Collegamento vocale
 
 collegamento vocale fra le persone seguenti:
 a.
-10
 
 il direttore;
-
-Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
-
-832.311.12
 
 b.
 
@@ -799,6 +834,12 @@ i servizi di soccorso.
 2 Se vi sono più camere di lavoro o camere di equilibrio per persone, esse devono
 
 essere integrate nella rete di comunicazione.
+11
+
+832.311.12
+
+Assicurazione contro le malattie e gli infortuni
+
 3 Tra i comparti della camera di equilibrio e il campanaro deve essere installato un
 
 collegamento vocale supplementare indipendente dalla rete di comunicazione.
@@ -849,12 +890,7 @@ di lavoro da cui si manovrano la camera di equilibrio per persone e la camera di
 2 L’alimentazione di energia deve rispettare le norme riconosciute in materia di
 installazioni elettriche nei cantieri e negli spazi angusti.
 
-11
-
-832.311.12
 Art. 33
-
-Assicurazione contro le malattie e gli infortuni
 
 Verificarsi dell’emergenza
 
@@ -864,7 +900,14 @@ di lavoro, il campanaro e il direttore.
 2 Le persone nella camera di lavoro devono ritirarsi nella camera di equilibrio per
 
 persone. Devono essere attuate le misure stabilite nel piano d’emergenza e di soccorso di cui all’articolo 7.
+
+12
+
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
+
 Art. 34
+
+832.311.12
 
 Rifornimento di aria respirabile
 
@@ -913,13 +956,7 @@ Art. 36
 Camere di equilibrio per il materiale
 
 Le camere di equilibrio per il materiale non devono essere utilizzate per la compressione e decompressione delle persone.
-12
-
-Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
-
 Art. 37
-
-832.311.12
 
 Campanaro
 
@@ -927,6 +964,13 @@ Campanaro
 
 per ogni camera di equilibrio per persone è di guardia almeno un campanaro; egli
 deve istruirle sulla compressione e decompressione e sorvegliarle ininterrottamente.
+
+13
+
+832.311.12
+
+Assicurazione contro le malattie e gli infortuni
+
 2 Il campanaro provvede affinché nella camera di lavoro non vi siano persone in
 numero superiore rispetto al numero di posti liberi a disposizione nella camera di
 equilibrio.
@@ -982,17 +1026,17 @@ su 7. Dopo l’ultima esposizione deve seguire un tempo di non esposizione di 48
 
 devono essere concordati con il medico del lavoro e tengono conto dello stato attuale
 di salute del lavoratore.
-13
-
-832.311.12
-
-Assicurazione contro le malattie e gli infortuni
-
 4 Il tempo di permanenza in aria compressa inizia con l’aumento della pressione e
 
 termina con il raggiungimento della pressione atmosferica ambiente nella camera di
 equilibrio per persone.
 5 Per turno di lavoro sono consentite al massimo tre compressioni e decompressioni.
+
+14
+
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
+
+832.311.12
 
 Sezione 5: Impiego e numero minimo di tecnici
 Art. 41
@@ -1022,7 +1066,7 @@ tale da resisterle senza danni.
 3 Le cariche esplosive possono essere preparate e fatte brillare soltanto da persone
 
 titolari di un permesso d’uso secondo l’articolo 14 capoverso 1 della legge del
-25 marzo 19778 sugli esplosivi o sotto la loro sorveglianza.
+25 marzo 197711 sugli esplosivi o sotto la loro sorveglianza.
 4 Prima di ciascun brillamento le persone presenti nella camera di lavoro sono tenute
 a recarsi almeno nella camera di equilibrio per persone e a chiudere la porta sul lato
 della camera di lavoro.
@@ -1030,11 +1074,6 @@ della camera di lavoro.
 
 il brillamento l’accesso alla camera di lavoro è nuovamente consentito
 soltanto se:
-
-8
-
-14
-
 a.
 
 il corretto funzionamento dell’impianto di ventilazione è stato verificato;
@@ -1043,13 +1082,7 @@ b.
 
 i gas provocati dall’esplosione si sono dissipati o sufficientemente diradati.
 
-RS 941.41
-
-Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
-
 Art. 43
-
-832.311.12
 
 Altri lavori con pericoli particolari
 
@@ -1059,6 +1092,16 @@ taglio alla fiamma e di molatura devono essere utilizzati sostanze, prodotti e a
 2 I lavori possono essere eseguiti soltanto da persone adeguatamente formate al
 
 riguardo.
+11
+
+RS 941.41
+
+15
+
+832.311.12
+
+Assicurazione contro le malattie e gli infortuni
+
 3 Prima dell’inizio dei lavori occorre ottenere l’autorizzazione scritta del direttore e
 
 adottare tutte le misure di sicurezza necessarie per un’esecuzione sicura dei lavori.
@@ -1078,10 +1121,11 @@ Art. 44
 
 Condizioni di lavoro locali connesse con rischi maggiori
 
-1 Prima dell’inizio dei lavori in immersione, il datore di lavoro è tenuto a informarsi
+1 Prima dell’inizio dei lavori o dell’intervento in immersione, il datore di lavoro o il
 
-sulle condizioni di lavoro locali che possono presentare rischi maggiori riguardanti i
-seguenti punti:
+capo intervento dei lavoratori subacquei della polizia e di salvataggio è tenuto a
+informarsi sulle condizioni di lavoro locali che possono presentare rischi maggiori
+riguardanti i seguenti punti:12
 a.
 
 qualità dell’acqua, segnatamente l’inquinamento e la contaminazione radioattiva;
@@ -1113,40 +1157,51 @@ g.
 
 presenza di navigazione e di vie navigabili.
 
-2 Il datore di lavoro stabilisce quali tecnici impiegare nell’esecuzione dei lavori. Egli
+2 Il datore di lavoro o il capo intervento dei lavoratori subacquei della polizia e di
 
-è tenuto ad adottare le pertinenti misure di sicurezza.
+salvataggio stabilisce quali tecnici impiegare nell’esecuzione dei lavori. Egli è
+tenuto ad adottare le pertinenti misure di sicurezza.13
 3 I lavoratori subacquei devono essere informati in modo adeguato sulle condizioni
 
 di lavoro locali connesse con rischi maggiori e sulle misure di sicurezza adottate.
 
-15
+12
+13
 
-832.311.12
+16
+
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016
+(RU 2016 3239).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016
+(RU 2016 3239).
+
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
+
 Art. 45
 
-Assicurazione contro le malattie e gli infortuni
+832.311.12
 
 Lavori sulle acque o lungo le acque
 
 1 Se durante i lavori sulle acque o lungo le acque sussiste il pericolo di annegamento,
 
 devono essere messi a disposizione equipaggiamenti di protezione e di salvataggio
-quali giubbotti di salvataggio, collari di salvataggio, salvagenti, funi, cime e ganci.
-Essi devono poter essere utilizzati in qualsiasi momento conformemente alla loro
-destinazione.
+appropriati quali giubbotti o collari di salvataggio, salvagenti, cordame, cime e
+ganci. Essi devono poter essere utilizzati in qualsiasi momento conformemente alla
+loro destinazione.14
 2 Devono inoltre essere a disposizione una o più imbarcazioni di salvataggio a
 
 motore. Esse devono poter essere utilizzate indipendentemente dai lavori in immersione in corso. Non è necessario disporre di imbarcazioni di salvataggio a motore se
 il salvataggio è garantito da un luogo in superficie, segnatamente dalla riva, da
-pontoni, zattere, piattaforme o pontili, oppure dall’aria per mezzo di elicotteri.
+pontoni, zattere, piattaforme, pontili, dall’aria per mezzo di elicotteri oppure
+dall’acqua da una squadra di lavoratori subacquei o da un lavoratore subacqueo.15
 3 Devono essere adottate misure appropriate per proteggere i lavoratori subacquei da
 
 ferite causate dai propulsori delle imbarcazioni di salvataggio, come le eliche.
 4 Devono essere adottate misure per prevenire le cadute in acqua.
 5 Ciascun luogo d’immersione deve essere segnalato conformemente all’articolo 32
 
-dell’ordinanza dell’8 novembre 19789 sulla navigazione interna. Per le acque navigabili il datore di lavoro deve accordarsi con le autorità competenti e le imprese di
+dell’ordinanza dell’8 novembre 197816 sulla navigazione interna. Per le acque navigabili il datore di lavoro deve accordarsi con le autorità competenti e le imprese di
 navigazione interessate.
 Art. 46
 
@@ -1167,34 +1222,57 @@ Rifornimento di aria respirabile, gas respirabile o ossigeno
 
 1 I lavoratori subacquei devono essere riforniti in modo corretto di aria respirabile o
 
-gas respirabile per tutto il tempo che si trovano in acqua (sistema di rifornimento
-primario).
+gas respirabile per tutto il tempo che si trovano in acqua.17
 2 Il sistema di rifornimento primario deve garantire la respirazione del lavoratore
 
 subacqueo anche in caso di perdita di coscienza.
 3 In caso di guasto del sistema di rifornimento primario deve essere immediatamente
 
 disponibile un sistema di rifornimento secondario che consenta la risalita in superficie in condizioni di sicurezza.
+
+14
+15
+16
+17
+
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016
+(RU 2016 3239).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016
+(RU 2016 3239).
+RS 747.201.1
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016
+(RU 2016 3239).
+
+17
+
+832.311.12
+
+Assicurazione contro le malattie e gli infortuni
+
 4I
 
 gas respirabili possono essere utilizzati soltanto se la loro composizione e
 l’ambito d’impiego previsto corrispondono alle norme riconosciute per la sicurezza
 nei lavori in condizioni di sovrappressione di cui all’articolo 3.
 
-9
-
-16
-
-RS 747.201.1
-
-Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
-
-832.311.12
-
 5 Se è necessaria una decompressione con ossigeno, le attrezzature subacquee devo-
 
 no essere idonee alla decompressione a ossigeno e una scorta sufficiente di ossigeno
 deve essere disponibile sul luogo dell’immersione.
+6 È possibile rinunciare alla maschera coprente l’intero viso durante gli interventi in
+
+immersione forensi, di salvataggio, di ricerca e di recupero, segnatamente dinamici,
+svolti dai lavoratori subacquei della polizia e di salvataggio, nonché durante la
+rispettiva formazione di base in immersione subacquea, la formazione continua e le
+immersioni di allenamento dei lavoratori subacquei della polizia e di salvataggio, se
+è necessario segnatamente in ragione delle correnti, della topografia subacquea, di
+ostacoli in acqua e per la penetrazione in oggetti da recuperare. In tali casi, vanno
+rispettati gli standard internazionali delle organizzazioni riconosciute per la formazione in immersione subacquea.18
+7 Nel quadro della loro attività di formazione professionale, gli istruttori subacquei
+
+possono immergersi senza maschera coprente l’intero viso. Vanno rispettati gli
+standard internazionali delle organizzazioni riconosciute per la formazione in
+immersione subacquea.19
 Art. 48
 
 Preparazione dei lavoratori subacquei
@@ -1224,8 +1302,16 @@ Collegamento vocale e sorveglianza
 
 collegamento vocale fra le persone seguenti:
 a.
+18
+19
+
+18
 
 il segnalatore;
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016 (RU 2016 3239).
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016 (RU 2016 3239).
+
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
 
 b.
 
@@ -1239,49 +1325,42 @@ d.
 
 i servizi di soccorso.
 
-2 ...10
+832.311.12
+
+2 ...20
 3 A partire da una profondità di immersione di dieci metri, i parametri di immersione
 
 quali la profondità di immersione, la durata di immersione e i tempi di decompressione devono poter essere sorvegliati.
-Art. 51
+Art. 5121
 
-Braca e manichetta di rifornimento
+Cima guida e manichetta di rifornimento
 
-1 Il lavoratore subacqueo deve essere collegato alla superficie per mezzo di una
+1 Il lavoratore subacqueo deve essere collegato alla superficie per mezzo di una cima
 
-braca o una manichetta di rifornimento.
-2 La braca e la manichetta di rifornimento devono essere atte a garantire un impiego
+guida o una manichetta di rifornimento.
+2 La cima guida e la manichetta di rifornimento devono essere atte a garantire un
 
-sicuro del lavoratore subacqueo in acqua e un recupero in sicurezza del lavoratore
-subacqueo che ha perso conoscenza.
-10
-
-Entra in vigore il 1° gen. 2018.
-
-17
-
-832.311.12
-
-Assicurazione contro le malattie e gli infortuni
-
-3 Si può rinunciare alla braca nel caso in cui:
+impiego sicuro del lavoratore subacqueo in acqua nonché il ritrovamento e il recupero in sicurezza di un lavoratore subacqueo disperso o inabile all’azione.
+3 Si può rinunciare alla cima guida se:
 
 a.
 
 almeno due lavoratori subacquei con attrezzatura subacquea autonoma si
-immergono contemporaneamente per un intervento di salvataggio;
+immergono contemporaneamente, collaborano come gruppo e mantengono il
+contatto visivo o dispongono di un altro sistema affidabile per ritrovarsi;
 
 b.
-
-almeno due lavoratori subacquei si immergono contemporaneamente, collaborano come gruppo e mantengono il contatto visivo o dispongono di un
-altro sistema affidabile per ritrovarsi;
-
-c.
 
 un lavoratore subacqueo si immerge da solo, la profondità di immersione è
 inferiore a dieci metri, la sua posizione può essere constatata in qualsiasi
 momento dalla superficie ed è assicurato un recupero tempestivo dalla
-superficie.
+superficie;
+
+c.
+
+essa comprometterebbe la sicurezza del lavoratore subacqueo, segnatamente
+in corsi d’acqua, in impianti tecnici, durante la penetrazione in un oggetto da
+recuperare o in ragione della topografia subacquea.
 
 Sezione 2: Valori limite
 Art. 52
@@ -1297,11 +1376,21 @@ sa dipende dalle norme riconosciute per la sicurezza nei lavori in condizioni di
 sovrappressione di cui all’articolo 3. In ogni caso le seguenti pressioni parziali non
 devono essere superate:
 a.
+20
+21
 
 per l’ossigeno: 1,4 bar per lavori in condizioni di sovrappressione e 1,6 bar
 per la decompressione;
+Entra in vigore il 1° gen. 2018.
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016
+(RU 2016 3239).
 
+19
+
+832.311.12
 b.
+
+Assicurazione contro le malattie e gli infortuni
 
 per l’azoto: 4 bar.
 
@@ -1318,6 +1407,12 @@ b.
 
 dalla profondità di immersione stabilita dal medico del lavoro dopo valutazione medica dell’idoneità.
 
+4 Per gli istruttori subacquei e i lavoratori subacquei della polizia e di salvataggio
+
+adeguatamente formati che svolgono regolarmente interventi in immersione, in caso
+di impiego di aria respirabile proveniente dall’atmosfera la profondità di immersione
+massima ammessa è di 50 metri e in caso di impiego di gas respirabile la pressione
+parziale massima ammessa per l’azoto è di 5,0 bar.22
 Art. 53
 
 Durata di immersione e tempo di non esposizione
@@ -1330,13 +1425,6 @@ le 6 ore nell’arco di 24 ore. Dopo un turno di lavoro di 8 ore con una o più 
 
 immersioni per più di 5 giorni su 7. Se le immersioni sono effettuate per 5 giorni
 consecutivi, deve essere rispettato un tempo di non esposizione di 48 ore.
-
-18
-
-Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
-
-832.311.12
-
 3 La durata di immersione giornaliera e il tempo di non esposizione devono essere
 
 concordati con il medico del lavoro. In singoli casi, il medico del lavoro può ridurre
@@ -1363,10 +1451,18 @@ Numero minimo di tecnici
 
 luogo dell’immersione devono essere presenti almeno le seguenti persone:
 a.
+22
+
+20
 
 due lavoratori subacquei in acqua che collaborano;
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016 (RU 2016 3239).
+
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
 
 b.
+
+832.311.12
 
 due persone in superficie che sorvegliano costantemente i lavoratori subacquei e ne assicurano il salvataggio.
 
@@ -1403,12 +1499,6 @@ a un intervento in immersione.
 
 tramite manichetta che non presentano rischi maggiori secondo l’articolo 44 capoverso 1 lettere a–f né pericoli particolari secondo l’articolo 58, e avvengono a profondità di immersione inferiori a dieci metri, sul luogo dell’immersione devono
 essere presenti almeno le seguenti persone:
-19
-
-832.311.12
-
-Assicurazione contro le malattie e gli infortuni
-
 a.
 
 un lavoratore subacqueo in acqua;
@@ -1416,6 +1506,12 @@ un lavoratore subacqueo in acqua;
 b.
 
 una persona in superficie che sorveglia costantemente il lavoratore subacqueo e ne assicura il salvataggio.
+
+5 Durante gli interventi in immersione forensi, di salvataggio, di ricerca e di recu-
+
+pero, segnatamente dinamici, svolti dai lavoratori subacquei della polizia e di salvataggio, nonché durante la rispettiva formazione di base in immersione subacquea, la
+formazione continua e le immersioni di allenamento dei lavoratori subacquei della
+polizia e di salvataggio, e durante l’attività di formazione professionale degli istruttori subacquei, la squadra è composta di almeno due lavoratori subacquei.23
 
 Sezione 4: Lavori subacquei con pericoli particolari
 Art. 56
@@ -1425,14 +1521,23 @@ Lavori meccanici
 I lavori meccanici quali i lavori di sollevamento, di perforazione, di dragaggio e di
 aspirazione possono essere eseguiti soltanto quando nella zona pericolosa non è più
 presente alcun lavoratore subacqueo.
+23
+
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 15 ott. 2016 (RU 2016 3239).
+
+21
+
+832.311.12
 Art. 57
+
+Assicurazione contro le malattie e gli infortuni
 
 Brillamenti
 
 1 Le cariche esplosive possono essere preparate e fatte brillare soltanto da persone
 
 titolari di un permesso d’uso secondo l’articolo 14 capoverso 1 della legge del
-25 marzo 197711 sugli esplosivi o sotto la loro sorveglianza.
+25 marzo 197724 sugli esplosivi o sotto la loro sorveglianza.
 2 Prima di ciascun brillamento il lavoratore subacqueo deve uscire completamente
 
 dall’acqua. Il titolare del permesso d’uso deve accertarsi che il lavoratore subacqueo
@@ -1458,74 +1563,42 @@ gas ossidrogeno esplosivo.
 
 per i lavori di saldatura sott’acqua.
 
-11
-
-20
-
-RS 941.41
-
-Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
-
-832.311.12
-
 Capitolo 5: Disposizioni finali
 Art. 59
 
 Esecuzione
 
 L’esecuzione della presente ordinanza è retta dalle disposizioni di esecuzione della
-LAINF e in particolare dell’OPI12.
+LAINF e in particolare dell’OPI25.
 Art. 60
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 20 gennaio 196113 concernente le misure tecniche di prevenzione
+L’ordinanza del 20 gennaio 196126 concernente le misure tecniche di prevenzione
 degli infortuni e delle malattie professionali nei lavori in aria compressa è abrogata.
 Art. 61
 
 Modifica di un altro atto normativo
 
-...14
-Art. 61a15
+...27
 
-Disposizioni transitorie
+24
+25
+26
+27
 
-Fino al loro adeguamento le seguenti disposizioni non sono applicabili ai lavoratori
-subacquei della polizia e di salvataggio nel quadro dei loro interventi professionali
-conformemente alla loro destinazione come anche agli istruttori subacquei nel
-quadro della loro attività di formazione professionale:
-a.
+22
 
-art. 12 (compiti dei tecnici);
+RS 941.41
+RS 832.30
+[RU 1961 69, 2002 3925]
+La mod. può essere consultata alla RU 2015 1187.
 
-b.
+Sicurezza dei lavoratori nei lavori in condizioni di sovrappressione. O
 
-art. 15 (condizioni per l’esecuzione dei lavori);
+832.311.12
 
-c.
-
-art. 21 cpv. 1 lett. b (camera di decompressione);
-
-d.
-
-art. 22 (camera di decompressione);
-
-e.
-
-art. 47 cpv. 2 (garanzia di respirazione in caso di perdita di coscienza);
-
-f.
-
-art. 52 cpv. 1 e 2 (profondità di immersione massima);
-
-g.
-
-art. 54 (impiego di tecnici);
-
-h.
-
-art. 55 (numero minimo di tecnici).
-
+Art. 61a28
 Art. 62
 
 Entrata in vigore
@@ -1533,20 +1606,15 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2016.
 2 L’articolo 50 capoverso 2 entra in vigore il 1° gennaio 2018.
 
-12
-13
-14
-15
+28
 
-RS 832.30
-[RU 1961 69, 2002 3925]
-La mod. può essere consultata alla RU 2015 1187.
-Introdotto dal n. I dell’O del 13 apr. 2016, in vigore dal 14 apr. 2016 (RU 2016 1151).
+Introdotto dal n. I dell’O del 13 apr. 2016 (RU 2016 1151). Abrogato dal n. I dell’O del
+16 set. 2016, con effetto dal 15 ott. 2016 (RU 2016 3239).
 
-21
+23
 
 832.311.12
 
-22
+24
 
 Assicurazione contro le malattie e gli infortuni
