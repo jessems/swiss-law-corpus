@@ -4,8 +4,8 @@ sr: "832.311.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/239"
 title: "Verordnung vom 15. April 2015 über die Sicherheit der Arbeitnehmerinnen und Arbeitnehmer bei Arbeiten im Überdruck"
 lang: "de"
-version: "2016-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160414/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160414-de-pdf-a.pdf"
+version: "2016-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20161015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20161015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Arbeitnehmer bei Arbeiten im Überdruck
 
 832.311.12
 
-vom 15. April 2015 (Stand am 14. April 2016)
+vom 15. April 2015 (Stand am 15. Oktober 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 19811
@@ -334,6 +334,9 @@ im Ereignisfall ihre Aufgabe rechtzeitig erfüllen können.
 
 oder betriebsinterne Ausbildung erfolgreich abgeschlossen haben. Die Ausbildung
 ist schriftlich zu dokumentieren.
+5 Die Aufgaben von fachkundigen Personen können auch von der leitenden Person
+
+übernommen werden.5
 Art. 13
 
 Stellung der leitenden Person und der fachkundigen Personen
@@ -359,19 +362,23 @@ erteilen und ihre Unterlagen zur Einsicht vorlegen. Die Suva informiert den Arbe
 3 Die leitende Person muss die Suva unverzüglich benachrichtigen, wenn eine un-
 
 mittelbare und schwere Gefahr für das Leben und die Gesundheit der Arbeitnehmerinnen und Arbeitnehmer besteht und wenn der Arbeitgeber sich weigert, die notwendigen Massnahmen zu ergreifen.
+
+5
+
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+
+5
+
+832.311.12
 Art. 15
+
+Kranken- und Unfallversicherung
 
 Voraussetzungen für die Ausführung der Arbeiten
 
 Solange Arbeitnehmerinnen und Arbeitnehmer im Überdruck arbeiten, müssen
 folgende Voraussetzungen erfüllt sein:
-
-5
-
-832.311.12
-
-Kranken- und Unfallversicherung
-
 a.
 
 Die leitende Person und die fachkundigen Personen müssen auf der Baustelle beziehungsweise an der Tauchstelle anwesend sein und dürfen nicht für
@@ -381,6 +388,17 @@ hindern könnten.
 b.
 
 Die Arbeitsärztinnen und Arbeitsärzte müssen jederzeit über das Sprechverbindungsnetz erreichbar sein.
+
+Art. 15a6
+
+Besondere Bestimmungen für Taucheinsätze von Polizei- und
+Rettungstaucherinnen und -tauchern
+
+Bei forensischen, Rettungs-, Such- und Bergungstaucheinsätzen, namentlich dynamischen Taucheinsätzen, der Polizei- und Rettungstaucherinnen und -taucher, bei
+der dazugehörigen Tauchgrundausbildung, bei der Weiterbildung und bei Trainingstauchgängen der Polizei- und Rettungstaucherinnen und -taucher übernimmt eine
+Einsatzleiterin oder ein Einsatzleiter die Verantwortung vor Ort. Wo nichts anderes
+bestimmt ist, gilt bei der Vorbereitung und Durchführung von solchen Taucheinsätzen die Einsatzleiterin oder der Einsatzleiter als leitende und als fachkundige
+Person. Diese kann auch Teil des Tauchteams sein.
 
 4. Abschnitt: Persönliche Anforderungen und Ausbildung
 Art. 16
@@ -408,12 +426,26 @@ für die Arbeiten im Überdruck ausgebildet sind.
 
 2 Zum Nachweis der Erfüllung der Anforderung nach Absatz 1 Buchstabe b werden
 
-eine Eintrittsuntersuchung nach Artikel 72 VUV5 sowie die Kontrolluntersuchungen
+eine Eintrittsuntersuchung nach Artikel 72 VUV7 sowie die Kontrolluntersuchungen
 nach Artikel 73 VUV verlangt.
 3 Bestehen bei einer Person gesundheitliche Bedenken, so legt die untersuchende
 
 Arbeitsärztin oder der untersuchende Arbeitsarzt fest, unter welchen Bedingungen
 diese Person bestimmte Arbeiten im Überdruck ausführen darf. Die abschliessende
+6
+7
+
+6
+
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+SR 832.30
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 Beurteilung der Eignung oder der bedingten Eignung obliegt nach Artikel 78 VUV
 der Suva.
 4 Die Arbeitnehmerinnen und Arbeitnehmer haben die leitende Person über Verän-
@@ -428,18 +460,7 @@ gen Aufenthaltszeit im Überdruck arbeiten. Dabei dürfen sie nur Aufsichtsarbei
 oder körperlich leichte Arbeiten verrichten. Die Suva kann in begründeten Einzelfällen Ausnahmen bewilligen.
 6 Schwangere Frauen dürfen nicht im Überdruck arbeiten.
 
-5
-
-6
-
-SR 832.30
-
-Sicherheit der Arbeitnehmerinnen und
-Arbeitnehmer bei Arbeiten im Überdruck. V
-
 Art. 17
-
-832.311.12
 
 Ausbildung
 
@@ -487,7 +508,12 @@ der Aufenthalt im Überdruck während der ersten drei Arbeitseinsätze nur
 50 Prozent der in der Regel zulässigen Aufenthaltszeit beträgt und dabei nur
 leichte Arbeiten verrichtet werden.
 
+7
+
+832.311.12
 Art. 19
+
+Kranken- und Unfallversicherung
 
 Weiterbildung
 
@@ -508,13 +534,6 @@ Medizinische Betreuung
 
 dass er mit einer Arbeitsärztin oder einem Arbeitsarzt die medizinische Betreuung
 der Arbeitnehmerinnen und Arbeitnehmer schriftlich vereinbart hat.
-
-7
-
-832.311.12
-
-Kranken- und Unfallversicherung
-
 2 Die Arbeitsärztin oder der Arbeitsarzt kann für die Erfüllung ihrer oder seiner
 Aufgaben weitere Ärztinnen und Ärzte beiziehen.
 3 Der Arbeitgeber muss in Absprache mit der Arbeitsärztin oder dem Arbeitsarzt am
@@ -558,11 +577,28 @@ triebnahme am Einsatzort und nach jedem Einsatz auf ihre Funktionstüchtigkeit h
 2 Die Behandlungskammer ist vor jeder Behandlung so mit Energie, Atemluft und
 
 Sauerstoff zu versorgen, dass sie für 150 Prozent der zu erwartenden Behandlungsdauer unabhängig von der Umgebung betrieben werden kann.
+8
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 3 Die fachkundige Person, die für den Betrieb der Behandlungskammer zuständig
 
 ist, muss in der Lage sein, die Behandlungskammer gemäss den Weisungen der
 Arbeitsärztin oder des Arbeitsarztes vorzubereiten und zu bedienen. Sie muss während der Behandlung anwesend sein.
 4 Die Arbeitsärztin oder der Arbeitsarzt muss in angemessener Zeit erreichbar sein.
+
+Art. 22a8
+
+Sicherstellung der medizinischen Erstversorgung bei Taucheinsätzen
+der Polizei- und Rettungstaucherinnen und -taucher
+
+Die medizinische Erstversorgung bei Taucheinsätzen der Polizei- und Rettungstaucherinnen und -taucher ist entweder durch eine Behandlungskammer vor Ort
+nach Artikel 21 oder durch ein gleichwertiges Rettungskonzept zu gewährleisten,
+namentlich über eine normobare Sauerstofftherapie vor Ort und den Transport in ein
+auf Überdruckkrankheiten spezialisiertes medizinisches Zentrum.
 
 6. Abschnitt: Dokumentationen
 Art. 23
@@ -574,14 +610,8 @@ Dokumentation der Arbeitseinsätze
 eine Dokumentation der Arbeitseinsätze geführt wird. Die Dokumentation muss für
 jeden Arbeitseinsatz im Überdruck die folgenden Angaben enthalten:
 a.
-8
 
 Name und Funktion der Arbeitnehmerin oder des Arbeitnehmers;
-
-Sicherheit der Arbeitnehmerinnen und
-Arbeitnehmer bei Arbeiten im Überdruck. V
-
-832.311.12
 
 b.
 
@@ -621,6 +651,8 @@ besondere Ereignisse in gesundheitlicher Hinsicht.
 
 2 Zugang zur Dokumentation haben:
 
+8
+
 a.
 
 die Arbeitnehmerin und der Arbeitnehmer hinsichtlich aller Angaben, die sie
@@ -630,9 +662,18 @@ b.
 
 die Arbeitsärztin oder der Arbeitsarzt;
 
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+
+9
+
+832.311.12
+
+Kranken- und Unfallversicherung
+
 c.
 
-die Durchführungsorgane des Arbeitsgesetzes vom 13. März 19646;
+die Durchführungsorgane des Arbeitsgesetzes vom 13. März 19649;
 
 d.
 
@@ -653,7 +694,7 @@ Arbeitnehmerin und jeden Arbeitnehmer eine Gesundheitsakte führt.
 a.
 
 die Ergebnisse der medizinischen Untersuchungen nach den Artikeln 72–74
-VUV7;
+VUV10;
 
 b.
 
@@ -672,18 +713,6 @@ oder seiner Aufgaben relevanten und bei der Suva vorhandenen Daten der arbeitsme
 Arbeitnehmerin oder der Arbeitnehmer muss medizinische Ereignisse wie
 Unfälle, Operationen und schwere Erkrankungen spätestens vor dem nächsten
 Einsatz im Überdruck der Arbeitsärztin oder dem Arbeitsarzt melden.
-
-6
-7
-
-SR 822.11
-SR 832.30
-
-9
-
-832.311.12
-
-Kranken- und Unfallversicherung
 
 5 Die Arbeitsärztin oder der Arbeitsarzt hat die Arbeitnehmerin oder den Arbeit-
 
@@ -704,6 +733,20 @@ Persönliches Dokument
 
 vorgesehenen Expositionszeiten Dekompressionen von mehr als 15 Minuten erforderlich sind, hat die Arbeitnehmerin oder der Arbeitnehmer ausserhalb des Arbeitsortes bis sieben Tage nach der letzten Exposition im Überdruck ein persönliches
 Dokument auf sich zu tragen.
+
+9
+10
+
+10
+
+SR 822.11
+SR 832.30
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 2 Aus dem Dokument muss hervorgehen, dass die Arbeitnehmerin oder der Arbeit-
 
 nehmer Arbeiten im Überdruck ausgeführt hat und wie in einem Notfall die Rettungsdienste und die Arbeitsärztin oder der Arbeitsarzt kontaktiert werden können.
@@ -744,16 +787,9 @@ Arbeitskammern
 
 a.
 
-10
-
 Arbeitsmittel darin gefahrlos bedient werden können;
 
-Sicherheit der Arbeitnehmerinnen und
-Arbeitnehmer bei Arbeiten im Überdruck. V
-
 b.
-
-832.311.12
 
 die arbeitsphysiologischen Voraussetzungen so sind, dass die darin arbeitenden Personen nicht überlastet werden.
 
@@ -785,7 +821,12 @@ d.
 
 der Arbeitsärztin oder dem Arbeitsarzt;
 
+11
+
+832.311.12
 e.
+
+Kranken- und Unfallversicherung
 
 den Rettungsdiensten.
 
@@ -822,13 +863,7 @@ ungehindert in der Personenschleuse in Sicherheit bringen können.
 2 Für das Betreiben der Personenschleuse während einer Rauchentwicklung und das
 
 Verlassen der Personenschleuse nach einer Rauchentwicklung sind geeignete Massnahmen zu treffen.
-
-11
-
-832.311.12
 Art. 32
-
-Kranken- und Unfallversicherung
 
 Energieversorgung
 
@@ -860,6 +895,14 @@ Eintritt eines Notfalls
 1 Bei Eintritt eines Notfalls sind alle Personen in der Arbeitskammer, die Schleu-
 
 senwärterin oder der Schleusenwärter und die leitende Person zu alarmieren.
+
+12
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 2 Die Personen in der Arbeitskammer müssen sich in die Personenschleuse zurück-
 
 ziehen. Die im Notfall- und Rettungsplan nach Artikel 7 festgehaltenen Massnahmen sind umzusetzen.
@@ -898,13 +941,6 @@ für die Sauerstoff-Atmung ausgerüstet sein.
 4 Die Arbeitsplätze der Schleusenwärterinnen und Schleusenwärter sind so zu gestal-
 
 ten, dass diese jederzeit die Personen in der Schleuse überwachen, die wichtigsten
-12
-
-Sicherheit der Arbeitnehmerinnen und
-Arbeitnehmer bei Arbeiten im Überdruck. V
-
-832.311.12
-
 Anzeigeinstrumente beobachten, die Bedienungselemente betätigen und die Kommunikationsmittel gebrauchen können.
 5 Die Instruktionen zum Ein- und Ausschleusen müssen aussen beim Eingang und
 
@@ -917,7 +953,13 @@ Art. 36
 Materialschleusen
 
 Die Materialschleusen dürfen nicht zum Ein- und Ausschleusen von Personen verwendet werden.
+
+13
+
+832.311.12
 Art. 37
+
+Kranken- und Unfallversicherung
 
 Schleusenwärterin oder Schleusenwärter
 
@@ -962,13 +1004,7 @@ Art. 39
 Maximaler Arbeitsdruck
 
 Der Arbeitsdruck darf 3,6 bar nicht überschreiten.
-
-13
-
-832.311.12
 Art. 40
-
-Kranken- und Unfallversicherung
 
 Aufenthaltszeit und expositionsfreie Zeit
 
@@ -983,6 +1019,13 @@ letzten Exposition muss eine expositionsfreie Zeit von 48 Stunden folgen.
 3 Die tägliche Aufenthaltszeit in Druckluft und die expositionsfreie Zeit sind mit der
 
 Arbeitsärztin oder dem Arbeitsarzt abzusprechen und richten sich nach dem aktuellen Befinden der Arbeitnehmerin oder des Arbeitnehmers.
+14
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 4 Die Aufenthaltszeit in Druckluft beginnt mit dem Druckanstieg und endet mit dem
 
 Erreichen des atmosphärischen Umgebungsdruckes in der Personenschleuse.
@@ -1015,24 +1058,14 @@ auftretenden Druck ohne Schaden standhalten.
 3 Sprengladungen dürfen nur von Personen oder unter der Aufsicht von Personen
 
 vorbereitet und gezündet werden, die über einen Ausweis nach Artikel 14 Absatz 1
-des Sprengstoffgesetzes vom 25. März 19778 verfügen.
-
-8
-
-14
-
-SR 941.41
-
-Sicherheit der Arbeitnehmerinnen und
-Arbeitnehmer bei Arbeiten im Überdruck. V
-
-832.311.12
-
+des Sprengstoffgesetzes vom 25. März 197711 verfügen.
 4 Vor jeder Sprengung haben sich die Personen, die sich in der Arbeitskammer
 
 aufhalten, zumindest in die Personenschleuse zu begeben und die Türe auf der Seite
 der Arbeitskammer zu schliessen.
 5 Nach der Sprengung darf die Arbeitskammer erst wieder betreten werden, wenn:
+
+11
 
 a.
 
@@ -1043,7 +1076,14 @@ b.
 die Sprengschwaden entfernt oder auf ein ungefährliches Mass verdünnt
 worden sind.
 
+SR 941.41
+
+15
+
+832.311.12
 Art. 43
+
+Kranken- und Unfallversicherung
 
 Übrige Arbeiten mit besonderen Gefahren
 
@@ -1076,10 +1116,15 @@ Art. 44
 
 Lokale Arbeitsverhältnisse mit erhöhten Risiken
 
-1 Vor Beginn der Taucherarbeiten hat sich der Arbeitgeber zu den lokalen Arbeits-
+1 Vor Beginn der Taucherarbeiten oder des Taucheinsatzes hat sich der Arbeitgeber
 
-verhältnissen, die erhöhte Risiken beinhalten können, über folgende Punkte zu
-informieren:
+beziehungsweise die Einsatzleiterin oder der Einsatzleiter der Polizei- und Rettungstaucherinnen und -taucher zu den lokalen Arbeitsverhältnissen, die erhöhte Risiken
+beinhalten können, über folgende Punkte zu informieren:12
+
+12
+
+16
+
 a.
 
 Wasserqualität, namentlich die Verschmutzung und die radioaktive Verstrahlung des Wassers;
@@ -1092,12 +1137,6 @@ c.
 
 Strömungen, insbesondere solche, die sich während des Tauchgangs plötzlich verändern können;
 
-15
-
-832.311.12
-
-Kranken- und Unfallversicherung
-
 d.
 
 die Taucherarbeiten behindernde Einrichtungen wie schwimmende Geräte,
@@ -1109,6 +1148,14 @@ e.
 enge räumliche Verhältnisse wie Rohrleitungen, Kanalisationen, Wracks und
 Tanks;
 
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 f.
 
 geologisch instabile Verhältnisse wie Unterspülungen und steile Böschungen
@@ -1118,10 +1165,11 @@ g.
 
 Vorhandensein von Schifffahrt und Wasserwegen.
 
-2 Der Arbeitgeber legt fest, welche fachkundigen Personen bei der Ausführung der
+2 Der Arbeitgeber oder die Einsatzleiterin oder der Einsatzleiter der Polizei- und
 
-Arbeiten einzusetzen sind. Er hat die entsprechenden Sicherheitsmassnahmen zu
-treffen.
+Rettungstaucherinnen und -taucher legt fest, welche fachkundigen Personen bei
+der Ausführung der Arbeiten einzusetzen sind. Er oder sie hat die entsprechenden
+Sicherheitsmassnahmen zu treffen.13
 3 Die Taucherinnen und Taucher sind in geeigneter Form über die lokalen Arbeits-
 
 verhältnisse mit erhöhten Risiken und die getroffenen Sicherheitsmassnahmen zu
@@ -1132,15 +1180,16 @@ Arbeiten an und auf Gewässern
 
 1 Besteht bei Arbeiten an und auf Gewässern die Gefahr des Ertrinkens, so müssen
 
-geeignete Schutz- und Rettungsausrüstungen wie Schwimmwesten, Schwimmkragen, Rettungsringe, Seile, Wurfleinen und Haken zur Verfügung stehen. Diese
-müssen jederzeit bestimmungsgemäss verwendet werden können.
+geeignete Schutz- und Rettungsausrüstungen wie Rettungswesten oder -kragen,
+Rettungsringe, Tauwerk, Wurfleinen und Haken zur Verfügung stehen. Diese müssen jederzeit bestimmungsgemäss verwendet werden können.14
 2 Überdies
 
 müssen ein oder mehrere motorisierte Rettungsboote zur Verfügung
 stehen. Diese müssen unabhängig von den laufenden Taucherarbeiten verwendet
 werden können. Keine motorisierten Rettungsboote müssen zur Verfügung stehen,
 wenn die Rettung von einem Ort an der Oberfläche aus, namentlich vom Ufer, von
-Pontons, Flossen, Plattformen, Stegen oder aus der Luft von Helikoptern aus gewährleistet ist.
+Pontons, Flossen, Plattformen, Stegen, aus der Luft von Helikoptern aus, oder von
+einem Tauchteam oder einer Taucherin oder einem Taucher im Wasser gewährleistet ist.15
 
 3 Es sind geeignete Massnahmen zu treffen, um die Taucherinnen und Taucher vor
 
@@ -1151,7 +1200,7 @@ dern.
 5 Jede
 
 Tauchstelle ist nach Artikel 32 der Binnenschifffahrtsverordnung vom
-8. November 19789 zu signalisieren. Auf Gewässern mit Schiffsverkehr setzt sich
+8. November 197816 zu signalisieren. Auf Gewässern mit Schiffsverkehr setzt sich
 der Arbeitgeber dabei ins Einvernehmen mit den zuständigen Behörden und den
 betroffenen Schifffahrtsunternehmen.
 Art. 46
@@ -1160,30 +1209,35 @@ Zugang zum Wasser
 
 Der Zugang zum Wasser ist so zu gestalten, dass:
 a.
-
-9
-
+13
+14
+15
 16
 
 ein sicherer und ergonomischer Ein- und Ausstieg gewährleistet ist;
-
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
 SR 747.201.1
 
-Sicherheit der Arbeitnehmerinnen und
-Arbeitnehmer bei Arbeiten im Überdruck. V
+17
 
+832.311.12
 b.
 
 Art. 47
 
-832.311.12
+Kranken- und Unfallversicherung
 
 die Taucherin oder der Taucher im Notfall aus dem Wasser geborgen werden kann.
 Versorgung mit Atemluft, Atemgas oder Sauerstoff
 
 1 Die Taucherinnen und Taucher müssen zuverlässig mit Atemluft oder Atemgas
 
-versorgt sein, solange sie sich im Wasser aufhalten (primäres Versorgungssystem).
+versorgt sein, solange sie sich im Wasser aufhalten.17
 2 Das primäre Versorgungssystem muss auch bei Bewusstlosigkeit die Atmung der
 
 Taucherinnen und Taucher gewährleisten können.
@@ -1198,6 +1252,22 @@ vorgesehene Einsatzbereich den anerkannten Regeln für ein sicheres Arbeiten im
 
 die Dekompression mit Sauerstoff geeignet sein, und es muss ein angemessener
 Sauerstoffvorrat an der Tauchstelle verfügbar sein.
+6 Bei
+
+forensischen, Rettungs-, Such- und Bergungstaucheinsätzen, namentlich
+dynamischen Taucheinsätzen, der Polizei- und Rettungstaucherinnen und -taucher,
+bei der dazugehörigen Tauchgrundausbildung, bei der Weiterbildung und bei
+Trainingstauchgängen der Polizei- und Rettungstaucherinnen und -taucher kann auf
+die Vollgesichtsmaske verzichtet werden, wenn dies insbesondere aufgrund der
+Strömungsverhältnisse, der Unterwassertopografie, aufgrund von Hindernissen im
+Wasser sowie für das Eindringen in Bergungsobjekte notwendig ist. In diesen Fällen
+sind die internationalen Standards der anerkannten Tauchausbildungsorganisationen
+zu beachten.18
+
+7 Im Rahmen der beruflichen Ausbildungstätigkeit können Tauchinstruktorinnen und
+
+Tauchinstruktoren ohne Vollgesichtsmaske tauchen. Es sind die internationalen
+Standards der anerkannten Tauchausbildungsorganisationen zu beachten.19
 Art. 48
 
 Vorbereitung der Taucherinnen und Taucher
@@ -1207,6 +1277,25 @@ Vorbereitung der Taucherinnen und Taucher
 Tauchtiefen, die Dauer der Tauchgänge, die Zusammensetzung der Atemluft, die
 Dekompressionsstufen und ihre Haltestufen sowie eine allfällige Sauerstoffdekompression vor dem Tauchgang schriftlich festzulegen. Sie überwacht die Einhaltung
 dieser Vorgaben.
+
+17
+18
+19
+
+18
+
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 2 Vor dem unmittelbaren Einstieg ins Wasser haben die Taucherinnen und Taucher
 
 sowie die leitende Person die Funktionstüchtigkeit der Ausrüstungen zu überprüfen.
@@ -1238,47 +1327,59 @@ der leitenden Person;
 c.
 
 der Arbeitsärztin oder dem Arbeitsarzt;
-17
 
-832.311.12
 d.
-
-Kranken- und Unfallversicherung
 
 den Rettungsdiensten.
 
-2 …10
+2 …20
 3 Ab einer Tauchtiefe von 10 m müssen die Tauchparameter wie Tauchtiefe, Tauch-
 
 zeit und Dekompressionszeiten überwacht werden können.
-Art. 51
+Art. 5121
 
-Sicherungsleine und Versorgungsschlauch
+Führungsleine und Versorgungsschlauch
 
-1 Die Taucherin oder der Taucher muss von der Oberfläche aus mit einer Siche-
+1 Die Taucherin oder der Taucher muss von der Oberfläche aus mit einer Führungs-
 
-rungsleine oder einem Versorgungsschlauch verbunden sein.
-2 Die Sicherungsleine und der Versorgungsschlauch müssen so beschaffen sein, dass
+leine oder einem Versorgungsschlauch verbunden sein.
+2 Die Führungsleine und der Versorgungsschlauch müssen so beschaffen sein, dass
 
-sie einen sicheren Einsatz der Taucherin oder des Tauchers im Wasser und eine
-sichere Bergung einer bewusstlosen Taucherin oder eines bewusstlosen Tauchers
-aus dem Wasser gewährleisten.
-3 Auf die Sicherungsleine kann verzichtet werden, wenn:
+sie einen sicheren Einsatz der Taucherin oder des Tauchers im Wasser sowie das
+Auffinden und eine sichere Bergung einer vermissten oder aktionsunfähigen Taucherin oder eines vermissten oder aktionsunfähigen Tauchers aus dem Wasser
+gewährleisten.
+3 Auf die Führungsleine kann verzichtet werden, wenn:
+
+20
+21
 
 a.
 
-mindestens zwei Taucherinnen oder Taucher mit autonomer Taucherausrüstung gleichzeitig tauchen und es sich dabei um einen Einsatz zur Rettung
-von Personen handelt;
+mindestens zwei Taucherinnen oder Taucher mit autonomer Taucherausrüstung gleichzeitig tauchen, als Gruppe zusammenarbeiten und sich dabei
+sehen oder auf andere Weise zuverlässig finden können;
 
 b.
 
-mindestens zwei Taucherinnen oder Taucher gleichzeitig tauchen, als Gruppe zusammenarbeiten und sich dabei sehen oder auf andere Weise zuverlässig finden können;
+eine Taucherin oder ein Taucher alleine taucht, die Tauchtiefe weniger als
+10 m beträgt, ihre oder seine Position von der Oberfläche aus jederzeit fest-
 
+Tritt am 1. Jan. 2018 in Kraft.
+Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+
+19
+
+832.311.12
+
+Kranken- und Unfallversicherung
+
+gestellt werden kann und eine unverzügliche Bergung von der Oberfläche
+aus sichergestellt ist;
 c.
 
-eine Taucherin oder ein Taucher alleine taucht, die Tauchtiefe weniger als
-10 m beträgt, ihre oder seine Position von der Oberfläche aus jederzeit festgestellt werden kann und eine unverzügliche Bergung von der Oberfläche
-aus sichergestellt ist.
+diese die Sicherheit einer Taucherin oder eines Tauchers gefährden würde,
+insbesondere in Fliessgewässern, bei technischen Anlagen, beim Eindringen
+in ein Bergungsobjekt oder aufgrund der Unterwassertopografie.
 
 2. Abschnitt: Grenzwerte
 Art. 52
@@ -1303,18 +1404,6 @@ für Stickstoff: 4,0 bar.
 3 Die maximale Tauchtiefe der einzelnen Taucherin oder des einzelnen Tauchers
 
 richtet sich zudem:
-
-10
-
-18
-
-Tritt am 1. Jan. 2018 in Kraft.
-
-Sicherheit der Arbeitnehmerinnen und
-Arbeitnehmer bei Arbeiten im Überdruck. V
-
-832.311.12
-
 a.
 
 nach der in ihren oder seinen Ausbildungsunterlagen festgelegten Tauchtiefe; oder
@@ -1322,6 +1411,11 @@ nach der in ihren oder seinen Ausbildungsunterlagen festgelegten Tauchtiefe; ode
 b.
 
 nach der durch die Arbeitsärztin oder den Arbeitsarzt aufgrund einer Beurteilung der medizinischen Eignung festgelegten Tauchtiefe.
+
+4 Für
+
+Tauchinstruktorinnen und Tauchinstruktoren sowie Polizei- und Rettungstaucherinnen und -taucher, die entsprechend ausgebildet sind und regelmässig
+Taucheinsätze absolvieren, beträgt bei der Verwendung von Atemluft aus der Atmosphäre die maximal zulässige Tauchtiefe 50 m und bei der Verwendung von Atemgas der maximal zulässige Partialdruck von Stickstoff 5,0 bar.22
 
 Art. 53
 
@@ -1336,6 +1430,18 @@ folgen.
 2 Bei Tauchtiefen von mehr als 10 m dürfen innerhalb von 7 Tagen Tauchgänge an
 
 nicht mehr als 5 Tagen erfolgen. Erfolgen die Tauchgänge an 5 aufeinanderfolgenden Tagen, so muss eine expositionsfreie Zeit von 48 Stunden eingehalten werden.
+22
+
+20
+
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 3 Die tägliche Tauchzeit und die expositionsfreie Zeit sind mit der Arbeitsärztin oder
 
 dem Arbeitsarzt abzusprechen. Im Einzelfall kann die Arbeitsärztin oder der Arbeitsarzt diese Zeiten entsprechend dem aktuellen Befinden der Taucherin oder des
@@ -1375,12 +1481,6 @@ dauernd überwachen und die Rettung sicherstellen.
 Artikel 44 Absatz 1 Buchstaben a–f, ohne besondere Gefahren nach Artikel 58 und
 mit Tauchtiefen von weniger als 10 m müssen sich mindestens folgende Personen an
 der Tauchstelle befinden:
-19
-
-832.311.12
-
-Kranken- und Unfallversicherung
-
 a.
 
 eine Taucherin oder ein Taucher im Wasser, die oder der über eine Sicherungsleine mit der Oberfläche verbunden ist;
@@ -1407,6 +1507,12 @@ dauernd überwachen und die Rettung sicherstellen, wobei eine dieser Personen in
 Luftversorgung ohne erhöhte Risiken nach Artikel 44 Absatz 1 Buchstaben a–f,
 ohne besondere Gefahren nach Artikel 58 und mit Tauchtiefen von weniger als 10 m
 müssen sich mindestens folgende Personen an der Tauchstelle befinden:
+21
+
+832.311.12
+
+Kranken- und Unfallversicherung
+
 a.
 
 eine Taucherin oder ein Taucher im Wasser;
@@ -1414,6 +1520,14 @@ eine Taucherin oder ein Taucher im Wasser;
 b.
 
 eine Person an der Oberfläche, welche die Taucherin oder den Taucher dauernd überwacht und die Rettung sicherstellt.
+
+5 Bei
+
+forensischen, Rettungs-, Such- und Bergungstaucheinsätzen, namentlich
+dynamischen Taucheinsätzen, der Polizei- und Rettungstaucherinnen und -taucher,
+bei der dazugehörigen Tauchgrundausbildung, bei der Weiterbildung und bei Trainingstauchgängen der Polizei- und Rettungstaucherinnen und -taucher sowie bei der
+beruflichen Ausbildungstätigkeit von Tauchinstruktorinnen und Tauchinstruktoren
+setzt sich das Tauchteam aus mindestens zwei Taucherinnen oder Tauchern zusammen.23
 
 4. Abschnitt: Unterwasserarbeiten mit besonderen Gefahren
 Art. 56
@@ -1428,7 +1542,7 @@ Sprengung
 1 Sprengladungen dürfen nur von Personen oder unter der Aufsicht von Personen
 
 vorbereitet und gezündet werden, die über einen Ausweis nach Artikel 14 Absatz 1
-des Sprengstoffgesetzes vom 25. März 197711 verfügen.
+des Sprengstoffgesetzes vom 25. März 197724 verfügen.
 2 Vor jeder Sprengung hat die Taucherin oder der Taucher vollständig aus dem
 
 Wasser zu steigen. Dabei muss die sprengberechtigte Person kontrollieren, ob die
@@ -1441,17 +1555,6 @@ Art. 58
 1 Für die übrigen Arbeiten mit besonderen Gefahren wie der Einsatz von Hebe-
 
 säcken, das Arbeiten mit elektrischen Geräten sowie Schneid- und Schweissarbeiten
-11
-
-20
-
-SR 941.41
-
-Sicherheit der Arbeitnehmerinnen und
-Arbeitnehmer bei Arbeiten im Überdruck. V
-
-832.311.12
-
 sind Stoffe, Produkte und Arbeitsmittel zu verwenden und Arbeitsverfahren anzuwenden, die für den Einsatz im Wasser geeignet sind.
 2 Arbeiten nach Absatz 1 dürfen nur von einer Taucherin oder einem Taucher ausge-
 
@@ -1460,6 +1563,21 @@ führt werden, die oder der dafür ausgebildet ist.
 
 gasen zu vermeiden.
 4 Die Verwendung von flüssigen Brennstoffen ist verboten.
+
+23
+24
+
+22
+
+Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 15. Okt. 2016
+(AS 2016 3239).
+SR 941.41
+
+Sicherheit der Arbeitnehmerinnen und
+Arbeitnehmer bei Arbeiten im Überdruck. V
+
+832.311.12
+
 5 Bei Arbeiten mit elektrischen Geräten ist den besonderen Gefahren wie eine feuch-
 
 te oder elektrisch leitende Umgebung und das Arbeiten in engen Räumen Rechnung
@@ -1474,75 +1592,20 @@ Art. 59
 Vollzug
 
 Der Vollzug dieser Verordnung richtet sich nach den Vollzugsbestimmungen des
-UVG und insbesondere der VUV12.
+UVG und insbesondere der VUV25.
 Art. 60
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 20. Januar 196113 über die technischen Massnahmen zur
+Die Verordnung vom 20. Januar 196126 über die technischen Massnahmen zur
 Verhütung von Unfällen und Berufskrankheiten bei Arbeiten unter Druckluft wird
 aufgehoben.
 Art. 61
 
 Änderung eines anderen Erlasses
 
-…14
-Art. 61a15
-
-Übergangsbestimmungen
-
-Bis zu ihrer Anpassung finden folgende Bestimmungen für Polizei- und Rettungstaucherinnen und -taucher im Rahmen ihrer bestimmungsgemässen Einsätze sowie
-für Tauchinstruktorinnen und -instruktoren im Rahmen ihrer beruflichen Ausbildungstätigkeit keine Anwendung:
-
-12
-13
-14
-15
-
-a.
-
-Artikel 12 (Aufgaben der fachkundigen Person);
-
-b.
-
-Artikel 15 (Voraussetzungen für die Ausführung der Arbeiten);
-
-SR 832.30
-[AS 1961 69, 2002 3925]
-Die Änderung kann unter AS 2015 1187 konsultiert werden.
-Eingefügt durch Ziff. I der V vom 13. April 2016, in Kraft seit 14. April 2016
-(AS 2016 1151).
-
-21
-
-832.311.12
-
-Kranken- und Unfallversicherung
-
-c.
-
-Artikel 21 Absatz 1 Buchstabe b (Behandlungskammer);
-
-d.
-
-Artikel 22 (Betrieb der Behandlungskammer);
-
-e.
-
-Artikel 47 Absatz 2 (Gewährleistung der Atmung bei Bewusstlosigkeit);
-
-f.
-
-Artikel 52 Absätze 1 und 2 (Maximale Tauchtiefe);
-
-g.
-
-Artikel 54 (Einsatz fachkundiger Personen);
-
-h.
-
-Artikel 55 (Mindestanzahl fachkundiger Personen).
-
+…27
+Art. 61a28
 Art. 62
 
 Inkrafttreten
@@ -1550,4 +1613,21 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2016 in Kraft.
 2 Artikel 50 Absatz 2 tritt am 1. Januar 2018 in Kraft.
 
-22
+25
+26
+27
+28
+
+SR 832.30
+[AS 1961 69, 2002 3925]
+Die Änderung kann unter AS 2015 1187 konsultiert werden.
+Eingefügt durch Ziff. I der V vom 13. April 2016 (AS 2016 1151). Aufgehoben durch
+Ziff. I der V vom 16. Sept. 2016, mit Wirkung seit 15. Okt. 2016 (AS 2016 3239).
+
+23
+
+832.311.12
+
+24
+
+Kranken- und Unfallversicherung

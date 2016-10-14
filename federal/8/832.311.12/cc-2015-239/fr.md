@@ -4,8 +4,8 @@ sr: "832.311.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/239"
 title: "Ordonnance du 15 avril 2015 sur la sécurité des travailleurs lors de travaux en milieu hyperbare"
 lang: "fr"
-version: "2016-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160414-fr-pdf-a.pdf"
+version: "2016-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20161015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20161015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ en milieu hyperbare
 
 832.311.12
 
-du 15 avril 2015 (Etat le 14 avril 2016)
+du 15 avril 2015 (Etat le 15 octobre 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 83, al. 1, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents
@@ -345,10 +345,13 @@ puissent accomplir la leur à temps en cas d’événement.
 4 Les spécialistes doivent avoir suivi avec succès une formation externe ou interne
 
 adaptée à leur tâche. Cette formation doit être consignée.
+5 Les tâches des spécialistes peuvent aussi être prises en charge par le conducteur de
+
+travaux.5
 Art. 13
 
-Position du conducteur de travaux et des spécialistes par rapport
-à l’entreprise
+Position du conducteur de travaux et des spécialistes par rapport à
+l’entreprise
 
 1 L’employeur crée les conditions permettant au conducteur de travaux et aux spé-
 
@@ -357,9 +360,9 @@ cialistes d’accomplir leur tâche.
 
 saire à l’accomplissement de leur tâche. Ils ne doivent subir aucun désavantage du
 fait de l’accomplissement de leur tâche.
-3 Le conducteur de travaux et les spécialistes informent l’employeur de leurs activi-
+3 Le conducteur de travaux et les spécialistes informent l’employeur de leurs acti-
 
-tés.
+vités.
 Art. 14
 
 Position du conducteur de travaux par rapport à la CNA
@@ -378,6 +381,18 @@ Conditions nécessaires à l’exécution des travaux
 
 Les conditions suivantes doivent être remplies aussi longtemps que des travailleurs
 interviennent en milieu hyperbare:
+
+5
+
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+
+5
+
+832.311.12
+
+Assurance en cas de maladie et d’accidents
+
 a.
 
 le conducteur de travaux et les spécialistes sont présents sur le chantier ou à
@@ -389,11 +404,18 @@ b.
 les médecins du travail sont atteignables en tout temps par le réseau de
 communication verbale.
 
-5
+Art. 15a6
 
-832.311.12
+Dispositions spéciales pour les interventions des scaphandriers
+de police ou de sauvetage
 
-Assurance en cas de maladie et d’accidents
+Un chef d’intervention, présent sur le terrain, assume la responsabilité des travaux
+médico-légaux, des travaux de sauvetage, de recherche et de renflouage, notamment
+des plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage,
+ainsi que de la formation de plongée de base correspondante, de la formation continue et des entraînements de plongée des scaphandriers de police ou de sauvetage.
+Sauf disposition contraire, le chef d’intervention est réputé conducteur de travaux et
+spécialiste lors de la préparation et de la réalisation de ces interventions de plongée.
+Il peut aussi faire partie de l’équipe de plongée.
 
 Section 4
 
@@ -423,7 +445,7 @@ d.
 
 sont formées pour les travaux en milieu hyperbare.
 
-2 L’examen d’embauche visé à l’art. 72 OPA5 et les examens de contrôle visés à
+2 L’examen d’embauche visé à l’art. 72 OPA7 et les examens de contrôle visés à
 
 l’art. 73 OPA attestent que l’exigence formulée à l’al. 1, let. b, est remplie.
 3 Lorsqu’il a des réserves sur l’état de santé d’une personne, le médecin du travail
@@ -434,6 +456,20 @@ l’aptitude ou de l’aptitude conditionnelle appartient à la CNA.
 
 de santé qui sont susceptibles de les mettre en danger pendant les travaux en milieu
 hyperbare. Le médecin du travail est informé et, au besoin, consulté en cas d’évènements médicaux tels que des accidents, des opérations ou des maladies graves.
+
+6
+7
+
+6
+
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+RS 832.30
+
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
+
+832.311.12
+
 5 Les personnes âgées de plus de 50 ans ne travaillent que pendant 50 % du temps de
 
 séjour en milieu hyperbare généralement admissible. Ils n’exercent alors que des
@@ -451,11 +487,6 @@ milieu hyperbare. Il consigne leur formation.
 2 La formation est axée sur les travaux en milieu hyperbare et comprend au moins
 
 les thèmes suivants:
-
-5
-
-6
-
 a.
 
 l’impact des travaux en milieu hyperbare sur le corps humain et les effets sur
@@ -469,13 +500,7 @@ c.
 
 les bases légales en matière de sécurité au travail et de protection de la santé.
 
-RS 832.30
-
-Sécurité des travailleurs lors de travaux en milieu hyperbare. O
-
 Art. 18
-
-832.311.12
 
 Phase de formation
 
@@ -511,6 +536,12 @@ continue à intervalles réguliers. Il consigne leur formation continue.
 2 La formation continue tient compte des modifications éventuelles des méthodes de
 
 travail, du contexte ou des installations à l’emplacement de travail.
+
+7
+
+832.311.12
+
+Assurance en cas de maladie et d’accidents
 
 Section 5
 
@@ -549,13 +580,6 @@ des décompressions durant plus de 15 minutes sont nécessaires.
 2 La chambre de traitement doit être adaptée au suivi médical des personnes tombées
 
 malades ou accidentées lors de travaux en milieu hyperbare.
-
-7
-
-832.311.12
-
-Assurance en cas de maladie et d’accidents
-
 3 Le nombre et la capacité des chambres de traitement sont adaptés au nombre de
 
 personnes attendues au poste de travail.
@@ -577,6 +601,23 @@ respirer et oxygène de façon à pouvoir fonctionner de manière autonome penda
 de préparer et d’utiliser celle-ci conformément aux instructions du médecin du
 travail. Il est présent pendant le traitement.
 4 Le médecin du travail doit être atteignable dans un délai raisonnable.
+
+8
+
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
+
+Art. 22a8
+
+832.311.12
+
+Garantie des premiers secours médicaux lors des interventions
+effectuées par des scaphandriers de police ou de sauvetage
+
+Lors des interventions effectuées par des scaphandriers de police ou de sauvetage,
+les premiers secours médicaux doivent être garantis par une chambre de traitement à
+disposition sur place au sens de l’art. 21, ou par un plan de sauvetage de qualité
+équivalente, notamment de l’oxygénothérapie normobare à disposition sur place et le
+transport vers un centre médical spécialisé dans les maladies de décompression.
 
 Section 6
 
@@ -632,8 +673,6 @@ les évènements particuliers du point de vue de la santé.
 
 2 Ont accès à la documentation:
 
-8
-
 a.
 
 les travailleurs, pour toutes les indications qui les concernent personnellement;
@@ -642,21 +681,29 @@ b.
 
 le médecin du travail;
 
-Sécurité des travailleurs lors de travaux en milieu hyperbare. O
-
 c.
 
-les organes d’exécution de la loi du 13 mars 1964 sur le travail6;
+les organes d’exécution de la loi du 13 mars 1964 sur le travail9;
 
 d.
 
 la CNA.
 
-832.311.12
-
 3 L’employeur conserve la documentation pendant dix ans au moins.
 
+8
+9
+
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+RS 822.11
+
+9
+
+832.311.12
 Art. 24
+
+Assurance en cas de maladie et d’accidents
 
 Dossier médical
 
@@ -667,7 +714,7 @@ chaque travailleur.
 
 a.
 
-les résultats des examens médicaux visés aux art. 72 à 74 OPA7;
+les résultats des examens médicaux visés aux art. 72 à 74 OPA10;
 
 b.
 
@@ -711,17 +758,15 @@ dernière intervention en milieu hyperbare.
 bare et indiquer comment, en cas d’urgence, les services de sauvetage et le médecin
 du travail peuvent être contactés.
 
-6
-7
+10
 
-RS 822.11
+10
+
 RS 832.30
 
-9
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
 
 832.311.12
-
-Assurance en cas de maladie et d’accidents
 
 Chapitre 3
 Dispositions spéciales pour les travaux de construction
@@ -805,13 +850,12 @@ intégrés dans le réseau de communication.
 3 Une liaison supplémentaire, indépendante du réseau de communication, est instal-
 
 lée entre les chambres, le sas et le gardien du sas.
-10
-
-Sécurité des travailleurs lors de travaux en milieu hyperbare. O
-
-Art. 29
+11
 
 832.311.12
+Art. 29
+
+Assurance en cas de maladie et d’accidents
 
 Règles personnelles de comportement
 
@@ -876,12 +920,13 @@ et le conducteur de travaux sont alertés en cas d’urgence.
 pour les personnes. Les mesures du plan d’urgence et de sauvetage visées à l’art. 7
 sont mises en œuvre.
 
-11
+12
 
-832.311.12
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
+
 Art. 34
 
-Assurance en cas de maladie et d’accidents
+832.311.12
 
 Alimentation en air à respirer
 
@@ -947,13 +992,12 @@ instructions pour la compression et la décompression et les surveille en perman
 travail qu’il n’y a de places libres dans le sas.
 3 Les instructions du gardien de sas doivent être respectées.
 
-12
-
-Sécurité des travailleurs lors de travaux en milieu hyperbare. O
-
-Art. 38
+13
 
 832.311.12
+Art. 38
+
+Assurance en cas de maladie et d’accidents
 
 Décompression avec de l’oxygène
 
@@ -1011,13 +1055,13 @@ pour les personnes.
 
 par période de travail.
 
-13
+14
 
-832.311.12
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
 
 Section 5
 
-Assurance en cas de maladie et d’accidents
+832.311.12
 
 Engagement et nombre minimal de spécialistes
 
@@ -1045,7 +1089,7 @@ subir aucun dommage du fait de la pression occasionnée par l’explosion.
 3 Les charges explosives sont préparées et mises à feu uniquement par des personnes
 
 titulaires du permis d’emploi au sens de l’art. 14, al. 1, de la loi du 25 mars 1977 sur
-les explosifs8, ou sous leur surveillance.
+les explosifs11, ou sous leur surveillance.
 4 Avant chaque explosion, les personnes qui se trouvent dans la chambre de travail
 
 se rendent au moins dans le sas pour les personnes et ferment la porte du côté de la
@@ -1074,15 +1118,15 @@ comprimé sont utilisés ou appliqués.
 3 Avant le début des travaux, l’autorisation écrite du conducteur de travaux doit être
 
 obtenue et les mesures de sécurité nécessaires à la sécurité des travaux sont prises.
-8
-
-14
+11
 
 RS 941.41
 
-Sécurité des travailleurs lors de travaux en milieu hyperbare. O
+15
 
 832.311.12
+
+Assurance en cas de maladie et d’accidents
 
 4 Les émissions de gaz, de poussière ou de fumée qui menacent la santé sont détec-
 
@@ -1105,10 +1149,11 @@ Art. 44
 
 Conditions de travail locales comportant des risques accrus
 
-1 Avant le début des travaux de scaphandriers, l’employeur se renseigne sur les
+1 Avant le début des travaux de scaphandriers ou des interventions de plongée,
 
-points suivants relatifs aux conditions de travail locales qui sont susceptibles
-d’impliquer des risques accrus:
+l’employeur ou le chef d’intervention des scaphandriers de police ou de sauvetage se
+renseigne sur les points suivants relatifs aux conditions de travail locales qui sont
+susceptibles d’impliquer des risques accrus:12
 a.
 
 la qualité de l’eau, notamment la pollution et la radioactivité de l’eau;
@@ -1142,35 +1187,44 @@ g.
 
 la présence de navigation et de voies fluviales.
 
-2 L’employeur détermine quels spécialistes interviennent pour effectuer les travaux.
+2 L’employeur ou le chef d’intervention des scaphandriers de police ou de sauvetage
 
-Il prend les mesures de sécurité nécessaires.
+détermine quels spécialistes interviennent pour effectuer les travaux. Il prend les
+mesures de sécurité nécessaires.13
 3 Les scaphandriers sont informés de manière adéquate des conditions locales de
 
 travail qui comportent des risques accrus et des mesures de sécurité qui sont prises.
+
+12
+13
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
+
 Art. 45
+
+832.311.12
 
 Travaux en bordure de l’eau ou sur l’eau
 
 1 Si les travaux effectués en bordure de l’eau ou sur l’eau comportent un risque de
 
 noyade, des équipements de protection et de sauvetage appropriés doivent être à
-disposition, tels des gilets de sauvetage, des cols flottants, des bouées de sauvetage,
-des cordes, des drisses de rappel et des crochets. Ces équipements doivent pouvoir
-être utilisés en tout temps à bon escient.
-
-15
-
-832.311.12
-
-Assurance en cas de maladie et d’accidents
-
+disposition, tels que des gilets de sauvetage, des colliers de sauvetage, des bouées de
+sauvetage, des cordages, des drisses de rappel et des crochets. Ces équipements
+doivent pouvoir être utilisés en tout temps à bon escient.14
 2 De plus, un ou plusieurs bateaux de sauvetage à moteur doivent être à disposition.
 Ils doivent pouvoir être utilisés indépendamment des travaux de scaphandriers en
 cours. Aucun bateau de sauvetage à moteur n’est nécessaire si le sauvetage peut être
 effectué à partir d’un emplacement situé à la surface, notamment depuis la rive, un
-ponton, un radeau, une plate-forme, une passerelle ou depuis les airs au moyen d’un
-hélicoptère.
+ponton, un radeau, une plate-forme, une passerelle, depuis les airs au moyen d’un
+hélicoptère ou par une équipe de scaphandriers, voire un scaphandrier, dans l’eau.15
 3 Des
 
 mesures adéquates sont prises pour protéger les scaphandriers contre les
@@ -1180,7 +1234,7 @@ exemple, les hélices.
 4 Des mesures sont prises pour empêcher la chute dans l’eau.
 5 En vertu de l’art. 32 de l’ordonnance du 8 novembre 1978 sur la navigation inté-
 
-rieure9, tout emplacement de plongée doit être signalisé. Sur les eaux navigables,
+rieure16, tout emplacement de plongée doit être signalisé. Sur les eaux navigables,
 l’employeur s’accorde avec les autorités compétentes et les entreprises de navigation
 concernées pour la signalisation.
 Art. 46
@@ -1202,7 +1256,7 @@ Alimentation en air, en gaz à respirer ou en oxygène
 
 1 Les scaphandriers doivent être alimentés de manière fiable en air, en gaz à respirer
 
-ou en oxygène tant qu’ils se trouvent dans l’eau (système d’alimentation primaire).
+ou en oxygène tant qu’ils se trouvent dans l’eau.17
 2 Le système d’alimentation primaire doit aussi pouvoir garantir la respiration du
 
 scaphandrier en cas de perte de conscience de celui-ci.
@@ -1210,6 +1264,26 @@ scaphandrier en cas de perte de conscience de celui-ci.
 
 daire permettant une remontée à la surface en toute sécurité doit immédiatement être
 disponible.
+
+14
+15
+16
+17
+
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+RS 747.201.1
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+
+17
+
+832.311.12
+
+Assurance en cas de maladie et d’accidents
+
 4 Les gaz à respirer ne sont utilisés que si leur composition et le champ d’application
 
 prévu correspondent aux règles reconnues pour la sécurité du travail en surpression
@@ -1217,6 +1291,20 @@ visées à l’art. 3.
 5 Si une décompression avec de l’oxygène est nécessaire, les équipements de plon-
 
 gée doivent être adaptés à la décompression avec de l’oxygène, et une réserve suffisante d’oxygène doit être disponible à l’emplacement de la plongée.
+6 La plongée sans masque facial intégral peut être pratiquée pour les travaux médi-
+
+co-légaux, les travaux de sauvetage, de recherche et de renflouage, notamment les
+plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage,
+pour la formation de plongée de base correspondante, pour la formation continue et
+pour les entraînements de plongée des scaphandriers de police ou de sauvetage,
+notamment si cela s’avère nécessaire en raison des courants, de la topographie
+subaquatique, d’obstacles dans l’eau ou pour pénétrer dans des objets à renflouer.
+Dans ces cas, les standards internationaux des organisations de formation de plongée
+reconnues doivent être respectés.18
+7 Les instructeurs de plongée peuvent plonger sans masque facial intégral dans le
+
+cadre de leurs activités professionnelles de formation. Les standards internationaux
+des organisations de formation de plongée reconnues doivent être respectés.19
 Art. 48
 
 Préparation des scaphandriers
@@ -1225,16 +1313,6 @@ Préparation des scaphandriers
 
 accord avec les scaphandriers, les profondeurs de plongée, la durée des plongées, la
 composition de l’air à respirer, les paliers de décompression, y compris les pauses,
-9
-
-16
-
-RS 747.201.1
-
-Sécurité des travailleurs lors de travaux en milieu hyperbare. O
-
-832.311.12
-
 et, le cas échéant, la décompression avec de l’oygène. Il contrôle le respect de ces
 conditions.
 2 Les scaphandriers et le conducteur de travaux vérifient l’état de fonctionnement
@@ -1257,8 +1335,18 @@ Communication verbale et surveillance
 
 entre les personnes suivantes est installé:
 a.
+18
+19
+
+18
 
 le signaleur;
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
 
 b.
 
@@ -1272,48 +1360,42 @@ d.
 
 les services de sauvetage.
 
-2 …10
+832.311.12
+
+2 …20
 3 A partir d’une profondeur de plongée de dix mètres, les paramètres essentiels de
 
 plongée, tels que la profondeur de plongée, la durée de la plongée et les temps de
 décompression doivent pouvoir être surveillés.
-Art. 51
+Art. 5121
 
-Corde de sécurité et tuyau d’alimentation
+Fil-guide et tuyau d’alimentation
 
-1 Le scaphandrier est relié à la surface au moyen d’une corde de sécurité ou d’un
+1 Le scaphandrier est relié à la surface au moyen d’un fil-guide ou d’un tuyau
 
-tuyau d’alimentation.
-2 La corde de sécurité et le tuyau d’alimentation sont conçus de manière à permettre
+d’alimentation.
+2 Le fil-guide et le tuyau d’alimentation sont conçus de manière à permettre une
 
-une intervention sûre du scaphandrier dans l’eau et un sauvetage sécurisé d’un
-scaphandrier ayant perdu conscience.
-3 La corde de sécurité n’est pas nécessaire si:
-
-10
+intervention sûre du scaphandrier dans l’eau, ainsi que la recherche et un sauvetage
+sécurisé d’un scaphandrier porté disparu ou incapable d’agir.
+3 Le fil-guide n’est pas nécessaire:
 
 a.
 
-deux scaphandriers au moins, munis d’un équipement autonome suffisant,
-plongent en même temps et qu’il s’agit d’une intervention de sauvetage;
+si deux scaphandriers au moins, munis d’un équipement autonome, plongent
+en même temps, collaborent en tant que groupe, sont en contact visuel ou
+disposent d’une autre méthode fiable pour se retrouver;
 
 b.
 
-deux scaphandriers au moins plongent en même temps, collaborent en tant
-que groupe, sont en contact visuel ou disposent d’une autre méthode fiable
-pour se retrouver;
+si un scaphandrier plonge seul à une profondeur inférieure à dix mètres, si sa
+position peut être déterminée à tout moment depuis la surface et si un sauvetage immédiat depuis la surface est assuré;
 
 c.
 
-un scaphandrier plonge seul à une profondeur inférieure à dix mètres, sa
-position peut être déterminée à tout moment depuis la surface et un sauvetage immédiat depuis la surface est assuré.
-En vigueur dès le 1er janv. 2018
-
-17
-
-832.311.12
-
-Assurance en cas de maladie et d’accidents
+s’il met en danger la sécurité du scaphandrier, notamment dans les cours
+d’eau, à proximité d’installations techniques, en cas de pénétration dans un
+objet à renflouer ou en raison de la topographie subaquatique.
 
 Section 2
 
@@ -1330,6 +1412,10 @@ maximale de plongée admissible est de 40 mètres.
 
 déterminée par les règles reconnues pour la sécurité du travail en surpression visées
 à l’art. 3. Les pressions partielles suivantes ne doivent en aucun cas être dépassées:
+
+20
+21
+
 a.
 
 pour l’oxygène, 1,4 bar lors de travaux en milieu hyperbare et 1,6 bar lors de
@@ -1338,6 +1424,16 @@ la décompression;
 b.
 
 pour l’azote, 4,0 bars.
+
+En vigueur dès le 1er janv. 2018
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+
+19
+
+832.311.12
+
+Assurance en cas de maladie et d’accidents
 
 3 La profondeur maximale de plongée de chaque scaphandrier est aussi déterminée
 
@@ -1350,6 +1446,12 @@ b.
 
 la profondeur de plongée fixée par le médecin du travail après une évaluation médicale des capacités du scaphandrier.
 
+4 Pour les instructeurs de plongée et les scaphandriers de police ou de sauvetage
+
+formés en conséquence et qui effectuent régulièrement des interventions de plongée,
+la profondeur maximale de plongée admissible est de 50 m lorsqu’ils utilisent de
+l’air à respirer provenant de l’atmosphère et, lorsqu’ils utilisent du gaz, la pression
+partielle d’azote maximale admissible s’élève à 5,0 bars.22
 Art. 53
 
 Durée de plongée et temps sans exposition
@@ -1383,13 +1485,7 @@ sus du conducteur de travaux, pour assurer les tâches visées à l’art. 12 et
 sauvetage des scaphandriers.
 2 Le signaleur est en contact permanent et immédiat avec le scaphandrier.
 
-18
-
-Sécurité des travailleurs lors de travaux en milieu hyperbare. O
-
 Art. 55
-
-832.311.12
 
 Nombre minimal de spécialistes
 
@@ -1399,9 +1495,20 @@ gée autonome, les personnes suivantes au moins sont présentes à l’emplaceme
 plongée:
 a.
 
+22
+
+20
+
 deux scaphandriers dans l’eau, qui collaborent;
 
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
+
 b.
+
+832.311.12
 
 deux personnes à la surface, qui surveillent en permanence les scaphandriers
 et assurent leur sauvetage.
@@ -1445,6 +1552,26 @@ b.
 une personne à la surface, qui surveille en permanence le scaphandrier et
 assure son sauvetage.
 
+5 Pour les travaux médico-légaux, les travaux de sauvetage, de recherche, de ren-
+
+flouage, notamment les plongées dynamiques, effectués par des scaphandriers de
+police ou de sauvetage, pour la formation de plongée de base correspondante, pour
+la formation continue et pour les entraînements de plongée des scaphandriers de
+police ou de sauvetage, ainsi que pour les activités professionnelles de formation des
+instructeurs de plongée, l’équipe de plongée est constituée de deux scaphandriers au
+moins.23
+
+23
+
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016
+(RO 2016 3239).
+
+21
+
+832.311.12
+
+Assurance en cas de maladie et d’accidents
+
 Section 4
 Travaux subaquatiques comportant des dangers particuliers
 Art. 56
@@ -1454,20 +1581,14 @@ Travaux avec des machines
 Les travaux avec des machines, comme les travaux de levage, de forage, de grappin
 ou d’aspiration, ne sont exécutés qu’une fois qu’il n’y a plus de scaphandrier dans la
 zone dangereuse.
-
-19
-
-832.311.12
 Art. 57
-
-Assurance en cas de maladie et d’accidents
 
 Travaux avec des explosifs
 
 1 Les charges explosives sont préparées et mises à feu uniquement par des personnes
 
 titulaires du permis d’emploi au sens de l’art. 14, al. 1, de la loi du 25 mars 1977 sur
-les explosifs11, ou sous leur surveillance.
+les explosifs24, ou sous leur surveillance.
 2 Le scaphandrier doit sortir complètement de l’eau avant chaque tir de mine. La
 personne habilitée pour le tir de mines contrôle si le scaphandrier n’a pas entraîné
 involontairement des détonateurs ou des charges explosives avec lui.
@@ -1504,73 +1625,33 @@ Art. 59
 Exécution
 
 L’exécution de la présente ordonnance est réglée par les dispositions d’exécution de
-la LAA et en particulier de l’OPA12.
+la LAA et en particulier de l’OPA25.
+
+24
+25
+
+22
+
+RS 941.41
+RS 832.30
+
+Sécurité des travailleurs lors de travaux en milieu hyperbare. O
+
 Art. 60
+
+832.311.12
 
 Abrogation d’un autre acte
 
 L’ordonnance du 20 janvier 1961 concernant les mesures techniques de prévention
-des accidents et des maladies professionnelles lors de travaux dans l’air comprimé13
+des accidents et des maladies professionnelles lors de travaux dans l’air comprimé26
 est abrogée.
-
-11
-12
-13
-
-20
-
-RS 941.41
-RS 832.30
-[RO 1961 69, 2002 3925]
-
-Sécurité des travailleurs lors de travaux en milieu hyperbare. O
-
 Art. 61
-
-832.311.12
 
 Modification d’un autre acte
 
-…14
-Art. 61a15
-
-Dispositions transitoires
-
-Jusqu’à leur adaptation, les dispositions suivantes ne s’appliquent pas aux scaphandriers de police et de sauvetage, dans le cadre de leurs interventions professionnelles
-conformément à leur destination, ni aux instructeurs de plongée dispensant des cours
-de formation, dans le cadre de leur occupation professionnelle:
-a.
-
-art. 12 (tâches des spécialistes);
-
-b.
-
-art. 15 (conditions nécessaires à l’exécution des travaux);
-
-c.
-
-art. 21, al. 1, let. b (chambre de traitement);
-
-d.
-
-art. 22 (utilisation de la chambre de traitement)
-
-e.
-
-art. 47, al. 2 (garantie de la respiration en cas de perte de connaissance);
-
-f.
-
-art. 52, al. 1 et 2 (profondeur maximale de plongée);
-
-g.
-
-art. 54 (engagement de spécialistes);
-
-h.
-
-art. 55 (nombre minimal de spécialistes).
-
+…27
+Art. 61a28
 Art. 62
 
 Entrée en vigueur
@@ -1578,17 +1659,19 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2016, sous réserve de l’al. 2.
 2 L’art. 50, al. 2, entre en vigueur le 1er janvier 2018.
 
-14
-15
+26
+27
+28
 
+[RO 1961 69, 2002 3925]
 La mod. peut être consultée au RO 2015 1187.
-Introduit par le ch. I de l’O du 13 avr. 2016, en vigueur depuis le 14 avr. 2016
-(RO 2016 1151).
+Introduit par le ch. I de l’O du 13 avr. 2016 (RO 2016 1151). Abrogé par le ch. I de l’O
+du 16 sept. 2016, avec effet au 15 oct. 2016 (RO 2016 3239).
 
-21
+23
 
 832.311.12
 
-22
+24
 
 Assurance en cas de maladie et d’accidents
