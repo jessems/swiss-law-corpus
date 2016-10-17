@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Organisationsreglement vom 31. August 2010 für das Bundesstrafgericht (Organisationsreglement BStGer, BStGerOR)"
 short: "BStGerOR"
 lang: "de"
-version: "2015-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20150430/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20150430-de-pdf-a.pdf"
+version: "2016-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20161018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20161018-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesstrafgericht
 173.713.161
 
 (Organisationsreglement BStGer, BStGerOR)1
-vom 31. August 2010 (Stand am 30. April 2015)
+vom 31. August 2010 (Stand am 18. Oktober 2016)
 
 Das Bundesstrafgericht (BStGer),
 gestützt auf die Artikel 51 und 53 Absatz 2 Buchstabe a des Bundesgesetzes
@@ -454,18 +454,19 @@ Entscheides genehmigt werden muss.
 2 Der oder die Vorsitzende des Spruchkörpers und der Gerichtsschreiber oder die
 
 Gerichtsschreiberin unterzeichnen die Entscheide der Kammern. Im Verhinderungsfalle unterzeichnet ein anderes Gerichtsmitglied bzw. ein anderer Gerichtsschreiber
-oder eine andere Gerichtsschreiberin.
+oder eine andere Gerichtsschreiberin.11
 3 Die übrigen Entscheide unterzeichnen das verantwortliche Gerichtsmitglied und
 
 ein allenfalls mitwirkender Gerichtsschreiber oder eine allenfalls mitwirkende
 Gerichtsschreiberin. Im Verhinderungsfalle unterzeichnen der Kammerpräsident
 oder die Kammerpräsidentin respektive ein stellvertretendes Gerichtsmitglied; im
-Einzelrichterverfahren kann der Gerichtsschreiber oder die Gerichtsschreiberin
 9
 10
+11
 
 SR 312.0
 SR 312.0
+Die Berichtigung vom 18. Okt. 2016 betrifft nur den französichen Text (AS 2016 3535).
 
 7
 
@@ -473,17 +474,17 @@ SR 312.0
 
 Eidgenössische richterliche Behörden
 
+Einzelrichterverfahren kann der Gerichtsschreiber oder die Gerichtsschreiberin
 durch einen andern Gerichtsschreiber oder eine andere Gerichtsschreiberin vertreten
 werden.
 
-2. Abschnitt: Aufgaben der Strafkammer11
+2. Abschnitt: Aufgaben der Strafkammer12
 Art. 18
 
-Aufgaben der Strafkammer12
+Aufgaben der Strafkammer13
 
 1 Der Strafkammer obliegen die Aufgaben, die ihr nach Artikel 35 StBOG oder nach
-
-anderen Bundesgesetzen zugewiesen sind.13
+anderen Bundesgesetzen zugewiesen sind.14
 2 Die Strafkammer urteilt in der Einzelrichterbesetzung oder in der Besetzung mit
 
 drei Richtern oder Richterinnen im Sinne von Artikel 36 StBOG.
@@ -492,23 +493,22 @@ drei Richtern oder Richterinnen im Sinne von Artikel 36 StBOG.
 keine Hauptverhandlung vorangehen muss, kann auf dem Zirkulationsweg gefällt
 werden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
 
-3. Abschnitt: Beschwerdekammer14
+3. Abschnitt: Beschwerdekammer15
 Art. 19
 
-Aufgaben der Beschwerdekammer15
+Aufgaben der Beschwerdekammer16
 
 1 Der Beschwerdekammer obliegen die Aufgaben, die ihr nach den Artikeln 37 und
 
-65 Absatz 3 StBOG sowie weiteren Bundesgesetzen zugewiesen sind.16
-2 …17
+65 Absatz 3 StBOG sowie weiteren Bundesgesetzen zugewiesen sind.17
+2 …18
 3 Die
 
 Beschwerdekammer entscheidet in der Besetzung mit drei Richtern oder
-Richterinnen, soweit nicht die Verfahrensleitung zuständig ist (Art. 395 StPO18 bzw.
+Richterinnen, soweit nicht die Verfahrensleitung zuständig ist (Art. 395 StPO19 bzw.
 Art. 38 StBOG). Sie kann auf dem Zirkulationsweg entscheiden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die
 Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
 
-11
 12
 13
 14
@@ -516,6 +516,7 @@ Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
 16
 17
 18
+19
 
 8
 
@@ -560,20 +561,20 @@ Art. 22
 
 1 Die
 
-Öffentlichkeitsverordnung vom 24. Mai 200619 wird gemäss Artikel 64
+Öffentlichkeitsverordnung vom 24. Mai 200620 wird gemäss Artikel 64
 StBOG sinngemäss angewendet.
 2 Der Generalsekretär oder die Generalsekretärin kann für ein Dokument aus dem
 
 Bereich der Justizverwaltung den Zugang nach dem Öffentlichkeitsgesetz vom
-17. Dezember 200420 gewähren. Gesuche sind in der Regel schriftlich zu stellen.
+17. Dezember 200421 gewähren. Gesuche sind in der Regel schriftlich zu stellen.
 Über den gewährten Zugang ist eine Aktennotiz zu erstellen, die von der ersuchenden Person zu unterzeichnen ist.
 3 Wird der Zugang beschränkt, aufgeschoben oder verweigert, so teilt der General-
 
 sekretär oder die Generalsekretärin dies der ersuchenden Person in Form einer
 beschwerdefähigen Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes
-vom 20. Dezember 196821 mit. Es wird kein Schlichtungsverfahren durchgeführt.
-Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200522.
-4 Für die Gebührenerhebung gilt das Reglement vom 31. März 200623 über die
+vom 20. Dezember 196822 mit. Es wird kein Schlichtungsverfahren durchgeführt.
+Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200523.
+4 Für die Gebührenerhebung gilt das Reglement vom 31. März 200624 über die
 Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält,
 richten sich die Gebühren nach dem Tarif im Anhang zur Öffentlichkeitsverordnung
 vom 24. Mai 2006.
@@ -582,14 +583,14 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Das Reglement für das Bundesstrafgericht vom 20. Juni 200624 wird aufgehoben.
+Das Reglement für das Bundesstrafgericht vom 20. Juni 200625 wird aufgehoben.
 
-19
 20
 21
 22
 23
 24
+25
 
 SR 152.31
 SR 152.3
