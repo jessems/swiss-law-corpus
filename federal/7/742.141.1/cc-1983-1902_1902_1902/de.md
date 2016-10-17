@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Verordnung vom 23. November 1983 über Bau und Betrieb der Eisenbahnen (Eisenbahnverordnung, EBV)"
 short: "EBV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20160701-de-pdf-a.pdf"
+version: "2016-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20161018/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20161018-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 742.141.1
 
 (Eisenbahnverordnung, EBV)
-vom 23. November 1983 (Stand am 1. Juli 2016)
+vom 23. November 1983 (Stand am 18. Oktober 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 17 Absatz 2 und 97 des Eisenbahngesetzes
@@ -2886,7 +2886,7 @@ Art. 83g173
 
 1 Fahrzeuge, die am 1. Januar 1999 in der Schweiz in Betrieb waren, gelten als
 
-zugelassen und werden in das Register nach Artikel 5i aufgenommen.
+zugelassen und werden in das Register nach Artikel 5i aufgenommen.174
 2 Bestehende Triebfahrzeuge mit Umrichtern müssen bis zum 31. Dezember 2021 so
 
 umgebaut werden, dass sie sich bei einer Frequenz von über 87 Hertz gegenüber dem
@@ -2904,11 +2904,12 @@ Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 172
 173
 
-42
-
 SR 742.142.1
 Eingefügt durch Ziff. I der V vom 18. Nov. 2015, Abs. 3 in Kraft seit 1. Jan. 2016,
 Abs. 1 und 2 seit 1. Juli 2016 (AS 2015 4961).
+174 Die Berichtigung vom 18. Okt. 2016 betrifft nur den französichen Text (AS 2016 3537).
+
+42
 
 Eisenbahnverordnung
 
@@ -2924,9 +2925,9 @@ Lichtraumprofil, Bezugslinie: Begriffe
 
 Eisenbahnen
 
-Anhang 2174
+Anhang 2175
 
-174
+175
 
 44
 
@@ -2937,13 +2938,13 @@ Ziff. II Abs. 1 der V vom 18. Nov. 2015, mit Wirkung seit 1. Juli 2016 (AS 2015 
 
 Eisenbahnverordnung
 
-Anhang 3175
+Anhang 3176
 (Art. 12b Abs. 1)
 
 Streckenbezogene Daten
 Als streckenbezogene Daten gelten:
 
-175
+176
 
 a.
 
@@ -2978,14 +2979,14 @@ seit 1. Jan. 2010 (AS 2009 5959).
 
 Eisenbahnen
 
-Anhang 4176
+Anhang 4177
 (Art. 42 Abs. 1)
 
 Elektrische Anlagen
 Elektrische Anlagen sind feste oder mobile elektrische Anlagen und Anlagenteile
 von Eisenbahnanlagen oder von Trolleybusanlagen. Sie umfassen:
 
-176
+177
 
 46
 
@@ -3059,7 +3060,7 @@ schliessen die zugehörige Datenfernübertragung ein.
 
 Eisenbahnen
 
-Anhang 5177
+Anhang 5178
 (Art. 15a Abs. 1)
 
 Nicht interoperable normalspurige Strecken:
@@ -3080,7 +3081,7 @@ Arth-Goldau–Rigi–Vitznau
 Niederbipp–Oberbipp
 Wohlen–Villmergen
 
-177
+178
 
 48
 
@@ -3090,7 +3091,7 @@ Eingefügt durch Ziff. II Abs. 2 der V vom 29. Mai 2013, in Kraft seit 1. Juli 2
 Eisenbahnverordnung
 
 742.141.1
-Anhang 6178
+Anhang 6179
 (Art. 15a Abs. 2)
 
 Interoperables Hauptnetz
@@ -3122,7 +3123,7 @@ Lécheires (bif)–Bussigny
 Renens VD–Lausanne Sébeillon–Lausanne
 Renens VD–Bussigny
 
-178
+179
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 29. Mai 2013 (AS 2013 1659).
 Fassung gemäss Ziff. II Abs. 3 der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016
@@ -3328,7 +3329,7 @@ Zürich Aussersihl (Abzw)–Zimmerberg-Basistunnel–Thalwil
 Eisenbahnverordnung
 
 742.141.1
-Anhang 7179
+Anhang 7180
 (Art. 15b Abs. 2)
 
 Technische Spezifikationen Interoperabilität
@@ -3381,7 +3382,7 @@ Verordnung (EU) Nr. 1301/2014 der Kommission vom 18. November 2014
 über die technische Spezifikation für die Interoperabilität des Teilsystems
 «Energie» des Eisenbahnsystems in der Europäischen Union, Fassung gemäss ABl. L 356 vom 12.12.2014; S. 179.
 
-179
+180
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 29. Mai 2013 (AS 2013 1659). Fassung gemäss
 Ziff. II Abs. 3 der V vom 18. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2015 4961).
