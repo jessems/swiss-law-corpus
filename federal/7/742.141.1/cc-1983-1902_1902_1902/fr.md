@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordonnance du 23 novembre 1983 sur la construction et l'exploitation des chemins de fer (Ordonnance sur les chemins de fer, OCF)"
 short: "OCF"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20160701-fr-pdf-a.pdf"
+version: "2016-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20161018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20161018-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des chemins de fer
 742.141.1
 
 (Ordonnance sur les chemins de fer, OCF)
-du 23 novembre 1983 (Etat le 1er juillet 2016)
+du 23 novembre 1983 (Etat le 18 octobre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 17, al. 2, et 97 de la loi fédérale du 20 décembre 1957 sur les chemins
@@ -2971,9 +2971,9 @@ Art. 83g171
 
 Dispositions transitoires de la modification du 18 novembre 2015
 
-1 Les véhicules en exploitation en Suisse depuis le 1er janvier 1999 sont considérés
+1 Les véhicules qui étaient en exploitation en Suisse le 1er janvier 1999 sont considé-
 
-comme homologués et sont intégrés au registre visé à l’art. 5i.
+rés comme homologués et sont intégrés au registre visé à l’art. 5i.172
 2 Les véhicules moteurs à convertisseur de fréquences doivent être transformés
 
 d’ici
@@ -2993,23 +2993,24 @@ La présente ordonnance entre en vigueur le 1er janvier 1984.
 170
 171
 
-42
-
 RS 742.142.1
 Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis 1er janv. 2016 pour l’al. 3
 et le 1er juil. 2016 pour les al. 1 et 2 (RO 2015 4961).
+172 Erratum du 18 oct. 2016 (RO 2016 3537).
+
+42
 
 O sur les chemins de fer
 
 742.141.1
-Annexe 1172
+Annexe 1173
 (art. 18 et 47)
 
 Profil d’espace libre
 Contour de référence
 Définitions
 
-172
+173
 
 Anciennement Annexe.
 
@@ -3019,9 +3020,9 @@ Anciennement Annexe.
 
 Chemins de fer
 
-Annexe 2173
+Annexe 2174
 
-173
+174
 
 44
 
@@ -3031,13 +3032,13 @@ de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
 O sur les chemins de fer
 
 742.141.1
-Annexe 3174
+Annexe 3175
 (art. 12b, al. 1)
 
 Données liées aux tronçons
 Sont considérées comme des données liées aux tronçons:
 
-174
+175
 
 a.
 
@@ -3072,14 +3073,14 @@ fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
 Chemins de fer
 
-Annexe 4175
+Annexe 4176
 (art. 42, al. 1)
 
 Installations électriques
 Les installations électriques sont des installations ou des éléments d’installations
 électriques fixes ou mobiles appartenant à des installations ferroviaires ou de trolleybus. Elles comprennent:
 
-175
+176
 
 46
 
@@ -3172,7 +3173,7 @@ en majeure partie à l’exploitation ferroviaire. Elles incluent la transmissio
 
 Chemins de fer
 
-Annexe 5176
+Annexe 5177
 (art. 15a, al. 1)
 
 Tronçons à voie normale non interopérables:
@@ -3193,7 +3194,7 @@ Arth-Goldau–Rigi–Vitznau
 Niederbipp–Oberbipp
 Wohlen–Villmergen
 
-176
+177
 
 48
 
@@ -3203,7 +3204,7 @@ Introduite par le ch. II al. 2 de l’O du 29 mai 2013, en vigueur depuis le 1er
 O sur les chemins de fer
 
 742.141.1
-Annexe 6177
+Annexe 6178
 (art. 15a, al. 2)
 
 Réseau principal interopérable
@@ -3235,7 +3236,7 @@ Lécheires (bif)–Bussigny
 Renens VD–Lausanne Sébeillon–Lausanne
 Renens VD–Bussigny
 Bussigny–Cossonay–Daillens (bif)
-177
+178
 
 Introduite par le ch. II al. 2 de l’O du 29 mai 2013 (RO 2013 1659). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
@@ -3439,7 +3440,7 @@ Zürich Aussersihl (Abzw)–Zimmerberg-Basistunnel–Thalwil
 O sur les chemins de fer
 
 742.141.1
-Annexe 7178
+Annexe 7179
 (art. 15b, al. 2)
 
 Spécifications techniques d’interopérabilité
@@ -3493,7 +3494,7 @@ Règlement (UE) no 1301/2014 de la Commission du 18 novembre 2014
 concernant les spécifications techniques d’interopérabilité relatives au soussystème «énergie» du système ferroviaire de l’Union, version du JO L 356
 du 12.12.2014, p. 179.
 
-178
+179
 
 Intoduite par le ch. II al. 2 de l’O du 29 mai 2013 (RO 2013 1659). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4961).
