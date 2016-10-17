@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Règlement du 31 août 2010 sur l'organisation du Tribunal pénal fédéral (Règlement sur l'organisation du TPF, ROTPF)"
 short: "ROTPF"
 lang: "fr"
-version: "2015-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20150430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20150430-fr-pdf-a.pdf"
+version: "2016-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20161018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20161018-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-173.713.161
 Règlement
 sur l’organisation du Tribunal pénal fédéral
+
+173.713.161
+
 (Règlement sur l’organisation du TPF, ROTPF)
-du 31 août 2010 (Etat le 30 avril 2015)
+du 31 août 2010 (Etat le 18 octobre 2016)
 
 Le Tribunal pénal fédéral (TPF),
 vu les art. 51 et 53, al. 2, let. a, de la loi du 19 mars 2010
@@ -71,7 +73,6 @@ RS 173.71
 1
 
 173.713.161
-
 Art. 32
 
 Autorités judiciaires fédérales
@@ -130,6 +131,7 @@ des cours
 
 bulletins valides, des tours ont lieu jusqu’à ce qu’il ne reste plus que deux candidats
 en lice, le candidat ayant obtenu le moins de voix étant exclu à chaque tour.
+
 2
 3
 4
@@ -462,8 +464,8 @@ Approbation et signature des arrêts
 vée.
 2 Les arrêts rendus par les cours sont signés par le président de la composition et par
 
-le greffier. Si l’un ou l’autre est empêché, l’arrêt est signé par un autre membre de la
-composition, respectivement un autre greffier.
+le greffier. Si l’un ou l’autre est empêché, l’arrêt est signé par un autre membre du
+tribunal , respectivement un autre greffier.10
 3 Les autres prononcés sont signés par le juge responsable et, le cas échéant, par le
 greffier qui a participé à la décision. En cas d’empêchement, le prononcé est signé
 par le président de la cour ou par un membre du tribunal qui le remplace; dans les
@@ -472,15 +474,15 @@ autre greffier.
 
 Section 2
 
-Cour des affaires pénales10
+Cour des affaires pénales11
 
 Art. 18
 
-Tâches de la Cour des affaires pénales11
+Tâches de la Cour des affaires pénales12
 
 1 La Cour des affaires pénales accomplit les tâches qui lui incombent en vertu de
 
-l’art. 35 LOAP ou d’autres lois fédérales.12
+l’art. 35 LOAP ou d’autres lois fédérales.13
 2 La Cour des affaires pénales statue à un juge unique ou à trois juges conformément
 
 à l’art. 36 LOAP.
@@ -493,8 +495,10 @@ de la composition n’a requis de délibération.
 10
 11
 12
+13
 
 RS 312.0
+Erratum du 18 oct. 2016 (RO 2016 3535).
 Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4495).
 Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
@@ -510,18 +514,18 @@ Autorités judiciaires fédérales
 
 Section 3
 
-Cour des plaintes13
+Cour des plaintes14
 
 Art. 19
 
-Tâches de la Cour des plaintes14
+Tâches de la Cour des plaintes15
 
 1 La Cour des plaintes accomplit les tâches qui lui incombent en vertu des art. 37 et
 
-65, al. 3, LOAP ou d’autres lois fédérales.15
-2 ...16
+65, al. 3, LOAP ou d’autres lois fédérales.16
+2 ...17
 3 La Cour des plaintes statue à trois juges sauf si la direction de la procédure est
-compétente (art. 395 CPP17 et 38 LOAP). Elle peut statuer par voie de circulation
+compétente (art. 395 CPP18 et 38 LOAP). Elle peut statuer par voie de circulation
 s’il y a unanimité et que ni un juge, ni le greffier de la composition n’a requis de
 délibération.
 
@@ -551,21 +555,21 @@ Art. 22
 
 Publicité de l’administration de la justice
 
-1 L’ordonnance du 24 mai 2006 sur la transparence18 est applicable par analogie
+1 L’ordonnance du 24 mai 2006 sur la transparence19 est applicable par analogie
 
 conformément à l’art. 64 LOAP.
 2 Le secrétaire général peut autoriser l’accès à des documents relatifs à l’administra-
 
-tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence19.
+tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence20.
 Les requêtes doivent en principe être formées par écrit. L’accès autorisé fait l’objet
 d’une note qui doit être signée par le requérant.
-13
 14
 15
 16
 17
 18
 19
+20
 
 8
 
@@ -587,28 +591,28 @@ R sur l’organisation du TPF
 3 S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au
 
 requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du
-20 décembre 1968 sur la procédure administrative20. Il n’y a pas de procédure de
+20 décembre 1968 sur la procédure administrative21. Il n’y a pas de procédure de
 conciliation. La possibilité de recourir s’apprécie selon les art. 82 à 89 de la loi du
-17 juin 2005 sur le Tribunal fédéral21.
+17 juin 2005 sur le Tribunal fédéral22.
 4 Les dispositions du règlement du 31 mars 2006 sur les émoluments administratifs
 
-du Tribunal fédéral22 sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai
+du Tribunal fédéral23 sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai
 2006 sur la transparence.
 Art. 23
 
 Abrogation du droit en vigueur
 
-Le règlement du 20 juin 2006 du Tribunal pénal fédéral23 est abrogé.
+Le règlement du 20 juin 2006 du Tribunal pénal fédéral24 est abrogé.
 Art. 24
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2011.
 
-20
 21
 22
 23
+24
 
 RS 172.021
 RS 173.110
