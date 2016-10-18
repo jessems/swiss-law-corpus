@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/179473/fr"
+version: "2016-10-19"
+source: "https://www.lexfind.ch/tolv/179474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -85,7 +85,9 @@ e) moût débourbé : jus obtenu après élimination des bourbes, par décantati
 f) vin rond : vin contenant encore ses lies;
 g) vin clair : vin dont les lies ont été éliminées;
 h) millésime : chiffre devant correspondre à l'année du cycle végétatif de la vigne;
-i) plafond limite de classement (PLC) : une fluctuation de 20% au maximum, en plus ou en moins, des quantités maximales autorisées pour les vins AOC.
+i) plafond limite de classement (PLC) : une fluctuation de 20% au maximum, en plus ou en moins, des quantités maximales autorisées pour les vins AOC;
+j) assemblage : procédé consistant à mélanger entre eux des moûts ou des vins de cépages ou de millésimes différents, mais de même couleur et de provenance et d'origine
+identiques.(7)
 
 Titre II Production viti-vinicole
 Chapitre I Cadastre viticole
@@ -93,9 +95,9 @@ Art. 9 Plan
 Le plan du cadastre viticole, au sens de l'article 8 de la loi, est établi par commune, à l'échelle de 1/5 000 e au maximum.
 Art. 10 Registre des vignes
 1 Le registre des vignes complète le plan et décrit les particularités des surfaces plantées en vigne ou en cours de reconstitution, sises sur le territoire du canton de Genève et sur les
+
 parcelles en France pouvant prétendre à l'AOC Genève. Il est mis à jour annuellement. (2)
 2 A cette fin, chaque exploitant doit fournir à la direction générale, sur une formule ad hoc, les données suivantes :
-
 a) son nom et celui du propriétaire foncier;
 b) les indications cadastrales (numéro de la parcelle, surface totale en ares, commune, lieu-dit);
 c) la surface plantée en vigne ou en reconstitution, en distinguant les parcelles destinées à une production vinicole ou non vinicole;
@@ -175,8 +177,8 @@ Art. 24 Mise à ban – Interdiction de pénétrer dans les vignes
 également être requis.(5)
 
 Titre III Appellations et désignations des vins
-Chapitre I Dispositions générales
 
+Chapitre I Dispositions générales
 Art. 25 Classement des vins
 1 Les vins sont classés de la manière suivante :
 a) vins d'appellation d'origine contrôlée (AOC);
@@ -208,57 +210,20 @@ Art. 29 Domaine
 parcelles constituant la propriété ou à une dénomination de fantaisie choisie par l'exploitant.
 3 Seule la dénomination d'un domaine répondant aux conditions précitées peut être formée avec le nom du propriétaire.
 4 La dénomination « domaine » peut être constituée avec le terme « château » uniquement si toutes les parcelles constituant le domaine ont droit à cette désignation selon l'article 46.
-Sous réserve qu'il s'agisse de la raison sociale de l'entreprise, un nom de domaine formé avec le terme « château » peut exclusivement être mentionné sur l'étiquette d'un vin AOC.
+Dans tous les cas, un nom de domaine formé avec le terme « château » peut exclusivement être mentionné sur l'étiquette d'un vin AOC. (7)
 Art. 30 Noms de fantaisie
 L'emploi de noms de fantaisie ou de marques de commerce constituées avec des termes spécifiques réservés aux AOC est prohibé.
+Art. 30A(7) Etiquetage
+Si un exploitant commercialise sous son nom un vin élaboré par un encaveur, la mention de « vigneron-encaveur » ou toute mention de sens analogue sur l'étiquette, telle que
+notamment « propriétaire-encaveur », est interdite.
 
 Chapitre II Vins d'appellation d'origine contrôlée
 Section 1 Exigences applicables aux AOC
 Art. 31 Mention de l'appellation
 L'indication « appellation d'origine contrôlée premier cru » ou « appellation d'origine contrôlée » doit figurer sur l'étiquette principale, soit en toutes lettres, soit sous la forme agrégée
 « AOC 1er cru » ou « AOC ». Le nom géographique de l'appellation doit être mentionné à proximité immédiate de l'une ou l'autre de ces indications.
-Art. 32 Cépages autorisés
-1 Seuls sont admis en AOC les cépages suivants :
-1° cépages européens blancs
-a) aligoté;
-b) altesse;
-c) arvine;
-d) auxerrois;
-e) chardonnay;
-f) charmont;
-g) chasselas;
-h) doral;
-i) findling;
-j) gewürztraminer;
-k) kerner;
-l) muscat;
-m) pinot blanc;
-n) pinot gris;
-o) riesling-sylvaner;
-p) sauvignon blanc;
-q) sauvignon gris;
-r) scheurebe;
-s) sylvaner;
-t) viognier;
-2° cépages européens rouges :
-a) cabernet franc;
-b) cabernet sauvignon;
-c) cornalin;
-d) diolinoir;
-e) dornfelder;
-f) dunkelfelder;
-g) galotta;
-h) gamaret;
-i) gamay;
-j) garanoir;
-k) malbec;
-l) merlot;
-m) mondeuse rouge;
-n) pinot noir;
-o) syrah;
-3° hybrides producteurs directs rouges :
-a) seibel 5455/Plantet;
-b) landot 244.
+Art. 32(7) Cépages autorisés
+Seuls sont admis en AOC les cépages figurant en annexe du présent règlement.
 Art. 33 Cépages à l'essai
 1 L'introduction de toute nouvelle variété de cépage en AOC doit faire l'objet d'une requête auprès de la direction générale, qui conclut à cet effet une convention d'essai avec
 l'exploitant.
@@ -269,17 +234,42 @@ cette période supplémentaire est nécessaire pour l'évaluation des résultats
 liste cantonale des cépages autorisés en AOC.
 Art. 34 Méthodes de culture autorisées
 1 La densité de plantation doit s'élever à 4 000 pieds/hectare au minimum ou le système de conduite doit permettre d'obtenir un rapport feuille/fruit correspondant au minimum à 1 m 2
-
 de surface folière exposée (SFE) par kilo de raisin produit.
 2 La vigne doit être plantée et cultivée uniformément sur l'ensemble de la surface.
-Art. 35 Méthodes de vinification autorisées
-Seules les pratiques et traitements œnologiques figurant à l'annexe 1 de l'ordonnance du DFI sur les boissons alcooliques, du 23 novembre 2005, selon état au 1 er janvier 2009, sont
-admises pour les vins AOC, à l'exception de l'utilisation de morceaux de bois de chêne.
+Art. 35(7)
 Art. 36 Plafond limite de classement de la vendange
 1 Le plafond limite de classement est fixé annuellement par le Conseil d'Etat, au 30 juin, en fonction de la récolte et du marché, sur proposition de l'Interprofession.
 2 En faisant usage du plafond limite de classement, les rendements à l'unité de surface ne peuvent cependant excéder ceux fixés par l'ordonnance sur le vin.
 
-Section 2 Analyse et examen organoleptique des AOC
+Section 2(7) Procédés de vinification des AOC
+Art. 36A(7) Principe
+Les procédés de vinification doivent correspondre aux pratiques et traitements œnologiques admis par le droit fédéral, sous réserve des limites prévues par le présent règlement.
+Art. 36B(7) Coupage
+1 Les vins AOC ne peuvent être coupés qu'avec des vins suisses de même classe et de même couleur.
+2 Le coupage des vins AOC Premier cru n'est autorisé qu'avec des vins genevois de même classe et de même couleur.
+3 Demeurent en outre réservées les prescriptions prévues par le droit fédéral.
+Art. 36C(7) Assemblage
+Les vins AOC ne peuvent être assemblés qu'avec des vins de même classe.
+Art. 36D(7) Enrichissement
+1 Les opérations d'enrichissement pour les vins AOC peuvent porter le titre alcoométrique total des raisins frais, du moût de raisins, du moût de raisins partiellement fermenté, du vin
+nouveau encore en fermentation ou du vin :
+a) pour le vin blanc, jusqu'à 14,5% vol.;
+b) pour le vin rouge et le vin rosé, jusqu'à 15% vol.
+
+2 Dans tous les cas, l'augmentation du titre alcoométrique volumique naturel ne peut dépasser 2,5% vol.
+Art. 36E (7) Edulcoration
+L'édulcoration à l'aide de moût de raisins, de moût de raisins concentré, de moût de raisins concentré rectifié ou de tout autre produit similaire est interdite pour les vins tranquilles AOC.
+Art. 36F(7) Morceaux de bois de chêne
+L'utilisation de morceaux de bois de chêne est interdite pour les vins AOC.
+Art. 36G(7) Teneur en anhydride sulfureux
+Pour les vins AOC de types vins doux ou vins issus de vendanges tardives, la teneur en anhydride sulfureux ne peut excéder 400 mg/l.
+Art. 36H(7) Teneur en acidité volatile
+Les vins AOC qui ont un titre alcoométrique volumique total égal ou supérieur à 13% vol. ou qui ont soit subi une période de vieillissement d'au moins 2 ans, soit été élaborés selon des
+méthodes particulières, ne peuvent avoir une teneur en acidité volatile supérieure à :
+a) pour les vins de liqueur, 27 milliéquivalents par litre ou 1,6 g/l exprimé en acide acétique;
+b) pour les vins doux et les vins issus de vendanges tardives, 30 milliéquivalents par litre ou 1,8 g/l exprimé en acide acétique.
+
+Section 3(7) Analyse et examen organoleptique des AOC
 Art. 37 Dégustation
 Les vins destinés à être mis au bénéfice d'une appellation d'origine contrôlée font l'objet, par sondage, d'une analyse et d'un examen organoleptique.
 Art. 38 Commission de dégustation des AOC
@@ -306,30 +296,31 @@ d) harmonie et jugement global.
 et insuffisant).
 Art. 42 Droit à l'AOC
 1 Les vins sont admis s'ils obtiennent en moyenne, au minimum, le nombre de points suivants :
-a) 75 pour les AOC Premier cru;
-b) 70 pour l'AOC Genève.
+a) 80 pour les AOC Premier cru; (7)
+b) 75 pour l'AOC Genève. (7)
 2 Pour les vins refusés, les motifs du refus doivent être précisés.
 Art. 43 Résultat de la dégustation
 La commission AOC informe chaque encaveur du résultat de la dégustation, au plus tard 15 jours après celle-ci.
-Art. 44 Deuxième dégustation
-1 L'encaveur dont le vin a été refusé peut solliciter une deuxième dégustation, avant de faire appel à la direction générale en vue d'une contre-expertise.
-2 A cet effet, l'encaveur fournit à la commission AOC 3 nouvelles bouteilles provenant du même lot.
+Art. 44(7)
 Art. 45 Contre-expertise
 1 L'encaveur qui demande une contre-expertise doit solliciter cette dernière dans les 15 jours après réception des résultats des dégustations.
 2 La direction générale procède à l'analyse du vin et consulte la commission de contre-expertise. Sur la base des résultats obtenus, elle rend sa décision, qui est définitive, et la notifie à
 l'encaveur, qui prend cas échéant les mesures nécessaires. Elle la communique également pour information à la commission AOC et au service de la consommation et des affaires
 vétérinaires, qui s'assure du respect des mesures imposées.
 
-Section 3 Dénominations spécifiques réservées aux AOC
+Section 4(7) Dénominations spécifiques réservées aux AOC
 Art. 46 Château
 1 La dénomination « château » s'applique à la récolte d'une ou plusieurs parcelles voisines, qui forment une unité d'exploitation homogène et font partie d'une propriété comprenant un
 bâtiment historiquement ou traditionnellement désigné comme château.
 2 Elle peut également être utilisée pour des vignes qui ont fait partie de l'exploitation d'un bâtiment historiquement ou traditionnellement désigné comme château.
 3 La dénomination est formée du terme « château » associé au nom historique ou traditionnel du bâtiment considéré.
 4 Les dispositions ci-dessus s'appliquent par analogie aux dénominations de bâtiments historiques autres que château, telles que « tour », « manoir », « abbaye ».
-Art. 47 Sélection ou réserve
-L'indication « sélection » ou « réserve » n'est autorisée qu'à condition que la teneur naturelle en sucre soit pour le moins supérieure de 2% Brix par rapport au minimum autorisé pour
-l'appellation d'origine contrôlée du cépage concerné.
+Art. 47(7) Sélection
+L'indication « sélection » n'est autorisée qu'à condition que la teneur naturelle en sucre soit pour le moins supérieure de 2% Brix par rapport au minimum autorisé pour l'appellation
+d'origine contrôlée du cépage concerné.
+Art. 47A(7) Réserve
+L'indication « réserve » est admise uniquement si le vin est mis dans le commerce après une période de vieillissement d'au moins 18 mois pour les vins rouges et 12 mois pour les vins
+blancs à partir du 1er octobre de l'année de récolte.
 Art. 48 Sélection de grains nobles
 L'indication « sélection de grains nobles » est autorisée pour les vins élaborés avec des raisins atteints par la pourriture noble et dont la teneur minimale naturelle en sucre atteint au
 minimum 26% Brix (110,3° Oe).
@@ -342,6 +333,7 @@ L'indication « vin doux naturel » n'est autorisée que pour les vins répondan
 Chapitre III AOC Premier cru
 Art. 51 Aire géographique de production
 L'aire géographique des AOC Premier cru est délimitée par des plans approuvés par le département et conservés par la direction générale.
+
 Art. 52 Procédure
 1 Les exploitants souhaitant inscrire une parcelle dans le cadastre des AOC Premier cru doivent formuler une demande auprès de la direction générale, accompagnée d'un projet de
 périmètre et d'une proposition d'appellation.
@@ -349,7 +341,6 @@ périmètre et d'une proposition d'appellation.
 3 A la fin de l'enquête publique, le département, après avoir traité les oppositions et obtenu le préavis de la commission du cadastre sur ces dernières, approuve le périmètre.
 4 La décision du département est publiée dans la Feuille d'avis officielle.
 5 Toute modification des périmètres est soumise à la même procédure.
-
 Art. 53 Critères de délimitation
 1 Le périmètre nécessaire pour l'obtention d'une AOC Premier cru doit avoir en principe une surface totale minimale de 1 hectare, si possible d'un seul tenant.
 2 Seules peuvent être prises en considération les parcelles orientées du nord-est au nord-ouest en passant par le sud, à l'exclusion de celles qui sont orientées au nord.
@@ -362,53 +353,47 @@ Art. 54 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Premier cru doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
 % Brix ° Oechslé
 1° vins tranquilles
-a)
-b)
-c)
-d)
-
-chasselas et riesling-sylvaner
-gamay
-autres cépages blancs
-autres cépages rouges
-
-17,6%
+a) chasselas et riesling-sylvaner 17,6%
 
 72,4°
 
-19,8%
-
-82,1°
+b) gamay
 
 19,8%
 
 82,1°
+
+c) autres cépages blancs
+
+19,8%
+
+82,1°
+
+d) autres cépages rouges
 
 20,2%
 
 83,9°
 
+a) cépages blancs
+
 15,2%
 
 62,0°
+
+b) cépages rouges
 
 17,0%
 
 69,6°
 
 2° vins mousseux
-a)
-b)
-
-cépages blancs
-cépages rouges
 
 Art. 55 Normes de limitation de la production
 Le rendement autorisé est limité à :
-a) chasselas et riesling-sylvaner
+a) chasselas et riesling-sylvaner 80 hl/hectare
 b) autres cépages
 
-80 hl/hectare
 70 hl/hectare
 
 Art. 56 Elaboration et conditionnement
@@ -444,86 +429,83 @@ régionale ou communale pouvant être indiquée sur l'étiquette d'un vin AOC Ge
 3 Les périmètres prévus ne peuvent, ni entièrement ni partiellement, se superposer.
 4 Les vins issus de raisins provenant de régions limitrophes peuvent porter le nom de la région d'où provient au moins 85% de la production. Le droit de coupage demeure réservé.
 5 Toute mention du nom d'une région française pour les vins issus de raisins en provenance du territoire français est exclue. (2)
+Art. 59A(7) Mention Perlan
+La mention « Perlan » peut être indiquée sur l'étiquette d'un vin tranquille AOC Genève issu du chasselas. Le droit de coupage demeure réservé.
 Art. 60 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Genève doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
 % Brix ° Oechslé
 1° vins tranquilles
-a)
-b)
-c)
-d)
-e)
-f)
 
-chasselas
-riesling-sylvaner
-gamay
-dornfelder, dunkelfelder, galotta
-autres cépages blancs
-autres cépages rouges
+a) chasselas
 
 15,2%
 
 62,0°
+
+b) riesling-sylvaner
 
 16,0%
 
 65,4°
 
+c) gamay
+
 17,0%
 
 69,6°
 
-17,2%
+d) dornfelder, dunkelfelder, galotta 17,2%
 
 70,6°
+
+e) autres cépages blancs
 
 17,6%
 
 72,4°
 
+f) autres cépages rouges
+
 18,2%
 
 75,0°
 
-2° vins mousseux
-a)
-b)
-
-cépages blancs
-cépages rouges
+a) cépages blancs
 
 15,2%
 
 62,0°
 
+b) cépages rouges
+
 17,0%
 
 69,6°
 
+2° vins mousseux
+
 Art. 61 Normes de limitation de la production
 Le rendement autorisé est limité à :
 1° vins tranquilles
-a)
-b)
-c)
-
-chasselas et riesling-sylvaner
-gamay
-autres cépages blancs et rouges
+a) chasselas et riesling-sylvaner
 
 95 hl/hectare
+
+b) gamay
+
 90 hl/hectare
+
+c) autres cépages blancs et rouges
+
 80 hl/hectare
 
 2° vins mousseux
-a)
-b)
-
-cépages blancs
-cépages rouges
+a) cépages blancs
 
 112 hl/hectare
+
+b) cépages rouges
+
 96 hl/hectare
 
 Titre IV Contrôle de la vendange
@@ -577,6 +559,7 @@ désignation, soit livrer du raisin auprès de plusieurs encaveurs.
 Art. 70 Dépôt des droits de production
 1 Aucune livraison de vendange ne peut être faite sans le dépôt préalable, auprès de l'encaveur, de l'attestation du droit de production correspondant au lot de vendange. Cette
 disposition est également applicable aux vendanges livrées en dehors du canton.
+
 2 Lors de la livraison de la vendange, l'exploitant doit indiquer, sur chaque attestation de droits de production, l'appellation ou la désignation souhaitée; un seul choix est admis par droit
 de production.
 
@@ -589,7 +572,6 @@ c) étalonner ses réfractomètres;
 d) déterminer le volume des récipients qui seront utilisés pour encaver la vendange et inscrire le résultat sur ces derniers, de manière indélébile.
 
 Chapitre IV Opérations pendant la vendange
-
 Art. 72 Obligations de l'encaveur
 L'encaveur doit :
 a) déterminer la quantité du lot de vendange en kilogrammes;
@@ -635,13 +617,15 @@ Art. 76 Surveillance
 1 La direction générale effectue, par sondage, le contrôle des déclarations d'encavage.
 2 Le service de la consommation et des affaires vétérinaires exerce la surveillance du contrôle des vins et des caves ainsi que des mouvements y afférents.
 3 Aux fins de surveillance, les autorités compétentes ont libre accès à tous les locaux des encaveurs et à l'ensemble de leurs documents.
+4 Les frais des contrôles équivalents au sens de l'article 36, alinéa 2, de l'ordonnance sur le vin, exécutés par l'organe de contrôle cantonal, sont à la charge des assujettis. (7)
 
 Titre V Analyses de vins et expertises viticoles
-Art. 77 Compétence
-La direction générale est habilitée à procéder à des analyses de vins, à des interprétations d'analyses de sol ainsi qu'à des expertises viticoles.
+Art. 77(7) Compétence
+La direction générale est habilitée à procéder à des analyses de vins ainsi qu'à des expertises viticoles.
 Art. 78 Analyses de vin
-1 La direction générale procède soit à un programme d'analyses organoleptiques et chimiques complet, qui donne droit à des conseils relatifs à la vinification dès la vendange et jusqu'à
-la mise en bouteille, soit à un programme d'analyses partiel qui donne droit uniquement à des analyses chimiques. Des analyses complémentaires peuvent également être demandées.
+1 Le laboratoire d'œnologie de la direction générale procède soit à un programme d'analyses organoleptiques et chimiques complet, qui donne droit à des conseils relatifs à la
+vinification dès la vendange et jusqu'à la mise en bouteille, soit à un programme d'analyses partiel qui donne droit uniquement à des analyses chimiques. Des analyses
+complémentaires peuvent également être demandées.(7)
 2 Le type de programme est défini par le requérant au début de la campagne.
 3 La campagne débute le 1 er septembre et s'achève le 31 août.
 4 Il appartient à toute personne intéressée de transmettre des échantillons à la direction générale et de lui signaler tout fait et constatation pouvant provoquer son intervention.
@@ -665,6 +649,7 @@ k) alcool.
 Art. 80 Programme partiel d'analyses de vin
 1 Le programme partiel d'analyses de vin comprend certaines analyses chimiques de base. Sont exclus de ce programme l'analyse organoleptique, le suivi et les conseils œnologiques.
 2 Ce programme est réservé aux encavages dont l'apport s'élève au minimum à 400 échantillons par campagne.
+
 3 Le choix des paramètres est décidé par la direction générale en fonction du stade de la vinification. Les paramètres de base sont les suivants :
 a) pH et acidité totale;
 b) glucose et fructose;
@@ -678,21 +663,18 @@ h) anhydride sulfureux libre.
 Art. 81 Analyses et prestations complémentaires
 Pour des besoins spécifiques, les analyses et prestations complémentaires suivantes peuvent être effectuées :
 a) anhydride sulfureux total;
-b) métaux (fer et cuivre);
-c) polyphénols totaux, intensité colorante et anthocyanes;
-d) recherche de l'origine des troubles;
-
-e) mise en culture, comptage des germes totaux;
-f) tests de stabilité;
-g) essais de collage.
+b) polyphénols totaux, intensité colorante et anthocyanes; (7)
+c) recherche de l'origine des troubles;(7)
+d) mise en culture, comptage des germes totaux; (7)
+e) tests de stabilité; (7)
+f) essais de collage.(7)
 Art. 82 Analyses spécifiques
 Des analyses chimiques spécifiques de raisins, de moûts, de jus de fruits peuvent être réalisées.
 Art. 83 Responsabilité du requérant
 1 Les analyses et conseils poursuivent des objectifs techniques; ils n'ont pas valeur d'expertise. Seules ont valeur d'expertise les analyses effectuées par le service de la consommation
 et des affaires vétérinaires.
 2 Le requérant d'une analyse œnologique est seul responsable de la suite qu'il donne à cette dernière et aux conseils reçus pour l'élaboration de ses vins.
-Art. 84 Interprétation des analyses de sol
-La direction générale procède à l'interprétation des résultats bruts des analyses de terre dans le but de fournir au requérant des conseils relatifs à l'entretien et à la fertilisation des sols.
+Art. 84(7)
 Art. 85 Expertises viticoles
 Les expertises viticoles ont pour but de chiffrer le montant d'un préjudice causé à un vignoble.
 
@@ -747,6 +729,7 @@ sous scellés des cuves et, cas échéant, de la cave.
 4 En cas de nécessité, l'Etat est expressément autorisé à réaliser de gré à gré les gages créés en sa faveur.
 Art. 95 Accès aux vins
 La direction générale doit avoir en tout temps libre accès aux vins bloqués ainsi qu'au livre de cave.
+
 Art. 96 Vente des vins bloqués
 1 Toute vente de vin bloqué ne peut être réalisée qu'avec l'accord préalable de l'Etat.
 2 L'encaveur est tenu de rembourser les billets avalisés au moment de la vente des vins bloqués au prorata des quantités vendues.
@@ -759,38 +742,26 @@ commission de contre-expertise afin qu'elle procède à une nouvelle dégustatio
 Titre VII Emoluments
 Art. 98 Perception
 La direction générale est autorisée à percevoir des émoluments conformément aux dispositions du présent règlement.
-
-Art. 99 Programme d'analyses de vin
+Art. 99(7) Programme d'analyses de vin
 L'émolument perçu pour les travaux liés au programme d'analyses de vin et aux analyses et prestations complémentaires est fixé forfaitairement, par échantillon déposé à la direction
 générale, à :
-a)
-b)
-c)
+a) programme complet
 
-8,50 F
+9,50 F
 
-programme complet
+b) programme partiel
 
-7F
+8F
 
-programme partiel, par groupe
-analyses et prestations complémentaires
+c) analyses et prestations complémentaires :
+1° anhydride sulfureux total; polyphénols totaux, intensité colorante et anthocyanes; essais de collage 12,50 F
+2° recherche de l'origine des troubles; mise en culture, comptage des germes totaux; tests de stabilité
 
-11 F
+15 F
 
 Art. 100 Analyses spécifiques
 L'émolument perçu pour les travaux liés aux analyses spécifiques de raisins, de moûts et de jus de fruits est fixé forfaitairement à 10 F par échantillon déposé à la direction générale.
-Art. 101 Interprétations des analyses de sol
-Les interprétations des analyses de sol font l'objet d'un émolument en fonction du tarif suivant :
-a)
-b)
-
-analyses périodiques, par interprétation
-analyses de reconstitution, par interprétation
-
-15 F
-25 F
-
+Art. 101 (7)
 Art. 102 Expertises viticoles
 1 Les expertises viticoles font l'objet d'un émolument en fonction du barème suivant :
 a) si la valeur de l'expertise est inférieure ou égale
@@ -798,44 +769,31 @@ a) si la valeur de l'expertise est inférieure ou égale
 
 140 F
 
-b)
+b) si la valeur de l'expertise est supérieure à 1 000 F mais inférieure ou égale à 5 000 F
 
 270 F
 
-c)
-d)
+c) si la valeur de l'expertise est supérieure à 5 000 F mais inférieure ou égale à 10 000 F 400 F
+d) si la valeur de l'expertise est supérieure à 10 000 F
 
-si la valeur de l'expertise est supérieure à 1 000 F mais inférieure ou égale à 5 000 F
-si la valeur de l'expertise est supérieure à 5 000 F mais inférieure ou égale à 10 000 F
-
-400 F
 670 F
-
-si la valeur de l'expertise est supérieure à 10 000 F
 
 2 Les frais extraordinaires occasionnés par une expertise particulièrement complexe peuvent être facturés en sus, au prix coûtant.
 Art. 103 Analyse et examen organoleptique des AOC
 La direction générale perçoit, sous réserve que la prestation ne soit pas autofinancée, l'émolument suivant pour chaque vin dégusté par la commission AOC :
-a)
-b)
+a) vin sélectionné
 
 100 F
 
-vin sélectionné
-demande spontanée de l'encaveur
-
-150 F
+b) demande spontanée de l'encaveur 150 F
 
 Art. 104 Requête en autorisation de plantation de nouvelles vignes
 La direction générale perçoit les émoluments suivants, fixés en fonction de la surface de plantation requise :
-a)
-b)
-
-jusqu'à 10 000 m²
-supérieure à 10 000 m²
+a) jusqu'à 10 000 m²
 
 150 F
-300 F
+
+b) supérieure à 10 000 m² 300 F
 
 Art. 105 Extrait du registre des vignes
 1 La délivrance d'un extrait du registre des vignes donne lieu à la perception d'un émolument de base de 40 F, lorsque celle-ci ne s'inscrit pas dans le cadre du processus du contrôle
@@ -847,45 +805,52 @@ a) parcelle
 
 b) parcelles d'un exploitant, d'une surface totale :
 1°
-2°
-3°
 
 inférieure à 5 hectares
-entre 5 et 10 hectares
-supérieure à 10 hectares
 
 10 F
+
+2°
+
+entre 5 et 10 hectares
+
 20 F
+
+3°
+
+supérieure à 10 hectares
+
 30 F
 
 c) parcelles d'une commune, d'une surface totale :
 1°
-2°
-3°
 
 inférieure à 10 hectares
+
+20 F
+
+2°
+
 entre 10 et 100 hectares
+
+40 F
+
+3°
+
 supérieure à 100 hectares
+
+60 F
 
 d) parcelles du canton
 
-20 F
-40 F
-60 F
 500 F
 
 Art. 106 Impression de plans
 1 L'impression et la délivrance d'un plan donne lieu à la perception d'un émolument en fonction du format requis :
-a)
-b)
-c)
+a) formats A3 et A4 25 F
+b) formats A1 et A2 35 F
+c) format A0
 
-formats A3 et A4
-formats A1 et A2
-format A0
-
-25 F
-35 F
 45 F
 
 2 Pour les impressions spéciales ou en grand nombre, un tarif de 90 F par heure est appliqué.
@@ -901,7 +866,6 @@ Art. 109 Clause abrogatoire
 Le règlement d'application de la loi sur la viticulture, du 25 juillet 2001, ainsi que le règlement sur les vins genevois, du 28 juin 2000, sont abrogés.
 Art. 110 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-
 Art. 111 Dispositions transitoires
 1 Les cépages à l'essai au sens de l'article 33 sont admis en AOC Premier cru jusqu'au millésime 2011.
 2 Les vins des millésimes 2009 et 2010 issus des aires géographiques de production communales et régionales au sens des articles 58 et 59 peuvent être étiquetés, en remplacement
@@ -913,6 +877,70 @@ sous réserve qu'elles aient bénéficié antérieurement et légalement d'une a
 Modification du 24 juillet 2013
 
 4 Jusqu'au 31 décembre 2014, le rendement autorisé des vins mousseux de cépages blancs au sens de l'article 61, chiffre 2, lettre a, est limité à 104 hl/hectare. (4)
+Modifications du 12 octobre 2016
+
+5 Les vins issus des raisins de la vendange 2015 ou antérieures peuvent être élaborés, étiquetés et commercialisés selon l'ancien droit jusqu'à épuisement des stocks. (7)
+6 Les entreprises dont le nom de domaine est formé avec le terme « château » disposent d'un délai de 2 ans à compter de l'entrée en vigueur des modifications du 12 octobre 2016
+pour se conformer à l'article 29, alinéa 4, et adapter leurs étiquettes.(7)
+7 Les frais de contrôle prévus à l'article 76, alinéa 4, sont facturés aux assujettis selon une participation fixée progressivement à compter de l'entrée en vigueur des modifications du 12
+octobre 2016 :
+a) première année : 65%;
+b) deuxième année : 85%. (7)
+
+ANNEXE(7)
+Liste des cépages européens blancs autorisés en AOC
+1° aligoté;
+2° altesse;
+3° arvine;
+4° auxerrois;
+5° chardonnay;
+6° charmont;
+7° chasselas;
+8° chenin;
+9° doral;
+10° findling;
+11° gewürtzraminer;
+12° kerner;
+13° muscat;
+14° pinot blanc;
+15° pinot gris;
+16° riesling;
+17° riesling-sylvaner;
+18° sauvignon blanc;
+19° sauvignon gris;
+20° savagnin blanc;
+21° scheurebe;
+22° sémillon;
+23° sylvaner;
+24° viognier.
+Liste des cépages européens rouges autorisés en AOC
+1° ancellotta;
+2° cabernet franc;
+3° cabernet sauvignon;
+4° carminoir;
+5° cornalin;
+6° dakapo;
+7° diolinoir;
+8° dornfelder;
+9° dunkelfelder;
+10° galotta;
+11° gamaret;
+12° gamay;
+13° garanoir;
+14° grenache;
+15° malbec;
+16° mara;
+17° marselan;
+18° merlot;
+19° mondeuse rouge;
+20° pinot noir;
+21° syrah.
+Liste des cépages interspécifiques blancs autorisés en AOC
+1° johanniter.
+Liste des cépages interspécifiques rouges autorisés en AOC
+1° divico;
+2° landot 244;
+3° seibel 5455/Plantet.
 
 RSG
 
@@ -922,35 +950,41 @@ M 2 50.05
 
 R sur la vigne et les vins de Genève
 
-Date d'adoption
+Date
+d'adoption
 
-Entrée en vigueur
+Entrée en
+vigueur
 
 20.05.2009
 
 28.05.2009
 
+1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
 10.03.2010
+2. n. : 4°cons., 57A, 57B, 58/4, 59/5, 61A, 111/3;
 09.06.2010
+n.t. : 10/1, 10/4, 57, 58/1, 59/1
+3. n.t. : rectification selon 7C/1, B 2 05 (5/1c)
+03.09.2012
+4. n. : 111/4
+24.07.2013
+5. n.t. : 3/1, 24/5; a. : 5/2
+25.11.2015
+6. n.t. : 4/2; a. : 4/1, 4/4
+16.12.2015
+7. n. : 8/j, 30A, ( d. : sections 2-3 du chap. II >> sections 3-4 du chap. II) section 2 du chap. II, 36A, 36B, 36C, 36D, 36E, 36F, 36G, 36H, 47A, 59A, 76/4, 111/5, 111/6,12.10.2016
+111/7, annexe;
+n.t. : 29/4, 32, 42/1a, 42/1b, 47, 77, 78/1, 99;
+a. : 35, 44, 81/b (d. : 81/c-g >> 81/b-f), 84, 101
 
 01.06.2010
 01.08.2010
 
-03.09.2012
-24.07.2013
-25.11.2015
-16.12.2015
+Modifications :
 
 03.09.2012
 31.07.2013
 17.05.2016
 19.12.2015
-
-Modifications :
-1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
-2. n. : 4°cons., 57A, 57B, 58/4, 59/5, 61A, 111/3;
-n.t. : 10/1, 10/4, 57, 58/1, 59/1
-3. n.t. : rectification selon 7C/1, B 2 05 (5/1c)
-4. n. : 111/4
-5. n.t. : 3/1, 24/5; a. : 5/2
-6. n.t. : 4/2; a. : 4/1, 4/4
+19.10.2016
