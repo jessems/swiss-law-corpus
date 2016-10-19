@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2015-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20150615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20150615-it-pdf-a.pdf"
+version: "2016-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20161020/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20161020-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ Entrato in vigore per la Svizzera il 28 agosto 1973
 Emendamenti adottati il 18 agosto 1994
 Entrata in vigore il 16 ottobre 1995
 
-(Stato 15 giugno 2015)
+(Stato 20 ottobre 2016)
 
 Preambolo
 Le Parti contraenti,
@@ -397,8 +397,8 @@ Circolazione stradale
 
 Appendice 1
 
-Composizione e regolamento interno del Comitato
-di amministrazione
+Composizione e regolamento interno del Comitato di
+amministrazione
 Art. 1
 Il Comitato di amministrazione è composto da tutte le Parti dell’Accordo emendato.
 Art. 2
@@ -463,10 +463,9 @@ equipaggiamenti o pezzi in corso di produzione la conformità al tipo omologato.
 Occorre che l’autorità che rilascia l’omologazione di tipo sia soddisfatta,
 verificandolo, del modo in cui si adempie al paragrafo 1.1, ma la verifica
 può anche essere effettuata, a nome e su domanda dell’autorità che rilascia
-l’omologazione di tipo, dall’autorità di omologazione di un’altra Parte
-contraente. In questo caso, quest’ultima autorità di omologazione rilascia
-una dichiarazione di conformità, indicando le zone e le unità di produzione
-che ha visitato per quel che riguarda il/i prodotto/i oggetto di una richiesta dì
+l’omologazione di tipo, dall’autorità di omologazione di un’altra Parte contraente. In questo caso, quest’ultima autorità di omologazione rilascia una
+dichiarazione di conformità, indicando le zone e le unità di produzione che
+ha visitato per quel che riguarda il/i prodotto/i oggetto di una richiesta dì
 omologazione di tipo.
 
 1.3.
@@ -474,10 +473,9 @@ omologazione di tipo.
 L’autorità di omologazione deve parimenti accettare la registrazione del
 fabbricante secondo la norma ISO-9002 (che garantisce il/i prodotto/i da
 omologare) o di una norma di omologazione equivalente, che adempia alle
-prescrizioni del paragrafo 1.1. Il fabbricante deve fornire le informazioni
-relative alla registrazione e impegnarsi a informare l’autorità
-d’omologazione di ogni modifica che abbia un’incidenza sulla validità o
-sull’oggetto della registrazione.
+prescrizioni del paragrafo 1.1. Il fabbricante deve fornire le informazioni relative alla registrazione e impegnarsi a informare l’autorità d’omologazione
+di ogni modifica che abbia un’incidenza sulla validità o sull’oggetto della
+registrazione.
 
 1.4.
 
@@ -492,14 +490,14 @@ Conformità della produzione
 2.1.
 
 Ogni veicolo, equipaggiamento o pezzo, omologato in virtù del presente
-Accordo o di un regolamento distinto, deve essere fabbricato conformemente al tipo omologato e deve soddisfare le prescrizioni del presente allegato e
-di ogni regolamento distinto.
+Accordo o di un regolamento distinto, deve essere fabbricato conformemente
+al tipo omologato e deve soddisfare le prescrizioni del presente allegato e di
+ogni regolamento distinto.
 
 2.2.
 
 L’autorità di omologazione di una Parte contraente che rilascia un’omologazione di tipo deve assicurarsi che esistano disposizioni adeguate e programmi di ispezione documentati, da convenire con il fabbricante per ogni
-omologazione, affinché siano effettuati a intervalli prescritti le prove o i controlli connessi necessari per verificare se la produzione resta conforme al
-tipo omologato, ivi comprese, se occorre, le prove prescritte nel regolamento
+omologazione, affinché siano effettuati a intervalli prescritti le prove o i controlli connessi necessari per verificare se la produzione resta conforme al tipo omologato, ivi comprese, se occorre, le prove prescritte nel regolamento
 distinto.
 
 2.3.
@@ -521,7 +519,8 @@ controllo della conformità.
 2.3.3. Garantire che i dati concernenti i risultati delle prove siano registrati e che i
 documenti annessi siano tenuti a disposizione durante un periodo prestabilito
 in accordo con l’autorità di omologazione. Questo periodo non dovrà superare i dieci anni.
-2.3.4. Analizzare i risultati di ogni tipo di prova, al fine di controllare e di assicurare la stabilità delle caratteristiche del prodotto, tenendo conto delle variazioni inerenti a una produzione industriale.
+2.3.4. Analizzare i risultati di ogni tipo di prova, al fine di controllare e di assicurare la stabilità delle caratteristiche del prodotto, tenendo conto delle variazioni
+inerenti a una produzione industriale.
 2.3.5. Fare in modo che per ogni tipo dì prodotto siano effettuati almeno i controlli
 prescritti nella presente appendice e le prove previste nei regolamenti distinti
 applicabili.
@@ -532,8 +531,7 @@ nuova campionatura e da una nuova prova. Saranno prese tutte le disposizioni nec
 L’autorità che ha rilasciato l’omologazione di tipo può verificare in qualsiasi
 momento i metodi di controllo della conformità applicati ad ogni unità di
 produzione. La frequenza normale di queste verifiche deve essere compatibile con le (eventuali) disposizioni accettate in conformità dei paragrafi 1.2. e
-1.3. del presente allegato e deve essere di natura tale da assicurare che i
-controlli pertinenti siano esaminati nel corso di un periodo compatibile con il
+1.3. del presente allegato e deve essere di natura tale da assicurare che i controlli pertinenti siano esaminati nel corso di un periodo compatibile con il
 clima di fiducia creato dall’autorità di omologazione.
 
 2.4.1. Durante ogni ispezione i registri di prova e i registri di produzione devono
@@ -567,7 +565,7 @@ di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 
 0.741.411
 
-Campo d’applicazione il 31 marzo 20145
+Campo d’applicazione il 20 ottobre 20165
 Stati partecipanti
 
 Ratifica
@@ -595,6 +593,7 @@ Egitto
 Estonia*
 Finlandia
 Francia
+Georgia
 Germania*
 Giappone*
 Grecia
@@ -605,13 +604,11 @@ Lituania
 Lussemburgo
 Macedonia
 Malaysia*
+Moldavia
 Montenegro
 Norvegia
 Nuova Zelanda*
 Paesi Bassi
-Polonia*
-Portogallo
-Regno Unito
 
 6 settembre 2011 A
 25 febbraio
@@ -641,6 +638,8 @@ Regno Unito
 1976 A
 26 giugno
 1958 F
+26 marzo
+2015 A
 29 novembre 1965
 25 settembre 1998 A
 6 ottobre
@@ -657,6 +656,7 @@ Regno Unito
 1998 S
 3 febbraio
 2006 A
+21 settembre 2016 A
 23 ottobre
 2006 S
 3 febbraio
@@ -664,12 +664,6 @@ Regno Unito
 27 novembre 2001 A
 30 giugno
 1960
-12 gennaio
-1979 A
-29 gennaio
-1980 A
-15 gennaio
-1963 A
 
 5 novembre
 25 aprile
@@ -687,6 +681,7 @@ Regno Unito
 1° maggio
 17 settembre
 20 giugno
+25 maggio
 28 gennaio
 24 novembre
 5 dicembre
@@ -697,13 +692,11 @@ Regno Unito
 12 dicembre
 17 novembre
 4 aprile
+20 novembre
 3 giugno
 4 aprile
 26 gennaio
 29 agosto
-13 marzo
-29 marzo
-16 marzo
 
 5
 
@@ -723,6 +716,7 @@ Regno Unito
 1995
 1976
 1959
+2015
 1966
 1998
 1992
@@ -733,18 +727,17 @@ Regno Unito
 1971
 1991
 2006
+2016
 2006
 1975
 2002
 1960
-1979
-1980
-1963
 
-RU 1973 1475, 1977 767, 1980 673, 1987 1185, 1996 2172, 2005 1235, 2007 4401, 2010
-4213, 2011 891 e 2014 891.
+RU 1973 1468, 1977 767, 1980 673, 1987 1185, 1996 2170, 2005 1235, 2007 4401, 2010
+4213, 2011 891, 2014 891 e 2016 3693.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+DFAE (www.eda.admin.ch > Politica estera > Diritto internazionale pubblico > Trattati
+internazionali).
 
 15
 
@@ -761,8 +754,12 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Polonia*
+Portogallo
+Regno Unito
 Romania*
 Russia*
+San Marino
 Serbia
 Slovacchia
 Slovenia
@@ -777,8 +774,12 @@ Ucraina*
 Ungheria*
 Unione europea*
 
+12 gennaio
+29 gennaio
+15 gennaio
 23 dicembre
 19 dicembre
+27 novembre
 12 marzo
 28 maggio
 3 novembre
@@ -799,8 +800,12 @@ Unione europea*
 
 Entrata in vigore
 
+1979 A
+1980 A
+1963 A
 1976 A
 1986 A
+2015 A
 2001 S
 1993 S
 1992 S
@@ -815,8 +820,12 @@ Entrata in vigore
 1960
 1998 A
 
+13 marzo
+29 marzo
+16 marzo
 21 febbraio
 17 febbraio
+26 gennaio
 27 aprile
 1° gennaio
 25 giugno
@@ -831,8 +840,12 @@ Entrata in vigore
 2 luglio
 24 marzo
 
+1979
+1980
+1963
 1977
 1987
+2016
 1992
 1993
 1991
@@ -886,14 +899,12 @@ Applicato dalla Svizzera dal 2 febbraio 1996
 
 6
 
-Il testo dei Reg. e dei loro campi d’applicazione non sono pubblicati nella RU. Il testo può
-essere richiesto all’Ufficio federale delle strade (USTRA), 3003 Berna o essere consultato
-sul sito Internet dell’Organizzazione delle Nazioni Unite:
-www.unece.org/trans/main/wp29/wp29regs.html
-I campi d’applicazione possono essere consultati sul sito Internet dell’Organizzazione
-delle Nazioni Unite:
-www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-(RU 2005 3765, 2011 891, 2014 2611 e 2015 2435).
+Il testo dei reg. e dei loro campi d’applicazione non sono pubblicati nella RU. Possono
+essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
+www.unece.org/trans/main/wp29/wp29regs.html, (reg.)
+www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html, (campi)
+o richiesti all’Ufficio federale delle strade (USTRA), 3003 Berna.
+(RU 2005 3765, 2011 891, 2014 2611, 2015 2435 e 2016 3693).
 
 17
 
@@ -943,8 +954,8 @@ di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 0.741.411
 
 Regolamento n. 13-H allegato all’accordo
-Prescrizioni uniformi sulle condizioni unitarie per l’omologazione
-delle autovetture per quanto concerne i freni
+Prescrizioni uniformi sulle condizioni unitarie per l’omologazione delle
+autovetture per quanto concerne i freni
 Applicato dalla Svizzera dall’11 maggio 1998
 
 Regolamento n. 14 allegato all’accordo
@@ -1045,9 +1056,9 @@ veicoli a motore
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 32 allegato all’accordo
-Prescrizioni uniformi relative all’omologazione dei veicoli a motore
-concernente il comportamento della struttura dei veicolo in caso di urto dalla
-parte posteriore
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore concernente
+il comportamento della struttura dei veicolo in caso di urto dalla parte
+posteriore
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 21
@@ -1057,14 +1068,13 @@ Applicato dalla Svizzera dal 2 febbraio 1996
 Circolazione stradale
 
 Regolamento n. 33 allegato all’accordo
-Prescrizioni uniformi relative all’omologazione dei veicoli a motore
-concernente il comportamento della struttura del veicolo in caso di urto
-frontale
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore concernente
+il comportamento della struttura del veicolo in caso di urto frontale
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 37 allegato all’accordo
-Prescrizioni uniformi relative all’omologazione delle lampadine
-a incandescenza per i fari omologati dei veicoli a motore e loro rimorchi
+Prescrizioni uniformi relative all’omologazione delle lampadine a
+incandescenza per i fari omologati dei veicoli a motore e loro rimorchi
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 38 allegato all’accordo
@@ -1184,8 +1194,8 @@ luce di profondità per ciclomotori
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 77 allegato all’accordo
-Prescrizioni uniformi relative all’omologazione delle luci di posteggio
-per veicoli a motore
+Prescrizioni uniformi relative all’omologazione delle luci di posteggio per
+veicoli a motore
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 79 allegato all’accordo
@@ -1194,9 +1204,9 @@ il dispositivo di guida
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 80 allegato all’accordo
-Prescrizioni uniformi sulle condizioni uniformi per l’omologazione
-dei sedili degli autobus come anche di questi veicoli per quanto concerne
-la resistenza dei sedili e dei loro ancoraggi
+Prescrizioni uniformi sulle condizioni uniformi per l’omologazione dei sedili
+degli autobus come anche di questi veicoli per quanto concerne la resistenza dei
+sedili e dei loro ancoraggi
 Applicato dalla Svizzera dal 12 febbraio 2011
 
 Regolamento n. 82 allegato all’accordo
@@ -1206,10 +1216,9 @@ Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 83 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei veicoli per quanto riguarda
-l’emissione di materie inquinanti dal motore secondo le esigenze di consumo
-di carburante
+l’emissione di materie inquinanti dal motore secondo le esigenze di consumo di
+carburante
 Applicato dalla Svizzera dal 2 febbraio 1996
-
 25
 
 0.741.411
@@ -1228,8 +1237,8 @@ riguarda la misurazione della potenza utile
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 87 allegato all’accordo
-Prescrizioni uniformi sulle condizioni unitarie per l’omologazione delle luci
-di circolazione diurna per veicoli a motore
+Prescrizioni uniformi sulle condizioni unitarie per l’omologazione delle luci di
+circolazione diurna per veicoli a motore
 Applicato dalla Svizzera dal 12 febbraio 2011
 
 Regolamento n. 88 allegato all’accordo
@@ -1243,8 +1252,8 @@ per veicoli a motore e loro rimorchi
 Applicato dalla Svizzera dal 2 febbraio 1996
 
 Regolamento n. 98 allegato all’accordo
-Prescrizioni uniformi sulle condizioni uniformi per l’omologazione
-dei proiettori dei veicoli a motore muniti di sorgenti luminose a scarica
+Prescrizioni uniformi sulle condizioni uniformi per l’omologazione dei
+proiettori dei veicoli a motore muniti di sorgenti luminose a scarica
 Applicato dalla Svizzera dal 12 febbraio 2011
 
 26
@@ -1282,8 +1291,8 @@ II. dei veicoli per quanto concerne l’installazione di un tipo omologato di DA
 Applicato dalla Svizzera dal 13 dicembre 1996
 
 Regolamento n. 103 allegato all’accordo
-Condizioni uniformi per l’omologazione di catalizzatori di sostituzione
-per i veicoli a motore
+Condizioni uniformi per l’omologazione di catalizzatori di sostituzione per i
+veicoli a motore
 Applicato dalla Svizzera dal 23 febbraio 1997
 
 27
@@ -1309,8 +1318,8 @@ Applicato dalla Svizzera dal 7 maggio 1998
 
 Regolamento n. 107 allegato all’accordo
 Condizioni unitarie per l’omologazione dei veicoli a due piani adibiti al
-trasporto di viaggiatori per quanto concerne le loro caratteristiche generali
-di costruzione
+trasporto di viaggiatori per quanto concerne le loro caratteristiche generali di
+costruzione
 Applicato dalla Svizzera dal 18 giugno 1998
 
 Regolamento n. 108 allegato all’accordo
@@ -1334,11 +1343,11 @@ di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 
 Regolamento n. 110 allegato all’accordo
 Condizioni unitarie per l’omologazione di:
-I. parti di costruzione speciali per veicoli a motore nel cui sistema
-di propulsione viene impiegato gas naturale compresso (GNC);
+I. parti di costruzione speciali per veicoli a motore nel cui sistema di
+propulsione viene impiegato gas naturale compresso (GNC);
 II. veicoli comprendenti l’installazione di parti di costruzione speciali di un tipo
-omologato per l’impiego di gas naturale compresso (GNC) nel suo sistema
-di propulsione.
+omologato per l’impiego di gas naturale compresso (GNC) nel suo sistema di
+propulsione.
 Applicato dalla Svizzera dal 28 dicembre 2000
 
 Regolamento n. 111 allegato all’accordo
@@ -1348,22 +1357,22 @@ Applicato dalla Svizzera dal 28 dicembre 2000
 
 Regolamento n. 112 allegato all’accordo
 Condizioni unitarie per l’omologazione dei fari a luce anabbagliante
-asimmetrica o dei fari di profondità oppure di entrambi i tipi di fari su
-veicoli a motore equipaggiati con lampade a incandescenza
+asimmetrica o dei fari di profondità oppure di entrambi i tipi di fari su veicoli a
+motore equipaggiati con lampade a incandescenza
 Applicato dalla Svizzera dal 21 settembre 2001
 
 Regolamento n. 113 allegato all’accordo
 Condizioni unitarie per l’omologazione dei fari a luce anabbagliante
-asimmetrica o dei fari di profondità oppure di entrambi i tipi di fari su
-veicoli a motore equipaggiati con lampade a incandescenza
+asimmetrica o dei fari di profondità oppure di entrambi i tipi di fari su veicoli a
+motore equipaggiati con lampade a incandescenza
 Applicato dalla Svizzera dal 21 settembre 2001
 
 Regolamento n. 114 allegato all’accordo
 Prescrizioni uniformi concernenti l’approvazione:
 I. del modulo airbag per la sostituzione di un sistema airbag;
 II. della sostituzione di volante equipaggiato con un airbag di tipo omologato;
-III. della sostituzione di un sistema airbag diverso da quello installato
-sul volante.
+III. della sostituzione di un sistema airbag diverso da quello installato sul
+volante.
 Applicato dalla Svizzera dal 1° febbraio 2003
 29
 
@@ -1382,14 +1391,14 @@ nel sistema di propulsione.
 Applicato dalla Svizzera dal 30 ottobre 2003
 
 Regolamento n. 116 allegato all’accordo
-Prescrizioni uniformi sulle condizioni tecniche unitarie concernenti
-la protezione dei veicoli a motore contro un impiego non autorizzato
+Prescrizioni uniformi sulle condizioni tecniche unitarie concernenti la
+protezione dei veicoli a motore contro un impiego non autorizzato
 Applicato dalla Svizzera dal 6 aprile 2005
 
 Regolamento n. 117 allegato all’accordo
-Prescrizioni uniformi sulle condizioni unitarie per l’omologazione
-degli pneumatici per quanto concerne il rumore di rotolamento e l’aderenza
-su suolo bagnato
+Prescrizioni uniformi sulle condizioni unitarie per l’omologazione degli
+pneumatici per quanto concerne il rumore di rotolamento e l’aderenza su suolo
+bagnato
 Applicato dalla Svizzera dal 6 aprile 2005
 
 Regolamento n. 118 allegato all’accordo
@@ -1399,8 +1408,8 @@ veicoli a motore
 Applicato dalla Svizzera dal 6 aprile 2005
 
 Regolamento n. 119 allegato all’accordo
-Prescrizioni uniformi sulle condizioni unitarie per l’omologazione dei fari
-di svolta per veicoli a motore
+Prescrizioni uniformi sulle condizioni unitarie per l’omologazione dei fari di
+svolta per veicoli a motore
 Applicato dalla Svizzera dal 6 aprile 2005
 
 30
@@ -1413,21 +1422,21 @@ di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 0.741.411
 
 Regolamento n. 120 allegato all’accordo
-Prescrizioni uniformi sulle condizioni unitarie per l’omologazione di motori
-a combustione interna per trattori agricoli e forestali nonché per macchine
-mobili non stradali per quanto concerne la misurazione della potenza effettiva,
-della coppia effettiva e del consumo specifico di carburante
+Prescrizioni uniformi sulle condizioni unitarie per l’omologazione di motori a
+combustione interna per trattori agricoli e forestali nonché per macchine mobili
+non stradali per quanto concerne la misurazione della potenza effettiva, della
+coppia effettiva e del consumo specifico di carburante
 Applicato dalla Svizzera dal 6 aprile 2005
 
 Regolamento n. 121 allegato all’accordo
-Prescrizioni uniformi sulle prescrizioni unitarie relative all’omologazione
-dei veicoli e concernenti la sistemazione e l’identificazione dei comandi
-manuali, spie e indicatori
+Prescrizioni uniformi sulle prescrizioni unitarie relative all’omologazione dei
+veicoli e concernenti la sistemazione e l’identificazione dei comandi manuali,
+spie e indicatori
 Applicato dalla Svizzera dal 18 gennaio 2006
 
 Regolamento n. 122 allegato all’accordo
-Prescrizioni uniformi sulle prescrizioni unitarie relative all’omologazione
-dei veicoli delle classi M, N e O dotati di dispositivi di riscaldamento
+Prescrizioni uniformi sulle prescrizioni unitarie relative all’omologazione dei
+veicoli delle classi M, N e O dotati di dispositivi di riscaldamento
 Applicato dalla Svizzera dal 18 gennaio 2006
 
 Regolamento n. 123 allegato all’accordo
@@ -1436,13 +1445,13 @@ di fari direzionali anteriori (AFS) per autoveicoli
 Applicato dalla Svizzera dal 2 febbraio 2007
 
 Regolamento n. 124 allegato all’accordo
-Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di ruote
-per autovetture e loro rimorchi
+Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di ruote per
+autovetture e loro rimorchi
 Applicato dalla Svizzera dal 2 febbraio 2007
 
 Regolamento n. 125 allegato all’accordo
-Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di veicoli
-a motore per quanto concerne il campo visivo anteriore del conducente
+Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di veicoli a
+motore per quanto concerne il campo visivo anteriore del conducente
 Applicato dalla Svizzera dal 9 novembre 2007
 31
 
@@ -1451,9 +1460,9 @@ Applicato dalla Svizzera dal 9 novembre 2007
 Circolazione stradale
 
 Regolamento n. 126 allegato all’accordo
-Prescrizioni uniformi sulle condizioni uniformi per l’omologazione
-di sistemi di separazione installabili per la protezione dei passeggeri
-da spostamenti di bagagli
+Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di sistemi di
+separazione installabili per la protezione dei passeggeri da spostamenti di
+bagagli
 Applicato dalla Svizzera dal 9 novembre 2007
 
 Regolamento n. 127 allegato all’accordo
@@ -1462,8 +1471,8 @@ concerne la protezione dei pedoni
 Applicato dalla Svizzera dal 17 novembre 2012
 
 Regolamento n. 128 allegato all’accordo
-Prescrizioni uniformi relative all’omologazione di sorgenti luminose LED
-da utilizzare in unità di illuminazione omologate di veicoli a motore e loro
+Prescrizioni uniformi relative all’omologazione di sorgenti luminose LED da
+utilizzare in unità di illuminazione omologate di veicoli a motore e loro
 rimorchi
 Applicato dalla Svizzera dal 17 novembre 2012
 
@@ -1472,6 +1481,7 @@ Prescrizioni uniformi relative all’omologazione dei sistemi di ritenuta per
 fanciulli ulteriormente sviluppati (ECRS)
 Applicato dalla Svizzera dal 9 luglio 2013
 
+Regolamento n. 130 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione di veicoli a motore per quanto
 concerne il sistema d’avviso di deviazione dalla corsia di marcia (LDWS)
 Applicato dalla Svizzera dal 9 luglio 2013
@@ -1493,8 +1503,8 @@ di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 Regolamento n. 132 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di
 controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori agricoli e
-forestali nonché macchine e apparecchi mobili, equipaggiati di motori
-ad accensione a compressione
+forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad
+accensione a compressione
 Applicato dalla Svizzera dal 17 giugno 2014
 
 Regolamento n. 133 allegato all’accordo
@@ -1513,10 +1523,27 @@ Prescrizioni uniformi relative all’omologazione dei veicoli per quanto concern
 il loro comportamento in caso d’urto laterale contro un palo
 Applicato dalla Svizzera dal 15 giugno 2015
 
+Regolamento n. 136 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli della categorie L per
+quanto concerne le condizioni speciali applicabili al gruppo propulsione
+elettrico
+Applicato dalla Svizzera dal 20 gennaio 2016
+
 33
 
 0.741.411
 
-34
-
 Circolazione stradale
+
+Regolamento n. 137 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle automobili per quanto
+concerne la protezione degli occupanti in caso di collisione frontale, con messa
+a fuoco sui sistemi di ritenuta
+Applicato dalla Svizzera dal 9 giugno 2016
+
+Regolamento n. 138 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli stradali silenziosi
+per quanto concerne la loro percepibilità ridotta
+Applicato dalla Svizzera dal 5 ottobre 2016
+
+34

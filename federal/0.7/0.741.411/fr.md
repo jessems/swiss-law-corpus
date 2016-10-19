@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2015-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20150615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20150615-fr-pdf-a.pdf"
+version: "2016-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20161020/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20161020-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,9 +27,7 @@ Entré en vigueur pour la Suisse le 28 août 1973
 Amendements adoptés le 18 août 1994
 Entrés en vigueur le 16 octobre 1995
 
-(Etat le 15
-
-juin 2015)
+(Etat le 20 octobre 2016)
 
 Préambule
 Les Parties contractantes,
@@ -95,6 +93,9 @@ Le règlement est réputé adopté sauf si, pendant la période de six mois suiv
 de notification par le Secrétaire général, plus d’un tiers des Parties contractantes à la
 date de la notification ont informé le Secrétaire général de leur désaccord avec le
 règlement.
+Le règlement précise:
+(a) les véhicules à roues, les équipements ou les pièces visés;
+(b) les prescriptions techniques qui, s’il y a lieu, comprennent des variantes;
 
 2
 
@@ -105,9 +106,6 @@ réciproque des homologations. Ac.
 
 0.741.411
 
-Le règlement précise:
-(a) les véhicules à roues, les équipements ou les pièces visés;
-(b) les prescriptions techniques qui, s’il y a lieu, comprennent des variantes;
 (c) les méthodes d’essais prévues pour démontrer que les performances satisfont
 aux prescriptions;
 (d) les conditions régissant l’octroi de l’homologation de type et leur reconnaissance réciproque y compris, le cas échéant, les marques d’homologation, et
@@ -142,14 +140,15 @@ retrait.
 Si une Partie contractante cesse de délivrer des homologations au titre d’un règlement, elle a les obligations suivantes:
 Maintenir des conditions convenables pour le contrôle de la fabrication de produits
 pour lesquels elle a accordé jusque-là des homologations de type;
+Prendre les mesures nécessaires énoncées à l’art. 4 quand elle est avisée qu’il y a
+non-conformité par une Partie contractante qui continue à appliquer le règlement;
+
 3
 
 0.741.411
 
 Circulation routière
 
-Prendre les mesures nécessaires énoncées à l’art. 4 quand elle est avisée qu’il y a
-non-conformité par une Partie contractante qui continue à appliquer le règlement;
 Continuer à notifier les autorités compétentes des autres Parties contractantes du
 retrait des homologations comme indiqué à l’article 5;
 Continuer d’accorder des extensions concernant les homologations existantes.
@@ -184,7 +183,9 @@ Si les autorités compétentes d’une Partie contractante appliquant un règlem
 système d’homologation de type constatent que certains véhicules à roues, équipements ou pièces portant les marques d’homologation délivrées en vertu de ce règlement par l’une des Parties contractantes ne sont pas conforme au type homologué,
 elles en avisent les autorités compétentes de la Partie contractante qui a délivré
 l’homologation. Cette Partie contractante prend alors les mesures nécessaires pour
-
+rétablir la conformité de la fabrication aux types homologués et avise les autres
+Parties contractantes qui appliquent le règlement par le système d’homologation de
+type des mesures prises à cet effet, mesures qui peuvent s’étendre, le cas échéant,
 4
 
 Adoption de prescriptions techniques uniformes applicables aux
@@ -194,9 +195,6 @@ réciproque des homologations. Ac.
 
 0.741.411
 
-rétablir la conformité de la fabrication aux types homologués et avise les autres
-Parties contractantes qui appliquent le règlement par le système d’homologation de
-type des mesures prises à cet effet, mesures qui peuvent s’étendre, le cas échéant,
 jusqu’au retrait de l’homologation. Quand la sécurité de la circulation routière ou
 l’environnement risquent d’être compromis, la Partie contractante qui a délivré
 l’homologation, après avoir été informée de la non conformité au(x) type(s) homologué(s), avise toutes les autres Parties contractantes de la situation. Ces dernières
@@ -228,14 +226,15 @@ du par. 11 du mandat de cette Commission et les organisations d’intégration �
 des compétences dans les domaines couverts par le présent Accord, notamment pour
 prendre des décisions ayant force obligatoire à leur égard, peuvent devenir Parties
 contractantes au présent Accord.
+Pour le calcul du nombre de voix aux fins de l’article premier, par. 2, et de l’art. 12,
+par. 2, les organisations d’intégration économique régionale disposent d’un nombre
+
 5
 
 0.741.411
 
 Circulation routière
 
-Pour le calcul du nombre de voix aux fins de l’article premier, par. 2, et de l’art. 12,
-par. 2, les organisations d’intégration économique régionale disposent d’un nombre
 de voix égal au nombre de leurs Etats membres qui sont Membres de l’Organisation
 des Nations Unies.
 3. L’adhésion à l’Accord amendé de nouvelles Parties contractantes qui ne sont pas
@@ -263,7 +262,12 @@ après réception de cette notification par le Secrétaire général.
 fait, conformément au paragraphe 1 du présent article, une déclaration ayant pour
 effet de rendre le présent Accord applicable à un territoire qu’elle représente sur le
 plan international peut, conformément à l’art. 8, dénoncer l’Accord en ce qui concerne ledit territoire.
-
+Art. 10
+1. Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application du présent Accord est, autant que possible, réglé par vole
+de négociation entre les Parties en litige.
+2. Tout différend qui n’a pas été réglé par voie de négociation est soumis à
+l’arbitrage si l’une quelconque des Parties contractantes en litige le demande et est
+en conséquence, renvoyé à un ou plusieurs arbitres choisis d’un commun accord par
 6
 
 Adoption de prescriptions techniques uniformes applicables aux
@@ -273,12 +277,6 @@ réciproque des homologations. Ac.
 
 0.741.411
 
-Art. 10
-1. Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application du présent Accord est, autant que possible, réglé par vole
-de négociation entre les Parties en litige.
-2. Tout différend qui n’a pas été réglé par voie de négociation est soumis à
-l’arbitrage si l’une quelconque des Parties contractantes en litige le demande et est
-en conséquence, renvoyé à un ou plusieurs arbitres choisis d’un commun accord par
 les Parties en litige. Si, dans les trois mois à dater de la demande d’arbitrage, les
 Parties en litige n’arrivent pas à s’entendre sur le choix d’un arbitre ou des arbitres,
 l’une quelconque de ces Parties peut demander au Secrétaire général de désigner un
@@ -308,18 +306,18 @@ Parties contractantes n’appliquant que les amendements les plus récents ne so
 tenues d’accepter les homologations en vertu d’amendements antérieurs ou de
 règlements non modifiés. Toutes les Parties contractantes appliquant un règlement
 sont tenues d’accepter les homologations accordées selon l’amendement le plus
-7
-
-0.741.411
-
-Circulation routière
-
 récent même dans le cas où elles n’appliqueraient que l’un des amendements précédents à ce règlement. Après avoir été arrêté, tout amendement au règlement est
 adressé au Secrétaire général par le Comité d’administration. Le Secrétaire général
 notifie le plus tôt possible cet amendement aux Parties contractantes qui appliquent
 le règlement.
 2. Un amendement à un règlement est réputé adopté si, dans un délai de six mois à
 compter de la date où le Secrétaire général en a donné notification, plus d’un tiers
+7
+
+0.741.411
+
+Circulation routière
+
 des Parties contractantes appliquant le règlement à la date de la notification n’ont
 pas notifié au Secrétaire général leur désaccord concernant l’amendement. Si à
 l’issue de cette période plus d’un tiers des Parties contractantes appliquant le règlement n’ont pas notifié au Secrétaire général leur désaccord, celui-ci déclare le plus
@@ -355,6 +353,10 @@ d’amendement. Si une telle objection a été formulée, l’amendement est con
 comme n’ayant pas été accepté et reste sans aucun effet. En l’absence d’objections,
 l’amendement entre en vigueur pour toutes les Parties contractantes trois mois après
 l’expiration du délai de six mois prévu au par. 2 du présent article.
+Art. 14
+Outre les notifications prévues aux articles premier, 12 et 13 du présent Accord, le
+Secrétaire général notifie aux Parties contractantes:
+(a) les adhésions en vertu de l’art. 6;
 
 8
 
@@ -365,12 +367,8 @@ réciproque des homologations. Ac.
 
 0.741.411
 
-Art. 14
-Outre les notifications prévues aux articles premier, 12 et 13 du présent Accord, le
-Secrétaire général notifie aux Parties contractantes:
-(a) les adhésions en vertu de l’art. 6;
-(b) les dates auxquelles le présent Accord doit entrer en vigueur conformément
-à l’art. 7;
+(b) les dates auxquelles le présent Accord doit entrer en vigueur conformément à
+l’art. 7;
 (c) les dénonciations en vertu de l’art. 8;
 (d) les notifications reçues conformément à l’art. 9;
 (e) les déclarations et notifications reçues conformément aux par. 1 et 2 de
@@ -568,7 +566,7 @@ la conformité de production.
 
 Circulation routière
 
-Champ d’application de l’accord le 31 mars 20144
+Champ d’application de l’accord le 20 octobre 20164
 Etats parties
 
 Ratification
@@ -599,6 +597,7 @@ Espagne*
 Estonie*
 Finlande
 France
+Géorgie
 Grèce
 Hongrie*
 Italie*
@@ -609,13 +608,12 @@ Lituanie
 Luxembourg
 Macédoine
 Malaisie*
+Moldova
 Monténégro
 Norvège
 Nouvelle-Zélande*
 Pays-Bas
 Pologne*
-Portugal
-République tchèque
 
 18 avril
 6 septembre
@@ -635,6 +633,7 @@ République tchèque
 2 mars
 19 juillet
 26 juin
+26 mars
 6 octobre
 3 mai
 25 février
@@ -645,13 +644,12 @@ République tchèque
 13 octobre
 1er avril
 3 février
+21 septembre
 23 octobre
 3 février
 27 novembre
 30 juin
 12 janvier
-29 janvier
-2 juin
 
 17 juin
 5 novembre
@@ -671,6 +669,7 @@ République tchèque
 1er mai
 17 septembre
 20 juin
+25 mai
 5 décembre
 2 juillet
 26 avril
@@ -681,13 +680,12 @@ République tchèque
 12 décembre
 17 novembre
 4 avril
+20 novembre
 3 juin
 4 avril
 26 janvier
 29 août
 13 mars
-29 mars
-1er janvier
 
 4
 
@@ -711,6 +709,7 @@ République tchèque
 1995 A
 1976 A
 1958 Si
+2015 A
 1992 A
 1960
 1963
@@ -721,13 +720,12 @@ République tchèque
 1971 A
 1998 S
 2006 A
+2016 A
 2006 S
 1975 A
 2001 A
 1960
 1979 A
-1980 A
-1993 S
 
 2001
 2011
@@ -747,6 +745,7 @@ République tchèque
 1995
 1976
 1959
+2015
 1992
 1960
 1963
@@ -757,16 +756,15 @@ République tchèque
 1971
 1991
 2006
+2016
 2006
 1975
 2002
 1960
 1979
-1980
-1993
 
 RO 1973 1475, 1977 767, 1980 673, 1987 1185, 1996 2172, 2005 1235, 2007 4401,
-2010 4213, 2011 891, 2014 891.
+2010 4213, 2011 891, 2014 891, 2016 3693.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -785,9 +783,12 @@ Signature sans
 réserve de ratification
 (Si)
 
+Portugal
+République tchèque
 Roumanie*
 Royaume-Uni
 Russie*
+Saint-Marin
 Serbie
 Slovaquie
 Slovénie
@@ -799,9 +800,12 @@ Turquie*
 Ukraine*
 Union européenne (UE)*
 
+29 janvier
+2 juin
 23 décembre
 15 janvier
 19 décembre
+27 novembre
 12 mars
 28 mai
 3 novembre
@@ -813,15 +817,16 @@ Union européenne (UE)*
 1er mai
 23 janvier
 
-*
-
 0.741.411
 
 Entrée en vigueur
 
+1980 A
+1993 S
 1976 A
 1963 A
 1986 A
+2015 A
 2001 S
 1993 S
 1992 S
@@ -833,9 +838,12 @@ Entrée en vigueur
 2000 A
 1998 A
 
+29 mars
+1er janvier
 21 février
 16 mars
 17 février
+26 janvier
 27 avril
 1er janvier
 25 juin
@@ -847,9 +855,12 @@ Entrée en vigueur
 30 juin
 24 mars
 
+1980
+1993
 1977
 1963
 1987
+2016
 1992
 1993
 1991
@@ -861,12 +872,10 @@ Entrée en vigueur
 2000
 1998
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne ou être consulté en anglais à l’adresse du site
-Internet des Nations Unies:
-www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne ou être consulté en anglais à l’adresse du site Internet des Nations Unies: www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
 
 15
 
@@ -878,8 +887,8 @@ Règlements5
 
 Règlement no 1 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs pour
-véhicules automobiles émettant un faisceau-croisement asymétrique et/ou
-un faisceau-route et équipés de lampes à incandescence catégorie R2
+véhicules automobiles émettant un faisceau-croisement asymétrique et/ou un
+faisceau-route et équipés de lampes à incandescence catégorie R2
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 3 annexé à l’Accord
@@ -889,8 +898,8 @@ Mis en application par la Suisse le 2 février 1996
 
 Règlement no 4 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des dispositifs d’éclairage de
-la plaque arrière d’immatriculation des véhicules automobiles
-(à l’exception des motocycles) et de leurs remorques
+la plaque arrière d’immatriculation des véhicules automobiles (à l’exception
+des motocycles) et de leurs remorques
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 5 annexé à l’Accord
@@ -913,7 +922,7 @@ Le texte et le champ d’application des R suivants ne sont pas publiés au RO. 
 site Internet des Nations Unies: www.unece.org/trans/main/wp29/wp29regs.html.
 Le champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.htm
-(voir RO 2005 3765, 2011 891, 2014 2611, 2015 2435).
+(voir RO 2005 3765, 2011 891, 2014 2611, 2015 2435, 2016 3693).
 
 Adoption de prescriptions techniques uniformes applicables aux
 véhicules à roues, aux équipements et au pièces susceptibles d’être
@@ -924,14 +933,14 @@ réciproque des homologations. Ac.
 
 Règlement no 7 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des feux-position avant et
-arrière, des feux-stop et des feux-encombrement des véhicules à moteur
-(à l’exception des motocycles) et de leurs remorques
+arrière, des feux-stop et des feux-encombrement des véhicules à moteur (à
+l’exception des motocycles) et de leurs remorques
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 8 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs pour
-véhicules automobiles émettant un faisceau-croisement asymétrique et/ou
-un faisceau-route et équipés de lampes à incandescence halogènes H1, H2, H3,
+véhicules automobiles émettant un faisceau-croisement asymétrique et/ou un
+faisceau-route et équipés de lampes à incandescence halogènes H1, H2, H3,
 HB3, HB4 et/ou H7
 Mis en application par la Suisse le 2 février 1996
 
@@ -942,13 +951,13 @@ Mis en application par la Suisse le 12 février 2011
 
 Règlement no 12 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
-concerne la protection du conducteur contre le dispositif de conduite
-en cas de choc
+concerne la protection du conducteur contre le dispositif de conduite en cas de
+choc
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 13 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules
-des catégories M, N et 0 en ce qui concerne le freinage
+Prescriptions uniformes relatives à l’homologation des véhicules des catégories
+M, N et 0 en ce qui concerne le freinage
 Mis en application par la Suisse le 2 février 1996
 
 17
@@ -958,8 +967,8 @@ Mis en application par la Suisse le 2 février 1996
 Circulation routière
 
 Règlement no 13-H annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des voitures particulières
-en ce qui concerne le freinage
+Prescriptions uniformes relatives à l’homologation des voitures particulières en
+ce qui concerne le freinage
 Mis en application par la Suisse le 11 mai 1998
 
 Règlement no 14 annexé à l’Accord
@@ -983,9 +992,9 @@ pour véhicules automobiles
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 20 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des projecteurs
-pour véhicules automobiles émettant un faisceau-croisement asymétrique et/ou
-un faisceau-route et équipés de lampes halogènes à incandescence (lampes H4)
+Prescriptions uniformes relatives à l’homologation des projecteurs pour
+véhicules automobiles émettant un faisceau-croisement asymétrique et/ou un
+faisceau-route et équipés de lampes halogènes à incandescence (lampes H4)
 Mis en application par la Suisse le 2 février 1996
 
 18
@@ -1035,8 +1044,8 @@ Mis en application par la Suisse le 2 février 1996
 Circulation routière
 
 Règlement no 27 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des triangles
-de présignalisation
+Prescriptions uniformes relatives à l’homologation des triangles de
+présignalisation
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 28 annexé à l’Accord
@@ -1077,14 +1086,14 @@ réciproque des homologations. Ac.
 
 Règlement no 33 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
-concerne le comportement de la structure du véhicule heurté en cas
-de collision frontale
+concerne le comportement de la structure du véhicule heurté en cas de collision
+frontale
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 37 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des lampes à incandescence
-destinées à être utilisées dans les feux homologués des véhicules à moteur et
-de leurs remorques
+destinées à être utilisées dans les feux homologués des véhicules à moteur et de
+leurs remorques
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 38 annexé à l’Accord
@@ -1094,8 +1103,8 @@ Mis en application par la Suisse le 2 février 1996
 
 Règlement no 44 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des dispositifs de retenue
-pour enfants à bord des véhicules à moteur
-(«dispositifs de retenue pour enfants»)
+pour enfants à bord des véhicules à moteur («dispositifs de retenue pour
+enfants»)
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 49 annexé à l’Accord
@@ -1111,10 +1120,10 @@ Mis en application par la Suisse le 2 février 1996
 Circulation routière
 
 Règlement no 50 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des feux-position avant,
-des feux-position arrière, des feux-stop, des indicateurs de direction et des
-dispositifs d’éclairage de la plaque d’immatriculation arrière
-pour les cyclomoteurs, les motocycles et les véhicules y assimilés
+Prescriptions uniformes relatives à l’homologation des feux-position avant, des
+feux-position arrière, des feux-stop, des indicateurs de direction et des
+dispositifs d’éclairage de la plaque d’immatriculation arrière pour les
+cyclomoteurs, les motocycles et les véhicules y assimilés
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 51 annexé à l’Accord
@@ -1133,13 +1142,13 @@ d’attelage des ensembles de véhicules
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 56 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des projecteurs
-pour cyclomoteurs et véhicules y assimilés
+Prescriptions uniformes relatives à l’homologation des projecteurs pour
+cyclomoteurs et véhicules y assimilés
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 57 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des projecteurs
-pour motocycles et véhicules y assimilés
+Prescriptions uniformes relatives à l’homologation des projecteurs pour
+motocycles et véhicules y assimilés
 Mis en application par la Suisse le 2 février 1996
 
 22
@@ -1154,7 +1163,8 @@ réciproque des homologations. Ac.
 Règlement no 58 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation:
 I. des dispositifs arrière de protection anti-encastrement;
-II. des véhicules en ce qui concerne le montagne d’un dispositif arrière de protection anti-encastrement d’un type homologué;
+II. des véhicules en ce qui concerne le montagne d’un dispositif arrière de
+protection anti-encastrement d’un type homologué;
 III. des véhicules en ce qui concerne leur protection contre l’encastrement à
 l’arrière.
 Mis en application par la Suisse le 2 février 1996
@@ -1193,9 +1203,8 @@ motocycles émettant un faisceau-croisement asymétrique et un faisceau-route et
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 73 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules utilitaires,
-des remorques et des semi-remorques, en ce qui concerne leur
-protection latérale
+Prescriptions uniformes relatives à l’homologation des véhicules utilitaires, des
+remorques et des semi-remorques, en ce qui concerne leur protection latérale
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 76 annexé à l’Accord
@@ -1214,8 +1223,8 @@ concerne l’équipement de direction
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 80 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des sièges des autocars et
-de ces véhicules en ce qui concerne la résistance des sièges et de leurs ancrages
+Prescriptions uniformes relatives à l’homologation des sièges des autocars et de
+ces véhicules en ce qui concerne la résistance des sièges et de leurs ancrages
 Mis en application par la Suisse le 12 février 2011
 
 24
@@ -1234,8 +1243,8 @@ Mis en application par la Suisse le 2 février 1996
 
 Règlement no 83 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
-concerne l’émission de polluants selon les exigences du moteur en matière
-de carburant
+concerne l’émission de polluants selon les exigences du moteur en matière de
+carburant
 Mis en application par la Suisse le 2 février 1996
 
 Règlement no 84 annexé à l’Accord
@@ -1276,23 +1285,23 @@ Dispositions uniformes concernant l’homologation des projecteurs de véhicules
 Mis en application par la Suisse le 12 février 2011
 
 Règlement no 99 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des sources lumineuses
-à décharge pour projecteurs homologués de véhicules à moteur
+Prescriptions uniformes relatives à l’homologation des sources lumineuses à
+décharge pour projecteurs homologués de véhicules à moteur
 Mis en application par la Suisse le 12 février 2011
 
 Règlement no 100 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules électriques
-à battérie en ce qui concerne les prescriptions particulières applicables
-à la construction, à la sécurité fonctionnelle et aux dégagements d’hydrogène
+Prescriptions uniformes relatives à l’homologation des véhicules électriques à
+battérie en ce qui concerne les prescriptions particulières applicables à la
+construction, à la sécurité fonctionnelle et aux dégagements d’hydrogène
 Mis en application par la Suisse le 23 août 1996
 
 Règlement no 101 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des voitures particulières
-équipées d’un moteur à combustion interne en ce qui concerne la mesure
-des émissions de dioxyde de carbone et de la consommation de carburant et
-des véhicules des catégories M1 et N1 équipés d’un réseau de traction électrique
-en ce qui concerne la mesure de la consommation d’énergie électrique et
-de l’autonomie
+équipées d’un moteur à combustion interne en ce qui concerne la mesure des
+émissions de dioxyde de carbone et de la consommation de carburant et des
+véhicules des catégories M1 et N1 équipés d’un réseau de traction électrique en
+ce qui concerne la mesure de la consommation d’énergie électrique et de
+l’autonomie
 Mis en application par la Suisse le 1er janvier 1997
 
 26
@@ -1311,8 +1320,8 @@ II. de véhicules en ce qui concerne l’installation d’un type homologue de D
 Mis en application par la Suisse le 13 décembre 1996
 
 Règlement no 103 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation de catalyseurs
-de remplacement pour les véhicules à moteur
+Prescriptions uniformes relatives à l’homologation de catalyseurs de
+remplacement pour les véhicules à moteur
 Mis en application par la Suisse le 23 février 1997
 
 Règlement no 104 annexé à l’Accord
@@ -1321,8 +1330,8 @@ rétroréfléchissants pour véhicules lourds et longs et leurs remorques
 Mis en application par la Suisse le 15 janvier 1998
 
 Règlement no 105 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules destinés
-au transport de marchandises dangereuses en ce qui concerne leurs
+Prescriptions uniformes relatives à l’homologation des véhicules destinés au
+transport de marchandises dangereuses en ce qui concerne leurs
 caractéristiques particulières de construction
 Mis en application par la Suisse le 7 mai 1998
 
@@ -1344,13 +1353,13 @@ générales de construction
 Mis en application par la Suisse le 18 juin 1998
 
 Règlement no 108 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation de la fabrication
-de pneumatiques réchapés pour les véhicules automobiles et leurs remorques
+Prescriptions uniformes relatives à l’homologation de la fabrication de
+pneumatiques réchapés pour les véhicules automobiles et leurs remorques
 Mis en application par la Suisse le 23 juin 1998
 
 Règlement no 109 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation de la fabrication
-de pneumatiques réchapés pour les véhicules utilitaires et leurs remorques
+Prescriptions uniformes relatives à l’homologation de la fabrication de
+pneumatiques réchapés pour les véhicules utilitaires et leurs remorques
 Mis en application par la Suisse le 23 juin 1998
 
 Règlement no 110 annexé à l’Accord
@@ -1363,8 +1372,8 @@ l’installation de ces organes.
 Mis en application par la Suisse le 28 décembre 2000
 
 Règlement no 111 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules-citernes
-des catégories N et O en ce qui concerne la stabilité au retournement
+Prescriptions uniformes relatives à l’homologation des véhicules-citernes des
+catégories N et O en ce qui concerne la stabilité au retournement
 Mis en application par la Suisse le 28 décembre 2000
 
 28
@@ -1378,20 +1387,20 @@ réciproque des homologations. Ac.
 
 Règlement no 112 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs pour
-véhicules automobiles émettant un faisceau de croisement asymétrique ou
-un faisceau de route ou les deux à la fois et équipés de lampes à incandescence
+véhicules automobiles émettant un faisceau de croisement asymétrique ou un
+faisceau de route ou les deux à la fois et équipés de lampes à incandescence
 Mis en application par la Suisse le 21 septembre 2001
 
 Règlement no 113 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des projecteurs pour
-véhicules automobiles émettant un faisceau de croisement symétrique ou
-un faisceau de route ou les deux à la fois et équipés de lampes à incandescence
+véhicules automobiles émettant un faisceau de croisement symétrique ou un
+faisceau de route ou les deux à la fois et équipés de lampes à incandescence
 Mis en application par la Suisse le 21 septembre 2001
 
 Règlement no 114 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation:
-I. d’un module de coussin gonflable pour systèmes de coussin(s) gonflable(s)
-de deuxième monte;
+I. d’un module de coussin gonflable pour systèmes de coussin(s) gonflable(s) de
+deuxième monte;
 II. d’un volant de direction de deuxième monte muni d’un module de coussin
 gonflable d’un type homologué;
 III. d’un système de coussin(s) gonflable(s) de deuxième monte autre qu’un
@@ -1400,12 +1409,12 @@ Mis en application par la Suisse le 1er février 2003
 
 Règlement no 115 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation:
-I. des dystèmes spéciaux d’adaptation au GPL (gaz de pétrole liquéfié)
-pour véhicules automobiles leur permettant d’utiliser ce carburant
-dans leur système de propulsion;
-II. des systèmes spéciaux d’adaptation au GNC (gaz naturel comprimé)
-pour véhicules automobiles leur permettant d’utiliser ce carburant
-dans leur système de propulsion.
+I. des dystèmes spéciaux d’adaptation au GPL (gaz de pétrole liquéfié) pour
+véhicules automobiles leur permettant d’utiliser ce carburant dans leur système
+de propulsion;
+II. des systèmes spéciaux d’adaptation au GNC (gaz naturel comprimé) pour
+véhicules automobiles leur permettant d’utiliser ce carburant dans leur système
+de propulsion.
 Mis en application par la Suisse le 30 octobre 2003
 
 29
@@ -1420,32 +1429,32 @@ automobiles contre une utilisation non autorisée
 Mis en application par la Suisse le 6 avril 2005
 
 Règlement no 117 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation de pneumatiques
-en ce qui concerne le bruit de roulement et l’adhérence sur sol mouillé
+Prescriptions uniformes relatives à l’homologation de pneumatiques en ce qui
+concerne le bruit de roulement et l’adhérence sur sol mouillé
 Mis en application par la Suisse le 6 avril 2005
 
 Règlement no 118 annexé à l’Accord
-Prescriptions uniformes relatives au comportement au feu
-des matériaux utilisés dans l’aménagement intérieur de certaines catégories
-de véhicules à moteur
+Prescriptions uniformes relatives au comportement au feu des matériaux
+utilisés dans l’aménagement intérieur de certaines catégories de véhicules à
+moteur
 Mis en application par la Suisse le 6 avril 2005
 
 Règlement no 119 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des feux d’angle
-pour les véhicules à moteur
+Prescriptions uniformes relatives à l’homologation des feux d’angle pour les
+véhicules à moteur
 Mis en application par la Suisse le 6 avril 2005
 
 Règlement no 120 annexé à l’Accord
 Prescriptions uniformes relatives à l’homologation des moteurs à combustion
 interne destinés aux tracteurs agricoles et forestiers ainsi qu’aux engins mobiles
-non routiers en ce qui concerne la puissance nette, le couple net
-et la consommation spécifique
+non routiers en ce qui concerne la puissance nette, le couple net et la
+consommation spécifique
 Mis en application par la Suisse le 6 avril 2005
 
 Règlement no 121 annexé à l’Accord
-Prescriptions uniformes relatives à l’homologation des véhicules
-en ce qui concerne l’emplacement et les moyens d’identification
-des commandes manuelles, des témoins et des indicateurs
+Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
+concerne l’emplacement et les moyens d’identification des commandes
+manuelles, des témoins et des indicateurs
 Mis en application par la Suisse le 18 janvier 2006
 
 30
@@ -1478,9 +1487,9 @@ en ce qui concerne le champ de vision vers l’avant du conducteur
 Mis en application par la Suisse le 9 novembre 2007
 
 Règlement no 126 annexé à l’Accord
-Prescriptions uniformes concernant l’homologation de systèmes
-de cloisonnement visant à protéger les passagers contre les déplacements
-de bagages et ne faisant pas partie des équipements d’origine du véhicule
+Prescriptions uniformes concernant l’homologation de systèmes de
+cloisonnement visant à protéger les passagers contre les déplacements de
+bagages et ne faisant pas partie des équipements d’origine du véhicule
 Mis en application par la Suisse le 9 novembre 2007
 
 Règlement no 127 annexé à l’Accord
@@ -1495,8 +1504,8 @@ Mis en application par la Suisse le 17 novembre 2012
 Circulation routière
 
 Règlement no 128 annexé à l’Accord
-Prescriptions uniformes concernant l’homologation des sources lumineuses
-à diodes électroluminescentes (DEL) destinées à être utilisées dans les feux
+Prescriptions uniformes concernant l’homologation des sources lumineuses à
+diodes électroluminescentes (DEL) destinées à être utilisées dans les feux
 homologués des véhicules à moteur et leur remorques
 Mis en application par la Suisse le 17 novembre 2012
 
@@ -1536,9 +1545,9 @@ réciproque des homologations. Ac.
 
 0.741.411
 
-Règlement no 134 annexé à l’Accord6
-Prescriptions uniformes relatives à l’homologation des véhicules automobiles
-et de leurs composants en ce qui concerne les prescriptions de sécurité des
+Règlement no 134 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules automobiles et
+de leurs composants en ce qui concerne les prescriptions de sécurité des
 véhicules fonctionnant à l’hydrogène
 Mis en application par la Suisse le 15 juin 2015
 
@@ -1547,14 +1556,21 @@ Prescriptions uniformes concernant l’homologation des véhicules en ce qui
 concerne leur comportement lors des essais de choc latéral contre un poteau
 Mis en application par la Suisse le 15 juin 2015
 
-6
+Règlement no 136 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules de la
+catégorie L en ce qui concerne les dispositions particulières applicables
+à la chaîne de traction électrique
+Mis en application par la Suisse le 20 janvier 2016
 
-Le texte et le champ d’application des règlements suivants ne sont pas publiés au RO. Le
-texte peut être obtenu auprès de l’Office fédéral des routes, 3003 Berne, ou consulté à
-l’adresse du site Internet des Nations Unies:
-www.unece.org/trans/main/wp29/wp29regs.html
-Le champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
-www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
+Règlement no 137 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des voitures particulières en
+cas de choc avant, l’accent étant mis sur les dispositifs de retenue
+Mis en application par la Suisse le 9 juin 2016
+
+Règlement no 138 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules à moteur
+silencieux en ce qui concerne leur audibilité réduite
+Mis en application par la Suisse le 5 octobre 2016
 
 33
 
