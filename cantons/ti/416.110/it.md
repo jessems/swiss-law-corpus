@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.110"
 title: "Regolamento della formazione professionale e continua"
 lang: "it"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/108629/it"
+version: "2016-10-21"
+source: "https://www.lexfind.ch/tolv/108636/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20451"
 format: "pdf"
 ---
@@ -311,17 +311,17 @@ Art. 31
 entro il 30 giugno antecedente l’anno scolastico di riferimento e comunicato all’ufficio di
 formazione e alle scuole professionali competenti.
 2Di regola il calendario dei corsi segue quello dell’anno scolastico.
+
 Sede
-Art. 32
-
 1I corsi si svolgono:
-
+Art. 32
 a) nei centri di formazione delle OML;
 b) nei centri di formazione aziendali o interaziendali;
 c) nei laboratori o nelle officine delle scuole professionali;
 d) in aziende formatrici, qualora non fossero date le possibilità precedenti.
 2La sede dei corsi deve essere raggiungibile con mezzi pubblici e, nel limite del possibile, trovarsi
 nelle vicinanze di un ristorante scolastico o di un servizio analogo.
+
 Attrezzature didattiche
 Art. 33
 Le infrastrutture tecniche e le attrezzature didattiche delle sedi dei corsi devono
@@ -432,14 +432,15 @@ d’occupazione pari o superiore al 50% svolge attività di preparazione o di ve
 4Quando i corsi si svolgono in un centro di formazione di un’OML, ogni formatore attivo nei corsi
 interaziendali con un impiego pari o superiore al 50% prepara il materiale per gli esami pratici
 intermedi e finali in collaborazione con il capoperiti come parte delle sue attività regolari.
-Attività della persona in formazione
-Art. 46
-Durante i corsi la persona in formazione si impegna a conseguire gli obiettivi di
-formazione previsti dal piano di lavoro, adeguandosi alle indicazioni del formatore attivo nei corsi
+
 1
 
 Cpv. modificato dal R 4.11.2014; in vigore dal 7.11.2014 - BU 2014, 480.
 
+Attività della persona in formazione
+Art. 46
+Durante i corsi la persona in formazione si impegna a conseguire gli obiettivi di
+formazione previsti dal piano di lavoro, adeguandosi alle indicazioni del formatore attivo nei corsi
 interaziendali e mantenendo un comportamento irreprensibile, in conformità con i regolamenti e
 con le direttive vigenti.
 Copertura assicurativa
@@ -495,11 +496,13 @@ l’ufficio di formazione competente su preavviso della direzione dei corsi.
 possibilmente entro l’anno.
 4Le commissioni dei corsi sono tenute a segnalare all’ufficio di formazione competente i casi di
 assenze ingiustificate al termine di ogni corso.
-5Le persone in formazione che prolungano la durata del tirocinio, di regola, sono tenute a
+
+5Le
+
+persone in formazione che prolungano la durata del tirocinio, di regola, sono tenute a
 frequentare nuovamente il corso dell’anno di tirocinio che ripetono; ai fini dell’allestimento
 dell’attestato delle note finali, sono tenute in considerazione le ultime note conseguite.
 Sanzioni disciplinari
-
 1Un comportamento riprovevole da parte di una persona in formazione nei corsi
 Art. 53
 interaziendali è oggetto di un colloquio chiarificatore con il formatore attivo nei corsi interaziendali
@@ -519,7 +522,6 @@ del corso interaziendale.
 7Una persona in formazione che deve ripetere un corso interaziendale in seguito ad una sanzione
 disciplinare può essere chiamata a partecipare alle spese fino ad una somma pari a due mesi
 dello stipendio riconosciuto nell’anno di formazione nel quale ripete il corso.
-
 Capitolo nono
 Procedura di qualificazione, esami parziali e finali
 Organizzazione e collaborazione
@@ -557,15 +559,17 @@ professione o nell’insegnamento professionale e soddisfare i requisiti previst
 Consiglio di Stato.
 3Per ogni professione la Divisione nomina un capoperito con compiti di sovrintendenza da essa
 stabiliti.
-4Nel caso in cui l’organizzazione della procedura di qualificazione è delegata, la relativa
-convenzione definisce le responsabilità di capoperito.
-5La Divisione, in collaborazione con le OML, promuove l’organizzazione di corsi di formazione per
-periti d’esame.
-6La Divisione può rendere obbligatoria la partecipazione di periti ai corsi.
 2
 
 Cpv. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
 
+4Nel
+
+caso in cui l’organizzazione della procedura di qualificazione è delegata, la relativa
+convenzione definisce le responsabilità di capoperito.
+5La Divisione, in collaborazione con le OML, promuove l’organizzazione di corsi di formazione per
+periti d’esame.
+6La Divisione può rendere obbligatoria la partecipazione di periti ai corsi.
 3
 
 Assenza dalla procedura di qualificazione
@@ -581,8 +585,9 @@ Comportamenti illeciti alla procedura
 5
 di qualificazione
 6
-1I comportamenti illeciti in sede di procedura di qualificazione devono essere segnalati
+1
 Art. 61
+I comportamenti illeciti in sede di procedura di qualificazione devono essere segnalati
 dai periti all’autorità d’esame.
 2L’autorità d’esame, considerata la natura e la gravità dell’accaduto, decide nei confronti del
 candidato coinvolto:
@@ -623,14 +628,7 @@ gratuitamente per le procedure di qualificazione.
 materiale sono messi a disposizione gratuitamente da quest’ultima.
 3Se la procedura di qualificazione si svolge in un’altra azienda, le spese per l’uso degli spazi e
 delle infrastrutture sono assunte dal Fondo cantonale per la formazione professionale.
-Rimborso delle spese della procedura
-12
-di qualificazione
-13
-Art. 66
-L’azienda formatrice rimborsa le spese di viaggio e di vitto alla persona in formazione di
-cui il domicilio e il luogo di tirocinio distano più di 5 km dalla sede della procedura di qualificazione;
-se la persona in formazione non può rincasare rimborsa anche le spese di alloggio.
+
 3
 
 Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
@@ -649,10 +647,16 @@ Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
 Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
 11
 Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
-12
-Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
 4
 
+Rimborso delle spese della procedura
+12
+di qualificazione
+13
+Art. 66
+L’azienda formatrice rimborsa le spese di viaggio e di vitto alla persona in formazione di
+cui il domicilio e il luogo di tirocinio distano più di 5 km dalla sede della procedura di qualificazione;
+se la persona in formazione non può rincasare rimborsa anche le spese di alloggio.
 Capitolo decimo
 Vigilanza sul tirocinio
 Ispettori del tirocinio
@@ -679,19 +683,59 @@ Obbligo di informazione
 Art. 68
 L’ispettore del tirocinio può chiedere al formatore aziendale tutte le informazioni
 necessarie per lo svolgimento della sua funzione e questi è tenuto a fornirle.
+14
+
 TITOLO III
-Formazione continua e superiore
-Capitolo primo
 Formazione continua
+Capitolo primo
 Principi e competenze
-1La promozione della formazione di base e continua degli adulti, come pure il sostegno
+Principi e competenze
+15
 Art. 69
-alla progettazione e alla sperimentazione finalizzate a facilitare lo sviluppo professionale continuo
-delle persone compete all’Ufficio della formazione continua e dell’innovazione.
-2Esso presta inoltre consulenza alle OML, alle aziende e ad enti di formazione nella progettazione
-e attuazione di misure di formazione professionale continua in ambito pubblico, interaziendale o
-aziendale.
+Ai fini del presente regolamento si intende per formazione continua l’insieme delle
+attività di formazione a carattere formale e non formale intraprese dagli individui nell’arco della
+vita, incluso lo sviluppo e il recupero delle competenze da parte degli adulti come definite dall’art.
+13 e segg. della legge federale sulla formazione continua del 20 giugno 2014.
 Capitolo secondo
+16
+Acquisizione e mantenimento delle competenze di base degli adulti
+Ambito di intervento
+17
+Art. 69a 1Il Cantone sostiene l’acquisizione e il mantenimento delle competenze di base degli
+adulti, ai sensi dell’art. 6 della legge sull’orientamento scolastico e professionale e sulla
+formazione professionale e continua del 4 febbraio 1998 (Lorform).
+2Le competenze di base degli adulti costituiscono i requisiti preliminari per partecipare
+all’apprendimento nel corso della vita; esse riguardano le conoscenze fondamentali e le attitudini
+nei campi della lettura e scrittura, della matematica elementare e dell’uso delle tecnologie
+dell’informazione e della comunicazione.
+12
+
+Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+14
+Titolo modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+15
+Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+16
+Capitolo modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+17
+Art. introdotto dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+13
+
+Modalità di intervento
+18
+Art. 69b 1La Divisione promuove, tramite l’Ufficio della formazione continua e dell’innovazione,
+l’acquisizione e il mantenimento delle competenze di base degli adulti mediante azioni di:
+a) rilevamento dei fabbisogni;
+b) sensibilizzazione e animazione della domanda;
+c) sostegno a interventi finalizzati a supportare l’apprendimento;
+d) accompagnamento e monitoraggio degli interventi realizzati;
+e) coordinamento con l’insieme degli interventi disposti al medesimo scopo dall’Amministrazione
+cantonale sulla base di leggi di settore.
+2Tali azioni consistono in un’offerta di misure che considerano segnatamente temi sociali,
+economici e giuridici significativi per la vita quotidiana e che favoriscono l’accesso a percorsi di
+qualificazione professionale.
+Capitolo terzo
 Formazione professionale superiore
 Formazione professionale superiore relativa
 agli esami federali
@@ -704,15 +748,11 @@ c) la consulenza e l’aiuto nella programmazione amministrativa e didattica;
 d) la traduzione dei materiali didattici;
 e) l’accompagnamento e il monitoraggio dei corsi di preparazione;
 f) il sostegno a corsi di recupero per candidati non promossi agli esami.
-Capitolo terzo
+Capitolo quarto
 Formazione per adulti
 Corsi per adulti
 Art. 71
 Il servizio di formazione per adulti organizzato dal Cantone è svolto dai Corsi per adulti.
-13
-
-Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
-
 Vigilanza e collaboratori
 1La vigilanza sui corsi è svolta da ispettori della formazione continua e da esperti di
 Art. 72
@@ -730,17 +770,24 @@ Regolamento interno
 Art. 74
 da un regolamento interno emanato dalla Divisione.
 2Il regolamento interno ha valore di base contrattuale per gli utenti e i collaboratori.
-Capitolo quarto
+Capitolo quinto
 Aggiornamento, perfezionamento e riqualificazione professionali
 Collaborazioni
 1Per l’attuazione di provvedimenti di aggiornamento, perfezionamento e riqualificazione
 Art. 75
 professionali il Cantone si avvale della collaborazione di OML, scuole professionali, aziende e altri
 istituti.
-2La Divisione, l’Ufficio dell’orientamento scolastico e professionale e la Sezione del lavoro
+
+18
+
+Art. introdotto dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+
+2La
+
+Divisione, l’Ufficio dell’orientamento scolastico e professionale e la Sezione del lavoro
 collaborano nella promozione, nell’attuazione e nella vigilanza sulla formazione professionale
 continua offerta nell’ambito delle misure di sostegno all’occupazione.
-Capitolo quinto
+Capitolo sesto
 Vigilanza sulla formazione continua
 Ispettori della formazione continua
 1Le attività di formazione continua, segnatamente di quella professionale, sono
@@ -771,7 +818,6 @@ TITOLO IV
 Servizi
 Capitolo primo
 Sostegno individuale
-
 Istituzione e compiti
 1È istituito il Servizio di sostegno individuale, che si occupa di persone con difficoltà
 Art. 80
@@ -797,6 +843,7 @@ a) dall’inizio del tirocinio biennale, sulla scorta delle indicazioni del cont
 orientatori o delle scuole precedenti;
 b) nel corso del tirocinio, su richiesta di uno o più docenti dell’insegnamento professionale,
 rispettivamente dell’ispettore del tirocinio;
+
 c) alla fine di ogni semestre, sulla scorta delle valutazioni.
 2La decisione di avviare, rispettivamente di concludere il sostegno individuale per una persona in
 formazione è presa con atto formale dal responsabile del servizio sulla base dei preavvisi più
@@ -832,7 +879,6 @@ di giovani a rischio nella formazione.
 regolarmente gli uffici dipartimentali competenti delle attività del servizio stesso.
 3Il servizio ha l’obiettivo di far ottenere ai giovani seguiti un titolo professionale di base nel
 secondario II.
-
 Capitolo terzo
 Provvedimenti per regioni e gruppi sfavoriti
 Tipologia
@@ -841,24 +887,48 @@ Art. 86
 a) i corsi di formazione continua in loco;
 b) la facilitazione dell’accesso all’insegnamento a distanza.
 2Fra i provvedimenti a favore di gruppi sfavoriti sono compresi, in particolare:
-a) corsi di recupero per l’illetteratismo;
+19
+a) corsi di recupero per l’illetteratismo e la promozione delle competenze di base;
 b) corsi e attività di reinserimento professionale per adulti.
 Capitolo quarto
-Bilancio delle competenze e convalida della formazione acquisita
+20
+Procedure di qualificazione degli adulti
 Istituzione e compiti
+21
 1È istituito il Servizio per le procedure di qualificazione degli adulti, che si occupa della
 Art. 87
-consulenza per la raccolta, il bilancio e la certificazione delle competenze.
+consulenza per la raccolta, il bilancio e la certificazione delle competenze agli adulti che intendano
+conseguire una qualificazione di base attraverso l’ammissione diretta all'esame finale, la
+validazione degli apprendimenti acquisiti o l’accesso alla formazione professionale di base
+abbreviata o ordinaria.
+19
+
+Lett. modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+Capitolo modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+21
+Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+20
+
 2Nel servizio operano esperti dell’insegnamento professionale agli adulti e orientatori scolastici e
-professionali.
+
+professionali. Il servizio comprende l’effettuazione del bilancio iniziale delle competenze, il
+sostegno alla preparazione della documentazione, l’istruttoria delle procedure di ammissione agli
+esami o alla validazione delle competenze.
 3Per le tariffe delle prestazioni erogate il servizio si conforma a quelle adottate intercantonalmente.
 4La Divisione definisce:
 a) le regole di ammissione, svolgimento e conclusione della procedura, nonché le tariffe ad esse
 applicabili;
-b) i casi in cui la consulenza e la raccolta per il bilancio delle competenze sono affidate a terzi.
-Convalida delle formazioni acquisite
+b) i casi in cui la consulenza e l’effettuazione del bilancio delle competenze sono affidate a terzi.
+22
+
+Riconoscimento degli apprendimenti
+23
+1Il Cantone vigila affinché gli apprendimenti acquisiti nell’ambito di percorsi formativi
 Art. 88
-L’autorità competente per decidere sulla convalida di formazioni già acquisite è:
+non formali siano riconosciuti ai fini della formazione formale, assicurando a tal fine
+l’implementazione di procedure trasparenti, secondo quanto disposto dall’art. 7 cpv. 1 della legge
+federale sulla formazione continua del 20 giugno 2014.
+2L’autorità competente per decidere sul riconoscimento degli apprendimenti acquisiti è:
 a) la Divisione per le decisioni sulla riduzione del ciclo di formazione con contratto di tirocinio per
 la persona in formazione;
 b) le direzioni di istituto in tutti gli altri casi.
@@ -890,20 +960,26 @@ Art. 91
 della qualità certificati secondo:
 a) le rispettive norme ISO per le attività di formazione professionale di base, nonché per le
 attività di formazione superiore scolastica;
-
-b)
-
-la norma eduQua per le attività di formazione superiore non scolastica e di formazione
+b) la norma eduQua per le attività di formazione superiore non scolastica e di formazione
 continua.
 2La Divisione può riconoscere altri sistemi.
-TITOLO IV
+TITOLO V
 Certificazioni
 Capitolo primo
 Titoli cantonali
+22
+23
+
+Nota marginale modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+
 Attestati di partecipazione
+24
 Art. 92
 La Divisione, in comune con l’ente organizzatore, rilascia su richiesta attestati di
-partecipazione ad attività di formazione al beneficio di sussidi cantonali.
+partecipazione ad attività di formazione al beneficio di contributi cantonali. Essa definisce altresì gli
+standard necessari a favorire il riconoscimento degli apprendimenti acquisiti ai fini della loro
+spendibilità nei cicli di formazione formali e vigila sulla loro applicazione.
 Diploma cantonale
 1I diplomi cantonali sono titoli di studio conseguibili attraverso un esame o altri sistemi
 Art. 93
@@ -953,10 +1029,15 @@ Art. 97
 titoli di studio o di abilitazioni sono delegate per principio a istanze federali o intercantonali
 riconosciute dal Cantone; se richiesto il Cantone formula un preavviso.
 
+24
+
+Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+
 2In assenza della possibilità di ricorrere a istanze federali o intercantonali, queste certificazioni
 
 sono decise dalla Divisione, su preavviso facoltativo della Commissione della formazione
 professionale, sulla base di criteri riconosciuti a livello nazionale.
+
 Procedura
 1Le domande di riconoscimento o di equivalenze di titoli di studio o di abilitazioni,
 Art. 98
@@ -991,7 +1072,7 @@ d’insegnamento.
 intervenire per:
 a) chiedere la rettifica delle denominazioni;
 b) informare gli utenti in merito.
-TITOLO V
+TITOLO VI
 Formazione dei responsabili della formazione professionale
 Corsi per formatori in azienda
 Art. 100 1La Divisione organizza, tramite un istituto specifico, se del caso in collaborazione con
@@ -1010,9 +1091,10 @@ Corsi per altri responsabili della formazione
 Art. 101 I corsi per altri responsabili della formazione professionale, segnatamente promotori di
 posti di tirocinio, ispettori del tirocinio, funzionari cantonali della formazione professionale, sono
 organizzati dal medesimo istituto.
-TITOLO VI
 
+TITOLO VII
 Finanziamento della formazione professionale
+
 Domanda
 Art. 102 1OML, aziende o altri enti che intendono chiedere contributi al Cantone e alla
 Confederazione per attività della formazione professionale di cui agli articoli 31 e seguenti Lorform
@@ -1065,13 +1147,14 @@ c) fino a fr. 200’000.– il Dipartimento;
 d) fino a fr. 500’000.– il Consiglio di Stato;
 e) oltre il Gran Consiglio.
 Spese e uscite computabili
+
 Art. 107 Per i contributi cantonali, obbligatori o facoltativi, sono computabili le spese e le uscite
 per:
 a) le retribuzioni, di regola senza gli oneri sociali, comprese quelle di direzione e del personale
-amministrativo, per ogni attività contemplata dalla legge;
+25
+amministrativo, per ogni attività contemplata dalla Lorform;
 b) le retribuzioni di eventuali supplenti dei formatori;
-
-la promozione, la progettazione, l’allestimento e la diffusione di sussidi didattici o di materiale
+c) la promozione, la progettazione, l’allestimento e la diffusione di sussidi didattici o di materiale
 informativo;
 d) le trasferte ai fini della formazione;
 e) le tasse di frequenza a corsi che, in mancanza di equivalenti possibilità di formazione in
@@ -1086,8 +1169,6 @@ le costruzioni, le infrastrutture tecniche e il primo arredamento;
 l)
 le attrezzature scientifiche, didattiche e dimostrative;
 m) il materiale scolastico, di laboratorio e d’officina d’uso generale e personale.
-c)
-
 Entità dei contributi obbligatori
 Art. 108 1Richiamata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, quando eroga contributi
 obbligatori il Cantone partecipa nella misura minima del 50%, fino all’assunzione totale delle
@@ -1099,15 +1180,16 @@ continua, il costo è assunto totalmente.
 2Esso partecipa nella misura massima del 50% alle singole altre spese di gestione o alle uscite
 per investimenti per le altre attività previste dall’art. 32 cpv. 1 Lorform.
 Entità dei contributi facoltativi
+26
 Art. 109 Riservata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, l’aliquota dei contributi
 facoltativi è:
 a) al massimo del 50% sulle singole spese di gestione corrente e sulle uscite per investimenti
-computabili delle OML o degli altri enti pubblici o privati d’interesse pubblico per le attività di
-cui all’art. 32 cpv. 2 lett. a della legge;
+computabili delle OML o degli altri enti pubblici e privati d’interesse pubblico per le attività di
+cui all’art. 32 cpv. 2 lett. a) Lorform;
 b) del 50% sulle spese di gestione corrente e sulle uscite per investimenti computabili delle reti
 di aziende;
 c) del 30% delle spese computabili delle singole aziende per le attività di cui all’art. 32 cpv. 2
-lett. b della legge.
+lett. b) Lorform.
 Costi residui dei corsi interaziendali
 Art. 110 1La quota giornaliera per persona in formazione e per professione delle spese residue
 non coperte da contributi cantonali e federali o da mezzi di terzi dei corsi interaziendali va a carico
@@ -1122,16 +1204,23 @@ Art. 111 Per le infrastrutture messe a disposizione gratuitamente, il Cantone o 
 possono chiedere il rimborso delle spese per la presenza del custode, per il materiale di consumo
 e per le pulizie.
 Attività svolte direttamente dal Cantone
+
+25
+26
+
+Lett. modificata dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+
 Art. 112 1Se una delle attività di formazione professionale contemplate dalla Lorform è
 organizzata e attuata direttamente dal Cantone, l’autorizzazione è rilasciata dall’autorità cantonale
 competente secondo l’art. 97 del presente regolamento.
 2Nella decisione è definito l’ammontare del contributo a carico di terzi.
+
 Inventario
 Art. 113 1L’ente organizzatore che dispone delle infrastrutture tecniche e delle attrezzature
 scientifiche, didattiche e dimostrative deve tenerne un inventario aggiornato a disposizione della
 Divisione in ogni momento.
 2L’alienazione dell’inventario o di una sua parte è possibile solo previo consenso della Divisione.
-
 Riserve e accantonamenti
 Art. 114 Nel caso di attività al beneficio di contributi di formazione professionale di base,
 superiore o continua che si estendono su più anni, le OML o gli altri enti organizzatori possono
@@ -1156,7 +1245,7 @@ Art. 117 Richieste da parte di enti terzi non cantonali di contributi federali p
 della formazione professionale e della qualità e per prestazioni particolari di interesse pubblico
 sono inoltrati alla Segreteria di Stato per la formazione, la ricerca e l’innovazione per il tramite
 della Divisione, che può esprimere un parere non vincolante.
-TITOLO VII
+TITOLO VIII
 Commissione cantonale per la formazione professionale
 Composizione
 Art. 118 1La Commissione cantonale per la formazione professionale è composta da 25 membri
@@ -1174,23 +1263,28 @@ b) della formazione di base;
 c) della formazione continua.
 3Il direttore della Divisione e il capo dell’Ufficio dell’orientamento scolastico e professionale
 partecipano alle riunioni della Commissione con parere consultivo.
+
 4La Commissione si riunisce almeno due volte all’anno; può essere ulteriormente riunita per
+
 iniziativa del presidente o su richiesta di almeno 5 membri.
 5La Divisione e l’Ufficio informano la Commissione mediante periodici rapporti, sulla loro attività e
 su ogni aspetto d’interesse della commissione e le sottopongono in esame un rapporto annuale.
-TITOLO VIII
+TITOLO IX
 Rimedi giuridici e norme penali
+
 Reclami e ricorsi
-Art. 119 1Il reclamo verso l’istanza decisionale è ammesso nel termine di 10 giorni. Contro
-l’esito dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda formatrice.
+Art. 119 1Il reclamo verso l’istanza decisionale è ammesso nel termine di 15 giorni. Contro
+l’esito dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda
+27
+formatrice.
 2Contro le decisioni su reclamo degli uffici di formazione e della Divisione è dato ricorso al
 Consiglio di Stato nel termine di 15 giorni.
-
 Norme penali
-Art. 120 Le infrazioni alla legge federale e alle relative disposizioni esecutive sono perseguite in
-applicazione della legge di procedura per le contravvenzioni del 20 aprile 2010; l’avvertimento o la
-multa sono pronunciati dalla Divisione.
-TITOLO IX
+28
+Art. 120 Le infrazioni alla legge federale sulla formazione professionale del 13 dicembre 2002 e
+alle relative disposizioni esecutive sono perseguite in applicazione della legge di procedura per le
+contravvenzioni del 20 aprile 2010; l’avvertimento o la multa sono pronunciati dalla Divisione.
+TITOLO X
 Disposizioni finali
 Abrogazioni
 Art. 121 I seguenti regolamenti sono abrogati:
@@ -1208,3 +1302,9 @@ Art. 122 Il presente regolamento è pubblicato nel Bollettino ufficiale delle le
 esecutivi del Cantone Ticino ed entra in vigore il 1° agosto 2014.
 
 Pubblicato nel BU 2014, 344.
+
+27
+28
+
+Cpv. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
+Art. modificato dal R 18.10.2016; in vigore dal 21.10.2016 - BU 2016, 423.
