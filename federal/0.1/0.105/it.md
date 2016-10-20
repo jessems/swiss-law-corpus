@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2015-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20150205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20150205-it-pdf-a.pdf"
+version: "2016-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20161021/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20161021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,30 +21,30 @@ Approvata dall’Assemblea federale il 6 ottobre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 5 febbraio 2015)
+(Stato 21 ottobre 2016)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
 Unite3, il riconoscimento dei diritti uguali ed inalienabili di tutti i membri della
-famiglia umana è il fondamento della libertà, della giustizia e della pace nel mondo,
-riconosciuto che tali diritti derivano dalla dignità inerente alla persona umana,
+famiglia umana è il fondamento della libertà, della giustizia e della pace nel mondo;
+riconosciuto che tali diritti derivano dalla dignità inerente alla persona umana;
 considerato che gli Stati sono tenuti, in virtù della Carta, e in particolare dell’articolo
 55, a promuovere il rispetto universale ed effettivo dei diritti dell’uomo e delle
-libertà fondamentali,
+libertà fondamentali;
 tenuto conto dell’articolo 5 della Dichiarazione universale dei diritti dell’uomo e
 dell’articolo 7 del Patto internazionale sui diritti civili e politici, i quali stabiliscono
 entrambi che nessuno sia sottoposto a tortura o ad altre pene o trattamenti crudeli,
-inumani o degradanti,
+inumani o degradanti;
 tenuto ugualmente conto della Dichiarazione sulla protezione di tutte le persone
 dalla tortura o da altre pene o trattamenti crudeli, inumani o degradanti, adottata
-dall’Assemblea generale il 9 dicembre 1975,
+dall’Assemblea generale il 9 dicembre 1975;
 animati dal desiderio di aumentare l’efficacia della lotta contro la tortura e le altre
 pene o trattamenti crudeli, inumani o degradanti nel mondo intero,
 hanno convenuto quanto segue:
 
 RU 1987 1307; FF 1985 III 263
 1
-Dll testo originale francese.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 6 ott. 1986 (RU 1987 1306).
 3
@@ -56,7 +56,7 @@ RS 0.120
 
 Diritti dell’uomo e libertà fondamentali
 
-Parte prima
+Parte prima:
 Art. 1
 1. Ai fini della presente Convenzione, il termine «tortura» designa qualsiasi atto con
 il quale sono inflitti ad una persona dolore o sofferenze acute, fisiche o psichiche,
@@ -229,7 +229,7 @@ Diritti dell’uomo e libertà fondamentali
 2. Le disposizioni della presente Convenzione lasciano impregiudicate le disposizioni di qualsiasi altro strumento internazionale o della legge nazionale che proibiscono le pene o i trattamenti crudeli, inumani o degradanti o che concernono
 l’estradizione o l’espulsione.
 
-Parte seconda
+Parte seconda:
 Art. 17
 1. È istituito un Comitato contro la tortura (in seguito chiamato il Comitato) con le
 funzioni qui di seguito definite. Il Comitato è composto da dieci esperti di alta
@@ -486,7 +486,7 @@ Il Comitato presenta agli Stati Parte e all’Assemblea generale dell’Organizz
 delle Nazioni Unite un rapporto annuale sulle attività intraprese in applicazione della
 presente Convenzione.
 
-Parte terza
+Parte terza:
 Art. 25
 1. La presente Convenzione è aperta alla firma di tutti gli Stati.
 2. La presente Convenzione è sottoposta a ratifica. Gli strumenti di ratifica saranno
@@ -595,7 +595,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 5 febbraio 20154
+Campo d’applicazione il 21 ottobre 20164
 Stati partecipanti
 
 Ratifica
@@ -634,13 +634,13 @@ Camerun
 Canada* **
 Capo Verde
 Ceca, Repubblica**
+Centrafricana, Repubblica
 Ciad
 Cile*
 Cina*
 Hong Konga
 Macaob
 Cipro
-Colombia
 
 1° aprile
 11 maggio
@@ -671,13 +671,13 @@ Colombia
 24 giugno
 4 giugno
 22 febbraio
+11 ottobre
 9 giugno
 30 settembre
 4 ottobre
 6 giugno
 13 dicembre
 18 luglio
-8 dicembre
 
 4
 
@@ -714,13 +714,13 @@ Entrata in vigore
 1987
 1992 A
 1993 S
+2016 A
 1995 A
 1988
 1988
 1997
 1999
 1991
-1987
 
 26 giugno
 10 giugno
@@ -751,13 +751,13 @@ Entrata in vigore
 24 luglio
 4 luglio
 1° gennaio
+11 ottobre
 9 luglio
 10 ottobre
 3 novembre
 1° luglio
 20 dicembre
 17 agosto
-7 gennaio
 
 1987
 1994
@@ -788,18 +788,18 @@ Entrata in vigore
 1987
 1992
 1993
+2016
 1995
 1988
 1988
 1997
 1999
 1991
-1988
 
 RU 1987 1307, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507 e 2015 589.
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589 e 2016 3801.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.105
 
@@ -814,6 +814,7 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
@@ -830,6 +831,7 @@ Emirati Arabi Uniti*
 Eritrea*
 Estonia
 Etiopia
+Figi*
 Filippine
 Finlandia**
 Francia* **
@@ -854,9 +856,8 @@ Islanda
 Israele*
 Italia**
 Kazakstan
-Kenya
-Kirghizistan
 
+8 dicembre
 30 luglio
 18 marzo
 9 gennaio
@@ -872,6 +873,7 @@ Kirghizistan
 19 luglio
 25 settembre
 21 ottobre
+14 marzo
 14 marzo
 18 giugno
 30 agosto
@@ -897,11 +899,10 @@ Kirghizistan
 3 ottobre
 12 gennaio
 26 agosto
-21 febbraio
-5 settembre
 
 Entrata in vigore
 
+1987
 2003 A
 1996 A
 1995 A
@@ -918,6 +919,7 @@ Entrata in vigore
 2014 A
 1991 A
 1994 A
+2016
 1986 A
 1989
 1986
@@ -942,9 +944,8 @@ Entrata in vigore
 1991
 1989
 1998 A
-1997 A
-1997 A
 
+7 gennaio
 29 agosto
 17 aprile
 8 febbraio
@@ -960,6 +961,7 @@ Entrata in vigore
 18 agosto
 25 ottobre
 20 novembre
+13 aprile
 13 aprile
 26 giugno
 29 settembre
@@ -985,9 +987,8 @@ Entrata in vigore
 2 novembre
 11 febbraio
 25 ottobre
-23 marzo
-5 ottobre
 
+1988
 2003
 1996
 1995
@@ -1004,6 +1005,7 @@ Entrata in vigore
 2014
 1991
 1994
+2016
 1987
 1989
 1987
@@ -1028,8 +1030,6 @@ Entrata in vigore
 1991
 1989
 1998
-1997
-1997
 15
 
 0.105
@@ -1045,6 +1045,8 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Kenya
+Kirghizistan
 Kuwait*
 Laos*
 Lesotho
@@ -1085,9 +1087,9 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan*
-Palestina
-Panama*
 
+21 febbraio
+5 settembre
 8 marzo
 26 settembre
 12 novembre
@@ -1125,6 +1127,8 @@ Panama*
 21 dicembre
 21 dicembre
 
+1997 A
+1997 A
 1996 A
 2012
 2001 F
@@ -1162,6 +1166,8 @@ Panama*
 1988
 1988
 
+23 marzo
+5 ottobre
 7 aprile
 26 ottobre
 12 dicembre
@@ -1199,6 +1205,8 @@ Panama*
 20 gennaio
 20 gennaio
 
+1997
+1997
 1996
 2012
 2001
@@ -1239,26 +1247,18 @@ Panama*
 21 dicembre
 21 dicembre
 23 giugno
-2 aprile
-24 agosto
 
 1988
 1988
 2010
-2014 A
-1987
 
 20 gennaio
 20 gennaio
 23 luglio
-2 maggio
-23 settembre
 
 1989
 1989
 2010
-2014
-1987
 
 16
 
@@ -1279,6 +1279,8 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Palestina
+Panama*
 Paraguay
 Perù
 Polonia**
@@ -1319,9 +1321,9 @@ Spagna**
 Sri Lanka
 Stati Uniti d’America* **
 Sudafrica*
-Svezia**
-Svizzera**
 
+2 aprile
+24 agosto
 12 marzo
 7 luglio
 26 luglio
@@ -1332,6 +1334,8 @@ Svizzera**
 8 dicembre
 8 dicembre
 
+2014 A
+1987
 1990
 1988
 1989
@@ -1342,6 +1346,8 @@ Svizzera**
 1992
 1988
 
+2 maggio
+23 settembre
 11 aprile
 6 agosto
 25 agosto
@@ -1352,6 +1358,8 @@ Svizzera**
 8 dicembre
 7 gennaio
 
+2014
+1987
 1990
 1988
 1989
@@ -1421,8 +1429,6 @@ Svizzera**
 3 gennaio
 21 ottobre
 10 dicembre
-8 gennaio
-2 dicembre
 
 1988
 1990 A
@@ -1443,8 +1449,6 @@ Svizzera**
 1994 A
 1994
 1998
-1986
-1986
 
 7 gennaio
 17 gennaio
@@ -1465,8 +1469,6 @@ Svizzera**
 2 febbraio
 20 novembre
 9 gennaio
-26 giugno
-26 giugno
 
 1989
 1991
@@ -1487,8 +1489,6 @@ Svizzera**
 1994
 1994
 1999
-1987
-1987
 17
 
 0.105
@@ -1504,6 +1504,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Sudan del Sud
+Svezia**
+Svizzera**
 Swaziland
 Tagikistan
 Thailandia*
@@ -1512,7 +1515,7 @@ Togo*
 Tunisia*
 Turchia*
 Turkmenistan
-Ucraina
+Ucraina*
 Uganda
 Ungheria**
 Uruguay
@@ -1523,6 +1526,9 @@ Vietnam*
 Yemen
 Zambia
 
+30 aprile
+8 gennaio
+2 dicembre
 26 marzo
 11 gennaio
 2 ottobre
@@ -1542,19 +1548,11 @@ Zambia
 5 novembre
 7 ottobre
 
-*
-**
-
-a
-
-b
-
-c
-
-18
-
 Entrata in vigore
 
+2015 A
+1986
+1986
 2004 A
 1995 A
 2007 A
@@ -1574,6 +1572,12 @@ Entrata in vigore
 1991 A
 1998 A
 
+30 maggio
+2015
+26 giugno
+1987
+26 giugno
+1987
 25 aprile
 2004
 10 febbraio
@@ -1606,22 +1610,20 @@ Entrata in vigore
 5 dicembre 1991
 6 novembre 1998
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
-dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
-Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a
-una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
-è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche
-alla RAS Hong Kong dal 1° lug. 1997.
-Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
-dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-Al Regno in Europa.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
+a Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong
+dal 1° lug. 1997.
+b Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
+c Al Regno in Europa.
+
+18
 
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
@@ -1658,17 +1660,16 @@ Georgia
 Germania
 Ghana
 Giappone
-Gran Bretagna
 Grecia
 Guatemala
 Guinea-Bissau
 Irlanda
 Islanda
 Italia
+Liechtenstein
 
 5
 
-Liechtenstein
 Lussemburgo
 Malta
 Marocco
@@ -1683,14 +1684,17 @@ Paraguay
 Perù
 Polonia
 Portogallo
+Regno Unito
 Repubblica Ceca
 Russia
+San Marino
 Senegal
 Serbia
 Seychelles
 Slovacchia
 Slovenia
 Spagna
+Sri Lanka
 Stati Uniti
 Sudafrica
 Svezia

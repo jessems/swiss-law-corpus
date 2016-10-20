@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2015-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20150205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20150205-de-pdf-a.pdf"
+version: "2016-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20161021/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20161021-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986
 In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 5. Februar 2015)
+(Stand am 21. Oktober 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -589,7 +589,7 @@ oder Strafe. Übereink.
 
 0.105
 
-Geltungsbereich am 5. Februar 20155
+Geltungsbereich am 21. Oktober 20165
 Vertragsstaaten
 
 Ratifikation
@@ -627,8 +627,8 @@ Burkina Faso
 Burundi
 Chile*
 China*
-Hongkonga
-Macaub
+Hongkong a
+Macau b
 Costa Rica
 Côte d’Ivoire
 Dänemark**
@@ -752,7 +752,7 @@ Deutschland* **
 5
 
 AS 1987 1307, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507 und 2015 589.
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589 und 2016 3801.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -778,6 +778,7 @@ Ecuador*
 El Salvador
 Eritrea*
 Estland
+Fidschi*
 Finnland**
 Frankreich* **
 Gabun
@@ -813,7 +814,6 @@ Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba*
-Kuwait*
 
 24. Januar
 2012
@@ -825,6 +825,8 @@ Kuwait*
 25. September 2014 B
 21. Oktober
 1991 B
+14. März
+2016
 30. August
 1989
 18. Februar
@@ -886,8 +888,6 @@ Kuwait*
 1992 N
 17. Mai
 1995
-8. März
-1996 B
 
 23. Februar
 2012
@@ -899,6 +899,8 @@ Kuwait*
 25. Oktober
 2014
 20. November 1991
+13. April
+2016
 29. September 1989
 26. Juni
 1987
@@ -959,8 +961,6 @@ Kuwait*
 1991
 16. Juni
 1995
-7. April
-1996
 
 16
 
@@ -979,6 +979,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Kuwait*
 Laos*
 Lesotho
 Lettland**
@@ -1008,7 +1009,7 @@ Nauru
 Nepal
 Neuseeland*
 Nicaragua
-Niederlandec * **
+Niederlande* ** c
 Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
@@ -1019,8 +1020,9 @@ Nigeria
 Norwegen**
 Österreich* **
 Pakistan*
-Palästina
 
+8. März
+1996 B
 26. September 2012
 12. November 2001 U
 14. April
@@ -1067,6 +1069,8 @@ Palästina
 21. Dezember 1988
 21. Dezember 1988
 
+7. April
+1996
 26. Oktober
 2012
 12. Dezember 2001
@@ -1137,8 +1141,6 @@ Palästina
 1987
 23. Juni
 2010
-2. April
-2014 B
 
 20. Januar
 1989
@@ -1153,8 +1155,6 @@ Palästina
 1987
 23. Juli
 2010
-2. Mai
-2014
 17
 
 0.105
@@ -1171,6 +1171,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Palästina
 Panama*
 Paraguay
 Peru
@@ -1196,6 +1197,7 @@ Spanien**
 Sri Lanka
 St. Vincent und die Grenadinen
 Südafrika*
+Südsudan
 Swasiland
 Syrien*
 Tadschikistan
@@ -1208,12 +1210,12 @@ Tunesien*
 Türkei*
 Turkmenistan
 Uganda
-Ukraine
+Ukraine*
 Ungarn**
 Uruguay
-Usbekistan
-Vanuatu
 
+2. April
+2014 B
 24. August
 1987
 12. März
@@ -1258,6 +1260,8 @@ Vanuatu
 1. August
 2001 B
 10. Dezember 1998
+30. April
+2015 B
 26. März
 2004 B
 19. August
@@ -1285,10 +1289,9 @@ Vanuatu
 1987
 24. Oktober
 1986
-28. September 1995 B
-12. Juli
-2011 B
 
+2. Mai
+2014
 23. September 1987
 11. April
 1990
@@ -1335,6 +1338,8 @@ Vanuatu
 2001
 9. Januar
 1999
+30. Mai
+2015
 25. April
 2004
 18. September 2004
@@ -1361,10 +1366,6 @@ Vanuatu
 1987
 26. Juni
 1987
-28. Oktober
-1995
-11. August
-2011
 
 18
 
@@ -1383,6 +1384,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
@@ -1404,8 +1407,12 @@ St. Helena und Nebengebiete
 Cunha)
 Turks- und Caicosinseln*
 Vietnam*
+Zentralafrikanische Republik
 Zypern
 
+28. September 1995 B
+12. Juli
+2011 B
 29. Juli
 1991
 19. Juli
@@ -1424,6 +1431,10 @@ Zypern
 8. Dezember 1988
 8. Dezember 1988
 
+28. Oktober
+1995
+11. August
+2011
 28. August
 1991
 18. August
@@ -1458,42 +1469,38 @@ Zypern
 8. Dezember 1988
 5. Februar
 2015
+11. Oktober
+2016 B
 18. Juli
 1991
 
 7. Januar
 7. Januar
 7. März
+11. Oktober
 17. August
 
 1989
 1989
 2015
+2016
 1991
 
-*
-**
-
-a
-
-b
-
-c
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
+seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+b Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit
 dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-Für das Königreich in Europa.
+c Für das Königreich in Europa.
 
 19
 
@@ -1518,13 +1525,12 @@ Chile
 Costa Rica
 Dänemark
 Deutschland
-Ekuador
+Ecuador
 Finnland
 Frankreich
 Georgien
 Ghana
 Griechenland
-Grossbritannien
 Guatemala
 Guinea-Bissau
 Irland
@@ -1538,13 +1544,13 @@ Korea (Süd-)
 Kroatien
 Liechtenstein
 Luxemburg
+Malta
+Marokko
 
 6
 
 20
 
-Malta
-Marokko
 Mexiko
 Moldau
 Monaco
@@ -1558,6 +1564,7 @@ Peru
 Polen
 Portugal
 Russland
+San Marino
 Schweden
 Schweiz6
 Senegal
@@ -1566,6 +1573,7 @@ Seychellen
 Slowakei
 Slowenien
 Spanien
+Sri Lanka
 Südafrika
 Togo
 Tschechische Republik
@@ -1575,6 +1583,7 @@ Uganda
 Ungarn
 Uruguay
 Venezuela
+Vereinigtes Königreich
 Vereinigte Staaten
 Zypern
 
