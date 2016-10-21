@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2016-07-02"
-source: "https://www.lexfind.ch/tolv/176727/fr"
+version: "2016-10-22"
+source: "https://www.lexfind.ch/tolv/176728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -91,8 +91,8 @@ Art. 16 Droits des personnes handicapées
 3 La langue des signes est reconnue.
 Art. 17 Interdiction de l’arbitraire et protection de la bonne foi
 Toute personne a le droit d’être traitée sans arbitraire et conformément aux règles de la bonne foi.
-Art. 18 Droit à la vie et à l’intégrité
 
+Art. 18 Droit à la vie et à l’intégrité
 1 Toute personne a droit à la sauvegarde de sa vie et de son intégrité physique et psychique.
 2 La torture et tout autre traitement ou peine cruels, inhumains ou dégradants sont interdits.
 3 Nul ne peut être refoulé sur le territoire d’un Etat dans lequel il risque la torture ou tout autre traitement ou peine cruels et inhumains ou toute autre atteinte grave à son intégrité.
@@ -169,9 +169,9 @@ Art. 40 Garanties de procédure
 2 Le droit d’être entendu est garanti.
 3 Toute personne qui ne dispose pas de ressources suffisantes a droit à l’assistance juridique gratuite pour autant que sa cause ne paraisse pas dépourvue de toute chance de succès.
 Art. 41 Mise en œuvre
+
 1 Les droits fondamentaux doivent être respectés, protégés et réalisés dans l’ensemble de l’ordre juridique.
 2 Quiconque assume une tâche publique est tenu de respecter, de protéger et de réaliser les droits fondamentaux.
-
 3 Dans la mesure où ils s’y prêtent, les droits fondamentaux s’appliquent aux rapports entre particuliers.
 4 L’Etat dispense une éducation au respect de la dignité humaine et des droits fondamentaux.
 Art. 42 Evaluation
@@ -238,8 +238,8 @@ Art. 55 Système majoritaire
 2 Sont élus au premier tour les candidates ou les candidats qui ont obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs.
 3 Si un second tour de scrutin est nécessaire, il a lieu à la majorité relative.
 4 En cas de vacance en cours de mandat, une élection complémentaire a lieu dans le plus bref délai. La loi peut prévoir des exceptions.
-5 Si le nombre de candidatures est égal au nombre de sièges à pourvoir, l’élection est tacite. Cette règle ne s’applique pas au premier tour de l’élection du Conseil d’Etat, de la députation genevoise
-au Conseil des Etats et de l’exécutif communal.
+5 Si le nombre de candidatures est égal au nombre de sièges à pourvoir, l’élection est tacite. Cette règle ne s’applique pas au premier tour de l’élection du Conseil d’Etat et de la députation
+genevoise au Conseil des Etats. (3)
 
 Chapitre III Initiative populaire cantonale
 Art. 56 Initiative constitutionnelle
@@ -252,9 +252,9 @@ Art. 57 Initiative législative
 2 L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
 Art. 58 Clause de retrait
 L’initiative indique la composition du comité d’initiative compétent pour la retirer.
+
 Art. 59 Délai
 Les signatures à l’appui d’une initiative doivent être déposées dans un délai de 4 mois dès la publication de son lancement.
-
 Art. 60 Examen de la validité
 1 La validité de l’initiative est examinée par le Conseil d’Etat.
 2 L’initiative qui ne respecte pas l’unité du genre est déclarée nulle.
@@ -338,9 +338,9 @@ Art. 76 Concrétisation
 Si le corps électoral accepte une initiative ou un contreprojet non formulé, le conseil municipal est tenu d’adopter une délibération conforme dans un délai de 12 mois.
 
 Chapitre VI Référendum communal
+
 Art. 77 Délibérations des conseils municipaux
 1 Les délibérations des conseils municipaux sont soumises au corps électoral communal si le référendum est demandé par :
-
 a) 20% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
 b) 10% des titulaires des droits politiques, mais au moins 1 000 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
 c) 5% des titulaires des droits politiques, mais au moins 3 000 et au plus 4 000 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.
@@ -421,10 +421,10 @@ Cour des comptes.
 Art. 95 Poursuite pénale
 La poursuite pénale des membres du Conseil d’Etat, de la magistrature du pouvoir judiciaire et de la Cour des comptes pour des infractions commises dans l’exercice de leurs fonctions est soumise à
 l’autorisation préalable du Grand Conseil.
+
 Art. 96 Finances
 Le Grand Conseil adopte le budget annuel, autorise les dépenses et approuve les comptes annuels. Il fixe les impôts.
 Art. 97 Vote du budget
-
 En adoptant le budget, le Grand Conseil ne peut dépasser la somme totale des dépenses inscrites dans le projet qui lui est soumis sans prévoir concurremment la couverture financière de ce
 dépassement. L’emprunt ne peut être considéré comme une couverture financière.
 Art. 98 Aliénation d’immeubles
@@ -504,6 +504,7 @@ Art. 114 Chancellerie d’Etat
 3 La chancelière ou le chancelier dirige la chancellerie d’Etat et a voix consultative lors des séances du Conseil d’Etat.
 4 L’article 103 est applicable.
 Art. 115 Instance de médiation
+
 1 Une instance de médiation indépendante est compétente pour traiter de façon extrajudiciaire les différends entre l’administration et les administrés.
 2 Le Grand Conseil élit la personne responsable de l’instance de médiation après consultation du Conseil d’Etat pour la durée de la législature.
 
@@ -584,9 +585,9 @@ Art. 133 Tâches
 Art. 134 Participation
 Les communes encouragent la population à participer à l’élaboration de la planification et des décisions communales. Les autorités en rendent compte dans la motivation de leurs décisions.
 Art. 135 Concertation
+
 1 Le canton tient compte des conséquences de son activité pour les communes.
 2 Il met en place un processus de concertation avec les communes, dès le début de la procédure de planification et de décision.
-
 Art. 136 Collaboration intercommunale
 1 En vue de l’accomplissement de leurs tâches, les communes peuvent collaborer entre elles, ainsi qu’avec des collectivités voisines situées de l’autre côté de la frontière cantonale ou nationale.
 2 La loi définit les instruments de la collaboration intercommunale.
@@ -666,10 +667,10 @@ Art. 151 Evaluation
 Chapitre II Finances publiques
 Art. 152 Principes
 1 L’Etat établit une planification financière globale.
+
 2 La gestion des finances publiques est économe et efficace.
 3 En règle générale, l’Etat équilibre son budget de fonctionnement.
 4 Il tient compte de la situation conjoncturelle et se dote de réserves anticycliques. Les déficits doivent être compensés à moyen terme.
-
 5 Le budget et les comptes du canton, des communes et des institutions de droit public sont publiés.
 Art. 153 Patrimoine public
 L’Etat administre, conserve, protège et développe le patrimoine public.
@@ -751,9 +752,9 @@ Art. 170 Sous-sol et géothermie
 2 Il peut l’exercer lui-même ou le confier à des tiers.
 
 Section 4 Santé
+
 Art. 171 Principes
 1 L’Etat garantit l’accès au système de santé et aux soins.
-
 2 Il répond de la planification sanitaire d’ensemble et de la satisfaction des besoins en matière hospitalière et ambulatoire, d’établissements médicaux, de soins et médico-sociaux, ainsi que d’aide et
 de soins à domicile.
 3 Les droits des patientes et des patients sont garantis.
@@ -831,10 +832,10 @@ Art. 190 Principes
 3 Il garantit la liberté individuelle du choix du mode de transport.
 4 Il encourage la mobilité douce.
 Art. 191 Transports publics
+
 1 L’Etat développe le réseau des transports publics et l’offre au niveau de l’agglomération.
 2 Il favorise l’utilisation de transports publics respectueux de l’environnement.
 3 Il veille à ce qu’ils soient accessibles à l’ensemble de la population et couvrent ses besoins prépondérants.
-
 4 Un établissement autonome de droit public gère les transports publics.
 Art. 192 Infrastructures
 1 Le canton planifie à long terme et réalise les infrastructures nécessaires au développement de l’agglomération.
@@ -912,6 +913,7 @@ Art. 210 Population étrangère
 1 L’Etat facilite l’accueil, la participation et l’intégration des personnes étrangères.
 2 Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
 Art. 211 Associations et bénévolat
+
 1 L’Etat reconnaît et soutient le rôle des associations et du bénévolat dans la vie collective.
 2 Il respecte l’autonomie des associations.
 3 Il peut nouer des partenariats pour des activités d’intérêt général.
@@ -992,10 +994,10 @@ Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76
 (initiatives populaires)
 1 L’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant l’entrée en vigueur de la présente constitution.
 2 Les initiatives constitutionnelles pendantes sont transformées par le Grand Conseil en projet de révision de la présente constitution. (a)
+
 Art. 230 Disposition transitoire ad art. 65 à 70 et 77 à 79
 (référendums)
 1 L’ancien droit s’applique aux demandes de référendum portant sur les actes adoptés avant l’entrée en vigueur de la présente constitution.
-
 2 La législation visée par l’article 67, alinéa 2, lettre b, comporte, à l’entrée en vigueur de la présente constitution, les lois suivantes :
 a) la loi sur l’organisation judiciaire, du 26 septembre 2010, dans la mesure où elle concerne la commission de conciliation en matière de baux et loyers ou les compétences et la composition
 du Tribunal et de la chambre des baux et loyers, soit les articles 1, lettre b, chiffres 2 et 3, 83, alinéas 3 et 4, 88 à 90, 117, alinéa 3, 121 et 122;
@@ -1049,12 +1051,15 @@ Entrée en vigueur
 14.10.2012
 28.02.2016
 05.06.2016
+25.09.2016
 
 14.10.2012
 30.03.2016
 02.07.2016
+22.10.2016
 
 Modifications et commentaire :
 a. ad 229/2, 231 : (autre date d’entrée en vigueur)
 1. n.t. : 222/2
 2. n. : 192A
+3. n.t. : 55/5
