@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/179609/fr"
+version: "2016-10-26"
+source: "https://www.lexfind.ch/tolv/179610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -47,16 +47,18 @@ Art. 3A (5) Contrôleurs municipaux du stationnement
 Le département fixe les conditions requises pour accéder à la fonction de contrôleur municipal du stationnement.
 
 Chapitre II Grades, habillement et équipement
-Art. 4 Grades
-1 Les grades suivants peuvent être conférés aux agents de la police municipale, en fonction des responsabilités qu'ils exercent, sur décision du maire ou du Conseil administratif :
+Art. 4 (11) Grades
+1 Les grades suivants peuvent être conférés aux agents de la police municipale, selon leurs responsabilités :
 a) agent en fonction depuis 3 ans au moins, sur proposition de sa hiérarchie : appointé;
 b) sous-officier, chef de groupe : caporal;
 c) sous-officier, remplaçant du chef de poste : sergent;
 d) sous-officier, chef de poste : sergent-major;
 e) officier, chef d'un corps comprenant plusieurs postes : lieutenant;
 f) lieutenant en fonction depuis au moins 2 ans consécutifs, sur proposition de sa hiérarchie : premier-lieutenant;
-g) officier chef d'un corps comprenant plusieurs autres officiers : capitaine, ou major si l'effectif atteint 200 agents.
-2 Le maire ou le Conseil administratif informe le département des grades qu'il confère.
+g) officier chef d'un corps comprenant plusieurs postes et plusieurs autres officiers : capitaine.
+2 Le maire ou le Conseil administratif nomme et promeut les officiers et les sous-officiers.
+3 Les nominations et promotions à des grades de sous-officiers font l’objet d’une information préalable au département.
+4 Les nominations et promotions à des grades d’officiers sont soumises au préavis du département. Les préavis négatifs sont motivés.
 Art. 5 Habillement et équipement
 1 L'uniforme doit être représentatif du corps des agents de la police municipale et permettre d'identifier la commune à laquelle appartient l'agent.
 2 L'équipement doit être harmonisé avec celui en usage à la police cantonale. (10)
@@ -92,9 +94,9 @@ n) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'applicat
 o) loi sur l'énergie, du 18 septembre 1986; (4)
 p) règlement sur la police rurale, du 20 décembre 1955; (4)
 q) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (4)
+
 r) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990; (4)
 s) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires. (9)
-
 Art. 9 (7) Droit fédéral
 1 Les agents de la police municipale sont habilités à traiter les délits et contraventions :
 a) à la loi fédérale sur la circulation routière, du 19 décembre 1958;
@@ -180,6 +182,7 @@ Entrée en vigueur
 28.10.2015
 09.12.2015
 15.06.2016
+19.10.2016
 
 01.06.2010
 30.08.2011
@@ -191,6 +194,7 @@ Entrée en vigueur
 01.01.2016
 16.12.2015
 01.07.2016
+26.10.2016
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -203,3 +207,4 @@ Modifications :
 8. n.t. : 8/i; a. : 8/k
 9. n. : 8/s
 10. n.t. : 5/2
+11. n.t. : 4
