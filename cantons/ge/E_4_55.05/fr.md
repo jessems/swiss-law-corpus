@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.05"
 title: "Règlement sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes"
 lang: "fr"
-version: "2014-03-26"
-source: "https://www.lexfind.ch/tolv/180242/fr"
+version: "2016-10-26"
+source: "https://www.lexfind.ch/tolv/180243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31951"
 format: "pdf"
 ---
@@ -162,12 +162,18 @@ réservées.
 5 Le règlement de la Conférence latine des chefs des départements de justice et police concernant l’octroi d’autorisations de sortie aux personnes condamnées adultes et jeunes
 adultes, du 31 octobre 2013, est réservé.
 
-Chapitre VII Dispositions finales et transitoires
-Art. 18 Directives
+Chapitre VII(1) Office cantonal de la population et des migrations
+Art. 18(1) Compétences
+1 L'office cantonal de la population et des migrations (ci-après : l'office) est compétent pour prendre les dispositions de mise en œuvre de l'expulsion prononcée par le juge pénal (art.
+66a à 66b CP) ainsi que pour se prononcer sur le report de l'exécution de cette mesure (art. 66d CP).
+2 L'office peut recourir à la police pour l'exécution de l'expulsion.
+
+Chapitre VIII(1) Dispositions finales et transitoires
+Art. 19(1) Directives
 Le département chargé de la sécurité, ses offices et ses services édictent les directives nécessaires à l’application du présent règlement.
-Art. 19 Clause abrogatoire
+Art. 20(1) Clause abrogatoire
 Le règlement désignant les autorités compétentes en matière d’application du code pénal, du 10 mars 1942, est abrogé.
-Art. 20 Entrée en vigueur
+Art. 21(1) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
 RSG
@@ -183,7 +189,13 @@ jeunes adultes
 
 19.03.2014
 
-Modification : néant
+26.03.2014
 
 Entrée en vigueur
-26.03.2014
+
+19.10.2016
+
+26.10.2016
+
+Modifications :
+1. n. : (d. : chap. VII >> chap. VIII) chap. VII, (d. : 18-20 >> 19-21) 18
