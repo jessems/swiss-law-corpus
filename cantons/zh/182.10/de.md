@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/133180/de"
+version: "2016-10-26"
+source: "https://www.lexfind.ch/tolv/133181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 1
 
@@ -131,7 +131,7 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
 dem Gesetz über die politischen Rechte (GPR)7.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 5
 
@@ -341,7 +341,7 @@ Kirchgemeinden an die Zentralkasse,
 Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
 Schaffung und Aufhebung von Dienststellen, welche von der Körperschaft finanziert werden,
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 7
 
@@ -430,7 +430,7 @@ zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 9
 
@@ -521,7 +521,7 @@ stimmberechtigten Mitglieder der Körperschaft gewählt.
 Art. 45 1 Die Mitgliedschaft in der Rekurskommission ist unver- Unvereinbareinbar mit der Mitgliedschaft in der Synode, im Synodalrat und in einer keit
 Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 11
 
@@ -615,7 +615,7 @@ Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung si
 4 Wo die Kirchgemeindeordnung keine eigenen Bestimmungen
 enthält, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 13
 
@@ -701,7 +701,7 @@ Zentralkasse
 2 Mit der Zentralkasse finanziert sie ihre Aufgaben sowie Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
 3 Die Zentralkasse wird durch Beiträge der Kirchgemeinden, Kostenbeiträge des Staates sowie Zuwendungen gespeist.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 15
 
@@ -799,7 +799,7 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 9 LS 180.1.
 2
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 17
 
@@ -820,6 +820,8 @@ Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
 15 Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
 16 Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli
 2016.
+17 Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft
+seit 26. Oktober 2016.
 
 18
 
@@ -835,59 +837,88 @@ umfassend das Gebiet folgender
 Gemeinden oder Gemeindeteile:
 
 Adliswil
-Affoltern a. A.
 
 Adliswil
+
+Affoltern a. A.
+
 Aeugst a. A., Affoltern a. A., Hedingen,
 Obfelden, Ottenbach
-Andelfingen-Feuerthalen10 Adlikon, Andelfingen, Benken,
+
+Andelfingen-Feuerthalen10
+
+Adlikon, Andelfingen, Benken,
 Dachsen, Feuerthalen, Flurlingen,
 Humlikon, Kleinandelfingen, LaufenUhwiesen, Marthalen, Oberstammheim,
 Ossingen, Trüllikon, Truttikon,
 Unterstammheim, Waltalingen
+
 Bauma14
+
 Bäretswil, Bauma, Fischenthal
+
 Birmensdorf
+
 Aesch, Birmensdorf, Uitikon
+
 Bonstetten
+
 Bonstetten, Stallikon, Wettswil a. A.
+
 Bülach
+
 Bachenbülach, Bülach, Hochfelden,
 Höri, Winkel
+
 Dielsdorf
+
 Bachs, Dielsdorf, Neerach, Niederglatt,
 Niederhasli, Niederweningen,
 Oberglatt, Oberweningen, Regensberg,
 Schleinikon, Schöfflisdorf, Steinmaur
+
 Dietikon
+
 Dietikon
+
 Dübendorf
+
 Dübendorf, Fällanden, Schwerzenbach
+
 Egg
+
 Egg, Maur, Mönchaltorf, Oetwil a. S.
+
 Elgg
+
 Elgg, Hagenbuch, Hofstetten
+
 Geroldswil
+
 Geroldswil, Oetwil a. d. L., Weiningen
-Glattfelden-Eglisau-Rafz12 Eglisau, Glattfelden, Hüntwangen,
+
+Glattfelden-Eglisau-Rafz12
+
+Eglisau, Glattfelden, Hüntwangen,
 Rafz, Stadel, Wasterkingen, Weiach, Wil
+
 Hausen-Mettmenstetten
+
 Hausen a. A., Kappel a. A., Knonau,
 Maschwanden, Mettmenstetten,
 Rifferswil
-Herrliberg
-Herrliberg
-Hinwil
-Hinwil
-Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
-Hombrechtikon
-Bubikon, Grüningen, Hombrechtikon
-Horgen
-Horgen
-Illnau-Effretikon
-Brütten, lllnau-Effretikon, Lindau
 
-1. 7. 16 - 93
+Herrliberg
+
+Herrliberg
+
+Hinwil
+
+Hinwil
+
+Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
+
+1. 1. 17 - 95
 
 19
 
@@ -895,147 +926,270 @@ Brütten, lllnau-Effretikon, Lindau
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
+Hombrechtikon
+
+Bubikon, Grüningen, Hombrechtikon
+
+Horgen
+Illnau-Effretikon
+
+Horgen
+17
+
+Brütten, Illnau-Effretikon (ohne
+Gemeindeteil Kyburg), Lindau
+
 Kilchberg
+
+Kilchberg
+
 Kloten
+
+Bassersdorf, Kloten, Nürensdorf
+
 Küsnacht-Erlenbach
+
+Erlenbach, Küsnacht
+
 Langnau a. A.
+
+Langnau a. A.
+
 Männedorf-Uetikon a. S.
+
+Männedorf, Uetikon a. S.
+
 Meilen
+
+Meilen
+
 Oberengstringen
+
+Oberengstringen, Unterengstringen
+
 Oberrieden
+
+Oberrieden
+
 Opfikon
+
+Opfikon
+
 Pfäffikon
+
+Fehraltorf, Hittnau, Pfäffikon, Russikon
+
 Pfungen
 
-Regensdorf
-Rheinau
-Richterswil
-Rickenbach-Seuzach13
-
-Rümlang
-Rüti
-Schlieren
-St. Petrus Embrachertal16
-Stäfa
-Thalwil-Rüschlikon
-Turbenthal
-Urdorf
-Uster
-Wädenswil
-Wald
-Wallisellen
-Wetzikon
-Winterthur
-Zell
-Zollikon-Zumikon11
-20
-
-Kilchberg
-Bassersdorf, Kloten, Nürensdorf
-Erlenbach, Küsnacht
-Langnau a. A.
-Männedorf, Uetikon a. S.
-Meilen
-Oberengstringen, Unterengstringen
-Oberrieden
-Opfikon
-Fehraltorf, Hittnau, Pfäffikon, Russikon
 Berg a. I., Buch a. I., Dättlikon, Dorf,
 Flaach, Henggart, Neftenbach, Pfungen,
 Volken
+
+Regensdorf
+
 Boppelsen, Buchs, Dällikon, Dänikon,
 Hüttikon, Otelfingen, Regensdorf
+
 Rheinau
+
+Rheinau
+
 Richterswil
+
+Richterswil
+
+Rickenbach-Seuzach13
+
 Altikon, Dägerlen, Dinhard, Ellikon
 a. d. Th., Elsau, Hettlingen, Rickenbach,
 Seuzach, Thalheim a. d. Th., Wiesendangen
+
 Rümlang
+
+Rümlang
+
+Rüti
+
 Dürnten, Rüti
+
 Schlieren
+
+Schlieren
+
+St. Petrus Embrachertal16
+
 Embrach, Freienstein-Teufen, Lufingen,
 Oberembrach, Rorbas
+
 Stäfa
+
+Stäfa
+
+Thalwil-Rüschlikon
+
 Rüschlikon, Thalwil
+
+Turbenthal
+
 Turbenthal, Wila, Wildberg
+
 Urdorf
-Greifensee, Uster, Volketswil
-Wädenswil
-Wald
-Dietlikon, Wallisellen,
-Wangen-Brüttisellen
-Gossau, Seegräben, Wetzikon
-Winterthur
-Kyburg, Schlatt, Weisslingen, Zell
-Zollikon, Zumikon
+
+Urdorf
+
+20
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
+Uster
+
+Greifensee, Uster, Volketswil
+
+Wädenswil
+
+Wädenswil
+
+Wald
+
+Wald
+
+Wallisellen
+
+Dietlikon, Wallisellen,
+Wangen-Brüttisellen
+
+Wetzikon
+
+Gossau, Seegräben, Wetzikon
+
+Winterthur
+
+Winterthur
+
+Zell
+
+17
+
 182.10
+
+Illnau-Effretikon (Gemeindeteil
+Kyburg), Schlatt, Weisslingen, Zell
+
+Zollikon-Zumikon11
+
+Zollikon, Zumikon
 
 Zürich-Allerheiligen
 
 Zürich (Teile der Quartiere Affoltern,
 Seebach, Oerlikon und Unterstrass)
+
 Zürich-Bruder Klaus
+
 Zürich (Teile der Quartiere Oberstrass
 und Unterstrass)
+
 Zürich-Dreikönigen
+
 Zürich (Quartier Enge)
+
 Zürich-Erlöser
+
 Zürich (Quartier Riesbach)
+
 Zürich-Guthirt
+
 Zürich (Quartier Wipkingen)
+
 Zürich-Heilig Geist
+
 Zürich (Quartier Höngg)
+
 Zürich-Heilig Kreuz
+
 Zürich (Quartier Altstetten)
+
 Zürich-Oerlikon
+
 Zürich
 (Hauptteil des Quartiers Oerlikon)
+
 Zürich-Wiedikon
+
 Zürich
 (Hauptteil des Quartiers Wiedikon)
+
 Zürich-Liebfrauen
+
 Zürich
 (Quartier Altstadt rechts der Limmat
 sowie Hauptteile der Quartiere
 Oberstrass und Unterstrass)
+
 Zürich-Witikon
+
 Zürich (Quartier Witikon)
+
 Zürich-Maria-Hilf
+
 Zürich (Quartier Leimbach)
+
 Zürich-Maria Lourdes
+
 Zürich
 (Hauptteil des Quartiers Seebach)
+
 Zürich-St. Anton
+
 Zürich
 (Quartier Hirslanden sowie
 Hauptteil des Quartiers Hottingen)
+
+1. 1. 17 - 95
+
+21
+
+182.10
+
+Römisch-katholische Körperschaft – Kirchenordnung
+
 Zürich-St. Felix und Regula Zürich
 (äusserer Teil des Quartiers Aussersihl)
 Zürich-St. Franziskus
+
 Zürich (Quartier Wollishofen)
+
 Zürich-St. Gallus
+
 Zürich (Quartier Schwamendingen)
+
 Zürich-St. Josef
+
 Zürich (Industriequartier)
+
 Zürich-St. Katharina
+
 Zürich
 (Hauptteil des Quartiers Affoltern)
+
 Zürich-St. Konrad
+
 Zürich (Quartier Albisrieden)
+
 Zürich-St. Martin
+
 Zürich
 (Hauptteil des Quartiers Fluntern
 und Teil des Quartiers Hottingen)
+
 Zürich-St. Peter und Paul
+
 Zürich
 (Quartier Altstadt links der Limmat
 und Hauptteil des Quartiers Aussersihl)
+
 Zürich-St. Theresia
+
 Zürich (Friesenbergquartier)
 
-1. 7. 16 - 93
-
-21
+22
