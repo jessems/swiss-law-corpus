@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180360/fr"
+version: "2016-10-26"
+source: "https://www.lexfind.ch/tolv/180361/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -58,8 +58,8 @@ Entreprises vouées au divertissement et buvettes d’événements
 
 3 Le service reçoit, instruit et délivre les autorisations d’exploiter les établissements de divertissement public, les événements de divertissement public d’importance cantonale, ainsi que
 les buvettes exploitées durant ces événements.
-4 La commune du lieu de situation de l’entreprise reçoit, instruit et délivre les autorisations d’exploiter les événements de divertissement public, y compris ceux visés à l’article 43,
-alinéa 2, de la loi, ainsi que les buvettes exploitées durant ces événements, conformément au cadre fixé par l’article 52 de la loi.
+4 La commune du lieu de situation de l'entreprise reçoit, instruit et délivre les autorisations d'exploiter les événements de divertissement public, y compris ceux visés à l'article 43, alinéa
+2, de la loi, ainsi que les buvettes exploitées durant les événements se déroulant sur son territoire, conformément au cadre fixé par l'article 52 de la loi. (1)
 Examen de compétence
 
 5 L’autorité examine d’office sa compétence. Si elle la décline, elle transmet la requête à l’autorité compétente et en avise le requérant.
@@ -73,17 +73,18 @@ de la loi sur l’inspection et les relations du travail, du 12 mars 2004;
 b) identifier les facteurs susceptibles de favoriser le respect des conditions de travail en usage, respectivement d’entraîner la violation desdites conditions par les entreprises
 soumises au champ d’application de la loi;
 c) rapporter aux autorités visées aux articles 3 et 4 du présent règlement ses observations et constats.
-2 La commission est présidée par la direction générale de l’office cantonal de l’inspection et des relations du travail. Elle est en outre composée des membres suivants :
-a) un représentant du service du commerce;
-b) un représentant du service de l’inspection du travail;
-c) un représentant de la Société des cafetiers, restaurateurs et hôteliers de Genève (SCRHG);
-d) un représentant du Groupement professionnel des restaurateurs et hôteliers (GPRH);
-e) un représentant de la Société des Hôteliers de Genève (SHG);
-f) un représentant du syndicat UNIA;
-g) un représentant du syndicat interprofessionnel de travailleuses et travailleurs (SIT);
-h) un représentant du syndicat SYNA.
-3 Le régime de la commission est fixé par la loi sur les commissions officielles, du 18 septembre 2009, et son règlement d’application, du 10 mars 2010. Pour le surplus, la commission
-s’organise librement.
+2 La commission est présidée par la direction générale de l'office cantonal de l'inspection et des relations du travail. Elle est en outre composée de 8 membres et 8 suppléants, répartis
+de la manière suivante :
+a) 1 représentant du service du commerce et son suppléant;
+b) 1 représentant du service de l'inspection du travail et son suppléant;
+c) 1 représentant de la Société des cafetiers, restaurateurs et hôteliers de Genève (SCRHG) et son suppléant;
+d) 1 représentant du Groupement professionnel des restaurateurs et hôteliers (GPRH) et son suppléant;
+e) 1 représentant de la Société des Hôteliers de Genève (SHG) et son suppléant;
+f) 1 représentant du syndicat UNIA et son suppléant;
+g) 1 représentant du syndicat interprofessionnel de travailleuses et travailleurs (SIT) et son suppléant;
+h) 1 représentant du syndicat SYNA et son suppléant. (1)
+3 Le régime de la commission est fixé par la loi sur les commissions officielles, du 18 septembre 2009, et son règlement d'application, du 10 mars 2010. Pour le surplus, la commission
+s'organise librement; les membres et leurs suppléants sont rémunérés.(1)
 Art. 6 Collaboration
 1 Les autorités et la commission mentionnées aux articles 3 à 5 du présent règlement collaborent entre elles, se concertent et se coordonnent en tant que cela est nécessaire à
 l’accomplissement de leurs tâches.
@@ -103,8 +104,8 @@ a) existence d’une autorisation en cours de validité;
 b) nom du propriétaire et de l'exploitant titulaire de l'autorisation;
 c) catégorie attribuée à l’établissement;
 d) nom de l'entreprise et de l'enseigne.
-4 Les renseignements délivrés aux tiers sont soumis aux dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5
 
+4 Les renseignements délivrés aux tiers sont soumis aux dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5
 octobre 2001, relatives aux informations.
 5 Ils sont fournis sur la base des données enregistrées auprès du service; ils n’impliquent aucune responsabilité de l’Etat, notamment dans le cas où ils ne seraient pas conformes à la
 réalité.
@@ -186,7 +187,6 @@ Art. 18 Types de requêtes
 Autorisation principale (art. 8 de la loi)
 
 a) l’exploitation de toute entreprise visée à l’article 5 de la loi. L’autorisation d’exploiter doit être requise lors de chaque création, changement de catégorie ou de lieu,
-
 agrandissement et transformation, changement d'exploitant ou de propriétaire de l’entreprise, ou modification des conditions de l'autorisation antérieure;
 Autorisations accessoires
 
@@ -285,12 +285,12 @@ f) délivrer, en cas de réussite, le diplôme, respectivement le diplôme parti
 2 La commission d'examens est présidée par la direction du service. Elle est notamment composée des représentants des autorités de préavis au sens de l’article 31, alinéa 7, du
 présent règlement et d’experts permanents.
 3 Elle statue valablement lorsque la majorité des membres sont présents.
-4 Le régime de la commission d’examens est fixé par la loi sur les commissions officielles, du 18 septembre 2009, et son règlement d’application, du 10 mars 2010. Pour le surplus, la
-commission d’examens s’organise librement.
+4 Le régime de la commission d'examens est fixé par la loi sur les commissions officielles, du 18 septembre 2009, et son règlement d'application, du 10 mars 2010. Pour le surplus, la
+commission d'examens s'organise librement; les membres sont rémunérés.(1)
 Art. 22 Plan d’étude et cours
 1 Le plan d'étude élaboré par la commission d’examens renseigne le candidat quant aux connaissances exigées pour l’obtention du diplôme, respectivement du diplôme partiel. Il est
-publié sur le site Internet du service.
 
+publié sur le site Internet du service.
 2 Le site Internet du service renseigne également le candidat sur les groupements professionnels et entités auxquels le service a confié l’organisation des cours permettant d’atteindre
 les objectifs fixés dans le plan d’étude (art. 18 de la loi). Ces cours sont facultatifs. L’article 70, alinéa 10, de la loi est réservé.
 Art. 23 Organisation et inscription aux examens
@@ -476,7 +476,7 @@ Dérogation ponctuelle (art. 7, al. 3, de la loi)
 14 Une dérogation ponctuelle peut être demandée pour des événements exceptionnels, à récurrence annuelle, tels qu’anniversaires, fêtes religieuses, mariages et autres célébrations.
 15 Le service ne peut octroyer plus de 12 dérogations ponctuelles par année civile par établissement. Au-delà de ce nombre, l'exploitant doit requérir une dérogation trimestrielle ou
 annuelle.
-16 Le service n'accorde pas de dérogation aux établissements ne respectant pas les prescriptions visées aux articles 24 et 25 de la loi.
+16 Le service peut refuser d'accorder une dérogation aux établissements ne respectant pas les prescriptions visées aux articles 24 et 25 de la loi. (1)
 17 Pour le surplus, le service suit la procédure ordinaire visée à l'article 31 du présent règlement.
 Art. 34 Autorisation accessoire d'exploiter à titre précaire (art. 12 de la loi)
 
@@ -572,7 +572,7 @@ Autorisation ponctuelle
 
 20 Le service ne peut octroyer plus de 12 autorisations d'animation ponctuelles par année civile par établissement. Au-delà de ce nombre, l'exploitant doit requérir une autorisation
 trimestrielle ou annuelle.
-21 Le service n'accorde pas d'autorisation aux établissements ne respectant pas les prescriptions visées aux articles 24 et 36 de la loi.
+21 Le service peut refuser d'accorder une autorisation aux établissements ne respectant pas les prescriptions visées aux articles 24 et 36 de la loi. (1)
 22 Pour le surplus, le service suit la procédure ordinaire visée à l'article 31 du présent règlement.
 
 Section 4 Modifications, caducité et révocation des décisions
@@ -787,46 +787,43 @@ Art. 49 Etablissements de divertissement public et restrictions d’âge
 Définition
 
 1 Sont notamment considérés comme établissements de divertissement public soumis à la loi :
-a) les lieux culturels, tels que cinémas, théâtres, salles de concert ou de spectacles;
-b) les salons de jeux, tels que casinos, salons de billards, cybercafés, bowlings, laser-game;
+a) les salons de jeux, tels que casinos, salons de billards, cybercafés, bowlings, laser-game;
+b) les lieux de récréation pour familles en espace clos, tels que salles de jeux pour petits, mini-kartings, aqua-parcs. (1)
 
-c) les lieux de récréation pour familles en espace clos, tels que salles de jeux pour petits, mini-karting, aqua-parcs.
 2 Sont également assimilés à des établissements de divertissement public, les fêtes foraines (art. 3, lettre c, de la loi) et autres lieux de récréation en plein air qui font l’objet d’une
 installation fixe et permanente dans un espace dédié, tels que les parcs d’événements ou d’attraction. L’installation peut prévoir de grandes et de petites attractions, des manèges, des
 stands de foire, des étals de foire et de marché.
 3 Ne sont pas considérés comme des fêtes foraines, au sens de la loi, les rassemblements itinérants ou manèges accessoires à un événement de divertissement public (fête des
 promotions, par exemple).
+4 Ne sont pas considérés comme établissements de divertissement public, au sens de la loi, les lieux culturels, tels que cinémas, théâtres, salles de concert ou de spectacles (art. 43,
+al. 1, de la loi).(1)
 Restrictions d’âge (art. 50 de la loi)
 
-4 L’âge d’admission des mineurs dans les salons de jeux au sens de l’alinéa 1, lettre b, du présent article est de 16 ans jusqu’à minuit et de 18 ans dès minuit. L’admission aux moins de
-16 ans est possible après minuit, s’ils sont accompagnés d'un majeur ayant autorité sur eux.
-5 Selon les types de jeux, les restrictions d’âge sont les suivants :
+5 L’âge d’admission des mineurs dans les salons de jeux au sens de l’alinéa 1, lettre b, du présent article est de 16 ans jusqu’à minuit et de 18 ans dès minuit. L’admission aux moins de
+16 ans est possible après minuit, s’ils sont accompagnés d'un majeur ayant autorité sur eux.(1)
+6 Selon les types de jeux, les restrictions d’âge sont les suivants :
 a) dès 10 ans : jeux de type simulateur de sport, de vol, de moto, de voiture ou assimilés, jeux de palet (air hockey), flippers, fléchettes, billards de café, baby-foot, jeux de sport
 (street basket-ball, kickboxer, dancing stage) ou assimilés;
-b) dès 14 ans : jeux de type simulateur de tir ou assimilés, bornes arcade-vidéos, jeux à lot.
-6 La loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998, est réservée.
-7 L’exploitant doit désigner, au moyen d'autocollants, les restrictions d’âge d’accès selon les types de jeux.
-8 Les enfants ayant jusqu’à 2 ans de moins que l’âge de restriction peuvent accéder aux jeux, s’ils sont accompagnés d’une personne adulte ayant autorité sur eux.
+b) dès 14 ans : jeux de type simulateur de tir ou assimilés, bornes arcade-vidéos, jeux à lot. (1)
+7 La loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998, est réservée. (1)
+8 L’exploitant doit désigner, au moyen d'autocollants, les restrictions d’âge d’accès selon les types de jeux. (1)
+9 Les enfants ayant jusqu’à 2 ans de moins que l’âge de restriction peuvent accéder aux jeux, s’ils sont accompagnés d’une personne adulte ayant autorité sur eux. (1)
 Art. 50 Autorisations
 Autorisation principale (art. 47 de la loi)
 
 1 Tout établissement de divertissement public quel que soit son genre doit au préalable avoir obtenu une autorisation d’exploiter délivrée par le service.
 2 Le chapitre II du titre II de la loi, à l’exception de son article 9, lettre c, ainsi que les articles 19, 20 et 31 du présent règlement s’appliquent par analogie aux requêtes en autorisation,
 sous réserve de dispositions contraires prévues dans le présent règlement.
-3 L’autorisation d’exploiter couvre tous les événements qui ont lieu dans l’établissement concerné, sous réserve de l’alinéa 5 du présent article.
-4 L’autorisation fixe l’horaire d’exploitation conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions liées à l’âge.
-Evénements accessoires (art. 43 de la loi)
-
-5 Les activités organisées dans les lieux culturels qui ne font pas partie de la programmation régulière et ordinaire du lieu concerné, telles que soirées privées ou promotionnelles sans
-lien avec l’activité ordinaire de l’établissement, sont soumises à autorisation en tant qu’événement accessoire de divertissement public.
-6 Pour pouvoir être exploités, les événements accessoires doivent au préalable avoir obtenu une autorisation délivrée par la commune du lieu de situation de l’établissement. L’alinéa 4
-du présent article est applicable.
+3 L’autorisation fixe l’horaire d’exploitation conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions liées à l’âge. (1)
 Buvettes accessoires (art. 49 de la loi)
 
-7 Les buvettes accessoires à un établissement de divertissement public doivent prendre l'une des formes prévues par l'article 3, lettres i, j ou k, de la loi, soit correspondre à l’une des
-catégories visées aux articles 13 à 15 du présent règlement et en respecter les caractéristiques.
-8 Pour pouvoir être exploitées, les buvettes doivent au préalable avoir obtenu une autorisation délivrée par le service. L’alinéa 4 du présent article est applicable.
-9 Pour le surplus, elles sont soumises au titre II de la loi, à l'exception de ses articles 32 et 36 à 38 ainsi qu’au titre II du présent règlement, à l’exception de son article 35.
+4 Les buvettes accessoires à un établissement de divertissement public doivent prendre l'une des formes prévues par l'article 3, lettres i, j ou k, de la loi, soit correspondre à l’une des
+catégories visées aux articles 13 à 15 du présent règlement et en respecter les caractéristiques.(1)
+5 Pour pouvoir être exploitées, les buvettes doivent au préalable avoir obtenu une autorisation délivrée par le service. L’alinéa 3 du présent article est applicable. (1)
+6 Pour le surplus, elles sont soumises au titre II de la loi, à l'exception de ses articles 32 et 36 à 38 ainsi qu’au titre II du présent règlement, à l’exception de son article 35.
+
+(1)
+
 Art. 51 Droits, obligations et contrôle (art. 48 de la loi)
 Le chapitre III du titre II de la loi, à l'exception de son article 32, ainsi que le chapitre III du titre II du présent règlement s'appliquent par analogie.
 
@@ -842,16 +839,14 @@ Restriction d’âge (art. 45 de la loi)
 atteinte à leur développement physique ou psychique.
 Art. 53 Autorisation d’exploiter
 1 Tout événement de divertissement public d’importance cantonale quel que soit son genre doit au préalable avoir fait l’objet d’une autorisation d’exploiter délivrée par le service.
-2 Le chapitre II du titre II de la loi, à l’exception de son article 9, lettre c, ainsi que les articles 19, 20 et 31 du présent règlement s’appliquent par analogie aux requêtes en autorisation,
-sous réserve de dispositions contraires prévues dans le présent règlement.
-3 La requête en autorisation d’exploiter assortie des pièces requises, comportant notamment la liste visée à l’article 54, alinéa 3, de la loi, doit être déposée au service 30 jours au
+2 La requête en autorisation d’exploiter assortie des pièces requises, comportant notamment la liste visée à l’article 54, alinéa 3, de la loi, doit être déposée au service 30 jours au
 moins avant la date prévue de l’événement. Dans le même délai, le dépôt de la requête peut également être effectué conformément à l’article 15 du règlement sur la communication
-électronique, du 3 février 2010.
-4 L’autorisation d’exploiter est délivrée à l’organisateur. Elle couvre l’événement de divertissement public d’importance cantonale ainsi que les buvettes d’événements qui sont
-exploitées durant cet événement, dont les critères correspondent au cahier des charges imposé par le service visé à l’article 54 du présent règlement.
-5 La décision du service fixe l’horaire d’exploitation de l’événement ainsi que celui des buvettes, conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions
-liées à l’âge.
-6 La loi sur les manifestations sur le domaine public, du 26 juin 2008, et son règlement d’exécution, du 15 octobre 2008, sont réservés.
+électronique, du 3 février 2010. (1)
+3 L’autorisation d’exploiter est délivrée à l’organisateur. Elle couvre l’événement de divertissement public d’importance cantonale ainsi que les buvettes d’événements qui sont
+exploitées durant cet événement, dont les critères correspondent au cahier des charges imposé par le service visé à l’article 54 du présent règlement.(1)
+4 La décision du service fixe l’horaire d’exploitation de l’événement ainsi que celui des buvettes, conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions
+liées à l’âge.(1)
+5 La loi sur les manifestations sur le domaine public, du 26 juin 2008, et son règlement d’exécution, du 15 octobre 2008, sont réservés. (1)
 Art. 54 Cahier des charges relatif aux buvettes d’événements (art. 55, al. 2, de la loi)
 1 Le service établit le cahier des charges des buvettes exploitées durant les événements de divertissement public d'importance cantonale. Celui-ci prescrit des standards minimums de
 qualité.
@@ -873,8 +868,8 @@ a) la fréquentation attendue s’élève à 1 500 personnes au moins;
 b) l’événement est également fréquenté par des jeunes (personnes âgées de 25 ans et moins);
 c) une animation musicale est programmée;
 d) des débits de boissons alcooliques sont prévus lors de l’événement.
-2 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai prévu à l’article 53, alinéa 3, du présent règlement un concept de
-prévention, préalablement validé par le service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.
+2 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai prévu à l’article 53, alinéa 2, du présent règlement un concept de
+prévention, préalablement validé par le service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
 3 La demande de validation doit parvenir au service du médecin cantonal 60 jours au moins avant la date prévue de l’événement.
 4 Pour établir son concept de prévention, l’organisateur peut se baser sur la documentation mise à sa disposition par le service du médecin cantonal. Il peut également s’adresser au
 service du médecin cantonal pour bénéficier d’une assistance. Celle-ci est en principe gratuite lorsqu’elle peut être déléguée aux organismes subventionnés œuvrant dans ce domaine.
@@ -886,15 +881,15 @@ charge de l’organisateur.
 8 Le contrôle du déploiement prévu est délégué au service du médecin cantonal. Celui-ci peut requérir la collaboration des autres autorités. Lorsque le service du médecin cantonal doit
 suppléer aux défaillances de l’organisateur, il lui facture son intervention conformément au tarif horaire figurant à l’article 1, lettre n, chiffre 2, du règlement fixant les émoluments perçus
 par le département de l’emploi, des affaires sociales et de la santéet ses services, du 22 août 2006. Les frais résultant de l’exécution forcée ou du recours à des tiers sont réservés.
-
 Mesures contre le bruit (art. 1, al. 4, de la loi)
 
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes environnementales est exigé lorsque les conditions alternatives
 suivantes sont réalisées :
 a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’horaire de clôture de l’événement est fixé au-delà de 24 h 00;
 b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus de 2 jours.
-10 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai prévu à l’article 53, alinéa 3, du présent règlement un concept de
-prévention, préalablement validé par le service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.
+
+10 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai prévu à l’article 53, alinéa 2, du présent règlement un concept de
+prévention, préalablement validé par le service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
 11 Pour le surplus, les alinéas 3 à 7 du présent article sont applicables par analogie.
 
 Titre IV Emoluments et taxes
@@ -1058,6 +1053,7 @@ Titre V Mesures et sanctions administratives
 Art. 60 Procédure
 En cas de constat d’infraction, le service prononce les mesures et sanctions administratives visées aux articles 61 et suivants de la loi après avoir entendu l’administré. L’article 43 de la
 loi sur la procédure administrative, du 12 septembre 1985, est réservé.
+
 Art. 61 Obligation de suivre une formation complémentaire
 1 La mesure prévue à l’article 63, alinéa 1, lettre a, de la loi est une sanction éducative, elle vise à éviter une éventuelle réitération de l’infraction.
 2 Le service détermine la formation complémentaire qui doit être suivie par l’exploitant, en lien avec le domaine dans lequel l’infraction a été commise, parmi les sujets des épreuves
@@ -1120,10 +1116,19 @@ I 2 22.01
 
 R d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement
 
-Modification : néant
-
 Date d'adoption
-28.10.2015
 
 Entrée en vigueur
+
+28.10.2015
+
 01.01.2016
+
+19.10.2016
+
+26.10.2016
+
+Modifications :
+1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
+n.t. : 4/4, 5/2, 5/3, 21/4, 33/16, 35/21, 49/1, 50/5, 56/2, 56/10;
+a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3-6 >> 53/2-5)
