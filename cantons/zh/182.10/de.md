@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2016-07-01"
-source: "https://zh.odat.ch/cc/182.10-093.html"
+version: "2016-10-26"
+source: "https://zh.odat.ch/cc/182.10-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -652,12 +652,12 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Herrliberg | Herrliberg |
 | Hinwil | Hinwil |
 | Hirzel-Schönenberg-Hütten | Hirzel, Hütten, Schönenberg |
-| Hombrechtikon | Bubikon, Grüningen, Hombrechtikon |
-| Horgen | Horgen |
-| Illnau-Effretikon | Brütten, lllnau-Effretikon, Lindau |
 
-| Kilchberg | Kilchberg |
+| Hombrechtikon | Bubikon, Grüningen, Hombrechtikon |
 |---|---|
+| Horgen | Horgen |
+| Illnau-Effretikon<sup>[^14]</sup> | Brütten, Illnau-Effretikon (ohne Gemeindeteil Kyburg), Lindau |
+| Kilchberg | Kilchberg |
 | Kloten | Bassersdorf, Kloten, Nürensdorf |
 | Küsnacht-Erlenbach | Erlenbach, Küsnacht |
 | Langnau a. A. | Langnau a. A. |
@@ -671,26 +671,26 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen, Regensdorf |
 | Rheinau | Rheinau |
 | Richterswil | Richterswil |
-| Rickenbach-Seuzach<sup>[^14]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
+| Rickenbach-Seuzach<sup>[^15]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
 | Rümlang | Rümlang |
 | Rüti | Dürnten, Rüti |
 | Schlieren | Schlieren |
-| St. Petrus Embrachertal<sup>[^15]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
+| St. Petrus Embrachertal<sup>[^16]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
 | Stäfa | Stäfa |
 | Thalwil-Rüschlikon | Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg |
 | Urdorf | Urdorf |
+
 | Uster | Greifensee, Uster, Volketswil |
+|---|---|
 | Wädenswil | Wädenswil |
 | Wald | Wald |
 | Wallisellen | Dietlikon, Wallisellen, Wangen-Brüttisellen |
 | Wetzikon | Gossau, Seegräben, Wetzikon |
 | Winterthur | Winterthur |
-| Zell | Kyburg, Schlatt, Weisslingen, Zell |
-| Zollikon-Zumikon<sup>[^16]</sup> | Zollikon, Zumikon |
-
+| Zell<sup>[^14]</sup> | Illnau-Effretikon (Gemeindeteil Kyburg), Schlatt, Weisslingen, Zell |
+| Zollikon-Zumikon<sup>[^17]</sup> | Zollikon, Zumikon |
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
-|---|---|
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
 | Zürich-Dreikönigen | Zürich (Quartier Enge) |
 | Zürich-Erlöser | Zürich (Quartier Riesbach) |
@@ -704,7 +704,9 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Zürich-Maria-Hilf | Zürich (Quartier Leimbach) |
 | Zürich-Maria Lourdes | Zürich (Hauptteil des Quartiers Seebach) |
 | Zürich-St. Anton | Zürich (Quartier Hirslanden sowie Hauptteil des Quartiers Hottingen) |
+
 | Zürich-St. Felix und Regula | Zürich (äusserer Teil des Quartiers Aussersihl) |
+|---|---|
 | Zürich-St. Franziskus | Zürich (Quartier Wollishofen) |
 | Zürich-St. Gallus | Zürich (Quartier Schwamendingen) |
 | Zürich-St. Josef | Zürich (Industriequartier) |
@@ -727,6 +729,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 [^11]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
 [^12]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 [^13]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
-[^14]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^15]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
-[^16]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^14]: Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft seit 26. Oktober 2016.
+[^15]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^16]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
+[^17]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
