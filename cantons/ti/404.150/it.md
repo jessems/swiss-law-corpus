@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "404.150"
 title: "Regolamento dell’assicurazione scolastica"
 lang: "it"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/121576/it"
+version: "2016-10-28"
+source: "https://www.lexfind.ch/tolv/121577/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21970"
 format: "pdf"
 ---
@@ -104,7 +104,8 @@ d) partecipazione a risse, giochi o altre azioni che rivestono pericolo, salvo c
 le scuole dell’infanzia, elementari o speciali;
 e) esecuzione o partecipazione intenzionali a crimini e delitti;
 f) uso di qualsiasi mezzo di trasporto aereo, del paracadute e simili, sia come conducente che
-come passeggero;
+1
+come passeggero, ad eccezione dei voli civili autorizzati dalle direzioni di istituto;
 g) grave negligenza da parte dell’assicurato, salvo che l’allievo frequenti le scuole dell’infanzia,
 elementari o speciali;
 h) stato di ubriachezza dell’assicurato.
@@ -145,10 +146,16 @@ perdita di una gamba all’altezza o al disopra del ginocchio
 60%
 perdita di una gamba al disotto del ginocchio
 50%
-perdita di un piede
-40%
-2L’incapacità funzionale assoluta di un arto o di un organo equivale alla sua perdita.
 
+1
+
+Lett. modificata dal R 26.10.2016; in vigore dal 28.10.2016 - BU 2016, 432.
+
+perdita di un piede
+
+40%
+
+2L’incapacità funzionale assoluta di un arto o di un organo equivale alla sua perdita.
 3In caso di perdita parziale o d’incapacità funzionale parziale, il grado di invalidità e la relativa
 
 indennità sono ridotti proporzionalmente.
@@ -207,9 +214,13 @@ intenzionale di crimini o delitti;
 b) fatte valere reciprocamente da direttori, vicedirettori, docenti e operatori scolastici
 specializzati nei confronti di figure analoghe;
 c) per danno corporale fatto valere da allievi nei confronti di altri allievi;
-d) fatte valere nei confronti dell’assicurato dai membri della sua famiglia conviventi in comunione
+
+d)
+e)
+
+fatte valere nei confronti dell’assicurato dai membri della sua famiglia conviventi in comunione
 domestica;
-e) nei casi in cui la responsabilità civile sia già regolata dal diritto federale.
+nei casi in cui la responsabilità civile sia già regolata dal diritto federale.
 
 Franchigia
 Art. 13
