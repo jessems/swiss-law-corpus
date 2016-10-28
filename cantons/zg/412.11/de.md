@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/1531/show_as_json"
+version: "2016-10-29"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/1570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 27. September 1990 (Stand 1. August 2016)
+Vom 27. September 1990 (Stand 29. Oktober 2016)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -180,6 +180,10 @@ beschliesst:
 <sup>2</sup> Bei Erlass und Genehmigung der Lehrpläne sind insbesondere die gleiche Ausbildung für Mädchen und Knaben sowie die interkantonale Schulkoordination zu berücksichtigen.
 
 <sup>3</sup> Die Lehrpläne der Sekundarschule und der ersten zwei Jahreskurse des Gymnasiums sind so aufeinander abzustimmen, dass die Durchlässigkeit grundsätzlich gewährleistet ist.
+
+<sup>4</sup> Im Kindergarten wird grundsätzlich Mundart gesprochen. \*
+
+<sup>5</sup> In der Primar- und Sekundarstufe wird grundsätzlich Standardsprache gesprochen. \*
 
 ###### § 14<sup>bis</sup> \* Religionsunterricht \*
 
@@ -1277,6 +1281,8 @@ GS 23, 693
 | 29.10.2015 | 01.02.2016 | § 46 Abs. 1a | eingefügt | GS 2016/004 |
 | 29.10.2015 | 01.02.2016 | § 46 Abs. 1b | eingefügt | GS 2016/004 |
 | 29.10.2015 | 01.02.2016 | § 46 Abs. 1c | eingefügt | GS 2016/004 |
+| 25.09.2016 | 29.10.2016 | § 14 Abs. 4 | eingefügt | GS 2016/036 |
+| 25.09.2016 | 29.10.2016 | § 14 Abs. 5 | eingefügt | GS 2016/036 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1324,6 +1330,8 @@ GS 23, 693
 | § 13 Abs. 4 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 14 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 255 |
 | § 14 Abs. 1 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
+| § 14 Abs. 4 | 25.09.2016 | 29.10.2016 | eingefügt | GS 2016/036 |
+| § 14 Abs. 5 | 25.09.2016 | 29.10.2016 | eingefügt | GS 2016/036 |
 | § 14<sup>bis</sup> | 03.05.2007 | 01.08.2007 | eingefügt | GS 29, 255 |
 | § 14<sup>bis</sup> | 23.05.2013 | 01.08.2013 | Titel geändert | GS 2013/046 |
 | § 14<sup>bis</sup> Abs. 1 | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
