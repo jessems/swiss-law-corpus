@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "450.11"
 title: "Verordnung des Regierungsrates zum Gesetz zum Schutz und zur Pflege der Natur und der Heimat"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/91885/de"
+version: "2016-10-29"
+source: "https://www.lexfind.ch/tolv/91887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18420"
 format: "pdf"
 ---
@@ -13,22 +13,21 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz zum Schutz
 und zur Pflege der Natur und der Heimat
-vom 29. März 1994 (Stand 1. November 2012)
+vom 29. März 1994 (Stand 29. Oktober 2016)
 
 1. Allgemeines
 § 1
 Fachstellen
 1 Fachstellen des Kantons sind
-1.
-das Amt für Raumplanung und Bauwesen für den Bereich Natur- und Land schaftsschutz,
+1. * das Amt für Raumentwicklung für den Bereich Natur- und Landschaftsschutz,
 2.
 das Amt für Denkmalpflege für den Bereich Denkmalpflege und Inventarisation,
 3.
 das Amt für Archäologie für den Bereich Archäologie.
 § 2
 Aufsicht, Vollzug
-1 Das Departement für Erziehung und Kultur führt die Aufsicht über den Vollzug
-des Gesetzes im Bereich Archäologie, im übrigen das Departement für Bau und Um welt.
+1 Das Departement für Erziehung und Kultur führt die Aufsicht über den Vollzug des
+Gesetzes im Bereich Archäologie, im übrigen das Departement für Bau und Umwelt.
 2 Die Fachstellen vollziehen das Gesetz in ihren Bereichen und erlassen die erforderlichen Anordnungen, soweit keine abweichenden Zuständigkeiten festgelegt sind.
 3 Die Fachstellen schliessen Verträge im Sinne von § 19 des Gesetzes über den Erwerb von Objekten von erheblicher kantonaler Bedeutung ab. Die Verträge bedürfen
 der Genehmigung durch den Regierungsrat.
@@ -101,7 +100,7 @@ der Empfänger seine Verpflichtungen nicht erfüllt,
 verfügte oder vereinbarte Auflagen nicht eingehalten werden oder
 3.
 das Objekt seinem Zweck entfremdet wird.
-2 Rückerstattete Beiträge und Abgeltungen des Kantons fallen in die Spezialfinanzierung.
+2 Rückerstattete Beiträge und Abgeltungen des Kantons fallen in die Spezialfinanzie rung.
 3 Das Rückforderungsrecht verjährt zehn Jahre nach der Auszahlung. Zurückzuerstattende Beiträge und Abgeltungen sind ab Entstehung des Rückforderungsanspruchs zu verzinsen. Der Zinssatz entspricht jenem der Kantonalbank für Darlehen
 an öffentlich-rechtliche Körperschaften.
 
@@ -151,11 +150,11 @@ in Erfüllung der Unterhaltspflicht nach der Forstgesetzgebung erbracht werden m
 § 15 *
 Ansätze
 1 Der Grundbeitrag für die Bewirtschaftung und Pflege von artenreichen, extensiv
-genutzten Wiesen und Streuflächen, von Hecken und Feldgehölzen mit einem vorgelagerten Krautsaum sowie von Hochstammobstbäumen richtet sich nach den Ökobeiträgen der Direktzahlungsverordnung 2).
+genutzten Wiesen und Streuflächen, von Hecken und Feldgehölzen mit einem vorgelagerten Krautsaum sowie von Hochstammobstbäumen richtet sich nach den Biodiversitätsbeiträgen der Direktzahlungsverordnung 2). *
 § 16 *
 Zuschläge
-1 Für Qualitäten wie besonderer Artenreichtum, wichtige Vernetzungselemente sowie für erschwerte Nutzung oder Zugänglichkeit ist der Grundbeitrag angemessen,
-maximal um 50 % zu erhöhen.
+1 Für Qualitäten wie besonderer Artenreichtum, wichtige Vernetzungselemente sowie
+für erschwerte Nutzung oder Zugänglichkeit ist der Grundbeitrag angemessen, maximal um 50 % zu erhöhen.
 
 1)
 2)
@@ -171,7 +170,9 @@ RRV Natur- und Heimatschutz (RRV NHG)
 
 § 16a * Verhältnis zu den ökologischen Leistungen in der Landwirtschaft
 1 Die Beiträge nach den §§ 15 und 16 werden um die Beiträge gekürzt, die für die
-gleiche ökologische Leistung auf einer landwirtschaftlichen Nutzfläche nach den Artikeln 40 bis 54 der Direktzahlungsverordnung1) oder nach der Öko-Qualitätsverordnung2) gewährt werden.
+gleiche ökologische Leistung auf einer landwirtschaftlichen Nutzfläche oder der
+Betriebsfläche nach den Artikeln 55 bis 62 der Direktzahlungsverordnung1) gewährt
+werden. *
 § 17
 Hecken und Feldgehölze
 1 Bei Beiträgen für die Neuanlage von Hecken und Feldgehölzen werden die vollen
@@ -192,14 +193,11 @@ Sie setzen voraus, dass die bisherige Nutzung zulässig und einem nachhaltigen N
 2 Abgeltungen für Nutzungsbeschränkungen in Pufferzonen von Biotopen von nationaler Bedeutung werden während 25 Jahren dem jeweiligen Bewirtschafter ausgerichtet.
 3 Bei der Berechnung von Einkommensausfällen der Landwirtschaft zugunsten von
 Natur und Landschaft sind die entsprechenden Richtlinien der landwirtschaftlichen
-Beratungsstelle „agridea“, Lindau, beizuziehen. Diese gelangen insbesondere im
-Zusammenhang mit dem Ausscheiden von Pufferzonen im Umfeld von Naturschutzgebieten sowie der Neuanlage von Vernetzungselementen wie Hecken oder Feldgehölzen zur Anwendung. *
+Beratungsstelle „agridea“, Lindau, beizuziehen. Diese gelangen insbesondere im Zusammenhang mit dem Ausscheiden von Pufferzonen im Umfeld von Naturschutzgebieten sowie der Neuanlage von Vernetzungselementen wie Hecken oder Feldgehölzen zur Anwendung. *
 
 1)
-2)
 
 SR 910.13
-SR 910.14
 
 5
 
@@ -304,7 +302,7 @@ Beitragsgesuche, Auszahlung
 1 Die Gesuche sind vor der Durchführung der beabsichtigten Massnahmen einzureichen. In besonderen Fällen kann die Fachstelle eine vorzeitige Inangriffnahme bewilligen.
 2 Mit der Beitragszusicherung werden den Gesuchstellern die Einstufung der Objekte, die aufgrund des Kostenvoranschlages voraussichtlich anrechenbaren Kosten sowie der prozentuale Beitragssatz mitgeteilt. Die definitive Bemessung des Beitrages
 sowie die Auszahlung erfolgen nach Vorliegen der Schlussabrechnung und Dokumentation.
-3 Bei grösseren Beitragsleistungen sowie in anderen begründeten Fällen sind Voraus- und Akonto- beziehungsweise Ratenzahlungen möglich.
+3 Bei grösseren Beitragsleistungen sowie in anderen begründeten Fällen sind Vorausund Akonto- beziehungsweise Ratenzahlungen möglich.
 
 3. Besonderes
 3.1. Natur- und Landschaftsschutz
@@ -353,7 +351,7 @@ Schutz und zum Unterhalt der Biotope von nationaler Bedeutung in der Form von
 Plänen.
 2 Einsprachen sind an das Departement zu richten. Im übrigen gelten für das Verfah ren die §§ 29, 30 und 31 Absätze 1 und 4 des Planungs- und Baugesetzes1).
 3 Rechtskräftige Anordnungen, die sich an die Allgemeinheit richten wie Betretungsoder Pflanzenpflückverbote sind, gegebenenfalls unter Hinweis auf die Straffolgen
-gemäss Artikel 292 des Strafgesetzbuches2), in geeigneter Weise am Objekt bekanntzumachen.
+gemäss Artikel 292 des Strafgesetzbuches 2), in geeigneter Weise am Objekt bekanntzumachen.
 § 34
 Ökologischer Ausgleich
 1 Der ökologische Ausgleich bezweckt insbesondere, isolierte Biotope miteinander
@@ -390,28 +388,26 @@ Fangen von wildlebenden Tieren sowie die Werbung dafür sind verboten.
 § 37
 Schutz seltener Pflanzen und Tiere
 1 Das Pflücken, Ausgraben, Ausreissen, Wegführen, Feilbieten, Verkaufen, Kaufen
-oder Vernichten der in Anhang II zu dieser Verordnung aufgeführten Pflanzen ist
-untersagt.
+oder Vernichten der in Anhang II zu dieser Verordnung aufgeführten Pflanzen ist untersagt.
 2 Es ist untersagt, die im Anhang II aufgeführten Tierarten
 1.
 zu töten, zu verletzen oder zu fangen sowie ihre Eier, Larven, Puppen, Nester
 oder Brutstätten zu beschädigen, zu zerstören oder wegzunehmen,
 2.
-lebend oder tot einschliesslich der Eier, Larven, Puppen oder Nester mitzuführen, zu versenden, anzubieten, auszuführen, andern zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei solchen Handlungen mitzuwirken.
-3 Die Fachstelle kann Ausnahmen im gleichen Umfang bewilligen, wie es das Bun desrecht zulässt.
+lebend oder tot einschliesslich der Eier, Larven, Puppen oder Nester mitzufüh ren, zu versenden, anzubieten, auszuführen, andern zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei solchen Handlungen mitzuwirken.
+3 Die Fachstelle kann Ausnahmen im gleichen Umfang bewilligen, wie es das Bundesrecht zulässt.
 § 38
 Schutz von Pilzen
-1 Das Sammeln, Ausgraben oder Beschädigen sämtlicher höherer Pilze im Wald ist
-untersagt.
-2 Von diesem Verbot ausgenommen sind
-1.
-Pilzarten, welche durch das Departement zu Speisezwecken freigegeben werden,
-2.
-Hallimasch (Armillaria mellea) und Nebelgrauer Trichterling (Clitocybe nebularis),
-3.
-Forstschädlinge.
-3 Von allen Arten dürfen wenige Exemplare zu Studienzwecken oder zur Vorlage
-bei der amtlichen Pilzkontrollstelle gepflückt werden.
+1 Das Sammeln, Ausgraben oder Beschädigen von in der Roten Liste der gefährdeten
+Grosspilze der Schweiz, Ausgabe 2007, des Bundesamtes für Umwelt aufgeführten
+Pilze ist untersagt. *
+2 … *
+3 Von allen Arten dürfen wenige Exemplare zu Studienzwecken oder zur Vorlage bei
+der amtlichen Pilzkontrollstelle gepflückt werden.
+4 Vom Schutz ausgenommen sind die in Kulturen gezüchteten Pilze. *
+§ 39
+Sammelbeschränkung
+1 Pro Tag und Person dürfen maximal ein Kilogramm Speisepilze gesammelt werden. *
 
 10
 
@@ -419,10 +415,6 @@ RRV Natur- und Heimatschutz (RRV NHG)
 
 450.11
 
-§ 39
-Sammelbeschränkung
-1 Von den nach § 38 Absatz 2 Ziffer 1 freigegebenen Pilzarten dürfen pro Tag und
-Person höchstens 1 Kilogramm Frischgewicht gepflückt werden.
 § 40
 Pflückverbot
 1 In Naturschutzzonen gilt ein absolutes Pflückverbot für sämtliche Pilzarten.
@@ -461,17 +453,15 @@ das Inventar der historischen Verkehrswege.
 Historischer Mehrwert
 1 Die Bezeichnung der Gebäude, bei welchen der Kanton gemäss § 18 Absatz 4 des
 Gesetzes die Gebäudeversicherungsprämie für den historischen Mehrwert übernimmt, erfolgt auf Gesuch des Eigentümers oder von Amtes wegen mit dessen Zustimmung.
+2 Der historische Mehrwert des Gebäudes wird aufgrund einer Schätzung durch die
+Gebäudeversicherung unter Mitwirkung des Amtes für Denkmalpflege ermittelt und
+zur Information des Eigentümers auf der Versicherungspolice aufgeführt.
 
 11
 
 450.11
 
 RRV Natur- und Heimatschutz (RRV NHG)
-
-Der historische Mehrwert des Gebäudes wird aufgrund einer Schätzung durch die
-Gebäudeversicherung unter Mitwirkung des Amtes für Denkmalpflege ermittelt und
-zur Information des Eigentümers auf der Versicherungspolice aufgeführt.
-2
 
 § 45
 Gebäudeversicherung
@@ -505,6 +495,10 @@ sowie die Inventarisierung der Bodenfunde.
 Such- und Untersuchungsbewilligung
 1 Die Bewilligung nach § 9 des Gesetzes erteilt die Fachstelle.
 2 Der Bewilligungspflicht unterliegen insbesondere das Graben, Tauchen und systematische Absuchen nach archäologischen Gegenständen.
+3 Die Bewilligung wird nur erteilt, wenn Gewähr für fachkundiges Vorgehen besteht
+und die Eigentumsrechte des Kantons nicht geschmälert werden.
+4 Die Bewilligung kann mit Auflagen bezüglich der Pflicht zur Dokumentation und
+Publikation verbunden werden. Das Publikationsrecht ist dem Kanton vorbehalten.
 
 1)
 
@@ -516,17 +510,11 @@ RRV Natur- und Heimatschutz (RRV NHG)
 
 450.11
 
-Die Bewilligung wird nur erteilt, wenn Gewähr für fachkundiges Vorgehen besteht
-und die Eigentumsrechte des Kantons nicht geschmälert werden.
-4 Die Bewilligung kann mit Auflagen bezüglich der Pflicht zur Dokumentation und
-Publikation verbunden werden. Das Publikationsrecht ist dem Kanton vorbehalten.
-3
-
 § 48
 Begriffe
 1 Fundstellen sind Fundstätten aus urgeschichtlicher und historischer oder neuerer
-Zeit sowie Stätten von kulturgeschichtlicher, historischer, militärgeschichtlicher
-oder heimatkundlicher Bedeutung.
+Zeit sowie Stätten von kulturgeschichtlicher, historischer, militärgeschichtlicher oder
+heimatkundlicher Bedeutung.
 2 Naturkörper sind erd- und vegetationsgeschichtliche Zeugen wie Skelette, Fossilien
 tierischer oder pflanzlicher Herkunft, Mooreichen, Findlinge, Mineralien und dergleichen.
 3 Altertümer sind alle Erzeugnisse menschlicher Tätigkeiten aus früheren Zeiten.
@@ -551,6 +539,13 @@ Strafbestimmung
 vorsätzlich oder fahrlässig
 1.
 gegen das Sammel- und Fangverbot nach § 36 verstösst,
+2.
+die Bestimmungen zum Schutz der Pilze nach den §§ 38 bis 40 missachtet,
+3.
+gegen das Abbrennverbot nach § 41 verstösst oder
+4.
+seinen Pflichten nach § 50 Absatz 1 nicht nachkommt.
+
 1)
 2)
 
@@ -560,15 +555,8 @@ SR 451
 13
 
 450.11
-2.
-3.
-4.
 
 RRV Natur- und Heimatschutz (RRV NHG)
-
-die Bestimmungen zum Schutz der Pilze nach den §§ 38 bis 40 missachtet,
-gegen das Abbrennverbot nach § 41 verstösst oder
-seinen Pflichten nach § 50 Absatz 1 nicht nachkommt.
 
 § 52
 Beiträge, Abgeltungen
@@ -591,11 +579,15 @@ RRV Natur- und Heimatschutz (RRV NHG)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 1 Abs. 1, 1.
 § 13 Abs. 1, 2.
 § 14 Abs. 1, 3.
 § 15
+§ 15 Abs. 1
 § 16
 § 16a
+§ 16a Abs. 1
 § 18
 § 20
 § 20 Abs. 3
@@ -615,14 +607,23 @@ Titel 2.3.4.
 § 33 Abs. 1, 8.
 § 33 Abs. 2, 5.
 § 33a
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 4
+§ 39 Abs. 1
 § 53
+Anhang II
 
 Beschluss
+29.03.1994
+25.10.2016
 05.10.2010
 05.10.2010
 05.10.2010
+25.10.2016
 05.10.2010
 05.10.2010
+25.10.2016
 05.10.2010
 11.02.1997
 05.10.2010
@@ -642,14 +643,23 @@ Beschluss
 05.10.2010
 05.10.2010
 11.02.1997
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
 19.03.2002
+25.10.2016
 
 Inkrafttreten
+01.04.1994
+29.10.2016
 01.11.2010
 01.11.2010
 01.11.2010
+29.10.2016
 01.11.2010
 01.11.2010
+29.10.2016
 01.11.2010
 15.02.1997
 01.11.2010
@@ -669,17 +679,26 @@ Inkrafttreten
 01.11.2010
 01.11.2010
 15.02.1997
+29.10.2016
+29.10.2016
+29.10.2016
+29.10.2016
 01.04.2002
+29.10.2016
 
 Änderung
+Erstfassung
+geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -697,13 +716,22 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+Inhalt geändert
 
 Amtsblatt
+ABl. 13/1994
+43/2016
 40/2010
 40/2010
 40/2010
+43/2016
 40/2010
 40/2010
+43/2016
 40/2010
 6/1997
 40/2010
@@ -723,7 +751,12 @@ Amtsblatt
 40/2010
 40/2010
 6/1997
+43/2016
+43/2016
+43/2016
+43/2016
 12/2002
+43/2016
 
 15
 
@@ -758,8 +791,8 @@ II. Die Liste der Zustelladressen kann beim Departement für Bau und Umwelt,
 
 450.11
 
-Anhang II: Liste der nach kantonalem Recht geschützten
-Pflanzen- und Tierarten
+Anhang II1)
+Liste der nach kantonalem Recht geschützten Pflanzenund Tierarten
 
 I. Geschützte Pflanzen (Nomenklatur nach Binz/Heitz, 1986)
 Sphagnum (ganze Gattung)
@@ -779,8 +812,6 @@ Ranunculus circinatus
 Ranunculus lingua
 Ranunculus reptans
 Ranunculus sceleratus
-Castania sativa
-Quercus pubescens
 Crassulaceae (ganze Familie)
 Saxifraga (ganze Gattung)
 (S. tridactylites ausgenommen)
@@ -805,26 +836,23 @@ Starrer Wasser-Hahnenfuss
 Grosser Sumpf-Hahnenfuss
 Wurzelnder Sumpf-Hahnenfuss
 Gift-Hahnenfuss
-Edel-Kastanie
-Flaum-Eiche
 Dickblattgewächse
 Steinbrech
 Knollige Spierstaude
 Blutauge
 Weisses Fingerkraut
 
+1) Fassung gemäss RRV vom 25. Oktober 2016.
+
 1
 
 450.11
 Potentilla heptaphylla
-Pyrus pyraster
-Amelanchier ovalis
 Genista und Chamaespartium
 (Gattungen)
 Coronilla (ganze Gattung)
 Epilobium dodonaei
 Epilobium fleischeri
-Staphylea pinnata
 Geranium rotundifolium
 Geranium sanguineum
 Hydrocotyle vulgaris
@@ -836,7 +864,6 @@ Selinum carvifolia
 Peucedanum (ganze Gattung)
 Laserpitium (ganze Gattung)
 Euonymus latifolia
-Buxus sempervirens
 Viola palustris
 Viola alba
 Viola collina
@@ -852,17 +879,18 @@ Vaccinium oxycoccos
 Vaccinium uliginosum
 Primula veris
 Primula farinosa
+Lysimachia thyrsiflora
+Samolus valerandi
+Vaccaria hispancia
+Silene noctiflora
 
 2
 
 Rötliches Fingerkraut
-Wilder Birnbaum
-Felsenmispel
 Ginster
 Kronwicke
 Dodonaeus Weidenröschen
 Fleischers Weidenröschen
-Pimpernuss
 Rundblätteriger Storchenschnabel
 Blutroter Storchenschnabel
 Wassernabel
@@ -874,7 +902,6 @@ Silge
 Haarstrang
 Laserkraut
 Breitblätteriger Spindelstrauch
-Buchs
 Sumpf-Veilchen
 Weisses Veilchen
 Hügel-Veilchen
@@ -890,12 +917,12 @@ Moosbeere
 Moorbeere
 Frühlings-Schlüsselblume
 Mehlprimel
+Strauss-Gilbweiderich
+Bunge
+Kuhnelke
+Ackernelke
 
 450.11
-Lysimachia thyrsiflora
-Samolus valerandi
-Vaccaria hispancia
-Silene noctiflora
 Dianthus (ganze Gattung)
 Agrostemma githago
 Menyanthes trifoliata
@@ -927,11 +954,11 @@ Acinos arvensis
 Campanula glomerata
 Campanula rapunculus
 Campanula patula
+Legousia speculum veneris
+Aster (ganze Gattung)
+Gnaphalium (ganze Gattung)
+Inula (ganze Gattung)
 
-Strauss-Gilbweiderich
-Bunge
-Kuhnelke
-Ackernelke
 Nelken
 Kornrade
 Fieberklee
@@ -959,14 +986,14 @@ Steinquendel
 Knäuelige Glockenblume
 Rapunzel-Glockenblume
 Lockerrispige Glockenblume
+Gemeiner Venusspiegel
+Aster
+Ruhrkraut
+Alant
 
 3
 
 450.11
-Legousia speculum veneris
-Aster (ganze Gattung)
-Gnaphalium (ganze Gattung)
-Inula (ganze Gattung)
 Buphthalmum salicifolium
 Bidens (ganze Gattung)
 Carlina
@@ -999,13 +1026,13 @@ Polygonatum verticillatum
 Leucojum vernum
 Cyperus fuscus
 Eriophorum (ganze Gattung)
+Trichophorum (ganze Gattung)
+Rhynchospora (ganze Gattung)
+Schoenus (ganze Gattung)
+Carex pulicaris, Carex buxbaumii,
 
 4
 
-Gemeiner Venusspiegel
-Aster
-Ruhrkraut
-Alant
 Rindsauge
 Zweizahn
 Gold- und Silberdistel
@@ -1036,12 +1063,12 @@ Quirlblätterige Weisswurz
 Märzenglöcklein
 Cypergras
 Wollgras
+Haarried
+Schnabelried
+Kopfried
+Seggen
 
 450.11
-Trichophorum (ganze Gattung)
-Rhynchospora (ganze Gattung)
-Schoenus (ganze Gattung)
-Carex pulicaris, Carex buxbaumii,
 Carex pseudocyperus, Carex
 lasiocarpa, Carex vesicaria, Carex
 riparia
@@ -1049,11 +1076,6 @@ Typha (ganze Gattung)
 Sparganium minimum und
 Sparganium emersum
 Deschampsia litoralis
-
-Haarried
-Schnabelried
-Kopfried
-Seggen
 
 Rohrkolben
 Igelkolben
@@ -1079,6 +1101,11 @@ Lysandra bellargus
 Thymelicus acteon
 Aporia crataegi
 Limenitis populi
+Clossiana euphrosyne
+Clossiana dia
+Melitaea didyma
+Mellicta parthenoides
+Minois dryas
 
 Kleiner Schillerfalter
 Grosser Perlmutterfalter
@@ -1099,15 +1126,14 @@ Mattscheckiger Braundickkopffalter
 Baumweissling
 Grosser Eisvogel
 Veilchen-Perlmutterfalter
+Hainveilchen-Perlmutterfalter
+Roter Scheckenfalter
+Westlicher Scheckenfalter
+Blauauge
 
 5
 
 450.11
-Clossiana euphrosyne
-Clossiana dia
-Melitaea didyma
-Mellicta parthenoides
-Minois dryas
 Coenonympha arcania
 Lasiommata maera
 Lopinga achine
@@ -1133,10 +1159,6 @@ Agrodiaetus damon
 Plebicula dorylas
 Carcharodus alceae
 
-Hainveilchen-Perlmutterfalter
-Roter Scheckenfalter
-Westlicher Scheckenfalter
-Blauauge
 Perlgrasfalter
 Braunauge
 Gelbringfalter
@@ -1168,6 +1190,11 @@ Phaneroptera falcata
 Conocephalus dorsalis
 Decticus verrucivorus
 Platycleis albopunctata
+Metrioptera brachyptera
+Metrioptera bicolor
+Pteronemobius concolor
+Stethophyma grossum
+Chrysochraon dispar
 
 6
 
@@ -1175,13 +1202,13 @@ Gemeine Sichelschrecke
 Kurzflüglige Schwertschrecke
 Warzenbeisser
 Westliche Beissschrecke
+Kurzflüglige Beissschrecke
+Zweifarbige Beissschrecke
+Sumpfgrille
+Sumpfschrecke
+Grosse Goldschrecke
 
 450.11
-Metrioptera brachyptera
-Metrioptera bicolor
-Pteronemobius concolor
-Stethophyma grossum
-Chrysochraon dispar
 Stenobothrus lineatus
 Omocestus ventralis
 Chorthippus mollis
@@ -1191,11 +1218,6 @@ Oedipoda caerulescens
 Ruspolia nitidula
 Sphingonotus caerulans
 
-Kurzflüglige Beissschrecke
-Zweifabrige Beissschrecke
-Sumpfgrille
-Sumpfschrecke
-Grosse Goldschrecke
 Heidegrashüpfer
 Buntbäuchiger Grashüpfer
 Verkannter Grashüpfer
@@ -1227,6 +1249,11 @@ Coenagrion hastulatum
 Coenagrion mercuriale
 Nehalennia speciosa
 Epitheca bimaculata
+Sympetrum depressiusculum
+Sympetrum pedemontanum
+Leucorrhinia albifrons
+Leucorrhinia caudalis
+Leucorrhinia pectoralis
 
 Blauflügel-Prachtlibelle
 Sibirische Winterlibelle
@@ -1249,27 +1276,22 @@ Speer-Azurjungfer
 Helm-Azurjungfer
 Zwerglibelle
 Zweifleck
-
-7
-
-450.11
-Sympetrum depressiusculum
-Sympetrum pedemontanum
-Leucorrhinia albifrons
-Leucorrhinia caudalis
-Leucorrhinia pectoralis
-
 Sumpf-Heidelibelle
 Gebänderte Heidelibelle
 Östliche Moosjungfer
 Zierliche Moosjungfer
 Grosse Moosjungfer
 
+7
+
+450.11
+
 4. Weitere Tierarten
 Soricidae
 Gliridae
 Micromys minutus
 Helix pomatia
+Delichon urbicum
 
 8
 
@@ -1277,3 +1299,4 @@ alle Spitzmäuse
 alle Schläfer
 Zwergmaus
 Weinbergschnecke
+Mehlschwalbe
