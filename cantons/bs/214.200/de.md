@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.200"
 title: "Verordnung über die Behandlung von Fundsachen"
 lang: "de"
-version: "2015-12-20"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.200/versions/3640/show_as_json"
+version: "2016-10-30"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.200/versions/3966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3529"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Behandlung von Fundsachen
 
 (Fundsachenverordnung)
 
-Vom 2. Juli 2007 (Stand 20. Dezember 2015)
+Vom 2. Juli 2007 (Stand 30. Oktober 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -47,9 +47,7 @@ beschliesst:
 
 <sup>3</sup> Der Finderin oder dem Finder ist für die abgelieferten Fundgegenstände auf Verlangen eine schriftliche Empfangsbestätigung auszuhändigen.
 
-###### § 4 Herrenlose Fahrräder, Motorfahrräder und Motorräder
-
-<sup>1</sup> Herrenlose Fahrräder, Motorfahrräder und Motorräder werden durch die Kantonspolizei entgegen genommen und aufbewahrt.
+###### § 4 \* …
 
 ###### § 5 Kontrollschilder
 
@@ -67,7 +65,7 @@ beschliesst:
 
 <sup>2</sup> Ist die Eigentümerin oder der Eigentümer einer Fundsache dem Bereich Bevölkerungsdienste und Migration bekannt, gibt der Bereich Bevölkerungsdienste und Migration dieser oder diesem vom Fund schriftlich Kenntnis. Die Frist zur Abholung der Fundsache beträgt drei Monate. Bei Nichtabholung der Fundsache wird die Verwertung im Sinne von § 9 angeordnet.
 
-<sup>3</sup> Herrenlose Fahrräder, Motorfahrräder und Motorräder, welche durch die Kantonspolizei entgegengenommen und aufbewahrt werden, werden nach Ablauf einer dreimonatigen Aufbewahrungsfrist gemäss § 9 und § 12 verwertet, sofern sich die Eigentümerin oder der Eigentümer nicht innert obgenannter Frist meldet.
+<sup>3</sup> … \*
 
 # IV. Herausgabe von Fundgegenständen
 
@@ -95,9 +93,7 @@ beschliesst:
 
 <sup>1</sup> Erfordert es die Dringlichkeit, droht ein Wertverlust der Fundsache, ist der Unterhalt der Fundsache mit hohen Kosten verbunden oder sind die Kosten einer Versteigerung im Verhältnis zum Wert der Fundsache übermässig hoch, kann mit Zustimmung der Leiterin oder des Leiters des Bereichs Bevölkerungsdienste und Migration der direkte Verkauf an eine Drittperson gestattet werden.
 
-###### § 12 Herrenlose Fahrräder, Motorfahrräder und Motorräder
-
-<sup>1</sup> Die Bewilligung zur Versteigerung von herrenlosen Fahrrädern, Motorfahrrädern und Motorrädern erteilt die Staatsanwaltschaft Basel-Stadt.
+###### § 12 \* …
 
 ###### § 13 Kosten
 
@@ -147,6 +143,9 @@ KB 07.07.2007
 | 09.12.2008 | 01.01.2009 | § 1 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 9 | totalrevidiert | - |
 | 15.12.2015 | 20.12.2015 | § 6 Abs. 2 | aufgehoben | KB 19.12.2015 |
+| 25.10.2016 | 30.10.2016 | § 4 | aufgehoben | KB 29.10.2016 |
+| 25.10.2016 | 30.10.2016 | § 7 Abs. 3 | aufgehoben | KB 29.10.2016 |
+| 25.10.2016 | 30.10.2016 | § 12 | aufgehoben | KB 29.10.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -154,8 +153,11 @@ KB 07.07.2007
 |---|---|---|---|---|
 | Erlass | 02.07.2007 | 08.07.2007 | Erstfassung | KB 07.07.2007 |
 | § 1 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 4 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 6 Abs. 2 | 15.12.2015 | 20.12.2015 | aufgehoben | KB 19.12.2015 |
+| § 7 Abs. 3 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 9 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 12 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 
 [^1]: SR 210.
 [^2]: SG 211.100.
