@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/16531/de"
+version: "2016-10-30"
+source: "https://www.lexfind.ch/tolv/16532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Strassenverkehr: Verordnung
 
 Verordnung über den Strassenverkehr
 (Strassenverkehrsverordnung, StVO)
-Vom 17. Mai 2011 (Stand 1. August 2016)
+Vom 17. Mai 2011 (Stand 30. Oktober 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Vollziehung des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 1) und gestützt auf § 2 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 2) sowie das Gesetz über die Verwaltungsgebühren vom 9. März 1972 3),
 beschliesst:
@@ -26,8 +26,9 @@ I. Zuständigkeit
 Aufsicht und Vollzug
 
 Das Justiz- und Sicherheitsdepartement ist zuständig für die Aufsicht
-über den Strassenverkehr und für den Vollzug der entsprechenden
-Vorschriften, soweit im Folgenden nichts anderes bestimmt wird.
+über den Strassenverkehr, die Verkehrssicherheit und für den Vollzug
+der entsprechenden Vorschriften, soweit im Folgenden nichts anderes
+bestimmt wird. 4)
 1
 
 § 2.
@@ -53,10 +54,13 @@ den Gemeinden Bettingen und Riehen unter Vorbehalt der temporären Anordnungen g
 
 SR 741.01.
 SG 253.100.
-3)
 SG 153.800.
+4)
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
 1)
 2)
+3)
 
 1
 
@@ -132,6 +136,35 @@ Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsmassnahmen
 Kantonspolizei und das Amt für Mobilität des Bau- und Verkehrsdepartements anzuhören (Art. 107 Abs. 6 SSV).
 3
 
+§ 7a. 5)
+
+Sicherheit der Infrastruktur
+
+Für die Sicherheit der Strasseninfrastruktur auf dem Kantonsgebiet
+ist die Kantonspolizei zuständig. Sie ernennt und stellt die Sicherheitsbeauftragte oder den Sicherheitsbeauftragten (Art. 6a Abs. 4 SVG).
+2
+Insbesondere ist die Kantonspolizei zuständig für:
+a)
+die Prüfung und Beurteilung der Verkehrssicherheit bei Planung, Bau, Unterhalt und Betrieb der Strasseninfrastruktur
+(Art. 6a Abs. 1 SVG);
+b)
+die Analyse des Strassennetzes auf Unfallschwerpunkte sowie
+Gefahrenstellen (Art. 6a Abs. 3 SVG);
+c)
+die Erarbeitung von Massnahmen zur Behebung der Unfallschwerpunkte und Gefahrenstellen (Art. 6a Abs. 3 SVG).
+1
+
+§ 7b. 6)
+
+Zuständigkeit für den Vollzug der Gefahrgutbeauftragtenverordnung (GGBV)
+
+Für den Vollzug der GGBV ist das Kantonale Laboratorium zuständig.
+2
+Das Kantonale Laboratorium übt den Teilvollzug der Verordnung
+über die Beförderung gefährlicher Güter auf der Strasse (SDR) aus,
+soweit die GGBV betroffen ist.
+1
+
 § 8.
 
 Rekurs an den Regierungsrat
@@ -143,6 +176,21 @@ gegen Entscheide des Amts für Mobilität sind ans Bau- und Verkehrsdepartement 
 und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz)
 vom 22. April 1976.
 1
+
+5)
+
+6)
+
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+
+3
+
+952.200
+
+Strassenverkehr
 
 II. Strassenverkehrsvorschriften
 § 9.
@@ -167,14 +215,7 @@ Das vorübergehende Reservieren von Parkraum ist nur mit Bewilligung der Abteilu
 Aufstellen der erforderlichen Signale kann die Bewilligungsinhaberin
 oder der Bewilligungsinhaber beauftragt werden. Das erforderliche
 Signalisationsmaterial für kurzfristige Anordnungen wird von der Abteilung Verkehr der Kantonspolizei gegen Gebühr leihweise zur Verfügung gestellt.
-1
-
 3
-
-952.200
-
-Strassenverkehr
-
 Das Parkieren von Motorfahrzeugen mit mehr als 1'200 kg Nutzlast
 sowie von Anhängern aller Art über Nacht auf der Allmend ist ausserhalb von dafür besonders gekennzeichneten Parkplätzen verboten. In
 begründeten Fällen kann die Abteilung Verkehr der Kantonspolizei
@@ -182,7 +223,7 @@ im Einvernehmen mit dem Bau- und Verkehrsdepartement Ausnahmen gestatten.
 4
 Das Parkieren von Motorfahrzeugen zum Transport von gefährlichen
 Ladungen ist an allgemein zugänglichen Orten verboten.
-3
+1
 
 § 11.
 
@@ -195,21 +236,101 @@ vorgenommen werden; bei Defekten, die nicht sofort behoben werden
 können, ist das Fahrzeug wegzuschleppen.
 1
 
+4
+
+Strassenverkehr: Verordnung
+
 § 12.
 
-Polizeiliches Wegschaffen von Fahrzeugen
+952.200
 
-Fahrzeuge, die vorschriftswidrig parkiert sind oder die den Verkehr
-hindern oder gefährden, sind, sofern ihre Führerin oder ihr Führer
-nicht auffindbar ist oder sich weigert, der polizeilichen Aufforderung
-zur Wegschaffung Folge zu leisten, durch die Polizeiorgane wegzuschaffen und unterzubringen. Fahrzeuge, welche die Allmend über
-Gebühr beanspruchen, können nach zehn Tagen weggeschafft werden.
+Polizeiliches Wegschaffen und Blockieren von Fahrzeugen 7)
+
+Vorschriftswidrig, behindernd, gefährdend oder nichtbetriebssichere
+bzw. defekte auf öffentlichem Grund abgestellte Fahrzeuge
+(Motorfahrzeuge, Wohnwagen/-mobile, Fahrräder, Anhänger etc.)
+können durch die Polizeiorgane blockiert oder weggeschafft und untergebracht werden, sofern ihre Halterin oder ihr Halter bzw. ihre
+Besitzerin oder ihr Besitzer nicht innert nützlicher Frist erreicht werden kann oder der polizeilichen Aufforderung nicht Folge leistet. 8)
 2
-Nichtbetriebssichere Fahrräder und Motorfahrräder, die länger als
-zehn Tage auf Allmend abgestellt sind, werden eingesammelt.
+Fahrzeuge oder Gegenstände, welche die Allmend über Gebühr beanspruchen oder eine rechtmässige Benützung des öffentlichen Grundes behindern, können nach zehn Tagen weggeschafft werden, sofern
+nicht eine frühere Wegschaffung notwendig ist, namentlich wegen öffentlicher Arbeiten oder wenn andere öffentliche oder private Interessen vorgehen. 9)
+2bis
+Die Polizei kann das Tiefbauamt im Rahmen deren öffentlichen
+Arbeiten im Einzelfall bevollmächtigen, Fahrräder und Motorfahrräder wegzuschaffen und der Polizei zuzuführen, sofern die Polizei nicht
+innert nützlicher Frist die Wegschaffung selbst vornehmen kann. 10)
 3
-Für die Wegschaffung und Unterbringung ist eine Gebühr zu erheben.
+Die weggeschafften Fahrzeuge werden bei der Polizei registriert. Für
+die Blockierung, Wegschaffung und Unterbringung ist eine Gebühr zu
+erheben. 11)
+4
+Die Aufbewahrung, Herausgabe, Verwertung und Vernichtung der
+Fahrzeuge richtet sich sinngemäss nach den §§ 54 bis 56 des Gesetzes
+betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz,
+PolG), sofern nicht die besonderen Bestimmungen gemäss § 12a dieser Verordnung anzuwenden sind. 12)
 1
+
+§ 12a. 13)
+
+Aufbewahrung, Herausgabe, Verwertung und Vernichtung
+weggeschaffter Fahrräder, Motorfahrräder und Motorräder bis 125 ccm
+
+Die Zuständigkeit zur Aufbewahrung, Herausgabe, Verwertung und
+Vernichtung von weggeschafften Fahrrädern, Motorfahrrädern und
+Motorrädern bis 125 ccm obliegt der Abteilung Verkehr der Kantonspolizei Basel-Stadt.
+1
+
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+9)
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+10)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+11)
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+12)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+13)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+7)
+
+8)
+
+5
+
+952.200
+
+Strassenverkehr
+
+Verwertbare Fahrräder, Motorfahrräder und Motorräder bis 125 ccm
+werden nach Ablauf einer 30-tägigen Aufbewahrungsfrist verwertet,
+sofern sich die Eigentümerin oder der Eigentümer bzw. die Halterin
+oder der Halter nicht innert genannter Frist meldet oder trotz Aufforderung das Fahrzeug nicht abholt.
+3
+Verwertungsarten sind:
+a)
+der freihändige Verkauf (z.B. an spezialisierte Firmen);
+b)
+die öffentliche Versteigerung;
+c)
+die kostenlose Abgabe an gemeinnützige Institutionen,
+Projekte und dergleichen.
+4
+Offensichtlich wertlose oder defekte Fahrräder, Motorfahrräder und
+Motorräder bis 125 ccm können direkt sach- und umweltgerecht entsorgt werden.
+5
+Das Fahrrad, Motorfahrrad oder Motorrad bis 125 ccm wird nach
+Bezahlung der Gebühren an die Eigentümerin oder den Eigentümer
+bzw. die Halterin oder den Halter herausgegeben, wenn der Anspruch
+an der Sache glaubhaft gemacht wurde. Nach Verwertung des Fahrzeugs ist der Erlös, nach Abzug der Gebühren, herauszugeben. Für
+rechtmässig vernichtete Sachen besteht kein Anspruch auf Ersatz.
+2
 
 § 13.
 
@@ -231,14 +352,7 @@ Umzüge und andere Veranstaltungen
 
 Zur Durchführung von öffentlichen Umzügen mit mehr als 60 Zugteilnehmenden oder mit einer Zuglänge von über 30 m und zur Abhaltung anderer Veranstaltungen (Versammlungen, Kundgebungen
 usw.) auf öffentlichen Strassen und Plätzen bedarf es einer Bewilligung des Justiz- und Sicherheitsdepartements.
-1
-
-4
-
-Strassenverkehr: Verordnung
-
-952.200
-
+2
 Gesuche sind in der Regel mindestens drei Wochen vor der Veranstaltung mit folgenden Angaben einzureichen: Datum, Zeit, Ort, zu
 benützende Strassen sowie die oder der Verantwortliche; bei Umzügen überdies Angaben über die Zusammensetzung des Zuges und der
 mitgeführten Fahrzeuge.
@@ -249,9 +363,15 @@ Gründen der öffentlichen Ordnung und Sicherheit verweigert werden.
 Bewilligungen, die Strassen betreffen, die vom öffentlichen Verkehr
 befahren werden (z.B. Tram oder Linienbusse), sind durch die zuständige Bewilligungsbehörde nur im Einvernehmen mit den betroffenen
 Verkehrsbetrieben zu erteilen.
-2
+1
+
+6
+
+Strassenverkehr: Verordnung
 
 § 15.
+
+952.200
 
 Sportliche Veranstaltungen
 
@@ -297,49 +417,31 @@ Das Verteilen von Drucksachen auf Allmend ist verboten; ausgenommen hievon sind 
 verfolgt werden.
 1
 
-5
+III. … 14)
+§ 19. 15)
+
+Kennzeichen
+
+§ 20. 16)
+
+Versicherung
+
+Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+16)
+Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+14)
+
+15)
+
+7
 
 952.200
 
 Strassenverkehr
-
-III. Fahrräder und gleichgestellte Fahrzeuge (Motorfahrräder,
-Motorhandwagen und Motoreinachser, Art. 37
-Verkehrsversicherungsverordnung [VVV])
-§ 19.
-
-Kennzeichen
-
-Die Kennzeichen sind vom 1. Januar bis 31. Mai des folgenden Jahres
-gültig (Art. 34 VVV).
-2
-Kennzeichen sind gut sichtbar am Fahrrad bzw. an gleichgestellten
-Fahrzeugen anzubringen; bei Motorfahrrädern ist das Kontrollschild
-hinten möglichst senkrecht und gut sichtbar anzubringen.
-3
-Für die jährliche Erneuerung der Kennzeichen und Ausweise ist eine
-Gebühr zu erheben; Nichtprivatversicherte haben überdies eine Prämie für die Kollektivhaftpflichtversicherung zu entrichten.
-4
-Bei Verlust von Kennzeichen und Ausweisen müssen neue gelöst
-werden.
-5
-Kennzeichen und Ausweise von ausserkantonalen Halterinnen und
-Haltern, die in Basel Wohnsitz oder Aufenthalt nehmen, gelten bis
-zum Ablauf ihrer Gültigkeit (Art. 105 Abs. 3 SVG).
-1
-
-§ 20.
-
-Versicherung
-
-Die im Kanton Basel-Stadt wohnhaften Halterinnen und Halter
-müssen den Nachweis erbringen, dass sie bei einer anerkannten Versicherungsgesellschaft eine Haftpflichtversicherung gemäss Art. 70
-SVG abgeschlossen haben.
-2
-Das Justiz- und Sicherheitsdepartement ist ermächtigt, eine
-Kollektivhaftpflichtversicherung gemäss Art. 35 VVV für Radfahrerinnen und Radfahrer abzuschliessen, die ihre Versicherungspflicht
-nicht anderweitig erfüllen.
-1
 
 IV. Gebühren des Justiz- und Sicherheitsdepartements
 § 21.
@@ -373,19 +475,13 @@ CHF 30
 8.
 ADR-Bescheinigungen
 CHF 50
-1
-
-6
-
-952.200
-
-Strassenverkehr: Verordnung
-
 9.
 Verlängerung ADR-Bescheinigungen
 CHF 30
 10.
 Erfassung und Bearbeitung ASA-Räderprüfbericht CHF 30
+11. 17) Eintrag oder Löschung von Veräusserungsverboten ausserhalb des elektronischen Meldeverfahrens
+je CHF 30
 3
 C. Führerausweise
 1.
@@ -429,17 +525,30 @@ CHF 50
 3.
 Fahrberechtigung für Weiterbildungskurse pro Kurstag
 CHF 30
+1
+
+17)
+
+8
+
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+
+952.200
+
+Strassenverkehr: Verordnung
+
 4.
+
 Erteilung der Bewilligung für Taxihalter und -halterinnen
 oder der Kollektivfahrzeugausweise (Händlerschilder)
 CHF 50
 6
-F. Fahrräder und Motorfahrräder
+F. Motorfahrräder 18)
 1.
 Abgabe der Jahresvignette (ohne Versicherungsprämie):
-a)
-Fahrräder
-CHF 1
+a) 19)
+…
 b)
 Motorfahrräder
 CHF 25
@@ -455,25 +564,16 @@ Ausnahme- und Sonderbewilligungen
 
 Einzelbewilligung
 CHF
+
+Dauerbewilligung gemäss Art. 78 Abs. 2
+VRV CHF
+
 1. a) Grundgebühr
+50 20)
 für Ausnahmefahrzeuge und Ausnahmetransporte (Art. 78
 und 79 VRV)
 
-Dauerbewilligung gemäss Art. 78 Abs. 2
-VRV CHF
 50
-
-7
-
-952.200
-
-Strassenverkehr
-
-Einzelbewilligung
-CHF
-
-Dauerbewilligung gemäss Art. 78 Abs. 2
-VRV CHF
 
 b) Zuschlag für Eilbehandlung bei Antragstellung innert
 weniger als zwei
@@ -499,7 +599,7 @@ ab) über 30,00 m
 
 50
 
-–
+-
 
 ac) vorderer Überhang über 3,00 m
 
@@ -507,7 +607,32 @@ ac) vorderer Überhang über 3,00 m
 
 500
 
-ad) hinterer Überhang über 5,00 m
+2. Gebühren für
+Übermasse:
+a) Länge:
+
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+20)
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+18)
+
+19)
+
+9
+
+952.200
+
+Strassenverkehr
+
+Einzelbewilligung
+CHF
+
+Dauerbewilligung gemäss Art. 78 Abs. 2
+VRV CHF
 
 50
 
@@ -523,13 +648,13 @@ bb) 3,51 bis 4,00 m
 
 80
 
-–
+-
 
 bc) über 4,00 m
 
 100
 
-100
+... 21)
 
 ca) bis 4,20 m
 
@@ -549,14 +674,21 @@ cc) über 4,50 m
 
 -
 
+aa) bis 50 t Gesamtgewicht
+
 50
 
 500
 
-2. Gebühren für
-Übermasse:
-a) Länge:
+ab) für alle weiteren
+angebrochenen 10 t
+je
 
+25
+
+-
+
+ad) hinterer Überhang über 5,00 m
 b) Breite:
 
 c) Höhe:
@@ -565,27 +697,6 @@ c) Höhe:
 a) Beim Überschreiten der zulässigen
 Gesamtgewichte gemäss Art. 9 SVG und
 Art. 67 VRV:
-aa) bis 50 t Gesamtgewicht
-
-8
-
-952.200
-
-Strassenverkehr: Verordnung
-
-ab) für alle weiteren
-angebrochenen 10 t
-je
-
-Einzelbewilligung
-CHF
-
-Dauerbewilligung gemäss Art. 78 Abs. 2
-VRV CHF
-
-25
-
-–
 
 b) Beim Überschreiten der zulässigen
 Achslast gemäss Art.
@@ -594,48 +705,58 @@ angebrochene Tonne
 je 50% Zuschlag zur
 in lit. a genannten
 Gewichtsgebühr.
-c) Dauerbewilligun- 10facher Betrag der
-gen für AusnahmeEinzelbewilligung
-fahrzeuge, Arbeitsmotorwagen, Arbeitsanhänger und
+
+21)
+
+Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+
+10
+
+952.200
+
+Strassenverkehr: Verordnung
+
+Einzelbewilligung
+CHF
+
+Dauerbewilligung gemäss Art. 78 Abs. 2
+VRV CHF
+
+c) Dauerbewilligun- ... 22)
+gen für Ausnahmefahrzeuge, Arbeitsmotorwagen, Arbeitsanhänger und
 Arbeitsmaschinentransporte auf
 Sachentransportanhängern
 
 10facher Betrag der
 Einzelbewilligung
 
-4. Streckendauerbe10facher Betrag der
-willigungen für Trans- Einzelbewilligung
-porte gemäss Art. 78
+4. Streckendauerbe... 23)
+willigungen für Transporte gemäss Art. 78
 Abs. 2 VRV (bis maximal 6 Monate)
 
 10facher Betrag der
 Einzelbewilligung
 
-5. Bewilligungen für
-unbegleitete kombinierte Transporte gemäss Art. 83 VRV:
-a) Ausschliesslich in
-Grenzzone
+5. ... 24)
 
-–
+...
 
-b) Ausserhalb Grenz- 100
-zonen (ganze
-Schweiz) max. 44 t
-Gesamtgewicht
+...
 
-50
-1'000
+a) ...
+
+...
+
+...
+
+b) ...
+
+...
+
+...
 
 6. Berechnungsgrundlagen:
-
-9
-
-952.200
-
-Strassenverkehr
-
-Einzelbewilligung
-CHF
 a) Für Ausnahmefahrzeuge und Ausnahmetransporte, die
 in mehrfacher Hinsicht die zulässigen
 Höchstmasse gemäss
@@ -643,6 +764,26 @@ den bundesrechtlichen Vorschriften
 überschreiten, ist nur
 die höchste Gebühr
 zu entrichten.
+
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+24)
+Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+22)
+
+23)
+
+11
+
+952.200
+
+Strassenverkehr
+
+Einzelbewilligung
+CHF
 b) Bei den Ausnahme-Anhängerzügen werden das
 Betriebsgewicht des
 Anhängers und das
@@ -664,8 +805,14 @@ nur Einzelbewilligungen zulässig. Dauerbewilligungen können jedoch in den folg
 werden:
 ea) Zusammenhängende Transporte auf
 derselben Strecke
+eb) Überführung,
+Transport und Verwendung von
+Arbeitsfahrzeugen
+innerhalb des
+Kantonsgebietes
+ec) Transport unteilbarer Güter innerhalb des Kantonsgebietes
 
-10
+12
 
 Dauerbewilligung gemäss Art. 78 Abs. 2
 VRV CHF
@@ -679,21 +826,15 @@ CHF
 Dauerbewilligung gemäss Art. 78 Abs. 2
 VRV CHF
 
-eb) Überführung,
-Transport und Verwendung von
-Arbeitsfahrzeugen
-innerhalb des
-Kantonsgebietes
-ec) Transport unteilbarer Güter innerhalb des Kantonsgebietes
 7. Der Kostenersatz
 für polizeiliche Aufwendungen
 a) bei Begleitfahrten
 von Transporten und
 Transportfehlfahrten
 sowie
-b) anderen verrechenbaren Dienstleistungen richtet sich
+b) bei anderen verrechenbaren Dienstleistungen richtet sich
 nach den Bestimmungen der Verordnung betreffend die
-Kantonspolizei Basel-Stadt.
+Kantonspolizei Basel-Stadt. 25)
 8. Sonntags- und
 Nachtfahrten:
 a) Tagesbewilligung
@@ -714,9 +855,28 @@ c) Jahresbewilligung
 
 1'000
 
-9. Andere Ausnahmeund Sonderbewilligungen:
+9. Andere Ausnahmeund Sonderbewilligungen: 26)
+a) für Gehbehinderte, gebührenfrei
+Behindertentransporte 27)
+b) ... 28)
 
-11
+... 29)
+
+Totalrevidiert am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+§ 22 Abs. 1 Ziff. 9 lit. c sowie lit. e und f aufgehoben am 25. Oktober 2016,
+wirksam seit 30. Oktober 2016 (KB 29.10.2016)
+27)
+Totalrevidiert am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
+28)
+Totalrevidiert am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
+29)
+Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
+25)
+
+26)
+
+13
 
 952.200
 
@@ -728,26 +888,29 @@ CHF
 Dauerbewilligung gemäss Art. 78 Abs. 2
 VRV CHF
 
-a) für Gehbehinderte, gebührenfrei
-Behindertentransporte 4)
-b) 5)
+c) ...
 
-6)
+...
 
-c) Fussgängerzonen:
-ca) Anwohnerinnen
-oder Anwohner mit
-Garage oder privatem Abstellplatz
+...
 
-gebührenfrei
+ca) ...
 
-cb) übrige: Monatsbewilligung
+...
 
-20
+...
 
-cc) übrige: Jahresbewilligung
+cb) ...
 
-100
+...
+
+...
+
+cc) ...
+
+...
+
+...
 
 d) Ausnahmen von signalisierten Vorschriften (Art. 17
 SSV):
@@ -756,44 +919,50 @@ da) Monatsbewilligung
 20
 
 db) Jahresbewilligung 100
-e) Gewerbe- und Service-Fahrzeuge, Handelsvertreterin und
--vertreter:
-ea) Tagesbewilligung
+e) ...
 
-15
+...
 
-eb) Monatsbewilligung
+...
 
-40
+ea) ...
 
-ec) Jahresbewilligung 400
-f) Gewerbeparkkarte
-für die blaue Zone:
-fa) Monatsbewilligung
+...
 
-20
+...
 
-fb) Jahresbewilligung 240
+eb) ...
 
-Totalrevidiert am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Totalrevidiert am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-6)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-4)
-5)
+...
 
-12
+...
 
-Strassenverkehr: Verordnung
+ec) ...
 
-Einzelbewilligung
-CHF
+...
+
+...
+
+f) ...
+
+...
+
+...
+
+fa) ...
+
+...
+
+...
+
+fb) ...
+
+...
+
+...
+
 g) Befreiung von der
 Gurtentragepflicht
-
-952.200
-Dauerbewilligung gemäss Art. 78 Abs. 2
-VRV CHF
 
 30
 
@@ -808,7 +977,18 @@ leichte Motorwagen
 und Traktoren:
 aa) Prüfung des Gesuchs
 
+14
+
 50
+
+Strassenverkehr: Verordnung
+
+Einzelbewilligung
+CHF
+
+952.200
+Dauerbewilligung gemäss Art. 78 Abs. 2
+VRV CHF
 
 ab) Jahresbewilligung 50
 (ohne periodische
@@ -834,8 +1014,23 @@ für schwere Motorwagen und Traktoren
 (ohne periodische
 Nachprüfung gemäss
 Art. 33 VTS)
+c) für die Fahrzeugprüfung gelten die
+Tarife gemäss der
+Verordnung betreffend die Kantonspolizei Basel-Stadt.
+11. Ausnahmebewilligungen gemäss
+SDR: 30)
+a) Prüfung des Gesuchs
 
-13
+50
+
+b) Jahresbewilligung bis 600
+pro Beförderungseinheit oder Anhänger
+30)
+
+Totalrevidiert am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+
+15
 
 952.200
 
@@ -843,23 +1038,17 @@ Strassenverkehr
 
 Einzelbewilligung
 CHF
-c) für die Fahrzeugprüfung gelten die
-Tarife gemäss der
-Verordnung betreffend die Kantonspolizei Basel-Stadt.
-11. Ausnahmebewilligungen gemäss Art. 7
-SDR:
-a) Prüfung des Gesuchs
+d) ... 31)
 
-50
+...
 
-b) Jahresbewilligung bis 600
-pro Beförderungseinheit oder Anhänger
-d) übrige Bewilligun- 50 bis 600
-gen nach Aufwand
-12. Bewilligungs-Duplikate und
+12. BewilligungsDuplikate und
 -Änderungen
 
 20
+
+Dauerbewilligung gemäss Art. 78 Abs. 2
+VRV CHF
 
 § 23.
 1
@@ -868,41 +1057,38 @@ A. Besondere administrative Gebühren
 CHF
 1. Zuschläge beim Zahlungsverkehr:
 a) für Bank- oder Postüberweisungen
-aa) Inland (manuelle
-Anweisung)
+aa) Inland (manuelle Anweisung)
 
 6
 
-ab) Gebühr für das Ausstellen ei- 10
-nes weiteren Postauszahlungsscheins
-ac) Ausland
-b) Bezüglich Verzugszins und
-Mahngebühren gelten die Bestimmungen in § 14b der Verordnung zum Verwaltungsgebührengesetz.
+ab) Gebühr für das Ausstellen eines weiteren Postauszahlungsscheins
 
-14
+10
+
+ac) Ausland
 
 15
 
-Dauerbewilligung gemäss Art. 78 Abs. 2
-VRV CHF
-
-952.200
-
-Strassenverkehr: Verordnung
-
-CHF
-2. a) Anordnung der polizeilichen
-Zustellung einer Verfügung oder
-des Kontrollschildereinzuges
+b) Bezüglich Verzugszins und Mahngebühren gelten
+die Bestimmungen in § 14b der Verordnung zum
+Verwaltungsgebührengesetz.
+2. a) Anordnung der polizeilichen Zustellung einer
+Verfügung oder des Kontrollschildereinzuges
 aa) ohne besonderen Aufwand
 
 200
 
-ab) mit besonderem Aufwand gemäss den Tarifen in der PolV.
-b) Einleitung des Fahrzeugaus50
-weis- und Schilderentzugsverfahrens wegen Versicherungskündigung (Art. 68 Abs. 2 SVG)
-c) Einleitung der Ausschreibung
-im polizeilichen Fahndungsregister wegen Versicherungskündigung, Nichtvorführung, Nichtbezahlung der Motorfahrzeugsteuer
+ab) mit besonderem Aufwand gemäss den Tarifen in
+der PolV.
+b) Einleitung des Fahrzeugausweis- und Schilderentzugsverfahrens wegen Versicherungskündigung
+(Art. 68 Abs. 2 SVG)
+
+50
+
+c) Einleitung der Ausschreibung im polizeilichen
+Fahndungsregister wegen Versicherungskündigung,
+Nichtvorführung, Nichtbezahlung der
+Motorfahrzeugsteuer
 
 50
 
@@ -919,37 +1105,49 @@ b) Verlängerung der Hinterlegungsfrist
 
 30
 
+31)
+
+Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+
+16
+
+952.200
+
+Strassenverkehr: Verordnung
+
+CHF
 4. Behandlungsgebühr für Gesuche:
-a) um Erteilung der Bewilligung
-für Taxihalter und -halterinnen
-oder der Kollektivfahrzeugausweise (Händlerschilder)
+a) um Erteilung der Bewilligung für Taxihalter und
+-halterinnen oder der Kollektivfahrzeugausweise
+(Händlerschilder)
 
 200
 
-b) um Erteilung zusätzlicher ent- 100
-sprechender Bewilligungen
+b) um Erteilung zusätzlicher entsprechender Bewilligungen
+
+100
+
 c) um Umschreibung eines ausländischen Führerausweises
 
 65
 
-d) um Erteilung eines Lernfahr- 50
-ausweises und um Zulassung
-zum Strassenverkehr, ausgenommen Zulassung für die Spezialkategorie M
+d) um Erteilung eines Lernfahrausweises und um
+Zulassung zum Strassenverkehr, ausgenommen Zulassung für die Spezialkategorie M
+
+50
+
 e) um Zulassung zum Strassenverkehr der Spezialkategorie M
 
 35
 
-15
+f) um Erteilung einer Ausbildungsbewilligung für
+Lastwagenführer-Lehrlinge oder als Moderatorin
+oder Moderator von Weiterausbildungskursen für
+Motorfahrzeuglenkerinnen und -lenker
 
-952.200
+50
 
-Strassenverkehr
-
-CHF
-f) um Erteilung einer Ausbil50
-dungsbewilligung für Lastwagenführer-Lehrlinge oder als Moderatorin oder Moderator von Weiterausbildungskursen für
-Motorfahrzeuglenkerinnen und
--lenker
 g) um Erteilung einer Parkierbewilligung
 
 30
@@ -958,16 +1156,55 @@ h) um Auskunftssperrung
 
 gebührenfrei
 
-i) um zweite oder weitere Ver30
-schiebung eines Termins zur amtlichen Prüfung eines Fahrzeuges
-oder um Zulassung zur Prüfung
-in einem anderen Kanton/im
-Ausland
-5. Spruchgebühr für den Erlass
-einer Verfügung:
-a) des Administrativmassnahmenrechts
-b) der kantonalen Taxihalter und 100 bis 700
--halterinnen und/oder Taxichauffeuren und -chauffeusen
+i) um zweite oder weitere Verschiebung eines Termins zur amtlichen Prüfung eines Fahrzeuges oder
+um Zulassung zur Prüfung in einem anderen
+Kanton/im Ausland
+
+30
+
+5. Spruchgebühr für den Erlass einer Verfügung:
+a) des Administrativmassnahmenrechts 32)
+
+bis 700
+
+b) des kantonalen Taxiwesens
+
+bis 700
+
+33)
+
+c) von Verkehrszulassungs- und Entzugsverfahren
+gestützt auf das kantonale und eidgenössische
+Strassenverkehrsrecht 34)
+
+bis 700
+
+d) bei Verfügungen auf Verlangen im Zusammenhang mit kantonalem und eidgenössischem
+Recht 35)
+
+bis 400
+
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+34)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+35)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+32)
+
+33)
+
+17
+
+952.200
+
+Strassenverkehr
+
+CHF
 6. Abgabe von Adressen, Erteilung von Auskünften
 
 2 bis 20
@@ -977,11 +1214,10 @@ a) bis 20 Seiten, pro Seite
 
 2
 
-b) bei mehr als 20 Seiten wird die
-Gebühr nach den Tarifen in der
-PolV erhoben.
-8. Überführen, Abschleppen und
-Sicherstellen von Fahrzeugen:
+b) bei mehr als 20 Seiten wird die Gebühr nach den
+Tarifen in der PolV erhoben.
+8. Überführen, Abschleppen und Sicherstellen von
+Fahrzeugen:
 a) Überführen von Fahrzeugen:
 aa) Fahrräder
 
@@ -991,70 +1227,78 @@ ab) Motorfahrräder
 
 80
 
-ac) Kleinmotorräder und Motor- 150
-räder
-ad) Motorwagen
-
-16
+ac) Kleinmotorräder und Motorräder
 
 150
+
+ad) Motorwagen
+
+150
+
+b) Abschleppen und Sicherstellen von Motorwagen
+und Anhängern: effektive Kosten der Abschleppfirma nach Aufwand gemäss Rechnungsstellung
+c) Ausrücken des Abschleppwagens effektive
+Kosten der Abschleppfirma nach Aufwand gemäss
+Rechnungsstellung
+d) Sicherstellen eines Fahrzeugs mit Sheriff-Klammer
+
+150
+
+e) Polizeilicher Verwaltungsaufwand beim Überfüh- 190
+ren von Kleinmotorrädern, Motorrädern und
+Motorwagen sowie beim Abschleppen und Sicherstellen nach lit. b. 36)
+f) Polizeilicher Verwaltungsaufwand im Rahmen ei- 130
+ner Fahrzeugsicherstellung nach lit. d sowie in Fällen, in denen das Fahrzeug weggefahren wurde, bevor das Abschleppfahrzeug angefordert oder das angeforderte Abschleppfahrzeug eingesetzt wird. 37)
+9. Standgebühr für polizeilich weggeschaffte Fahrzeuge pro Tag: 38)
+a) Fahrräder und Motorfahrräder
+
+3
+
+b) Motorräder bis und mit 125 ccm
+
+6
+
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+38)
+§ 23 Abs. 1 Ziff. 9 lit. c) und d) geändert durch RRB vom 25. 10. 2016 (wirksam seit 30. 10. 2016).
+36)
+
+37)
+
+18
 
 952.200
 
 Strassenverkehr: Verordnung
 
 CHF
-b) Abschleppen und Sicherstellen von Motorwagen und Anhängern: effektive Kosten der
-Abschleppfirma nach Aufwand
-gemäss Rechnungsstellung
-c) Ausrücken des Abschleppwagens effektive Kosten der
-Abschleppfirma nach Aufwand
-gemäss Rechnungsstellung
-d) Sicherstellen eines Fahrzeugs
-mit Sheriff-Klammer
-
-150
-
-e) Polizeilicher Verwaltungsaufwand beim Überführen,
-Abschleppen und Sicherstellen
-von Fahrzeugen nach lit. a ac)
-und ad), b, c und d.
-
-120
-
-9. Standgebühr für polizeilich
-weggeschaffte Fahrzeuge pro
-Tag:
-a) Fahrräder und Motorfahrräder 3
-b) Motorräder bis und mit 125
-ccm
-
-6
-
-c) Motorräder mit mehr als 125
-ccm
-
-10
-
-d) Motorwagen und Anhänger
+c) Motorräder mit mehr als 125 ccm
 
 15
 
-e) Lieferwagen
+d) Motorwagen, Lieferwagen und Anhänger
 
-20
+25
+
+e) ...
+
+...
+
+39)
 
 f) übrige Motorwagen
 
 nach Aufwand
 
-10. Polizeiliche Prüfungs- und
-Verwertungsgebühren:
-a) Prüfung von Motorfahrrädern, 120
-pro Stunde
-b) Prüfung von Motorrädern,
-Motorwagen und Anhängern,
-pro Stunde
+10. Polizeiliche Prüfungs- und Verwertungsgebühren:
+a) Prüfung von Motorfahrrädern, pro Stunde 40)
+
+130
+
+b) Prüfung von Motorrädern, Motorwagen und Anhängern, pro Stunde
 
 150
 
@@ -1067,20 +1311,11 @@ cb) Motorfahrräder
 
 35
 
-17
-
-952.200
-
-Strassenverkehr
-
-CHF
-cc) Motorräder bis und mit 125
-ccm
+cc) Motorräder bis und mit 125 ccm
 
 50
 
-cd) Motorräder mit mehr als 125
-ccm
+cd) Motorräder mit mehr als 125 ccm
 
 100
 
@@ -1088,62 +1323,64 @@ ce) Motorwagen und Anhänger
 
 200
 
-zuzüglich die effektiven Kosten
-der Verschrottungsfirma gemäss
-Rechnungsstellung.
+zuzüglich die effektiven Kosten der Verschrottungsfirma gemäss Rechnungsstellung.
 11. Kurzfristige Signalisation:
 a) Bewilligung für ein temporäres Signal
 
 5
 
-b) Aufstellen und Abräumen der 50
-mobilen Signale durch die Polizei
-c) Ganzjährliche, leihweise Abga- 250
-be, pro Signal
-12. Übrige Dienstleistungen nach
-Aufwand gemäss den Tarifen in
-der PolV.
-13.
-a) Kontrollschilder für Fahrzeuge
-werden leihweise abgegeben und
-bleiben Eigentum der Behörde.
-b) Kontrollschilder von besonderem Interesse können gegen eine
-einmalige Leihgebühr an die
-Meistbietende oder an den
-Meistbietenden abgegeben werden. Die Behörde setzt das Mindestangebot fest. Die Kantonspolizei erlässt ein Reglement.
-c) Gegen Entrichtung einer von
-der Behörde festgesetzten einmaligen Leihgebühr kann die
-Zuteilung einer bestimmten
-Kontrollschildernummer
-(Wunschkontrollschild) beantragt werden, falls diese verfügbar ist. Die Kantonspolizei erlässt ein Reglement.
+b) Aufstellen und Abräumen der mobilen Signale
+durch die Polizei
 
-18
+50
+
+c) Ganzjährliche, leihweise Abgabe, pro Signal
+
+250
+
+12. Übrige Dienstleistungen nach Aufwand gemäss
+den Tarifen in der PolV.
+13.
+a) Kontrollschilder für Fahrzeuge werden leihweise
+abgegeben und bleiben Eigentum der Behörde.
+b) Kontrollschilder von besonderem Interesse können gegen eine einmalige Leihgebühr an die Meistbietende oder an den Meistbietenden abgegeben
+werden. Die Behörde setzt das Mindestangebot fest.
+Die Kantonspolizei erlässt ein Reglement.
+39)
+
+40)
+
+Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+
+19
 
 952.200
 
-Strassenverkehr: Verordnung
+Strassenverkehr
 
 CHF
-d) Für alle übrigen, nicht in die
-Versteigerung gelangenden oder
-als Wunschkontrollschilder verwendeten Kontrollschilder, beträgt die Abgabegebühr pro
+c) Gegen Entrichtung einer von der Behörde festgesetzten einmaligen Leihgebühr kann die Zuteilung
+einer bestimmten Kontrollschildernummer
+(Wunschkontrollschild) beantragt werden, falls diese verfügbar ist. Die Kantonspolizei erlässt ein Reglement.
+d) Für alle übrigen, nicht in die Versteigerung gelan- 20
+genden oder als Wunschkontrollschilder verwendeten Kontrollschilder, beträgt die Abgabegebühr pro
 Schild
-
-20
-
 e) Rahmenentfernung ohne Anspruch auf Material
 
 10
 
-14. Bewilligung für die vorüber- 30
-gehende Verwendung eines Fahrzeugs mit bloss einem Kontrollschild oder mit einem ausländischen Kontrollschild
+14. Bewilligung für die vorübergehende Verwen30
+dung eines Fahrzeugs mit bloss einem Kontrollschild
+oder mit einem ausländischen Kontrollschild
 B. Gebühren zum Vollzug der eidgenössischen Chauffeurverordnung
 (ARV)
 2
 
 CHF
-1. Bewilligung zur Befreiung der
-Arbeitgeber- und Arbeitgeberinnenaufstellung
+1. Bewilligung zur Befreiung der Arbeitgeber- und Arbeitgeberinnenaufstellung
 a) Prüfung des Gesuchs
 
 100
@@ -1156,55 +1393,55 @@ c) Jahresgebühr / jährliche Erneuerung
 
 50
 
-2. Auswertung von ARVKontrollmitteln, pro Fahrzeuglenkerin oder -lenker und
-Woche
+2. Auswertung von ARV-Kontrollmitteln, pro Fahrzeuglenkerin oder -lenker und Woche
 
 bis 150
 
-3. Kontrollmittel werden zu den
-Selbstkosten abgegeben.
+3. Kontrollmittel werden zu den Selbstkosten abgegeben.
 3
 
 C. Gebühren in Ermittlungsverfahren
 CHF
 1. Grundgebühr für die Unfallsachbearbeitung:
-a) Verkehrsunfall (ohne besonde- 400
-ren Aufwand)
-b) Spezielle Fälle nach Aufwand
-gemäss den Tarifen in der PolV.
-2. Einsatz Dienstfahrzeug und
-Material
+a) Verkehrsunfall (ohne besonderen Aufwand)
+
+400
+
+b) Spezielle Fälle nach Aufwand gemäss den Tarifen
+in der PolV.
+2. Einsatz Dienstfahrzeug und Material
 
 100
 
-19
-
-952.200
-
-Strassenverkehr
-
-CHF
 3. Situationspläne:
 a) massstäblicher Unfallplan
 
 100
 
-b) Plan mit fotogrammetrischer
-Auswertung
+b) Plan mit fotogrammetrischer Auswertung
 
 nach Aufwand
 
 4. Fotos:
-a) 7) unbearbeitete Bilder
+a) 41) unbearbeitete Bilder
 
 20
 
+20
+
+952.200
+
+Strassenverkehr: Verordnung
+
+CHF
 b) bearbeitete Bilder
 
 40
 
-c) Pauschale ab 5 Bilder (unbear- 100
-beitet)
+c) Pauschale ab 5 Bilder (unbearbeitet)
+
+100
+
 5. Kopien ab technischen Datenträgern
 
 20
@@ -1215,52 +1452,43 @@ a) einfache Fälle
 200
 
 b) komplizierte Fälle
+7. Alkohol- und Drogentest
 
 300
+42)
 
-7. Atemluft- und Drogenvortest
+a) Atemluft- und Drogenvortest 43)
 
 60
 
-8. Weitergehende Ermittlungsmassnahmen (Expertisen, Auswertung von Datenträgern,
-Kollektiv und Radiomeldungen,
-Fahndungsmassnahmen, besondere Erhebungen usw.) nach Aufwand gemäss den Tarifen in der
-PolV.
+b) Beweissichere Atemalkoholprobe 44)
+
+340
+
+8. Weitergehende Ermittlungsmassnahmen (Expertisen, Auswertung von Datenträgern, Kollektiv und
+Radiomeldungen, Fahndungsmassnahmen, besondere Erhebungen usw.) nach Aufwand gemäss den Tarifen in der PolV.
 9. Rapportkopien:
 a) Verkehrsunfall
 
 80
 
-b) von Versicherungsgesellschaften können gemäss dem Ansatz
-nach lit. a approximativ entsprechende Jahrespauschalen erhoben werden.
-D. Gebühren für Auswertungen der Verkehrsunfallstatistiken
-
+b) von Versicherungsgesellschaften können gemäss
+dem Ansatz nach lit. a approximativ entsprechende
+Jahrespauschalen erhoben werden.
 4
 
+D. Gebühren für Auswertungen der Verkehrsunfallstatistiken
 CHF
-1. Lieferung von Rohdaten eines
-Kalenderjahres
+1. Lieferung von Rohdaten eines Kalenderjahres
 
 250
 
-2. Lieferung von Rohdaten von
-jedem zusätzlichen Jahr
+2. Lieferung von Rohdaten von jedem zusätzlichen
+Jahr
 
 zusätzlich 150
 
-7)
-
-§ 23 Bst. C Ziff. 4 lit. a: Redaktionell berichtigt.
-
-20
-
-952.200
-
-Strassenverkehr: Verordnung
-
-CHF
-3. einfache Auswertung (kleiner
-Aufwand)
+3. einfache Auswertung (kleiner Aufwand)
 
 350
 
@@ -1268,10 +1496,56 @@ Aufwand)
 
 550
 
-5. komplexe Auswertung (nach
-Aufwand)
+5. komplexe Auswertung (nach Aufwand)
 
 bis 2'000
+
+§ 23 Bst. C Ziff. 4 lit. a: Redaktionell berichtigt.
+§ 23 Abs. 3 Ziff. 7 Titel geändert durch RRB vom 25. 10. 2016 (wirksam seit
+30. 10. 2016).
+43)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+44)
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+41)
+42)
+
+21
+
+952.200
+5
+
+Strassenverkehr
+
+E. Gebühren für den Vollzug der GGBV 45)
+1.
+Die Vollzugsbehörden der GGBV erheben nach Massgabe
+des Zeitaufwands für ihre Vollzugstätigkeiten Gebühren. Pro
+Stunde und Mitarbeiterin bzw. Mitarbeiter gelten folgende
+Ansätze:
+a)
+Leiterin bzw. Leiter der einzelnen Kontrollorgane
+CHF 170
+b)
+Sachbearbeiterin bzw. Sachbearbeiter
+CHF 130
+c)
+Mitarbeiterin bzw. Mitarbeiter des Sekretariats
+CHF 80
+2.
+Angebrochene Vierteilstunden werden je zu einem Viertel
+der vorstehend aufgeführten Beträge verrechnet.
+3.
+Zuzüglich zu den genannten Gebühren wird auf Leistungen,
+die der Mehrwertsteuer unterliegen, ein entsprechender Zuschlag erhoben.
+4.
+Bezüglich Verzugszinsen und Mahngebühren gelten die Bestimmungen in § 14b der Verordnung zum Gesetz über die
+Verwaltungsgebühren.
+5.
+Für Kontrollen, bei welchen kein weiteres Handeln der
+kantonalen Behörden nötig ist und keine Massnahmen verfügt werden müssen, werden keine Gebühren erhoben.
 
 § 24.
 
@@ -1279,10 +1553,10 @@ Parkierungsgebühren
 
 1
 
-1. 8)
-2. 9)
-3. 10)
-4. 11)
+1. 46)
+2. 47)
+3. 48)
+4. 49)
 5.
 
 …
@@ -1296,6 +1570,24 @@ CHF 15
 b)
 ohne Transport
 CHF 10
+
+Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+29.10.2016)
+46)
+§ 24 Ziff. 1 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
+47)
+§ 24 Ziff. 2 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
+48)
+§ 24 Ziff. 3 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
+49)
+§ 24 Ziff. 4 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
+45)
+
+22
+
+Strassenverkehr: Verordnung
+
+952.200
 
 V. Straf- und Schlussbestimmungen
 § 25.
@@ -1318,26 +1610,10 @@ b)
 die Polizeilichen Vorschriften betreffend Hausierwagen vom
 16. November 1967.
 
-§ 24 Ziff. 1 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-§ 24 Ziff. 2 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-10)
-§ 24 Ziff. 3 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-11)
-§ 24 Ziff. 4 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-8)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 50)
 
-9)
-
-21
-
-952.200
-
-Strassenverkehr
-
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 12)
-
-12)
+50)
 
 Wirksam seit 26. 5. 2011.
 
-22
+23
