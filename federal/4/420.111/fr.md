@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/815"
 title: "Ordonnance du DEFR du 9 décembre 2013 relative à l'ordonnance sur l'encouragement de la recherche et de l'innovation (O-LERI-DEFR)"
 short: "O-LERI-DEFR"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-815-20140101-fr-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-815-20161101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ de la recherche et de l’innovation
 420.111
 
 (O-LERI-DEFR)
-du 9 décembre 2013 (Etat le 1er janvier 2014)
+du 9 décembre 2013 (Etat le 1er novembre 2016)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
-vu les art. 9, 19, 20, al. 3, 42, al. 3, et 52, al. 5, de l’ordonnance
-du 29 novembre 2013 sur l’encouragement de la recherche et de l’innovation
+vu les art. 9, 19, 20, al. 3, 42, al. 3, et 52, al. 5, de l’ordonnance du
+29 novembre 2013 sur l’encouragement de la recherche et de l’innovation
 (O-LERI)1,
 vu l’art. 8, al. 2, de l’ordonnance du 29 novembre 2013 relative aux mesures
 d’accompagnement pour la participation de la Suisse aux programmes-cadres de
@@ -61,7 +61,8 @@ RO 2013 4619
 1
 RS 420.11
 2
-RS 420.126
+[RO 2013 4639, 2014 465. RO 2014 2979 art. 18]. Actuellement «vu art. 17 al. 2 de l’O
+du 12 sept. 2014 relative aux mesures concernant la participation de la Suisse aux programmes-cadres de l’Union européenne pour la recherche et l'innovation» (RS 420.126).
 3
 www.sefri.admin.ch
 
@@ -93,7 +94,7 @@ pondération respective des différents problèmes à étudier, enveloppe budgé
 
 Art. 3
 
-Etude de faisabilité par le FNS et dossier de la mise au concours
+Etude de faisabilité par le FNS4
 
 1 Dans l’étude de faisabilité, le Fonds national suisse de la recherche scientifique
 
@@ -116,10 +117,7 @@ d.
 L’instrument des PNR se prête-t-il à l’étude du problème posé compte tenu
 du cadre budgétaire et temporel posé?
 
-2 Dans le dossier de la mise au concours, le FNS décline le mandat de recherche en
-
-question et les questionnements pouvant être traités dans une démarche scientifique
-dans les conditions posées à l’art. 5, al. 2, O-LERI.
+2 …5
 3 Si l’étude de faisabilité fait apparaître que la proposition de programme ne se prête
 
 pas à un PNR, le FNS en informe le SEFRI au moyen d’un rapport succinct sans
@@ -127,42 +125,50 @@ rédiger de dossier de mise au concours.
 4 Le SEFRI décide sur la base du rapport succinct s’il y a lieu d’abandonner la
 
 proposition de programme ou de la reprendre sous une autre forme.
-Art. 4
+Art. 46
 
-Examen du dossier de la mise au concours par les services
-de la Confédération et d’autres milieux
+Examen des projets de programme par les services de
+la Confédération et d’autres milieux
 
-1 Dans leur appréciation du dossier de la mise au concours, les services de la Confé-
+1 Lorsqu’ils examinent les projets de programme, les services de la Confédération
 
-dération représentés dans le comité de coordination de la recherche de
-l’administration fédérale tiennent compte notamment des plans directeurs de la
-recherche liée aux politiques sectorielles et évaluent la contribution que les programmes proposés peuvent apporter à l’accomplissement des tâches de la Confédération.
+représentés dans le comité de coordination de la recherche de l’administration fédérale tiennent compte notamment des plans directeurs de la recherche liée aux poli-
+
+4
+5
+6
 
 2
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le
+1er nov. 2016 (RO 2016 3567).
+Abrogé par le ch. I de l’O du DEFR du 11 oct. 2016, avec effet au 1er nov. 2016
+(RO 2016 3567).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le
+1er nov. 2016 (RO 2016 3567).
 
 O sur l’encouragement de la recherche et de l’innovation. O du DEFR
 
 420.111
 
+tiques sectorielles et évaluent la contribution que les programmes proposés peuvent
+apporter à l’accomplissement des tâches de la Confédération.
 2 Le SEFRI peut recueillir les avis des milieux socio-politiques intéressés, notam-
 
-ment des cantons, des organisations non gouvernementales et des associations. Le
-cercle des milieux consultés dépend du dossier de la mise au concours.
-Art. 5
+ment des cantons, des organisations non gouvernementales et des associations. La
+liste des services consultés dépend du projet de programme.
+Art. 57
 
-Echéances
+Délais
 
-1 Le FNS établit l’étude de faisabilité dans un délai indicatif de six mois.
-2 Il établit le dossier de la mise au concours dans un délai indicatif de six mois, pour
+1 Le FNS établit les études de faisabilité dans un délai de trois mois au plus.
+2 Une fois les études de faisabilité disponibles, le FNS élabore les projets de pro-
 
-autant que les résultats de l’étude de faisabilité soient positifs.
-3 Lorsque des études supplémentaires de grande ampleur doivent être conduites, le
+gramme dans un délai compris entre six et neuf mois. Le SEFRI fixe à chaque fois le
+délai précis en accord avec le FNS.
+3 Une fois la décision prise par le Conseil fédéral, le FNS soumet le dossier d’appel
 
-délai pour l’établissement du dossier de la mise au concours est de neuf mois au
-plus.
-4 Après la décision du Conseil fédéral, le FNS soumet au SEFRI le dossier de la
-
-mise au concours remanié en principe dans un délai de deux mois.
+d’offres à l’approbation du SEFRI dans un délai de quatre mois.
 Art. 6
 
 Evaluation de l’impact
@@ -171,8 +177,7 @@ Evaluation de l’impact
 
 la Confédération en tant que mandante, si les objectifs ont été atteints et les missions
 accomplies, comment le programme a été coordonné avec d’éventuelles autres
-actions d’encouragement à orientation similaire et comment les résultats sont
-concrétisés pour répondre aux attentes de la société et des pouvoirs politiques.
+actions d’encouragement à orientation similaire et comment les résultats sont concrétisés pour répondre aux attentes de la société et des pouvoirs politiques.
 2 Le SEFRI décide au cas par cas des programmes à évaluer et des aspects à considé-
 
 rer dans l’évaluation.
@@ -191,6 +196,9 @@ Mise au concours
 1 Lors de la mise au concours de nouveaux pôles de recherche nationaux (PRN), le
 
 FNS renseigne les milieux intéressés sur les points suivants:
+
+7
+
 a.
 
 les conditions générales et spécifiques fixées par la Confédération;
@@ -204,6 +212,15 @@ c.
 
 le déroulement, les échéances et l’attribution des compétences dans la procédure de sélection et de décision;
 
+Nouvelle teneur selon le ch. I de l’O du DEFR du 11 oct. 2016, en vigueur depuis le
+1er nov. 2016 (RO 2016 3567).
+
+3
+
+420.111
+
+Encouragement de la recherche et de l’innovation
+
 d.
 
 les exigences de forme et de fond posées à la présentation des esquisses et
@@ -213,11 +230,6 @@ soutien officielle des institutions hôtes;
 e.
 
 les critères de sélection.
-3
-
-420.111
-
-Encouragement de la recherche et de l’innovation
 
 2 Des mises au concours sont lancées périodiquement sur mandat du SEFRI.
 
@@ -280,7 +292,8 @@ l’insertion du centre de compétences dans les plans stratégiques de l’inst
 
 b.
 
-la répartition des tâches et la coordination dans le domaine des hautes écoles;
+la répartition des tâches et la coordination dans le domaine des hautes
+écoles;
 
 c.
 
@@ -292,16 +305,16 @@ d.
 la cohérence avec les objectifs de la politique de la Confédération en matière
 de recherche;
 
+O sur l’encouragement de la recherche et de l’innovation. O du DEFR
+
 e.
+
+420.111
 
 l’insertion dans les coopérations scientifiques internationales et dans les
 efforts de coopération internationale entrepris par la Suisse sur le plan institutionnel.
 
-O sur l’encouragement de la recherche et de l’innovation. O du DEFR
-
 Art. 9
-
-420.111
 
 Procédure au niveau des esquisses
 
@@ -347,6 +360,12 @@ notamment déterminer si le PRN a produit les effets structurants durables reche
 sur le plan national.
 3 Le SEFRI peut confier au CSSI des mandats liés à cette évaluation.
 
+5
+
+420.111
+
+Encouragement de la recherche et de l’innovation
+
 Chapitre 2
 Contributions aux établissements de recherche d’importance nationale
 Art. 12
@@ -357,13 +376,6 @@ Evaluation des requêtes et décision
 
 la troisième année d’une période FRI en vue d’un soutien alloué au cours de la
 période FRI suivante.
-
-5
-
-420.111
-
-Encouragement de la recherche et de l’innovation
-
 2 Le SEFRI consulte le CSSI dans l’évaluation des requêtes.
 3 Il fait une proposition au DEFR.
 4 Il notifie les décisions du DEFR aux requérants.
@@ -384,9 +396,9 @@ fédérale sont remplies.
 tion fédérale représente plus de 50 % des charges totales ou du financement de base
 de l’établissement, il réduit la contribution en conséquence. La réduction est opérée
 sur le versement de la dernière tranche.
-5 Si des éléments importants justifiant l’octroi de la contribution deviennent cadu-
+5 Si des éléments importants justifiant l’octroi de la contribution deviennent ca-
 
-ques, le DEFR peut surseoir ou mettre fin au soutien sur proposition du SEFRI en
+duques, le DEFR peut surseoir ou mettre fin au soutien sur proposition du SEFRI en
 cours de période FRI.
 Art. 14
 
@@ -400,6 +412,9 @@ nature sont exprimées en valeur monétaire.
 2 Les centres de compétences technologiques présentent dans un rapport à rendre au
 
 SEFRI:
+
+6
+
 a.
 
 les start-up qu’ils ont fondées ou à la fondation desquelles ils ont participé;
@@ -412,22 +427,19 @@ c.
 
 les éventuelles participations qu’ils ont dans les start-up visées à la let. a.
 
-Chapitre 3 Coopération internationale
-Section 1
-Compétence de conclure des traités et signer des déclarations
-d’intentions
-Art. 15
-1 Le SEFRI est autorisé à conclure des traités de portée mineure au sens de l’art. 7a,
-
-al. 2, de la loi sur 21 mars 1997 sur l’organisation du gouvernement et de
-
-6
-
 O sur l’encouragement de la recherche et de l’innovation. O du DEFR
 
 420.111
 
-l’administration4 relatifs à la coopération scientifique internationale dans le domaine
+Chapitre 3 Coopération internationale
+Section 1
+Compétence de conclure des traités et signer des
+déclarations d’intentions
+Art. 15
+1 Le SEFRI est autorisé à conclure des traités de portée mineure au sens de l’art. 7a,
+
+al. 2, de la loi sur 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration8 relatifs à la coopération scientifique internationale dans le domaine
 de la recherche et de l’innovation. Les dispositions de lois spéciales sont réservées.
 2 Dans l’exercice de la compétence qui lui est conférée à l’al. 1, le SEFRI est auto-
 
@@ -465,20 +477,11 @@ Abrogation d’autres actes
 
 1 L’ordonnance du 4 juillet 2001 régissant l’allocation de subsides à la coopération
 
-internationale en matière d’éducation et de science5 est abrogée.
+internationale en matière d’éducation et de science9 est abrogée.
 2 Les directives suivantes du DEFR sont abrogées:
 
-4
-5
-
-1.
-
-directives du 28 juin 2000 régissant la procédure de sélection des programmes nationaux de recherche et des pôles de recherche nationaux conformément à l’art. 6, al. 2, de la loi sur la recherche (directives programmes nationaux de recherche et pôles de recherche nationaux);
-
-2.
-
-directives du 16 mars 1987 concernant les subventions selon 1’art. 16, al. 3,
-let. b et c, de la loi sur la recherche (directives art. 16).
+8
+9
 
 RS 172.010
 [RO 2001 1818, 2004 4873]
@@ -486,9 +489,20 @@ RS 172.010
 7
 
 420.111
-Art. 18
 
 Encouragement de la recherche et de l’innovation
+
+1.
+
+directives du 28 juin 2000 régissant la procédure de sélection des programmes nationaux de recherche et des pôles de recherche nationaux conformément à l’art. 6, al. 2, de la loi sur la recherche (directives programmes
+nationaux de recherche et pôles de recherche nationaux);
+
+2.
+
+directives du 16 mars 1987 concernant les subventions selon 1’art. 16, al. 3,
+let. b et c, de la loi sur la recherche (directives art. 16).
+
+Art. 18
 
 Entrée en vigueur
 
