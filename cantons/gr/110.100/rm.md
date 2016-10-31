@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50699/rm"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50700/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Constituziun dal chantun Grischun
-dals 14-09-2003 (versiun dals 01-01-2016)
+dals 14-09-2003 (versiun dals 01-11-2016)
 
 Nus, il pievel dal chantun Grischun,
 conscients da nossa responsabladad avant Dieu sco er envers ils conumans e la
@@ -994,6 +994,13 @@ Il chantun ha la surveglianza da las auas publicas e privatas. El regla l'utilis
 l'aua sco er da la forza idraulica.
 2
 La suveranitad da las auas publicas appartegna a las vischnancas.
+Art. 83a *
+Participaziuns ad ovras electricas a charvun
+1
+Il chantun na sa participescha betg ad interpresas che fan investiziuns en ovras
+electricas a charvun. En il rom da sias pussaivladads giuridicas e politicas procura el
+che las interpresas cun participaziun dal chantun desistian da far investiziuns en
+ovras electricas a charvun.
 
 6.4. ECONOMIA
 Art. 84
@@ -1012,6 +1019,10 @@ famiglia.
 Els prendan mesiras per limitar tant sco pussaivel il dumber da regulaziuns e la
 chargia administrativa per interpresas, en spezial per las interpresas pitschnas e
 mesaunas (IPM). *
+
+19
+
+110.100
 Art. 85
 Regals e monopols
 1
@@ -1024,12 +1035,7 @@ il regal da chatscha;
 il regal da pestga.
 2
 Il regal da minieras è in dretg da regal da las vischnancas.
-
-19
-
-110.100
 3
-
 Ils dretgs da regals dattan il dretg exclusiv d'utilisaziun. Il chantun respectivamain
 las vischnancas pon profitar sezs da quests dretgs u als surdar a terzas persunas.
 4
@@ -1069,6 +1075,9 @@ Famiglia
 1
 Il chantun e las vischnancas creeschan bunas cundiziuns da basa per famiglias.
 
+20
+
+110.100
 6.6. FURMAZIUN, CULTURA E TEMP LIBER
 Art. 89
 Furmaziun
@@ -1080,12 +1089,7 @@ Il chantun e las vischnancas procuran ch'ils uffants e ch'ils giuvenils survegni
 instrucziun da scola elementara che correspunda a lur capacitads. Cun ina purschida
 da furmaziun adequata promovan els la reintegraziun en la societad d'uffants cun
 impediments.
-
-20
-
-110.100
 3
-
 Il chantun procura per l'instrucziun da scola media, per la scolaziun e per la
 furmaziun supplementara professiunala sco er per l'access a scolas spezialisadas
 superiuras ed a scolas autas. Per quest intent po el manar u sustegnair scolas. El fa
@@ -1124,6 +1128,9 @@ Mintga expensa premetta ina basa legala, in conclus da credit ed ina permissiun 
 pajament.
 4
 Ils custs han da purtar da princip las chaschunadras ed ils chaschunaders.
+21
+
+110.100
 Art. 94
 Cumpetenzas fiscalas
 1
@@ -1132,10 +1139,6 @@ fixadas tras la lescha.
 2
 Las cumpetenzas fiscalas da las baselgias chantunalas e dals cumins-baselgia sa
 drizzan tenor las disposiziuns concernent il stadi e concernent las baselgias.
-
-21
-
-110.100
 Art. 95
 Princips da l'imposiziun da taglia
 1
@@ -1177,6 +1180,10 @@ public.
 3
 Tras la lescha pon ulteriuras cuminanzas religiusas vegnir renconuschidas dal dretg
 public.
+
+22
+
+110.100
 Art. 99
 Autonomia
 1
@@ -1190,14 +1197,8 @@ Ils cumins-baselgia han il dretg da tscherner e da relaschar lur spirituals.
 4
 Il chantun ha la surveglianza suprema da l'utilisaziun legala dals meds finanzials e
 da l'observaziun da l'urden giuridic.
-
-22
-
-110.100
 5
-
 Tras la lescha po el incassar da persunas giuridicas ina taglia da cult.
-
 Art. 100
 Cuminanzas religiusas dal dretg privat
 1
@@ -1232,6 +1233,14 @@ Midadas da la constituziun chantunala dals 2 d'october 1892 che succedan tranter
 conclus dal cussegl grond davart la constituziun e l'entrada en vigur da quella,
 vegnan integradas dal cussegl grond en la nova constituziun chantunala. Il conclus
 correspundent n'è betg suttamess al referendum.
+
+1)
+
+vDG 1 e midadas tenor il register da la CUL
+
+23
+
+110.100
 Art. 103
 Valaivladad limitada dal dretg vertent
 1
@@ -1242,26 +1251,16 @@ La midada da quests decrets sa drizza tenor questa constituziun.
 3
 Fin che las disposiziuns legalas correspundentas entran en vigur, valan vinavant las
 suandantas disposiziuns da la constituziun per il chantun Grischun dals 2 d'october
-1892:2)
+1892:1)
 1.
 artitgel 27 alinea 1 e 2;
-1)
-2)
-
-vDG 1 e midadas tenor il register da la CUL
-Ils texts na vegnan betg citads en quest lieu, mabain pon vegnir consultads en la
-CUL 2003, p. 4002 s. (en tudestg).
-
-23
-
-110.100
 2.
 artitgel 39 alinea 4;
 3.
 artitgel 40 alinea 5 frasas 2 e 3 sco er alinea 6.
 4
 Fin il pli tard ils 31 da december 2008 vala vinavant l'artitgel 38 alinea 2 da la
-constituziun chantunala dal Grischun dals 2 d'october 1892. 1)
+constituziun chantunala dal Grischun dals 2 d'october 1892. 2)
 Art. 104
 Adattaziun da la legislaziun
 1
@@ -1291,7 +1290,21 @@ grischuns dal cussegl dals chantuns vegn prolungada fin ils 25 da november
 2
 Per novas elecziuns e per elecziuns cumplementaras valan las disposiziuns da
 questa constituziun.
+
+1)
+
+2)
+
+24
+
+Ils texts na vegnan betg citads en quest lieu, mabain pon vegnir consultads en la
+CUL 2003, p. 4002 s. (en tudestg).
+Il text na vegn betg cità en quest lieu, mabain po vegnir consultà en la CUL 2003, p. 4002
+(en tudestg).
+
+110.100
 3
+
 Commembras e commembers en uffizi cumplain d'ina autoritad giudiziala
 basegnan fin al decret da disposiziuns legalas respectivas la permissiun da la
 cumissiun da giustia dal cussegl grond per tut exercizi d'ina occupaziun accessorica.
@@ -1305,15 +1318,6 @@ giudiziala restan applitgablas.
 Per la procedura da dretg constituziunal vegnan applitgadas confurm al senn las
 prescripziuns davart la procedura davant la dretgira administrativa fin al decret da
 las disposiziuns legalas correspundentas.
-
-1)
-
-24
-
-Il text na vegn betg cità en quest lieu, mabain po vegnir consultà en la CUL 2003, p. 4002
-(en tudestg).
-
-110.100
 Art. 106
 Dretgs politics
 1
@@ -1352,13 +1356,17 @@ giurisdicziun civila e penala. Lur posiziun giuridica sa drizza tenor la lescha.
 A partir dal mument che la divisiun dal chantun en regiuns è entrada en vigur na
 dastgan vegnir delegadas pli naginas incumbensas als circuls ed a las corporaziuns
 regiunalas. *
+25
+
+110.100
 4
+
 La responsabladad dal stadi per ils circuls, per ils districts e per las corporaziuns
 regiunalas sco er lur surveglianza èn garantidas durant lur entira existenza en la
 dimensiun ch'era previsa en la constituziun dal chantun Grischun dals 18 da matg
 2003 / 14 da settember 2003. *
 
-25
+26
 
 110.100
 
@@ -1409,8 +1417,7 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
-
-26
+14-06-2015
 
 Entrada en vigur
 01-01-2004
@@ -1458,6 +1465,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-11-2016
 
 Element
 relasch
@@ -1505,6 +1513,7 @@ Art. 76 al. 2
 Art. 108 al. 2
 Art. 108 al. 3
 Art. 108 al. 4
+Art. 83a
 
 Modificaziun
 emprima versiun
@@ -1552,6 +1561,7 @@ midada
 integraziun
 integraziun
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-001
@@ -1587,6 +1597,9 @@ Publicaziun en la CUL
 2015-001
 2015-001
 2015-001
+2016-023
+
+27
 
 110.100
 
@@ -1632,11 +1645,14 @@ Art. 71 al. 3
 Art. 74 al. 1
 Art. 74 al. 2
 Art. 76 al. 2
+Art. 83a
 Art. 84 al. 4
 Art. 108 al. 1
 Art. 108 al. 2
 Art. 108 al. 3
 Art. 108 al. 4
+
+28
 
 Conclus
 14-09-2003
@@ -1679,6 +1695,7 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+14-06-2015
 29-01-2012
 23-09-2012
 13-01-2015
@@ -1726,6 +1743,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-11-2016
 29-01-2012
 01-03-2014
 01-01-2016
@@ -1778,6 +1796,7 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-001
@@ -1810,8 +1829,7 @@ Publicaziun en la CUL
 2015-001
 2015-001
 2015-001
+2016-023
 2015-001
 2015-001
 2015-001
-
-27

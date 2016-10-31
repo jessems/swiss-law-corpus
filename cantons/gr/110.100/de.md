@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50699/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Verfassung des Kantons Graubünden
-Vom 14. September 2003 (Stand 1. Januar 2016)
+Vom 14. September 2003 (Stand 1. November 2016)
 
 Wir, das Volk des Kantons Graubünden,
 im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
@@ -899,6 +899,12 @@ Der Kanton hat die Aufsicht über öffentliche und private Gewässer. Er regelt 
 Nutzung des Wassers sowie der Wasserkraft.
 2
 Die Hoheit über öffentliche Gewässer kommt den Gemeinden zu.
+Art. 83a *
+Beteiligungen an Kohlekraftwerken
+1
+Der Kanton beteiligt sich nicht an Unternehmen, welche Investitionen in Kohlekraftwerke tätigen. Im Rahmen seiner rechtlichen und politischen Möglichkeiten
+sorgt er dafür, dass Unternehmen mit Beteiligung des Kantons auf Investitionen in
+Kohlekraftwerke verzichten.
 
 6.4. WIRTSCHAFT
 Art. 84
@@ -926,7 +932,12 @@ das Jagdregal;
 das Fischereiregal.
 2
 Das Bergregal ist ein Regalrecht der Gemeinden.
+
+19
+
+110.100
 3
+
 Die Regalrechte geben das ausschliessliche Recht zur Nutzung. Der Kanton beziehungsweise die Gemeinde kann das Nutzungsrecht selbst wahrnehmen oder auf
 Dritte übertragen.
 4
@@ -934,9 +945,6 @@ Der Kanton kann durch Gesetz Monopole begründen und ausüben, wenn es das öffe
 5
 Bestehende Privatrechte bleiben vorbehalten.
 
-19
-
-110.100
 6.5. SOZIALES, GESUNDHEIT UND FAMILIE
 Art. 86
 Integration
@@ -970,14 +978,15 @@ Der Unterricht an den öffentlichen Schulen beruht auf einer christlich-humanist
 2
 Kanton und Gemeinden sorgen dafür, dass Kinder und Jugendliche einen ihren Fähigkeiten entsprechenden Grundschulunterricht erhalten. Sie fördern durch ein angemessenes Bildungsangebot die Eingliederung von Kindern mit Behinderungen in die
 Gesellschaft.
-3
-Der Kanton sorgt für den Mittelschulunterricht, die berufliche Aus- und Weiterbildung sowie den Zugang zu höheren Fachschulen und Hochschulen. Zu diesem
-Zweck kann er Schulen führen oder unterstützen. Er achtet auf ein dezentrales Mittel- und Berufsschulangebot und fördert höhere Fachschulen und Hochschulen im
-Kanton.
 
 20
 
 110.100
+3
+
+Der Kanton sorgt für den Mittelschulunterricht, die berufliche Aus- und Weiterbildung sowie den Zugang zu höheren Fachschulen und Hochschulen. Zu diesem
+Zweck kann er Schulen führen oder unterstützen. Er achtet auf ein dezentrales Mittel- und Berufsschulangebot und fördert höhere Fachschulen und Hochschulen im
+Kanton.
 Art. 90
 Kultur und Forschung
 1
@@ -1015,6 +1024,10 @@ Die Kompetenzen des Kantons und der Gemeinden zur Erhebung von Steuern werden du
 2
 Die Steuerkompetenzen der Landeskirchen und der Kirchgemeinden richten sich
 nach den Bestimmungen über Staat und Kirchen.
+
+21
+
+110.100
 Art. 95
 Grundsätze der Besteuerung
 1
@@ -1023,14 +1036,8 @@ Grundsätze der Allgemeinheit, der Gleichheit und der wirtschaftlichen Leistungs
 2
 Die Steuern sind so zu bemessen, dass die wirtschaftlich Schwachen geschont werden, der Leistungswille erhalten bleibt, die Selbstvorsorge gefördert wird und die
 Wettbewerbsfähigkeit gewahrt bleibt.
-
-21
-
-110.100
 3
-
 Die interkommunale Doppelbesteuerung ist untersagt.
-
 Art. 96
 Finanzausgleich
 1
@@ -1062,7 +1069,12 @@ Die Landeskirchen und ihre Kirchgemeinden regeln ihre Angelegenheiten im Rahmen 
 Sie sind berechtigt, von ihren Mitgliedern Steuern nach den für die Gemeinden geltenden Grundsätzen zu erheben.
 3
 Den Kirchgemeinden steht das Recht zu, ihre Geistlichen zu wählen und zu entlassen.
+
+22
+
+110.100
 4
+
 Der Kanton hat die Oberaufsicht über die rechtmässige Verwendung der finanziellen Mittel und die Einhaltung der Rechtsordnung.
 5
 Er kann durch Gesetz von juristischen Personen eine Kultussteuer erheben.
@@ -1071,9 +1083,6 @@ Religionsgemeinschaften des Privatrechts
 1
 Die übrigen Religionsgemeinschaften unterstehen dem Privatrecht.
 
-22
-
-110.100
 9. Änderung der Kantonsverfassung
 Art. 101
 Total- und Teilrevision
@@ -1104,9 +1113,18 @@ Erlasse, die von einer nicht mehr zuständigen Behörde oder in einem nicht mehr
 zulässigen Verfahren beschlossen worden sind, bleiben in Kraft.
 2
 Die Änderung dieser Erlasse richtet sich nach dieser Verfassung.
+
+1)
+
+aRB 1 und Änderungen gemäss Register zur AGS
+
+23
+
+110.100
 3
+
 Bis zum In-Kraft-Treten entsprechender gesetzlicher Bestimmungen gelten folgende Bestimmungen der Verfassung für den Kanton Graubünden vom 2. Oktober 1892
-weiter:2)
+weiter:1)
 1.
 Art. 27 Abs. 1 und 2
 2.
@@ -1115,21 +1133,7 @@ Art. 39 Abs. 4
 Art. 40 Abs. 5 Satz 2 und 3 sowie Abs. 6
 4
 Bis längstens 31. Dezember 2008 gilt Artikel 38 Absatz 2 der Verfassung für den
-Kanton Graubünden vom 2. Oktober 1892 weiter: 3)
-1)
-2)
-
-3)
-
-aRB 1 und Änderungen gemäss Register zur AGS
-Die Wortlaute werden vorliegend nicht wiedergegeben, sondern finden sich in
-AGS 2003 S. 4002 f.
-Der Wortlaut wird vorliegend nicht wiedergegeben, sondern findet sich in
-AGS 2003 S. 4003.
-
-23
-
-110.100
+Kanton Graubünden vom 2. Oktober 1892 weiter: 2)
 Art. 104
 Anpassung der Gesetzgebung
 1
@@ -1159,6 +1163,19 @@ das Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission kann eine 
 4
 Für das verfassungsgerichtliche Verfahren sind bis zum Erlass entsprechender gesetzlicher Bestimmungen die Vorschriften über das Verwaltungsgerichtsverfahren
 sinngemäss anwendbar.
+
+1)
+
+2)
+
+24
+
+Die Wortlaute werden vorliegend nicht wiedergegeben, sondern finden sich in
+AGS 2003 S. 4002 f.
+Der Wortlaut wird vorliegend nicht wiedergegeben, sondern findet sich in
+AGS 2003 S. 4003.
+
+110.100
 Art. 106
 Politische Rechte
 1
@@ -1175,11 +1192,7 @@ Art. 107
 Regionalverbände
 1
 Regionale Organisationen der interkommunalen Zusammenarbeit, die beim InKraft-Treten der neuen Verfassung noch keine Regionalverbände im Sinne der Verfassung sind, werden bis 31. Dezember 2006 wie Regionalverbände behandelt.
-24
-
-110.100
 2
-
 Dem Vorstand der Regionalverbände obliegt es, den zuständigen Organen und
 Gemeinden bis 31. Dezember 2004 Vorschläge für die künftige Ausgestaltung eines
 Regionalverbandes zu unterbreiten.
@@ -1250,6 +1263,7 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+14.06.2015
 
 26
 
@@ -1299,6 +1313,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2016
 
 Element
 Erlass
@@ -1346,6 +1361,7 @@ Art. 76 Abs. 2
 Art. 108 Abs. 2
 Art. 108 Abs. 3
 Art. 108 Abs. 4
+Art. 83a
 
 Änderung
 Erstfassung
@@ -1393,6 +1409,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-001
@@ -1428,6 +1445,7 @@ AGS Fundstelle
 2015-001
 2015-001
 2015-001
+2016-023
 
 110.100
 
@@ -1473,6 +1491,7 @@ Art. 71 Abs. 3
 Art. 74 Abs. 1
 Art. 74 Abs. 2
 Art. 76 Abs. 2
+Art. 83a
 Art. 84 Abs. 4
 Art. 108 Abs. 1
 Art. 108 Abs. 2
@@ -1520,6 +1539,7 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+14.06.2015
 29.01.2012
 23.09.2012
 13.01.2015
@@ -1567,6 +1587,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2016
 29.01.2012
 01.03.2014
 01.01.2016
@@ -1619,6 +1640,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-001
@@ -1651,6 +1673,7 @@ AGS Fundstelle
 2015-001
 2015-001
 2015-001
+2016-023
 2015-001
 2015-001
 2015-001
