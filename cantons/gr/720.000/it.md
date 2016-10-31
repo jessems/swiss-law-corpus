@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "it"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/43336/it"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/43342/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-del 8 giugno 1986 (stato 1 marzo 2016)
+del 8 giugno 1986 (stato 1 novembre 2016)
 
 accettata dal Popolo l'8 giugno 19861)
 
@@ -2678,6 +2678,9 @@ Gli atti fiscali non sono accessibili a terzi. Hanno diritto di prenderne vision
 3
 
 Col consenso del contribuente si possono fornire a terzi su richiesta scritta informa zioni dai registri delle imposte.
+4
+Le disposizioni della legge sul principio di trasparenza non trovano applicazione in
+ambito fiscale. *
 Art. 122a * 2. Assistenza fra le autorità fiscali
 1
 Le autorità fiscali rilasciano gratuitamente alle autorità fiscali della Confederazio ne, dei cantoni e dei comuni le informazioni necessarie e su richiesta accordano loro
@@ -6856,6 +6859,7 @@ Decisione
 15.02.2016
 15.02.2016
 15.02.2016
+19.04.2016
 
 94
 
@@ -6889,6 +6893,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2016
 
 Elemento
 Art. 122 cpv. 1
@@ -6920,6 +6925,7 @@ Art. 155 cpv. 4, a)
 Art. 165a cpv. 1, c)
 Art. 165a cpv. 1, g)
 Art. 165a cpv. 1, h)
+Art. 122 cpv. 4
 
 Cambiamento
 modifica
@@ -6949,6 +6955,7 @@ modifica
 modifica
 modifica
 modifica
+introduzione
 introduzione
 introduzione
 
@@ -6982,6 +6989,7 @@ Rimando AGS
 2016-003
 2016-003
 2016-003
+2016-019
 
 720.000
 
@@ -8691,6 +8699,7 @@ Art. 120
 Art. 121
 Art. 122 cpv. 1
 Art. 122 cpv. 2
+Art. 122 cpv. 4
 Art. 122a
 Art. 122a cpv. 1
 Art. 122b
@@ -8742,7 +8751,6 @@ Art. 137a
 Art. 138 cpv. 4
 Art. 139 cpv. 1
 Art. 139 cpv. 2
-Art. 139 cpv. 3
 
 Decisione
 17.10.2006
@@ -8759,6 +8767,7 @@ Decisione
 17.10.2006
 13.01.2015
 13.06.1999
+19.04.2016
 13.06.1999
 13.01.2015
 18.06.2004
@@ -8810,7 +8819,6 @@ Decisione
 13.06.1999
 31.08.2006
 31.08.2006
-31.08.2006
 
 Entrata in vigore
 01.01.2008
@@ -8827,6 +8835,7 @@ Entrata in vigore
 01.01.2008
 01.01.2016
 01.01.2001
+01.11.2016
 01.01.2001
 01.01.2016
 01.01.2005
@@ -8878,7 +8887,6 @@ Entrata in vigore
 01.01.2001
 01.01.2007
 01.01.2007
-01.01.2007
 
 Cambiamento
 revisione totale
@@ -8896,6 +8904,7 @@ abrogazione
 modifica
 modifica
 introduzione
+introduzione
 modifica
 introduzione
 introduzione
@@ -8946,17 +8955,16 @@ introduzione
 modifica
 modifica
 modifica
-abrogazione
 
 Rimando AGS
 2015-005
+2016-019
 2015-005
 2015-005
 2006, 3319
 2006, 3319
 2016-003
 2016-003
-2006, 3319
 2006, 3319
 2006, 3319
 2006, 3319
@@ -8965,6 +8973,7 @@ Rimando AGS
 
 720.000
 Elemento
+Art. 139 cpv. 3
 Art. 139 cpv. 4
 Art. 140 cpv. 1
 Art. 140 cpv. 2
@@ -9030,11 +9039,11 @@ Art. 165 cpv. 3
 Art. 165a
 Art. 165a cpv. 1, c)
 Art. 165a cpv. 1, d)
-Art. 165a cpv. 1, f)
 
 102
 
 Decisione
+31.08.2006
 31.08.2012
 31.08.2006
 31.08.2006
@@ -9100,9 +9109,9 @@ Decisione
 19.10.2010
 15.02.2016
 18.11.2014
-19.10.2010
 
 Entrata in vigore
+01.01.2007
 01.01.2013
 01.01.2007
 01.01.2007
@@ -9168,10 +9177,10 @@ Entrata in vigore
 01.01.2011
 01.01.2016
 01.01.2016
-01.01.2014
 
 Cambiamento
 abrogazione
+abrogazione
 modifica
 modifica
 revisione totale
@@ -9236,9 +9245,9 @@ introduzione
 introduzione
 modifica
 modifica
-introduzione
 
 Rimando AGS
+2006, 3319
 2006, 3319
 2006, 3319
 2006, 3319
@@ -9259,10 +9268,10 @@ Rimando AGS
 2006, 3319
 2016-003
 2014-031
--
 
 720.000
 Elemento
+Art. 165a cpv. 1, f)
 Art. 165a cpv. 1, g)
 Art. 165a cpv. 1, h)
 Art. 166
@@ -9328,9 +9337,9 @@ Art. 186
 Art. 186 cpv. 1
 Art. 186 cpv. 2
 Art. 186 cpv. 3
-Art. 186 cpv. 4
 
 Decisione
+19.10.2010
 15.02.2016
 15.02.2016
 17.10.2006
@@ -9396,9 +9405,9 @@ Decisione
 17.10.2006
 17.10.2006
 17.10.2006
-17.10.2006
 
 Entrata in vigore
+01.01.2014
 01.01.2016
 01.01.2016
 01.01.2008
@@ -9459,7 +9468,6 @@ Entrata in vigore
 01.01.2010
 01.01.2011
 01.01.2001
-01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
@@ -9469,6 +9477,7 @@ Entrata in vigore
 Cambiamento
 introduzione
 introduzione
+introduzione
 revisione totale
 modifica
 abrogazione
@@ -9530,7 +9539,6 @@ introduzione
 abrogazione
 modifica titolo
 modifica
-introduzione
 introduzione
 introduzione
 
@@ -9546,6 +9554,7 @@ Rimando AGS
 
 720.000
 Elemento
+Art. 186 cpv. 4
 Art. 187a
 Art. 187b
 Art. 187b cpv. 3
@@ -9579,6 +9588,7 @@ Art. 193 cpv. 5
 104
 
 Decisione
+17.10.2006
 10.03.1996
 13.06.1999
 18.10.2005
@@ -9610,6 +9620,7 @@ Decisione
 17.10.2006
 
 Entrata in vigore
+01.01.2008
 01.01.1997
 01.01.2001
 01.01.2006
@@ -9641,6 +9652,7 @@ Entrata in vigore
 01.01.2008
 
 Cambiamento
+introduzione
 introduzione
 introduzione
 introduzione

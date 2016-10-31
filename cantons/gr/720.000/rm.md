@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "rm"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/43336/rm"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/43342/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.000
 
 Lescha da taglia per il chantun Grischun
-dals 08-06-1986 (versiun dals 01-03-2016)
+dals 08-06-1986 (versiun dals 01-11-2016)
 
 acceptada dal pievel ils 8 da zercladur 19861)
 
@@ -3187,6 +3187,9 @@ domadus conjugals. *
 3
 En enclegientscha cun il pajataglia pon vegnir dadas a terzas persunas, sin ina
 dumonda en scrit, infurmaziuns a basa dals registers da taglia.
+4
+Las disposiziuns da la lescha davart il princip da transparenza n'èn betg
+applitgablas en chaussas fiscalas. *
 Art. 122a * 2. agid uffizial tranter las autoritads da taglia
 1
 Las autoritads da taglia dattan gratuitamain las infurmaziuns necessarias a las
@@ -7627,6 +7630,7 @@ Conclus
 15-02-2016
 15-02-2016
 15-02-2016
+19-04-2016
 
 Entrada en vigur
 01-01-2016
@@ -7658,6 +7662,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-11-2016
 
 Element
 Art. 122 al. 1
@@ -7689,6 +7694,7 @@ Art. 155 al. 4, a)
 Art. 165a al. 1, c)
 Art. 165a al. 1, g)
 Art. 165a al. 1, h)
+Art. 122 al. 4
 
 Modificaziun
 midada
@@ -7718,6 +7724,7 @@ midada
 midada
 midada
 midada
+integraziun
 integraziun
 integraziun
 
@@ -7751,6 +7758,7 @@ Publicaziun en la CUL
 2016-003
 2016-003
 2016-003
+2016-019
 
 97
 
@@ -9462,6 +9470,7 @@ Art. 120
 Art. 121
 Art. 122 al. 1
 Art. 122 al. 2
+Art. 122 al. 4
 Art. 122a
 Art. 122a al. 1
 Art. 122b
@@ -9513,7 +9522,6 @@ Art. 137a
 Art. 138 al. 4
 Art. 139 al. 1
 Art. 139 al. 2
-Art. 139 al. 3
 
 104
 
@@ -9532,6 +9540,7 @@ Conclus
 17-10-2006
 13-01-2015
 13-06-1999
+19-04-2016
 13-06-1999
 13-01-2015
 18-06-2004
@@ -9583,7 +9592,6 @@ Conclus
 13-06-1999
 31-08-2006
 31-08-2006
-31-08-2006
 
 Entrada en vigur
 01-01-2008
@@ -9600,6 +9608,7 @@ Entrada en vigur
 01-01-2008
 01-01-2016
 01-01-2001
+01-11-2016
 01-01-2001
 01-01-2016
 01-01-2005
@@ -9651,7 +9660,6 @@ Entrada en vigur
 01-01-2001
 01-01-2007
 01-01-2007
-01-01-2007
 
 Modificaziun
 revisiun totala
@@ -9669,6 +9677,7 @@ aboliziun
 midada
 midada
 integraziun
+integraziun
 midada
 integraziun
 integraziun
@@ -9719,23 +9728,23 @@ integraziun
 midada
 midada
 midada
-aboliziun
 
 Publicaziun en la CUL
 2015-005
+2016-019
 2015-005
 2015-005
 2006, 3319
 2006, 3319
 2016-003
 2016-003
-2006, 3319
 2006, 3319
 2006, 3319
 2006, 3319
 
 720.000
 Element
+Art. 139 al. 3
 Art. 139 al. 4
 Art. 140 al. 1
 Art. 140 al. 2
@@ -9801,9 +9810,9 @@ Art. 165 al. 3
 Art. 165a
 Art. 165a al. 1, c)
 Art. 165a al. 1, d)
-Art. 165a al. 1, f)
 
 Conclus
+31-08-2006
 31-08-2012
 31-08-2006
 31-08-2006
@@ -9869,9 +9878,9 @@ Conclus
 19-10-2010
 15-02-2016
 18-11-2014
-19-10-2010
 
 Entrada en vigur
+01-01-2007
 01-01-2013
 01-01-2007
 01-01-2007
@@ -9937,10 +9946,10 @@ Entrada en vigur
 01-01-2011
 01-01-2016
 01-01-2016
-01-01-2014
 
 Modificaziun
 aboliziun
+aboliziun
 midada
 midada
 revisiun totala
@@ -10005,9 +10014,9 @@ integraziun
 integraziun
 midada
 midada
-integraziun
 
 Publicaziun en la CUL
+2006, 3319
 2006, 3319
 2006, 3319
 2006, 3319
@@ -10028,12 +10037,12 @@ Publicaziun en la CUL
 2006, 3319
 2016-003
 2014-031
--
 
 105
 
 720.000
 Element
+Art. 165a al. 1, f)
 Art. 165a al. 1, g)
 Art. 165a al. 1, h)
 Art. 166
@@ -10099,11 +10108,11 @@ Art. 186
 Art. 186 al. 1
 Art. 186 al. 2
 Art. 186 al. 3
-Art. 186 al. 4
 
 106
 
 Conclus
+19-10-2010
 15-02-2016
 15-02-2016
 17-10-2006
@@ -10169,9 +10178,9 @@ Conclus
 17-10-2006
 17-10-2006
 17-10-2006
-17-10-2006
 
 Entrada en vigur
+01-01-2014
 01-01-2016
 01-01-2016
 01-01-2008
@@ -10232,7 +10241,6 @@ Entrada en vigur
 01-01-2010
 01-01-2011
 01-01-2001
-01-01-2008
 01-01-2008
 01-01-2008
 01-01-2008
@@ -10242,6 +10250,7 @@ Entrada en vigur
 Modificaziun
 integraziun
 integraziun
+integraziun
 revisiun totala
 midada
 aboliziun
@@ -10303,7 +10312,6 @@ integraziun
 aboliziun
 midada dal titel
 midada
-integraziun
 integraziun
 integraziun
 
@@ -10317,6 +10325,7 @@ Publicaziun en la CUL
 
 720.000
 Element
+Art. 186 al. 4
 Art. 187a
 Art. 187b
 Art. 187b al. 3
@@ -10348,6 +10357,7 @@ Art. 192
 Art. 193 al. 5
 
 Conclus
+17-10-2006
 10-03-1996
 13-06-1999
 18-10-2005
@@ -10379,6 +10389,7 @@ Conclus
 17-10-2006
 
 Entrada en vigur
+01-01-2008
 01-01-1997
 01-01-2001
 01-01-2006
@@ -10410,6 +10421,7 @@ Entrada en vigur
 01-01-2008
 
 Modificaziun
+integraziun
 integraziun
 integraziun
 integraziun
