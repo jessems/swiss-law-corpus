@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111.1"
 title: "Geschäftsordnung des Bernjurassischen Rats"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/134433/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/134437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24088"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 102.111.1
 
 Geschäftsordnung des Bernjurassischen Rats (GO BJR)
-vom 27.09.2006 (Stand 01.10.2015)
+vom 27.09.2006 (Stand 01.11.2016)
 
 Der Bernjurassische Rat,
 gestützt auf Artikel 10 und Artikel 12 Absatz 4 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1) sowie auf Artikel 1 der Verordnung vom 2. November 2005 über
@@ -105,13 +105,26 @@ leitet das Generalsekretariat des BJR;
 f
 informiert die Öffentlichkeit über die Tätigkeiten des BJR, sofern diese
 Aufgabe nicht dem Büro oder einem Ausschuss des BJR zukommt.
-2
-Die Vizepräsidentin oder der Vizepräsident nimmt die Stellvertretung der Präsidentin oder des Präsidenten wahr, das älteste Mitglied des BJR jene der Vizepräsidentin oder des Vizepräsidenten.
+1a
+Im Bereich der Kultur kann die Zeichnungsberechtigung gemäss Absatz 1
+Buchstabe d wie folgt delegiert werden: *
+a
+
+die rein administrative Korrespondenz wird durch die Vorsitzende oder
+den Vorsitzenden des Kulturausschusses und durch die Kulturbeauftragte
+oder den Kulturbeauftragten des BJR unterzeichnet, mit Kopie an das
+Büro sowie an die Generalsekretärin oder den Generalsekretär;
 
 3
 
 102.111.1
 
+b
+
+Beitragsbeschlüsse sowie andere Schreiben werden durch die Präsidentin oder den Präsidenten des BJR sowie durch die Kulturbeauftragte oder
+den Kulturbeauftragten des BJR unterzeichnet.
+2
+Die Vizepräsidentin oder der Vizepräsident nimmt die Stellvertretung der Präsidentin oder des Präsidenten wahr, das älteste Mitglied des BJR jene der Vizepräsidentin oder des Vizepräsidenten.
 Art. 6
 Büro
 1
@@ -150,6 +163,16 @@ Die Mitglieder des BJR unterstehen dem Amtsgeheimnis. Artikel 58 Absatz 1
 des Personalgesetzes (PG) vom 16. September 2004 1) und Artikel 39 des
 Grossratsgesetzes (GRG) vom 8. November 19882) gelten sinngemäss.
 
+1)
+2)
+
+BSG 153.01
+BSG 151.21
+
+102.111.1
+
+4
+
 1.5 Plenarsitzungen
 Art. 8
 Einberufung
@@ -158,26 +181,16 @@ Der BJR kommt in der Regel mindestens einmal pro Monat auf Einladung der
 Präsidentin oder des Präsidenten zu einer Plenarsitzung zusammen.
 2
 
-a
-1)
-2)
-
 Eine Einberufung ist ausserdem möglich
-auf Verlangen einer kantonalen Direktion oder der Staatskanzlei,
-BSG 153.01
-BSG 151.21
 
-102.111.1
-
-4
-
+a
 b
 
+auf Verlangen einer kantonalen Direktion oder der Staatskanzlei,
 auf Verlangen von mindestens fünf Mitgliedern.
+3
 Die Einladung wird mindestens fünf Tage vor dem Sitzungsdatum zusammen
 mit der Traktandenliste und den nötigen Unterlagen zugestellt. *
-3
-
 4
 
 Die Frist zur Einberufung einer Plenarsitzung kann in dringlichen Fällen, namentlich bei ausserordentlichen Plenarsitzungen, verkürzt werden.
@@ -215,17 +228,17 @@ Vertretungen der Verwaltung, Gäste
 Der BJR und das Büro können Vertreterinnen und Vertreter der Kantonsverwaltung an ihre Sitzungen einladen, namentlich, wenn Geschäfte behandelt
 werden, die die Gewährung von Beiträgen oder die Schulkoordination mit der
 Westschweiz und dem Kanton Jura betreffen.
+
+5
+
+102.111.1
+
 2
 
 Sie können auch andere Personen einladen, deren Fachmeinung zur Behandlung eines Geschäfts erforderlich ist.
 3
 
 Die Personen, die gemäss Absatz 1 und 2 an die Sitzungen eingeladen werden, haben beratende Stimme.
-
-5
-
-102.111.1
-
 Art. 12
 Beschlussfähigkeit, Abstimmungen
 1
@@ -274,15 +287,15 @@ Die Mitglieder und die oder der Vorsitzende der ständigen Ausschüsse werden du
 
 Die Zusammensetzung der ständigen Ausschüsse gilt für die Dauer einer Legislaturperiode. Vakanzen werden für die restliche Dauer der Legislaturperiode
 neu besetzt.
-Art. 14
-Ad-hoc-Ausschüsse
-1
-Der BJR kann zur Prüfung oder Vorbereitung bestimmter Geschäfte aus seiner Mitte Ad-hoc-Ausschüsse bilden.
 
 102.111.1
 
 6
 
+Art. 14
+Ad-hoc-Ausschüsse
+1
+Der BJR kann zur Prüfung oder Vorbereitung bestimmter Geschäfte aus seiner Mitte Ad-hoc-Ausschüsse bilden.
 2
 
 Die Mitglieder und die Vorsitzenden der Ad-hoc-Ausschüsse werden durch
@@ -514,6 +527,7 @@ Beschluss
 14.05.2014
 14.05.2014
 30.09.2015
+28.09.2016
 
 Inkrafttreten
 01.10.2006
@@ -533,6 +547,7 @@ Inkrafttreten
 01.06.2014
 01.06.2014
 01.10.2015
+01.11.2016
 
 Element
 Erlass
@@ -552,6 +567,7 @@ Art. 25 Abs. 2
 Art. 22 Abs. 1, a
 Art. 22 Abs. 1, b
 Art. 8 Abs. 3
+Art. 5 Abs. 1a
 
 Änderung
 Erstfassung
@@ -571,10 +587,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 16-021
--
+16-061
 
 102.111.1
 
@@ -584,6 +601,7 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 2 Abs. 1
+Art. 5 Abs. 1a
 Art. 6 Abs. 1, e
 Art. 6 Abs. 1, f
 Art. 8 Abs. 3
@@ -603,6 +621,7 @@ Art. 25 Abs. 2
 Beschluss
 27.09.2006
 28.03.2012
+28.09.2016
 28.03.2012
 28.03.2012
 30.09.2015
@@ -622,6 +641,7 @@ Beschluss
 Inkrafttreten
 01.10.2006
 01.06.2012
+01.11.2016
 01.06.2012
 01.06.2012
 01.10.2015
@@ -641,6 +661,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -659,4 +680,5 @@ geändert
 
 BAG-Fundstelle
 16-021
+16-061
 -
