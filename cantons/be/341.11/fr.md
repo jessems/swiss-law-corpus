@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/119163/fr"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/119168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'exécution des peines et mesures (OEPM)
-du 05.05.2004 (état au 01.08.2016)
+du 05.05.2004 (état au 01.11.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 91 de la loi du 25 juin 2003 sur l'exécution des peines et mesures
@@ -124,13 +124,19 @@ demandes
 Art. 11a *
 1
 La Section de l’application des peines et mesures (SAPEM) de l’OEJ et ses
-services assument toutes les tâches et compétences incombant à l’autorité de
-placement et d’exécution, sous réserve de l’alinéa 2. *
+services assument toutes les tâches et compétences incombant à l'autorité de
+placement et d'exécution, sous réserve des alinéas 2 et 3. *
 2
 
 La Section de la probation et des formes particulières d’exécution de peines
 (SPFP) de l'OEJ et ses services assument toutes les tâches et compétences
 incombant à l’autorité d’exécution pour l’exécution du travail d’intérêt général. *
+3
+
+Le Service des migrations (SEMI) de l'Office de la population et des
+migrations (OPM) met à exécution l'expulsion judiciaire prévue par les articles
+66a ss du Code pénal suisse du 21 décembre 1937 (CP) 1) et ordonne les
+mesures qui s'y rapportent. *
 
 3 Etablissements d'exécution
 3.1 Généralités
@@ -161,17 +167,20 @@ jugement, séparées des personnes en exécution de peine ou de mesure. *
 L'exécution des peines et mesures n'est possible dans les Etablissements de
 Thorberg, de Witzwil et de St-Jean que pour des hommes, et dans les
 Etablissements de Hindelbank que pour des femmes. *
+1)
+
+RS 311.0
+
+341.11
+
+4
+
 Art. 15
 Règlement
 1
 Chaque établissement d'exécution édicte un règlement contenant les
 prescriptions de détail utiles au déroulement de l'exécution et le soumet à
 l'approbation de la Direction de la police et des affaires militaires. *
-
-341.11
-
-4
-
 2
 
 La personne placée en détention est tenue de se conformer au règlement et
@@ -195,8 +204,7 @@ exécution en semi-détention.
 2. * Etablissements de Witzwil
 a * exécution en section ouverte ou fermée,
 b * peines assorties d'un traitement ambulatoire ordonné par le juge en
-vertu de l'article 63, alinéa 1 du Code pénal suisse du 21 décembre
-1937 (CP)1),
+vertu de l'article 63, alinéa 1 CP,
 c * phase de travail externe et de logement externe.
 3. Etablissements de Thorberg
 a
@@ -213,10 +221,6 @@ a * exécution en section ouverte ou fermée ou en section de sécurité,
 b * peines assorties d’un traitement ambulatoire ordonné par le juge en
 vertu de l’article 63, alinéa 1 CP,
 c * phase de travail externe et de logement externe.
-
-1)
-
-RS 311.0
 
 5
 
@@ -2004,8 +2008,8 @@ modifié
 modifié
 introduit
 modifié
-modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -2038,7 +2042,7 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
+modifié
 
 04-31
 09-124
@@ -2228,7 +2232,7 @@ Art. 116 al. 1
 Art. 138 al. 1
 Art. 139 al. 1, a
 
-modifié
+titre modifié
 modifié
 modifié
 titre modifié
@@ -2506,8 +2510,8 @@ abrogé
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 
 07-19
 07-19
@@ -3033,6 +3037,9 @@ Décision
 08.06.2016
 08.06.2016
 08.06.2016
+14.09.2016
+14.09.2016
+14.09.2016
 
 38
 Entrée en
@@ -3042,6 +3049,9 @@ vigueur
 01.08.2016
 01.08.2016
 01.08.2016
+01.11.2016
+01.11.2016
+01.11.2016
 
 Elément
 
@@ -3054,18 +3064,27 @@ Art. 143 al. 2
 Art. 147 al. 1
 Art. 149 al. 1
 Art. 149a al. 5
+Art. 11a al. 1
+Art. 11a al. 3
+Art. 16 al. 1, 2., b
 
 modifié
 modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
 
 16-042
 16-042
 16-042
 16-042
 16-042
+16-060
+16-060
+16-060
 
 39
 
@@ -3107,7 +3126,9 @@ Art. 11 al. 1
 Titre 2a
 Art. 11a
 Art. 11a al. 1
+Art. 11a al. 1
 Art. 11a al. 2
+Art. 11a al. 3
 Art. 12
 Art. 12 al. 1
 Art. 12 al. 2
@@ -3115,8 +3136,6 @@ Art. 13
 Art. 13 al. 1
 Art. 14 al. 1
 Art. 14 al. 2
-Art. 15 al. 1
-Art. 16 al. 1, 2.
 
 05.05.2004
 14.10.2009
@@ -3149,15 +3168,15 @@ Art. 16 al. 1, 2.
 14.10.2009
 14.10.2009
 08.06.2016
+14.09.2016
 08.06.2016
+14.09.2016
 13.12.2006
 13.12.2006
 13.12.2006
 13.12.2006
 13.12.2006
 14.10.2009
-14.10.2009
-13.12.2006
 14.10.2009
 
 Entrée en
@@ -3193,15 +3212,15 @@ vigueur
 01.01.2010
 01.01.2010
 01.08.2016
+01.11.2016
 01.08.2016
+01.11.2016
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2010
-01.01.2010
-01.01.2007
 01.01.2010
 
 Modification
@@ -3218,8 +3237,8 @@ modifié
 abrogé
 titre modifié
 modifié
-modifié
 titre modifié
+modifié
 modifié
 modifié
 abrogé
@@ -3240,12 +3259,12 @@ introduit
 introduit
 modifié
 modifié
+modifié
+introduit
 titre modifié
 modifié
 modifié
 titre modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -3281,15 +3300,15 @@ modifié
 09-124
 09-124
 16-042
+16-060
 16-042
+16-060
 07-19
 07-19
 07-19
 07-19
 07-19
 09-124
-09-124
-07-19
 09-124
 
 341.11
@@ -3300,7 +3319,10 @@ Elément
 
 Décision
 
+Art. 15 al. 1
+Art. 16 al. 1, 2.
 Art. 16 al. 1, 2., a
+Art. 16 al. 1, 2., b
 Art. 16 al. 1, 2., b
 Art. 16 al. 1, 2., c
 Art. 16 al. 1, 3., b
@@ -3341,12 +3363,12 @@ Art. 34 al. 1, n
 Art. 34 al. 1, o
 Art. 35
 Art. 35 al. 1
-Art. 36 al. 1
-Art. 36 al. 1
-Art. 36 al. 2
 
 13.12.2006
+14.10.2009
 13.12.2006
+13.12.2006
+14.09.2016
 13.12.2006
 13.12.2006
 14.10.2009
@@ -3386,14 +3408,14 @@ Art. 36 al. 2
 13.12.2006
 14.10.2009
 08.06.2016
-14.10.2009
-08.06.2016
-14.10.2009
 
 Entrée en
 vigueur
 01.01.2007
+01.01.2010
 01.01.2007
+01.01.2007
+01.11.2016
 01.01.2007
 01.01.2007
 01.01.2010
@@ -3433,9 +3455,6 @@ vigueur
 01.01.2007
 01.01.2010
 01.08.2016
-01.01.2010
-01.08.2016
-01.01.2011
 
 Modification
 
@@ -3444,6 +3463,9 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -3482,12 +3504,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
 
 07-19
+09-124
 07-19
+07-19
+16-060
 07-19
 07-19
 09-124
@@ -3527,9 +3549,6 @@ introduit
 07-19
 09-124
 16-042
-09-124
-16-042
-09-124
 
 41
 
@@ -3539,6 +3558,9 @@ Elément
 
 Décision
 
+Art. 36 al. 1
+Art. 36 al. 1
+Art. 36 al. 2
 Art. 36 al. 2
 Art. 36 al. 3
 Art. 37 al. 2
@@ -3580,21 +3602,21 @@ Art. 83 al. 1, c
 Art. 83 al. 1, c
 Art. 84
 Art. 85
-Art. 85
-Art. 85
-Art. 85a
 
-08.06.2016
-08.06.2016
 14.10.2009
 08.06.2016
 14.10.2009
-14.10.2009
+08.06.2016
 08.06.2016
 14.10.2009
 08.06.2016
 14.10.2009
 14.10.2009
+08.06.2016
+14.10.2009
+08.06.2016
+14.10.2009
+14.10.2009
 14.10.2009
 08.06.2016
 14.10.2009
@@ -3624,13 +3646,13 @@ Art. 85a
 13.12.2006
 14.10.2009
 13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
 13.12.2006
 
 Entrée en
 vigueur
+01.01.2010
+01.08.2016
+01.01.2011
 01.08.2016
 01.08.2016
 01.01.2010
@@ -3671,9 +3693,6 @@ vigueur
 01.01.2007
 01.01.2010
 01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
 01.01.2007
 
 Modification
@@ -3682,60 +3701,63 @@ Référence ROB
 
 modifié
 modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
-modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
 
-16-042
-16-042
 09-124
 16-042
 09-124
-09-124
+16-042
 16-042
 09-124
 16-042
 09-124
 09-124
+16-042
+09-124
+16-042
+09-124
+09-124
 09-124
 16-042
 09-124
@@ -3765,9 +3787,6 @@ introduit
 07-19
 09-124
 07-19
-07-19
-07-19
-09-124
 07-19
 
 341.11
@@ -3778,6 +3797,9 @@ Elément
 
 Décision
 
+Art. 85
+Art. 85
+Art. 85a
 Art. 85a al. 1
 Art. 85a al. 2
 Art. 85a al. 3
@@ -3819,10 +3841,10 @@ Art. 104 al. 1
 Art. 107 al. 1
 Art. 108 al. 1
 Art. 109 al. 1
-Art. 110 al. 1
-Art. 113 al. 1
-Art. 113 al. 2
 
+13.12.2006
+14.10.2009
+13.12.2006
 14.10.2009
 14.10.2009
 14.10.2009
@@ -3863,13 +3885,13 @@ Art. 113 al. 2
 14.10.2009
 08.06.2016
 08.06.2016
-08.06.2016
-08.06.2016
-24.10.2012
 08.06.2016
 
 Entrée en
 vigueur
+01.01.2007
+01.01.2010
+01.01.2007
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3911,14 +3933,14 @@ vigueur
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
-01.01.2013
-01.08.2016
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+introduit
 modifié
 modifié
 abrogé
@@ -3956,14 +3978,14 @@ abrogé
 abrogé
 abrogé
 abrogé
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 
+07-19
+09-124
+07-19
 09-124
 09-124
 09-124
@@ -4004,9 +4026,6 @@ modifié
 09-124
 16-042
 16-042
-16-042
-16-042
-12-97
 16-042
 
 43
@@ -4017,6 +4036,9 @@ Elément
 
 Décision
 
+Art. 110 al. 1
+Art. 113 al. 1
+Art. 113 al. 2
 Art. 114 al. 1
 Titre 12
 Art. 115
@@ -4058,10 +4080,10 @@ Art. 147
 Art. 147 al. 1
 Art. 147 al. 1
 Art. 147 al. 1
-Art. 148
-Art. 148 al. 1
-Art. 149 al. 1
 
+08.06.2016
+24.10.2012
+08.06.2016
 14.10.2009
 14.10.2009
 14.10.2009
@@ -4102,13 +4124,13 @@ Art. 149 al. 1
 13.12.2006
 13.12.2006
 14.10.2009
-08.06.2016
-13.12.2006
-13.12.2006
 08.06.2016
 
 Entrée en
 vigueur
+01.08.2016
+01.01.2013
+01.08.2016
 01.01.2010
 01.01.2010
 01.01.2010
@@ -4150,15 +4172,15 @@ vigueur
 01.01.2007
 01.01.2010
 01.08.2016
-01.01.2007
-01.01.2007
-01.08.2016
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 abrogé
@@ -4197,12 +4219,12 @@ modifié
 titre modifié
 titre modifié
 modifié
-modifié
-modifié
-titre modifié
 modifié
 modifié
 
+16-042
+12-97
+16-042
 09-124
 09-124
 09-124
@@ -4243,9 +4265,6 @@ modifié
 07-19
 07-19
 09-124
-16-042
-07-19
-07-19
 16-042
 
 341.11
@@ -4256,12 +4275,18 @@ Elément
 
 Décision
 
+Art. 148
+Art. 148 al. 1
+Art. 149 al. 1
 Art. 149a
 Art. 149a al. 5
 Titre T1
 Titre T1
 Titre T1
 
+13.12.2006
+13.12.2006
+08.06.2016
 04.11.2015
 08.06.2016
 13.12.2006
@@ -4270,6 +4295,9 @@ Titre T1
 
 Entrée en
 vigueur
+01.01.2007
+01.01.2007
+01.08.2016
 01.01.2016
 01.08.2016
 01.01.2007
@@ -4280,12 +4308,18 @@ Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
 introduit
 modifié
 introduit
 abrogé
 modifié
 
+07-19
+07-19
+16-042
 15-92
 16-042
 07-19
