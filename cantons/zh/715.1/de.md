@@ -3,18 +3,19 @@ jurisdiction: "ZH"
 number: "715.1"
 title: "Verordnung über den Vollzug der Chemikaliengesetzgebung"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/131756/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/131759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23446"
 format: "pdf"
 ---
 
-Verordnung über den Vollzug der Chemikaliengesetzgebung
+V über den Vollzug der Chemikaliengesetzgebung (VVChem)
 
 715.1
 
 Verordnung
 über den Vollzug der Chemikaliengesetzgebung
+(VVChem)17
 (vom 6. Juni 2007)1
 Der Regierungsrat,
 gestützt auf Art. 32 des Chemikaliengesetzes vom 15. Dezember 2000
@@ -36,34 +37,37 @@ Vollzug des Umweltschutzrechts zuständig. Vorbehalten bleiben Regelungen über 
 der umweltgerechten Verwendung von Chemikalien.16
 3 Die Zuständigkeiten für die besonderen kantonalen Aufgaben
 gemäss den Anhängen der ChemRRV12 sind im Anhang dieser Verordnung aufgeführt.
-§ 3. 1 Das Kantonale Laboratorium16 Zürich ist die kantonale Fach- b. Fachstelle für
-stelle für Chemikalien. Die Fachstelle ist Ansprechstelle für die Bun- Chemikalien
-desbehörden und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung (Art. 31 und 32 ChemG7).
-2 Die Betriebe melden der Fachstelle die Chemikalien-Ansprechperson gemäss Art. 25 Abs. 2 ChemG7.
+§ 3. 1 Das Kantonale Labor ist die kantonale Fachstelle für Che- b. Fachstelle für
+mikalien. Die Fachstelle ist Ansprechstelle für die Bundesbehörden Chemikalien
+und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung (Art. 31 und 32 ChemG7).17
 
-1. 1. 12 - 75
+1. 1. 17 - 95
 
 1
 
 715.1
 
-Verordnung über den Vollzug der Chemikaliengesetzgebung
+V über den Vollzug der Chemikaliengesetzgebung (VVChem)
+
+2 Die Betriebe melden der Fachstelle die Chemikalien-Ansprechperson gemäss Art. 25 Abs. 2 ChemG7.
 
 c. Kantonales
-Laboratorium
+Labor
 
-§ 4. Das Kantonale Laboratorium16
+§ 4.17 Das Kantonale Labor
 a. kontrolliert den Markt und führt die daraus erforderlichen Massnahmen durch:
-1. bei Stoffen, Zubereitungen und Gegenständen im Geltungsbereich der Chemikalienverordnung vom 18. Mai 2005 (Art. 100,
-101 und 102 ChemV)8, der Biozidprodukteverordnung vom
-18. Mai 2005 (Art. 58 und 59 VBP)9 und der Anhänge der
-ChemRRV (Art. 18 und 19 ChemRRV)12, soweit keine andere
-Zuständigkeit festgelegt ist,
+1. bei Stoffen, Zubereitungen und Gegenständen im Geltungsbereich der Chemikalienverordnung vom 18. Mai 2005 (Art. 87,
+88 und 89 ChemV)8, der Biozidprodukteverordnung vom 18. Mai
+2005 (Art. 58 und 59 VBP)9 und der Anhänge der ChemRRV
+(Art. 18 und 19 ChemRRV)12, soweit keine andere Zuständigkeit festgelegt ist,
 2. nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010
-(Art. 64 PSMV)14,
+(Art. 80 PSMV)14,
 3. bei Handelsdüngern nach der Dünger-Verordnung vom 10. Januar 2001 (Art. 29 DüV)15,
+4. aufgrund von Meldungen über irrtümliches Inverkehrbringen
+von Chemikalien der Gruppen 1 oder 2 gemäss Art. 61 ChemV
+(Art. 67 ChemV8, Art. 45 VBP9, Art. 65 PSMV14).
 b. überwacht die Einhaltung der Vorschriften über den Umgang mit
-Chemikalien (Art. 103 ChemV8, Art. 58 VBP9, Art. 64 PSMV14):
+Chemikalien (Art. 90 ChemV8, Art. 58 VBP9, Art. 80 PSMV14):
 1. bei der Abgabe,
 2. hinsichtlich des Schutzes der Öffentlichkeit,
 3. bezüglich der Verwendungsverbote und -beschränkungen für
@@ -81,31 +85,29 @@ den Bereichen:
 – bei der Schädlingsbekämpfung mit Begasungsmitteln,
 – bei der Desinfektion von Badewasser in Gemeinschaftsbädern.
 
-d. AWEL und
-ALN
-
-§ 5.16 1 Das Amt für Abfall, Wasser, Energie und Luft (AWEL)
-und das Amt für Landschaft und Natur (ALN)
-a. überwachen und fördern den umweltgerechten Umgang und das
-umweltgerechte Verhalten (Art. 103 ChemV8),
-b. überwachen die vorschriftsgemässe Anwendung, die Anwendungsbeschränkungen und die Verwendungsverbote von Pflanzenschutzmitteln (Art. 80 PSMV14).
 2
 
-Verordnung über den Vollzug der Chemikaliengesetzgebung
+V über den Vollzug der Chemikaliengesetzgebung (VVChem)
 
 715.1
 
-2
-
-Das AWEL
+§ 5.16 1 Das Amt für Abfall, Wasser, Energie und Luft (AWEL) d. AWEL und
+ALN
+und das Amt für Landschaft und Natur (ALN)
+17
+a. überwachen und fördern den umweltgerechten Umgang und das
+umweltgerechte Verhalten (Art. 90 ChemV8),
+b. überwachen die vorschriftsgemässe Anwendung, die Anwendungsbeschränkungen und die Verwendungsverbote von Pflanzenschutzmitteln (Art. 80 PSMV14).
+2 Das AWEL
 a. kontrolliert die Rücknahme- und Rückgabeverpflichtungen, mit
 Ausnahme der Marktkontrolle (Art. 22 ChemG7, Art. 44 VBP9,
 Art. 70 PSMV14),
-b. bezeichnet eine Stelle, die in Notfällen mit drohender Gefahr für
-die Umwelt Zugriff auf das Produkteregister des Bundes hat (Art. 87
-ChemV8),
+b.17 bezeichnet eine Stelle, die in Notfällen mit drohender Gefahr für
+die Umwelt Zugriff auf das Produkteregister des Bundes hat
+(Art. 75 ChemV8),
+17
 c. informiert die Anmeldestelle über Ergebnisse von Erhebungen und
-Abklärungen zur Qualität der Innenraumluft (Art. 87 ChemV8),
+Abklärungen zur Qualität der Innenraumluft (Art. 75 ChemV8),
 d. vollzieht die Bestimmungen über Fachbewilligungen für die Verwendung von Kältemitteln (Art. 7–11 ChemRRV12).
 3 Das ALN
 a. nimmt die Aufgaben im Zusammenhang mit den Anwendungsbewilligungen für Pflanzenschutzmittel und Dünger wahr (Art. 4
@@ -115,29 +117,31 @@ mit unerlaubten Wirkstoffrückständen (Art. 33 PSMV14),
 c. unterhält die Stellen für die Fachberatungen für Dünger und Pflanzenschutzmittel und vollzieht die Bestimmungen über die Fachberatung (Art. 20 ChemRRV12),
 d. vollzieht die Bestimmungen über Fachbewilligungen für die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im
 Wald (Art. 7–11 ChemRRV12).
-§ 6.16 Das Amt für Wirtschaft und Arbeit vollzieht die Massnah- e. Amt für
-men in Betrieben und Bildungsstätten zum Schutz der Beschäftigten Wirtschaft
-(Art. 25 Abs. 1 ChemG7, Art. 56, 70 Abs. 2, 72, 77 ChemV8, Art. 58 und Arbeit
-Abs. 2 Bst. e und f VBP9, Art. 59 Abs. 3, 61 und 63 PSMV14).
-§ 7.16 Die Kantonspolizei nimmt Meldungen über Diebstahl, Ver- f. Kantonslust und irrtümliche Abgabe von sehr giftigen, giftigen, ätzenden oder polizei
-explosionsgefährlichen Chemikalien entgegen und leitet diese weiter
-(Art. 82 ChemV8, Art. 45 VBP9, Art. 65 PSMV14).
-§ 8. 1 Die Vollzugshandlungen sind gebührenpflichtig. Die Höhe Gebühren
-der Gebühr richtet sich nach der Gebührenordnung für die Verwaltungsbehörden3.
-2 Nicht gebührenpflichtig sind:
-a. Kontrollen und Untersuchungen, die zu keinen Beanstandungen
-führen,
-b. Auskünfte und Beratungen, die unter den allgemeinen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind.
-1. 1. 12 - 75
+§ 6.17 Das Amt für Wirtschaft und Arbeit (AWA) vollzieht die e. AWA
+Massnahmen in Betrieben und Bildungsstätten zum Schutz der Beschäftigten (Art. 25 Abs. 1 ChemG7, Art. 23, 55 Abs. 2, 57, 62 ChemV8,
+Art. 58 Abs. 2 Bst. d und e VBP9, Art. 59 Abs. 3, 61 und 63 PSMV14).
+§ 7.17 Die Kantonspolizei nimmt Meldungen über Diebstahl und f. KantonsVerlust von Chemikalien entgegen, die nach Art. 61 Abs. 1 ChemV8 der polizei
+Gruppe 1 angehören, und leitet die Meldungen weiter (Art. 67 ChemV8,
+Art. 45 VBP9, Art. 65 PSMV14).
+
+1. 1. 17 - 95
 
 3
 
 715.1
 
-Verordnung über den Vollzug der Chemikaliengesetzgebung
+V über den Vollzug der Chemikaliengesetzgebung (VVChem)
 
-3 Für Kontrollen und Untersuchungen des Kantonalen Laboratoriums16 Zürich finden die Tarife der Verfügung über die Gebühren des
-Kantonalen Laboratoriums5 analog Anwendung.
+Gebühren
+
+§ 8. 1 Die Vollzugshandlungen sind gebührenpflichtig. Die Höhe
+der Gebühr richtet sich nach der Gebührenordnung für die Verwaltungsbehörden3.
+2 Nicht gebührenpflichtig sind:
+a. Kontrollen und Untersuchungen, die zu keinen Beanstandungen
+führen,
+b. Auskünfte und Beratungen, die unter den allgemeinen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind.
+3 Für Kontrollen und Untersuchungen des Kantonalen Labors finden die Tarife der Verfügung über die Gebühren des Kantonalen
+Labors analog Anwendung.17
 4 Die Gebührenordnung zum Vollzug des Umweltrechts4, das Reglement der Volkswirtschaftsdirektion vom 1. September 1992 betreffend Gebührentarif für Arbeitsinspektion und Umweltschutz in Industrie und Gewerbe sowie Art. 29 Abs. 4 und 5 DüV15 bleiben vorbehalten.
 
 Datenaustausch
@@ -163,8 +167,18 @@ LS 552.5.
 4 LS 710.2.
 5 LS 817.11.
 6 LS 861.
-7 SR 813.1.
-8 SR 813.11.
+2
+
+4
+
+V über den Vollzug der Chemikaliengesetzgebung (VVChem)
+
+715.1
+
+7
+
+SR 813.1.
+SR 813.11.
 9 SR 813.12.
 10 SR 814.01.
 11 SR 814.20.
@@ -174,27 +188,32 @@ LS 552.5.
 15 SR 916.171.
 16 Fassung gemäss RRB vom 24. August 2011 (OS 66, 619; ABl 2011, 2320). In
 Kraft seit 1. November 2011.
-2
+17 Fassung gemäss RRB vom 13. Juli 2016 (OS 71, 429; ABl 2016-07-22). In Kraft
+seit 1. November 2016.
+8
 
-4
+1. 1. 17 - 95
 
-Verordnung über den Vollzug der Chemikaliengesetzgebung
+5
 
 715.1
 
-Anhang16
+V über den Vollzug der Chemikaliengesetzgebung (VVChem)
+
+Anhang17
 Zuständigkeiten für die speziellen kantonalen Aufgaben gemäss den
 Anhängen der ChemRRV12
-1. Gesundheitsdirektion
+1. Kantonales Labor
 Kontrolle der Information über Batterien und Akkumulatoren an
 Verkaufsstellen (Anhang 2.15 ChemRRV12).
-2. Amt für Abfall, Wasser, Energie und Luft (AWEL) sowie Amt für
-Landschaft und Natur (ALN)
+2. AWEL, ALN und AWA
 2.1 Lösungsmittel (Anhang 2.3 ChemRRV12):
 a. Kontrolle der Verwendung in Anlagen zur Oberflächenbehandlung (AWEL),
 b. Kontrolle der Einhaltung des Vermischungsverbotes mit chlorierten Mitteln (AWEL),
 c. Kontrolle der Rücknahmepflicht von halogenierten Lösungsmitteln (AWEL),
-d. Festlegung von Verwertungspflichten (AWEL).
+d. Festlegung von Verwertungspflichten (AWEL),
+e. Kontrolle der Verwendung dichlormethanhaltiger Abbeizer
+(AWEL und AWA je im Rahmen ihrer anderweitigen Zuständigkeiten).
 2.2 Biozidprodukte (Anhang 2.4 ChemRRV12):
 a. Kontrolle der Verwendung von Holzschutzmitteln und Lagerung
 von behandeltem Holz in Grundwasser-Schutzzonen (AWEL),
@@ -210,14 +229,11 @@ a. Kontrolle der Anforderungen an Kompost, Gärgut, Presswasser (AWEL),
 b. Überwachung von Kompostierungs- und Vergärungsanlagen
 (AWEL),
 c. Durchführung der Bestimmungen über Klärschlamm (AWEL),
+6
 
-1. 1. 12 - 75
-
-5
+V über den Vollzug der Chemikaliengesetzgebung (VVChem)
 
 715.1
-
-Verordnung über den Vollzug der Chemikaliengesetzgebung
 
 d. Ausnahmebewilligungen für die Verwendung von Düngern in
 Schutzzonen (AWEL),
@@ -225,14 +241,13 @@ e. Ausnahmebewilligungen für die Verwendung von Düngern im
 Wald (ALN).
 2.5 Auftaumittel (Anhang 2.7 ChemRRV12):
 Festlegung der Verwendung von Auftaumitteln im öffentlichen Bereich (AWEL).
-2.6 Kältemittel (Anhang 2.10 ChemRRV12):
-a. Kontrolle der Entsorgungsbetriebe (AWEL),
-b. Erteilung von Bewilligungen für Anlagen mit stabilen Kältemitteln (AWEL),
-c. Überwachung der Vorschriften über Dichtigkeitskontrolle,
-Meldepflichten und Wartungsheft (AWEL).
-2.7 Brennstoffzusätze (Anhang 2.13 ChemRRV12):
-Kontrolle der Zusätze (AWEL).
-2.8 Batterien und Akkumulatoren (Anhang 2.15 ChemRRV12):
+2.6 Brennstoffzusätze (Anhang 2.13 ChemRRV):
+Kontrolle der Beigabe von Brennstoffzusätzen (AWEL).
+2.7 Batterien und Akkumulatoren (Anhang 2.15 ChemRRV12):
 Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktkontrolle (AWEL).
+2.8 Octylphenol und Nonylphenol und deren Ethoxylate:
+Überwachung der Verwendung in geschlossenen Systemen (AWEL).
 
-6
+1. 1. 17 - 95
+
+7
