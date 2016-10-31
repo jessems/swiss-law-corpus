@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)"
 short: "OPD"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20160101-fr-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20161101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les paiements directs versés dans l’agriculture
 910.13
 
 (Ordonnance sur les paiements directs, OPD)
-du 23 octobre 2013 (Etat le 1er janvier 2016)
+du 23 octobre 2013 (Etat le 1er novembre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 70, al. 3, 70a, al. 3 à 5, 70b, al. 3, 71, al. 2, 72, al. 2, 73, al. 2, 75, al. 2, 76,
@@ -404,6 +404,7 @@ Exploitation conforme aux prescriptions des objets inscrits dans les
 inventaires d’importance nationale
 
 1 Les dispositions de l’art. 18a de la loi fédérale du 1er juillet 1966 sur la protection
+
 de la nature et du paysage (LPN)15 concernant l’exploitation de bas-marais, des sites
 de reproduction des batraciens, des prairies et des pâturages secs, qui sont des biotopes d’importance nationale doivent être respectées, pour autant que ces surfaces
 aient été délimitées et que des prescriptions d’exploitation ont été déclarées contraignantes.
@@ -687,8 +688,9 @@ ferme provenant de l’alpage.
 4 Tout apport d’engrais (date, type, quantité, origine) doit être consigné dans un
 
 journal.
-5 L’annexe 2.6, ch. 3.2.3 de l’ordonnance du 18 mai 2005 sur la réduction des
+5 L’annexe 2.6,
 
+ch. 3.2.3 de l’ordonnance du 18 mai 2005 sur la réduction des
 risques liés aux produits chimiques20 s’applique aux résidus provenant de stations
 d’épuration non agricoles de 200 équivalents-habitants au maximum ainsi que de
 fosses d’eaux usées non agricoles sans écoulement.
@@ -892,8 +894,9 @@ Art. 38
 
 Surfaces situées dans la région d’estivage
 
-1 La surface pâturable nette est la surface selon l’art. 24 OTerm25, couverte de
+1 La
 
+surface pâturable nette est la surface selon l’art. 24 OTerm25, couverte de
 plantes fourragères, déduction faite des surfaces interdites au pacage visées à
 l’annexe 2, ch. 1.
 2 L’exploitant doit indiquer sur une carte les surfaces pâturables et les surfaces
@@ -1637,6 +1640,10 @@ arbres fruitiers haute-tige du niveau de qualité II: pendant au moins 8 ans.
 lorsqu’il a aménagé ailleurs une surface de même étendue ou le même nombre
 d’arbres et contribue ainsi mieux à la biodiversité ou à la protection des ressources
 naturelles.
+3 Si les taux des contributions pour le niveau de qualité I ou pour le niveau de qualité
+
+II sont réduits, l’exploitant peut annoncer qu’il renonce à sa participation à partir de
+l’année de la baisse des contributions.45
 Art. 58
 
 Conditions et charges relatives aux contributions pour le niveau
@@ -1650,6 +1657,21 @@ de qualité I selon l’annexe 4 sont remplies.
 Une fumure selon l’annexe 4 est autorisée sur les prairies peu intensives, les pâturages extensifs, les pâturages boisés, les bandes culturales extensives, les surfaces
 viticoles présentant une biodiversité naturelle et les surfaces de promotion de la
 biodiversité dans la région d’estivage. La fumure est autorisée pour les arbres fruitiers à haute-tige.
+
+44
+45
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4497).
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er nov. 2016
+(RO 2016 3291).
+
+23
+
+910.13
+
+Promotion de l’agriculture en général
+
 3 Il convient de lutter contre les plantes posant des problèmes comme le rumex, le
 
 chardon des champs, le séneçon jacobée ou les plantes néophytes envahissantes; il y
@@ -1659,17 +1681,6 @@ a lieu notamment d’en empêcher la propagation.
 biodiversité. Les traitements plante par plante ou les traitements de foyers sont
 autorisés pour les plantes posant des problèmes, s’il est impossible de les combattre
 raisonnablement par des moyens mécaniques. Le traitement plante par plante n’est
-44
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4497).
-
-23
-
-910.13
-
-Promotion de l’agriculture en général
-
 pas autorisé sur les surfaces à litière et sur les surfaces pour lesquelles l’utilisation de
 produits phytosanitaires est interdite. Sur les pâturages boisés, les produits phytosanitaires ne peuvent être utilisés qu’avec l’accord de l’autorité cantonale en charge de
 l’économie forestière et uniquement dans le respect des interdictions et restrictions
@@ -1679,28 +1690,24 @@ les produits phytosanitaires visés à l’annexe 4 sont autorisés. Les produit
 
 cué, à l’exception du produit de la fauche des ourlets sur terres assolées, des jachères
 florales, des jachères tournantes et des surfaces viticoles présentant une biodiversité
-naturelle.45
+naturelle.46
 6 Des tas de branchages et de litière peuvent être aménagés pour des motifs relevant
 
-de la protection de la nature, ou dans le cadre de projets de mise en réseau.46
+de la protection de la nature, ou dans le cadre de projets de mise en réseau.47
 7 Le broyage de l’herbe (mulching) et l’utilisation de girobroyeurs à cailloux sont
 
 interdits. Le broyage est autorisé dans les ourlets sur terres assolées, les jachères
 florales, les jachères tournantes, les surfaces viticoles présentant une biodiversité
-naturelle et au pied des arbres situés sur des surfaces de promotion de la biodiversité.47
+naturelle et au pied des arbres situés sur des surfaces de promotion de la biodiversité.48
 8 Lors du semis, seuls doivent être utilisés les mélanges de semences autorisés par
 
 l’OFAG, après consultation de l’OFEV, pour la surface de promotion de la biodiversité concernée. Pour les prairies, les pâturages et les surfaces à litière, il faut privilégier aux mélanges de semences standardisés, la fleur de foin locale ou les graines de
-foin obtenues par battage, issues de prairies permanentes de longue durée.48
+foin obtenues par battage, issues de prairies permanentes de longue durée.49
 9 Pour les surfaces dont l’utilisation et la protection font l’objet d’une convention
 
-écrite avec le service cantonal en vertu de la LPN49, il est possible de fixer des
-prescriptions remplaçant celles mentionnées aux al. 2 à 8 et à l’annexe 4.50
-10 Pour combattre par des moyens mécaniques les plantes posant problème, le canton
-peut autoriser des exceptions aux exigences en matière d’exploitation concernant la
-date de fauche et la fréquence des coupes.51
+écrite avec le service cantonal en vertu de la LPN50, il est possible de fixer des
+prescriptions remplaçant celles mentionnées aux al. 2 à 8 et à l’annexe 4.51
 
-45
 46
 47
 48
@@ -1721,14 +1728,16 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1e
 RS 451
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4497).
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4497).
 
 O sur les paiements directs
 
-Art. 59
-
 910.13
+
+10 Pour combattre par des moyens mécaniques les plantes posant problème, le canton
+peut autoriser des exceptions aux exigences en matière d’exploitation concernant la
+date de fauche et la fréquence des coupes.52
+
+Art. 59
 
 Conditions et charges relatives aux contributions pour
 le niveau de qualité II
@@ -1737,11 +1746,11 @@ le niveau de qualité II
 
 l’art. 55, al. 1, let. a à f, n et o, ainsi que les arbres visés à l’art. 55, al. 1bis, let. a,
 présentent la qualité floristique ou les structures favorisant la biodiversité et satisfont
-aux exigences visées à l’art. 58 et à l’annexe 4.52
+aux exigences visées à l’art. 58 et à l’annexe 4.53
 1bis Si les surfaces de promotion de la biodiversité considérées sont des bas-marais,
 des sites de reproduction des batraciens, des prairies et des pâturages secs, qui sont
-des biotopes d’importance nationale, visés à l’art. 18a LPN53, elles sont considérées
-comme présentant la qualité floristique ou les structures favorisant la biodiversité.54
+des biotopes d’importance nationale, visés à l’art. 18a LPN54, elles sont considérées
+comme présentant la qualité floristique ou les structures favorisant la biodiversité.55
 2 Après consultation de l’Office fédéral de l’environnement (OFEV), l’OFAG peut
 
 édicter des instructions sur la manière de contrôler la qualité floristique et les structures favorisant la biodiversité.
@@ -1759,15 +1768,18 @@ les dates de fauche si la qualité floristique l’exige.
 
 donnée ou pour un arbre donné, des contributions pour le niveau de qualité I sont
 également versées pour cette même surface ou pour ce même arbre, à l’exception
-des surfaces visées à l’art. 55, al. 1, let. n et o.55
-Art. 6056
+des surfaces visées à l’art. 55, al. 1, let. n et o.56
+Art. 6057
 
 52
 53
 54
 55
 56
+57
 
+Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4497).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4497).
 RS 451
@@ -1794,7 +1806,7 @@ Contribution
 1 La Confédération soutient des projets des cantons visant à la promotion de la mise
 
 en réseau et de l’exploitation appropriée de surfaces de promotion de la biodiversité
-visées à l’art. 55, al. 1, let. a à k, n et p, ainsi que d’arbres visés à l’art. 55, al. 1bis.57
+visées à l’art. 55, al. 1, let. a à k, n et p, ainsi que d’arbres visés à l’art. 55, al. 1bis.58
 2 Elle accorde son soutien lorsque les cantons versent des contributions aux exploi-
 
 tants pour la réalisation de mesures de mise en réseau convenues par contrat.
@@ -1821,32 +1833,31 @@ remplissent les exigences du canton concernant la mise en réseau;
 c.
 
 sont aménagées et exploitées conformément aux directives d’un projet
-régional de mise en réseau, approuvé par le canton.58
+régional de mise en réseau, approuvé par le canton.59
 
 2 Les exigences du canton en matière de mise en réseau de surfaces de promotion de
 
-la biodiversité doivent être équivalentes aux exigences minimales définies à l’annexe
-4, let. B. Elles doivent être approuvées par l’OFAG, après consultation de l’OFEV.59
+la biodiversité doivent être équivalentes aux exigences minimales définies à
+l’annexe 4, let. B. Elles doivent être approuvées par l’OFAG, après consultation de
+l’OFEV.60
 3 Un
 
 projet de mise en réseau dure huit ans; il est reconductible. L’exploitant
 s’engage à exploiter les surfaces conformément à ce qui a été convenu jusqu’à
 l’échéance de la durée du projet.
 
+3bis Si les taux des contributions pour la mise en réseau ou des contributions pour le
+
+niveau de qualité I ou pour le niveau de qualité II sont réduits, l’exploitant peut
+annoncer qu’il renonce à sa participation à partir de l’année de la baisse des contributions.61
 4 Il est possible de ne pas respecter strictement la période de huit ans prévue à l’al. 3,
 
 si cela permet de coordonner ledit projet avec un autre projet de mise en réseau ou
 avec un projet de qualité du paysage au sens de l’art. 63, al. 1.
-5 Pour les surfaces donnant droit à des contributions pour la mise en réseau, des
-
-prescriptions d’utilisation dérogeant à celles du niveau de qualité I peuvent être
-fixées en ce qui concerne la date de fauche et le mode d’utilisation si cela est nécessaire pour les espèces cibles et les espèces caractéristiques. Ces prescriptions doivent
-être convenues par écrit entre l’exploitant et le canton ou le service désigné par le
-canton. Le canton contrôle la mise en œuvre des prescriptions.
-
-57
 58
 59
+60
+61
 
 26
 
@@ -1856,8 +1867,19 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1e
 (RO 2015 4497).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4497).
+Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er nov. 2016
+(RO 2016 3291).
 
 O sur les paiements directs
+
+910.13
+
+5 Pour les surfaces donnant droit à des contributions pour la mise en réseau, des
+
+prescriptions d’utilisation dérogeant à celles du niveau de qualité I peuvent être
+fixées en ce qui concerne la date de fauche et le mode d’utilisation si cela est nécessaire pour les espèces cibles et les espèces caractéristiques. Ces prescriptions doivent
+être convenues par écrit entre l’exploitant et le canton ou le service désigné par le
+canton. Le canton contrôle la mise en œuvre des prescriptions.
 
 Chapitre 4
 
@@ -1867,15 +1889,13 @@ Art. 63
 
 Contribution
 
-910.13
-
 1 La Confédération soutient des projets cantonaux de préservation, promotion et
 
 développement de paysages cultivés diversifiés.
 2 Elle accorde son soutien à un projet à condition que le canton verse des contribu-
 
 tions aux exploitants pour des mesures de promotion de la qualité du paysage convenues par contrat, que les exploitants mettent en œuvre sur la surface de
-l’exploitation au sens de l’art. 13 OTerm60 ou sur une surfaces d’estivage au sens de
+l’exploitation au sens de l’art. 13 OTerm62 ou sur une surfaces d’estivage au sens de
 l’art. 24 OTerm, qu’ils possèdent en propre ou qu’ils ont pris à bail.
 3 Le canton fixe les taux des contributions allouées par mesure.
 4 La Confédération prend en charge au maximum 90 % des contributions fixées par
@@ -1912,11 +1932,7 @@ précédant le début de la mise en œuvre du projet.
 facilite la coordination avec un projet de mise en réseau selon l’art. 61, al. 1. La
 Confédération prend également en compte des mesures qui ont été convenues après
 le début du projet.
-6 La dernière année de la période de mise en œuvre, le canton transmet un rapport
-d’évaluation à l’OFAG pour chaque projet.
-7 La contribution fédérale est versée annuellement.
-
-60
+62
 
 RS 910.91
 
@@ -1925,6 +1941,10 @@ RS 910.91
 910.13
 
 Promotion de l’agriculture en général
+
+6 La dernière année de la période de mise en œuvre, le canton transmet un rapport
+d’évaluation à l’OFAG pour chaque projet.
+7 La contribution fédérale est versée annuellement.
 
 Chapitre 5
 Section 1
@@ -1979,11 +1999,21 @@ Conditions et charges
 
 1 Les exigences formulées aux art. 3, 6 à 16h et 39 à 39h de l’ordonnance du
 
-22 septembre 1997 sur l’agriculture biologique61 doivent être remplies.
+22 septembre 1997 sur l’agriculture biologique63 doivent être remplies.
 2 Les exploitants qui abandonnent l’agriculture biologique n’ont de nouveau droit
 
 aux contributions pour l’agriculture biologique que deux ans après avoir cessé cette
 activité.
+
+63
+
+28
+
+RS 910.18
+
+O sur les paiements directs
+
+910.13
 
 Section 3
 Contribution pour la culture extensive de céréales, de tournesols, de
@@ -1993,17 +2023,7 @@ Art. 68
 Contribution
 
 La contribution pour la culture extensive de céréales, de tournesols, de pois protéagineux, de féveroles et de colza est versée par hectare.
-61
-
-28
-
-RS 910.18
-
-O sur les paiements directs
-
 Art. 69
-
-910.13
 
 Conditions et charges
 
@@ -2030,7 +2050,7 @@ insecticides.
 
 exigences de l’al. 1 doivent être respectées pour chaque culture dans
 l’ensemble de l’exploitation pour:
-a.62 le blé panifiable, le blé fourrager, le seigle, le millet, l’épeautre, l’avoine,
+a.64 le blé panifiable, le blé fourrager, le seigle, le millet, l’épeautre, l’avoine,
 l’orge, le triticale, l’engrain et l’amidonnier, de même que les mélanges de
 ces céréales;
 b.
@@ -2053,26 +2073,16 @@ ou de féveroles avec des céréales utilisé pour l’alimentation des animaux.
 3 La contribution pour le blé fourrager est versée lorsque la variété de blé cultivé est
 
 enregistrée dans la liste des variétés recommandées pour le blé fourrager
-d’Agroscope et de swissgranum63. La contribution pour les céréales destinées à la
+d’Agroscope et de swissgranum65. La contribution pour les céréales destinées à la
 production de semences n’est versée que pour les producteurs agréés en vertu de
-l’ordonnance d’exécution relative à l’ordonnance du 7 décembre 1998 sur le matériel de multiplication64.
+l’ordonnance d’exécution relative à l’ordonnance du 7 décembre 1998 sur le matériel de multiplication66.
 4 La récolte des cultures extensives pour le grain doit se faire lorsqu’elles sont à
 
 maturité.
 
-Section 4
-Contribution pour la production de lait et de viande basée
-sur les herbages
-Art. 70
-
-Contribution
-
-La contribution pour la production de lait et de viande basée sur les herbages est
-versée par hectare de surface herbagère.
-
-62
-63
 64
+65
+66
 
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3909).
@@ -2085,6 +2095,15 @@ RS 916.151
 
 Promotion de l’agriculture en général
 
+Section 4
+Contribution pour la production de lait et de viande basée
+sur les herbages
+Art. 70
+
+Contribution
+
+La contribution pour la production de lait et de viande basée sur les herbages est
+versée par hectare de surface herbagère.
 Art. 71
 
 Conditions et charges
@@ -2095,7 +2114,7 @@ ration annuelle de tous les animaux de rente gardés consommant des fourrages
 grossiers selon l’art. 37, al. 1 à 4, sont constitués de fourrages de base au sens de
 l’annexe 5, ch. 1. En outre, la ration annuelle doit être constituée des parts minimales
 suivantes de fourrages grossiers, frais, séchés ou ensilés, provenant de pairies et de
-pâturages, selon l’annexe 5, ch. 1:65
+pâturages, selon l’annexe 5, ch. 1:67
 a.
 
 dans la région de plaine: 75 % de la MS;
@@ -2130,6 +2149,11 @@ Contributions
 
 d’animaux lorsque tous les animaux appartenant aux catégories correspondantes sont
 gardés selon les exigences d’un ou de deux des programmes éthologiques suivants:
+
+67
+
+30
+
 a.
 
 systèmes de stabulation particulièrement respectueux des animaux (SST);
@@ -2138,22 +2162,18 @@ b.
 
 sorties régulières en plein air (SRPA).
 
-2 Lorsqu’au 1er janvier de l’année de contributions un exploitant ne peut pas remplir
-les exigences pour une catégorie d’animaux nouvellement inscrits à un programme
-de bien-être des animaux, le canton peut lui verser 50 % des contributions, à condition que l’exploitant respecte les exigences au plus tard à partir du 1er juillet.
-
-65
-
-30
-
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3909).
 
 O sur les paiements directs
 
-Art. 73
-
 910.13
+
+2 Lorsqu’au 1er janvier de l’année de contributions un exploitant ne peut pas remplir
+les exigences pour une catégorie d’animaux nouvellement inscrits à un programme
+de bien-être des animaux, le canton peut lui verser 50 % des contributions, à condition que l’exploitant respecte les exigences au plus tard à partir du 1er juillet.
+
+Art. 73
 
 Catégories d’animaux
 
@@ -2209,20 +2229,23 @@ lapins:
 g.
 
 catégories concernant la volaille de rente:
-1. poules et coqs pour la production d’œufs à couver,
-2. poules pour la production d’œufs de consommation,
-3. jeunes poules, jeunes coqs et poussins pour la production d’œufs,
-4. poulets de chair,
-
 31
 
 910.13
 
 Promotion de l’agriculture en général
 
+1.
+2.
+3.
+4.
 5.
 Art. 74
 
+poules et coqs pour la production d’œufs à couver,
+poules pour la production d’œufs de consommation,
+jeunes poules, jeunes coqs et poussins pour la production d’œufs,
+poulets de chair,
 dindes.
 Conditions relatives aux contributions SST
 
@@ -2281,20 +2304,19 @@ météorologiques sont extrêmes, ils doivent avoir accès à un logement confor
 SST. Si le chemin à parcourir jusqu’à ce logement n’est pas raisonnablement envisageable en cas d’événement météorologique extrême, les animaux peuvent être
 gardés durant sept jours au plus dans un logement non conforme SST.
 
+32
+
+O sur les paiements directs
+
 Art. 75
+
+910.13
 
 Conditions relatives aux contributions SRPA
 
 1 Par sortie, on entend le séjour des animaux au pâturage, dans l’aire d’exercice (ou
 
 parcours) ou dans l’aire à climat extérieur.
-
-32
-
-O sur les paiements directs
-
-910.13
-
 2 Les
 
 exigences spécifiques aux différentes catégories d’animaux figurent à
@@ -2344,6 +2366,12 @@ la durée de validité.
 tion.
 5 Il tient une liste des dérogations octroyées.
 
+33
+
+910.13
+
+Promotion de l’agriculture en général
+
 Chapitre 6 Contributions à l’utilisation efficiente des ressources
 Section 1
 Contribution pour des techniques d’épandage diminuant les émissions
@@ -2359,12 +2387,6 @@ recyclage réduisant les émissions est versée par hectare et par épandage.
 a.
 
 l’utilisation d’une rampe d’épandage à tuyaux souples (pendillards);
-
-33
-
-910.13
-
-Promotion de l’agriculture en général
 
 b.
 
@@ -2393,8 +2415,8 @@ contributions. La période prise en compte s’étend du 1er septembre de l’an
 3 En cas d’épandage d’engrais de ferme ou d’engrais de recyclage au moyen d’une
 
 technique réduisant les émissions, il y a lieu d’imputer 3 kg d’azote disponible par
-hectare et par apport dans le « Suisse-Bilan ». La version actuelle du guide SuisseBilan, édition 1.1366, ainsi que les surfaces annoncées pour l’année de contributions
-concernée, font foi pour le calcul.67
+hectare et par apport dans le « Suisse-Bilan ». La version actuelle du guide SuisseBilan, édition 1.1368, ainsi que les surfaces annoncées pour l’année de contributions
+concernée, font foi pour le calcul.69
 4 L’exploitant s’engage à procéder aux enregistrements suivants pour chaque surface:
 
 a.
@@ -2411,6 +2433,21 @@ type d’appareil ou de machine et propriétaire.
 
 5 Le canton définit sous quelle forme les enregistrements doivent être fournis.
 
+68
+
+69
+
+34
+
+Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs > Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan, édition 1.13,
+août 2015
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4497).
+
+O sur les paiements directs
+
+910.13
+
 Section 2
 Contribution pour des techniques culturales préservant le sol
 Art. 79
@@ -2422,12 +2459,6 @@ Contribution
 des techniques culturales préservant le sol est versée par hectare.
 2 Sont considérées comme telles les techniques suivantes:
 
-66
-
-67
-
-34
-
 a.
 
 semis direct, lorsque 25 % au maximum de la surface du sol est travaillée
@@ -2438,17 +2469,7 @@ b.
 semis en bandes fraisées et strip-till (semis en bandes), lorsque 50 % au
 maximum de la surface du sol est travaillée avant ou pendant le semis;
 
-Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan,
-édition 1.13, août 2015
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4497).
-
-O sur les paiements directs
-
-910.13
-
-c.68 semis sous litière, lorsque le travail du sol a lieu sans labour.
+c.70 semis sous litière, lorsque le travail du sol a lieu sans labour.
 3 Aucune contribution n’est versée pour l’aménagement:
 
 a.
@@ -2477,8 +2498,11 @@ nuisibles, des mesures préventives doivent être prises, tels des assolements a
 pale donnant droit à des contributions en vertu de l’art. 79, il ne faut pas labourer et
 l’utilisation de glyphosates ne doit pas dépasser 1,5 kg de substance active par hectare. Si la contribution supplémentaire prévue à l’art. 81 est demandée, il est possible
 de labourer lors de la préparation du lit de semences pour le semis sous litière, à
-condition que le travail du sol ne dépasse pas une profondeur de 10 cm.69
+condition que le travail du sol ne dépasse pas une profondeur de 10 cm.71
 3 L’exploitant s’engage à procéder aux enregistrements suivants pour chaque surface:
+
+70
+71
 
 a.
 
@@ -2499,8 +2523,17 @@ utilisation d’herbicides;
 e.
 
 surface;
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4497).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3909).
 
+35
+
+910.13
 f.
+
+Promotion de l’agriculture en général
 
 type d’appareil ou de machine et propriétaire.
 
@@ -2515,29 +2548,15 @@ surfaces pour lesquelles des contributions sont versées en vertu des art. 79 et
 condition qu’aucun herbicide ne soit employé entre la récolte de la culture principale
 précédente et la récolte de la culture principale donnant droit à des contributions.
 
-68
-69
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4497).
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3909).
-
-35
-
-910.13
-
-Promotion de l’agriculture en général
-
 Section 3
 Contribution pour l’utilisation de techniques d’application précise
 Art. 82
 1 Une contribution unique est octroyée pour l’acquisition de tout pulvérisateur neuf
 
-permettant une application précise des produits phytosanitaires.70
+permettant une application précise des produits phytosanitaires.72
 2 Sont considérées comme des techniques d’application précise:
 
-a.71 la pulvérisation sous-foliaire;
+a.73 la pulvérisation sous-foliaire;
 b.
 
 les pulvérisateurs anti-dérive utilisés dans les cultures pérennes.
@@ -2548,8 +2567,8 @@ protection des plantes dont on peut équiper les engins de pulvérisation conven
 inférieure des végétaux et de la face inférieure des feuilles.
 4 Sont considérés comme pulvérisateurs anti-dérive:
 
-a.72 les turbodiffuseurs et les pulvérisateurs à jets projetés, avec flux d’air horizontal orientable;
-b.73 les turbodiffuseurs et les pulvérisateurs à jets projetés avec flux d’air horizontal orientable et détecteur de végétation;
+a.74 les turbodiffuseurs et les pulvérisateurs à jets projetés, avec flux d’air horizontal orientable;
+b.75 les turbodiffuseurs et les pulvérisateurs à jets projetés avec flux d’air horizontal orientable et détecteur de végétation;
 c.
 
 les pulvérisateurs sous tunnel (recyclage de l’air et du liquide).
@@ -2559,20 +2578,10 @@ les pulvérisateurs sous tunnel (recyclage de l’air et du liquide).
 est réduite d’au moins 50 %, même sans l’utilisation de buses anti-dérive.
 6 Les contributions sont versées jusqu’en 2019.
 
-Chapitre 7
-Taux des contributions et exploitants ayant droit aux contributions
-Art. 83
-1 Les taux de contribution visés à l’art. 2, let. a à f, sont fixés à l’annexe 7.
-2 Les
-
-exploitants d’exploitations agricoles ont droit aux contributions visées à
-l’art. 2, let. a, ch. 1 à 5, et b à g, mais pas aux contributions aux surfaces visées à
-l’art. 55, al. 1, let. o.
-
-70
-71
 72
 73
+74
+75
 
 36
 
@@ -2588,6 +2597,16 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1e
 O sur les paiements directs
 
 910.13
+
+Chapitre 7
+Taux des contributions et exploitants ayant droit aux contributions
+Art. 83
+1 Les taux de contribution visés à l’art. 2, let. a à f, sont fixés à l’annexe 7.
+2 Les
+
+exploitants d’exploitations agricoles ont droit aux contributions visées à
+l’art. 2, let. a, ch. 1 à 5, et b à g, mais pas aux contributions aux surfaces visées à
+l’art. 55, al. 1, let. o.
 
 3 Les
 
@@ -2635,7 +2654,12 @@ l’exploitation qui donnent droit aux contributions en fonction de l’année d
 4 Les contributions à la sécurité de l’approvisionnement sont imputées, que la charge
 minimale en bétail selon l’art. 51 soit atteinte ou non.
 
+37
+
+910.13
 Art. 87
+
+Promotion de l’agriculture en général
 
 Coefficient
 
@@ -2643,17 +2667,7 @@ Coefficient
 
 exploitations agricoles et des fonds à disposition pour les paiements directs, après
 déduction des dépenses au titre des art. 71 à 76, 77a et 77b LAgr et de l’art. 62a de
-la loi fédérale du 24 janvier 1991 sur la protection des eaux74.
-74
-
-RS 814.20
-
-37
-
-910.13
-
-Promotion de l’agriculture en général
-
+la loi fédérale du 24 janvier 1991 sur la protection des eaux76.
 2 L’OFAG fixe le coefficient.
 
 Section 2
@@ -2696,7 +2710,17 @@ répartie en fonction de la surface des exploitations nouvellement reconnues.
 2 Si une communauté d’exploitation ou une exploitation fusionnée est partagée, qui
 
 existait depuis moins de cinq ans, la contribution de transition est répartie en fonction des exploitations telles qu’elles existaient au moment de la fusion.
+76
+
+38
+
+RS 814.20
+
+O sur les paiements directs
+
 Art. 92
+
+910.13
 
 Retrait d’un co-exploitant
 
@@ -2704,14 +2728,7 @@ Si un co-exploitant se retire d’une exploitation fusionnée ou d’une communa
 d’exploitation, la valeur de base ne change pas, à condition qu’il soit resté
 co-exploitant pendant cinq ans au moins auparavant. Sinon, la valeur de base est
 réduite au prorata du nombre de co-exploitants.
-
-38
-
-O sur les paiements directs
-
 Art. 93
-
-910.13
 
 Changements structurels relativement importants
 
@@ -2731,7 +2748,7 @@ du revenu déterminant
 
 contribution de transition est réduite à partir d’un revenu déterminant de
 80 000 francs. Le revenu déterminant est le revenu imposable calculé selon la loi
-fédérale du 14 décembre 1990 sur l’impôt fédéral direct75, déduction faite de 50 000
+fédérale du 14 décembre 1990 sur l’impôt fédéral direct77, déduction faite de 50 000
 francs pour les exploitants mariés.
 
 2 La réduction équivaut à 20 % de la différence entre le revenu déterminant de
@@ -2740,7 +2757,7 @@ l’exploitant et le montant de 80 000 francs.
 3 Si l’ayant-droit est une société de personnes, la réduction est opérée proportionnel-
 
 lement au nombre de personnes concernées par le dépassement du revenu déterminant.
-4 Les exploitants au sens de l’art. 4, al. 5 et 6, ne subissent pas de réductions.76
+4 Les exploitants au sens de l’art. 4, al. 5 et 6, ne subissent pas de réductions.78
 
 Art. 95
 
@@ -2760,16 +2777,9 @@ montant de 800 000 francs.
 3 L’exploitant dont la fortune déterminante dépasse 1 million de francs n’a pas droit
 
 à la contribution de transition.
-4 Si l’ayant-droit est une société de personnes, la réduction est opérée proportionnel-
 
-lement au nombre de personnes concernées par le dépassement de la fortune déterminante.
-Art. 96
-
-Taxation
-
-Sont déterminantes les valeurs des deux dernières années fiscales ayant fait l’objet
-d’une taxation définitive entrée en force au plus tard à la fin de l’année de contribu75
-76
+77
+78
 
 RS 642.11
 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
@@ -2781,7 +2791,15 @@ Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 
 
 Promotion de l’agriculture en général
 
-tions. Si ces dernières remontent à plus de quatre ans, on se fondera sur la taxation
+4 Si l’ayant-droit est une société de personnes, la réduction est opérée proportionnel-
+
+lement au nombre de personnes concernées par le dépassement de la fortune déterminante.
+Art. 96
+
+Taxation
+
+Sont déterminantes les valeurs des deux dernières années fiscales ayant fait l’objet
+d’une taxation définitive entrée en force au plus tard à la fin de l’année de contributions. Si ces dernières remontent à plus de quatre ans, on se fondera sur la taxation
 provisoire. Le montant de la contribution de transition est vérifié dès que la taxation
 est entrée en force. En ce qui concerne la déduction appliquée aux exploitants mariés, c’est l’état civil durant les années fiscales considérées qui est déterminant.
 
@@ -2798,7 +2816,7 @@ Inscription pour les types de paiements directs et les PER
 1 Pour
 
 la coordination planifiée des contrôles conformément à l’ordonnance du
-23 octobre 2013 sur la coordination des contrôles (OCCEA)77, l’exploitant transmet
+23 octobre 2013 sur la coordination des contrôles (OCCEA)79, l’exploitant transmet
 au plus tard le 31 août de l’année précédant l’année de contributions, à l’autorité
 désignée par son canton de domicile ou dans le cas de personnes morales, à
 l’autorité désignée par son canton d’établissement, l’inscription pour:
@@ -2833,21 +2851,27 @@ dans le cas de personnes morales, à l’autorité désignée par le canton d’
 par l’exploitant:
 a.
 
-d’une exploitation au sens de l’art. 6 OTerm78 ou d’une communauté
+79
+80
+
+40
+
+d’une exploitation au sens de l’art. 6 OTerm80 ou d’une communauté
 d’exploitation au sens de l’art. 10 OTerm qui gère son entreprise le 31 janvier;
 
+RS 910.15
+RS 910.91
+
+O sur les paiements directs
+
 b.
+
+910.13
 
 d’une exploitation d’estivage ou de pâturages communautaires qui gère son
 entreprise le 25 juillet.
 
 3 La demande doit comprendre notamment les indications suivantes:
-
-77
-78
-79
-
-40
 
 a.
 
@@ -2857,15 +2881,7 @@ b.
 
 les données probables sur l’exploitation et les structures à la date du 1er mai,
 conformément à l’ordonnance du 23 octobre 2013 sur les systèmes
-d’information dans le domaine de l’agriculture (OSIAgr)79;
-
-RS 910.15
-RS 910.91
-RS 919.117.71
-
-O sur les paiements directs
-
-910.13
+d’information dans le domaine de l’agriculture (OSIAgr)81;
 
 c.
 
@@ -2911,6 +2927,9 @@ tude des données indiquées. La confirmation peut se faire par signature manuel
 par signature électronique, selon les instructions du canton.
 6 Le canton décide:
 
+81
+82
+
 a.
 
 si la demande doit être déposée sur support papier ou par voie électronique;
@@ -2919,7 +2938,16 @@ b.
 
 si les requêtes qui sont déposées par voie électronique peuvent être munies
 d’une signature électronique qualifiée au sens de l’art. 2, let. c, de la loi du
-19 décembre 2003 sur la signature électronique80.
+19 décembre 2003 sur la signature électronique82.
+
+RS 919.117.71
+RS 943.03
+
+41
+
+910.13
+
+Promotion de l’agriculture en général
 
 Art. 99
 
@@ -2935,28 +2963,19 @@ l’autorité désignée par le canton concerné entre le 1er et le 31 août.
 3 Les cantons peuvent fixer un délai de demande dans les limites des délais prévus
 
 aux al. 1 et 2.
-80
-
-RS 943.03
-
-41
-
-910.13
-
-Promotion de l’agriculture en général
-
 Art. 100
 
-Modifications de la demande81
+Modifications de la demande83
 
 1 S’il s’avère que les indications figurant dans la demande doivent être modifiées
+
 après le dépôt de la demande, l’exploitant doit l’annoncer par écrit à l’autorité désignée par le canton concerné. L’annonce doit avoir lieu avant les changements
 d’exploitation.
 2 Les
 
 changements concernant les effectifs d’animaux, les surfaces, le nombre
 d’arbres et les cultures principales, ainsi que les changements d’exploitant, qui sont
-intervenus après coup doivent être annoncés avant le 1er mai.82
+intervenus après coup doivent être annoncés avant le 1er mai.84
 
 3 Si l’exploitant n’est pas en mesure de remplir les exigences relatives aux paiements
 
@@ -2969,7 +2988,7 @@ un jour avant la réception de l’annonce d’un contrôle;
 
 b.
 
-un jour avant le contrôle dans le cas de contrôles non annoncés.83
+un jour avant le contrôle dans le cas de contrôles non annoncés.85
 
 Chapitre 2
 
@@ -2988,7 +3007,24 @@ Exigences applicables aux contrôles et aux organes de contrôle
 
 1 Les contrôles et les organes de contrôle qui ne sont pas réglementés dans la pré-
 
-sente ordonnance sont régis par les dispositions de l’OCCEA84.
+sente ordonnance sont régis par les dispositions de l’OCCEA86.
+83
+84
+85
+
+42
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4497).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3909).
+Introduit par le ch. I de l’O du 29 oct. 2014 (RO 2014 3909). Nouvelle teneur selon le
+ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4497).
+
+O sur les paiements directs
+
+910.13
+
 2 Tous les contrôles concernant la protection des animaux dans le cadre des PER
 
 doivent être effectués conformément aux dispositions de la législation en matière de
@@ -3001,26 +3037,6 @@ l’inscription ou la réinscription.
 
 réglementations dérogatoires s’appliquent aux types de paiements directs
 suivants:
-
-81
-82
-83
-84
-
-42
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4497).
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3909).
-Introduit par le ch. I de l’O du 29 oct. 2014 (RO 2014 3909). Nouvelle teneur selon le
-ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4497).
-RS 910.15
-
-O sur les paiements directs
-
-910.13
-
 a
 
 contribution pour la production de lait et de viande basée sur les herbages:
@@ -3070,17 +3086,8 @@ Art. 104
 1 Le canton contrôle la conformité des données visées à l’art. 98, al. 3 à 5, et règle
 
 les détails concernant les contrôles.
-2 Le canton sur le territoire duquel se situe le domicile de l’exploitant ou le siège de
 
-la personne morale est responsable de la planification, de l’exécution et de la documentation des contrôles, conformément à la présente ordonnance.
-3 Le canton peut déléguer les tâches à effectuer selon les al. 1 et 2. Les dispositions
-
-de l’OCCEA85 doivent être respectées. Le canton règle les modalités de la rémunération des tâches mandatées.
-4 Il ne peut pas déléguer aux porteurs du projet l’exécution des contrôles de
-l’exploitation d’objets dans le cadre de projets de mise en réseau et de qualité du
-paysage.
-
-85
+86
 
 RS 910.15
 
@@ -3090,23 +3097,31 @@ RS 910.15
 
 Promotion de l’agriculture en général
 
+2 Le canton sur le territoire duquel se situe le domicile de l’exploitant ou le siège de
+
+la personne morale est responsable de la planification, de l’exécution et de la documentation des contrôles, conformément à la présente ordonnance.
+3 Le canton peut déléguer les tâches à effectuer selon les al. 1 et 2. Les dispositions
+de l’OCCEA87 doivent être respectées. Le canton règle les modalités de la rémunération des tâches mandatées.
+4 Il ne peut pas déléguer aux porteurs du projet l’exécution des contrôles de
+l’exploitation d’objets dans le cadre de projets de mise en réseau et de qualité du
+paysage.
 5 Il effectue sur son territoire une surveillance par sondage de l’activité de contrôle
 
 des organes de contrôle.
 6 Il établit, selon les instructions de l’OFAG, un rapport annuel sur son activité de
 
-surveillance au sens de l’al. 5.86
+surveillance au sens de l’al. 5.88
 
 Chapitre 4
 
 Sanctions administratives
 
-Art. 10587
+Art. 10589
 
 Réduction et refus des contributions
 
 1 Les cantons réduisent ou refusent les paiements directs conformément à l’annexe 8.
-2 …88
+2 …90
 
 Art. 106
 
@@ -3116,6 +3131,13 @@ Force majeure
 
 les types de paiements directs visés à l’art. 2, let. a, ch. 6, et c à f, ne sont pas remplies, le canton peut renoncer à la réduction ou à la suppression des contributions.
 2 Sont notamment considérés comme cas de force majeure:
+
+87
+88
+89
+90
+
+44
 
 a.
 
@@ -3143,8 +3165,18 @@ des épizooties touchant la totalité ou une partie du cheptel de l’exploitati
 f.
 
 les accidents agronomiques graves dus à des maladies ou à des ravageurs;
+RS 910.15
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4497).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3909).
+Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4497).
+
+O sur les paiements directs
 
 g.
+
+910.13
 
 les événements météorologiques extraordinaires tels que de fortes précipitations, la sécheresse, le gel, la grêle ou des écarts notables par rapport aux valeurs moyennes dans le passé.
 
@@ -3154,23 +3186,7 @@ par écrit, à l’autorité cantonale compétente dans un délai de dix jours �
 moment où ils ont été constatés.
 4 Les cantons règlent la procédure.
 
-86
-87
-88
-
-44
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4497).
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3909).
-Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4497).
-
-O sur les paiements directs
-
 Art. 107
-
-910.13
 
 Non-recours à la réduction et à la suppression des contributions
 
@@ -3217,6 +3233,12 @@ Versement des contributions aux exploitants
 
 l’exception des contributions dans la région d’estivage et de la contribution de
 transition.
+45
+
+910.13
+
+Promotion de l’agriculture en général
+
 3 Il verse les contributions dans la région d’estivage et la contribution de transition
 
 au plus tard le 20 décembre de l’année de contributions.
@@ -3227,15 +3249,9 @@ doit les restituer à l’OFAG.
 
 surfaces à litière riches en espèces dans la région d’estivage et les contributions à la
 qualité du paysage dans la région d’estivage peuvent être versées au consortage ou à
-la coopérative d’alpage si cela permet de simplifier notablement le travail adminis45
-
-910.13
-
-Promotion de l’agriculture en général
-
-tratif. Lorsque les contributions sont versées à une collectivité de droit public (commune, bourgeoisie), au moins 80 % du montant sont reversés aux détenteurs de
+la coopérative d’alpage si cela permet de simplifier notablement le travail administratif. Lorsque les contributions sont versées à une collectivité de droit public (commune, bourgeoisie), au moins 80 % du montant sont reversés aux détenteurs de
 bétail titulaires d’un droit d’estivage.
-Art. 109a89
+Art. 109a91
 Art. 110
 
 Versement des contributions au canton
@@ -3269,6 +3285,15 @@ correspondre aux contributions prévues à l’al. 3.
 
 totale.
 
+91
+
+46
+
+Introduit par le ch. I de l’O du 29 oct. 2014 (RO 2014 3909). Abrogé par le ch. I de l’O du
+20 mai 2015, avec effet au 1er janv. 2015 (RO 2015 1743).
+
+O sur les paiements directs
+
 Titre 4
 
 Dispositions finales
@@ -3276,6 +3301,8 @@ Dispositions finales
 Art. 111
 
 Notification des décisions
+
+910.13
 
 1 Les cantons ne doivent notifier à l’OFAG les décisions relatives à l’octroi de
 
@@ -3290,18 +3317,6 @@ Exécution
 
 pas aux cantons.
 2 A cet effet, il recourt, si nécessaire, à d’autres offices fédéraux concernés.
-
-89
-
-46
-
-Introduit par le ch. I de l’O du 29 oct. 2014 (RO 2014 3909). Abrogé par le ch. I de l’O du
-20 mai 2015, avec effet au 1er janv. 2015 (RO 2015 1743).
-
-O sur les paiements directs
-
-910.13
-
 3 Il supervise l’exécution dans les cantons et, recourt, si nécessaire, à d’autres offices
 
 fédéraux ou services.
@@ -3313,7 +3328,7 @@ Art. 113
 Saisie des géodonnées
 
 A partir de la date de mise en œuvre des modèles de géodonnées visés par
-l’ordonnance du 21 mai 2008 sur la géoinformation90, mais au plus tard le 1er juin
+l’ordonnance du 21 mai 2008 sur la géoinformation92, mais au plus tard le 1er juin
 2017, les cantons enregistrent dans les systèmes d’information géographique cantonaux les surfaces et leur utilisation, ainsi que les autres objets nécessaires, en vue du
 calcul des paiements directs par exploitation.
 Art. 114
@@ -3332,27 +3347,14 @@ Dispositions transitoires
 
 1 En 2014, les dispositions de l’ordonnance du 7 décembre 1998 sur les paiements
 
-directs91 s’appliquent aux délais de demande et d’inscription, ainsi que pour la
+directs93 s’appliquent aux délais de demande et d’inscription, ainsi que pour la
 période de calcul pour la fixation des effectifs déterminants d’animaux. Pour les
 autres animaux de rente consommant des fourrages grossiers que les bovins, les
 effectifs déterminants sont fixés sur la base de la moyenne des animaux détenus dans
 l’exploitation au cours des 12 mois précédant le 2 mai.
-2 Pour les exploitants qui ont perçu des paiements directs pendant au moins trois ans
 
-entre 2007 et 2013, l’exigence de l’art. 4 concernant la formation agricole est considérée comme remplie.
-3 Les exploitants qui ont débuté avant le 31 décembre 2013 une formation continue
-
-en agriculture visée à l’art. 2, al. 1bis, let. a, de l’ordonnance du 7 décembre 1998 sur
-les paiements directs, obtiennent des paiements directs, à condition qu’ils aient
-achevé avec succès leur formation dans un délai de deux ans après la reprise de
-l’exploitation.
-4 En ce qui concerne les sociétés de personnes qui ont obtenu en 2013 des contributions en vertu de l’ordonnance du 7 décembre 1998 sur les paiements directs, l’âge
-du plus jeune exploitant fait foi jusqu’à la fin de l’année 2015.
-5 Aucune contribution pour terrains en pente visée aux art. 43 et 44 n’est versée dans
-la zone de plaine avant le 31 décembre 2016. Les surfaces dont la déclivité est
-
-90
-91
+92
+93
 
 RS 510.620
 [RO 1999 229, 2000 1105 art. 20 ch. 2, 2001 232 1310 art. 22 ch. 1 3539, 2003 1998
@@ -3365,6 +3367,20 @@ RS 510.620
 
 Promotion de l’agriculture en général
 
+2 Pour les exploitants qui ont perçu des paiements directs pendant au moins trois ans
+
+entre 2007 et 2013, l’exigence de l’art. 4 concernant la formation agricole est considérée comme remplie.
+3 Les exploitants qui ont débuté avant le 31 décembre 2013 une formation continue
+
+en agriculture visée à l’art. 2, al. 1bis, let. a, de l’ordonnance du 7 décembre 1998 sur
+les paiements directs, obtiennent des paiements directs, à condition qu’ils aient
+achevé avec succès leur formation dans un délai de deux ans après la reprise de
+l’exploitation.
+4 En ce qui concerne les sociétés de personnes qui ont obtenu en 2013 des contributions en vertu de l’ordonnance du 7 décembre 1998 sur les paiements directs, l’âge
+du plus jeune exploitant fait foi jusqu’à la fin de l’année 2015.
+5 Aucune contribution pour terrains en pente visée aux art. 43 et 44 n’est versée dans
+
+la zone de plaine avant le 31 décembre 2016. Les surfaces dont la déclivité est
 supérieure à 50 % sont classées dans la catégorie de déclivité visée à l’art. 43, al. 1,
 let. b, et donnent droit aux contributions correspondantes.
 6 Les exigences en vigueur sont valables pendant la durée du projet en cours pour les
@@ -3374,7 +3390,7 @@ en 2013 et pour les projets régionaux de mise en réseau visés à l’art. 61 
 autorisés par le canton avant la fin 2013. Le canton peut fixer une durée de projet
 plus courte pour ces projets de mise en réseaux. Pour les noyers du niveau de qualité
 II, la Confédération verse 30 francs jusqu’à la fin de la durée d’engagement.
-7 …92
+7 …94
 8 Les cantons adaptent les exigences cantonales en matière de mise en réseau visées
 
 à l’art. 62, al. 2, aux dispositions de la présente ordonnance et les transmettent à
@@ -3393,6 +3409,17 @@ charge usuelle dans la région d’estivage pour les projets de qualité du pays
 l’annexe, ch. 2.1, al. 1. Les dispositions de l’annexe 1, ch. 2.1.1 et 2.1.3, de la présente ordonnance doivent être respectées.
 12 L’inscription pour les contributions à l’utilisation efficiente des ressources (art. 77
 à 82), les contributions au système de production pour la production de lait et de
+
+94
+
+48
+
+Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4497).
+
+O sur les paiements directs
+
+910.13
+
 viande basée sur les herbages (art. 70) et les contributions à la biodiversité pour les
 prairies riveraines d’un cours d’eau (art. 55, al. 1, let. g) doit avoir lieu en même
 temps que la demande pour l’année de contributions 2014. L’inscription pour les
@@ -3406,17 +3433,6 @@ fin 2016.
 
 à litière riches en espèces de la région d’estivage en 2014, le premier contrôle de
 base doit être effectué au plus tard fin 2016.
-
-92
-
-48
-
-Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4497).
-
-O sur les paiements directs
-
-910.13
-
 15 Au moins 25 % des inscriptions aux contributions à l’utilisation efficiente des
 ressources effectuées en 2014 doivent être contrôlées en 2014.
 16 Pour ce qui concerne les cultures pérennes, déjà en place le 1er janvier 2008, la
@@ -3427,7 +3443,7 @@ l’expiration de la durée d’utilisation ordinaire.
 d’utilisation durable des ressources visé aux art. 77a et 77b LAgr, aucune contribution à l’utilisation efficiente des ressources selon les art. 77 à 81 n’est octroyée pour
 la même mesure.
 
-Art. 115a93
+Art. 115a95
 
 Disposition transitoire relative à la modification du 29 octobre 2014
 
@@ -3446,58 +3462,48 @@ bovins entre quatre mois et 160 jours.
 2 En cas de manquement visé à l’annexe 8, ch. 2.7, les contributions sont réduites au
 maximum de 100 % en 2015 et 2016.
 
-Art. 115b94
+Art. 115b96
 
 Disposition transitoire relative à la modification du 28 octobre 2015
 
 Pour le calcul de la correction linéaire selon le module complémentaire 6 et du bilan
 import-export selon le module complémentaire 7 du guide Suisse-Bilan, version
-1.895, le canton peut fixer lui-même la période de référence pour les années 2015 et
+1.897, le canton peut fixer lui-même la période de référence pour les années 2015 et
 2016. Pour les poulets de chair, la période de référence correspond à l’année civile.
-Art. 116
-
-Abrogation d’autres actes
-
-Les ordonnances suivantes sont abrogées:
-
-93
-94
 95
-
 96
-
 97
-
-1.
-
-Ordonnance du 7 décembre 1998 sur les paiements directs96;
-
-2.
-
-Ordonnance du 14 novembre 2007 sur les contributions d’estivage97;
 
 Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3909).
 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4497).
 Les modules complémentaires 6 et 7 du Suisse-Bilan sont téléchargeables sous
-www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises >Bilan de fumure équilibré > Instruction concernant la
-prise en compte des aliments appauvris en éléments nutritifs dans le cadre de SuisseBilan, édition 1.8 (modules complémentaire 6 et 7) juillet 2015
-[RO 1999 229, 2000 1105 art. 20 ch. 2, 2001 232 1310 art. 22 ch. 1 3539, 2003 1998
-5321, 2006 883 4827, 2007 6117, 2008 3777 5819, 2009 2575 6091, 2010 2319 5855,
-2011 2361 5295 5297 annexe 2 ch. 3 5453 annexe 2 ch. 3, 2013 1729]
-[RO 2007 6139, 2009 2575 ch. II 1, 2010 2321 5855 ch. II 1, 2011 5297 annexe 2 ch. 4
-5453 annexe 2 ch. II 4]
+www.blw.admin.ch > Thèmes > Paiements directs > Prestations écologiques requises
+>Bilan de fumure équilibré > Instruction concernant la prise en compte des aliments ap-
 
 49
 
 910.13
-3.
 
 Promotion de l’agriculture en général
 
-Ordonnance du 4 avril 2001 sur la qualité écologique98.
+Art. 116
+
+Abrogation d’autres actes
+
+Les ordonnances suivantes sont abrogées:
+1.
+
+Ordonnance du 7 décembre 1998 sur les paiements directs98;
+
+2.
+
+Ordonnance du 14 novembre 2007 sur les contributions d’estivage99;
+
+3.
+
+Ordonnance du 4 avril 2001 sur la qualité écologique100.
 
 Art. 117
 
@@ -3511,23 +3517,28 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2014, sous réserve des al. 2
 
 et 3.
-2 …99
+2 …101
 3 L’art. 43, al. 1, let. c, ainsi que l’annexe 7, ch. 1.2.1, let. c, entrent en vigueur le
 1er janvier 2017.
 
+pauvris en éléments nutritifs dans le cadre de Suisse-Bilan, édition 1.8 (modules complémentaire 6 et 7) juillet 2015
 98
+[RO 1999 229, 2000 1105 art. 20 ch. 2, 2001 232 1310 art. 22 ch. 1 3539, 2003 1998
+5321, 2006 883 4827, 2007 6117, 2008 3777 5819, 2009 2575 6091, 2010 2319 5855,
+2011 2361 5295 5297 annexe 2 ch. 3 5453 annexe 2 ch. 3, 2013 1729]
 99
+[RO 2007 6139, 2009 2575 ch. II 1, 2010 2321 5855 ch. II 1, 2011 5297 annexe 2 ch. 4
+5453 annexe 2 ch. II 4]
+100 [RO 2001 1310, 2003 4871, 2007 6157, 2009 6313, 2010 5855 ch. II 3]
+101 Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4497).
 
 50
-
-[RO 2001 1310, 2003 4871, 2007 6157, 2009 6313, 2010 5855 ch. II 3]
-Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4497).
 
 O sur les paiements directs
 
 910.13
 
-Annexe 1100
+Annexe 1102
 (art. 13, al. 1, 14, al. 2, 16, al. 2 et 3, 17, al. 1 et 3, 18, al. 3 à 5, 19 à 21,
 25, 115, al. 11 et 16)
 
@@ -3564,21 +3575,19 @@ Bilan de fumure
 
 Le bilan de fumure sert à montrer que les apports d’azote et de phosphore ne
 sont pas excédentaires. Le bilan est calculé à l’aide de la méthode «SuisseBilan», d’après le guide Suisse-Bilan, établie par l’OFAG et par l’Association suisse pour le développement de l’agriculture et de l’espace rural
-(AGRIDEA). L’édition 1.12101 ou 1.13102 est valable pour le calcul du bilan
+(AGRIDEA). L’édition 1.12103 ou 1.13104 est valable pour le calcul du bilan
 fourrager pour l’année civile 2015 et l’édition 1.13 pour l’année 2016.
 L’OFAG est responsable de l’autorisation des logiciels de calcul du bilan de
 fumure.
 
-100
+102
 
 Mise à jour selon le ch. II al. 1 de l’O du 29 oct. 2014 (RO 2014 3909) et le ch. II de
 l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4497).
-101 Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan,
-édition 1.12, juillet 2014.
-102 Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan,
-édition 1.13, août 2015.
+103 Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs > Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan, édition 1.12,
+juillet 2014.
+104 Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs > Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan, édition 1.13,
+août 2015.
 
 51
 
@@ -3597,7 +3606,7 @@ fumure doit être calculé chaque année. Lors du contrôle c’est le bilan de 
 L’ensemble des transferts d’engrais de ferme et d’engrais de recyclage à
 l’intérieur ou en dehors de l’agriculture ainsi qu’entre les exploitations doit
 être enregistré dans l’application Internet HODUFLU, en vertu de l’art. 14
-OSIAgr103. Seuls les transferts d’engrais de ferme et d’engrais de recyclage
+OSIAgr105. Seuls les transferts d’engrais de ferme et d’engrais de recyclage
 enregistrés dans cette application sont pris en compte dans le calcul du
 Suisse-Bilan.
 
@@ -3625,7 +3634,7 @@ n’est pas autorisée pour les prairies peu intensives. Le ch. 2.1.6 demeure r�
 Eu égard à la problématique du phosphore, les exploitations situées dans une
 aire d’alimentation (Zo) que le canton a délimitée conformément à l’art. 29,
 al. 1, let. d, de l’ordonnance du 28 octobre 1998 sur la protection des eaux
-(OPE)104 qui présentent selon «Suisse-Bilan» un taux d’auto-fertilisation en
+(OPE)106 qui présentent selon «Suisse-Bilan» un taux d’auto-fertilisation en
 phosphore (production d’éléments fertilisants avant la cession des engrais de
 ferme, divisée par le besoin des cultures en éléments fertilisants) supérieur à
 100 %, peuvent épandre au maximum 80 % de leurs besoins en phosphore. Si
@@ -3642,8 +3651,8 @@ bouclé, une marge d’erreur s’élevant au maximum à +10 % du besoin des
 cultures est admise pour l’ensemble de l’exploitation. Les cantons peuvent
 prévoir des règles plus sévères pour certaines régions ou certaines exploitations.
 
-103
-104
+105
+106
 
 52
 
@@ -3680,7 +3689,7 @@ des cultures spéciales et la garde d’animaux sans base fourragère, les canto
 peuvent exiger un bilan de fumure même si les limites prévues au ch. 2.1.9
 ne sont pas atteintes.
 2.1.11 Les rendements en MS des prairies et pâturages fixés dans le tableau 3 du
-guide Suisse-Bilan105 servent de valeurs maximales pour le bilan de fumure
+guide Suisse-Bilan107 servent de valeurs maximales pour le bilan de fumure
 équilibré. Si les rendements annoncés dépassent ces valeurs, ils doivent être
 justifiés à l’aide d’une estimation de la valeur de rendement. Le canton peut
 refuser les estimations de la valeur de rendement non plausibles. Le demandeur doit démontrer à ses frais la plausibilité de ses estimations sur demande
@@ -3704,11 +3713,10 @@ let. b, et les pâturages permanents.
 Les exploitation qui n’apportent pas d’engrais azotés ou phosphorés sont
 dispensées de l’analyse du sol, si la charge en bétail par hectare de surface
 
-105
+107
 
-Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan,
-édition 1.13, août 2015.
+Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs > Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan, édition 1.13,
+août 2015.
 
 53
 
@@ -3719,7 +3727,7 @@ Promotion de l’agriculture en général
 fertilisable ne dépasse pas les valeurs prévues au ch. 2.1.9. En outre, compte
 tenu des analyses du sol effectuées depuis le 1er janvier 1999, aucune parcelle ne doit se situer dans les classes de fertilité «riche» (D) ou «très riche»
 (E) au sens des «Données de base pour la fumure des grandes cultures et des
-herbages», édition 2009106.
+herbages», édition 2009108.
 2.2.3
 
 Les analyses doivent être effectuées par un laboratoire agréé selon des méthodes reconnues. En ce qui concerne les grandes cultures, elles doivent au
@@ -3765,7 +3773,7 @@ de la surface de l’exploitation.
 3.2.1.2 Les surfaces ne peuvent pas être utilisées à des fins agricoles ou piscicoles.
 3.2.1.3 La bordure tampon le long des fossés humides, des mares ou des étangs doit
 être large de 6 m au moins.
-106
+108
 
 54
 
@@ -3837,44 +3845,67 @@ Pour les exploitations comptant plus de 3 ha de terres ouvertes, la part annuell
 comme suit:
 en %
 
-a.
-b.
-c.
-d.
-
-céréales, au total (maïs et avoine non compris)
-blé et épeautre
-maïs
-maïs avec sous-semis, maïs avec semis sous litière, en bandes
-fraisées ou directs après engrais vert, cultures dérobées ou
-prairies artificielles
-e. prairies à maïs (autorisation d’utiliser des herbicides dans les
-lignes uniquement)
-f. avoine
-g. betteraves
-h. pommes de terre
-i. colza
-j. soja
-k. féveroles
-l. tabac
-m. pois protéagineux
-n. tournesol
-o. colza et tournesol
+a. céréales, au total (maïs et avoine non compris)
 
 66
+
+b. blé et épeautre
+
 50
+
+c. maïs
+
 40
+
+d. maïs avec sous-semis, maïs avec semis sous litière, en bandes
+fraisées ou directs après engrais vert, cultures dérobées ou
+prairies artificielles
+
 50
+
+e. prairies à maïs (autorisation d’utiliser des herbicides dans les
+lignes uniquement)
+
 60
+
+f. avoine
+
 25
+
+g. betteraves
+
 25
+
+h. pommes de terre
+
 25
+
+i. colza
+
 25
+
+j. soja
+
 25
+
+k. féveroles
+
 25
+
+l. tabac
+
 25
+
+m. pois protéagineux
+
 15
+
+n. tournesol
+
 25
+
+o. colza et tournesol
+
 33
 
 4.2.2
@@ -3898,6 +3929,12 @@ L’exploitant peut passer du système des parts de cultures selon les ch. 4.1 e
 4.2 à celui des pauses entre les cultures selon le ch. 4.3 (ou vice versa) au
 plus tôt après un délai de cinq ans.
 
+56
+
+O sur les paiements directs
+
+910.13
+
 5
 5.1
 
@@ -3907,17 +3944,10 @@ Couverture du sol
 5.1.1
 
 Pour les cultures qui sont récoltées avant le 31 août, la culture intercalaire ou
-les engrais verts doivent être semés dans la zone de plaine avant le 1er sep-
-
-56
-
-O sur les paiements directs
-
-910.13
-
-tembre et dans les zones des collines et de montagne I avant le 15 septembre.
+les engrais verts doivent être semés dans la zone de plaine avant le 1er septembre et dans les zones des collines et de montagne I avant le 15 septembre.
 La couverture du sol doit être maintenue en place au moins jusqu’au
 15 novembre.
+
 5.1.2
 
 Si le délai du 1er septembre ou du 15 septembre ne peut pas être respecté,
@@ -3956,7 +3986,7 @@ l’exploitant doit apporter la preuve qu’il a pris des mesures appropriée su
 parcelle concernée. Pour évaluer si des mesures appropriées ont été prises, il
 convient de se reporter aux mesures citées dans le tableau 2 de l’aide à
 l’exécution sur la protection des sols de l’OFAG/OFEV (aide à l’exécution
-OFAG/OFEV 2013)107. La somme de quatre points au moins par parcelle
+OFAG/OFEV 2013)109. La somme de quatre points au moins par parcelle
 concernée doit être obtenue.
 
 6
@@ -3971,14 +4001,7 @@ Les pulvérisateurs à prise de force ou autotractés utilisés pour la protecti
 phytosanitaire doivent être testés au moins toutes les quatre années civiles
 par un service agréé.
 
-6.1.2
-
-Les pulvérisateurs à prise de force ou autotractés d’une contenance de plus
-de 400 litres, doivent être équipés d’un réservoir d’eau claire pour le nettoyage aux champs de la pompe, des filtres, des conduites et des buses. Le
-rinçage de la pompe, des filtres, des conduites et des buses doit être effectué
-dans le champ.
-
-107
+109
 
 L’aide à l’exécution est disponible sous ww.bafu.admin.ch > Documentation > Publications > Eau > Protection des sols dans l’agriculture. Un module de l’aide à l’exécution
 pour la protection de l’environnement dans l’agriculture, 2013.
@@ -3988,6 +4011,13 @@ pour la protection de l’environnement dans l’agriculture, 2013.
 910.13
 
 Promotion de l’agriculture en général
+
+6.1.2
+
+Les pulvérisateurs à prise de force ou autotractés d’une contenance de plus
+de 400 litres, doivent être équipés d’un réservoir d’eau claire pour le nettoyage aux champs de la pompe, des filtres, des conduites et des buses. Le
+rinçage de la pompe, des filtres, des conduites et des buses doit être effectué
+dans le champ.
 
 6.2
 
@@ -4070,10 +4100,12 @@ tolérance, contre le puceron:
 seulement avec les produits visés au
 ch. 6.2.4.
 
-f. Pois protéagiTraitement en bande, traitement
-neux, féveroles, soja, partiel ou de surface
-tournesol, tabac
-g. Herbages
+f. Pois protéagineux, féveroles,
+soja, tournesol,
+tabac
+
+Traitement en bande, traitement
+partiel ou de surface
 
 58
 
@@ -4081,6 +4113,16 @@ Après dépassement du seuil de
 tolérance, contre le puceron:
 seulement avec les produits visés au
 ch. 6.2.4.
+
+910.13
+
+O sur les paiements directs
+
+Culture
+
+Herbicides en prélevée
+
+g. Herbages
 
 Traitement aux herbicides autorisé plante par plante.
 Avant le semis d’une culture sans labour préalable: utilisation
@@ -4092,11 +4134,9 @@ sélectifs uniquement avec une autorisation spéciale si la surface à traiter
 dépasse 20 % de la surface herbagère permanente (par an et par
 exploitation; à l’exclusion des surfaces de promotion de la biodiversité).
 
-910.13
-
-O sur les paiements directs
-
 6.2.4
+
+Insecticides en pulvérisation
 
 En ce qui concerne les nématicides, les molluscicides et les insecticides dans
 les combinaisons suivantes d’organisme nuisible par culture, les produits
@@ -4121,55 +4161,81 @@ a. Nématicides
 
 Aucun
 
+Tous les produits
+phytosanitaires
+
 b. Molluscicides
 
-Produits phytosanitaires à base Tous les autres
+Produits phytosanitaires
+à base de méthaldéhyde et
+de phosphate de fer III
+
+Tous les autres
 produits
-de méthaldéhyde et de
-phosphate de fer III
+phytosanitaires
+autorisés
+
+Criocère des céréales Produits phytosanitaires
+dans les cultures de à base de diflubenzurone,
+céréales
+de téflubenzurone et de
+spinosad
+
+Tous les autres
+produits
+phytosanitaires
+autorisés
+
+Doryphore dans les
+cultures de pommes
+de terre
+
+Produits phytosanitaires à
+base de téflubenzurone, de
+novalurone, d’azadirachtine
+ou de spinosad, ou à base de
+Bacillus thuringiensis
+
+Tous les autres
+produits
+phytosanitaires
+autorisés
+
+Puceron sur les
+pommes de terre de
+table, les pois
+protéagineux, les
+fèveroles, le tabac,
+les betteraves
+(fourragères et
+sucrières) et les
+tournesols
+
+Produits phytosanitaires à
+base de pirimicarb, pymétrozine et de flonicamide
+
+Tous les autres
+produits
+phytosanitaires
+autorisés
+
+Pyrale du maïs
+dans la culture du
+maïs grain
+
+Produits phytosanitaires sur
+Tous les autres
+la base de Trichogramme spp. produits
 phytosanitaires
 autorisés
 
 c. Insecticides
 
-Tous les produits
-phytosanitaires
+59
 
-Criocère des céréales Produits phytosanitaires à base Tous les autres
-dans les cultures de de diflubenzurone, de
-produits
-céréales
-téflubenzurone et de spinosad phytosanitaires
-autorisés
-Doryphore dans les
-cultures de pommes
-de terre
+910.13
 
-Produits phytosanitaires à base Tous les autres
-de téflubenzurone, de
-produits
-novalurone, d’azadirachtine ou phytosanitaires
-autorisés
-de spinosad, ou à base de
-Bacillus thuringiensis
-
-Puceron sur les
-Produits phytosanitaires à base Tous les autres
-pommes de terre de de pirimicarb, pymétrozine et produits
-table, les pois
-phytosanitaires
-de flonicamide
-protéagineux, les
-autorisés
-fèveroles, le tabac, les
-betteraves (fourragères
-et sucrières) et les
-tournesols
-Pyrale du maïs dans la Produits phytosanitaires sur la Tous les autres
-produits
-culture du maïs grain base de Trichogramme spp.
-phytosanitaires
-autorisés
+Promotion de l’agriculture en général
 
 6.3
 
@@ -4178,25 +4244,14 @@ Autorisations spéciales
 6.3.1
 
 Les autorisations spéciales concernant des mesures phytosanitaires peuvent
-être accordées conformément à la directive du 30 mars 2014 de la Conférence des services phytosanitaires cantonaux, approuvée par l’OFAG108. Les
+être accordées conformément à la directive du 30 mars 2014 de la Conférence des services phytosanitaires cantonaux, approuvée par l’OFAG110. Les
 autorisations spéciales sont accordées sous la forme d’autorisations individuelles ou, en cas d’épidémies, d’autorisations pour une région clairement
 définie. Elles sont accordées par écrit, limitées dans le temps et contiennent
-
-108
-
-La directive est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises.
-
-59
-
-910.13
-
-Promotion de l’agriculture en général
-
 des indications concernant la mise en place d’un témoin non traité. L’octroi
 d’autorisations individuelles va généralement de pair avec les conseils du
 service phytosanitaire compétent. Le règlement des coûts relève du domaine
 de compétence des cantons.
+
 6.3.2
 
 Les services phytosanitaires cantonaux établissent une liste des autorisations
@@ -4232,6 +4287,10 @@ b. Plants de pommes de terre
 – Protection
 phytosanitaire
 
+110
+
+60
+
 Utilisation d’aphicides (seulement pour les cultures
 sous tunnel) et d’huiles autorisée dans les étapes
 prébase et base, y compris pour la production de plants
@@ -4239,6 +4298,13 @@ certifiés de la classe A. Le traitement avec des
 aphicides (excepté pour les cultures sous tunnel) n’est
 possible qu’avec une autorisation spéciale délivrée par
 Agroscope.
+
+La directive est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
+Prestations écologiques requises.
+
+910.13
+
+O sur les paiements directs
 
 c. Semences de maïs
 – Pause entre les
@@ -4258,24 +4324,24 @@ Herbicides en prélevée autorisés en traitement de
 surface.
 
 Semences de graminées et de trèfle
+
+8
+8.1
+
 – Protection
 phytosanitaire
-
-60
 
 Utilisation d’herbicides homologués pour les herbages
 autorisée dans la production de semences de graminées
 et de trèfle. Uniquement insecticides homologués
 autorisés pour le trèfle.
 
-O sur les paiements directs
-
-910.13
-
 – Surfaces de
+promotion de
+la biodiversité
+
 Le producteur de semences doit, en principe, aménager
-promotion de la les prairies extensives et peu intensives, jachères
-biodiversité
+les prairies extensives et peu intensives, jachères
 florales et tournantes ou surfaces de promotion de la
 biodiversité avec des bandes de surface herbagère ou
 de surface à litière à une distance de plus de 300 m des
@@ -4289,9 +4355,6 @@ et fixer les contributions en conséquence. Ces surfaces
 restent imputables à la part appropriée de surfaces de
 promotion de la biodiversité exigée en rapport avec les
 PER.
-
-8
-8.1
 
 Exigences relatives aux réglementations PER des organisations
 professionnelles et des organes d’exécution nationaux
@@ -4310,7 +4373,15 @@ a. Groupe de travail suisse pour les prestations écologiques requises
 (GTPER) dans la culture maraîchère;
 b. Groupe de Travail pour la Production fruitière Intégrée en Suisse
 (GTPI);
-c. Fédération suisse pour la production écologique en viticulture (Vitiswiss).
+61
+
+910.13
+
+Promotion de l’agriculture en général
+
+c.
+
+Fédération suisse pour la production écologique en viticulture (Vitiswiss).
 
 8.1.3
 
@@ -4328,12 +4399,6 @@ a. Bio Suisse;
 b. Koordination Richtlinien Tessin und Deutschschweiz für den ökologischen Leistungsnachweis (KIP);
 c. Le Groupement pour la production intégrée dans l’Ouest de la Suisse
 (PIOCH).
-
-61
-
-910.13
-
-Promotion de l’agriculture en général
 
 8.2.2
 
@@ -4377,8 +4442,18 @@ d’eau, l’aménagement d’une bordure tampon d’un seul côté suffit.
 
 Le canton peut autoriser le non-aménagement d’une bordure tampon le long
 de haies, de bosquets champêtres et des berges boisées lorsque:
-a. des conditions techniques particulières, telles qu’une largeur insuffisante entre deux haies, l’exigent; ou
-b. la haie n’est pas située sur la surface de l’exploitation.
+
+62
+
+O sur les paiements directs
+
+a.
+b.
+
+910.13
+
+des conditions techniques particulières, telles qu’une largeur insuffisante entre deux haies, l’exigent; ou
+la haie n’est pas située sur la surface de l’exploitation.
 
 9.5
 
@@ -4392,32 +4467,24 @@ moins doit être aménagée, qui ne doit pas être labourée. Les traitements
 plante par plante pour les plantes posant des problèmes, ainsi que la fumure,
 sont autorisés, excepté sur les trois premiers mètres. Concernant les cours
 d’eau pour lesquels un espace réservé au cours d’eau au sens de l’art. 41a
-OEaux109 a été fixé ou pour lesquels un espace réservé au cours d’eau n’a
+OEaux111 a été fixé ou pour lesquels un espace réservé au cours d’eau n’a
 expressément pas été fixé, conformément à l’art. 41a, al. 5 OEaux, la bordure se mesure à partir de la ligne du rivage. Concernant les autres cours
 d’eau et les plans d’eau, la bordure se mesure à partir de la limite supérieure
-
-109
-
-62
-
-RS 814.201
-
-O sur les paiements directs
-
-910.13
-
 de la berge conformément à la brochure «Bordures tampon, Comment les
-mesurer, comment les exploiter?», KIP/PIOCH 2009110.
+mesurer, comment les exploiter?», KIP/PIOCH 2009112.
+
 9.7
 
-110
-111
-
 Les prescriptions en matière d’exploitation et la largeur des bordures tampon
-doivent être respectées conformément à l’art. 18a et 18b LPN111, le long des
+doivent être respectées conformément à l’art. 18a et 18b LPN113, le long des
 bas-marais, des sites de reproduction de batraciens et des prairies et pâturages secs.
 
-La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6
+111
+112
+113
+
+RS 814.201
+La brochure peut être obtenue auprès d’Agridea, 1000 Lausanne 6.
 RS 451
 
 63
@@ -4429,8 +4496,8 @@ Promotion de l’agriculture en général
 Annexe 2
 (art. 29, al. 2, 33, 34, al. 3, 38, al. 1, 40, al. 3, et 48)
 
-Dispositions particulières concernant l’estivage et la région
-d’estivage
+Dispositions particulières concernant l’estivage et
+la région d’estivage
 1
 
 Surfaces interdites au pacage
@@ -4530,11 +4597,12 @@ jusqu’à 1000 m
 1000 à 1400 m
 plus de 1400 m
 
-Troupeau sous surveil- 6–10
-lance permanente d’un 5–8
-berger ou pâturage
-3–6
-tournant
+6–10
+Troupeau sous
+5–8
+surveillance
+permanente d’un berger 3–6
+ou pâturage tournant
 
 0,5–0,9
 0,4–0,7
@@ -4560,10 +4628,11 @@ du bétail bovin; terrains moyennement
 escarpés, rendement et composition
 floristique moyens
 
-Troupeau sous surveil- 4–5
-lance permanente d’un
-berger ou pâturage
-tournant
+4–5
+Troupeau sous
+surveillance
+permanente d’un berger
+ou pâturage tournant
 
 0,3–0,5
 
@@ -4575,13 +4644,15 @@ Autres pâturages
 
 Surfaces d’altitude:
 Au-dessus des zones encore favorables au
-pacage du bétail bovin; terrains moyennement escarpés, rendement et composition
-floristique moyens
+pacage du bétail bovin; terrains
+moyennement escarpés, rendement et
+composition floristique moyens
 
-Troupeau sous surveil- 2–3
-lance permanente
-d’un berger ou pâturage
-tournant
+2–3
+Troupeau sous
+surveillance
+permanente d’un berger
+ou pâturage tournant
 
 0,2–0,3
 
@@ -4591,7 +4662,10 @@ Autres pâturages
 
 Au-dessous de la
 limite de la forêt
-Terrains moyennement raides, rendement et composition
+Terrains
+moyennement raides,
+rendement et
+composition
 floristique moyens
 
 a
@@ -4780,7 +4854,7 @@ carte.
 
 O sur les paiements directs
 
-Annexe 4112
+Annexe 4114
 (art. 58, al. 1, 2, 4 et 9, 59, al. 1, 62, al. 1, let. a, et 2)
 
 Conditions que doivent remplir les surfaces de promotion
@@ -4842,7 +4916,7 @@ Une fumure d’au maximum 30 kg d’azote assimilable est autorisée par
 hectare et par an. L’apport d’azote n’est autorisé que sous la forme de fumier
 ou de compost. Si l’ensemble de l’exploitation est seulement équipé de systèmes à lisier complet, de petits apports de lisier complet dilué sont autorisés
 
-112
+114
 
 Mise à jour selon le ch. II al. 1 de l’O du 29 oct. 2014 (RO 2014 3909) et le ch. II de
 l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4497).
@@ -5050,7 +5124,7 @@ pacage entre le 1er septembre et le 30 novembre.
 
 La largeur maximale ne doit pas dépasser 12 m. Pour les cours d’eau importants, la largeur maximale peut correspondre à la distance entre le cours
 d’eau et la limite de l’espace réservé aux cours d’eau fixé à l’art. 41a
-OEaux113.
+OEaux115.
 
 8
 8.1
@@ -5074,7 +5148,7 @@ moins de l’année suivant l’année de contributions.
 Après une jachère, la même parcelle ne peut être réaffectée à cette fin qu’à
 partir de la quatrième période de végétation au plus tôt. Si le site s’y prête, le
 
-113
+115
 
 72
 
@@ -5120,7 +5194,7 @@ deuxième ou de la troisième année de contributions (jachères tournantes bisa
 
 La surface mise en jachère tournante ne peut être fauchée qu’entre le
 1er octobre et le 15 mars. Le canton peut autoriser une fauche supplémentaire
-après le 1er juillet pour les surfaces situées dans l’aire d’alimentation Zo visée à l’art. 29 OEaux114.
+après le 1er juillet pour les surfaces situées dans l’aire d’alimentation Zo visée à l’art. 29 OEaux116.
 
 9.1.4
 
@@ -5143,7 +5217,7 @@ b. sont ensemencées de céréales, de colza, de tournesols, de légumineuses
 surface lorsque les circonstances le justifient. Le droit aux contributions est
 supprimé pour l’année où le désherbage a été effectué.
 
-114
+116
 
 RS 814.201
 
@@ -5244,8 +5318,8 @@ Dimension de la surface corrélée selon le ch. 12.2.9
 
 plus de 200
 
-0,5 are par arbre du 1er au 200e arbre et 0,25 are
-par arbre à partir du 201e arbre
+0,5 are par arbre du 1er au 200e arbre et 0,25 are par
+arbre à partir du 201e arbre
 
 75
 
@@ -5318,12 +5392,12 @@ région d’estivage
 Niveau de qualité II
 
 15.1.1 Des contributions sont octroyées pour les prairies, les pâturages et les surfaces à litière utilisés à des fins d’économie alpestre en région d’estivage.
-Les surfaces à litière sont les surfaces visées à l’art. 21 OTerm115. Les prairies de fauche situées dans la région d’estivage qui font partie des surfaces
+Les surfaces à litière sont les surfaces visées à l’art. 21 OTerm117. Les prairies de fauche situées dans la région d’estivage qui font partie des surfaces
 herbagères permanentes ne donnent pas droit à ces contributions.
 15.1.2 Les plantes visées à l’art. 59, indicatrices d’un sol pauvre en substances
 fertilisantes et d’une végétation riche en espèces, se rencontrent régulièrement.
 15.1.3 Des contributions peuvent être octroyées pour les objets faisant partie
-d’inventaires d’importance nationale, visés à l’art. 18a LPN116, lorsqu’ils
+d’inventaires d’importance nationale, visés à l’art. 18a LPN118, lorsqu’ils
 sont annoncés comme surfaces de promotion de la biodiversité en région
 d’estivage, que leur protection est garantie au moyen de conventions conclues entre le canton et les exploitants et qu’ils satisfont aux exigences correspondantes.
 15.1.4 La qualité écologique de l’objet ainsi que sa superficie restent pour le moins
@@ -5340,8 +5414,8 @@ Niveau de qualité I
 16.1.1 Définition: milieux naturels présentant un intérêt écologique, mais qui ne
 correspondent pas aux éléments visés aux ch. 1 à 15.
 
-115
-116
+117
+118
 
 RS 910.91
 RS 451
@@ -5524,7 +5598,7 @@ en matière de mise en réseau (ch. 2 à 4).
 
 O sur les paiements directs
 
-Annexe 5117
+Annexe 5119
 (art. 71, al. 1 et 4)
 
 Exigences spécifiques du programme pour la production de lait
@@ -5573,7 +5647,7 @@ fourrage de base.
 La ration annuelle par animal correspond à la consommation de MS totale
 d’une année.
 
-117
+119
 
 Mise à jour selon le ch. II al. 1 de l’O du 29 oct. 2014 (RO 2014 3909) et le ch. II de
 l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4497).
@@ -5603,7 +5677,7 @@ Exigences relatives au bilan fourrager
 L’exploitant doit établir chaque année un bilan fourrager prouvant qu’il
 remplit les exigences. Le bilan est calculé à l’aide de la méthode PLVH
 (production de lait et de viande basée sur les herbages) de l’OFAG. Celle-ci
-se fonde sur le guide Suisse-Bilan. L’édition 1.12118 ou 1.13119 est valable
+se fonde sur le guide Suisse-Bilan. L’édition 1.12120 ou 1.13121 est valable
 pour le calcul du bilan fourrager pour l’année civile 2015 et l’édition 1.13
 pour l’année 2016. L’OFAG est responsable de l’autorisation des autres
 logiciels de calcul du bilan fourrager.
@@ -5611,12 +5685,12 @@ logiciels de calcul du bilan fourrager.
 3.2
 
 Le bilan fourrager est établi globalement pour tous les animaux consommant
-des fourrages grossiers au sens de l’art. 27, al. 2, OTerm120.
+des fourrages grossiers au sens de l’art. 27, al. 2, OTerm122.
 
 3.3
 
 Les rendements en MS des prairies et pâturages fixés dans le tableau 3 du
-guide Suisse-Bilan121 servent de valeurs maximales pour le bilan fourrager.
+guide Suisse-Bilan123 servent de valeurs maximales pour le bilan fourrager.
 Si les rendements annoncés dépassent ces valeurs, ils doivent être justifiés à
 l’aide d’une estimation de la valeur de rendement. Le canton peut refuser les
 estimations de la valeur de rendement non plausibles. Le demandeur doit
@@ -5643,18 +5717,15 @@ Le bilan fourrager clôturé de l’année précédente doit être vérifié dan
 cadre du contrôle du Suisse-Bilan. Il faut notamment vérifier si les données
 du bilan fourrager correspondent à celles de Suisse-Bilan.
 
-118
+120
 
-Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan,
-édition 1.12, juillet 2014.
-119 Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan,
-édition 1.13, août 2015.
-120 RS 910.91
-121 Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs >
-Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan,
-édition 1.13, août 2015.
+Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs > Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan, édition 1.12,
+juillet 2014.
+121 Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs > Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan, édition 1.13,
+août 2015.
+122 RS 910.91
+123 Le guide est disponible sous www.blw.admin.ch > Thèmes > Paiements directs > Prestations écologiques requises >Bilan de fumure équilibré > Guide Suisse-Bilan, édition 1.13,
+août 2015.
 
 82
 
@@ -5677,7 +5748,7 @@ fourrage qui ressortent des bulletins de livraison.
 
 Promotion de l’agriculture en général
 
-Annexe 6122
+Annexe 6124
 (art. 74, al. 4 et 6, 75, al. 2, 4 et 5, et 76, al. 1)
 
 Exigences spécifiques auxquelles doivent satisfaire les
@@ -5728,7 +5799,7 @@ au plus, après la mise bas; les animaux ne peuvent pas être entravés;
 f. dans le cas des animaux malades ou blessés; seules sont possibles les
 exceptions qui ont un lien direct avec la maladie ou la blessure de
 
-122
+124
 
 84
 
@@ -5951,8 +6022,7 @@ suffisante est admise comme litière, lorsque la température dans la porcherie 
 20 °C chez les porcelets sevrés,
 15 °C chez les porcs à l’engrais et les porcs de renouvellement pesant
 jusqu’à 60 kg,
-9 °C chez les animaux pesants plus de 60 kg (y compris les verrats
-reproducteurs et les truies d’élevage non allaitantes);
+9 °C chez les animaux pesants plus de 60 kg (y compris les verrats reproducteurs et les truies d’élevage non allaitantes);
 
 87
 
@@ -5968,7 +6038,7 @@ animaux n’aient pas accès à la nourriture pendant une période ininterrompue
 4.3
 
 Dans les systèmes à compost, les animaux doivent disposer d’une aire de
-repos au sens de l’annexe 1 de l’ordonnance du 23 avril 2008 sur la protection des animaux123, située en dehors de l’aire à compost. Cette exigence ne
+repos au sens de l’annexe 1 de l’ordonnance du 23 avril 2008 sur la protection des animaux125, située en dehors de l’aire à compost. Cette exigence ne
 vaut pas pour les box dans lesquels sont gardés les porcelets sevrés, lorsque
 la surface du box à l’intérieur de la porcherie est de 0,6 m2 au moins par
 animal.
@@ -6012,7 +6082,7 @@ Les lapines doivent être gardées en groupes.
 Chaque portée doit disposer d’un nid séparé couvert de litière et d’une
 superficie d’au moins 0,10 m2.
 
-123
+125
 
 88
 
@@ -6178,8 +6248,8 @@ de paille).
 
 6.8
 
-Dispositions concernant la documentation et les contrôles relatifs à toutes
-les catégories de volaille de rente
+Dispositions concernant la documentation et les contrôles relatifs à toutes les
+catégories de volaille de rente
 6.9
 
 Lors du contrôle, l’exploitant doit pouvoir présenter un croquis à jour du
@@ -6243,13 +6313,13 @@ Dimensions minimales
 Animaux
 
 Surface de l’ACE
-(la surface entière est recouverte de
-litière)
+(la surface entière est recouverte
+de litière)
 
-Pour les effectifs de plus de 100 animaux:
-largeur des ouvertures du poulailler donnant sur l’ACE
-et (pour ce qui est des SRPA) des ouvertures donnant
-sur l’extérieur
+Pour les effectifs de plus de 100 animaux: largeur des
+ouvertures du poulailler donnant sur l’ACE et (pour ce
+qui est des SRPA) des ouvertures donnant sur
+l’extérieur
 
 Poules et coqs – au moins 43 m2 par
 1000 animaux
@@ -6259,8 +6329,8 @@ Poules et coqs – au moins 43 m2 par
 – 0,7 m au moins par ouverture.
 
 Jeunes poules, – au moins 32 m2 par
-jeunes coqs et
 1000 animaux
+jeunes coqs et
 poussins pour
 la production
 d’œufs (dès
@@ -6280,24 +6350,27 @@ Promotion de l’agriculture en général
 Animaux
 
 Surface de l’ACE
-(la surface entière est recouverte de
-litière)
+(la surface entière est recouverte
+de litière)
+
+Pour les effectifs de plus de 100 animaux: largeur des
+ouvertures du poulailler donnant sur l’ACE et (pour ce
+qui est des SRPA) des ouvertures donnant sur
+l’extérieur
 
 Poulets
 de chair
 
-– au moins 20 % de
-–
-la surface du sol à
-l’intérieur du poulailler
-–
-–
+– au moins 20 %
+de la surface du sol
+à l’intérieur du
+poulailler
 
-au total, 2 m courants au moins par
+– au total, 2 m courants au moins par
 100 m2 de la surface du sol à
 l’intérieur du poulailler
-0,7 m au moins par ouverture,
-SST uniquement: les ouvertures du
+– 0,7 m au moins par ouverture,
+– SST uniquement: les ouvertures du
 poulailler donnant sur l’ACE doivent
 être aménagées de telle sorte que la
 distance la plus longue à parcourir
@@ -6306,21 +6379,15 @@ ouverture ne dépasse pas 20 m.
 
 Dindes
 
-– au moins 20 % de la
-–
-surface du sol à
-l’intérieur du poulailler
-–
+– au moins 20 %
+de la surface du sol
+à l’intérieur du
+poulailler
 
-au total, 2 m courants au moins
-par 100 m2 de la surface du sol à
+– au total, 2 m courants au moins par
+100 m2 de la surface du sol à
 l’intérieur du poulailler
-0,7 m au moins par ouverture.
-
-Pour les effectifs de plus de 100 animaux:
-largeur des ouvertures du poulailler donnant sur l’ACE
-et (pour ce qui est des SRPA) des ouvertures donnant
-sur l’extérieur
+– 0,7 m au moins par ouverture.
 
 1.3
 
@@ -6419,7 +6486,7 @@ Equivalence par rapport aux matelas de paille
 Pour les animaux femelles, est considérée comme équivalent à un matelas de
 paille, la marque de couche pour laquelle un institut de recherche accrédité
 pour le domaine d’application correspondant à la norme SN EN ISO/IEC
-17025124 prouve au moyen d’un rapport d’essai:
+17025126 prouve au moyen d’un rapport d’essai:
 a. qu’il a examiné 100 vaches au moins, gardées dans trois exploitations
 au moins, en respectant les dispositions visées aux ch. 1.4 à 1.6;
 b. que les exigences visées au ch. 1.7 sont remplies compte tenu de tous
@@ -6432,7 +6499,7 @@ d. que les exigences visées au ch. 1.9 sont remplies.
 Pour les animaux mâles, est considérée comme équivalent à un matelas de
 paille, la marque de couche pour laquelle un institut de recherche accrédité
 
-124
+126
 
 La norme peut être commandée auprès du l’Association Suisse de Normalisation (SNV),
 Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
@@ -6525,11 +6592,11 @@ Pour que le contrôleur SST puisse vérifier quel produit est utilisé, l’agri
 pouvoir lui présenter un document établi par l’entreprise fournisseuse indiquant le
 nom et le numéro d’autorisation OSAV de ce produit ainsi que la date de l’installation.
 
-D.
+D
 1
 1.1
 
-125
+127
 
 Exigences SRPA spécifiques aux différentes catégories
 d’animaux et exigences auxquelles doivent satisfaire la
@@ -6546,7 +6613,7 @@ pour les animaux qui peuvent sortir en permanence pendant un
 laps de temps déterminé, le journal des sorties ne doit mentionner
 que le premier et le dernier jour de ce laps de temps;
 – au surplus, pour les élevages de chevaux, les dispositions de
-l’art. 61, al. 4 et 5, de l’ordonnance du 23 avril 2008 sur la protection des animaux125 s’appliquent aux sorties.
+l’art. 61, al. 4 et 5, de l’ordonnance du 23 avril 2008 sur la protection des animaux127 s’appliquent aux sorties.
 b. Une dérogation aux dispositions visées à la let. a est admise dans les situations suivantes:
 
 RS 455.1
@@ -6880,6 +6947,8 @@ Jeunes animaux jusqu’à 120 jours
 1
 2
 
+3.2
+
 100
 
 2,5
@@ -6892,15 +6961,14 @@ La surface totale comprend l’aire de repos, l’aire d’alimentation et l’a
 d’exercice (y compris l’aire d’exercice accessible en permanence aux animaux).
 Les deux derniers mois précédant la date probable de mise bas
 
+Aire d’exercice non accessible en permanence pour des animaux détenus
+dans une stabulation libre
+a. surfaces minimales
+
 910.13
 
 O sur les paiements directs
 
-3.2
-
-Aire d’exercice non accessible en permanence pour des animaux détenus
-dans une stabulation libre
-a. surfaces minimales
 Animaux
 
 Surface minimale de l’aire
@@ -6942,8 +7010,8 @@ d’exercice, m2/animal
 avec cornes
 
 Vaches, génisses en état de gestation avancée1 et
-12
 taureaux d’élevage
+12
 Jeunes animaux de plus de 400 kg
 10
 Jeunes animaux de 300 à 400 kg
@@ -6986,6 +7054,11 @@ cm
 
 – accessible en permanence, au
 moins … m2/animal
+– Non accessible en permanence,
+au moins … m2/animal
+
+> 175
+cm
 
 12
 
@@ -6997,29 +7070,7 @@ moins … m2/animal
 
 24
 
-> 175
-cm
-
 24
-
-101
-
-910.13
-
-Promotion de l’agriculture en général
-
-Surface de l’aire d’exercice
-
-Hauteur au garrot de l’animal
-< 120 120–134 134–148 148–162 162–175
-cm
-cm
-cm
-cm
-cm
-
-– Non accessible en permanence,
-au moins … m2/animal
 
 18
 
@@ -7029,15 +7080,18 @@ au moins … m2/animal
 
 30
 
-> 175
-cm
-
 36
 
 36
 
 Si plusieurs animaux se trouvent en même temps dans l’aire d’exercice, la
-surface minimale correspond à la somme des surfaces minimales individuelles. Si un groupe comprend au moins cinq animaux, la surface peut être
+surface minimale correspond à la somme des surfaces minimales indivi101
+
+910.13
+
+Promotion de l’agriculture en général
+
+duelles. Si un groupe comprend au moins cinq animaux, la surface peut être
 réduite de 20 % au plus.
 b. surface non couverte
 50 %, au moins, de la surface minimale doit être non couverte.
@@ -7057,6 +7111,8 @@ moins, doivent être non couverts.
 
 Aire d’exercice pour les porcins
 a.
+
+surfaces minimales
 
 Animaux
 
@@ -7079,19 +7135,11 @@ moins de 60 kg
 
 b.
 
-102
-
-surfaces minimales
-
 0,65
 0,45
 
 surface non couverte:
 50 %, au moins, de la surface minimale doit être non couverts.
-
-O sur les paiements directs
-
-910.13
 
 7
 
@@ -7112,6 +7160,12 @@ buffles d’Asie et les porcs, doivent être clôturés.
 La surface du pâturage destiné aux bovins et aux buffles d’Asie, aux chèvres
 et aux moutons doit être calculée de manière à ce que les animaux puissent
 couvrir une partie substantielle de leur besoin quotidien de fourrage grossier.
+
+102
+
+O sur les paiements directs
+
+910.13
 
 7.4
 
@@ -7137,7 +7191,7 @@ les ouvertures de l’ACE donnant sur l’extérieur (let. B, ch. 1.2 et 1.3).
 
 Promotion de l’agriculture en général
 
-Annexe 7126
+Annexe 7128
 (art. 61, al. 4, 63, al. 4, 83, al. 1, et 86, al. 3)
 
 Taux des contributions
@@ -7172,7 +7226,7 @@ La contribution pour des surfaces en pente s’élève par hectare et par an à:
 a. surfaces en pente présentant une déclivité de 18 à 35 %
 410 fr.
 b. surfaces en pente présentant une déclivité de plus de 35 à 50 % 700 fr.
-c.127 …
+c.129 …
 
 1.3
 
@@ -7199,12 +7253,12 @@ b. vignobles en pente présentant une déclivité de plus de 50 %
 3000 fr.
 c. vignobles en terrasses, présentant une déclivité de plus de 30 % 5000 fr.
 
-126
+128
 
 Mise à jour selon le ch. II al. 1 de l’O du 29 oct. 2014 (RO 2014 3909) et le ch. II des
 O du 20 mai 2015 (RO 2015 1743) et du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4497).
-127 Pas encore en vigueur. Voir l’art. 118, al. 3, ci-dessus.
+129 Pas encore en vigueur. Voir l’art. 118, al. 3, ci-dessus.
 
 104
 
@@ -7299,8 +7353,7 @@ Promotion de l’agriculture en général
 
 2.2
 
-Contribution pour la production dans des conditions
-difficiles
+Contribution pour la production dans des conditions difficiles
 
 2.2.1
 
@@ -7337,13 +7390,6 @@ Contribution à la qualité
 Les contributions sont les suivantes:
 Contribution pour la qualité
 selon le niveau de qualité
-
-1.
-
-2.
-
-3.
-
 I
 
 II
@@ -7394,8 +7440,6 @@ b. zones de montagne III et IV
 1200
 1000
 
-4.
-
 Pâturages extensifs et pâturages boisés
 
 450
@@ -7416,6 +7460,20 @@ Jachère florale
 
 3800
 
+7.
+
+Jachère tournante
+
+3300
+
+1.
+
+2.
+
+3.
+
+4.
+
 106
 
 910.13
@@ -7424,6 +7482,15 @@ O sur les paiements directs
 
 Contribution pour la qualité
 selon le niveau de qualité
+
+8.
+
+Bandes culturales extensives
+
+9.
+
+Ourlet sur terres assolées
+
 I
 
 II
@@ -7432,22 +7499,7 @@ fr./ha et an
 
 fr./ha et an
 
-7.
-
-Jachère tournante
-
-3300
-
-8.
-
-Bandes culturales extensives
-
 2300
-
-9.
-
-Ourlet sur terres assolées
-
 3300
 
 10. Surfaces viticoles présentant une biodiversité
@@ -7455,16 +7507,16 @@ naturelle
 
 –
 
-1100
-
 11. Prairies riveraines d’un cours d’eau
 
 450
 
-12. Surfaces herbagères et surfaces à litière riches
-en espèces dans la région d’estivage
+12. Surfaces herbagères et surfaces à litière riches en
+espèces dans la région d’estivage
 
 –
+
+1100
 
 13. Surface de promotion de la biodiversité spécifique –
 de la région
@@ -7523,9 +7575,7 @@ La Confédération prend en charge au maximum 90 % des montants suivants
 par an:
 a. par ha de pâturage extensif et pâturage boisé
 500 fr.
-b. par ha de surfaces visées au ch. 3.1.1, ch. 1 à 3,
-5 à 11 et 13
-1000 fr.
+b. par ha de surfaces visées au ch. 3.1.1, ch. 1 à 3, 5 à 11 et 13 1000 fr.
 c. par arbre visé au ch. 3.1.2, ch. 1 et 2
 5 fr.
 
@@ -7582,12 +7632,6 @@ La contribution pour la production de lait et de viande basée sur les herbages
 s’élève à 200 francs par hectare de surface herbagère de l’exploitation, par
 an.
 
-108
-
-O sur les paiements directs
-
-910.13
-
 5.4
 
 Contribution pour des systèmes de stabulation particulièrement
@@ -7596,16 +7640,28 @@ respectueux des animaux (SST)
 5.4.1
 
 Le montant des contributions SST s’élève, par UGB et par an, à:
-a. bovins et buffles d’Asie, âgés de plus de 160 jours, équidés
-de plus de 30 mois et animaux de l’espèce caprine de plus
-d’un an
-90 fr.
-b. porcs, à l’exception des porcelets allaités
-155 fr.
-c. poules pour la production d’œufs à couver et d’œufs de
+
+108
+
+O sur les paiements directs
+
+a.
+b.
+c.
+
+bovins et buffles d’Asie, âgés de plus de 160 jours, équidés de plus de 30 mois et animaux de l’espèce caprine de
+plus d’un an
+porcs, à l’exception des porcelets allaités
+poules pour la production d’œufs à couver et d’œufs de
 consommation, coqs, jeunes poules, jeunes coqs et
 poussins pour la production d’œufs, poulets de chair et
 dindes ainsi que lapins
+
+910.13
+
+90 fr.
+155 fr.
+
 280 fr.
 
 5.5
@@ -7615,8 +7671,7 @@ Contribution pour les sorties régulières en plein air (SRPA)
 5.5.1
 
 Le montant des contributions SRPA s’élève, par UGB et par an, à:
-a. bovins et buffles d’Asie, âgés de plus de 160 jours, équidés,
-ovins et animaux de l’espèce caprine de plus d’un an,
+a. bovins et buffles d’Asie, âgés de plus de 160 jours, équidés, ovins et animaux de l’espèce caprine de plus d’un an,
 agneaux de pâturage et lapins
 190 fr.
 b. bovins et buffles d’Asie jusqu’à l’âge de 160 jours
@@ -7626,8 +7681,7 @@ c. truies d’élevage non allaitantes
 d. autres porcs, à l’exception des porcelets allaités
 165 fr.
 e. poules pour la production d’œufs à couver et d’œufs de
-consommation, coqs, jeunes poules, jeunes coqs et poussins
-pour la production d’œufs, poulets de chair et dindes
+consommation, coqs, jeunes poules, jeunes coqs et poussins pour la production d’œufs, poulets de chair et dindes
 290 fr.
 
 6
@@ -7694,11 +7748,10 @@ contribution.
 
 110
 
-910.13
-
 O sur les paiements directs
 
-Annexe 8128
+910.13
+Annexe 8130
 (art. 105, al. 1)
 
 Réduction des paiements directs
@@ -7744,8 +7797,8 @@ en raison du manque d’informations.
 
 1.5
 
-Le canton ou l’organe de contrôle peut facturer à l’exploitant les frais supplémentaires occasionnés par l’envoi ultérieur de documents et liés aux ch.
-2.1.3 et 2.1.4.
+Le canton ou l’organe de contrôle peut facturer à l’exploitant les frais supplémentaires occasionnés par l’envoi ultérieur de documents et liés aux
+ch. 2.1.3 et 2.1.4.
 
 1.6
 
@@ -7753,11 +7806,10 @@ Dans des situations spéciales justifiées, et si la somme de toutes les réduct
 concernée, le canton peut augmenter ou diminuer les réductions de 25 % au
 maximum. Il notifie ces décisions à l’OFAG.
 
-128
+130
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du 29 oct. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 3909). Mise à jour selon le ch. II de l’O du 28 oct. 2015,
-en vigueur depuis le 1er janv. 2016 (RO 2015 4497).
+Nouvelle teneur selon le ch. II al. 2 de l’O du 29 oct. 2014 (RO 2014 3909). Mise à jour
+selon le ch. II des O du 28 oct. 2015 (RO 2015 4497) et du 16 sept. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3291).
 
 111
 
@@ -7805,59 +7857,61 @@ récidive
 à partir de la troisième
 récidive
 
-200 fr.
-400 fr.
-100 % des contributions concernées
-
-b. Inscription hors délais.
-Le contrôle ne peut pas
-être effectué correctement
+b. Inscription hors délais. Le
+contrôle ne peut pas être
+effectué correctement
 (art. 97)
-
-100 % des contributions concernées
-
 c. Inscription incomplète ou
 lacunaire (art. 97)
 
+2.1.3
+
+100 % des contributions
+concernées
+100 % des contributions
+concernées
+
 Délai pour compléter ou
 corriger
-
-2.1.3
 
 Dépôt de la demande
 
 Manquement concernant le point
 de contrôle
 
+a. Dépôt hors délais,
+le contrôle peut être
+effectué correctement
+(art. 98 à 100)
+b. Dépôt hors délais. Le
+contrôle ne peut pas être
+effectué correctement (art. 98
+à 100)
+c. Demande incomplète ou
+lacunaire (art. 98 à 100)
+
+112
+
+200 fr.
+400 fr.
+
 Réduction ou mesure
 
-a. Dépôt hors délais, le
 première constatation
-contrôle peut être effectué
 première et seconde
-correctement (art. 98 à 100) récidive
+récidive
 à partir de la troisième
 récidive
 
 200 fr.
 400 fr.
-
-b. Dépôt hors délais. Le
-contrôle ne peut pas être
-effectué correctement
-(art. 98 à 100)
-
-100 % des contributions concernées
-
-c. Demande incomplète ou
-lacunaire (art. 98 à 100)
+100 % des contributions
+concernées
+100 % des contributions
+concernées
 
 Délai pour compléter ou
 corriger
-
-112
-
-100 % des contributions concernées
 
 910.13
 
@@ -7870,39 +7924,36 @@ Contrôle dans l’exploitation
 Manquement concernant le point
 de contrôle
 
-Réduction
-
 a. Entraves aux contrôles;
-manque de collaboration
-ou menaces conduisant
-à des charges supplémentaires (art. 105)
-
-Manque de collaboration
-ou menaces dans le domaine des PER et le la
-protection des animaux
-Autres domaines
-
-10 % des tous les paiements
-directs, au min. 2000 fr., au
-max. 10 000 fr.
-
-b. Refus du contrôle
+manque de collaboration ou
+menaces conduisant à des
+charges supplémentaires
 (art. 105)
 
-Refus dans le domaine
+Réduction
+
+Manque de collaboration ou 10 % des tous les paiements
+directs, au min. 2000 fr., au
+menaces dans le
+max. 10 000 fr.
+domaine des PER et le la
+protection des animaux
+Autres domaines
+10 % des contributions
+concernées; au min. 200 fr., au
+max. 2000 fr.
+
+b. Refus du contrôle (art. 105) Refus dans le domaine
 des PER et le la protection
 des animaux
 Autres domaines
 
-100 % de tous les paiements
-directs
-
 2.1.5
 
-10 % des contributions concernées; au min. 200 fr., au max.
-2000 fr.
-
-120 % des contributions concernées
+100 % de tous les paiements
+directs
+120 % des contributions
+concernées
 
 Données spécifiques, cultures, récoltes et mise en valeur
 
@@ -7912,40 +7963,37 @@ de contrôle
 Réduction
 
 a. Cultures ne faisant pas
-Déclaration incorrecte
+Déclaration incorrecte de
 l’objet de contributions
-de la culture ou de
-extenso (art. 98, 100 et 105) la variété
+la culture ou de la variété
+extenso (art. 98, 100 et 105)
 
 Correction des données et
-réduction supplémentaire
-de 500 fr.
+réduction supplémentaire de
+500 fr.
 
-b. Cultures faisant l’objet
-de contributions extenso
-(obligations en matière
-de récolte) (art. 98, 100
-et 105)
-
-Correction des données et
-réduction supplémentaire
-de 500 fr.
+b. Cultures faisant l’objet de
+contributions extenso
+(obligations en matière de
+récolte) (art. 98, 100 et 105)
 
 2.1.6
 
 Les cultures et variétés
-présentes sur la surface
-ne correspondent pas à
-la déclaration
+Correction des données et
+présentes sur la surface ne réduction supplémentaire de
+correspondent pas à la
+500 fr.
+déclaration
 La culture n’a pas été
-récoltée à maturité ou
-il n’y a pas eu d’utilisation
+120 % des contributions
+récoltée à maturité ou il
+concernées
+n’y a pas eu d’utilisation
 normale de la récolte
 (utilisation agricole,
-technique ou industrielle
-de la récolte)
-
-120 % des contributions concernées
+technique ou industrielle de
+la récolte)
 
 Données sur les surfaces et les arbres
 
@@ -7987,8 +8035,8 @@ pente (art. 98, 100 et 105)
 correctes
 La surface ou partie de
 surface n’est pas classée
-dans la bonne catégorie
-de déclivité
+dans la bonne catégorie de
+déclivité
 
 Pour tous les manquements:
 correction des données, nouveau
@@ -7998,12 +8046,9 @@ réduction supplémentaire de
 1000 fr.
 
 c. Déclaration incorrecte
-relative des surfaces
-selon la zone
-(art. 98, 100 et 105)
-
 Les données concernant la
-zone ne sont pas correctes
+relative des surfaces selon la zone ne sont pas correctes
+zone (art. 98, 100 et 105)
 La surface ou partie de
 surface n’est pas classée
 dans la bonne zone
@@ -8018,24 +8063,24 @@ arbres isolés et des arbres
 fruitiers haute-tige (art. 98,
 100 et 105)
 
+Correction
+Correction des données et
+réduction supplémentaire de
+50 fr. par arbre concerné
+Pour tous les manquements:
+correction des données et
+réduction supplémentaire de
+50 fr. par arbre concerné
+
 Indication trop basse
 Indication trop élevée
 
-Correction
-Correction des données et
-réduction supplémentaire
-de 50 fr. par arbre concerné
-Pour tous les manquements:
-correction des données et
-réduction supplémentaire
-de 50 fr. par arbre concerné
-
-e. Déclaration incorrecte
-Indication erronée
-de la catégorie, du niveau
-de qualité ou de la mise
-en réseau des arbres isolés
-et des arbres fruitiers hautetige (art. 98, 100 et 105)
+e. Déclaration incorrecte de la Indication erronée
+catégorie, du niveau de
+qualité ou de la mise en
+réseau des arbres isolés et des
+arbres fruitiers haute-tige
+(art. 98, 100 et 105)
 
 2.1.7
 
@@ -8046,64 +8091,44 @@ de contrôle
 
 Réduction ou mesure
 
-a. La surface n’est pas
-exploitée par l’entreprise.
-L’entreprise ne gère par
-la surface pour son compte
-et à ses risques et périls
-(art. 98, 100 et 105; art. 16
-OTerm [RS 910.91])
-
-L’exploitation a mis la
-surface à disposition
-d’un autre exploitant
-(à titre gratuit ou contre
-rémunération)
-
+a. La surface n’est pas exploitée L’exploitation a mis la
 Correction des données et
-réduction supplémentaire
-de 500 fr./ha de surface
-concernée
-
+par l’entreprise. L’entreprise surface à disposition d’un réduction supplémentaire de
+ne gère par la surface pour autre exploitant (à titre
+500 fr./ha de surface concernée
+son compte et à ses risques et gratuit ou contre rémunérapérils (art. 98, 100 et 105;
+tion)
+art. 16 OTerm [RS 910.91])
 b. Les surfaces ne sont pas
 exploitées dans les règles
-(art. 98, 100 et 105;
-art. 16 OTerm)
+(art. 98, 100 et 105; art. 16
+OTerm)
 
-La surface n’est pas
-exploitée, fortement
-envahie par les mauvaises
-herbes ou en friche
+La surface n’est pas exploi- Exclusion de la surface de la
+tée, fortement envahie par SAU, pas de contributions pour
+les mauvaises herbes ou en ces surfaces
+friche
 
-Exclusion de la surface de la
-SAU, pas de contributions
-pour ces surfaces
-
-c. Les châtaigneraies
-entretenues ne sont pas
-exploitées selon les règles
-(art. 105; art. 22 OTerm)
+c. Les châtaigneraies entretenues ne sont pas exploitées
+selon les règles (art. 105;
+art. 22 OTerm)
 
 Taille insuffisante
 
-600 fr./ha × surface concernée
-en ha
-300 fr./ha × surface concernée
-en ha
-
 114
 
-Elimination insuffisante
-des bogues de châtaignes,
+600 fr./ha × surface concernée
+en ha
+Elimination insuffisante des 300 fr./ha × surface concernée
+en ha
+bogues de châtaignes,
 récolte insuffisante du
 feuillage (<50 %)
-Elimination insuffisante
-du bois mort
-Coupes d’éclaircie et ensemencement insuffisants
-
-300 fr./ha × surface concernée
+Elimination insuffisante du 300 fr./ha × surface concernée
+bois mort
 en ha
-100 fr./ha × surface concernée
+Coupes d’éclaircie et ense- 100 fr./ha × surface concernée
+mencement insuffisants
 en ha
 
 910.13
@@ -8133,67 +8158,48 @@ de contrôle
 
 Réduction ou mesure
 
-a. La déclaration des effectifs
-d’animaux le jour de
-référence n’est pas
-correcte (sans les bovins
-et les buffles d’Asie)
-(art. 98, 100 et 105)
-
-Le nombre d’animaux
-déclarés n’est pas correct
-ou les animaux sont
-classés dans la mauvaise
-catégorie
-
+a. La déclaration des effectifs Le nombre d’animaux
 Réduction de 100 fr. par UGB
+d’animaux le jour de réfédéclarés n’est pas correct
 concerné
-
-b. La déclaration de l’effectif
+rence n’est pas correcte (sans ou les animaux sont classés
+les bovins et les buffles
+dans la mauvaise catégorie
+d’Asie) (art. 98, 100 et 105)
+b. La déclaration de l’effectif L’effectif déclaré n’est pas
 moyen n’est pas correcte
-(sans les bovins et les
-buffles d’Asie)
-(art. 98, 100 et 105)
-
-L’effectif déclaré n’est pas
 détenu dans l’exploitation
-Un effectif déclaré par
-un autre exploitant est
-détenu dans l’exploitation
-(pas de déclaration pour
-cette dernière)
+(sans les bovins et les buffles Un effectif déclaré par un
+d’Asie) (art. 98, 100 et 105) autre exploitant est détenu
+dans l’exploitation (pas de
+déclaration pour cette
+dernière)
 L’effectif moyen n’est pas
-correct, compréhensible
-ou plausible
+correct, compréhensible ou
+plausible
 
 Pour tous les manquements:
 correction de l’effectif et réduction supplémentaire de 100 fr.
 par UGB concernée
 
 c. l’effectif de bovins et de
-buffles d’Asie enregistré
-dans la banque de données
-sur le trafic des animaux
-(BDTA) ne correspond
-pas aux animaux détenus
-dans l’exploitation
-(art. 98, 100 et 105)
-
-L’effectif d’animaux
-enregistré dans la BDTA
-pour une ou plusieurs
-catégories n’est pas
-détenu dans l’exploitation
-Des animaux appartenant
-à une ou plusieurs catégories sont détenus dans
+L’effectif d’animaux enrebuffles d’Asie enregistré dans gistré dans la BDTA pour
+la banque de données sur le une ou plusieurs catégories
+trafic des animaux (BDTA) n’est pas détenu dans
+ne correspond pas aux ani- l’exploitation
+maux détenus dans
+Des animaux appartenant à
+l’exploitation (art. 98, 100 et une ou plusieurs catégories
+105)
+sont détenus dans
 l’exploitation alors qu’ils
 ne sont pas enregistrés
 dans la BDTA pour cette
 exploitation
 
 Correction de l’effectif et
-réduction supplémentaire
-de 200 fr. par UGB concernée
+réduction supplémentaire de
+200 fr. par UGB concernée
 200 fr. par UGB concernée
 Pas de correction de l’effectif,
 mais prise en compte dans le
@@ -8235,8 +8241,8 @@ fournissant pas les PER (art. 23)
 Pas de contributions pour la
 surface concernée, au min. 200 fr.
 
-b. Le bilan de fumure est dépassé du point de vue
-de l’azote et du phosphore (annexe 1, ch. 2.1)
+b. Le bilan de fumure est dépassé du point de vue de
+l’azote et du phosphore (annexe 1, ch. 2.1)
 
 5 points par % de dépassement,
 mais au minimum 12 points; pour
@@ -8252,14 +8258,13 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Plan d’exploitation, liste des parcelles, rapport
-sur la rotation des cultures ou formulaire sur les
-parts de cultures disponible, bulletins de livraison
-des engrais de ferme ou extrait d’HODUFLU,
-enregistrements des aliments NPr, analyses du sol,
-tests des pulvérisateurs incomplets, manquants,
-erronés, inutilisables ou invalides
-(annexe 1, ch. 1, 2.2 et 6.1)
+a. Plan d’exploitation, liste des parcelles, rapport sur la
+rotation des cultures ou formulaire sur les parts de
+cultures disponible, bulletins de livraison des engrais
+de ferme ou extrait d’HODUFLU, enregistrements des
+aliments NPr, analyses du sol, tests des pulvérisateurs
+incomplets, manquants, erronés, inutilisables ou
+invalides (annexe 1, ch. 1, 2.2 et 6.1)
 
 50 fr. par document ou par analyse
 du sol
@@ -8268,9 +8273,8 @@ le manquement est encore présent
 à l’expiration du délai supplémentaire accordé ou si le document
 n’est pas fourni
 
-b. Bilan de fumure (y compris les justificatifs
-nécessaires) incomplet, manquant, erroné
-ou inutilisable (annexe 1, ch. 1)
+b. Bilan de fumure (y compris les justificatifs nécessaires) incomplet, manquant, erroné ou inutilisable
+(annexe 1, ch. 1)
 
 200 fr.
 Si le manquement est encore
@@ -8280,8 +8284,7 @@ supplémentaire accordé,
 
 c. Calendrier des prairies ou carnet des prés, carnet des
 champs ou fiches de cultures, incomplets, manquants,
-erronés ou inutilisables; actualisation: jusqu’à une
-semaine avant le contrôle (annexe 1, ch. 1)
+erronés ou inutilisables; actualisation: jusqu’à une semaine avant le contrôle (annexe 1, ch. 1)
 
 200 fr. par document
 
@@ -8309,8 +8312,8 @@ moins 10 points
 
 b. Exploitation non conforme aux prescriptions des
 objets inscrits dans les inventaires d’importance
-nationale, y compris les bordures tampon, en cas
-de décision ayant force exécutoire (art. 15)
+nationale, y compris les bordures tampon, en cas de
+décision ayant force exécutoire (art. 15)
 
 5 points par objet
 
@@ -8322,8 +8325,8 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Pas de bande herbeuse d’au moins 0,5 m le long
-des chemins et des routes (annexe 1, ch. 9)
+a. Pas de bande herbeuse d’au moins 0,5 m le long des
+chemins et des routes (annexe 1, ch. 9)
 
 5 fr./m, au max. 2000 fr.; réduction
 à partir de 20 m par exploitation
@@ -8353,18 +8356,17 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Moins de 4 cultures d’assolement, moins de 3
-cultures sur le versant sud des Alpes
-(art. 16 et annexe 1, ch. 4.1);
+a. Moins de 4 cultures d’assolement, moins de 3 cultures sur le versant sud des Alpes (art. 16 et annexe 1,
+ch. 4.1);
 Part maximale des cultures principales aux terres
 assolées dépassée (art. 16 et annexe 1, ch. 4.2)
 
-30 points par culture
-manquante × terres assolées/SAU,
-au max. 30 points
+30 points par culture manquante ×
+terres assolées/SAU, au max.
+30 points
 5 points par % de dépassement ×
-terres assolées/SAU,
-au max. 30 points
+terres assolées/SAU, au max. 30
+points
 Si l’on constate en même temps
 des cultures manquantes et un
 dépassement des parts de cultures,
@@ -8376,8 +8378,8 @@ b. Pauses entre les cultures principales des terres assolées non respectées (a
 
 100 points × terres ouvertes concernées/SAU, au max. 30 points
 
-c. Les exigences concernant les cultures maraîchères
-et les pauses entre les cultures ne sont pas respectées
+c. Les exigences concernant les cultures maraîchères et
+les pauses entre les cultures ne sont pas respectées
 (art. 16 et annexe 1, ch. 8)
 
 100 points × terres ouvertes concernées/SAU, au max. 30 points
@@ -8386,28 +8388,24 @@ et les pauses entre les cultures ne sont pas respectées
 
 910.13
 
-Promotion de l’agriculture en général
-
 Manquement concernant le point de contrôle
+
+Promotion de l’agriculture en général
 
 Réduction
 
 d. Non-respect des exiMoins de 10 % de surfaces 10 points par % manquant de
 gences concernant la part enherbées toute l’année:
 surface enherbée toute l’année
-de surfaces herbagères
-Entre 10 % et 20 % de
+de surfaces herbagères et Entre 10 % et 20 % de
 5 points par % manquant de
-et l’enherbement des
-surfaces enherbées toute
+l’enherbement des terres surfaces enherbées toute
 surface enherbée toute l’année
-terres ouvertes en
-l’année et trop peu de surface
-hiver (seulement
+ouvertes en hiver (seule- l’année et trop peu de surface
+ment les exploitations
 supplémentaire imputable,
-les exploitations bio)
+bio) (art. 16, al. 4)
 couverte de végétation
-(art. 16, al. 4)
 Moins de 50 % des terres
 15 points
 ouvertes couvertes de végétation en hiver
@@ -8418,75 +8416,65 @@ pauses entre les cultures
 100 points × terres ouvertes
 concernées/SAU
 Au max. 30 points au total pour
-tous les manquements visés
-à la let. d
+tous les manquements visés à la
+let. d
 
-e. Pas de couverture du
-sol (art. 17 et annexe 1,
+e. Pas de couverture du sol Semis trop tardif
+600 fr./ha × surface concernée
+(art. 17 et annexe 1,
+en ha
 ch. 5.1)
-
-Semis trop tardif
-
-f. Pertes de sol liées à
-l’exploitation visibles,
-le nombre minimum
-de points n’est pas
-atteint (art. 17 et
-annexe 1, ch. 5.2)
-
-Mesures prises avec
-4 points, érosion
-visible >2 t
-Mesures prises avec
-2–3 points, érosion
-visible >2 t
-Mesures prises avec
-0–1 point, érosion
-visible >2 t
-Pas de mesures prises
-et < 0 points, érosion
-visible >2 t
-
+1100 fr./ha × surface concernée
 Sol travaillé trop tôt
+en ha
 Absence de semis ou
 absence de surface
 équivalente
-
-600 fr./ha × surface concernée
-en ha
-1100 fr./ha × surface concernée
-en ha
-
-Avertissement, contrôle complémentaire
-Avertissement, contrôle complémentaire et 400 fr./ha × surface
-concernée en ha, au min. 200 fr.
-Avertissement, contrôle complémentaire et 800 fr./ha × surface
-concernée en ha, au min. 400 fr.
-Avertissement, contrôle complémentaire et 1200 fr./ha × surface
-concernée en ha, au min. 600 fr.
-
+f. Pertes de sol liées à
+Mesures prises
+Avertissement, contrôle
+l’exploitation visibles,
+avec 4 points, érosion
+complémentaire
+le nombre minimum de visible >2 t
+points n’est pas atteint
+Mesures prises avec 2–
+Avertissement, contrôle
+(art. 17 et annexe 1,
+3 points, érosion visible >2 t complémentaire et 400 fr./ha ×
+ch. 5.2)
+surface concernée en ha, au min.
+200 fr.
+Mesures prises avec 0–
+Avertissement, contrôle
+1 point, érosion visible >2 t complémentaire et 800 fr./ha ×
+surface concernée en ha, au min.
+400 fr.
+Pas de mesures prises et <
+Avertissement, contrôle
+0 points, érosion visible >2 t complémentaire et 1200 fr./ha ×
+surface concernée en ha, au min.
+600 fr.
 g. Exigences non respectées concernant les témoins
-(annexe 1, ch. 6.2)
-
 5 points par culture
-
+(annexe 1, ch. 6.2)
 h. Utilisation de produits phytosanitaires entre le
 1er novembre et le 15 février (annexe 1, ch. 6.2)
 Utilisation de produits phytosanitaires non autorisés
 et utilisation incorrecte. (annexe 1, ch. 6.2)
-Utilisation incorrecte des herbicides
-(annexe 1, ch. 6.2)
-Lutte sans prise en compte ou sans dépassement
-du seuil de tolérance. (annexe 1, ch. 6.2)
+Utilisation incorrecte des herbicides (annexe 1,
+ch. 6.2)
+Lutte sans prise en compte ou sans dépassement du
+seuil de tolérance. (annexe 1, ch. 6.2)
 Exigences non respectées concernant l’utilisation
 d’insecticides, en pulvérisation ou en granulés
 (annexe 1, ch. 6.2)
 
+118
+
 Pour chaque manquement:
 600 fr./ha × surface concernée
 en ha
-
-118
 
 910.13
 
@@ -8500,17 +8488,14 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Non-respect des prescriptions spéciales du GTPI
-en matière de fumure (annexe 1, ch. 8)
-b. Utilisation sans autorisation d’autres produits
-phytosanitaires que ceux qui figurent dans la liste
-du GTPI (annexe 1, ch. 8)
+a. Non-respect des prescriptions spéciales du GTPI en
+Pour chaque manquement:
+matière de fumure (annexe 1, ch. 8)
+600 fr./ha × surface concernée
+b. Utilisation sans autorisation d’autres produits phytosani- en ha
+taires que ceux qui figurent dans la liste du GTPI (annexe 1, ch. 8)
 c. Traitement non justifié (annexe 1, ch. 8)
 d. Utilisation incorrecte des herbicides (annexe 1, ch. 8)
-
-Pour chaque manquement:
-600 fr./ha × surface concernée
-en ha
 
 2.2.8
 
@@ -8520,15 +8505,15 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Fraises: non-respect de la réglementation sur
-la rotation des cultures (annexe 1, ch. 8)
-b. Non-respect des prescriptions spéciales du GTPI
-en matière de fumure (annexe 1, ch. 8)
+a. Fraises: non-respect de la réglementation sur la
+rotation cultures (annexe 1, ch. 8)
+b. Non-respect des prescriptions spéciales du GTPI en
+matière de fumure (annexe 1, ch. 8)
 c. Fraises: non-respect des prescriptions en matière de
 recyclage des éléments fertilisants (annexe 1, ch. 8)
 d. Utilisation sans autorisation d’autres produits
-phytosanitaires que ceux qui figurent dans la liste
-du GTPI. (annexe 1, ch. 8)
+phytosanitaires que ceux qui figurent dans la liste du
+GTPI. (annexe 1, ch. 8)
 e. Traitement non justifié (annexe 1, ch. 8)
 f. Utilisation incorrecte des herbicides (annexe 1, ch. 8)
 g. Non-respect des prescriptions spéciales du GTPI en
@@ -8546,21 +8531,20 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Pas d’enherbement tous les deux rangs, sauf dans
+a. Pas d’enherbement tous les deux rangs, sauf dans les
 Pour chaque manquement:
-les situations non concernées (annexe 1, ch. 8)
+situations non concernées (annexe 1, ch. 8)
 600 fr./ha × surface concernée
-en ha
-b. Sarments brûlés à l’air libre, sans exception
-du canton (annexe 1, ch. 8)
+b. Sarments brûlés à l’air libre, sans exception du canton en ha
+(annexe 1, ch. 8)
 c. Utilisation sans autorisation d’autres produits
 phytosanitaires que ceux qui figurent sur la liste
 spécifique (indice des produit phytosanitaires d’ACW)
 (annexe 1, ch. 8)
 d. Traitements non justifiés (annexe 1, ch. 8)
 e. Utilisation incorrecte des herbicides (annexe 1, ch. 8)
-f. Non-respect des prescriptions spéciales de Vitisuisse
-en matière de protection des végétaux (annexe 1, ch. 8)
+f. Non-respect des prescriptions spéciales de Vitisuisse en
+matière de protection des végétaux (annexe 1, ch. 8)
 
 119
 
@@ -8588,20 +8572,20 @@ Manquement concernant le point de contrôle
 Réduction
 
 a. Non-conformité des bâtiments et des aspects
-qualitatifs avec les prescriptions en matière
-de protection des animaux, à l’exception
-des sorties de bétail bovin et caprin détenu
-à l’attache. Lorsque plusieurs manquements,
-indépendants les uns des autres, sont relevés
-par animal, les points sont additionnés
+qualitatifs avec les prescriptions en matière de
+protection des animaux, à l’exception des sorties de
+bétail bovin et caprin détenu à l’attache. Lorsque
+plusieurs manquements, indépendants les uns des
+autres, sont relevés par animal, les points sont
+additionnés
 
 Au moins 1 point par UGB concernée, 50 points au maximum. Il
 n’y a pas de nombre de points
 maximum en cas de récidive. Pour
 les catégories d’animaux sans
 facteur UGB, le canton fixe les
-points par animal, mais au max.
-un point par animal
+points par animal, mais au max. un
+point par animal
 Dans les formes d’élevage connaissant plusieurs rotations par
 année, il convient de pondérer les
 UGB concernées sur la base des
@@ -8617,8 +8601,8 @@ b. Stabulation à box, suroccupée
 
 10 points par UGB de trop,
 50 points au maximum. Il n’y a pas
-de nombre de points maximum
-en cas de récidive
+de nombre de points maximum en
+cas de récidive
 
 120
 
@@ -8651,14 +8635,16 @@ manière crédible, aucune réduction
 selon le ch. 2.3.1, let. d à f. n’est
 appliquée.
 
-d. Bovins et chèvres attachés: intervalle supérieur
-à 2 semaines entre les sorties
+d. Bovins et chèvres attachés: intervalle supérieur à
+2 semaines entre les sorties
 
 1 point par semaine entamée
 
 e. Bovins
-15–29 jours de sortie durant la période d’affouragement d’hiver
-0–14 jours de sortie durant la période d’affouragement d’hiver
+15–29 jours de sortie durant la période
+d’affouragement d’hiver
+0–14 jours de sortie durant la période
+d’affouragement d’hiver
 30–59 jours de sortie en été
 0–29 jours de sortie en été
 
@@ -8668,14 +8654,13 @@ e. Bovins
 4 points par UGB concernée
 
 f. Chèvres
-25–49 jours de sortie durant la période d’affouragement d’hiver
-0–24 jours de sortie durant la période d’affouragement d’hiver
+25–49 jours de sortie durant la période d’affouragement 1 point par UGB concernée
+d’hiver
+0–24 jours de sortie durant la période d’affouragement 2 points par UGB concernée
+d’hiver
 60–119 jours de sortie en été
+2 points par UGB concernée
 0–59 jours de sortie en été
-
-1 point par UGB concernée
-2 points par UGB concernée
-2 points par UGB concernée
 4 points par UGB concernée
 
 2.4
@@ -8718,6 +8703,7 @@ comptabilisées dans la part appropriée de surfaces de promotion de la biodiver
 En cas de perte de terres affermées, les contributions ne peuvent pas être
 réduites ou supprimées pour raison de non-respect de la période d’engagement.
 
+2.4.5a Aucune réduction n’est effectuée en cas de renonciation annoncée conformément à l’art. 57, al. 3.
 2.4.6
 
 Prairies extensives
@@ -8727,20 +8713,18 @@ Manquement concernant le point de contrôle
 Réduction
 
 a. Q I: conditions et charges non respectées; date de
-fauche non respectée, pâturage en terrain défavorable
-pendant la période autorisées ou pâturage hors
-de la période autorisée; pas de fauche annuelle
-(art. 57 et 58, annexe 4, ch. 1.1)
-
 200 % × CQ I
-
+fauche non respectée, pâturage en terrain défavorable
+pendant la période autorisées ou pâturage hors de la
+période autorisée; pas de fauche annuelle (art. 57 et 58,
+annexe 4, ch. 1.1)
 b. Q I: les surfaces sont fertilisées ou traitées à l’aide de
 produits phytosanitaires (art. 58, annexe 4, ch. 1.1)
 
 300 % × CQ I
 
-c. Q II: nombre insuffisant de plantes indicatrices
-pour le Q II (art. 59, annexe 4, ch. 1.2)
+c. Q II: nombre insuffisant de plantes indicatrices pour
+le Q II (art. 59, annexe 4, ch. 1.2)
 
 Aucune; versement de la CQ II
 uniquement pour les surfaces
@@ -8762,9 +8746,9 @@ Réduction
 
 a. Q I: conditions et charges non respectées; date de
 fauche non respectée, pâturage en terrain défavorable
-pendant la période autorisées ou pâturage hors
-de la période autorisée; pas de fauche annuelle
-(art. 58, annexe 4, ch. 2.1)
+pendant la période autorisées ou pâturage hors de la
+période autorisée; pas de fauche annuelle (art. 58,
+annexe 4, ch. 2.1)
 
 200 % × CQ I
 
@@ -8776,14 +8760,6 @@ ch. 2.1)
 
 300 % × CQ I
 
-c. Q II: nombre insuffisant de plantes indicatrices
-pour le Q II (art. 59, annexe 4, ch. 2.2)
-
-Aucune; versement de la CQ II
-uniquement pour les surfaces
-présentant suffisamment de plantes
-indicatrices
-
 122
 
 910.13
@@ -8793,6 +8769,14 @@ O sur les paiements directs
 Manquement concernant le point de contrôle
 
 Réduction
+
+c. Q II: nombre insuffisant de plantes indicatrices pour
+le Q II (art. 59, annexe 4, ch. 2.2)
+
+Aucune; versement de la CQ II
+uniquement pour les surfaces
+présentant suffisamment de plantes
+indicatrices
 
 d. Q II: utilisation de faucheuses-conditionneuses
 (art. 59, al. 5)
@@ -8807,17 +8791,21 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Q I: conditions et charges non respectées: pas
-de pâturage annuel ou affouragement d’appoint
-dans le pâturage (art. 57 et 58, annexe 4, ch. 3.1)
+a. Q I: conditions et charges non respectées: pas de
+pâturage annuel ou affouragement d’appoint dans le
+pâturage (art. 57 et 58, annexe 4, ch. 3.1)
 
 200 % × CQ I
 
-b. Q I: des engrais supplémentaires ou des produits phyto- 300 % × CQ I
-sanitaires ont été utilisés (art. 58, annexe 4, ch. 3.1)
-c. Q II: nombre insuffisant de plantes indicatrices
-ou trop peu ou pas de structures favorisant la
-biodiversité (art. 59, annexe 4, ch. 3.2)
+b. Q I: des engrais supplémentaires ou des produits
+phytosanitaires ont été utilisés (art. 58, annexe 4,
+ch. 3.1)
+
+300 % × CQ I
+
+c. Q II: nombre insuffisant de plantes indicatrices ou
+trop peu ou pas de structures favorisant la biodiversité
+(art. 59, annexe 4, ch. 3.2)
 
 Aucune; versement de la CQ II
 uniquement pour les surfaces
@@ -8837,21 +8825,19 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Q I: conditions et charges non respectées: pas
-de pâturage annuel ou affouragement d’appoint
-dans le pâturage (art. 57 et 58, annexe 4, ch. 4.1)
+a. Q I: conditions et charges non respectées: pas de
+pâturage annuel ou affouragement d’appoint dans le
+pâturage (art. 57 et 58, annexe 4, ch. 4.1)
 
 200 % × CQ I
 
 b. Q I: les surfaces ont été fertilisées sans autorisation
-ou traitées à l’aide de produits phytosanitaires
-(art. 58, annexe 4, ch. 4.1)
-
 300 % × CQ I
-
-c. Q II: nombre insuffisant de plantes indicatrices
-ou trop peu ou pas de structures favorisant la
-biodiversité (art. 59, annexe 4, ch. 4.2)
+ou traitées à l’aide de produits phytosanitaires (art. 58,
+annexe 4, ch. 4.1)
+c. Q II: nombre insuffisant de plantes indicatrices ou
+trop peu ou pas de structures favorisant la biodiversité
+(art. 59, annexe 4, ch. 4.2)
 
 Aucune; versement de la CQ II
 uniquement pour les surfaces
@@ -8862,6 +8848,12 @@ d. Q II: utilisation de faucheuses-conditionneuses
 (art. 59, al. 5)
 
 200 % × CQ II
+
+123
+
+910.13
+
+Promotion de l’agriculture en général
 
 2.4.10 Surfaces à litière
 Manquement concernant le point de contrôle
@@ -8874,23 +8866,13 @@ entre les fauches (art. 57 et 58, annexe 4, ch. 5.1)
 
 200 % × CQ I
 
-b. Q I: les surfaces sont fertilisées ou traitées à l’aide
-de produits phytosanitaires (art. 58, annexe 4, ch. 5.1)
+b. Q I: les surfaces sont fertilisées ou traitées à l’aide de
+produits phytosanitaires (art. 58, annexe 4, ch. 5.1)
 
 300 % × CQ I
 
-123
-
-910.13
-
-Promotion de l’agriculture en général
-
-Manquement concernant le point de contrôle
-
-Réduction
-
-c. Q II: nombre insuffisant de plantes indicatrices
-pour le Q II (art. 59, annexe 4, ch. 5.2)
+c. Q II: nombre insuffisant de plantes indicatrices pour
+le Q II (art. 59, annexe 4, ch. 5.2)
 
 Aucune; versement de la CQ II
 uniquement pour les surfaces
@@ -8907,14 +8889,17 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Q I: conditions et charges non respectées; pas d’entre- 200 % × CQ I
-tien des ligneux: au moins une fois en 8 ans pour ⅓ de
-la surface; pas de fauche de la bande herbeuse au moins
-tous les 3 ans; fauche avant la date de fauche prescrite;
-pâturages dans les prairies de fauche en terrain défavorable pendant la période autorisée et pâturages dans les
-prairies de fauche hors de la période autorisée; pacage
-dans les pâturages permanents avant la date de fauche
-prescrite (art. 57 et 58, annexe 4, ch. 6.1)
+a. Q I: conditions et charges non respectées; pas
+200 % × CQ I
+d’entretien des ligneux: au moins une fois en 8 ans
+pour ⅓ de la surface; pas de fauche de la bande
+herbeuse au moins tous les 3 ans; fauche avant la date
+de fauche prescrite; pâturages dans les prairies de
+fauche en terrain défavorable pendant la période
+autorisée et pâturages dans les prairies de fauche hors
+de la période autorisée; pacage dans les pâturages
+permanents avant la date de fauche prescrite (art. 57 et
+58, annexe 4, ch. 6.1)
 b. Q I: les surfaces ont été fertilisées ou traitées à l’aide
 de produits phytosanitaires (art. 58, annexe 4, ch. 6.1)
 
@@ -8923,60 +8908,57 @@ de produits phytosanitaires (art. 58, annexe 4, ch. 6.1)
 c. Q II: présence d’arbres et de buissons non indigènes;
 moins de 5 arbres ou buissons indigènes par 10 mètre
 courant; moins de 20 % d’épineux dans la strate
-arbustive ou moins d’un arbre typique du paysage
-par 30 mètre courant; largeur, hors bande herbeuse,
-de moins de 2 m (art. 59, annexe 4, ch. 6.2)
+arbustive ou moins d’un arbre typique du paysage par
+30 mètre courant; largeur, hors bande herbeuse, de
+moins de 2 m (art. 59, annexe 4, ch. 6.2)
 
 Aucune; versement de la CQ II
-uniquement pour les haies répondant aux exigences
+uniquement pour les haies
+répondant aux exigences
 
 d. Q II: plus de 2 fauches par an de la bande herbeuse.
-La deuxième moitié de la bande herbeuse est fauchée
-moins de 6 semaines après la première partie ou
-après le 1er septembre (art. 59, annexe 4, ch. 6.2);
-utilisation de faucheuses-conditionneuses pour
-la fauche de la bande herbeuse (art. 59, al. 5)
-
 200 % × CQ II
+La deuxième moitié de la bande herbeuse est fauchée
+moins de 6 semaines après la première partie ou après
+le 1er septembre (art. 59, annexe 4, ch. 6.2); utilisation
+de faucheuses-conditionneuses pour la fauche de la
+bande herbeuse (art. 59, al. 5)
 
-2.4.12 Prairies riveraines d’un cours d’eau
-Manquement concernant le point de contrôle
-
-Réduction
-
-a. Q I: conditions et charges non respectées; pas
-de fauche annuelle, pâturage en terrain défavorable
-pendant la période autorisées ou hors de la période
-autorisée; largeur maximale de 12 m dépassée
-(art. 57 et 58, annexe 4, ch. 7.1)
-
-200 % × CQ I
-
-b. Q I: les surfaces ont été fertilisées ou traitées à
-l’aide de produits phytosanitaires (art. 58, annexe 4,
-ch. 7.1)
-
-300 % × CQ I
-
-2.4.13 Jachères florales
 124
 
 910.13
 
 O sur les paiements directs
 
+2.4.12 Prairies riveraines d’un cours d’eau
+Manquement concernant le point de contrôle
+
+Réduction
+
+a. Q I: conditions et charges non respectées; pas de
+fauche annuelle, pâturage en terrain défavorable
+pendant la période autorisées ou hors de la période
+autorisée; largeur maximale de 12 m dépassée
+(art. 57 et 58, annexe 4, ch. 7.1)
+
+200 % × CQ I
+
+b. Q I: les surfaces ont été fertilisées ou traitées à l’aide
+de produits phytosanitaires (art. 58, annexe 4, ch. 7.1)
+
+300 % × CQ I
+
+2.4.13 Jachères florales
 Manquement concernant le point de contrôle
 
 Réduction
 
 a. Q I: conditions et charges non respectées; pas
-d’entretien dans les règles; la jachère florale n’est
-pas maintenue au minimum jusqu’au 15 février
-de l’année suivant l’année de contributions
-(art. 57 et 58, annexe 4, ch. 8.1)
-
 200 % × CQ I
-
+d’entretien dans les règles; la jachère florale n’est pas
+maintenue au minimum jusqu’au 15 février de l’année
+suivant l’année de contributions (art. 57 et 58,
+annexe 4, ch. 8.1)
 b. Q I: les surfaces ont été fertilisées ou traitées à l’aide
 de produits phytosanitaires (art. 58, annexe 4, ch. 8.1)
 
@@ -8987,7 +8969,9 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Q I: conditions et charges non respectées; pas d’entretien dans les règles (art. 57 et 58, annexe 4, ch. 9.1)
+a. Q I: conditions et charges non respectées; pas
+d’entretien dans les règles (art. 57 et 58, annexe 4,
+ch. 9.1)
 
 200 % × CQ I
 
@@ -9007,11 +8991,15 @@ mauvaises herbes (art. 57 et 58, annexe 4, ch. 10.1)
 
 200 % × CQ I
 
-b. Q I: les surfaces ont été fertilisées à l’azote ou
-traitées à l’aide de produits phytosanitaires
-(art. 58, annexe 4, ch. 10.1)
+b. Q I: les surfaces ont été fertilisées à l’azote ou traitées 300 % × CQ I
+à l’aide de produits phytosanitaires (art. 58, annexe 4,
+ch. 10.1)
 
-300 % × CQ I
+125
+
+910.13
+
+Promotion de l’agriculture en général
 
 2.4.16 Ourlet sur terres assolées
 Manquement concernant le point de contrôle
@@ -9035,29 +9023,23 @@ Réduction
 
 a. Q I: conditions et charges non respectées; mesures
 phytosanitaires non prises; utilisation d’herbicides
-autour du tronc des arbres de plus de 5 ans (art. 57
-et 58, annexe 4, ch. 12.1)
+autour du tronc des arbres de plus de 5 ans (art. 57 et
+58, annexe 4, ch. 12.1)
 
 200 % × CQ I
 
-125
-
-910.13
-
-Manquement concernant le point de contrôle
-
-Promotion de l’agriculture en général
-
-Réduction
-
-b. Q II: Pas ou peu de structures favorisant la bioAucune; versement de la CQ II
-diversité selon les instructions, moins de 10 arbres
-uniquement pour les arbres fruisur au min. 20 ares, moins de 30 arbres/ha et distance tiers haute-tige répondant aux
-inférieure à 30 m entre les arbres, pas de taille selon les exigences
-règles de l’art, le nombre d’arbres ne reste pas constant,
-moins d’un tiers des couronnes d’arbre sont supérieures
-à 3 m, les surfaces corrélées, localement combinées,
-sont éloignées de plus de 50 m, moins d’un site de nidification pour 10 arbres (art. 59, annexe 4, ch. 12.2)
+b. Q II: Pas ou peu de structures favorisant la
+Aucune; versement de la CQ II
+bio-diversité selon les instructions, moins de 10 arbres uniquement pour les arbres
+sur au min. 20 ares, moins de 30 arbres/ha et distance fruitiers haute-tige répondant aux
+inférieure à 30 m entre les arbres, pas de taille selon
+exigences
+les règles de l’art, le nombre d’arbres ne reste pas
+constant, moins d’un tiers des couronnes d’arbre sont
+supérieures à 3 m, les surfaces corrélées, localement
+combinées, sont éloignées de plus de 50 m, moins d’un
+site de nidification pour 10 arbres (art. 59, annexe 4,
+ch. 12.2)
 
 2.4.18 Arbres isolés indigènes adaptés au site et allées d’arbres
 Manquement concernant le point de contrôle
@@ -9069,53 +9051,53 @@ a. Conditions et charges non respectées
 
 200 fr.
 
-b. Fumure sous les arbres dans un rayon de moins
-de 3 m (annexe 4, ch. 13.1)
-
-200 fr.
+b. Fumure sous les arbres dans un rayon de moins de 3 m 200 fr.
+(annexe 4, ch. 13.1)
 
 2.4.19 Surfaces viticoles présentant une biodiversité naturelle
 Manquement concernant le point de contrôle
 
 Réduction
 
-a. Conditions et charges non respectées;
-travail du sol entre les rangs, travail du sol en
-profondeur entre les rangs et dans plus d’un rang
-sur deux, pas de fauchage alterné, tous les 2 rangs,
-dans un intervalle de temps de 6 semaines; taux de
-graminées de prairies grasses et de pissenlits
-supérieur à 66 %; taux de néophytes invasives
-supérieur à 5 %;
-utilisation de girobroyeurs à cailloux (art. 57 et 58,
-annexe 4, ch. 14.1)
-
+a. Conditions et charges non respectées; travail du sol
 Chaque manquement: 500 fr.
+entre les rangs, travail du sol en profondeur entre les
+rangs et dans plus d’un rang sur deux, pas de
+fauchage alterné, tous les 2 rangs, dans un intervalle de
+temps de 6 semaines; taux de graminées de prairies
+grasses et de pissenlits supérieur à 66 %; taux de
+néophytes invasives supérieur à 5 %; utilisation de
+girobroyeurs à cailloux (art. 57 et 58, annexe 4,
+ch. 14.1)
+
+126
+
+910.13
+
+O sur les paiements directs
+
+Manquement concernant le point de contrôle
+
+Réduction
 
 b. Q I: fumure ailleurs qu’au pied des ceps, utilisation
 Chaque manquement: 1000 fr.
-de PPh, hormis les herbicides sous les ceps; utilisation
-de pesticides non biologiques ou n’appartenant pas
-à la classe N contre les insectes, les acariens et
-les moisissures;
-pas de fauchage alterné, tous les 2 rangs, dans un
-intervalle de temps de 6 semaines; taux de graminées
-de prairies grasses et de pissenlits supérieur à 66 %;
-taux de néophytes invasives supérieur à 5 %;
-(art. 58, annexe 4, ch. 14.1)
-c. Q II: nombre insuffisant de plantes indicatrices
-ou trop peu ou pas de structures favorisant la biodiversité (art. 59, annexe 4, ch. 14.2)
-
-126
+de PPh, hormis les herbicides sous les ceps;
+utilisation de pesticides non biologiques ou
+n’appartenant pas à la classe N contre les insectes,
+les acariens et les moisissures; pas de fauchage alterné,
+tous les 2 rangs, dans un intervalle de temps de
+6 semaines; taux de graminées de prairies grasses et
+de pissenlits supérieur à 66 %; taux de néophytes
+invasives supérieur à 5 %; (art. 58, annexe 4, ch. 14.1)
+c. Q II: nombre insuffisant de plantes indicatrices ou
+trop peu ou pas de structures favorisant la biodiversité
+(art. 59, annexe 4, ch. 14.2)
 
 Aucune; versement de la CQ II
 uniquement pour les surfaces
 présentant suffisamment de plantes
 indicatrices ou de structures
-
-910.13
-
-O sur les paiements directs
 
 2.4.20 Surfaces de promotion de la biodiversité spécifiques à la région
 Manquement concernant le point de contrôle
@@ -9146,11 +9128,10 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-Conditions et charges non respectées:
-bordure tampon large de moins de 6 m;
-des engrais ou produits phytosanitaires ont été utilisés;
-ne fait pas partie de la surface de l’exploitation;
-(annexe 1, ch. 3.1 et 3.2.1)
+Conditions et charges non respectées: bordure tampon
+large de moins de 6 m; des engrais ou produits
+phytosanitaires ont été utilisés; ne fait pas partie de la
+surface de l’exploitation; (annexe 1, ch. 3.1 et 3.2.1)
 
 Chaque manquement: 200 fr.
 
@@ -9159,34 +9140,31 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-Conditions et charges non respectées;
-bordure tampon large de moins de 3 m, pas d’entretien
-tous les 2 à 3 ans, entretien pendant la période
-de végétation;
-des engrais ou produits phytosanitaires ont été utilisés
-(annexe 1, ch. 3.1 et 3.2.2)
-
 Chaque manquement: 200 fr.
+Conditions et charges non respectées; bordure tampon
+large de moins de 3 m, pas d’entretien tous les 2 à 3 ans,
+entretien pendant la période de végétation; des engrais ou
+produits phytosanitaires ont été utilisés (annexe 1, ch. 3.1 et
+3.2.2)
+
+127
+
+910.13
+
+Promotion de l’agriculture en général
 
 2.4.24 Murs de pierres sèches
 Manquement concernant le point de contrôle
 
 Réduction
 
-Conditions et charges non respectées;
-bordure tampon large de moins de 50 cm; des engrais
-ou produits phytosanitaires ont été utilisés
-(annexe 1, ch. 3.1 et 3.2.3)
+Conditions et charges non respectées; bordure tampon
+large de moins de 50 cm; des engrais ou produits
+phytosanitaires ont été utilisés (annexe 1, ch. 3.1 et 3.2.3)
 
 Chaque manquement: 200 fr.
 
-127
-
-910.13
-
 2.4a
-
-Promotion de l’agriculture en général
 
 Contributions à la biodiversité: contribution pour la mise
 en réseau
@@ -9202,6 +9180,7 @@ l’inobservation.
 et aux éléments concernés par l’inobservation.
 2.4a.4 En cas de perte de terres affermées, les contributions ne peuvent pas être
 réduites ou supprimées pour raison de non-respect de la période d’engagement.
+2.4a.5 Aucune réduction n’est effectuée en cas de renonciation annoncée conformément à l’art. 57, al. 3.
 
 2.5
 
@@ -9224,6 +9203,12 @@ reçues l’année précédente. La réduction s’applique aux surfaces et aux 
 La récidive entraîne non seulement la déchéance de l’éligibilité aux contributions pour l’année en cours, mais encore la restitution de toutes les contributions versées pour le projet en cours. La réduction s’applique aux surfaces
 et aux éléments concernés par l’inobservation.
 
+128
+
+910.13
+
+O sur les paiements directs
+
 2.5.4
 
 En cas de perte de terres affermées, les contributions ne peuvent pas être
@@ -9238,16 +9223,10 @@ de pois protéagineux, de féveroles et de colza
 
 Les réductions représentent un pourcentage des contributions pour la production extensive de céréales, de tournesols, de pois protéagineux, de féveroles et de colza, et sont applicables à la totalité de la surface concernée par
 la culture en question.
-
-128
-
-910.13
-
-O sur les paiements directs
-
 Si plusieurs manquements aux conditions et aux charges sont constatés
 simultanément dans la même culture, les réductions ne s’additionnent pas.
 Dans le premier cas de récidive, la réduction est doublée. À partir du deuxième cas de récidive, elle est multipliée par quatre.
+
 Manquement concernant le point de contrôle
 
 Réduction
@@ -9257,11 +9236,12 @@ a. Le bénéficiaire de la contribution a employé des
 régulateurs de croissance, des fongicides, des
 stimulateurs chimiques de synthèse des défenses
 naturelles ou des insecticides (art. 69, al. 1)
-b. Les exigences imposées à la culture
-déclarée n’ont pas été respectés dans l’ensemble
-de l’exploitation (art. 69, al. 2)
-c. Le blé fourrager cultivé ne figure pas sur la liste
-des variétés recommandées par swiss granum et Agroscope (art. 69, al. 3)
+b. Les exigences imposées à la culture déclarée n’ont
+pas été respectés dans l’ensemble de l’exploitation
+(art. 69, al. 2)
+c. Le blé fourrager cultivé ne figure pas sur la liste des
+variétés recommandées par swiss granum et Agroscope
+(art. 69, al. 3)
 
 2.7
 
@@ -9274,6 +9254,12 @@ des contributions pour la production de lait et de viande basée sur les herbage
 Si plusieurs manquements aux conditions et aux charges sont constatés
 simultanément, les réductions ne s’additionnent pas.
 Dans le premier cas de récidive, la réduction est doublée. À partir du deuxième cas de récidive, elle est multipliée par quatre.
+
+129
+
+910.13
+
+Promotion de l’agriculture en général
 
 Manquement concernant le point de contrôle
 
@@ -9291,9 +9277,18 @@ surfaces herbagères ne correspondent pas aux valeurs
 déclarées dans Suisse-Bilan ou dans le bilan fourrager
 (art. 70 et 71, annexe 5, ch. 2 à 4)
 d. Les rendements déclarés ou calculés par unité de
-surface (notamment les prairies et les cultures intercalaires) dans le bilan fourrager à l’appui de la demande
-de contributions ne sont ni vérifiés ni plausibles, et les
-écarts ne sont pas justifiés (annexe 5, ch. 3.3)
+surface (notamment les prairies et les cultures
+intercalaires) dans le bilan fourrager à l’appui de la
+demande de contributions ne sont ni vérifiés ni
+plausibles, et les écarts ne sont pas justifiés
+(annexe 5, ch. 3.3)
+e. Des aliments non mentionnés sur la liste des fourrages
+de base ont été portés au compte des fourrages de base
+(annexe 5, ch. 1)
+f. Les indications sur l’utilisation d’aliments
+complémentaires ne sont pas plausibles (annexe 5)
+g. La quantité imputable de fourrage de base issu de
+cultures intercalaires a été dépassée (art 71, al. 2)
 
 200 fr.
 Si le manquement est encore
@@ -9301,33 +9296,17 @@ présent après l’expiration du délai
 supplémentaire accordé, 120 % des
 contributions sont réduites
 
-129
-
-910.13
-
-Promotion de l’agriculture en général
-
-Manquement concernant le point de contrôle
-
-Réduction
-
-e. Des aliments non mentionnés sur la liste des fourrages
-de base ont été portés au compte des fourrages de base
-(annexe 5, ch. 1)
-f. Les indications sur l’utilisation d’aliments complémentaires ne sont pas plausibles (annexe 5)
-g. La quantité imputable de fourrage de base issu de
-cultures intercalaires a été dépassée (art 71, al. 2)
 h. Les déclarations d’apports et de cessions de fourrage
+120 % des contributions
 ne s’appuient pas sur des bulletins de livraison
 (annexe 5, ch. 5).
-i. La ration annuelle de tous les animaux de rente consommant des fourrages grossiers détenus dans
-l’exploitation représente moins de 90 % de la MS
-du fourrage de base (art. 71, al. 1, annexe 5, ch. 1)
-j. La part minimum de fourrage provenant de pairies
-et de pâturages n’est pas respectée (art. 71, al. 1,
-annexe 5, ch. 1)
-
-120 % des contributions
+i. La ration annuelle de tous les animaux de rente
+consommant des fourrages grossiers détenus dans
+l’exploitation représente moins de 90 % de la MS du
+fourrage de base (art. 71, al. 1, annexe 5, ch. 1)
+j. La part minimum de fourrage provenant de pairies et de
+pâturages n’est pas respectée (art. 71, al. 1, annexe 5,
+ch. 1)
 
 2.8
 
@@ -9345,6 +9324,13 @@ Les points de pénalité pour les manquements mentionnés aux ch. 2.8.2 à
 2.8.5 sont convertis en réductions selon la formule suivante: somme des
 points de pénalité moins 10 points, divisée par 100, et multipliée ensuite par
 le total des contributions pour l’agriculture biologique.
+
+130
+
+910.13
+
+O sur les paiements directs
+
 Si aucun des manquements mentionnés aux ch. 2.8.2 à 2.8.5 ne sont constatés pour les points de contrôle, le calcul de la réduction des contributions à
 l’élevage (ch. 2.8.6 à 2.8.10) comprendra une marge de tolérance calculée
 ainsi: somme des contributions sous forme de montants fixes moins
@@ -9356,13 +9342,6 @@ infligés dans les SRPA (ch. 2.9.10 à 2.9.14), on obtient 110 points ou plus,
 aucune contribution n’est versée pour l’agriculture biologique.
 Dans tous les cas, cependant, les réductions ne peuvent être appliquées que
 dans la limite du montant des contributions pour l’agriculture biologique.
-
-130
-
-910.13
-
-O sur les paiements directs
-
 Dans le premier cas de récidive, les points de pénalité et les réductions sous
 forme de montants fixes sont doublés. À partir du deuxième cas de récidive,
 ils sont multipliés par quatre. Les dispositions des ch. 2.8.3, let. g, et 2.8.10
@@ -9376,9 +9355,9 @@ Manquement concernant le point de contrôle
 Réduction
 
 a. L’exploitation n’est pas exploitée dans son ensemble
-selon les règles de la production biologique (art. 6 de
-l’ordonnance du 22 septembre 1997 sur l’agriculture
-biologique [RS 910.18; O Bio])
+selon les règles de la production biologique
+(art. 6 de l’ordonnance du 22 septembre 1997 sur
+l’agriculture biologique [RS 910.18; O Bio])
 
 110 points
 
@@ -9396,11 +9375,11 @@ respectées (calendrier, production parallèle);
 
 30 points
 
-e. L’activité soumis(e) à la procédure de contrôle
-n’est pas séparée des autres activités par un flux
-de marchandises indépendant et délimité dans
-l’espace/une comptabilité séparée (art. 5, al. 2,
-annexe 1, ch. 8.6, O Bio)
+e. L’activité soumis(e) à la procédure de contrôle n’est
+pas séparée des autres activités par un flux de
+marchandises indépendant et délimité dans l’espace/
+une comptabilité séparée (art. 5, al. 2, annexe 1,
+ch. 8.6, O Bio)
 
 30 points
 
@@ -9410,7 +9389,12 @@ f. Nouvelles surfaces de reconversion pas annoncées
 Surface concernée en % de la SAU
 (=points) × 1,5, au moins 5 points
 
+131
+
+910.13
 2.8.3
+
+Promotion de l’agriculture en général
 
 Production végétale
 
@@ -9418,8 +9402,8 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Le fournisseur d’engrais de ferme ne fournit pas
-les PER (art. 12, al. 6, O Bio)
+a. Le fournisseur d’engrais de ferme ne fournit pas les
+PER (art. 12, al. 6, O Bio)
 Apport ≥ 2 unités de gros bétail-fumure UGBF
 Apport < 2 UGBF
 
@@ -9427,45 +9411,29 @@ Apport < 2 UGBF
 10 points
 
 b. Non-respect de la quantité maximum d’éléments
-nutritifs épandus (2,5 UGBF/ha de surface
-fertilisable) (art. 12, al. 4, O Bio)
-
 20 points par 0,1 UGBF dépassée
-jusqu’à 3 UGBF
+nutritifs épandus (2,5 UGBF/ha de surface fertilisable) jusqu’à 3 UGBF
+(art. 12, al. 4, O Bio)
 110 points, si le dépassement est
 supérieur à 3 UGBF
-
-c. Utilisation d’engrais N non autorisé; épandage
-par une personne appartenant à l’exploitation ou
-sur son mandat (art. 12, al. 2 O Bio)
+c. Utilisation d’engrais N non autorisé; épandage par
+une personne appartenant à l’exploitation ou sur son
+mandat (art. 12, al. 2 O Bio)
 
 110 points
 
-d. Utilisation d’engrais non autorisés; application
-par une personne appartenant à l’exploitation ou
-sur son mandat (autres que les engrais N) (art. 12,
-al. 2, O Bio)
-
+d. Utilisation d’engrais non autorisés; application par
 30 points
-
-131
-
-910.13
-
-Promotion de l’agriculture en général
-
-Manquement concernant le point de contrôle
-
-Réduction
-
+une personne appartenant à l’exploitation ou sur son
+mandat (autres que les engrais N) (art. 12, al. 2, O Bio)
 e. Entreposage d’engrais non homologués,
 non-utilisation prouvée (annexe 1, ch. 8.6.2, O Bio)
 
 30 points
 
 f. Engrais autorisé utilisé non conformément à l’usage
-(art. 12, al. 2, O Bio et annexe 2 de l’ordonnance
-du DEFR du 22 septembre 1997 sur l’agriculture
+(art. 12, al. 2, O Bio et annexe 2 de l’ordonnance du
+DEFR du 22 septembre 1997 sur l’agriculture
 biologique [RS 910.181;O Bio DEFR])
 
 5 points
@@ -9493,8 +9461,8 @@ O Bio)
 
 10 points/are, au moins 60 points
 
-k. Utilisation non correcte de PPh autorisés en vertu
-de l’annexe 1, O Bio DEFR (art. 11, al. 2, O Bio)
+k. Utilisation non correcte de PPh autorisés en vertu de
+l’annexe 1, O Bio DEFR (art. 11, al. 2, O Bio)
 Indication manquante, concentration trop élevée
 Les délais d’attente n’ont pas été respectés
 La quantité maximale de Cu a été dépassée
@@ -9503,18 +9471,23 @@ La quantité maximale de Cu a été dépassée
 30 points
 30 points
 
-l. Des produits phytosanitaires non autorisés sont
-stockés (art. 11, al. 2, O Bio et annexe 1, ch. 8.6.2,
+l. Des produits phytosanitaires non autorisés sont stockés 30 points
+(art. 11, al. 2, O Bio et annexe 1, ch. 8.6.2,
 O Bio DEFR)
-
-30 points
-
-m. Des herbicides, des régulateurs de croissance ou
-des produits de défanage ont été appliqués par une
-personne appartenant à l’exploitation (art. 11, al. 4,
-O Bio)
-
+m. Des herbicides, des régulateurs de croissance ou des
 110 points
+produits de défanage ont été appliqués par une personne
+appartenant à l’exploitation (art. 11, al. 4, O Bio)
+
+132
+
+910.13
+
+O sur les paiements directs
+
+Manquement concernant le point de contrôle
+
+Réduction
 
 n. Indications sur les méthodes d’épandage des produits
 phytosanitaires ou inventaire des achats de produits
@@ -9541,27 +9514,16 @@ le manquement subsiste après le
 délai supplémentaire accordé ou si
 le document n’a pas été fourni
 
-132
-
-910.13
-
-O sur les paiements directs
-
-Manquement concernant le point de contrôle
-
-Réduction
-
 b. Utilisation de semences non biologiques, non
 désinfectées, de matériel de multiplication végétatif
 du niveau de disponibilité 2 (règle bio) sans
 autorisation d’exception ou d’expression
-d’OrganicXseeds pour les groupes de variétés
-pour lesquels il n’existe plus d’offre bio
-(art. 13 O Bio)
-Utilisation de semences ou de plants de pommes
-de terre non biologiques et traités (art. 13 O Bio)
-Stockage de semences ou de plants de pommes
-de terre non biologiques et traités (art. 13 O Bio)
+d’OrganicXseeds pour les groupes de variétés pour
+lesquels il n’existe plus d’offre bio (art. 13 O Bio)
+Utilisation de semences ou de plants de pommes de
+terre non biologiques et traités (art. 13 O Bio)
+Stockage de semences ou de plants de pommes de
+terre non biologiques et traités (art. 13 O Bio)
 Utilisation de plants non biologiques pour la culture
 professionnelle (art. 13 O Bio)
 
@@ -9590,18 +9552,30 @@ a. Végétaux cultivés en hydroculture
 
 15 points
 
-b. Vaporisation du sol en dehors des cultures sous abri et 5 points/are, au moins 30 points
-de la production de plantons (art. 11, al. 1, let. d, O Bio)
-c. Champignons: pas de composition correcte du substrat 10 points
-et pas flux de marchandises traçable, utilisation de
-composants du substrat non admis (art. 12, al. 2,
-O Bio et annexe 2 ch. 2 O Bio DEFR)
+b. Vaporisation du sol en dehors des cultures sous abri
+et de la production de plantons
+(art. 11, al. 1, let. d, O Bio)
+
+5 points/are, au moins 30 points
+
+c. Champignons: pas de composition correcte du
+substrat et pas flux de marchandises traçable,
+utilisation de composants du substrat non admis
+(art. 12, al. 2, O Bio et annexe 2 ch. 2 O Bio DEFR)
+
+10 points
+
 d. Cueillette de plantes sauvages: exigences non
 respectées (art. 14 O Bio)
 
+10 points
+
+133
+
+910.13
 2.8.6
 
-10 points
+Promotion de l’agriculture en général
 
 Garde des animaux/Elevage: généralités
 
@@ -9609,41 +9583,28 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Registre de l’effectif des animaux, journal des
-traitements, incomplets, non disponibles, erronés ou
-inutilisables (art. 16d, al. 4, annexe 1, ch. 3.3, let. e,
-O Bio)
+a. Registre de l’effectif des animaux, journal
+des traitements, incomplets, non disponibles,
+erronés ou inutilisables
+(art. 16d, al. 4, annexe 1, ch. 3.3, let. e, O Bio)
 
 50 fr. par document
 Concernant le registre de l’effectif
 des animaux, la réduction n’est
 appliquée que si le manquement
-subsiste après le délai supplémentaire accordé ou si le document n’a
-pas été fourni après coup
+subsiste après le délai
+supplémentaire accordé ou si le
+document n’a pas été fourni après
+coup
 
-b. Mesures zootechniques non autorisées
-(art. 16e O Bio)
-
-UGB concernées × 100 fr.,
-au moins 200 fr. et
-1 point/animal, au moins 15 points,
-au maximum 60 points
-UGB concernées × 100 fr.,
-et 10 points
-
+b. Mesures zootechniques non autorisées (art. 16e O Bio) UGB concernées × 100 fr.,
+au moins 200 fr. et 1 point/animal,
+au moins 15 points, au maximum
+60 points
 c. Médicaments administrés à titre prophylactique,
+UGB concernées × 100 fr.,
 injection de fer (art. 16d, al. 3, let. c et d, O Bio)
-
-133
-
-910.13
-
-Promotion de l’agriculture en général
-
-Manquement concernant le point de contrôle
-
-Réduction
-
+et 10 points
 d. Traitement des ectoparasites sans indication
 (art. 16d, al. 3, let. c, O Bio)
 
@@ -9656,8 +9617,8 @@ e. Délais d’attente doubles non respectés
 UGB concernées × 100 fr.,
 au moins 200 fr. et 10 points
 
-f. Non-respect des périodes de reconversion
-après l’administration d’un médicament
+f. Non-respect des périodes de reconversion après
+l’administration d’un médicament
 (art. 16d, al. 9, O Bio)
 
 UGB concernées × 100 fr.,
@@ -9668,17 +9629,10 @@ g. Utilisation d’auxiliaires technologiques non autorisés
 
 100 fr. et 10 points
 
-h. Délais d’attente après l’achat d’animaux non
-respectés (art. 16, al. 2, O Bio)
-
-UGB concernées × 100 fr.,
+h. Délais d’attente après l’achat d’animaux non respectés UGB concernées × 100 fr.,
+(art. 16, al. 2, O Bio)
 au moins 200 fr. et 15 points
-
-i. Recours au transfert d’embryons
-(art. 16c, al. 3, O Bio)
-
-110 points
-
+i. Recours au transfert d’embryons (art. 16c, al. 3, O Bio) 110 points
 j. Achat d’animaux issus du transfert d’embryon
 (art. 16c, al. 4, O Bio)
 
@@ -9696,23 +9650,32 @@ l. Provenance des animaux non conforme à O Bio
 
 UGB concernées × 100 fr.,
 au moins 200 fr. et 10 points par
-UGB, au moins 10 points,
-au max. 30 points
+UGB, au moins 10 points, au
+max. 30 points
 200 fr. et 0 points, 10 points en cas
 de récidive
-
-Pas de contrats pour les animaux d’élevage
-non biologiques
-m. Les aliments pour animaux utilisés ne satisfont
-pas aux exigences de l’O Bio (art. 16a, al. 1, O Bio
-et art. 4abis et 4b, annexe 7, O Bio DEFR)
-
 UGB de la catégorie concernée
 (ruminants/non-ruminants) ×
 100 fr., au moins 200 fr. et
 15 points (substances minérales:
 10 points) au max. 5000 fr.
 let. m à o
+
+Pas de contrats pour les animaux d’élevage non
+biologiques
+m. Les aliments pour animaux utilisés ne satisfont pas
+aux exigences de l’O Bio (art. 16a, al. 1, O Bio et
+art. 4abis et 4b, annexe 7, O Bio DEFR)
+
+134
+
+910.13
+
+O sur les paiements directs
+
+Manquement concernant le point de contrôle
+
+Réduction
 
 n. Les aliments pour animaux stockés (sans les
 substances minérales) ne satisfont pas aux exigences
@@ -9724,30 +9687,20 @@ UGB de la catégorie concernée
 50 fr., au moins 100 fr. et 10 points
 au max. 5000 fr. let. m à o
 
-o. Part maximale d’aliments ne provenant pas de culture
-bio dépassée (art. 16a, al. 4 et 6, O Bio)
+o. Part maximale d’aliments ne provenant pas de
+culture bio dépassée (art. 16a, al. 4 et 6, O Bio)
 
-Dépassement de <1 %: pas
-de réduction lors de la première
+Dépassement de <1 %: pas de
+réduction lors de la première
 constatation
 Jusqu’à 5 %: UGB concernées ×
 100 fr., au moins 200 fr. et
 15 points
 Dépassement > 5 %: UGB de
 la catégorie concernée (ruminants/
-non-ruminants) × 200 fr.,
-au moins 400 fr. et 30 points
+non-ruminants) × 200 fr., au moins
+400 fr. et 30 points
 au max. 5000 fr. let. m à o
-
-134
-
-910.13
-
-O sur les paiements directs
-
-Manquement concernant le point de contrôle
-
-Réduction
 
 p. Part maximale d’aliments de reconversion dépassée
 (art. 16a, al. 5, O Bio)
@@ -9765,22 +9718,22 @@ r. Période minimale d’alimentation avec du lait non
 modifié non respectée (art. 16b, al. 2, O Bio,
 art. 4abis et 4b, annexe 7, O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
 
 s. Ration de céréales et de légumineuses à graines
 inférieure à 65 % dans l’alimentation de la volaille
 (art. 16b, al. 3, O Bio)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au
+max. 30 points
 
-t. Utilisation d’aliments pour animaux contenant
-des OGM (art. 3, let. c, O Bio)
+t. Utilisation d’aliments pour animaux contenant des
+OGM (art. 3, let. c, O Bio)
 
 UGB concernées × 200 fr.,
 au moins 400 fr. et 5 points par
@@ -9799,19 +9752,22 @@ u. Les animaux sont attachés (art. 15a O Bio)
 
 UGB concernées × 100 fr.,
 au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB, au moins 15 points, au max.
+30 points
 
-v. Des jeunes animaux sont depuis plus d’une
-semaine dans un box individuel (art. 15, al. 2, O Bio
-et annexe 5 O Bio DEFR)
+v. Des jeunes animaux sont depuis plus d’une semaine
+UGB concernées × 100 fr., au
+dans un box individuel (art. 15, al. 2, O Bio et annexe 5 moins 200 fr. et 5 points par UGB,
+O Bio DEFR)
+au moins 15 points, au max.
+30 points
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+135
 
+910.13
 2.8.7
+
+Promotion de l’agriculture en général
 
 Garde des animaux/Elevage: exigences spécifiques aux porcs
 
@@ -9819,48 +9775,38 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Verrats pas gardés en groupe
-(art. 15, al. 2, O Bio et annexe 5 O Bio DEFR)
+a. Verrats pas gardés en groupe (art. 15, al. 2, O Bio
+et annexe 5 O Bio DEFR)
 
 UGB concernées × 100 fr.,
 au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB, au moins 15 points, au max.
+30 points
 
-b. Porcelets détenus sur des flat-decks ou dans des cages
-(art. 15, al. 2, O Bio et annexe 5, O Bio DEFR)
+b. Porcelets détenus sur des flat-decks ou dans des
+cages (art. 15, al. 2, O Bio et annexe 5, O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
 
 c. Les porcins ne reçoivent pas de fourrage grossier
 (art. 15, al. 2, O Bio et annexe 5, O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
-
-135
-
-910.13
-
-Promotion de l’agriculture en général
-
-Manquement concernant le point de contrôle
-
-Réduction
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
 
 d. Surface totale (porcherie et aire d’exercice)
-pas remplie (art. 15, al. 2, O Bio et annexe 6
-O Bio DEFR)
+pas remplie (art. 15, al. 2, O Bio et
+annexe 6 O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
 
 2.8.8
 
@@ -9873,35 +9819,35 @@ Réduction
 a. Exigences spécifiques à la volaille pas remplies
 (art. 15, al. 2, O Bio et annexe 5, O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
 
-b. Exigence relative à l’occupation du poulailler pas
-remplie (art. 15, al. 2, O Bio et annexe 5, O Bio
-DEFR)
+b. Exigence relative à l’occupation du poulailler
+pas remplie (art. 15, al. 2, O Bio et
+annexe 5, O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
 
 c. Exigence relative à la surface herbagère non remplie
 (art. 15, al. 2, O Bio et annexe 5, O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
 
 d. Non-respect de l’âge minimal d’abattage
 (art. 16g O Bio)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
 
 2.8.9
 
@@ -9914,28 +9860,38 @@ Réduction
 a. Autres espèces animales: non-respect des exigences
 (art. 39c O Bio, annexe 5, O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 15 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 15 points, au max.
+30 points
+
+136
+
+910.13
+
+O sur les paiements directs
+
+Manquement concernant le point de contrôle
+
+Réduction
 
 b. Exigences SRPA pour les cabris/agneaux de moins
 d’1 an non remplies (art. 15, al. 2, O Bio et annexe 5,
 O Bio DEFR)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points par
-UGB, au moins 10 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au moins 10 points, au max.
+30 points
 
 c. Elevage en libre parcours des daims et cerfs rouges
 et des bisons non respectée
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 1 points par
-UGB et jour de non-respect des
-exigences, au moins 10 points,
-au max. 30 points
+UGB concernées × 100 fr., au
+moins 200 fr. et 1 points par UGB
+et jour de non-respect des
+exigences, au moins 10 points, au
+max. 30 points
 
 d. Abeilles: O Bio pas respectée (art. 16h O Bio)
 
@@ -9944,30 +9900,24 @@ d. Abeilles: O Bio pas respectée (art. 16h O Bio)
 e. Animaux gardés pour les loisirs: exigences pas
 respectées (art. 6 O Bio)
 
-UGB concernées × 100 fr.,
-au moins 200 fr. et 5 points
-par UGB, au max. 15 points
-
-136
-
-910.13
-
-O sur les paiements directs
+UGB concernées × 100 fr., au
+moins 200 fr. et 5 points par UGB,
+au max. 15 points
 
 2.8.10 Estivage bio, transhumance
 Manquement concernant le point de contrôle
 
 Réduction
 
-a. Estivage sur un alpage non-bio (art. 15b O Bio)
-ou art. 26 à 34 OPD non respectés
+a. Estivage sur un alpage non-bio (art. 15b O Bio) ou
+art. 26 à 34 OPD non respectés
 
 0 point; en cas de récidive: UGB
 concernées × 200 fr. et 10 points
 
-b. Pâturage communautaire: pas de pâturage
-bio séparé ou pas de contrat sur l’utilisation
-de matières auxiliaires (art. 15b O Bio)
+b. Pâturage communautaire: pas de pâturage bio
+séparé ou pas de contrat sur l’utilisation de matières
+auxiliaires (art. 15b O Bio)
 
 0 point; en cas de récidive: UGB
 concernées × 200 fr. et 10 points
@@ -9994,7 +9944,12 @@ pour la catégorie d’animaux concernée. A partir du deuxième cas de récidiv
 aucune contribution SST ou SRPA n’est versée pour la catégorie d’animaux
 concernée.
 
+137
+
+910.13
 2.9.3
+
+Promotion de l’agriculture en général
 
 SST: bovins, équidés, caprins et porcins, buffles d’Asie et lapins
 
@@ -10003,41 +9958,31 @@ Manquement concernant le point de contrôle
 Réduction
 
 a. Les animaux de cette
-Moins de 10 % des
+Moins de 10 % des animaux 60 points
 catégorie ne sont pas
-animaux
-tous gardés en groupes, 10 % ou plus des animaux
+10 % ou plus des animaux
+110 points
+tous gardés en groupes,
 pas de dérogations
 autorisées (art. 72, al. 1,
 annexe 6, let. A, ch. 1.1,
 let. a, 1.4, 2.1, let. a, 2.7,
 3.1, let. a, 3.5, 4.1, let. a,
 4.5, 5.1, 5.8 et 5.9)
-
-60 points
-
 b. Moins de 15 lux de
 lumière du jour dans
 l’aire de stabulation
 (art. 74, al. 1, let. c)
 
-10 points
+2.9.4
 
 Lumière du jour quelque
 peu insuffisante
 Lumière du jour beaucoup
 trop insuffisante
 
+10 points
 110 points
-
-110 points
-
-137
-
-910.13
-2.9.4
-
-Promotion de l’agriculture en général
 
 SST: Bovins et buffles d’Asie
 
@@ -10045,25 +9990,23 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Aire d’alimentation et abreuvoirs: sol non muni
-d’un revêtement en dur (annexe 6, let. A, ch. 1.3)
+a. Aire d’alimentation et abreuvoirs: sol non muni d’un
+revêtement en dur (annexe 6, let. A, ch. 1.3)
 
 110 points
 
 b. Les animaux n’ont pas
-Moins de 10 % des
-tous accès 24 h sur 24
-animaux
-à l’aire de repos SST
-10 % ou plus des animaux
-ni à une aire de repos
-non recouverte de litière,
+tous accès 24 h sur 24 à
+l’aire de repos SST ni à
+une aire de repos non
+recouverte de litière,
 dérogation non admise
 (art. 72, al. 1, art. 74,
 al. 8, annexe 6, let. A,
 ch. 1.1, let. b, et 1.4)
 
-60 points
+Moins de 10 % des animaux 60 points
+10 % ou plus des animaux
 110 points
 
 c. Couche souple dans
@@ -10079,43 +10022,47 @@ sont non conformes SST
 sont non conformes SST
 
 d. Couche souple dans
-l’aire de repos:
-la litière utilisée
-n’est pas conforme
-SST (annexe 6, let. A,
+l’aire de repos: la litière
+utilisée n’est pas
+conforme SST
+(annexe 6, let. A,
 ch. 1.2, let. c)
 
-10 points
 Trop peu de litière
+10 points
 conforme SST
-Beaucoup trop peu de
 40 points
+Beaucoup trop peu de
 litière conforme SST
 Pas de litière conforme SST 110 points
 
 e. Aire de repos sans
-couche souple: pas
-de matelas de paille
-ou d’aire de repos
+couche souple: pas de
+matelas de paille ou
+d’aire de repos
 équivalente (annexe 6,
 let. A, ch. 1.2)
 
-Moins de 10 % de
-la surface est non
-conforme SST
+Moins de 10 % de la
+surface est non conforme
+SST
 10 % ou plus de la surface
 est non conforme SST
 
-2.9.5
+138
 
 60 points
 110 points
 
+910.13
+
+O sur les paiements directs
+
+2.9.5
+
 SST: Equidés
 
 Manquement concernant le point de contrôle
-
-Réduction
 
 a. Aire de repos: pas de
 couche de sciure ni
@@ -10123,43 +10070,27 @@ d’aire de repos
 équivalente (annexe 6,
 let. A, ch. 2.2)
 
-Trop peu de litière
-10 points
-conforme SST
-Beaucoup trop peu de
-40 points
-litière conforme SST
-Pas de litière conforme SST 110 points
-
-b. Dimensions minimales
-de l’aire de repos non
-respectées (annexe 6,
-let. A, ch. 2.2)
-
-Moins de 10 % de
-la surface est non
-conforme SST
-10 % ou plus de la surface
-sont non conformes SST
-
-c. Sol avec perforations (annexe 6, let. A, ch. 2.3)
-
-138
-
-60 points
-110 points
-110 points
-
-910.13
-
-O sur les paiements directs
-
-Manquement concernant le point de contrôle
-
 Réduction
 
-d. Aire d’alimentation et abreuvoirs: sol non muni
-d’un revêtement en dur (annexe 6, let. A, ch. 2.4)
+Trop peu de litière conforme 10 points
+SST
+Beaucoup trop peu de litière 40 points
+conforme SST
+Pas de litière conforme SST 110 points
+
+b. Dimensions minimales de Moins de 10 % de la surface 60 points
+l’aire de repos non
+est non conforme SST
+respectées (annexe 6,
+10 % ou plus de la surface 110 points
+let. A, ch. 2.2)
+sont non conformes SST
+c. Sol avec perforations (annexe 6, let. A, ch. 2.3)
+
+110 points
+
+d. Aire d’alimentation et abreuvoirs: sol non muni d’un
+revêtement en dur (annexe 6, let. A, ch. 2.4)
 
 110 points
 
@@ -10169,24 +10100,20 @@ exigences (annexe 6, let. A, ch. 2.6)
 110 points
 
 f. Les animaux n’ont pas
-Moins de 10 % des
-tous accès 24 h sur 24 à animaux
-l’aire de repos SST ni à 10 % ou plus des animaux
+Moins de 10 % des animaux 60 points
+tous accès 24 h sur 24 à 10 % ou plus des animaux
+110 points
+l’aire de repos SST ni à
 une aire de repos non
 recouverte de litière, pas
 de dérogations admises
 (art. 72, al. 1, art. 74,
 al. 8, annexe 6, let. A,
 ch. 2.1, let. b, et 2.7)
-
-60 points
-
-g. Le cas échéant, les stalles d’alimentation
-ne sont pas conformes aux exigences ou
-les animaux ne peuvent pas tous manger sans
-être dérangés (annexe 6, let. A, ch. 2.5)
-
-110 points
+g. Le cas échéant, les stalles d’alimentation ne sont pas
+conformes aux exigences ou les animaux ne peuvent
+pas tous manger sans être dérangés (annexe 6, let. A,
+ch. 2.5)
 
 2.9.6
 
@@ -10198,46 +10125,29 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Aire de repos: la superficie ou la qualité ne
-remplit pas les
+a. Aire de repos: la
+superficie ou la qualité
+ne remplit pas les
 exigences (annexe 6,
 let. A, ch. 3.2)
+
+10 points
 
 Trop peu de litière
 conforme SST
 Beaucoup trop peu de
 litière conforme SST
-Pas de litière conforme
-SST
-L’aire de repos est inférieure de moins de 10 %
+Pas de litière conforme SST
+L’aire de repos est
+inférieure de moins de
+10 % à la surface minimale
+L’aire de repos est
+inférieure de 10 % ou plus
 à la surface minimale
-L’aire de repos est inférieure de 10 % ou plus
-à la surface minimale
-
-10 points
-
-La superficie de l’aire couverte, sans litière, est inférieure de moins de 10 %
-La superficie de l’aire couverte, sans litière, est inférieure de 10 % ou plus
-
-60 points
-
-b. La superficie de l’aire
-couverte, sans litière,
-par animal, ne remplit
-pas les exigences
-(annexe 6, let. A,
-ch. 3.3)
-
-c. Abreuvoirs: sol non muni d’un revêtement en dur
-(annexe 6, let. A, ch. 3.4)
 
 40 points
 110 points
 60 points
-110 points
-
-110 points
-
 110 points
 
 139
@@ -10248,27 +10158,42 @@ Promotion de l’agriculture en général
 
 Manquement concernant le point de contrôle
 
+b. La superficie de
+l’aire couverte, sans
+litière, par animal,
+ne remplit pas les
+exigences (annexe 6,
+let. A, ch. 3.3)
+
 Réduction
 
-d. Les animaux n’ont pas
-Moins de 10 % des
-tous accès 24 h sur 24
-animaux
-à l’aire de repos SST
-10 % ou plus des animaux
-ni à une aire de repos
-non recouverte de litière,
-pas de dérogations
-admises (art. 72, al. 1,
-art. 74, al. 8, annexe 6,
-let. A, ch. 3.1, let. b,
-et 3.5)
-
+La superficie de l’aire
 60 points
+couverte, sans litière, est
+inférieure de moins de 10 %
+La superficie de l’aire
+110 points
+couverte, sans litière, est
+inférieure de 10 % ou plus
 
-2.9.7
+c. Abreuvoirs: sol non muni d’un revêtement en dur
+(annexe 6, let. A, ch. 3.4)
 
 110 points
+
+d. Les animaux n’ont pas
+Moins de 10 % des animaux 60 points
+tous accès 24 h sur 24 à 10 % ou plus des animaux
+110 points
+l’aire de repos SST ni à
+une aire de repos non
+recouverte de litière, pas
+de dérogations admises
+(art. 72, al. 1, art. 74,
+al. 8, annexe 6, let. A,
+ch. 3.1, let. b, et 3.5)
+
+2.9.7
 
 SST: Porcins
 
@@ -10279,56 +10204,41 @@ Réduction
 a. Box de mise bas: l’aire
 de repos n’est pas
 recouverte de paille
-longue ou de roseau
-de Chine, ou aire
-de repos perforée
-(annexe 6, let. A,
-ch. 4.2, let. a et b)
+longue ou de roseau de
+Chine, ou aire de repos
+perforée (annexe 6,
+let. A, ch. 4.2, let. a et b)
+
+10 points
 
 Trop peu de litière
 conforme SST
 Beaucoup trop peu de
 litière conforme SST
-Pas de litière conforme
-SST
+Pas de litière conforme SST
 Aire(s) de repos perforée(s)
 
-10 points
+40 points
+110 points
+110 points
 
 b. Autres box: la litière
+Trop peu de litière conforme 10 points
 dans l’aire de repos
-n’est pas conforme
-SST, ou aire de repos
-perforée (annexe 6,
-let. A, ch. 4.2, let. c)
-
-Trop peu de litière
-conforme SST pour la
-température actuelle
-de la porcherie
-Beaucoup trop peu de
-litière conforme SST
-pour la température
-actuelle de la porcherie
-Pas de litière conforme
 SST pour la température
-actuelle de la porcherie
-Aire(s) de repos perforée(s)
-
-10 points
-
-40 points
-110 points
-110 points
-
-40 points
-
-110 points
-110 points
-
+n’est pas conforme SST, actuelle de la porcherie
+ou aire de repos perforée Beaucoup trop peu de litière 40 points
+(annexe 6, let. A, ch. 4.2, conforme SST pour la
+let. c)
+température actuelle de la
+porcherie
+Pas de litière conforme SST 110 points
+pour la température actuelle
+de la porcherie
+Aire(s) de repos perforée(s) 110 points
 c. Systèmes à compost: pas d’aire de repos conforme
-SST en dehors de l’aire à compost (annexe 6,
-let. A, ch. 4.3)
+SST en dehors de l’aire à compost (annexe 6, let. A,
+ch. 4.3)
 
 110 points
 
@@ -10357,8 +10267,9 @@ f. Les animaux n’ont pas
 Moins de 10 % des
 tous accès 24 h sur 24 à animaux
 l’aire de repos SST ni à 10 % ou plus des animaux
-une aire de repos non recouverte de litière, pas de
-dérogations admises
+une aire de repos non
+recouverte de litière, pas
+de dérogations admises
 (art. 72, al. 1, art. 74,
 al. 8, annexe 6, let. A,
 ch. 3.1, let. b, et 3.5)
@@ -10380,45 +10291,40 @@ séparé, pourvu de litière (annexe 6, let. A, ch. 5.2)
 
 110 points
 
-b. Les dimensions minimales des compartiments pour lapines ne
-sont pas respectées
-(annexe 6, let. A,
-ch. 5.5)
+b. Les dimensions
+minimales des
+compartiments pour
+lapines ne sont pas
+respectées (annexe 6,
+let. A, ch. 5.5)
 
-Dimensions inférieures
-de moins de 10 % aux
-dimensions minimales
-Dimensions inférieures
-de 10 % ou plus aux
-dimensions minimales
-
+Dimensions inférieures de
 60 points
+moins de 10 % aux
+dimensions minimales
+Dimensions inférieures de
+110 points
+10 % ou plus aux dimensions
+minimales
 
 c. La distance entre le sol et les aires surélevées est
 inférieure à 20 cm (annexe 6, let. A, ch. 5.6)
-
-110 points
-
 d. Litière non appropriée
-et en quantité insuffisante pour le grattage
-(art. 74, al. 5, annexe 6,
-let. A, ch. 5.7)
-
-10 points
+et en quantité
+insuffisante pour le
+grattage (art. 74, al. 5,
+annexe 6, let. A, ch. 5.7)
 
 2.9.9
 
+110 points
+
 Trop peu de litière
+10 points
 conforme SST
-Beaucoup trop peu de
-litière conforme SST
-Pas de litière conforme
-SST
-
-110 points
-
-40 points
-110 points
+Beaucoup trop peu de litière 40 points
+conforme SST
+Pas de litière conforme SST 110 points
 
 SST: Volaille de rente – sans aire à climat extérieur (ACE)
 
@@ -10428,8 +10334,8 @@ a Surface disponible ou
 longueur des perchoirs
 ne remplissent pas les
 exigences (annexe 6,
-let. A, ch. 6.9, let. a,
-et 6.10)
+let. A, ch. 6.9, let. a, et
+6.10)
 
 Réduction
 
@@ -10442,9 +10348,9 @@ longueur des perchoirs sont
 inférieures de 10 % ou plus
 aux dimensions minimales
 
-b. Perchoirs: le type ou le nombre ne remplissent
-pas les exigences OSAV (annexe 6, let. A, ch. 6.4,
-6.9, let. b, et 6.10)
+b. Perchoirs: le type ou le nombre ne remplissent pas les
+exigences OSAV (annexe 6, let. A, ch. 6.4, 6.9, let. b,
+et 6.10)
 
 110 points
 
@@ -10476,10 +10382,9 @@ ch. 6.11, let. a)
 110 points
 
 f. Lumière du jour ou
-éclairage inférieur
-à 15 lux (art. 74, al. 1,
-let. c, annexe 6, let. A,
-ch. 6.2)
+éclairage inférieur à 15
+lux (art. 74, al. 1, let. c,
+annexe 6, let. A, ch. 6.2)
 
 Lumière quelque peu
 insuffisante
@@ -10489,25 +10394,22 @@ insuffisante
 10 points
 
 g. La totalité de la surface
-au sol n’est pas recouverte de litière en
-quantité suffisante ou
-la litière n’est pas
-appropriée (art. 74,
-al. 5, annexe 6, let. A,
-ch. 6.3 et 6.6)
+au sol n’est pas
+recouverte de litière en
+quantité suffisante ou la
+litière n’est pas
+appropriée (art. 74, al. 5,
+annexe 6, let. A, ch. 6.3
+et 6.6)
 
 Trop peu de litière
+10 points
 conforme SST
 Beaucoup trop peu de
-litière conforme SST
-Pas de litière conforme
-SST
-
-10 points
-
-110 points
-
 40 points
+litière conforme SST
+Pas de litière conforme SST 110 points
+
 110 points
 
 h. Nombre de perchoirs disponibles trop petit
@@ -10536,21 +10438,16 @@ a. L’aire d’exercice ne se situe pas en plein air
 110 points
 
 b. La surface totale ou la
-surface non couverte
-de l’aire d’exercice
-ne répond pas aux
-exigences (annexe 6,
-let. E, ch. 2, 3, 4 et 5)
-
 La surface disponible est
 60 points
-inférieure de moins de 10 %
+surface non couverte de inférieure de moins de 10 %
+l’aire d’exercice ne
 aux dimensions minimales
-La surface disponible est
+répond pas aux exigences La surface disponible est
 110 points
-inférieure de 10 % ou plus
+(annexe 6, let. E, ch. 2, 3, inférieure de 10 % ou plus
+4 et 5)
 aux dimensions minimales
-
 c. Un croquis de l’aire d’exercice est absent ou
 n’est pas à jour (annexe 6, let. E, ch. 2)
 
@@ -10583,13 +10480,14 @@ les endroits bourbeux ne sont tous pas clôturés
 
 10 points
 
-g. Dans le pâturage: les endroits bourbeux ne sont pas
-tous clôturés (annexe 6, let. E, ch. 7.2)
+g. Dans le pâturage: les endroits bourbeux ne sont
+pas tous clôturés (annexe 6, let. E, ch. 7.2)
 
 10 points
 
-h. Le pâturage couvre moins de 25 % de la consommation en MS les jours de pacage (annexe 6,
-let. E, ch. 7.3)
+h. Le pâturage couvre moins de 25 % de la
+consommation en MS les jours de pacage
+(annexe 6, let. E, ch. 7.3)
 
 60 points
 
@@ -10601,17 +10499,20 @@ inférieure à 8 ares par animal ou, si plus de cinq
 60 points
 
 j. L’aire de repos n’est pas Trop peu de litière
-10 points
 recouverte de litière
 appropriée
 appropriée en quantité
-suffisante ou est perforée Beaucoup trop peu de litière 40 points
-(art. 75, al. 2, annexe 6, appropriée
+suffisante ou est perforée Beaucoup trop peu de
+(art. 75, al. 2, annexe 6, litière appropriée
 let. D, ch. 1.3, let. a)
 Pas de litière appropriée
-110 points
+
+10 points
+
 Aire de repos perforée
 
+40 points
+110 points
 110 points
 
 k. Animaux jusqu’à l’âge de 160 jours entravés
@@ -10619,14 +10520,14 @@ k. Animaux jusqu’à l’âge de 160 jours entravés
 
 110 points
 
-l. Equidés: perforation de la surface accessible
-aux animaux dans l’écurie ou l’aire d’exercice
+l. Equidés: perforation de la surface accessible aux
+animaux dans l’écurie ou l’aire d’exercice
 (annexe 6, let. D, ch. 1.3, let. c)
 
 60 points
 
-m. La documentation sur les sorties ne satisfait pas aux
-exigences (art. 75, al. 4, annexe 6, let. D, ch. 1.1)
+m. La documentation sur les sorties ne satisfait pas
+aux exigences (art. 75, al. 4, annexe 6, let. D, ch. 1.1)
 
 200 francs
 
@@ -10642,17 +10543,11 @@ o. 1.11–30.4: pas suffisamment de jours de sortie
 6 points par jour manquant
 
 p. Option alternative non autorisée pour les sorties
-des animaux concernés ou, si elle est autorisée,
+desanimaux concernés ou, si elle est autorisée,
 accès non permanent à l’aire d’exercice
 (annexe 6, let. D, ch. 1.2, let. a et b)
 
 110 points
-
-143
-
-910.13
-
-Promotion de l’agriculture en général
 
 2.9.11 SRPA: porcins
 Manquement concernant le point de contrôle
@@ -10664,13 +10559,23 @@ a. L’aire d’exercice ne se situe pas en plein air
 
 110 points
 
-b. La surface totale ou la
-surface non couverte
-de l’aire d’exercice ne
-remplissent pas les
+143
+
+910.13
+
+Promotion de l’agriculture en général
+
+Manquement concernant le point de contrôle
+
+b. La surface totale ou
+la surface non couverte
+de l’aire d’exercice
+ne remplissent pas les
 exigences (annexe 6,
 let. E, ch. 2.1, 2.2, 2.4
 et 6)
+
+Réduction
 
 La surface disponible est
 60 points
@@ -10681,13 +10586,13 @@ La surface disponible est
 inférieure de 10 % ou plus
 aux dimensions minimales
 
-c. Un croquis de l’aire d’exercice est absent ou
-n’est pas à jour (annexe 6, let. E, ch. 2)
+c. Un croquis de l’aire d’exercice est absent ou n’est pas
+à jour (annexe 6, let. E, ch. 2)
 
 200 francs
 
-d. Le nombre d’animaux actuel par groupe de sorties
-est plus important que le nombre d’animaux autorisé
+d. Le nombre d’animaux actuel par groupe de sorties est
+plus important que le nombre d’animaux autorisé
 (annexe 6, let. E, ch. 2.2 et 2.5)
 
 110 points
@@ -10714,9 +10619,9 @@ allaitantes (annexe 6, let. D, ch. 2.1)
 
 4 points par jour manquant
 
-i. Pas de sorties quotidienne de plusieurs heures
-pour les autres catégories de porcins (annexe 6,
-let. D, ch. 2.2)
+i. Pas de sorties quotidienne de plusieurs heures pour
+les autres catégories de porcins
+(annexe 6, let. D, ch. 2.2)
 
 4 points par jour manquants
 
@@ -10735,9 +10640,9 @@ a. L’aire d’exercice ne se situe pas en plein air
 
 110 points
 
-b. La surface non couverte de l’aire d’exercice
-ne remplit pas les exigences (annexe 6, let. E,
-ch. 2.1, 2.2, 2.4 et 5)
+b. La surface non couverte de l’aire d’exercice ne
+remplit pas les exigences (annexe 6, let. E, ch. 2.1,
+2.2, 2.4 et 5)
 
 110 points
 
@@ -10746,8 +10651,8 @@ exigences (art. 75, al. 4, annexe 6, let. D, ch. 3.2)
 
 200 francs
 
-d. Pas de sortie quotidienne de plusieurs heures pour
-les lapines ou les jeunes animaux (annexe 6, let. D,
+d. Pas de sortie quotidienne de plusieurs heures pour les
+lapines ou les jeunes animaux (annexe 6, let. D,
 ch. 3.1)
 
 4 points par jour manquant
@@ -10763,35 +10668,29 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Couche herbeuse fortement endommagée ou
-endroits bourbeux non clôturés (annexe 6, let. E,
-ch. 7.1 et 7.2)
+a. Couche herbeuse fortement endommagée ou endroits
+bourbeux non clôturés (annexe 6, let. E, ch. 7.1 et
+7.2)
 
 10 points
 
-b. Pas suffisamment
-d’abris (annexe 6,
-let. E, ch. 7.6)
-
-10 points
-110 points
-
-Pas suffisamment d’abris
-Aucun abri
-
+b. Pas suffisamment d’abris Pas suffisamment d’abris
+(annexe 6, let. E, ch. 7.6) Aucun abri
 c. Les accès au pâturage ne correspondent pas aux
 exigences (annexe 6, let. E, ch. 7.6)
 
 10 points
+110 points
+10 points
 
-d. La documentation sur les sorties ne satisfait pas
-aux exigences (art. 75, al. 4, annexe 6, let. D, ch. 4.2,
+d. La documentation sur les sorties ne satisfait pas aux
+exigences (art. 75, al. 4, annexe 6, let. D, ch. 4.2,
 let. f, 4.4, let. c, 4.8, let. c)
 
 200 francs
 
-e. Pas d’accès quotidien au pâturage
-(annexe 6, let. E, ch. 4.1, 4.2, 4.7 et 4.8)
+e. Pas d’accès quotidien au pâturage (annexe 6, let. E,
+ch. 4.1, 4.2, 4.7 et 4.8)
 
 4 points par jour manquant
 
@@ -10809,43 +10708,46 @@ suffisante (art. 74, al. 5,
 annexe 6, let. D, ch. 4.5
 et 4.9)
 
-10 points
-
-Trop peu de litière
+Trop peu de litière conforme 10 points
+SRPA
+Beaucoup trop peu de litière 40 points
 conforme SRPA
-Beaucoup trop peu de
-litière conforme SRPA
 Pas de litière conforme
+110 points
 SRPA
 
-h. Tous les poulets ne sont pas engraissés pendant
-au moins 56 jours (annexe 6, let. D, ch. 4.6)
+h. Tous les poulets ne sont pas engraissés pendant au
+moins 56 jours (annexe 6, let. D, ch. 4.6)
 
-40 points
-110 points
 60 points
 
 2.9.14 SST et SRPA: volaille de rente – ACE
 Manquement concernant le point de contrôle
 
-a. La surface ou les
-ouvertures de l’ACE
-ne remplissent pas
-les exigences
-(annexe 6, let. B,
-ch. 1.2, 4.3 et 4.4)
-
 Réduction
 
-La surface ou les ouver60 points
-tures de l’ACE sont inférieures de moins de 10 % aux
-dimensions minimales
-La surface ou les ouver110 points
-tures de l’ACE sont inférieures de 10 % ou plus aux
-dimensions minimales
+a. La surface ou les
+ouvertures de l’ACE
+ne remplissent pas les
+exigences (annexe 6,
+let. B, ch. 1.2, 4.3 et 4.4)
 
-b. Poulets de chair SST seulement: la situation
-des ouvertures ne satisfait pas aux exigences
+60 points
+
+La surface ou les
+ouvertures de l’ACE sont
+inférieures de moins de
+10 % aux dimensions
+minimales
+La surface ou les
+ouvertures de l’ACE sont
+inférieures de 10 % ou plus
+aux dimensions minimales
+
+110 points
+
+b. Poulets de chair SST seulement: la situation des
+ouvertures ne satisfait pas aux exigences
 (annexe 6, let. B, ch. 1.2, 4.3 et 4.4)
 
 110 points
@@ -10884,19 +10786,22 @@ quantité suffisante
 (art. 74, al. 5, annexe 6,
 let. B, ch. 1.1, let. c)
 
-10 points
-
 Trop peu de litière
 appropriée
 
-Beaucoup trop peu de litière 40 points
-appropriée
+10 points
+
+Beaucoup trop peu de
+litière appropriée
+
+40 points
+
 Pas de litière appropriée
 
 110 points
 
-g. La documentation sur les sorties ne satisfait pas
-aux exigences (annexe 6, let. B, ch. 4.1 et 4.2)
+g. La documentation sur les sorties ne satisfait pas aux
+exigences (annexe 6, let. B, ch. 4.1 et 4.2)
 
 200 francs
 
@@ -10928,9 +10833,10 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Concernant les techniques d’épandage diminuant les
-émissions, la réduction de 3 kg d’azote disponible par
-hectare et apport n’a pas été imputée dans le SuisseBilan (art. 78, al. 3)
+a. Concernant les techniques d’épandage diminuant
+les émissions, la réduction de 3 kg d’azote
+disponible par hectare et apport n’a pas été imputée
+dans le Suisse-Bilan (art. 78, al. 3)
 
 Rectificatif du bilan de fumure et
 200 fr. En plus, réduction, le cas
@@ -10983,10 +10889,8 @@ contributions (art. 79, al. 3)
 
 120 % des contributions
 
-c. La procédure de semis d’une culture intercalaire
-ne correspond pas à la définition du semis direct,
-du semis en bandes, ou du semis sous litière
-(art. 79, al. 2)
+c. La procédure de semis d’une culture intercalaire ne
+correspond pas à la définition du semis direct, du semis en bandes, ou du semis sous litière (art. 79, al. 2)
 
 120 % des contributions
 
@@ -11033,10 +10937,9 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-g. Pour les exploitations qui se sont inscrites pour
-la contribution de non-recours aux herbicides:
-la profondeur de traitement maximale par la charrue
-de 10 cm a été dépassée (art. 80, al. 2)
+g. Pour les exploitations qui se sont inscrites pour la
+contribution de non-recours aux herbicides: la profondeur de traitement maximale par la charrue de 10
+cm a été dépassée (art. 80, al. 2)
 
 120 % des contributions
 
@@ -11067,11 +10970,12 @@ machine et nom du propriétaire (art. 80, al. 3)
 120 % des contributions
 
 k. Déclaration incorrecte
-de la superficie
-des surfaces
+de la superficie des
+surfaces
 
-Rectification des données; versement des contributions selon les
-données correctes
+Rectification des données;
+versement des contributions selon
+les données correctes
 Rectification des données;
 versement des contributions selon
 les données correctes et réduction
@@ -11085,8 +10989,8 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Moins de 50 % des buses de la rampe de pulvérisation sont des buses de pulvérisation sous-foliaire
-(art. 82, al. 3, annexe 7, ch. 6.3.2)
+a. Moins de 50 % des buses de la rampe de
+pulvérisation sont des buses de pulvérisation sousfoliaire (art. 82, al. 3, annexe 7, ch. 6.3.2)
 
 Remboursement de la contribution
 accordée pour l’acquisition ou
@@ -11161,17 +11065,12 @@ a. 0 à 5 %, 1 UGB au plus
 
 Aucune
 
-b. Plus de 5 % à 20 %, ou plus de 1 UGB,
-mais 4 UGB au plus
+b. Plus de 5 % à 20 %, ou plus de 1 UGB, mais 4 UGB au 20 %, 3000 fr. au plus
+plus
+c. Plus de 20 % ou plus de 4 UGB, ainsi qu’en cas de
+récidive
 
-20 %,
-3000 fr. au plus
-
-c. Plus de 20 % ou plus de 4 UGB,
-ainsi qu’en cas de récidive
-
-50 %,
-6000 fr. au plus
+50 %, 6000 fr. au plus
 
 149
 
@@ -11192,13 +11091,11 @@ Aucune
 
 b. Plus de 10 % à 30 %
 
-20 %,
-3000 fr. au plus
+20 %, 3000 fr. au plus
 
 c. Plus de 30 %
 
-50 %,
-6000 fr. au plus
+50 %, 6000 fr. au plus
 
 3.2.3
 
@@ -11214,13 +11111,11 @@ Aucune
 
 b. 4 à 6 jours
 
-20 %,
-3000 fr. au plus
+20 %, 3000 fr. au plus
 
 c. De plus de 6 jours, ainsi qu’en cas de récidive
 
-50 %,
-6000 fr. au plus
+50 %, 6000 fr. au plus
 
 3.3
 
@@ -11267,19 +11162,15 @@ b. Première récidive
 
 Doublement de la réduction
 
+c. Deuxième et troisième récidive
+
+Exclusion des contributions
+
 150
 
 910.13
 
 O sur les paiements directs
-
-Manquement concernant le point de contrôle
-
-Réduction
-
-c. Deuxième et troisième récidive
-
-Exclusion des contributions
 
 3.6
 
@@ -11320,8 +11211,8 @@ de contrôle au moins une fois par semaine (art. 28)
 
 10 %
 
-d. Manque de mesures contre l’embroussaillement
-ou la friche (art. 29, al. 1)
+d. Manque de mesures contre l’embroussaillement ou la
+friche (art. 29, al. 1)
 
 10 %
 
@@ -11330,13 +11221,13 @@ e. Utilisation de surfaces interdites au pacage
 
 10 %
 
-f. Exploitation non conforme des surfaces relevant
-de la protection de la nature (art. 29, al. 3)
+f. Exploitation non conforme des surfaces relevant de la
+protection de la nature (art. 29, al. 3)
 
 10 %
 
-g. Apport non autorisé d’engrais ne provenant pas
-de l’alpage (art. 30, al. 1)
+g. Apport non autorisé d’engrais ne provenant pas de
+l’alpage (art. 30, al. 1)
 
 15 %
 
@@ -11345,12 +11236,10 @@ liquides ne provenant pas de l’alpage (art. 30, al. 2)
 
 15 %
 
-i. Apport non autorisé de fourrage grossier destiné
-à pallier une situation exceptionnelle due
-aux conditions météorologiques (art. 31, al. 1)
-
+i. Apport non autorisé de fourrage grossier destiné à
 10 %
-
+pallier une situation exceptionnelle due aux conditions
+météorologiques (art. 31, al. 1)
 j. Apport non autorisé de fourrage sec dans une exploitation gardant des animaux traits (art. 31, al. 2)
 
 10 %
@@ -11360,15 +11249,21 @@ exploitation gardant des animaux traits (art. 31, al. 2)
 
 10 %
 
-l. Affouragement non autorisé des porcs avec
-des aliments concentrés (art. 31, al. 3)
+l. Affouragement non autorisé des porcs avec des aliments 10 %
+concentrés (art. 31, al. 3)
+m. Important envahissement par des plantes posant des
+problèmes (art. 32, al. 1)
 
 10 %
 
-m. Important envahissement par des plantes posant
-des problèmes (art. 32, al. 1)
+n. Utilisation d’herbicides non autorisée (art. 32, al. 2)
 
-10 %
+15 %
+
+o. Inobservation des exigences et des critères du plan
+d’exploitation (art. 33)
+
+15 %
 
 151
 
@@ -11379,15 +11274,6 @@ Promotion de l’agriculture en général
 Manquement concernant le point de contrôle
 
 Réduction
-
-n. Utilisation d’herbicides non autorisée (art. 32, al. 2)
-
-15 %
-
-o. Inobservation des exigences et des critères du plan
-d’exploitation (art. 33)
-
-15 %
 
 p. Exploitation trop intensive ou trop extensive
 (art. 34, al. 1)
@@ -11431,11 +11317,8 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-a. Le troupeau n’est pas mené par un berger
-accompagné de chiens (annexe 2, ch. 4.1.1)
-
-15 %
-
+a. Le troupeau n’est pas mené par un berger accompagné 15 %
+de chiens (annexe 2, ch. 4.1.1)
 b. Le troupeau n’est pas conduit quotidiennement à un
 pâturage choisi par le berger (annexe 2, ch. 4.1.1)
 
@@ -11460,17 +11343,22 @@ f. Pas de pacage équilibré sans pâture excessive
 
 10 %
 
-g. La durée de séjour dans un même secteur ou sur
-une même surface pâturable excède deux semaines
+g. La durée de séjour dans un même secteur ou sur une
+même surface pâturable excède deux semaines
 (annexe 2, ch. 4.1.4)
 
 10 %
 
-h. Une même surface sert de nouveau au pacage
-durant les quatre semaines suivant la dernière pâture
+h. Une même surface sert de nouveau au pacage durant
+les quatre semaines suivant la dernière pâture
 (annexe 2, ch. 4.1.4)
 
 10 %
+
+i. Le troupeau n’est pas gardé en permanence
+(annexe 2, ch. 4.1.5)
+
+15 %
 
 152
 
@@ -11482,24 +11370,16 @@ Manquement concernant le point de contrôle
 
 Réduction
 
-i. Le troupeau n’est pas gardé en permanence
-(annexe 2, ch. 4.1.5)
-
-15 %
-
-j. Les places pour la nuit ne sont pas choisies et
-utilisées de manière à éviter des dommages
-écologiques (annexe 2, ch. 4.1.6)
-
-10 %
-
+j. Les places pour la nuit ne sont pas choisies et utilisées 10 %
+de manière à éviter des dommages écologiques
+(annexe 2, ch. 4.1.6)
 k. L’exploitant ne tient pas un journal de pâture
 (annexe 2, ch. 4.1.7)
 
 selon ch. 3.5
 
-l. La pâture a lieu durant les 20 jours après la fonte
-des neiges (annexe 2, ch. 4.1.8)
+l. La pâture a lieu durant les 20 jours après la fonte des
+neiges (annexe 2, ch. 4.1.8)
 
 10 %
 
@@ -11518,8 +11398,8 @@ Manquement concernant le point de contrôle
 Réduction
 
 a. Le pacage ne se fait pas durant toute la durée de
-l’estivage dans des parcs entourés d’une clôture
-ou clairement délimités par des conditions naturelles
+l’estivage dans des parcs entourés d’une clôture ou
+clairement délimités par des conditions naturelles
 (annexe 2, ch. 4.2.1)
 
 15 %
@@ -11559,8 +11439,8 @@ h. L’exploitant ne tient pas un journal de pâture
 
 selon ch. 3.5
 
-i. La pâture a lieu durant les 20 jours après la fonte
-des neiges (annexe 2, ch. 4.2.7)
+i. La pâture a lieu durant les 20 jours après la fonte des
+neiges (annexe 2, ch. 4.2.7)
 
 10 %
 
@@ -11598,6 +11478,25 @@ uniquement pour les surfaces
 présentant suffisamment de plantes
 indicatrices
 
+3.8.1
+Manquement concernant le point de contrôle
+
+Réduction
+
+a. Q II: conditions et charges non respectées
+(art. 57, 58 et 59, annexe 4, ch. 15.1)
+
+200 % × CQ II
+
+b. Q II: pas assez de plantes indicatrices pour Q II
+(art. 59, annexe 4, ch. 15.1); la qualité biologique
+diminue pendant la période contractuelle
+
+Aucune réduction; versement de
+la CQ II uniquement pour les
+surfaces présentant suffisamment
+de plantes indicatrices
+
 3.9
 
 Contributions à la qualité du paysage
@@ -11629,9 +11528,9 @@ Annexe 9
 
 Modification d’autres actes
 Les ordonnances suivantes sont modifiées comme suit:
-…129
+…131
 
-129
+131
 
 Les mod. peuvent être consultées au RO 2013 4145.
 
