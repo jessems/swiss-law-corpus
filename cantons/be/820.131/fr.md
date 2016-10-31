@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.131"
 title: "Einführungsverordnung zur eidgenössischen Störfallverordnung"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/104839/fr"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/104850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20078"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 d'introduction de l'ordonnance fédérale sur les accidents majeurs
 (OiOPAM)
-du 22.09.1993 (état au 01.07.2015)
+du 22.09.1993 (état au 01.11.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36, 42 et 48 de la loi fédérale du 7 octobre 1983 sur la protection
@@ -334,27 +334,31 @@ approbations et en autorisations.
 
 Les charges aux fins de prévention des accidents majeurs doivent être fixées
 en particulier dans les procédures suivantes:
-a
-b
-c
+a*
+b*
+c*
 d
-e
-f
+e*
+f*
 
-procédure en approbation des plans ou des installations selon les articles
-15 et 16 de la loi du 4 novembre 1992 sur le travail, les entreprises et les
-installations (LTEI1)), pour les entreprises industrielles et artisanales;
-procédure d'octroi de permis de construire ou en autorisation d'exploiter
-s'il ne faut ni approbation des plans ni approbation des installations selon
-la LTEI2);
-procédure d'octroi de permis du construire pour les voies de
-communication;
+g*
+
+…
+…
+procédure d'octroi du permis de construire;
 procédure d'autorisation en matière de protection des eaux;
-procédure d'autorisation selon l'article 17 de l'ordonnance du 12
-novembre 1986 sur les mouvements de déchets spéciaux3);
-procédures d'autorisation régies par la loi fédérale du 21 mars 1969 sur le
-commerce des toxiques4) et l'ordonnance fédérale du 9 juin 1986 sur les
-substances dangereuses pour l'environnement5).
+procédure d'autorisation selon l'article 17 de l'ordonnance fédérale du 12
+novembre 1986 sur les mouvements de déchets spéciaux (ODS)1);
+procédures d'autorisation régies par la loi fédérale du 15 décembre 2000
+sur la protection contre les substances et les préparations dangereuses
+(loi sur les produits chimiques, LChim) 2) et l'ordonnance fédérale du 18
+mai 2005 sur la réduction des risques liés à l'utilisation de substances, de
+préparations et d'objets particulièrement dangereux (ordonnance sur la
+réduction des risques liés aux produits chimiques, ORRChim)3);
+procédures d'approbation des plans conformément à l'article 7 de la loi
+fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le
+commerce (loi sur le travail, LTr) 4) lorsqu'aucun permis de construire n'est
+requis.
 
 Art. 14
 Collecte des données
@@ -368,13 +372,11 @@ accidents majeurs.
 2)
 3)
 4)
-5)
 
-RSB 832.01
-RSB 832.01
-RS 814.014
-RS 814.80
-RS 814.013
+RS 814.610
+RS 813.1
+RS 814.81
+RS 822.11
 
 7
 
@@ -676,6 +678,12 @@ Décision
 24.06.2015
 24.06.2015
 24.06.2015
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
 
 10
 Entrée en
@@ -697,6 +705,12 @@ vigueur
 01.07.2015
 01.07.2015
 01.07.2015
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
 
 Elément
 
@@ -721,6 +735,12 @@ Art. 2 al. 4, c
 Art. 2 al. 4, d
 Art. 2 al. 5
 Art. 4
+Art. 13 al. 2, a
+Art. 13 al. 2, b
+Art. 13 al. 2, c
+Art. 13 al. 2, e
+Art. 13 al. 2, f
+Art. 13 al. 2, g
 
 modifié
 modifié
@@ -739,6 +759,12 @@ introduit
 introduit
 introduit
 abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
 
 08-125
 09-119
@@ -757,6 +783,12 @@ abrogé
 15-50
 15-50
 15-50
+16-057
+16-057
+16-057
+16-057
+16-057
+16-057
 
 11
 
@@ -1007,6 +1039,12 @@ Art. 9
 Art. 9 al. 1
 Art. 11
 Art. 11 al. 1
+Art. 13 al. 2, a
+Art. 13 al. 2, b
+Art. 13 al. 2, c
+Art. 13 al. 2, e
+Art. 13 al. 2, f
+Art. 13 al. 2, g
 Art. 16 al. 2
 
 20.12.2000
@@ -1025,6 +1063,12 @@ Art. 16 al. 2
 29.10.2008
 26.10.2005
 26.10.2005
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
 22.02.1995
 
 Entrée en
@@ -1045,6 +1089,12 @@ vigueur
 01.01.2009
 01.01.2006
 01.01.2006
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
 01.05.1995
 
 Modification
@@ -1068,6 +1118,12 @@ modifié
 titre modifié
 modifié
 abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+abrogé
 
 01-9
 03-88
@@ -1085,4 +1141,10 @@ abrogé
 08-125
 05-129
 05-129
+16-057
+16-057
+16-057
+16-057
+16-057
+16-057
 95-24
