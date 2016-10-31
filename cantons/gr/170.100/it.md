@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50248/it"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50250/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Legge sul Gran Consiglio (LGC)
-del 8 dicembre 2005 (stato 1 gennaio 2016)
+del 8 dicembre 2005 (stato 1 novembre 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione cantonale2);
@@ -154,8 +154,9 @@ ogni anno di carica. Il registro sulle attività dei membri del Gran Consiglio �
 Art. 12
 Segreto d'ufficio
 1
-I membri del Gran Consiglio sono tenuti a serbare il silenzio sugli affari ufficiali
-che per loro natura o in virtù di una norma speciale sono segreti.
+I membri del Gran Consiglio sono tenuti a serbare il silenzio sugli affari ufficiali se
+esiste un interesse pubblico o privato preponderante alla segretezza secondo la legge
+sulla trasparenza o se lo prevede una disposizione legislativa particolare. *
 
 2. Organizzazione
 2.1. PRESIDENZA
@@ -180,13 +181,15 @@ Fanno parte d'ufficio della Conferenza dei presidenti il presidente del Gran Con
 2
 Il Cancelliere ed il capo della Segreteria del Gran Consiglio partecipano alle sedute
 con voto consultivo.
+
+4
+
+170.100
 Art. 15
 Funzione
 1
 La Conferenza dei presidenti è l'organo direttivo e di coordinamento del Gran Consiglio.
-4
 
-170.100
 2.3. FRAZIONI
 Art. 16
 Costituzione e compiti
@@ -227,7 +230,6 @@ Commissioni non permanenti
 Il Gran Consiglio può istituire commissioni non permanenti per l'esame preliminare di affari, in particolare se l'affare non rientra nell'ambito di competenza di una
 commissione permanente o per raggiungere una ripartizione equilibrata degli incarichi tra le commissioni permanenti. Le commissioni non permanenti si costituiscono
 autonomamente.
-
 5
 
 170.100
@@ -822,6 +824,7 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+19.04.2016
 
 18
 
@@ -859,6 +862,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2016
 
 Elemento
 atto normativo
@@ -894,6 +898,7 @@ Art. 2 cpv. 1, c)
 Art. 3 cpv. 1
 Art. 4 cpv. 1
 Allegato 1
+Art. 12 cpv. 1
 
 Cambiamento
 prima versione
@@ -929,6 +934,7 @@ modifica
 modifica
 modifica
 introduzione
+modifica
 
 Rimando AGS
 2006, 4571
@@ -946,6 +952,7 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2016-019
 
 170.100
 
@@ -967,6 +974,7 @@ Art. 7
 Art. 10 cpv. 1
 Art. 10 cpv. 2
 Art. 10 cpv. 3
+Art. 12 cpv. 1
 Art. 18 cpv. 4
 Art. 24
 Art. 29 cpv. 4
@@ -1002,6 +1010,7 @@ Decisione
 18.04.2012
 18.04.2012
 18.04.2012
+19.04.2016
 18.04.2012
 30.08.2007
 31.08.2006
@@ -1037,6 +1046,7 @@ Entrata in vigore
 01.08.2012
 01.08.2012
 01.08.2012
+01.11.2016
 01.08.2012
 01.01.2008
 01.01.2008
@@ -1073,6 +1083,7 @@ modifica
 modifica
 abrogazione
 modifica
+modifica
 abrogazione
 modifica
 introduzione
@@ -1102,6 +1113,7 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2016-019
 2006, 4571
 2006, 3309
 2006, 3309
