@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/815"
 title: "Ordinanza del DEFR del 9 dicembre 2013 concernente l'ordinanza sulla promozione della ricerca e dell'innovazione (O-LPRI-DEFR)"
 short: "O-LPRI-DEFR"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-815-20140101-it-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-815-20161101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DEFR
 concernente l’ordinanza sulla promozione della ricerca e
 dell’innovazione
 (O-LPRI-DEFR)
-del 9 dicembre 2013 (Stato 1° gennaio 2014)
+del 9 dicembre 2013 (Stato 1° novembre 2016)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 visti gli articoli 9, 19, 20 capoverso 3, 42 capoverso 3 e 52 capoverso 5
@@ -55,7 +55,9 @@ RU 2013 4619
 1
 RS 420.11
 2
-RS 420.126
+[RU 2013 4639, 2014 465. RU 2014 2979 art. 18]. Ora: visto l’art. 17 cpv. 2 de l’O del 12
+set. 2014 sulle misure per la partecipazione della Svizzera ai programmi quadro
+dell’Unione europea nel settore della ricerca e dell'innovazione (RS 420.126).
 3
 www.sefri.admin.ch
 
@@ -64,10 +66,10 @@ www.sefri.admin.ch
 420.111
 Art. 2
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
-Selezione delle proposte presentate, proposte di programma
-della SEFRI
+Selezione delle proposte presentate, proposte di programma della
+SEFRI
 
 1 Per ogni selezione la SEFRI predispone un elenco delle priorità delle proposte
 
@@ -87,7 +89,7 @@ calendario previsti.
 
 Art. 3
 
-Studio di fattibilità del FNS e documentazione del bando di concorso
+Studio di fattibilità del FNS4
 
 1 Il Fondo nazionale svizzero (FNS) verifica la fattibilità delle proposte di pro-
 
@@ -110,10 +112,7 @@ d.
 se lo strumento dei PNR nel suo complesso si presta ad essere elaborato in
 considerazione del quadro finanziario e del calendario previsti.
 
-2 Nella documentazione del bando di concorso il FNS formula il mandato di ricerca
-
-sotto forma di questioni e problematiche scientifiche da elaborare tenendo conto
-degli elementi principali di cui all’articolo 5 capoverso 2 O-LPRI.
+2 ...5
 3 Se dalla verifica della fattibilità emerge che una proposta di programma non è
 
 idonea a uno studio scientifico nel quadro di un PNR, il FNS presenta alla SEFRI un
@@ -121,46 +120,49 @@ breve rapporto in cui illustra la situazione.
 4 In base al rapporto la SEFRI decide se la proposta di programma deve essere
 
 respinta o presentata in una forma diversa.
-Art. 4
+Art. 46
 
-Esame della documentazione del bando di concorso da parte
-dei servizi federali e di altre cerchie
+Esame dei concetti di programma da parte dei servizi federali e
+di altre cerchie
 
-1 Nel valutare la documentazione del bando di concorso i servizi federali rappresen-
+1 Nel valutare i concetti di programma i servizi federali rappresentati nel Comitato
 
-tati nel Comitato interdipartimentale di coordinamento della ricerca del settore pubblico considerano segnatamente i progetti di ricerca in base agli ambiti politici e
-verificano se i programmi proposti possono contribuire ad assolvere compiti della
-Confederazione.
-2 La
+interdipartimentale di coordinamento della ricerca del settore pubblico considerano
+segnatamente i progetti di ricerca in base agli ambiti politici e verificano se i programmi proposti possono contribuire ad assolvere compiti della Confederazione.
 
-SEFRI può chiedere il parere delle cerchie interessate a livello politico e
-sociale, segnatamente dei Cantoni, delle organizzazioni non governative e delle
-associazioni di categoria. Il numero degli enti consultati si basa sui requisiti della
-documentazione del bando di concorso.
+4
+5
+6
 
 2
 
-Promozione della ricerca e dell’innovazione. O del DEFR
+Nuovo testo giusta il n. I dell’O del DEFR dell’11 ott. 2016, in vigore dal 1° nov. 2016
+(RU 2016 3567).
+Abrogato dal n. I dell’O del DEFR dell’11 ott. 2016, con effetto dal 1° nov. 2016
+(RU 2016 3567).
+Nuovo testo giusta il n. I dell’O del DEFR dell’11 ott. 2016, in vigore dal 1° nov. 2016
+(RU 2016 3567).
 
-Art. 5
+O sulla promozione della ricerca e dell’innovazione. O del DEFR
 
 420.111
 
+2 La SEFRI può chiedere il parere delle cerchie interessate a livello politico e socia-
+
+le, segnatamente dei Cantoni, delle organizzazioni non governative e delle associazioni di categoria. Il numero degli enti consultati si basa sui requisiti dei concetti di
+programma.
+Art. 57
+
 Termini
 
-1 Il FNS allestisce uno studio di fattibilità entro un termine indicativo di sei mesi.
-2 Il
+1 Il FNS allestisce uno studio di fattibilità entro al massimo tre mesi.
+2 Una volta disponibili gli studi di fattibilità, il termine per l’elaborazione dei con-
 
-termine indicativo per la preparazione della documentazione del bando di
-concorso da parte del FNS è di sei mesi, purché lo studio di fattibilità abbia avuto
-esito positivo.
+cetti di programma da parte del FNS è di sei – nove mesi. In singoli casi, la SEFRI
+stabilisce il termine esatto d’intesa con il FNS.
+3 Dopo la decisione del Consiglio federale il FNS sottopone per approvazione alla
 
-3 In caso di accertamenti supplementari approfonditi il termine per la preparazione
-
-della documentazione del bando di concorso è prorogato di nove mesi al massimo.
-4 Dopo la decisione del Consiglio federale di norma il FNS sottopone alla SEFRI la
-
-documentazione rielaborata del bando di concorso entro due mesi.
+SEFRI la documentazione del bando di concorso entro quattro mesi.
 Art. 6
 
 Verifica dell’efficacia
@@ -186,6 +188,9 @@ Bando di concorso
 1 Quando è bandito un concorso per nuovi poli di ricerca nazionali (PRN) la SEFRI
 
 comunica alle cerchie interessate:
+
+7
+
 a.
 
 le disposizioni generali e specifiche della Confederazione;
@@ -204,18 +209,21 @@ d.
 i requisiti formali e materiali per la presentazione degli schizzi e delle
 domande di PRN, in particolare la lettera ufficiale che attesta il finanziamento delle istituzioni ospitanti coinvolte; e
 
+Nuovo testo giusta il n. I dell’O del DEFR dell’11 ott. 2016, in vigore dal 1° nov. 2016
+(RU 2016 3567).
+
+3
+
+420.111
 e.
+
+Promozione della ricerca e dell’innovazione
 
 i criteri di selezione.
 
 2 I bandi di concorso sono pubblicati periodicamente su mandato della SEFRI.
 
-3
-
-420.111
 Art. 8
-
-Promozione della ricerca e dell'innovazione
 
 Criteri di selezione
 
@@ -297,18 +305,18 @@ conformemente ai requisiti stabiliti nel bando di concorso.
 la valutazione scientifica e strutturale in base ai criteri stabiliti
 nell’articolo 8 e secondo le procedure previste dal rispettivo bando di concorso.
 
+4
+
+O sulla promozione della ricerca e dell’innovazione. O del DEFR
+
+420.111
+
 4 Organizza un incontro tra la SEFRI, il FNS e le istituzioni ospitanti per discutere
 
 gli aspetti strutturali.
 5 Comunica l’esito della valutazione ai potenziali responsabili di un PRN.
 
-4
-
-Promozione della ricerca e dell’innovazione. O del DEFR
-
 Art. 10
-
-420.111
 
 Procedura per le domande
 
@@ -360,17 +368,17 @@ Modalità di finanziamento
 2 Per il rinnovo del sussidio si applica l’articolo 12 capoverso 1.
 3 La SEFRI verifica ogni anno l’adempimento delle condizioni per i sussidi federali
 concessi.
-4 Se nell’ultimo anno del periodo ERI la SEFRI constata che il sussidio federale
-
-supera il 50 per cento dell’onere complessivo o del finanziamento di base, dispone la
-riduzione del sussidio. La riduzione è effettuata con il versamento dell’ultima rata.
 
 5
 
 420.111
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
+4 Se nell’ultimo anno del periodo ERI la SEFRI constata che il sussidio federale
+
+supera il 50 per cento dell’onere complessivo o del finanziamento di base, dispone la
+riduzione del sussidio. La riduzione è effettuata con il versamento dell’ultima rata.
 5 Qualora vengano meno condizioni importanti per il diritto ai sussidi il DEFR può,
 
 su proposta della SEFRI, sospendere o interrompere il finanziamento durante il
@@ -402,12 +410,22 @@ Sezione 1: Competenza di concludere trattati e dichiarazioni d’intenti
 Art. 15
 1 La SEFRI è autorizzata, nell’ambito della cooperazione internazionale nel settore
 
-della ricerca e dell’innovazione, a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7a capoverso 2 della legge del 21 marzo 19974 sull’organizzazione del Governo e dell’Amministrazione. Sono fatte salve le disposizioni di
+della ricerca e dell’innovazione, a concludere trattati internazionali di portata limitata ai sensi dell’articolo 7a capoverso 2 della legge del 21 marzo 19978 sull’organizzazione del Governo e dell’Amministrazione. Sono fatte salve le disposizioni di
 diritto speciale.
 2 La SEFRI è autorizzata, nell’ambito delle competenze secondo il capoverso 1, a
 
 concludere dichiarazioni d’intenti per la promozione della cooperazione internazionale nel settore della ricerca e dell’innovazione, segnatamente nell’ambito della
 cooperazione europea nel campo della ricerca scientifica e tecnica (COST).
+
+8
+
+6
+
+RS 172.010
+
+O sulla promozione della ricerca e dell’innovazione. O del DEFR
+
+420.111
 
 Sezione 2:
 Cooperazione scientifica bilaterale al di fuori di programmi e
@@ -422,16 +440,6 @@ prioritari.
 2 La SEFRI stabilisce i rappresentanti all’interno dei comitati direttivi. Il rappresen-
 
 tante della SEFRI assume la presidenza.
-4
-
-6
-
-RS 172.010
-
-Promozione della ricerca e dell’innovazione. O del DEFR
-
-420.111
-
 3 Nell’ambito
 
 della messa a concorso dei progetti di ricerca comuni secondo
@@ -447,7 +455,7 @@ Art. 17
 
 Abrogazione di altri atti normativi
 
-1 L’ordinanza del 4 luglio 20015 sulla concessione di contributi per la cooperazione
+1 L’ordinanza del 4 luglio 20019 sulla concessione di contributi per la cooperazione
 
 internazionale nell’ambito della formazione e della scienza è abrogata.
 2 Le seguenti direttive del DEFR sono abrogate:
@@ -466,7 +474,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
-5
+9
 
 [RU 2001 1818, 2004 4873]
 
@@ -476,4 +484,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 8
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione

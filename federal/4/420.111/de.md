@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/815"
 title: "Verordnung des WBF vom 9. Dezember 2013 zur Forschungs- und Innovationsförderungsverordnung (V-FIFG-WBF)"
 short: "V-FIFG-WBF"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-815-20140101-de-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/815/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-815-20161101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ format: "pdf"
 Verordnung des WBF
 zur Forschungs- und Innovationsförderungsverordnung
 (V-FIFG-WBF)
-vom 9. Dezember 2013 (Stand am 1. Januar 2014)
+vom 9. Dezember 2013 (Stand am 1. November 2016)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
-gestützt auf die Artikel 9, 19, 20 Absatz 3, 42 Absatz 3 und 52 Absatz 5 der Forschungs- und Innovationsförderungsverordnung vom 29. November 20131
+gestützt auf die Artikel 9, 19, 20 Absatz 3, 42 Absatz 3 und 52 Absatz 5 der
+Forschungs- und Innovationsförderungsverordnung vom 29. November 20131
 (V-FIFG)
 sowie auf Artikel 8 Absatz 2 der Verordnung vom 29. November 20132 über die
 Begleitmassnahmen für die Beteiligung der Schweiz an den Rahmenprogrammen
@@ -47,7 +48,22 @@ wird jeweils auf der SBFI-Homepage publiziert.
 
 Eine Prüfrunde gilt dann als abgeschlossen, wenn der Bundesrat einen Entscheid zur
 Durchführung von neuen NFP gefällt hat.
+
+AS 2013 4619
+1
+SR 420.11
+2
+[AS 2013 4639, 2014 465. AS 2014 2979 Art. 18]. Heute: auf Art. 17 Abs. 2 der V vom
+12. Sept. 2014 über die Massnahmen für die Beteiligung der Schweiz an den Rahmenprogrammen der Europäischen Union im Bereich Forschung und Innovation (SR 420.126).
+3
+www.sbfi.admin.ch
+
+1
+
+420.111
 Art. 2
+
+Förderung der Forschung und Innovation
 
 Selektion der eingereichten Vorschläge; Programmvorschläge
 des SBFI
@@ -56,20 +72,6 @@ des SBFI
 
 SBFI erstellt pro Prüfrunde eine Prioritätenliste von Themenvorschlägen.
 Gestützt darauf erarbeitet es als Richtzahl fünf kurze Programmvorschläge.
-
-AS 2013 4619
-1
-SR 420.11
-2
-SR 420.126
-3
-www.sbfi.admin.ch
-
-1
-
-420.111
-
-Förderung der Forschung und Innovation
 
 2 Jeder Programmvorschlag legt dar:
 
@@ -83,7 +85,7 @@ die wichtigsten Programmvorgaben wie die Programmstruktur, die Gewichtung der zu
 
 Art. 3
 
-Machbarkeitsprüfung durch den SNF und Ausschreibungsunterlagen
+Machbarkeitsprüfung durch den SNF4
 
 1 Der Schweizerische Nationalfonds (SNF) klärt in der Machbarkeitsprüfung für die
 
@@ -105,10 +107,7 @@ d.
 
 ob das Instrument NFP unter Berücksichtigung des vorgesehenen Finanzund Zeitrahmens für eine Bearbeitung insgesamt geeignet ist.
 
-2 In den Ausschreibungsunterlagen formuliert er den Forschungsauftrag in wissen-
-
-schaftlich bearbeitbare Fragen und Problemstellungen aus unter Berücksichtigung
-der Eckpunkte nach Artikel 5 Absatz 2 V-FIFG.
+2 …5
 3 Ergibt die Machbarkeitsprüfung, dass sich ein Programmvorschlag für die wissen-
 
 schaftliche Bearbeitung im Rahmen eines NFP nicht eignet, so legt der SNF dem
@@ -116,46 +115,55 @@ SBFI den entsprechenden Befund in einem Kurzbericht dar.
 4 Das SBFI entscheidet gestützt auf den Kurzbericht, ob der Programmvorschlag
 
 verworfen wird oder in abgeänderter Form weiterbearbeitet werden soll.
-Art. 4
+Art. 46
 
-Prüfung der Ausschreibungsunterlagen durch Bundesstellen
-und weitere Kreise
+Prüfung der Programmkonzepte durch Bundesstellen und
+weitere Kreise
 
 1 Die im interdepartementalen Koordinationsausschuss für Ressortforschung vertre-
 
-tenen Bundesstellen berücksichtigen in ihrer Beurteilung der Ausschreibungsunterlagen namentlich die Forschungskonzepte nach Politikbereichen und prüfen, ob von
-den vorgeschlagenen Programmen ein Beitrag zur Lösung von Bundesaufgaben
-erwartet werden kann.
+tenen Bundesstellen berücksichtigen in ihrer Beurteilung der Programmkonzepte
+namentlich die Forschungskonzepte nach Politikbereichen und prüfen, ob von den
+
+4
+5
+6
+
+2
+
+Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016
+(AS 2016 3567).
+Aufgehoben durch Ziff. I der V des WBF vom 11. Okt. 2016, mit Wirkung seit
+1. Nov. 2016 (AS 2016 3567).
+Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016
+(AS 2016 3567).
+
+Forschungs- und Innovationsförderungsverordnung. V des WBF
+
+420.111
+
+vorgeschlagenen Programmen ein Beitrag zur Lösung von Bundesaufgaben erwartet
+werden kann.
 2 Das SBFI kann die Stellungnahme interessierter Kreise aus Politik und Gesell-
 
 schaft, namentlich der Kantone, nichtstaatlicher Organisationen und der Verbände,
 einholen. Der Kreis der konsultierten Stellen richtet sich nach den Erfordernissen
-der Ausschreibungsunterlagen.
-
-2
-
-Zur Forschungs- und Innovationsförderungsverordnung. V des WBF
-
-Art. 5
-
-420.111
+der Programmkonzepte.
+Art. 57
 
 Fristen
 
-1 Für die Erstellung von Machbarkeitsprüfungen durch den SNF gilt eine Richtzeit
+1 Für die Erstellung von Machbarkeitsprüfungen durch den SNF gilt eine Frist von
 
-von sechs Monaten.
-2 Für die Erarbeitung der Ausschreibungsunterlagen durch den SNF gilt eine Richt-
+höchstens drei Monaten.
+2 Nach
 
-zeit von sechs Monaten, sofern die Ergebnisse der Machbarkeitsprüfung positiv
-ausfallen.
-3 Im Falle umfangreicher Zusatzabklärungen verlängert sich die Frist zur Erarbei-
+Vorliegen der Machbarkeitsprüfungen gilt für die Erarbeitung der Programmkonzepte durch den SNF eine Frist von sechs bis neun Monaten. Das SBFI
+legt im Einzelfall die genaue Frist nach Absprache mit dem SNF fest.
 
-tung der Ausschreibungsunterlagen auf höchstens neun Monate.
-4 Nach
+3 Nach dem Entscheid des Bundesrates unterbreitet der SNF die Ausschreibungs-
 
-dem Entscheid des Bundesrates unterbreitet der SNF die überarbeiteten
-Ausschreibungsunterlagen in der Regel binnen zweier Monate dem SBFI.
+unterlagen binnen vier Monaten dem SBFI zur Genehmigung.
 Art. 6
 
 Wirkungsprüfung
@@ -181,6 +189,9 @@ Ausschreibung
 1 Bei der Ausschreibung neuer nationaler Forschungsschwerpunkte (NFS) informiert
 
 der SNF die interessierten Kreise über:
+
+7
+
 a.
 
 die allgemeinen und die spezifischen Vorgaben des Bundes;
@@ -195,6 +206,14 @@ c.
 
 das Verfahren mit den entsprechenden Fristen und die Zuständigkeiten im
 Auswahl- und Entscheidverfahren;
+Fassung gemäss Ziff. I der V des WBF vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016
+(AS 2016 3567).
+
+3
+
+420.111
+
+Förderung der Forschung und Innovation
 
 d.
 
@@ -207,12 +226,7 @@ die Auswahlkriterien.
 
 2 Die Ausschreibung erfolgt periodisch im Auftrag des SBFI.
 
-3
-
-420.111
 Art. 8
-
-Förderung der Forschung und Innovation
 
 Auswahlkriterien
 
@@ -260,6 +274,9 @@ Eignung der Heiminstitutionen.
 
 der Frage der strukturellen Nachhaltigkeit, wendet das SBFI hauptsächlich folgende
 Kriterien an:
+
+4
+
 a.
 
 Abstützung der Kompetenzzentren in der strategischen Planung der Heiminstitutionen;
@@ -280,7 +297,11 @@ e.
 
 Einbettung in internationale wissenschaftliche Kooperationen und Kooperationsanstrengungen der Schweiz auf institutioneller Ebene.
 
+Forschungs- und Innovationsförderungsverordnung. V des WBF
+
 Art. 9
+
+420.111
 
 Verfahren auf Skizzenstufe
 
@@ -294,12 +315,6 @@ werden.
 führt die wissenschaftliche und die strukturelle Beurteilung gemäss den in
 Artikel 8 festgelegten Kriterien und gemäss den in der jeweiligen Ausschreibung
 vorgegebenen Verfahren durch.
-
-4
-
-Zur Forschungs- und Innovationsförderungsverordnung. V des WBF
-
-420.111
 
 4 Er organisiert ein Treffen zwischen SBFI, SNF und Heiminstitutionen zur Behand-
 
@@ -338,6 +353,12 @@ Weiterentwicklung des Forschungs- und Hochschulstandorts soll namentlich aufzeig
 nationalen Kontext erreicht wurde.
 3 Das SBFI kann dem SWIR im Rahmen von Evaluationen Aufträge erteilen.
 
+5
+
+420.111
+
+Förderung der Forschung und Innovation
+
 2. Kapitel:
 Beiträge an Forschungseinrichtungen von nationaler Bedeutung
 Art. 12
@@ -352,12 +373,7 @@ BFI-Periode einzureichen.
 3 Es stellt dem WBF einen Antrag.
 4 Es eröffnet den Gesuchstellerinnen und Gesuchstellern die Entscheide des WBF.
 
-5
-
-420.111
 Art. 13
-
-Förderung der Forschung und Innovation
 
 Modalitäten der Unterstützung
 
@@ -389,6 +405,9 @@ der Grundfinanzierung. Sachleistungen sind in Geld umgerechnet auszuweisen.
 legen in einem separaten Bericht zuhanden des
 
 SBFI dar:
+
+6
+
 a.
 
 welche Start-ups sie gegründet haben oder an welchen Start-up-Gründungen
@@ -402,24 +421,17 @@ c.
 
 allfällige Beteiligungen an Start-ups nach Buchstabe a.
 
+Forschungs- und Innovationsförderungsverordnung. V des WBF
+
+420.111
+
 3. Kapitel: Internationale Zusammenarbeit
 1. Abschnitt:
 Kompetenz zum Abschluss von Verträgen und Absichtserklärungen
 Art. 15
 1 Das SBFI ist befugt, im Rahmen der internationalen Zusammenarbeit im Bereich
 
-von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19974 abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
-
-4
-
-6
-
-SR 172.010
-
-Zur Forschungs- und Innovationsförderungsverordnung. V des WBF
-
-420.111
-
+von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978 abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
 2 Das SBFI ist im Rahmen seiner Kompetenz nach Absatz 1 befugt, Absichtserklä-
 
 rungen zur Förderung der internationalen Zusammenarbeit im Bereich von Forschung und Innovation abzuschliessen, namentlich im Rahmen der Europäischen
@@ -455,9 +467,22 @@ Art. 17
 
 Aufhebung anderer Erlasse
 
-1 Die Verordnung vom 4. Juli 20015 über die Gewährung von Beiträgen für die
+1 Die Verordnung vom 4. Juli 20019 über die Gewährung von Beiträgen für die
 
 internationale Zusammenarbeit in Bildung und Wissenschaft wird aufgehoben.
+
+8
+9
+
+SR 172.010
+[AS 2001 1818, 2004 4873]
+
+7
+
+420.111
+
+Förderung der Forschung und Innovation
+
 2 Die folgenden Richtlinien des WBF werden aufgehoben:
 
 1.
@@ -476,14 +501,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
-5
-
-[AS 2001 1818, 2004 4873]
-
-7
-
-420.111
-
 8
-
-Förderung der Forschung und Innovation
