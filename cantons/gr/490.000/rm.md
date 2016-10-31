@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "490.000"
 title: "Gesetz über die Aktenführung und Archivierung"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52728/rm"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/52734/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9907"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart la gestiun da documents e l'archivaziun
 (LGDA)
-dals 28-08-2015 (versiun dals 01-01-2016)
+dals 28-08-2015 (versiun dals 01-11-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala2),
@@ -145,6 +145,9 @@ l'urden da diever – senza restricziuns e gratuitamain.
 2
 Per prestaziuns che van pli lunsch che la preschentaziun da las archivalias pon
 vegnir incassadas taxas.
+3
+Archivalias ch'eran accessiblas publicamain gia avant ch'ellas èn vegnidas surdadas
+a l'archiv, restan vinavant publicas. *
 Art. 10
 Temps da protecziun
 1
@@ -226,18 +229,23 @@ da l'ulteriura utilisaziun da l'archiv.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 28-08-2015
+19-04-2016
 
 Entrada en vigur
 01-01-2016
+01-11-2016
 
 Element
 relasch
+Art. 9 al. 3
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
 2015-053
+2016-019
 
 5
 
@@ -246,17 +254,22 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 9 al. 3
 
 6
 
 Conclus
 28-08-2015
+19-04-2016
 
 Entrada en vigur
 01-01-2016
+01-11-2016
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
 2015-053
+2016-019
