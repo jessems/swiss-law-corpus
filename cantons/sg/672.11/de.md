@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/71198/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/71199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14094"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur eidgenössischen
 Umweltschutzgesetzgebung
-vom 13. Dezember 2011 (Stand 1. Januar 2016)
+vom 13. Dezember 2011 (Stand 1. November 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -149,6 +149,20 @@ Die politische Gemeinde St.Gallen vollzieht die eidgenössischen Vorschriften
 Gewerbe, wenn eine kantonale Stelle nach der Gesetzgebung über den Arbeitnehmerschutz für die Anlage zuständig ist.
 1
 
+3. Alle politischen Gemeinden*
+Art. 9a*
+
+(1.3.)
+
+Erschütterungen auf Baustellen
+
+Die politischen Gemeinden vollziehen die Vorschriften zum Schutz vor Erschütterungen auf Baustellen.
+1
+
+2
+
+Der Kanton unterstützt die politischen Gemeinden fachlich.
+
 II. Gefahrenabwehr
 Art. 10
 
@@ -159,13 +173,12 @@ Schadendienstorganisation
 Das Amt für Umwelt und Energie unterhält für Schadenereignisse mit Umweltgefährdung eine Schadendienstorganisation.
 1
 
-Die Schadendienstorganisation berät die Einsatzkräfte und die zuständigen
-Gemeindebehörden insbesondere über Massnahmen zur Minderung von mittelund langfristigen Schadenfolgen sowie über Entsorgungsmassnahmen.
-2
-
 3
 
 672.11
+Die Schadendienstorganisation berät die Einsatzkräfte und die zuständigen
+Gemeindebehörden insbesondere über Massnahmen zur Minderung von mittelund langfristigen Schadenfolgen sowie über Entsorgungsmassnahmen.
+2
 
 III. Umweltverträglichkeitsprüfung
 Art. 11
@@ -219,12 +232,12 @@ a) Auslösung
 
 Das Baudepartement löst in Absprache mit den Nachbarkantonen die Interventionsstufe 1 aus, wenn:
 a) wenigstens zwei Standorte des Ostschweizer Immissionsmessnetzes 24Stunden-Mittelwerte über 100 µg/m³ Feinstaub (PM10) verzeichnen;
-b) die meteorologischen Vorhersagen ein Anhalten der Belastungssituation während mehrerer Tage erwarten lassen.
 1
 
 4
 
 672.11
+b) die meteorologischen Vorhersagen ein Anhalten der Belastungssituation während mehrerer Tage erwarten lassen.
 Art. 15
 
 b) Massnahmen
@@ -271,12 +284,12 @@ Aufhebung der Massnahmen
 Das Baudepartement hebt die Massnahmen in Absprache mit den Nachbarkantonen vollständig auf, wenn:
 a) die gemessenen Immissionen aller Standorte des Ostschweizer Immissionsmessnetzes den 24-Stunden-Mittelwert für Feinstaub (PM10) von 50 µg/m³
 wieder einhalten;
-b) für die nächsten Tage keine neue Belastungssituation zu erwarten ist.
 1
 
 5
 
 672.11
+b) für die nächsten Tage keine neue Belastungssituation zu erwarten ist.
 Art. 19
 
 Information von Bevölkerung und Behörden
@@ -335,8 +348,6 @@ c) Gebühren
 Die regionale Sammelstelle erhebt für die Annahme von Sonder- und Giftabfällen
 mit bekannter Zusammensetzung:7
 a) Nr. 1 Grundgebühr: Fr. 10.–
-b) Nr. 2 Zuschlag je kg einschliesslich Verpackung und Behälter:
-1. Nr. 21 Altöle und Altfette: Fr. 1.–
 1
 
 7
@@ -347,22 +358,16 @@ Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Nummern v
 Die Buchstaben und Ziffern wurden im September 2013 aus technischen Gründen hinzugefügt.
 
 672.11
-2.
-3.
-4.
-5.
-6.
-7.
-
-Nr. 22 nicht chlorierte Lösungsmittel, Emulsionen, Fotochemikalien:
+b) Nr. 2 Zuschlag je kg einschliesslich Verpackung und Behälter:
+1. Nr. 21 Altöle und Altfette: Fr. 1.–
+2. Nr. 22 nicht chlorierte Lösungsmittel, Emulsionen, Fotochemikalien:
 Fr. 1.50
-Nr. 23 wässrige Lösungsmittel, Säuren und Laugen (flüssig): Fr. 2.–
-Nr. 24 Farb-, Lack- und Klebstoffabfälle, chlorierte Lösungsmittel: Fr. 2.50
-Nr. 25 Medikamente (ausgenommen Quecksilberabfälle), Spraydosen:
+3. Nr. 23 wässrige Lösungsmittel, Säuren und Laugen (flüssig): Fr. 2.–
+4. Nr. 24 Farb-, Lack- und Klebstoffabfälle, chlorierte Lösungsmittel: Fr. 2.50
+5. Nr. 25 Medikamente (ausgenommen Quecksilberabfälle), Spraydosen:
 Fr. 5.–
-Nr. 26 Pestizide: Fr. 8.–
-Nr. 27 Laborchemikalien, andere Laborabfälle, Cyanide, Säuren und Laugen (fest), Polychlorierte Biphenyle (PCB), Quecksilberabfälle: Fr. 10.–
-
+6. Nr. 26 Pestizide: Fr. 8.–
+7. Nr. 27 Laborchemikalien, andere Laborabfälle, Cyanide, Säuren und Laugen (fest), Polychlorierte Biphenyle (PCB), Quecksilberabfälle: Fr. 10.–
 Die regionale Sammelstelle erhebt für die Annahme von Sonder- und Giftabfällen
 mit unbekannter Zusammensetzung Gebühren nach Aufwand.
 2
@@ -403,9 +408,6 @@ Der Betreiber legt im Betriebsreglement dar, wie er mit betrieblichen und organi
 Technik sicherstellt.
 2
 
-Das Amt für Umwelt und Energie stellt ein Musterbetriebsreglement zur Verfügung.
-3
-
 8
 
 Art. 48 und 66 EG-USG, sGS 672.1.
@@ -413,6 +415,8 @@ Art. 48 und 66 EG-USG, sGS 672.1.
 7
 
 672.11
+Das Amt für Umwelt und Energie stellt ein Musterbetriebsreglement zur Verfügung.
+3
 
 VI. Schlussbestimmungen
 Art. 27
@@ -448,11 +452,6 @@ f) der Regierungsbeschluss über umweltgefährdende Stoffe und Anlagen vom
 g) der Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammelstellen vom 16. November 1999.18
 1
 
-Art. 31
-1
-
-Dieser Erlass wird ab 1. Januar 2012 angewendet.
-
 9
 10
 11
@@ -466,8 +465,6 @@ Dieser Erlass wird ab 1. Januar 2012 angewendet.
 
 8
 
-Vollzugsbeginn
-
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -480,46 +477,80 @@ nGS 43–73 (sGS 672.513).
 nGS 34–112 (sGS 672.533).
 
 672.11
+Art. 31
+1
+
+Vollzugsbeginn
+
+Dieser Erlass wird ab 1. Januar 2012 angewendet.
+
+9
+
+672.11
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
 Art. 6, Abs. 1, e)
+Gliederungstitel 1.3.
+Art. 9a
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 47–22
 2016-014
+2016-096
+2016-096
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 13.12.2011
-01.01.2012
 24.11.2015
+27.09.2016
+27.09.2016
+
+Vollzugsbeginn
+01.01.2012
 01.01.2016
+01.11.2016
+01.11.2016
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+47–22
+2016-014
+2016-096
+2016-096
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 13.12.2011
-01.01.2012
 24.11.2015
+27.09.2016
+27.09.2016
+
+10
+
+Vollzugsbeginn
+01.01.2012
 01.01.2016
+01.11.2016
+01.11.2016
 
 Bestimmung
 Erlass
 Art. 6, Abs. 1, e)
-
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-47–22
-2016-014
-
-9
+Gliederungstitel 1.3.
+Art. 9a
 
 672.11
 Anhang
