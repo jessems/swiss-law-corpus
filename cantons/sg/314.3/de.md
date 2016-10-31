@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/78171/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/185281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 314.3
 
 Heilmittelverordnung
-vom 21. Juni 2011 (Stand 1. Oktober 2016)
+vom 21. Juni 2011 (Stand 1. November 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -33,7 +33,8 @@ Vollzug der Bundesgesetzgebung über die Arzneimittel und Medizinprodukte im
 Humanbereich.
 1
 
-Er wird unter Vorbehalt der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 20044 sachgemäss angewendet.
+Er wird unter Vorbehalt der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 20044 sachgemäss
+angewendet.
 2
 
 Art. 2
@@ -45,6 +46,10 @@ a) die Kantonsapotheke;
 b) für Betriebe nach Art. 30 Abs. 1 der eidgenössischen Tierarzneimittelverordnung vom 18. August 20045 das Amt für Verbraucherschutz und Veterinärwesen.
 1
 
+Die Kantonsapotheke und das Amt für Verbraucherschutz und Veterinärwesen
+arbeiten bei der Erfüllung ihrer Vollzugsaufgaben zusammen.
+2
+
 1
 2
 3
@@ -53,18 +58,13 @@ b) für Betriebe nach Art. 30 Abs. 1 der eidgenössischen Tierarzneimittelverord
 
 SR 812.21.
 sGS 311.1.
-Im Amtsblatt veröffentlicht am 2. August 2011, ABl 2011, 1949 ff.; in Vollzug ab 1. September
-2011.
+Im Amtsblatt veröffentlicht am 2. August 2011, ABl 2011, 1949 ff.; in Vollzug ab 1. September 2011.
 SR 812.212.27.
 SR 812.212.27.
 
 nGS 46–93
 
 314.3
-Die Kantonsapotheke und das Amt für Verbraucherschutz und Veterinärwesen
-arbeiten bei der Erfüllung ihrer Vollzugsaufgaben zusammen.
-2
-
 Art. 2a*
 
 Kantonsapotheke
@@ -136,7 +136,7 @@ b) Verschreibung
 Rezepte für Heilmittel sind gültig, wenn sie folgende Angaben enthalten: 10
 a) Name und Vorname der ausstellenden Person sowie deren Praxis- oder
 Betriebsadresse in Druckschrift;
-b) eigenhändige Unterschrift der ausstellenden Person. Die qualifizierte elektronische Signatur im Sinn von Art. 14 Abs. 2bis des Schweizerischen Obligationenrechts vom 30. Mai 191111 ist der eigenhändigen Unterschrift gleichgestellt;
+b) eigenhändige Unterschrift der ausstellenden Person. Die qualifizierte elektronische Signatur im Sinn von Art. 14 Abs. 2bis des Schweizerischen Obligationenrechts vom 30. Mai 1911 11 ist der eigenhändigen Unterschrift gleichgestellt;
 c) Name und Vorname sowie Jahrgang der Patientin oder des Patienten;
 d) bei Tieren:
 1. Name und Vorname sowie Adresse der Tierhalterin oder des Tierhalters;
@@ -240,17 +240,19 @@ Einrichtungen zur fachgerechten Beschaffung, Lagerung, Herstellung und Abgabe
 von Arzneimitteln.
 1
 
-14
-
-4
-
-http://www.kantonsapotheke.sg.ch/gesetze-richtlinien.
-
-314.3
 Arzneimittel der Abgabekategorie 15 A bis D sind Dritten nicht zugänglich und
 werden getrennt von anderen Waren aufbewahrt.
 2
 
+14
+15
+
+4
+
+http://www.kantonsapotheke.sg.ch/gesetze-richtlinien.
+Art. 23 bis 26 VAM, SR 812.212.21.
+
+314.3
 3
 
 Die erforderliche Hygiene muss jederzeit gewährleistet sein.
@@ -303,22 +305,20 @@ b) Form
 
 Humanarzneimittel werden in der Originalpackung abgegeben.
 
-15
+Wird ausnahmsweise eine Teilpackung abgegeben, werden schriftlich festgehalten:
+a) die Abgabestelle;
+b) die Bezeichnung und Stärke des Arzneimittels;
+c) die Dosierung;
+2
+
 16
 
-Art. 23 bis 26 VAM, SR 812.212.21.
 Art. 26 VAM, SR 812.212.21.
 
 5
 
 314.3
-Wird ausnahmsweise eine Teilpackung abgegeben, werden schriftlich festgehalten:
-a) die Abgabestelle;
-b) die Bezeichnung und Stärke des Arzneimittels;
-c) die Dosierung;
 d) das Verfallsdatum.
-2
-
 3
 
 Die Rückverfolgbarkeit wird sichergestellt.
@@ -355,10 +355,15 @@ Die Stellvertretung richtet sich nach der Verordnung über die Ausübung der med
 Art. 18
 
 Tätigkeiten im Bereich der Gesundheitsvorsorge
+a) Beratung*
 
-Apothekerinnen und Apotheker übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten. Sie haben insbesondere Ärztinnen und Ärzte, Patientinnen und Patienten und Kundinnen und
-Kunden pharmazeutisch zu beraten.
+Apothekerinnen und Apotheker übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten. Sie beraten insbesondere Ärztinnen und Ärzte, Patientinnen und Patienten und Kundinnen und
+Kunden pharmazeutisch.*
 1
+
+2
+
+…*
 
 17
 18
@@ -372,34 +377,71 @@ Art. 9 Abs. 2 Bst. a HMG, SR 812.21.
 sGS 312.0.
 
 314.3
-Sie sind namentlich auch befugt, Blutdruck-, Cholesterin- und Blutzuckermessungen durchzuführen.
+Art. 18a*
+
+b) Messungen
+
+Apothekerinnen und Apotheker führen namentlich Blutdruck-, Cholesterin- und
+Blutzuckermessungen durch.
+1
+
+Art. 18b*
+
+c) Impfungen
+
+Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende
+Impfungen an gesunden Personen, die das 16. Altersjahr vollendet haben, durchführen:
+a) Impfung gegen Grippe;
+b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME).
+1
+
+Apothekerinnen und Apotheker, die Impfungen durchführen:
+a) verfügen über eine Berufsausübungsbewilligung 20;
+b) verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme oder
+über einen anderen von der Kantonsapotheke anerkannten Fähigkeitsausweis;
+c) verfügen über eine Haftpflichtversicherung, die das spezifische Risiko der
+Impftätigkeit abdeckt;
+d) melden sich vor Aufnahme der Impftätigkeit bei der Kantonsapotheke.
 2
+
+Die Kantonsapotheke erlässt ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur.
+3
 
 Art. 19
 
 Ausführung von Rezepten
 
-Die Ausführung von Rezepten für Arzneimittel ist auf öffentliche Apotheken beschränkt. Vorbehalten bleiben die Bestimmungen der eidgenössischen Verordnung
-über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August
-2004.20
+Die Ausführung von Rezepten für Arzneimittel ist auf öffentliche Apotheken beschränkt. Vorbehalten bleiben die Bestimmungen der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004.21
 1
 
 Die Leiterin oder der Leiter:
 a) überprüft, ob das Rezept von einer berechtigten Fachperson ausgestellt wurde
-und den Anforderungen21 entspricht;
+und den Anforderungen22 entspricht;
 b) erkundigt sich bei Unklarheiten bei der Ausstellerin oder beim Aussteller des
 Rezeptes;
 c) hält auffällige, missbräuchlich verwendete oder gefälschte Rezepte zurück und
 stellt diese der Vollzugsbehörde zu.
 2
 
+20
+21
+22
+
+Art. 34 MedBG, SR 811.11; Art. 5 ff. der Verordnung über die Ausübung der medizinischen
+Berufe, sGS 312.0.
+Art. 16 ff. TAMV, SR 812.212.27.
+Insbesondere Art. 6 dieses Erlasses und Art. 26 HMG, SR 812.21.
+
+7
+
+314.3
 Art. 20
 
 Fehlendes Rezept
 
 Wer ein verschreibungspflichtiges Arzneimittel ohne Rezept im Sinn von
 Art. 24 Abs. 1 Bst. a des Bundesgesetzes über Arzneimittel und Medizinprodukte
-(Heilmittelgesetz, HMG) vom 15. Dezember 200022 abgibt, protokolliert die Abgabe unter Angabe des Grundes.
+(Heilmittelgesetz, HMG) vom 15. Dezember 200023 abgibt, protokolliert die Abgabe unter Angabe des Grundes.
 1
 
 Art. 21
@@ -407,7 +449,7 @@ Art. 21
 Versandhandel
 
 Die Vollzugsbehörde erteilt die Bewilligung für den Versandhandel, wenn die
-bundesrechtlichen Bedingungen 23 erfüllt sind.
+bundesrechtlichen Bedingungen 24 erfüllt sind.
 1
 
 4. Privatapotheken
@@ -422,22 +464,9 @@ a) die gesuchstellende Person einen der folgenden Berufe ausübt:
 1. Ärztin oder Arzt;
 2. Zahnärztin oder Zahnarzt;
 3. Tierärztin oder Tierarzt;
+b) durch Inspektion festgestellt worden ist, dass die Vorschriften zur Führung eines Detailhandelsbetriebs erfüllt sind.
 1
 
-20
-21
-22
-23
-
-Art. 16 ff. TAMV, SR 812.212.27.
-Insbesondere Art. 6 dieses Erlasses und Art. 26 HMG, SR 812.21.
-SR 812.21.
-Art. 27 Abs. 2 HMG, SR 812.21; Art. 29 VAM, SR 812.212.21.
-
-7
-
-314.3
-b) durch Inspektion festgestellt worden ist, dass die Vorschriften zur Führung eines Detailhandelsbetriebs erfüllt sind.
 Art. 23
 
 Arzneimittelabgabe
@@ -451,8 +480,7 @@ b) für Tiere und Tierbestände, welche die Tierärztin oder der Tierarzt betreu
 
 Die Abgabe an Dritte ist in Notfällen erlaubt.
 
-Die Abgabe hat durch den Arzt oder die Ärztin selbst oder unter seiner oder ihrer
-unmittelbaren Aufsicht und Verantwortung zu erfolgen.
+Die Abgabe hat durch den Arzt oder die Ärztin selbst oder unter seiner oder ihrer unmittelbaren Aufsicht und Verantwortung zu erfolgen.
 3
 
 Art. 24
@@ -464,6 +492,15 @@ a) der Patientin oder dem Patienten;
 b) der Tierhalterin oder dem Tierhalter.
 1
 
+23
+24
+
+8
+
+SR 812.21.
+Art. 27 Abs. 2 HMG, SR 812.21; Art. 29 VAM, SR 812.212.21.
+
+314.3
 5. Spital- und Heimapotheken
 Art. 25
 
@@ -479,17 +516,14 @@ b) durch Inspektion festgestellt worden ist, dass die Vorschriften zur Führung 
 
 Die Spital- oder Heimapotheke kann von der Inhaberin oder dem Inhaber eines
 eidgenössischen oder eidgenössisch anerkannten Arztdiploms geführt werden,
-wenn keine Arzneimittel hergestellt oder direkt an Patientinnen oder Patienten zur
-Verwendung ausserhalb des stationären Bereichs abgegeben werden.
+wenn keine Arzneimittel hergestellt oder direkt an Patientinnen oder Patienten
+zur Verwendung ausserhalb des stationären Bereichs abgegeben werden.
 2
 
 Lässt der Betrieb Arzneimittel im Auftrag herstellen, zieht er periodisch eine Inhaberin oder einen Inhaber eines eidgenössischen oder eidgenössisch anerkannten
 Apothekerdiploms für die Auftragserteilung, die Qualitätssicherung und die Sicherung der korrekten Anwendung bei.
 3
 
-8
-
-314.3
 Art. 26
 
 b) Ausnahme
@@ -523,6 +557,9 @@ Drogerien sind Ladengeschäfte, die Arzneimittel der Abgabekategorien D und E,
 Medizinprodukte, Chemikalien und weitere Drogeriewaren verkaufen.
 1
 
+9
+
+314.3
 Die Vollzugsbehörde erteilt die Betriebsbewilligung, wenn:
 a) die Leiterin oder der Leiter über die Bewilligung zur selbständigen Ausübung
 des Drogistenberufs verfügt;
@@ -540,16 +577,9 @@ c) sorgt bei Abwesenheit für eine Vertretung.
 1
 
 Die Tätigkeit von Stellvertreterinnen und Stellvertretern sowie Personen unter
-Aufsicht richtet sich nach der Verordnung über die Ausübung von Berufen der Gesundheitspflege vom 21. Juni 2011.24
+Aufsicht richtet sich nach der Verordnung über die Ausübung von Berufen der
+Gesundheitspflege vom 21. Juni 2011.25
 2
-
-24
-
-sGS 312.1.
-
-9
-
-314.3
 
 IV. Weitere Berechtigungen zur Abgabe oder Anwendung von
 Arzneimitteln
@@ -558,7 +588,7 @@ Art. 30
 (4.)
 
 Abgabe und Anwendung durch Therapeutinnen und Therapeuten der
-Komplementär- und Alternativmedizin25
+Komplementär- und Alternativmedizin26
 
 Therapeutinnen und Therapeuten der Komplementär- und Alternativmedizin,
 die über die Voraussetzungen für die selbständige Berufsausübung verfügen, können von der Kantonsapotheke bezeichnete Arzneimittel der Komplementärmedizin abgeben und anwenden.
@@ -573,10 +603,21 @@ Art. 31
 Abgabe von Tierarzneimitteln
 
 Die Vollzugsbehörde erteilt Zoo- und Imkerfachgeschäften die Bewilligung für
-die Abgabe von Tierarzneimitteln, wenn diese die Voraussetzungen nach Art. 9 der
-eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 200426 erfüllen.
+die Abgabe von Tierarzneimitteln, wenn diese die Voraussetzungen nach Art. 9
+der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 200427 erfüllen.
 1
 
+25
+26
+27
+
+10
+
+sGS 312.1.
+Art. 25a VAM, SR 812.212.21.
+SR 812.212.27.
+
+314.3
 Art. 32
 
 Anwendung verschreibungspflichtiger Arzneimittel
@@ -596,16 +637,6 @@ den Detailhandel ein.
 Die Kantonsapotheke untersagt die Anwendung von verschreibungspflichtigen
 Arzneimitteln, wenn gegen die Bestimmungen dieses Erlasses über den Detailhandel verstossen wird oder andere als die von ihr bezeichneten Arzneimittel eingesetzt werden.
 3
-
-25
-26
-
-10
-
-Art. 25a VAM, SR 812.212.21.
-SR 812.212.27.
-
-314.3
 
 V. Kantonale Ethikkommission
 Art. 33*
@@ -645,11 +676,14 @@ Die Vollzugsbehörde kann bei der gesuchstellenden Person zusätzliche Unterlage
 angesetzt.
 2
 
+11
+
+314.3
 Art. 39
 
 Mitteilungspflicht
 
-Die Bewilligungsinhaberin oder der Bewilligungsinhaber reicht der Vollzugsbehörde für jede Änderung des Inhalts der Bewilligung ein Gesuch mit den erforder lichen Unterlagen ein.
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber reicht der Vollzugsbehörde für jede Änderung des Inhalts der Bewilligung ein Gesuch mit den erforderlichen Unterlagen ein.
 1
 
 Sie oder er meldet der Vollzugsbehörde nach Bewilligungserteilung wesentliche
@@ -669,21 +703,21 @@ dieses Erlasses, insbesondere bei mangelnder Qualitätssicherung, vorschriftswid
 Herstellung oder Abgabe einschränken oder entziehen.
 2
 
-11
-
-314.3
 Sie zeigt den Entzug oder die Einschränkung der Bewilligung unter Einräumung
 einer angemessenen Frist zur Behebung der Mängel oder der Einreichung eines
 Massnahmenplans an.
 3
 
+12
+
+314.3
 Art. 41
 
 Kontrollen und Massnahmen der Vollzugsbehörde
 
 Die Vollzugsbehörde kann zum Vollzug des Erlasses nach Art. 58 Abs. 1 und 4
 sowie Art. 66 Abs. 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte
-(Heilmittelgesetz, HMG) vom 15. Dezember 200027 und nach Art. 43 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001:28
+(Heilmittelgesetz, HMG) vom 15. Dezember 200028 und nach Art. 43 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001:29
 a) Kontrollen durchführen;
 b) Massnahmen trefffen.
 1
@@ -695,7 +729,7 @@ b) Massnahmen trefffen.
 VII. Schlussbestimmungen
 Art. 42
 
-29
+30
 
 Art. 43
 
@@ -705,7 +739,7 @@ Aufhebung bisherigen Rechts
 
 (7.)
 
-Die Heilmittelverordnung vom 10. November 198130 wird aufgehoben.
+Die Heilmittelverordnung vom 10. November 198131 wird aufgehoben.
 
 Art. 44
 
@@ -726,17 +760,17 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. September 2011 angewendet.
 
-27
 28
 29
 30
-
-12
+31
 
 SR 812.21.
 SR 812.212.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 16–83 (sGS 314.3).
+
+13
 
 314.3
 
@@ -746,6 +780,11 @@ Erlass
 Art. 2a
 Art. 2a, Abs. 1, a)
 Art. 2a, Abs. 1, b)
+Art. 18
+Art. 18, Abs. 1
+Art. 18, Abs. 2
+Art. 18a
+Art. 18b
 Art. 33
 Art. 33, Abs. 2
 Art. 34
@@ -765,6 +804,11 @@ Grunderlass
 eingefügt
 aufgehoben
 aufgehoben
+Artikeltitel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 aufgehoben
 geändert
 aufgehoben
@@ -784,95 +828,75 @@ nGS-Fundstelle
 47–47
 2016-076
 2016-076
-2016-046
-2014-013
-2016-046
-2014-013
-2014-013
-2014-013
-2014-013
-2016-046
-2016-046
-2014-013
-2014-013
-2016-046
-2014-013
+2016-090
 
 Erlassdatum
 21.06.2011
 24.01.2012
 05.04.2016
 05.04.2016
-30.06.2015
-01.01.2014
-30.06.2015
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-30.06.2015
-30.06.2015
-01.01.2014
-01.01.2014
-30.06.2015
-01.01.2014
+27.09.2016
 
 Vollzugsbeginn
 01.09.2011
 keine Angabe
 01.10.2016
 01.10.2016
-01.06.2016
+01.11.2016
+
+2016-090
+2016-090
+2016-090
+2016-090
+2016-046
+2014-013
+2016-046
+2014-013
+2014-013
+2014-013
+2014-013
+2016-046
+2016-046
+2014-013
+2014-013
+2016-046
+2014-013
+
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
+30.06.2015
 01.01.2014
-01.06.2016
+30.06.2015
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
-01.06.2016
-01.06.2016
+30.06.2015
+30.06.2015
 01.01.2014
 01.01.2014
-01.06.2016
+30.06.2015
 01.01.2014
 
-Änderungstyp
-Grunderlass
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-nGS-Fundstelle
-46–93
-47–47
-2014-013
-2014-013
-2014-013
-2014-013
-2014-013
-2014-013
-2014-013
-2014-013
-2016-046
-2016-046
-2016-046
-2016-046
-2016-046
-2016-076
-2016-076
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.06.2016
+01.01.2014
+01.06.2016
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.06.2016
+01.06.2016
+01.01.2014
+01.01.2014
+01.06.2016
+01.01.2014
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -888,11 +912,8 @@ Erlassdatum
 01.01.2014
 30.06.2015
 30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-05.04.2016
-05.04.2016
+
+14
 
 Vollzugsbeginn
 01.09.2011
@@ -907,11 +928,6 @@ keine Angabe
 01.01.2014
 01.06.2016
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.10.2016
-01.10.2016
 
 Bestimmung
 Erlass
@@ -926,14 +942,97 @@ Art. 36, Abs. 2
 Art. 37, Abs. 1
 Art. 33
 Art. 34
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+nGS-Fundstelle
+46–93
+47–47
+2014-013
+2014-013
+2014-013
+2014-013
+2014-013
+2014-013
+2014-013
+2014-013
+2016-046
+2016-046
+
+314.3
+Erlassdatum
+30.06.2015
+30.06.2015
+30.06.2015
+05.04.2016
+05.04.2016
+27.09.2016
+
+Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
+01.10.2016
+01.10.2016
+01.11.2016
+
+Bestimmung
 Art. 35
 Art. 36
 Art. 37
 Art. 2a, Abs. 1, a)
 Art. 2a, Abs. 1, b)
+Art. 18
 
-13
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
 
-314.3
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
 
-14
+Art. 18, Abs. 1
+Art. 18, Abs. 2
+Art. 18a
+Art. 18b
+
+Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2016-046
+2016-046
+2016-046
+2016-076
+2016-076
+2016-090
+2016-090
+2016-090
+2016-090
+2016-090
+
+15
