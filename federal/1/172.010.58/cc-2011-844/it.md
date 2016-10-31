@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Ordinanza del 9 dicembre 2011 concernente l'informatica e la telecomunicazione nell'Amministrazione federale (Ordinanza sull'informatica nell'Amministrazione federale, OIAF)"
 short: "OIAF"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20160701-it-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20161101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’Amministrazione federale
 172.010.58
 
 (Ordinanza sull’informatica nell’Amministrazione federale, OIAF)
-del 9 dicembre 2011 (Stato 1° luglio 2016)
+del 9 dicembre 2011 (Stato 1° novembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge del 21 marzo 19971 sull’organizzazione
@@ -675,6 +675,29 @@ Contratti modello
 
 Per l’acquisizione di prestazioni TIC da fornitori esterni, il committente si basa sui
 contratti modello esistenti.
+Art. 26a11
+
+Rendere accessibili i dati ai fornitori esterni di prestazioni TIC
+
+1 I dati che non sono accessibili a chiunque possono essere resi accessibili ai forni-
+
+tori esterni di prestazioni TIC alle seguenti condizioni:
+a.
+
+l’accesso è necessario per la fornitura della prestazione TIC;
+
+b.
+
+l’autorità responsabile dei dati vi ha acconsentito per scritto;
+
+c.
+
+sono stati presi adeguati provvedimenti contrattuali, organizzativi e tecnici
+per impedire l’ulteriore diffusione dei dati.
+
+2 Se i dati sono resi accessibili dall’autorità responsabile dei dati, il consenso di cui
+
+al capoverso 1 lettera b è accordato dal suo superiore gerarchico diretto.
 
 Capitolo 6: Gestione finanziaria delle TIC e revisione informatica
 Art. 27
@@ -684,7 +707,7 @@ Gestione finanziaria delle TIC
 1 La preventivazione e la contabilizzazione dei mezzi TIC vengono di norma effet-
 
 tuate a livello decentralizzato secondo le disposizioni della legge federale del
-7 ottobre 200511 sulle finanze della Confederazione.
+7 ottobre 200512 sulle finanze della Confederazione.
 2 L’ODIC gestisce i mezzi preventivati a livello centrale per la fornitura dei servizi
 
 standard. L’esercizio dei servizi standard è di principio preventivato a livello decentralizzato dai beneficiari di prestazioni e fatturato a questi ultimi in funzione delle
@@ -696,7 +719,21 @@ secondo pianificazione non possono essere finanziati dalle unità amministrative
 4 L’ODIC gestisce i mezzi preventivati a livello centrale per i progetti non pianifica-
 
 bili.
+10
+11
+12
+
+10
+
+RS 172.010.21
+Introdotto dal n. I dell’O del 30 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3445).
+RS 611.0
+
+O sull’informatica nell’Amministrazione federale
+
 Art. 28
+
+172.010.58
 
 Revisione informatica
 
@@ -708,24 +745,12 @@ Confederazione.
 
 fini della revisione informatica.
 
-10
-11
-
-10
-
-RS 172.010.21
-RS 611.0
-
-O sull’informatica nell’Amministrazione federale
-
-172.010.58
-
 Capitolo 7: Disposizioni finali
 Art. 29
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 26 settembre 200312 sull’informatica nell’Amministrazione fede-
+1 L’ordinanza del 26 settembre 200313 sull’informatica nell’Amministrazione fede-
 
 rale è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -736,7 +761,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-12
+13
 
 [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491]
 
@@ -751,9 +776,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…13
+…14
 
-13
+14
 
 12
 
