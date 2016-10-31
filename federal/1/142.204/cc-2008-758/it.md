@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2016-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160802/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160802-it-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 2 agosto 2016)
+del 22 ottobre 2008 (Stato 1° novembre 2016)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -2061,90 +2061,93 @@ Allegato 3151
 Stati e entità o autorità territoriali i cui cittadini sono soggetti
 all’obbligo del visto dall’ottavo giorno di attività oppure
 dal primo giorno d’attività se svolgono un’attività nell’edilizia,
-ivi compresi il genio civile o i rami edilizi accessori,
-nella ristorazione, nei lavori di pulizia in aziende o a domicilio,
-nei servizi di sorveglianza e di sicurezza, o nel settore a luci rosse
+ivi compresi il genio civile o i rami edilizi accessori, nella
+ristorazione, nei lavori di pulizia in aziende o a domicilio, nei
+servizi di sorveglianza e di sicurezza, o nel settore a luci rosse
 Antigua e Barbuda
 
 Messico
 
 Argentina
 
-Nicaragua
+Micronesia
 
 Australia
 
-Palau
+Nicaragua
 
 Bahamas
 
-Panama
+Palau
 
 Barbados
 
-Paraguay
+Panama
 
 Brasile
 
-Perù
+Paraguay
 
 Canada
 
-Repubblica di Corea
+Perù
 
 Cile
 
-Saint Kitts e Nevis
+Repubblica di Corea
 
 Colombia
 
-Saint Lucia
+Saint Kitts e Nevis
 
 Costa Rica
 
-Saint Vincent e Grenadine
+Saint Lucia
 
 Croazia
 
-Samoa
+Saint Vincent e Grenadine
 
 Dominica
 
-Seicelle
+Samoa
 
 El Salvador
 
-Stati Uniti d’America
+Seicelle
 
 Emirati Arabi Uniti
 
-Timor-Leste
+Stati Uniti d’America
 
 Grenada
 
-Tonga
+Timor-Leste
 
 Guatemala
 
-Trinidad e Tobago
+Tonga
 
 Honduras
 
-Tuvalu
+Trinidad e Tobago
 
 Hong Kong
 
-Uruguay
+Tuvalu
 
 Isole Marshall
 
-Vanuatu
+Uruguay
 
 Israele
 
-Venezuela
+Vanuatu
 
 Kiribati
+
+Venezuela
+
 Macao
 Maurizio
 
@@ -2153,4 +2156,4 @@ Maurizio
 30
 
 Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1867). Nuovo testo giusta il n. I
-dell’O del DFGP del 6 lug. 2016, in vigore dal 2 ago. 2016 (RU 2016 2635).
+dell’O del DFGP dell’11 ott. 2016, in vigore dal 1° nov. 2016 (RU 2016 3539).
