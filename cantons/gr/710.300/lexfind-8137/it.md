@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Gesetz über die Finanzaufsicht"
 lang: "it"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/43648/it"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/43650/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8137"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.300
 
 Legge sulla vigilanza finanziaria (LVF)
-del 19 ottobre 2011 (stato 1 marzo 2012)
+del 19 ottobre 2011 (stato 1 novembre 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2), visto il messaggio del Governo
@@ -205,6 +205,8 @@ notevole importanza.
 2
 Il rapporto, che può essere associato a proposte, deve essere inviato al servizio cantonale competente, al Dipartimento competente, alla Cancelleria dello Stato, al Tribunale cantonale o al Tribunale amministrativo, nonché al Dipartimento delle finanze e dei comuni. In caso di mandati di revisione, il rapporto è indirizzato all'organo
 competente.
+3
+I rapporti del Controllo delle finanze e la relativa documentazione non sono accessibili al pubblico ai sensi della legge sul principio di trasparenza. *
 Art. 15
 Contestazioni
 1
@@ -232,7 +234,6 @@ vigilanza.
 3
 Fintantoché una contestazione o una proposta del Controllo delle finanze non è stata liquidata definitivamente, non può avvenire alcun pagamento, né essere assunto
 alcun impegno che costituisca oggetto della procedura.
-
 5
 
 710.300
@@ -322,37 +323,45 @@ Posta in vigore il 1° marzo 2012 con DG del 13 febbraio 2012
 Tabella modifiche - Secondo decisione
 Decisione
 19.10.2011
+19.04.2016
 
 8
 
 Entrata in vigore
 01.03.2012
+01.11.2016
 
 Elemento
 atto normativo
+Art. 14 cpv. 3
 
 Cambiamento
 prima versione
+introduzione
 
 Rimando AGS
--
+2016-019
 
 710.300
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 14 cpv. 3
 
 Decisione
 19.10.2011
+19.04.2016
 
 Entrata in vigore
 01.03.2012
+01.11.2016
 
 Cambiamento
 prima versione
+introduzione
 
 Rimando AGS
--
+2016-019
 
 9

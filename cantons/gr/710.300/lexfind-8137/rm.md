@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Gesetz über die Finanzaufsicht"
 lang: "rm"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/43648/rm"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/43650/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8137"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.300
 
 Lescha davart la surveglianza da las finanzas (LSFi)
-dals 19-10-2011 (versiun dals 01-03-2012)
+dals 19-10-2011 (versiun dals 01-11-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala 2), suenter avair gì invista da
@@ -241,6 +241,9 @@ chantunal cumpetent, al departament cumpetent, a la chanzlia chantunala, a la
 dretgira chantunala u a la dretgira administrativa sco er al departament da finanzas e
 vischnancas. En cas da mandats sco post da revisiun vegn il rapport tramess a l'organ
 cumpetent.
+3
+Ils rapports da la controlla da finanzas ed ils documents appartegnents n'èn betg
+accessibels publicamain en il senn da la lescha davart il princip da transparenza. *
 Art. 15
 Contestaziuns
 1
@@ -277,7 +280,6 @@ surveglianza.
 Fin a la liquidaziun definitiva d'ina contestaziun u d'ina proposta da la controlla da
 finanzas na dastgan ni vegnir fatgs pajaments ni vegnir surpigliadas obligaziuns
 ch'èn chaussa da la procedura.
-
 5
 
 710.300
@@ -380,37 +382,45 @@ mess en vigur cun CR dals 13 da favrer 2012 per il 1. da mars 2012
 Tabella da las modificaziuns - tenor conclus
 Conclus
 19-10-2011
+19-04-2016
 
 8
 
 Entrada en vigur
 01-03-2012
+01-11-2016
 
 Element
 relasch
+Art. 14 al. 3
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
--
+2016-019
 
 710.300
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 14 al. 3
 
 Conclus
 19-10-2011
+19-04-2016
 
 Entrada en vigur
 01-03-2012
+01-11-2016
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
--
+2016-019
 
 9
