@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/49968/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/49970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über das Arbeitsverhältnis der Mitarbeitenden des
 Kantons Graubünden (Personalgesetz, PG)
-Vom 14. Juni 2006 (Stand 1. März 2012)
+Vom 14. Juni 2006 (Stand 1. November 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 50 der Kantonsverfassung2),
@@ -583,7 +583,8 @@ Art. 50
 Geheimhaltungspflicht, Aktenedition, Zeugnis vor Gericht, Information der Medien
 1
 Die Mitarbeitenden sind gegenüber Dritten zur Verschwiegenheit über dienstliche
-Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
+Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Öffentlichkeitsgesetz besteht oder wenn
+eine besondere gesetzliche Bestimmung dies vorsieht. *
 2
 Die Geheimhaltungspflicht gilt auch nach der Beendigung des Arbeitsverhältnisses.
 3
@@ -618,8 +619,9 @@ BR 370.100
 Art. 52
 Verbot der Annahme von Geschenken
 1
-Die Mitarbeitenden dürfen keine Geschenke oder andere Vorteile für sich oder andere fordern, annehmen oder sich versprechen lassen, wenn dies im Zusammenhang
-mit ihrer dienstlichen Tätigkeit geschieht. Ausgenommen ist die Annahme von Geschenken von geringem Wert.
+Die Mitarbeitenden dürfen keine Geschenke oder andere Vorteile für sich oder
+andere fordern, annehmen oder sich versprechen lassen, wenn dies im Zusammenhang mit ihrer dienstlichen Tätigkeit geschieht. Ausgenommen ist die Annahme
+von Geschenken von geringem Wert.
 2
 Vorzugsbedingungen, welche Berufsorganisationen für ihre Mitglieder vereinbaren,
 gelten nicht als Geschenke oder andere Vorteile im Sinne von Absatz 1.
@@ -692,8 +694,7 @@ Datenbearbeitung
 1
 Die mit dem Vollzug des Gesetzes beauftragten Stellen sind berechtigt, Personendaten zu bearbeiten, die für das Arbeitsverhältnis notwendig sind.
 2
-Die zuständigen Stellen dürfen Personendaten an Dritte nur weitergeben, wenn
-dafür eine gesetzliche Grundlage besteht oder die betroffenen Personen der Datenweitergabe schriftlich zugestimmt haben.
+Die zuständigen Stellen dürfen Personendaten an Dritte nur weitergeben, wenn dafür eine gesetzliche Grundlage besteht oder die betroffenen Personen der Datenweitergabe schriftlich zugestimmt haben.
 Art. 61
 
 Personalkommission
@@ -923,6 +924,7 @@ Beschluss
 19.10.2011
 19.10.2011
 19.10.2011
+19.04.2016
 
 Inkrafttreten
 01.01.2007
@@ -933,6 +935,7 @@ Inkrafttreten
 01.03.2012
 01.03.2012
 01.03.2012
+01.11.2016
 
 Element
 Erlass
@@ -943,6 +946,7 @@ Art. 51 Abs. 3
 Art. 64 Abs. 1
 Art. 66 Abs. 1
 Art. 66 Abs. 2
+Art. 50 Abs. 1
 
 Änderung
 Erstfassung
@@ -953,10 +957,11 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2010, 2550
--
+2016-019
 
 19
 
@@ -968,6 +973,7 @@ Erlass
 Art. 4 Abs. 2
 Art. 18 Abs. 2
 Art. 18 Abs. 4
+Art. 50 Abs. 1
 Art. 51 Abs. 3
 Art. 64 Abs. 1
 Art. 66 Abs. 1
@@ -980,6 +986,7 @@ Beschluss
 17.10.2006
 09.12.2008
 09.12.2008
+19.04.2016
 16.06.2010
 19.10.2011
 19.10.2011
@@ -990,6 +997,7 @@ Inkrafttreten
 01.05.2007
 01.04.2009
 01.04.2009
+01.11.2016
 01.01.2011
 01.03.2012
 01.03.2012
@@ -1000,11 +1008,13 @@ Erstfassung
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 
 AGS Fundstelle
+2016-019
 2010, 2550
 -
