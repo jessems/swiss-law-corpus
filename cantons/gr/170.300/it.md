@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.300"
 title: "Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50797/it"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50800/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9598"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'organizzazione del Governo e
 dell'Amministrazione (LCOGA)
-del 15 giugno 2006 (stato 1 gennaio 2016)
+del 15 giugno 2006 (stato 1 novembre 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale 2);
@@ -62,8 +62,9 @@ cui esiste un vincolo per convivenza di fatto non possono far parte contemporane
 Art. 5
 Segreto d'ufficio
 1
-I consiglieri di Stato sono tenuti a serbare il silenzio sugli affari ufficiali che per
-loro natura o in virtù di una norma speciale sono segreti. Il segreto d'ufficio deve es sere serbato anche dopo l'abbandono della carica.
+I consiglieri di Stato sono tenuti a serbare il silenzio sugli affari ufficiali se esiste
+un interesse pubblico o privato preponderante alla segretezza secondo la legge sulla
+trasparenza o se lo prevede una disposizione legislativa particolare. Il segreto d'ufficio deve essere serbato anche dopo l'abbandono della carica. *
 2
 Il Governo può autorizzare un consigliere di Stato ad esprimersi in una procedura
 civile, penale o amministrativa su oggetti del suo segreto d'ufficio o a consegnare
@@ -97,7 +98,6 @@ loro comunicazione. Egli ha diritto di proposta per gli affari della Cancelleria
 Stato. In caso di impedimento, il sostituto prende parte alle sedute.
 3
 Per la propria informazione, il Governo può fare capo a collaboratori o ad altre persone competenti.
-
 2
 
 170.300
@@ -302,25 +302,30 @@ Decisione
 15.06.2006
 16.06.2010
 13.01.2015
+19.04.2016
 
 Entrata in vigore
 01.01.2007
 01.01.2011
 01.01.2016
+01.11.2016
 
 Elemento
 atto normativo
 Art. 11 cpv. 1
 Art. 3 cpv. 1
+Art. 5 cpv. 1
 
 Cambiamento
 prima versione
+modifica
 modifica
 modifica
 
 Rimando AGS
 2010, 2550
 2015-005
+2016-019
 
 7
 
@@ -330,6 +335,7 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 3 cpv. 1
+Art. 5 cpv. 1
 Art. 11 cpv. 1
 
 8
@@ -337,18 +343,22 @@ Art. 11 cpv. 1
 Decisione
 15.06.2006
 13.01.2015
+19.04.2016
 16.06.2010
 
 Entrata in vigore
 01.01.2007
 01.01.2016
+01.11.2016
 01.01.2011
 
 Cambiamento
 prima versione
 modifica
 modifica
+modifica
 
 Rimando AGS
 2015-005
+2016-019
 2010, 2550

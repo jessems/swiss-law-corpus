@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.300"
 title: "Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50797/rm"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50800/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9598"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart l'organisaziun da la regenza e da
 l'administraziun (LORA)
-dals 15-06-2006 (versiun dals 01-01-2016)
+dals 15-06-2006 (versiun dals 01-11-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -70,10 +70,11 @@ chancelier.
 Art. 5
 Secret d'uffizi
 1
-Las commembras ed ils commembers da la regenza èn obligadas u obligads a la
-discreziun en fatschentas uffizialas ch'èn secretas tenor lur natira u tenor
-prescripziuns spezialas. Il secret d'uffizi sto vegnir mantegnì er suenter l'extrada or
-da l'uffizi.
+Las commembras ed ils commembers da la regenza èn obligads a la discreziun en
+fatschentas uffizialas, uschenavant ch'igl exista in interess public u privat
+predominant da tegnair secret las fatschentas tenor la lescha da transparenza u
+sch'ina disposiziun legala speziala prevesa quai. Il secret d'uffizi sto vegnir mantegnì
+er suenter l'extrada or da l'uffizi. *
 2
 La regenza po autorisar ina commembra u in commember da dar perditga en in
 process civil, penal u administrativ davart cuntegns da ses secret d'uffizi ubain d'edir
@@ -354,6 +355,7 @@ Conclus
 15-06-2006
 16-06-2010
 13-01-2015
+19-04-2016
 
 8
 
@@ -361,20 +363,24 @@ Entrada en vigur
 01-01-2007
 01-01-2011
 01-01-2016
+01-11-2016
 
 Element
 relasch
 Art. 11 al. 1
 Art. 3 al. 1
+Art. 5 al. 1
 
 Modificaziun
 emprima versiun
+midada
 midada
 midada
 
 Publicaziun en la CUL
 2010, 2550
 2015-005
+2016-019
 
 170.300
 
@@ -382,25 +388,30 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 3 al. 1
+Art. 5 al. 1
 Art. 11 al. 1
 
 Conclus
 15-06-2006
 13-01-2015
+19-04-2016
 16-06-2010
 
 Entrada en vigur
 01-01-2007
 01-01-2016
+01-11-2016
 01-01-2011
 
 Modificaziun
 emprima versiun
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2015-005
+2016-019
 2010, 2550
 
 9

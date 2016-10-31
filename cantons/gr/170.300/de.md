@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.300"
 title: "Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50797/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9598"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.300
 
 Regierungs- und Verwaltungsorganisationsgesetz (RVOG)
-Vom 15. Juni 2006 (Stand 1. Januar 2016)
+Vom 15. Juni 2006 (Stand 1. November 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -53,7 +53,7 @@ BR 110.100
 Art. 3
 Unvereinbarkeit
 1
-Das Amt eines Mitglieds der Regierung ist unvereinbar mit Gemeinde- und Bezirksämtern sowie Ämtern in Regionen. Im Übrigen gelten die Unvereinbarkeitsbe stimmungen gemäss Artikel 22 der Kantonsverfassung. *
+Das Amt eines Mitglieds der Regierung ist unvereinbar mit Gemeinde- und Bezirksämtern sowie Ämtern in Regionen. Im Übrigen gelten die Unvereinbarkeitsbestimmungen gemäss Artikel 22 der Kantonsverfassung. *
 Art. 4
 Ausschluss
 1
@@ -61,9 +61,8 @@ Verwandte und Verschwägerte bis zum vierten Grad, Ehegatten, eingetragene Partn
 Art. 5
 Amtsgeheimnis
 1
-Die Regierungsmitglieder sind in amtlichen Angelegenheiten, die ihrer Natur nach
-oder gemäss besonderer Vorschrift geheim sind, zur Verschwiegenheit verpflichtet.
-Das Amtsgeheimnis ist auch nach dem Ausscheiden aus dem Amt zu wahren.
+Die Regierungsmitglieder sind in amtlichen Angelegenheiten zur Verschwiegenheit
+verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Öffentlichkeitsgesetz besteht oder wenn eine besondere gesetzliche Bestimmung dies vorsieht. Das Amtsgeheimnis ist auch nach dem Ausscheiden aus dem Amt zu wahren. *
 2
 Die Regierung kann ein Mitglied ermächtigen, in einem Zivil-, Straf- oder Verwaltungsverfahren über Gegenstände seines Amtsgeheimnisses auszusagen oder Akten
 herauszugeben.
@@ -90,16 +89,17 @@ Art. 8
 Teilnahme
 1
 An den Regierungssitzungen nehmen die Regierungsmitglieder und die Kanzleidirektorin oder der Kanzleidirektor teil.
+
 2
+
+170.300
+2
+
 Die Kanzleidirektorin oder der Kanzleidirektor hat beratende Stimme, protokolliert
 die getroffenen Beschlüsse und sorgt für deren Bekanntmachung. Für die Geschäfte
 der Standeskanzlei besitzt sie oder er das Antragsrecht. Im Verhinderungsfall nimmt
 die Stellvertreterin oder der Stellvertreter an den Sitzungen teil.
-2
-
-170.300
 3
-
 Die Regierung kann zu ihrer Information Mitarbeitende oder andere Sachkundige
 beiziehen.
 Art. 9
@@ -139,12 +139,13 @@ betreffenden Beschluss für eine der in Absatz 1 genannten Personen ein direkter
 3
 Diese Ausstandsordnung findet sinngemäss auch auf die Tätigkeiten der Regierungsmitglieder als Departementsvorsteherin oder Departementsvorsteher und der
 Kanzleidirektorin oder des Kanzleidirektors Anwendung.
-4
-Ausstandsfragen entscheidet die Regierung unter Ausschluss der oder des Betroffenen.
 
 3
 
 170.300
+4
+
+Ausstandsfragen entscheidet die Regierung unter Ausschluss der oder des Betroffenen.
 Art. 12
 Regierungspräsidentin oder Regierungspräsident
 1
@@ -187,7 +188,6 @@ fachliche Unterstellung richtet sich nach der zuweisenden Regelung.
 2
 Aufgabenträger mit eigener Rechtspersönlichkeit werden einem Departement oder
 der Standeskanzlei administrativ zugewiesen, soweit sich aus den Spezialvorschriften nichts anderes ergibt. Sie sind nach Massgabe der Spezialvorschriften in der Aufgabenerfüllung autonom.
-
 4
 
 170.300
@@ -305,25 +305,30 @@ Beschluss
 15.06.2006
 16.06.2010
 13.01.2015
+19.04.2016
 
 Inkrafttreten
 01.01.2007
 01.01.2011
 01.01.2016
+01.11.2016
 
 Element
 Erlass
 Art. 11 Abs. 1
 Art. 3 Abs. 1
+Art. 5 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 
 AGS Fundstelle
 2010, 2550
 2015-005
+2016-019
 
 7
 
@@ -333,6 +338,7 @@ AGS Fundstelle
 Element
 Erlass
 Art. 3 Abs. 1
+Art. 5 Abs. 1
 Art. 11 Abs. 1
 
 8
@@ -340,18 +346,22 @@ Art. 11 Abs. 1
 Beschluss
 15.06.2006
 13.01.2015
+19.04.2016
 16.06.2010
 
 Inkrafttreten
 01.01.2007
 01.01.2016
+01.11.2016
 01.01.2011
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2015-005
+2016-019
 2010, 2550
