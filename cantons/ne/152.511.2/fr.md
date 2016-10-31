@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.2"
 title: "Règlement concernant les indemnités versées aux titulaires de fonctions publiques"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61964/fr"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/61965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11709"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ décembre
 2002
 
 Règlement
-concernant les indemnités versées
-aux titulaires de fonctions publiques
+concernant les indemnités versées aux titulaires de
+fonctions publiques
 
 Etat au
 er
-1 août 2013
+1 novembre 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -284,40 +284,47 @@ de l'Etat.
 Cette indemnité est fixée selon les normes de la SUVA.
 
 CHAPITRE 3
-Service des ponts et chaussées
+Service des ponts et chaussées et Centre neuchâtelois d'entretien
+des routes nationales10)
 Indemnités
 spéciales
 
-Art. 1910) 1Sous réserve de l'approbation de la cheffe ou du chef de service, le
-chef ou la cheffe du garage de l'Etat et les voyers-chefs ou voyères-cheffes
-peuvent accorder une indemnité supplémentaire de 20 francs par jour, mais au
-maximum de 200 francs par mois, au ou à la responsable d'une équipe, et de
-20 francs par jour aux personnes affectées à des travaux acrobatiques.
+Art. 1911) Sous réserve de l'approbation de la cheffe ou du chef de service,
+respectivement d'exploitation, le chef ou la cheffe du garage de l'Etat et les
+voyers-chefs ou voyères-cheffes peuvent accorder une indemnité
+supplémentaire de 20 francs par jour, mais au maximum de 200 francs par
+mois, à la ou au responsable d'une équipe, et de 20 francs par jour aux
+personnes affectées à des travaux acrobatiques.
 2
 
-Abrogé
+Abrogé.
 
 CHAPITRE 4
 Personnel enseignant des institutions pour enfants et adolescente-s
 Allocation
 mensuelle
 
-Art. 2011)
+Art. 2012)
 
 Limitation
 
-Art. 2112)
+Art. 2113)
 
 9)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 er
-Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005 et A
-er
-du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011
+Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 novembre 2016
 11)
-Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+er
+Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005, A
+er
+du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011 et A du 31 octobre
+er
+2016 (FO 2016 N° 44) avec effet au 1 novembre 2016
 12)
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+13)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 10)
 
@@ -345,14 +352,14 @@ Renvoi
 
 Art. 24 Les indemnités spéciales versées aux membres de la police
 cantonale sont fixées par le règlement d'exécution de la loi sur la police
-cantonale, du 19 avril 198913).
+cantonale, du 19 avril 198914).
 
-CHAPITRE 7BIS14)
+CHAPITRE 7BIS15)
 Office et musée d’archéologie
 Indemnité de
 départ
 
-Art. 24a15) En cas de licenciement inhérent à une suppression de poste, les
+Art. 24a16) En cas de licenciement inhérent à une suppression de poste, les
 membres du personnel de l’office et musée d’archéologie engagés sous
 contrat de droit privé sont mis au bénéfice d’une indemnité de départ égale à
 un mois de traitement par tranche de cinq années de service ininterrompu.
@@ -363,7 +370,7 @@ Abrogation du droit Art. 25
 antérieur
 
 Le règlement transitoire concernant les indemnités versées aux
-titulaires de fonctions publiques, du 18 décembre 199616), est abrogé.
+titulaires de fonctions publiques, du 18 décembre 199617), est abrogé.
 
 Entrée en vigueur
 
@@ -378,14 +385,14 @@ Le présent règlement entre en vigueur le 1er janvier 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-13)
+14)
 
 RSN 561.10
 Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
-15)
-Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
 16)
+Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+17)
 FO 1996 N° 97
-14)
+15)
 
 5
