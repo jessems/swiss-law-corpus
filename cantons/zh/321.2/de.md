@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2014-03-01"
-source: "https://zh.odat.ch/cc/321.2-084.html"
+version: "2016-11-01"
+source: "https://zh.odat.ch/cc/321.2-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,10 +32,9 @@ Folgende Übertretungen des kantonalen Rechts können mit Ordnungsbussen bestraf
 | c. Unterlassen des Anleinens in öffentlich zugänglichen Gebäuden, an verkehrsreichen Strassen, in öffentlichen Verkehrsmitteln, an Bahnhöfen und an Haltestellen sowie an Orten, die von zuständigen Behörden entsprechend signalisiert wurden (§ 11 Abs. 1) | Fr. 60 |
 | d. Unterlassen des Anleinens von läufigen Hunden im öffentlich zugänglichen Raum (§ 11 Abs. 2 lit. a) | Fr. 60 |
 
-- e. Verschmutzung von Kulturland und Freizeitflächen durch Kot sowie unkorrektes Beseitigen von Kot in Siedlungs- und Landwirtschaftsgebieten, auf Strassen und Wegen (§ 13) Fr. 60
-
-| f. Nichteinschreiten bei Belästigung Dritter durch andauerndes Gebell oder Geheul (§ 14) | Fr. 60 |
+| e. Verschmutzung von Kulturland und Freizeitflächen durch Kot sowie unkorrektes Beseitigen von Kot in Siedlungs- und Landwirtschaftsgebieten, auf Strassen und Wegen (§ 13) | Fr. 60 |
 |---|---|
+| f. Nichteinschreiten bei Belästigung Dritter durch andauerndes Gebell oder Geheul (§ 14) | Fr. 60 |
 | g. Missachten der Meldepflichten gegenüber den Gemeinden (§ 21) | Fr. 100 |
 
 # 4a.[^6] Hundeverordnung vom 25. November 2009[^7]:
@@ -69,20 +68,20 @@ Folgende Übertretungen des kantonalen Rechts können mit Ordnungsbussen bestraf
 - a. Nichtbefolgen der Schliessungsvorschriften durch den Wirt (§ 8 Abs. 1) Fr. 80
 - b. Nichtbefolgen der Schliessungsvorschriften durch den Gast (§ 8 Abs. 2) Fr. 20
 
-# 9.–13.[^14] 14.[^15] Gemeindegesetz vom 6. Juni 1926[^16]:
+# 9. –13.[^14] <sup>14.23</sup> Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 20152:
 
-- a. Verletzung der persönlichen Meldepflicht (§§ 32 und 32 a in Verbindung mit § 34 Abs. 1) Fr. 100
-- b. Verletzung der Pflicht zur Führung der Gästekontrolle in Beherbergungsbetrieben (§ 35 Satz 2) Fr. 100
-- c. Verletzung der Pflicht, den Meldeschein zur Verfügung zu stellen (§ 35 Satz 3) Fr. 100
+Verletzung der persönlichen Meldepflicht (§ 3 Abs. 1 und 2 und § 4 in Verbindung mit § 10)
+
+Fr. 100
 
 ###### § 2
 
 Zur Erhebung von kantonalrechtlichen Ordnungsbussen werden neben der Polizei ermächtigt:
 
 - a. die Hilfspolizeiorgane der Gemeinden, die zur Erhebung von bundesrechtlichen Ordnungsbussen im Strassenverkehr ermächtigt sind;
-- b. [^17] die haupt- und nebenamtlichen Fischereiaufseher im Bereich des Fischereiwesens;
-- c. die kommunalen Polizeistundenkontrolleure für die Befolgung der Schliessungsvorschriften.
-- d. [^14][^18] die mit der Führung des Einwohnerregisters betrauten Personen, die der Gemeinderat bezeichnet, in den Fällen von § 1 Ziff. 14 lit. a.
+- b. [^15] die haupt- und nebenamtlichen Fischereiaufseher im Bereich des Fischereiwesens;
+- c. die kommunalen Polizeistundenkontrolleure für die Befolgung der Schliessungsvorschriften;
+- d. [^16] die mit der Führung des Einwohnerregisters betrauten Personen, die der Gemeindevorstand bezeichnet, in den Fällen von § 1 Ziff. 14.
 
 ###### § 3
 
@@ -91,8 +90,6 @@ Die zur Erhebung von kantonalrechtlichen Ordnungsbussen ermächtigten Personen h
 ###### § 4
 
 Diese Verordnung tritt am 1. Januar 1993 in Kraft.
-
-[^10]
 
 [^1]: OS 52, 245.
 [^2]: LS 331.
@@ -108,11 +105,12 @@ Diese Verordnung tritt am 1. Januar 1993 in Kraft.
 [^12]: Eingefügt durch RRB vom 23. Dezember 2009 (OS 65, 21; ABl 2010, 1). In Kraft seit 1. Mai 2010.
 [^13]: LS 935.12.
 [^14]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 131). In Kraft seit 1. August 2003.
-[^15]: Fassung gemäss RRB vom 23. Oktober 2013 (OS 69, 13; ABl 2013-11-01). In Kraft seit 1. März 2014.
-[^16]: LS 131.1.
-[^17]: Fassung gemäss RRB vom 8. Oktober 1997 (OS 54, 340). In Kraft seit 1. Januar 1998.
-[^18]: Eingefügt durch RRB vom 23. Oktober 2013 (OS 69,; ABl 2013-11-01). In Kraft seit 1. März 2014.
-[^19]: Obsolet.
-[^20]: Eingefügt durch RRB vom 17. Dezember 1997 (OS 54, 458). In Kraft seit 1. Januar 1998.
-[^21]: Aufgehoben durch RRB vom 5. Mai 1999 (OS 55, 233). In Kraft seit 1. Juli 1999.
-[^22]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 778; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^15]: Fassung gemäss RRB vom 8. Oktober 1997 (OS 54, 340). In Kraft seit 1. Januar 1998.
+[^16]: Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 413; ABl 2016-07-15). In Kraft seit 1. November 2016.
+[^17]: LS 142.1.
+[^18]: Obsolet.
+[^19]: Eingefügt durch RRB vom 17. Dezember 1997 (OS 54, 458). In Kraft seit 1. Januar 1998.
+[^20]: Aufgehoben durch RRB vom 5. Mai 1999 (OS 55, 233). In Kraft seit 1. Juli 1999.
+[^21]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 778; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^22]: Eingefügt durch RRB vom 23. Oktober 2013 (OS 69, 13; ABl 2013-11-01). In Kraft seit 1. März 2014.
+[^23]: Fassung gemäss RRB vom 23. Oktober 2013 (OS 69, 13; ABl 2013-11-01). In Kraft seit 1. März 2014.
