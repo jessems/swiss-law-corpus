@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.131"
 title: "Einführungsverordnung zur eidgenössischen Störfallverordnung"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/104839/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/104850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20078"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zur eidgenössischen Störfallverordnung (EV
 StFV)
-vom 22.09.1993 (Stand 01.07.2015)
+vom 22.09.1993 (Stand 01.11.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36, 42 und 48 des Bundesgesetzes vom 7. Oktober 1983
@@ -273,30 +273,36 @@ Genehmigungs- und Bewilligungsverfahren
 1
 Die zuständigen Behörden haben dafür zu sorgen, dass die Vorschriften der
 Störfallverordnung in den Genehmigungs- und Bewilligungsverfahren berücksichtigt werden.
-
-820.131
-
-6
-
 2
 
 Die Auflagen zur Störfallvorsorge müssen insbesondere in folgenden Verfahren festgelegt werden:
-a
-b
-c
-d
-e
-f
+a*
 
-im Plan- oder Anlagegenehmigungsverfahren gemäss Artikel 15 und 16
-des Gesetzes vom 4. November 1992 über die Arbeit, Betriebe und Anlagen1) (ABAG) für Industrie- und Gewerbebetriebe,
-im Bau- und Betriebsbewilligungsverfahren, wenn weder eine Plan- noch
-eine Anlagegenehmigung nach ABAG notwendig ist,
-im Baubewilligungsverfahren für Verkehrswege,
+…
+
+820.131
+b*
+c*
+d
+e*
+f*
+
+g*
+
+6
+
+…
+im Baubewilligungsverfahren,
 im Gewässerschutzbewilligungsverfahren,
-im Bewilligungsverfahren gemäss Artikel 17 der Verordnung vom 12. November 1986 über den Verkehr mit Sonderabfällen2),
-in den Bewilligungsverfahren gemäss Bundesgesetz vom 21. März 1969
-über den Verkehr mit Giften 3) und Verordnung vom 9. Juni 1986 über umweltgefährdende Stoffe4).
+im Bewilligungsverfahren gemäss Artikel 17 der Verordnung des Bundesrates vom 12. November 1986 über den Verkehr mit Sonderabfällen
+(VVS) 1),
+in den Bewilligungsverfahren gemäss dem Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen
+(Chemikaliengesetz, ChemG)2) und der Verordnung des Bundesrates vom
+18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten
+besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)3),
+im Plangenehmigungsverfahren gemäss Artikel 7 des Bundesgesetzes
+vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel
+(Arbeitsgesetz, ArG) 4), wenn keine Baubewilligung erforderlich ist.
 
 Art. 14
 Erhebung von Betriebsdaten
@@ -319,22 +325,21 @@ Gebühren
 1
 Die zuständigen Behörden erheben für die Beurteilung von Risikoermittlungen
 und Kurzberichten, die Erstellung von Einsatzplänen sowie für Betriebskontrollen und Laboruntersuchungen Gebühren.
-2
-
 1)
 2)
 3)
 4)
 
-…*
-BSG 832.01
-SR 814.014
-SR 814.80
-SR 814.013
+SR 814.610
+SR 813.1
+SR 814.81
+SR 822.11
 
 7
+2
 
 820.131
+…*
 
 3 Rechtspflege
 Art. 17
@@ -605,6 +610,12 @@ Beschluss
 24.06.2015
 24.06.2015
 24.06.2015
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
 
 820.131
 Inkrafttreten
@@ -624,6 +635,12 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
 
 Element
 Art. 6 Abs. 1
@@ -642,6 +659,12 @@ Art. 2 Abs. 4, c
 Art. 2 Abs. 4, d
 Art. 2 Abs. 5
 Art. 4
+Art. 13 Abs. 2, a
+Art. 13 Abs. 2, b
+Art. 13 Abs. 2, c
+Art. 13 Abs. 2, e
+Art. 13 Abs. 2, f
+Art. 13 Abs. 2, g
 
 Änderung
 geändert
@@ -660,6 +683,12 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 09-119
@@ -678,6 +707,12 @@ BAG-Fundstelle
 15-50
 15-50
 15-50
+16-057
+16-057
+16-057
+16-057
+16-057
+16-057
 
 820.131
 
@@ -921,6 +956,12 @@ Art. 9
 Art. 9 Abs. 1
 Art. 11
 Art. 11 Abs. 1
+Art. 13 Abs. 2, a
+Art. 13 Abs. 2, b
+Art. 13 Abs. 2, c
+Art. 13 Abs. 2, e
+Art. 13 Abs. 2, f
+Art. 13 Abs. 2, g
 Art. 16 Abs. 2
 
 820.131
@@ -940,6 +981,12 @@ Beschluss
 29.10.2008
 26.10.2005
 26.10.2005
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
 22.02.1995
 
 Inkrafttreten
@@ -958,6 +1005,12 @@ Inkrafttreten
 01.01.2009
 01.01.2006
 01.01.2006
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
 01.05.1995
 
 Änderung
@@ -977,6 +1030,12 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 BAG-Fundstelle
 03-88
@@ -994,4 +1053,10 @@ BAG-Fundstelle
 08-125
 05-129
 05-129
+16-057
+16-057
+16-057
+16-057
+16-057
+16-057
 95-24
