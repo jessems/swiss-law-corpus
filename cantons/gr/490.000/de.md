@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "490.000"
 title: "Gesetz über die Aktenführung und Archivierung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52728/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/52734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9907"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 490.000
 
 Gesetz über die Aktenführung und Archivierung (GAA)
-Vom 28. August 2015 (Stand 1. Januar 2016)
+Vom 28. August 2015 (Stand 1. November 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -132,6 +132,9 @@ Das Archivgut ist nach Ablauf der Schutzfrist im Rahmen der Benutzungsordnung
 voraussetzungslos und unentgeltlich zugänglich.
 2
 Für Leistungen, die über das Vorlegen des Archivguts hinausgehen, können Gebühren erhoben werden.
+3
+Archivgut, das bereits vor der Ablieferung an das Archiv öffentlich zugänglich war,
+bleibt weiterhin öffentlich. *
 Art. 10
 Schutzfristen
 1
@@ -206,18 +209,23 @@ von der weiteren Archivbenutzung ausgeschlossen werden.
 Änderungstabelle - Nach Beschluss
 Beschluss
 28.08.2015
+19.04.2016
 
 Inkrafttreten
 01.01.2016
+01.11.2016
 
 Element
 Erlass
+Art. 9 Abs. 3
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
 2015-053
+2016-019
 
 5
 
@@ -226,17 +234,22 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 9 Abs. 3
 
 6
 
 Beschluss
 28.08.2015
+19.04.2016
 
 Inkrafttreten
 01.01.2016
+01.11.2016
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
 2015-053
+2016-019
