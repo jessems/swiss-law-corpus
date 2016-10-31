@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2016-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161015-de-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 15. Oktober 2016)
+vom 26. Oktober 2011 (Stand am 1. November 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -50,11 +50,6 @@ Angabe der GEB in der Zollanmeldung
 
 Die anmeldepflichtige Person muss in der Zollanmeldung die Nummer der GEB des
 Importeurs, des Empfängers oder des Zwischenhändlers angeben.
-Art. 3
-
-Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
-
-1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
 
 AS 2011 5325
 1
@@ -69,9 +64,13 @@ SR 632.10
 1
 
 916.01
+Art. 3
 
 Landwirtschaftliche Produktion
 
+Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
+
+1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
 2 Als Zeitpunkt des Eingangs der Telefax- oder der Internet-Eingabe gilt der Auf-
 
 druck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der
@@ -1110,7 +1109,7 @@ in der TZV geregelt.
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 23. Okt. 2013 (AS 2013 3931), Anhang der V
 vom 2. April 2014 (AS 2014 979), Ziff. I der V des BLW vom 22. Sept. 2014
 (AS 2014 3051), Ziff. II der V vom 29. Okt. 2014 (AS 2014 4001) und Ziff. I der V des
-BLW vom 19. Jan. 2015, in Kraft seit 1. Febr. 2015 (AS 2015 323).
+BLW vom 17. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3575).
 
 17
 
@@ -7727,15 +7726,15 @@ Zollansatz je 100 kg brutto
 18.70
 18.70
 0.00
-1.80
-2.50
-5.10
-5.70
-5.10
+1.10
+1.50
+3.20
+5.40
+3.20
 0.00
 0.00
 0.00
-2.50
+1.50
 18.70
 18.70
 0.00
@@ -8015,44 +8014,44 @@ brutto
 
 4.70
 3.70
-8.00 *
-0.80 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-8.00 *
+8.00
+0.80
+7.00
+7.00
+0.70
+7.00
+7.00
+0.70
+8.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.60
-1.60
-1.40
-3.70
+1.40 *
+1.40 *
+1.20 *
+3.20 *
 42.00
 0.25
-14.00 *
+15.00 *
 16.00
 16.00
 0.20
 16.00
 3.00
-0.50
+0.40 *
 57.00
 16.00
-18.00
-19.00
-21.00
-20.00
-23.00
+16.00 *
+17.00 *
+19.00 *
+18.00 *
+21.00 *
 16.70
-25.30
-8.00 *
+24.55 *
+8.00
 
 Tarifnummer Zollansatz
 je 100 kg
@@ -8061,16 +8060,16 @@ brutto
 [1]
 
 4.70 0511.9110
-7.00 * 0709.9991
-0.80 * 0713.1091
-8.00 * 0713.3111
-7.00 * 0713.3212
-0.70 * 0713.3391
-7.00 * 0713.3511
-7.00 * 0713.3912
-0.70 * 0713.4091
-7.00 * 0713.6011
-8.00 * 0713.9022
+7.00 0709.9991
+0.80 0713.1091
+8.00 0713.3111
+7.00 0713.3212
+0.70 0713.3391
+7.00 0713.3511
+7.00 0713.3912
+0.70 0713.4091
+7.00 0713.6011
+8.00 0713.9022
 0.00 0714.3010
 0.00 0802.2110
 0.00 0802.3110
@@ -8083,7 +8082,7 @@ brutto
 16.00 1003.9059
 0.20 1004.9031
 43.00 1005.9021
-1.40 * 1006.1021
+1.50 * 1006.1021
 0.00 1006.3021
 0.00 1007.9031
 16.00 1008.1039
@@ -8091,56 +8090,56 @@ brutto
 0.10 1008.4031
 16.00 1008.5039
 16.00 1008.6049
-16.00 1008.9040
-25.00 * 1102.2020
-17.00 1102.9052
-21.00 1103.1320
+14.00 * 1008.9040
+25.35 * 1102.2020
+15.00 * 1102.9052
+19.00 * 1103.1320
 13.70 1103.1929
-21.00 1103.2022
+19.00 * 1103.2022
 20.35 1104.1912
-27.00 1104.2220
-29.70 * 1104.2912
+25.00 * 1104.2220
+30.40 * 1104.2912
 
 0.00
-14.00 *
-8.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-8.00 *
-0.80 *
-0.00
-0.00
-0.00
-0.00
-0.00
-16.00
-16.00
-16.00
+15.00 *
 8.00
+7.00
+0.70
+7.00
+7.00
+0.70
+7.00
+8.00
+0.80
+0.00
+0.00
+0.00
+0.00
+0.00
 16.00
 16.00
-3.50 *
+16.00
+7.00 *
+14.00 *
+16.00
+3.75 *
 16.00
 16.00
 16.00
 3.00
 0.00
 16.00
+14.00 *
 16.00
-16.00
-0.50
-16.00 *
+0.40 *
+17.00 *
 1.70
+20.00 *
+20.30
+18.00 *
 19.00 *
 20.30
-20.00
-21.00
-20.30
-20.00
+18.00 *
 
 Tarifnummer Zollansatz
 je 100 kg
@@ -8190,26 +8189,26 @@ brutto
 1104.2923
 
 3.70
-14.00 *
-8.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.80 *
-8.00 *
+15.00 *
+8.00
+0.70
+7.00
+7.00
+0.70
+7.00
+7.00
+0.80
+8.00
 0.00
 0.00
 0.00
 0.00
 3.70
-16.00
-16.00
-14.00
-0.50
-2.40
+14.00 *
+14.00 *
+12.00 *
+0.40 *
+2.10 *
 1.00
 16.00
 0.00
@@ -8217,21 +8216,21 @@ brutto
 7.00
 0.10
 16.00
-16.00
-0.50
+14.00 *
+0.40 *
 1.60
-21.00
+19.00 *
 19.00
-21.00
-27.00 *
+19.00 *
+27.50 *
 0.00
-23.00
-24.00
+21.00 *
+22.00 *
 16.70
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 19. Sept. 2016, in Kraft seit 1. Okt. 2016
-(AS 2016 3231).
+Fassung gemäss Ziff. I der V des BLW vom 17. Okt 2016, in Kraft seit 1. Nov. 2016
+(AS 2016 3577).
 
 57
 
@@ -8485,14 +8484,14 @@ brutto
 
 58
 
-25.30
+24.55 *
 2.70
-10.70 *
+10.70
 2.70
 0.00
 3.70
 24.35
-0.20 *
+0.20
 43.75
 0.10
 0.10
@@ -8540,7 +8539,7 @@ brutto
 0.00
 0.00
 
-24.00
+22.00 *
 0.00
 0.00
 3.70
@@ -8595,12 +8594,12 @@ brutto
 0.00
 0.00
 
-26.00
+24.00 *
 8.70
 9.70
 4.70
 1.70
-2.00 *
+2.00
 0.10
 0.10
 0.10
@@ -8840,8 +8839,8 @@ brutto
 0.00
 0.00
 0.00
-8.00 *
-161.45 *
+8.00
+161.35 *
 11.70
 0.00
 
@@ -8860,7 +8859,7 @@ brutto
 0.00
 2.70
 3.00
-10.05 *
+9.35 *
 17.70
 
 0.00
@@ -8877,8 +8876,8 @@ brutto
 0.00
 7.00
 0.00
-10.05 *
-10.05 *
+9.35 *
+9.35 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -9280,8 +9279,7 @@ Erzeugnis
 
 14
 
-Kartoffeln, inklusive Saatkartoffeln, sowie
-Kartoffelprodukte, davon:
+Kartoffeln, inklusive Saatkartoffeln, sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 Vorübergehende Erhöhung des Zollkontingents
 für Veredelungskartoffeln [2]
