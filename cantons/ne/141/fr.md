@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/62714/fr"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/62716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les droits politiques (LDP)
 
 Etat au
 er
-1 juin 2016
+1 novembre 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission
@@ -1067,20 +1067,20 @@ sièges entre les
 districts
 
 Art. 4447) La chancellerie d'Etat répartit les sièges du Grand Conseil entre les
-districts sur la base du recensement cantonal qui précède immédiatement
+districts sur la base de l'avant-dernier recensement cantonal qui précède
 l'élection, selon les règles suivantes:
-a) Le chiffre de la population de résidence du canton est divisé par 116. Le
+a) le chiffre de la population de résidence du canton est divisé par 116. Le
 nombre entier immédiatement supérieur au résultat obtenu constitue le
 premier quotient. Chaque district reçoit autant de sièges que le chiffre de sa
 population de résidence contient de fois ce premier quotient. Chaque district
 dont le chiffre de la population est inférieur à 8 fois ce premier quotient,
 obtient 8 sièges et ne participe plus à la répartition des sièges restants;
-b) Si tous les sièges ne sont pas répartis, le chiffre de la population de
+b) si tous les sièges ne sont pas répartis, le chiffre de la population de
 résidence de chaque district est divisé par le nombre plus un des sièges
 qu'il a déjà obtenus. Un siège est attribué au district qui a obtenu le plus fort
 quotient. L'opération est répétée tant qu'il reste des sièges à répartir. En cas
-d'égalité de quotient pour le dernier siège, le sort décide.
-c) Si le nombre de sièges répartis dépasse 115, le chiffre de la population de
+d'égalité de quotient pour le dernier siège, le sort décide;
+c) si le nombre de sièges répartis dépasse 115, le chiffre de la population de
 résidence de chaque district est divisé par le nombre moins un des sièges
 qu'il a déjà obtenus. Un siège est retiré à celui des districts possédant plus
 de huit députés qui a obtenu le plus faible quotient. L'opération est répétée
@@ -1110,11 +1110,12 @@ Chaque liste doit contenir la signature manuscrite d'au moins trois électrices
 ou électeurs domiciliés dans le district. La personne dont le nom figure en tête
 des signataires de la liste est considérée comme mandataire et la deuxième
 comme suppléante.
-
 46)
 
 Teneur selon L du 23 janvier 2001 (FO 2001 N° 9)
-Teneur selon L du 23 janvier 2001 (FO 2001 N° 9) et L du 30 mai 2006 (FO 2006 N° 42)
+Teneur selon L du 23 janvier 2001 (FO 2001 N° 9), L du 30 mai 2006 (FO 2006 N° 42) et L
+er
+du 30 août 2016 (FO 2016 N° 37) avec effet au 1 novembre 2016
 48)
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du
 er
