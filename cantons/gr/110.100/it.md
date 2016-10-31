@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50699/it"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50700/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Costituzione del Cantone dei Grigioni
-del 14 settembre 2003 (stato 1 gennaio 2016)
+del 14 settembre 2003 (stato 1 novembre 2016)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -891,17 +891,21 @@ Acque
 Il Cantone esercita la vigilanza sulle acque pubblice e private. Disciplina lo sfrutta mento delle acque nonché della forza idrica.
 2
 La sovranità sulle acque pubbliche spetta ai comuni.
+Art. 83a *
+Partecipazioni in centrali a carbone
+1
+Il Cantone non partecipa in società che effettuano investimenti in centrali a carbone. Nei limiti delle proprie possibilità giuridiche e politiche, il Cantone provvede affinché le società con partecipazione del Cantone rinuncino a investimenti in centrali
+a carbone.
 
+18
+
+110.100
 6.4. ECONOMIA
 Art. 84
 Politica economica
 1
 Il Cantone e i comuni creano condizioni quadro favorevoli ad un'economia effi ciente e sostenibile. Promuovono attivamente l'economia.
-18
-
-110.100
 2
-
 Promuovono gli sforzi dell'economia in vista della creazione e del mantenimento di
 posti di lavoro.
 3
@@ -947,14 +951,14 @@ Art. 87
 Salute
 1
 Il Cantone disciplina la sanità pubblica.
-2
-Il Cantone e i comuni provvedono ad un'adeguata, economica e sufficiente assistenza e cure mediche.
-3
-Promuovono e sostengono la prevenzione sanitaria e delle tossicodipendenze.
-
 19
 
 110.100
+2
+
+Il Cantone e i comuni provvedono ad un'adeguata, economica e sufficiente assistenza e cure mediche.
+3
+Promuovono e sostengono la prevenzione sanitaria e delle tossicodipendenze.
 Art. 88
 Famiglia
 1
@@ -992,17 +996,16 @@ Il Cantone sostiene e promuove la collaborazione transfrontaliera.
 2
 Sostiene l'aiuto umanitario a favore di persone e popolazioni bisognose.
 
+20
+
+110.100
 7. Ordinamento finanziario
 Art. 93
 Principi
 1
 Le risorse pubbliche devono essere impiegate in modo parsimonioso, economico
 ed efficace.
-20
-
-110.100
 2
-
 A media scadenza deve essere garantita una gestione finanziaria equilibrata tenendo conto dello sviluppo economico.
 3
 Ogni uscita presuppone una base legale, un decreto di concessione del credito e
@@ -1041,6 +1044,9 @@ Vigilanza sulle finanze
 Il Gran Consiglio esercita la vigilanza sulle finanze. In questo suo compito viene
 coadiuvato da un organo di controllo indipendente.
 
+21
+
+110.100
 8. Stato e Chiese
 Art. 98
 Chiese riconosciute dallo Stato e comuni parrocchiali
@@ -1049,14 +1055,8 @@ La Chiesa evangelica-riformata e la Chiesa cattolica-romana sono corporazioni ri
 2
 La Chiesa evangelica-riformata di Stato e i loro comuni parrocchiali nonché la
 Chiesa cattolica di Stato sono corporazioni di diritto pubblico.
-
-21
-
-110.100
 3
-
 La legge può conferire lo statuto di diritto pubblico ad altre comunità religiose.
-
 Art. 99
 Autonomia
 1
@@ -1266,6 +1266,7 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+14.06.2015
 
 26
 
@@ -1315,6 +1316,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2016
 
 Elemento
 atto normativo
@@ -1362,6 +1364,7 @@ Art. 76 cpv. 2
 Art. 108 cpv. 2
 Art. 108 cpv. 3
 Art. 108 cpv. 4
+Art. 83a
 
 Cambiamento
 prima versione
@@ -1409,6 +1412,7 @@ modifica
 introduzione
 introduzione
 introduzione
+introduzione
 
 Rimando AGS
 2015-001
@@ -1444,6 +1448,7 @@ Rimando AGS
 2015-001
 2015-001
 2015-001
+2016-023
 
 110.100
 
@@ -1489,6 +1494,7 @@ Art. 71 cpv. 3
 Art. 74 cpv. 1
 Art. 74 cpv. 2
 Art. 76 cpv. 2
+Art. 83a
 Art. 84 cpv. 4
 Art. 108 cpv. 1
 Art. 108 cpv. 2
@@ -1536,6 +1542,7 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+14.06.2015
 29.01.2012
 23.09.2012
 13.01.2015
@@ -1583,6 +1590,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2016
 29.01.2012
 01.03.2014
 01.01.2016
@@ -1635,6 +1643,7 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
 
 Rimando AGS
 2015-001
@@ -1667,6 +1676,7 @@ Rimando AGS
 2015-001
 2015-001
 2015-001
+2016-023
 2015-001
 2015-001
 2015-001
