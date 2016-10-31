@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50248/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Gesetz über den Grossen Rat (Grossratsgesetz; GRG)
-Vom 8. Dezember 2005 (Stand 1. Januar 2016)
+Vom 8. Dezember 2005 (Stand 1. November 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 27 Abs. 5, 28 Abs. 3, 31, 32 Abs. 3 und 49 Abs. 2 der Kantonsverfassung2),
@@ -147,7 +147,8 @@ Die Änderungen werden zu Beginn jedes Amtsjahres durch das Ratssekretariat erho
 Art. 12
 Amtsgeheimnis
 1
-Die Mitglieder des Grossen Rates sind in amtlichen Angelegenheiten, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim sind, zur Verschwiegenheit verpflichtet.
+Die Mitglieder des Grossen Rates sind in amtlichen Angelegenheiten zur Verschwiegenheit verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffent liches oder privates Interesse gemäss Öffentlichkeitsgesetz besteht oder wenn eine
+besondere gesetzliche Bestimmung dies vorsieht. *
 
 2. Organisation
 2.1. PRÄSIDIUM
@@ -818,6 +819,7 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+19.04.2016
 
 18
 
@@ -855,6 +857,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2016
 
 Element
 Erlass
@@ -890,6 +893,7 @@ Art. 2 Abs. 1, c)
 Art. 3 Abs. 1
 Art. 4 Abs. 1
 Anhang 1
+Art. 12 Abs. 1
 
 Änderung
 Erstfassung
@@ -925,6 +929,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 2006, 4571
@@ -942,6 +947,7 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
+2016-019
 
 170.100
 
@@ -963,6 +969,7 @@ Art. 7
 Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 12 Abs. 1
 Art. 18 Abs. 4
 Art. 24
 Art. 29 Abs. 4
@@ -998,6 +1005,7 @@ Beschluss
 18.04.2012
 18.04.2012
 18.04.2012
+19.04.2016
 18.04.2012
 30.08.2007
 31.08.2006
@@ -1033,6 +1041,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.11.2016
 01.08.2012
 01.01.2008
 01.01.2008
@@ -1069,6 +1078,7 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1098,6 +1108,7 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
+2016-019
 2006, 4571
 2006, 3309
 2006, 3309
