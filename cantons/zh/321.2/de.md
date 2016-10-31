@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/124282/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/124284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Abs. 1)
 Unterlassen des Anleinens von läufigen Hunden im
 öffentlich zugänglichen Raum (§ 11 Abs. 2 lit. a)
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 Fr. 60
 
@@ -154,37 +154,27 @@ Fr. 20
 
 9.–13.15
 
-14.22 Gemeindegesetz vom 6. Juni 19262:
-a.
-b.
-c.
+14.23 Gesetz über das Meldewesen und die Einwohnerregister
+vom 11. Mai 20152:
+Verletzung der persönlichen Meldepflicht (§ 3 Abs. 1 und
+2 und § 4 in Verbindung mit § 10)
 
-Verletzung der persönlichen Meldepflicht (§§ 32 und
-32 a in Verbindung mit § 34 Abs. 1)
-Verletzung der Pflicht zur Führung der Gästekontrolle in Beherbergungsbetrieben (§ 35 Satz 2)
-Verletzung der Pflicht, den Meldeschein zur Verfügung zu stellen (§ 35 Satz 3)
-
-Fr. 100
-Fr. 100
 Fr. 100
 
 § 2. Zur Erhebung von kantonalrechtlichen Ordnungsbussen werden neben der Polizei ermächtigt:
-a.
-die Hilfspolizeiorgane der Gemeinden, die zur Erhebung von
+a. die Hilfspolizeiorgane der Gemeinden, die zur Erhebung von
 bundesrechtlichen Ordnungsbussen im Strassenverkehr ermächtigt sind;
-b.11
-die haupt- und nebenamtlichen Fischereiaufseher im Bereich
-des Fischereiwesens;
-c.
-die kommunalen Polizeistundenkontrolleure für die Befolgung
-der Schliessungsvorschriften.
-d.15, 21 die mit der Führung des Einwohnerregisters betrauten Personen, die der Gemeinderat bezeichnet, in den Fällen von § 1
-Ziff. 14 lit. a.
+b.11 die haupt- und nebenamtlichen Fischereiaufseher im Bereich des
+Fischereiwesens;
+c. die kommunalen Polizeistundenkontrolleure für die Befolgung
+der Schliessungsvorschriften;
+d.23 die mit der Führung des Einwohnerregisters betrauten Personen, die der Gemeindevorstand bezeichnet, in den Fällen von § 1
+Ziff. 14.
 § 3. Die zur Erhebung von kantonalrechtlichen Ordnungsbussen
 ermächtigten Personen haben sich mit einem amtlichen Ausweis zu
 legitimieren.
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 3
 
@@ -197,7 +187,7 @@ Verordnung über das kantonalrechtliche Ordnungsbussenverfahren
 1
 
 OS 52, 245.
-LS 131.1.
+LS 142.1.
 3 Obsolet.
 4 LS 331.
 5 LS 554.5.
@@ -230,6 +220,8 @@ In Kraft seit 1. Januar 2011.
 Kraft seit 1. März 2014.
 22 Fassung gemäss RRB vom 23. Oktober 2013 (OS 69, 13; ABl 2013-11-01). In
 Kraft seit 1. März 2014.
+23 Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 413; ABl 2016-07-15). In
+Kraft seit 1. November 2016.
 2
 
 4
