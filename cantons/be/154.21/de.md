@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/125091/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/125104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.09.2016)
+vom 22.02.1995 (Stand 01.11.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2435,6 +2435,7 @@ Beschluss
 11.11.2015
 10.02.2016
 22.06.2016
+31.08.2016
 
 154.21
 Inkrafttreten
@@ -2453,8 +2454,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2466,6 +2467,7 @@ Inkrafttreten
 01.01.2016
 01.04.2016
 01.09.2016
+01.11.2016
 
 Element
 Anhang 02C
@@ -2496,8 +2498,10 @@ Anhang 03
 Anhang 08
 Anhang 05B
 Anhang 02E
+Anhang 02E
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2556,6 +2560,7 @@ BAG-Fundstelle
 15-95
 16-016
 16-044
+16-057
 
 154.21
 
@@ -3327,6 +3332,7 @@ Anhang 02E
 Anhang 02E
 Anhang 02E
 Anhang 02E
+Anhang 02E
 Anhang 02F
 Anhang 02F
 Anhang 02F
@@ -3351,7 +3357,6 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
-Anhang 04A
 
 30
 Beschluss
@@ -3375,6 +3380,7 @@ Beschluss
 21.10.2015
 21.10.2015
 22.06.2016
+31.08.2016
 26.11.1997
 21.10.1998
 25.10.2000
@@ -3399,7 +3405,6 @@ Beschluss
 15.12.2010
 09.11.2011
 04.11.2015
-25.10.1995
 
 Inkrafttreten
 01.01.2014
@@ -3422,6 +3427,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.09.2016
+01.11.2016
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3446,7 +3452,6 @@ Inkrafttreten
 01.03.2011
 01.01.2012
 01.01.2016
-01.01.1996
 
 Änderung
 Inhalt geändert
@@ -3516,6 +3521,7 @@ BAG-Fundstelle
 15-81
 15-82
 16-044
+16-057
 98-2
 98-75
 00-114
@@ -3540,7 +3546,6 @@ BAG-Fundstelle
 11-5
 11-134
 15-91
-95-102
 
 31
 Element
@@ -3554,6 +3559,7 @@ Anhang 04A
 Anhang 04A
 Anhang 04A
 Anhang 04A
+Anhang 04A
 Anhang 04B
 Anhang 04B
 Anhang 04B
@@ -3576,7 +3582,6 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -3592,6 +3597,7 @@ Anhang 05B
 
 154.21
 Beschluss
+25.10.1995
 20.10.1999
 25.10.2000
 18.09.2002
@@ -3636,9 +3642,9 @@ Beschluss
 25.10.2006
 20.08.2008
 12.08.2009
-11.01.2012
 
 Inkrafttreten
+01.01.1996
 01.01.2000
 01.01.2001
 22.08.2002
@@ -3683,7 +3689,6 @@ Inkrafttreten
 01.11.2006
 01.11.2008
 01.11.2009
-01.04.2012
 
 Änderung
 Inhalt geändert
@@ -3733,6 +3738,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+95-102
 99-90
 00-110
 02-58
@@ -3777,13 +3783,13 @@ BAG-Fundstelle
 06-114
 08-94
 09-91
-12-15
 
 154.21
 Element
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3815,7 +3821,6 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -3829,6 +3834,7 @@ Anhang 08
 
 32
 Beschluss
+11.01.2012
 19.02.2014
 03.12.2014
 10.02.2016
@@ -3873,9 +3879,9 @@ Beschluss
 24.08.2005
 26.10.2005
 16.08.2006
-20.06.2007
 
 Inkrafttreten
+01.04.2012
 01.05.2014
 01.02.2015
 01.04.2016
@@ -3920,9 +3926,9 @@ Inkrafttreten
 01.11.2005
 01.01.2006
 01.11.2006
-01.09.2007
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3967,9 +3973,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+12-15
 14-29
 15-4
 16-016
@@ -4014,10 +4020,10 @@ BAG-Fundstelle
 05-104
 05-129
 06-91
-07-75
 
 33
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4049,6 +4055,7 @@ Anhang 10
 
 154.21
 Beschluss
+20.06.2007
 29.10.2008
 29.10.2008
 14.10.2009
@@ -4079,6 +4086,7 @@ Beschluss
 24.10.2012
 
 Inkrafttreten
+01.09.2007
 01.01.2009
 01.01.2009
 01.01.2010
@@ -4126,6 +4134,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4139,6 +4148,7 @@ Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+07-75
 08-124
 08-125
 09-118
@@ -5326,7 +5336,7 @@ gebührenfrei
 154.21-A2E
 
 Anhang 2E: Gebührentarif des Amtes für Berner Wirtschaft (beco)
-(Stand 01.09.2016)
+(Stand 01.11.2016)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -5358,13 +5368,13 @@ Taxpunkte
 3.4
 3.5
 3.5.1
+3.5.2
 
-Anlage- und Plangenehmigungen
-Anlage- und Plangenehmigungen
+Arbeitsgesetz
+Plangenehmigungen
 Der von der Eidg. Koordinationskommission für Arbeitssicherheit (EKAS) geleistete
 Beitrag wird an die Gebühren angerechnet.
-Stellungnahmen und Mitberichte zuhanden eidgenössischer, kantonaler oder
-kommunaler Stellen sowie privater Gesuchstellerinnen und Gesuchsteller
+Fachberichte, Stellungnahme und Expertisen
 Betriebsbewilligung
 Arbeitszeitbewilligungen
 Arbeitszeitbewilligungen
@@ -5395,6 +5405,7 @@ Aufnahme der Erwerbstätigkeit in der Schweiz
 Familiennachzug (pro Person)
 Sanktionen
 Androhen der Bewilligungssperre
+Bewilligungssperre
 
 nach Zeitaufwand
 nach Zeitaufwand
@@ -5418,9 +5429,9 @@ gebührenfrei
 200
 100
 nach Zeitaufwand
+nach Zeitaufwand
 
 2
-3.5.2
 3.5.3
 3.5.4
 3.5.5
@@ -5458,9 +5469,9 @@ nach Zeitaufwand
 8.3
 8.3.1
 8.3.2
+8.4
 
 154.21-A2E
-Bewilligungssperre
 Wegweisungsverfügung
 Wegweisungsverfügung mit vorgängiger persönlicher Stellungnahme
 Aufhebungsverfügung nach ergangener Wegweisungsverfügung
@@ -5501,9 +5512,9 @@ Bis 100 kg
 Wägungen auf öffentlichen Wiegegeräten (Brückenwaagen)
 Je Wägung
 Wägung von Vieh, je Stück
+Auslagen-Ansätze gemäss eidgenössischem Eichrecht
 
 Taxpunkte
-nach Zeitaufwand
 100
 200
 200
@@ -5537,11 +5548,6 @@ nach Zeitaufwand
 15
 
 3
-
-154.21-A2E
-Taxpunkte
-
-8.4
 8.4.1
 8.4.2
 8.4.3
@@ -5562,7 +5568,7 @@ Taxpunkte
 10.
 10.1
 
-Auslagen-Ansätze gemäss eidgenössischem Eichrecht
+154.21-A2E
 Fahrzeugentschädigung je km
 Fahrzeugentschädigung mit Anhänger je km
 Transport von Geräten
@@ -5584,6 +5590,7 @@ Wirtschaftsdaten
 Zusammenstellen und Auswerten von Daten, sofern der Zeitaufwand grösser ist
 als eine Stunde; je Auswertung
 
+Taxpunkte
 0.8
 1
 40
