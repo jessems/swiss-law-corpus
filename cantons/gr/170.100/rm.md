@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50248/rm"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50250/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Lescha davart il cussegl grond (LCG)
-dals 08-12-2005 (versiun dals 01-01-2016)
+dals 08-12-2005 (versiun dals 01-11-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 27 al. 5, 28 al. 3, 31, 32 al. 3 e 49 al. 2 da la constituziun
@@ -183,9 +183,10 @@ commembers dal cussegl grond è public.
 Art. 12
 Secret d'uffizi
 1
-Las commembras ed ils commembers dal cussegl grond èn obligads a discreziun en
-fatschentas uffizialas, las qualas èn secretas tenor lur natira u tenor prescripziuns
-spezialas.
+Las commembras ed ils commembers dal cussegl grond èn obligads a la discreziun
+en fatschentas uffizialas, uschenavant ch'igl exista in interess public u privat
+predominant da tegnair secret las fatschentas tenor la lescha da transparenza u
+sch'ina disposiziun legala speziala prevesa quai. *
 
 2. Organisaziun
 2.1. PRESIDI
@@ -965,6 +966,7 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+19-04-2016
 
 Entrada en vigur
 01-08-2006
@@ -1000,6 +1002,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-11-2016
 
 Element
 relasch
@@ -1035,6 +1038,7 @@ Art. 2 al. 1, c)
 Art. 3 al. 1
 Art. 4 al. 1
 Agiunta 1
+Art. 12 al. 1
 
 Modificaziun
 emprima versiun
@@ -1070,6 +1074,7 @@ midada
 midada
 midada
 integraziun
+midada
 
 Publicaziun en la CUL
 2006, 4571
@@ -1087,6 +1092,7 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2016-019
 
 19
 
@@ -1110,6 +1116,7 @@ Art. 7
 Art. 10 al. 1
 Art. 10 al. 2
 Art. 10 al. 3
+Art. 12 al. 1
 Art. 18 al. 4
 Art. 24
 Art. 29 al. 4
@@ -1147,6 +1154,7 @@ Conclus
 18-04-2012
 18-04-2012
 18-04-2012
+19-04-2016
 18-04-2012
 30-08-2007
 31-08-2006
@@ -1182,6 +1190,7 @@ Entrada en vigur
 01-08-2012
 01-08-2012
 01-08-2012
+01-11-2016
 01-08-2012
 01-01-2008
 01-01-2008
@@ -1218,6 +1227,7 @@ midada
 midada
 aboliziun
 midada
+midada
 aboliziun
 midada
 integraziun
@@ -1247,6 +1257,7 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2016-019
 2006, 4571
 2006, 3309
 2006, 3309
