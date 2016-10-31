@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/119163/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/119168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Straf- und Massnahmenvollzug (SMVV)
-vom 05.05.2004 (Stand 01.08.2016)
+vom 05.05.2004 (Stand 01.11.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 91 des Gesetzes vom 25. Juni 2003 über den Straf- und
@@ -111,13 +111,17 @@ Art. 11 *
 Art. 11a *
 1
 Die Abteilung Straf- und Massnahmenvollzug (ASMV) des AJV mit ihren
-Dienststellen übt unter Vorbehalt von Absatz 2 alle Aufgaben und Befugnisse
-als Einweisungs- und Vollzugsbehörde aus. *
+Dienststellen übt unter Vorbehalt der Absätze 2 und 3 alle Aufgaben und Befugnisse als Einweisungs- und Vollzugsbehörde aus. *
 2
 
 Die Abteilung Bewährungshilfe und alternativer Strafvollzug (ABaS) des AJV
 mit ihren Dienststellen übt alle Aufgaben und Befugnisse als Vollzugsbehörde
 beim Vollzug von gemeinnütziger Arbeit aus. *
+3
+
+Der Migrationsdienst (MIDI) des Amts für Migration und Personenstand (MIP)
+vollzieht die strafrechtliche Landesverweisung nach den Artikeln 66a ff. des
+Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937 (StGB) 1) und erlässt die damit zusammenhängenden Anordnungen. *
 
 3 Vollzugseinrichtungen
 3.1 Allgemein
@@ -134,6 +138,15 @@ Art. 13
 Offene Vollzugseinrichtungen *
 1
 Die offenen Vollzugseinrichtungen verfügen über geringere Sicherheitsvorkehrungen. *
+
+1)
+
+SR 311.0
+
+341.11
+
+4
+
 Art. 14
 Trennungsvorschriften
 1
@@ -145,11 +158,6 @@ werden getrennt voneinander, wenn möglich in verschiedenen Abteilungen untergeb
 
 In die Vollzugseinrichtungen Thorberg und Witzwil sowie ins Massnahmezentrum St. Johannsen werden ausschliesslich Männer, in die Vollzugseinrichtung
 Hindelbank ausschliesslich Frauen zum Vollzug von Freiheitsstrafen und Massnahmen eingewiesen. *
-
-341.11
-
-4
-
 Art. 15
 Hausordnung
 1
@@ -178,14 +186,18 @@ Strafen in der Form der Halbgefangenschaft.
 2. * Anstalten Witzwil:
 a * Strafvollzug in offenen und geschlossenen Abteilungen,
 b * Strafen mit richterlich angeordneter ambulanter Behandlung gemäss
-Artikel 63 Absatz 1 des Schweizerischen Strafgesetzbuchs vom 21.
-Dezember 1937 (StGB1)),
+Artikel 63 Absatz 1 StGB,
 c * Vollzug von Arbeitsexternat und von Wohnexternat.
 3. Anstalten Thorberg:
 a
 Strafvollzug in geschlossenen oder speziell gesicherten Abteilungen,
 b * Strafen mit richterlich angeordneter ambulanter Behandlung gemäss
 Artikel 63 Absatz 1 StGB.
+
+5
+
+341.11
+
 4. * Massnahmezentrum St. Johannsen:
 a * Strafen mit richterlich angeordneter ambulanter Behandlung gemäss
 Artikel 63 Absatz 1 StGB in offenen Abteilungen und im Rahmen der
@@ -194,21 +206,9 @@ b * Vollzug von Arbeitsexternat und von Wohnexternat.
 5. * Anstalten Hindelbank:
 a * Strafvollzug in offenen und geschlossenen Abteilungen sowie in
 speziell gesicherten Abteilungen,
-
-1)
-
-SR 311.0
-
-5
-
-341.11
-b*
-c*
-
-Strafen mit richterlich angeordneter ambulanter Behandlung gemäss
+b * Strafen mit richterlich angeordneter ambulanter Behandlung gemäss
 Artikel 63 Absatz 1 StGB,
-Vollzug von Arbeitsexternat und von Wohnexternat.
-
+c * Vollzug von Arbeitsexternat und von Wohnexternat.
 Art. 17 *
 Massnahmenvollzug
 1
@@ -248,16 +248,16 @@ Massnahmenzentrum für junge Erwachsene „Arxhof" (Kanton BL).
 
 Bei weiblichen jungen Erwachsenen kann der Vollzug von Massnahmen für
 junge Erwachsene gemäss Artikel 61 StGB in den Anstalten Hindelbank durchgeführt werden.
-Art. 19
-
-Administrative Freiheitsentziehung und fürsorgerische Unterbringung *
-1
-Unter Berücksichtigung der Trennungsvorschriften kann die Freiheitsentziehung im besonderen Regime der Durchsetzungs-, Vorbereitungs- und Ausschaffungshaft in bernischen Vollzugseinrichtungen durchgeführt werden. *
 
 341.11
 
 6
 
+Art. 19
+
+Administrative Freiheitsentziehung und fürsorgerische Unterbringung *
+1
+Unter Berücksichtigung der Trennungsvorschriften kann die Freiheitsentziehung im besonderen Regime der Durchsetzungs-, Vorbereitungs- und Ausschaffungshaft in bernischen Vollzugseinrichtungen durchgeführt werden. *
 2
 
 In Ausnahmefällen und unter Beachtung der Trennungsvorschriften können
@@ -296,11 +296,19 @@ c
 d*
 e*
 
+1)
+
 im Straf- bzw. Massnahmenvollzug,
 in Untersuchungs-, Sicherheits- oder Auslieferungshaft,
 in Polizeihaft,
 in Durchsetzungs-, Vorbereitungs- oder Ausschaffungshaft,
 in der fürsorgerischen Unterbringung.
+
+SR 210
+
+7
+
+341.11
 
 Art. 24
 Aufenthalt
@@ -310,14 +318,6 @@ Die Eingewiesenen werden in der Bewachungsstation somatisch und psychiatrisch ve
 
 Der Aufenthalt in der Bewachungsstation wird in der Regel an die Strafe oder
 an die Massnahme angerechnet.
-1)
-
-SR 210
-
-7
-
-341.11
-
 Art. 25
 Zuständigkeit
 1
@@ -361,16 +361,17 @@ Datensammlung
 1
 Im SMVReg werden Daten über Personen geführt, die
 a
-b
 
 durch die bernischen Justizbehörden zu unbedingter oder teilbedingter
 gemeinnütziger Arbeit, einer unbedingten oder teilbedingten Freiheitsstrafe oder zu einer strafrechtlichen Massnahme verurteilt worden sind oder
-zu unbedingter oder teilbedingter gemeinnütziger Arbeit, einer unbedingten oder teilbedingten Freiheitsstrafe oder zu einer strafrechtlichen Massnahme verurteilt worden sind, die durch den Kanton Bern zu vollziehen
-ist.
 
 341.11
+b
 
 8
+
+zu unbedingter oder teilbedingter gemeinnütziger Arbeit, einer unbedingten oder teilbedingten Freiheitsstrafe oder zu einer strafrechtlichen Massnahme verurteilt worden sind, die durch den Kanton Bern zu vollziehen
+ist.
 
 Art. 34
 Personendaten
@@ -426,15 +427,15 @@ Arbeit benötigen. *
 
 Das AJV erteilt den inner- und ausserkantonalen Strafverfolgungs- und Justizbehörden Auskunft über die Registerdaten, soweit die anfragende Stelle ein
 begründetes Interesse nachweisen kann. *
-Art. 37
-Verantwortung
-1
-Jede zugriffsberechtigte Behörde sorgt für die Einhaltung des Datenschutzes.
 
 9
 
 341.11
 
+Art. 37
+Verantwortung
+1
+Jede zugriffsberechtigte Behörde sorgt für die Einhaltung des Datenschutzes.
 2
 
 Das AJV sorgt im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes vom
@@ -1789,8 +1790,8 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2021,8 +2022,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 Titel geändert
@@ -2495,8 +2496,8 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2832,6 +2833,9 @@ Beschluss
 08.06.2016
 08.06.2016
 08.06.2016
+14.09.2016
+14.09.2016
+14.09.2016
 
 38
 Inkrafttreten
@@ -2845,6 +2849,9 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.11.2016
+01.11.2016
+01.11.2016
 
 Element
 Art. 135 Abs. 1
@@ -2857,6 +2864,10 @@ Art. 143 Abs. 2
 Art. 147 Abs. 1
 Art. 149 Abs. 1
 Art. 149a Abs. 5
+Art. 11a Abs. 1
+Art. 11a Abs. 3
+Art. 16 Abs. 1, 2.,
+b
 
 Änderung
 geändert
@@ -2868,6 +2879,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -2881,6 +2895,9 @@ BAG-Fundstelle
 16-042
 16-042
 16-042
+16-060
+16-060
+16-060
 
 39
 
@@ -2919,7 +2936,9 @@ Art. 11 Abs. 1
 Titel 2a
 Art. 11a
 Art. 11a Abs. 1
+Art. 11a Abs. 1
 Art. 11a Abs. 2
+Art. 11a Abs. 3
 Art. 12
 Art. 12 Abs. 1
 Art. 12 Abs. 2
@@ -2928,7 +2947,6 @@ Art. 13 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 15 Abs. 1
-Art. 16 Abs. 1, 2.
 
 Beschluss
 05.05.2004
@@ -2962,7 +2980,9 @@ Beschluss
 14.10.2009
 14.10.2009
 08.06.2016
+14.09.2016
 08.06.2016
+14.09.2016
 13.12.2006
 13.12.2006
 13.12.2006
@@ -2971,7 +2991,6 @@ Beschluss
 14.10.2009
 14.10.2009
 13.12.2006
-14.10.2009
 
 Inkrafttreten
 01.07.2004
@@ -3005,7 +3024,9 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.08.2016
+01.11.2016
 01.08.2016
+01.11.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -3014,7 +3035,6 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2007
-01.01.2010
 
 Änderung
 Erstfassung
@@ -3027,8 +3047,8 @@ geändert
 aufgehoben
 Titel geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -3049,11 +3069,12 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 Titel geändert
 geändert
 geändert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -3091,7 +3112,9 @@ BAG-Fundstelle
 09-124
 09-124
 16-042
+16-060
 16-042
+16-060
 07-19
 07-19
 07-19
@@ -3100,12 +3123,14 @@ BAG-Fundstelle
 09-124
 09-124
 07-19
-09-124
 
 341.11
 Element
+Art. 16 Abs. 1, 2.
 Art. 16 Abs. 1, 2.,
 a
+Art. 16 Abs. 1, 2.,
+b
 Art. 16 Abs. 1, 2.,
 b
 Art. 16 Abs. 1, 2.,
@@ -3147,21 +3172,22 @@ Art. 27
 Art. 28
 Art. 29
 Art. 30
-Art. 31 Abs. 1
-Art. 32 Abs. 1
-Art. 33
 
 40
 Beschluss
+14.10.2009
 13.12.2006
 
 Inkrafttreten
+01.01.2010
 01.01.2007
 
 Änderung
 geändert
+geändert
 
 BAG-Fundstelle
+09-124
 07-19
 
 13.12.2006
@@ -3171,6 +3197,14 @@ BAG-Fundstelle
 geändert
 
 07-19
+
+14.09.2016
+
+01.11.2016
+
+geändert
+
+16-060
 
 13.12.2006
 
@@ -3271,9 +3305,6 @@ geändert
 04.11.2015
 04.11.2015
 04.11.2015
-08.06.2016
-13.12.2006
-13.12.2006
 
 01.01.2007
 01.01.2007
@@ -3294,9 +3325,6 @@ geändert
 01.01.2016
 01.01.2016
 01.01.2016
-01.08.2016
-01.01.2007
-01.01.2007
 
 Titel geändert
 geändert
@@ -3317,9 +3345,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
 
 07-19
 07-19
@@ -3340,12 +3365,12 @@ geändert
 15-92
 15-92
 15-92
-16-042
-07-19
-07-19
 
 41
 Element
+Art. 31 Abs. 1
+Art. 32 Abs. 1
+Art. 33
 Art. 34 Abs. 1, m
 Art. 34 Abs. 1, n
 Art. 34 Abs. 1, o
@@ -3388,12 +3413,12 @@ Art. 80
 Art. 80 Abs. 1
 Art. 80 Abs. 2
 Art. 81
-Art. 82
-Art. 83
-Art. 83 Abs. 1
 
 341.11
 Beschluss
+08.06.2016
+13.12.2006
+13.12.2006
 24.10.2012
 13.12.2006
 13.12.2006
@@ -3436,11 +3461,11 @@ Beschluss
 14.10.2009
 14.10.2009
 13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
 
 Inkrafttreten
+01.08.2016
+01.01.2007
+01.01.2007
 01.01.2013
 01.01.2007
 01.01.2007
@@ -3483,11 +3508,11 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3506,8 +3531,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -3530,11 +3555,11 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-Titel geändert
-geändert
 
 BAG-Fundstelle
+16-042
+07-19
+07-19
 12-97
 07-19
 07-19
@@ -3577,12 +3602,12 @@ BAG-Fundstelle
 09-124
 09-124
 07-19
-07-19
-07-19
-09-124
 
 341.11
 Element
+Art. 82
+Art. 83
+Art. 83 Abs. 1
 Art. 83 Abs. 1, c
 Art. 83 Abs. 1, c
 Art. 84
@@ -3625,13 +3650,13 @@ Art. 98
 Art. 99
 Art. 100
 Art. 101
-Art. 102
-Art. 103
-Art. 104 Abs. 1
 
 42
 Beschluss
 13.12.2006
+13.12.2006
+14.10.2009
+13.12.2006
 14.10.2009
 13.12.2006
 13.12.2006
@@ -3673,11 +3698,11 @@ Beschluss
 13.12.2006
 13.12.2006
 13.12.2006
-13.12.2006
-13.12.2006
-14.10.2009
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2010
 01.01.2007
 01.01.2010
 01.01.2007
@@ -3720,12 +3745,12 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
 
 Änderung
 geändert
+Titel geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -3767,12 +3792,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
 
 BAG-Fundstelle
 07-19
+07-19
+09-124
+07-19
 09-124
 07-19
 07-19
@@ -3814,12 +3839,12 @@ BAG-Fundstelle
 07-19
 07-19
 07-19
-07-19
-07-19
-09-124
 
 43
 Element
+Art. 102
+Art. 103
+Art. 104 Abs. 1
 Art. 107 Abs. 1
 Art. 108 Abs. 1
 Art. 109 Abs. 1
@@ -3862,12 +3887,12 @@ Art. 145
 Art. 145 Abs. 1
 Art. 145 Abs. 2
 Art. 145 Abs. 3
-Art. 146
-Art. 147
-Art. 147 Abs. 1
 
 341.11
 Beschluss
+13.12.2006
+13.12.2006
+14.10.2009
 08.06.2016
 08.06.2016
 08.06.2016
@@ -3910,11 +3935,11 @@ Beschluss
 14.10.2009
 14.10.2009
 14.10.2009
-13.12.2006
-13.12.2006
-13.12.2006
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2010
 01.08.2016
 01.08.2016
 01.08.2016
@@ -3957,11 +3982,11 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2011
-01.01.2007
-01.01.2007
-01.01.2007
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -4003,12 +4028,12 @@ geändert
 Titel geändert
 geändert
 geändert
-geändert
-Titel geändert
-Titel geändert
 geändert
 
 BAG-Fundstelle
+07-19
+07-19
+09-124
 16-042
 16-042
 16-042
@@ -4051,12 +4076,12 @@ BAG-Fundstelle
 09-124
 09-124
 09-124
-07-19
-07-19
-07-19
 
 341.11
 Element
+Art. 146
+Art. 147
+Art. 147 Abs. 1
 Art. 147 Abs. 1
 Art. 147 Abs. 1
 Art. 148
@@ -4070,6 +4095,9 @@ Titel T1
 
 44
 Beschluss
+13.12.2006
+13.12.2006
+13.12.2006
 14.10.2009
 08.06.2016
 13.12.2006
@@ -4082,6 +4110,9 @@ Beschluss
 14.10.2009
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2007
 01.01.2010
 01.08.2016
 01.01.2007
@@ -4094,6 +4125,9 @@ Inkrafttreten
 01.01.2010
 
 Änderung
+Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 Titel geändert
@@ -4106,6 +4140,9 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+07-19
+07-19
+07-19
 09-124
 16-042
 07-19
