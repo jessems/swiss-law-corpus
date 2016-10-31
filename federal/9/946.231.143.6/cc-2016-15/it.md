@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2016-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20160518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20160518-it-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20161101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 18 maggio 2016)
+dell’11 novembre 2015 (Stato 1° novembre 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -174,7 +174,7 @@ conformemente alla risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU
 7
 8
 
-Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzone
+Il testo del piano d’azione congiunto globale è contenuto nell’all. A della risoluzone
 dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni
 Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org
 > Peace and Security > Security Council > Documents > Resolutions.
@@ -2401,10 +2401,10 @@ interessate dalle sanzioni finanziarie
 
 30
 
-Non pubblicato nella RU (RU 2016 383 1477). È possibile ordinare il contenuto dell’all.
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli
-al seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e
-cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2016 383 1477 e 3699). È possibile ordinare il contenuto
+dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
+cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
+> Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 43
 

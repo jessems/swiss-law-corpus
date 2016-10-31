@@ -4,18 +4,18 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2016-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20160518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20160518-fr-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20161101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-instituant des mesures à l’encontre
-de la République islamique d’Iran
+instituant des mesures à l’encontre de
+la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 18 mai 2016)
+du 11 novembre 2015 (Etat le 1er novembre 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -335,8 +335,7 @@ RS 946.202.1
 RS 732.11
 RS 946.202.1. Le texte de l’annexe 2 peut être consulté sur le site du SECO à l’adresse:
 www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
-l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases
-légales et listes des biens.
+l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
 Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015)
 du Conseil de sécurité des Nations Unies. Les textes des résolutions du Conseil de sécurité sont accessibles en ligne en versions française et anglaise à l’adresse: www.un.org >
 Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
@@ -2332,8 +2331,7 @@ par les sanctions financières
 
 30
 
-Cette annexe n’est pas publiée au RO (RO 2016 383 1477). Elle peut être commandée au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
+Cette annexe n’est pas publiée au RO (RO 2016 383 1477 3699). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
 www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
 l’exportation et sanctions > Sanctions / Embargos.
 
