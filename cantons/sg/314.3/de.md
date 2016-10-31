@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/2135/show_as_json"
+version: "2016-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/2158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 21.06.2011 (Stand 01.10.2016)
+vom 21.06.2011 (Stand 01.11.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -191,29 +191,49 @@ als Verordnung:[^3]
 
 <sup>2</sup> Die Stellvertretung richtet sich nach der Verordnung über die Ausübung der medizinischen Berufe vom 21. Juni 2011.[^19]
 
-###### Art. 18 Tätigkeiten im Bereich der Gesundheitsvorsorge
+###### Art. 18 Tätigkeiten im Bereich der Gesundheitsvorsorge a) Beratung\*
 
-<sup>1</sup> Apothekerinnen und Apotheker übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten. Sie haben insbesondere Ärztinnen und Ärzte, Patientinnen und Patienten und Kundinnen und Kunden pharmazeutisch zu beraten.
+<sup>1</sup> Apothekerinnen und Apotheker übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten. Sie beraten insbesondere Ärztinnen und Ärzte, Patientinnen und Patienten und Kundinnen und Kunden pharmazeutisch.\*
 
-<sup>2</sup> Sie sind namentlich auch befugt, Blutdruck-, Cholesterin- und Blutzuckermessungen durchzuführen.
+<sup>2</sup> …\*
+
+###### Art. 18a\* b) Messungen
+
+<sup>1</sup> Apothekerinnen und Apotheker führen namentlich Blutdruck-, Cholesterin- und Blutzuckermessungen durch.
+
+###### Art. 18b\* c) Impfungen
+
+<sup>1</sup> Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an gesunden Personen, die das 16. Altersjahr vollendet haben, durchführen:
+
+- a) Impfung gegen Grippe;
+- b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME).
+
+<sup>2</sup> Apothekerinnen und Apotheker, die Impfungen durchführen:
+
+- a) verfügen über eine Berufsausübungsbewilligung[^20];
+- b) verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme oder über einen anderen von der Kantonsapotheke anerkannten Fähigkeitsausweis;
+- c) verfügen über eine Haftpflichtversicherung, die das spezifische Risiko der Impftätigkeit abdeckt;
+- d) melden sich vor Aufnahme der Impftätigkeit bei der Kantonsapotheke.
+
+<sup>3</sup> Die Kantonsapotheke erlässt ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur.
 
 ###### Art. 19 Ausführung von Rezepten
 
-<sup>1</sup> Die Ausführung von Rezepten für Arzneimittel ist auf öffentliche Apotheken beschränkt. Vorbehalten bleiben die Bestimmungen der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004.[^20]
+<sup>1</sup> Die Ausführung von Rezepten für Arzneimittel ist auf öffentliche Apotheken beschränkt. Vorbehalten bleiben die Bestimmungen der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004.[^21]
 
 <sup>2</sup> Die Leiterin oder der Leiter:
 
-- a) überprüft, ob das Rezept von einer berechtigten Fachperson ausgestellt wurde und den Anforderungen[^21] entspricht;
+- a) überprüft, ob das Rezept von einer berechtigten Fachperson ausgestellt wurde und den Anforderungen[^22] entspricht;
 - b) erkundigt sich bei Unklarheiten bei der Ausstellerin oder beim Aussteller des Rezeptes;
 - c) hält auffällige, missbräuchlich verwendete oder gefälschte Rezepte zurück und stellt diese der Vollzugsbehörde zu.
 
 ###### Art. 20 Fehlendes Rezept
 
-<sup>1</sup> Wer ein verschreibungspflichtiges Arzneimittel ohne Rezept im Sinn von Art. 24 Abs. 1 Bst. a des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^22] abgibt, protokolliert die Abgabe unter Angabe des Grundes.
+<sup>1</sup> Wer ein verschreibungspflichtiges Arzneimittel ohne Rezept im Sinn von Art. 24 Abs. 1 Bst. a des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^23] abgibt, protokolliert die Abgabe unter Angabe des Grundes.
 
 ###### Art. 21 Versandhandel
 
-<sup>1</sup> Die Vollzugsbehörde erteilt die Bewilligung für den Versandhandel, wenn die bundesrechtlichen Bedingungen[^23] erfüllt sind.
+<sup>1</sup> Die Vollzugsbehörde erteilt die Bewilligung für den Versandhandel, wenn die bundesrechtlichen Bedingungen[^24] erfüllt sind.
 
 ## (3.4.) 4. Privatapotheken
 
@@ -290,11 +310,11 @@ als Verordnung:[^3]
 - b) ist während der Öffnungszeiten in der Regel anwesend;
 - c) sorgt bei Abwesenheit für eine Vertretung.
 
-<sup>2</sup> Die Tätigkeit von Stellvertreterinnen und Stellvertretern sowie Personen unter Aufsicht richtet sich nach der Verordnung über die Ausübung von Berufen der Gesundheitspflege vom 21. Juni 2011.[^24]
+<sup>2</sup> Die Tätigkeit von Stellvertreterinnen und Stellvertretern sowie Personen unter Aufsicht richtet sich nach der Verordnung über die Ausübung von Berufen der Gesundheitspflege vom 21. Juni 2011.[^25]
 
 # (4.) IV. Weitere Berechtigungen zur Abgabe oder Anwendung von Arzneimitteln
 
-###### Art. 30 Abgabe und Anwendung durch Therapeutinnen und Therapeuten der Komplementär- und Alternativmedizin[^25]
+###### Art. 30 Abgabe und Anwendung durch Therapeutinnen und Therapeuten der Komplementär- und Alternativmedizin[^26]
 
 <sup>1</sup> Therapeutinnen und Therapeuten der Komplementär- und Alternativmedizin, die über die Voraussetzungen für die selbständige Berufsausübung verfügen, können von der Kantonsapotheke bezeichnete Arzneimittel der Komplementärmedizin abgeben und anwenden.
 
@@ -302,7 +322,7 @@ als Verordnung:[^3]
 
 ###### Art. 31 Abgabe von Tierarzneimitteln
 
-<sup>1</sup> Die Vollzugsbehörde erteilt Zoo- und Imkerfachgeschäften die Bewilligung für die Abgabe von Tierarzneimitteln, wenn diese die Voraussetzungen nach Art. 9 der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004[^26] erfüllen.
+<sup>1</sup> Die Vollzugsbehörde erteilt Zoo- und Imkerfachgeschäften die Bewilligung für die Abgabe von Tierarzneimitteln, wenn diese die Voraussetzungen nach Art. 9 der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004[^27] erfüllen.
 
 ###### Art. 32 Anwendung verschreibungspflichtiger Arzneimittel
 
@@ -353,7 +373,7 @@ als Verordnung:[^3]
 
 ###### Art. 41 Kontrollen und Massnahmen der Vollzugsbehörde
 
-<sup>1</sup> Die Vollzugsbehörde kann zum Vollzug des Erlasses nach Art. 58 Abs. 1 und 4 sowie Art. 66 Abs. 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^27] und nach Art. 43 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001:[^28]
+<sup>1</sup> Die Vollzugsbehörde kann zum Vollzug des Erlasses nach Art. 58 Abs. 1 und 4 sowie Art. 66 Abs. 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^28] und nach Art. 43 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001:[^29]
 
 - a) Kontrollen durchführen;
 - b) Massnahmen trefffen.
@@ -362,11 +382,11 @@ als Verordnung:[^3]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 42 [^29]
+###### Art. 42 [^30]
 
 ###### Art. 43 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Heilmittelverordnung vom 10. November 1981[^30] wird aufgehoben.
+<sup>1</sup> Die Heilmittelverordnung vom 10. November 1981[^31] wird aufgehoben.
 
 ###### Art. 44 Übergangsbestimmung
 
@@ -388,6 +408,11 @@ nGS 46–93
 | Art. 2a | eingefügt | 47–47 | 24.01.2012 | *keine Angabe* |
 | Art. 2a, Abs. 1, a) | aufgehoben | 2016-076 | 05.04.2016 | 01.10.2016 |
 | Art. 2a, Abs. 1, b) | aufgehoben | 2016-076 | 05.04.2016 | 01.10.2016 |
+| Art. 18 | Artikeltitel geändert | 2016-090 | 27.09.2016 | 01.11.2016 |
+| Art. 18, Abs. 1 | geändert | 2016-090 | 27.09.2016 | 01.11.2016 |
+| Art. 18, Abs. 2 | aufgehoben | 2016-090 | 27.09.2016 | 01.11.2016 |
+| Art. 18a | eingefügt | 2016-090 | 27.09.2016 | 01.11.2016 |
+| Art. 18b | eingefügt | 2016-090 | 27.09.2016 | 01.11.2016 |
 | Art. 33 | aufgehoben | 2016-046 | 30.06.2015 | 01.06.2016 |
 | Art. 33, Abs. 2 | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
 | Art. 34 | aufgehoben | 2016-046 | 30.06.2015 | 01.06.2016 |
@@ -423,6 +448,11 @@ nGS 46–93
 | 30.06.2015 | 01.06.2016 | Art. 37 | aufgehoben | 2016-046 |
 | 05.04.2016 | 01.10.2016 | Art. 2a, Abs. 1, a) | aufgehoben | 2016-076 |
 | 05.04.2016 | 01.10.2016 | Art. 2a, Abs. 1, b) | aufgehoben | 2016-076 |
+| 27.09.2016 | 01.11.2016 | Art. 18 | Artikeltitel geändert | 2016-090 |
+| 27.09.2016 | 01.11.2016 | Art. 18, Abs. 1 | geändert | 2016-090 |
+| 27.09.2016 | 01.11.2016 | Art. 18, Abs. 2 | aufgehoben | 2016-090 |
+| 27.09.2016 | 01.11.2016 | Art. 18a | eingefügt | 2016-090 |
+| 27.09.2016 | 01.11.2016 | Art. 18b | eingefügt | 2016-090 |
 
 [^1]: SR 812.21.
 [^2]: sGS 311.1.
@@ -443,14 +473,15 @@ nGS 46–93
 [^17]: Art. 34 MedBG, SR 811.11; Art. 5 ff. der Verordnung über die Ausübung der medizinischen Berufe, sGS 312.0.
 [^18]: Art. 9 Abs. 2 Bst. a HMG, SR 812.21.
 [^19]: sGS 312.0.
-[^20]: Art. 16 ff. TAMV, SR 812.212.27.
-[^21]: Insbesondere Art. 6 dieses Erlasses und Art. 26 HMG, SR 812.21.
-[^22]: SR 812.21.
-[^23]: Art. 27 Abs. 2 HMG, SR 812.21; Art. 29 VAM, SR 812.212.21.
-[^24]: sGS 312.1.
-[^25]: Art. 25a VAM, SR 812.212.21.
-[^26]: SR 812.212.27.
-[^27]: SR 812.21.
-[^28]: SR 812.212.1.
-[^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^30]: nGS 16–83 (sGS 314.3).
+[^20]: Art. 34 MedBG, SR 811.11; Art. 5 ff. der Verordnung über die Ausübung der medizinischen Berufe, sGS 312.0.
+[^21]: Art. 16 ff. TAMV, SR 812.212.27.
+[^22]: Insbesondere Art. 6 dieses Erlasses und Art. 26 HMG, SR 812.21.
+[^23]: SR 812.21.
+[^24]: Art. 27 Abs. 2 HMG, SR 812.21; Art. 29 VAM, SR 812.212.21.
+[^25]: sGS 312.1.
+[^26]: Art. 25a VAM, SR 812.212.21.
+[^27]: SR 812.212.27.
+[^28]: SR 812.21.
+[^29]: SR 812.212.1.
+[^30]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^31]: nGS 16–83 (sGS 314.3).
