@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/43336/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/43342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.000
 
 Steuergesetz für den Kanton Graubünden
-Vom 8. Juni 1986 (Stand 1. März 2016)
+Vom 8. Juni 1986 (Stand 1. November 2016)
 
 Vom Volke angenommen am 8. Juni 19861)
 
@@ -2658,14 +2658,17 @@ ist. Die Steuerakten der gemeinsam veranlagten Ehegatten stehen beiden Ehepartne
 3
 Auskünfte aufgrund der Steuerregister können Dritten im Einverständnis mit dem
 Steuerpflichtigen auf schriftliches Gesuch hin erteilt werden.
+4
+Die Bestimmungen des Gesetzes über das Öffentlichkeitsprinzip finden in Steuersachen keine Anwendung. *
+
+54
+
+720.000
 Art. 122a * 2. Amtshilfe unter Steuerbehörden
 1
 Die Steuerbehörden erteilen den Steuerbehörden des Bundes, der Kantone und
 Gemeinden kostenlos die benötigten Auskünfte und gewähren ihnen auf Verlangen
 Einsicht in die amtlichen Akten. *
-54
-
-720.000
 Art. 122b * Datenbearbeitung
 1
 Die Eidgenössische Steuerverwaltung und die Behörden nach Artikel 122a geben
@@ -2704,15 +2707,17 @@ Art. 123
 Die Behörden des Bundes und des Kantons sowie der Bezirke, Regionen und
 Gemeinden erteilen den mit dem Vollzug dieses Gesetzes betrauten Behörden ungeachtet einer allfälligen Geheimhaltungspflicht auf Ersuchen hin kostenlos alle erfor derlichen Auskünfte. Sie können diese Behörden von sich aus informieren, wenn sie
 vermuten, dass eine Veranlagung unvollständig ist. *
+
+55
+
+720.000
 2
+
 Die Grundbuchämter melden der Steuerverwaltung jede Handänderung innert Monatsfrist. Steht nicht klar fest, welcher Steuertatbestand verwirklicht ist, übermitteln
 sie der Steuerverwaltung zudem eine Kopie des Rechtsgrundausweises. *
 3
 Der Gemeindevorstand oder die von ihm bestimmte Amtsstelle am letzten Wohnsitz einer Person bringt die ihr mitgeteilten Todesfälle unverzüglich der kantonalen
 Steuerverwaltung zur Kenntnis. *
-55
-
-720.000
 Art. 123a * II. Stellung der Ehegatten bei Einkommens- und Vermögenssteuern
 1
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, üben die nach
@@ -2745,19 +2750,17 @@ V. Fristen
 Die vom Gesetz bestimmten Fristen können nicht erstreckt werden.
 2
 Eine von einer Behörde angesetzte Frist ist zu erstrecken, wenn zureichende Gründe vorliegen und wenn das Erstreckungsgesuch innert der Frist gestellt worden ist.
-3
-Für die Berechnung, die Einhaltung und die Wiederherstellung der Fristen gelten
-die Vorschriften des Verwaltungsrechtspflegegesetzes 2). *
-
 1)
-2)
 
 56
 
 Art. 47 ABzStG; BR 720.015
-BR 370.100
 
 720.000
+3
+
+Für die Berechnung, die Einhaltung und die Wiederherstellung der Fristen gelten
+die Vorschriften des Verwaltungsrechtspflegegesetzes 1). *
 Art. 125
 
 VI. Verjährung
@@ -2810,6 +2813,10 @@ oder Missbrauch von Quellensteuern wegen Steuervergehens.
 4
 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des Jahres ein, in dem die
 Steuern rechtskräftig festgesetzt worden sind. *
+
+1)
+
+BR 370.100
 
 57
 
@@ -6800,6 +6807,7 @@ Beschluss
 15.02.2016
 15.02.2016
 15.02.2016
+19.04.2016
 
 96
 
@@ -6833,6 +6841,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.11.2016
 
 Element
 Art. 122 Abs. 1
@@ -6864,6 +6873,7 @@ Art. 155 Abs. 4, a)
 Art. 165a Abs. 1, c)
 Art. 165a Abs. 1, g)
 Art. 165a Abs. 1, h)
+Art. 122 Abs. 4
 
 Änderung
 geändert
@@ -6893,6 +6903,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -6926,6 +6937,7 @@ AGS Fundstelle
 2016-003
 2016-003
 2016-003
+2016-019
 
 720.000
 
@@ -8635,6 +8647,7 @@ Art. 120
 Art. 121
 Art. 122 Abs. 1
 Art. 122 Abs. 2
+Art. 122 Abs. 4
 Art. 122a
 Art. 122a Abs. 1
 Art. 122b
@@ -8686,7 +8699,6 @@ Art. 137a
 Art. 138 Abs. 4
 Art. 139 Abs. 1
 Art. 139 Abs. 2
-Art. 139 Abs. 3
 
 Beschluss
 17.10.2006
@@ -8703,6 +8715,7 @@ Beschluss
 17.10.2006
 13.01.2015
 13.06.1999
+19.04.2016
 13.06.1999
 13.01.2015
 18.06.2004
@@ -8754,7 +8767,6 @@ Beschluss
 13.06.1999
 31.08.2006
 31.08.2006
-31.08.2006
 
 Inkrafttreten
 01.01.2008
@@ -8771,6 +8783,7 @@ Inkrafttreten
 01.01.2008
 01.01.2016
 01.01.2001
+01.11.2016
 01.01.2001
 01.01.2016
 01.01.2005
@@ -8822,7 +8835,6 @@ Inkrafttreten
 01.01.2001
 01.01.2007
 01.01.2007
-01.01.2007
 
 Änderung
 totalrevidiert
@@ -8840,6 +8852,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -8890,17 +8903,16 @@ eingefügt
 geändert
 geändert
 geändert
-aufgehoben
 
 AGS Fundstelle
 2015-005
+2016-019
 2015-005
 2015-005
 2006, 3319
 2006, 3319
 2016-003
 2016-003
-2006, 3319
 2006, 3319
 2006, 3319
 2006, 3319
@@ -8909,6 +8921,7 @@ AGS Fundstelle
 
 720.000
 Element
+Art. 139 Abs. 3
 Art. 139 Abs. 4
 Art. 140 Abs. 1
 Art. 140 Abs. 2
@@ -8974,11 +8987,11 @@ Art. 165 Abs. 3
 Art. 165a
 Art. 165a Abs. 1, c)
 Art. 165a Abs. 1, d)
-Art. 165a Abs. 1, f)
 
 104
 
 Beschluss
+31.08.2006
 31.08.2012
 31.08.2006
 31.08.2006
@@ -9044,9 +9057,9 @@ Beschluss
 19.10.2010
 15.02.2016
 18.11.2014
-19.10.2010
 
 Inkrafttreten
+01.01.2007
 01.01.2013
 01.01.2007
 01.01.2007
@@ -9112,10 +9125,10 @@ Inkrafttreten
 01.01.2011
 01.01.2016
 01.01.2016
-01.01.2014
 
 Änderung
 aufgehoben
+aufgehoben
 geändert
 geändert
 totalrevidiert
@@ -9180,9 +9193,9 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
 
 AGS Fundstelle
+2006, 3319
 2006, 3319
 2006, 3319
 2006, 3319
@@ -9203,10 +9216,10 @@ AGS Fundstelle
 2006, 3319
 2016-003
 2014-031
--
 
 720.000
 Element
+Art. 165a Abs. 1, f)
 Art. 165a Abs. 1, g)
 Art. 165a Abs. 1, h)
 Art. 166
@@ -9272,9 +9285,9 @@ Art. 186
 Art. 186 Abs. 1
 Art. 186 Abs. 2
 Art. 186 Abs. 3
-Art. 186 Abs. 4
 
 Beschluss
+19.10.2010
 15.02.2016
 15.02.2016
 17.10.2006
@@ -9340,9 +9353,9 @@ Beschluss
 17.10.2006
 17.10.2006
 17.10.2006
-17.10.2006
 
 Inkrafttreten
+01.01.2014
 01.01.2016
 01.01.2016
 01.01.2008
@@ -9403,7 +9416,6 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2001
-01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
@@ -9413,6 +9425,7 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
 totalrevidiert
 geändert
 aufgehoben
@@ -9474,7 +9487,6 @@ eingefügt
 aufgehoben
 Titel geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -9490,6 +9502,7 @@ AGS Fundstelle
 
 720.000
 Element
+Art. 186 Abs. 4
 Art. 187a
 Art. 187b
 Art. 187b Abs. 3
@@ -9523,6 +9536,7 @@ Art. 193 Abs. 5
 106
 
 Beschluss
+17.10.2006
 10.03.1996
 13.06.1999
 18.10.2005
@@ -9554,6 +9568,7 @@ Beschluss
 17.10.2006
 
 Inkrafttreten
+01.01.2008
 01.01.1997
 01.01.2001
 01.01.2006
@@ -9585,6 +9600,7 @@ Inkrafttreten
 01.01.2008
 
 Änderung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
