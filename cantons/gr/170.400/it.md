@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "it"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/49968/it"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/49970/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sul rapporto di lavoro dei collaboratori del Cantone
 dei Grigioni (Legge sul personale, LCPers)
-del 14 giugno 2006 (stato 1 marzo 2012)
+del 14 giugno 2006 (stato 1 novembre 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti gli art. 31 e 50 della Costituzione cantonale2),
@@ -590,7 +590,7 @@ Art. 50
 Obbligo di segretezza, edizione di atti, testimonianza dinanzi ai tribunali, informazione dei massmedia
 1
 I collaboratori sono tenuti a serbare il segreto nei confronti di terzi sugli affari di
-servizio che per loro natura o in virtù di una norma speciale sono confidenziali.
+servizio se esiste un interesse pubblico o privato preponderante alla segretezza secondo la legge sulla trasparenza o se lo prevede una disposizione legislativa partico lare. *
 2
 L'obbligo di segretezza sussiste anche dopo la cessazione del rapporto di lavoro.
 3
@@ -623,7 +623,6 @@ Divieto di accettare regali
 I collaboratori non possono chiedere, accettare o farsi promettere per sé o per altri
 regali o altri vantaggi in relazione all'esercizio delle proprie attività di servizio. È
 fatta salva l'accettazione di regali di poco valore.
-
 1)
 
 12
@@ -940,6 +939,7 @@ Decisione
 19.10.2011
 19.10.2011
 19.10.2011
+19.04.2016
 
 Entrata in vigore
 01.01.2007
@@ -950,6 +950,7 @@ Entrata in vigore
 01.03.2012
 01.03.2012
 01.03.2012
+01.11.2016
 
 Elemento
 atto normativo
@@ -960,6 +961,7 @@ Art. 51 cpv. 3
 Art. 64 cpv. 1
 Art. 66 cpv. 1
 Art. 66 cpv. 2
+Art. 50 cpv. 1
 
 Cambiamento
 prima versione
@@ -970,10 +972,11 @@ introduzione
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2010, 2550
--
+2016-019
 
 19
 
@@ -985,6 +988,7 @@ atto normativo
 Art. 4 cpv. 2
 Art. 18 cpv. 2
 Art. 18 cpv. 4
+Art. 50 cpv. 1
 Art. 51 cpv. 3
 Art. 64 cpv. 1
 Art. 66 cpv. 1
@@ -997,6 +1001,7 @@ Decisione
 17.10.2006
 09.12.2008
 09.12.2008
+19.04.2016
 16.06.2010
 19.10.2011
 19.10.2011
@@ -1007,6 +1012,7 @@ Entrata in vigore
 01.05.2007
 01.04.2009
 01.04.2009
+01.11.2016
 01.01.2011
 01.03.2012
 01.03.2012
@@ -1017,11 +1023,13 @@ prima versione
 abrogazione
 modifica
 modifica
+modifica
 introduzione
 modifica
 modifica
 modifica
 
 Rimando AGS
+2016-019
 2010, 2550
 -

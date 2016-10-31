@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "rm"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/49968/rm"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/49970/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Lescha davart la relaziun da lavur da las collavuraturas e
 dals collavuraturs dal chantun Grischun (lescha dal
 persunal, LP)
-dals 14-06-2006 (versiun dals 01-03-2012)
+dals 14-06-2006 (versiun dals 01-11-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 31 e 50 da la constituziun chantunala2),
@@ -687,8 +687,9 @@ Obligaziun dal secret professiunal, ediziun d'actas, perditga davant
 dretgira, infurmaziun da las medias
 1
 Visavi terzas persunas èn las collavuraturas ed ils collavuraturs obligads a la
-discreziun davart chaussas uffizialas che ston vegnir tegnidas secretas tenor lur
-natira u tenor prescripziuns spezialas.
+discreziun davart chaussas uffizialas, uschenavant ch'igl exista in interess public u
+privat predominant da tegnair secret las fatschentas tenor la lescha da transparenza u
+sch'ina disposiziun legala speziala prevesa quai. *
 2
 L'obligaziun dal secret professiunal vala er suenter la finiziun da la relaziun da
 lavur.
@@ -730,10 +731,7 @@ regals da pauca valur.
 Cundiziuns da preferenza che vegnan fixadas d'organisaziuns professiunalas per lur
 commembras e per lur commembers na valan betg sco regals u sco auters avantatgs
 en il senn da l'alinea 1.
-Art. 53
-Domicil, abitaziun da servetsch
-1
-Las collavuraturas ed ils collavuraturs pon tscherner libramain lur domicil.
+
 1)
 
 DG 370.100
@@ -741,8 +739,11 @@ DG 370.100
 13
 
 170.400
+Art. 53
+Domicil, abitaziun da servetsch
+1
+Las collavuraturas ed ils collavuraturs pon tscherner libramain lur domicil.
 2
-
 Sche las incumbensas uffizialas pretendan quai, po l'instanza d'engaschament
 obligar las collavuraturas ed ils collavuraturs da:
 a)
@@ -791,14 +792,16 @@ commembras u commembers da l'assamblea federala, dal cussegl grond, da la
 regenza, da las dretgiras chantunalas u dal cussegl da banca. Exceptads da quai èn
 collavuraturas e collavuraturs che han in grad d'occupaziun total da maximalmain 40
 pertschient tar il chantun.
+
+14
+
+170.400
 2
+
 Sch'ina collavuratura u sch'in collavuratur cun in grad d'occupaziun pli grond vegn
 elegì en ina da questas autoritads, sto il grad d'occupaziun vegnir reducì
 correspundentamain. Sche quai n'è betg pussaivel per motivs da manaschi, sto la
 relaziun da lavur vegnir terminada entaifer sis mais suenter l'elecziun.
-14
-
-170.400
 Art. 59
 Post spezialisà e post da cussegliaziun
 1
@@ -848,7 +851,6 @@ chattada ina cunvegna davart la repartiziun dals sezs, decida la regenza
 definitivamain.
 4
 Las associaziuns dal persunal pon vegnir envidadas a las sesidas sco observaturas.
-
 15
 
 170.400
@@ -1095,6 +1097,7 @@ Conclus
 19-10-2011
 19-10-2011
 19-10-2011
+19-04-2016
 
 20
 
@@ -1107,6 +1110,7 @@ Entrada en vigur
 01-03-2012
 01-03-2012
 01-03-2012
+01-11-2016
 
 Element
 relasch
@@ -1117,6 +1121,7 @@ Art. 51 al. 3
 Art. 64 al. 1
 Art. 66 al. 1
 Art. 66 al. 2
+Art. 50 al. 1
 
 Modificaziun
 emprima versiun
@@ -1127,10 +1132,11 @@ integraziun
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2010, 2550
--
+2016-019
 
 170.400
 
@@ -1140,6 +1146,7 @@ relasch
 Art. 4 al. 2
 Art. 18 al. 2
 Art. 18 al. 4
+Art. 50 al. 1
 Art. 51 al. 3
 Art. 64 al. 1
 Art. 66 al. 1
@@ -1150,6 +1157,7 @@ Conclus
 17-10-2006
 09-12-2008
 09-12-2008
+19-04-2016
 16-06-2010
 19-10-2011
 19-10-2011
@@ -1160,6 +1168,7 @@ Entrada en vigur
 01-05-2007
 01-04-2009
 01-04-2009
+01-11-2016
 01-01-2011
 01-03-2012
 01-03-2012
@@ -1170,12 +1179,14 @@ emprima versiun
 aboliziun
 midada
 midada
+midada
 integraziun
 midada
 midada
 midada
 
 Publicaziun en la CUL
+2016-019
 2010, 2550
 -
 
