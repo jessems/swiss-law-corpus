@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111.1"
 title: "Geschäftsordnung des Bernjurassischen Rats"
 lang: "fr"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/134433/fr"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/134437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24088"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Règlement
 du Conseil du Jura bernois (RCJB)
-du 27.09.2006 (état au 01.10.2015)
+du 27.09.2006 (état au 01.11.2016)
 
 Le Conseil du Jura bernois,
 vu les articles 10 et 12, alinéa 4 de la loi du 13 septembre 2004 sur le statut
@@ -100,29 +100,43 @@ Le président ou la présidente
 a
 b
 c
+d
+e
+f
 
 convoque les membres du Conseil du Jura bernois aux séances;
 dirige les séances du Conseil du Jura bernois;
 représente le Conseil du Jura bernois à l'extérieur pour autant que cette
 tâche n'incombe pas à une section du Conseil du Jura bernois;
-d
 signe conjointement avec le secrétaire général ou la secrétaire générale
 au nom du Conseil du Jura bernois;
-e
 dirige le secrétariat général du Conseil du Jura bernois;
-f
 informe le public sur les activités du Conseil du Jura bernois pour autant
 que cette tâche n'incombe pas au Bureau ou à une section du Conseil du
 Jura bernois.
-2
-Le vice-président ou la vice-présidente assume la suppléance du président ou
-de la présidente, le doyen ou la doyenne d'âge celle du vice-président ou de la
-vice-présidente.
 
 3
 
 102.111.1
 
+1a
+
+Dans le domaine de la culture, le droit de signature au sens de l'alinéa 1,
+lettre d peut être délégué de la manière suivante: *
+a
+
+la correspondance purement administrative est signée par le président ou
+la présidente de la Section Culture et le délégué ou la déléguée à la
+culture du Conseil du Jura bernois, moyennant une copie au Bureau ainsi
+qu'au secrétaire général;
+b
+les décisions de subventions et les autres courriers sont signés par le
+président ou la présidente du Conseil du Jura bernois et le délégué ou la
+déléguée à la culture du Conseil du Jura bernois.
+2
+Le vice-président ou la vice-présidente assume la suppléance du président ou
+de la présidente, le doyen ou la doyenne d'âge celle du vice-président ou de la
+vice-présidente.
 Art. 6
 Bureau
 1
@@ -152,12 +166,18 @@ Art. 7
 1
 Chaque membre du Conseil du Jura bernois dispose du droit
 a
+b
 
 de présenter des propositions sur les affaires traitées par le Conseil du
 Jura bernois;
-b
 de proposer au Conseil du Jura bernois de traiter une affaire de son choix;
+
+102.111.1
+
+4
+
 c
+
 de participer aux votes et aux élections, y compris de déposer des
 amendements et de proposer des candidats ou des candidates;
 d
@@ -167,16 +187,6 @@ Les membres du Conseil du Jura bernois sont soumis au secret de fonction.
 L'article 58, alinéa 1 de la loi du 16 septembre 2004 sur le personnel (LPers) 1)
 et l'article 39 de la loi du 8 novembre 1988 sur le Grand Conseil (LGC) 2) sont
 applicables par analogie.
-
-1)
-2)
-
-RSB 153.01
-RSB 151.21
-
-102.111.1
-
-4
 
 1.5 Séances du Conseil du Jura bernois
 Art. 8
@@ -223,6 +233,16 @@ voix consultative.
 Le président ou la présidente, ou sur décision du Conseil du Jura bernois, le
 Bureau ou un membre du Conseil du Jura bernois informe le public des
 résultats des délibérations du conseil quand ils présentent un intérêt général.
+1)
+2)
+
+RSB 153.01
+RSB 151.21
+
+5
+
+102.111.1
+
 4
 
 Le secrétaire général ou la secrétaire générale participe aux activités
@@ -231,11 +251,6 @@ d’information du public. *
 
 Les dispositions du présent article s'appliquent par analogie aux séances du
 Bureau.
-
-5
-
-102.111.1
-
 Art. 11
 
 Représentants ou représentantes de l'administration, personnes
@@ -285,26 +300,26 @@ a
 b
 c
 d
-e
-f
-g
-h
 
 Section Institutions,
 Section Economie publique,
 Section Santé publique et prévoyance sociale,
 Section Justice, affaires communales et affaires ecclésiastiques,
-Section Police, affaires militaires et finances,
-Section Instruction publique,
-Section Culture,
-Section Travaux publics, transports et énergie.
 
 102.111.1
 
 6
 
-2
+e
+f
+g
+h
 
+Section Police, affaires militaires et finances,
+Section Instruction publique,
+Section Culture,
+Section Travaux publics, transports et énergie.
+2
 Les membres et les présidents ou présidentes des sections permanentes
 sont désignés par le Conseil du Jura bernois.
 3
@@ -585,6 +600,7 @@ Décision
 14.05.2014
 14.05.2014
 30.09.2015
+28.09.2016
 
 Entrée en
 vigueur
@@ -605,6 +621,7 @@ vigueur
 01.06.2014
 01.06.2014
 01.10.2015
+01.11.2016
 
 Elément
 
@@ -629,6 +646,7 @@ Art. 25 al. 2
 Art. 22 al. 1, a
 Art. 22 al. 1, b
 Art. 8 al. 3
+Art. 5 al. 1a
 
 première version
 introduit
@@ -647,9 +665,10 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 16-021
--
+16-061
 
 102.111.1
 
@@ -662,6 +681,7 @@ Décision
 
 Texte législatif
 Art. 2 al. 1
+Art. 5 al. 1a
 Art. 6 al. 1, e
 Art. 6 al. 1, f
 Art. 8 al. 3
@@ -680,6 +700,7 @@ Art. 25 al. 2
 
 27.09.2006
 28.03.2012
+28.09.2016
 28.03.2012
 28.03.2012
 30.09.2015
@@ -700,6 +721,7 @@ Entrée en
 vigueur
 01.10.2006
 01.06.2012
+01.11.2016
 01.06.2012
 01.06.2012
 01.10.2015
@@ -722,6 +744,7 @@ Référence ROB
 
 première version
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -739,4 +762,5 @@ modifié
 modifié
 
 16-021
+16-061
 -
