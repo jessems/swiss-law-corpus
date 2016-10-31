@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "490.000"
 title: "Gesetz über die Aktenführung und Archivierung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52728/it"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/52734/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9907"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 490.000
 
 Legge sulla gestione degli atti e sull'archiviazione (LGAA)
-del 28 agosto 2015 (stato 1 gennaio 2016)
+del 28 agosto 2015 (stato 1 novembre 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2),
@@ -134,6 +134,9 @@ Dopo la scadenza del termine di protezione, gli archivi sono accessibili, nei li
 del regolamento di consultazione, senza ulteriori condizioni e a titolo gratuito.
 2
 Possono essere prelevate tasse per prestazioni che vanno oltre la presentazione degli archivi.
+3
+Gli archivi accessibili al pubblico già prima della consegna all'istituto archivistico
+rimangono pubblici. *
 Art. 10
 Termini di protezione
 1
@@ -150,15 +153,15 @@ ritiene scorrette delle indicazioni figuranti negli archivi, può farlo annotare
 2
 L'istituto archivistico fornisce a terzi informazioni tratte dagli archivi e concede accesso agli stessi, se non vi si oppongono interessi privati o pubblici preponderanti.
 
+3
+
+490.000
 5. Organizzazione
 Art. 12
 Istituti archivistici pubblici
 1
 Nel Cantone esistono un istituto archivistico cantonale (Archivio di Stato), istituti
 archivistici regionali e istituti archivistici comunali.
-3
-
-490.000
 Art. 13
 Compiti degli istituti archivistici
 1
@@ -208,18 +211,23 @@ escluso dall'ulteriore utilizzazione degli archivi.
 Tabella modifiche - Secondo decisione
 Decisione
 28.08.2015
+19.04.2016
 
 Entrata in vigore
 01.01.2016
+01.11.2016
 
 Elemento
 atto normativo
+Art. 9 cpv. 3
 
 Cambiamento
 prima versione
+introduzione
 
 Rimando AGS
 2015-053
+2016-019
 
 5
 
@@ -228,17 +236,22 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 9 cpv. 3
 
 6
 
 Decisione
 28.08.2015
+19.04.2016
 
 Entrata in vigore
 01.01.2016
+01.11.2016
 
 Cambiamento
 prima versione
+introduzione
 
 Rimando AGS
 2015-053
+2016-019
