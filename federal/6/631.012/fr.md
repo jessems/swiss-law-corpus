@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160901-fr-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20161101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er septembre 2016)
+du 4 avril 2007 (Etat le 1er novembre 2016)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -801,8 +801,9 @@ brut
 —.10
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093). Mise à
-jour selon le ch. I de l’O du DFF du 12 août 2016 (RO 2016 2947) et de l’O de la DGD
-du 24 août 2016, en vigueur depuis le 1er sept. 2016 (RO 2016 2991).
+jour selon le ch. I de l’O du DFF du 12 août 2016 (RO 2016 2947) et des O de la DGD du
+24 août 2016 (RO 2016 2991), du 20 oct. 2016 (RO 2016 3569) et du 20 oct. 2016, en
+vigueur depuis le 1er nov. 2016 (RO 2016 3571).
 
 11
 
@@ -1321,13 +1322,13 @@ exempt
 
 1.50
 
-8.––
+7.––
+
+7.––
 
 8.––
 
-8.––
-
-8.––
+7.––
 
 20.—
 20.—
@@ -1629,7 +1630,7 @@ Fr. par 100 kg
 brut
 
 10.—
-14.40
+13.20
 
 10.—
 28.80
@@ -2799,7 +2800,7 @@ exempt
 Glucose, à l’état solide, chimiquement pour usages techniques
 pur ou non
 
-—.90
+—.60
 
 Sirop de glucose
 
@@ -3824,5 +3825,17 @@ des art. 13 à 18 de l’ordonnance du 4 avril 2007 sur les allégements douanie
 marchandise ne peut être utilisée que pour l’affouragement d’animaux autres que de
 rente. Toute modification de l’emploi doit être annoncée préalablement à la Direction générale des douanes, et les droits de douane doivent être acquittés a posteriori
 (art. 14 et 26 LD).
+Sont réputés animaux de rente les animaux des espèces chevaline, bovine, ovine,
+caprine et porcine, ainsi que les lapins et la volaille domestique.
+
+16
+
+Inscrire l’emploi en vue duquel la marchandise a été taxée.
 
 35
+
+631.012
+
+36
+
+Régime général douanier

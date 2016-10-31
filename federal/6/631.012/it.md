@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160901-it-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20161101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° settembre 2016)
+del 4 aprile 2007 (Stato 1° novembre 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -775,8 +775,9 @@ peso lordo
 —.10
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
-dal n. I dell’O del DFF del 12 ago. 2016 (RU 2016 2947) e dal n. I dell’O delle DGD del
-24 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2991).
+dal n. I dell’O del DFF del 12 ago. 2016 (RU 2016 2947), dai n. I delle O delle DGD del
+24 ago. 2016 (RU 2016 2991), del 20 ott. 2016 (RU 2016 3569) e del 20 ott. 2016, in
+vigore dal 1° nov. 2016 (RU 2016 3571).
 
 11
 
@@ -1183,8 +1184,9 @@ per la fabbricazione
 di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
-di derrate alimentari, con
-residui per il foraggiamento
+di derrate alimentari,
+con residui per il
+foraggiamento
 per la fabbricazione
 di derrate alimentari,
 con residui per il
@@ -1293,13 +1295,13 @@ esente
 
 1.50
 
-8.––
+7.––
+
+7.––
 
 8.––
 
-8.––
-
-8.––
+7.––
 
 20.—
 20.—
@@ -1493,6 +1495,7 @@ per usi tecnici
 1104.
 
 1104.
+
 1104.
 1104.
 1104.
@@ -1514,6 +1517,7 @@ per usi tecnici
 29 32
 
 29 32
+
 29 99
 30 89
 30 89
@@ -1541,22 +1545,24 @@ Altri cereali lavorati di miglio
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-Altri cereali lavorati, di orzo
 per la fabbricazione
+Altri cereali lavorati, di orzo
 di derrate alimentari,
 con residui per il
 foraggiamento
 
 40.—
 
-Altri cereali lavorati di orzo
+Altri cereali lavorati, di orzo
 
-10.—
+10.00
+
+Altri cereali lavorati di altri cereali
 
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-Altri cereali lavorati di altri cereali
+
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1591,8 +1597,8 @@ per il foraggiamento
 40.—
 —.35
 
-10.—
-14.40
+10.00
+13.20
 
 10.—
 28.80
@@ -2743,7 +2749,7 @@ chimicamente puro o no
 
 per usi tecnici
 
-—.90
+––.60
 
 1702.
 1702.
