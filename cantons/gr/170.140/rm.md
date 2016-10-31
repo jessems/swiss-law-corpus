@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50172/rm"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50175/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
-dals 08-12-2005 (versiun dals 01-01-2016)
+dals 08-12-2005 (versiun dals 01-11-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 32 al. 1 da la constituziun chantunala 2) e sin l'art. 69 da la lescha
@@ -331,7 +331,7 @@ uschenavant che lur champ d'incumbensas è cumpiglià, las dretgiras chantunalas
 Art. 16
 Publicitad ed infurmaziun
 1
-Las sesidas da cumissiun ed ils protocols da quellas n'èn betg publics.
+Las sesidas da cumissiun n'èn betg publicas. *
 2
 Tras ina pledadra u tras in pledader che las cumissiuns nomineschan, orienteschan
 ellas la publicitad davart il decurs da las tractativas da cumissiuns, sche questas èn
@@ -754,26 +754,24 @@ sessiun a sesidas cun dretg da schurnada da vart dal chantun, ma che na tutgan b
 tar il champ d'activitads dal cussegl grond, vegn pajada la schurnada mo ina giada,
 en cas da schurnadas differentas per la tariffa pli auta. Questa regulaziun vala er per
 l'indemnisaziun da viadi.
-
-13
-
-170.140
 Art. 40
 Indemnisaziun dals custs da viadi e dal temp da viadi
 1
-Per viadis a las sesidas dal cussegl grond vegnan pajadas a las commembras ed als
-commembers dal cussegl grond las spesas da viadi effectivas, quai vul dir l'emprima
-classa da la viafier, l'auto da posta e l'auto privat (indemnisaziun per kilometer tenor
-las disposiziuns che valan per il persunal chantunal).
+Per ils viadis a las sesidas dal cussegl grond survegn mintga commembra e
+commember dal cussegl grond ina indemnisaziun dals custs da viadi da 70 raps per
+kilometer da via per la distanza davent dal domicil al lieu da la sesida ed enavos. *
+13
+
+170.140
 2
-A las commembras ed als commembers dal cussegl grond vegn pajada
-supplementarmain a las spesas da viadi effectivas ina indemnisaziun dal temp da
-viadi en la medema autezza.
+
+Ultra da l'indemnisaziun dals custs da viadi tenor l'alinea 1 survegnan las
+commembras ed ils commembers dal cussegl grond ina indemnisaziun dal temp da
+viadi en la medema autezza. *
 3
-Sch'i na pon vegnir fatgas valair naginas spesas da viadi effectivas, vegn pajada a
-las commembras ed als commembers dal cussegl grond ina indemnisaziun dal temp
-da viadi en l'autezza da l'indemnisaziun per kilometer, e quai per il viadi dal domicil
-fin al lieu da la sesida dal cussegl grond. *
+Tgi che viagescha sco passagiera u passagier en ina cuminanza da viadi survegn
+ina indemnisaziun dal temp da viadi en l'autezza da l'indemnisaziun per kilometer
+tenor l'alinea 1. *
 
 2.6.2. Cumissiuns
 Art. 41
@@ -807,10 +805,6 @@ Art. 41a *
 Per lur preschientscha a las sesidas che han lieu ordaifer las sessiuns survegnan las
 commembras ed ils commembers da la cumissiun da redacziun dal cussegl grond ina
 schurnada da 600 francs.
-
-14
-
-170.140
 Art. 42
 3. cumissiun da gestiun *
 1
@@ -818,7 +812,12 @@ Las commembras ed ils commembers da la cumissiun da gestiun ch'èn preschents
 ad almain dus terzs da las sesidas d'in onn d'uffizi han ultra da quai il dretg d'in
 fixum da 4000 francs per onn d'uffizi. La presidenta u il president survegn ultra da
 quai 1000 francs per onn d'uffizi sco supplement presidial.
+
+14
+
+170.140
 2
+
 Areguard l'indemnisaziun da spesas e da viadi tar sesidas è applitgabla la
 reglamentaziun che vala per autras cumissiuns. Exceptadas da quai èn visitas
 ocularas ed inspecziuns, per las qualas vegnan indemnisadas las spesas effectivas.
@@ -858,17 +857,18 @@ il suentermezdi da las 14.00 fin las 18.00.
 4
 Tut tenor la glista da las fatschentas pon vegnir prolungadas las sesidas dal
 suentermezdi e fatgas sesidas da la saira.
-
-15
-
-170.140
 Art. 45
 Obligaziun da preschientscha
 1
 La preschientscha da las commembras e dals commembers dal cussegl grond vegn
 registrada al cumenzament da mintga sesida cun inscriver en la glista da
 preschientscha. Quella vegn serrada in'ura suenter il cumenzament da la sesida.
+
+15
+
+170.140
 2
+
 Commembras e commembers dal cussegl grond che n'èn betg preschents fin alura,
 perdan lur indemnisaziun da sesida, nun ch'els hajan annunzià ordavant lur absenza
 tar la presidenta u tar il president dal cussegl grond cun inditgar ils motivs.
@@ -1506,6 +1506,10 @@ Conclus
 12-06-2014
 13-01-2015
 11-02-2015
+19-04-2016
+19-10-2016
+19-10-2016
+19-10-2016
 
 Entrada en vigur
 01-08-2006
@@ -1545,6 +1549,10 @@ Entrada en vigur
 01-08-2014
 01-01-2016
 01-04-2015
+01-11-2016
+01-11-2016
+01-11-2016
+01-11-2016
 
 Element
 relasch
@@ -1584,6 +1592,10 @@ Art. 41 al. 3
 Art. 43 al. 1
 Art. 3 al. 1
 Art. 62a al. 2
+Art. 16 al. 1
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 40 al. 3
 
 Modificaziun
 emprima versiun
@@ -1623,12 +1635,20 @@ aboliziun
 midada
 midada
 midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2007, 1043
 2010, 4820
 2015-002
 2015-014
+2016-020
+2016-024
+2016-024
+2016-024
 
 27
 
@@ -1640,6 +1660,7 @@ relasch
 Art. 3 al. 1
 Art. 11 al. 4, i)
 Art. 11 al. 4, u)
+Art. 16 al. 1
 Art. 22 al. 2, c)
 Art. 22 al. 3, b)
 Art. 22 al. 3, e)
@@ -1652,6 +1673,9 @@ Art. 32 al. 2
 Art. 32 al. 3
 Art. 36 al. 1
 Art. 38 al. 3
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 40 al. 3
 Art. 40 al. 3
 Art. 41 al. 1
 Art. 41 al. 3
@@ -1681,6 +1705,7 @@ Conclus
 13-01-2015
 18-04-2012
 31-08-2006
+19-04-2016
 17-10-2006
 19-10-2011
 19-10-2011
@@ -1693,7 +1718,10 @@ Conclus
 29-05-2007
 18-04-2012
 18-04-2012
+19-10-2016
+19-10-2016
 12-06-2014
+19-10-2016
 12-06-2014
 12-06-2014
 18-04-2012
@@ -1720,6 +1748,7 @@ Entrada en vigur
 01-01-2016
 01-08-2012
 01-01-2008
+01-11-2016
 01-05-2007
 01-12-2012
 01-12-2012
@@ -1732,7 +1761,10 @@ Entrada en vigur
 01-01-2008
 01-08-2012
 01-08-2012
+01-11-2016
+01-11-2016
 01-08-2014
+01-11-2016
 01-08-2014
 01-08-2014
 01-08-2012
@@ -1761,6 +1793,7 @@ midada
 midada
 midada
 midada
+midada
 aboliziun
 aboliziun
 midada dal titel
@@ -1771,7 +1804,10 @@ midada
 integraziun
 midada
 aboliziun
+midada
+midada
 integraziun
+midada
 midada
 aboliziun
 integraziun
@@ -1796,6 +1832,10 @@ midada
 Publicaziun en la CUL
 2015-002
 2007, 1043
+2016-020
 2010, 4820
+2016-024
+2016-024
+2016-024
 2015-014
 -
