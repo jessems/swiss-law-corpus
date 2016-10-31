@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50172/it"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50175/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 gennaio 2016)
+del 8 dicembre 2005 (stato 1 novembre 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti l'art. 32 cpv. 1 della Costituzione cantonale2) e l'art. 69 della legge sul Gran
@@ -285,7 +285,7 @@ misura in cui venga toccata la loro sfera di attività, ai tribunali cantonali.
 Art. 16
 Pubblicità e informazione
 1
-Le sedute delle commissioni ed i loro protocolli non sono pubblici.
+Le sedute delle commissioni non sono pubbliche. *
 2
 Mediante un portavoce da loro designato le commissioni informano l'opinione pubblica in merito all'andamento delle deliberazioni, se queste sono di considerevole interesse pubblico.
 Art. 17
@@ -650,20 +650,20 @@ più alta. Questa regolamentazione vale anche per il rimborso viaggi.
 Art. 40
 Indennità per spese e tempo di trasferta
 1
-Per la trasferta alle sedute del Gran Consiglio vengono rimborsate ai deputati le
-spese di viaggio effettive, vale a dire ferrovia in prima classe, autopostale e auto privata (indennità per chilometro secondo le disposizioni vigenti per il personale del
-Cantone).
+Per la trasferta alle sedute del Gran Consiglio, a ogni deputato in Gran Consiglio
+viene corrisposta un'indennità per spese di viaggio pari a 70 centesimi per chilometro di strada per la distanza tra il domicilio e il luogo della seduta e ritorno. *
 
 12
 
 170.140
 2
 
-Oltre alle spese di trasferta effettive, ai deputati al Gran Consiglio viene corrisposta
-un'indennità per tempo di trasferta dello stesso ammontare.
+Oltre all'indennità per spese di viaggio conformemente al capoverso 1, ai deputati
+in Gran Consiglio viene corrisposta un'indennità per tempo di trasferta dello stesso
+ammontare. *
 3
-Se non possono essere fatte valere spese di viaggio effettive, ai deputati al Gran
-Consiglio per la trasferta dal domicilio al luogo della seduta del Gran Consiglio viene versata un'indennità per tempo di trasferta pari all'indennità per chilometro. *
+Ai granconsiglieri che viaggiano come passeggeri in un'automobile condivisa viene
+corrisposta un'indennità per tempo di trasferta pari all'indennità per chilometro conformemente al capoverso 1. *
 
 2.6.2. Commissioni
 Art. 41
@@ -1283,6 +1283,10 @@ Decisione
 12.06.2014
 13.01.2015
 11.02.2015
+19.04.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
 26
 
@@ -1324,6 +1328,10 @@ Entrata in vigore
 01.08.2014
 01.01.2016
 01.04.2015
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
 
 Elemento
 atto normativo
@@ -1363,6 +1371,10 @@ Art. 41 cpv. 3
 Art. 43 cpv. 1
 Art. 3 cpv. 1
 Art. 62a cpv. 2
+Art. 16 cpv. 1
+Art. 40 cpv. 1
+Art. 40 cpv. 2
+Art. 40 cpv. 3
 
 Cambiamento
 prima versione
@@ -1402,12 +1414,20 @@ abrogazione
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2007, 1043
 2010, 4820
 2015-002
 2015-014
+2016-020
+2016-024
+2016-024
+2016-024
 
 170.140
 
@@ -1417,6 +1437,7 @@ atto normativo
 Art. 3 cpv. 1
 Art. 11 cpv. 4, i)
 Art. 11 cpv. 4, u)
+Art. 16 cpv. 1
 Art. 22 cpv. 2, c)
 Art. 22 cpv. 3, b)
 Art. 22 cpv. 3, e)
@@ -1429,6 +1450,9 @@ Art. 32 cpv. 2
 Art. 32 cpv. 3
 Art. 36 cpv. 1
 Art. 38 cpv. 3
+Art. 40 cpv. 1
+Art. 40 cpv. 2
+Art. 40 cpv. 3
 Art. 40 cpv. 3
 Art. 41 cpv. 1
 Art. 41 cpv. 3
@@ -1456,6 +1480,7 @@ Decisione
 13.01.2015
 18.04.2012
 31.08.2006
+19.04.2016
 17.10.2006
 19.10.2011
 19.10.2011
@@ -1468,7 +1493,10 @@ Decisione
 29.05.2007
 18.04.2012
 18.04.2012
+19.10.2016
+19.10.2016
 12.06.2014
+19.10.2016
 12.06.2014
 12.06.2014
 18.04.2012
@@ -1495,6 +1523,7 @@ Entrata in vigore
 01.01.2016
 01.08.2012
 01.01.2008
+01.11.2016
 01.05.2007
 01.12.2012
 01.12.2012
@@ -1507,7 +1536,10 @@ Entrata in vigore
 01.01.2008
 01.08.2012
 01.08.2012
+01.11.2016
+01.11.2016
 01.08.2014
+01.11.2016
 01.08.2014
 01.08.2014
 01.08.2012
@@ -1536,6 +1568,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 abrogazione
 abrogazione
 modifica titolo
@@ -1546,7 +1579,10 @@ modifica
 introduzione
 modifica
 abrogazione
+modifica
+modifica
 introduzione
+modifica
 modifica
 abrogazione
 introduzione
@@ -1571,7 +1607,11 @@ modifica
 Rimando AGS
 2015-002
 2007, 1043
+2016-020
 2010, 4820
+2016-024
+2016-024
+2016-024
 2015-014
 -
 

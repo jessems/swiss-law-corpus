@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50172/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/50175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-Vom 8. Dezember 2005 (Stand 1. Januar 2016)
+Vom 8. Dezember 2005 (Stand 1. November 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 32 Abs. 1 der Kantonsverfassung 2) und Art. 69 des Gesetzes über
@@ -286,7 +286,7 @@ erhalten nur die Kommissionsmitglieder, die Regierung und, soweit ihr Aufgabenbe
 Art. 16
 Öffentlichkeit und Information
 1
-Die Kommissionssitzungen und deren Protokolle sind nicht öffentlich.
+Die Kommissionssitzungen sind nicht öffentlich. *
 2
 Die Kommissionen orientieren durch eine von ihnen bezeichnete Sprecherin oder
 durch einen von ihnen bezeichneten Sprecher die Öffentlichkeit über den Verlauf der
@@ -448,9 +448,8 @@ Art. 26
 Kommission für Justiz und Sicherheit
 1. Grösse, Aufgaben und Zuständigkeiten
 1
-Die Kommission für Justiz und Sicherheit prüft und überwacht die Geschäftsführung der kantonalen Gerichte sowie der Aufsichtskommissionen über die Notare
-und die Rechtsanwälte und berät deren Geschäftsberichte vor. Sie besteht aus elf
-Mitgliedern.
+Die Kommission für Justiz und Sicherheit prüft und überwacht die Geschäftsführung der kantonalen Gerichte sowie der Aufsichtskommissionen über die Notare und
+die Rechtsanwälte und berät deren Geschäftsberichte vor. Sie besteht aus elf Mitgliedern.
 2
 Sie berät zuhanden des Grossen Rates insbesondere folgende Angelegenheiten vor:
 a)
@@ -655,13 +654,11 @@ zum höheren Ansatz, ausgerichtet. Diese Regelung gilt auch für die Reiseentsch
 Art. 40
 Reisekosten- und Reisezeitentschädigung
 1
-Für Reisen zu den Ratssitzungen werden den Mitgliedern des Grossen Rates die effektiven Reisespesen vergütet, das heisst Bahn erste Klasse, Postauto und Privatauto
-(Kilometerentschädigung nach den für das kantonale Personal geltenden Bestimmungen).
+Für Reisen zu den Ratssitzungen erhält jedes Mitglied des Grossen Rates eine Rei sekostenentschädigung von 70 Rappen pro Strassenkilometer für die Distanz zwischen Wohnsitz und Sitzungsort und zurück. *
 2
-Den Mitgliedern des Grossen Rates wird zusätzlich zu den effektiven Reisespesen
-eine Reisezeitentschädigung in gleicher Höhe entrichtet.
+Die Mitglieder des Grossen Rates erhalten zusätzlich zur Reisekostenentschädigung gemäss Absatz 1 eine Reisezeitentschädigung in gleicher Höhe. *
 3
-Können keine effektiven Reisespesen geltend gemacht werden, wird den Mitgliedern des Grossen Rates eine Reisezeitentschädigung in der Höhe der Kilometerentschädigung für die Reise vom Wohnsitz zum Ort der Ratssitzung entrichtet. *
+Die Mitfahrerinnen und Mitfahrer in einer Fahrgemeinschaft erhalten eine Reisezeitentschädigung in der Höhe der Kilometerentschädigung gemäss Absatz 1. *
 
 2.6.2. Kommissionen
 Art. 41
@@ -671,8 +668,8 @@ Taggeld und Spesenentschädigung
 1
 Die Mitglieder der Kommissionen des Grossen Rates erhalten für ihre Anwesenheit
 bei Sitzungen, die nicht während der Session stattfinden, die gleichen Taggelder,
-Spesen-, Reisekosten- und Reisezeitentschädigungen wie die Ratsmitglieder
-während der Session. Die Präsidentinnen und Präsidenten der ständigen Kommissionen erhalten zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage. *
+Spesen-, Reisekosten- und Reisezeitentschädigungen wie die Ratsmitglieder während der Session. Die Präsidentinnen und Präsidenten der ständigen Kommissionen
+erhalten zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage. *
 2
 Die Spesenentschädigung beträgt für die Teilnahme an Kommissionssitzungen ausserhalb der Session 60 Franken. Kann der Wohnsitz nach Schluss der Kommissions sitzung bei Benützung der öffentlichen Verkehrsmittel nicht erreicht werden, beträgt
 die Spesenentschädigung 210 Franken. Das Gleiche gilt, wenn ein Ratsmitglied bei
@@ -681,12 +678,14 @@ erscheinen kann.
 3
 …*
 4
-Die Präsidentenkonferenz kann Kommissionspräsidenten oder allenfalls auch andern Kommissionsmitgliedern bei besonders starker Inanspruchnahme ausnahmsweise eine zusätzliche Entschädigung zusprechen.
+Die Präsidentenkonferenz kann Kommissionspräsidenten oder allenfalls auch
+andern Kommissionsmitgliedern bei besonders starker Inanspruchnahme ausnahmsweise eine zusätzliche Entschädigung zusprechen.
 Art. 41a *
 2. Redaktionskommission
 1
 Die Mitglieder der Redaktionskommission des Grossen Rates erhalten für ihre Anwesenheit bei Sitzungen, die nicht während der Session stattfinden, ein Taggeld von
 600 Franken.
+
 13
 
 170.140
@@ -695,8 +694,7 @@ Art. 42
 1
 Die Mitglieder der Geschäftsprüfungskommission, welche an mindestens zwei
 Drittel der Sitzungen eines Amtsjahres teilnehmen, haben zudem Anspruch auf ein
-Fixum von 4000 Franken je Amtsjahr. Die Präsidentin oder der Präsident erhält
-zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage.
+Fixum von 4000 Franken je Amtsjahr. Die Präsidentin oder der Präsident erhält zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage.
 2
 Hinsichtlich der Spesen- und Reiseentschädigung bei Sitzungen ist die für andere
 Kommissionen geltende Regelung anwendbar. Davon ausgenommen sind Augenscheine und Besichtigungen, bei welchen die effektiven Spesen vergütet werden.
@@ -957,8 +955,7 @@ werden, in Wiedererwägung gezogen werden.
 2
 
 Auf die Wiedererwägung ist einzutreten, wenn sie mit Zweidrittelmehrheit der
-Stimmenden beschlossen wird. Für die Abstimmung über den materiellen Antrag
-genügt die Mehrheit der Stimmen, wenn keine andere Vorschrift besteht.
+Stimmenden beschlossen wird. Für die Abstimmung über den materiellen Antrag genügt die Mehrheit der Stimmen, wenn keine andere Vorschrift besteht.
 3
 Bei Beschlüssen zur Geschäftsordnung genügt die einfache Mehrheit.
 4
@@ -1308,6 +1305,10 @@ Beschluss
 12.06.2014
 13.01.2015
 11.02.2015
+19.04.2016
+19.10.2016
+19.10.2016
+19.10.2016
 
 Inkrafttreten
 01.08.2006
@@ -1347,6 +1348,10 @@ Inkrafttreten
 01.08.2014
 01.01.2016
 01.04.2015
+01.11.2016
+01.11.2016
+01.11.2016
+01.11.2016
 
 Element
 Erlass
@@ -1386,6 +1391,10 @@ Art. 41 Abs. 3
 Art. 43 Abs. 1
 Art. 3 Abs. 1
 Art. 62a Abs. 2
+Art. 16 Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 40 Abs. 3
 
 Änderung
 Erstfassung
@@ -1425,12 +1434,20 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2007, 1043
 2010, 4820
 2015-002
 2015-014
+2016-020
+2016-024
+2016-024
+2016-024
 
 27
 
@@ -1442,6 +1459,7 @@ Erlass
 Art. 3 Abs. 1
 Art. 11 Abs. 4, i)
 Art. 11 Abs. 4, u)
+Art. 16 Abs. 1
 Art. 22 Abs. 2, c)
 Art. 22 Abs. 3, b)
 Art. 22 Abs. 3, e)
@@ -1454,6 +1472,9 @@ Art. 32 Abs. 2
 Art. 32 Abs. 3
 Art. 36 Abs. 1
 Art. 38 Abs. 3
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 40 Abs. 3
 Art. 40 Abs. 3
 Art. 41 Abs. 1
 Art. 41 Abs. 3
@@ -1483,6 +1504,7 @@ Beschluss
 13.01.2015
 18.04.2012
 31.08.2006
+19.04.2016
 17.10.2006
 19.10.2011
 19.10.2011
@@ -1495,7 +1517,10 @@ Beschluss
 29.05.2007
 18.04.2012
 18.04.2012
+19.10.2016
+19.10.2016
 12.06.2014
+19.10.2016
 12.06.2014
 12.06.2014
 18.04.2012
@@ -1522,6 +1547,7 @@ Inkrafttreten
 01.01.2016
 01.08.2012
 01.01.2008
+01.11.2016
 01.05.2007
 01.12.2012
 01.12.2012
@@ -1534,7 +1560,10 @@ Inkrafttreten
 01.01.2008
 01.08.2012
 01.08.2012
+01.11.2016
+01.11.2016
 01.08.2014
+01.11.2016
 01.08.2014
 01.08.2014
 01.08.2012
@@ -1563,6 +1592,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 Titel geändert
@@ -1573,7 +1603,10 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
 eingefügt
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -1598,6 +1631,10 @@ geändert
 AGS Fundstelle
 2015-002
 2007, 1043
+2016-020
 2010, 4820
+2016-024
+2016-024
+2016-024
 2015-014
 -
