@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Gesetz über die Finanzaufsicht"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/43648/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/43650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8137"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.300
 
 Gesetz über die Finanzaufsicht (GFA)
-Vom 19. Oktober 2011 (Stand 1. März 2012)
+Vom 19. Oktober 2011 (Stand 1. November 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -136,8 +136,9 @@ Unterstützung und Information der Geschäftsprüfungskommission
 Die Finanzkontrolle unterstützt die Aufsichtstätigkeit der Geschäftsprüfungskommission im Rahmen ihrer Möglichkeiten und nach Massgabe des dieser Kommission
 übertragenen Auftrages.
 2
-Sie erteilt der Geschäftsprüfungskommission jede Auskunft, welche für die Ausübung der Oberaufsicht dienlich ist. Sie stellt ihr auf Verlagen alle Beschlüsse der Regierung, der Departemente und des Kantons- und des Verwaltungsgerichts, welche
-die Überwachung der Budgetkredite und den Finanzhaushalt betreffen, zur Verfügung. Ferner unterbreitet sie der Geschäftsprüfungskommission alle Prüfungsberichte und die dazugehörige Korrespondenz, und leitet ihr die Entscheide über die Erledigung von Beanstandungen und Anträgen zu.
+Sie erteilt der Geschäftsprüfungskommission jede Auskunft, welche für die Ausübung der Oberaufsicht dienlich ist. Sie stellt ihr auf Verlagen alle Beschlüsse der
+Regierung, der Departemente und des Kantons- und des Verwaltungsgerichts, welche die Überwachung der Budgetkredite und den Finanzhaushalt betreffen, zur Verfügung. Ferner unterbreitet sie der Geschäftsprüfungskommission alle Prüfungsberichte und die dazugehörige Korrespondenz, und leitet ihr die Entscheide über die
+Erledigung von Beanstandungen und Anträgen zu.
 3
 Sie legt der Geschäftsprüfungskommission jeweils ein Verzeichnis über sämtliche
 erstellte Prüfungsberichte und die dazugehörige Korrespondenz vor. Über länger
@@ -205,6 +206,8 @@ kantonale Dienststelle, das zuständige Departement, die Standeskanzlei, das
 Kantons- oder das Verwaltungsgericht und an das Departement für Finanzen und
 Gemeinden. Bei Revisionsstellenmandaten richtet sich der Bericht an das zuständige
 Organ.
+3
+Die Berichte der Finanzkontrolle und die dazugehörigen Unterlagen sind nicht öf fentlich zugänglich im Sinne des Gesetzes über das Öffentlichkeitsprinzip. *
 Art. 15
 Beanstandungen
 1
@@ -238,7 +241,6 @@ betreffen.
 3
 Bis zur endgültigen Erledigung einer Beanstandung oder eines Antrages der Finanzkontrolle dürfen weder Zahlungen geleistet noch Verpflichtungen eingegangen
 werden, welche Gegenstand des Verfahrens bilden.
-
 5
 
 710.300
@@ -325,37 +327,45 @@ Mit RB vom 13. Februar 2012 auf den 1. März 2012 in Kraft gesetzt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.10.2011
+19.04.2016
 
 8
 
 Inkrafttreten
 01.03.2012
+01.11.2016
 
 Element
 Erlass
+Art. 14 Abs. 3
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
--
+2016-019
 
 710.300
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 14 Abs. 3
 
 Beschluss
 19.10.2011
+19.04.2016
 
 Inkrafttreten
 01.03.2012
+01.11.2016
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
--
+2016-019
 
 9
