@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Verordnung vom 9. Dezember 2011 über die Informatik und Telekommunikation in der Bundesverwaltung (Bundesinformatikverordnung, BinfV)"
 short: "BinfV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20160701-de-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20161101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Bundesverwaltung
 172.010.58
 
 (Bundesinformatikverordnung, BinfV)
-vom 9. Dezember 2011 (Stand am 1. Juli 2016)
+vom 9. Dezember 2011 (Stand am 1. November 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -663,6 +663,28 @@ Musterverträge
 
 Der Auftraggeber orientiert sich für den externen Bezug von IKT-Leistungen an den
 bestehenden Musterverträgen.
+Art. 26a11
+
+Zugänglichmachen von Daten für externe IKT-Leistungserbringer
+
+1 Daten, die nicht allgemein zugänglich sind, dürfen externen IKT-Leistungserbrin-
+
+gern unter den folgenden Voraussetzungen zugänglich gemacht werden:
+a.
+
+Es ist zur Erbringung der IKT-Leistung erforderlich.
+
+b.
+
+Die für die Daten verantwortliche Behörde hat schriftlich zugestimmt.
+
+c.
+
+Es wurden angemessene vertragliche, organisatorische und technische Vorkehrungen getroffen, um eine weitere Verbreitung der Daten zu verhindern.
+
+2 Macht die für die Daten verantwortliche Behörde die Daten selber zugänglich, so
+
+ist für die Zustimmung nach Absatz 1 Buchstabe b ihre vorgesetzte Stelle zuständig.
 
 6. Kapitel: Finanzielle Führung der IKT und Informatikrevision
 Art. 27
@@ -671,10 +693,32 @@ Finanzielle Führung der IKT
 
 1 Die Budgetierung und die Verrechnung der IKT-Mittel erfolgt grundsätzlich de-
 
-zentral nach den Vorgaben des Finanzhaushaltgesetzes vom 7. Oktober 200511.
+zentral nach den Vorgaben des Finanzhaushaltgesetzes vom 7. Oktober 200512.
 2 Das ISB führt zentral eingestellte Mittel zur Bereitstellung von Standarddiensten.
 
 Der Betrieb der Standarddienste wird in der Regel dezentral durch die Leistungsbezüger budgetiert und diesen entsprechend dem Leistungsbezug verrechnet. Die
+8
+9
+
+10
+11
+12
+
+10
+
+SR 172.056.11
+[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093
+Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012
+(SR 172.056.15).
+SR 172.010.21
+Eingefügt durch Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016
+(AS 2016 3445).
+SR 611.0
+
+Bundesinformatikverordnung
+
+172.010.58
+
 Leistungsbezüger nehmen die Mengen- und Qualitätssteuerung für die Standarddienste im Rahmen der Service-Level-Agreements (Leistungsvereinbarungen) wahr.
 3 Das ISB führt zentral eingestellte Mittel für Informatikvorhaben, die gemäss Planung von den Verwaltungseinheiten nicht selber finanziert werden können.
 4 Es führt zentral eingestellte Mittel für nicht planbare Vorhaben.
@@ -688,31 +732,13 @@ Informatikrevision
 3 Die Departemente und die Bundeskanzlei können der EFK einzelne Gegenstände
 
 zur Informatikrevision vorschlagen.
-8
-9
-
-10
-11
-
-10
-
-SR 172.056.11
-[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093
-Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012
-(SR 172.056.15).
-SR 172.010.21
-SR 611.0
-
-Bundesinformatikverordnung
-
-172.010.58
 
 7. Kapitel: Schlussbestimmungen
 Art. 29
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Bundesinformatikverordnung vom 26. September 200312 wird aufgehoben.
+1 Die Bundesinformatikverordnung vom 26. September 200313 wird aufgehoben.
 2 Die Änderung bisherigen Rechts ist im Anhang geregelt.
 
 Art. 30
@@ -721,7 +747,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-12
+13
 
 [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491]
 
@@ -736,9 +762,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…13
+…14
 
-13
+14
 
 12
 
