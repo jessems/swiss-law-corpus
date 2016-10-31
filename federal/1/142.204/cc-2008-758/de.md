@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2016-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160802/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160802-de-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 2. August 2016)
+vom 22. Oktober 2008 (Stand am 1. November 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -76,8 +76,7 @@ verfügen.
 
 b.
 
-Sie müssen die ausländerrechtlichen Zulassungsvoraussetzungen für den
-beabsichtigten Aufenthaltszweck erfüllen.
+Sie müssen die ausländerrechtlichen Zulassungsvoraussetzungen für den beabsichtigten Aufenthaltszweck erfüllen.
 
 4 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) und das
 
@@ -2060,15 +2059,13 @@ und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates f�
 e.
 
 Abkommen vom 28. April 2005148 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
-und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
-Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
-Gemeinschaft basieren;
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 f.
 
 Protokoll vom 28. Februar 2008149 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
-der Europäischen Union und der Europäischen Gemeinschaft über die
+der Europäischen Union und der Europäischen Gemeinschaft über die Asso-
 
 Fassung gemäss Ziff. I der V vom 18. Sept. 2015, in Kraft seit 15. Okt. 2015
 (AS 2015 3723).
@@ -2085,8 +2082,7 @@ SR 0.362.311
 
 Migration
 
-Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung,
-Anwendung und Entwicklung des Schengen-Besitzstands.
+ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 30
 
@@ -2121,96 +2117,99 @@ Migration
 Anhang 3151
 (Art. 4 Abs. 4 Bst. b)
 
-Staaten und Gebietskörperschaften, deren Angehörige
-ab dem achten Tag der Erwerbstätigkeit oder ab dem ersten Tag
+Staaten und Gebietskörperschaften, deren Angehörige ab
+dem achten Tag der Erwerbstätigkeit oder ab dem ersten Tag
 der Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
 im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder
-Haushalten, im Überwachungs- und Sicherheitsdienst oder
-im Erotikgewerbe der Visumpflicht unterliegen
+Haushalten, im Überwachungs- und Sicherheitsdienst oder im
+Erotikgewerbe der Visumpflicht unterliegen
 Antigua und Barbuda
 
-Palau
+Nicaragua
 
 Argentinien
 
-Panama
+Palau
 
 Australien
 
-Paraguay
+Panama
 
 Bahamas
 
-Peru
+Paraguay
 
 Barbados
 
-Republik Korea
+Peru
 
 Brasilien
 
-Samoa
+Republik Korea
 
 Chile
 
-Seychellen
+Samoa
 
 Costa Rica
 
-St. Kitts und Nevis
+Seychellen
 
 Dominica
 
-St. Lucia
+St. Kitts und Nevis
 
 El Salvador
 
-St. Vincent und die Grenadinen
+St. Lucia
 
 Grenada
 
-Timor-Leste
+St. Vincent und die Grenadinen
 
 Guatemala
 
-Tonga
+Timor-Leste
 
 Honduras
 
-Trinidad und Tobago
+Tonga
 
 Hongkong
 
-Tuvalu
+Trinidad und Tobago
 
 Israel
 
-Uruguay
+Tuvalu
 
 Kanada
 
-Vanuatu
+Uruguay
 
 Kiribati
 
-Venezuela
+Vanuatu
 
 Kolumbien
 
-Vereinigte Arabische Emirate
+Venezuela
 
 Kroatien
 
-Vereinigte Staaten
+Vereinigte Arabische Emirate
 
 Macau
+
+Vereinigte Staaten
+
 Marshallinseln
 Mauritius
 Mexiko
-Nicaragua
+Mikronesien
 151
 
 32
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1867). Fassung gemäss Ziff. I
-der V des EJPD vom 6. Juli 2016, in Kraft seit 2. Aug. 2016 (AS 2016 2635).
+der V des EJPD vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3539).

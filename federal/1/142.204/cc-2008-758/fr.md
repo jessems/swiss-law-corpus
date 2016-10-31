@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2016-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160802-fr-pdf-a.pdf"
+version: "2016-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 2 août 2016)
+du 22 octobre 2008 (Etat le 1er novembre 2016)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -422,8 +422,8 @@ Entrée et octroi de visas. O
 142.204
 
 Section 3
-Déclaration de prise en charge, assurance médicale de voyage et
-autres garanties39
+Déclaration de prise en charge, assurance médicale de voyage
+et autres garanties39
 Art. 7
 
 Déclaration de prise en charge
@@ -2173,89 +2173,92 @@ Entrée et octroi de visas. O
 Annexe 3151
 (art. 4, al. 4, let. b)
 
-Etats et collectivités territoriales dont les ressortissants
-sont soumis à l’obligation de visa dès le huitième jour où
-ils exercent une activité lucrative ou dès le premier jour
-s’ils travaillent dans la construction, le génie civil, le second
-œuvre, l’hôtellerie, la restauration, le nettoyage industriel
-ou domestique, la surveillance, la sécurité ou l’industrie du sexe
+Etats et collectivités territoriales dont les ressortissants sont
+soumis à l’obligation de visa dès le huitième jour où ils exercent
+une activité lucrative ou dès le premier jour s’ils travaillent
+dans la construction, le génie civil, le second œuvre, l’hôtellerie,
+la restauration, le nettoyage industriel ou domestique,
+la surveillance, la sécurité ou l’industrie du sexe
 Antigua-et-Barbuda
 
 Mexique
 
 Argentine
 
-Nicaragua
+Micronésie
 
 Australie
 
-Palaos
+Nicaragua
 
 Bahamas
 
-Panama
+Palaos
 
 Barbade
 
-Paraguay
+Panama
 
 Brésil
 
-Pérou
+Paraguay
 
 Canada
 
-République de Corée
+Pérou
 
 Chili
 
-Sainte-Lucie
+République de Corée
 
 Colombie
 
-Saint-Kitts-et-Nevis
+Sainte-Lucie
 
 Costa Rica
 
-Saint-Vincent-et-les-Grenadines
+Saint-Kitts-et-Nevis
 
 Croatie
 
-Samoa
+Saint-Vincent-et-les-Grenadines
 
 Dominique
 
-Seychelles
+Samoa
 
 El Salvador
 
-Timor-Leste
+Seychelles
 
 Emirats arabes unis
 
-Tonga
+Timor-Leste
 
 Etats-Unis
 
-Trinité-et-Tobago
+Tonga
 
 Grenade
 
-Tuvalu
+Trinité-et-Tobago
 
 Guatemala
 
-Uruguay
+Tuvalu
 
 Honduras
 
-Vanuatu
+Uruguay
 
 Hong Kong
 
-Venezuela
+Vanuatu
 
 Îles Marshall
+
+Venezuela
+
 Israël
 Kiribati
 Macao
@@ -2263,7 +2266,7 @@ Maurice
 151
 
 Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
-ch. I de l’O du DFJP du 6 juil. 2016, en vigueur depuis le 2 août 2016 (RO 2016 2635).
+ch. I de l’O du DFJP du 11 oct. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3539).
 
 31
 
