@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/127121/de"
+version: "2016-11-01"
+source: "https://www.lexfind.ch/tolv/127123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Polizei- und Militärdirektion
 (Organisationsverordnung POM; OrV POM)
-vom 18.10.1995 (Stand 01.08.2016)
+vom 18.10.1995 (Stand 01.11.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 30 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -270,12 +270,11 @@ Art. 10
 Amt für Justizvollzug (AJV) *
 1
 Das Amt für Justizvollzug *
-a
+a*
 
-erfüllt alle mit dem Freiheitsentzug und der Betreuung zusammenhängenden Aufgaben,
-b
-betreut über die Bewährungshilfe Angeschuldigte und Verurteilte, unter
-Einbezug ihrer Familien und der ihnen nahestehenden Personen, im Sinne der durchgehenden Betreuung und nach den Methoden der Sozialarbeit,
+erfüllt alle mit dem Freiheitsentzug und der Betreuung zusammenhängenden Aufgaben unter Vorbehalt von Artikel 11 Absatz 1 Buchstabe i,
+b * betreut über die Bewährungshilfe Beschuldigte und Verurteilte, unter Einbezug ihrer Familien und der ihnen nahestehenden Personen, im Sinne
+der durchgehenden Betreuung und nach den Methoden der Sozialarbeit,
 c
 ist für Planung, Konzipierung, Führung und Betrieb von Vollzugsanstalten
 und Jugendheimen verantwortlich,
@@ -300,6 +299,7 @@ e* …
 f* …
 g * ist Passstelle des Kantons und führt die Ausweiszentren;
 h* …
+i * vollzieht die strafrechtliche Landesverweisung.
 2
 Das Amt besorgt das Finanz-, Rechnungs- und Personalwesen, die Informatik, das Controlling sowie weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich.
 
@@ -638,6 +638,9 @@ Beschluss
 08.06.2016
 08.06.2016
 08.06.2016
+14.09.2016
+14.09.2016
+14.09.2016
 
 10
 Inkrafttreten
@@ -658,6 +661,9 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.11.2016
+01.11.2016
+01.11.2016
 
 Element
 Art. 7 Abs. 1, r
@@ -677,6 +683,9 @@ Art. 2 Abs. 1, c
 Art. 10
 Art. 10 Abs. 1
 Anhang 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, b
+Art. 11 Abs. 1, i
 
 Änderung
 eingefügt
@@ -696,6 +705,9 @@ geändert
 Titel geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 08-122
@@ -715,6 +727,9 @@ BAG-Fundstelle
 16-042
 16-042
 16-042
+16-060
+16-060
+16-060
 
 11
 
@@ -755,6 +770,8 @@ Art. 9 Abs. 1, d
 Art. 9 Abs. 1, e
 Art. 10
 Art. 10 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, b
 Art. 10 Abs. 1, d
 Art. 11
 Art. 11 Abs. 1
@@ -762,8 +779,6 @@ Art. 11 Abs. 1, a
 Art. 11 Abs. 1, d
 Art. 11 Abs. 1, e
 Art. 11 Abs. 1, f
-Art. 11 Abs. 1, g
-Art. 11 Abs. 1, h
 
 Beschluss
 18.10.1995
@@ -799,13 +814,13 @@ Beschluss
 20.10.2004
 08.06.2016
 08.06.2016
+14.09.2016
+14.09.2016
 01.12.1999
 14.05.2008
 20.12.2000
 09.02.2011
 12.05.1999
-14.05.2008
-14.05.2008
 14.05.2008
 14.05.2008
 
@@ -843,13 +858,13 @@ Inkrafttreten
 01.01.2005
 01.08.2016
 01.08.2016
+01.11.2016
+01.11.2016
 01.04.2000
 01.08.2008
 01.01.2001
 01.05.2011
 01.01.2000
-01.08.2008
-01.08.2008
 01.08.2008
 01.08.2008
 
@@ -888,13 +903,13 @@ aufgehoben
 Titel geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-geändert
 aufgehoben
 
 BAG-Fundstelle
@@ -931,6 +946,8 @@ BAG-Fundstelle
 04-86
 16-042
 16-042
+16-060
+16-060
 00-8
 08-60
 01-9
@@ -938,11 +955,12 @@ BAG-Fundstelle
 99-48
 08-60
 08-60
-08-60
-08-60
 
 152.221.141
 Element
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 11 Abs. 1, i
 Art. 12
 Art. 12 Abs. 1
 Art. 12 Abs. 1, b
@@ -963,6 +981,9 @@ Anhang 1
 
 12
 Beschluss
+14.05.2008
+14.05.2008
+14.09.2016
 17.09.2003
 17.09.2003
 19.01.2000
@@ -982,6 +1003,9 @@ Beschluss
 08.06.2016
 
 Inkrafttreten
+01.08.2008
+01.08.2008
+01.11.2016
 01.01.2004
 01.01.2004
 01.01.2001
@@ -1001,6 +1025,9 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+geändert
+aufgehoben
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -1020,6 +1047,9 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+08-60
+08-60
+16-060
 03-88
 03-88
 00-15
