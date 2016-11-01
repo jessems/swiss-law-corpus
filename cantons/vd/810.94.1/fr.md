@@ -1,330 +1,386 @@
 ---
 jurisdiction: "VD"
 number: "810.94.1"
-title: "ARRÊTÉ d’application de la Convention intercantonale du 17 décembre 2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais"
+title: "RÈGLEMENT d’application de la Convention intercantonale du 17 décembre 2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/135712/fr"
+version: "2016-11-02"
+source: "https://www.lexfind.ch/tolv/255733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24243"
 format: "pdf"
 ---
 
-Adopté le 08.09.2010, entrée en vigueur le 01.07.2009 - Etat au 01.07.2009 (en vigueur)
+Entrée en vigueur dès le 02.11.2016 jusqu'au 30.09.2025 (Actuelle)
+Document généré le : 26.09.2025
 
-ARRÊTÉ
+RÈGLEMENT
 810.94.1
-d’application de la Convention intercantonale du 17 décembre 2008 sur l’Hôpital
-Riviera-Chablais, Vaud-Valais
-(A C-HIRC)
-du 8 septembre 2010
-
+d’application de la Convention intercantonale
+du 17 décembre 2008 sur l’Hôpital Riviera-Chablais, VaudValais, relatif à l’exploitation de l’établissement
+(RC- HIRC)
+du 2 novembre 2016
 LE CONSEIL D’ÉTAT DU CANTON DE VAUD
 LE CONSEIL D’ÉTAT DU CANTON DU VALAIS
-
-vu la Convention intercantonale du 17 décembre 2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais A
-vu le décret du 10 mars 2009 accordant une garantie pour un emprunt bancaire servant à financer le concours d’architecture
-et les études détaillées relatives à la création de l’Hôpital Riviera-Chablais, Vaud-Valais
-vu la décision portant sur le cautionnement de l’Etat du Valais pour le financement du concours d’architecture et des études
-détaillées relatives à la construction de l’Hôpital Riviera-Chablais Vaud-Valais sur le site de Rennaz du 10 février 2009
-vu les préavis du Département de la santé et de l’action sociale du Canton de Vaud et du Département des finances, des
-institutions et de la santé du Canton du Valais (ci-après : les départements)
+vu la Convention intercantonale du 17 décembre 2008 sur l'Hôpital Riviera-Chablais, VaudValais (ci-après : la Convention)
+vu que l'Hôpital Riviera-Chablais, Vaud-Valais exploite, depuis le 1er janvier 2014, six sites de
+soins aigus et de réadaptation (le Samaritain à Vevey, Aigle, Montreux, la Providence à Vevey,
+Mottex à Blonay et Monthey), situés respectivement sur les Cantons de Vaud et du Valais et
+qu'à terme, l'HRC exploitera trois sites (le site de soins aigus à Rennaz et deux antennes qui
+seront situées au Samaritain à Vevey et à Monthey) répartis sur les deux cantons précités
+vu les préavis du Département de la santé et de l'action sociale du Canton de Vaud et du
+Département de la santé, des affaires sociales et de la culture du Canton du Valais (ci-après :
+les départements)
 arrêtent
 
 Chapitre I
+Art. 1
 
 Dispositions générales
+Objet, but et champ d'application
 
-Art. 1
-Objet
-1
-Le présent arrêté fixe les dispositions d’application de la Convention intercantonale sur l’Hôpital Riviera-Chablais,
-Vaud-Valais (ci-après : l’Etablissement) Ajusqu’à ce qu’il soit formellement abrogé par une nouvelle réglementation qui
-portera sur le même objet.
-2
+1 Le présent règlement fixe les dispositions d'application de la Convention intercantonale sur l'Hôpital
 
-Au sens du présent arrêté, toute désignation de personne, de statut ou de fonction vise indifféremment un homme ou une
-femme.
-
-Chapitre II
-
-Autorités et organes compétents
+Riviera-Chablais, Vaud-Valais (ci-après : l'HRC) du 17 décembre 2008 relatives au fonctionnement de
+l'HRC.
 
 Art. 2
-Relation entre les départements et le Conseil d’Etablissement
+
+Principe
+
+1 A défaut de dispositions contraires dans la Convention, le présent règlement ou une législation
+
+spécifique, le droit du lieu du site est applicable.
+
 1
-Les Chefs de département rencontrent le Conseil d’Etablissement une fois par an au moins pour examiner en particulier
-l’avancement du projet. La rencontre est organisée par les départements.
+
 Art. 3
-Compétences des départements
-1
-Les départements sont compétents pour :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
 
-élaborer une feuille de route après consultation du Conseil d’Etablissement. Celle-ci indique les objectifs à
-atteindre et les échéances pour la mise en place de l’Etablissement ;
-prendre position sur la conformité de l’avancement du projet avec la feuille de route tous les six mois au
-moins ;
-approuver le programme général de construction, conformément aux planifications cantonales et au budget
-alloué ;
-prendre position sur les décisions de l’Etablissement susceptibles de modifier le programme général et/ou le
-calendrier de réalisation du projet ;
-transmettre aux deux Conseils d’Etat les rapports du Conseil d’Etablissement ;
-transmettre à l’Etablissement et à la commission de construction les décisions des autorités cantonales ;
-transmettre aux banques choisies par l’Etablissement les garanties nécessaires pour l’ouverture des crédits
-d’études et crédits d’ouvrage ;
-approuver les concepts financier, médical, de soins, médico-technique et logistique.
+Mise en œuvre du règlement
 
+1 Sous réserve des compétences des Conseils d'Etat vaudois et valaisan, les départements sont
+
+chargés de l'exécution du présent règlement. Ils édictent à cet effet les directives nécessaires.
+2 Les chefs de département rencontrent le Conseil d'Etablissement une fois par an au moins.
+
+Chapitre II
 Art. 4
-Compétences des Services de santé publique (SSP VD-VS)
-1
-Les SSP VD-VS sont compétents pour :
 
-810.94.1
-a.
-b.
-c.
-d.
-e.
+Autorisations
 
-A. d'applic. Hôpital Riviera-Chablais
+Autorisations d'exploiter et de diriger
 
-désigner leurs représentants siégeant au sein de la commission de construction avec voix consultative ;
-transmettre à l’Etablissement les informations nécessaires pour l’ouverture des crédits de concours et d’études
-et crédits d’ouvrage ;
-analyser et évaluer l’avancement des travaux – notamment sur la base de la feuille de route – à l’attention des
-deux départements, en se fondant sur les informations de l’Etablissement et de la commission de construction ;
-prendre position sur les projets de budget d’exploitation et d’investissement de l’Etablissement conformément à
-l’article 7 du présent arrêté et les intégrer au processus budgétaire de chacun des deux cantons ;
-analyser et évaluer les concepts financier, médical, de soins, médico-technique et logistique, puis les préaviser
-et les transmettre aux deux départements.
+1 L'HRC doit être au bénéfice d'une autorisation d'exploiter. Sa direction doit être au bénéfice d'une
+
+autorisation de diriger ; ces autorisations valent pour les différents sites de l'établissement.
+2 Les autorisations sont délivrées par le Canton de Vaud, conformément à sa législation.
+3 Le Canton de Vaud consulte préalablement le Canton du Valais.
 
 Art. 5
-Compétences du Conseil d’Etablissement
-1
-Le Conseil d’Etablissement est compétent pour :
-a.
-b.
-c.
-d.
-e.
-f.
 
-g.
-h.
-i.
-j.
+Autorisation de pratiquer des professionnels de la santé
 
-k.
+1 Les professionnels de la santé travaillant à l'HRC sont appelés à exercer sur les différents sites
 
-émettre un préavis à l’attention des départements pour l’élaboration d’une feuille de route sur l’avancement du
-projet ;
-mettre en œuvre la feuille de route et informer par écrit les SSP VD-VS sur l’avancement du projet –
-notamment sur les concepts financier, médical, de soins, médico-technique et logistique ;
-s’assurer, notamment auprès des banques, de l’octroi des crédits de concours et d’études ainsi que des crédits
-d’ouvrage et en assumer la gestion ;
-coordonner les actions et surveiller les travaux durant la phase de pré-exploitation en vue de l’ouverture de
-l’Etablissement ;
-élaborer le budget d’exploitation et d’investissement de l’Etablissement en respectant les instructions fixées par
-les deux cantons conformément à l’article 7 du présent arrêté ;
-collaborer avec les institutions sanitaires des deux cantons, notamment avec le Comité d’organisation
-stratégique de l’Hôpital Riviera et de l’Hôpital du Chablais dans le cadre de la mission de l’Etablissement
-définie par les planifications sanitaires cantonales des deux cantons ;
-prendre les contacts nécessaires avec les autorités cantonales et communales concernées par le projet de
-construction de l’Etablissement ;
-participer aux projets de développement relatifs à la mobilité donnant accès à l’Etablissement, notamment aux
-projets de transports publics ;
-négocier les tarifs avec les partenaires tarifaires y compris les SSP VD-VS ;
-gérer les ressources humaines et notamment désigner le directeur au moins six mois avant l’ouverture de
-l’Etablissement, après consultation des départements en charge de la santé dans les Cantons de Vaud et du
-Valais ;
-organiser l’activité de l’Etablissement, le regroupement des soins aigus sur un seul site, notamment en matière
-de ressources humaines et de matériel.
+vaudois et valaisan de l'établissement.
 
-2
+2 L'autorisation de pratiquer des professionnels est délivrée par l'autorité compétente au siège social
 
-Dans la gestion des ressources humaines, le Conseil d’Etablissement anticipera les changements consécutifs à la mise en
-exploitation et collaborera avec les établissements actuels en vue d’éviter un licenciement de personnel lors de son transfert
-vers le nouvel hôpital.
+de l'établissement, soit le Canton de Vaud, conformément à sa législation.
 
-Chapitre III
-
-Règles financières
+3 Le Canton de Vaud informe régulièrement le Canton du Valais des autorisations délivrées.
 
 Art. 6
-Financement de l’Etablissement
-1
-Le financement des charges de fonctionnement de l’Etablissement est réparti entre les deux cantons, à raison de 75% pour
-le Canton de Vaud et 25% pour le Canton du Valais.
-2
 
-En 2009 et 2010, les charges de fonctionnement de l’Etablissement sont financées par le crédit d’étude.
+Autres autorisations
 
-3
+1 Les autres autorisations nécessaires sont délivrées par l'autorité compétente au lieu du site
 
-Dès 2011 et jusqu’à la mise en exploitation de l’Etablissement, le financement des charges de fonctionnement fait l’objet
-d’une subvention de chacun des deux cantons.
+conformément à sa propre législation.
+
+Chapitre III
 Art. 7
-Budget de l’Etablissement
-1
-Le Conseil d’Etablissement établit un budget annuel d’exploitation et d’investissement de l’Etablissement.
-2
 
-Il le soumet aux SSP VD-VS pour prise de position jusqu’au 31 mars précédant le début de l’exercice concerné
+Relations contractuelles
 
-3
+Prestations
 
-Les deux Conseils d’Etat approuvent ce budget dans le cadre du processus budgétaire annuel des deux cantons, l’adoption
-définitive des budgets cantonaux par les Grands Conseils respectifs étant réservée.
-Art. 8
-Comptabilité du Conseil d’Etablissement
-1
-Le Conseil d’Etablissement établit la comptabilité pour son propre fonctionnement selon le plan comptable standard de
-H+.
+1 Les listes et mandats de prestations LAMal de l'établissement sont définis par les deux Conseils
 
-Conventions (établissements sanitaires)
+d'Etat selon la procédure respective de chaque canton.
 
-2
+2 Le contrat de prestations fixe les modalités d'exécution des mandats de prestations LAMal. Les
 
-810.94.1
-
-La comptabilité correspond à une année civile.
-
-3
-
-Le Conseil d’Etablissement transmet aux deux départements, au plus tard jusqu’au 30 avril suivant la clôture des comptes,
-un rapport annuel des comptes, ainsi que le rapport de gestion et le rapport de l’organe de révision.
-4
-
-Les comptes sont soumis au contrôle ordinaire de l’organe de révision.
-
-Art. 9
-Suivi et comptabilité de la commission de construction
-1
-La commission de construction établit une comptabilité de construction de l’Etablissement conformément aux
-recommandations du Centre suisse d’études pour la rationalisation de la construction (CRB), sous la supervision du Conseil
-d’Etablissement et des départements.
-2
-
-La commission de construction transmet chaque semestre aux deux départements son rapport sur la construction.
-
-3
-
-Le compte de construction annuel est soumis au contrôle restreint de l’organe de révision.
+départements concluent annuellement avec l'HRC un contrat de prestations tripartite.
 
 Chapitre IV
+Art. 8
 
-Mission de l’Etablissement
+Système de financement
+
+Prestations LAMal
+
+1 Les cantons participent au financement des prestations stationnaires LAMal de leurs assurés
+
+relevant de l'assurance obligatoire des soins selon les modalités définies dans le contrat de
+prestations. Les deux départements édictent des règles communes.
+
+2
+
+Art. 9
+
+Prestations relevant d'autres assurances sociales
+
+1 Les Cantons de Vaud et du Valais participent au financement des prestations stationnaires de leurs
+
+assurés relevant d'autres assurances sociales (LAA, LAM, LAI) selon les modalités définies dans le
+contrat de prestations. Les deux départements édictent des règles communes.
 
 Art. 10
-Mise en œuvre de la mission générale (mandat)
-1
-Afin de mettre en œuvre la mission générale prévue par les planifications des deux cantons, l’Etablissement élabore les
-concepts financier, médical, de soins, médico-technique et logistique, puis les soumet aux SSP VD-VS pour approbation.
-2
 
-Ces concepts comprennent :
-a.
-b.
-c.
+Prestations d'intérêt général
 
-l’analyse des avantages et des inconvénients de la sous-traitance de certaines tâches, notamment la stérilisation,
-la pharmacie et le laboratoire ;
-la prise en compte des organisations architecturales ;
-l’analyse des besoins en personnel et en formation.
+1 La participation des Cantons de Vaud et du Valais aux coûts d'exploitation ou d'investissements des
+
+prestations d'intérêt général (PIG) de l'HRC porte, dans la limite des disponibilités budgétaires, sur des
+prestations dont le financement ne peut être assuré malgré une gestion rationnelle et efficace.
+2 Les coûts de formation universitaire et de recherche de l'HRC au sens de l'article 49, alinéa 3 LAMal
+
+sont financés par les cantons conformément aux modalités édictées par les deux départements.
+
+3 Les deux départements déterminent annuellement par voie budgétaire les montants retenus pour les
+
+PIG communes. Le financement est en principe réparti à raison de 75 pour cent pour le Canton de Vaud
+et 25 pour cent pour le Canton du Valais.
+4 Chaque département peut demander et financer des PIG particulières.
 
 Art. 11
-Conventions de collaboration
-1
-Dans la perspective de la mise en exploitation de l’Etablissement, le Conseil d’Etablissement peut conclure des
-conventions de collaboration avec des tiers, notamment des établissements sanitaires de droit public ou privé, reconnus
-d’intérêt public ou non, ayant des missions semblables. Il tient une liste des conventions ainsi conclues.
-2
 
-Ces conventions sont transmises aux départements pour information.
+Autres subventions
+
+1 Les départements peuvent octroyer d'autres subventions dans la limite des disponibilités budgétaires,
+
+sur la base d'un dossier détaillé et argumenté.
+
+2 Les départements fixent les modalités dans le contrat de prestations.
+
+Art. 12
+
+Conventions tarifaires
+
+1 Toutes les prestations sont facturées avec des tarifs identiques pour les patients valaisans et
+
+vaudois conformément aux articles 16 et 17 de la Convention.
+
+2 Les conventions tarifaires, au sens de la LAMal, signées par l'HRC sont soumises à l'approbation du
+
+Conseil d'Etat vaudois. Le Département de la santé du Canton du Valais est consulté.
+
+3 En cas d'absence de convention tarifaire au sens de la LAMal, les deux Conseils d'Etat fixent le tarif.
+
+Art. 13
+
+Contrôle des investissements
+
+1 L'HRC soumet, pour approbation, aux deux Conseils d'Etat, au minimum chaque deux ans, un plan
+
+quadriennal de ses investissements. Ce plan doit être transmis pour la première fois, le 31 août 2020.
+2 L'HRC peut décider d'investissements non approuvés dans le plan quadriennal, mais justifiés par des
+
+événements exceptionnels. Ces investissements sont soumis aux deux Conseils d'Etat pour
+approbation si leur montant, par objet, est supérieur à 2 millions de francs.
+
+3 L'acquisition d'équipements médico-techniques est soumise aux dispositions légales en vigueur dans
+
+le Canton de Vaud en particulier au décret du 29 septembre 2015 sur la régulation des équipements
+médico-techniques lourds pour sa durée de validité. Avant de rendre sa décision, l'autorité vaudoise
+compétente prend l'avis du département de la santé valaisan.
 
 3
 
-Les conventions susceptibles d’avoir des répercussions financières ou susceptibles de modifier la mission de
-l’Etablissement doivent être soumises aux départements pour approbation avant leur conclusion.
+Art. 14
+
+Principes de comptabilisation relatifs aux investissements
+
+1 Les investissements de l'HRC sont activés au bilan.
+2 La part de la rémunération des prestations liées aux investissements excédant les charges
+
+d'investissement est comptabilisée dans un fonds affecté aux investissements au passif du bilan.
+3 Les principes de comptabilisation relatifs aux investissements sont réévalués périodiquement et font
+
+l'objet d'une directive des départements.
+
+Art. 15
+
+Plan comptable et principes comptables
+
+1 Les comptes financiers et analytiques de l'HRC répondent aux exigences du présent règlement, de la
+
+législation fédérale et aux recommandations de l'association faîtière des hôpitaux H+, notamment
+Swiss GAAP FER et Rekole.
+2 Les financements cantonaux doivent être comptabilisés distinctement.
+
+3 Les départements peuvent préciser certaines exigences cantonales dans une directive commune.
+
+Art. 16
+
+Approbation des budgets et des comptes
+
+1 L'HRC établit annuellement un budget d'exploitation et un budget d'investissements conformément
+
+aux modalités et calendriers définis dans le contrat de prestations en vue de leur approbation par les
+Conseils d'Etat.
+2 Le Conseil d'Etablissement arrête les budgets et les comptes. Il transmet les budgets, les comptes
+
+audités, le rapport de l'organe de révision et le rapport d'activité simultanément aux départements
+vaudois et valaisan.
+3 Les deux départements transmettent à leur Conseil d'Etat les comptes et budgets de l'HRC pour
+
+ratification. Les Conseils d'Etat donnent décharge au Conseil d'établissement de sa gestion annuelle.
+
+Art. 17
+
+Organe de révision de l'HRC
+
+1 L'organe de révision est ratifié par les deux Conseils d'Etat sur proposition du Conseil d'Etablissement
+
+de l'HRC.
+
+2 Il effectue un examen des états financiers de l'HRC visant à vérifier leur exactitude et leur pertinence
+
+conformément aux normes en vigueur concernant le contrôle ordinaire et au présent accord.
+
+3 Il établit annuellement un rapport détaillé à l'attention du Conseil d'Etablissement de l'HRC contenant
+
+notamment les constatations relatives à l'établissement des comptes, au système de contrôle interne
+ainsi qu'à l'exécution et au résultat du contrôle.
+4 Il établit annuellement un rapport écrit à l'attention du Conseil d'Etablissement ainsi qu'aux deux
+
+Conseils d'Etat qui résume le résultat de la révision et qui exprime son opinion sur la gestion de l'HRC
+et sur les états financiers et leur légalité par rapport à la législation en vigueur. Il recommande
+l'approbation sans réserve, avec réserve ou le renvoi des comptes annuels.
+
+4
+
+Art. 18
+
+Audit interne
+
+1 L'HRC dispose d'un service d'audit interne chargé notamment d'évaluer, par une approche
+
+systématique et méthodique, ses processus de management des risques, de contrôle et de
+gouvernement d'entreprise, ainsi que d'élaborer des propositions pour renforcer leur efficacité.
+2 L'HRC informe régulièrement les départements des constatations et propositions du service d'audit
+
+interne.
+
+Art. 19
+
+Gestion des fonds et donations
+
+1 Tous les fonds et donations résultant de l'activité de l'HRC sont intégrés dans sa comptabilité.
+2 L'HRC précise dans des règlements à quelles conditions et selon quelles modalités des fonds peuvent
+
+être créés et financés.
 
 Chapitre V
+Art. 20
+
+Sécurité des patients et qualité des soins
+
+Démarche sécurité patients, qualité des soins et gestion des réclamations
+
+1 L'établissement s'engage à tout mettre en œuvre pour disposer d'une démarche active en matière de
+
+sécurité patients et qualité des soins.
+
+2 L'HRC édicte une directive interne fixant la procédure de gestion des réclamations de patients.
+
+Art. 21
+
+Déclaration et gestion des incidents
+
+1 L'HRC est tenu de mettre en place un système de déclaration et de gestion des incidents.
+2 Les annonces d'événements graves ou incidents critiques s'effectuent selon les règles et la procédure
+
+prévues par la législation du siège social de l'établissement, soit le Canton de Vaud.
+
+3 Le Canton de Vaud informe immédiatement le Canton du Valais de l'annonce d'un événement grave
+
+ou incident critique et des suites données.
+
+Chapitre VI
+Art. 22
+
+Droits des patients et devoirs des professionnels de la
+santé
+
+Obligations et droit applicable
+
+1 L'HRC veille à ce que les droits des patients découlant des législations fédérales et cantonales
+
+applicables soient respectés.
+
+2 Les professionnels de la santé respectent les devoirs professionnels prévus par les législations
+
+fédérales et cantonales notamment celles relatives à l'établissement des constats de décès, au
+signalement d'un mineur en danger et à l'annonce des maladies obligatoires selon la loi fédérale sur les
+épidémies.
+3 La procédure d'assistance au suicide est celle du droit du lieu du site.
+
+5
+
+Chapitre VII
+Art. 23
+
+Surveillance de l'établissement
+
+Surveillance découlant du régime des autorisations
+
+1 La surveillance découlant des autorisations délivrées relève de l'autorité compétente au siège social
+
+de l'établissement, soit le Canton de Vaud, conformément à sa législation. Le Service de la santé
+publique valaisan est informé régulièrement.
+
+2 Les décisions prises au titre de la surveillance du régime des autorisations délivrées conformément
+
+aux articles 4 et 5 du présent règlement relèvent de la compétence conjointe des deux départements.
+Demeurent réservées les mesures provisionnelles.
+3 Pour les autres autorisations, l'autorité du canton qui a délivré l'autorisation est compétente pour
+
+statuer, conformément à sa législation.
+
+Art. 24
+
+Surveillance découlant de la planification
+
+1 L'HRC fait l'objet de contrôles par les deux départements portant sur le respect de la planification, des
+
+mandats et contrats de prestations, de l'économicité des prestations, du budget, des comptes et de
+l'affectation du financement LAMal et des subventions cantonales.
+
+2 Les cantons s'informent mutuellement, dans les meilleurs délais, des actes de surveillance effectués
+
+conformément à l'alinéa précédent.
+
+3 Les décisions prises au titre de la surveillance découlant de la planification relèvent de la compétence
+
+conjointe des deux départements, voire des deux Conseils d'Etat, en fonction de leurs attributions
+respectives.
+
+Chapitre VIII
+Art. 25
 
 Dispositions finales
 
-Art. 12
+Abrogation
+
+1 L'arrêté du 8 septembre 2010 d'application de la Convention intercantonale du 17 décembre 2008 sur
+
+l'Hôpital Riviera-Chablais, Vaud-Valais est abrogé.
+
+Art. 26
+
 Entrée en vigueur
-1
-Le présent arrêté entre en vigueur immédiatement, avec effet dès le 1er juillet 2009.
-Cet arrêté a été adopté par le Conseil d’Etat du Canton du Valais le 15 septembre 2010.
 
-810.94.1
+1 Le présent règlement entre en vigueur dès son adoption par les deux Conseils d'Etat.
 
-Tableau des modifications ( A C-HIRC )
-
-en vigueur
-Etat au 01.07.2009
-
-Arrêté d’application de la Convention intercantonale
-du 17 décembre 2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais (A
-C-HIRC)
-du 08.09.2010
-
-(RA/FAO 26.10.2010)
-
-ev le 01.07.2009
-
-(RA/FAO 26.10.2010)
-
-810.94.1
-
-Tableau des commentaires (A C-HIRC)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Arrêté d’application de la Convention intercantonale du 17 décembre 2008 sur
-l’Hôpital Riviera-Chablais, Vaud-Valais (A C-HIRC)
-du 08.09.2010
-
-Préambule
-Comm. A : Convention intercantonale
-(RSV 810.94)
-
-Art. 1
-
-du
-
-17.12.2008
-
-sur
-
-l'Hôpital
-
-Riviera-Chablais
-
-Vaud-Valais
-
-du
-
-17.12.2008
-
-sur
-
-l'Hôpital
-
-Riviera-Chablais
-
-Vaud-Valais
-
-lien vers article
-
-Comm. A : Convention intercantonale
-(RSV 810.94)
+6
