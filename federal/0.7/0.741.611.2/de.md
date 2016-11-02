@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Zusatzprotokoll vom 20. Februar 2008 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) betreffend den elektronischen Frachtbrief"
 lang: "de"
-version: "2014-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20141007/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20141007-de-pdf-a.pdf"
+version: "2016-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20161103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20161103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Genf am 20. Februar 2008
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 2009
 In Kraft getreten für die Schweiz am 5. Juni 2011
 
-(Stand am 7. Oktober 2014)
+(Stand am 3. November 2016)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 19. Mai 19562 in Genf beschlossenen Übereinkommens
@@ -347,7 +347,7 @@ dieses Protokoll unterschrieben.
 
 Strassenverkehr
 
-Geltungsbereich am 7. Oktober 20143
+Geltungsbereich am 3. November 20163
 Vertragsstaaten
 
 Ratifikation
@@ -356,10 +356,12 @@ Beitritt (B)
 Inkrafttreten
 
 Bulgarien
-Dänemarka
+Dänemark a
+Estland
+Frankreich
 Lettland
 Litauen
-Niederlandeb
+Niederlande b
 Schweiz
 Slowakei
 Spanien
@@ -368,6 +370,9 @@ Tschechische Republik
 15. September 2010 B
 28. Juni
 2013 B
+2. November 2016 B
+5. Oktober
+2016 B
 3. Februar
 2010
 7. März
@@ -386,6 +391,10 @@ Tschechische Republik
 5. Juni
 2011
 26. September 2013
+31. Januar
+2017
+3. Januar
+2017
 5. Juni
 2011
 5. Juni
@@ -404,12 +413,11 @@ Tschechische Republik
 a
 b
 
+3
+
+8
+
 Das Protokoll gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
 
-3
-
-AS 2011 1925 und 2014 3285. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-8
+AS 2011 1925, 2014 3285 und 2016 3863. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
