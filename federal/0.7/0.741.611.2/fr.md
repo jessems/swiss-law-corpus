@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocole additionnel du 20 février 2008 à la Convention relative au contrat de transport international de marchandises par route (CMR) concernant la lettre de voiture électronique"
 lang: "fr"
-version: "2014-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20141007/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20141007-fr-pdf-a.pdf"
+version: "2016-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20161103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20161103-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Genève le 20 février 2008
 Instrument d’adhésion déposé par la Suisse le 26 janvier 2009
 Entré en vigueur pour la Suisse le 5 juin 2011
 
-(Etat le 7 octobre 2014)
+(Etat le 3 novembre 2016)
 
 Les Parties au présent Protocole,
 étant parties à la Convention relative au contrat de transport international de marchandises par route (CMR), faite à Genève, en date du 19 mai 19561,
@@ -88,7 +88,7 @@ permet d’identifier le signataire;
 c.
 
 a été créée par des moyens que le signataire puisse garder sous son contrôle
-exclusif; et
+exclusif, et
 
 d.
 
@@ -147,7 +147,7 @@ lieu;
 e.
 
 les procédures permettant de compléter ou de modifier la lettre de voiture
-électronique; et
+électronique, et
 
 f.
 
@@ -339,11 +339,11 @@ e.
 les déclarations et notifications reçues conformément aux par. 1 et 2 de
 l’art. 12.
 
-0.741.611.2
-
 Lettre de voiture électronique. Prot. add. à la CMR
 
 Art. 16
+
+0.741.611.2
 
 Dépositaire
 
@@ -355,18 +355,26 @@ anglaise et française, les deux textes faisant également foi.
 En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Protocole:
 (Suivent les signatures)
 
-Champ d’application le 7 octobre 20142
+7
+
+0.741.611.2
+
+Circulation routière
+
+Champ d’application le 3 novembre 20162
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Bulgarie
-Danemarka
+Danemark a
 Espagne
+Estonie
+France
 Lettonie
 Lituanie
-Pays-Basb
+Pays-Bas b
 République tchèque
 Slovaquie
 Suisse
@@ -374,6 +382,8 @@ Suisse
 15 septembre
 28 juin
 11 mai
+2 novembre
+5 octobre
 3 février
 7 mars
 7 janvier
@@ -386,6 +396,8 @@ Entrée en vigueur
 2010 A
 2013 A
 2011 A
+2016 A
+2016 A
 2010
 2011
 2009
@@ -396,6 +408,8 @@ Entrée en vigueur
 5 juin
 26 septembre
 9 août
+31 janvier
+3 janvier
 5 juin
 5 juin
 5 juin
@@ -406,6 +420,8 @@ Entrée en vigueur
 2011
 2013
 2011
+2017
+2017
 2011
 2011
 2011
@@ -413,21 +429,13 @@ Entrée en vigueur
 2014
 2011
 
-a
-b
-
-Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
-Pour le Royaume en Europe.
+a Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
+b Pour le Royaume en Europe.
 
 2
 
-RO 2011 1925, 2014 3285. Une version du champ d’application mise à jour est publiée
-sur le site web du DFAE (www.dfae.admin.ch/traites).
-
-7
-
-0.741.611.2
-
 8
 
-Circulation routière
+RO 2011 1925, 2014 3285, 2016 3863.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).

@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocollo addizionale del 20 febbraio 2008 della Convenzione concernente il contratto di trasporto internazionale di merci su strada (CMR), relativo alla lettera di vettura elettronica"
 lang: "it"
-version: "2014-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20141007/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20141007-it-pdf-a.pdf"
+version: "2016-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20161103/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-280-20161103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Ginevra il 20 febbraio 2008
 Strumento di adesione depositato dalla Svizzera il 26 gennaio 2009
 Entrato in vigore per la Svizzera il 5 giugno 2011
 
-(Stato 7 ottobre 2014)
+(Stato 3 novembre 2016)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione concernente il contratto di trasporto internazionale
@@ -197,12 +197,11 @@ Art. 8
 
 Entrata in vigore
 
-1. Il presente Protocollo entra in vigore il novantesimo giorno dopo che cinque
-dei Paesi menzionati al paragrafo 3 dell’articolo 7 del presente Protocollo hanno
-depositato i loro strumenti di ratifica o di adesione.
-2. Per ogni Paese che lo ratifichi o vi aderisca dopo che cinque Paesi hanno depositato i loro strumenti di ratifica o di adesione, il presente Protocollo entra in
-vigore il novantesimo giorno successivo al deposito dello strumento di ratifica o di
-adesione di detto Paese.
+1. Il presente Protocollo entra in vigore il novantesimo giorno dopo che cinque dei
+Paesi menzionati al paragrafo 3 dell’articolo 7 del presente Protocollo hanno depositato i loro strumenti di ratifica o di adesione.
+2. Per ogni Paese che lo ratifichi o vi aderisca dopo che cinque Paesi hanno depositato i loro strumenti di ratifica o di adesione, il presente Protocollo entra in vigore il
+novantesimo giorno successivo al deposito dello strumento di ratifica o di adesione
+di detto Paese.
 Art. 9
 
 Denuncia
@@ -242,8 +241,7 @@ Paese può dichiarare, mediante notificazione indirizzata al Segretario generale
 dell’Organizzazione delle Nazioni Unite, di non considerarsi vincolato dall’articolo 11 del presente Protocollo. Le altre Parti contraenti non sono vincolate dall’articolo 11 del presente Protocollo nei confronti di una Parte contraente che abbia
 formulato tale riserva.
 2. La dichiarazione di cui al paragrafo 1 del presente articolo può essere revocata in
-qualsiasi momento mediante notificazione indirizzata al Segretario generale
-dell’Organizzazione delle Nazioni Unite.
+qualsiasi momento mediante notificazione indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite.
 3. Nessun’altra riserva al presente Protocollo è ammessa.
 Art. 13
 
@@ -303,8 +301,7 @@ Art. 15
 
 Notificazioni ai Paesi
 
-Oltre alle notificazioni previste negli articoli 13 e 14, il Segretario generale
-dell’Organizzazione delle Nazioni Unite notifica ai Paesi previsti nel paragrafo 1
+Oltre alle notificazioni previste negli articoli 13 e 14, il Segretario generale dell’Organizzazione delle Nazioni Unite notifica ai Paesi previsti nel paragrafo 1
 dell’articolo 7 di cui sopra, come pure ai Paesi divenuti Parti contraenti del presente
 Protocollo in virtù dei paragrafi 3 e 4 dell’articolo 7:
 
@@ -354,7 +351,7 @@ In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presen
 
 Circolazione stradale
 
-Campo d’applicazione il 7 ottobre 20143
+Campo d’applicazione il 3 novembre 20163
 Stati partecipanti
 
 Ratifica
@@ -362,10 +359,12 @@ Adesione (A)
 
 Bulgaria
 Ceca, Repubblica
-Danimarcaa
+Danimarca a
+Estonia
+Francia
 Lettonia
 Lituania
-Paesi Bassia
+Paesi Bassi b
 Slovacchia
 Spagna
 Svizzera
@@ -373,6 +372,8 @@ Svizzera
 15 settembre
 14 aprile
 28 giugno
+2 novembre
+5 ottobre
 3 febbraio
 7 marzo
 7 gennaio
@@ -392,6 +393,8 @@ Entrata in vigore
 2010 A
 2011 A
 2013 A
+2016 A
+2016 A
 2010
 2011
 2009
@@ -402,6 +405,8 @@ Entrata in vigore
 5 giugno
 13 luglio
 26 settembre
+31 gennaio
+3 gennaio
 5 giugno
 5 giugno
 5 giugno
@@ -412,13 +417,15 @@ Entrata in vigore
 Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 Per il Regno in Europa.
 
-RU 2011 1925 e 2014 3285.
+RU 2011 1925, 2014 3285 e 2016 3863.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2011
 2011
 2013
+2017
+2017
 2011
 2011
 2011
