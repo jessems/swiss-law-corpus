@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protokoll von 1996 vom 7. November 1996 zum Übereinkommen von 1972 über die Verhütung der Meeresverschmutzung durch das Einbringen von Abfällen und anderen Stoffen (mit Anlagen)"
 lang: "de"
-version: "2012-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20120307/de/xml/fedlex-data-admin-ch-eli-cc-2006-327-20120307-de-xml-2.xml"
+version: "2016-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20161103/de/xml/fedlex-data-admin-ch-eli-cc-2006-327-20161103-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 8. September 2000
 
 In Kraft getreten für die Schweiz am 24. März 2006
 
-(Stand am 7. März 2012)
+(Stand am 3. November 2016)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -575,12 +575,13 @@ Die Streitparteien erleichtern die Arbeit des Gerichts und werden insbesondere n
 
 Das Gericht fällt seinen Spruch binnen fünf Monaten nach seiner Errichtung, es sei denn, es erachtet es als notwendig, die Frist zu verlängern, wobei die Verlängerungsfrist fünf Monate nicht überschreiten darf. Dem Spruch des Gerichts ist eine Begründung beizugeben. Der Spruch ist rechtsgültig und kann nicht angefochten werden; er wird dem Generalsekretär übermittelt, der die Vertragsparteien unterrichtet. Die Streitparteien führen den Spruch sofort aus.
 
-## Geltungsbereich am 7. März 2012[^5]
+Geltungsbereich am 3. November 2016
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 26. Mai | 2004 B | 24. März | 2006 |
 | Angola | 4. Oktober | 2001 B | 24. März | 2006 |
+| Antigua und Barbuda | 24. November | 2015 B | 24. Dezember | 2015 |
 | Australien | 4. Dezember | 2000 | 24. März | 2006 |
 | Barbados | 25. Juli | 2006 | 24. August | 2006 |
 | Belgien | 13. Februar | 2006 | 24. März | 2006 |
@@ -588,8 +589,9 @@ Das Gericht fällt seinen Spruch binnen fünf Monaten nach seiner Errichtung, es
 | Chile | 26. September | 2011 B | 26. Oktober | 2011 |
 | China* <sup>a</sup> | 29. September | 2006 | 29. Oktober | 2006 |
 | Dänemark <sup>b</sup> | 17. April | 1997 U | 24. März | 2006 |
-| [tab]Grönland | 29. Oktober | 1997 | 24. März | 2006 |
+| Grönland | 29. Oktober | 1997 | 24. März | 2006 |
 | Deutschland | 16. Oktober | 1998 | 24. März | 2006 |
+| Estland* | 10. Juli | 2013 B | 9. August | 2013 |
 | Frankreich | 7. Januar | 2004 B | 24. März | 2006 |
 | Georgien | 18. April | 2000 B | 24. März | 2006 |
 | Ghana | 2. Juni | 2010 B | 2. Juli | 2010 |
@@ -597,10 +599,13 @@ Das Gericht fällt seinen Spruch binnen fünf Monaten nach seiner Errichtung, es
 | Island | 21. Mai | 2003 | 24. März | 2006 |
 | Italien | 13. Oktober | 2006 | 12. November | 2006 |
 | Japan | 2. Oktober | 2007 B | 1. November | 2007 |
+| Jemen | 24. Januar | 2011 B | 23. Februar | 2011 |
 | Kanada | 15. Mai | 2000 B | 24. März | 2006 |
 | Kenia | 14. Januar | 2008 B | 13. Februar | 2008 |
+| Kongo (Kinshasa) | 19. Mai | 2014 B | 18. Juni | 2014 |
 | Korea (Süd-)* | 22. Januar | 2009 B | 21. Februar | 2009 |
 | Luxemburg | 21. November | 2005 B | 24. März | 2006 |
+| Marokko | 25. Februar | 2016 | 26. März | 2016 |
 | Marshallinseln | 9. Mai | 2008 B | 8. Juni | 2008 |
 | Mexiko | 22. Februar | 2006 B | 24. März | 2006 |
 | Neuseeland* | 30. Juli | 2001 | 24. März | 2006 |
@@ -608,33 +613,35 @@ Das Gericht fällt seinen Spruch binnen fünf Monaten nach seiner Errichtung, es
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Nigeria | 1. Oktober | 2010 B | 10. Oktober | 2010 |
 | Norwegen* | 16. Dezember | 1999 | 24. März | 2006 |
+| Philippinen | 9. Mai | 2012 B | 8. Juni | 2012 |
 | Saudi-Arabien | 2. Februar | 2006 B | 24. März | 2006 |
 | Schweden* | 16. Oktober | 2000 | 24. März | 2006 |
 | Schweiz | 8. September | 2000 | 24. März | 2006 |
 | Sierra Leone | 10. März | 2008 B | 9. April | 2008 |
+| Slowenien | 3. März | 2006 B | 2. April | 2006 |
 | Spanien | 24. März | 1999 | 24. März | 2006 |
 | St. Kitts und Nevis | 7. Oktober | 2004 B | 24. März | 2006 |
 | Südafrika | 23. Dezember | 1998 B | 24. März | 2006 |
 | Suriname | 11. Februar | 2007 B | 13. März | 2007 |
 | Tonga | 18. September | 2003 B | 24. März | 2006 |
 | Trinidad und Tobago | 6. März | 2000 B | 24. März | 2006 |
+| Uruguay | 17. Dezember | 2013 B | 16. Januar | 2014 |
 | Vanuatu | 18. Februar | 1999 B | 24. März | 2006 |
 | Vereinigtes Königreich* | 15. Dezember | 1998 | 24. März | 2006 |
-| [tab]Bermudas | 15. Dezember | 1998 | 24. März | 2006 |
-| [tab]Britische Jungferninseln | 15. Dezember | 1998 | 24. März | 2006 |
-| [tab]Falkland-Inseln und abhängige Gebiete (Südgeorgien und Südliche Sandwich-Inseln) | 15. Dezember | 1998 | 24. März | 2006 |
-| [tab]Guernsey | 19. Oktober | 2001 | 24. März | 2006 |
-| [tab]Insel Man | 15. Dezember | 1998 | 24. März | 2006 |
-| [tab]Jersey | 15. Dezember | 1998 | 24. März | 2006 |
-| [tab]Kaimaninseln | 15. Dezember | 1998 | 24. März | 2006 |
-| [tab]Montserrat | 15. Dezember | 1998 | 24. März | 2006 |
-| [tab]St. Helena und Nebengebiete (Ascension und Tristan da Cunha) | 15. Dezember | 1998 | 24. März | 2006 |
-| * | Vorbehalte und Erklärungen<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Publications bezogen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, eingesehen werden. |  |  |  |
-| <sup>a</sup> | Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Macao. |  |  |  |
-| <sup>b</sup> | Das Protokoll gilt nicht für die Färöer. |  |  |  |
+| Bermudas | 15. Dezember | 1998 | 24. März | 2006 |
+| Britische Jungferninseln | 15. Dezember | 1998 | 24. März | 2006 |
+| Falkland-Inseln und <br> abhängige Gebiete <br> (Südgeorgien und Südliche <br> Sandwich-Inseln) | 15. Dezember | 1998 | 24. März | 2006 |
+| Guernsey | 19. Oktober | 2001 | 24. März | 2006 |
+| Insel Man | 15. Dezember | 1998 | 24. März | 2006 |
+| Jersey | 15. Dezember | 1998 | 24. März | 2006 |
+| Kaimaninseln | 15. Dezember | 1998 | 24. März | 2006 |
+| Montserrat | 15. Dezember | 1998 | 24. März | 2006 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 15. Dezember | 1998 | 24. März | 2006 |
+| <sup>*</sup> Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Publications bezogen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, eingesehen werden. |  |  |  |  |
+| <sup>a</sup> Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Macao. |  |  |  |  |
+| <sup>b</sup> Das Protokoll gilt nicht für die Färöer. |  |  |  |  |
 
 [^1]: AS 2006 2047
 [^2]: SR 0.814.287; veröffentlicht unter dem Titel: Übereink. über die Verhütung der Meeresverschmutzung durch das Versenken von Abfällen und anderen Stoffen.
 [^3]: SR 0.120
 [^4]: Internationale Atomenergie Organisation
-[^5]: AS 2006 2049; 2008 2383 und 2012 1573. Eine aktualisierte Fassung des Geltungsbereichs ist auf der Publikationsplattform des Bundesrechts «Fedlex» unter folgender Adresse veröffentlicht: www.fedlex.admin.ch/de/treaty.

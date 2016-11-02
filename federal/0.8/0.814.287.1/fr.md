@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protocole de 1996 du 7 novembre 1996 à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et d'autres matières (avec annexes)"
 lang: "fr"
-version: "2012-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20120307/fr/xml/fedlex-data-admin-ch-eli-cc-2006-327-20120307-fr-xml-2.xml"
+version: "2016-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20161103/fr/xml/fedlex-data-admin-ch-eli-cc-2006-327-20161103-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole de 1996<br>à la Convention de 1972 sur la prévention de <br>la pollu
 
 Conclu à Londres le 7 novembre 1996<br>Approuvé par l’Assemblée fédérale le 7 juin 2000[^1]<br>Instrument de ratification déposé par la Suisse le 8 septembre 2000<br>Entré en vigueur pour la Suisse le 24 mars 2006
 
-(État le 7 mars 2012)
+(État le 3 novembre 2016)
 
 Les Parties contractantes au présent Protocole,
 
@@ -572,13 +572,14 @@ Les parties au différend facilitent les travaux du tribunal; à cette fin, conf
 
 Le tribunal rend sa sentence dans un délai de cinq mois à dater de sa constitution, sauf s’il juge nécessaire de proroger ce délai, le nouveau délai étant de cinq mois au maximum. La sentence du tribunal est motivée. Elle est définitive et sans appel et elle est communiquée au Secrétaire général de l’Organisation qui en informe les Parties contractantes. Les parties au différend doivent s’y conformer sans délai.
 
-Champ d’application le 7 mars 2012
+Champ d’application le 3 novembre 2016
 
 | États parties | Ratification Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 23 décembre | 1998 A | 24 mars | 2006 |
 | Allemagne | 16 octobre | 1998 | 24 mars | 2006 |
 | Angola | 4 octobre | 2001 A | 24 mars | 2006 |
+| Antigua-et-Barbuda | 24 novembre | 2015 A | 24 décembre | 2015 |
 | Arabie Saoudite | 2 février | 2006 A | 24 mars | 2006 |
 | Australie | 4 décembre | 2000 | 24 mars | 2006 |
 | Barbade | 25 juillet | 2006 A | 24 août | 2006 |
@@ -587,11 +588,13 @@ Champ d’application le 7 mars 2012
 | Canada | 15 mai | 2000 A | 24 mars | 2006 |
 | Chili | 26 septembre | 2011 A | 26 octobre | 2011 |
 | Chine* <sup>a</sup> | 29 septembre | 2006 A | 29 octobre | 2006 |
+| Congo (Kinshasa) | 19 mai | 2014 A | 18 juin | 2014 |
 | Corée (Sud)* | 22 janvier | 2009 A | 21 février | 2009 |
 | Danemark <sup>b</sup> | 17 avril | 1997 Si | 24 mars | 2006 |
 | Groenland | 29 octobre | 1997 | 24 mars | 2006 |
 | Égypte | 26 mai | 2004 A | 24 mars | 2006 |
 | Espagne | 24 mars | 1999 | 24 mars | 2006 |
+| Estonie* | 10 juillet | 2013 A | 9 août | 2013 |
 | France | 7 janvier | 2004 A | 24 mars | 2006 |
 | Géorgie | 18 avril | 2000 A | 24 mars | 2006 |
 | Ghana | 2 juin | 2010 A | 2 juillet | 2010 |
@@ -602,12 +605,14 @@ Champ d’application le 7 mars 2012
 | Japon | 2 octobre | 2007 A | 1<sup>er</sup> novembre | 2007 |
 | Kenya | 14 janvier | 2008 A | 13 février | 2008 |
 | Luxembourg | 21 novembre | 2005 A | 24 mars | 2006 |
+| Maroc | 25 février | 2016 | 26 mars | 2016 |
 | Mexique | 22 février | 2006 A | 24 mars | 2006 |
 | Nigéria | 1<sup>er</sup> octobre | 2010 A | 31 octobre | 3010 |
 | Norvège* | 16 décembre | 1999 | 24 mars | 2006 |
 | Nouvelle-Zélande* | 30 juillet | 2001 | 24 mars | 2006 |
 | Pays-Bas | 24 septembre | 2008 | 24 octobre | 2008 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
+| Philippines | 9 mai | 2012 A | 8 juin | 2012 |
 | Royaume-Uni* | 15 décembre | 1998 | 24 mars | 2006 |
 | Bermudes | 15 décembre | 1998 | 24 mars | 2006 |
 | Guernesey | 19 octobre | 2001 | 24 mars | 2006 |
@@ -620,12 +625,15 @@ Champ d’application le 7 mars 2012
 | Sainte-Hélène et dépendances<br> (Ascension et Tristan da Cunha) | 15 décembre | 1998 | 24 mars | 2006 |
 | Saint-Kitts-et-Nevis | 7 octobre | 2004 A | 24 mars | 2006 |
 | Sierra Leone | 10 mars | 2008 A | 9 avril | 2008 |
+| Slovénie | 3 mars | 2006 A | 2 avril | 2006 |
 | Suède* | 16 octobre | 2000 | 24 mars | 2006 |
 | Suisse | 8 septembre | 2000 | 24 mars | 2006 |
 | Suriname | 11 février | 2007 A | 13 mars | 2007 |
 | Tonga | 18 septembre | 2003 A | 24 mars | 2006 |
 | Trinité-et-Tobago | 6 mars | 2000 A | 24 mars | 2006 |
+| Uruguay | 17 décembre | 2013 A | 16 janvier | 2014 |
 | Vanuatu | 18 février | 1999 A | 24 mars | 2006 |
+| Yémen | 24 janvier | 2011 A | 23 février | 2011 |
 | * Réserves et déclarations<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique pas à la Région administrative spéciale (RAS) Macao.<sup>b</sup> Le protocole ne s’applique pas aux Îles Féroé. |  |  |  |  |
 
 [^1]: RO 2006 2047
