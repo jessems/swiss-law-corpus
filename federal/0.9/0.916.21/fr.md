@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20131001-fr-pdf-a.pdf"
+version: "2016-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20161104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20161104-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 1er octobre 2013)
+(Etat le 4 novembre 2016)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -34,7 +34,8 @@ ayant à l’esprit les travaux entrepris par le Programme des Nations Unies pou
 l’environnement (PNUE) et l’Organisation des Nations Unies pour l’alimentation et
 l’agriculture (FAO) en vue de mettre en place la procédure de consentement préalable en connaissance de cause définie dans la version modifiée des Directives de
 Londres applicables à l’échange de renseignements sur les produits chimiques qui
-font l’objet du commerce international (ci-après dénommées «Directives de Londres») et dans le Code de conduite international de la FAO pour la distribution et
+font l’objet du commerce international (ci-après dénommées «Directives de
+Londres») et dans le Code de conduite international de la FAO pour la distribution et
 l’utilisation des pesticides (ci-après dénommé «Code international de conduite»),
 tenant compte de la situation et des besoins particuliers des pays en développement
 et des pays à économie en transition, en particulier de la nécessité de renforcer les
@@ -71,6 +72,7 @@ et des travailleurs, ainsi que l’environnement, contre les incidences néfaste
 peuvent avoir certains produits chimiques et pesticides dangereux faisant l’objet du
 commerce international,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Objectif
@@ -102,13 +104,14 @@ emplois entrant dans une ou plusieurs catégories ont été interdits par une
 mesure de réglementation finale afin de protéger la santé des personnes ou
 l’environnement. Relèvent de cette définition les produits chimiques dont
 l’homologation a été refusée d’emblée, ou que l’industrie a retirés du marché
-intérieur ou dont elle a retiré la demande d’homologation nationale avant
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
 
+intérieur ou dont elle a retiré la demande d’homologation nationale avant
 qu’elle n’aboutisse, s’il est clairement établi qu’une telle mesure a été prise
 en vue de protéger la santé des personnes ou l’environnement;
 c.
@@ -124,8 +127,9 @@ personnes ou l’environnement;
 d.
 
 «préparation pesticide extrêmement dangereuse» s’entend d’un produit chimique préparé pour être employé comme pesticide et ayant sur la santé ou
-sur l’environnement, dans les conditions dans lesquelles il est utilisé, de graves effets qui sont observables peu de temps après une exposition unique ou
-répétée;
+sur l’environnement, dans les conditions dans lesquelles il est utilisé, de
+graves effets qui sont observables peu de temps après une exposition unique
+ou répétée;
 
 e.
 
@@ -147,8 +151,7 @@ h.
 
 «organisation régionale d’intégration économique» s’entend de toute organisation constituée d’Etats souverains d’une région donnée, à laquelle ses Etats
 membres ont transféré des compétences en ce qui concerne les questions régies par la présente Convention et qui a été dûment autorisée, conformément
-à ses procédures internes, à signer, ratifier, accepter, approuver cette
-Convention ou à y adhérer;
+à ses procédures internes, à signer, ratifier, accepter, approuver cette Convention ou à y adhérer;
 
 i.
 
@@ -168,7 +171,6 @@ aux produits chimiques interdits ou strictement réglementés;
 b.
 
 aux préparations pesticides extrêmement dangereuses.
-
 3
 
 0.916.21
@@ -211,7 +213,7 @@ h.
 les produits chimiques importés en quantités qui ne risquent guère de porter
 atteinte à la santé des personnes ou à l’environnement, à condition qu’ils
 soient importés:
-1. aux fins de travaux de recherche ou d’analyse; ou
+1. aux fins de travaux de recherche ou d’analyse, ou
 2. par un particulier pour son usage personnel, en quantité raisonnable
 pour cet usage.
 
@@ -252,8 +254,9 @@ leurs mesures de réglementation finales en vertu de la version modifiée des Di
 de nouvelles notifications.
 4
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
 
@@ -360,8 +363,9 @@ critères pertinents énoncés aux annexes II ou IV, le Secrétariat transmet le
 
 6
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
 
@@ -400,7 +404,7 @@ a.
 
 soit en la décision finale, conforme aux mesures législatives ou administratives:
 1. de consentir à l’importation;
-2. de ne pas consentir à l’importation; ou
+2. de ne pas consentir à l’importation, ou
 3. de ne consentir à l’importation que sous certaines conditions précises;
 
 b.
@@ -480,19 +484,24 @@ décisions figurant dans chaque réponse dans les six mois suivant la date à
 laquelle le Secrétariat a communiqué pour la première fois cette réponse aux
 Parties conformément au par. 10 de l’art. 10;
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
 c.
-
-0.916.21
 
 conseiller et assister les Parties importatrices, sur demande et selon qu’il
 convient, afin:
-1. qu’elles puissent obtenir des renseignements supplémentaires pour les
+
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
+
+1.
+2.
+
+0.916.21
+
+qu’elles puissent obtenir des renseignements supplémentaires pour les
 aider à prendre des mesures conformément au par. 4 de l’art. 10 et à
 l’al. c du par. 2 ci-dessous;
-2. qu’elles développent leurs capacités et leurs moyens afin de gérer les
+qu’elles développent leurs capacités et leurs moyens afin de gérer les
 produits chimiques en toute sécurité durant la totalité de leur cycle de
 vie.
 
@@ -535,6 +544,7 @@ première exportation de l’année civile. L’autorité nationale désignée d
 adopté une mesure de réglementation finale qui entraîne un important changement
 en ce qui concerne l’interdiction ou la stricte réglementation du produit chimique
 considéré.
+
 9
 
 0.916.21
@@ -593,8 +603,9 @@ de la Partie importatrice.
 
 10
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 Art. 14
 
@@ -620,12 +631,10 @@ la communication de renseignements à d’autres Parties, directement ou par
 l’intermédiaire du Secrétariat, sur les mesures qui ont pour effet de restreindre notablement une ou plusieurs utilisations du produit chimique, selon
 qu’il conviendra.
 
-2 Les
+2 Les Parties qui échangent des renseignements en application de la présente Con-
 
-Parties qui échangent des renseignements en application de la présente
-Convention protègent tout renseignement confidentiel de la manière mutuellement
+vention protègent tout renseignement confidentiel de la manière mutuellement
 convenue.
-
 3 Les renseignements suivants ne sont pas considérés comme confidentiels aux fins
 
 de la présente Convention:
@@ -685,10 +694,10 @@ c.
 
 de promouvoir des accords librement consentis, compte tenu des dispositions de l’art. 16.
 
-2 Chaque Partie veille, dans la mesure du possible, à ce que le public ait accès com-
+2 Chaque Partie veille, dans la mesure du possible, à ce que le public ait accès
 
-me il convient aux renseignements sur la manipulation des produits chimiques et la
-gestion des accidents et sur les solutions de remplacement présentant moins de
+comme il convient aux renseignements sur la manipulation des produits chimiques et
+la gestion des accidents et sur les solutions de remplacement présentant moins de
 danger pour la santé des personnes et pour l’environnement que les produits chimiques inscrits à l’annexe III.
 3 Les
 
@@ -700,8 +709,7 @@ présente Convention aux niveaux sous-régional, régional et mondial.
 
 limitant le droit des Parties de prendre, pour mieux protéger la santé des personnes et
 l’environnement, des mesures plus strictes que celles prévues dans la Convention,
-pourvu qu’elles soient compatibles avec les dispositions de la Convention et
-conformes aux règles du droit international.
+pourvu qu’elles soient compatibles avec les dispositions de la Convention et conformes aux règles du droit international.
 Art. 16
 
 Assistance technique
@@ -724,19 +732,20 @@ Art. 18
 Conférence des Parties
 
 1 Il est institué par les présentes une Conférence des Parties.
-
-12
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-0.916.21
-
 2 La première réunion de la Conférence des Parties est convoquée conjointement par
 
 le Directeur exécutif du Programme des Nations Unies pour l’environnement et le
 Directeur général de l’Organisation des Nations Unies pour l’alimentation et
 l’agriculture un an au plus tard après l’entrée en vigueur de la Convention. Par la
+
+12
+
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
+
+0.916.21
+
 suite, la Conférence des Parties tient des réunions ordinaires à des intervalles réguliers déterminés par elle.
 3 Des réunions extraordinaires de la Conférence des Parties ont lieu à tout autre moment si celle-ci le juge nécessaire ou à la demande écrite d’une Partie, sous réserve
 qu’un tiers au moins des Parties appuie cette demande.
@@ -744,11 +753,10 @@ qu’un tiers au moins des Parties appuie cette demande.
 
 son règlement intérieur et ses règles de gestion financière et ceux de tout organe
 subsidiaire, ainsi que les dispositions financières régissant le fonctionnement du Secrétariat.
-5 La
+5 La Conférence des Parties suit et évalue en permanence l’application de la Con-
 
-Conférence des Parties suit et évalue en permanence l’application de la
-Convention. Elle s’acquitte des fonctions qui lui sont assignées par la Convention, et
-à cette fin:
+vention. Elle s’acquitte des fonctions qui lui sont assignées par la Convention, et à
+cette fin:
 a.
 
 crée, conformément aux dispositions du par. 6 ci-après, les organes subsidiaires qu’elle juge nécessaires à l’application de la Convention;
@@ -789,15 +797,15 @@ dernier recours, par un vote à la majorité des deux tiers des membres présent
 
 nationale de l’énergie atomique, ainsi que tout Etat non Partie à la Convention, peuvent être représentés aux réunions de la Conférence des Parties en tant
 qu’observateurs. Tout organe ou institution, à caractère national ou international,
+gouvernemental ou non gouvernemental, compétent dans les domaines traités par la
+Convention et ayant informé le Secrétariat de son souhait d’être représenté à une
+réunion de la Conférence des Parties en tant qu’observateur, peut être admis à moins
 13
 
 0.916.21
 
 Production agricole
 
-gouvernemental ou non gouvernemental, compétent dans les domaines traités par la
-Convention et ayant informé le Secrétariat de son souhait d’être représenté à une
-réunion de la Conférence des Parties en tant qu’observateur, peut être admis à moins
 qu’un tiers au moins des Parties présentes ne s’y opposent. L’admission et la participation d’observateurs sont régies par le règlement intérieur de la Conférence des
 Parties.
 Art. 19
@@ -855,14 +863,16 @@ l’application de la Convention par voie de négociation ou par tout autre moye
 
 tout autre moment par la suite, toute Partie qui n’est pas une organisation régionale
 d’intégration économique peut déclarer, dans un instrument écrit soumis au Dépositaire, que pour tout différend touchant à l’interprétation ou à l’application de la
-Convention, elle admet comme obligatoires, dans ses relations avec toute Partie ac14
+Convention, elle admet comme obligatoires, dans ses relations avec toute Partie acceptant la même obligation, l’un ou l’autre ou les deux modes de règlement des différends consistant à:
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+14
+
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
 
-ceptant la même obligation, l’un ou l’autre ou les deux modes de règlement des différends consistant à:
 a.
 
 recourir à un arbitrage conformément aux procédures qui seront adoptées
@@ -897,9 +907,9 @@ Art. 21
 Amendements à la Convention
 
 1 Toute Partie peut proposer des amendements à la présente Convention.
-2 Les amendements à la présente Convention sont adoptés à une réunion de la
+2 Les amendements à la présente Convention sont adoptés à une réunion de la Con-
 
-Conférence des Parties. Le texte de tout projet d’amendement est communiqué aux
+férence des Parties. Le texte de tout projet d’amendement est communiqué aux
 Parties par le Secrétariat six mois au moins avant la réunion à laquelle il sera présenté pour adoption. Le Secrétariat communique aussi les projets d’amendement aux
 signataires de la présente Convention et, à titre d’information, au Dépositaire.
 3 Les Parties ne s’épargnent aucun effort pour parvenir à un accord par consensus
@@ -910,21 +920,20 @@ la réunion et votantes.
 4 Le Dépositaire présente l’amendement à toutes les Parties aux fins de ratification,
 
 d’acceptation ou d’approbation.
+5 La ratification, l’acceptation ou l’approbation d’un amendement est notifiée par
 
+écrit au Dépositaire. Un amendement adopté conformément au par. 3 entre en vigueur pour les Parties l’ayant accepté le quatre-vingt-dixième jour à compter de la
+date du dépôt des instruments de ratification, d’acceptation ou d’approbation par les
 15
 
 0.916.21
 
 Production agricole
 
-5 La ratification, l’acceptation ou l’approbation d’un amendement est notifiée par
-écrit au Dépositaire. Un amendement adopté conformément au par. 3 entre en vigueur pour les Parties l’ayant accepté le quatre-vingt-dixième jour à compter de la
-date du dépôt des instruments de ratification, d’acceptation ou d’approbation par les
 trois quarts au moins des Parties. Par la suite, l’amendement entre en vigueur pour
 toute autre Partie le quatre-vingt-dixième jour à compter de la date du dépôt par
 cette Partie de son instrument de ratification, d’acceptation ou d’approbation de
 l’amendement.
-
 Art. 22
 
 Adoption des annexes et des amendements aux annexes
@@ -962,9 +971,6 @@ d’amendements aux annexes à la présente Convention sont soumises à la même
 5 La proposition, l’adoption et l’entrée en vigueur d’amendements à l’annexe III sont
 
 régies par la procédure suivante:
-
-16
-
 a.
 
 les amendements à l’annexe III sont proposés et adoptés conformément à la
@@ -975,12 +981,7 @@ b.
 la Conférence des Parties prend les décisions concernant l’adoption d’un
 amendement par consensus;
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
 c.
-
-0.916.21
 
 toute décision de modifier l’annexe III est immédiatement communiquée aux
 Parties par le Dépositaire. L’amendement entre en vigueur pour toutes les
@@ -989,6 +990,14 @@ Parties à la date indiquée dans la décision.
 6 Si une annexe supplémentaire ou un amendement à une annexe se rapporte à un
 
 amendement à la Convention, ladite annexe supplémentaire ou ledit amendement
+16
+
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
+
+0.916.21
+
 n’entre en vigueur que lorsque l’amendement à la Convention entre lui-même en
 vigueur.
 Art. 23
@@ -1033,25 +1042,23 @@ d’une de ces organisations sont Parties à la Convention, l’organisation et 
 membres conviennent de leurs responsabilités respectives en ce qui concerne
 l’exécution des obligations qui leur incombent en vertu de la Convention. En pareil
 cas, l’organisation et ses Etats membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
-
-17
-
-0.916.21
-
-Production agricole
-
 3 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion,
 
 les organisations régionales d’intégration économique indiquent l’étendue de leur
 compétence à l’égard des questions régies par la Convention. En outre, ces organisations informent le Dépositaire, qui en informe à son tour les Parties, de toute modification pertinente de l’étendue de leur compétence.
+
+17
+
+0.916.21
 Art. 26
+
+Production agricole
 
 Entrée en vigueur
 
 1 La présente Convention entrera en vigueur le quatre-vingt-dixième jour suivant la
 
-date du dépôt du cinquantième instrument de ratification, d’acceptation,
-d’approbation ou d’adhésion.
+date du dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 2 A l’égard de chaque Etat ou organisation régionale d’intégration économique qui
 ratifie, accepte ou approuve la Convention, ou y adhère, après le dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la
 Convention entrera en vigueur le quatre-vingt-dixième jour suivant la date du dépôt,
@@ -1088,29 +1095,23 @@ Textes faisant foi
 
 L’original de la présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, est déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies.
-
-18
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-0.916.21
-
 En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présente Convention.
 Fait à Rotterdam, le dix septembre mil neuf cent quatre-vingt dix-huit.
 (Suivent les signatures)
+18
 
-19
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
-
-Production agricole
 
 Annexe I
 
 Renseignements devant figurer dans les notifications
 établies en application de l’art. 5
 Les notifications doivent comporter les renseignements suivants:
+
 1. Produits chimiques: propriétés, identification et emplois
 a.
 
@@ -1146,8 +1147,6 @@ propriétés physico-chimiques, toxicologiques et écotoxicologiques.
 2. Mesure de réglementation finale
 a.
 
-20
-
 renseignements sur la mesure de réglementation finale:
 1. résumé de la mesure de réglementation finale;
 2. références du document de réglementation;
@@ -1160,10 +1159,13 @@ santé des personnes, notamment celle des consommateurs et des travailleurs, ou 
 6. résumé des dangers et des risques pour la santé des personnes, notamment celle des consommateurs et des travailleurs, ou pour
 l’environnement liés au produit chimique et effets escomptés de la mesure de réglementation finale;
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+19
 
 0.916.21
+
+20
+
+Production agricole
 
 b.
 
@@ -1187,11 +1189,11 @@ leurs risques respectifs, par exemple:
 – stratégies de lutte intégrée contre les nuisibles;
 – méthodes et procédés industriels, y compris techniques moins polluantes.
 
-21
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
-
-Production agricole
 
 Annexe II
 
@@ -1199,9 +1201,6 @@ Critères régissant l’inscription à l’annexe III des produits
 chimiques interdits ou strictement réglementés
 Le Comité d’étude des produits chimiques, lorsqu’il examine les notifications
 transmises par le Secrétariat en application du par. 5 de l’art. 5:
-
-22
-
 a.
 
 confirme que la mesure de réglementation finale a été prise pour protéger la
@@ -1240,29 +1239,32 @@ d.
 
 tient compte du fait qu’un abus intentionnel ne constitue pas en soi une raison suffisante pour inscrire un produit chimique à l’annexe III.
 
-0.916.21
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-Annexe III2
-
-2
-
-Ne paraîtra pas au RS (RO 2006 3451). Voir l’annexe 2 de l’ordonnance PIC du
-10 nov. 2004 (RS 814.82).
-
-23
+21
 
 0.916.21
 
 Production agricole
 
+Annexe III2
+
+2
+
+22
+
+Cette annexe n’est pas publiée au RO (RO 2006 3451). Voir l’annexe 2 de l’ordonnance
+PIC du 10 nov. 2004 (RS 814.82).
+
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
+
+0.916.21
+
 Annexe IV
 
 Information à fournir et critères à respecter pour
-l’inscription des préparations pesticides
-extrêmement dangereuses à l’annexe III
+l’inscription des préparations pesticides extrêmement
+dangereuses à l’annexe III
 Première partie:
 Documentation que doit fournir la Partie présentant une proposition
 Les propositions présentées en application du par. 1 de l’art. 6 sont accompagnées de
@@ -1298,14 +1300,12 @@ effets néfastes et manière dont la préparation a été utilisée;
 
 h.
 
-toute mesure réglementaire, administrative ou autre prise, ou devant être prise, à la suite de ces incidents par la Partie présentant la proposition.
+toute mesure réglementaire, administrative ou autre prise, ou devant être
+prise, à la suite de ces incidents par la Partie présentant la proposition.
 
 Deuxième partie:
 Renseignements à réunir par le Secrétariat
 En application du paragraphe 3 de l’article 6, le Secrétariat rassemble les renseignements ci-après concernant la préparation:
-
-24
-
 a.
 
 propriétés physico-chimiques, toxicologiques et écotoxicologiques de la
@@ -1322,22 +1322,24 @@ incidents liés à la préparation dans d’autres Etats;
 
 d.
 
-renseignements communiqués par d’autres Parties, par des organisations internationales, des organisations non gouvernementales ou par d’autres sources d’information pertinentes, nationales ou internationales;
+renseignements communiqués par d’autres Parties, par des organisations internationales, des organisations non gouvernementales ou par d’autres
+sources d’information pertinentes, nationales ou internationales;
 
 e.
 
 évaluations des risques et/ou des dangers, si possible;
+
+23
+
+0.916.21
+
+Production agricole
 
 f.
 
 indications, si possible, concernant l’étendue de l’emploi de la préparation,
 par exemple le nombre d’homologations ou le volume de la production ou
 des ventes;
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-0.916.21
 
 g.
 
@@ -1358,10 +1360,13 @@ dangereuses à l’annexe III
 Lorsqu’il examine les propositions qui lui sont communiquées par le Secrétariat en
 application du par. 5 de l’art. 6, le Comité d’étude des produits chimiques tient
 compte des éléments suivants:
+
+24
+
 a.
 
-fiabilité des données tendant à prouver que l’emploi de la préparation
-conformément aux pratiques courantes ou reconnues dans la Partie présentant la proposition a causé les incidents signalés;
+fiabilité des données tendant à prouver que l’emploi de la préparation conformément aux pratiques courantes ou reconnues dans la Partie présentant la
+proposition a causé les incidents signalés;
 
 b.
 
@@ -1383,11 +1388,11 @@ e.
 un usage abusif intentionnel ne constitue pas en soi une raison suffisante
 pour inscrire une préparation à l’annexe III.
 
-25
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
-
-Production agricole
 
 Annexe V
 
@@ -1435,12 +1440,11 @@ tout renseignement supplémentaire dont dispose l’Autorité nationale désign�
 fournira tout autre renseignement complémentaire spécifié à l’annexe I que la Partie
 importatrice pourrait lui demander.
 
-26
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+25
 
 0.916.21
+
+Production agricole
 
 Annexe VI3
 
@@ -1469,21 +1473,22 @@ se trouver au service de l’une d’elles, ou s’être déjà occupé de l’a
 4. Il est pourvu à tout siège vacant de la manière prévue pour la nomination initiale.
 5. Si les parties ne s’accordent pas sur l’objet du litige avant la désignation du
 Président du tribunal arbitral, c’est ce tribunal qui le détermine.
-
+Art. 3
+1. Si, dans un délai de deux mois après la date de réception de la notification
+d’arbitrage par la partie défenderesse, l’une des parties au différend ne procède pas à
 3
+
+26
 
 Introduite par la D RC-1/11 de la Conférence des Parties du 24 sept. 2004, en vigueur
 pour la Suisse depuis le 11 janv. 2006 (RO 2006 3445).
 
-27
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
 
-Production agricole
-
-Art. 3
-1. Si, dans un délai de deux mois après la date de réception de la notification
-d’arbitrage par la partie défenderesse, l’une des parties au différend ne procède pas à
 la nomination d’un arbitre, l’autre partie peut saisir le Secrétaire général de
 l’Organisation des Nations Unies, qui procède à cette désignation dans un nouveau
 délai de deux mois.
@@ -1514,22 +1519,21 @@ Art. 8
 Les parties et les arbitres sont tenus de protéger le caractère confidentiel de tout
 renseignement qu’ils obtiennent à titre confidentiel au cours de la procédure du
 tribunal arbitral.
-
-28
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-0.916.21
-
 Art. 9
 A moins que le tribunal arbitral n’en décide autrement en raison des circonstances
 particulières de l’affaire, les frais du tribunal sont supportés à parts égales par les
 parties au différend. Le tribunal tient un relevé de tous ses frais et en fournit un état
 final aux parties.
+
+27
+
+0.916.21
+
+Production agricole
+
 Art. 10
-Toute Partie ayant, en ce qui concerne l’objet du différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision peut intervenir dans la procédure avec
-le consentement du tribunal.
+Toute Partie ayant, en ce qui concerne l’objet du différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision peut intervenir dans la procédure
+avec le consentement du tribunal.
 Art. 11
 Le tribunal peut connaître et décider des demandes reconventionnelles directement
 liées à l’objet du différend.
@@ -1553,23 +1557,26 @@ La sentence définitive du tribunal arbitral est limitée à l’objet du diffé
 motivée. Elle contient le nom des membres qui y ont pris part et la date à laquelle
 elle a été prononcée. Tout membre du tribunal peut joindre à la sentence l’exposé de
 son opinion individuelle ou dissidente.
-
-29
-
-0.916.21
-
-Production agricole
-
 Art. 16
 La sentence est obligatoire pour les parties au différend. Elle lie également toute
 Partie intervenant conformément à l’art. 10 dans la mesure où elle a trait à des
 questions au sujet desquelles cette Partie est intervenue. Elle est sans appel, à moins
 que les parties ne soient convenues à l’avance d’une procédure d’appel.
+
+28
+
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
+
+0.916.21
+
 Art. 17
 Toute contestation pouvant surgir entre les parties liées par la sentence définitive en
 application de l’art. 16 concernant l’interprétation ou l’exécution de la sentence peut
 être soumise par l’une ou l’autre des parties à la décision du tribunal arbitral qui a
 prononcé la sentence.
+
 B. Règlement de conciliation
 Aux fins du par. 6 de l’art. 20 de la Convention, la procédure de conciliation est la
 suivante:
@@ -1592,17 +1599,16 @@ Art. 4
 Si, dans un délai de deux mois après la nomination du quatrième membre de la
 commission, celle-ci n’a pas choisi son Président, le Secrétaire général de l’Organisation des Nations Unies procède, à la requête d’une partie, à sa désignation dans un
 nouveau délai de deux mois.
-
-30
-
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
-
-0.916.21
-
 Art. 5
 1. A moins que les parties au différend n’en décident autrement, la commission de
 conciliation établit ses propres règles de procédure.
+
+29
+
+0.916.21
+
+Production agricole
+
 2. Les parties et les membres de la commission sont tenus de protéger le caractère
 confidentiel de tout renseignement qu’ils obtiennent à titre confidentiel au cours de
 la procédure de conciliation.
@@ -1621,13 +1627,15 @@ Les frais de la commission sont supportés par les parties au différend dans de
 proportions dont elles conviennent. La commission tient un relevé de tous ses frais
 et en fournit un état final aux parties.
 
-31
+30
+
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 0.916.21
 
-Production agricole
-
-Champ d’application le 1er octobre 20134
+Champ d’application le 4 novembre 20164
 Etats parties
 
 Ratification
@@ -1669,9 +1677,6 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
-Croatie
-Cuba
 
 6 mars
 4 septembre
@@ -1709,13 +1714,8 @@ Cuba
 6 février
 11 août
 13 août
-20 janvier
-16 novembre
-22 février
 
 4
-
-32
 
 Entrée en vigueur
 
@@ -1755,9 +1755,6 @@ Entrée en vigueur
 2004 A
 2003
 2009
-2004
-2007 A
-2008
 
 4 juin
 24 février
@@ -1795,9 +1792,6 @@ Entrée en vigueur
 6 mai
 24 février
 11 novembre
-19 avril
-14 février
-22 mai
 
 2013
 2004
@@ -1835,24 +1829,27 @@ Entrée en vigueur
 2004
 2004
 2009
-2004
-2008
-2008
 
 RO 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
-2011 3559, 2013 415 3535.
+2011 3559, 2013 415 3535, 2016 3869.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+31
+
+0.916.21
+
+Production agricole
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Danemarka
+Côte d’Ivoire
+Croatie
+Cuba
+Danemark a
 Djibouti
 Dominique
 El Salvador
@@ -1894,9 +1891,10 @@ Koweït
 Laos
 Lesotho
 Lettonie
-Liban
-Libéria
 
+20 janvier
+16 novembre
+22 février
 15 janvier
 10 novembre
 30 décembre
@@ -1939,13 +1937,14 @@ Libéria
 21 septembre
 30 mai
 23 avril
-13 novembre
-22 septembre
 
-0.916.21
+32
 
 Entrée en vigueur
 
+2004
+2007 A
+2008
 2004
 2004 A
 2005 A
@@ -1988,9 +1987,10 @@ Entrée en vigueur
 2010 A
 2008 A
 2003 A
-2006 A
-2004 A
 
+19 avril
+14 février
+22 mai
 14 avril
 8 février
 30 mars
@@ -2033,9 +2033,10 @@ Entrée en vigueur
 20 décembre
 28 août
 24 février
-11 février
-21 décembre
 
+2004
+2008
+2008
 2004
 2005
 2006
@@ -2078,19 +2079,18 @@ Entrée en vigueur
 2010
 2008
 2004
-2007
-2004
-33
 
-0.916.21
-
-Production agricole
+Procédure de consentement préalable en connaissance de cause applicable
+à certains produits chimiques et pesticides dangereux qui font l’objet
+du commerce international. Conv. de Rotterdam
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Liban
+Libéria
 Libye
 Liechtenstein
 Lituanie
@@ -2115,7 +2115,7 @@ Nicaragua
 Niger
 Nigéria
 Norvège*
-Nouvelle-Zélandeb
+Nouvelle-Zélande b
 Oman
 Ouganda
 Pakistan
@@ -2132,11 +2132,9 @@ République tchèque
 Roumanie
 Royaume-Uni
 Russie
-Rwanda
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les Grenadines
-Samoa
 
+13 novembre
+22 septembre
 9 juillet
 18 juin
 17 mars
@@ -2178,15 +2176,13 @@ Samoa
 2 septembre
 17 juin
 28 avril
-7 janvier
-14 août
-29 octobre
-30 mai
 
-34
+0.916.21
 
 Entrée en vigueur
 
+2006 A
+2004 A
 2002 A
 2004 A
 2004 A
@@ -2228,11 +2224,9 @@ Entrée en vigueur
 2003 A
 2004
 2011 A
-2004 A
-2012 A
-2010 A
-2002 A
 
+11 février
+21 décembre
 24 février
 16 septembre
 15 juin
@@ -2274,11 +2268,9 @@ Entrée en vigueur
 24 février
 15 septembre
 27 juillet
-6 avril
-12 novembre
-27 janvier
-24 février
 
+2007
+2004
 2004
 2004
 2004
@@ -2320,22 +2312,25 @@ Entrée en vigueur
 2004
 2004
 2011
-2004
-2012
-2011
-2004
+33
 
-Produits chimiques et pesticides dangereux qui font l’objet du commerce
-international. Procédure de consentement préalable
+0.916.21
+
+Production agricole
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Rwanda
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
@@ -2353,8 +2348,9 @@ Thaïlande
 Togo
 Tonga
 Trinité-et-Tobago
+Tunisie
 Ukraine
-Union européenne (UE)
+Union européenne (UE)*
 Uruguay
 Venezuela
 Vietnam
@@ -2362,9 +2358,14 @@ Yémen
 Zambie
 Zimbabwe
 
+7 janvier
+14 août
+29 octobre
+30 mai
 23 mai
 20 juillet
 31 juillet
+1er novembre
 24 mai
 26 janvier
 17 novembre
@@ -2382,6 +2383,7 @@ Zimbabwe
 23 juin
 31 mars
 16 décembre
+9 février
 6 décembre
 20 décembre
 4 mars
@@ -2391,19 +2393,16 @@ Zimbabwe
 28 janvier
 1er mars
 
-*
-
-a
-b
-c
-
-0.916.21
-
 Entrée en vigueur
 
+2004 A
+2012 A
+2010 A
+2002 A
 2013 A
 2001
 2009 A
+2016 A
 2005 A
 2007 A
 1999
@@ -2421,6 +2420,7 @@ Entrée en vigueur
 2004
 2010 A
 2009 A
+2016
 2002 A
 2002
 2003
@@ -2430,9 +2430,14 @@ Entrée en vigueur
 2011 A
 2012 A
 
+6 avril
+12 novembre
+27 janvier
+24 février
 21 août
 24 février
 29 octobre
+30 janvier
 22 août
 26 avril
 24 février
@@ -2450,6 +2455,7 @@ Entrée en vigueur
 21 septembre
 29 juin
 16 mars
+9 mai
 24 février
 24 février
 24 février
@@ -2459,9 +2465,14 @@ Entrée en vigueur
 28 avril
 30 mai
 
+2004
+2012
+2011
+2004
 2013
 2004
 2009
+2017
 2005
 2007
 2004
@@ -2479,6 +2490,7 @@ Entrée en vigueur
 2004
 2010
 2010
+2016
 2004
 2004
 2004
@@ -2488,20 +2500,12 @@ Entrée en vigueur
 2011
 2012
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Exclusion territoriale à l’égard des îles Féroé et du Groenland.
-Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le
-Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Exclusion territoriale à l’égard des îles Féroé et du Groenland.
+b Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.
+c Pour le Royaume en Europe.
 
-35
-
-0.916.21
-
-36
-
-Production agricole
+34
