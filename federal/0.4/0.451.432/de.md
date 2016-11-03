@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160901-de-pdf-a.pdf"
+version: "2016-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20161104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20161104-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20142
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 1. September 2016)
+(Stand am 4. November 2016)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt3, im Folgenden als «Übereinkommen» bezeichnet;
@@ -1304,7 +1304,7 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 1. September 20166
+Geltungsbereich am 4. November 20166
 Vertragsstaaten
 
 Ratifikation
@@ -1319,6 +1319,7 @@ Belarus
 Belgien*
 Benin
 Bhutan
+Bolivien
 Botsuana
 Bulgarien
 Burkina Faso
@@ -1332,6 +1333,7 @@ Dschibuti
 Europäische Union*
 Fidschi
 Finnland
+Frankreich*
 Gabun
 Gambia
 Guatemala
@@ -1349,8 +1351,6 @@ Kirgisistan
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Kroatien
-Kuba
 
 28. Oktober
 2013
@@ -1364,6 +1364,8 @@ Kuba
 22. Januar
 2014
 30. September 2013
+6. Oktober
+2016 B
 21. Februar
 2013 B
 11. August
@@ -1387,6 +1389,8 @@ Kuba
 24. Oktober
 2012 B
 3. Juni
+2016
+31. August
 2016
 11. November 2011
 3. Juli
@@ -1419,8 +1423,6 @@ Kuba
 2015
 4. Februar
 2015
-2. September 2015 B
-17. September 2015 B
 
 12. Oktober
 2014
@@ -1435,6 +1437,8 @@ Kuba
 2014
 12. Oktober
 2014
+4. Januar
+2017
 12. Oktober
 2014
 9. November 2016
@@ -1457,6 +1461,7 @@ Kuba
 12. Oktober
 2014
 1. September 2016
+29. November 2016
 12. Oktober
 2014
 12. Oktober
@@ -1489,14 +1494,12 @@ Kuba
 2015
 5. Mai
 2015
-1. Dezember 2015
-16. Dezember 2015
 
 6
 
-AS 2014 3141 2015 695 3839, 2016 987 2291 3153. Eine aktualisierte Fassung des
-Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2014 3141, 2015 695 3839 und 2016 987 2291 3153 3859.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 25
 
@@ -1511,9 +1514,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kroatien
+Kuba
 Laos
 Lesotho
 Liberia
+Luxemburg
 Madagaskar
 Malawi
 Marshallinseln
@@ -1538,29 +1544,30 @@ Philippinen
 Ruanda
 Sambia
 Samoa
+Schweden
 Schweiz
 Senegal
 Seychellen
+Sierra Leone
 Slowakei
 Spanien
 Sudan
 Syrien
 Südafrika
+Swasiland
 Tadschikistan
 Togo
 Tschechische Republik
 Uganda
-Ungarn
-Uruguay
-Vanuatu
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Vietnam
 
+2. September 2015 B
+17. September 2015 B
 26. September 2012 B
 12. November 2014 B
 17. August
 2015 B
+25. Oktober
+2016
 3. Juli
 2014
 26. August
@@ -1587,11 +1594,15 @@ Vietnam
 19. August
 2016
 
+1. Dezember 2015
+16. Dezember 2015
 12. Oktober
 2014
 10. Februar
 2015
 15. November 2015
+23. Januar
+2017
 12. Oktober
 2014
 24. November 2014
@@ -1632,12 +1643,14 @@ Vietnam
 2016 B
 20. Mai
 2014 B
+8. September 2016
 11. Juli
 2014
 3. März
 2016
 20. April
 2012
+1. November 2016 B
 29. Dezember 2015 B
 3. Juni
 2014
@@ -1647,23 +1660,13 @@ Vietnam
 2013 B
 10. Januar
 2013
+21. September 2016 B
 12. September 2013
 10. Februar
 2016
 6. Mai
 2016
 25. Juni
-2014 B
-29. April
-2014
-14. Juli
-2014
-1. Juli
-2014
-12. September 2014 B
-22. Februar
-2016
-23. April
 2014 B
 
 17. November 2016
@@ -1684,12 +1687,15 @@ Vietnam
 2016
 12. Oktober
 2014
+7. Dezember 2016
 12. Oktober
 2014
 1. Juni
 2016
 12. Oktober
 2014
+30. Januar
+2017
 28. März
 2016
 12. Oktober
@@ -1700,6 +1706,7 @@ Vietnam
 2014
 12. Oktober
 2014
+20. Dezember 2016
 12. Oktober
 2014
 10. Mai
@@ -1708,6 +1715,40 @@ Vietnam
 2016
 12. Oktober
 2014
+
+26
+
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
+0.451.432
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Ungarn
+Uruguay
+Vanuatu
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Vietnam
+
+29. April
+2014
+14. Juli
+2014
+1. Juli
+2014
+12. September 2014 B
+22. Februar
+2016
+23. April
+2014 B
+
 12. Oktober
 2014
 12. Oktober
@@ -1720,24 +1761,10 @@ Vietnam
 12. Oktober
 2014
 
-26
-
-Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
-der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-0.451.432
-
-Inkrafttreten
-
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Das Protokoll gilt nicht für Hongkong und Macao.
 b Das Protokoll gilt nicht für Grönland und die Färöer.
 
