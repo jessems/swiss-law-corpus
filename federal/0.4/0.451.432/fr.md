@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160901-fr-pdf-a.pdf"
+version: "2016-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20161104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20161104-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 1er septembre 2016)
+(Etat le 4 novembre 2016)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -976,7 +976,7 @@ détermine la présentation et la périodicité de la transmission des informati
 e)
 
 examine et adopte, en tant que de besoin, les amendements au Protocole et à
-son annexe, ainsi que toutes annexes additionnelles au Protocole, jugés nécessaires pour son application; et
+son annexe, ainsi que toutes annexes additionnelles au Protocole, jugés nécessaires pour son application, et
 
 f)
 
@@ -1264,7 +1264,7 @@ découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 1er septembre 20165
+Champ d’application le 4 novembre 20165
 Etats parties
 
 Ratification
@@ -1281,6 +1281,7 @@ Burkina Faso
 Burundi
 Bélarus
 Bénin
+Bolivie
 Cambodge
 Chine a
 Comores
@@ -1297,6 +1298,7 @@ Espagne
 Ethiopie
 Fidji
 Finlande
+France*
 Gabon
 Gambie
 Guatemala
@@ -1306,8 +1308,6 @@ Guyana
 Honduras
 Hongrie
 Iles Marshall
-Inde
-Indonésie
 
 21 avril
 10 janvier
@@ -1320,6 +1320,7 @@ Indonésie
 3 juillet
 26 juin
 22 janvier
+6 octobre
 19 janvier
 8 juin
 28 mai
@@ -1336,6 +1337,7 @@ Indonésie
 16 novembre
 24 octobre
 3 juin
+31 août
 11 novembre
 3 juillet
 18 juin
@@ -1345,8 +1347,6 @@ Indonésie
 12 août
 29 avril
 10 octobre
-9 octobre
-24 septembre
 
 5
 
@@ -1363,6 +1363,7 @@ Entrée en vigueur
 2014 A
 2014 A
 2014
+2016 A
 2015
 2016 A
 2013 A
@@ -1379,6 +1380,7 @@ Entrée en vigueur
 2012 A
 2012 A
 2016
+2016
 2011
 2014 A
 2014
@@ -1388,8 +1390,6 @@ Entrée en vigueur
 2013
 2014
 2014 A
-2012
-2013
 
 20 juillet
 12 octobre
@@ -1402,6 +1402,7 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
+4 janvier
 19 avril
 6 septembre
 12 octobre
@@ -1418,6 +1419,7 @@ Entrée en vigueur
 12 octobre
 12 octobre
 1er septembre
+29 novembre
 12 octobre
 12 octobre
 12 octobre
@@ -1427,8 +1429,6 @@ Entrée en vigueur
 12 octobre
 12 octobre
 8 janvier
-12 octobre
-12 octobre
 
 2016
 2014
@@ -1457,6 +1457,7 @@ Entrée en vigueur
 2014
 2014
 2016
+2016
 2014
 2014
 2014
@@ -1466,10 +1467,8 @@ Entrée en vigueur
 2014
 2014
 2015
-2014
-2014
 
-RO 2014 3141, 2015 695 3839, 2016 987 2291 3153.
+RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1484,6 +1483,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Inde
+Indonésie
 Jordanie
 Kazakhstan
 Kenya
@@ -1491,6 +1492,7 @@ Kirghizistan
 Laos
 Lesotho
 Libéria
+Luxembourg
 Madagascar
 Malawi
 Maurice
@@ -1519,17 +1521,16 @@ Rwanda
 Samoa
 Sénégal
 Seychelles
+Sierra Leone
 Soudan
 Slovaquie
+Suède
 Suisse
+Swaziland
 Syrie
-Tadjikistan
-Togo
-Union européenne*
-Uruguay
-Vanuatu
-Vietnam
 
+9 octobre
+24 septembre
 10 janvier
 17 juin
 7 avril
@@ -1537,6 +1538,7 @@ Vietnam
 26 septembre
 12 novembre
 17 août
+25 octobre
 3 juillet
 26 août
 17 décembre
@@ -1556,12 +1558,15 @@ Vietnam
 19 août
 
 2012
+2013
+2012
 2015 A
 2014
 2015 A
 2012 A
 2014 A
 2015 A
+2016
 2014
 2014 A
 2012 A
@@ -1581,12 +1586,15 @@ Vietnam
 2016
 
 12 octobre
+12 octobre
+12 octobre
 15 septembre
 12 octobre
 13 septembre
 12 octobre
 10 février
 15 novembre
+23 janvier
 12 octobre
 24 novembre
 12 octobre
@@ -1606,12 +1614,15 @@ Vietnam
 17 novembre
 
 2014
-2015
+2014
 2014
 2015
 2014
 2015
+2014
 2015
+2015
+2017
 2014
 2014
 2014
@@ -1640,16 +1651,13 @@ Vietnam
 20 mai
 3 mars
 20 avril
+1er novembre
 7 juillet
 29 décembre
+8 septembre
 11 juillet
+21 septembre
 5 avril
-12 septembre
-10 février
-16 mai
-14 juillet
-1er juillet
-23 avril
 
 2016
 2014
@@ -1661,16 +1669,13 @@ Vietnam
 2014 A
 2016
 2012
+2016 A
 2014
 2015 A
-2014
-2013 A
-2013
 2016
 2014
-2014
-2014
-2014 A
+2016 A
+2013 A
 
 17 novembre
 12 octobre
@@ -1682,15 +1687,12 @@ Vietnam
 12 octobre
 1er juin
 12 octobre
+30 janvier
 12 octobre
 28 mars
+7 décembre
 12 octobre
-12 octobre
-12 octobre
-10 mai
-12 octobre
-12 octobre
-12 octobre
+20 décembre
 12 octobre
 
 2016
@@ -1703,15 +1705,12 @@ Vietnam
 2014
 2016
 2014
+2017
 2014
 2016
-2014
-2014
-2014
 2016
 2014
-2014
-2014
+2016
 2014
 
 24
@@ -1726,18 +1725,48 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Tadjikistan
+Togo
+Union européenne*
+Uruguay
+Vanuatu
+Vietnam
 Zambie
 
+12 septembre
+10 février
+16 mai
+14 juillet
+1er juillet
+23 avril
 20 mai
 
 0.451.432
 
 Entrée en vigueur
 
+2013
+2016
+2014
+2014
+2014
+2014 A
 2016 A
 
+12 octobre
+10 mai
+12 octobre
+12 octobre
+12 octobre
+12 octobre
 18 août
 
+2014
+2016
+2014
+2014
+2014
+2014
 2016
 
 * Réserves et déclarations.
