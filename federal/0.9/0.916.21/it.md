@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20131001-it-pdf-a.pdf"
+version: "2016-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20161104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20161104-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 1° ottobre 2013)
+(Stato 4 novembre 2016)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
@@ -46,11 +46,11 @@ riconoscendo che tutti i Paesi dovrebbero promuovere una prassi di gestione ocul
 dei prodotti chimici, basata tra l’altro sulle norme facoltative del codice di condotta
 internazionale sulla distribuzione e l’impiego di pesticidi e del codice di etica del
 commercio internazionale di prodotti chimici dell’UNEP;
-
+desiderose di garantire che i prodotti chimici pericolosi esportati dal loro territorio
+siano imballati ed etichettati in modo da proteggere adeguatamente la salute umana e
 RU 2004 3465; FF 2000 5307
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2004 3463
 
@@ -60,8 +60,6 @@ RU 2004 3463
 
 Produzione agricola
 
-desiderose di garantire che i prodotti chimici pericolosi esportati dal loro territorio
-siano imballati ed etichettati in modo da proteggere adeguatamente la salute umana e
 l’ambiente, conformemente ai principi degli orientamenti di Londra modificati e del
 codice di condotta internazionale;
 riconoscendo che le politiche commerciali e ambientali dovrebbero concorrere
@@ -75,6 +73,7 @@ presente Convenzione e altri accordi internazionali;
 decise a proteggere la salute umana, compresa la salute dei consumatori e dei lavoratori, nonché l’ambiente contro gli effetti potenzialmente nocivi di taluni prodotti
 chimici e antiparassitari pericolosi nel commercio internazionale,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Obiettivi
@@ -107,20 +106,22 @@ precedente, mediante un atto normativo definitivo, per motivi sanitari o
 ambientali. Comprende qualsiasi prodotto chimico cui sia stata rifiutata
 l’approvazione all’immissione sul mercato o che sia stato ritirato dal fabbricante, sia dal mercato interno, sia da ogni ulteriore esame nell’ambito della procedura nazionale di approvazione, ove sia chiaramente dimostrato che tali provvedimenti sono stati presi al fine di proteggere la salute umana o l’ambiente;
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
-
-0.916.21
-
 c.
 
 «prodotto chimico soggetto a rigorose restrizioni»: qualsiasi prodotto chimico il cui impiego sia stato vietato, teoricamente per qualsiasi fine, in una o in
+
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
+
+0.916.21
+
 entrambe le categorie di cui alla lettera a), mediante un atto normativo definitivo, per motivi sanitari o ambientali, ma il cui utilizzo sia ancora ammesso in alcuni casi particolari. Comprende qualsiasi prodotto chimico cui sia
 stata rifiutata l’approvazione, teoricamente per qualsiasi fine, o che sia stato
 ritirato dal fabbricante, sia dal mercato interno, sia da ogni ulteriore esame
 nell’ambito della procedura nazionale di approvazione, ove sia chiaramente
 dimostrato che tali provvedimenti sono stati presi al fine di proteggere la
 salute umana o l’ambiente;
-
 d.
 
 «formulato antiparassitario altamente pericoloso»: qualsiasi prodotto chimico destinato a essere utilizzato come pesticida, il quale provoca gravi danni
@@ -184,15 +185,14 @@ c.
 
 ai rifiuti;
 
+d.
+
+alle armi chimiche;
 3
 
 0.916.21
 
 Produzione agricola
-
-d.
-
-alle armi chimiche;
 
 e.
 
@@ -251,16 +251,18 @@ devono più notificarli.
 il ricevimento di una notifica ai sensi dei paragrafi 1 e 2, se la notifica stessa contiene tutte le informazioni richieste nell’allegato I. Se la notifica contiene le informazioni richieste, il Segretariato invia immediatamente a tutte le Parti un riassunto
 delle informazioni ricevute. Se la notifica non contiene le informazioni richieste, il
 Segretariato avvisa in merito la Parte che ha trasmesso la notifica.
-
-4
-
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
-
-0.916.21
-
 4 Ogni sei mesi, il Segretariato comunica alle Parti una sintesi delle informazioni
 ricevute ai sensi dei paragrafi 1 e 2, comprese le informazioni relative alle notifiche
 non contenenti tutte le informazioni richieste nell’allegato I.
+
+4
+
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
+
+0.916.21
+
 5 Dopo che il Segretariato ha ricevuto almeno due notifiche provenienti da regioni
 
 partecipanti al sistema di assenso preliminare con conoscenza di causa, concernenti
@@ -301,18 +303,19 @@ enunciati nell’allegato IV, parte 3, raccomanda o meno alla Conferenza delle P
 assoggettare il formulato antiparassitario in questione alla procedura di assenso
 preliminare con conoscenza di causa e quindi di includerlo nell’allegato III.
 
-5
-
-0.916.21
 Art. 7
-
-Produzione agricola
 
 Inclusione di prodotti chimici nell’allegato III
 
 1 Quando il Comitato di esame dei prodotti chimici ha deciso di raccomandare
 
-l’inclusione di un prodotto chimico nell’allegato III, elabora un progetto di documento orientativo per la decisione. Tale documento orientativo si basa, come minimo, sulle informazioni riportate nell’allegato I o, se del caso, nell’allegato IV e reca
+l’inclusione di un prodotto chimico nell’allegato III, elabora un progetto di docu5
+
+0.916.21
+
+Produzione agricola
+
+mento orientativo per la decisione. Tale documento orientativo si basa, come minimo, sulle informazioni riportate nell’allegato I o, se del caso, nell’allegato IV e reca
 informazioni sugli usi del prodotto chimico in una categoria diversa da quella contemplata dall’atto normativo definitivo.
 2 La raccomandazione di cui al paragrafo 1 è trasmessa alla Conferenza delle Parti
 
@@ -355,9 +358,12 @@ documento orientativo.
 
 dall’allegato III e ha approvato il relativo documento orientativo, il Segretariato ne
 informa immediatamente tutte le Parti.
+
 6
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 Art. 10
 
@@ -414,7 +420,6 @@ trasmettono al Segretariato le rispettive risposte riguardo a ciascuno dei prodo
 chimici elencati nell’allegato III. Tuttavia, le Parti che hanno già inviato le loro
 risposte ai sensi degli orientamenti di Londra modificati o del codice di condotta
 internazionale non devono presentare nuove risposte.
-
 7
 
 0.916.21
@@ -489,7 +494,9 @@ b.
 si tratti di un prodotto chimico di cui sia comprovato che è già stato utilizzato o importato precedentemente nella Parte importatrice e il cui impiego non
 è stato vietato da alcun atto normativo;
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 c.
 
@@ -552,14 +559,14 @@ Informazioni che devono accompagnare i prodotti chimici esportati
 
 gnare appositi codici doganali del sistema armonizzato ai singoli prodotti chimici o
 gruppi di prodotti chimici elencati nell’allegato III. Le Parti esigono che, per ogni
-prodotto chimico al quale è stato assegnato un codice, il relativo documento di
-spedizione rechi, all’atto dell’esportazione, lo stesso codice.
 9
 
 0.916.21
 
 Produzione agricola
 
+prodotto chimico al quale è stato assegnato un codice, il relativo documento di
+spedizione rechi, all’atto dell’esportazione, lo stesso codice.
 2 Fatte salve eventuali pretese della Parte importatrice, le Parti esigono che i prodotti
 
 chimici elencati nell’allegato III e i prodotti chimici vietati o soggetti a rigorose
@@ -630,7 +637,9 @@ c.
 
 la data di scadenza del prodotto chimico;
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 0.916.21
 
@@ -662,7 +671,8 @@ infrastrutture e istituzioni nazionali ai fini dell’efficace attuazione della 
 Convenzione. Tra queste misure si annoverano eventualmente l’adozione o la modifica di atti legislativi o amministrativi nazionali, nonché, se del caso:
 a.
 
-la costituzione di registri e basi di dati nazionali contenenti informazioni sulla sicurezza dei prodotti chimici;
+la costituzione di registri e basi di dati nazionali contenenti informazioni
+sulla sicurezza dei prodotti chimici;
 
 b.
 
@@ -696,14 +706,15 @@ Tenuto conto delle particolari esigenze dei Paesi in via di sviluppo e dei Paesi
 per lo sviluppo dell’infrastruttura e del potenziale necessari alla gestione dei prodotti
 chimici, onde favorire l’attuazione della presente Convenzione. Le Parti che dispongono di programmi più avanzati in materia di regolamentazione dei prodotti chimici
 prestano assistenza tecnica e formazione alle altre Parti ai fini dello sviluppo della
-loro infrastruttura e capacità di gestione dei prodotti chimici durante l’intero ciclo di
-vita.
 11
 
 0.916.21
-Art. 17
 
 Produzione agricola
+
+loro infrastruttura e capacità di gestione dei prodotti chimici durante l’intero ciclo di
+vita.
+Art. 17
 
 Violazioni
 
@@ -764,7 +775,9 @@ b.
 la Conferenza delle Parti delibera sullo statuto, sull’organizzazione e sul
 funzionamento del comitato;
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 c.
 
@@ -892,7 +905,9 @@ ai firmatari della presente Convenzione e, per informazione, al depositario.
 della presente Convenzione. Qualora, nonostante gli sforzi compiuti, l’unanimità
 14
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 0.916.21
 
@@ -952,16 +967,18 @@ a.
 le modifiche dell’allegato III sono proposte e adottate secondo la procedura
 esposta agli articoli da 5 a 9 e all’articolo 21 paragrafo 2;
 
+15
+
+0.916.21
+
+Produzione agricola
+
 b.
 
 la Conferenza delle Parti decide all’unanimità in merito all’adozione delle
 modifiche;
-15
 
-0.916.21
 c.
-
-Produzione agricola
 
 la decisione di modificare l’allegato III è comunicata immediatamente alle
 Parti dal depositario. La modifica entra in vigore per tutte le Parti alla data
@@ -1012,16 +1029,18 @@ dalla Convenzione.
 
 l’organizzazione d’integrazione economica regionale dichiara la portata della sua
 competenza riguardo alle materie disciplinate dalla Convenzione. Essa informa il
-depositario, il quale a sua volta ne informa le Parti, su ogni eventuale modifica
-sostanziale del proprio ambito di competenza.
 
 16
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
-
-Art. 26
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 0.916.21
+
+depositario, il quale a sua volta ne informa le Parti, su ogni eventuale modifica
+sostanziale del proprio ambito di competenza.
+Art. 26
 
 Entrata in vigore
 
@@ -1071,20 +1090,29 @@ L’originale della presente Convenzione, i cui testi in lingua araba, cinese, i
 francese, russa e spagnola fanno ugualmente fede, è depositato presso il Segretario
 generale delle Nazioni Unite.
 In fede di che, i sottoscritti, all’uopo debitamente autorizzati, hanno firmato la presente Convenzione.
-Fatto a Rotterdam il dieci settembre millenovecentonovantotto.
-(Seguono le firme)
 
 17
 
 0.916.21
+Fatto a Rotterdam il dieci settembre millenovecentonovantotto.
+(Seguono le firme)
+
+18
 
 Produzione agricola
+
+0.916.21
+
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 Allegato I
 
 Requisiti di informazione per le notifiche effettuate
 in applicazione dell’articolo 5
 Le notifiche devono comprendere:
+
 1. Caratteristiche, identificazione e impieghi
 a.
 
@@ -1092,7 +1120,8 @@ denominazione comune;
 
 b.
 
-denominazione chimica conformemente a una nomenclatura internazionalmente riconosciuta, come la IUPAC (International Union of Pure and Applied Chemistry), ove esista;
+denominazione chimica conformemente a una nomenclatura internazionalmente riconosciuta, come la IUPAC (International Union of Pure and
+Applied Chemistry), ove esista;
 
 c.
 
@@ -1117,9 +1146,6 @@ g.
 caratteristiche fisico-chimiche, tossicologiche ed ecotossicologiche.
 
 2. Atto normativo definitivo
-
-18
-
 a.
 
 informazioni riguardanti l’atto normativo definitivo:
@@ -1137,20 +1163,21 @@ presenta per la salute umana, compresa la salute dei consumatori e dei
 lavoratori nonché per l’ambiente e gli effetti previsti del suddetto atto
 normativo;
 
+19
+
+0.916.21
+
+20
+
+Produzione agricola
+
 b.
 
 categoria o categorie per le quali è stato adottato l’atto normativo definitivo,
 specificando per ciascuna categoria:
 1. l’impiego o gli impieghi vietati dall’atto normativo definitivo,
 2. l’impiego o gli impieghi che rimangono ammessi,
-
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
-
-3.
-
-0.916.21
-
-la stima dei quantitativi dei prodotti chimici prodotti, importati, esportati e utilizzati, ove possibile;
+3. la stima dei quantitativi dei prodotti chimici prodotti, importati, esportati e utilizzati, ove possibile;
 
 c.
 
@@ -1167,11 +1194,11 @@ come:
 – le pratiche e le procedure industriali, ivi comprese tecniche meno
 inquinanti.
 
-19
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 0.916.21
-
-Produzione agricola
 
 Allegato II
 
@@ -1179,16 +1206,14 @@ Criteri per l’inclusione delle sostanze vietate o soggette
 a rigorose restrizioni nell’allegato III
 Nell’esaminare le notifiche trasmesse dal Segretariato in applicazione dell’articolo 5
 paragrafo 5, il Comitato di esame dei prodotti chimici deve:
-
-20
-
 a.
 
 confermare che l’atto normativo definitivo è stato adottato al fine di proteggere la salute umana o l’ambiente;
 
 b.
 
-stabilire che l’atto normativo definitivo è stato adottato in seguito a una valutazione dei rischi. Quest’ultima sarà basata sull’esame dei dati scientifici
+stabilire che l’atto normativo definitivo è stato adottato in seguito a una
+valutazione dei rischi. Quest’ultima sarà basata sull’esame dei dati scientifici
 nell’ambito delle condizioni prevalenti nella Parte interessata. A tal fine la
 documentazione presentata deve dimostrare che:
 1. i dati sono stati formulati secondo metodi scientificamente riconosciuti,
@@ -1218,21 +1243,26 @@ d.
 tenere conto del fatto che l’uso illecito intenzionale di un prodotto chimico
 non rappresenta di per sé motivo sufficiente per includere il prodotto nell’allegato III.
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
-
-0.916.21
-Allegato III3
-
-3
-
-Non viene pubblicato nella RS (RU 2006 3451). Vedi all. 2 dell’O PIC (OPICChim) del
-10 nov. 2004 (RS 814.82).
-
 21
 
 0.916.21
 
 Produzione agricola
+
+Allegato III3
+
+3
+
+22
+
+Non pubblicato nella RU (RU 2006 3451). Vedi all. 2 dell’O PIC del 10 nov. 2004
+(RS 814.82).
+
+0.916.21
+
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 Allegato IV
 
@@ -1280,9 +1310,6 @@ eventuali misure normative, amministrative o di altro tipo che la Parte proponen
 Parte 2: Informazioni da raccogliere a cura del Segretariato
 Conformemente all’articolo 6 paragrafo 3, il Segretariato assume informazioni utili
 in merito al formulato, tra cui:
-
-22
-
 a.
 
 le caratteristiche fisico-chimiche, tossicologiche ed ecotossicologiche del
@@ -1311,13 +1338,14 @@ f.
 
 ove disponibili, indicazioni sull’entità dell’uso del formulato, quali il numero di registrazioni o la quantità prodotta o venduta;
 
-g.
-
-altri formulati dell’antiparassitario considerato e gli incidenti da essi occasionati;
-
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+23
 
 0.916.21
+g.
+
+Produzione agricola
+
+altri formulati dell’antiparassitario considerato e gli incidenti da essi occasionati;
 
 h.
 
@@ -1332,6 +1360,9 @@ Criteri per l’elencazione dei formulati antiparassitari altamente
 pericolosi nell’allegato III
 Nell’esaminare le proposte presentate dal Segretariato in applicazione dell’articolo 6, paragrafo 5, il Comitato di esame dei prodotti chimici terrà conto di quanto
 segue:
+
+24
+
 a.
 
 l’attendibilità delle prove che indicano come l’uso del formulato secondo le
@@ -1358,11 +1389,11 @@ e.
 l’uso illecito intenzionale di un prodotto chimico non rappresenta di per sé
 un motivo sufficiente per includere il prodotto nell’allegato III.
 
-23
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 0.916.21
-
-Produzione agricola
 
 Allegato V
 
@@ -1410,11 +1441,12 @@ all’autorità nazionale designata della Parte importatrice.
 2. Oltre alle informazioni di cui al paragrafo 1, la Parte esportatrice fornisce i complementi di informazione di cui all’allegato I eventualmente richiesti dalla Parte
 importatrice.
 
-24
-
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+25
 
 0.916.21
+
+Produzione agricola
+
 Allegato VI4
 
 Composizione delle controversie
@@ -1445,22 +1477,25 @@ nominano un arbitro di comune accordo.
 4. I posti vacanti sono coperti secondo le modalità previste per la nomina iniziale.
 5. Qualora le Parti non si accordino sull’oggetto della controversia prima che venga
 designato il presidente del tribunale arbitrale, sarà quest’ultimo a determinarlo.
+
+4
+
+26
+
+Introdotto dalla Dec. n. RC-1/11 della Conferenza delle Parti del 24 set. 2004, in vigore
+per la Svizzera dall’11 gen. 2006 (RU 2006 3445).
+
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
+
+0.916.21
+
 Art. 3
 1. Se entro due mesi dalla data in cui la Parte convenuta ha ricevuto la notifica
 dell’arbitrato una delle Parti in causa non ha nominato un arbitro, l’altra Parte può
 informare il Segretario generale delle Nazioni Unite, che designerà un arbitro entro
 un nuovo termine di due mesi.
-4
-
-Introdotto dalla Dec. n. RC-1/11 della Conferenza delle Parti del 24 set. 2004, in vigore
-per la Svizzera dall’11 gen. 2006 (RU 2006 3445).
-
-25
-
-0.916.21
-
-Produzione agricola
-
 2. Se entro due mesi dalla nomina del secondo arbitro non è stato designato il presidente del tribunale arbitrale, il Segretario generale delle Nazioni Unite procede, su
 richiesta di una delle Parti, alla designazione del presidente entro un nuovo termine
 di due mesi.
@@ -1491,19 +1526,19 @@ informazione ottenuta in via confidenziale nel corso dei procedimenti del tribun
 arbitrale.
 Art. 9
 Salvo che il tribunale arbitrale decida diversamente a causa delle particolari circostanze del caso, le spese del tribunale sono suddivise in parti uguali tra le Parti. Il
+
+27
+
+0.916.21
+
+Produzione agricola
+
 tribunale tiene un registro di tutte le proprie spese e ne fornisce un estratto finale alle
 Parti.
 Art. 10
 Ogni Parte avente, per quanto concerne l’oggetto della controversia, un interesse
 d’ordine giuridico suscettibile di essere leso, può intervenire nel procedimento
 previo consenso del tribunale.
-
-26
-
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
-
-0.916.21
-
 Art. 11
 Il tribunale arbitrale può ascoltare e decidere delle domande riconvenzionali direttamente legate all’oggetto della controversia.
 Art. 12
@@ -1527,17 +1562,20 @@ Art. 16
 La sentenza è vincolante per le Parti in causa. L’interpretazione della Convenzione
 data nella sentenza è vincolante anche per ogni Parte interveniente ai sensi
 dell’articolo 10, nella misura in cui la decisione riguarda questioni per le quali
+
+28
+
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
+
+0.916.21
+
 interviene la Parte. La sentenza è inappellabile, salvo che le Parti in causa abbiano
 previamente convenuto una procedura d’appello.
 Art. 17
 Qualsiasi controversia che potrebbe sorgere fra le Parti vincolate dalla decisione
 definitiva ai sensi dell’articolo 16 per quanto concerne l’interpretazione o l’esecuzione di detta decisione può essere sottoposta da una di tali Parti al tribunale arbitrale che ha pronunciato la decisione definitiva.
-
-27
-
-0.916.21
-
-Produzione agricola
 
 B. Regolamento di conciliazione
 La procedura di conciliazione ai sensi dell’articolo 20 paragrafo 6 della Convenzione si svolge nel seguente modo:
@@ -1557,6 +1595,13 @@ un nuovo termine di due mesi.
 Art. 4
 Se entro due mesi dalla nomina del quarto membro della commissione di conciliazione non è stato designato il presidente della commissione, il Segretario generale
 delle Nazioni Unite procede, su richiesta di una delle Parti, alla nomina del presidente entro un nuovo termine di due mesi.
+
+29
+
+0.916.21
+
+Produzione agricola
+
 Art. 5
 1. Salvo che le Parti in causa convengano diversamente, la commissione di conciliazione stabilisce le proprie norme di procedura.
 2. Le Parti e i membri della commissione di conciliazione hanno l’obbligo di salvaguardare il carattere riservato di ogni informazione ottenuta in via confidenziale nel
@@ -1564,13 +1609,6 @@ corso dei procedimenti della commissione.
 Art. 6
 Le decisioni della commissione di conciliazione sono prese a maggioranza dei suoi
 membri.
-
-28
-
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
-
-0.916.21
-
 Art. 7
 Entro dodici mesi dalla sua istituzione, la commissione di conciliazione presenta un
 rapporto con le sue raccomandazioni per la composizione della controversia, che le
@@ -1582,13 +1620,15 @@ Art. 9
 Le spese della commissione sono sostenute dalle Parti in causa secondo le proporzioni da esse convenute. La commissione tiene un registro di tutte le proprie spese e
 ne fornisce un estratto finale alle Parti.
 
-29
+30
+
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 0.916.21
 
-Produzione agricola
-
-Campo d'applicazione il 1° ottobre 20135
+Campo d’applicazione il 4 novembre 20165
 Stati partecipanti
 
 Ratifica
@@ -1630,8 +1670,6 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
-Croazia
 
 6 marzo
 9 agosto
@@ -1669,12 +1707,8 @@ Croazia
 6 febbraio
 11 agosto
 13 agosto
-20 gennaio
-16 novembre
 
 5
-
-30
 
 Entrata in vigore
 
@@ -1714,8 +1748,6 @@ Entrata in vigore
 2004 A
 2003
 2009
-2004
-2007 A
 
 4 giugno
 7 novembre
@@ -1753,8 +1785,6 @@ Entrata in vigore
 6 maggio
 24 febbraio
 11 novembre
-19 aprile
-14 febbraio
 
 2013
 2010
@@ -1792,17 +1822,17 @@ Entrata in vigore
 2004
 2004
 2009
-2004
-2008
 
 RU 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243, 2011
-3559, 2013 415 e 3535.
+3559, 2013 415 3535 e 2016 3869.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
+31
+
 0.916.21
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+Produzione agricola
 
 Stati partecipanti
 
@@ -1811,8 +1841,10 @@ Adesione (A)
 
 Entrata in vigore
 
+Côte d’Ivoire
+Croazia
 Cuba
-Danimarcaa
+Danimarca a
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -1854,9 +1886,10 @@ Kirghizistan
 Kuwait
 Laos
 Lesotho
-Lettonia
-Libano
 
+20 gennaio
+2004
+16 novembre 2007 A
 22 febbraio
 2008
 15 gennaio
@@ -1932,10 +1965,9 @@ Libano
 21 settembre 2010 A
 30 maggio
 2008 A
-23 aprile
-2003 A
-13 novembre 2006 A
 
+19 aprile
+14 febbraio
 22 maggio
 14 aprile
 30 marzo
@@ -1979,9 +2011,11 @@ Libano
 10 agosto
 20 dicembre
 28 agosto
-24 febbraio
-11 febbraio
 
+32
+
+2004
+2008
 2008
 2004
 2006
@@ -2025,19 +2059,18 @@ Libano
 2006
 2010
 2008
-2004
-2007
-31
 
-0.916.21
-
-Produzione agricola
+Procedura di assenso preliminare con conoscenza di causa per taluni
+prodotti chimici e antiparassitari pericolosi nel commercio internazionale.
+Conv. di Rotterdam
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Lettonia
+Libano
 Liberia
 Libia
 Liechtenstein
@@ -2063,9 +2096,9 @@ Nicaragua
 Niger
 Nigeria
 Norvegia*
-Nuova Zelandab
+Nuova Zelanda b
 Oman
-Paesi Bassi* c
+Paesi Bassi*c
 Pakistan
 Panama
 Paraguay
@@ -2079,11 +2112,9 @@ Ruanda
 Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
-Samoa
-São Tomé e Príncipe
-Senegal
-Serbia
 
+23 aprile
+13 novembre
 22 settembre
 9 luglio
 18 giugno
@@ -2125,15 +2156,13 @@ Serbia
 28 aprile
 14 agosto
 29 ottobre
-30 maggio
-23 maggio
-20 luglio
-31 luglio
 
-32
+0.916.21
 
 Entrata in vigore
 
+2003 A
+2006 A
 2004 A
 2002 A
 2004 A
@@ -2175,11 +2204,9 @@ Entrata in vigore
 2011 A
 2012 A
 2010 A
-2002 A
-2013 A
-2001
-2009 A
 
+24 febbraio
+11 febbraio
 21 dicembre
 24 febbraio
 16 settembre
@@ -2221,11 +2248,9 @@ Entrata in vigore
 27 luglio
 12 novembre
 27 gennaio
-24 febbraio
-21 agosto
-24 febbraio
-29 ottobre
 
+2004
+2007
 2004
 2004
 2004
@@ -2267,20 +2292,24 @@ Entrata in vigore
 2011
 2012
 2011
-2004
-2013
-2004
-2009
+33
 
 0.916.21
 
-Prodotti pericolosi nel commercio internazionale. Conv. di Rotterdam
+Produzione agricola
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Samoa
+São Tomé e Príncipe
+Senegal
+Serbia
+Sierra Leone
 Singapore
 Siria*
 Slovacchia
@@ -2299,10 +2328,11 @@ Thailandia
 Togo
 Tonga
 Trinidad e Tobago
+Tunisia
 Ucraina
 Uganda
 Ungheria
-Unione Europea (UE)
+Unione Europea*
 Uruguay
 Venezuela
 Vietnam
@@ -2310,72 +2340,72 @@ Yemen
 Zambia
 Zimbabwe
 
-24 maggio
-24 settembre
-26 gennaio
-17 novembre
-26 luglio
-2 marzo
-19 gennaio
-4 settembre
-17 febbraio
 30 maggio
-10 ottobre
-10 gennaio
-24 settembre
-26 agosto
-19 febbraio
-23 giugno
-31 marzo
-16 dicembre
-6 dicembre
-18 agosto
-31 ottobre
-20 dicembre
-4 marzo
-19 aprile
-7 maggio
-4 febbraio
-28 gennaio
-1° marzo
-
-*
-
-a
-b
-c
-
-Entrata in vigore
-
-2005 A
-2003
-2007 A
-1999
-2010 A
-2004
-2006 A
 2002 A
-2005 A
-2000 A
-2003
-2002
-2012 A
-2002
-2002 A
-2004
-2010 A
+23 maggio
+2013 A
+20 luglio
+2001
+31 luglio
 2009 A
-2002 A
-2008 A
-2000
-2002
-2003
+1° novembre 2016 A
+24 maggio
 2005 A
+24 settembre 2003
+26 gennaio
 2007 A
+17 novembre 1999
+26 luglio
+2010 A
+2 marzo
+2004
+19 gennaio
 2006 A
+4 settembre 2002 A
+17 febbraio
+2005 A
+30 maggio
+2000 A
+10 ottobre
+2003
+10 gennaio
+2002
+24 settembre 2012 A
+26 agosto
+2002
+19 febbraio
+2002 A
+23 giugno
+2004
+31 marzo
+2010 A
+16 dicembre 2009 A
+9 febbraio
+2016
+6 dicembre 2002 A
+18 agosto
+2008 A
+31 ottobre
+2000
+20 dicembre 2002
+4 marzo
+2003
+19 aprile
+2005 A
+7 maggio
+2007 A
+4 febbraio
+2006 A
+28 gennaio
 2011 A
+1° marzo
 2012 A
 
+24 febbraio
+21 agosto
+24 febbraio
+29 ottobre
+30 gennaio
 22 agosto
 24 febbraio
 26 aprile
@@ -2394,6 +2424,7 @@ Entrata in vigore
 21 settembre
 29 giugno
 16 marzo
+9 maggio
 24 febbraio
 16 novembre
 24 febbraio
@@ -2405,6 +2436,11 @@ Entrata in vigore
 28 aprile
 30 maggio
 
+2004
+2013
+2004
+2009
+2017
 2005
 2004
 2007
@@ -2423,6 +2459,7 @@ Entrata in vigore
 2004
 2010
 2010
+2016
 2004
 2008
 2004
@@ -2434,19 +2471,13 @@ Entrata in vigore
 2011
 2012
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Esclusione territoriale nei confronti delle Isole Faroe e della Groenlandia.
-La Conv. non vale per il Tokelau.
-Per il Regno in Europa.
-
-33
-
-0.916.21
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Esclusione territoriale nei confronti delle Isole Faroe e della Groenlandia.
+b La Conv. non vale per il Tokelau.
+c Per il Regno in Europa.
 
 34
-
-Produzione agricola
