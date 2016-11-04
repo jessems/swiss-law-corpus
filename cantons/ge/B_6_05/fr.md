@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/176018/fr"
+version: "2016-11-05"
+source: "https://www.lexfind.ch/tolv/176019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -236,8 +236,10 @@ Art. 10 Commissions
 (commissions ad hoc).
 2 Les commissions sont présidées par un de leurs membres. (20)
 3 Les commissions font rapport au conseil municipal sur l’objet de leurs travaux.
-4 Sauf disposition contraire, les séances des commissions ne sont pas publiques. Elles ont lieu à huis clos pour l’examen des objets à traiter à huis clos devant le conseil municipal. (23)
-5 Les procès-verbaux des séances de commissions ne sont pas publics. (24)
+4 Le conseil municipal peut, par règlement, prévoir que les commissions sont habilitées à modifier et amender les propositions qui leur sont soumises, y compris le projet de budget.
+Les propositions amendées, accompagnées du projet initial, sont soumises au conseil municipal, qui peut les amender.(50)
+5 Sauf disposition contraire, les séances des commissions ne sont pas publiques. Elles ont lieu à huis clos pour l’examen des objets à traiter à huis clos devant le conseil municipal. (50)
+6 Les procès-verbaux des séances de commissions ne sont pas publics. (50)
 Art. 11 Séance d’installation
 1 La date de la séance d’installation est arrêtée par le Conseil d’Etat.
 2 La séance est convoquée par le maire.
@@ -294,8 +296,8 @@ Art. 19 Quorum de présence
 Naturalisations
 
 2 La délibération qui porte sur l’examen d’une demande de naturalisation a lieu en présence de la majorité des membres du conseil.
-Art. 20 Quorum de vote
 
+Art. 20 Quorum de vote
 Majorité simple
 
 1 En règle générale, les décisions du conseil municipal sont prises à la majorité simple.
@@ -387,8 +389,8 @@ cantonales,(41)
 la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(41)
 l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics,
-à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus; (9)
 
+à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus; (9)
 n) l’expropriation pour cause d’utilité publique communale;
 o) la modification des limites du territoire de la commune;
 p) les plans d’utilisation du sol et leurs règlements d’application; (3)
@@ -555,8 +557,8 @@ h) de préaviser sur tous les objets qui ne sont pas expressément de la compét
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
 j) d’opérer des placements financiers;
 k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
-l) de conclure des baux dont la durée n’excède pas 12 ans;
 
+l) de conclure des baux dont la durée n’excède pas 12 ans;
 m) de prendre toutes les mesures provisionnelles dont l’urgence est commandée par les intérêts de la commune;
 n) de défendre les intérêts de la commune dans les procès qu’elle a ou qui lui sont intentés et de prendre les mesures nécessaires;
 o) d’exécuter les lois, les règlements et les arrêtés si cette compétence est conférée à la commune;
@@ -1024,10 +1026,12 @@ a. : 7
 47. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2)
 48. n. : 2/3; n.t. : 2/2
 49. n.t. : 79/1b
+50. n. : (d. : 10/4-5 >> 10/5-6) 10/4
 
 27.11.2015 27.11.2015
 22.04.2016 18.06.2016
 03.06.2016 01.10.2016
+01.09.2016 05.11.2016
 
 23.03.2001 19.05.2001
 05.04.2001 02.06.2003
