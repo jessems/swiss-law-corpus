@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161015-fr-pdf-a.pdf"
+version: "2016-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 15 octobre 2016)
+du 18 novembre 2015 (Etat le 5 novembre 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -235,11 +235,11 @@ d’exécution (UE) 176/2012, JO L 61 du 2.3.2012, p. 1
 Décision
 92/260/CEE
 
-Décision 92/260/CEE de la Commission du 10 avril 1992 relative aux
-conditions sanitaires et à la certification sanitaire requises pour
+Décision 92/260/CEE de la Commission du 10 avril 1992 relative
+aux conditions sanitaires et à la certification sanitaire requises pour
 l’admission temporaire de chevaux enregistrés, JO L 130 du
 15.5.1992, p. 67; modifiée en dernier lieu par la décision d’exécution
-(UE) 2015/1009, JO L 161 du 26.6.2015, p. 22
+(UE) 2016/1899, JO L 293 du 28.10.2016, p. 42.
 
 5.
 
@@ -256,12 +256,12 @@ l’annexe A section I de la directive 90/425/CEE, JO L 268 du
 
 4
 
-Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
-14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 31 mars 2016
-(RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661), du
-21 juin 2016 (RO 2016 2261), du 30 juin 2016 (RO 2016 2309), du 11 juil. 2016
-(RO 2016 2557), du 11 août 2016 (RO 2016 2911), du 11 oct. 2016 (RO 2016 3437) et du
-13 oct. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3441).
+Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
+du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 31 mars 2016
+(RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661),
+du 11 juil. 2016 (RO 2016 2557), du 11 août 2016 (RO 2016 2911), du 11 oct. 2016
+(RO 2016 3437), du 13 oct. 2016 (RO 2016 3441) et du 3 nov. 2016, en vigueur depuis le
+5 nov. 2016 (RO 2016 3701).
 
 4
 
@@ -318,9 +318,9 @@ Décision
 
 Décision 93/197/CEE de la Commission du 5 février 1993 relative aux
 conditions sanitaires et à la certification sanitaire requises pour les
-importations d’équidés enregistrés ainsi que d’équidés d’élevage et de
-rente, JO L 86 du 6.4.1993, p. 16; modifiée en dernier lieu par la
-décision d’exécution (UE) 2015/1009, JO L 161 du 26.6.2015, p. 22
+importations d’équidés enregistrés ainsi que d’équidés d’élevage et
+de rente, JO L 86 du 6.4.1993, p. 16; modifiée en dernier lieu par la
+décision d’exécution (UE) 2016/1899, JO L 293 du 28.10.2016, p. 42.
 
 10. Directive 96/22/CE Directive 96/22/CE du Conseil, du 29 avril 1996, concernant
 l’interdiction d’utilisation de certaines substances à effet hormonal ou
@@ -452,7 +452,7 @@ la liste des pays tiers et des parties de territoires de ces pays en provenance 
 d’équidés vivants et de sperme, d’ovules et d’embryons de l’espèce
 équine, et modifiant les décisions 93/195/CEE et 94/63/CE, JO L 73
 du 11.3.2004, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2016/1030, JO L 168 du 25.6.2016, p. 17.
+d’exécution (UE) 2016/1899, JO L 293 du 28.10.2016, p. 42.
 
 25. Règlement (CE)
 no 136/2004
@@ -977,18 +977,7 @@ Parlement européen et du Conseil (CE) no 853/2004 et (CE)
 no 854/2004, version du JO L 292 du 1.11.2013, p. 10
 
 75. …
-76. Règlement
-d’exécution (UE)
-no 750/2014
-
-Règlement d’exécution (UE) no 750/2014 de la Commission du
-10 juillet 2014 établissant des mesures de protection relatives à la
-diarrhée épidémique porcine en ce qui concerne les conditions de
-police sanitaire applicables à l’introduction de porcins dans l’Union
-européenne; JO L 203 du 11.7.2014, p. 91; modifié en dernier lieu par
-le règlement d’exécution (UE) no 2015/1746, JO L 256 du 1.10.2015,
-p. 5.
-
+76. …
 77. …
 78. Règlement
 d’exécution (UE)
