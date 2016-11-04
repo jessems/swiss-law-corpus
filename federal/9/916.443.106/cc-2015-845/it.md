@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161015-it-pdf-a.pdf"
+version: "2016-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 15 ottobre 2016)
+del 18 novembre 2015 (Stato 5 novembre 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -187,8 +187,8 @@ Produzione agricola
 Allegato 14
 (art. 1)
 
-Atti normativi determinanti dell’UE sulle condizioni
-di importazione e transito armonizzate
+Atti normativi determinanti dell’UE sulle condizioni di
+importazione e transito armonizzate
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
@@ -233,7 +233,7 @@ Decisione
 Decisione 92/260/CEE della Commissione, del 10 aprile 1992, relativa alle condizioni di polizia sanitaria e alla certificazione veterinaria
 cui è subordinata l’ammissione temporanea di cavalli registrati,
 GU L 130 del 15.5.1992, pag. 67; modificata da ultimo dalla decisione
-di esecuzione (UE) 2015/1009, GU L 161 del 26.6.2015, pag. 22.
+di esecuzione (UE) 2016/1899, GU L 293 del 28.10.2016, pag. 42.
 
 5.
 
@@ -264,12 +264,12 @@ della GU L 195 del 2.6.2004, pag. 12.
 
 4
 
-Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del 14 gen.
-2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 31 mar. 2016 (RU 2016
-1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016 (RU 2016 1661), del 21 giu.
-2016 (RU 2016 2261), del 30 giu. 2016 (RU 2016 2309), dell’11 lug. 2016 (RU 2016
-2557), dell’11 ago. 2016 (RU 2016 2911), dell’11 ott. 2016 (RU 2016 3437) e del 13 ott.
-2016, in vigore dal 15 ott. 2016 (RU 2016 3441).
+Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
+14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 31 mar. 2016 (RU
+2016 1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016 (RU 2016 1661), dell’11
+lug. 2016 (RU 2016 2557), dell’11 ago. 2016 (RU 2016 2911), dell’11 ott. 2016 (RU
+2016 3437), del 13 ott. 2016 (RU 2016 3441) e del 3 nov. 2016, in vigore dal 5 nov. 2016
+(RU 2016 3701).
 
 4
 
@@ -313,8 +313,8 @@ Decisione
 
 Decisione 93/197/CEE della Commissione, del 5 febbraio 1993,
 relativa alle condizioni di polizia sanitaria e alla certificazione veterinaria cui sono subordinate le importazioni di equidi registrati e di
-equidi da riproduzione e produzione, GU L 86 del 6.4.1993; modificata da ultimo dalla decisione di esecuzione (UE) 2015/1009, GU L 161
-del 26.6.2015, pag. 22.
+equidi da riproduzione e produzione, GU L 86 del 6.4.1993; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1899, GU L 293
+del 28.10.2016, pag. 42.
 
 10. Direttiva
 96/22/CE
@@ -432,7 +432,7 @@ stabilisce l’elenco dei paesi terzi e delle parti di territorio dei paesi
 terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi
 nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004,
 pag. 1; modificata da ultimo dalla decisione di esecuzione (UE)
-2016/1030, GU L 168 del 25.6.2016, pag. 17.
+2016/1899, GU L 293 del 28.10.2016, pag. 42.
 
 6
 
@@ -913,20 +913,19 @@ n. 1079/2013
 2013, che fissa disposizioni transitorie per l’applicazione dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004 del Parlamento europeo e
 del Consiglio, versione della GU L 292 del 1.11.2013, pag. 10.
 75. ...
-76. Regolamento di
-esecuzione (UE)
-n. 750/2014
-
+76. ...
 77. ...
+78. Regolamento di
+esecuzione (UE)
+2015/262
 
 12
 
-Regolamento di esecuzione (UE) n. 750/2014 della Commissione, del
-10 luglio 2014, recante misure di protezione in relazione alla diarrea
-epidemica del suino per quanto riguarda le prescrizioni di polizia
-sanitaria per l’introduzione nell’Unione di animali della specie suina,
-GU L 203 del 11.7.2014, pag. 91; modificato da ultimo dal regolamento di esecuzione (UE) 2015/1746, GU L 256 del 1.10.2015,
-pag. 5.
+Regolamento di esecuzione (UE) 2015/262 della Commissione, del
+17 febbraio 2015, recante disposizioni a norma delle direttive
+90/427/CEE e 2009/156/CE del Consiglio per quanto riguarda i
+metodi di identificazione degli equidi (regolamento sul passaporto
+equino), versione della GU L 59 del 3.3.2015, pag. 1.
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
@@ -937,16 +936,6 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
-
-78. Regolamento di
-esecuzione (UE)
-2015/262
-
-Regolamento di esecuzione (UE) 2015/262 della Commissione, del
-17 febbraio 2015, recante disposizioni a norma delle direttive
-90/427/CEE e 2009/156/CE del Consiglio per quanto riguarda i
-metodi di identificazione degli equidi (regolamento sul passaporto
-equino), versione della GU L 59 del 3.3.2015, pag. 1.
 
 79. Decisione di
 esecuzione (UE)

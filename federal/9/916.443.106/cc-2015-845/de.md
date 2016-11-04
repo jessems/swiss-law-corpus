@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161015-de-pdf-a.pdf"
+version: "2016-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 15. Oktober 2016)
+vom 18. November 2015 (Stand am 5. November 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -229,7 +229,7 @@ Entscheidung 92/260/EWG der Kommission vom 10. April 1992 über
 die tierseuchenrechtlichen Bedingungen und die Beurkundung für die
 zeitweilige Zulassung registrierter Pferde, ABl. L 130 vom 15.5.1992,
 S. 67; zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/1009, ABl. L 161 vom 26.6.2015, S. 22.
+2016/1899, ABl. L 293 vom 28.10.2016, S. 42.
 
 5.
 
@@ -249,10 +249,9 @@ ABl. L 232 vom 5.8.2014, S. 5.
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 31. März 2016
 (AS 2016 1047), vom 21. April 2016 (AS 2016 1203), vom 27. Mai 2016
-(AS 2016 1661), vom 21. Juni 2016 (AS 2016 2261), vom 30. Juni 2016 (AS 2016 2309),
-vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911), vom
-11. Okt. 2016 (AS 2016 3437) und vom 13. Okt. 2016, in Kraft seit 15. Okt. 2016
-(AS 2016 3441).
+(AS 2016 1661), vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911),
+vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441) und vom
+3. Nov. 2016, in Kraft seit 5. Nov. 2016 (AS 2016 3701).
 
 4
 
@@ -309,7 +308,7 @@ Entscheidung
 
 Entscheidung 93/197/EWG der Kommission vom 5. Februar 1993
 über die tierseuchenrechtlichen Bedingungen und die Beurkundung
-für die Einfuhr von registrierten Equiden sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2015/1009, ABl. L 161 vom 26.6.2015, S. 22.
+für die Einfuhr von registrierten Equiden sowie Zucht- und Nutzequiden, ABl. L 86 vom 6.4.1993, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1899, ABl. L 293 vom 28.10.2016, S. 42.
 
 10. Richtlinie
 96/22/EG
@@ -449,7 +448,7 @@ denen die Mitgliedstaaten die Einfuhr von lebenden Equiden sowie
 von Equidensperma, -eizellen und -embryonen zulassen, und zur
 Änderung der Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73
 vom 11.3.2004, S. 1; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2016/1030, ABl. L 168 vom 25.6.2016, S. 17.
+(EU) 2016/1899, ABl. L 293 vom 28.10.2016, S. 42.
 
 25. Verordnung (EG)
 Nr. 136/2004
@@ -973,14 +972,7 @@ Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 292
 vom 1.11.2013, S. 10.
 
 75. …
-76. Durchführungsverordnung (EU)
-Nr. 750/2014
-
-Durchführungsverordnung (EU) Nr. 750/2014 der Kommission vom
-10. Juli 2014 über Massnahmen zum Schutz vor der Epizootischen
-Virus-Diarrhoe in Bezug auf die tierseuchenrechtlichen Anforderungen für die Verbringung von Schweinen in die Union, ABl. L 203
-vom 11.7.2014, S. 91; zuletzt geändert durch Durchführungsverordnung (EU) Nr. 2015/1746, ABl. L 256 vom 1.10.2015, S. 5.
-
+76. …
 77. …
 78. Durchführungsverordnung (EU)
 2015/262
