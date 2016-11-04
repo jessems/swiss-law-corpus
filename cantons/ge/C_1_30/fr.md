@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/169696/fr"
+version: "2016-11-05"
+source: "https://www.lexfind.ch/tolv/169697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -119,10 +119,13 @@ b) les autres conditions d’immatriculation et la possibilité d’octroyer des
 6 Les conditions d’inscription sont fixées dans les règlements des unités principales d’enseignement et de recherche ou des autres unités d’enseignement et de recherche.
 7 L’université offre également des activités destinées à différents publics sans que les conditions de l’immatriculation aient à être remplies. Elle peut percevoir des émoluments qui
 tiennent compte des coûts induits par ces activités.
-Art. 17 Restriction temporaire d’accès
-En cas de nécessité, lorsque le nombre de places l’exige, le Conseil d’Etat peut limiter, à la demande de l’université, par un arrêté valable pour une seule rentrée universitaire, l’accès
-aux études dans une unité principale d’enseignement et de recherche. Dans ce cas, le Conseil d’Etat et l’université veillent à atténuer dans toute la mesure du possible les
-conséquences de cette limitation, notamment dans le cadre de l’espace suisse de formation et en tenant compte des modalités d’accès fixées d’un commun accord sur le plan suisse.
+Art. 17(5) Restriction d’accès
+1 En cas de nécessité, lorsque le nombre de places l’exige, le Conseil d’Etat peut limiter, à la demande de l’université, par un arrêté valable pour une seule rentrée universitaire, l’accès
+aux études dans une unité principale d’enseignement et de recherche, sous réserve de l’alinéa 2. Dans ce cas, le Conseil d’Etat et l’université veillent à atténuer dans toute la mesure du
+possible les conséquences de cette limitation, notamment dans le cadre de l’espace suisse de formation et en tenant compte des modalités d’accès fixées d’un commun accord sur le
+plan suisse.
+2 Concernant l’admission en deuxième année d’études en médecine humaine et en médecine dentaire, le rectorat fixe la capacité d’accueil et en informe le département en vue de la
+coordination des médecins au niveau suisse. Le rectorat peut autoriser l’admission en deuxième année d’études sur concours lorsque la capacité d’accueil l’oblige.
 Art. 18 Enseignement et titres
 1 L’enseignement est dispensé selon les modalités prévues par les règlements d’études.
 2 L’université confère les titres de baccalauréat universitaire (bachelor), maîtrise universitaire (master) et doctorat. Elle peut créer d’autres titres, décerner des attestations ou délivrer
@@ -176,6 +179,7 @@ développement ».
 le rectorat.
 5 L’université est responsable de la gestion de sa trésorerie. Le règlement sur les finances fixe les conditions dans lesquelles elle peut recourir à l’emprunt.
 Art. 25 Evaluation et assurance qualité
+
 1 L’université recourt à l’évaluation externe de ses activités par rapport à sa mission et à ses objectifs.
 2 Elle se dote d’un plan d’assurance qualité de l’enseignement, de la recherche et de la conformité des pratiques en vue de l’accréditation prévue par la législation fédérale.
 
@@ -267,10 +271,10 @@ d) 5 membres du corps du personnel administratif et technique.
 Art. 32 Attributions
 1 L’assemblée de l’université est l’autorité représentative de la communauté universitaire, habilitée à se déterminer dans les cas prévus par le présent article sur les grandes orientations
 de la politique universitaire et le fonctionnement de l’université.
+
 2 L’assemblée de l’université :
 a) désigne la rectrice ou le recteur proposé à la nomination par le Conseil d’Etat;
 b) peut proposer au Conseil d’Etat, 12 mois au moins avant son échéance, le renouvellement du mandat de la rectrice ou du recteur.
-
 3 Sur proposition du rectorat, l’assemblée de l’université :
 a) adopte le statut, en vue de l’approbation du Conseil d’Etat;
 b) donne son préavis sur le plan stratégique à long terme avant son adoption par le rectorat;
@@ -357,10 +361,10 @@ traitement et les diverses prestations alloués aux membres du personnel de l’
 aux membres du corps du personnel administratif et technique qui exercent également des fonctions aux Hôpitaux universitaires de Genève, pour ce qui a trait à l’exercice de leurs
 fonctions à l’Université de Genève.
 Art. 39 Faculté autonome de théologie protestante
+
 La loi concernant la fondation de la faculté autonome de théologie protestante, du 2 novembre 1927, est réservée.
 
 Section 8 Compétences réservées au Conseil d’Etat
-
 Art. 40 Attributions
 1 Le Conseil d’Etat nomme :
 a) la rectrice ou le recteur;
@@ -439,15 +443,18 @@ Entrée en vigueur
 2. n.t. : rectification selon 7C/1, B 2 05 (43/2)
 3. n. : 23/5; n.t. : 21/3; a. : 21/4, 23/4d
 4. n.t. : 12/1, 13/2, 38/2
+5. n.t. : 17
 
 31.08.2010
 01.01.2011
 04.10.2013
 17.09.2015
+01.09.2016
 
 31.08.2010
 01.01.2011
 01.01.2014
 01.01.2016
+05.11.2016
 
 Modifications :
