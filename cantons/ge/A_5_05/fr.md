@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/169885/fr"
+version: "2016-11-05"
+source: "https://www.lexfind.ch/tolv/169886/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -619,18 +619,21 @@ Commune
 
 2 L’affichage du dispositif des délibérations et des dispositions budgétaires qui sont soumises au référendum facultatif précise le délai référendaire.
 Art. 85A(53) Référendum facultatif
-Objet
+Objet du référendum en général
 
-1 Sous réserve des articles 69 et 78 de la constitution de la République et canton de Genève, du 14 octobre 2012, un référendum facultatif ne peut s’exercer qu’à l’endroit de
-l’intégralité de la loi ou de l’acte soumis à ce référendum.
-Pluralités d’objets référendaires
+1 Sous réserve des articles 69 et 78 de la constitution de la République et canton de Genève, du 14 octobre 2012, et sous réserve de l’alinéa 3 de la présente disposition, un
+référendum facultatif ne peut s’exercer qu’à l’endroit de l’intégralité de la loi ou de l’acte soumis à ce référendum.(71)
+Type de référendum cantonal en cas de loi mixte
 
-2 Une loi ou un autre acte soumis au référendum selon l’article 67 de la constitution de la République et canton de Genève, du 14 octobre 2012, ne peut pas contenir simultanément
-des dispositions soumises à l’article 67, alinéa 1, et à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.
+2 Une loi contenant des dispositions soumises à l’article 67, alinéa 1, et à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, est
+soumise dans son ensemble au référendum prévu par l'article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012. (71)
+3 En dérogation aux alinéas 1 et 2, s’il n’existe pas de lien intrinsèque entre les dispositions soumises à l’article 67, alinéa 1, de la constitution de la République et canton de Genève,
+du 14 octobre 2012, et celles soumises à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, le Conseil d’Etat scinde la loi les contenant
+aux fins de sa publication.(71)
 Votation subséquente au référendum
 
-3 Un référendum facultatif ne peut être ni retiré ni suspendu.
-4 Un référendum peut devenir sans objet si la loi soumise à référendum est abrogée avant la fixation de l’opération électorale. Le Conseil d’Etat le constate alors par arrêté séparé.
+4 Un référendum facultatif ne peut être ni retiré ni suspendu. (71)
+5 Un référendum peut devenir sans objet si la loi soumise à référendum est abrogée avant la fixation de l’opération électorale. Le Conseil d’Etat le constate alors par arrêté séparé. (71)
 Art. 86 Procédure
 1 Les auteurs d’une demande de référendum ou d’initiative doivent, avant de procéder à la quête des signatures :
 a) informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le maire de leur commune;
@@ -660,10 +663,10 @@ c) permettre à chaque signataire d’inscrire :
 2 Les mentions stipulées à l’alinéa 1, lettre c, doivent être apposées personnellement et à la main par l’intéressé. (46)
 3 L’alinéa 2 ne s’applique pas à la personne incapable de le faire par elle-même pour cause d’infirmité. (46)
 Art. 88 Mise à disposition des listes
+
 Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au service des votations et élections (40) et aux mairies pour être tenues à la disposition des
 électeurs.
 Art. 89(53) Dépôt des listes
-
 1 Le dépôt des listes doit être effectué en une seule fois par le mandataire ou son remplaçant, le cas échéant par un groupement auteur d’une initiative ou d’un référendum, au service
 des votations et élections, avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012.
 2 Pour une initiative populaire cantonale, le délai court dès la publication du lancement dans la Feuille d’avis officielle.
@@ -739,10 +742,10 @@ Art. 100A(53) Vacance en cours de mandat
 2 Une élection complémentaire n’est toutefois pas organisée si une seule vacance se produit dans les 6 mois avant la fin de la période administrative. L’article 119 est réservé.
 
 Section 2 Types d’élections majoritaires
+
 § 1 Conseil des Etats
 Art. 101 (53) Conseil des Etats
 L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 55 de la constitution de la République et canton de Genève, du 14 octobre 2012, le même jour que l’élection
-
 au Conseil national.
 
 § 2 Conseil d’Etat
@@ -816,10 +819,10 @@ Dispositions générales et élection par le Grand Conseil (17)
 Art. 120 (17) Généralité
 1 L’élection des juges prud’hommes a lieu conformément à l’article 123 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du
 1 er juillet au 31 décembre. (53)
+
 2 Le titre I de la présente loi s’applique à l’élection des juges prud’hommes, sous réserve des articles 121 à 140.
 Art. 121 (17) Eligibilité
 1 Sont éligibles les employeurs et salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le canton, ainsi que les
-
 employeurs et salariés étrangers ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton. (53)
 2 Sont également éligibles les citoyens suisses liés par des rapports de droit public dans le canton, ou l’ayant été au cours des 12 mois précédant l’élection, âgés de 18 ans révolus,
 ainsi que les ressortissants étrangers ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton en étant liés par des
@@ -894,10 +897,10 @@ Art. 134 (17) Expédition
 L’Etat fait parvenir à chaque électeur, 10 jours avant le jour officiel du scrutin :
 a) un bulletin officiel, imprimé par le service des votations et élections (34);
 b) les bulletins des organisations professionnelles, imprimés par celles-ci;
+
 c) une carte de vote mentionnant le groupe professionnel de l’électeur;
 d) une enveloppe de vote;
 e) la propagande des organisations professionnelles imprimée selon les instructions du service des votations et élections (34).
-
 Art. 135 (17) Nouveau matériel de vote
 1 Les électeurs qui n’ont pas reçu leur matériel de vote ou qui n’étaient pas inscrits au rôle avant l’expédition du matériel et qui ont obtenu leur inscription conformément à l’article 132
 peuvent obtenir un nouveau matériel auprès de l’office cantonal de la population et des migrations (61) jusqu’à la clôture du scrutin.
@@ -971,9 +974,9 @@ En cas de divergence entre la dénomination de liste et le numéro d’ordre, la
 Art. 156 Validité des suffrages exprimés
 Si un bulletin ne porte ni le titre ni le numéro d’ordre d’une des listes officiellement déposées, seuls sont valables les suffrages exprimés.
 Art. 157 (9)
+
 Art. 158 Quorum
 Pour être admises à la répartition, les listes doivent avoir obtenu 7% au moins du total des suffrages valablement exprimés.
-
 Art. 159 Nombre électoral
 1 Le nombre total des suffrages valables des listes ayant obtenu le quorum est divisé par le nombre des sièges à pourvoir augmenté d’une unité.
 2 On appelle nombre électoral le nombre entier immédiatement supérieur au nombre ainsi obtenu.
@@ -1049,7 +1052,6 @@ Chapitre IV(29)
 Art. 178 (29)
 
 Titre III Voies de recours et sanctions pénales
-
 Chapitre I Voies de recours
 Art. 179 Recours en matière fédérale
 Les recours contre les votations fédérales et l’élection au Conseil national sont régis par les dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
@@ -1074,7 +1076,8 @@ connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-b) (9)
+(9)
+b)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
@@ -1127,9 +1130,9 @@ La loi sur les votations et élections, du 23 juin 1961, est abrogée.
 Art. 191 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Art. 192 (38) Vote électronique lors de votations fédérales
+
 Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode ordinaire de vote, l'utilisation et la mise en œuvre du vote électronique lors de votations fédérales doivent
 respecter les conditions posées par la législation fédérale sur les droits politiques.
-
 Art. 193 (57) Dispositions transitoires
 Modification du 4 octobre 2013
 
@@ -1330,6 +1333,8 @@ a. : 20, 42/2, 81/2 (sous-note)
 n.t. : 60/8, 60/9;
 a. : 60/10
 70. n. : (d. : 53/2-3 >> 53/3-4) 53/2
+71. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3;
+n.t. : 85A/1, 85A/2
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
@@ -1343,3 +1348,4 @@ a. : 60/10
 29.01.2016 30.03.2016
 
 29.01.2016 30.03.2016
+01.09.2016 05.11.2016
