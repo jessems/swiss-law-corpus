@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2016-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20161012/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20161012-de-pdf-a.pdf"
+version: "2016-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20161105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20161105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 12. Oktober 2016)
+vom 21. Oktober 2014 (Stand am 5. November 2016)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -275,8 +275,8 @@ Jelgava republikas pilsēta;
 
 Jūrmala republikas pilsēta.
 
-Fassung gemäss Ziff. I der V des BLV vom 11. Okt. 2016, in Kraft seit 12. Okt. 2016
-(AS 2016 3417).
+Fassung gemäss Ziff. I der V des BLV vom 3. Nov. 2016, in Kraft seit 5. Nov. 2016
+(AS 2016 3703).
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
@@ -342,11 +342,19 @@ Marijampolė savivaldybė.
 Polen
 
 Die folgenden Gebiete in Polen:
+In der województwo warmińsko-mazurskie:
+–
+
+im powiat ełcki die gminy Kalinowo und Prostki;
+
+–
+
+im powiat piski die gmina Biała Piska.
+
 In der województwo podlaskie:
 –
 
-im powiat augustowski die gminy Augustów mit der Stadt Augustów, Lipsk,
-Nowinka, Płaska, Sztabin und Bargłów Kościelny;
+der powiat augustowski;
 
 –
 
@@ -358,13 +366,7 @@ Richtung) verlängert wird, die Stadt Bielsk Podlaski, der Teil der gmina Orla, 
 –
 
 im powiat białostocki die gminy Choroszcz, Juchnowiec Kościelny, Suraż,
-Turośń Kościelna, Tykocin, Łapy, Poświętne, Zawady und Dobrzyniewo
-Duże;
-
-–
-
-im powiat siemiatycki die gminy Drohiczyn, Dziadkowice, Grodzisk,
-Milejczyce und Perlejewo;
+Turośń Kościelna, Łapy, Poświętne;
 
 5
 
@@ -374,17 +376,17 @@ Landwirtschaftliche Produktion
 
 –
 
+im powiat siemiatycki die gminy Drohiczyn, Dziadkowice, Grodzisk und
+Perlejewo;
+
+–
+
 im powiat suwalski die gminy Rutka-Tartak, Szypliszki, Suwałki und
 Raczki;
 
 –
 
-im powiat sokólski die gminy Suchowola und Korycin;
-
-–
-
-im powiat hajnowski die Teile der gminy Kleszczele und Czeremcha, die
-westlich der Strasse Nr. 66 gelegen sind;
+im powiat kolneński die gminy Grabowo und Stawiski;
 
 –
 
@@ -401,10 +403,6 @@ powiat M. Łomża;
 –
 
 powiat M. Suwałki;
-
-–
-
-powiat moniecki;
 
 –
 
@@ -480,7 +478,11 @@ Estland
 Die folgenden Gebiete in Estland:
 –
 
-Kallaste linn;
+Elva linn;
+
+–
+
+Võhma linn;
 
 –
 
@@ -521,19 +523,19 @@ Põlvamaa maakond;
 
 –
 
+Võrumaa maakond;
+
+–
+
+Valgamaa maakond;
+
+–
+
 Raplamaa maakond;
 
 –
 
-der nördlich der Strasse Nr. 1 (E20) gelegene Teil der Kuusalu vald;
-
-–
-
-der westlich der Strasse Nr. 24 126 gelegene Teil der Pärsti vald;
-
-–
-
-der westlich der Strasse Nr. 49 gelegene Teil der Suure-Jaani vald;
+Suure-Jaani vald;
 
 –
 
@@ -541,14 +543,7 @@ der nordöstlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tamsalu vald;
 
 –
 
-der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tartu vald;
-
-–
-
-der Teil der Viiratsi vald, der westlich der Linie gelegen ist, die gebildet
-wird durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der
-Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse
-Nr. 24 156, dann die Strasse Nr. 24 156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
+Tartu vald;
 
 –
 
@@ -560,15 +555,49 @@ Alatskivi vald;
 
 –
 
-Avanduse vald;
-
-–
-
 Haaslava vald;
 
 –
 
 Haljala vald;
+
+–
+
+Tarvastu vald;
+
+–
+
+Nõo vald;
+
+–
+
+Ülenurme vald;
+
+–
+
+Tähtvere vald;
+
+–
+
+Rõngu vald;
+
+–
+
+Rannu vald;
+
+–
+
+Konguta vald;
+
+7
+
+916.443.107
+
+8
+
+–
+
+Puhja vald;
 
 –
 
@@ -582,16 +611,9 @@ Kambja vald;
 
 Karksi vald;
 
-7
-
-916.443.107
 –
 
 Kihelkonna vald;
-
-–
-
-Koonga vald;
 
 –
 
@@ -616,10 +638,6 @@ Luunja vald;
 –
 
 Mäksa vald;
-
-–
-
-Märjama vald;
 
 –
 
@@ -663,10 +681,6 @@ Ruhnu vald;
 
 –
 
-Saksi vald;
-
-–
-
 Salme vald;
 
 –
@@ -687,18 +701,32 @@ Vihula vald;
 
 –
 
+Viljandi vald;
+
+–
+
+Vinni vald;
+
+–
+
+Viru-Nigula vald;
+
+–
+
 Võnnu vald.
+
+Landwirtschaftliche Produktion
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 2.2
 
-Landwirtschaftliche Produktion
+916.443.107
 
 Lettland
 
 Die folgenden Gebiete in Lettland:
-
-8
-
 –
 
 im Balvu novads die pagasti Vīksnas, Bērzkalnes, Vectilžas, Lazdulejas,
@@ -713,15 +741,9 @@ im Bauskas novads die pagasti Mežotnes, Codes, Dāviņu und Vecsaules;
 im Dobeles novads der östlich der Strasse P98 gelegene Teil der pagasts
 Jaunbērzes;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
-916.443.107
-
-im Gulbenes novads die pagasti Lejasciema, Lizuma, Rankas, Druvienas,
-Tirzas und Līgo;
+im Gulbenes novads die pagasts Ligo;
 
 –
 
@@ -824,14 +846,15 @@ Ilūkstes novads;
 –
 
 Inčukalna novads;
+9
+
+916.443.107
+
+10
 
 –
 
 Jaunjelgavas novads;
-
-–
-
-Jaunpiebalgas novads;
 
 –
 
@@ -844,12 +867,6 @@ Jēkabpils novads;
 –
 
 Ķekavas novads;
-
-9
-
-916.443.107
-
-10
 
 –
 
@@ -929,7 +946,7 @@ Priekuļu novads;
 
 –
 
-Raunas novads;
+Raunas novads die pagasts Raunas;
 
 –
 
@@ -938,6 +955,8 @@ Ropažu novads;
 –
 
 Salas novads;
+
+Landwirtschaftliche Produktion
 
 –
 
@@ -961,11 +980,15 @@ Skrīveru novads;
 
 –
 
-Smiltenes novads;
+Smiltenes novads die pagasti Brantu, Blomes, Smiltenes, Bilskas und
+Grundzāles sowie die Smiltene pilsēta;
 
 –
 
 Tukuma novads;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -986,11 +1009,6 @@ Viesītes novads;
 –
 
 Viļakas novads;
-
-Landwirtschaftliche Produktion
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -1062,6 +1080,11 @@ Rudaminos, Rūkainių, Medininkų, Marijampolio, Pagirių und Juodšilių;
 –
 
 Alytus miesto savivaldybė;
+11
+
+916.443.107
+
+Landwirtschaftliche Produktion
 
 –
 
@@ -1078,9 +1101,7 @@ Kaunas miesto savivaldybė;
 –
 
 Panevėžys miesto savivaldybė;
-11
 
-916.443.107
 –
 
 Prienai miesto savivaldybė;
@@ -1139,37 +1160,42 @@ Visaginas savivaldybė.
 
 2.4
 
-Landwirtschaftliche Produktion
-
 Polen
 
 Die folgenden Gebiete in Polen:
 In der województwo podlaskie:
-–
 
-im powiat białostocki die gminy Czarna Białostocka, Gródek, Michałowo,
-Supraśl, Wasilków und Zabłudów;
+12
 
 –
 
-im powiat sokólski die gminy Dąbrowa Białostocka, Janów, Krynki, Kuźnica, Nowy Dwór, Sidra, Sokółka und Szudziałowo;
+im powiat białostocki die gminy Czarna Białostocka, Dobrzyniewo Duże,
+Gródek, Michałowo, Supraśl, Tykocin, Wasilków, Zabłudów und Zawady;
 
 –
 
-die gmina Dubicze Cerkiewne, im powiat hajnowski die Teile der gminy
+powiat sokólski;
+
+–
+
+im powiat hajnowski die gmina Dubicze Cerkiewne sowie Teile der gminy
 Kleszczele und Czeremcha, die östlich der Strasse Nr. 66 gelegen sind;
 
 –
 
-der Teil der gmina Podlaski, der östlich der Linie gelegen ist, die durch die
-Strasse Nr. 19 (verlässt die Stadt Bielsk Podlaski in nördlicher Richtung)
-gebildet und durch die östliche Grenze der Stadt Bielsk Podlaski und die
-Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher Richtung) verlängert wird, im powiat bielski der Teil der gmina Orla, der östlich der
+im powiat bielski der Teil der gmina Podlaski, der östlich der Linie gelegen
+ist, die durch die Strasse Nr. 19 (verlässt die Stadt Bielsk Podlaski in nördlicher Richtung) gebildet und durch die östliche Grenze der Stadt Bielsk Podlaski und die Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher
+Richtung) verlängert wird,sowie der Teil der gmina Orla, der östlich der
 Strasse Nr. 66 gelegen ist.
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 3
 
 3.1
+
+916.443.107
 
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
 Schweinepest infizierte Schweinehaltungsbetriebe und
@@ -1178,19 +1204,6 @@ Gebiete mit instabiler epidemiologischer Lage
 Estland
 
 Die folgenden Gebiete in Estland:
-12
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-–
-
-Elva linn;
-
-–
-
-Võhma linn;
-
 –
 
 Jõgevamaa maakond;
@@ -1199,41 +1212,13 @@ Jõgevamaa maakond;
 
 Järvamaa maakond;
 
-916.443.107
-
-–
-
-Valgamaa maakond;
-
-–
-
-Võrumaa maakond;
-
 –
 
 der südlich der Strasse Nr. 1 (E20) gelegene Teil der Kuusalu vald;
 
 –
 
-der östlich der Strasse Nr. 24 126 gelegene Teil der Pärsti vald;
-
-–
-
-der östlich der Strasse Nr. 49 gelegene Teil der Suure-Jaani vald;
-
-–
-
 der südwestlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tamsalu vald;
-
-–
-
-der westlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tartu vald;
-
-–
-
-der Teil der Viiratsi vald, der östlich der Linie gelegen ist, die gebildet wird
-durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse
-Nr. 24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
 
 –
 
@@ -1253,10 +1238,6 @@ Kolga-Jaani vald;
 
 –
 
-Konguta vald;
-
-–
-
 Kõo vald;
 
 –
@@ -1269,19 +1250,7 @@ Laimjala vald;
 
 –
 
-Nõo vald;
-
-–
-
-Paistu vald;
-
-–
-
 Pihtla vald;
-
-–
-
-Puhja vald;
 
 –
 
@@ -1289,33 +1258,7 @@ Rakke vald;
 
 –
 
-Rannu vald;
-
-–
-
-Rõngu vald;
-
-–
-
-Saarepeedi vald;
-
-–
-
 Tapa vald;
-
-–
-
-Tähtvere vald;
-
-–
-
-Tarvastu vald;
-13
-
-916.443.107
-–
-
-Ülenurme vald;
 
 –
 
@@ -1327,22 +1270,34 @@ Valjala vald.
 
 3.2
 
-Landwirtschaftliche Produktion
-
 Lettland
 
 Die folgenden Gebiete in Lettland:
-
-14
-
 –
 
-im Balvu novads die pagasti Kubuļu und Balvu;
+im Balvu novads die pagasti Kubuļu und Balvu sowie die Balvi pilsēta;
 
 –
 
 im Gulbenes novads die pagasti Beļavas, Galgauskas, Jaungulbenes,
-Daukstu, Stradu, Litenes und Stāmerienas;
+Daukstu, Stradu, Litenes,Stāmerienas, Tirzas, Druvienas, Rankas, Lizuma
+und Lejasciema sowie die Gulbene pilsēta;
+
+–
+
+Jaunpiebalgas novads;
+
+–
+
+im Raunas novads die pagasts Drustu;
+
+–
+
+im Smiltenes novads die pagasti Launkalnes, Variņu und Palsmanes;
+
+–
+
+im Apes novads die pagasts Virešu;
 
 –
 
@@ -1351,6 +1306,11 @@ im Limbažu novads die pagasti Viļķenes, Pāles und Katvaru;
 –
 
 im Rugāju novads die pagasts Rugāju;
+13
+
+916.443.107
+
+Landwirtschaftliche Produktion
 
 –
 
@@ -1444,9 +1404,6 @@ Zilupes novads;
 
 Ainaži pilsēta;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Salacgrīva pilsēta;
@@ -1461,12 +1418,12 @@ Rēzekne republikas pilsēta.
 
 3.3
 
-916.443.107
-
 Litauen
 
 Die folgenden Gebiete in Litauen:
 –
+
+14
 
 im Anykščiai rajono savivaldybė die seniūnijos Debeikių, Skiemonių,
 Viešintų, Andrioniškio, Svėdasų, Troškūnų und Traupio sowie der nordöstlich der Strassen Nr. 121 und Nr. 119 gelegene Teil der seniūnija Anykščių;
@@ -1479,10 +1436,15 @@ im Alytus rajono savivaldybė die seniūnija Butrimonių;
 
 im Jonava rajono savivaldybė die seniūnijos Upninkų, Ruklos, Dumsių,
 Užusalių, Kulvos und in der seniūnija Žeimiai die Dörfer Akliai, Akmeniai,
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+916.443.107
+
 Barsukinė, Blauzdžiai, Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai,
 Martyniškiai, Milašiškiai, Mimaliai, Naujasodis, Normainiai I, Paduobiai,
 Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai, Terespolis, Varpėnai, Žeimių gst., Žieveliškiai und Žeimių miestelis;
-
 –
 
 Kaišiadorys rajono savivaldybė;
@@ -1543,31 +1505,40 @@ Kupiškis rajono savivaldybė;
 
 Trakai rajono savivaldybė.
 
-15
-
-916.443.107
-
 3.4
-
-Landwirtschaftliche Produktion
 
 Polen
 
 Die folgenden Gebiete in Polen:
+In der województwo podlaskie:
+–
+
+powiat grajewski;
+
+–
+
+powiat moniecki;
+
 –
 
 im powiat hajnowski die gminy Czyże, Białowieża, Hajnówka mit der Stadt
-Hajnówka, Narew und Narewka;
+Hajnówka, Narew und Narewka und die Teile der gminy Czeremcha und
+Kleszczele, die westlich der Strasse Nr. 66 gelegen sind;
 
 –
 
-im powiat siemiatycki die gminy Mielnik, Nurzec-Stacja und Siemiatycze
-mit der Stadt Siemiatycze;
+im powiat siemiatycki die gminy Mielnik, Milejczyce, Nurzec-Stacja und
+Siemiatycze mit der Stadt Siemiatycze;
 
 in der województwo mazowieckie:
 –
 
 im powiat łosicki die gminy Sarnaki, Stara Kornica und Huszlew;
+15
+
+916.443.107
+
+Landwirtschaftliche Produktion
 
 in der województwo lubelskie:
 
