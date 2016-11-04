@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/92062/de"
+version: "2016-11-05"
+source: "https://www.lexfind.ch/tolv/92065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ format: "pdf"
 Verordnung des Regierungsrates zum Planungs- und
 Baugesetz und zur Interkantonalen Vereinbarung über die
 Harmonisierung der Baubegriffe
-vom 18. September 2012 (Stand 1. Mai 2014)
+vom 18. September 2012 (Stand 5. November 2016)
 
 1. Allgemeine Bestimmungen
 § 1
 Zuständiges Departement, Fachstelle
 1 Das Departement für Bau- und Umwelt ist zuständiges Departement im Sinne des
 Gesetzes.
-2 Das Amt für Raumentwicklung ist Fachstelle im Sinne von Artikel 31 des Bundesgesetzes über die Raumplanung1). *
+2 Das Amt für Raumentwicklung ist Fachstelle im Sinne von Artikel 31 des Bundesgesetzes über die Raumplanung 1) sowie kantonale Aufsichtsbehörde gemäss Artikel 15 des Bundesgesetzes über Zweitwohnungen 2). *
 § 2
 Mitwirkung
 1 Schriftliche Anträge im Rahmen der Mitwirkung sind schriftlich zu beantworten.
@@ -39,11 +39,11 @@ Weise bekannt zu machen.
 die Art des Plans und das vom Plan betroffene Gebiet;
 2.
 den Ort, den Beginn und das Ende der Einsichtsmöglichkeit;
-3.
-den Hinweis auf das Recht für jedermann, sich innert der Bekanntmachungs frist schriftlich zu den Entwürfen äussern zu können.
 1)
+2)
 
 SR 700
+SR 702
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -53,9 +53,10 @@ SR 700
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
-Schriftliche Eingaben im Rahmen der Bekanntmachung sind schriftlich zu beantworten.
-3
+3.
 
+den Hinweis auf das Recht für jedermann, sich innert der Bekanntmachungs frist schriftlich zu den Entwürfen äussern zu können.
+3 Schriftliche Eingaben im Rahmen der Bekanntmachung sind schriftlich zu beantworten.
 § 4
 Verhältnis Richt- zu Nutzungsplänen
 1 Eine geringfügige Abweichung der Nutzungspläne von den kommunalen Richtplänen gemäss § 16 Absatz 2 des Gesetzes liegt vor, wenn nur einzelne kleinere Grundstücksflächen betroffen sind und die Festsetzungen gemäss der Richtplanung nicht
@@ -84,14 +85,16 @@ Wohn- und Arbeitszonen
 dienen.
 2 Die Gemeinden können Höchst- oder Mindestanteile der zulässigen Nutzungen
 festlegen.
-3 Zulässig sind Wohnungen, mässig störende Gewerbe- und Dienstleistungsbetriebe
-sowie Mischbauten.
 
 2
 
 RRV Planungs- und Baugesetz und IVHB (PBV)
 
 700.1
+
+Zulässig sind Wohnungen, mässig störende Gewerbe- und Dienstleistungsbetriebe
+sowie Mischbauten.
+3
 
 § 8
 Arbeitszonen
@@ -379,11 +382,11 @@ Streitfall die zuständige Gemeindebehörde.
 
 § 38
 Höhere Häuser, Hochhäuser
-1 Höhere Häuser sind Gebäude, welche die maximale Gesamt- oder Fassadenhöhe
-der nächsthöheren Zone überschreiten, nicht mehr als acht Vollgeschosse aufweisen
-und eine Gesamt- oder Fassadenhöhe von höchstens 25 Meter aufweisen. *
-2 Hochhäuser sind Gebäude mit mehr als acht Vollgeschossen oder deren Gesamtoder Fassadenhöhe 25 Meter überschreitet.
-3 Der Schattenwurf darf die Nachbarschaft nicht wesentlich beeinträchtigen.
+1 Höhere Häuser sind Gebäude, welche das Höhenmass der Regelbauweise um mehr
+als 3.20 m oder um mehr als ein Vollgeschoss überschreiten und eine Gesamthöhe
+von mindestens 17 m und maximal 30 m einhalten. *
+2 Hochhäuser sind Gebäude, deren Gesamthöhe 30 m überschreitet. *
+3 Bei Hochhäusern darf der Schattenwurf die Nachbarschaft nicht wesentlich beeinträchtigen. *
 4 Keine wesentliche Beeinträchtigung liegt vor, wenn der auf die umliegenden
 Wohnbauten und zu Wohnzwecken bebaubaren Bereiche der benachbarten Parzellen
 fallende Dauerschatten an einem mittleren Wintertag nicht mehr als zwei Stunden
@@ -707,6 +710,7 @@ RRV Planungs- und Baugesetz und IVHB (PBV)
 Element
 Erlass
 § 1 Abs. 2
+§ 1 Abs. 2
 § 24 Abs. 1
 § 24 Abs. 1, 1.
 § 24 Abs. 1, 2.
@@ -717,6 +721,9 @@ Erlass
 § 34 Abs. 1
 § 34 Abs. 2
 § 38 Abs. 1
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 3
 § 44a
 § 45a
 § 50a
@@ -730,6 +737,7 @@ Anhang 1
 Beschluss
 18.09.2012
 22.04.2014
+01.11.2016
 22.04.2014
 22.04.2014
 22.04.2014
@@ -740,6 +748,9 @@ Beschluss
 22.04.2014
 22.04.2014
 22.04.2014
+01.11.2016
+01.11.2016
+01.11.2016
 22.04.2014
 22.04.2014
 22.04.2014
@@ -751,6 +762,7 @@ Beschluss
 Inkrafttreten
 01.01.2013
 01.05.2014
+05.11.2016
 01.05.2014
 01.05.2014
 01.05.2014
@@ -761,6 +773,9 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.05.2014
+05.11.2016
+05.11.2016
+05.11.2016
 01.05.2014
 01.05.2014
 01.05.2014
@@ -773,12 +788,16 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
 aufgehoben
 eingefügt
 Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -793,6 +812,7 @@ Inhalt geändert
 Amtsblatt
 38/2012
 17/2014
+44/2016
 17/2014
 17/2014
 17/2014
@@ -803,6 +823,9 @@ Amtsblatt
 17/2014
 17/2014
 17/2014
+44/2016
+44/2016
+44/2016
 17/2014
 17/2014
 17/2014
