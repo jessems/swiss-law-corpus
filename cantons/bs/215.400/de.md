@@ -3,249 +3,202 @@ jurisdiction: "BS"
 number: "215.400"
 title: "Gesetz über die Staatliche Schlichtungsstelle für Mietstreitigkeiten"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/11372/de"
+version: "2016-11-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.400/versions/3952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2962"
-format: "pdf"
+format: "lexwork"
 ---
 
-Schlichtungsstellengesetz
-
 215.400
 
-Gesetz über die Staatliche Schlichtungsstelle für
-Mietstreitigkeiten 1) (Schlichtungsstellengesetz)
-Vom 8. Februar 1995 (Stand 1. Juli 2016)
+Gesetz über die Staatliche Schlichtungsstelle für Mietstreitigkeiten \*
+
+(Schlichtungsstellengesetz)
+
+Vom 8. Februar 1995 (Stand 6. November 2016)
+
 Der Grosse Rat des Kantons Basel-Stadt,
+
 auf Antrag des Regierungsrates,
+
 erlässt folgendes Gesetz:
 
-I.
-A. Geltungsbereich/Zuständigkeit 2)
-§ 1. 3)
-Dieses Gesetz regelt die Zuständigkeit und die Organisation der
-kantonalen Schlichtungsbehörde bei Streitigkeiten aus Miete und
-nichtlandwirtschaftlicher Pacht von unbeweglichen Sachen gemäss
-dem Obligationenrecht und der Schweizerischen Zivilprozessordnung
-(Zivilprozessordnung, ZPO).
-2
-Als kantonale Schlichtungsbehörde wird die Staatliche Schlichtungsstelle für Mietstreitigkeiten eingesetzt.
-1
+# I.
 
-B. Aufgaben 4)
-§ 2. 5)
-Die Schlichtungsstelle erfüllt die ihr gemäss Bundesrecht und kantonalem Recht zugewiesenen Aufgaben.
-2
-Insbesondere amtet sie auch als Rechtsberatungsstelle (Art. 201 Abs.
-2 ZPO) und entscheidet im Rahmen ihrer Zuständigkeit Streitigkeiten (Art. 212 ZPO).
-1
+## A. Geltungsbereich/Zuständigkeit \*
 
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 31. 5.
-1995.
-2)
-Titel A in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-3)
-§ 1 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-4)
-Titel B in der Fassung von § 15 Ziff. 7 des EG ZP vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-5)
-§ 2 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-1)
+###### § 1 \*
 
-1
+<sup>1</sup> Dieses Gesetz regelt die Zuständigkeit und die Organisation der kantonalen Schlichtungsbehörde bei Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von unbeweglichen Sachen gemäss dem Obligationenrecht und der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO).
 
-215.400
+<sup>2</sup> Als kantonale Schlichtungsbehörde wird die Staatliche Schlichtungsstelle für Mietstreitigkeiten eingesetzt.
 
-Obligationenrech: Spezielle Erlasse
+## B. Aufgaben \*
 
-Kantonale Stelle zur Hinterlegung von Mietzinsen gemäss Art. 259g
-Abs. 1 OR ist die Kanzlei der Schlichtungsstelle. Die Hinterlegung ist
-gebührenfrei. Übersteigt ein Depot den Betrag von CHF 5'000, ist es
-zinstragend anzulegen.
-3
+###### § 2 \*
 
-C. Organisation 6)
-§ 3. 7)
-Die Schlichtungsstelle setzt sich aus drei Mitgliedern zusammen.
-Den Vorsitz führt ein Mitglied, das Gewähr für eine unabhängige Behandlung der Verfahren bietet; die beiden anderen vertreten je die
-Mieterschaft und die Vermieterschaft.
-2
-Wahlbehörde ist der Regierungsrat; wählbar sind die in kantonalen
-Angelegenheiten Stimmberechtigten. Der Regierungsrat wählt die
-notwendigen Ersatzmitglieder.
-3
-Der dreigliedrigen Schlichtungsstelle ist eine Person als Schreiberin
-oder Schreiber beigegeben, die vom Regierungsrat gewählt wird. Die
-ausserordentlichen Schreiberinnen und Schreiber werden mit Genehmigung des zuständigen Departements von der Schlichtungsstelle ernannt.
-4
-Die Amtsdauer der Mitglieder der Schlichtungsstelle sowie der
-Schreiberinnen und Schreiber beträgt vier Jahre.
-1
+<sup>1</sup> Die Schlichtungsstelle erfüllt die ihr gemäss Bundesrecht und kantonalem Recht zugewiesenen Aufgaben.
 
-§ 4. 8)
-Die Schlichtungsstelle untersteht administrativ und disziplinarisch
-der Aufsicht des zuständigen Departements.
-2
-In ihrer rechtsprechenden und schlichtenden Tätigkeit ist die
-Schlichtungsstelle unabhängig. 9)
-1
+<sup>2</sup> Insbesondere amtet sie auch als Rechtsberatungsstelle (Art. 201 Abs. 2 ZPO) und entscheidet im Rahmen ihrer Zuständigkeit Streitigkeiten (Art. 212 ZPO).
 
-§ 5. 10)
-Die aus der Tätigkeit der Schlichtungsstelle erwachsenden Kosten
-mit Einschluss der Entschädigung der Mitglieder sowie der Schreiberinnen und Schreiber der Schlichtungsstelle fallen zu Lasten des Staates.
-1
+<sup>3</sup> Kantonale Stelle zur Hinterlegung von Mietzinsen gemäss Art. 259g Abs. 1 OR ist die Kanzlei der Schlichtungsstelle. Die Hinterlegung ist gebührenfrei. Übersteigt ein Depot den Betrag von CHF 5'000, ist es zinstragend anzulegen.
 
-Titel C in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirk sam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-7)
-§ 3 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-8)
-§ 4 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-9)
-Eingefügt am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-10)
-§ 5 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-6)
+## C. Organisation \*
 
-2
+###### § 3
 
-Schlichtungsstellengesetz
+<sup>1</sup> Die Schlichtungsstelle setzt sich aus drei Mitgliedern zusammen. Den Vorsitz führt ein Mitglied, das Gewähr für eine unabhängige Behandlung der Verfahren bietet; die beiden anderen vertreten je die Mieterschaft und die Vermieterschaft. \*
 
-215.400
+<sup>2</sup> Der Regierungsrat wählt die Mitglieder und die notwendigen Ersatzmitglieder. Wählbar ist, wer das Schweizer Bürgerrecht besitzt und den Wohnsitz in der Schweiz wählt. Der Regierungsrat berücksichtigt bei der Wahl den Bezug zum Kanton Basel-Stadt. \*
 
-D. Verfahren 11)
-§ 6. 12)
-1
+<sup>3</sup> Der dreigliedrigen Schlichtungsstelle ist eine Person als Schreiberin oder Schreiber beigegeben, die vom Regierungsrat gewählt wird. Die ausserordentlichen Schreiberinnen und Schreiber werden mit Genehmigung des zuständigen Departements von der Schlichtungsstelle ernannt. \*
 
-Das Verfahren richtet sich nach der ZPO (Art. 202 ff.).
+<sup>4</sup> Die Amtsdauer der Mitglieder der Schlichtungsstelle sowie der Schreiberinnen und Schreiber beträgt vier Jahre. \*
 
-§ 7. 13)
-§ 8. 14)
-§ 9. 15)
-§ 10. 16)
-§ 11. 17)
-§ 12. 18)
-§ 13. 19)
-§ 14. 20)
-§ 15. 21)
-Titel D in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirk sam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-§ 6 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-13)
-§ 7 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam seit
-1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-14)
-§ 8 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam seit
-1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-15)
-§ 9 samt Titel E aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-16)
-§ 10 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-17)
-§ 11 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-18)
-§ 12 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-19)
-§ 13 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-20)
-§ 14 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-21)
-§ 15 samt Titel F aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-11)
+###### § 4 \*
 
-12)
+<sup>1</sup> Die Schlichtungsstelle untersteht administrativ und disziplinarisch der Aufsicht des zuständigen Departements.
 
-3
+<sup>2</sup> In ihrer rechtsprechenden und schlichtenden Tätigkeit ist die Schlichtungsstelle unabhängig. \*
 
-215.400
+###### § 5 \*
 
-Obligationenrech: Spezielle Erlasse
+<sup>1</sup> Die aus der Tätigkeit der Schlichtungsstelle erwachsenden Kosten mit Einschluss der Entschädigung der Mitglieder sowie der Schreiberinnen und Schreiber der Schlichtungsstelle fallen zu Lasten des Staates.
 
-§ 16. 22)
-§ 17. 23)
-§ 18. 24)
-§ 19. 25)
-§ 20. 26)
-§ 21. 27)
+## D. Verfahren \*
 
-E. Vollzugs- und Schlussbestimmungen 28)
-§ 22.
-Die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen erlässt der Regierungsrat auf dem Verordnungswege.
-1
+###### § 6 \*
 
-§ 22 a. 29)
+<sup>1</sup> Das Verfahren richtet sich nach der ZPO (Art. 202 ff.).
 
-Übergangsbestimmung zur Einführung der ZPO
+###### § 7 \* …
 
-Für Verfahren, die bei Inkrafttreten der ZPO vor der Staatlichen
-Schlichtungsstelle rechtshängig sind, gilt bis zum Abschluss des Verfahrens vor dieser Instanz das bisherige Recht (Art. 404 Abs. 1 ZPO).
-2
-Endet das Verfahren ohne Einigung der Parteien (Art. 208 ZPO),
-ohne angenommenen Urteilsvorschlag (Art. 210 Abs. 1 Bst. b, 211
-ZPO) oder ohne Entscheid, so stellt die Staatliche Schlichtungsstelle
-die Klagebewilligung nach Massgabe der ZPO aus (Art. 209, 211 Abs.
-2 ZPO).
-1
+###### § 8 \* …
 
-§ 16 samt Titel G aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-§ 17 samt Titel H aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-24)
-§ 18 samt Titel I aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-25)
-§ 19 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-26)
-§ 20 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-27)
-§ 21 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
-seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-28)
-Titel J wurde zu Titel E durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-29)
-§ 22a eingefügt durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam seit
-1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-22)
+###### § 9 \* …
 
-23)
+###### § 10 \* …
 
-4
+###### § 11 \* …
 
-Schlichtungsstellengesetz
+###### § 12 \* …
 
-215.400
+###### § 13 \* …
 
-§ 23.
-Mit dem Wirksamwerden dieses Gesetzes wird das Gesetz über die
-Staatliche Schlichtungsstelle für Mietstreitigkeiten vom 16. Mai 1974
-aufgehoben.
-2
-Die Bestimmungen dieses Gesetzes werden mit Eintritt seiner Wirksamkeit auf alle vor der Schlichtungsstelle hängigen Verfahren angewendet.
-1
+###### § 14 \* …
 
-II.
+###### § 15 \* …
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird nach der Genehmigung durch die zuständige Bundesbehörde sofort wirksam. 30)
+###### § 16 \* …
 
-30)
+###### § 17 \* …
 
-Wirksam seit 1. 6. 1995.
+###### § 18 \* …
 
-5
+###### § 19 \* …
+
+###### § 20 \* …
+
+###### § 21 \* …
+
+## E. Vollzugs- und Schlussbestimmungen \*
+
+###### § 22
+
+<sup>1</sup> Die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen erlässt der Regierungsrat auf dem Verordnungswege.
+
+###### § 22 a \* Übergangsbestimmung zur Einführung der ZPO
+
+<sup>1</sup> Für Verfahren, die bei Inkrafttreten der ZPO vor der Staatlichen Schlichtungsstelle rechtshängig sind, gilt bis zum Abschluss des Verfahrens vor dieser Instanz das bisherige Recht (Art. 404 Abs. 1 ZPO).
+
+<sup>2</sup> Endet das Verfahren ohne Einigung der Parteien (Art. 208 ZPO), ohne angenommenen Urteilsvorschlag (Art. 210 Abs. 1 Bst. b, 211 ZPO) oder ohne Entscheid, so stellt die Staatliche Schlichtungsstelle die Klagebewilligung nach Massgabe der ZPO aus (Art. 209, 211 Abs. 2 ZPO).
+
+###### § 23
+
+<sup>1</sup> Mit dem Wirksamwerden dieses Gesetzes wird das Gesetz über die Staatliche Schlichtungsstelle für Mietstreitigkeiten vom 16. Mai 1974 aufgehoben.
+
+<sup>2</sup> Die Bestimmungen dieses Gesetzes werden mit Eintritt seiner Wirksamkeit auf alle vor der Schlichtungsstelle hängigen Verfahren angewendet.
+
+# II.
+
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach der Genehmigung durch die zuständige Bundesbehörde sofort wirksam.[^1]
+
+KB 11.02.1995
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.02.1995 | 01.06.1995 | Erlass | Erstfassung | KB 11.02.1995 |
+| 31.05.1995 | *keine Angabe* | Erlasstitel | geändert | - |
+| 13.10.2010 | 01.01.2011 | Titel A. | eingefügt | - |
+| 13.10.2010 | 01.01.2011 | § 1 | totalrevidiert | - |
+| 13.10.2010 | 01.01.2011 | Titel B. | geändert | - |
+| 13.10.2010 | 01.01.2011 | § 2 | eingefügt | - |
+| 13.10.2010 | 01.01.2011 | Titel C. | eingefügt | - |
+| 13.10.2010 | 01.01.2011 | § 3 Abs. 1 | geändert | - |
+| 13.10.2010 | 01.01.2011 | § 3 Abs. 3 | geändert | - |
+| 13.10.2010 | 01.01.2011 | § 3 Abs. 4 | geändert | - |
+| 13.10.2010 | 01.01.2011 | § 4 | eingefügt | - |
+| 13.10.2010 | 01.01.2011 | § 5 | eingefügt | - |
+| 13.10.2010 | 01.01.2011 | Titel D. | eingefügt | - |
+| 13.10.2010 | 01.01.2011 | § 6 | totalrevidiert | - |
+| 13.10.2010 | 01.01.2011 | § 7 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 8 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 9 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 10 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 11 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 12 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 13 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 14 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 15 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 16 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 17 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 18 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 19 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 20 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | § 21 | aufgehoben | - |
+| 13.10.2010 | 01.01.2011 | Titel E. | geändert | - |
+| 13.10.2010 | 01.01.2011 | § 22 a | eingefügt | - |
+| 03.06.2015 | 01.07.2016 | § 4 Abs. 2 | eingefügt | KB 06.06.2015 |
+| 21.09.2016 | 06.11.2016 | § 3 Abs. 2 | geändert | KB 24.09.2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.02.1995 | 01.06.1995 | Erstfassung | KB 11.02.1995 |
+| Erlasstitel | 31.05.1995 | *keine Angabe* | geändert | - |
+| Titel A. | 13.10.2010 | 01.01.2011 | eingefügt | - |
+| § 1 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
+| Titel B. | 13.10.2010 | 01.01.2011 | geändert | - |
+| § 2 | 13.10.2010 | 01.01.2011 | eingefügt | - |
+| Titel C. | 13.10.2010 | 01.01.2011 | eingefügt | - |
+| § 3 Abs. 1 | 13.10.2010 | 01.01.2011 | geändert | - |
+| § 3 Abs. 2 | 21.09.2016 | 06.11.2016 | geändert | KB 24.09.2016 |
+| § 3 Abs. 3 | 13.10.2010 | 01.01.2011 | geändert | - |
+| § 3 Abs. 4 | 13.10.2010 | 01.01.2011 | geändert | - |
+| § 4 | 13.10.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 2 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 5 | 13.10.2010 | 01.01.2011 | eingefügt | - |
+| Titel D. | 13.10.2010 | 01.01.2011 | eingefügt | - |
+| § 6 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
+| § 7 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 8 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 9 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 10 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 11 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 12 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 13 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 14 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 15 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 16 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 17 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 18 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 19 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 20 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| § 21 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
+| Titel E. | 13.10.2010 | 01.01.2011 | geändert | - |
+| § 22 a | 13.10.2010 | 01.01.2011 | eingefügt | - |
+
+[^1]: Wirksam seit 1. 6. 1995.
