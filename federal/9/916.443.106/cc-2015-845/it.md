@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161105-it-pdf-a.pdf"
+version: "2016-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 5 novembre 2016)
+del 18 novembre 2015 (Stato 6 novembre 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -268,8 +268,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 31 mar. 2016 (RU
 2016 1047), del 21 apr. 2016 (RU 2016 1203), del 27 mag. 2016 (RU 2016 1661), dell’11
 lug. 2016 (RU 2016 2557), dell’11 ago. 2016 (RU 2016 2911), dell’11 ott. 2016 (RU
-2016 3437), del 13 ott. 2016 (RU 2016 3441) e del 3 nov. 2016, in vigore dal 5 nov. 2016
-(RU 2016 3701).
+2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU 2016 3701), e del 31
+ott. 2016, in vigore dal 6 nov. 2016 (RU 2016 3697).
 
 4
 
@@ -341,7 +341,7 @@ GU L 158 del 10.6.2013, pag. 234.
 Decisione 2000/572/CE della Commissione, dell’8 settembre 2000,
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’importazione da paesi terzi di carni macinate
 e preparazioni di carni e che abroga la decisione 97/29/CE, GU L 240
-del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2015/216, GU L 36 del 12.2.2015, pag. 11.
+del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1832, GU L 280 del 18.10.2016, pag. 13.
 
 13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Conn. 999/2001
 siglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il
@@ -634,9 +634,8 @@ GU L 260 del 5.10.2007, pag. 21.
 Decisione 2007/777/CE della Commissione, del 29 novembre 2007,
 che definisce le condizioni sanitarie e di polizia sanitaria nonché i
 modelli dei certificati per le importazioni da paesi terzi di prodotti a
-base di carne e stomaci, vesciche e intestini trattati destinati al
-consumo umano e abroga la decisione 2005/432/CE, GU L 312 del
-30.11.2007, pag. 49; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1781, GU L 272 del 7.10.2016, pag. 88.
+base di carne e stomaci, vesciche e intestini trattati destinati al consumo umano e abroga la decisione 2005/432/CE, GU L 312 del
+30.11.2007, pag. 49; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1832, GU L 280 del 18.10.2016, pag. 13.
 
 46. Decisione
 2008/636/CE
@@ -724,8 +723,8 @@ sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag.
 Direttiva 2009/156/CE del Consiglio, del 30 novembre 2009, relativa
 alle condizioni di polizia sanitaria che disciplinano i movimenti di
 equidi e le importazioni di equidi in provenienza dai paesi terzi,
-GU L 192 del 23.7.2010, pag. 1; modificata da ultimo dalla direttiva
-2013/20/UE, GU del 10.6.2013, pag. 234.
+GU L 192 del 23.7.2010, pag. 1; modificata da ultimo dalla decisione
+di esecuzione (UE) 2016/1840, GU L 280 del 18.10.2016, pag. 33.
 
 57. Direttiva
 2009/158/CE
@@ -749,9 +748,9 @@ n. 206/2010
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o loro
 parti autorizzati a introdurre nell’Unione europea determinati animali
 e carni fresche e che definisce le condizioni di certificazione
-veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
-regolamento di esecuzione (UE) 2016/1248, GU L 204 del 29.7.2016,
-pag. 112.
+veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo
+dal regolamento di esecuzione (UE) 2016/1832, GU L 280 del
+18.10.2016, pag. 13.
 
 10
 

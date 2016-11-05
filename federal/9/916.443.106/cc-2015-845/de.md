@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161105-de-pdf-a.pdf"
+version: "2016-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 5. November 2016)
+vom 18. November 2015 (Stand am 6. November 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -250,8 +250,9 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 31. März 2016
 (AS 2016 1047), vom 21. April 2016 (AS 2016 1203), vom 27. Mai 2016
 (AS 2016 1661), vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911),
-vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441) und vom
-3. Nov. 2016, in Kraft seit 5. Nov. 2016 (AS 2016 3701).
+vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441),
+vom 3. Nov. 2016 (AS 2016 3701) und vom 31. Okt. 2016, in Kraft seit 6. Nov. 2016
+(AS 2016 3697).
 
 4
 
@@ -335,8 +336,8 @@ zuletzt geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom
 Entscheidung 2000/572/EG der Kommission vom 8. September 2000
 zur Festlegung der Veterinärbedingungen und der Veterinärbescheinigungen für die Einfuhr von Hackfleisch/Faschiertem und Fleischzubereitungen aus Drittländern und zur Aufhebung der Entscheidung
 97/29/EG, ABl. L 240 vom 23.9.2000, S. 19; zuletzt geändert durch
-Durchführungsbeschluss (EU) 2015/216, ABl. L 36 vom 12.2.2015,
-S. 11.
+Durchführungsverordnung (EU) 2016/1832, ABl. L 280 vom
+18.10.2016, S. 13.
 
 5
 
@@ -659,8 +660,8 @@ Entscheidung 2007/777/EG der Kommission vom 29. November 2007
 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der
 Musterveterinärbescheinigungen für die Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den
 menschlichen Verzehr aus Drittländern sowie zur Aufhebung der Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49; zuletzt
-geändert durch Durchführungsbeschluss (EU) 2016/1781, ABl. L 272
-vom 7.10.2016, S. 88.
+geändert durch Durchführungsverordnung (EU) 2016/1832,
+ABl. L 280 vom 18.10.2016, S. 13.
 
 46. Entscheidung
 2008/636/EG
@@ -775,11 +776,10 @@ Publikationsdaten
 56. Richtlinie
 2009/156/EG
 
-Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur
-Festlegung der tierseuchenrechtlichen Vorschriften für das Verbringen
+Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur Festlegung der tierseuchenrechtlichen Vorschriften für das Verbringen
 von Equiden und für ihre Einfuhr aus Drittländern, ABl. L 192 vom
-23.7.2010, S. 1; zuletzt geändert durch Richtlinie 2013/20/EU,
-ABl. L 158 vom 10.6.2013, S. 234.
+23.7.2010, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU)
+2016/1840, ABl. L 280 vom 18.10.2016, S. 33.
 
 57. Richtlinie
 2009/158/EG
@@ -808,7 +808,7 @@ aus denen das Verbringen bestimmter Tiere und bestimmten frischen
 Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) 2016/1248, ABl. L 204 vom 29.7.2016, S. 112.
+(EU) 2016/1832, ABl. L 280 vom 18.10.2016, S. 13.
 
 60. Verordnung (EU)
 Nr. 605/2010
