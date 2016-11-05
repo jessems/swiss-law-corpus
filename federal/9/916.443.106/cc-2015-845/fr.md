@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161105-fr-pdf-a.pdf"
+version: "2016-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20161106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20161106-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 5 novembre 2016)
+du 18 novembre 2015 (Etat le 6 novembre 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -256,12 +256,12 @@ l’annexe A section I de la directive 90/425/CEE, JO L 268 du
 
 4
 
-Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
-du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 31 mars 2016
-(RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661),
-du 11 juil. 2016 (RO 2016 2557), du 11 août 2016 (RO 2016 2911), du 11 oct. 2016
-(RO 2016 3437), du 13 oct. 2016 (RO 2016 3441) et du 3 nov. 2016, en vigueur depuis le
-5 nov. 2016 (RO 2016 3701).
+Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
+14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 31 mars 2016
+(RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du 27 mai 2016 (RO 2016 1661), du
+11 juil. 2016 (RO 2016 2557), du 11 août 2016 (RO 2016 2911), du 11 oct. 2016
+(RO 2016 3437), du 13 oct. 2016 (RO 2016 3441), du 3 nov. 2016 (RO 2016 3701) et du
+31 oct. 2016, en vigueur depuis le 6 nov. 2016 (RO 2016 3697).
 
 4
 
@@ -341,8 +341,8 @@ Décision 2000/572/CE de la Commission du 8 septembre 2000 définissant les cond
 certification vétérinaire pour les importations de viande hachée et de
 préparations de viandes en provenance de pays tiers et abrogeant la
 décision 97/29/CE, JO L 240 du 23.9.2000, p. 19; modifiée en dernier
-lieu par la décision d’exécution (UE) 2015/216, JO L 36 du 12.2.2015,
-p. 11
+lieu par le règlement d’exécution (UE) 2016/1832, JO L 280 du
+18.10.2016, p. 13.
 
 13. Règlement (CE)
 no 999/2001
@@ -664,8 +664,8 @@ Décision 2007/777/CE de la Commission du 29 novembre 2007
 modèles de certificats pour l’importation de certains produits à base de
 viande et d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers, et abrogeant la décision
 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée en dernier lieu
-par la décision d’exécution (UE) 2016/1781, JO L 272 du 7.10.2016,
-p. 88.
+par le règlement d’exécution (UE) 2016/1832, JO L 280 du
+18.10.2016, p. 13.
 
 46. Décision
 2008/636/CE
@@ -764,8 +764,8 @@ JO L 354 du 28.12.2013, p. 86
 Directive 2009/156/CE du Conseil du 30 novembre 2009 relative aux
 conditions de police sanitaire régissant les mouvements d’équidés et
 les importations d’équidés en provenance des pays tiers, JO L 192 du
-23.7.2010, p. 1; modifiée en dernier lieu par la directive 2013/20/UE,
-JO L 158 du 10.6.2013, p. 234
+23.7.2010, p. 1; modifiée en dernier lieu par la décision d’exécution
+(UE) 2016/1840, JO L 280 du 18.10.2016, p. 33.
 
 10
 
@@ -805,8 +805,8 @@ ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par
-le règlement d’exécution (UE) 2016/1248, JO L 204 du 29.7.2016,
-p. 112.
+le règlement d’exécution (UE) 2016/1832, JO L 204 du 18.10.2016,
+p. 13.
 
 60. Règlement (CE)
 no 605/2010
