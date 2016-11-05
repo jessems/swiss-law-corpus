@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "371.100"
 title: "Sportgesetz"
 lang: "de"
-version: "2011-07-03"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/371.100/versions/3405/show_as_json"
+version: "2016-11-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/371.100/versions/3951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4782"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Sportgesetz
 
-Vom 18. Mai 2011 (Stand 3. Juli 2011)
+Vom 18. Mai 2011 (Stand 6. November 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### § 6 Sportanlagen
 
-<sup>1</sup> Der Kanton erstellt und betreibt Sport- und Bewegungsanlagen und stellt diese den Vereinen und dem Breitensport zur Verfügung.
+<sup>1</sup> Der Kanton erstellt und betreibt Sport- und Bewegungsanlagen. Er stellt diese den Vereinen und dem Breitensport während des ganzen Jahres zur Verfügung. Vorbehalten bleiben Schliessungen von saisonal nutzbaren Anlagen und aufgrund von Unterhaltsarbeiten. \*
 
 <sup>2</sup> Das zuständige Departement erarbeitet in Abstimmung mit den Gemeinden und den anderen Departementen ein kantonales Konzept für Sport- und Bewegungsanlagen.
 
@@ -134,12 +134,14 @@ KB 21.05.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 18.05.2011 | 03.07.2011 | Erlass | Erstfassung | KB 21.05.2011 |
+| 21.09.2016 | 06.11.2016 | § 6 Abs. 1 | geändert | KB 24.09.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.05.2011 | 03.07.2011 | Erstfassung | KB 21.05.2011 |
+| § 6 Abs. 1 | 21.09.2016 | 06.11.2016 | geändert | KB 24.09.2016 |
 
 [^1]: SG 111.100.
 [^2]: Wirksam seit dem 3. 7. 2011.
