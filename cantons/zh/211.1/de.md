@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/125473/de"
+version: "2016-11-07"
+source: "https://www.lexfind.ch/tolv/125479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Vorbehalt besonderer Bestimmungen auch auf das Zivil- und Straf- Zivil- und
 recht des Kantons sowie auf das Übertretungsstrafrecht der Gemein- Strafrecht
 den Anwendung.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 1
 
@@ -130,7 +130,7 @@ a. des Arbeitsgerichts,
 b. des Mietgerichts,
 c. des Jugendgerichts.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 3
 
@@ -228,7 +228,7 @@ a. Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitgebenden und Arbeitn
 b. Streitigkeiten zwischen Verleihenden und Arbeitnehmenden,
 c. Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittlerinnen oder Vermittlern und Stellensuchenden,
 d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 199523,
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 5
 
@@ -302,13 +302,15 @@ Als Strafgericht
 a. Im
 a. Übertretungen,
 Allgemeinen
-b. Verbrechen und Vergehen, ausser die Staatsanwaltschaft beantragt:
+b.53 Verbrechen und Vergehen, ausser die Staatsanwaltschaft beantragt:
 1. eine Freiheitsstrafe von mehr als einem Jahr,
 2. eine Verwahrung nach Art. 64 StGB31,
-3. eine Behandlung von psychischen Störungen nach Art. 59 StGB31,
-4. eine Massnahme für junge Erwachsene nach Art. 61 StGB31 oder
+3. eine Behandlung von psychischen Störungen nach Art. 59
+StGB31,
+4. eine Massnahme für junge Erwachsene nach Art. 61 StGB31,
 5. einen Freiheitsentzug von mehr als einem Jahr bei gleichzeitig
-zu widerrufenden bedingten Sanktionen,
+zu widerrufenden bedingten Sanktionen oder
+6. eine Landesverweisung von mehr als zehn Jahren,
 c. Einsprachen gegen Straf- und Einziehungsbefehle.
 2 Hält das Einzelgericht eine Strafe oder Massnahme für angezeigt,
 welche die Staatsanwaltschaft bei ihm nicht hätte beantragen können,
@@ -322,11 +324,8 @@ b.46 im Anwendungsbereich
 1. der stationären Begutachtung (Art. 186 StPO),
 2. des Verkehrs zwischen Verteidigung und inhaftierter Person
 (Art. 235 Abs. 4 StPO),
-3. der Entsiegelung im Vorverfahren (Art. 248 Abs. 3 lit. a StPO),
-mit Ausnahme der Verfahren internationaler Rechtshilfe,
-4. der Friedensbürgschaft (Art. 373 StPO).
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 7
 
@@ -334,11 +333,13 @@ mit Ausnahme der Verfahren internationaler Rechtshilfe,
 
 GOG
 
+3. der Entsiegelung im Vorverfahren (Art. 248 Abs. 3 lit. a StPO),
+mit Ausnahme der Verfahren internationaler Rechtshilfe,
+4. der Friedensbürgschaft (Art. 373 StPO).
 2 Die Mitglieder der Bezirksgerichte sind für diese Funktion im
 ganzen Kantonsgebiet einsetzbar. Das Obergericht kann für dieselbe
 Funktion Ersatzmitglieder für das ganze Kantonsgebiet einsetzen.
 3 Das Obergericht regelt den Einsatz in einer Verordnung.
-
 Weitere
 Zuständigkeiten
 a. Fürsorgerische
@@ -374,12 +375,10 @@ oder Überprüfung ausländerrechtlicher Zwangsmassnahmen vorsieht,
 b. ist Haftrichterin oder -richter gemäss Gesetz über den Beitritt
 zum Konkordat über Massnahmen gegen Gewalt anlässlich von
 Sportveranstaltungen vom 18. Mai 200921,
-43
-c. ist zuständig für die Verlängerung der Löschungsfrist in Fällen
+c.43 ist zuständig für die Verlängerung der Löschungsfrist in Fällen
 erheblicher Wiederholungsgefahr gemäss Art. 13 Abs. 1 lit. b der
 Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten
 vom 2. April 2009 (ViCLAS-Konkordat)20.
-
 8
 
 GOG
@@ -417,7 +416,7 @@ besetzung, soweit nicht dieses oder ein anderes Gesetz Fünferbesetzung vorschre
 2 Das Handelsgericht wird, unter Vorbehalt von § 45, für die Behandlung der einzelnen Rechtsstreitigkeiten mit zwei Mitgliedern des
 Obergerichts und mit drei Handelsrichterinnen oder -richtern besetzt,
 die unter Berücksichtigung ihrer Sachkunde bezeichnet werden.
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 9
 
@@ -518,7 +517,7 @@ dieses oder ein anderes Gesetz nichts anderes bestimmen.
 3 Das Obergericht ist Beschwerdeinstanz gemäss Art. 3 Abs. 4
 BÜPF38. Auf das Verfahren finden die Bestimmungen des VRG8 ergänzend Anwendung.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 11
 
@@ -604,7 +603,7 @@ a. aus seinen Gerichtsschreiberinnen oder -schreibern die Vorsitzenden,
 b. die weiteren Mitglieder.
 2 Die Verbände unterbreiten Wahlvorschläge für die weiteren Mitglieder.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 13
 
@@ -684,7 +683,7 @@ Bei Verhinderung der Kommissionssekretärin oder des Kommissionssekretärs besti
 obersten kantonalen Gerichte vertreten sind. Wahlen und Beschlüsse
 der Kommission bedürfen der Zustimmung der Mehrheit ihrer Mitglieder.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 15
 
@@ -770,7 +769,7 @@ c. die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem
 Gleichstellungsgesetz.
 2 Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der
 Bezirksgerichte unterstellten Behörden und Ämter. Es schafft besondere Inspektorate für die Aufsicht über die Notariate, die Grundbuchund Konkursämter sowie die Gemeindeammann- und Betreibungsämter.
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 17
 
@@ -860,7 +859,7 @@ tinnen und -anwälte.
 Staatsanwaltschaften, die Oberjugendanwaltschaft für sich und die
 Jugendanwaltschaften. Sie wachen über die Einhaltung der Offenlegungspflichten.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 19
 
@@ -953,7 +952,7 @@ in der Schweiz verfügen und
 c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 2 Sie entscheidet auf Bericht und Antrag einer Prüfungskommission. Die für das Justizwesen zuständige Direktion ernennt die Mitglieder der Prüfungskommission.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 21
 
@@ -1038,7 +1037,7 @@ Zuständigkeit sowie in Gerichtsstandskonflikten vor dem Bundesstrafgericht.
 2 Sie kann die Aufgaben gemäss Abs. 1 lit. a einer Leitenden Staatsanwältin oder einem Leitenden Staatsanwalt übertragen. Die Aufgaben gemäss Abs. 1 lit. b kann sie im Einzelfall einer Staatsanwältin
 oder einem Staatsanwalt übertragen.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 23
 
@@ -1132,7 +1131,7 @@ Aufsicht der Oberstaatsanwaltschaft.
 3 Die Jugendanwältinnen und -anwälte stehen unter der Aufsicht
 der Oberjugendanwaltschaft.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 25
 
@@ -1234,7 +1233,7 @@ Ausstandsscheidet46
 begehren
 a. das Gericht, dem die betroffene Person angehört, wenn eine Gerichtsschreiberin oder ein Gerichtsschreiber betroffen ist,
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 27
 
@@ -1330,7 +1329,7 @@ liche Sorge über minderjährige Personen unentgeltlich der Gemeinde, Meldepflic
 in der diese Personen als niedergelassen gemeldet sind. Die Meldung
 umfasst Namen und Adressen der sorgeberechtigten Personen.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 29
 
@@ -1433,7 +1432,7 @@ Erklärungen
 ammann amtlich zugestellt.
 a. Zulässigkeit
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 31
 
@@ -1528,7 +1527,7 @@ des Zugriffs
 a. der Zugriff der berechtigten Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist und
 b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 33
 
@@ -1620,7 +1619,7 @@ Beweismitteln
 2 Das Obergericht und der Regierungsrat regeln die Einzelheiten
 durch eine gemeinsame Verordnung.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 35
 
@@ -1725,7 +1724,7 @@ Bundesgesetzgebung bei durch Ordnungsbussen zu ahndenden Delikten den Kantonen z
 Polizeien zu genügen haben, um neben der Kantonspolizei zur Erhebung von Ordnungsbussen im Strassenverkehr durch die Mitarbeitenden ihrer Polizei berechtigt zu sein. Er bezeichnet die Gemeinden, die
 diese Voraussetzungen erfüllen.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 37
 
@@ -1812,7 +1811,7 @@ a. dem Kanton in Zivilverfahren,
 b. Angestellten, wenn wegen ihrer Amtstätigkeit Aufsichtsbeschwerde
 erhoben wurde oder wenn über ihren Ausstand zu entscheiden ist.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 39
 
@@ -1905,7 +1904,7 @@ und sein Personal, insbesondere über Wahl, Organisation und Entlöhnung, bleibe
 4 Die Geschäftsleitung des Kantonsrates legt die Abfindungen für
 die Mitglieder und Ersatzmitglieder des Kassationsgerichts fest.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 41
 
@@ -1926,7 +1925,6 @@ von ab dem 1. Juli 2012
 a. nachträglich erhobenen Nichtigkeitsbeschwerden,
 b. eingereichten Revisionsbegehren gegen Entscheide des Kassationsgerichts.
 3 Das Obergericht entscheidet in Fünferbesetzung.
-
 1
 
 OS 65, 520.
@@ -1955,6 +1953,8 @@ Inkrafttreten: 1. Januar 2011.
 24 SR 161.1.
 25 SR 210.
 26 SR 220.
+27 SR 221.213.2.
+28 SR 272.
 2
 
 42
@@ -1963,12 +1963,10 @@ GOG
 
 211.1
 
-27
+29
 
-SR 221.213.2.
-SR 272.
-29 SR 281.1.
-30 SR 291.
+SR 281.1.
+SR 291.
 31 SR 311.0.
 32 SR 311.1.
 33 SR 312.0.
@@ -2002,8 +2000,10 @@ Kraft seit 1. Juni 2015.
 §§ 118–120 werden auf den 1. Januar 2021 geändert.
 51 Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
 52 Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
-28
+53 Fassung gemäss G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In
+Kraft seit 7. November 2016 (ABl 2016-11-18).
+30
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 43
