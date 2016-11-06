@@ -4,8 +4,8 @@ sr: "0.192.122.971"
 eli: "https://fedlex.data.admin.ch/eli/cc/46/68_68_72"
 title: "Convention du 20 janvier 1930 concernant la Banque des règlements internationaux (avec Charte constitutive et statuts de la Banque)"
 lang: "fr"
-version: "1969-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/68_68_72/19691210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-46-68_68_72-19691210-fr-pdf-a.pdf"
+version: "2016-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/68_68_72/20161107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-46-68_68_72-20161107-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,17 +14,22 @@ Texte original
 0.192.122.971
 
 Convention
-concernant la banque des règlements internationaux
+concernant la Banque des Règlements Internationaux
 Conclue le 20 janvier 1930
 Approuvée par l’Assemblée fédérale le 25 février 19301
 Entrée en vigueur le 26 février 1930
 
-Les représentants dûment autorisés des gouvernements de l’Allemagne, de la Belgique, de la France, du Royaume-Uni de la Grande-Bretagne et de l’Irlande du Nord,
-de l’Italie et du Japon2 d’une part,
-et les représentants dûment autorisés du gouvernement de la Confédération suisse
+(Etat le 7 novembre 2016)
+
+Les représentants dûment autorisés des gouvernements de l’Allemagne,
+de la Belgique, de la France, du Royaume-Uni de la Grande-Bretagne et
+de l’Irlande du Nord, de l’Italie et du Japon2 d’une part,
+et
+les représentants dûment autorisés du gouvernement de la Confédération suisse
 d’autre part,
-réunis lors de la conférence de La Haye de janvier 1930, sont convenus de ce qui
-suit:
+réunis lors de la conférence de La Haye de janvier 1930,
+sont convenus de ce qui suit:
+
 Art. 1
 La Suisse s’engage à accorder sans délai à la banque des règlements internationaux
 la charte constitutive qui suit ayant force de loi, à ne pas abroger cette charte, à n’y
@@ -32,25 +37,22 @@ apporter ni modifications ni additions et à ne pas sanctionner les modification
 statuts de la banque visées au paragraphe 4 de la charte si ce n’est d’accord avec les
 autres gouvernements signataires.
 Art. 2
-Tout différend entre le gouvernement suisse et l’un quelconque des autres gouvernements signataires concernant l’interprétation ou l’application de la présente
-convention sera soumis au tribunal arbitral prévu à l’accord de La Haye de janvier
+Tout différend entre le gouvernement suisse et l’un quelconque des autres gouvernements signataires concernant l’interprétation ou l’application de la présente convention sera soumis au tribunal arbitral prévu à l’accord de La Haye de janvier
 19303. Le gouvernement suisse pourra désigner un membre qui siégera à l’occasion
 de ces différends, le président ayant voix prépondérante. En recourant audit tribunal,
 les parties peuvent toujours se mettre d’accord pour soumettre leur différend au
 président ou à un des membres du tribunal choisi comme arbitre unique.
-Art. 3
-La présente convention est conclue pour une durée de 15 ans. Elle est conclue de la
-part de la Suisse sous réserve de ratification et elle sera mise en vigueur dès qu’elle
+
 RS 11 537; FF 1930 I 73
 1
 RO 46 67
 2
 Le Japon a renoncé depuis lors à tous les droits acquis par lui en vertu de la présente
-convention (RO 1953 24).
+Conv. (RO 1953 24).
 3
-Les dispositions de l’ac. de La Haye sur les réparations, conclu le 20 janv. 1930 et auquel
-la Suisse n’est pas partie, dispositions relatives à la constitution et à la procédure de ce
-tribunal arbitral, sont publiées dans la FF 1930 I 119.
+Les disp. relatives à la constitution et à la procédure de ce tribunal arbitral de l’Ac. de La
+Haye sur les réparations, conclu le 20 janv. 1930 et auquel la Suisse n’est pas partie, sont
+publiées dans la FF 1930 I 119.
 
 1
 
@@ -58,14 +60,30 @@ tribunal arbitral, sont publiées dans la FF 1930 I 119.
 
 Organisations internationales
 
+Art. 3
+La présente convention est conclue pour une durée de 15 ans. Elle est conclue de la
+part de la Suisse sous réserve de ratification et elle sera mise en vigueur dès qu’elle
 aura été ratifiée par le gouvernement de la Confédération suisse. L’instrument de
 ratification sera déposé au ministère des affaires étrangères à Paris. Dès cette mise
 en vigueur, le gouvernement suisse engagera la procédure constitutionnelle nécessaire pour obtenir l’assentiment du peuple suisse au maintien en vigueur pour toute
-la durée de la banque des dispositions de la présente convention.4 Dès que ces mesures auront reçu plein effet, le gouvernement suisse en donnera notification aux autres
-gouvernements signataires et les mêmes dispositions deviendront valables pour la
-durée de la banque.
+la durée de la banque des dispositions de la présente convention.4 Dès que ces mesures auront reçu plein effet, le gouvernement suisse en donnera notification aux
+autres gouvernements signataires et les mêmes dispositions deviendront valables
+pour la durée de la banque.
+
+4
+
+2
+
+Ce qui a été fait par l’AF du 25 fév. 1930 sur la prorogation de la convention concernant
+la Banque des règlements internationaux, approuvée par l’Ass. féd. (RO 46 305).
+L’AF a été soumis au référendum, conformément à l’art. 89 cst. (RS 101).
+
+Banque des Règlements Internationaux. Conv.
+
+0.192.122.971
 
 Charte constitutive de la banque des règlements internationaux
+
 Considérant que les puissances signataires de l’accord de La Haye de janvier 1930
 ont adopté un plan qui envisage la création par les banques centrales d’Allemagne,
 de Belgique, de France, de Grande-Bretagne, d’Italie et du Japon et par un établissement financier ou groupe bancaire des Etats-Unis d’Amérique d’une banque
@@ -84,37 +102,45 @@ n’y apporter ni modifications, ni additions et à ne pas sanctionner les modif
 aux statuts de la banque visées au par. 4 de la présente charte, si ce n’est d’accord
 avec lesdites puissances,
 il est décidé:
-1. – La personnalité juridique est conférée par la présente charte à la banque des
+1. La personnalité juridique est conférée par la présente charte à la banque des
 règlements internationaux (ci-après dénommée «la banque»).
-2. – La constitution de la banque, ses opérations et son domaine d’activité sont
-définis et régis par les statuts annexés5 qui sont sanctionnés par la présente charte.
-3.6 – Les modifications aux articles desdits statuts autres que ceux qui sont énumérés au par. 4 ci-dessous pourront être faites et seront mises en vigueur ainsi qu’il est
+2. La constitution de la banque, ses opérations et son domaine d’activité sont définis
+et régis par les statuts annexés5 qui sont sanctionnés par la présente charte.
+3.6 Les modifications aux articles desdits statuts autres que ceux qui sont énumérés
+au par. 4 ci-dessous pourront être faites et seront mises en vigueur ainsi qu’il est
 prévu à l’art. 57 desdits statuts et non autrement.
-
-4
 
 5
 
-2
+6
 
-Ce qui a été fait par l’AF du 25 fév. 1930 sur la prorogation de la convention concernant
-la Banque des règlements internationaux, approuvée par l’Ass. féd. (RO 46 305).
-L’AF a été soumis au référendum, conformément à l’art. 89 cst. (RS 101).
-Ces statuts, revisés le 9 juin 1969, n’ont pas été publiés au RO et ne sont par conséquent
-pas reproduits dans le présent recueil. Ils figurent dans la FF 1970 1609.
+Les Statuts du 20 janv. 1930 ont fait l’objet d’Am. adoptés par les Assemblées générales
+extraordinaires des 3 mai 1937, 12 juin 1950, 9 oct. 1961 (FF 1962 I 833), 9 juin 1969
+(FF 1970 I 609), 10 juin 1974, 8 juil. 1975 (FF 1976 I 349), 14 juin 1993, 13 sept. 1994
+(FF 1995 I 1158), 8 novembre 1999, 8 janv. 2001, 10 mars 2003, 27 juin 2005 et
+7 nov. 2016 (RO 2017 3661). Ils ne sont pas publiés au RO. Les textes consolidés en
+allemand, français et anglais sont disponibles sur le site de la Banque des règlements
+internationaux:
+www.bis.org/about/statutes-f.pdf
+www.bis.org/about/statutes-d.pdf
+www.bis.org/about/statutes-en.pdf
+Nouvelle teneur selon la modification approuvée par le CF avec l’accord des autres
+gouvernements contractants le 8 déc. 1969 et en vigueur depuis le 10 déc. 1969
+(RO 1970 464).
 
-Statut juridique de la Banque des règlements internationaux
+3
 
 0.192.122.971
 
-4.7 – Les art. 2, 3, 8, 14, 19, 24, 27, 44, 51, 54, 57 et 58 des statuts ne pourront être
+Organisations internationales
+
+4.7 Les art. 2, 3, 8, 14, 19, 24, 27, 44, 51, 54, 57 et 58 des statuts ne pourront être
 modifiés qu’aux conditions suivantes: la modification devra être adoptée à la majorité des deux tiers par le conseil d’administration de la banque, approuvée à la maorité
 par l’assemblée générale et sanctionnée par une loi additionnelle à la présente charte.
-5. – Les statuts et toute modification qui leur serait apportée conformément aux
+5. Les statuts et toute modification qui leur serait apportée conformément aux
 dispositions des par. 3 et 4 ci-dessus seront valables et auront effet nonobstant toute
 contradiction avec toutes dispositions actuelles ou futures du droit suisse.
-6. – La banque est libre et exempte de tous impôts rentrant dans les catégories
-suivantes:
+6. La banque est libre et exempte de tous impôts rentrant dans les catégories suivantes:
 a)
 
 droits de timbre, d’enregistrement et autres droits, sur tous actes ou autres
@@ -144,21 +170,20 @@ e)
 tous impôts sur les rémunérations et les salaires payés par la banque à ses
 administrateurs et à son personnel n’ayant pas la nationalité suisse.
 
-7. – Toutes les sommes déposées à la banque par n’importe quel gouvernement en
+7. Toutes les sommes déposées à la banque par n’importe quel gouvernement en
 vertu des dispositions du plan adopté par l’accord de La Haye de janvier 1930 seront
 libres et exemptes d’impôts à percevoir soit par voie de retenue par la banque agissant pour le compte de l’autorité imposante, soit de toute autre manière.
-8. – Les susdites exemptions et Immunités s’appliqueront aux impôts présents et
+8. Les susdites exemptions et Immunités s’appliqueront aux impôts présents et
 futurs, sous quelque nom qu’on les désigne et qu’il s’agisse d’impôts de la Confédération, de cantons, de communes ou d’autres autorités publiques.
-
-6
-
+9. En outre, sans préjudice aux exemptions spécifiées ci-dessus, il ne pourra être
+levé sur la banque, ses opérations ou son personnel, aucun impôt qui n’aurait pas un
+caractère général et auquel les autres établissements bancaires établis à Bâle ou en
 7
 
 8
 
-Nouvelle teneur selon la modification approuvée par le CF avec l’accord des autres
-gouvernements contractants le 8 déc. 1969 et en vigueur depuis le 10 déc. 1969
-(RO 1970 464).
+4
+
 Nouvelle teneur selon la modification approuvée par le CF avec l’accord des autres
 gouvernements contractants le 8 déc. 1969 et en vigueur depuis le 10 déc. 1969
 (RO 1970 464).
@@ -166,23 +191,18 @@ Nouvelle teneur selon la modification approuvée par le CF avec l’accord des a
 gouvernements contractants le 8 déc. 1969 et en vigueur depuis le 10 déc. 1969
 (RO 1970 464).
 
-3
+Banque des Règlements Internationaux. Conv.
 
 0.192.122.971
 
-Organisations internationales
-
-9. – En outre, sans préjudice aux exemptions spécifiées ci-dessus, il ne pourra être
-levé sur la banque, ses opérations ou son personnel, aucun impôt qui n’aurait pas un
-caractère général et auquel les autres établissements bancaires établis à Bâle ou en
 Suisse, leurs opérations ou leur personnel, ne seraient pas assujettis en droit et en
 fait.
-10. – La banque, ses biens et avoirs, ainsi que les dépôts ou autres fonds qui lui
-seront confiés, ne pourront faire, ni en temps de paix, ni en temps de guerre, l’objet
+10. La banque, ses biens et avoirs, ainsi que les dépôts ou autres fonds qui lui seront
+confiés, ne pourront faire, ni en temps de paix, ni en temps de guerre, l’objet
 d’aucune mesure telle que: expropriation, réquisition, saisie, confiscation, défense
 ou restriction d’exporter ou d’importer de l’or ou des devises ou de toute autre
 mesure analogue.
-11. – Tout différend entre le gouvernement suisse et la banque concernant
+11. Tout différend entre le gouvernement suisse et la banque concernant
 l’interprétation ou l’application de la présente charte sera soumis au tribunal arbitral
 prévu à l’accord de La Haye de janvier 1930.
 Le gouvernement suisse désignera un membre qui siégera à l’occasion de ce différend, le président ayant voix prépondérante.
@@ -192,4 +212,10 @@ arbitre unique.
 Fait à La Haye, le 20 janvier 1930.
 (Suivent les signatures)
 
-4
+5
+
+0.192.122.971
+
+6
+
+Organisations internationales
