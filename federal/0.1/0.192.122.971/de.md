@@ -4,15 +4,12 @@ sr: "0.192.122.971"
 eli: "https://fedlex.data.admin.ch/eli/cc/46/68_68_72"
 title: "Abkommen vom 20. Januar 1930 über die Bank für Internationalen Zahlungsausgleich (mit Grundgesetz und Statuten der Bank)"
 lang: "de"
-version: "1969-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/68_68_72/19691210/de/pdf-a/fedlex-data-admin-ch-eli-cc-46-68_68_72-19691210-de-pdf-a.pdf"
+version: "2016-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/46/68_68_72/20161107/de/pdf-a/fedlex-data-admin-ch-eli-cc-46-68_68_72-20161107-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Nicht
 Übersetzung1
-
-löschen
 
 0.192.122.971
 
@@ -22,6 +19,8 @@ Abgeschlossen am 20. Januar 1930
 Von der Bundesversammlung genehmigt am 25. Februar 19302
 In Kraft getreten am 26. Februar 1930
 
+(Stand am 7. November 2016)
+
 Die gehörig bevollmächtigten Vertreter der Regierungen Deutschlands, Belgiens,
 Frankreichs, des Vereinigten Königreichs von Grossbritannien und Nordirland,
 Italiens und Japans3 einerseits
@@ -29,6 +28,7 @@ und die gehörig bevollmächtigten Vertreter der Regierung der Schweizerischen
 Eidgenossenschaft andererseits,
 die auf der Haager Konferenz im Januar 1930 zusammengekommen sind, haben
 folgendes vereinbart:
+
 Art. 1
 Die Schweiz verpflichtet sich, unverzüglich der Bank für Internationalen Zahlungsausgleich das folgende Grundgesetz, das Gesetzeskraft haben soll, zu gewähren und
 ohne das Einverständnis der anderen unterzeichneten Regierungen weder dieses
@@ -40,8 +40,8 @@ Jede Streitigkeit zwischen der Schweizerischen Regierung und irgendeiner der
 anderen unterzeichneten Regierungen über die Auslegung oder Anwendung des
 gegenwärtigen Vertrages wird dem im Haager Abkommen vom Januar 1930 vorgesehenen Schiedsgericht4 unterbreitet. Die Schweizerische Regierung kann für
 dieses Schiedsgericht ein Mitglied ernennen, das bei derartigen Streitigkeiten mitwirkt; die Stimme des Vorsitzenden gibt nötigenfalls den Ausschlag. Wenn die
-Parteien das Schiedsgericht anrufen, können sie jederzeit vereinbaren, die Streitig-
-
+Parteien das Schiedsgericht anrufen, können sie jederzeit vereinbaren, die Streitigkeit dem Vorsitzenden oder einem Mitglied des Schiedsgerichts nach ihrer Wahl als
+Einzelschiedsrichter zu unterbreiten.
 BS 11 571; BBl 1930 I 69
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -61,8 +61,6 @@ Schweiz nicht unterzeichnet hat – über die Einrichtung und das Verfahren dies
 
 Internationale Organisationen
 
-keit dem Vorsitzenden oder einem Mitglied des Schiedsgerichts nach ihrer Wahl als
-Einzelschiedsrichter zu unterbreiten.
 Art. 3
 Das gegenwärtige Abkommen ist für die Dauer von 15 Jahren geschlossen. Es wird
 von der Schweiz unter Vorbehalt der Ratifikation geschlossen und soll in Kraft
@@ -94,6 +92,9 @@ dieses Grundgesetz aufzuheben, noch es abzuändern, noch ihm etwas hinzuzufügen
 noch den in Ziffer 4 des Grundgesetzes erwähnten Abänderungen der Statuten der
 Bank Rechtskraft zu verleihen,
 wird verfügt
+1. Der Bank für Internationalen Zahlungsausgleich (im folgenden Bank genannt)
+wird durch dieses Gesetz die Rechtsfähigkeit verliehen.
+
 5
 
 2
@@ -103,13 +104,10 @@ Gültigkeit des von der Bundesversammlung genehmigten Abkommens über die Bank f
 Internationalen Zahlungsausgleich (AS 46 301). Der Bundesbeschluss war gemäss
 Art. 89 BV (SR 101) dem Referendum unterstellt.
 
-Rechtliches Statut der Bank
-für Internationalen Zahlungsausgleich
+Bank für Internationalen Zahlungsausgleich. Abk.
 
 0.192.122.971
 
-1. Der Bank für Internationalen Zahlungsausgleich (im folgenden Bank genannt)
-wird durch dieses Gesetz die Rechtsfähigkeit verliehen.
 2. Ihre Verfassung und ihr Geschäftskreis sind in den angefügten6 durch dieses
 Gesetz rechtswirksam werdenden Statuten niedergelegt und werden von diesen
 bestimmt.
@@ -134,6 +132,7 @@ b)9 Stempel- und Registrierungsabgaben auf allen Erstausgaben von Aktien der
 Bank, die von einer Zentralbank, einem Finanzinstitut, einer Bankgruppe
 oder einem sonstigen Zeichner bei Gründung der Bank oder früher oder auf
 Grund von Artikel 5, 6, 8 oder 9 der Statuten fest übernommen worden sind;
+c)
 
 6
 
@@ -142,21 +141,20 @@ Grund von Artikel 5, 6, 8 oder 9 der Statuten fest übernommen worden sind;
 9
 10
 
-c)
-
 allen Steuern auf dem Kapital, den Reserven und den verteilten oder unverteilten Gewinnen der Bank, gleichgültig, ob die Steuern diese Gewinne vor
 der Verteilung oder im Zeitpunkt der Verteilung in Form einer von der Bank
 zu bezahlenden oder zurückzubehaltenden Abgabe auf dem Coupon10 erfassen. Diese Bestimmung beeinträchtigt nicht das Recht der Schweiz, andere
 Personen als die Bank, die in der Schweiz Wohnsitz oder Aufenthalt haben,
 nach eigenem Ermessen zu besteuern;
 
-d)
-
-allen Steuern auf Verträgen, welche die Bank in Verbindung mit der Ausgabe von Anleihen zur Mobilisierung der deutschen Annuitäten abschliesst,
-
-Die am 9. Juni 1969 revidierten Statuten wurden in der AS nicht veröffentlicht und sind in
-der vorliegenden Sammlung ebenfalls nicht veröffentlicht. Sie finden sich im
-BBl 1970 I 594.
+Die Statuten vom 20. Januar 1930 sind von den ausserordentlichen Generalversammlungen vom 3. Mai 1937, 12. Juni 1950, 9. Oktober 1961 (BBl 1962 I 803), 9. Juni 1969
+(BBl 1970 I 594), 10. Juni 1974, 8. Juli 1975 (BBl 1976 I 382), 14. Juni 1993, 13. September 1994 (BBl 1995 I 1176), 8. November 1999, 8. Januar 2001, 10. März 2003,
+27. Juni 2005 und 7. November 2016 (AS 2017 3661) geändert worden.
+Die Statuten werden in der AS nicht veröffentlicht. Die konsolidierten Texte auf Deutsch,
+Französisch und Englisch stehen auf der Internetseite der Bank für Internationalen Zahlungsausgleich zur Verfügung:
+www.bis.org/about/statutes-f.pdf
+www.bis.org/about/statutes-d.pdf
+www.bis.org/about/statutes-en.pdf
 Vom Bundesrat im Einverständnis der andern Vertragsstaaten angenommene Fassung
 vom 8. Dez. 1969, in Kraft seit 10. Dez. 1969 (AS 1970 463).
 Vom Bundesrat im Einverständnis der andern Vertragsstaaten angenommene Fassung
@@ -171,7 +169,11 @@ AS 1970 464
 
 Internationale Organisationen
 
+d)
+
+allen Steuern auf Verträgen, welche die Bank in Verbindung mit der Ausgabe von Anleihen zur Mobilisierung der deutschen Annuitäten abschliesst,
 sowie auf den auf einem ausländischen Markt untergebrachten Teilschuldverschreibungen von Anleihen dieser Art;
+
 e)
 
 allen Steuern auf den Vergütungen und Gehältern, die von der Bank an Mitglieder ihrer Verwaltung oder ihre Angestellten, soweit sie nicht schweizerische Staatsbürger sind, gezahlt werden.
