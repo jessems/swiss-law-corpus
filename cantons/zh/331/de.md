@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331"
 title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/125202/de"
+version: "2016-11-07"
+source: "https://www.lexfind.ch/tolv/125207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ vollzug zuständige Direktion des Regierungsrates.
 getötet oder schwer verletzt hat und es unterlässt, den Vorfall sofort von Anzeigen
 einer Behörde anzuzeigen, wird mit Busse bestraft.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 1
 
@@ -145,7 +145,12 @@ StGB6 verhängt, ist für deren Vollzug zuständig.
 
 Art. 68 ff. StGB
 
-1. 7. 16 - 93
+16
+
+§ 16 a.
+Die für das Ausländerrecht zuständige Direktion des c. LandesRegierungsrates vollzieht die Landesverweisungen. Ihr obliegen die in verweisungen
+diesem Zusammenhang anfallenden Aufgaben und Entscheide.
+1. 1. 17 - 95
 
 3
 
@@ -231,7 +236,7 @@ b. um die Flucht von im Straf- und Massnahmenvollzug befindlichen
 Personen zu verhindern oder um flüchtige Personen wieder zu
 ergreifen.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 5
 
@@ -322,7 +327,7 @@ werden.
 3 Wenn es das bisherige Verhalten der eingewiesenen Person rechtfertigt, kann der Vollzug der Disziplinarmassnahme unter Ansetzung
 einer Probezeit bis zu sechs Monaten aufgeschoben werden.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 7
 
@@ -407,7 +412,7 @@ schutzwürdiges Interesse an der Information nachweisen können.
 § 27 a.14 1 Die für den Vollzug zuständige Amtsstelle bewahrt ihre AktenAkten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf. aufbewahrung
 2 Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 9
 
@@ -503,7 +508,7 @@ haben.
 sind, können gemäss dem Verwaltungsrechtspflegegesetz4 angefochten
 werden.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 11
 
@@ -603,7 +608,7 @@ ABl 2005, 1483.
 4 LS 175.2.
 2
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 13
 
@@ -631,6 +636,8 @@ Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009,
 1489). In Kraft seit 1. Januar 2011.
 14 Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
 15 Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
+16 Eingefügt durch G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In
+Kraft seit 7. November 2016 (ABl 2016-11-18).
 6
 
 14
