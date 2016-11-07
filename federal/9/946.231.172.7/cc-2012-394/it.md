@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2016-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161011-it-pdf-a.pdf"
+version: "2016-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 11 ottobre 2016)
+dell’8 giugno 2012 (Stato 8 novembre 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -802,10 +802,12 @@ f. 2,4,6 trinitrotoluene (TNT).
 27
 
 RS 514.511
-RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
-www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli
-all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi
-dei beni.
+[RU 1997 1704, 1999 2471, 2000 187 art. 21 n. 11, 2002 349 n. II, 2005 601 all. 7 n.
+43537, 2007 1469 all. 4 n. 63, 2008 5525 all. 4 n. II 3, 2009 6937 all. 4 n. II 22, 2011
+3981, 2012 1703 all. 6 n. II 1 1773 6781 appendice 2 n. 4, 2014 2507 4553 e 2016 493.
+RU 2016 2195 art. 30]. Vedi ora l’O del 3 giu. 2016 (RS 946.202.1). L’all. 3 OBDI può
+essere consultato sul seguente sito Internet: www.seco.admin.ch > Politica economica
+esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 
 12
 
@@ -1477,10 +1479,11 @@ interessate dalle sanzioni finanziarie
 28
 
 L’all. non é pubblicato nella RU (RU 2013 255 583 1369 3675, 2014 1891 2477 2941
-4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
-cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
-> Sanzioni/Embarghi > Sanzioni della Svizzera.
+4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 e 3811). È possibile ordinare il
+contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica
+esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e
+sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 Provvedimenti nei confronti della Siria. O
 

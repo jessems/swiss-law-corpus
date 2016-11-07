@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2016-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161011-fr-pdf-a.pdf"
+version: "2016-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 11 octobre 2016)
+du 8 juin 2012 (Etat le 8 novembre 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -881,13 +881,16 @@ b. nitrocellulose (contenant plus de 12,5 % d’azote),
 c. nitroglycol,
 d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
-f. 2,4,6-trinitrotoluène (TNT).
 
 26
 27
 
 RS 514.511
-RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
+[RO 1997 1704, 1999 2471, 2000 187 art. 21 ch. 11, 2002 349 ch. II, 2005 601 annexe 7
+ch. 4 3537, 2007 1469 annexe 4 ch. 63, 2008 5525 annexe 4 ch. II 3, 2009 6937 annexe 4
+ch. II 22, 2011 3981, 2012 1703 annexe 6 ch. II 1 1773 6781 app. 2 ch. 4, 2014 2507
+4553, 2016 493. RO 2016 2195 art. 30]. Voir actuellement l’O du 3 juin 2016
+(RS 946.202.1). L’annexe 3 peut être consultée sur le site Internet suivant:
 www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
 l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases
 légales et listes des biens.
@@ -895,8 +898,11 @@ légales et listes des biens.
 13
 
 946.231.172.7
+f.
 
 Commerce extérieur
+
+2,4,6-trinitrotoluène (TNT).
 
 4
 
@@ -1583,7 +1589,7 @@ par les sanctions financières
 29
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 583 1369 3675, 2014 1891 2477
-2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433).
+2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811).
 L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
 économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
