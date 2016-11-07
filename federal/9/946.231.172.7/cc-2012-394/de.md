@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2016-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161011-de-pdf-a.pdf"
+version: "2016-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 11. Oktober 2016)
+vom 8. Juni 2012 (Stand am 8. November 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -840,19 +840,28 @@ Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur Anw
 3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
 a. Amatol;
 b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-c. Nitroglykol;
-d. Pentaerythrittetranitrat (PETN);
-e. Pikrylchlorid;
-f. 2,4,6-Trinitrotoluol (TNT).
 SR 514.511
-SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
+[AS 1997 1704, 1999 2471, 2000 187 Art. 21 Ziff. 11, 2002 349 Ziff. II, 2005 601 Anhang 7 Ziff. 4 3537, 2007 1469 Anhang 4 Ziff. 63, 2008 5525 Anhang 4 Ziff. II 3,
+2009 6937 Anhang 4 Ziff. II 22, 2011 3981, 2012 1703 Anhang 6 Ziff. II 1 1773 6781
+Beilage 2 Ziff. 4, 2014 2507 4553, 2016 493. AS 2016 2195 Art. 30]. Siehe heute: die V
+vom 3. Juni 2016 (SR 946.202.1).
+Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
 
 13
 
 946.231.172.7
+c.
+d.
+e.
+f.
 
 Aussenhandel
+
+Nitroglykol;
+Pentaerythrittetranitrat (PETN);
+Pikrylchlorid;
+2,4,6-Trinitrotoluol (TNT).
 
 4
 
@@ -903,15 +912,15 @@ Schmerzen oder Leiden zu verursachen.
 11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
 Daumenschellen.
 12 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
-Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
-die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
-14
+Elektroschock-Schilden, Elektroschockern (Paralysern) und Elektroschock14
 
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
+Pfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
+die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
 13 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
 Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
 wie folgt:
@@ -1475,8 +1484,10 @@ Finanzsanktionen richten
 28
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2013 255 583 1369 3675, 2014 1891
-2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433). Der Text kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811). Der Text
+kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden
+oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
+Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen gegenüber Syrien. V
 
