@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/173470/fr"
+version: "2016-11-09"
+source: "https://www.lexfind.ch/tolv/173471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -38,10 +38,9 @@ protéger la population, les infrastructures et les bases de la vie.
 Art. 2 Organes permanents
 1 La mise en œuvre du présent règlement relève :
 a) d'une délégation du Conseil d'Etat à la protection de la population (ci‑après : la délégation) composée :
-1° du chef du département de la sécurité et de l’économie (1) (président),
-2° du chef du département de l’emploi, des affaires sociales et de la santé (1),
-3° du chef du département de l'environnement, des transports et de l’agriculture, (1)
-4° du chancelier d'Etat, qui peut être représenté par le vice-chancelier;
+1° du chef du département de la sécurité et de l’économie (président),
+2° du chef du département présidentiel,
+3° du chef du département de l'emploi, des affaires sociales et de la santé; (3)
 b) d'une commission de la protection de la population (ci-après : la commission) composée :
 1° du directeur général de l'office cantonal de la protection de la population et des affaires militaires (président),
 2° du chef de la police (vice-président),
@@ -95,19 +94,22 @@ sur pied ne la justifie plus.
 Section 2 Autorité politique
 Art. 8 Rôle de l'autorité politique
 L'autorité politique est le Conseil d'Etat. Celui-ci agit comme organe suprême du dispositif auquel sont subordonnées les autres entités.
-Art. 9 Rôle de la chancellerie d'Etat (service de piquet)
+Art. 9 (3) Rôle du service communication et information du département présidentiel (service de piquet)
 Mise sur pied réduite
 
-1 En cas de mise sur pied réduite du dispositif, le chancelier d'Etat (ou son remplaçant) veille, grâce aux informations fournies par la structure de veille prévue à l'article 5, à l'information
-adéquate du Conseil d'Etat. Il veille, en accord avec l'autorité politique et en coordination avec la structure de veille, à l'information des autorités communales concernées ainsi que, le
-cas échéant, de l'autorité fédérale, des autorités vaudoises, des autorités françaises, des milieux diplomatiques ou des organisations internationales.
+1 En cas de mise sur pied réduite du dispositif, le responsable communication et information du département présidentiel veille, grâce aux informations fournies par la structure de veille
+
+prévue à l'article 5, à l'information adéquate du Conseil d'Etat. Il veille, en accord avec l'autorité politique et en coordination avec la structure de veille, à l'information des autorités
+communales concernées ainsi que, le cas échéant, de l'autorité fédérale, des autorités vaudoises, des autorités françaises, et de la Mission permanente de la Suisse auprès de l'Office
+des Nations Unies et des autres organisations internationales à Genève, chargée de relayer les informations auprès des différents acteurs de la Genève internationale.
 Mise sur pied totale
 
-2 En cas de mise sur pied totale du dispositif, le chancelier d'Etat (ou son remplaçant) veille, grâce aux informations fournies par la cellule presse/information, à l'information adéquate
-du Conseil d'Etat. Celui-ci désigne les conseillers d'Etat représentant l'autorité politique et définit leur mandat. A défaut, les membres disponibles de la délégation prévue à l'article 2,
-alinéa 1, lettre a, se réunissent et exercent les attributions que le présent règlement confère à l'autorité politique. La chancellerie d’Etat veille, en accord avec l'autorité politique et en
-coordination avec l'état-major des opérations, à l'information des autorités communales concernées ainsi que, le cas échéant, de l'autorité fédérale, des autorités vaudoises, des
-autorités françaises, des milieux diplomatiques ou des organisations internationales.
+2 En cas de mise sur pied totale du dispositif, le responsable communication et information du département présidentiel veille à l'information adéquate du Conseil d'Etat. Celui-ci
+désigne les conseillers d'Etat représentant l'autorité politique et définit leur mandat. A défaut, les membres disponibles de la délégation prévue à l'article 2, alinéa 1, lettre a, se
+réunissent et exercent les attributions que le présent règlement confère à l'autorité politique. Le responsable communication et information du département présidentiel veille, en accord
+avec l'autorité politique et en coordination avec l'état-major des opérations, à l'information des autorités communales concernées ainsi que, le cas échéant, de l'autorité fédérale, des
+autorités vaudoises, des autorités françaises, et de la Mission permanente de la Suisse auprès de l'Office des Nations Unies et des autres organisations internationales à Genève,
+chargée de relayer les informations auprès des différents acteurs de la Genève internationale.
 Art. 10 Attributions
 1 Informée en permanence par l'état-major des opérations du déroulement de l'intervention, l'autorité politique valide l'orientation générale des opérations et prend les décisions qui ne
 sont pas du ressort de l'état-major des opérations ou du poste de commandement de l'intervention. Elle se détermine en particulier avant toute demande d'engagement subsidiaire de
@@ -187,14 +189,13 @@ lutter et se protéger contre une contamination radiologique-biologique-chimique
 Art. 19 Cellule transports
 1 La cellule transports est chargée d'analyser la situation du point de vue des transports et de mettre les moyens à disposition.
 2 Le responsable de cette cellule est le directeur général de l'entreprise des Transports publics genevois ou son remplaçant.
-Art. 20 Cellule accueil
 
+Art. 20 Cellule accueil
 1 La cellule accueil est chargée de recueillir, d'aider et d'informer les proches des victimes tuées ou blessées, des rescapés et des personnes évacuées.
 2 Le responsable de cette cellule est le chef de la police internationale ou son remplaçant. (2)
-Art. 21 Cellule presse/information
-1 La cellule presse/information est chargée de l'information à l'intention du public et des médias, en liaison avec le responsable de l'information de la chancellerie d'Etat, selon les
-directives de l'autorité politique et du chef de l'état-major des opérations.
-2 Le responsable de cette cellule est l'officier de presse de la police ou son remplaçant.
+Art. 21(3) Cellule presse/information
+1 La cellule presse/information est chargée de l'information à l'intention du public et des médias, selon les directives de l'autorité politique.
+2 Le responsable de cette cellule est le chef du service communication et information du département présidentiel ou son remplaçant.
 Art. 22 Cellule réseaux fixes
 1 La cellule réseaux fixes est chargée, lorsque les réseaux d'eau, de gaz, de chauffage à distance ou d'électricité sont menacés ou perturbés :
 a) d'analyser la situation;
@@ -265,15 +266,15 @@ i) s'assurer de l'information du président du Conseil d'Etat, en cas de nécess
 Art. 33 Détachement des personnes
 Les personnes rattachées à l'état-major des opérations et aux cellules qui le composent sont libérées de leurs fonctions usuelles et placées sous la seule autorité du chef de l'état-major
 des opérations pour la durée de leur engagement dans le dispositif.
-Art. 34 Concept de communication
-L'officier de presse de la police, en collaboration avec le responsable de l'information de la chancellerie d'Etat, élabore un concept de communication en cas de mise sur pied du
-dispositif, soumis à la validation périodique de la délégation et qui précise les prérogatives institutionnelles et communicationnelles.
+Art. 34(3) Concept de communication
+Le responsable communication et information du département présidentiel élabore un concept de communication en cas de mise sur pied du dispositif, soumis à la validation périodique
+de la délégation et qui précise les prérogatives institutionnelles et communicationnelles.
 Art. 35 Dispositions financières
 1 En cas de mise sur pied du dispositif, l'équipement ordinaire et les dépenses de fonctionnement de chacun des corps d'intervention restent à leur charge.
 2 L'organisation et le fonctionnement des cellules, y compris le service de piquet et remplacement des personnes qui y sont rattachées, sont à la charge du service ou de
 l'établissement public autonome dont sont issus les responsables de cellules.
-3 Toutes les autres dépenses de fonctionnement et d'investissement spécifiquement nécessaires à la mise sur pied du dispositif, tels que mandats, formation et participation à des
 
+3 Toutes les autres dépenses de fonctionnement et d'investissement spécifiquement nécessaires à la mise sur pied du dispositif, tels que mandats, formation et participation à des
 exercices de personnes non rattachées à des corps d'intervention, équipements particuliers, font l'objet de natures budgétaires spécifiques, gérées par la police, qui sont inscrites sous
 le département de la sécurité et de l’économie(1). Le cas échéant, des virements internes en provenance de ces natures équilibrent les dépenses de fonctionnement ou
 d'investissement relevant du présent alinéa qui sont inscrites sous les autres centres de responsabilité de l'administration cantonale.
@@ -307,10 +308,13 @@ Entrée en vigueur
 15.05.2014
 
 15.06.2016
+02.11.2016
 
 01.07.2016
+09.11.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (2/1a 1°, 2/1a 2°, 2/1a 3°, 35/3)
 2. n.t. : 20/2, 25/2
+3. n.t. : 2/1a, 9, 21, 34
