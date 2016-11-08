@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2016-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160525-de-pdf-a.pdf"
+version: "2016-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20161109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20161109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015
 Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015
 In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 25. Mai 2016)
+(Stand am 9. November 2016)
 
 Präambel
 Die Vertragsstaaten dieses Vertrags,
@@ -767,10 +767,11 @@ Geschehen zu New York am 2. April 2013.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 25. Mai 201615
+Geltungsbereich am 9. November 201615
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
@@ -782,6 +783,7 @@ Bahamas
 Barbados
 Belgien*
 Belize
+Benin
 Bosnien und Herzegowina
 Bulgarien
 Burkina Faso
@@ -799,6 +801,7 @@ Georgien
 Ghana
 Grenada
 Griechenland
+Guatemala
 Guinea
 Guyana
 Irland
@@ -806,13 +809,11 @@ Island
 Italien
 Jamaika
 Japan
+Kap Verde
 Kroatien
 Lesotho
 Lettland
 Liberia
-Liechtenstein*
-Litauen
-Luxemburg
 
 19. März
 2014
@@ -828,6 +829,7 @@ Luxemburg
 2014
 19. März
 2015
+7. November 2016
 25. September 2014
 2. April
 2014
@@ -859,6 +861,8 @@ Luxemburg
 2013
 29. Februar
 2016
+12. Juli
+2016
 21. Oktober
 2014
 4. Juli
@@ -873,6 +877,7 @@ Luxemburg
 2014
 9. Mai
 2014
+23. September 2016
 2. April
 2014
 25. Januar
@@ -881,10 +886,6 @@ Luxemburg
 2014
 21. April
 2015
-16. Dezember 2014
-18. Dezember 2014
-3. Juni
-2014
 
 24. Dezember 2014
 24. Dezember 2014
@@ -896,6 +897,8 @@ Luxemburg
 24. Dezember 2014
 17. Juni
 2015
+5. Februar
+2017
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -919,6 +922,8 @@ Luxemburg
 24. Dezember 2014
 29. Mai
 2016
+10. Oktober
+2016
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -926,21 +931,21 @@ Luxemburg
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+22. Dezember 2016
 24. Dezember 2014
 24. April
 2016
 24. Dezember 2014
 20. Juli
 2015
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
 
 15
 
 16
 
-AS 2015 595 1291 2733, 2016 423 und 1747. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2015 595 1291 2733, 2016 423 1747 und 4189.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.518.61
 
@@ -949,9 +954,14 @@ Vertrag über den Waffenhandel
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
+Liechtenstein*
+Litauen
+Luxemburg
+Madagaskar
 Mali
 Malta
 Mauretanien
@@ -959,6 +969,7 @@ Mauritius
 Mazedonien
 Mexiko
 Moldau
+Monaco
 Montenegro
 Neuseeland* b
 Niederlande
@@ -992,13 +1003,12 @@ St. Vincent und die Grenadinen
 Südafrika
 Togo
 Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tuvalu
-Ungarn
-Uruguay
-Vereinigtes Königreich
 
+16. Dezember 2014
+18. Dezember 2014
+3. Juni
+2014
+22. September 2016
 3. Dezember 2013
 2. April
 2014
@@ -1009,11 +1019,17 @@ Vereinigtes Königreich
 2014
 25. September 2013
 28. September 2015
+30. Juni
+2016 B
 18. August
 2014
 2. September 2014
 18. Dezember 2014
 
+24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+21. Dezember 2016
 24. Dezember 2014
 24. Dezember 2014
 22. Dezember 2015
@@ -1022,6 +1038,7 @@ Vereinigtes Königreich
 24. Dezember 2014
 24. Dezember 2014
 27. Dezember 2015
+28. September 2016
 24. Dezember 2014
 24. Dezember 2014
 14. Dezember 2014
@@ -1074,15 +1091,6 @@ Vereinigtes Königreich
 8. Oktober
 2015
 25. September 2013
-25. März
-2015
-25. September 2014
-4. September 2015
-2. April
-2014
-25. September 2014
-2. April
-2014
 
 24. Dezember 2014
 22. Oktober
@@ -1121,13 +1129,6 @@ Vereinigtes Königreich
 6. Januar
 2016
 24. Dezember 2014
-23. Juni
-2015
-24. Dezember 2014
-3. Dezember 2015
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
 17
 
 0.518.61
@@ -1137,22 +1138,43 @@ Schutz der Kriegsopfer
 Vertragsstaaten
 
 Ratifikation
-
-Zentralafrikanische Republik
-Zypern
-
-7. Oktober
-10. Mai
+Beitritt (B)
 
 Inkrafttreten
 
+Tschad
+Tschechische Republik
+Tuvalu
+Ungarn
+Uruguay
+Vereinigtes Königreich
+Zentralafrikanische Republik
+Zypern
+
+25. März
+2015
+25. September 2014
+4. September 2015
+2. April
+2014
+25. September 2014
+2. April
+2014
+7. Oktober
 2015 B
+10. Mai
 2016
 
+23. Juni
+2015
+24. Dezember 2014
+3. Dezember 2015
+24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
 5. Januar
-18. August
-
 2016
+18. August
 2016
 
 * Vorbehalte und Erklärungen.
@@ -1179,24 +1201,17 @@ Verletzungen der Genfer Abkommen von 1949, Angriffen auf zivile Objekte oder
 Zivilpersonen, die als solche geschützt werden, oder anderen Kriegsverbrechen im
 Sinne völkerrechtlicher Übereinkünfte, deren Vertragspartei er ist» in Artikel 6
 Absatz 3 Handlungen mit ein, die im Rahmen internationaler oder nicht internationaler bewaffneter Konflikte begangen werden. Die Formulierung umfasst insbesondere schwere Verstösse gegen den gemeinsamen Artikel 3 der Genfer Abkommen
-von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbrechen, wie sie im IV. Haager Abkommen von 190716 sowie in dessen beigefügten
-Ordnung, in den Zusatzprotokollen von 197717 zu den Genfer Abkommen und im
-Römer Statut des Internationalen Strafgerichtshofs von 199818 beschrieben sind.
-
-16
-17
-18
+von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbre-
 
 18
-
-SR 0.515.112
-SR 0.518.521; 0.518.522; 0.518.523
-SR 0.312.1
 
 Vertrag über den Waffenhandel
 
 0.518.61
 
+chen, wie sie im IV. Haager Abkommen von 190716 sowie in dessen beigefügten
+Ordnung, in den Zusatzprotokollen von 197717 zu den Genfer Abkommen und im
+Römer Statut des Internationalen Strafgerichtshofs von 199818 beschrieben sind.
 Erklärung zu Art. 6 Abs. 3
 Gemäss der Auslegung der Schweiz bedeutet der Begriff «Kenntnis» in Artikel 6
 Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung
@@ -1217,8 +1232,14 @@ herangezogen werden kann, um bestehende oder zukünftige Übereinkünfte über
 Verteidigungszusammenarbeit zwischen Vertragsstaaten für ungültig zu erklären.
 Folglich bleibt dieser Vertrag ungeachtet der Verpflichtungen aus einer Übereinkunft über Verteidigungszusammenarbeit im Einklang mit dem Wiener Übereinkommen von 196919 über das Recht der Verträge für alle Vertragsstaaten anwendbar.
 
+16
+17
+18
 19
 
+SR 0.515.112
+SR 0.518.521; 0.518.522; 0.518.523
+SR 0.312.1
 SR 0.111
 
 19
