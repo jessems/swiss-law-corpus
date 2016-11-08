@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2016-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160525-it-pdf-a.pdf"
+version: "2016-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20161109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20161109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire 
 30 gennaio 2015
 Entrato in vigore per la Svizzera il 30 aprile 2015
 
-(Stato 25 maggio 2016)
+(Stato 9 novembre 2016)
 
 Preambolo
 Gli Stati Parte al presente Trattato,
@@ -724,11 +724,11 @@ Fatto a New York, il 2 aprile 2013.
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 25 maggio 20167
+Campo d’applicazione il 9 novembre 20167
 Stati partecipanti
 
 Ratifica
-Adesione
+Adesione (A)
 
 Albania
 Antigua e Barbuda
@@ -739,9 +739,11 @@ Bahamas
 Barbados
 Belgio*
 Belize
+Benin
 Bosnia ed Erzegovina
 Bulgaria
 Burkina Faso
+Capo Verde
 Ceca, Repubblica
 Centrafricana, Repubblica
 Ciad
@@ -763,13 +765,11 @@ Giamaica
 Giappone
 Grecia
 Grenada
+Guatemala
 Guinea
 Guyana
 Irlanda
 Islanda
-Italia
-Lesotho
-Lettonia
 
 19 marzo
 12 agosto
@@ -780,9 +780,11 @@ Lettonia
 20 maggio
 3 giugno
 19 marzo
+7 novembre
 25 settembre
 2 aprile
 3 giugno
+23 settembre
 25 settembre
 7 ottobre
 25 marzo
@@ -804,13 +806,11 @@ Lettonia
 9 maggio
 29 febbraio
 21 ottobre
+12 luglio
 21 ottobre
 4 luglio
 2 aprile
 2 luglio
-2 aprile
-25 gennaio
-2 aprile
 
 7
 
@@ -827,9 +827,11 @@ Entrata in vigore
 2015
 2014
 2015
+2016
 2014
 2014
 2014
+2016
 2014
 2015 A
 2015
@@ -851,13 +853,11 @@ Entrata in vigore
 2014
 2016
 2013
-2014
-2013
-2014
-2013
-2014
 2016
 2014
+2013
+2014
+2013
 
 24 dicembre
 24 dicembre
@@ -868,9 +868,11 @@ Entrata in vigore
 18 agosto
 24 dicembre
 17 giugno
+5 febbraio
 24 dicembre
 24 dicembre
 24 dicembre
+22 dicembre
 24 dicembre
 5 gennaio
 23 giugno
@@ -892,15 +894,13 @@ Entrata in vigore
 24 dicembre
 29 maggio
 24 dicembre
+10 ottobre
 24 dicembre
 24 dicembre
 24 dicembre
-24 dicembre
-24 dicembre
-24 aprile
 24 dicembre
 
-RU 2015 595 1291 2733, 2016 423 e 1747.
+RU 2015 595 1291 2733, 2016 423 1747 e 4189.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -913,9 +913,11 @@ DFAE (www.dfae.admin.ch/trattati).
 2015
 2014
 2015
+2017
 2014
 2014
 2014
+2016
 2014
 2016
 2015
@@ -937,12 +939,10 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2016
 2014
-2014
-2014
-2014
-2014
-2014
 2016
+2014
+2014
+2014
 2014
 
 0.518.61
@@ -952,21 +952,26 @@ Commercio delle armi. Tratt.
 Stati partecipanti
 
 Ratifica
-Adesione
+Adesione (A)
 
 Entrata in vigore
 
+Italia
+Lesotho
+Lettonia
 Liberia
 Liechtenstein*
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Mali
 Malta
 Mauritania
 Maurizio
 Messico
 Moldova
+Monaco
 Montenegro
 Niger
 Nigeria
@@ -996,22 +1001,23 @@ Slovenia
 Spagna
 Sudafrica
 Svezia
-Svizzera*
-Togo
-Trinidad e Tobago
-Tuvalu
 
+2 aprile
+25 gennaio
+2 aprile
 21 aprile
 16 dicembre
 18 dicembre
 3 giugno
 6 marzo
+22 settembre
 3 dicembre
 2 aprile
 23 settembre
 23 luglio
 25 settembre
 28 settembre
+30 giugno
 18 agosto
 24 luglio
 12 agosto
@@ -1019,17 +1025,22 @@ Tuvalu
 2 settembre
 18 dicembre
 
+2014
+2016
+2014
 2015
 2014
 2014
 2014
 2014
+2016
 2013
 2014
 2015
 2015
 2013
 2015
+2016 A
 2014
 2015
 2013
@@ -1037,17 +1048,22 @@ Tuvalu
 2014
 2014
 
+24 dicembre
+24 aprile
+24 dicembre
 20 luglio
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
+21 dicembre
 24 dicembre
 24 dicembre
 22 dicembre
 21 ottobre
 24 dicembre
 27 dicembre
+28 settembre
 24 dicembre
 22 ottobre
 24 dicembre
@@ -1055,17 +1071,22 @@ Tuvalu
 24 dicembre
 14 dicembre
 
-2015
 2014
-2014
-2014
-2014
-2014
+2016
 2014
 2015
+2014
+2014
+2014
+2014
+2016
+2014
+2014
+2015
 2015
 2014
 2015
+2016
 2014
 2015
 2014
@@ -1095,10 +1116,6 @@ Tuvalu
 2 aprile
 22 dicembre
 16 giugno
-30 gennaio
-8 ottobre
-25 settembre
-4 settembre
 
 2014
 2014
@@ -1122,10 +1139,6 @@ Tuvalu
 2014
 2014
 2014
-2015
-2015
-2013
-2015
 
 24 dicembre
 24 dicembre
@@ -1149,10 +1162,6 @@ Tuvalu
 24 dicembre
 24 dicembre
 24 dicembre
-30 aprile
-6 gennaio
-24 dicembre
-3 dicembre
 
 2014
 2014
@@ -1176,11 +1185,6 @@ Tuvalu
 2014
 2014
 2014
-2015
-2016
-2014
-2015
-
 15
 
 0.518.61
@@ -1190,12 +1194,20 @@ Protezione delle vittime della guerra
 Stati partecipanti
 
 Ratifica
-Adesione
+Adesione (A)
 
+Svizzera*
+Togo
+Trinidad e Tobago
+Tuvalu
 Ungheria
 Uruguay
 Zambia
 
+30 gennaio
+8 ottobre
+25 settembre
+4 settembre
 2 aprile
 25 settembre
 20 maggio
@@ -1207,14 +1219,26 @@ b
 
 Entrata in vigore
 
+2015
+2015
+2013
+2015
 2014
 2014
 2016
 
+30 aprile
+6 gennaio
+24 dicembre
+3 dicembre
 24 dicembre
 24 dicembre
 18 agosto
 
+2015
+2016
+2014
+2015
 2014
 2014
 2016
@@ -1246,21 +1270,15 @@ La Svizzera ritiene che la frase «gravi violazioni delle Convenzioni di Ginevra
 di guerra definiti come tali dagli accordi internazionali di cui lo Stato è parte»
 dell’articolo 6 paragrafo 3 si riferisce ad atti commessi sia in conflitti armati internazionali che in conflitti armati non internazionali, e include in particolare le violazioni
 gravi di cui all’articolo 3 comune alle Convenzioni di Ginevra del 1949 e i crimini di
-guerra descritti come tali da altri accordi di cui gli Stati sono parte: la Convenzione
-IV dell’Aja del 19078 e il relativo regolamento, i protocolli aggiuntivi del 19779 alle
-
-8
-9
 
 16
-
-RS 0.515.112
-RS 0.518.521; 0.518.522; 0.518.523
 
 Commercio delle armi. Tratt.
 
 0.518.61
 
+guerra descritti come tali da altri accordi di cui gli Stati sono parte: la Convenzione
+IV dell’Aja del 19078 e il relativo regolamento, i protocolli aggiuntivi del 19779 alle
 Convenzioni di Ginevra e lo Statuto di Roma della Corte penale internazionale del
 199810.
 Dichiarazione ad art. 6 par. 3
@@ -1283,9 +1301,13 @@ ogni Stato Parte indipendentemente dagli obblighi derivanti da un eventuale acco
 di cooperazione in materia di difesa, conformemente alla Convenzione di Vienna del
 196911 sul diritto dei trattati.
 
+8
+9
 10
 11
 
+RS 0.515.112
+RS 0.518.521; 0.518.522; 0.518.523
 RS 0.312.1
 RS 0.111
 
