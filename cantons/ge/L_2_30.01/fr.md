@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2015-07-29"
-source: "https://www.lexfind.ch/tolv/178038/fr"
+version: "2016-11-09"
+source: "https://www.lexfind.ch/tolv/178039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -505,12 +505,12 @@ l’application de la loi sur les constructions et les installations diverses, d
 séparée.
 
 Section 2(10) Autorisations énergétiques
-Art. 13D(10) Principe
-1 Les dispositions des articles 1 à 9 de la loi sur les constructions et les installations diverses, du 14 avril 1988, et 7 à 19 du règlement d’application de la loi sur les constructions et les
-installations diverses, du 27 février 1978, s’appliquent par analogie aux autorisations délivrées par le département en application de la loi.
-2 Toute demande d’autorisation énergétique doit être effectuée sur formule officielle. Elle est adressée au département chargé de l’application de la loi sur les constructions et les
-installations diverses, du 14 avril 1988, qui veille à la coordination des procédures avec le département chargé de l’application de la loi sur l’énergie, du 18 septembre 1986, auquel la
-demande est transmise pour enregistrement, instruction et décision.
+Art. 13D(30) Principe
+1 Toute demande d’autorisation énergétique doit être effectuée sur formule officielle. Elle est adressée au département chargé de l’application de la loi sur les constructions et les
+installations diverses, du 14 avril 1988, qui veille à la coordination des procédures avec l’office cantonal, auquel la demande est transmise pour enregistrement et instruction.
+2 Lorsque l'autorisation énergétique est liée à une demande d'autorisation de construire, un préavis liant est établi par l’office cantonal à l'intention du département chargé de
+l'application de la loi sur les constructions et les installations diverses, du 14 avril 1988. Lorsque tel n'est pas le cas, le département notifie l'autorisation ou son refus par la voie d'une
+décision administrative.
 Art. 13E (19) Installations fixes de chauffage électrique à résistance
 1 Lorsqu'il est saisi d'une demande d'autorisation exceptionnelle de raccordement au réseau public d'une installation fixe de chauffage électrique à résistance, le département peut
 requérir le préavis des Services industriels de Genève au sujet des limites et contraintes du réseau, des possibilités de recourir à un autre agent énergétique ainsi que de la conformité
@@ -865,14 +865,13 @@ considérés d’intérêt général les écoles, les garderies d’enfants, les
 3 Le département peut renoncer à percevoir un émolument pour le traitement de dossiers visant l’utilisation rationnelle de l’énergie et le développement des énergies renouvelables
 dans des projets recevant une aide financière de l’Etat en application d’une disposition de la loi sur l’énergie ou d’une disposition assimilée.
 Art. 29A(10) Base du tarif
-1 En principe, l’émolument est proportionnel à la surface de référence énergétique de la construction ou à une puissance représentative de la requête selon le tarif prévu à l’article 29B
-du présent règlement. L’émolument de base est calculé soit par unité de surface de 10 m2 , soit par unité de puissance de 1 kW; l’unité est indivisible.
-2 Pour les projets de peu d’importance ou lorsque l’unité prévue à l’alinéa 1 ne peut être déterminée, l’émolument est fixe.
-3 Un émolument forfaitaire de 200 F est perçu lorsqu’un dossier est mal présenté ou manifestement incomplet et que, pour ce motif, il doit être renvoyé au requérant.
-4 Le département peut facturer les prestations qu’il effectue telles les expertises. Dans tous les cas, les frais liés à la production de pièces, documents ou rapports exigés par les lois
+1 En principe, l'émolument est proportionnel à la surface de référence énergétique de la construction ou à une puissance représentative de la requête selon le tarif prévu à l'article 29B
+du présent règlement.(30)
+2 Pour les prestations de peu d'importance ou lorsque l'unité prévue à l'article 29B ne peut être déterminée, l'émolument est fixe. (30)
+3 Le département peut facturer les prestations qu’il effectue telles les expertises. Dans tous les cas, les frais liés à la production de pièces, documents ou rapports exigés par les lois
 ou les règlements sont à la charge du requérant. En cas d’enquête publique, les frais de publication sont facturés directement au requérant par l’administration de la Feuille d’avis
-officielle.
-5 Pour tout autre cas, les dispositions du règlement sur les émoluments de l’administration cantonale sont applicables.
+officielle.(30)
+4 Pour tout autre cas, les dispositions du règlement sur les émoluments de l’administration cantonale sont applicables. (30)
 Art. 29B(10) Tarif
 Le tarif des émoluments est le suivant :
 1. Autorisations, dérogations et préavis
@@ -880,8 +879,7 @@ a) Chauffage électrique
 
 100 F / kW puissance permanente maximale de chauffage
 
-b) Installation de production d’électricité à partir d’énergie
-fossile
+b) Installation de production d’électricité à partir d’énergie fossile
 
 10 F/ kVA
 
@@ -898,18 +896,31 @@ e) Concept énergétique, y compris contrôle après réalisation
 0,20 F / m² de surface de référence énergétique
 
 2. Autres prestations
-a) Prêt de matériel, pénalités
-de retard et en cas de perte
-ou de dégâts
+a) Prêt de matériel, pénalités de retard et en cas de perte ou de
+dégâts
 
 Prêt : calculé sur la base de la valeur et de l’entretien du matériel et d’un amortissement sur 5 ans
-
 Pénalité de retard : 50% en sus du montant prévu pour le prêt à chaque échéance dépassée
-Dégât, perte ou destruction : remise en état du matériel à concurrence de sa valeur résiduelle (amortissement sur 5
-ans)
+Dégât, perte ou destruction : remise en état du matériel à concurrence de sa valeur résiduelle (amortissement
+sur 5 ans)
+
 b) Expertise et autres prestations équivalentes
 
 100 F / heure(25)
+
+c) Prestations de peu d’importance
+
+Renvoi d'un dossier incomplet ou manifestement mal présenté
+
+100 F
+
+Octroi d'une prolongation de délai
+
+100 F
+
+Notification d'une décision d'exécution
+
+100 F (30)
 
 Art. 30(29) Disposition transitoire
 Modifications du 22 juillet 2015
@@ -920,7 +931,7 @@ limiter leurs émissions de gaz à effet de serre au sens de la loi fédérale s
 
 ANNEXE(19)
 I. Isolation
-Isolation des chauffe-eau
+1. Isolation des chauffe-eau
 L'épaisseur minimale de l'isolation thermique des chauffe-eau et des accumulateurs d'eau chaude sanitaire ou de chaleur, au sens de l'article 12E, alinéa 2, est la suivante :
 Capacité
 en litres
@@ -946,6 +957,7 @@ Jusqu'à 400
 160 mm
 
 120 mm
+
 λ : conductivité thermique du matériau isolant en W/mK
 
 2. Isolation des canaux d'aération, des tuyaux ainsi que des appareils de ventilation et de climatisation
@@ -963,12 +975,10 @@ Epaisseur d'isolation en mm pour λ tel que
 
 3. Isolation thermique des conduites
 Les épaisseurs minimales de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire, au sens de l'article 12E, alinéa 4, sont les suivantes :
-
 Diamètre
+nominal [DN]
 
 Pouces
-
-nominal [DN]
 
 si
 
@@ -978,25 +988,33 @@ si
 
 10 - 15
 
-3/8" - 1/2" 40 mm
+3/8" - 1/2"
+
+40 mm
 
 30 mm
 
 20 - 32
 
-3/4" - 11/4" 50 mm
+3/4" - 11/4"
+
+50 mm
 
 40 mm
 
 40 - 50
 
-11/2" - 2" 60 mm
+11/2" - 2"
+
+60 mm
 
 50 mm
 
 65 - 80
 
-21/2" - 3" 80 mm
+21/2" - 3"
+
+80 mm
 
 60 mm
 
@@ -1154,6 +1172,9 @@ a. : 29B/2° (d. : 29B/3° >> 29B/2°)
 28. n.t. : rectification selon 7C/1, B 2 05 (13L/2, 13L/4)
 29. n. : 30;
 n.t. : 12O/3, 12O/9b, 12O/12a, 12O/15
+30. n. : 29B/2°c;
+n.t. : 13D, 29A/1, 29A/2;
+a. : 29A/3 (d. : 29A/4-5 >> 29A/3-4)
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1186,3 +1207,4 @@ n.t. : 12O/3, 12O/9b, 12O/12a, 12O/15
 04.12.2013 01.06.2014
 15.05.2014 15.05.2014
 22.07.2015 29.07.2015
+02.11.2016 09.11.2016
