@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2016-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20160225/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20160225-de-pdf-a.pdf"
+version: "2016-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20161110/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20161110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 25. Februar 2016)
+(Stand am 10. November 2016)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -1745,8 +1745,9 @@ Internationale Zivilluftfahrt. Übereink.
 
 0.748.0
 
-Anhänge
-1. Nachfolgend aufgeführte Anhänge zum Abkommen über die internationale Zivilluftfahrt sind in Kraft:
+Anhänge17
+1. Nachfolgend aufgeführte Anhänge zum Abkommen über die internationale
+Zivilluftfahrt sind in Kraft:
 Anhang 1
 
 Lizenzierung von Luftfahrtpersonal
@@ -1758,19 +1759,19 @@ Anhang 2
 Verkehrsregeln
 
 Zehnte Auflage, Juli 2005; anwendbar seit 24. November 2005
-Letzte Änderung: Nr. 44, 13. November 2014
+Letzte Änderung: Nr. 45, 10. November 2016
 Anhang 3
 
 Meteorologische Dienste
 
-Achtzehnte Auflage, Juli 2013; anwendbar seit 14. November 2013
-Letzte Änderung: Nr. 76, 14. November 2013
+Neunzehnte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
 Anhang 4
 
 Luftfahrtkarten
 
 Elfte Auflage, Juli 2009; anwendbar seit 19. November 2009
-Letzte Änderung: Nr. 58, 13. November 2014
+Letzte Änderung: Nr. 59, 10. November 2016
 Anhang 5
 
 Masseinheiten zur Verwendung in der Luft- und Bodenoperationen
@@ -1782,21 +1783,31 @@ Anhang 6
 Betrieb von Luftfahrzeugen
 
 Teil 1: Internationaler kommerzieller Lufttransport – Flugzeug
-Neunte Auflage, Juli 2010; anwendbar seit 18. November 2010
-Letzte Änderung: Nr. 38, 13. November 2014
+Zehnte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
 Teil 2: Internationale allgemeine Luftfahrt – Flugzeug
-Achte Auflage, Juli 2014; anwendbar seit 13. November 2014
-Letzte Änderung: Nr. 33, 13. November 2014
-Teil 3: Internationale Flüge von Helikoptern
-Siebte Auflage, Juli 2010; anwendbar seit 18. November 2010
-Letzte Änderung: Nr 19, 13. November 2014
+Neunte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
+
+17
+
+Die Anhänge sind in der AS nicht veröffentlicht (siehe AS 1999 2691 2692, 2002 2604
+2726, 2006 87, 2008 2941, 2011 3617, 2016 1325 3807 4791). Die Texte dieser Anhänge
+und der Änd. werden auf der Webseite des BAZL, www.bazl.admin.ch, in französischer
+oder englischer Sprache publiziert oder können bei der ICAO (Organisation de l’aviation
+civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard,
+Montréal, Québec, Canada H3C 5H7, www.icao.int) kostenpflichtig bezogen werden.
 
 31
 
 0.748.0
-Anhang 7
 
 Luftfahrt
+
+Teil 3: Internationale Flüge von Helikoptern
+Achte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
+Anhang 7
 
 Nationalitäts- und Registrierungskennzeichen von Luftfahrzeugen
 
@@ -1806,8 +1817,8 @@ Anhang 8
 
 Lufttüchtigkeit von Luftfahrzeugen
 
-Elfte Auflage, Juli 2010 ; anwendbar seit 18. November 2010
-Letzte Änderung: Nr. 104, 14. November 2013
+Elfte Auflage, Juli 2010; anwendbar seit 18. November 2010
+Letzte Änderung: Nr. 105-A, 10. November 2016
 Anhang 9
 
 Erleichterungen der Luftfahrt (Facilitation)
@@ -1820,34 +1831,34 @@ Flugfunk
 
 Volume I: Radionavigationshilfen
 Sechste Auflage, Juli 2006; anwendbar seit 23. November 2006
-Letzte Änderung: Nr. 89, 13. November 2014
+Letzte Änderung: Nr. 90, 10. November 2016
 Volume II: Kommunikationsverfahren, inkl. jener mit Eigenschaften der Flugsicherungsverfahren
-Sechste Auflage, Juli 2001; anwendbar seit 1. November 2001
-Letzte Änderung: Nr. 89, 13. November 2014
+Siebte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
 Volume III: Kommunikationssysteme (Teil 1 – Kommunikationssysteme digitaler
 Daten; Teil 2 – Sprachgestützte Kommunikationssysteme)
 Zweite Auflage, Juli 2007; anwendbar seit 22. November 2007
-Letzte Änderung: Nr. 88-A, 13. November 2013
+Letzte Änderung: Nr. 90, 10. November 2016
 Volume IV: Überwachungs- und Antikollisionssysteme
 Fünfte Auflage, Juli 2014; anwendbar seit 13. November 2014
 Letzte Änderung: Nr. 89, 13. November 2014
 Volume V: Anwendungsspektrum aeronautischer Frequenzen
 Dritte Auflage, Juli 2013; anwendbar seit 14. November 2013
 Letzte Änderung: Nr. 88-A, 13. November 2014
-Anhang 11
-
-Luftverkehrsdienste (ATC, Luftraumüberwachung)
-
-Dreizehnte Auflage, Juli 2001; anwendbar seit 1. November 2001
-Letzte Änderung: Nr. 49, 14. November 2013
 
 32
 
 Internationale Zivilluftfahrt. Übereink.
 
-Anhang 12
+Anhang 11
 
 0.748.0
+
+Luftverkehrsdienste (ATC, Luftraumüberwachung)
+
+Vierzehnte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
+Anhang 12
 
 Suche und Rettung (SAR)
 
@@ -1857,24 +1868,24 @@ Anhang 13
 
 Flugunfalluntersuchung
 
-Zehnte Auflage, Juli 2010; anwendbar seit 18. November 2010
-Letzte Änderung: Nr. 14, 14. November 2013
+Elfte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
 Anhang 14
 
 Flugplätze
 
 Volume I: Konzeption und technischer Betrieb von Flugplätzen
-Sechste Auflage, Juli 2013; anwendbar seit 14. November 2013
-Letzte Änderung: Nr. 11-B, 13. November 2014
+Siebte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
 Volume II: Helikopterlandeplätze
 Vierte Auflage, Juli 2013; anwendbar seit 14. November 2013
-Letzte Änderung: Nr. 6, 13. November 2014
+Letzte Änderung: Nr. 7, 10. November 2016
 Anhang 15
 
 Flugverkehrsinformationsdienste
 
-Vierzehnte Auflage, Juli 2013; anwendbar seit 14. November 2013
-Letzte Änderung: Nr. 38, 13. November 2014
+Fünfzehnte Auflage, Juli 2016; anwendbar seit 10. November 2016
+Letzte Änderung: –
 Anhang 16
 
 Umweltschutz
@@ -1891,19 +1902,19 @@ Luftsicherheit
 
 Neunte Auflage, März 2011; anwendbar seit 1. Juli 2011
 Letzte Änderung: Nr. 14, 14. November 2014
+
+33
+
+0.748.0
 Anhang 18
+
+Luftfahrt
 
 Lufttransport gefährlicher Güter
 
 Vierte Auflage, Juli 2011; anwendbar seit 17. November 2011
 Letzte Änderung: Nr. 12, 12. November 2015
-
-33
-
-0.748.0
 Anhang 19
-
-Luftfahrt
 
 Sicherheitsmanagement
 
@@ -1914,17 +1925,9 @@ Bundesrechts veröffentlicht und werden nicht in die Landessprachen übersetzt. 
 Ausnahme bildet das Französische, welches eine offizielle Sprache der Internationalen Zivilluftfahrtorganisation (ICAO) ist.
 3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL)
 publiziert. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation
-(ICAO) kostenpflichtig bezogen werden. 17
-
-17
+(ICAO) kostenpflichtig bezogen werden.
 
 34
-
-Die Anhänge sind in der AS nicht veröffentlicht (siehe AS 1999 2691 2692, 2002 2604
-2726, 2006 87, 2008 2941, 2011 3617, 2016 1325 3807). Die Texte dieser Anhänge und
-der Änd. werden auf der Webseite des BAZL, www.bazl.admin.ch, in französischer oder
-englischer Sprache publiziert oder können bei der ICAO (Organisation de l’aviation civile
-internationale, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int) kostenpflichtig bezogen werden
 
 0.748.0
 
