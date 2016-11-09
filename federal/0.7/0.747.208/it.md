@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accordo europeo del 26 maggio 2000 sul trasporto internazionale di merci pericolose per via navigabile interna (ADN) (con R)"
 short: "ADN"
 lang: "it"
-version: "2016-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20160819/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20160819-it-pdf-a.pdf"
+version: "2016-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20161110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20161110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 1° ottobre 20102
 Ratificato dalla Svizzera con strumento depositato l’8 febbraio 2011
 Entrato in vigore per la Svizzera l’8 marzo 2011
 
-(Stato 19 agosto 2016)
+(Stato 10 novembre 2016)
 
 Le Parti Contraenti,
 desiderando stabilire di comune accordo dei principi e delle regole uniformi allo
@@ -125,14 +125,15 @@ b.
 vietato o consentito solo a determinate condizioni dall’allegato Regolamento;
 
 R modificato in applicazione dell’art. 20 dalle Dec. del Segretario Generale delle Nazioni
-Unite il 2 ott. 2012 (RU 2012 7483) e il 2 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014
-4709). La Svizzera, la Germania e i Paesi Bassi hanno convenuto deroghe applicabili dal
-19 ago. 2016 al 31 dic. 2019 (RU 2016 3097). Il testo di questo R non è pubblicato nella
-RU. Può essere consultato gratuitamente presso l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dai siti Internet www.bav.admin.ch > Diritto > Altre
-basi giuridiche e prescrizioni > Accordi internazionali > Navigazione e www.ccr-zkr.org
-> Documents > Règlements de la CCNR (soltanto in tedesco e francese) o
-www.unece.org > Transport > Dangerous Goods > Legal Instruments and Recommendations (soltanto in francese, inglese e russo). Ne possono essere richieste copie all’UFCL,
-Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
+Unite il 2 ott. 2012 (RU 2012 7483) e il 2 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4709). La Svizzera, la Germania e i Paesi Bassi hanno convenuto deroghe applicabili dal 19 ago. 2016 al 31 dic. 2019 (RU 2016 3097), dal 10 nov. 2016 al
+31 dic. 2017 (RU 2016 5301) et dal 10 nov. 2016 al 31 dic. 2021 (RU 2016 5303). Il testo
+di questo R non è pubblicato nella RU. Può essere consultato gratuitamente presso
+l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dai siti Internet:
+www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Accordi
+internazionali > ADN 2015 (in tedesco e in francese) o www.unece.org > Our work >
+Transport > Dangerous Goods > Legal Instruments and Recommendations (in francese, in
+inglese ed in russo). Ne possono essere richieste copie all’UFCL, Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
 
 Trasporto internazionale di merci pericolose per via navigabile interna.
 Acc. europeo
@@ -235,11 +236,6 @@ trasporto in navi cisterna, a patto che siano rispettate le procedure relative a
 trasporto internazionale di merci pericolose a bordo delle navi che non soddisfano
 alle condizioni fissate nel Regolamento allegato, purché sia rispettata la procedura
 stabilita nel Regolamento allegato:
-
-4
-
-4
-
 a.
 
 l’uso su una nave di materiali, installazioni o equipaggiamenti o l’applicazione su una nave di determinate misure relative alla costruzione o di determinate normative diverse da quelle stabilite dal Regolamento allegato;
@@ -249,26 +245,24 @@ b.
 una nave con innovazioni tecnologiche che deroghino alle disposizioni del
 Regolamento allegato.4
 
-Il testo di questo R non è pubblicato nella RU. Può essere consultato gratuitamente presso
-l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dai siti Internet
-www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Accordi
-internazionali > Navigazione e www.ccr-zkr.org > Documents > Règlements de la CCNR
-(soltanto in tedesco e francese) o www.unece.org > Transport > Dangerous Goods > Legal Instruments and Recommendations (soltanto in francese, inglese e russo). Ne possono
-essere richieste copie all’UFCL, Vendita di pubblicazioni federali, 3003 Berna
-(www.pubblicazionifederali.admin.ch).
-
-Trasporto internazionale di merci pericolose per via navigabile interna.
-Acc. europeo
-
 Art. 8
-
-0.747.208
 
 Disposizioni transitorie
 
 (1) I certificati di approvazione e gli altri documenti stabiliti ai sensi delle disposizioni del Regolamento per il Trasporto di Merci Pericolose sul Reno (ADNR), del
 Regolamento per il Trasporto di Merci Pericolose sul Danubio (ADN-D) o di regolamenti nazionali basati sulle disposizioni europee relative al trasporto di merci
 pericolose per via navigabile interna, come quelle allegate alla Risoluzione n. 223
+4
+
+4
+
+Vedi nota all’art. 2 par. 1.
+
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
+
+0.747.208
+
 del Comitato per il Trasporto Interno della Commissione Economica per l’Europa,
 come emendate, applicabili alla data di attuazione del Regolamento allegato prevista
 dall’Articolo 11, paragrafo 1, restano validi fino alla loro data di scadenza alle stesse
@@ -296,12 +290,6 @@ Applicabilità di altri regolamenti
 Le operazioni di trasporto alle quali si riferisce il presente Accordo devono rimanere
 soggette ai regolamenti locali, regionali o nazionali applicabili in generale al trasporto di merci per via navigabile interna.
 
-5
-
-0.747.208
-
-Navigazione
-
 Capitolo III: Disposizioni finali
 Art. 10
 
@@ -311,6 +299,13 @@ Parti Contraenti
 contiene vie navigabili interne, che non siano quelle che formano una rotta costiera,
 che formino una parte di una rete di comunicazione di vie navigabili interne di
 importanza internazionale come definite nell’Accordo Europeo sulle Vie Navigabili
+
+5
+
+0.747.208
+
+Navigazione
+
 Interne di Importanza Internazionale (AGN)5 possono divenire Parti Contraenti al
 presente Accordo:
 a.
@@ -349,6 +344,14 @@ adesione.
 Il Regolamento allegato diventa applicabile dalla stessa data. Nel caso in cui l’intervallo di tempo citato nel paragrafo 1 relativo all’applicazione del Regolamento
 allegato non sia ancora terminato, la data dell’applicazione sarà quella fissata al
 paragrafo 1.
+Art. 12
+
+Disdetta
+
+(1) Ogni Parte Contraente può disdire il presente Accordo con una comunicazione
+scritta al Segretario Generale delle Nazioni Unite.
+(2) La disdetta ha effetto dodici mesi dopo la data di ricevimento della notifica
+scritta di disdetta da parte del Segretario Generale delle Nazioni Unite.
 
 5
 
@@ -359,17 +362,9 @@ RS 0.747.207
 Trasporto internazionale di merci pericolose per via navigabile interna.
 Acc. europeo
 
-Art. 12
+Art. 13
 
 0.747.208
-
-Disdetta
-
-(1) Ogni Parte Contraente può disdire il presente Accordo con una comunicazione
-scritta al Segretario Generale delle Nazioni Unite.
-(2) La disdetta ha effetto dodici mesi dopo la data di ricevimento della notifica
-scritta di disdetta da parte del Segretario Generale delle Nazioni Unite.
-Art. 13
 
 Cessazione
 
@@ -404,22 +399,22 @@ Accordo o del deposito dei propri strumenti di ratifica, accettazione, approvazi
 presente Accordo non si applica a determinate vie navigabili interne sul proprio territorio, a condizione che le vie navigabili in questione non siano parte
 di una rete di comunicazione di vie navigabili interne di importanza internazionale così come definite dall’AGN. Se questa dichiarazione è resa successivamente al momento in cui lo Stato firma il presente Accordo definitivamente o in cui deposita dei propri strumenti di ratifica, accettazione,
 approvazione o adesione, l’Accordo cessa di produrre i suoi effetti sulle vie
-7
-
-0.747.208
-
-Navigazione
-
 navigabili interne in questione un mese dopo il ricevimento della comunicazione da parte del Segretario Generale.
+
 b.
 
 In tutti i casi, ogni Stato nel cui territorio ci sono vie navigabili interne tra
 quelle contemplate dall’AGN, e che siano, alla data di adozione del presente
 Accordo, regolamentate da un sistema normativo internazionale vincolante
 relativo al trasporto di merci pericolose, può dichiarare che l’attuazione del
-presente Accordo su queste vie navigabili deve essere effettuata in conformità alle procedure previste dallo statuto del detto sistema normativo. Una
-dichiarazione di tale natura dovrà essere resa al momento della firma definitiva dell’Accordo o del deposito dei propri strumenti di ratifica, accettazione, approvazione o adesione.
+presente Accordo su queste vie navigabili deve essere effettuata in confor7
 
+0.747.208
+
+Navigazione
+
+mità alle procedure previste dallo statuto del detto sistema normativo. Una
+dichiarazione di tale natura dovrà essere resa al momento della firma definitiva dell’Accordo o del deposito dei propri strumenti di ratifica, accettazione, approvazione o adesione.
 (4) Ogni Stato che abbia reso una dichiarazione ai sensi dei paragrafi 3a o 3b del
 presente articolo può successivamente dichiarare tramite una comunicazione scritta
 al Segretario Generale delle Nazioni Unite che il presente Accordo si applica a tutte
@@ -451,14 +446,6 @@ deposito dei propri strumenti di ratifica, accettazione, approvazione o adesione
 dichiarare che non si considera vincolato dall’Articolo 15. Le altre Parti Contraenti
 non sono vincolate dall’Articolo 15 nei confronti di ogni Parte Contraente che ha
 espresso una simile riserva.
-
-8
-
-Trasporto internazionale di merci pericolose per via navigabile interna.
-Acc. europeo
-
-0.747.208
-
 (2) Ogni Stato Contraente che ha formulato una riserva come previsto dal paragrafo 1 del presente articolo può in ogni momento ritirare tale riserva dichiarandolo
 per iscritto al Segretario Generale delle Nazioni Unite.
 (3) Non sono consentite riserve diverse da quelle previste nel presente Accordo.
@@ -468,6 +455,13 @@ Comitato d’Amministrazione
 
 (1) Deve essere istituito un Comitato d’Amministrazione per esaminare l’attuazione
 del presente Accordo, per studiare tutti gli ulteriori emendamenti proposti e per
+8
+
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
+
+0.747.208
+
 considerare delle misure per assicurare uniformità di interpretazione e di applicazione del citato Accordo.
 (2) Le Parti Contraenti sono membri del Comitato d’Amministrazione. Il Comitato
 può decidere che gli Stati indicati nell’Articolo 10, paragrafo 1 del presente Accordo
@@ -508,12 +502,6 @@ votanti del Comitato d’Amministrazione.
 
 (8) Il Comitato d’Amministrazione può istituire dei gruppi di lavoro se lo giudica
 necessario per assisterlo nell’esercizio delle sue funzioni.
-9
-
-0.747.208
-
-Navigazione
-
 (9) In assenza di disposizioni pertinenti nel presente Accordo, si applicano le
 Regole di Procedura della Commissione Economica per l’Europa fino a quando il
 Comitato d’Amministrazione non deciderà altrimenti.
@@ -524,6 +512,12 @@ Comitato di Sicurezza
 Deve essere istituito un Comitato di Sicurezza per esaminare tutte le proposte di
 emendamento del Regolamento allegato all’Accordo, in particolare per quanto
 riguarda la sicurezza della navigazione in relazione alle norme di costruzione, gli
+9
+
+0.747.208
+
+Navigazione
+
 equipaggiamenti e l’armamento delle navi. Il Comitato di Sicurezza funziona
 all’interno del quadro delle attività degli organismi della Commissione Economica
 per l’Europa, della Commissione Centrale per la Navigazione sul Reno e della
@@ -559,6 +553,11 @@ campo del trasporto di merci pericolose.
 (2) Ogni emendamento proposto al Regolamento allegato deve per principio essere
 sottoposto al Comitato di Sicurezza, che sottopone le modifiche provvisorie da lui
 approvate al Comitato di Amministrazione.
+(3) A specifica richiesta di una Parte Contraente, o se il Comitato di Amministrazione lo considera opportuno, le modifiche possono essere proposte anche direttamente al Comitato di Amministrazione. Esse sono esaminate nella prima riunione e,
+se giudicate accettabili, riesaminate nella riunione successiva del Comitato contemporaneamente a tutte le altre proposte collegate, a meno che il Comitato non decida
+diversamente.
+(4) Le decisioni sugli emendamenti proposti e sulle bozze di emendamento proposte
+sottoposti al Comitato di Amministrazione ai sensi dei paragrafi 2 e 3 devono essere
 10
 
 Trasporto internazionale di merci pericolose per via navigabile interna.
@@ -566,11 +565,6 @@ Acc. europeo
 
 0.747.208
 
-(3) A specifica richiesta di una Parte Contraente, o se il Comitato di Amministrazione lo considera opportuno, le modifiche possono essere proposte anche direttamente al Comitato di Amministrazione. Esse sono esaminate nella prima riunione e,
-se giudicate accettabili, riesaminate nella riunione successiva del Comitato contemporaneamente a tutte le altre proposte collegate, a meno che il Comitato non decida
-diversamente.
-(4) Le decisioni sugli emendamenti proposti e sulle bozze di emendamento proposte
-sottoposti al Comitato di Amministrazione ai sensi dei paragrafi 2 e 3 devono essere
 prese dalla maggioranza dei membri presenti e votanti. Comunque, una bozza di
 emendamento non è considerata approvata se, immediatamente dopo il voto, cinque
 membri presenti dichiarano la loro opposizione ad essa. Le bozze di emendamento
@@ -609,13 +603,7 @@ Il Segretario Generale delle Nazioni Unite informa tutte le Parti Contraenti e t
 Stati citati nell’Articolo 10, paragrafo 1, del presente Accordo di ogni richiesta,
 comunicazione od opposizione fatta ai sensi degli Articoli 19 e 20 precedenti e della
 data in cui ogni emendamento entra in vigore.
-
-11
-
-0.747.208
 Art. 22
-
-Navigazione
 
 Conferenza di revisione
 
@@ -626,6 +614,13 @@ conferenza di revisione alla quale sono invitate tutte le Parti Contraenti e tut
 Stati citati nell’Articolo 10, paragrafo 1, se, entro un periodo di sei mesi successivo
 dalla data di comunicazione del Segretario Generale, almeno un quarto delle Parti
 Contraenti gli comunica la propria adesione alla richiesta.
+
+11
+
+0.747.208
+
+Navigazione
+
 (2) Nonostante la procedura prevista agli Articoli 19 e 20, il Segretario Esecutivo
 della Commissione Economica per l’Europa convoca inoltre una conferenza di
 revisione alla quale sono invitate tutte le Parti Contraenti e tutti gli Stati citati
@@ -775,11 +770,6 @@ Dichiarazioni
 Svizzera7
 Art. 14 cpv. 3 lett. a
 La Svizzera dichiara che il presente Accordo non si applica:
-
-6
-
-7
-
 a.
 
 al Reno a monte del ponte stradale di Rheinfelden;
@@ -787,6 +777,12 @@ al Reno a monte del ponte stradale di Rheinfelden;
 b.
 
 ai laghi di Costanza, Lemano, Maggiore e di Lugano.
+
+Art. 14 cpv. 3 lett. b
+La Svizzera dichiara che l’applicazione del presente Accordo al Reno a valle del
+ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le proce6
+
+7
 
 RU 2011 1015, 2014 315 e 2016 2775.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
@@ -799,9 +795,7 @@ RU 2011 2015
 
 Navigazione
 
-Art. 14 cpv. 3 lett. b
-La Svizzera dichiara che l’applicazione del presente Accordo al Reno a valle del
-ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le procedure previste dallo statuto della Commissione centrale per la navigazione sul Reno.
+dure previste dallo statuto della Commissione centrale per la navigazione sul Reno.
 Di conseguenza le disposizioni dell’Accordo e dei suoi allegati nonché le relative
 modifiche devono essere attuate conformemente alla Convenzione riveduta per la
 navigazione sul Reno, firmata a Mannheim il 17 ottobre 18688, tra il Granducato di
