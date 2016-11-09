@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Europäisches Übereinkommen vom 26. Mai 2000 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) (mit V)"
 short: "ADN"
 lang: "de"
-version: "2016-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20160819/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20160819-de-pdf-a.pdf"
+version: "2016-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20161110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20161110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Beitrittsurkunde hinterlegt am 8. Februar 2011
 In Kraft getreten für die Schweiz am 8. März 2011
 
-(Stand am 19. August 2016)
+(Stand am 10. November 2016)
 
 Die Vertragsparteien,
 in dem Wunsche, gemeinsam einheitliche Prinzipien und Regeln aufzustellen mit
@@ -117,14 +117,17 @@ b.
 
 «gefährliche Güter» die Stoffe und Gegenstände, deren internationale Beförderung nach der beigefügten Verordnung verboten oder nur unter gewissen Auflagen gestattet ist;
 
-Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Der Text und seine Änd.
-wurden vom Generalsekretär der Vereinten Nationen in Anwendung von Artikel 20 am
-2. Okt. 2012 (AS 2012 7483) und erneut am 2. Okt. 2014 auf den 1. Jan. 2015 in Kraft
-gesetzt (AS 2014 4709). Die Schweiz, Deutschland und die Niederlande haben Abweichungen beschlossen, welche vom 19. August 2016 bis zum 31. Dezember 2019 anwendbar sind (AS 2016 3097).
-Der Text kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter www.bav.admin.ch sowie www.ccr-zkr.org > Dokumente >
-ZKR Verordnungen (in deutscher und französischer Sprache) oder www.unece.org >
-Transport > Dangerous Goods > Legal Instruments and Recommendations (in französischer, englischer und russischer Sprache) abgerufen werden. Separatdrucke sind
-beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
+Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Es wurde zusammen mit
+seinen Änd. wurden vom Generalsekretär der Vereinten Nationen in Anwendung von Artikel 20 am 2. Okt. 2012 (AS 2012 7483) und erneut am 2. Okt. 2014 auf den 1. Jan. 2015
+in Kraft gesetzt (AS 2014 4709). Die Schweiz, Deutschland und die Niederlande haben
+Abweichungen beschlossen, welche vom 19. Aug. 2016 bis zum 31. Dez. 2019
+(AS 2016 3097), vom 10. Nov. 2016 bis zum 31. Dez. 2017 (AS 2016 5301) und vom
+10. Nov. 2016 bis zum 31. Dez. 2021 (AS 2016 5303) anwendbar sind.
+Der Text kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen
+über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen
+(ADN 2015) www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations (in französischer, englischer und russischer Sprache)
+abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
+3003 Bern (www.bundespublikationen.admin.ch) erhältlich.
 
 Internationale Beförderung von gefährlichen Gütern
 auf Binnenwasserstrassen. Europäisches Übereink.
@@ -269,25 +272,24 @@ Recht unterlagen, können zusätzlich zu den allgemeinen Übergangsbestimmungen
 die zusätzlichen Übergangsbestimmungen, die auf besonderen Binnenwasserstrassen
 gelten, in Anspruch genommen werden. Diese Schiffe erhalten ein ADN-Zulassungszeugnis, das auf alle vorgenannten Binnenwasserstrassen oder Teile davon
 beschränkt ist.
-
+(4) Bei Einführung neuer Bestimmungen in die beigefügte Verordnung können die
+Vertragsparteien neue allgemeine Übergangsbestimmungen vorsehen. Diese Übergangsbestimmungen enthalten die Angabe, für welche Schiffe und für welchen
+Zeitraum sie gelten.
 3
 
-Der Text dieser Verordnung wird nicht in der AS veröffentlicht. Er kann beim Bundesamt
-für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter
-www.bav.admin.ch sowie www.ccr-zkr.org > Dokumente > ZKR Verordnungen (in deutscher und französischer Sprache) oder www.unece.org > Transport > Dangerous Goods >
-Legal Instruments and Recommendations (in französischer, englischer und russischer
-Sprache) abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
+Der Text kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen
+über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen
+(ADN 2015) sowie www.unece.org > Transport > Dangerous Goods > Legal Instruments
+and Recommendations (in französischer, englischer und russischer Sprache) abgerufen
+werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern
+(www.bundespublikationen.admin.ch) erhältlich.
 
 5
 
 0.747.208
+Art. 9
 
 Schifffahrt
-
-(4) Bei Einführung neuer Bestimmungen in die beigefügte Verordnung können die
-Vertragsparteien neue allgemeine Übergangsbestimmungen vorsehen. Diese Übergangsbestimmungen enthalten die Angabe, für welche Schiffe und für welchen
-Zeitraum sie gelten.
-Art. 9
 
 Anwendbarkeit anderer Verordnungen
 
@@ -331,6 +333,11 @@ die Zahl der in Artikel 10 Absatz 1 genannten Staaten, die es endgültig unterze
 oder ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden hinterlegt haben, sieben erreicht hat.
 Die beigefügte Verordnung, mit Ausnahme der Bestimmungen über die Zulassung
 der Klassifikationsgesellschaften, kommt jedoch erst zwölf Monate nach Inkrafttreten des Übereinkommens zur Anwendung.
+(2) Für jeden Staat, der dieses Übereinkommen endgültig unterzeichnet oder es
+ratifiziert, annimmt, genehmigt oder ihm beitritt, nachdem sieben der in Artikel 10
+Absatz 1 genannten Staaten es endgültig unterzeichnet oder ihre Ratifikations-,
+Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt haben, tritt dieses Übereinkommen einen Monat nach endgültiger Unterzeichnung oder Hinterlegung der
+Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 
 4
 
@@ -343,11 +350,6 @@ auf Binnenwasserstrassen. Europäisches Übereink.
 
 0.747.208
 
-(2) Für jeden Staat, der dieses Übereinkommen endgültig unterzeichnet oder es
-ratifiziert, annimmt, genehmigt oder ihm beitritt, nachdem sieben der in Artikel 10
-Absatz 1 genannten Staaten es endgültig unterzeichnet oder ihre Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt haben, tritt dieses Übereinkommen einen Monat nach endgültiger Unterzeichnung oder Hinterlegung der
-Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 Die beigefügte Verordnung ist zum gleichen Zeitpunkt anzuwenden. Falls die in
 Absatz 1 genannte Frist für die Anwendung der beigefügten Verordnung noch nicht
 abgelaufen ist, gilt der nach Absatz 1 festgelegte Zeitpunkt ihrer Anwendung.
@@ -381,13 +383,6 @@ Generalsekretär der Vereinten Nationen erklären, dass dieses Übereinkommen f�
 alle oder für einen Teil der Gebiete gelten soll, deren internationale Beziehungen er
 wahrnimmt. Das Übereinkommen wird für das oder die in der Notifikation genannten Gebiete einen Monat nach Eingang dieser Notifikation beim Generalsekretär
 wirksam.
-
-7
-
-0.747.208
-
-Schifffahrt
-
 (2) Jeder Staat, der nach Absatz 1 erklärt hat, dass dieses Übereinkommen auf ein
 Gebiet Anwendung findet, dessen internationale Beziehungen er wahrnimmt, kann
 das Übereinkommen in Bezug auf dieses Gebiet nach Artikel 12 kündigen.
@@ -395,11 +390,16 @@ das Übereinkommen in Bezug auf dieses Gebiet nach Artikel 12 kündigen.
 
 Ausserdem kann jeder Staat bei endgültiger Unterzeichnung dieses Übereinkommens oder bei Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder zu jedem späteren Zeitpunkt durch schriftliche Notifikation an den Generalsekretär der Vereinten Nationen erklären,
 dass dieses Übereinkommen für bestimmte Binnenwasserstrassen in seinem
-Gebiet nicht gelten soll, vorausgesetzt, diese Wasserstrassen sind nicht Bestandteil des Binnenschifffahrtsstrassennetzes von internationaler Bedeutung, wie es im AGN definiert wird. Wird eine solche Erklärung abgegeben,
+Gebiet nicht gelten soll, vorausgesetzt, diese Wasserstrassen sind nicht Be7
+
+0.747.208
+
+Schifffahrt
+
+standteil des Binnenschifffahrtsstrassennetzes von internationaler Bedeutung, wie es im AGN definiert wird. Wird eine solche Erklärung abgegeben,
 nachdem der Staat das Übereinkommen endgültig unterzeichnet oder seine
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt
 hat, dann wird das Übereinkommen einen Monat nach Eingang dieser Notifikation beim Generalsekretär auf den genannten Binnenwasserstrassen unwirksam.
-
 b.
 
 Jedoch kann jeder Staat, auf dessen Gebiet sich Binnenwasserstrassen befinden, die unter das AGN fallen, aber zum Zeitpunkt der Annahme dieses
@@ -426,18 +426,19 @@ von den streitenden Vertragsparteien vor den Verwaltungsausschuss gebracht werde
 (3) Streitigkeiten, die nicht nach Absatz 1 oder 2 beigelegt werden, werden einem
 Schiedsgericht vorgetragen, wenn eine der streitenden Vertragsparteien dies beantragt, und infolgedessen an einen oder mehrere von den streitenden Parteien gemeinsam ausgewählte Schiedsrichter verwiesen. Gelingt es den streitenden Parteien
 innerhalb von drei Monaten nach dem Schiedsgerichtsantrag nicht, sich auf einen
+oder mehrere Schiedsrichter zu einigen, kann eine dieser Parteien den Generalsekretär der Vereinten Nationen ersuchen, einen einzigen Schiedsrichter zu bezeichnen,
+an den die Streitigkeiten dann zur Entscheidung verwiesen werden.
+(4) Der Schiedsspruch des oder der gemäss Absatz 3 bezeichneten Schiedsrichter ist
+für die streitenden Vertragsparteien verbindlich.
+
 8
 
 Internationale Beförderung von gefährlichen Gütern
 auf Binnenwasserstrassen. Europäisches Übereink.
 
-0.747.208
-
-oder mehrere Schiedsrichter zu einigen, kann eine dieser Parteien den Generalsekretär der Vereinten Nationen ersuchen, einen einzigen Schiedsrichter zu bezeichnen,
-an den die Streitigkeiten dann zur Entscheidung verwiesen werden.
-(4) Der Schiedsspruch des oder der gemäss Absatz 3 bezeichneten Schiedsrichter ist
-für die streitenden Vertragsparteien verbindlich.
 Art. 16
+
+0.747.208
 
 Vorbehalte
 
@@ -467,13 +468,6 @@ oder in anderen vom Ausschuss beschlossenen Zeitabständen sowie auf Antrag von
 mindestens fünf Vertragsparteien den Verwaltungsausschuss ein.
 (6) Der Verwaltungsausschuss ist beschlussfähig, wenn mindestens die Hälfte der
 Vertragsparteien anwesend ist.
-
-9
-
-0.747.208
-
-Schifffahrt
-
 (7) Vorschläge werden zur Abstimmung vorgelegt. Jede bei der Sitzung vertretene
 Vertragspartei verfügt über eine Stimme. Dabei gelten folgende Regeln:
 a.
@@ -485,6 +479,12 @@ b.
 
 Änderungsvorschläge zu der beigefügten Verordnung und Beschlüsse hierzu
 werden gemäss den Bestimmungen des Artikels 20 Absatz 4 angenommen;
+
+9
+
+0.747.208
+
+Schifffahrt
 
 c.
 
@@ -526,20 +526,20 @@ Vertragsparteien sechs Monate nach Ablauf einer vierundzwanzigmonatigen Frist
 nach dem Zeitpunkt in Kraft, zu dem die Vorlage erfolgt ist, wenn während dieser
 Frist beim Generalsekretär der Vereinten Nationen kein schriftlicher Einspruch
 gegen die entsprechende Änderung durch eine Vertragspartei eingelegt worden ist.
-10
-
-Internationale Beförderung von gefährlichen Gütern
-auf Binnenwasserstrassen. Europäisches Übereink.
-
 Art. 20
-
-0.747.208
 
 Verfahren zur Änderung der beigefügten Verordnung
 
 (1) Die beigefügte Verordnung kann auf Vorschlag einer Vertragspartei geändert
 werden.
 Der Generalsekretär der Vereinten Nationen kann ebenfalls Änderungen vorschlagen, die zum Ziel haben, die beigefügte Verordnung mit den übrigen internationalen
+10
+
+Internationale Beförderung von gefährlichen Gütern
+auf Binnenwasserstrassen. Europäisches Übereink.
+
+0.747.208
+
 Übereinkommen über die Beförderung von gefährlichen Gütern oder den UN-Empfehlungen für die Beförderung von gefährlichen Gütern in Einklang zu bringen,
 sowie Änderungen, die von einem für die Gefahrgutbeförderung zuständigen Hilfsorgan der Wirtschaftskommission für Europa vorgeschlagen wurden.
 (2) Jede vorgeschlagene Änderung der beigefügten Verordnung wird grundsätzlich
@@ -568,17 +568,19 @@ Falls vergleichbare Änderungen an anderen internationalen Übereinkommen
 oder zu einem anderen Zeitpunkt in Kraft treten werden, kann der Generalsekretär auf schriftlichen Antrag des Exekutivsekretärs der Wirtschaftskommission für Europa beschliessen, dass die Änderung nach einer Frist in
 Kraft tritt, die er so festsetzt, dass das Inkrafttreten dieser Änderung gleichzeitig mit der Änderung oder den Änderungen, die an diesen anderen Übereinkommen getroffen werden, erfolgt oder, wenn dies nicht möglich ist,
 möglichst rasch danach; die Frist darf jedoch einen Monat nicht unterschreiten.
+
+b.
+
+Der Verwaltungsausschuss kann bei der Annahme eines Änderungsentwurfs
+eine längere Frist als drei Monate für das Inkrafttreten der Änderung festsetzen, falls diese angenommen wird.
+
 11
 
 0.747.208
-b.
-
 Art. 21
 
 Schifffahrt
 
-Der Verwaltungsausschuss kann bei der Annahme eines Änderungsentwurfs
-eine längere Frist als drei Monate für das Inkrafttreten der Änderung festsetzen, falls diese angenommen wird.
 Anträge, Mitteilungen und Einsprüche
 
 Der Generalsekretär der Vereinten Nationen unterrichtet alle Vertragsparteien und

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2016-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20160819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20160819-fr-pdf-a.pdf"
+version: "2016-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20161110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20161110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 1er octobre 20101
 Instrument d’adhésion déposé par la Suisse le 8 février 2011
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(Etat le 19 août 2016)
+(Etat le 10 novembre 2016)
 
 Les Parties Contractantes,
 désireuses d’établir d’un commun accord des principes et des règles uniformes aux
@@ -125,15 +125,15 @@ conditions;
 
 R modifié par les D du Secrétaire général de l’ONU du 2 oct. 2012 (RO 2012 7483) et du
 2 oct. 2014 en application de l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2015
-(RO 2014 4709). La Suisse, l’Allemagne, et les Pays-Bas sont convenues de dérogations
-applicables du 19 août 2016 au 31 déc. 2019 (RO 2016 3097). Il peut être consulté
-gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé
-sur les sites www.oft.admin.ch > Droit > Autres bases légales et prescriptions >
-Conventions internationales > Navigation et www.ccr-zkr.org > Documents >
-Règlements de la CCNR (en français et en allemand) ou www.unece.org > Transport >
-Dangerous Goods > Legal Instruments and Recommendations (en français, anglais et en
-russe). Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions et
-de la logistique, Vente des publications fédérales, 3003 Berne
+(RO 2014 4709). La Suisse, l’Allemagne et les Pays-Bas sont convenues de dérogations
+applicables du 19 août 2016 au 31 déc. 2019 (RO 2016 3097), du 10 nov. 2016 au
+31 déc. 2017 (RO 2016 5301) et du 10 nov. 2016 au 31 déc. 2021 (RO 2016 5303).
+Consultation gratuite: Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen;
+téléchargement: www.oft.admin.ch > Droit > Autres bases légales et prescriptions >
+Conventions internationales > Navigation > ADN 2015 et www.unece.org > Our work >
+Transport > Dangerous Goods > Legal Instruments and Recommendations > ADN >
+(en français, anglais et en russe); commande: Office fédéral des constructions et de la
+logistique, Vente des publications fédérales, 3003 Berne
 (www.publicationsfederales.admin.ch).
 
 Transport international des marchandises dangereuses
@@ -234,11 +234,6 @@ relatives aux autorisations spéciales du Règlement annexé.
 (3) Les Parties contractantes conservent le droit d’autoriser, dans les cas suivants,
 les transports internationaux de marchandises dangereuses à bord d’un bateau qui ne
 satisfait pas aux conditions fixées au Règlement annexé sous réserve que la procédure fixée au Règlement annexé soit respectée:
-
-3
-
-4
-
 a)
 
 l’utilisation à bord d’un bateau de matériaux, installations ou équipements,
@@ -249,27 +244,24 @@ b)
 un bateau présentant des innovations techniques dérogeant aux dispositions
 du Règlement annexé.3
 
-Le texte du présent Règlement n’est pas publié au RO. Il peut être consulté gratuitement à
-l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé sur les sites
-www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Conventions
-internationales > Navigation et www.ccr-zkr.org > Documents > Règlements de la CCNR
-(en français et en allemand) ou www.unece.org > Transport > Dangerous Goods > Legal
-Instruments and Recommendations (en français, anglais et en russe). Des tirés à part
-peuvent être obtenus auprès de l’Office fédéral des constructions et de la logistique,
-Vente des publications fédérales, 3003 Berne (www.publicationsfederales.admin.ch).
-
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
-
 Art. 8
-
-0.747.208
 
 Dispositions transitoires
 
 (1) Les certificats d’agrément et autres documents établis en vertu des prescriptions
 du Règlement pour le transport de matières dangereuses sur le Rhin (ADNR), du
 Règlement pour le transport de matières dangereuses sur le Danube (ADN-D) ou de
+3
+
+4
+
+Voir note à l’art. 2 al. 1.
+
+Transport international des marchandises dangereuses
+par voies de navigation intérieures. Ac. européen
+
+0.747.208
+
 règlements nationaux reprenant les prescriptions européennes relatives au transport
 des marchandises dangereuses par voies de navigation intérieures, telles
 qu’annexées à la Résolution No 223 du Comité des transports intérieurs de la Commission économique pour l’Europe, ou telles que modifiées, applicables à la date
@@ -302,12 +294,6 @@ Les transports couverts par le présent Accord restent soumis aux prescriptions
 locales, régionales ou internationales applicables, de façon générale, aux transports
 de marchandises par voies de navigation intérieures.
 
-5
-
-0.747.208
-
-Navigation
-
 Chapitre III
 Art. 10
 
@@ -317,6 +303,13 @@ Parties contractantes
 (1) Les Etats membres de la Commission économique pour l’Europe sur le territoire
 desquels se trouvent des voies navigables, autres que celles formant un parcours
 côtier, qui font partie du réseau de voies navigables d’importance internationale tel
+
+5
+
+0.747.208
+
+Navigation
+
 que défini dans l’Accord européen sur les grandes voies navigables d’importance
 internationale (AGN)4 peuvent devenir Parties contractantes au présent Accord:
 a)
@@ -360,6 +353,9 @@ Dénonciation
 
 (1) Chaque Partie contractante pourra dénoncer le présent Accord par notification
 écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
+(2) La dénonciation prendra effet douze mois après la date à laquelle le Secrétaire
+général en aura reçu notification écrite.
+
 4
 
 6
@@ -369,11 +365,9 @@ RS 0.747.207
 Transport international des marchandises dangereuses
 par voies de navigation intérieures. Ac. européen
 
-0.747.208
-
-(2) La dénonciation prendra effet douze mois après la date à laquelle le Secrétaire
-général en aura reçu notification écrite.
 Art. 13
+
+0.747.208
 
 Extinction
 
@@ -405,21 +399,20 @@ son instrument de ratification, d’acceptation, d’approbation ou d’adhésio
 l’Accord cessera de produire ses effets sur les voies de navigation intérieures
 en question un mois après la réception de cette notification par le Secrétaire
 général.
-
-7
-
-0.747.208
 b)
-
-Navigation
 
 Toutefois, tout Etat sur le territoire duquel se trouvent des voies de navigation intérieures relevant de l’AGN, soumises à la date d’adoption du présent
 Accord à un régime de droit international obligatoire portant sur le transport
 de marchandises dangereuses, pourra déclarer que l’application du présent
+7
+
+0.747.208
+
+Navigation
+
 Accord sur ces voies sera subordonnée à l’accomplissement des procédures
 prévues par le statut de ce régime. Une telle déclaration devra être faite lors
 de la signature définitive du présent Accord ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-
 (4) Tout Etat qui aura fait une déclaration conformément aux par. 3a ou 3b du
 présent article pourra ultérieurement déclarer par une notification écrite adressée au
 Secrétaire général de l’Organisation des Nations Unies que le présent Accord sera
@@ -457,17 +450,17 @@ telle réserve.
 (2) Tout Etat contractant qui aura formulé une réserve conformément au par. 1 du
 présent article pourra à tout moment lever cette réserve par une notification écrite
 adressée au Secrétaire général de l’Organisation des Nations Unies.
+(3) Les réserves autres que celles prévues par le présent Accord ne sont pas
+admises.
 
 8
 
 Transport international des marchandises dangereuses
 par voies de navigation intérieures. Ac. européen
 
-0.747.208
-
-(3) Les réserves autres que celles prévues par le présent Accord ne sont pas
-admises.
 Art. 17
+
+0.747.208
 
 Comité d’administration
 
@@ -510,17 +503,16 @@ toute proposition ou décision autre que celles visées aux let. a) à c) est ad
 d’administration présents et votants.
 
 (8) Le Comité d’administration peut instituer les groupes de travail qu’il juge nécessaires pour l’aider dans l’accomplissement de ses fonctions.
+(9) En l’absence de dispositions pertinentes dans le présent Accord, le Règlement
+intérieur de la Commission économique pour l’Europe est applicable sauf si le
+Comité d’administration en décide autrement.
 
 9
 
 0.747.208
+Art. 18
 
 Navigation
-
-(9) En l’absence de dispositions pertinentes dans le présent Accord, le Règlement
-intérieur de la Commission économique pour l’Europe est applicable sauf si le
-Comité d’administration en décide autrement.
-Art. 18
 
 Comité de sécurité
 
@@ -558,7 +550,9 @@ les Recommandations de l’Organisation des Nations Unies relatives au transport
 marchandises dangereuses ainsi que des amendements proposés par un organe
 subsidiaire de la Commission économique pour l’Europe compétent dans le domaine
 du transport des marchandises dangereuses.
-
+(2) Toute proposition d’amendement au Règlement annexé sera, en principe, soumise au Comité de sécurité qui soumettra au Comité d’administration les amendements provisoires qu’il aura adoptés.
+(3) A la demande expresse d’une Partie contractante, ou si le secrétariat du Comité
+d’administration le juge approprié, les propositions d’amendement peuvent également être soumises directement au Comité d’administration. De telles propositions
 10
 
 Transport international des marchandises dangereuses
@@ -566,9 +560,6 @@ par voies de navigation intérieures. Ac. européen
 
 0.747.208
 
-(2) Toute proposition d’amendement au Règlement annexé sera, en principe, soumise au Comité de sécurité qui soumettra au Comité d’administration les amendements provisoires qu’il aura adoptés.
-(3) A la demande expresse d’une Partie contractante, ou si le secrétariat du Comité
-d’administration le juge approprié, les propositions d’amendement peuvent également être soumises directement au Comité d’administration. De telles propositions
 seront examinées à une première session et, si elles sont jugées acceptables, elles
 seront réexaminées à la session suivante du Comité en même temps que toute autre
 proposition s’y rapportant, à moins que le Comité n’en décide autrement.
@@ -609,13 +600,7 @@ Le Secrétaire général de l’Organisation des Nations Unies informera toutes 
 Parties contractantes et tous les Etats visés au par. 1 de l’art. 10 du présent Accord
 de toute demande, communication ou objection faite en vertu des art. 19 et 20
 ci-dessus, de l’acceptation et de la date d’entrée en vigueur des amendements.
-
-11
-
-0.747.208
 Art. 22
-
-Navigation
 
 Conférence de révision
 
@@ -623,6 +608,12 @@ Conférence de révision
 pourra, par notification écrite adressée au Secrétaire général de l’Organisation des
 Nations Unies, demander la convocation d’une conférence à l’effet de réviser le
 présent Accord.
+11
+
+0.747.208
+
+Navigation
+
 Une conférence de révision, à laquelle seront invités toutes les Parties contractantes
 et tous les Etats visés au par. 1 de l’art. 10, sera convoquée par le Secrétaire exécutif
 de la Commission économique pour l’Europe si, dans un délai de six mois à compter
@@ -655,23 +646,16 @@ langue française pour le Règlement annexé, les quatre textes faisant égaleme
 pour l’Accord proprement dit.
 Le Secrétaire général de l’Organisation des Nations Unies est invité à établir une
 traduction du Règlement annexé en langues anglaise et russe.
-
-12
-
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
-
-0.747.208
-
 Le Secrétaire général de la Commission centrale pour la navigation du Rhin est
 invité à établir une traduction du Règlement annexé en langue allemande.
 (Suivent les signatures)
 
-13
+12
 
 0.747.208
 
-Navigation
+Transport international des marchandises dangereuses
+par voies de navigation intérieures. Ac. européen
 
 Champ d’application le 12 juillet 20165
 Etats parties
@@ -784,16 +768,15 @@ Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit inte
 
 5
 
-14
-
 RO 2011 1015, 2014 315, 2016 2775.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Transport international des marchandises dangereuses
-par voies de navigation intérieures. Ac. européen
+13
 
 0.747.208
+
+Navigation
 
 Déclarations
 Suisse6
@@ -818,13 +801,14 @@ Prusse7.
 6
 7
 
+14
+
 Art. 1 al. 3 de l’AF du 1er oct. 2010 (RO 2011 1013)
 RS 0.747.224.101
 
-15
+Transport international des marchandises dangereuses
+par voies de navigation intérieures. Ac. européen
 
 0.747.208
 
-16
-
-Navigation
+15
