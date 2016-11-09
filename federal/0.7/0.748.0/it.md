@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2016-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20160225/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20160225-it-pdf-a.pdf"
+version: "2016-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20161110/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20161110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 1946
 Ratificazione depositata dalla Svizzera il 6 febbraio 1947
 Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 25 febbraio 2016)
+(Stato 10 novembre 2016)
 
 Preambolo
 Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le
@@ -115,12 +115,12 @@ pubblicare i suoi regolamenti in vigore per l’intercettamento degli aeromobili
 
 c)
 
-Qualsiasi aeromobile civile deve rispettare gli ordini impartiti conformemente al paragrafo b del presente articolo. A tale fine, ogni Stato contraente
-adotta tutte le misure necessarie nelle sue leggi o nei suoi regolamenti
-nazionali per obbligare ogni aeromobile immatricolato nel detto Stato o utilizzato da un vettore che ha la sede principale della sua azienda o la sua residenza permanente nel detto Stato a conformarsi a tale ordine. Ogni Stato
-contraente rende qualsiasi violazione di queste leggi o di questi regolamenti
+Qualsiasi aeromobile civile deve rispettare gli ordini impartiti conformemente al paragrafo b del presente articolo. A tale fine, ogni Stato contraente adotta tutte le misure necessarie nelle sue leggi o nei suoi regolamenti nazionali
+per obbligare ogni aeromobile immatricolato nel detto Stato o utilizzato da
+un vettore che ha la sede principale della sua azienda o la sua residenza permanente nel detto Stato a conformarsi a tale ordine. Ogni Stato contraente
+rende qualsiasi violazione di queste leggi o di questi regolamenti applicabili
 
-Introdotto dal Prot. del 10 mag. 1984, approvato dall’AF il 2 dic. 1985 e in vigore per la
+Introdotto dal Prot. del 10 mag. 1984, approvato dall’AF il 2 dic. 1985, in vigore per la
 Svizzera dal 1° ott. 1998 (RU 2004 4000 3997; FF 1985 II 174).
 RS 0.120
 
@@ -128,8 +128,8 @@ Aviazione civile internazionale. Conv.
 
 0.748.0
 
-applicabili passibile di severe sanzioni e sottopone il caso alle sue autorità
-competenti conformemente al suo diritto interno.
+passibile di severe sanzioni e sottopone il caso alle sue autorità competenti
+conformemente al suo diritto interno.
 d)
 
 Art. 4
@@ -852,9 +852,8 @@ laddove la costituzione e le leggi dello Stato interessato lo permettano.
 
 14
 
-Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e entrato in
-vigore il 16 mag. 1958 (RU 1958 295; FF 1955 II 499 ediz. franc.; BBl 1955 II 495
-ediz. ted.).
+Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal 16
+mag. 1958 (RU 1958 295; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.).
 
 Aviazione civile internazionale. Conv.
 
@@ -927,9 +926,9 @@ tali delegazioni di potere;
 
 Emendato dai Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 (RU 1957 216;
 FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.) e del 15 set. 1962, approvato
-dall’AF il 19 lug. 1963 ed entrato in vigore per la Svizzera l’11 set. 1975 (RU 1976 496,
+dall’AF il 19 lug. 1963, in vigore per la Svizzera dall’11 set. 1975 (RU 1976 496;
 FF 1963 II 171 ediz. franc.; BBl 1963 II 192 ediz. ted.).
-Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e in vigore dal
+Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal
 12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.)
 
 15
@@ -993,7 +992,7 @@ b)
 
 agire come rappresentante del Consiglio;
 
-Emendato dal Prot. del 26 ott. 1990 e in vigore per la Svizzera dal 28 nov. 2002
+Emendato dal Prot. del 26 ott. 1990, in vigore per la Svizzera dal 28 nov. 2002
 (RU 2004 4002).
 
 Aviazione civile internazionale. Conv.
@@ -1183,7 +1182,7 @@ delle loro funzioni.
 
 10
 
-Emendato dal Prot. del 6 ott. 1989 e in vigore per la Svizzera il 18 apr. 2005
+Emendato dal Prot. del 6 ott. 1989, in vigore per la Svizzera il 18 apr. 2005
 (RU 2005 3335).
 
 19
@@ -1238,9 +1237,8 @@ Mediante un voto dell’Assemblea, l’Organizzazione può, per le questioni aer
 
 20
 
-Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 e entrato in
-vigore dal 12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495
-ediz. ted.).
+Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal 12
+dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.).
 
 Aviazione civile internazionale. Conv.
 
@@ -1475,8 +1473,9 @@ immatricolato in uno Stato contraente è utilizzato in virtù di un accordo di
 locazione, di noleggio o di banalizzazione dell’aeromobile, o di ogni altro arrangiamento simile, da un vettore che ha la sede principale della sua azienda,
 o in mancanza della stessa, la sua residenza permanente in un altro Stato
 contraente, lo Stato d’immatricolazione può, mediante accordo con
-quest’altro Stato, trasferire a quest’ultimo del tutto o in parte le funzioni e
-gli obblighi che gli articoli 12, 30, 31 e 32a gli conferiscono, riguardo a questo aeromobile, nella sua qualità di Stato d’immatricolazione. Lo Stato
+quest’altro Stato, trasferire a quest’ultimo del tutto o in parte le funzioni e gli
+obblighi che gli articoli 12, 30, 31 e 32a gli conferiscono, riguardo a questo
+aeromobile, nella sua qualità di Stato d’immatricolazione. Lo Stato
 d’immatricolazione sarà liberato dalla sua responsabilità per quanto concerne le funzioni e gli obblighi trasferiti.
 
 b)
@@ -1508,7 +1507,7 @@ della decisione del Consiglio.
 13
 14
 
-Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984 e in vigore per la
+Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984, in vigore per la
 Svizzera dal 20 giu. 1997 (RU 2004 3999 3995; FF 1984 I 498).
 Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
 giustizia – RS 0.193.501).
@@ -1730,7 +1729,7 @@ aderiranno. La presente Convenzione sarà aperta alla firma a Washington (D.C.).
 
 17
 
-Emendato dal Prot. del 30 set. 1977, approvato dall’AF il 12 dic. 1979 e in vigore per la
+Emendato dal Prot. del 30 set. 1977, approvato dall’AF il 12 dic. 1979, in vigore per la
 Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
 
 29
@@ -1753,19 +1752,19 @@ Allegato 2
 Regole dell’aria
 
 Decima edizione, luglio 2005; applicabile dal 24 novembre 2005
-Ultimo emendamento: n. 44, 13 novembre 2014
+Ultimo emendamento: n. 45, 10 novembre 2016
 Allegato 3
 
 Servizi di meteorologia per la navigazione aerea internazionale
 
-Diciottesima edizione, luglio 2013; applicabile dal 14 novembre 2013
-Ultimo emendamento: n. 76, 14 novembre 2013
+Diciannovesima edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 Allegato 4
 
 Carte aeronautiche
 
 Undicesima edizione, luglio 2009; applicabile dal 19 novembre 2009
-Ultimo emendamento: n. 58, 13 novembre 2014
+Ultimo emendamento: n. 59, 10 novembre 2016
 Allegato 5
 
 Unità di misura per le operazioni in volo e a terra
@@ -1777,28 +1776,29 @@ Allegato 6
 Esercizio degli aeromobili
 
 Parte 1: Trasporto aereo commerciale internazionale – Aeroplani
-(International Commercial Air Transport – Aeroplanes)
-Nona edizione, luglio 2010; applicabile dal 18 novembre 2010
-Ultimo emendamento: n. 38, 13 novembre 2014
+Decima edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 Parte 2: Aviazione generale internazionale – Aeroplani
-Ottava edizione, luglio 2014; applicabile dal 13 novembre 2014
+Nona edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 18
 
 30
 
 Non pubblicati nella RU (RU 1999 2691 2692, 2002 2604 2726, 2006 87, 2008 2941,
-2011 3617, 2016 1325 3807). Il testo degli all. è pubblicato in francese e in inglese sul sito Internet dell’UFAC; www.ufac.admin.ch. Possono inoltre essere acquistati presso
-l’OACI (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7;
-www.icao.int).
+2011 3617, 2016 1325 3807 e 4791). Il testo degli all. e dei loro emendamenti è
+accessibile sul sito Internet dell’Ufficio federale dell’aviazione civile, UFAC
+(www.ufac.admin.ch). Può essere anche acquistato presso l’OACI (Organisation de
+l’aviation civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa
+Boulevard, Montréal, Québec, Canada H3C 5H7; www.icao.int).
 
 Aviazione civile internazionale. Conv.
 
 0.748.0
 
-Ultimo emendamento: n. 33, 13 novembre 2014
-Parte 3: Voli internazionali – Elicotteri
-Settima edizione, luglio 2010; applicabile dal 18 novembre 2010
-Ultimo emendamento: n. 19, 13 novembre 2014
+Parte 3: Voli internazionali - Elicotteri
+Ottava edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 Allegato 7
 
 Marche di nazionalità e di immatricolazione degli aeromobili
@@ -1810,7 +1810,7 @@ Allegato 8
 Aeronavigabilità degli aeromobili
 
 Undicesima edizione, luglio 2010; applicabile dal 18 novembre 2010
-Ultimo emendamento: n. 104, 14 novembre 2013
+Ultimo emendamento: n. 105-A, 14 novembre 2013
 Allegato 9
 
 Facilitazioni
@@ -1823,13 +1823,13 @@ Telecomunicazioni aeronautiche
 
 Volume I: Aiuti di radionavigazione
 Sesta edizione, luglio 2006; applicabile dal 23 novembre 2006
-Ultimo emendamento: n. 89, 13 novembre 2014
+Ultimo emendamento: n. 90, 10 novembre 2016
 Volume II: Procedure di comunicazione
-Sesta edizione, luglio 2001; applicabile dal 1° novembre 2001
-Ultimo emendamento: n. 89, 13 novembre 2014
+Settima edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 Volume III: Sistemi di comunicazione tramite dati digitali e a voce
 Seconda edizione, luglio 2007; applicabile dal 22 novembre 2007
-Ultimo emendamento: n. 88-A, 13 novembre 2013
+Ultimo emendamento: n. 90, 10 novembre 2016
 Volume IV: Sistemi di sorveglianza e anticollisione
 Quinta edizione, luglio 2014; applicabile dal 13 novembre 2014
 Ultimo emendamento: n. 89, 13 novembre 2014
@@ -1846,8 +1846,8 @@ Aviazione
 
 Servizi del traffico aereo
 
-Tredicesima edizione, luglio 2001; applicabile dal 1° novembre 2001
-Ultimo emendamento: n. 49, 14 novembre 2013
+Quattordicesima edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 Allegato 12
 
 Ricerca e soccorso
@@ -1858,24 +1858,24 @@ Allegato 13
 
 Inchieste sugli incidenti aeronautici
 
-Decima edizione, luglio 2010; applicabile dal 18 novembre 2010
-Ultimo emendamento: n. 14, 14 novembre 2013
+Undicesima edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 Allegato 14
 
 Aerodromi
 
 Volume I: Pianificazione ed esercizio degli aerodromi
-Sesta edizione, luglio 2013; applicabile dal 14 novembre 2013
-Ultimo emendamento: n. 11-B, 13 novembre 2014
+Settima edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 Volume II: Eliporti
 Quarta edizione, luglio 2013; applicabile dal 14 novembre 2013
-Ultimo emendamento: n. 6, 13 novembre 2014
+Ultimo emendamento: n. 7, 10 novembre 2016
 Allegato 15
 
 Servizio di informazioni aeronautiche
 
-Quattordicesima edizione, luglio 2013; applicabile dal 14 novembre 2013
-Ultimo emendamento: n. 38, 13 novembre 2014
+Quindicesima edizione, luglio 2016; applicabile dal 10 novembre 2016
+Ultimo emendamento: –
 Allegato 16
 
 Protezione dell’ambiente
@@ -1915,12 +1915,8 @@ Ultimo emendamento: –
 delle leggi federali né tradotti nelle lingue nazionali svizzere, ad eccezione del
 francese che è una lingua ufficiale dell’Organizzazione per l’Aviazione civile internazionale (OACI).
 3. Il testo degli allegati e dei loro emendamenti è accessibile sul sito Internet
-dell’Ufficio federale dell’aviazione civile (UFAC)19. Può essere anche acquistato
+dell’Ufficio federale dell’aviazione civile (UFAC). Può essere anche acquistato
 presso l’OACI.
-
-19
-
-www.bazl.admin.ch
 
 33
 
@@ -1928,7 +1924,7 @@ www.bazl.admin.ch
 
 Aviazione
 
-Campo d’applicazione il 12 agosto 201420
+Campo d’applicazione il 12 agosto 201419
 Stati partecipanti
 
 Ratifica
@@ -2014,7 +2010,7 @@ Macao b
 3 giugno
 6 ottobre
 
-20
+19
 
 34
 
@@ -3038,9 +3034,9 @@ ha fatto la seguente dichiarazione:
 «Il mio Governo mi ha incaricato di notificarvi che le autorità svizzere hanno
 convenuto con le autorità del Principato del Liechtenstein che la convenzione
 s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione
-doganale conchiuso il 29 marzo 192321 tra la Confederazione Svizzera e il Principato del Liechtenstein».
+doganale conchiuso il 29 marzo 192320 tra la Confederazione Svizzera e il Principato del Liechtenstein».
 
-21
+20
 
 RS 0.631.112.514
 
