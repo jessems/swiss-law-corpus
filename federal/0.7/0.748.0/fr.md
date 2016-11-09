@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2016-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20160225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20160225-fr-pdf-a.pdf"
+version: "2016-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20161110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20161110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 25
+(Etat le 10
 
-février 2016)
+novembre 2016)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -36,8 +36,8 @@ manière sûre et ordonnée et que les services internationaux de transport aér
 et économique,
 ont conclu la présente Convention à ces fins.
 
-Première partie: Navigation aérienne
-Chapitre I: Principes généraux et application de la convention
+Première partie Navigation aérienne
+Chapitre I Principes généraux et application de la convention
 Art. 1
 
 Souveraineté
@@ -123,28 +123,29 @@ se conformer à cet ordre. Chaque Etat contractant rend toute violation de ces
 lois ou règlements applicables passible de sanctions sévères et soumet
 l’affaire à ses autorités compétentes conformément à son droit interne.
 
-Introduit par le prot. du 10 mai 1984, approuvé par l’Ass. féd. le 2 déc. 1985 et en vigueur
+d)
+
+Chaque Etat contractant prendra des mesures appropriées pour interdire
+l’emploi délibéré de tout aéronef civil immatriculé dans ledit Etat ou utilisé
+
+Introduit par le prot. du 10 mai 1984, approuvé par l’Ass. féd. le 2 déc. 1985, en vigueur
 pour la Suisse depuis le 1er oct. 1998 (RO 2004 4000 3997; FF 1985 II 187).
 RS 0.120
 
 Aviation civile internationale. Conv.
 
-d)
-
-Art. 4
-
 0.748.0
 
-Chaque Etat contractant prendra des mesures appropriées pour interdire
-l’emploi délibéré de tout aéronef civil immatriculé dans ledit Etat ou utilisé
 par un exploitant qui a le siège principal de son exploitation ou sa résidence
 permanente dans ledit Etat à des fins incompatibles avec les buts de la présente Convention. Cette disposition ne porte pas atteinte à l’al. a et ne déroge
 pas aux al. b et c du présent article.
+Art. 4
+
 Usage indu de l’aviation civile
 
 Chaque Etat contractant convient de ne pas employer l’aviation civile à des fins incompatibles avec les buts de la présente Convention.
 
-Chapitre II: Vol au-dessus du territoire des Etats contractants
+Chapitre II Vol au-dessus du territoire des Etats contractants
 Art. 5
 
 Droits des aéronefs n’assurant pas de service régulier
@@ -170,13 +171,14 @@ Art. 7
 Cabotage
 
 Chaque Etat contractant a le droit de refuser aux aéronefs d’autres Etats contractants
-la permission d’embarquer sur son territoire des passagers, du courrier ou des marchandises pour les transporter, contre rémunération ou en vertu d’un contrat de location, à destination d’un autre point de son territoire. Chaque Etat contractant s’en3
+la permission d’embarquer sur son territoire des passagers, du courrier ou des marchandises pour les transporter, contre rémunération ou en vertu d’un contrat de location, à destination d’un autre point de son territoire. Chaque Etat contractant s’engage à ne conclure aucun arrangement qui accorde expressément un tel privilège, à
+
+3
 
 0.748.0
 
 Aviation
 
-gage à ne conclure aucun arrangement qui accorde expressément un tel privilège, à
 titre exclusif, à un autre Etat ou à une entreprise de transport aérien d’un autre Etat,
 et à ne pas se faire octroyer un tel privilège exclusif par un autre Etat.
 Art. 8
@@ -226,16 +228,15 @@ règlements dudit Etat l’exigent, atterrir sur un aéroport désigné par cet 
 d’inspections douanière et autres. En quittant le territoire d’un Etat contractant, ledit
 aéronef doit partir d’un aéroport douanier désigné aux mêmes fins. Les caractéristiques de tous les aéroports douaniers désignés doivent être publiées par l’Etat et
 transmises à l’Organisation de l’Aviation civile internationale, instituée en vertu de
-
+la deuxième partie de la présente Convention, pour communication à tous les autres
+Etats contractants.
 4
 
 Aviation civile internationale. Conv.
 
-0.748.0
-
-la deuxième partie de la présente Convention, pour communication à tous les autres
-Etats contractants.
 Art. 11
+
+0.748.0
 
 Application des règlements de l’air
 
@@ -272,13 +273,7 @@ que les Etats contractants décident de désigner le cas échéant et, à cette 
 contractants se tiendront en étroite consultation avec les institutions chargées des
 règlements internationaux relatifs aux mesures sanitaires applicables aux aéronefs.
 Une telle consultation ne préjuge en rien l’application de toute convention internationale existant en la matière et à laquelle les Etats contractants seraient parties.
-
-5
-
-0.748.0
 Art. 15
-
-Aviation
 
 Redevances d’aéroport et droits similaires
 
@@ -286,6 +281,13 @@ Tout aéroport situé dans un Etat contractant et ouvert aux aéronefs de cet Et
 fins d’usage public est aussi, sous réserve des dispositions de l’art. 68, ouvert dans
 des conditions uniformes aux aéronefs de tous les autres Etats contractants. De
 même, des conditions uniformes s’appliquent à l’utilisation, par les aéronefs de chaque Etat contractant, de toutes installations et tous services de navigation aérienne, y
+
+5
+
+0.748.0
+
+Aviation
+
 compris les services radioélectriques et météorologiques, mis en place aux fins
 d’usage public pour la sécurité et la rapidité de la navigation aérienne.
 Les redevances qu’un Etat contractant peut imposer ou permettre d’imposer pour
@@ -314,7 +316,7 @@ Les autorités compétentes de chacun des Etats contractants ont le droit de vis
 l’atterrissage et au départ, sans causer de retard déraisonnable, les aéronefs des autres Etats contractants et d’examiner les certificats et autres documents prescrits par
 la présente Convention.
 
-Chapitre III: Nationalité des aéronefs
+Chapitre III Nationalité des aéronefs
 Art. 17
 
 Nationalité des aéronefs
@@ -325,19 +327,19 @@ Art. 18
 Double immatriculation
 
 Un aéronef ne peut être valablement immatriculé dans plus d’un Etat, mais son immatriculation peut être transférée d’un Etat à un autre.
+Art. 19
+
+Lois nationales régissant l’immatriculation
+
+L’immatriculation ou le transfert d’immatriculation d’aéronefs dans un Etat contractant s’effectue conformément à ses lois et règlements.
 
 6
 
 Aviation civile internationale. Conv.
 
-Art. 19
+Art. 20
 
 0.748.0
-
-Lois nationales régissant l’immatriculation
-
-L’immatriculation ou le transfert d’immatriculation d’aéronefs dans un Etat contractant s’effectue conformément à ses lois et règlements.
-Art. 20
 
 Port des marques
 
@@ -354,7 +356,7 @@ selon les règlements que cette dernière peut édicter, des rapports donnant le
 internationale met les renseignements ainsi obtenus à la disposition des autres Etats
 contractants.
 
-Chapitre IV: Mesures destinées à faciliter la navigation aérienne
+Chapitre IV Mesures destinées à faciliter la navigation aérienne
 Art. 22
 
 Simplification des formalités
@@ -376,16 +378,15 @@ a)
 Droits de douane
 Au cours d’un vol à destination ou en provenance du territoire d’un autre
 Etat contractant ou transitant par ce territoire, tout aéronef est temporairement admis en franchise de droits, sous réserve des règlements douaniers de
-cet Etat. Le carburant, les huiles lubrifiantes, les pièces de rechange, l’équi7
+cet Etat. Le carburant, les huiles lubrifiantes, les pièces de rechange, l’équipement habituel et les provisions de bord se trouvant dans un aéronef d’un
+Etat contractant à son arrivée sur le territoire d’un autre Etat contractant et
+s’y trouvant encore lors de son départ de ce territoire, sont exempts des droits de douane, frais de visite ou autres droits et redevances similaires imposés par l’Etat ou les autorités locales. Cette exemption ne s’applique pas
+7
 
 0.748.0
 
 Aviation
 
-pement habituel et les provisions de bord se trouvant dans un aéronef d’un
-Etat contractant à son arrivée sur le territoire d’un autre Etat contractant et
-s’y trouvant encore lors de son départ de ce territoire, sont exempts des
-droits de douane, frais de visite ou autres droits et redevances similaires imposés par l’Etat ou les autorités locales. Cette exemption ne s’applique pas
 aux quantités ou aux objets déchargés, à moins que ne l’admettent les règlements douaniers de l’Etat, qui peuvent exiger que ces quantités ou objets
 soient placés sous la surveillance de la douane.
 b)
@@ -425,15 +426,14 @@ ou le transit autorisé à travers le territoire dudit Etat, avec ou sans atterr
 l’encontre de son propriétaire ou exploitant, ni à toute autre intervention de
 la part ou au nom de cet Etat ou de toute personne qui s’y trouve, du fait que
 la construction, le mécanisme, les pièces, les accessoires ou l’exploitation de
-l’aéronef porteraient atteinte aux droits afférents à tout brevet, dessin ou mo-
+l’aéronef porteraient atteinte aux droits afférents à tout brevet, dessin ou modèle dûment délivré ou déposé dans l’Etat sur le territoire duquel a pénétré
+l’aéronef, étant convenu que, dans cet Etat, il n’est exigé en aucun cas un dépôt de garantie en raison de l’exemption de saisie ou de rétention de
+l’aéronef visée ci-dessus.
 
 Aviation civile internationale. Conv.
 
 0.748.0
 
-dèle dûment délivré ou déposé dans l’Etat sur le territoire duquel a pénétré
-l’aéronef, étant convenu que, dans cet Etat, il n’est exigé en aucun cas un dépôt de garantie en raison de l’exemption de saisie ou de rétention de
-l’aéronef visée ci-dessus.
 b)
 
 Les dispositions du par. a) du présent article s’appliquent aussi à
@@ -472,25 +472,19 @@ A collaborer aux mesures internationales destinées à assurer la publication
 de cartes et plans aéronautiques, conformément aux normes qui pourraient
 être recommandées ou établies en vertu de la présente Convention.
 
-Chapitre V: Conditions à remplir en ce qui concerne les aéronefs
+Chapitre V Conditions à remplir en ce qui concerne les aéronefs
 Art. 29
 
 Documents de bord des aéronefs
 
 Tout aéronef d’un Etat contractant employé à la navigation internationale doit, conformément aux conditions prescrites par la présente Convention, avoir à bord les
 documents suivants:
-a)
+
 5
 
+a)
+
 son certificat d’immatriculation;
-
-RS 0.232.01/.02
-
-9
-
-0.748.0
-
-Aviation
 
 b)
 
@@ -503,6 +497,14 @@ les licences appropriées pour chaque membre de l’équipage;
 d)
 
 son carnet de route;
+
+RS 0.232.01/.02
+
+9
+
+0.748.0
+
+Aviation
 
 e)
 
@@ -567,19 +569,18 @@ Les certificats de navigabilité, ainsi que les brevets d’aptitude et les lice
 ou validés par l’Etat contractant dans lequel l’aéronef est immatriculé, seront reconnus valables par les autres Etats contractants si les conditions qui ont régi la délivrance ou la validation de ces certificats, brevets ou licences sont équivalentes ou
 supérieures aux normes minimales qui pourraient être établies conformément à la
 présente Convention.
-
-10
-
-Aviation civile internationale. Conv.
-
 Art. 34
-
-0.748.0
 
 Carnets de route
 
 Pour chaque aéronef employé à la navigation internationale, il est tenu un carnet de
 route sur lequel sont portés les renseignements relatifs à l’aéronef, à l’équipage et à
+10
+
+Aviation civile internationale. Conv.
+
+0.748.0
+
 chaque voyage, sous la forme qui pourrait être prescrite en vertu de la présente Convention.
 Art. 35
 
@@ -612,7 +613,7 @@ Appareils photographiques
 
 Tout Etat contractant peut interdire ou réglementer l’usage d’appareils photographiques à bord des aéronefs survolant son territoire.
 
-Chapitre VI: Normes et pratiques recommandées internationales
+Chapitre VI Normes et pratiques recommandées internationales
 Art. 37
 
 Adoption de normes et procédures internationales
@@ -631,11 +632,6 @@ balisage au sol;
 b)
 
 caractéristiques des aéroports et des aires d’atterrissage;
-11
-
-0.748.0
-
-Aviation
 
 c)
 
@@ -644,6 +640,12 @@ règles de l’air et pratiques de contrôle de la circulation aérienne;
 d)
 
 licences et brevets du personnel technique d’exploitation et d’entretien;
+
+11
+
+0.748.0
+
+Aviation
 
 e)
 
@@ -704,18 +706,18 @@ imposées par la norme internationale relative à la classe de la licence ou du
 brevet qu’il détient doit avoir sous forme d’annotation sur sa licence, ou en
 annexe à celle-ci, l’énumération complète des points sur lesquels il ne satisfait pas auxdites conditions.
 
-12
-
-Aviation civile internationale. Conv.
-
 Art. 40
-
-0.748.0
 
 Validité des certificats et des licences annotés
 
 Aucun aéronef ou membre du personnel dont le certificat ou la licence a été ainsi
 annoté ne peut participer à la navigation internationale si ce n’est avec la permission
+12
+
+Aviation civile internationale. Conv.
+
+0.748.0
+
 de l’Etat ou des Etats sur le territoire desquels il pénètre. L’immatriculation ou l’emploi d’un tel aéronef ou d’un élément certifié d’aéronef dans un Etat autre que celui
 où il a été certifié à l’origine, est laissé à la discrétion de l’Etat dans lequel cet aéronef ou élément est importé.
 Art. 41
@@ -734,8 +736,8 @@ l’adoption initiale d’une norme internationale d’aptitude pour ce personne
 elles s’appliquent dans tous les cas à tout le personnel dont les licences demeurent
 valides cinq ans après la date d’adoption de cette norme.
 
-Deuxième partie: L’Organisation de l’Aviation civile internationale
-Chapitre VII: L’organisation
+Deuxième partie L’Organisation de l’Aviation civile internationale
+Chapitre VII L’organisation
 Art. 43
 
 Nom et composition
@@ -762,12 +764,6 @@ c)
 
 encourager le développement des voies aériennes, des aéroports et des installations et services de navigation aérienne pour l’aviation civile internationale;
 
-13
-
-0.748.0
-
-Aviation
-
 d)
 
 répondre aux besoins des peuples du monde en matière de transport aérien
@@ -776,6 +772,11 @@ sûr, régulier, efficace et économique;
 e)
 
 prévenir le gaspillage économique résultant d’une concurrence déraisonnable;
+13
+
+0.748.0
+
+Aviation
 
 f)
 
@@ -818,28 +819,30 @@ Capacité juridique
 Sur le territoire de chaque Etat contractant, l’Organisation jouit de la capacité juridique nécessaire à l’exercice de ses fonctions. La pleine personnalité juridique lui est
 accordée partout où elle est compatible avec la constitution et les lois de l’Etat intéressé.
 
+Chapitre VIII L’Assemblée
+Art. 48
+a)7
+
 6
+7
 
 14
 
-Amendé par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956 et entré en
-vigueur le 16 mai 1958 (RO 1958 289; FF 1955 II 499).
-
-Aviation civile internationale. Conv.
-
-0.748.0
-
-Chapitre VIII: L’Assemblée
-Art. 48
-
 Sessions de l’Assemblée et vote
-
-a)7
-
 L’Assemblée se réunit au moins une fois tous les trois ans et est convoquée
 par le Conseil en temps et lieu utiles. Elle peut tenir une session extraordinaire à tout moment sur convocation du Conseil ou sur requête adressée au
 Secrétariat général par un nombre d’Etats contractants égal au cinquième au
 moins du nombre total de ces Etats.
+
+Amendé par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956, en vigueur
+depuis le 16 mai 1958 (RO 1958 289; FF 1955 II 499).
+Amendée par les Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956
+(RO 1957 206; FF 1955 II 499) et du 15 sept. 1962, approuvé par l’Ass. féd. le
+19 juil. 1963, en vigueur pour la Suisse le 11 sept. 1975 (RO 1976 496; FF 1963 II 171).
+
+Aviation civile internationale. Conv.
+
+0.748.0
 
 b)
 
@@ -879,8 +882,6 @@ d)
 
 e)8 voter des budgets annuels et déterminer le régime financier de l’Organisation, conformément aux dispositions du Chapitre XII;
 
-7
-
 8
 
 f)
@@ -902,18 +903,6 @@ i)
 
 donner effet aux dispositions appropriées du Chapitre XIII;
 
-Amendée par les Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956
-(RO 1957 206; FF 1955 II 499) et du 15 sept. 1962, approuvé par l’Ass. féd. le 19 juillet
-1963 et entré en vigueur pour la Suisse le 11 sept. 1975 (RO 1976 496; FF 1963 II 171).
-Amendée par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956 et en
-vigueur depuis le 12 déc. 1956 (RO 1957 206; FF 1955 II 499).
-
-15
-
-0.748.0
-
-Aviation
-
 j)
 
 examiner les propositions tendant à modifier ou à amender les dispositions
@@ -925,7 +914,16 @@ k)
 traiter de toute question relevant de la compétence de l’Organisation et dont
 le Conseil n’est pas expressément chargé.
 
-Chapitre IX: Le Conseil
+Amendée par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956, en
+vigueur depuis le 12 déc. 1956 (RO 1957 206; FF 1955 II 499).
+
+15
+
+0.748.0
+
+Aviation
+
+Chapitre IX Le Conseil
 Art. 50
 
 Composition et élection du Conseil
@@ -959,11 +957,6 @@ Président du Conseil
 Le Conseil élit son Président pour une période de trois ans. Celui-ci est rééligible. Il
 n’a pas droit de vote. Le Conseil élit parmi ses membres un ou plusieurs Vice-Présidents, qui conservent leur droit de vote lorsqu’ils remplissent les fonctions de Président. Le Président n’est pas nécessairement choisi parmi les représentants des membres du Conseil mais, si un représentant est élu, son siège est réputé vacant et l’Etat
 qu’il représentait pourvoit à la vacance. Les fonctions du Président sont les suivantes:
-
-9
-
-16
-
 a)
 
 convoquer le Conseil, le Comité du Transport aérien et la Commission de
@@ -977,14 +970,7 @@ c)
 
 exercer au nom du Conseil les fonctions que celui-ci lui assigne.
 
-Amendé par le Prot. du 26 oct. 1990, en vigueur pour la Suisse depuis le 28 nov. 2002
-(RO 2004 4002).
-
-Aviation civile internationale. Conv.
-
 Art. 52
-
-0.748.0
 
 Vote au Conseil
 
@@ -992,7 +978,19 @@ Les décisions du Conseil sont prises à la majorité de ses membres. Le Conseil
 déléguer ses pouvoirs, pour tout sujet déterminé, à un comité composé de membres
 du Conseil. Les décisions de tout comité du Conseil peuvent être portées en appel
 devant le Conseil par tout Etat contractant intéressé.
+
+9
+
+16
+
+Amendé par le Prot. du 26 oct. 1990, en vigueur pour la Suisse depuis le 28 nov. 2002
+(RO 2004 4002).
+
+Aviation civile internationale. Conv.
+
 Art. 53
+
+0.748.0
 
 Participation sans droit de vote
 
@@ -1054,30 +1052,28 @@ rendre compte à l’Assemblée de toute infraction à la présente Convention,
 lorsqu’un Etat contractant n’a pas pris les mesures appropriées dans un délai
 raisonnable après notification de l’infraction;
 
-17
-
-0.748.0
 l)
-
-Aviation
 
 adopter, conformément aux dispositions du Chapitre VI de la présente Convention, des normes et des pratiques recommandées internationales; pour des
 raisons de commodité, les désigner comme Annexes à la présente Convention et notifier à tous les Etats contractants les dispositions prises;
 
 m) examiner les recommandations de la Commission de Navigation aérienne
 tendant à amender les Annexes et prendre toutes mesures utiles conformément aux dispositions du Chapitre XX;
+17
+
+0.748.0
 n)
 
-Art. 55
+Aviation
 
 examiner toute question relative à la Convention dont il est saisi par un Etat
 contractant.
+
+Art. 55
+
 Fonctions facultatives du Conseil
 
 Le Conseil peut:
-
-18
-
 a)
 
 s’il y a lieu et lorsque cela se révèle souhaitable à l’expérience, créer, sur une
@@ -1110,11 +1106,7 @@ comporter, pour le développement de la navigation aérienne internationale,
 des obstacles qui peuvent être évités et, après enquête, publier les rapports
 qui lui semblent indiqués.
 
-Aviation civile internationale. Conv.
-
-0.748.0
-
-Chapitre X: La Commission de Navigation aérienne
+Chapitre X La Commission de Navigation aérienne
 Art. 5610
 
 Nomination de la Commission
@@ -1128,6 +1120,17 @@ Art. 57
 Fonctions de la Commission
 
 La Commission de Navigation aérienne doit:
+10
+
+18
+
+Amendé par le Prot. du 6 oct. 1989, en vigueur pour la Suisse depuis le 18 avril 2005
+(RO 2005 3335).
+
+Aviation civile internationale. Conv.
+
+0.748.0
+
 a)
 
 examiner et recommander au Conseil, pour adoption, des modifications aux
@@ -1144,7 +1147,7 @@ donner des avis au Conseil sur la collecte et la communication aux Etats
 contractants de tous les renseignements qu’elle juge nécessaires et utiles au
 progrès de la navigation aérienne.
 
-Chapitre XI: Personnel
+Chapitre XI Personnel
 Art. 58
 
 Nomination du personnel
@@ -1159,18 +1162,7 @@ Caractère international du personnel
 Le Président du Conseil, le Secrétaire général et les autres membres du personnel ne
 doivent ni solliciter ni accepter d’instructions, dans l’exécution de leur tâche, d’aucune autorité extérieure à l’Organisation. Chaque Etat contractant s’engage à respecter pleinement le caractère international des fonctions du personnel et à ne chercher
 à influencer aucun de ses ressortissants dans l’exécution de sa tâche.
-
-10
-
-Amendé par le Prot. du 6 oct. 1989, en vigueur pour la Suisse depuis le 18 avril 2005
-(RO 2005 3335).
-
-19
-
-0.748.0
 Art. 60
-
-Aviation
 
 Immunités et privilèges du personnel
 
@@ -1181,7 +1173,13 @@ personnel correspondant d’autres organisations internationales publiques. Si u
 Secrétaire général et aux autres membres du personnel de l’Organisation seront les
 immunités et privilèges accordés aux termes de cet accord international général.
 
-Chapitre XII: Finances
+19
+
+0.748.0
+
+Aviation
+
+Chapitre XII Finances
 Art. 6111
 
 Budgets et répartition des dépenses
@@ -1205,30 +1203,31 @@ Chaque Etat contractant prend à sa charge les dépenses de sa propre délégati
 l’Assemblée ainsi que la rémunération, les frais de déplacement et autres dépenses
 de toute personne qu’il nomme pour siéger au Conseil, et des personnes qu’il propose comme membres ou désigne comme représentants dans tous comités ou commissions subsidiaires de l’Organisation.
 
-Chapitre XIII: Autres arrangements internationaux
+Chapitre XIII Autres arrangements internationaux
 Art. 64
 
 Arrangements en matière de sécurité
 
 Pour les questions aériennes de sa compétence qui concernent directement la sécurité mondiale, l’Organisation peut, par un vote de l’Assemblée, conclure des arrangements appropriés avec toute organisation générale établie par les nations du
 monde pour préserver la paix.
-11
-
-20
-
-Amendé par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956 et
-en vigueur depuis le 12 déc. 1956 (RO 1957 206; FF 1955 II 499).
-
-Aviation civile internationale. Conv.
-
 Art. 65
-
-0.748.0
 
 Arrangements avec d’autres organismes internationaux
 
 Le Conseil peut, au nom de l’Organisation, conclure avec d’autres organismes internationaux des accords en vue d’entretenir des services communs et d’établir des arrangements communs au sujet du personnel et peut, avec l’approbation de l’Assemblée, conclure tous autres arrangements de nature à faciliter le travail de l’Organisation.
+
+11
+
+20
+
+Amendé par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956, en vigueur
+depuis le 12 déc. 1956 (RO 1957 206; FF 1955 II 499).
+
+Aviation civile internationale. Conv.
+
 Art. 66
+
+0.748.0
 
 Fonctions relatives à d’autres accords
 
@@ -1240,13 +1239,14 @@ Transport aérien international, établis à Chicago le 7 décembre 1944, confor
 
 b)
 
-es membres de l’Assemblée et du Conseil qui n’ont pas accepté l’Accord relatif au Transit des Services aériens internationaux ou l’Accord relatif au
+Les membres de l’Assemblée et du Conseil qui n’ont pas accepté l’Accord
+relatif au Transit des Services aériens internationaux ou l’Accord relatif au
 Transport aérien international établis à Chicago le 7 décembre 1944, n’ont
 pas droit de vote sur les questions soumises à l’Assemblée ou au Conseil en
 vertu des dispositions de l’Accord en cause.
 
-Troisième partie: Transport aérien international
-Chapitre XIV: Renseignements et rapports
+Troisième partie Transport aérien international
+Chapitre XIV Renseignements et rapports
 Art. 67
 
 Communication de rapports au Conseil
@@ -1254,7 +1254,7 @@ Communication de rapports au Conseil
 Chaque Etat contractant s’engage à ce que ses entreprises de transport aérien international communiquent au Conseil, conformément aux règles établies par celui-ci,
 des rapports sur leur trafic, des statistiques sur leur prix de revient et des états financiers indiquant, notamment, le montant et la source de tous leurs revenus.
 
-Chapitre XV:
+Chapitre XV
 Aéroports et autres installations et services de navigation aérienne
 Art. 68
 
@@ -1266,21 +1266,21 @@ Art. 69
 
 Amélioration des installations et services de navigation aérienne
 
-Si le Conseil estime que les aéroports ou autres installations et services de navigation aérienne d’un Etat contractant, y compris ses services radioélectriques et météorologiques, ne suffisent pas à assurer l’exploitation sûre, régulière, efficace et éco12
+Si le Conseil estime que les aéroports ou autres installations et services de navigation aérienne d’un Etat contractant, y compris ses services radioélectriques et météorologiques, ne suffisent pas à assurer l’exploitation sûre, régulière, efficace et économique des services aériens internationaux existants ou projetés, il consulte l’Etat
+directement en cause et les autres Etats intéressés afin de trouver le moyen de remédier à la situation et il peut formuler des recommandations à cet effet. Aucun Etat
+contractant n’est coupable d’infraction à la présente Convention s’il omet de donner
+suite à ces recommandations.
+
+12
 
 RS 0.748.111.2
 
 21
 
 0.748.0
+Art. 70
 
 Aviation
-
-nomique des services aériens internationaux existants ou projetés, il consulte l’Etat
-directement en cause et les autres Etats intéressés afin de trouver le moyen de remédier à la situation et il peut formuler des recommandations à cet effet. Aucun Etat
-contractant n’est coupable d’infraction à la présente Convention s’il omet de donner
-suite à ces recommandations.
-Art. 70
 
 Financement des installations et services de navigation aérienne
 
@@ -1322,17 +1322,17 @@ Assistance technique et utilisation des revenus
 
 Lorsque le Conseil, à la demande d’un Etat contractant, avance des fonds ou fournit
 des aéroports ou d’autres installations et services en totalité ou en partie, l’arrangement peut prévoir, avec le consentement de cet Etat, une assistance technique dans la
+direction et l’exploitation des aéroports et autres installations et services, ainsi que le
+paiement, par prélèvement sur les revenus d’exploitation de ces aéroports et autres
+installations et services, des frais d’exploitation desdits aéroports et autres installations et services et des charges d’intérêt et d’amortissement.
 
 22
 
 Aviation civile internationale. Conv.
 
-0.748.0
-
-direction et l’exploitation des aéroports et autres installations et services, ainsi que le
-paiement, par prélèvement sur les revenus d’exploitation de ces aéroports et autres
-installations et services, des frais d’exploitation desdits aéroports et autres installations et services et des charges d’intérêt et d’amortissement.
 Art. 75
+
+0.748.0
 
 Reprise des installations et services fournis par le Conseil
 
@@ -1350,7 +1350,7 @@ Les fonds réunis par le Conseil par voie de remboursement effectué en vertu de
 75 et provenant de paiements d’intérêt et d’amortissement en vertu de l’art. 74 sont,
 dans le cas des avances financées à l’origine par des Etats en vertu de l’art. 73, restitués aux Etats pour lesquels des contributions ont été fixées à l’origine, proportionnellement à leurs contributions, selon la décision du Conseil.
 
-Chapitre XVI:
+Chapitre XVI
 Organisations d’exploitation en commun et services en pool
 Art. 77
 
@@ -1366,13 +1366,7 @@ Art. 78
 Rôle du Conseil
 
 Le Conseil peut suggérer aux Etats contractants intéressés de former des organisations conjointes pour exploiter des services aériens sur toute route ou dans toute région.
-
-23
-
-0.748.0
 Art. 79
-
-Aviation
 
 Participation aux organisations d’exploitation
 
@@ -1381,8 +1375,14 @@ plusieurs compagnies de transport aérien désignées par son gouvernement. Ces
 compagnies peuvent, à la discrétion exclusive de l’Etat intéressé, être propriété
 d’Etat, en tout ou partie, ou propriété privée.
 
-Quatrième partie: Dispositions finales
-Chapitre XVII: Autres accords et arrangements aéronautiques
+23
+
+0.748.0
+
+Aviation
+
+Quatrième partie Dispositions finales
+Chapitre XVII Autres accords et arrangements aéronautiques
 Art. 80
 
 Conventions de Paris et de La Havane
@@ -1411,31 +1411,35 @@ une entreprise de transport aérien d’un Etat contractant a assumé de telles 
 qu’il soit mis fin immédiatement à ces obligations et en tout cas fera en sorte qu’il y
 soit mis fin aussitôt que cela sera juridiquement possible après l’entrée en vigueur de
 la présente Convention.
-
-24
-
-Aviation civile internationale. Conv.
-
 Art. 83
-
-0.748.0
 
 Enregistrement des nouveaux arrangements
 
 Sous réserve des dispositions de l’article précédent, tout Etat contractant peut conclure des arrangements qui ne soient pas incompatibles avec les dispositions de la
 présente Convention. Tout arrangement de cette nature doit être enregistré immédiatement au Conseil, qui le rend public aussitôt que possible.
 Art. 83bis13
+a)
+
+13
+
+24
 
 Transfert de certaines fonctions et obligations
 
-a)
+Nonobstant les dispositions des art. 12, 30 31 et 32a, lorsqu’un aéronef immatriculé dans un Etat contractant est exploité en vertu d’un accord de lo-
 
-Nonobstant les dispositions des art. 12, 30 31 et 32a, lorsqu’un aéronef immatriculé dans un Etat contractant est exploité en vertu d’un accord de location, d’affrètement ou de banalisation de l’aéronef, ou de tout autre arrangement similaire, par un exploitant qui a le siège principal de son exploitation, ou à défaut, sa résidence permanente dans un autre Etat contractant,
+Introduit par le prot. du 6 oct. 1980, approuvé par l’Ass. féd. le 26 nov. 1984, en vigueur
+pour la Suisse depuis le 20 juin 1997 (RO 2004 3999 3995; FF 1984 I 666).
+
+Aviation civile internationale. Conv.
+
+0.748.0
+
+cation, d’affrètement ou de banalisation de l’aéronef, ou de tout autre arrangement similaire, par un exploitant qui a le siège principal de son exploitation, ou à défaut, sa résidence permanente dans un autre Etat contractant,
 l’Etat d’immatriculation peut, par accord avec cet autre Etat, transférer à celui-ci tout ou partie des fonctions et obligations que les art. 12, 30, 31 et 32a
 lui confèrent, à l’égard de cet aéronef, en sa qualité d’Etat d’immatriculation.
 L’Etat d’immatriculation sera dégagé de sa responsabilité en ce qui concerne
 les fonctions et obligations transférées.
-
 b)
 
 Le transfert ne portera pas effet à l’égard des autres Etats contractants avant
@@ -1449,7 +1453,7 @@ c)
 Les dispositions des al. a et b ci-dessus sont également applicables dans les
 cas envisagés à l’art. 77.
 
-Chapitre XVIII: Différends et manquements
+Chapitre XVIII Différends et manquements
 Art. 84
 
 Règlement des différends
@@ -1458,21 +1462,7 @@ Si un désaccord entre deux ou plusieurs Etats contractants à propos de l’int
 ce désaccord. Aucun membre du Conseil ne peut voter lors de l’examen par le Conseil d’un différend auquel il est partie. Tout Etat contractant peut, sous réserve de
 l’art. 85, appeler de la décision du Conseil à un tribunal d’arbitrage ad hoc établi en
 accord avec les autres parties au différend ou à la Cour permanente de Justice internationale14. Un tel appel doit être notifié au Conseil dans les soixante jours à compter de la réception de la notification de la décision du Conseil.
-
-13
-14
-
-Introduit par le prot. du 6 oct. 1980, approuvé par l’Ass. féd. le 26 nov. 1984 et
-en vigueur pour la Suisse depuis le 20 juin 1997 (RO 2004 3999 3995; FF 1984 I 666).
-Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
-justice, RS 0.193.501).
-
-25
-
-0.748.0
 Art. 85
-
-Aviation
 
 Procédure d’arbitrage
 
@@ -1482,6 +1472,20 @@ différend désigne un arbitre et ces arbitres désignent un surarbitre. Si l’
 contractants parties au différend n’a pas désigné d’arbitre dans les trois mois à
 compter de la date de l’appel, un arbitre sera choisi au nom de cet Etat par le Président du Conseil sur une liste de personnes qualifiées et disponibles tenue par le
 Conseil. Si, dans les trente jours, les arbitres ne peuvent se mettre d’accord sur un
+14
+15
+
+Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
+justice, RS 0.193.501).
+Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
+justice, RS 0.193.501).
+
+25
+
+0.748.0
+
+Aviation
+
 surarbitre, le Président du Conseil désigne un surarbitre choisi sur la liste susmentionnée. Les arbitres et le surarbitre se constituent alors en tribunal d’arbitrage. Tout
 tribunal d’arbitrage établi en vertu du présent article ou de l’article précédent détermine ses règles de procédure et rend ses décisions à la majorité des voix, étant entendu que le Conseil peut décider des questions de procédure dans le cas d’un retard
 qu’il estimerait excessif.
@@ -1495,8 +1499,8 @@ est conforme aux dispositions de la présente Convention conserve son effet, tan
 qu’elle n’a pas été infirmée en appel. Sur toute autre question, les décisions du Conseil sont suspendues en cas d’appel, jusqu’à ce qu’il soit statué sur l’appel. Les décisions de la Cour permanente de Justice internationale16 et celles d’un tribunal d’arbitrage sont définitives et obligatoires.
 Art. 87
 
-Sanctions à l’encontre d’une entreprise de transport aérien
-qui ne se conforme pas aux dispositions prévues
+Sanctions à l’encontre d’une entreprise de transport aérien qui ne se
+conforme pas aux dispositions prévues
 
 Chaque Etat contractant s’engage à ne pas permettre, dans l’espace aérien au-dessus
 de son territoire, l’exploitation d’une entreprise de transport aérien d’un Etat contractant, si le Conseil a décidé que cette entreprise ne se conforme pas à une décision
@@ -1508,21 +1512,7 @@ aux dispositions prévues
 
 L’Assemblée suspend le droit de vote à l’Assemblée et au Conseil de tout Etat contractant trouvé en infraction au regard des dispositions du présent chapitre.
 
-15
-16
-
-26
-
-Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
-justice, RS 0.193.501).
-Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
-justice, RS 0.193.501).
-
-Aviation civile internationale. Conv.
-
-0.748.0
-
-Chapitre XIX: Guerre
+Chapitre XIX Guerre
 Art. 89
 
 Guerre et état de crise
@@ -1531,7 +1521,18 @@ En cas de guerre, les dispositions de la présente Convention ne portent atteint
 liberté d’action d’aucun des Etats contractants concernés, qu’ils soient belligérants
 ou neutres. Le même principe s’applique dans le cas de tout Etat contractant qui proclame l’état de crise nationale et notifie ce fait au Conseil.
 
-Chapitre XX: Annexes
+16
+
+26
+
+Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de
+justice, RS 0.193.501).
+
+Aviation civile internationale. Conv.
+
+0.748.0
+
+Chapitre XX Annexes
 Art. 90
 
 Adoption et amendement des Annexes
@@ -1550,7 +1551,7 @@ b)
 Le Conseil notifie immédiatement à tous les Etats contractants l’entrée en
 vigueur de toute Annexe ou de tout amendement à une Annexe.
 
-Chapitre XXI: Ratifications, adhésions, amendements et dénonciations
+Chapitre XXI Ratifications, adhésions, amendements et dénonciations
 Art. 91
 
 Ratification de la Convention
@@ -1573,12 +1574,7 @@ c)
 
 Il incombe au Gouvernement des Etats-Unis d’Amérique de notifier au Gouvernement de chacun des Etats signataires et adhérents la date d’entrée en vigueur de la présente Convention.
 
-27
-
-0.748.0
 Art. 92
-
-Aviation
 
 Adhésion à la Convention
 
@@ -1593,7 +1589,12 @@ Etats-Unis d’Amérique et prend effet le trentième jour qui suit la réceptio
 de la notification par le Gouvernement des Etats-Unis d’Amérique, lequel en
 avise tous les Etats contractants.
 
+27
+
+0.748.0
 Art. 93
+
+Aviation
 
 Admission d’autres Etats
 
@@ -1604,6 +1605,10 @@ l’Assemblée pourra prescrire, étant entendu que dans chaque cas l’assentim
 tout Etat envahi ou attaqué au cours de la présente guerre par l’Etat qui demande son
 admission sera nécessaire.
 Art. 94
+
+Amendement de la Convention
+
+a)
 
 Toute proposition d’amendement à la présente Convention doit être approuvée par les deux tiers de l’Assemblée et entre alors en vigueur à l’égard des
 Etats qui ont ratifié cet amendement, après sa ratification par le nombre
@@ -1620,12 +1625,6 @@ de l’Organisation et partie à la Convention.
 
 Art. 95
 
-28
-
-Amendement de la Convention
-
-a)
-
 Dénonciation de la Convention
 
 a)
@@ -1638,12 +1637,10 @@ b)
 
 La dénonciation prend effet un an après la date de réception de la notification et ne vaut qu’à l’égard de l’Etat qui a effectué la dénonciation.
 
-Aviation civile internationale. Conv.
-
-0.748.0
-
-Chapitre XXII: Définitions
+Chapitre XXII Définitions
 Art. 96
+
+28
 
 Aux fins de la présente Convention
 
@@ -1668,6 +1665,10 @@ d)
 l’embarquement ou le débarquement de passagers, de marchandises ou de
 courrier.
 
+Aviation civile internationale. Conv.
+
+0.748.0
+
 Signature de la Convention
 En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés, signent la présente
 Convention au nom de leurs Gouvernements respectifs aux dates figurant en regard
@@ -1679,8 +1680,8 @@ présente Convention ou y adhéreront. La présente Convention sera ouverte à l
 
 17
 
-Amendé par le prot. du 30 sept. 1977, approuvé par l’Ass. féd. le 12 déc. 1979 et en
-vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1).
+Amendé par le prot. du 30 sept. 1977, approuvé par l’Ass. féd. le 12 déc. 1979, en vigueur
+pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1).
 
 29
 
@@ -1688,7 +1689,7 @@ vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1)
 
 Aviation
 
-Annexes
+Annexes18
 1. Les annexes à la Convention relative à l’aviation civile internationale en vigueur
 sont les éditions suivantes:
 Annexe 1
@@ -1702,19 +1703,19 @@ Annexe 2
 Règles de l’air
 
 Dixième édition, juillet 2005; applicable depuis le 24 novembre 2005
-Dernier amendement: no 44, 13 novembre 2014
+Dernier amendement: no 45, 10 novembre 2016
 Annexe 3
 
 Assistance météorologique à la navigation aérienne internationale
 
-Dix-huitième édition, juillet 2013; applicable depuis le 14 novembre 2013
-Dernier amendement: no 76, 14 novembre 2013
+Dix-neuvième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
 Annexe 4
 
 Cartes aéronautiques
 
 Onzième édition, juillet 2009; applicable depuis le 19 novembre 2009
-Dernier amendement: no 58, 13 novembre 2014
+Dernier amendement: no 59, 10 novembre 2016
 Annexe 5
 
 Unités de mesure à utiliser dans l’exploitation en vol et au sol
@@ -1725,23 +1726,30 @@ Annexe 6
 
 Exploitation technique des aéronefs
 
-Partie 1: Aviation de transport commercial international – Avions
-Neuvième édition, juillet 2010; applicable depuis le 18 novembre 2010
-Dernier amendement: no 38, 13 novembre 2014
+Partie 1: Aviation de transport commercial international - Avions
+Dixième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
 Partie 2: Aviation générale international – Avions
-Huitième édition, juillet 2014; applicable depuis le 13 novembre 2014
-Dernier amendement: no 33, 13 novembre 2014
-Partie 3: Vols internationaux d’hélicoptères
-Septième édition, juillet 2010; applicable depuis le 18 novembre 2010
-Dernier amendement: no 19, 13 novembre 2014
+Neuvième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
+
+18
 
 30
 
+Ces annexes ne sont pas publiées au RO (RO 1999 2691 2692, 2002 2604 2726, 2006 87,
+2008 2941, 2011 3617, 2016 1325 3807 4791). Elles peuvent être consultées sur le site de
+l’OFAC, www.bazl.admin.ch, ou obtenues auprès de l’OACI, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7,
+www.icao.int.
+
 Aviation civile internationale. Conv.
 
-Annexe 7
-
 0.748.0
+
+Partie 3: Vols internationaux d’hélicoptères
+Huitième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
+Annexe 7
 
 Marques de nationalité et d’immatriculation des aéronefs
 
@@ -1752,7 +1760,7 @@ Annexe 8
 Navigabilité des aéronefs
 
 Onzième édition, juillet 2010; applicable depuis le 18 novembre 2010
-Dernier amendement: no 104, 14 novembre 2013
+Dernier amendement: no 105-A, 10 novembre 2016
 Annexe 9
 
 Facilitation
@@ -1765,34 +1773,34 @@ Télécommunications aéronautiques
 
 Volume I: Aides radio à la navigation
 Sixième édition, juillet 2006; applicable depuis le 23 novembre 2006
-Dernier amendement: no 89, 13 novembre 2014
+Dernier amendement: no 90, 10 novembre 2016
 Volume II: Procédures de télécommunication, y compris celles qui ont le caractère
 de procédures pour les services de navigation aérienne
-Sixième édition, juillet 2001; applicable depuis le 1er novembre 2001
-Dernier amendement: no 89, 13 novembre 2014
+Septième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
 Volume III: Systèmes de télécommunication (Partie 1 – Systèmes de communication
 de données numériques; Partie 2 – Systèmes de communications vocales)
 Deuxième édition, juillet 2007; applicable depuis le 22 novembre 2007
-Dernier amendement: no 88-A, 13 novembre 2013
+Dernier amendement: no 90, 10 novembre 2016
 Volume IV: Systèmes de surveillance et anticollision
 Cinquième édition, juillet 2014; applicable depuis le 13 novembre 2014
 Dernier amendement: no 89, 13 novembre 2014
 Volume V: Emploi du spectre des radiofréquences aéronautiques
 Troisième édition, juillet 2013; applicable depuis le 14 novembre 2013
 Dernier amendement: no 88-A, 13 novembre 2014
-Annexe 11
-
-Services de la circulation aérienne
-
-Treizième édition, juillet 2001; applicable depuis le 1er novembre 2001
-Dernier amendement: no 49, 14 novembre 2013
 
 31
 
 0.748.0
-Annexe 12
+Annexe 11
 
 Aviation
+
+Services de la circulation aérienne
+
+Quatorzième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
+Annexe 12
 
 Recherches et sauvetage
 
@@ -1802,24 +1810,24 @@ Annexe 13
 
 Enquêtes sur les accidents et incidents d’aviation
 
-Dixième édition, juillet 2010; applicable depuis le 18 novembre 2010
-Dernier amendement: no 14, 14 novembre 2013
+Onzième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
 Annexe 14
 
 Aérodromes
 
 Volume I: Conception et exploitation technique des aérodromes
-Sixième édition, juillet 2013; applicable depuis le 14 novembre 2013
-Dernier amendement: no 11-B, 13 novembre 2014
+Septième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
 Volume II: Hélistations
 Quatrième édition, juillet 2013; applicable depuis le 14 novembre 2013
-Dernier amendement: no 6, 13 novembre 2014
+Dernier amendement: no 7, 10 novembre 2016
 Annexe 15
 
 Services d’information aéronautique
 
-Quatorzième édition, juillet 2013; applicable depuis le 14 novembre 2013
-Dernier amendement: no 38, 13 novembre 2014
+Quinzième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dernier amendement: –
 Annexe 16
 
 Protection de l’environnement
@@ -1836,20 +1844,20 @@ Sûreté
 
 Neuvième édition, mars 2011; applicable depuis le 1er juillet 2011
 Dernier amendement: no 14, 14 novembre 2014
-Annexe 18
-
-Sécurité du transport aérien des marchandises dangereuses
-
-Quatrième édition, juillet 2011; applicable depuis le 17 novembre 2011
-Dernier amendement: no 12, 12 novembre 2015
 
 32
 
 Aviation civile internationale. Conv.
 
-Annexe 19
+Annexe 18
 
 0.748.0
+
+Sécurité du transport aérien des marchandises dangereuses
+
+Quatrième édition, juillet 2011; applicable depuis le 17 novembre 2011
+Dernier amendement: no 12, 12 novembre 2015
+Annexe 19
 
 Gestion de la sécurité
 
@@ -1861,14 +1869,7 @@ qui est une langue officielle de l’Organisation de l’aviation civile interna
 (OACI).
 3. Le texte des annexes et de leurs amendements est accessible sur le site web de
 l’office fédéral de l’aviation civile (OFAC). Il peut d’autre part être obtenu contre
-paiement auprès de l’OACI.18
-
-18
-
-Ces annexes ne sont pas publiées au RO (RO 1999 2691 2692, 2002 2604 2726, 2006 87,
-2008 2941, 2011 3617, 2016 1325 3807). Elles peuvent être consultées sur le site de
-l’OFAC, www.bazl.admin.ch, ou obtenues auprès de l’OACI, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7,
-www.icao.int.
+paiement auprès de l’OACI.
 
 33
 
