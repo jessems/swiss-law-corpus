@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "720.110"
 title: "Regolamento sul demanio pubblico"
 lang: "it"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/118643/it"
+version: "2016-11-11"
+source: "https://www.lexfind.ch/tolv/118647/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21521"
 format: "pdf"
 ---
@@ -78,8 +78,6 @@ Art. modificato dal R 14.1.2000; in vigore dal 1.1.2000 - BU 2000, 3.
 6
 Cpv. modificato dal R 12.1.2010; in vigore dal 15.1.2010 - BU 2010, 6; precedente modifica: BU 2007, 619.
 
-1
-
 3L’alienazione
 
 avviene di regola previa pubblica sollecitazione d’offerte; fanno eccezione
@@ -101,111 +99,68 @@ Art. 8
 dell'autorizzazione o della concessione.
 Art. 9
 Art. 10
-Tasse:
-a) ammontare
-12
-Art. 11
-a)
 
-10
-
-1Per l’uso del demanio pubblico le tasse sono fissate come segue:
-
-Occupazione di strade, piazze e altri fondi
-1. pozzetti, camere, cabine elettriche e
-telefoniche
-– opere sino a 1 mq di superficie (tassa unica)
-– opere di dimensioni superiori (tassa unica)
-2. condotte (aeree o sotterranee) di acqua, gas,
-elettricità, fognatura, servizi telecomunicazione
-(tassa unica)
-3. aree di cantiere/deposito, ponteggi e
-impalcature
-– all’interno del campo stradale, al giorno
-– fuori dal campo stradale, al giorno
-4.infrastrutture per esercizi pubblici o altre attività
-commerciali (tavolini, banconi, bancarelle,
-edicole e simili)
-– durature o permanenti, all’anno
-
-5. pannelli pubblicitari, all’anno
-6. insegne, cassoni bifacciali e simili, all’anno
-7. posteggio ad uso esclusivo
-– all’interno dell’abitato, all’anno
-– fuori dall’abitato, all’anno
-8. parcheggio pubblico a pagamento, all’anno
-
-c)
+al
 
 rilascio
+
+10
 
 …
 11
 …
 
-– provvisorie, al giorno
-
-b)
-
-al
-
-Appoggio ad opere cantonali
-1. solette e simili (tassa unica)
-2. cancelli, cinte e simili (tassa unica)
-Occupazione di corsi d’acqua, laghi e rive
-1. coperture di corsi d’acqua con ponti,
-
-fr. 200.–
-fr. 200.–
-da fr. 12.– a fr. 20
-
+Tasse:
+a) ammontare
+12
+1Per l’uso del demanio pubblico le tasse sono fissate come segue:
+Art. 11
+a) Occupazione di strade, piazze e altri
+fondi
+1. pozzetti, camere, cabine elettriche
+e telefoniche
+– opere sino a 1 mq di superficie,
+da fr. 20.– a fr. 30.–
 a corpo
+all’anno
+– opere di dimensioni superiori,
+da fr. 20.– a fr. 30.–
 il mq
+all’anno
+2. condotte (aeree o sotterranee) di
+acqua, gas, elettricità,
+teleriscaldamento, fognatura, servizi
+di telecomunicazione
+– in generale, all’anno
+da fr. 1.50 a fr. 3.00
 il ml
-
+– allacciamenti di poca entità (tassa da fr. 15.– a fr. 30.–
+il ml
+unica)
+3. sonde geotermiche (tassa unica) fr. 300.–
+a corpo
+4. aree di cantiere/deposito, ponteggi
+e impalcature
+– all’interno del campo stradale, al
 da fr. 0.60 a fr. 1.00
-da fr. 0.30 a fr. 0.50
-
 il mq
+giorno
+– fuori dal campo stradale, al giorno da fr. 0.30 a fr. 0.50
 il mq
-
-da fr. 10.– a fr.
-300.–
-da fr. 2.– a fr.
-10.–
-da fr. 400.– a fr.
-600.–
-da fr. 300.– a fr.
-500.–
-
+5. infrastrutture per esercizi pubblici o
+altre attività commerciali (tavolini,
+banconi, bancarelle, edicole e simili)
+– durature o permanenti, all’anno
+da fr. 10.– a fr. 300.– il mq
+– provvisorie, al giorno
+da fr. 2.– a fr. 10.–
 il mq
-
-da fr. 720.– a fr.
-6000.–
-da fr. 300.– a fr.
-800.–
-da fr. 200.– a fr.
+6. pannelli pubblicitari, all’anno
+da fr. 500.– a fr.
+a corpo
 1200.–
-
-a corpo
-
-fr. 150.–
-fr. 20.–
-
-il ml
-il ml
-
-da fr. 12.– a fr. 20.–
-
-il mq
-
-il mq
-a corpo
-a corpo
-
-a corpo
-a corpo
-
+7. insegne, cassoni bifacciali e simili, da fr. 300.– a fr. 500.– a corpo
+all’anno
 7
 
 Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
@@ -218,117 +173,116 @@ Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modifica: BU 2000,
 3.
 12
-Art. modificato dal R 9.5.2006; in vigore dal 1.7.2006 - BU 2006, 170; precedenti modifiche: BU 2000, 3;
-BU 2003, 351.
+Cpv. modificato dal R 9.11.2016; in vigore dall’11.11.2016 - BU 2016, 466.
 8
 
-2
+8. posteggio ad uso esclusivo
+– all’interno dell’abitato, all’anno
 
-passerelle simili, all’anno
-2. terrazze, giardini, orti, piscine e altre opere
-– ad uso privato, all’anno
-– ad uso commerciale (alberghi, ristoranti,
-campeggi, ecc), all’anno
-3. impianti per lo stazionamento di natanti
-– impianti collettivi (porti) in generale, all’anno
-
-– impianti collettivi (porti) dopo la durata di
-ammortamento stabilita nel piano di
-finanziamento, all’anno
-
-d)
-
-– pontili, darsene e porticcioli ad uso privato,
+da fr. 720.– a fr.
+a corpo
+6000.–
+– fuori dall’abitato, all’anno
+da fr. 300.– a fr. 800.– a corpo
+9. parcheggio pubblico a pagamento, da fr. 200.– a fr.
+a corpo
 all’anno
-– pontili, darsene e porticcioli ad uso
+1200.–
+b) Appoggio ad opere cantonali
+1. solette e simili (tassa unica)
+fr. 150.–
+il ml
+2. cancelli, cinte e simili (tassa unica) fr. 20.–
+il ml
+c) Occupazione di corsi d’acqua, laghi e
+rive
+1. coperture di corsi d’acqua con
+da fr. 15.– a fr. 30.–
+il mq
+ponti, passerelle simili, all’anno
+2. terrazze, giardini, orti, piscine e
+altre opere
+– ad uso privato, all’anno
+fr. 42.–
+il mq
+– ad uso commerciale (alberghi,
+fr. 56.–
+il mq
+ristoranti, campeggi, ecc), all’anno
+3. impianti per lo stazionamento di
+natanti
+– impianti collettivi (porti) in generale, dal 6% all’8% dei
+all’anno
+proventi lordi annuali
+risultanti dall’esercizio
+del porto
+– impianti collettivi (porti) dopo la
+dal 9% al 15% dei
+durata di ammortamento stabilita nel proventi lordi annuali
+piano di finanziamento, all’anno
+risultanti dall’esercizio
+del porto
+– pontili, darsene e porticcioli ad uso fr. 42.–
+il mq
+privato, all’anno
+– pontili, darsene e porticcioli ad uso fr. 56.–
+il mq
 commerciale, all’anno
 – boe, all’anno
+fr. 800.–
+a corpo
 – pali di attracco e anelli, all’anno
+fr. 300.–
+a corpo
 – binari, sollevatori, all’anno
+fr. 600.–
+a corpo
 4. infrastrutture per l’accesso ai laghi
-– pontili e scale ad uso privato, all’anno
-– pontili e scale ad uso commerciale, all’anno
+– pontili e scale ad uso privato,
+fr. 42.–
+il mq
+all’anno
+– pontili e scale ad uso commerciale, fr. 56.–
+il mq
+all’anno
 – rampe, scivoli, all’anno
+fr. 400.–
+a corpo
 5. impianti di demarcazione
 – boe di demarcazione, all’anno
+fr. 100.–
+a corpo
 – collane, all’anno
+fr. 10.–
+il ml
 – pali di direzione, all’anno
+fr. 100.–
+a corpo
 6. stabilimenti balneari
 – pubblici a pagamento, all’anno
+fr. 60.–
+il ml
 – campeggi, all’anno
+fr. 200.–
+il ml
 7. zattere, all’anno
-8. condotte subacquee (tassa unica)
-Espansione di acqua in impianti edificati sulla
-proprietà privata, all’anno
-
-fr. 36.–
-fr. 48.–
-
+fr. 56.–
 il mq
-il mq
-
-dal 6% all’8% dei
-proventi lordi annuali
-risultanti dall’esercizio
-del porto
-dal 9% al 15% dei
-proventi lordi annuali
-risultanti dall’esercizio
-del porto
-fr. 36.–
-
-il mq
-
-fr. 48.–
-
-il mq
-
-fr. 700.–
-fr. 300.–
-fr. 600.–
-
-a corpo
-a corpo
-a corpo
-
-fr. 36.–
-fr. 48.–
-fr. 400.–
-
-il mq
-il mq
-a corpo
-
-fr. 100.–
-fr. 10.–
-fr. 70.–
-
-a corpo
+8. condotte subacquee (tassa unica) fr. 5.–
 il ml
-a corpo
-
-fr. 50.–
-fr. 150.–
-fr. 48.–
-fr. 5.–
+d) Espansione di acqua in impianti
 da fr. 1.– a fr. 50.–
-
-il ml
-il ml
 il mq
-il ml
-il mq
-
-13
-
-2Gli
-
-usi non contemplati nel capoverso precedente sono soggetti ad una tassa fissata in
+edificati sulla proprietà privata,
+all’anno
+2Gli usi non contemplati nel capoverso precedente sono soggetti ad una tassa fissata in
 corrispondenza del 6% del valore del bene demaniale. Per gli usi a scopo commerciale è applicabile
 un tasso dell’8%. Il valore del bene demaniale è determinato secondo i criteri applicabili in ambito
 espropriativo.
 3In ogni caso la tassa demaniale non può essere inferiore a fr. 100.--.
-4L’applicazione delle clausole di indicizzazione nei casi singoli compete all’UD.14
+
+4L’applicazione delle clausole di indicizzazione nei casi singoli compete all’UD.13
+
 b) pagamento
 1Le tasse di utilizzazione sono esigibili in via anticipata.
 Art. 12
@@ -344,57 +298,65 @@ collette, distribuzione di manifesti e simili;
 2. gli impianti e le attrezzature di pubblica utilità, come passeggiate e aree di svago pubbliche,
 debarcaderi e impianti di cantiere per la navigazione pubblica di linea, fermate e pensiline d’attesa
 per le linee terrestri del trasporto pubblico, pontili per l’attracco pubblico e temporaneo di natanti e
-
-13
-14
-
-Cpv. modificato dal R 8.2.2011; in vigore dal 1.3.2011 - BU 2011, 102; precedente modifica: BU 2010, 6.
-Cpv. introdotto dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
-
-3
-
 posteggi pubblici se gratuiti, condotte pubbliche per l’acqua ed il gas, cavi aerei o sotterranei
-15
+14
 pubblici, posa containers per la raccolta di rifiuti.
-
-2…16
+15
+2…
 3I beneficiari dell’esenzione non possono consentire a terzi usi che, secondo la legge ed il presente
-
 regolamento, sarebbero suscettibili di imposizione; la violazione di tale divieto può comportare la
 revoca dell’autorizzazione o della concessione o del contratto di diritto amministrativo.
-4L’istante deve motivare e comprovare la sua richiesta.17
+4L’istante deve motivare e comprovare la sua richiesta.16
 5Il beneficiario è poi tenuto a fornire in ogni momento, a semplice richiesta dell’Ufficio del demanio, la
-18
+17
 prova della sussistenza dei requisiti che hanno giustificato l’esenzione.
 d) ...
 Art. 13a
 
-19
+18
 
 …
 
 Pannelli pubblicitari sulle strade
 cantonali in zona edificabile
-20
+19
 Art. 13b 1Il Comune, prima di rilasciare l’autorizzazione all’uso speciale del demanio per pannelli
-pubblicitari, posati sulle strade cantonali, all’interno delle zone edificabili, deve richiedere il preavviso
-delle autorità cantonali competenti ai sensi dell’art. 8 del presente regolamento.
-2L’avviso dell’autorità cantonale viene rilasciato entro 30 giorni dalla ricezione degli atti, salvo proroghe
-per giustificati motivi; l’autorità cantonale può chiedere che l’autorizzazione sia sottoposta ad oneri ed
-anche opporsi al suo rilascio, in particolare per motivi di sicurezza stradale o per incompatibilità con
-altri usi, presenti o futuri del fondo.
-3Copia dell’autorizzazione rilasciata dal Comune dev’essere poi notificata all’Ufficio del demanio, con
-indicazione dei modi e termini di ricorso.
-4La riversione al Cantone della metà delle tasse così riscosse è effettuata semestralmente, entro il 31
-maggio ed il 30 novembre di ogni anno.
+pubblicitari, posati sulle strade cantonali all’interno delle zone edificabili, deve ottenere il consenso
+delle autorità cantonali competenti, che possono stabilire oneri e condizioni.
+2Copia dell’autorizzazione rilasciata dal Comune viene notificata all’Ufficio del demanio per il riparto
+annuale dei proventi.
 Tasse di giudizio e spese
-1…21
+1…20
 Art. 14
 2Nell’atto di autorizzazione o concessione sono conteggiate a parte le spese speciali, ad esempio
 quelle per l’elaborazione di perizie o per accertamenti che domandano conoscenze tecniche
 particolari, il richiedente dev’essere preventivamente informato sulle spese presumibili e di regola
-22
+21
 invitato ad effettuare un congruo anticipo.
+
+13
+
+Cpv. introdotto dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modifica: BU
+2000, 3.
+15
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modifica: BU 2000,
+3.
+16
+Cpv. introdotti dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+17
+Cpv. introdotti dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+18
+Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modifica: BU 2000,
+2000, 3.
+19
+Art. modificato dal R 9.11.2016; in vigore dall’11.11.2016 - BU 2016, 466; prec modifica: BU 2000, 3.
+20
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+21
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+14
+
 Costruzioni e opere esistenti
 1Possono in particolare essere mantenute conformemente all’articolo 28 della Legge sul
 Art. 15
@@ -406,42 +368,12 @@ Entrata in vigore
 1È abrogato il regolamento d’esecuzione della Legge sul demanio pubblico del 24 giugno
 Art. 16
 1987.
-
-15
-
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modifica: BU
-2000, 3.
-16
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modifica: BU 2000,
-3.
-17
-Cpv. introdotti dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
-18
-Cpv. introdotti dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
-19
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modifica: BU 2000,
-2000, 3.
-20
-Art. introdotto dal R 14.1.2000; in vigore dal 1.1.2000 - BU 2000, 3.
-21
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
 22
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
-
-4
-
-2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi
-
 Cantone Ticino ed entra immediatamente in vigore.
-
-23
-
-e degli atti esecutivi del
 
 Pubblicato nel BU 1994, 454.
 
-23
+22
 
 Entrata in vigore: 2 settembre 1994 - BU 1994, 454.
-
-5
