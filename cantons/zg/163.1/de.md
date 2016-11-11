@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "163.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/163.1/versions/883/show_as_json"
+version: "2016-11-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/163.1/versions/1571/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20349"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen un
 
 (EG BGFA)
 
-Vom 25. April 2002 (Stand 1. Januar 2011)
+Vom 25. April 2002 (Stand 12. November 2016)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf das Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte[^1] sowie § 41 Bst. b der Kantonsverfassung[^2],
+gestützt auf das Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte[^1] sowie auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^2], \*
 
 beschliesst:
 
@@ -37,7 +37,7 @@ beschliesst:
 - b) Anwältinnen und Anwälte aus Mitgliedstaaten der EU im Rahmen des freien Dienstleistungsverkehrs gemäss Art. 21 ff. BGFA,
 - c) Anwältinnen und Anwälte aus Mitgliedstaaten der EU gemäss Art. 27 ff. BGFA.
 
-<sup>2</sup> Rechtsanwältinnen und Rechtsanwälten, die in einem kantonalen Anwaltsregister eingetragen sind, wird auf Gesuch die Bewilligung (Substitutionsbewilligung) erteilt, die bei ihnen tätigen juristischen Praktikantinnen und Praktikanten unter ihrer Leitung und Verantwortung zur Prozessvertretung im Kanton Zug einzusetzen, sofern diese die Voraussetzungen von Art. 7 Abs.1 lit. a und Art. 8 Abs.1 lit. a – d BGFA erfüllen. Die Bewilligung wird für höchstens drei Jahre erteilt und kann in Härtefällen verlängert bzw. bei begründetem Anlass entzogen werden.
+<sup>2</sup> Rechtsanwältinnen und Rechtsanwälten, die in einem kantonalen Anwaltsregister eingetragen sind, wird auf Gesuch die Bewilligung (Substitutionsbewilligung) erteilt, die bei ihnen tätigen juristischen Praktikantinnen und Praktikanten unter ihrer Leitung und Verantwortung zur Prozessvertretung im Kanton Zug einzusetzen, sofern diese die Voraussetzungen von Art. 7 Abs. 1 lit. a bzw. Art. 7 Abs. 3 und Art. 8 Abs. 1 lit. a–d BGFA erfüllen. Die Bewilligung wird für höchstens drei Jahre erteilt und kann in Härtefällen verlängert bzw. bei begründetem Anlass entzogen werden. \*
 
 ###### § 3 Begriff der Berufsausübung und Umfang des Anwaltsmonopols
 
@@ -45,13 +45,17 @@ beschliesst:
 
 <sup>2</sup> Die Berufsausübung bleibt den Berechtigten gemäss § 2 vorbehalten, soweit die Prozessgesetze nichts anderes bestimmen.
 
+###### § 3a \* Administrativverfahren
+
+<sup>1</sup> Für das Administrativverfahren gelten die Verfahrensvorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^3] vom 1. April 1976 sinngemäss.
+
 ###### § 4 Eintragung und Löschung im Anwaltsregister bzw. in der öffentlichen Liste
 
 <sup>1</sup> Für die Eintragung und Löschung im Anwaltsregister bzw. in der öffentlichen Liste gelten die bundesrechtlichen Vorschriften.
 
-<sup>2</sup> Wer sich eintragen lassen will, hat die gesetzlichen Voraussetzungen nachzuweisen. Wer im zugerischen Anwaltsregister eingetragen ist, hat im Geschäftsverkehr auf dem Briefpapier zu vermerken: «Eingetragen im Anwaltsregister des Kantons Zug».
+<sup>2</sup> Wer sich eintragen lassen will, hat die gesetzlichen Voraussetzungen nachzuweisen. Wer im zugerischen Anwaltsregister eingetragen ist, hat im elektronischen und schriftlichen Geschäftsverkehr zu vermerken: «Eingetragen im Anwaltsregister des Kantons Zug». \*
 
-<sup>3</sup> Im Hinblick auf eine administrative Löschung gelten, soweit die eingetragene Person nicht selber auf die Eintragung verzichtet, sinngemäss die Vorschriften des Disziplinarverfahrens.
+<sup>3</sup> … \*
 
 ###### § 5 Zuständigkeit für die Führung des Registers und der Liste
 
@@ -64,6 +68,8 @@ beschliesst:
 <sup>1</sup> Zur zugerischen Anwaltsprüfung werden Bewerberinnen und Bewerber zugelassen, welche mit Ausnahme des Examens die Voraussetzungen von Art. 7 und diejenigen von Art. 8 Abs. 1 lit. a – c BGFA erfüllen.
 
 <sup>2</sup> Die Mindestdauer des Praktikums beträgt ein Jahr. Davon sind sechs Monate unter der Aufsicht einer in einem kantonalen Anwaltsregister eingetragenen Rechtsanwältin bzw. eines Rechtsanwaltes oder in der Rechtspflege zu absolvieren. Im Übrigen genügt die Aufsicht einer Person mit Anwaltspatent. Sechs Monate des Praktikums sind im Kanton Zug zu absolvieren.
+
+<sup>3</sup> Wer früher bereits definitiv abgewiesen worden ist, kann nicht mehr zur Prüfung zugelassen werden, wobei auch ausserkantonale Abweisungen zu berücksichtigen sind. \*
 
 ###### § 7 Anwaltsprüfungskommission
 
@@ -79,13 +85,18 @@ beschliesst:
 
 - a) entscheidet über die Zulassung zur zugerischen Anwaltsprüfung, zur Eignungsprüfung gemäss Art. 31 BGFA sowie zum Gespräch gemäss Art. 32 BGFA,
 - b) führt die Prüfungen und das Gespräch gemäss lit. a durch,
-- c) erteilt das Anwaltspatent und den Ausweis über die Befähigung zur Beurkundung, über die bestandene Eignungsprüfung und über das erfolgreich absolvierte Gespräch.
+- c) \* erteilt das Anwaltspatent und den Ausweis über die Befähigung zur Beurkundung, über die bestandene Eignungsprüfung und über das erfolgreich absolvierte Gespräch;
+- d) \* entscheidet über die Aberkennung des Anwaltspatents gemäss § 9 Abs. 2.
 
 <sup>2</sup> Das Obergericht regelt die Einzelheiten durch Verordnung.
 
 ###### § 9 Anwaltspatent
 
 <sup>1</sup> Das von der Anwaltsprüfungskommission aufgrund der bestandenen Prüfung erteilte Anwaltspatent berechtigt die Inhaberin bzw. den Inhaber, unter der Berufsbezeichnung «Rechtsanwältin» bzw. «Rechtsanwalt» aufzutreten und erbringt den Nachweis der fachlichen Voraussetzungen im Sinne von Art. 7 BGFA für die Eintragung im kantonalen Anwaltsregister.
+
+<sup>2</sup> Das Anwaltspatent kann aberkannt werden, wenn die Zulassung zur Anwaltsprüfung mit falschen Angaben erwirkt worden ist. \*
+
+<sup>3</sup> Die Berechtigung zur Führung des Titels gemäss Abs. 1 kann befristet oder unbefristet entzogen werden, wenn strafrechtliche Verurteilungen vorliegen, welche die Vertrauenswürdigkeit als Rechtsanwältin bzw. Rechtsanwalt beeinträchtigen. \*
 
 # 3. Anwaltshonorar
 
@@ -127,6 +138,7 @@ beschliesst:
 - b) entscheidet über Eintragung und Löschung im Register und in der öffentlichen Liste,
 - c) erteilt und entzieht die Substitutionsbewilligung,
 - d) wacht über die Einhaltung der Berufspflichten durch die Rechtsanwältinnen und Rechtsanwälte, welche zur Berufsausübung gemäss § 2 im Kanton Zug berechtigt sind,
+- d1) \* entscheidet über den Entzug der Berechtigung zur Führung des Titels gemäss § 9 Abs. 3.
 - e) ist zuständig für die Entbindung der Rechtsanwältinnen und Rechtsanwälte vom Berufsgeheimnis,
 - f) erteilt die Ermächtigung zur öffentlichen Beurkundung,
 - g) wacht über die Beurkundungstätigkeit der zur öffentlichen Beurkundung ermächtigten Rechtsanwältinnen und Rechtsanwälte,
@@ -143,6 +155,8 @@ beschliesst:
 <sup>1</sup> Wer sich durch das Verhalten einer Rechtsanwältin oder eines Rechtsanwaltes verletzt fühlt, kann bei der Aufsichtskommission Anzeige erstatten.
 
 ###### § 16 Disziplinarverfahren
+
+<sup>1a</sup> Das Disziplinarverfahren wird durch formellen Beschluss der Aufsichtskommission eröffnet. Der Beschluss wird der betroffenen Rechtsanwältin bzw. dem betroffenen Rechtsanwalt schriftlich mitgeteilt. Die Kompetenz kann an die Präsidentin bzw. den Präsidenten delegiert werden. \*
 
 <sup>1</sup> Die Aufsichtsbehörde stellt den Sachverhalt von Amtes wegen fest.
 
@@ -194,7 +208,7 @@ beschliesst:
 
 ###### § 22 Verfahrensvorschriften
 
-<sup>1</sup> Auf das Beschwerdeverfahren und das Wiederaufnahmeverfahren sind im Übrigen die entsprechenden Bestimmungen der Strafprozessordnung[^3] sinngemäss anwendbar.
+<sup>1</sup> Auf das Beschwerdeverfahren und das Wiederaufnahmeverfahren sind im Übrigen die entsprechenden Bestimmungen der Strafprozessordnung[^4] sinngemäss anwendbar.
 
 ###### § 23 Publikation
 
@@ -213,7 +227,7 @@ beschliesst:
 
 ###### § 24 Gebühren
 
-<sup>1</sup> Die Behörden erheben für die Amtshandlungen, die sie aufgrund dieses Gesetzes vornehmen, Kosten. Die Eintragungen im Anwaltsregister und in der öffentlichen Liste sind kostenlos. \*
+<sup>1</sup> Die Behörden erheben Gebühren für die Amtshandlungen, die sie aufgrund dieses Gesetzes vornehmen. \*
 
 <sup>2</sup> Das Obergericht legt die Gebühren fest, die für die einzelnen Amtshandlungen zu erheben sind.
 
@@ -250,13 +264,9 @@ beschliesst:
 
 <sup>2</sup> Für den Nachweis gemäss Abs. 1 genügt in der Regel eine schriftliche Erklärung der betroffenen Rechtsanwältin bzw. des betroffenen Rechtsanwaltes; es erfolgt eine Aufforderung mittels Publikation.
 
-###### § 30 Zulassung zur Anwaltsprüfung
+###### § 30 \* …
 
-<sup>1</sup> Während eines Jahres nach Inkrafttreten dieses Gesetzes werden auch Bewerberinnen und Bewerber zur Anwaltsprüfung zugelassen, welche hinsichtlich des Praktikums lediglich die Voraussetzungen gemäss bisherigem Recht (§ 3 Abs. 1 lit. e des Gesetzes über die Ausübung des Anwaltsberufes im Kanton Zug vom 28. November 1996[^4]) erfüllen. Massgebend ist der Zeitpunkt der Einreichung des Gesuches.
-
-###### § 31 Pendente Verfahren
-
-<sup>1</sup> Soweit formell eröffnete Verfahren gegen Urkundspersonen im Zeitpunkt des Inkrafttretens des neuen Gesetzes noch pendent sind, werden sie von der bisher zuständigen Verwaltungskommission des Obergerichts erledigt.
+###### § 31 \* …
 
 ###### § 32 Aufhebung widersprechenden Rechts
 
@@ -280,20 +290,50 @@ GS 27, 413
 | 28.08.2008 | 01.01.2009 | § 19 Abs. 1 | geändert | GS 29, 933 |
 | 28.08.2008 | 01.01.2009 | § 19 Abs. 2 | geändert | GS 29, 933 |
 | 26.08.2010 | 01.01.2011 | § 24 Abs. 1 | geändert | GS 30, 619 |
+| 25.08.2016 | 12.11.2016 | Ingress | geändert | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 2 Abs. 2 | geändert | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 3a | eingefügt | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 4 Abs. 2 | geändert | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 4 Abs. 3 | aufgehoben | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 6 Abs. 3 | eingefügt | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 8 Abs. 1, c) | geändert | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 8 Abs. 1, d) | eingefügt | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 9 Abs. 2 | eingefügt | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 9 Abs. 3 | eingefügt | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 14 Abs. 1, d1) | eingefügt | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 16 Abs. 1a | eingefügt | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 24 Abs. 1 | geändert | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 30 | aufgehoben | GS 2016/038 |
+| 25.08.2016 | 12.11.2016 | § 31 | aufgehoben | GS 2016/038 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.04.2002 | 01.06.2002 | Erstfassung | GS 27, 413 |
+| Ingress | 25.08.2016 | 12.11.2016 | geändert | GS 2016/038 |
+| § 2 Abs. 2 | 25.08.2016 | 12.11.2016 | geändert | GS 2016/038 |
+| § 3a | 25.08.2016 | 12.11.2016 | eingefügt | GS 2016/038 |
+| § 4 Abs. 2 | 25.08.2016 | 12.11.2016 | geändert | GS 2016/038 |
+| § 4 Abs. 3 | 25.08.2016 | 12.11.2016 | aufgehoben | GS 2016/038 |
+| § 6 Abs. 3 | 25.08.2016 | 12.11.2016 | eingefügt | GS 2016/038 |
+| § 8 Abs. 1, c) | 25.08.2016 | 12.11.2016 | geändert | GS 2016/038 |
+| § 8 Abs. 1, d) | 25.08.2016 | 12.11.2016 | eingefügt | GS 2016/038 |
+| § 9 Abs. 2 | 25.08.2016 | 12.11.2016 | eingefügt | GS 2016/038 |
+| § 9 Abs. 3 | 25.08.2016 | 12.11.2016 | eingefügt | GS 2016/038 |
+| § 14 Abs. 1, d1) | 25.08.2016 | 12.11.2016 | eingefügt | GS 2016/038 |
+| § 16 Abs. 1a | 25.08.2016 | 12.11.2016 | eingefügt | GS 2016/038 |
 | § 19 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 19 Abs. 2 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 24 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 619 |
+| § 24 Abs. 1 | 25.08.2016 | 12.11.2016 | geändert | GS 2016/038 |
+| § 30 | 25.08.2016 | 12.11.2016 | aufgehoben | GS 2016/038 |
+| § 31 | 25.08.2016 | 12.11.2016 | aufgehoben | GS 2016/038 |
 
 [^1]: SR 935.61
 [^2]: BGS 111.1
-[^3]: SR 312.0
-[^4]: GS 25, 487
+[^3]: BGS 162.1
+[^4]: SR 312.0
 [^5]: GS 25, 487
 [^6]: Die Änderung ist im entsprechenden Erlass publiziert.
 [^7]: Inkrafttreten am 1. Juni 2002
