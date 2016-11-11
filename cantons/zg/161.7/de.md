@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.7"
 title: "Verordnung über die Kosten in der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.7/versions/1137/show_as_json"
+version: "2016-11-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.7/versions/1572/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19833"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Kosten in der Zivil- und Strafrechtspflege
 
 (Kostenverordnung Obergericht, KoV OG)
 
-Vom 15. Dezember 2011 (Stand 1. Januar 2013)
+Vom 15. Dezember 2011 (Stand 12. November 2016)
 
 Das Obergericht des Kantons Zug,
 
@@ -234,6 +234,7 @@ beschliesst:
 - b) Beurkundungsprüfung ohne Wiederholungen: 1’000.–;
 - c) Wiederholung der schriftlichen Prüfung pro Fach: 500.–;
 - d) Wiederholung der mündlichen Prüfung pro Sitzung: 500.–;
+- d1) \* Eintragung oder Löschung im Anwaltsregister und in der öffentlichen Liste: 300.– bis 600.–;
 - e) Erteilung der Ermächtigung zur öffentlichen Beurkundung: 300.–;
 - f) Erteilung, Verlängerung und Entzug der Substitutionsbewilligung: 200.– bis 500.–;
 - g) Ausstellen eines Disziplinarzeugnisses und andere Bescheinigungen: 50.– bis 100.–;
@@ -316,6 +317,7 @@ GS 31, 349
 | 15.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 349 |
 | 18.12.2012 | 01.01.2013 | § 13 | Titel geändert | GS 31, 751 |
 | 18.12.2012 | 01.01.2013 | § 13 Abs. 4 | eingefügt | GS 31, 751 |
+| 07.09.2016 | 12.11.2016 | § 26 Abs. 1, d1) | eingefügt | GS 2016/039 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -324,6 +326,7 @@ GS 31, 349
 | Erlass | 15.12.2011 | 01.01.2012 | Erstfassung | GS 31, 349 |
 | § 13 | 18.12.2012 | 01.01.2013 | Titel geändert | GS 31, 751 |
 | § 13 Abs. 4 | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 751 |
+| § 26 Abs. 1, d1) | 07.09.2016 | 12.11.2016 | eingefügt | GS 2016/039 |
 
 [^1]: SR 272
 [^2]: SR 312
