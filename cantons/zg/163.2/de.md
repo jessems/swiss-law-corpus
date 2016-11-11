@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "163.2"
 title: "Verordnung über die Anwaltsprüfung und die Beurkundungsprüfung für Rechtsanwältinnen und Rechtsanwälte"
 lang: "de"
-version: "2003-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/163.2/versions/884/show_as_json"
+version: "2016-11-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/163.2/versions/1573/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Anwaltsprüfung und die Beurkundungsprüfung für Rechts
 
 (Anwaltsprüfungsverordnung)
 
-Vom 3. Dezember 2002 (Stand 1. Januar 2003)
+Vom 3. Dezember 2002 (Stand 12. November 2016)
 
 Das Obergericht des Kantons Zug,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Zulassung zur Prüfung
 
-<sup>1</sup> Wer sich der zugerischen Anwaltsprüfung unterziehen will, hat sich spätestens zwei Monate vor dem geplanten Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons Zug zu wenden.
+<sup>1</sup> Wer sich der zugerischen Anwaltsprüfung unterziehen will, hat sich spätestens vier Monate vor dem geplanten Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons Zug zu wenden. \*
 
 <sup>2</sup> Dem Gesuch sind beizulegen:
 
@@ -36,8 +36,9 @@ beschliesst:
 - 3. Bestätigungen über das absolvierte Praktikum mit Angaben zur Beschäftigungsdauer, zum Arbeitspensum und zur Art der Tätigkeit;
 - 4. ein Handlungsfähigkeitszeugnis;
 - 5. ein Auszug aus dem Strafregister;
-- 6. ein Auszug aus dem Betreibungsregister und
-- 7. der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse.
+- 6. \* ein Auszug aus dem Betreibungsregister;
+- 7. \* der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse;
+- 8. \* eine Erklärung, wonach die Kandidatin bzw. der Kandidat bisher auch ausserkantonal nicht definitiv abgewiesen wurde.
 
 <sup>3</sup> Die Präsidentin bzw. der Präsident der Kommission entscheidet über die Zulassung.
 
@@ -125,7 +126,7 @@ Die Prüfung gemäss lit. a kann auch Fragen zum Schuldbetreibungs- und Konkursr
 
 ###### § 12 Zulassung zur Prüfung
 
-<sup>1</sup> Personen mit ausserkantonalem Anwaltspatent, welche sich der zugerischen Beurkundungsprüfung unterziehen wollen, haben sich spätestens zwei Monate vor dem geplanten Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Kommission des Kantons Zug zu wenden.
+<sup>1</sup> Personen mit ausserkantonalem Anwaltspatent, welche sich der zugerischen Beurkundungsprüfung unterziehen wollen, haben sich spätestens vier Monate vor dem geplanten Prüfungstermin mit einem schriftlichen Gesuch an die Präsidentin bzw. den Präsidenten der Anwaltsprüfungskommission des Kantons Zug zu wenden. \*
 
 <sup>2</sup> Dem Gesuch sind beizulegen:
 
@@ -135,7 +136,8 @@ Die Prüfung gemäss lit. a kann auch Fragen zum Schuldbetreibungs- und Konkursr
 - 4. ein Auszug aus dem Strafregister;
 - 5. ein Auszug aus dem Betreibungsregister;
 - 6. eine Bestätigung über das Gegenrecht des Patentkantons im Sinne von § 2 Abs. 3 des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946[^4];
-- 7. der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse.
+- 7. \* der Nachweis über die Einzahlung des Kostenvorschusses an die Gerichtskasse;
+- 8. \* eine Erklärung, wonach die Kandidatin bzw. der Kandidat bisher auch ausserkantonal nicht definitiv abgewiesen wurde.
 
 <sup>3</sup> Personen, welche in einem kantonalen Anwaltsregister eingetragen sind, können anstelle der Beilagen gemäss Abs. 2 Ziff. 3 – 5 einen Registerauszug beilegen.
 
@@ -197,7 +199,7 @@ Die Prüfung gemäss lit. a kann auch Fragen zum Schuldbetreibungs- und Konkursr
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2003 in Kraft. Sie ersetzt die Verordnung des Obergerichtes über die Fähigkeitsprüfung für den Rechtsanwaltsberuf vom 12. Juni 1951[^5] und die Verordnung des Obergerichtes über die Prüfung der Rechtsanwälte mit ausserkantonalem Patent für die Zulassung als Urkundsperson im Kanton Zug vom 16. Oktober 1951[^6].
 
-<sup>2</sup> Kandidatinnen bzw. Kandidaten, welche die erste Prüfung vor dem 1. Juni 2003 ablegen, werden noch nach alter Ordnung geprüft.
+<sup>2</sup> … \*
 
 GS 27, 597
 
@@ -206,12 +208,28 @@ GS 27, 597
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 03.12.2002 | 01.01.2003 | Erlass | Erstfassung | GS 27, 597 |
+| 07.09.2016 | 12.11.2016 | § 1 Abs. 1 | geändert | GS 2016/040 |
+| 07.09.2016 | 12.11.2016 | § 1 Abs. 2, 6. | geändert | GS 2016/040 |
+| 07.09.2016 | 12.11.2016 | § 1 Abs. 2, 7. | geändert | GS 2016/040 |
+| 07.09.2016 | 12.11.2016 | § 1 Abs. 2, 8. | eingefügt | GS 2016/040 |
+| 07.09.2016 | 12.11.2016 | § 12 Abs. 1 | geändert | GS 2016/040 |
+| 07.09.2016 | 12.11.2016 | § 12 Abs. 2, 7. | geändert | GS 2016/040 |
+| 07.09.2016 | 12.11.2016 | § 12 Abs. 2, 8. | eingefügt | GS 2016/040 |
+| 07.09.2016 | 12.11.2016 | § 22 Abs. 2 | aufgehoben | GS 2016/040 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.12.2002 | 01.01.2003 | Erstfassung | GS 27, 597 |
+| § 1 Abs. 1 | 07.09.2016 | 12.11.2016 | geändert | GS 2016/040 |
+| § 1 Abs. 2, 6. | 07.09.2016 | 12.11.2016 | geändert | GS 2016/040 |
+| § 1 Abs. 2, 7. | 07.09.2016 | 12.11.2016 | geändert | GS 2016/040 |
+| § 1 Abs. 2, 8. | 07.09.2016 | 12.11.2016 | eingefügt | GS 2016/040 |
+| § 12 Abs. 1 | 07.09.2016 | 12.11.2016 | geändert | GS 2016/040 |
+| § 12 Abs. 2, 7. | 07.09.2016 | 12.11.2016 | geändert | GS 2016/040 |
+| § 12 Abs. 2, 8. | 07.09.2016 | 12.11.2016 | eingefügt | GS 2016/040 |
+| § 22 Abs. 2 | 07.09.2016 | 12.11.2016 | aufgehoben | GS 2016/040 |
 
 [^1]: BGS 163.1
 [^2]: BGS 223.1
