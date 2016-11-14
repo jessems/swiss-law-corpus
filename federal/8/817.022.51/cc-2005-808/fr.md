@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20140101-fr-pdf-a.pdf"
+version: "2016-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20161115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20161115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur les denrées alimentaires génétiquement modifiées
 (ODAlGM)
-du 23 novembre 2005 (Etat le 1er janvier 2014)
+du 23 novembre 2005 (Etat le 15 novembre 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 22, al. 4, 23, al. 2, 24, al. 5, 25, al. 2, 26, al. 5, et 80, al. 9, de l’ordonnance
@@ -34,8 +34,7 @@ a.
 
 la procédure d’autorisation relative aux produits OGM;
 
-abis.2 les conditions auxquelles les produits OGM végétaux non autorisés sont
-tolérés;
+abis.2 les conditions auxquelles les produits OGM végétaux non autorisés sont tolérés;
 b.
 
 les exigences particulières s’appliquant à l’étiquetage des produits OGM et à
@@ -77,7 +76,7 @@ RO 2005 6353
 1
 RS 817.02
 2
-Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 1057).
 
 1
@@ -122,7 +121,7 @@ a.
 
 de l’Office fédéral de l’environnement (OFEV);
 
-b.8 ...
+b.8 …
 c.
 
 de l’Office fédéral de l’agriculture (OFAG).
@@ -153,7 +152,7 @@ Nouvelle teneur selon le ch. I 1 de l’O du DFI du 11 nov. 2013 (réorganisatio
 sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
 (RO 2013 4139).
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
-1er avril 2008 (RO 2008 1057).
+1er avr. 2008 (RO 2008 1057).
 [RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2,
 2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
 2006 4705 ch. II 81. RO 2008 4377 art. 60]. Voir actuellement l’O du 10 sept. 2008
@@ -162,7 +161,7 @@ Nouvelle expression selon le ch. I 1 de l’O du DFI du 11 nov. 2013 (réorganis
 sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
 (RO 2013 4139). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
-1er avril 2008 (RO 2008 1057).
+1er avr. 2008 (RO 2008 1057).
 Abrogée par le ch. I 1 de l’O du DFI du 11 nov. 2013 (réorganisation de la sécurité
 alimentaire et des affaires vétérinaires), avec effet au 1er janv. 2014 (RO 2013 4139).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -219,16 +218,15 @@ b.
 
 si les conditions ci-après sont satisfaites:
 1. les quantités ne sont pas supérieures à 0,5 % masse, par rapport à l’ingrédient,
-2. tout danger pour la santé humaine peut être exclu par l’OSAV sur la base d’une évaluation conforme aux avancées techniques et scientifiques,
+2. tout danger pour la santé humaine peut être exclu par l’OSAV sur la
+base d’une évaluation conforme aux avancées techniques et scientifiques,
 3. le public a accès à des méthodes de détection et à des matériaux de référence appropriés.
 
 2 S’il s’agit de quantités restreintes de denrées alimentaires, d’additifs ou d’auxi-
 
-liaires technologiques qui sont des plantes génétiquement modifiées ou en contien-
+liaires technologiques qui sont des plantes génétiquement modifiées ou en contien10
 
-10
-
-Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 1057).
 
 3
@@ -247,7 +245,7 @@ a.
 
 b.11
 
-...
+…
 
 c.
 
@@ -341,8 +339,8 @@ porter l’indication «produit sans recours au génie génétique»:
 a.
 
 s’il peut être prouvé, à l’aide d’une documentation sans faille:
-1. que la denrée alimentaire ou les ingrédients, les substances, les auxiliaires technologiques et les microorganismes visés aux al. 1 à 3 qui sont
-utilisés pour sa production ne proviennent pas d’organismes génétiquement modifiés;
+1. que la denrée alimentaire ou les ingrédients, les substances, les auxiliaires technologiques et les microorganismes visés aux al. 1 à 3 qui
+sont utilisés pour sa production ne proviennent pas d’organismes génétiquement modifiés;
 2. qu’aucun OGM n’a été utilisé au cours de la production de la denrée
 alimentaire, exceptions faites des médicaments vétérinaires, et
 3. que les mesures appropriées ont été prises pour prévenir la présence de
@@ -507,9 +505,8 @@ les denrées alimentaires fait l’objet d’un délai transitoire expirant le
 b.
 
 il peut être renoncé jusqu’au 30 juin 2007 à l’indication visée à l’art. 7, al. 1
-et 2, pour les denrées alimentaires, les additifs et les auxiliaires technologiques qui sont obtenus à partir de microorganismes génétiquement modifiés,
-lorsque la fabrication a lieu en milieu confiné au sens de l’art. 3, let. d, de
-l’ordonnance du 25 août 1999 sur l’utilisation confinée23 et que les substances considérées ont été séparées de l’organisme et épurées.
+et 2, pour les denrées alimentaires, les additifs et les auxiliaires technologiques qui sont obtenus à partir de microorganismes génétiquement modifiés, lorsque la fabrication a lieu en milieu confiné au sens de l’art. 3, let. d,
+de l’ordonnance du 25 août 1999 sur l’utilisation confinée23 et que les substances considérées ont été séparées de l’organisme et épurées.
 
 Art. 13
 
@@ -524,7 +521,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 23
 
 Anciennement avant l’art. 11.
-Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avril 2008
+Introduit par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 1057).
 [RO 1996 2983]
 [RO 2005 1057]
@@ -543,6 +540,7 @@ Annexe 124
 
 Contenu du dossier
 Le dossier doit comporter les informations suivantes:
+
 1.
 
 Informations d’ordre général
@@ -570,12 +568,11 @@ Le cas échéant, destination des produits dérivés;
 
 1.6
 
-Informations sur le conditionnement, les conditions d’entreposage, la
-conservation ainsi que sur les mesures particulières à prendre lors de la manipulation des produits OGM;
+Informations sur le conditionnement, les conditions d’entreposage, la conservation ainsi que sur les mesures particulières à prendre lors de la manipulation des produits OGM;
 
 1.7
 
-Étiquetage prévu;
+Etiquetage prévu;
 
 1.8
 
@@ -588,8 +585,8 @@ Le cas échéant, spécification de l’OGM par son indicateur unique conformém
 
 2.
 
-Informations sur les caractéristiques des organismes donneurs
-et des organismes récepteurs
+Informations sur les caractéristiques des organismes donneurs et
+des organismes récepteurs
 
 2.1
 
@@ -617,13 +614,8 @@ Description des techniques d’identification et de détection;
 
 2.7
 
-Évaluation de la possibilité d’un transfert de gènes à la flore intestinale de
+Evaluation de la possibilité d’un transfert de gènes à la flore intestinale de
 l’homme;
-
-2.8
-
-Vérification de la stabilité génétique de l’organisme et facteurs affectant
-cette stabilité, notamment:
 
 24
 
@@ -633,23 +625,32 @@ Anciennement annexe.
 
 Denrées alimentaires génétiquement modifiées. O du DFI
 
+817.022.51
+
+2.8
+
+Vérification de la stabilité génétique de l’organisme et facteurs affectant
+cette stabilité, notamment:
+
 2.8.1
+
+description des traits pathologiques et physiologiques;
+
 2.8.2
+
+classification du risque en rapport avec la protection de la santé humaine;
+
 2.8.3
+
+informations sur la pathogénicité, l’infectivité, la toxigénicité et les facteurs
+de virulence connus (codés sur le plasmide ou dans le génome), les allergènes connus, les porteurs d’agents pathogènes ainsi que sur les plasmides et
+leur gamme d’hôtes,
 
 2.8.4
 
-817.022.51
-
-description des traits pathologiques et physiologiques;
-classification du risque en rapport avec la protection de la santé
-humaine;
-informations sur la pathogénicité, l’infectivité, la toxigénicité et les
-facteurs de virulence connus (codés sur le plasmide ou dans le génome), les allergènes connus, les porteurs d’agents pathogènes ainsi
-que sur les plasmides et leur gamme d’hôtes,
-informations concernant les résistances aux antibiotiques introduites
-et évaluation de l’utilisation potentielle de ces antibiotiques chez les
-hommes à des fins prophylactiques et thérapeutiques;
+informations concernant les résistances aux antibiotiques introduites et
+évaluation de l’utilisation potentielle de ces antibiotiques chez les hommes à
+des fins prophylactiques et thérapeutiques;
 
 2.9
 
@@ -665,7 +666,8 @@ substances potentiellement toxiques qui sont détruites ou qui peuvent apparaît
 
 3.
 
-Informations sur les caractéristiques et la détection des vecteurs utilisés
+Informations sur les caractéristiques et la détection des vecteurs
+utilisés
 
 3.1
 
@@ -683,7 +685,7 @@ le plasmide soient exprimés;
 
 3.4
 
-Évaluation des risques que les protéines exprimées font courir pour la santé
+Evaluation des risques que les protéines exprimées font courir pour la santé
 de l’homme;
 
 3.5
@@ -697,24 +699,20 @@ Informations sur l’organisme génétiquement modifié
 4.1
 
 Informations concernant la modification génétique:
-4.1.1 description de la séquence génique insérée et de la construction du
-vecteur ou du matériel génétique supprimé;
-4.1.2 séquence, identité fonctionnelle par rapport à la construction
-d’origine et localisation des segments d’acide nucléique insérés ou
-supprimés;
+
+4.1.1
+
+description de la séquence génique insérée et de la construction du vecteur
+ou du matériel génétique supprimé;
+
+4.1.2
+
+séquence, identité fonctionnelle par rapport à la construction d’origine et
+localisation des segments d’acide nucléique insérés ou supprimés;
 
 4.2
 
 Informations concernant le produit OGM final:
-4.2.1 description des nouveaux traits génétiques et des caractéristiques
-phénotypiques, notamment des nouveaux traits et caractéristiques
-qui peuvent être exprimés ou qui ne peuvent plus l’être,
-4.2.2 stabilité des traits génétiques modifiés et de l’organisme et techniques d’appréciation de cette stabilité;
-
-4.3
-
-Taux et niveau d’expression du nouveau matériel génétique (en termes
-d’acides nucléiques, de protéines ou d’autres molécules obtenues);
 
 9
 
@@ -722,14 +720,38 @@ d’acides nucléiques, de protéines ou d’autres molécules obtenues);
 
 Denrées alimentaires et objets usuels
 
+4.2.1
+
+description des nouveaux traits génétiques et des caractéristiques phénotypiques, notamment des nouveaux traits et caractéristiques qui peuvent être
+exprimés ou qui ne peuvent plus l’être,
+
+4.2.2
+
+stabilité des traits génétiques modifiés et de l’organisme et techniques
+d’appréciation de cette stabilité;
+
+4.3
+
+Taux et niveau d’expression du nouveau matériel génétique (en termes
+d’acides nucléiques, de protéines ou d’autres molécules obtenues);
+
 4.4
 
 Considérations d’ordre sanitaire:
-4.4.1 évaluation des effets toxiques et allergéniques des produits OGM et
-de leurs produits métaboliques;
-4.4.2 risques liés au produit;
-4.4.3 comparaison entre la pathogénicité et la toxigénicité de l’organisme
-modifié et celles de l’organisme donneur ou récepteur;
+
+4.4.1
+
+évaluation des effets toxiques et allergéniques des produits OGM et de leurs
+produits métaboliques;
+
+4.4.2
+
+risques liés au produit;
+
+4.4.3
+
+comparaison entre la pathogénicité et la toxigénicité de l’organisme modifié
+et celles de l’organisme donneur ou récepteur;
 
 4.5
 
@@ -742,20 +764,48 @@ Informations sur l’assurance-qualité
 5.1
 
 Informations sur la mise en évidence des produits OGM;
-5.1.1 méthodes de détection des produits OGM;
-5.1.2 lieu où est disponible le matériel de référence pour la mise en évidence des produits OGM;
+
+5.1.1
+
+méthodes de détection des produits OGM;
+
+5.1.2
+
+lieu où est disponible le matériel de référence pour la mise en évidence des
+produits OGM;
 
 5.2
 
 Système d’assurance-qualité pour les paramètres suivants:
-5.2.1 allergénicité;
-5.2.2 modification de l’équivalence en substance, notamment en ce qui
-concerne les toxines connues;
-5.2.3 schémas de résistance aux antibiotiques;
-5.2.4 stabilité biologique;
-5.2.5 gamme d’hôtes, détection d’altérations;
-5.2.6 transfert de gènes à la flore intestinale de l’homme;
-5.2.7 effets sur l’environnement;
+
+5.2.1
+
+allergénicité;
+
+5.2.2
+
+modification de l’équivalence en substance, notamment en ce qui concerne
+les toxines connues;
+
+5.2.3
+
+schémas de résistance aux antibiotiques;
+
+5.2.4
+
+stabilité biologique;
+
+5.2.5
+
+gamme d’hôtes, détection d’altérations;
+
+5.2.6
+
+transfert de gènes à la flore intestinale de l’homme;
+
+5.2.7
+
+effets sur l’environnement;
 
 5.3
 
@@ -787,6 +837,8 @@ Maïs GA21
 DAS-Ø15Ø7-1
 Maïs 59122
 DAS-59122-7
+Soja MON89788
+MON-89788-1
 
 aucune
 
@@ -795,10 +847,11 @@ aucune
 aucune
 aucune
 aucune
+aucune
 
 Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1057). Nouvelle
-teneur selon le ch. I de l’O de l’OSAV du 6 nov. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3845).
+teneur selon le ch. I de l’O de l’OSAV du 19 oct. 2016, en vigueur depuis le 15 nov. 2016
+(RO 2016 3685).
 
 11
 

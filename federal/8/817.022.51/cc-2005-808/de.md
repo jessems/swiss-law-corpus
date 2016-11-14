@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Verordnung des EDI vom 23. November 2005 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20140101-de-pdf-a.pdf"
+version: "2016-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20161115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20161115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.51
 
 (VGVL)
-vom 23. November 2005 (Stand am 1. Januar 2014)
+vom 23. November 2005 (Stand am 15. November 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 22 Absatz 4, 23 Absatz 2, 24 Absatz 5, 25 Absatz 2,
@@ -34,10 +34,7 @@ a.
 
 das Bewilligungsverfahren für GVO-Erzeugnisse;
 
-abis.2
-
-die Voraussetzungen, unter denen nicht bewilligte pflanzliche GVOErzeugnisse toleriert werden;
-
+abis.2 die Voraussetzungen, unter denen nicht bewilligte pflanzliche GVOErzeugnisse toleriert werden;
 b.
 
 die besondere Kennzeichnung und Anpreisung für GVO-Erzeugnisse;
@@ -586,7 +583,8 @@ Artikel 8 Absatz 2.
 
 2.
 
-Angaben über die Eigenschaften der Spender- und Empfängerorganismen
+Angaben über die Eigenschaften der
+Spender- und Empfängerorganismen
 
 2.1
 
@@ -621,7 +619,6 @@ Wahrscheinlichkeit eines Gentransfers in die Darmflora des Menschen;
 Prüfung der genetischen Stabilität der Organismen sowie der Faktoren, die
 diese beeinflussen können, insbesondere:
 2.8.1 Beschreibung der pathologischen und physiologischen Eigenschaften,
-2.8.2 Risikoeinstufung hinsichtlich des Schutzes der menschlichen Gesundheit,
 
 25
 
@@ -630,17 +627,17 @@ Ursprünglich Anhang.
 9
 
 817.022.51
+2.8.2
 2.8.3
 
 2.8.4
 
 Lebensmittel und Gebrauchsgegenstände
 
-Angaben zur Pathogenität, Infektiosität und Toxizität sowie über
-bekannte Virulenzfaktoren (plasmid- oder genomkodiert), bekannte
-Allergene, Träger von Pathogenen sowie Plasmide und deren Wirtsspektrum,
-Angaben über eingeführte Antibiotikaresistenzen und eine Abschätzung der potenziellen Nutzung der betreffenden Antibiotika zur
-Prophylaxe und zur Therapie von Krankheiten beim Menschen;
+Risikoeinstufung hinsichtlich des Schutzes der menschlichen Gesundheit,
+Angaben zur Pathogenität, Infektiosität und Toxizität sowie über bekannte Virulenzfaktoren (plasmid- oder genomkodiert), bekannte Allergene, Träger von Pathogenen sowie Plasmide und deren
+Wirtsspektrum,
+Angaben über eingeführte Antibiotikaresistenzen und eine Abschätzung der potenziellen Nutzung der betreffenden Antibiotika zur Prophylaxe und zur Therapie von Krankheiten beim Menschen;
 
 2.9
 
@@ -656,8 +653,8 @@ oder neu entstehen können.
 
 3.
 
-Angaben über die Eigenschaften und die Detektion der verwendeten
-Vektoren
+Angaben über die Eigenschaften und die Detektion
+der verwendeten Vektoren
 
 3.1
 
@@ -778,6 +775,8 @@ Mais 1507
 DAS-Ø15Ø7-1
 Mais 59122
 DAS-59122-7
+Soja MON89788
+MON-89788-1
 
 keine
 
@@ -788,7 +787,8 @@ keine
 keine
 keine
 keine
+keine
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1057).
-Fassung gemäss Ziff. I der V des BAG vom 6. Nov. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 3845).
+Fassung gemäss Ziff. I der V des BLV vom 19. Okt. 2016, in Kraft seit 15. Nov. 2016
+(AS 2016 3685).
