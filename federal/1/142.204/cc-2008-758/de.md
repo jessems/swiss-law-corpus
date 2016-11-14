@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161101-de-pdf-a.pdf"
+version: "2016-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 1. November 2016)
+vom 22. Oktober 2008 (Stand am 15. November 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -1472,25 +1472,27 @@ nicht im RIPOL oder im SIS ausgeschrieben oder von einer Fernhaltemassnahme betr
 2 Wer an der automatisierten Grenzkontrolle teilnehmen will, muss sich im Informa-
 
 tionssystem nach Artikel 39 registrieren lassen; davon ausgenommen sind Inhaberinnen und Inhaber eines biometrischen Passes.
-3 Die für die Grenzkontrollen zuständigen Behörden informieren die Personen, die
 
-an der automatisierten Grenzkontrolle teilnehmen wollen, über die Details der Teilnahme.
 125
 126
-127
 
 SR 361.0
-SR 362.0
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+[AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18.
+AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
+127 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 128 SR 0.142.112.681
 
 21
 
 142.204
-Art. 38
 
 Migration
+
+3 Die für die Grenzkontrollen zuständigen Behörden informieren die Personen, die
+
+an der automatisierten Grenzkontrolle teilnehmen wollen, über die Details der Teilnahme.
+Art. 38
 
 Teilnehmerkarte
 
@@ -1575,15 +1577,15 @@ rung erfolgte Überprüfung der Teilnahmevoraussetzungen.
 4 Die Personen, die sich für die automatisierte Grenzkontrolle registrieren, müssen
 
 ihre schriftliche Einwilligung zur Bearbeitung der Personendaten geben. Sie sind vor
-der Registrierung über den Inhaber des Informationssystems, den Zweck der Datenbearbeitung und die Kategorien der Datenempfänger zu informieren.
 
 22
 
 Einreise und Visumerteilung. V
 
-Art. 40
-
 142.204
+
+der Registrierung über den Inhaber des Informationssystems, den Zweck der Datenbearbeitung und die Kategorien der Datenempfänger zu informieren.
+Art. 40
 
 Datenbekanntgabe
 
@@ -1641,17 +1643,10 @@ Datensicherheit
 1 Wird das Informationssystem von einer kantonalen Behörde betrieben, so richtet
 
 sich die Datensicherheit nach dem für den Flughafen geltenden kantonalen Datenschutzgesetz.
-2 Soweit
-
-die kantonalen Datenschutzvorschriften keinen angemessenen Schutz
-gewährleisten, richtet sich die Datensicherheit nach der Verordnung vom 14. Juni
-1993130 zum Bundesgesetz über den Datenschutz, nach dem Abschnitt über die
 
 129
-130
 
 SR 235.1
-SR 235.11
 
 23
 
@@ -1659,6 +1654,11 @@ SR 235.11
 
 Migration
 
+2 Soweit
+
+die kantonalen Datenschutzvorschriften keinen angemessenen Schutz
+gewährleisten, richtet sich die Datensicherheit nach der Verordnung vom 14. Juni
+1993130 zum Bundesgesetz über den Datenschutz, nach dem Abschnitt über die
 Informatiksicherheit in der Bundesinformatikverordnung vom 26. September
 2003131 sowie nach den Empfehlungen des Informatikstrategieorgans des Bundes.
 3 Die zuständigen Behörden treffen in ihrem Bereich die angemessenen organisatori-
@@ -1695,6 +1695,7 @@ Inhalt des Gesichtserkennungssystems
 
 1 Im Gesichtserkennungssystem werden folgende Daten erfasst und gespeichert:
 
+130
 131
 
 a.
@@ -1721,15 +1722,7 @@ f.
 
 Abflugort;
 
-g.
-
-Bildaufnahmen der Reisedokumente, von anderen persönlichen Ausweisen
-und von Flugdokumenten;
-
-h.
-
-Ort, Datum und Zeit der Erfassung.
-
+SR 235.11
 [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
 AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
 9. Dez. 2011 (SR 172.010.58).
@@ -1741,7 +1734,17 @@ Einreise und Visumerteilung. V
 
 142.204
 
+g.
+
+Bildaufnahmen der Reisedokumente, von anderen persönlichen Ausweisen
+und von Flugdokumenten;
+
+h.
+
+Ort, Datum und Zeit der Erfassung.
+
 2 Das Gesichtserkennungssystem vermisst die Einzelbildaufnahme des Gesichts und
+
 speichert die daraus gewonnenen biometrischen Daten.
 3 Die Daten nach Absatz 1 Buchstaben a–f werden aus den Reisedokumenten und
 
@@ -1802,7 +1805,12 @@ c.
 
 Auslandvertretungen.
 
+25
+
+142.204
 Art. 51
+
+Migration
 
 Löschung der Daten
 
@@ -1810,12 +1818,6 @@ Löschung der Daten
 
 im Gesichtserkennungssystem gespeicherten Daten müssen innerhalb von
 30 Tagen gelöscht werden.
-
-25
-
-142.204
-
-Migration
 
 2 Werden die gespeicherten Daten für ein hängiges straf-, asyl- oder ausländerrecht-
 
@@ -1861,14 +1863,6 @@ des EDA (KD) regeln ihre Zusammenarbeit, insbesondere:135
 
 133
 
-a.
-
-die Modalitäten für die Entsendung der schweizerischen Dokumentenberaterinnen und -berater;
-
-b.
-
-die Verteilung der Kosten für den Einsatz der schweizerischen Dokumentenberaterinnern und -berater;
-
 Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5763).
 134 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
@@ -1880,9 +1874,17 @@ Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 
 Einreise und Visumerteilung. V
 
-c.
-
 142.204
+
+a.
+
+die Modalitäten für die Entsendung der schweizerischen Dokumentenberaterinnen und -berater;
+
+b.
+
+die Verteilung der Kosten für den Einsatz der schweizerischen Dokumentenberaterinnern und -berater;
+
+c.
 
 die Modalitäten für den Einsatz der ausländischen Dokumentenberaterinnen
 und -berater in der Schweiz.
@@ -1943,11 +1945,6 @@ c.
 
 die Regelung von gegenseitigen Ausbildungen am Einsatzort.
 
-3 Die schweizerischen Grenzkontrollbehörden am Einsatzort sind für die operative
-
-Umsetzung der Einsätze ausländischer Dokumentenberaterinnen und -berater in der
-Schweiz zuständig.
-
 136
 
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
@@ -1960,6 +1957,11 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 142.204
 
 Migration
+
+3 Die schweizerischen Grenzkontrollbehörden am Einsatzort sind für die operative
+
+Umsetzung der Einsätze ausländischer Dokumentenberaterinnen und -berater in der
+Schweiz zuständig.
 
 11. Abschnitt: Rechtsschutz
 Art. 54
@@ -2117,9 +2119,9 @@ Migration
 Anhang 3151
 (Art. 4 Abs. 4 Bst. b)
 
-Staaten und Gebietskörperschaften, deren Angehörige ab
-dem achten Tag der Erwerbstätigkeit oder ab dem ersten Tag
-der Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
+Staaten und Gebietskörperschaften, deren Angehörige ab dem
+achten Tag der Erwerbstätigkeit oder ab dem ersten Tag der
+Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
 im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder
 Haushalten, im Überwachungs- und Sicherheitsdienst oder im
 Erotikgewerbe der Visumpflicht unterliegen
@@ -2149,61 +2151,64 @@ Republik Korea
 
 Chile
 
-Samoa
+Salomoninseln
 
 Costa Rica
 
-Seychellen
+Samoa
 
 Dominica
 
-St. Kitts und Nevis
+Seychellen
 
 El Salvador
 
-St. Lucia
+St. Kitts und Nevis
 
 Grenada
 
-St. Vincent und die Grenadinen
+St. Lucia
 
 Guatemala
 
-Timor-Leste
+St. Vincent und die Grenadinen
 
 Honduras
 
-Tonga
+Timor-Leste
 
 Hongkong
 
-Trinidad und Tobago
+Tonga
 
 Israel
 
-Tuvalu
+Trinidad und Tobago
 
 Kanada
 
-Uruguay
+Tuvalu
 
 Kiribati
 
-Vanuatu
+Uruguay
 
 Kolumbien
 
-Venezuela
+Vanuatu
 
 Kroatien
 
-Vereinigte Arabische Emirate
+Venezuela
 
 Macau
 
-Vereinigte Staaten
+Vereinigte Arabische Emirate
 
 Marshallinseln
+
+Vereinigte Staaten
+
 Mauritius
 Mexiko
 Mikronesien
@@ -2212,4 +2217,4 @@ Mikronesien
 32
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1867). Fassung gemäss Ziff. I
-der V des EJPD vom 11. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3539).
+der V des EJPD vom 21. Okt. 2016, in Kraft seit 15. Nov. 2016 (AS 2016 3721).

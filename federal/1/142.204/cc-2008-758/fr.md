@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161101-fr-pdf-a.pdf"
+version: "2016-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 1er novembre 2016)
+du 22 octobre 2008 (Etat le 15 novembre 2016)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -1550,10 +1550,10 @@ n’est conservée.
 4 Le contenu de la puce doit être sécurisé par des mesures appropriées.
 
 126
-127
 
-RS 362.0
-Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+[RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18.
+RO 2013 855 art. 57]. Voir actuellement l’O N-SIS du 8 mars 2013 (RS 362.0).
+127 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
 128 RS 0.142.112.681
 
@@ -2177,96 +2177,99 @@ Etats et collectivités territoriales dont les ressortissants sont
 soumis à l’obligation de visa dès le huitième jour où ils exercent
 une activité lucrative ou dès le premier jour s’ils travaillent
 dans la construction, le génie civil, le second œuvre, l’hôtellerie,
-la restauration, le nettoyage industriel ou domestique,
-la surveillance, la sécurité ou l’industrie du sexe
+la restauration, le nettoyage industriel ou domestique, la
+surveillance, la sécurité ou l’industrie du sexe
 Antigua-et-Barbuda
 
-Mexique
+Maurice
 
 Argentine
 
-Micronésie
+Mexique
 
 Australie
 
-Nicaragua
+Micronésie
 
 Bahamas
 
-Palaos
+Nicaragua
 
 Barbade
 
-Panama
+Palaos
 
 Brésil
 
-Paraguay
+Panama
 
 Canada
 
-Pérou
+Paraguay
 
 Chili
 
-République de Corée
+Pérou
 
 Colombie
 
-Sainte-Lucie
+République de Corée
 
 Costa Rica
 
-Saint-Kitts-et-Nevis
+Sainte-Lucie
 
 Croatie
 
-Saint-Vincent-et-les-Grenadines
+Saint-Kitts-et-Nevis
 
 Dominique
 
-Samoa
+Saint-Vincent-et-les-Grenadines
 
 El Salvador
 
-Seychelles
+Samoa
 
 Emirats arabes unis
 
-Timor-Leste
+Seychelles
 
 Etats-Unis
 
-Tonga
+Timor-Leste
 
 Grenade
 
-Trinité-et-Tobago
+Tonga
 
 Guatemala
 
-Tuvalu
+Trinité-et-Tobago
 
 Honduras
 
-Uruguay
+Tuvalu
 
 Hong Kong
 
-Vanuatu
+Uruguay
 
 Îles Marshall
+
+Vanuatu
+
+Îles Salomon
 
 Venezuela
 
 Israël
 Kiribati
 Macao
-Maurice
 151
 
 Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
-ch. I de l’O du DFJP du 11 oct. 2016, en vigueur depuis le 1er nov. 2016 (RO 2016 3539).
+ch. I de l’O du DFJP du 21 oct. 2016, en vigueur depuis le 15 nov. 2016 (RO 2016 3721).
 
 31
 
