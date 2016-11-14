@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161101-it-pdf-a.pdf"
+version: "2016-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 1° novembre 2016)
+del 22 ottobre 2008 (Stato 15 novembre 2016)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -1386,14 +1386,6 @@ aeroporti, le autorità competenti per il controllo alla frontiera possono appli
 procedura automatizzata per il controllo alla frontiera.
 2 In caso di controllo di frontiera automatizzato:
 
-120
-121
-122
-123
-124
-125
-126
-
 a.
 
 i dati biometrici dei partecipanti registrati nel passaporto biometrico o su una
@@ -1404,18 +1396,18 @@ Svizzera;
 b.
 
 i dati personali dei partecipanti sono controllati mediante il sistema informatizzato di ricerca (RIPOL) di cui all’articolo 1 dell’ordinanza RIPOL del
-15 ottobre 2008125 e il Sistema d’informazione di Schengen (SIS) conformemente all’ordinanza N-SIS del 7 maggio 2008126.
+
+120
+121
 
 Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. a.
 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 (RU 2010 1205).
-Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° dic. 2009
+122 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° dic. 2009
 (RU 2009 5097).
-Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
+123 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 (RU 2010 1205).
-Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. a.
-RS 361.0
-RS 362.0
+124 Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. a.
 
 19
 
@@ -1423,6 +1415,7 @@ RS 362.0
 
 Migrazione
 
+15 ottobre 2008125 e il Sistema d’informazione di Schengen (SIS) conformemente all’ordinanza N-SIS del 7 maggio 2008126.
 3 Se la persona interessata è iscritta nel RIPOL o nel SIS, l’entrata o la partenza nel
 
 punto di controllo automatizzato non è autorizzata. Le iscrizioni nel RIPOL o nel
@@ -1483,17 +1476,13 @@ immagini facciali.
 carta.
 4 Il contenuto del microchip dev’essere reso sicuro con misure appropriate.
 
-Art. 39
+125
+126
 
-Sistema d’informazione
-
-1 Le autorità competenti per il controllo alla frontiera gestiscono un sistema d’infor-
-
-mazione per l’elaborazione dei dati personali registrati in vista del controllo di
-frontiera automatizzato.
-127
-
-Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
+RS 361.0
+[RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art.
+57]. Vedi ora l’O N-SIS dell’8 mar. 2013 (RS 362.0).
+127 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
 128 RS 0.142.112.681
 
@@ -1501,8 +1490,16 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 
 Entrata e rilascio del visto. O
 
+Art. 39
+
 142.204
 
+Sistema d’informazione
+
+1 Le autorità competenti per il controllo alla frontiera gestiscono un sistema d’infor-
+
+mazione per l’elaborazione dei dati personali registrati in vista del controllo di
+frontiera automatizzato.
 2 I dati seguenti possono essere trattati nel sistema d’informazione:
 
 a.
@@ -1582,19 +1579,19 @@ a.
 
 l’interessato ritira la propria partecipazione al controllo di frontiera automatizzato;
 
+21
+
+142.204
 b.
+
+Migrazione
 
 risulta a posteriori che le condizioni di partecipazione di cui all’articolo 37
 capoverso 1 non sono più adempiute.
 
 3 I dati inesatti devono essere rettificati d’ufficio.
 
-21
-
-142.204
 Art. 42
-
-Migrazione
 
 Diritti degli interessati
 
@@ -2059,84 +2056,88 @@ Allegato 3151
 (art. 4 cpv. 4 lett. b)
 
 Stati e entità o autorità territoriali i cui cittadini sono soggetti
-all’obbligo del visto dall’ottavo giorno di attività oppure
-dal primo giorno d’attività se svolgono un’attività nell’edilizia,
-ivi compresi il genio civile o i rami edilizi accessori, nella
+all’obbligo del visto dall’ottavo giorno di attività oppure dal
+primo giorno di attività se svolgono un’attività nell’edilizia, ivi
+compresi il genio civile o i rami edilizi accessori, nella
 ristorazione, nei lavori di pulizia in aziende o a domicilio, nei
 servizi di sorveglianza e di sicurezza, o nel settore a luci rosse
 Antigua e Barbuda
 
-Messico
+Maurizio
 
 Argentina
 
-Micronesia
+Messico
 
 Australia
 
-Nicaragua
+Micronesia
 
 Bahamas
 
-Palau
+Nicaragua
 
 Barbados
 
-Panama
+Palau
 
 Brasile
 
-Paraguay
+Panama
 
 Canada
 
-Perù
+Paraguay
 
 Cile
 
-Repubblica di Corea
+Perù
 
 Colombia
 
-Saint Kitts e Nevis
+Repubblica di Corea
 
 Costa Rica
 
-Saint Lucia
+Saint Kitts e Nevis
 
 Croazia
 
-Saint Vincent e Grenadine
+Saint Lucia
 
 Dominica
 
-Samoa
+Saint Vincent e Grenadine
 
 El Salvador
 
-Seicelle
+Samoa
 
 Emirati Arabi Uniti
 
-Stati Uniti d’America
+Seicelle
 
 Grenada
 
-Timor-Leste
+Stati Uniti d’America
 
 Guatemala
 
-Tonga
+Timor-Leste
 
 Honduras
 
-Trinidad e Tobago
+Tonga
 
 Hong Kong
 
-Tuvalu
+Trinidad e Tobago
 
 Isole Marshall
+
+Tuvalu
+
+Isole Salomon
 
 Uruguay
 
@@ -2149,11 +2150,10 @@ Kiribati
 Venezuela
 
 Macao
-Maurizio
 
 151
 
 30
 
 Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1867). Nuovo testo giusta il n. I
-dell’O del DFGP dell’11 ott. 2016, in vigore dal 1° nov. 2016 (RU 2016 3539).
+dell’O del DFGP del 21 ott. 2016, in vigore dal 15 nov. 2016 (RU 2016 3721).
