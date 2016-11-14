@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente le derrate alimentari geneticamente modificate (ODerrGM)"
 short: "ODerrGM"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20140101-it-pdf-a.pdf"
+version: "2016-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20161115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20161115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente le derrate alimentari geneticamente modificate
 (ODerrGM)1
-del 23 novembre 2005 (Stato 1° gennaio 2014)
+del 23 novembre 2005 (Stato 15 novembre 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 22 capoverso 4, 23 capoverso 2, 24 capoverso 5, 25 capoverso 2,
@@ -210,7 +210,8 @@ piante o sono stati ottenuti da esse se:
 a.
 
 sono stati giudicati idonei all’impiego in derrate alimentari da un’autorità
-estera nell’ambito di una procedura comparabile a quella prevista dalla ODerrGM; e
+estera nell’ambito di una procedura comparabile a quella prevista dalla
+ODerrGM; e
 
 b.
 
@@ -247,7 +248,7 @@ all’UFAM;
 
 b.13
 
-...
+…
 
 c.
 
@@ -292,10 +293,10 @@ grandezza almeno equivalente a quella dei caratteri dell’elenco degli ingredie
 
 Abrogata dal n. I 1 dell’O del DFI dell’11 nov. 2013 (Riorganizzazione del settore della
 sicurezza alimentare e della veterinaria), con effetto dal 1° gen. 2014 (RU 2013 4139).
-X = nome dell’organismo geneticamente modificato
+X = nome dell’organismo geneticamente modificato.
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4987).
-Y = nomi dei microrganismi geneticamente modificati
+Y = nomi dei microrganismi geneticamente modificati.
 
 Derrate alimentari geneticamente modificate. O del DFI
 
@@ -514,16 +515,16 @@ Introdotto dal n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 200
 817.022.51
 b.
 
+Art. 13
+
 Derrate alimentari e oggetti d’uso
 
 fino al 30 giugno 2007 si può rinunciare alla menzione la menzione di cui
-all’articolo 7 capoversi 1 e 2 per le derrate alimentari, gli additivi e le
-sostanze ausiliarie per la lavorazione ricavati da microrganismi geneticamente modificati se la produzione è avvenuta in un sistema chiuso conformemente all’articolo 3 lettera d dell’ordinanza del 25 agosto 199933
-sull’impiego confinato e se le sostanze sono state separate ed epurate dagli
-organismi.
+all’articolo 7 capoversi 1 e 2 per le derrate alimentari, gli additivi e le sostanze ausiliarie per la lavorazione ricavati da microrganismi geneticamente
+modificati se la produzione è avvenuta in un sistema chiuso conformemente
+all’articolo 3 lettera d dell’ordinanza del 25 agosto 199933 sull’impiego confinato e se le sostanze sono state separate ed epurate dagli organismi.
+Entrata in vigore
 
-Sezione 6: Entrata in vigore
-Art. 13
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 33
@@ -542,6 +543,7 @@ Allegato 134
 
 Contenuto della domanda
 La domanda deve contenere le informazioni seguenti:
+
 1.
 
 Informazioni di carattere generale
@@ -579,8 +581,7 @@ l’etichettatura prevista;
 1.8
 
 i dati relativi alla sensibilità, alla specificità e all’affidabilità dei metodi di
-analisi applicati nell’esame del prodotto OGM nonché un riferimento a
-metodi standardizzati e internazionali;
+analisi applicati nell’esame del prodotto OGM nonché un riferimento a metodi standardizzati e internazionali;
 
 1.9
 
@@ -623,8 +624,10 @@ potenziale di trasferimento genetico nella flora intestinale dell’essere umano
 
 verifica della stabilità genetica degli organismi e dei fattori che possono
 influire sulla stessa, in particolare:
-2.8.1 descrizione delle caratteristiche patologiche e fisiologiche,
-2.8.2 classificazione del rischio per la tutela della salute umana,
+2.8.1
+descrizione delle caratteristiche patologiche e fisiologiche,
+2.8.2
+classificazione del rischio per la tutela della salute umana,
 
 34
 
@@ -639,10 +642,9 @@ Originario "allegato".
 
 Derrate alimentari e oggetti d’uso
 
-dati sulla patogenicità, contagiosità e tossicità nonché sui fattori di
-virulenza conosciuti (in termini di plasmidi o genomi codificati), gli
-allergeni conosciuti, i veicoli di agenti patogeni nonché i plasmidi e
-la loro gamma di ospiti,
+dati sulla patogenicità, contagiosità e tossicità nonché sui fattori
+di virulenza conosciuti (in termini di plasmidi o genomi codificati), gli allergeni conosciuti, i veicoli di agenti patogeni nonché i
+plasmidi e la loro gamma di ospiti,
 dati sulla resistenza agli antibiotici introdotta e valutazione
 dell’utilizzazione potenziale degli antibiotici per la profilassi e la
 terapia di malattie nell’essere umano;
@@ -659,8 +661,8 @@ organismi donatori e riceventi nel caso che questi siano utilizzati come derrate
 
 3.
 
-Informazioni sulle caratteristiche e sulla identificazione dei vettori
-impiegati
+Informazioni sulle caratteristiche e sulla identificazione dei
+vettori impiegati
 
 3.1
 
@@ -692,19 +694,28 @@ Informazioni sugli organismi modificati geneticamente
 4.1
 
 Informazioni sulle modifiche genetiche:
-4.1.1 descrizione dell’inserto genetico e della costruzione del vettore o
+4.1.1
+descrizione dell’inserto genetico e della costruzione del vettore o
 della delezione nel materiale ereditario,
-4.1.2 identità sequenziale con la struttura originaria e localizzazione
+4.1.2
+identità sequenziale con la struttura originaria e localizzazione
 dell’inserimento o della delezione delle sequenze di acidi nucleici;
 
 4.2
 
 dati sul prodotto OGM definitivo:
-4.2.1 descrizione dei nuovi caratteri genotipici e delle caratteristiche
-fenotipiche, in particolare di ogni nuovo carattere e caratteristica che
-può manifestarsi o non può più manifestarsi,
-4.2.2 stabilità dei caratteri genetici modificati e dell’organismo, nonché
-dei metodi utilizzati per la loro determinazione;
+4.2.1
+descrizione dei nuovi caratteri genotipici e delle caratteristiche
+fenotipi che, in particolare di ogni nuovo carattere e caratteristica
+che può manifestarsi o non può più manifestarsi,
+4.2.2
+stabilità dei caratteri genetici modificati e dell’organismo, nonché dei metodi utilizzati per la loro determinazione;
+
+10
+
+Derrate alimentari geneticamente modificate. O del DFI
+
+817.022.51
 
 4.3
 
@@ -714,22 +725,14 @@ acidi nucleici, proteine o altre molecole costituitesi);
 4.4
 
 considerazioni di carattere sanitario:
-4.4.1 valutazione degli effetti tossici e allergenici dei prodotti OGM e dei
-loro prodotti metabolici,
-
-10
-
-Derrate alimentari geneticamente modificate. O del DFI
-
+4.4.1
+valutazione degli effetti tossici e allergenici dei prodotti OGM e
+dei loro prodotti metabolici,
 4.4.2
+rischio dei prodotti,
 4.4.3
-
-817.022.51
-
-rischio dei prodotti
-valutazione dell’organismo modificato in confronto all’organismo
-donatore o ricevente sotto l’aspetto patogeno e tossico per l’essere
-umano;
+valutazione dell’organismo modificato in confronto all’organismo donatore o ricevente sotto l’aspetto patogeno e tossico per
+l’essere umano;
 
 4.5
 
@@ -742,20 +745,28 @@ Informazioni sulla garanzia della sicurezza
 5.1
 
 Metodi di documentazione dei prodotti OGM:
-5.1.1 metodi di individuazione dei prodotti OGM,
-5.1.2 luogo dove è disponibile il materiale di riferimento per la documentazione dei prodotti OGM ;
+5.1.1
+metodi di individuazione dei prodotti OGM,
+5.1.2
+luogo dove è disponibile il materiale di riferimento per la documentazione dei prodotti OGM ;
 
 5.2
 
 sistema di assicurazione della qualità con riferimento a:
-5.2.1 allergenicità,
-5.2.2 modifica della equivalenza sostanziale, con particolare riferimento
-alle tossine conosciute,
-5.2.3 modello di resistenza agli antibiotici,
-5.2.4 stabilità biologica,
-5.2.5 campo ospite, rilevamento di alterazioni,
-5.2.6 trasferimento genetico nella flora intestinale dell’essere umano,
-5.2.7 ripercussioni sull’ambiente;
+5.2.1
+allergenicità,
+5.2.2
+modifica della equivalenza sostanziale, con particolare riferimento alle tossine conosciute,
+5.2.3
+modello di resistenza agli antibiotici,
+5.2.4
+stabilità biologica,
+5.2.5
+campo ospite, rilevamento di alterazioni,
+5.2.6
+trasferimento genetico nella flora intestinale dell’essere umano,
+5.2.7
+ripercussioni sull’ambiente;
 
 5.3
 
@@ -789,6 +800,8 @@ Mais 1507
 DAS-Ø15Ø7-1
 Mais 59122
 DAS-59122-7
+Soia MON89788
+MON-89788-1
 
 nessuna
 
@@ -799,7 +812,8 @@ nessuna
 nessuna
 nessuna
 nessuna
+nessuna
 
-Introdotto dal n. II cpv. 2 dell’O del DFI dell’O del DFI del 7 mar. 2008 (RU 2008 1057).
-Nuovo testo giusta il n. I dell’O dell’UFSP del 6 nov. 2013, in vigore dal 1° dic. 2013
-(RU 2013 3845).
+Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1057). Nuovo testo
+giusta il n. I dell’O dell’UFSP del 19 ott. 2016, in vigore dal 15 nov. 2016 (RU 2016
+3685).
