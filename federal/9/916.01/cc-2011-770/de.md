@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161101-de-pdf-a.pdf"
+version: "2016-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. November 2016)
+vom 26. Oktober 2011 (Stand am 15. November 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8985,8 +8985,8 @@ Umfang des Zollkontingents (Tonnen)
 22 500
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
-(AS 2015 1759) und Ziff. I der V des BLW vom 23. Sept. 2016, in Kraft seit
-15. Okt. 2016 (AS 2016 3243).
+(AS 2015 1759), Ziff. I der V des BLW vom 31. Okt. 2016, in Kraft seit 15. Nov. 2016
+(AS 2016 3799).
 Gültig ab 1. Juli 2012.
 
 Agrareinfuhrverordnung
@@ -9285,12 +9285,10 @@ Vorübergehende Erhöhung des Zollkontingents
 für Veredelungskartoffeln [2]
 Vorübergehende Erhöhung des Zollkontingents
 für Veredelungskartoffeln [3]
-Vorübergehende Erhöhung des Zollkontingents
 
 14.1
 14.1.1
 14.1.2
-14.1.3
 
 [1]
 
@@ -9301,7 +9299,6 @@ Umfang des Zollkontingents (Tonnen)
 18 250
 20 000
 10 000
-15 000
 
 63
 
@@ -9311,10 +9308,12 @@ Nummer des
 Zollkontingents
 [1]
 
+14.1.3
 14.1.4
 14.1.5
 14.1.6
 14.1.7
+14.1.8
 14.2
 
 Landwirtschaftliche Produktion
@@ -9325,6 +9324,9 @@ Erzeugnis
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+15 000
+
+Vorübergehende Erhöhung des Zollkontingents
 für Speisekartoffeln [4]
 Vorübergehende Erhöhung des Zollkontingents
 für Speisekartoffeln [5]
@@ -9334,13 +9336,16 @@ Vorübergehende Erhöhung des Zollkontingents
 für Veredelungskartoffeln [7]
 Vorübergehende Erhöhung des Zollkontingents
 für Veredelungskartoffeln [8]
+Vorübergehende Erhöhung des Zollkontingents
+für Veredelungskartoffeln [9]
 Kartoffelprodukte
 
-8 500
-3 500
+8500
+3500
 10 000
 15 000
-4 000
+5000
+4000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
@@ -9352,6 +9357,7 @@ Kontingentsmenge angerechnet.
 [6] gilt vom 1. Februar 2016 bis zum 31. Dezember 2016
 [7] gilt vom 15. September 2016 bis zum 31. Dezember 2016
 [8] gilt vom 15. Oktober 2016 bis zum 31. Dezember 2016
+[9] gilt vom 15. November 2016 bis zum 31. Dezember 2016
 
 8. Marktordnung Frisches Gemüse
 Nummer des
@@ -9375,6 +9381,12 @@ Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
 an die zu verteilende Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich.
 
+64
+
+916.01
+
+Agrareinfuhrverordnung
+
 9. Marktordnung Tiefkühlgemüse
 Nummer des
 Zollkontingents
@@ -9385,15 +9397,9 @@ Erzeugnis
 
 Tiefkühlgemüse
 
-64
-
 Umfang des Zollkontingents (Tonnen)
 
 4500
-
-916.01
-
-Agrareinfuhrverordnung
 
 10. Marktordnung Frisches Obst
 Nummer des
@@ -9471,6 +9477,23 @@ Erzeugnis
 
 Hartweizen, zur menschlichen Ernährung
 
+Umfang des Zollkontingents (Tonnen)
+[1]
+
+110 000
+[2]
+
+65
+
+916.01
+
+Landwirtschaftliche Produktion
+
+Nummer des
+Zollkontingents
+
+Erzeugnis
+
 27
 
 Brotgetreide
@@ -9487,27 +9510,11 @@ Grobgetreide zur menschlichen Ernährung
 Umfang des Zollkontingents (Tonnen)
 [1]
 
-110 000
-[2]
 70 000
 [2]
 20 000
 70 000
 [2]
-
-65
-
-916.01
-
-Nummer des
-Zollkontingents
-
-Landwirtschaftliche Produktion
-
-Erzeugnis
-
-Umfang des Zollkontingents (Tonnen)
-[1]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
 nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der

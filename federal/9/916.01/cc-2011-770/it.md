@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161101-it-pdf-a.pdf"
+version: "2016-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° novembre 2016)
+del 26 ottobre 2011 (Stato 15 novembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -9224,8 +9224,8 @@ Volume del contingente doganale (capi)
 62
 
 Aggiornato dai n. I delle O del 23 mag. 2012 (RU 2012 3437), del 20 mag. 2015
-(RU 2015 1759) e dal n. I dell’O dell’UFAG del 23 set. 2016, in vigore dal 15 ott. 2016
-(RU 2016 3243).
+(RU 2015 1759) e dal n. I dell’O dell’UFAG del 31 ott. 2016, in vigore dal 15 nov. 2016
+(RU 2016 3799).
 Con effetto dal 1° lug. 2012.
 
 O sulle importazioni agricole
@@ -9557,7 +9557,7 @@ Prodotto
 
 14
 
-Patate, patate da semina comprese, e prodotti a base
+Patate, patate da semina comprese e prodotti a base
 di patate, di cui:
 Patate, patate da semina comprese
 Aumento temporaneo del contingente doganale
@@ -9572,6 +9572,11 @@ Aumento temporaneo del contingente doganale
 per le patate da semina [6]
 Aumento temporaneo del contingente doganale
 per le patate destinate alla valorizzazione [7]
+Aumento temporaneo del contingente doganale
+per le patate destinate alla valorizzazione [8]
+Aumento temporaneo del contingente doganale
+per le patate destinate alla valorizzazione [9]
+Prodotti a base di patate
 
 14.1
 14.1.1
@@ -9581,11 +9586,8 @@ per le patate destinate alla valorizzazione [7]
 14.1.5
 14.1.6
 14.1.7
+14.1.8
 14.2
-
-Aumento temporaneo del contingente doganale
-per le patate destinate alla valorizzazione [8]
-Prodotti a base di patate
 
 Volume del
 contingente doganale
@@ -9597,11 +9599,12 @@ contingente doganale
 20 000
 10 000
 15 000
-8 500
-3 500
+8500
+3500
 10 000
 15 000
-4 000
+5000
+4000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
@@ -9613,13 +9616,29 @@ computate sul contingente da ripartire.
 [5] applicabile dal 15° aprile 2016 al 15 giugno 2016
 [6] applicabile dal 1° febbraio 2016 al 31 dicembre 2016
 [7] applicabile dal 15° settembre 2016 al 31 dicembre 2016
-[8] applicabile dal 15° ottobre 2016 al 31 dicembre 2016
 
 66
 
 O sulle importazioni agricole
 
+Contingente
+doganale n.
+
+Prodotto
+
+[1]
+
+[1]
+
 916.01
+
+Volume del
+contingente doganale
+(tonnellate)
+[1]
+
+[8] applicabile dal 15° ottobre 2016 al 31 dicembre 2016
+[9] applicabile dal 15° novembre 2016 al 31 dicembre 2016
 
 8. Disciplinamento del mercato: ortaggi o legumi freschi
 Contingente
@@ -9688,17 +9707,26 @@ Volume del contingente doganale
 13 360
 [2] [3]
 
+67
+
+916.01
+
+Contingente
+doganale n.
+
+Produzione agricola
+
+Prodotto
+
+Volume del contingente doganale
+(tonnellate)
+[1]
+
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
 [3] Esclusi i prodotti destinati alla trasformazione industriale.
-
-67
-
-916.01
-
-Produzione agricola
 
 11. Disciplinamento del mercato: frutta da sidro e prodotti di frutta
 Contingente
@@ -9743,10 +9771,6 @@ doganale n.
 
 Prodotto
 
-Volume del contingente doganale
-(tonnellate)
-[1]
-
 26
 
 Grano duro, per l’alimentazione umana
@@ -9770,18 +9794,31 @@ Cereali grezzi per l’alimentazione umana
 70 000
 [2]
 
+68
+
+Volume del contingente doganale
+(tonnellate)
+[1]
+
 20 000
+
+916.01
+
+O sulle importazioni agricole
+
+Contingente
+doganale n.
+
+Prodotto
+
+Volume del contingente doganale
+(tonnellate)
+[1]
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
-
-68
-
-916.01
-
-O sulle importazioni agricole
 
 13. Disciplinamento del mercato: vino, succo d’uva e mosto
 Contingente
