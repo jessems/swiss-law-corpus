@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/171991/fr"
+version: "2016-11-16"
+source: "https://www.lexfind.ch/tolv/171992/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -55,19 +55,18 @@ Limites
 Cas particuliers
 
 4 Demeurent réservées :
-a) les dispositions particulières de l'article 4 du présent règlement s'appliquant aux maîtresses et maîtres d'enseignement technique spécialisé et aux maîtresses et maîtres
-d'atelier et de métier qui doivent faire état à l’engagement d’une expérience professionnelle dans le domaine d'enseignement concerné;
+a) les dispositions particulières de l'article 4 du présent règlement s'appliquant aux maîtresses et maîtres de formation et d'enseignement professionnel et aux maîtresses et
+maîtres d'atelier et de métier qui doivent faire état à l’engagement d’une expérience professionnelle dans le domaine d'enseignement concerné;
 b) les règles particulières s'appliquant aux porteurs de diplôme d'un Etat membre de l'Union européenne ou d'un diplôme d'un autre canton suisse dans les cas de mesures
-compensatoires prévues par la directive du Conseil des communautés européennes relative à un système général de reconnaissance des diplômes d'enseignement supérieur qui
-sanctionnent des formations professionnelles d'une durée minimale de 3 ans (directive 89/48/CEE, du 21 décembre 1988).
+compensatoires prévues par la directive du Parlement européen et du Conseil de l’Union européenne relative à la reconnaissance des qualifications professionnelles.(12)
 Art. 3 Absence de titres requis
 En principe, seuls les candidates et candidats qualifiés peuvent être engagés. Toutefois, la candidate ou le candidat qui n'a pas encore tous les titres correspondant à sa fonction peut
 être engagé en dessous de sa classe de traitement selon les articles 10, lettre b, et 12, lettres b et c, du présent règlement.
 Art. 4 Traitement initial – exigence d'une expérience professionnelle dans le domaine d'enseignement concerné
-1 La maîtresse ou le maître d'enseignement technique spécialisé et la maîtresse ou le maître d'atelier et de métier doivent être au bénéfice du diplôme d'ingénieur ou d'architecte HES
-ou d'un titre jugé équivalent. Ils doivent, en outre, faire état d'une expérience professionnelle de 3 ans à compter dès l'obtention du diplôme professionnel de niveau HES requis. Les
-années d'expérience professionnelle dépassant 3 ans donnent droit à une majoration correspondant à une augmentation annuelle de la classe d'engagement par année d'expérience
-reconnue.
+1 La maîtresse ou le maître de formation et d'enseignement professionnel et la maîtresse ou le maître d'atelier et de métier doivent être au bénéfice du diplôme d'ingénieur ou
+d'architecte HES ou d'un titre jugé équivalent. Ils doivent, en outre, faire état d'une expérience professionnelle de 3 ans à compter dès l'obtention du diplôme professionnel de niveau
+HES requis. Les années d'expérience professionnelle dépassant 3 ans donnent droit à une majoration correspondant à une augmentation annuelle de la classe d'engagement par
+année d'expérience reconnue.(12)
 2 Si le titre HES ou un titre équivalent n'existe pas pour le domaine d'enseignement considéré, ou si, lors de l'engagement, l'intéressé n'a pas le titre correspondant au niveau de
 formation HES requis, la durée de la formation manquante peut être compensée par une expérience professionnelle supplémentaire fixée par directive du département de l'instruction
 publique, de la culture et du sport(5). Dans ce cas, le certificat de maturité professionnelle ou un niveau de culture générale équivalent est en outre exigé.
@@ -101,9 +100,9 @@ du présent règlement.
 Art. 7 Analyse des prestations durant la période probatoire
 1 Durant la période probatoire, la maîtresse ou le maître fait l’objet d’une évaluation qui débouche sur un rapport annuel élaboré sous la responsabilité générale de la direction à
 laquelle l’enseignant est rattaché au plan administratif.
-2 Demeure réservé l’avis de non-renouvellement selon les dispositions du statut des membres du corps enseignant.
-
+2 Demeure réservée la résiliation des rapports de service selon les dispositions du statut des membres du corps enseignant. (12)
 Art. 7A (9) Prolongation de la période probatoire
+
 La période probatoire peut être prolongée :
 a) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les 2 années scolaires précédentes. La nomination ne sera possible, en
 principe, que si les absences, quels qu'en soient les motifs, ne dépassent pas 60 jours civils en dehors des vacances scolaires pendant la prolongation de la période probatoire.
@@ -163,11 +162,11 @@ manque circonstanciel d'enseignants titulaires des grades des hautes écoles exi
 titre requis.
 Art. 12(6) Traitements applicables
 Les traitements applicables dans l'enseignement secondaire sont basés sur l'échelle des traitements selon les classifications suivantes :
-a) chargées et chargés d'enseignement :
-1° maîtresses et maîtres d'enseignement général ou professionnel, cheffes et chefs de culture : classe 20
-2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
+a) chargées et chargés d’enseignement :
+1° maîtresses et maîtres d’enseignement général ou de formation et d’enseignement professionnel : classe 20(12)
+2° maîtresses et maîtres de métiers :
 
-classe 19
+classe 19(12)
 
 3° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
@@ -179,10 +178,14 @@ classe 17
 classe 16
 
 b) maîtresses et maîtres en formation dans l'enseignement professionnel :
-1° maîtresses et maîtres d'enseignement professionnel, cheffes et chefs de culture :
-classe 18
-2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
-classe 17
+1° maîtresses et maîtres de formation et d’enseignement professionnel :
+
+classe 18(12)
+
+2° maîtresses et maîtres de métiers :
+
+classe 17(12)
+
 c) maîtresses et maîtres stagiaires en responsabilité :
 1° maîtresses et maîtres d'enseignement général :
 
@@ -193,13 +196,16 @@ classe 18
 
 classe 15
 
-– autres disciplines (économie familiale, alimentation et textile, ainsi que travaux manuels) : classe 14
-d) suppléantes et suppléants dans l'enseignement secondaire :
-1° maîtresses et maîtres d'enseignement général ou professionnel :
-classe 18
+– autres disciplines (économie familiale, alimentation et textile, ainsi que travaux manuels) :
 
-2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
-classe 17
+classe 14
+
+d) suppléantes et suppléants dans l'enseignement secondaire :
+1° maîtresses et maîtres d’enseignement général ou de formation et d’enseignement professionnel : classe 18(12)
+2° maîtresses et maîtres de métiers :
+
+classe 17(12)
+
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
 
@@ -210,10 +216,11 @@ classe 15
 classe 14
 
 e) suppléantes et suppléants auxiliaires :
-1° maîtresses et maîtres d'enseignement général ou professionnel :
-classe 16
-2° maîtresses et maîtres de métiers, maîtresses et maîtres de culture pratique :
-classe 15
+1° maîtresses et maîtres d’enseignement général ou de formation et d’enseignement professionnel : classe 16(12)
+2° maîtresses et maîtres de métiers :
+
+classe 15(12)
+
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
 
@@ -265,6 +272,7 @@ Modifications :
 9. n. : 7A; n.t. : 8/1
 10. n.t. : 3°cons.
 11. n.t. : chap. I
+12. n.t. : 2/4, 4/1, 7/2, 12/a 1°, 12/a 2°, 12/b 1°, 12/b 2°, 12/d 1°, 12/d 2°, 12/e 1°, 12/e 2°
 
 22.10.2003 30.10.2003
 29.11.2004 01.09.2003
@@ -277,3 +285,4 @@ Modifications :
 11.06.2014 25.08.2014
 20.01.2016 27.01.2016
 27.07.2016 29.08.2016
+09.11.2016 16.11.2016
