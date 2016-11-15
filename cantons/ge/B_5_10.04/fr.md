@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/173815/fr"
+version: "2016-11-16"
+source: "https://www.lexfind.ch/tolv/173816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -62,12 +62,8 @@ d) par des maîtresses et maîtres d'éducation physique titulaires d'un grade u
 Conférence suisse des directeurs cantonaux de l'instruction publique;
 e) par des maîtresses et maîtres de métier titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation
 professionnelle;
-f) par des cheffes et chefs de cultures titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation
-professionnelle;
-g) par des maîtresses et maîtres de cultures pratiques titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la
-formation professionnelle;
-h) par des maîtresses et maîtres de formation professionnelle, titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation
-fédérale sur la formation professionnelle.
+f) par des maîtresses et maîtres de formation professionnelle, titulaires d'un titre professionnel reconnu et d'un diplôme ou certificat pédagogique conforme à la législation fédérale
+sur la formation professionnelle.(47)
 
 Chapitre II Conditions générales de travail
 Art. 1B (20) Autorité compétente
@@ -97,9 +93,9 @@ après leur engagement, être soumis à un examen semblable.(37)
 3 Le médecin-conseil remet à l’intéressé, au département, à la directrice ou au directeur intéressé ainsi qu’à la caisse de prévoyance, une attestation d’aptitude, d’aptitude sous
 conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.(37)
 4 Les maladies professionnelles de caractère temporaire, d’origine physique ou mentale, ne peuvent conduire à la suppression ou à la diminution du salaire. (37)
-
 Art. 5A (43) Conditions de réputation et extrait des casiers judiciaires
 Les membres du corps enseignant doivent apporter la preuve de leur bonne réputation et fournir un extrait des casiers judiciaires avant tout engagement.
+
 Art. 6 (32) Cahiers des charges
 1 Les activités et responsabilités des membres du corps enseignant sont décrites dans des cahiers des charges.
 2 Ces cahiers des charges sont négociés paritairement dans le cadre de la commission définie au titre XI, articles 160 à 164.
@@ -177,10 +173,10 @@ traitement.
 Art. 13 Responsabilité civile
 1 Les membres du corps enseignant sont civilement responsables, envers l’Etat comme envers les tiers, des dommages causés par eux d’une manière illicite, soit intentionnellement,
 soit par négligence ou imprudence grave, dans l’exercice de leur activité au service de l’Etat.
-
 2 En cas d’action engagée par un tiers contre une maîtresse ou un maître au sujet de son activité professionnelle, l’Etat se substitue à la maîtresse ou au maître dès le moment de
 l’assignation.
 Art. 14 Responsabilité pénale
+
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent statut, les membres du corps enseignant qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
 Art. 14A(46)Prise en charge des frais de procédure et honoraires d'avocat
@@ -261,10 +257,10 @@ décence.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
-
 général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(19)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (19)
 Art. 22 Absences
+
 1 Un membre du corps enseignant empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
 2 Tout accident doit être signalé dans le plus bref délai au service des assurances de l’Etat.
 3 Un certificat médical peut être exigé.
@@ -284,7 +280,7 @@ Art. 25 Vacances
 1 L'enseignement scolaire est dispensé sur 38,5 semaines. Les vacances des membres du corps enseignant ont une durée de 5 semaines. Le corps enseignant prend librement ses
 vacances durant les vacances scolaires. Pendant le reste des périodes de vacances scolaires, il organise librement son travail et ne peut être convoqué que dans le cadre de l’alinéa 3.
 C’est également dans cette période que la maîtresse ou le maître réalise la compensation des heures effectuées.(32)
-2 Demeurent réservés les articles 125 et 139 s'appliquant aux membres du corps enseignant engagés pour moins d'une année scolaire. (32)
+2 Les vacances et la compensation des heures sont fixées proportionnellement à la durée des rapports de service lorsque l’année de service n’est pas complète. (47)
 3 Durant la semaine qui précède la rentrée scolaire, les maîtresses et maîtres de l’enseignement primaire, secondaire et spécialisé peuvent être convoqués pour préparer la rentrée,
 participer à l’évaluation d’élèves en vue de leur admission ou participer à des séances organisées par l'établissement ou l’autoritéscolaire.(32)
 4 Durant la semaine qui précède la rentrée scolaire, les maîtresses et maîtres en formation dans l'enseignement professionnel, les maîtresses et maîtres stagiaires en responsabilité,
@@ -384,6 +380,7 @@ traitement;
 1° En cas d’examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue d'obtenir un titre exigé, un congé de 2 semaines avec maintien
 du traitement plein peut être accordé; une 3e semaine de congé peut être accordée mais elle entraîne une retenue d’un quart de traitement; à partir de la 4 e semaine, le
 traitement est supprimé. Les différents congés pris dans le courant d’une année scolaire s’additionnent pour le calcul de la retenue;
+
 2° En cas d'examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue de l'obtention d'un titre auprès de l'IUFE, ou d'une autre haute
 école pédagogique équivalente, un congé peut être accordé sur présentation d'une attestation de l'institut ou de la haute école concerné-e :
 – 2 jours avec maintien du traitement plein pour un examen,
@@ -428,8 +425,8 @@ semestre d'enseignement, aux conditions fixées par voie de directive.(40)
 3 Elle ou il peut, si la bonne marche du service le permet, accorder un congé d'une année sans traitement à tout fonctionnaire nommé depuis 1 an au moins, renouvelable deux fois au
 cours d'une carrière. (32)
 4 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir aux directions générales concernées avant le 28 février. (32)
-5 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès le retour
-en fonction. (32)
+5 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances et à la compensation des heures sont interrompues.
+Elles reprennent dès le retour en fonction.(47)
 6 Les bénéficiaires d’un congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
 département.(40)
 7 A l’expiration du congé, le droit au travail est garanti. (32)
@@ -463,12 +460,12 @@ Art. 37 Service obligatoire
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l'école de recrue ou le service civil de remplacement.
 3 La conseillère ou le conseiller d'Etat chargé du département peut réduire ou supprimer le traitement lorsque le membre du personnel enseignant accomplit un service volontaire ou
-
 subit une peine d'arrêts en dehors du service, ou si l'Etat devait être mis abusivement à contribution en payant le traitement entier.(11)
 4 Durant une période d’avancement, le membre du personnel enseignant a droit à la totalité de son traitement. Il doit toutefois s’engager par écrit à rester au service de l’Etat au moins 2
 ans après cette période.
 
 Chapitre VIII Assurances
+
 Art. 38(4)
 Art. 39 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel enseignant contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur
@@ -496,12 +493,7 @@ Art. 40A(7) Résiliation en temps inopportun
 2 Après l'accouchement, le délai de protection de la mère est de 20 semaines.
 3 Les cas de révocation, selon l'article 142, alinéa 1, lettre c, chiffre 2, de la loi sur l'instruction publique, et de résiliation pour motif fondé (période probatoire), avec effet immédiat,
 demeurent réservés. (42)
-Art. 40B(7) Proposition de réintégration faite par l'autorité de recours
-1 Lorsque l'autorité de recours retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente
-la réintégration.
-2 En cas de décision négative de l'autorité compétente, l'autorité de recours fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier
-traitement brut, à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois.(43)
-3 L'autorité compétente ne peut refuser la réintégration lorsque l'autorité de recours a constaté l'absence de violation des devoirs de service ou de fonction.
+Art. 40B(47)
 Art. 41 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour fait syndical.
 
@@ -514,10 +506,16 @@ La nomination est du ressort de la conseillère ou du conseiller d'Etat chargé 
 Art. 44(43) Nature de l’engagement
 La nomination est un acte administratif soumis à l’accord de l’intéressée ou l'intéressé.
 Art. 45 Conditions
-Peut être nommée fonctionnaire toute personne qui remplit les conditions suivantes :
+1 Peut être nommée fonctionnaire toute personne qui remplit les conditions suivantes :
 a) avoir satisfait aux dispositions légales et réglementaires relatives à la formation pédagogique des maîtresses et maîtres;
 b) être majeure, capable d’exercer ses droits civils, et jouir d’une bonne réputation;
 c) être occupée à 50% au moins de l’horaire normal de travail, sauf dans des situations particulières justifiées.
+2 Pour remédier à un manque circonstanciel de maîtresses ou maîtres au bénéfice de tous les titres requis pour l'enseignement primaire ou spécialisé, peut exceptionnellement, et pour
+autant qu'elle remplisse les conditions suivantes, être nommée fonctionnaire toute personne qui :
+a) est titulaire d'une maîtrise universitaire;
+b) est au bénéfice des niveaux de langues requis pour l'enseignement primaire;
+c) a suivi avec succès une formation pédagogique complémentaire en emploi en vue d'exercer une activité de maîtresse ou maître dans l'enseignement primaire ou spécialisé;
+d) satisfait aux conditions prévues par l’alinéa 1, lettres b et c. (47)
 Art. 46(37) Procédure
 1 En principe, la nomination intervient après 2 années passées au service du département. Dans l'enseignement secondaire, elle intervient de surcroît une année scolaire après
 l'obtention du titre professionnel requis, acquis en emploi.
@@ -541,12 +539,12 @@ disposition.
 Art. 49 Affectation
 1 La lettre de nomination ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre école ou, le cas échéant, dans
 un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire B) que celui pour lequel il a été nommé. En principe, un changement d'affectation ne peut entraîner de
-
 diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la résiliation des rapports de service pour motif fondé au sens de
 l'article 141, alinéa 3, de la loi sur l'instruction publique.(45)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
 Chapitre II Mise au concours des fonctions permanentes
+
 Art. 50(29) Renseignements complémentaires
 1 Lorsque les documents fournis par les candidats ne donnent pas tous les renseignements nécessaires à l’évaluation des candidatures, des tests de la personnalité ou des tests
 d’évaluation des potentiels peuvent être effectués.
@@ -626,11 +624,11 @@ que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'embl
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 Art. 58(7) Suspension provisoire
-
 1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat peut, de son propre chef ou à la demande de l'intéressé, suspendre
 provisoirement le membre du personnel enseignant auquel une faute, de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction, est reprochée.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire peut entraîner la suppression de toutes prestations à la charge de l'Etat.
+
 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
 devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.
 Art. 59 Autorité disciplinaire
@@ -691,14 +689,14 @@ l’occuper.(42)
 Chapitre VII Voies de recours
 Art. 65(16) Recours
 1 Dans les cas prévus par les articles 139, 140, 141, 142, alinéa 1, lettres b et c, et 144, alinéa 1, de la loi sur l'instruction publique (respectivement les articles 63, 62, 64, 56, alinéa 1,
-lettres b et c, et 58, alinéa 1, du présent règlement), ainsi que par l'article 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir dans les 30 jours auprès de la
-chambre administrative de la Cour de justice. (42)
+lettres b et c, et 58, alinéa 1, du présent règlement), ainsi que par l'article 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir auprès de la chambre administrative
+de la Cour de justice.(47)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice(23) dans les 30 jours dès sa communication.
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
+décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice.(47)
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
 
 Titre III Dispositions relatives aux chargées et chargés d’enseignement
 Chapitre I Définition, engagement, affectation
@@ -709,10 +707,10 @@ professionnelle exigée :
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
 4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
-
 Art. 67(27) Autorité d’engagement
 1 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité).
+
 Art. 67A(20) Inscription avant engagement – formation professionnelle
 Lorsqu’une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
 pourvoir, la direction de l'établissement scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre aux candidates et candidats de
@@ -776,7 +774,8 @@ Chapitre IV Fin des rapports de service
 Art. 76(43) Principe
 Les rapports de service d'une chargée ou d'un chargé d'enseignement ne peuvent prendre fin que dans les cas suivants :
 a) résiliation des rapports de service (art. 78);
-b) invalidité (art. 79).
+b) invalidité (art. 79);
+c) démission (art. 79A). (47)
 Art. 77(43)
 Art. 78(43) Résiliation des rapports de service
 1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut mettre fin aux rapports de service avec préavis
@@ -795,21 +794,24 @@ Art. 79 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour des
 raisons de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la chargée ou le chargé d’enseignement dans une autre fonction.
-
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la chargée ou le chargé
 d’enseignement, doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et
 le ou les médecins traitants de l’intéressé.
 
+Art. 79A(47) Démission
+La chargée ou le chargé d'enseignement peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d’un mois durant la première année de service, de 3 mois
+à l'avance pour la fin d'un mois ultérieurement.
+
 Chapitre V Voies de recours
 Art. 80(16) Recours
-1 Dans les cas prévus à l’article 144 de la loi sur l’instruction publique et aux articles 75, lettre b, 78, alinéa 3, et 79 du présent règlement, l'intéressée ou l’intéressé a le droit de recourir
-dans les 30 jours auprès de la chambre administrative de la Cour de justice. (43)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 75, lettre b, 78, alinéa 3, et 79 du présent règlement, l'intéressée ou l'intéressé a le droit de
+recourir auprès de la chambre administrative de la Cour de justice.(47)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
+décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice.(47)
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
 
 Titre IV Dispositions générales relatives à la formation professionnelle initiale et au perfectionnement
 professionnel des maîtresses et maîtres
@@ -840,11 +842,11 @@ professionnelles concernées pour les écoles professionnelles.(37)
 
 Titre V(20) Dispositions relatives aux maîtresses et maîtres en formation dans l'enseignement professionnel
 Chapitre I Définition, engagement
-Art. 84(45) Maîtresse ou maître en formation dans l'enseignement professionnel
+Art. 84(47) Maîtresse ou maître en formation dans l'enseignement professionnel
 Est une maîtresse ou un maître en formation dans l'enseignement professionnel la maîtresse ou le maître de l'enseignement secondaire et tertiaire B chargé d'un enseignement
-professionnel ou la maîtresse ou le maître de formation professionnelle, de métier ou de cultures pratiques, qui est au bénéfice du titre professionnel reconnu selon l'article 129, alinéa
-8, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la législation fédérale sur la
-formation professionnelle.
+professionnel ou la maîtresse ou le maître de formation professionnelle ou de métier, qui est au bénéfice du titre professionnel reconnu selon l'article 129, alinéa 7, de la loi sur
+l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la législation fédérale sur la formation
+professionnelle.
 Art. 85(20) Autorité d'engagement
 1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort de la direction générale de l’enseignement secondaire II, selon les
 directives du département. Celles-ci précisent en particulier les conditions d'engagement (titres et taux d'activité) de la maîtresse ou du maître en formation.(43)
@@ -875,8 +877,8 @@ identique d’une année scolaire à l’autre.(43)
 
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
 Art. 89 Traitement
-Le traitement est fixé par la loi sur le traitement.
 
+Le traitement est fixé par la loi sur le traitement.
 Art. 90 Absence pour cause de maladie ou d'accident
 1 Pendant la première année de service à l’Etat de Genève, le traitement est :
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
@@ -909,7 +911,8 @@ Art. 93(43) Principe
 Les rapports de service d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel ne peuvent prendre fin que dans les cas suivants :
 a) suspension, arrêt, ainsi qu'élimination et échec définitif de la formation (art. 93A);
 b) résiliation des rapports de service (art. 95);
-c) invalidité (art. 96).
+c) invalidité (art. 96);
+d) démission (art. 96A). (47)
 Art. 93A(20) Fin des rapports de service en lien avec la fin de la formation
 La suspension, l'arrêt, ainsi que l'élimination et l'échec définitif de la formation entraînent, en principe, la fin immédiate des rapports de service.
 Art. 94(43)
@@ -933,17 +936,20 @@ raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.(11)
 3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par le département, la caisse de prévoyance et la maîtresse ou le maître en
 formation, doit être constatée par le médecin-conseil de l'Etat, à la suite d'un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou
 les médecins traitants de l'intéressé.
+Art. 96A(47) Démission
+La maîtresse ou le maître en formation peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d’un mois durant la première année de service, de 3 mois à
+l'avance pour la fin d'un mois ultérieurement.
 
 Chapitre V Voies de recours
 Art. 97(16) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 92, lettre b, 95, alinéa 3, et 96 du présent règlement, l'intéressée ou l'intéressé a le droit de
-recourir dans les 30 jours auprès de la chambre administrative de la Cour de justice.(43)
+recourir auprès de la chambre administrative de la Cour de justice.(47)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
 
 Titre VI(37) Dispositions relatives aux maîtresses et maîtres stagiaires en responsabilité dans
 l'enseignement secondaire I et II ne relevant pas de l’enseignement professionnel
@@ -951,11 +957,11 @@ Chapitre I(20) Définition, engagement, modalités du stage
 Art. 98(20) Conditions
 1 Peuvent être engagées en tant que maîtresses et maîtres stagiaires en responsabilité toutes les personnes inscrites à la maîtrise universitaire spécialisée en enseignement
 secondaire à l'Université de Genève, ou dans tout institut de formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département.
+
 2 Peuvent également être engagées en tant que maîtresses et maîtres stagiaires en responsabilité les personnes inscrites au diplôme de formation continue pour l’enseignement
 secondaire, s’agissant des disciplines concernées par ce diplôme.(37)
 Art. 99(20) Autorité d'engagement
 L'engagement des maîtresses et maîtres stagiaires en responsabilité est du ressort des directions générales, d'entente avec les directions d'établissements scolaires.
-
 Art. 100 (20) Durée
 1 La durée du stage doit répondre aux exigences de la formation.
 2 Elle est d’une année scolaire, non renouvelable, sauf cas de force majeure, pour le cursus maîtrise universitaire. (37)
@@ -1029,20 +1035,20 @@ maîtresses et maîtres stagiaires en responsabilité peuvent résilier les rapp
 3 Si le contrat a été renouvelé et s'il a duré 1 an ou plus, le délai de résiliation est de 3 mois pour la fin d'un mois.
 4 En cas de violation grave des devoirs de service ou de fonction, la direction de l'établissement scolaire, agissant d'entente avec la direction des ressources humaines compétente du
 département, peut résilier avec effet immédiat les rapports de service.(43)
+
 5 Le contrat est résilié avec effet immédiat en cas de suspension, d'arrêt, ainsi que d'élimination et d'échec définitif de la formation universitaire. (37)
 6 Dans tous les cas, le département renonce en principe immédiatement aux services de la maîtresse ou du maître stagiaire en responsabilité. (37)
 
 Chapitre V(20) Voies de recours
-
 Art. 112 (20) Recours
-1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès de la chambre administrative de la Cour de justice.(42)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès
+de la chambre administrative de la Cour de justice.(47)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
 
 Titre VII(27) Dispositions relatives aux suppléantes et suppléants dans l'enseignement primaire et dans
 l'enseignement spécialisé
@@ -1052,6 +1058,11 @@ Art. 113 (27) Suppléante ou suppléant dans l'enseignement primaire ou dans l'e
 équivalent, mais non des titres requis, qui est engagé, en principe, pour une année scolaire ou une durée inférieure dûment précisée et qui suit une formation pédagogique. (43)
 2 Les suppléantes et les suppléants dans l'enseignement primaire ou dans l'enseignement spécialisé ne sont engagés que dans la mesure où il y a pénurie de fonctionnaires et de
 chargées et chargés d'enseignement.
+3 Pour être engagés, les suppléantes et les suppléants dans l’enseignement primaire ou dans l’enseignement spécialisé doivent :
+a) être titulaires d'une maîtrise universitaire;
+b) être au bénéfice d'une expérience professionnelle dans l'enseignement public primaire ou spécialisé;
+c) être au bénéfice des niveaux de langues requis pour l'enseignement primaire. (47)
+4 Tant que la formation pédagogique complémentaire n'est pas acquise, l'activité s'exerce à temps partiel. (47)
 Art. 114 (27) Autorité d’engagement
 1 L'engagement d'une suppléante ou d'un suppléant est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité) et les conditions de formation
@@ -1101,6 +1112,7 @@ Art. 122 (20) Procédure
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV Fin des rapports de service
+
 Art. 123 (43)
 Art. 124 (43) Résiliation des rapports de service
 1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut mettre fin aux rapports de service avec préavis
@@ -1111,17 +1123,14 @@ c) en cas d’insuffisance de prestations;
 d) en cas d'inaptitude à remplir les exigences du poste;
 e) en cas de disparition durable d'un motif d'engagement.
 2 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut libérer, le cas échéant immédiatement, la
-
 suppléante ou le suppléant de son obligation de travailler.
 3 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service avec effet immédiat, en particulier en cas de violation grave des devoirs de service
 ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé du département libère en principe immédiatement la suppléante ou le suppléant de son obligation de travailler.
 4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
 Art. 125 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
-2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
-annuel en proportion de la durée de l’activité exercée.
-3 Toutefois, le département peut compenser cette indemnité par la créance qu’il possède, pour rupture injustifiée, contre la suppléante ou le suppléant qui abandonne son poste en
-cours d’année sans raison valable. Dans ce cas, l’indemnité de vacances est ramenée à 6%, selon le même mode de calcul que ci-dessus.
+2 Le département peut compenser les indemnités pour vacances non prises en nature et pour compensation des heures par la créance qu’il possède, pour rupture injustifiée, contre la
+suppléante ou le suppléant qui abandonne son poste en cours d’année sans raison valable.(47)
 Art. 126 (20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir ses devoirs de fonction.(11)
@@ -1129,17 +1138,20 @@ santé ou d'invalidité, de remplir ses devoirs de fonction.(11)
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la suppléante ou le suppléant,
 doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou les
 médecins traitants de l'intéressé.
+Art. 126A(47) Démission
+La suppléante ou le suppléant peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d’un mois lors du premier contrat de suppléance, de 3 mois à
+l'avance pour la fin d'un mois ultérieurement.
 
 Chapitre V Voies de recours
 Art. 127 (20) Recours
-1 Dans les cas prévus aux articles 35, 121, lettre b, 124, alinéa 3, et 126, l'intéressé a le droit de recourir dans les 30 jours auprès de la chambre administrative de la Cour de
-justice.(43)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 121, lettre b, 124, alinéa 3, et 126 du présent règlement, l'intéressée ou l'intéressé a le droit de
+recourir auprès de la chambre administrative de la Cour de justice.(47)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
 
 Titre VIII(20) Dispositions relatives aux suppléantes et suppléants dans l'enseignement secondaire
 Chapitre I(20) Définition, engagement
@@ -1178,6 +1190,7 @@ Art. 134 (20) Absence pour cause de maladie ou d'accident
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
+
 b) supprimé après 3 mois d'absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d'abus ou lorsque la maladie est due à une faute grave du membre du personnel
 enseignant.
@@ -1188,7 +1201,6 @@ Art. 135 (20) Responsabilité disciplinaire pour faute
 1 Les suppléantes ou suppléants qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet d'une sanction disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la suppléante ou le suppléant et sur les poursuites pénales dont elle ou il peut être l'objet.
 3 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service ou de fonction et en tout cas 5 ans après la dernière violation.
-
 Art. 136 (20) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
 a) prononcé par la supérieure ou le supérieur hiérarchique, en accord avec sa hiérarchie :
@@ -1214,10 +1226,10 @@ ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé d
 4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
 Art. 139 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
-2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
-annuel en proportion de la durée de l’activité exercée.
-3 Toutefois, le département peut compenser cette indemnité par la créance qu’il possède, pour rupture injustifiée, contre la suppléante ou le suppléant qui abandonne son poste en
-cours d’année sans raison valable. Dans ce cas, l’indemnité de vacances est ramenée à 6%, selon le même mode de calcul que ci-dessus.
+2 La suppléante ou le suppléant peut résilier les rapports de service sous préavis donné 1 mois à l’avance pour la fin d'un mois lors du premier contrat de suppléance, de 3 mois à
+l'avance pour la fin d'un mois ultérieurement.(47)
+3 Le département peut compenser les indemnités pour vacances non prises en nature et pour compensation des heures par la créance qu’il possède, pour rupture injustifiée, contre la
+suppléante ou le suppléant qui abandonne son poste en cours d’année sans raison valable.(47)
 Art. 140 (20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir ses devoirs de fonction.
@@ -1228,14 +1240,14 @@ médecins traitants de l'intéressé.
 
 Chapitre V(20) Voies de recours
 Art. 141 (20) Recours
-1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 136, lettre b, 138, alinéa 3, et 140 du présent règlement, l'intéressée ou l'intéressé a le droit de
-recourir dans les 30 jours auprès de la chambre administrative de la Cour de justice.(43)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 136, lettre b, et 138, alinéa 3, et 140 du présent règlement, l'intéressée ou l'intéressé a le droit
+de recourir auprès de la chambre administrative de la Cour de justice.(47)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
+5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat. (47)
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice. (47)
 
 Titre IX(20) Dispositions relatives aux suppléantes et suppléants auxiliaires dans l'enseignement secondaire
 Chapitre I(20) Définition, engagement
@@ -1267,7 +1279,6 @@ l'objet d'une rétribution mensuelle ont droit à une indemnité se substituant 
 2 Dans ce cas, les articles 37 et 73 s'appliquent.
 
 Chapitre III(20) Fin des rapports de service
-
 Art. 149 (20) Fin des rapports de service
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 Le contrat est révocable en tout temps par les deux parties avec effet immédiat.
@@ -1331,6 +1342,7 @@ c) examiner les problèmes relatifs à la formation et au perfectionnement profe
 d) faire toute remarque, critique ou suggestion propre à atteindre les buts assignés à l’organisation de l’administration scolaire;
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des dispositions relatives aux inventions, aux suggestions, aux horaires, aux heures supplémentaires ainsi qu’aux dossiers administratifs des membres du
+
 corps enseignant;
 g) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents en relation avec la commission de coordination pour la prévention des risques
 professionnels au sein de l'Etat;
@@ -1344,7 +1356,6 @@ représentants du corps enseignant.
 3 La commission s’organise librement. Elle peut, en particulier, créer des sous-commissions, présidées par l’un de ses membres et recourir au service d’autres fonctionnaires en qualité
 d’experts.
 4 Le secrétariat de la commission est assuré par le département.
-
 Art. 163 (20) Décharge
 Les membres de la commission paritaire sont mis au bénéfice d’une décharge pour l’exercice de leur mandat.
 Art. 164 (20) Durée, désignation, élection
@@ -1521,3 +1532,7 @@ a. : 7B/9, 7B/10
 27.07.2016 29.08.2016
 46. n.t. : 14A
 31.08.2016 01.09.2016
+47. n. : 45/2, 76/c, 79A, 93/d, 96A, 113/3, 113/4, 126A;
+09.11.2016 16.11.2016
+n.t. : 25/2, 33/5, 65/1, 65/4, 65/5, 65/6, 80/1, 80/4, 80/5, 80/6, 84, 97/1, 97/5, 97/6, 112/1, 112/5, 112/6, 125/2, 127/1, 127/5, 127/6, 139/2, 139/3, 141/1, 141/5, 141/6;
+a. : 1A/f, 1A/g ( d. : 1A/h >> 1A/f), 40B, 125/2 ( d. : 125/3 >> 125/2)
