@@ -4,13 +4,14 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convenzione comune del 5 settembre 1997 sulla sicurezza dello smaltimento di combustibile esaurito e sulla sicurezza dello smaltimento di rifiuti radioattivi"
 lang: "it"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20131204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20131204-it-pdf-a.pdf"
+version: "2016-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20161116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20161116-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.732.11
 Traduzione1
+
+0.732.11
 
 Convenzione comune
 sulla sicurezza dello smaltimento di combustibile esaurito
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19992
 Strumento di ratifica depositato dalla Svizzera il 5 aprile 2000
 Entrata in vigore per la Svizzera il 18 giugno 2001
 
-(Stato 4 dicembre 2013)
+(Stato 16 novembre 2016)
 
 Preambolo
 Le Parti contraenti,
@@ -55,11 +56,12 @@ viii) riconoscendo che il combustibile esaurito e i rifiuti radioattivi non prev
 dalla presente Convenzione in quanto essendo parte di programmi militari o di
 difesa, dovrebbero essere gestiti in conformità degli obiettivi enunciati nella
 presente Convenzione;
+ix) dichiarando l’importanza della cooperazione internazionale per rafforzare la
+sicurezza della gestione del combustibile esaurito e dei rifiuti radioattivi,
 
 RU 2005 33; FF 1999 3788
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 RU 2005 31
 
@@ -69,8 +71,6 @@ RU 2005 31
 
 Energia nucleare
 
-ix) dichiarando l’importanza della cooperazione internazionale per rafforzare la
-sicurezza della gestione del combustibile esaurito e dei rifiuti radioattivi,
 mediante meccanismi bilaterali e multilaterali, nonché la presente Convenzione incentivante;
 x)
 
@@ -107,6 +107,7 @@ xvi) riconoscendo l’opportunità di rafforzare il sistema di controllo interna
 che si applica specificamente alle materie radioattive di cui all’articolo 1.3)
 della Convenzione di Basilea sul controllo dei movimenti transfrontalieri di
 rifiuti pericolosi e della loro eliminazione (1989)8;
+hanno convenuto quanto segue:
 3
 4
 5
@@ -123,12 +124,10 @@ RS 0.732.031
 RS 0.814.287
 RS 0.814.05
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 0.732.11
-
-hanno convenuto quanto segue:
 
 Capitolo 1
 Obiettivi, definizioni e portata di applicazione
@@ -189,13 +188,14 @@ e)
 per «durata di vita utile» s’intende il periodo durante il quale un impianto per
 lo smaltimento del combustibile esaurito o dei rifiuti radioattivi è utilizzato ai
 fini previsti. Nel caso di un impianto di stoccaggio definitivo, questo periodo
+ha inizio nel momento in cui il combustibile esaurito o i rifiuti radioattivi sono
+
 3
 
 0.732.11
 
 Energia nucleare
 
-ha inizio nel momento in cui il combustibile esaurito o i rifiuti radioattivi sono
 per la prima volta collocati nell’impianto e termina con la chiusura dello
 stesso;
 f)
@@ -266,18 +266,18 @@ per «movimento transfrontaliero» s’intende ogni spedizione di combustibile
 esaurito o di rifiuti radioattivi da uno Stato di origine verso uno Stato di
 destinazione;
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
-
-0.732.11
-
 q)
 
 per «organismo di regolamentazione» s’intendono uno o più organismi a cui
 la Parte contraente ha conferito il potere giuridico di regolamentare ogni
+
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
+
+0.732.11
+
 aspetto di sicurezza della gestione del combustibile esaurito o dei rifiuti
 radioattivi, ed in particolare di rilasciare autorizzazioni;
-
 r)
 
 per «scarichi di effluenti» s’intendono le emissioni nell’ambiente di materie
@@ -386,8 +386,8 @@ i)
 valutare tutti i fattori pertinenti connessi al sito che sono suscettibili di influire
 sulla sicurezza dell’impianto nel corso di tutta la durata della sua vita utile;
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 ii)
 
@@ -512,8 +512,8 @@ ii)
 la produzione di rifiuti radioattivi sia mantenuta al livello più basso che è
 possibile ottenere;
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 0.732.11
 
@@ -630,8 +630,8 @@ capoverso i).
 
 10
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 Art. 16
 
@@ -750,8 +750,8 @@ incaricato di attuare il quadro legislativo e regolamentare di cui all’articol
 
 12
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 0.732.11
 
@@ -877,8 +877,8 @@ ii)
 siano applicate le disposizioni dell’articolo 24 relative alla radio-protezione
 durante il funzionamento, agli scarichi di effluenti e alle emissioni non programmate e incontrollate;
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 0.732.11
 
@@ -989,8 +989,8 @@ aderisce e per il quale o per la quale la presente Convenzione non è ancora in 
 può assistere alla riunione preparatoria come se fosse Parte alla presente Convenzione.
 16
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 Art. 30
 
@@ -1116,8 +1116,8 @@ rapporto sia presentato in una lingua nazionale diversa dalla lingua designata, 
 traduzione del rapporto in quest’ultima lingua è fornita dalla Parte contraente.
 18
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 0.732.11
 
@@ -1234,8 +1234,8 @@ conferma sono depositati presso il depositario.
 
 20
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
 Art. 40
 
@@ -1336,10 +1336,10 @@ Fatto a Vienna il 5 settembre 1997.
 
 0.732.11
 
-Sicurezza dello smaltimento di combustibile esaurito e dei
-rifiuti radioattivi. Conv. comune
+Sicurezza dello smaltimento di combustibile esaurito
+e sicurezza dello smaltimento di rifiuti radioattivi. Conv. comune
 
-Campo d’applicazione il 4 dicembre 20139
+Campo d’applicazione il 16 novembre 20169
 Stati partecipanti
 
 Ratifica
@@ -1354,6 +1354,7 @@ Austria
 Belarus
 Belgio
 Bosnia ed Erzegovina
+Botswana
 Brasile
 Bulgaria
 Canada
@@ -1361,7 +1362,7 @@ Ceca, Repubblica
 Cile
 Cina* a
 Cipro
-Comunità Europea dell'Energia
+Comunità Europea dell’Energia
 Atomica (CEEA/EURATOM)*
 Corea (Sud)
 Croazia
@@ -1375,14 +1376,13 @@ Georgia
 Germania
 Ghana
 Giappone*
+Giordania
 Grecia
 Indonesia
 Irlanda
 Islanda
 Italia
 Kazakistan
-Kirghizistan
-Lettonia
 
 29 giugno
 19 settembre
@@ -1393,6 +1393,7 @@ Lettonia
 26 novembre
 5 novembre
 2 agosto
+14 agosto
 17 febbraio
 21 giugno
 7 maggio
@@ -1400,7 +1401,6 @@ Lettonia
 26 settembre
 13 settembre
 21 ottobre
-4 ottobre
 
 2011 A
 2011 A
@@ -1411,6 +1411,7 @@ Lettonia
 2002
 2002
 2012 A
+2015 A
 2006
 2000
 1998
@@ -1418,7 +1419,6 @@ Lettonia
 2011 A
 2006 A
 2009 A
-2005 A
 
 27 settembre
 18 dicembre
@@ -1429,6 +1429,7 @@ Lettonia
 24 febbraio
 4 dicembre
 31 ottobre
+12 novembre
 18 maggio
 18 giugno
 18 giugno
@@ -1436,7 +1437,6 @@ Lettonia
 25 dicembre
 12 dicembre
 19 gennaio
-2 gennaio
 
 2011
 2011
@@ -1447,6 +1447,7 @@ Lettonia
 2003
 2002
 2012
+2015
 2006
 2001
 2001
@@ -1454,8 +1455,8 @@ Lettonia
 2011
 2006
 2010
-2006
 
+4 ottobre
 16 novembre
 10 maggio
 3 settembre
@@ -1468,15 +1469,15 @@ Lettonia
 13 ottobre
 1° giugno
 26 agosto
+15 aprile
 18 luglio
 1° aprile
 20 marzo
 27 gennaio
 8 febbraio
 10 marzo
-18 dicembre
-27 marzo
 
+2005 A
 2002
 1999
 1999
@@ -1489,15 +1490,15 @@ Lettonia
 1998
 2011 A
 2003 A
+2016 A
 2000
 2011
 2001
 2006 A
 2006
 2010
-2006 A
-2000
 
+2 gennaio
 15 dicembre
 18 giugno
 18 giugno
@@ -1510,15 +1511,15 @@ Lettonia
 18 giugno
 30 agosto
 24 novembre
+17 luglio
 18 giugno
 30 giugno
 18 giugno
 27 aprile
 9 maggio
 8 giugno
-18 marzo
-18 giugno
 
+2006
 2002
 2001
 2001
@@ -1531,20 +1532,19 @@ Lettonia
 2001
 2011
 2003
+2016
 2001
 2011
 2001
 2006
 2006
 2010
-2007
-2001
 
 9
 
 Entrata in vigore
 
-RU 2005 33, 2007 3935, 2010 1627, 2011 4905 e 2014 125.
+RU 2005 33, 2007 3935, 2010 1627, 2011 4905, 2014 125 e 2016 4191.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -1559,6 +1559,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kirghizistan
+Lesotho
+Lettonia
 Lituania
 Lussemburgo
 Macedonia
@@ -1571,7 +1574,8 @@ Montenegro
 Nigeria
 Norvegia
 Oman
-Paesi Bassic
+Paesi Bassi c
+Perù
 Polonia
 Portogallo
 Regno Unito
@@ -1592,6 +1596,9 @@ Uruguay
 Uzbekistan
 Vietnam
 
+18 dicembre
+26 settembre
+27 marzo
 16 marzo
 21 agosto
 31 dicembre
@@ -1605,6 +1612,7 @@ Vietnam
 12 gennaio
 28 maggio
 26 aprile
+8 febbraio
 5 maggio
 15 maggio
 12 marzo
@@ -1627,6 +1635,9 @@ Vietnam
 
 Entrata in vigore
 
+2006 A
+2016 A
+2000
 2004
 2001
 2009 A
@@ -1640,6 +1651,7 @@ Entrata in vigore
 1998
 2013 A
 2000
+2016
 2000
 2009 A
 2001
@@ -1660,6 +1672,9 @@ Entrata in vigore
 2009 A
 2013 A
 
+18 marzo
+25 dicembre
+18 giugno
 14 giugno
 19 novembre
 31 marzo
@@ -1673,6 +1688,7 @@ Entrata in vigore
 18 giugno
 26 agosto
 18 giugno
+8 maggio
 18 giugno
 13 agosto
 18 giugno
@@ -1693,6 +1709,9 @@ Entrata in vigore
 19 aprile
 7 gennaio
 
+2007
+2016
+2001
 2004
 2001
 2010
@@ -1706,6 +1725,7 @@ Entrata in vigore
 2001
 2013
 2001
+2016
 2001
 2009
 2001
