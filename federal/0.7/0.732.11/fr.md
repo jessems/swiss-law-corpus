@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convention commune du 5 septembre 1997 sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs"
 lang: "fr"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20131204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20131204-fr-pdf-a.pdf"
+version: "2016-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20161116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20161116-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,12 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19991
 Instrument de ratification déposé par la Suisse le 5 avril 2000
 Entrée en vigueur pour la Suisse le 18 juin 2001
 
-(Etat le 4
+(Etat le 16
 
-décembre 2013)
+novembre 2016)
 
 Préambule
-Les Parties contractantes –
+Les Parties contractantes,
 i)
 
 reconnaissant que l’exploitation des réacteurs nucléaires produit du combustible usé et des déchets radioactifs et que d’autres applications des technologies nucléaires génèrent aussi des déchets radioactifs;
@@ -40,8 +40,7 @@ iii) réaffirmant l’importance pour la communauté internationale de faire en 
 que des pratiques rationnelles soient prévues et mises en œuvre aux fins de
 la sûreté de la gestion du combustible usé et des déchets radioactifs;
 iv) reconnaissant qu’il est important d’informer le public sur les questions se
-rapportant à la sûreté de la gestion du combustible usé et des déchets
-radioactifs;
+rapportant à la sûreté de la gestion du combustible usé et des déchets radioactifs;
 v)
 
 désireuses de promouvoir une véritable culture de sûreté nucléaire dans le
@@ -50,16 +49,14 @@ monde entier;
 vi) réaffirmant que c’est à l’Etat qu’il incombe en dernier ressort d’assurer la
 sûreté de la gestion du combustible usé et des déchets radioactifs;
 vii) reconnaissant que c’est à l’Etat qu’il incombe de définir une politique en
-matière de cycle du combustible, certains Etats considérant que le combustible usé est une ressource de valeur, qui peut être retraité, d’autres choisissant
-de le stocker définitivement;
+matière de cycle du combustible, certains Etats considérant que le combustible usé est une ressource de valeur, qui peut être retraité, d’autres choisissant de le stocker définitivement;
 viii) reconnaissant que le combustible usé et les déchets radioactifs non visés par
 la présente Convention du fait qu’ils font partie de programmes militaires ou
 de défense devraient être gérés conformément aux objectifs énoncés dans la
 présente Convention;
 ix) affirmant l’importance de la coopération internationale dans le renforcement
 de la sûreté de la gestion du combustible usé et des déchets radioactifs par le
-biais de mécanismes bilatéraux et multilatéraux et de la présente Convention
-incitative;
+
 RO 2005 33; FF 1999 4056
 1
 RO 2005 31
@@ -67,14 +64,15 @@ RO 2005 31
 1
 
 0.732.11
-x)
 
 Energie nucléaire
 
+biais de mécanismes bilatéraux et multilatéraux et de la présente Convention
+incitative;
+x)
+
 ayant à l’esprit les besoins des pays en développement, en particulier des
-pays les moins avancés, et des Etats à économie en transition ainsi que la
-nécessité de faciliter le fonctionnement des mécanismes existants afin de
-contribuer à l’exercice de leurs droits et au respect de leurs obligations tels
+pays les moins avancés, et des Etats à économie en transition ainsi que la nécessité de faciliter le fonctionnement des mécanismes existants afin de contribuer à l’exercice de leurs droits et au respect de leurs obligations tels
 qu’énoncés dans la présente Convention incitative;
 
 xi) convaincues que les déchets radioactifs devraient, dans la mesure où cela est
@@ -87,21 +85,18 @@ projets communs;
 xii) reconnaissant que tout Etat a le droit d’interdire l’importation sur son territoire de combustible usé et de déchets radioactifs d’origine étrangère;
 xiii) ayant à l’esprit la Convention sur la sûreté nucléaire (1994)2, la Convention
 sur la notification rapide d’un accident nucléaire (1986)3, la Convention sur
-l’assistance en cas d’accident nucléaire ou de situation d’urgence radiologique (1986)4, la Convention sur la protection physique des matières nucléaires (1980)5, la Convention sur la prévention de la pollution des mers résultant de l’immersion de déchets et autres matières, telle qu’amendée (1994)6,
-et d’autres instruments internationaux pertinents;
+l’assistance en cas d’accident nucléaire ou de situation d’urgence radiologique (1986)4, la Convention sur la protection physique des matières nucléaires (1980)5, la Convention sur la prévention de la pollution des mers résultant de l’immersion de déchets et autres matières, telle qu’amendée
+(1994)6, et d’autres instruments internationaux pertinents;
 xiv) ayant à l’esprit les principes énoncés dans les Normes fondamentales internationales de protection contre les rayonnements ionisants et de sûreté des
 sources de rayonnements (1996), établies sous les auspices de plusieurs organisations, dans le document de l’AIEA (Fondements de la sûreté) intitulé
 «Principes de la gestion des déchets radioactifs» (1996), ainsi que dans les
-normes internationales existantes qui régissent la sûreté du transport des
-matières radioactives;
+normes internationales existantes qui régissent la sûreté du transport des matières radioactives;
 xv) rappelant le chap. 22 du programme Action 21 adopté par la Conférence des
 Nations Unies sur l’environnement et le développement à Rio de Janeiro en
 1992, qui réaffirme l’importance primordiale d’une gestion sûre et écologiquement rationnelle des déchets radioactifs;
 xvi) reconnaissant qu’il est souhaitable de renforcer le système de contrôle international s’appliquant spécifiquement aux matières radioactives visées à l’art.
 1.3 de la Convention de Bâle sur le contrôle des mouvements transfrontières
-de déchets dangereux et de leur élimination (1989)7 –
-sont convenues de ce qui suit:
-
+de déchets dangereux et de leur élimination (1989)7;
 2
 3
 4
@@ -118,13 +113,17 @@ RS 0.732.031
 RS 0.814.287
 RS 0.814.05
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
 
 0.732.11
 
-Chapitre premier
+sont convenues de ce qui suit:
+
+Chapitre 1
+
 Objectifs, définitions et champ d’application
+
 Art. 1
 
 Objectifs
@@ -137,11 +136,9 @@ Atteindre et maintenir un haut niveau de sûreté dans le monde entier en matiè
 ii)
 
 Faire en sorte qu’à tous les stades de la gestion du combustible usé et des
-déchets radioactifs il existe des défenses efficaces contre les risques potentiels afin que les individus, la société et l’environnement soient protégés,
-aujourd’hui et à l’avenir, contre les effets nocifs des rayonnements ionisants,
-de sorte qu’il soit satisfait aux besoins et aux aspirations de la génération
-actuelle sans compromettre la capacité des générations futures de satisfaire
-les leurs;
+déchets radioactifs il existe des défenses efficaces contre les risques potentiels afin que les individus, la société et l’environnement soient protégés, aujourd’hui et à l’avenir, contre les effets nocifs des rayonnements ionisants,
+de sorte qu’il soit satisfait aux besoins et aux aspirations de la génération actuelle sans compromettre la capacité des générations futures de satisfaire les
+leurs;
 
 iii) Prévenir les accidents ayant des conséquences radiologiques et atténuer ces
 conséquences au cas où de tels accidents se produiraient à un stade quelconque de la gestion du combustible usé ou des déchets radioactifs.
@@ -162,31 +159,27 @@ le cœur d’un réacteur et qui en a été définitivement retiré;
 
 c)
 
-«Déchets radioactifs» s’entend des matières radioactives sous forme
-gazeuse, liquide ou solide pour lesquelles aucune utilisation ultérieure n’est
+«Déchets radioactifs» s’entend des matières radioactives sous forme gazeuse, liquide ou solide pour lesquelles aucune utilisation ultérieure n’est
 prévue par la Partie contractante ou par une personne physique ou morale
 dont la décision est acceptée par la Partie contractante et qui sont contrôlées
 en tant que déchets radioactifs par un organisme de réglementation conformément au cadre législatif et réglementaire de la Partie contractante;
 
 d)
 
-«Déclassement» s’entend de toutes les étapes conduisant à la levée du
-contrôle réglementaire sur une installation nucléaire autre qu’une installation
-de stockage définitif. Ces étapes comprennent les opérations de décontamination et de démantèlement;
+«Déclassement» s’entend de toutes les étapes conduisant à la levée du contrôle réglementaire sur une installation nucléaire autre qu’une installation de
+stockage définitif. Ces étapes comprennent les opérations de décontamination et de démantèlement;
 
 e)
 
 «Durée de vie utile» s’entend de la période au cours de laquelle une installation de gestion de combustible usé ou de déchets radioactifs est utilisée aux
-fins prévues. Dans le cas d’une installation de stockage définitif, cette période commence au moment où du combustible usé ou des déchets radioactifs
-
-3
+fins prévues. Dans le cas d’une installation de stockage définitif, cette pé3
 
 0.732.11
 
 Energie nucléaire
 
-sont mis en place pour la première fois dans l’installation et se termine avec
-la fermeture de celle-ci;
+riode commence au moment où du combustible usé ou des déchets radioactifs sont mis en place pour la première fois dans l’installation et se termine
+avec la fermeture de celle-ci;
 f)
 
 «Entreposage» s’entend de la détention de combustible usé ou de déchets
@@ -219,8 +212,7 @@ k)
 «Gestion des déchets radioactifs» s’entend de toutes les activités, y compris
 les activités de déclassement, qui ont trait à la manutention, au prétraitement,
 au traitement, au conditionnement, à l’entreposage ou au stockage définitif
-des déchets radioactifs, à l’exclusion du transport à l’extérieur d’un site.
-Cela peut aussi comprendre des rejets d’effluents;
+des déchets radioactifs, à l’exclusion du transport à l’extérieur d’un site. Cela peut aussi comprendre des rejets d’effluents;
 
 l)
 
@@ -255,8 +247,8 @@ q)
 «Organisme de réglementation» s’entend d’un ou de plusieurs organismes
 investis par la Partie contractante du pouvoir juridique de réglementer tout
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
 
 0.732.11
 
@@ -284,8 +276,7 @@ l’exclusion des éléments combustibles pour réacteurs;
 u)
 
 «Stockage définitif» s’entend de la mise en place de combustible usé ou de
-déchets radioactifs dans une installation appropriée sans intention de les
-récupérer.
+déchets radioactifs dans une installation appropriée sans intention de les récupérer.
 
 Art. 3
 
@@ -295,10 +286,8 @@ Champ d’application
 lorsque celui-ci résulte de l’exploitation de réacteurs nucléaires civils. Le combustible usé détenu dans les installations de retraitement qui fait l’objet d’une activité de
 retraitement n’entre pas dans le champ d’application de la présente Convention à
 moins que la Partie contractante ne déclare que le retraitement fait partie de la gestion du combustible usé.
-(2) La présente Convention s’applique également à la sûreté de la gestion des
-déchets radioactifs lorsque ceux-ci résultent d’applications civiles. Cependant, elle
-ne s’applique pas aux déchets qui ne contiennent que des matières radioactives
-naturelles et ne proviennent pas du cycle du combustible nucléaire, à moins qu’ils ne
+(2) La présente Convention s’applique également à la sûreté de la gestion des déchets radioactifs lorsque ceux-ci résultent d’applications civiles. Cependant, elle ne
+s’applique pas aux déchets qui ne contiennent que des matières radioactives naturelles et ne proviennent pas du cycle du combustible nucléaire, à moins qu’ils ne
 constituent une source scellée retirée du service ou qu’ils ne soient déclarés comme
 déchets radioactifs aux fins de la présente Convention par la Partie contractante.
 (3) La présente Convention ne s’applique pas à la sûreté de la gestion du combustible usé ou des déchets radioactifs qui font partie de programmes militaires ou de
@@ -317,7 +306,9 @@ et gérées dans le cadre de ces programmes.
 Energie nucléaire
 
 Chapitre 2
+
 Sûreté de la gestion du combustible usé
+
 Art. 4
 
 Prescriptions générales de sûreté
@@ -339,7 +330,8 @@ combustible usé soit maintenue au niveau le plus bas qu’il soit possible
 d’atteindre, compte tenu du type de politique adoptée en matière de cycle du
 combustible;
 
-iii) Tenir compte des liens d’interdépendance existant entre les différentes étapes de la gestion du combustible usé:
+iii) Tenir compte des liens d’interdépendance existant entre les différentes
+étapes de la gestion du combustible usé:
 iv) Assurer une protection efficace des individus, de la société et de l’environnement en appliquant au niveau national des méthodes de protection appropriées qui ont été approuvées par l’organisme de réglementation, dans le
 cadre de sa législation nationale, laquelle tient dûment compte des critères et
 normes internationalement approuvés;
@@ -368,8 +360,8 @@ Choix du site des installations en projet
 
 6
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
 
 0.732.11
 
@@ -454,8 +446,7 @@ d’exploitation et des évaluations spécifiées à l’art. 8 soient définies
 iii) L’exploitation, la maintenance, la surveillance, l’inspection et les essais
 d’une installation de gestion de combustible usé soient assurés conformément aux procédures établies;
 iv) Un appui en matière d’ingénierie et de technologie dans tous les domaines
-liés à la sûreté soit disponible pendant toute la durée de vie utile d’une
-installation de gestion de combustible usé;
+liés à la sûreté soit disponible pendant toute la durée de vie utile d’une installation de gestion de combustible usé;
 v)
 
 Les incidents significatifs pour la sûreté soient déclarés en temps voulu par
@@ -469,12 +460,13 @@ Art. 10
 
 Stockage définitif du combustible usé
 
-Si, conformément à son propre cadre législatif et réglementaire, une Partie contractante a désigné du combustible usé pour stockage définitif, celui-ci est réalisé
-conformément aux obligations énoncées au chap. 3 en ce qui concerne le stockage
+Si, conformément à son propre cadre législatif et réglementaire, une Partie contractante a désigné du combustible usé pour stockage définitif, celui-ci est réalisé conformément aux obligations énoncées au chap. 3 en ce qui concerne le stockage
 définitif des déchets radioactifs.
 
 Chapitre 3
+
 Sûreté de la gestion des déchets radioactifs
+
 Art. 11
 
 Prescriptions générales de sûreté
@@ -482,15 +474,15 @@ Prescriptions générales de sûreté
 Chaque Partie contractante prend les mesures appropriées pour que, à tous les stades
 de la gestion des déchets radioactifs, les individus, la société et l’environnement
 soient protégés de manière adéquate contre les risques radiologiques et autres.
+Ce faisant, chaque Partie contractante prend les mesures appropriées pour:
 
 8
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
 
 0.732.11
 
-Ce faisant, chaque Partie contractante prend les mesures appropriées pour:
 i)
 
 Faire en sorte que la criticité et l’évacuation de la chaleur résiduelle produite
@@ -499,11 +491,12 @@ adéquate;
 
 ii)
 
-Faire en sorte que la production de déchets radioactifs soit maintenue au
-niveau le plus bas qu’il soit possible d’atteindre;
+Faire en sorte que la production de déchets radioactifs soit maintenue au niveau le plus bas qu’il soit possible d’atteindre;
 
-iii) Tenir compte des liens d’interdépendance existant entre les différentes étapes de la gestion des déchets radioactifs;
-iv) Assurer une protection efficace des individus, de la société et de l’environnement en appliquant au niveau national des méthodes de protection appropriées qui ont été approuvées par l’organisme de réglementation, dans le cadre de sa législation nationale, laquelle tient dûment compte des critères et
+iii) Tenir compte des liens d’interdépendance existant entre les différentes
+étapes de la gestion des déchets radioactifs;
+iv) Assurer une protection efficace des individus, de la société et de l’environnement en appliquant au niveau national des méthodes de protection appropriées qui ont été approuvées par l’organisme de réglementation, dans le
+cadre de sa législation nationale, laquelle tient dûment compte des critères et
 normes internationalement approuvés;
 v)
 
@@ -543,6 +536,7 @@ i)
 D’évaluer tous les facteurs pertinents liés au site qui sont susceptibles
 d’influer sur la sûreté de cette installation pendant la durée de sa vie utile et
 sur celle d’une installation de stockage définitif après sa fermeture;
+
 9
 
 0.732.11
@@ -586,33 +580,34 @@ définitif;
 
 iii) Au stade de la conception, des dispositions techniques soient élaborées pour
 la fermeture d’une installation de stockage définitif;
-iv) Les technologies utilisées dans la conception et la construction d’une installation de gestion de déchets radioactifs s’appuient sur l’expérience, des
-essais ou des analyses.
+iv) Les technologies utilisées dans la conception et la construction d’une installation de gestion de déchets radioactifs s’appuient sur l’expérience, des essais ou des analyses.
 Art. 15
 
 Evaluation de la sûreté des installations
 
 Chaque Partie contractante prend les mesures appropriées pour que:
-i)
 
 10
+
+i)
 
 Avant la construction d’une installation de gestion de déchets radioactifs, il
 soit procédé à une évaluation systématique de la sûreté et à une évaluation
 environnementale qui soient appropriées au risque présenté par l’installation
 et qui couvrent sa durée de vie utile;
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
-
 ii)
+
+En outre, avant la construction d’une installation de stockage définitif, il soit
+procédé à une évaluation systématique de la sûreté et à une évaluation envi-
+
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
 
 0.732.11
 
-En outre, avant la construction d’une installation de stockage définitif, il soit
-procédé à une évaluation systématique de la sûreté et à une évaluation environnementale pour la période qui suit la fermeture, et que les résultats soient
+ronnementale pour la période qui suit la fermeture, et que les résultats soient
 évalués d’après les critères établis par l’organisme de réglementation;
-
 iii) Avant l’exploitation d’une installation de gestion de déchets radioactifs, des
 versions mises à jour et détaillées de l’évaluation de sûreté et de l’évaluation
 environnementale soient établies, lorsque cela est jugé nécessaire, pour
@@ -635,9 +630,8 @@ Des limites et conditions d’exploitation découlant d’essais, de l’expéri
 d’exploitation et des évaluations spécifiées à l’art. 15 soient définies et révisées si besoin est;
 
 iii) L’exploitation, la maintenance, la surveillance, l’inspection et les essais
-d’une installation de gestion de déchets radioactifs soient assurés conformément aux procédures établies. Dans le cas d’une installation de stockage
-définitif, les résultats ainsi obtenus sont utilisés pour vérifier et examiner la
-validité des hypothèses avancées et pour mettre à jour les évaluations spécifiées à l’art. 15 pour la période qui suit la fermeture;
+d’une installation de gestion de déchets radioactifs soient assurés conformément aux procédures établies. Dans le cas d’une installation de stockage définitif, les résultats ainsi obtenus sont utilisés pour vérifier et examiner la validité des hypothèses avancées et pour mettre à jour les évaluations
+spécifiées à l’art. 15 pour la période qui suit la fermeture;
 iv) Un appui en matière d’ingénierie et de technologie dans tous les domaines
 liés à la sûreté soit disponible pendant toute la durée de vie utile d’une installation de gestion de déchets radioactifs;
 v)
@@ -650,17 +644,15 @@ le titulaire de l’autorisation à l’organisme de réglementation;
 vii) Des programmes de collecte et d’analyse des données pertinentes de l’expérience d’exploitation soient mis en place et qu’il soit donné suite aux résultats obtenus, lorsqu’il y a lieu;
 viii) Des plans de déclassement d’une installation de gestion de déchets radioactifs, autre qu’une installation de stockage définitif, soient élaborés et mis à
 jour, selon les besoins, à l’aide des informations obtenues au cours de la durée de vie utile de cette installation, et qu’ils soient examinés par l’organisme de réglementation;
-
-11
-
-0.732.11
-
-Energie nucléaire
-
 ix) Des plans pour la fermeture d’une installation de stockage définitif soient
 élaborés et mis à jour, selon les besoins, à l’aide des informations obtenues
 au cours de la durée de vie utile de cette installation, et qu’ils soient examinés par l’organisme de réglementation.
+11
+
+0.732.11
 Art. 17
+
+Energie nucléaire
 
 Mesures institutionnelles après la fermeture
 
@@ -679,7 +671,9 @@ programmée de matières radioactives dans l’environnement est détectée, des
 mesures d’intervention soient mises en œuvre en cas de besoin.
 
 Chapitre 4
+
 Dispositions générales de sûreté
+
 Art. 18
 
 Mesures d’application
@@ -710,22 +704,23 @@ iv) Un système de contrôle institutionnel approprié, d’inspection réglemen
 de documentation et de rapports;
 v)
 
-12
-
 Des mesures destinées à faire respecter les règlements applicables et les
 conditions des autorisations;
-
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
-
-0.732.11
 
 vi) Une répartition claire des responsabilités des organismes concernés par les
 différentes étapes de la gestion du combustible usé et des déchets radioactifs.
 (3) Lorsqu’elles examinent si des matières radioactives doivent être soumises à la
 réglementation applicable aux déchets radioactifs, les Parties contractantes tiennent
 dûment compte des objectifs de la présente Convention.
+
+12
+
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
+
 Art. 20
+
+0.732.11
 
 Organisme de réglementation
 
@@ -763,24 +758,22 @@ ii)
 Des ressources financières suffisantes soient disponibles pour assurer la sûreté des installations de gestion de combustible usé et de déchets radioactifs
 pendant leur durée de vie utile et pour le déclassement;
 
-iii) Des dispositions financières soient prises pour assurer la continuité des
-contrôles institutionnels et des mesures de surveillance appropriés aussi
-longtemps qu’ils sont jugés nécessaires après la fermeture d’une installation
-de stockage définitif.
-
-13
-
-0.732.11
+iii) Des dispositions financières soient prises pour assurer la continuité des contrôles institutionnels et des mesures de surveillance appropriés aussi longtemps qu’ils sont jugés nécessaires après la fermeture d’une installation de
+stockage définitif.
 Art. 23
-
-Energie nucléaire
 
 Assurance de la qualité
 
 Chaque Partie contractante prend les mesures nécessaires pour que soient établis et
 exécutés des programmes appropriés d’assurance de la qualité concernant la sûreté
 de la gestion du combustible usé et des déchets radioactifs.
+
+13
+
+0.732.11
 Art. 24
+
+Energie nucléaire
 
 Radioprotection durant l’exploitation
 
@@ -812,8 +805,7 @@ ii)
 
 De façon qu’aucun individu ne soit exposé, dans des situations normales, à
 des doses de rayonnement dépassant les limites de dose prescrites au niveau
-national, qui tiennent dûment compte des normes internationalement
-approuvées en matière de radioprotection.
+national, qui tiennent dûment compte des normes internationalement approuvées en matière de radioprotection.
 
 (3) Chaque Partie contractante prend les mesures appropriées pour que pendant la
 durée de vie utile d’une installation nucléaire réglementée, au cas où une émission
@@ -830,19 +822,20 @@ plans d’urgence concernant le site et, au besoin, des plans d’urgence hors s
 les plans d’urgence pour son territoire dans la mesure où elle est susceptible d’être
 touchée en cas de situation d’urgence radiologique dans une installation de gestion
 de combustible usé ou de déchets radioactifs voisine de son territoire.
-14
-
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
-
 Art. 26
-
-0.732.11
 
 Déclassement
 
 Chaque Partie contractante prend les mesures appropriées pour veiller à la sûreté du
 déclassement d’une installation nucléaire. Ces mesures doivent garantir que:
+
+14
+
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
+
+0.732.11
+
 i)
 
 Du personnel qualifié et des ressources financières adéquates sont disponibles;
@@ -850,8 +843,7 @@ Du personnel qualifié et des ressources financières adéquates sont disponible
 ii)
 
 Les dispositions de l’art. 24 concernant la radioprotection durant
-l’exploitation, les rejets d’effluents et les émissions non programmées et
-incontrôlées sont appliquées;
+l’exploitation, les rejets d’effluents et les émissions non programmées et incontrôlées sont appliquées;
 
 iii) Les dispositions de l’art. 25 concernant l’organisation pour les cas d’urgence
 sont appliquées;
@@ -859,7 +851,9 @@ iv) Les dossiers contenant des informations importantes pour le déclassement
 sont conservés.
 
 Chapitre 5
+
 Dispositions diverses
+
 Art. 27
 
 Mouvements transfrontières
@@ -888,17 +882,18 @@ l’Etat de destination, que les exigences énoncées à l’al. iii) sont rempl
 préalablement au mouvement transfrontière;
 v)
 
-Une Partie contractante qui est un Etat d’origine prend les mesures appropriées pour autoriser le retour sur son territoire, si un mouvement transfron15
+Une Partie contractante qui est un Etat d’origine prend les mesures appropriées pour autoriser le retour sur son territoire, si un mouvement transfrontière n’est pas ou ne peut pas être effectué conformément au présent article,
+à moins qu’un autre arrangement sûr puisse être conclu.
+
+(2) Une Partie contractante ne délivre pas d’autorisation pour l’expédition de son
+combustible usé ou de ses déchets radioactifs, en vue de leur entreposage ou de leur
+stockage définitif, vers une destination située au sud de 60 degrés de latitude sud.
+15
 
 0.732.11
 
 Energie nucléaire
 
-tière n’est pas ou ne peut pas être effectué conformément au présent article,
-à moins qu’un autre arrangement sûr puisse être conclu.
-(2) Une Partie contractante ne délivre pas d’autorisation pour l’expédition de son
-combustible usé ou de ses déchets radioactifs, en vue de leur entreposage ou de leur
-stockage définitif, vers une destination située au sud de 60 degrés de latitude sud.
 (3) Aucune disposition de la présente Convention ne porte préjudice ou atteinte:
 i)
 
@@ -929,7 +924,9 @@ réexpédiées à un fabricant habilité à recevoir et à détenir les sources 
 du service.
 
 Chapitre 6
+
 Réunions des parties contractantes
+
 Art. 29
 
 Réunion préparatoire
@@ -937,9 +934,6 @@ Réunion préparatoire
 (1) Une réunion préparatoire des Parties contractantes se tient dans les six mois
 suivant la date d’entrée en vigueur de la présente Convention.
 (2) Lors de cette réunion, les Parties contractantes:
-
-16
-
 i)
 
 Fixent la date de la première réunion d’examen visée à l’art. 30. Celle-ci a
@@ -951,16 +945,18 @@ ii)
 Elaborent et adoptent par consensus des Règles de procédure et des Règles
 financières;
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
-
-0.732.11
-
 iii) Fixent en particulier et conformément aux Règles de procédure:
 a) Des principes directeurs concernant la forme et la structure des rapports
 nationaux à présenter en application de l’art. 32;
 b) Une date pour la présentation des rapports en question;
 c) La procédure d’examen de ces rapports.
+16
+
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
+
+0.732.11
+
 (3) Tout Etat ou toute organisation régionale à caractère d’intégration ou d’une
 autre nature qui ratifie la présente Convention, l’accepte, l’approuve, la confirme ou
 y adhère et pour lequel ou laquelle la présente Convention n’est pas encore en vigueur peut assister à la réunion préparatoire comme s’il ou si elle était Partie à la
@@ -974,8 +970,7 @@ présentés en application de l’art. 32.
 (2) A chaque réunion d’examen, les Parties contractantes:
 i)
 
-Fixent la date de la réunion d’examen suivante, l’intervalle entre les
-réunions d’examen ne devant pas dépasser trois ans;
+Fixent la date de la réunion d’examen suivante, l’intervalle entre les réunions d’examen ne devant pas dépasser trois ans;
 
 ii)
 
@@ -998,9 +993,8 @@ votantes lors d’une réunion;
 ii)
 
 Sur demande écrite d’une Partie contractante, dans un délai de six mois à
-compter du moment où cette demande a été communiquée aux Parties
-contractantes et où le secrétariat visé à l’art. 37 a reçu notification du fait que
-la demande a été appuyée par la majorité d’entre elles.
+compter du moment où cette demande a été communiquée aux Parties contractantes et où le secrétariat visé à l’art. 37 a reçu notification du fait que la
+demande a été appuyée par la majorité d’entre elles.
 
 Art. 32
 
@@ -1013,12 +1007,8 @@ Convention. Pour chaque Partie contractante, le rapport porte aussi sur:
 i)
 
 Sa politique en matière de gestion du combustible usé;
-17
 
-0.732.11
 ii)
-
-Energie nucléaire
 
 Ses pratiques en matière de gestion du combustible usé;
 
@@ -1027,6 +1017,12 @@ iv) Ses pratiques en matière de gestion des déchets radioactifs;
 v)
 
 Les critères qu’elle applique pour définir et classer les déchets radioactifs.
+
+17
+
+0.732.11
+
+Energie nucléaire
 
 (2) Ce rapport comporte aussi:
 i)
@@ -1043,8 +1039,7 @@ et qui est entreposé ou qui a été stocké définitivement. Cet inventaire com
 iii) Une liste des installations de gestion de déchets radioactifs auxquelles
 s’applique la présente Convention, avec indication de leur emplacement, de
 leur objet principal et de leurs caractéristiques essentielles;
-iv) Un inventaire des déchets radioactifs auxquels s’applique la présente
-Convention qui:
+iv) Un inventaire des déchets radioactifs auxquels s’applique la présente Convention qui:
 a) sont entreposés dans des installations de gestion de déchets radioactifs
 et dans des installations du cycle du combustible nucléaire;
 b) ont été stockés définitivement; ou
@@ -1063,24 +1058,25 @@ y est représentée par un délégué et, dans la mesure où elle le juge néces
 suppléants, des experts et des conseillers.
 (2) Les Parties contractantes peuvent inviter, par consensus, toute organisation
 intergouvernementale qui est compétente pour des questions régies par la présente
-Convention à assister, en qualité d’observateur, à toute réunion ou à certaines séances d’une réunion. Les observateurs sont tenus d’accepter par écrit et à l’avance les
-dispositions de l’art. 36.
-
-18
-
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
-
+Convention à assister, en qualité d’observateur, à toute réunion ou à certaines
+séances d’une réunion. Les observateurs sont tenus d’accepter par écrit et à l’avance
+les dispositions de l’art. 36.
 Art. 34
-
-0.732.11
 
 Rapports de synthèse
 
 Les Parties contractantes adoptent, par consensus, et mettent à la disposition du
 public un document consacré aux questions qui ont été examinées et aux conclusions
 qui ont été tirées au cours des réunions des Parties contractantes.
+
+18
+
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
+
 Art. 35
+
+0.732.11
 
 Langues
 
@@ -1122,13 +1118,6 @@ cadre de la Convention;
 
 iii) Des conditions de confidentialité dont ces informations sont assorties si elles
 sont communiquées dans le cadre de la présente Convention.
-
-19
-
-0.732.11
-
-Energie nucléaire
-
 (4) La teneur des débats qui ont lieu au cours de l’examen des rapports nationaux
 lors de chaque réunion d’examen tenue conformément à l’art. 30 est confidentielle.
 Art. 37
@@ -1137,6 +1126,12 @@ Secrétariat
 
 (1) L’Agence internationale de l’énergie atomique (ci-après dénommée l’«Agence»)
 assure le secrétariat des réunions des Parties contractantes.
+19
+
+0.732.11
+
+Energie nucléaire
+
 (2) Le secrétariat:
 i)
 
@@ -1145,8 +1140,7 @@ les prépare et en assure le bon fonctionnement;
 
 ii)
 
-Transmet aux Parties contractantes les informations reçues ou préparées
-conformément aux dispositions de la présente Convention.
+Transmet aux Parties contractantes les informations reçues ou préparées conformément aux dispositions de la présente Convention.
 
 Les dépenses encourues par l’Agence pour s’acquitter des tâches prévues aux al. i)
 et ii) ci-dessus sont couvertes au titre de son budget ordinaire.
@@ -1157,7 +1151,9 @@ de son budget ordinaire. Au cas où cela ne serait pas possible, l’Agence peut
 ces services s’ils sont financés volontairement par une autre source.
 
 Chapitre 7
+
 Clauses finales et autres dispositions
+
 Art. 38
 
 Règlement des désaccords
@@ -1179,25 +1175,24 @@ par les Etats signataires.
 (3) Après son entrée en vigueur, la présente Convention est ouverte à l’adhésion de
 tous les Etats.
 (4) i) La présente Convention est ouverte à la signature, sous réserve de confirmation, ou à l’adhésion d’organisations régionales à caractère d’intégration ou
-d’une autre nature, à condition que chacune de ces organisations soit consti20
-
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
-
-0.732.11
-
-tuée par des Etats souverains et ait compétence pour négocier, conclure et
+d’une autre nature, à condition que chacune de ces organisations soit constituée par des Etats souverains et ait compétence pour négocier, conclure et
 appliquer des accords internationaux portant sur des domaines couverts par
 la présente Convention.
 ii)
 
+20
+
 Dans leurs domaines de compétence, ces organisations, en leur nom propre,
 exercent les droits et assument les responsabilités que la présente Convention attribue aux Etats parties.
 
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
+
+0.732.11
+
 iii) En devenant Partie à la présente Convention, une telle organisation communique au dépositaire visé à l’art. 43 une déclaration indiquant quels sont ses
 Etats membres, quels articles de la présente Convention lui sont applicables
-et quelle est l’étendue de sa compétence dans le domaine couvert par ces
-articles.
+et quelle est l’étendue de sa compétence dans le domaine couvert par ces articles.
 iv) Une telle organisation ne dispose pas de voix propre en plus de celles de ses
 Etats membres.
 (5) Les instruments de ratification, d’acceptation, d’approbation, d’adhésion ou de
@@ -1213,7 +1208,8 @@ quinze Etats possédant chacun une centrale électronucléaire en service.
 (2) Pour chaque Etat ou organisation régionale à caractère d’intégration ou d’une
 autre nature qui ratifie la présente Convention, l’accepte, l’approuve, la confirme ou
 y adhère après la date de dépôt du dernier instrument requis pour que les conditions
-énoncées au par. 1 soient remplies, la présente Convention entre en vigueur le quatre-vingt-dixième jour qui suit la date de dépôt, auprès du dépositaire, de l’instrument approprié par cet Etat ou cette organisation.
+énoncées au par. 1 soient remplies, la présente Convention entre en vigueur le
+quatre-vingt-dixième jour qui suit la date de dépôt, auprès du dépositaire, de l’instrument approprié par cet Etat ou cette organisation.
 Art. 41
 
 Amendements à la convention
@@ -1228,13 +1224,6 @@ communiquées aux Parties contractantes par le dépositaire.
 (3) Les Parties contractantes décident, après avoir examiné l’amendement proposé,
 s’il y a lieu de l’adopter par consensus ou, en l’absence de consensus, de le soumettre à une conférence diplomatique. Toute décision de soumettre un amendement
 proposé à une conférence diplomatique doit être prise à la majorité des deux tiers
-
-21
-
-0.732.11
-
-Energie nucléaire
-
 des Parties contractantes présentes et votantes à la réunion, sous réserve qu’au moins
 la moitié des Parties contractantes soient présentes au moment du vote.
 (4) La conférence diplomatique chargée d’examiner et d’adopter des amendements
@@ -1242,6 +1231,13 @@ la moitié des Parties contractantes soient présentes au moment du vote.
 d’un an après que la décision appropriée a été prise conformément au par. 3 du
 présent article. La Conférence diplomatique déploie tous les efforts possibles pour
 que les amendements soient adoptés par consensus. Si cela n’est pas possible, les
+
+21
+
+0.732.11
+
+Energie nucléaire
+
 amendements sont adoptés à la majorité des deux tiers de l’ensemble des Parties
 contractantes.
 (5) Les amendements à la présente Convention qui ont été adoptés conformément
@@ -1267,8 +1263,7 @@ Dépositaire
 (2) Le dépositaire informe les Parties contractantes:
 i)
 
-De la signature de la présente Convention et du dépôt d’instruments de ratification, d’acceptation, d’approbation, d’adhésion ou de confirmation,
-conformément à l’art. 39;
+De la signature de la présente Convention et du dépôt d’instruments de ratification, d’acceptation, d’approbation, d’adhésion ou de confirmation, conformément à l’art. 39;
 
 ii)
 
@@ -1280,21 +1275,21 @@ l’art. 42 et de la date de ces notifications;
 iv) Des projets d’amendements à la présente Convention soumis par des Parties
 contractantes, des amendements adoptés par la conférence diplomatique correspondante ou la réunion des Parties contractantes et de la date d’entrée en
 vigueur desdits amendements, conformément à l’art. 41.
-
-22
-
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
-
 Art. 44
-
-0.732.11
 
 Textes authentiques
 
 L’original de la présente Convention, dont les versions anglaise, arabe, chinoise,
 espagnole, française et russe font également foi, est déposé auprès du dépositaire,
 qui en adresse des copies certifiées conformes aux Parties contractantes.
+
+22
+
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
+
+0.732.11
+
 En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présente Convention.
 Fait à Vienne, le 5 septembre 1997.
 (Suivent les signatures)
@@ -1305,7 +1300,7 @@ Fait à Vienne, le 5 septembre 1997.
 
 Energie nucléaire
 
-Champ d’application le 5 octobre 20118
+Champ d’application le 16 novembre 20168
 Etats parties
 
 Ratification
@@ -1322,14 +1317,15 @@ Autriche
 Bélarus
 Belgique
 Bosnie et Herzégovine
+Botswana
 Brésil
 Bulgarie
 Canada
 Chili
 Chine* a
 Chypre
-Communauté européenne
-de l’énergie atomique
+Communauté européenne de
+l’énergie atomique
 (CEEA/EURATOM)*
 Corée (Sud)
 Croatie
@@ -1348,7 +1344,6 @@ Hongrie
 Indonésie
 Irlande
 Islande
-Italie
 
 15 novembre
 29 juin
@@ -1361,6 +1356,7 @@ Italie
 26 novembre
 5 novembre
 2 août
+14 août
 17 février
 21 juin
 7 mai
@@ -1379,6 +1375,7 @@ Italie
 2002
 2002
 2012 A
+2015 A
 2006
 2000
 1998
@@ -1397,6 +1394,7 @@ Italie
 24 février
 4 décembre
 31 octobre
+12 novembre
 18 mai
 18 juin
 18 juin
@@ -1415,6 +1413,7 @@ Italie
 2003
 2002
 2012
+2015
 2006
 2001
 2001
@@ -1440,7 +1439,6 @@ Italie
 1er avril
 20 mars
 27 janvier
-8 février
 
 2005 A
 2002
@@ -1460,7 +1458,6 @@ Italie
 2011
 2001
 2006 A
-2006
 
 2 janvier
 15 décembre
@@ -1480,7 +1477,6 @@ Italie
 30 juin
 18 juin
 27 avril
-9 mai
 
 2006
 2002
@@ -1500,7 +1496,6 @@ Italie
 2011
 2001
 2006
-2006
 
 8
 
@@ -1509,21 +1504,24 @@ Italie
 Entrée en vigueur
 
 La présente publication complète celles qui figurent au RO 2005 56, 2007 3935,
-2010 1627, 2011 4905 et 2014 125.
+2010 1627, 2011 4905, 2014 125, 2016 4191.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Sûreté de la gestion du combustible usé et des déchets radioactifs.
-Conv. commune
+Sûreté de la gestion du combustible usé et sûreté de la gestion
+des déchets radioactifs. Conv. commune
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Italie
 Japon*
+Jordanie
 Kazakhstan
 Kirghizistan
+Lesotho
 Lettonie
 Lituanie
 Luxembourg
@@ -1539,6 +1537,7 @@ Norvège
 Oman
 Ouzbékistan
 Pays-Bas c
+Pérou
 Pologne
 Portugal
 République tchèque
@@ -1553,11 +1552,13 @@ Suisse
 Tadjikistan
 Ukraine
 Uruguay
-Vietnam
 
+8 février
 26 août
+15 avril
 10 mars
 18 décembre
+26 septembre
 27 mars
 16 mars
 21 août
@@ -1573,6 +1574,7 @@ Vietnam
 28 mai
 19 juillet
 26 avril
+8 février
 5 mai
 15 mai
 25 mars
@@ -1587,21 +1589,17 @@ Vietnam
 12 décembre
 24 juillet
 28 décembre
-9 octobre
-
-*
-
-a
-b
-c
 
 0.732.11
 
 Entrée en vigueur
 
+2006
 2003 A
+2016 A
 2010
 2006 A
+2016 A
 2000
 2004
 2001
@@ -1617,6 +1615,7 @@ Entrée en vigueur
 2013 A
 2009 A
 2000
+2016
 2000
 2009 A
 1999
@@ -1631,11 +1630,13 @@ Entrée en vigueur
 2007 A
 2000
 2005 A
-2013 A
 
+9 mai
 24 novembre
+17 juillet
 8 juin
 18 mars
+25 décembre
 18 juin
 14 juin
 19 novembre
@@ -1651,6 +1652,7 @@ Entrée en vigueur
 26 août
 19 avril
 18 juin
+8 mai
 18 juin
 13 août
 18 juin
@@ -1665,11 +1667,13 @@ Entrée en vigueur
 11 mars
 18 juin
 28 mars
-7 janvier
 
+2006
 2003
+2016
 2010
 2007
+2016
 2001
 2004
 2001
@@ -1685,6 +1689,7 @@ Entrée en vigueur
 2013
 2009
 2001
+2016
 2001
 2009
 2001
@@ -1699,22 +1704,37 @@ Entrée en vigueur
 2008
 2001
 2006
-2014
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Le texte en anglais peut être
-consulté à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA): http://ola.iaea.org/OLA/treaties/multi.asp ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-La Convention ne s'applique pas à la Région administrative spéciale (RAS) Macao de la
-République populaire de Chine.
-La Convention ne s’applique pas aux îles Féroé et au Groenland.
-Pour le Royaume en Europe.
 
 25
 
 0.732.11
 
-26
-
 Energie nucléaire
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Vietnam
+
+9 octobre
+
+Entrée en vigueur
+
+2013 A
+
+7 janvier
+
+2014
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Le texte en anglais peut être
+consulté à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
+(AIEA): http://ola.iaea.org/OLA/treaties/multi.asp ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La Convention ne s'applique pas à la Région administrative spéciale (RAS) Macao de la
+République populaire de Chine.
+b La Convention ne s’applique pas aux îles Féroé et au Groenland.
+c Pour le Royaume en Europe.
+
+26
