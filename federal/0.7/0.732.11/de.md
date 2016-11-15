@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Gemeinsames Übereinkommen vom 5. September 1997 über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle"
 lang: "de"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20131204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20131204-de-pdf-a.pdf"
+version: "2016-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20161116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20161116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 5. April 2000
 In Kraft getreten für die Schweiz am 18. Juni 2001
 
-(Stand am 4. Dezember 2013)
+(Stand am 16. November 2016)
 
 Präambel
 Die Vertragsparteien,
@@ -48,8 +48,6 @@ als wertvolle Ressource betrachten, die wiederaufgearbeitet werden kann,
 während andere sich entscheiden, sie endzulagern;
 viii) in der Erkenntnis, dass abgebrannte Brennelemente und radioaktive Abfälle,
 die von diesem Übereinkommen ausgenommen sind, weil sie Bestandteil
-von Militär- oder Verteidigungsprogrammen sind, im Einklang mit den in
-diesem Übereinkommen dargelegten Zielen behandelt werden sollen;
 AS 2005 33; BBl 1999 4409
 1
 Zwischen Deutschland, Österreich und der Schweiz abgestimmte Übersetzung auf der
@@ -63,6 +61,8 @@ AS 2005 31
 
 Kernenergie
 
+von Militär- oder Verteidigungsprogrammen sind, im Einklang mit den in
+diesem Übereinkommen dargelegten Zielen behandelt werden sollen;
 ix) in Bekräftigung der Bedeutung internationaler Zusammenarbeit zur Verbesserung der Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle durch zweiseitige und mehrseitige Mechanismen und
 durch dieses wegbereitende Übereinkommen;
 x)
@@ -149,11 +149,16 @@ Art. 2
 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens bedeutet
-a)
 
 10
 
+a)
+
 «abgebrannte Brennelemente» nuklearen Brennstoff, der in einem Reaktorkern bestrahlt und dauerhaft aus diesem entfernt worden ist;
+
+b)
+
+«Ableitungen» geplante und kontrollierte Freisetzungen flüssiger oder gasförmiger radioaktiver Stoffe, die rechtmässig im Rahmen der von der staat-
 
 SR 0.814.05
 
@@ -161,14 +166,9 @@ SR 0.814.05
 
 0.732.11
 
-4
-
 Kernenergie
 
-b)
-
-«Ableitungen» geplante und kontrollierte Freisetzungen flüssiger oder gasförmiger radioaktiver Stoffe, die rechtmässig im Rahmen der von der staatlichen Stelle genehmigten Grenzwerte aus staatlich beaufsichtigten kerntechnischen Anlagen während des Normalbetriebs in die Umwelt erfolgen;
-
+lichen Stelle genehmigten Grenzwerte aus staatlich beaufsichtigten kerntechnischen Anlagen während des Normalbetriebs in die Umwelt erfolgen;
 c)
 
 «Anlage zur Behandlung abgebrannter Brennelemente» jede Anlage oder
@@ -192,8 +192,7 @@ Stilllegungstätigkeiten, die mit der Handhabung, Vorbearbeitung, Bearbeitung, K
 
 g)
 
-«Bestimmungsstaat» einen Staat, zu dem eine grenzüberschreitende
-Verbringung geplant ist oder stattfindet;
+«Bestimmungsstaat» einen Staat, zu dem eine grenzüberschreitende Verbringung geplant ist oder stattfindet;
 
 h)
 
@@ -218,12 +217,15 @@ l)
 
 «grenzüberschreitende Verbringung» jede Beförderung abgebrannter Brennelemente oder radioaktiver Abfälle aus einem Ursprungsstaat in einen Bestimmungsstaat;
 
+m) «kerntechnische Anlage» eine zivile Anlage mit ihrem Gelände, ihren Gebäuden und ihrer Ausrüstung, in der radioaktives Material in solchem Umfang hergestellt, verarbeitet, verwendet, gehandhabt, gelagert oder endgelagert wird, dass Sicherheitsüberlegungen erforderlich sind;
+
+4
+
 Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
 Gemeinsames Übereink.
 
 0.732.11
 
-m) «kerntechnische Anlage» eine zivile Anlage mit ihrem Gelände, ihren Gebäuden und ihrer Ausrüstung, in der radioaktives Material in solchem Umfang hergestellt, verarbeitet, verwendet, gehandhabt, gelagert oder endgelagert wird, dass Sicherheitsüberlegungen erforderlich sind;
 n)
 
 «Lagerung» das Aufbewahren abgebrannter Brennelemente oder radioaktiver Abfälle in einer Anlage, in der für ihren Einschluss gesorgt wird, wobei
@@ -278,16 +280,15 @@ Brennelemente Anwendung, soweit diese aus dem Betrieb ziviler Kernreaktoren
 stammen. Abgebrannte Brennelemente, die sich im Rahmen einer Wiederaufarbeitungstätigkeit in Wiederaufarbeitungsanlagen befinden, sind nicht vom Anwendungsbereich dieses Übereinkommens erfasst, sofern die Vertragspartei nicht die
 Wiederaufarbeitung zu einem Teil der Behandlung abgebrannter Brennelemente
 erklärt.
-
+(2) Dieses Übereinkommen findet ferner auf die Sicherheit der Behandlung radioaktiver Abfälle Anwendung, soweit diese aus zivilen Anwendungen stammen. Dieses
+Übereinkommen findet jedoch keine Anwendung auf Abfälle, die nur natürlich
+vorkommende radioaktive Stoffe enthalten und nicht aus dem Kernbrennstoffkreislauf stammen, sofern sie nicht eine ausgediente geschlossene Quelle sind oder von
 5
 
 0.732.11
 
 Kernenergie
 
-(2) Dieses Übereinkommen findet ferner auf die Sicherheit der Behandlung radioaktiver Abfälle Anwendung, soweit diese aus zivilen Anwendungen stammen. Dieses
-Übereinkommen findet jedoch keine Anwendung auf Abfälle, die nur natürlich
-vorkommende radioaktive Stoffe enthalten und nicht aus dem Kernbrennstoffkreislauf stammen, sofern sie nicht eine ausgediente geschlossene Quelle sind oder von
 der Vertragspartei zu radioaktiven Abfällen im Sinne dieses Übereinkommens
 erklärt werden.
 (3) Dieses Übereinkommen findet keine Anwendung auf die Sicherheit der Behandlung abgebrannter Brennelemente oder radioaktiver Abfälle innerhalb von Militäroder Verteidigungsprogrammen, sofern sie nicht von der Vertragspartei zu abgebrannten Brennelementen oder radioaktiven Abfällen im Sinne dieses Übereinkommens erklärt werden. Dieses Übereinkommen findet jedoch Anwendung auf die
@@ -321,21 +322,20 @@ iii) um die wechselseitigen Abhängigkeiten zwischen den verschiedenen Schritten
 iv) um durch die Anwendung geeigneter Schutzmethoden, die von der staatlichen Stelle genehmigt worden sind, auf nationaler Ebene für einen wirksamen Schutz des Einzelnen, der Gesellschaft und der Umwelt zu sorgen,
 und zwar im Rahmen innerstaatlicher Rechtsvorschriften, die international
 anerkannten Kriterien und Normen gebührend Rechnung tragen;
-
-6
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
-Gemeinsames Übereink.
-
 v)
-
-0.732.11
 
 um die biologische, chemische und sonstige Gefährdung, die mit der Behandlung abgebrannter Brennelemente verbunden sein kann, zu berücksichtigen;
 
 vi) um sich zu bemühen, Handlungen zu vermeiden, deren vernünftigerweise
 vorhersehbare Auswirkungen auf künftige Generationen grösser sind als die
 für die heutige Generation zulässigen;
+6
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+0.732.11
+
 vii) um zu versuchen, künftigen Generationen keine unangemessenen Belastungen aufzubürden.
 Art. 5
 
@@ -369,13 +369,7 @@ auf ihr Verlangen zu ermöglichen, damit diese die mutmasslichen Auswirkungen de
 durch die Wahl des Standorts nach den allgemeinen Sicherheitsanforderungen des
 Artikels 4 sicherzustellen, dass diese Anlagen keine unannehmbaren Auswirkungen
 für andere Vertragsparteien haben.
-
-7
-
-0.732.11
 Art. 7
-
-Kernenergie
 
 Auslegung und Bau von Anlagen
 
@@ -386,7 +380,12 @@ dass bei der Auslegung und dem Bau einer Anlage zur Behandlung abgebrannter Bren
 strahlungsbedingter Auswirkungen auf den Einzelnen, die Gesellschaft und
 die Umwelt, auch auf Grund von Ableitungen oder unkontrollierten Freisetzungen, getroffen werden;
 
+7
+
+0.732.11
 ii)
+
+Kernenergie
 
 dass im Stadium der Auslegung Planungskonzepte und, soweit erforderlich,
 technische Vorschriften für die Stilllegung einer Anlage zur Behandlung abgebrannter Brennelemente berücksichtigt werden;
@@ -426,6 +425,13 @@ Artikel 8 hervorgehenden betrieblichen Grenzwerte und Bedingungen festgelegt und
 
 iii) dass Betrieb, Wartung, Überwachung, Inspektion und Erprobung einer Anlage zur Behandlung abgebrannter Brennelemente in Übereinstimmung mit
 festgelegten Verfahren erfolgen;
+iv) dass die ingenieurtechnische und technische Unterstützung in allen sicherheitsbezogenen Bereichen während der Betriebsdauer einer Anlage zur Behandlung abgebrannter Brennelemente zur Verfügung steht;
+v)
+
+dass für die Sicherheit bedeutsame Ereignisse der staatlichen Stelle rechtzeitig vom Inhaber der Genehmigung gemeldet werden;
+
+vi) dass Programme zur Sammlung und Analyse einschlägiger Betriebserfahrungen aufgestellt werden und dass die Ergebnisse daraus gegebenenfalls als
+Grundlage des Handelns dienen;
 
 8
 
@@ -434,13 +440,6 @@ Gemeinsames Übereink.
 
 0.732.11
 
-iv) dass die ingenieurtechnische und technische Unterstützung in allen sicherheitsbezogenen Bereichen während der Betriebsdauer einer Anlage zur Behandlung abgebrannter Brennelemente zur Verfügung steht;
-v)
-
-dass für die Sicherheit bedeutsame Ereignisse der staatlichen Stelle rechtzeitig vom Inhaber der Genehmigung gemeldet werden;
-
-vi) dass Programme zur Sammlung und Analyse einschlägiger Betriebserfahrungen aufgestellt werden und dass die Ergebnisse daraus gegebenenfalls als
-Grundlage des Handelns dienen;
 vii) dass für eine Anlage zur Behandlung abgebrannter Brennelemente Stilllegungspläne ausgearbeitet und bei Bedarf unter Verwendung von Informationen, die während der Betriebsdauer dieser Anlage gesammelt wurden, auf
 den neuesten Stand gebracht und von der staatlichen Stelle überprüft werden.
 Art. 10
@@ -474,13 +473,6 @@ ii)
 um sicherzustellen, dass die Erzeugung radioaktiver Abfälle auf das praktisch mögliche Mindestmass beschränkt wird;
 
 iii) um die wechselseitigen Abhängigkeiten zwischen den verschiedenen Schritten der Behandlung radioaktiver Abfälle zu berücksichtigen;
-
-9
-
-0.732.11
-
-Kernenergie
-
 iv) um durch die Anwendung geeigneter Schutzmethoden, die von der staatlichen Stelle genehmigt worden sind, auf nationaler Ebene für einen wirksamen Schutz des Einzelnen, der Gesellschaft und der Umwelt zu sorgen,
 und zwar im Rahmen innerstaatlicher Rechtsvorschriften, die international
 anerkannten Kriterien und Normen gebührend Rechnung tragen;
@@ -492,7 +484,12 @@ vi) um sich zu bemühen, Handlungen zu vermeiden, deren vernünftigerweise
 vorhersehbare Auswirkungen auf künftige Generationen grösser sind als die
 für die heutige Generation zulässigen;
 vii) um zu versuchen, künftigen Generationen keine unangemessenen Belastungen aufzubürden.
+9
+
+0.732.11
 Art. 12
+
+Kernenergie
 
 Vorhandene Anlagen und frühere Tätigkeiten
 
@@ -527,14 +524,6 @@ auf die Sicherheit des Einzelnen, der Gesellschaft und der Umwelt zu ermögliche
 Endlagern nach dem Verschluss zu berücksichtigen ist;
 
 iii) um der Öffentlichkeit Informationen über die Sicherheit einer solchen Anlage zugänglich zu machen;
-
-10
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
-Gemeinsames Übereink.
-
-0.732.11
-
 iv) um Konsultationen mit Vertragsparteien in der Nachbarschaft einer solchen
 Anlage aufnehmen zu können, soweit sie durch diese Anlage betroffen sein
 könnten, und um die Übermittlung allgemeiner Daten über die Anlage an sie
@@ -548,6 +537,14 @@ Art. 14
 Auslegung und Bau von Anlagen
 
 Jede Vertragspartei trifft die geeigneten Massnahmen, um sicherzustellen,
+
+10
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+0.732.11
+
 i)
 
 dass bei der Auslegung und dem Bau einer Anlage zur Behandlung radioaktiver Abfälle geeignete Vorkehrungen zur Begrenzung möglicher strahlungsbedingter Auswirkungen auf den Einzelnen, die Gesellschaft und die
@@ -582,12 +579,7 @@ der von der staatlichen Stelle festgelegten Kriterien bewertet werden;
 iii) dass vor Inbetriebnahme einer Anlage zur Behandlung radioaktiver Abfälle
 auf den neuesten Stand gebrachte detaillierte Fassungen der Sicherheitsbewertung und der Bewertung der Auswirkungen auf die Umwelt erstellt
 werden, sofern dies zur Vervollständigung der unter Ziffer i genannten Bewertungen für notwendig erachtet wird.
-11
-
-0.732.11
 Art. 16
-
-Kernenergie
 
 Betrieb von Anlagen
 
@@ -602,6 +594,12 @@ ii)
 
 dass die aus Erprobungen, der Betriebserfahrung und den Bewertungen nach
 Artikel 15 hervorgehenden betrieblichen Grenzwerte und Bedingungen festgelegt und bei Bedarf überarbeitet werden;
+
+11
+
+0.732.11
+
+Kernenergie
 
 iii) dass Betrieb, Wartung, Überwachung, Inspektion und Erprobung einer Anlage zur Behandlung radioaktiver Abfälle in Übereinstimmung mit festgelegten Verfahren erfolgen. Bei einem Endlager werden die dabei erzielten
 Ergebnisse dazu verwendet, die Gültigkeit getroffener Annahmen nachzuweisen und zu prüfen und die Bewertungen nach Artikel 15 für die Zeit
@@ -631,22 +629,22 @@ Jede Vertragspartei trifft die geeigneten Massnahmen, um sicherzustellen, dass n
 dem Verschluss eines Endlagers
 i)
 
-12
-
 die von der staatlichen Stelle benötigten Unterlagen über die örtlichen Gegebenheiten, die Auslegung und Bestände der betreffenden Anlage aufbewahrt werden;
 
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
-Gemeinsames Übereink.
-
 ii)
-
-0.732.11
 
 bei Bedarf aktive oder passive behördliche Kontrollen wie etwa Überwachungen oder Zugangsbeschränkungen durchgeführt werden;
 
 iii) gegebenenfalls eingegriffen wird, wenn zu irgendeiner Zeit während einer
 aktiven behördlichen Kontrolle eine ungeplante Freisetzung radioaktiver
 Stoffe in die Umwelt erkannt wird.
+
+12
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+0.732.11
 
 Kapitel 4
 Allgemeine Sicherheitsbestimmungen
@@ -686,13 +684,7 @@ Schritten der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle be
 (3) Bei der Prüfung der Frage, ob radioaktives Material der für radioaktive Abfälle
 geltenden staatlichen Aufsicht unterliegen soll, tragen die Vertragsparteien den
 Zielen dieses Übereinkommens gebührend Rechnung.
-
-13
-
-0.732.11
 Art. 20
-
-Kernenergie
 
 Staatliche Stelle
 
@@ -703,7 +695,13 @@ Personal ausgestattet ist, um die ihr übertragenen Aufgaben zu erfüllen.
 (2) Jede Vertragspartei trifft im Einklang mit ihrem Rahmen für Gesetzgebung und
 Vollzug die geeigneten Massnahmen, um die tatsächliche Unabhängigkeit der staatlichen Aufgaben von anderen Aufgaben sicherzustellen, wenn Organisationen sowohl an der Behandlung abgebrannter Brennelemente oder radioaktiver Abfälle als
 auch an der staatlichen Aufsicht darüber beteiligt sind.
+
+13
+
+0.732.11
 Art. 21
+
+Kernenergie
 
 Verantwortung des Genehmigungsinhabers
 
@@ -739,15 +737,7 @@ Jede Vertragspartei trifft die erforderlichen Massnahmen, um sicherzustellen, da
 geeignete Programme zur Qualitätssicherung im Hinblick auf die Sicherheit der
 Behandlung abgebrannter Brennelemente und radioaktiver Abfälle aufgestellt und
 durchgeführt werden.
-
-14
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
-Gemeinsames Übereink.
-
 Art. 24
-
-0.732.11
 
 Strahlenschutz während des Betriebs
 
@@ -765,6 +755,14 @@ niemand unter normalen Umständen einer Strahlendosis ausgesetzt wird,
 welche die innerstaatlich vorgeschriebenen Grenzwerte, die international anerkannten Strahlenschutznormen gebührend Rechnung tragen, überschreitet;
 
 iii) Massnahmen zur Verhinderung ungeplanter und unkontrollierter Freisetzungen radioaktiver Stoffe in die Umwelt getroffen werden.
+
+14
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+0.732.11
+
 (2) Jede Vertragspartei trifft die geeigneten Massnahmen, um sicherzustellen, dass
 Ableitungen begrenzt werden,
 i)
@@ -790,13 +788,7 @@ Abständen erprobt werden.
 (2) Jede Vertragspartei trifft in dem Masse, wie sie von einem strahlungsbedingten
 Notfall in einer Anlage zur Behandlung abgebrannter Brennelemente oder radioaktiver Abfälle in der Nähe ihres Hoheitsgebiets betroffen sein könnte, die geeigneten
 Massnahmen zur Vorbereitung und Erprobung von Notfallplänen für ihr Hoheitsgebiet.
-
-15
-
-0.732.11
 Art. 26
-
-Kernenergie
 
 Stilllegung
 
@@ -816,6 +808,12 @@ Freisetzungen zur Anwendung kommen;
 iii) dass die Bestimmungen des Artikels 25 über die Notfallvorsorge zur Anwendung kommen;
 iv) dass Aufzeichnungen über Informationen, die für eine Stilllegung wichtig
 sind, aufbewahrt werden.
+
+15
+
+0.732.11
+
+Kernenergie
 
 Kapitel 5
 Verschiedene Bestimmungen
@@ -842,14 +840,7 @@ Struktur zur Behandlung abgebrannter Brennelemente oder radioaktiver Abfälle in
 iv) genehmigt eine Vertragspartei, die Ursprungsstaat ist, eine grenzüberschreitende Verbringung nur dann, wenn sie sich im Einklang mit der Zustimmung
 des Bestimmungsstaats die Gewissheit verschaffen kann, dass die Anforderungen der Ziffer iii) vor der grenzüberschreitenden Verbringung erfüllt
 sind;
-16
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
-Gemeinsames Übereink.
-
 v)
-
-0.732.11
 
 trifft eine Vertragspartei, die Ursprungsstaat ist, für den Fall, dass eine
 grenzüberschreitende Verbringung nicht in Übereinstimmung mit diesem
@@ -859,6 +850,9 @@ eine andere sichere Regelung getroffen werden kann.
 (2) Eine Vertragspartei darf keine Genehmigung für die Beförderung ihrer abgebrannten Brennelemente oder radioaktiven Abfälle an einen südlich von 60 Grad
 südlicher Breite gelegenen Bestimmungsort zur Lagerung oder Endlagerung erteilen.
 (3) Dieses Übereinkommen lässt Folgendes unberührt:
+
+16
+
 i)
 
 die Wahrnehmung der im Völkerrecht vorgesehenen Rechte und Freiheiten
@@ -870,6 +864,11 @@ das Recht einer Vertragspartei, zu der radioaktive Abfälle zur Aufbereitung
 ausgeführt worden sind, die radioaktiven Abfälle und andere Erzeugnisse
 nach der Aufbereitung in den Ursprungsstaat zurückzuführen oder für ihre
 Rückführung zu sorgen;
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+0.732.11
 
 iii) das Recht einer Vertragspartei, ihre abgebrannten Brennelemente zur Wiederaufarbeitung auszuführen;
 iv) das Recht einer Vertragspartei, zu der abgebrannte Brennelemente zur Wiederaufarbeitung ausgeführt worden sind, radioaktive Abfälle und andere Erzeugnisse, die aus der Wiederaufarbeitung stammen, in den Ursprungsstaat
@@ -892,13 +891,6 @@ Vorbereitungstagung
 
 (1) Eine Vorbereitungstagung der Vertragsparteien findet spätestens sechs Monate
 nach Inkrafttreten dieses Übereinkommens statt.
-
-17
-
-0.732.11
-
-Kernenergie
-
 (2) Auf dieser Tagung wird von den Vertragsparteien
 i)
 
@@ -920,7 +912,12 @@ Charakter, die dieses Übereinkommen ratifizieren, annehmen, genehmigen, ihm
 beitreten oder es bestätigen und für die dieses Übereinkommen noch nicht in Kraft
 ist, dürfen an der Vorbereitungstagung teilnehmen, als ob sie Vertragspartei dieses
 Übereinkommens wären.
+17
+
+0.732.11
 Art. 30
+
+Kernenergie
 
 Überprüfungstagungen
 
@@ -944,9 +941,6 @@ Art. 31
 Ausserordentliche Tagungen
 
 Eine ausserordentliche Tagung der Vertragsparteien
-
-18
-
 i)
 
 findet statt, wenn dies von der Mehrheit der auf einer Tagung anwesenden
@@ -956,13 +950,8 @@ ii)
 
 findet auf schriftliches Ersuchen einer Vertragspartei innerhalb von sechs
 Monaten nach dem Zeitpunkt statt, zu dem dieses Ersuchen den Vertragsparteien übermittelt wurde und bei dem in Artikel 37 bezeichneten Sekretariat
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
-Gemeinsames Übereink.
-
-0.732.11
-
 die Notifikation eingelangt ist, dass das Ersuchen von der Mehrheit der Vertragsparteien unterstützt wird.
+
 Art. 32
 
 Berichterstattung
@@ -987,6 +976,14 @@ v)
 die Kriterien, die zur Bestimmung und Einstufung radioaktiver Abfälle verwendet werden.
 
 (2) Der Bericht enthält ausserdem
+
+18
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+0.732.11
+
 i)
 
 eine Liste der Anlagen zur Behandlung abgebrannter Brennelemente, auf die
@@ -1010,16 +1007,10 @@ c) aus früheren Tätigkeiten stammen.
 Dieses Bestandsverzeichnis enthält eine Beschreibung des Materials und andere verfügbare einschlägige Angaben wie etwa Volumen oder Masse, Aktivität und bestimmte Radionuklide;
 v)
 
-eine Liste der kerntechnischen Anlagen, die sich in der Stilllegung befinden,
-und Angaben über den Stand der Stilllegungsarbeiten in diesen Anlagen.
-
-19
-
-0.732.11
 Art. 33
 
-Kernenergie
-
+eine Liste der kerntechnischen Anlagen, die sich in der Stilllegung befinden,
+und Angaben über den Stand der Stilllegungsarbeiten in diesen Anlagen.
 Teilnahme
 
 (1) Jede Vertragspartei nimmt an den Tagungen der Vertragsparteien teil und ist
@@ -1035,7 +1026,13 @@ Zusammenfassende Berichte
 Die Vertragsparteien nehmen durch Konsens ein Dokument an, das die auf den
 Tagungen der Vertragsparteien erörterten Fragen und gezogenen Schlussfolgerungen
 enthält, und machen es der Öffentlichkeit zugänglich.
+
+19
+
+0.732.11
 Art. 35
+
+Kernenergie
 
 Sprachen
 
@@ -1063,13 +1060,6 @@ die sie zur Verfügung gestellt wurden; die Vertraulichkeit dieser Informationen
 zu wahren.
 (3) Dieses Übereinkommen berührt hinsichtlich der Informationen über abgebrannte
 Brennelemente oder radioaktive Abfälle, die nach Artikel 3 Absatz 3 von diesem
-20
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
-Gemeinsames Übereink.
-
-0.732.11
-
 Übereinkommen erfasst werden, nicht das alleinige Ermessen der betreffenden
 Vertragspartei, zu entscheiden,
 i)
@@ -1086,7 +1076,15 @@ geknüpft werden, wenn sie im Zusammenhang mit diesem Übereinkommen
 zur Verfügung gestellt werden.
 (4) Der Inhalt der Debatten während der Überprüfung der Staatenberichte auf jeder
 nach Artikel 30 abgehaltenen Überprüfungstagung ist vertraulich.
+
+20
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
 Art. 37
+
+0.732.11
 
 Sekretariat
 
@@ -1118,12 +1116,6 @@ Beilegung von Meinungsverschiedenheiten
 Im Fall einer Meinungsverschiedenheit zwischen zwei oder mehr Vertragsparteien
 über die Auslegung oder Anwendung dieses Übereinkommens konsultieren die
 Vertragsparteien einander im Rahmen einer Tagung der Vertragsparteien zur Beilegung dieser Meinungsverschiedenheit. Für den Fall, dass die Konsultationen sich
-21
-
-0.732.11
-
-Kernenergie
-
 als unergiebig erweisen, kann auf die im Völkerrecht vorgesehenen Vermittlungs-,
 Vergleichs- und Schiedsverfahren zurückgegriffen werden, einschliesslich der
 Regeln und Praktiken, die in der Organisation gelten.
@@ -1137,6 +1129,13 @@ seinem Inkrafttreten am Sitz der Organisation in Wien zur Unterzeichnung auf.
 durch die Unterzeichnerstaaten.
 (3) Nach seinem Inkrafttreten steht dieses Übereinkommen für alle Staaten zum
 Beitritt offen.
+
+21
+
+0.732.11
+
+Kernenergie
+
 (4) i) Dieses Übereinkommen steht für regionale Organisationen mit Integrationsoder anderem Charakter zur Unterzeichnung vorbehaltlich der Bestätigung
 oder zum Beitritt offen, sofern diese von souveränen Staaten gebildet sind
 und für das Aushandeln, den Abschluss und die Anwendung internationaler
@@ -1162,15 +1161,7 @@ Charakter, die dieses Übereinkommen nach Hinterlegung der letzten zur Erfüllun
 der in Absatz 1 genannten Bedingungen notwendigen Urkunde ratifizieren, annehmen, genehmigen, ihm beitreten oder es bestätigen, tritt dieses Übereinkommen am
 neunzigsten Tag nach Hinterlegung der entsprechenden Urkunde beim Depositar
 durch diesen Staat oder diese Organisation in Kraft.
-
-22
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
-Gemeinsames Übereink.
-
 Art. 41
-
-0.732.11
 
 Änderungen des Übereinkommens
 
@@ -1182,7 +1173,14 @@ solchen Vorschlag eingelangten Stellungnahmen werden den Vertragsparteien vom
 Depositar übermittelt.
 (3) Die Vertragsparteien beschliessen nach Prüfung der vorgeschlagenen Änderung,
 ob sie diese durch Konsens annehmen oder, falls ein Konsens nicht zustande kommt,
-ob sie sie einer diplomatischen Konferenz vorlegen. Für den Beschluss, eine vorgeschlagene Änderung einer diplomatischen Konferenz vorzulegen, ist die Zweidrittelmehrheit der auf der Tagung anwesenden und abstimmenden Vertragsparteien
+ob sie sie einer diplomatischen Konferenz vorlegen. Für den Beschluss, eine vorge22
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle.
+Gemeinsames Übereink.
+
+0.732.11
+
+schlagene Änderung einer diplomatischen Konferenz vorzulegen, ist die Zweidrittelmehrheit der auf der Tagung anwesenden und abstimmenden Vertragsparteien
 erforderlich, mit der Massgabe, dass mindestens die Hälfte der Vertragsparteien zum
 Zeitpunkt der Abstimmung anwesend ist.
 (4) Die diplomatische Konferenz zur Prüfung und Annahme von Änderungen dieses
@@ -1209,13 +1207,6 @@ Depositar
 
 (1) Der Generaldirektor der Organisation ist Depositar dieses Übereinkommens.
 (2) Der Depositar unterrichtet die Vertragsparteien
-
-23
-
-0.732.11
-
-Kernenergie
-
 i)
 
 von der Unterzeichnung dieses Übereinkommens und der Hinterlegung der
@@ -1231,7 +1222,13 @@ iv) von den von Vertragsparteien vorgelegten Änderungsvorschlägen zu diesem
 Übereinkommen und den auf der entsprechenden diplomatischen Konferenz
 oder der Tagung der Vertragsparteien angenommenen Änderungen sowie
 von dem Inkrafttreten der betreffenden Änderungen nach Artikel 41.
+
+23
+
+0.732.11
 Art. 44
+
+Kernenergie
 
 Authentische Texte
 
@@ -1251,7 +1248,7 @@ Gemeinsames Übereink.
 
 0.732.11
 
-Geltungsbereich am 4. Dezember 201311
+Geltungsbereich am 16. November 201611
 Vertragsstaaten
 
 Ratifikation
@@ -1266,11 +1263,12 @@ Australien
 Belarus
 Belgien
 Bosnien und Herzegowina
+Botsuana
 Brasilien
 Bulgarien
 Chile
 China* a
-Dänemarkb
+Dänemark b
 Deutschland
 Estland
 Europäische Atomgemeinschaft
@@ -1286,17 +1284,17 @@ Irland
 Island
 Italien
 Japan*
+Jordanien
 Kanada
 Kasachstan
 Kirgisistan
 Korea (Süd-)
 Kroatien
+Lesotho
 Lettland
 Litauen
 Luxemburg
 Malta
-Marokko
-Mauretanien
 
 29. Juni
 2011 B
@@ -1309,6 +1307,8 @@ Mauretanien
 5. November 2002
 2. August
 2012 B
+14. August
+2015 B
 17. Februar
 2006
 21. Juni
@@ -1332,6 +1332,7 @@ Mauretanien
 4. Dezember 2002
 31. Oktober
 2012
+12. November 2015
 18. Mai
 2006
 18. Juni
@@ -1369,6 +1370,8 @@ Mauretanien
 2006
 26. August
 2003 B
+15. April
+2016 B
 7. Mai
 1998
 10. März
@@ -1377,6 +1380,7 @@ Mauretanien
 16. November 2002
 10. Mai
 1999
+26. September 2016 B
 27. März
 2000
 16. März
@@ -1384,9 +1388,6 @@ Mauretanien
 21. August
 2001
 16. September 2013 B
-23. Juli
-1999
-19. September 2011 B
 
 2. Januar
 2006
@@ -1411,6 +1412,8 @@ Mauretanien
 9. Mai
 2006
 24. November 2003
+17. Juli
+2016
 18. Juni
 2001
 8. Juni
@@ -1420,19 +1423,17 @@ Mauretanien
 15. Dezember 2002
 18. Juni
 2001
+25. Dezember 2016
 18. Juni
 2001
 14. Juni
 2004
 19. November 2001
 15. Dezember 2013
-18. Juni
-2001
-18. Dezember 2011
 
 11
 
-AS 2005 33, 2007 3935, 2010 1627, 2011 4905 und 2014 125.
+AS 2005 33, 2007 3935, 2010 1627, 2011 4905, 2014 125, 2016 4191.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA www.eda.admin.ch/vertraege).
 
@@ -1449,15 +1450,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Marokko
+Mauretanien
 Mauritius
 Mazedonien
 Moldau*
 Montenegro
-Niederlandec
+Niederlande c
 Nigeria
 Norwegen
 Oman
 Österreich
+Peru
 Polen
 Portugal
 Rumänien
@@ -1482,6 +1486,9 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+23. Juli
+1999
+19. September 2011 B
 15. April
 2013 B
 31. Dezember 2009 B
@@ -1499,6 +1506,8 @@ Zypern
 2013 B
 13. Juni
 2001
+8. Februar
+2016
 5. Mai
 2000
 15. Mai
@@ -1540,6 +1549,9 @@ Zypern
 21. Oktober
 2009 B
 
+18. Juni
+2001
+18. Dezember 2011
 14. Juli
 2013
 31. März
@@ -1556,6 +1568,8 @@ Zypern
 26. August
 2013
 11. September 2001
+8. Mai
+2016
 18. Juni
 2001
 13. August
@@ -1611,8 +1625,8 @@ c
 26
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
-Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische Text
+kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
 http://ola.iaea.org/OLA/treaties/multi.asp eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für die Besondere Verwaltungsregion (SAR) Macau der
 Volksrepublik China
