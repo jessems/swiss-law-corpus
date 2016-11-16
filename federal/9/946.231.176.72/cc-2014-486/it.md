@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2016-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20161011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20161011-it-pdf-a.pdf"
+version: "2016-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20161117/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20161117-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 11 ottobre 2016)
+del 27 agosto 2014 (Stato 17 novembre 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -1546,10 +1546,9 @@ finanziarie
 
 22
 
-L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821, 2016 995 e
-3435). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della
-SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821, 2016 995
+3435 e 3881). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni
+della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
 economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
 Svizzera.
 
