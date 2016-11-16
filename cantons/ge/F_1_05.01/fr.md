@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement sur l’organisation de la police"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/179329/fr"
+version: "2016-11-17"
+source: "https://www.lexfind.ch/tolv/179330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -68,9 +68,7 @@ police sont tenus d'en informer le commandant.
 3 Lorsqu’une activité hors service est incompatible avec la dignité de la fonction ou peut porter préjudice à l’accomplissement des devoirs de service, le chef du département en interdit
 l’exercice.
 4 Les membres du personnel de la police doivent obtenir l'autorisation du chef du département pour exercer une activité hors service rémunérée.
-Art. 9 Interdiction temporaire d’exercer une activité
-1 Celui qui n’aura pas respecté l’interdiction prévue à l'article 44 de la loi sera condamné à une amende n'excédant pas 30 000 F.
-2 Le chef du département est compétent pour prononcer l’amende prévue à l’alinéa 1. Sa décision peut faire l’objet d’un recours devant la chambre administrative de la Cour de justice.
+Art. 9 (1)
 
 Chapitre III Interventions policières
 Art. 10 Clause générale de police
@@ -92,9 +90,9 @@ Art. 13 Rétention pour des motifs de police
 1 Le commandant fixe la procédure relative à la rétention dans les locaux de police en application de l'article 51 de la loi.
 2 En tous les cas, la rétention cesse après 3 heures au maximum, à moins que la personne concernée ne doive être retenue pour un autre motif que celui tiré de l’article 51 de la loi.
 Art. 14 Dépôt d’une demande d’asile à l’aéroport
-
 1 Lorsqu’une personne étrangère demande l’asile, sous quelque forme que ce soit, à la frontière de l’Aéroport international de Genève, son cas est immédiatement signalé au Secrétariat
 d'Etat aux migrations.
+
 2 Si la personne qui demande l’asile n’est pas autorisée à entrer immédiatement en Suisse, elle est retenue dans la zone de transit international de l’Aéroport international de Genève
 dans l’attente d’une décision.
 3 La personne concernée est informée qu'elle a le droit de faire appel à un mandataire. Dans ce but, la police met à sa disposition une liste de mandataires ou avocats, un appareil
@@ -188,10 +186,17 @@ F 1 05.01
 
 R sur l’organisation de la police
 
-Modification : néant
-
 Date d'adoption
-16.03.2016
 
 Entrée en vigueur
+
+16.03.2016
+
 01.05.2016
+
+17.11.2016
+
+17.11.2016
+
+Modification :
+1. a. : 9 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/14/2016)
