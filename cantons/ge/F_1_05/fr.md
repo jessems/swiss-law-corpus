@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/171194/fr"
+version: "2016-11-17"
+source: "https://www.lexfind.ch/tolv/171195/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -266,10 +266,7 @@ totale ou partielle, lorsque cette invalidité est la conséquence de lésions s
 2 Le Conseil d’Etat peut déléguer cette compétence au chef du département agissant d’entente avec l’office du personnel de l’Etat.
 
 Section 7 Fin des rapports de service
-Art. 44 Interdiction temporaire d’exercer une activité à l’issue des rapports de travail
-Les membres du personnel de la police doivent s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour
-leur compte ou pour celui de tiers, les professions d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignement au sens
-de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.
+Art. 44(1)
 
 Chapitre III Modes et frais d’intervention
 Section 1 Principes
@@ -345,6 +342,7 @@ Art. 57(a)
 Art. 58(a)
 
 Section 10 Frais d’intervention
+
 Art. 59 Frais d’intervention
 1 Lorsqu’un administré, par son comportement contraire au droit, a justifié l’intervention de la police, celle-ci lui en facture les frais.
 2 Lorsque l’intervention résulte de circonstances qui la rendent nécessaire ou d’une demande particulière, la police peut en facturer les frais.
@@ -407,8 +405,11 @@ Entrée en vigueur
 01.05.2016
 
 09.09.2014
+17.11.2016
 
 /
+17.11.2016
 
-Modification : néant
+Modification et commentaire :
 a. ad 56, 57, 58 : (date d’entrée en vigueur à fixer ultérieurement par le Conseil d’Etat)
+1. a. : 44 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2016)
