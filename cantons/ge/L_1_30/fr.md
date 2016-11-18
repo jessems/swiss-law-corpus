@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2016-06-18"
-source: "https://www.lexfind.ch/tolv/172442/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/172444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -304,28 +304,37 @@ Avant-projet de loi
 1 L’avant-projet de loi doit être soumis à une enquête publique de 30 jours, annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Des avis
 personnels sont envoyés par le département, sous pli recommandé, aux propriétaires des terrains compris dans le périmètre lorsque le nombre de communications individuelles
 n’excède pas 50.(30)
+2 L’avis aux propriétaires domiciliés dans le canton est envoyé valablement :
+a) pour les personnes physiques, à l’adresse indiquée par le bureau de l’habitant;
+b) pour les sociétés et personnes morales, à l’adresse du siège social;
+c) pour les propriétaires collectifs, à l’adresse de l’un d’entre eux ou de leur représentant, ou encore du régisseur.
+Les propriétaires domiciliés à l’étranger, ceux dont l’adresse est inconnue, ainsi que les destinataires non atteints par l’avis sont réputés valablement prévenus par la publication faite
+dans la Feuille d’avis officielle. L’avis aux propriétaires n’indique que le numéro de la parcelle du fonds principal. Le numéro d’une parcelle ayant le caractère de dépendance de ce
+fonds n’est pas mentionné (dessertes, chemins privés).(71)
 Observations
 
-2 Pendant la durée de l’enquête, chacun peut prendre connaissance de l’avant-projet de loi à la mairie ou au département et adresser à ce dernier ses observations.
+3 Pendant la durée de l’enquête, chacun peut prendre connaissance de l’avant-projet de loi à la mairie ou au département et adresser à ce dernier ses observations. (71)
 Préavis communal
 
-3 Simultanément à l’ouverture de l’enquête publique, le département transmet le projet à la commune pour qu’il soit porté à l’ordre du jour du conseil municipal. A l’issue de l’enquête, le
-département transmet à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 60 jours à compter de la réception des observations.
-Son silence vaut approbation sans réserve.
+4 Simultanément à l’ouverture de l’enquête publique, le département transmet le projet à la commune pour qu’il soit porté à l’ordre du jour du conseil municipal. A l’issue de l’enquête, le
+département transmet, en principe dans un délai de 45 jours, à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 60 jours à
+compter de la réception des observations. Son silence vaut approbation sans réserve.(71)
 Projet de loi
 
-4 Au terme de la procédure prévue aux alinéas 1 et 3 ci-dessus, le Conseil d’Etat examine s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuici pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil d’Etat procède au préalable à l’audition du conseil administratif ou du
-maire de la commune. Si le projet de modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer un projet de loi. Le dépôt du
-projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. (30)
+5 Au terme de la procédure prévue aux alinéas 1 et 4 ci-dessus, le Conseil d’Etat examine, en principe dans un délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu
+d’apporter des modifications à celui-ci pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil d’Etat procède au préalable à
+l’audition du conseil administratif ou du maire de la commune. Si le projet de modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de
+déposer un projet de loi. Le dépôt du projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication dans la Feuille d’avis officielle et d’affichage dans la
+commune. (71)
 Opposition
 
-5 Pendant un délai de 30 jours à compter de la première publication, toute personne, organisation ou autorité qui dispose de la qualité pour recourir contre le changement d’affectation
-visé par le projet de loi peut déclarer son opposition, par acte écrit et motivé, au Conseil d’Etat.(27)
-6 Le Grand Conseil statue sur les oppositions et vote le projet de loi. S’il a apporté des modifications à celui-ci, il examine préalablement s’il y a lieu de rouvrir tout ou partie de la
-procédure prévue au présent article.(12)
+6 Pendant un délai de 30 jours à compter de la première publication, toute personne, organisation ou autorité qui dispose de la qualité pour recourir contre le changement d’affectation
+visé par le projet de loi peut déclarer son opposition, par acte écrit et motivé, au Conseil d’Etat.(71)
+7 Le Grand Conseil statue sur les oppositions et vote le projet de loi en principe dans un délai de 4 mois. S’il a apporté des modifications à celui-ci, il examine préalablement s’il y a lieu
+de rouvrir tout ou partie de la procédure prévue au présent article, ce qui suspend ce délai.(71)
 Entrée en vigueur
 
-7 A moins que le Grand Conseil ne l’ait fait lui-même, le Conseil d’Etat fixe la date d’entrée en vigueur de la loi votée par le Grand Conseil. (24)
+8 A moins que le Grand Conseil ne l’ait fait lui-même, le Conseil d’Etat fixe la date d’entrée en vigueur de la loi votée par le Grand Conseil. (71)
 Art. 17(40)
 
 Chapitre III(1) Les zones ordinaires
@@ -389,6 +398,7 @@ présente loi.(70)
 Section 2(1) Zone agricole
 Art. 20(1) Zone agricole
 1 La zone agricole est destinée à l’exploitation agricole ou horticole. Ne sont autorisées en zone agricole que les constructions et installations qui :
+
 a) sont destinées durablement à cette activité et aux personnes l’exerçant à titre principal;
 b) respectent la nature et le paysage;
 c) respectent les conditions fixées par les articles 34 et suivants de l’ordonnance fédérale. (37)
@@ -398,7 +408,6 @@ Zone viticole protégée
 l’exclusion de toute autre culture pérenne, ainsi qu’aux constructions et installations nécessaires à cette exploitation.(29)
 3 Afin de garantir les surfaces d’assolement au sens de la législation fédérale sur l’aménagement du territoire, le département veille à ce que les terres propices à l’agriculture ne soient
 pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de la direction générale de l'agriculture et de la nature, prend les mesures de sauvegarde à cet
-
 effet.(69)
 Plans localisés agricoles
 
@@ -479,6 +488,7 @@ e) localisation compatible avec la sauvegarde des intérêts prépondérants de 
 
 Section 6(38) Dérogations
 Art. 26(36) Dérogations en zone à bâtir
+
 1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département peut déroger aux dispositions des articles 18 et 19 quant à la
 nature des constructions. En zone industrielle et artisanale, des activités culturelles ou festives peuvent être autorisées à ces conditions.(58)
 Constructions en limite de zones
@@ -487,7 +497,6 @@ Constructions en limite de zones
 zone à bâtir 3 ou 4, le département (43) peut, après consultation de la commission d’urbanisme, faire bénéficier la construction prévue des normes applicables à cette dernière zone.
 3 Cette dérogation n’entraîne pas de modification des limites de zones.
 Art. 27(36) Dérogations hors des zones à bâtir
-
 Hors des zones à bâtir, en dérogation à l’article 20, une autorisation ne peut être délivrée pour une nouvelle construction ou installation ou pour tout changement d’affectation que :
 a) si l’emplacement de la construction prévue est imposé par sa destination, et,
 b) si elle ne lèse aucun intérêt prépondérant, notamment du point de vue de la protection de la nature et des sites et du maintien de la surface agricole utile pour l’entreprise
@@ -567,6 +576,7 @@ Dépôt
 Droit d’être entendu
 
 3 Lorsque le Conseil d’Etat ou la commune envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant
+
 part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens.
 Délai
 
@@ -578,7 +588,6 @@ d) sa décision de recourir, si les conditions légales sont réunies, à la pro
 1933.
 Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte au registre foncier, le délai
 de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.
-
 5 Dans le cas prévu à l’alinéa 4, lettre a, le préempteur avise la collectivité publique intéressée à titre subsidiaire en même temps que les intéressés. Celle-ci, dans un délai de 30 jours
 suivant cette notification, notifie à son tour aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
@@ -655,6 +664,7 @@ la poursuite pour dettes et la faillite, du 11 avril 1889. Le recouvrement est p
 2 Les dispositions de l'article 86A de la loi générale sur les contributions publiques, du 9 novembre 1887, sont, le cas échéant, applicables au recouvrement de la taxe.
 3 Le paiement de la taxe prévue au présent titre constitue, le cas échéant, une impense déductible au sens de l'article 82, alinéa 8, de la loi générale sur les contributions publiques, du
 9 novembre 1887, et son acquittement ne dispense pas l’aliénateur ou ses ayants cause de tous autres impôts prévus par cette loi.
+
 Art. 30O(51) Règlement
 Le Conseil d'Etat peut fixer par voie de règlement les modalités d'application des articles 30C à 30N.
 
@@ -679,7 +689,7 @@ département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la pré
 de la loi de procédure fiscale, du 4 octobre 2001. (64)
 Art. 35(24) Recours contre les plans d’affectation du sol
 1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
-présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).(28)
+présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).
 2 Le délai de recours est de 30 jours dès la publication de la décision dans la Feuille d’avis officielle pour les plans visés à l’article 13 ou dès la publication de l’arrêté de promulgation
 de la loi pour les plans visés à l’article 12.
 3 Les communes et les associations d’importance cantonale ou actives depuis plus de 3 ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à
@@ -910,6 +920,8 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 68. n.t. : 4
 69. n.t. : 20/3, 20/5
 70. n. : 19/8
+71. n. : (d. : 16/2-7 >> 16/3-8) 16/2;
+n.t. : 16/4, 16/5, 16/7
 
 03.04.2009
 
@@ -957,6 +969,7 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 15.10.2015
 18.03.2016
 22.04.2016
+23.09.2016
 
 01.01.2014
 15.05.2014
@@ -964,5 +977,6 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 19.12.2015
 17.05.2016
 18.06.2016
+19.11.2016
 
 Modifications et commentaire :
