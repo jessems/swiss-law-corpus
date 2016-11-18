@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2015-11-21"
-source: "https://www.lexfind.ch/tolv/172651/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/172652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -27,11 +27,9 @@ Art. 1 (16) Définition
 Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiques cantonales et communales affectées par l’autorité compétente à l’usage commun font partie du
 domaine public.
 
-Section 2(27) Plan directeur du réseau routier
-Art. 2 (27) Plan directeur du réseau routier
-1 Le Conseil d’Etat établit un plan directeur du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période quadriennale. Le
-plan directeur est revu au début de chaque législature.
-2 Le plan directeur ou ses modifications sont adressés, en vue de leur approbation, au Grand Conseil qui se prononce sous forme de résolution dans un délai de 3 mois. (40)
+Section 2(43) Plan d’actions du réseau routier
+Art. 2 (43) Plan d’actions du réseau routier
+Le Conseil d’Etat établit un plan d’actions du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période pluriannuelle.
 
 Section 2A (27) Hiérarchie du réseau routier
 Art. 3 (27) Principes
@@ -45,7 +43,8 @@ Art. 3A (27) Définition
 3 Le réseau routier de quartier a pour fonction de desservir les habitants et les activités.
 Art. 3B (27) Organisation
 1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire.
-2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic public et privé, professionnel et non professionnel. Leur aménagement est conçu en ce sens. (41)
+2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic motorisé public et privé. Leur aménagement est conçu dans ce sens. Pour le surplus, l’utilisation du réseau
+routier par les autres modes de transport est organisée selon les modalités prévues dans la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016.(43)
 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire.
 4 Les réseaux routiers primaire, secondaire et de quartier sont accessibles en tout temps aux entreprises effectuant des prestations de trafic professionnel au moyen de véhicules
 utilitaires clairement identifiés.(41)
@@ -90,8 +89,8 @@ Projets importants
 6 Tout projet important de création ou de modification de voies publiques est soumis à l’enquête publique, selon la procédure définie pour l’adoption des plans localisés de quartier, au
 sens des articles 1 et suivants de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et au préavis de la commission
 d’urbanisme. L’enquête publique n’a cependant pas lieu si le projet est compris à l’intérieur du périmètre d’un plan localisé de quartier ou d’un plan de site déjà adopté.(26)
-
 7 Le préavis de la commission d’urbanisme se fonde notamment sur une étude de la justification de la route projetée ainsi que de ses effets sur l’environnement, y compris sur
+
 l’affectation des bâtiments et installations avoisinants.(26)
 Procédures simplifiées
 
@@ -176,8 +175,8 @@ département.
 Art. 18(4) Dépenses
 1 Les dépenses résultant des travaux et de l’acquisition des terrains nécessaires sont à la charge de l’Etat.
 2 Les communes intéressées peuvent être tenues, par décision du Grand Conseil, de contribuer à la réalisation de nouvelles routes cantonales par la cession d’emprises de leur
-
 domaine public ou par la réalisation de jonctions avec des voies communales.(16)
+
 Art. 19 Entretien
 1 L’Etat pourvoit à l’entretien des voies publiques cantonales.
 2 L’entretien comprend la mise en état des chaussées et de leurs dépendances, l’entretien des ouvrages d’art et le nettoiement de la chaussée.
@@ -256,7 +255,6 @@ caractère d’un passage ouvert au public, à l’exception des passages servan
 Immatriculation
 
 2 Ces chemins doivent être immatriculés au registre foncier à la diligence des propriétaires.
-
 3 A défaut, la commune fait procéder d’office à l’immatriculation aux frais des intéressés.
 Améliorations foncières
 
@@ -342,8 +340,8 @@ gratuitement les terrains et moyennant accord entre la commune et les propriéta
 Section 6 Dispositions diverses
 Art. 50 Vente de chemin
 Sauf disposition légale contraire, aucun chemin privé ne peut être vendu ou aliéné séparément de la ou des propriétés qu’il dessert; réciproquement, aucune parcelle ne peut être
-
 vendue ou aliénée sans le chemin ou la partie de chemin qui en dépend ou sans être assuré d’un autre accès à la voie publique.
+
 Art. 51 Trottoirs et ouvrages d’écoulement
 En ce qui concerne les chemins existants, l’autorité communale est compétente pour ordonner l’établissement de trottoirs et d’ouvrages pour l’écoulement des eaux pluviales. Dans ce
 cas, les frais sont répartis conformément aux articles 42 et 43.
@@ -426,7 +424,6 @@ Art. 62 Modification ou suppression d’ouvrages
 1 Lorsque l’exécution de travaux publics ou d’autres motifs d’utilité publique rendent indispensable la suppression ou la modification d’ouvrages existant sur ou dans la voie publique,
 les frais qui en résultent sont entièrement à la charge des bénéficiaires de permissions ou de concessions.(16)
 2 En ce qui concerne les installations des concessionnaires des services publics, l’autorité qui modifie une voie publique peut prendre à sa charge tout ou partie des frais qui en résultent
-
 si le déplacement a lieu moins de 10 ans après l’établissement des ouvrages existants.
 
 Section 2 Protection des voies publiques
@@ -506,9 +503,9 @@ L’autorité compétente notifie aux intéressés, par lettre recommandée, les
 Art. 81 Surveillance et accès
 1 Les propriétaires, les titulaires de servitudes ou leurs mandataires, les entrepreneurs et les bénéficiaires de permissions ou de concessions doivent se conformer aux décisions et
 ordonnances de l’autorité compétente. (16)
-
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements; ils doivent répondre sans délai à toute demande de
 renseignement.
+
 Art. 82 Travaux d’office
 1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d’office.
 2 Toutefois, en cas de dommage imminent, l’autorité compétente peut prendre immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
@@ -583,10 +580,10 @@ aux frais desquels les propriétaires sont obligés de participer.
 Art. 98 Dispositions légales réservées
 Aucune autorisation donnée en vertu de la présente loi ne peut être invoquée contre l’application de lois et règlements fédéraux, cantonaux et communaux ou contre les droits des tiers.
 Art. 99 Clause abrogatoire
-
 Sont abrogés :
 a) la loi générale, du 15 juin 1895, sur les routes, la voirie et les cours d’eau (et son annexe);
 b) les articles 30 et 32 de la loi, du 9 mars 1929, sur l’extension des voies de communication et l’aménagement des quartiers ou localités;
+
 c) la loi du 26 octobre 1954 concernant la classification des routes communales principales;
 d) les annexes à la loi sur les routes. (7)
 
@@ -688,6 +685,7 @@ Entrée en vigueur
 14.11.2014
 05.12.2014
 24.09.2015
+23.09.2016
 
 01.01.2009
 18.05.2010
@@ -701,6 +699,7 @@ Entrée en vigueur
 17.01.2015
 07.02.2015
 21.11.2015
+19.11.2016
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -754,3 +753,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 40. n.t. : 2/2
 41. n. : 3B/4; n.t. : 3/1, 3B/2
 42. n.t. : 14/4
+43. n.t. : section 2 du chap. I, 2, 3B/2
