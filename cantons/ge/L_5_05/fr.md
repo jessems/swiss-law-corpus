@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2015-11-15"
-source: "https://www.lexfind.ch/tolv/171261/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/171262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -1266,9 +1266,10 @@ présentent des inconvénients particuliers pour le voisinage et celles destiné
 Art. 108A(1) Edification et exploitation de garages collectifs
 
 1 L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle réalisation est
-conforme aux exigences du plan directeur des transports, et s’il n’en résulte pas d’inconvénients graves pour
-l’environnement, le voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports
-publics.
+
+conforme aux exigences de la stratégie multimodale à long terme, prévue dans la loi sur la mobilité, du 23 septembre 2016,
+et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le voisinage ou la circulation. Elles doivent en outre ne
+pas nuire au bon fonctionnement des transports publics.(64)
 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond aux
 
 exigences précitées.
@@ -1345,11 +1346,11 @@ Art. 114A(44)Isolation périphérique de constructions existantes
 1 En cas d'isolation périphérique de constructions existantes, celle-ci n'est pas prise en compte dans le calcul des rapports de
 surface.
 2 L'alinéa 1 n'est pas applicable si les constructions bénéficient de rapports de surface augmentés en raison de la
-
 reconnaissance de la haute performance énergétique selon l'article 59, alinéas 1 et 4.
-3 En cas d'isolation périphérique des constructions existantes, l'épaisseur de cette isolation n'est pas prise en compte, ni
 
+3 En cas d'isolation périphérique des constructions existantes, l'épaisseur de cette isolation n'est pas prise en compte, ni
 dans le calcul du gabarit, ni dans celui des distances aux limites de propriété ou entre constructions.
+
 Art. 115 Installations de chauffage
 1 Les installations de chauffage doivent être dimensionnées conformément à la nature et à la destination de la construction
 et munies d’une régulation adéquate, permettant notamment une adaptation automatique de la température du fluide à la
@@ -1421,11 +1422,11 @@ Art. 126 Locaux d’habitation
 d’une surface de 1 m2 au moins.
 3 Il est interdit de louer, de sous-louer ou d’utiliser pour l’habitation des alcôves qui sont séparées des locaux dont elles
 dépendent par une porte ou par tout autre dispositif.
-
 Art. 127 Logements en sous-sol
-1 Il est interdit d’utiliser, pour l’habitation, des locaux dont le plancher est situé au-dessous du niveau général du sol adjacent.
 
+1 Il est interdit d’utiliser, pour l’habitation, des locaux dont le plancher est situé au-dessous du niveau général du sol adjacent.
 2 Ces logements doivent être supprimés sur demande du département.
+
 Art. 128 Stockage des résidus
 1 Tout immeuble destiné à l’habitation ou au travail doit être pourvu de locaux réservés à la remise de conteneurs. Ces
 
@@ -1501,10 +1502,11 @@ conforme à la réalité.(43)
 
 collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir
 en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des
-amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime
 
+amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime
 abord quelles sont les personnes responsables.(43)
 5 La poursuite et la sanction administrative se prescrivent par 7 ans.(43)
+
 Art. 138 Procès-verbaux
 1 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes ou délits.
 
@@ -1584,15 +1586,15 @@ des associations
 3 Les associations d’importance cantonale ou actives depuis plus de 3 ans qui, aux termes de leurs statuts, se vouent par
 
 pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection
-des monuments, de la nature ou des sites ont qualité pour recourir.(26)
 
+des monuments, de la nature ou des sites ont qualité pour recourir.(26)
 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui affecte un
 nombre important de personnes handicapées appartient, en outre, aux associations d'importance nationale d'aide aux
 personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le Conseil fédéral en annexe de
 l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 19 novembre 2003.(49)
 Composition du Tribunal administratif de première instance(48)
-
 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions,
+
 transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première
 instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(49)
 
@@ -1665,6 +1667,7 @@ entrée en vigueur.
 Modifications du 24 janvier 2014
 
 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24
+
 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57)
 
 Intitulé
@@ -2085,3 +2088,9 @@ n.t. : 3A/2, 4/1
 15.11.2015
 
 15.11.2015
+
+64. n.t. : 108A/1
+
+23.09.2016
+
+19.11.2016
