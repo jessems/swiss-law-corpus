@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 50"
 title: "Loi sur le réseau des transports publics"
 lang: "fr"
-version: "2015-05-09"
-source: "https://www.lexfind.ch/tolv/175793/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/175794/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31452"
 format: "pdf"
 ---
@@ -25,14 +25,18 @@ Art. 1 Principe
 1 L’ensemble des modes de transports collectifs et semi-collectifs est organisé de manière à offrir un réseau complet au service des déplacements des
 
 personnes à l’intérieur du canton et avec les régions voisines.
-2 Les modes de transports cités à l’alinéa 1 et les modes de déplacement individuels sont conçus et organisés dans une perspective complémentaire.(1)
+2 Les modes de transports cités à l’alinéa 1 et les modes de déplacement individuels sont conçus et organisés dans une perspective complémentaire. Pour le
 
-3 D’entente avec les entreprises exploitant des lignes de transports publics, le Conseil d’Etat établit un plan directeur du réseau qui détermine son évolution
-pour une période pluriannuelle. Le plan directeur du réseau ou ses modifications sont adressés, en vue de leur approbation, au Grand Conseil qui se prononce
-sous forme de résolution dans un délai de 3 mois.(11)
+surplus, la loi sur la mobilité, du 23 septembre 2016, est applicable.(13)
+3 D’entente avec les entreprises exploitant des lignes de transports publics, le Conseil d’Etat établit un plan d’actions du réseau des transports collectifs qui
+
+détermine son évolution pour une période pluriannuelle.(13)
+4 La réalisation d’un service public de taxis efficace est assurée de manière complémentaire à celui offert par les transports publics. Le plan d’action du réseau
+des transports collectifs intègre cette complémentarité et définit les lignes directrices relatives à la coordination de ce service public avec l’offre de transports
+publics.(13)
 Art. 2 Offre de base
-Par étapes d’ici à 2005, le plan directeur du réseau des transports publics conduit à la réalisation d’une offre de transports publics répondant au moins aux
-objectifs suivants dans tout le canton :(1)
+Par étapes, le plan d’actions du réseau des transports collectifs conduit à la réalisation d’une offre de transports publics répondant au moins aux objectifs
+suivants dans tout le canton :(13)
 
 a) la vitesse commerciale d’un bout à l’autre de la ligne est supérieure à 18 km/h pour les lignes importantes du réseau qui empruntent le réseau routier,
 elle est supérieure à 30 km/h pour les lignes en site propre intégral;
@@ -104,11 +108,11 @@ Les lignes de transports publics sur pneus sont adaptées et améliorées; les l
 possible, en site réservé; les lignes secondaires et suburbaines sont conçues de façon à faciliter l’accès aux gares ferroviaires et aux nœuds du
 réseau urbain principal.
 Deux nouvelles lignes de trolleybus sont en particulier réalisées dans un premier temps : la première entre Rive et les Communaux d’Ambilly, et la
+
 seconde entre Onex et Cressy.Concernant la ligne entre Rive et les Communaux d’Ambilly, elle sera réalisée sans réduire la capacité routière des
 chaussées destinées aux véhicules privés et professionnels dans l’attente d’une traversée lacustre.
 Des aménagements routiers importants pour favoriser le déploiement de l’offre du réseau bus et trolleybus sont entrepris dans un second temps à
 partir de 2016 : moyenne ceinture, interface Aéroport, Avenue Louis-Casaï, Cherpines – Bernex, Cressy – Bernex, axe PAV – Grands Esserts –
-
 Veyrier, Champel-Hôpital – Grands Esserts, Jonction – stade de la Praille, Genève – Vernier, Rive – Cornavin, MICA – Gare d’Annemasse et EauxVives – Pallanterie.(10)
 
 d) Transports semi-collectifs
@@ -125,10 +129,8 @@ de l’enquête publique, chacun peut prendre connaissance du dossier à la mair
 observations.(10)
 
 4 Les projets de modification du schéma directeur du réseau sur rail sont également soumis pour avis au Conseil municipal des communes concernées. Le
-
 Conseil municipal se prononce sous forme de résolution dans un délai de 45 jours à compter de la communication du projet à la commune. Son silence vaut
 approbation sans réserve.(10)
-
 5 Les modalités d’exploitation des lignes sont définies d’entente entre l’autorité compétenteet les opérateurs de transport concernés.
 
 Art. 5(1) Réalisation
@@ -138,7 +140,6 @@ l’article 4.(3)
 
 2 L’élaboration, la réalisation et l’exploitation des infrastructures nouvelles peuvent être confiées, en tout ou en partie, à une entreprise ou une association
 d’entreprises; dans ce cas, le Conseil d’Etat conclut le contrat et le soumet à l’approbation du Grand Conseil sous forme de projet de loi.
-
 Art. 5A(12) Gare CFF de Cornavin
 Dans le respect des compétences fédérales en la matière, l’Etat prend toutes les mesures relevant de sa compétence pour favoriser l’agrandissement de la
 gare de Cornavin dans une variante souterraine.
@@ -147,6 +148,7 @@ Art. 6(1) Suivi
 Concertation
 
 1 Le Conseil d’Etat veille à l’information et à la consultation régulière sur la réalisation des infrastructures prévues à l’article 4 du Grand Conseil, des
+
 communes, des populations particulièrement concernées et des associations intéressées.
 Contrôle parlementaire
 
@@ -165,12 +167,13 @@ récapitulatif financier de l’ensemble des projets d’infrastructures de tran
 des travaux adjugés, ainsi que les montants prévus pour la ligne projetée.(8)
 Art. 7(1) Concession
 1 Les lignes du réseau sur rail à écartement métrique à créer font l’objet d’une demande de concession auprès de l’autorité fédérale, conformément à
-
 l’article 5 de la loi fédérale sur les chemins de fer, du 20 décembre 1957.(3)
+
 2 Dans le cadre des demandes de concession, le dossier présenté à l’autorité fédérale est soumis à une enquête publique de 30 jours annoncée par voie de
 publication dans la Feuille d’avis officielle et d’affichage dans les communes concernées. Pendant la durée de l’enquête publique, chacun peut prendre
 connaissance du dossier à la mairie ou auprès du département compétent et adresser à ce dernier ses observations.
 3 Le dossier est également soumis pour avis au Conseil municipal des communes concernées. Le Conseil municipal se prononce sous forme de résolution
+
 dans un délai de 45 jours à compter de la communication des plans à la commune. Son silence vaut approbation sans réserve.
 
 Art. 8(1) Plans de construction
@@ -189,9 +192,9 @@ d’autorisation instituées par la loi sur les routes, du 28 avril 1967, et la 
 Chapitre III(1) Financement
 Art. 9(1) Ressources
 1 Le financement des infrastructures nouvelles du réseau sur rail à écartement métrique et des projets de trolleybus prévus à l’article 4 est assuré par :(10)
-
 a) de 2009 à 2013, un investissement moyen annuel net (contributions et subventions déduites) à hauteur de 80 millions de francs; le montant annuel
 inscrit au budget d’investissement ne peut pas dépasser 100 millions de francs;(8)
+
 b) de 2014 à 2030, un investissement moyen annuel net (contributions et subventions déduites) à hauteur de 23 625 000 F; le montant annuel net
 inscrit au budget d’investissement ne peut pas dépasser 70 000 000 F. Les projets listés dans le tableau des investissements prévisionnels annexé à la
 présente loi et leurs montants bruts correspondant de 2014 à 2030 sont :
@@ -318,6 +321,12 @@ n.t. : 4/1 phr. 1, 4/1a, 4/1b 3°, 4/1b 4°, 4/1c, 4/2, 4/3, 4/4, 9/1 phr. 1, 9/
 13.03.2015
 
 09.05.2015
+
+13. n. : 1/4; n.t. : 1/2, 1/3, 2 phr. 1
+
+23.09.2016
+
+19.11.2016
 
 H 1 50
 
