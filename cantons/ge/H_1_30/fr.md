@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/174638/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/174639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31348"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ Art. 1 But
 conformes, notamment aux exigences de la sécurité publique, de la moralité publique, du respect de l’environnement et de la loyauté dans les transactions commerciales ainsi qu’aux
 règles relatives à l’utilisation du domaine public.
 2 Il est tenu compte de la fonction complémentaire des taxis et des limousines, par rapport aux transports individuels et collectifs, et de leur rôle en matière de tourisme.
-3 Le Conseil d’Etat veille à ce que par leur organisation et leur exploitation, les services de taxis et de limousines répondent aux objectifs du plan directeur des transports et aux besoins
-de la population et des personnes de passage.
+3 Le Conseil d’Etat veille à ce que par leur organisation et leur exploitation, les services de taxis et de limousines répondent aux objectifs de la stratégie multimodale à long terme,
+prévue dans la loi sur la mobilité, du 23 septembre 2016, et aux besoins de la population et des personnes de passage.(10)
 Art. 2 Champ d'application
 1 Est soumis à la loi le transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève.
 2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l’activité est soumise à l’autorisation préalable du département de la
@@ -710,6 +710,7 @@ Entrée en vigueur
 04.03.2013
 04.10.2013
 15.02.2014
+23.09.2016
 
 30.05.2006
 27.01.2007
@@ -719,6 +720,7 @@ Entrée en vigueur
 04.03.2013
 30.11.2013
 15.02.2014
+19.11.2016
 
 Modifications :
 1. n.t. : 23/6, 46/2 phr. 2, 47/5;
@@ -731,3 +733,4 @@ a. : 22/8 (Arrêt TF 2P.83/2006)
 7. n.t. : rectification selon 7C/1, B 2 05 (48/1)
 8. n. : 4/1e
 9. n.t. : rectification selon 7C/1, B 2 05 (2/2, 48/1)
+10. n.t. : 1/3
