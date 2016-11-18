@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2015-07-11"
-source: "https://www.lexfind.ch/tolv/118687/de"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/118690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -79,8 +79,8 @@ Naherholungsgebiet
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis 2. Juli 2015
-Bereits vom Bundesrat genehmigt: Kantonsratsbeschlüsse bis 26. Juni 2014
+Kantonsratsbeschlüsse bis 10. November 2016
+Bereits vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis 2. Juli 2015
 
 C
 
@@ -387,10 +387,6 @@ E 15
 
 Hochspannungsleitung
 
-E 15
-
-Gasleitung
-
 P
 
 P
@@ -460,8 +456,6 @@ Teilkarte V9: Radstreckennetz
 
 24
 
-R
-
 E
 
 1 220 000
@@ -476,6 +470,8 @@ V
 
 O
 
+R
+
 25
 Massstab 1:150'000
 
@@ -488,8 +484,8 @@ Daten der Nachbarkantone (Stand 2013): © Kantone Aargau, Luzern, Schwyz, Züric
 Die dargestellten Inhalte der Nachbarkantone dienen zur Information und entsprechen sinngemäss etwa den Bezeichnungen
 in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen Richtplänen der Nachbarkantone zu
 entnehmen. Verschiedene Aussagen werden in regionalen Richtplänen behandelt, diese sind nicht überall dargestellt. Alle Angaben ohne Gewähr.
-Kartendaten: PK25, PK100; Reproduziert mit Bewilligung von swisstopo (BA100134).
-Nachführungsstand der Landeskarte 1:25'000:
+Kartendaten: Swiss Map Raster 25, Swiss Map Raster 100; reproduziert mit Bewilligung von swisstopo (BA100134).
+Nachführungsstand der Landeskarten 1:25'000:
 
 U
 
@@ -515,9 +511,9 @@ U
 
 Nachführung:
 
-1110: 2007 1111: 2007 1112: 2007
-1130: 2007 1131: 2007 1132: 2007
-1150: 2007 1151: 2007 1152: 2007
+1110: 2013 1111: 2013 1112: 2013
+1130: 2013 1131: 2013 1132: 2013
+1150: 2013 1151: 2013 1152: 2013
 
 1 215 000
 
@@ -531,7 +527,7 @@ V
 
 500
 
-© Amt für Raumplanung | 06.07.2015 | wa
+© Amt für Raumplanung |15.11.2016 | wa
 
 680000
 
@@ -588,10 +584,10 @@ Verkehr
 - Hirzeltunnel
 - Kiesabbau
 
+2000
+
 Ver- und Entsorgung
 
 1 230 000
-
-2000
 
 3000m
