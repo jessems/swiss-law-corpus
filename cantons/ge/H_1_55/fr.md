@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/171905/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/171906/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31083"
 format: "pdf"
 ---
@@ -38,11 +38,12 @@ charges.(2)
 6 Les activités de sous-traitance prévues à l’alinéa 5 ne peuvent être attribuées qu’à des entreprises garantissant aux travailleurs au moins les conditions de travail et de salaire
 prescrites dans les lois fédérales, des ordonnances du Conseil fédéral, des conventions collectives de travail déclarées de force obligatoire ou des contrats-types de travail. Les
 conditions minimales de travail et de salaire doivent être respectées durant toute la durée d’exécution des activités de sous-traitance d’exploitation des lignes de transports publics.(6)
-7 Les TPG concluent avec l’Etat un contrat de prestations pour une durée pluriannuelle coïncidant en principe avec le plan directeur prévu par l’article 1, alinéa 3, de la loi sur le réseau
-des transports publics, du 17 mars 1988. Ce contrat doit conférer aux TPG une autonomie de gestion accrue et assurer des prestations de qualité au meilleur prix. Le contrat contient
-notamment les prestations de transport, le plan financier pluriannuel et le calcul de la contribution annuelle de l’Etat. (6)
-8 Dans les limites de la législation fédérale et cantonale, dans le cadre de l’aménagement du canton et selon le plan directeur des transports, les TPG sont mis au bénéfice, lorsque
-l’intérêt général le commande, de la priorité sur les autres modes de transport. Cette priorité tient compte de la complémentarité des modes de transports publics et privés.(6)
+7 Les TPG concluent avec l’Etat un contrat de prestations pour une durée pluriannuelle coïncidant en principe avec le plan d’actions du réseau des transports collectifs prévu par l’article
+1, alinéa 3, de la loi sur le réseau des transports publics, du 17 mars 1988. Ce contrat doit conférer aux TPG une autonomie de gestion accrue et assurer des prestations de qualité au
+meilleur prix. Le contrat contient notamment les prestations de transport, le plan financier pluriannuel et le calcul de la contribution annuelle de l’Etat.(17)
+8 Dans les limites de la législation fédérale et cantonale, dans le cadre de l’aménagement du canton et selon la loi sur la mobilité, du 23 septembre 2016, les TPG sont mis au
+bénéfice, lorsque l’intérêt général le commande, de la priorité sur les autres modes de transport. Cette priorité tient compte de la complémentarité des modes de transports publics et
+privés.(17)
 9 La législation fédérale en matière de transport de voyageurs demeure réservée. (6)
 Art. 2 Personnalité
 1 Les TPG sont dotés de la personnalité juridique et sont autonomes dans les limites fixées par la présente loi.
@@ -484,6 +485,7 @@ Entrée en vigueur
 09.10.2014
 10.10.2014
 23.01.2015
+23.09.2016
 
 01.01.2006
 05.07.2007
@@ -495,6 +497,7 @@ Entrée en vigueur
 06.12.2014
 14.12.2014
 21.03.2015
+19.11.2016
 
 Modifications :
 1. n. : 7A
@@ -518,3 +521,4 @@ a. : 30, 37/f-g
 14. n.t. : 11/3
 15. n. : 36/5, n.t. : 36/3, 42
 16. n.t. : 1/1
+17. n.t. : 1/7, 1/8
