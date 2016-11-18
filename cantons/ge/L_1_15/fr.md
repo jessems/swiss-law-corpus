@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 15"
 title: "Loi d'application de la loi fédérale sur les routes nationales"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175978/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/175979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31468"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ Le réseau des routes nationales est délimité par l'arrêté fédéral sur le 
 Chapitre II Construction des routes nationales
 Art. 3 Autorité compétente
 1 Le département chargé des constructions (1) (ci-après : département) est compétent pour l'application de la présente loi.
-2 Il collabore notamment avec les services fédéraux pour l'élaboration du plan directeur, des projets généraux et des projets définitifs, en s'appuyant sur le plan directeur du réseau
-routier prévu par l'article 2 de la loi sur les routes, du 28 avril 1967.
+2 Il collabore notamment avec les services fédéraux pour l’élaboration du plan directeur, des projets généraux et des projets définitifs, en s’appuyant sur le plan d’actions du réseau
+routier prévu par l’article 2 de la loi sur les routes, du 28 avril 1967.(2)
 3 En outre, le département statue, après avoir entendu l'office fédéral, sur les demandes d'autorisation de construire à l'intérieur des zones réservées et des alignements.
 Art. 4 Projets généraux
 1 Les routes nationales doivent figurer dans les projets généraux.
@@ -94,8 +94,11 @@ Entrée en vigueur
 08.04.2008
 
 03.09.2012
+23.09.2016
 
 03.09.2012
+19.11.2016
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+2. n.t. : 3/2
