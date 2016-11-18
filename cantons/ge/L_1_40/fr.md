@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2015-12-23"
-source: "https://www.lexfind.ch/tolv/173521/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/173523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -129,56 +129,65 @@ Enquête publique
 1 Le projet de plan localisé de quartier est soumis à une enquête publique d’au moins 30 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la
 commune. Des avis personnels sont envoyés sous pli recommandé aux propriétaires des terrains compris dans le périmètre lorsque le nombre des communications individuelles
 n’excède pas 50.
+2 L’avis aux propriétaires domiciliés dans le canton est envoyé valablement :
+a) pour les personnes physiques, à l’adresse indiquée par le bureau de l’habitant;
+b) pour les sociétés et personnes morales, à l’adresse du siège social;
+c) pour les propriétaires collectifs, à l’adresse de l’un d’entre eux ou de leur représentant, ou encore du régisseur.
+Les propriétaires domiciliés à l’étranger, ceux dont l’adresse est inconnue, ainsi que les destinataires non atteints par l’avis sont réputés valablement prévenus par la publication faite
+dans la Feuille d’avis officielle. L’avis aux propriétaires n’indique que le numéro de la parcelle du fonds principal. Le numéro d’une parcelle ayant le caractère de dépendance de ce
+fonds n’est pas mentionné (dessertes, chemins privés).(48)
 Observations
 
-2 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département et adresser à ce dernier ses observations.
+3 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département et adresser à ce dernier ses observations. (48)
 Préavis communal
 
-3 Simultanément à l’ouverture de l’enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. A l’issue de
-l’enquête, le département transmet à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des
-observations. Son silence vaut approbation sans réserve.
-4 L'enquête publique visée à l'alinéa 1 est toutefois facultative en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan localisé de quartier est compris dans
-celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à
-l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut
-approbation sans réserve.(30)
+4 Simultanément à l’ouverture de l’enquête publique, le département de l’aménagement, du logement et de l’énergie transmet à la commune le projet de plan pour qu’il soit porté à
+l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département de l’aménagement, du logement et de l’énergie transmet en principe dans un délai de 60 jours, à la
+commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence vaut
+approbation sans réserve.(48)
+5 L'enquête publique et l’avis aux propriétaires visés aux alinéas 1 et 2 sont toutefois facultatifs en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan
+localisé de quartier est compris dans celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département de l’aménagement, du
+logement et de l’énergie transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis
+dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut approbation sans réserve.(48)
 Projet de décision
 
-5 Au terme de la procédure fixée aux alinéas 1 à 4, le département examine si des modifications doivent être apportées au projet de plan localisé de quartier pour tenir compte des
-observations recueillies et du préavis communal.(30)
+6 Au terme de la procédure fixée aux alinéas 1 à 5, le département de l’aménagement, du logement et de l’énergie examine, en principe dans un délai de 90 jours, si des modifications
+doivent être apportées au projet de plan localisé de quartier pour tenir compte des observations recueillies et du préavis communal.(48)
 Modification d'un projet de plan localisé de quartier en cours de procédure
 
-6 Seules les modifications essentielles du projet de plan localisé de quartier, soit celles qui ont pour conséquence un changement fondamental de ses caractéristiques, nécessitent
-l'engagement d'une nouvelle procédure.(30)
+7 Seules les modifications essentielles du projet de plan localisé de quartier, soit celles qui ont pour conséquence un changement fondamental de ses caractéristiques, nécessitent
+l'engagement d'une nouvelle procédure.(48)
 Publication
 
-7 A l’issue du délai référendaire, le projet de plan localisé de quartier fait l’objet d’une publication dans la Feuille d’avis officielle et d’affichage dans la commune. (30)
+8 A l’issue du délai référendaire, le projet de plan localisé de quartier fait l’objet d’une publication dans la Feuille d’avis officielle et d’affichage dans la commune. (48)
 Opposition
 
-8 Pendant un délai de 30 jours à compter de la première publication, toute personne, organisation ou autorité qui dispose de la qualité pour recourir contre le plan localisé de quartier
-peut déclarer son opposition, par acte écrit et motivé, au Conseil d’Etat. (30)
+9 Pendant un délai de 30 jours à compter de la première publication, toute personne, organisation ou autorité qui dispose de la qualité pour recourir contre le plan localisé de quartier
+peut déclarer son opposition, par acte écrit et motivé, au Conseil d’Etat. (48)
 Décision sur opposition et adoption du plan
 
-9 Le Conseil d’Etat statue sur les oppositions en principe dans un délai de 60 jours après la fin de la procédure d’opposition, le cas échéant modifie le projet et adopte ensuite le plan
+10 Le Conseil d’Etat statue sur les oppositions en principe dans un délai de 60 jours après la fin de la procédure d’opposition, le cas échéant modifie le projet et adopte ensuite le plan
 localisé de quartier. S’il a apporté des modifications à celui-ci, le Conseil d’Etat examine préalablement s’il y a lieu de rouvrir tout ou partie de la procédure prévue au présent article.
 L’alinéa 6 est applicable en cas de modifications essentielles. Le délai prévu par la présente disposition est suspendu en cas d'application de l'alinéa 10, d’ouverture d’une nouvelle
 procédure d’opposition ou de procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 12, dernière phrase.
-L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.(30)
-10 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
-celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 9. (30)
+L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.(48)
+11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
+celle-ci en principe dans un délai de 4 mois à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il
+est ensuite procédé conformément à l’alinéa 10.(48)
 Recours
 
-11 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (30)
+12 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (48)
 Concours avec une modification du régime des zones
 
-12 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
+13 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987, le département peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant sur un périmètre situé à l’intérieur de la nouvelle zone
 à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette hypothèse, le Conseil d’Etat ne peut toutefois pas approuver
-le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(30)
+le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(48)
 Modification
 
-13 Le plan fait l’objet d’un réexamen périodique. Sa modification ou son abrogation est soumise à la même procédure. (30)
-14 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du
-territoire, du 4 juin 1987, est toutefois réservé.(31)
+14 Le plan fait l’objet d’un réexamen périodique. Sa modification ou son abrogation est soumise à la même procédure. (48)
+15 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du
+territoire, du 4 juin 1987, est toutefois réservé.(48)
 Art. 6 (28)
 Art. 7 (18) Déclaration d’utilité publique
 Afin d’éviter les effets de servitudes de restriction à bâtir, le Grand Conseil peut déclarer d’utilité publique la réalisation d’un plan localisé de quartier pour autant qu’au moins 60% des
@@ -195,6 +204,7 @@ Art. 10(23)
 1 Le plan localisé de quartier, en vertu duquel la réalisation des voies de communication et des équipements publics est déclarée d’utilité publique conformément à l’article 9, est
 annexé à la loi de déclaration d’utilité publique; ce plan est qualifié de plan d’extension.
 2 Lorsqu’un plan localisé de quartier qui a qualité de plan d’extension est modifié, le Conseil d’Etat adopte le nouveau plan selon la procédure prévue à l’article 5.
+
 3 Toutefois lorsque le plan comporte la création ou la suppression de voies de communication ou d’équipements publics, le Conseil d’Etat subordonne son entrée en vigueur à
 l’adoption, par le Grand Conseil, des modifications dudit plan d’extension. A cet effet il propose au Grand Conseil, dans un délai de 6 mois, d’abroger tout ou partie, ou d’adopter le plan
 d’extension en suivant la procédure prévue à l’article 16, alinéas 4 in fine, 5 et 6, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
@@ -202,7 +212,6 @@ Art. 11
 En cas d’expropriation, il ne peut être opposé à l’Etat aucun bail de plus de 5 ans portant sur tout ou partie d’immeuble grevé de l’interdiction de bâtir et postérieur à l’adoption par le
 Grand Conseil d’un plan d’extension.
 Art. 12
-
 1 A partir de l’approbation par le Grand Conseil d’un plan d’extension, il ne peut être construit ou reconstruit aucun bâtiment qui nuirait d’une manière quelconque à l’exécution du plan.
 2 Il ne peut être fait aux bâtiments existants sur l’emplacement des voies projetées que des réparations d’entretien proprement dit. Il ne peut être fait exception à cette règle que dans
 les cas d’incendie. Sur la demande des intéressés, le département(33) peut les autoriser à construire sur l’emplacement des voies projetées, mais sans qu’il en résulte, en cas
@@ -276,6 +285,7 @@ Art. 19
 1 Lorsque l’Etat ou les communes décident l’exécution de partie des travaux prévus par les plans localisés de quartier ou d’extension, les propriétaires qui bénéficient de ces travaux
 sont appelés à contribuer à leur exécution.(15)
 2 La contribution du propriétaire de chaque immeuble intéressé est égale à la moitié de la plus-value directe que lui donne l’exécution du travail en prenant comme base la valeur de
+
 l’immeuble à l’époque où cette exécution est entreprise. Elle est fixée, à dire d’expert, dès l’achèvement de la voie ou, si le sectionnement est décidé, de la section de voie exécutée.
 3 Si l’ensemble des contributions dépasse le coût total du travail, il est fait une réduction proportionnelle sur chacune d’elles. Le coût du travail comprend les sommes à verser pour
 l’acquisition de gré à gré ou pour l’expropriation des immeubles et toutes les autres dépenses incombant à l’Etat ou aux communes du fait de la création ou de l’élargissement des voies
@@ -283,7 +293,6 @@ projetées.
 Art. 20
 1 Avant de commencer les travaux, l’administration compétente détermine les limites de la zone qui bénéficie de l’opération projetée. Elle dépose le plan de cette zone, ainsi que le
 tableau de contribution de plus-value dans les mairies des communes respectives pendant 30 jours au moins.
-
 2 Elle avise en même temps les propriétaires intéressés du dépôt du plan et du tableau des contributions.
 3 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. (16)
 4 Ils peuvent les exercer pendant les 30 jours qui s’écoulent après le terme du dépôt des plans.
@@ -356,12 +365,12 @@ Art. 39(15)
 Les plans adoptés par le Grand Conseil en application de la loi du 17 mars 1900 demeurent en vigueur sans autre formalité et sans devoir recourir à l’enquête et à la notification
 prévues à l’article 5. Ils sont transformés toutefois en plans localisés de quartier au sens de la présente loi dès la mise en vigueur de celle-ci, sans que la mise à l’enquête, la
 publication et l’avis aux intéressés soient nécessaires.
+
 Art. 40(4)
 Art. 41
 Sont abrogées toutes les dispositions de lois antérieures qui sont en contradiction avec la présente loi, notamment la loi sur le plan d’extension des voies de communication, du 17
 mars 1900, et les articles 2 et 3 de la loi du 28 mai 1919 créant un bureau du plan d’extension.
 Art. 42(4)
-
 La présente loi entre en vigueur le 1 er mars 1929.
 
 RSG
@@ -485,10 +494,12 @@ Entrée en vigueur
 23.01.2015
 15.05.2015
 23.12.2015
+23.09.2016
 
 21.03.2015
 15.05.2015
 23.12.2015
+19.11.2016
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -547,3 +558,5 @@ a. : 35/1
 45. n.t. : 4/1
 46. n.t. : rectification selon 7C/1, B 2 05 (35/2)
 47. n.t. : rectification selon 7C/1, B 2 05 (3/6)
+48. n. : (d. : 5/2-14 >> 5/3-15) 5/2;
+n.t. : 5/4, 5/5, 5/6, 5/11
