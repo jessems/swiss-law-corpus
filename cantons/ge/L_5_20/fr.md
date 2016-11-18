@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2015-07-25"
-source: "https://www.lexfind.ch/tolv/177025/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/177027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -261,7 +261,7 @@ Crédit d’investissement
 en œuvre de ce bonus conjoncturel. Ce crédit est réparti en tranches annuelles inscrites au budget d’investissement dès 2004 sous la rubrique 52.01.00.568.01. (8)
 Loi sur la gestion administrative et financière de l’Etat
 
-8 La présente section est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013 (18).(1)
+8 La présente section est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013 (18).
 Art. 18 Utilisation
 Les crédits sont utilisés sous forme de subventions aux propriétaires d’immeubles d’habitation.
 Art. 19 Commission d’attribution
@@ -392,7 +392,8 @@ d’acheter leur appartement ou de partir.(5)
 Motifs d’autorisation
 
 4 Le département autorise l’aliénation d’un appartement si celui-ci :
-a) a été dès sa construction soumis au régime de la propriété par étages ou à une forme de propriété analogue;
+a) a été dès sa construction soumis au régime de la propriété par étages ou à une forme de propriété analogue, sous réserve du régime applicable à l’aliénation d’appartements
+destinés à la vente régi par l’article 8A de la loi générale sur les zones de développement, du 29 juin 1957;(21)
 b) était, le 30 mars 1985, soumis au régime de la propriété par étages ou à une forme de propriété analogue et qu’il avait déjà été cédé de manière individualisée;
 c) n’a jamais été loué;
 d) a fait une fois au moins l’objet d’une autorisation d’aliéner en vertu de la présente loi.
@@ -537,6 +538,7 @@ faveur des locataires et de l’emploi)
 15.05.2014
 01.09.2014
 19.09.2014
+22.09.2016
 
 01.01.2011
 01.01.2011
@@ -545,6 +547,7 @@ faveur des locataires et de l’emploi)
 15.05.2014
 01.09.2014
 25.07.2015
+19.11.2016
 
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
@@ -571,3 +574,4 @@ a. : 9/5b, 9/5c
 18. n.t. : rectification selon 7C/1, B 2 05 (4, 17/8, 29)
 19. n.t. : rectification selon 7C/1, B 2 05 (31/1, 35/1, 42/5)
 20. n.t. : 3/4, 7
+21. n.t. : 39/4a
