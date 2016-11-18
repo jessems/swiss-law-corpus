@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 08.05"
 title: "Statuts du Fonds intercommunal"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/179543/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/179544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31831"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ Art. 1 But
 Le Fonds intercommunal a pour but de participer, par l’octroi de subventions annuelles ou pluriannuelles aux communes ou entités intercommunales, au financement :
 a) des investissements et dépenses de fonctionnement relatifs à des prestations de caractère intercommunal ou assumées par une seule commune mais bénéficiant également
 aux habitants d’autres communes;
-b) des prestations incombant à l’ensemble des communes.
+b) des prestations incombant à l’ensemble des communes;
+c) des dépenses d’investissement des communes fusionnées pour une durée de 5 ans à partir de l’entrée en vigueur de la fusion. (2)
 Art. 2 Siège
 Le Fonds intercommunal a son siège auprès de l’Association des communes genevoises.
 Art. 3 Durée
@@ -91,8 +92,8 @@ Art. 16 Compétences
 Conseil
 
 Le conseil est le pouvoir supérieur du Fonds intercommunal. Il est investi des compétences les plus étendues pour la gestion et l’administration du Fonds intercommunal. Il a
-notamment les attributions suivantes :
 
+notamment les attributions suivantes :
 a) il statue, d’entente avec l'Association des communes genevoises, sur toute demande de subvention présentée par une commune ou une entité intercommunale;
 b) il représente le Fonds intercommunal en matière administrative et judiciaire, et l'engage par signature du président agissant collectivement avec un autre membre du conseil,
 en règle générale, le secrétaire;
@@ -136,8 +137,11 @@ Entrée en vigueur
 26.11.2009
 
 15.10.2015
+23.09.2016
 
 19.12.2015
+19.11.2016
 
-Modification :
+Modifications :
 1. n.t. : 10/1
+2. n. : 1/c
