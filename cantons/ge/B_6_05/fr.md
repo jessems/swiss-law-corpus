@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2016-11-05"
-source: "https://www.lexfind.ch/tolv/176019/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/176020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -28,11 +28,13 @@ Ville de Genève
 
 Collex-Bossy
 
+Onex
+
 Aire-la-Ville
 
-Collonge-Bellerive Perly-Certoux
+Collonge-Bellerive
 
-Onex
+Perly-Certoux
 
 Anières
 
@@ -66,7 +68,9 @@ Russin
 
 Bernex
 
-Grand-Saconnex Satigny
+Grand-Saconnex
+
+Satigny
 
 Carouge
 
@@ -92,7 +96,9 @@ Laconnex
 
 Vandœuvres
 
-Chêne-Bougeries Lancy
+Chêne-Bougeries
+
+Lancy
 
 Vernier
 
@@ -405,7 +411,8 @@ w) le statut du personnel communal et l’échelle des traitements et des salair
 x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif
 ou le maire de préaviser sur ces demandes;(10)
 y) le préavis à donner sur les plans localisés de chemin pédestre; (46)
-z) la création et la dissolution d'une communauté de communes, l'adhésion de la commune et son retrait, ainsi que ses statuts et leur modification. (46)
+z) la création et la dissolution d'une communauté de communes, l'adhésion de la commune et son retrait, ainsi que ses statuts et leur modification; (46)
+aa) l’approbation du principe de fusion et de la convention de fusion. (51)
 2 Le conseil municipal peut également adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des
 communes. (18)
 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
@@ -474,8 +481,8 @@ Art. 36D(5) Acceptation
 1 Le maire ou le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois après la décision sur la prise en considération. Le conseil municipal se
 prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
 2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans
-contreprojet.
 
+contreprojet.
 Art. 36E (5) Refus
 Sans contreprojet
 
@@ -556,8 +563,8 @@ g) d’exécuter les délibérations du conseil municipal;
 h) de préaviser sur tous les objets qui ne sont pas expressément de la compétence du conseil municipal;
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
 j) d’opérer des placements financiers;
-k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
 
+k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
 l) de conclure des baux dont la durée n’excède pas 12 ans;
 m) de prendre toutes les mesures provisionnelles dont l’urgence est commandée par les intérêts de la commune;
 n) de défendre les intérêts de la commune dans les procès qu’elle a ou qui lui sont intentés et de prendre les mesures nécessaires;
@@ -639,8 +646,8 @@ plusieurs politiques publiques déterminées ou de mettre en commun des moyens r
 5 Une commune ne peut être membre que d'une seule communauté de communes, sa participation à d'autres formes de collaboration restant possible.
 Art. 62(46) Constitution et adhésion
 1 La communauté est constituée de communes qui adhèrent volontairement à cet organisme.
-2 L'adhésion d'une commune doit faire préalablement l'objet d'une délibération du conseil municipal, soumise à référendum, qui doit être approuvée par le Conseil d'Etat.
 
+2 L'adhésion d'une commune doit faire préalablement l'objet d'une délibération du conseil municipal, soumise à référendum, qui doit être approuvée par le Conseil d'Etat.
 3 L'arrêté qui approuve la délibération créant la communauté ne peut être adopté par le Conseil d'Etat qu'après l'approbation de chacune des délibérations des communes qui adhèrent
 et à l'échéance du délai référendaire de chacune de celles-ci.
 4 La communauté est régie par la présente loi et par les statuts élaborés par les communes intéressées, conformément à l'article 64.
@@ -718,8 +725,8 @@ La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, es
 
 Chapitre III(46) Association des communes genevoises
 Art. 77(46) Nature juridique, composition et but
-1 L’Association des communes genevoises est un groupement intercommunal spécial doté de la personnalité juridique dont sont membres toutes les communes du canton.
 
+1 L’Association des communes genevoises est un groupement intercommunal spécial doté de la personnalité juridique dont sont membres toutes les communes du canton.
 2 Elle a pour but de défendre, promouvoir et représenter les intérêts des communes. Elle étudie et traite tout dossier susceptible de répondre aux besoins de l’ensemble ou d’une partie
 de ses membres ou des groupements intercommunaux. Elle exécute en outre les tâches que lui confère la législation.
 3 La qualité de membre de l’Association des communes genevoises est sans préjudice des droits des communes d'entretenir des relations directes avec d'autres pouvoirs publics.
@@ -799,8 +806,8 @@ i) les crédits supplémentaires et les crédits d’engagement et complémentai
 j) la création de fonds;
 k) les baux d’une durée qui excède 12 ans;
 l) les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition.
-2 Le département doit statuer dans le plus bref délai.
 
+2 Le département doit statuer dans le plus bref délai.
 3 Lorsqu'une délibération du conseil municipal visée ci-dessus ne reçoit pas l'approbation du département, ce dernier la communique au Conseil d'Etat qui statue par voie d'arrêté.
 4 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 Art. 91(46) Approbation du Conseil d’Etat
@@ -812,7 +819,8 @@ d) l'exercice d'un droit de préemption;
 e) la clause d’urgence;
 f) le règlement du conseil municipal fixant la procédure des délibérations;
 g) la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune; (46)
-h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune. (46)
+h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune; (46)
+i) l’approbation du principe de fusion et de la convention de fusion. (51)
 2 Le Conseil d’Etat statue sur toutes les annulations totales ou partielles de délibérations.
 3 Le Conseil d’Etat peut statuer sur toute autre délibération, soit en se saisissant du dossier, soit sur renvoi du département.
 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun.
@@ -876,9 +884,9 @@ Dissolution
 4 Il est, dès lors, procédé à une nouvelle élection dans les 6 mois.
 5 Pendant l’intervalle entre la dissolution du conseil municipal et la nomination d’un nouveau conseil, le conseil administratif ou le maire reste chargé de l’administration provisoire de la
 commune.
+
 Art. 102 (46) Administration provisoire
 Si les autorités d’une commune ne peuvent pas être régulièrement constituées, ou sont momentanément empêchées d’exercer leurs fonctions, le Conseil d’Etat désigne un ou plusieurs
-
 administrateurs jusqu’à ce que la situation normale soit rétablie et fixe leurs attributions.
 
 Chapitre V Sanctions disciplinaires
@@ -1027,11 +1035,13 @@ a. : 7
 48. n. : 2/3; n.t. : 2/2
 49. n.t. : 79/1b
 50. n. : (d. : 10/4-5 >> 10/5-6) 10/4
+51. n. : 30/1aa, 91/1i
 
 27.11.2015 27.11.2015
 22.04.2016 18.06.2016
 03.06.2016 01.10.2016
 01.09.2016 05.11.2016
+23.09.2016 19.11.2016
 
 23.03.2001 19.05.2001
 05.04.2001 02.06.2003
