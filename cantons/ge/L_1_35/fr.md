@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2015-12-23"
-source: "https://www.lexfind.ch/tolv/176552/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/176553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -194,12 +194,18 @@ a) les bâtiments d’habitation locatifs répondent par le nombre, le type et l
 Logements destinés à la vente
 
 b) les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de droits de copropriété d’étages ou de parties d’étages, d’actions ou de
-parts sociales) répondent, par le nombre, le type et le prix de logements prévus à un besoin prépondérant d’intérêt général;(a)
+parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général; les logements destinés à la vente doivent être
+occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs :
+1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu
+de travail ou un état de santé ne permettant plus le maintien dans le logement,
+
+2° le fait que le propriétaire du bien-fonds ait reçu le ou les appartements concernés en paiement du prix du terrain pour permettre la construction de logements prévus sur
+son bien-fonds ou une circonstance d’échange analogue,
+3° une situation sur le marché du logement ne permettant pas de trouver un acquéreur au prix contrôlé et admis par l’Etat; (43)
 Bâtiments commerciaux et artisanaux
 
 c) les bâtiments destinés aux commerces, aux autres activités du secteur tertiaire et à l’artisanat répondent, par leur nombre, leur situation et leur type à un besoin d’intérêt
 général;
-
 Garanties
 
 d) les garanties appropriées, assurant le respect des restrictions dont l’autorisation de construire est assortie, soient dûment fournies.
@@ -232,79 +238,89 @@ Enquête publique
 1 Le projet de plan localisé de quartier est soumis à une enquête publique d’au moins 30 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la
 commune. Des avis personnels sont envoyés sous pli recommandé aux propriétaires des terrains compris dans le périmètre lorsque le nombre des communications individuelles
 n’excède pas 50.
+2 L’avis aux propriétaires domiciliés dans le canton est envoyé valablement :
+a) pour les personnes physiques, à l’adresse indiquée par le bureau de l’habitant;
+b) pour les sociétés et personnes morales, à l’adresse du siège social;
+c) pour les propriétaires collectifs, à l’adresse de l’un d’entre eux ou de leur représentant, ou encore du régisseur.
+Les propriétaires domiciliés à l’étranger, ceux dont l’adresse est inconnue, ainsi que les destinataires non atteints par l’avis sont réputés valablement prévenus par la publication faite
+dans la Feuille d’avis officielle. L’avis aux propriétaires n’indique que le numéro de la parcelle du fonds principal. Le numéro d’une parcelle ayant le caractère de dépendance de ce
+fonds n’est pas mentionné (dessertes, chemins privés).(44)
 Observations
 
-2 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département de l’aménagement, du logement et de l’énergie (38) et adresser à
-ce dernier ses observations.
+3 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département de l’aménagement, du logement et de l’énergie (38) et adresser à
+ce dernier ses observations.(44)
 Préavis communal
 
-3 Simultanément à l’ouverture de l’enquête publique, le département de l’aménagement, du logement et de l’énergie (38) transmet à la commune le projet de plan pour qu’il soit porté à
-l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département de l’aménagement, du logement et de l’énergie(38) transmet à la commune les observations reçues.
-L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence vaut approbation sans réserve.
-4 L'enquête publique visée à l'alinéa 1 est toutefois facultative en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan localisé de quartier est compris dans
-celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département de l’aménagement, du logement et de l’énergie(38) transmet à la
-commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à compter de
-la réception du projet de plan. Son silence vaut approbation sans réserve. (21)
+4 Simultanément à l’ouverture de l’enquête publique, le département de l’aménagement, du logement et de l’énergie transmet à la commune le projet de plan pour qu’il soit porté à
+l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département de l’aménagement, du logement et de l’énergie transmet en principe dans un délai de 60 jours, à la
+commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence vaut
+approbation sans réserve.(44)
+5 L'enquête publique et l’avis aux propriétaires visés aux alinéas 1 et 2 sont toutefois facultatifs en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan
+localisé de quartier est compris dans celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département de l’aménagement, du
+logement et de l’énergie transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis
+dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut approbation sans réserve.(44)
 Projet de décision
 
-5 Au terme de la procédure fixée aux alinéas 1 à 4, le département de l’aménagement, du logement et de l’énergie (38) examine si des modifications doivent être apportées au projet de
-plan localisé de quartier pour tenir compte des observations recueillies et du préavis communal. (21)
+6 Au terme de la procédure fixée aux alinéas 1 à 5, le département de l’aménagement, du logement et de l’énergie examine, en principe dans un délai de 90 jours, si des modifications
+doivent être apportées au projet de plan localisé de quartier pour tenir compte des observations recueillies et du préavis communal.(44)
 Modification d'un projet de plan localisé de quartier en cours de procédure
 
-6 Seules les modifications essentielles du projet de plan localisé de quartier, soit celles qui ont pour conséquence un changement fondamental de ses caractéristiques, nécessitent
-l'engagement d'une nouvelle procédure.(21)
+7 Seules les modifications essentielles du projet de plan localisé de quartier, soit celles qui ont pour conséquence un changement fondamental de ses caractéristiques, nécessitent
+l'engagement d'une nouvelle procédure.(44)
 Publication
 
-7 A l’issue du délai référendaire, le projet de plan localisé de quartier fait l’objet d’une publication dans la Feuille d’avis officielle et d’affichage dans la commune. (21)
+8 A l’issue du délai référendaire, le projet de plan localisé de quartier fait l’objet d’une publication dans la Feuille d’avis officielle et d’affichage dans la commune. (44)
 Opposition
 
-8 Pendant un délai de 30 jours à compter de la première publication, toute personne, organisation ou autorité qui dispose de la qualité pour recourir contre le plan localisé de quartier
-peut déclarer son opposition, par acte écrit et motivé, au Conseil d’Etat. (21)
+9 Pendant un délai de 30 jours à compter de la première publication, toute personne, organisation ou autorité qui dispose de la qualité pour recourir contre le plan localisé de quartier
+peut déclarer son opposition, par acte écrit et motivé, au Conseil d’Etat. (44)
 Décision sur opposition et adoption du plan
 
-9 Le Conseil d’Etat statue sur les oppositions en principe dans un délai de 60 jours après la fin de la procédure d’opposition, le cas échéant modifie le projet et adopte ensuite le plan
+10 Le Conseil d’Etat statue sur les oppositions en principe dans un délai de 60 jours après la fin de la procédure d’opposition, le cas échéant modifie le projet et adopte ensuite le plan
 localisé de quartier. S’il a apporté des modifications à celui-ci, le Conseil d’Etat examine préalablement s’il y a lieu de rouvrir tout ou partie de la procédure prévue au présent article.
 L’alinéa 6 est applicable en cas de modifications essentielles. Le délai prévu par la présente disposition est suspendu dans les cas suivants :
 a) application de l'alinéa 10;
 b) ouverture d’une nouvelle procédure d’opposition, ou
 c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 12, dernière phrase.
-L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (21)
-10 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
-celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 9. (21)
+L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (44)
+11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
+celle-ci en principe dans un délai de 90 jours à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il
+est ensuite procédé conformément à l’alinéa 10.(44)
 Recours
 
-11 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (21)
+12 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (44)
 Concours avec une modification du régime des zones
 
-12 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
+13 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987, le département de l’aménagement, du logement et de l’énergie(38) peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant
 sur un périmètre situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette
-hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(21)
+hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(44)
 Adoption
 
-13 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du
-territoire, du 4 juin 1987, est toutefois réservé.(22)
+14 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du
+territoire, du 4 juin 1987, est toutefois réservé.(44)
 Effets généraux
 
-14 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux prévus. (21)
-15 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (21)
+15 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux prévus. (44)
+16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (44)
 Art. 6A (14) Déclaration d’utilité publique
 Afin d’éviter les effets de servitudes de restriction à bâtir, le Grand Conseil peut déclarer d’utilité publique la réalisation d’un plan localisé de quartier pour autant qu’au moins 60% des
 surfaces de plancher, réalisables selon ce plan, soient destinées à l’édification de logements d’utilité publique au sens des articles 15 et suivants de la loi générale sur le logement et la
 protection des locataires, du 4 décembre 1977. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
+
 Art. 7 (11) Recours
 Les modalités de recours prévues par les articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du
 département de l’aménagement, du logement et de l’énergie(38) prises sur la base de la présente loi.
 Art. 8 (2) Restrictions de droit public
 Les immeubles soumis aux dispositions de la présente loi sont grevés, conformément aux prescriptions réglementaires, des restrictions de droit public y relatives et des hypothèques
 légales garantissant le paiement des prestations dues et des amendes encourues; mention et inscriptions en sont faites au registre foncier.
-Art. 9 (2) Sanctions(a)
+Art. 8A (43) Aliénation des logements destinés à la vente
+Si un logement destiné à la vente selon l’article 5, alinéa 1, lettre b, est loué pendant la période de contrôle instituée par l’article 5, alinéa 3, son aliénation ne peut en principe pas être
+autorisée en application de l’article 39, alinéa 4, lettre a, de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996.
+Art. 9 (43) Mesures et sanctions
 1 Tout contrevenant aux dispositions légales et réglementaires ou aux conditions fixées pour le déclassement est passible d’une amende administrative n’excédant pas 20% du prix de
 revient total de l’immeuble tel qu’il a été prévu par le plan financier.
-2 (a)
-3 (a)
-4 (a)
-
+2 Au surplus, les mesures et sanctions prévues aux titres V et VI de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables par analogie.
 Art. 10(2) Règlement
 Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exécution et institue les procédures nécessaires en vue d’assurer l’application de la présente loi.
 Art. 11(8) Disposition finale
@@ -435,9 +451,13 @@ Entrée en vigueur
 
 23.01.2015
 23.12.2015
+22.09.2016
+23.09.2016
 
 21.03.2015
 23.12.2015
+19.11.2016
+19.11.2016
 
 Modifications et commentaire :
 1. n.t. : 1, 7
@@ -494,3 +514,6 @@ n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 
 a. : 12/1
 41. n.t. : 4B/1
 42. n.t. : rectification selon 7C/1, B 2 05 (3/7)
+43. n. : 8A; n.t. : 5/1b, 9
+44. n. : (d. : 6/2-15 >> 6/3-16) 6/2;
+n.t. : 6/4, 6/5, 6/6, 6/11
