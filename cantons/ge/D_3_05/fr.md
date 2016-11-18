@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/170879/fr"
+version: "2016-11-19"
+source: "https://www.lexfind.ch/tolv/170881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -1420,9 +1420,10 @@ chaque commune par rapport au revenu total et à la fortune totale.
 au plus si elle est de capacité financière faible. Il tient aussi compte de l’importance respective des impôts versés par les contribuables de la commune de domicile aux autres
 communes intéressées, de ceux qu’elle a reçus à ce titre et du taux de ses centimes additionnels. La part privilégiée ne peut être abaissée de plus de cinq points d’une année à
 l’autre.(133)
-4 Pour les personnes morales qui ont des succursales, des agences, des entreprises ou des immeubles dans d’autres communes que celle où est fixé leur siège principal, le solde de
+4 La part privilégiée d’une commune fusionnée est fixée, pour la première année, à un taux équivalent au taux le plus élevé des communes ayant fusionné. (246)
+5 Pour les personnes morales qui ont des succursales, des agences, des entreprises ou des immeubles dans d’autres communes que celle où est fixé leur siège principal, le solde de
 chacun des impôts cantonaux sur le bénéfice et le capital, restant après déduction de la part affectée à la péréquation financière intercommunale, sert de base d’application aux
-communes intéressées, proportionnellement au bénéfice réalisé et au capital engagé dans chaque commune, par rapport au bénéfice total et au capital total.
+communes intéressées, proportionnellement au bénéfice réalisé et au capital engagé dans chaque commune, par rapport au bénéfice total et au capital total.(246)
 Art. 296 (101) Séjour dans une autre commune que celle du domicile
 Lorsqu’un contribuable séjourne pendant plus de 3 mois dans une autre commune du canton que celle où il est domicilié, la part proportionnelle de l’impôt cantonal sur le revenu et sur
 la fortune qui serait afférente à la commune du domicile est répartie entre cette commune et celle où le contribuable a séjourné, proportionnellement au temps pendant lequel il a habité
@@ -1440,8 +1441,8 @@ Le taux des centimes additionnels imposés par les communes est fixé par elles,
 Art. 299 Répartition par le canton
 1 La répartition entre les communes intéressées des impôts cantonaux sur lesquels les centimes additionnels communaux sont applicables est faite par le département.
 2 Cette répartition doit être soumise à chaque commune intéressée et au contribuable.
-3 En cas de désaccord entre les communes intéressées ou avec le contribuable, le différend est tranché par le chef du département, sauf recours au Conseil d’Etat. (88)
 
+3 En cas de désaccord entre les communes intéressées ou avec le contribuable, le différend est tranché par le chef du département, sauf recours au Conseil d’Etat. (88)
 Art. 300 Perception par le canton
 1 La perception des centimes additionnels communaux est faite par le département, en même temps que celle des impôts cantonaux auxquels ils sont afférents.
 2 Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui revenant.
@@ -1525,6 +1526,7 @@ c) 6‰ sur les commissions, les rémunérations de service et les honoraires.
 2 Le coefficient de taxation du loyer est de 5‰. (160)
 3 Le coefficient de taxation de l’effectif du personnel correspond à 10 F par personne.
 Art. 307B(150) Calcul des coefficients sur le chiffre des affaires
+
 Principes
 
 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en
@@ -1689,8 +1691,8 @@ crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(221)
 Titre VII Recouvrement d’avances
 Art. 372 Recouvrement d’avances
 1 Le recouvrement des frais faits par l’Etat, pour travaux exécutés d’office pour le compte de particuliers, en vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fixé
-par le recouvrement des contributions directes.
 
+par le recouvrement des contributions directes.
 2 Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés sur l'immeuble et recouvrés conformément à l'article 36 de la loi relative à
 la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008.(225)
 
@@ -1741,7 +1743,7 @@ a) les enfants mineurs;
 b) (161)
 c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne
 dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
-d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (239);(219)
+d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (239);
 e) (103)
 f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 h) les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1773,8 +1775,8 @@ c) 100 F pour le troisième chien et les suivants.
 Art. 394 (237) Exonérations
 1 Sont exonérés de l'impôt :
 a) les détenteurs de chiens d'assistance aux handicapés;
-b) les personnes morales, reconnues d'utilité publique, actives dans la protection des animaux et ayant pour but l'accueil de chiens momentanément sans détenteur en vue de
 
+b) les personnes morales, reconnues d'utilité publique, actives dans la protection des animaux et ayant pour but l'accueil de chiens momentanément sans détenteur en vue de
 leur placement;
 c) les détenteurs de chiens utilitaires affectés à des tâches militaires, de police, de douanes, de garde des frontières, de garde de l'environnement et de sauvetage.
 2 Sont réservés les privilèges fiscaux accordés en vertu de l'article 2, alinéa 2, de la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières
@@ -1857,11 +1859,11 @@ e) en sus, par tranche ou fraction de tranche de 5 kW
 détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa –
 un coefficient multiplicateur selon le barème suivant :
+
 émissions de CO2
+a)
 
 coefficient-multiplicateur bonus/malus
-
-a)
 
 ≤ 120 g/km
 
@@ -1977,8 +1979,8 @@ Art. 425 Divisibilité
 1 L'impôt est divisible à raison de 1/365 par jour. (228) Toutefois, en cas de dégrèvement par suite de dépôt des plaques de contrôle, l’impôt effectivement perçu ne peut être inférieur
 au montant afférent à 30 jours. De même, il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours.
 2 (228)
-3 L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
 
+3 L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
 Art. 426 (209) Exonération
 1 Sont exonérés de l’impôt les véhicules immatriculés au nom de la Confédération et de l’Etat.
 2 Le Conseil d’Etat a la faculté d’exonérer de tout ou en partie de l’impôt :
@@ -2000,7 +2002,7 @@ préjudice des sanctions pénales prévues par la loi.
 Art. 430 (209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal
-administratif de première instance(236).(226)
+administratif de première instance(236).
 Art. 430A(209) Prescription
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 431 Dispositions d’exécution
@@ -2077,8 +2079,8 @@ f) plaque professionnelle
 Art. 435 (115) Exemption, réduction de l’impôt
 1 Sont exemptés de l’impôt les bateaux dont le détenteur est une autorité fédérale, cantonale ou communale, ainsi que ceux des sociétés de sauvetage reconnues.
 2 Les bateaux de location et ceux servant au transport professionnel de personnes bénéficient d’une réduction de 50%.
-Art. 436 (209) Non-paiement de l’impôt
 
+Art. 436 (209) Non-paiement de l’impôt
 1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de
 5% est dû dès l’échéance du rappel.
 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, la direction générale des véhicules (243) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police,
@@ -2089,7 +2091,7 @@ Art. 437 (228)
 Art. 437A(209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal
-administratif de première instance(236).(226)
+administratif de première instance(236).
 Art. 437B(209) Prescription
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 437C(209) Dispositions d’exécution
@@ -2831,6 +2833,7 @@ a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 245. n. : 459/2;
 n.t. : 303/2, 314/2, 314/3, 315/1, 318B;
 a. : 312, 313/3, 313/4, 314/4
+246. n. : (d. : 295A/4 >> 295A/5) 295A/4
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
@@ -2839,3 +2842,5 @@ a. : 312, 313/3, 313/4, 314/4
 15.05.2014 15.05.2014
 23.01.2015 21.03.2015
 15.10.2015 19.12.2015
+
+23.09.2016 19.11.2016
