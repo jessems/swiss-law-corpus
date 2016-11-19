@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2016-08-27"
-source: "https://www.lexfind.ch/tolv/174697/fr"
+version: "2016-11-20"
+source: "https://www.lexfind.ch/tolv/174698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -459,7 +459,7 @@ Art. 57 Attitude
 4 Le président peut inviter les personnes placées aux tribunes à se lever.
 Art. 58(38) Maintien de l’ordre
 1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances.
-2 Il peut faire appel à la gendarmerie, qui est alors placée sous ses ordres.
+2 Il peut faire appel à la police cantonale (119), qui est alors placée sous ses ordres.
 Art. 59 Exclusion des tribunes
 Le président peut exclure des tribunes toute personne qui ne se conforme pas à ses instructions.
 Art. 60 Troubles dans les tribunes
@@ -2029,6 +2029,7 @@ n.t. : 145 (note)
 116. n.t. : 2/i
 117. n.t. : 3 phr. 1
 118. n.t. : 97/6
+119. n.t. : rectification selon 7C/1, B 2 05 (58/2)
 
 14.06.2007 28.08.2007
 
@@ -2086,3 +2087,4 @@ n.t. : 145 (note)
 22.04.2016 18.06.2016
 02.06.2016 27.08.2016
 03.06.2016 27.08.2016
+20.11.2016 20.11.2016
