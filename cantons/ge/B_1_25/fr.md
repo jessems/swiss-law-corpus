@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25"
 title: "Loi sur le protocole"
 lang: "fr"
-version: "2011-11-08"
-source: "https://www.lexfind.ch/tolv/180037/fr"
+version: "2016-11-20"
+source: "https://www.lexfind.ch/tolv/180038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31897"
 format: "pdf"
 ---
@@ -99,7 +99,7 @@ L’orateur qui a le rang le plus élevé prononce son discours le dernier. Il p
 Chapitre III Cortèges
 Art. 10 Ouverture du cortège
 1 Le sautier ouvre les cortèges avec la masse. En son absence, il est remplacé par un huissier du Conseil d’Etat.
-2 Il peut être précédé d’un détachement d’honneur de la gendarmerie, en grand uniforme.
+2 Il peut être précédé d’un détachement d’honneur de la police (1), en grand uniforme.
 
 Art. 11 Ordre du cortège
 1 L’ordre du cortège est le suivant :
@@ -136,10 +136,17 @@ B 1 25
 
 L sur le protocole
 
-Modification : néant
-
 Date d'adoption
-01.09.2011
 
 Entrée en vigueur
+
+01.09.2011
+
 08.11.2011
+
+20.11.2016
+
+20.11.2016
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (10/2)
