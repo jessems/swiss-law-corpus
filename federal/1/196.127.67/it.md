@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina)"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160901-it-pdf-a.pdf"
+version: "2016-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20161122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20161122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto dell’Ucraina
 (O-Ucraina)
-del 25 maggio 2016 (Stato 1° settembre 2016)
+del 25 maggio 2016 (Stato 22 novembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -108,11 +108,11 @@ gruppo politico del Partito delle regioni
 Vitaliy Yuriyovych ZAKHARCHENKO, nato il 20 gennaio 1963, ex ministro
 dell’interno
 Oleksii Mykolayovych AZAROV, figlio dell’ex primo ministro Azarov
-Serhiy Vitaliyovych KURCHENKO, nato il 21 settembre 1985, imprenditore
 2
 
 Aggiornato dal n. I dell’O del DFAE del 27 lug. 2016, in vigore dal 1° set. 2016
-(RU 2016 2929).
+(RU 2016 2929). La correzione del 22 nov. 2016 concerne soltanto il testo francese e
+tedesco (RU 2016 4141).
 
 3
 
@@ -120,6 +120,7 @@ Aggiornato dal n. I dell’O del DFAE del 27 lug. 2016, in vigore dal 1° set. 2
 
 Averi di provenienza illecita
 
+Serhiy Vitaliyovych KURCHENKO, nato il 21 settembre 1985, imprenditore
 Artem Viktorovych PSHONKA, nato il 19 marzo 1976, figlio dell’ex procuratore
 generale, vice capo del gruppo del Partito delle regioni alla Verkhovna Rada (Consiglio supremo)
 Viktor Ivanovych RATUSHNIAK, nato il 16 ottobre 1959, ex vice ministro

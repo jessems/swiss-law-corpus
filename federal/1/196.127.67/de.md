@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160901-de-pdf-a.pdf"
+version: "2016-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20161122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20161122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit der Ukraine
 196.127.67
 
 (Ukraine-Verordnung)
-vom 25. Mai 2016 (Stand am 1. September 2016)
+vom 25. Mai 2016 (Stand am 22. November 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151 über
@@ -84,8 +84,6 @@ ihnen nahestehende Personen, deren Vermögenswerte
 nach Artikel 1 gesperrt sind
 Serhiy Hennadiyovych ARBUZOV, geboren am 24. März 1976, ehemaliger Premierminister
 Mykola (Nikolai) Yanovych AZAROV (geboren als Nikolai Yanovich Pakhlo), geboren am 17. Dezember 1947, Premierminister bis Januar 2014
-Raisa Vasylivna BOHATYROVA (BOGATYROVA), geboren am 6. Januar 1953,
-ehemalige Gesundheitsministerin
 Mykhaylo (Mikhail) Markovych DOBKIN, geboren am 26. Januar 1970, Gouverneur
 der Provinz Kharkiv (Charkow), Gründer der Ukrainischen Front
 Yuriy IVANYUSHCHENKO, geboren am 21. Februar 1959, Mitglied des Parlaments,
@@ -106,10 +104,12 @@ Minister für Energiewirtschaft und Kohleindustrie
 Oleksandr (Aleksandr) Viktorovych YANUKOVYCH, geboren am 10. Juli 1973,
 Sohn des ehemaligen Präsidenten, Geschäftsmann
 Viktor Fedorovych YANUKOVYCH, geboren am 9. Juli 1950, ehemaliger Präsident
+Oleksandr (Aleksandr) Serhiyovych YEFREMOV, geboren am 22. August 1954,
+Fraktionschef der Partei der Regionen
 2
 
-Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016, in Kraft seit 1. Sept. 2016
-(AS 2016 2929).
+Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016 (AS 2016 2929) und der
+Berichtigung vom 22. Nov. 2016 (AS 2016 4141).
 
 3
 
@@ -117,8 +117,6 @@ Bereinigt gemäss Ziff. I der V des EDA vom 27. Juli 2016, in Kraft seit 1. Sept
 
 Unrechtmässig erworbene Vermögenswerte
 
-Oleksandr (Aleksandr) Serhiyovych YEFREMOV, geboren am 22. August 1954,
-Fraktionschef der Partei der Regionen
 Vitaliy Yuriyovych ZAKHARCHENKO, geboren am 20. Januar 1963, ehemaliger
 Innenminister
 Oleksii Mykolayovych AZAROV, Sohn des ehemaligen Premierministers Azarov
