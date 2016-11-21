@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20160901-fr-pdf-a.pdf"
+version: "2016-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20161122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20161122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de l’Ukraine
 (O-Ukraine)
-du 25 mai 2016 (Etat le 1er septembre 2016)
+du 25 mai 2016 (Etat le 22 septembre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -83,8 +83,6 @@ proches dont les valeurs patrimoniales font l’objet d’un blocage
 en vertu de l’art. 1
 Serhiy Hennadiyovych ARBUZOV, né le 24 mars 1976, ancien Premier Ministre
 Mykola (Nikolai) Yanovych AZAROV (né Nikolai Yanovich Pakhlo), né le 17 décembre 1947, Premier Ministre jusqu’en janvier 2014
-Raisa Vasylivna BOHATYROVA (BOGATYROVA), née le 6 janvier 1953, ancienne
-Ministre de la santé
 Mykhaylo (Mikhail) Markovych DOBKIN, né le 26 janvier 1970, gouverneur de la
 province de Kharkiv (Kharkov), fondateur du Front ukrainien
 Yuriy IVANYUSHCHENKO, né le 21 février 1959, parlementaire, proche de Viktor
@@ -109,10 +107,12 @@ l’ancien Président, homme d’affaires
 Viktor Fedorovych YANUKOVYCH, né le 9 juillet 1950, ancien Président
 Oleksandr (Aleksandr) Serhiyovych YEFREMOV, né le 22 août 1954, Chef du
 groupe politique du parti des régions
+Vitaliy Yuriyovych ZAKHARCHENKO, né le 20 janvier 1963, ancien Ministre de
+l’intérieur
 2
 
 Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016, en vigueur le 1er sept. 2016
-(RO 2016 2929).
+(RO 2016 2929). Erratum du 22 nov. 2016 (RO 2016 4141).
 
 3
 
@@ -120,8 +120,6 @@ Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016, en vigueur le 1er
 
 Valeurs patrimoniales d’origine illicite
 
-Vitaliy Yuriyovych ZAKHARCHENKO, né le 20 janvier 1963, ancien Ministre de
-l’intérieur
 Oleksii Mykolayovych AZAROV, fils de l’ancien premier ministre Azarov
 Serhiy Vitaliyovych KURCHENKO, né le 21 septembre 1985, homme d’affaires
 Artem Viktorovych PSHONKA, né le 19 mars 1976, fils de l’ancien procureur général, chef adjoint du groupe du Parti des régions à la Verkhovna Rada (Conseil suprême)
