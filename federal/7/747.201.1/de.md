@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV)"
 short: "BSV"
 lang: "de"
-version: "2016-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20160315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20160315-de-pdf-a.pdf"
+version: "2016-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20161122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20161122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Gewässern
 747.201.1
 
 (Binnenschifffahrtsverordnung, BSV)1
-vom 8. November 1978 (Stand am 15. März 2016)
+vom 8. November 1978 (Stand am 22. November 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24b Absätze 5 und 6 sowie 56 des Bundesgesetzes
@@ -118,9 +118,8 @@ ist, dass es zum Zweck des ständigen Wohnens an Bord benutzt werden
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
-Richtlinie 2013/53/EU des Europäischen Parlamentes und des Rates vom
-20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der
-Richtlinie 94/25/EG, ABl. L 354 vom 28.12.2013, S. 90.
+Richtlinie 2013/53/EU des Europäischen Parlamentes und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie
+94/25/EG, ABl. L 354 vom 28.12.2013, S. 90.
 Fassung gemäss Ziff. I der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
 
@@ -786,6 +785,7 @@ Tafeln, Flaggen und Bälle
 Farben müssen deutlich erkennbar sein. Die Tafeln und Flaggen müssen mindestens
 60 cm hoch und breit sein. Die Bälle müssen einen Durchmesser von mindestens
 30 cm haben.
+
 12
 
 Binnenschifffahrtsverordnung
@@ -1135,42 +1135,27 @@ Art. 34
 Schallzeichen
 
 Die nachstehenden Schallzeichen müssen nur gegeben werden, wenn es die Sicherheit der Schifffahrt und der übrigen Benützer des Gewässers gebietet:
-a.
-
-Ein langer Ton:
+a. Ein langer Ton:
 
 «Achtung» oder «Ich halte meinen Kurs bei»
 
-b.
-
-ein kurzer Ton:
+b. ein kurzer Ton:
 
 «Ich richte meinen Kurs nach Steuerbord»
 
-c.
-
-zwei kurze Töne:
+c. zwei kurze Töne:
 
 «Ich richte meinen Kurs nach Backbord»
 
-d.
-
-drei kurze Töne:
+d. drei kurze Töne:
 
 «Meine Maschine geht rückwärts»
 
-e.
-
-vier kurze Töne:
+e. vier kurze Töne:
 
 «Ich bin manövrierunfähig»
 
-f.
-
-Folge sehr kurzer Töne:
-
-«Gefahr eines Zusammenstosses»
-
+f. Folge sehr kurzer Töne: «Gefahr eines Zusammenstosses»
 Art. 35
 
 Verbotene Schallzeichen
@@ -1361,45 +1346,31 @@ Gewichtspromille oder mehr.
 4 Fahrunfähigkeit wegen Betäubungsmitteleinwirkung gilt als erwiesen, wenn die
 
 Messwerte im Blut einer Person die folgenden Grenzwerte erreichen oder überschreiten:
-a.
-
-Tetrahydrocannabinol (Cannabis)
+a. Tetrahydrocannabinol (Cannabis)
 
 1,5 µg/l
 
-b.
-
-freies Morphin (Heroin/Morphin)
+b. freies Morphin (Heroin/Morphin)
 
 15 µg/l
 
-c.
-
-Kokain
+c. Kokain
 
 15 µg/l
 
-d.
-
-Amphetamin
+d. Amphetamin
 
 15 µg/l
 
-e.
-
-Methamphetamin
+e. Methamphetamin
 
 15 µg/l
 
-f.
-
-MDEA (Methylendioxyethylamphetamin)
+f. MDEA (Methylendioxyethylamphetamin)
 
 15 µg/l
 
-g.
-
-MDMA (Methylendioxymethylamphetamin)
+g. MDMA (Methylendioxymethylamphetamin)
 
 15 µg/l
 
@@ -2527,8 +2498,10 @@ und festgefahrener oder gesunkener Schiffe
 1 Schwimmende Geräte und Schiffe, von denen aus im Gewässer gearbeitet wird,
 
 sowie festgefahrene oder gesunkene Schiffe führen:
-
+a.
 114
+
+bei Nacht:
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
@@ -2539,19 +2512,19 @@ Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 
 Binnenschifffahrtsverordnung
 
-747.201.1
-
-a.
-
-bei Nacht:
-1. nach der Seite oder den Seiten, wo vorbeigefahren werden kann, ein
-rotes gewöhnliches und etwa 1 m darunter ein weisses gewöhnliches
-Licht,
-2. nach der Seite oder den Seiten, wo nicht vorbeigefahren werden kann,
-ein rotes gewöhnliches Licht in gleicher Höhe wie dasjenige auf der
-andern Seite;
+1.
+2.
 
 b.
+
+747.201.1
+
+nach der Seite oder den Seiten, wo vorbeigefahren werden kann, ein
+rotes gewöhnliches und etwa 1 m darunter ein weisses gewöhnliches
+Licht,
+nach der Seite oder den Seiten, wo nicht vorbeigefahren werden kann,
+ein rotes gewöhnliches Licht in gleicher Höhe wie dasjenige auf der
+andern Seite;
 
 bei Tag:
 1. nach der Seite oder den Seiten, wo vorbeigefahren werden kann, eine
@@ -2591,6 +2564,7 @@ Art. 73
 Sondertransporte
 
 Transporte mit Schiffen oder Verbänden, welche die Verkehrsvorschriften nicht einhalten können, sowie von schwimmenden Anlagen und von Schiffen oder
+
 116
 
 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
@@ -3912,9 +3886,6 @@ bei Rafts, Güterschiffen sowie bei anderen Schiffen drei Jahre.211
 2 Die zuständige Behörde kann in besonderen Fällen sowie für bestimmte Anlagen
 
 andere Fristen festlegen.212
-3 Die Fristen für die Nachprüfung von Flüssiggasanlagen auf zugelassenen Schiffen,
-
-ausgenommen auf Fahrgastschiffen, richten sich nach den Bestimmungen der in
 
 208
 209
@@ -3939,6 +3910,9 @@ Binnenschifffahrtsverordnung
 
 747.201.1
 
+3 Die Fristen für die Nachprüfung von Flüssiggasanlagen auf zugelassenen Schiffen,
+
+ausgenommen auf Fahrgastschiffen, richten sich nach den Bestimmungen der in
 Anhang 17 aufgeführten Richtlinie. Bei Fahrgastschiffen gelten die Ausführungsbestimmungen des Departementes zu Artikel 50 der Schiffbauverordnung vom
 14. März 1994213.214
 4 Die
@@ -3981,7 +3955,6 @@ Werden bei einem Schiff Mängel festgestellt, so kann die zuständige Behörde d
 Weiterverwendung des Schiffes beschränken oder verbieten, den Schiffsausweis
 zurückbehalten oder das Schiff aus dem Verkehr ziehen, bis die Beseitigung der
 Mängel nachgewiesen ist.
-
 213
 214
 215
@@ -5052,9 +5025,9 @@ I der V vom 15. Jan. 2014, mit Wirkung seit 15. Febr. 2014 (AS 2014 261).
 Aufgehoben durch Ziff. I der V vom 9. März 2001, mit Wirkung seit 1. Mai 2001
 (AS 2001 1089).
 
-Binnenschifffahrtsverordnung
-
 747.201.1
+
+Binnenschifffahrtsverordnung
 
 43 Besondere Bestimmungen für Güterschiffe und
 schwimmende Geräte
@@ -5098,22 +5071,7 @@ a.
 
 seitlicher Winddruck von 0,25 kN/m2;
 
-295
-
-Aufgehoben durch Ziff. I der V vom 11. Sept. 1991, mit Wirkung seit 1. Jan. 1992
-(AS 1992 219).
-296 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
-(AS 1992 219).
-297 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-
-73
-
-747.201.1
-
 b.
-
-Schifffahrt
 
 krängendes Moment aus Zentrifugalkräften bei Drehkreisfahrt
 
@@ -5130,6 +5088,21 @@ T
 
 kNm
 
+295
+
+Aufgehoben durch Ziff. I der V vom 11. Sept. 1991, mit Wirkung seit 1. Jan. 1992
+(AS 1992 219).
+296 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+297 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+
+73
+
+747.201.1
+
+Schifffahrt
+
 hierin bedeuten:
 LCWL
 
@@ -5137,7 +5110,8 @@ Länge in der Konstruktionswasserlinie in m
 
 c
 
-Beiwert, von der Bauwerft oder dem Betreiber des Schiffes festzulegen, jedoch nicht kleiner als 0,4
+Beiwert, von der Bauwerft oder dem Betreiber des Schiffes festzulegen,
+jedoch nicht kleiner als 0,4
 
 v
 
@@ -5180,6 +5154,14 @@ Aufbauten:
 – 15 cm für Zone 3
 b.300 bei offenen Schiffen:
 – 100 cm für Zone 2
+– 50 cm für Zone 3
+3 Bei Schiffen mit Decksprung oder mit Aufbauten kann der Freibord nach Absatz 2
+
+Buchstabe a reduziert werden, jedoch höchstens auf:
+– 10 cm für Zone 2
+–
+5 cm für Zone 3
+Die Berechnung des Freibordes erfolgt in diesem Fall nach Anhang 14.
 298
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
@@ -5193,19 +5175,8 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
 
 Binnenschifffahrtsverordnung
 
-–
-
 747.201.1
 
-50 cm für Zone 3
-
-3 Bei Schiffen mit Decksprung oder mit Aufbauten kann der Freibord nach Absatz 2
-
-Buchstabe a reduziert werden, jedoch höchstens auf:
-– 10 cm für Zone 2
-–
-5 cm für Zone 3
-Die Berechnung des Freibordes erfolgt in diesem Fall nach Anhang 14.
 4 Aufbauten dürfen in der Freibordrechnung nach Absatz 3 nur berücksichtigt wer-
 
 den, wenn:
@@ -5252,24 +5223,7 @@ sonstige äussere Belastungen (z. B. Zentrifugalkräfte, Queranströmung, Seilzu
 8 Sofern die örtlichen Einsatzverhältnisse höhere Winddrücke erwarten lassen, kann
 
 die zuständige Behörde entsprechende Zuschläge vorschreiben.304
-
-301
-
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
-(AS 1992 219).
-302 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
-(AS 1998 1476).
-303 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
-(AS 1998 1476).
-304 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
-(AS 1998 1476).
-
-75
-
-747.201.1
 Art. 145
-
-Schifffahrt
 
 Sicherheitsabstand
 
@@ -5278,6 +5232,30 @@ Sicherheitsabstand
 zum tiefsten Punkt von Öffnungen wie Türen, Fenster und Bullaugen mit sprühwasser- und wetterdichtem Verschluss, muss mindestens betragen:
 – 60 cm für Zone 2,
 – 30 cm für Zone 3.305
+
+301
+302
+303
+304
+305
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+75
+
+747.201.1
+
+Schifffahrt
+
 Die Öffnungen müssen ungeachtet des vorgeschriebenen Sicherheitsabstandes ein
 Süll von mindestens 15 cm über Deck haben.
 2 Der Sicherheitsabstand, gemessen von der Tiefladewasserlinie bis zum tiefsten
@@ -5318,29 +5296,30 @@ serlinie einen Abstand von 1/12 bis 1/8 der Länge in dieser Wasserlinie aufweis
 dieser Abstand kleiner, so ist durch eine Berechnung nachzuweisen, dass das betriebsbereite, vollständig beladene Schiff schwimmfähig bleibt, wenn die beiden
 vordersten Räume überflutet werden. Der Nachweis kann entfallen, wenn das Schiff
 im Bereich bis 1/8 der Länge in dieser Wasserlinie, gemessen ab dem Schnittpunkt
-der Tiefladewasserlinie mit dem Vorsteven, beidseitig über wasserdichte Abteilun305
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
-(AS 1992 219).
-306 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
-(AS 1992 219).
-307 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
-(AS 1998 1476).
-308 Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-
-76
-
-Binnenschifffahrtsverordnung
-
-747.201.1
-
-gen verfügt, deren Breite auf jeder Schiffsseite an jeder Stelle mindestens 1/5 der
+der Tiefladewasserlinie mit dem Vorsteven, beidseitig über wasserdichte Abteilungen verfügt, deren Breite auf jeder Schiffsseite an jeder Stelle mindestens 1/5 der
 Breite des Rumpfes in der Tiefladewasserlinie aufweist.309
 4 Der Nachweis der Schwimmfähigkeit bei Überflutung der beiden vordersten Räu-
 
 me gilt als erbracht, wenn das Schiff in allen Zwischenzuständen der Überflutung
 und im Endzustand nicht so tief eintaucht, dass Seite Deck überflutet wird. Bei der
+
+306
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+307 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+308 Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+309 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+
+76
+
+747.201.1
+
+Binnenschifffahrtsverordnung
+
 Berechnung sind Krängungen durch allfällige einseitige Überflutungen zu berücksichtigen.310
 5 Das Kollisionsschott muss wasserdicht sein und von Bordwand zu Bordwand rei-
 
@@ -5376,33 +5355,9 @@ durch einen Verbrennungsmotor angetrieben werden muss.
 4 Die Mindestfördermenge Q der Lenzpumpe ist nach folgender Formel zu berech-
 
 nen:
-
-309
-310
-311
-312
-313
-
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-
-77
-
-747.201.1
-
-Schifffahrt
+Q  0,1  d 2
 
 l / min
-
-Q  0,1  d 2
 
 d ist der Innendurchmesser der Lenzleitung. Er ist nach folgender Formel zu berechnen:
 d
@@ -5412,7 +5367,23 @@ d
 mm
 
 hierin bedeuten:
+310
+
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+311 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+312 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+313 Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+
+77
+
+747.201.1
 L
+
+Schifffahrt
 
 die grösste Länge des Schiffes oder des schwimmenden Gerätes ohne Anhänge in m
 
@@ -5445,11 +5416,18 @@ gelten die Artikel 107–114, 124 und 131–140a. Darüber hinaus gelten die Anf
 höchstens zwölf Fahrgästen die Bestimmungen des Artikels 27 Absätze 1 und 2 der
 Schiffbauverordnung und des Artikels 138 nicht erfüllen, sofern für jeden zugelassenen Fahrgast an Bord ein Einzelrettungsmittel mitgeführt sowie ein Platz in einem
 Sammelrettungsmittel für den Einstieg an Bord vorgesehen wird. Die Anforderungen an das Rettungsmaterial richten sich nach der Schiffbauverordnung vom
+14. März 1994 und den dazugehörenden Ausführungsbestimmungen des Departementes.319
+4 Güterschiffe, welche überwiegend zum gewerbsmässigen Transport von mehr als
+
+zwölf Personen und nur vereinzelt zum Transport von Gütern verwendet werden,
+müssen den Bestimmungen der Schiffbauverordnung vom 14. März 1994 und den
+
 314
 315
 316
 317
 318
+319
 
 78
 
@@ -5462,16 +5440,13 @@ Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 SR 747.201.7
 Fassung gemäss Ziff. II der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016
 (AS 2016 159).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
 
 Binnenschifffahrtsverordnung
 
 747.201.1
 
-14. März 1994 und den dazugehörenden Ausführungsbestimmungen des Departementes.319
-4 Güterschiffe, welche überwiegend zum gewerbsmässigen Transport von mehr als
-
-zwölf Personen und nur vereinzelt zum Transport von Gütern verwendet werden,
-müssen den Bestimmungen der Schiffbauverordnung vom 14. März 1994 und den
 dazugehörenden Ausführungsbestimmungen des Departementes entsprechen. Im
 Schiffsausweis sind sie als Fahrgastschiffe zu kennzeichnen.320
 5 Unternehmen, die Schiffe nach Absatz 4 betreiben, müssen über ein Notfallkon-
@@ -5507,24 +5482,7 @@ die eine ausreichende Festigkeit sicherstellen, können anerkannt werden.
 3 Stark beanspruchte und besonders gefährdete Stellen eines Rafts, wie die Flanken
 
 und die Unterseite der Längsschläuche, sind zu verstärken.
-
-319
-
-Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 2275).
-320 Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 2275).
-321 Eingefügt durch Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
-(AS 2015 4351).
-322 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
-(AS 1998 1476).
-
-79
-
-747.201.1
 Art. 148c
-
-Schifffahrt
 
 Lenzeinrichtung
 
@@ -5536,6 +5494,22 @@ Sicherheitsleine, Beschläge
 1 An jedem Raft ist auf der Aussenseite eine straff gespannte Sicherheitsleine anzu-
 
 bringen.
+
+320
+
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+321 Eingefügt durch Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
+(AS 2015 4351).
+322 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+
+79
+
+747.201.1
+
+Schifffahrt
+
 2 Bug und Heck des Rafts müssen über Beschläge für die Befestigung von Fest-
 
 mache- oder Bergeseilen verfügen.
@@ -5567,9 +5541,6 @@ bereitgestellt oder in Betrieb genommen werden, wenn eine Konformitätsbewertung
 nach Artikel 148h durchgeführt wurde und die beteiligten Wirtschaftsakteure oder
 privaten Importeure ihre Pflichten nach den für sie geltenden Bestimmungen der
 EU-Sportboot-Richtlinie325 erfüllen:
-
-323
-
 a.
 
 Artikel 4 und dem in dieser Bestimmung genannten Anhang I;
@@ -5581,6 +5552,19 @@ Artikel 7–12; sowie
 c.
 
 Artikel 25 und dem in dieser Bestimmung genannten Anhang IX.
+
+2 Die Pflicht, die CE-Kennzeichnung anzubringen, gilt nicht. Soweit die CE-Kenn-
+
+zeichnung in Übereinstimmung mit den Vorschriften der EU bereits angebracht ist,
+kann sie belassen werden.
+3 Das Bundesamt für Verkehr bezeichnet im Einvernehmen mit dem Staatssekreta-
+
+riat für Wirtschaft die technischen Normen, die geeignet sind, die grundlegenden
+Anforderungen an Sportboote, an unvollständige Sportboote, an Sportboote, bei
+denen ein grösserer Umbau vorgenommen wird, oder an Bauteile in Bezug auf den
+Entwurf und den Bau von Sportbooten sowie in Bezug auf Geräuschemissionen zu
+
+323
 
 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
@@ -5594,16 +5578,6 @@ Binnenschifffahrtsverordnung
 
 747.201.1
 
-2 Die Pflicht, die CE-Kennzeichnung anzubringen, gilt nicht. Soweit die CE-Kenn-
-
-zeichnung in Übereinstimmung mit den Vorschriften der EU bereits angebracht ist,
-kann sie belassen werden.
-3 Das Bundesamt für Verkehr bezeichnet im Einvernehmen mit dem Staatssekreta-
-
-riat für Wirtschaft die technischen Normen, die geeignet sind, die grundlegenden
-Anforderungen an Sportboote, an unvollständige Sportboote, an Sportboote, bei
-denen ein grösserer Umbau vorgenommen wird, oder an Bauteile in Bezug auf den
-Entwurf und den Bau von Sportbooten sowie in Bezug auf Geräuschemissionen zu
 konkretisieren. Es lässt die technischen Normen mit Titel und Fundstelle im Bundesblatt veröffentlichen.
 4 Werden Sportboote, unvollständige Sportboote, Sportboote, bei denen ein grösse-
 
@@ -5636,22 +5610,7 @@ des Beschlusses Nr. 768/2008/EG328.
 2 Ist an der Konformitätsbewertung eine Konformitätsbewertungsstelle beteiligt, so
 
 ist deren Kennnummer am Sportboot oder am Bauteil anzubringen.
-
-326
-
-Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
-(AS 2015 4351).
-327 Siehe Fussnote zu Art. 2 Abs. 1 Bst. a Ziff. 15.
-328 Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008
-über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, Fassung gemäss ABl. L 218 vom
-13.8.2008, S. 82.
-
-81
-
-747.201.1
 Art. 148i329
-
-Schifffahrt
 
 Prüf- und Konformitätsbewertungsstellen
 
@@ -5659,6 +5618,15 @@ Prüf- und Konformitätsbewertungsstellen
 
 ten der EU-Sportboot-Richtlinie330 für die Konformitätsbewertung beizuziehen sind,
 müssen für den betreffenden Fachbereich:
+
+326
+327
+328
+
+329
+330
+331
+
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
@@ -5669,7 +5637,23 @@ b.
 von der Schweiz im Rahmen eines internationalen Abkommens anerkannt
 sein; oder
 
+Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
+(AS 2015 4351).
+Siehe Fussnote zu Art. 2 Abs. 1 Bst. a Ziff. 15.
+Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008
+über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, Fassung gemäss ABl. L 218 vom
+13.8.2008, S. 82.
+Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
+(AS 2015 4351).
+Siehe Fussnote zu Art. 2 Abs. 1 Bst. a Ziff. 15.
+SR 946.512
+
+81
+
+747.201.1
 c.
+
+Schifffahrt
 
 durch das Bundesrecht anderweitig ermächtigt sein.
 
@@ -5703,32 +5687,6 @@ Die technischen Unterlagen nach den Artikeln 7 Absatz 2 und 25 sowie dem in
 dieser Bestimmung genannten Anhang IX der EU-Sportboot-Richtlinie335 oder die
 zu ihrer Beurteilung erforderlichen Auskünfte sind den zuständigen Behörden in
 einer schweizerischen Amtssprache oder in Englisch vorzulegen beziehungsweise zu
-
-329
-330
-331
-332
-333
-334
-335
-
-82
-
-Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
-(AS 2015 4351).
-Siehe Fussnote zu Art. 2 Abs. 1 Bst. a Ziff. 15.
-SR 946.512
-Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
-(AS 2015 4351).
-Siehe Fussnote zu Art. 2 Abs. 1 Bst. a Ziff. 15.
-Eingefügt durch Ziff. I der V vom 2. Mai 2007 (AS 2007 2275). Fassung gemäss Ziff. I
-der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016 (AS 2015 4351).
-Siehe Fussnote zu Art. 2 Abs. 1 Bst. a Ziff. 15.
-
-Binnenschifffahrtsverordnung
-
-747.201.1
-
 erteilen. Bei Vorlage in Englisch kann die zuständige Behörde die teilweise oder
 vollständige Übersetzung in eine schweizerische Amtssprache verlangen.
 Art. 148l336
@@ -5741,7 +5699,30 @@ rer Umbau vorgenommen wurde, oder Bauteilen, die in Verkehr gebracht, auf dem
 Markt bereitgestellt oder in Betrieb genommen wurden, können die zuständigen
 Behörden Kontrollen auch ausserhalb der in Artikel 101 für periodische Prüfungen
 vorgeschriebenen Fristen durchführen. Die Kontrollen stellen sicher, dass diese
-Produkte den Vorschriften dieser Verordnung entsprechen. Zu diesem Zweck werden Stichproben durchgeführt und wird begründeten Hinweisen nachgegangen,
+Produkte den Vorschriften dieser Verordnung entsprechen. Zu diesem Zweck wer-
+
+332
+333
+334
+335
+336
+
+82
+
+Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
+(AS 2015 4351).
+Siehe Fussnote zu Art. 2 Abs. 1 Bst. a Ziff. 15.
+Eingefügt durch Ziff. I der V vom 2. Mai 2007 (AS 2007 2275). Fassung gemäss Ziff. I
+der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016 (AS 2015 4351).
+Siehe Fussnote zu Art. 2 Abs. 1 Bst. a Ziff. 15.
+Ursprünglich Art. 148k. Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit
+15. Febr. 2016 (AS 2015 4351).
+
+Binnenschifffahrtsverordnung
+
+747.201.1
+
+den Stichproben durchgeführt und wird begründeten Hinweisen nachgegangen,
 wonach Vorschriften dieser Verordnung nicht eingehalten sind.
 2 Im Rahmen der Marktüberwachung sind die zuständigen Behörden befugt, zum
 
@@ -5793,17 +5774,6 @@ Absätze 2–5 des Bundesgesetzes vom 12. Juni 2009337 über die Produktesicherh
 
 nahme nach Absatz 4 anordnen, geben sie dem betroffenen Wirtschaftsakteur oder
 dem privaten Importeur Gelegenheit zur Stellungnahme.
-336
-
-Ursprünglich Art. 148k. Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit
-15. Febr. 2016 (AS 2015 4351).
-337 SR 930.11
-
-83
-
-747.201.1
-
-Schifffahrt
 
 5 Besatzung
 Art. 149
@@ -5814,6 +5784,20 @@ Allgemeines
 
 nach Zahl und Eignung ausreichende Besatzung haben, um die Sicherheit der an
 Bord befindlichen Personen und der Schifffahrt zu gewährleisten.338
+
+337
+338
+
+SR 930.11
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+83
+
+747.201.1
+
+Schifffahrt
+
 2 Die Besatzungsmitglieder müssen mindestens 16 Jahre alt sein. Ein Mitglied muss
 
 den Schiffsführer vorübergehend ersetzen können und mit der Bedienung der Maschinenanlage vertraut sein.
@@ -5844,8 +5828,11 @@ auf Schiffen, die geschleppt werden
 c.
 
 auf Schubverbänden
-– mit einer totalen Tragfähigkeit bis 1000 t 1 Matrose
-– mit einer totalen Tragfähigkeit über 1000 t 2 Matrosen
+– mit einer totalen Tragfähigkeit bis 1000 t
+– mit einer totalen Tragfähigkeit über 1000 t
+
+1 Matrose
+2 Matrosen
 
 3 Er kann erhöht werden, wenn:
 
@@ -5870,21 +5857,14 @@ die Ladung während der Fahrt eine besondere Überwachung erfordert.
 
 Sichtverhältnissen während des Tages um einen Matrosen vermindert werden,
 sofern folgende Bedingungen erfüllt sind:
-a.
-
-338
 
 84
 
+a.
+
 das betreffende Schiff verkehrt zwischen Orten, von denen es jederzeit beobachtet werden kann. Auf den Sichtkontakt kann verzichtet werden, wenn
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
-(AS 1992 219).
-
-Binnenschifffahrtsverordnung
-
-747.201.1
-
 die Fahrt zwischen Abgangs- und Zielort auf andere geeignete Weise zuverlässig überwacht werden kann;
+
 b.
 
 die Fahrzeit zwischen Abgangs- und Zielort beträgt nicht mehr als
@@ -5895,7 +5875,11 @@ c.
 das Schiff muss im Steuerstand mit einem betriebsbereiten Funkgerät ausgerüstet sein, welches ununterbrochen den Kontakt zu einer Stelle des Betriebes an Land ermöglicht, die während der Fahrt des Schiffes ständig besetzt
 ist;
 
+Binnenschifffahrtsverordnung
+
 d.
+
+747.201.1
 
 am Zielort muss bei Ankunft des Schiffes eine Person zum Festmachen bereit stehen.339
 
@@ -5933,11 +5917,17 @@ b.
 Rafts unter 2,5 m Länge;
 
 c.342 Segelschiffe ohne Motor, deren Segelfläche 15 m2 oder weniger beträgt.343
+2bis Ungeachtet der Ausnahmen von Absatz 2 unterliegen Schiffe, die als Drachensegelbretter verwendet werden, der Versicherungspflicht nach Absatz 1.344
+3 Der Abschluss der vorgeschriebenen Haftpflichtversicherung ist durch einen Ver-
+
+sicherungsnachweis zu belegen.
+
 339
 340
 341
 342
 343
+344
 
 Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 2275).
@@ -5949,18 +5939,15 @@ Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
 
 85
 
 747.201.1
+Art. 154
 
 Schifffahrt
-
-2bis Ungeachtet der Ausnahmen von Absatz 2 unterliegen Schiffe, die als Drachensegelbretter verwendet werden, der Versicherungspflicht nach Absatz 1.344
-3 Der Abschluss der vorgeschriebenen Haftpflichtversicherung ist durch einen Ver-
-
-sicherungsnachweis zu belegen.
-Art. 154
 
 Versicherer
 
@@ -6004,7 +5991,8 @@ bei Drachensegelbrettern.349
 
 Sie hat die Haftpflicht der Veranstalter, Teilnehmer und Hilfspersonen für Schäden
 von Schiffen, an Zuschauern und unbeteiligten Dritten zu decken, soweit sie nicht
-344
+durch die Haftpflichtversicherung der beteiligten Schiffe gedeckt ist. Die Bewilligungsbehörde setzt die Mindestversicherung nach den Umständen fest. Die Versicherungssummen dürfen nicht geringer sein als bei der ordentlichen Versicherung.
+
 345
 346
 347
@@ -6013,8 +6001,6 @@ von Schiffen, an Zuschauern und unbeteiligten Dritten zu decken, soweit sie nich
 
 86
 
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
 (AS 1992 219).
 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
@@ -6028,10 +6014,9 @@ Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 
 Binnenschifffahrtsverordnung
 
-747.201.1
-
-durch die Haftpflichtversicherung der beteiligten Schiffe gedeckt ist. Die Bewilligungsbehörde setzt die Mindestversicherung nach den Umständen fest. Die Versicherungssummen dürfen nicht geringer sein als bei der ordentlichen Versicherung.
 Art. 155a350
+
+747.201.1
 
 Versicherungsverträge der Konzessionierten
 
@@ -6830,11 +6815,8 @@ JU
 2. Kennzeichen des Bundes
 Schiffe des Bundes werden mit einem grossen Buchstaben und nachfolgenden Zahlen wie folgt gekennzeichnet:
 Schiffe der Verwaltung
-
 A
-
 Schiffe der Armee
-
 M
 
 3. Besondere Kennzeichen
@@ -6869,7 +6851,7 @@ und gemäss Ziff. II Abs. 3 der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 201
 
 Schifffahrt
 
-Beispiel:
+Beispiel
 – Streifen rot
 – Ziffern im Streifen
 weiss
@@ -6879,7 +6861,6 @@ weiss
 Schiffe mit ausländischem Standort tragen die Kantons-Initialen und nachfolgende Zahlen, einen senkrechten schwarzen Streifen von 4 cm Breite und
 den Buchstaben Z. Der schwarze Streifen enthält die Ziffern des Verfallmonats und die beiden letzten Ziffern des Verfalljahres. Diese Ziffern sind
 weiss und 3 cm hoch.
-
 Beispiel:
 – Streifen schwarz
 – Ziffern im Streifen
@@ -7508,8 +7489,7 @@ oder
 
 A.2
 
-Verbot der Durchfahrt für Schiffe mit
-Maschinenantrieb
+Verbot der Durchfahrt für Schiffe mit Maschinenantrieb
 
 A.3
 
@@ -7570,8 +7550,7 @@ Binnenschifffahrtsverordnung
 
 A.12
 
-Verbot, ausserhalb der angezeigten
-Begrenzungen zu fahren
+Verbot, ausserhalb der angezeigten Begrenzungen zu fahren
 
 A.13
 
@@ -7587,8 +7566,7 @@ Badeverbot
 B. Gebotszeichen
 B.1
 
-Gebot, die durch den Pfeil angegebene
-Richtung einzuschlagen
+Gebot, die durch den Pfeil angegebene Richtung einzuschlagen
 
 B.2
 
@@ -7601,9 +7579,7 @@ anzuhalten
 
 B.3
 
-Gebot, die in Stundenkilometern (km/h)
-angegebene Geschwindigkeit nicht zu
-überschreiten
+Gebot, die in Stundenkilometern (km/h) angegebene Geschwindigkeit nicht zu überschreiten
 
 B.4
 
@@ -7662,8 +7638,7 @@ oder
 
 D.2
 
-Empfehlung, sich auf der mit «grün»
-bezeichneten Fahrwasserseite zu halten
+Empfehlung, sich auf der mit «grün» bezeichneten Fahrwasserseite zu halten
 
 E. Hinweiszeichen
 E.1
@@ -7781,8 +7756,7 @@ rot bemalt oder unbemalt
 G.2
 
 Fahrwasserbezeichnung
-Zylinder rot bemalt oder
-unbemalt
+Zylinder rot bemalt oder unbemalt
 
 oder
 
@@ -8818,11 +8792,10 @@ Binnenschifffahrtsverordnung
 
 747.201.1
 
+Muster 1
 Schiffsausweis für die ordentliche Zulassung von Schiffen unter
 kantonaler Aufsicht, Kollektivschiffsausweis und Schiffsausweis für
 Schiffe, für die keine Zollveranlagung durchgeführt wurde
-
-Muster 1
 
 143
 
@@ -8995,7 +8968,6 @@ Schifffahrt
 Binnenschifffahrtsverordnung
 
 Muster 2
-
 Schiffsausweis für Schiffe eidgenössisch
 konzessionierter Schifffahrtsunternehmen
 Schweizerische Eidgenossenschaft
@@ -9632,16 +9604,13 @@ Für Zwischenwerte x/L wird p durch lineare Interpolation bestimmt.
 Der für s eingesetzte Wert darf jedoch
 – vorn
 für Zone 2
-für Zone 3
-– hinten
-für Zone 2
-für Zone 3
-
 200 cm
+für Zone 3
 100 cm
+– hinten für Zone 2
 100 cm
+für Zone 3
 50 cm
-
 nicht überschreiten.
 Ist k2 × se2 grösser als k1 × se1, so wird für k2 × se2 der Wert k1 × se1 eingesetzt.
 3.
@@ -9664,16 +9633,15 @@ Der für h eingesetzte Wert darf für Zone 2 0,72 m und für Zone 3
 0,36 m keinesfalls überschreiten.
 H die charakteristische Wellenhöhe. Sie beträgt
 für Zone 2
-1,20 m
+1.20 m
 für Zone 3
-0,60 m
-Wenn
-
-158
-
+0.60 m
 b
+Wenn
 kleiner ist als 0,6, wird die wirksame Länge le gleich Null.
 B
+
+158
 
 747.201.1
 
@@ -9688,30 +9656,37 @@ sich nach dem Verhältnis der Laderaumbreite an Deck (b) zur Schiffsbreite
 Erhöhung (cm)
 
 b/B
+
+0,5
+
+0,6
+
+0,7
+
+0,8
+
+0,9
+
+1,0
+
 in Zone 2
 in Zone 3
 
-0,5
 25
 12,5
 
-0,6
 30
 15
 
-0,7
 34
 17
 
-0,8
 37
 18,5
 
-0,9
 39
 19,5
 
-1,0
 40
 20
 
@@ -9781,11 +9756,19 @@ kann
 –
 –
 –
+–
+–
+–
+–
 
 Anker mit Trosse oder Kette
 Tauwerk
 Schöpfer oder Eimer*
 Bootshaken
+Ruder oder Paddel
+Notflagge
+Hupe oder Horn
+Feuerlöscher mit 2 kg Inhalt, sofern ein eingebauter Motor vorhanden ist**
 
 421
 
@@ -9794,22 +9777,13 @@ Bootshaken
 Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219), Ziff. II Abs. 2 der
 V vom 8. April 1998 (AS 1998 1476), Ziff. II Abs. 1 vom 9. März 2001 (AS 2001 1089),
 Ziff. II Abs. 2 der V vom 2. Mai 2007 (AS 2007 2275), Ziff. II der V vom 18. Juni 2008
-(AS 2008 3221), Ziff. II Abs. 1 der V vom 15. Jan. 2014 (AS 2014 261) und Ziff. II
-Abs. 3 der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016 (AS 2015 4351).
+(AS 2008 3221), Ziff. II Abs. 1 der V vom 15. Jan. 2014 (AS 2014 261), Ziff. II Abs. 3
+der V vom 14. Okt. 2015 (AS 2015 4351). Die Berichtigung vom 22. Nov. 2016 betrifft
+nur den französischen Text (AS 2016 4145).
 
 Binnenschifffahrtsverordnung
 
-–
-–
-–
-–
-
 747.201.1
-
-Ruder oder Paddel
-Notflagge
-Hupe oder Horn
-Feuerlöscher mit 2 kg Inhalt, sofern ein eingebauter Motor vorhanden ist**
 
 5. Motorschiffe mit mehr als 30 kW Antriebsleistung
 –
@@ -9870,18 +9844,19 @@ des Herstellers sind zu beachten.
 Durchmesser 8 mm);
 – 1 Kappmesser (jeder Bootsführer);
 – 1 Bergeleine, ca. 3 m lang (jeder Bootsführer);
-161
-
-747.201.1
-
-Schifffahrt
-
 – 1 Typenschild mit Angaben über den Hersteller, das Herstellungsjahr, die Baunummer, den Bootstyp sowie den Nenndruck der Luftkammern.
 2 Jede Person an Bord eines Rafts trägt folgende Ausrüstung:
 
 – 1 gut passende Schwimmhilfe nach Artikel 134a;
 – 1 gut passender Helm (in der Regel bei Einsatz auf Wildwasser der Stufe III****
 oder höher);
+
+161
+
+747.201.1
+
+Schifffahrt
+
 – 1 Kälteschutzanzug (in der Regel bei Einsatz auf Wildwasser der Stufe III****
 oder höher oder Wassertemperaturen unter 15° C);
 – 1 Paddel (für jede Person, die aktiv raftet).
@@ -10075,13 +10050,9 @@ Anhang 19428
 Prüfungsprogramme
 A. Prüfungsprogramm für Führerausweis der Kategorie A
 1
-
 Theoretische Prüfung
-
 11
-
 Schifffahrtsrecht
-
 111
 
 Gesetze und Verordnungen
@@ -10098,11 +10069,9 @@ Grundlagen der Schiffsführung429
 – Fahren auf Fliessgewässern
 
 2
-
-Praktische Prüfung
-
 21
 
+Praktische Prüfung
 Seemannschaft
 
 211
@@ -10134,6 +10103,20 @@ Schiff auf Grund setzen
 Beurteilung des Wetters und allfällig notwendiger Massnahmen
 Ankermanöver
 
+23
+24
+
+Klarmachen des Schiffes zur Fahrt
+Fahren
+
+241
+242
+243
+
+Ab- und Anlegen an Steg Steuerbord und Backbord voraus und rückwärts
+Manövrieren auf engem Raum
+Bug- und Hecklandung
+
 428
 
 Eingefügt durch Ziff. II der V vom 11. Sept. 1991(AS 1992 219). Bereinigt gemäss
@@ -10148,26 +10131,11 @@ Ziff. II Abs. 2 der V vom 2. Mai 2007 (AS 2007 2275), Ziff. II Abs. 1 der V vom
 
 Schifffahrt
 
-23
-
-Klarmachen des Schiffes zur Fahrt
-
-24
-
-Fahren
-
-241
-242
-243
 244
-245
-246
-
-Ab- und Anlegen an Steg Steuerbord und Backbord voraus und rückwärts
-Manövrieren auf engem Raum
-Bug- und Hecklandung
 Mann über Bord
+245
 Fahren auf verschiedenen Kursen
+246
 Auf Fliessgewässern: Aufdrehen, Landen in der Strömung und im «Hinterwasser»
 
 B. Prüfungsprogramm für Führerausweis der Kategorie B
@@ -10176,13 +10144,9 @@ Ausführungsbestimmungen des Departementes.
 
 C. Prüfungsprogramm für Führerausweis der Kategorie C
 1
-
 Theoretische Prüfung
-
 11
-
 Schifffahrtsrecht
-
 111
 
 Gesetze, Verordnungen und Reglemente
@@ -10220,27 +10184,20 @@ Sicherheit an Bord
 Fahrkunde
 
 14
-141
 
 Navigation
+
+141
+
 Gewässerkenntnis (nur für den Bodensee, Untersee und Rhein zwischen
 Stein am Rhein und Schaffhausen)
-
-430
-
-168
-
-SR 747.201.7
-
-Binnenschifffahrtsverordnung
+Kurs
+Navigationsmittel
+Wetterkunde
 
 142
 143
 144
-
-Kurs
-Navigationsmittel
-Wetterkunde
 
 15
 
@@ -10252,16 +10209,21 @@ Transport- und Rechnungswesen
 Fahrplan
 Sondertransporte
 
+430
+
+168
+
+SR 747.201.7
+
+Binnenschifffahrtsverordnung
+
 2
-
-Praktische Prüfung
-
 21
-
-Arbeit im Ruderhaus
 
 747.201.1
 
+Praktische Prüfung
+Arbeit im Ruderhaus
 – Geradeausfahrt
 – Ablegen Steuerbord und Backbord
 – Anlegen Steuerbord und Backbord aus Vorausfahrt (bei Zweischraubenschiffen auch mit nur einem Motor)
@@ -10274,6 +10236,7 @@ Auf Fliessgewässern zusätzlich:
 – Bug zu Berg anhalten
 – Bug zu Tal anhalten
 – Bug zu Tal an- und ablegen
+
 22
 
 Fahrt bei unsichtigem Wetter
@@ -10281,11 +10244,9 @@ Fahrt bei unsichtigem Wetter
 – Radar als Navigationshilfe (sofern nicht Inhaber eines amtlichen Radarpatentes oder einer amtlichen Radarfahrtberechtigung)
 
 23
-
-Seemännische Arbeiten
-
 24
 
+Seemännische Arbeiten
 Sicherheitsrolle
 
 241
@@ -10311,12 +10272,6 @@ Hilfe an Schiffe in Not
 248
 249
 
-169
-
-747.201.1
-
-Schifffahrt
-
 D. Prüfungsprogramm für Führerausweis der Kategorie D
 1
 
@@ -10333,8 +10288,12 @@ Gesetze und Verordnungen
 – Verordnung über die Schifffahrt auf schweizerischen Gewässern
 (Binnenschifffahrtsverordnung)
 – Reglemente und Ordnungen für die Grenzgewässer
+169
 
+747.201.1
 112
+
+Schifffahrt
 
 Grundlagen der Schiffsführung431
 – Seemannschaft
@@ -10410,41 +10369,22 @@ Binnenschifffahrtsverordnung
 
 747.201.1
 Anhänge 20–26432
+Anhang 26a433
+Anhang 27–31434
 
 432
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Aufgehoben
 durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
 (AS 2015 4351).
+433 Eingefügt durch Ziff. II Abs. 4 der V vom 2. Mai 2007 (AS 2007 2275). Aufgehoben
+durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
+(AS 2015 4351).
+434 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Aufgehoben
+durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
+(AS 2015 4351).
 
 171
-
-747.201.1
-
-Schifffahrt
-
-Anhang 26a433
-
-433
-
-172
-
-Eingefügt durch Ziff. II Abs. 4 der V vom 2. Mai 2007 (AS 2007 2275). Aufgehoben
-durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
-(AS 2015 4351).
-
-Binnenschifffahrtsverordnung
-
-747.201.1
-Anhang 27–31434
-
-434
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Aufgehoben
-durch Ziff. II Abs. 4 der V vom 14. Okt. 2015, mit Wirkung seit 15. Febr. 2016
-(AS 2015 4351).
-
-173
 
 747.201.1
 
@@ -10482,7 +10422,7 @@ gemäss Ziff. II Abs. 3 der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 436 Siehe Fussnote zu zu Art. 2 Abs. 1 Bst. a Ziff. 15.
 
-174
+172
 
 Binnenschifffahrtsverordnung
 
@@ -10530,7 +10470,7 @@ frei. Es muss aber mindestens die unter Absatz 1 aufgeführten Angaben enthalten
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
 Ziff. II Abs. 3 der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016 (AS 2015 4351).
 
-175
+173
 
 747.201.1
 
@@ -10582,7 +10522,7 @@ Das Satnav-Gerät muss im Steuerhaus im normalen Blickfeld des Schiffsführers f
 
 438
 
-176
+174
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
