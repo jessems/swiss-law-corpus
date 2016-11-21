@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Ordonnance du 8 novembre 1978 sur la navigation dans les eaux suisses (Ordonnance sur la navigation intérieure, ONI)"
 short: "ONI"
 lang: "fr"
-version: "2016-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20160315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20160315-fr-pdf-a.pdf"
+version: "2016-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20161122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20161122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la navigation dans les eaux suisses
 747.201.1
 
 (Ordonnance sur la navigation intérieure, ONI)1
-du 8 novembre 1978 (Etat le 15 mars 2016)
+du 8 novembre 1978 (Etat le 22 novembre 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 24b, al. 5 et 6, et l’art. 56 de la loi fédérale du 3 octobre 1975
@@ -216,11 +216,11 @@ ou des secteurs d’un bateau qui sont aménagés de manière à empêcher
 la pénétration de l’eau;
 10.19le terme «étanche aux éclaboussures et aux intempéries» désigne les
 éléments de construction, les dispositifs ou les secteurs d’un bateau qui
-dans les conditions habituelles ne laissent pénétrer qu’une quantité
-d’eau insignifiante;
+
 15
 16
 17
+
 18
 19
 
@@ -229,7 +229,9 @@ d’eau insignifiante;
 Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3221; 2009 3437).
 La norme SN EN ISO 8666 peut être obtenue auprès de l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-RS 747.201.3
+[RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313,
+2008 301. RO 2015 4401 art. 20]. Voir actuellement l’art. 2 let. j de l’O du 14 oct. 2015
+sur les moteurs de bateaux; OMBat (RS 747.201.3).
 Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3221).
 Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
@@ -239,6 +241,8 @@ O sur la navigation intérieure
 
 747.201.1
 
+dans les conditions habituelles ne laissent pénétrer qu’une quantité
+d’eau insignifiante;
 11.20le terme «appareil Satnav» désigne un appareil de navigation par satellite; il inclut les appareils fonctionnant avec les systèmes de positionnement par satellite GPS, GLONASS et Galileo.
 
 20
@@ -268,14 +272,14 @@ Suisse dans le cadre d’une activité commerciale;
 de marchandises qui remplit par analogie les conditions du transport
 professionnel conformément à l’art. 2, al. 1, let. b, de la loi du 20 mars
 2009 sur le transport de voyageurs23 et à ses dispositions d’exécution;
-3.24 le terme «navigation au radar» désigne une course par temps bouché
+24
+3. le terme «navigation au radar» désigne une course par temps bouché
 lors de laquelle la vitesse du bateau est plus élevée que ce que permettent les conditions de visibilité et lors de laquelle le radar est utilisé pour
 conduire le véhicule:
 4.25 le terme «mise sur le marché» désigne la première mise à disposition
 d’un produit sur le marché conformément au ch. 1;
 5.26 le terme «transformation importante d’un bateau» désigne la transformation d’un bateau de sport qui modifie le mode de propulsion du bateau, suppose une modification importante du moteur ou modifie le bateau à un tel point que les exigences essentielles applicables en matière
 de sécurité et d’environnement qui sont définies dans la directive
-2013/53/UE et dans la présente ordonnance peuvent ne pas être respectées;
 
 Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
 (RO 2014 261).
@@ -297,6 +301,7 @@ Introduit par le ch. I de l’O du 14 oct. 2015, en vigueur depuis le 15 fév. 2
 
 Navigation
 
+2013/53/UE et dans la présente ordonnance peuvent ne pas être respectées;
 6.27 le terme «opérateur économique» désigne le fabricant, le mandataire,
 l’importateur ou le commerçant;
 7.28 le terme «mandataire» désigne toute personne physique ou morale établie dans l’Union européenne ou en Suisse ayant reçu mandat écrit d’un
@@ -335,10 +340,6 @@ Devoirs de l’équipage et des autres personnes se trouvant à bord
 
 les limites de sa responsabilité. Ils doivent contribuer à l’observation de la présente
 ordonnance.
-2 Toute personne se trouvant à bord est tenue de se conformer aux ordres qui lui sont
-
-donnés par le conducteur dans l’intérêt de la sécurité de la navigation et de l’ordre à
-bord.
 
 27
 28
@@ -361,9 +362,13 @@ Introduit par le ch. I de l’O du 14 oct. 2015, en vigueur depuis le 15 fév. 2
 
 O sur la navigation intérieure
 
-Art. 5
-
 747.201.1
+
+2 Toute personne se trouvant à bord est tenue de se conformer aux ordres qui lui sont
+
+donnés par le conducteur dans l’intérêt de la sécurité de la navigation et de l’ordre à
+bord.
+Art. 5
 
 Devoir général de vigilance
 
@@ -424,16 +429,17 @@ Protection des signaux de la voie navigable
 1 Il est interdit d’enlever, de modifier, d’endommager, de rendre impropres à leur
 
 destination les signaux de la voie navigable, ou de s’y amarrer.
-2 Celui qui endommage un signal de la voie navigable doit en aviser sans délai la
-
-police.
 
 7
 
 747.201.1
-Art. 10
 
 Navigation
+
+2 Celui qui endommage un signal de la voie navigable doit en aviser sans délai la
+
+police.
+Art. 10
 
 Protection des eaux
 
@@ -486,7 +492,6 @@ Lorsqu’un bateau est échoué ou coulé et qu’il en résulte un danger pour 
 de la navigation, les signaux prévus aux art. 26 et 29 doivent être montrés et les
 mesures propres à écarter le danger, prises immédiatement. S’il n’est pas possible de
 le faire, la police sera avisée sans délai.
-
 32
 
 8
@@ -3507,10 +3512,7 @@ en Suisse, des catégories B, C et E.
 théorique ou pratique, le permis de conduire suisse de leur canton de domicile. Le
 permis doit provenir d’un Etat qui impose les mêmes exigences que la Suisse en matière de formation et d’examen et qui accorde la réciprocité aux détenteurs de permis
 de conduire suisses.
-3 L’OFT tient une liste de ces Etats. Il détermine les catégories de permis internatio-
 
-nal ou étranger qui peuvent être converties en une catégorie similaire du permis
-suisse et précise si le champ d’application doit être restreint.
 173
 174
 175
@@ -3520,7 +3522,7 @@ suisse et précise si le champ d’application doit être restreint.
 
 Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
 (RO 2014 261).
-www.bav.admin.ch > Thèmes > Navigation > Conventions internationales
+www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Conventions internationales > Règlement relatif au personnel de la navigation sur le Rhin.
 Introduit par le ch. I de l’O du 14 oct. 2015, en vigueur depuis le 15 fév. 2016
 (RO 2015 4351).
 RS 747.224.221
@@ -3535,6 +3537,10 @@ Introduit par le ch. I de l’O du 8 avr. 1998, en vigueur depuis le 15 mai 1998
 
 Navigation
 
+3 L’OFT tient une liste de ces Etats. Il détermine les catégories de permis internatio-
+
+nal ou étranger qui peuvent être converties en une catégorie similaire du permis
+suisse et précise si le champ d’application doit être restreint.
 4 Lors de l’obtention du permis suisse, le candidat doit satisfaire aux conditions mé-
 
 dicales figurant à l’art. 82. Au moment de l’obtention du permis suisse, le candidat
@@ -3583,7 +3589,6 @@ Permis de bateaux soumis à des signes distinctifs
 Les bateaux qui doivent être pourvus de signes distinctifs (art. 16) ainsi que les
 bateaux des entreprises au bénéfice d’une concession fédérale nécessitent un permis
 de navigation.
-
 179
 180
 
@@ -4871,10 +4876,11 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1
 Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
 Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
 (RO 2014 261).
-RS 747.224.131. Ce texte n’est publié ni au RO ni au RS. Des tirés à part peuvent être
-obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne. Le texte peut
-également être consulté sur le site Internet de l’OFT sous www.bav.admin.ch >
-Références > Conventions internationales > Règlement de visite des bateaux du Rhin.
+RS 747.224.131. Ce texte n’est publié au RO. Commande: Office fédérale des
+constructions et de la logistique, Vente des publications fédérales, 3003 Berne,
+www.publicationsfederales.admin.ch. Téléchargement: www.oft.admin.ch > Droit >
+Autres bases légales et prescriptions > Conventions internationales > Règlement de visite
+des bateaux du Rhin.
 
 O sur la navigation intérieure
 
@@ -6723,7 +6729,8 @@ Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 20
 (RO 2007 2275).
 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
-RS 747.201.3
+[RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313,
+2008 301. RO 2015 4401 art. 20]. Voir actuellement l’OMBat (RS 747.201.3).
 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
@@ -8033,13 +8040,10 @@ large
 Exemple:
 Signalisation d’un haut-fonds à proximité
 de la rive
-– côté large:
-cylindres
+– côté large: cylindres
+– côté terre: cônes
 
 hauts-fonds
-
-– côté terre:
-cônes
 
 terre
 
@@ -8052,18 +8056,17 @@ chenal
 Signalisation d’un chenal dans une zone de
 hauts-fonds
 
-126
-
 vena
 nt du
 
-– côté gauche vu du large:
-cylindres rouges
+– côté gauche vu du large: cylindres
+rouges
 
 large
 
-– côté droit vu du large:
-cônes verts
+– côté droit vu du large: cônes verts
+
+126
 
 hauts-fonds
 
@@ -8145,10 +8148,11 @@ navigation du Rhin du 1er décembre 1993411.
 
 411
 
-RS 747.224.111. Ce texte n’est publié ni au RO ni au RS. Des tirés à part peuvent être
-obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne
-(www.publicationsfederales.ch). Le texte peut également être consulté sur le site Internet
-de l’OFT sous www.bav.admin.ch > Références > Conventions internationales > Règlement de police pour la navigation du Rhin.
+RS 747.224.111. Ce texte n’est publié au RO. Commande: Office fédérale des
+constructions et de la logistique, Vente des publications fédérales, 3003 Berne,
+www.publicationsfederales.admin.ch. Téléchargement: www.oft.admin.ch > Droit >
+Autres bases légales et prescriptions > Conventions internationales > Règlement de police
+pour la navigation du Rhin.
 
 127
 
@@ -10037,6 +10041,8 @@ Cordages
 –
 –
 
+425
+
 Ancre avec corde ou chaîne
 Cordages
 Seau*
@@ -10044,37 +10050,39 @@ Gaffe
 Rame ou pagaie, si le bateau peut être mû ou gouverné ainsi
 Pavillon de détresse
 Klaxon ou corne
-Extincteur d’un contenu de 2 kg si le bateau est motorisé**
-
-4. Bateaux à moteur jusqu’à 30 kW de puissance propulsive
-– Ancre avec corde ou chaîne
-– Cordages
-425
+Extincteur d’un contenu de 2 kg si le bateau est pourvu d’un moteur fixe**
 
 Mise à jour selon le ch. II des O du 11 sept. 1991 (RO 1992 219), du 8 avr. 1998
 (RO 1998 1476), le ch. II al. 1 de l’O du 9 mars 2001 (RO 2001 1089), le ch. II al. 2 de
 l’O du 2 mai 2007 (RO 2007 2275), le ch. II de l’O du 18 juin 2008 (RO 2008 3221), le
 ch. II al. 1 de l’O du 15 janv. 2014 (RO 2014 261) et le ch. II al. 3 de l’O du 14 oct. 2015,
-en vigueur depuis le 15 fév. 2016 (RO 2015 4351).
+en vigueur depuis le 15 fév. 2016 (RO 2015 4351). Erratum du 22 nov. 2016
+(RO 2016 4145).
 
 161
 
 747.201.1
-–
-–
-–
-–
-–
-–
 
 Navigation
 
+4. Bateaux à moteur jusqu’à 30 kW de puissance propulsive
+–
+–
+–
+–
+–
+–
+–
+–
+
+Ancre avec corde ou chaîne
+Cordages
 Ecope ou seau*
 Gaffe
 Rame ou pagaie
 Pavillon de détresse
 Klaxon ou corne
-Extincteur d’un contenu de 2 kg si le bateau est motorisé**
+Extincteur d’un contenu de 2 kg si le bateau est pourvu d’un moteur fixe**
 
 5. Bateaux à moteur de plus de 30 kW de puissance propulsive
 –
@@ -10095,7 +10103,7 @@ Gaffe
 Rame ou pagaie, si le bateau peut être mû ou gouverné ainsi
 Pavillon de détresse
 Klaxon ou corne
-Extincteur d’un contenu de 2 kg si le bateau est motorisé**
+Extincteur d’un contenu de 2 kg si le bateau est pourvu d’un moteur fixe**
 
 6. Bateaux à marchandises et engins flottants motorisés
 –
@@ -10129,6 +10137,12 @@ bateau dispose d’une installation à gaz ou d’un équipement de cuisine ou d
 *** Les bateaux à marchandises doivent être munis d’une boussole dont l’indicateur est
 influencé le moins possible par les variations de charge. Il y a lieu de tenir compte des indications d’installation du fabricant.
 
+162
+
+O sur la navigation intérieure
+
+747.201.1
+
 7. Rafts
 1 Chaque raft ou convoi de rafts doit comporter l’équipement suivant:
 
@@ -10136,12 +10150,6 @@ influencé le moins possible par les variations de charge. Il y a lieu de tenir 
 – 1 sac de repêchage avec une ligne de vie d’au moins 20 m de longueur (diamètre
 minimal de 8 mm);
 – 1 couteau pliant (chaque conducteur de raft);
-162
-
-O sur la navigation intérieure
-
-747.201.1
-
 – 1 drisse de sauvetage, d’une longueur d’environ 3 m (chaque conducteur de raft);
 – 1 plaquette indiquant le fabricant, l’année de fabrication, le numéro de construction, le type de raft et la pression nominale des compartiments à air.
 2 Chaque personne à bord d’un raft porte l’équipement suivant:
@@ -10172,9 +10180,6 @@ relatives
 la construction des bateaux et les dispositions d’exécution y relatives
 – pharmacie
 – avertisseur sonore selon les art. 33 et 132
-– compas
-– feux de secours
-
 426
 
 RS 747.201.7
@@ -10182,21 +10187,29 @@ RS 747.201.7
 163
 
 747.201.1
-
-Navigation
-
-Annexe 16427
-
-427
+– compas
+– feux de secours
 
 164
 
-Introduite par le ch. II de l’O du 11 sept. 1991 (RO 1992 219). Abrogée par le ch. II al. 1
-de l’O du 8 avr. 1998, avec effet au 15 mai 1998 (RO 1998 1476).
+Navigation
 
 O sur la navigation intérieure
 
 747.201.1
+Annexe 16427
+
+427
+
+Introduite par le ch. II de l’O du 11 sept. 1991 (RO 1992 219). Abrogée par le ch. II al. 1
+de l’O du 8 avr. 1998, avec effet au 15 mai 1998 (RO 1998 1476).
+
+165
+
+747.201.1
+
+Navigation
+
 Annexe 17428
 (art. 129)
 
@@ -10220,12 +10233,11 @@ www.ekas.admin.ch > Documentation > Service des commandes > Directives CFST. Ell
 peut être commandée à la même adresse Internet ou à l’adresse postale CFST, Case postale, 6002 Lucerne.
 430 RS 747.201.7
 
-165
+166
+
+O sur la navigation intérieure
 
 747.201.1
-
-Navigation
-
 Annexe 18431
 (art. 138a et 148f)
 
@@ -10275,8 +10287,6 @@ c.
 
 431
 
-166
-
 pour les bateaux pneumatiques, la formule est:
 S
 p
@@ -10290,9 +10300,11 @@ de l’O du 8 avr. 1998 (RO 1998 1476), le ch. II al. 1 de l’O du 9 mars 2001
 (RO 2001 1089) et le ch. II al. 2 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
-O sur la navigation intérieure
+167
 
 747.201.1
+
+Navigation
 
 dans la formule:
 Li est, en m, la longueur maximale à l’intérieur du raft, mesurée à l’endroit
@@ -10331,11 +10343,11 @@ au moins.
 Les bateaux à voile doivent offrir un espace suffisant pour un maniement sûr
 des voiles et de la barre.
 
-167
+168
 
 747.201.1
 
-Navigation
+O sur la navigation intérieure
 
 Annexe 19432
 (art. 86, al. 1)
@@ -10408,13 +10420,13 @@ al. 2 de l’O du 2 mai 2007 (RO 2007 2275), le ch. II al. 2 de l’O du 15 janv
 (RO 2015 4351).
 433 Le candidat peut être interrogé sur cette matière au cours de l’examen pratique.
 
-168
+169
 
-O sur la navigation intérieure
+747.201.1
 
 23
 
-747.201.1
+Navigation
 
 Préparation du bateau pour naviguer
 
@@ -10485,14 +10497,15 @@ Installations des machines
 
 434
 
+170
+
 RS 747.201.7
 
-169
+O sur la navigation intérieure
 
-747.201.1
 124
 
-Navigation
+747.201.1
 
 Installations de bord, aménagement et équipement
 
@@ -10545,12 +10558,6 @@ Travail dans la timonerie
 
 22
 
-Navigation par temps bouché
-–
-–
-
-170
-
 course en ligne droite
 départ tribord et bâbord
 accostage tribord et bâbord avec approche en marche avant (aussi avec
@@ -10568,12 +10575,18 @@ s’arrêter cap à l’aval
 –
 accoster et partir cap à l’aval
 
+Navigation par temps bouché
+–
+–
+
 au compas et à l’appareil Satnav
 au radar à titre d’aide à la navigation (pour autant que le conducteur ne
 soit pas titulaire d’une patente radar ou d’une autorisation officielle de
 naviguer au radar).
 
-O sur la navigation intérieure
+171
+
+747.201.1
 
 23
 
@@ -10610,7 +10623,7 @@ D.
 1
 11
 
-747.201.1
+Navigation
 
 Programme d’examen pour les permis de conduire de la
 catégorie D
@@ -10649,13 +10662,13 @@ Point par relèvement
 
 435
 
+172
+
 Le candidat peut être interrogé sur cette matière au cours de l’examen pratique.
 
-171
+O sur la navigation intérieure
 
 747.201.1
-
-Navigation
 
 22
 
@@ -10700,42 +10713,30 @@ Hisser et amener les voiles à la bouée et en route
 Virer de bord vent devant et vent arrière
 Accostage et départ d’une bouée ou d’un débarcadère
 
-172
-
-O sur la navigation intérieure
-
-747.201.1
-Annexes 20 à 26436
-
-436
-
-Introduites par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Abrogées par le
-ch. II al. 4 de l’O du 14 oct. 2015, avec effet au 15 fév. 2016 (RO 2015 4351).
-
 173
 
 747.201.1
 
 Navigation
 
-Annexe 26a437
+Annexes 20 à 26436
 
-437
+436
 
 174
 
-Introduite par le ch. II al. 4 de l’O du 2 mai 2007 (RO 2007 2275). Abrogée par le ch. II
-al. 4 de l’O du 14 oct. 2015, avec effet au 15 fév. 2016 (RO 2015 4351).
+Introduites par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Abrogées par le
+ch. II al. 4 de l’O du 14 oct. 2015, avec effet au 15 fév. 2016 (RO 2015 4351).
 
 O sur la navigation intérieure
 
 747.201.1
-Annexes 27 à 31438
+Annexe 26a437
 
-438
+437
 
-Introduites par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Abrogées par le
-ch. II al. 4 de l’O du 14 oct. 2015, avec effet au 15 fév. 2016 (RO 2015 4351).
+Introduite par le ch. II al. 4 de l’O du 2 mai 2007 (RO 2007 2275). Abrogée par le ch. II
+al. 4 de l’O du 14 oct. 2015, avec effet au 15 fév. 2016 (RO 2015 4351).
 
 175
 
@@ -10743,6 +10744,18 @@ ch. II al. 4 de l’O du 14 oct. 2015, avec effet au 15 fév. 2016 (RO 2015 4351
 
 Navigation
 
+Annexes 27 à 31438
+
+438
+
+176
+
+Introduites par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Abrogées par le
+ch. II al. 4 de l’O du 14 oct. 2015, avec effet au 15 fév. 2016 (RO 2015 4351).
+
+O sur la navigation intérieure
+
+747.201.1
 Annexe 32439
 (art. 100, al. 2 et 4)
 
@@ -10777,11 +10790,12 @@ Introduite par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle 
 le ch. II al. 3 de l’O du 14 oct. 2015, en vigueur depuis le 15 fév. 2016 (RO 2015 4351).
 440 Cf. note de bas de page de l’art. 2, al. 1, let. a, ch. 15
 
-176
-
-O sur la navigation intérieure
+177
 
 747.201.1
+
+Navigation
+
 Annexe 33441
 (art. 100, al. 4)
 
@@ -10825,14 +10839,14 @@ l’inspection d’admission. Ce procès-verbal doit cependant contenir les indi
 
 441
 
+178
+
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur le
 ch. II al. 3 de l’O du 14 oct. 2015, en vigueur depuis le 15 fév. 2016 (RO 2015 4351).
 
-177
-
 747.201.1
 
-Navigation
+O sur la navigation intérieure
 
 Annexe 34442
 (art. 133, al. 4)
@@ -10866,6 +10880,9 @@ f.
 diagonale de l’écran d’au moins 14 cm.
 
 2. Installation des appareils
+
+442
+
 a.
 
 Le capteur de position (par ex. antenne de l’appareil Satnav) doit être installé
@@ -10882,9 +10899,13 @@ c.
 L’appareil Satnav doit être installé de manière fixe dans la timonerie et se
 situer dans le champ de vision normal du conducteur.
 
-442
-
-178
-
 Introduite par le ch. II al. 3 de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
 (RO 2014 261).
+
+179
+
+747.201.1
+
+180
+
+Navigation
