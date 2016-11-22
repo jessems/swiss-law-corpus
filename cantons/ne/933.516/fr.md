@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.516"
 title: "Arrêté concernant la répartition de la part des bénéfices de la Loterie Romande en faveur du sport"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64357/fr"
+version: "2016-11-23"
+source: "https://www.lexfind.ch/tolv/64358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12332"
 format: "pdf"
 ---
@@ -19,18 +19,16 @@ concernant la répartition de la part des bénéfices de la
 Loterie Romande en faveur du sport (ARLoS)
 
 Etat au
-er
-1 août 2013
+23 novembre 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 19231);
-vu la loi cantonale concernant l'exécution de la loi fédérale du 8 juin 1923 sur
-les loteries et les paris professionnels (LE-LFLot), du 19 mai 19242);
 vu la convention intercantonale sur la surveillance, l'autorisation et la
 répartition du bénéfice des loteries et des paris exploités sur le plan
 intercantonal ou sur l'ensemble de la Suisse, du 7 janvier 2005 (ci-après: la
 convention intercantonale);
-vu la loi sur l'éducation physique et les sports, du 27 février 19733);
+vu la loi sur le sport (LSport), du 1er octobre 20132);
+vu la loi sur la police du commerce (LPCom), du 18 février 20143);
 sur la proposition du conseiller d'Etat, chef du Département de l'éducation, de
 la culture et des sports,
 arrête:
@@ -62,23 +60,22 @@ Art. 2 1Les bénéfices ont pour but de soutenir les associations, clubs et
 sociétés sportives qui favorisent le développement sportif de la jeunesse et du
 sport populaire dans toute sa diversité, ainsi que les communes dans le cadre
 de leurs installations sportives.
+2
+
+Ils peuvent également être utilisés pour:
 o
 
 FO 2012 N 34
 1)
 RS 935.51
 2)
-RSN 933.51
+RSN 417.10; teneur selon A du 23 novembre 2016 (FO 2016 N° 49) avec effet immédiat
 3)
-RSN 417.10
+RSN 941.010; teneur selon A du 23 novembre 2016 (FO 2016 N° 49) avec effet immédiat
 
 1
 
 933.516
-2
-
-Ils peuvent également être utilisés pour:
-
 a) le financement des installations et du matériel sportifs;
 b) l'octroi de soutiens financiers ponctuels en faveur du soutien individuel pour
 sportive et sportif.
@@ -151,6 +148,7 @@ sportives et l'achat de matériel sportif;
 c) les soutiens financiers pour l'organisation de manifestations sportives;
 d) les garanties de déficit limitées pour l'organisation de compétitions sportives
 d'envergure qui se déroulent dans le canton;
+
 2
 
 933.516
@@ -324,7 +322,7 @@ exécutive cantonale ou communale.
 
 Compétences
 
-Art. 23 En tant qu'instance de répartition au sens de l'article 25 de la
+Art. 235) En tant qu'instance de répartition au sens de l'article 25 de la
 convention intercantonale, la commission a notamment les compétences
 suivantes:
 a) elle prépare les règlements et directives régissant les modalités d'octroi des
@@ -336,8 +334,8 @@ c) elle procède chaque année, dans la limite des crédits disponibles, à la
 répartition des soutiens financiers;
 d) elle fixe leur taux, dans les limites du présent arrêté, proportionnellement
 aux disponibilités financières, échelonnant les paiements en cas de besoin;
-e) elle mandate un organe de révision externe à l'Etat auquel elle soumet
-chaque année sa comptabilité;
+e) elle mandate, si le Conseil d’Etat n’en a pas désigné, un organe de révision
+auquel elle soumet chaque année sa comptabilité;
 f) elle publie annuellement un rapport au sens de l'article 28 de la convention
 intercantonale, contenant notamment les noms des bénéficiaires, les
 montants et la nature des réalisations soutenues;
@@ -352,6 +350,10 @@ versées aux membres des commissions cantonales, conformément à l'arrêté
 concernant les indemnités de présence et de déplacement des membres des
 commissions administratives, consultatives, d'examens ou d'experts, du 26
 décembre 1972.
+
+5)
+
+Teneur selon A du 23 novembre 2016 (FO 2016 N° 49) avec effet immédiat
 
 5
 
@@ -413,13 +415,13 @@ Un fonds de roulement correspondant à une année de don peut être admis.
 
 Abrogation
 
-Art. 31 Le règlement du fonds des sports, du 19 avril 20065), est abrogé.
+Art. 31 Le règlement du fonds des sports, du 19 avril 20066), est abrogé.
 
 Application
 
 Art. 32 Le département est chargé de l'application du présent arrêté.
 
-5)
+6)
 
 6
 
