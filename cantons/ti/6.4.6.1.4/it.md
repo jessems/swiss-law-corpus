@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2016-10-12"
-source: "https://www.lexfind.ch/tolv/123952/it"
+version: "2016-11-23"
+source: "https://www.lexfind.ch/tolv/123959/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -660,7 +660,8 @@ tarifsuisse - 12 ottobre 2016 (BU 2016, 418).
 DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ente ospedaliero cantonale e la
 Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per le cure somatico-acute - 29 settembre
 2016 (BU 2016, 459).
-
-NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
-all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
-091/814.30.10.
+DE conc. le convenzioni e i relativi allegati sottoscritti tra la Hirslanden Klinik Im Park, Zurigo e la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) - del 23 novembre 2016 (BU 2017, 3).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione Svizzera dei Chiropratici
+(ASC) ChiroSuisse e il gruppo CSS Assicurazione malattie SA per la remunerazione delle
+prestazioni dei chiropratici - del 23 novembre 2016 (BU 2017, 4).
