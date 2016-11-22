@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172785/fr"
+version: "2016-11-23"
+source: "https://www.lexfind.ch/tolv/172786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ Tableau historique
 du 30 décembre 1958 (a)
 (Entrée en vigueur : 1 er avril 1959)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale sur l’impôt anticipé, du 13 octobre 1965, (34)
 arrête :
 
 Chapitre I(21) Impôt fédéral direct
@@ -73,12 +74,9 @@ La direction de l’administration fiscale cantonale est désignée pour tranche
 
 Chapitre II(4) Impôt anticipé
 (Loi fédérale sur l’impôt anticipé, du 13 octobre 1965)
-Art. 11(18) Office cantonal de l’impôt anticipé
-Organisation
-
-1 L’office cantonal de l’impôt anticipé créé en vertu de l’article 35, alinéa 3, de la loi fédérale sur l’impôt anticipé, du 13 octobre 1965 (ci-après : LIA), est rattaché administrativement au
-département des finances(20) (direction générale de l’administration fiscale cantonale (25)).
-2 La direction de cet office est assurée par le directeur de la direction des personnes morales, des titres et de l'immobilier (25) de l’administration fiscale cantonale.
+Art. 11(34) Office cantonal de l’impôt anticipé
+Les fonctions de l'office cantonal de l'impôt anticipé, visées à l’article 35, alinéa 3, de la loi fédérale sur l’impôt anticipé, du 13 octobre 1965 (ci‑après : LIA), sont assumées, sous la
+direction du conseiller d'Etat chargé du département des finances, par l'administration fiscale cantonale.
 Art. 12(4) Compétences
 1 L’office cantonal de l’impôt anticipé a les compétences qui lui sont conférées par la LIA et par l’ordonnance d’exécution de ladite loi (ci-après : OIA). A cet effet l’office cantonal de
 l’impôt anticipé :
@@ -90,10 +88,10 @@ d) pourvoit à la conservation de la comptabilité de même que des documents et
 conformément à l’OIA;
 e) dénonce à l’administration fédérale des contributions les infractions prévues aux articles 61 et suivants LIA;
 f) est l’autorité compétente pour infliger l’amende prévue à l’article 67, alinéa 3, LIA.
-Contestation d’une décision
+Contestation d’une décision de remboursement liée à une décision de taxation
 
-2 En cas de contestation d’une décision de l’office cantonal de l’impôt anticipé sur le droit au remboursement, la décision sur réclamation est du ressort du directeur général de
-l’administration fiscale cantonale.(18)
+2 Conformément à l'article 55 LIA, lorsque la décision de remboursement a été liée à une décision de taxation, la procédure de réclamation et la procédure de recours au Tribunal
+administratif de première instance (y compris les délais) sont réglées par les dispositions du titre IV et du chapitre I du titre V de la loi de procédure fiscale, du 4 octobre 2001.(34)
 
 Art. 13(4) Règlement de comptes avec la Confédération
 En application de l’article 57, alinéa 1, LIA, le département des finances (20) adresse à la Confédération le relevé des montants d’impôt anticipé qui ont été remboursés par l’office
@@ -248,6 +246,7 @@ Entrée en vigueur
 03.09.2012
 09.09.2013
 15.05.2014
+16.11.2016
 
 28.02.2006
 11.11.2008
@@ -259,6 +258,7 @@ Entrée en vigueur
 03.09.2012
 09.09.2013
 15.05.2014
+23.11.2016
 
 a. approuvé par le Département fédéral des finances et des douanes le 24.09.1959
 Modifications :
@@ -298,3 +298,4 @@ n.t. : chap. IIA, 17A-17D
 31. n.t. : rectification selon 7C/1, B 2 05 (17A)
 32. n.t. : rectification selon 7C/1, B 2 05 (8)
 33. n.t. : rectification selon 7C/1, B 2 05 (17A)
+34. n. : cons.; n.t. : 11, 12/2
