@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/52946/de"
+version: "2016-11-24"
+source: "https://www.lexfind.ch/tolv/52948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9955"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 520b
 Statut
 der Hochschule Luzern, FH Zentralschweiz
 (FHZ-Statut)
-vom 7. Juni 2013* (Stand 1. September 2014)
+vom 7. Juni 2013* (Stand 24. November 2016)
 
 Der Fachhochschulrat,
 gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011 1,
@@ -269,22 +269,24 @@ Departemente der Hochschule Luzern
 Im Zentrum der Leistungserbringung der Hochschule Luzern stehen ihre fachorientierten Departemente, nämlich
 a. Hochschule Luzern - Technik und Architektur,
 b. Hochschule Luzern - Wirtschaft,
-c. Hochschule Luzern - Soziale Arbeit,
 
 6
 
 Nr. 520b
 
+bbis. Hochschule Luzern - Informatik, 4
+c. Hochschule Luzern - Soziale Arbeit,
 d. Hochschule Luzern - Design und Kunst,
 e. Hochschule Luzern - Musik.
 
 Art. 18
 
 Organisation
-Die Organisation der Departemente liegt in der Verantwortung der Direktorinnen und
-Direktoren. Die Direktorinnen und Direktoren können ihre Departemente in Institute oder Abteilungen unterteilen sowie Kompetenzzentren bilden.
+
 1
 
+Die Organisation der Departemente liegt in der Verantwortung der Direktorinnen und
+Direktoren. Die Direktorinnen und Direktoren können ihre Departemente in Institute oder Abteilungen unterteilen sowie Kompetenzzentren bilden.
 2
 
 Die Organisation der Departemente ist von der Rektorin oder vom Rektor zu genehmigen.
@@ -292,6 +294,9 @@ Die Organisation der Departemente ist von der Rektorin oder vom Rektor zu genehm
 Art. 19
 
 Direktorinnen und Direktoren
+
+1
+
 Die Direktorinnen und Direktoren sind für die operative Leitung der Departemente im
 Rahmen der Kompetenzenregelung der Führungsorgane und -personen der Hochschule
 Luzern gemäss Anhang 1 zuständig. Zur Erfüllung ihrer Aufgaben werden sie von Departementsleitungen unterstützt. Insbesondere haben sie
@@ -306,15 +311,18 @@ f. das Qualitätsmanagement zu führen,
 g. die Studienreglemente zu erlassen,
 h. alle Aufgaben auf Stufe Departement wahrzunehmen, die keinem anderen Organ
 übertragen sind.
-1
-
 2
+
 Die Direktorinnen und Direktoren erstatten der Rektorin oder dem Rektor regelmässig
 Bericht.
 3
 
 Die Beschlüsse der Direktorinnen und Direktoren sind genehmigungspflichtig, soweit
 die Bestimmungen dieses Statuts eine Genehmigung vorsehen.
+
+4
+Eingefügt durch Änderung vom 24. November 2016, in Kraft seit dem 24. November 2016
+(G 2016 329).
 
 Nr. 520b
 
@@ -621,9 +629,9 @@ Studierendenrat
 Der Studierendenrat vertritt die Anliegen und Interessen aller Studierenden der Hochschule Luzern im Rahmen der Gesamthochschule.
 2
 
-Der Studierendenrat setzt sich aus fünf Mitgliedern zusammen, nämlich den Delegierten der Studierendenvertretungen der Departemente. Der Studierendenrat organisiert
+Der Studierendenrat setzt sich aus sechs Mitgliedern zusammen, nämlich den Delegierten der Studierendenvertretungen der Departemente. Der Studierendenrat organisiert
 sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern sowie
-des Diversity-Grundsatzes selber.
+des Diversity-Grundsatzes selber. 5
 
 Art. 40
 
@@ -631,23 +639,26 @@ Studierendenvertretungen
 
 1
 
-Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Wirtschaft, Technik und Architektur, Design
-und Kunst, Soziale Arbeit und Musik ein.
+Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Technik und Architektur, Wirtschaft, Informatik, Soziale Arbeit, Design und Kunst und Musik ein. 6
+
+5
+Fassung gemäss Änderung vom 24. November 2016, in Kraft seit dem 24. November 2016
+(G 2016 329).
+6
+Fassung gemäss Änderung vom 24. November 2016, in Kraft seit dem 24. November 2016
+(G 2016 329).
+
+Nr. 520b
+
+13
 
 2
 
 Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens
-drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber. 4
-
-4
-
-Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
-
-Nr. 520b
+drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber. 7
 
 Art. 41
 
-13
 Anerkennung durch die Hochschule Luzern
 
 Der Studierendenrat und die Studierendenvertretungen werden durch die Hochschule
@@ -664,7 +675,6 @@ Die Tätigkeit von Studierenden in den Mitwirkungsorganen wird monetär oder mit
 Credits entschädigt.
 
 2
-
 Der Rektor bestimmt die Art und den Umfang der Entschädigung für das Präsidium
 und die Mitglieder des Studierendenrates.
 3
@@ -680,6 +690,10 @@ Luzern, 7. Juni 2013
 Im Namen des Fachhochschulrates
 Der Präsident: Anton Lauber
 Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic
+
+7
+
+Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
 
 Anhang 1
 Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern
@@ -752,11 +766,6 @@ Leiter/in M&K
 1. Rechtsetzung / normative Entscheide
 
 Erlass Ausführungsbestimmungen zur Personalverordnung
-Erlass von Zulassungsbeschränkungen (numerus clausus)
-
-E
-
-A
 
 M
 M
@@ -767,6 +776,8 @@ M
 M
 
 E
+
+A
 
 A
 
@@ -788,6 +799,8 @@ A
 
 M
 
+E
+
 A
 
 A
@@ -801,6 +814,9 @@ M
 E
 
 A
+E
+
+A
 
 A
 
@@ -819,6 +835,8 @@ M
 E
 
 A
+
+Erlass von Zulassungsbeschränkungen (numerus clausus)
 
 Erlass Gebührenverordnung
 
@@ -826,13 +844,7 @@ E
 
 Erlass übrige Gebühren
 Festlegung Vergütung Fachhochschulrat
-
-E
-
 Unterschriftsreglement
-
-A
-
 2. Strategische Steuerungsprozesse
 2.1 Werterahmen
 Beschluss/Anpassung Werterahmen der HSLU
@@ -1150,12 +1162,10 @@ Budgetierungsmethodik/-vorgaben
 
 Grobbudget Departemente, F&S, Support- und Stabsdienste
 
-A
+M
+E
 
 M
-M
-
-A
 
 Rechnungslegungsgrundsätze
 
@@ -1166,8 +1176,6 @@ A
 A
 
 M
-
-A
 
 Jahresabschluss HSLU
 
@@ -1181,8 +1189,10 @@ K
 
 Bildung und Auflösung Rückstellungen Rektorat
 
-E
+A
 
+A
+A
 M
 
 E
@@ -1238,12 +1248,11 @@ Mitglieder und Präsident/in des FHR
 
 E
 
-M
-
 Revisionsstelle
 
 E
 
+M
 A
 
 Rektor/in
@@ -1320,8 +1329,6 @@ K
 
 E
 
-M
-
 8. Übrige Ressourcen
 8.1 Infrastruktur
 Langfristige strategische Infrastrukturplanung
@@ -1331,6 +1338,8 @@ E
 A
 
 A
+
+M
 
 M
 
@@ -1344,16 +1353,6 @@ A
 
 M
 
-Hausdienst Service-Level-Agreement (SLA)
-
-E
-
-Raumverwaltung
-Infrastruktur-Richtlinien
-
-K
-
-A
 A
 
 E
@@ -1367,6 +1366,17 @@ E
 K
 
 E
+
+Hausdienst Service-Level-Agreement (SLA)
+
+E
+
+Raumverwaltung
+Infrastruktur-Richtlinien
+
+K
+
+A
 
 8.2 I+K-Technologien
 IT-Konzept inkl. Service-Level-Agreements und Datenschutz
@@ -1585,6 +1595,8 @@ K
 
 I
 
+K
+
 A
 
 I
@@ -1628,8 +1640,6 @@ A
 
 K
 
-K
-
 A
 
 I
@@ -1659,8 +1669,6 @@ Personalrecht (Ausführungsbestimmungen)
 HR-Richtlinien
 
 e*
-
-M
 
 E
 
@@ -1725,6 +1733,8 @@ E
 K
 
 K
+
+M
 
 G
 
