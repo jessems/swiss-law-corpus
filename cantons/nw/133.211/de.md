@@ -1,27 +1,28 @@
 ---
 jurisdiction: "NW"
 number: "133.211"
-title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2016"
+title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2017"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/181323/de"
+version: "2016-11-29"
+source: "https://www.lexfind.ch/tolv/181324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32139"
 format: "pdf"
 ---
 
 133.211
 Regierungsratsbeschluss
-über die Festlegung der Quorumszahlen für das Jahr
-2016
-vom 9. Dezember 20151
+über die Festlegung der Quorumszahlen
+für das Jahr 2017
+vom 29. November 20161
 
-De r Regieru ngsr a t von Nidwal den,
+De r Reg ieru ngsr a t von N idw alden ,
 gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung
 und in Ausführung von Art. 21 des Gesetzes vom 28. April 1974 über
-Organisation und Verwaltung der Gemeinden (Gemeindegesetz)2,
-stellt fe st:
+Organisation und Verwaltung der Gemeinden (Gemeindegesetz,
+GemG)2,
+s tellt fes t:
 1.
-In den Gemeinden sind im Jahre 2016 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum
+In den Gemeinden sind im Jahre 2017 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum
 die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
 Politische Gemeinden und Schulgemeinden
 Stans
@@ -37,30 +38,30 @@ Hergiswil
 Emmetten
 
 Stimmberechtigte Quorum 1/20
-5'946
-298
-1'517
-76
-1'304
-66
-3'244
+5'987
+300
+1'545
+78
+1'337
+67
+3'243
 163
-2'302
-116
-3'857
-193
-3'388
-170
-1'482
+2'321
+117
+3'818
+191
+3'353
+168
+1'483
 75
-2'502
-126
-3'836
-192
-972
+2'553
+128
+3'919
+196
+965
 49
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 1
 
@@ -85,41 +86,41 @@ Kehrsiten
 Büren / Niederrickenbach
 Oberrickenbach
 
-5‘648
-1’071
-2‘829
-2‘381
-1‘114
-1‘910
-2‘459
-651
-1‘632
-333
-1‘134
-124
-623
-141
+5‘644
+1’095
+2‘754
+2‘311
+1‘102
+1‘930
+2‘452
+633
+1‘617
+321
+1‘152
+115
+649
+140
 
 283
-54
-142
-120
+55
+138
+116
 56
-96
+97
 123
-33
-82
-17
-57
-7
 32
-8
+81
+17
+58
+6
+33
+7
 
 b)
 
-3‘312
+3‘346
 
-166
+168
 
 evangelisch-reformierte Kirchgemeinden
 
@@ -134,5 +135,5 @@ ______________________
 
 2
 
-A 2015, 2027
+A 2016, 2032
 NG 171.1
