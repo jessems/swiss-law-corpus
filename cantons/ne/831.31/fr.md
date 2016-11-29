@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.31"
 title: "Arrêté concernant le fonds de désendettement et de prévention à l'endettement"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/64696/fr"
+version: "2016-11-30"
+source: "https://www.lexfind.ch/tolv/64697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12448"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant le fonds de désendettement et de prévention à
 l'endettement
 
 Etat au
-er
-1 janvier 2015
+30 novembre 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide au désendettement et à la prévention de l'endettement, du
@@ -40,7 +39,7 @@ désendettement et de prévention à l'endettement, au titre de capital de
 dotation, porte intérêt à 0% l'an, pendant une période transitoire de trois ans.
 2
 
-La période transitoire est prorogée de deux ans (2015-2016).
+La période transitoire est prorogée jusqu’au 31 décembre 2017.
 
 Art. 23) Les nouveaux prêts accordés par la fondation pendant cette période
 ne portent pas d'intérêt.
@@ -66,10 +65,12 @@ FO 2012 N 10
 RSN 831.3
 2)
 er
-Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet rétroactif au 1 janvier 2015
+Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet rétroactif au 1 janvier 2015 et
+A du 30 novembre 2016 (FO 2016 N° 48) avec effet immédiat
 3)
 er
-Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet rétroactif au 1 janvier 2015
+Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet rétroactif au 1 janvier 2015 et
+A du 30 novembre 2016 (FO 2016 N° 48) avec effet immédiat
 4)
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
