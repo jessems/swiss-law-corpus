@@ -1,497 +1,394 @@
 ---
 jurisdiction: "VS"
 number: "411.3"
-title: "Gesetz über die Hilfs- und Sonderschulen"
+title: "Gesetz über die Sonderschulung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/94811/de"
+version: "2016-12-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.3/versions/1728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18784"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.3
--1-
 
-Gesetz
-über die Hilfs- und Sonderschulen
-vom 25. Juni 1986
+Gesetz<br>über die Sonderschulung
+
+(GSS)
+
+vom 12.05.2016 (Stand 01.12.2016)
+
 Der Grosse Rat des Kantons Wallis
-eingesehen das kantonale Gesetz vom 4. Juli 1962 über das öffentliche
-Unterrichtswesen;
-eingesehen das kantonale Gesetz vom 12. Mai 1978 über die Massnahmen
-zugunsten Behinderter;
-eingesehen das Bundesgesetz vom 19. Juni 1959 über die
-Invalidenversicherung (IV);
-eingesehen das Bundesgesetz vom 19. April 1977 über die Berufsbildung;
-eingesehen das kantonale Vollziehungsgesetz vom 14. November 1984 über
-die Berufsbildung;
-eingesehen das kantonale Reglement vom 6. Oktober 1982 betreffend die
-Strukturen der geistigen Gesundheit im Kanton Wallis;
+
+eingesehen die interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 2007;
+
+eingesehen das Gesetz über den Beitritt zur interkantonalen Vereinbarung über die Zusammenarbeit auf dem Gebiet der Sonderpädagogik vom 8. Oktober 2008;
+
+eingesehen die interkantonale Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002 (IVSE);
+
+eingesehen das Gesetz über den Beitritt zur interkantonalen Vereinbarung für soziale Einrichtungen vom 10. Februar 2005 (IVSE);
+
+eingesehen Artikel 20 des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen vom 13. Dezember 2002 (Behindertengleichstellungsgesetz, BehiG);
+
+eingesehen das Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG);
+
+eingesehen Artikel 13 der Kantonsverfassung;
+
+eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+
+eingesehen das Gesetz über die Primarschule vom 15. November 2013 (GPS);
+
+eingesehen das Gesetz über die Orientierungsschule vom 10. September 2009;
+
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008;
+
+eingesehen das Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011;
+
+eingesehen das Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen vom 14. September 2011;
+
+eingesehen das Gesetz über die Eingliederung behinderter Menschen vom 31. Januar 1991;
+
+eingesehen das Jugendgesetz vom 11. Mai 2000;
+
+eingesehen den Strategieplan zugunsten von Menschen mit einer Behinderung vom Februar 2010;
+
+eingesehen das kantonale sonderpädagogische Konzept vom 10. Dezember 2014;
+
 auf Antrag des Staatsrates,
-beschliesst:
 
-1. Kapitel:
+verordnet:[^1]
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Art. 1
-Begriff, Geltungsbereich
-Der Hilfs- und Sonderschulunterricht ist eine besondere Dienstleistung für
-Kinder und Jugendliche mit Schwierigkeiten.
-Das vorliegende Gesetz bestimmt die Vorbeugungsmassnahmen und sichert
-die Erziehung und Ausbildung für Kinder und jugendliche, die
-Schwierigkeiten, Entwicklungsstörungen und Behinderungen haben.
-Art. 2
-Grundsatz
-Das vorliegende Gesetz bestimmt jenen Rahmen, der eine schulische und
-nachschulische Integration erlaubt.
-Die Massnahmen werden in enger Zusammenarbeit mit den Eltern, den
-Lehrern und den spezialisierten Instanzen beschlossen.
-Die vollständige oder teilweise Integration der Schüler in die Regelschule ist
-unter Berücksichtigung aller Schüler einer Klasse anzustreben.
-Die besonderen Massnahmen nach Artikel 29-37 dieses Gesetzes, die
-schulischen und erzieherischen Massnahmen nach Artikel 11-25 und die
-Sonderschulinstitute nach Artikel 26-28 stellen Mittel zur Verwirklichung der
-beabsichtigten Integration dar.
-Art. 3
-Zuständige Behörde
-Das Erziehungsdepartement (nachfolgend Departement genannt), handelnd
-durch das Amt für Hilfs- und Sonderschulwesen sowie durch das Primar- und
-Mittelschulamt und durch das Amt für Berufsbildung ist für die Anwendung
-der in Artikel 1 vorgesehenen Massnahmen auf kantonaler Ebene
+###### Art. 1 Begriff und Geltungsbereich
 
-411.3
--2verantwortlich.
-Das Amt für Hilfs- und Sonderschulwesen koordiniert die vor, während und
-nach der Schulpflicht erforderlichen Massnahmen zugunsten der Kinder und
-der Jugendlichen mit Schwierigkeiten. Es stimmt die Aktivitäten der
-verschiedenen Instanzen, die auf dem Gebiet der Hilfs- und Sonderschulen
-mitzuwirken haben, aufeinander ab und arbeitet mit den Abteilungen und
-Ämtern zusammen, die für die Kinder und die Jugendlichen sowie für die
-Behinderten verantwortlich sind.
-Art. 4
-Hilfs- und Sonderschulen kommunaler Zuständigkeit
-Die in die kommunalen oder in die interkommunalen Strukturen integrierten
-Hilfs- und Sonderschulen obliegen gemäss Artikel 8 des Gesetzes vom 4. Juli
-1962 über das öffentliche Unterrichtswesen (nachfolgend Gesetz genannt) und
-gemäss Artikel 11 ff. des vorliegenden Gesetzes den Gemeinden.
-Art. 5
-Hilfs- und Sonderschulen durch den Staat
-Die Hilfs- und Sonderschulen, die nicht in die Zuständigkeit der Gemeinden
-fallen, werden durch den Staat oder durch private oder öffentliche
-Institutionen gewährleistet, mit denen der Staat Verträge abgeschlossen hat.
-Artikel 31 des Gesetzes und seine Ausführungsbestimmungen sind
-anwendbar.
-Art. 6 2
-Qualifikationen der Lehrpersonen
-Die Personen, denen die Unterrichtsverantwortung oder der Vollzug
-besonderer schulischer Massnahmen anvertraut wird, müssen im Allgemeinen
-über einen anerkannten Lehrtitel für die Vorschulstufe oder die obligatorische
-Schule sowie den Titel ''Diplomierter Schulischer Heilpädagoge (EDK)'' oder
-einen Titel, der vom Departement als gleichwertig anerkannt ist, besitzen. Das
-Departement entscheidet über besondere Fälle.
-Art. 7
-Pädagogischer Berater
-Das Amt für Hilfs- und Sonderschulwesen wird durch die vom Staatsrat
-ernannten pädagogischen Berater unterstützt.
+<sup>1</sup> Sonderschulung wird als Leistung aus dem Bereich Sonderpädagogik definiert, die sich an Kinder oder Jugendliche mit besonderem Bildungsbedarf richtet. Sonderschulung ist integrierender Bestandteil des öffentlichen Bildungsauftrags.
 
-2. Kapitel:
+<sup>2</sup> Die anderen sonderpädagogischen Massnahmen (heilpädagogische Frühberatung, pädagogisch-therapeutische Massnahmen wie Logopädie und Psychomotorik) sowie die psychologische Beratung und Unterstützung sind im Jugendgesetz geregelt.
 
-Beobachtung des Schülers
+<sup>3</sup> Das vorliegende Gesetz bestimmt die Massnahmen zur Prävention und zur Gewährleistung der Bildung und Erziehung von Kindern und Jugendlichen mit Schwierigkeiten oder Behinderungen, die ihre Entwicklung beeinträchtigen.
 
-Art. 8
-Meldung
-Alle für ein Kind verantwortlichen Personen, die in Ausübung ihres Amtes
-körperliche und geistige Behinderungen oder andere Störungen feststellen,
-müssen vorerst die Eltern und, wenn erforderlich, die spezialisierten Instanzen
-benachrichtigen.
-Letztere arbeiten eng mit Eltern und Schule zusammen.
-Art. 9
-Spezialisierte Instanzen
-Die spezialisierten Instanzen, die vom Departement beansprucht werden
-können, sind namentlich:
-- der Frühberatungsdienst;
-- die Erziehungsberatung, der Kinder- und Jugendpsychiatrischer Dienst;
+###### Art. 2 Grundsätze
 
-411.3
--3- die Schulärzte;
-- die schulmedizinischen Dienste der Gemeinden;
-- das Amt für Studien- und Berufsberatung;
-- die Walliser Vereinigung für körperlich und geistig Behinderte;
-- das Amt für Behinderte;
-- die IV-Regionalstellen;
-- das kantonale Jugendamt;
-- die sozialmedizinischen Regionalzentren;
-- die Sozialdienste.
-Die spezialisierten Instanzen arbeiten nach ihrem eigenen Reglement.
-Art. 10
-Abklärungen und Massnahmen
-Mit dem Einverständnis der Eltern und der Mitarbeit aller, die das Kind gut
-kennen, erstellt die spezialisierte Instanz, soweit erforderlich, eine
-Gesamtbeurteilung,
-indem
-sie
-namentlich
-die
-pädagogischen,
-psychologischen, medizinischen und sozialen Aspekte berücksichtigt.
-Die vorgeschlagenen Massnahmen gründen auf den eingeholten Auskünften
-der erstellten Beurteilung und der Ansicht jener Personen, die das Kind
-betreuen oder behandeln.
+<sup>1</sup> Das vorliegende Gesetz schafft einen Rahmen für die Hilfs- und Sonderschulmassnahmen zur Förderung der schulischen und beruflichen Integration von Kindern und Jugendlichen mit einem besonderen Bildungsbedarf.
 
-3. Kapitel:
+<sup>2</sup> Die unter Absatz 1 genannten Massnahmen werden in enger Zusammenarbeit mit den Inhabern der elterlichen Sorge, den Schulbehörden oder Berufsbildungsverantwortlichen sowie den Lehrpersonen ergriffen, wobei Fachstellen konsultiert werden.
 
-Schulische und erzieherische Massnahmen
+<sup>3</sup> Die integrativen und die separativen Lösungen sind Gegenstand einer individuellen Analyse unter Respektierung des Wohlbefindens und der Entwicklungsmöglichkeiten des betroffenen Kindes oder Jugendlichen. Dabei wird dem Umfeld, der Schulorganisation und der Meinung der Inhaber der elterlichen Sorge Rechnung getragen.
 
-Allgemeine Bestimmungen
-Art. 11
-Schulische und erzieherische Massnahmen
-Die schulischen und erzieherischen Massnahmen umfassen im Sinne des
-Artikels 2 dieses Gesetzes den Unterricht und die Ausbildung in:
-a) der pädagogischen Schülerhilfe (PS) und dem integrierten Stützunterricht
-(OS);
-b) den gemischten Kleinklassen;
-c) den Hilfs- und Sonderklassen der Primarschule;
-d) den Werkklassen der Orientierungsschulen;
-e) den Berufswahlklassen;
-f) den Sonderschulen (Kapitel IV).
-Art. 12 4 Organisation
-Die im vorangehenden Artikel vorgesehenen schulischen und erzieherischen
-Massnahmen werden auf kommunaler oder regionaler Ebene organisiert. Der
-Anteil der Gemeinden an den Gehältern des mit diesen Massnahmen
-beauftragten Lehrpersonals findet sich in den Bestimmungen des Gesetzes
-über den Gemeindeanteil an den Gehältern des Personals der obligatorischen
-Schulen (einschl. Schuldirektionen) und an den Betriebsausgaben der
-spezialisierten Institutionen.
-Art. 13
-Wahl der Schulorganisation
-Das Departement wählt auf Vorschlag der kommunalen oder regionalen
-Behörden, nach Anhören der Lehrer, die am besten angepasste
-Schulorganisation.
+<sup>4</sup> In Anwendung von Artikel 3 der interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik richten sich die im vorliegenden Gesetz vorgesehenen Massnahmen grundsätzlich an Kinder und Jugendliche ab Geburt bis zum vollendeten 20. Lebensjahr.
 
-411.3
--4Art. 14
-Wahl der schulischen Massnahmen
-Unter Vorbehalt von Artikel 13 und auf Vormeinung der zuständigen
-Instanzen schlägt die Schulkommission den Eltern, die letztlich entscheiden,
-die Wahl der schulischen und erzieherischen Massnahmen zuhanden des
-Jugendlichen in Schwierigkeiten vor.
-Art. 15
-Schul- und Berufsberatung
-Das Erziehungsdepartement fördert die Schul- und Berufsberatung der
-Schüler in Schwierigkeiten.
-Das Reglement enthält die Ausführungsbestimmungen.
-Art. 16
-Räume und Material
-Die Bestimmungen des Gesetzes betreffend die Räumlichkeiten und das
-ordentliche Schulmaterial sind anwendbar.
-Die Gemeinden stellen im Schulhaus die erforderlichen Räumlichkeiten,
-sowie das für den Hilfs- und Sonderschulunterricht notwendige Material zur
-Verfügung.
-Art. 17
-Organisation
-Das Departement erlässt die Weisungen, betreffend den Vollzug der in diesem
-Gesetz vorgesehenen Massnahmen.
+<sup>5</sup> Inhaber der elterlichen Sorge von Schülern mit verstärkten Sonderschulmassnahmen werden regelmässig darüber informiert, dass sie die Möglichkeit haben, die Beratung und Unterstützung der Sozialberatung für Kinder und Jugendliche mit Behinderung oder anderer in diesem Bereich aktiven Vereine in Anspruch zu nehmen.
 
-a) Die pädagogische Schülerhilfe (PS) und der integrierte
-Stützunterricht (OS)
-Art. 18
-Zweck
-Die Schülerhilfe oder der integrierte Stützunterricht hilft den Schülern mit
-Schwierigkeiten, die die Regelklasse besuchen und besonderer Massnahmen
-bedürfen. Die Massnahmen erfolgen individuell oder in kleinen Gruppen und
-erfordern eine enge Zusammenarbeit mit dem Klassenlehrer und der
-spezialisierten Instanz.
+<sup>6</sup> Die anerkannten Kirchen können in Sonderklassen und an Sonderschulen tätig sein, wobei die gleichen Bestimmungen wie an den anderen Walliser Schulen gelten.
 
-b) Die gemischten Kleinklassen
-Art. 19
-Zweck
-Die gemischten Kleinklassen der Primar- und Orientierungsschule bieten
-Gelegenheit, Schüler mit Schwierigkieten, die besonderer Massnahmen
-bedürfen, im ordentlichen Schulbetrieb zu belassen. Sie dienen zur
-Beobachtung und bieten den Schülern eine an ihre Schwierigkeiten angepasste
-individuelle Hilfe.
+###### Art. 3 Zuständige Behörde
 
-c) Die Hilfs- und Sonderklassen der Primarschule
-Art. 20
-Definition
-Die Klassen zur Beobachtung und zur Förderung entsprechen den
-Bedürfnissen jener Schüler, die dem Unterricht in der ordentlichen
-Primarschulklasse nicht zu folgen vermögen.
+<sup>1</sup> Das für die Bildung zuständige Departement (nachstehend: Departement) ist über das Amt für Sonderschulwesen auf kantonaler Ebene für die Anwendung der unter Artikel 1 erwähnten Massnahmen zuständig.
 
-411.3
--5Art. 21
-Klassen zur Beobachtung - Ziel
-Die Klassen zur Beobachtung entsprechen den Bedürfnissen der geistig nicht
-behinderten Schüler, die Schwierigkeiten haben, sich an den ordentlichen
-Klassenbetrieb anzupassen.
-Die Integration dieser Schüler in den ordentlichen Unterrichtsbetrieb wird
-angestrebt.
-Art. 22
-Klassen zur Förderung
-Die Klassen zur Förderung entsprechen den Bedürfnissen intellektuell
-behinderter Schüler.
-Diese Schüler können im Rahmen des Möglichen teilweise in die Regelklasse
-eingegliedert werden.
+<sup>2</sup> Das Amt für Sonderschulwesen koordiniert und genehmigt die Aktionen, die zur Förderung der Entwicklung von Kindern und Jugendlichen mit besonderem Bildungsbedarf von der Geburt bis zum 20. Lebensjahr zu unternehmen sind sowie die Tätigkeiten der verschiedenen Fachstellen, die im Bereich der Sonderschulung hinzugezogen werden.
 
-d) Die Werkklassen der Orientierungsschule
-Art. 23
-Begriff
-Die Werkklassen zur Beobachtung und zur Förderung der Orientierungsschule
-entsprechen den Bedürfnissen jener Schüler, die in der Primarschule nicht voll
-in den ordentlichen Unterrichtsbetrieb haben integriert werden können, und
-jener Schüler, die die Bedingungen zum Übertritt in die Realabteilung (oder
-Niveau 2 der integrierten Klassen) der Orientierungsschule nicht erfüllen.
+<sup>3</sup> Das Amt für Sonderschulwesen arbeitet mit den Dienststellen, Ämtern und Fachstellen zusammen, insbesondere mit jenen, die für die Jugend und für Menschen mit einer Behinderung zuständig sind.
 
-e) Die Berufswahlklassen
-Art. 24
-Zweck
-Der in den Berufswahlklassen erteilte Unterricht bezweckt, den Bedürfnissen
-jener Schüler zu entsprechen, die am Ende der Orientierungsschule und vor
-dem Übertritt in die Berufswelt ihr Wissen ergänzen und eine besondere
-Vorbereitung geniessen wollen und für die ein 4. Jahr in der
-Orientierungsschule,
-die
-Schulen
-für
-Berufsvorbereitung
-und
-Allgemeinbildung nicht angebracht sind.
-Die Berufswahlklassen richten sich an Schüler, die ihre obligatorische
-Schulzeit erfüllt haben und wünschen, ihre Ausbildung ausserhalb der
-Orientierungsschule weiterzuführen.
-Bei besonderen Umständen kann das Departement von diesen Bestimmungen
-abweichen.
-Art. 25
-Sonderlösung
-Der Staat kann die Organisation der Berufswahlklasse privaten Instituten
-anvertrauen.
+###### Art. 4 Sonderschulung auf Primarstufe und Sekundarstufe I und II an öffentlichen Schulen
 
-4. Kapitel:
+<sup>1</sup> Zuständig für die Sonderschulung auf Primarstufe und Sekundarstufe I an den öffentlichen Schulen sind gemäss Artikel 8 Absatz 1 Buchstabe b des Gesetzes über das öffentliche Unterrichtswesen und Artikel 11 und folfgende des vorliegenden Gesetzes:
 
-Sonderschulen
+- a) der Staat, was die pädagogischen Bereiche betrifft;
+- b) die Gemeinden für Organisationsfragen und bürgernahe Aufgaben wie die Beziehung zu den Inhabern der elterlichen Sorge, die Transporte, Mahlzeiten, Schultage, Gebäude.
 
-Art. 26
-Grundsatz
-Kinder und Jugendliche, die dem ordentlichen Unterricht nicht zu folgen
-vermögen, und jene, die kurz-, mittel- oder langfristig einer schulischen und
-erzieherischen Unterstützung bedürfen, werden auf Gesuch und/oder
-Einwilligung der Eltern in Sonderschulen plaziert.
+<sup>2</sup> Die besonderen Massnahmen und Sonderschulmassnahmen auf Sekundarstufe II obliegen dem Kanton.
 
-411.3
--63
+###### Art. 5 Qualifikationen des Lehrpersonals
 
-Art. 27
-Massnahmen
-Die schulischen Sonderinstitute bemühen sich um:
-a) die Massnahmen für besondere Schulung;
-b) die Erziehung und den Sonderschulunterricht, den die jungen
-Verhaltensgestörten oder die unter anderen Störungen Leidenden
-benötigen.
-Art. 28 3 Organisation
-Die Organisation und der Betrieb der Sonderschulen werden durch die
-einschlägigen Reglemente und die Richtlinien des Departements geregelt.
-Absatz 2: Aufgehoben
+<sup>1</sup> Gemäss Artikel 21 des Gesetzes über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule (GPOS) müssen Personen, denen die Unterrichtsverantwortung oder die Durchführung besonderer schulischer Massnahmen anvertraut werden, Inhaber des Diploms "Schulischer Heilpädagoge (EDK)" oder eines vom Departement als gleichwertig anerkannten Titels sein. In besonderen Fällen entscheidet das Departement.
 
-Art. 28a 4 Finanzielle
-Übernahme
-der
-Platzierungen
-in
-Sonderschulinstitutionen
-Die entsprechenden Beiträge des Kantons und der Gemeinden an den
-Betriebskosten der spezialisierten Institutionen werden im Gesetz über den
-Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulen
-und an den Betriebsausgaben der spezialisierten Institutionen festgelegt.
-Art. 28b 4 Leistungsverträge
-Der Staatsrat kann mit den sozialpädagogischen Einrichtungen einen
-Leistungsvertrag abschliessen. Dieser Vertrag enthält namentlich die zu
-erfüllenden Leistungen, die Einführung von Qualitätsstandards, den
-Controllingbericht sowie die Pauschalbeträge für die verschiedenen
-Leistungen.
-Art. 28c 4 Beitrag der Eltern
-Wenn eine spezialisierte Einrichtung Unterkunft oder Verpflegung anbietet,
-werden die Pensionskosten in erster Linie von den Eltern und subsidiär von
-den zuständigen Körperschaften gemäss der kantonalen Gesetzgebung über
-die Eingliederung und die Sozialhilfe getragen. Der Betrag entspricht dem
-Beitrag der Eltern und wird von einem Beschluss des Staatsrates festgelegt.
-Art. 28d 4 Transportkosten
-Der Staat gewährleistet die Finanzierung der Transporte für Kinder oder
-Studierende, deren Gesundheitszustand es nicht zulässt, die Reise vom
-Wohnort zum Schulort mit öffentlichen oder zugelassenen Verkehrsmitteln zu
-tätigen.
-Er verrechnet die Kosten an die Gesamtheit der Gemeinden entsprechend ihrer
-Einwohnerzahl weiter.
-Art. 28e 4 Übernahme
-der
-Finanzierung
-von
-Investitionen
-der
-sozialpädagogischen Einrichtungen
-Der Staat spricht für den Kauf, den Bau, die Erweiterung, die Renovation, die
-Anpassung, den Umbau und die Ausstattung der Schulen Subventionen zu.
+<sup>2</sup> Die Hilfsmassnahmen, wie sie in Artikel 13 des vorliegenden Gesetzes beschrieben sind, werden grundsätzlich von Generalisten oder Fachlehrpersonen erteilt.
 
-411.3
--7Der Subventionssatz beträgt 75 Prozent der anerkannten Kosten; der
-Restbetrag wird über die Betriebsrechnung der Institutionen amortisiert.
+###### Art. 6 Pädagogische Berater
 
-5. Kapitel:
+<sup>1</sup> Das Amt für Sonderschulwesen wird von pädagogischen Beratern unterstützt, die vom Staatsrat ernannt werden.
 
-Besondere Massnahmen
+<sup>2</sup> Es gelten die Artikel 79 und 80 GPOS.
 
-1
+###### Art. 7 Fachstellen
 
-Art. 29
-Begriff
-Die besonderen Massnahmen, die dazu bestimmt sind, die Entwicklung, die
-schulische und nachschulische Integration des Kindes zu begünstigen und ihm
-zu helfen, seine Behinderung zu überwinden, enthalten namentlich:
-a) aufgehoben;
-b) den Stützkurs während der obligatorischen Schulzeit;
-c) den Stützkurs im Rahmen der nachschulischen Ausbildung;
-d) den Unterricht zu Hause oder im Spital für Kinder, die nicht transportfähig
-sind.
-Die Gesetzgebung über das öffentliche Unterrichtswesen ist für diese
-besonderen Massnahmen anwendbar.
-Art. 30
-Anwendung
-Die in den Artikeln 29-36 dieses Gesetzes vorgesehenen Massnahmen sind
-vor dem Eintritt in die öffentliche Schule und nach der obligatorischen Schule
-bis zum erfüllten 20. Lebensjahr entsprechend anwendbar.
-Sie werden durch einen Frühberatungsdienst, durch die Sonderschulen und
-durch die Hilfs- und Sonderschullehrer gewährleistet.
-Art. 31 1 Frühberatungsdienst
-Aufgehoben
-Art. 32
-Pädagogischer Stützkurs während der obligatorischen Schulzeit
-In der Absicht ihre Entwicklung und ihre schulische Integration zu fördern
-oder ihre vorübergehenden Schwierigkeiten zu überwinden, kann den
-schulpflichtigen Schülern ausserhalb der ordentlichen Unterrichtszeit ein
-Stützkurs gewährt werden.
-Art. 33
-Stützkurse während der nachschulischen Ausbildung
-Für bestimmte Jugendliche und namentlich solche, die während der
-obligatorischen Schulzeit besonderer oder schulischer Massnahmen bedurften,
-kann soweit erforderlich während ihrer beruflichen Grundausbildung ein
-pädagogischer Stützkurs gewährt werden.
-Art. 34
-Unterricht zu Hause oder im Spital
-Das Departement kann den Unterricht zu Hause oder im Spital gestatten.
-Art. 35
-Durchführung und Kontrolle besonderer Massnahmen
-Die besonderen Massnahmen werden unter Berücksichtigung der
-Schwierigkeiten des Kindes und der regionalen Situation im Einverständnis
-mit den Eltern in kleinen Gruppen oder individuell durchgeführt.
-Die Kontrolle und Überwachung der Durchführung der Massnahmen obliegt
-im Sinne der in den Artikeln 1 bis 3 dieses Gesetzes vorgesehenen
+<sup>1</sup> Die verschiedenen Fachstellen, die auf Kinder, Jugendliche oder Personen mit einer Behinderung spezialisiert sind, arbeiten eng mit den Inhabern der elterlichen Sorge und der Schule zusammen.
 
-411.3
--8Bestimmungen mit der Unterstützung des pädagogischen Beraters für Hilfsund Sonderschulen sowie des Schulinspektors der zuständigen
-Gemeindebehörden.
-Art. 36
-Psychotherapie und päd-therapeutische Massnahmen
-Die
-Schüler,
-die
-einer
-psychotherapeutischen
-oder
-pädagogischtherapeutischen Massnahme bedürfen, wie namentlich
-Logopädie, die Therapie für Legasthenie inbegriffen und Psychomotorik,
-können diese beanspruchen.
-Die Organisation und die Anwendung dieser Massnahmen obliegt in
-Zusammenarbeit mit den betroffenen Behörden den speziellen Instanzen, die
-dafür die Verantwortung tragen.
-Art. 37
-Neubeurteilung
-Die spezialiserte Instanz ist gehalten, das Kind oder den Jugendlichen in
-regelmässigen Abständen zu überprüfen, insbesondere aber vor dem Abbruch
-einer angeordneten Massnahme.
+<sup>2</sup> Der Staatsrat erstellt auf dem Verordnungsweg eine Liste mit den in den Bereichen Betreuung und Diagnostik anerkannten Fachstellen.
 
-6. Kapitel:
+<sup>3</sup> Diese anerkannten Fachstellen arbeiten nach ihrer eigenen Regelung.
 
-Schlussbestimmungen
+# 2 Meldung, Abklärung und Entscheid über die Massnahmen
 
-Art. 38
-Reglement
-Ein Reglement des Staatsrates legt die Ausführungsbestimmungen fest
-betreffend:
-a) die Aufgaben und Kompetenzen des Departementes;
-b) die Qualifikation des Lehrpersonals;
-c) das Pflichtenheft der pädagogischen Berater des Hilfs- und
-Sonderschulwesens;
-d) das Verfahren bezüglich der Wahl der schulischen und erzieherischen
-sowie der besonderen Massnahmen, die den Eltern vorgeschlagen werden;
-e) die Schülerbestände und die Organisation des integrierten pädagogischen
-Stützunterrichtes;
-f) die Schülerbestände der gemischten Kleinklassen und deren
-Zusammensetzung;
-g) die Organisation der Berufswahlklassen;
-h) die Anwendung der besonderen Massnahmen;
-i) die Sonderschulen;
-j) die Schul- und Berufsberatung.
-Art. 39
-Beschwerderecht
-Gegen die Verwaltungsverfügungen der Behörden kann Beschwerde erhoben
-werden. Das Beschwerdeverfahren wird durch das Gesetz vom 6. Oktober
-1976 über das Verwaltungsverfahren und die Verwaltungsrechtspflege und
-das Gesetz vom 4. Juli 1962 über das öffentliche Unterrichtswesen geregelt.
-Art. 39bis 3,14 Übergangsbestimmungen
-Auf der Grundlage von Artikel 197 Ziffer 2 der Bundesverfassung
-(Übergangsbestimmungen zur NFA) übernimmt der Kanton ab Inkrafttreten
-des Bundesbeschlusses vom 3. Oktober 2003 über die NFA die bisherigen
-Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich
+###### Art. 8 Meldung
 
-411.3
--9der heilpädagogischen Früherziehung gemäss Art. 19 IVG), bis das kantonale
-Sonderschulkonzept genehmigt wird..
-Diese Übergangsbestimmung ist auf die konkreten Bestimmungen des
-Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 in seiner
-am 31. Dezember 2007 in Kraft stehenden Fassung (Art. 19, 73 Abs. 1 und 2
-Bst. a IVG) anwendbar. Was die Modalitäten betrifft, ist der Anspruch auf das
-Grundangebot im Bereich der Sonderpädagogik in Bezug auf Quantität und
-Qualität der Leistungen analog zum Bundesrecht, das bis zur Einführung der
-vorliegenden Übergangsbestimmung galt, gewährleistet.
-Art. 40
-Inkrafttreten
-Das vorliegende Gesetz unterliegt, da auf dem Delegationsweg erlassen, nicht
-der Volksabstimmung. Der Staatsrat setzt sein Inkrafttreten fest.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 25. Juni
-1986.
-Die Präsidentin des Grossen Rates: Monique Paccolat
-Die Schriftführer: A. Burrin, P. Amherd
-Titel und Änderungen
-1
+<sup>1</sup> Alle in die Betreuung eines Kindes involvierten Personen melden die im Rahmen ihrer Arbeit festgestellten physischen oder psychischen Defizite und anderen Störungen zuerst den Inhabern der elterlichen Sorge.
 
-Fassung gemäss Verordnung betreffend
-verschiedene Einrichtungen für die Jugend
-vom 9. Mai 2001
-2
-Änderung vom 12.02.2008
-3
-Änderung vom 16.06.2010
-4
-Fassung gemäss Ziff. II/4 des Gesetzes über
-die zweite Etappe der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung
-zwischen Bund, Kanton und Gemeinden vom
-15.09.2011
+<sup>2</sup> Die Kinder und Jugendlichen werden über den sie betreffenden Meldevorgang und Entscheidungsprozess informiert.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>3</sup> Wenn aufgrund eines besonderen Bildungsbedarfs vor der Einschulung oder im Laufe der Schulzeit Sonderschulmassnahmen oder pädagogisch-therapeutische Massnahmen nötig werden, reichen die Inhaber der elterlichen Sorge dem Grundsatz der einheitlichen Anlaufstelle folgend ihr Gesuch bei der Schuldirektion ein.
 
-Veröffentlichung
-GS/VS 1986, 81
-GS/VS 1986, 128
+<sup>4</sup> Die Inhaber der elterlichen Sorge können in ihrem Vorgehen von Fachstellen unterstützt werden, bei Kindern mit einer Behinderung insbesondere von einer Sozialberatung für Kinder und Jugendliche mit Behinderung oder anderen in diesem Bereich tätigen Vereinen.
 
-Inkrafftreten
-1.09.1986
-1.06.2001
+<sup>5</sup> In Ausnahmefällen, die nicht durch Absatz 3 geregelt werden, wird das Gesuch beim Amt für Sonderschulwesen eingereicht.
 
-Abl. Nr. 10/2008
-Abl. Nr. 28/2010
-Abl. Nr. 38/2011
+###### Art. 9 Abklärung und Massnahmen
 
-1.09.2008
-1.01.2011
-1.01.2011
+<sup>1</sup> Mit der Zustimmung der Inhaber der elterlichen Sorge und in Zusammenarbeit mit allen Fachleuten, die das Kind oder den Jugendlichen betreuen, wird bei der Abklärung von Massnahmen eine koordinierte multidisziplinäre Analyse vorgenommen, für die folgende Instanzen zuständig sind:
+
+- a) die Schuldirektion, wenn es sich um Hilfs- und allgemeine Sonderschulmassnahmen handelt;
+- b) die pädagogischen Berater des Amts für Sonderschulwesen, wenn es sich um verstärkte Sonderschulmassnahmen handelt, die gemäss interkantonaler Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik im Rahmen eines standardisierten Abklärungsver-fahrens beschlossen werden;
+- c) bei besonders komplexen Fällen kann das Departement über das Amt für Sonderschulwesen externe Fachleute hinzuziehen, um die Analyse zu ergänzen.
+
+<sup>2</sup> Die Analyse und die Umsetzung von Hilfs- und Sonderschulmassnahmen werden mit den anderen sonderpädagogischen Massnahmen (heilpädagogische Früherziehung, Logopädie, Psychomotorik) sowie der psychologischen Beratung und Unterstützung koordiniert und berücksichtigen die Bedürfnisse des Kindes oder des Jugendlichen in pädagogischer, therapeutischer, sozialer und medizinischer Hinsicht sowie den familiären und schulischen Kontext.
+
+###### Art. 10 Entscheide
+
+<sup>1</sup> Der Entscheid über die Umsetzung von Hilfs- und allgemeinen Sonderschulmassnahmen fällt in den Aufgabenbereich der Schuldirektion. Vorbehalten bleiben die Sonderfälle gemäss Artikel 45 Absatz 2 des Gesetzes über die Orientierungsschule.
+
+<sup>2</sup> Für verstärkte Sonderschulmassnahmen fällt das Amt für Sonderschulwesen jeweils Einzelentscheide.
+
+<sup>3</sup> Jeder Entscheid über die Umsetzung von Hilfs- oder Sonderschulmassnahmen zugunsten eines Schülers erfordert die vorgängige Zustimmung des Inhabers der elterlichen Sorge.
+
+<sup>4</sup> Sämtliche Massnahmen werden regelmässig neu beurteilt.
+
+# 3 Definition und Organisation der schulischen und erzieherischen Massnahmen
+
+###### Art. 11 Sonderbestimmungen für das Absolvieren von Prüfungen
+
+<sup>1</sup> Auf Antrag der Inhaber der elterlichen Sorge und gestützt auf einen Diagnosebericht einer anerkannten Fachstelle kann die Schuldirektion für Schüler mit einer Störung oder einer Behinderung Sonderbestimmungen für das Absolvieren von Prüfungen bewilligen.
+
+<sup>2</sup> Die Anwendungsmodalitäten werden in der Verordnung über die Beurteilung der Leistungen der Schüler der obligatorischen Schulzeit und in den Weisungen des Departements für die Sekundarstufe II festgelegt.
+
+###### Art. 12 Art der Massnahmen
+
+<sup>1</sup> Unterschieden wird zwischen folgenden schulischen und erzieherischen Massnahmen:
+
+- a) Hilfsmassnahmen;
+- b) allgemeine Sonderschulmassnahmen;
+- c) verstärkte Sonderschulmassnahmen.
+
+###### Art. 13 Hilfsmassnahmen
+
+<sup>1</sup> Die Hilfsmassnahmen umfassen:
+
+- a) das begleitete Studium auf Primarstufe und Sekundarstufe I;
+- b) den Stützunterricht für fremdsprachige Schüler auf Primarstufe sowie Sekundarstufe I und II;
+- c) den Stützunterricht ausserhalb der Klasse auf Primarstufe und Sekundarstufe I;
+- d) den Unterricht zu Hause oder im Spital für Schüler, deren Gesundheitszustand den Besuch einer Klasse nicht erlaubt;
+- e) die besonderen Massnahmen auf Sekundarstufe II.
+
+###### Art. 14 Allgemeine Sonderschulmassnahmen
+
+<sup>1</sup> Die allgemeinen Sonderschulmassnahmen werden organisiert als:
+
+- a) pädagogischer Stützunterricht auf Primarstufe und Sekundarstufe I;
+- b) Beobachtungsklassen auf Sekundarstufe I;
+- c) Vorlehrklassen auf Sekundarstufe I.
+
+<sup>2</sup> Auf Vorschlag der Schuldirektion kann das Departement über Formen der Zusammenlegung von Schülern mit allgemeinen Sonderschulmassnahmen entscheiden.
+
+###### Art. 15 Verstärkte Sonderschulmassnahmen und Transport
+
+<sup>1</sup> In Anwendung der Kriterien der interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik umfassen die verstärkten Sonderschulmassnahmen:
+
+- a) den verstärkten Stützunterricht, einschliesslich die Bereiche sensorische Behinderung und andere spezifische Störungen;
+- b) die Sonderschulklassen der Primarstufe und Sekundarstufe I, einschliesslich der Klassen für Kinder oder Jugendliche mit sensorischen Behinderungen und der Übergangsklassen für Jugendliche zwischen 15 und 20 Jahren mit einer Behinderung;
+- c) die Sonderschulen, einschliesslich ausserkantonale Platzierungen;
+- d) die Betreuung in Tagesstrukturen oder die stationäre Unterbringung in einer Sonderschule oder spezialisierten Struktur;
+- e) das Hilfspersonal im Schulalltag zur Bewältigung von Alltagsaufgaben;
+- f) den Transport von Kindern und Jugendlichen, die aufgrund ihrer Behinderung oder ihrer Störung nicht selbst beziehungsweise mit den öffentlichen oder bewilligten Transportmitteln von zu Hause zur Schule gelangen können, sowie die damit verbundenen Kosten. Das Amt für Sonderschulwesen bewilligt den Transport und entscheidet über die anerkannten Kosten.
+
+###### Art. 16 Organisation der Massnahmen
+
+<sup>1</sup> Die in den Artikeln 13 und 14 vorgesehenen Hilfs- und allgemeinen Sonderschulmassnahmen werden unter der Verantwortung der Schuldirektionen organisiert.
+
+<sup>2</sup> Die in Artikel 15 Buchstaben a, c, e und f vorgesehenen verstärkten Sonderschulmassnahmen an öffentlichen Schulen werden regional organisiert. Für ihre Umsetzung sind grundsätzlich sonderpädagogische Zentren zuständig, die der Aufsicht einer Schuldirektion unterstehen. Die Direktion des sonderpädagogischen Zentrums koordiniert den Einsatz der Sonderschullehrperson mit der lokalen Schuldirektion, wobei sie darauf achtet, die Zahl der Fachleute in einer Klasse begrenzt zu halten.
+
+<sup>3</sup> Die in Artikel 15 Buchstaben b, d, e und f vorgesehenen verstärkten Sonderschulmassnahmen an Sonderschulen werden kantonal organisiert. Die Verantwortung für die Umsetzung der Massnahmen kann der Kanton über Leistungsaufträge an Vereine, Stiftungen oder selbstständige öffentlich-rechtliche Anstalten übertragen. Die Leistungsaufträge müssen gemäss Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle festgelegt werden.
+
+<sup>4</sup> Bei Bedarf schafft der Staat Strukturen oder kantonale Einrichtungen oder führt gemäss IVSE ausserkantonale Platzierungen durch.
+
+###### Art. 17 Wahl der Organisation von Sonderschulmassnahmen
+
+<sup>1</sup> Das Departement wählt auf Vorschlag der kommunalen oder regionalen Behörde der betroffenen Schule oder Schulen und nach Anhören der Lehrpersonen die am besten geeignete Schulorganisation.
+
+###### Art. 18 Wahl der schulischen Massnahmen
+
+<sup>1</sup> Unter Vorbehalt von Artikel 17 des vorliegenden Gesetzes und unter Berücksichtigung der Vormeinung der anerkannten Fachstellen schlägt die Schuldirektion den Inhabern der elterlichen Sorge, die letztlich entscheiden, die Umsetzung von schulischen und erzieherischen Massnahmen für das Kind oder den Jugendlichen mit Schwierigkeiten vor.
+
+###### Art. 19 Schulische und berufliche Orientierung und Massnahmen für den Übertritt
+
+<sup>1</sup> Das Departement fördert die schulische und berufliche Orientierung von Schülern mit Schwierigkeiten und sorgt dafür, dass sie mit den betroffenen Fachstellen koordiniert wird.
+
+<sup>2</sup> Es koordiniert die Umsetzung von schulischen Massnahmen im Hinblick auf den Übertritt in eine reguläre oder spezialisierte Berufsbildungsstruktur oder in Strukturen für Erwachsene mit einer Behinderung.
+
+<sup>3</sup> Die Ausführungsbestimmungen werden in der Verordnung zum vorliegenden Gesetz festgelegt.
+
+###### Art. 20 Räumlichkeiten und Material
+
+<sup>1</sup> Für die Sonderschulung gelten die gesetzlichen Bestimmungen zu den Räumlichkeiten und zum Schulmaterial, die für den Regelunterricht festgelegt wurden.
+
+<sup>2</sup> Die Gemeinden stellen innerhalb der Schulgebäude geeignete Räumlichkeiten sowie das für den Sonderschulunterricht benötigte Material zur Verfügung.
+
+## 3.1 Beschreibung und Zweck der schulischen und erzieherischen Massnahmen
+
+### 3.1.1 Hilfs- und allgemeine Sonderschulmassnahmen
+
+###### Art. 21 Hilfsmassnahmen auf Primarstufe und Sekundarstufe I und II
+
+<sup>1</sup> Die in Artikel 13 des vorliegenden Gesetzes vorgesehenen und von Generalisten erteilten Hilfsmassnahmen auf Primarstufe werden gemäss GPS angeboten.
+
+<sup>2</sup> Die in Artikel 13 des vorliegenden Gesetzes vorgesehenen und von Fachlehrpersonen erteilten Hilfsmassnahmen auf Sekundarstufe I werden gemäss Gesetz über die Orientierungsschule geboten.
+
+<sup>3</sup> Diese Hilfsmassnahmen können auf Sekundarstufe II weitergeführt werden, insbesondere wenn Jugendliche bereits während ihrer obligatorischen Schulzeit in den Genuss dieser Massnahmen kamen.
+
+###### Art. 22 Integrierter Stützunterricht
+
+<sup>1</sup> Der von Sonderschullehrpersonen erteilte integrierte Stützunterricht hilft Schülern der Primarstufe und Sekundarstufe I, die aufgrund von Schwierigkeiten besondere Massnahmen benötigen.
+
+<sup>2</sup> Die Betreuung findet individuell, in kleinen Gruppen oder in der Klasse statt.
+
+<sup>3</sup> Die Stützlehrpersonen arbeiten eng mit den Klassenlehrpersonen und den anderen Betreuern des Kindes oder Jugendlichen zusammen.
+
+###### Art. 23 Beobachtungsklassen auf Sekundarstufe I
+
+<sup>1</sup> In den Beobachtungsklassen der Sekundarstufe I werden Schüler unterrichtet, die ein angepasstes Programm absolvieren.
+
+<sup>2</sup> Angestrebt wird die vollständige oder teilweise Integration der Schüler einer Beobachtungsklasse in die Regelklasse.
+
+###### Art. 24 Vorlehrklassen auf Sekundarstufe I
+
+<sup>1</sup> Gemäss Artikel 58 des Gesetzes über die Orientierungsschule verfolgt man mit der in den Vorlehrklassen erteilten Ausbildung das Ziel, den Bedürfnissen von Schülern gerecht zu werden, die nach Abschluss der Orientierungsschule ein zusätzliches Ausbildungsjahr in einem schulischen und betrieblichen Umfeld benötigen, um leichter in die Arbeitswelt übertreten zu können.
+
+<sup>2</sup> Der Staat kann die Organisation der Vorlehrklassen privaten Einrichtungen übertragen.
+
+### 3.1.2 Verstärkte Sonderschulmassnahmen
+
+###### Art. 25 Verstärkte Sonderschulmassnahmen
+
+<sup>1</sup> Gemäss Artikel 5 der interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik zeichnen sich verstärkte Sonderschulmassnahmen durch eine lange Dauer, eine hohe Intensität, einen hohen Spezialisierungsgrad der Fachpersonen sowie durch einschneidende Konsequenzen auf den Alltag, das soziale Umfeld oder den Lebenslauf des Kindes oder des Jugendlichen aus.
+
+<sup>2</sup> In Anwendung von Artikel 2 des vorliegenden Gesetzes können verstärkte Sonderschulmassnahmen grundsätzlich für Kinder ab der Geburt und bis zum 20. Lebensjahr ergriffen werden.
+
+<sup>3</sup> Was den finanziellen Aspekt betrifft, gelten die Massnahmen als Teil der obligatorischen Schulzeit.
+
+###### Art. 26 Verstärkter Stützunterricht
+
+<sup>1</sup> Mit verstärktem Stützunterricht wird auf die Bedürfnisse von Schülern der Primarstufe oder Sekundarstufe I eingegangen, die in eine Regelklasse integriert sind und eine Entwicklungsverzögerung, eine sensorische Behinderung oder andere spezifischen Störungen haben.
+
+###### Art. 27 Sonderschulklassen
+
+<sup>1</sup> Die Sonderschulklassen, die der Primarstufe oder Sekundarstufe I angegliedert sind, entsprechen den Bedürfnissen von Schülern mit einer Entwicklungsverzögerung, einer sensorischen Behinderung oder anderen spezifischen Störungen.
+
+<sup>2</sup> Diese Schüler können teilweise in Regelklassen integriert werden.
+
+<sup>3</sup> Für Schüler zwischen 16 und 20 Jahren mit verstärkten Massnahmen werden Übergangs-Sonderschulklassen angeboten, in denen theoretische und praktische Aktivitäten stattfinden, womit ihr Übertritt in eine spezielle Berufsbildung oder in Strukturen für Erwachsene mit einer Behinderung sichergestellt werden soll. Was die administrativen und finanziellen Aspekte betrifft, sind diese Klassen den Sonderschulklassen der Sekundarstufe I gleichgestellt.
+
+### 3.1.3 Verstärkte Massnahmen in Sonderschulen
+
+###### Art. 28 Grundsatz
+
+<sup>1</sup> Kinder und Jugendliche, welche die Regelschule nicht besuchen können und eine kurz-, mittel- oder langfristige schulische, erzieherische oder therapeutische Unterstützung benötigen, werden mit der Zustimmung der Inhaber der elterlichen Sorge und auf Entscheid des Amts für Sonderschulwesen in Sonderschulen platziert.
+
+###### Art. 29 Leistungen in Sonderschulen
+
+<sup>1</sup> Die Sonderschulen können die in Artikel 15 Buchstaben b, c, d, e und f des vorliegenden Gesetzes vorgesehenen Leistungen sowie je nach Art und Grad der Störungen der betreuten Schüler pädagogisch-therapeutische und medizinische Massnahmen anbieten.
+
+<sup>2</sup> Die Sonderschulen entwickeln sich zu Kompetenzzentren für sämtliche Fachleute sowie für die zeitweise Betreuung von Kindern und Jugendlichen der öffentlichen Schule.
+
+###### Art. 30 Organisation
+
+<sup>1</sup> Die Organisation und der Betrieb von Sonderschulen werden gemäss Artikel 16 Absatz 3 des vorliegenden Gesetzes in Leistungsaufträgen geregelt.
+
+# 4 Finanzierung der Sonderschulmassnahmen
+
+###### Art. 31 Beitrag des Kantons und der Gemeinden an den Gehältern der Lehrpersonen
+
+<sup>1</sup> Die Beiträge des Kantons und der Gemeinden für die Lehrpersonen, die an der öffentlichen Schule Hilfs- und allgemeine sowie verstärkte Sonderschulmassnahmen erbringen, werden im Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen festgelegt.
+
+###### Art. 32 Finanzierung der Platzierungen in Sonderschulen und sonderpädagogischen Zentren
+
+<sup>1</sup> Die entsprechenden Beiträge des Kantons und der Gemeinden an den Gehältern des Lehrpersonals und den Betriebskosten der Sonderschulen werden im Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen festgelegt.
+
+<sup>2</sup> Die sonderpädagogischen Zentren, welche die Organisation der verstärkten Sonderschulmassnahmen an der öffentlichen Schule übernehmen, unterstehen ebenfalls dem Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen.
+
+<sup>3</sup> Die entsprechenden Beiträge des Kantons und der Gemeinden für die Kinder und Jugendlichen von der Geburt bis zum 20. Lebensjahr, die in den Genuss von Sonderschulmassnahmen kommen, sind ebenfalls im Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen festgelegt.
+
+###### Art. 33 Beitrag der Inhaber der elterlichen Sorge
+
+<sup>1</sup> Wenn eine sonderpädagogische Einrichtung Hotellerieleistungen anbietet, werden die Pensionskosten in erster Linie von den Inhabern der elterlichen Sorge und subsidiär von den zuständigen Körperschaften gemäss den kantonalen Bestimmungen über die Eingliederung und die Sozialhilfe getragen.
+
+<sup>2</sup> Die Höhe des Beitrags der Inhaber der elterlichen Sorge wird in einer Verordnung des Staatsrates festgelegt.
+
+###### Art. 34 Transport
+
+<sup>1</sup> Der Staat stellt die Finanzierung der unter Artikel 15 Buchstabe f des vorliegenden Gesetzes vorgesehenen Transportkosten sicher und fakturiert diese den Gemeinden des Kantons nach Massgabe der Wohnbevölkerung.
+
+<sup>2</sup> Die in Absatz 1 vorgesehene Finanzierung und Fakturierung gelten für die Schüler der Primarstufe sowie der Sekundarstufe I und II.
+
+###### Art. 35 Übernahme der Finanzierung von Investitionen der Sonderschulen
+
+<sup>1</sup> Der Staat gewährt Subventionen für den Kauf, den Bau, die Erweiterung, die Renovation, die Anpassung, den Umbau und die Einrichtung von Sonderschulen.
+
+<sup>2</sup> Der Subventionssatz beträgt 75 Prozent der anerkannten Kosten. Der Restbetrag wird über die Betriebsrechnung der Sonderschulen amortisiert.
+
+# 5 Rechtsmittel
+
+###### Art. 36 Beschwerde
+
+<sup>1</sup> Entscheide, die gestützt auf das vorliegende Gesetz ergehen, können angefochten werden.
+
+<sup>2</sup> Das Beschwerdeverfahren wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) geregelt.
+
+# 6 Ausführungs-, Übergangs- und Schlussbestimmungen
+
+###### Art. 37 Verordnung
+
+<sup>1</sup> In einer Verordnung des Staatsrates werden die Ausführungsbestimmungen festgelegt, insbesondere betreffend:
+
+- a) die Aufgaben und Befugnisse des Departements und der Gemeinden;
+- b) das Pflichtenheft der pädagogischen Berater;
+- c) das Vorgehen bei der Wahl der Hilfs- beziehungsweise der allgemeinen und verstärkten Sonderschulmassnahmen;
+- d) die Modalitäten der Anwendung der verschiedenen Massnahmen;
+- e) die Schülerbestände der Sonderschulklassen und deren Zusammen-setzung;
+- f) den Übertritt in die Berufsbildung und die Strukturen für Erwachsene;
+- g) die finanzielle Beteiligung der Inhaber der elterlichen Sorge im Falle einer Betreuung in Tagesstrukturen oder einer stationären Unterbringung.
+
+###### Art. 38 Hängige Verfahren
+
+<sup>1</sup> Die vor Inkrafttreten des vorliegenden Gesetzes eingeleiteten Verfahren werden nach bisherigem Recht behandelt.
+
+###### Art. 39 Änderung geltenden Rechts
+
+<sup>1</sup> Das Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule vom 14. September 2011 wird geändert.
+
+<sup>2</sup> Das Gesetz über die Primarschule vom 15. November 2013 wird geändert.
+
+<sup>3</sup> Das Gesetz über die Orientierungsschule vom 10. September 2009 wird geändert.
+
+###### Art. 40 Aufhebung
+
+<sup>1</sup> Das Gesetz über die Hilfs- und Sonderschulen vom 25. Juni 1986 wird aufgehoben.
+
+###### Art. 41 Inkrafttreten
+
+<sup>1</sup> Der vorliegende Rechtserlass untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Der Staatsrat legt den Zeitpunkt des Inkrafttretens des vorliegenden Rechtserlasses fest.
+
+CSW BO/Abl. 24/2016, 42/2016
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 12.05.2016 | 01.12.2016 | Erlass | Erstfassung | BO/Abl. 24/2016, 42/2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 12.05.2016 | 01.12.2016 | Erstfassung | BO/Abl. 24/2016, 42/2016 |
+
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder Funktion in gleicher Weise für Mann oder Frau.
