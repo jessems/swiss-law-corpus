@@ -4,8 +4,8 @@ sr: "366.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/466"
 title: "Ordinanza del 21 giugno 2013 sull'Ufficio centrale nazionale Interpol Berna (Ordinanza Interpol)"
 lang: "it"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-466-20130801-it-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-466-20161201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’Ufficio centrale nazionale Interpol Berna
 366.1
 
 (Ordinanza Interpol)
-del 21 giugno 2013 (Stato 1° agosto 2013)
+del 21 giugno 2013 (Stato 1° dicembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 350–353 del Codice penale1,
@@ -65,6 +65,10 @@ c.
 assicura un servizio di permanenza 24 ore su 24 per ricevere tutte le domande di Interpol e trasmetterle ai servizi competenti di fedpol da una parte e per
 trattare e coordinare gli affari urgenti di polizia giudiziaria dall’altra;
 
+d.
+
+assicura l’accesso al sistema d’informazione di polizia di Interpol;
+
 RU 2013 2201
 1
 RS 311.0
@@ -80,10 +84,6 @@ www.fedpol.admin.ch.
 366.1
 
 Coordinamento e prestazioni di servizio della polizia
-
-d.
-
-assicura l’accesso al sistema d’informazione di polizia di Interpol;
 
 e.
 
@@ -141,6 +141,7 @@ a.
 5
 6
 7
+8
 
 2
 
@@ -148,6 +149,7 @@ i servizi competenti di fedpol, per adempiere i compiti loro assegnati dalla
 legge federale del 7 ottobre 19945 sugli Uffici centrali di polizia giudiziaria
 della Confederazione, dal Codice di procedura penale6, dalla legge federale
 del 23 dicembre 20117 sulla protezione extraprocessuale dei testimoni, dalla
+legge federale del 20 marzo 19818 sull’assistenza internazionale in materia
 
 Cfr. nota all’art. 1.
 Regolamento del 2 novembre 2011 sul trattamento dei dati, entrato in vigore il
@@ -157,12 +159,12 @@ Internet www.fedpol.admin.ch.
 RS 360
 RS 312.0
 RS 312.2
-
-Ordinanza Interpol
+RS 351.1
 
 366.1
 
-legge federale del 20 marzo 19818 sull’assistenza internazionale in materia
+O Interpol
+
 penale e dall’ordinanza del 17 novembre 19999 sull’organizzazione del
 Dipartimento federale di giustizia e polizia;
 b.
@@ -222,14 +224,15 @@ sua domanda agli UCN di altri Paesi o al Segretariato generale di Interpol.
 2 È fatta salva la facoltà delle autorità cantonali di polizia di corrispondere diretta-
 
 mente con le autorità estere di polizia nei casi di cui all’articolo 35 capoverso 2
-
-8
+dell’ordinanza del 24 febbraio 198211 sull’assistenza internazionale in materia
+penale.
 9
 10
+11
 
-RS 351.1
 RS 172.213.1
 RS 631.0
+RS 351.11
 
 3
 
@@ -237,8 +240,6 @@ RS 631.0
 
 Coordinamento e prestazioni di servizio della polizia
 
-dell’ordinanza del 24 febbraio 198211 sull’assistenza internazionale in materia
-penale.
 Art. 7
 
 Collaborazione con le autorità federali
@@ -248,7 +249,9 @@ Art. 8
 
 Collaborazione con i privati
 
-L’UCN può, per la prevenzione e il chiarimento di reati, ragguagliare persone giuridiche se:
+1 L’UCN può, per la prevenzione e il chiarimento di reati, ragguagliare persone
+
+giuridiche se:
 a.
 
 si tratta di prevenire un pericolo imminente;
@@ -258,6 +261,10 @@ b.
 la comunicazione è nell’interesse delle persone in causa e queste vi hanno
 acconsentito o, secondo le circostanze, il loro consenso può essere presunto.
 
+2 Allo scopo di prevenire e chiarire furti e sottrazioni di veicoli, l’UCN può chiedere
+
+informazioni a persone giuridiche se è adempiuto uno dei requisiti di cui al capoverso 1. La presentazione di una denuncia equivale in ogni caso a
+un’approvazione.13
 Art. 9
 
 Sistema d’informazione VOSTRA sul casellario giudiziale
@@ -289,6 +296,19 @@ ultimo detentore noto, con cognome, nomi, data di nascita e indirizzo.
 comunica alle autorità estere di perseguimento penale che hanno segnalato la
 ricerca.
 
+12
+13
+
+4
+
+RS 312.0
+Introdotto dal n. II dell’all. 2 all’O RIPOL del 26 ott. 2016, in vigore dal 1° dic. 2016
+(RU 2016 3931).
+
+366.1
+
+O Interpol
+
 Sezione 2: Trattamento delle informazioni di polizia
 Art. 11
 
@@ -296,22 +316,7 @@ Modalità dello scambio di informazioni
 
 1 Lo scambio di informazioni si limita alle informazioni di polizia ai sensi dell’arti-
 
-colo 1 capoverso 2 del Regolamento Interpol13.
-
-11
-12
-13
-
-4
-
-RS 351.11
-RS 312.0
-Cfr. nota all’art. 2 cpv. 3.
-
-Ordinanza Interpol
-
-366.1
-
+colo 1 capoverso 2 del Regolamento Interpol14.
 2 Il destinatario delle informazioni può trattare le stesse soltanto ai fini per i quali gli
 sono state comunicate. A ogni comunicazione di dati, deve essere avvertito in merito
 a questa restrizione del trattamento e al fatto che l’UCN si riserva il diritto di esigere
@@ -341,7 +346,7 @@ dati e delle informazioni presso fedpol deve essere previamente consultato.
 
 denti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano
 in Svizzera, si applicano le condizioni di cui all’articolo 2 dell’ordinanza 3
-dell’11 agosto 199914 sull’asilo.
+dell’11 agosto 199915 sull’asilo.
 Art. 12
 
 Richieste del Segretariato generale di Interpol
@@ -351,7 +356,7 @@ Richieste del Segretariato generale di Interpol
 mente al diritto svizzero. Ciò vale in particolare per le domande concernenti:
 a.
 
-la trasmissione di dati della Svizzera, registrati presso il Segretariato generale, a uffici esterni secondo l’articolo 27 del Regolamento Interpol15;
+la trasmissione di dati della Svizzera, registrati presso il Segretariato generale, a uffici esterni secondo l’articolo 27 del Regolamento Interpol16;
 
 b.
 
@@ -367,6 +372,21 @@ Svizzera registrati presso il Segretariato generale.
 
 dell’autorizzazione del capo dell’UCN. Il consulente per la protezione dei dati e
 delle informazioni presso fedpol deve essere previamente consultato.
+
+14
+15
+16
+
+Cfr. nota all’art. 2 cpv. 3.
+RS 142.314
+Cfr. nota all’art. 2 cpv. 3.
+
+5
+
+366.1
+
+Coordinamento e prestazioni di servizio della polizia
+
 3 L’accesso a dati della Svizzera registrati presso il Segretariato generale, o la loro
 
 consultazione, è permesso a un ufficio solo se anche la trasmissione dei dati ad esso
@@ -377,26 +397,15 @@ Esattezza delle informazioni
 
 L’UCN garantisce l’esattezza e l’attualità delle informazioni di polizia da esso
 trasmesse.
-14
-15
-
-RS 142.314
-Cfr. nota all’art. 2 cpv. 3.
-
-5
-
-366.1
 Art. 14
 
-Coordinamento e prestazioni di servizio della polizia
-
-Cancellazione di dati del sistema d’informazione di polizia
-di Interpol
+Cancellazione di dati del sistema d’informazione di polizia di
+Interpol
 
 1 I dati del sistema d’informazione di polizia di Interpol sono cancellati non appena
 non sono più necessari.
 2 I dati penalmente rilevanti di cui agli articoli 95–99 del Codice di procedura
-penale16 sono conservati al massimo fino allo scadere del termine di prescrizione
+penale17 sono conservati al massimo fino allo scadere del termine di prescrizione
 dell’azione penale e della pena.
 3 Il servizio di controllo di fedpol è responsabile della cancellazione dei dati.
 
@@ -405,7 +414,7 @@ Art. 15
 Archiviazione dei dati dell’UCN
 
 Tutti i dati di cui l’UCN non ha più bisogno sono offerti all’Archivio federale per
-l’archiviazione, conformemente alla legge del 26 giugno 199817 sull’archiviazione.
+l’archiviazione, conformemente alla legge del 26 giugno 199818 sull’archiviazione.
 
 Sezione 3: Diritto di informazione, di rettifica e di cancellazione
 Art. 16
@@ -427,28 +436,25 @@ Cantone.
 
 mento penale, dell’esecuzione della pena o la prevenzione della criminalità da parte
 della polizia.
-5 Le informazioni circa i dati segnaletici sono fornite conformemente all’ordinanza
 
-RIPOL del 15 ottobre 200818.
-6 Le informazioni circa i dati di autorità di altri Stati sono fornite conformemente
-
-all’articolo 18 del Regolamento Interpol19.
-
-16
 17
 18
-19
 
 6
 
 RS 312.0
 RS 152.1
-RS 361.0
-Cfr. nota all’art. 2 cpv. 3.
-
-Ordinanza Interpol
 
 366.1
+
+O Interpol
+
+5 Le informazioni circa i dati segnaletici sono fornite conformemente all’ordinanza
+
+RIPOL del 15 ottobre 200819.
+6 Le informazioni circa i dati di autorità di altri Stati sono fornite conformemente
+
+all’articolo 18 del Regolamento Interpol20.
 
 Sezione 4: Vigilanza e sicurezza dei dati
 Art. 17
@@ -465,15 +471,19 @@ Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza Interpol del 1° dicembre 198620 è abrogata.
+L’ordinanza Interpol del 1° dicembre 198621 è abrogata.
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2013.
 
+19
 20
+21
 
+RS 361.0
+Cfr. nota all’art. 2 cpv. 3.
 [RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097,
 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6]
 

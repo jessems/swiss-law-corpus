@@ -4,8 +4,8 @@ sr: "366.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/466"
 title: "Verordnung vom 21. Juni 2013 über das Nationale Zentralbüro Interpol Bern (Interpol-Verordnung)"
 lang: "de"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-466-20130801-de-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-466-20161201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 366.1
 
 (Interpol-Verordnung)
-vom 21. Juni 2013 (Stand am 1. August 2013)
+vom 21. Juni 2013 (Stand am 1. Dezember 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 350–353 des Strafgesetzbuches1,
@@ -58,27 +58,27 @@ b.
 Es kann Informationen zur Suche nach Vermissten und zur Identifizierung
 von Unbekannten bearbeiten und austauschen.
 
-AS 2013 2201
-1
-SR 311.0
-2
-Statuten der Internationalen Kriminalpolizeilichen Organisation, in Kraft getreten
-am 13. Juni 1956, in der Fassung vom 7. Okt. 2008, in Kraft getreten am 5. Dez. 2008.
-Die Statuten sind beim Bundesamt für Polizei (fedpol), Nussbaumstrasse 29, 3003 Bern,
-unentgeltlich erhältlich und können unter www.fedpol.admin.ch eingesehen werden.
-
-1
-
-366.1
-
-Polizeikoordination und Dienstleistungen
-
 c.
 
 Es stellt einen 24-Stunden-Bereitschaftsdienst sicher für den Empfang und
 die Verteilung aller Interpol-Anfragen an die betroffenen Dienststellen von
 fedpol einerseits und für die Behandlung und Koordination in dringenden
 kriminalpolizeilichen Fällen andererseits.
+
+AS 2013 2201
+1
+SR 311.0
+2
+Statuten der Internationalen Kriminalpolizeilichen Organisation, in Kraft getreten am
+13. Juni 1956, in der Fassung vom 7. Okt. 2008, in Kraft getreten am 5. Dez. 2008. Die
+Statuten können beim Bundesamt für Polizei (fedpol), 3003 Bern unentgeltlich bestellt
+oder unter www.fedpol.admin.ch eingesehen werden.
+
+1
+
+366.1
+
+Polizeikoordination und Dienstleistungen
 
 d.
 
@@ -133,29 +133,33 @@ Zugriffsrechte
 1 Folgende Behörden können im Abrufverfahren auf die Daten im polizeilichen
 
 Informationssystem von Interpol zugreifen:
+a.
 
 3
 4
 
+5
+6
+7
+
 2
 
+die zuständigen Stellen von fedpol zur Erfüllung ihrer Aufgaben nach dem
+Bundesgesetz vom 7. Oktober 19945 über kriminalpolizeiliche Zentralstellen
+des Bundes, der Strafprozessordnung6, dem Bundesgesetz vom 23. Dezember 20117 über den ausserprozessualen Zeugenschutz, dem Rechtshilfegesetz
 Siehe Fussnote zu Art. 1.
 Reglement vom 2. Nov. 2011 über die Bearbeitung von Daten, in Kraft getreten am
-1. Juli 2012. Das Reglement ist beim Bundesamt für Polizei (fedpol), Nussbaumstrasse 29, 3003 Bern, unentgeltlich erhältlich und kann unter www.fedpol.admin.ch
-eingesehen werden.
+1. Juli 2012. Das Reglement kann beim Bundesamt für Polizei (fedpol), 3003 Bern, unentgeltlich bestellt oder unter www.fedpol.admin.ch eingesehen werden.
+SR 360
+SR 312.0
+SR 312.2
 
 Interpol-Verordnung
 
 366.1
 
-a.
-
-die zuständigen Stellen von fedpol zur Erfüllung ihrer Aufgaben nach dem
-Bundesgesetz vom 7. Oktober 19945 über kriminalpolizeiliche Zentralstellen
-des Bundes, der Strafprozessordnung6, dem Bundesgesetz vom 23. Dezember 20117 über den ausserprozessualen Zeugenschutz, dem Rechtshilfegesetz
 vom 20. März 19818 und der Organisationsverordnung vom 17. November
 19999 für das Eidgenössische Justiz- und Polizeidepartement;
-
 b.
 
 die zuständigen Stellen des Bundesamtes für Justiz zur Erfüllung ihrer Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981 und der Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und
@@ -207,30 +211,26 @@ der Kantone
 1 Benötigt eine kantonale Strafverfolgungsbehörde zur Verhütung oder Verfolgung
 
 von Straftaten oder für die Vollstreckung von Strafen oder Massnahmen Informationen von einer ausländischen Strafverfolgungsbehörde, so kann sie das NZB ersuchen, ihre Anfrage an Nationale Zentralbüros anderer Länder und an das Generalsekretariat von Interpol zu übermitteln.
-5
-6
-7
+2 Die Befugnis der kantonalen Polizeibehörden, in Fällen nach Artikel 35 Absatz 2
+
+der Rechtshilfeverordnung vom 24. Februar 198211 mit ausländischen Polizeibehörden direkt zu verkehren, bleibt vorbehalten.
+
 8
 9
 10
+11
 
-SR 360
-SR 312.0
-SR 312.2
 SR 351.1
 SR 172.213.1
 SR 631.0
+SR 351.11
 
 3
 
 366.1
+Art. 7
 
 Polizeikoordination und Dienstleistungen
-
-2 Die Befugnis der kantonalen Polizeibehörden, in Fällen nach Artikel 35 Absatz 2
-
-der Rechtshilfeverordnung vom 24. Februar 198211 mit ausländischen Polizeibehörden direkt zu verkehren, bleibt vorbehalten.
-Art. 7
 
 Zusammenarbeit mit Bundesbehörden
 
@@ -240,7 +240,9 @@ Art. 8
 
 Zusammenarbeit mit Privaten
 
-Das NZB kann zur Verhinderung und Aufklärung von Straftaten juristische Personen orientieren:
+1 Das NZB kann zur Verhinderung und Aufklärung von Straftaten juristische Perso-
+
+nen orientieren:
 a.
 
 zur Abwendung einer drohenden Gefahr;
@@ -250,6 +252,11 @@ b.
 wenn die Mitteilung im Interesse der betroffenen Personen erfolgt und ihre
 Zustimmung vorliegt oder nach den Umständen vorausgesetzt werden kann.
 
+2 Das NZB kann zur Verhinderung und Aufklärung von Fahrzeugdiebstählen, -ent-
+
+wendungen, -unterschlagungen von juristischen Personen Informationen einholen,
+wenn eine der unter Absatz 1 genannten Bedingungen erfüllt ist. Das Aufgeben einer
+Anzeige gilt in jedem Fall als Zustimmung.13
 Art. 9
 
 Strafregister-Informationssystem VOSTRA
@@ -280,6 +287,19 @@ Geburtsdatum und Adresse.
 immatrikuliert ist, so teilt es dies den ausländischen Strafverfolgungsbehörden mit,
 die die Fahndung gemeldet haben.
 
+12
+13
+
+4
+
+SR 312.0
+Eingefügt durch Anhang 2 Ziff. II der RIPOL-Verordnung vom 26. Okt. 2016, in Kraft
+seit 1. Dez. 2016 (AS 2016 3931).
+
+Interpol-Verordnung
+
+366.1
+
 2. Abschnitt: Bearbeitung polizeilicher Informationen
 Art. 11
 
@@ -287,21 +307,7 @@ Bedingungen des Informationsaustauschs
 
 1 Der Informationsaustausch beschränkt sich auf polizeiliche Informationen nach
 
-Artikel 1 Absatz 2 des Interpol-Reglements13.
-11
-12
-13
-
-4
-
-SR 351.11
-SR 312.0
-Siehe Fussnote zu Art. 2 Abs. 3.
-
-Interpol-Verordnung
-
-366.1
-
+Artikel 1 Absatz 2 des Interpol-Reglements14.
 2 Die Empfängerinnen und Empfänger dürfen die Daten nur zu dem Zweck bearbei-
 
 ten, für den sie ihnen weitergegeben worden sind. Bei jeder Übermittlung von Daten
@@ -326,7 +332,7 @@ rischen Rechts. Zuständig ist der Chef oder die Chefin des NZB. Der oder die
 Datenschutz- und Informationsschutzverantwortliche von fedpol ist vorgängig anzuhören.
 5 Beabsichtigt das NZB, Daten von sich in der Schweiz befindenden Asylsuchenden,
 
-anerkannten Flüchtlingen und Schutzbedürftigen an deren Heimat- oder Herkunftsstaat bekannt zu geben, so gelten die Voraussetzungen nach Artikel 2 der Asylverordnung 3 vom 11. August 199914.
+anerkannten Flüchtlingen und Schutzbedürftigen an deren Heimat- oder Herkunftsstaat bekannt zu geben, so gelten die Voraussetzungen nach Artikel 2 der Asylverordnung 3 vom 11. August 199915.
 Art. 12
 
 Anfragen des Generalsekretariats von Interpol
@@ -336,9 +342,14 @@ Anfragen des Generalsekretariats von Interpol
 NZB ist verpflichtet, Anfragen des Generalsekretariats von Interpol nach
 Massgabe des schweizerischen Rechts zu beantworten. Dies gilt insbesondere für
 Anfragen betreffend:
+
+14
+15
+16
+
 a.
 
-die Weitergabe von Daten der Schweiz, die beim Generalsekretariat gespeichert sind, an externe Stellen nach Artikel 27 des Interpol-Reglements15;
+die Weitergabe von Daten der Schweiz, die beim Generalsekretariat gespeichert sind, an externe Stellen nach Artikel 27 des Interpol-Reglements16;
 
 b.
 
@@ -347,6 +358,16 @@ den Zugriff neuer Stellen auf Daten der Schweiz, die beim Generalsekretariat ges
 c.
 
 das Abrufen und Speichern von Daten der Schweiz, die beim Generalsekretariat gespeichert sind, durch neue Stellen.
+
+Siehe Fussnote zu Art. 2 Abs. 3.
+SR 142.314
+Siehe Fussnote zu Art. 2 Abs. 3.
+
+5
+
+366.1
+
+Polizeikoordination und Dienstleistungen
 
 2 Der
 
@@ -357,19 +378,7 @@ Informationsschutzverantwortliche von fedpol ist vorgängig anzuhören.
 3 Der Zugriff auf Daten der Schweiz, die beim Generalsekretariat gespeichert sind,
 
 oder das Abrufen solcher Daten ist für eine Stelle nur zulässig, wenn auch die Weitergabe der Daten an sie zulässig wäre.
-
-14
-15
-
-SR 142.314
-Siehe Fussnote zu Art. 2 Abs. 3.
-
-5
-
-366.1
 Art. 13
-
-Polizeikoordination und Dienstleistungen
 
 Richtigkeit der Informationen
 
@@ -384,7 +393,7 @@ von Interpol
 Daten im polizeilichen Informationssystem von Interpol sind zu löschen,
 sobald sie nicht mehr benötigt werden.
 
-2 Strafrechtlich relevante Daten nach den Artikeln 95–99 der Strafprozessordnung16
+2 Strafrechtlich relevante Daten nach den Artikeln 95–99 der Strafprozessordnung17
 
 sind längstens bis zum Ablauf der Verfolgungs- und Vollstreckungsverjährung
 aufzubewahren.
@@ -394,7 +403,7 @@ Art. 15
 
 Archivierung der Daten des NZB
 
-Sämtliche vom NZB nicht mehr benötigten Daten werden gemäss Archivierungsgesetz vom 26. Juni 199817 dem Bundesarchiv zur Übernahme angeboten.
+Sämtliche vom NZB nicht mehr benötigten Daten werden gemäss Archivierungsgesetz vom 26. Juni 199818 dem Bundesarchiv zur Übernahme angeboten.
 
 3. Abschnitt: Auskunfts-, Berichtigungs- und Löschungsrecht
 Art. 16
@@ -413,28 +422,24 @@ giert, so entscheidet es über das Gesuch.
 4 Die Auskunft kann verweigert werden, soweit die Interessen der Strafverfolgung,
 
 Strafvollstreckung oder polizeilichen Verbrechensverhütung es erfordern.
-5 Die Auskunftserteilung über Fahndungsdaten richtet sich nach der RIPOL-Ver-
-
-ordnung vom 15. Oktober 200818.
-6 Die Auskunftserteilung über Daten von Behörden anderer Staaten richtet sich nach
-
-Artikel 18 des Interpol-Reglements19.
-
-16
 17
 18
-19
 
 6
 
 SR 312.0
 SR 152.1
-SR 361.0
-Siehe Fussnote zu Art. 2 Abs. 3.
 
 Interpol-Verordnung
 
 366.1
+
+5 Die Auskunftserteilung über Fahndungsdaten richtet sich nach der RIPOL-Ver-
+
+ordnung vom 15. Oktober 200819.
+6 Die Auskunftserteilung über Daten von Behörden anderer Staaten richtet sich nach
+
+Artikel 18 des Interpol-Reglements20.
 
 4. Abschnitt: Aufsicht und Datensicherung
 Art. 17
@@ -452,18 +457,21 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Interpol-Verordnung vom 1. Dezember 198620 wird aufgehoben.
+Die Interpol-Verordnung vom 1. Dezember 198621 wird aufgehoben.
 Art. 19
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2013 in Kraft.
 
+19
 20
+21
 
-[AS 1986 2318, 1987 279, 1992 1618 Anhang Ziff. 5, 1993 1962 Art. 36 Ziff. 7,
-1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 Anhang
-Ziff. 6]
+SR 361.0
+Siehe Fussnote zu Art. 2 Abs. 3.
+[AS 1986 2318, 1987 279, 1992 1618 Anhang Ziff. 5, 1993 1962 Art. 36 Ziff. 7, 1996
+3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 Anhang Ziff. 6]
 
 7
 
