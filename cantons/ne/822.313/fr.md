@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.313"
 title: "Arrêté fixant les émoluments de surveillance des caisses de compensation pour allocations familiales"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/64407/fr"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/64408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12341"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ compensation pour allocations familiales
 
 Etat au
 er
-1 janvier 2015
+1 décembre 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la loi fédérale sur les allocations familiales
@@ -33,9 +33,8 @@ arrête:
 
 Emoluments
 
-Article premier 1L'office juridique et de surveillance perçoit les émoluments
-suivants pour les tâches de surveillance des caisses de compensation pour
-allocations familiales:
+Article premier3) 1Le secrétariat général du département de l’économie et de
+l’action sociale perçoit les émoluments:
 – émolument annuel de base .......................................................
 1200 francs
 – reconnaissance d'une caisse (art. 17 LILAFam) ........................
@@ -75,6 +74,9 @@ FO 2014 N 51
 RSN 822.10
 2)
 RSN 822.101
+3)
+er
+Teneur selon A du 23 novembre 2016 (FO 2016 N° 47) avec effet au 1 décembre 2016
 
 1
 
@@ -82,7 +84,7 @@ RSN 822.101
 Abrogation
 
 Art. 2 L'arrêté fixant les émoluments de surveillance des caisses de
-compensation pour allocations familiales, du 12 décembre 20123), est abrogé.
+compensation pour allocations familiales, du 12 décembre 20124), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -98,7 +100,7 @@ Le présent arrêté entre en vigueur le 1er janvier 2015.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+4)
 
 2
 
