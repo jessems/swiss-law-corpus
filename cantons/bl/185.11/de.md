@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/1997/show_as_json"
+version: "2016-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/1998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsverordnung
 
 (FAV)
 
-Vom 15.03.2016 (Stand 01.01.2016)
+Vom 15.03.2016 (Stand 01.12.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -158,15 +158,15 @@ beschliesst:
 
 # 5 Weitere Bestimmungen
 
-###### § 15 Projektfonds
+###### § 15 Auflösung des Projektfonds \*
 
-<sup>1</sup> Es besteht ein Fonds zur Unterstützung professioneller Analysen und Begleitungen in Gemeindefusions- und Gemeindezusammenarbeitsprojekten (kurz: Projektfonds).
+<sup>1</sup> Der bisherige Projektfonds wird per 31. Dezember 2016 aufgelöst und dessen Mittel werden an den Verband Basellandschaftlicher Gemeinden übertragen. \*
 
-<sup>2</sup> Der Regierungsrat kann Einwohnergemeinden einen Beitrag aus dem Projektfonds gewähren, wenn die Analyse oder die Begleitung in Gemeindefusions- und Gemeindezusammenarbeitsprojekten einen generellen Erkenntniszuwachs für die basellandschaftlichen Einwohnergemeinden verspricht.
+<sup>2</sup> … \*
 
-<sup>3</sup> Am Ende des Projekts ist der Direktion ein professioneller, den Erkenntniszuwachs darlegender Bericht einzureichen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Direktion stellt den Bericht allen Interessierten unentgeltlich zur Verfügung.
+<sup>4</sup> … \*
 
 ###### § 16 Differenzbeträge
 
@@ -238,6 +238,11 @@ GS 2016.007
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.03.2016 | 01.01.2016 | Erlass | Erstfassung | GS 2016.007 |
+| 13.12.2016 | 01.12.2016 | § 15 | Titel geändert | GS 2016.077 |
+| 13.12.2016 | 01.12.2016 | § 15 Abs. 1 | geändert | GS 2016.077 |
+| 13.12.2016 | 01.12.2016 | § 15 Abs. 2 | aufgehoben | GS 2016.077 |
+| 13.12.2016 | 01.12.2016 | § 15 Abs. 3 | aufgehoben | GS 2016.077 |
+| 13.12.2016 | 01.12.2016 | § 15 Abs. 4 | aufgehoben | GS 2016.077 |
 | 24.10.2017 | 01.01.2016 | § 7 Abs. 1 | geändert | GS 2017.054 |
 | 24.10.2017 | 01.01.2016 | § 7 Abs. 2 | eingefügt | GS 2017.054 |
 
@@ -248,6 +253,11 @@ GS 2016.007
 | Erlass | 15.03.2016 | 01.01.2016 | Erstfassung | GS 2016.007 |
 | § 7 Abs. 1 | 24.10.2017 | 01.01.2016 | geändert | GS 2017.054 |
 | § 7 Abs. 2 | 24.10.2017 | 01.01.2016 | eingefügt | GS 2017.054 |
+| § 15 | 13.12.2016 | 01.12.2016 | Titel geändert | GS 2016.077 |
+| § 15 Abs. 1 | 13.12.2016 | 01.12.2016 | geändert | GS 2016.077 |
+| § 15 Abs. 2 | 13.12.2016 | 01.12.2016 | aufgehoben | GS 2016.077 |
+| § 15 Abs. 3 | 13.12.2016 | 01.12.2016 | aufgehoben | GS 2016.077 |
+| § 15 Abs. 4 | 13.12.2016 | 01.12.2016 | aufgehoben | GS 2016.077 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 36.1176, SGS 185
