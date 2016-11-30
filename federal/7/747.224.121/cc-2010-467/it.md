@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Ordinanza del DATEC dell' 11 giugno 2010 sulla messa in vigore del regolamento concernente il personale di navigazione sul Reno"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20160801-it-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20161201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DATEC
 sulla messa in vigore del regolamento
 concernente il personale di navigazione sul Reno
-dell’11 giugno 2010 (Stato 1° agosto 2016)
+dell’11 giugno 2010 (Stato 1° dicembre 2016)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC),
@@ -41,11 +41,13 @@ RU 2010 3403
 1
 RS 747.201
 2
-RS 747.224.121. Il testo di questo R non è pubblicato nella RU (RU 2011 3655, 2012 703
-7155, 2013 743, 2015 367 2361 2363, 2016 2599). Può essere consultato gratuitamente
-all’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dal sito
-www.bav.admin.ch (soltanto in tedesco o francese). Ne possono essere richieste copie
-all’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
+Non pubblicato nella RU (RU 2011 3655, 2012 703 7155, 2013 743, 2015 367 2361 2363
+e 2016 525 2599). Può essere consultato gratuitamente all’Ufficio federale dei trasporti,
+Mühlestrasse 6, 3063 Ittigen, o scaricato dal sito Internet: www.bav.admin.ch > Diritto >
+Altre basi giuridiche e prescrizioni > Accordi internazionali > Regolamento concernente
+il personale di navigazione sul Reno (soltanto in tedesco o francese). Ne possono essere
+richieste copie all’UFCL, Vendita di pubblicazioni federali, 3003 Berna
+(www.bundespublikationen.ch).
 
 1
 
