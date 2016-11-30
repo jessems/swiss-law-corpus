@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/127525/de"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/127528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 1
 
@@ -129,7 +129,7 @@ für die Abfindungsdauer,
 c. die Weiterausrichtung des Lohnes gemäss § 99 Abs. 4 und 5 der
 Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)3,
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 3
 
@@ -212,7 +212,7 @@ men sich durch den Schuljahresplan, die ordnungsgemässe Erfüllung und Ferien
 der Unterrichtsverpflichtung gemäss Lektionenplan und die weiteren
 Berufspflichten sowie durch die obligatorische und freiwillige Weiterbildung.
 2 Die §§ 81–83, § 96 Abs. 5 sowie §§ 116–134 VVO24 sind nicht anwendbar.13
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 5
 
@@ -295,7 +295,7 @@ b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson oder in beso
 über die Pädagogische Hochschule vom 25. Oktober 19998,
 c. zu 80% in den übrigen Fällen.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 7
 
@@ -393,7 +393,7 @@ und
 auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht.
 Rückstufung
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 9
 
@@ -479,7 +479,7 @@ die Auferlegung der Stellvertretungskosten.
 Urlaub
 Gemeinde zuständig. Die Stellvertretung muss gewährleistet sein.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 11
 
@@ -570,7 +570,7 @@ enthalten die Vergütungen für Sonntage, weitere Ruhetage und Ferien.32
 2 Als Berechnungsgrundlage dienen die §§ 7, 14 und 18 sowie die
 Stufen 1 der Lohnskalen gemäss Anhang.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 13
 
@@ -640,7 +640,7 @@ a. Stufen 1 aller Lohnkategorien per 1. Januar 2011,
 b. Stufen 2 aller Lohnkategorien per 1. Januar 2012,
 c. Stufen 3 der Lohnkategorien I, II und III per 1. Januar 2013.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 15
 
@@ -651,10 +651,10 @@ Lehrpersonalverordnung (LPVO)
 Übergangsbestimmung zur Änderung vom 16. Februar 2011
 (OS 66, 291)
 1 Alle Lehrpersonen, Schulleiterinnen und Schulleiter sowie Vikarinnen und Vikare im Monatslohn, die am 31. Juli 2011 angestellt sind,
-erhalten bei Beendigung dieser Anstellung eine Lohnnachzahlung für
+erhalten spätestens Ende Dezember 2016 eine Lohnnachzahlung für
 einen halben Monat. Die Lohnnachzahlung berechnet sich auf der
-Grundlage des aktuellen Lohns und des Beschäftigungsgrads am
-31. Juli 2011 und ist BVK-versichert, sofern ein Versicherungsverhältnis besteht.
+Grundlage des aktuellen Lohns und des Beschäftigungsgrads am 31. Juli
+2011 und ist BVK-versichert, sofern ein Versicherungsverhältnis besteht.40
 2 Für die Zuweisung der Vollzeiteinheiten an die Gemeinden für das
 Schuljahr 2012/13 werden zu zwei Dritteln die nach bisheriger Methode
 berechneten Sozialindizes der Jahre 2010 und 2011 einbezogen. Für die
@@ -712,7 +712,7 @@ lit. a und b dieser Verordnung in der Fassung vom 28. Juni 2006.
 2 Eine zusätzliche Anstellung von Schulleiterinnen und Schulleitern
 als Lehrperson erfolgt im Schuljahr 2014/15 unabhängig vom Unterrichtspensum nach kantonalem Recht. Abs. 1 ist nicht anwendbar.
 
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 17
 
@@ -803,7 +803,9 @@ In Kraft seit 1. August 2015.
 seit 1. August 2015.
 39 Eingefügt durch RRB vom 25. Mai 2016 (OS 71, 232; ABl 2016-06-03). In Kraft
 seit 1. Juli 2016.
-1. 7. 16 - 93
+40 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In
+Kraft seit 1. Dezember 2016.
+1. 1. 17 - 95
 
 19
 
@@ -1066,7 +1068,7 @@ Jahr
 98.98
 
 * Lohn pro Unterrichtsstunde
-1. 7. 16 - 93
+1. 1. 17 - 95
 
 21
 
