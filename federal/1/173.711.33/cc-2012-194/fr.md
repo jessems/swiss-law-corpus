@@ -4,374 +4,188 @@ sr: "173.711.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/194"
 title: "Règlement du Tribunal pénal fédéral du 24 janvier 2012 sur les principes de l'information"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-194-20160101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20161201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-194-20161201-fr-xml-5.xml"
+format: "akn"
 ---
 
-Règlement
-du Tribunal pénal fédéral
-sur les principes de l’information
-
 173.711.33
 
-du 24 janvier 2012 (Etat le 1er janvier 2016)
+Règlement<br>du Tribunal pénal fédéral<br>sur les principes de l’information
 
-Le Tribunal pénal fédéral,
-vu l’art. 63, al. 3, de la loi du 19 mars 2010 sur l’organisation des autorités pénales
-(LOAP)1,
+du 24 janvier 2012 (État le 1<sup>er</sup> décembre 2016)
+
+Le Tribunal pénal fédéral (TPF),
+
+vu l’art. 63, al. 3, de la loi du 19 mars 2010 sur l’organisation des autorités pénales (LOAP)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 But
 
-Art. 1
+Le présent règlement régit l’information du public sur l’activité du Tribunal pénal fédéral (tribunal).
 
-But
+###### Art. 2 Principes et compétences
 
-Le présent règlement régit l’information du public sur l’activité du Tribunal pénal
-fédéral (tribunal).
-Art. 2
+<sup>1</sup> Le tribunal informe de manière objective et transparente en sauvegardant les intérêts légitimes des parties et des autres participants à la procédure.
 
-Principes et compétences
+<sup>2</sup> L’information est dispensée par le secrétariat général sur instruction du président du tribunal.
 
-1 Le tribunal informe de manière objective et transparente en sauvegardant les inté-
+# Section 2 Information d’office
 
-rêts légitimes des parties et des autres participants à la procédure.
-2 L’information est dispensée par le secrétariat général sur instruction du président
+###### Art. 3 Principe
 
-du tribunal.
+<sup>1</sup> Le tribunal informe le public sur sa jurisprudence (art. 63, al. 1, LOAP) principalement par la publication régulière de ses prononcés sur Internet et par l’établissement d’un recueil officiel contenant une sélection des prononcés les plus importants (TPF; Arrêts du Tribunal pénal fédéral suisse).
 
-Section 2
+<sup>2</sup> Si la procédure est publique, le tribunal informe en premier lieu par la notification orale du jugement au sens de l’art. 84, al. 1 et 3, du code de procédure pénale (CPP)[^2].
 
-Information d’office
+<sup>3</sup> Les jugements peuvent être consultés à la chancellerie du tribunal pendant 30 jours à compter de leur notification et de la levée de l’embargo. Demeurent réservées les lois fédérales dont les dispositions relatives à l’accès aux prononcés divergent du présent règlement.[^3]
 
-Art. 3
+<sup>4</sup> Concernant l’administration de la justice, le tribunal informe le public principalement en cas de changements importants au niveau de son organisation ou de son personnel.
 
-Principe
+<sup>5</sup> La date et l’objet des débats publics sont communiqués sur Internet.
 
-1 Le tribunal informe le public sur sa jurisprudence (art. 63, al. 1, LOAP) principa-
+<sup>6</sup> Dans des cas particuliers, le tribunal informe également par le biais de communiqués de presse ou, exceptionnellement, de conférences de presse.
 
-lement par la publication régulière de ses prononcés sur Internet et par l’établissement d’un recueil officiel contenant une sélection des prononcés les plus importants
-(TPF; Arrêts du Tribunal pénal fédéral suisse).
-2 Si la procédure est publique, le tribunal informe en premier lieu par la notification
+###### Art. 4 Banque de données des prononcés
 
-orale du jugement au sens de l’art. 84, al. 1 et 3, du code de procédure pénale
-(CPP)2.
-3 Les jugements peuvent être consultés à la chancellerie du tribunal pendant 30 jours
+<sup>1</sup> Le tribunal publie en principe toutes les décisions finales dans sa banque de données consultable sur Internet. Les autres prononcés ne sont publiés que s’ils se révèlent d’intérêt public.
 
-à compter de leur notification et de la levée de l’embargo.
+<sup>2</sup> Les prononcés sont consultables dans leur intégralité, sous réserve des dispositions relatives à l’anonymisation prévues à l’art. 6.
 
-RO 2012 1463
-1
-RS 173.71
-2
-RS 312.0
+<sup>3</sup> L’accès à la banque de données est gratuit.
 
-1
+###### Art. 5 Recueil officiel des prononcés du tribunal
 
-173.711.33
+<sup>1</sup> Le tribunal publie dans son recueil officiel les prononcés entrés en force qui ont une portée juridique significative.
 
-Autorités judiciaires fédérales
+<sup>2</sup>
 
-4 Concernant l’administration de la justice, le tribunal informe le public principalement en cas de changements importants au niveau de son organisation ou de son
-personnel.
-5 La date et l’objet des débats publics sont communiqués sur Internet.
-6 Dans des cas particuliers, le tribunal informe également par le biais de communi-
+Les principes suivants s’appliquent:
 
-qués de presse ou, exceptionnellement, de conférences de presse.
-Art. 4
+- a. chaque prononcé est précédé d’un résumé de son contenu (régeste) dans les trois langues officielles;
+- b. les éléments de l’état de fait nécessaires à la compréhension des considérants en droit sont résumés à l’essentiel;
+- c. seuls sont publiés les considérants en droit importants.
 
-Banque de données des prononcés
+<sup>3</sup> Le recueil officiel «Arrêts du Tribunal pénal fédéral suisse (TPF)» est mis gratuitement à disposition sur Internet; la version imprimée est payante.
 
-1 Le tribunal publie en principe toutes les décisions finales dans sa banque de don-
+###### Art. 6 Anonymisation
 
-nées consultable sur Internet. Les autres prononcés ne sont publiés que s’ils se
-révèlent d’intérêt public.
-2 Les prononcés sont consultables dans leur intégralité, sous réserve des dispositions
+<sup>1</sup> Le tribunal publie en principe ses prononcés sous une forme anonyme (art. 63, al. 2, LOAP).
 
-relatives à l’anonymisation prévues à l’art. 6.
-3 L’accès à la banque de données est gratuit.
+<sup>2</sup> Les noms des parties peuvent exceptionnellement être publiés, lorsque l’intérêt public l’emporte sur les intérêts privés des parties, principalement lorsqu’il s’agit d’un cas connu («cause célèbre») et que les noms sont de toute façon déjà connus du public.
 
-Art. 5
+<sup>3</sup> Les détails concernant l’anonymisation, les compétences et la procédure sont fixés dans des directives internes du secrétariat général.
 
-Recueil officiel des prononcés du tribunal
+# Section 3 Information sur demande
 
-1 Le tribunal publie dans son recueil officiel les prononcés entrés en force qui ont
+###### Art. 7 Renseignements
 
-une portée juridique significative.
-2 Les principes suivants s’appliquent:
+Les demandes de renseignements doivent être adressées au secrétariat général. Ces dernières doivent en principe être déposées sous forme écrite ou par courrier électronique.
 
-a.
+###### Art. 8 Accès aux documents officiels
 
-chaque prononcé est précédé d’un résumé de son contenu (régeste) dans les
-trois langues officielles;
+<sup>1</sup> L’accès aux documents officiels est réglé par la loi du 17 décembre 2004 sur la transparence[^4], par l’art. 22 du règlement du 31 août 2010sur l’organisation du TPF[^5] ainsi que par le règlement du 17 janvier 2006 sur l’archivage au Tribunal pénal fédéral[^6].
 
-b.
+<sup>2</sup> Le secrétariat général statue conformément à l’art. 194 CPP[^7] sur les demandes de consultation de dossiers émanant d’autres autorités; si la demande concerne un dossier relatif à une procédure pendante, il revient à la direction de la procédure de statuer conformément aux art. 101 et 102 CPP.
 
-les éléments de l’état de fait nécessaires à la compréhension des considérants
-en droit sont résumés à l’essentiel;
+# Section 4 Chronique de l’activité judiciaire
 
-c.
+###### Art. 9 Principes
 
-seuls sont publiés les considérants en droit importants.
+La chronique de l’activité judiciaire du tribunal doit respecter les droits de la personnalité et en particulier la présomption d’innocence. Les directives du Conseil suisse de la presse relatives à la déclaration des devoirs et des droits du/de la journaliste, doivent notamment, être prises en compte.
 
-3 Le recueil officiel «Arrêts du Tribunal pénal fédéral suisse (TPF)» est mis gratui-
+###### Art. 10 Enregistrements
 
-tement à disposition sur Internet; la version imprimée est payante.
-Art. 6
+Durant les débats, interdiction est faite aux personnes n’appartenant pas au tribunal d’effectuer des prises de son ou des prises de vue. L’interdiction est valable aussi bien dans le bâtiment du tribunal qu’en tout lieu où se tient une audience du tribunal (art. 71 CPP[^8]).
 
-Anonymisation
+# Section 5 Journalistes accrédités
 
-1 Le tribunal publie en principe ses prononcés sous une forme anonyme (art. 63,
+###### Art. 11 Champ d’application
 
-al. 2, LOAP).
-2 Les noms des parties peuvent exceptionnellement être publiés, lorsque l’intérêt
+Les dispositions de la présente section s’appliquent uniquement aux journalistes accrédités auprès du tribunal; elles règlent pour le surplus le processus d’accréditation de ces derniers.
 
-public l’emporte sur les intérêts privés des parties, principalement lorsqu’il s’agit
-d’un cas connu («cause célèbre») et que les noms sont de toute façon déjà connus du
-public.
-3 Les détails concernant l’anonymisation, les compétences et la procédure sont fixés
+###### Art. 12 Accréditation
 
-dans des directives internes du secrétariat général.
+<sup>1</sup> Les journalistes qui désirent tenir régulièrement la chronique de l’activité judiciaire du tribunal pour les médias paraissant ou établis en Suisse et qui s’engagent à respecter les règles visées à l’art. 9 sont accrédités, sur requête, par le secrétariat général. Ils peuvent également être accrédités pour des procès particuliers.
 
-2
+<sup>2</sup> Sont réputés journalistes les personnes qui remplissent les conditions d’inscription au registre professionnel.
 
-Principes de l’information. R du TPF
+<sup>3</sup> Les journalistes bénéficiant déjà d’une accréditation auprès du Tribunal fédéral ou du Tribunal administratif fédéral sont, sur demande expresse, accrédités sans formalités particulières auprès du tribunal. Il leur suffit de joindre à leur demande une copie de leur accréditation auprès des autres tribunaux de la Confédération et un curriculum vitae avec photo.
 
-Section 3
+###### Art. 13 Demande d’accréditation
 
-Information sur demande
+<sup>1</sup> La demande écrite d’accréditation doit être accompagnée d’un curriculum vitae avec photo, d’une attestation de l’employeur ou d’une description de l’activité conduite à titre d’indépendant et, le cas échéant, d’une copie de la carte de presse; la demande indique en outre l’adresse électronique à laquelle seront faites les communications.
 
-Art. 7
+<sup>2</sup> Toute modification doit être signalée au tribunal.
 
-Renseignements
+###### Art. 14 Durée et révocation de l’accréditation
 
-173.711.33
+<sup>1</sup> L’accréditation est personnelle et non transmissible. Elle est valable pour une durée de quatre ans ou, lors d’une période de quatre ans en cours, pour le reste de celle-ci. Le renouvellement doit être demandé avant l’échéance.
 
-Les demandes de renseignements doivent être adressées au secrétariat général. Ces
-dernières doivent en principe être déposées sous forme écrite ou par courrier électronique.
-Art. 8
+<sup>2</sup> Celui qui ne tient plus la chronique judiciaire du tribunal doit en informer sans délai le tribunal.
 
-Accès aux documents officiels
+<sup>3</sup> Le secrétariat général révoque l’accréditation lorsque les conditions ne sont plus réunies.
 
-1 L’accès aux documents officiels est réglé par la loi du 17 décembre 2004 sur la
+###### Art. 15 Prestations du tribunal
 
-transparence3, par l’art. 22 du règlement du 31 août 2010 sur l’organisation du TPF4
-ainsi que par le règlement du 17 janvier 2006 sur l’archivage au Tribunal pénal
-fédéral5.
-2 Le secrétariat général statue conformément à l’art. 194 CPP6 sur les demandes de
+<sup>1</sup>
 
-consultation de dossiers émanant d’autres autorités; si la demande concerne un
-dossier relatif à une procédure pendante, il revient à la direction de la procédure de
-statuer conformément aux art. 101 et 102 CPP.
+Le tribunal fournit ce qui suit aux journalistes accrédités:
 
-Section 4
+- a.[^9] moyennant demande préalable, une copie de l’acte d’accusation; ce document est en règle générale distribué 14 jours avant le début des débats;
+- b. sur demande, une place réservée dans la salle d’audience, dans la mesure où les locaux le permettent;
+- c. l’accès à la salle de presse, dans la mesure où ce local existe au lieu des débats;
+- d. la possibilité d’effectuer des copies de documents pendant la durée des débats publics;
+- e. les dispositifs, sous forme non anonymisée, des jugements communiqués en audience publique;
+- f. les prononcés destinés à la publication;
+- g. le rapport de gestion;
+- h. sur demande, d’autres informations sur l’état des procédures;
+- i. les communiqués de presse.
 
-Chronique de l’activité judiciaire
+<sup>2</sup> Les prononcés au sens de l’al. 1, let. f, sont envoyés avant la publication dans la base de données électronique; un embargo est fixé en cas de nécessité.
 
-Art. 9
+<sup>3</sup> Pour les «causes célèbres», l’envoi se fait en principe simultanément avec l’envoi aux parties, moyennant fixation d’un embargo.
 
-Principes
+<sup>4</sup> L’envoi se fait en règle générale par voie électronique.
 
-La chronique de l’activité judiciaire du tribunal doit respecter les droits de la personnalité et en particulier la présomption d’innocence. Les directives du Conseil
-suisse de la presse relatives à la déclaration des devoirs et des droits du/de la journaliste, doivent notamment, être prises en compte.
-Art. 10
+###### Art. 16 Embargo
 
-Enregistrements
+<sup>1</sup> Le tribunal fixe en règle générale un embargo sur la diffusion de l’information fournie en lien avec la chronique de l’activité judiciaire.
 
-Durant les débats, interdiction est faite aux personnes n’appartenant pas au tribunal
-d’effectuer des prises de son ou des prises de vue. L’interdiction est valable aussi
-bien dans le bâtiment du tribunal qu’en tout lieu où se tient une audience du tribunal
-(art. 71 CPP7).
+<sup>2</sup> L’embargo est caduc lorsque, avant son échéance, le public a déjà eu connaissance du contenu du prononcé par une autre source d’information.
 
-3
-4
-5
-6
-7
+###### Art. 17 Sanctions
 
-RS 152.3
-RS 173.713.161
-RS 152.12
-RS 312.0
-RS 312.0
+<sup>1</sup> Les intéressés qui enfreignent les dispositions relatives à l’accréditation peuvent faire l’objet d’un avertissement de la part du secrétariat général.
 
-3
+<sup>2</sup> Dans les cas graves, l’accréditation peut être provisoirement suspendue ou définitivement révoquée.
 
-173.711.33
+<sup>3</sup> L’entreprise de presse concernée et le Conseil suisse de la presse peuvent être informés de telles sanctions.
 
-Autorités judiciaires fédérales
+###### Art. 18 Droit de recours
 
-Section 5
+Les décisions du secrétariat général relatives à l’accréditation et aux sanctions, au sens de l’art. 17, peuvent être attaquées dans les 30 jours auprès de la Commission administrative du tribunal.
 
-Journalistes accrédités
+# Section 6 Dispositions finales
 
-Art. 11
+###### Art. 19 Abrogation du droit en vigueur
 
-Champ d’application
+Le règlement du 29 août 2006 sur les principes en matière d’information et sur l’accréditation pour la chronique et l’activité judiciaire du Tribunal pénal fédéral[^10] est abrogé.
 
-Les dispositions de la présente section s’appliquent uniquement aux journalistes
-accrédités auprès du tribunal; elles règlent pour le surplus le processus d’accréditation de ces derniers.
-Art. 12
+###### Art. 20 Entrée en vigueur
 
-Accréditation
+Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2012.
 
-1 Les journalistes qui désirent tenir régulièrement la chronique de l’activité judiciaire
-
-du tribunal pour les médias paraissant ou établis en Suisse et qui s’engagent à respecter les règles visées à l’art. 9 sont accrédités, sur requête, par le secrétariat général. Ils peuvent également être accrédités pour des procès particuliers.
-2 Sont réputés journalistes les personnes qui remplissent les conditions d’inscription
-
-au registre professionnel.
-3 Les journalistes bénéficiant déjà d’une accréditation auprès du Tribunal fédéral ou
-
-du Tribunal administratif fédéral sont, sur demande expresse, accrédités sans formalités particulières auprès du tribunal. Il leur suffit de joindre à leur demande une
-copie de leur accréditation auprès des autres tribunaux de la Confédération et un
-curriculum vitae avec photo.
-Art. 13
-
-Demande d’accréditation
-
-1 La demande écrite d’accréditation doit être accompagnée d’un curriculum vitae
-
-avec photo, d’une attestation de l’employeur ou d’une description de l’activité
-conduite à titre d’indépendant et, le cas échéant, d’une copie de la carte de presse; la
-demande indique en outre l’adresse électronique à laquelle seront faites les communications.
-2 Toute modification doit être signalée au tribunal.
-
-Art. 14
-
-Durée et révocation de l’accréditation
-
-1 L’accréditation est personnelle et non transmissible. Elle est valable pour une
-
-durée de quatre ans ou, lors d’une période de quatre ans en cours, pour le reste de
-celle-ci. Le renouvellement doit être demandé avant l’échéance.
-2 Celui qui ne tient plus la chronique judiciaire du tribunal doit en informer sans
-
-délai le tribunal.
-3 Le secrétariat général révoque l’accréditation lorsque les conditions ne sont plus
-
-réunies.
-Art. 15
-
-Prestations du tribunal
-
-1 Le tribunal fournit ce qui suit aux journalistes accrédités:
-
-4
-
-Principes de l’information. R du TPF
-
-173.711.33
-
-a.8 moyennant demande préalable, une copie de l’acte d’accusation; ce document est en règle générale distribué 14 jours avant le début des débats;
-b.
-
-sur demande, une place réservée dans la salle d’audience, dans la mesure où
-les locaux le permettent;
-
-c.
-
-l’accès à la salle de presse, dans la mesure où ce local existe au lieu des
-débats;
-
-d.
-
-la possibilité d’effectuer des copies de documents pendant la durée des
-débats publics;
-
-e.
-
-les dispositifs, sous forme non anonymisée, des jugements communiqués en
-audience publique;
-
-f.
-
-les prononcés destinés à la publication;
-
-g.
-
-le rapport de gestion;
-
-h.
-
-sur demande, d’autres informations sur l’état des procédures;
-
-i.
-
-les communiqués de presse.
-
-2 Les prononcés au sens de l’al. 1, let. f, sont envoyés avant la publication dans la
-
-base de données électronique; un embargo est fixé en cas de nécessité.
-3 Pour les «causes célèbres», l’envoi se fait en principe simultanément avec l’envoi
-
-aux parties, moyennant fixation d’un embargo.
-4 L’envoi se fait en règle générale par voie électronique.
-
-Art. 16
-
-Embargo
-
-1 Le tribunal fixe en règle générale un embargo sur la diffusion de l’information
-
-fournie en lien avec la chronique de l’activité judiciaire.
-2 L’embargo est caduc lorsque, avant son échéance, le public a déjà eu connaissance
-
-du contenu du prononcé par une autre source d’information.
-Art. 17
-
-Sanctions
-
-1 Les intéressés qui enfreignent les dispositions relatives à l’accréditation peuvent
-
-faire l’objet d’un avertissement de la part du secrétariat général.
-2 Dans les cas graves, l’accréditation peut être provisoirement suspendue ou définiti-
-
-vement révoquée.
-3 L’entreprise de presse concernée et le Conseil suisse de la presse peuvent être
-
-informés de telles sanctions.
-
-8
-
-Nouvelle teneur selon le ch. I du R du TPF du 15 déc. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 5563).
-
-5
-
-173.711.33
-Art. 18
-
-Autorités judiciaires fédérales
-
-Droit de recours
-
-Les décisions du secrétariat général relatives à l’accréditation et aux sanctions, au
-sens de l’art. 17, peuvent être attaquées dans les 30 jours auprès de la Commission
-administrative du tribunal.
-
-Section 6
-
-Dispositions finales
-
-Art. 19
-
-Abrogation du droit en vigueur
-
-Le règlement du 29 août 2006 sur les principes en matière d’information et sur
-l’accréditation pour la chronique et l’activité judiciaire du Tribunal pénal fédéral9 est
-abrogé.
-Art. 20
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er juillet 2012.
-
-9
-
-6
-
-[RO 2006 4473]
+[^1]: RS 173.71
+[^2]: RS 312.0
+[^3]: Nouvelle teneur selon le ch. I du R du TPF du 27 sept. 2016, en vigueur depuis le 1er déc. 2016 (RO 2016 3923).
+[^4]: RS 152.3
+[^5]: RS 173.713.161
+[^6]: RS 152.12
+[^7]: RS 312.0
+[^8]: RS 312.0
+[^9]: Nouvelle teneur selon le ch. I du R du TPF du 15 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5563).
+[^10]: [RO 2006 4473]

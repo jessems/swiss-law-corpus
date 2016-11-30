@@ -4,356 +4,188 @@ sr: "173.711.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/194"
 title: "Reglement des Bundesstrafgerichts vom 24. Januar 2012 über die Grundsätze der Information"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-194-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20161201/de/xml/fedlex-data-admin-ch-eli-cc-2012-194-20161201-de-xml-5.xml"
+format: "akn"
 ---
 
-Reglement des Bundesstrafgerichts
-über die Grundsätze der Information
-
 173.711.33
 
-vom 24. Januar 2012 (Stand am 1. Januar 2016)
+Reglement des Bundesstrafgerichts<br>über die Grundsätze der Information
 
-Das Bundesstrafgericht,
-gestützt auf Artikel 63 Absatz 3 des Strafbehördenorganisatonsgesetzes vom
-19. März 20101 (StBOG),
+vom 24. Januar 2012 (Stand am 1. Dezember 2016)
+
+Das Bundesstrafgericht (BStGer),
+
+gestützt auf Artikel 63 Absatz 3 des Strafbehördenorganisatonsgesetzes vom <br>19. März 2010[^1] (StBOG),
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Dieses Reglement regelt die Information der Öffentlichkeit über die Tätigkeit des
-Bundesstrafgerichts (Gericht).
-Art. 2
+Dieses Reglement regelt die Information der Öffentlichkeit über die Tätigkeit des Bundesstrafgerichts (Gericht).
 
-Grundsätze und Zuständigkeiten
+###### Art. 2 Grundsätze und Zuständigkeiten
 
-1 Das Gericht informiert sachlich und transparent und wahrt dabei die berechtigten
+<sup>1</sup> Das Gericht informiert sachlich und transparent und wahrt dabei die berechtigten Interessen der Parteien und der anderen Verfahrensbeteiligten.
 
-Interessen der Parteien und der anderen Verfahrensbeteiligten.
-2 Die Information erfolgt durch das Generalsekretariat auf Anweisung der Gerichts-
+<sup>2</sup> Die Information erfolgt durch das Generalsekretariat auf Anweisung der Gerichtspräsidentin oder des Gerichtspräsidenten.
 
-präsidentin oder des Gerichtspräsidenten.
+# 2. Abschnitt: Information von Amtes wegen
 
-2. Abschnitt: Information von Amtes wegen
-Art. 3
+###### Art. 3 Grundsatz
 
-Grundsatz
+<sup>1</sup> Das Gericht informiert die Öffentlichkeit über seine Rechtsprechung (Art. 63 Abs. 1 StBOG) insbesondere durch die regelmässige Veröffentlichung seiner Entscheide im Internet und durch die Aufnahme einer Auswahl der wichtigsten Entscheide in einer entsprechenden amtlichen Sammlung (Entscheide des Schweizerischen Bundesstrafgerichts, TPF).
 
-1 Das
+<sup>2</sup> Ist das Verfahren öffentlich, so informiert das Gericht in erster Linie durch mündliche Eröffnung des Urteils im Sinne von Artikel 84 Absätze 1 und 3 der Strafprozessordnung[^2] (StPO).
 
-Gericht informiert die Öffentlichkeit über seine Rechtsprechung (Art. 63
-Abs. 1 StBOG) insbesondere durch die regelmässige Veröffentlichung seiner Entscheide im Internet und durch die Aufnahme einer Auswahl der wichtigsten Entscheide in einer entsprechenden amtlichen Sammlung (Entscheide des Schweizerischen Bundesstrafgerichts, TPF).
+<sup>3</sup> Das Gericht legt seine Urteile nach deren Eröffnung und nach Ablauf der Sperrfrist während 30 Tagen in der Gerichtskanzlei zur Einsichtnahme auf. Vorbehalten bleiben Bundesgesetze, die von diesem Reglement abweichende Bestimmungen für den Zugang zu den Entscheiden vorsehen.[^3]
 
-2 Ist das Verfahren öffentlich, so informiert das Gericht in erster Linie durch münd-
+<sup>4</sup> Hinsichtlich der Justizverwaltung informiert das Gericht die Öffentlichkeit hauptsächlich über wichtige organisatorische und personelle Änderungen.
 
-liche Eröffnung des Urteils im Sinne von Artikel 84 Absätze 1 und 3 der Strafprozessordnung2 (StPO).
-3 Die Urteile können während 30 Tagen nach ihrer Eröffnung und nach Ablauf der
+<sup>5</sup> Zeitpunkt und Gegenstand der öffentlichen Verhandlungen werden im Internet bekannt gemacht.
 
-Sperrfrist in der Gerichtskanzlei eingesehen werden.
+<sup>6</sup> Wenn nötig informiert das Gericht zudem mit Medienmitteilungen oder ausnahmsweise über Medienkonferenzen.
 
-AS 2012 1463
-1
-SR 173.71
-2
-SR 312.0
+###### Art. 4 Entscheiddatenbank
 
-1
+<sup>1</sup> Das Gericht veröffentlicht grundsätzlich alle Endentscheide in seiner im Internet einsehbaren Datenbank. Andere Entscheide werden nur veröffentlicht, soweit sie von öffentlichem Interesse sind.
 
-173.711.33
+<sup>2</sup> Die Entscheide werden ungekürzt veröffentlicht; vorbehalten bleiben die Bestimmungen über die Anonymisierung nach Artikel 6.
 
-Eidgenössische richterliche Behörden
+<sup>3</sup> Der Zugang zur Entscheiddatenbank ist unentgeltlich.
 
-4 Hinsichtlich der Justizverwaltung informiert das Gericht die Öffentlichkeit hauptsächlich über wichtige organisatorische und personelle Änderungen.
-5 Zeitpunkt und Gegenstand der öffentlichen Verhandlungen werden im Internet
+###### Art. 5 Amtliche Entscheidsammlung
 
-bekannt gemacht.
-6 Wenn
+<sup>1</sup> Das Gericht veröffentlicht in der amtlichen Entscheidsammlung die rechtskräftigen Entscheide von besonderer juristischer Bedeutung.
 
-nötig informiert das Gericht zudem mit Medienmitteilungen oder ausnahmsweise über Medienkonferenzen.
-Art. 4
+<sup>2</sup>
 
-Entscheiddatenbank
+Es gelten die folgenden Grundsätze:
 
-1 Das Gericht veröffentlicht grundsätzlich alle Endentscheide in seiner im Internet
+- a. Jedem Entscheid wird eine Zusammenfassung seines Inhalts (Regeste) in den drei Amtssprachen vorangestellt.
+- b. Die zum Verständnis der rechtlichen Erwägungen notwendigen Elemente des Sachverhalts werden in einer auf das Wesentliche reduzierten Form dargestellt.
+- c. Es werden nur die wichtigsten rechtlichen Erwägungen veröffentlicht.
 
-einsehbaren Datenbank. Andere Entscheide werden nur veröffentlicht, soweit sie
-von öffentlichem Interesse sind.
-2 Die Entscheide werden ungekürzt veröffentlicht; vorbehalten bleiben die Bestim-
+<sup>3</sup> Die amtliche Sammlung «Entscheide des Schweizerischen Bundesstrafgerichts (TPF)» wird kostenlos im Internet und gegen Entgelt in gedruckter Form zur Verfügung gestellt.
 
-mungen über die Anonymisierung nach Artikel 6.
-3 Der Zugang zur Entscheiddatenbank ist unentgeltlich.
+###### Art. 6 Anonymisierung
 
-Art. 5
+<sup>1</sup> Das Gericht veröffentlicht seine Entscheide grundsätzlich in anonymisierter Form (Art. 63 Abs. 2 StBOG).
 
-Amtliche Entscheidsammlung
+<sup>2</sup> Die Namen der Parteien können ausnahmsweise veröffentlicht werden, wenn die öffentlichen Interessen an deren Kenntnis die privaten Interessen der Parteien überwiegen, insbesondere wenn es sich um einen bekannten Fall handelt («causes célèbres») und die Namen der Öffentlichkeit ohnehin schon bekannt sind.
 
-1 Das Gericht veröffentlicht in der amtlichen Entscheidsammlung die rechtskräftigen
+<sup>3</sup> Die Einzelheiten zur Anonymisierung, die Zuständigkeiten und das Verfahren werden in internen Weisungen des Generalsekretariats festgelegt.
 
-Entscheide von besonderer juristischer Bedeutung.
-2 Es gelten die folgenden Grundsätze:
+# 3. Abschnitt: Information auf Anfrage
 
-a.
+###### Art. 7 Auskünfte
 
-Jedem Entscheid wird eine Zusammenfassung seines Inhalts (Regeste) in
-den drei Amtssprachen vorangestellt.
+Auskunftsanfragen sind an das Generalsekretariat zu richten. Sie sind grundsätzlich in schriftlicher Form oder per E-Mail einzureichen.
 
-b.
+###### Art. 8 Zugang zu amtlichen Dokumenten
 
-Die zum Verständnis der rechtlichen Erwägungen notwendigen Elemente
-des Sachverhalts werden in einer auf das Wesentliche reduzierten Form dargestellt.
+<sup>1</sup> Der Zugang zu amtlichen Dokumenten richtet sich nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^4], nach Artikel 22 des Organisationsreglement BStGer vom 31. August 2010[^5] und nach dem Reglement vom 17. Januar 2006[^6] über die Archivierung beim Bundesstrafgericht.
 
-c.
+<sup>2</sup> Über Einsichtsbegehren von Amtsstellen entscheidet das Generalsekretariat gemäss Artikel 194 StPO[^7]; betrifft ein solches Begehren Akten aus einem hängigen Verfahren, so entscheidet die Verfahrensleitung gemäss den Artikeln 101 und 102 StPO.
 
-Es werden nur die wichtigsten rechtlichen Erwägungen veröffentlicht.
+# 4. Abschnitt: Gerichtsberichterstattung
 
-3 Die
+###### Art. 9 Grundsätze
 
-amtliche Sammlung «Entscheide des Schweizerischen Bundesstrafgerichts
-(TPF)» wird kostenlos im Internet und gegen Entgelt in gedruckter Form zur Verfügung gestellt.
-Art. 6
+Die Gerichtsberichterstattung hat die Persönlichkeitsrechte und insbesondere die Unschuldsvermutung zu wahren. Massgebend sind insbesondere die Richtlinien des Schweizer Presserats zur Erklärung der Pflichten und Rechte der Journalistinnen und Journalisten.
 
-Anonymisierung
+###### Art. 10 Aufnahmen
 
-1 Das Gericht veröffentlicht seine Entscheide grundsätzlich in anonymisierter Form
+Während der Verhandlungen ist es gerichtsexternen Personen untersagt, Ton- oder Bildaufzeichnungen zu erstellen. Das Verbot gilt sowohl innerhalb des Gerichtsgebäudes als auch für alle anderen Orte, an denen eine Verhandlung des Gerichts stattfindet (Art. 71 StPO[^8]).
 
-(Art. 63 Abs. 2 StBOG).
-2 Die Namen der Parteien können ausnahmsweise veröffentlicht werden, wenn die
+# 5. Abschnitt: Akkreditierte Journalistinnen und Journalisten
 
-öffentlichen Interessen an deren Kenntnis die privaten Interessen der Parteien überwiegen, insbesondere wenn es sich um einen bekannten Fall handelt («causes
-célèbres») und die Namen der Öffentlichkeit ohnehin schon bekannt sind.
-3 Die
+###### Art. 11 Geltungsbereich
 
-Einzelheiten zur Anonymisierung, die Zuständigkeiten und das Verfahren
-werden in internen Weisungen des Generalsekretariats festgelegt.
+Die Bestimmungen dieses Abschnitts gelten für die beim Gericht akkreditierten Journalistinnen und Journalisten und sind für deren Akkreditierung massgebend.
 
-2
+###### Art. 12 Akkreditierung
 
-Grundsätze der Information. R des BStGer
+<sup>1</sup> Journalistinnen und Journalisten, die regelmässig für in der Schweiz erscheinende Medien oder für ein in der Schweiz niedergelassenes Medienunternehmen über die Rechtsprechung des Gerichts Bericht erstatten wollen und sich verpflichten, die Bestimmungen nach Artikel 9 einzuhalten, werden auf Gesuch hin vom Generalsekretariat akkreditiert. Sie können überdies für einzelne Prozesse akkreditiert werden.
 
-173.711.33
+<sup>2</sup> Als Journalistinnen und Journalisten gelten Personen, welche die Voraussetzungen für die Eintragung in das Berufsregister erfüllen.
 
-3. Abschnitt: Information auf Anfrage
-Art. 7
+<sup>3</sup> Die bereits beim Bundesgericht oder beim Bundesverwaltungsgericht akkreditierten Journalistinnen und Journalisten werden beim Gericht auf Gesuch hin ohne besondere Formalitäten akkreditiert. Sie haben ihrem Gesuch lediglich eine Kopie der Akkreditierung bei den anderen Gerichten des Bundes und einen Lebenslauf mit Foto beizulegen.
 
-Auskünfte
+###### Art. 13 Akkreditierungsgesuch
 
-Auskunftsanfragen sind an das Generalsekretariat zu richten. Sie sind grundsätzlich
-in schriftlicher Form oder per E-Mail einzureichen.
-Art. 8
+<sup>1</sup> Dem schriftlichen Gesuch um Akkreditierung sind ein Lebenslauf mit Foto, eine Bestätigung des Arbeitgebers oder die Beschreibung der Tätigkeit als freiberufliche Journalistin oder als freiberuflicher Journalist, gegebenenfalls eine Kopie des Presseausweises und die E-Mail-Adresse beizulegen.
 
-Zugang zu amtlichen Dokumenten
+<sup>2</sup> Jede Änderung ist dem Gericht mitzuteilen.
 
-1 Der Zugang zu amtlichen Dokumenten richtet sich nach dem Öffentlichkeitsgesetz
+###### Art. 14 Dauer und Aufhebung der Akkreditierung
 
-vom 17. Dezember 20043, nach Artikel 22 des Organisationsreglement BStGer vom
-31. August 20104 und nach dem Reglement vom 17. Januar 20065 über die Archivierung beim Bundesstrafgericht.
-2 Über Einsichtsbegehren von Amtsstellen entscheidet das Generalsekretariat ge-
+<sup>1</sup> Die Akkreditierung ist persönlich und nicht übertragbar. Sie erfolgt für eine Dauer von vier Jahren oder während einer laufenden Vierjahresperiode für deren Rest. Das Gesuch um Erneuerung muss rechtzeitig vor Ablauf der Akkreditierungsdauer eingereicht werden.
 
-mäss Artikel 194 StPO6; betrifft ein solches Begehren Akten aus einem hängigen
-Verfahren, so entscheidet die Verfahrensleitung gemäss den Artikeln 101 und 102
-StPO.
+<sup>2</sup> Wer nicht mehr über die Tätigkeit des Gerichts Bericht erstattet, hat dies dem Gericht unverzüglich mitzuteilen.
 
-4. Abschnitt: Gerichtsberichterstattung
-Art. 9
+<sup>3</sup> Das Generalsekretariat hebt die Akkreditierung auf, wenn die Voraussetzungen für deren Erteilung nicht mehr erfüllt sind.
 
-Grundsätze
+###### Art. 15 Leistungen des Gerichts
 
-Die Gerichtsberichterstattung hat die Persönlichkeitsrechte und insbesondere die
-Unschuldsvermutung zu wahren. Massgebend sind insbesondere die Richtlinien des
-Schweizer Presserats zur Erklärung der Pflichten und Rechte der Journalistinnen und
-Journalisten.
-Art. 10
+<sup>1</sup>
 
-Aufnahmen
+Die akkreditierten Journalistinnen und Journalisten erhalten vom Gericht:
 
-Während der Verhandlungen ist es gerichtsexternen Personen untersagt, Ton- oder
-Bildaufzeichnungen zu erstellen. Das Verbot gilt sowohl innerhalb des Gerichtsgebäudes als auch für alle anderen Orte, an denen eine Verhandlung des Gerichts
-stattfindet (Art. 71 StPO7).
+- a.[^9] nach vorhergehender Anfrage eine Kopie der Anklageschrift; diese wird in der Regel 14 Tage vor Beginn der Hauptverhandlung zugestellt;
+- b. auf Anfrage einen reservierten Platz im Gerichtssaal, sofern die räumlichen Verhältnisse dies erlauben;
+- c. Zugang zum Presseraum, sofern am Ort der Verhandlung ein solcher verfügbar ist;
+- d. die Möglichkeit zur Erstellung von Kopien von Unterlagen während der öffentlichen Verhandlungen;
+- e. nicht anonymisierte Dispositive der in öffentlichen Verhandlungen eröffneten Urteile;
+- f. die zur Veröffentlichung vorgesehenen Entscheide;
+- g. den Geschäftsbericht;
+- h. auf Anfrage allfällige weitere Informationen zum Stand des Verfahrens;
+- i. Medienmitteilungen.
 
-5. Abschnitt: Akkreditierte Journalistinnen und Journalisten
-Art. 11
+<sup>2</sup> Der Versand der Entscheide nach Absatz 1 Buchstabe f erfolgt vor deren Veröffentlichung auf der Datenbank; falls nötig wird eine Sperrfrist festgesetzt.
 
-Geltungsbereich
+<sup>3</sup> Bei medienwirksamen Fällen erfolgt der Versand der Entscheide grundsätzlich gleichzeitig mit dem Versand an die Parteien und mittels Festlegung einer Sperrfrist.
 
-Die Bestimmungen dieses Abschnitts gelten für die beim Gericht akkreditierten
-Journalistinnen und Journalisten und sind für deren Akkreditierung massgebend.
-3
-4
-5
-6
-7
+<sup>4</sup> Der Versand erfolgt in der Regel auf elektronischem Weg.
 
-SR 152.3
-SR 173.713.161
-SR 152.12
-SR 312.0
-SR 312.0
+###### Art. 16 Sperrfrist
 
-3
+<sup>1</sup> Das Gericht setzt in der Regel für die Verbreitung von im Bereich der Gerichtsberichterstattung erteilten Informationen eine Sperrfrist fest.
 
-173.711.33
-Art. 12
+<sup>2</sup> Die Sperrfrist fällt vor ihrem Ablauf dahin, wenn die Öffentlichkeit bereits aus einer anderen Quelle vom Inhalt der Information Kenntnis erhalten hat.
 
-Eidgenössische richterliche Behörden
+###### Art. 17 Sanktionen
 
-Akkreditierung
+<sup>1</sup> Im Falle von Widerhandlungen gegen die Bestimmungen zur Akkreditierung kann das Generalsekretariat die betroffene Person verwarnen.
 
-1 Journalistinnen und Journalisten, die regelmässig für in der Schweiz erscheinende
+<sup>2</sup> In schweren Fällen kann die Akkreditierung vorübergehend oder endgültig entzogen werden.
 
-Medien oder für ein in der Schweiz niedergelassenes Medienunternehmen über die
-Rechtsprechung des Gerichts Bericht erstatten wollen und sich verpflichten, die
-Bestimmungen nach Artikel 9 einzuhalten, werden auf Gesuch hin vom Generalsekretariat akkreditiert. Sie können überdies für einzelne Prozesse akkreditiert werden.
-2 Als Journalistinnen und Journalisten gelten Personen, welche die Voraussetzungen
+<sup>3</sup> Das betroffene Medienunternehmen und der Schweizer Presserat können über solche Sanktionen informiert werden.
 
-für die Eintragung in das Berufsregister erfüllen.
-3 Die bereits beim Bundesgericht oder beim Bundesverwaltungsgericht akkreditier-
+###### Art. 18 Beschwerderecht
 
-ten Journalistinnen und Journalisten werden beim Gericht auf Gesuch hin ohne
-besondere Formalitäten akkreditiert. Sie haben ihrem Gesuch lediglich eine Kopie
-der Akkreditierung bei den anderen Gerichten des Bundes und einen Lebenslauf mit
-Foto beizulegen.
-Art. 13
+Die Entscheide des Generalsekretariats über die Akkreditierung und über Sanktionen nach Artikel 17 können innerhalb von 30 Tagen nach ihrer Eröffnung bei der Verwaltungskommission des Gerichts angefochten werden.
 
-Akkreditierungsgesuch
+# 6. Abschnitt: Schlussbestimmungen
 
-1 Dem schriftlichen Gesuch um Akkreditierung sind ein Lebenslauf mit Foto, eine
+###### Art. 19 Aufhebung bisherigen Rechts
 
-Bestätigung des Arbeitgebers oder die Beschreibung der Tätigkeit als freiberufliche
-Journalistin oder als freiberuflicher Journalist, gegebenenfalls eine Kopie des Presseausweises und die E-Mail-Adresse beizulegen.
-2 Jede Änderung ist dem Gericht mitzuteilen.
+Das Reglement vom 29. August 2006[^10] über die Grundsätze der Information und die Akkreditierung für die Gerichtsberichterstattung am Bundesstrafgericht wird aufgehoben.
 
-Art. 14
-
-Dauer und Aufhebung der Akkreditierung
-
-1 Die Akkreditierung ist persönlich und nicht übertragbar. Sie erfolgt für eine Dauer
-
-von vier Jahren oder während einer laufenden Vierjahresperiode für deren Rest. Das
-Gesuch um Erneuerung muss rechtzeitig vor Ablauf der Akkreditierungsdauer
-eingereicht werden.
-2 Wer nicht mehr über die Tätigkeit des Gerichts Bericht erstattet, hat dies dem
-
-Gericht unverzüglich mitzuteilen.
-3 Das Generalsekretariat hebt die Akkreditierung auf, wenn die Voraussetzungen für
-
-deren Erteilung nicht mehr erfüllt sind.
-Art. 15
-
-Leistungen des Gerichts
-
-1 Die akkreditierten Journalistinnen und Journalisten erhalten vom Gericht:
-
-a.8 nach vorhergehender Anfrage eine Kopie der Anklageschrift; diese wird in
-der Regel 14 Tage vor Beginn der Hauptverhandlung zugestellt;
-
-8
-
-4
-
-b.
-
-auf Anfrage einen reservierten Platz im Gerichtssaal, sofern die räumlichen
-Verhältnisse dies erlauben;
-
-c.
-
-Zugang zum Presseraum, sofern am Ort der Verhandlung ein solcher verfügbar ist;
-Fassung gemäss Ziff. I des R des BStGer vom 15. Dez. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5563).
-
-Grundsätze der Information. R des BStGer
-
-173.711.33
-
-d.
-
-die Möglichkeit zur Erstellung von Kopien von Unterlagen während der öffentlichen Verhandlungen;
-
-e.
-
-nicht anonymisierte Dispositive der in öffentlichen Verhandlungen eröffneten Urteile;
-
-f.
-
-die zur Veröffentlichung vorgesehenen Entscheide;
-
-g.
-
-den Geschäftsbericht;
-
-h.
-
-auf Anfrage allfällige weitere Informationen zum Stand des Verfahrens;
-
-i.
-
-Medienmitteilungen.
-
-2 Der Versand der Entscheide nach Absatz 1 Buchstabe f erfolgt vor deren Veröf-
-
-fentlichung auf der Datenbank; falls nötig wird eine Sperrfrist festgesetzt.
-3 Bei medienwirksamen Fällen erfolgt der Versand der Entscheide grundsätzlich
-
-gleichzeitig mit dem Versand an die Parteien und mittels Festlegung einer Sperrfrist.
-4 Der Versand erfolgt in der Regel auf elektronischem Weg.
-
-Art. 16
-
-Sperrfrist
-
-1 Das Gericht setzt in der Regel für die Verbreitung von im Bereich der Gerichts-
-
-berichterstattung erteilten Informationen eine Sperrfrist fest.
-2 Die Sperrfrist fällt vor ihrem Ablauf dahin, wenn die Öffentlichkeit bereits aus
-
-einer anderen Quelle vom Inhalt der Information Kenntnis erhalten hat.
-Art. 17
-
-Sanktionen
-
-1 Im Falle von Widerhandlungen gegen die Bestimmungen zur Akkreditierung kann
-
-das Generalsekretariat die betroffene Person verwarnen.
-2 In schweren Fällen kann die Akkreditierung vorübergehend oder endgültig entzo-
-
-gen werden.
-3 Das
-
-betroffene Medienunternehmen und der Schweizer Presserat können über
-solche Sanktionen informiert werden.
-Art. 18
-
-Beschwerderecht
-
-Die Entscheide des Generalsekretariats über die Akkreditierung und über Sanktionen
-nach Artikel 17 können innerhalb von 30 Tagen nach ihrer Eröffnung bei der Verwaltungskommission des Gerichts angefochten werden.
-
-5
-
-173.711.33
-
-Eidgenössische richterliche Behörden
-
-6. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 29. August 20069 über die Grundsätze der Information und die
-Akkreditierung für die Gerichtsberichterstattung am Bundesstrafgericht wird aufgehoben.
-Art. 20
-
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Dieses Reglement tritt am 1. Juli 2012 in Kraft.
 
-9
-
-6
-
-[AS 2006 4473]
+[^1]: SR 173.71
+[^2]: SR 312.0
+[^3]: Fassung gemäss Ziff. I des R des BStGer vom 27. Sept. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 3923).
+[^4]: SR 152.3
+[^5]: SR 173.713.161
+[^6]: SR 152.12
+[^7]: SR 312.0
+[^8]: SR 312.0
+[^9]: Fassung gemäss Ziff. I des R des BStGer vom 15. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5563).
+[^10]: [AS 2006 4473]
