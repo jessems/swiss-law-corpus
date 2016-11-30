@@ -4,8 +4,8 @@ sr: "813.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 lang: "en"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20160201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20160201-en-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20161201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20161201-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Protection against Dangerous Substances
 and Preparations
 (Chemicals Ordinance, ChemO)
-of 5 June 2015 (Status as of 1 February 2016)
+of 5 June 2015 (Status as of 1 December 2016)
 
 The Swiss Federal Council,
 based on the Chemicals Act of 15 December 20001 (ChemA),
@@ -3043,7 +3043,7 @@ No 1297/201468, they may only be supplied until 31 December 2015.
 [AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
 2013 201 3041 No. I 3, 2014 2073 Annex 11 number 1 3857]
 [AS 2005 2721, 2007 821, 2009 401 805 1135, 2010 5223, 2011 5227, 2012 6103,
-2013 201 3041 Ziff. I 3, 2014 2073 Annex 11 number 1 3857]
+2013 201 3041 No I 3, 2014 2073 Annex 11 number 1 3857]
 Commission Regulation (EU) No 1297/2014 of 5 December 2014 amending, for the
 purposes of its adaptation to technical and scientific progress, Regulation (EC)
 No 1272/2008 of the European Parliament and of the Council on classification, labelling
@@ -3499,7 +3499,7 @@ the test methods specified in Regulation (EC) No. 440/200888; or
 b.
 
 the OECD Guidelines for the Testing of Chemicals, in the version dated
-28 July 201589; or
+29 July 201689; or
 
 c.
 
@@ -3507,8 +3507,8 @@ the test methods specified in the UN Manual of Tests and Criteria for the
 implementation of the UN Recommendations on the Transport of Dangerous
 Goods (RTDG)90.
 
-Revised by No I of the FOPH Ordinance of 2 Nov. 2015, in force since 1 Dec. 2015
-(AS 2015 4429).
+Amended by No I para. 1 of the FOPH Ordinance of 1 Nov. 2016, in force since
+1 Dec. 2016 (AS 2016 4041).
 Regulation (EC) No 1272/2008 of the European Parliament and of the Council of
 16 December 2008 on classification, labelling and packaging of substances and mixtures,
 amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Regulation (EU)
@@ -3516,13 +3516,12 @@ No 2015/491, OJ L 78 of 24.3.2015, p. 12.
 Commission Regulation (EC) No 440/2008 of 30 May 2008 laying down test methods
 pursuant to Regulation (EC) No 1907/2006 of the European Parliament and of the Council
 on the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH),
-OJ L 142 of 31.5.2008, p. 1; last amended by Regulation (EU) 2015/1221, OJ L 197 vom
-25.7.2015, p. 10.
+OJ L 142 of 31.5.2008, p. 1; last amended by Regulation (EU) 2016/266, OJ L 54 of
+1.3.2016, p. 1.
 The OECD Guidelines for the Testing of Chemicals are available free of charge online at:
-www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-ofchemicals_chem_guide_pkg-en
-The fifth revised edition of the Manual (as amended in 2013) is available free of charge
-online at:
-www.unece.org/trans/danger/publi/manual/rev5/manrev5-files_e.html
+www.oecd-ilibrary.org > environment > Book series > oecd-guidelines-for-the-testing-ofchemicals
+The fifth revised edition of the Manual (as amended in 2015) is available free of charge
+online at: www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations > un manual of tests and criteria > rev6
 
 Chemicals Ordinance
 
@@ -3546,21 +3545,20 @@ Transitional Provisions
 No 286/201192 (2nd Adaptation to Technical Progress [ATP] of the CLP Regulation)
 may be supplied until 31 May 2017 if they were packaged and labelled before the
 commencement of this Ordinance.
-4.2 Substances and preparations that do not meet the requirements of Regulation
-(EU) No 487/201393 (4th ATP) and of Annex I to Regulation (EU) No 944/201394
-(5th ATP) may, if they were packaged and labelled before the commencement of
-this Ordinance, be supplied as follows:
-a.
+4.2 Preparations that do not meet the requirements of Regulation (EU)
+No 487/201393 (4th ATP) and of Annex I to Regulation (EU) No 944/201394 (5th
+ATP) may be supplied until 31 May 2017, if they were packaged and labelled before
+the commencement of this Ordinance
 
-substances: until 30 November 2016;
+5
 
-b.
+Transitional Provision to the Amendment of 2 November 2015
 
-preparations: until 31 May 2017.
-
-4.3 The substance “pitch, coal tar, high-temp.” (EC No 266-028-2), and preparations
-containing it, may be supplied until 31 March 2016, if their classification and labelling does not meet the requirements of Regulation (EU) No 944/2013.
-
+5.1 Substances listed in Regulation (EU) 2015/122195 (7th ATP) and preparations
+that contain such substances may, if their classification and labelling do not meet the
+requirements of the said Regulation, be supplied until 31 December 2016.
+5.2 For substances and preparations for which a safety data sheet was compiled
+under existing law before the Amendment of 2 November 2015 came into force, a
 91
 
 92
@@ -3568,6 +3566,8 @@ containing it, may be supplied until 31 March 2016, if their classification and 
 93
 
 94
+
+95
 
 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
@@ -3583,6 +3583,10 @@ European Parliament and of the Council on classification, labelling and packagin
 Commission Regulation (EU) No 944/2013 of 2 October 2013 amending, for the purposes
 of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the
 European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 261 of 3.10.2013, p. 1.
+Commission Regulation (EU) 2015/1221 of 24 July 2015 amending Regulation (EC)
+No 1272/2008 on classification, labelling and packaging of substances and mixtures for
+the purposes of its adaptation to technical and scientific progress, in the version of OJ L
+197 of 25.7.2015, p. 10.
 
 49
 
@@ -3590,61 +3594,40 @@ European Parliament and of the Council on classification, labelling and packagin
 
 Chemicals
 
-4.4 Substances listed in Regulation (EU) No 605/201495 (6th ATP), and preparations containing such substances, may be supplied until 31 December 2015, if their
-classification and labelling does not meet the requirements of this Regulation.
-4.5 Liquid laundry detergents contained in soluble packaging for private users
-which do not meet the requirements of Regulation (EU) No 1297/201496 may be
-supplied until 31 December 2015.
-
-5
-
-Transitional Provision to the Amendment of 2 November 2015
-
-5.1 Substances and preparations whose German labelling does not meet the requirements of the EU CLP Regulation in accordance with the Corrigendum of 10 April
-201597 may be supplied until 10 October 2016.
-5.2 Substances listed in Regulation (EU) 2015/122198 (7th ATP) and preparations
-that contain such substances may, if their classification and labelling do not meet the
-requirements of the said Regulation, be supplied until 31 December 2016.
-5.3 For substances and preparations for which a safety data sheet was compiled
-under existing law before the Amendment of 2 November 2015 came into force, a
 safety data sheet must be compiled in accordance with the requirements of the EU
 REACH Regulation by 1 June 2017.
 
-95
+6
+
+Transitional Provision to the Amendment of 1 November 2016
+
+6.1 Substances and preparation that do not meet the requirements of Regulation
+(EU) 2016/91896 (8th ATP) may be supplied until 31 January 2020 is they were
+packaged and labelled before 31 January 2018.
+6.2 Substances that are listed in Regulation (EU) 2016/117997 (9th ATP) and preparations that contain such substances may if their classification and labelling do not
+meet the requirements of the said Regulation, be supplied until 28 February 2018.
 
 96
 
 97
 
-98
-
 50
 
-Commission Regulation (EU) No 605/2014 of 5 June 2014 amending, for the purposes of
-introducing hazard and precautionary statements in the Croatian language and its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European
-Parliament and of the Council on classification, labelling and packaging of substances and
-mixtures, OJ L 167 of 6.6.2014, p. 1.
-Commission Regulation (EU) No 1297/2014 of 5 December 2014 amending, for the
-purposes of its adaptation to technical and scientific progress, Regulation (EC)
-No 1272/2008 of the European Parliament and of the Council on classification, labelling
-and packaging of substances and mixtures, OJ L 350 of 6.12.2014, p. 1.
-Corrigendum of Regulation (EC) No 1272/2008 of the European Parliament and Council
-of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directive 67/548/EEC and 1999/45/EC and amending
-Regulation (EC) No 1907/2006, OJ L 94 of 10.4.2015, p. 9 of the German edition.
-Commission Regulation (EU) 2015/1221 of 24 July 2015 amending Regulation (EC)
-No 1272/2008 on classification, labelling and packaging of substances and mixtures for
-the purposes of its adaptation to technical and scientific progress, in the version of OJ L
-197 of 25.7.2015, p. 10.
+Commission Regulation (EU) 2016/918 of 19 May 2016 amending, for the purposes of its
+adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ. L 156 of 14.6.2016, p. 1.
+Commission Regulation (EU) 2016/1179 of 19 July 2016 amending, for the purposes of
+its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the
+European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 195 of 20.7.2016, p. 11.
 
 813.11
 
 Chemicals Ordinance
 
-Annex 399
+Annex 398
 (Art. 70 para. 1 and Art. 84 let. b)
 
 List of substances of very high concern (candidate list)
-This list was last revised on 1 September 2015 and contains 163 substances.
+This list was last revised on 1 September 2016 and contains 169 substances.
 Name of substance
 
 Additional information on the substance
@@ -3668,7 +3651,7 @@ triglyme)
 1,2-Diethoxyethane
 1,2-dimethoxyethane; ethylene glycol dimethyl ether
 (EGDME)
-99
+98
 
 51
 
@@ -3731,8 +3714,8 @@ Carcinogenic
 Toxic for reproduction
 Toxic for reproduction
 
-Corrected in accordance with the Correction of 8 Sept. 2015 (AS 2015 3017) and No I of the FOPH Ordinance of 2 Nov. 2015, in force since 1 Dec. 2015
-(AS 2015 4429).
+Corrected in accordance with the Correction of 8 Sept. 2015 (AS 2015 3017), No I of the FOPH Ordinance of 2 Nov. 2015 (AS 2015 4429) and No I para. 2 of
+the FOPH Ordinance of 1 Nov. 2016, in force since 1 Dec. 2016 (AS 2016 4041).
 
 813.11
 
@@ -3740,18 +3723,20 @@ Chemicals
 
 Name of substance
 
-Additional information on the substance
-
+1,3-propanesultone
 1,3,5-Tris(oxiran-2-ylmethyl)-1,3,5-triazinane2,4,6-trione (TGIC)
 1,3,5-tris[(2S and 2R)-2,3-epoxypropyl]-1,3,5triazine-2,4,6-(1H,3H,5H)-trione (β-TGIC)
 1-bromopropane (n-propyl bromide)
 1-Methyl-2-pyrrolidone
-2-(2H-benzotriazol-2-yl)-4,6-ditertpentylphenol
-(UV-328)
 2-benzotriazol-2-yl-4,6-di-tert-butylphenol
 (UV-320)
 2,2’-dichloro-4,4’-methylenedianiline
 2,4-Dinitrotoluene
+2,4-di-tert-butyl-6-(5-chlorobenzotriazol-2-yl)phenol
+(UV-327)
+2-(2H-benzotriazol-2-yl)-4,6-ditertpentylphenol
+(UV-328)
+2-(2H-benzotriazol-2-yl)-4-(tert-butyl)-6-(secbutyl)phenol (UV-350)
 2-Ethoxyethanol
 2-Ethoxyethyl acetate
 2-ethylhexyl 10-ethyl-4,4-dioctyl-7-oxo-8-oxa-3,5dithia-4-stannatetradecanoate (DOTE)
@@ -3759,10 +3744,10 @@ Additional information on the substance
 2-Methoxyethanol
 3-ethyl-2-methyl-2-(3-methylbutyl)-1,3-oxazolidine
 4-(1,1,3,3-tetramethylbutyl)phenol
-4-(1,1,3,3-tetramethylbutyl)phenol, ethoxylated
-4,4’-Diaminodiphenylmethane (MDA)
 
 52
+
+Additional information on the substance
 
 EC No
 
@@ -3770,10 +3755,13 @@ CAS No.
 
 Reason for inclusion on list
 
+214-317-9
 219-514-3
 
+1120-71-4
 2451-62-9
 
+Carcinogenic
 Mutagenic
 
 423-400-0
@@ -3784,36 +3772,45 @@ Mutagenic
 
 203-445-0
 212-828-1
-247-384-8
+223-346-6
 
 106-94-5
 872-50-4
-25973-55-1
-
-Toxic for reproduction
-Toxic for reproduction
-PBT and vPvB
-
-223-346-6
-
 3846-71-7
 
+Toxic for reproduction
+Toxic for reproduction
 PBT and vPvB
 
 202-918-9
 204-450-0
+
+101-14-4
+121-14-2
+
+Carcinogenic
+Carcinogenic
+
+223-383-8
+247-384-8
+
+3864-99-1
+25973-55-1
+
+vPvB
+PBT and vPvB
+
+253-037-1
 203-804-1
 203-839-2
 239-622-4
 
-101-14-4
-121-14-2
+36437-37-3
 110-80-5
 111-15-9
 15571-58-1
 
-Carcinogenic
-Carcinogenic
+vPvB
 Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
@@ -3828,22 +3825,11 @@ Toxic for reproduction
 143860-04-2
 140-66-9
 
-202-974-4
-
-101-77-9
-
 Carcinogenic
 Toxic for reproduction
 Toxic for reproduction
 Equivalent level of concern having
 probable serious effects to the environment
-Equivalent level of concern having
-probable serious effects to the environment
-Carcinogenic
-
-covering well-defined substances
-and UVCB substances, polymers
-and homologues
 
 813.11
 
@@ -3853,23 +3839,61 @@ Name of substance
 
 Additional information on the substance
 
+4-(1,1,3,3-tetramethylbutyl)phenol, ethoxylated
+
+covering well-defined substances
+and UVCB substances, polymers
+and homologues
+
+4,4’-Diaminodiphenylmethane (MDA)
+4,4’-bis(dimethylamino)-4’’-(methylamino)trityl
+alcohol
+4,4’-bis(dimethylamino)benzophenone (Michler’s ketone)
+[4-[4,4’-bis(dimethylamino) benzhydrylidene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride (C.I. Basic Violet 3)
+[4-[[4-anilino-1-naphthyl][4-(dimethylamino)
+phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]
+dimethylammonium chloride (C.I. Basic Blue 26)
+4,4’-methylenedi-o-toluidine
+4,4'-oxydianiline and its salts
+4-Aminoazobenzene
+4-methyl-m-phenylenediamine (toluene-2,4diamine)
+4-Nonylphenol, branched and linear
+
+53
+
+with ≥ 0.1 % of Michler’s ketone
+(EC No. 202-027-5) or Michler’s
+base (EC No. 202-959-2)
+
+with ≥ 0.1 % of Michler’s ketone
+(EC No. 202-027-5) or Michler’s
+base (EC No. 202-959-2)
+with ≥ 0.1 % of Michler’s ketone
+(EC No. 202-027-5) or Michler’s
+base (EC No. 202-959-2)
+
+substances with a linear and/or
+branched alkyl chain with a carbon
+number of 9 covalently bound in
+position 4 to phenol, covering also
+UVCB- and well-defined substances which include any of the individual isomers or a combination
+thereof
+
 EC No
 
 CAS No.
 
 Reason for inclusion on list
 
-4,4’-bis(dimethylamino)-4’’-(methylamino)trityl
-alcohol
-
-with ≥ 0.1 % of Michler’s ketone
-(EC No. 202-027-5) or Michler’s
-base (EC No. 202-959-2)
-
+202-974-4
 209-218-2
 
+101-77-9
 561-41-1
 
+Equivalent level of concern having
+probable serious effects to the environment
+Carcinogenic
 Carcinogenic
 
 202-027-5
@@ -3907,34 +3931,6 @@ Carcinogenic;
 Mutagenic
 Carcinogenic
 Carcinogenic
-
-4,4’-bis(dimethylamino)benzophenone (Michler’s ketone)
-[4-[4,4’-bis(dimethylamino) benzhydrylidene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride (C.I. Basic Violet 3)
-[4-[[4-anilino-1-naphthyl][4-(dimethylamino)
-phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]
-dimethylammonium chloride (C.I. Basic Blue 26)
-4,4’-methylenedi-o-toluidine
-4,4'-oxydianiline and its salts
-4-Aminoazobenzene
-4-methyl-m-phenylenediamine (toluene-2,4diamine)
-4-Nonylphenol, branched and linear
-
-53
-
-with ≥ 0.1 % of Michler’s ketone
-(EC No. 202-027-5) or Michler’s
-base (EC No. 202-959-2)
-with ≥ 0.1 % of Michler’s ketone
-(EC No. 202-027-5) or Michler’s
-base (EC No. 202-959-2)
-
-substances with a linear and/or
-branched alkyl chain with a carbon
-number of 9 covalently bound in
-position 4 to phenol, covering also
-UVCB- and well-defined substances which include any of the individual isomers or a combination
-thereof
-
 Equivalent level of concern having
 probable serious effects to the environment
 
@@ -4119,16 +4115,24 @@ Anthracene oil, anthracene-low
 90640-82-7
 
 Arsenic acid
+Benzo[def]chrysene
+
+231-901-9
+
+7778-39-4
+
+200-028-5
+
+50-32-8
+
 Benzyl butyl phthalate (BBP)
 Biphenyl-4-ylamine
 Bis (2-ethylhexyl)phthalate (DEHP)
 
-231-901-9
 201-622-7
 202-177-1
 204-211-0
 
-7778-39-4
 85-68-7
 92-67-1
 117-81-7
@@ -4148,7 +4152,6 @@ ether) (DecaBDE)
 
 Bis(tributyltin)oxide (TBTO)
 Boric acid
-Cadmium
 
 200-268-0
 233-139-2/
@@ -4165,6 +4168,11 @@ PBT and vPvB
 Carcinogenic[2], mutagenic[3],
 PBT and vPvB
 Carcinogenic
+Carcinogenic
+Mutagenic
+Toxic for reproduction
+PBT
+vPvB
 Toxic for reproduction
 Carcinogenic
 Toxic for reproduction
@@ -4177,22 +4185,13 @@ vPvB
 PBT
 Toxic for reproduction
 
-Cadmium chloride
-
-233-296-7
-
-10108-64-2
+Cadmium
 
 56
 
 Additional information on the substance
 
 Carcinogenic;
-Equivalent level of concern having
-probable serious effects to human health
-Carcinogenic,
-Mutagenic,
-Toxic for reproduction and
 Equivalent level of concern having
 probable serious effects to human health
 
@@ -4207,6 +4206,12 @@ EC No
 CAS No.
 
 Reason for inclusion on list
+
+Cadmium chloride
+
+233-296-7
+
+10108-64-2
 
 Cadmium fluoride
 
@@ -4240,9 +4245,6 @@ Cobalt(II) carbonate
 Cobalt(II) diacetate
 Cobalt(II) dinitrate
 Cobalt(II) sulphate
-Cyclohexane-1,2-dicarboxylic anhydride [1],
-cis-cyclohexane-1,2-dicarboxylic anhydride [2],
-trans-cyclohexane-1,2-dicarboxylic anhydride [3]
 
 231-904-5
 215-607-8
@@ -4251,9 +4253,6 @@ trans-cyclohexane-1,2-dicarboxylic anhydride [3]
 200-755-8
 233-402-1
 233-334-2
-201-604-9;
-236-086-3;
-238-009-9
 
 7778-44-1
 1333-82-0
@@ -4262,10 +4261,12 @@ trans-cyclohexane-1,2-dicarboxylic anhydride [3]
 71-48-7
 10141-05-6
 10124-43-3
-85-42-7;
-13149-00-3;
-14166-21-3
 
+Carcinogenic,
+Mutagenic,
+Toxic for reproduction and
+Equivalent level of concern having
+probable serious effects to human health
 Carcinogenic,
 Mutagenic,
 Toxic for reproduction and
@@ -4289,55 +4290,16 @@ Carcinogenic and toxic for reproduction
 Carcinogenic and toxic for reproduction
 Carcinogenic and toxic for reproduction
 Carcinogenic and toxic for reproduction
-Equivalent level of concern having
-probable serious effects to human health
-
-215-116-9
-
-1303-28-2
-
-Diarsenic pentaoxide
 
 57
 
 Additional information on the substance
-
-The individual cis- [2] and trans[3] isomer substances and all
-possible combinations of the cisand trans-isomers [1] are covered
-by this entry
-
-Carcinogenic
 
 813.11
 
 Chemicals
 
 Name of substance
-
-Diarsenic trioxide
-Diazene-1,2-dicarboxamide (C,C’azodi(formamide))
-Diboron trioxide
-Dibutyl phthalate (DBP)
-Dibutyltin dichloride (DBTC)
-Dichromium tris(chromate)
-Diethyl sulphate
-Dihexyl phthalate
-Diisobutyl phthalate
-Diisopentylphthalate
-Dimethyl sulphate
-Dinoseb (6-sec-butyl-2,4-dinitrophenol)
-Dioxobis(stearato)trilead
-Dipentyl phthalate (DPP)
-Disodium 3,3’-[[1,1’-biphenyl]-4,4’diylbis(azo)]bis(4-aminonaphthalene-1-sulphonate)
-(C.I. Direct Red 28)
-Disodium 4-amino-3-[[4’-[(2,4diaminophenyl)azo][1,1’-biphenyl]-4-yl]azo] -5hydroxy-6-(phenylazo)naphthalene-2,7-disulphonate
-(C.I. Direct Black 38)
-Disodium tetraborate, anhydrous
-Fatty acids, C16-18, lead salts
-Formaldehyde, oligomeric reaction products with
-aniline
-
-58
 
 Additional information on the substance
 
@@ -4347,9 +4309,30 @@ CAS No.
 
 Reason for inclusion on list
 
+Cyclohexane-1,2-dicarboxylic anhydride [1],
+cis-cyclohexane-1,2-dicarboxylic anhydride [2],
+trans-cyclohexane-1,2-dicarboxylic anhydride [3]
+
+The individual cis- [2] and trans[3] isomer substances and all
+possible combinations of the cisand trans-isomers [1] are covered
+by this entry
+
+201-604-9;
+236-086-3;
+238-009-9
+
+85-42-7;
+13149-00-3;
+14166-21-3
+
+Equivalent level of concern having
+probable serious effects to human health
+
+215-116-9
 215-481-4
 204-650-8
 
+1303-28-2
 1327-53-3
 123-77-3
 
@@ -4382,6 +4365,7 @@ Reason for inclusion on list
 573-58-0
 
 Carcinogenic
+Carcinogenic
 Equivalent level of concern having
 probable serious effects to human health
 Toxic for reproduction
@@ -4404,21 +4388,27 @@ Carcinogenic
 
 Carcinogenic
 
-215-540-4
+Diarsenic pentaoxide
+Diarsenic trioxide
+Diazene-1,2-dicarboxamide (C,C’azodi(formamide))
+Diboron trioxide
+Dibutyl phthalate (DBP)
+Dibutyltin dichloride (DBTC)
+Dichromium tris(chromate)
+Diethyl sulphate
+Dihexyl phthalate
+Diisobutyl phthalate
+Diisopentylphthalate
+Dimethyl sulphate
+Dinoseb (6-sec-butyl-2,4-dinitrophenol)
+Dioxobis(stearato)trilead
+Dipentyl phthalate (DPP)
+Disodium 3,3’-[[1,1’-biphenyl]-4,4’diylbis(azo)]bis(4-aminonaphthalene-1-sulphonate)
+(C.I. Direct Red 28)
+Disodium 4-amino-3-[[4’-[(2,4diaminophenyl)azo][1,1’-biphenyl]-4-yl]azo] -5hydroxy-6-(phenylazo)naphthalene-2,7-disulphonate
+(C.I. Direct Black 38)
 
-1303-96-4/
-1330-43-4/
-12179-04-3
-91031-62-8
-25214-70-4
-
-Toxic for reproduction
-
-292-966-7
-500-036-1
-
-Toxic for reproduction
-Carcinogenic
+58
 
 813.11
 
@@ -4426,11 +4416,35 @@ Chemicals Ordinance
 
 Name of substance
 
+EC No
+
+CAS No.
+
+Reason for inclusion on list
+
+Disodium tetraborate, anhydrous
+
+215-540-4
+
+Toxic for reproduction
+
+Fatty acids, C16-18, lead salts
+Formaldehyde, oligomeric reaction products with
+aniline
 Formamide
 Furan
 Henicosafluoroundecanoic acid
 Heptacosafluorotetradecanoic acid
 Hexabromocyclododecane (HBCDD) and all major diastereoisomers identified:
+
+292-966-7
+500-036-1
+
+1303-96-4/
+1330-43-4/
+12179-04-3
+91031-62-8
+25214-70-4
 
 Hexahydromethylphthalic anhydride [1],
 Hexahydro-4-methylphthalic anhydride [2],
@@ -4443,11 +4457,6 @@ Lead chromate
 Lead chromate molybdate sulphate red
 (C.I. Pigment Red 104)
 Lead cyanamidate
-Lead di(acetate)
-Lead diazide, Lead azide
-Lead dinitrate
-Lead dipicrate
-Lead hydrogen arsenate
 
 59
 
@@ -4457,18 +4466,15 @@ Alpha-hexabromocyclododecane
 Beta-hexabromocyclododecane
 Gamma-hexabromocyclododecane
 
-EC No
-
-CAS No.
-
-Reason for inclusion on list
-
 200-842-0
 203-727-3
 218-165-4
 206-803-4
 247-148-4 and
 221-695-9
+
+Toxic for reproduction
+Carcinogenic
 
 75-12-7
 110-00-9
@@ -4510,25 +4516,10 @@ Carcinogenic and toxic for reproduction
 Carcinogenic and toxic for reproduction
 
 244-073-9
-206-104-4
-236-542-1
-233-245-9
-229-335-2
-232-064-2
 
 20837-86-9
-301-04-2
-13424-46-9
-10099-74-8
-6477-64-1
-7784-40-9
 
 Toxic for reproduction
-Toxic for reproduction
-Toxic for reproduction
-Toxic for reproduction
-Toxic for reproduction
-Carcinogenic and toxic for reproduction
 
 The individual isomers [2], [3] and 247-094-1,
 [4] (including their cis- and trans- 243-072-0,
@@ -4549,6 +4540,11 @@ Chemicals
 
 Name of substance
 
+Lead di(acetate)
+Lead diazide, Lead azide
+Lead dinitrate
+Lead dipicrate
+Lead hydrogen arsenate
 Lead monoxide (lead oxide)
 Lead oxide sulfate
 Lead styphnate
@@ -4564,15 +4560,11 @@ N,N-dimethylacetamide
 N,N-dimethylformamide
 N-methylacetamide
 N-pentyl-isopentylphthalate
+Nitrobenzene
 o-aminoazotoluene
 Orange lead (lead tetroxide)
 o-Toluidine
 Pentacosafluorotridecanoic acid
-Pentadecafluorooctanoic acid (PFOA)
-Pentalead tetraoxide sulphate
-Pentazinc chromate octahydroxide
-Phenolphthalein
-[Phthalato(2-)]dioxotrilead
 
 60
 
@@ -4584,16 +4576,31 @@ CAS No.
 
 Reason for inclusion on list
 
+206-104-4
+236-542-1
+233-245-9
+229-335-2
+232-064-2
 215-267-0
 234-853-7
 239-290-0
 215-693-7
 
+301-04-2
+13424-46-9
+10099-74-8
+6477-64-1
+7784-40-9
 1317-36-8
 12036-76-9
 15245-44-0
 1344-37-2
 
+Toxic for reproduction
+Toxic for reproduction
+Toxic for reproduction
+Toxic for reproduction
+Carcinogenic and toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
@@ -4624,32 +4631,23 @@ Carcinogenic
 200-679-5
 201-182-6
 –
+202-716-0
 202-591-2
 215-235-6
 202-429-0
 276-745-2
-206-397-9
 
 127-19-5
 68-12-2
 79-16-3
 776297-69-9
+98-95-3
 97-56-3
 1314-41-6
 95-53-4
 72629-94-8
-335-67-1
 
-235-067-7
-256-418-0
-201-004-7
-273-688-5
-
-12065-90-6
-49663-84-5
-77-09-8
-69011-06-9
-
+Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
@@ -4658,12 +4656,6 @@ Carcinogenic
 Toxic for reproduction
 Carcinogenic
 vPvB
-Toxic for reproduction;
-PBT
-Toxic for reproduction
-Carcinogenic
-Carcinogenic
-Toxic for reproduction
 
 813.11
 
@@ -4677,32 +4669,75 @@ CAS No.
 
 Reason for inclusion on list
 
+Pentadecafluorooctanoic acid (PFOA)
+
+206-397-9
+
+335-67-1
+
+Pentalead tetraoxide sulphate
+Pentazinc chromate octahydroxide
+Perfluorononan-1-oic-acid and its sodium and
+ammonium salts
+
+235-067-7
+256-418-0
+–
+
+12065-90-6
+49663-84-5
+–, 4149-60-4
+
+Toxic for reproduction;
+PBT
+Toxic for reproduction
+Carcinogenic
+Toxic for reproduction
+PBT
+
+Phenolphthalein
+[Phthalato(2-)]dioxotrilead
 Pitch, coal tar, high temp.
 Potassium chromate
 Potassium dichromate
-
-266-028-2
-232-140-5
-231-906-6
-
-65996-93-2
-7789-00-6
-7778-50-9
-
 Potassium hydroxyoctaoxodizincatedichromate
 Pyrochlore, antimony lead yellow
 reaction mass of 2-ethylhexyl 10-ethyl-4,4-dioctyl7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate and
 2-ethylhexyl 10-ethyl-4-[[2-[(2-ethylhexyl)oxy]-2oxoethyl]thio]-4-octyl-7-oxo-8-oxa-3,5-dithia-4stannatetradecanoate (reaction mass of DOTE and
 MOTE)
 
+61
+
+Additional information on the substance
+
+Ammonium salts of perfluorononan-1-oic-acid
+Perfluorononan-1-oic-acid
+206-801-3
+Sodium salts of perfluorononan-1- –
+oic-acid
+201-004-7
+273-688-5
+266-028-2
+232-140-5
+231-906-6
+
 234-329-8
 232-382-1
 –
 
+375-95-1
+–, 21049-39-8
+77-09-8
+69011-06-9
+65996-93-2
+7789-00-6
+7778-50-9
 11103-86-9
 8012-00-8
 –
 
+Carcinogenic
+Toxic for reproduction
 Carcinogenic, PBT and vPvB
 Carcinogenic and mutagenic
 Carcinogenic, mutagenic and toxic for
@@ -4710,6 +4745,16 @@ reproduction
 Carcinogenic
 Toxic for reproduction
 Toxic for reproduction
+
+813.11
+
+Chemicals
+
+Name of substance
+
+CAS No.
+
+Reason for inclusion on list
 
 272-271-5
 Silicic acid (H2Si2O5), barium salt (1:1), lead-doped with lead (Pb) content above the
@@ -4741,6 +4786,16 @@ Sodium perborate; perboric acid, sodium; salt
 234-390-0
 231-556-4
 232-142-6
+263-467-1
+235-541-3
+201-075-4
+235-380-9
+201-167-4
+206-203-2
+427-700-2
+215-290-6
+222-979-5
+235-252-2
 
 7789-12-0/
 10588-01-9
@@ -4755,59 +4810,6 @@ Toxic for reproduction
 
 7632-04-4
 7789-06-2
-
-Toxic for reproduction
-Carcinogenic
-
-Sodium peroxometaborate
-Strontium chromate
-
-61
-
-Additional information on the substance
-
-813.11
-
-Chemicals
-
-Name of substance
-
-Sulfurous acid, lead salt, dibasic
-Tetraboron disodium heptaoxide, hydrate
-Tetraethyllead
-Tetralead trioxide sulphate
-Trichloroethylene
-Tricosafluorododecanoic acid
-Triethyl arsenate
-Trilead bis(carbonate)dihydroxide
-Trilead diarsenate
-Trilead dioxide phosphonate
-Tris(2-chloroethyl)phosphate
-Trixylyl phosphate
-
-62
-
-Additional information on the substance
-
-EC No
-
-CAS No.
-
-Reason for inclusion on list
-
-263-467-1
-235-541-3
-201-075-4
-235-380-9
-201-167-4
-206-203-2
-427-700-2
-215-290-6
-222-979-5
-235-252-2
-204-118-5
-246-677-8
-
 62229-08-7
 12267-73-1
 78-00-2
@@ -4818,9 +4820,9 @@ Reason for inclusion on list
 1319-46-6
 3687-31-8
 12141-20-7
-115-96-8
-25155-23-1
 
+Toxic for reproduction
+Carcinogenic
 Toxic for reproduction
 Toxic for reproduction
 Toxic for reproduction
@@ -4831,8 +4833,25 @@ Carcinogenic
 Toxic for reproduction
 Carcinogenic and toxic for reproduction
 Toxic for reproduction
-Toxic for reproduction
-Toxic for reproduction
+
+Sodium peroxometaborate
+Strontium chromate
+Sulfurous acid, lead salt, dibasic
+Tetraboron disodium heptaoxide, hydrate
+Tetraethyllead
+Tetralead trioxide sulphate
+Trichloroethylene
+Tricosafluorododecanoic acid
+Triethyl arsenate
+Trilead bis(carbonate)dihydroxide
+Trilead diarsenate
+Trilead dioxide phosphonate
+
+62
+
+Additional information on the substance
+
+EC No
 
 813.11
 
@@ -4840,15 +4859,14 @@ Chemicals Ordinance
 
 Name of substance
 
-Additional information on the substance
-
-EC No
-
+Tris(2-chloroethyl)phosphate
+Trixylyl phosphate
 Zirconia Aluminosilicate Refractory
 Ceramic Fibres
 
-are fibres covered by index num- –
-ber 650-017-00-8 in Annex VI, part
+Additional information on the substance
+
+are fibres covered by index number 650-017-00-8 in Annex VI, part
 3, table 3.2 of Regulation (EC)
 No 1272/2008 of the European
 Parliament and of the Council of 16
@@ -4866,14 +4884,24 @@ geometric mean diameter less
 two standard geometric errors of
 6 or less micrometres (µm).
 
+EC No
+
 CAS No.
 
 Reason for inclusion on list
 
+204-118-5
+246-677-8
+–
+
+115-96-8
+25155-23-1
 Extracted from
 Index no.
 650-017-00-8
 
+Toxic for reproduction
+Toxic for reproduction
 Carcinogenic
 
 with ≥ 0.1 % of Michler’s ketone 229-851-8
@@ -4887,22 +4915,20 @@ base (EC No. 202-959-2)
 The EC number includes both anhydrous and hydrated forms of a substance and consequently the entries cover both these forms. The CAS number included
 may be for the anhydrous form only, and therefore the CAS number shown does not always describe the entry accurately.
 [1]
+[2]
+
+63
 
 The substance does not meet the criteria for identification as a carcinogen in situations where it contains less than 0.005 % (w/w) benzo[a]pyrene
 (EINECS No 200-028-5)
-
-[2]
-
 The substance does not meet the criteria for identification as a carcinogen in situations where it contains less than 0.005 % (w/w) benzo[a]pyrene
 (EINECS No 200-028-5) and less than 0,1 % w/w benzene (EINECS No 200-753-7).]
-
-63
 
 813.11
 
 Chemicals
 
-Annex 4
+Annex 499
 (Art. 2 para. 5, Art. 25, Art. 26 para. 2, Art. 27 para. 2 let. b, Art. 47 para. 1 and
 Art. 84 let. c)
 
@@ -4961,31 +4987,31 @@ the substance quantities that each importer expects to import annually.
 Identification of the substance
 
 The following information on the substance is to be provided:
-
-100
-
-64
-
 a.
+99
 
 data specified in Section 2 of Annex VI to the REACH Regulation100;
 
-b.
-
-for nanomaterials: data on composition and, where available, surface coating
-and surface functionalisation.
-
-Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
+Corrected by No I para. 2 of the FOPH Ordinance of 1 Nov. 2016, in force since
+1 Dec. 2016 (AS 2016 4041).
+100 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
 of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive
 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1;
-last amended by Regulation (EU) No 2015/326, OJ L 58 of 3.3.2015, p. 43.
+last amended by Regulation (EU) No 2016/1688, OJ L 55 of 21.09.2016, p. 14.
+
+64
 
 Chemicals Ordinance
+
+b.
 
 4
 
 813.11
+
+for nanomaterials: data on composition and, where available, surface coating
+and surface functionalisation.
 
 Information on manufacture and use
 
@@ -5070,6 +5096,14 @@ f.
 
 exposure controls/personal protection (safety data sheet, No. 8);
 
+See footnote to Annex 2 Number 1.
+
+65
+
+813.11
+
+Chemicals
+
 g.
 
 stability and reactivity (safety data sheet, No. 10);
@@ -5079,15 +5113,7 @@ h.
 disposal considerations: information on recycling and methods of disposal
 for industry and for the public (safety data sheet, No. 13).
 
-See footnote to Annex 2 Number 1.
-
-65
-
-813.11
-
 7
-
-Chemicals
 
 Information on exposure (1–10 tonnes per year)
 
@@ -5121,6 +5147,9 @@ frequent.
 Information on physicochemical properties
 
 The following information is to be provided:
+
+66
+
 a.
 
 for relevant quantities in accordance with Article 25 of 1 tonne per year or
@@ -5137,20 +5166,18 @@ or more: in addition to the information specified in letter a, robust study
 summaries with regard to the information specified in Section 7 of Annex IX
 to the REACH Regulation.
 
+Chemicals Ordinance
+
 9
+
+813.11
 
 Toxicological information
 
 Robust study summaries are to be provided with regard to the following information:
 a.
 
-66
-
 for quantities of 1 tonne per year or more: the information specified in Section 8 of Annex VII to the REACH Regulation;
-
-Chemicals Ordinance
-
-813.11
 
 b.
 
