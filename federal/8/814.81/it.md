@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20160901-it-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20161201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particolarmente pericolosi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° settembre 2016)
+del 18 maggio 2005 (Stato 1° dicembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2,
@@ -82,8 +82,7 @@ b.9 l’ordinanza del 22 giugno 200510 sul traffico di rifiuti; e
 c.
 
 l’ordinanza del 14 gennaio 199811 concernente la restituzione, la ripresa e lo
-smaltimento delle apparecchi elettrici ed elettronici apparecchiature elettriche
-ed elettroniche.
+smaltimento degli apparecchi elettrici ed elettronici.
 
 3 La presente ordinanza non si applica:
 
@@ -2727,7 +2726,7 @@ Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
 sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che
 reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1;
 modificato da ultimo dal regolamento (UE) n. 2015/491, GU L 78 del 24.3.2015, pag. 12.
-Vedi nota al n. 1 cpv. 1.
+Cfr. nota al n. 1 cpv. 1.
 
 41
 
@@ -2906,7 +2905,7 @@ Direttiva 67/548/CEE del Consiglio, del 27 giu. 1967, concernente il ravviciname
 disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
 all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967,
 pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
-Vedi nota al n. 1.
+Cfr. nota al n. 1.
 La norma è disponibile presso l’Associazione svizzera di normalizzazione (snv),
 Bürglistr. 29 8499 Winterthur (www.snv.ch). Può essere consultata gratuitamente
 presso l’UFAM, Worblentalstr. 68, 3063 Ittigen.
@@ -3393,9 +3392,9 @@ il rischio per la salute e per l’ambiente è limitato a sufficienza.
 
 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006,
 concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze
-chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che
-modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE
-del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e
+chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e
+il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del
+Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e
 2000/21/CE, GU L 396 del 30 dic. 2006, pag. 1; modificata dal regolamento (CE) n.
 453/2010 della Commissione del 20 mag. 2010, GU L 133 del 31 mag. 2010, pag. 1. I testi
 degli atti giuridici dell’UE citati nel presente allegato possono essere consultati
@@ -3563,6 +3562,7 @@ Deroghe
 1 I divieti di cui al numero 1 non si applicano all’impiego:
 
 80
+
 81
 
 82
@@ -3608,17 +3608,16 @@ in materiali e oggetti destinati a entrare in contatto con derrate alimentari, s
 sostanza è stata inclusa nell’elenco di cui al numero 5 esclusivamente per le
 
 Introdotto dal n. II cpv. 1 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n. II
-cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
-Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del
-18 dic. 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione
-delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze
-chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE)
-n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la
-direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE,
-93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato
-l’ultima volta dal regolamento (UE) n. 412/2012, GU L 128 del 16.5.2012, pag. 1. I testi
-degli atti giuridici dell’UE citati nel presente allegato possono essere consultati
-all’indirizzo http://eur-lex.europa.eu/
+cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367) e dal n. I dell’O dell’UFAG del 27 ott. 2016,
+in vigore dal 1° dic. 2016 (RU 2016 4051).
+Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre
+2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle
+sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche,
+che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del
+Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva
+76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE,
+93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal
+regolamento (UE) n. 895/2014, GU L 244 del 19.8.2014, pag. 6.
 RS 813.11
 
 55
@@ -3785,10 +3784,10 @@ Protezione dell’equilibrio ecologico
 
 Elenco delle sostanze di cui al numero 1 e disposizioni transitorie
 
-1 Il numero 1 si applica alle sostanze elencate qui di seguito nelle colonne «Periodo di
+1 Il numero 1 si applica alle sostanze elencate qui di seguito con le disposizioni
 
-transizione», «Impieghi o categorie di impiego esentati» e «Periodi di revisione» con
-le disposizioni ivi previste.
+previste nelle colonne «Periodo di transizione», «Impieghi o categorie di impiego
+esentati» e «Periodi di revisione».
 N° di Sostanza
 registrazione
 
@@ -4088,6 +4087,37 @@ Cancerogeno
 814.81
 
 Protezione dell’equilibrio ecologico
+
+N° di Sostanza
+registrazione
+
+Proprietà intrinseche
+alla base dei divieti
+
+Periodo di
+transizione
+
+Impieghi o categorie
+di impiego esentati
+
+Periodi di
+revisione
+
+15.
+
+Cancerogeno
+(categoria 1B)
+
+1° dicembre
+2019
+
+–
+
+–
+
+Tricloroetilene
+n. CE 201-167-4
+n. CAS 79-01-6
 
 2 L’UFAM, d’intesa con l’UFSP e la SECO, adegua le disposizioni di cui al capo-
 
@@ -5752,8 +5782,8 @@ sotterranee è disciplinato dall’ordinanza del 12 maggio 2010114 sui prodotti 
 
 Aggiornato dal n. I 3 dell’O del 29 giu. 2011 (RU 2011 3379), dal n. II cpv. 3 dell’O
 del 7 nov. 2012 (RU 2012 6161), dal n. 1 dall’all. 9 all’O del 23 ott. 2013 sui pagamenti
-diretti (RU 2013 4145) ) e dal n. 2 dell’all. all’O del 4 nov. 2015, in vigore
-dal 1° gen. 2016 (RU 2015 4791).
+diretti (RU 2013 4145) ) e dal n. 2 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4791).
 112 RS 814.201
 113 Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
 114 RS 916.161
@@ -5933,7 +5963,7 @@ concimi aziendali non deve superare i seguenti valori limite:
 Inquinante
 
 Valore limite in grammi per tonnellata di sostanza
-secca
+ecca
 
 Cadmio (Cd)
 
@@ -5954,9 +5984,9 @@ Nichel (Ni)
 115
 
 Aggiornato dall’all. all’O del 14 nov. 2007 (RU 2007 6295), dal n. 1 dall’all. 9 all’O
-del 23 ott. 2013 (RU 2013 4145), dal n. 2 dell’all. all’O del 4 nov. 2015, in vigore dal
-1° gen. 2016 (RU 2015 4791) e dal n. 11 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore
-dal 1° gen. 2016 (RU 2015 5699).
+del 23 ott. 2013 (RU 2013 4145), dal n. 2 dell’all. all’O del 4 nov. 2015 (RU 2015 4791)
+e dal n. 11 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal 1° gen. 2016
+(RU 2015 5699).
 116 RS 916.171
 
 86
@@ -5993,7 +6023,7 @@ b.
 
 il tenore di fogli di alluminio e materiali sintetici può rappresentare al massimo lo 0,1 per cento del peso della sostanza secca;
 
-a.
+c.
 
 il tenore di pietre con un diametro superiore a 5 mm deve essere il minore
 possibile in modo da non compromettere la qualità del concime.
@@ -7641,17 +7671,17 @@ f.
 
 la quantità di prodotti estinguenti reimportata dopo un trattamento di riciclaggio all’estero (n. 2.2 lett. c).
 
-113
-
-814.81
-
-Protezione dell’equilibrio ecologico
-
 2 Le indicazioni devono essere suddivise per:
 
 a.
 
 apparecchi e impianti esistenti e nuovi;
+
+113
+
+814.81
+
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -8537,8 +8567,9 @@ della direttiva 1999/45/CE154 e che devono essere contrassegnati con la frase H3
 152
 
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I 6 dell’O del 10 dic.
-2010 (RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov. 2012 (RU 2012 6161) e dal n. II
-cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
+2010 (RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov. 2012 (RU 2012 6161), dal n. II cpv. 2
+dell’O del 1° lug. 2015 (RU 2015 2367) e dal n. I dell’O dell’UFAG del 27 ott. 2016, in
+vigore dal 1° dic. 2016 (RU 2016 4051).
 153 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
 16 dic. 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze
 e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
@@ -8819,12 +8850,12 @@ o componenti secondo il capoverso 1.
 GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente
 allegato possono essere consultati all’indirizzo www.cheminfo.ch.
 157 Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000,
-relativa ai veicoli fuori uso, versione secondo GU L 269 del 21.10.2000, pag. 34.
+relativa ai veicoli fuori uso, versione della GU L 269 del 21.10.2000, pag. 34.
 158 Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che
 istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei
 sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L
-263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento 2015/45/UE, GU L 9
-del 15.1.2015, pag. 1.
+263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2015/45, GU L 9 del
+15.1.2015, pag. 1.
 
 131
 
@@ -8841,8 +8872,7 @@ Deroghe
 a.
 
 ai materiali e ai componenti per veicoli elencati senza un limite temporale
-nell’allegato II della direttiva 2000/53/CE159, alle condizioni specificate nel
-presente allegato;
+nell’allegato II della direttiva 2000/53/CE159, alle condizioni ivi specificate;
 
 b.
 
@@ -8887,11 +8917,12 @@ Disposizioni transitorie
 
 in pelle contenenti cromo forniti ai consumatori finali per la prima volta prima del 1°
 settembre 2016.
+
 159
 
 Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000,
 relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla
-direttiva 2013/28/UE, GU L 135 del 22.5.2013, pag. 14.
+direttiva 2016/774/UE, GU L 128 del 19.5.2016, pag. 4.
 160 Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
 161 Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
 
@@ -9056,22 +9087,34 @@ possono essere immessi sul mercato se il contenuto in massa delle seguenti sosta
 164
 
 Introdotto dal n. II cpv. 1 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n. II
-cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
-165 Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giu. 2011, sulla
-restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche
-ed elettroniche, GU L 174 del 1.7.2011, pag. 88.
+cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367) e dal n. I dell’O dell’UFAG del 27 ott. 2016,
+in vigore dal 1° dic. 2016 (RU 2016 4051).
+165 Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla
+restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
+elettroniche, versione della GU L 174 del 1.7.2011, pag. 88.
 
 136
 
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
 814.81
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 elencate nell’allegato II della direttiva 2011/65/UE 166 supera i valori massimi di
 concentrazione nei materiali omogenei:
+N.
+
 Sostanze
 
-Valori massimi di concentrazione (contenuto in massa)
+Valori massimi di concentrazione
+(contenuto in massa)
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
 
 Piombo
 Mercurio
@@ -9079,10 +9122,27 @@ Cadmio
 Cromo esavalente
 Bifenili polibromati
 Difenileteri polibromati
+Ftalato di bis(2-etilesile) (DEHP)
+n. CAS 117-81-7
+Benzilbutilftalato (BBP)
+n. CAS 85-68-7
+Dibutilftalato (DBP)
+n. CAS 84-74-2
+Diisobutilftalato (DIBP)
+n. CAS 84-69-5
 
 0,1 per cento
 0,1 per cento
 0,01 per cento
+0,1 per cento
+0,1 per cento
+0,1 per cento
+0,1 per cento
+
+8.
+9.
+10.
+
 0,1 per cento
 0,1 per cento
 0,1 per cento
@@ -9112,35 +9172,33 @@ impianti di grandi dimensioni, ai mezzi di trasporto, alle macchine e ai pannell
 
 c.
 
-alle apparecchiature elettriche ed elettroniche, i cavi e le parti di ricambio che
-contengono le sostanze menzionate negli allegati III e IV della direttiva
+alle apparecchiature elettriche ed elettroniche, ai cavi e alle parti di ricambio
+che contengono le sostanze menzionate negli allegati III e IV della direttiva
 2011/65/UE168 per le applicazioni ivi riportate.
 
 2 Il capoverso 1 lettere a e b non si applica agli oggetti, alle apparecchiature, agli
 
 utensili di grandi dimensioni, agli impianti di grandi dimensioni, ai mezzi di trasporto,
-alle macchine e ai pannelli fotovoltaici contenenti esabromobifenile o difenileteri
-polibromati ad eccezione del decabromodifeniletere.
-
 166
-167
-168
 
-Vedi nota al n. 1 cpv. 1.
-Vedi nota al n. 1 cpv. 1.
 Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla
 restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
 elettroniche, GU L 174 del 1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata
-2015/574/UE, GU L 94 del 10.4.2015, pag. 6.
+2016/1029/UE, GU L 168 del 25.6.2016, pag. 15.
+167 Cfr. nota al n. 1 cpv. 1.
+168 Cfr. nota al n. 2 cpv. 1.
 
 137
 
 814.81
 
+Protezione dell’equilibrio ecologico
+
+alle macchine e ai pannelli fotovoltaici contenenti esabromobifenile o difenileteri
+polibromati ad eccezione del decabromodifeniletere.
+
 4
 4.1
-
-Protezione dell’equilibrio ecologico
 
 Prescrizioni per gli attori economici
 Obblighi dei fabbricanti
@@ -9176,33 +9234,33 @@ conformità per un periodo di dieci anni a decorrere dall’immissione delle app
 
 a.
 
+169
+
 che sulle proprie apparecchiature sia apposto un numero di tipo, di lotto, di
 serie o qualsiasi altro elemento che ne consenta l’identificazione oppure,
 qualora le dimensioni o la natura delle apparecchiature non lo consentano, che
 le informazioni prescritte siano fornite sull’imballaggio o in un documento di
 accompagnamento delle apparecchiature;
 
-b.
-
-che sulle apparecchiature elettriche o elettroniche oppure, ove ciò non sia
-possibile, sull’imballaggio o in un documento di accompagnamento delle
-apparecchiature, siano indicati il proprio nome, la denominazione commerciale registrata o il proprio marchio registrato e l’indirizzo dove possa essere
-
-169
-
 Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008,
 relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la
 decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
-170 Vedi nota al n. 1 cpv. 1.
+170 Cfr. nota al n. 1 cpv. 1.
 
 138
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
+b.
+
 814.81
 
+che sulle apparecchiature elettriche o elettroniche oppure, ove ciò non sia
+possibile, sull’imballaggio o in un documento di accompagnamento delle
+apparecchiature, siano indicati il proprio nome, la denominazione commerciale registrata o il proprio marchio registrato e l’indirizzo dove possa essere
 contattato; l’indirizzo deve indicare un unico punto dove il fabbricante può
 essere contattato.
+
 8 Il fabbricante che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
 
 elettronica che ha immesso sul mercato non sia conforme ai requisiti del presente
@@ -9254,18 +9312,18 @@ un periodo di dieci anni dall’immissione dell’apparecchiature elettriche o
 elettroniche sul mercato, l’importatore deve tenere a disposizione dell’autorità cantonale competente una copia della dichiarazione UE di conformità secondo l’articolo 13 della direttiva 2011/65/UE e garantire che, su richiesta, la documentazione
 tecnica possa essere messa a disposizione di tale autorità.
 
-5 L’importatore che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
-
-elettronica non sia conforme ai requisiti del numero 2, fatti salvi i numeri 3 e 8, non
-può immettere tale apparecchiatura sul mercato prima che l’apparecchiatura sia
-conforme a detti requisiti; egli deve informarne il fabbricante e l’autorità cantonale
-competente.
 139
 
 814.81
 
 Protezione dell’equilibrio ecologico
 
+5 L’importatore che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
+
+elettronica non sia conforme ai requisiti del numero 2, fatti salvi i numeri 3 e 8, non
+può immettere tale apparecchiatura sul mercato prima che l’apparecchiatura sia
+conforme a detti requisiti; egli deve informarne il fabbricante e l’autorità cantonale
+competente.
 6 L’importatore che ritiene o ha motivo di credere che un’apparecchiatura elettrica o
 
 elettronica che ha immesso sul mercato non sia conforme ai requisiti del presente
@@ -9312,6 +9370,13 @@ conformità siano conformi ai requisiti del presente allegato.
 2 I materiali, i componenti e le apparecchiature elettriche ed elettroniche sono con-
 
 siderati conformi ai requisiti del presente allegato se:
+
+140
+
+814.81
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
 a.
 
 sono stati sottoposti a prove o misure che dimostrano la loro conformità ai
@@ -9321,12 +9386,6 @@ b.
 
 sono stati valutati secondo norme armonizzate i cui riferimenti sono stati
 pubblicati nella Gazzetta ufficiale dell’Unione europea.
-
-140
-
-814.81
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 6
 
@@ -9360,16 +9419,14 @@ l’allegato 2.15.
 
 Disposizioni transitorie
 
-1 I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed
+1 I divieti di cui al numero 2 cpv. 1 N. 1–6 non si applicano:
 
-elettroniche immesse sul mercato per la prima volta in Svizzera o in uno Stato
-membro dell’Unione europea (UE) o dell’Associazione europea di libero scambio
-(AELS) prima del 1° luglio 2006.
-2 Inoltre, i divieti di cui al numero 2 non si applicano nemmeno alle seguenti appa-
+a.
 
-recchiature immesse sul mercato per la prima volta in Svizzera o in uno Stato membro
-dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS)
-prima delle date indicate:
+171
+
+alle seguenti apparecchiature immesse sul mercato per la prima volta in
+Svizzera o in uno Stato membro dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS) prima delle date indicate:
 Apparecchiatura
 
 Data
@@ -9378,33 +9435,52 @@ Dispositivi medicali
 Strumenti di monitoraggio e di controllo
 Dispositivi medico-diagnostici in vitro
 Strumenti di monitoraggio e di controllo industriali
-Apparecchiature che non rientrano nell’ambito di applicazione
-della direttiva 2002/95/CE172 e che non sarebbero conformi
-ai requisiti della direttiva 2011/65/EU173
-(art. 2 par. 2 della direttiva 2011/65/UE)
 
 22 luglio 2014
 22 luglio 2014
 22 luglio 2016
 22 luglio 2017
-22 luglio 2019
 
-171
-172
-
-Vedi nota al n. 1 cpv. 1.
-Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gen. 2003,
-sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche
-ed elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata l’ultima volta dalla decisione
-2011/534/UE, GU L 234 del 10.9.2010, pag. 44 abrogata dalla direttiva 2011/65/UE GUL
-174 del 1.7.2011 pag. 88.
-173 Vedi nota al n. 1 cpv. 1.
+Cfr. nota al n. 1 cpv. 1.
 
 141
 
 814.81
 
+b.
+
 Protezione dell’equilibrio ecologico
+
+Apparecchiatura
+
+Data
+
+Apparecchiature che non rientrano nell’ambito di applicazione della direttiva 2002/95/CE172 e che non sarebbero
+conformi ai requisiti della direttiva 2011/65/UE173
+(art. 2 par. 2 della direttiva 2011/65/UE)
+
+22 luglio 2019
+
+ad altre apparecchiature elettriche ed elettroniche immesse sul mercato per la
+prima volta in Svizzera o in uno Stato membro dell’Unione europea (UE) o
+dell’Associazione europea di libero scambio (AELS) prima del 1° luglio
+2006.
+
+2 I divieti di cui al numero 2 cpv. 1 N. 7 – 10 non si applicano:
+
+a.
+
+a dispositivi medicali, strumenti di monitoraggio e di controllo, dispositivi
+medico-diagnostici in vitro e strumenti di monitoraggio e di controllo industriali immessi sul mercato per la prima volta in Svizzera o in uno Stato
+membro dell’Unione europea (UE) o dell’Associazione europea di libero
+scambio (AELS) prima del 22 luglio 2021;
+
+b.
+
+ad altre apparecchiature elettriche ed elettroniche immesse sul mercato per la
+prima volta in Svizzera o in uno Stato membro dell’Unione europea (UE) o
+dell’Associazione europea di libero scambio (AELS) prima del 22 luglio
+2019.
 
 3 I divieti di cui al numero 2 non si applicano ai cavi e ai pezzi di ricambio delle
 apparecchiature elettriche ed elettroniche che:
@@ -9432,7 +9508,29 @@ dell’Associazione europea di libero scambio (AELS) prima del 1° luglio 2016, 
 condizione che il riutilizzo avvenga in sistemi controllabili di restituzione a circuito
 chiuso da impresa a impresa e che la presenza di parti riutilizzate sia comunicata al
 consumatore.
-5 I capoversi 2–4 non si applicano alle apparecchiature elettriche ed elettroniche, ai
-cavi e ai pezzi di ricambio che contengono esabromobifenile o difenileteri polibromati ad eccezione del decabromodifeniletere.
+172
+
+Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, sulla
+restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
+elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata l’ultima volta dalla decisione
+2011/534/UE, GU L 234 del 10.9.2010, pag. 44, abrogata dalla direttiva 2011/65/UE GU
+L 174 del 1.7.2011 pag. 88.
+173 Cfr. nota al n. 1 cpv. 1.
 
 142
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
+5 I capoversi 1 lettera a, 3 e 4 non si applicano alle apparecchiature elettriche ed
+
+elettroniche, ai cavi e ai pezzi di ricambio che contengono esabromobifenile o difenileteri polibromati ad eccezione del decabromodifeniletere.
+
+143
+
+814.81
+
+144
+
+Protezione dell’equilibrio ecologico
