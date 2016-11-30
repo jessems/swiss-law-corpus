@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.10"
 title: "Règlement d'exécution de la loi sur la police"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/62420/fr"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/62421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11797"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur la police (RELPol)
 
 Etat au
 er
-1 juillet 2015
+1 décembre 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police (LPol), du 4 novembre 20141);
@@ -1151,6 +1151,35 @@ c) indemnité horaire de 5 francs par heure d'intervention effective durant un
 service de piquet, sauf dans les cas où l'indemnité horaire prévue aux
 lettres a et b du présent article doit être versée.
 
+Compensation
+horaire
+1. veilles
+
+Art. 80a9) Les collaborateurs de la police neuchâteloise effectuant un horaire
+de nuit avec veille (V3) bénéficient d'une compensation horaire de 30 minutes
+par heure de veille.
+
+Compensation
+horaire
+2. horaires de nuit
+
+Art. 80b10) Les collaborateurs de la police neuchâteloise effectuant plus de 32
+heures dans la tranche horaire 20h – 7h dans le même mois civil, bénéficient
+d'une compensation horaire de 15 minutes par heure entière effectuée, dès la
+33ème heure.
+
+9)
+10)
+
+16
+
+er
+
+Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 décembre 2016
+er
+Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 décembre 2016
+
+561.10
 2. Indemnités
 spéciales
 a) Principe
@@ -1168,10 +1197,6 @@ article;
 c) membres du groupe de protection rapprochée: 1.320 francs par an, pour
 autant qu'ils ne soient pas déjà au bénéfice de l'indemnité figurant sous
 lettres a), b), d) ou e) du présent article;
-
-16
-
-561.10
 d) membres du groupe de négociation: 1.320 francs par an, pour autant qu'ils
 ne soient pas déjà au bénéfice de l'indemnité figurant sous lettres a), b), c)
 ou e) du présent article.
@@ -1227,7 +1252,9 @@ commandant gère les exceptions.
 
 Cette disposition n'est pas applicable lorsque le fonctionnaire a causé le
 dommage intentionnellement ou en commettant une faute grave.
+17
 
+561.10
 CHAPITRE 6
 Procédure disciplinaire
 Procédure
@@ -1240,18 +1267,15 @@ devoirs des collaborateurs de la police neuchâteloise.
 Le commandant de la police neuchâteloise établit les directives relatives à la
 procédure disciplinaire.
 
-17
-
-561.10
 TITRE V
 Dispositions finales
 Dispositions
 abrogées
 
 Art. 86 Sont abrogés les textes suivants:
-a) le règlement d'exécution de la police neuchâteloise, du 13 mai 20099);
+a) le règlement d'exécution de la police neuchâteloise, du 13 mai 200911);
 b) l'arrêté relatif à la facturation des contrats de prestations de la police
-neuchâteloise, du 25 juin 201210).
+neuchâteloise, du 25 juin 201212).
 
 Entrée en vigueur
 
@@ -1262,8 +1286,8 @@ Publication
 Art. 88 Le présent règlement est publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-9)
-10)
+11)
+12)
 
 18
 
