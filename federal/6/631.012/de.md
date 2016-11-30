@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20161101-de-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20161201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. November 2016)
+vom 4. April 2007 (Stand am 1. Dezember 2016)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -759,8 +759,8 @@ brutto
 
 Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereinigt
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), der OZD vom
-24. Aug. 2016 (AS 2016 2991), vom 20. Okt. 2016 (AS 2016 3569) und vom
-20. Okt. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3571).
+20. Okt. 2016 (AS 2016 3569), vom 20. Okt. 2016 (AS 2016 3571) und vom
+23. Nov. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 4155).
 
 631.012
 
@@ -1217,10 +1217,10 @@ brutto
 
 frei
 1.50
-7.––
-7.––
+6.––
+6.––
 8.––
-7.––
+6.––
 20.—
 20.—
 20.—
@@ -1368,7 +1368,7 @@ brutto
 10.—
 10.—
 10.—
-10.—
+8.80
 —.60
 
 10.—
