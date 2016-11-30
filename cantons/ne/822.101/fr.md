@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57373/fr"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/57374/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10857"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ sur les allocations familiales (RELILAFam)
 
 Etat au
 er
-1 août 2013
+1 décembre 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -42,9 +42,9 @@ d'allocations familiales.
 Autorité de
 surveillance
 
-Art. 25) L'office juridique et de surveillance, rattaché au service de l'emploi,
-est chargé de la surveillance des caisses d'allocations familiales déployant une
-activité dans le canton (art. 11 LILAFam).
+Art. 25) Le secrétariat général du Département de l’économie et de l’action
+sociale est chargé de la surveillance des caisses d’allocations familiales
+déployant une activité dans le canton (art. 11 LILAfam).
 
 CHAPITRE 2
 Prestations
@@ -77,7 +77,9 @@ er
 (FO 2013 N° 31), avec effet au 1 août 2013.
 5)
 er
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013 et A du 23
+er
+novembre 2016 (FO 2016 N° 47) avec effet au 1 décembre 2016
 
 1
 
