@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "440.110"
 title: "Regolamento della legge sul sostegno alla cultura"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/131536/it"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/131539/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23404"
 format: "pdf"
 ---
@@ -27,21 +27,23 @@ seguito legge) e del presente regolamento.
 Capitolo secondo
 Istituti e programmi culturali
 Elenchi e modalità di gestione
+1
 1Gli istituti e programmi culturali di proprietà o spettanza del Cantone sono:
 Art. 2
 a) l’Archivio di Stato;
 b) le biblioteche cantonali e il Sistema bibliotecario ticinese;
 c) il Centro di dialettologia e di etnografia;
-d) il Museo cantonale d’arte;
+d) …;
 e) la Pinacoteca cantonale Giovanni Züst;
 f) il Museo cantonale di Storia naturale;
 g) il Parco botanico delle Isole di Brissago.
 2Gli istituti culturali non di proprietà del Cantone riconosciuti di importanza cantonale sono:
 a) l’Orchestra della Svizzera italiana;
 b) il Festival del film Locarno;
-c) la Fondazione Monte Verità;
-d) la Fonoteca nazionale;
-e) Bibliomedia Svizzera.
+c) la Fondazione Museo d’arte della Svizzera italiana, Lugano;
+d) la Fondazione Monte Verità;
+e) la Fonoteca nazionale;
+f) Bibliomedia Svizzera.
 3Gli istituti e programmi culturali di proprietà o spettanza del Cantone sono finanziati tramite la
 gestione ordinaria cantonale. Gli istituti culturali non di proprietà del Cantone riconosciuti di
 importanza cantonale sono invece finanziati tramite apposite convenzioni pluriennali che possono
@@ -58,12 +60,16 @@ c) l’istituzione di premi e borse per la creazione e la produzione artistica.
 considera tutti gli elementi di cui all’art. 9 cpv. 2 della legge.
 3Il sostegno alle pubblicazioni avviene conformemente alle norme del Capitolo quarto.
 4L’istituzione di premi e borse avviene conformemente all’art. 7.
+
+1
+
+Art. modificato dal R 9.11.2016; in vigore dal 1.12.2016 - BU 2016, 468.
+
 Tutela del patrimonio
 1Il sostegno a progetti pubblici o privati atti a garantire la tutela del patrimonio materiale
 Art. 4
 e immateriale della cultura e lingua italiane di cui all’art. 9 cpv. 2 lett. a) della legge avviene
 mediante l’acquisto di opere, il finanziamento della loro catalogazione, conservazione o restauro e
-
 di tutti gli interventi atti a mettere in luce tale patrimonio secondo quanto disposto dal programma
 di cui all’art. 3 cpv. 2.
 2I relativi contributi sono autorizzati in base alle competenze decisionali di cui all’art. 23.
@@ -120,16 +126,16 @@ campo cinematografico sono applicabili la legge sul cinema del 9 novembre 2005 e
 regolamento.
 3L’accreditamento è necessario per accedere alle diverse fonti di sostegno diretto o indiretto
 cantonali ed è a tempo determinato.
-4Di regola non vengono accreditate attività e progetti a scopo prevalentemente commerciale.
-Beneficiari dei contributi
 
+4Di regola non vengono accreditate attività e progetti a scopo prevalentemente commerciale.
+
+Beneficiari dei contributi
 1Di regola il beneficiario del contributo per le attività e per i progetti culturali è
 Art. 10
 l’organizzatore, quello del contributo per le creazioni è l’autore, quello per le produzioni culturali è il
 produttore e quello per le pubblicazioni è l’editore.
 2I beneficiari dei contributi sono, di regola, associazioni, gruppi, persone o enti residenti o con
 sede in Ticino da almeno tre anni.
-
 Entità del contributo
 1Il contributo è calcolato in base al fabbisogno riconosciuto ed è complessivo,
 Art. 11
@@ -179,12 +185,14 @@ cantonale». Il Dipartimento ne cura la catalogazione e la gestione.
 2L’acquisto o la commissione di opere d’arte destinate alla collezione cantonale avviene:
 a) da parte del Museo cantonale d’arte e da parte della Pinacoteca cantonale Giovanni Züst, nei
 limiti del preventivo annuale;
-b) da parte della Divisione della cultura e degli studi universitari (di seguito DCSU), su preavviso
+
+b)
+
+da parte della Divisione della cultura e degli studi universitari (di seguito DCSU), su preavviso
 della Sottocommissione arti visive di cui all’art. 20 cpv. 1 lett. a), nei limiti del preventivo
 annuale.
 3L’acquisto o la commissione di opere d’arte da parte della DCSU si indirizzerà in particolare verso
 creazioni di artisti ticinesi o residenti nel Ticino che siano testimonianza di una grande personalità
-
 individuale o siano idonee a documentare organicamente le varie correnti artistiche attive. Sono
 prese in considerazione di regola le opere d’arte contemporanea eseguite negli ultimi
 cinquant’anni.
@@ -239,12 +247,12 @@ Art. 18
 membri nominati dal Consiglio di Stato tra persone di cultura e operatori culturali dei diversi settori.
 2Per l’adempimento di compiti specifici alla Commissione possono essere associati esperti
 ausiliari.
+
 3L’attività della Commissione è retta da un regolamento interno approvato dal Dipartimento, valido
+
 anche per le sottocommissioni di cui all’art. 20 cpv. 1, e per gli esperti. La sua segreteria è
 assicurata dalla DCSU.
-
 4Per la durata delle cariche, le indennità e le altre disposizioni organizzative è applicabile il
-
 regolamento concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di
 nomina del Consiglio di Stato del 6 maggio 2008.
 Compiti
@@ -299,14 +307,16 @@ Autorità competenti in materia di contributi
 1Le competenze decisionali in materia di contributi sono attribuite come segue:
 Art. 23
 a) al capoufficio fino a fr. 10’000.–;
-b) al capodivisione/caposezione e al capoufficio per importi superiori a fr. 10’000.– e fino a fr.
+
+al capodivisione/caposezione e al capoufficio per importi superiori a fr. 10’000.– e fino a fr.
 30’000.–;
 c) al direttore del Dipartimento e al capoufficio per importi superiori a fr. 30’000.– e fino a fr.
 100’000.–;
-
 d) al Consiglio di Stato per importi superiori a fr. 100’000.–.
 2La decisione non è impugnabile. Su istanza motivata ed in presenza di elementi nuovi può venire
 fatta richiesta di riesame all’autorità che l’ha emanata.
+b)
+
 Obbligo di informare e di collaborare
 1I beneficiari di decisioni di accreditamento e di contributo sono tenuti ad esplicitare
 Art. 24
@@ -355,21 +365,21 @@ seguito di oneri supplementari dovuti a situazione geografica particolare.
 maniera forfetaria.
 5Le scuole forniscono annualmente alla DCSU tutti i dati richiesti per le statistiche e per il calcolo
 dei contributi.
+
 Contributo per gli allievi delle scuole riconosciute
 1Il contributo per gli allievi delle scuole riconosciute è erogato dal Fondo Swisslos.
 Art. 27
 2Esso è erogato a favore dei Comuni ed è pari a un terzo del contributo comunale agli allievi di età
-inferiore a 20 anni e a quelli ancora in formazione di età inferiore a 25 anni.
+2
+inferiore a 20 anni.
 3I Comuni forniscono annualmente alla DCSU tutti i dati richiesti necessari al calcolo dei contributi.
 Sostegno all’insegnamento impartito dalle
 bande musicali
-
 1Il Fondo Swisslos eroga a favore della Federazione bandistica ticinese un contributo
 Art. 28
 forfetario annuale per la promozione dell’insegnamento musicale.
 2Il contributo deve essere utilizzato a favore dell’insegnamento musicale presso tutte le bande
 affiliate alla federazione secondo un regolamento interno approvato dal Dipartimento.
-
 Obbligo di informare e di collaborare
 Art. 29
 Le scuole di musica, i Comuni e la Federazione bandistica ticinese sono tenuti a
@@ -385,3 +395,7 @@ pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra 
 2015.
 
 Pubblicato nel BU 2014, 537.
+
+2
+
+Cpv. modificato dal R 9.11.2016; in vigore dal 1.12.2016 - BU 2016, 468.
