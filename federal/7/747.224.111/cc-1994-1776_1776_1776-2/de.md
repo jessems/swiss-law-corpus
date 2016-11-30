@@ -4,8 +4,8 @@ sr: "747.224.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2"
 title: "Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993"
 lang: "de"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1776_1776_1776-2-20160201-de-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1776_1776_1776-2-20161201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,19 +13,19 @@ Rheinschifffahrtspolizeiverordnung1
 
 747.224.111
 
-vom 1. Dezember 1993 (Stand am 1. Februar 2016)
+vom 1. Dezember 1993 (Stand am 1. Dezember 2016)
 
 In Kraft getreten am 1. Januar 1995
 
 1
 
-Dieser Erlass wird in der AS nicht veröffentlicht (AS 1994 1776 Art. 1, 1998 1236, 2002
+Dieser Erlass wird nicht in der AS veröffentlicht (AS 1994 1776 Art. 1, 1998 1236, 2002
 3071, 2003 468, 2005 4731, 2006 3037, 2007 281 913 3453, 2008 699 701 703 4079
 4081, 2009 1269 3559, 2010 587 873 1603 3401, 2011 1111 1253 3651, 2013 1021 1023
-2249, 2014 725 2353 2355 2357, 2015 365 2355 2357 2359, 2016 177). Er kann beim
-Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet
-unter www.bav.admin.ch abgerufen werden. Separatdrucke sind beim BBL, Verkauf
-Bundespublikationen, 3003 Bern (www.bundespublikationen.ch) erhältlich.
+2249, 2014 725 2353 2355 2357, 2015 365 2353 2355 2357 2359, 2016 177 307 523). Er
+kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder
+im Internet unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Rheinschifffahrtspolizeiverordnung abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern
+(www.bundespublikationen.ch) erhältlich.
 
 1
 
