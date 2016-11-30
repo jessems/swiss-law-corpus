@@ -4,8 +4,8 @@ sr: "196.123.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/323"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Egypte (O-Egypte)"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20160701-fr-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20161201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20161201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de l’Egypte
 (O-Egypte)
-du 25 mai 2016 (Etat le 1er juillet 2016)
+du 25 mai 2016 (Etat le 1er décembre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -75,7 +75,7 @@ jusqu’au 10 février 2017.
 O-Egypte
 
 196.123.21
-Annexe
+Annexe2
 (art. 1)
 
 Personnes politiquement exposées à l’étranger et proches dont
@@ -108,9 +108,12 @@ Hussein Kamal El Din Ibrahim Salem (passeport numéro 99133)
 Mohamed Ibrahim Ibrahim Soliman, né le 6 juin 1946, ancien ministre de l’habitat
 Mona Salah El Din El Monayeri, née le 7 novembre 1954, épouse de Mohamed
 Ibrahim Ibrahim Soliman
-Yassin Ibrahim Lotfy Mansour, né le 8 août 1961, homme d’affaire
-Sherin Mohamed Kamel Moustafa Kamel, née le 11 septembre 1975, épouse de
-Yassin Ibrahim Lotfy Mansour
+Gamal Eddin Abdel Aziz Amin Rashid, né le 16 octobre 1936, ancien secrétaire de
+Hosni Mubarak
+2
+
+Mise à jour selon le ch. I de l’O du DFAE du 14 oct. 2016, en vigueur depuis le
+1er déc. 2016 (RO 2016 3817).
 
 3
 
@@ -118,8 +121,6 @@ Yassin Ibrahim Lotfy Mansour
 
 Valeurs patrimoniales d’origine illicite
 
-Gamal Eddin Abdel Aziz Amin Rashid, né le 16 octobre 1936, ancien secrétaire de
-Hosni Mubarak
 Magda Abdel Fattah Elbendary, née le 12 mai 1936, épouse de Gamal Eddin Abdel
 Aziz Amin Rashid
 Ahmed Mahmoud Nazief, né le 8 juillet 1952, ancien premier ministre
