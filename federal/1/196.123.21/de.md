@@ -4,8 +4,8 @@ sr: "196.123.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/323"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit Ägypten (Ägypten-Verordnung)"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20160701-de-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20161201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit Ägypten
 196.123.21
 
 (Ägypten-Verordnung)
-vom 25. Mai 2016 (Stand am 1. Juli 2016)
+vom 25. Mai 2016 (Stand am 1. Dezember 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151
@@ -75,7 +75,7 @@ Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 10. Februar 201
 Ägypten-Verordnung
 
 196.123.21
-Anhang
+Anhang2
 (Art. 1)
 
 Ausländische politisch exponierte Personen und
@@ -108,7 +108,10 @@ Mohamed Ibrahim Ibrahim Soliman, geboren am 6. Juni 1946, ehemaliger Minister
 für Wohnungsbau
 Mona Salah El Din El Monayeri, geboren am 7. November 1954, Ehefrau von
 Mohamed Ibrahim Ibrahim Soliman
-Yassin Ibrahim Lotfy Mansour, geboren am 8. August 1961, Unternehmer
+2
+
+Bereinigt gemäss Ziff. I der V des EDA vom 14. Okt. 2016, in Kraft seit 1. Dez. 2016
+(AS 2016 3817).
 
 3
 
@@ -116,8 +119,6 @@ Yassin Ibrahim Lotfy Mansour, geboren am 8. August 1961, Unternehmer
 
 Unrechtmässig erworbene Vermögenswerte
 
-Sherin Mohamed Kamel Moustafa Kamel, geboren am 11. September 1975, Ehefrau
-von Yassin Ibrahim Lotfy Mansour
 Gamal Eddin Abdel Aziz Amin Rashid, geboren am 16. Oktober 1936, ehemaliger
 Sekretär von Hosni Mubarak
 Magda Abdel Fattah Elbendary, geboren am 12. Mai 1936, Ehefrau von Gamal

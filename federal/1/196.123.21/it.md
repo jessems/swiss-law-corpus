@@ -4,8 +4,8 @@ sr: "196.123.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/323"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Egitto (O-Egitto)"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20160701-it-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20161201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto dell’Egitto
 (O-Egitto)
-del 25 maggio 2016 (Stato 1° luglio 2016)
+del 25 maggio 2016 (Stato 1° dicembre 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -76,10 +76,10 @@ La presente ordinanza di blocco entra in vigore il 1° luglio 2016 con effetto f
 O-Egitto
 
 196.123.21
-Allegato
+Allegato2
 (art. 1)
 
-Persone politicamente esposte all’estero e persone a loro vicine i
+Persone politicamente esposte all’estero e persone loro vicine i
 cui valori patrimoniali sono oggetto di blocco secondo l’articolo 1
 Hosni Mubarak, nato il 4 maggio 1950, ex presidente
 Suzanne Thabet, moglie di Hosni Mubarak
@@ -107,11 +107,14 @@ Hussein Kamal El Din Ibrahim Salem (numero di passaporto 99133)
 Mohamed Ibrahim Ibrahim Soliman, nato il 6 giugno 1946, ex ministro dell’habitat
 Mona Salah El Din El Monayeri, nata il 7 novembre 1954, moglie di Mohamed
 Ibrahim Ibrahim Soliman
-Yassin Ibrahim Lotfy Mansour, nato l’8 agosto 1961, imprenditore
-Sherin Mohamed Kamel Moustafa Kamel, nata l’11 settembre 1975, moglie di
-Yassin Ibrahim Lotfy Mansour
 Gamal Eddin Abdel Aziz Amin Rashid, nato il 16 ottobre 1936, ex segretario di
 Hosni Mubarak
+
+2
+
+Aggiornato dal n. I dell’O del DFAE del 14 ott. 2016, in vigore dal 1° dic. 2016
+(RU 2016 3817).
+
 3
 
 196.123.21
