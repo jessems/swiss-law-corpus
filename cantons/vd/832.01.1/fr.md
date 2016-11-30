@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "832.01.1"
 title: "RÈGLEMENT concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/96705/fr"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/96708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19046"
 format: "pdf"
 ---
 
-Adopté le 18.09.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2015 (en vigueur)
+Adopté le 18.09.1996, entrée en vigueur le 01.01.1997 - Etat au 01.12.2016 (en vigueur)
 
 RÈGLEMENT
 concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur
@@ -495,7 +495,7 @@ Chapitre III
 Octroi des subsides
 
 Art. 25
-Naissance du droit au subside et décision d'octroi (art. 15 et 21 loi)6
+Naissance du droit au subside et décision d'octroi (art. 15 et 21 loi)6, 9
 1
 Le droit au subside prend naissance le premier jour du mois suivant celui où la demande de subside est déposée, sous
 réserve de l'alinéa 1bis. Lorsque le requérant établit avoir été empêché sans sa faute de déposer plus tôt sa demande, il peut
@@ -513,7 +513,7 @@ Sauf décision de modification subséquente, la décision d'octroi couvre la pé
 Le requérant en provenance d'un autre canton au cours de l'année ne peut bénéficier d'un subside pour l'année considérée,
 à moins qu'il bénéficie de prestations complémentaires à l'AVS/AI ou du revenu d'insertion.
 Art. 25a
-Modification en cours d'année (art. 21a loi)6
+Modification en cours d'année (art. 21a loi)6, 9
 1
 Toute modification du droit au subside entraînant une augmentation du montant de ce dernier prend effet le premier jour
 du mois suivant celui où le requérant en a fait la demande, sous réserve de l'alinéa 1bis.
@@ -711,7 +711,7 @@ Le Département de la prévoyance sociale et des assurances Aest chargé de l'ex
 vigueur le 1er janvier 1997.
 
 en vigueur
-Etat au 01.01.2015
+Etat au 01.12.2016
 
 Tableau des modifications ( RLVLAMal )
 
