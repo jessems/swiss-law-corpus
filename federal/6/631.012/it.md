@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20161101-it-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20161201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° novembre 2016)
+del 4 aprile 2007 (Stato 1° dicembre 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -689,8 +689,7 @@ Impiego
 
 Animali vivi della specie suina
 
-per la ricerca o la
-medicina
+per la ricerca o la medicina
 
 0201.
 0201.
@@ -776,8 +775,7 @@ peso lordo
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
 dal n. I dell’O del DFF del 12 ago. 2016 (RU 2016 2947), dai n. I delle O delle DGD del
-24 ago. 2016 (RU 2016 2991), del 20 ott. 2016 (RU 2016 3569) e del 20 ott. 2016, in
-vigore dal 1° nov. 2016 (RU 2016 3571).
+20 ott. 2016 (RU 2016 3569), del 20 ott. 2016 (RU 2016 3571) e del 23 nov. 2016, in vigore dal 1° dic. 2016 (RU 2016 4155).
 
 11
 
@@ -852,12 +850,10 @@ imballaggi fino a 2 litri espressamente bevande a base di caffè
 concepiti per l’utilizzo in macchine da come cappuccino, latte
 caffè automatiche
 macchiato o caffelatte
-Siero di latte in polvere,
-per la fabbricazione
-demineralizzato
+Siero di latte in polvere, demineralizza- per la fabbricazione
+to
 di prodotti alimentari
-Siero di latte in polvere,
-come foraggio di comdemineralizzato
+Siero di latte in polvere, demineralizza- come foraggio di comto
 plemento per animali
 giovani
 Burro di capra
@@ -988,8 +984,7 @@ Osservazione:
 Per poter essere ammessa all’aliquota
 ridotta la frutta deve subire un procedimento di lavorazione. Il semplice
 imballaggio in recipienti più piccoli
-non costituisce una lavorazione
-ulteriore ai sensi dell’ordinanza
+non costituisce una lavorazione ulteriore ai sensi dell’ordinanza
 per la fabbricazione
 Altra frutta, anche cotta in acqua o
 di prodotti della voce
@@ -1185,19 +1180,16 @@ di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1295,13 +1287,13 @@ esente
 
 1.50
 
-7.––
+6.––
 
-7.––
+6.––
 
 8.––
 
-7.––
+6.––
 
 20.—
 20.—
@@ -1323,38 +1315,10 @@ Impiego
 
 1103.
 
-Semole e semolini di frumento
-(grano), altri
+Semole e semolini di frumento (grano), altri
 Semole e semolini di granoturco
 
 per usi tecnici
-
-40.—
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
-4.50
-
-40.—
-
-per usi tecnici
-
-40.—
 
 1103.
 1103.
@@ -1393,19 +1357,33 @@ per usi tecnici
 22 20
 23 90
 
-Semole e semolini di segala, di
-frumento segalato o di triticale
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+Semole e semolini di segala, di frumen- per l’alimentazione
+to segalato o di triticale
+umana, senza residui
+per il foraggiamento
 Semole e semolini di avena
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 Semole e semolini di riso
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 Semole e semolini di altri cereali
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
 Agglomerati in forma di pellets di
+per usi tecnici
 frumento
 Agglomerati in forma di pellets di
+per usi tecnici
 segala, di frumento segalato o di
 triticale
-Agglomerati in forma di altri cereali
-
-per l’alimentazione
+Agglomerati in forma di altri cereali per l’alimentazione
 umana, senza residui
 per il foraggiamento
 Cereali schiacciati o in fiocchi di
@@ -1427,8 +1405,7 @@ per il foraggiamento
 Altri cereali lavorati, di avena
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 Avena per farina, mondata, contenente ancora circa 10 per cento di grani
 non mondati
 Altri cereali lavorati di granoturco
@@ -1445,16 +1422,19 @@ Fr. / 100 kg
 peso lordo
 
 40.—
+4.50
+40.—
 10.—
 4.50
 10.—
-
+40.—
+40.—
 10.—
 10.—
 10.—
 10.—
 10.—
-10.––
+8.80
 
 —.60
 10.—
@@ -1467,24 +1447,41 @@ Voce di tariffa
 
 Designazione della merce
 
-Impiego
-
 1104.
 
 Cosiddetto tritello di granoturco,
-cioè chicchi di granoturco spezzati
-grossolanamente, degerminati e
-mondati
-Cereali di granoturco spezzati
-
 per la fabbricazione
+cioè chicchi di granoturco spezzati
 di corn flakes
+grossolanamente, degerminati e mondati
+Cereali di granoturco spezzati
+per usi tecnici
 
 —.20
 
+Altri cereali lavorati di spelta, monda- per usi tecnici
+ti o perlati
+Altri cereali lavorati di frumento
 per usi tecnici
+(grano), di segala, di frumento segalato o di triticale, mondati o perlati
+Altri cereali lavorati di miglio
+per la fabbricazione
+di derrate alimentari, con
+residui per il foraggiamento
+Altri cereali lavorati di miglio
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per la fabbricazione
+Altri cereali lavorati, di orzo
+di derrate alimentari,
+con residui per il foraggiamento
 
-1.—
+40.—
+
+Altri cereali lavorati, di orzo
+
+10.00
 
 1104.
 1104.
@@ -1528,36 +1525,9 @@ per usi tecnici
 10 12
 10 93
 
-Dazio di favore
-Fr. / 100 kg
-peso lordo
-
-Altri cereali lavorati di spelta, monda- per usi tecnici
-ti o perlati
-Altri cereali lavorati di frumento
-per usi tecnici
-(grano), di segala, di frumento segalato o di triticale, mondati o perlati
-Altri cereali lavorati di miglio
-per la fabbricazione
-di derrate alimentari, con
-residui per il foraggiamento
-Altri cereali lavorati di miglio
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la fabbricazione
-Altri cereali lavorati, di orzo
-di derrate alimentari,
-con residui per il
-foraggiamento
-
-40.—
-
-Altri cereali lavorati, di orzo
-
-10.00
-
 Altri cereali lavorati di altri cereali
+
+Impiego
 
 per l’alimentazione
 umana, senza residui
@@ -1593,6 +1563,12 @@ per l’alimentazione
 Malto, non torrefatto, franto
 umana, senza residui
 per il foraggiamento
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+1.—
 
 40.—
 —.35
@@ -1867,48 +1843,33 @@ pressati
 
 1.—
 
-Stearina solare, olio di strutto,
-oleostearina, oleomargarina e olio di
-sevo, non emulsionati, non mescolati
-né altrimenti preparati
-Grassi e oli e loro frazioni, di pesci o
+Stearina solare, olio di strutto, oleostea- per usi tecnici
+rina, oleomargarina e olio di sevo, non
+emulsionati, non mescolati né altrimenti preparati
+Grassi e oli e loro frazioni, di pesci o per usi tecnici
 di mammiferi marini, anche raffinati,
 ma non modificati chimicamente
-
-per usi tecnici
-
-1.—
-
-per usi tecnici
 
 1.—
 
 Altri grassi e oli animali e loro frazio- per usi tecnici
 ni, anche raffinati, ma non modificati
 chimicamente
-Olio di soia e sue frazioni,
-per usi tecnici
-anche raffinati, ma non modificati
-chimicamente
+Olio di soia e sue frazioni, anper usi tecnici
+che raffinati, ma non modificati chimicamente
 
 1.—
 
-Olio di soia e sue frazioni,
-anche raffinati, ma non modificati
-chimicamente
-
-per la fabbricazione
-industriale di prodotti
+Olio di soia e sue frazioni, anper la fabbricazione
+che raffinati, ma non modificati chimi- industriale di prodotti
+camente
 della voce di tariffa
 2103.9000
 
 1.—
 
-Olio di soia e sue frazioni,
-anche raffinati, ma non modificati
-chimicamente
-
-per raffinazione successiva e poi fabbricazione di
+Olio di soia e sue frazioni, anper raffinazione successiche raffinati, ma non modificati chimi- va e poi fabbricazione di
+camente
 grassi ed oli commestibili
 (La raffinazione successiva comprende una o più
 delle seguenti fasi della
@@ -1916,6 +1877,8 @@ raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
 
 15.—
+
+1.—
 
 1.—
 
@@ -1931,68 +1894,18 @@ Voce di tariffa
 
 Designazione della merce
 
-Impiego
-
 1508.
 
-Olio di arachide e sue frazioni,
-anche raffinati, ma non modificati
-chimicamente
-
-per usi tecnici
+Olio di arachide e sue frazioni, anper usi tecnici
+che raffinati, ma non modificati chimicamente
 
 1.—
 
-Olio di arachide e sue frazioni,
-anche raffinati, ma non modificati
-chimicamente
-
-per la fabbricazione
-industriale di prodotti
+Olio di arachide e sue frazioni, anper la fabbricazione
+che raffinati, ma non modificati chimi- industriale di prodotti
+camente
 della voce di tariffa
 2103.9000
-
-1.—
-
-Olio di arachide e sue frazioni,
-anche raffinati, ma non modificati
-chimicamente
-
-per raffinazione successiva e poi fabbricazione di
-grassi ed oli commestibili
-(La raffinazione successiva comprende una o più
-delle seguenti fasi della
-raffinazione: desacidificazione, decolorazione,
-deodorizzazione)
-per usi tecnici
-
-140.20
-
-per la fabbricazione
-industriale di prodotti
-della voce di tariffa
-2103.9000
-Altri oli e loro frazioni, ottenuti esclusi-per usi tecnici
-vamente dalle olive, anche raffinati,
-ma non modificati chimicamente e
-miscele di tali oli o frazioni con gli oli
-o le frazioni della voce 1509
-Altri oli e loro frazioni, ottenuti esclusi-per la fabbricazione
-vamente dalle olive, anche raffinati,
-industriale di prodotti
-ma non modificati chimicamente e
-della voce di tariffa
-miscele di tali oli o frazioni con gli oli 2103.9000
-o le frazioni della voce 1509
-Olio di palma, greggio
-per la fabbricazione
-di prodotti della voce
-di tariffa 2104.1000
-per la fabbricazione
-Olio di palma, greggio
-di paste da spalmare delle
-voci di tariffa 2106.9050,
-2106.9073 o 2106.9074
 
 1.—
 
@@ -2040,16 +1953,52 @@ voci di tariffa 2106.9050,
 10 90
 10 90
 
-Olio di oliva e sue frazioni,
-anche raffinati, ma non modificati
-chimicamente
-Olio di oliva e sue frazioni,
-anche affinati, ma non modificati
-chimicamente
+Impiego
 
 Dazio di favore
 Fr. / 100 kg
 peso lordo
+
+Olio di arachide e sue frazioni, anper raffinazione successiche raffinati, ma non modificati chimi- va e poi fabbricazione di
+camente
+grassi ed oli commestibili
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Olio di oliva e sue frazioni, anper usi tecnici
+che raffinati, ma non modificati chimicamente
+
+140.20
+
+Olio di oliva e sue frazioni, anper la fabbricazione
+che affinati, ma non modificati chimi- industriale di prodotti
+camente
+della voce di tariffa
+2103.9000
+Altri oli e loro frazioni, ottenuti esclusi-per usi tecnici
+vamente dalle olive, anche raffinati,
+ma non modificati chimicamente e
+miscele di tali oli o frazioni con gli oli
+o le frazioni della voce 1509
+Altri oli e loro frazioni, ottenuti esclusi-per la fabbricazione
+vamente dalle olive, anche raffinati,
+industriale di prodotti
+ma non modificati chimicamente e
+della voce di tariffa
+miscele di tali oli o frazioni con gli oli 2103.9000
+o le frazioni della voce 1509
+Olio di palma, greggio
+per la fabbricazione
+di prodotti della voce
+di tariffa 2104.1000
+per la fabbricazione
+Olio di palma, greggio
+di paste da spalmare delle
+voci di tariffa 2106.9050,
+2106.9073 o 2106.9074
+
+1.—
 
 1.—
 
@@ -2068,58 +2017,54 @@ Voce di tariffa
 
 Designazione della merce
 
-Impiego
-
 1511.
 
-Olio di palma e sue frazioni,
-anche raffinati, ma non modificati
-chimicamente
-
-per usi tecnici
+Olio di palma e sue frazioni, anper usi tecnici
+che raffinati, ma non modificati chimicamente
 
 1.—
 
-Olio di palma e sue frazioni,
-anche raffinati, ma non modificati
-chimicamente
-
-per la fabbricazione
-industriale di prodotti
+Olio di palma e sue frazioni, anper la fabbricazione
+che raffinati, ma non modificati chimi- industriale di prodotti
+camente
 della voce di tariffa
 2103.9000
 
 1.—
 
-1511.
-
-1511.
-
-1511.
-
-1511.
-
-1511.
-
-10 90
-90 18
-90 19
-90 98
-90 99
-10 90
-90 18
-90 19
-90 98
-90 99
-90 18
-
-90 18
-90 19
-90 18
-
-90 18
-
 Frazioni dell’olio di palma
+
+—.10
+
+1511.
+
+1511.
+
+1511.
+
+1511.
+
+1511.
+
+10 90
+90 18
+90 19
+90 98
+90 99
+10 90
+90 18
+90 19
+90 98
+90 99
+90 18
+
+90 18
+90 19
+90 18
+
+90 18
+
+Impiego
 
 per raffinazione successiva e poi fabbricazione di
 prodotti della voce di
@@ -2158,8 +2103,6 @@ basta.
 Dazio di favore
 Fr. / 100 kg
 peso lordo
-
-—.10
 
 10.––
 
@@ -2204,10 +2147,8 @@ Olio di palma, altro che greggio
 industriale di prodotti
 della voce di tariffa
 2104.1000
-Olio di palma e sue frazioni,
-per raffinazione successianche raffinati, ma non modificati
-va e poi fabbricazione di
-chimicamente.
+Olio di palma e sue frazioni, anper raffinazione successiche raffinati, ma non modificati chimi- va e poi fabbricazione di
+camente.
 grassi ed oli commestibili
 (La raffinazione successiva comprende una o più
 delle seguenti fasi della
@@ -2334,22 +2275,18 @@ delle seguenti fasi della
 raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
 Oli di cocco (olio di copra), di palmi- per usi tecnici
-sti o di babassù e loro frazioni, anche raffinati, ma non modificati
-chimicamente
+sti o di babassù e loro frazioni, anche raffinati, ma non modificati chimicamente
 
-Oli di cocco (olio di copra), di
-palmisti o di babassù e loro frazioni,
-anche raffinati, ma non modificati
-chimicamente
-
-per la fabbricazione
+Oli di cocco (olio di copra), di palmi- per la fabbricazione
 industriale di prodotti
-della voce di tariffa
+sti o di babassù e loro frazioni, anche raffinati, ma non modificati chimi- della voce di tariffa
 2103.9000
+camente
 
 Oli di cocco (olio di copra), di palmisti o di babassù e loro frazioni, anche
-raffinati, ma non modificati
-chimicamente
+raffinati, ma non modificati chimicamente
+
+Olio di palmisti, greggio
 
 per raffinazione successiva e poi fabbricazione di
 grassi ed oli commestibili
@@ -2361,8 +2298,6 @@ per la fabbricazione
 di paste da spalmare delle
 voci di tariffa 2106.9050
 o 2106.9074
-
-Olio di palmisti, greggio
 
 Dazio di favore
 Fr. / 100 kg
@@ -2393,10 +2328,17 @@ Designazione della merce
 1513.
 
 Frazioni dell’olio di palmisti o di
-babassù, anche raffinati, non
-modificate chimicamente, aventi un
-punto di fusione più elevato di quello
-dell’olio di palmisti o di babassù
+per raffinazione successibabassù, anche raffinati, non modifica- va e poi fabbricazione di
+te chimicamente, aventi un punto di
+grassi ed oli commestibili
+fusione più elevato di quello dell’olio (La raffinazione successidi palmisti o di babassù
+va comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Oli di colza, di ravizzone o di senape, per usi technici
+e loro frazioni, anche raffinati, ma non
+modificati chimicamente
 
 1514.
 
@@ -2447,16 +2389,6 @@ dell’olio di palmisti o di babassù
 90 99
 
 Impiego
-
-per raffinazione successiva e poi fabbricazione di
-grassi ed oli commestibili
-(La raffinazione successiva comprende una o più
-delle seguenti fasi della
-raffinazione: desacidificazione, decolorazione,
-deodorizzazione)
-Oli di colza, di ravizzone o di senape, per usi technici
-e loro frazioni, anche raffinati, ma non
-modificati chimicamente
 
 Oli di colza, di ravizzone o di senape, per la fabbricazione
 e loro frazioni, anche raffinati, ma non industriale di prodotti
@@ -2633,11 +2565,10 @@ materie prime e sostanze. Un semplice
 travaso – dopo la rifusione – in recipienti più piccoli o in determinate
 forme per la vendita al minuto, non
 basta.
-per usi tecnici
-Miscele liquide o preparazioni
-alimentari liquide di grassi o di oli
-animali o vegetali o di frazioni di
-differenti grassi o oli di questo capitolo
+Miscele liquide o preparazioni alimen- per usi tecnici
+tari liquide di grassi o di oli animali o
+vegetali o di frazioni di differenti grassi
+o oli di questo capitolo
 
 1516.
 
@@ -2692,35 +2623,29 @@ Miscele non alimentari di oli vegetali per usi tecnici
 
 1.—
 
-Miscele non alimentari di grassi
-animali
+Miscele non alimentari di grassi anima- per usi tecnici
+li
 Carne di manzo, cotta e congelata,
-in cubi di una lunghezza laterale di
-circa 2 cm
-Carne di manzo, cotta e congelata,
-in cubi di una lunghezza laterale di
-circa 2 cm o macinata
-Zucchero cristallizzato, allo stato
-solido, non lavorato, senza aggiunta
-di aromatizzanti o di coloranti
-
-per usi tecnici
-
-1.—
-
 per la fabbricazione
+in cubi di una lunghezza laterale di
 di minestra gulasch
-
-—.10
-
+circa 2 cm
 per la fabbricazione
+Carne di manzo, cotta e congelata,
 di prodotti della voce
+in cubi di una lunghezza laterale di
 di tariffa 2103.9000
+circa 2 cm o macinata
 per la fabbricazione
+Zucchero cristallizzato, allo stato
 di mannite, sorbite,
+solido, non lavorato, senza aggiunta
 dei loro esteri e di acido
+di aromatizzanti o di coloranti
 gluconico
 
+1.—
+—.10
 —.10
 esente
 
@@ -2744,8 +2669,7 @@ per la raffinazione
 
 esente
 
-Glucosio, allo stato solido,
-chimicamente puro o no
+Glucosio, allo stato solido, chimicamente puro o no
 
 per usi tecnici
 
@@ -2808,9 +2732,8 @@ Sciroppo di glucosio
 utilizzato come sostanza
 nutritiva per i batteri
 nell’ambito della fabbricazione di prodotti farmaceutici
-Cipolle argentate, in recipienti
-per l’ulteriore lavorazione
-eccedenti 50 kg
+Cipolle argentate, in recipienti ecceden-per l’ulteriore lavorazione
+ti 50 kg
 industriale
 Cetriolini, in recipienti eccedenti 50 kg per l’ulteriore lavorazione
 industriale
@@ -2885,38 +2808,17 @@ Voce di tariffa
 
 Designazione della merce
 
-Impiego
-
 2009.
 
-Succhi di frutta tropicali, senza
-aggiunta di zuccheri o di altri dolcificanti
-Salsa di soia
-
-per l’ulteriore lavorazione
+Succhi di frutta tropicali, senza aggiun- per l’ulteriore lavorazione
+ta di zuccheri o di altri dolcificanti
 industriale
+Salsa di soia
+per l’ulteriore lavorazione
 
 —.10
 
-per l’ulteriore lavorazione
-
-10.—
-
 Salse
-
-per la fabbricazione
-industriale di prodotti
-della voce di tariffa
-2103.9000
-per l’alimentazione
-di animali
-per l’alimentazione
-di animali
-per l’ulteriore lavorazione
-(preparazione
-di condimenti per minestrone ecc.)
-per la fabbricazione
-di gomme da masticare
 
 10.—
 
@@ -2940,6 +2842,7 @@ di gomme da masticare
 2915.
 3823.
 3823.
+3824.
 
 28
 
@@ -2967,6 +2870,7 @@ di gomme da masticare
 21 00
 11 90
 11 90
+90 98
 
 Concentrato di proteine di soia
 Concentrato di proteine di soia
@@ -2974,8 +2878,21 @@ Idrolizzati di proteine ed autolizzati
 di lievito
 Preparazioni alimentari
 
-Vini per la lavorazione industriale,
-bianchi o rossi
+Impiego
+
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+per l’alimentazione
+di animali
+per l’alimentazione
+di animali
+per l’ulteriore lavorazione
+(preparazione
+di condimenti per minestrone ecc.)
+per la fabbricazione
+di gomme da masticare
 
 per l’ulteriore lavorazione, diversi dalla
 fabbricazione di bevande
@@ -3001,27 +2918,31 @@ l’importazione il nome del prodotto
 specie equina, bovina,
 secondo il permesso della Stazione
 ovina, caprina e suina
-federale di ricerca Agroscope
-nonché i conigli e il
-Liebefeld-Posieux ALP.
+federale di ricerca Agroscope Lienonché i conigli e il
+befeld-Posieux ALP.
 pollame domestico)
 Sabbia di granato naturale
 per utilizzo industriale
 come abrasivo per taglio a
 getto d’acqua o sabbiatura
-Acido acetico
 per la fabbricazione
+Acido acetico
 di cheteni o dichetene
-per la fabbricazione di
 Acido stearico
+per la fabbricazione di
 materie ausiliarie tessili
 Acido stearico
 per spalmare la carta detta
 «autocopiante»
+Preparazioni a base di caolino (slurry) per l’ulteriore lavorazione
+Vini per la lavorazione industriale,
+bianchi o rossi
 
 Dazio di favore
 Fr. / 100 kg
 peso lordo
+
+10.—
 
 —.10
 —.10
@@ -3040,6 +2961,7 @@ esenti
 —.10
 1.—
 1.—
+—.03
 
 631.012
 
@@ -3049,19 +2971,15 @@ Voce di tariffa
 
 Designazione della merce
 
-3824.
-
-Preparazioni a base di caolino (slurry) per l’ulteriore lavorazione
-
-—.03
+3906.
 
 Copolimero aggiunto di acrilonitrile- per la fabbricazione
 metacrilato su elastomero di butadine/ di fogli d’imballaggio
 acrilonitrile
-per la fabbricazione
 Massa fibrosa costituita da fibrille
-di fibre-cemento
+per la fabbricazione
 di polietilene, sotto forma di lastre
+di fibre-cemento
 rettangolari inzuppate d’acqua
 per la fabbricazione di
 Altre lastre, altri fogli e pellicole di
@@ -3072,8 +2990,8 @@ supporto
 Altre lastre, altri fogli e pellicole di
 per la fabbricazione di
 di poli(etilenetereftalato) non alveola- pellicole fotografiche,
-ri, non rinforzati né stratificati, né
 anche con semplice
+ri, non rinforzati né stratificati, né
 parimenti associati a altre materie,
 spalmatura di uno strato
 senza supporto
@@ -3086,38 +3004,11 @@ di carte e cartoni, pannolini e simili
 
 —.10
 
-per la fabbricazione
-di carte e cartoni, pannolini e simili
-Paste chimiche di legno, trattate chimi- per la fabbricazione
-camente, termicamente e meccanica- di carte e cartoni, pannolini e simili
-mente (CTMP = Chemical Thermo-Mecanical Pulp)
-Carta e cartone Kraft
-per la fabbricazione
-di cartone di imballaggi o
-di display
-per la fabbricazione
-Cartone di cellulosa, in rotoli
-di ritagli d’imballaggi per
-di peso eccedente 150 g per m2
-sigarette, cosiddetti
-«hinge lid (HL)»
-Cartone Kraft, patinato su una faccia per la fabbricazione
-d’imballaggi
-per la tingitura e la
-Tessuti honan e altri tessuti simili
-stampatura
-dell’Asia orientale, interamente di
-seta selvatica, greggi, scruditi o imbianchiti
-Filati di lana pettinata
-per la fabbricazione di fili
-e corde di gomma ricoperti di materie tessili della
-voce di tariffa 5604.1000
-o di spago, corde e funi
-della voce di tariffa 5607
+Paste chimiche di legno, al solfato,
+diverse da quelle per dissoluzione
 
 —.10
 
-3906.
 3920.
 3920.
 
@@ -3131,7 +3022,6 @@ della voce di tariffa 5607
 4804.
 4810.
 
-90 98
 90 90
 10 00
 62 00
@@ -3156,10 +3046,36 @@ della voce di tariffa 5607
 
 20 92
 
-Paste chimiche di legno, al solfato,
-diverse da quelle per dissoluzione
-
 Impiego
+
+per la fabbricazione
+di carte e cartoni, pannolini e simili
+Paste chimiche di legno, trattate chimi- per la fabbricazione
+camente, termicamente e meccanica- di carte e cartoni, pannolini e simili
+mente (CTMP = Chemical Thermo-Mecanical Pulp)
+per la fabbricazione
+Carta e cartone Kraft
+di cartone di imballaggi o
+di display
+per la fabbricazione
+Cartone di cellulosa, in rotoli
+di ritagli d’imballaggi per
+di peso eccedente 150 g per m2
+sigarette, cosiddetti
+«hinge lid (HL)»
+Cartone Kraft, patinato su una faccia per la fabbricazione
+d’imballaggi
+Tessuti honan e altri tessuti simili
+per la tingitura e la
+dell’Asia orientale, interamente di
+stampatura
+seta selvatica, greggi, scruditi o imbianchiti
+Filati di lana pettinata
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
 
 Dazio di favore
 Fr. / 100 kg
@@ -3316,8 +3232,7 @@ per l’avvolgimento
 elastomero), di poliuretano, greggi,
 a spirale
 imbianchiti od appannati in bianco,
-non testurizzati, non ritorti, non
-condizionati per la vendita al minuto
+non testurizzati, non ritorti, non condizionati per la vendita al minuto
 
 —.50
 
@@ -3523,9 +3438,8 @@ per utilizzo negli ospedali
 polipropilene o polietilene, utilizzabili e nelle cliniche
 una sola volta
 Altri manufatti confezionati in stoffa per utilizzo negli ospedali
-non tessuta di polipropilene o
-e nelle cliniche
-polietilene, utilizzabili una sola volta
+non tessuta di polipropilene o polietile- e nelle cliniche
+ne, utilizzabili una sola volta
 Mascherine igieniche o mascherine
 per la previdenza in caso
 chirurgiche del tipo II o IIR (norma
@@ -3639,55 +3553,10 @@ Voce di tariffa
 
 Designazione della merce
 
-Impiego
-
 7114.
-
-11 90
 
 Oggetti di oreficeria e loro parti,
 di argento
-
-19 90
-
-Oggetti di oreficeria e loro parti,
-di altri metalli preziosi
-
-90 10
-
-Altri lavori di argento, anche dorato
-o platinato
-
-per la fusione e per
-il recupero dei metalli
-preziosi
-per la fusione e per
-il recupero dei metalli
-preziosi
-per la fusione e per
-il recupero dei metalli
-preziosi
-per la fusione e per
-il recupero dei metalli
-preziosi
-per la fabbricazione di
-punte di filo di ferro
-costruzione di parti
-elettriche di macchine ed
-apparecchi
-costruzione di parti
-elettriche di macchine ed
-apparecchi
-per la pressione, laminazione o trafilatura
-per la trafilatura e ulteriore lavorazione industriale
-per il montaggio nei
-carrelli a motore per
-l’agricoltura della voce di
-tariffa 8704
-per il montaggio in
-macchine, apparecchi e
-congegni meccanici del
-capitolo 84
 
 7114.
 7115.
@@ -3701,6 +3570,9 @@ capitolo 84
 
 8408.
 
+11 90
+19 90
+90 10
 90 20
 10 10
 19 90
@@ -3712,21 +3584,52 @@ capitolo 84
 
 20 90
 
+Impiego
+
+per la fusione e per
+il recupero dei metalli
+preziosi
+per la fusione e per
+Oggetti di oreficeria e loro parti,
+il recupero dei metalli
+di altri metalli preziosi
+preziosi
+Altri lavori di argento, anche dorato
+per la fusione e per
+o platinato
+il recupero dei metalli
+preziosi
+per la fusione e per
 Altri lavori di oro o di platino
+il recupero dei metalli
+preziosi
 Fili di ferro o di acciai non legati
-Lamiere di acciai al silicio dette
-«magnetici», di larghezza di 600 mm
-o più
-Lamiere di acciai al silicio dette
-«magnetici», di larghezza inferiore
+per la fabbricazione di
+punte di filo di ferro
+Lamiere di acciai al silicio dette «ma- costruzione di parti
+gnetici», di larghezza di 600 mm o più elettriche di macchine ed
+apparecchi
+Lamiere di acciai al silicio dette «ma- costruzione di parti
+gnetici», di larghezza inferiore
+elettriche di macchine ed
 a 600 mm
+apparecchi
 Leghe di alluminio greggio
+per la pressione, laminazione o trafilatura
 Fili di alluminio
+per la trafilatura e ulteriore lavorazione industriale
+per il montaggio nei
 Motori a pistone, con accensione
 per compressione (motori diesel)
+carrelli a motore per
+l’agricoltura della voce di
+tariffa 8704
 Motori diesel o semi-diesel dei tipi
-utilizzati per la propulsione di veicoli
+per il montaggio in
+utilizzati per la propulsione di veicoli macchine, apparecchi e
 del capitolo 87
+congegni meccanici del
+capitolo 84
 
 Dazio di favore
 Fr. / 100 kg
