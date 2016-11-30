@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/79630/de"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/79637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. März 2016)
+Vom 23. September 2002 (Stand 1. Dezember 2016)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 45 Absatz 1 und 2 des Gesetzes über das Staatspersonal vom
-27. September 19921)*
+gestützt § 45 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 19921)
 beschliesst:
 § 1
 Geltungsbereich
@@ -247,20 +246,17 @@ Beschluss
 08.03.2010
 08.03.2010
 29.05.2012
-29.05.2012
 
 Inkrafttreten
 01.04.2009
 01.09.2010
 01.09.2010
 01.07.2012
-01.07.2012
 
 Element
 § 10 Abs. 1
 § 1 Abs. 2
 §8
-Ingress
 Anhang 2
 
 03.09.2012
@@ -291,7 +287,19 @@ Anhang 2
 
 01.05.2015
 
+Anhang 1
+
+24.02.2015
+
+01.05.2015
+
 Anhang 2
+
+15.12.2015
+
+01.03.2016
+
+Anhang 1
 
 15.12.2015
 
@@ -299,49 +307,64 @@ Anhang 2
 
 Anhang 2
 
+13.09.2016
+
+01.12.2016
+
+Anhang 1
+
+13.09.2016
+
+01.12.2016
+
+Anhang 2
+
 Änderung
 geändert
 aufgehoben
 totalrevidiert
-geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 GS Fundstelle
 GS 2012, 32
-GS 2012, 32
 GS 2012, 55
 GS 2012, 55
 GS 2013, 5
 GS 2013, 5
 GS 2015, 7
+GS 2015, 7
 GS 2015, 59
+GS 2015, 59
+GS 2016, 29
+GS 2016, 29
 
 5
 
 126.511.31
 * Änderungstabelle - Nach Artikel
 Element
-Ingress
 § 1 Abs. 2
 §8
 § 10 Abs. 1
 Anhang 1
 
 Beschluss
-29.05.2012
 08.03.2010
 08.03.2010
 27.01.2009
 03.09.2012
 
 Inkrafttreten
-01.07.2012
 01.09.2010
 01.09.2010
 01.04.2009
@@ -352,6 +375,24 @@ Anhang 1
 25.02.2013
 
 01.08.2013
+
+Anhang 1
+
+24.02.2015
+
+01.05.2015
+
+Anhang 1
+
+15.12.2015
+
+01.03.2016
+
+Anhang 1
+
+13.09.2016
+
+01.12.2016
 
 Anhang 2
 
@@ -383,15 +424,24 @@ Anhang 2
 
 01.03.2016
 
+Anhang 2
+
+13.09.2016
+
+01.12.2016
+
 6
 
 Änderung
-geändert
 aufgehoben
 totalrevidiert
 geändert
 Inhalt geändert
-Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -399,14 +449,17 @@ Inhalt geändert
 Inhalt geändert
 
 GS Fundstelle
-GS 2012, 32
 GS 2012, 55
 GS 2013, 5
+GS 2015, 7
+GS 2015, 59
+GS 2016, 29
 GS 2012, 32
 GS 2012, 55
 GS 2013, 5
 GS 2015, 7
 GS 2015, 59
+GS 2016, 29
 
 126.511.31
 Anhang 11)
@@ -438,7 +491,7 @@ Kategorie 4: 140 Franken pro Sitzung:
 )
 )
 
-Anhang 1 Fassung vom 25. Februar 2013.
+Anhang 1 Fassung vom 13. September 2016.
 'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte' aufgehoben
 am 22. April 2008 JPV.
 3
@@ -565,18 +618,81 @@ Liegenschaftenausschuss PKS
 
 Departement des Innern
 Kategorie 2: 100 Franken pro Sitzung:
-Aufsichtskommission für den Straf- und Massnahmenvollzug des Kantons
-Aufsichtskommission des Therapiezentrums "Im Schache"
-...2)
-...3)
-Kontrollkommission für das staatliche Motorfahrzeugwesen
-Kantonale Verkehrskommission
-Schulkommission des Bildungszentrums für Gesundheitsberufe
-Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
-Jugendkommission
-Fachkommission Alter
-Fachkommission für Suchthilfe
+…2)
+…3)
 ...4)
+...5)
+…6)
+Kantonale Verkehrskommission
+…7)
+Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
+…8)
+Fachkommission Alter
+…9)
+...10)
+Fachkommission Straf- und Massnahmenvollzug11)
+Fachkommission Prävention12)
+
+1
+
+)
+)
+
+2
+
+3
+
+)
+
+4
+
+)
+)
+)
+
+5
+6
+
+7
+
+)
+
+8
+
+)
+)
+)
+11
+)
+12
+)
+9
+
+10
+
+Kategorie 3 aufgehoben am 12. Juli 2005.
+Aufsichtskommission für den Straf- und Massnahmenvollzug des Kantons aufgehoben am 11. Januar 2011.
+Aufsichtskommission des Therapiezentrums "Im Schache" aufgehoben am
+11. Januar 2011.
+Stiftungsräte der 4 Spitäler aufgehoben am 12. Juli 2005.
+Ethikkommission aufgehoben am 12. Juli 2005.
+Kontrollkommission für das staatliche Motorfahrzeugwesen aufgehoben am
+11. Januar 2011.
+Schulkommission des Bildungszentrums für Gesundheitsberufe aufgehoben am
+11. Januar 2011.
+Jugendkommission aufgehoben am 11. Januar 2011.
+Fachkommission für Suchthilfe aufgehoben am 11. Januar 2011.
+'Kantonale Einbürgerungskommission' aufgehoben am 12. Juli 2005.
+Eingefügt am 11. Januar 2011.
+Eingefügt am 11. Januar 2011.
+
+3
+
+126.511.31
+Fachkommission Familie und Jugend1)
+Fachkommission Integration2)
+Fachkommission Sozialleistungen3)
+Fachkommission Menschen mit Behinderungen4)
 Kategorie 3: 120 Franken pro Sitzung:
 Mietschlichtungsbehörden der Oberämter
 Schlichtungsstellen nach Gleichstellungsgesetz der Oberämter für Verhältnisse nach
@@ -584,51 +700,22 @@ Obligationenrecht
 Kategorie 4: 140 Franken pro Sitzung:5)
 Kindes- und Erwachsenenschutzbehörden
 
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-Kategorie 3 aufgehoben am 12. Juli 2005.
-Stiftungsräte der 4 Spitäler aufgehoben am 12. Juli 2005.
-Ethikkommission aufgehoben am 12. Juli 2005.
-'Kantonale Einbürgerungskommission' aufgehoben am 12. Juli 2005.
-Kategorie 4 angefügt am 3. September 2012.
-
-3
-
-126.511.31
 Volkswirtschaftsdepartement
 Kategorie 2: 100 Franken pro Sitzung:
 Kantonale Fischereikommission
 Kantonale Jagdkommission
 Schätzungskommissionen SGV
 Begleitkommission Mehrjahresprogramm Landwirtschaft
-Fachkommission Bürgerrecht1)
+Fachkommission Bürgerrecht6)
 Kategorie 3: 120 Franken pro Sitzung:
-...2)
+...7)
 Begleitkommission Mehrjahresprogramm Landwirtschaft
-Finanzausgleichskommission3)
+Finanzausgleichskommission8)
 Kategorie 4: 140 Franken pro Sitzung:
 Kommission für Investitionshilfen in der Landwirtschaft
 Kommission der Kantonalen Arbeitsmarktpolitik
 Kantonales Einigungsamt
 Wirtschaftsrat
-Kategorie 5: 160 Franken pro Sitzung:
-Verwaltungskommission SGV
-Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der Invalidenversicherungs-Stelle des Kantons Solothurn4)
-
-Staatskanzlei5)
-Kategorie 4: 140 Franken
-Anwaltskammer
-Juristische Prüfungskommission
 
 1
 
@@ -639,21 +726,39 @@ Juristische Prüfungskommission
 )
 5
 )
+6
+)
+7
+)
+8
+)
 2
 3
 
 4
 
+Eingefügt am 11. Januar 2011.
+Eingefügt am 11. Januar 2011.
+Eingefügt am 11. Januar 2011.
+Eingefügt am 11. Januar 2011.
+Kategorie 4 angefügt am 3. September 2012.
 Zeile 5 angefügt am 12. Juli 2005.
 Zeile 1 aufgehoben am 20. April 2010.
 Zeile 3 angefügt am 12. Juli 2005.
-Zeile 2 angefügt am 20. April 2010.
-Abschnitt Staatskanzlei eingefügt am 28. September 2010.
 
 126.511.31
-Gerichte1)
+Kategorie 5: 160 Franken pro Sitzung:
+Verwaltungskommission SGV
+Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der Invalidenversicherungs-Stelle des Kantons Solothurn1)
+
+Staatskanzlei2)
+Kategorie 4: 140 Franken
+Anwaltskammer
+Juristische Prüfungskommission
+
+Gerichte3)
 Kategorie 3: 120 Franken pro Sitzung
-...2)
+...4)
 Kategorie 4: 140 Franken pro Sitzung
 Amtsgerichte
 Jugendgericht
@@ -669,9 +774,14 @@ Schiedsgericht in der Kranken- und Unfallversicherung
 
 )
 )
-
+)
+4
+)
 2
+3
 
+Zeile 2 angefügt am 20. April 2010.
+Abschnitt Staatskanzlei eingefügt am 28. September 2010.
 Abschnitt Gerichte angefügt am 27. Januar 2009.
 Arbeitsgerichte aufgehoben am 9. November 2010.
 
@@ -851,49 +961,14 @@ und Besprechungen; pro Stunde2)
 …3)
 
 Finanzdepartement
-Pensionskasse
-Präsident oder Präsidentin der Verwaltungskommission: jährlich
-Präsident oder Präsidentin des Anlageausschusses: jährlich
-Vizepräsident oder Vizepräsidentin des Anlageausschusses: jährlich
-Mitglieder des Anlageausschusses; jährlich
-Präsident oder Präsidentin des Liegenschaftenausschusses: jährlich
-Vizepräsident oder Vizepräsidentin des Liegenschaftenausschusses:
-jährlich
-Mitglieder des Liegenschaftenausschusses; jährlich
-Präsident oder Präsidentin der Delegiertenversammlung: jährlich
-
+...4)
 Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
 Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
 Mitglieder: für die Vorbereitung der mündlichen Prüfung
 
-1
-
-)
-)
-)
-
-2
-3
-
-1'500
-11'500
-6'500
-5'500
-11'500
-6'500
-5'500
-500
-
 320
 75
 
-Eingefügt am 25. Februar 2013.
-Fassung vom 25. Februar 2013.
-Abschnitt Schulrat der Pädagogischen Fachhochschule aufgehoben am 25. Februar 2013.
-
-3
-
-126.511.31
 Departement des Innern
 Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
 Mitglieder: für das Aktenstudium, pro Sitzung
@@ -912,11 +987,35 @@ Mitglieder: für das Aktenstudium, pro Sitzung
 200
 
 Kantonale Ethikkommission
+
+1
+
+)
+)
+)
+
+2
+3
+
+4
+
+)
+
+Eingefügt am 25. Februar 2013.
+Fassung vom 25. Februar 2013.
+Abschnitt Schulrat der Pädagogischen Fachhochschule aufgehoben am 25. Februar 2013.
+Abschnitt Pensionskasse aufgehoben am 13. September 2016.
+
+3
+
+126.511.31
 Mitglieder: für das Aktenstudium; pro Sitzung
 
 130
 
-...1)
+1
+
+... )
 Kindes- und Erwachsenenschutzbehörde2)
 Mitglieder: für das Aktenstudium und Abklärungen; pro Sitzung,
 unabhängig von der Anzahl Fälle
@@ -941,8 +1040,11 @@ pro Halbtag
 
 Fachkommission Bürgerrecht4)
 Mitglieder: für Zirkularbeschlüsse pro Sendung
-
-100
+Verwaltungsrat der Ausgleichskasse des Kantons Solothurn
+und der Invalidenversicherungs-Stelle des Kantons Solothurn5)
+Präsident oder Präsidentin: für das Aktenstudium,
+pro Jahr (zahlbar an die Staatskasse)
+Mitglieder: für das Aktenstudium, pro Jahr
 
 1
 
@@ -955,30 +1057,30 @@ Mitglieder: für Zirkularbeschlüsse pro Sendung
 
 )
 )
+)
+
+4
+5
 
 4
 
-4
+100
+Franken
+
+5'000
+3‘000
 
 Abschnitt Einbürgerungskommission aufgehoben am 12. Juli 2005.
 Abschnitt Kindes- und Erwachsenenschutzbehörde angefügt am 3. September
 2012.
 Fassung vom 29. Mai 2012.
 Abschnitt Fachkommission Bürgerrecht angefügt am 12. Juli 2005.
+Abschnitt Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
+Invalidenversicherungs-Stelle des Kantons Solothurn angefügt am 20. April
+2010.
 
 126.511.31
-Verwaltungsrat der Ausgleichskasse des Kantons Solothurn
-und der Invalidenversicherungs-Stelle des Kantons Solothurn1)
-Präsident oder Präsidentin: für das Aktenstudium,
-pro Jahr (zahlbar an die Staatskasse)
-Mitglieder: für das Aktenstudium, pro Jahr
-
-Franken
-
-5'000
-3‘000
-
-Staatskanzlei2)
+Staatskanzlei1)
 Anwaltskammer
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen,
 jährlich
@@ -988,15 +1090,6 @@ Mitglieder und Ersatzmitglieder: für die Übernahme eines Normalreferates, vom 
 Referat
 Mitglieder und Ersatzmitglieder: für die Übernahme eines besonders
 aufwändigen Referates; vom Präsident oder von der Präsidentin zugesprochen; pro Referat
-
-1'500
-
-130
-
-350
-
-bis 700
-
 Juristische Prüfungskommission
 Mitglieder oder Ersatzmitglieder: für das Stellen einer schriftlichen
 Aufgabe; pro Aufgabe
@@ -1010,9 +1103,13 @@ Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerd
 
 )
 
-2
+1'500
 
-)
+130
+
+350
+
+bis 700
 
 250
 70
@@ -1020,9 +1117,6 @@ Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerd
 105
 180
 
-Abschnitt Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
-Invalidenversicherungs-Stelle des Kantons Solothurn angefügt am 20. April
-2010.
 Abschnitt Staatskanzlei eingefügt am 28. September 2010.
 
 5
@@ -1061,37 +1155,43 @@ unabhängig von deren Dauer und der Anzahl Fälle
 Steuergericht
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 jährlich
+Vizepräsident oder Vizepräsidentin: für Arbeiten ausserhalb der Sitzungen bei Übernahme des Vorsitzes bei Sitzungen, pauschal jährlich2)
 Mitglieder: für Arbeiten ausserhalb der Sitzungen pauschal jährlich
 Ersatzmitglieder: für Arbeiten ausserhalb der Sitzungen pauschal
 jährlich
-Vizepräsident oder Vizepräsidentin, Mitglieder, Ersatzrichter oder
-Ersatz-Richterin und Stellvertretungen des Sekretärs oder der Sekretärin: für das Aktenstudium; pro Sitzung, unabhängig von deren Dauer und der Anzahl Fälle
 
 1
 
 )
 )
 )
-
+4
+)
 2
 3
 
 6
 
 Abschnitt Arbeitsgerichte aufgehoben am 9. November 2010.
+Eingefügt am 13. September 2016.
 Fassung vom 15. Dezember 2015.
 Fassung vom 15. Dezember 2015.
 
 200
 
 25‘000
-3‘6002)
-5403)
 
-130
+1‘000
+3‘6003)
+5404)
 
 126.511.31
+Vizepräsident oder Vizepräsidentin, Mitglieder, Ersatzrichter oder
+Ersatz-Richterin und Stellvertretungen des Sekretärs oder der Sekretärin: für das Aktenstudium; pro Sitzung, unabhängig von deren Dauer und der Anzahl Fälle
+
+130
 Franken
+
 Präsident oder Präsidentin, Vizepräsident oder Vizepräsidentin, Mitglieder und Ersatzrichter oder Ersatzrichterin: bei Übernahme von
 Referaten wird die Entschädigung nach dem Arbeitsaufwand durch
 den Präsidenten oder die Präsidentin festgesetzt. Es kommt der gleiche Stundensatz zur Anwendung wie bei den Ersatzrichterinnen und
