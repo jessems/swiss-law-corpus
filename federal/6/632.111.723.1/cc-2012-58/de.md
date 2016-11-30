@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20161001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20161001-de-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20161201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Oktober 2016)
+vom 9. Januar 2012 (Stand am 1. Dezember 2016)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -146,17 +146,17 @@ MMP
 VMP
 BUT
 
-202.00
-332.10
-641.85
+165.20
+297.90
+552.50
 
-60
-60
-60
+25
+25
+25
 
-80.80
-132.85
-256.75
+123.90
+223.45
+414.40
 
 79.30
 255.55
@@ -165,8 +165,8 @@ BUT
  
 
 79.30
-132.85
-256.75
+223.45
+414.40
 
 2.2 Ausfuhren in andere Länder
 Kurzbezeichnung
@@ -189,13 +189,13 @@ Fr./100 kg
 Kürzungs- Preisunterschied
 faktor in % nach Kürzung
 
-204.55
-359.35
-702.85
+189.95
+306.00
+663.65
 
-60
-60
-60
+25
+25
+25
 
 Massgebender Preisunterschied Schweiz –
 andere Länder
@@ -204,15 +204,15 @@ andere Länder
 
 Fr./100 kg cWelt
 
-81.80
-143.75
-281.15
+142.45
+229.50
+497.75
 
-81.80
-143.75
-281.15
+142.45
+229.50
+497.75
 
-Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 3. Okt. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 3269).
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 28. Dez. 2016, in Kraft seit 1. Dez. 2016 (AS 2017 167).
 SR 632.10 Anhang
 Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse
 vom 22. Juli 1972 (SR 0.632.401.2).
@@ -250,11 +250,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-290.90
+642.80
 
 =
 
-228.90
+225.30
 
 3.2 Ausfuhren in andere Länder, unter Vorbehalt von Artikel 2 Absatz 2
 Ansatz in
@@ -283,11 +283,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-326.10
+487.00
 
 =
 
-235.80
+411.50
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -318,11 +318,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-310.60
+500.80
 
 =
 
-208.40
+372.90
 
 3
 
@@ -355,11 +355,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-340.20
+603.50
 
 =
 
-221.20
+290.40
 
 5. Abweichend von den Ziffern 3 und 4 gelten für die nachstehend genannten
 Milchgrundstoffe folgende Ansatz-Kürzungen, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozent aufweist:
@@ -386,10 +386,10 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-35 %
+26 %
 15 %
 
-47 %
+44 %
 15 %
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe. V des EFD
@@ -429,33 +429,33 @@ in EU-Mitgliedstaaten
 Für Ausfuhren
 in andere Länder
 
-21.00a
-21.00a
-21.00a
-21.00a
-21.00
-21.00a
-21.00a
-21.00a
-11.50c
+40.60a
+40.60a
+40.60a
+40.60a
+40.60
+40.60a
+40.60a
+40.60a
+21.60c
 
-20.60b
-20.60b
-20.60b
-20.60b
-20.60b
-20.60b
-20.60b
-20.60b
-11.50c
+39.90b
+39.90b
+39.90b
+39.90b
+39.90b
+39.90b
+39.90b
+39.90b
+21.60c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
 Schweiz – EU für Weichweizenmehl gemäss Prot. Nr. 2 vom
-22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 60 % gekürzt.
+22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2). Er ist um 25 % gekürzt.
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
-Schweiz – Weltmarkt für Weichweizenmehl. Er ist um 60 % gekürzt.
+Schweiz – Weltmarkt für Weichweizenmehl. Er ist um 25 % gekürzt.
 Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für Weizenkeime zur Teilentfettung für die menschliche Ernährung. Er ist um
-60 % gekürzt.
+25 % gekürzt.
 
 SR 632.10 Anhang
 
