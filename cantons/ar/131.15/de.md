@@ -1,88 +1,76 @@
 ---
 jurisdiction: "AR"
 number: "131.15"
-title: "Vorläufige Verordnung über die Stimmregister für Auslandschweizerinnen und Auslandschweizer"
+title: "Vorläufige Verordnung über das Stimmregister für Auslandschweizerinnen und -schweizer"
 lang: "de"
-version: "2009-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/131.15/versions/416/show_as_json"
+version: "2016-12-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/131.15/versions/1154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2606"
 format: "lexwork"
 ---
 
 131.15
 
-Vorläufige Verordnung<br>über die Stimmregister für Auslandschweizerinnen und Auslandschweizer
+Vorläufige Verordnung<br>über das Stimmregister für Auslandschweizerinnen und -schweizer
 
-vom 19.05.2009 (Stand 01.07.2009)
+vom 21.06.2016 (Stand 01.12.2016)
 
-Der Regierungsrat von Appenzell Ausserrhoden,
+Der Regierungsrat von Appenzell Ausserrhoden
 
-gestützt auf Art. 5b des Bundesgesetzes vom 19. Dezember 1975 über die politischen Rechte der Auslandschweizer[^1] sowie Art. 87 Abs. 4 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^2],
+gestützt auf Art. 20 des Bundesgesetzes vom 26. September 2014 über Schweizer Personen und Institutionen im Ausland[^1] sowie Art. 87 Abs. 4 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^2],
 
 verordnet:
 
 ###### Art. 1 Gegenstand und Zweck
 
-<sup>1</sup> Diese Verordnung regelt die Organisation und den Inhalt der Stimmregister für Auslandschweizerinnen und Auslandschweizer.
+<sup>1</sup> Diese Verordnung regelt die Organisation und den Inhalt des Stimmregisters für Auslandschweizerinnen und -schweizer.
 
-<sup>2</sup> Sie bezweckt, die Stimmregister für Auslandschweizerinnen und Auslandschweizer kantonsweit zu harmonisieren und deren elektronische Führung sicherzustellen.
+<sup>2</sup> Sie bezweckt, das Stimmregister für Auslandschweizerinnen und -schweizer kantonsweit zu harmonisieren und die elektronische Führung sicherzustellen.
 
 ###### Art. 2 Stimmregister
 
-<sup>1</sup> Jede Gemeinde führt elektronisch ein separates Stimmregister für Auslandschweizerinnen und Auslandschweizer.
+<sup>1</sup> Jede Gemeinde führt elektronisch ein separates Stimmregister für Auslandschweizerinnen und -schweizer.
 
 ###### Art. 3 Inhalt
 
-<sup>1</sup> In das Stimmregister einzutragen sind die in der Gemeinde stimmberechtigten Auslandschweizerinnen und Auslandschweizer.
-
-<sup>2</sup> Auslandschweizerinnen und Auslandschweizer haben ihre Stimmberechtigung alle vier Jahre bei der Stimmgemeinde zu erneuern. Die Stimmgemeinde stellt den stimmberechtigten Auslandschweizerinnen und Auslandschweizern zusammen mit dem Stimmmaterial einmal jährlich eine vorgedruckte Karte gemäss den Bestimmungen des Bundesrechts zu.[^3]
+<sup>1</sup> In das Stimmregister einzutragen sind die in der Gemeinde stimmberechtigten Auslandschweizerinnen und -schweizer.
 
 ###### Art. 4 Eintragung
 
-<sup>1</sup> Die Voraussetzungen für Eintragungen und Streichungen richten sich nach den Bestimmungen der Bundesgesetzgebung über die politischen Rechte der Auslandschweizer.
+<sup>1</sup> Die Voraussetzungen für Eintragungen und Streichungen richten sich nach den Bestimmungen der Bundesgesetzgebung über Schweizer Personen und Institutionen im Ausland.
 
 <sup>2</sup> Im Stimmregister sind für alle Stimmberechtigten einzutragen:
 
-- a) Name und Vorname;
-- b) Geburtsort und Geburtsdatum;
-- c) Wohnort und genaue Adresse;
-- d) Heimatgemeinden und Heimatkantone;
-- e) Amtssprache für die Abstimmungsunterlagen;
-- f) Datum des Beginns des Stimmrechts;
-- g) bei Streichungen das Datum und der Grund der Streichung.
+- a) der Name und die Vornamen;
+- b) das Geburtsdatum und der Geburtsort;
+- c) das Geschlecht;
+- d) die Wohnadresse;
+- e) sämtliche Heimatgemeinden und Heimatkantone;
+- f) Amtssprache für die Abstimmungsunterlagen;
+- g) Datum des Beginns des Stimmrechts;
+- h) bei Streichungen das Datum und den Grund der Streichung.
 
 ###### Art. 5 Öffentlichkeit
 
-<sup>1</sup> Das Stimmregister steht den Stimmberechtigten zur Einsicht offen.
+<sup>1</sup> Das Stimmregister steht den Stimmberechtigten zur Einsicht offen. Die Einsicht beschränkt sich auf die Angaben gemäss Art. 4 Abs. 2 lit. a und lit. d.
 
-###### Art. 6 Aufbewahrungsfristen
+###### Art. 6 Aufhebung geltenden Rechts
 
-<sup>1</sup> Anmeldungen zuhanden der Stimmgemeinde[^4] sind für die Dauer der Stimmberechtigung aufzubewahren.
+<sup>1</sup> Die Vorläufige Verordnung vom 19. Mai 2009 über die Stimmregister für Auslandschweizerinnen und Auslandschweizer wird aufgehoben.
 
-<sup>2</sup> Anmeldungen zuhanden der Heimatgemeinde[^5] sind dauernd aufzubewahren.
-
-###### Art. 7 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2009 in Kraft.
-
-Von der Bundeskanzlei am 28. Mai 2009 genehmigt (Abl. 2009, S. 1059)
-
-Lf. Nr. / Abl. 1112
+Lf. Nr. / Abl. 1312 / 2016, S. 884
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
-| 19.05.2009 | 01.07.2009 | Erlass | Erstfassung | 1112 |
+| 21.06.2016 | 01.12.2016 | Erlass | Erstfassung | 1312 / 2016, S. 884 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
-| Erlass | 19.05.2009 | 01.07.2009 | Erstfassung | 1112 |
+| Erlass | 21.06.2016 | 01.12.2016 | Erstfassung | 1312 / 2016, S. 884 |
 
-[^1]: SR 161.5
-[^2]: KV (bGS 111.1)
-[^3]: Art. 3 Abs. 1<sup>bis</sup> V über die politischen Rechte der Auslandschweizer (SR 161.51)
-[^4]: Art. 5 Abs. 1 und Art. 5a Abs. 1 BG über die politischen Rechte der Auslandschweizer (SR 161.5)
-[^5]: Art. 5 Abs. 1 und Art. 5a Abs. 1 BG über die politischen Rechte der Auslandschweizer (SR 161.5)
+[^1]: Auslandschweizergesetz (ASG; SR 195.1)
+[^2]: bGS 111.1)
