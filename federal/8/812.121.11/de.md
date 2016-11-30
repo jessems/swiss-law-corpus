@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20151201-de-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20161201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Verzeichnisse der Betäubungsmittel,
 psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
-vom 30. Mai 2011 (Stand am 1. Dezember 2015)
+vom 30. Mai 2011 (Stand am 1. Dezember 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 25. Mai 20111
@@ -147,8 +147,8 @@ nach Zielland und Gesamtausfuhrmenge.
 
 [AS 1999 429, 2000 626, 2004 2711, 2012 2835. AS 2013 1947 Art. 2]. Siehe heute: die
 Sortenverordnung vom 12. Juni 2013 (SR 916.151.6).
-Gemeinsamer Sortenkatatlog für landwirtschaftliche Pflanzenarten, 29. Gesamtausgabe,
-in der Fassung gemäss ABl. C 337 A vom 14.12.2010, S. 1.
+Gemeinsamer Sortenkatalog für landwirtschaftliche Pflanzenarten, 29. Gesamtausgabe, in
+der Fassung gemäss ABl. C 337 A vom 14.12.2010, S. 1.
 
 Betäubungsmittelverzeichnisverordnung
 
@@ -6004,15 +6004,15 @@ Substituenten weiter substituiert werden;
 
 11
 
-Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
-gemäss Ziff. I der V des EDI vom 20. Nov. 2012 (AS 2012 6803), vom 8. Nov. 2013
-(AS 2013 4515), vom 3. Nov. 2014 (AS 2014 4381) und vom 2. Nov. 2015, in Kraft seit
-1. Dez. 2015 (AS 2015 5093).
-SR 812.121.1
-
 12
 
 42
+
+Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
+gemäss Ziff. I der V des EDI vom 20. Nov. 2012 (AS 2012 6803), vom 8. Nov. 2013
+(AS 2013 4515), vom 3. Nov. 2014 (AS 2014 4381), vom 2. Nov. 2015 (AS 2015 5093)
+und vom 1. Nov. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 4197).
+SR 812.121.1
 
 Betäubungsmittelverzeichnisverordnung
 
@@ -6378,10 +6378,6 @@ private Gebrauch ist nicht von der Kontrolle ausgenommen.
 6-(2-Aminopropyl)benzofuran
 6-APB
 
-53
-
-p-FPP
-Parafluorphenylpiperazin
 47
 
 812.121.11
@@ -6390,7 +6386,12 @@ Heilmittel
 
 Nummer Bezeichnung
 
+53
+
+p-FPP
+Parafluorphenylpiperazin
 1-(4-Fluorphenyl)piperazin
+
 54
 
 m-FPP
@@ -6462,11 +6463,6 @@ AM-1248
 AM-2232
 1-(4-Cyanobutyl)-3-(1-naphthoyl)indol
 
-66
-
-AM-2233
-1-[(N-methylpiperidin-2-yl)methyl]-3-(2-iodbenzoyl)indol
-
 48
 
 Betäubungsmittelverzeichnisverordnung
@@ -6474,6 +6470,11 @@ Betäubungsmittelverzeichnisverordnung
 812.121.11
 
 Nummer Bezeichnung
+
+66
+
+AM-2233
+1-[(N-methylpiperidin-2-yl)methyl]-3-(2-iodbenzoyl)indol
 
 67
 
@@ -6549,16 +6550,16 @@ URB-754
 4-AcO-DIPT
 3-[2-[bis(1-Methylethyl)amino]ethyl]-1H-Indol-4-ol acetat
 
-81
-
-4-Acetoxy-N,N-dipropyltryptamin
-4-AcO-DPT
-
 49
 
 812.121.11
 
 Nummer Bezeichnung
+
+81
+
+4-Acetoxy-N,N-dipropyltryptamin
+4-AcO-DPT
 
 82
 
@@ -6631,11 +6632,6 @@ mFBT
 oFBT
 (8-Methyl-8-azabicyclo[3.2.1]octan-3-yl)-2-fluorbenzoat
 
-94
-
-m-Methoxyethylamphetamin
-N-Ethyl-1-(3-methoxyphenyl)propan-2-amin
-
 50
 
 Heilmittel
@@ -6645,6 +6641,11 @@ Betäubungsmittelverzeichnisverordnung
 812.121.11
 
 Nummer Bezeichnung
+
+94
+
+m-Methoxyethylamphetamin
+N-Ethyl-1-(3-methoxyphenyl)propan-2-amin
 
 95
 
@@ -6717,11 +6718,6 @@ PB22
 Chinolin-8-yl-[1-pentyl-1H-indol-3-yl]-carboxylat
 Chinolin-8-yl-[1-pentyl-1H-indol]-3-carboxylat
 
-107
-
-BB22
-Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol-3-yl]-carboxylat
-Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol]-3-carboxylat
 51
 
 812.121.11
@@ -6729,6 +6725,12 @@ Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol]-3-carboxylat
 Heilmittel
 
 Nummer Bezeichnung
+
+107
+
+BB22
+Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol-3-yl]-carboxylat
+Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol]-3-carboxylat
 
 108
 
@@ -6793,6 +6795,14 @@ AB-FUBINACA
 N-[1-(Aminocarbonyl)-2-methylpropyl]-1-[(4-fluorophenyl)methyl]-1Hindazolyl-3-carboxamid
 N-[1-(Aminocarbonyl)-2-methylpropyl]-1-[(4-fluorphenyl)methyl]-1Hindazol-3-carboxamid
 
+52
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
 119
 
 AB-PINACA
@@ -6802,14 +6812,6 @@ N-[1-(Aminocarbonyl)-2-methylpropyl]-1-pentyl-1H-indazolyl-3carboxamid
 
 AH-7921
 3,4-Dichlor-N-[(1-dimethylamino)cyclohexylmethyl]benzamid
-
-52
-
-Betäubungsmittelverzeichnisverordnung
-
-812.121.11
-
-Nummer Bezeichnung
 
 121
 
@@ -6865,11 +6867,10 @@ Methyl-2-(3,4-dichlorphenyl)-2-(piperidin-2-yl)acetat
 130
 
 Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a,
-b, d und f), deren Struktur abgeleitet wird von Phenethylamin, N-Alkylphenethylamin, a-Methylphenethylamin, N-Alkyl-a-methylphenethylamin,
-a-Ethylphenethylamin, oder N-Alkyl-a-ethylphenethylamin durch Substitution im Phenylring mit Alkyl-, Alkoxy-, Alkylendioxy- oder HalogenidSubstituenten in irgendeinem Ausmass, unabhängig davon, ob diese im
-Phenylring durch einen oder mehrere andere univalente Substituenten weiter
-substituiert werden.
-Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+b, d und f), deren Struktur abgeleitet wird von Phenethylamin, N-Alkyl-phenethylamin, a-Methylphenethylamin, N-Alkyl-a-methylphenethylamin, aEthylphenethylamin, oder N-Alkyl-a-ethylphenethylamin durch Substitution
+im Phenylring mit Alkyl-, Alkoxy-, Alkylendioxy- oder Halogenid-Substituenten in irgendeinem Ausmass, unabhängig davon, ob diese im Phenylring
+durch einen oder mehrere andere univalente Substituenten weiter substituiert
+werden.
 
 53
 
@@ -6879,6 +6880,7 @@ Heilmittel
 
 Nummer Bezeichnung
 
+Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
 131
 
 Jede Substanz, deren Struktur abgeleitet wird von Substanzen, die unter
@@ -6927,6 +6929,14 @@ ausgenommen.
 bk-2C-B
 2-Amino-1-(4-brom-2,5-dimethoxyphenyl)ethanon
 
+54
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
 138
 
 Diphenidin
@@ -6936,14 +6946,6 @@ Diphenidin
 
 Methoxphenidin
 1-[1-(2-Methoxyphenyl)-2-phenylethyl]piperidin
-
-54
-
-Betäubungsmittelverzeichnisverordnung
-
-812.121.11
-
-Nummer Bezeichnung
 
 140
 
@@ -7010,6 +7012,14 @@ Methallylescalin
 2,5-Dimethoxy-4-nitro-N-(2-methoxybenzyl)phenethylamin
 2-(2,5-Dimethoxyphenyl-4-nitro)-N-(2-methoxybenzyl)ethylamin
 
+55
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
+
 151
 
 25E-NBOMe
@@ -7021,13 +7031,6 @@ Methallylescalin
 25C-NBOH
 4-Chlor-2,5-dimethoxy-N-(2-hydroxybenzyl)phenethylamin
 2-(4-Chlor-2,5-dimethoxyphenyl)-N-(2-hydroxybenzyl)ethylamin
-55
-
-812.121.11
-
-Heilmittel
-
-Nummer Bezeichnung
 
 153
 
@@ -7095,6 +7098,14 @@ alpha-Pyrrolidinopentiothiophenon
 1-Propionyl-lysergsäurediethylamid
 9,10-Didehydro-N,N-diethyl-6-methyl-1-propionylergolin-8-carboxamid
 
+56
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
 165
 
 ETH-LAD
@@ -7106,14 +7117,6 @@ N-Ethyl-nor-lysergsäurediethylamid
 PRO-LAD
 N-Propyl-nor-lysergsäurediethylamid
 9,10-Didehydro-N,N-diethyl-6-propylergolin-8-carboxamid
-
-56
-
-Betäubungsmittelverzeichnisverordnung
-
-812.121.11
-
-Nummer Bezeichnung
 
 167
 
@@ -7166,6 +7169,14 @@ Von der Kontrolle ausgenommen ist die industrielle Verwendung in
 Forschung und Entwicklung. Der private Gebrauch ist nicht von der
 Kontrolle ausgenommen.
 
+57
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
+
 176
 
 Flubromazolam
@@ -7181,11 +7192,6 @@ Fladrafinil
 Von der Kontrolle ausgenommen ist die industrielle Verwendung in
 Forschung und Entwicklung. Der private Gebrauch ist nicht von der
 Kontrolle ausgenommen.
-57
-
-812.121.11
-
-Nummer Bezeichnung
 
 178
 
@@ -7209,15 +7215,239 @@ N-Phenyl-N-(1-(2-Phenylethyl)-4-piperidinyl)-butyramid
 3-FPM
 2-(3-Fluorphenyl)-3-methylmorpholin
 
-v
+182
+
+5F-MDMB-PINACA
+Methyl-2-[1-(5-fluorpentyl)-1H-indazol-3-carboxamid]-3,3dimethylbutanoat
+
+183
+
+5F-MN-18
+1-(5-Fluorpentyl)-N-1-naphthalenyl-1H-indazol-3-carboxamid
+
+184
+
+ADB-FUBINACA
+N-[1-(Aminocarbonyl)-2,2-dimethylpropyl]-1-[(4-fluorphenyl)methyl]-1Hindazol-3-carboxamid
+
+185
+
+MAM-2201 (N-Chlorpentyl-Analog)
+(1-(5-Chlorpentyl)-1H-indol-3-yl)(4-methylnaphthalen-1-yl)methanon
+JWH-122 (N-Chlorpentyl-Analog)
+
+186
+
+NM-2201
+(1-(5-Fluorpentyl)-1H-indol-3-yl)(naphthalen-1-yl)methanon
+CBL-2201
+
+187
+
+5F-CUMYL-PINACA
+N-Cumyl-1-(5-fluorpentyl)-1H-indazol-3-carboxamid
+CUMYL-5F-PINACA
 
 58
-
-Heilmittel
 
 Betäubungsmittelverzeichnisverordnung
 
 812.121.11
+
+Nummer Bezeichnung
+
+188
+
+MMB-CHMICA
+Methyl-2-[1-(cyclohexylmethyl)-1H-indol-3-carboxamid]-3-methylbutanoat
+
+189
+
+5F-AB-PINACA
+N-[1-(Aminocarbonyl)-2-methylpropyl]-1-(5-fluorpentyl)-1H-indazole-3carboxamid
+
+190
+
+FUB-AKB48
+N-(adamantan-1-yl)-1-[(4-fluorphenyl)methyl]-1H-indazol-3-carboxamid
+FUB-APINACA
+
+191
+
+FUB-AMB
+Methyl-2-(1-[(4-fluorphenyl)methyl]-1H-indazol-3-carbonylamino)-3methylbutanoat
+AMB-FUBINACA
+MMB-FUBINACA
+
+192
+
+MO-CHMINACA
+1-Methoxy-3,3-dimethyl-1-oxobutan-2-yl 1-(cyclohexylmethyl)-1H-indazol3-carboxylat
+MDMB-CHMINAC
+MO-AMB
+
+193
+
+MDMB-PCZCA
+Methyl-9-pentyl-9H-carbazol-3-ylcarbonylamino)-3,3-dimethylbutanoat
+
+194
+
+MDMB-CHMCZCA
+Methyl-2-(9-(cyclohexylmethyl)-9H-carbazol-3-ylcarbonylamino)-3,3dimethylbutanoat
+
+195
+
+Ethylnaphthidat
+Ethyl-2-(naphthalen-2-yl)-2-(piperidin-2-yl)acetat
+HDEP-28
+
+196
+
+4-Fluormethylphenidat
+Methyl-2-(4-fluorphenyl)-2-(piperidin-2-yl)acetat
+4F-MPH
+
+197
+
+Propylphenidat
+Propyl-2-phenyl-2-(piperidin-2-yl)acetat
+PPH
+
+198
+
+Isopropylphenidat
+Propan-2-yl-2-phenyl-2-(piperidin-2-yl)acetat
+IPH
+
+199
+
+4-Methylmethylphenidat
+Methyl-2-(4-methylphenyl)-2-(piperidin-2-yl)acetate
+4-MeTMP
+4-MMPH
+59
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
+
+200
+
+3-MeO-PCMO
+4-[1-(3-Methoxyphenyl)cyclohexyl]morpholin
+
+201
+
+Clonazolam
+6-(2-Chlorphenyl)-1-methyl-8-nitro-4H-s-triazol- (4,3-a)-(1,4)benzodiazepin
+Von der Kontrolle ausgenommen ist die industrielle und die
+wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der
+Kontrolle ausgenommen.
+
+202
+
+Ocfentanil
+N-(2-Fluorphenyl)-2-methoxy-N-[1-(2-phenylethyl)piperidin-4-yl]acetamid
+
+203
+
+Nifoxipam
+5-(2-Fluorphenyl)-3-hydroxy-7-nitro-1,3-dihydro-2H-1,4-benzodiazepin2-on
+Von der Kontrolle ausgenommen ist die industrielle und die
+wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der
+Kontrolle ausgenommen.
+
+204
+
+U-47700
+trans-3,4-Dichlor-N-(2-(dimethylamino)cyclohexyl)-N-methylbenzamid
+
+205
+
+Ephenidin
+N-Ethyl-1,2-diphenylethylamin
+
+206
+
+Mephenmetrazin
+3-Methyl-2-(4-methylphenyl)morpholin
+4-MPM
+4-Methylphenmetrazin
+
+207
+
+Mexedron
+3-Methoxy-2-(methylamino)-1-(4-methylphenyl)propan-1-on
+
+208
+
+Deschlor-N-ethylnorketamin
+2-Ethylamino-2-phenylcyclohexanon
+O-PCE
+
+209
+
+Methamnetamin
+N-Methyl-1-(2-naphthyl)propan-2-amin
+MNA
+
+210
+
+Deschlorketamin
+2-Phenyl-(2-Methylamino)-cyclohexanon
+DXE
+
+211
+
+Phenetrazin
+3‐Ethyl‐2‐phenylmorpholin
+
+60
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
+212
+
+MT-45
+1-Cyclohexyl-4-(1,2-diphenylethyl)piperazin
+IC-6
+
+213
+
+1P-ETH-LAD
+N-Ethyl-nor-1-propionyllysergsäurediethylamid
+1P-ETH-LSD
+
+214
+
+5-MeO-DiBF
+[2-(5-Methoxy-1-benzofuran-3-yl)ethyl]bis(propan-2-yl)amin
+
+215
+
+N-Benzylmephedron
+1-(4-Methylphenyl)-2-(benzylmethylamino)propan-1-on
+
+216
+
+4,4'-DMAR
+para-Methyl-4-methylaminorex
+
+v
+
+61
+
+812.121.11
+
+Heilmittel
+
 Anhang 713
 (Art. 2 Abs. 3)
 
@@ -7243,14 +7473,14 @@ Sassafrasöl
 
 13
 
+62
+
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 5. Sept. 2014, in Kraft seit
 1. Okt. 2014 (AS 2014 3011).
 
-59
-
 812.121.11
 
-Heilmittel
+Betäubungsmittelverzeichnisverordnung
 
 Anhang 8
 (Art. 2 Abs. 4)
@@ -7259,7 +7489,6 @@ Verzeichnis g: Hilfschemikalien
 Acetanhydrid ab 20 kg
 Kaliumpermanganat ab 5 kg
 Die Zielländer14 sind alle Länder
-
 Salzsäure ab 100 kg
 Schwefelsäure ab 100 kg
 Die Zielländer sind:
@@ -7298,8 +7527,6 @@ Indien
 
 14
 
-60
-
 Jordanien
 Kanada
 Kasachstan
@@ -7332,3 +7559,11 @@ Vereinigte Arabische Emirate
 Länder, die vom Internationalen Kontrollorgan (International Narcotics Control Board)
 der Organisation der Vereinten Nationen für Betäubungsmittel oder von der Europäischen
 Union als solche bezeichnet werden.
+
+63
+
+812.121.11
+
+64
+
+Heilmittel
