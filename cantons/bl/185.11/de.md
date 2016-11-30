@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/11201/de"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/11202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 185.11
 
 Finanzausgleichsverordnung (FAV)
-Vom 15. März 2016 (Stand 1. Januar 2016)
+Vom 15. März 2016 (Stand 1. Dezember 2016)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft 1) sowie auf die §§ 2a Absatz 3, 3 Absatz 1, 5 Absatz 2, 14 Absatz 2 und 21 Absatz 4 des Finanzausgleichsgesetzes (FAG) vom 25. Juni 20092),
 beschliesst:
@@ -47,9 +47,9 @@ b.
 den Pro-Kopf-Beitrag der Einwohnergemeinden für den Ausgleichsfonds,
 c.
 die Beiträge zur Lastenabgeltung,
-1) SGS 100, GS 29.276
-2) SGS 185, GS 36.1176
-3) SGS 185, GS 36.1176
+1) GS 29.276, SGS 100
+2) GS 36.1176, SGS 185
+3) GS 36.1176, SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -100,9 +100,9 @@ im Kalenderjahr berücksichtigt, das dem Finanzausgleichsjahr folgt.
 Die Einwohnerzahl richtet sich nach der mittleren Wohnbevölkerung gemäss
 der kantonalen Bevölkerungsstatistik im Rechnungsjahr.
 
-1) SGS 833, GS 25.130
-2) SGS 833, GS 25.130
-3) SGS 180.10, GS 37.0836
+1) GS 25.130, SGS 833
+2) GS 25.130, SGS 833
+3) GS 37.0836, SGS 180.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -162,7 +162,7 @@ Berichterstattung
 1
 Das Amt erstattet den Einwohnergemeinden und der Öffentlichkeit regelmässig Bericht über ausgerichtete Härtebeiträge.
 
-1) SGS 180.10, GS 37.0836
+1) GS 37.0836, SGS 180.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -217,9 +217,9 @@ Sozialindex.
 Der Sozialindex ist die Summe folgender mit Hilfe der Hauptkomponentenanalyse gewichteter Anteile:
 a.
 Anteil arbeitsloser Personen an der Einwohnerzahl der 15- bis 64-Jährigen;
-1) SGS 185, GS 36.1176
-2) SGS 185, GS 36.1176
-3) SGS 185, GS 36.1176
+1) GS 36.1176, SGS 185
+2) GS 36.1176, SGS 185
+3) GS 36.1176, SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -254,17 +254,16 @@ Die betroffenen Einwohnergemeinden erhalten pro Hektar Nicht-Siedlungsfläche ü
 
 5 Weitere Bestimmungen
 § 15
-Projektfonds
+Auflösung des Projektfonds *
 1
-Es besteht ein Fonds zur Unterstützung professioneller Analysen und Begleitungen in Gemeindefusions- und Gemeindezusammenarbeitsprojekten (kurz:
-Projektfonds).
+Der bisherige Projektfonds wird per 31. Dezember 2016 aufgelöst und dessen
+Mittel werden an den Verband Basellandschaftlicher Gemeinden übertragen. *
 2
-Der Regierungsrat kann Einwohnergemeinden einen Beitrag aus dem
-Projektfonds gewähren, wenn die Analyse oder die Begleitung in Gemeindefusions- und Gemeindezusammenarbeitsprojekten einen generellen Erkenntniszuwachs für die basellandschaftlichen Einwohnergemeinden verspricht.
+…*
 3
-Am Ende des Projekts ist der Direktion ein professioneller, den Erkenntniszuwachs darlegender Bericht einzureichen.
+…*
 4
-Die Direktion stellt den Bericht allen Interessierten unentgeltlich zur Verfügung.
+…*
 § 16
 Differenzbeträge
 1
@@ -278,7 +277,22 @@ Anwil
 3.
 Augst
 18 799
-1) SGS 185, GS 36.1176
+4.
+Bennwil
+69 506
+5.
+Birsfelden
+449 258
+6.
+Böckten
+35 373
+7.
+Bretzwil
+211 141
+8.
+Brislach
+279 856
+1) GS 36.1176, SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -287,11 +301,6 @@ GS 2016.007
 185.11
 
 6
-4.
-5.
-6.
-7.
-8.
 9.
 10.
 11.
@@ -325,12 +334,12 @@ GS 2016.007
 39.
 40.
 41.
+42.
+43.
+44.
+45.
+46.
 
-Bennwil
-Birsfelden
-Böckten
-Bretzwil
-Brislach
 Bubendorf
 Buckten
 Burg i.L.
@@ -364,14 +373,14 @@ Ormalingen
 Pratteln
 Reigoldswil
 Rickenbach
+Roggenburg
+Röschenz
+Rothenfluh
+Rümlingen
+Rünenberg
 
 * Änderungstabellen am Schluss des Erlasses
 
-69 506
-449 258
-35 373
-211 141
-279 856
 206 734
 201 040
 27 780
@@ -405,16 +414,16 @@ Rickenbach
 902 112
 235 374
 104 120
+44 953
+49 590
+91 484
+102 708
+16 111
 GS 2016.007
 
 185.11
 
 7
-42.
-43.
-44.
-45.
-46.
 47.
 48.
 49.
@@ -428,11 +437,6 @@ GS 2016.007
 57.
 58.
 
-Roggenburg
-Röschenz
-Rothenfluh
-Rümlingen
-Rünenberg
 Tecknau
 Tenniken
 Titterten
@@ -448,11 +452,6 @@ Zwingen
 
 * Änderungstabellen am Schluss des Erlasses
 
-44 953
-49 590
-91 484
-102 708
-16 111
 173 133
 7 940
 77 557
@@ -492,6 +491,56 @@ Erlass
 Erstfassung
 
 GS 2016.007
+
+13.12.2016
+
+01.12.2016
+
+§ 15
+
+Titel geändert
+
+GS 2016.077
+
+13.12.2016
+
+01.12.2016
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2016.077
+
+13.12.2016
+
+01.12.2016
+
+§ 15 Abs. 2
+
+aufgehoben
+
+GS 2016.077
+
+13.12.2016
+
+01.12.2016
+
+§ 15 Abs. 3
+
+aufgehoben
+
+GS 2016.077
+
+13.12.2016
+
+01.12.2016
+
+§ 15 Abs. 4
+
+aufgehoben
+
+GS 2016.077
 
 24.10.2017
 
@@ -561,6 +610,56 @@ GS 2017.054
 eingefügt
 
 GS 2017.054
+
+§ 15
+
+13.12.2016
+
+01.12.2016
+
+Titel geändert
+
+GS 2016.077
+
+§ 15 Abs. 1
+
+13.12.2016
+
+01.12.2016
+
+geändert
+
+GS 2016.077
+
+§ 15 Abs. 2
+
+13.12.2016
+
+01.12.2016
+
+aufgehoben
+
+GS 2016.077
+
+§ 15 Abs. 3
+
+13.12.2016
+
+01.12.2016
+
+aufgehoben
+
+GS 2016.077
+
+§ 15 Abs. 4
+
+13.12.2016
+
+01.12.2016
+
+aufgehoben
+
+GS 2016.077
 
 * Änderungstabellen am Schluss des Erlasses
 
