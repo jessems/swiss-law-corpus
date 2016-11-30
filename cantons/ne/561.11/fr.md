@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.11"
 title: "Arrêté fixant le tarif des émoluments de la police neuchâteloise"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/64489/fr"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/64490/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12362"
 format: "pdf"
 ---
@@ -19,12 +19,11 @@ fixant le tarif des émoluments de la police neuchâteloise
 
 Etat au
 er
-1 janvier 2014
+1 décembre 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi sur la police neuchâteloise, du 20 février 20071);
-vu le règlement d’exécution de la loi sur la police neuchâteloise, du 13 mai
-20092);
+vu la loi sur la police neuchâteloise (LPol), du 4 novembre 20141);
+vu le règlement d’exécution de la loi sur la police (RELPol), du 22 juin 20152);
 vu la loi concernant les émoluments, du 10 novembre 19203);
 vu la loi sur la prévention de la violence à l'occasion de manifestations
 sportives (LViSpo), du 29 janvier 20134);
@@ -78,9 +77,11 @@ o
 
 FO 2013 N 51
 1)
-RSN 561.1
+RSN 561.1; teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er
+décembre 2016
 2)
-RSN 561.10
+RSN 561.10; teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er
+décembre 2016
 3)
 RSN 152.150
 4)
@@ -126,17 +127,13 @@ Prestations matérielles
 Prestations
 matérielles
 
-Art. 6 Les émoluments relatifs aux prestations matérielles effectuées par la
+Art. 65) Les émoluments relatifs aux prestations matérielles effectuées par la
 police neuchâteloise sont fixés comme suit (par prestation):
 a) plan pour assurances, experts, etc. (exemplaire demandé
-ultérieurement) .........................................................................
+ultérieurement) ........................................................................
 b) établissement d'une liste par le biais du logiciel du service
-cantonal des automobiles et de la navigation ...........................
-c) plan à l'échelle (SF) ..................................................................
-
-Formation
-
-2
+cantonal des automobiles et de la navigation ..........................
+c) plan à l'échelle (SF) .................................................................
 
 250 francs
 250 francs
@@ -158,7 +155,7 @@ g) fourniture de sable absorbant, par sac......................................
 
 50 francs
 
-h) bande de marquage, par rouleau..............................................
+h) bande de marquage, par rouleau .............................................
 
 50 francs
 
@@ -178,14 +175,41 @@ l) prises d'empreintes digitales à des fins privées ........................
 
 100 francs
 
+m) utilisation d’un éthylotest avec résultat positif ...........................
+
+100 francs
+
+n) utilisation d’un test de dépistage de drogue et de
+médicaments avec résultat positif ............................................
+
+100 francs
+
+o) utilisation d’un éthylomètre suite à un résultat positif à
+l’éthylotest (y compris éthylotest préalable) ..............................
+
+200 francs
+
+p) accompagnement à la prise de sang en cas de contestation
+du résultat de l’éthylomètre ou de refus de se soumettre à
+5)
+
+2
+
+Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er décembre 2016
+
+561.11
+l’éthylomètre (forfait) ................................................................
+Formation
+
+100 francs
+
 Art. 7 Les formations dispensées par le centre de formation de la police
 neuchâteloise sont soumises à un émolument relatif à la mise à disposition du
 personnel instructeur, calculé sur la base du coût du policier.
 
-561.11
 CHAPITRE 4
 Prestations dans le domaine de la circulation routière
-Circulation routière Art. 8
+Circulation routière Art. 86)
 
 1
 
@@ -211,7 +235,7 @@ personnel du garage.............................................................
 Par jour et par homme, mais au minimum 50 francs:
 
 a) activités de recherche consécutives à une fuite ou une
-violation des devoirs après accident .........................................
+violation des devoirs après accident ........................................
 b) contrôles techniques après un accident ....................................
 
 200 francs
@@ -223,17 +247,15 @@ Par prestation:
 
 a) constat d'accident de la circulation (par véhicule ou piéton en
 cause) ......................................................................................
-b) utilisation d'un éthylomètre ou d'un test de dépistage de la
-drogue et des médicaments avec résultat positif ......................
-c) ivresse au volant sans accident ................................................
+b) abrogée ...................................................................................
+c) ivresse au volant sans accident ...............................................
 d) arrangement lors d'un accident ................................................
 e) utilisation d'une balance pour poids lourds, en cas de
 surcharge (sauf si l'infraction est sanctionnée par une
-amende d'ordre, art. 7 LAO5)) ..................................................
-f) dossier photographique, par photographie légendée ................
+amende d'ordre, art. 7 LAO7)) ..................................................
+f) dossier photographique, par photographie légendée ...............
 g) établissement de documents suite à une infraction radar .........
 
-100 francs
 100 francs
 100
 100 francs
@@ -257,39 +279,43 @@ Moto
 
 Art. 10 1L'utilisation des motos est soumise à une taxe de base de 20 francs
 (par prestation).
-2
 
-En sus de la taxe de l'alinéa 1, l'utilisation du véhicule est facturée au tarif de
-1.70 francs par kilomètre.
+6)
+7)
 
-5)
-
+Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er décembre 2016
 RS 741.03
 
 3
 
 561.11
+2
+
+En sus de la taxe de l'alinéa 1, l'utilisation du véhicule est facturée au tarif de
+1.70 francs par kilomètre.
+
 CHAPITRE 6
 Police administrative
 Armes
 
-Art. 11 Les décisions prises par la police neuchâteloise dans le domaine des
-armes sont soumises aux émoluments suivants:
+Art. 118) Les décisions prises par la police neuchâteloise dans le domaine
+des armes sont soumises aux émoluments suivants:
 a) décision de séquestre provisoire ..............................................
-b) décision de séquestre définitif et frais de mise en vente/de
-destruction ................................................................................
-c) décision de levée de séquestre provisoire ................................
-d) décision de séquestre définitif après séquestre provisoire ........
+100 à 300 francs
+b) décision de séquestre définitif et frais de mise en
+vente/de destruction .................................................................
+200 à 300 francs
+c) décision de restitution ...............................................................
+100 à 200 francs
+d) décision de séquestre définitif après séquestre
+provisoire .................................................................................. 100 francs
+e) décision de refus de permis ......................................................
+100 à 200 francs
 
 Explosifs
 
 Manifestations
 sportives
-
-100 francs
-200 francs
-100 francs
-100 francs
 
 Art. 12 Les décisions prises par la police neuchâteloise en matière
 d’utilisation d’explosifs, sont soumises aux émoluments suivants:
@@ -307,7 +333,7 @@ c) diverses attestations .......................................................
 
 Art. 13 Les décisions prises par la police neuchâteloise en application du
 concordat instituant des mesures contre la violence lors de manifestations
-sportives (CVMS), du 15 novembre 20076), et de ses dispositions d'application
+sportives (CVMS), du 15 novembre 20079), et de ses dispositions d'application
 sont soumises aux émoluments suivants:
 a) autorisation de jeu annuelle ...................................................... 1.000 francs
 b) autorisation de jeu ponctuelle ...................................................
@@ -335,50 +361,55 @@ de documents d’identité est soumise à un émolument de 30 francs.
 
 Avis au plaignant
 
-Art. 15 La délivrance par la police neuchâteloise d’un avis au plaignant est
-soumise à un émolument de 30 francs.
+Art. 1510) La délivrance par la police neuchâteloise d’un avis au plaignant est
+soumise à un émolument de 30 francs pour toute plainte portant sur une
+infraction au patrimoine inférieure à 300 francs.
 
+8)
+
+Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er décembre 2016
+RSN 561.160.0
+10)
+Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er décembre 2016
+9)
+
+4
+
+561.11
 Photocopies/
-
-Art. 16 Les photocopies et/ou impressions de documents, de tout type et de
-tout format, sont soumises à un émolument de 1 franc par page. A partir de 50
-pages, l'émolument est de 0.50 franc par page.
-
 Impressions
 
 Badges
 
-Art. 17 La police neuchâteloise perçoit la somme de 10 francs pour les
-badges simples et de 25 francs pour les badges munis d’une carte
-électronique, destinés aux collaborateurs des autres services de l’Etat.
+Art. 16 Les photocopies et/ou impressions de documents, de tout type et de
+tout format, sont soumises à un émolument de 1 franc par page. A partir de 50
+pages, l'émolument est de 0.50 franc par page.
+Art. 1711) La police neuchâteloise perçoit la somme de 20 francs pour les
+badges simples et de 40 francs pour les badges munis d’une carte
+électronique, destinés aux collaborateurs des différents services de l’Etat ou
+de partenaires externes.
 
-6)
-
-4
-
-RSN 561.160.0
-
-561.11
 CHAPITRE 8
 Divers
-Véhicules
+Art. 1812)
+Frais de nettoyage Art. 18a13)
+
+Les frais de nettoyages dus à des salissures
+intentionnellement font l’objet d’un émolument de 100 à 500 francs.
+
+causées
+
+Gestion des
+véhicules
 séquestrés
 
-Art. 18 La police neuchâteloise perçoit pour les véhicules séquestrés et
-placés sous sa garde, les émoluments suivants:
-a) motocycle .................................................................................
-60 francs/mois
-b) voiture automobile légère .........................................................
-180 francs/mois
-ou 7 francs/jour
-c) véhicule lourd ...........................................................................
-540 francs/mois
-ou 21 francs/jour
+Art. 18b14) La prise en charge et la restitution de véhicule par la police
+neuchâteloise sont facturées à son détenteur à raison de 110 francs par heure.
 
 Abrogation
 
 Art. 19 Les articles 2, 3b, 3c, 3d, 3e, 3f, 3g de l'arrêté d'exécution de la loi du
-10 novembre 1920 concernant les émoluments, du 7 janvier 19217), sont
+10 novembre 1920 concernant les émoluments, du 7 janvier 192115), sont
 abrogés.
 
 Entrée en vigueur/
@@ -395,8 +426,16 @@ Le présent arrêté entre en vigueur le 1er janvier 2014.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+11)
 
+Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er décembre 2016
+Abrogé par A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er décembre 2016
+13)
+Indroduit par A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er décembre 2016
+14)
+Indroduit par A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1er décembre 2016
+15)
 RSN 152.150.10
+12)
 
 5
