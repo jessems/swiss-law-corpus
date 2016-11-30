@@ -4,8 +4,8 @@ sr: "366.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/466"
 title: "Ordonnance du 21 juin 2013 concernant le Bureau central national Interpol Bern (Ordonnance Interpol)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-466-20130801-fr-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20161201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-466-20161201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant le Bureau central national Interpol Bern
 366.1
 
 (Ordonnance Interpol)
-du 21 juin 2013 (Etat le 1er août 2013)
+du 21 juin 2013 (Etat le 1er décembre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 350 à 353 du code pénal1,
@@ -29,8 +29,8 @@ Art. 1
 
 Organisation
 
-L’Office fédéral de la police (fedpol) gère le Bureau central national (BCN),
-conformément à l’art. 32 du statut de l’Organisation internationale de police criminelle2 (Interpol).
+L’Office fédéral de la police (fedpol) gère le Bureau central national (BCN), conformément à l’art. 32 du statut de l’Organisation internationale de police criminelle2
+(Interpol).
 Art. 2
 
 Tâches du BCN
@@ -74,10 +74,8 @@ RO 2013 2201
 1
 RS 311.0
 2
-Statut de l’Organisation internationale de police criminelle, entré en vigueur
-le 13 juin 1956, dans sa version du 7 oct. 2008, entrée en vigueur le 5 déc. 2008. Ce
-document est disponible gratuitement auprès de l’Office fédéral de la police (fedpol),
-Nussbaumstrasse 29, 3003 Berne; il peut être aussi consulté sur le site internet:
+Statut de l’Organisation internationale de police criminelle, entré en vigueur le
+13 juin 1956, dans sa version du 7 oct. 2008, entrée en vigueur le 5 déc. 2008. Ce document est disponible gratuitement auprès de l’Office fédéral de la police (fedpol), Nussbaumstrasse 29, 3003 Berne; il peut être aussi consulté sur le site internet:
 www.fedpol.admin.ch.
 
 1
@@ -163,7 +161,7 @@ RS 312.0
 
 366.1
 
-Interpol. O
+O Interpol
 
 durale des témoins7, de la loi du 20 mars 1981 sur l’entraide pénale internationale8 et de l’ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de justice et police9;
 b.
@@ -257,8 +255,9 @@ Art. 8
 
 Collaboration avec le secteur privé
 
-Pour prévenir ou élucider des infractions, le BCN peut donner des renseignements à
-des personnes morales:
+1 Pour prévenir ou élucider des infractions, le BCN peut donner des renseignements
+
+à des personnes morales:
 a.
 
 s’il s’agit de parer à un danger imminent;
@@ -268,6 +267,10 @@ b.
 si la communication de ces renseignements est dans l’intérêt des personnes
 en cause et que celles-ci aient donné leur consentement ou que les circonstances permettent de présumer ce consentement.
 
+2 Le BCN peut, afin de prévenir et d’élucider les vols et les détournements de véhi-
+
+cules, obtenir des informations de personnes morales si l’une des conditions de
+l’al. 1 est remplie. Déposer plainte équivaut à un consentement.13
 Art. 9
 
 Casier judiciaire informatisé VOSTRA
@@ -301,15 +304,18 @@ lancé l’avis de recherche.
 
 11
 12
+13
 
 4
 
 RS 351.11
 RS 312.0
+Introduit par le ch. II de l’annexe 2 à l’O RIPOL du 26 oct. 2016, en vigueur depuis le
+1er déc. 2016 (RO 2016 3931).
 
 366.1
 
-Interpol. O
+O Interpol
 
 Section 2
 
@@ -321,7 +327,7 @@ Modalités de l’échange d’informations
 
 1 L’échange d’informations porte uniquement sur les informations de police au sens
 
-de l’art. 1, al. 2, du règlement d’Interpol13.
+de l’art. 1, al. 2, du règlement d’Interpol14.
 2 Le destinataire des données ne peut traiter celles-ci que dans le but en vue duquel
 elles lui ont été communiquées. Lors de chaque communication de données, il doit
 être prévenu de cette restriction de traitement et du fait que le BCN se réserve le
@@ -348,7 +354,7 @@ données et des informations de fedpol est entendu au préalable.
 5 Si le BCN envisage de communiquer au pays d’origine ou de provenance les
 
 données de requérants d’asile, de réfugiés reconnus ou de personnes nécessitant une
-protection qui séjournent en Suisse, les exigences prévues à l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile14 s’appliquent.
+protection qui séjournent en Suisse, les exigences prévues à l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile15 s’appliquent.
 Art. 12
 
 Demandes du Secrétariat général d’Interpol
@@ -358,14 +364,14 @@ Demandes du Secrétariat général d’Interpol
 les modalités prévues par le droit suisse. Cette règle est notamment valable pour les
 demandes concernant:
 
-13
 14
 15
+16
 
 a.
 
 la communication à des entités allogènes selon l’art. 27 du règlement
-d’Interpol15 de données de la Suisse enregistrées auprès du Secrétariat général;
+d’Interpol16 de données de la Suisse enregistrées auprès du Secrétariat général;
 
 b.
 
@@ -409,7 +415,7 @@ d’Interpol
 qu’elles ne répondent plus à un besoin.
 2 Les données qui intéressent une procédure pénale conformément aux art. 95 à 99
 
-du code de procédure pénale16 sont conservées au plus tard jusqu’à l’expiration des
+du code de procédure pénale17 sont conservées au plus tard jusqu’à l’expiration des
 délais de prescription de l’action pénale et de la peine.
 3 L’effacement des données incombe au service de contrôle de fedpol.
 
@@ -418,7 +424,7 @@ Art. 15
 Archivage des données du BCN
 
 Toutes les données dont le BCN n’a plus besoin sont proposées aux Archives fédérales en vue de leur archivage, conformément à la loi fédérale du 26 juin 1998 sur
-l’archivage17.
+l’archivage18.
 
 Section 3
 Droit à l’information, à la rectification et à l’effacement de données
@@ -436,8 +442,8 @@ l’enquête pénale. Fedpol transmet la requête à l’autorité compétente p
 
 c’est fedpol qui statue sur la demande.
 
-16
 17
+18
 
 6
 
@@ -446,7 +452,7 @@ RS 152.1
 
 366.1
 
-Interpol. O
+O Interpol
 
 4 La communication d’un renseignement peut être refusée si elle risque de compro-
 
@@ -454,10 +460,10 @@ mettre une poursuite pénale, l’exécution d’une peine ou la prévention d�
 la police.
 5 Le droit d’accès aux données de recherche est régi par l’ordonnance RIPOL du
 
-15 octobre 200818.
+15 octobre 200819.
 6 Le droit d’accès aux données d’autorités d’autres Etats est régi par l’art. 18 du
 
-règlement d’Interpol19.
+règlement d’Interpol20.
 
 Section 4
 
@@ -480,16 +486,16 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance Interpol du 1er décembre 198620 est abrogée.
+L’ordonnance Interpol du 1er décembre 198621 est abrogée.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2013.
 
-18
 19
 20
+21
 
 RS 361.0
 Cf. note de bas de page se rapportant à l’art. 2, al. 3.
