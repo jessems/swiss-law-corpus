@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://zh.odat.ch/cc/412.311-093.html"
+version: "2016-12-01"
+source: "https://zh.odat.ch/cc/412.311-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -488,7 +488,7 @@ Die bisherigen Stufen 1–3 werden wie folgt aufgehoben:
 
 (OS 66, 291)
 
-<sup>1</sup> Alle Lehrpersonen, Schulleiterinnen und Schulleiter sowie Vikarinnen und Vikare im Monatslohn, die am 31. Juli 2011 angestellt sind, erhalten bei Beendigung dieser Anstellung eine Lohnnachzahlung für einen halben Monat. Die Lohnnachzahlung berechnet sich auf der Grundlage des aktuellen Lohns und des Beschäftigungsgrads am 31. Juli 2011 und ist BVK-versichert, sofern ein Versicherungsverhältnis besteht.
+<sup>1</sup> Alle Lehrpersonen, Schulleiterinnen und Schulleiter sowie Vikarinnen und Vikare im Monatslohn, die am 31. Juli 2011 angestellt sind, erhalten spätestens Ende Dezember 2016 eine Lohnnachzahlung für einen halben Monat. Die Lohnnachzahlung berechnet sich auf der Grundlage des aktuellen Lohns und des Beschäftigungsgrads am 31. Juli 2011 und ist BVK-versichert, sofern ein Versicherungsverhältnis besteht.[^37]
 
 <sup>2</sup> Für die Zuweisung der Vollzeiteinheiten an die Gemeinden für das Schuljahr 2012/13 werden zu zwei Dritteln die nach bisheriger Methode berechneten Sozialindizes der Jahre 2010 und 2011 einbezogen. Für die Zuweisung der Vollzeiteinheiten an die Gemeinden für das Schuljahr 2013/14 wird zu einem Drittel der nach bisheriger Methode berechnete Sozialindex 2011 einbezogen.
 
@@ -533,7 +533,7 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 
 ## A. Lohnskala
 
-(§§ 14–29 d)[^37]
+(§§ 14–29 d)[^38]
 
 |  | Stufe | Kategorie I<br>in Franken | Kategorie II<br>in Franken | Kategorie III<br>in Franken | Kategorie IV<br>in Franken | Kategorie V<br>in Franken |
 |---|---|---|---|---|---|---|
@@ -565,9 +565,9 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 | Anlaufstufen | 2 | 76 930 | 88 185 | 94 109 | 99 758 | 106 749 |
 |  | 1 | 74 197 | 85 047 | 90 754 | 96 168 | 102 905 |
 
-## B.[^38]
+## B.[^39]
 
-## C. Vikariate, Lektionenansatz[^37]
+## C. Vikariate, Lektionenansatz[^38]
 
 <sup>1</sup> Vikarinnen und Vikare mit Lehrdiplom erhalten folgenden Lohn:
 
@@ -636,6 +636,7 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 [^34]: Fassung gemäss RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. Januar 2014.
 [^35]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
 [^36]: Vom Kantonsrat genehmigt am 25. September 2000.
-[^37]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^38]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
-[^39]: Wortlaut siehe Anhang.
+[^37]: Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In Kraft seit 1. Dezember 2016.
+[^38]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^39]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
+[^40]: Wortlaut siehe Anhang.
