@@ -1,112 +1,105 @@
 ---
 jurisdiction: "NE"
 number: "820.222"
-title: "Directive concernant la participation au prix de pension des adultes en institutions sociales"
+title: "Directive concernant la participation financière des adultes en institutions sociales"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/63432/fr"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/225970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12088"
 format: "pdf"
 ---
 
 820.222
-16
-décembre
-2013
+9
+novembre
+2016
 
 Directive
-concernant la participation au prix de pension des adultes
-en institutions sociales (DIPPAIS)
+concernant la participation financière des adultes en
+institutions sociales (DIPAIS)
 
-Etat au
-er
-1 janvier 2014
+État au
+1er décembre 2016
 
 Le chef du Département de la justice, de la sécurité et de la culture,
-vu la loi sur les mesures en faveur des invalides, du 11 décembre 19721);
+vu la loi sur les mesures en faveur des invalides, du 11 décembre 19721) ;
 vu le règlement d'exécution de la loi sur les mesures en faveur des invalides,
-du 29 mars 19892);
+du 29 mars 19892) ;
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
-adolescents du canton (LESEA), du 22 novembre 19673);
+adolescents du canton (LESEA), du 22 novembre 19673) ;
 vu le règlement d'exécution de la loi sur l'aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 19894);
-sur la proposition du service des institutions pour adultes et mineurs;
-décide:
+spécialisés pour enfants et adolescents du canton, du 29 mars 19894) ;
+sur la proposition du service des institutions pour adultes et mineurs,
+décide :
 
 TITRE PREMIER
 Généralités
 Compétences
 
-Article premier Le service des institutions pour adultes et mineurs (ci-après:
-SIAM) est chargé de déterminer le prix de pension journalier à charge des
-pensionnaires au sein des institutions sociales (ci-après: institutions)
-reconnues au sens de la loi sur les mesures en faveur des invalides (LMFI), du
-11 décembre 1972, et de la loi sur l'aide financière aux établissements
-spécialisés pour enfants et adolescents du canton (LESEA), du 22 novembre
-1967, et de leurs règlements d'exécution respectifs.
+Article premier Le service des institutions pour adultes et mineurs (ciaprès : SIAM) est chargé de déterminer la participation financière à charge des
+bénéficiaires de prestations dispensées par les institutions sociales (ci-après :
+institutions) reconnues au sens de la loi sur les mesures en faveur des
+invalides (ci-après : LMFI) et de la LESEA, et de leurs règlements d'exécution
+respectifs.
 
 Définitions
 
-Art. 2 On entend par:
-– pensionnaire rentier, la personne qui séjourne en institution au sens de la
-LMFI ou de la LESEA et qui bénéficie d'une rente octroyée au sens de la LAI
-ou de la LAVS;
-
-– pensionnaire non rentier, la personne qui séjourne en institution au sens de
-la LMFI ou de la LESEA et qui ne bénéficie pas d'une rente au sens de la
-LAI ou de la LAVS;
-– usager externe, la personne qui fréquente un atelier ou un centre de jour en
-externat.
+Art. 2 On entend par :
+– bénéficiaire de prestations d'internat rentier, la personne qui séjourne en
+institution et qui bénéficie d'une rente octroyée au sens de la loi fédérale sur
+l’assurance-invalidité (LAI), du 19 juin 19595) ou de la loi fédérale sur
+l’assurance-vieillesse et survivants (LAVS), du 20 décembre 19466) ;
+– bénéficiaire de prestations d'internat non rentier, la personne qui séjourne
+en institution et qui ne bénéficie pas d'une rente au sens de la LAI ou de la
+LAVS ;
+– bénéficiaire de prestations d'externat, la personne qui fréquente un atelier
+ou un centre de jour en externat ;
 – atelier, la prestation rémunérée sur la base d'un contrat de travail passé
-entre l'institution et l'usager,
-
-o
-
-FO 2013 N 51
-1)
-RSN 820.22
-2)
-RSN 820.221
-3)
-RSN 832.10
-4)
-RSN 832.101
+entre l'institution et le bénéficiaire de prestations ;
+FO 2016 No 46
+1) RSN 820.22
+2) RSN 820.221
+3) RSN 832.10
+4) RSN 832.101
+5) RS 831.20
+6) RS 831.10
 
 1
 
 820.222
-– centre de jour, la prestation d'occupation non rémunérée, et non basée sur
-un contrat de travail passé entre l'institution et l'usager;
+– centre de jour, la prestation d'occupation non rémunérée et non basée sur
+un contrat de travail.
 
 TITRE 2
-Pensionnaires rentiers
+Bénéficiaire de prestations d'internat rentier
 Principe
 
-Art. 3 1Le pensionnaire rentier qui séjourne en institution doit s'acquitter du
-prix de pension coûtant fixé annuellement par l'institution dans laquelle il
-séjourne et avalisé par le SIAM. L'article 12 est réservé.
+Art. 3 1Le bénéficiaire de prestations d’internat rentier (ci-après : bénéficiaire)
+qui séjourne en institution doit s'acquitter du prix de journée coûtant fixé
+annuellement par l'institution dans laquelle il séjourne, et avalisé par le SIAM ;
+l'article 10 est réservé.
 2
 
 Lorsque sa situation financière ne lui permet pas de s'acquitter du prix de
-pension coûtant, il doit déposer une demande de prestations complémentaires
-(PC) au sens de la loi fédérale sur les prestations complémentaires à l'AVS et
-à l'AI (LPC), du 6 octobre 2006, qui seront calculées sur la base de la taxe
-journalière fixée par arrêté du Conseil d'Etat du 22 décembre 2010.
+journée coûtant, le bénéficiaire doit déposer une demande de prestations
+complémentaires (PC) au sens de la loi fédérale sur les prestations
+complémentaires à l'AVS et à l'AI (LPC), du 6 octobre 20067) ; ces PC seront
+calculées sur la base de la taxe journalière fixée par arrêté du Conseil d'État,
+du 7 septembre 2016.
 3
 
-Lorsque le droit aux PC est avéré, la participation du pensionnaire correspond
+Lorsque le droit aux PC est avéré, la participation du bénéficiaire correspond
 au montant de la taxe journalière précitée.
 Réduction du prix
-de pension
+de journée
 
-Art. 4 1Sur demande du pensionnaire, le SIAM détermine le montant du prix
-de pension réduit à charge du pensionnaire, lorsque:
-a) la situation financière de ce dernier, malgré un droit aux PC, ne lui permet
-pas de s'acquitter du montant de la taxe journalière fixée par arrêté du CE
-du 22 décembre 2010.
-b) ce dernier n'a pas droit aux PC en raison d'un excédent de revenus
-déterminants au sens de la LPC, alors que sa situation financière ne lui
-permet pas de s'acquitter du prix de pension coûtant.
+Art. 4 1Sur demande du bénéficiaire, le SIAM détermine le montant de sa
+participation au prix de journée, lorsque sa situation financière ne lui permet
+pas de s'acquitter du montant de la taxe journalière fixée par arrêté du Conseil
+d'État, du 7 septembre 2016 :
+a) malgré un droit aux PC ;
+b) en l'absence de droit aux PC en raison d'un excédent de revenus
+déterminants au sens de la LPC.
 2
 
 Demeurent réservées les situations particulières qui seront examinées par le
@@ -114,57 +107,51 @@ SIAM.
 Critères et
 principes de calcul
 
-Art. 5 Pour calculer la réduction du prix de pension au sens de l'article 4, les
-critères et principes servant au calcul du droit aux PC sont applicables, à
-l'exception:
-a) du montant maximum du salaire laissé à disposition des pensionnaires, fixé
-à 9.600 francs par année;
-b) du montant des dépenses personnelles pour les pensionnaires handicapés
-relativement autonomes séjournant dans un lieu de vie, sur présentation
-d'un budget détaillé soumis par le pensionnaire au SIAM.
+Art. 5 Pour calculer le montant de la participation du bénéficiaire au sens de
+l'article 4, les critères et principes servant au calcul du droit aux PC sont
+applicables, à l'exception :
+a) du montant maximum du salaire laissé à disposition du bénéficiaire, de
+9'600 francs par année ;
+b) du montant des dépenses personnelles du bénéficiaire, sur présentation
+d'un budget détaillé à soumettre au SIAM.
 
-Participation
-minimale
-
-Art. 6 1La participation journalière minimale du pensionnaire est fixée à
-102 francs.
-2
-
-Cette participation est également due lors d'une suspension de rente du
-pensionnaire qui subit une mesure judiciaire ou une peine privative de liberté.
 Allocation pour
 impotent
 
-2
+Art. 6 Le bénéficiaire qui perçoit une allocation pour impotent (API) doit
+verser un montant équivalent à celle-ci à l'institution, par jour de présence, en
+sus de sa participation au prix de pension, jusqu'à concurrence du prix coûtant
+de l'institution ; l'article 10 est réservé.
 
-Art. 7 Le pensionnaire qui bénéficie d'une allocation pour impotent (ci-après:
-API) doit verser un montant équivalent à celle-ci à l'institution, par jour de
-présence, en sus de sa participation au prix de pension, à concurrence du prix
-coûtant de l'institution. L'article 12 est réservé.
-
-820.222
 Absences
 a) en général
 
-Art. 8 Lorsque le pensionnaire est absent au minimum durant une journée
-entière de 24 heures, de minuit à minuit, et en accord avec l'institution, la part
-du prix de pension s'élève à 70% de la participation due au sens des articles 3
-et 4; l'API n'est pas due. L'article 13 est réservé.
+Art. 7 Lorsque le bénéficiaire est absent au minimum durant une journée
+entière de 24 heures, de minuit à minuit, et en accord avec l'institution, le
+montant de sa participation au prix de journée s'élève à 70% de la participation
+due au sens des articles 3 et 4 ; l'API n'est pas due ; l'article 10 est réservé.
 
+7)
+
+2
+
+RS 831.30
+
+820.222
 b) vacances
 
-Art. 9 1Lorsque le pensionnaire est absent pour des motifs de vacances
-durant 5 jours consécutifs au minimum, le montant du prix de pension est
-facturé comme suit:
-a) dans une institution avec fermeture annuelle, lorsque le pensionnaire est
+Art. 8 1Lorsque le bénéficiaire est absent pour des motifs de vacances durant
+5 jours consécutifs au minimum, le montant du prix de journée est facturé
+comme suit :
+a) dans une institution avec fermeture annuelle, lorsque le bénéficiaire est
 placé dans une autre institution, le 100% de la participation au sens des
-articles 3 et 4 est dû, y compris l'API. Dans ce cas, l'institution initiale
-rembourse au pensionnaire le placement jusqu'à concurrence du montant
+articles 3 et 4 est dû, y compris l'API ; dans ce cas, l'institution initiale
+rembourse au bénéficiaire le placement jusqu'à concurrence du montant
 facturé sur présentation d'une copie de la facture émise par l'autre
-institution. Toute charge supplémentaire incombe au pensionnaire;
+institution. Toute charge supplémentaire incombe au bénéficiaire ;
 b) dans une institution qui, malgré sa fermeture annuelle, permet au
-pensionnaire de continuer d'y séjourner, le 100% de la participation au sens
-des articles 3 et 4 est dû, y compris l'API;
+bénéficiaire de continuer d'y séjourner, le 100% de la participation au sens
+des articles 3 et 4 est dû, y compris l'API ;
 c) dans une institution sans fermeture annuelle mais avec un projet de
 vacances organisé dans le cadre de l'institution, le 100% de la participation
 au sens des articles 3 et 4 est dû, y compris API, de même que tout surcoût
@@ -172,85 +159,75 @@ au sens des articles 3 et 4 est dû, y compris API, de même que tout surcoût
 2
 
 Dans les autres situations, le 20% de la participation est dû à titre de garde de
-lit, mais au maximum durant 14 jours par année; l'API n'est pas due. A partir
-du 15e jour, l'article 8 est applicable.
+lit, mais au maximum durant 14 jours par année ; l'API n'est pas due. À partir
+du 15e jour, l'article 7 est applicable.
 c) hospitalisation
 
-Art. 10 1Lorsque le pensionnaire est hospitalisé, la participation au prix de
-pension est réduite de 20 francs par jour, pour une durée maximale de 3 mois
+Art. 9 1Lorsque le bénéficiaire est hospitalisé, la participation au prix de
+journée est réduite de 20 francs par jour, pour une durée maximale de 3 mois
 continus.
 2
 
 Les situations particulières qui nécessitent une hospitalisation au-delà de trois
-mois ainsi que la réservation de la chambre en institution seront étudiées de
-cas en cas par le SIAM et l'institution.
-Accueil d'urgence
-
-Art. 11 1Lorsque le pensionnaire est accueilli en urgence, la participation
-journalière due est de 102 francs, jusqu'à 7 jours au maximum.
-2
-
-Au-delà de 7 jours, une participation est due au sens des articles 3 et 4.
-
+mois, ainsi que la réservation de la chambre en institution, seront soumises au
+SIAM pour validation.
 Financement des
 soins de longue
 durée
 
-Art. 12 1Conformément à l'arrêté fixant la liste des institutions médicosociales du canton de Neuchâtel admises à pratiquer à charge de l'assurance
-obligatoire des soins, du 15 décembre 2010, les Foyers Handicap de
-La Chaux-de-Fonds et de Neuchâtel sont admis à fournir des soins de longue
+Art. 10 1Conformément à l'arrêté fixant la liste des institutions médicosociales du canton de Neuchâtel admises à pratiquer à charge de l'assurance
+obligatoire des soins, du 15 décembre 2010, les Foyers Handicap de La
+Chaux-de-Fonds et de Neuchâtel sont admis à fournir des soins de longue
 durée à la charge de l'assurance obligatoire des soins au sens de l'article 25a
 LAMal.
 2
 
-La part du coût des soins qui incombe au pensionnaire correspond au 20% de
+La part du coût des soins qui incombe au bénéficiaire correspond au 20% de
 la contribution maximale fixée par le Conseil fédéral. Elle doit être payée en
-sus de la participation due au sens de l'article 3, alinéa 3, de l'article 4, de
-l'article 13, alinéa 1 et de l'article 22, alinéas 2 et 3.
+sus de la participation due au sens de l'article 3, alinéa 3 ; de l'article 4 ; de
+l'article 11, alinéa 1 et de l'article 14, alinéas 3 et 4.
 3
 
 La part du coût des soins de longue durée qui n'est pas prise en charge par
-l'assureur-maladie ou par le pensionnaire incombe à l'Etat (part cantonale).
-
-3
-
-820.222
+l'assureur-maladie ou par le bénéficiaire incombe à l'État (part cantonale).
 4
 
-La part du résident n'est due que si les prestations de soins de longue durée
-sont admises par l'assureur-maladie, conformément aux principes de
+La part du bénéficiaire n'est due que si les prestations de soins de longue
+durée sont admises par l'assureur-maladie, conformément aux principes de
 l'assurance obligatoire des soins.
-Pensionnaire avec
+Bénéficiaire avec
 appartement à
 charge et PC
 
-Art. 13 1Lorsque le pensionnaire effectue un séjour de courte durée en
+Art. 11 1Lorsque le bénéficiaire effectue un séjour de courte durée en
 institution et dispose encore d'un appartement à charge et des PC y relatives,
-la participation de 102 francs lui est facturée et peut être prise en charge par la
-Caisse cantonale neuchâteloise de compensation (ci-après: CCNC) par le
-biais de la quotité disponible des frais médicaux.
-2
-
-Pour les séjours temporaires qui n'excèdent pas un mois par année, le prix
-coûtant de l'institution au sens de l'article 3, alinéa 1 peut être facturé et pris en
-charge par la CCNC par le biais de la quotité disponible des frais médicaux.
+la participation convenue par arrêté du Conseil d'État lui est facturée et peut
+être prise en charge par la Caisse cantonale neuchâteloise de compensation
+(ci-après : CCNC) par le biais de la quotité disponible des frais médicaux.
+Lorsque la durée du séjour le nécessite, la participation de 102 francs peut être
+facturée en lieu et place de 138 francs.
 3
 
-Demeurent réservées les situations particulières qui seront examinées par le
-SIAM.
-Révision du prix
-de pension réduit
-
-Art. 14 1Le prix de pension réduit au sens de l'article 4 est revu lors de
-chaque nouvelle décision PC et/ou API, ainsi que lors de changement
-significatif dans les revenus et/ou la fortune du pensionnaire. Au minimum, il
-est revu tous les deux ans en fonction du renchérissement des rentes AI/AVS,
-sur la base des décisions de la CCNC pour ce qui a trait à la rente AI, aux PC
-et à l'API. Toute autre modification de ressources doit impérativement être
-annoncée au SIAM jusqu'au 15 février de chaque année.
+820.222
 2
 
-Le pensionnaire qui répond aux critères fixés par l'article 4, alinéa 1, lettre b,
+Pour les séjours temporaires qui n'excèdent pas un mois par année, le prix de
+journée coûtant de l'institution au sens de l'article 3, alinéa 1 peut être facturé
+et pris en charge par la CCNC par le biais de la quotité disponible des frais
+médicaux.
+Révision de la
+réduction du prix
+de journée
+
+Art. 12 1La réduction du prix de journée au sens de l'article 4 est revue lors
+de chaque nouvelle décision PC et/ou API, ainsi que lors d’un changement
+significatif du revenu et/ou de la fortune du bénéficiaire. Au minimum, elle est
+revue tous les deux ans en fonction du renchérissement des rentes AI/AVS,
+sur la base des décisions de la CCNC pour ce qui a trait à la rente AI, aux PC
+et à l'API.
+2
+
+Le bénéficiaire qui répond aux critères fixés par l'article 4, alinéa 1, lettre b
 doit
 remplir
 le
@@ -261,160 +238,189 @@ trouve
 sur
 le
 site
-www.ne.ch/autorites/DJSC/SIAM et le retourner au SIAM jusqu'au 15 février de
-chaque année.
-Fugues
+http://www.ne.ch/autorites/DJSC/SIAM/Pages/accueil.aspx et le retourner
+jusqu'au 15 février de chaque année.
+Obligation de
+renseigner
 
-Art. 15 Les journées de fugue étant comptées comme journées d'absence
-injustifiée, le 100% de la participation au sens des articles 3 et 4 est dû.
-
-Repas pris à
-l'extérieur
-
-Art. 16 Moyennant une annonce préalable, la valeur des repas principaux
-non pris dans l'institution pour des raisons professionnelles ou dûment
-motivées peut être restituée au pensionnaire selon les tarifs pratiqués par
-l'institution, mais au maximum à hauteur de 20 francs par jour.
+Art. 13 Toute modification de la situation du bénéficiaire pouvant avoir une
+incidence sur le montant de sa participation doit impérativement être annoncée
+à l'institution et au SIAM dans les plus brefs délais.
 
 TITRE 3
-Usagers externes
-Repas
-
-Transports
-
-4
-
-Art. 17 Les repas pris dans l'institution sont facturés aux usagers, au
-minimum de la manière suivante:
-a)
-
-petit déjeuner
-
-Fr. 4.-
-
-b)
-
-repas de midi
-
-Fr. 12.-
-
-c)
-
-repas du soir
-
-Fr. 8.-
-
-Art. 18 Les frais de transport du lieu de domicile au lieu de l'institution sont à
-charge de l'usager. Lorsque les transports sont effectués par l'institution, ils
-sont facturés aux usagers, selon les tarifs pratiqués par l'institution.
-
-820.222
-Blanchissage du
-linge
-
-Art. 19 Les frais de blanchissage du linge sont facturés aux usagers, selon
-les tarifs pratiqués par l'institution.
-
-Centre de jour
-
-Art. 20 1La prestation en centre de jour est facturée forfaitairement 35 francs
-par jour.
-2
-
-Les repas sont facturés en sus, conformément à l'article 17.
-
-Prestations
-sociales
-spécifiques
-
-Art. 21 Des prestations sociales spécifiques, conformément à celles agréées
-par le SIAM, peuvent être facturées à l'usager selon un forfait journalier ou
-mensuel, défini par l'institution.
-
-TITRE 4
-Pensionnaires non rentiers
+Bénéficiaire de prestations d'internat non rentier
 Participation au
-prix de pension
+prix de journée
 
-Art. 22 1Le pensionnaire non rentier qui séjourne en institution et dont le
-séjour est financé par l'aide sociale, doit s'acquitter du prix de pension suivant:
-a) le montant dû est de 60 francs par jour;
-b) lorsque le pensionnaire est absent au minimum une journée entière de 24
+Art. 14 1Le bénéficiaire de prestations d’internat non rentier (ciaprès : bénéficiaire) qui séjourne en institution doit s'acquitter de la
+participation au prix de journée selon l'arrêté du Conseil d'État, du 7 septembre
+2016 :
+a) lorsque le bénéficiaire est absent au minimum une journée entière de 24
 heures, de minuit à minuit, et en accord avec l'institution, le 100% de la
-participation au sens de la lettre a est dû, à l'exception de la valeur des
-repas qui peut lui être restituée, mais au maximum à hauteur de 20 francs
-par jour;
-c) lorsque le pensionnaire est hospitalisé, la participation au prix de pension
-est réduite de 20 francs par jour, pour une durée maximale de trois mois.
-Les situations particulières qui nécessitent une hospitalisation au-delà de
-trois mois ainsi que la réservation de la chambre en institution seront
-étudiées par le SIAM et l'institution;
-d) lorsque le pensionnaire prend son repas à l'extérieur pour des raisons
+participation est dû, à l'exception de la valeur des repas qui peut lui être
+restituée, mais au maximum à hauteur de 20 francs par jour ;
+b) lorsque le bénéficiaire est hospitalisé, la participation au prix de journée est
+réduite de 20 francs par jour, pour une durée maximale de trois mois. Les
+situations particulières qui nécessitent une hospitalisation au-delà de trois
+mois, ainsi que la réservation de la chambre en institution, sont étudiées par
+le SIAM et l'institution ;
+c) lorsque le bénéficiaire prend son repas à l'extérieur pour des raisons
 professionnelles ou dûment motivées, moyennant une annonce préalable,
 la valeur des repas principaux peut lui être restituée selon les tarifs
 pratiqués par l'institution, mais au maximum à hauteur de 20 francs par jour.
 2
 
-Le pensionnaire en attente de rente ou qui se voit refuser une rente AI pour
-des raisons administratives est assimilé à un pensionnaire non rentier.
-Lorsqu'il se voit accorder une rente AI à titre rétroactif, il est assimilé à un
-pensionnaire rentier au jour où il perçoit rétroactivement cette rente.
+Le séjour du bénéficiaire sans ressource est financé par l'aide sociale.
+
 3
 
-Le pensionnaire non rentier qui séjourne en institution et dont le séjour n'est
-pas financé par l'aide sociale, mais qui perçoit des revenus d'une autre source
-(APG, pont AVS, retraite anticipée, etc.) et qui n'a pas les ressources
-financières suffisantes pour payer le prix de pension coûtant au sens de
-l'article 3 alinéa 1, doit s'acquitter d'une participation journalière calculée par le
-SIAM conformément aux critères fixés à l'article 5. La participation minimale
-reste fixée à 60 francs par jour.
+Le séjour du bénéficiaire qui perçoit un salaire, une APG ou une autre
+assurance est financé par ses propres ressources.
 4
 
-Pour l'usager externe, aucune participation n'est demandée à l'exception des
-frais mentionnés aux articles 17 à 21.
-
+Le bénéficiaire en attente de rente ou qui se voit refuser une rente AI pour des
+raisons administratives est assimilé à un bénéficiaire non rentier ; lorsqu'il se
+voit accorder une rente AI à titre rétroactif, il est assimilé à un bénéficiaire
+rentier au jour où il perçoit cette rente.
 5
 
+Demeurent réservées les situations particulières qui seront examinées par le
+SIAM.
+
+4
+
 820.222
-TITRE 5
+TITRE 4
 Dispositions communes
+Mesures pénales
+
+Art. 15 Le séjour effectué par un bénéficiaire dans le cadre d'une mesure
+pénale est facturé au prix de journée coûtant au sens de l'article 3, alinéa 1 à
+l'Office d’exécution des sanctions et de probation (OESP).
+
+Fugues
+
+Art. 16 Les journées de fugue étant comptées comme journées d'absence
+injustifiée, le 100% de la participation au sens des articles 3 et 4 est dû.
+
+Repas pris à
+l'extérieur
+
+Art. 17 Moyennant une annonce préalable, la valeur des repas principaux
+non pris dans l'institution pour des raisons professionnelles ou dûment
+motivées peut être restituée au bénéficiaire selon les tarifs pratiqués par
+l'institution, mais au maximum à hauteur de 20 francs par jour.
+
 Séjour temporaire
 d'un enfant
 accompagnant un
 adulte
 
-Art. 23 Lorsqu'un adulte séjourne en institution accompagné d'un enfant, la
-participation journalière due pour l'enfant est la suivante:
+Art. 18 Lorsqu'un bénéficiaire séjourne en institution, accompagné d'un
+enfant dont il a la charge, la participation journalière due pour l'enfant est la
+suivante :
+a) 30 francs s'il s'agit d'un accueil en internat ;
+b) 8 francs s'il s'agit d'un accueil en externat ;
+c) 5 francs par repas principal (midi et soir) en sus de la participation
+d'externat.
 
 Intérêts de retard
 
-Art. 24 L'institution est autorisée à facturer au pensionnaire un intérêt
-moratoire conformément à l'article 73 du Code des obligations5), à partir de 60
-jours dès la date de la facture.
+Art. 19 L'institution est autorisée à facturer au bénéficiaire des frais de rappel,
+ainsi qu'un intérêt moratoire, conformément à l'article 73 du code des
+obligations8).
 
-a) 30 francs s'il s'agit d'un accueil en internat;
-b) 8 francs s'il s'agit d'un accueil en externat;
-c) 5 francs par repas principal (midi et soir) en sus de la participation
-d'externat.
+TITRE 5
+Bénéficiaire de prestations d'externat
+Repas
+
+Prestation d'aide
+au repas
+
+Art. 20 Les repas pris dans l'institution sont facturés au bénéficiaire de
+prestations d’externat (ci-après : bénéficiaire), au minimum aux prix suivants :
+a) petit déjeuner
+
+4 francs
+
+b) repas de midi
+
+12 francs
+
+c) repas du soir
+
+8 francs
+
+Art. 21 1Lorsque le personnel de l'institution doit apporter un soutien au
+bénéficiaire lors du repas, une contribution de 8 francs par repas est due à
+l'institution ; la nature de ce soutien peut être sécuritaire, sanitaire ou autre.
+2
+
+Les repas sont facturés en sus, conformément à l'article 20.
+
+Transports
+
+Art. 22 Les frais de transport du lieu de domicile au lieu de l'institution sont à
+charge du bénéficiaire. Lorsque les transports sont organisés ou effectués par
+l'institution, ils sont facturés au bénéficiaire, selon les tarifs de l'institution.
+
+8)
+
+RS 220
+
+5
+
+820.222
+Centre de jour
+
+Art. 23 1La prestation en centre de jour est facturée forfaitairement 35 francs
+par jour.
+2
+
+Les repas sont facturés en sus, conformément à l'article 20.
+
+Blanchissage du
+linge
+
+Art. 24 Les frais de blanchissage du linge sont facturés aux bénéficiaires,
+selon les tarifs pratiqués par l'institution.
+
+Prestations
+sociales
+spécifiques
+
+Art. 25 Des prestations sociales spécifiques agréées par le SIAM peuvent
+être facturées au bénéficiaire selon un forfait journalier ou mensuel, défini par
+l'institution.
+
+Autre participation
+
+Art. 26 Aucune participation n'est demandée au bénéficiaire à l'exception des
+frais mentionnés aux articles 20 à 25.
 
 TITRE 6
 Dispositions finales
 Abrogation
 
-Art. 25 La présente directive abroge et remplace la Directive concernant le
-prix de pension journalier à charge des pensionnaires dans les établissements
-spécialisés (DIPPPES), du 30 avril 2013.
+Art. 27 La présente directive abroge et remplace la directive concernant la
+participation au prix de pension des adultes en institutions sociales, du 16
+décembre 20139).
 
 Entrée en vigueur
 
-Art. 26 1La présente directive entre en vigueur le 1er janvier 2014.
+Art. 28
+
+1
+
+La présente directive entre en vigueur le 1er décembre 2016.
+
 2
 
-Elle sera publiée dans la Feuille officielle et insérée au Recueil de la
-législation neuchâteloise.
+Elle est publiée dans la Feuille officielle et insérée au Recueil de la législation
+neuchâteloise.
 
-5)
+9)
 
 6
 
-RS 220
+FO 2013 N° 52
