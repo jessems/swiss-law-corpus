@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Ordonnance du DETEC du 11 juin 2010 portant mise en vigueur du règlement relatif au personnel de la navigation sur le Rhin"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20160801-fr-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20161201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20161201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ personnel de la navigation sur le Rhin
 
 747.224.121
 
-du 11 juin 2010 (Etat le 1er août 2016)
+du 11 juin 2010 (Etat le 1er décembre 2016)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
 vu l’art. 28, al. 1, de la loi fédérale du 3 octobre 1975 sur la navigation intérieure1,
-en application de la résolution 2010-I-8 de la Commission centrale
-pour la navigation du Rhin,
+en application de la résolution 2010-I-8 de la Commission centrale pour la
+navigation du Rhin,
 arrête:
 
 Art. 1
@@ -37,16 +37,24 @@ l’exécution du règlement relatif au personnel de la navigation sur le Rhin.
 Art. 3
 Le règlement des émoluments édicté par les Ports Rhénans Suisses s’applique à leur
 activité.
-
+Art. 4
+Le règlement des patentes du Rhin du 31 mai 20073, l’ordonnance du DETEC du
+19 septembre 2007 concernant la mise en vigueur du règlement des patentes pour la
+navigation sur le Rhin4, le règlement du 25 novembre 2004 relatif au personnel de
 RO 2010 3403
 1
 RS 747.201
 2
-RS 747.224.121. Ce R n’est pas publié au RO (RO 2011 3653 3655, 2012 703 7155,
-2013 743, 2015 367 2361 2363, 2016 2599). Consultation gratuite: Office fédéral des
-transports, Mühlestrasse 6, 3063 Ittigen. Téléchargement: www.oft.admin.ch.
-Commande: OFCL, Vente des publications fédérales, 3003 Berne
-(www.publicationsfederales.admin.ch).
+Ce R n’est pas publié au RO (RO 2011 3653 3655, 2012 703 7155, 2013 743, 2015 367
+2361 2363, 2016 2599). Consultation gratuite: Office fédéral des transports,
+Mühlestrasse 6, 3063 Ittigen. Téléchargement: www.oft.admin.ch > Droit > Autres bases
+légales et prescriptions > Conventions internationales > Règlement relatif au personnel de
+la navigation sur le Rhin. Commande: Office fédéral des constructions et de la logistique,
+Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch.
+3
+[RO 2007 5045, 2008 4083, 2009 3561, 2010 589]
+4
+[RO 2007 5045]
 
 1
 
@@ -54,23 +62,7 @@ Commande: OFCL, Vente des publications fédérales, 3003 Berne
 
 Navigation
 
-Art. 4
-Le règlement des patentes du Rhin du 31 mai 20073, l’ordonnance du DETEC du
-19 septembre 2007 concernant la mise en vigueur du règlement des patentes pour la
-navigation sur le Rhin4, le règlement du 25 novembre 2004 relatif au personnel de
 sécurité en navigation à passagers5 et l’ordonnance du DETEC du 14 février 2005
-concernant la mise en vigueur du règlement relatif au personnel de sécurité en navigation à passagers6 sont abrogés.
-Art. 5
-La présente ordonnance entre en vigueur le 1er juillet 2011.
-
-3
-4
-5
-6
+concernant la mi
 
 2
-
-[RO 2007 5045, 2008 4083, 2009 3561, 2010 589]
-[RO 2007 5045]
-[RO 2005 1829]
-[RO 2005 1831, 2007 7069 ch. I 7]
