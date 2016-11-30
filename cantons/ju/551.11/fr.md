@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "551.11"
 title: "Ordonnance sur l'organisation de la police cantonale"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47267/fr"
+version: "2016-12-01"
+source: "https://www.lexfind.ch/tolv/47268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8880"
 format: "pdf"
 ---
@@ -499,6 +499,17 @@ Art. 38 La police compte dans ses rangs des fonctions administratives,
 notamment des collaborateurs scientifiques et des agents administratifs.
 SECTION 3 : Grades
 
+Autorités
+compétentes
+pour l'attribution
+des grades
+
+Art. 38a3) 1 Lors de l'engagement d'un collaborateur, l'autorité au sens de
+l'article 13 de l'ordonnance sur le personnel de l'Etat 4) est compétente pour
+attribuer un grade.
+2 Les grades qui peuvent être obtenus après avoir exercé une fonction durant
+
+un nombre d'années déterminé sont octroyés par le chef du Département.
 Commandant
 
 Art. 39 1 Le grade de lieutenant-colonel peut être attribué au commandant de
@@ -526,15 +537,15 @@ police sans
 uniforme
 
 Art. 41 1 Le grade de commissaire est attribué aux chefs de commissariat.
+
+10
+
+551.11
 2 Le grade de commissaire principal et attribué au remplaçant du chef de la
 
 police judiciaire ou peut être obtenu après avoir exercé durant trois ans la
 fonction de commissaire.
 3 Le grade de commissaire divisionnaire est attribué aux chefs de secteur.
-
-10
-
-551.11
 
 Formation
 
@@ -579,15 +590,15 @@ Le policier accédant à une fonction de sous-officier II doit débuter la
 formation ad hoc (cours de conduite II ou spécialisée) auprès de l´Institut
 suisse de police dans les deux ans suivant sa désignation à la nouvelle
 fonction et obtenir le diplôme décerné.
+
+11
+
+551.11
 3 Le policier accédant à une fonction de sous-officier supérieur doit réussir
 
 l´examen professionnel supérieur de policier dans les trois ans suivant sa
 désignation à la nouvelle fonction.
 4 Des exceptions demeurent possibles.
-
-11
-
-551.11
 
 Policiers sans
 uniforme
@@ -634,6 +645,10 @@ judiciaire doit réussir l´examen professionnel supérieur de policier dans les
 trois ans suivant sa désignation à la nouvelle fonction.
 3 Des exceptions demeurent possibles.
 
+12
+
+551.11
+
 Assistants de
 sécurité publique
 
@@ -643,9 +658,6 @@ disposant du diplôme idoine et engagée comme tel.
 
 Le grade d´assistant de sécurité publique I est attribué à l´assistant de
 sécurité publique ayant cinq ans d´expérience.
-12
-
-551.11
 3 Le grade d´assistant de sécurité publique II est obtenu après avoir exercé
 
 durant cinq ans la fonction d´assistant de sécurité publique I.
@@ -682,6 +694,16 @@ l´entrée en vigueur de cette ordonnance restent acquis par les titulaires.
 
 est attachée et selon les règles d´ancienneté décrites dans les articles
 précédents.
+3
+
+Les années d'expérience d'un collaborateur sont prises en considération
+pour l'obtention d'un grade, même si son grade n'existait pas avant l'entrée en
+vigueur de la présente ordonnance.3)
+
+13
+
+551.11
+
 CHAPITRE IV : Dispositions finales
 Abrogation du
 droit antérieur
@@ -690,10 +712,6 @@ Art. 52 Sont abrogées :
 1. l'ordonnance du 28 mars 2006 sur la police cantonale;
 2. l'ordonnance du 26 août 1986 concernant l'avancement et la classification
 des membres de la police cantonale.
-
-13
-
-551.11
 
 Entrée en
 vigueur
@@ -708,8 +726,14 @@ Le chancelier : Jean-Christophe Kübler
 
 1)
 2)
+3)
+
+4)
 
 RSJU 551.1
 RSJU 521.1
+Introduit par le ch. I de l'ordonnance du 2 novembre 2016, en vigueur depuis le
+1er décembre 2016
+RSJU 173.111
 
 14
