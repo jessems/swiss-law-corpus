@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20151201-fr-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20161201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20161201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur les tableaux des stupéfiants, des substances
 psychotropes, des précurseurs et des adjuvants chimiques
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
-du 30 mai 2011 (Etat le 1er décembre 2015)
+du 30 mai 2011 (Etat le 1er décembre 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 1, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants
@@ -5941,8 +5941,8 @@ d’autorisation d’importer ou d’exporter.
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011 (RO 2011 5649). Mise à
 jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803), du 8 nov. 2013
-(RO 2013 4515), du 3 nov. 2014 (RO 2014 4381) et du 2 nov. 2015, en vigueur depuis le
-1er déc. 2015 (RO 2015 5093).
+(RO 2013 4515), du 3 nov. 2014 (RO 2014 4381), du 2 nov. 2015 (RO 2015 5093) et du
+1er nov. 2016, en vigueur depuis le 1er déc. 2016 (RO 2016 4197).
 RS 812.121.1
 
 12
@@ -7217,11 +7217,243 @@ N-phényl-N-[1-(2-phényléthyl)pipéridine-4-yl]butanamide
 3-FPM
 2-(3-fluorophényl)-3-méthylmorpholine
 
+182
+
+5F-MDMB-PINACA
+Méthyl-2-[1-(5-fluoropentyl)-1H-indazol-3-carboxamido]-3,3-diméthyl
+butanoat
+
+183
+
+5F-MN-18
+1-(5-fluoropentyl)-N-1-naphthalènyl-1H-indazol-3-carboxamide
+
+184
+
+ADB-FUBINACA
+N-[1-(aminocarbonyl)-2,2-diméthylpropyl]-1-[(4-fluorophényl)méthyl]-1Hindazol-3-carboxamide
+
+185
+
+MAM-2201 (N-Chlorpentyl-Analog)
+(1-(5-chloropentyl)-1H-indol-3-yl)(4-méthylnaphthalèn-1-yl)méthanone
+JWH-122 (analogue de N-chloropentyle)
+
+186
+
+NM-2201
+(1-(5-fluoropentyl)-1H-indol-3-yl)(naphthalèn-1-yl)méthanone
+CBL-2201
+
+187
+
+5F-CUMYL-PINACA
+N-cumyl-1-(5-fluoropentyl)-1H-indazol-3-carboxamide
+CUMYL-5F-PINACA
+
+188
+
+MMB-CHMICA
+Méthyl-2-[1-(cyclohexylméthyl)-1H-indol-3-carboxamid]-3-méthylbutanoat
+
+189
+
+5F-AB-PINACA
+N-[1-(aminocarbonyl)-2-méthylpropyl]-1-(5-fluoropentyl)-1H-indazol-3carboxamide
+
+190
+
+FUB-AKB48
+N-(adamant-1-yl)-1-[(4-fluorophényl)méthyl]-1H-indazol-3-carboxamide
+FUB-APINACA
+
 58
 
 O sur les tableaux des stupéfiants
 
 812.121.11
+
+Numéro
+
+Désignation
+
+191
+
+FUB-AMB
+Méthyl-2-(1-[(4-fluorophényl)méthyl]-1H-indazol-3-carbonylamino)-3methylbutanoat
+AMB-FUBINACA
+MMB-FUBINACA
+
+192
+
+MO-CHMINACA
+1-méthoxy-3,3-diméthyl-1-oxobutane-2-yl 1-(cyclohexylméthyl)-1Hindazol-3-carboxylate
+MDMB-CHMINAC
+MO-AMB
+
+193
+
+MDMB-PCZCA
+Méthyl-9-pentyl-9H-carbazol-3-ylcarbonylamino)-3,3-diméthylbutanoat
+
+194
+
+MDMB-CHMCZCA
+Méthyl-2-(9-(cyclohexylméthyl)-9H-carbazol-3-ylcarbonylamino)-3,3diméthylbutanoat
+
+195
+
+Ethylnaphthidate
+Ethyl-2-(naphthalèn-2-yl)-2-(pipéridin-2-yl)acétate
+HDEP-28
+
+196
+
+4-Fluorométhylphénidate
+Méthyl-2-(4-fluorophényl)-2-(pipéridin-2-yl)acétate
+4F-MPH
+
+197
+
+Propylphénidate
+Propyl-2-phényl-2-(pipéridin-2-yl)acétate
+PPH
+
+198
+
+Isopropylphénidate
+Propan-2-yl-2-phényl-2-(pipéridin-2-yl)acétate
+IPH
+
+199
+
+4-Méthylméthylphénidate
+Méthyl-2-(4-méthylphényl)-2-(pipéridin-2-yl)acétate
+4-MeTMP
+4-MMPH
+
+200
+
+3-MeO-PCMO
+4-[1-(3-méthoxyphényl)cyclohexyl]morpholine
+
+201
+
+Clonazolam
+6-(2-chlorophényl)-1-méthyl-8-nitro-4H-s-triazol- (4,3-a)-(1,4)benzodiazépine
+L’usage industriel de même que l’usage scientifique sont soustraits
+au contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+59
+
+812.121.11
+
+Substances thérapeutiques
+
+Numéro
+
+Désignation
+
+202
+
+Ocfentanil
+N-(2-fluorophényl)-2-méthoxy-N-[1-(2-phényléthyl)pipéridin-4yl]acétamide
+
+203
+
+Nifoxipam
+5-(2-fluorophényl)-3-hydroxy-7-nitro-1,3-dihydro-2H-1,4-benzodiazépin-2one
+L’usage industriel de même que l’usage scientifique sont soustraits
+au contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+204
+
+U-47700
+trans-3,4-dichloro-N-(2-(diméthylamino)cyclohexyl)-N-méthylbenzamide
+
+205
+
+Ephénidine
+N-éthyl-1,2-diphényléthanamine
+
+206
+
+Méphenmétrazine
+3-méthyl-2-(4-méthylphényl)morpholine
+4-MPM
+4-Méthylphenmétrazine
+
+207
+
+Mexedrone
+3-méthoxy-2-(méthylamino)-1-(4-méthylphényl)propan-1-one
+
+208
+
+Deschloro-N-éthylnorkétamine
+2-éthylamino-2- phénylcyclohexanone
+O-PCE
+
+209
+
+Méthamnétamine
+N-méthyl-1-(2-naphthyl)propan-2-amine
+MNA
+
+210
+
+Deschlorokétamine
+2-phényl-(2-méthylamino)-cyclohexanone
+DXE
+
+211
+
+Phenétrazine
+3‐éthyl‐2‐phénylmorpholine
+
+212
+
+MT-45
+1-cyclohexyl-4-(1,2-diphényléthyl)pipérazine
+IC-6
+
+213
+
+1P-ETH-LAD
+N-éthyl-nor-1-propionyl diéthylamide de l’acide lysergique
+1P-ETH-LSD
+
+214
+
+5-MeO-DiBF
+[2-(5-méthoxy-1-benzofuran-3-yl)éthyl]bis(propan-2-yl)amine
+
+60
+
+O sur les tableaux des stupéfiants
+
+Numéro
+
+Désignation
+
+215
+
+N-benzylméphédrone
+1-(4-méthylphényl)-2-(benzylméthylamino)propan-1-one
+
+216
+
+4,4'-DMAR
+para-méthyl-4-méthylaminorex
+
+812.121.11
+
+61
+
+812.121.11
+
+Substances thérapeutiques
+
 Annexe 713
 (art. 2, al. 3)
 
@@ -7247,14 +7479,14 @@ sassafras, sous forme d’huile
 
 13
 
+62
+
 Mise à jour selon le ch. I al. 1 de l’O du DFI du 5 sept. 2014, en vigueur depuis le
 1er oct. 2014 (RO 2014 3011).
 
-59
-
 812.121.11
 
-Substances thérapeutiques
+O sur les tableaux des stupéfiants
 
 Annexe 8
 (art. 2, al. 4)
@@ -7301,8 +7533,6 @@ Ethiopie
 
 14
 
-60
-
 Guatemala
 Haïti
 Honduras
@@ -7334,3 +7564,11 @@ Venezuela
 
 Pays désignés comme tels par l’Organe international de contrôle des stupéfiants (OICS)
 de l’Organisation des Nations Unies ou par l’Union européenne.
+
+63
+
+812.121.11
+
+64
+
+Substances thérapeutiques
