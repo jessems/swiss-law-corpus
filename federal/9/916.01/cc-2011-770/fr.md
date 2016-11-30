@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2016-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161115-fr-pdf-a.pdf"
+version: "2016-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20161201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20161201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 15 novembre 2016)
+du 26 octobre 2011 (Etat le 1er décembre 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la
@@ -7866,8 +7866,11 @@ des céréales, des aliments pour animaux, des oléagineux,
 des marchandises dont les sous-produits de transformation
 servent à l’alimentation des animaux et des céréales secondaires
 pour l’alimentation humaine
-Numéro
-tarifaire
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 0505.9011
 0511.9919
@@ -7909,50 +7912,50 @@ tarifaire
 1104.1220
 39
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 4.70
 3.70
-8.00
-0.80
-7.00
-7.00
-0.70
-7.00
-7.00
-0.70
-8.00
+6.00 *
+0.60 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+6.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.40 *
-1.40 *
 1.20 *
-3.20 *
+1.20 *
+1.20
+3.20
 42.00
-0.25
-15.00 *
+0.00 *
+15.00
 16.00
 16.00
 0.20
 16.00
 3.00
-0.40 *
+0.35 *
 57.00
 16.00
-16.00 *
+14.00 *
+17.00
 17.00 *
+18.00
 19.00 *
-18.00 *
-21.00 *
-16.70
+14.70 *
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 0508.0091
 0708.9010
@@ -7993,23 +7996,17 @@ douane par tarifaire
 1103.2012
 1104.1290
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 4.70
-7.00
-0.80
-8.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-8.00
+5.00 *
+0.60 *
+6.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8020,9 +8017,9 @@ douane par tarifaire
 55.00
 51.50
 16.00
-0.20
+0.00 *
 43.00
-1.50 *
+1.50
 0.00
 0.00
 16.00
@@ -8030,13 +8027,19 @@ douane par tarifaire
 0.10
 16.00
 16.00
-14.00 *
-25.35 *
-15.00 *
-19.00 *
-13.70
-19.00 *
-20.35
+12.00 *
+25.35
+15.00
+17.00 *
+11.70 *
+17.00 *
+20.00 *
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 0511.9110
 0709.9991
@@ -8077,23 +8080,17 @@ douane par tarifaire
 1103.2022
 1104.1912
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 0.00
-15.00 *
-8.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-8.00
-0.80
+15.00
+6.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+6.00 *
+0.60 *
 0.00
 0.00
 0.00
@@ -8102,25 +8099,31 @@ douane par tarifaire
 16.00
 16.00
 16.00
-7.00 *
-14.00 *
+7.00
+14.00
 16.00
-3.75 *
+3.75
 16.00
 16.00
 16.00
 3.00
 0.00
 16.00
-14.00 *
+12.00 *
 16.00
-0.40 *
-17.00 *
+0.35 *
+17.00
 1.70
+20.00
 20.00 *
-20.30
-18.00 *
-19.00 *
+18.00
+17.00 *
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 0511.9911
 0712.9070
@@ -8161,60 +8164,59 @@ douane par tarifaire
 1103.2092
 1104.1922
 
-Droit de
-douane par
-100 kg brut
-(CHF)
-[1]
-
 3.70
-15.00 *
-8.00
-0.70
-7.00
-7.00
-0.70
-7.00
-7.00
-0.80
-8.00
+15.00
+6.00 *
+0.50 *
+5.00 *
+5.00 *
+0.50 *
+5.00 *
+5.00 *
+0.60 *
+6.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-14.00 *
-14.00 *
 12.00 *
-0.40 *
-2.10 *
-1.00
+12.00 *
+12.00
+0.40
+2.10
+0.00 *
 16.00
 0.00
 0.00
 7.00
 0.10
 16.00
-14.00 *
-0.40 *
+12.00 *
+0.35 *
 1.60
-19.00 *
+17.00 *
 19.00
-19.00 *
-27.50 *
+17.00 *
+27.50
 0.00
-21.00 *
-22.00 *
+19.00 *
+22.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 oct. 2016, en vigueur depuis le
-1er nov. 2016 (RO 2016 3577).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 nov. 2016, en vigueur depuis le
+1er déc. 2016 (RO 2016 4181).
 
 59
 
 916.01
 
-Numéro
-tarifaire
+Production agricole
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1104.1929
 1104.2320
@@ -8273,19 +8275,11 @@ tarifaire
 
 60
 
-Production agricole
-
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
-24.55 *
+24.55
 8.00
-24.55 *
+24.55
 2.70
-10.70
+8.70 *
 2.70
 0.00
 3.70
@@ -8335,6 +8329,12 @@ douane par tarifaire
 0.00
 0.00
 0.00
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1104.1993
 1104.2390
@@ -8391,15 +8391,9 @@ douane par tarifaire
 1512.1110
 1512.2910
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
-25.00 *
-30.40 *
-22.00 *
+23.00 *
+30.40
+22.00
 0.00
 0.00
 3.70
@@ -8451,6 +8445,12 @@ douane par tarifaire
 0.00
 0.00
 0.00
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1104.2220
 1104.2912
@@ -8507,15 +8507,9 @@ douane par tarifaire
 1512.1911
 1513.1110
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
-20.30
-18.00 *
-24.00 *
+20.00 *
+16.00 *
+22.00 *
 8.70
 9.70
 4.70
@@ -8567,6 +8561,12 @@ douane par tarifaire
 0.00
 0.00
 0.00
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1104.2230
 1104.2923
@@ -8623,13 +8623,7 @@ douane par tarifaire
 1512.1991
 1513.1911
 
-Droit de
-douane par
-100 kg brut
-(CHF)
-[1]
-
-16.70
+14.70 *
 0.70
 2.70
 10.70
@@ -8688,8 +8682,11 @@ douane par
 
 O sur les importations agricoles
 
-Numéro
-tarifaire
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1513.1991
 1514.1110
@@ -8712,12 +8709,6 @@ tarifaire
 3505.1010
 3823.1210
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8738,6 +8729,12 @@ douane par tarifaire
 0.00
 0.00
 3.70
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1513.2110
 1514.1910
@@ -8760,12 +8757,6 @@ douane par tarifaire
 3505.2010
 3823.1910
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8783,9 +8774,15 @@ douane par tarifaire
 0.00
 0.00
 8.00
-161.35 *
+161.25 *
 11.70
 0.00
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1513.2911
 1514.9110
@@ -8807,12 +8804,6 @@ douane par tarifaire
 2309.9082
 3809.1010
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8830,8 +8821,14 @@ douane par tarifaire
 0.00
 2.70
 3.00
-9.35 *
+8.80 *
 17.70
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1513.2991
 1514.9910
@@ -8853,12 +8850,6 @@ douane par tarifaire
 2309.9089
 3823.1110
 
-Droit de
-douane par
-100 kg brut
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8875,8 +8866,8 @@ douane par
 0.00
 7.00
 0.00
-9.35 *
-9.35 *
+8.80 *
+8.80 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
