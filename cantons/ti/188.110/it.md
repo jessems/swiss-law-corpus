@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "188.110"
 title: "Regolamento di applicazione della Legge organica patriziale"
 lang: "it"
-version: "2015-11-27"
-source: "https://www.lexfind.ch/tolv/102024/it"
+version: "2016-12-02"
+source: "https://www.lexfind.ch/tolv/102028/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19821"
 format: "pdf"
 ---
@@ -212,7 +212,7 @@ V. Base di computo
 (art. 27 cpv. 2 lett. a legge)
 1Sono computati i redditi netti conseguiti durante il penultimo esercizio contabile.
 Art. 23
-2L’aliquota applicata ai redditi di cui agli art. 19-22 è fissata al 4.9% del reddito netto.5
+2L’aliquota applicata ai redditi di cui agli art. 19-22 è fissata al 6.23% del reddito netto.5
 Art. 23a-23b
 
 …6
@@ -238,19 +238,22 @@ II) Alimentazione del fondo
 8
 Art. 23d 1Il fondo è alimentato dal Cantone con un apporto annuo massimo di 1’000’000.– di
 franchi.
-2L’importo non utilizzato a fine anno viene automaticamente trasposto contabilmente alla gestione
-corrente successiva.
+
 5
 
-Cpv. introdotto dal R 25.11.2015; in vigore dal 27.11.2015 - BU 2015, 520.
+Cpv. modificato dal R 30.11.2016; in vigore dal 2.12.2016 - BU 2016, 499; precedente modifica: BU 2015,
+520.
+6
 Art. abrogati dal R 25.11.2015; in vigore dal 27.11.2015 - BU 2015, 520; precedente modifica: BU 2012,
 508.
 7
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 8
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-6
 
+2L’importo non utilizzato a fine anno viene automaticamente trasposto contabilmente alla gestione
+
+corrente successiva.
 III) Interventi oggetto di incentivi
 9
 Art. 23e 1Sono oggetto di incentivi gli interventi di gestione e manutenzione del territorio aventi lo
@@ -301,8 +304,6 @@ e i rapporti commissionali.
 4La Commissione di cui all’art. 27b cpv. 1 della legge sottopone con proprio preavviso la decisione di
 incentivo al Dipartimento delle istituzioni.
 VI) Versamento degli incentivi
-(art. 27b cpv. 2 legge)
-
 9
 
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
@@ -311,8 +312,8 @@ Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 10
 
+(art. 27b cpv. 2 legge)
 12
-
 Art. 23h 1Gli incentivi sono versati sulla base della presentazione della liquidazione corredata dagli
 attestati di pagamento e da una dichiarazione o rapporto di collaudo degli interventi eseguiti.
 2È data la facoltà di versamento di acconti sulla base di corrispondenti liquidazioni parziali.
@@ -363,13 +364,14 @@ l’allestimento e l’aggiornamento del registro dei patrizi, dei votanti e dei
 della legge federale sull’armonizzazione dei registri e concernente la banca dati movimento della
 13
 popolazione del 5 giugno 2000 e l’art. 30 cpv. 1 del regolamento di applicazione.
-TITOLO VII
+
 12
 13
 
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 Cpv. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 
+TITOLO VII
 Del coordinamento
 Commissione di coordinamento (art. 129 cpv. 2 legge)
 1La Commissione di cui all’art. 129 della legge è composta da 6 membri e un Presidente
