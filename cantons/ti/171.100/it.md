@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "171.100"
 title: "Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato"
 lang: "it"
-version: "2015-04-17"
-source: "https://www.lexfind.ch/tolv/105105/it"
+version: "2016-12-02"
+source: "https://www.lexfind.ch/tolv/105111/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20102"
 format: "pdf"
 ---
@@ -1096,8 +1096,8 @@ presentare una proposta d’ordine o per fatto personale.
 che un deputato si veda attribuire durante le deliberazioni giudizi od opinioni manifestamente
 diversi o contrari ai propri.
 7Le dichiarazioni di voto sono limitate a 1 minuto.
-Modalità dell’intervento
 
+Modalità dell’intervento
 Art. 129 1L’oratore deve attenersi all’argomento in discussione e astenersi da manifeste
 ripetizioni.
 2In caso di inosservanza di questa norma, il Presidente lo richiama all’ordine. Se il deputato non vi
@@ -1156,12 +1156,11 @@ decisa l’urgenza: in tal caso il Gran Consiglio può deliberare immediatamente
 Emendamento
 Art. 136 1L’emendamento è la proposta, formulata da un deputato o dal Consiglio di Stato,
 intesa a modificare il progetto in discussione.
+
 2Gli emendamenti devono essere presentati per iscritto entro le ore 12:00 del primo giorno della
+
 seduta.
-
-3Non
-
-possono essere presentati emendamenti al testo di un’iniziativa elaborata; è invece
+3Non possono essere presentati emendamenti al testo di un’iniziativa elaborata; è invece
 consentito presentare emendamenti al testo di un controprogetto all’iniziativa.
 4Su decisione dell’Ufficio presidenziale ed eventualmente su richiesta della Commissione
 competente, gli emendamenti devono essere presentati 3 giorni prima dell’inizio della seduta. Gli
@@ -1213,10 +1212,10 @@ complesso del progetto come elaborato dal Gran Consiglio.
 deliberazioni.
 5Al termine della votazione sul complesso, il Presidente, quando occorre, domanda al Consiglio di
 Stato se intende chiedere una seconda lettura.
+
 Commissione di redazione
 Art. 141 1Chiusa la discussione sul complesso e prima della votazione finale, salvo che il
 progetto iniziale non sia stato variato, oppure che il Gran Consiglio decida altrimenti, ogni disegno
-
 di riforma costituzionale, di legge o di decreto legislativo di carattere obbligatorio generale può
 essere sottoposto a una Commissione di redazione perché sia riveduto o coordinato.
 2La Commissione di redazione si compone del relatore della Commissione e di almeno 2 deputati.
@@ -1259,7 +1258,7 @@ Modo di votazione, maggioranza assoluta,
 computo dei voti, pubblicazione dei risultati
 Art. 146 1La votazione avviene in modo manifesto, a meno che la legge preveda lo scrutinio
 segreto.
-2Su richiesta di almeno 10 deputati o di un gruppo, la votazione si fa per appello nominale.
+2…1
 3La maggioranza assoluta equivale alla metà più 1 dei membri del Gran Consiglio.
 4La maggioranza assoluta dei votanti equivale al numero di voti che, raddoppiato, dà un totale
 superiore di almeno un’unità a quello dei voti computabili.
@@ -1270,13 +1269,15 @@ deputati e il risultato della votazione appaiono su tabelloni elettronici.
 7Il risultato della votazione è pubblicato sotto forma di elenco nominativo; in forma cartacea solo
 quello sul complesso.
 8In caso di difetto dei dispositivi elettronici, la votazione avviene per appello nominale.
+1
+
+Cpv. abrogato dalla L 10.10.2016; in vigore dal 2.12.2016 - BU 2016, 485.
+
 Votazione eventuale
 Art. 147 1Quando vi sono più proposte, si procede per votazione eventuale.
 2Si mettono in votazione globalmente tutte le proposte, eliminando, in ogni susseguente
 votazione, quella che ha raggiunto il minor numero di voti affermativi.
-
 3In caso di parità, per determinare l’esclusa, si procede contrapponendo in votazione le proposte
-
 interessate. In caso di ulteriore parità si procede col sorteggio.
 4La proposta che ha raggiunto il maggior numero di consensi va messa in votazione finale.
 
@@ -1329,16 +1330,15 @@ presidenziale. Alla nomina si applica, per analogia, l’art. 88 della presente 
 2Gli altri funzionari sono nominati dall’Ufficio presidenziale.
 3Riservato il cpv. 4, le decisioni riguardanti il rapporto d’impiego dei funzionari del Gran Consiglio,
 nonché i procedimenti amministrativi e disciplinari nei loro confronti, sono di competenza
+
 dell’Ufficio presidenziale. Esso può avvalersi della collaborazione dei servizi dell’amministrazione
 cantonale.
 4Le decisioni riguardanti la disdetta del rapporto d’impiego del Segretario generale del Gran
 Consiglio sono di competenza del Gran Consiglio, su proposta dell’Ufficio presidenziale. Il Gran
 Consiglio decide, a scrutinio segreto, a maggioranza assoluta dei presenti.
-
 5Contro le decisioni di cui al presente articolo è dato ricorso al Tribunale cantonale amministrativo.
 6Il ricorso contro la disdetta non ha effetto sospensivo.
 7Rimane riservata l’applicazione dell’art. 91 della legge sulla procedura amministrativa del 24
-
 settembre 2013 in caso di disdetta ingiustificata.
 
 TITOLO XIV
@@ -1384,6 +1384,7 @@ Presidente e dal Segretario generale.
 di Stato.
 3I verbali del Gran Consiglio sono pubblici.
 Accesso alla documentazione del Gran Consiglio
+
 Art. 158 1Alla documentazione hanno accesso i deputati, i membri del Consiglio di Stato e i
 funzionari da quest’ultimo autorizzati. Sono riservate le disposizioni riguardanti l’accesso ai verbali
 e alla documentazione delle Commissioni parlamentari e dell’Ufficio presidenziale.
@@ -1391,7 +1392,6 @@ e alla documentazione delle Commissioni parlamentari e dell’Ufficio presidenzi
 tutelano la confidenzialità e la protezione dei dati.
 3Terzi possono richiedere l’accesso a documenti ufficiali conformemente alla legge
 sull’informazione e sulla trasparenza dello Stato del 15 marzo 2011. Le domande di accesso
-
 devono essere inoltrate all’Ufficio presidenziale o, trattandosi di documenti commissionali, alla
 Commissione interessata.
 Altri diritti dei deputati
@@ -1436,17 +1436,17 @@ di gruppo indennizzabili e vigila sulla corretta applicazione di queste norme.
 
 TITOLO XVI
 Disposizioni finali e abrogative
+
 Abrogazione
 Art. 167 È abrogata la legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato del 17
 dicembre 2002.
 Entrata in vigore
-
 Art. 168 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
-1
+2
 pubblicata nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.
 
 ––––––––Pubblicata nel BU 2015, 101.
 
-1
+2
 
 Entrata in vigore: 17 aprile 2015 - BU 2015, 101.
