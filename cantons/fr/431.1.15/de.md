@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze 2016/17 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
+title: "Verordnung über die Beschränkung der Studienplätze 2017/18 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "de"
-version: "2016-01-12"
-source: "https://www.lexfind.ch/tolv/32095/de"
+version: "2016-12-05"
+source: "https://www.lexfind.ch/tolv/32098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
 
 431.1.15
 Verordnung
-vom 12. Januar 2016
+vom 5. Dezember 2016
 
-über die Beschränkung der Studienplätze 2016/17 für den
+über die Beschränkung der Studienplätze 2017/18 für den
 Studiengang Bachelor of Science in Sport- und
 Bewegungswissenschaften an der Universität Freiburg
 
@@ -28,11 +28,11 @@ Diese Studienrichtung, die dem Departement für Medizin angegliedert ist,
 erfreut sich eines grossen Interesses. Jedes Jahr stellen bis 30. April mehr
 als 100 Studienanwärterinnen und -anwärter ein Zulassungsgesuch für das
 kommende Studienjahr.
-Die Sportinfrastrukturen auf der Pérolles-Ebene und deren Umgebung
+Die Sportinfrastrukturen auf der Pérolles-Ebene und in ihrer Umgebung
 erlauben es nicht, jährlich mehr als 50 Studierende aufzunehmen, wenn die
 Sicherheitsnormen in der Organisation der praktisch-methodischen Kurse
-respektiert werden sollen. Deshalb ist eine Beschränkung der Studienplätze
-notwendig.
+eingehalten werden sollen. Deshalb ist eine Beschränkung der
+Studienplätze notwendig.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -40,9 +40,9 @@ Art. 1
 
 Geltungsbereich und Zweck
 
-1 Diese Verordnung gilt für alle Studienanwärterinnen und –anwärter, die
+1 Diese Verordnung gilt für alle Studienanwärterinnen und -anwärter, die ab
 
-ab Herbstsemester 2016 ein Studienprogramm des Bachelor of Science in
+dem Herbstsemester 2017 ein Studienprogramm des Bachelor of Science in
 SBW (Hauptfach oder Nebenfach) an der Universität Freiburg beginnen
 möchten.
 2 Die Verordnung regelt die Beschränkung der Studienplätze und das
@@ -52,13 +52,29 @@ Auswahlverfahren.
 
 Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
-Art. 2
-
 431.1.15
+
+3 Die Verordnung gilt nicht für Studienanwärterinnen und -anwärter, die ein
+
+Studienprogramm des Bachelor of Science in SBW (Hauptfach oder
+Nebenfach) an der Universität Freiburg fortsetzten möchten, für welches
+das Volumen der verbleibenden Kurse der praktisch-methodischen
+Ausbildung von der Mathematisch-Naturwissenschaftlichen Fakultät als
+unbedeutend
+beurteilt
+wird.
+In
+diesem
+Fall
+können
+die
+Studienanwärterinnen und -anwärter ungeachtet der Aufnahmekapazität
+nach Artikel 2 zugelassen werden.
+Art. 2
 
 Aufnahmekapazität
 
-Für das akademische Jahr 2016/17 wird die Aufnahmekapazität auf 50 neue
+Für das akademische Jahr 2017/18 wird die Aufnahmekapazität auf 50 neue
 Studienplätze für alle SBW-Studienprogramme festgelegt.
 Art. 3
 
@@ -94,31 +110,30 @@ werden Unredlichkeiten nach Abschluss des Tests festgestellt, so gilt ein
 Testergebnis von null Punkten.
 4 Studienanwärterinnen und -anwärter, die mit der gegen sie verhängten
 Massnahme nicht einverstanden sind, können vom Departement für
-Medizin eine Verfügung verlangen, gegen die Beschwerde eingereicht
-werden kann.
-Art. 5
+Medizin eine beschwerdefähige Verfügung verlangen.
 
-Beschränkung der Studierendenzahl, Zulassungsentscheid und
-Bestätigung des Studienplatzes
-1 Übersteigt die Anzahl Studienanwärterinnen und -anwärter, die den
-TKMF bestanden haben, die Anzahl der zur Verfügung stehenden
-Studienplätze, so werden die Plätze in der Reihenfolge der beim TKMF
-erzielten Resultate zugeteilt.
-2 Der Entscheid über die Zuteilung eines Studienplatzes wird den
-Studienanwärterinnen und -anwärtern bis spätestens 30. Juli 2016
 2
 
 Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 431.1.15
 
-schriftlich vom Dekanat der Mathematisch-Naturwissenschaftlichen
-Fakultät mitgeteilt.
-3 Die Zuteilung eines Studienplatzes erfolgt unter dem Vorbehalt, dass alle
-übrigen allgemeinen Zulassungsbedingungen der Universität Freiburg
-erfüllt sind. Die Dienststelle für Zulassung und Einschreibung erlässt ihren
-Entscheid unabhängig von dem in dieser Verordnung beschriebenen
-Verfahren.
+Art. 5
+
+Beschränkung der Studierendenzahl, Zulassungsentscheid und
+Bestätigung des Studienplatzes
+1 Übersteigt die Anzahl Studienanwärterinnen und -anwärter, die den
+TKMF bestanden haben, die Anzahl zur Verfügung stehender
+Studienplätze, so werden die Plätze in der Reihenfolge der beim TKMF
+erzielten Resultate zugeteilt.
+2 Der Entscheid über die Zuteilung eines Studienplatzes wird den
+Studienanwärterinnen und -anwärtern bis spätestens 30. Juli 2017 vom
+Dekanat der Mathematisch-Naturwissenschaftlichen Fakultät schriftlich
+mitgeteilt.
+3 Damit ein Studienplatz zugeteilt werden kann, müssen alle übrigen
+allgemeinen Zulassungsbedingungen der Universität Freiburg erfüllt sein.
+Die Dienststelle für Zulassung und Einschreibung erlässt ihren Entscheid
+unabhängig vom Verfahren, das in dieser Verordnung beschrieben wird.
 4 Wer den Studienplatz beanspruchen möchte, muss dies dem Dekanat
 innert zehn Tagen nach Erhalt des Entscheids über die Zuteilung eines
 Studienplatzes bestätigen; das Verfahren wird auf dem Entscheid
@@ -127,59 +142,52 @@ beschrieben.
 Studienplatzes als aufgehoben, und der Studienplatz ist wieder verfügbar.
 Dasselbe gilt, wenn die Bedingungen nach Absatz 3 nicht erfüllt sind.
 6 Der so frei gewordene Studienplatz wird derjenigen Person zugeteilt, die
-unter den nicht ausgewählten Studienanwärterinnen und -anwärtern das
-beste Ergebnis erzielt hat.
+von den nicht ausgewählten Studienanwärterinnen und Studienanwärtern
+das beste Ergebnis erzielt hat.
 Art. 6
+
 Gültigkeit des TKMF
-Ein bestandener TKMF 2016 ist ausschliesslich für einen Studienbeginn im
-Herbst 2016 gültig. Er kann nicht auf das folgende akademische Jahr
+
+Ein bestandener TKMF 2017 ist ausschliesslich für einen Studienbeginn im
+Herbst 2017 gültig. Er kann nicht auf das folgende akademische Jahr
 übertragen werden.
 Art. 7
-
 Wiederholung des TKMF
-
-1
-
-Die Studienanwärterinnen und -anwärter, die aufgrund der am TKMF
+1 Die Studienanwärterinnen und -anwärter, die aufgrund der am TKMF
 erzielten Resultate nicht zu einem Studienprogramm in SBW zugelassen
-sind, werden über mögliche alternative Studienrichtungen informiert und
-darüber in Kenntnis gesetzt, welche Formalitäten sie erledigen müssen.
+werden, werden über mögliche alternative Studienrichtungen informiert
+und darüber in Kenntnis gesetzt, welche Formalitäten sie erledigen müssen.
 Artikel 5 Abs. 3 bleibt vorbehalten.
 2 Die Studienanwärterin oder der Studienanwärter kann sich frühestens im
-darauffolgenden Jahr, für ein zweites und letztes Mal, für den TKMF
+darauffolgenden Jahr für ein zweites und letztes Mal für den TKMF
 einschreiben.
-Art. 8
-Datum des TKMF
-Der TKMF findet am 4. und 5. Juli 2016 statt.
-Art. 9
-
-Rechtsmittel
-
-1
-
-Gegen Entscheide des Dekanats kann bei der Rekurskommission der
-Mathematisch-Naturwissenschaftlichen Fakultät Beschwerde eingereicht
-werden.
 
 3
 
 Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
+Art. 8
+
 431.1.15
 
-2 Gegen Entscheide der Dienststelle für Zulassung und Einschreibung kann
+Datum des TKMF
 
+Der TKMF findet am 3. und 4. Juli 2017 statt.
+Art. 9
+Rechtsmittel
+1 Gegen Entscheide des Dekanats kann bei der Rekurskommission der
+Mathematisch-Naturwissenschaftlichen Fakultät Beschwerde eingereicht
+werden.
+2 Gegen Entscheide der Dienststelle für Zulassung und Einschreibung kann
 beim Rektorat Beschwerde eingereicht werden.
 3 Gegen Entscheide des Rektorats kann bei der Rekurskommission der
 Universität Freiburg Beschwerde eingereicht werden.
 Art. 10
-
 Aufhebung bisherigen Rechts
-
-Die Verordnung vom 4. November 2014 über die Beschränkung der
-Studienplätze 2015/16 für den Studiengang des Bachelor of Science in
-Sport- und Bewegungswissenschaften an der Universität Freiburg (SGF
-431.1.15, vorher 431.72) wird aufgehoben.
+Die Verordnung vom 12. Januar 2016 über die Beschränkung der
+Studienplätze für den Studiengang Bachelor of Science in Sport- und
+Bewegungswissenschaften an der Universität Freiburg im akademischen
+Jahr 2016/17 (SGF 431.1.15) wird aufgehoben.
 Art. 11
 
 Inkrafttreten
