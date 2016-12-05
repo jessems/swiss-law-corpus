@@ -4,8 +4,8 @@ sr: "0.672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356"
 title: "Abkommen vom 7. September 1987 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (mit Prot. und Briefwechsel)"
 lang: "de"
-version: "2012-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20121204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20121204-de-pdf-a.pdf"
+version: "2016-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20161206/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20161206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 19. September 19881
 Ratifikationsurkunden ausgetauscht am 2. Mai 1989
 In Kraft getreten am 2. Mai 1989
 
-(Stand am 4. Dezember 2012)
+(Stand am 6. Dezember 2016)
 
 Der Schweizerische Bundesrat
 und
@@ -31,6 +31,7 @@ die Regierung des Königreichs Norwegen
 vom Wunsche geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf
 dem Gebiete der Steuern vom Einkommen und vom Vermögen abzuschliessen,
 haben folgendes vereinbart:
+
 Art. 1
 
 Persönlicher Geltungsbereich
@@ -130,7 +131,8 @@ Aufgehoben durch Art. 1 Ziff. 4 des Prot. vom 12. April 2005, von der BVers gene
 am 14. Dez. 2005 und mit Wirkung seit 20. Dez. 2005 (AS 2006 237 235;
 BBl 2005 4017).
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
 0.672.959.81
 
@@ -159,8 +161,8 @@ wird ausschliesslich zwischen Orten im anderen Vertragsstaat betrieben;
 i)8
 
 bedeutet der Ausdruck «zuständige Behörde»:
-(i) in Norwegen: der Finanzminister oder sein bevollmächtigter Vertreter;
-(ii) in der Schweiz: der Direktor der Eidgenössischen Steuerverwaltung
+(i) in Norwegen: der Finanzminister oder sein bevollmächtigter Vertreter,
+(ii) in der Schweiz: der Vorsteher des Eidgenössischen Finanzdepartements
 oder sein bevollmächtigter Vertreter.
 
 2. Bei der Anwendung des Abkommens durch einen Vertragsstaat hat, wenn der
@@ -183,8 +185,8 @@ gilt folgendes:
 
 Fassung gemäss Art. 2 Ziff. 1 des Prot. vom 12. April 2005, von der BVers genehmigt am
 14. Dez. 2005 und in Kraft seit 20. Dez. 2005 (AS 2006 237 235; BBl 2005 4017).
-Fassung gemäss Art. 2 Ziff. 2 des Prot. vom 12. April 2005, von der BVers genehmigt am
-14. Dez. 2005 und in Kraft seit 20. Dez. 2005 (AS 2006 237 235; BBl 2005 4017).
+Fassung gemäss Art. I des Prot. vom 4. Sept. 2015, von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 6. Dez. 2016 (AS 2016 5295 5293; BBl 2015 7765).
 
 3
 
@@ -195,7 +197,8 @@ Doppelbesteuerung
 a)
 
 die Person gilt als in dem Staat ansässig, in dem sie über eine ständige
-Wohnstätte verfügt; verfügt sie in beiden Staaten über eine ständige Wohnstätte, so gilt sie als in dem Staat ansässig, zu dem sie die engeren persönlichen und wirtschaftlichen Beziehungen hat (Mittelpunkt der Lebensinteressen);
+Wohnstätte verfügt; verfügt sie in beiden Staaten über eine ständige
+Wohnstätte, so gilt sie als in dem Staat ansässig, zu dem sie die engeren persönlichen und wirtschaftlichen Beziehungen hat (Mittelpunkt der Lebensinteressen);
 
 b)
 
@@ -259,7 +262,8 @@ f)
 
 ein Bergwerk, ein Öl- oder Gasvorkommen, einen Steinbruch oder eine andere Stätte der Ausbeutung von Bodenschätzen.
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
 0.672.959.81
 
@@ -360,7 +364,8 @@ Gewinnaufteilung muss jedoch derart sein, dass das Ergebnis mit den Grundsätzen
 dieses Artikels übereinstimmt.
 6
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
 0.672.959.81
 
@@ -398,7 +403,6 @@ Kontrolle oder dem Kapital eines Unternehmens eines Vertragsstaats und eines Unt
 und in diesen Fällen die beiden Unternehmen in ihren kaufmännischen oder finanziellen Beziehungen an vereinbarte oder auferlegte Bedingungen gebunden sind, die
 von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren
 würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese Bedingungen
-
 9
 10
 
@@ -473,7 +477,8 @@ Fassung gemäss Art. I des Prot. vom 31. Aug. 2009, von der BVers genehmigt am
 Fassung gemäss Art. 4 Ziff. 2 des Prot. vom 12. April 2005, von der BVers genehmigt am
 14. Dez. 2005 und in Kraft seit 20. Dez. 2005 (AS 2006 237 235; BBl 2005 4017).
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
 0.672.959.81
 
@@ -559,7 +564,8 @@ Seeschiffen oder Luftfahrzeugen, die im internationalen Verkehr betrieben werden
 Fassung gemäss Art. 5 des Prot. vom 12. April 2005, von der BVers genehmigt am
 14. Dez. 2005 und in Kraft seit 20. Dez. 2005 (AS 2006 237 235; BBl 2005 4017).
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
 0.672.959.81
 
@@ -609,7 +615,6 @@ bezogenen Vergütungen im anderen Staat besteuert werden.
 2. Ungeachtet des Absatzes 1 können Vergütungen, die eine in einem Vertragsstaat
 ansässige Person für eine im anderen Vertragsstaat ausgeübte unselbständige Arbeit
 bezieht, nur im erstgenannten Staat besteuert werden, wenn
-
 11
 
 0.672.959.81
@@ -663,7 +668,8 @@ Fassung gemäss Art. 6 Ziff. 1 des Prot. vom 12. April 2005, von der BVers geneh
 Eingefügt durch Art. 6 Ziff. 2 des Prot. vom 12. April 2005, von der BVers genehmigt am
 14. Dez. 2005 und in Kraft seit 20. Dez. 2005 (AS 2006 237 235; BBl 2005 4017).
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
 Art. 1818
 
@@ -715,7 +721,6 @@ in diesem Staat besteuert werden.
 Sinne des Artikels 6 Absatz 2 nicht anzuwenden, wenn der in einem Vertragsstaat
 ansässige Empfänger im anderen Vertragsstaat eine gewerbliche Tätigkeit durch
 eine dort gelegene Betriebsstätte oder eine selbständige Arbeit durch eine dort
-gelegene feste Einrichtung ausübt und die Rechte oder Vermögenswerte, für die die
 18
 
 Fassung gemäss Art. II des Prot. vom 31. Aug. 2009, von der BVers genehmigt am
@@ -727,6 +732,7 @@ Fassung gemäss Art. II des Prot. vom 31. Aug. 2009, von der BVers genehmigt am
 
 Doppelbesteuerung
 
+gelegene feste Einrichtung ausübt und die Rechte oder Vermögenswerte, für die die
 Einkünfte gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehören. In diesem Fall ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
 Art. 22
 
@@ -771,7 +777,8 @@ Ursprünglich Abs. 1–2. Fassung gemäss Art. 8 Ziff. 1 des Prot. vom 12. April
 der BVers genehmigt am 14. Dez. 2005 und in Kraft seit 20. Dez. 2005
 (AS 2006 237 235; BBl 2005 4017).
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
 b)
 
@@ -866,9 +873,10 @@ Staat keiner Besteuerung oder damit zusammenhängenden Verpflichtung unterworfen
 Eingefügt durch Art. III des Prot. vom 31. Aug. 2009, von der BVers genehmigt am
 18. Juni 2010 und in Kraft seit 22. Dez. 2010 (AS 2011 197 195; BBl 2010 1151).
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
-Art. 2523
+Art. 25
 
 0.672.959.81
 
@@ -879,7 +887,7 @@ beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden
 diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaats, in dem sie ansässig ist, oder, sofern ihr Fall von
 Artikel 24 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaats unterbreiten, dessen Staatsangehöriger sie ist. Der Fall muss innerhalb von drei Jahren
 nach Empfang der ersten Mitteilung der Massnahme unterbreitet werden, die zu
-einer dem Abkommen nicht entsprechenden Besteuerung führt.24
+einer dem Abkommen nicht entsprechenden Besteuerung führt.23
 2. Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst
 nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung
 vermieden wird.
@@ -891,32 +899,27 @@ Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
 Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung
 zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durchgeführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten
 besteht.
-Art. 2625
+5.24 Wenn:
+a)
 
-Informationsaustausch
+eine Person der zuständigen Behörde eines Vertragsstaats gemäss Absatz 1
+einen Fall mit der Begründung unterbreitet hat, dass die Massnahmen eines
+Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung geführt haben, die diesem Abkommen nicht entspricht; und
 
-1. Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
-die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung
-des innerstaatlichen Rechts betreffend die unter das Abkommen fallenden Steuern
-voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung
-nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1
-nicht eingeschränkt.
+b)
 
-23
+die zuständigen Behörden nicht in der Lage sind, innerhalb von drei Jahren
+ab der Vorlage des Falls an die zuständige Behörde des anderen Vertragsstaats eine einvernehmliche Lösung im Sinne des Absatzes 2 herbeizuführen;
 
+sind alle ungelösten Streitpunkte des Falls auf Ersuchen der Person einem Schiedsverfahren zuzuleiten. Diese ungelösten Streitpunkte dürfen jedoch dann nicht einem
+Schiedsverfahren zugeleitet werden, wenn in dieser Angelegenheit bereits eine
+Entscheidung durch ein Gericht oder ein Verwaltungsgericht eines der beiden Staa23
 24
-25
 
-Art. IV des Prot. vom 31. Aug. 2009 (AS 2011 197; BBl 2010 1151):
-«Sollte Norwegen nach der Unterzeichnung des Protokolls eine Schiedsklausel in einem
-seiner Doppelbesteuerungsabkommen vereinbaren, so wird die norwegische Regierung
-jene der Schweizerischen Eidgenossenschaft schriftlich informieren und in Verhandlungen mit der Regierung der Schweizerischen Eidgenossenschaft zur Aufnahme einer
-Schiedsklausel im vorliegenden Abkommen zur Vermeidung der Doppelbesteuerung auf
-dem Gebiete der Steuern vom Einkommen und vom Vermögen treten.»
 Fassung des Satzes gemäss Art. 9 des Prot. vom 12. April 2005, von der BVers genehmigt
 am 14. Dez. 2005 und in Kraft seit 20. Dez. 2005 (AS 2006 237 235; BBl 2005 4017).
-Fassung gemäss Art. V des Prot. vom 31. Aug. 2009, von der BVers genehmigt am
-18. Juni 2010 und in Kraft seit 22. Dez. 2010 (AS 2011 197 195; BBl 2010 1151).
+Eingefügt durch Art. II des Prot. vom 4. Sept. 2015, von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 6. Dez. 2016 (AS 2016 5295 5293; BBl 2015 7765).
 
 17
 
@@ -924,18 +927,65 @@ Fassung gemäss Art. V des Prot. vom 31. Aug. 2009, von der BVers genehmigt am
 
 Doppelbesteuerung
 
+ten ergangen ist. Sofern nicht eine vom Fall unmittelbar betroffene Person die Verständigungsregelung zur Umsetzung des Schiedsspruchs ablehnt oder die zuständigen Behörden sich nicht innerhalb von sechs Monaten nach Bekanntgabe des
+Schiedsspruchs auf eine abweichende Lösung einigen, ist dieser Schiedsspruch für
+beide Vertragsstaaten bindend und ungeachtet der Fristen ihres innerstaatlichen
+Rechts umzusetzen.
+6.25 Absatz 5 ist nicht anwendbar, wenn:
+a)
+
+sich die zuständigen Behörden vor dem Beginn des Schiedsverfahrens darauf einigen, dass sich der vorliegende Fall nicht für ein solches Verfahren
+eignet; oder
+
+b)
+
+der vorliegende Fall missbräuchliche Transaktionen mit der Absicht der Erlangung von nicht vorgesehenen Abkommensvorteilen betrifft, auf welche
+innerstaatliche Missbrauchsvorschriften Anwendung finden.
+
+7.26 Die Vertragsstaaten können der nach Absatz 5 gebildeten Schiedsstelle die für
+die Durchführung des Schiedsverfahrens erforderlichen Informationen zugänglich
+machen. Die Mitglieder der Schiedsstelle unterliegen hinsichtlich dieser Informationen den Geheimhaltungsvorschriften nach Artikel 26 Absatz 2.
+8.27 Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie das Verfahren nach den Absätzen 5, 6 und 7 durchzuführen ist.
+Art. 2628
+
+Informationsaustausch
+
+1. Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
+die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung
+des innerstaatlichen Rechts über Steuern jeder Art und Bezeichnung, die für Rechnung der Vertragsstaaten, ihrer politischen Unterabteilungen oder ihrer lokalen
+Körperschaften erhoben werden, voraussichtlich erheblich sind, soweit die diesem
+Recht entsprechende Besteuerung nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch die Artikel 1 und 2 nicht eingeschränkt.
 2. Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso
-geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen und dürfen nur den Personen oder Behörden (einschliesslich
-der Gerichte und der Verwaltungsbehörden) zugänglich gemacht werden, die mit der
+geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen; sie dürfen nur den Personen oder Behörden, einschliesslich
+der Gerichte und der Verwaltungsbehörden, zugänglich gemacht werden, die mit der
 Veranlagung oder der Erhebung, mit der Vollstreckung oder der Strafverfolgung
 oder mit der Entscheidung von Rechtsmitteln hinsichtlich der in Absatz 1 genannten
-Steuern oder mit der Aufsicht darüber befasst sind. Diese Personen oder Behörden
-dürfen die Informationen nur für diese Zwecke verwenden. Sie dürfen die Informationen in einem öffentlichen Gerichtsverfahren oder in einer Gerichtsentscheidung
-offenlegen. Ungeachtet der vorstehenden Bestimmungen kann ein Vertragsstaat die
-erhaltenen Informationen für andere Zwecke verwenden, wenn solche Informationen
-nach dem Recht beider Staaten für solche andere Zwecke verwendet werden dürfen
-und die zuständige Behörde desjenigen Staates, der die Informationen erteilt hat,
-dieser anderen Verwendung zustimmt.
+Steuern oder mit der Aufsicht über die vorgenannten Personen oder Behörden befasst sind. Diese Personen oder Behörden dürfen die Informationen nur für diese
+Zwecke verwenden. Sie können die Informationen in einem öffentlichen Gerichts25
+26
+27
+28
+
+18
+
+Eingefügt durch Art. II des Prot. vom 4. Sept. 2015, von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 6. Dez. 2016 (AS 2016 5295 5293; BBl 2015 7765).
+Eingefügt durch Art. II des Prot. vom 4. Sept. 2015, von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 6. Dez. 2016 (AS 2016 5295 5293; BBl 2015 7765).
+Eingefügt durch Art. II des Prot. vom 4. Sept. 2015, von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 6. Dez. 2016 (AS 2016 5295 5293; BBl 2015 7765).
+Fassung gemäss Art. IV des Prot. vom 4. Sept. 2015, von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 6. Dez. 2016 (AS 2016 5295 5293; BBl 2015 7765).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
+
+0.672.959.81
+
+verfahren oder in einer Gerichtsentscheidung offenlegen. Ungeachtet der vorstehenden Bestimmungen kann ein Vertragsstaat die erhaltenen Informationen für andere
+Zwecke verwenden, wenn solche Informationen nach dem Recht beider Staaten für
+solche andere Zwecke verwendet werden können und die zuständige Behörde des
+übermittelnden Staates dieser anderen Verwendung zustimmt.
 3. Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vertragsstaat:
 a)
 
@@ -944,34 +994,22 @@ Verwaltungspraxis dieses oder des anderen Vertragsstaats abweichen;
 
 b)
 
-Informationen zu erteilen, die nach den Gesetzen oder auf dem üblichen
-Verwaltungsweg dieses oder des anderen Vertragsstaats nicht beschafft werden können;
+Informationen zu erteilen, die nach den Gesetzen oder im üblichen Verwaltungsverfahren dieses oder des anderen Vertragsstaats nicht beschafft werden können;
 
 c)
 
 Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbeoder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder
 deren Erteilung dem Ordre public widerspräche.
 
-4. Ersucht ein Vertragsstaat gemäss diesem Artikel um Informationen, so nutzt der
-andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung der erbetenen Informationen, selbst wenn dieser andere Staat diese Informationen für seine eigenen steuerlichen Zwecke nicht benötigt. Die im vorhergehenden
-Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, wobei
-diese jedoch nicht so auszulegen sind, dass ein Vertragsstaat die Erteilung von
-Informationen nur deshalb ablehnen kann, weil er kein innerstaatliches steuerliches
-Interesse an solchen Informationen hat.
+4. Ersucht ein Vertragsstaat um Informationen nach diesem Artikel, so nutzt der
+andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung dieser Informationen, selbst wenn dieser andere Staat sie für seine eigenen
+steuerlichen Zwecke nicht benötigt. Die im vorstehenden Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, die jedoch in keinem Fall so
+auszulegen sind, dass ein Vertragsstaat die Erteilung von Informationen nur deshalb
+ablehnen kann, weil er kein innerstaatliches Interesse an solchen Informationen hat.
 5. Absatz 3 ist in keinem Fall so auszulegen, als könne ein Vertragsstaat die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer
 Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder
-Treuhänder befinden oder weil sie sich auf das Eigentum an einer Person beziehen.
-Ungeachtet des Absatzes 3 oder entgegenstehender Bestimmungen des innerstaatlichen Rechts verfügen die Steuerbehörden des ersuchten Vertragsstaats deshalb über
-die Befugnis, die Offenlegung der in diesem Absatz genannten Informationen
-durchzusetzen.
-
-18
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
-
+Treuhänder befinden oder weil sie sich auf Eigentumsrechte an einer Person beziehen.
 Art. 27
-
-0.672.959.81
 
 Diplomaten und Konsularbeamte
 
@@ -983,7 +1021,13 @@ Beamten und für Personen, die Mitglieder einer diplomatischen Mission, einer
 konsularischen Vertretung oder einer ständigen Vertretung eines dritten Staates sind
 und die sich in einem Vertragsstaat aufhalten und in keinem der Vertragsstaaten für
 die Zwecke der Steuern vom Einkommen oder Vermögen als ansässig gelten.
-Art. 2826
+
+19
+
+0.672.959.81
+Art. 2829
+
+Doppelbesteuerung
 
 Erstattung von Quellensteuern
 
@@ -997,7 +1041,7 @@ Antrag zu erstatten, soweit ihre Erhebung durch das Abkommen eingeschränkt ist.
 sind.
 4. Die zuständigen Behörden der Vertragsstaaten können in gegenseitigem Einvernehmen Verfahren zur Durchführung der im Abkommen vorgesehenen Steuerermässigungen festlegen.
 5. Ungeachtet von Absatz 4 kann der Vertragsstaat, aus dem die Einkünfte stammen, ein administratives Verfahren zur Bestätigung der Ansässigkeit der antragstellenden Person verlangen.
-Art. 2927
+Art. 2930
 
 Inkrafttreten
 
@@ -1005,10 +1049,6 @@ Inkrafttreten
 bald wie möglich in Oslo ausgetauscht.
 2. Das Abkommen tritt mit dem Austausch der Ratifikationsurkunden in Kraft, und
 seine Bestimmungen finden Anwendung
-
-26
-27
-
 a)
 
 hinsichtlich der an der Quelle erhobenen Steuern auf die Beträge, die am
@@ -1021,20 +1061,27 @@ b)
 hinsichtlich der übrigen Steuern vom Einkommen und vom Vermögen, für
 die Kalenderjahre (einschliesslich der in diesen Jahren abgeschlossenen Geschäftsjahre), die auf das Inkrafttreten des Abkommens folgen.
 
+3. Das am 7. Dezember 195631 unterzeichnete Abkommen zwischen dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft zur Vermeidung der
+Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen tritt ausser Kraft und findet mit dem Inkrafttreten dieses Abkommens nach
+Absatz 2 nicht mehr Anwendung.
+
+29
+30
+31
+
+20
+
 Eingefügt durch Art. 11 des Prot. vom 12. April 2005, von der BVers genehmigt am
 14. Dez. 2005 und in Kraft seit 20. Dez. 2005 (AS 2006 237 235; BBl 2005 4017).
 Ursprünglich Art. 28.
+[AS 1957 709]
 
-19
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
+
+Art. 3032
 
 0.672.959.81
-
-Doppelbesteuerung
-
-3. Das am 7. Dezember 195628 unterzeichnete Abkommen zwischen dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft zur Vermeidung der
-Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen tritt ausser Kraft und findet mit dem Inkrafttreten dieses Abkommens nach
-Absatz 2 nicht mehr Anwendung.
-Art. 3029
 
 Kündigung
 
@@ -1067,19 +1114,18 @@ Pierre Aubert
 
 Ketil Børde
 
-28
-29
+32
 
-20
-
-[AS 1957 709]
 Ursprünglich Art. 29.
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+21
 
 0.672.959.81
 
-Protokoll
+Doppelbesteuerung
+
+Protokoll33
+
 Der Schweizerische Bundesrat
 und
 die Regierung des Königreichs Norwegen
@@ -1090,15 +1136,14 @@ Bestandteil des Abkommens bildenden Bestimmungen geeinigt:
 1. In Bezug auf Artikel 3 Absatz 1 Buchstabe b) besteht Einvernehmen darüber,
 dass der Ausdruck «Norwegen» die Gebiete ausserhalb der norwegischen Hoheitsgewässer nicht einschliesst, die nach dem Recht Norwegens und in Übereinstimmung mit dem Völkerrecht schon jetzt oder später als Gebiete bezeichnet werden, in
 denen Norwegen Rechte hinsichtlich des Meeresgrundes und des Meeresuntergrundes sowie ihrer Bodenschätze ausüben darf.
-…30
-2.31 In Bezug auf Artikel 10, 11 und 12 besteht Einvernehmen darüber, dass die
-Schweiz durch Bundesratsbeschluss vom 14. Dezember 196232 Massnahmen gegen
+2. In Bezug auf Artikel 10, 11 und 12 besteht Einvernehmen darüber, dass die
+Schweiz durch Bundesratsbeschluss vom 14. Dezember 196234 Massnahmen gegen
 die ungerechtfertigte Inanspruchnahme von Doppelbesteuerungsabkommen ergriffen
 hat, die auch für dieses Abkommen gelten. Hinsichtlich der durch andere Vertragsstaaten auf Einkünften gewährten Entlastung von an der Quelle erhobenen Steuern
 schliesst der Beschluss Vertreter, Beauftragte oder andere Personen, die nicht nutzungsberechtigte Empfänger der Einkünfte sind, von einer solchen Entlastung aus
 und stellt Bedingungen auf über die Verwendung von steuerentlasteten Einkünften
 und die Ausschüttung von Gewinnen.
-3.33 Ungeachtet des Artikels 14 Absatz 1 können Einkünfte, die eine in der Schweiz
+3. Ungeachtet des Artikels 14 Absatz 1 können Einkünfte, die eine in der Schweiz
 ansässige Person aus einer freiberuflichen oder einer sonstigen selbständigen Tätigkeit bezieht, die sie in Norwegen im Zusammenhang mit der Erforschung oder
 Ausbeutung der Bodenschätze des Meeresgrundes und des Meeresuntergrundes des
 norwegischen Kontinentalsockels ausübt, nur in der Schweiz besteuert werden, es
@@ -1108,28 +1153,28 @@ a)
 dass der Person in Norwegen für die Ausübung ihrer Tätigkeit eine feste
 Einrichtung zur Verfügung steht; steht ihr eine solche feste Einrichtung zur
 Verfügung, so können die Einkünfte in Norwegen besteuert werden, jedoch
-nur insoweit, als sie dieser festen Einrichtung zugerechnet werden können,
+nur insoweit, als sie dieser festen Einrichtung zugerechnet werden können;
 oder
 
-30
-
-31
-32
 33
 
-Aufgehoben durch Art. 13 Bst. A des Prot. vom 12. April 2005, von der BVers genehmigt
-am 14. Dez. 2005 und mit Wirkung seit 20. Dez. 2005 (AS 2006 237 235;
-BBl 2005 4017).
-Ursprünglich Ziff. 3.
+34
+
+22
+
+Bereinigt gemäss Art. 13 Bst. C des Prot. vom 12. April 2005, von der BVers genehmigt
+am 14. Dez. 2005 (AS 2006 237 235; BBl 2005 4017), Art. VI des Prot. vom
+31. Aug. 2009, von der BVers genehmigt am 18. Juni 2010 (AS 2011 197 195;
+BBl 2010 1151) und Art. VI des Prot. vom 4. Sept. 2015, von der BVers genehmigt am
+17. Juni 2016 und in Kraft seit 6. Dez. 2016 (AS 2016 5295 5293; BBl 2015 7765).
 SR 672.202
-Ursprünglich Ziff. 4.
 
-21
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
-0.672.959.81
 b)
 
-Doppelbesteuerung
+0.672.959.81
 
 dass sich die Person in Norwegen für die Ausübung ihrer Tätigkeit länger als
 183 Tage innerhalb eines Zeitraumes von zwölf Monaten aufhält; in diesem
@@ -1137,49 +1182,56 @@ Fall können die Einkünfte in Norwegen besteuert werden.
 
 Werden jedoch die erwähnten Vergütungen in Norwegen nicht besteuert, so können
 sie in der Schweiz besteuert werden.
-4.34 Ungeachtet des Artikels 15 Absatz 2 können Vergütungen, die eine in der
+4. Ungeachtet des Artikels 15 Absatz 2 können Vergütungen, die eine in der
 Schweiz ansässige Person aus unselbständiger Arbeit bezieht, die sie in Norwegen
 im Zusammenhang mit der Erforschung oder Ausbeutung der Bodenschätze des
 Meeresgrundes und des Meeresuntergrundes des norwegischen Kontinentalsockels
 ausübt, in Norwegen besteuert werden, wenn sich der Empfänger dieser Vergütungen in Norwegen länger als 183 Tage innerhalb eines Zeitraumes von zwölf Monaten aufhält.
 Werden jedoch die erwähnten Vergütungen in Norwegen nicht besteuert, so können
 sie in der Schweiz besteuert werden.
-5.35 …
-Es besteht Einvernehmen, dass im Sinne von Artikel 26 Absatz 1 Buchstabe b als
-Holdinggesellschaften Schweizer Gesellschaften nach Artikel 28 Absatz 2 des
-Steuerharmonisierungsgesetzes vom 14. Dezember 199036 und norwegische Gesellschaften, die diesen schweizerischen Gesellschaften entsprechen, gelten.
-Es besteht Einvernehmen, dass der Ausdruck ‹Steuerbetrug› ein betrügerisches
-Verhalten bedeutet, welches nach dem Recht beider Staaten als Steuervergehen gilt
-und mit Freiheitsstrafe bedroht ist.
-Es besteht Einvernehmen, dass das Bankgeheimnis der Beschaffung von Urkundenbeweisen bei Banken und der Weiterleitung dieser Beweise an die zuständige Behörde des ersuchenden Staates in Fällen von Steuerbetrug nicht entgegensteht. Eine
-Auskunftserteilung setzt aber voraus, dass zwischen dem betrügerischen Verhalten
-und der gewünschten Amtshilfemassnahme ein direkter Zusammenhang besteht.
-Beide Vertragsstaaten stimmen überein, dass die Anwendung von Artikel 26 Absatz 1 Buchstabe c und der Bestimmungen des Protokolls die rechtliche und tatsächliche Reziprozität voraussetzt.
-Es besteht ferner Einigkeit, dass die Amtshilfe im Sinne dieses Absatzes keine
-Massnahmen einschliesst, die der blossen Beweisausforschung dienen.
-…37
+5. Es besteht Einvernehmen darüber, dass für die Auslegung von Artikel 26 die in
+den Kommentaren der OECD beschriebenen Grundsätze zu berücksichtigen sind. Es
+sind dies insbesondere folgende Prinzipien:
+a)
 
-34
-35
+Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der Informationen ausgeschöpft hat.
 
-36
-37
+b)
 
-22
+Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden
+Staates bei der Stellung eines Amtshilfeersuchens nach Artikel 26 den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
+(i) die Identität der in eine Überprüfung oder Untersuchung einbezogenen
+Person(en);
+(ii) die Zeitperiode, für welche die Informationen verlangt werden;
+(iii) eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich der Form, in der der ersuchende Staat diese Informationen
+vom ersuchten Staat zu erhalten wünscht;
+(iv) den Steuerzweck, für den die Informationen verlangt werden;
+(v) soweit bekannt, den Namen und die Adresse des mutmasslichen Inhabers der verlangten Informationen.
 
-Ursprünglich Ziff. 5.
-Eingefügt durch Art. 13 Bst. C des Prot. vom 12. April 2005, von der BVers genehmigt
-am 14. Dez. 2005 (AS 2006 237 235; BBl 2005 4017). Aufgehoben durch Art. VI des
-Prot. vom 31. Aug. 2009, von der BVers genehmigt am 18. Juni 2010 und mit Wirkung
-seit 22. Dez. 2010 (AS 2011 197 195; BBl 2010 1151).
-SR 642.14
-Aufgehoben durch Art. 13 Bst. A des Prot. vom 12. April 2005, von der BVers genehmigt
-am 14. Dez. 2005 und mit Wirkung seit 20. Dez. 2005 (AS 2006 237 235;
-BBl 2005 4017).
+c)
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
+Es besteht Einvernehmen darüber, dass der Zweck der Verweisung auf Informationen, die voraussichtlich erheblich sind, darin besteht, einen möglichst weit gehenden Informationsaustausch in Steuerbelangen zu gewährleisten, ohne den Vertragsstaaten zu erlauben, «fishing expeditions» zu
+betreiben oder um Informationen zu ersuchen, deren Erheblichkeit hinsichtlich der Steuerbelange einer bestimmten steuerpflichtigen Person unwahrscheinlich ist. Während Buchstabe b wichtige verfahrenstechnische Anforderungen enthält, die «fishing expeditions» vermeiden sollen, sind die Ziffern
+i–v von Buchstabe b nicht so auszulegen, dass sie einen wirksamen Informa23
 
 0.672.959.81
+
+Doppelbesteuerung
+
+tionsaustausch behindern. Die Voraussetzung «voraussichtlich erheblich»
+kann sowohl in Fällen mit einer (mit Namen oder auf andere Weise identifizierten) steuerpflichtigen Person als auch mit mehreren (mit Namen oder auf
+andere Weise identifizierten) steuerpflichtigen Personen erfüllt werden.
+d)
+
+Es besteht Einvernehmen darüber, dass der automatische Informationsaustausch über Finanzkonten und der spontane Informationsaustausch zwischen
+den Parteien auf anderer Basis vereinbart werden sollen.
+
+e)
+
+Es besteht Einvernehmen darüber, dass im Fall des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der steuerpflichtigen Person vorbehalten
+bleiben. Es besteht im Weiteren Einvernehmen darüber, dass diese Bestimmungen dazu dienen, der steuerpflichtigen Person ein ordnungsgemässes
+Verfahren zu gewähren, und nicht bezwecken, den Informationsaustausch zu
+verhindern oder übermässig zu verzögern.
 
 Geschehen zu Bern am 7. September 1987 im Doppel in deutscher, norwegischer
 und englischer Sprache. Bei unterschiedlicher Auslegung soll der englische Wortlaut
@@ -1195,13 +1247,14 @@ Pierre Aubert
 
 Ketil Børde
 
-23
+24
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen. Abk. mit Norwegen
 
 0.672.959.81
 
-Doppelbesteuerung
-
-Art. 14 Abs. 2 des Protokolls vom 12. April 200538
+Art. 14 Abs. 2 des Protokolls vom 12. April 200535
 2. Das vorliegende Protokoll, das integrierender Bestandteil des Abkommens und
 des Protokolls ist, tritt am Datum der späteren der in Absatz 1 erwähnten Notifikationen in Kraft, und seine Bestimmungen finden Anwendung:
 a)
@@ -1212,8 +1265,7 @@ gezahlt oder gutgeschrieben werden;
 
 b)
 
-hinsichtlich der an der Quelle erhobenen Steuern auf Dividenden, die am
-oder nach dem 1. Januar 2005 fällig werden und von einer Gesellschaft (jedoch keiner Personengesellschaft) erzielt werden, die unmittelbar über mindestens 20 Prozent des Kapitals der die Dividenden zahlenden Gesellschaft
+hinsichtlich der an der Quelle erhobenen Steuern auf Dividenden, die am oder nach dem 1. Januar 2005 fällig werden und von einer Gesellschaft (jedoch keiner Personengesellschaft) erzielt werden, die unmittelbar über mindestens 20 Prozent des Kapitals der die Dividenden zahlenden Gesellschaft
 verfügt, vorausgesetzt, dass dieses Protokoll im Jahr 2005 in Kraft tritt;
 
 c)
@@ -1221,13 +1273,11 @@ c)
 hinsichtlich der sonstigen Steuern auf die Einkünfte und Vermögenswerte
 betreffend die Kalenderjahre (einschliesslich der in diesem Jahr abgeschlossenen Geschäftsjahre), das auf das Inkrafttreten dieses Protokolls folgt.
 
-Art. VII Abs. 2 des Protokolls vom 31. August 200939
+Art. VII Abs. 2 des Protokolls vom 31. August 200936
 2. Dieses Protokoll tritt am Datum der späteren der in Absatz 1 erwähnten Notifikationen in Kraft, und seine Bestimmungen finden Anwendung:
 
-38
-39
-
-24
+35
+36
 
 a)
 
@@ -1251,203 +1301,48 @@ am oder nach dem 1. Januar 2006 beginnen und am letzten Tag des Dezembers des Ja
 AS 2006 237; BBl 2005 4017
 AS 2011 197; BBl 2010 1151
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
-
-0.672.959.81
-
-Übersetzung40
-
-Briefwechsel41
-zwischen dem Schweizerischen Bundesrat und der Regierung
-des Königreichs Norwegen betreffend das Abkommen
-zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen und vom Vermögen sowie das Protokoll,
-unterzeichnet in Bern am 7. September 1987, in der Fassung
-gemäss dem am 12. April 2005 in Oslo unterzeichneten Protokoll
-und gemäss dem heute unterzeichneten Protokoll
-Exzellenz,
-Ich habe die Ehre, den Empfang Ihrer Note vom 31. August 2009 mit folgendem
-Inhalt zu bestätigen:
-«Ich habe die Ehre, mich auf das Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen sowie das
-Protokoll, unterzeichnet in Bern am 7. September 1987, in der Fassung gemäss dem
-am 12. April 2005 in Oslo unterzeichneten Protokoll und gemäss dem heute unterzeichneten Protokoll (im Folgenden als «das Abkommen» beziehungsweise «die
-Protokolle» bezeichnet) zu beziehen, und mache Ihnen namens des Schweizerischen
-Bundesrats die folgenden Vorschläge zur Verständigung:
-
-Betreffend Art. 26:
-1. Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der
-Informationen ausgeschöpft hat.
-2. Es besteht Einvernehmen darüber, dass die in Artikel 26 vorgesehene Amtshilfe
-nicht Massnahmen einschliesst, die lediglich der Beweisausforschung dienen («fishing expeditions»).
-3. Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden
-Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 26 den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
-a)
-
-40
-41
-
-den Namen und die Adresse der in eine Überprüfung oder Untersuchung
-einbezogenen Person(en) und, sofern verfügbar, weitere Angaben welche die
-Identifikation dieser Person(en) erleichtern, wie das Geburtsdatum, den Zivilstand oder die Steuernummer;
-
-Übersetzung des englischen Originaltextes.
-AS 2011 197 195; BBl 2010 1151
-
 25
 
 0.672.959.81
 
 Doppelbesteuerung
 
+Art. VII Abs. 2 des Protokolls vom 4. Sept. 201537
+2. Ungeachtet von Absatz 1 findet das Änderungsprotokoll Anwendung:
+a)
+
+hinsichtlich Artikel II des vorliegenden Änderungsprotokolls auf die Verständigungsverfahren über Veranlagungen für die Steuerperioden, die am
+oder nach dem 1. Januar des auf das Inkrafttreten dieses Änderungsprotokolls folgenden Jahres beginnen;
+
 b)
 
-die Zeitperiode, für welche die Informationen verlangt werden;
+hinsichtlich der Artikel IV, V und VI des vorliegenden Änderungsprotokolls
+auf die Informationen über die Steuerjahre, die am oder nach dem 1. Januar
+des auf das Inkrafttreten dieses Änderungsprotokolls folgenden Jahres beginnen. Artikel 26 des Abkommens in der Fassung vom 12. April 2005 ist
+weiterhin anwendbar auf die Steuerjahre, die am oder nach dem 1. Januar
+2006 beginnen und am 31. Dezember 2010 enden. Artikel 26 des Abkommens in der Fassung des Protokolls vom 31. August 2009 ist weiterhin anwendbar auf die Steuerjahre, die am oder nach dem 1. Januar 2011 beginnen
+und am 31. Dezember des Jahres des Inkrafttretens dieses Änderungsprotokolls enden.
 
-c)
+Briefwechsel vom 7. September 198738
+in der Fassung gemäss dem am 12. April 2005 unterzeichneten
+Protokoll und gemäss dem am 31. August 2009 unterzeichneten
+Protokolle
+Briefwechsel vom 15. Mai/13. Juni 201239
+zum Abkommen sowie dem Protokoll vom 7. September 1987, in der
+Fassung der am 12. April 2005 und 31. August 2009 unterzeichneten
+Protokolle
 
-eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich
-der Form, in der der ersuchende Staat diese Informationen vom ersuchten
-Staat zu erhalten wünscht;
+37
+38
 
-d)
-
-den Steuerzweck, für den die Informationen verlangt werden;
-
-e)
-
-den Namen und die Adresse des mutmasslichen Inhabers der verlangten Informationen.
-
-4. Es besteht im Weiteren Einvernehmen darüber, dass Artikel 26 die Vertragsstaaten nicht dazu verpflichtet, Informationen auf automatischer oder spontaner
-Basis auszutauschen.
-5. Es besteht Einvernehmen darüber, dass im Falle des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten bleiben, bevor die Informationen an den ersuchenden Staat übermittelt werden. Es besteht im Weiteren
-Einvernehmen darüber, dass diese Bestimmung dazu dient, der steuerpflichtigen
-Person ein ordnungsgemässes Verfahren zu gewähren, und nicht bezweckt, den
-wirksamen Informationsaustausch zu verhindern oder übermässig zu verzögern.
-Sofern die oben stehenden Vorschläge zur Verständigung die Zustimmung der
-Regierung des Königreichs Norwegen finden, habe ich ferner die Ehre, die Anregung zu machen, dass diese Note und die darauf Bezug nehmende Antwort Ihrer
-Exzellenz als eine Vereinbarung zwischen den beiden Regierungen betrachtet werden, welche am Tag des Inkrafttretens dieses Protokolls zu einem integrierenden
-Bestandteil des Abkommens und der Protokolle wird.»
-Ich habe die Ehre zu bestätigen, dass der Inhalt Ihrer Note die Zustimmung der
-Regierung des Königreichs Norwegen findet. Die Note Ihrer Exzellenz und diese
-Antwort werden daher als eine Vereinbarung zwischen den beiden Regierungen
-betrachtet, welche am Tag des Inkrafttretens dieses Protokolls zu einem integralen
-Teil des Abkommens und der Protokolle wird.
-Genehmigen Sie, Exzellenz, die erneute Versicherung meiner ausgezeichneten
-Hochachtung.
+39
 
 26
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
-
-0.672.959.81
-
-Briefwechsel vom 15. Mai/13. Juni 201242
-zwischen dem Schweizerischen Bundesrat und der Regierung
-des Königreichs Norwegen betreffend das Abkommen zur Vermeidung
-der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen
-und vom Vermögen sowie das Protokoll, unterzeichnet in Bern
-am 7. September 1987, in der Fassung der am 12. April 2005 und
-31. August 2009 in Oslo unterzeichneten Protokolle
-Von der Bundesversammlung genehmigt am 23. Dezember 201143
-In Kraft getreten durch Notenaustausch am 27. Juli 2012
-
-Übersetzung44
-Sigbjørn Johnsen
-Finanzminister
-des Königreichs Norwegen
-
-Oslo, den 13. Juni 2012
-
-Oslo
-
-Ihre Exzellenz
-Frau Eveline Widmer-Schlumpf
-Bundespräsidentin der Schweizerischen
-Eidgenossenschaft
-Bern
-
-Exzellenz,
-Ich habe die Ehre, den Empfang Ihres Briefs vom 15. Mai 2012 mit folgendem
-Inhalt zu bestätigen:
-«Ich habe die Ehre, mich auf das Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen sowie das
-Protokoll, unterzeichnet in Bern am 7. September 1987, in der Fassung der am
-12. April 200545 und 31. August 200946 in Oslo unterzeichneten Protokolle, (im
-Folgenden als ‹Abkommen› bezeichnet) und des Briefwechsels vom 31. August
-2009 betreffend Artikel 26 des Abkommens zu beziehen, und mache Ihnen namens
-des Schweizerischen Bundesrats die folgenden Vorschläge zur Verständigung:
-
-42
-43
-44
-45
-46
-
-AS 2012 4221 6665
-AS 2012 6531
-Übersetzung des englischen Originaltextes.
-AS 2006 237
-AS 2011 197
-
-27
-
-0.672.959.81
-
-Doppelbesteuerung
-
-1.
-
-Die folgende Regel ist in Bezug auf Ersuchen um Informationsaustausch
-nach Artikel 26 (Informationsaustausch) des Abkommens anzuwenden (im
-Folgenden als ‹Auslegungsregel› bezeichnet): Der Zweck der Verweisung
-auf Informationen, die voraussichtlich erheblich sind, besteht darin, einen
-möglichst weit gehenden Informationsaustausch in Steuerbelangen zu gewährleisten, ohne den Vertragsstaaten zu erlauben, ‹fishing expeditions› zu
-betreiben oder um Informationen zu ersuchen, deren Erheblichkeit hinsichtlich der Steuerbelange einer bestimmten steuerpflichtigen Person unwahrscheinlich ist. Die im Amtshilfeersuchen zu liefernden Angaben sind zwar
-wichtige verfahrenstechnische Voraussetzungen für die Vermeidung von
-‹fishing expeditions›; sie sind jedoch nicht so auszulegen, dass sie einen
-wirksamen Informationsaustausch behindern.
-
-2.
-
-In Übereinstimmung mit der Auslegungsregel ist einem Amtshilfegesuch zu
-entsprechen, wenn der ersuchende Staat:
-a) die in eine Überprüfung oder Untersuchung einbezogene Person identifiziert, wobei diese Identifikation auch auf andere Weise als durch
-Angabe des Namens und der Adresse erfolgen kann; und
-b) den Namen und die Adresse des mutmasslichen Informationsinhabers
-angibt, soweit sie bekannt sind;
-vorausgesetzt, das Ersuchen ist keine ‹fishing expedition›.
-
-Sofern die oben stehenden Vorschläge die Zustimmung der Regierung des Königreichs Norwegen finden, habe ich ferner die Ehre, die Anregung zu machen, dass
-dieses Schreiben und die darauf Bezug nehmende Antwort Ihrer Exzellenz als eine
-Vereinbarung zwischen den beiden Regierungen betrachtet werden, die am Tag der
-zweiten diplomatischen Note, mit welchen der Schweizerische Bundesrat und die
-Regierung des Königreichs Norwegen sich gegenseitig den Abschluss der für das
-Inkrafttreten notwendigen innerstaatlichen Verfahren bekannt geben, in Kraft tritt
-und ab dem Datum des Inkrafttretens des am 31. August 2009 in Oslo unterzeichneten Protokolls zur Änderung des Abkommens Anwendung findet.
-Genehmigen Sie, Exzellenz, die Versicherung meiner ausgezeichneten Hochachtung.»
-Ich habe die Ehre im Namen der Regierung des Königreichs Norwegen zu bestätigen, dass der Vorschlag im obenerwähnten Brief die Zustimmung der Regierung des
-Königreichs Norwegen findet. Der Brief Ihrer Exzellenz und diese Antwort werden
-daher als eine Vereinbarung zwischen den beiden Regierungen betrachtet, die am
-Tag der zweiten diplomatischen Note, mit welchen der Schweizerische Bundesrat
-und die Regierung des Königreichs Norwegen sich gegenseitig den Abschluss der
-für das Inkrafttreten notwendigen innerstaatlichen Verfahren bekannt geben, in Kraft
-tritt und ab dem Datum des Inkrafttretens des am 31. August 2009 in Oslo unterzeichneten Protokolls zur Änderung des Abkommens Anwendung findet.
-
-28
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Norwegen
-
-0.672.959.81
-
-Genehmigen Sie, Exzellenz, die erneute Versicherung meiner ausgezeichneten
-Hochachtung.
-
-Sigbjørn Johnson
-Finanzminister
-
-29
-
-0.672.959.81
-
-30
-
-Doppelbesteuerung
+AS 2016 5295; BBl 2015 7765
+AS 2011 197 195; BBl 2010 1151. Aufgehoben durch Art. V des Prot. vom 4. Sept. 2015,
+von der BVers genehmigt am 17. Juni 2016 und mit Wirkung seit 6. Dez. 2016
+(AS 2016 5295 5293; BBl 2015 7765).
+AS 2012 4221 6665. Aufgehoben durch Art. V des Prot. vom 4. Sept. 2015, von der
+BVers genehmigt am 17. Juni 2016 und mit Wirkung seit 6. Dez. 2016
+(AS 2016 5295 5293; BBl 2015 7765).

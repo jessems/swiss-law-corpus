@@ -4,8 +4,8 @@ sr: "0.672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356"
 title: "Convention du 7 septembre 1987 entre la Confédération suisse et le Royaume de Norvège en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot. et échange de lettres)"
 lang: "fr"
-version: "2012-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20121204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20121204-fr-pdf-a.pdf"
+version: "2016-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1356_1356_1356/20161206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1356_1356_1356-20161206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 19 septembre 19882
 Instruments de ratification échangés le 2 mai 1989
 Entrée en vigueur le 2 mai 1989
 
-(Etat le 4 décembre 2012)
+(Etat le 6 décembre 2016)
 
 Le Conseil fédéral suisse
 et
@@ -30,6 +30,7 @@ le Gouvernement du Royaume de Norvège
 Désireux de conclure une Convention en vue d’éviter les doubles impositions en
 matière d’impôts sur le revenu et sur la fortune,
 sont convenus des dispositions suivantes:
+
 Art. 1
 
 Personnes visées
@@ -52,13 +53,12 @@ a)3 En Norvège:
 
 RO 1989 1356; FF 1988 II 353
 1
-Le texte original allemand est publié, sous le même chiffre, dans l’édition allemande
-du présent recueil.
+Texte original allemand.
 2
 RO 1989 1355
 3
-Mis à jour selon l’art. 1 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
-14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
+Mis à jour selon l’art. 1 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le 14 déc. 2005,
+en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
 1
 
@@ -109,8 +109,7 @@ le terme «nationaux» désigne:
 (i) toutes les personnes physiques qui possèdent la nationalité d’un Etat
 contractant,
 (ii) toutes les personnes morales, sociétés de personnes et associations
-constituées conformément à la législation en vigueur dans un Etat
-contractant;
+constituées conformément à la législation en vigueur dans un Etat contractant;
 
 d)
 
@@ -119,10 +118,10 @@ autres groupements de personnes;
 
 e)
 
-le terme «société» désigne toute personne morale ou toute entité qui est
-considérée comme une personne morale aux fins d’imposition;
+le terme «société» désigne toute personne morale ou toute entité qui est considérée comme une personne morale aux fins d’imposition;
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 0.672.959.81
 
@@ -145,8 +144,7 @@ i)5
 
 l’expression «autorité compétente» désigne:
 (i) en Norvège: le Ministre des Finances ou son représentant autorisé,
-(ii) en Suisse: le Directeur de l’Administration fédérale des contributions
-ou son représentant autorisé.
+(ii) en Suisse: le Chef du Département fédéral des finances ou son représentant autorisé.
 
 2. Pour l’application de la Convention par un Etat contractant, toute expression qui
 n’y est pas définie a le sens que lui attribue le droit de cet Etat concernant les impôts
@@ -179,10 +177,10 @@ b)
 si l’Etat où cette personne a le centre de ses intérêts vitaux ne peut pas être
 déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans aucun des Etats, elle est considérée comme un résident de l’Etat où elle séjourne de façon habituelle;
 
-Nouvelle teneur selon l’art. 2 ch. 1 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
+Nouvelle teneur selon l’art. 2 ch. 1 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le
 14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
-Nouvelle teneur selon l’art. 2 ch. 2 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
-14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
+Nouvelle teneur selon l’art. I du Prot. du 4 sept. 2015, approuvé par l’Ass. féd. le
+17 juin 2016, en vigueur depuis le 6 déc. 2016 (RO 2016 5295 5293; FF 2015 7067).
 
 3
 
@@ -202,9 +200,9 @@ si cette personne possède la nationalité des deux Etats ou si elle ne possède
 la nationalité d’aucun d’eux, les autorités compétentes des Etats contractants
 tranchent la question d’un commun accord.
 
-3. Lorsqu’une personne physique n’est considérée comme résident d’un Etat
-contractant, au sens du présent article, que pour une partie de l’année et est considérée comme résident de l’autre Etat contractant pour le reste de l’année (changement
-de domicile), chaque Etat ne peut percevoir les impôts établis sur la base de
+3. Lorsqu’une personne physique n’est considérée comme résident d’un Etat contractant, au sens du présent article, que pour une partie de l’année et est considérée
+comme résident de l’autre Etat contractant pour le reste de l’année (changement de
+domicile), chaque Etat ne peut percevoir les impôts établis sur la base de
 l’assujettissement fiscal illimité qu’au prorata de la période pendant laquelle cette
 personne était considérée comme un résident de cet Etat.
 4. Lorsque, selon les dispositions des par. 1 et 2, une personne physique serait un
@@ -258,7 +256,8 @@ a)
 il est fait usage d’installations aux seules fins de stockage, d’exposition ou
 de livraison de marchandises appartenant à l’entreprise;
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 0.672.959.81
 
@@ -316,7 +315,6 @@ les accessoires, le cheptel mort ou vif des exploitations agricoles et forestiè
 droits auxquels s’appliquent les dispositions du droit privé concernant la propriété
 foncière, l’usufruit des biens immobiliers et les droits à des paiements variables ou
 fixes pour l’exploitation ou la concession de l’exploitation de gisements minéraux,
-
 5
 
 0.672.959.81
@@ -361,7 +359,8 @@ sont pas affectées par les dispositions du présent article.
 
 6
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 0.672.959.81
 
@@ -386,8 +385,7 @@ Lorsque:
 a)
 
 une entreprise d’un Etat contractant participe directement ou indirectement à
-la direction, au contrôle ou au capital d’une entreprise de l’autre Etat
-contractant; ou que
+la direction, au contrôle ou au capital d’une entreprise de l’autre Etat contractant; ou que
 
 b)
 
@@ -407,12 +405,13 @@ un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
 société qui paie les dividendes est un résident, et selon la législation de cet Etat, mais
 si le bénéficiaire effectif des dividendes est un résident de l’autre Etat contractant
 l’impôt ainsi établi ne peut excéder 15 pour cent du montant brut des dividendes.
-Ces dividendes sont toutefois exonérés de l’impôt dans le premier Etat, si le bénéficiaire effectif est une société (autre qu’une société de personnes) qui détient directement 10 pour cent au moins du capital de la société qui paie les dividendes.
+Ces dividendes sont toutefois exonérés de l’impôt dans le premier Etat, si le bénéfi-
+
 6
 7
 
-Nouvelle teneur selon l’art. 3 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le 14 déc.
-2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
+Nouvelle teneur selon l’art. 3 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le
+14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 Nouvelle teneur selon l’art. I du Prot. du 31 août 2009, approuvé par l’Ass. féd. le
 18 juin 2010, en vigueur depuis le 22 déc. 2010 (RO 2011 197 195; FF 2010 1043). Voir
 aussi l’art. VII par. 2 de ce Prot. à la fin du texte.
@@ -423,6 +422,7 @@ aussi l’art. VII par. 2 de ce Prot. à la fin du texte.
 
 Double imposition
 
+ciaire effectif est une société (autre qu’une société de personnes) qui détient directement 10 pour cent au moins du capital de la société qui paie les dividendes.
 3.8 Si le gouvernement d’un Etat contractant est le bénéficiaire effectif des dividendes, ces dividendes ne sont imposables que dans cet Etat. Le terme «gouvernement
 d’un Etat contractant» comprend aux fins du présent paragraphe:
 a)
@@ -460,10 +460,11 @@ situés dans cet autre Etat, ni prélever aucun impôt, au titre de l’impositi
 
 8
 
-Nouvelle teneur selon l’art. 4 ch. 2 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
+Nouvelle teneur selon l’art. 4 ch. 2 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le
 14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 Art. 11
 
@@ -507,14 +508,15 @@ domaine industriel, commercial ou scientifique.
 redevances, résident d’un Etat contractant, exerce dans l’autre Etat contractant d’où
 proviennent les redevances, soit une activité industrielle ou commerciale par
 l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et que le droit ou le bien générateur
-des redevances s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou
-de l’art. 14, suivant les cas, sont applicables.
+
 9
 
 0.672.959.81
 
 Double imposition
 
+des redevances s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou
+de l’art. 14, suivant les cas, sont applicables.
 4. Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant
 des redevances, compte tenu de la prestation pour laquelle elles sont payées, excède
 celui dont seraient convenus le débiteur et le bénéficiaire effectif en l’absence de
@@ -553,15 +555,15 @@ Il y a participation substantielle lorsque le cédant dispose de plus de 25 pour
 capital de la société.
 6. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par. 1
 à 5, ne sont imposables que dans l’Etat contractant dont le cédant est un résident.
-
 9
 
 10
 
-Nouvelle teneur selon l’art. 5 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
+Nouvelle teneur selon l’art. 5 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le
 14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 Art. 14
 
@@ -613,21 +615,23 @@ navires norvégiens (N.I.S.), elles ne sont imposables que dans l’Etat contrac
 le bénéficiaire est un résident.
 4.11 Lorsqu’un résident d’un Etat contractant perçoit des rémunérations provenant
 d’un emploi salarié exercé à bord d’un aéronef exploité, en trafic international, par le
-consortium Scandinavian Airlines System (SAS), ces rémunérations ne sont imposables que dans l’Etat contractant dont le bénéficiaire est un résident.
+
 10
 11
 
-Nouvelle teneur selon l’art. 6 ch. 1 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
+Nouvelle teneur selon l’art. 6 ch. 1 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le
 14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
-Introduit par l’art. 6 ch. 2 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
+Introduit par l’art. 6 ch. 2 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le
 14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
 11
 
 0.672.959.81
-Art. 16
 
 Double imposition
+
+consortium Scandinavian Airlines System (SAS), ces rémunérations ne sont imposables que dans l’Etat contractant dont le bénéficiaire est un résident.
+Art. 16
 
 Tantièmes
 
@@ -669,14 +673,11 @@ ou collectivité, ne sont imposables que dans cet Etat.
 
 b)
 
-Toutefois, ces rémunérations ne sont imposables que dans l’autre Etat
-contractant si les services sont rendus dans cet Etat et si la personne physique est un résident de cet Etat qui:
+Toutefois, ces rémunérations ne sont imposables que dans l’autre Etat contractant si les services sont rendus dans cet Etat et si la personne physique est
+un résident de cet Etat qui:
 (i) possède la nationalité de cet Etat; ou
 (ii) n’est pas devenu un résident de cet Etat à seule fin de rendre les services.
 
-2. Les dispositions des art. 15 et 16 s’appliquent aux rémunérations autres que des
-pensions payées au titre de services rendus dans le cadre d’une activité industrielle
-ou commerciale exercée par un Etat contractant ou l’une de ses subdivisions politiques ou collectivités locales.
 12
 
 12
@@ -685,11 +686,15 @@ Nouvelle teneur selon l’art. II du Prot. du 31 août 2009, approuvé par l’A
 18 juin 2010, en vigueur depuis le 22 déc. 2010 (RO 2011 197 195; FF 2010 1043). Voir
 aussi l’art. VII ch. 2 de ce Prot. à la fin du texte.
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
-
-Art. 20
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 0.672.959.81
+
+2. Les dispositions des art. 15 et 16 s’appliquent aux rémunérations autres que des
+pensions payées au titre de services rendus dans le cadre d’une activité industrielle
+ou commerciale exercée par un Etat contractant ou l’une de ses subdivisions politiques ou collectivités locales.
+Art. 20
 
 Etudiants
 
@@ -723,20 +728,21 @@ profession indépendante, est imposable dans cet autre Etat.
 3.13 La fortune constituée par des navires et des aéronefs exploités en trafic international par une entreprise d’un Etat contractant ainsi que par des biens mobiliers
 affectés à l’exploitation de ces navires ou aéronefs, n’est imposable que dans cet
 Etat.
-4. Tous les autres éléments de la fortune d’un résident d’un Etat contractant ne sont
-imposables que dans cet Etat.
 
 13
 
-Nouvelle teneur selon l’art. 7 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
+Nouvelle teneur selon l’art. 7 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le
 14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 
 13
 
 0.672.959.81
-Art. 23
 
 Double imposition
+
+4. Tous les autres éléments de la fortune d’un résident d’un Etat contractant ne sont
+imposables que dans cet Etat.
+Art. 23
 
 Elimination de la double imposition
 
@@ -764,14 +770,13 @@ acquis et sur la fortune détenue dans l’autre Etat sur le montant de l’imp�
 sur le revenu et de l’impôt sur la fortune dû en Norvège.
 
 2.15 En ce qui concerne la Suisse, la double imposition est évitée de la manière suivante:
+a)
 
 14
 
 15
 
 14
-
-a)
 
 Lorsqu’un résident de Suisse perçoit des revenus ou possède de la fortune
 qui, conformément aux dispositions de la présente Convention, sont imposables en Norvège, la Suisse exempte de l’impôt ces revenus ou cette fortune, sous réserve des dispositions de la let. b), mais peut néanmoins, pour
@@ -781,24 +786,24 @@ n’avaient pas été exemptés. Pour ce qui est des gains au sens du par. 4 de
 l’art. 13, le résident de Suisse ne bénéficiera de cette exemption que s’il
 prouve que ces gains ont été imposés en Norvège.
 
+Anciennement par. 1 et 2. Nouvelle teneur selon l’art. 8 ch. 1 du Prot. du 12 avr. 2005,
+approuvé par l’Ass. féd. le 14 déc. 2005, en vigueur depuis le 20 déc. 2005
+(RO 2006 237 235; FF 2005 3801).
+Anciennement par. 3 à 6. Nouvelle teneur selon l’art. 8 ch. 2 du Prot. du 12 avr. 2005,
+approuvé par l’Ass. féd. le 14 déc. 2005, en vigueur depuis le 20 déc. 2005
+(RO 2006 237 235; FF 2005 3801).
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
+
 b)
+
+0.672.959.81
 
 Lorsqu’un résident de Suisse reçoit des dividendes qui, conformément aux
 dispositions de l’art. 10, sont imposables en Norvège, la Suisse accorde un
 dégrèvement à ce résident à sa demande. Ce dégrèvement consiste:
 (i) en l’imputation de l’impôt payé en Norvège conformément aux dispositions de l’art. 10, sur l’impôt qui frappe les revenus de ce résident; la
-
-Anciennement par. 1 et 2. Nouvelle teneur selon l’art. 8 ch. 1 du Prot. du 12 avril 2005,
-approuvé par l’Ass. féd. le 14 déc. 2005, en vigueur depuis le 20 déc. 2005
-(RO 2006 237 235; FF 2005 3801).
-Anciennement par. 3 à 6. Nouvelle teneur selon l’art. 8 ch. 2 du Prot. du 12 avril 2005,
-approuvé par l’Ass. féd. le 14 déc. 2005, en vigueur depuis le 20 déc. 2005
-(RO 2006 237 235; FF 2005 3801).
-
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
-
-0.672.959.81
-
 somme ainsi imputée ne peut toutefois excéder la fraction de l’impôt
 suisse, calculé avant l’imputation, correspondant aux revenus imposables en Norvège; ou
 (ii) en une réduction forfaitaire de l’impôt suisse; ou
@@ -806,14 +811,15 @@ suisse, calculé avant l’imputation, correspondant aux revenus imposables en N
 mais au moins en une déduction de l’impôt payé en Norvège du montant brut des dividendes;
 la Suisse déterminera le genre de dégrèvement et réglera la procédure selon
 les prescriptions suisses concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions.
+
 c)
 
 Une société qui est un résident de Suisse et reçoit des dividendes d’une société qui est un résident de Norvège bénéficie, pour l’application de l’impôt
 suisse frappant ces dividendes, des mêmes avantages que ceux dont elle bénéficierait si la société qui verse les dividendes était un résident de Suisse.
 
 d)16 Lorsqu’un résident de Suisse perçoit des revenus visés à l’art. 18, la Suisse
-accorde à ce résident, à sa demande, l’imputation de l’impôt perçu en Norvège conformément à l’art. 18 sur l’impôt suisse dû sur ces revenus; le montant à imputer ne peut cependant excéder la part de l’impôt suisse sur le
-revenu calculé avant l’imputation afférant aux revenus imposables en Norvège.
+accorde à ce résident, à sa demande, l’imputation de l’impôt perçu en Norvège conformément à l’art. 18 sur l’impôt suisse dû sur ces revenus; le montant à imputer ne peut cependant excéder la part de l’impôt suisse sur le revenu calculé avant l’imputation afférant aux revenus imposables en
+Norvège.
 Art. 24
 
 Non-discrimination
@@ -821,18 +827,13 @@ Non-discrimination
 1. Les nationaux d’un Etat contractant ne sont soumis dans l’autre Etat contractant à
 aucune imposition ou obligation y relative, qui est autre ou plus lourde que celles
 auxquelles sont ou pourront être assujettis les nationaux de cet autre Etat qui se trouvent dans la même situation. La présente disposition s’applique aussi, nonobstant les
-dispositions de l’art. 1, aux personnes qui ne sont pas des résidents d’un Etat
-contractant ou des deux Etats contractants.
+dispositions de l’art. 1, aux personnes qui ne sont pas des résidents d’un Etat contractant ou des deux Etats contractants.
 2. L’imposition d’un établissement stable qu’une entreprise d’un Etat contractant a
 dans l’autre Etat contractant n’est pas établie dans cet autre Etat d’une façon moins
 favorable que l’imposition des entreprises de cet autre Etat qui exercent la même
 activité. La présente disposition ne peut être interprétée comme obligeant un Etat
 contractant à accorder aux résidents de l’autre Etat contractant les déductions personnelles, abattements et réductions d’impôt en fonction de la situation ou des charges de famille qu’il accorde à ses propres résidents.
-3. A moins que les dispositions de l’art. 9, du par. 4 de l’art. 11 et du par. 4 de l’art.
-12 ne soient applicables, les intérêts, redevances et autres dépenses payés par une
-entreprise d’un Etat contractant à un résident de l’autre Etat contractant sont déductibles, pour la détermination des bénéfices imposables de cette entreprise, dans les
-mêmes conditions que s’ils avaient été payés à un résident du premier Etat. De
-même, les dettes d’une entreprise d’un Etat contractant envers un résident de l’autre
+
 16
 
 Introduite par l’art. III du Prot. du 31 août 2009, approuvé par l’Ass. féd. le 18 juin 2010,
@@ -844,6 +845,11 @@ en vigueur depuis le 22 déc. 2010 (RO 2011 197 195; FF 2010 1043).
 
 Double imposition
 
+3. A moins que les dispositions de l’art. 9, du par. 4 de l’art. 11 et du par. 4 de l’art.
+12 ne soient applicables, les intérêts, redevances et autres dépenses payés par une
+entreprise d’un Etat contractant à un résident de l’autre Etat contractant sont déductibles, pour la détermination des bénéfices imposables de cette entreprise, dans les
+mêmes conditions que s’ils avaient été payés à un résident du premier Etat. De
+même, les dettes d’une entreprise d’un Etat contractant envers un résident de l’autre
 Etat contractant sont déductibles, pour la détermination de la fortune imposable de
 cette entreprise, dans les mêmes conditions que si elles avaient été contractées envers un résident du premier Etat.
 4. Les entreprises d’un Etat contractant, dont le capital est en totalité ou en partie,
@@ -853,7 +859,7 @@ ou obligation y relative, qui est autre ou plus lourde que celles auxquelles son
 pourront être assujetties les autres entreprises similaires du premier Etat.
 5. Les dispositions du présent article s’appliquent, nonobstant les dispositions de
 l’art. 2, aux impôts de toute nature ou dénomination.
-Art. 2517
+Art. 25
 
 Procédure amiable
 
@@ -864,7 +870,7 @@ des recours prévus par le droit interne de ces Etats, soumettre son cas à l’
 compétente de l’Etat contractant dont elle est un résident ou, si son cas relève du par.
 1 de l’art. 24, à celle de l’Etat contractant dont elle possède la nationalité. Le cas doit
 être soumis dans les trois ans qui suivent la première notification de la mesure qui
-entraîne une imposition non conforme aux dispositions de la Convention.18
+entraîne une imposition non conforme aux dispositions de la Convention.17
 2. L’autorité compétente s’efforce, si la réclamation lui paraît fondée et si elle n’est
 pas elle-même en mesure d’y apporter une solution satisfaisante, de résoudre le cas
 par voie d’accord amiable avec l’autorité compétente de l’autre Etat contractant, en
@@ -877,42 +883,96 @@ accord, ces échanges de vues peuvent avoir lieu au sein d’une Commission comp
 
 17
 
-18
-
 16
 
-Selon l’art. IV du du Prot. du 31 août 2009, approuvé par l’Ass. féd. le 18 juin 2010, en
-vigueur depuis le 22 déc. 2010 (RO 2011 197 195; FF 2010 1043) si, postérieurement à la
-signature du Prot., la Norvège convient d’une clause d’arbitrage dans l’une de ses Conv.
-en vue d’éviter les doubles impositions, le Gouvernement norvégien informera par écrit le
-Conseil fédéral suisse et entamera avec lui des négociations en vue d’introduire une clause d’arbitrage dans la Conv.
-Nouvelle teneur de la phrase selon l’art. 9 du Prot. du 12 avril 2005, approuvé par l’Ass.
+Nouvelle teneur de la phrase selon l’art. 9 du Prot. du 12 avr. 2005, approuvé par l’Ass.
 féd. le 14 déc. 2005, en vigueur depuis le 20 déc. 2005 (RO 2006 237 235;
 FF 2005 3801).
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
-
-Art. 2619
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 0.672.959.81
+
+5. Lorsque:
+a)
+
+en vertu du par. 1, une personne a soumis un cas à l’autorité compétente
+d’un Etat contractant en se fondant sur le fait que les mesures prises par un
+Etat contractant ou par les deux Etats contractants ont entraîné pour cette
+personne une imposition non conforme aux dispositions de cette Convention,
+et que
+
+b)
+
+les autorités compétentes ne parviennent pas à un accord permettant de
+résoudre ce cas en vertu du par. 2 dans un délai de trois ans à compter de la
+présentation du cas à l’autorité compétente de l’autre Etat contractant,
+
+les questions non résolues soulevées par ce cas doivent être soumises à arbitrage si la
+personne en fait la demande. Ces questions non résolues ne doivent toutefois pas être
+soumises à arbitrage si une décision sur ces questions a déjà été rendue par un tribunal judiciaire ou administratif de l’un des Etats. A moins qu’une personne directement concernée par le cas n’accepte pas l’accord amiable par lequel la décision
+d’arbitrage est appliquée, ou à moins que les autorités compétentes ne conviennent
+d’une solution différente dans une période de six mois après que la décision leur a
+été communiquée, cette décision lie les deux Etats contractants et doit être appliquée
+quels que soient les délais prévus par le droit interne de ces Etats.18
+6. Les dispositions du par. 5 ne s’appliquent pas si:
+a)
+
+avant le début de la procédure d’arbitrage, les autorités compétentes conviennent que le cas particulier ne se prête pas à une telle procédure, ou
+
+b)
+
+le cas particulier concerne des opérations abusives organisées en vue
+d’obtenir des avantages conventionnels indus, auxquelles les dispositions
+anti-abus de droit interne s’appliquent.19
+
+7. Les Etats contractants peuvent communiquer à la commission d’arbitrage, établie
+conformément aux dispositions du par. 5, les informations qui sont nécessaires à
+l’exécution de la procédure d’arbitrage. S’agissant des informations communiquées,
+les membres de la commission d’arbitrage sont soumis aux règles de confidentialité
+décrites au par. 2 de l’art. 26.20
+8. Les autorités compétentes des Etats contractants règlent par accord amiable les
+modalités d’application des par. 5, 6 et 7.21
+
+18
+19
+20
+21
+
+Introduit par l’art. II du Prot. du 4 sept. 2015, approuvé par l’Ass. féd. le 17 juin 2016, en
+vigueur depuis le 6 déc. 2016 (RO 2016 5295 5293; FF 2015 7067).
+Introduit par l’art. II du Prot. du 4 sept. 2015, approuvé par l’Ass. féd. le 17 juin 2016, en
+vigueur depuis le 6 déc. 2016 (RO 2016 5295 5293; FF 2015 7067).
+Introduit par l’art. II du Prot. du 4 sept. 2015, approuvé par l’Ass. féd. le 17 juin 2016, en
+vigueur depuis le 6 déc. 2016 (RO 2016 5295 5293; FF 2015 7067).
+Introduit par l’art. II du Prot. du 4 sept. 2015, approuvé par l’Ass. féd. le 17 juin 2016, en
+vigueur depuis le 6 déc. 2016 (RO 2016 5295 5293; FF 2015 7067).
+
+17
+
+0.672.959.81
+Art. 2622
+
+Double imposition
 
 Echange de renseignements
 
 1. Les autorités compétentes des Etats contractants échangent les renseignements
 vraisemblablement pertinents pour appliquer les dispositions de la présente Convention ou pour l’administration ou l’application de la législation interne relative aux
-impôts visés par la Convention, dans la mesure où l’imposition qu’elle prévoit n’est
-pas contraire à la Convention. L’échange de renseignements n’est pas restreint par
-l’art. 1.
+impôts de toute nature ou dénomination perçus pour le compte des Etats contractants, de leurs subdivisions politiques ou de leurs collectivités locales dans la mesure
+où l’imposition qu’elle prévoit n’est pas contraire à la Convention. L’échange de
+renseignements n’est pas restreint par les art. 1 et 2.
 2. Les renseignements reçus en vertu du par. 1 par un Etat contractant sont tenus
 secrets de la même manière que les renseignements obtenus en application de la
 législation interne de cet Etat et ne sont communiqués qu’aux personnes ou autorités
 (y compris les tribunaux et organes administratifs) concernées par l’établissement ou
 le recouvrement des impôts mentionnés au par. 1, par les procédures ou poursuites
-concernant ces impôts, par les décisions sur les recours relatifs à ces impôts ou par le
-contrôle de ce qui précède. Ces personnes ou autorités n’utilisent ces renseignements
-qu’à ces fins. Elles peuvent révéler ces renseignements au cours d’audiences publiques de tribunaux ou dans des jugements. Nonobstant ce qui précède, les renseignements reçus par un Etat contractant peuvent être utilisés à d’autres fins, lorsque cette
-possibilité résulte des lois des deux Etats et lorsque l’autorité compétente de l’Etat
-qui fournit les renseignements autorise cette utilisation.
+concernant ces impôts ou par les décisions sur les recours relatifs à ces impôts, ou
+par le contrôle de ce qui précède. Ces personnes ou autorités n’utilisent ces renseignements qu’à ces fins. Elles peuvent révéler ces renseignements au cours
+d’audiences publiques de tribunaux ou dans des jugements. Nonobstant ce qui précède, les renseignements reçus par un Etat contractant peuvent être utilisés à d’autres
+fins lorsque cette possibilité résulte des lois des deux Etats et lorsque l’autorité
+compétente de l’Etat qui fournit les renseignements autorise cette utilisation.
 3. Les dispositions des par. 1 et 2 ne peuvent en aucun cas être interprétées comme
 imposant à un Etat contractant l’obligation:
 a)
@@ -927,29 +987,31 @@ celles de l’autre Etat contractant;
 
 c)
 
-de fournir des renseignements qui révèleraient un secret commercial, industriel, professionnel ou un procédé commercial ou des renseignements dont la
+de fournir des renseignements qui révéleraient un secret commercial, industriel, professionnel ou un procédé commercial ou des renseignements dont la
 communication serait contraire à l’ordre public.
 
-4. Si des renseignements sont demandés par un Etat contractant conformément à cet
-article, l’autre Etat contractant utilise les pouvoirs dont il dispose pour obtenir les
-renseignements demandés, même s’il n’en a pas besoin à ses propres fins fiscales.
-L’obligation qui figure dans la phrase précédente est soumise aux limitations prévues au par. 3 sauf si ces limitations sont susceptibles d’empêcher un Etat contractant de communiquer des renseignements uniquement parce que ceux-ci ne présentent pas d’intérêt pour lui dans le cadre national.
+4. Si des renseignements sont demandés par un Etat contractant conformément au
+présent article, l’autre Etat contractant utilise les pouvoirs dont il dispose pour
+obtenir les renseignements demandés, même s’il n’en a pas besoin à ses propres fins
+fiscales. L’obligation qui figure dans la phrase précédente est soumise aux limitations prévues au par. 3 sauf si ces limitations sont susceptibles d’empêcher un Etat
+contractant de communiquer des renseignements uniquement parce que ceux-ci ne
+présentent pas d’intérêt pour lui dans le cadre national.
 5. En aucun cas les dispositions du par. 3 ne peuvent être interprétées comme permettant à un Etat contractant de refuser de communiquer des renseignements uniquement parce que ceux-ci sont détenus par une banque, un autre établissement
-financier, un mandataire ou une personne agissant en tant qu’agent fiduciaire ou
-parce que ces renseignements se rattachent aux droits de propriété dans une person19
 
-Nouvelle teneur selon l’art. V du Prot. du 31 août 2009, approuvé par l’Ass. féd. le
-18 juin 2010, en vigueur depuis le 22 déc. 2010 (RO 2011 197 195; FF 2010 1043).
+22
 
-17
+18
+
+Nouvelle teneur selon l’art. IV du Prot. du 4 sept. 2015, approuvé par l’Ass. féd. le
+17 juin 2016, en vigueur depuis le 6 déc. 2016 (RO 2016 5295 5293; FF 2015 7067).
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 0.672.959.81
 
-Double imposition
-
-ne. Nonobstant le par. 3 ou toute disposition contraire du droit interne, les autorités
-fiscales de l’Etat contractant requis disposent des pouvoirs de procédure qui leur
-permettent d’obtenir les renseignements visés par le présent paragraphe.
+financier, un mandataire ou une personne agissant en tant qu’agent ou fiduciaire ou
+parce que ces renseignements se rattachent aux droits de propriété d’une personne.
 Art. 27
 
 Agents diplomatiques et fonctionnaires consulaires
@@ -963,7 +1025,7 @@ diplomatique ou d’un poste consulaire ou d’une délégation permanente aupr�
 Etat tiers, lorsqu’ils se trouvent sur le territoire d’un Etat contractant et ne sont pas
 traités comme des résidents dans l’un ou l’autre Etat contractant en matière d’impôts
 sur le revenu ou sur la fortune.
-Art. 2820
+Art. 2823
 
 Remboursement de l’impôt à la source
 
@@ -977,7 +1039,7 @@ après la fin de l’année civile au cours de laquelle les dividendes, intérê
 Convention.
 5. Nonobstant le par. 4, l’Etat contractant d’où proviennent les revenus peut demander une procédure administrative permettant d’attester la résidence de la personne
 ayant déposé la demande.
-Art. 2921
+Art. 2924
 
 Entrée en vigueur
 
@@ -986,18 +1048,18 @@ Entrée en vigueur
 2. La Convention entrera en vigueur dès l’échange des instruments de ratification et
 ses dispositions seront applicables:
 
-20
-21
+23
+24
 
-18
-
-Introduit par l’art. 11 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le 14 déc. 2005,
+Introduit par l’art. 11 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le 14 déc. 2005,
 en vigueur depuis le 20 déc. 2005 (RO 2006 237 235; FF 2005 3801).
 Anciennement art. 28.
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
+19
 
 0.672.959.81
+
+Double imposition
 
 a)
 
@@ -1008,14 +1070,15 @@ l’année civile qui suit celle où la Convention est entrée en vigueur; et
 b)
 
 aux autres impôts sur le revenu ou sur la fortune dus pour l’année civile (y
-compris les périodes comptables closes au cours de cette année) qui suit celle où la Convention est entrée en vigueur.
+compris les périodes comptables closes au cours de cette année) qui suit
+celle où la Convention est entrée en vigueur.
 
 3. La Convention signée le 7 décembre 1956 entre la Confédération suisse et le
 Royaume de Norvège en vue d’éviter les doubles impositions dans le domaine des
-impôts sur le revenu et sur la fortune22 est abrogée et cesse d’être applicable dès
+impôts sur le revenu et sur la fortune25 est abrogée et cesse d’être applicable dès
 l’entrée en vigueur de la présente Convention conformément aux dispositions du par.
 2.
-Art. 3023
+Art. 3026
 
 Dénonciation
 
@@ -1041,26 +1104,27 @@ Fait à Berne en deux exemplaires, le 7 septembre 1987, en langues allemande, no
 Pour le
 Conseil fédéral suisse:
 
-Pour le Gouvernement
-du Royaume de Norvège:
+Pour le
+Gouvernement du Royaume de Norvège:
 
 Pierre Aubert
 
 Ketil Børde
 
-22
-23
+25
+26
+
+20
 
 [RO 1957 715].
 Anciennement art. 29.
 
-19
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
 
 0.672.959.81
 
-Double imposition
-
-Protocole24
+Protocole27
 
 Le Conseil fédéral suisse
 et
@@ -1076,7 +1140,7 @@ droits de la Norvège relatifs au lit de la mer et au sous-sol ainsi qu’à leu
 naturelles.
 2. S’agissant des art. 10, 11 et 12, il est entendu que les mesures que la Suisse a
 prises, par l’arrêté du Conseil fédéral du 14 décembre 1962 instituant des mesures
-contre l’utilisation sans cause légitime des conventions conclues par la Confédération en vue d’éviter les doubles impositions25, sont également applicables à la présente Convention. En matière de dégrèvement des impôts retenus à la source sur des
+contre l’utilisation sans cause légitime des conventions conclues par la Confédération en vue d’éviter les doubles impositions28, sont également applicables à la présente Convention. En matière de dégrèvement des impôts retenus à la source sur des
 revenus par d’autres Etats contractants, l’arrêté n’accorde pas ce dégrèvement aux
 agents, mandataires et autres personnes qui ne sont pas les bénéficiaires effectifs des
 revenus, et prescrit des exigences pour ce qui est de l’usage des revenus dégrevés de
@@ -1085,9 +1149,14 @@ l’impôt et sur la distribution des bénéfices.
 Suisse tire d’une profession libérale ou d’autres activités de caractère indépendant
 exercées en Norvège en rapport avec l’exploitation ou la prospection d’une ressource naturelle quelconque du lit de la mer et du sous-sol du plateau continental de
 la Norvège, ne sont imposables qu’en Suisse, à moins que:
+
+27
+
+28
+
 a)
 
-il ne dispose d’une base fixe en Norvège afin d’exercer ses activités; s’il dispose d’une telle base fixe, les revenus sont imposables en Norvège mais seulement dans la mesure où ils sont imputables à cette base fixe; ou
+il ne dispose d’une base fixe en Norvège afin d’exercer ses activités; s’il dispose d’une telle base fixe, les revenus sont imposables en Norvège mais seulement dans la mesure où ils sont imputables à cette base fixe, ou
 
 b)
 
@@ -1095,58 +1164,12 @@ il ne soit présent en Norvège afin d’exercer ses activités pour une périod
 des périodes qui accumulées dépassent 183 jours pendant une période de
 douze mois; dans ce cas, les revenus sont imposables en Norvège.
 
-Cependant, dans la mesure où les rémunérations susmentionnées ne sont pas imposées en Norvège, elles sont imposables en Suisse.
-24
-
-25
-
-20
-
-Mis à jour selon l’art. 13 du Prot. du 12 avril 2005, approuvé par l’Ass. féd. le
-14 déc. 2005 (RO 2006 237 235; FF 2005 3801) et l’art. VI du Prot. du 31 août 2009,
-approuvé par l’Ass. féd. le 18 juin 2010, avec effet au 22 déc. 2010 (RO 2011 197 195;
-FF 2010 1043).
+Mis à jour selon l’art. 13 du Prot. du 12 avr. 2005, approuvé par l’Ass. féd. le
+14 déc. 2005 (RO 2006 237 235; FF 2005 3801), les art. VI des Prot. du 31 août 2009,
+approuvé par l’Ass. féd. le 18 juin 2010 (RO 2011 197 195; FF 2010 1043) et du
+4 sept. 2015, approuvé par l’Ass. féd. le 17 juin 2016, en vigueur depuis le 6 déc. 2016
+(RO 2016 5295 5293; FF 2015 7067).
 RS 672.202
-
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
-
-0.672.959.81
-
-4. Nonobstant les dispositions du par. 2 de l’art. 15, les rémunérations qu’un résident de Suisse tire d’un emploi exercé en Norvège en rapport avec la prospection ou
-l’exploitation de ressources naturelles quelconques du lit de la mer et du sous-sol du
-plateau continental norvégien sont imposables en Norvège si le bénéficiaire de ces
-rémunérations est présent en, Norvège pour une période ou des périodes qui cumulées excèdent 183 jours pendant une période quelconque de douze mois.
-Cependant, dans la mesure où les rémunérations susmentionnées ne sont pas imposées en Norvège, elles sont imposables en Suisse.
-5. Il est entendu que sont considérées comme des sociétés holding au sens de l’art.
-26, par. 1, let. b, les sociétés suisses au sens de l’art. 28, al. 2 de la loi du
-14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes26 et les sociétés norvégiennes qui correspondent à ces sociétés suisses.
-Il est entendu que le terme «fraude fiscale» désigne un comportement frauduleux
-qui, selon le droit des deux Etats, constitue un délit fiscal et est passible d’une peine
-privative de liberté.
-Il est entendu que, en cas de fraude fiscale, le secret bancaire ne fait pas obstacle à
-l’obtention de moyens de preuves sous forme de documents auprès des banques ni à
-leur transmission à l’autorité compétente de l’Etat requérant. Un échange de renseignements implique toutefois l’existence d’un lien direct entre la mesure
-d’entraide administrative requise et le comportement frauduleux.
-Les deux Etats contractants sont convenus que l’application des dispositions de
-l’art. 26, par. 1, let. c, ainsi que de celles du Protocole, présuppose la réciprocité en
-fait et en droit.
-Il est en outre entendu que l’entraide administrative au sens du présent paragraphe
-ne comprend pas les mesures servant uniquement à la recherche de preuves.
-Fait à Berne, en deux exemplaires le 7 septembre 1987, en langues allemande, norvégienne et anglaise. En cas d’interprétation différente le texte anglais prévaut.
-
-Pour le
-Conseil fédéral suisse:
-
-Pour le Gouvernement
-du Royaume de Norvège:
-
-Pierre Aubert
-
-Ketil Børde
-
-26
-
-RS 642.14
 
 21
 
@@ -1154,7 +1177,88 @@ RS 642.14
 
 Double imposition
 
-Art. 14, par. 2, du protocole du 12 avril 200527
+Cependant, dans la mesure où les rémunérations susmentionnées ne sont pas imposées en Norvège, elles sont imposables en Suisse.
+4. Nonobstant les dispositions du par. 2 de l’art. 15, les rémunérations qu’un résident de Suisse tire d’un emploi exercé en Norvège en rapport avec la prospection ou
+l’exploitation de ressources naturelles quelconques du lit de la mer et du sous-sol du
+plateau continental norvégien sont imposables en Norvège si le bénéficiaire de ces
+rémunérations est présent en, Norvège pour une période ou des périodes qui cumulées excèdent 183 jours pendant une période quelconque de douze mois.
+Cependant, dans la mesure où les rémunérations susmentionnées ne sont pas imposées en Norvège, elles sont imposables en Suisse.
+5. Il est entendu que les principes décrits dans les Commentaires OCDE seront pris
+en compte lors de l’interprétation de l’art. 26, en particulier:
+
+22
+
+a)
+
+il est entendu que l’Etat requérant aura épuisé au préalable les sources habituelles de renseignements prévues par sa procédure fiscale interne avant de
+présenter la demande de renseignements;
+
+b)
+
+il est entendu que les autorités fiscales de l’Etat requérant fournissent les
+informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles
+présentent une demande de renseignements selon l’art. 26 de la Convention:
+(i) l’identité de la ou des personnes faisant l’objet d’un contrôle ou d’une
+enquête,
+(ii) la période visée par la demande,
+(iii) une description des renseignements demandés, y compris de la nature et
+de la forme sous laquelle l’Etat requérant désire recevoir les renseignements de l’Etat requis,
+(iv) l’objectif fiscal qui fonde la demande,
+(v) dans la mesure où ils sont connus, les nom et adresse du détenteur présumé des renseignements demandés;
+
+c)
+
+il est entendu que le but du renvoi à des renseignements vraisemblablement
+pertinents est de garantir un échange de renseignements aussi étendu que
+possible en matière fiscale, sans permettre aux Etats contractants d’aller à la
+«pêche aux renseignements» ou de demander des renseignements dont il est
+peu probable qu’ils soient pertinents pour élucider les affaires fiscales d’un
+contribuable déterminé. Alors que la let. b ci-dessus contient des conditions
+d’ordre procédural importantes pour éviter la «pêche aux renseignements»,
+les ch. i à v de la let. b ne doivent pas être interprétés de manière à faire
+obstacle à un échange efficace des renseignements. La norme de «pertinence
+vraisemblable» peut être satisfaite à la fois dans des cas concernant un seul
+contribuable (qu’il soit identifié par son nom ou par un autre moyen) et des
+cas concernant plusieurs contribuables (qu’ils soient identifiés par leur nom
+ou par un autre moyen);
+
+d)
+
+il est entendu que l’échange automatique de renseignements relatifs aux
+comptes financiers en matière fiscale et l’échange spontané d’informations
+entre les parties devra faire l’objet d’instruments juridiques séparés.
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
+
+e)
+
+0.672.959.81
+
+il est entendu qu’en cas d’échange de renseignements, les règles de procédure administrative relatives aux droits du contribuable prévues dans l’Etat
+requis demeurent applicables. Il est en outre entendu que cette disposition
+vise à garantir une procédure équitable au contribuable et non pas à éviter ou
+retarder indûment un échange de renseignements.
+
+Fait à Berne, en deux exemplaires le 7 septembre 1987, en langues allemande, norvégienne et anglaise. En cas d’interprétation différente le texte anglais prévaut.
+
+Pour le
+Conseil fédéral suisse:
+
+Pour le
+Gouvernement du Royaume de Norvège:
+
+Pierre Aubert
+
+Ketil Børde
+
+23
+
+0.672.959.81
+
+Double imposition
+
+Art. 14, par. 2, du protocole du 12 avril 200529
 2. Le présent Protocole, qui fait partie intégrante de la Convention et du protocole
 qui s’y rapporte, entrera en vigueur à la date de la dernière des notifications mentionnées au par. 1, et ses dispositions seront applicables:
 a)
@@ -1165,8 +1269,7 @@ suivant celle au cours de laquelle le présent Protocole est entré en vigueur;
 b)
 
 aux impôts retenus à la source sur les dividendes échus dès le 1er janvier
-2005 et réalisés par une société (autre qu’une société de personnes) qui
-détient directement au moins 20 % du capital de la société qui verse les dividendes, à condition que le présent Protocole entre en vigueur en 2005;
+2005 et réalisés par une société (autre qu’une société de personnes) qui détient directement au moins 20 % du capital de la société qui verse les dividendes, à condition que le présent Protocole entre en vigueur en 2005;
 
 c)
 
@@ -1174,7 +1277,7 @@ aux autres impôts frappant les revenus et les éléments de la fortune pour
 l’année civile suivant l’entrée en vigueur du présent Protocole (y compris
 pour l’exercice commercial correspondant à cette année).
 
-Art. VII, par. 2, du protocole du 31 août 200928
+Art. VII, par. 2, du protocole du 31 août 200930
 2. Le présent protocole entre en vigueur à la date de la dernière notification visée au
 par. 1 et ses dispositions s’appliquent:
 a)
@@ -1194,158 +1297,40 @@ pour ce qui est de l’art. 26 de la Convention, aux années fiscales qui commen
 après cette date. L’art. 26 de la Convention et le par. 5 dans la teneur du protocole du 12 avril 2005 demeurent applicables aux années fiscales qui commencent le 1er janvier 2006 ou après cette date et se terminent le dernier jour
 du mois de décembre de l’année de l’entrée en vigueur du présent protocole.
 
-Echange de lettres29
-entre le Conseil fédéral suisse et le Gouvernement du Royaume
-de Norvège concernant la Convention en vue d’éviter les doubles
-27
-28
-29
-
-22
-
-RO 2006 237; FF 2005 3801
-RO 2011 197; FF 2010 1043
-RO 2011 197 195; FF 2010 1043
-
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
-
-0.672.959.81
-
-impositions en matière d’impôts sur le revenu et sur la fortune et
-le protocole s’y rapportant, signés à Berne le 7 septembre 1987,
-modifiés par le protocole signé à Oslo le 12 avril 2005, et le protocole
-signé ce jour
-Traduction30
-Excellence,
-J’ai l’honneur de confirmer le contenu de votre note du 31 août 2009:
-«J’ai l’honneur de me référer à la Convention entre la Confédération suisse et le
-Royaume de Norvège en vue d’éviter les doubles impositions en matière d’impôts
-sur le revenu et sur la fortune et au protocole s’y rapportant signés à Berne le
-7 septembre 1987, modifiés par le protocole signé à Oslo le 12 avril 2005 et par le
-protocole signé ce jour (ci-après désignés «la Convention» et «les protocoles») et de
-vous soumettre, au nom du Conseil fédéral suisse, les propositions suivantes pour
-accord:
-Ad art. 26 de la Convention:
-1. Il est entendu que l’Etat requérant aura épuisé au préalable toutes les sources
-habituelles de renseignements prévues par sa procédure fiscale interne avant de
-présenter la demande de renseignements.
-2. Il est entendu que la demande d’assistance administrative prévue à l’art. 26 ne
-comprend pas les mesures visant à la simple obtention de preuves («pêche aux
-renseignements»).
-3. Il est entendu que les autorités fiscales de l’Etat requérant fournissent les informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles présentent une
-demande de renseignements selon l’art. 26 de la Convention:
-
-30
-
+Art. VII, par. 2 du protocole du 4 septembre 201531
+2. Nonobstant le par. 1, le protocole de modification sera applicable:
 a)
 
-le nom et l’adresse de la ou des personnes visées par le contrôle ou l’enquête
-et, si disponibles, les autres éléments qui facilitent l’identification de cette ou
-de ces personnes, comme la date de naissance, l’état civil ou le numéro
-d’identification fiscale;
-
-b)
-
-la période visée par la demande;
-
-c)
-
-une description des renseignements demandés y compris de leur nature et de
-la forme selon laquelle l’Etat requérant désire recevoir les renseignements de
-l’Etat requis;
-
-d)
-
-l’objectif fiscal qui fonde la demande;
-
-e)
-
-le nom et l’adresse de toute personne présumée être en possession des renseignements requis.
-
-Traduction du texte original anglais.
-
-23
-
-0.672.959.81
-
-Double imposition
-
-4. Il est en outre entendu qu’aucune obligation n’incombe à l’un des Etats contractants, sur la base de l’art. 26 de la Convention, de procéder à un échange de renseignements spontané ou automatique.
-5. Il est entendu qu’en cas d’échange de renseignements, les règles de procédure
-administrative relative aux droits du contribuable prévues dans l’Etat contractant
-requis demeurent applicables avant que l’information ne soit transmise à l’Etat
-contractant requérant. Il est en outre entendu que cette disposition vise à garantir une
-procédure équitable au contribuable et non pas à éviter ou retarder sans motif le
-processus d’échange de renseignements.
-Si les propositions d’accord ci-dessus trouvent l’assentiment du Gouvernement du
-Royaume de Norvège, j’ai l’honneur de proposer que la présente note et la réponse
-de votre excellence à cette note constituent un accord entre nos deux gouvernements
-qui fera partie intégrante de la Convention et des protocoles, le jour de l’entrée en
-vigueur du protocole signé ce jour.»
-J’ai l’honneur de confirmer que le contenu de cette note a reçu l’assentiment du
-Gouvernement du Royaume de Norvège. C’est pourquoi la note de votre Excellence
-et la présente réponse constituent un accord entre nos deux Gouvernements qui fera
-partie intégrante de la Convention et des protocoles, le jour de l’entrée en vigueur du
-protocole signé ce jour.
-Je saisis cette occasion pour vous renouveler, Excellence, l’assurance de ma haute
-considération.
+29
+30
+31
 
 24
 
-Impôts sur le revenu et sur la fortune. Conv. avec la Norvège
+pour ce qui est de l’art. II du présent Protocole de modification, aux procédures amiables concernant des décisions de taxation pour les périodes
+fiscales commençant le 1er janvier de l’année suivant celle de l’entrée en
+vigueur du présent Protocole de modification ou après cette date;
+
+RO 2006 237; FF 2005 3801
+RO 2011 197; FF 2010 1043
+RO 2016 5295; FF 2015 7067
+
+Doubles impositions en matière d’impôts sur le revenu et sur la fortune.
+Conv. avec la Norvège
+
+b)
 
 0.672.959.81
 
-Echange de lettres des 15 mai/13 juin 201231
-entre le Conseil fédéral suisse et le Gouvernement du
-Royaume de Norvège concernant la Convention en vue
-d’éviter les doubles impositions en matière d’impôts sur
-le revenu et sur la fortune et le protocole s’y rapportant,
-signés à Berne le 7 septembre 1987, modifiés par les protocoles
-signés à Oslo le 12 avril 2005 et le 31 août 2009
-Approuvé par l’Assemblée fédérale le 23 décembre 201132
-Entré en vigueur par échange de notes le 27 juillet 2012
-
-Traduction33
-Sigbjørn Johnsen
-Ministre des finances
-du Royaume de Norvège
-
-Oslo, le 13 juin 2012
-
-Oslo
-
-Son Excellence
-Madame Eveline Widmer-Schlumpf
-Présidente de la Confédération suisse
-Berne
-
-Excellence,
-J’ai l’honneur de confirmer le contenu de votre lettre du 15 mai 2012:
-«J’ai l’honneur de me référer à la Convention entre la Confédération suisse et le
-Royaume de Norvège en vue d’éviter les doubles impositions en matière d’impôts
-sur le revenu et sur la fortune et au protocole s’y rapportant, signés à Berne le
-7 septembre 1987, modifiés par les protocoles signés à Oslo le 12 avril 200534 et le
-31 août 200935 (ci-après désigné «la Convention») et à l’échange de lettres du 31
-août 2009 concernant l’art. 26 de la Convention et de vous soumettre, au nom du
-Conseil fédéral suisse, les propositions suivantes pour accord:
-1.
-
-31
-32
-33
-34
-35
-
-La règle suivante s’applique aux demandes d’échange de renseignements au
-sens de l’article 26 (Echange de renseignements) de la Convention (ci-après
-désignée «règle d’interprétation»): Le but de la référence aux renseignements «vraisemblablement pertinents» est de garantir un échange de renseignements en matière fiscale aussi étendu que possible, sans permettre aux
-
-RO 2012 4221
-RO 2012 6531 6665
-Traduction du texte original anglais.
-RO 2006 237
-RO 2011 197
+pour ce qui des art. IV, V et VI du présent Protocole de modification, aux
+renseignements relatifs aux années fiscales commençant le 1er janvier de
+l’année civile suivant celle au cours de laquelle ce protocole de modification
+est entré en vigueur ou après cette date. L’art. 26 de la Convention dans la
+teneur du protocole du 12 avril 2005 demeure applicable aux renseignements
+relatifs aux années fiscales qui commencent le 1er janvier 2006 ou après cette
+date et se terminent le dernier jour du mois de décembre 2010. L’art. 26 de la
+Convention dans la teneur du protocole du 31 août 2009 demeure applicable
+aux renseignements relatifs aux années fiscales qui commencent le 1er janvier 2011 ou après cette date et se terminent le dernier jour du mois de décembre de l’année de l’entrée en vigueur du présent Protocole de modification.
 
 25
 
@@ -1353,40 +1338,28 @@ RO 2011 197
 
 Double imposition
 
-Etats contractants d’aller à la «pêche aux renseignements» ou de demander
-des renseignements dont la pertinence concernant les affaires fiscales d’un
-contribuable précis est douteuse. Les renseignements à fournir dans le cadre
-d’une demande d’assistance administrative sont certes des conditions d’ordre
-procédural importantes pour empêcher la «pêche aux renseignements», mais
-elles ne doivent pas être interprétées de manière à faire obstacle à un
-échange effectif de renseignements.
-2.
+Echange de lettres32
+entre le Conseil fédéral suisse et le Gouvernement du Royaume de
+Norvège concernant la Convention en vue d’éviter les doubles
+impositions en matière d’impôts sur le revenu et sur la fortune et
+le protocole s’y rapportant, signés à Berne le 7 septembre 1987,
+modifiés par le protocole signé à Oslo le 12 avril 2005, et le protocole
+signé ce jour
+Echange de lettres des 15 mai/13 juin 201233
+entre le Conseil fédéral suisse et le Gouvernement du Royaume de
+Norvège concernant la Convention en vue d’éviter les doubles
+impositions en matière d’impôts sur le revenu et sur la fortune et le
+protocole s’y rapportant, signés à Berne le 7 septembre 1987, modifiés
+par les protocolessignés à Oslo le 12 avril 2005 et le 31 août 2009
 
-Conformément à la règle d’interprétation, il convient de donner suite à une
-demande d’assistance administrative, si l’Etat qui présente la demande
-a) identifie la personne visée par le contrôle ou l’enquête, cette identification pouvant être établie par d’autres moyens que le nom et l’adresse; et
-b) indique, dans la mesure où il en a connaissance, le nom et l’adresse du
-détenteur présumé des renseignements;
-pour autant que la demande ne constitue pas une «pêche aux renseignements».
+32
 
-Si les propositions d’accord ci-dessus trouvent l’assentiment du Gouvernement du
-Royaume de Norvège, j’ai l’honneur de proposer que la présente lettre et la réponse
-de Votre Excellence à cette lettre constituent un accord entre nos deux gouvernements qui entre en vigueur à la date de la deuxième note diplomatique par laquelle le
-Conseil fédéral suisse et le Gouvernement du Royaume de Norvège s’informent
-mutuellement de l’achèvement des procédures internes requises pour l’entrée en
-vigueur et qui s’applique à partir de la date d’entrée en vigueur du protocole modifiant la convention signé à Oslo le 31 août 2009.
-Je vous prie de croire, Excellence, à l’assurance de ma haute considération.»
-J’ai l’honneur de confirmer, au nom du Gouvernement du Royaume de Norvège, que
-la proposition figurant dans la lettre susmentionnée a reçu l’assentiment du Gouvernement du Royaume de Norvège. C’est pourquoi la lettre de Votre Excellence et la
-présente réponse sont considérées comme un accord entre les deux gouvernements
-qui entre en vigueur à la date de la deuxième note diplomatique par laquelle le
-Conseil fédéral suisse et le Gouvernement du Royaume de Norvège s’informent
-mutuellement de l’achèvement des procédures internes requises pour l’entrée en
-vigueur et qui s’applique à partir de la date d’entrée en vigueur du protocole modifiant la convention signé à Oslo le 31 août 2009.
-Je saisis cette occasion pour vous renouveler, Excellence, l’assurance de ma haute
-considération.
-
-Sigbjørn Johnson
-Ministre des finances
+33
 
 26
+
+RO 2011 197 195; FF 2010 1043. Abrogé par l’art. V du Prot. du 4 sept. 2015, approuvé
+par l’Ass. féd. le 17 juin 2016, avec effet au 6 déc. 2016 (RO 2016 5295 5293;
+FF 2015 7067).
+RO 2012 4221 6665. Abrogé par l’art. V du Prot. du 4 sept. 2015, approuvé par
+l’Ass. féd. le 17 juin 2016, avec effet au 6 déc. 2016 (RO 2016 5295 5293; FF 2015 7067)
