@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convenzione del 17 ottobre 2003 per la salvaguardia del patrimonio culturale immateriale"
 lang: "it"
-version: "2016-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20160209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20160209-it-pdf-a.pdf"
+version: "2016-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20161206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20161206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 9 febbraio 2016)
+(Stato 6 dicembre 2016)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -838,7 +838,7 @@ RS 0.120
 
 Arti. Cultura
 
-Campo d’applicazione il 9 febbraio 20167
+Campo d’applicazione il 6 dicembre 20167
 Stati partecipanti
 
 Ratifica
@@ -1001,11 +1001,6 @@ Entrata in vigore
 24 maggio
 19 giugno
 
-Completa quelli in RU 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421
-e 2016 533.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
 2009
 2006
 2006
@@ -1044,6 +1039,10 @@ DFAE (www.dfae.admin.ch/trattati).
 2006
 2008
 
+RU 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533 e 2017 37.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 0.440.6
 
 Salvaguardia del patrimonio culturale immateriale. Conv.
@@ -1055,13 +1054,14 @@ Ratifica
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Cook, Isole
 Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
 Croazia
 Cuba
-Danimarcaa
+Danimarca
 Faeröer, Isole
 Groenlandia
 Dominica
@@ -1091,6 +1091,7 @@ Grenada
 Guatemala
 Guinea
 Guinea Equatoriale
+Guinea-Bissau
 Haiti
 Honduras
 India
@@ -1099,6 +1100,7 @@ Indonesia*
 20 novembre
 16 luglio
 28 settembre
+3 maggio
 21 novembre
 9 febbraio
 23 febbraio
@@ -1135,6 +1137,7 @@ Indonesia*
 25 ottobre
 20 febbraio
 17 giugno
+7 marzo
 17 settembre
 24 luglio
 9 settembre
@@ -1145,6 +1148,7 @@ Entrata in vigore
 2013
 2012
 2010
+2016
 2008
 2005
 2007
@@ -1181,6 +1185,7 @@ Entrata in vigore
 2006
 2008
 2010
+2016
 2009
 2006
 2005
@@ -1189,6 +1194,7 @@ Entrata in vigore
 20 febbraio
 16 ottobre
 28 dicembre
+3 agosto
 21 febbraio
 20 aprile
 23 maggio
@@ -1225,6 +1231,7 @@ Entrata in vigore
 25 gennaio
 20 maggio
 17 settembre
+7 giugno
 17 dicembre
 24 ottobre
 20 aprile
@@ -1233,6 +1240,7 @@ Entrata in vigore
 2013
 2012
 2010
+2016
 2009
 2006
 2007
@@ -1269,11 +1277,11 @@ Entrata in vigore
 2007
 2008
 2010
+2016
 2009
 2006
 2006
 2008
-
 17
 
 0.440.6
@@ -1326,9 +1334,9 @@ Norvegia
 Oman
 Paesi Bassi
 Aruba
+Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
-Sint Maarten
 
 23 marzo
 6 gennaio
@@ -1372,6 +1380,7 @@ Sint Maarten
 4 agosto
 15 maggio
 15 maggio
+29 luglio
 
 2006
 2010
@@ -1415,6 +1424,7 @@ Sint Maarten
 2005
 2012
 2012
+2016
 
 23 giugno
 6 aprile
@@ -1458,6 +1468,7 @@ Sint Maarten
 20 aprile
 15 agosto
 15 agosto
+29 luglio
 
 2006
 2010
@@ -1501,18 +1512,15 @@ Sint Maarten
 2006
 2012
 2012
+2016
 
 15 maggio
-21 maggio
 
 2012
-2014
 
 15 agosto
-21 maggio
 
 2012
-2014
 
 18
 
@@ -1526,6 +1534,7 @@ Stati partecipanti
 
 Ratifica
 
+Sint Maarten
 Pakistan
 Palau
 Palestina
@@ -1539,6 +1548,7 @@ Qatar
 Rep. Centrafricana
 Romania
 Ruanda
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
@@ -1552,11 +1562,13 @@ Slovenia
 Spagna
 Sri Lanka
 Sudan
+Sudan del Sud
 Svezia
 Svizzera
 Swaziland
 Tagikistan
 Tanzania
+Thailandia
 Togo
 Tonga
 Trinidad e Tobago
@@ -1567,11 +1579,8 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
 
+21 maggio
 7 ottobre
 2 novembre
 8 dicembre
@@ -1585,6 +1594,7 @@ Vietnam
 7 dicembre
 20 gennaio
 21 gennaio
+15 aprile
 1° febbraio
 25 settembre
 13 novembre
@@ -1598,11 +1608,13 @@ Vietnam
 25 ottobre
 21 aprile
 19 giugno
+9 marzo
 26 gennaio
 16 luglio
 30 dicembre
 17 agosto
 18 ottobre
+10 giugno
 5 febbraio
 26 gennaio
 22 luglio
@@ -1613,13 +1625,10 @@ Vietnam
 13 maggio
 17 marzo
 18 gennaio
-29 gennaio
-22 settembre
-12 aprile
-20 settembre
 
 Entrata in vigore
 
+2014
 2005
 2011
 2011
@@ -1633,6 +1642,7 @@ Entrata in vigore
 2004
 2006
 2013
+2016
 2007
 2009
 2013
@@ -1646,11 +1656,13 @@ Entrata in vigore
 2006
 2008
 2008
+2016
 2011
 2008
 2012
 2010
 2011
+2016
 2009
 2010
 2010
@@ -1661,11 +1673,8 @@ Entrata in vigore
 2009
 2006
 2007
-2008
-2010
-2007
-2005
 
+21 maggio
 20 aprile
 2 febbraio
 8 marzo
@@ -1679,6 +1688,7 @@ Entrata in vigore
 20 aprile
 20 aprile
 21 aprile
+15 luglio
 1° maggio
 25 dicembre
 13 febbraio
@@ -1692,11 +1702,13 @@ Entrata in vigore
 25 gennaio
 21 luglio
 19 settembre
+9 giugno
 26 aprile
 16 ottobre
 30 gennaio
 17 novembre
 18 gennaio
+10 settembre
 5 maggio
 26 aprile
 22 ottobre
@@ -1707,11 +1719,8 @@ Entrata in vigore
 13 agosto
 17 giugno
 18 aprile
-29 aprile
-22 dicembre
-12 luglio
-20 aprile
 
+2014
 2006
 2012
 2012
@@ -1725,6 +1734,7 @@ Entrata in vigore
 2006
 2006
 2013
+2016
 2007
 2009
 2014
@@ -1738,11 +1748,13 @@ Entrata in vigore
 2007
 2008
 2008
+2016
 2011
 2008
 2013
 2010
 2012
+2016
 2009
 2010
 2010
@@ -1753,10 +1765,6 @@ Entrata in vigore
 2009
 2006
 2007
-2008
-2010
-2007
-2006
 19
 
 0.440.6
@@ -1767,24 +1775,44 @@ Stati partecipanti
 
 Ratifica
 
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+29 gennaio
+22 settembre
+12 aprile
+20 settembre
 8 ottobre
 10 maggio
 30 maggio
 
 Entrata in vigore
 
+2008
+2010
+2007
+2005
 2007
 2006
 2006
 
+29 aprile
+22 dicembre
+12 luglio
+20 aprile
 8 gennaio
 10 agosto
 30 agosto
 
+2008
+2010
+2007
+2006
 2008
 2006
 2006
@@ -1795,6 +1823,5 @@ può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Uni
 l’educazione, la scienza e la cultura (UNESCO):
 www.unesco.org/new/fr/unesco/resources/publications/ oppure ottenuto presso la Direzione
 del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La Conv. non si applica alle Isole Faeröer.
 
 20
