@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2016-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20160209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20160209-de-pdf-a.pdf"
+version: "2016-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20161206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20161206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 9. Februar 2016)
+(Stand am 6. Dezember 2016)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung,
 Wissenschaft und Kultur,
@@ -850,7 +850,7 @@ SR 0.120
 
 Bewahrung des immateriellen Kulturerbes. Übereink.
 
-Geltungsbereich am 9. Februar 20167
+Geltungsbereich am 6. Dezember 20167
 Vertragsstaaten
 
 Ratifikation
@@ -888,15 +888,15 @@ Burundi
 Chile
 China
 Hongkong
+Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarka
+Dänemark
 Färöer
 Grönland
 Deutschland
 Dominica
 Dominikanische Republik
-Dschibuti
 
 30. März
 2009
@@ -956,6 +956,8 @@ Dschibuti
 2. Dezember 2004
 6. Januar
 2005
+3. Mai
+2016
 23. Februar
 2007
 13. Juli
@@ -969,8 +971,6 @@ Dschibuti
 5. September 2005
 2. Oktober
 2006
-30. August
-2007
 
 30. September 2009
 20. April
@@ -1028,6 +1028,8 @@ Dschibuti
 2006
 20. April
 2006
+3. August
+2016
 23. Mai
 2007
 13. Oktober
@@ -1042,11 +1044,10 @@ Dschibuti
 2006
 2. Januar
 2007
-30. November 2007
 
 7
 
-AS 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421 und 2016 533.
+AS 2008 4801, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533 und 2017 37.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1062,6 +1063,7 @@ Ratifikation
 
 Inkrafttreten
 
+Dschibuti
 Ecuador
 El Salvador
 Eritrea
@@ -1077,6 +1079,7 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Haiti
 Honduras
 Indien
@@ -1105,8 +1108,9 @@ Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
-Kuwait
 
+30. August
+2007
 13. Februar
 2008
 13. September 2012
@@ -1136,6 +1140,8 @@ Kuwait
 2006
 20. Februar
 2008
+7. März
+2016
 17. September 2009
 24. Juli
 2006
@@ -1181,9 +1187,8 @@ Kuwait
 2005
 29. Mai
 2007
-9. April
-2015
 
+30. November 2007
 13. Mai
 2008
 13. Dezember 2012
@@ -1213,6 +1218,8 @@ Kuwait
 2007
 20. Mai
 2008
+7. Juni
+2016
 17. Dezember 2009
 24. Oktober
 2006
@@ -1264,8 +1271,6 @@ Kuwait
 2006
 29. August
 2007
-9. Juli
-2015
 
 18
 
@@ -1279,6 +1284,7 @@ Ratifikation
 
 Inkrafttreten
 
+Kuwait
 Laos
 Lesotho
 Lettland
@@ -1308,6 +1314,7 @@ Nepal
 Nicaragua
 Niederlande
 Aruba
+Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
@@ -1322,9 +1329,9 @@ Palästina
 Panama
 Papua-Neuguinea
 Paraguay
-Peru
-Philippinen
 
+9. April
+2015
 26. November 2009
 29. Juli
 2008
@@ -1378,7 +1385,11 @@ Philippinen
 2012
 15. Mai
 2012
+29. Juli
+2016
 
+9. Juli
+2015
 26. Februar
 2010
 29. Oktober
@@ -1432,6 +1443,8 @@ Philippinen
 2012
 15. August
 2012
+29. Juli
+2016
 
 15. Mai
 2012
@@ -1455,9 +1468,6 @@ Philippinen
 2004
 12. September 2008
 14. September 2006
-23. September 2005
-18. August
-2006
 
 15. August
 2012
@@ -1483,9 +1493,6 @@ Philippinen
 2006
 12. Dezember 2008
 14. Dezember 2006
-20. April
-2006
-18. November 2006
 19
 
 0.440.6
@@ -1498,6 +1505,8 @@ Ratifikation
 
 Inkrafttreten
 
+Peru
+Philippinen
 Polen
 Portugal
 Ruanda
@@ -1516,13 +1525,16 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Sudan
+Südsudan
 Swasiland
 Syrien*
 Tadschikistan
 Tansania
+Thailand
 Togo
 Tonga
 Trinidad und Tobago
@@ -1538,9 +1550,10 @@ Uruguay
 Usbekistan
 Vanuatu
 Venezuela
-Vereinigte Arabische Emirate
-Vietnam
 
+23. September 2005
+18. August
+2006
 16. Mai
 2011
 21. Mai
@@ -1575,11 +1588,15 @@ Vietnam
 2006
 21. April
 2008
+15. April
+2016
 1. Februar
 2007
 25. September 2009
 19. Juni
 2008
+9. März
+2016
 30. Dezember 2012
 11. März
 2005
@@ -1587,6 +1604,8 @@ Vietnam
 2010
 18. Oktober
 2011
+10. Juni
+2016
 5. Februar
 2009
 26. Januar
@@ -1615,10 +1634,10 @@ Vietnam
 22. September 2010
 12. April
 2007
-2. Mai
-2005
-20. September 2005
 
+20. April
+2006
+18. November 2006
 16. August
 2011
 21. August
@@ -1653,10 +1672,14 @@ Vietnam
 2007
 21. Juli
 2008
+15. Juli
+2016
 1. Mai
 2007
 25. Dezember 2009
 19. September 2008
+9. Juni
+2016
 30. Januar
 2013
 20. April
@@ -1664,6 +1687,7 @@ Vietnam
 17. November 2010
 18. Januar
 2012
+10. September 2016
 5. Mai
 2009
 26. April
@@ -1692,10 +1716,6 @@ Vietnam
 22. Dezember 2010
 12. Juli
 2007
-20. April
-2006
-20. April
-2006
 
 20
 
@@ -1709,16 +1729,25 @@ Ratifikation
 
 Inkrafttreten
 
+Vereinigte Arabische Emirate
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+2. Mai
+2005
+20. September 2005
 7. Dezember 2004
 24. Februar
 2006
 
 20. April
+20. April
+20. April
 24. Mai
 
+2006
+2006
 2006
 2006
 
@@ -1728,7 +1757,6 @@ und englischen Texte können auf der Internetseite der Organisation der Vereinte
 für Bildung, Wissenschaft und Kultur (UNESCO):
 www.unesco.org/new/fr/unesco/resources/publications/ eingesehen oder bei der Direktion
 für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-a Das Übereinkommen gilt nicht für die Färöer.
 
 21
 
