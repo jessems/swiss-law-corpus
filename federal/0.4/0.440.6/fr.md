@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convention du 17 octobre 2003 pour la sauvegarde du patrimoine culturel immatériel"
 lang: "fr"
-version: "2016-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20160209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20160209-fr-pdf-a.pdf"
+version: "2016-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20161206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20161206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,12 @@ Approuvée par l'Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 9
+(Etat le 6
 
-février 2016)
+décembre 2016)
 
-La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
-la science et la culture,
+La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
+science et la culture,
 ci-après dénommée «l’UNESCO»,
 réunie à Paris du 29 septembre au 17 octobre 2003 en sa 32e session,
 se référant aux instruments internationaux existants relatifs aux droits de l’homme,
@@ -90,11 +90,6 @@ Art. 1
 Buts de la Convention
 
 Les buts de la présente Convention sont:
-
-4
-
-2
-
 a)
 
 la sauvegarde du patrimoine culturel immatériel;
@@ -113,13 +108,7 @@ d)
 
 la coopération et l’assistance internationales.
 
-RS 0.451.41
-
-Sauvegarde du patrimoine culturel immatériel. Conv.
-
 Art. 2
-
-0.440.6
 
 Définitions
 
@@ -127,6 +116,16 @@ Aux fins de la présente Convention,
 1. On entend par «patrimoine culturel immatériel» les pratiques, représentations,
 expressions, connaissances et savoir-faire – ainsi que les instruments, objets, artefacts
 et espaces culturels qui leur sont associés – que les communautés, les groupes et, le cas
+4
+
+2
+
+RS 0.451.41
+
+Sauvegarde du patrimoine culturel immatériel. Conv.
+
+0.440.6
+
 échéant, les individus reconnaissent comme faisant partie de leur patrimoine culturel.
 Ce patrimoine culturel immatériel, transmis de génération en génération, est recréé en
 permanence par les communautés et groupes en fonction de leur milieu, de leur interaction avec la nature et de leur histoire, et leur procure un sentiment d’identité et de
@@ -175,15 +174,16 @@ a)
 altérant le statut ou diminuant le niveau de protection des biens déclarés du
 patrimoine mondial dans le cadre de la Convention pour la protection du patrimoine mondial, culturel et naturel de 1972, auxquels un élément du patrimoine culturel immatériel est directement associé; ou
 
-3
-
-0.440.6
 b)
-
-Arts. Culture
 
 affectant les droits et obligations des Etats parties découlant de tout instrument international relatif aux droits de la propriété intellectuelle ou à l’usage
 des ressources biologiques et écologiques auquel ils sont parties.
+
+3
+
+0.440.6
+
+Arts. Culture
 
 II. Organes de la Convention
 Art. 4
@@ -221,13 +221,6 @@ lors de cette première élection.
 4. Tous les deux ans, l’Assemblée générale procède au renouvellement de la moitié
 des Etats membres du Comité.
 5. Elle élit également autant d’Etats membres du Comité que nécessaire pour pourvoir les postes vacants.
-
-4
-
-Sauvegarde du patrimoine culturel immatériel. Conv.
-
-0.440.6
-
 6. Un Etat membre du Comité ne peut être élu pour deux mandats consécutifs.
 7. Les Etats membres du Comité choisissent pour les représenter des personnes
 qualifiées dans les divers domaines du patrimoine culturel immatériel.
@@ -236,6 +229,12 @@ Art. 7
 Fonctions du Comité
 
 Sans préjudice des autres attributions qui lui sont conférées par la présente Convention, les fonctions du Comité sont les suivantes:
+4
+
+Sauvegarde du patrimoine culturel immatériel. Conv.
+
+0.440.6
+
 a)
 
 promouvoir les objectifs de la Convention, encourager et assurer le suivi de
@@ -288,13 +287,7 @@ nécessaires à l’exécution de sa tâche.
 toute personne physique, possédant des compétences avérées dans les différents
 domaines du patrimoine culturel immatériel, pour les consulter sur toute question
 particulière.
-
-5
-
-0.440.6
 Art. 9
-
-Arts. Culture
 
 Accréditation des organisations consultatives
 
@@ -303,7 +296,13 @@ gouvernementales possédant des compétences avérées dans le domaine du patrim
 auprès du Comité.
 2. Le Comité propose également à l’Assemblée générale les critères et modalités de
 cette accréditation.
+
+5
+
+0.440.6
 Art. 10
+
+Arts. Culture
 
 Le Secrétariat
 
@@ -346,17 +345,14 @@ Autres mesures de sauvegarde
 
 En vue d’assurer la sauvegarde, le développement et la mise en valeur du patrimoine
 culturel immatériel présent sur son territoire, chaque Etat partie s’efforce:
-a)
 
 6
+
+a)
 
 d’adopter une politique générale visant à mettre en valeur la fonction du
 patrimoine culturel immatériel dans la société et à intégrer la sauvegarde de
 ce patrimoine dans des programmes de planification;
-
-Sauvegarde du patrimoine culturel immatériel. Conv.
-
-0.440.6
 
 b)
 
@@ -371,7 +367,14 @@ d)
 
 d’adopter les mesures juridiques, techniques, administratives et financières
 appropriées visant à:
-i) favoriser la création ou le renforcement d’institutions de formation à la
+
+Sauvegarde du patrimoine culturel immatériel. Conv.
+
+0.440.6
+
+i)
+
+favoriser la création ou le renforcement d’institutions de formation à la
 gestion du patrimoine culturel immatériel ainsi que la transmission de
 ce patrimoine à travers les forums et espaces destinés à sa représentation et à son expression,
 ii) garantir l’accès au patrimoine culturel immatériel tout en respectant les
@@ -379,7 +382,6 @@ pratiques coutumières qui régissent l’accès à des aspects spécifiques de
 ce patrimoine,
 iii) établir des institutions de documentation sur le patrimoine culturel
 immatériel et à en faciliter l’accès.
-
 Art. 14
 
 Education, sensibilisation et renforcement des capacités
@@ -413,12 +415,6 @@ Dans le cadre de ses activités de sauvegarde du patrimoine culturel immatériel
 chaque Etat partie s’efforce d’assurer la plus large participation possible des communautés, des groupes et, le cas échéant, des individus qui créent, entretiennent et
 transmettent ce patrimoine, et de les impliquer activement dans sa gestion.
 
-7
-
-0.440.6
-
-Arts. Culture
-
 IV. Sauvegarde du patrimoine culturel immatériel à l’échelle
 internationale
 Art. 16
@@ -427,7 +423,13 @@ Liste représentative du patrimoine culturel immatériel de l’humanité
 
 1. Pour assurer une meilleure visibilité du patrimoine culturel immatériel, faire
 prendre davantage conscience de son importance et favoriser le dialogue dans le
-respect de la diversité culturelle, le Comité, sur proposition des Etats parties concernés, établit, tient à jour et publie une Liste représentative du patrimoine culturel
+respect de la diversité culturelle, le Comité, sur proposition des Etats parties concer7
+
+0.440.6
+
+Arts. Culture
+
+nés, établit, tient à jour et publie une Liste représentative du patrimoine culturel
 immatériel de l’humanité.
 2. Le Comité élabore et soumet à l’approbation de l’Assemblée générale les critères
 présidant à l’établissement, à la mise à jour et à la publication de cette Liste représentative.
@@ -460,12 +462,6 @@ tenant compte des besoins particuliers des pays en développement.
 3. Le Comité accompagne la mise en œuvre desdits programmes, projets et activités
 par la diffusion des meilleures pratiques selon les modalités qu’il aura déterminées.
 
-8
-
-Sauvegarde du patrimoine culturel immatériel. Conv.
-
-0.440.6
-
 V. Coopération et assistance internationales
 Art. 19
 
@@ -476,7 +472,13 @@ particulier l’échange d’informations et d’expériences, des initiatives c
 que la mise en place d’un mécanisme d’assistance aux Etats parties dans leurs efforts
 pour sauvegarder le patrimoine culturel immatériel.
 2. Sans préjudice des dispositions de leur législation nationale et de leurs droit et
-pratiques coutumiers, les Etats parties reconnaissent que la sauvegarde du patrimoine culturel immatériel est dans l’intérêt général de l’humanité et s’engagent, à
+pratiques coutumiers, les Etats parties reconnaissent que la sauvegarde du patri8
+
+Sauvegarde du patrimoine culturel immatériel. Conv.
+
+0.440.6
+
+moine culturel immatériel est dans l’intérêt général de l’humanité et s’engagent, à
 cette fin, à coopérer aux niveaux bilatéral, sous-régional, régional et international.
 Art. 20
 
@@ -542,12 +544,6 @@ Conditions de l’assistance internationale
 
 1. Le Comité établit la procédure d’examen des demandes d’assistance internationale et précise les éléments de la demande tels que les mesures envisagées, les
 interventions nécessaires et l’évaluation de leur coût.
-9
-
-0.440.6
-
-Arts. Culture
-
 2. En cas d’urgence, la demande d’assistance doit être examinée en priorité par le
 Comité.
 3. Afin de prendre une décision, le Comité procède aux études et consultations qu’il
@@ -558,6 +554,12 @@ Demandes d’assistance internationale
 
 1. Chaque Etat partie peut présenter au Comité une demande d’assistance internationale pour la sauvegarde du patrimoine culturel immatériel présent sur son
 territoire.
+9
+
+0.440.6
+
+Arts. Culture
+
 2. Une telle demande peut aussi être présentée conjointement par deux ou plusieurs
 Etats parties.
 3. La demande doit comporter les éléments d’information prévus à l’art. 22, par. 1,
@@ -582,9 +584,6 @@ ci-après dénommé «le Fonds».
 2. Le Fonds est constitué en fonds-en-dépôt conformément aux dispositions du
 Règlement financier de l’UNESCO.
 3. Les ressources du Fonds sont constituées par:
-
-10
-
 a)
 
 les contributions des Etats parties;
@@ -602,10 +601,6 @@ notamment le Programme des Nations Unies pour le développement,
 ainsi que d’autres organisations internationales,
 iii) des organismes publics ou privés ou des personnes privées;
 
-Sauvegarde du patrimoine culturel immatériel. Conv.
-
-0.440.6
-
 d)
 
 tout intérêt dû sur les ressources du Fonds;
@@ -622,6 +617,13 @@ toutes autres ressources autorisées par le règlement du Fonds que le Comité
 
 4. L’utilisation des ressources par le Comité est décidée sur la base des orientations
 de l’Assemblée générale.
+
+10
+
+Sauvegarde du patrimoine culturel immatériel. Conv.
+
+0.440.6
+
 5. Le Comité peut accepter des contributions et autres formes d’assistance fournies
 à des fins générales ou spécifiques se rapportant à des projets déterminés, pourvu
 que ces projets soient approuvés par le Comité.
@@ -656,19 +658,20 @@ l’a immédiatement précédée, n’est pas éligible au Comité, cette dispos
 s’appliquant pas lors de la première élection. Le mandat d’un tel Etat qui est déjà
 membre du Comité prendra fin au moment de toute élection prévue à l’art. 6 de la
 présente Convention.
-11
-
-0.440.6
 Art. 27
-
-Arts. Culture
 
 Contributions volontaires supplémentaires au Fonds
 
 Les Etats parties désireux de verser des contributions volontaires en sus de celles
 prévues à l’art. 26 en informent le Comité aussitôt que possible afin de lui permettre
 de planifier ses activités en conséquence.
+
+11
+
+0.440.6
 Art. 28
+
+Arts. Culture
 
 Campagnes internationales de collecte de fonds
 
@@ -705,12 +708,6 @@ l’art. 16, par. 2, pour les inscriptions à venir.
 3. Aucune autre Proclamation ne sera faite après l’entrée en vigueur de la présente
 Convention.
 
-12
-
-Sauvegarde du patrimoine culturel immatériel. Conv.
-
-0.440.6
-
 IX. Dispositions finales
 Art. 32
 
@@ -719,7 +716,14 @@ Ratification, acceptation ou approbation
 1. La présente Convention est soumise à la ratification, l’acceptation ou l’approbation des Etats membres de l’UNESCO, conformément à leurs procédures constitutionnelles respectives.
 2. Les instruments de ratification, d’acceptation ou d’approbation sont déposés
 auprès du Directeur général de l’UNESCO.
+
+12
+
+Sauvegarde du patrimoine culturel immatériel. Conv.
+
 Art. 33
+
+0.440.6
 
 Adhésion
 
@@ -754,12 +758,8 @@ b)
 en ce qui concerne les dispositions de la présente Convention dont l’application relève de la compétence de chacun des Etats, pays, provinces ou cantons constituants, qui ne sont pas en vertu du régime constitutionnel de la
 fédération tenus de prendre des mesures législatives, le gouvernement fédéral portera, avec son avis favorable, lesdites dispositions à la connaissance
 des autorités compétentes des Etats, pays, provinces ou cantons pour adoption.
-13
 
-0.440.6
 Art. 36
-
-Arts. Culture
 
 Dénonciation
 
@@ -769,7 +769,13 @@ général de l’UNESCO.
 3. La dénonciation prend effet douze mois après réception de l’instrument de
 dénonciation. Elle ne modifie en rien les obligations financières dont l’Etat partie
 dénonciateur est tenu de s’acquitter jusqu’à la date à laquelle le retrait prend effet.
+
+13
+
+0.440.6
 Art. 37
+
+Arts. Culture
 
 Fonctions du dépositaire
 
@@ -806,13 +812,6 @@ en vigueur au moment de leur adoption.
 6. Un Etat qui devient partie à la présente Convention après l’entrée en vigueur
 d’amendements conformément au par. 4 du présent article est, faute d’avoir exprimé
 une intention différente, considéré comme étant:
-
-14
-
-Sauvegarde du patrimoine culturel immatériel. Conv.
-
-0.440.6
-
 a)
 
 partie à la présente Convention ainsi amendée; et
@@ -828,7 +827,14 @@ Textes faisant foi
 
 La présente Convention est établie en anglais, en arabe, en chinois, en espagnol, en
 français et en russe, les six textes faisant également foi.
+
+14
+
+Sauvegarde du patrimoine culturel immatériel. Conv.
+
 Art. 40
+
+0.440.6
 
 Enregistrement
 
@@ -848,7 +854,7 @@ RS 0.120
 
 Arts. Culture
 
-Champ d’application le 9 février 20166
+Champ d’application le 6 décembre 20166
 Etats parties
 
 Ratification
@@ -1064,7 +1070,7 @@ Entrée en vigueur
 2008
 2009
 
-RO 2008 4816, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533.
+RO 2008 4816, 2010 89 3527, 2012 107, 2013 2085, 2014 1421, 2016 533, 2017 37.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1081,7 +1087,7 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemark a
+Danemark
 Groenland
 Iles Féroé
 Djibouti
@@ -1105,10 +1111,12 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Haïti
 Honduras
 Hongrie
+Iles Cook
 Iles Marshall
 Inde
 Indonésie*
@@ -1120,8 +1128,6 @@ Italie
 Japon
 Jamaïque
 Jordanie
-Kazakhstan
-Kenya
 
 9 février
 23 février
@@ -1152,10 +1158,12 @@ Kenya
 15 janvier
 25 octobre
 20 février
+7 mars
 17 juin
 17 septembre
 24 juillet
 17 mars
+3 mai
 14 avril
 9 septembre
 15 octobre
@@ -1167,8 +1175,6 @@ Kenya
 15 juin
 27 septembre
 24 mars
-28 décembre
-24 octobre
 
 Entrée en vigueur
 
@@ -1201,10 +1207,12 @@ Entrée en vigueur
 2009
 2006
 2008
+2016
 2010
 2009
 2006
 2006
+2016
 2015
 2005
 2007
@@ -1216,8 +1224,6 @@ Entrée en vigueur
 2004
 2010
 2006
-2011
-2007
 
 20 avril
 23 mai
@@ -1248,10 +1254,12 @@ Entrée en vigueur
 15 avril
 25 janvier
 20 mai
+7 juin
 17 septembre
 17 décembre
 24 octobre
 17 juin
+3 août
 14 juillet
 20 avril
 15 janvier
@@ -1263,8 +1271,6 @@ Entrée en vigueur
 20 avril
 27 décembre
 24 juin
-28 mars
-24 janvier
 
 2006
 2007
@@ -1295,10 +1301,12 @@ Entrée en vigueur
 2009
 2007
 2008
+2016
 2010
 2009
 2006
 2006
+2016
 2015
 2006
 2008
@@ -1310,8 +1318,6 @@ Entrée en vigueur
 2006
 2010
 2006
-2012
-2008
 17
 
 0.440.6
@@ -1322,6 +1328,8 @@ Etats parties
 
 Ratification
 
+Kazakhstan
+Kenya
 Kirghizistan
 Koweït
 Laos
@@ -1364,11 +1372,11 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Aruba
+Curaçao
 Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Sint Maarten
-Pérou
 
+28 décembre
+24 octobre
 6 novembre
 9 avril
 26 novembre
@@ -1411,7 +1419,15 @@ Pérou
 14 septembre
 15 mai
 15 mai
+29 juillet
+15 mai
 
+18
+
+Entrée en vigueur
+
+2011
+2007
 2006
 2015
 2009
@@ -1454,7 +1470,11 @@ Pérou
 2006
 2012
 2012
+2016
+2012
 
+28 mars
+24 janvier
 6 février
 9 juillet
 26 février
@@ -1497,7 +1517,11 @@ Pérou
 14 décembre
 15 août
 15 août
+29 juillet
+15 août
 
+2012
+2008
 2007
 2015
 2010
@@ -1540,26 +1564,8 @@ Pérou
 2006
 2012
 2012
-
-15 mai
-21 mai
-23 septembre
-
+2016
 2012
-2014
-2005
-
-15 août
-21 mai
-20 avril
-
-2012
-2014
-2006
-
-18
-
-Entrée en vigueur
 
 0.440.6
 
@@ -1569,6 +1575,11 @@ Etats parties
 
 Ratification
 
+Sint Eustatius et Saba)
+Sint Maarten
+21 mai
+Pérou
+23 septembre
 Philippines
 18 août
 Pologne
@@ -1587,9 +1598,11 @@ Roumanie
 20 janvier
 Rwanda
 21 janvier
+Saint-Vincent-et-les Grenadines 25 septembre
+Saint-Kitts-et-Nevis
+15 avril
 Sainte-Lucie
 1er février
-Saint-Vincent-et-les Grenadines 25 septembre
 Samoa
 13 novembre
 Sao Tomé-et-Principe
@@ -1606,6 +1619,8 @@ Slovénie
 18 septembre
 Soudan
 19 juin
+Soudan du Sud
+9 mars
 Sri Lanka
 21 avril
 Suède
@@ -1622,6 +1637,8 @@ Tanzanie
 18 octobre
 Tchad
 17 juin
+Thaïlande
+10 juin
 Togo
 5 février
 Tonga
@@ -1651,6 +1668,8 @@ Zambie
 
 Entrée en vigueur
 
+2014
+2005
 2006
 2011
 2008
@@ -1660,8 +1679,9 @@ Entrée en vigueur
 2009
 2006
 2013
-2007
 2009
+2016
+2007
 2013
 2006
 2006
@@ -1670,6 +1690,7 @@ Entrée en vigueur
 2006
 2008
 2008
+2016
 2008
 2011
 2008
@@ -1678,6 +1699,7 @@ Entrée en vigueur
 2010
 2011
 2008
+2016
 2009
 2010
 2010
@@ -1692,6 +1714,8 @@ Entrée en vigueur
 2007
 2006
 
+21 mai
+20 avril
 18 novembre
 16 août
 21 août
@@ -1701,8 +1725,9 @@ Entrée en vigueur
 18 mai
 20 avril
 21 avril
-1er mai
 25 décembre
+15 juillet
+1er mai
 13 février
 25 octobre
 20 avril
@@ -1711,6 +1736,7 @@ Entrée en vigueur
 24 juin
 18 décembre
 19 septembre
+9 juin
 21 juillet
 26 avril
 16 octobre
@@ -1719,6 +1745,7 @@ Entrée en vigueur
 17 novembre
 18 janvier
 17 septembre
+10 septembre
 5 mai
 26 avril
 22 octobre
@@ -1733,6 +1760,8 @@ Entrée en vigueur
 8 janvier
 10 août
 
+2014
+2006
 2006
 2011
 2008
@@ -1742,8 +1771,9 @@ Entrée en vigueur
 2009
 2006
 2013
-2007
 2009
+2016
+2007
 2014
 2006
 2006
@@ -1752,6 +1782,7 @@ Entrée en vigueur
 2006
 2008
 2008
+2016
 2008
 2011
 2008
@@ -1760,6 +1791,7 @@ Entrée en vigueur
 2010
 2012
 2008
+2016
 2009
 2010
 2010
@@ -1773,7 +1805,6 @@ Entrée en vigueur
 2006
 2008
 2006
-
 19
 
 0.440.6
@@ -1802,6 +1833,5 @@ peuvent être consultés à l’adresse du site Internet de l’Organisation des
 l’éducation, la science et la culture (UNESCO):
 www.unesco.org/new/fr/unesco/resources/publications ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-a La convention ne s’applique pas aux Iles Féroé.
 
 20
