@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2016-03-02"
-source: "https://www.lexfind.ch/tolv/179714/fr"
+version: "2016-12-07"
+source: "https://www.lexfind.ch/tolv/179715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -91,17 +91,21 @@ d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office 
 e) un modèle des quittances détaillées qui doivent être remises aux personnes qui se prostituent, avec indication des montants encaissés pour le loyer, les frais de publicité, les
 fournitures diverses, et toute autre prestation, conformément à l'article 12, lettre a, de la loi; (5)
 f) la liste des personnes qui exercent la prostitution, avec leur identité complète.
-3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable
-du salon répond aux conditions prévues à l'article 10, lettres c et e, de la loi. (8)
-4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son
+3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête afin de s'assurer que la personne responsable
+d'un salon répond aux conditions prévues à l'article 10, lettres c et e, de la loi. Elle sollicite le préavis du département de l'aménagement du logement et de l'énergie, confirmant que les
+locaux utilisés peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée. (9)
+4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département de l'aménagement, du logement et de l'énergie délivre le préavis prévu à l'alinéa
 
-inscription au registre des personnes responsables d'un salon.(8)
-Art. 10 Communications et informations à l'autorité
+3, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son inscription au registre des personnes responsables d'un salon. (9)
+Art. 10 Communications et informations à l'autorité, aux personnes exerçant la prostitution et à leurs clients (9)
 1 La personne responsable d'un salon est tenue de communiquer immédiatement et par écrit à la brigade de lutte contre la traite des êtres humains et la prostitution illicite tout
 changement de personnes exerçant la prostitution et toute modification des conditions personnelles intervenue depuis l'annonce initiale.(8)
 2 Elle est également tenue d'alerter immédiatement et par écrit la brigade de lutte contre la traite des êtres humains et la prostitution illicite si elle constate des infractions dans le cadre
 des obligations qui lui incombent.(8)
 3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article 12, lettre a, de la loi. (5)
+4 La personne responsable d'un salon est tenue d'afficher, dans un endroit visible et accessible aux personnes exerçant la prostitution et à leurs clients, un panneau d'information,
+élaboré par la brigade de lutte contre la traite des êtres humains et la prostitution illicite, sur proposition du service du médecin cantonal, concernant les pratiques présentant un risque
+de transmission d'infections sexuellement transmissibles. (9)
 Art. 11 Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des salons ou de leurs locaux annexes, et notamment contrôler l'identité
 des responsables et des personnes qui s'y trouvent.
@@ -120,16 +124,20 @@ d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office 
 e) un modèle des quittances détaillées qui doivent être remises aux personnes qui se prostituent, avec indication des montants encaissés pour le loyer, les frais de publicité, les
 fournitures diverses, et toute autre prestation, conformément à l'article 19, lettre a, de la loi; (5)
 f) la liste des personnes qui exercent la prostitution par son intermédiaire, avec leur identité complète.
-3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable
-de l'agence d'escorte répond aux conditions prévues à l'article 17, lettres c et e, de la loi. (8)
-4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son
-inscription au registre des personnes responsables d'une agence d'escorte.(8)
-Art. 13 Communications et informations à l'autorité
+3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête afin de s'assurer que la personne responsable
+d'une agence d'escorte répond aux conditions prévues à l'article 17, lettres c et e, de la loi. Elle sollicite le préavis du département de l'aménagement, du logement et de l'énergie,
+confirmant que les locaux utilisés peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée.(9)
+4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département de l'aménagement, du logement et de l'énergie délivre le préavis prévu à l'alinéa
+3, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son inscription au registre des personnes responsables d'une agence d'escorte.(9)
+Art. 13 Communications et informations à l'autorité, aux personnes exerçant la prostitution et à leurs clients (9)
 1 La personne responsable d'une agence d'escorte est tenue de communiquer immédiatement et par écrit à la brigade de lutte contre la traite des êtres humains et la prostitution illicite
 tout changement de personnes exerçant la prostitution par son intermédiaire et toute modification des conditions personnelles intervenue depuis l'annonce initiale. (8)
 2 Elle est également tenue d'alerter immédiatement et par écrit la brigade de lutte contre la traite des êtres humains et la prostitution illicite si elle constate des infractions dans le cadre
 des obligations qui lui incombent.(8)
 3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article 19, lettre a, de la loi. (5)
+4 La personne responsable d'une agence d'escorte est tenue de remettre aux personnes qui exercent la prostitution par son intermédiaire et à leurs clients une information, élaborée par
+la brigade de lutte contre la traite des êtres humains et la prostitution illicite, sur proposition du service du médecin cantonal, concernant les pratiques présentant un risque de
+transmission d'infections sexuellement transmissibles.(9)
 Art. 14 Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des agences d'escorte, et notamment contrôler l'identité des responsables
 et des personnes qui s'y trouvent.
@@ -151,6 +159,12 @@ Art. 16 Clause abrogatoire
 Le règlement relatif à l'exercice de la prostitution, du 6 juillet 1994, est abrogé.
 Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er mai 2010.
+Art. 18(9) Dispositions transitoires
+Modification du 30 novembre 2016
+
+Les personnes responsables d'un salon ou d'une agence d'escorte qui s'étaient valablement annoncées conformément aux articles 9 et 12 et qui, suite à l'entrée en vigueur de la
+modification du 30 novembre 2016, ne peuvent bénéficier du préavis positif du département de l'aménagement, du logement et de l'énergie prévu aux articles 9, alinéa 3, et 12, alinéa 3,
+disposent d'un délai de 2 ans pour libérer les locaux dès la notification de la décision par le département de la sécurité et de l'économie.
 
 RSG
 
@@ -183,10 +197,12 @@ Entrée en vigueur
 12.03.2014
 15.05.2014
 24.02.2016
+30.11.2016
 
 19.03.2014
 15.05.2014
 02.03.2016
+07.12.2016
 
 Modifications :
 1. a. : 9/2e, 12/2e
@@ -198,3 +214,5 @@ n.t. : 2/2a, 5/1, 5/2
 6. n.t. : 8
 7. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 4 (note), 4/1 phr. 1, 5/2a, 15/2)
 8. n.t. : 2/2 phr. 1, 4/2, 4/3, 5/1, 5/2 phr. 1, 6/1, 6/2 phr. 1, 9/1, 9/3, 9/4, 10/1, 10/2, 12/1, 12/3, 12/4, 13/1, 13/2, 15/2
+9. n. : 10/4, 13/4, 18;
+n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4, 13 (note)
