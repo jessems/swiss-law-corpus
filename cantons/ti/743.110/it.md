@@ -1,137 +1,111 @@
 ---
 jurisdiction: "TI"
 number: "743.110"
-title: "Regolamento della Commissione del controllo del mandato pubblico dell’AET"
+title: "Regolamento di applicazione della legge sull’Azienda elettrica ticinese"
 lang: "it"
-version: "2016-08-26"
-source: "https://www.lexfind.ch/tolv/127370/it"
+version: "2016-12-09"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/529"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22747"
-format: "pdf"
+format: "portal-html"
 ---
 
-9.1.7.2.2
 Regolamento
-della Commissione del controllo del mandato pubblico dell’AET
-(del 4 settembre 2007)
+
+di applicazione della legge sull’Azienda elettrica ticinese
+
+(del 7 dicembre 2016)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati la legge istituente l’Azienda elettrica ticinese del 25 giugno 1958 (LAET) ed in
-particolare l’art. 5a giusta la modifica del 30 gennaio 2007,
+
+richiamata la legge sull’Azienda elettrica ticinese (LAET) del 10 maggio 2016,
+
 decreta:
-Istituzione della Commissione del
-controllo del mandato pubblico
-1
-Art. 1
-Nell’ambito dell’esercizio dell’alta vigilanza sull’Azienda elettrica ticinese (detta in
-seguito «AET») da parte del Gran Consiglio è istituita una commissione di controllo denominata
-«Commissione del controllo del mandato pubblico dell’AET» (detta in seguito «Commissione»).
-Scopo del regolamento
-Art. 2
-Il presente regolamento disciplina l’organizzazione, le competenze e il funzionamento
-della Commissione.
-Organizzazione interna
-1La Commissione designa, all’inizio del suo mandato, un presidente, un vicepresidente
-Art. 3
-e un segretario.
-2Il presidente, il vicepresidente ed il segretario formano l’Ufficio presidenziale.
-Deliberazioni
-1Le deliberazioni della Commissione sono prese a maggioranza semplice dei presenti.
-Art. 4
-L’astensione dal voto non è ammessa. In caso di parità decide il voto del presidente o, in sua
-assenza, quello del vicepresidente.
-2La Commissione allestisce un verbale delle sedute e un protocollo delle decisioni, che vengono
-conservati in luogo sicuro e inaccessibile a terzi non autorizzati. Copia del verbale viene
-trasmesso unicamente ai membri della Commissione.
-Rieleggibilità decadenza e in compatibililtà
-2
-1I membri sono rieleggibili.
-Art. 4a
-2La nomina decade se il deputato non fa più parte della Commissione speciale dell’energia.
-3La carica di membro della Commissione è incompatibile con quella di membro del Consiglio di
-amministrazione dell’AET, di altre aziende pubbliche e private operanti nel campo della
-produzione, distribuzione e commercio di energia.
-4I membri e il segretario della Commissione sono tenuti a serbare il segreto sulle discussioni e
-sulle deliberazioni.
-Competenze in generale
-3
-Art. 5
-La Commissione svolge i compiti previsti dalla legge, secondo la procedura fissata nel
-presente regolamento.
-Art. 6
 
-4
+###### Art. 1 Commissione del controllo del mandato pubblico (art. 6 cpv. 2 LAET)
 
-…
+Nell’ambito dell’esercizio dell’alta vigilanza sull’Azienda elettrica ticinese (in seguito: AET) da parte del Gran Consiglio è istituita una commissione di controllo denominata «Commissione del controllo del mandato pubblico dell’AET» (in seguito: Commissione).
 
-Rapporti con la Commissione speciale dell’energia
-1Per singoli oggetti, la Commissione può coinvolgere l’intera Commissione speciale
-Art. 7
-dell’energia, avuto riguardo ad eventuali conflitti di interessi.
-2In tal caso, anche i membri della Commissione speciale dell’energia sono sottoposti alle
-5
-condizioni e agli obblighi previsti dall’art. 6 cpv. 3 LAET.
-1
+###### Art. 2
 
-Art. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-Art. introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-3
-Art. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-4
-Art. abrogato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-2
+<sup>1</sup> La Commissione designa, all’inizio del suo mandato, un presidente, un vicepresidente e un segretario.
 
-Art. 8
+<sup>2</sup> Il presidente, il vicepresidente ed il segretario formano l’Ufficio presidenziale.
 
-6
+###### Art. 3
 
-…
+<sup>1</sup> Le deliberazioni della Commissione sono prese a maggioranza semplice dei presenti. L’astensione dal voto non è ammessa. In caso di parità decide il voto del presidente o, in sua assenza, quello del vicepresidente.
 
-Principio della riservatezza
-Art. 9
-I documenti e le informazioni acquisiti dalla Commissione sottostanno al principio della
-riservatezza ed hanno carattere strettamente confidenziale. Essi non possono essere trasmessi o
-divulgati a terzi.
-7
+<sup>2</sup> La Commissione allestisce un verbale delle sedute e un protocollo delle decisioni, che vengono conservati in luogo sicuro e inaccessibile a terzi non autorizzati. Copia del verbale viene trasmesso unicamente ai membri della Commissione.
 
-Art. 10
+###### Art. 4
 
-…
+<sup>1</sup> I membri sono rieleggibili.
 
-Art. 11
+<sup>2</sup> La nomina decade se il deputato non fa più parte della Commissione speciale dell’energia.[^1]
 
-…
+<sup>3</sup> La carica di membro della Commissione è incompatibile con quella di membro del Consiglio di amministrazione dell’AET, di altre aziende pubbliche e private operanti nel campo della produzione, distribuzione e commercio di energia.
 
-8
+<sup>4</sup> I membri e il segretario della Commissione sono tenuti a serbare il segreto sulle discussioni e sulle deliberazioni.
 
-Informazione
-Art. 12
-La Commissione speciale dell’energia, sentito il Consiglio di Stato, decide circa
-l’informazione da trasmettere al Gran Consiglio.
-Art. 13
+###### Art. 5
 
-9
+La Commissione svolge i compiti previsti dalla legge, secondo la procedura fissata nel presente regolamento.
 
-…
+###### Art. 6
 
-Indennità
-Art. 14
-Le indennità dei membri della Commissione sono stabilite secondo le norme vigenti per
-le Commissioni del Gran Consiglio.
-Entrata in vigore
-Art. 15
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore il 1° ottobre 2007.
+<sup>1</sup> Per singoli oggetti, la Commissione può coinvolgere l’intera Commissione speciale dell’energia[^2], avuto riguardo ad eventuali conflitti di interessi.
 
-Pubblicato nel BU 2007, 622.
+<sup>2</sup> In tal caso, anche i membri della Commissione speciale dell’energia[^3] sono sottoposti alle condizioni e agli obblighi previsti dall’art. 6 cpv. 3 LAET.
 
-5
+###### Art. 7
 
-Cpv. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-Art. abrogato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-7
-Art. abrogato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-8
-Art. abrogato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-9
-Art. abrogato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 386.
-6
+I documenti e le informazioni acquisiti dalla Commissione sottostanno al principio della riservatezza ed hanno carattere strettamente confidenziale. Essi non possono essere trasmessi o divulgati a terzi.
+
+###### Art. 8
+
+La Commissione speciale dell’energia[^4], sentito il Consiglio di Stato, decide circa l’informazione da trasmettere al Gran Consiglio.
+
+###### Art. 9
+
+Le indennità dei membri della Commissione sono stabilite secondo le norme vigenti per le Commissioni del Gran Consiglio.
+
+###### Art. 10 Copertura per la responsabilità civile professionale (art. 17 cpv. 3 LAET)
+
+Per la responsabilità civile professionale dei membri del Consiglio di amministrazione, AET provvede a un’adeguata copertura assicurativa (minimo 10 milioni di franchi).
+
+###### Art. 11 Esonero dalle imposte; compenso e riparto (art. 19 LAET)
+
+Dall’indennità a titolo di compenso per la perdita delle imposte comunali su impianti assunti o costruiti dall’azienda, fissata a franchi 13,60 per anno e per kW lordo dalla LAET, è dedotta in primo luogo la somma necessaria a corrispondere un’indennità di franchi 5.- per testa di popolazione residente nei Comuni del bacino imbrifero, ritenuto un minimo di fr. 8750.–.
+
+###### Art. 12
+
+La somma da ripartire ai sensi dell’art. 11 non può essere superiore alla metà dell’indennità a titolo di compenso disponibile. Qualora la superi, sono decurtati in primo luogo e proporzionalmente gli importi eccedenti il minimo assicurato ad ogni Comune e, per la rimanenza, i minimi medesimi.
+
+###### Art. 13
+
+Nel caso di impianti sovrastanti l’uno all’altro e appartenenti a diverse aziende, l’indennità corrisposta per testa di popolazione residente è decurtata degli importi provenienti da terzi in modo da non superare complessivamente i franchi 5.- per abitante ed il massimo di fr. 8750.–. L’indennità non distribuita a questo titolo, viene aggiunta alla porzione residua per l’ulteriore riparto.
+
+###### Art. 14
+
+L’indennità a titolo di compenso residua è assegnata per il 50%, in ragione delle stime ufficiali. L’ulteriore 50% è attribuita:
+
+- per il 60% ai Comuni confinanti, dalla presa alla resa, con i corsi d’acqua utilizzati, in proporzione alla cifra indicativa costituita dalla somma dei singoli salti teorici dei corsi d’acqua nelle giurisdizioni comunali, moltiplicati per i rispettivi deflussi naturali misurati alla captazione;
+- per il 40% ai medesimi Comuni, in proporzione alla cifra indicativa costituita dalla somma delle singole lunghezze di sponda dei corsi d’acqua entro le giurisdizioni comunali, moltiplicate per i rispettivi deflussi naturali misurati alla captazione.
+
+###### Art. 15 Disposizioni abrogative
+
+Il regolamento della commissione del controllo del mandato pubblico dell’AET del 4 settembre 2007 e il regolamento sui criteri di nomina dei membri del Consiglio di amministrazione dell’Azienda elettrica ticinese del 29 aprile 2014 sono abrogati.
+
+###### Art. 16 Entrata in vigore
+
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.[^5]
+
+Pubblicato nel BU **2016**, 508.
+
+[^1]: Adesso Commissione ambiente, territorio ed energia.
+[^2]: Adesso Commissione ambiente, territorio ed energia.
+[^3]: Adesso Commissione ambiente, territorio ed energia.
+[^4]: Adesso Commissione ambiente, territorio ed energia.
+[^5]: Entrata in vigore: 9 dicembre 2016 - BU 2016, 508.
