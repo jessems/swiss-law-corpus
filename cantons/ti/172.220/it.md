@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2016-10-04"
-source: "https://www.lexfind.ch/tolv/123396/it"
+version: "2016-12-09"
+source: "https://www.lexfind.ch/tolv/123401/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -100,12 +100,11 @@ Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 6
 
 Revoca delega
-con risoluzione n. 85 del 20 gennaio 2016 il Consiglio di Stato ha sospeso ogni delega ai Dipartimenti e alle unità amministrative subordinate relativa al
-conferimento di mandati di gestione corrente superiori a fr. 5’000.– per l’anno 2016.
+La Cancelleria dello Stato comunica che con risoluzione n. 5394 del 7 dicembre 2016 il Consiglio di Stato ha sospeso ogni delega ai Dipartimenti e
+alle unità amministrative subordinate relativa al conferimento di mandati di gestione corrente superiori a fr. 5000.– fino al 31 dicembre 2019.
 Sono considerati mandati esterni di gestione corrente gli incarichi a persone per prestazioni di lavoro e professionali riferite a studi, ricerche, calcoli,
 perizie, progettazioni, pareri e consulenze. Sono invece escluse le commesse (acquisti e forniture).
-
-BU 2016, 19.
+BU 2016, 510.
 
 Allegato
 al Regolamento sulle deleghe di competenze decisionali,
@@ -6440,5 +6439,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
-2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409.
-L’allegato è aggiornato al 4 ottobre 2016.
+2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510.
+L’allegato è aggiornato al 9 dicembre 2016.
