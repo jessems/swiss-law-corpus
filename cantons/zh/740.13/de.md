@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.13"
 title: "Verbundtarif des Zürcher Verkehrsverbunds (Auszug)"
 lang: "de"
-version: "2014-12-14"
-source: "https://www.lexfind.ch/tolv/120196/de"
+version: "2016-12-11"
+source: "https://www.lexfind.ch/tolv/120199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21755"
 format: "pdf"
 ---
@@ -36,7 +36,9 @@ Abzug vom Bruttoerstattungsbetrag
 Abzug bei Erstattung von Fahrausweisen, die
 anstelle eines vergessenen oder verlorenen
 persönlichen Monats-, Jahres-, General- oder
-Halbtax-Abonnements gelöst wurden; Rückgabegebühr ZVV-Plastikabonnement vor Geltungsbeginn
+Halbtax-Abonnements gelöst wurden;
+Rückgabegebühr ZVV-Plastikabonnement
+vor Geltungsbeginn
 
 Fr.
 
@@ -70,7 +72,7 @@ Ziff. 4.821 vorweisen kann.
 Reisende ohne gültigen Fahrausweis bezahlen
 den vollen Zuschlag.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 1
 
@@ -124,6 +126,8 @@ Verbundtarif des Zürcher Verkehrsverbunds
 
 4.8223
 
+740.13
+
 Als Fahrgast «mit teilgültigem Fahrausweis» gilt,
 wer einen auf dem gesamten Reiseweg an sich
 gültigen, aber in einem der folgenden konkreten
@@ -136,7 +140,7 @@ ohne Berechtigung)
 – Fehlender Streckenwechsel bzw. abweichende
 Strecke
 – Falsche Verkehrsmittelwahl auf Teilstrecke
-(z.B. Bern–Zürich Enge via Zürich HB,
+(z. B. Bern–Zürich Enge via Zürich HB,
 Teilstrecke in Zürich wird mit dem Tram
 zurückgelegt)
 Reisende mit teilgültigem Fahrausweis bezahlen
@@ -152,28 +156,32 @@ Zur Deckung des Fahrpreises wird eine
 Pauschale erhoben. Diese beträgt:
 – je Fahrgast mit teilgültigem Fahrausweis
 bzw. mit reduziertem Zuschlag
+Fr. 5.–
 – je Fahrgast ohne gültigen Fahrausweis
 bzw. mit vollem Zuschlag
+Fr. 10.–
 Die im ZVV ausgegebene Fahrpreispauschale
 gilt während 1 Stunde in allen ZVV-Zonen
 als gültiger Fahrausweis. Es sind keine Ermässigungen oder Vergünstigungen anrechenbar.
 
-1. 1. 15 - 87
-
-740.13
-
-Fr.
-
-5.–
-
-Fr. 10.–
+1. 1. 17 - 95
 
 3
 
 740.13
 4.823
 
-4.8245
+4.824
+
+Bearbeitungsgebühr, wird erhoben
+– Nachträgliches Vorweisen eines zur Zeit
+der Kontrolle gültigen, persönlichen Monats-,
+Jahres-, General- oder Halbtax-Abonnements
+innert 10 Tagen
+– bei nachträglicher nahtloser Erneuerung eines
+abgelaufenen persönlichen Jahres-Abonnements Fr.
+9
+
 4.8255
 4.83
 4.830
@@ -185,21 +193,28 @@ Fr. 10.–
 4.8368
 4.837
 
+4
+
 Verbundtarif des Zürcher Verkehrsverbunds
 
-Bearbeitungsgebühr, wird erhoben
-– Nachträgliches Vorweisen eines zur Zeit
-der Kontrolle gültigen, persönlichen Monats-,
-Jahres-, General- oder Halbtax-Abonnements
-innert 10 Tagen
-– bei nachträglicher nahtloser Erneuerung eines
-abgelaufenen persönlichen Jahres-Abonnements Fr. 5.–
-Gebühr «E-Ticket vor Abfahrt gelöst,
-aber bei Kontrolle nicht vorweisbar»
-Fr. 30.–
+Bearbeitungsgebühr bei nicht vorweisbaren/
+kontrollierbaren persönlichen Fahrausweisen
+Kann oder will ein Kunde bei der Kontrolle
+seinen Fahrausweis nicht vorweisen, so ist auf
+dem Kontrollbeleg ein entsprechender Vermerk
+anzubringen. Die Inkassocenter prüfen die
+Angaben des Kunden. War er im Besitz eines
+gültigen Fahrausweises, so schickt das Inkassocenter dem Kunden lediglich eine Rechnung für
+Fr. 30.– für nachträgliche Abklärungen. Treffen
+die Angaben des Kunden nicht zu, so ist er als
+«Reisender ohne gültigen oder mit teilgültigem
+Fahrausweis» gemäss T600.5 zu behandeln.
+Dies gilt auch, wenn der Kunde den SwissPass
+zur Kontrolle nicht an das Kontrollpersonal
+aushändigen will oder der SwissPass nicht
+kontrollierbar ist.
 Gebühr «Persönliches Abo nachträglich
 nicht / nicht rechtzeitig vorgewiesen»
-Fr. 30.–
 Zusatzgebühren zu Ziff. 4.82
 Missbrauch sowie Angabe falscher Personalien
 und Adressen, Flucht
@@ -213,6 +228,12 @@ auf Antrag des Fahrgastes
 Zeittarif: je angebrochene ¼ Stunde und
 beschäftigte Person
 
+5.–
+
+Fr. 30.–
+
+Fr. 30.–
+
 Fr. 100.–
 Fr. 200.–
 Fr. 40.–
@@ -220,6 +241,10 @@ Fr. 50.–
 Fr. 50.–
 Fr. 50.–
 Fr. 25.–
+
+Verbundtarif des Zürcher Verkehrsverbunds
+
+740.13
 
 Hinweise:
 1 Zur Umsetzung der Gebührenstaffelung gemäss Ziff. 4.820/4.821
@@ -232,13 +257,6 @@ vorbehalten.
 4 Missbräuchlich verwendete Fahrausweise werden eingezogen.
 5 Bei Vorfällen gemäss Ziff. 4.831 wird eine strafrechtliche Verfolgung
 eingeleitet. Gefälschte Fahrausweise werden eingezogen.
-
-4
-
-Verbundtarif des Zürcher Verkehrsverbunds
-
-740.13
-
 Der vollständige Verbundtarif des Zürcher Verkehrsverbunds kann
 eingesehen und bezogen werden beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370, 8090 Zürich, oder unter www.zvv.ch.
 
@@ -257,8 +275,9 @@ Kraft seit 15. Dezember 2013.
 7 Anpassung an den nationalen Tarif. In Kraft seit 1. März 2014.
 8 Fassung gemäss B vom 20. Juni 2014 (OS 69, 389; ABl 2014-07-18). In Kraft
 seit 14. Dezember 2014.
+9 Anpassung an den nationalen Tarif. In Kraft seit 11. Dezember 2016.
 2
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 5
