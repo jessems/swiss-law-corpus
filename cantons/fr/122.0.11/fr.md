@@ -3,157 +3,79 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2013-11-12"
-source: "https://www.lexfind.ch/tolv/31814/fr"
+version: "2016-12-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/4992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.0.11
-Arrêté
-du 4 novembre 2013
 
-attribuant les Directions administratives du Conseil d’Etat
-et formant ses délégations
-Le Conseil d’Etat du canton de Fribourg
-Vu la Constitution du canton de Fribourg du 16 mai 2004 ;
-Vu la loi du 16 octobre 2001 sur l’organisation du Conseil d’Etat et de
-l’administration (LOCEA) ;
-Vu l’arrêté du 15 octobre 2013 indiquant le résultat du second tour de
-scrutin de l’élection complémentaire au Conseil d’Etat du 13 octobre 2013,
-soit l’élection de M. Jean-Pierre Siggen en remplacement de Mme Isabelle
-Chassot, démissionnaire ;
+Arrêté attribuant les Directions administratives du Conseil d'Etat et formant ses délégations
 
-Arrête :
-Art. 1
-L’attribution des Directions administratives du Conseil d’Etat et des
-suppléances est la suivante :
-1. Direction de l’instruction
-publique, de la culture et du
-sport (DICS)
+du 12.12.2016 (version entrée en vigueur le 12.12.2016)
 
-Jean-Pierre Siggen
-Suppléance : Erwin Jutzet
+Le Conseil d'Etat du canton de Fribourg
 
-2. Direction de la sécurité et de la
-justice (DSJ)
+Vu la Constitution du canton de Fribourg du 16 mai 2004;
 
-Erwin Jutzet
-Suppléance : Maurice Ropraz
+Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration;
 
-3. Direction des institutions, de
-l’agriculture et des forêts
-(DIAF)
+Arrête:
 
-Marie Garnier
-Suppléance : Beat Vonlanthen
+###### Art. 1
 
-4. Direction de l’économie et de
-l’emploi (DEE)
+<sup>1</sup> L'attribution des Directions administratives du Conseil d'Etat et des suppléances est la suivante:
 
-Beat Vonlanthen
-Suppléance : Anne-Claude Demierre
+- a) Direction de l'instruction publique, de la culture et du sport (DICS): Jean-Pierre Siggen; suppléance: Jean-François Steiert.
+- b) Direction de la sécurité et de la justice (DSJ): Maurice Ropraz; suppléance: Marie Garnier.
+- c) Direction des institutions, de l'agriculture et des forêts (DIAF): Marie Garnier; suppléance: Olivier Curty.
+- d) Direction de l'économie et de l'emploi (DEE): Olivier Curty; suppléance: Anne-Claude Demierre.
+- e) Direction de la santé et des affaires sociales (DSAS): Anne-Claude Demierre; suppléance: Georges Godel.
+- f) Direction des finances (DFIN): Georges Godel; suppléance: Jean-Pierre Siggen.
+- g) Direction de l'aménagement, de l'environnement et des constructions (DAEC): Jean-François Steiert; suppléance: Maurice Ropraz.
+- h) Chancelière d'Etat: Danielle Gagnaux-Morel.
+- i) Vice-chancelier ou vice-chancelière d'Etat: Vacant.
 
-1
+###### Art. 2
 
-Attribution des Directions administratives du Conseil d'Etat – A
+<sup>1</sup> Cinq délégations permanentes sont formées, dont la liste et la composition sont les suivantes:
 
-122.0.11
+- a) Délégation des affaires économiques et financières: Olivier Curty (DEE), Georges Godel (DFIN), Jean-François Steiert (DAEC).
+- b) Délégation des travaux publics et de l'environnement: Jean-François Steiert (DAEC), Olivier Curty (DEE), Marie Garnier (DIAF).
+- c) Délégation des affaires du personnel: Georges Godel (DFIN), Anne-Claude Demierre (DSAS), Jean-Pierre Siggen (DICS).
+- d) Délégation de la santé et des affaires sociales: Anne-Claude Demierre (DSAS), Maurice Ropraz (DSJ), Olivier Curty (DEE).
+- e) Délégation pour les structures territoriales: Marie Garnier (DIAF), Georges Godel (DFIN), Maurice Ropraz (DSJ).
 
-5. Direction de la santé et des
-affaires sociales (DSAS)
+<sup>2</sup> Deux délégations temporaires sont en outre formées, dont la composition est la suivante:
 
-Anne-Claude Demierre
-Suppléance : Georges Godel
+- a) Délégation pour le désenchevêtrement des tâches Etat/communes: Marie Garnier (DIAF), Georges Godel (DFIN), Anne-Claude Demierre (DSAS).
+- b) Délégation pour les infrastructures sportives: Jean-Pierre Siggen (DICS), Georges Godel (DFIN), Jean-François Steiert (DAEC).
 
-6. Direction des finances (DFIN)
+<sup>3</sup> La première personne nommée dans chacune des délégations en assume la présidence.
 
-Georges Godel
-Suppléance : Jean-Pierre Siggen
+###### Art. 3
 
-7. Direction de l’aménagement,
-de l’environnement et des
-constructions (DAEC)
+<sup>1</sup> L'arrêté du 4 novembre 2013 attribuant les Directions administratives du Conseil d'Etat et formant ses délégations (RSF 122.0.11) est abrogé.
 
-Maurice Ropraz
-Suppléance : Marie Garnier
+###### Art. 4
 
-–
+<sup>1</sup> Le présent arrêté entre en vigueur immédiatement.
 
-Chancelière d’Etat
+<sup>2</sup> Il est publié dans le Recueil officiel fribourgeois et dans la Feuille officielle.
 
-Danielle Gagnaux-Morel
+<sup>3</sup> La répartition des Directions est communiquée au Conseil fédéral, au Tribunal fédéral et aux gouvernements cantonaux.
 
-–
+2016_160
 
-Vice-chancelier d’Etat
+# Tableau des modifications – Par date d'adoption
 
-Olivier Curty
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 12.12.2016 | Acte | acte de base | 12.12.2016 | 2016_160 |
 
-Art. 2
-Sont en outre formées cinq délégations, dont la liste et la composition sont
-les suivantes (la première personne nommée assume la présidence de la
-délégation) :
-–
+# Tableau des modifications – Par article
 
-Délégation des affaires
-économiques et financières
-
-Beat Vonlanthen
-Georges Godel
-Maurice Ropraz
-
-–
-
-Délégation des travaux publics et
-de l’environnement
-
-Maurice Ropraz
-Beat Vonlanthen
-Marie Garnier
-
-–
-
-Délégation des affaires du
-personnel
-
-Georges Godel
-Anne-Claude Demierre
-Jean-Pierre Siggen
-
-–
-
-Délégation de la santé et des
-affaires sociales
-
-Anne-Claude Demierre
-Erwin Jutzet
-Jean-Pierre Siggen
-
-–
-
-Délégation pour les structures
-territoriales
-
-Marie Garnier
-Georges Godel
-Erwin Jutzet
-
-2
-
-Attribution des Directions administratives du Conseil d'Etat – A
-
-122.0.11
-
-Art. 3
-L’arrêté du 23 décembre 2011 attribuant les Directions administratives du
-Conseil d’Etat et formant ses délégations (RSF 122.0.11) est abrogé.
-Art. 4
-1 Le présent arrêté entre en vigueur dès l’assermentation de M. Jean-Pierre
-Siggen par le Grand Conseil, prévue le 12 novembre 2013.
-2 Il est publié dans le Recueil officiel fribourgeois et dans la Feuille
-officielle.
-3 La répartition des Directions est communiquée au Conseil fédéral, au
-Tribunal fédéral et aux gouvernements cantonaux.
-
-3
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 12.12.2016 | 12.12.2016 | 2016_160 |

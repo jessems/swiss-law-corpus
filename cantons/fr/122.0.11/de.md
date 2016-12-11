@@ -3,151 +3,79 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "de"
-version: "2013-11-12"
-source: "https://www.lexfind.ch/tolv/31814/de"
+version: "2016-12-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/4992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.0.11
-Beschluss
-vom 4. November 2013
 
-über die Verteilung der Direktionen des Staatsrats und die
-Bildung seiner Delegationen
+Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen
+
+vom 12.12.2016 (Fassung in Kraft getreten am 12.12.2016)
+
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
-gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
-Staatsrates und der Verwaltung (SVOG);
-gestützt auf den Beschluss vom 15. Oktober 2013 über das Ergebnis des
-zweiten Wahlgangs der Ergänzungswahl in den Staatsrat vom 13. Oktober
-2013, d. h. die Wahl von Jean-Pierre Siggen als Nachfolger der
-zurücktretenden Isabelle Chassot;
+
+gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des Staatsrates und der Verwaltung;
 
 beschliesst:
-Art. 1
-Die Direktionen des Staatsrats und die Stellvertretungen werden wie folgt
-verteilt:
-1. Direktion für Erziehung,
-Kultur und Sport (EKSD)
 
-Jean-Pierre Siggen
-Stellvertretung: Erwin Jutzet
+###### Art. 1
 
-2. Sicherheits- und
-Justizdirektion (SJD)
+<sup>1</sup> Die Direktionen des Staatsrats und die Stellvertretungen werden wie folgt verteilt:
 
-Erwin Jutzet
-Stellvertretung: Maurice Ropraz
+- a) Direktion für Erziehung, Kultur und Sport (EKSD): Jean-Pierre Siggen; Stellvertretung: Jean-François Steiert.
+- b) Sicherheits- und Justizdirektion(SJD): Maurice Ropraz; Stellvertretung: Marie Garnier.
+- c) Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD): Marie Garnier; Stellvertretung: Olivier Curty.
+- d) Volkswirtschaftsdirektion (VWD): Olivier Curty; Stellvertretung: Anne-Claude Demierre.
+- e) Direktion für Gesundheit und Soziales (GSD): Anne-Claude Demierre; Stellvertretung: Georges Godel.
+- f) Finanzdirektion (FIND): Georges Godel; Stellvertretung: Jean-Pierre Siggen.
+- g) Raumplanungs-, Umwelt- und Baudirektion (RUBD): Jean-François Steiert; Stellvertretung: Maurice Ropraz.
+- h) Staatskanzlerin: Danielle Gagnaux-Morel.
+- i) Vizekanzler oder Vizekanzlerin: Vakant.
 
-3. Direktion der Institutionen
-und der Land- und
-Forstwirtschaft (ILFD)
+###### Art. 2
 
-Marie Garnier
-Stellvertretung: Beat Vonlanthen
+<sup>1</sup> Es werden fünf ständige Delegationen gebildet, die sich wie folgt zusammensetzen:
 
-4. Volkswirtschaftsdirektion
-(VWD)
+- a) Delegation für das Wirtschafts- und Finanzwesen: Olivier Curty (VWD), Georges Godel (FIND), Jean-François Steiert (RUBD).
+- b) Delegation für öffentliche Bauten und Umweltschutz: Jean-François Steiert (RUBD), Olivier Curty (VWD), Marie Garnier (ILFD).
+- c) Delegation für das Personalwesen: Georges Godel (FIND), Anne-Claude Demierre (GSD), Jean-Pierre Siggen (EKSD).
+- d) Delegation für das Gesundheits- und Sozialwesen: Anne-Claude Demierre (GSD), Maurice Ropraz (SJD), Olivier Curty (VWD).
+- e) Delegation für die territorialen Strukturen: Marie Garnier (ILFD), Georges Godel (FIND), Maurice Ropraz (SJD).
 
-Beat Vonlanthen
-Stellvertretung: Anne-Claude Demierre
+<sup>2</sup> Ausserdem werden zwei befristete Delegationen gebildet, die sich wie folgt zusammensetzen:
 
-1
+- a) Delegation für die Aufgabenentflechtung Staat/Gemeinden: Marie Garnier (ILFD), Georges Godel (FIND), Anne-Claude Demierre (GSD).
+- b) Delegation für Sportinfrastrukturen: Jean-Pierre Siggen (EKSD), Georges Godel (FIND), Jean-François Steiert (RUBD).
 
-122.0.11
+<sup>3</sup> Die Person, deren Namen zuerst genannt wird, übt das Präsidium der Delegation aus.
 
-Verteilung der Direktionen des Staatsrats – B
+###### Art. 3
 
-5. Direktion für Gesundheit
-und Soziales (GSD)
+<sup>1</sup> Der Beschluss vom 4. November 2013 über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen (SGF 122.0.11) wird aufgehoben.
 
-Anne-Claude Demierre
-Stellvertretung: Georges Godel
+###### Art. 4
 
-6. Finanzdirektion (FIND)
+<sup>1</sup> Dieser Beschluss tritt sofort in Kraft.
 
-Georges Godel
-Stellvertretung: Jean-Pierre Siggen
+<sup>2</sup> Er wird in der Amtlichen Sammlung des Kantons Freiburg und im Amtsblatt veröffentlicht.
 
-7. Raumplanungs-, Umweltund Baudirektion (RUBD)
+<sup>3</sup> Die Verteilung der Direktionen wird dem Bundesrat, dem Bundesgericht und den Kantonsregierungen mitgeteilt.
 
-Maurice Ropraz
-Stellvertretung: Marie Garnier
+2016_160
 
-–
+# Änderungstabelle – Nach Beschlussdatum
 
-Staatskanzlerin
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 12.12.2016 | Erlass | Grunderlass | 12.12.2016 | 2016_160 |
 
-Danielle Gagnaux-Morel
+# Änderungstabelle – Nach Artikel
 
-–
-
-Vizekanzler
-
-Olivier Curty
-
-Art. 2
-Ausserdem werden fünf Delegationen gebildet, die sich wie folgt
-zusammensetzen (die Person, deren Name zuerst genannt wird, übt das
-Präsidium der Delegation aus):
-–
-
-Delegation für das Wirtschafts- und Beat Vonlanthen
-Georges Godel
-Finanzwesen
-Maurice Ropraz
-
-–
-
-Delegation für öffentliche Bauten
-und Umweltschutz
-
-Maurice Ropraz
-Beat Vonlanthen
-Marie Garnier
-
-–
-
-Delegation für das Personalwesen
-
-Georges Godel
-Anne-Claude Demierre
-Jean-Pierre Siggen
-
-–
-
-Delegation für das Gesundheitsund Sozialwesen
-
-Anne-Claude Demierre
-Erwin Jutzet
-Jean-Pierre Siggen
-
-–
-
-Delegation für die territorialen
-Strukturen
-
-Marie Garnier
-Georges Godel
-Erwin Jutzet
-
-2
-
-Verteilung der Direktionen des Staatsrats – B
-
-122.0.11
-
-Art. 3
-Der Beschluss vom 23. Dezember 2011 über die Verteilung der Direktionen
-des Staatsrats und die Bildung seiner Delegationen (SGF 122.0.11) wird
-aufgehoben.
-Art. 4
-1 Dieser Beschluss tritt ab der Vereidigung von Jean-Pierre Siggen durch den
-Grossen Rat, die am 12. November 2013 vorgesehen ist, in Kraft.
-2 Er wird in der Amtlichen Sammlung des Kantons Freiburg und im Amtsblatt
-veröffentlicht.
-3 Die Verteilung der Direktionen wird dem Bundesrat, dem Bundesgericht und
-den Kantonsregierungen mitgeteilt.
-
-3
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 12.12.2016 | 12.12.2016 | 2016_160 |
