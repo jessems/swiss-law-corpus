@@ -3,46 +3,41 @@ jurisdiction: "NE"
 number: "410.423.101"
 title: "Arrêté fixant la cotisation à la Caisse cantonale de remplacement du personnel des établissements d’enseignement public"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/55213/fr"
+version: "2016-12-14"
+source: "https://www.lexfind.ch/tolv/55214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10395"
 format: "pdf"
 ---
 
 410.423.101
-11
-novembre
-2015
+14
+décembre
+2016
 
 Arrêté
 fixant la cotisation à la Caisse cantonale de remplacement
 du personnel des établissements d’enseignement public
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
+Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la Caisse cantonale de remplacement du personnel des
-établissements d’enseignement public (LCCRP), du 2 octobre 19681), modifiée
-le 11 février 1997;
-vu le règlement d’exécution de ladite loi, du 8 mai 19872), modifié le 8 mai
-1991;
-sur le préavis favorable du comité de la caisse de remplacement;
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation et de la famille.
-arrête:
+établissements d’enseignement public (LCCRP), du 2 octobre 19681) ;
+vu le règlement d’exécution de ladite loi, du 8 mai 19872) ;
+sur le préavis favorable du comité de la caisse de remplacement ;
+sur la proposition de la conseillère d'État, cheffe du Département de
+l'éducation et de la famille,
+arrête :
 
-Article premier 1La cotisation à la Caisse cantonale de remplacement du
+Article premier La cotisation à la Caisse cantonale de remplacement du
 personnel des établissements d’enseignement public est fixée globalement à
-2,01%, dès le 1er janvier 2016.
-2
-
-Cette cotisation est répartie de la manière suivante:
-
-- 0,67% à charge de l’employé(e);
-- 1,34% à charge de l’employeur.
+1,5 %, dès le 1er janvier 2017.
+Cette cotisation est répartie de la manière suivante :
+- 0,5 % à charge de l’employé(e) ;
+- 1,0 % à charge de l’employeur.
 Art. 2 La cotisation est calculée sur le traitement brut soumis à l’AVS, y
 compris sur le 13ème salaire.
 Art. 3 1Le Département de l'éducation et de la famille est chargé de
-l’application du présent arrêté qui entre en vigueur le 1er janvier 2016 et abroge
-dès cette date l’arrêté du 4 juin 20143).
+l’application du présent arrêté qui entre en vigueur le 1er janvier 2017 et abroge
+dès cette date l’arrêté du 11 novembre 20153).
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -50,12 +45,12 @@ neuchâteloise.
 
 o
 
-FO 2015 N 45
+FO 2016 N 50
 1)
 RSN 410.423.1
 2)
 RSN 410.423.10
 3)
-FO 2014 N° 23
+FO 2015 N° 45
 
 1
