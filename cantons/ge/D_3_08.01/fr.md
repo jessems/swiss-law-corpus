@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179656/fr"
+version: "2016-12-14"
+source: "https://www.lexfind.ch/tolv/179658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -662,14 +662,14 @@ le marché immobilier entre le 1er janvier de l’année précédant l’année 
 notamment lorsque le nombre de transactions constatées durant la période est très faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du logement et de la planification foncière. (6)
-Année fiscale 2015
+Année fiscale 2016
 
-3 Pour l'année fiscale 2015, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 5,41% pour les immeubles de logements;
-b) 6,50% pour les immeubles HBM, HLM, HCM et HM;
-c) 3,26% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
-d) 4,02% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
-e) 5,29% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (8)
+3 Pour l'année fiscale 2016, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 5,26% pour les immeubles de logements;
+b) 6,25% pour les immeubles HBM, HLM, HCM et HM;
+c) 3,24% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
+d) 4,70% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
+e) 4,93% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (11)
 Commission d'experts
 
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le Conseil d'Etat. Elle comprend :
@@ -734,6 +734,10 @@ Entrée en vigueur
 
 01.01.2016
 
+07.12.2016
+
+14.12.2016
+
 Modifications :
 1. n.t. : 20/2
 2. n. : 25/1 (sous-note), 25/3; n.t. : 25 (note)
@@ -749,3 +753,4 @@ a. : 1
 10. n. : 26/f;
 n.t. : chap. I, 2 (note), 2/1 phr. 1, 3, 4, 5, 6;
 a. : 2°cons.
+11. n.t. : 25/3
