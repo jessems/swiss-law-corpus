@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.14"
 title: "Verordnung über die Bewertung und Abschreibung des Verwaltungsvermögens"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/16515/de"
+version: "2016-12-15"
+source: "https://www.lexfind.ch/tolv/16516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3828"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Bewertung und Abschreibung des
 Verwaltungsvermögens
-Vom 7. September 2010 (Stand 1. Januar 2016)
+Vom 7. September 2010 (Stand 15. Dezember 2016)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft 1),
 § 15 des Finanzhaushaltsgesetzes 2) und § 9 Absatz 1 Buchstaben d und e des
@@ -349,7 +349,28 @@ Inhalt geändert
 
 GS 2015.090
 
+06.12.2016
+
+15.12.2016
+
+Anhang 1
+
+Name und Inhalt ge-
+
+GS 2016.067
+
+ändert
+06.12.2016
+
+15.12.2016
+
+Anhang 2
+
 * Änderungstabellen am Schluss des Erlasses
+
+eingefügt
+
+GS 2016.067
 
 GS 37.0203
 
@@ -498,24 +519,36 @@ Inhalt geändert
 
 GS 2015.090
 
+Anhang 1
+
+06.12.2016
+
+15.12.2016
+
+Name und Inhalt geändert
+
+GS 2016.067
+
+Anhang 2
+
+06.12.2016
+
+15.12.2016
+
+eingefügt
+
+GS 2016.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0203
 
 1
 
-Anhang zu SGS 310.14, Stand 01.01.2016
+Anhang zu SGS 310.14, Stand 15.12.2016
 
 Anhang 11 : Anlagekategorien mit Abschreibungssätzen:
 Anlagekategorien
-
-1
-
-Fassung vom 15. Dezember 2015 (GS 2015.090), in Kraft ab 1. Januar 2016.
-
-Anhang zu SGS 310.14, Stand 01.01.2016
-
-Anhang 2: Inhalt des Anlagespiegels
 
 Nutzungsdauer Abschreibungsin Jahren
 satz in%
@@ -551,7 +584,9 @@ Investitionen in Mieterausbau
 Beteiligungen im Verwaltungsvermögen
 Darlehen im Verwaltungsvermögen
 
-2
+1
+
+Fassung vom 6. Dezember 2016 (GS 2016.067), in Kraft ab 15. Dezember 2016.
 
 –
 
@@ -625,15 +660,23 @@ Darlehen im Verwaltungsvermögen
 –
 –
 
+1
+
+Anhang zu SGS 310.14, Stand 15.12.2016
+
+Anhang 21 : Inhalt des Anlagespiegels
 Der Anlagespiegel enthält im Jahr n folgende Daten:
 – Dokumentation der angewendeten Bewertungs- und Abschreibungsrichtlinien
 (z.B. Abschreibungsmethode linear auf X Jahre)
-– Aufgelaufene Abschreibungen insgesamt
+– aufgelaufene Abschreibungen insgesamt
 – Zugänge (inkl. wertvermehrende Investitionen)
 – Abgänge (inkl. Teilveräusserungen)
 – Abschreibungssatz
 – planmässiger Abschreibungsbetrag Jahr n
 – ausserplanmässiger Abschreibungsbetrag Jahr n
 – Restwert am 31.12. des Jahres n
-– Rest-Lebensdauer
 – W ertberichtigungen
+
+1
+
+Fassung vom 6. Dezember 2016 (GS 2016.067), in Kraft ab 15. Dezember 2016.
