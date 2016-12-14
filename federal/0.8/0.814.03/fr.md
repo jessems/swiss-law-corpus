@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2014-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20141126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20141126-fr-pdf-a.pdf"
+version: "2016-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20161215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20161215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 26 novembre 2014)
+(Etat le 15 décembre 2016)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -153,15 +153,13 @@ b.
 limite la production et l’utilisation des substances chimiques inscrites à
 l’annexe B, conformément aux dispositions de ladite annexe.
 
+2 Chaque Partie prend des mesures pour s’assurer:
+
 3
 
 0.814.03
 
 Protection de l’équilibre écologique
-
-2 Chaque Partie prend des mesures pour s’assurer:
-
-4
 
 a.
 
@@ -204,15 +202,18 @@ Convention» comprend, s’agissant d’une substance chimique donnée, tout
 Etat ou organisation régionale d’intégration économique qui n’a pas accepté
 d’être tenu par les dispositions de la Convention pour cette substance chimique.
 
-0.814.03
-
-Convention-POP
-
 3 Chaque Partie qui applique un ou des régimes de réglementation et d’évaluation
 
 des nouveaux pesticides ou des nouvelles substances chimiques industrielles prend
 des mesures de réglementation visant à prévenir la production et l’utilisation de
 nouveaux pesticides ou de nouvelles substances chimiques industrielles qui, compte
+
+4
+
+0.814.03
+
+Convention-POP
+
 tenu des critères énoncés au par. 1 de l’Annexe D, présentent les caractéristiques de
 polluants organiques persistants.
 4 Chaque Partie qui applique un ou des régimes de réglementation et d’évaluation
@@ -263,13 +264,6 @@ une liste des dates d’expiration pour chaque dérogation spécifique enregistr
 
 tariat, faire enregistrer un ou plusieurs types de dérogations spécifiques prévues à
 l’annexe A ou à l’annexe B.
-
-5
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 4 A moins qu’une date antérieure ne soit indiquée dans le registre par une Partie, ou
 
 qu’une prorogation ne soit accordée conformément au par. 7, toutes les dérogations
@@ -277,6 +271,13 @@ spécifiques enregistrées expirent cinq ans après la date d’entrée en vigue
 5 A sa première réunion, la Conférence des Parties arrête un processus d’examen des
 
 inscriptions au registre.
+
+5
+
+0.814.03
+
+Protection de l’équilibre écologique
+
 6 Préalablement à l’examen d’une inscription au registre, la Partie concernée soumet
 
 au Secrétariat un rapport attestant que l’enregistrement de cette dérogation reste nécessaire. Le Secrétariat distribue ce rapport à toutes les Parties. L’examen de la dérogation s’effectue sur la base de toutes les informations disponibles. La Conférence
@@ -317,17 +318,17 @@ ii) une évaluation de l’efficacité des législations et politiques appliqué
 par la Partie pour gérer ces rejets,
 iii) des stratégies visant à assurer le respect des obligations au titre du présent paragraphe, compte tenu des évaluations prévues aux points i) et
 ii),
-
-Convention-POP
-
-0.814.03
-
 iv) des mesures visant à faire connaître les stratégies susmentionnées et à
 promouvoir l’éducation et la formation en la matière,
 v) un examen de ces stratégies tous les cinq ans, pour déterminer dans
 quelle mesure elles ont permis à la Partie de s’acquitter des obligations
 au titre du présent paragraphe; les résultats de ces examens figureront
 dans les rapports présentés en application de l’art. 15,
+
+Convention-POP
+
+0.814.03
+
 vi) un calendrier de mise en œuvre du plan d’action, y compris des stratégies et mesures qui y sont énoncées;
 b.
 
@@ -366,18 +367,22 @@ ii) pour les sources nouvelles, à l’intérieur de catégories de sources tell
 que celles énumérées à la partie III de l’annexe C pour lesquelles cette
 Partie ne l’a pas fait en vertu de l’al. d).
 Dans l’application des meilleures techniques disponibles et des meilleures
-pratiques environnementales, les Parties devraient tenir compte des directives générales sur les mesures de prévention et de réduction des rejets figu7
+pratiques environnementales, les Parties devraient tenir compte des directives générales sur les mesures de prévention et de réduction des rejets figurant à l’annexe C ainsi que des directives sur les meilleures techniques disponibles et les meilleures pratiques environnementales qui seront adoptées
+par décision de la Conférence des Parties;
+
+f.
+
+aux fins du présent paragraphe et de l’annexe C:
+
+7
 
 0.814.03
 
 Protection de l’équilibre écologique
 
-rant à l’annexe C ainsi que des directives sur les meilleures techniques disponibles et les meilleures pratiques environnementales qui seront adoptées
-par décision de la Conférence des Parties;
-f.
+i)
 
-aux fins du présent paragraphe et de l’annexe C:
-i) par «meilleures techniques disponibles», on entend le stade de développement le plus efficace et avancé des activités et de leurs modes
+par «meilleures techniques disponibles», on entend le stade de développement le plus efficace et avancé des activités et de leurs modes
 d’exploitation, démontrant l’aptitude pratique de techniques particulières à constituer, en principe, la base de limitations des rejets visant à
 prévenir et, lorsque cela s’avère impossible, à réduire de manière générale les rejets des substances chimiques énumérées à la partie I de
 l’annexe C et leur impact sur l’environnement dans son ensemble. A cet
@@ -400,15 +405,13 @@ a. de la présente Convention à l’égard de la Partie concernée, ou
 b. d’un amendement à l’annexe C pour la Partie concernée, lorsque la
 source est soumise aux dispositions de la présente Convention
 uniquement en vertu de cet amendement.
-
 g.
+
+Art. 6
 
 des valeurs limites de rejets ou des normes de fonctionnement peuvent être
 utilisées par une Partie pour s’acquitter de ses obligations en matière de
 meilleures techniques disponibles en vertu du présent paragraphe.
-
-Art. 6
-
 Mesures propres à réduire ou éliminer les rejets émanant de stocks
 et déchets
 
@@ -418,19 +421,21 @@ l’annexe A ou à l’annexe B, ou en contenant, et les déchets, y compris les
 articles réduits à l’état de déchets, constitués de substances chimiques inscrites à
 l’annexe A, B ou C, en contenant, ou contaminés par ces substances soient gérés de
 manière à protéger la santé humaine et l’environnement, chaque Partie:
+a.
 
 8
-
-Convention-POP
-
-0.814.03
-
-a.
 
 élabore des stratégies appropriées pour identifier:
 i) les stocks constitués de substances chimiques inscrites à l’annexe A ou
 à l’annexe B, ou en contenant, et
-ii) les produits et articles en circulation et les déchets constitués d’une
+
+Convention-POP
+
+ii)
+
+0.814.03
+
+les produits et articles en circulation et les déchets constitués d’une
 substance chimique inscrite à l’annexe A, B ou C, en contenant, ou contaminés par cette substance;
 
 b.
@@ -472,17 +477,16 @@ décontamination de ces sites est entreprise, elle doit être effectuée de mani
 2 La Conférence des Parties coopère étroitement avec les organes appropriés de la
 
 Convention de Bâle sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination pour, notamment:
+a.
+
+établir les niveaux de destruction et de transformation irréversible nécessaires pour garantir que les caractéristiques des polluants organiques persistants
+énumérées au par. 1 de l’annexe D ne sont pas présentes;
 
 9
 
 0.814.03
 
 Protection de l’équilibre écologique
-
-a.
-
-établir les niveaux de destruction et de transformation irréversible nécessaires pour garantir que les caractéristiques des polluants organiques persistants
-énumérées au par. 1 de l’annexe D ne sont pas présentes;
 
 b.
 
@@ -540,22 +544,21 @@ l’annexe D. Si le Secrétariat estime que la proposition comporte bien ces inf
 
 l’annexe D d’une manière souple et transparente, en tenant compte de façon intégrée
 et équilibrée de toutes les informations fournies.
-
-10
-
-Convention-POP
-
-0.814.03
-
 4 Si le Comité décide que:
 
 a.
+
+10
 
 la proposition répond aux critères de sélection, il communique, par l’intermédiaire du Secrétariat, la proposition et l’évaluation du Comité à toutes les
 Parties et aux observateurs et les invite à présenter les informations requises
 à l’Annexe E;
 
+Convention-POP
+
 b.
+
+0.814.03
 
 la proposition ne répond pas aux critères de sélection, il en informe, par
 l’intermédiaire du Secrétariat, toutes les Parties et les observateurs et communique la proposition et l’évaluation du Comité à toutes les Parties et la
@@ -594,12 +597,6 @@ b.
 qu’il ne doit pas être donné suite à la proposition, il communique, par l’intermédiaire du Secrétariat, le descriptif des risques à toutes les Parties et aux
 observateurs et rejette la proposition.
 
-11
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 8 Pour toute proposition rejetée conformément à l’al. b) du par. 7, une Partie peut
 
 demander à la Conférence des Parties d’examiner la possibilité de charger le Comité
@@ -607,6 +604,12 @@ de demander des informations supplémentaires à la Partie ayant présenté la p
 période écoulée, et sur la base de toutes informations reçues, le Comité réexamine la
 proposition conformément au par. 6 avec un rang de priorité à décider par la Conférence des Parties. Si, à la suite de cette procédure, le Comité rejette à nouveau la
 proposition, la Partie peut contester la décision du Comité, et la Conférence des Parties examine la question à sa session suivante. La Conférence des Parties peut décider, sur la base du descriptif des risques établi conformément à l’annexe E et compte
+11
+
+0.814.03
+
+Protection de l’équilibre écologique
+
 tenu de l’évaluation du Comité et de toute information supplémentaire fournie par
 une Partie ou un observateur, qu’il doit être donné suite à la proposition. Si la Conférence des Parties décide qu’il doit être donné suite à la proposition, le Comité établit
 l’évaluation de la gestion des risques.
@@ -647,18 +650,13 @@ des organisations intergouvernementales et non gouvernementales.
 
 rité des personnes ainsi que la salubrité et la protection de l’environnement ne sont
 pas considérées comme confidentielles. Les Parties qui échangent d’autres informations en application de la Convention respectent le caractère confidentiel des informations comme mutuellement convenu.
-
-12
-
-0.814.03
-
-Convention-POP
-
 Art. 10
 
 Information, sensibilisation et éducation du public
 
 1 Chaque Partie, dans la mesure de ses moyens, favorise et facilite:
+
+12
 
 a.
 
@@ -671,9 +669,14 @@ l’art. 9;
 
 c.
 
-l’élaboration et l’application de programmes d’éducation et de sensibilisation, en particulier à l’intention des femmes, des enfants et des moins instruits, sur les polluants organiques persistants, ainsi que sur leurs effets sur la
-santé et l’environnement et sur les solutions de remplacement;
+l’élaboration et l’application de programmes d’éducation et de sensibilisation, en particulier à l’intention des femmes, des enfants et des moins ins-
 
+0.814.03
+
+Convention-POP
+
+truits, sur les polluants organiques persistants, ainsi que sur leurs effets sur la
+santé et l’environnement et sur les solutions de remplacement;
 d.
 
 la participation du public à la prise en considération des polluants organiques
@@ -718,12 +721,6 @@ Recherche-développement et surveillance
 
 niveaux national et international, des activités appropriées de recherche-développement, de surveillance et de coopération concernant les polluants organiques persistants et, le cas échéant, les solutions de remplacement et les polluants organiques
 persistants potentiels, portant notamment sur les points suivants:
-13
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 a.
 
 sources et rejets dans l’environnement;
@@ -748,7 +745,12 @@ f.
 
 réduction ou élimination des rejets;
 
+13
+
+0.814.03
 g.
+
+Protection de l’équilibre écologique
 
 méthodologies harmonisées d’inventaire des sources de production et techniques analytiques de mesure des rejets.
 
@@ -798,12 +800,6 @@ que appropriée à la demande de Parties qui sont des pays en développement ou 
 
 priée aux Parties qui sont des pays en développement ou à économie en transition
 afin de les aider, compte tenu de leurs besoins particuliers, à développer et à renforcer leurs moyens de s’acquitter de leurs obligations au titre de la Convention.
-14
-
-0.814.03
-
-Convention-POP
-
 3 A cet égard, l’assistance technique devant être fournie par les pays développés
 
 Parties, et d’autres Parties dans la mesure de leurs moyens, comprend, selon qu’il
@@ -814,6 +810,12 @@ titre de la Convention. La Conférence des Parties donnera des directives suppl�
 
 technique et favoriser le transfert de technologie aux Parties qui sont des pays en
 développement ou à économie en transition, en vue de l’application de la présente
+14
+
+0.814.03
+
+Convention-POP
+
 Convention. Ces dispositions comprennent la création de centres régionaux et sousrégionaux pour le renforcement des capacités et le transfert de technologie afin
 d’aider les Parties qui sont des pays en développement ou à économie en transition à
 s’acquitter de leurs obligations au titre de la Convention. La Conférence des Parties
@@ -850,12 +852,6 @@ Convention par d’autres sources et voies bilatérales, régionales ou multilat
 vement de leurs engagements au titre de la Convention dépendra de la mesure dans
 laquelle les pays développés Parties s’acquitteront effectivement de leurs engagements au titre de la Convention en ce qui concerne les ressources financières,
 l’assistance technique et le transfert de technologie. Il sera pleinement tenu compte
-15
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 du fait qu’un développement économique et social durable et l’élimination de la
 pauvreté sont, pour les pays en développement Parties, la priorité absolue, compte
 dûment tenu de la nécessité de protéger la santé humaine et l’environnement.
@@ -865,6 +861,12 @@ particulière des pays les moins avancés et des petits Etats insulaires en dév
 6 Il est défini par les présentes un mécanisme pour la fourniture aux Parties qui sont
 
 des pays en développement ou à économie en transition de ressources financières
+15
+
+0.814.03
+
+Protection de l’équilibre écologique
+
 adéquates et régulières à titre de don ou à des conditions de faveur, afin de les aider
 dans l’application de la Convention. Aux fins de la présente Convention, ce mécanisme sera placé sous l’autorité, selon qu’il convient, et la direction de la Conférence
 des Parties, à laquelle il rendra compte. Sa gestion sera confiée à un ou plusieurs organismes, y compris parmi les organismes internationaux existants, selon ce que décidera la Conférence des Parties. Le mécanisme pourra aussi comprendre d’autres
@@ -906,18 +908,19 @@ entre elles.
 8 La Conférence des Parties examine, au plus tard à sa deuxième réunion et par la
 
 suite périodiquement, l’efficacité du mécanisme institué en vertu du présent article,
-sa capacité à faire face aux besoins en évolution des Parties qui sont des pays en dé16
-
-0.814.03
-
-Convention-POP
-
-veloppement ou à économie en transition, les critères et directives visés au par. 7, le
+sa capacité à faire face aux besoins en évolution des Parties qui sont des pays en développement ou à économie en transition, les critères et directives visés au par. 7, le
 niveau de financement ainsi que l’efficacité des organismes institutionnels chargés
 de gérer le mécanisme de financement. Sur la base de cet examen, elle prend des
 mesures appropriées, le cas échéant, pour améliorer l’efficacité du mécanisme, notamment en formulant des recommandations et directives sur les mesures à prendre
 pour garantir des ressources financières adéquates et régulières afin de répondre aux
 besoins des Parties.
+
+16
+
+0.814.03
+
+Convention-POP
+
 Art. 14
 
 Arrangements financiers provisoires
@@ -966,12 +969,6 @@ quement par la suite à des intervalles dont elle décidera, la Conférence des 
 décide de la mise en place d’arrangements lui permettant de disposer de données de
 surveillance comparables sur la présence des substances chimiques inscrites aux annexes A, B et C, ainsi que sur leur propagation dans l’environnement aux niveaux
 régional et mondial. Ces arrangements:
-17
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 a.
 
 devraient être mis en œuvre par les Parties sur une base régionale, s’il y a
@@ -982,7 +979,12 @@ b.
 
 peuvent être complétés si nécessaire, compte tenu des différences entre régions et de leurs capacités à réaliser des activités de surveillance;
 
+17
+
+0.814.03
 c.
+
+Protection de l’équilibre écologique
 
 prévoient l’établissement de rapports à la Conférence des Parties sur les résultats des activités de surveillance aux niveaux régional et mondial, à des
 intervalles à spécifier par la Conférence des Parties.
@@ -1041,18 +1043,19 @@ visée à l’al. a) du par. 2.
 4 Toute déclaration faite en application du par. 2 ou 3 reste en vigueur jusqu’à
 
 l’expiration du délai stipulé dans cette déclaration ou jusqu’à l’expiration d’un délai
-18
-
-0.814.03
-
-Convention-POP
-
 de trois mois à compter du dépôt de la notification écrite de sa révocation auprès du
 dépositaire.
 5 L’expiration d’une déclaration, la notification de la révocation d’une déclaration ou
 
 le dépôt d’une nouvelle déclaration n’affecte en rien la procédure engagée devant un
 tribunal arbitral ou la Cour internationale de Justice, à moins que les parties au différend n’en conviennent autrement.
+
+18
+
+0.814.03
+
+Convention-POP
+
 6 Si les parties à un différend n’ont pas accepté le même moyen de règlement ou
 
 l’une des procédures prévues au par. 2, et si elles ne sont pas parvenues à régler leur
@@ -1102,12 +1105,6 @@ d.
 examine et prend toute autre mesure nécessaire à la réalisation des objectifs
 de la Convention.
 
-19
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 6 La Conférence des Parties crée, à sa première réunion, un organe subsidiaire dé-
 
 nommé Comité d’étude des polluants organiques persistants, qui exerce les fonctions
@@ -1118,6 +1115,11 @@ les membres du Comité d’étude des polluants organiques persistants sont
 nommés par la Conférence des Parties. Le Comité est composé de spécialistes de l’évaluation ou de la gestion des substances chimiques désignés par
 les gouvernements. Les membres du Comité sont nommés sur la base d’une
 répartition géographique équitable;
+19
+
+0.814.03
+
+Protection de l’équilibre écologique
 
 b.
 
@@ -1148,8 +1150,6 @@ Secrétariat
 1 Il est institué par les présentes un Secrétariat.
 2 Les fonctions du Secrétariat sont les suivantes:
 
-20
-
 a.
 
 organiser les réunions de la Conférence des Parties et de ses organes subsidiaires, et leur fournir les services voulus;
@@ -1169,10 +1169,6 @@ d.
 
 établir et transmettre aux Parties des rapports périodiques fondés sur les informations reçues en vertu de l’art. 15 et d’autres informations disponibles;
 
-0.814.03
-
-Convention-POP
-
 e.
 
 conclure, sous la supervision de la Conférence des Parties, les arrangements
@@ -1189,6 +1185,13 @@ des Parties.
 
 teur exécutif du Programme des Nations Unies pour l’environnement, sauf si la
 Conférence des Parties décide, à une majorité des trois quarts des Parties présentes
+
+20
+
+0.814.03
+
+Convention-POP
+
 et votantes, de confier les fonctions de secrétariat à une ou plusieurs autres organisations internationales.
 Art. 21
 
@@ -1228,13 +1231,6 @@ questions à caractère scientifique, technique ou administratif.
 3 La proposition, l’adoption et l’entrée en vigueur d’annexes supplémentaires à la
 
 Convention sont régies par la procédure suivante:
-
-21
-
-0.814.03
-
-Protection de l’équilibre écologique
-
 a.
 
 les annexes supplémentaires sont proposées et adoptées selon la procédure
@@ -1248,7 +1244,12 @@ communication par le dépositaire de l’adoption de l’annexe supplémentaire.
 Ce dernier informe sans délai toutes les Parties de toute notification reçue.
 Une Partie peut à tout moment retirer une notification antérieure de nonacceptation d’une annexe supplémentaire, et cette annexe entre alors en vigueur à l’égard de cette Partie sous réserve des dispositions de l’al. c);
 
+21
+
+0.814.03
 c.
+
+Protection de l’équilibre écologique
 
 à l’expiration d’un délai d’un an à compter de la date de communication par
 le dépositaire de l’adoption d’une annexe supplémentaire, ladite annexe
@@ -1298,12 +1299,6 @@ droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre
 voix égal au nombre de leurs Etats membres qui sont Parties à la Convention. Elles
 n’exercent pas leur droit de vote si l’un quelconque de leurs Etats membres exerce le
 sien, et inversement.
-22
-
-0.814.03
-
-Convention-POP
-
 Art. 24
 
 Signature
@@ -1311,6 +1306,13 @@ Signature
 La présente Convention est ouverte à la signature de tous les Etats et organisations
 régionales d’intégration économique à Stockholm, le 23 mai 2001, et au Siège de
 l’Organisation des Nations Unies, à New York, du 24 mai 2001 au 22 mai 2002.
+
+22
+
+0.814.03
+
+Convention-POP
+
 Art. 25
 
 Ratification, acceptation, approbation ou adhésion
@@ -1353,17 +1355,18 @@ d’adhésion.
 
 gration économique n’est pas considéré comme venant s’ajouter aux instruments
 déjà déposés par les Etats membres de ladite organisation.
-23
-
-0.814.03
 Art. 27
-
-Protection de l’équilibre écologique
 
 Réserves
 
 Aucune réserve ne peut être faite à la présente Convention.
+
+23
+
+0.814.03
 Art. 28
+
+Protection de l’équilibre écologique
 
 Dénonciation
 
@@ -1472,8 +1475,8 @@ Activités agricoles
 5
 6
 
-Nouvelle teneur selon la D no SC-6/13 de la Conférence des Parties adoptée le
-10 mai 2013, en vigueur pour la Suisse depuis le 26 nov. 2014 (RO 2016 1033).
+Nouvelle teneur selon les D no SC-7/12, SC-7/13 et SC-7/14 de la Conférence des Parties
+adoptées le 15 mai 2015, en vigueur pour la Suisse depuis le 15 déc. 2016 (RO 2017 725).
 Il convient de souligner qu’en date du 17 mai 2009, aucune Partie n’était enregistrée
 pour les dérogations spécifiques énumérées à l’Annexe A concernant l’aldrine, le chlordane, la dieldrine, l’heptachlore, l’hexachlorobenzène et le mirex. Par conséquent, conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrement ne peut
 être accepté pour ces dérogations spécifiques, lesquelles sont indiquées en italique dans le
@@ -1582,6 +1585,15 @@ un site déterminé7
 
 Utilisation
 
+Hexachlorobutadiène
+No de CAS: 87-68-3
+
+Production
+Utilisation
+
+Néant
+Néant
+
 Lindane*
 No de CAS: 58-89-9
 
@@ -1612,8 +1624,26 @@ Utilisation
 Néant
 Néant
 
+Pentachlorophénol et ses
+sels et esters
+
+Production
+
+Telle qu’autorisée pour les Parties
+inscrites au Registre, conformément
+aux dispositions de la partie VIII de
+la présente Annexe
+Pentachlorophénol pour traiter les
+poteaux électriques et leurs traverses, conformément aux dispositions
+de la partie VIII de la présente
+Annexe
+
+Utilisation
+
 Polychlorobiphényles
 (PCB)*
+
+7
 
 Production
 Utilisation
@@ -1621,38 +1651,6 @@ Utilisation
 Néant
 Articles en circulation conformément aux dispositions de la partie II
 de la présente annexe
-
-Tétrabromodiphényléther* Production
-et PentabromodiphénylUtilisation
-éther*
-
-Néant
-Articles, conformément aux dispositions de la partie V de la présente
-Annexe
-
-Toxaphène*
-No de CAS: 8001-35-2
-
-Production
-Utilisation
-
-Néant
-Néant
-
-Notes:
-
-7
-
-i)
-
-Sauf disposition contraire de la Convention, les quantités d’une substance
-chimique présentes non intentionnellement dans des produits et articles sous
-forme de contaminant à l’état de trace ne sont pas considérées comme relevant de la présente annexe.
-
-ii)
-
-La présente note ne doit pas être considérée comme constituant une dérogation spécifique concernant la production et l’utilisation aux fins du par. 2 de
-l’art. 3. Les quantités d’une substance chimique présentes sous forme de
 
 Veuillez noter que, si la dérogation spécifique pour l’utilisation de l’hexachlorobenzène
 en tant qu’intermédiaire en circuit fermé sur un site déterminé n’est plus valable, cette
@@ -1664,10 +1662,64 @@ utilisation reste néanmoins possible en vertu de la note (iii).
 
 Protection de l’équilibre écologique
 
+Substance chimique
+
+Activité
+
+Dérogation spécifique
+
+Polychloronaphtalènes,
+notamment les
+dichloronaphtalènes,
+trichloronaphtalènes,
+tétrachloronaphtalènes,
+pentachloronaphtalènes,
+hexachloronaphtalènes,
+heptachloronaphtalènes,
+l’octachloronaphtalène
+
+Production
+
+Intermédiaire dans la production des
+polyfluoronaphtalènes, notamment
+l’octafluoronaphtalène
+
+Utilisation
+
+Production des polyfluoronaphtalènes, notamment
+l’octafluoronaphtalène
+
+Tétrabromodiphényléther* Production
+et PentabromodiphénylUtilisation
+éther*
+Toxaphène*
+No de CAS: 8001-35-2
+
+Production
+Utilisation
+
+Néant
+Articles, conformément aux dispositions de la partie V de la présente
+Annexe
+Néant
+Néant
+
+Notes:
+i)
+
+Sauf disposition contraire de la Convention, les quantités d’une substance
+chimique présentes non intentionnellement dans des produits et articles sous
+forme de contaminant à l’état de trace ne sont pas considérées comme relevant de la présente annexe.
+
+ii)
+
+La présente note ne doit pas être considérée comme constituant une dérogation spécifique concernant la production et l’utilisation aux fins du par. 2 de
+l’art. 3. Les quantités d’une substance chimique présentes sous forme de
 constituants d’articles manufacturés ou déjà en circulation avant ou à la date
 d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette substance ne sont pas considérées comme relevant de la présente annexe, pour
 autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article
 est toujours en circulation dans cette Partie. Le Secrétariat met ces notifications à la disposition du public.
+
 iii) La présente note, qui ne s’applique pas aux substances chimiques dont le
 nom est suivi d’un astérisque dans la colonne «Substance chimique» de la
 partie I de la présente annexe, ne doit pas être considérée comme constituant
@@ -1678,6 +1730,12 @@ autoriser la production et l’utilisation, comme intermédiaire en circuit ferm
 sur un site déterminé, de quantités d’une substance chimique inscrite à la
 présente annexe chimiquement transformées lors de la fabrication d’autres
 substances chimiques qui, compte tenu des critères énoncés au par. 1 de
+28
+
+0.814.03
+
+Convention-POP
+
 l’annexe D, ne présentent pas les caractéristiques d’un polluant organique
 persistant. Cette notification comprend des données sur la production totale
 et l’utilisation de cette substance chimique ou une estimation plausible de
@@ -1699,12 +1757,15 @@ dérogations dont toutes les Parties peuvent se prévaloir, de l’utilisation
 d’hexabromodiphényléther et d’heptabromodiphényléther conformément
 aux dispositions de la partie IV, et de l’utilisation de tétrabromodiphényléther et de pentabromodiphényléther conformément aux dispositions de la
 partie V de la présente annexe.
+v)
 
-28
+L’endosulfan technique (No de CAS: 115-29-7), ses isomères (No de CAS:
+959-98-8 et No de CAS: 33213-65-9) et le sulfate d’endosulfan (No de CAS:
+1031-07-8) ont été évalués et identifiés comme étant des polluants organiques persistants.
 
-0.814.03
-
-Convention-POP
+vi) Le pentachlorophénol (No de CAS: 87-86-5), le pentachlorophénate de sodium (No de CAS: 131-52-2 et 27735-64-4 (comme monohydrate)) et le laurate de pentachlorophényle No de CAS: 3772-94-9), considérés avec leur
+produit de transformation, le pentachloroanisole (No de CAS: 1825-21-4),
+ont été identifiés comme étant des polluants organiques persistants.
 
 Partie II
 
@@ -1717,12 +1778,23 @@ s’agissant de l’élimination de l’utilisation des polychlorobiphényles da
 équipements (par exemple transformateurs, condensateurs, ou autres réceptacles contenant des liquides) d’ici à 2025, sous réserve d’examen par la
 Conférence des Parties, prend des mesures conformément aux priorités
 ci-après:
-i) s’employer résolument à identifier, étiqueter et retirer de la circulation
+
+29
+
+0.814.03
+
+Protection de l’équilibre écologique
+
+i)
+
+s’employer résolument à identifier, étiqueter et retirer de la circulation
 les équipements contenant plus de 10 % et de 5 litres de polychlorobiphényles,
 ii) s’employer résolument à identifier, étiqueter et retirer de la circulation
 les équipements contenant plus de 0,05 % et de 5 litres de polychlorobiphényles,
 iii) s’efforcer d’identifier et de retirer de la circulation les équipements
 contenant plus de 0,005 % et de 0,05 litres de polychlorobiphényles;
+
+30
 
 b.
 
@@ -1748,7 +1820,8 @@ rationnelle des déchets;
 d.
 
 sauf pour des opérations de maintenance et d’entretien, n’autorise pas la
-récupération à des fins de réutilisation dans d’autres équipements des liquides dont la teneur en polychlorobiphényles dépasse 0,005 %;
+récupération à des fins de réutilisation dans d’autres équipements des
+liquides dont la teneur en polychlorobiphényles dépasse 0,005 %;
 
 e.
 
@@ -1756,12 +1829,6 @@ s’emploie résolument à parvenir à une gestion écologiquement rationnelle
 des déchets de liquides contenant des polychlorobiphényles et d’équipements contaminés par des polychlorobiphényles dont la teneur en polychlorobiphényles dépasse 0,005 %, conformément aux dispositions du par. 1 de
 l’art. 6, dès que possible et au plus tard en 2028, sous réserve d’examen par
 la Conférence des Parties;
-
-29
-
-0.814.03
-
-Protection de l’équilibre écologique
 
 f.
 
@@ -1773,6 +1840,10 @@ g.
 
 établit tous les cinq ans un rapport sur les progrès accomplis dans l’élimination des polychlorobiphényles et le soumet à la Conférence des Parties en
 application de l’art. 15;
+
+0.814.03
+
+Convention-POP
 
 h.
 
@@ -1803,29 +1874,23 @@ b.
 
 c.
 
-On entend par «Hexabromocyclododécane» l’hexabromocyclododécane (No
-de CAS: 25637-99-4), le 1,2,5,6,9,10-hexabromocyclododécane (No de
+On entend par «Hexabromocyclododécane» l’hexabromocyclododécane
+(No de CAS: 25637-99-4), le 1,2,5,6,9,10-hexabromocyclododécane (No de
 CAS: 3194-55-6) et ses principaux diastéréoisomères: l’alphahexabromocyclododécane (No de CAS: 134237-50-6); le bêta-hexabromocyclododécane
 (No de CAS: 134237-51-7); et le gamma-hexabromocyclododécane (No de
 CAS: 134237-52-8).
 
 Partie IV
-1 Une
 
 Hexabromodiphényléther et heptabromodiphényléther
+
+1 Une
 
 Partie peut autoriser le recyclage d’articles contenant ou susceptibles de
 contenir de l’hexabromodiphényléther et de l’heptabromodiphényléther, ainsi que
 l’utilisation et l’élimination définitive d’articles fabriqués à partir de matériaux
 recyclés contenant ou susceptibles de contenir de l’hexabromodiphényléther et de
 l’heptabromodiphényléther, pourvu que:
-
-30
-
-Convention-POP
-
-0.814.03
-
 a.
 
 le recyclage et l’élimination définitive se fassent de manière écologiquement
@@ -1841,6 +1906,11 @@ c.
 
 la Partie ait signifié au Secrétariat son intention de recourir à la présente
 dérogation.
+31
+
+0.814.03
+
+Protection de l’équilibre écologique
 
 2 A sa sixième réunion ordinaire et, par la suite, lors d’une réunion ordinaire sur
 
@@ -1884,13 +1954,7 @@ réalisation de leur objectif ultime d’éliminer le tétrabromodiphényléther
 maintenir la présente dérogation. Dans tous les cas, celle-ci expirera au plus tard en
 2030.
 
-31
-
-0.814.03
-
 Partie VI
-
-Protection de l’équilibre écologique
 
 Endosulfan technique et ses isomères (endosulfan)
 
@@ -1914,6 +1978,16 @@ Haricot, dolique
 
 Pucerons, mineuse des feuilles, mouche blanche
 
+32
+
+0.814.03
+
+Convention-POP
+
+Culture
+
+Parasite
+
 Piment, oignon,
 pomme de terre
 
@@ -1931,8 +2005,8 @@ thrips, mouche blanche
 
 Aubergine, gombo
 
-Pucerons, teigne des crucifères, jassides, foreuse des
-pousses et des fruits
+Pucerons, teigne des crucifères, jassides, foreuse
+des pousses et des fruits
 
 Arachides
 
@@ -1971,19 +2045,9 @@ Pucerons, noctuelle orientale du tabac
 
 Tomate
 
-Pucerons, teigne des crucifères, jassides, mineuse des
-feuilles, foreuse des pousses et des fruits, mouche
+Pucerons, teigne des crucifères, jassides, mineuse
+des feuilles, foreuse des pousses et des fruits, mouche
 blanche
-
-32
-
-0.814.03
-
-Convention-POP
-
-Culture
-
-Parasite
 
 Blé
 
@@ -1995,15 +2059,29 @@ Hexabromocyclododécane
 
 Chaque Partie ayant fait enregistrer une dérogation conformément à l’art. 4 pour la
 production et l’utilisation d’hexabromocyclododécane dans des articles en polystyrène expansé ou extrudé pour le secteur du bâtiment prend les mesures nécessaires
-pour faire en sorte que le polystyrène expansé ou extrudé contenant de
-l’hexabromocyclododécane puisse être facilement identifié, par son étiquetage ou
-d’autres moyens, tout au long de son cycle de vie.
+pour faire en sorte que le polystyrène expansé ou extrudé contenant de l’hexabromocyclododécane puisse être facilement identifié, par son étiquetage ou d’autres
+moyens, tout au long de son cycle de vie.
 
 33
 
 0.814.03
 
 Protection de l’équilibre écologique
+
+Partie VIII Pentachlorophénol et ses sels et esters
+Chaque Partie ayant fait enregistrer une dérogation conformément à l’art. 4 pour la
+production et l’utilisation du pentachlorophénol pour traiter les poteaux électriques
+et leurs traverses prend les mesures nécessaires pour faire en sorte que les poteaux
+électriques et leurs traverses traités au pentachlorophénol puissent être facilement
+identifiés, par leur étiquetage ou d’autres moyens, tout au long de leur cycle de vie.
+Les articles traités au pentachlorophénol ne devraient pas être réutilisés à des fins
+autres que celles faisant l’objet de dérogations.
+
+34
+
+0.814.03
+
+Convention-POP
 
 Annexe B8
 
@@ -2043,22 +2121,21 @@ Produit intermédiaire
 
 9
 
-34
-
-Mise à jour selon les D. n. SC-4/10 à SC-4/18 de la Conférence des Parties adoptées le 8
-mai 2009, en vigueur depuis le 26 août 2010 (RO 2011 4405). Conformément au par. 4 de
-l’art. 22 de la Conv., les mod. sont entrées en vigueur pour le Canada le 4 avril 2011 et
-pour l’Espagne le 14 nov. 2011. La Nouvelle-Zélande a soumis une notification au
-dépositaire conformément aux al. b et c du par. 3, et au par. 4 de l’art. 22 de la Conv. Les
+Mise à jour selon les D no SC-4/10 à SC-4/18 de la Conférence des Parties adoptées le
+8 mai 2009, en vigueur depuis le 26 août 2010 (RO 2011 4405). Conformément au par. 4
+de l’art. 22 de la Conv., les mod. sont entrées en vigueur pour le Canada le 4 avr. 2011 et
+pour l’Espagne le 14 nov. 2011. La Nouvelle-Zélande a soumis une notification au dépositaire conformément aux al. b et c du par. 3, et au par. 4 de l’art. 22 de la Conv. Les
 amendements ne sont pas entrés en vigueur pour cet Etat partie.
 Il convient de souligner qu’en date du 17 mai 2009, aucune Partie n’était enregistrée pour
 les dérogations spécifiques listées à l’Annexe B concernant le DDT. Par conséquent, conformément au par. 9 de l’art. 4 de la Convention, aucun nouvel enregistrement ne peut
 être accepté pour cette dérogation spécifique, laquelle est indiquée en italique dans le
 tableau ci-dessus.
 
+35
+
 0.814.03
 
-Convention-POP
+Protection de l’équilibre écologique
 
 Substance chimique
 
@@ -2107,6 +2184,8 @@ perfluorooctane sulfonate de
 didécyldiméthylammonium
 (No de CAS: 251099-16-8)
 
+36
+
 Utilisation
 
 But acceptable:
@@ -2136,13 +2215,11 @@ couplage de charge)
 fourmis coupeuses de feuilles
 Atta spp. et Acromyrmex spp.
 
-35
-
 0.814.03
 
-Substance chimique
+Convention-POP
 
-Protection de l’équilibre écologique
+Substance chimique
 
 Activité
 
@@ -2171,9 +2248,6 @@ les fourmis de feu rouges importées et les termites
 revêtements
 – Caoutchouc et matières plastiques
 Notes:
-
-36
-
 i)
 
 Sauf disposition contraire de la Convention, les quantités d’une substance
@@ -2187,10 +2261,11 @@ l’utilisation aux fins du par. 2 de l’art. 3. Les quantités d’une substan
 en circulation avant ou à la date d’entrée en vigueur de l’obligation pertinente en ce qui concerne cette substance ne sont pas considérées comme
 relevant de la présente annexe, pour autant que la Partie ait notifié le Secrétariat qu’un type particulier d’article est toujours en circulation dans cette
 Partie. Le Secrétariat met ces notifications à la disposition du public.
-
-Convention-POP
+37
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 iii) La présente note ne doit pas être considérée comme constituant une dérogation spécifique concernant la production ou l’utilisation aux fins du par. 2 de
 l’art. 3. Etant donné que des quantités appréciables de la substance chimique
@@ -2234,11 +2309,11 @@ solutions de rechange locales sûres, efficaces et abordables.
 besoin de DDT pour la lutte contre les vecteurs pathogènes, elle le notifie au Secrétariat aussitôt que possible pour être immédiatement inscrite sur le registre DDT.
 Elle le notifie en même temps à l’Organisation mondiale de la santé.
 
-37
+38
+
+Convention-POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 4 Chaque Partie qui utilise du DDT fournit tous les trois ans au Secrétariat et à
 
@@ -2297,13 +2372,13 @@ solutions de remplacement en toute sécurité.
 
 écrite au Secrétariat. Ce retrait prend effet à la date indiquée dans la notification.
 
-38
+39
 
 0.814.03
 
-Convention-POP
-
 Partie III
+
+Protection de l’équilibre écologique
 
 Acide perfluorooctane sulfonique, ses sels et fluorure de
 perfluorooctane sulfonyle
@@ -2350,6 +2425,9 @@ les incidences sur l’environnement de ces solutions de remplacement.
 
 divers buts acceptables et dérogations spécifiques précédents, en se basant sur les
 informations scientifiques, techniques, environnementales et économiques disponibles, notamment:
+
+40
+
 a.
 
 Les informations fournies dans les rapports visés au par. 3;
@@ -2361,12 +2439,12 @@ Les informations sur la production et l’utilisation de ces substances;
 c.
 
 Les informations sur la disponibilité, la pertinence et l’application des solutions de remplacement de ces substances;
-39
 
-0.814.03
+Convention-POP
+
 d.
 
-Protection de l’équilibre écologique
+0.814.03
 
 Les informations sur les progrès faits dans le renforcement de la capacité des
 pays à recourir à ces solutions de remplacement en toute sécurité.
@@ -2388,20 +2466,18 @@ dans la notification.
 
 pas à ces substances.
 
-40
+41
 
 0.814.03
 
-Convention-POP
+Protection de l’équilibre écologique
 
 Annexe C10
 
 Production non intentionnelle
 Partie I
-
-Polluants organiques persistants soumis aux obligations
-énoncées à l’art. 5
-
+Polluants organiques persistants soumis aux obligations énoncées
+à l’art. 5
 La présente annexe s’applique aux polluants organiques persistants suivants, lorsqu’ils sont produits et rejetés involontairement par des sources anthropiques:
 Substance chimique
 
@@ -2409,17 +2485,23 @@ Hexachlorobenzène (HCB) (No de CAS: 118-74-1)
 Pentachlorobenzène (PeCB) (No de CAS: 608-93-5)
 Polychlorobiphényles (PCB)
 Polychlorodibenzo-р-dioxines et polychlorodibenzofuranes (PCDD/PCDF)
+Polychloronaphtalènes, notamment les dichloronaphtalènes, trichloronaphtalènes,
+tétrachloronaphtalènes, pentachloronaphtalènes, hexachloronaphtalènes, heptachloronaphtalènes, l’octachloronaphtalène
 
 Partie II
 
 Catégories de sources
 
-L’hexachlorobenzène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes sont produits et rejetés involontairement lors de procédés thermiques faisant intervenir des matières organiques
-et du chlore, du fait d’une combustion incomplète ou de réactions chimiques. Les
-catégories suivantes de sources industrielles ont un potentiel relativement élevé de
-production et de rejet de ces substances dans l’environnement:
+L’hexachlorobenzène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes, polychloronaphtalènes,
+notamment les dichloronaphtalènes, trichloronaphtalènes, tétrachloronaphtalènes,
+pentachloronaphtalènes, hexachloronaphtalènes, heptachloronaphtalènes, l’octachloronaphtalène sont produits et rejetés involontairement lors de procédés thermiques
+faisant intervenir des matières organiques et du chlore, du fait d’une combustion
+incomplète ou de réactions chimiques. Les catégories suivantes de sources industrielles ont un potentiel relativement élevé de production et de rejet de ces substances
+dans l’environnement:
 
 10
+
+42
 
 a.
 
@@ -2438,27 +2520,25 @@ d.
 les procédés thermiques suivants dans l’industrie métallurgique:
 i) production secondaire de cuivre,
 ii) installations de frittage de l’industrie métallurgique,
-iii) production secondaire d’aluminium,
-iv) production secondaire de zinc.
 
-Nouvelle teneur selon l’annexe A des D. n. SC-4/10 à SC-4/18 de la Conférence des
-Parties du 8 mai 2009, en vigueur pour la Suisse depuis le 26 août 2010 (RO 2011 4405).
-Les Amendements des décisions SC-4/10 à SC-4/18 aux Annexes A, B et C sont entrés en
-vigueur pour tous les Etats parties le 26 août 2010, selon l’art. 22, par. 3, al. c, de la Convention, sauf pour le Canada, le 4 avril 2011, et l’Espagne, le 14 nov. 2011, conformément à l’art. 22, par. 4, de la Convention. La Nouvelle-Zélande a soumis une notification
-au dépositaire conformément aux al. b et c du par. 3, et au par. 4 de l’art. 22 de la Convention. Les Amendements ne sont pas entrés en vigueur pour cet Etat partie.
-
-41
+Nouvelle teneur selon les D no SC-7/12, SC-7/13 et SC-7/14 de la Conférence des Parties
+adoptées le 15 mai 2015, en vigueur pour la Suisse depuis le 15 déc. 2016 (RO 2017 725).
 
 0.814.03
 
-Partie III
+Convention-POP
 
-Protection de l’équilibre écologique
+iii) production secondaire d’aluminium,
+iv) production secondaire de zinc.
+
+Partie III
 
 Catégories de sources
 
-L’hexachlorobenzène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes peuvent également être
-produits et rejetés involontairement par les catégories de sources suivantes, notamment:
+L’hexachlorobenzène, le pentachlorobenzène, les polychlorobiphényles, les polychlorodibenzo-р-dioxines et polychlorodibenzofuranes, polychloronaphtalènes,
+notamment les dichloronaphtalènes, trichloronaphtalènes, tétrachloronaphtalènes,
+pentachloronaphtalènes, hexachloronaphtalènes, heptachloronaphtalènes, l’octachloronaphtalène peuvent également être produits et rejetés involontairement par les
+catégories de sources suivantes, notamment:
 a.
 
 la combustion à ciel ouvert de déchets, y compris dans les décharges;
@@ -2529,39 +2609,38 @@ b.
 
 «Polychlorodibenzo-p-dioxines» et «polychlorodibenzofuranes», s’entend
 des composés aromatiques tricycliques formés par deux cycles benzéniques
-reliés par deux atomes d’oxygène dans le cas des polychlorodibenzo-рdioxines et par un atome d’oxygène et un lien carbone-carbone dans le cas
-des polychlorodibenzofuranes, et dont les atomes d’hydrogène peuvent être
-remplacés par un nombre d’atomes de chlore allant jusqu’à huit.
-
-2 Dans la présente annexe, la toxicité des polychlorodibenzo-р-dioxines et dibenzo-
-
-furanes est exprimée à l’aide de la notion d’équivalence toxique, qui définit l’activité
-toxique relative de type dioxine de différents congénères des polychlorodibenzo-р42
+reliés par deux atomes d’oxygène dans le cas des polychlorodibenzo-р43
 
 0.814.03
 
-Convention-POP
+Protection de l’équilibre écologique
 
-dioxines et dibenzofuranes et des polychlorobiphényles coplanaires par rapport au 2,
+dioxines et par un atome d’oxygène et un lien carbone-carbone dans le cas
+des polychlorodibenzofuranes, et dont les atomes d’hydrogène peuvent être
+remplacés par un nombre d’atomes de chlore allant jusqu’à huit.
+2 Dans la présente annexe, la toxicité des polychlorodibenzo-р-dioxines et dibenzo-
+
+furanes est exprimée à l’aide de la notion d’équivalence toxique, qui définit l’activité
+toxique relative de type dioxine de différents congénères des polychlorodibenzo-рdioxines et dibenzofuranes et des polychlorobiphényles coplanaires par rapport au 2,
 3, 7, 8-tétrachlorodibenzo-p-dioxine. Les facteurs d’équivalence toxique à utiliser
 aux fins de la présente Convention doivent être conformes aux normes internationales agréées, à commencer par les facteurs d’équivalence toxique pour les mammifères publiés en 1998 par l’Organisation mondiales pour la santé concernant les polychlorodibenzo-р-dioxines et dibenzofuranes et les polychlorobiphényles coplanaires.
 Les concentrations sont exprimées en équivalence toxique.
 
 Partie V
+Directives générales sur les meilleures techniques disponibles et
+les meilleures pratiques environnementales
+La présente partie contient des directives générales à l’intention des Parties sur la
+prévention ou la réduction des rejets des substances chimiques énumérées à la partie I.
 
-Directives générales sur les meilleures techniques
-disponibles et les meilleures pratiques environnementales
-
-La présente partie contient des directives générales à l’intention des Parties sur
-la prévention ou la réduction des rejets des substances chimiques énumérées à la
-partie I.
-
-A. Mesures générales de prévention concernant aussi bien les
-meilleures techniques disponibles que les meilleures pratiques
+A. Mesures générales de prévention concernant aussi bien
+les meilleures techniques disponibles que les meilleures pratiques
 environnementales
 Il conviendrait de donner la priorité à l’examen des méthodes permettant de prévenir
 la formation et le rejet des substances chimiques énumérées à la partie I. Parmi les
 mesures utiles, on peut citer les suivantes:
+
+44
+
 a.
 
 utilisation d’une technologie produisant peu de déchets;
@@ -2588,11 +2667,16 @@ f.
 amélioration des méthodes de gestion des déchets dans le but de mettre fin à
 leur combustion à ciel ouvert ou sous d’autres formes incontrôlées, y compris dans les décharges. Lors de l’étude des propositions de construction de
 nouvelles installations d’élimination des déchets, il conviendrait de prendre
-en compte des solutions de remplacement telles que les activités visant à réduire au minimum la production de déchets municipaux et médicaux, y
+en compte des solutions de remplacement telles que les activités visant à
+réduire au minimum la production de déchets municipaux et médicaux, y
+
+Convention-POP
+
+0.814.03
+
 compris la récupération des ressources, la réutilisation, le recyclage, la séparation des déchets et la promotion de produits générant moins de déchets. A
 cet égard, les préoccupations de santé publique devraient être soigneusement
 prises en compte;
-
 g.
 
 réduction au minimum de ces substances chimiques comme contaminants
@@ -2602,11 +2686,6 @@ h.
 
 exclusion du chlore élémentaire ou des substances chimiques générant du
 chlore élémentaire pour le blanchiment.
-43
-
-0.814.03
-
-Protection de l’équilibre écologique
 
 B. Meilleures techniques disponibles
 Le concept de «meilleures techniques disponibles» ne vise pas à prescrire une technique ou une technologie particulière; il tient compte des spécifications techniques
@@ -2614,17 +2693,16 @@ de l’installation concernée, de son emplacement géographique et des conditio
 écologiques locales. Les techniques de contrôle qui conviennent pour réduire les rejets des substances chimiques énumérées à la partie I sont en général les mêmes.
 Pour déterminer en quoi consistent les meilleures techniques disponibles, il faudrait,
 de façon générale comme dans les cas particuliers, accorder une attention particulière aux facteurs énumérés ci-après, en ayant à l’esprit les coûts et avantages probables de la mesure envisagée et les considérations de précaution et de prévention:
-
-44
-
 a.
 
 considérations générales:
-i) nature, effets et masse des rejets concernés; les techniques peuvent varier en fonction des dimensions de la source,
+i) nature, effets et masse des rejets concernés; les techniques peuvent
+varier en fonction des dimensions de la source,
 ii) date de mise en service des installations nouvelles ou existantes,
 iii) délai nécessaire pour introduire les meilleures techniques disponibles,
 iv) nature et consommation des matières premières utilisées pour le procédé considéré, et efficacité énergétique de ce procédé,
-v) nécessité de prévenir ou de réduire au minimum l’impact global des rejets dans l’environnement et les risques pour l’environnement,
+v) nécessité de prévenir ou de réduire au minimum l’impact global des
+rejets dans l’environnement et les risques pour l’environnement,
 vi) nécessité de prévenir les accidents ou d’en réduire au minimum les conséquences pour l’environnement,
 vii) nécessité de protéger la santé des travailleurs et d’assurer leur sécurité
 sur le lieu de travail,
@@ -2638,7 +2716,13 @@ mesures générales de réduction des rejets: Lors de l’examen de propositions
 de construction de nouvelles installations ou de modification substantielle
 des installations existantes à l’aide de procédés entraînant des rejets des
 substances chimiques énumérées à la présente annexe, il faudrait examiner
-en priorité les procédés, techniques ou méthodes de remplacement qui présentent la même utilité mais qui évitent la formation et le rejet de ces substances chimiques. Dans les cas de construction ou de modification substantielle de telles installations, outre les mesures de prévention évoquées à la
+en priorité les procédés, techniques ou méthodes de remplacement qui présentent la même utilité mais qui évitent la formation et le rejet de ces substances chimiques. Dans les cas de construction ou de modification substan45
+
+0.814.03
+
+Protection de l’équilibre écologique
+
+tielle de telles installations, outre les mesures de prévention évoquées à la
 section A de la partie V, on pourrait envisager les mesures de réduction
 ci-après pour déterminer les meilleures techniques disponibles:
 i) recours à de meilleures méthodes pour le nettoyage des gaz de combustion, telles que l’oxydation thermique ou catalytique, la précipitation
@@ -2648,11 +2732,6 @@ d’égouts par traitement thermique, traitement les rendant inertes ou
 procédé chimique les détoxifiant, par exemple,
 iii) modification des procédés entraînant une réduction ou une élimination
 des rejets, telle que le recours à des systèmes en circuit fermé,
-
-Convention-POP
-
-0.814.03
-
 iv) modification de la conception des procédés pour améliorer la combustion et empêcher la formation des substances chimiques énumérées
 dans la présente annexe, grâce au contrôle de paramètres tels que la
 température d’incinération et le temps de séjour.
@@ -2660,21 +2739,17 @@ température d’incinération et le temps de séjour.
 C. Meilleures pratiques environnementales
 La Conférence des Parties pourra établir des directives au sujet des meilleures pratiques environnementales.
 
-45
+46
+
+Convention-POP
 
 0.814.03
-
-Protection de l’équilibre écologique
-
 Annexe D
 
 Informations requises et critères de sélection
 1 Une Partie qui soumet une proposition d’inscription d’une substance chimique aux
 
 annexes A, B et/ou C identifie cette substance de la manière décrite à l’al. a) et fournit des informations sur cette substance, et le cas échéant sur ses produits de transformation, qui ont trait aux critères de sélection énoncés aux al. b) à e):
-
-46
-
 a.
 
 identité de la substance chimique:
@@ -2711,13 +2786,14 @@ i) concentrations de la substance chimique relevées en des lieux éloignés
 des sources de rejet potentiellement préoccupantes,
 ii) données de surveillance indiquant qu’une propagation à longue distance de la substance par l’air, l’eau ou des espèces migratrices, avec un
 potentiel de transfert dans un environnement récepteur, peut s’être produite, ou
-
-Convention-POP
+iii) propriétés de la substance du point de vue de son devenir dans l’environnement et/ou résultats de modèles démontrant qu’elle peut être propagée dans l’environnement sur de longues distances par l’air, l’eau ou
+des espèces migratrices, et aboutir à un environnement récepteur en des
+47
 
 0.814.03
 
-iii) propriétés de la substance du point de vue de son devenir dans l’environnement et/ou résultats de modèles démontrant qu’elle peut être propagée dans l’environnement sur de longues distances par l’air, l’eau ou
-des espèces migratrices, et aboutir à un environnement récepteur en des
+Protection de l’équilibre écologique
+
 lieux éloignés des sources de rejet. Dans le cas d’une substance dont la
 propagation atmosphérique est importante, la demi-période de vie dans
 l’air devrait être supérieure à deux jours;
@@ -2739,12 +2815,11 @@ ses moyens, fournit des informations supplémentaires à l’appui de l’examen
 proposition visé au par. 6 de l’art. 8. Pour élaborer une telle proposition, une Partie
 peut faire appel aux compétences techniques de n’importe quelle source.
 
-47
+48
+
+Convention-POP
 
 0.814.03
-
-Protection de l’équilibre écologique
-
 Annexe E
 
 Informations requises pour le descriptif des risques
@@ -2752,9 +2827,6 @@ Le but de l’examen est d’évaluer si une substance chimique est susceptible,
 de sa propagation à longue distance dans l’environnement, d’avoir des effets nocifs
 importants sur la santé humaine et/ou l’environnement, justifiant l’adoption de mesures au niveau mondial. A cette fin, un descriptif des risques qui complète et évalue
 les informations visées à l’annexe D est élaboré; ce descriptif comporte, dans la mesure du possible, les types d’informations suivants:
-
-48
-
 a.
 
 sources, y compris, le cas échéant, des indications sur:
@@ -2794,9 +2866,12 @@ g.
 
 statut de la substance chimique au regard des conventions internationales.
 
-Convention-POP
+49
 
 0.814.03
+
+Protection de l’équilibre écologique
+
 Annexe F
 
 Informations se rapportant aux considérations
@@ -2808,6 +2883,9 @@ cette fin, des informations pertinentes devraient être fournies sur les inciden
 Conférence des Parties de prendre une décision. Ces informations devraient tenir
 dûment compte des capacités et des situations différentes des Parties, et devraient
 inclure l’examen des éléments énumérés dans la liste indicative qui suit:
+
+50
+
 a.
 
 efficacité et efficience des éventuelles mesures de réglementation pour répondre aux objectifs de réduction des risques:
@@ -2852,12 +2930,10 @@ g.
 
 toute mesure nationale ou régionale de réglementation adoptée, y compris
 informations sur les solutions de remplacement et autres informations pertinentes sur la gestion des risques.
-49
+
+Convention-POP
 
 0.814.03
-
-Protection de l’équilibre écologique
-
 Annexe G11
 
 Procédure d’arbitrage
@@ -2889,14 +2965,14 @@ la nomination d’un arbitre, l’autre partie peut saisir le Secrétaire géné
 
 11
 
-50
+Introduite par la D no SC-1/2 de la Conférence des Parties du 6 mai 2005, en vigueur pour
+la Suisse depuis le 27 mars 2007 (RO 2007 3715).
 
-Introduite par la D. n. SC-1/2 de la Conférence des Parties du 6 mai 2005, en vigueur
-pour la Suisse depuis le 27 mars 2007 (RO 2007 3715).
-
-Convention-POP
+51
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 l’Organisation des Nations Unies, qui procède à cette désignation dans un nouveau
 délai de deux mois.
@@ -2931,11 +3007,11 @@ particulières de l’affaire, les frais du tribunal sont supportés à parts é
 parties au différend. Le tribunal tient un relevé de tous ses frais et en fournit un état
 final aux parties.
 
-51
+52
+
+Convention-POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 Art. 10
 Toute Partie ayant, en ce qui concerne l’objet du différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision en l’espèce peut intervenir dans la
@@ -2969,11 +3045,11 @@ de la Convention dans la sentence lie également toute Partie intervenant confor
 Partie est intervenue. Elle est sans appel, à moins que les parties au différend ne
 soient convenues à l’avance d’une procédure d’appel.
 
-52
-
-Convention-POP
+53
 
 0.814.03
+
+Protection de l’équilibre écologique
 
 Art. 17
 Toute contestation concernant l’interprétation ou l’exécution de la sentence pouvant
@@ -3010,11 +3086,11 @@ Art. 5
 conciliation établit ses propres règles de procédure.
 2. Les parties et les membres de la commission sont tenus de protéger la confidentialité de tout renseignement qu’ils obtiennent à titre confidentiel au cours de la
 procédure de conciliation.
-53
+54
+
+Convention-POP
 
 0.814.03
-
-Protection de l’équilibre écologique
 
 Art. 6
 La commission de conciliation prend ses décisions à la majorité des voix de ses
@@ -3031,11 +3107,11 @@ Les frais de la commission sont supportés par les parties au différend dans de
 proportions dont elles conviennent. La commission tient un relevé de tous ses frais
 et en fournit un état final aux parties.
 
-54
+55
 
 0.814.03
 
-Convention-POP
+Protection de l’équilibre écologique
 
 Champ d’application le 3 juin 201412
 Etats parties
@@ -3122,6 +3198,8 @@ Colombie
 22 octobre
 
 12
+
+56
 
 Entrée en vigueur
 
@@ -3247,11 +3325,9 @@ RO 2004 2837 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299,
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-55
-
 0.814.03
 
-Protection de l’équilibre écologique
+Convention-POP
 
 Etats parties
 
@@ -3349,8 +3425,6 @@ Japon
 29 mai
 1er juin
 30 août
-
-56
 
 Entrée en vigueur
 
@@ -3491,10 +3565,11 @@ Entrée en vigueur
 2004
 2007
 2004
+57
 
 0.814.03
 
-Convention-POP
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -3592,6 +3667,8 @@ Panama
 17 avril
 8 septembre
 5 mars
+
+58
 
 Entrée en vigueur
 
@@ -3732,11 +3809,10 @@ Entrée en vigueur
 2008
 2011
 2004
-57
 
 0.814.03
 
-Protection de l’équilibre écologique
+Convention-POP
 
 Etats parties
 
@@ -3834,8 +3910,6 @@ Tuvalu
 17 juin
 14 octobre
 19 janvier
-
-58
 
 Entrée en vigueur
 
@@ -3976,10 +4050,11 @@ Entrée en vigueur
 2004
 2010
 2004
+59
 
 0.814.03
 
-Convention-POP
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -4046,10 +4121,4 @@ a La Convention ne s’applique pas au Groenland.
 b La Convention ne s’applique pas aux Tokélaou.
 c Pour le Royaume en Europe.
 
-59
-
-0.814.03
-
 60
-
-Protection de l’équilibre écologique
