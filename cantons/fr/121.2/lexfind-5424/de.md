@@ -3,74 +3,70 @@ jurisdiction: "FR"
 number: "121.2"
 title: "Parlamentsverordnung über die Stellvertretung in der Einbürgerungskommission"
 lang: "de"
-version: "2014-11-20"
-source: "https://www.lexfind.ch/tolv/24101/de"
+version: "2016-12-16"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.2/versions/4989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5424"
-format: "pdf"
+format: "lexwork"
 ---
 
 121.2
-Parlamentsverordnung
-vom 20. November 2014
 
-über die Stellvertretung in der Einbürgerungskommission
+Parlamentsverordnung über die Stellvertretung in der Einbürgerungskommission
+
+vom 20.11.2014 (Fassung in Kraft getreten am 16.12.2016)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Grossratsgesetz vom 6. September 2006 (GRG),
-namentlich auf Artikel 209;
+
+gestützt auf das Grossratsgesetz vom 6. September 2006 (GRG), namentlich auf Artikel 209;
+
 in Erwägung:
-Mit dieser Verordnung soll das Problem im Zusammenhang mit der
-bedeutenden Zunahme der Zahl der Einbürgerungsgesuche und mit der
-Arbeitsüberlastung der Einbürgerungskommission geregelt werden.
+
+Mit dieser Verordnung soll das Problem im Zusammenhang mit der bedeutenden Zunahme der Zahl der Einbürgerungsgesuche und mit der Arbeitsüberlastung der Einbürgerungskommission geregelt werden.
+
 Auf Antrag des Büros vom 7. November 2014,
 
 beschliesst:
-Art. 1
-Grundsatz
-1 Wenn es aufgrund besonderer Umstände nicht mehr möglich ist, die
-ordentliche Behandlung der Geschäfte der Einbürgerungskommission
-sicherzustellen, kann das Büro beschliessen, dass stellvertretende
-Mitglieder beigezogen werden. Der Beschluss ist befristet.
-2 Angesichts
-der Arbeitsüberlastung der Kommission wird die
-Stellvertretung ständig ausgeübt.
-3 Der Ersatz eines Mitglieds, das nicht regelmässig an den Sitzungen
-teilnimmt, bleibt vorbehalten (Art. 54 Abs. 5 GRG).
-Art. 2
 
-Bezeichnung
+###### Art. 1 Grundsatz
 
-1.Jede Fraktion bezeichnet ein stellvertretendes Mitglied.
-2 Das bezeichnete Mitglied muss vorher sein Einverständnis gegeben
-haben; es kann einer anderen Fraktion angehören [wenn die betreffende
-Fraktion kein Mitglied mehr hat, das noch nicht in einer ständigen
-Kommission ist].
-3 Die Bezeichnung wird rechtskräftig, sobald das Büro informiert wurde.
+<sup>1</sup> Wenn es aufgrund besonderer Umstände nicht mehr möglich ist, die ordentliche Behandlung der Geschäfte der Einbürgerungskommission sicherzustellen, kann das Büro beschliessen, dass stellvertretende Mitglieder beigezogen werden. Der Beschluss ist befristet.
 
-1
+<sup>2</sup> Angesichts der Arbeitsüberlastung der Kommission wird die Stellvertretung ständig ausgeübt.
 
-121.2
-Art. 3
+<sup>3</sup> Der Ersatz eines Mitglieds, das nicht regelmässig an den Sitzungen teilnimmt, bleibt vorbehalten (Art. 54 Abs. 5 GRG).
 
-Einsatz
+###### Art. 2 Bezeichnung
 
-1
+<sup>1</sup> Jede Fraktion bezeichnet ein stellvertretendes Mitglied.
 
-Der Präsident der Einbürgerungskommission sorgt dafür, dass die
-stellvertretenden Mitglieder alle nötigen Informationen für die Ausübung
-ihres Amts erhalten.
-2 Die Beiziehung von stellvertretenden Mitgliedern ändert weder die Zahl
-der Mitglieder, die an den Sitzungen teilnehmen müssen, noch das Quorum
-der Einbürgerungskommission.
-3 Wenn die Präsidentin oder der Präsident oder die Vizepräsidentin oder der
-Vizepräsident der Kommission verhindert ist, wird ein anderes ordentliches
-Mitglied der Kommission ausgewählt, um vorübergehend dieses Amt zu
-übernehmen.
-Art. 4
+<sup>2</sup> Das bezeichnete Mitglied muss vorher sein Einverständnis gegeben haben; es kann einer anderen Fraktion angehören [wenn die betreffende Fraktion kein Mitglied mehr hat, das noch nicht in einer ständigen Kommission ist].
 
-Inkrafttreten
+<sup>3</sup> Die Bezeichnung wird rechtskräftig, sobald das Büro informiert wurde.
 
-Diese Verordnung tritt am 20. November 2014 in Kraft und gilt bis zum
-Ende der Legislaturperiode 2017–2021.
+###### Art. 3 Einsatz
 
-2
+<sup>1</sup> Der Präsident der Einbürgerungskommission sorgt dafür, dass die stellvertretenden Mitglieder alle nötigen Informationen für die Ausübung ihres Amts erhalten.
+
+<sup>2</sup> Die Beiziehung von stellvertretenden Mitgliedern ändert weder die Zahl der Mitglieder, die an den Sitzungen teilnehmen müssen, noch das Quorum der Einbürgerungskommission.
+
+<sup>3</sup> Wenn die Präsidentin oder der Präsident oder die Vizepräsidentin oder der Vizepräsident der Kommission verhindert ist, wird ein anderes ordentliches Mitglied der Kommission ausgewählt, um vorübergehend dieses Amt zu übernehmen.
+
+###### Art. 4 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 20. November 2014 in Kraft und gilt bis zum Ende der Legislaturperiode 2017–2021.
+
+2014_088
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 20.11.2014 | Erlass | Grunderlass | 20.11.2014 | 2014_088 |
+| 07.02.2017 | Art. 4 | geändert | 16.12.2016 | 2017_009 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 20.11.2014 | 20.11.2014 | 2014_088 |
+| Art. 4 | geändert | 07.02.2017 | 16.12.2016 | 2017_009 |
