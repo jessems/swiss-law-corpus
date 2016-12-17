@@ -1,126 +1,154 @@
 ---
 jurisdiction: "BS"
 number: "153.320"
-title: "Verordnung zur Informatiksicherheit"
+title: "Verordnung über die Informationssicherheit"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.320/versions/3177/show_as_json"
+version: "2016-12-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.320/versions/4248/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3087"
 format: "lexwork"
 ---
 
 153.320
 
-Verordnung zur Informatiksicherheit
+Verordnung über die Informationssicherheit
 
 (ISV)
 
-Vom 9. April 2002 (Stand 1. Januar 2012)
+Vom 13. Dezember 2016 (Stand 18. Dezember 2016)
 
-Der Regierungsrat des Kantons Basel-Stadt
+Der Regierungsrat des Kantons Basel-Stadt,
 
-erlässt, gestützt auf § 8 Abs. 4 des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^1] sowie § 4 des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976[^2], folgende Verordnung: \*
+gestützt auf das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976[^1] und das Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^2], unter Verweis auf seine Erläuterungen Nr. P161893,
 
-# I. Abschnitt: Zweck, Definitionen und Sicherheitsziele
+beschliesst:
 
-###### § 1 Zweck und Geltungsbereich
+# Kapitel I: Allgemeine Bestimmungen
 
-<sup>1</sup> Diese Verordnung regelt die Aufgaben, Kompetenzen und Verantwortlichkeiten zur Wahrung der Informatiksicherheit bei den Informatiksystemen, für welche der Kanton verantwortlich ist.
+###### § 1 Gegenstand und Zweck
 
-###### § 2 Definitionen
+<sup>1</sup> Diese Verordnung regelt die Informationssicherheit im Kanton Basel-Stadt.
 
-<sup>1</sup> Informatiksicherheit umfasst den Schutz sämtlicher elektronisch verarbeiteter Informationen – unabhängig vom Informationsträger – bei Eingabe, Verarbeitung, Speicherung, Ausgabe und Transport sowie den Schutz aller technischen und organisatorischen Methoden und Hilfsmittel, welche dazu eingesetzt werden.
+<sup>2</sup> Die Informationssicherheit bezweckt die Gewährleistung der Vertraulichkeit, der Integrität und der Verfügbarkeit von Informationen sowie die Zurechenbarkeit und Nachvollziehbarkeit von diese betreffende Handlungen oder Abläufen durch angemessene Massnahmen.
 
-###### § 3
+###### § 2 Geltungsbereich
 
-<sup>1</sup> Informatiksysteme im Sinne dieser Verordnung bestehen aus folgenden Komponenten:
+<sup>1</sup> Diese Verordnung gilt für die Organisationseinheiten des Kantons im Sinne von § 3 Abs. 1 lit. a IDG mit Ausnahme der Gerichte.
 
-- 1. Daten: elektronisch gespeicherte Information im weitesten Sinn (z.B. Daten aus der Buchhaltung, Adressen, Textdokumente, Bilder, Grafiken, e-Mails).
-- 2. Datenbestände: bestehen aus physisch oder sachlogisch zusammenhängenden Daten, welche für den wiederholten Gebrauch oder aus rechtlichen Gründen abgelegt bzw. gespeichert sind. Ein Datenbestand ist nicht an ein bestimmtes Speichermedium oder einen bestimmten Speicherort gebunden.
-- 3. Anwendungen: dienen der Erfüllung bestimmter Aufgaben und bestehen aus manuellen und programmierten Abläufen und Verfahren.
-- 4. Technologien: sind die Plattform für die Anwendungen (z.B. Hardware, Betriebssysteme, Software, Datenbank-Systeme, Netzwerke, Palm Computing, Telefonie über Internet).
-- 5. Anlagen: dienen dem Betrieb und der Unterbringung von Informatiksystemen (z.B. Gebäude, Rechenzentren, Ausweich-Rechenzentren, Backup-Auslagerungsort, Backup-Transport).
+# Kapitel II: Zuständigkeiten und Aufgaben
 
-###### § 4 Sicherheitsziele
+## 1. Strategische Ebene
 
-<sup>1</sup> Die folgenden Sicherheitsziele sind für die in § 3 genannten Komponenten von Informatiksystemen umzusetzen:
+###### § 3 Regierungsrat
 
-- 1. Verfügbarkeit: Die Daten, resp. die Datenbestände müssen am richtigen Ort zur richtigen Zeit zur Verfügung stehen. Zusätzlich muss die Betriebsbereitschaft und die Funktionalität bzw. Kontinuität der Anwendungen, Technologien und Anlagen sichergestellt werden.
-- 2. Vertraulichkeit: Komponenten von Informatiksystemen dürfen nur einem definierten Personenkreis bekannt werden. Es ist insbesondere darauf zu achten, dass Informationen oder Anwendungen nicht von Personen zur Kenntnis genommen werden, die dazu nicht befugt sind.
-- 3. Richtigkeit und Integrität: Alle erforderlichen Komponenten von Informatiksystemen sind vollständig, unverfälscht und korrekt zu erhalten.
-- 4. Nachvollziehbarkeit: Die für die Daten zuständige Person kann festlegen, für welche Daten die Verarbeitungsschritte mittels einer Prüfspur nachvollziehbar und deren Urheber identifizierbar sein müssen. Verarbeitungsschritte können sowohl organisatorische wie EDV-technische Arbeiten umfassen.
+<sup>1</sup> Der Regierungsrat trägt die Gesamtverantwortung für die Informationssicherheit.
 
-# II. Abschnitt: Aufgaben, Kompetenzen und Verantwortlichkeiten
+<sup>2</sup> Er legt die Informationssicherheitsstrategie fest und steuert mit einem Informationssicherheits-Management-System die Umsetzung der Informationssicherheitsstrategie und stellt deren zeitgerechte Anpassung an veränderte Verhältnisse sicher.
 
-###### § 5 Organisation in der Dienststelle, im Amt
+###### § 4 Steuerungsorgan für Informationssicherheit
 
-<sup>1</sup> Die Aufgaben, Kompetenzen und Verantwortlichkeiten für die Umsetzung der Sicherheitsziele werden wie folgt festgelegt:
+<sup>1</sup> Das Steuerungsorgan für Informationssicherheit steht dem Regierungsrat als beratendes Gremium zur Seite und stellt die Anträge zur Anpassung der Informationssicherheitsstrategie. Die oder der Vorsitzende des Steuerungsorgans für Informationssicherheit erstattet dem Regierungsrat einmal jährlich Bericht über die Erreichung der Ziele der Strategie in den Departementen.
 
-- 1. Dienststellenleitung: Sie trägt die Verantwortung für die Informatiksicherheit im Amt oder in der Dienststelle und bezeichnet und überwacht die amtsinternen Aufgaben- und Verantwortungsträger.
-- 2. Benutzerinnen und Benutzer: Sie setzen die zur Verfügung gestellten Hilfsmittel der Informatik nur im Rahmen ihrer Kompetenzen und für dienstliche Zwecke ein. Sie unternehmen geeignete Schritte, um erkannten Gefahren zu begegnen und Probleme einer Lösung zuzuführen.
-- 3. Anwenderorganisation: Der erforderliche Schutzbedarf für die Anwendung ist festzuhalten und die Einhaltung der definierten Schutzmassnahmen ist regelmässig zu kontrollieren.
-- 4. Projektentwicklung: Die Sicherheitsaspekte sind bereits in der Projektrealisierung zu planen und in die Lösung zu integrieren.
+<sup>2</sup> Das Steuerungsorgan für Informationssicherheit erlässt Weisungen und kontrolliert deren Einhaltung über eine jährliche Berichterstattung durch die kantonale Beauftragte oder den kantonalen Beauftragten für Informationssicherheit (ISB).
 
-###### § 6 Betreiberinnen und Betreiber
+<sup>3</sup> Es entscheidet abschliessend über Ausnahmen von Informationssicherheitsmassnahmen.
 
-<sup>1</sup> Betreiberinnen und Betreiber von Informatik-Diensten und treuhänderische Verwalter von Informationen oder von Verfahren zu deren Verarbeitung sind verantwortlich für:
+## 2. Taktische Ebene
 
-- 1. die Einhaltung der mit den für die Daten und Anwendungen zuständigen Personen vereinbarten Anforderungen bezüglich Informatiksicherheit;
-- 2. die Meldung festgestellter Sicherheitsrisiken und ungewöhnlicher Ereignisse an die beauftragende und die betroffene Dienststelle.
+###### § 5 Die oder der kantonale Beauftragte für Informationssicherheit (ISB)
 
-###### § 7 Datenzugriff
+<sup>1</sup> Die oder der ISB führt die zentrale Fachstelle für Informationssicherheit und hat folgende Aufgaben:
 
-<sup>1</sup> Um unberechtigte Zugriffe zu verhindern, muss jeglicher Zugriff auf Daten kontrolliert werden. Die entsprechenden technischen und organisatorischen Massnahmen müssen geschäftlichen Bedürfnissen und rechtlichen Anforderungen genügen.
+- a) die Erarbeitung der Informationssicherheitsstrategie unter Berücksichtigung der kantonalen Informatikstrategie;
+- b) die Erstellung eines jährlichen Berichts über die Informationssicherheit zu Handen des Steuerungsorgans für Informationssicherheit;
+- c) die Erhebung der gesamtkantonalen Informationssicherheitsrisiken auf Basis anerkannter Methoden;
+- d) die Überprüfung der von der Dateneignerin oder dem Dateneigner erhobenen Schutzbedarfs- und Risikoanalysen und die Empfehlung von risikomindernden Massnahmen;
+- e) die Erstellung und Aktualisierung eines Verzeichnisses über die vorhandenen Informationsbestände und Informations- und Kommunikations-Anwendungen (IKT-Anwendungen) inkl. Auflistung der jeweils verantwortlichen Dateneignerin oder des verantwortlichen Dateneigners, der Schutzstufe sowie die Führung eines Risiko- und Ausnahmenregisters;
+- f) die Leitung der Kommission Informationssicherheit;
+- g) die Unterstützung des Steuerungsorgans für Informationssicherheit und der Departemente bei der Wahrnehmung ihrer Aufgaben zur Einhaltung der Informationssicherheit;
+- h) die Durchführung von Informationssicherheitsprüfungen in den Departementen in Absprache mit dem zentralen Leistungserbringer;
+- i) die erstinstanzliche Entscheidung über Ausnahmebewilligungen von Informationssicherheitsmassnahmen - die Bewilligungen sind zeitlich zu befristen;
+- j) die Ausarbeitung von Ausführungsbestimmungen zur Umsetzung der Informationssicherheitsstrategie.
 
-<sup>2</sup> Voraussetzung zum Ergreifen von Massnahmen für die Zugriffskontrolle ist die durchgeführte Beurteilung der Datenbestände von den für die Daten zuständigen Personen bezüglich Vertraulichkeit.
+###### § 6 Kommission Informationssicherheit
 
-###### § 8 Datenaustausch zwischen Informatiksystemen
+<sup>1</sup> Die Kommission Informationssicherheit unterstützt das Steuerungsorgan für Informationssicherheit und die oder den ISB bei der Wahrnehmung der ihnen übertragenen taktischen Aufgaben.
 
-<sup>1</sup> Beim Transport von Daten zwischen Informatiksystemen unterschiedlicher Verantwortungsbereiche muss die Empfangsstelle über ihre Verpflichtungen informiert werden. Die Pflicht bezüglich der Daten geht von der sendenden zur empfangenden Stelle über. Die Übergabe der Verantwortung muss schriftlich festgehalten werden.
+<sup>2</sup> Sie koordiniert die Tätigkeiten der departementalen Beauftragten für Informationssicherheit (ISBD) und entwickelt Sensibilisierungskampagnen zuhanden des Steuerungsorgans für Informationssicherheit.
 
-###### § 9
+## 3. Operative Ebene
 
-<sup>1</sup> Der Datentransport über Netze ausserhalb des kantonseigenen Datennetzes DANEBS ist nur über gesicherte, von der Betreiberin oder vom Betreiber des DANEBS bereitgestellte Netzübergänge zulässig.
+###### § 7 Departemente
 
-# III. Abschnitt: Umsetzung und Kontrolle
+<sup>1</sup> Die Departemente gewährleisten die operative Umsetzung der Informationssicherheitsstrategie mit angemessenen Massnahmen und dem Informationssicherheits-Management-System sowie eine jährliche Berichterstattung an die oder den ISB.
 
-###### § 10
+<sup>2</sup> Jedes Departement bezeichnet eine oder einen ISBD, die oder der die Departemente bei der Umsetzung der Massnahmen und der Berichterstattung gemäss Abs. 1 unterstützt.
 
-<sup>1</sup> Die Umsetzung der Informatiksicherheit obliegt den in den Dienststellen und Ämtern verantwortlichen Personen und den Betreiberinnen und Betreibern.
+<sup>3</sup> Die Aufgaben der Departemente umfassen insbesondere:
 
-###### § 11
+- a) die Bereitstellung der finanziellen und personellen Ressourcen zur Umsetzung der Informationssicherheitsmassnahmen;
+- b) die Erstellung eines Verzeichnisses über die vorhandenen Informationsbestände und IKT-Anwendungen, deren Schutzstufen inkl. Bezeichnung der verantwortlichen Dateneignerin oder des verantwortlichen Dateneigners sowie eines Risikoregisters;
+- c) die regelmässige Aktualisierung des Verzeichnisses gemäss Bst. b und Meldung der Veränderungen an die oder den ISBD.
 
-<sup>1</sup> Die Informatik-Konferenz erlässt die ausführenden Bestimmungen zur Umsetzung der verschiedenen Sicherheitsziele.[^3]
+###### § 8 Dateneignerin oder Dateneigner
 
-###### § 12
+<sup>1</sup> Die Verantwortung für den Umgang mit Informationen trägt dasjenige öffentliche Organ, das die Informationen zur Erfüllung seiner gesetzlichen Aufgaben bearbeitet. Dieses ist insbesondere zuständig für die Ermittlung des Schutzbedarfs der vorhandenen Informationsbestände und IKT-Anwendungen nach den Schutzzielen gemäss § 8 Abs. 2 IDG. Ergibt eine entsprechende Ermittlung einen über den Grundschutz hinausgehenden Schutzbedarf, ist eine Risikoanalyse inkl. Massnahmenplan zur Risikosenkung durchzuführen.
 
-<sup>1</sup> Die Departemente sorgen für die Einhaltung der Vorgaben der Informatiksicherheit. Die Finanzkontrolle und der Datenschutz können in die jährlich zu erstellenden Prüfberichte Einsicht nehmen.
+<sup>2</sup> Der Massnahmenplan ist jährlich auf seine Zweckmässigkeit und Aktualität zu überprüfen und muss als Teil des Grundschutzes mindestens Regelungen zu den folgenden Punkten enthalten:
 
-# IV. Abschnitt: Schlussbestimmungen
+- a) das Erstellen und Verwalten eines Zugriffs- und Berechtigungskonzepts;
+- b) die Datenaufbewahrung und -löschung unter Einhaltung der Archivierungsvorschriften;
+- c) den sicheren Informationsaustausch mit Dritten;
+- d) den Einbezug der Mitarbeitenden in den Sicherheitsprozess und
+- e) die Dokumentation von bewilligten und abgelehnten Ausnahmen von Informationssicherheitsmassnahmen sowie des Risikoregisters.
 
-###### § 13
+<sup>3</sup> Die Dateneignerin oder der Dateneigner berichtet über die Umsetzung von Informationssicherheitsmassnahmen im Rahmen der jährlichen departementalen Berichterstattung.
 
-<sup>1</sup> Die in Abschnitt 2 genannten Aufgaben sind für bestehende Informatiksysteme innert einem Jahr zu erfüllen. Für neue Projekte gelten die Bestimmungen sofort.
+###### § 9 Die oder der departementale Beauftragte für Informationssicherheit (ISBD)
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4] Auf den gleichen Zeitpunkt wird das Datenschutzreglement für Informatik vom 22. Dezember 1987 aufgehoben.
+<sup>1</sup> Die oder der ISBD:
 
-KB 27.04.2002
+- a) ist Ansprechpartnerin oder Ansprechpartner für die oder den ISB und die Datenschutzbeauftragte oder den Datenschutzbeauftragten;
+- b) führt und aktualisiert ein Risikoregister auf Ebene Departement und dokumentiert die Ausnahmebewilligungen;
+- c) prüft die Umsetzung der organisatorischen und technischen Sicherheitsmassnahmen;
+- d) empfiehlt Sicherheitsmassnahmen zur Umsetzung;
+- e) ist die zentrale Anlaufstelle für Sicherheitsfragen im Bereich der IKT-Anwendungen;
+- f) unterstützt die Departementsführung bei der Erstellung der organisatorischen Sicherheitsvorgaben;
+- g) unterstützt die Dateneignerin oder den Dateneigner, dass die Informationen im Departement durch angemessene organisatorische und technische Massnahmen geschützt werden;
+- h) verwaltet die internen und externen Sicherheitsprüfungen;
+- i) meldet technische Informationssicherheitslücken der oder dem ISB;
+- j) vertritt das Departement in der Kommission Informationssicherheit;
+- k) organisiert Informationsveranstaltungen zur Informationssicherheit auf Stufe Departement.
+
+###### § 10 Der zentrale Leistungserbringer
+
+<sup>1</sup> Der zentrale Leistungserbringer ist für die Entwicklung, Beschaffung, Bereitstellung, den Unterhalt von IKT-Anwendungen sowie die Einhaltung und Umsetzung der Vorgaben im Bereich der Informationssicherheit zuständig, welche die Departemente unter Einhaltung der datenschutz- und informationssicherheitsrechtlichen Vorgaben zur Erfüllung ihrer gesetzlichen Aufgaben benötigen, soweit diese Anwendungen nicht dezentral beschafft werden.
+
+<sup>2</sup> Werden die IKT-Anwendungen von Dritten bezogen, ist sicherzustellen, dass diese die Vorgaben gemäss Abs. 1 einhalten.
+
+<sup>3</sup> Der zentrale Leistungserbringer erstellt den entsprechenden Bericht gemäss § 7 Abs. 1.
+
+<sup>4</sup> Die oder der Informationssicherheitsbeauftragte des zentralen Leistungserbringers (ISBZ) übernimmt bei diesem die Funktionen der oder des ISBD.
+
+<sup>5</sup> Der zentrale Leistungserbringer ist befugt, Dienstleistungen Dritten ausserhalb des Geltungsbereichs gemäss § 2 zu erbringen, wenn diese sich verpflichten, mindestens die kantonalen Sicherheitsvorgaben zu gewährleisten. Der zentrale Leistungserbringer ist befugt, entsprechende Kontrollen vorzunehmen oder zu delegieren.
+
+Schlussbestimmung
+
+Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. Auf den gleichen Zeitpunkt wird die Verordnung zur Informatiksicherheit (ISV) vom 9. April 2002 aufgehoben. Die Änderung der Verordnung über das Informatiksystem der Staatsanwaltschaft wird am 1. Februar 2017 wirksam.
+
+17.12.2016
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 09.04.2002 | 28.04.2002 | Erlass | Erstfassung | KB 27.04.2002 |
-| 09.08.2011 | 01.01.2012 | Ingress | geändert | - |
+| 13.12.2016 | 18.12.2016 | Erlass | Erstfassung | 17.12.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 09.04.2002 | 28.04.2002 | Erstfassung | KB 27.04.2002 |
-| Ingress | 09.08.2011 | 01.01.2012 | geändert | - |
+| Erlass | 13.12.2016 | 18.12.2016 | Erstfassung | 17.12.2016 |
 
-[^1]: SG 153.260.
-[^2]: SG 153.100.
-[^3]: § 11: Die Bestimmungen (Richtlinien über die Informatik in der Verwaltung des Kantons Basel-Stadt vom 12. 7. 2005, Weisungen der Informatik-Konferenz Basel-Stadt für die Benutzung von Informatikmitteln in der Verwaltung des Kantons Basel-Stadt vom 22. 10. 2003 und Weisung zur Nutzung von E-Mails und zur Handhabung elektronischer Kalender in der Verwaltung des Kantons Basel-Stadt vom 1. 11. 2007) können bei der Fachstelle für Informatik und Organisation eingesehen werden.
-[^4]: Wirksam seit 28. 4. 2002.
+[^1]: SG 153.100.
+[^2]: SG 153.260.
