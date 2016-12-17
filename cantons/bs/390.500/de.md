@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.500"
 title: "Verordnung über Gebühren im Bestattungswesen"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/12290/de"
+version: "2016-12-18"
+source: "https://www.lexfind.ch/tolv/12295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3084"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gebühren im Bestattungswesen: Verordnung
 390.500
 
 Verordnung über Gebühren im Bestattungswesen
-Vom 14. Dezember 2004 (Stand 1. Juli 2013)
+Vom 14. Dezember 2004 (Stand 18. Dezember 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz betreffend die Bestattungen vom 9. Juli
 1931 1) und auf das Gesetz über die Verwaltungsgebühren vom 9. März
@@ -22,12 +22,12 @@ gestützt auf das Gesetz betreffend die Bestattungen vom 9. Juli
 beschliesst:
 
 1. Geltungsbereich
-§ 1. 3)
+§ 1 3)
 Diese Verordnung regelt die Gebühren des Zivilstandsamtes, der Gesundheitsdienste 4) und der Stadtgärtnerei für den Vollzug der Gesetzgebung über die Bestattungen.
 1
 
 1a. Unentgeltliche Bestattung 5)
-§ 1a. 6)
+§ 1a 6)
 
 Grundsatz
 
@@ -81,7 +81,7 @@ Zurverfügungstellung eines Sargtuches.
 2
 Für sämtliche weiteren Leistungen, die nicht unter vom Anspruch
 auf unentgeltliche Bestattung abgedeckt sind, werden die ordentlichen Gebühren gemäss dieser Verordnung erhoben.
-§ 1b. 7)
+§ 1b 7)
 
 Umfang des Anspruchs bei einer Beisetzung ausserhalb
 des Kantons
@@ -97,14 +97,14 @@ Urne aber ausgeführt werden, so erfolgen alle Leistungen bis zur
 Übergabe der plombierten Urne im Krematorium unentgeltlich.
 1
 
-§ 1c. 8)
+§ 1c 8)
 
 Umfang des Anspruchs bei Sterbeort ausserhalb des
 Kantons
 
 Ist die Person ausserhalb des Kantons Basel-Stadt verstorben, wird
 auf ein an die Stadtgärtnerei zu richtendes Gesuch hin ein Beitrag an
-einen einfachen Sarg ausgerichtet, der in der Höhe dem Preis des einfachen Basler Sarges entspricht. Die Kosten der Einsargung, des Leichenhemds und der Überführung vom Sterbeort bis auf einen basel-städtischen Friedhof gehen zu Lasten der Hinterlassenschaft oder
+einen einfachen Sarg ausgerichtet, der in der Höhe dem Preis des einfachen Basler Sarges entspricht. Die Kosten der Einsargung, des Leichenhemds und der Überführung vom Sterbeort bis auf einen baselstädtischen Friedhof gehen zu Lasten der Hinterlassenschaft oder
 Angehörigen.
 2
 Wurde die verstorbene Person ausserhalb des Kantons Basel-Stadt
@@ -129,7 +129,7 @@ Gebühren im Bestattungswesen: Verordnung
 390.500
 
 1b. Ein- und Ausfuhr von Leichen und Urnen 9)
-§ 1d. 10)
+§ 1d 10)
 
 Gebühren für eingeführte Leichen und Urnen
 
@@ -148,7 +148,7 @@ Anspruch auf unentgeltliche Bestattung zusteht, ist eine Beisetzungsgebühr zu e
 1
 
 1c. Ausgrabungen und Verlegungen 11)
-§ 1e. 12)
+§ 1e 12)
 
 Gebühren und Kosten bei Ausgrabungen und Verlegungen
 
@@ -164,7 +164,7 @@ des Gesuchstellers.
 1
 
 2. Bemessungsregeln
-§ 2.
+§ 2
 
 Im Allgemeinen 13)
 
@@ -202,7 +202,7 @@ Wird eine Bewilligung verweigert, können die Gebühren ermässigt
 werden, wenn der Aufwand wesentlich unter dem Durchschnitt liegt.
 2
 
-§ 3.
+§ 3
 
 Gebühren für Leistungen Dritter 14)
 
@@ -223,7 +223,7 @@ Dritter. Die Liste kann bei der Verwaltung des Friedhofs am Hörnli
 eingesehen oder unentgeltlich bezogen werden. 15)
 1
 
-§ 3a. 16)
+§ 3a 16)
 
 Gebühren für zusätzliche Leistungen
 
@@ -232,12 +232,12 @@ erbringen und hierfür kostendeckende Gebühren erheben.
 1
 
 3. Mehrwertsteuer
-§ 4.
+§ 4
 Die Gebührensätze berücksichtigen keine Mehrwertsteuer. Untersteht eine Leistung der Mehrwertsteuer, so wird diese zum massgebenden Rechnungsbetrag hinzugezählt.
 1
 
 4. Festsetzung
-§ 5.
+§ 5
 Die Gebühren werden von der zuständigen Amtsleitung oder den
 von ihnen ermächtigten nachgeordneten Verwaltungseinheiten festgesetzt.
 1
@@ -263,7 +263,7 @@ kann bei der zuständigen Amtsleitung Einsprache erhoben werden.
 2
 
 5. Fälligkeit, Verzugszins, Mahngebühren 17)
-§ 6.
+§ 6
 Die Zahlungsfrist für die Gebühren beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von fünf Prozent erhoben werden.
 3
@@ -400,7 +400,8 @@ CHF 130
 CHF 33
 
 Anhang in der Fassung von § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam
-seit 1. 7. 2013, SG 390.110).
+seit 1. 7. 2013) und geändert durch RRB vom 29. 11. 2016 (wirksam seit 18. 12.
+2016; Rektifikation vom 17. 12. 2016).
 1
 
 390.500 Anhang
@@ -502,117 +503,83 @@ Anhang
 4. Unterhalt von Grabstätten
 Grabunterhalt pro Jahr
 
+Saisonbepflanzung inkl.
+Grabunterhalt
+pro Jahr
+
 a)
 b)
 c)
 d)
 
-e)
-
-f)
-
-g)
-
-h)
-
 Urnenreihengrab
 CHF
-54
+58
+CHF 156
 Erdreihengrab
 CHF
-69
+75
+CHF 208
 Kindererdreihengrab
 CHF
-54
-Erdbestattungs-Familiengrab unausgemauert
+58
+CHF 156
+Erdbestattungs-Familiengrab
+unausgemauert
 2 Belegungen
 CHF
-135
+146
+CHF 370
 4 Belegungen
 CHF
-175
+190
+CHF 485
 6 Belegungen
 CHF
-216
-Erdbestattungs-Familiengrab ausgemauert
+234
+CHF 610
+e)
+Ausgemauert
 3 Belegungen
 CHF
-184
+199
+CHF 527
 5 Belegungen
 CHF
-210
+228
+CHF 605
 8 Belegungen
 CHF
-252
+274
+CHF 777
+f)
 Urnen-Familiengrab
 4 Belegungen
 CHF
-93
+101
+CHF 275
 8 Belegungen
 CHF
-145
+157
+CHF 462
+g)
 Urnennischen
 Abt. 1 und 8
 –
+CHF 142
 Abt. 7
 –
+CHF 125
 Abt. 12
 –
+CHF 183
+h)
 Wolfgottesacker
 Kategorie A
 CHF
-242
-Kategorie B
-CHF
-173
-
-Saisonbepflanzung inkl.
-Grabunterhalt
-pro Jahr
-CHF
-CHF
-CHF
-
-144
-192
-144
-
-CHF
-CHF
-CHF
-
-340
-449
-563
-
-CHF
-CHF
-CHF
-
-487
-557
-715
-
-CHF
-CHF
-
-253
-426
-
-CHF
-CHF
-CHF
-
-131
-115
-169
-
-CHF
-CHF
-
-484
-416
-
+262
+CHF 525
+2
 Das Entgelt für den Unterhalt und die Bepflanzung besonderer Grabstätten
 wird aufgrund der Grabausmasse im Einzelfall berechnet und vertraglich
 festgelegt.
@@ -630,8 +597,6 @@ Für die Abräumung von Familiengrabstätten bei Verzicht oder ordentlichem Abla
 Die Grabherrichtung nach einer Bestattung von Urnen bzw. Särgen in eine
 Grabstätte wird aufgrund der Grabausmasse im Einzelfall berechnet und
 wird dem Anmelder des Todesfalles nach der Bestattung in Rechnung gestellt.
-2
-
 3
 
 390.500 Anhang
@@ -714,7 +679,6 @@ Das Entgelt für grössere, von der Norm abweichende Gräber wird durch
 Vereinbarung festgelegt. Es hängt von der Grösse und Lage ab und beträgt
 im Minimum CHF 12 und im Maximum CHF 40 pro Quadratmeter und
 Jahr und deckt auch die Kosten für den Unterhalt des Grünflächenanteils.
-
 2
 
 4
