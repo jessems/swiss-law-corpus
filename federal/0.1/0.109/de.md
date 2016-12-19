@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2016-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160928/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160928-de-pdf-a.pdf"
+version: "2016-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20161220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20161220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 20132
 Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 28. September 2016)
+(Stand am 20. Dezember 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 a)
@@ -1618,7 +1618,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 28. September 201614
+Geltungsbereich am 20. Dezember 201614
 Vertragsstaaten
 
 Ratifikation
@@ -1642,6 +1642,7 @@ Bahamas
 Bahrain
 Bangladesch
 Barbados
+Belarus
 Belgien* **
 Belize
 Benin
@@ -1690,6 +1691,7 @@ Dschibuti
 30. November 2007
 27. Februar
 2013 B
+29. November 2016
 2. Juli
 2009
 2. Juni
@@ -1766,6 +1768,7 @@ Dschibuti
 2008
 29. März
 2013
+29. Dezember 2016
 1. August
 2009
 2. Juli
@@ -1813,7 +1816,7 @@ Dschibuti
 
 30
 
-AS 2014 1119 3269, 2015 3763, 2016 1145 und 3409.
+AS 2014 1119 3269, 2015 3763, 2016 1145 3409 und 2017 33.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1868,6 +1871,7 @@ Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)*
 Kroatien
 Kuba
@@ -1942,6 +1946,7 @@ Kuwait*
 2016
 2. September 2014
 30. September 2015 B
+6. Dezember 2016
 11. Dezember 2008
 15. August
 2007
@@ -2025,6 +2030,8 @@ Kuwait*
 2014
 30. Oktober
 2015
+5. Januar
+2017
 10. Januar
 2009
 3. Mai
@@ -2032,7 +2039,6 @@ Kuwait*
 3. Mai
 2008
 21. September 2013
-
 31
 
 0.109
@@ -2064,6 +2070,7 @@ Mauretanien
 Mauritius*
 Mazedonien
 Mexiko**
+Mikronesien
 Moldau
 Mongolei
 Montenegro
@@ -2122,6 +2129,7 @@ Portugal**
 2010
 29. Dezember 2011
 17. Dezember 2007
+7. Dezember 2016
 21. September 2010
 13. Mai
 2009 B
@@ -2196,6 +2204,8 @@ Portugal**
 2012
 3. Mai
 2008
+6. Januar
+2017
 21. Oktober
 2010
 12. Juni
@@ -2265,6 +2275,7 @@ Ruanda
 Rumänien**
 Russland
 Sambia
+Samoa
 San Marino
 São Tomé und Príncipe
 Saudi-Arabien
@@ -2302,6 +2313,7 @@ Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
+Vietnam
 
 15. Dezember 2008 B
 31. Januar
@@ -2309,6 +2321,7 @@ Vereinigtes Königreich*
 25. September 2012
 1. Februar
 2010
+2. Dezember 2016
 22. Februar
 2008
 5. November 2015 B
@@ -2369,6 +2382,8 @@ Vereinigtes Königreich*
 2010
 8. Juni
 2009
+5. Februar
+2015
 
 14. Januar
 2009
@@ -2378,6 +2393,8 @@ Vereinigtes Königreich*
 2012
 3. März
 2010
+1. Januar
+2017
 3. Mai
 2008
 5. Dezember 2015
@@ -2446,6 +2463,8 @@ Vereinigtes Königreich*
 2010
 8. Juli
 2009
+7. März
+2015
 
 33
 
@@ -2458,21 +2477,19 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Vietnam
+Zentralafrikanische Republik
 Zypern*
 
-5. Februar
+11. Oktober
 27. Juni
 
 Inkrafttreten
 
-2015
+2016
 2011
 
-7. März
+10. November 2016
 27. Juli
-
-2015
 2011
 
 * Vorbehalte und Erklärungen.
