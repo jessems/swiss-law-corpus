@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2016-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160928/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160928-it-pdf-a.pdf"
+version: "2016-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20161220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20161220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 20132
 Strumento di adesione depositato dalla Svizzera il 15 aprile 2014
 Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 28 settembre 2016)
+(Stato 20 dicembre 2016)
 
 Gli Stati parte di questa Convenzione,
 (a) richiamando i principi proclamati nello Statuto delle Nazioni Unite3 che
@@ -1239,7 +1239,7 @@ rispettivi Governi, hanno firmato la presente Convenzione.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 28 settembre 201610
+Campo d’applicazione il 20 dicembre 201610
 Stati partecipanti
 
 Ratifica
@@ -1264,6 +1264,7 @@ Barbados
 Belgio* **
 Belize
 Benin
+Bielorussia
 Bolivia
 Bosnia ed Erzegovina
 Brasile
@@ -1275,6 +1276,7 @@ Cambogia
 Canada*
 Capo Verde
 Ceca, Repubblica**
+Centrafricana, Repubblica
 Cile
 Cina
 Hong Kong*
@@ -1302,6 +1304,7 @@ Comore
 2 luglio
 2 giugno
 5 luglio
+29 novembre
 16 novembre
 12 marzo
 1° agosto
@@ -1313,6 +1316,7 @@ Comore
 11 marzo
 10 ottobre
 28 settembre
+11 ottobre
 29 luglio
 1° agosto
 1° agosto
@@ -1346,6 +1350,7 @@ Entrata in vigore
 2009
 2011
 2012
+2016
 2009
 2010
 2008
@@ -1357,6 +1362,7 @@ Entrata in vigore
 2010
 2011
 2009
+2016
 2008
 2008
 2008
@@ -1384,6 +1390,7 @@ Entrata in vigore
 1° agosto
 2 luglio
 4 agosto
+29 dicembre
 16 dicembre
 11 aprile
 31 agosto
@@ -1395,6 +1402,7 @@ Entrata in vigore
 10 aprile
 9 novembre
 28 ottobre
+10 novembre
 28 agosto
 31 agosto
 31 agosto
@@ -1403,7 +1411,7 @@ Entrata in vigore
 9 giugno
 16 luglio
 
-RU 2014 1119 3269, 2015 3763, 2016 1145 e 3409.
+RU 2014 1119 3269, 2015 3763, 2016 1145 3409 e 2017 33.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1426,6 +1434,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2009
 2011
 2012
+2016
 2009
 2010
 2008
@@ -1437,6 +1446,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2010
 2011
 2009
+2016
 2008
 2008
 2008
@@ -1457,6 +1467,7 @@ Adesione (A)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Cook, Isole
+Corea del Nord
 Corea del Sud*
 Costa d’Avorio
 Costa Rica
@@ -1501,6 +1512,7 @@ Israele*
 2 settembre
 30 settembre
 8 maggio
+6 dicembre
 11 dicembre
 10 gennaio
 1° ottobre
@@ -1547,6 +1559,7 @@ Entrata in vigore
 2014
 2015 A
 2009 A
+2016
 2008
 2014
 2008
@@ -1591,6 +1604,7 @@ Entrata in vigore
 2 ottobre
 30 ottobre
 7 giugno
+5 gennaio
 10 gennaio
 9 febbraio
 31 ottobre
@@ -1635,6 +1649,7 @@ Entrata in vigore
 2014
 2015
 2009
+2017
 2009
 2014
 2008
@@ -1710,6 +1725,7 @@ Marshall, Isole
 Mauritania
 Maurizio*
 Messico**
+Micronesia
 Moldova
 Mongolia
 Montenegro
@@ -1754,6 +1770,7 @@ Papua Nuova Guinea
 3 aprile
 8 gennaio
 17 dicembre
+7 dicembre
 21 settembre
 13 maggio
 2 novembre
@@ -1802,6 +1819,7 @@ Entrata in vigore
 2012 A
 2010
 2007
+2016
 2010
 2009 A
 2009
@@ -1846,6 +1864,7 @@ Entrata in vigore
 3 maggio
 7 febbraio
 3 maggio
+6 gennaio
 21 ottobre
 12 giugno
 2 dicembre
@@ -1890,6 +1909,7 @@ Entrata in vigore
 2012
 2010
 2008
+2017
 2010
 2009
 2009
@@ -1930,6 +1950,7 @@ Romania**
 Ruanda
 Russia
 Saint Vincent e Grenadine
+Samoa
 San Marino
 São Tomé e Príncipe
 Seicelle
@@ -1974,6 +1995,7 @@ Vietnam
 15 dicembre
 25 settembre
 29 ottobre
+2 dicembre
 22 febbraio
 5 novembre
 2 ottobre
@@ -2020,6 +2042,7 @@ Entrata in vigore
 2008 A
 2012
 2010 A
+2016
 2008
 2015 A
 2009
@@ -2073,6 +2096,7 @@ Entrata in vigore
 25 ottobre
 2012
 28 novembre 2010
+1° gennaio 2017
 3 maggio
 2008
 5 dicembre 2015

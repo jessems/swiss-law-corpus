@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2016-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160928-fr-pdf-a.pdf"
+version: "2016-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20161220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20161220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 20131
 Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(Etat le 28 septembre 2016)
+(Etat le 20 décembre 2016)
 
 Les Etats Parties à la présente Convention,
 a)
@@ -1657,7 +1657,7 @@ En foi de quoi les plénipotentiaires soussignés, dûment habilités par leurs 
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 28 septembre 20169
+Champ d’application le 20 décembre 20169
 Etats parties
 
 Ratification
@@ -1681,6 +1681,7 @@ Bahreïn
 Bahamas
 Bangladesh
 Barbade
+Bélarus
 Belgique* **
 Belize
 Bénin
@@ -1701,7 +1702,6 @@ Macao
 Chypre*
 Colombie
 Comores
-Congo (Brazzaville)
 
 18 septembre
 30 novembre
@@ -1721,6 +1721,7 @@ Congo (Brazzaville)
 28 septembre
 30 novembre
 27 février
+29 novembre
 2 juillet
 2 juin
 5 juillet
@@ -1741,7 +1742,6 @@ Congo (Brazzaville)
 27 juin
 10 mai
 16 juin
-2 septembre
 
 9
 
@@ -1767,6 +1767,7 @@ Entrée en vigueur
 2015
 2007
 2013 A
+2016
 2009
 2011
 2012
@@ -1787,7 +1788,6 @@ Entrée en vigueur
 2011
 2011
 2016
-2014
 
 18 octobre
 3 mai
@@ -1807,6 +1807,7 @@ Entrée en vigueur
 28 octobre
 3 mai
 29 mars
+29 décembre
 1er août
 2 juillet
 4 août
@@ -1827,7 +1828,6 @@ Entrée en vigueur
 27 juillet
 9 juin
 16 juillet
-2 octobre
 
 2012
 2008
@@ -1847,6 +1847,7 @@ Entrée en vigueur
 2015
 2008
 2013
+2016
 2009
 2011
 2012
@@ -1867,9 +1868,8 @@ Entrée en vigueur
 2011
 2011
 2016
-2014
 
-RO 2014 1119 3269, 2015 3763, 2016 1145, 3409.
+RO 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1882,7 +1882,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Congo (Brazzaville)
 Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)*
 Costa Rica
 Côte d’Ivoire
@@ -1925,10 +1927,10 @@ Italie
 Jamaïque
 Japon*
 Jordanie
-Kazakhstan
-Kenya
 
+2 septembre
 30 septembre
+6 décembre
 11 décembre
 1er octobre
 10 janvier
@@ -1971,12 +1973,12 @@ Kenya
 30 mars
 20 janvier
 31 mars
-21 avril
-19 mai
 
 Entrée en vigueur
 
+2014
 2015 A
+2016
 2008
 2008
 2014
@@ -2019,10 +2021,10 @@ Entrée en vigueur
 2007
 2014
 2008
-2015
-2008
 
+2 octobre
 30 octobre
+5 janvier
 10 janvier
 31 octobre
 9 février
@@ -2065,10 +2067,10 @@ Entrée en vigueur
 3 mai
 19 février
 3 mai
-21 mai
-18 juin
 
+2014
 2015
+2017
 2009
 2008
 2014
@@ -2111,8 +2113,6 @@ Entrée en vigueur
 2008
 2014
 2008
-2015
-2008
 29
 
 0.109
@@ -2124,6 +2124,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Kazakhstan
+Kenya
 Kiribati
 Koweït*
 Laos
@@ -2143,6 +2145,7 @@ Maroc
 Maurice*
 Mauritanie
 Mexique**
+Micronésie
 Moldova
 Mongolie
 Monténégro
@@ -2166,10 +2169,9 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* **
 Philippines
-Pologne*
-Portugal**
-Pérou
 
+21 avril
+19 mai
 27 septembre
 22 août
 25 septembre
@@ -2189,6 +2191,7 @@ Pérou
 8 janvier
 3 avril
 17 décembre
+7 décembre
 21 septembre
 13 mai
 2 novembre
@@ -2212,14 +2215,13 @@ Pérou
 3 septembre
 14 juin
 15 avril
-25 septembre
-23 septembre
-30 janvier
 
 30
 
 Entrée en vigueur
 
+2015
+2008
 2013 A
 2013 A
 2009
@@ -2239,6 +2241,7 @@ Entrée en vigueur
 2010
 2012 A
 2007
+2016
 2010
 2009 A
 2009
@@ -2262,10 +2265,9 @@ Entrée en vigueur
 2008
 2016
 2008
-2012
-2009
-2008
 
+21 mai
+18 juin
 27 octobre
 21 septembre
 25 octobre
@@ -2285,6 +2287,7 @@ Entrée en vigueur
 7 février
 3 mai
 3 mai
+6 janvier
 21 octobre
 12 juin
 2 décembre
@@ -2308,10 +2311,9 @@ Entrée en vigueur
 3 octobre
 14 juillet
 15 mai
-25 octobre
-23 octobre
-3 mai
 
+2015
+2008
 2013
 2013
 2009
@@ -2331,6 +2333,7 @@ Entrée en vigueur
 2010
 2012
 2008
+2017
 2010
 2009
 2009
@@ -2354,9 +2357,6 @@ Entrée en vigueur
 2008
 2016
 2008
-2012
-2009
-2008
 
 0.109
 
@@ -2367,7 +2367,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pologne*
+Portugal**
+Pérou
 Qatar
+République centrafricaine
 République dominicaine
 République tchèque**
 Roumanie**
@@ -2376,6 +2380,7 @@ Russie
 Rwanda
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Serbie
 Seychelles
@@ -2408,7 +2413,11 @@ Yémen
 Zambie
 Zimbabwe
 
+25 septembre
+23 septembre
+30 janvier
 13 mai
+11 octobre
 18 août
 28 septembre
 31 janvier
@@ -2417,6 +2426,7 @@ Zimbabwe
 15 décembre
 22 février
 29 octobre
+2 décembre
 5 novembre
 31 juillet
 2 octobre
@@ -2451,7 +2461,11 @@ Zimbabwe
 
 Entrée en vigueur
 
+2012
+2009
 2008
+2008
+2016
 2009
 2009
 2011
@@ -2460,6 +2474,7 @@ Entrée en vigueur
 2008 A
 2008
 2010 A
+2016
 2015 A
 2009
 2009
@@ -2492,7 +2507,11 @@ Entrée en vigueur
 2010
 2013 A
 
+25 octobre
+23 octobre
+3 mai
 12 juin
+10 novembre
 17 septembre
 28 octobre
 2 mars
@@ -2501,6 +2520,7 @@ Entrée en vigueur
 14 janvier
 3 mai
 28 novembre
+1er janvier
 5 décembre
 30 août
 1er novembre
@@ -2533,7 +2553,11 @@ Entrée en vigueur
 3 mars
 23 octobre
 
+2012
+2009
 2008
+2008
+2016
 2009
 2009
 2011
@@ -2542,6 +2566,7 @@ Entrée en vigueur
 2009
 2008
 2010
+2017
 2015
 2009
 2009
@@ -2573,7 +2598,6 @@ Entrée en vigueur
 2009
 2010
 2013
-
 31
 
 0.109
@@ -2591,7 +2615,7 @@ Entrée en vigueur
 ** Objections.
 Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
 Suisse, ne sont pas publiées au RO. Les textes originaux peuvent être consultés sous:
-www.untreaty.un.org/ ou obtenus à la DDIP/DFAE, Section des traités internationaux,
+www.untreaty.un.org ou obtenus à la DDIP/DFAE, Section des traités internationaux,
 3003 Berne
 a La Convention ne s’applique pas aux Tokélaou.
 
@@ -2622,14 +2646,15 @@ de la République islamique d’Iran lors de son adhésion à la Convention rela
 droits des personnes handicapées.
 Le Conseil fédéral suisse rappelle qu’indépendamment de l’appellation qui lui est
 donnée, une déclaration constitue une réserve si elle exclut ou modifie l’effet juridique de certaines dispositions du traité auquel elle se rapporte. Le Conseil fédéral
+suisse considère qu’en substance, la déclaration de la République islamique d’Iran
+constitue une réserve à la Convention.
+
 32
 
 Droits des personnes handicapées. Conv.
 
 0.109
 
-suisse considère qu’en substance, la déclaration de la République islamique d’Iran
-constitue une réserve à la Convention.
 Le Conseil fédéral suisse estime que la réserve émise donne prééminence aux règles
 de la République islamique d’Iran sur la Convention. Le Conseil fédéral suisse est
 d’avis que ladite réserve ne précise pas clairement la portée de la dérogation, dans la
