@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.15"
 title: "Règlement de fonctionnement de la commission d'évaluation de la dangerosité"
 lang: "fr"
-version: "2014-01-16"
-source: "https://www.lexfind.ch/tolv/180263/fr"
+version: "2016-12-22"
+source: "https://www.lexfind.ch/tolv/180264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31957"
 format: "pdf"
 ---
@@ -31,17 +31,14 @@ Le présent règlement régit le fonctionnement de la commission d’évaluation
 suisse et d'autres lois fédérales en matière pénale, du 27 août 2009.
 Art. 2 Mandat
 1 La commission est une commission consultative indépendante; elle donne des préavis, mais ne rend pas de décisions.
-2 La commission est saisie par le département de la sécurité et de l'économie (art. 5, al. 1, lettre d, de la loi d'application du code pénal suisse et d'autres lois fédérales en matière
-pénale, du 27 août 2009).
-3 Elle a pour missions :
-a) d’exprimer son point de vue sur la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle et sur la levée d’une telle mesure (art. 62d, al. 2, du code
-pénal suisse);
-b) d’exprimer son point de vue sur la libération conditionnelle de l’exécution d’un internement et sur la réalisation des conditions d’un traitement thérapeutique institutionnel (art.
-64b, al. 2, lettre c, du code pénal suisse);
-c) d’apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, du code pénal suisse, lorsque le département de la sécurité
-et de l'économie ne peut se prononcer d’une manière catégorique sur cette question (art. 75a, al. 1, et 90, al. 4bis, du code pénal suisse);
-d) de donner son point de vue sur la libération conditionnelle d’un mineur condamné à une peine privative de liberté pour une infraction commise alors qu’il avait 16 ans ou plus
-(art. 28, al. 3, de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003).
+2 La commission peut être saisie par :
+a) le département chargé de la sécurité, soit pour lui l'autorité d'exécution compétente désignée par le Conseil d'Etat (art. 4, al. 1, lettre c, chiffre 1, de la loi d'application du code
+pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009);
+b) le Tribunal d'application des peines et des mesures (art. 4, al. 1, lettre c, chiffre 2, de la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 27
+août 2009);
+c) le Tribunal des mineurs (art. 46 de la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009). (1)
+3 Elle exerce les compétences qui lui sont conférées par les articles 4, alinéa 1, et 46 de la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 27 août
+2009.(1)
 
 Chapitre II Organisation et fonctionnement
 Art. 3 Présidence
@@ -95,10 +92,17 @@ E 4 10.15
 
 R de fonctionnement de la commission d'évaluation de la dangerosité
 
-Modification : néant
-
 Date d'adoption
-16.01.2014
 
 Entrée en vigueur
+
 16.01.2014
+
+16.01.2014
+
+22.12.2016
+
+22.12.2016
+
+Modifications :
+1. n.t. : 2/2, 2/3
