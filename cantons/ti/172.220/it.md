@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2016-12-09"
-source: "https://www.lexfind.ch/tolv/123401/it"
+version: "2016-12-23"
+source: "https://www.lexfind.ch/tolv/123405/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -3542,12 +3542,24 @@ Delega a
 Reclamo
 
 Sezione circolazione fino a fr.
-30'000.–
+10’000.–
 Segreteria generale fino a fr.
-50'000.–
-Dipartimento fino a fr. 100'000.–
+30’000.–
+Dipartimento fino a fr. 100’000.–
 
 NO
+
+acquisto abbigliamento ed equipaggiamento personale;
+acquisto, manutenzione e sostituzione di attrezzature e
+acquisto di materiale di consumo specifico delle
+Strutture carcerarie cantonali
+
+CdS
+
+Strutture carcerarie fino a fr. 10’000.– NO
+Divisione della giustizia fino a fr.
+30’000.–
+Dipartimento fino a fr. 100’000.–
 
 Competenza
 originaria
@@ -3557,7 +3569,7 @@ Delega a
 
 Reclamo
 
-fino a fr. 30’000.– DI oltre CdS
+Dipartimento fino a fr. 30’000.–
 
 NO
 
@@ -3615,16 +3627,15 @@ L
 
 19
 
-ogni spesa concernente la scuola aspiranti gendarmi
+spese per corsi di formazione, certificazioni,
+pubblicazioni, materiale scolastico e di consumo per la
+scuola aspiranti
 
 CdS
 
-Ufficiale e caposervizio fino a fr.
-10'000.–
-Comandante fino a fr. 30'000.–
-Dipartimento oltre
-
-NO
+Ufficiale Capoarea fino a fr. 10’000.– NO
+Comandante fino a fr. 30’000.–
+Dipartimento fino a fr. 100’000.–
 
 R
 
@@ -3632,56 +3643,71 @@ R
 
 36
 
-spese corsi di formazione, abbonamenti, pubblicazioni,
-spese ricerca e ricupero persone, arresti, trasporti e
-traslochi, spese varie
+spese corsi di formazione, abbonamenti, pubblicazioni
 
 CdS
 
-Ufficiale e caposervizio fino a fr.
-10'000.–
-Comandante fino a fr. 30'000.–
-Dipartimento oltre
-
-NO
+Ufficiale Capoarea fino a fr. 10’000.– NO
+Comandante fino a fr. 30’000.–
+Dipartimento fino a fr. 100’000.–
 
 R
 
 1.4.2.1.1
 
-40 e 41
+40
 
-acquisto veicoli, apparecchi radio, armi, apparecchi e
-attrezzature, munizioni, carburante, materiale diverso,
-manutenzione veicoli, apparecchi radio e armi
+acquisto e sostituzione equipaggiamento e
+abbigliamento personale, armi e munizioni
 
 CdS
 
-Ufficiale e caposervizio fino a fr.
-10'000.–
-Comandante fino a fr. 30'000.–
-Dipartimento oltre
-
-NO
+Ufficiale Capoarea fino a fr. 10’000.– NO
+Comandante fino a fr. 30’000.–
+Dipartimento fino a fr. 100’000.–
 
 R
 
 1.4.2.1.1
 
-40 e 41
+41
+
+acquisto e manutenzione apparecchi radio, apparecchi e CdS
+attrezzature, materiale diverso
+
+Ufficiale Capoarea fino a fr. 10’000.– NO
+Comandante fino a fr. 30’000.–
+Dipartimento fino a fr. 100’000.–
+
+R
+
+1.4.2.1.1
 
 spese detenuti, rimpatrio stranieri e servizio di
 CdS
 sorveglianza strade nazionali, indennità a interpreti,
 abbonamento e spese rete radioelettrica, partecipazione
-servizio informatica polizia intercantonale
+servizio informatica polizia intercantonale, spese ricerca
+e ricupero persone, arresti, trasporti e traslochi, spese
+varie
 
-Ufficiale e caposervizio fino a fr.
-10'000.–
-Comandante fino a fr. 30'000.–
-Dipartimento oltre
+Ufficiale Capoarea fino a fr. 10’000.– NO
+Comandante fino a fr. 30’000.–
+Dipartimento fino a fr. 100’000.–
 
-NO
+R
+
+1.4.2.1.4
+
+2
+
+acquisto e manutenzione apparecchi tecnici
+
+CdS
+
+Ufficiale Capoarea fino a fr. 10’000.– NO
+Comandante fino a fr. 30’000.–
+Dipartimento fino a fr. 100’000.–
 
 L
 
@@ -3744,6 +3770,20 @@ L
 
 1.5.4.1
 
+20 e 21
+
+decisioni sugli interventi IPU, IR e IU
+
+DI
+
+SMPP
+
+SI
+
+L
+
+1.5.4.1
+
 24
 
 definizione formazioni di intervento e esigenze minime
@@ -3761,20 +3801,6 @@ L
 26
 
 istituzione del servizio di picchetto
-
-CdS
-
-SMPP
-
-NO
-
-L
-
-1.5.4.1
-
-27
-
-fissazione delle indennità di servizio
 
 CdS
 
@@ -3814,13 +3840,13 @@ L
 
 30
 
-definizione delle zone di valutazione
-
 DI
 
 SMPP
 
 NO
+
+definizione delle zone di valutazione
 
 L
 
@@ -3882,6 +3908,20 @@ L
 
 1.5.4.1
 
+37 cpv. 2
+
+richiesta restituzione sussidi cantonali
+
+CdS
+
+SMPP
+
+SI
+
+L
+
+1.5.4.1
+
 38 cpv. 2
 
 pianificazione della realizzazione degli impianti
@@ -3937,6 +3977,22 @@ L
 
 1.5.4.1
 
+47 lett. b
+
+acquisto di materiale d’intervento e equipaggiamento per CdS
+la protezione civile a carico del Cantone
+
+SMPP fino a fr. 10’000.–
+Segreteria generale fino a fr.
+30’000.–
+Dipartimento fino a fr. 100’000.–
+
+SI
+
+L
+
+1.5.4.1
+
 53 lett. a
 
 perseguimento delle infrazioni alla legislazione sulla
@@ -3946,7 +4002,7 @@ DI
 
 SMPP
 
-NO
+SI
 
 R
 
@@ -4291,7 +4347,7 @@ CdS
 
 Sezione enti locali
 
-SI
+NO
 
 L
 
@@ -4370,20 +4426,6 @@ L
 
 2.1.1.2
 
-193 cpv. 3
-
-approvazione delle convenzioni
-
-CdS
-
-Sezione enti locali
-
-NO
-
-L
-
-2.1.1.2
-
 193a cpv. 3
 
 ratifica approvazione, modifica e abrogazione delle
@@ -4421,21 +4463,8 @@ fideiussione solidale
 
 CdS
 
-DI fino a fr. 200’000.–
-
-NO
-
-L
-
-2.1.1.2
-
-205
-
-ratifica risoluzioni apertura crediti di investimento
-
 DI
-
-Sezione enti locali
+fino a fr. 200’000.–
 
 NO
 
@@ -4609,20 +4638,6 @@ R
 
 2.1.4.2.1
 
-7
-
-ratifica risoluzioni apertura crediti di investimento
-
-Sezione enti locali
-
-NO
-
-CdS
-
-R
-
-2.1.4.2.1
-
 9 cpv. 3
 
 autorizzazione alla permanenza in carica degli organi
@@ -4750,12 +4765,6 @@ condono fino a fr. 30’000.–
 
 NO
 
-CdS
-
-Divisione della giustizia
-
-NO
-
 VOLUME 3
 Atto
 
@@ -4782,15 +4791,12 @@ L
 condono di multe, tasse e spese inflitte da autorità
 amministrative
 
-VOLUME 4
+CdS
 
-Atto
+Divisione della giustizia
+fino a fr. 30’000.–
 
-No.
-
-Art.
-
-Oggetto
+NO
 
 Competenza
 originaria
@@ -4800,6 +4806,35 @@ Delega a
 
 Reclamo
 
+Sezione della popolazione
+
+NO
+
+CdS
+
+Divisione della giustizia
+
+NO
+
+VOLUME 4
+Atto
+
+No.
+
+Art.
+
+Oggetto
+
+L
+
+4.1.1.1
+
+31 d
+
+designazione dei sindaci e vicesindaci come Ufficiali
+dello stato civile con esercizio limitato alla sola
+celebrazione delle nozze nei rispettivi comuni di nomina
+
 L
 
 4.1.3.1
@@ -4808,10 +4843,6 @@ L
 
 determinazione dell’ordine di introduzione dei registri
 fondiari definitivi
-
-Divisione della giustizia
-
-NO
 
 L
 
@@ -4924,6 +4955,23 @@ applicazione della legge sul credito al consumo
 CdS
 
 Divisione della giustizia
+
+NO
+
+R
+
+4.2.1.1.2
+
+70 cpv. 2
+
+ogni spesa concernente la ricezione di programmi
+televisivi e radiofonici
+
+CdS
+
+Strutture carcerarie fino a fr. 10’000.–
+Divisione della giustizia fino a fr.
+30’000.–
 
 NO
 
@@ -6439,5 +6487,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
-2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510.
-L’allegato è aggiornato al 9 dicembre 2016.
+2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524.
+L’allegato è aggiornato al 23 dicembre 2016.
