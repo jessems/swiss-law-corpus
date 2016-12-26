@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Änderung vom 21. Dezember 2001 von Artikel 1 des Übereinkommens vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20141001-de-pdf-a.pdf"
+version: "2016-12-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20161227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20161227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. Januar 2004
 In Kraft getreten für die Schweiz am 19. Juli 2004
 
-(Stand am 1. Oktober 2014)
+(Stand am 27. Dezember 2016)
 
 Die Vertragsstaaten des Übereinkommens haben an der zweiten Überprüfungskonferenz, welche vom 11. bis 21. Dezember 2001 statt fand, entschieden, den Artikel 1
 des Übereinkommens3 wie folgt zu ändern, um seinen Anwendungsbereich auf nicht
@@ -88,7 +88,7 @@ die übermässige Leiden verursachen oder unterschiedslos wirken können.
 
 0.515.091.3
 
-Geltungsbereich am 1. Oktober 20146
+Geltungsbereich am 27. Dezember 20166
 Vertragsstaaten
 
 Ratifikation
@@ -97,6 +97,7 @@ Beitritt (B)
 Inkrafttreten
 
 Albanien
+Algerien
 Argentinien
 Australien
 Bangladesch
@@ -120,6 +121,7 @@ Estland
 Finnland
 Frankreich
 Georgien
+Grenada
 Griechenland
 Guatemala
 Guinea-Bissau
@@ -134,6 +136,8 @@ Japan
 
 12. Mai
 2006 B
+6. Mai
+2015
 25. Februar
 2004 B
 3. Dezember 2002
@@ -172,6 +176,7 @@ Japan
 10. Dezember 2002
 8. Juni
 2009 B
+10. Dezember 2014
 26. November 2004
 13. Februar
 2009 B
@@ -190,6 +195,7 @@ Japan
 2003
 
 12. November 2006
+6. November 2015
 25. August
 2004
 18. Mai
@@ -229,6 +235,8 @@ Japan
 18. Mai
 2004
 8. Dezember 2009
+10. Juni
+2015
 26. Mai
 2005
 13. August
@@ -253,9 +261,8 @@ Japan
 
 6
 
-AS 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879, 2013 1273 und 2014 3283.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2004 3953, 2006 815, 2007 3753, 2008 663, 2009 3879, 2013 1273, 2014 3283 und
+2017 43. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 3
 
@@ -276,6 +283,7 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
+Lesotho
 Lettland
 Liberia
 Liechtenstein
@@ -288,7 +296,7 @@ Moldau
 Montenegro
 Neuseeland
 Nicaragua
-Niederlandea
+Niederlande a
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Niger
@@ -327,6 +335,8 @@ Türkei
 2007
 24. Mai
 2013 B
+25. April
+2016 B
 23. April
 2003 B
 16. September 2005 B
@@ -361,6 +371,8 @@ Türkei
 17. April
 2008
 24. November 2013
+25. Oktober
+2016
 18. Mai
 2004
 16. März
@@ -511,15 +523,11 @@ Vereinigte Staaten
 21. Juli
 2009
 
-*
-
-a
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Für das Königreich in Europa.
+a Für das Königreich in Europa.
 
 5
 
