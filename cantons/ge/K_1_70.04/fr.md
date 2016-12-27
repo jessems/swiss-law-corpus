@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.04"
 title: "Règlement du conseil du développement durable"
 lang: "fr"
-version: "2014-03-19"
-source: "https://www.lexfind.ch/tolv/173139/fr"
+version: "2016-12-28"
+source: "https://www.lexfind.ch/tolv/173140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31209"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 12 mars 2014
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 3 de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997;
-vu la loi sur l'action publique en vue d'un développement durable (Agenda 21), du 23 mars 2001,
+vu la loi sur l'action publique en vue d'un développement durable (Agenda 21), du 12 mai 2016, (1)
 arrête :
 Art. 1 Compétences et rattachement
 1 Le conseil du développement durable (ci-après : conseil), institué par la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997, est rattaché au
@@ -28,11 +28,13 @@ département présidentiel qui agit en coordination avec le département chargé
 2 Il est une instance consultative, qui exerce des compétences en matière de développement durable et de protection de l’environnement.
 3 En matière de développement durable, le conseil est chargé de favoriser la concertation, la motivation et la participation de la société civile dans la perspective d’un développement
 durable. Il exerce notamment les compétences suivantes :
-a) il est consulté par le Conseil d’Etat avant le dépôt d’un projet modifiant la loi sur l’action publique en vue d’un développement durable (Agenda 21), du 23 mars 2001;
-b) il est associé à l’élaboration du calendrier de législature prévu par la loi;
-c) il participe à l’évaluation sur la mise en œuvre de la stratégie en vue d’un développement durable;
-d) il participe à l’attribution annuelle de la bourse, du prix et de la distinction du développement durable. Les modalités d'attribution des prix ainsi que l'organisation du concours
-sont fixés par le Conseil d'Etat.
+a) il est consulté par le Conseil d’Etat avant le dépôt d’un projet modifiant la loi sur l’action publique en vue d’un développement durable (Agenda 21), du 12 mai 2016;
+b) il est associé à l'élaboration du concept cantonal du développement durable et du plan d'actions visés respectivement aux articles 4 et 5 de la loi sur l’action publique en vue
+d’un développement durable (Agenda 21), du 12 mai 2016;
+c) il participe à l'évaluation de la mise en œuvre du plan d'actions;
+d) il peut faire toute proposition qu'il jugerait utile en la matière à l'intention du Conseil d'Etat;
+e) il participe à l’attribution annuelle de la bourse, du prix et de la distinction du développement durable. Les modalités d'attribution des prix ainsi que l'organisation du concours
+sont fixées par le Conseil d'Etat.(1)
 4 En matière environnementale, le conseil a les compétences suivantes :
 a) assister le Conseil d’Etat dans l’élaboration du concept cantonal de la protection de l’environnement et, cas échéant, des plans de mesures associés;
 b) donner des avis et formuler des propositions sur toutes les questions relatives à la politique cantonale environnementale qui lui sont soumises par le Conseil d’Etat.
@@ -76,10 +78,17 @@ K 1 70.04
 
 R du conseil du développement durable
 
-Modification : néant
-
 Date d'adoption
-12.03.2014
 
 Entrée en vigueur
+
+12.03.2014
+
 19.03.2014
+
+21.12.2016
+
+28.12.2016
+
+Modifications :
+1. n.t. : 2°cons., 1/3
