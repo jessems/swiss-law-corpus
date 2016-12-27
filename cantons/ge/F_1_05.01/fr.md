@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement sur l’organisation de la police"
 lang: "fr"
-version: "2016-11-17"
-source: "https://www.lexfind.ch/tolv/179330/fr"
+version: "2016-12-28"
+source: "https://www.lexfind.ch/tolv/179331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -171,12 +171,13 @@ Art. 23 Dispositions transitoires
 Grades
 
 1 Le département veille à ce que, d'ici au 31 décembre 2016 au plus tard, les grades prévus à l’article 5 deviennent effectifs.
+2 Le délai mentionné à l’alinéa 1 est prolongé jusqu’au 31 mars 2017. (2)
 Vidéosurveillance
 
-2 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, les locaux fréquentés par les personnes placées sous la garde de la police soient équipés de caméras en nombre
-suffisant.
-3 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, la capacité du système soit suffisante pour garantir la conservation des images enregistrées pendant 100 jours au
-moins.
+3 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, les locaux fréquentés par les personnes placées sous la garde de la police soient équipés de caméras en nombre
+suffisant.(2)
+4 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, la capacité du système soit suffisante pour garantir la conservation des images enregistrées pendant 100 jours au
+moins.(2)
 
 RSG
 
@@ -195,8 +196,11 @@ Entrée en vigueur
 01.05.2016
 
 17.11.2016
+21.12.2016
 
 17.11.2016
+28.12.2016
 
-Modification :
+Modifications :
 1. a. : 9 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/14/2016)
+2. n. : (d. : 23/2-3 >> 23/3-4) 23/2
