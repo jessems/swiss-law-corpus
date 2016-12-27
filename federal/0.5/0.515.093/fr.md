@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convention du 30 mai 2008 sur les armes à sous-munitions"
 lang: "fr"
-version: "2015-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150917/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150917-fr-pdf-a.pdf"
+version: "2016-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20161228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20161228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 16 mars 20121
 Instrument de ratification déposé par la Suisse le 17 juillet 2012
 Entrée en vigueur pour la Suisse le 1er janvier 2013
 
-(Etat le 17 septembre 2015)
+(Etat le 28 décembre 2016)
 
 Les Etats parties à la présente Convention,
 profondément préoccupés par le fait que les populations civiles et les personnes
@@ -882,7 +882,6 @@ Textes authentiques
 
 Les textes de la présente Convention rédigés en anglais, arabe, chinois, espagnol,
 français et russe sont également authentiques.
-
 (Suivent les signatures)
 
 19
@@ -891,7 +890,7 @@ français et russe sont également authentiques.
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-Champ d’application le 17 septembre 20155
+Champ d’application le 28 décembre 20165
 Etats parties
 
 Ratification
@@ -923,7 +922,8 @@ Congo (Brazzaville)
 Costa Rica
 Croatie
 Côte d’Ivoire
-Danemarka
+Cuba
+Danemark a
 El Salvador*
 Equateur
 Espagne
@@ -935,7 +935,6 @@ Guatemala
 Guinée
 Guinée-Bissau
 Guyana
-Honduras
 
 8 septembre
 28 mai
@@ -963,6 +962,7 @@ Honduras
 28 avril
 17 août
 12 mars
+6 avril
 12 février
 10 janvier
 11 mai
@@ -975,7 +975,6 @@ Honduras
 21 octobre
 29 novembre
 31 octobre
-21 mars
 
 5
 
@@ -1009,6 +1008,7 @@ Entrée en vigueur
 2011
 2009
 2012
+2016 A
 2010
 2011
 2010
@@ -1021,7 +1021,6 @@ Entrée en vigueur
 2014
 2010
 2014 A
-2012
 
 1er mars
 1er novembre
@@ -1049,6 +1048,7 @@ Entrée en vigueur
 1er octobre
 1er août
 1er septembre
+1er octobre
 1er août
 1er juillet
 1er novembre
@@ -1061,7 +1061,6 @@ Entrée en vigueur
 1er avril
 1er mai
 1er avril
-1er septembre
 
 2012
 2015
@@ -1089,6 +1088,7 @@ Entrée en vigueur
 2011
 2010
 2012
+2016
 2010
 2011
 2010
@@ -1101,9 +1101,8 @@ Entrée en vigueur
 2015
 2011
 2015
-2012
 
-RO 2012 5385, 2013 2093, 2015 697 3841.
+RO 2012 5385, 2013 2093, 2015 697 3841, 2017 45.
 Une version du champ d´application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1118,6 +1117,7 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Honduras
 Hongrie
 Iles Cook
 Iraq
@@ -1135,6 +1135,7 @@ Macédoine
 Malawi
 Mali
 Malte
+Maurice
 Mauritanie
 Mexique
 Moldova
@@ -1145,7 +1146,8 @@ Nauru
 Nicaragua
 Niger
 Norvège*
-Nouvelle-Zélandeb
+Nouvelle-Zélande b
+Palaos
 Palestine
 Panama
 Paraguay
@@ -1160,10 +1162,8 @@ République dominicaine
 République tchèque
 Rwanda
 Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Siège*
-Saint-Vincent-et-les Grenadines
 
+21 mars
 3 juillet
 23 août
 14 mai
@@ -1181,6 +1181,7 @@ Saint-Vincent-et-les Grenadines
 7 octobre
 30 juin
 24 septembre
+1er octobre
 1er février
 6 mai
 16 février
@@ -1192,12 +1193,14 @@ Saint-Vincent-et-les Grenadines
 2 juin
 3 décembre
 22 décembre
+19 avril
 2 janvier
 29 novembre
 12 mars
 23 février
 
 2012
+2012
 2011
 2013
 2008
@@ -1214,6 +1217,7 @@ Saint-Vincent-et-les Grenadines
 2009
 2010
 2009
+2015 A
 2012
 2009
 2010
@@ -1225,11 +1229,13 @@ Saint-Vincent-et-les Grenadines
 2009
 2008
 2009
+2016
 2015 A
 2010
 2015
 2011
 
+1er septembre
 1er janvier
 1er février
 1er novembre
@@ -1247,6 +1253,7 @@ Saint-Vincent-et-les Grenadines
 1er août
 1er décembre
 1er août
+1er avril
 1er août
 1er août
 1er août
@@ -1258,11 +1265,13 @@ Saint-Vincent-et-les Grenadines
 1er août
 1er août
 1er août
+1er octobre
 1er juillet
 1er mai
 1er septembre
 1er août
 
+2012
 2013
 2012
 2013
@@ -1280,6 +1289,7 @@ Saint-Vincent-et-les Grenadines
 2010
 2010
 2010
+2016
 2012
 2010
 2010
@@ -1291,6 +1301,7 @@ Saint-Vincent-et-les Grenadines
 2010
 2010
 2010
+2016
 2015
 2011
 2015
@@ -1305,9 +1316,6 @@ Saint-Vincent-et-les Grenadines
 22 septembre
 25 août
 13 septembre
-10 juillet
-3 décembre
-29 octobre
 
 2011
 2012
@@ -1318,9 +1326,6 @@ Saint-Vincent-et-les Grenadines
 2011
 2015
 2013 A
-2009
-2008
-2010
 
 1er août
 1er mars
@@ -1331,9 +1336,6 @@ Saint-Vincent-et-les Grenadines
 1er mars
 1er février
 1er mars
-1er août
-1er août
-1er mai
 
 2011
 2013
@@ -1344,9 +1346,6 @@ Saint-Vincent-et-les Grenadines
 2012
 2016
 2014
-2010
-2010
-2011
 21
 
 0.515.093
@@ -1358,6 +1357,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
 Samoa
 Seychelles
 Sierra Leone
@@ -1375,6 +1377,9 @@ Tunisie
 Uruguay
 Zambie
 
+10 juillet
+3 décembre
+29 octobre
 28 avril
 20 mai
 3 décembre
@@ -1394,6 +1399,9 @@ Zambie
 
 Entrée en vigueur
 
+2009
+2008
+2010
 2010
 2010
 2008
@@ -1411,6 +1419,9 @@ Entrée en vigueur
 2009
 2009
 
+1er août
+1er août
+1er mai
 1er octobre
 1er novembre
 1er août
@@ -1428,6 +1439,9 @@ Entrée en vigueur
 1er août
 1er août
 
+2010
+2010
+2011
 2010
 2010
 2010
