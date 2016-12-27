@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Übereinkommen vom 30. Mai 2008 über Streumunition"
 lang: "de"
-version: "2015-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150917/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150917-de-pdf-a.pdf"
+version: "2016-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20161228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20161228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 16. März 20122
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Juli 2012
 Für die Schweiz in Kraft getreten am 1. Januar 2013
 
-(Stand am 17. September 2015)
+(Stand am 28. Dezember 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 tief besorgt darüber, dass die Zivilbevölkerung und einzelne Zivilpersonen weiterhin die Hauptleidtragenden von bewaffneten Konflikten sind;
@@ -859,7 +859,7 @@ Schweiz: Depositar
 
 Streumunition. Übereink.
 
-Geltungsbereich am 17. September 201510
+Geltungsbereich am 28. Dezember 201610
 Vertragsstaaten
 
 Ratifikation
@@ -886,7 +886,7 @@ Costa Rica
 Côte d’Ivoire
 Deutschland
 Dominikanische Republik
-Dänemarka
+Dänemark a
 Ecuador
 El Salvador*
 Fidschi
@@ -907,7 +907,6 @@ Japan
 Kamerun
 Kanada*
 Kap Verde
-Kolumbien*
 
 8. September 2011
 16. Juni
@@ -976,7 +975,6 @@ Kolumbien*
 2015
 19. Oktober
 2010
-10. September 2015
 
 1. März
 2012
@@ -1050,12 +1048,12 @@ Kolumbien*
 1. September 2015
 1. Mai
 2011
-1. März
-2016
 
 10
 
-AS 2012 5385, 2013 2093, 2015 697 und 3841. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2012 5385, 2013 2093, 2015 697 3841 und 2017 45.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1070,9 +1068,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kolumbien*
 Komoren
 Kongo (Brazzaville)
 Kroatien
+Kuba
 Laos
 Lesotho
 Libanon
@@ -1083,6 +1083,7 @@ Malawi
 Mali
 Malta
 Mauretanien
+Mauritius
 Mazedonien
 Mexiko
 Moldau
@@ -1090,7 +1091,7 @@ Monaco
 Montenegro
 Mosambik
 Nauru
-Neuseelandb
+Neuseeland b
 Nicaragua
 Niederlande
 Karibische Gebiete (Bonaire,
@@ -1099,6 +1100,7 @@ Niger
 Norwegen*
 Österreich
 Palästina
+Palau
 Panama
 Paraguay
 Peru
@@ -1111,16 +1113,15 @@ Schweden
 Schweiz*
 Senegal
 Seychellen
-Sierra Leone
-Slowakei
-Slowenien
-Somalia
 
+10. September 2015
 28. Juli
 2010
 2. September 2014
 17. August
 2009
+6. April
+2016 B
 18. März
 2009
 28. Mai
@@ -1139,6 +1140,8 @@ Somalia
 24. September 2009
 1. Februar
 2012
+1. Oktober
+2015 B
 8. Oktober
 2009
 6. Mai
@@ -1157,12 +1160,16 @@ Somalia
 23. Februar
 2011
 
+1. März
+2016
 1. Januar
 2011
 1. März
 2015
 1. August
 2010
+1. Oktober
+2016
 1. August
 2010
 1. November 2010
@@ -1179,6 +1186,8 @@ Somalia
 2010
 1. August
 2012
+1. April
+2016
 1. August
 2010
 1. August
@@ -1208,6 +1217,8 @@ Somalia
 2009
 2. Januar
 2015 B
+19. April
+2016
 29. November 2010
 12. März
 2015
@@ -1230,12 +1241,6 @@ Somalia
 2011
 20. Mai
 2010
-3. Dezember 2008
-24. Juli
-2015 B
-19. August
-2009
-30. September 2015
 
 1. August
 2011
@@ -1247,6 +1252,8 @@ Somalia
 2010
 1. Juli
 2015
+1. Oktober
+2016
 1. Mai
 2011
 1. September 2015
@@ -1268,14 +1275,6 @@ Somalia
 1. Februar
 2012
 1. November 2010
-1. August
-2010
-1. Januar
-2016
-1. August
-2010
-1. März
-2016
 
 22
 
@@ -1290,6 +1289,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sierra Leone
+Slowakei
+Slowenien
+Somalia
 Spanien
 St. Kitts und Nevis
 St. Vincent und die Grenadinen
@@ -1305,6 +1308,12 @@ Uruguay
 Vereinigtes Königreich
 Insel Man
 
+3. Dezember 2008
+24. Juli
+2015 B
+19. August
+2009
+30. September 2015
 17. Juni
 2009
 13. September 2013 B
@@ -1328,6 +1337,14 @@ Insel Man
 21. Februar
 2014
 
+1. August
+2010
+1. Januar
+2016
+1. August
+2010
+1. März
+2016
 1. August
 2010
 1. März
