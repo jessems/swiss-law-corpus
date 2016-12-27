@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convenzione del 30 maggio 2008 sulle munizioni a grappolo"
 lang: "it"
-version: "2015-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150917/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150917-it-pdf-a.pdf"
+version: "2016-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20161228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20161228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 16 marzo 20122
 Ratificata con strumenti depositati dalla Svizzera il 17 luglio 2012
 Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-(Stato 17 settembre 2015)
+(Stato 28 dicembre 2016)
 
 Gli Stati Parte della presente Convenzione,
 profondamente preoccupati dal fatto che le popolazioni civili e i civili continuano a
@@ -313,8 +313,8 @@ uno Stato Parte ha conservato, acquisito o trasferito munizioni a grappolo o sub
 più tardi il 30 aprile dell’anno successivo.
 Art. 4
 
-Rimozione e distruzione dei residuati di munizioni a grappolo
-ed educazione alla riduzione dei rischi
+Rimozione e distruzione dei residuati di munizioni a grappolo ed
+educazione alla riduzione dei rischi
 
 1. Ciascuno Stato Parte si impegna a rimuovere e distruggere, o a provvedere alla
 rimozione e alla distruzione dei residuati di munizioni a grappolo situati nelle aree
@@ -611,8 +611,8 @@ ogni anno.
 Stati Parte.
 Art. 8
 
-Aiuto e chiarimenti relativi all’osservanza delle disposizioni
-della Convenzione
+Aiuto e chiarimenti relativi all’osservanza delle disposizioni della
+Convenzione
 
 1. Gli Stati Parte concordano di consultarsi e cooperare ai fini dell’applicazione
 delle disposizioni della presente Convenzione, e di lavorare animati da uno spirito di
@@ -878,7 +878,7 @@ I testi della presente Convenzione redatti nelle lingue inglese, araba, cinese, 
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d’applicazione il 17 settembre 20156
+Campo d’applicazione il 28 dicembre 20166
 Stati Parte
 
 Ratifica
@@ -911,7 +911,8 @@ Cook, Isole
 Costa d’Avorio
 Costa Rica
 Croazia
-Danimarcaa
+Cuba
+Danimarca a
 Dominicana, Repubblica
 Ecuador
 El Salvador*
@@ -922,7 +923,6 @@ Ghana
 Giappone
 Grenada
 Guatemala
-Guinea
 
 8 settembre
 16 giugno
@@ -951,6 +951,7 @@ Guinea
 12 marzo
 28 aprile
 17 agosto
+6 aprile
 12 febbraio
 20 dicembre
 11 maggio
@@ -962,7 +963,6 @@ Guinea
 14 luglio
 29 giugno
 3 novembre
-21 ottobre
 
 6
 
@@ -997,6 +997,7 @@ Entrata in vigore
 2012
 2011
 2009
+2016 A
 2010
 2011
 2010
@@ -1008,7 +1009,6 @@ Entrata in vigore
 2009
 2011 A
 2010
-2014
 
 1° marzo
 2012
@@ -1056,6 +1056,8 @@ Entrata in vigore
 2011
 1° agosto
 2010
+1° ottobre
+2016
 1° agosto
 2010
 1° giugno
@@ -1075,12 +1077,10 @@ Entrata in vigore
 1° dicembre 2011
 1° maggio
 2011
-1° aprile
-2015
 
-RU 2012 5385, 2013 2093, 2015 697 e 3841.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2012 5385, 2013 2093, 2015 697 3841 e 2017 45.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.515.093
 
@@ -1093,6 +1093,7 @@ Adesione (A)
 
 Entrata in vigore
 
+Guinea
 Guinea-Bissau
 Guyana
 Honduras
@@ -1111,6 +1112,7 @@ Malawi
 Mali
 Malta
 Mauritania
+Maurizio
 Messico
 Moldova
 Monaco
@@ -1120,8 +1122,9 @@ Nauru
 Nicaragua
 Niger
 Norvegia*
-Nuova Zelandab
+Nuova Zelanda b
 Paesi Bassi
+Palau
 Palestina
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
@@ -1135,10 +1138,8 @@ Ruanda
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
-San Marino
-Santa Sede*
-Seicelle
 
+21 ottobre
 29 novembre
 31 ottobre
 21 marzo
@@ -1157,6 +1158,7 @@ Seicelle
 30 giugno
 24 settembre
 1° febbraio
+1° ottobre
 6 maggio
 16 febbraio
 21 settembre
@@ -1168,8 +1170,10 @@ Seicelle
 3 dicembre
 22 dicembre
 23 febbraio
+19 aprile
 2 gennaio
 
+2014
 2010
 2014 A
 2012
@@ -1188,6 +1192,7 @@ Seicelle
 2010
 2009
 2012
+2015 A
 2009
 2010
 2010
@@ -1199,8 +1204,11 @@ Seicelle
 2008
 2009
 2011
+2016
 2015 A
 
+1° aprile
+2015
 1° maggio
 2011
 1° aprile
@@ -1230,6 +1238,8 @@ Seicelle
 2010
 1° agosto
 2012
+1° aprile
+2016
 1° agosto
 2010
 1° agosto
@@ -1251,6 +1261,8 @@ Seicelle
 2010
 1° agosto
 2011
+1° ottobre
+2016
 1° luglio
 2015
 
@@ -1265,9 +1277,6 @@ Seicelle
 13 settembre
 29 ottobre
 28 aprile
-10 luglio
-3 dicembre
-20 maggio
 
 2011
 2010
@@ -1279,9 +1288,6 @@ Seicelle
 2015
 2013 A
 2010
-2010
-2009
-2008
 2010
 
 1° agosto
@@ -1302,11 +1308,6 @@ Seicelle
 2011
 1° ottobre
 2010
-1° agosto
-2010
-1° agosto
-2010
-1° novembre 2010
 21
 
 0.515.093
@@ -1318,6 +1319,9 @@ Stati Parte
 Ratifica
 Adesione (A)
 
+San Marino
+Santa Sede*
+Seicelle
 Senegal
 Sierra Leone
 Slovacchia
@@ -1335,6 +1339,9 @@ Ungheria
 Uruguay
 Zambia
 
+10 luglio
+3 dicembre
+20 maggio
 3 agosto
 3 dicembre
 24 luglio
@@ -1359,6 +1366,9 @@ b
 
 Entrata in vigore
 
+2009
+2008
+2010
 2011
 2008
 2015 A
@@ -1376,6 +1386,11 @@ Entrata in vigore
 2009
 2009
 
+1° agosto
+2010
+1° agosto
+2010
+1° novembre 2010
 1° febbraio 2012
 1° agosto
 2010
@@ -1408,7 +1423,7 @@ Le riserve e dichiarazioni non sono pubblicate RU, eccetto quelle della Svizzera
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non si applica alle isole Faeröer
+La Conv. non si applica alle Isole Faeröer
 La Conv. non si applica a Tokelau.
 
 Dichiarazione
