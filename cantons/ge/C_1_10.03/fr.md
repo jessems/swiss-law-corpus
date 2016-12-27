@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2016-10-12"
-source: "https://www.lexfind.ch/tolv/171220/fr"
+version: "2016-12-28"
+source: "https://www.lexfind.ch/tolv/171221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -70,6 +70,8 @@ de travail élargis reçoivent un mandat définissant leur composition, l’obje
 validés par le président.
 5 Le président représente la commission au sein et à l’extérieur du département.
 6 Les membres de la commission saisissent celle-ci pour toute question pertinente liée à son champ d’activité. Ils assurent le lien et/ou font valoir les intérêts du milieu représenté.
+7 En référence à l’article 14, alinéa 3, de la loi sur les commissions officielles, du 18 septembre 2009, afin de favoriser une réflexion partagée, le président peut communiquer aux
+membres de la commission des documents contenant des informations sur les travaux de la commission, transmissibles à leurs réseaux de collaboration.(9)
 Art. 4 (8) Rémunération
 Les membres de la commission sont rémunérés conformément au règlement sur les commissions officielles, du 10 mars 2010.
 
@@ -97,10 +99,10 @@ Art. 6 (8) Communication de données
 1 La direction des systèmes d'information et le service écoles-médias sont autorisés à communiquer les données personnelles des élèves aux entités suivantes :
 a) aux directions générales des degrés d'enseignement;
 b) aux directions des établissements et écoles;
+
 c) aux autres offices et services du département pour autant que l’accomplissement de leur mission l’exige;
 d) à la centrale de compensation du Département fédéral des finances.
 2 Ils peuvent aussi communiquer ces données aux entités ou personnes suivantes, aux conditions ci-dessous :
-
 a) aux communes pour les prestations qu’elles servent aux élèves ou à leurs parents;
 b) aux écoles privées pour leur mission d’enseignement;
 c) aux entreprises de formation pour leur mission d'enseignement;
@@ -196,6 +198,10 @@ R d’application de certaines dispositions de la loi sur l’instruction publiq
 27.01.2016
 12.10.2016
 
+21.12.2016
+
+28.12.2016
+
 Modifications :
 1. n. : (d. : chap. III-IV >> chap. IV-V) chap. III, section 1 du chap. III, ( d. : 15-18 >> 20-23) 15, 16, section 2 du chap. III, 17, 18, section 3 du chap. III, 19
 2. n.t. : rectification selon 7C/1, B 2 05 (18/1c)
@@ -207,3 +213,4 @@ Modifications :
 8. n. : (d. : chap. I-III >> chap. II-IV) chap. I, ( d. : 1-9 >> 5-13) 1, 2, 3, 4;
 n.t. : 1°cons.;
 a. : 11/2 (d. : 11/3 >> 11/2)
+9. n. : 3/7
