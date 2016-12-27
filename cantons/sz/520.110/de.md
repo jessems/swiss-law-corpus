@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.110"
 title: "Polizeigesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82899/de"
+version: "2016-12-28"
+source: "https://www.lexfind.ch/tolv/82902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16792"
 format: "pdf-layout"
 ---
@@ -263,13 +263,20 @@ Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fer
 
 ###### § 19a[^23] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-<sup>1</sup> Die Kantonspolizei kann die Massnahmen nach Art. 4 – 9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^24] anordnen.
+<sup>1</sup> Das zuständige Departement entscheidet über die Bewilligungspflicht von Spielen der Klubs unterer Ligen und anderer Sportarten gemäss Art. 3a Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (Hooligan-Konkordat).[^24]
 
-<sup>2</sup> Das Verfahren richtet sich im Übrigen nach dem Verwaltungsrechtspflegegesetz[^25]. Vorbehalten bleiben die Verfahrensbestimmungen und Meldepflichten nach Art. 12 und 13 des Konkordats.
+<sup>2</sup> Die Kantonspolizei ist zuständig für:
 
-<sup>3</sup> Die betroffene Person kann innert zehn Tagen seit Anordnung des Polizeigewahrsams nach Art. 8 des Konkordats beim Zwangsmassnahmengericht die Überprüfung der Rechtmässigkeit des Freiheitsentzuges verlangen.
+- a) die Erteilung von Bewilligungen und weitere Anordnungen nach Art. 3a des Hooligan-Konkordats nach Anhörung der betroffenen Bezirke und Gemeinden;
+- b) die Ermächtigung von privaten Sicherheitsunternehmen zu Durchsuchungen nach Art. 3b Abs. 2 des Hooligan-Konkordats;
+- c) die Anordnung und den Vollzug von Massnahmen nach Art. 4 – 9 des Hooligan-Konkordats;
+- d) die Weitergabe und Entgegennahme von Meldungen über Rayonverbote nach Art. 4 Abs. 3 und 4 sowie Art. 5 Abs. 2 des Hooligan-Konkordats;
+- e) die weiteren Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen gemäss dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS);[^25]
+- f) den Antrag auf Ausreisebeschränkung nach Art. 24c BWIS.
 
-<sup>4</sup> Die Kantonspolizei vollzieht die weiteren Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen gemäss dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^26]. Sie kann die Ausreisebeschränkung nach Art. 24c BWIS beantragen.
+<sup>3</sup> Das Verfahren richtet sich vorbehältlich der Verfahrensbestimmungen von Art. 12 f. des Hooligan-Konkordats nach dem Verwaltungsrechtspflegegesetz.[^26] Die betroffene Person kann innert zehn Tagen seit Anordnung des Polizeigewahrsams nach Art. 8 Abs. 5 und Art. 9 Abs. 4 des Hooligan-Konkordats beim Zwangsmassnahmengericht die Überprüfung der Rechtmässigkeit des Freiheitsentzuges verlangen.
+
+<sup>4</sup> Die Kantonspolizei und die zuständigen Strafbehörden melden dem Bundesamt für Polizei (fedpol) ihre Anordnungen gemäss Art. 13 Abs. 3 des Hooligan-Konkordats. Die Strafbehörden bringen der Kantonspolizei ihre Strafentscheide zur Kenntnis.
 
 ###### § 19b[^27] Massnahmen bei häuslicher Gewalt
 
@@ -383,7 +390,7 @@ Mit dem Inkrafttreten dieses Erlasses wird die Verordnung betreffend das Polizei
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^30]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153e), vom 28. Juni 2007 (GS 21-131) vom 17. März 2010 (GS 22-97), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14i), vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61c) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153e), vom 28. Juni 2007 (GS 21-131) vom 17. März 2010 (GS 22-97), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14i), vom 12. Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61c), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 19. Oktober 2016 (KRB über den Beitritt zum geänderten Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen, GS 24-80a).
 [^2]: Neu eingefügt am 17. März 2010.
 [^3]: BBl 2008 9061; Rahmenbeschluss 2006/960/JI des EU-Rates vom 18. Dezember 2006 über die Vereinfachung des Austausches von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union (ABl. L 386 vom 29. Dezember 2006, berichtigt durch ABl. L 75 vom 15. März 2007).
 [^4]: Überschrift in der Fassung vom 17. März 2010.
@@ -405,11 +412,11 @@ Mit dem Inkrafttreten dieses Erlasses wird die Verordnung betreffend das Polizei
 [^20]: Abs. 1 Bst. f in der Fassung vom 17. März 2010.
 [^21]: Abs. 3 in der Fassung vom 17. März 2010; Abs. 4 in der Fassung vom 14. September 2011.
 [^22]: Bst. c und d (neu) in der Fassung vom 28. Juni 2007; Bst. b in der Fassung vom 12. Dezember 2012.
-[^23]: Abs. 1 bis 4 in der Fassung vom 17. März 2010.
+[^23]: Abs. 1 bis 4 in der Fassung vom 19. Oktober 2016.
 [^24]: SRSZ 520.230.1.
-[^25]: SRSZ 234.110.
-[^26]: SR 120.
+[^25]: SR 120.
+[^26]: SRSZ 234.110.
 [^27]: Abs. 1 bis 5 in der Fassung vom 17. März 2010; Abs. 6 in der Fassung vom 14. September 2011.
 [^28]: GS 14-720.
 [^29]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^30]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 sind am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569), vom 17. März 2010 teilweise (§§ 2a, 3, 4 Abs. 1 und 3 – 5, 4a, 4b, 4c, 9a Abs. 1 – 3, 9c, 15 Abs. 1 Bst. f, 17 Abs. 4, 19a Abs. 1 – 2 und 4, 19b Abs. 1 – 3 und 5 – 6) am 1. Juni 2010 (Abl 2010 1139) sowie die restlichen Bestimmungen am 1. Januar 2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^30]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 sind am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569), vom 17. März 2010 teilweise (§§ 2a, 3, 4 Abs. 1 und 3 – 5, 4a, 4b, 4c, 9a Abs. 1 – 3, 9c, 15 Abs. 1 Bst. f, 17 Abs. 4, 19a Abs. 1 – 2 und 4, 19b Abs. 1 – 3 und 5 – 6) am 1. Juni 2010 (Abl 2010 1139) sowie die restlichen Bestimmungen am 1. Januar 2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 12. Dezember 2012 am 1. Januar 2013 (Abl 2013 813), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 19. Oktober 2016 am 28. Dezember 2016 (Abl 2017 83) in Kraft getreten.
