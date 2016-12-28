@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2015-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20150930/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20150930-it-pdf-a.pdf"
+version: "2016-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20161229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20161229-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,29 +21,29 @@ Approvato dall’Assemblea federale il 12 giugno 20022
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
 Entrato in vigore per la Svizzera il 26 luglio 2002
 
-(Stato 30 settembre 2015)
+(Stato 29 dicembre 2016)
 
 Gli Stati parte al presente Protocollo,
 incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo3,
-che denota una volontà generale di promuovere e tutelare i diritti dei fanciulli,
+che denota una volontà generale di promuovere e tutelare i diritti dei fanciulli;
 ribadendo che i diritti dei fanciulli necessitano di una protezione speciale e desiderosi di lanciare un appello al fine di migliorare incessantemente la situazione dei
 fanciulli, senza distinzione, e di permettere il loro sviluppo e la loro educazione in
-condizioni di pace e sicurezza,
+condizioni di pace e sicurezza;
 preoccupati per gli effetti pregiudizievoli e estesi che i conflitti armati hanno sui
 fanciulli e per le loro ripercussioni a lunga scadenza sul mantenimento di una pace,
-di una sicurezza e di uno sviluppo sostenibili,
+di una sicurezza e di uno sviluppo sostenibili;
 condannando il fatto che fanciulli siano utilizzati come bersaglio in conflitti armati,
 nonché gli attacchi diretti di luoghi protetti dal diritto internazionale, segnatamente
-luoghi in cui si trovano generalmente numerosi fanciulli, quali le scuole e gli ospedali,
+luoghi in cui si trovano generalmente numerosi fanciulli, quali le scuole e gli ospedali;
 prendendo atto dell’adozione dello Statuto di Roma della Corte penale internazionale4, che include segnatamente tra i crimini di guerra, nei conflitti armati internazionali come in quelli non internazionali, il reclutamento forzato o l’arruolamento
 di fanciulli di età inferiore ai 15 anni nelle forze armate nazionali o il loro impiego
-attivo nelle ostilità,
+attivo nelle ostilità;
 considerando pertanto che per rafforzare ulteriormente i diritti riconosciuti nell’ambito della Convenzione sui diritti del fanciullo è necessario migliorare la protezione
-dei fanciulli contro una loro partecipazione a conflitti armati,
+dei fanciulli contro una loro partecipazione a conflitti armati;
 facendo notare che l’articolo 1 della Convenzione sui diritti del fanciullo specifica
 che, ai sensi della Convenzione, per fanciullo si intende ogni essere umano avente
 un’età inferiore a diciott’anni, salvo se abbia raggiunto prima la maturità in virtù
-della legislazione applicabile,
+della legislazione applicabile;
 
 RU 2002 3579; FF 2001 5595
 1
@@ -64,35 +64,35 @@ Diritti dell’uomo e libertà fondamentali
 convinti del fatto che l’adozione di un protocollo facoltativo relativo alla Convenzione che aumenti l’età minima di un eventuale arruolamento nelle forze armate e
 della partecipazione alle ostilità contribuirà in maniera effettiva all’attuazione del
 processo secondo il quale l’interesse superiore del fanciullo deve essere poziore in
-tutte le decisioni che lo concernono,
+tutte le decisioni che lo concernono;
 facendo notare che la ventiseiesima Conferenza internazionale della Croce Rossa e
 della Mezzaluna Rossa svoltasi nel dicembre del 1995 ha raccomandato tra l’altro
 che le parti a un conflitto prendano tutte le misure possibili per evitare che fanciulli
-di età inferiore ai 18 anni prendano parte alle ostilità,
+di età inferiore ai 18 anni prendano parte alle ostilità;
 felicitandosi dell’adozione per consenso, nel giugno del 1999, della Convenzione
 n. 182 dell’Organizzazione internazionale del Lavoro concernente il divieto delle
 forme più manifeste di sfruttamento del fanciullo5 sul lavoro e l’azione immediata
 volta alla loro abolizione, che vieta il reclutamento forzato o obbligatorio di minori
-ai fini di un loro impiego in conflitti armati,
+ai fini di un loro impiego in conflitti armati;
 condannando con una profonda inquietudine l’arruolamento, l’istruzione e l’impiego
 – dentro e fuori i confini nazionali – di fanciulli nelle ostilità da parte di gruppi
 armati distinti dalle forze armate di uno Stato, e riconoscendo la responsabilità delle
-persone che reclutano, formano e impiegano fanciulli per questi scopi,
-ricordando l’obbligo per ogni parte a un conflitto armato di conformarsi alle disposizioni del diritto internazionale umanitario,
+persone che reclutano, formano e impiegano fanciulli per questi scopi;
+ricordando l’obbligo per ogni parte a un conflitto armato di conformarsi alle disposizioni del diritto internazionale umanitario;
 sottolineando che il presente Protocollo non pregiudica gli obiettivi e i principi
 enunciati nello Statuto delle Nazioni Unite6, segnatamente all’articolo 51, né le
-pertinenti norme del diritto umanitario,
+pertinenti norme del diritto umanitario;
 coscienti del fatto che condizioni di pace e sicurezza fondate sul rispetto integrale
 degli obiettivi e dei principi enunciati nello Statuto delle Nazioni Unite e il rispetto
 degli strumenti relativi ai diritti dell’uomo applicabili sono essenziali per la piena
-protezione dei fanciulli, segnatamente durante i conflitti armati o durante un’occupazione straniera,
+protezione dei fanciulli, segnatamente durante i conflitti armati o durante un’occupazione straniera;
 riconoscendo i bisogni particolari dei fanciulli che, a causa della loro situazione
 economica e sociale o del loro sesso, rischiano in modo particolare di essere reclutati
-o impiegati in ostilità in violazione del presente Protocollo,
+o impiegati in ostilità in violazione del presente Protocollo;
 coscienti della necessità di tener conto delle cause economiche, sociali e politiche
-che stanno alla base della partecipazione di fanciulli a conflitti armati,
+che stanno alla base della partecipazione di fanciulli a conflitti armati;
 convinti della necessità di rafforzare la cooperazione internazionale al fine di garantire la riabilitazione fisica e psichica e il reinserimento sociale dei fanciulli vittime di
-conflitti armati,
+conflitti armati;
 incoraggiando la partecipazione della comunità e, in particolare, dei fanciulli e delle
 giovani vittime, alla diffusione di programmi informativi e educativi concernenti
 l’applicazione del presente Protocollo,
@@ -271,7 +271,7 @@ gli Stati che hanno firmato la Convenzione.
 
 Partecipazione di fanciulli a conflitti armati. Prot. facoltativo
 
-Campo d’applicazione il 30 settembre 20157
+Campo d’applicazione il 29 dicembre 20167
 Stati partecipanti
 
 Ratifica
@@ -301,6 +301,7 @@ Bolivia*
 Bosnia e Erzegovina*
 Botswana*
 Brasile*
+Brunei*
 Bulgaria*
 Burkina Faso*
 Burundi*
@@ -338,6 +339,7 @@ Macao
 10 ottobre
 4 ottobre
 27 gennaio
+17 maggio
 12 febbraio
 6 luglio
 24 giugno
@@ -379,6 +381,7 @@ Entrata in vigore
 2003
 2004
 2004
+2016 A
 2002
 2007
 2008
@@ -416,6 +419,7 @@ Entrata in vigore
 10 novembre
 4 novembre
 26 febbraio
+17 giugno
 12 marzo
 5 agosto
 24 luglio
@@ -453,6 +457,7 @@ Entrata in vigore
 2003
 2004
 2004
+2016
 2002
 2007
 2008
@@ -468,7 +473,7 @@ Entrata in vigore
 2008
 
 RU 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031, 2014 1313 e 2015 4197.
+2009 1291, 2010 4523, 2012 405 6031, 2014 1313, 2015 4197 e 2017 31.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -520,6 +525,7 @@ Giordania*
 Grecia*
 Grenada*
 Guatemala*
+Guinea*
 Guinea-Bissau*
 Guyana*
 Honduras*
@@ -588,6 +594,8 @@ Irlanda*
 2012 A
 9 maggio
 2002
+8 aprile
+2016 A
 24 settembre 2014
 11 agosto
 2010 A
@@ -633,6 +641,7 @@ Irlanda*
 22 novembre
 6 marzo
 9 giugno
+8 maggio
 24 ottobre
 11 settembre
 14 settembre
@@ -677,6 +686,7 @@ Irlanda*
 2003
 2012
 2002
+2016
 2014
 2010
 2002
@@ -720,6 +730,7 @@ Malta*
 Marocco*
 Maurizio*
 Messico*
+Micronesia*
 Moldova*
 Monaco*
 Mongolia*
@@ -734,6 +745,7 @@ Norvegia* **
 Nuova Zelanda* b
 Oman*
 Paesi Bassi*
+Pakistan*
 Palestina*
 Panama*
 
@@ -762,6 +774,7 @@ Panama*
 22 maggio
 12 febbraio
 15 marzo
+26 ottobre
 7 aprile
 13 novembre
 6 ottobre
@@ -776,6 +789,7 @@ Panama*
 12 novembre
 17 settembre
 24 settembre
+17 novembre
 7 aprile
 8 agosto
 
@@ -806,6 +820,7 @@ Entrata in vigore
 2002
 2009
 2002
+2015
 2004
 2001
 2004
@@ -820,6 +835,7 @@ Entrata in vigore
 2001
 2004 A
 2009
+2016
 2014 A
 2001
 
@@ -848,6 +864,7 @@ Entrata in vigore
 22 giugno
 12 marzo
 15 aprile
+26 novembre
 7 maggio
 12 febbraio
 6 novembre
@@ -862,6 +879,7 @@ Entrata in vigore
 12 febbraio
 17 ottobre
 24 ottobre
+17 dicembre
 7 maggio
 12 febbraio
 
@@ -890,6 +908,7 @@ Entrata in vigore
 2002
 2009
 2002
+2015
 2004
 2002
 2004
@@ -904,6 +923,7 @@ Entrata in vigore
 2002
 2004
 2009
+2016
 2014
 2002
 
@@ -930,6 +950,7 @@ Romania*
 Ruanda*
 Russia*
 Saint Vincent e Grenadine*
+Samoa*
 San Marino*
 Santa Lucia*
 Santa Sede*
@@ -972,6 +993,7 @@ Ungheria* **
 23 aprile
 24 settembre
 29 marzo
+17 maggio
 26 settembre
 15 gennaio
 24 ottobre
@@ -1018,6 +1040,7 @@ Entrata in vigore
 2002 A
 2008
 2011 A
+2016 A
 2011
 2014
 2001
@@ -1060,6 +1083,7 @@ Entrata in vigore
 23 maggio
 24 ottobre
 29 aprile
+17 giugno
 26 ottobre
 15 febbraio
 12 febbraio
@@ -1102,6 +1126,7 @@ Entrata in vigore
 2002
 2008
 2011
+2016
 2011
 2014
 2002
@@ -1187,11 +1212,10 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve e le dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
 fiamminga e germanofona.
 b La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il
