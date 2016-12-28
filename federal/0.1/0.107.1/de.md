@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2015-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20150930/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20150930-de-pdf-a.pdf"
+version: "2016-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20161229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20161229-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 30. September 2015)
+(Stand am 29. Dezember 2016)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -287,7 +287,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 30. September 20158
+Geltungsbereich am 29. Dezember 20168
 Vertragsstaaten
 
 Ratifikation
@@ -318,6 +318,7 @@ Bolivien*
 Bosnien und Herzegowina*
 Botsuana*
 Brasilien*
+Brunei*
 Bulgarien*
 Burkina Faso*
 Burundi*
@@ -332,7 +333,6 @@ Dänemark*
 Färöer
 Grönland
 Deutschland* **
-Dominica*
 
 24. September 2003 B
 6. Februar
@@ -368,6 +368,8 @@ Dominica*
 2004
 27. Januar
 2004
+17. Mai
+2016 B
 12. Februar
 2002
 6. Juli
@@ -394,7 +396,6 @@ Dominica*
 23. Oktober
 2004
 13. Dezember 2004
-20. September 2002 B
 
 24. Oktober
 2003
@@ -437,6 +438,8 @@ Dominica*
 4. November 2004
 26. Februar
 2004
+17. Juni
+2016
 12. März
 2002
 5. August
@@ -462,15 +465,13 @@ Dominica*
 23. November 2004
 13. Januar
 2005
-20. Oktober
-2002
 
 8
 
 8
 
 AS 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031, 2014 1313 und 2015 4197.
+2009 1291, 2010 4523, 2012 405 6031, 2014 1313, 2015 4197 und 2017 31.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -486,6 +487,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica*
 Dominikanische Republik*
 Dschibuti*
 Ecuador*
@@ -500,6 +502,7 @@ Ghana*
 Grenada*
 Griechenland*
 Guatemala*
+Guinea*
 Guinea-Bissau*
 Guyana*
 Heiliger Stuhl*
@@ -527,9 +530,8 @@ Kiribati*
 Kolumbien*
 Kongo (Brazzaville)*
 Kongo (Kinshasa)*
-Korea (Süd-)*
-Kroatien*
 
+20. September 2002 B
 14. Oktober
 2014
 27. April
@@ -556,6 +558,8 @@ Kroatien*
 2003
 9. Mai
 2002
+8. April
+2016 B
 24. September 2014
 11. August
 2010 B
@@ -603,9 +607,9 @@ Kroatien*
 2005
 24. September 2010 B
 11. November 2001
-24. September 2004
-1. November 2002
 
+20. Oktober
+2002
 14. November 2014
 27. Mai
 2011
@@ -631,6 +635,8 @@ Kroatien*
 22. November 2003
 9. Juni
 2002
+8. Mai
+2016
 24. Oktober
 2014
 11. September 2010
@@ -679,9 +685,6 @@ Kroatien*
 2010
 12. Februar
 2002
-24. Oktober
-2004
-1. Dezember 2002
 
 9
 
@@ -697,6 +700,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Süd-)*
+Kroatien*
 Kuba*
 Kuwait*
 Laos*
@@ -716,6 +721,7 @@ Marokko*
 Mauritius*
 Mazedonien*
 Mexiko*
+Mikronesien*
 Moldau*
 Monaco*
 Mongolei*
@@ -731,15 +737,15 @@ Nigeria*
 Norwegen* **
 Oman*
 Österreich*
+Pakistan*
 Palästina*
 Panama*
 Paraguay*
 Peru*
 Philippinen*
-Polen* **
-Portugal*
-Ruanda*
 
+24. September 2004
+1. November 2002
 9. Februar
 2007
 26. August
@@ -772,6 +778,8 @@ Ruanda*
 2004
 15. März
 2002
+26. Oktober
+2015
 7. April
 2004
 13. November 2001
@@ -796,6 +804,7 @@ Ruanda*
 17. September 2004 B
 1. Februar
 2002
+17. November 2016
 7. April
 2014 B
 8. August
@@ -805,13 +814,10 @@ Ruanda*
 2002
 26. August
 2003
-7. April
-2005
-19. August
-2003
-23. April
-2002 B
 
+24. Oktober
+2004
+1. Dezember 2002
 9. März
 2007
 26. September 2004
@@ -847,6 +853,7 @@ Ruanda*
 2004
 15. April
 2002
+26. November 2015
 7. Mai
 2004
 12. Februar
@@ -875,6 +882,7 @@ Ruanda*
 2004
 12. Februar
 2002
+17. Dezember 2016
 7. Mai
 2014
 12. Februar
@@ -884,11 +892,6 @@ Ruanda*
 8. Juni
 2002
 26. September 2003
-7. Mai
-2005
-19. September 2003
-23. Mai
-2002
 
 10
 
@@ -904,8 +907,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Polen* **
+Portugal*
+Ruanda*
 Rumänien*
 Russland*
+Samoa*
 San Marino*
 Saudi-Arabien*
 Schweden* **
@@ -943,12 +950,17 @@ Uruguay*
 Usbekistan*
 Vanuatu*
 Venezuela*
-Vereinigte Staaten*
-Vereinigtes Königreich* **
-Jersey
 
+7. April
+2005
+19. August
+2003
+23. April
+2002 B
 10. November 2001
 24. September 2008
+17. Mai
+2016 B
 26. September 2011
 10. Juni
 2011 B
@@ -1010,16 +1022,18 @@ Jersey
 23. Dezember 2008 B
 26. September 2007
 23. September 2003
-23. Dezember 2002
-24. Juni
-2003
-29. April
-2014
 
+7. Mai
+2005
+19. September 2003
+23. Mai
+2002
 12. Februar
 2002
 24. Oktober
 2008
+17. Juni
+2016
 26. Oktober
 2011
 10. Juli
@@ -1087,12 +1101,6 @@ Jersey
 2007
 23. Oktober
 2003
-23. Januar
-2003
-24. Juli
-2003
-29. April
-2014
 
 11
 
@@ -1108,16 +1116,30 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Vereinigte Staaten*
+Vereinigtes Königreich* **
+Jersey
 Vietnam*
 Zypern* **
 
+23. Dezember 2002
+24. Juni
+2003
+29. April
+2014
 20. Dezember 2001
 2. Juli
 2010
 
+23. Januar
+24. Juli
+29. April
 12. Februar
 2. August
 
+2003
+2003
+2014
 2002
 2010
 
