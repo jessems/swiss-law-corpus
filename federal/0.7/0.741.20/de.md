@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Übereinkommen vom 8. November 1968 über Strassenverkehrszeichen (mit Anhängen)"
 lang: "de"
-version: "2012-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20120228/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20120228-de-pdf-a.pdf"
+version: "2016-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20161229/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20161229-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19783
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 28. Februar 2012)
+(Stand am 29. Dezember 2016)
 
 Die Vertragsparteien,
 in der Erkenntnis, dass die internationale Einheitlichkeit der Strassenverkehrszeichen und Strassenmarkierungen notwendig ist, um den internationalen Strassenverkehr zu erleichtern und die Strassenverkehrssicherheit zu erhöhen,
@@ -36,14 +36,11 @@ Im Sinne dieses Übereinkommens haben die nachstehenden Begriffe die ihnen in
 diesem Artikel zugeordneten Bedeutungen:
 a)
 
-«Innerstaatliche Rechtsvorschriften» einer Vertragspartei sind alle im
-Hoheitsgebiet dieser Vertragspartei in Kraft befindlichen nationalen oder
-örtlichen Gesetze und Regelungen;
+«Innerstaatliche Rechtsvorschriften» einer Vertragspartei sind alle im Hoheitsgebiet dieser Vertragspartei in Kraft befindlichen nationalen oder örtlichen Gesetze und Regelungen;
 
 b)
 
-«Ortschaft» ist ein Gebiet, das bebaute Grundstücke umfasst und dessen Einund Ausfahrten als solche besonders gekennzeichnet sind oder das in den
-innerstaatlichen Rechtsvorschriften in anderer Weise bestimmt ist;
+«Ortschaft» ist ein Gebiet, das bebaute Grundstücke umfasst und dessen Einund Ausfahrten als solche besonders gekennzeichnet sind oder das in den innerstaatlichen Rechtsvorschriften in anderer Weise bestimmt ist;
 
 c)
 
@@ -74,9 +71,7 @@ e)
 Strassenverkehr
 
 «Fahrstreifen» ist jeder der Längsstreifen, in welche die Fahrbahn unterteilt
-werden kann, mag er durch Strassenmarkierungen in der Längsrichtung
-gekennzeichnet sein oder nicht, dessen Breite für die Fortbewegung einer
-Reihe mehrspuriger Kraftfahrzeuge (Art. 1 Bst. n) ausreicht;
+werden kann, mag er durch Strassenmarkierungen in der Längsrichtung gekennzeichnet sein oder nicht, dessen Breite für die Fortbewegung einer Reihe mehrspuriger Kraftfahrzeuge (Art. 1 Bst. n) ausreicht;
 
 ebis) 4 «Radstreifen» ist jener Teil der Fahrbahn, der für die Radfahrer bestimmt
 ist. Ein Radstreifen ist von der übrigen Fahrbahn durch Strassenmarkierungen in der Längsrichtung getrennt.
@@ -99,8 +94,7 @@ h)
 «Autobahn» ist eine Strasse, die für den Verkehr mit Kraftfahrzeugen besonders bestimmt und gebaut ist, zu der von den angrenzenden Grundstücken
 aus keine unmittelbare Zufahrt besteht und die
 i) – ausser an einzelnen Stellen oder vorübergehend – für beide Verkehrsrichtungen besondere Fahrbahnen hat, die durch einen nicht für den
-Verkehr bestimmten Geländestreifen oder in Ausnahmefallen durch
-andere Mittel voneinander getrennt sind;
+Verkehr bestimmten Geländestreifen oder in Ausnahmefallen durch andere Mittel voneinander getrennt sind;
 ii) keine höhengleiche Kreuzung mit Strassen, Eisenbahn- oder Strassenbahnschienen oder Fusswegen hat und
 iii) als Autobahn besonders gekennzeichnet ist;
 
@@ -143,12 +137,11 @@ k)
 durch die Bauart bestimmte Höchstgeschwindigkeit 50 km (30 Meilen) in
 der Stunde nicht übersteigt. Die Vertragsparteien haben jedoch das Recht, in
 ihren innerstaatlichen Rechtsvorschriften solche Fahrzeuge nicht als Motorfahrräder anzusehen, die nicht hinsichtlich ihrer Verwendungsmöglichkeiten
-die Merkmale von Fahrrädern haben – insbesondere das Merkmal, durch
-Pedale angetrieben werden zu können – oder deren durch die Bauart
-bestimmte Höchstgeschwindigkeit, deren Masse6 oder gewisse Merkmale
-des Motors gegebene Grenzen übersteigen. Nichts in dieser Begriffsbestimmung ist so auszulegen, als hindere es die Vertragsparteien, hinsichtlich der
-Anwendung der innerstaatlichen Rechtsvorschriften für den Strassenverkehr
-die Motorfahrräder völlig den Fahrrädern gleichzustellen;
+die Merkmale von Fahrrädern haben – insbesondere das Merkmal, durch Pedale angetrieben werden zu können – oder deren durch die Bauart bestimmte
+Höchstgeschwindigkeit, deren Masse6 oder gewisse Merkmale des Motors
+gegebene Grenzen übersteigen. Nichts in dieser Begriffsbestimmung ist so
+auszulegen, als hindere es die Vertragsparteien, hinsichtlich der Anwendung
+der innerstaatlichen Rechtsvorschriften für den Strassenverkehr die Motorfahrräder völlig den Fahrrädern gleichzustellen;
 
 l)
 
@@ -159,8 +152,7 @@ mehr als 400 kg (900 Pfund) den Krafträdern gleichstellen. Der Begriff
 die Motorfahrräder den Krafträdern gleichstellen;
 
 m) «Kraftfahrzeug»7 ist jedes auf der Strasse mit eigener Kraft verkehrende
-Fahrzeug mit Antriebsmotor mit Ausnahme der Motorfahrräder im Hoheitsgebiet der Vertragsparteien, die sie nicht den Krafträdern gleichgestellt
-haben, und mit Ausnahme der Schienenfahrzeuge;
+Fahrzeug mit Antriebsmotor mit Ausnahme der Motorfahrräder im Hoheitsgebiet der Vertragsparteien, die sie nicht den Krafträdern gleichgestellt haben, und mit Ausnahme der Schienenfahrzeuge;
 n)
 
 6
@@ -172,8 +164,8 @@ n)
 die üblicherweise auf der Strasse zur Beförderung von Personen oder Gütern
 oder zum Ziehen von Fahrzeugen, die für die Personen- oder Güterbeförderung benutzt werden, dienen. Dieser Begriff schliesst die Oberleitungsomnibusse – das heisst die mit einer elektrischen Leitung verbundenen und nicht
 
-Neuer Ausdruck gemäss der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321). Diese Änderung ist im ganzen Erlass berücksichtigt.
+Neuer Ausdruck gemäss der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Der Begriff «Kraftfahrzeug» wird in zwei verschiedenen Bedeutungen gebraucht. Wird er
 ohne Zusatz gebraucht, so hat er die ihm unter Bst. m zugeordnete Bedeutung. Wird er
 mit dem Zusatz «(Art. 1 Bst. n)» gebraucht, so hat er die ihm unter Bst. n zugeordnete
@@ -207,8 +199,7 @@ seiner Ladung von diesem getragen wird;
 q)
 
 «Führer» ist jede Person, die ein Kraftfahrzeug oder ein anderes Fahrzeug
-(Fahrräder eingeschlossen) lenkt oder die auf einer Strasse Vieh, einzeln
-oder in Herden, oder Zug-, Saum- oder Reittiere leitet;
+(Fahrräder eingeschlossen) lenkt oder die auf einer Strasse Vieh, einzeln oder in Herden, oder Zug-, Saum- oder Reittiere leitet;
 
 r)
 
@@ -228,8 +219,7 @@ u)
 
 die Pflicht für den Fahrzeugführer, anderen Fahrzeugen «die Vorfahrt zu
 gewähren» bedeutet, dass er seine Fahrt oder seine Fahrbewegung nicht fortsetzen oder wiederaufnehmen darf, wenn dies andere Fahrzeugführer dazu
-zwingen könnte, die Richtung oder die Geschwindigkeit ihrer Fahrzeuge
-unvermittelt zu ändern.
+zwingen könnte, die Richtung oder die Geschwindigkeit ihrer Fahrzeuge unvermittelt zu ändern.
 
 Art. 29
 
@@ -242,20 +232,20 @@ Abschnitt B: Vorfahrtzeichen;
 Abschnitt C: Verbots- oder Beschränkungszeichen;
 Abschnitt D: Gebotszeichen;
 Abschnitt E: Besondere Vorschriftzeichen;
-
+Abschnitt F: Hinweise der Unterrichtung und Hinweise auf besondere
+Einrichtungen und Dienstleistungen;
+Abschnitt G: Weg- und Vorwegweiser sowie Hinweiszeichen;
 9
 
 4
 
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-Abschnitt F: Hinweise der Unterrichtung und Hinweise auf besondere Einrichtungen und Dienstleistungen;
-Abschnitt G: Weg- und Vorwegweiser sowie Hinweiszeichen;
 Abschnitt H: Zusatzschilder;
 Anhang 2: Strassenmarkierungen;
 Anhang 3: Farbige Wiedergabe der Zeichen, Symbole und Schilder des Anhangs 1;
@@ -285,8 +275,7 @@ b)
 Um die Verbesserung der Verkehrsüberwachungsverfahren zu ermöglichen
 und im Hinblick auf die Zweckmässigkeit der Durchführung von Versuchen,
 können die Vertragsparteien, bevor sie Änderungsvorschläge zu diesem
-Übereinkommen vorschlagen, zeitweilig und für Versuchszwecke auf
-bestimmten Strassenabschnitten von den Bestimmungen dieses Übereinkommens abweichen.
+Übereinkommen vorschlagen, zeitweilig und für Versuchszwecke auf bestimmten Strassenabschnitten von den Bestimmungen dieses Übereinkommens abweichen.
 
 2. Die Vertragsparteien verpflichten sich, alle Zeichen, Symbole, Einrichtungen
 oder Markierungen, die, obwohl sie die Merkmale von Zeichen, Symbolen, Einrichtungen oder Markierungen des in diesem Übereinkommen festgelegten Systems
@@ -295,26 +284,24 @@ Einrichtungen oder Markierungen in diesem Übereinkommen zukommt, spätestens
 innerhalb von vier Jahren nach dem Inkrafttreten dieses Übereinkommens in ihrem
 Hoheitsgebiet zu ersetzen oder zu vervollständigen.
 3. Die Vertragsparteien verpflichten sich, alle dem in diesem Übereinkommen festgelegten System nicht entsprechenden Zeichen, Symbole, Einrichtungen oder Markierungen innerhalb von 15 Jahren nach dem Inkrafttreten dieses Übereinkommens
+in ihrem Hoheitsgebiet zu ersetzen. Im Laufe dieses Zeitraums und um die Verkehrsteilnehmer an das in diesem Übereinkommen festgelegte System zu gewöhnen,
+können die bisherigen Zeichen und Symbole neben den in diesem Übereinkommen
+vorgesehenen beibehalten werden.
 5
 
 0.741.20
 
 Strassenverkehr
 
-in ihrem Hoheitsgebiet zu ersetzen. Im Laufe dieses Zeitraums und um die Verkehrsteilnehmer an das in diesem Übereinkommen festgelegte System zu gewöhnen,
-können die bisherigen Zeichen und Symbole neben den in diesem Übereinkommen
-vorgesehenen beibehalten werden.
 4. Nichts in diesem Übereinkommen ist so auszulegen, als verpflichte es die Vertragsparteien, alle in diesem Übereinkommen festgelegten Zeichen und Markierungen anzunehmen. Im Gegenteil, die Vertragsparteien sollen die Zahl der von ihnen
-angenommenen Zeichen und Markierungen auf das unbedingt Erforderliche
-beschränken.
+angenommenen Zeichen und Markierungen auf das unbedingt Erforderliche beschränken.
 Art. 4
 Die Vertragsparteien verpflichten sich zu verbieten:
 a)
 
 an einem Verkehrszeichen, an dessen Träger oder an irgendeiner anderen
 Einrichtung zur Verkehrsregelung etwas anzubringen, was nicht in Beziehung zum Sinn und Zweck dieses Verkehrszeichens oder dieser Einrichtung
-steht; wenn jedoch die Vertragsparteien oder ihre Teilgebiete eine Vereinigung ohne Erwerbszweck ermächtigen, Hinweiszeichen aufzustellen, können sie gestatten, dass das Emblem dieser Gesellschaft auf dem Zeichen
-oder dessen Träger erscheint, sofern das Zeichen dadurch nicht schwerer
+steht; wenn jedoch die Vertragsparteien oder ihre Teilgebiete eine Vereinigung ohne Erwerbszweck ermächtigen, Hinweiszeichen aufzustellen, können sie gestatten, dass das Emblem dieser Gesellschaft auf dem Zeichen oder dessen Träger erscheint, sofern das Zeichen dadurch nicht schwerer
 verständlich wird;
 
 b)
@@ -329,25 +316,29 @@ Strassenverkehrszeichen
 Art. 5
 1. Das in diesem Übereinkommen vorgeschriebene System umfasst folgende Gruppen von Strassenverkehrszeichen:
 
+10
+
 6
 
 a)
 
-Gefahrenwarnzeichen: diese Zeichen sollen die Verkehrsteilnehmer vor
-einer Gefahr auf der Strasse warnen und sie über die Art der Gefahr unterrichten;
+Gefahrenwarnzeichen: diese Zeichen sollen die Verkehrsteilnehmer vor einer Gefahr auf der Strasse warnen und sie über die Art der Gefahr unterrichten;
 
 b)
 
 Vorschriftzeichen: diese Zeichen sollen die Verkehrsteilnehmer auf besondere Verpflichtungen, Beschränkungen oder Verbote hinweisen, die sie beachten müssen; sie werden unterteilt in:
 i) Vorfahrtzeichen,
 ii) Verbots- oder Beschränkungszeichen,
+iii) Gebotszeichen;
+iv)10 Besondere Vorschriftzeichen.
+
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-iii) Gebotszeichen;
-iv)10 Besondere Vorschriftzeichen.
 c)11 Hinweiszeichen: Diese Zeichen sollen die Verkehrsteilnehmer leiten oder
 ihnen andere nützliche Hinweise geben; sie werden unterteilt in:
 i) Zeichen der Unterrichtung und Hinweise auf Hilfseinrichtungen
@@ -390,13 +381,14 @@ der für den Verkehr freigegebenen Fahrbahn. Es kann jedoch auch nur für einen
 oder mehrere durch Längsmarkierungen bezeichnete Fahrstreifen der Fahrbahn
 gelten.
 In diesem Fall werden die Zeichen entsprechend einer der drei folgenden Möglichkeiten angeordnet:
+a)
 
-10
 11
 
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+entweder das Zeichen wird, erforderlichenfalls durch einen senkrechten Pfeil
+ergänzt, oberhalb des betreffenden Fahrstreifens angeordnet;
+
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 7
@@ -404,11 +396,6 @@ Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 199
 0.741.20
 
 Strassenverkehr
-
-a)
-
-entweder das Zeichen wird, erforderlichenfalls durch einen senkrechten Pfeil
-ergänzt, oberhalb des betreffenden Fahrstreifens angeordnet;
 
 b)
 
@@ -456,9 +443,9 @@ kleinen Zeichen sind zu verwenden, wenn die Umstände Zeichen normaler
 Grösse nicht erlauben oder der Verkehr nur langsam fliessen kann; sie können auch verwendet werden, um ein vorhergegangenes Zeichen zu wiederholen. Die grossen Zeichen sind auf breiten Strassen mit schnellem Verkehr
 zu verwenden. Die sehr grossen Zeichen sind auf Strassen mit sehr schnellem Verkehr, insbesondere auf den Autobahnen zu verwenden.
 
-Zweiter Abs. eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit
-30. Nov. 1995 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Zweiter Abs. eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 Strassenverkehrszeichen. Übereink.
@@ -492,12 +479,15 @@ Fehldeutung ausgeschlossen ist, können die dunklen Zeichen oder Symbole hell
 erscheinen, wobei der helle Grund dann durch einen dunklen Grund ersetzt wird.
 Die rote Farbe des Symbols eines Zeichens und seines Randes darf nicht geändert
 werden.15
+2. Die Vertragsparteien, die nach Artikel 3 Absatz 1 Buchstabe a Ziffer ii ein im
+Übereinkommen nicht vorgesehenes Zeichen oder Symbol einführen wollen, müssen
+
 14
 15
 
 Fassung gemäss Bst. A der Änd. des Übereink., in Kraft seit 28. März 2006
 (AS 2007 3705).
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 9
@@ -506,8 +496,6 @@ Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 19
 
 Strassenverkehr
 
-2. Die Vertragsparteien, die nach Artikel 3 Absatz 1 Buchstabe a Ziffer ii ein im
-Übereinkommen nicht vorgesehenes Zeichen oder Symbol einführen wollen, müssen
 sich bemühen, eine regionale Übereinkunft für dieses neue Zeichen oder Symbol zu
 erlangen.
 3. Nichts in diesem Übereinkommen verbietet es, hauptsächlich um die Verständlichkeit der Zeichen zu erleichtern, eine Aufschrift auf einem rechteckigen Schild
@@ -531,6 +519,10 @@ er als Gefahrenwarnzeichen das Muster Aa oder Ab gewählt hat.18
 2. Die Anzahl der Gefahrenwarnzeichen darf nicht unnötig vergrössert werden; sie
 sind jedoch immer aufzustellen, um vor besonders gefährlichen Stellen zu warnen,
 die auch von einem die gebotene Vorsicht beachtenden Führer nur schwer rechtzeitig zu erkennen sind.
+3. Die Gefahrenwarnzeichen müssen in einer Entfernung von der Gefahrenstelle
+aufgestellt werden, in der ihre Wirksamkeit bei Tag und Nacht am grössten ist, unter
+Berücksichtigung der Strassen- und Verkehrsverhältnisse, insbesondere der üblichen
+Geschwindigkeit der Fahrzeuge und der Entfernung, auf die das Zeichen sichtbar ist.
 16
 17
 18
@@ -539,19 +531,15 @@ die auch von einem die gebotene Vorsicht beachtenden Führer nur schwer rechtzei
 
 Fassung gemäss Bst. A der Änd. des Übereink., in Kraft seit 28. März 2006
 (AS 2007 3705).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-3. Die Gefahrenwarnzeichen müssen in einer Entfernung von der Gefahrenstelle
-aufgestellt werden, in der ihre Wirksamkeit bei Tag und Nacht am grössten ist, unter
-Berücksichtigung der Strassen- und Verkehrsverhältnisse, insbesondere der üblichen
-Geschwindigkeit der Fahrzeuge und der Entfernung, auf die das Zeichen sichtbar ist.
 4. Die Entfernung zwischen dem Zeichen und dem Beginn der Gefahrenstelle kann
 auf einem Zusatzzeichen H 1 des Anhangs 1 Abschnitt H angegeben werden, das
 nach den Bestimmungen des genannten Abschnitts angebracht ist;19 diese Angabe
@@ -575,28 +563,7 @@ angeführten Schilder sind in Anhang 1 Unterabschnitt II Abschnitt A Absatz 29
 näher beschrieben.21
 6. Wenn ein Gefahrenwarnzeichen benutzt wird, um eine Gefahr auf einem Strassenabschnitt von einer gewissen Länge anzuzeigen (zum Beispiel aufeinander folgende gefährliche Fahrbahnabschnitte in schlechtem Zustand), und wenn es für
 wünschenswert gehalten wird, die Länge dieses Abschnitts anzugeben, muss dieser
-Hinweis auf einem Zusatzschild H 2 des Anhangs 1 Abschnitt H, das diesem
-Abschnitt entsprechend anzubringen ist, gegeben werden.22
-
-19
-20
-21
-22
-
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Fassung des letzten Teils des Absatzes gemäss Ziff. I der Änderung des Übereink.,
-in Kraft seit 30. Nov. 1995 (AS 1997 1321).
-Abs. eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Fassung des letzten Teils des Absatzes gemäss Ziff. I der Änderung des Übereink.,
-in Kraft seit 30. Nov. 1995 (AS 1997 1321).
-
-11
-
-0.741.20
-
-Strassenverkehr
+Hinweis auf einem Zusatzschild H 2 des Anhangs 1 Abschnitt H, das diesem Abschnitt entsprechend anzubringen ist, gegeben werden.22
 
 Vorschriftzeichen23
 Art. 10
@@ -604,6 +571,29 @@ Art. 10
 Vorfahrtzeichen
 
 1. Die Zeichen, die dazu bestimmt sind, den Verkehrsteilnehmern besondere Vorfahrtregeln an Kreuzungen anzuzeigen, sind die Zeichen B 1, B 2, B 3 und B 4. Die
+19
+20
+21
+22
+23
+
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Fassung des letzten Teils des Absatzes gemäss Ziff. I der Änd. des Übereink.,
+in Kraft seit 30. Nov. 1995 (AS 1997 1321).
+Abs. eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Fassung des letzten Teils des Absatzes gemäss Ziff. I der Änd. des Übereink.,
+in Kraft seit 30. Nov. 1995 (AS 1997 1321).
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+
+11
+
+0.741.20
+
+Strassenverkehr
+
 Zeichen, die dazu bestimmt sind, den Verkehrsteilnehmern eine Vorfahrtregel an
 Strassenverengungen anzuzeigen, sind die Zeichen B 5 und B 6. Diese Zeichen sind
 in Anhang 1 Abschnitt B beschrieben.24
@@ -633,29 +623,30 @@ Strasse aufgestellt und nach jeder Kreuzung wiederholt werden; es kann überdies
 vor oder auf der Kreuzung aufgestellt werden. Wenn auf einer Strasse das Zeichen B
 3 aufgestellt worden ist, muss das Zeichen B 4 «Ende der Vorfahrt» an der Stelle
 aufgestellt werden, an der die Strasse aufhört, Vorfahrt gegenüber den anderen
-23
+Strassen zu haben. Das Zeichen B 4 kann ein- oder mehrmals vor der Stelle, an der
+die Vorfahrt endet, wiederholt werden; das oder die vor dieser Stelle aufgestellten
+Zeichen müssen dann mit einem Zusatzzeichen H 1 des Anhangs 1 Abschnitt H versehen sein.27
+
 24
 25
 26
+27
 
 12
 
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
+Fassung des letzten Teils des Absatzes gemäss Ziff. I der Änd. des Übereink.,
+in Kraft seit 30. Nov. 1995 (AS 1997 1321).
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-Strassen zu haben. Das Zeichen B 4 kann ein- oder mehrmals vor der Stelle, an der
-die Vorfahrt endet, wiederholt werden; das oder die vor dieser Stelle aufgestellten
-Zeichen müssen dann mit einem Zusatzzeichen H 1 des Anhangs 1 Abschnitt H versehen sein.27
 8. Wenn auf einer Strasse eine Kreuzung durch ein Gefahrenwarnzeichen mit einem
 der Symbole A 1928 angekündigt wird oder wenn die Strasse an der Kreuzung eine
 entsprechend Absatz 7 durch Zeichen B 3 als solche angezeigte Vorfahrtstrasse ist,
@@ -669,8 +660,7 @@ Art. 1129
 
 Verbots- oder Beschränkungszeichen
 
-Im Anhang 1 Abschnitt C werden die Verbots- oder Beschränkungszeichen
-beschrieben und ihre Bedeutung erklärt. In diesem Anhang werden auch die Zeichen
+Im Anhang 1 Abschnitt C werden die Verbots- oder Beschränkungszeichen beschrieben und ihre Bedeutung erklärt. In diesem Anhang werden auch die Zeichen
 beschrieben, die das Ende dieser Verbote oder Beschränkungen anzeigen.
 Art. 1230
 
@@ -688,23 +678,27 @@ es für notwendig erachten. Wenn die zuständigen Behörden aus Gründen der Sic
 erachten, können diese Zeichen jedoch in einem angemessenen Abstand vor der
 Stelle aufgestellt werden, an der das Gebot, die Beschränkung oder das Verbot gilt.
 Unter den Zeichen, die vor der Stelle aufgestellt werden, an der das Gebot, die
+Beschränkung oder das Verbot beginnt, wird ein Zusatzschild H 1 des Anhangs 1
+Abschnitt H angebracht.32
+2. Die Vorschriftzeichen, die bei oder kurz nach einem Zeichen aufgestellt sind, das
+den Beginn der Ortschaft anzeigt, bedeuten, dass die Regelung in der ganzen Ort-
 
-27
 28
 29
 30
 31
+32
 
-Fassung des letzten Teils des Absatzes gemäss Ziff. I der Änderung des Übereink.,
-in Kraft seit 30. Nov. 1995 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321)
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
+Fassung des Satzes gemäss Ziff. I der Änd. des Übereink., in Kraft seit
+30. Nov. 1995 (AS 1997 1321).
 
 13
 
@@ -712,10 +706,7 @@ Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 199
 
 Strassenverkehr
 
-Beschränkung oder das Verbot beginnt, wird ein Zusatzschild H 1 des Anhangs 1
-Abschnitt H angebracht.32
-2. Die Vorschriftzeichen, die bei oder kurz nach einem Zeichen aufgestellt sind, das
-den Beginn der Ortschaft anzeigt, bedeuten, dass die Regelung in der ganzen Ortschaft gilt, soweit nicht auf bestimmten Strassenabschnitten in der Ortschaft durch
+schaft gilt, soweit nicht auf bestimmten Strassenabschnitten in der Ortschaft durch
 andere Zeichen eine andere Regelung angezeigt wird.33
 3. Verbots- und Beschränkungszeichen gelten von der Stelle an, an der sie aufgestellt sind, bis zu der Stelle, an der eine gegenteilige Beschilderung aufgestellt ist,
 ansonsten bis zur nächsten Kreuzung. Soll das Verbot oder die Beschränkung über
@@ -742,37 +733,37 @@ finden auf diese Zeichen Anwendung.
 gemäss innerstaatlichen Rechtsvorschriften vorgesehenen Fällen verwendet. Bei
 Tunneln von mehr als 1000 m Länge wird die Länge gemäss Anhang 1 Abschnitt H
 entweder im unteren Teil des Zeichens oder auf einem Zusatzschild H 2 angezeigt.
+Der Name des Tunnels kann gemäss Artikel 8, Absatz 3 dieses Übereinkommens
+angezeigt werden.38
+3. Die Zeichen E 12a, E 12b oder E 12c werden an Fussgängerüberwegen aufgestellt,
+wenn die zuständigen Behörden sie für nützlich erachten.
 
-32
 33
 34
 35
 36
 37
+38
 
 14
 
-Fassung des Satzes gemäss Ziff. I der Änderung des Übereink., in Kraft seit
-30. Nov. 1995 (AS 1997 1321).
 Fassung gemäss Bst. A der Änd. des Übereink., in Kraft seit 28. März 2006
 (AS 2007 3705).
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
+Eingefügt durch Bst. A der Änd. des Übereink., in Kraft seit 28. März 2006
+(AS 2007 3705).
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-Der Name des Tunnels kann gemäss Artikel 8, Absatz 3 dieses Übereinkommens
-angezeigt werden.38
-3. Die Zeichen E 12a, E 12b oder E 12c werden an Fussgängerüberwegen aufgestellt,
-wenn die zuständigen Behörden sie für nützlich erachten.
 4. Die besonderen Vorschriftzeichen werden unter Berücksichtigung von Artikel 6
 Absatz 1 nur dort aufgestellt, wo die zuständigen Behörden sie für wichtig erachten.
 Sie können wiederholt werden; ein unter dem Zeichen angebrachtes Zusatzschild
@@ -782,10 +773,8 @@ diese Entfernung kann auch unten am Zeichen selbst angezeigt werden.
 Hinweiszeichen39
 Art. 14
 1. Im Anhang 1 Abschnitt F und G werden die Zeichen beschrieben, die den Verkehrsteilnehmern nützliche Hinweise geben, oder es werden Beispiele sowie bestimmte Vorschriften für ihre Verwendung angeführt.40
-2. Die auf den Hinweiszeichen nach Artikel 5 Absatz 1 Buchstabe c Ziffer ii
-erscheinenden Worte sind in den Ländern,41 die nicht das lateinische Alphabet
-benutzen, in der Landessprache und in einer Umschreibung in lateinischen Buchstaben wiederzugeben, die soweit wie möglich die Aussprache in der Landessprache
-angibt.
+2. Die auf den Hinweiszeichen nach Artikel 5 Absatz 1 Buchstabe c Ziffer ii erscheinenden Worte sind in den Ländern,41 die nicht das lateinische Alphabet benutzen, in der Landessprache und in einer Umschreibung in lateinischen Buchstaben
+wiederzugeben, die soweit wie möglich die Aussprache in der Landessprache angibt.
 3. In den Ländern, die nicht das lateinische Alphabet benutzen, können die Worte in
 lateinischen Buchstaben entweder auf demselben Zeichen sein wie die Worte in der
 Landessprache oder auf einem Wiederholungszeichen.
@@ -799,26 +788,6 @@ dass unter Berücksichtigung der Strassen- und Verkehrsverhältnisse, insbesonde
 der üblichen Geschwindigkeit der Fahrzeuge und der Entfernung, auf der diese Zeichen sichtbar sind, ihre Wirksamkeit bei Tag und bei Nacht am besten ist; diese Entfernung braucht in den Ortschaften etwa 50 m (55 Yards) nicht zu übersteigen, muss
 aber auf Autobahnen und Schnellverkehrsstrassen mindestens 500 m (550 Yards)
 betragen. Die Zeichen können wiederholt werden. Ein unter dem Zeichen angebrachtes Zusatzschild kann die Entfernung zwischen dem Zeichen und der Kreuzung
-38
-39
-40
-41
-
-Eingefügt durch Bst. A der Änd. des Übereink., in Kraft seit 28. März 2006
-(AS 2007 3705).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-
-15
-
-0.741.20
-
-Strassenverkehr
-
 angeben; diese Entfernung kann auch auf dem unteren Teil des Zeichens selbst
 angegeben werden.
 Art. 16
@@ -827,10 +796,26 @@ Wegweiser
 
 1. Auf einem Wegweiser können die Namen mehrerer Orte angegeben werden.
 Diese Namen müssen dann auf dem Zeichen untereinander stehen. Grössere Buchstaben dürfen nur für den Namen des wichtigsten Ortes verwendet werden.
+39
+40
+41
+
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+
+15
+
+0.741.20
+
+Strassenverkehr
+
 2. Wenn Entfernungen angegeben werden, müssen die entsprechenden Zahlen
 immer auf die gleiche Höhe neben den Namen des Ortes gesetzt werden. Auf Wegweisern in der Form eines Pfeils sind diese Zahlen zwischen den Namen des Ortes
-und die Pfeilspitze zu setzen; auf den rechteckigen Zeichen sind sie nach dem
-Namen des Ortes zu setzen.
+und die Pfeilspitze zu setzen; auf den rechteckigen Zeichen sind sie nach dem Namen des Ortes zu setzen.
 Art. 17
 
 Strassenbezeichnungsschilder
@@ -859,24 +844,28 @@ grossen Ortschaften. Entsprechend Artikel 16 Absatz 1 tragen diese die Namen ein
 oder mehrerer Orte. Wenn Entfernungen angegeben werden, stehen die entsprechenden Zahlen nach dem Ortsnamen.
 Art. 2043
 
-42
-43
-
-16
-
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Aufgehoben (AS 1997 1321).
-
-Strassenverkehrszeichen. Übereink.
-
 Art. 21
-
-0.741.20
 
 Gemeinsame Vorschriften für die verschiedenen Hinweiszeichen
 
 1. Die in den Artikeln 15 bis 19 angeführten Hinweiszeichen werden dort aufgestellt, wo die zuständigen Behörden es für nützlich erachten.44 Die anderen Hinweiszeichen werden unter Berücksichtigung des Artikels 6 Absatz 1 nur da aufgestellt, wo die zuständigen Behörden es für unerlässlich erachten; insbesondere sind
+
+42
+43
+44
+
+16
+
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Aufgehoben (AS 1997 1321).
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+
+Strassenverkehrszeichen. Übereink.
+
+0.741.20
+
 die Zeichen F 2 bis F 7 nur auf den Strassen aufzustellen, an denen Pannenhilfen,
 Tankstellen, Hotels oder Gasthäuser selten sind.
 2. Die Hinweiszeichen können wiederholt werden. Ein unter das Zeichen gesetztes
@@ -898,10 +887,6 @@ die Regelung des Fahrzeugsverkehrs verwendet werden, ausser jenen, die nur für
 Bedeutung:
 a)
 
-44
-45
-46
-
 Nichtblinkende Lichter:
 i) das grüne Licht bedeutet die Erlaubnis weiterzufahren; jedoch gibt ein
 zur Verkehrsregelung an einer Kreuzung bestimmtes grünes Licht den
@@ -913,9 +898,13 @@ ii) das rote Licht bedeutet das Verbot weiterzufahren; die Fahrzeuge dürfen nic
 der Mitte oder auf der anderen Seite der Kreuzung angebracht ist, nicht
 in die Kreuzung oder auf einen Fussgängerüberweg an der Kreuzung
 fahren;
+iii) das gelbe Licht, das nur allein oder gleichzeitig mit dem roten Licht gezeigt werden darf, bedeutet, wenn es allein erscheint, dass kein Fahrzeug über die Haltlinie oder die Höhe des Zeichens hinausfahren darf,
+es sei denn, es befindet sich beim Aufleuchten des Lichtes so nahe daran, dass es nicht mehr sicher vor der Haltlinie oder in Höhe des Zeichens angehalten werden kann. Falls das Zeichen in der Mitte oder auf
+der anderen Seite einer Kreuzung angebracht ist, bedeutet das Aufleuchten des gelben Lichtes, dass ein Fahrzeug weder in die Kreuzung
 
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
+45
+46
+
 Aufgehoben (AS 1997 1321).
 Aufgehoben (AS 1997 1321).
 
@@ -925,15 +914,10 @@ Aufgehoben (AS 1997 1321).
 
 Strassenverkehr
 
-iii) das gelbe Licht, das nur allein oder gleichzeitig mit dem roten Licht
-gezeigt werden darf, bedeutet, wenn es allein erscheint, dass kein Fahrzeug über die Haltlinie oder die Höhe des Zeichens hinausfahren darf,
-es sei denn, es befindet sich beim Aufleuchten des Lichtes so nahe daran, dass es nicht mehr sicher vor der Haltlinie oder in Höhe des Zeichens angehalten werden kann. Falls das Zeichen in der Mitte oder auf
-der anderen Seite einer Kreuzung angebracht ist, bedeutet das Aufleuchten des gelben Lichtes, dass ein Fahrzeug weder in die Kreuzung
 einfahren noch auf einen Fussgängerüberweg an der Kreuzung fahren
 darf, es sei denn, es befindet sich beim Aufleuchten des Lichtes so nahe
-daran, dass es nicht mehr sicher vor der Kreuzung oder vor dem Fussgängerüberweg angehalten werden kann. Wenn es zugleich mit dem
-roten Licht erscheint, kündigt es einen bevorstehenden Phasenwechsel
-an, ohne jedoch das durch das rote Licht bezeichnete Verbot weiterzufahren aufzuheben.
+daran, dass es nicht mehr sicher vor der Kreuzung oder vor dem Fussgängerüberweg angehalten werden kann. Wenn es zugleich mit dem roten Licht erscheint, kündigt es einen bevorstehenden Phasenwechsel an,
+ohne jedoch das durch das rote Licht bezeichnete Verbot weiterzufahren aufzuheben.
 b)
 
 Blinklichter:
@@ -941,10 +925,10 @@ i) ein rotes Blinklicht oder zwei rote Lichter, die abwechselnd so blinken,
 dass das eine aufleuchtet, wenn das andere erlischt, und die auf demselben Träger in derselben Höhe angebracht sind und in dieselbe Richtung
 strahlen; sie bedeuten, dass die Fahrzeuge nicht über die Haltlinie oder,
 wenn keine vorhanden ist, über die Höhe des Zeichens hinausfahren
-dürfen; diese Lichter dürfen nur an Bahnübergängen und an den
-Zufahrten zu beweglichen Brücken oder zu den Anlegestellen von Fähren sowie dazu benutzt werden, um das Weiterfahren zu verbieten
-wegen der Ausfahrt von Feuerwehrfahrzeugen auf die Strasse oder weil
-ein Flugzeug die Strasse in geringer Höhe überfliegt;
+dürfen; diese Lichter dürfen nur an Bahnübergängen und an den Zufahrten zu beweglichen Brücken oder zu den Anlegestellen von Fähren
+sowie dazu benutzt werden, um das Weiterfahren zu verbieten wegen
+der Ausfahrt von Feuerwehrfahrzeugen auf die Strasse oder weil ein
+Flugzeug die Strasse in geringer Höhe überfliegt;
 ii) ein gelbes Blinklicht oder zwei abwechselnd blinkende gelbe Lichter
 bedeuten, dass die Führer weiterfahren können, jedoch mit besonderer
 Vorsicht.
@@ -957,19 +941,16 @@ grüne Licht dürfen nicht gleichzeitig aufleuchten. Die Zeichen des Zwei-Farben
 für den Ersatz der bestehenden Anlagen errichteten Anlagen zu verwenden.
 3bis a) Die Vorschriften des Artikels 6 Absätze 1, 2 und 3 über die Strassenverkehrszeichen gelten für die Verkehrslichtzeichen mit Ausnahme derjenigen
 an Bahnübergängen.
-b)
 
 18
+
+b)
 
 Verkehrslichtzeichen an Kreuzungen werden vor der Kreuzung oder in der
 Mitte und über der Kreuzung aufgestellt; sie können auf der anderen Seite
 der Kreuzung und/oder in Augenhöhe des Fahrers wiederholt werden.
 
-Strassenverkehrszeichen. Übereink.
-
 c)
-
-0.741.20
 
 Ausserdem wird empfohlen, dass die innerstaatlichen Rechtsvorschriften
 vorsehen, dass die Verkehrslichtzeichen
@@ -977,8 +958,12 @@ i) so aufgestellt werden, dass sie den Fahrzeugverkehr auf der Fahrbahn
 nicht behindern bzw. bei auf den Seitenstreifen aufgestellten Verkehrslichtzeichen die Fussgänger möglichst wenig behindern;
 ii) von weitem leicht zu sehen und beim Annähern leicht zu verstehen
 sind;
-iii) auf dem Gebiet jeder Vertragspartei unter Berücksichtigung der Strassenkategorien genormt sind.47
 
+Strassenverkehrszeichen. Übereink.
+
+0.741.20
+
+iii) auf dem Gebiet jeder Vertragspartei unter Berücksichtigung der Strassenkategorien genormt sind.47
 4. Die in den Absätzen 2 und 3 angeführten Lichter des Drei- und Zwei- FarbenSystems müssen entweder senkrecht oder waagrecht angeordnet sein.
 5. Wenn die Lichter senkrecht angeordnet sind, muss das rote Licht oben, wenn sie
 waagrecht angeordnet sind, muss es auf der der Verkehrsrichtung entgegengesetzten
@@ -1003,12 +988,17 @@ weiterfahren dürfen, unabhängig davon, in welcher Phase sich das Drei-FarbenSy
 auf einem Fahrstreifen, der entweder dem Verkehr in der durch den Pfeil angezeigten Richtung vorbehalten ist oder den dieser Verkehr benutzen muss, in der angezeigten Richtung weiterfahren müssen, falls sie durch Stillstehen den Verkehr der
 hinter ihnen auf demselben Fahrstreifen befindlichen Fahrzeuge aufhalten und
 immer vorausgesetzt, dass sie die Fahrzeuge des Verkehrsstroms, in den sie sich
+einreihen, vorbeifahren lassen und Fussgänger nicht in Gefahr bringen. Diese zusätzlichen grünen Lichter sind vorzugsweise in gleicher Höhe wie das normale grüne
+Licht anzubringen.
+11. a) Sind über den durch Längsmarkierungen gekennzeichneten Fahrstreifen
+einer Fahrbahn mit mehr als zwei Fahrstreifen grüne oder rote Lichter angebracht, so bedeutet das rote Licht das Verbot, das grüne Licht die Erlaubnis,
+den Fahrstreifen, über dem es sich befindet, zu benutzen. Das so angebrachte
 47
 48
 
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 19
@@ -1017,11 +1007,6 @@ Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 199
 
 Strassenverkehr
 
-einreihen, vorbeifahren lassen und Fussgänger nicht in Gefahr bringen. Diese zusätzlichen grünen Lichter sind vorzugsweise in gleicher Höhe wie das normale grüne
-Licht anzubringen.
-11. a) Sind über den durch Längsmarkierungen gekennzeichneten Fahrstreifen
-einer Fahrbahn mit mehr als zwei Fahrstreifen grüne oder rote Lichter angebracht, so bedeutet das rote Licht das Verbot, das grüne Licht die Erlaubnis,
-den Fahrstreifen, über dem es sich befindet, zu benutzen. Das so angebrachte
 rote Licht muss die Form von zwei gekreuzten Schrägbalken und das grüne
 Licht die Form eines Pfeils mit nach unten gerichteter Spitze haben.
 b)
@@ -1036,8 +1021,7 @@ Pfeil angezeigten Fahrstreifen wechseln müssen.49
 12. Die innerstaatlichen Rechtsvorschriften können vorsehen, dass an bestimmten
 Bahnübergängen ein mondweisses Blinklicht mit langsamer Blinkfolge aufzustellen
 ist, das die Erlaubnis zur Weiterfahrt anzeigt.
-13. Sind die Verkehrslichtzeichen nur für Radfahrer bestimmt, so ist diese
-Beschränkung, wenn es nötig ist, um Verwechslungen zu vermeiden, durch die Silhouette eines Fahrrads auf dem Zeichen selbst oder durch ein Zeichen im Kleinformat anzuzeigen, das durch ein rechteckiges Schild ergänzt wird, auf dem ein Fahrrad
+13. Sind die Verkehrslichtzeichen nur für Radfahrer bestimmt, so ist diese Beschränkung, wenn es nötig ist, um Verwechslungen zu vermeiden, durch die Silhouette eines Fahrrads auf dem Zeichen selbst oder durch ein Zeichen im Kleinformat anzuzeigen, das durch ein rechteckiges Schild ergänzt wird, auf dem ein Fahrrad
 dargestellt ist.
 Art. 24
 
@@ -1047,34 +1031,33 @@ Nur für Fussgänger bestimmte Zeichen
 sind die folgenden und haben die nachstehende Bedeutung:
 a)
 
+b)
+
 Nichtblinkende Lichter:
 i) das grüne Licht zeigt den Fussgängern an, dass sie gehen dürfen;
 ii) das gelbe Licht verbietet den Fussgängern zu gehen; diejenigen aber,
 die sich bereits auf der Fahrbahn befinden, dürfen weitergehen;
 iii) das rote Licht verbietet den Fussgängern, die Fahrbahn zu betreten.
-
-b)
-
 Blinklichter:
 das grüne Blinklicht bedeutet, dass das Ende der Zeitspanne, während der
-die Fussgänger die Fahrbahn überqueren dürfen, bevorsteht und dass das
-rote Licht gleich aufleuchten wird.
+die Fussgänger die Fahrbahn überqueren dürfen, bevorsteht und dass das rote Licht gleich aufleuchten wird.
+
+2. Für Fussgänger sind vorzugsweise Lichtzeichen des Zwei-Farben-Systems mit
+zwei Lichtern, Rot und Grün, zu verwenden; jedoch ist auch das Drei-FarbenSystem mit drei Lichtern, Rot, Gelb und Grün zulässig. Es dürfen niemals zwei
+Lichter gleichzeitig aufleuchten.
+3. Die Lichter sind senkrecht untereinander anzuordnen, wobei das rote Licht immer oben und das grüne immer unten ist. Das rote Licht hat vorzugsweise die Form
 
 49
 
 20
 
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-2. Für Fussgänger sind vorzugsweise Lichtzeichen des Zwei-Farben-Systems mit
-zwei Lichtern, Rot und Grün, zu verwenden; jedoch ist auch das Drei-FarbenSystem mit drei Lichtern, Rot, Gelb und Grün zulässig. Es dürfen niemals zwei
-Lichter gleichzeitig aufleuchten.
-3. Die Lichter sind senkrecht untereinander anzuordnen, wobei das rote Licht immer oben und das grüne immer unten ist. Das rote Licht hat vorzugsweise die Form
 eines stehenden Fussgängers oder stehender Fussgänger und das grüne Licht die
 Form eines gehenden Fussgängers oder gehender Fussgänger.
 4. Die Beschaffenheit und Anbringung der Lichtzeichen für Fussgänger müssen
@@ -1099,23 +1082,13 @@ der Verkehrsrichtung entgegengesetzten Seite dieser Markierung zu fahren. Eine a
 zwei ununterbrochenen Linien bestehende Längsmarkierung hat dieselbe Bedeutung.
 2. a)
 
-50
-
 Eine Längsmarkierung, die aus einer unterbrochenen Linie auf der Fahrbahn
 besteht, bedeutet kein Verbot, sondern dient dazu,
 i) die Fahrstreifen zu begrenzen, um den Verkehr zu leiten, oder
 ii) eine ununterbrochene Linie und das durch diese angezeigte Verbot oder
 einen anderen Strassenabschnitt mit besonderer Gefahr anzukündigen.
 
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-
-21
-
-0.741.20
 b)
-
-Strassenverkehr
 
 Das Verhältnis zwischen Strichabstand und Strichlänge muss bei den nach
 Buchstabe a Ziffer ii verwendeten unterbrochenen Linien deutlich geringer
@@ -1123,6 +1096,21 @@ sein als bei den nach Buchstabe a Ziffer i.
 
 c)51 Doppelte, unterbrochene Linien können auch zur Begrenzung eines oder
 mehrerer Fahrstreifen benutzt werden, auf denen die Fahrtrichtung entsprechend Artikel 23 Absatz 11 umgekehrt werden kann.
+
+50
+51
+
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+
+21
+
+0.741.20
+
+Strassenverkehr
+
 3. Besteht eine Längsmarkierung auf der Fahrbahn aus einer ununterbrochenen
 neben einer unterbrochenen Linie, so müssen die Führer nur die auf ihrer Seite
 befindliche Linie berücksichtigen. Diese Bestimmung hindert die Führer, die in
@@ -1144,32 +1132,33 @@ können.
 Art. 27
 1. Eine Quermarkierung, die aus einer ununterbrochenen Linie besteht und über die
 Breite eines oder mehrerer Fahrstreifen angebracht ist, bezeichnet die Linie, hinter
-51
-52
-53
-54
-
-22
-
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Eingefügt durch Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Fassung gemäss Bst. A der Änd. des Übereink., in Kraft seit 28. März 2006
-(AS 2007 3705).
-
-Strassenverkehrszeichen. Übereink.
-
-0.741.20
-
 der die Führer entsprechend dem Zeichen B 2 «Halt» nach Artikel 10 Absatz 3
 anhalten müssen.55 Eine solche Markierung kann auch verwendet werden, um die
 Linie zu bezeichnen, hinter der die Führer entsprechend einem Lichtzeichen, einem
 Zeichen eines Verkehrspolizisten oder vor einem Bahnübergang anhalten müssen.
 Vor Markierungen, die das Zeichen B 2 ergänzen, kann auf der Fahrbahn das Wort
 STOP angebracht werden.
+
+52
+53
+54
+55
+
+22
+
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Eingefügt durch Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+Fassung gemäss Bst. A der Änd. des Übereink., in Kraft seit 28. März 2006
+(AS 2007 3705).
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
+(AS 1997 1321).
+
+Strassenverkehrszeichen. Übereink.
+
+0.741.20
+
 2. Sofern dies nicht technisch unmöglich ist, ist die in Absatz 1 beschriebene Quermarkierung überall dort anzubringen, wo ein Zeichen B 2 aufgestellt ist.
 3. Eine Quermarkierung, die aus einer unterbrochenen Linie besteht und über die
 Breite eines oder mehrerer Fahrstreifen angebracht ist, bezeichnet die Linie, die die
@@ -1192,13 +1181,12 @@ Pfeil angebracht, so müssen die Führer der Richtung oder einer der Richtungen 
 2. Vorbehaltlich des Artikels 27 Absatz 4 hinsichtlich der Fussgängerüberwege
 bedeutet die Markierung einer Fahrbahnfläche oder einer etwas höher als die Fahrbahn gelegenen Fläche mit parallelen Schrägstreifen, die durch eine ununterbrochene oder unterbrochene Linie umgrenzt sind, dass bei ununterbrochener Linie Fahrzeuge diese Fläche nicht befahren dürfen und, bei unterbrochener Linie, Fahrzeuge
 die Fläche ebenfalls nicht befahren dürfen, es sei denn, dass diese Fahrbewegung
+offensichtlich gefahrlos ausgeführt werden kann oder nur dazu dient, in eine Querstrasse auf der anderen Seite der Fahrbahn zu gelangen.
+3. Eine Zickzacklinie am Fahrbahnrand bedeutet, dass das Parken auf dieser Fahrbahnseite im Bereich der Linie verboten ist. Die Zickzacklinie kann, eventuell
 
-55
 56
 
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
-(AS 1997 1321).
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 23
@@ -1207,8 +1195,6 @@ Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 199
 
 Strassenverkehr
 
-offensichtlich gefahrlos ausgeführt werden kann oder nur dazu dient, in eine Querstrasse auf der anderen Seite der Fahrbahn zu gelangen.
-3. Eine Zickzacklinie am Fahrbahnrand bedeutet, dass das Parken auf dieser Fahrbahnseite im Bereich der Linie verboten ist. Die Zickzacklinie kann, eventuell
 ergänzt durch die Aufschrift «Bus» oder den Buchstaben «A», verwendet werden,
 um die Haltestelle eines Busses oder Oberleitungsbusses anzuzeigen.57
 Art. 29
@@ -1231,6 +1217,10 @@ Es wird empfohlen, solche Markierungen mit rückstrahlenden Materialien zu verse
 Art. 29bis 60
 1. Sollen dauerhafte Strassenmarkierungen für eine bestimmte Zeit geändert werden, insbesondere wegen Strassenbauarbeiten oder Umleitungen, sind vorübergehende Markierungen anzubringen, die eine andere Farbe als für die dauerhaften
 Markierungen verwendete Farbe haben.
+2. Vorübergehende Markierungen gehen dauerhaften Markierungen vor und sind
+von den Verkehrsteilnehmern zu beachten. Könnte das Nebeneinander vorübergehender und dauerhafter Strassenmarkierungen zu einer Verwechslung führen, sind
+die dauerhaften Markierungen abzudecken oder zu entfernen.
+
 57
 58
 59
@@ -1238,7 +1228,7 @@ Markierungen verwendete Farbe haben.
 
 24
 
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 Fassung gemäss Bst. A der Änd. des Übereink., in Kraft seit 28. März 2006
 (AS 2007 3705).
@@ -1251,9 +1241,6 @@ Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-2. Vorübergehende Markierungen gehen dauerhaften Markierungen vor und sind
-von den Verkehrsteilnehmern zu beachten. Könnte das Nebeneinander vorübergehender und dauerhafter Strassenmarkierungen zu einer Verwechslung führen, sind
-die dauerhaften Markierungen abzudecken oder zu entfernen.
 3. Vorübergehende Markierungen sind vorzugsweise mit rückstrahlenden Materialien zu versehen und können zur Verbesserung der Verkehrsleitung durch Baken,
 Nägel oder Rückstrahler ergänzt werden.
 Art. 3061
@@ -1291,9 +1278,16 @@ Jede Vertragspartei hat für ihr gesamtes Hoheitsgebiet dieselbe Farbe oder dass
 Farbensystem für die zur Kennzeichnung des Fahrbahnrandes verwendeten Lichter
 oder Rückstrahlvorrichtungen anzunehmen.
 
+Bahnübergänge
+Art. 33
+1. a)
+
 61
 
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Wenn an einem Bahnübergang eine Warnanlage angebracht ist, um die
+Annäherung der Züge oder das unmittelbar bevorstehende Schliessen der
+
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 
 25
@@ -1302,12 +1296,6 @@ Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 199
 
 Strassenverkehr
 
-Bahnübergänge
-Art. 33
-1. a)
-
-Wenn an einem Bahnübergang eine Warnanlage angebracht ist, um die
-Annäherung der Züge oder das unmittelbar bevorstehende Schliessen der
 Schranken oder Halbschranken anzuzeigen, muss sie aus einem roten Blinklicht oder aus abwechselnd blinkenden roten Lichtern bestehen, wie es in
 Artikel 23 Absatz 1 Buchstabe b vorgesehen ist. Jedoch
 i) können die roten Blinklichter durch ein in Artikel 23 Absatz 2 beschriebenes Lichtzeichen des Drei-Farben-Systems (Rot, Gelb, Grün) oder
@@ -1316,11 +1304,9 @@ ersetzt werden, wenn sich an der Strasse kurz vor dem Bahnübergang
 andere Drei-Farben-Lichtzeichen befinden oder wenn der Bahnübergang mit Schranken versehen ist;
 ii) kann an Feldwegen, wo der Verkehr sehr gering ist, und an Wegen für
 Fussgänger nur ein akustisches Zeichen verwendet werden.
-
 b)
 
-In allen Fällen können die Lichtzeichen durch ein akustisches Zeichen
-ergänzt werden.
+In allen Fällen können die Lichtzeichen durch ein akustisches Zeichen ergänzt werden.
 
 2. Die Lichtzeichen sind an dem der Verkehrsrichtung entsprechenden Fahrbahnrand aufzustellen; wenn die Umstände – beispielsweise die Sichtbarkeit der Zeichen
 oder die Verkehrsdichte – es verlangen, sind die Zeichen auf der anderen Strassenseite zu wiederholen. Wenn es jedoch auf Grund der örtlichen Verhältnisse zweckmässig ist, können die Lichter auf einer Verkehrsinsel in der Mitte der Fahrbahn
@@ -1334,22 +1320,22 @@ Art. 34
 Bahnkörpers angebrachten Halbschranken bedeuten diese quer über die Strasse heruntergelassenen Schranken oder Halbschranken, dass kein Verkehrsteilnehmer über
 die nächstgelegene Schranke oder Halbschranke hinaus seinen Weg fortsetzen darf;
 das Schliessen der Schranken und das Schliessen der Halbschranken haben die gleiche Bedeutung.
-2. Das Aufleuchten des roten Lichtes oder der roten Lichter, die in Artikel 33
-Absatz 1 Buchstabe a genannt sind, oder das Ertönen des dort genannten akustischen
+2. Das Aufleuchten des roten Lichtes oder der roten Lichter, die in Artikel 33 Absatz 1 Buchstabe a genannt sind, oder das Ertönen des dort genannten akustischen
 Zeichens bedeutet gleichfalls, dass kein Verkehrsteilnehmer über die Haltlinie oder,
 wenn keine vorhanden ist, über das Zeichen hinaus seinen Weg fortsetzen darf. Das
 Aufleuchten des gelben Lichtes des in Artikel 33 Absatz 1 Buchstabe a Ziffer i
 genannten Drei-Farben-Systems bedeutet, dass kein Verkehrsteilnehmer über die
+Haltlinie oder, wenn keine vorhanden ist, über das Zeichen hinaus seinen Weg
+fortsetzen darf, es sei denn, ein Fahrzeug befindet sich beim Aufleuchten des gelben
+Lichtes so nahe an dem Zeichen, dass es vor diesem nicht mehr sicher angehalten
+werden kann.
+
 26
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-Haltlinie oder, wenn keine vorhanden ist, über das Zeichen hinaus seinen Weg
-fortsetzen darf, es sei denn, ein Fahrzeug befindet sich beim Aufleuchten des gelben
-Lichtes so nahe an dem Zeichen, dass es vor diesem nicht mehr sicher angehalten
-werden kann.
 Art. 35
 1. Die Schranken und Halbschranken an Bahnübergängen sind mit roten und weissen, roten und gelben, schwarzen und weissen oder gelben und schwarzen Streifen
 deutlich zu kennzeichnen. Sie dürfen jedoch nur weiss oder nur gelb bemalt sein,
@@ -1388,15 +1374,17 @@ verkehren;
 
 b)
 
-jeden Bahnübergang mit Schranken oder Halbschranken oder mit einer
-Anlage zur Ankündigung einer Zugannäherung versehen zu lassen, es sei
-denn, die Verkehrsteilnehmer können den Bahnkörper nach beiden Seiten
-des Übergangs so weit überblicken, dass, unter Berücksichtigung der
-Höchstgeschwindigkeit der Züge, der Führer eines sich von der einen oder
-der anderen Seite dem Bahnkörper nähernden Strassenfahrzeugs Zeit hat anzuhalten, bevor er den Bahnübergang befahrt, wenn ein Zug in Sicht kommt,
-und dass ferner die Verkehrsteilnehmer, die sich bereits auf dem Übergang
+jeden Bahnübergang mit Schranken oder Halbschranken oder mit einer Anlage zur Ankündigung einer Zugannäherung versehen zu lassen, es sei denn,
+die Verkehrsteilnehmer können den Bahnkörper nach beiden Seiten des
+Übergangs so weit überblicken, dass, unter Berücksichtigung der Höchstgeschwindigkeit der Züge, der Führer eines sich von der einen oder der anderen Seite dem Bahnkörper nähernden Strassenfahrzeugs Zeit hat anzuhalten,
+bevor er den Bahnübergang befahrt, wenn ein Zug in Sicht kommt, und dass
+ferner die Verkehrsteilnehmer, die sich bereits auf dem Übergang befinden,
+Zeit haben, die andere Seite zu erreichen, wenn ein Zug in Sicht kommt; die
+Vertragsparteien brauchen jedoch die Bestimmungen dieses Buchstabens bei
+den Bahnübergängen nicht zu beachten, wo Züge verhältnismässig langsam
+fahren oder wo nur geringer Kraftfahrzeugverkehr herrscht;
 
-Fassung gemäss Ziff. I der Änderung des Übereink., in Kraft seit 30. Nov. 1995
+Fassung gemäss Ziff. I der Änd. des Übereink., in Kraft seit 30. Nov. 1995
 (AS 1997 1321).
 Aufgehoben (AS 1997 1321).
 
@@ -1406,10 +1394,6 @@ Aufgehoben (AS 1997 1321).
 
 Strassenverkehr
 
-befinden, Zeit haben, die andere Seite zu erreichen, wenn ein Zug in Sicht
-kommt; die Vertragsparteien brauchen jedoch die Bestimmungen dieses
-Buchstabens bei den Bahnübergängen nicht zu beachten, wo Züge verhältnismässig langsam fahren oder wo nur geringer Kraftfahrzeugverkehr
-herrscht;
 c)
 
 jeden Bahnübergang mit Schranken oder Halbschranken, die von einer Stelle
@@ -1429,8 +1413,7 @@ mit rückstrahlenden Stoffen oder Vorrichtungen versehen zu lassen und sie,
 wenn nötig, während der Nacht zu beleuchten; ausserdem auf Strassen, auf
 denen der Kraftfahrzeugverkehr während der Nacht stark ist, die vor dem
 Übergang aufgestellten Gefahrenwarnzeichen mit rückstrahlenden Stoffen
-oder Vorrichtungen zu versehen und, wenn nötig, während der Nacht zu
-beleuchten;
+oder Vorrichtungen zu versehen und, wenn nötig, während der Nacht zu beleuchten;
 
 f)
 
@@ -1451,6 +1434,9 @@ zum 31. Dezember 1969 allen Mitgliedstaaten der Vereinten Nationen oder Mitglied
 jedem anderen Staat, der von der Generalversammlung der Vereinten Nationen eingeladen wird, dem Übereinkommen beizutreten, zur Unterzeichnung auf.
 2. Dieses Übereinkommen bedarf der Ratifikation. Die Ratifikationsurkunden sind
 beim Generalsekretär der Vereinten Nationen zu hinterlegen.
+3. Dieses Übereinkommen bleibt für jeden der in Absatz 1 erwähnten Staaten zum
+Beitritt offen. Die Beitrittsurkunden sind beim Generalsekretär zu hinterlegen.
+
 64
 
 28
@@ -1461,8 +1447,6 @@ Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-3. Dieses Übereinkommen bleibt für jeden der in Absatz 1 erwähnten Staaten zum
-Beitritt offen. Die Beitrittsurkunden sind beim Generalsekretär zu hinterlegen.
 Art. 38
 1. Jeder Staat kann bei der Unterzeichnung, der Ratifikation, dem Beitritt oder
 jederzeit danach durch eine an den Generalsekretär gerichtete Notifikation erklären,
@@ -1473,22 +1457,26 @@ beim Generalsekretär anwendbar oder am Tage des Inkrafttretens des Übereinkomm
 2. Jeder Staat, der eine Notifikation nach Absatz 1 abgibt, muss für die Hoheitsgebiete, in deren Namen er diese Notifikation abgegeben hat, die Erklärungen nach
 Artikel 46 Absatz 2 notifizieren.
 3. Jeder Staat, der nach Absatz 1 eine Erklärung abgegeben hat, kann jederzeit
-danach durch eine an den Generalsekretär gerichtete Notifikation erklären, dass dieses Übereinkommen auf das in der Notifikation genannte Hoheitsgebiet keine
-Anwendung mehr finden soll, und das Übereinkommen tritt sodann ein Jahr nach
-dem Eingang dieser Notifikation beim Generalsekretär für das betreffende Hoheitsgebiet ausser Kraft.
+danach durch eine an den Generalsekretär gerichtete Notifikation erklären, dass dieses Übereinkommen auf das in der Notifikation genannte Hoheitsgebiet keine Anwendung mehr finden soll, und das Übereinkommen tritt sodann ein Jahr nach dem
+Eingang dieser Notifikation beim Generalsekretär für das betreffende Hoheitsgebiet
+ausser Kraft.
 Art. 39
 1. Dieses Übereinkommen tritt zwölf Monate nach der Hinterlegung der fünfzehnten Ratifikations- oder Beitrittsurkunde in Kraft.
 2. Für jeden Staat, der dieses Übereinkommen nach der Hinterlegung der fünfzehnten Ratifikations- oder Beitrittsurkunde ratifiziert oder ihm beitritt, tritt es zwölf
 Monate nach der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 40
 Im Verhältnis unter den Vertragsparteien hebt dieses Übereinkommen bei seinem
-Inkrafttreten das am 30. März 193165 in Genf zur Unterzeichnung aufgelegte
-Abkommen über die Vereinheitlichung der Wegezeichen sowie das am 19. September 1949 in Genf zur Unterzeichnung aufgelegte Protokoll über Strassenverkehrszeichen auf und ersetzt sie.
+Inkrafttreten das am 30. März 193165 in Genf zur Unterzeichnung aufgelegte Abkommen über die Vereinheitlichung der Wegezeichen sowie das am 19. September
+1949 in Genf zur Unterzeichnung aufgelegte Protokoll über Strassenverkehrszeichen
+auf und ersetzt sie.
 Art. 41
 1. Ist dieses Übereinkommen ein Jahr in Kraft gewesen, so kann jede Vertragspartei
 eine oder mehrere Änderungen des Übereinkommens vorschlagen. Der Wortlaut
 jedes Änderungsvorschlags ist mit einer Begründung dem Generalsekretär mitzuteilen, der ihn an alle Vertragsparteien übermittelt. Diese können dem Generalsekretär
 binnen zwölf Monaten nach dem Zeitpunkt dieser Übermittlung mitteilen, ob sie: a)
+die Änderung annehmen; oder b) die Änderung ablehnen; oder c) die Einberufung
+einer Konferenz zur Prüfung dieser Änderung wünschen. Der Generalsekretär über-
+
 65
 
 SR 0.741.21
@@ -1499,8 +1487,7 @@ SR 0.741.21
 
 Strassenverkehr
 
-die Änderung annehmen; oder b) die Änderung ablehnen; oder c) die Einberufung
-einer Konferenz zur Prüfung dieser Änderung wünschen. Der Generalsekretär übermittelt den Wortlaut der vorgeschlagenen Änderung auch allen anderen in Artikel 37
+mittelt den Wortlaut der vorgeschlagenen Änderung auch allen anderen in Artikel 37
 Absatz 1 bezeichneten Staaten.
 2. a)
 
@@ -1509,25 +1496,16 @@ angenommen, wenn während der vorerwähnten Zwölfmonatsfrist weniger
 als ein Drittel der Vertragsparteien dem Generalsekretär mitteilt, dass sie
 entweder die Änderung ablehnen oder die Einberufung einer Konferenz zur
 Prüfung dieser Änderung wünschen. Der Generalsekretär notifiziert allen
-Vertragsparteien alle Annahmen und Ablehnungen der vorgeschlagenen
-Änderung und alle Wünsche nach Einberufung einer Konferenz. Wenn die
-Gesamtzahl der innerhalb der genannten Zwölfmonatsfrist eingegangenen
-Ablehnungen oder Wünsche nach Einberufung einer Konferenz weniger als
-ein Drittel aller Vertragsparteien beträgt, notifiziert der Generalsekretär allen
-Vertragsparteien, dass die Änderung sechs Monate nach Ablauf der im
-Absatz 1 festgesetzten Zwölfmonatsfrist für alle Vertragsparteien in Kraft
-tritt, ausgenommen für jene, die binnen der festgesetzten Frist die Änderung
-ablehnen oder die Einberufung einer Konferenz zur Prüfung gewünscht
-haben.
+Vertragsparteien alle Annahmen und Ablehnungen der vorgeschlagenen Änderung und alle Wünsche nach Einberufung einer Konferenz. Wenn die Gesamtzahl der innerhalb der genannten Zwölfmonatsfrist eingegangenen Ablehnungen oder Wünsche nach Einberufung einer Konferenz weniger als ein
+Drittel aller Vertragsparteien beträgt, notifiziert der Generalsekretär allen
+Vertragsparteien, dass die Änderung sechs Monate nach Ablauf der im Absatz 1 festgesetzten Zwölfmonatsfrist für alle Vertragsparteien in Kraft tritt,
+ausgenommen für jene, die binnen der festgesetzten Frist die Änderung ablehnen oder die Einberufung einer Konferenz zur Prüfung gewünscht haben.
 
 b)
 
-Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist einen
-Änderungsvorschlag abgelehnt oder die Einberufung einer Konferenz zur
-Prüfung gewünscht hat, kann jederzeit nach Ablauf dieser Frist dem Generalsekretär notifizieren, dass sie die Änderung annimmt; der Generalsekretär
+Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist einen Änderungsvorschlag abgelehnt oder die Einberufung einer Konferenz zur Prüfung gewünscht hat, kann jederzeit nach Ablauf dieser Frist dem Generalsekretär notifizieren, dass sie die Änderung annimmt; der Generalsekretär
 übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung
-tritt für die Vertragsparteien, die ihre Annahme notifiziert haben, sechs
-Monate nach Eingang ihrer Notifikation beim Generalsekretär in Kraft.
+tritt für die Vertragsparteien, die ihre Annahme notifiziert haben, sechs Monate nach Eingang ihrer Notifikation beim Generalsekretär in Kraft.
 
 3. Wenn ein Änderungsvorschlag nicht nach Absatz 2 angenommen wurde und
 während der im Absatz 1 festgesetzten Zwölfmonatsfrist weniger als die Hälfte der
@@ -1547,23 +1525,20 @@ Staaten.
 
 Jede Änderung dieses Übereinkommens gilt als angenommen, wenn sie
 durch eine Zweidrittelmehrheit der auf der Konferenz vertretenen Staaten
-gebilligt wird, sofern diese Mehrheit mindestens zwei Drittel der Gesamt-
+gebilligt wird, sofern diese Mehrheit mindestens zwei Drittel der Gesamtzahl der auf der Konferenz vertretenen Vertragsparteien umfasst. Der Generalsekretär notifiziert allen Vertragsparteien die Annahme der Änderung und
+diese tritt für alle Vertragsparteien zwölf Monate nach dem Zeitpunkt dieser
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-zahl der auf der Konferenz vertretenen Vertragsparteien umfasst. Der Generalsekretär notifiziert allen Vertragsparteien die Annahme der Änderung und
-diese tritt für alle Vertragsparteien zwölf Monate nach dem Zeitpunkt dieser
 Notifizierung in Kraft, ausgenommen für jene, die binnen dieser Frist dem
 Generalsekretär notifizieren, dass sie die Änderung ablehnen.
 b)
 
-Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist eine
-Änderung abgelehnt hat, kann jederzeit dem Generalsekretär notifizieren,
-dass sie die Änderung annimmt, und der Generalsekretär übermittelt diese
-Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der
-Notifikation beim Generalsekretär oder nach Ablauf der genannten Zwölfmonatsfrist, wenn dieser Zeitpunkt später ist, in Kraft.
+Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist eine Änderung abgelehnt hat, kann jederzeit dem Generalsekretär notifizieren, dass
+sie die Änderung annimmt, und der Generalsekretär übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der Notifikation beim Generalsekretär oder nach Ablauf der genannten
+Zwölfmonatsfrist, wenn dieser Zeitpunkt später ist, in Kraft.
 
 6. Gilt der Änderungsvorschlag nach Absatz 2 als nicht angenommen, und sind die
 in Absatz 3 vorgeschriebenen Bedingungen für die Einberufung einer Konferenz
@@ -1586,17 +1561,15 @@ Erfordernisse der Lage beschränkt sind.
 Art. 46
 1. Jeder Staat kann bei der Unterzeichnung dieses Übereinkommens oder bei der
 Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass er sich durch
-Artikel 44 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegen-
+Artikel 44 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber einer Vertragspartei, die eine solche Erklärung abgegeben hat, durch Artikel 44
+nicht gebunden.
 
 31
 
 0.741.20
+2. a)
 
 Strassenverkehr
-
-über einer Vertragspartei, die eine solche Erklärung abgegeben hat, durch Artikel 44
-nicht gebunden.
-2. a)
 
 Jeder Staat muss bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde durch eine an den Generalsekretär gerichtete Notifikation hinsichtlich
 der Anwendung dieses Übereinkommens erklären,
@@ -1635,20 +1608,21 @@ Vorbehalt notifiziert hat.
 
 Art. 47
 Ausser den nach den Artikeln 41 und 46 vorgesehenen Erklärungen, Notifikationen
-und Mitteilungen notifiziert der Generalsekretär allen in Artikel 37 Absatz 1
-bezeichneten Staaten
-a)
+und Mitteilungen notifiziert der Generalsekretär allen in Artikel 37 Absatz 1 bezeichneten Staaten
+
 32
 
+a)
+
 die Unterzeichnungen, Ratifikationen und Beitritte nach Artikel 37;
-
-Strassenverkehrszeichen. Übereink.
-
-0.741.20
 
 b)
 
 die Erklärungen nach Artikel 38;
+
+Strassenverkehrszeichen. Übereink.
+
+0.741.20
 
 c)
 
@@ -1682,6 +1656,7 @@ Strassenverkehr
 
 Anhang 166
 
+Strassenverkehrszeichen
 Abschnitt A
 Gefahrenwarnzeichen
 I. Muster
@@ -1695,6 +1670,7 @@ dunkelblau.
 (2) Die Seitenlänge der Zeichen Aa im Normalformat beträgt etwa 0,90 m; die Seitenlänge der Zeichen Aa im Kleinformat soll nicht unter 0,60 m liegen. Die Seitenlänge der Zeichen Ab im Normalformat beträgt etwa 0,60 m; die Seitenlänge der
 Zeichen Ab im Kleinformat soll nicht unter 0,40 m liegen.
 (3) Hinsichtlich der Wahl zwischen den Mustern Aa und Ab siehe Artikel 5 Absatz 2 und Artikel 9 Absatz 1.
+
 II. Symbole und Vorschriften für die Verwendung der Zeichen
 1. Gefährliche Kurve oder gefährliche Kurven
 Um eine gefährliche Kurve oder eine Folge von gefährlichen Kurven anzuzeigen, ist
@@ -1718,33 +1694,32 @@ A 1d: Doppelkurve oder Folge von mehr als zwei Kurven, von denen die
 erste eine Rechtskurve ist.
 
 2. Gefährliches Gefälle
+a)
 
 66
 
 34
 
-a)
-
 Um ein starkes Gefälle anzuzeigen, ist das Zeichen Aa mit dem Symbol A 2a
 und das Zeichen Ab mit dem Symbol A 2b zu verwenden.
 
-b)
-
-Der linke Teil des Symbols A 2a füllt die linke Ecke des Schildes aus; seine
-Grundlinie erstreckt sich über die gesamte Breite des Schildes. In den Symbolen A 2a und A 2b bezeichnet die Ziffer das Gefälle in Prozenten; diese
-
-Ersetzt die Anhänge 1 bis 7 gemäss Ziff. I der Änderung des Übereink., in Kraft seit
+Ersetzt die Anhänge 1 bis 7 gemäss Ziff. I der Änd. des Übereink., in Kraft seit
 30. Nov. 1995 (AS 1997 1321). Bereinigt gemäss Bst. B der Änd. des Übereink., in Kraft
 seit 28. März 2006 (AS 2007 3705).
 
 Strassenverkehrszeichen. Übereink.
 
+b)
+
 0.741.20
 
+Der linke Teil des Symbols A 2a füllt die linke Ecke des Schildes aus; seine
+Grundlinie erstreckt sich über die gesamte Breite des Schildes. In den Symbolen A 2a und A 2b bezeichnet die Ziffer das Gefälle in Prozenten; diese
 Angabe kann durch die eines Verhältnisses ersetzt sein (1 : 10). Jedoch können die Vertragsparteien anstelle des Symbols A 2a oder A 2b, aber unter
 möglichster Berücksichtigung des Artikels 5 Absatz 2 Buchstabe b, das
 Symbol A 2c wählen, wenn sie das Zeichen Aa angenommen haben, und das
 Symbol A 2d wählen, wenn sie das Zeichen Ab angenommen haben.
+
 3. Starke Steigung
 a)
 
@@ -1762,6 +1737,7 @@ wählen und die Vertragsparteien, die das Symbol A 2d gewählt haben, können an
 4. Fahrbahnverengung
 Um eine Fahrbahnverengung anzuzeigen, ist das Symbol A 4a oder ein Symbol, das
 die örtliche Gestaltung klarer zeigt, wie A 4b, zu verwenden.
+
 5. Bewegliche Brücke
 a)
 
@@ -1778,6 +1754,7 @@ A 29b und A 29c des Absatzes 29 aufzustellen.
 6. Strasse, die auf einen Kai oder zu einem Ufer führt
 Um anzuzeigen, dass die Strasse auf einen Kai oder zu einem Ufer führt, ist das
 Symbol A 6 zu verwenden.
+
 7. Unebene Fahrbahn
 a)
 
@@ -1792,7 +1769,6 @@ c)
 
 Um eine Querrinne anzuzeigen, kann das Symbol A 7a durch das Symbol
 A 7c ersetzt werden.
-
 35
 
 0.741.20
@@ -1811,10 +1787,12 @@ Das Symbol kann umgekehrt werden.
 9. Schleudergefahr
 Um einen Strassenabschnitt anzuzeigen, wo mit besonders glatter Fahrbahn zu
 rechnen ist, ist das Symbol A 9 zu verwenden.
+
 10. Rollsplitt
 Um einen Strassenabschnitt anzuzeigen, wo mit dem Wegschleudern von Splitt zu
 rechnen ist, ist das Zeichen Aa mit dem Symbol A 10a und das Zeichen Ab mit dem
 Symbol A 10b zu verwenden.
+
 11. Steinschlag
 a)
 
@@ -1855,6 +1833,9 @@ b)
 Das Symbol kann umgekehrt werden.
 
 14. Radfahrer
+
+36
+
 a)
 
 Um einen Strassenabschnitt anzuzeigen, wo häufig Radfahrer in die Strasse
@@ -1864,20 +1845,17 @@ b)
 
 Das Symbol kann umgekehrt werden.
 
-15. Vieh oder andere Tiere
-a)
-
-36
-
-Um einen Strassenabschnitt anzuzeigen, wo eine besondere Gefahr besteht,
-dass Tiere die Strasse überqueren, ist ein Symbol zu verwenden, das die Sil-
-
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
-houette eines Tieres – Haustier oder Wild – von der Art zeigt, um die es sich
+15. Vieh oder andere Tiere
+a)
+
+Um einen Strassenabschnitt anzuzeigen, wo eine besondere Gefahr besteht,
+dass Tiere die Strasse überqueren, ist ein Symbol zu verwenden, das die Silhouette eines Tieres – Haustier oder Wild – von der Art zeigt, um die es sich
 hauptsächlich handelt, wie das Symbol A 15a für ein Haustier und das Symbol A 15b für Wild.
+
 b)
 
 Das Symbol kann umgekehrt werden.
@@ -1885,6 +1863,7 @@ Das Symbol kann umgekehrt werden.
 16. Baustelle
 Um einen Strassenabschnitt anzuzeigen, wo sich eine Baustelle befindet, ist das
 Symbol A 16 zu verwenden.
+
 17. Lichtzeichen
 a)
 
@@ -1898,8 +1877,8 @@ b)
 
 Dieses Symbol zeigt die drei Farben der Lichter, die es ankündigt.
 
-18. Kreuzung, an der die Vorfahrt durch die allgemein geltende Regel bestimmt
-wird
+18. Kreuzung, an der die Vorfahrt durch die allgemein geltende Regel
+bestimmt wird
 a)
 
 Um eine Kreuzung anzuzeigen, an der die Vorfahrt durch die in dem betreffenden Land allgemein geltende Regel bestimmt wird, ist das Zeichen Aa im
@@ -1911,7 +1890,8 @@ Die Symbole A 18a und A 18b können ersetzt werden durch Symbole, die
 die Art der Kreuzung klarer bezeichnen, wie A 18c, A 18d, A 18e, A 18f und
 A 18g.
 
-19. Kreuzung mit einer Strasse, deren Benutzer Vorfahrt gewähren müssen
+19. Kreuzung mit einer Strasse, deren Benutzer Vorfahrt gewähren
+müssen
 a)
 
 Um eine Kreuzung mit einer Strasse anzuzeigen, deren Benutzer Vorfahrt
@@ -1927,18 +1907,18 @@ c)
 Diese Symbole dürfen auf einer Strasse nur verwendet werden, wenn auf der
 oder den Strassen, mit denen sie die angekündigte Kreuzung bildet, das Zeichen B 1 oder B 2 aufgestellt ist oder wenn auf diesen Strassen (wie Fussoder Feldwege) die Benutzer nach den innerstaatlichen Rechtsvorschriften
 selbst beim Fehlen dieser Zeichen an der Kreuzung Vorfahrt gewähren müssen. Die Verwendung dieser Symbole auf Strassen, wo das Zeichen B 3 aufgestellt ist, ist auf Ausnahmefälle zu beschränken.
-
-20. Kreuzung mit einer Strasse, deren Benutzer Vorfahrt gewährt werden muss
-a)
-
-Wenn an der Kreuzung das Zeichen B 1 «Vorfahrt gewähren» aufgestellt ist,
-ist das Symbol A 20 zu verwenden.
-
 37
 
 0.741.20
 
 Strassenverkehr
+
+20. Kreuzung mit einer Strasse, deren Benutzer Vorfahrt gewährt
+werden muss
+a)
+
+Wenn an der Kreuzung das Zeichen B 1 «Vorfahrt gewähren» aufgestellt ist,
+ist das Symbol A 20 zu verwenden.
 
 b)
 
@@ -1951,9 +1931,11 @@ Anstelle des Zeichens Aa mit diesen Symbolen können jedoch nach Artikel 10 Absa
 
 21. Kreuzung mit Kreisverkehr
 Um eine Kreuzung mit Kreisverkehr anzuzeigen, ist das Symbol A 22 zu verwenden.
+
 22. Kreuzung, an der der Verkehr durch Lichtzeichen geregelt wird
 Falls der Verkehr an der Kreuzung durch Lichtzeichen geregelt wird, kann ergänzend oder anstelle der in den Absätzen 18 bis 21 beschriebenen Zeichen ein Zeichen
 Aa oder Ab mit dem in Absatz 17 beschriebenen Symbol A 17 aufgestellt werden.
+
 23. Gegenverkehr
 a)
 
@@ -1977,14 +1959,10 @@ Das Symbol kann umgekehrt werden.
 
 25. Bahnübergang mit Schranken
 Um Bahnübergänge mit Schranken oder mit versetzt auf beiden Seiten des Bahnkörpers angebrachten Halbschranken anzuzeigen, ist das Symbol A 25 zu verwenden.
+
 26. Andere Bahnübergänge
 Um andere Bahnübergänge anzuzeigen, ist das Symbol A 26a oder A 26b oder aber
 das Symbol A 27 je nach dem Fall zu verwenden.
-27. Strasse kreuzt Strassenbahnschienen
-Um anzuzeigen, dass die Strasse Strassenbahnschienen kreuzt, sofern es sich nicht
-um einen Bahnübergang nach Artikel 1 handelt, so kann das Symbol A 27 verwendet werden.
-Anmerkung: Wenn es für erforderlich erachtet wird, vor Kreuzungen von Strassen
-und Schienenwegen zu warnen, wo der Schienenverkehr sehr langsam ist und der
 
 38
 
@@ -1992,8 +1970,14 @@ Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
+27. Strasse kreuzt Strassenbahnschienen
+Um anzuzeigen, dass die Strasse Strassenbahnschienen kreuzt, sofern es sich nicht
+um einen Bahnübergang nach Artikel 1 handelt, so kann das Symbol A 27 verwendet werden.
+Anmerkung: Wenn es für erforderlich erachtet wird, vor Kreuzungen von Strassen
+und Schienenwegen zu warnen, wo der Schienenverkehr sehr langsam ist und der
 Strassenverkehr durch einen Bahnbediensteten geregelt wird, der die erforderlichen
 Handzeichen gibt, ist das in Absatz 32 beschriebene Zeichen A 32 zu verwenden.
+
 28. Zeichen in unmittelbarer Nähe der Bahnübergänge
 a)
 
@@ -2016,8 +2000,8 @@ Die Länge der Arme des Kreuzes beträgt in der Regel mindestens 1,20 m.
 Bei Platzmangel kann das Zeichen mit nach oben und unten gerichteten
 Spitzen angebracht werden.
 
-29. Zusätzliche Zeichen an der Zufahrt zu Bahnübergängen oder beweglichen
-Brücken
+29. Zusätzliche Zeichen an der Zufahrt zu Bahnübergängen oder
+beweglichen Brücken
 a)
 
 Die in Artikel 9 Absatz 5 angeführten Schilder sind: A 29a, A 29b und A 29c.
@@ -2026,14 +2010,13 @@ Die Schrägstreifen fallen zur Fahrbahn hin ab.
 b)
 
 Über den Zeichen A 29b und A 29c kann in gleicher Weise wie über dem
-Zeichen A 29a das Gefahrenwarnzeichen für Bahnübergänge oder für
-bewegliche Brücken angebracht werden.
+Zeichen A 29a das Gefahrenwarnzeichen für Bahnübergänge oder für bewegliche Brücken angebracht werden.
 
 30. Flugplatz
 a)
 
-Um einen Strassenabschnitt anzuzeigen, wo mit Überfliegen in geringer
-Höhe durch startende oder landende Flugzeuge zu rechnen ist, ist das Symbol A 30 zu verwenden.
+Um einen Strassenabschnitt anzuzeigen, wo mit Überfliegen in geringer Höhe durch startende oder landende Flugzeuge zu rechnen ist, ist das Symbol
+A 30 zu verwenden.
 
 b)
 
@@ -2049,6 +2032,12 @@ b)
 
 Das Symbol kann umgekehrt werden.
 
+39
+
+0.741.20
+
+Strassenverkehr
+
 32. Andere Gefahren
 a)
 
@@ -2061,12 +2050,7 @@ b)
 Es steht den Vertragsparteien jedoch frei, entsprechend Artikel 3 Absatz 1
 Buchstabe a Ziffer ii ausdrucksvolle Symbole zu verwenden.
 
-39
-
-0.741.20
 c)
-
-Strassenverkehr
 
 Das Zeichen A 32 kann insbesondere verwendet werden, um Bahnübergänge
 anzuzeigen, wo der Schienenverkehr sehr langsam ist und der Strassenverkehr durch einen Bahnbediensteten, der die erforderlichen Handzeichen gibt,
@@ -2077,6 +2061,7 @@ Vorfahrtzeichen
 Anmerkung: Wenn an einer Kreuzung von Strassen, von denen eine Vorfahrtstrasse
 ist, diese ihre Richtung ändert, kann unter den die Kreuzung anzeigenden Gefahrenwarnzeichen oder den an der Kreuzung aufgestellten Vorfahrtzeichen ein Zusatzschild H 8 angebracht werden, das auf einem Schema der Kreuzung den Verlauf der
 Vorfahrtstrasse zeigt.
+
 1. Zeichen «Vorfahrt gewähren»
 a)
 
@@ -2088,6 +2073,9 @@ b)
 Die Seitenlänge der Zeichen im Normalformat beträgt etwa 0,90 m; die Seitenlänge der Zeichen im Kleinformat soll nicht unter 0,60 m liegen.
 
 2. Zeichen «Halt»
+
+40
+
 a)
 
 Das Zeichen «Halt» ist das Zeichen B 2, von dem es zwei Muster gibt:
@@ -2105,7 +2093,11 @@ b)
 
 Die Höhe des Zeichens B 2a im Normalformat und der Durchmesser des Zeichens B 2b im Normalformat betragen etwa 0,90 m; bei Zeichen im Kleinformat sollen sie nicht unter 0,60 m liegen.
 
+Strassenverkehrszeichen. Übereink.
+
 c)
+
+0.741.20
 
 Hinsichtlich der Wahl zwischen den Mustern B 2a und B 2b siehe Artikel 5
 Absatz 2 und Artikel 10 Absatz 3.
@@ -2113,17 +2105,11 @@ Absatz 2 und Artikel 10 Absatz 3.
 3. Zeichen «Vorfahrtstrasse»
 a)
 
-40
-
 Das Zeichen «Vorfahrtstrasse» ist das Zeichen B 3. Es ist ein Quadrat, dessen eine Diagonale lotrecht steht. Der schmale Rand des Zeichens ist
 schwarz; es enthält in seiner Mitte ein gelbes oder orangefarbiges Quadrat
-
-Strassenverkehrszeichen. Übereink.
-
-0.741.20
-
 mit schmalem schwarzem Rand; die Fläche zwischen beiden Quadraten ist
 weiss.
+
 b)
 
 Die Seitenlänge der Zeichen im Normalformat beträgt etwa 0,50 m; die Seitenlänge der Zeichen im Kleinformat soll nicht unter 0,35 m liegen.
@@ -2133,6 +2119,7 @@ Das Zeichen «Ende der Vorfahrt» ist das Zeichen B 4. Es ist das Zeichen B 3 mi
 einem zusätzlichen schwarzen oder grauen Mittelstreifen, der zu der linken unteren
 und der rechten oberen Seite senkrecht steht oder eine Reihe von schwarzen oder
 grauen Parallelstrichen, die einen Streifen der vorgenannten Art bilden.
+
 5. Zeichen «Dem Gegenverkehr Vorrang gewähren»
 a)
 
@@ -2165,26 +2152,25 @@ c)
 
 Wenn ein Zeichen B 6 angebracht ist, ist auf der anderen Seite der Verengung das für den Gegenverkehr bestimmte Zeichen B 5 aufzustellen.
 
-Abschnitt C
-Verbots- oder Beschränkungszeichen
-I. Allgemeine Merkmale und Symbole
-1. Die Verbots- oder Beschränkungszeichen sind rund; ihr Durchmesser beträgt
-mindestens 0,60 m ausserhalb von Ortschaften und in Ortschaften mindestens
-0,40 m oder 0,20 m bei Zeichen, die das Halten oder Parken verbieten oder
-beschränken.
-
 41
 
 0.741.20
 
 Strassenverkehr
 
+Abschnitt C
+Verbots- oder Beschränkungszeichen
+I. Allgemeine Merkmale und Symbole
+1. Die Verbots- oder Beschränkungszeichen sind rund; ihr Durchmesser beträgt
+mindestens 0,60 m ausserhalb von Ortschaften und in Ortschaften mindestens
+0,40 m oder 0,20 m bei Zeichen, die das Halten oder Parken verbieten oder beschränken.
 2. Sofern nicht bei den einzelnen Zeichen etwas anderes angegeben ist, haben die
 Verbots- oder Beschränkungszeichen einen weissen oder gelben Grund – bei den
 Zeichen, die das Halten oder Parken verbieten oder beschränken, ist der Grund blau
 – und einen breiten roten Rand; die Symbole sowie etwaige Aufschriften sind
 schwarz oder dunkelblau; etwaige Schrägbalken sind rot und verlaufen von links
 oben nach rechts unten.
+
 II. Beschreibung
 1. Verkehrsverbote und Verkehrsbeschränkungen
 
@@ -2215,44 +2201,40 @@ C 3c «Einfahrt verboten für Fahrräder»
 C 3d «Einfahrt verboten für Motorfahrräder»
 C 3e «Einfahrt verboten für Lastkraftwagen»
 Die Angabe einer Masse in Tonnen entweder in heller Schrift auf der
-Silhouette des Fahrzeugs oder nach Artikel 8 Absatz 4 auf einem
-Zusatzschild unter dem Zeichen C 3e bedeutet, dass das Verbot nur die
+Silhouette des Fahrzeugs oder nach Artikel 8 Absatz 4 auf einem Zusatzschild unter dem Zeichen C 3e bedeutet, dass das Verbot nur die
 Fahrzeuge oder die miteinander verbundenen Fahrzeuge betrifft, deren
 höchste zulässige Gesamtmasse zusammengenommen die angegebene
 Masse übersteigt.
 C 3f «Einfahrt verboten für Kraftfahrzeuge mit Anhängern ausser Sattelanhängern oder einachsigen Anhängern»
 Die Angabe einer Masse in Tonnen entweder in heller Schrift auf der
-Silhouette des Anhängers oder nach Artikel 8 Absatz 4 auf einem
-Zusatzschild unter dem Zeichen C 3f bedeutet, dass das Verbot nur die
-Anhänger betrifft, deren höchste zulässige Gesamtmasse die angegebene Masse übersteigt. Die Vertragsparteien können, falls erforderlich, in
-dem Symbol die Silhouette des hinteren Teils des Lastkraftwagens
-durch diejenige des hinteren Teils eines Personenkraftwagens und die
-Silhouette des dargestellten Anhängers durch diejenige eines Personenkraftwagen-Anhängers ersetzen.
+Silhouette des Anhängers oder nach Artikel 8 Absatz 4 auf einem Zu-
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
+satzschild unter dem Zeichen C 3f bedeutet, dass das Verbot nur die
+Anhänger betrifft, deren höchste zulässige Gesamtmasse die angegebene Masse übersteigt. Die Vertragsparteien können, falls erforderlich, in
+dem Symbol die Silhouette des hinteren Teils des Lastkraftwagens
+durch diejenige des hinteren Teils eines Personenkraftwagens und die
+Silhouette des dargestellten Anhängers durch diejenige eines Personenkraftwagen-Anhängers ersetzen.
 C 3g «Einfahrt verboten für Kraftfahrzeuge mit Anhänger»
 Die Angabe einer Masse in Tonnen entweder in heller Schrift auf der
-Silhouette des Anhängers oder nach Artikel 8 Absatz 4 auf einem
-Zusatzschild unter dem Zeichen C 3g bedeutet, dass das Verbot nur die
+Silhouette des Anhängers oder nach Artikel 8 Absatz 4 auf einem Zusatzschild unter dem Zeichen C 3g bedeutet, dass das Verbot nur die
 Anhänger betrifft, deren höchste zulässige Gesamtmasse diese Angabe
 übersteigt.
-C 3h «Einfahrt verboten für kennzeichnungspflichtige Kraftfahrzeuge mit
-gefährlichen Gütern»
-Um ein Einfahrtverbot für Fahrzeuge mit bestimmten gefährlichen
-Gütern anzuzeigen, kann das Zeichen C 3h, erforderlichenfalls mit
-einem Zusatzschild, verwendet werden. Die Angaben auf diesem
-Zusatzschild weisen darauf hin, dass das Verbot nur für die Beförderung der in den innerstaatlichen Rechtsvorschriften festgelegten gefährlichen Güter gilt.
+C 3h «Einfahrt verboten für kennzeichnungspflichtige Kraftfahrzeuge mit gefährlichen Gütern»
+Um ein Einfahrtverbot für Fahrzeuge mit bestimmten gefährlichen Gütern anzuzeigen, kann das Zeichen C 3h, erforderlichenfalls mit einem
+Zusatzschild, verwendet werden. Die Angaben auf diesem Zusatzschild
+weisen darauf hin, dass das Verbot nur für die Beförderung der in den
+innerstaatlichen Rechtsvorschriften festgelegten gefährlichen Güter gilt.
 C 3i «Zutritt für Fussgänger verboten»
 C 3j «Einfahrt verboten für Gespannfahrzeuge»
 C 3k «Einfahrt verboten für Handwagen»
 C 3l «Einfahrt verboten für landwirtschaftliche Kraftfahrzeuge»
 Anmerkung: Die Vertragsparteien können auf den Zeichen C 3a bis C 3l den
 roten Schrägbalken, der von links oben nach rechts unten läuft, weglassen
-oder, wenn dies die Sichtbarkeit und das Verständnis des Symbols nicht
-beeinträchtigt, davon absehen, den Schrägbalken am Symbol zu unterbrechen.
+oder, wenn dies die Sichtbarkeit und das Verständnis des Symbols nicht beeinträchtigt, davon absehen, den Schrägbalken am Symbol zu unterbrechen.
 d)
 
 Um anzuzeigen, dass das Verbot mehrere Arten von Fahrzeugen oder von
@@ -2260,8 +2242,7 @@ Verkehrsteilnehmern betrifft, kann entweder für jedes Verbot ein besonderes
 Verbotszeichen verwendet werden oder aber ein einziges Verbotszeichen,
 das die Silhouetten der verschiedenen Fahrzeuge oder Verkehrsteilnehmer
 zeigt, deren Verkehr verboten ist. Die Zeichen C 4a «Einfahrt verboten für
-Kraftfahrzeuge» und C 4b «Einfahrt verboten für Kraftfahrzeuge und
-Gespannfahrzeuge» sind Beispiele solcher Zeichen.
+Kraftfahrzeuge» und C 4b «Einfahrt verboten für Kraftfahrzeuge und Gespannfahrzeuge» sind Beispiele solcher Zeichen.
 Ausserhalb von Ortschaften darf kein Zeichen, das mehr als zwei Silhouetten enthält, und innerhalb von Ortschaften keines, das mehr als drei Silhouetten enthält, aufgestellt werden.
 
 e)
@@ -2271,16 +2252,17 @@ Abmessungen bestimmte Grenzen überschreiten, sind folgende Zeichen zu
 verwenden.
 C 5 «Einfahrt verboten für Fahrzeuge, deren Breite … m übersteigt»
 C 6 «Einfahrt verboten für Fahrzeuge, deren Höhe … m übersteigt»
-C 7 «Einfahrt verboten für Fahrzeuge, deren Gesamtmasse … t übersteigt»
-C 8 «Einfahrt verboten für Fahrzeuge, deren Achslast … t übersteigt»
-C 9 «Einfahrt verboten für Fahrzeuge oder miteinander verbundene Fahrzeuge, deren Länge … m übersteigt»
 
 43
 
 0.741.20
-f)
 
 Strassenverkehr
+
+C 7 «Einfahrt verboten für Fahrzeuge, deren Gesamtmasse … t übersteigt»
+C 8 «Einfahrt verboten für Fahrzeuge, deren Achslast … t übersteigt»
+C 9 «Einfahrt verboten für Fahrzeuge oder miteinander verbundene Fahrzeuge, deren Länge … m übersteigt»
+f)
 
 Um anzuzeigen, dass Fahrzeuge hintereinander nicht unter dem auf dem Zeichen angegebenen Abstand fahren dürfen, ist das Zeichen C 10 «Verbot des
 Fahrens ohne einen Mindestabstand von … Metern» zu verwenden.
@@ -2288,6 +2270,7 @@ Fahrens ohne einen Mindestabstand von … Metern» zu verwenden.
 2. Abbiegeverbot
 Um anzuzeigen, dass das Abbiegen (nach rechts oder nach links je nach der Pfeilrichtung) verboten ist, ist das Zeichen C 11a «Abbiegen nach links verboten» oder
 das Zeichen C 11b «Abbiegen nach rechts verboten» zu verwenden.
+
 3. Wendeverbot
 a)
 
@@ -2311,10 +2294,12 @@ Um anzuzeigen, dass das Überholen nur für Lastkraftwagen mit einer höchsten z
 C 13b «Überholen für Lastkraftwagen verboten» zu verwenden.
 Es gibt zwei Muster dieses Zeichens: C 13ba und C 13bb.
 Eine Aufschrift nach Artikel 8 Absatz 4 auf einem Zusatzschild unter dem
-Zeichen kann eine andere höchste zulässige Gesamtmasse des Fahrzeugs
-angeben, bei deren Überschreitung das Verbot gilt.
+Zeichen kann eine andere höchste zulässige Gesamtmasse des Fahrzeugs angeben, bei deren Überschreitung das Verbot gilt.
 
 5. Geschwindigkeitsbeschränkung
+
+44
+
 a)
 
 Um eine Geschwindigkeitsbeschränkung anzuzeigen, ist das Zeichen C 14
@@ -2324,24 +2309,23 @@ der Geschwindigkeitszahl kann «km» (Kilometer) oder «M» (Meilen) hinzugefüg
 
 b)
 
-Um eine Geschwindigkeitsbeschränkung nur für Fahrzeuge anzuzeigen,
-deren höchste zulässige Gesamtmasse eine bestimmte Masse übersteigt, ist
-diese Masse auf einem Zusatzschild nach Artikel 8 Absatz 4 unter dem Zeichen anzugeben.
-
-6. Hupverbot
-Um anzuzeigen, dass es ausser zur Verhütung eines Unfalles verboten ist, die Vorrichtung zum Abgeben akustischer Warnzeichen zu betätigen, ist das Zeichen C 15
-44
+Um eine Geschwindigkeitsbeschränkung nur für Fahrzeuge anzuzeigen, deren höchste zulässige Gesamtmasse eine bestimmte Masse übersteigt, ist
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
+diese Masse auf einem Zusatzschild nach Artikel 8 Absatz 4 unter dem Zeichen anzugeben.
+
+6. Hupverbot
+Um anzuzeigen, dass es ausser zur Verhütung eines Unfalles verboten ist, die Vorrichtung zum Abgeben akustischer Warnzeichen zu betätigen, ist das Zeichen C 15
 «Hupverbot» zu verwenden. Wenn dieses Zeichen nicht am Beginn einer Ortschaft
 bei der Ortstafel oder kurz danach angebracht ist, muss es durch ein Zusatzschild
 entsprechend Muster H 2 des Anhangs H ergänzt werden, das die Strecke angibt, auf
 der das Verbot gilt. Es wird empfohlen, dieses Zeichen am Beginn von Ortschaften
 nicht aufzustellen, wenn ein Verbot für alle Ortschaften gilt, und stattdessen vorzusehen, dass die Ortstafel den Verkehrsteilnehmern anzeigt, dass von hier an die in
 diesem Land für Ortschaften anwendbaren Verkehrsvorschriften gelten.
+
 7. Verbot weiterzufahren, ohne anzuhalten
 a)
 
@@ -2369,8 +2353,7 @@ oder grauen Linien bestehen kann.
 
 b)
 
-Um die Stelle anzuzeigen, wo ein einzelnes Verbot oder eine einzelne
-Beschränkung, die durch ein Zeichen für fahrende Fahrzeuge angezeigt war,
+Um die Stelle anzuzeigen, wo ein einzelnes Verbot oder eine einzelne Beschränkung, die durch ein Zeichen für fahrende Fahrzeuge angezeigt war,
 endet, sind die Zeichen C 17b «Ende der Geschwindigkeitsbeschränkung»,
 C 17c «Ende des Überholverbots» oder C 17d «Ende des Überholverbots für
 Lastkraftwagen» zu verwenden. Diese Zeichen entsprechen dem Zeichen
@@ -2381,6 +2364,11 @@ c)
 
 Abweichend von Artikel 6 Absatz 1 können die in Absatz 8 genannten Zeichen auf der Rückseite des für den Gegenverkehr bestimmten Verbots- oder
 Beschränkungszeichens angebracht werden.
+45
+
+0.741.20
+
+Strassenverkehr
 
 9. Verbot oder Beschränkung des Haltens oder Parkens
 a)
@@ -2391,21 +2379,10 @@ Um die Stellen anzuzeigen, wo das Parken verboten ist, ist das Zeichen
 C 18 «Parken verboten» zu verwenden; um die Stellen anzuzeigen, wo
 das Halten und das Parken verboten sind, ist das Zeichen C 19 «Halten
 und Parken verboten» zu verwenden.
-
-45
-
-0.741.20
-
-Strassenverkehr
-
-ii)
-
-Das Zeichen C 18 kann ersetzt werden durch ein rundes Zeichen mit
-rotem Rand und rotem Schrägbalken, das in Schwarz auf weissem oder
+ii) Das Zeichen C 18 kann ersetzt werden durch ein rundes Zeichen mit rotem Rand und rotem Schrägbalken, das in Schwarz auf weissem oder
 gelbem Grund das in dem einzelnen Staat übliche Symbol für das Parken trägt.
 iii) Aufschriften auf einem Zusatzschild unter dem Zeichen können den
-Geltungsbereich des Verbotes beschränken, indem sie je nach dem
-angeben:
+Geltungsbereich des Verbotes beschränken, indem sie je nach dem angeben:
 die Tage der Woche oder des Monats oder die Tagesstunden, während
 derer das Verbot gilt;
 die Dauer, über die hinaus das Zeichen C 18 das Parken verbietet, oder
@@ -2414,8 +2391,6 @@ verbietet;
 die Ausnahmen für bestimmte Arten von Verkehrsteilnehmern.
 iv) Die Dauer, über die hinaus das Parken oder Halten verboten ist, kann
 statt auf einem Zusatzschild im unteren Teil des roten Randes des Zeichens angegeben werden.
-
-46
 
 b)
 
@@ -2432,38 +2407,39 @@ sind dann zu ersetzen durch die Angabe der anderen Zeitabschnitte,
 z. B. 1–15 und 16–31 bei einem Seitenwechsel am 1. und am 16. jedes
 Monats.
 iii) Das Zeichen C 18 kann auch von den Staaten verwendet werden, die
-nach Artikel 8 Absatz 4 nicht die durch zusätzliche Aufschriften
-ergänzten Zeichen C 19, C 20a und C 20b annehmen.
+nach Artikel 8 Absatz 4 nicht die durch zusätzliche Aufschriften ergänzten Zeichen C 19, C 20a und C 20b annehmen.
 
 c)
 
 i)
+ii)
+
+46
 
 Ausser in Sonderfällen werden die Zeichen in der Weise aufgestellt,
 dass die runde Scheibe senkrecht zur Strassenachse oder im Verhältnis
 zu der zu dieser Achse senkrechten Ebene etwas geneigt ist.
-ii) Alle Parkverbote und -beschränkungen gelten nur auf der Fahrbahnseite, auf der die Zeichen angebracht sind.
-iii) Die Verbote und Beschränkungen gelten von dem Zeichen an bis zu der
-nächsten Einmündung einer Strasse, es sei denn, dass etwas anderes
-angezeigt ist
-– entweder auf einem Zusatzschild H 2 des Abschnitts H, das die
-Länge der Verbotsstrecke angibt,
-– oder nach der Vorschrift unter Buchstabe c) Ziffer v).
+Alle Parkverbote und -beschränkungen gelten nur auf der Fahrbahnseite, auf der die Zeichen angebracht sind.
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
+iii) Die Verbote und Beschränkungen gelten von dem Zeichen an bis zu der
+nächsten Einmündung einer Strasse, es sei denn, dass etwas anderes angezeigt ist
+– entweder auf einem Zusatzschild H 2 des Abschnitts H, das die
+Länge der Verbotsstrecke angibt,
+– oder nach der Vorschrift unter Buchstabe c) Ziffer v).
 iv) Unter dem Zeichen, das dort aufgestellt ist, wo das Verbot beginnt,
-kann ein in Abschnitt H dargestelltes Zusatzschild H 3a oder H 4a
-angebracht werden. Unter den Zeichen, die das Verbot wiederholen,
-kann ein in Abschnitt H dargestelltes Zusatzschild H 3b oder H 4b angebracht werden. Dort, wo das Verbot endet, kann ein weiteres Verbotszeichen aufgestellt werden, das durch ein in Abschnitt H dargestelltes Zusatzschild H 3c oder H 4c ergänzt wird. Die Schilder H 3 werden
-parallel und die Schilder H 4 senkrecht zur Strassenachse angebracht.
-Wenn auf den Schildern H 3 Entfernungen angegeben sind, bezeichnen
-sie die Verbotsstrecke in Pfeilrichtung.
+kann ein in Abschnitt H dargestelltes Zusatzschild H 3a oder H 4a angebracht werden. Unter den Zeichen, die das Verbot wiederholen, kann
+ein in Abschnitt H dargestelltes Zusatzschild H 3b oder H 4b angebracht
+werden. Dort, wo das Verbot endet, kann ein weiteres Verbotszeichen
+aufgestellt werden, das durch ein in Abschnitt H dargestelltes Zusatzschild H 3c oder H 4c ergänzt wird. Die Schilder H 3 werden parallel
+und die Schilder H 4 senkrecht zur Strassenachse angebracht. Wenn auf
+den Schildern H 3 Entfernungen angegeben sind, bezeichnen sie die
+Verbotsstrecke in Pfeilrichtung.
 v) Wenn das Verbot vor der nächsten Einmündung einer Strasse endet, ist
-das Zeichen mit dem unter Buchstabe c) Ziffer iv) beschriebenen
-Zusatzschild für das Verbotsende aufzustellen. Wenn jedoch das Verbot
+das Zeichen mit dem unter Buchstabe c) Ziffer iv) beschriebenen Zusatzschild für das Verbotsende aufzustellen. Wenn jedoch das Verbot
 nur auf einer kurzen Strecke gilt, kann nur ein einziges Zeichen aufgestellt werden, das
 – im roten Kreis die Länge der Strecke angibt, auf der es gilt, oder
 – ein Zusatzschild nach Muster H 3 trägt.
@@ -2482,6 +2458,12 @@ angebracht werden.
 von heller Farbe oder aber die Zeichen sind weiss mit schmalem rotem Rand und die
 Symbole schwarz.
 
+47
+
+0.741.20
+
+Strassenverkehr
+
 II. Beschreibung der Zeichen
 1. Vorgeschriebene Fahrtrichtung
 Um die für Fahrzeuge vorgeschriebene Fahrtrichtung oder die Fahrtrichtungen, die
@@ -2490,37 +2472,43 @@ D 1a des Zeichens D 1 «Vorgeschriebene Fahrtrichtung» zu verwenden, in welcher
 der Pfeil oder die Pfeile in die entsprechenden Richtungen weisen. Jedoch kann
 anstelle des Zeichens D 1a abweichend von Unterabschnitt I das Zeichen D 1b verwendet werden. Das Zeichen D 1b ist schwarz mit schmalem weissem Rand und
 enthält ein weisses Symbol.
-47
-
-0.741.20
-
-Strassenverkehr
 
 2. Vorgeschriebene Seite für das Vorbeifahren
 Das abweichend von Artikel 6 Absatz 1 auf einer Verkehrsinsel oder vor einem
 Hindernis auf der Fahrbahn angebrachte Zeichen D 2 «Vorgeschriebene Seite für
 das Vorbeifahren» zeigt an, dass die Fahrzeuge auf der durch den Pfeil bezeichneten
 Seite der Verkehrsinsel oder des Hindernisses vorbeifahren müssen.
+
 3. Kreisverkehr
 Das Zeichen D 3 «Kreisverkehr» zeigt den Führern an, dass sie im Kreisverkehr die
 durch die Pfeile angegebene Fahrtrichtung einschlagen müssen. Ist der Kreisverkehr
 durch das Zeichen D 3 in Verbindung mit Zeichen B 1 oder B 2 angezeigt, hat der
 Führer auf der Kreisfahrbahn Vorfahrt.
+
 4. Radweg
 Das Zeichen D 4 «Radweg» zeigt den Radfahrern an, dass der Weg, an dessen
 Beginn es aufgestellt ist, ihnen vorbehalten ist, und den anderen Verkehrsteilnehmern, dass sie diesen Weg nicht benutzen dürfen. Radfahrer müssen den Weg benutzen, wenn er längs einer Fahrbahn, eines Gehwegs oder eines Reitwegs in derselben Richtung verläuft. Die Führer von Motorfahrrädern müssen den Radweg
 jedoch unter denselben Bedingungen ebenfalls benutzen, wenn die innerstaatlichen
 Rechtsvorschriften es vorschreiben oder wenn es durch ein Zusatzschild mit einer
 Aufschrift oder mit dem Symbol des Zeichens C 3d angezeigt wird.
+
 5. Gehweg
 Das Zeichen D 5 «Gehweg» zeigt den Fussgängern an, dass der Weg, an dessen
 Beginn es aufgestellt ist, ihnen vorbehalten ist, und den anderen Verkehrsteilnehmern, dass sie ihn nicht benutzen dürfen. Die Fussgänger müssen den Weg benutzen, wenn dieser längs einer Fahrbahn, eines Radwegs oder eines Reitwegs in derselben Richtung verläuft.
+
 6. Reitweg
 Das Zeichen D 6 «Reitweg» zeigt den Reitern an, dass der Weg, an dessen Beginn
 es aufgestellt ist, ihnen vorbehalten ist, und den anderen Verkehrsteilnehmern, dass
 sie ihn nicht benutzen dürfen. Die Reiter müssen den Weg benutzen, wenn dieser
 längs einer Fahrbahn, eines Radwegs oder eines Gehwegs in derselben Richtung
 verläuft.
+
+48
+
+Strassenverkehrszeichen. Übereink.
+
+0.741.20
+
 7. Vorgeschriebene Mindestgeschwindigkeit
 Das Zeichen D 7 «Vorgeschriebene Mindestgeschwindigkeit» zeigt an, dass die
 Fahrzeuge, die auf der Strasse fahren, an deren Beginn es aufgestellt ist, mindestens
@@ -2528,23 +2516,22 @@ mit der angegebenen Geschwindigkeit fahren müssen; die Zahl in dem Zeichen
 bezeichnet die Geschwindigkeit in der in dem Land für die Geschwindigkeit der
 Fahrzeuge üblicherweise verwendeten Masseinheit. Nach der Geschwindigkeitszahl
 kann «km» (Kilometer) oder «M» (Meilen) hinzugefügt werden.
+
 8. Ende der vorgeschriebenen Mindestgeschwindigkeit
 Das Zeichen D 8 «Ende der vorgeschriebenen Mindestgeschwindigkeit» zeigt das
 Ende der durch das Zeichen D 7 vorgeschriebenen Mindestgeschwindigkeit an. Das
-48
-
-Strassenverkehrszeichen. Übereink.
-
-0.741.20
-
 Zeichen D 8 entspricht dem Zeichen D 7, jedoch mit einem roten Schrägbalken von
 oben rechts nach unten links.
+
 9. Schneeketten vorgeschrieben
 Das Zeichen D 9 «Schneeketten vorgeschrieben» zeigt an, dass die Fahrzeuge, die
 auf der Strasse fahren, an deren Beginn es aufgestellt ist, Schneeketten auf mindestens zwei Antriebsrädern haben müssen.
-10. Vorgeschriebene Fahrtrichtung für Fahrzeuge mit gefährlichen Gütern
+
+10. Vorgeschriebene Fahrtrichtung für Fahrzeuge mit gefährlichen
+Gütern
 Die Zeichen D 10a, D 10b und D 10c zeigen die Richtung an, die die Fahrzeuge mit
 gefährlichen Gütern einschlagen müssen.
+
 11. Bemerkungen zur Kombination der Zeichen D 4, D 5 und D 6
 a)
 
@@ -2570,6 +2557,12 @@ in welcher Form die gemeinsam zur Benutzung dieser Verkehrswege zugelassenen Ver
 Die Zeichen D 11a und D 11b sind Beispiele für die Kombination der Zeichen D 4
 und D 5
 
+49
+
+0.741.20
+
+Strassenverkehr
+
 Abschnitt E
 Besondere Vorschriftzeichen
 I. Allgemeine Merkmale und Symbole
@@ -2577,14 +2570,9 @@ Die besonderen Vorschriftzeichen sind im Allgemeinen quadratisch oder rechteckig
 mit blauem Grund und einem hellen Symbol oder einer hellen Aufschrift oder mit
 hellem Grund und einem dunklen Symbol oder einer dunklen Aufschrift.
 
-49
-
-0.741.20
-
-Strassenverkehr
-
 II. Beschreibung
-1. Zeichen, die eine Vorschrift oder eine Gefahr für einen oder mehrere Fahrstreifen anzeigen
+1. Zeichen, die eine Vorschrift oder eine Gefahr für einen oder
+mehrere Fahrstreifen anzeigen
 Die nachstehend genannten Zeichen weisen auf eine Vorschrift oder eine Gefahr
 hin, die auf einer mehrstreifigen Fahrbahn für eine Verkehrsrichtung nur für einen
 oder mehrere durch Längsmarkierung bezeichnete Fahrstreifen gelten. Sie können
@@ -2600,10 +2588,15 @@ Dieses Zeichen kann auch verwendet werden, um anzuzeigen, dass der Fahrstreifen 
 
 iii) E 1c «Verschiedene Geschwindigkeiten auf verschiedenen Fahrstreifen».
 Die Kreisumrandung muss rot und die Ziffern müssen schwarz sein.
+
 2. Zeichen für Sonderfahrstreifen für Linienbusse
 Die Zeichen E 2a und E 2b sind Beispiele für Zeichen, die Sonderfahrstreifen für
 Linienbusse entsprechend Artikel 26bis Absatz 2 anzeigen.
+
 3. Zeichen «Einbahn»
+
+50
+
 a)
 
 Zwei verschiedene Zeichen «Einbahn» können angebracht werden, wo es
@@ -2619,12 +2612,15 @@ b)
 
 Die Zeichen E 3a und E 3b können aufgestellt werden unabhängig von Verbots- oder Gebotszeichen vor der Strasseneinfahrt.
 
+Strassenverkehrszeichen. Übereink.
+
+0.741.20
+
 4. Zeichen «Einordnen»
 Beispiel eines Zeichens für das Einordnen vor Kreuzungen auf Strassen mit mehreren Fahrstreifen: E 4.
-5. Zeichen, die die Zufahrt zu oder die Ausfahrt aus einer Autobahn anzeigen
 
-50
-
+5. Zeichen, die die Zufahrt zu oder die Ausfahrt aus einer Autobahn
+anzeigen
 a)
 
 Das Zeichen E 5a «Autobahn» ist an der Stelle aufzustellen, von der an die
@@ -2635,10 +2631,6 @@ b)
 Das Zeichen E 5b «Ende der Autobahn» ist an der Stelle aufzustellen, von
 der an diese Vorschriften nicht mehr gelten.
 
-Strassenverkehrszeichen. Übereink.
-
-0.741.20
-
 c)
 
 Das Zeichen E 5b kann auch verwendet und wiederholt werden, um das Ende einer Autobahn anzukündigen; jedes so verwendete Zeichen muss in seinem unteren Teil die Entfernung zwischen seinem Aufstellungspunkt und
@@ -2648,16 +2640,14 @@ d)
 
 Diese Zeichen haben einen blauen oder grünen Grund.
 
-6. Zeichen, die die Zufahrt zu oder die Ausfahrt aus einer Strasse, wo die Verkehrsvorschriften die gleichen sind wie auf einer Autobahn, anzeigen
+6. Zeichen, die die Zufahrt zu oder die Ausfahrt aus einer Strasse, wo
+die Verkehrsvorschriften die gleichen sind wie auf einer Autobahn,
+anzeigen
 a)
 
 Das Zeichen E 6a «Kraftfahrstrasse» ist an der Stelle aufzustellen, von der an
 die besonderen Verkehrsvorschriften für Strassen gelten, die dem Verkehr
-mit Kraftfahrzeugen vorbehalten sind, ohne Autobahnen zu sein, und zu
-denen von den angrenzenden Grundstücken keine Zufahrt besteht. Ein
-Zusatzschild unter dem Zeichen E 6a kann anzeigen, dass ausnahmsweise
-die Zufahrt von Kraftfahrzeugen zu den angrenzenden Grundstücken erlaubt
-ist.
+mit Kraftfahrzeugen vorbehalten sind, ohne Autobahnen zu sein, und zu denen von den angrenzenden Grundstücken keine Zufahrt besteht. Ein Zusatzschild unter dem Zeichen E 6a kann anzeigen, dass ausnahmsweise die Zufahrt von Kraftfahrzeugen zu den angrenzenden Grundstücken erlaubt ist.
 
 b)
 
@@ -2685,13 +2675,20 @@ Die Zeichen E 8a, E 8b, E 8c und E 8d sind Beispiele von Zeichen, die das
 Ende einer Ortschaft anzeigen.
 Abweichend von Artikel 6 Absatz 1 können diese Zeichen auf der Rückseite
 der Tafeln angebracht werden, die den Beginn der Ortschaft anzeigen.
+51
 
+0.741.20
 c)
+
+Strassenverkehr
 
 Die in diesem Absatz genannten Zeichen werden entsprechend Artikel 13bis
 Absatz 2 verwendet.
 
 8. Zeichen mit Zonengeltung
+
+52
+
 a)
 
 Beginn der Zone
@@ -2700,20 +2697,11 @@ gelegenen Strassen gilt (Zonengeltung), wird das Zeichen auf einem
 rechteckigen Schild mit hellem Grund dargestellt. Das Wort «Zone»
 oder das entsprechende Wort in der Sprache des betreffenden Staates
 kann auf dem Hinweis über oder unter dem Zeichen erscheinen. Besondere zu den vom Zeichen angezeigten Beschränkungen, Verboten oder
-51
-
-0.741.20
-
-Strassenverkehr
-
-ii)
-
-Geboten können auf dem Schild unter dem Zeichen oder auf einem
-Zusatzschild gegeben werden.
+Geboten können auf dem Schild unter dem Zeichen oder auf einem Zusatzschild gegeben werden.
 Die Zeichen, die für sämtliche innerhalb einer Zone gelegenen Strassen
-gelten (Zonengeltung), werden an sämtlichen Zufahrtstrassen zu der
-betreffenden Zone aufgestellt. Die Zone sollte vorzugsweise nur Strassen mit gleichen Merkmalen aufweisen.
-Die Zeichen E 9a, E 9b, E 9c und E 9d sind Beispiele von Zeichen, die
+gelten (Zonengeltung), werden an sämtlichen Zufahrtstrassen zu der betreffenden Zone aufgestellt. Die Zone sollte vorzugsweise nur Strassen
+mit gleichen Merkmalen aufweisen.
+ii) Die Zeichen E 9a, E 9b, E 9c und E 9d sind Beispiele von Zeichen, die
 für sämtliche Strassen innerhalb einer Zone gelten (Zonengeltung):
 E 9a – Parkverbotszone;
 E 9b – Zone mit zeitlich beschränktem Parkverbot;
@@ -2723,13 +2711,12 @@ E 9d – Zone mit zulässiger Höchstgeschwindigkeit.
 b)
 
 Ende der Zone
-i) Um die Ausfahrt aus einer mit einem Zeichen mit Zonengeltung
-gekennzeichneten Zone anzukündigen, wird dasselbe Zeichen wie an
-der Einfahrt in diese Zone dargestellt; in diesem Fall ist das Zeichen
-jedoch grau auf einem rechteckigen Schild mit hellem Grund. Ein
-schwarzes oder dunkelgraues diagonal verlaufendes Band oder eine
-Reihe von schwarzen oder grauen parallelen Linien, die ein solches
-Band bilden, überlagern das Schild von rechts oben nach links unten.
+i) Um die Ausfahrt aus einer mit einem Zeichen mit Zonengeltung gekennzeichneten Zone anzukündigen, wird dasselbe Zeichen wie an der
+Einfahrt in diese Zone dargestellt; in diesem Fall ist das Zeichen jedoch
+grau auf einem rechteckigen Schild mit hellem Grund. Ein schwarzes
+oder dunkelgraues diagonal verlaufendes Band oder eine Reihe von
+schwarzen oder grauen parallelen Linien, die ein solches Band bilden,
+überlagern das Schild von rechts oben nach links unten.
 Zeichen, die das Ende einer Zone anzeigen, werden an sämtlichen
 Strassen aufgestellt, die zum Verlassen dieser Zone benutzt werden
 können.
@@ -2740,11 +2727,12 @@ E 10b – Ende der Zone mit zeitlich beschränktem Parkverbot;
 E 10c – Ende der Parkzone;
 E 10d – Ende der Zone mit zulässiger Höchstgeschwindigkeit.
 
-9. Zeichen, die die Einfahrt in oder die Ausfahrt aus einem Tunnel anzeigen, in dem
-besondere Vorschriften gelten
+Strassenverkehrszeichen. Übereink.
 
-52
+0.741.20
 
+9. Zeichen, die die Einfahrt in oder die Ausfahrt aus einem Tunnel
+anzeigen, in dem besondere Vorschriften gelten
 a)
 
 Das Zeichen E 11a «Tunnel» kündigt einen Strassenabschnitt an, der durch
@@ -2757,14 +2745,9 @@ Um die Verkehrsteilnehmer vorzuwarnen, kann das Zeichen E 11a zusätzlich
 in einem angemessenen Abstand vor der Stelle aufgestellt werden, ab der die
 besonderen Vorschriften gelten; dieses Zeichen gibt entweder im unteren
 Teil oder auf einem Zusatzschild H 1 gemäss Abschnitt H dieses Anhangs
-die Entfernung zwischen seinem Standort und der Stelle an, ab der diese
-besonderen Vorschriften gelten.
-
-Strassenverkehrszeichen. Übereink.
+die Entfernung zwischen seinem Standort und der Stelle an, ab der diese besonderen Vorschriften gelten.
 
 c)
-
-0.741.20
 
 Ein Zeichen E 11b «Ende des Tunnels» kann an der Stelle aufgestellt werden, ab der die besonderen Vorschriften nicht mehr gelten.
 
@@ -2788,8 +2771,7 @@ sie sich wegen der Nähe von Krankenanstalten vorsichtig verhalten und insbesond
 
 b)
 
-Das in Zeichen E 13b enthaltene rote Kreuz kann durch eines der im
-Abschnitt F Unterabschnitt II Absatz 1 angegebenen Symbole ersetzt werden.
+Das in Zeichen E 13b enthaltene rote Kreuz kann durch eines der im Abschnitt F Unterabschnitt II Absatz 1 angegebenen Symbole ersetzt werden.
 
 12. Zeichen «Parken»
 a)
@@ -2806,21 +2788,21 @@ unter dem Zeichen angegeben werden. Solche Aufschriften können auch die
 zulässige Parkdauer beschränken oder mit Hilfe eines Zeichens «+», gefolgt
 von der Benennung oder dem Symbol des Beförderungsmittels, darauf hinweisen, dass in der Nähe dieses Parkplatzes öffentliche Verkehrsmittel zur
 Verfügung stehen.
-Die Zeichen E 14b und E 14c sind Beispiele für die Bezeichnung eines Parkplatzes, der ganz besonders für Fahrzeuge bestimmt ist, deren Führer ein
-öffentliches Beförderungsmittel benutzen wollen.
-
-13. Zeichen, die eine Omnibus- oder Strassenbahnhaltestelle anzeigen
-E 15 «Omnibushaltestelle» und E 16 «Strassenbahnhaltestelle».
-14. Zeichen, die eine Nothaltebucht anzeigen
-Das Zeichen E 17 «Nothaltebucht» zeigt eine Stelle an, die Führer ausschliesslich im
-Not- oder Gefahrenfall zum Halten oder Parken benutzen dürfen. Ist diese Haltbucht
-mit einem Notfalltelefon und/oder einem Feuerlöscher ausgestattet, trägt das Zei53
+53
 
 0.741.20
 
 Strassenverkehr
 
-chen entweder im unteren Teil oder auf einem unter dem Zeichen angebrachten
+Die Zeichen E 14b und E 14c sind Beispiele für die Bezeichnung eines Parkplatzes, der ganz besonders für Fahrzeuge bestimmt ist, deren Führer ein öffentliches Beförderungsmittel benutzen wollen.
+
+13. Zeichen, die eine Omnibus- oder Strassenbahnhaltestelle anzeigen
+E 15 «Omnibushaltestelle» und E 16 «Strassenbahnhaltestelle».
+
+14. Zeichen, die eine Nothaltebucht anzeigen
+Das Zeichen E 17 «Nothaltebucht» zeigt eine Stelle an, die Führer ausschliesslich im
+Not- oder Gefahrenfall zum Halten oder Parken benutzen dürfen. Ist diese Haltbucht
+mit einem Notfalltelefon und/oder einem Feuerlöscher ausgestattet, trägt das Zeichen entweder im unteren Teil oder auf einem unter dem Zeichen angebrachten
 rechteckigen Schild das Symbol F 14 und/oder F 15. Es gibt zwei Muster dieses
 Zeichens: E 17a und E 17b.
 
@@ -2837,10 +2819,12 @@ gleicher Weise auch die Aufschrift «Hotel» oder «Motel» tragen. Die Zeichen 
 werden und tragen dann in dem blauen oder grünen unteren Teil einen weissen
 Richtungspfeil. Das Symbol ist schwarz oder dunkelblau; nur die Symbole F 1a,
 F 1b, F 1c und F 15 sind rot. Das Symbol F 14 darf rot sein.
+
 II. Beschreibung
 1. Symbole «Erste Hilfe»
 Die in den einzelnen Staaten üblichen Symbole für Hilfsposten sind zu verwenden.
 Die Symbole sind rot. Beispiele dieser Symbole sind: F 1a, F 1b und F 1c.
+
 2. Verschiedene Symbole
 F 2
 F 3
@@ -2850,13 +2834,6 @@ F 6
 F 7
 F 8
 F 9
-F 10
-F 11
-F 12
-F 13
-F 14
-F 15
-
 54
 
 «Pannenhilfe»
@@ -2867,16 +2844,24 @@ F 15
 «Erfrischungen»
 «Rastplatz»
 «Ausgangspunkt für Fusswanderungen»
+
+Strassenverkehrszeichen. Übereink.
+
+F 10
+F 11
+F 12
+F 13
+F 14
+F 15
+
+0.741.20
+
 «Zeltplatz»
 «Wohnwagenplatz»
 «Zelt- und Wohnwagenplatz»
 «Jugendherberge»
 «Notfalltelefon»
 «Feuerlöscher»
-
-Strassenverkehrszeichen. Übereink.
-
-0.741.20
 
 Abschnitt G
 Wegweiser sowie Verhaltenshinweise
@@ -2897,9 +2882,11 @@ mit schwarzen Symbolen oder Aufschriften haben.
 5. Es wird empfohlen, auf den Zeichen G 1, G 4, G 5, G 6 und G 10 den Namen der
 angezeigten Ortschaft in der Sprache des Landes oder des Landesteils, in dem sich
 die Ortschaft befindet, anzuzeigen.
+
 II. Vorwegweiser
 1. Allgemeine Vorwegweiser
 Beispiele für Vorwegweiser: G 1a, G 1b und G 1c.
+
 2. Besondere Vorwegweiser
 a)
 
@@ -2914,11 +2901,6 @@ verboten ist: G 3.
 Anmerkung: Es ist möglich, auf den Vorwegweisern G 1 die Darstellung weiterer
 Zeichen vorzusehen, die die Verkehrsteilnehmer über Besonderheiten der Wegstrecke oder der Verkehrsführung informieren (z. B. Zeichen A 2, A 5, C 3e, C 6,
 E 5a, F 2).
-III. Wegweiser
-1. Beispiele von Zeichen, die auf einen Ort hinweisen: G 4a, G 4b, G 4c und G 5.
-2. Beispiele von Zeichen, die auf einen Flugplatz hinweisen: G 6a, G 6b und G 6c.
-3. Zeichen G 7, das auf einen Zeltplatz hinweist.
-4. Zeichen G 8, das auf eine Jugendherberge hinweist.
 
 55
 
@@ -2926,6 +2908,11 @@ III. Wegweiser
 
 Strassenverkehr
 
+III. Wegweiser
+1. Beispiele von Zeichen, die auf einen Ort hinweisen: G 4a, G 4b, G 4c und G 5.
+2. Beispiele von Zeichen, die auf einen Flugplatz hinweisen: G 6a, G 6b und G 6c.
+3. Zeichen G 7, das auf einen Zeltplatz hinweist.
+4. Zeichen G 8, das auf eine Jugendherberge hinweist.
 5. Beispiele von Zeichen, die auf einen Parkplatz hinweisen, der besonders für
 Fahrzeuge bestimmt ist, deren Führer öffentliche Verkehrsmittel benutzen wollen:
 G 9a und G 9b. Die Merkmale des öffentlichen Verkehrsmittels können durch eine
@@ -2934,22 +2921,28 @@ Anmerkung: Es ist möglich, auf den Wegweisern G 4, G 5 und G 6 die Darstellung
 weiterer Zeichen vorzusehen, die die Verkehrsteilnehmer über die Besonderheiten
 der Wegstrecke oder der Verkehrsbedingungen unterrichten (z. B. Zeichen A 2, A 5,
 C 3e, C 6, E 5a, F 2).
+
 IV. Bestätigungszeichen
 Beispiel eines Bestätigungszeichens: G 10.
 Abweichend von Artikel 6 Absatz 1 kann dieses Zeichen auf der Rückseite eines
 anderen für den Gegenverkehr bestimmten Zeichens angebracht werden.
+
 V. Sonstige Hinweiszeichen
-1. Zeichen, die die Anzahl und Verkehrsrichtung der Fahrstreifen anzeigen
+1. Zeichen, die die Anzahl und Verkehrsrichtung der Fahrstreifen
+anzeigen
 Zeichen wie G 11a, G 11b und G 11c werden verwendet, um den Führern die Anzahl
 und Verkehrsrichtung der Fahrstreifen anzuzeigen. Sie müssen ebenso viele Pfeile
 aufweisen, wie Fahrstreifen einer Verkehrsrichtung zugewiesen sind; sie können
 auch die dem Gegenverkehr zugewiesenen Fahrstreifen anzeigen.
+
 2. Zeichen, die die Sperrung eines Fahrstreifens anzeigen
 Zeichen wie G 12a und G 12b zeigen den Führern die Sperrung eines Fahrstreifens
 an.
+
 3. Zeichen «Sackgasse»
 Das an der Einfahrt zu einer Strasse aufgestellte Zeichen G 13 «Sackgasse» zeigt an,
 dass die Strasse nicht weiterführt.
+
 4. Zeichen «Allgemeine Geschwindigkeitsbegrenzungen»
 Das Zeichen G 14 «Allgemeine Geschwindigkeitsbegrenzungen» wird insbesondere
 in der Nähe der Staatsgrenzen verwendet, um die in einem Staat oder in einem seiner
@@ -2958,11 +2951,6 @@ Name oder das Unterscheidungszeichen des Staates, wenn möglich ergänzt durch
 das Hoheitszeichen, steht oben auf dem Zeichen. Das Zeichen zeigt die in dem Staat
 bestehenden allgemeinen Geschwindigkeitsbegrenzungen in folgender Reihenfolge
 an: 1) innerorts, 2) ausserorts, 3) auf Autobahnen. Gegebenenfalls kann das Symbol
-des Zeichens E 6a «Kraftfahrstrasse» verwendet werden, um die allgemeine
-Geschwindigkeitsbegrenzung auf Kraftfahrstrassen anzuzeigen.
-Der Rand des Zeichens und sein oberer Teil sind blau; der Name des Landes und der
-Grund der drei Felder sind weiss. Die in dem oberen und dem mittleren Feld verwendeten Symbole sind schwarz und das Symbol in dem mittleren Feld trägt einen
-roten Schrägbalken.
 
 56
 
@@ -2970,13 +2958,17 @@ Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
+des Zeichens E 6a «Kraftfahrstrasse» verwendet werden, um die allgemeine Geschwindigkeitsbegrenzung auf Kraftfahrstrassen anzuzeigen.
+Der Rand des Zeichens und sein oberer Teil sind blau; der Name des Landes und der
+Grund der drei Felder sind weiss. Die in dem oberen und dem mittleren Feld verwendeten Symbole sind schwarz und das Symbol in dem mittleren Feld trägt einen
+roten Schrägbalken.
+
 5. Zeichen «Strassenzustand»
 a)
 
 Das Zeichen G 15 «Strassenzustand» ist zu verwenden, um anzuzeigen, ob
-eine Gebirgsstrasse, namentlich an einem Passübergang, offen oder
-geschlossen ist; es wird an der Einfahrt zu der Strasse oder den Strassen, die
-zu dem betreffenden Strassenabschnitt führen, aufgestellt.
+eine Gebirgsstrasse, namentlich an einem Passübergang, offen oder geschlossen ist; es wird an der Einfahrt zu der Strasse oder den Strassen, die zu
+dem betreffenden Strassenabschnitt führen, aufgestellt.
 Der Name des Strassenabschnittes oder des Passes steht auf dem Schild in
 weisser Schrift. In dem abgebildeten Zeichen ist der Name «Furka» als Beispiel angegeben.
 Die Schilder 1, 2 und 3 sind auswechselbar.
@@ -3006,8 +2998,17 @@ Geschwindigkeit empfohlen wird, wenn die Umstände dies zulassen und wenn der
 Verkehrsteilnehmer nicht auf Grund der Fahrzeugart eine geringere Geschwindigkeit beachten muss. Die Zahl oder die Zahlenfolge in dem Zeichen bezeichnet die
 Geschwindigkeit in der in dem Land für die Geschwindigkeit der Fahrzeuge üblicherweise verwendeten Masseinheit. Diese Masseinheit kann auf dem Zeichen näher
 bezeichnet werden.
-7. Zeichen, das eine für den Schwerverkehr empfohlene Strecke anzeigt
+
+7. Zeichen, das eine für den Schwerverkehr empfohlene Strecke
+anzeigt
 G 18 «Für den Schwerverkehr empfohlene Strecke»
+
+57
+
+0.741.20
+
+Strassenverkehr
+
 8. Zeichen, das eine Notfallspur anzeigt
 Das Zeichen G 19 «Notfallspur» wird verwendet, um in einer starken Gefällstrecke
 eine Notfallspur anzuzeigen. Dieses Zeichen, versehen mit einem Schild, auf dem
@@ -3015,19 +3016,13 @@ die Entfernung zur Notfallspur angegeben ist, sollte zusammen mit einem Zeichen 
 der Einfahrt zur Notfallspur aufgestellt werden. Je nach Länge der Gefällstrecke
 sollte das Zeichen erforderlichenfalls wiederholt werden, auch hier mit einem
 Schild, das die Entfernung angibt.
-57
-
-0.741.20
-
-Strassenverkehr
-
 Das Symbol kann die tatsächliche Lage der Notfallspur im Verhältnis zur betreffenden Strasse darstellen.
-9. Zeichen, das eine Fussgängerüberführung oder eine Fussgängerunterführung
-anzeigt
+
+9. Zeichen, das eine Fussgängerüberführung oder eine
+Fussgängerunterführung anzeigt
 a)
 
-Das Zeichen G 20 wird verwendet, um eine Fussgängerüberführung oder
-eine Fussgängerunterführung anzuzeigen.
+Das Zeichen G 20 wird verwendet, um eine Fussgängerüberführung oder eine Fussgängerunterführung anzuzeigen.
 
 b)
 
@@ -3040,6 +3035,7 @@ Die Zeichen G 22a, G 22b und G 22c sind Beispiele von Vorwegweisern, die eine
 Autobahnausfahrt anzeigen. Diese Zeichen zeigen die Entfernung bis zur Autobahnausfahrt entsprechend den innerstaatlichen Rechtsvorschriften; Zeichen mit
 einem und zwei Schrägstreifen werden auf einem Drittel beziehungsweise zwei
 Dritteln der Entfernung zwischen dem Zeichen mit drei Schrägbalken und der Autobahnausfahrt aufgestellt.
+
 11. Zeichen, die Notausgänge anzeigen
 a)
 
@@ -3061,6 +3057,13 @@ Zusatzschilder
 1. Diese Schilder haben entweder einen weissen oder gelben Grund mit schmalem
 schwarzem, dunkelblauem oder rotem Rand, wobei die Entfernung oder die Streckenlänge oder das Symbol in Schwarz oder Dunkelblau angegeben ist; oder sie
 haben einen schwarzen oder dunkelblauen Grund mit schmalem weissem, gelbem
+
+58
+
+Strassenverkehrszeichen. Übereink.
+
+0.741.20
+
 oder rotem Rand, wobei die Entfernung oder die Streckenlänge in Weiss oder Gelb
 angegeben ist.
 2. a)
@@ -3073,13 +3076,7 @@ b)
 
 Die Zusatzschilder H 2 geben die Länge des gefährlichen Strassenabschnittes oder der Zone an, in der die Regelung gilt.
 
-58
-
-Strassenverkehrszeichen. Übereink.
-
 c)
-
-0.741.20
 
 Die Zusatzschilder werden unter den Zeichen angebracht. Bei den Gefahrenwarnzeichen des Musters Ab jedoch können die für die Zusatzschilder vorgesehenen Angaben auf den unteren Teil des Zeichens gesetzt werden.
 
@@ -3138,6 +3135,7 @@ sein als ausserhalb von Ortschaften. Die Strichlänge kann bis auf 1 m (3 Fuss 4
 verringert werden. Auf städtischen Hauptverkehrsstrassen mit schnellem Verkehr
 können die Längsmarkierungen jedoch ebenso gestaltet sein wie ausserhalb von
 Ortschaften.
+
 B. Markierungen von Fahrstreifen
 7. Die Markierung von Fahrstreifen erfolgt entweder durch unterbrochene Linien
 oder durch ununterbrochene Linien oder durch andere geeignete Markierungen.
@@ -3146,8 +3144,8 @@ oder durch ununterbrochene Linien oder durch andere geeignete Markierungen.
 
 60
 
-Ursprünglich Anhang 8. Bereinigt gemäss Ziff. I der Änderung des Übereink., in Kraft
-seit 30. Nov. 1995 (AS 1997 1321).
+Ursprünglich Anhang 8. Bereinigt gemäss Ziff. I der Änd. des Übereink., in Kraft seit
+30. Nov. 1995 (AS 1997 1321).
 
 Strassenverkehrszeichen. Übereink.
 
@@ -3165,6 +3163,7 @@ durch eine oder zwei ununterbrochene Linien getrennt werden, ausser in den Fäll
 wo die Verkehrsrichtung auf den mittleren Fahrstreifen umgekehrt werden kann.
 Ferner sollen die Fahrstreifen durch unterbrochene Linien kenntlich gemacht werden
 (Zeichnungen 1a und 1b).
+
 ii) In Ortschaften
 11. In den Ortschaften sind die in den Nummern 8 bis 10 angeführten Empfehlungen anwendbar auf Strassen mit Gegenverkehr und auf Einbahnstrassen, die mindestens zwei Fahrstreifen aufweisen.
 12. Die Fahrstreifen sollen dort kenntlich gemacht sein, wo die Breite der Fahrbahn
@@ -3174,6 +3173,7 @@ denen genügend Platz für zwei oder mehr Fahrzeugreihen vorhanden ist, sollen d
 Fahrstreifen nach den Zeichnungen 2 und 3 kenntlich gemacht werden. In diesen
 Fällen können die Längsmarkierungen der Fahrstreifen durch Pfeile ergänzt werden
 (siehe Nr. 39).
+
 C. Markierungen für besondere Fälle
 i) Verwendung von ununterbrochenen Linien
 14. Zur Verbesserung der Verkehrssicherheit sollen an bestimmten Kreuzungen die
@@ -3183,7 +3183,6 @@ oder ergänzt werden (Zeichnungen 5 und 6).
 oder auf Abschnitten mit enger Fahrbahn oder einer anderen Besonderheit zu verbieten, so sollen Beschränkungen auf Strecken, wo die Sichtweite unter einem
 bestimmten Mindestmass M liegt, durch eine nach den Zeichnungen 7a bis 1668
 angebrachte ununterbrochene Linie angeordnet werden. In den Ländern, wo die
-
 68
 
 Sichtweite im Sinne dieser Nummer ist der Abstand, in dem ein 1 m (3 Fuss 4 Zoll) über
@@ -3250,6 +3249,7 @@ von mindestens 50 m Länge besteht, wobei die Länge von der üblichen Geschwind
 ununterbrochenen Linie gleichfalls eine Annäherungslinie von mindestens 50 m
 Länge vorangehen, wobei die Länge von der üblichen Geschwindigkeit der Fahrzeuge abhängig ist. Die Markierung kann durch einen oder mehrere Pfeile ergänzt
 werden, die den Führern anzeigen, welchen Fahrstreifen sie benutzen sollen.
+
 ii) Bedingungen für die Verwendung von ununterbrochenen Linien
 24. Die Wahl der Sichtweite, von der man bei der Entscheidung ausgeht, auf welchen Strassenabschnitten eine ununterbrochene Linie nützlich ist oder nicht, sowie
 die Wahl der Länge dieser Linie hängt immer von verschiedenen Faktoren ab, wobei
@@ -3270,16 +3270,15 @@ Wert von M
 
 25. Für die in der vorstehenden Übersicht nicht angeführten Geschwindigkeiten ist
 der entsprechende Wert von M durch Interpolation oder Extrapolation zu errechnen.
+
 D. Randlinien zur Fahrbahnbegrenzung
 26. Die Fahrbahnbegrenzung soll vorzugsweise durch eine ununterbrochene Linie
 erfolgen. Zusammen mit diesen Linien können Nägel, Knöpfe oder rückstrahlende
 Vorrichtungen verwendet werden.
+
 E. Markierungen von Hindernissen
 27. Die Zeichnungen 15, 16 und 17 zeigen die Markierungen, die vor einer Verkehrsinsel oder einem anderen Hindernis auf der Fahrbahn zu verwenden sind.
-F. Leitlinien für das Abbiegen
-28. An bestimmten Kreuzungen ist es nützlich, in Ländern mit Rechtsverkehr den
-Führern anzuzeigen, wie sie nach links, in Ländern mit Linksverkehr, wie sie nach
-rechts abzubiegen haben.
+
 70
 
 Die Annäherungsgeschwindigkeit, die bei dieser Berechnung zugrunde gelegt wird, ist
@@ -3292,7 +3291,13 @@ Entwurfsgeschwindigkeit, wenn diese höher ist.
 
 Strassenverkehr
 
-G. Markierung eines Fahrstreifens, der bestimmten Fahrzeugarten vorbehalten ist
+F. Leitlinien für das Abbiegen
+28. An bestimmten Kreuzungen ist es nützlich, in Ländern mit Rechtsverkehr den
+Führern anzuzeigen, wie sie nach links, in Ländern mit Linksverkehr, wie sie nach
+rechts abzubiegen haben.
+
+G. Markierung eines Fahrstreifens, der bestimmten Fahrzeugarten
+vorbehalten ist
 Die Markierung von Fahrstreifen für bestimmte Fahrzeugarten erfolgt mit Linien,
 die sich klar von den anderen aufgebrachten unterbrochenen oder ununterbrochenen
 Linien auf der Fahrbahn abheben, insbesondere dadurch, dass sie breitere Striche
@@ -3306,6 +3311,7 @@ Quermarkierungen
 A. Allgemeines
 29. Wegen des Winkels, unter dem der Führer die Markierungen auf der Fahrbahn
 sieht, müssen die Quermarkierungen breiter als die Längsmarkierungen sein.
+
 B. Haltlinien
 30. Die Haltlinie soll nicht unter 0,20 m (8 Zoll) und nicht über 0,60 m (24 Zoll)
 breit sein. Empfohlen wird eine Breite von 0,30 m (12 Zoll).
@@ -3319,35 +3325,38 @@ Erfordernisse des übrigen Fahrzeug- und des Fussgängerverkehrs möglichst gut
 werden; die Zeichnungen 20 und 21 geben hierfür Beispiele. Der Abstand zwischen
 dem oberen Rand der Buchstaben des Wortes «Stop» und der Haltlinie soll zwischen
 2 m (6 Fuss 7 Zoll) und 25 m (82 Fuss 2 Zoll) betragen.
-C. Linien zur Bezeichnung der Stellen, wo die Führer die Vorfahrt gewähren
+
+C. Linien zur Bezeichnung der Stellen, wo die Führer die Vorfahrt
+gewähren
 müssen
 33. Diese Linien sollen nicht unter 0,20 m (8 Zoll) und nicht über 0,60 m (24 Zoll)
 breit sein; bei zwei Linien soll der Abstand zwischen ihnen mindestens 0,30 m (12
 Zoll) betragen. Die Linie kann durch Dreiecke ersetzt werden, die auf der Fahrbahn
 nebeneinander angebracht sind und deren Spitzen gegen den Führer gerichtet sind,
-der die Vorfahrt gewähren muss. Die Grundlinie dieser Dreiecke soll wenigstens
-0,40 m (16 Zoll) und höchstens 0,60 m (24 Zoll) betragen, ihre Höhe wenigstens
-0,60 m (24 Zoll) und höchstens 0,70 m (28 Zoll).
-34. Die Quermarkierungen sollen in gleicher Weise wie die unter Nummer 31 angeführten Haltlinien angebracht werden.
-
 64
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
 
+der die Vorfahrt gewähren muss. Die Grundlinie dieser Dreiecke soll wenigstens
+0,40 m (16 Zoll) und höchstens 0,60 m (24 Zoll) betragen, ihre Höhe wenigstens
+0,60 m (24 Zoll) und höchstens 0,70 m (28 Zoll).
+34. Die Quermarkierungen sollen in gleicher Weise wie die unter Nummer 31 angeführten Haltlinien angebracht werden.
 35. Die unter Nummer 34 angeführten Markierungen können durch ein auf der
 Fahrbahn angebrachtes Dreieck ergänzt werden; die Zeichnung 22 gibt hierfür ein
 Beispiel. Der Abstand zwischen der Grundlinie dieses Dreiecks und der Quermarkierung soll zwischen 2 m (6 Fuss 7 Zoll) und 25 m (82 Fuss 2 Zoll) betragen. Die
 Grundlinie des Dreiecks soll mindestens 1 m (3 Fuss 4 Zoll) lang sein, seine Höhe
 das Dreifache betragen.
 36. Diese Quermarkierung kann durch Längslinien ergänzt werden.
+
 D. Fussgängerüberwege
 37. Der Zwischenraum zwischen den Breitstrichen, die einen Fussgängerüberweg
 kennzeichnen, soll mindestens so gross sein wie die Breite dieser Striche und höchstens doppelt so gross; ein Zwischenraum und ein Strich sollen zusammen zwischen
 1 m (3 Fuss 4 Zoll) und 1,40 m (4 Fuss 8 Zoll) breit sein. Die für Fussgängerüberwege empfohlene Mindestbreite beträgt auf Strassen, wo die Geschwindigkeit auf
 60 km/h beschränkt ist, 2,5 m (8 Fuss) und auf Strassen, wo diese Grenze höher liegt
 oder es keine Geschwindigkeitsbeschränkung gibt, 4 m (13 Fuss).
+
 E. Radfahrüberwege
 38. Radfahrüberwege sollen durch zwei unterbrochene Linien gekennzeichnet werden. Diese Linien sollen vorzugsweise aus Quadraten mit einer Seitenlänge von 0,40
 bis 0,60 m (16 bis 24 Zoll) bestehen. Der Abstand zwischen diesen Quadraten soll
@@ -3361,14 +3370,10 @@ A. Pfeile
 Pfeile auf der Fahrbahn gekennzeichnet werden (Zeichnungen 2, 3, 19 und 23).
 Pfeile können bei Einbahnstrassen auch als zusätzliche Kenntlichmachung der Verkehrsrichtung verwendet werden. Die Pfeile sollen mindestens 2 m (6 Fuss 7 Zoll)
 lang sein. Sie können durch Aufschriften auf der Fahrbahn ergänzt werden.
+
 B. Parallele Schrägstreifen
 40. Die Zeichnungen 24 und 25 geben Beispiele von Flächen, die Fahrzeuge nicht
 befahren dürfen.
-C. Aufschriften
-41. Aufschriften auf der Fahrbahn können verwendet werden, um den Verkehr zu
-regeln, die Verkehrsteilnehmer zu warnen oder zu leiten. Die benutzten Worte sollen
-vorzugsweise Ortsnamen, Strassennummern oder Begriffe sein, die international
-leicht verständlich sind (zum Beispiel: «Stop», «Bus», «Taxi»).
 
 65
 
@@ -3376,15 +3381,23 @@ leicht verständlich sind (zum Beispiel: «Stop», «Bus», «Taxi»).
 
 Strassenverkehr
 
+C. Aufschriften
+41. Aufschriften auf der Fahrbahn können verwendet werden, um den Verkehr zu
+regeln, die Verkehrsteilnehmer zu warnen oder zu leiten. Die benutzten Worte sollen
+vorzugsweise Ortsnamen, Strassennummern oder Begriffe sein, die international
+leicht verständlich sind (zum Beispiel: «Stop», «Bus», «Taxi»).
 42. Die Schriftzeichen sollen wegen des kleinen Winkels, unter dem sie von den
 Führern gesehen werden, in der Verkehrsrichtung stark verlängert sein (Zeichnung
 20).
 43. Wo die Annäherungsgeschwindigkeit mehr als 50 km/h (30 Meilen/h) beträgt,
 sollen die Schriftzeichen mindestens 2,5 m (8 Fuss) lang sein.
+
 D. Regelung des Haltens und Parkens
 44. Die Halt- und Parkbeschränkungen können durch Markierungen auf dem Randstein oder am Rande der Fahrbahn angezeigt werden. Parkplätze können auf der
 Fahrbahn durch geeignete Linien abgegrenzt werden.
-E. Markierungen auf der Fahrbahn und auf angrenzenden Anlagen der Strasse
+
+E. Markierungen auf der Fahrbahn und auf angrenzenden Anlagen
+der Strasse
 i) Markierung zur Kennzeichnung von Parkbeschränkungen
 45. Die Zeichnung 26 gibt ein Beispiel einer Zickzacklinie.
 ii) Markierung von Hindernissen
@@ -3403,21 +3416,19 @@ die in Anhang 1 erwähnt sind
 
 Aa
 
-A 1a
-
-71
-
 Ab
 
+A 1a
+
 A 1b
-
-A 1c
-
-A 1d
 
 A 2a
 
 A 2b
+
+A 1c
+
+A 1d
 
 A 2c
 
@@ -3425,37 +3436,37 @@ A 2d
 
 A 3a
 
-A 3b
-
 A 3c
 
 A 3d
-
-A 4a
 
 A 4b
 
 A5
 
+A 7a
+
+A 7b
+
+A 3b
+
+A 4a
+
 A6
 
-Ursprünglich Anhang 9. Bereinigt gemäss Ziff. I der Änderung des Übereink., in Kraft
-seit 30. Nov. 1995 (AS 1997 1321) und Bst. B der Änd. des Übereink., in Kraft seit
+71
+
+A 7c
+
+Ursprünglich Anhang 9. Bereinigt gemäss Ziff. I der Änd. des Übereink., in Kraft seit
+30. Nov. 1995 (AS 1997 1321) und Bst. B der Änd. des Übereink., in Kraft seit
 28. März 2006 (AS 2007 3705).
 
 67
 
 0.741.20
 
-68
-
 Strassenverkehr
-
-A 7a
-
-A 7b
-
-A 7c
 
 A8
 
@@ -3463,11 +3474,11 @@ A9
 
 A 10a
 
-A 10b
-
 A 11a
 
 A 11b
+
+A 10b
 
 A 12a
 
@@ -3475,21 +3486,20 @@ A 12b
 
 A 13
 
+A 15a
+A 15b
+
 A 14
 
-A 15a
-
-A 15b
+A 17a
+A 17b
 
 A 16
 
-A 17a
-
-A 17b
-
 A 17c
-
 A 18a
+
+68
 
 A 18b
 
@@ -3513,43 +3523,28 @@ A 19b
 
 A 19c
 
-A 20
-
 A 21a
-
 A 21b
+
+A 20
 
 A 22
 
-A 23
-
 A 24
+A 23
 
 A 25
 
+A 26b
 A 26a
 
-A 26b
-
 A 27
-
 A 28a
-
 A 28b
 
 A 28c
 
 A 29a
-
-A 29b
-
-A 30
-
-A 31
-
-A 32
-
-A 29c
 
 69
 
@@ -3557,21 +3552,33 @@ A 29c
 
 Strassenverkehr
 
+A 29b
+
+A 29c
+
+A 30
+
+A 31
+A 32
+
 B1
 
 B 2a
 
-B 2b
+B5
 
 B3
-
 B4
-
-B5
 
 B6
 
 70
+
+B 2b
+
+0.741.20
+
+Strassenverkehrszeichen. Übereink.
 
 C 1a
 
@@ -3584,10 +3591,6 @@ C 3a
 C 3b
 
 C 3c
-
-0.741.20
-
-Strassenverkehrszeichen. Übereink.
 
 C 3d
 
@@ -3607,6 +3610,14 @@ C 3k
 
 C 3l
 
+71
+
+0.741.20
+
+72
+
+Strassenverkehr
+
 C 4a
 
 C 4b
@@ -3618,14 +3629,6 @@ C6
 C7
 
 C8
-
-71
-
-0.741.20
-
-72
-
-Strassenverkehr
 
 C9
 
@@ -3645,6 +3648,10 @@ C 13ba
 
 C 13bb
 
+0.741.20
+
+Strassenverkehrszeichen. Übereink.
+
 C 14
 
 C 15
@@ -3657,13 +3664,11 @@ C 17b
 
 C 17c
 
-0.741.20
-
-Strassenverkehrszeichen. Übereink.
-
 C 17d
 
 C 18
+
+C 19
 
 C 20a
 
@@ -3675,23 +3680,21 @@ D 1a
 
 D 1a
 
-D2
-
-C 19
-
-D 1a
-
-D 1b
-
-D3
-
-D4
-
 73
 
 0.741.20
 
 Strassenverkehr
+
+D 1b
+
+D 1a
+
+74
+
+D2
+
+D3
 
 D5
 
@@ -3699,25 +3702,25 @@ D6
 
 D8
 
-D 10a
-
 D9
+
+D 10a
 
 D 10b
 
-D 11a
-
-74
+D4
 
 D7
 
 D 10c
 
-D 11b
-
 0.741.20
 
 Strassenverkehrszeichen. Übereink.
+
+D 11a
+
+D 11b
 
 E 1a
 
@@ -3725,19 +3728,15 @@ E 1b
 
 E 2a
 
-E3a
-
-E 5a
-
 E 1c
 
 E 2b
 
 E 3b
 
-E4
+E3a
 
-E 5b
+E4
 
 75
 
@@ -3745,27 +3744,29 @@ E 5b
 
 Strassenverkehr
 
+E 5a
+
+E 5b
+
 E 6a
 
-E 7a
+E 6b
 
 E 7b
 
 E 7c
 
+E 7a
+
+E 8b
 E 7d
 
 E 8a
 
-E 8b
-
 E 8c
+E 8d
 
 76
-
-E 6b
-
-E 8d
 
 0.741.20
 
@@ -3773,23 +3774,22 @@ Strassenverkehrszeichen. Übereink.
 
 E 9a
 
+E 9d
+
 E 9b
 
 E 9c
-
-E 9d
 
 E 10a
 
 E 10b
 
+E 11a
 E 10c
 
-E 10d
-
-E 11a
-
 E 11b
+
+E 10d
 
 E 12a
 
@@ -3799,78 +3799,70 @@ E 12b
 
 0.741.20
 
-78
-
 Strassenverkehr
 
 E 12c
 
-E 13a
-
-E 13b
-
 E 14a
+
+E 13a
 
 E 14b
 
+E 13b
+
 E 14c
 
-E 15
+E 17a
 
 E 16
+E 15
 
-E 17a
+F 1a
 
 E 17b
 
 F
 
-F 1a
-
-F 1b
-
-F 1c
+78
 
 0.741.20
 
 Strassenverkehrszeichen. Übereink.
 
+F 1c
+F 1b
+
 F2
 
+F5
 F3
-
 F4
 
-F5
-
-F6
-
 F7
-
 F8
 
-F9
+F6
 
 F 10
 
 F 11
 
-F 12
+F9
 
 F 13
 
-Lömal 17
-Duln 42
-Kronland 4
+F 12
+
 F 14
 
-G 1a
-
+Lömal 17
+Duln 42
+G 1b
 F 15
 
-G 1b
-
-G 1c
+Kronland 4
+G 1a
 
 79
 
@@ -3878,29 +3870,30 @@ G 1c
 
 Strassenverkehr
 
+G 1c
+
+G3
+
 G 2a
 
 G 2b
-
-G3
 
 G 4a
 
 G 4b
 
 G 4c
-
 G5
-
-G 6a
 
 G 6b
 
+G 6a
+
 G 6c
 
-G7
-
 G8
+
+G7
 
 G 9a
 
@@ -3918,25 +3911,30 @@ G 11a
 
 G 11b
 
-G 11c
-
 G 12a
 
 G 12b
 
+G 11c
+
 G 13
 
-G 14
+G 16
 
 G 15
-
-G 16
+G 14
 
 G 17
 
 G 18
 
+G 20
+
+G 21
+
 G 19
+
+G 22a
 
 81
 
@@ -3944,11 +3942,9 @@ G 19
 
 Strassenverkehr
 
-G 20
+G 22b
 
-G 21
-
-G 22a
+G 22c
 
 G 23a
 
@@ -3958,27 +3954,16 @@ G 24a
 
 G 24b
 
-G 22b
-
-G 22c
-
 G 24c
-
 H1
 
-H 3a
-
-82
-
 H2
+
+H 3a
 
 H 3b
 
 H 3c
-
-0.741.20
-
-Strassenverkehrszeichen. Übereink.
 
 H 4a
 
@@ -3989,20 +3974,18 @@ H 4c
 H 5a
 
 H 5b
-
 H6
 
-H7
-
-H8
-
-H9
-
-83
+82
 
 0.741.20
 
-Strassenverkehr
+Strassenverkehrszeichen. Übereink.
+
+H8
+H7
+
+H9
 
 Farben
 
@@ -4022,16 +4005,25 @@ Farben
 
 = violett
 
-84
-
-Strassenverkehrszeichen. Übereink.
+83
 
 0.741.20
+
+Strassenverkehr
 
 Zeichnungen des Anhangs 2
 Zeichnung 1 a
 
 Zeichnung 1 b
+
+84
+
+Strassenverkehrszeichen. Übereink.
+
+0.741.20
+Zeichnung 2
+
+Zeichnung 3
 
 85
 
@@ -4039,21 +4031,18 @@ Zeichnung 1 b
 
 Strassenverkehr
 
-Zeichnung 2
+Zeichnung 4
 
-Zeichnung 3
+Zeichnung 5
+
+Zeichnung 6
 
 86
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
-
-Zeichnung 4
-
-Zeichnung 5
-
-Zeichnung 6
+Zeichnungen 7a - 8 d
 
 87
 
@@ -4061,14 +4050,14 @@ Zeichnung 6
 
 Strassenverkehr
 
-Zeichnungen 7a - 8 d
+Zeichnungen 9 - 10 b
 
 88
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
-Zeichnungen 9 - 10 b
+Zeichnungen 11 a - 11 c
 
 89
 
@@ -4076,14 +4065,14 @@ Zeichnungen 9 - 10 b
 
 Strassenverkehr
 
-Zeichnungen 11 a - 11 c
+Zeichnungen 12 - 15
 
 90
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
-Zeichnungen 12 - 15
+Zeichnungen 16 - 18
 
 91
 
@@ -4091,14 +4080,14 @@ Zeichnungen 12 - 15
 
 Strassenverkehr
 
-Zeichnungen 16 - 18
+Zeichnung 19
 
 92
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
-Zeichnung 19
+Zeichnung 20
 
 93
 
@@ -4106,14 +4095,14 @@ Zeichnung 19
 
 Strassenverkehr
 
-Zeichnung 20
+Zeichnung 21
 
 94
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
-Zeichnung 21
+Zeichnung 22
 
 95
 
@@ -4121,14 +4110,14 @@ Zeichnung 21
 
 Strassenverkehr
 
-Zeichnung 22
+Zeichnung 23
 
 96
 
 Strassenverkehrszeichen. Übereink.
 
 0.741.20
-Zeichnung 23
+Zeichnung 24
 
 97
 
@@ -4136,48 +4125,38 @@ Zeichnung 23
 
 Strassenverkehr
 
-Zeichnung 24
-
+Zeichnung 25
 98
-
-0.741.20
 
 Strassenverkehrszeichen. Übereink.
 
-Zeichnung 25
-99
-
 0.741.20
-
-Strassenverkehr
-
 Zeichnung 26
 
 Zeichnung 27
 
+99
+
+0.741.20
+
+Zeichnung A 58a
+
 100
+
+Strassenverkehr
+
+Zeichnung A 58b
 
 0.741.20
 
 Strassenverkehrszeichen. Übereink.
 
-Zeichnung A 58a
-
-Zeichnung A 58b
-
-101
-
-0.741.20
-
-Strassenverkehr
-
-Geltungsbereich am 28. Februar 201272
+Geltungsbereich am 29. Dezember 201672
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -4214,11 +4193,11 @@ Litauen*
 Luxemburg*
 Marokko*
 Mazedonien
+Moldau
 Mongolei
 Montenegro
 Niederlande* a
 Nigeria
-Norwegen*
 
 6. Februar
 2004 B
@@ -4271,14 +4250,14 @@ Norwegen*
 25. November 1975
 29. Dezember 1982 B
 20. Dezember 1999 N
+8. Oktober
+2015 B
 19. Dezember 1997 B
 23. Oktober
 2006 N
 8. November 2007 B
 3. Februar
 2011 B
-1. April
-1985
 
 6. Februar
 2005
@@ -4335,36 +4314,36 @@ Norwegen*
 1978
 29. Dezember 1983
 17. November 1991
+8. Oktober
+2016
 19. Dezember 1998
 3. Juni
 2006
 8. November 2008
 3. Februar
 2012
-1. April
-1986
 
 72
 
-102
+AS 1993 498, 1997 1321, 2009 611, 2012 1273 und 2017 125.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
-AS 1993 597, 1997 1364, 2009 611 und 2012 1273. Eine aktualisierte Fassung des
-Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+101
 
 0.741.20
 
-Strassenverkehrszeichen. Übereink.
+Strassenverkehr
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Norwegen*
 Österreich*
 Pakistan
 Philippinen
@@ -4388,8 +4367,12 @@ Ukraine*
 Ungarn*
 Usbekistan
 Vereinigte Arabische Emirate
+Vietnam*
 Zentralafrikanische Republik
+Zypern*
 
+1. April
+1985
 11. August
 1981
 14. Januar
@@ -4433,9 +4416,15 @@ Zentralafrikanische Republik
 1995 B
 10. Januar
 2007 B
+20. August
+2014 B
 3. Februar
 1988 B
+16. August
+2016 B
 
+1. April
+1986
 11. August
 1982
 14. Januar
@@ -4480,25 +4469,24 @@ Zentralafrikanische Republik
 1996
 10. Januar
 2008
+20. August
+2015
 3. Februar
 1989
+16. August
+2017
 
-*
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht mit Ausnahme jener
+der Schweinz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Für das Königreich in Europa.
 
-a
-
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht mit Ausnahme
-jener der Schweinz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Für das Königreich in Europa.
-
-103
+102
 
 0.741.20
 
-Strassenverkehr
+Strassenverkehrszeichen. Übereink.
 
 Bezeichnungen in Anwendung von Artikel 46 Absatz 2
 des Übereinkommens73
@@ -4532,6 +4520,7 @@ Lettland
 Litauen
 Luxemburg
 Marokko
+Moldau
 Mongolei
 Norwegen
 Österreich
@@ -4548,7 +4537,6 @@ Seschellen
 Slowakei
 Slowenien
 Tschechische Republik
-Turkmenistan
 
 Aa
 Aa
@@ -4587,8 +4575,8 @@ Aa
 Aa
 Aa
 Aa
-A
 Aa
+A
 Aa
 Aa
 
@@ -4616,6 +4604,7 @@ B 2a
 B 2a
 B 2a
 B 2a
+B, 2a
 B 2a
 B 2a
 B 2a
@@ -4632,17 +4621,16 @@ B 2a
 B2
 B 2a
 B 2a
-B 2a
 
 73
 
-104
+AS 1993 598, 1997 1365, 2009 611, AS 2012 1273 und 2017 125.
 
-AS 1993 598, 1997 1365, 2009 611 und AS 2012 1273.
+103
 
 0.741.20
 
-Strassenverkehrszeichen. Übereink.
+Strassenverkehr
 
 Vertragsstaaten
 
@@ -4650,10 +4638,12 @@ Gefahrenwarnzeichen-Muster
 
 Haltzeichen-Muster
 
+Turkmenistan
 Ukraine
 Ungarn
 Usbekistan
 Tunesien
+Vietnam
 Zentralafrikanische Republik
 
 Aa
@@ -4661,11 +4651,15 @@ Aa
 Aa
 Aa
 Aa
+Aa
+Aa
 
 B 2a
 B 2a
 B 2a
 B 2a
+B 2a
+B, 2a
 B 2a
 
 Vorbehalte und Erklärungen
@@ -4681,13 +4675,6 @@ Die Schweiz behält sich das Recht vor, durch nationales Recht zu verordnen,
 dass bei den Zeichen C 13aa und C 13ab zusätzlich Motorfahrzeuge überholt
 werden dürfen, die nicht schneller als 30 km/h fahren können.
 – Zu Artikel 10 Absatz 6 Satz 2
-Die Schweiz behält sich das Recht vor, durch nationales Recht zur Vorankündigung des Zeichens B 2 das gleiche Zeichen, verbunden mit einem
-Zusatzschild H 1 gemäss Anhang 1 Abschnitt H vorzusehen.
+Die Schweiz behält sich das Recht vor, durch nationales Recht zur Vorankündigung des Zeichens B 2 das gleiche Zeichen, verbunden mit einem Zusatzschild H 1 gemäss Anhang 1 Abschnitt H vorzusehen.
 
-105
-
-0.741.20
-
-106
-
-Strassenverkehr
+104

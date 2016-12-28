@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Convenzione dell'8 novembre 1968 sulla segnaletica stradale (con All.)"
 lang: "it"
-version: "2012-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20120228/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20120228-it-pdf-a.pdf"
+version: "2016-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20161229/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20161229-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 15 dicembre 19783
 Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 28 febbraio 2012)
+(Stato 29 dicembre 2016)
 
 Le Parti contraenti,
 riconoscendo che l’uniformità internazionale dei segnali e dei simboli stradali e della
@@ -59,8 +59,7 @@ centrale o di una differenza di livello;
 
 RU 1993 498; FF 1978 I 1356
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta
+Dal testo originale francese.
 2
 Vedi anche l’Acc. europeo del 1° mag. 1971 (RS 0.741.201) ed il Prot. del 1° mag. 1973
 (RS 0.741.201.2).
@@ -229,63 +228,77 @@ Allegati alla Convenzione
 
 Gli allegati alla presente Convenzione, cioè:
 Allegato 1:
-Sezione A:
-Sezione B:
-Sezione C:
-Sezione D:
-Sezione E:
-Sezione F:
-Sezione G:
-Sezione H:
 
 Segnali stradali;
+
+Sezione A:
+
 Segnali di pericolo;
+
+Sezione B:
+
 Segnali di precedenza:
+
+Sezione C:
+
 Segnali di divieto o di restrizione;
+
+Sezione D:
+
 Segnali di obbligo;
+
+Sezione E:
+
 Segnali di prescrizioni particolari;
+
+Sezione F:
+
 Segnali d’informazione, di impianti o di servizio;
+
+Sezione G:
+
 Segnali di direzione, di picchettazione o d’indicazione;
+
+Sezione H:
+
 Anelli aggiuntivi;
 
 Allegato 2: Segnaletica orizzontale;
 Allegato 3: Riproduzione a colori di segnali, simboli e pannelli trattati nell’allegato 1; sono
 parte integrante della presente Convenzione.
-Art. 3
-1. a)
 
 7
 
 4
-
-Obblighi delle Parti contraenti
-Le Parti contraenti la presente Convenzione accettano il sistema di segnaletica stradale verticale ed orizzontale qui descritto e si impegnano ad adottarlo
-il più presto possibile. A tal fine:
 
 Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 Segnaletica stradale. Conv.
 
-i)
-
-ii)
-
-b)
+Art. 3
 
 0.741.20
 
-quando la presente Convenzione definisce un segnale, un simbolo od un
+Obblighi delle Parti contraenti
+
+1. a)
+
+Le Parti contraenti la presente Convenzione accettano il sistema di segnaletica stradale verticale ed orizzontale qui descritto e si impegnano ad adottarlo
+il più presto possibile. A tal fine:
+i) quando la presente Convenzione definisce un segnale, un simbolo od un
 segno orizzontale per indicare una prescrizione o dare un’informazione
 agli utenti della strada, le Parti contraenti, con riserva di proroghe previste ai paragrafi 2 e 3 del presente articolo, s’impegnano a non usare
 un altro segnale, un altro simbolo od un altro segno orizzontale per
 indicare detta prescrizione o dare detta informazione;
-quando la presente Convenzione non prevede dei segnali, dei simboli o
+ii) quando la presente Convenzione non prevede dei segnali, dei simboli o
 dei segni per indicare una prescrizione o dare un’informazione agli
 utenti della strada, le Parti contraenti possono usare per detti fini il
 segnale, il simbolo od il segno orizzontale che desiderano, con la riserva che detto segnale, detto simbolo o detto segno non sia già previsto
 nella Convenzione con un altro significato e che esso rientri nel sistema
 che essa definisce;
+
+b)
 
 al fine di permettere il miglioramento delle tecniche di controllo della circolazione e tenuto conto dell’utilità di effettuare esperienze prima di proporre
 degli emendamenti alla presente Convenzione, le Parti contraenti
@@ -307,13 +320,6 @@ Convenzione. Al contrario, le Parti contraenti limiteranno allo stretto necessar
 numero dei tipi di segnali e di segni orizzontali che esse adotteranno.
 Art. 4
 Le Parti contraenti si impegnano a fare in modo che sia vietato:
-a)
-
-far figurare su un segnale, sul suo supporto o su ogni altra installazione che
-serve a regolare la circolazione, qualsiasi cosa che non si riconnetta
-all’oggetto di detto segnale o di detta installazione; tuttavia, quando le Parti
-contraenti o le loro Parti costitutive autorizzano un’associazione senza scopo
-lucrativo a collocare dei segnali di indicazione, esse possono consentire che
 
 5
 
@@ -321,7 +327,15 @@ lucrativo a collocare dei segnali di indicazione, esse possono consentire che
 
 Circolazione stradale
 
+a)
+
+far figurare su un segnale, sul suo supporto o su ogni altra installazione che
+serve a regolare la circolazione, qualsiasi cosa che non si riconnetta
+all’oggetto di detto segnale o di detta installazione; tuttavia, quando le Parti
+contraenti o le loro Parti costitutive autorizzano un’associazione senza scopo
+lucrativo a collocare dei segnali di indicazione, esse possono consentire che
 l’emblema di detta associazione figuri sul segnale o sul suo supporto, a condizione che la comprensione del segnale non ne sia pregiudicata;
+
 b)
 
 collocare dei pannelli, affissioni, segni o installazioni che possano sia essere
@@ -358,10 +372,6 @@ Segnali di direzione;
 Segnali di identificazione delle strade;
 Segnali di località;
 Segnali di conferma;
-Segnali di indicazione;
-iii) Pannelli aggiuntivi.
-2. Nel caso in cui la presente Convenzione consenta la scelta tra più segnali o più
-simboli:
 8
 9
 
@@ -376,6 +386,10 @@ Segnaletica stradale. Conv.
 
 0.741.20
 
+Segnali di indicazione;
+iii) Pannelli aggiuntivi.
+2. Nel caso in cui la presente Convenzione consenta la scelta tra più segnali o più
+simboli:
 a)
 
 le Parti contraenti si impegnano ad adottarne uno per tutta l’estensione del
@@ -421,15 +435,8 @@ carreggiata.10
 3. Quando, secondo il parere delle autorità competenti, un segnale posto sulla banchina di una strada a carreggiate separate è inefficace, esso potrà essere posto sullo
 spartitraffico senza dover essere ripetuto sulla banchina.
 4. Si raccomanda che le legislazioni nazionali prevedano che:
-a)
 
 10
-
-i segnali siano posti in maniera da non intralciare la circolazione dei veicoli
-sulla carreggiata e, per quelli che sono posti sulle banchine, da disturbare i
-pedoni il meno possibile. La differenza di livello tra la carreggiata dal lato
-del segnale, ed il bordo inferiore del segnale sarà per quanto possibile, per i
-segnali della stessa categoria, sensibilmente uniforme su uno stesso itinerario;
 
 Per. introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
@@ -439,6 +446,14 @@ Per. introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 0.741.20
 
 Circolazione stradale
+
+a)
+
+i segnali siano posti in maniera da non intralciare la circolazione dei veicoli
+sulla carreggiata e, per quelli che sono posti sulle banchine, da disturbare i
+pedoni il meno possibile. La differenza di livello tra la carreggiata dal lato
+del segnale, ed il bordo inferiore del segnale sarà per quanto possibile, per i
+segnali della stessa categoria, sensibilmente uniforme su uno stesso itinerario;
 
 b)
 
@@ -470,10 +485,6 @@ delimitati da bande strette contrastanti, chiare o scure, secondo il caso.
 5. Nulla nella presente Convenzione vieta di impiegare, per trasmettere delle informazioni, degli avvertimenti o delle norme applicabili soltanto in determinate ore o in
 determinati giorni, dei segnali le cui indicazioni sono visibili soltanto quando le
 informazioni che essi forniscono sono pertinenti.
-Art. 8
-1. Per facilitare la comprensione internazionale dei segnali, il sistema di segnaletica
-definito nella presente Convenzione è basato su delle forme e dei colori caratteristici
-di ciascuna categoria di segnali, così come, ogni qualvolta sia possibile, sull’utilizzazione di simboli espressivi invece di iscrizioni. Nel caso in cui le Parti contraenti
 
 11
 12
@@ -489,6 +500,10 @@ Segnaletica stradale. Conv.
 
 0.741.20
 
+Art. 8
+1. Per facilitare la comprensione internazionale dei segnali, il sistema di segnaletica
+definito nella presente Convenzione è basato su delle forme e dei colori caratteristici
+di ciascuna categoria di segnali, così come, ogni qualvolta sia possibile, sull’utilizzazione di simboli espressivi invece di iscrizioni. Nel caso in cui le Parti contraenti
 ritengano necessario apportare modifiche ai simboli previsti, dette modifiche non
 dovranno cambiarne le caratteristiche essenziali.
 1bis. Nel caso in cui vengano utilizzati segnali a messaggio variabile, le iscrizioni e i
@@ -692,8 +707,8 @@ Art. 13
 
 0.741.20
 
-Prescrizioni comuni ai segnali descritti nell’allegato 4
-della presente Convenzione29
+Prescrizioni comuni ai segnali descritti nell’allegato 4 della presente
+Convenzione29
 
 1. I segnali di divieto o di restrizione ed i segnali di obbligo saranno posti nelle
 immediate vicinanze del luogo in cui inizia l’obbligo, la restrizione o il divieto e
@@ -1789,6 +1804,7 @@ b) La parte sinistra del simbolo A, 2a occupa l’angolo sinistro del pannello d
 segnale e la sua base abbraccia tutta la larghezza del pannello. Nei simboli A, 2a e A,
 2b, la cifra indica la pendenza in percentuale; questa indicazione può essere sostituita
 con quella di un rapporto (1:10). Tuttavia le Parti contraenti possono scegliere,
+invece dei simboli A, 2a oppure A, 2b – tenendo conto, per quanto possibile, delle
 67
 
 68
@@ -1804,7 +1820,6 @@ Sostituisce il testo degli originari all. 1 a 7.
 
 Circolazione stradale
 
-invece dei simboli A, 2a oppure A, 2b – tenendo conto, per quanto possibile, delle
 disposizioni del paragrafo 2 b) dell’articolo 5 della Convenzione –se hanno adottato
 il modello del segnale Aa, il simbolo A, 2c e, se hanno adottato il modello Ab, il
 simbolo A, 2d.
@@ -2087,6 +2102,7 @@ blu per i segnali di divieto o di limitazione della fermata e della sosta con un
 bordo rosso; i simboli nonché, se ve ne sono, le scritte sono neri o di colore blu
 scuro e le barre oblique, se ve ne sono, sono rosse e debbono essere inclinate
 dall’alto verso il basso partendo da sinistra.
+
 II. Descrizione
 1. Divieto e restrizione d’accesso
 a) Per indicare il divieto di accesso a tutti i veicoli, è impiegato il segnale C, 1
@@ -2100,6 +2116,7 @@ C, 3i; C, 3j; C, 3k; C, 3l hanno i seguenti significati:
 C, 3a «Divieto di transito a tutti i veicoli a motore eccetto i motoveicoli a due ruote
 senza side-car»
 C, 3b «Divieto di transito ai motoveicoli»
+
 40
 
 Segnaletica stradale. Conv.
@@ -2424,8 +2441,8 @@ I segnali di prescrizioni particolari sono generalmente quadrati o circolari, a 
 blu con un simbolo o un’iscrizione di colore chiaro, o a fondo chiaro con un simbolo
 o un’iscrizione di colore scuro.
 II. Descrizione
-1. Segnali che indicano una prescrizione o un pericolo per una o più corsie
-di circolazione
+1. Segnali che indicano una prescrizione o un pericolo per una o più corsie di
+circolazione
 I segnali come quelli citati di seguito indicano l’esistenza di una prescrizione o di un
 pericolo concernente soltanto una o più corsie realizzate con demarcazione longitudinale, su una carreggiata a più corsie destinate alla circolazione nello stesso senso.
 Possono anche indicare le corsie destinate alla circolazione in senso inverso. Il
@@ -2443,8 +2460,7 @@ lenti.
 
 iii) E, 1c «Limiti differenti di velocità applicati a differenti corsie». Il bordo dei
 cerchi devono essere rossi e le cifre nere.
-2. Segnali che indicano la corsia riservata ai servizi regolari di trasporto
-in comune
+2. Segnali che indicano la corsia riservata ai servizi regolari di trasporto in comune
 I segnali quali E, 2a e E, 2b sono esempi di segnali che indicano la posizione della
 corsia riservata agli autobus conformemente al paragrafo 2 dell’articolo 26bis.
 3. Segnale «Strada a senso unico»
@@ -2903,6 +2919,7 @@ le stesse di quelle usate fuori dei centri abitati.
 B. Strisce di corsia
 7. La demarcazione delle strisce di corsia può essere realizzata sia con linee discontinue, sia con linee continue, sia con altri segni appropriati.
 i) Fuori dei centri abitati
+
 69
 70
 
@@ -3079,8 +3096,7 @@ pedoni.
 carreggiata, di cui le figure 20 e 21 danno un esempio. La distanza tra il punto più
 alto delle lettere che compongono la parola «Stop» e la striscia di arresto dovrà
 essere compresa tra i 2 m (6 piedi e 7 pollici) e 25 m (82 piedi e 2 pollici).
-C. Strisce che indicano il punto dove i conducenti devono
-dare la precedenza
+C. Strisce che indicano il punto dove i conducenti devono dare la precedenza
 33. La larghezza minima di ciascuna striscia dovrà essere di 0,20 m (8 pollici) e la
 larghezza massima di 0,60 m (24 pollici) e, se ci sono due strisce, la distanza tra esse
 dovrebbe essere di almeno 0,30 m (12 pollici). La striscia può anche essere sostituita
@@ -3095,6 +3111,7 @@ base di questo triangolo ed il segno trasversale dovrà essere compresa tra 2 m
 (6 piedi e 7 pollici) e 25 m (82 piedi e 2 pollici). Detto triangolo avrà una base di
 almeno 1 m (3 piedi e 4 pollici) ed un’altezza uguale a tre volte la base.
 36. Questo segno trasversale può essere completato con strisce longitudinali.
+
 62
 
 Segnaletica stradale. Conv.
@@ -3159,8 +3176,8 @@ Segnaletica stradale. Conv.
 
 Allegato 374 75
 
-Riproduzione a colori dei segnali, simboli e pannelli
-di cui all’Allegato 1
+Riproduzione a colori dei segnali, simboli e pannelli di cui
+all’Allegato 1
 
 Aa
 
@@ -3940,7 +3957,7 @@ Diagramma A 58b
 
 Segnaletica stradale. Conv.
 
-Campo d’applicazione il 28 febbraio 201276
+Campo d’applicazione il 29 dicembre 201676
 Stati partecipanti
 
 Ratifica
@@ -3958,6 +3975,7 @@ Bosnia e Erzegovina
 Bulgaria*
 Ceca, Repubblica
 Cile
+Cipro*
 Congo (Kinshasa)*
 Côte d’Ivoire*
 Croazia
@@ -3985,7 +4003,6 @@ Lituania*
 Lussemburgo*
 Macedonia
 Marocco*
-Mongolia
 
 6 febbraio
 11 agosto
@@ -3997,6 +4014,7 @@ Mongolia
 28 dicembre
 2 giugno
 27 dicembre
+16 agosto
 25 luglio
 24 luglio
 2 novembre
@@ -4024,7 +4042,6 @@ Mongolia
 25 novembre
 20 dicembre
 29 dicembre
-19 dicembre
 
 76
 
@@ -4040,6 +4057,7 @@ Entrata in vigore
 1978
 1993 S
 1974
+2016 A
 1977 A
 1985 A
 1993 S
@@ -4067,7 +4085,6 @@ Entrata in vigore
 1975
 1999 S
 1982 A
-1997 A
 
 6 febbraio
 11 agosto
@@ -4079,6 +4096,7 @@ Entrata in vigore
 28 dicembre
 1° gennaio
 6 giugno
+16 agosto
 25 luglio
 24 luglio
 8 ottobre
@@ -4106,7 +4124,6 @@ Entrata in vigore
 6 giugno
 17 novembre
 29 dicembre
-19 dicembre
 
 2005
 1982
@@ -4118,6 +4135,7 @@ Entrata in vigore
 1979
 1993
 1978
+2017
 1978
 1986
 1991
@@ -4145,9 +4163,8 @@ Entrata in vigore
 1978
 1991
 1983
-1998
 
-RU 1993 595, 1997 1365, 2009 611 e 2012 1273.
+RU 1993 498, 1997 1365, 2009 611, 2012 1273 e 2017 125.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -4164,6 +4181,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Moldova
+Mongolia
 Montenegro
 Nigeria
 Norvegia*
@@ -4188,7 +4207,10 @@ Turkmenistan
 Ucraina*
 Ungheria*
 Uzbekistan
+Vietnam*
 
+8 ottobre
+19 dicembre
 23 ottobre
 3 febbraio
 1° aprile
@@ -4213,15 +4235,12 @@ Uzbekistan
 12 luglio
 16 marzo
 17 gennaio
-
-*
-
-a
-
-102
+20 agosto
 
 Entrata in vigore
 
+2015 A
+1997 A
 2006 S
 2011 A
 1985
@@ -4246,7 +4265,10 @@ Entrata in vigore
 1974
 1976
 1995
+2014 A
 
+8 ottobre
+19 dicembre
 3 giugno
 3 febbraio
 1° aprile
@@ -4271,7 +4293,10 @@ Entrata in vigore
 6 giugno
 6 giugno
 17 gennaio
+20 agosto
 
+2016
+1998
 2006
 2012
 1986
@@ -4296,14 +4321,17 @@ Entrata in vigore
 1978
 1978
 1996
+2015
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
 nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
 Berna.
-Per il Regno in Europa.
+a Al Regno in Europa.
+
+102
 
 0.741.20
 
@@ -4343,6 +4371,7 @@ Lettonia
 Lituania
 Lussemburgo
 Marocco
+Moldova
 Mongolia
 Norvegia
 Pakistan
@@ -4357,7 +4386,6 @@ Seychelles
 Slovacchia
 Slovenia
 Svezia
-Svizzera
 
 Aa
 Aa
@@ -4396,8 +4424,8 @@ Aa
 Aa
 Aa
 Aa
-A
 Aa
+A
 Aa
 Aa
 
@@ -4427,6 +4455,7 @@ B, 2a
 B 2a
 B 2a
 B 2a
+B, 2a
 B 2a
 B 2a
 B 2b
@@ -4441,11 +4470,10 @@ B 2a
 B, 2
 B, 2a
 B 2a
-B 2a
 
 77
 
-RU 1993 596, 1997 1365, 2009 611 e 2012 1273.
+RU 1993 498, 1997 1365, 2009 611, 2012 1273 e 2017 125.
 
 103
 
@@ -4459,23 +4487,29 @@ Modello di segnale di pericolo
 
 Modello di segnale di fermata
 
+Svizzera
 Tunisia
 Turkmenistan
 Ucraina
 Ungheria
 Uzbekistan
+Vietnam
 
 Aa
 Aa
 Aa
 Aa
 Aa
+Aa
+Aa
 
+B 2a
 B 2a
 B, 2a
 B 2a
 B 2a
 B 2a
+B, 2a
 
 Riserve e dichiarazioni
 Svizzera
