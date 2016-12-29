@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Fakultativprotokoll vom 6. Oktober 1999 zum Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2015-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20150218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20150218-de-pdf-a.pdf"
+version: "2016-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20161230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20161230-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 29. September 2008
 In Kraft getreten für die Schweiz am 29. Dezember 2008
 
-(Stand am 18. Februar 2015)
+(Stand am 30. Dezember 2016)
 
 Die Vertragsstaaten dieses Protokolls,
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -263,7 +263,7 @@ Beseitigung jeder Form von Diskriminierung der Frau. Fakultativprotokoll
 
 0.108.1
 
-Geltungsbereich am 18. Februar 20155
+Geltungsbereich am 30. Dezember 20165
 Vertragsstaaten
 
 Ratifikation
@@ -310,7 +310,6 @@ Irland
 Island
 Italien
 Kambodscha
-Kamerun
 
 23. Juni
 2003 B
@@ -374,8 +373,6 @@ Kamerun
 22. September 2000
 13. Oktober
 2010
-7. Januar
-2005 B
 
 23. September 2003
 14. Januar
@@ -435,12 +432,12 @@ Kamerun
 22. Dezember 2000
 13. Januar
 2011
-7. April
-2005
 
 5
 
-AS 2009 265 5373, 2011 2963 und 2015 1119. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 265 5373, 2011 2963, 2015 1119 und 2017 111.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -456,6 +453,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kamerun
 Kanada
 Kap Verde
 Kasachstan
@@ -474,13 +472,14 @@ Mauritius
 Mazedonien
 Mexiko
 Moldau
+Monaco
 Mongolei
 Montenegro
 Mosambik
 Namibia
 Nepal
-Neuseelanda
-Niederlandeb
+Neuseeland a
+Niederlande b
 Aruba
 Curaçao
 Sint Maarten
@@ -497,10 +496,9 @@ Philippinen
 Polen
 Portugal
 Ruanda
-Rumänien
-Russland
-Salomoninseln
 
+7. Januar
+2005 B
 18. Oktober
 2002 B
 10. Oktober
@@ -535,6 +533,8 @@ Salomoninseln
 2002
 28. Februar
 2006 B
+3. Mai
+2016 B
 28. März
 2002
 23. Oktober
@@ -554,6 +554,8 @@ Salomoninseln
 22. Mai
 2002
 
+7. April
+2005
 18. Januar
 2003
 10. Januar
@@ -586,6 +588,8 @@ Salomoninseln
 2002
 28. Mai
 2006
+3. August
+2016
 28. Juni
 2002
 3. Juni
@@ -622,12 +626,6 @@ Salomoninseln
 26. April
 2002
 15. Dezember 2008 B
-25. August
-2003
-28. Juli
-2004
-6. Mai
-2002 B
 
 22. August
 2002
@@ -651,11 +649,6 @@ Salomoninseln
 2002
 15. März
 2009
-25. November 2003
-28. Oktober
-2004
-6. August
-2002
 
 8
 
@@ -671,6 +664,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Rumänien
+Russland
+Salomoninseln
 San Marino
 Schweden
 Schweiz
@@ -683,6 +679,7 @@ Spanien
 Sri Lanka
 St. Kitts und Nevis
 Südafrika
+Südsudan
 Tadschikistan*
 Tansania
 Thailand
@@ -699,8 +696,15 @@ Venezuela
 Vereinigtes Königreich
 Falklandinseln
 Insel Man
+Zentralafrikanische Republik
 Zypern
 
+25. August
+2003
+28. Juli
+2004
+6. Mai
+2002 B
 15. September 2005 B
 24. April
 2003
@@ -721,6 +725,8 @@ Zypern
 2006 B
 18. Oktober
 2005 B
+30. April
+2015 B
 22. Juli
 2014
 12. Januar
@@ -747,9 +753,16 @@ Zypern
 17. Dezember 2004 B
 17. Dezember 2004
 17. Dezember 2004
+11. Oktober
+2016 B
 26. April
 2002
 
+25. November 2003
+28. Oktober
+2004
+6. August
+2002
 15. Dezember 2005
 24. Juli
 2003
@@ -770,6 +783,8 @@ Zypern
 2006
 18. Januar
 2006
+30. Juli
+2015
 22. Oktober
 2014
 12. April
@@ -799,6 +814,8 @@ Zypern
 2005
 17. März
 2005
+11. Januar
+2017
 26. Juli
 2002
 
