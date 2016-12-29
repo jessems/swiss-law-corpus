@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocollo facoltativo del 6 ottobre 1999 alla Convenzione sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2015-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20150218/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20150218-it-pdf-a.pdf"
+version: "2016-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20161230/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20161230-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 20 marzo 20082
 Ratificato con strumenti depositati dalla Svizzera il 29 settembre 2008
 Entrato in vigore per la Svizzera il 29 dicembre 2008
 
-(Stato 18 febbraio 2015)
+(Stato 30 dicembre 2016)
 
 Gli Stati parte al presente Protocollo,
 visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -261,7 +261,7 @@ Prot. facoltativo
 
 0.108.1
 
-Campo d’applicazione il 18 febbraio 20155
+Campo d’applicazione il 30 dicembre 20165
 Stati partecipanti
 
 Ratifica
@@ -295,6 +295,7 @@ Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
+Centrafricana, Repubblica
 Cipro
 Colombia*
 Corea (Sud)
@@ -307,7 +308,6 @@ Ecuador
 Filippine
 Finlandia
 Francia
-Gabon
 
 23 giugno
 2003 A
@@ -348,6 +348,8 @@ Gabon
 2011 A
 26 febbraio
 2001
+11 ottobre
+2016 A
 26 aprile
 2002
 23 gennaio
@@ -369,7 +371,6 @@ Gabon
 29 dicembre 2000
 9 giugno
 2000
-5 novembre 2004 A
 
 23 settembre
 14 gennaio
@@ -395,6 +396,7 @@ Gabon
 18 gennaio
 10 gennaio
 26 maggio
+11 gennaio
 26 luglio
 23 aprile
 18 gennaio
@@ -407,7 +409,6 @@ Gabon
 12 febbraio
 29 marzo
 22 dicembre
-5 febbraio
 
 5
 
@@ -435,6 +436,7 @@ Gabon
 2003
 2012
 2001
+2017
 2002
 2007
 2007
@@ -447,9 +449,8 @@ Gabon
 2004
 2001
 2000
-2005
 
-RU 2009 265 5373, 2011 2963 e 2015 1119.
+RU 2009 265 5373, 2011 2963, 2015 1119 e 2017 111.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -466,6 +467,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Gabon
 Georgia
 Germania
 Ghana
@@ -490,6 +492,7 @@ Mali
 Maurizio
 Messico
 Moldova
+Monaco
 Mongolia
 Montenegro
 Monzambico
@@ -498,8 +501,8 @@ Nepal
 Niger
 Nigeria
 Norvegia
-Nuova Zelandaa
-Paesi Bassib
+Nuova Zelanda a
+Paesi Bassi b
 Aruba
 Curaçao
 Parte caraibica (Bonaire,
@@ -507,9 +510,8 @@ Sant’Eustachio e Saba)
 Sint Maarten
 Panama
 Paraguay
-Perù
-Polonia
 
+5 novembre
 1° agosto
 15 gennaio
 3 febbraio
@@ -534,6 +536,7 @@ Polonia
 31 ottobre
 15 marzo
 28 febbraio
+3 maggio
 28 marzo
 23 ottobre
 4 novembre
@@ -547,6 +550,7 @@ Polonia
 22 maggio
 22 maggio
 
+2004 A
 2002 A
 2002
 2011
@@ -571,6 +575,7 @@ Polonia
 2008
 2002
 2006 A
+2016 A
 2002
 2006 S
 2008 A
@@ -584,6 +589,8 @@ Polonia
 2002
 2002
 
+5 febbraio
+2005
 1° novembre 2002
 15 aprile
 2002
@@ -624,6 +631,8 @@ Polonia
 2002
 28 maggio
 2006
+3 agosto
+2016
 28 giugno
 2002
 3 giugno
@@ -649,22 +658,16 @@ Polonia
 22 maggio
 9 maggio
 14 maggio
-9 aprile
-22 dicembre
 
 2002
 2002
 2001
 2001
-2001
-2003 A
 
 22 agosto
 22 agosto
 9 agosto
 14 agosto
-9 luglio
-22 marzo
 
 8
 
@@ -674,8 +677,6 @@ Entrata in vigore
 2002
 2001
 2001
-2001
-2004
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna.
 Prot. facoltativo
@@ -687,6 +688,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Perù
+Polonia
 Portogallo
 Regno Unito
 Falkland, Isole
@@ -705,6 +708,7 @@ Slovenia
 Spagna
 Sri Lanka
 Sudafrica
+Sudan del Sud
 Svezia
 Svizzera
 Tagikistan*
@@ -720,6 +724,8 @@ Uruguay
 Vanuatu
 Venezuela
 
+9 aprile
+22 dicembre
 26 aprile
 17 dicembre
 17 dicembre
@@ -738,6 +744,7 @@ Venezuela
 6 luglio
 15 ottobre
 18 ottobre
+30 aprile
 24 aprile
 29 settembre
 22 luglio
@@ -757,6 +764,8 @@ Venezuela
 
 Entrata in vigore
 
+2001
+2003 A
 2002
 2004 A
 2004
@@ -775,6 +784,7 @@ Entrata in vigore
 2001
 2002 A
 2005 A
+2015 A
 2003
 2008
 2014
@@ -790,6 +800,8 @@ Entrata in vigore
 2007 A
 2002
 
+9 luglio
+22 marzo
 26 luglio
 17 marzo
 17 marzo
@@ -808,6 +820,7 @@ Entrata in vigore
 6 ottobre
 15 gennaio
 18 gennaio
+30 luglio
 24 luglio
 29 dicembre
 22 ottobre
@@ -823,6 +836,8 @@ Entrata in vigore
 17 agosto
 13 agosto
 
+2001
+2004
 2002
 2005
 2005
@@ -841,6 +856,7 @@ Entrata in vigore
 2001
 2003
 2006
+2015
 2003
 2008
 2014
@@ -857,10 +873,10 @@ Entrata in vigore
 2002
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultatoe sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica a Tokelau.
 b Al Regno in Europa.
 

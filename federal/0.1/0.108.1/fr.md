@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocole facultatif du 6 octobre 1999 se rapportant à la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2015-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20150218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20150218-fr-pdf-a.pdf"
+version: "2016-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20161230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20161230-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 29 septembre 2008
 Entré en vigueur pour la Suisse le 29 décembre 2008
 
-(Etat le 18
+(Etat le 30
 
-février 2015)
+décembre 2016)
 
 Les Etats Parties au présent Protocole,
 notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’individu, dans la dignité et la valeur de la personne humaine et dans
@@ -219,15 +219,14 @@ adopté par la majorité des Etats Parties présents et votants à la Conférenc
 2. Les amendements entreront en vigueur lorsqu’ils auront été approuvés par
 l’Assemblée générale des Nations Unies et acceptés par les deux tiers des Etats
 Parties au présent Protocole, conformément aux procédures prévues par leur constitution respective.
-
+3. Lorsque les amendements entreront en vigueur, ils auront force obligatoire pour
+les Etats Parties qui les auront acceptés, les autres Etats Parties restant liés par les
 5
 
 0.108.1
 
 Droits de l’homme et libertés fondamentales
 
-3. Lorsque les amendements entreront en vigueur, ils auront force obligatoire pour
-les Etats Parties qui les auront acceptés, les autres Etats Parties restant liés par les
 dispositions du présent Protocole et par tout autre amendement qu’ils auront accepté
 antérieurement.
 Art. 19
@@ -267,7 +266,7 @@ Prot. facultatif
 
 0.108.1
 
-Champ d’application le 18 février 20154
+Champ d’application le 30 décembre 20164
 Etats parties
 
 Ratification
@@ -469,7 +468,7 @@ Entrée en vigueur
 2000
 2005
 
-RO 2009 271 5373, 2011 2963, 2015 1119.
+RO 2009 271 5373, 2011 2963, 2015 1119, 2017 111.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -510,6 +509,7 @@ Mali
 Maurice
 Mexique
 Moldova
+Monaco
 Mongolie
 Monténégro
 Mozambique
@@ -518,17 +518,16 @@ Népal
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélandea
+Nouvelle-Zélande a
 Panama
 Paraguay
-Pays-Basb
+Pays-Bas b
 Aruba
 Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
 Pérou
-Philippines
 
 1er août
 3 février
@@ -554,6 +553,7 @@ Philippines
 31 octobre
 15 mars
 28 février
+3 mai
 28 mars
 23 octobre
 4 novembre
@@ -593,6 +593,7 @@ Philippines
 2008
 2002
 2006 A
+2016 A
 2002
 2006 S
 2008 A
@@ -632,6 +633,7 @@ Philippines
 31 janvier
 15 juin
 28 mai
+3 août
 28 juin
 3 juin
 4 février
@@ -671,6 +673,7 @@ Philippines
 2009
 2002
 2006
+2016
 2002
 2006
 2009
@@ -689,22 +692,18 @@ Philippines
 22 mai
 22 mai
 9 avril
-12 novembre
 
 2002
 2002
 2001
-2003
 
 22 août
 22 août
 9 juillet
-12 février
 
 2002
 2002
 2001
-2004
 
 8
 
@@ -720,8 +719,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Philippines
 Pologne
 Portugal
+République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
@@ -738,6 +739,7 @@ Serbie
 Seychelles
 Slovaquie
 Slovénie
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -753,8 +755,10 @@ Uruguay
 Vanuatu
 Venezuela
 
+12 novembre
 22 décembre
 26 avril
+11 octobre
 10 août
 26 février
 25 août
@@ -771,6 +775,7 @@ Venezuela
 1er mars
 17 novembre
 23 septembre
+30 avril
 15 octobre
 24 avril
 29 septembre
@@ -790,8 +795,10 @@ Venezuela
 
 Entrée en vigueur
 
+2003
 2003 A
 2002
+2016 A
 2001
 2001
 2003
@@ -808,6 +815,7 @@ Entrée en vigueur
 2011
 2000
 2004
+2015 A
 2002 A
 2003
 2008
@@ -823,8 +831,10 @@ Entrée en vigueur
 2007 A
 2002
 
+12 février
 22 mars
 26 juillet
+11 janvier
 10 novembre
 26 mai
 25 novembre
@@ -841,6 +851,7 @@ Entrée en vigueur
 1er juin
 17 février
 23 décembre
+30 juillet
 15 janvier
 24 juillet
 29 décembre
@@ -857,7 +868,9 @@ Entrée en vigueur
 13 août
 
 2004
+2004
 2002
+2017
 2001
 2001
 2003
@@ -874,6 +887,7 @@ Entrée en vigueur
 2011
 2001
 2004
+2015
 2003
 2003
 2008
@@ -891,7 +905,7 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org/
+peuvent être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org
 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Le protocole ne s’applique pas aux Tokélaou.
 b Pour le Royaume en Europe.
