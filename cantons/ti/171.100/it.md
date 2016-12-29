@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "171.100"
 title: "Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato"
 lang: "it"
-version: "2016-12-02"
-source: "https://www.lexfind.ch/tolv/105111/it"
+version: "2016-12-30"
+source: "https://www.lexfind.ch/tolv/105120/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20102"
 format: "pdf"
 ---
@@ -1115,8 +1115,9 @@ dibattito organizzato;
 dibattito ridotto;
 –
 procedura scritta.
-2La forma di deliberazione, stabilita dall’Ufficio presidenziale su proposta della Commissione
-interessata, è indicata nell’ordine del giorno.
+2La forma di deliberazione è decisa dall’Ufficio presidenziale, su proposta motivata della
+1
+Commissione interessata ed è indicata nell’ordine del giorno.
 Dibattito libero
 Art. 131 1Nel dibattito libero ogni intervento, riservato il caso delle interpellanze, è limitato a un
 massimo di:
@@ -1153,12 +1154,15 @@ stabiliti dalla presente legge, se non sulla base di un rapporto scritto della C
 designata.
 2Si può prescindere dall’esame commissionale su decisione dell’Ufficio presidenziale o quando sia
 decisa l’urgenza: in tal caso il Gran Consiglio può deliberare immediatamente sull’oggetto.
+
+1
+
+Cpv. modificato dalla L 7.11.2016; in vigore dal 30.12.2016 - BU 2016, 527.
+
 Emendamento
 Art. 136 1L’emendamento è la proposta, formulata da un deputato o dal Consiglio di Stato,
 intesa a modificare il progetto in discussione.
-
 2Gli emendamenti devono essere presentati per iscritto entro le ore 12:00 del primo giorno della
-
 seduta.
 3Non possono essere presentati emendamenti al testo di un’iniziativa elaborata; è invece
 consentito presentare emendamenti al testo di un controprogetto all’iniziativa.
@@ -1258,7 +1262,7 @@ Modo di votazione, maggioranza assoluta,
 computo dei voti, pubblicazione dei risultati
 Art. 146 1La votazione avviene in modo manifesto, a meno che la legge preveda lo scrutinio
 segreto.
-2…1
+2…2
 3La maggioranza assoluta equivale alla metà più 1 dei membri del Gran Consiglio.
 4La maggioranza assoluta dei votanti equivale al numero di voti che, raddoppiato, dà un totale
 superiore di almeno un’unità a quello dei voti computabili.
@@ -1266,13 +1270,14 @@ superiore di almeno un’unità a quello dei voti computabili.
 schede bianche e le schede nulle, riservate le norme per le elezioni.
 6Il sistema di voto elettronico conta e registra i voti emessi durante ogni votazione. I voti dei
 deputati e il risultato della votazione appaiono su tabelloni elettronici.
-7Il risultato della votazione è pubblicato sotto forma di elenco nominativo; in forma cartacea solo
-quello sul complesso.
-8In caso di difetto dei dispositivi elettronici, la votazione avviene per appello nominale.
-1
+2
 
 Cpv. abrogato dalla L 10.10.2016; in vigore dal 2.12.2016 - BU 2016, 485.
 
+7Il risultato della votazione è pubblicato sotto forma di elenco nominativo; in forma cartacea solo
+
+quello sul complesso.
+8In caso di difetto dei dispositivi elettronici, la votazione avviene per appello nominale.
 Votazione eventuale
 Art. 147 1Quando vi sono più proposte, si procede per votazione eventuale.
 2Si mettono in votazione globalmente tutte le proposte, eliminando, in ogni susseguente
@@ -1327,10 +1332,11 @@ mansioni.
 Rapporti di servizio dei funzionari
 Art. 153 1Il Segretario generale è nominato dal Gran Consiglio, su proposta dell’Ufficio
 presidenziale. Alla nomina si applica, per analogia, l’art. 88 della presente legge.
+
 2Gli altri funzionari sono nominati dall’Ufficio presidenziale.
 3Riservato il cpv. 4, le decisioni riguardanti il rapporto d’impiego dei funzionari del Gran Consiglio,
-nonché i procedimenti amministrativi e disciplinari nei loro confronti, sono di competenza
 
+nonché i procedimenti amministrativi e disciplinari nei loro confronti, sono di competenza
 dell’Ufficio presidenziale. Esso può avvalersi della collaborazione dei servizi dell’amministrazione
 cantonale.
 4Le decisioni riguardanti la disdetta del rapporto d’impiego del Segretario generale del Gran
@@ -1383,8 +1389,8 @@ Presidente e dal Segretario generale.
 2Dopo 5 anni dall’approvazione del verbale, la registrazione delle discussioni è offerta all’Archivio
 di Stato.
 3I verbali del Gran Consiglio sono pubblici.
-Accesso alla documentazione del Gran Consiglio
 
+Accesso alla documentazione del Gran Consiglio
 Art. 158 1Alla documentazione hanno accesso i deputati, i membri del Consiglio di Stato e i
 funzionari da quest’ultimo autorizzati. Sono riservate le disposizioni riguardanti l’accesso ai verbali
 e alla documentazione delle Commissioni parlamentari e dell’Ufficio presidenziale.
@@ -1442,11 +1448,11 @@ Art. 167 È abrogata la legge sul Gran Consiglio e sui rapporti con il Consiglio
 dicembre 2002.
 Entrata in vigore
 Art. 168 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
-2
+3
 pubblicata nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.
 
 ––––––––Pubblicata nel BU 2015, 101.
 
-2
+3
 
 Entrata in vigore: 17 aprile 2015 - BU 2015, 101.
