@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2015-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20150410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20150410-de-pdf-a.pdf"
+version: "2016-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20161230/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20161230-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19932
 Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994
 In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 10. April 2015)
+(Stand am 30. Dezember 2016)
 
 Die Vertragsstaaten dieses Protokolls,
 im Vertrauen darauf, dass die Abschaffung der Todesstrafe zur Förderung der Menschenwürde und zur fortschreitenden Entwicklung der Menschenrechte beiträgt,
@@ -148,7 +148,7 @@ Paktes bezeichneten Staaten beglaubigte Abschriften dieses Protokolls.
 
 Abschaffung der Todesstrafe. Zweites Fakultativprotokoll
 
-Geltungsbereich am 10. April 20154
+Geltungsbereich am 30. Dezember 20164
 Vertragsstaaten
 
 Ratifikation
@@ -172,6 +172,7 @@ Chile*
 Costa Rica
 Dänemark
 Deutschland**
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador*
@@ -183,7 +184,7 @@ Georgien
 Griechenland*
 Guinea-Bissau*
 Honduras
-Irland
+Irland**
 Island
 Italien**
 Kanada
@@ -220,6 +221,7 @@ Liechtenstein
 1994
 18. August
 1992
+21. September 2016 B
 5. November 2002 B
 23. Februar
 1993 B
@@ -282,6 +284,7 @@ Liechtenstein
 24. Mai
 1994
 18. November 1992
+21. Dezember 2016
 5. Februar
 2003
 23. Mai
@@ -325,8 +328,9 @@ Liechtenstein
 
 4
 
-AS 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363 und
-2015 1221. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363,
+2015 1221 und 2017 109. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -381,11 +385,11 @@ Slowenien
 Spanien**
 Südafrika
 Timor-Leste
+Togo**
 Tschechische Republik
 Türkei
 Turkmenistan
 Ukraine
-Ungarn
 
 27. März
 2002
@@ -487,6 +491,7 @@ Ungarn
 28. August
 2002 B
 18. September 2003 B
+14. September 2016 B
 15. Juni
 2004 B
 2. März
@@ -495,8 +500,6 @@ Ungarn
 2000 B
 25. Juli
 2007 B
-24. Februar
-1994 B
 
 11. Juli
 1991
@@ -532,6 +535,7 @@ Ungarn
 1991
 28. November 2002
 18. Dezember 2003
+14. Dezember 2016
 15. September 2004
 2. Juni
 2006
@@ -539,8 +543,6 @@ Ungarn
 2000
 25. Oktober
 2007
-24. Mai
-1994
 
 6
 
@@ -556,6 +558,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ungarn
 Uruguay
 Usbekistan
 Venezuela
@@ -565,6 +568,8 @@ Insel Man
 Jersey
 Zypern
 
+24. Februar
+1994 B
 21. Januar
 1993
 23. Dezember 2008 B
@@ -576,6 +581,8 @@ Zypern
 10. Dezember 1999
 10. September 1999 B
 
+24. Mai
+1994
 21. April
 1993
 23. März
@@ -597,9 +604,7 @@ Zypern
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
-a
-
-Für das Königreich in Europa.
+a Für das Königreich in Europa.
 
 7
 
