@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
 lang: "it"
-version: "2015-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20150410/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20150410-it-pdf-a.pdf"
+version: "2016-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20161230/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20161230-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,20 +21,21 @@ Approvato dall’Assemblea federale il 17 dicembre 19932
 Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
 Entrato in vigore per la Svizzera il 16 settembre 1994
 
-(Stato 10 aprile 2015)
+(Stato 30 dicembre 2016)
 
 Gli Stati parte al presente Protocollo,
-Persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
-umana e lo sviluppo progressivo dei diritti dell’uomo,
-Richiamando l’articolo 3 della Dichiarazione universale dei diritti dell’uomo adottata il 10 dicembre 1948 come pure l’articolo 6 del Patto internazionale relativo ai
-diritti civili e politici adottato il 16 dicembre 19663
-Rilevando che l’articolo 6 dei Patto internazionale relativo ai diritti civili e politici fa
+persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
+umana e lo sviluppo progressivo dei diritti dell’uomo;
+richiamando l’articolo 3 della Dichiarazione universale dei diritti dell’uomo adottata
+il 10 dicembre 1948 come pure l’articolo 6 del Patto internazionale relativo ai diritti
+civili e politici adottato il 16 dicembre 19663;
+rilevando che l’articolo 6 dei Patto internazionale relativo ai diritti civili e politici fa
 riferimento all’abolizione della pena di morte in termini che ne suggeriscono
-inecluivocabilmente l’auspicabilità,
-Persuasi che ogni misura adottata in vista dell’abolizione della pena di morte è da
-considerare un progresso riguardo alla tutela del diritto alla vita,
-Animati dal desiderio d’assumere, con il presente Protocollo, l’impegno internazionale per l’abolizione della pena di morte;
-Hanno convenuto quanto segue:
+inecluivocabilmente l’auspicabilità;
+persuasi che ogni misura adottata in vista dell’abolizione della pena di morte è da
+considerare un progresso riguardo alla tutela del diritto alla vita;
+animati dal desiderio d’assumere, con il presente Protocollo, l’impegno internazionale per l’abolizione della pena di morte,
+hanno convenuto quanto segue:
 
 Art. 1
 1. Nessuna persona soggetta alla giurisdizione di uno Stato parte al presente Protocollo può essere giustiziata.
@@ -175,7 +176,7 @@ RS 0.103.2
 
 Abolizione della pena di morte. Secondo Prot. facoltativo
 
-Campo d’applicazione il 10 aprile 201510
+Campo d’applicazione il 30 dicembre 201610
 Stati partecipanti
 
 Ratifica
@@ -204,6 +205,7 @@ Colombia
 Costa Rica
 Croazia
 Danimarca
+Dominicana, Repubblica
 Ecuador
 El Salvador*
 Estonia
@@ -217,9 +219,8 @@ Gibuti
 Grecia*
 Guinea-Bissau*
 Honduras
-Irlanda
+Irlanda**
 Islanda
-Italia**
 
 17 ottobre
 22 settembre
@@ -242,6 +243,7 @@ Italia**
 5 giugno
 12 ottobre
 24 febbraio
+21 settembre
 23 febbraio
 8 aprile
 30 gennaio
@@ -257,7 +259,6 @@ Italia**
 1° aprile
 18 giugno
 2 aprile
-14 febbraio
 
 10
 
@@ -284,6 +285,7 @@ Entrata in vigore
 1998
 1995 A
 1994
+2016 A
 1993 A
 2014 A
 2004 A
@@ -299,7 +301,6 @@ Entrata in vigore
 2008
 1993 A
 1991
-1995
 
 17 gennaio
 22 dicembre
@@ -322,6 +323,7 @@ Entrata in vigore
 5 settembre
 12 gennaio
 24 maggio
+21 dicembre
 23 maggio
 8 luglio
 30 aprile
@@ -337,7 +339,6 @@ Entrata in vigore
 1° luglio
 18 settembre
 11 luglio
-14 maggio
 
 2008
 2006
@@ -360,6 +361,7 @@ Entrata in vigore
 1998
 1996
 1994
+2016
 1993
 2014
 2004
@@ -375,10 +377,9 @@ Entrata in vigore
 2008
 1993
 1991
-1995
 
-RU 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363 e
-2015 1221.
+RU 1994 2202, 2006 1649, 2007 4667, 2008 4195, 2009 1289,
+2012 3597, 2014 1363, 2015 1221 e 2017 109.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -395,6 +396,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Italia**
 Kirghizistan
 Lettonia
 Liberia
@@ -414,7 +416,7 @@ Nepal
 Nicaragua
 Norvegia**
 Nuova Zelanda
-Paesi Bassi**
+Paesi Bassi** a
 Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
@@ -438,8 +440,8 @@ Spagna**
 Sudafrica
 Svezia**
 Svizzera**
-Timor-Leste
 
+14 febbraio
 6 dicembre
 19 aprile
 16 settembre
@@ -462,6 +464,7 @@ Timor-Leste
 26 marzo
 26 marzo
 
+1995
 2010 A
 2013 A
 2005 A
@@ -484,6 +487,7 @@ Timor-Leste
 1991
 1991
 
+14 maggio
 6 marzo
 19 luglio
 16 dicembre
@@ -506,6 +510,7 @@ Timor-Leste
 11 luglio
 11 luglio
 
+1995
 2011
 2013
 2005
@@ -549,7 +554,6 @@ Timor-Leste
 28 agosto
 11 maggio
 16 giugno
-18 settembre
 
 1991
 1991
@@ -572,7 +576,6 @@ Timor-Leste
 2002 A
 1990
 1994 A
-2003 A
 
 11 luglio
 11 luglio
@@ -595,7 +598,6 @@ Timor-Leste
 28 novembre
 11 luglio
 16 settembre
-18 dicembre
 
 1991
 1991
@@ -618,7 +620,6 @@ Timor-Leste
 2002
 1991
 1994
-2003
 
 6
 
@@ -635,6 +636,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Timor-Leste
+Togo**
 Turchia
 Turkmenistan
 Ucraina
@@ -643,6 +646,8 @@ Uruguay
 Uzbekistan
 Venezuela
 
+18 settembre
+14 settembre
 2 marzo
 11 gennaio
 25 luglio
@@ -658,6 +663,8 @@ a
 
 Entrata in vigore
 
+2003 A
+2016 A
 2006
 2000 A
 2007 A
@@ -666,6 +673,8 @@ Entrata in vigore
 2008 A
 1993
 
+18 dicembre
+14 dicembre
 2 giugno
 11 aprile
 25 ottobre
@@ -674,6 +683,8 @@ Entrata in vigore
 23 marzo
 22 maggio
 
+2003
+2016
 2006
 2000
 2007
@@ -684,10 +695,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e
-inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
+consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 Al Regno in Europa.
 
 7

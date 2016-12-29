@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
 lang: "fr"
-version: "2015-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20150410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20150410-fr-pdf-a.pdf"
+version: "2016-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20161230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20161230-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Texte original
 
 Deuxième Protocole facultatif
 se rapportant au Pacte international relatif
-aux droits civils et politiques,
-visant à abolir la peine de mort
+aux droits civils et politiques, visant à abolir
+la peine de mort
 Conclu à New York le 15 décembre 1989
 Approuvé par l’Assemblée fédérale le 17 décembre 19931
 Instrument d’adhésion déposé par la Suisse le 16 juin 1994
 Entré en vigueur pour la Suisse le 16 septembre 1994
 
-(Etat le 10 avril 2015)
+(Etat le 30 décembre 2016)
 
 Les Etats parties au présent Protocole,
 convaincus que l’abolition de la peine de mort contribue à promouvoir la dignité
@@ -44,6 +44,9 @@ Art. 1
 ne sera exécutée.
 2. Chaque Etat partie prendra toutes les mesures voulues pour abolir la peine de
 mort dans le ressort de sa juridiction.
+Art. 2
+1. Il ne sera admis aucune réserve au présent Protocole, en dehors de la réserve
+formulée lors de la ratification ou de l’adhésion et prévoyant l’application de la
 
 RO 1994 2202; FF 1993 I 943
 1
@@ -57,9 +60,6 @@ RS 0.103.2
 
 Droits de l’homme et libertés fondamentales
 
-Art. 2
-1. Il ne sera admis aucune réserve au présent Protocole, en dehors de la réserve
-formulée lors de la ratification ou de l’adhésion et prévoyant l’application de la
 peine de mort en temps de guerre à la suite d’une condamnation pour un crime de
 caractère militaire, d’une gravité extrême, commis en temps de guerre.
 2. L’Etat partie formulant une telle réserve communiquera au Secrétaire général de
@@ -89,18 +89,17 @@ Art. 6
 2. Sans préjudice de la possibilité de formuler la réserve prévue à l’art. 2 du présent
 Protocole, le droit garanti au par. 1 de l’art. 1 du présent Protocole ne peut faire
 l’objet d’aucune des dérogations visées à l’art. 4 du Pacte.
-
-2
-
-Abolition de la peine de mort. Deuxième prot. facultatif
-
-0.103.22
-
 Art. 7
 1. Le présent Protocole est ouvert à la signature de tout Etat qui a signé le Pacte.
 2. Le présent Protocole est soumis à la ratification de tout Etat qui a ratifié le Pacte
 ou qui y a adhéré. Les instruments de ratification seront déposés auprès du Secrétaire
 général de l’Organisation des Nations Unies.
+2
+
+Abolition de la peine de mort. 2e Prot. facultatif
+
+0.103.22
+
 3. Le présent Protocole sera ouvert à l’adhésion de tout Etat qui a ratifié le Pacte ou
 qui y a adhéré.
 4. L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
@@ -139,12 +138,6 @@ d)
 de la date à laquelle le présent Protocole entrera en vigueur conformément à
 l’art. 8 de celui-ci.
 
-3
-
-0.103.22
-
-Droits de l’homme et libertés fondamentales
-
 Art. 11
 1. Le présent Protocole, dont les textes anglais, arabe, chinois, espagnol, français et
 russe font également foi, sera déposé aux archives de l’Organisation des Nations
@@ -152,13 +145,13 @@ Unies.
 2. Le Secrétaire général de l’Organisation des Nations Unies transmettra une copie
 certifiée conforme du présent Protocole à tous les Etats visés à l’art. 48 du Pacte.
 
-4
+3
 
 0.103.22
 
-Abolition de la peine de mort. Deuxième prot. facultatif
+Droits de l’homme et libertés fondamentales
 
-Champ d’application le 10 avril 20153
+Champ d’application le 30 décembre 20163
 Etats parties
 
 Ratification
@@ -201,7 +194,7 @@ Grèce*
 Guinée-Bissau*
 Honduras
 Hongrie
-Irlande
+Irlande**
 Islande
 
 28 août
@@ -243,6 +236,8 @@ Islande
 2 avril
 
 3
+
+4
 
 Entrée en vigueur
 
@@ -361,15 +356,13 @@ Entrée en vigueur
 1991
 
 La présente publication complète celles qui figurent au RO 1994 2202, 2006 1649,
-2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363, 2015 1221.
+2007 4667, 2008 4195, 2009 1289, 2012 3597, 2014 1363, 2015 1221, 2017 109.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-5
-
 0.103.22
 
-Droits de l’homme et libertés fondamentales
+Abolition de la peine de mort. 2e Prot. facultatif
 
 Etats parties
 
@@ -377,6 +370,8 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
+
+Entrée en vigueur
 
 Italie**
 Kirghizistan
@@ -410,6 +405,7 @@ Sint Maarten
 Philippines
 Pologne**
 Portugal**
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -421,7 +417,6 @@ Saint-Marin
 Serbie
 Seychelles
 Slovaquie
-Slovénie
 
 14 février
 6 décembre
@@ -536,6 +531,7 @@ Slovénie
 20 novembre
 25 avril
 17 octobre
+21 septembre
 15 juin
 27 février
 10 décembre
@@ -547,13 +543,13 @@ Slovénie
 6 septembre
 15 décembre
 22 juin
-10 mars
 
 1991
 1991
 2007
 2014
 1990
+2016 A
 2004 A
 1991
 1999
@@ -565,13 +561,13 @@ Slovénie
 2001 A
 1994 A
 1999
-1994
 
 11 juillet
 11 juillet
 20 février
 25 juillet
 11 juillet
+21 décembre
 15 septembre
 11 juillet
 10 mars
@@ -583,13 +579,13 @@ Slovénie
 6 décembre
 15 mars
 22 septembre
-10 juin
 
 1991
 1991
 2008
 2014
 1991
+2016
 2004
 1991
 2000
@@ -601,15 +597,11 @@ Slovénie
 2001
 1995
 1999
-1994
-
-6
-
-Entrée en vigueur
+5
 
 0.103.22
 
-Abolition de la peine de mort. Deuxième prot. facultatif
+Droits de l’homme et libertés fondamentales
 
 Etats parties
 
@@ -618,18 +610,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie
 Suède**
 Suisse**
 Timor-Leste
+Togo**
 Turkménistan
 Turquie
 Ukraine
 Uruguay
 Venezuela
 
+10 mars
 11 mai
 16 juin
 18 septembre
+14 septembre
 11 janvier
 2 mars
 25 juillet
@@ -638,27 +634,33 @@ Venezuela
 
 Entrée en vigueur
 
+1994
 1990
 1994 A
 2003 A
+2016 A
 2000 A
 2006
 2007 A
 1993
 1993
 
+10 juin
 11 juillet
 16 septembre
 18 décembre
+14 décembre
 11 avril
 2 juin
 25 octobre
 21 avril
 22 mai
 
+1994
 1991
 1994
 2003
+2016
 2000
 2006
 2007
@@ -669,14 +671,7 @@ Entrée en vigueur
 ** Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
 en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Pour le Royaume en Europe.
 
-7
-
-0.103.22
-
-8
-
-Droits de l’homme et libertés fondamentales
+6
