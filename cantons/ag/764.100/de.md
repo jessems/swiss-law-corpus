@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.100"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/1522/show_as_json"
+version: "2016-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.100/versions/2292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsgesetz
 
 (WnG)
 
-Vom 11.03.2008 (Stand 01.01.2013)
+Vom 11.03.2008 (Stand 31.12.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -35,7 +35,9 @@ beschliesst:
 
 ###### § 2 Kantonale Zuständigkeiten
 
-<sup>1</sup> Der Regierungsrat ist zuständig für die Erteilung der Konzessionen für Wasserkraftwerke mit 10 oder mehr Megawatt Bruttoleistung. Das zuständige Departement erteilt die übrigen Nutzungsrechte (Konzessionen und Bewilligungen).
+<sup>1</sup> Der Regierungsrat ist zuständig für die Erteilung der Konzessionen für Wasserkraftwerke mit 10 oder mehr Megawatt Bruttoleistung. \*
+
+<sup>1<sup>bis</sup></sup> Das zuständige Departement erteilt die übrigen Nutzungsrechte (Konzessionen und Bewilligungen). Der Regierungsrat kann in diesen Fällen durch Verordnung auf seine Entscheidkompetenz als Beschwerdeinstanz verzichten. \*
 
 <sup>2</sup> Der Regierungsrat kann für Gewässernutzungen im öffentlichen Interesse die Enteignung der dafür notwendigen Rechte anordnen. Er kann Konzessionen im Verfahren der formellen Enteignung widerrufen.
 
@@ -388,12 +390,16 @@ i.V. Ommerli
 | 24.05.2011 | 01.01.2012 | § 13 Abs. 1 | geändert | 2011/6-07 |
 | 24.05.2011 | 01.01.2012 | § 13 Abs. 2 | eingefügt | 2011/6-07 |
 | 06.12.2011 | 01.01.2013 | § 2 Abs. 3 | geändert | 2012/5-02 |
+| 21.06.2016 | 31.12.2016 | § 2 Abs. 1 | geändert | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2016/7-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.03.2008 | 01.09.2008 | Erstfassung | 2008 S. 208 |
+| § 2 Abs. 1 | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
+| § 2 Abs. 1<sup>bis</sup> | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
 | § 2 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 13 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 13 Abs. 2 | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-07 |
