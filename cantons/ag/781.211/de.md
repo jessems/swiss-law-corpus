@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AG"
 number: "781.211"
-title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer"
+title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/5132/de"
+version: "2016-12-31"
+source: "https://www.lexfind.ch/tolv/5134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1387"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ format: "pdf"
 
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über den
-Schutz von Umwelt und Gewässer (V EG UWR)
-Vom 14. Mai 2008 (Stand 1. August 2013)
+Schutz von Umwelt und Gewässern (V EG UWR)
+Vom 14. Mai 2008 (Stand 31. Dezember 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 40 des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz
-von Umwelt und Gewässer (EG Umweltrecht, EG UWR) vom 4. September 2007 1),
+von Umwelt und Gewässern (EG Umweltrecht, EG UWR) vom 4. September
+2007 1),
 beschliesst:
 
 1. Zweck
@@ -26,7 +27,8 @@ beschliesst:
 Zweck
 1
 Diese Verordnung enthält die Ausführungsbestimmungen zum Einführungsgesetz
-zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer (EG Umweltrecht, EG UWR), nachfolgend Gesetz genannt.
+zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern
+(EG Umweltrecht, EG UWR), nachfolgend Gesetz genannt.
 
 2. Abfälle und Deponien
 § 2
@@ -38,7 +40,6 @@ Die Fixkosten können durch Erhebung einer Grundgebühr finanziert werden.
 3
 Für jene Fraktionen des Siedlungsabfalls, für die eine verursachergerechte Gebühr
 unverhältnismässig oder aufwändig wäre, kann eine Pauschalgebühr erhoben werden. Dabei soll in der Regel das Verursacherprinzip berücksichtigt werden.
-
 1)
 
 SAR 781.200
@@ -51,19 +52,22 @@ AGS 2008 S. 256
 781.211
 4
 
-Die Abgaben nach den Absätzen 1 bis 3 sind so zu wählen, dass die Ziele einer um weltgerechten Siedlungsabfallentsorgung nicht gefährdet werden.
+Die Abgaben nach den Absätzen 1 bis 3 sind so zu wählen, dass die Ziele einer
+umweltgerechten Siedlungsabfallentsorgung nicht gefährdet werden.
 5
 Die kantonale Fachstelle, fortan Fachstelle, stellt ein Musterreglement zur Verfügung.
 § 3
 Sonderabfälle aus Haushaltungen
-1
 Für die Spezialsammlung nach dem Gesetz beauftragen die Gemeinden nur Unternehmen, die sich über entsprechende Spezialkenntnisse ausweisen. Die Fachstelle
 führt eine Liste der geeigneten Unternehmen.
 2
 Die Gemeinden können anstelle der Spezialsammlung auch geeignete Annahmestellen mit der Entgegennahme der Sonderabfälle aus Haushaltungen beauftragen.
-Diese müssen über dieselbe Sachkenntnis verfügen, wie es das Bundesrecht von Personen verlangt, die besonders gefährliche Stoffe und Zubereitungen abgeben.
+Diese müssen über dieselbe Sachkenntnis verfügen, wie es das Bundesrecht von
+Personen verlangt, die besonders gefährliche Stoffe und Zubereitungen abgeben.
 3
 Die Entsorgung der entgegengenommenen Abfälle muss immer durch ein Spezialunternehmen vorgenommen werden, welches über die nötigen Bewilligungen verfügt.
+1
+
 § 4
 Betriebsbewilligung für eine Deponie
 1
@@ -82,7 +86,8 @@ Risikoanalyse zur Ermittlung der nötigen Rückstellungen für die Störfallnach
 e)
 Aufstellung der Kosten für die Aufwendungen nach lit. a–d.
 2
-Die Fachstelle kann, insbesondere für Reaktor- und Reststoffdeponien, weitere Unterlagen verlangen.
+Die Fachstelle kann, insbesondere für Reaktor- und Reststoffdeponien, weitere
+Unterlagen verlangen.
 3
 Die Fachstelle kann im Rahmen des Bundesrechts für Inertstoffdeponien die Anforderungen an die Unterlagen reduzieren.
 § 5
@@ -91,31 +96,38 @@ Sicherstellung der Nachsorge
 Die finanzielle Sicherstellung der Nachsorge für den in der Betriebsbewilligung
 festgelegten Zeitraum hat durch die Inhaberinnen und Inhaber der Deponiebetriebsbewilligung zu erfolgen.
 2
-Grundlage für die in der Betriebsbewilligung festzulegende Höhe der Nachsorgekosten bilden die beigebrachten Unterlagen nach § 4. Die Sicherstellung muss in geeigneter Form erfolgen.
+Grundlage für die in der Betriebsbewilligung festzulegende Höhe der Nachsorgekosten bilden die beigebrachten Unterlagen nach § 4. Die Sicherstellung muss in
+geeigneter Form erfolgen.
 
 2
 
 781.211
 3
 
-Der Finanzierungsnachweis nach Absatz 1 ist der Fachstelle vor Betriebsbeginn zur
-Genehmigung einzureichen.
+Der Finanzierungsnachweis nach Absatz 1 ist der Fachstelle vor Betriebsbeginn
+zur Genehmigung einzureichen.
 
 3. Belastete Standorte
 § 6
 Berechnung der Ausfallkosten nach § 8 EG UWR
+Die Ausfallkosten sind jener Teil der gesamten Kosten für die Untersuchung,
+Überwachung und Sanierung von belasteten Standorten, welche nicht durch die
+Verursachenden oder durch Bundesbeiträge beziehungsweise Kantonsbeiträge abgedeckt sind.
 1
-Die Ausfallkosten sind jener Teil der gesamten Kosten für die Untersuchung, Überwachung und Sanierung von belasteten Standorten, welche nicht durch die Verursachenden oder durch Bundesbeiträge beziehungsweise Kantonsbeiträge abgedeckt
-sind.
+
 § 7
 Gesuche für Abgeltungen nach § 9 EG UWR
 1
-Das Gesuch um Abgeltung nach dem Gesetz ist zusammen mit den von der gesuchstellenden Person beizubringenden Unterlagen zum kantonalen Gesuch um Bundesbeiträge bei der Fachstelle einzureichen.
+Das Gesuch um Abgeltung nach dem Gesetz ist zusammen mit den von der gesuchstellenden Person beizubringenden Unterlagen zum kantonalen Gesuch um
+Bundesbeiträge bei der Fachstelle einzureichen.
 2
-Die Fachstelle sichert eine Abgeltung zu, wenn die Voraussetzungen nach dem Gesetz erfüllt sind und legt den voraussichtlichen Abgeltungsbetrag fest, wenn die entsprechende Zusicherung des Bundes vorliegt.
+Die Fachstelle sichert eine Abgeltung zu, wenn die Voraussetzungen nach dem
+Gesetz erfüllt sind und legt den voraussichtlichen Abgeltungsbetrag fest, wenn die
+entsprechende Zusicherung des Bundes vorliegt.
 3
 Bei der Sanierung von Kugelfängen von Schiessanlagen wird der Kantonsbeitrag
-nur entrichtet, wenn auch der Boden in der Umgebung des sanierten Kugelfangs uneingeschränkt genutzt werden kann.
+nur entrichtet, wenn auch der Boden in der Umgebung des sanierten Kugelfangs
+uneingeschränkt genutzt werden kann.
 4
 Die Fachstelle verfügt die Auszahlung der Abgeltung aufgrund einer Abrechnung
 der tatsächlich entstandenen Sanierungskosten.
@@ -145,7 +157,6 @@ Gefährdungen der Umwelt durch radioaktive Stoffe erkannt werden können.
 781.211
 § 10
 Beteiligte Einsatzkräfte
-1
 Den Schadendienst besorgen
 a)
 die Orts-, Stützpunkt- und die Betriebsfeuerwehren,
@@ -157,12 +168,15 @@ d)
 die Fachstelle und
 e)
 die Organe der Polizei.
+1
+
 § 11
 Leitung und Aufsicht über den Schadendienst
-1
 Die Leitung und die Aufsicht über den Schadendienst liegen bei der Fachstelle.
 2
 Das zuständige Departement bestellt eine beratende Kommission, in der die Fachstelle, die betroffenen Verwaltungsstellen und die Schadendienste vertreten sind.
+1
+
 § 12
 Fachberatende
 1
@@ -185,7 +199,8 @@ Ausrüstung
 Die Orts-, Stützpunkt- und Betriebsfeuerwehren verfügen über die für den angestammten Bereich nötige Ausrüstung. Die Beschaffung erfolgt durch die Gemeinden
 beziehungsweise die Betriebe.
 2
-Feuerwehren mit vertraglich geregelten Sonderaufgaben gemäss § 13 verfügen zusätzlich über die für ihre Sonderaufgabe notwendige Ausrüstung.
+Feuerwehren mit vertraglich geregelten Sonderaufgaben gemäss § 13 verfügen
+zusätzlich über die für ihre Sonderaufgabe notwendige Ausrüstung.
 3
 Beschaffung, Ersatz und Ergänzung der Ausrüstung gemäss Absatz 2 erfolgen
 durch die Fachstelle im Einvernehmen mit den Betreiberinnen und Betreibern sowie
@@ -196,7 +211,6 @@ mit der für den Brandschutz zuständigen kantonalen Stelle.
 781.211
 § 15
 Ausbildung
-1
 Die Fachstelle und die für den Brandschutz zuständige kantonale Stelle organisieren gemeinsam die Schadendienstausbildung.
 2
 Alle Schadendienste nach § 10 lit. a und b haben mindestens einmal jährlich eine
@@ -206,22 +220,28 @@ Die Fachstelle organisiert im Einvernehmen mit der für den Brandschutz zuständ
 4
 Die Schadendienst-Übungsprogramme der Feuerwehren mit Sonderaufgaben sind
 der Fachstelle anfangs Jahr bekannt zu geben.
+1
+
 § 16
 Kantonsbeiträge an die Feuerwehren mit Sonderaufgaben
-1
 Die kantonalen Beiträge an die Feuerwehren mit Sonderaufgaben nach § 13 werden im Grundsatz wie folgt festgelegt:
 a)
-100 % an die Anschaffung der für die Sonderaufgabe nötigen besonderen Geräte und Fahrzeuge,
+100 % an die Anschaffung der für die Sonderaufgabe nötigen besonderen
+Geräte und Fahrzeuge,
 b)
 75 % an Betrieb und Unterhalt der für die Sonderaufgabe nötigen besonderen
 Geräte und
 c)
 50 % an Betrieb und Unterhalt der für die Sonderaufgabe nötigen Fahrzeuge.
 2
-Für die Garagierung der für die Sonderaufgabe nötigen Fahrzeuge und für die Ausbildung werden in den Verträgen pauschale Jahresbeiträge vereinbart.
+Für die Garagierung der für die Sonderaufgabe nötigen Fahrzeuge und für die
+Ausbildung werden in den Verträgen pauschale Jahresbeiträge vereinbart.
 3
 Die in Absatz 1 festgelegten Kantonsbeiträge können reduziert werden, namentlich
-wenn die besonderen Geräte und Fahrzeuge nicht ausschliesslich der vertraglich vereinbarten Sonderaufgabe dienen.
+wenn die besonderen Geräte und Fahrzeuge nicht ausschliesslich der vertraglich
+vereinbarten Sonderaufgabe dienen.
+1
+
 § 17
 Pikettdienst
 1
@@ -240,24 +260,27 @@ Schadenfälle sind durch die Verursachenden unverzüglich der kantonalen Feuerwe
 781.211
 § 19
 Dringliche Massnahmen
+Bei Dringlichkeit oder wenn von vornherein feststeht, dass den Verursachenden
+die rechtlichen Befugnisse oder technischen Mittel fehlen, werden die erforderlichen
+Massnahmen zur Abwehr von Gewässer-, Boden- oder Luftverunreinigungen im
+Ereignisfall ohne Fristansetzung von den zuständigen Behörden ergriffen.
 1
-Bei Dringlichkeit oder wenn von vornherein feststeht, dass den Verursachenden die
-rechtlichen Befugnisse oder technischen Mittel fehlen, werden die erforderlichen
-Massnahmen zur Abwehr von Gewässer-, Boden- oder Luftverunreinigungen im Ereignisfall ohne Fristansetzung von den zuständigen Behörden ergriffen.
+
 § 20
 Ölverschmutzte Strassen
 1
-Ölspuren auf Verkehrsflächen, die keine Gewässergefährdung bewirken, jedoch die
-Verkehrssicherheit beeinträchtigen, sind durch den zuständigen Strassenunterhaltsdienst unverzüglich zu beseitigen.
+Ölspuren auf Verkehrsflächen, die keine Gewässergefährdung bewirken, jedoch
+die Verkehrssicherheit beeinträchtigen, sind durch den zuständigen Strassenunterhaltsdienst unverzüglich zu beseitigen.
 2
-Ist dieser nicht in der Lage unverzüglich zu intervenieren, kann er über die Feuer wehralarmstelle die zuständige Feuerwehr oder die Ölwehr aufbieten.
+Ist dieser nicht in der Lage unverzüglich zu intervenieren, kann er über die Feuerwehralarmstelle die zuständige Feuerwehr oder die Ölwehr aufbieten.
 3
-Die Einsatzkosten gehen zu Lasten der Verursachenden. Sind diese unbekannt, gehen die Kosten zu Lasten der für die Strassenreinigung zuständigen Stelle.
+Die Einsatzkosten gehen zu Lasten der Verursachenden. Sind diese unbekannt,
+gehen die Kosten zu Lasten der für die Strassenreinigung zuständigen Stelle.
 § 21
 Eingriff in fremdes Eigentum
 1
-Die Schadendienste und von zuständigen Behörden Beauftragte sind berechtigt, zur
-Durchführung der erforderlichen Massnahmen bei der Bewältigung eines Schadenfalls, soweit nötig, in fremdes Eigentum einzugreifen.
+Die Schadendienste und von zuständigen Behörden Beauftragte sind berechtigt,
+zur Durchführung der erforderlichen Massnahmen bei der Bewältigung eines Schadenfalls, soweit nötig, in fremdes Eigentum einzugreifen.
 § 22
 Abgeltung der Einsätze
 1
@@ -285,8 +308,7 @@ e)
 einen angemessenen Anteil an Unterhalt und Abschreibung des Materials und
 der weiteren für den Schadendienst notwendigen Einrichtungen,
 f)
-die Entschädigungsansprüche bei notwendigen Eingriffen in fremdes
-Eigentum,
+die Entschädigungsansprüche bei notwendigen Eingriffen in fremdes Eigentum,
 g)
 die Kapitalkosten.
 5
@@ -297,19 +319,21 @@ Die zu verrechnenden Kosten bestimmen sich nach dem Anhang 2.
 781.211
 § 23
 Einsatzpläne für Anlagen mit besonderen Risiken
-1
 Anlagen mit besonderen Risiken nach dem Gesetz sind
 a)
-Betriebe, welche der Verordnung über den Schutz vor Störfällen (Störfallver ordnung, StFV) vom 27. Februar 1991 1) unterstehen,
+Betriebe, welche der Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991 1) unterstehen,
 b)
 Betriebe, welche Tätigkeiten der Klasse 2 gemäss Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 25. August 1999 2) ausüben,
 c)
 Betriebe, welche eine Bewilligung des Bundes nach Art. 28 Bst. a des Strahlenschutzgesetzes (StSG) vom 22. März 1991 3) brauchen.
+1
+
 § 24
 Löschwasserrückhalt
 1
-Betriebe, bei welchen in einem Brandfall Löschwasser anfallen kann, das eine besondere Gefahr für die Gewässer darstellt, müssen für die nötigen Massnahmen zum
-Rückhalt des anfallenden Löschwassers sorgen.
+Betriebe, bei welchen in einem Brandfall Löschwasser anfallen kann, das eine
+besondere Gefahr für die Gewässer darstellt, müssen für die nötigen Massnahmen
+zum Rückhalt des anfallenden Löschwassers sorgen.
 2
 Die zuständigen kantonalen Stellen legen Kriterien für die Beurteilung des nötigen
 Löschwasserrückhalts in einer Richtlinie fest.
@@ -323,7 +347,6 @@ Die Bekanntgabe von Kontrollergebnissen an Dritte erfolgt durch die Standortgeme
 5. Schutz der Gewässer
 § 26
 Ausscheidung von Schutzzonen
-1
 Die Eigentümerinnen und Eigentümer beziehungsweise die Nutzungsberechtigten
 von Grund- und Quellwasserfassungen, die im öffentlichen Interesse stehen, sind
 verpflichtet, die für die Schutzzonenausscheidung erforderlichen Untersuchungen
@@ -333,7 +356,8 @@ Der Gemeinderat bringt die Ergebnisse der Untersuchungen und die vorgesehene
 Schutzzonenausscheidung den betroffenen Grundeigentümerinnen und -eigentümern
 zur Kenntnis.
 3
-Schutzzonen und dazugehörige Reglemente sind in der Regel alle 15 Jahre zu überprüfen und den aktuellen Gegebenheiten anzupassen.
+Schutzzonen sind in der Regel alle 15 Jahre zu überprüfen und den aktuellen Gegebenheiten anzupassen. *
+1
 
 1)
 2)
@@ -349,9 +373,12 @@ SR 814.50
 4
 
 Bei neuen und bei der Erweiterung bestehender Fassungen ist die Ausscheidung
-von Schutzzonen mit den Verfahren für die Erteilung eines Nutzungsrechts so zu koordinieren, dass der Regierungsrat gleichzeitig über allfällige Beschwerden gegen
-die Verfügungen über die Zuweisung in die Schutzzone und gegen die Erteilung der
-Nutzungsrechte entscheiden kann.
+von Schutzzonen mit den Verfahren für die Erteilung eines Nutzungsrechts so zu
+koordinieren, dass das zuständige Departement gleichzeitig über allfällige Beschwerden gegen die Verfügungen über die Zuweisung in die Schutzzone und über
+die Erteilung der Nutzungsrechte entscheiden kann. *
+5
+Die Entscheide können von den in schutzwürdigen eigenen Interessen Betroffenen
+und von den Gemeinden innert 30 Tagen seit der amtlichen Publikation mit Beschwerde beim Verwaltungsgericht angefochten werden. *
 § 27
 Schutzzonen und Zonenplan
 1
@@ -360,7 +387,6 @@ Rechtskräftig ausgeschiedene Schutzzonen sind beim Erlass oder bei einer Revisi
 Bis zu dieser Aufnahme werden die Schutzzonen in der kommunalen Nutzungsplanung kenntlich gemacht.
 § 28
 Meldepflicht für Anlagen mit wassergefährdenden Flüssigkeiten
-1
 Lageranlagen mit wassergefährdenden Flüssigkeiten nach der Bundesgesetzgebung
 sind in der Regel mittels Rapport der ausführenden Firma an die Fachstelle zu melden.
 2
@@ -368,6 +394,8 @@ Für Anlagen mit einem Nutzvolumen von weniger als 450 Litern besteht keine
 Meldepflicht.
 3
 Die Fachstelle führt ein Verzeichnis der gemeldeten sowie der bewilligten Lageranlagen mit wassergefährdenden Flüssigkeiten.
+1
+
 § 29
 Besondere Vorschriften im Spezialgebiet Hallwilersee-Sanierung *
 1
@@ -378,8 +406,8 @@ a) * …
 b) * …
 2
 Bei Betrieben mit düngbaren Flächen innerhalb und ausserhalb des Spezialgebiets
-wird eine Flächengewichtung bezüglich der Phosphatbedarfsdeckung vorgenommen.
-Bei wesentlichen Änderungen der düngbaren Fläche eines Betriebs muss die Phosphatbedarfsdeckung neu festgesetzt werden. *
+wird eine Flächengewichtung bezüglich der Phosphatbedarfsdeckung vorgenommen. Bei wesentlichen Änderungen der düngbaren Fläche eines Betriebs muss die
+Phosphatbedarfsdeckung neu festgesetzt werden. *
 3
 Die kantonale Fachstelle kann geringfügige oder durch die Vorschriften unverhältnismässig eingeschränkte Nutzungen von den Vorschriften gemäss den Absätzen 1
 und 2 befreien. *
@@ -388,16 +416,16 @@ b) * …
 4
 Die zuständigen Fachstellen des Kantons überwachen die Wirksamkeit der Massnahmen und stellen dem Regierungsrat gegebenenfalls Antrag auf Anpassung der
 besonderen Vorschriften im Spezialgebiet Hallwilersee-Sanierung. *
-5
-Das Spezialgebiet Hallwilersee-Sanierung wird im kantonalen Richtplan festgesetzt. *
-
 8
 
 781.211
+5
+
+Das Spezialgebiet Hallwilersee-Sanierung wird im kantonalen Richtplan festgesetzt. *
+
 6. Rohstoffe und Boden
 § 30
 Bewilligung von Bohrungen zur Erkundung des Untergrunds
-1
 Dem Gesuch für Sondierbohrungen und Pumpversuche sind die für die Beurteilung
 notwendigen Angaben, Pläne, Begründungen und Unterlagen beizulegen. Die Fachstelle stellt entsprechende Gesuchsformulare zur Verfügung.
 2
@@ -413,6 +441,7 @@ bei Gesuchen auf fremdem Grund und Boden die schriftliche Zustimmung der
 Grundeigentümerin beziehungsweise des Grundeigentümers.
 3
 Wo es die Beurteilung eines Gesuchs erfordert, kann die Fachstelle weitere Unterlagen verlangen, wie namentlich geologische oder hydrogeologische Voruntersuchungen oder ein Vorprojekt der geplanten Anlage.
+1
 
 7. Siedlungsentwässerung
 § 31
@@ -452,46 +481,49 @@ der tatsächlich entstandenen Erstellungskosten.
 § 33
 Inhalt des Abwasserkatasters
 1
-Der Abwasserkataster nach dem Gesetz enthält mindestens die nachfolgenden Angaben:
+Der Abwasserkataster nach dem Gesetz enthält mindestens die nachfolgenden
+Angaben:
 a)
 alle öffentlichen und privaten Abwasseranlagen,
 b)
 die Standorte der kanalisationstechnisch nicht erschlossenen Liegenschaften,
 deren Nutzung und die Art der Abwasserentsorgung,
 c)
-Art und Menge der Abwässer, namentlich Aussagen über die gewerbliche oder
-industrielle Nutzung.
+Art und Menge der Abwässer, namentlich Aussagen über die gewerbliche
+oder industrielle Nutzung.
 2
 Die Liegenschaftseigentümerinnen und -eigentümer stellen der Gemeinde die Unterlagen für den Kataster unentgeltlich zur Verfügung.
 § 34
 Private Abwasseranlagen
-1
 Bei privaten, gemeinsam genutzten Abwasseranlagen sind Bau, Betrieb, Unterhalt
 und Erneuerung unter den Beteiligten vertraglich zu regeln.
 2
 Bei Erneuerung und umfassender Renovierung von öffentlichen Abwasseranlagen
 sind die privaten Hausanschlussleitungen durch deren Eigentümerinnen beziehungsweise Eigentümer auf ihren Zustand zu überprüfen und bei Bedarf zu sanieren.
+1
+
 § 35
 Abwasser aus Industrie und Gewerbe
 1
 Industrie- oder Gewerbebetriebe, die Abwasser aus Produktion oder Reinigung in
-die Kanalisation einleiten, müssen den Nachweis erbringen, dass sie die Vorschriften
-über Abwassereinleitungen einhalten und alle verhältnismässigen Massnahmen zur
-Reduktion der Belastungen durch das Abwasser umgesetzt haben.
+die Kanalisation einleiten, müssen den Nachweis erbringen, dass sie die Vorschriften über Abwassereinleitungen einhalten und alle verhältnismässigen Massnahmen
+zur Reduktion der Belastungen durch das Abwasser umgesetzt haben.
 2
 Sind zur Einhaltung der Anforderungen betriebseigene Anlagen zur Abwasservorbehandlung nötig, ist dafür eine Bewilligung der Fachstelle einzuholen.
 § 36
 Ableitung von verschmutztem Abwasser
-1
-Bewilligungen für die Einleitung von Abwasser in die Kanalisation erteilt der
-Gemeinderat.
+Bewilligungen für die Einleitung von Abwasser in die Kanalisation erteilt der Gemeinderat.
 2
-Die übrigen Bewilligungen nach Bundesrecht für die Ableitung von Abwasser erteilt die Fachstelle. Innerhalb des Baugebiets wird die Versickerung mit der Geneh migung des Versickerungsplans im GEP bewilligt.
+Die übrigen Bewilligungen nach Bundesrecht für die Ableitung von Abwasser
+erteilt die Fachstelle. Innerhalb des Baugebiets wird die Versickerung mit der Genehmigung des Versickerungsplans im GEP bewilligt.
 3
-Verschärfte, erleichterte oder ergänzende Anforderungen für die Einleitung von Abwasser in die Kanalisation legt im Einzelfall die Fachstelle fest.
+Verschärfte, erleichterte oder ergänzende Anforderungen für die Einleitung von
+Abwasser in die Kanalisation legt im Einzelfall die Fachstelle fest.
 4
 Ergänzende, verschärfte oder erleichterte Anforderungen im Kantonsgebiet oder
 für Teilgebiete legt das zuständige Departement fest.
+1
+
 § 37
 Anforderungen an Abwasserreglemente der Gemeinden
 1
@@ -511,16 +543,17 @@ Gebühr kann für industrielle und gewerbliche Einleitungen aufgrund der Abwasse
 Die Fachstelle stellt ein Musterreglement zur Verfügung.
 § 38
 Zulässige besondere Verfahren der Abwasserbeseitigung
-1
-Zulässige besondere Verfahren der Abwasserbeseitigung gemäss Bundesgesetzgebung sind Abwasserreinigungsanlagen, welche das häusliche Abwasser
-soweit reinigen, dass es ohne nachteilige Wirkung in ein öffentliches Gewässer eingeleitet werden kann.
+Zulässige besondere Verfahren der Abwasserbeseitigung gemäss Bundesgesetzgebung sind Abwasserreinigungsanlagen, welche das häusliche Abwasser soweit reinigen, dass es ohne nachteilige Wirkung in ein öffentliches Gewässer eingeleitet
+werden kann.
 2
 In besonderen Fällen ist als Übergangslösung zulässig
 a)
-das Sammeln des häuslichen Abwassers und regelmässiger Abtransport in eine
-kommunale Abwasserreinigungsanlage,
+das Sammeln des häuslichen Abwassers und regelmässiger Abtransport in
+eine kommunale Abwasserreinigungsanlage,
 b)
 die landwirtschaftliche Verwertung von häuslichem Abwasser.
+1
+
 § 39
 Vollzug Gewässerschutz in der Landwirtschaft
 1
@@ -537,7 +570,7 @@ a)
 b)
 6 Monate für Festmist,
 c)
-6 Monate für Betriebe, die bezogen auf die Nährstoffe Stickstoff oder Phos phor mehr als 50 % der Hofdünger abgeben müssen.
+6 Monate für Betriebe, die bezogen auf die Nährstoffe Stickstoff oder Phosphor mehr als 50 % der Hofdünger abgeben müssen.
 2
 Bestehende Betriebe mit weniger als 80 % des Solllagervolumens nach Absatz 1
 sind bis zum 31. Dezember 2009 zu sanieren.
@@ -562,11 +595,11 @@ Kürzere Kontrollfristen in kommunalen Vorschriften bleiben vorbehalten.
 
 § 42
 Hofdüngerabgabe
-1
 Wer Hofdünger abgibt, kann, anstelle eines Vertrags mit den Abnehmenden, mit
 der für die Landwirtschaft zuständigen Abteilung durch öffentlich-rechtlichen Vertrag die Bewirtschaftung der Hofdüngerabgabe vereinbaren.
 2
 Für die vereinbarten Leistungen der zuständigen Abteilung wird eine kostendeckende Gebühr erhoben.
+1
 
 8. Luftreinhaltung
 § 43
@@ -594,10 +627,11 @@ Verfügung.
 1
 Die Gebiete mit übermässigen Immissionen sind im Anhang 3 aufgeführt.
 2
-Betriebe gelten als Grossemittenten von Stickoxiden, wenn die Gesamtheit von Anlagen auf dem gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 10 Tonnen Stickoxide emittieren.
-3
-Betriebe gelten als Grossemittenten von organischen gas- und dampfförmigen Stoffen (Volatile organic Compounds, VOC), wenn die Gesamtheit von Anlagen auf dem
-gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 4 Tonnen VOC emittieren.
+Betriebe gelten als Grossemittenten von Stickoxiden, wenn die Gesamtheit von
+Anlagen auf dem gleichen Firmengelände trotz Einhaltung der für sie geltenden
+vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 10 Tonnen
+Stickoxide emittieren.
+
 1)
 
 12
@@ -605,9 +639,15 @@ gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Em
 SR 814.318.142.1
 
 781.211
+3
+
+Betriebe gelten als Grossemittenten von organischen gas- und dampfförmigen
+Stoffen (Volatile organic Compounds, VOC), wenn die Gesamtheit von Anlagen auf
+dem gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen
+Emissionsbegrenzungen zusammen pro Jahr mehr als 4 Tonnen VOC emittieren.
+
 § 47
 Verwendung von Heizöl «Mittel» oder «Schwer»
-1
 Heizöl «Mittel» oder «Schwer» darf nicht verwendet werden.
 2
 Vom Verbot ausgenommen sind Feuerungsanlagen, welche trotz der Verwendung
@@ -615,6 +655,8 @@ von Heizöl «Mittel» oder «Schwer» bezüglich der Emissionen von Feststoffen
 (Russzahl), Stickoxiden, Schwefeldioxid und Kohlenmonoxid mindestens die Anforderungen an eine Feuerungsanlage für Heizöl «Extraleicht» erfüllen.
 3
 Die Fachstelle kann weitere Ausnahmen vom Verbot zulassen, wenn die Emissionen der Anlage vom eingesetzten Brennstoff weitgehend unabhängig sind.
+1
+
 § 48
 
 Kontinuierliche Überwachung
@@ -623,12 +665,11 @@ der Stickoxidemissionen
 Grossemittenten von Stickoxiden haben ihre Stickoxid-Emissionen kontinuierlich
 messtechnisch zu erfassen und aufzuzeichnen.
 2
-Bei einzelnen Anlagen des Grossemittenten, die weniger als 10 % der Stickoxid-Gesamtemission des Grossemittenten sowie weniger als 10 Tonnen pro Jahr
-verursachen und bei denen die kontinuierliche Überwachung unverhältnismässig
-wäre, legt die Fachstelle die Art der Überwachung in einer Verfügung fest.
+Bei einzelnen Anlagen des Grossemittenten, die weniger als 10 % der StickoxidGesamtemission des Grossemittenten sowie weniger als 10 Tonnen pro Jahr verursachen und bei denen die kontinuierliche Überwachung unverhältnismässig wäre,
+legt die Fachstelle die Art der Überwachung in einer Verfügung fest.
+
 § 49
 Stickoxide
-1
 Grossemittenten von Stickoxiden haben ihre Stickoxid-Emissionen, bezogen auf
 den verwendeten Brennstoff, jeweils so weit zu reduzieren, als dies verhältnismässig
 ist.
@@ -638,24 +679,26 @@ Kontrollen nach Art. 13 LRV entsprechende Nachweise verlangen.
 3
 Ist zu erwarten, dass mit neuen betrieblichen oder technischen Massnahmen die
 Stickoxidemissionen eines bestimmten Grossemittenten gegenüber dem Istzustand
-um mindestens 25 % oder unter 10 Tonnen pro Jahr reduziert werden können, informiert die Behörde die Anlagebetreiberin beziehungsweise den Anlagebetreiber und
-holt von ihnen eine entsprechende Stellungnahme ein. Diese hat sich über die technischen, betrieblichen und wirtschaftlichen Konsequenzen eines allfälligen Einsatzes
-dieser Massnahmen im Betrieb zu äussern.
+um mindestens 25 % oder unter 10 Tonnen pro Jahr reduziert werden können, informiert die Behörde die Anlagebetreiberin beziehungsweise den Anlagebetreiber
+und holt von ihnen eine entsprechende Stellungnahme ein. Diese hat sich über die
+technischen, betrieblichen und wirtschaftlichen Konsequenzen eines allfälligen Einsatzes dieser Massnahmen im Betrieb zu äussern.
 4
 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanierungsverfügung.
+1
+
 § 50
 Gas- und dampfförmige organische Verbindungen
-1
 Grossemittenten von VOC haben ihre VOC-Emissionen jeweils so weit zu reduzieren, als dies verhältnismässig ist.
-2
-Die Behörden können von den Anlagebetreibenden im Rahmen der periodischen
-Kontrollen nach Art. 13 LRV entsprechende Nachweise verlangen.
+1
 
 13
 
 781.211
-3
+2
 
+Die Behörden können von den Anlagebetreibenden im Rahmen der periodischen
+Kontrollen nach Art. 13 LRV entsprechende Nachweise verlangen.
+3
 Ist zu erwarten, dass mit neuen betrieblichen oder technischen Massnahmen die
 VOC-Emissionen eines bestimmten Grossemittenten gegenüber dem Istzustand um
 mindestens die Hälfte oder unter 4 Tonnen pro Jahr reduziert werden können, informiert die Behörde die Anlagebetreiberin beziehungsweise den Anlagebetreiber und
@@ -665,13 +708,16 @@ dieser Massnahmen im Betrieb zu äussern.
 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanierungsverfügung.
 § 51
 Emissionsbegrenzung für Baustellen und Abbaustellen
-1
 Für Baustellen sind die Emissionsbegrenzungen nach der entsprechenden Bundesrichtlinie verbindlich.
 2
-Bei bestehenden Abbaustellen sind die eingesetzten Maschinen und Geräte mit einer Leistung von mehr als 37 kW bezüglich Partikelemissionen bis zum 31. Dezember 2010 zu sanieren.
+Bei bestehenden Abbaustellen sind die eingesetzten Maschinen und Geräte mit
+einer Leistung von mehr als 37 kW bezüglich Partikelemissionen bis zum
+31. Dezember 2010 zu sanieren.
 3
 Für in Betrieb stehende Maschinen nach Absatz 2 mit Baujahr 1995 oder früher
 kann die Fachstelle auf Antrag Erleichterungen gewähren.
+1
+
 § 52
 Verbrennen im Freien
 1
@@ -682,13 +728,11 @@ wenn Angebote für die Verwertung solcher Abfälle zur Verfügung stehen.
 § 53
 Sanierungsfristen für Feuerungsanlagen
 1
-Für Anlagen, die nach den Änderungen vom 4. Juli 2007 der LRV sanierungspflichtig werden, gewährt die Behörde eine Sanierungsfrist von maximal fünf
-Jahren.
+Für Anlagen, die nach den Änderungen vom 4. Juli 2007 der LRV sanierungspflichtig werden, gewährt die Behörde eine Sanierungsfrist von maximal fünf Jahren.
 2
 Für Feuerungsanlagen, die gemäss § 30 Abs. 3 lit. b des Gesetzes der Aufsicht und
 Kontrolle durch die Gemeinde unterstehen, legt die Fachstelle die Sanierungsfristen
-in den entsprechenden Weisungen fest. Sie berücksichtigt dabei das Alter der Anlage
-sowie die Höhe der Überschreitung der Emissionsbegrenzung.
+in den entsprechenden Weisungen fest. Sie berücksichtigt dabei das Alter der Anlage sowie die Höhe der Überschreitung der Emissionsbegrenzung.
 3
 Für die übrigen Feuerungsanlagen wird die Sanierungsfrist unter Berücksichtigung
 des Alters der Anlage sowie der Höhe der Überschreitung der Emissionsbegrenzung
@@ -700,7 +744,6 @@ im Einzelfall festgelegt.
 9. Lärmschutz
 § 54
 Lärmbelastungskataster, Strassensanierungsprojekte und Mehrjahrespläne
-1
 Der Kanton führt einen Lärm-Emissionskataster zum Strassenlärm als Grundlage
 für die Berechnung der Strassenlärmbelastungen im Einzelfall. Er bildet die Grundlage für den nach Bundesrecht vorgeschriebenen Lärmbelastungskataster.
 2
@@ -709,6 +752,8 @@ Sanierungsprojekte sowie die Mehrjahrespläne für die Lärmsanierungen von Kant
 3
 Die Gemeinden erstellen die Sanierungsprojekte für ihre sanierungsbedürftigen
 Strassen und koordinieren diese mit dem Kanton.
+1
+
 § 55
 Gesuche für Erleichterungen
 1
@@ -717,8 +762,7 @@ das Gesuch aufzuzeigen,
 a)
 dass die Einhaltung der Anforderungen unverhältnismässig ist und
 b)
-welche Schallschutzmassnahmen zum Schutz der von der Erleichterung
-Betroffenen vorgesehen sind.
+welche Schallschutzmassnahmen zum Schutz der von der Erleichterung Betroffenen vorgesehen sind.
 
 10. Weitere Umweltbereiche
 § 56
@@ -736,7 +780,8 @@ d)
 schutzwürdige Lebensräume.
 2
 Sie regeln in der Bewilligung die gesamte Betriebsdauer, den zeitlichen Betrieb im
-Tagesverlauf sowie weitere für die Minimierung von Beeinträchtigungen nötige Einschränkungen.
+Tagesverlauf sowie weitere für die Minimierung von Beeinträchtigungen nötige
+Einschränkungen.
 
 11. Zuständigkeit und Verfahren
 § 57
@@ -760,9 +805,10 @@ Die Fachstelle nimmt beim Vollzug des Umweltrechts Aufgaben der Koordination,
 der Information und der Ausbildung für die Tätigkeit der Gemeinden und Gemeindeverbände wahr.
 § 60
 Kommunale Umweltschutzstelle
-1
 Die Gemeinden melden der Fachstelle die für die kommunalen Vollzugsaufgaben
 zuständigen Stellen.
+1
+
 § 61
 Aufgaben der Gemeinden
 1
@@ -783,14 +829,15 @@ Für die Überwachung und Kontrolle der den Gemeinden unterstellten Feuerungsanl
 § 62
 Rechtsmittel
 1
-Gegen Entscheide des Gemeinderats, die er gestützt auf das Gesetz in seinem Zu ständigkeitsbereich fällt, kann Beschwerde an das zuständige Departement erhoben
+Gegen Entscheide des Gemeinderats, die er gestützt auf das Gesetz in seinem Zuständigkeitsbereich fällt, kann Beschwerde an das zuständige Departement erhoben
 werden.
 2
 Der Entscheid des zuständigen Departements kann beim Verwaltungsgericht angefochten werden.
 § 63
 Bemessung der Sicherheitsleistung
 1
-Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für die Behebung eines möglichen Schadenereignisses sowie für die Finanzierung allfälliger Entsorgungskosten oder einer Ersatzvornahme.
+Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für die Behebung
+eines möglichen Schadenereignisses sowie für die Finanzierung allfälliger Entsorgungskosten oder einer Ersatzvornahme.
 
 16
 
@@ -812,7 +859,8 @@ Bauten und Anlagen mit intensivem Publikums-, Kunden- oder Güterverkehr.
 2
 Die Umweltverträglichkeit ist nach Möglichkeit in der Nutzungsplanung abschliessend zu prüfen.
 3
-Ist die vollständige Prüfung in der Nutzungsplanung nicht möglich, ist auf der Stufe des Baubewilligungsverfahrens die Umweltverträglichkeit nur noch für jene
+Ist die vollständige Prüfung in der Nutzungsplanung nicht möglich, ist auf der
+Stufe des Baubewilligungsverfahrens die Umweltverträglichkeit nur noch für jene
 Punkte zu prüfen, welche in der Nutzungsplanung noch nicht vollständig geprüft
 werden konnten.
 
@@ -833,10 +881,6 @@ Inkrafttreten § 29
 § 29 tritt erst nach Ablauf des vom Bund genehmigten Phosphorprojekts nach Art.
 62a des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz,
 GSchG) vom 24. Januar 1991 1) in Kraft.
-§ 68
-Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. September 2008 in Kraft.
 
 1)
 
@@ -845,6 +889,13 @@ SR 814.20
 17
 
 781.211
+
+§ 68
+Inkrafttreten
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
+1. September 2008 in Kraft.
+1
+
 Aarau, 14. Mai 2008
 
 Regierungsrat Aargau
@@ -880,6 +931,9 @@ Beschluss
 22.08.2012
 05.12.2012
 05.12.2012
+10.08.2016
+10.08.2016
+10.08.2016
 
 Inkrafttreten
 01.07.2009
@@ -901,6 +955,9 @@ Inkrafttreten
 29.10.2012
 01.08.2013
 01.08.2013
+31.12.2016
+31.12.2016
+31.12.2016
 
 Element
 § 8 Abs. 3
@@ -922,6 +979,9 @@ Element
 Anhang 4
 § 66
 § 66 Abs. 1
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 26 Abs. 5
 
 Änderung
 aufgehoben
@@ -943,6 +1003,9 @@ geändert
 eingefügt
 Titel geändert
 geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2009 S. 137
@@ -964,6 +1027,9 @@ AGS 2012/6-11
 AGS 2012/6-11
 AGS 2013/1-17
 AGS 2013/1-17
+AGS 2016/7-4
+AGS 2016/7-4
+AGS 2016/7-4
 
 19
 
@@ -972,6 +1038,9 @@ AGS 2013/1-17
 Änderungstabelle - Nach Paragraph
 Element
 § 8 Abs. 3
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 26 Abs. 5
 § 29
 § 29 Abs. 1
 § 29 Abs. 1
@@ -995,6 +1064,9 @@ Anhang 4
 
 Beschluss
 08.04.2009
+10.08.2016
+10.08.2016
+10.08.2016
 22.08.2012
 08.04.2009
 22.08.2012
@@ -1016,6 +1088,9 @@ Beschluss
 
 Inkrafttreten
 01.07.2009
+31.12.2016
+31.12.2016
+31.12.2016
 29.10.2012
 01.01.2011
 29.10.2012
@@ -1037,6 +1112,9 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+geändert
+geändert
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -1058,6 +1136,9 @@ eingefügt
 
 AGS Fundstelle
 AGS 2009 S. 137
+AGS 2016/7-4
+AGS 2016/7-4
+AGS 2016/7-4
 AGS 2012/6-11
 AGS 2008 S. 256
 AGS 2012/6-11
