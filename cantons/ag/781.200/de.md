@@ -1,21 +1,21 @@
 ---
 jurisdiction: "AG"
 number: "781.200"
-title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer"
+title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern"
 lang: "de"
-version: "2013-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/1773/show_as_json"
+version: "2016-12-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/2293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "lexwork"
 ---
 
 781.200
 
-Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer
+Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern
 
 (EG Umweltrecht, EG UWR)
 
-Vom 04.09.2007 (Stand 01.03.2013)
+Vom 04.09.2007 (Stand 31.12.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### § 7 Abfallplanung nach Bundesrecht
 
-<sup>1</sup> Der Regierungsrat verfasst unter Mitwirkung der Gemeinden, der Anlagenbetreibenden und der betroffenen Gemeindeverbände einen Bericht zur Abfallentsorgung und unterbreitet diesen dem Grossen Rat zur Kenntnisnahme.
+<sup>1</sup> Der Regierungsrat verfasst unter Mitwirkung der Gemeinden, der Anlagenbetreibenden und der betroffenen Gemeindeverbände einen Bericht zur Abfallentsorgung und orientiert den Grossen Rat über dessen Inhalt. \*
 
 <sup>2</sup> Der Bericht
 
@@ -123,9 +123,15 @@ beschliesst:
 
 ###### § 14 Grundwasser- und Quellschutzzonen
 
-<sup>1</sup> Die Gemeinden scheiden nach Massgabe der Bundesgesetzgebung und der Vorgaben des Kantons durch Einzelverfügungen die Schutzzonen und die dazu gehörenden Zuströmbereiche für die im öffentlichen Interesse liegenden Grundwasser- und Quellfassungen aus.
+<sup>1</sup> Die Gemeinden scheiden nach Massgabe der Bundesgesetzgebung und der Vorgaben des Kantons die Schutzzonen und die dazu gehörenden Zuströmbereiche für die im öffentlichen Interesse liegenden Grundwasser- und Quellfassungen aus. \*
 
-<sup>2</sup> Die kantonale Fachstelle prüft vorgängig die vorgesehenen Schutzzonen auf ihre Übereinstimmung mit der Bundesgesetzgebung und genehmigt sie.
+<sup>2</sup> Der Gemeinderat legt den Entwurf für die Schutzzonenausscheidung der kantonalen Fachstelle zur Vorprüfung vor. Diese prüft sie auf Rechtmässigkeit. \*
+
+<sup>3</sup> Der Gemeinderat entscheidet über die Schutzzonenausscheidung mit Einzelverfügungen an die betroffenen Grundeigentümerinnen und Grundeigentümer. \*
+
+<sup>4</sup> Das zuständige Departement entscheidet über Beschwerden gegen die Einzelverfügungen und genehmigt die Schutzzonen. \*
+
+<sup>5</sup> Die Entscheide können von den in schutzwürdigen eigenen Interessen Betroffenen und von den Gemeinden innert 30 Tagen seit der amtlichen Publikation mit Beschwerde beim Verwaltungsgericht angefochten werden. \*
 
 # 6. Rohstoffe und Boden
 
@@ -246,8 +252,15 @@ beschliesst:
 <sup>3</sup> Die Gemeinden vollziehen die Vorschriften über den Umwelt- und Gewässerschutz betreffend
 
 - a) Lärmschutz bei ortsfesten Anlagen sowie bei beweglichen Geräten und Maschinen,
-- b) Luftreinhaltung bei Öl- und Gasfeuerungsanlagen mit einer Feuerungswärmeleistung bis 1 Megawatt sowie bei Feststofffeuerungen mit einer Feuerungswärmeleistung bis 70 Kilowatt nach den Weisungen der kantonalen Fachstelle,
-- c) Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.
+- b) \* Luftreinhaltung bei
+  -  Öl- und Gasfeuerungsanlagen mit einer Feuerungswärmeleistung bis 1 Megawatt sowie bei Feststofffeuerungen mit einer Feuerungswärmeleistung bis 70 Kilowatt nach den Weisungen der kantonalen Fachstelle,
+  -  Emissionen aus Privathaushaltungen und Wohnsiedlungen,
+  -  Emissionen aus Gastgewerbebetrieben und der nicht industriellen Lebensmittelverarbeitung,
+  -  Emissionen aus Einstellhallen,
+  -  Emissionen aus der Hobbytierhaltung,
+  -  Emissionen von Baustellen, wenn das Projekt nicht der UVP unterstellt war,
+- c) \* Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen,
+- d) \* Lichtemissionen.
 
 <sup>4</sup> Der Gemeinderat nimmt Immissionsklagen und Beanstandungen der Bevölkerung wegen Verstössen gegen das Umweltrecht entgegen und entscheidet in seinem Zuständigkeitsbereich.
 
@@ -343,6 +356,8 @@ beschliesst:
 
 <sup>1</sup> Laufende Bewilligungsverfahren gemäss § 31, über die beim Inkrafttreten dieses Gesetzes noch nicht rechtskräftig entschieden wurde, werden nach altem Recht abgewickelt.
 
+<sup>2</sup> Bereits vor Erlass der Einzelverfügungen gemäss § 14 Abs. 3 erfolgte Genehmigungen durch die kantonale Fachstelle gelten in noch hängigen Verfahren als Vorprüfung gemäss § 14 Abs. 2. \*
+
 ###### § 43 Kostenbeteiligung des Kantons gemäss § 9
 
 <sup>1</sup> Kantonsbeiträge an die Sanierung von belasteten Standorten, auf denen zu einem wesentlichen Teil Siedlungsabfälle abgelagert wurden, werden nur ausbezahlt, wenn die Sanierung spätestens 2017 in Angriff genommen wird. \*
@@ -391,16 +406,48 @@ Schmid
 | 13.02.2012 | 29.10.2012 | § 43 Abs. 1 | geändert | 2012/6-06 |
 | 19.06.2012 | 01.03.2013 | § 15 Abs. 2 | eingefügt | 2013/1-13 |
 | 19.06.2012 | 01.03.2013 | § 15 Abs. 3 | eingefügt | 2013/1-13 |
+| 21.06.2016 | 31.12.2016 | § 7 Abs. 1 | geändert | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 14 Abs. 1 | geändert | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 14 Abs. 2 | geändert | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 14 Abs. 3 | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 14 Abs. 4 | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 14 Abs. 5 | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. b) | geändert | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. b), 1. | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. b), 2. | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. b), 3. | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. b), 4. | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. b), 5. | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. b), 6. | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. c) | geändert | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 30 Abs. 3, lit. d) | eingefügt | 2016/7-03 |
+| 21.06.2016 | 31.12.2016 | § 42 Abs. 2 | eingefügt | 2016/7-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.09.2007 | 01.09.2008 | Erstfassung | 2008 S. 187 |
+| § 7 Abs. 1 | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
+| § 14 Abs. 1 | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
+| § 14 Abs. 2 | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
+| § 14 Abs. 3 | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 14 Abs. 4 | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 14 Abs. 5 | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
 | § 15 Abs. 2 | 19.06.2012 | 01.03.2013 | eingefügt | 2013/1-13 |
 | § 15 Abs. 3 | 19.06.2012 | 01.03.2013 | eingefügt | 2013/1-13 |
+| § 30 Abs. 3, lit. b) | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
+| § 30 Abs. 3, lit. b), 1. | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 30 Abs. 3, lit. b), 2. | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 30 Abs. 3, lit. b), 3. | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 30 Abs. 3, lit. b), 4. | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 30 Abs. 3, lit. b), 5. | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 30 Abs. 3, lit. b), 6. | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
+| § 30 Abs. 3, lit. c) | 21.06.2016 | 31.12.2016 | geändert | 2016/7-03 |
+| § 30 Abs. 3, lit. d) | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
 | § 39 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 39 Abs. 3 | 13.02.2012 | 29.10.2012 | eingefügt | 2012/6-06 |
+| § 42 Abs. 2 | 21.06.2016 | 31.12.2016 | eingefügt | 2016/7-03 |
 | § 43 Abs. 1 | 13.02.2012 | 29.10.2012 | geändert | 2012/6-06 |
 
 [^1]: SR 814.01
