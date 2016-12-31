@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.111"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/5444/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/5446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1454"
 format: "pdf"
 ---
@@ -13,18 +13,17 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz (GesV)
-Vom 11. November 2009 (Stand 1. Januar 2016)
+Vom 11. November 2009 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 2 Abs. 1, 3 Abs. 1 lit. b, 37 Abs. 3, 38 Abs. 5, 40 Abs. 3, 40b Abs.
-3, 40c Abs. 1, 40d Abs. 4, 40e Abs. 2 sowie 57 des Gesundheitsgesetzes (GesG) vom
-20. Januar 2009 1), *
+gestützt auf die §§ 2 Abs. 1, 3 Abs. 1 lit. b, 37 Abs. 3, 38 Abs. 5, 40 Abs. 3, 40b
+Abs. 3, 40c Abs. 1, 40d Abs. 4, 40e Abs. 2 sowie 57 des Gesundheitsgesetzes
+(GesG) vom 20. Januar 2009 1), *
 beschliesst:
 
 1. Allgemeines
 § 1
 Geltungsbereich
-1
 Diese Verordnung enthält Bestimmungen über
 a)
 Organisation und Aufgaben der kantonalen Gesundheitsbehörden,
@@ -32,12 +31,12 @@ b)
 Massnahmen der Gesundheitsvorsorge,
 c) * Massnahmen der Versorgungssicherheit,
 d) * Ausbildungsverpflichtungen von Leistungserbringern.
+1
 
 2. Kantonale Gesundheitsbehörden
 § 2
 Organisation
-1
-Kantonale Gesundheitsbehörden sind
+Kantonale Gesundheitsbehörden sind: *
 a)
 Kantonsärztin oder Kantonsarzt,
 b)
@@ -48,8 +47,9 @@ d)
 Kantonstierärztin oder Kantonstierarzt,
 e)
 Kantonszahnärztin oder Kantonszahnarzt,
-f)
-Amtsärztinnen und Amtsärzte,
+f) * …
+1
+
 1)
 
 SAR 301.100
@@ -72,6 +72,10 @@ Amtstierärztinnen und Amtstierärzte,
 l)
 Fleischkontrollorgane,
 m) * …
+n) * Anordnungsberechtigte Ärzteschaft im Bereich von fürsorgerischen Unterbringungen (FU-Ärztinnen und -Ärzte),
+o) * Infektionsärztinnen und -ärzte,
+p) * Ärztinnen und Ärzte des koordinierten Sanitätsdienstes (KSD-Ärztinnen und
+-Ärzte).
 § 3
 Aufgaben; Kantonsärztin oder Kantonsarzt
 1
@@ -89,7 +93,7 @@ Aufsicht über Berufe sowie Organisationen und Betriebe im Gesundheitswesen, sow
 e)
 Fachliche Beratung des schulärztlichen Diensts.
 3
-Ihr oder ihm unterstehen die Amtsärztinnen und Amtsärzte.
+Ihr oder ihm unterstehen die Ärztinnen und Ärzte gemäss § 2 Abs. 1 lit. n–p. *
 § 4
 Kantonsapothekerin oder Kantonsapotheker
 1
@@ -108,9 +112,15 @@ sowie die Drogerieinspektorinnen und Drogerieinspektoren.
 Das Departement Gesundheit und Soziales ernennt eine Stellvertretung.
 § 5
 Kantonschemikerin oder Kantonschemiker
-1
 Die Kantonschemikerin oder der Kantonschemiker leitet die kantonale Lebensmittelkontrolle.
+
+1
+
 2
+
+301.111
+2
+
 Sie oder er hat insbesondere folgende Aufgaben:
 a)
 Beratung des Kantons in lebensmittelpolizeilichen Fragen,
@@ -120,9 +130,6 @@ c)
 Weiterbildung der kommunalen Pilzkontrollorgane,
 d)
 Führung des kantonalen Labors.
-2
-
-301.111
 § 6
 Kantonstierärztin oder Kantonstierarzt
 1
@@ -152,20 +159,10 @@ Aufsicht über Berufe im Bereich der Zahnmedizin gemäss den Vorgaben des
 Departements Gesundheit und Soziales,
 d)
 zahnmedizinische Überwachung des schulzahnärztlichen Diensts.
-§ 8
-Amtsärztinnen und Amtsärzte
-1
-Die Amtsärztinnen und Amtsärzte werden vom Departement Gesundheit und Soziales in der erforderlichen Anzahl in einem Teilpensum angestellt.
-2
-Sie haben insbesondere folgende Aufgaben:
-a)
-Erfüllung der ihnen von der Kantonsärztin oder vom Kantonsarzt allgemein
-oder im Einzelfall übertragenen Aufgaben,
-b)
-Beratung der kantonalen und kommunalen Behörden in medizinischen Fragen
-gemäss den Vorgaben der Kantonsärztin oder des Kantonsarztes,
-c)
-Vollzug der ihr oder ihm durch das kantonale Recht übertragenen Aufgaben.
+§ 8*
+
+…
+
 § 9
 
 Apothekeninspektorinnen und Apothekeninspektoren sowie Drogerieinspektorinnen und Drogerieinspektoren
@@ -175,8 +172,7 @@ in der erforderlichen Anzahl in einem Teilpensum angestellt.
 2
 Sie haben insbesondere folgende Aufgaben:
 a)
-Inspektionen von Apotheken und Drogerien gemäss den Vorgaben der
-Kantonsapothekerin oder des Kantonsapothekers,
+Inspektionen von Apotheken und Drogerien gemäss den Vorgaben der Kantonsapothekerin oder des Kantonsapothekers,
 b)
 Erfüllung der ihnen von der Kantonsapothekerin oder vom Kantonsapotheker
 allgemein oder im Einzelfall übertragenen Aufgaben.
@@ -187,8 +183,7 @@ allgemein oder im Einzelfall übertragenen Aufgaben.
 3
 
 Das Departement Gesundheit und Soziales kann je eine leitende Inspektorin oder
-einen leitenden Inspektor ernennen, welche die Kantonsapothekerin oder den
-Kantonsapotheker in der Organisation und Durchführung des Inspektionswesens unterstützen.
+einen leitenden Inspektor ernennen, welche die Kantonsapothekerin oder den Kantonsapotheker in der Organisation und Durchführung des Inspektionswesens unterstützen.
 § 10
 Leiterin oder Leiter Chemiesicherheit
 1
@@ -199,15 +194,16 @@ b)
 Vollzug der ihr oder ihm durch das eidgenössische oder kantonale Recht übertragenen Aufgaben.
 § 11
 Lebensmittelkontrollorgane
-1
 Unter Aufsicht der Kantonschemikerin oder des Kantonschemikers vollziehen die
 Lebensmittelkontrollorgane die ihnen durch das eidgenössische oder kantonale
 Recht übertragenen Aufgaben.
+1
+
 § 12
 Amtstierärztinnen und Amtstierärzte
 1
-Die Amtstierärztinnen und Amtstierärzte werden vom Departement Gesundheit und
-Soziales in der erforderlichen Anzahl in einem Teilpensum angestellt.
+Die Amtstierärztinnen und Amtstierärzte werden vom Departement Gesundheit
+und Soziales in der erforderlichen Anzahl in einem Teilpensum angestellt.
 2
 Sie haben insbesondere folgende Aufgaben:
 a)
@@ -224,16 +220,28 @@ Fleischkontrollorgane die ihnen durch das eidgenössische oder kantonale Recht
 übertragenen Aufgaben.
 § 14 *
 
-4
-
 …
 
+§ 14a * FU-Ärztinnen und -Ärzte
+1
+Unter Aufsicht der Kantonsärztin oder des Kantonsarztes sind die FU-Ärztinnen
+und -Ärzte zuständig für die Prüfung und Anordnung von fürsorgerischen Unterbringungen.
+
+4
+
 301.111
+§ 14b * Infektionsärztinnen und -ärzte
+Unter Aufsicht der Kantonsärztin oder des Kantonsarztes leisten die Infektionsärztinnen und -ärzte Unterstützung beim Vollzug der Epidemiengesetzgebung.
+1
+
+§ 14c * KSD-Ärztinnen und -Ärzte
+1
+Unter Aufsicht der Kantonsärztin oder des Kantonsarztes leisten die KSDÄrztinnen und -Ärzte Unterstützung bei Ereignissen mit grossem Patientenanfall.
+
 3. Gesundheitsvorsorge
 3.1. Mütter- und Väterberatung
 § 15
 Mütter- und Väterberatung
-1
 Die Mütter- und Väterberatung ist ein professionelles Leistungsangebot für Eltern
 und Erziehungsberechtigte, mit dem ein gesundes Umfeld für das Kind und seine
 Familie erhalten, gestützt und gefördert wird.
@@ -262,21 +270,23 @@ einer abgeschlossenen höheren Fachausbildung Mütter-/Väterberatung, die vom
 Bundesamt für Berufsbildung und Technologie anerkannt ist.
 6
 Die Mütter- und Väterberatenden erweitern ihre Kompetenzen durch Weiterbildung, Supervision und Intervision.
+1
 
+5
+
+301.111
 3.2. Tabak- und Alkoholprävention; Jugendschutz
 § 16
 Zuständigkeit
-1
 Das Amt für Verbraucherschutz kontrolliert die Einhaltung der Verkaufsverbote
 von Tabakwaren gemäss § 37 Abs. 1 und 2 GesG.
+1
+
 § 17
 Anpreisungsbeschränkung für Tabakwaren
 1
 Am Verkaufspunkt für Tabakwaren ist ein gut sichtbares Schild anzubringen, auf
-dem in gut lesbarer Schrift darauf hingewiesen wird, dass die Abgabe von Tabakwa ren an Kinder und Jugendliche unter 16 Jahren verboten ist.
-5
-
-301.111
+dem in gut lesbarer Schrift darauf hingewiesen wird, dass die Abgabe von Tabakwaren an Kinder und Jugendliche unter 16 Jahren verboten ist.
 § 18
 Rahmenbedingungen für Testkäufe
 1
@@ -284,7 +294,8 @@ Testkäufe zur Kontrolle der Abgabevorschriften für Tabakwaren und alkoholische
 Getränke an Kinder und Jugendliche haben folgende Rahmenbedingungen einzuhalten:
 a)
 Für Testkäufe sind immer zwei Jugendliche einzusetzen, die von mindestens
-einer erwachsenen Person begleitet und beim Testkauf in geeigneter Weise beobachtet werden.
+einer erwachsenen Person begleitet und beim Testkauf in geeigneter Weise
+beobachtet werden.
 b)
 Das Alter der Testpersonen hat mindestens 3 Monate unter dem Schutzalter zu
 liegen. Das Erscheinungsbild der Testpersonen muss altersgemäss sein und
@@ -292,9 +303,8 @@ darf nicht mit kosmetischen oder andern Mitteln markant verändert werden.
 Es ist vorgängig fotografisch zu dokumentieren.
 c)
 Die Testpersonen dürfen gegenüber der zu überprüfenden Person lediglich ein
-Kaufinteresse äussern und deren Willensbildung nicht auf andere Weise beeinflussen. Sobald die zu überprüfende Person von den Testpersonen die Vorlage
-eines Ausweises verlangt beziehungsweise die Abgabe der Tabakwaren oder
-alkoholischen Getränke verweigert, ist der Testkauf abzubrechen.
+Kaufinteresse äussern und deren Willensbildung nicht auf andere Weise beeinflussen. Sobald die zu überprüfende Person von den Testpersonen die Vorlage eines Ausweises verlangt beziehungsweise die Abgabe der Tabakwaren
+oder alkoholischen Getränke verweigert, ist der Testkauf abzubrechen.
 d)
 Unmittelbar nach Beendigung des Testkaufs hat die Begleitperson die überprüfte Person über die Durchführung des Tests und über allfällig festgestellte
 Widerhandlungen gegen § 37 Abs. 1 und 2 GesG zu informieren.
@@ -308,42 +318,47 @@ Die Jugendlichen sind vor den Testkäufen zu schulen und insbesondere auch über
 die rechtlichen Grundlagen der Tabak- und Alkoholprävention zu informieren.
 3
 Jugendliche dürfen nicht an ihrem Wohnort oder in einer unmittelbar benachbarten
-Gemeinde für Testkäufe eingesetzt werden. Ihre Identität ist bei den Testkäufen ge heim zu halten.
+Gemeinde für Testkäufe eingesetzt werden. Ihre Identität ist bei den Testkäufen
+geheim zu halten.
 4
 Nach Abschluss der Testkäufe sind die Jugendlichen in geeigneter Weise nachzubetreuen.
+6
+
+301.111
 § 20
 Begleitpersonen
-1
 Die Begleitpersonen sind für den Vollzug der Testkäufe verantwortlich. Sie haben
 namentlich die Pflicht, mögliche Schädigungen der Testpersonen zu verhindern, und
 schreiten ein, wenn es die Situation erfordert.
 2
-Die Begleitpersonen haben den Verlauf und das Ergebnis jedes Testkaufs zu doku mentieren.
+Die Begleitpersonen haben den Verlauf und das Ergebnis jedes Testkaufs zu dokumentieren.
+1
+
 § 21
 Geheimhaltungspflichten
 1
 Wahrnehmungen im Zusammenhang mit Testkäufen sind von allen an den Testkäufen beteiligten Personen geheim zu halten.
-6
-
-301.111
 § 22
 Rechtsmittel
 1
 Der Rechtsmittelweg gegen die gestützt auf § 37 Abs. 1 und 2 GesG ergangenen
-Verfügungen des Amts für Verbraucherschutz richtet sich nach § 11 Abs. 2 und 3 der
-Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Lebensmittelverordnung) vom 21. Juni 1995 1).
+Verfügungen des Amts für Verbraucherschutz richtet sich nach § 11 Abs. 2 und 3
+der Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und
+Gebrauchsgegenstände (Lebensmittelverordnung) vom 21. Juni 1995 1).
 
 3.3. Schutz vor Passivrauchen
 § 23
 Zuständigkeit
-1
 Das Amt für Verbraucherschutz vollzieht die eidgenössische Gesetzgebung zum
 Schutz vor Passivrauchen.
+1
+
 § 24
 Raucherbetriebe; Bewilligung
 1
-Das Gesuch um Erteilung einer Bewilligung als Raucherbetrieb gemäss der eid genössischen Gesetzgebung zum Schutz vor Passivrauchen ist dem Amt schriftlich
-mit den erforderlichen Angaben und Unterlagen einzureichen. Diese haben zu belegen, dass die Bewilligungsvoraussetzungen erfüllt sind.
+Das Gesuch um Erteilung einer Bewilligung als Raucherbetrieb gemäss der eidgenössischen Gesetzgebung zum Schutz vor Passivrauchen ist dem Amt schriftlich mit
+den erforderlichen Angaben und Unterlagen einzureichen. Diese haben zu belegen,
+dass die Bewilligungsvoraussetzungen erfüllt sind.
 2
 Die Bewilligung wird durch das Amt auf die betriebsleitende Person und auf den
 Betrieb ausgestellt.
@@ -357,15 +372,6 @@ Rechtsmittel
 Der Rechtsmittelweg gegen die gestützt auf die eidgenössische Gesetzgebung zum
 Schutz vor Passivrauchen ergangenen Verfügungen des Amts für Verbraucherschutz
 richtet sich nach § 11 Abs. 2 und 3 der Lebensmittelverordnung.
-
-4. Versorgungssicherheit
-§ 26
-Notfalldienst
-1
-Die zum Notfalldienst verpflichteten Personen können den Notfalldienst auf eine
-Assistentin oder einen Assistenten gemäss § 8 GesG übertragen, wenn eine fachlich
-qualifizierte Supervision sichergestellt ist.
-
 1)
 
 SAR 361.111
@@ -373,12 +379,18 @@ SAR 361.111
 7
 
 301.111
+4. Versorgungssicherheit
+§ 26
+Notfalldienst
+Die zum Notfalldienst verpflichteten Personen können den Notfalldienst auf eine
+Assistentin oder einen Assistenten gemäss § 8 GesG übertragen, wenn eine fachlich
+qualifizierte Supervision sichergestellt ist.
+1
+
 § 27
 Beiträge an Organisationen der Lebensrettung
 1
-Finanzielle Beiträge gemäss § 38 Abs. 5 GesG an Organisationen, welche die
-Lebensrettung von Personen bezwecken, können subsidiär gewährt werden, wenn
-kumulativ
+Finanzielle Beiträge gemäss § 38 Abs. 5 GesG an Organisationen, welche die Lebensrettung von Personen bezwecken, können subsidiär gewährt werden, wenn kumulativ
 a)
 ein öffentliches Interesse besteht und
 b)
@@ -386,8 +398,7 @@ die Finanzierung unter Berücksichtigung der Leistungen Dritter nicht sichergest
 2
 Beiträge können einmalig oder jährlich wiederkehrend ausgerichtet werden.
 3
-Bei jährlich wiederkehrenden Beiträgen schliesst das zuständige Departement
-einen mehrjährigen Rahmenvertrag sowie einen jährlichen Leistungsvertrag ab.
+Bei jährlich wiederkehrenden Beiträgen schliesst das zuständige Departement einen mehrjährigen Rahmenvertrag sowie einen jährlichen Leistungsvertrag ab.
 4
 Der Rahmenvertrag regelt insbesondere Inhalt und Qualität der Leistungen, die
 Wirtschaftlichkeit der Leistungserbringung, das Controlling, die Berichterstattung,
@@ -401,27 +412,30 @@ einzureichen. Dieses kann weitere Unterlagen einverlangen.
 7
 Die Zuständigkeit zur Bewilligung eines Gesuchs richtet sich nach den finanzrechtlichen Bestimmungen.
 8
-Werden die vereinbarten Leistungen nicht oder mangelhaft erfüllt, sind bereits ge leistete Zahlungen ganz oder teilweise zurückzuerstatten.
+Werden die vereinbarten Leistungen nicht oder mangelhaft erfüllt, sind bereits
+geleistete Zahlungen ganz oder teilweise zurückzuerstatten.
 § 28
 Koordination in der Notfallversorgung *
 1
-Bis zur Inbetriebnahme einer kantonalen Notrufzentrale werden die sanitätsdienstlichen Transporte durch die Einsatzleitstelle (ELS 144) am Kantonsspital Aarau koordiniert.
+Bis zur Inbetriebnahme einer kantonalen Notrufzentrale werden die sanitätsdienstlichen Transporte durch die Einsatzleitstelle (ELS 144) am Kantonsspital Aarau
+koordiniert.
 2
 Die ELS 144 steht unter der Aufsicht und Verantwortung des Departements Gesundheit und Soziales. Einzelheiten werden in einem Leistungsvertrag zwischen
 dem Departement Gesundheit und Soziales und der Kantonsspital Aarau AG geregelt.
-3
-Aufgebote für rettungsdienstliche Einsätze erfolgen zentral über die ELS 144. Das
-Aufgebot geht in der Regel an jenen Transport- und Rettungsdienst, dem der betreffende Einsatzort zugewiesen ist.
-4
-Die ELS 144 ist gegenüber den zugelassenen Transport- und Rettungsdiensten wei sungsbefugt.
-5
-Das Departement Gesundheit und Soziales kann Richtlinien für Aufbau und
-Betrieb sowie Aufgebot und Einsatz von Laienhilfeorganisationen, insbesondere
-First Responder Gruppen, erlassen. *
 
 8
 
 301.111
+3
+
+Aufgebote für rettungsdienstliche Einsätze erfolgen zentral über die ELS 144. Das
+Aufgebot geht in der Regel an jenen Transport- und Rettungsdienst, dem der betreffende Einsatzort zugewiesen ist.
+4
+Die ELS 144 ist gegenüber den zugelassenen Transport- und Rettungsdiensten
+weisungsbefugt.
+5
+Das Departement Gesundheit und Soziales kann Richtlinien für Aufbau und Betrieb sowie Aufgebot und Einsatz von Laienhilfeorganisationen, insbesondere First
+Responder Gruppen, erlassen. *
 § 29
 Förderung der ärztlichen Grundversorgung
 1
@@ -437,7 +451,8 @@ d)
 Kinder- und Jugendmedizin inklusive Kinder- und Jugendpsychiatrie und
 -psychotherapie.
 2
-Die finanzielle Unterstützung erfolgt gemäss den Richtlinien des Departements Gesundheit und Soziales sowie nach Massgabe der zur Verfügung stehenden Mittel.
+Die finanzielle Unterstützung erfolgt gemäss den Richtlinien des Departements
+Gesundheit und Soziales sowie nach Massgabe der zur Verfügung stehenden Mittel.
 
 4bis. Ausbildungsverpflichtung *
 § 29a * Definitionen und Grundsätze
@@ -448,8 +463,7 @@ Ausbildungspotential (Standardwert): geforderte Anzahl von Ausbildungswochen im 
 Kalenderjahr,
 b)
 Ausbildungswochen: effektive Anzahl von Arbeitswochen, in welchen die
-Auszubildenden des jeweiligen Gesundheitsberufs pro Kalenderjahr im
-Betrieb arbeiten,
+Auszubildenden des jeweiligen Gesundheitsberufs pro Kalenderjahr im Betrieb arbeiten,
 c)
 Ausbildungskosten (Normansatz): durchschnittliche Netto-Ausbildungskosten
 (Brutto-Ausbildungskosten abzüglich Nutzwert der auszubildenden Person im
@@ -462,10 +476,12 @@ Ausbildungsverpflichtung, aber mit anrechenbaren Ausbildungsleistungen gemäss
 3
 Das Departement Gesundheit und Soziales ist die zuständige kantonale Behörde
 zum Vollzug der §§ 40b–i und 56b GesG.
+
+9
+
+301.111
 § 29b * Festlegung der Soll-Ausbildungspunkte
-1
-Die von einem Leistungserbringer zu erreichenden Ausbildungspunkte (Soll-Ausbildungspunkte) ergeben sich aus der Summe der Ausbildungspunkte aller Gesundheitsberufe gemäss Absatz 2. Das Departement Gesundheit und Soziales verfügt die
-Soll-Ausbildungspunkte pro Kalenderjahr im Vorjahr.
+Die von einem Leistungserbringer zu erreichenden Ausbildungspunkte (SollAusbildungspunkte) ergeben sich aus der Summe der Ausbildungspunkte aller Gesundheitsberufe gemäss Absatz 2. Das Departement Gesundheit und Soziales verfügt die Soll-Ausbildungspunkte pro Kalenderjahr im Vorjahr.
 2
 Pro Gesundheitsberuf werden multipliziert:
 a)
@@ -474,23 +490,24 @@ b)
 Standardwert,
 c)
 Normansatz.
-9
-
-301.111
 3
-
-In der Berufsgruppe Pflege und Betreuung wird die Summe der Vollzeitäquivalente
-gemäss Anhang 3 zwecks Berechnung des Ausbildungs-Solls auf die einzelnen Gesundheitsberufe gemäss Anhang 1 verteilt.
+In der Berufsgruppe Pflege und Betreuung wird die Summe der Vollzeitäquivalente gemäss Anhang 3 zwecks Berechnung des Ausbildungs-Solls auf die einzelnen
+Gesundheitsberufe gemäss Anhang 1 verteilt.
 4
 Bei Organisationen der Krankenpflege und Hilfe zu Hause (Spitex) wird anstelle
 der Vollzeitäquivalente gemäss Absatz 2 lit. a die jährliche Anzahl Stunden gemäss
-Art. 7a Abs. 1 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 1) geteilt durch 1'000 verwendet.
+Art. 7a Abs. 1 der Verordnung des EDI über Leistungen in der obligatorischen
+Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom
+29. September 1995 1) geteilt durch 1'000 verwendet.
+1
+
 § 29c * Berechnung der Ist-Ausbildungspunkte
 1
 Die in einem Kalenderjahr von einem Leistungserbringer erreichten Ausbildungspunkte (Ist-Ausbildungspunkte) ergeben sich aus der Summe der Ausbildungspunkte
 aller Gesundheitsberufe gemäss Absatz 2.
 2
-Pro Gesundheitsberuf, in dem Lernende oder Studierende ausgebildet werden, werden multipliziert:
+Pro Gesundheitsberuf, in dem Lernende oder Studierende ausgebildet werden,
+werden multipliziert:
 a)
 Anzahl geleisteter Ausbildungswochen,
 b)
@@ -498,23 +515,13 @@ Gewichtung,
 c)
 Normansatz.
 3
-Beauftragt ein Leistungserbringer einen anderen Leistungserbringer zur Erbringung
-gewisser Ausbildungsleistungen, so werden nur dem Auftraggeber die entsprechenden Ausbildungspunkte angerechnet. Entsprechende Vereinbarungen und deren Änderungen sind schriftlich abzuschliessen und dem Departement Gesundheit und Soziales unverzüglich einzureichen.
+Beauftragt ein Leistungserbringer einen anderen Leistungserbringer zur Erbringung gewisser Ausbildungsleistungen, so werden nur dem Auftraggeber die entsprechenden Ausbildungspunkte angerechnet. Entsprechende Vereinbarungen und deren
+Änderungen sind schriftlich abzuschliessen und dem Departement Gesundheit
+und Soziales unverzüglich einzureichen.
 § 29d * Berechnung der durchschnittlichen Punktedifferenz
 1
 Es wird die durchschnittliche Punktedifferenz der letzten drei Jahre zwischen IstAusbildungspunkten gemäss § 29c Abs. 1 und Soll-Ausbildungspunkten gemäss
 § 29b Abs. 1 berechnet.
-2
-Ergibt die Berechnung gemäss Absatz 1 einen negativen Wert, ist eine Ersatzabgabe (Malus) gemäss § 29e geschuldet. Bei einem positiven Wert richtet sich der Anspruch auf einen Bonus nach § 29f.
-3
-Ein Ausbildungspunkt entspricht einem Franken.
-§ 29e * Ersatzabgabe (Malus)
-1
-Die prozentuale Höhe der Ersatzabgabe gemäss § 40d Abs. 1 GesG beträgt 300 %.
-2
-Der Toleranzwert gemäss § 40d Abs. 3 GesG beträgt 5 %.
-3
-Das Departement Gesundheit und Soziales verfügt die Ersatzabgabe pro Kalenderjahr.
 
 1)
 
@@ -523,10 +530,22 @@ Das Departement Gesundheit und Soziales verfügt die Ersatzabgabe pro Kalenderja
 SR 832.112.31
 
 301.111
-4
+2
 
+Ergibt die Berechnung gemäss Absatz 1 einen negativen Wert, ist eine Ersatzabgabe (Malus) gemäss § 29e geschuldet. Bei einem positiven Wert richtet sich der Anspruch auf einen Bonus nach § 29f.
+3
+Ein Ausbildungspunkt entspricht einem Franken.
+§ 29e * Ersatzabgabe (Malus)
+Die prozentuale Höhe der Ersatzabgabe gemäss § 40d Abs. 1 GesG beträgt 300 %.
+2
+Der Toleranzwert gemäss § 40d Abs. 3 GesG beträgt 5 %.
+3
+Das Departement Gesundheit und Soziales verfügt die Ersatzabgabe pro Kalenderjahr.
+4
 Aus den Einnahmen der Ersatzabgaben werden vorab der zum Vollzug der Ausbildungsverpflichtung anfallende Aufwand des Departements Gesundheit und Soziales
 sowie Dritter gemäss § 29i Abs. 1 gedeckt.
+1
+
 § 29f * Bonus und weitere Beiträge
 1
 Die Höhe des Bonus gemäss § 40e Abs. 1 lit. a GesG entspricht der durchschnittlichen Punktedifferenz in Franken gemäss § 29d Abs. 2.
@@ -556,7 +575,12 @@ Das Departement Gesundheit und Soziales setzt eine Steuergruppe ein, die aus je
 einer Vertreterin oder einem Vertreter des Departements Gesundheit und Soziales
 und des Departements Bildung, Kultur und Sport sowie aus je einer Vertreterin oder
 einem Vertreter der Verbände der Leistungserbringer zusammengesetzt ist.
+
+11
+
+301.111
 2
+
 Der Steuergruppe obliegen insbesondere folgende Aufgaben:
 a)
 Beobachtung der Entwicklungen in der Berufsbildung im Gesundheitswesen
@@ -564,21 +588,15 @@ und der Umsetzung der Ausbildungsverpflichtung sowie bei Bedarf Antragstellung a
 b)
 Periodische Überprüfung der Gesundheitsberufe mit Ausbildungsverpflichtung und der Berechnungswerte gemäss den Anhängen 1 bis 3 sowie bei Bedarf Antragstellung zur Änderung an den Regierungsrat,
 c)
-Antragstellung an das Departement Gesundheit und Soziales über die
-Gewährung weiterer Beiträge gemäss § 29f.
+Antragstellung an das Departement Gesundheit und Soziales über die Gewährung weiterer Beiträge gemäss § 29f.
 
-11
-
-301.111
 § 29h * Mitwirkungspflichten der Leistungserbringer
-1
 Die Leistungserbringer sind verpflichtet, dem Departement Gesundheit und Soziales nach dessen Vorgaben die zum Vollzug der Ausbildungsverpflichtung notwendigen Daten unentgeltlich zur Verfügung zu stellen. Sie haben insbesondere folgende
 Datensätze einzureichen:
 a)
 Anzahl beschäftigter Personen (Vollzeitäquivalente) pro Gesundheitsberuf im
 Betrieb des Leistungserbringers beziehungsweise bei Organisationen der
-Krankenpflege und Hilfe zu Hause (Spitex) die jährliche Anzahl Stunden
-gemäss Art. 7a Abs. 1 KLV pro Gesundheitsberuf,
+Krankenpflege und Hilfe zu Hause (Spitex) die jährliche Anzahl Stunden gemäss Art. 7a Abs. 1 KLV pro Gesundheitsberuf,
 b)
 Anzahl geleisteter Ausbildungswochen pro Gesundheitsberuf.
 2
@@ -586,11 +604,18 @@ Erfüllt ein Leistungserbringer trotz Mahnung seine Mitwirkungspflichten nicht
 oder können die zur Berechnung der Soll- beziehungsweise Ist-Ausbildungspunkte
 gemäss § 29b–c notwendigen Daten nicht einwandfrei ermittelt werden, wird eine
 Berechnung nach pflichtgemässem Ermessen vorgenommen. Dabei können Erfahrungszahlen und die Entwicklung in den Vorjahren berücksichtigt werden.
-§ 29i * Datenbearbeitung
 1
+
+§ 29i * Datenbearbeitung
 Das Departement Gesundheit und Soziales kann für die Erhebung und Bearbeitung
 von Daten der Leistungserbringer Dritte beauftragen. Es schliesst mit dem Dritten eine Leistungsvereinbarung ab.
+1
+
+12
+
+301.111
 2
+
 Das Departement Gesundheit und Soziales und der beauftragte Dritte können zur
 Überprüfung der Angaben eines Leistungserbringers insbesondere folgende Daten
 unentgeltlich beiziehen:
@@ -612,13 +637,6 @@ Publikation und Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
 
-1)
-
-12
-
-SAR 301.215
-
-301.111
 Aarau, 11. November 2009
 
 Regierungsrat Aargau
@@ -626,6 +644,10 @@ Landammann
 BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
+
+1)
+
+SAR 301.215
 
 13
 
@@ -653,6 +675,16 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
 
 14
 
@@ -677,6 +709,16 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 § 2 Abs. 1, lit. m)
@@ -699,6 +741,16 @@ Titel 4bis.
 Anhang 1
 Anhang 2
 Anhang 3
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. f)
+§ 2 Abs. 1, lit. n)
+§ 2 Abs. 1, lit. o)
+§ 2 Abs. 1, lit. p)
+§ 3 Abs. 3
+§8
+§ 14a
+§ 14b
+§ 14c
 
 Änderung
 aufgehoben
@@ -718,6 +770,16 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -743,6 +805,16 @@ AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
 
 301.111
 
@@ -751,8 +823,18 @@ Element
 Ingress
 § 1 Abs. 1, lit. c)
 § 1 Abs. 1, lit. d)
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. f)
 § 2 Abs. 1, lit. m)
+§ 2 Abs. 1, lit. n)
+§ 2 Abs. 1, lit. o)
+§ 2 Abs. 1, lit. p)
+§ 3 Abs. 3
+§8
 § 14
+§ 14a
+§ 14b
+§ 14c
 § 28
 § 28 Abs. 5
 Titel 4bis.
@@ -773,8 +855,18 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+02.11.2016
+02.11.2016
 06.11.2013
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
 06.11.2013
+02.11.2016
+02.11.2016
+02.11.2016
 25.06.2014
 25.06.2014
 28.10.2015
@@ -795,8 +887,18 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
 01.09.2014
 01.09.2014
 01.01.2016
@@ -817,8 +919,18 @@ Inkrafttreten
 geändert
 geändert
 eingefügt
+geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 eingefügt
 eingefügt
@@ -839,8 +951,18 @@ AGS Fundstelle
 AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
+AGS 2016/7-37
+AGS 2016/7-37
 AGS 2013/7-21
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
 AGS 2013/7-21
+AGS 2016/7-37
+AGS 2016/7-37
+AGS 2016/7-37
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2015/6-19
