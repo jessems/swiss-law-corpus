@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "731.1"
 title: "Gesetz über die Energienutzung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/731.1/versions/526/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/731.1/versions/1341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18021"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Energienutzung
 
-vom 10.03.2004 (Stand 01.01.2013)
+vom 10.03.2004 (Stand 01.01.2017)
 
 # 1. Allgemeine Bestimmungen
 
@@ -35,6 +35,14 @@ vom 10.03.2004 (Stand 01.01.2013)
 <sup>3</sup> Der Regierungsrat legt die Einzelheiten und bei kleineren Eingriffen die Anforderungen für die neu zu erstellenden Bauteile in der Verordnung fest.
 
 <sup>4</sup> Sind diese Anforderungen nachweislich nur mit einem sehr hohen Aufwand zu erreichen, kann ausnahmsweise davon abgewichen werden.
+
+###### § 2a \* Vorbildfunktion der Elektrizitätsversorgungsunternehmen
+
+<sup>1</sup> Die Elektrizitätsversorgungsunternehmen nehmen ihre Vorbildfunktion wahr, indem sie insbesondere
+
+- 1. den effizienten Energieeinsatz bei der Verteilung, Umformung und Verwendung von Elektrizität fördern,
+- 2. ihr Netz im Zusammenhang mit der verstärkten dezentralen Elektrizitätserzeugung optimieren und
+- 3. gute Anschlussbedingungen für Eigentümer und Betreiber von gemeinschaftlich betriebenen Anlagen zur Produktion von Elektrizität aus erneuerbaren Energien schaffen.
 
 # 2. Fördermassnahmen
 
@@ -178,7 +186,7 @@ vom 10.03.2004 (Stand 01.01.2013)
 
 <sup>1</sup> Scheiden Politische Gemeinden Gebiete aus, für die Fernwärme vorgesehen ist, kann der Anschluss an das Versorgungsnetz vorgeschrieben werden.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Planungs- und Baugesetzes[^1] über den Richtplan oder den Gestaltungsplan.
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Planungs- und Baugesetzes[^1] über die Richt- oder Nutzungsplanung. \*
 
 <sup>3</sup> Für bestehende Bauten oder Anlagen kann der Anschluss nur vorgeschrieben werden, wenn wesentliche Erneuerungen oder Umbauten an bestehenden Heizungsanlagen vorgenommen werden.
 
@@ -224,6 +232,7 @@ ABl. 11/2004
 |---|---|---|---|---|
 | Erlass | 10.03.2004 | 01.04.2005 | Erstfassung | ABl. 11/2004 |
 | § 2 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
+| § 2a | 04.05.2016 | 01.01.2017 | eingefügt | 19/2016 |
 | § 6 Abs. 2, 2. | 08.12.2010 | 01.01.2012 | geändert | 3/2011 |
 | § 6 Abs. 2, 2a. | 08.12.2010 | 01.01.2012 | eingefügt | 3/2011 |
 | § 6 Abs. 3 | 10.09.2008 | 01.01.2009 | eingefügt | 38/2008 |
@@ -239,6 +248,7 @@ ABl. 11/2004
 | § 14a | 27.10.2010 | 06.02.2011 | eingefügt | 44/2010 |
 | § 14b | 27.10.2010 | 06.02.2011 | eingefügt | 44/2010 |
 | § 14c | 27.10.2010 | 06.02.2011 | eingefügt | 44/2010 |
+| § 15 Abs. 2 | 04.05.2016 | 01.01.2017 | geändert | 19/2016 |
 | § 18 | 21.12.2011 | 01.01.2013 | geändert | 1/2012 |
 
 [^1]: 700
