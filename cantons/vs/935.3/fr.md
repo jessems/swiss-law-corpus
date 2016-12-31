@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.3"
 title: "Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/97738/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/97740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19184"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Section 1:
 
 But
 
-Article premier
+Art. 1
 But
 La présente loi a pour but de:
 a) régler toute forme d'exploitation permettant l'hébergement, la restauration
@@ -93,7 +93,10 @@ personnelle et incessible.
 3
 L'autorisation d'exploiter est requise lors de chaque mise en exploitation et
 remise en exploitation des locaux ou emplacements et lors de chaque
-modification de l'autorisation entrée en force.
+modification de l'autorisation entrée en force. En cas de remise en exploitation
+de locaux ou emplacements ou de modification d'une autorisation entrée en
+force, une opposition ne peut être formée qu'en lien avec le motif pour lequel
+une nouvelle procédure de délivrance de l'autorisation est engagée.3
 Art. 5
 Conditions liées aux locaux et emplacements
 Les locaux et emplacements désignés par l'autorisation d'exploiter doivent
@@ -112,17 +115,18 @@ l'hébergement et de la restauration.
 Le requérant doit:
 a) soit avoir réussi l'examen obligatoire des connaissances élémentaires;
 b) soit être au bénéfice d'une formation ou expérience professionnelle
-reconnue
+reconnue.
 3
 Le Conseil d'Etat fixe dans l'ordonnance les exceptions relatives à ces
 conditions.
-4
-Les conditions liées à la personne ne sont pas applicables à l'offre
-occasionnelle de mets et de boissons ainsi qu'à l'offre d'hébergement de faible
-importance.
 
 935.3
--3Art. 7
+-3Les conditions liées à la personne ne sont pas applicables à l'offre
+occasionnelle de mets et de boissons ainsi qu'à l'offre d'hébergement de faible
+importance.
+4
+
+Art. 7
 Retrait de l'autorisation d'exploiter et fermeture
 1
 Le conseil municipal retire l'autorisation d'exploiter lorsque son titulaire ne
@@ -465,15 +469,15 @@ Référendum et entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat fixe la date d'entrée en vigueur.1
+Le Conseil d'Etat fixe la date d'entrée en vigueur.
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 8
 avril 2004.
 Le président du Grand Conseil: Jean-Paul Duroux
 Le chef du Service parlementaire: Claude Bumann
-
-1
-
-Entrée en vigueur le 1er janv. 2005 selon l'arrêté du 3 nov. 2004 (RO/VS 2004, 383)
+Dispositions transitoires de la modification du 12 mai 2016
+Les procédures de délivrance d'autorisations pendantes auprès des autorités
+communales lors de l'entrée en vigueur du présent acte législatif sont traitées
+selon le nouveau droit.
 
 935.3
 -9Intitulé et modifications
@@ -496,6 +500,10 @@ concernant la première phase de l'examen des
 No 41/2014
 tâches et des structures de l'Etat du 12 mars
 2014 (ETS 1), chiff. 11)
+3
+Modification du 12 mai 2016
+BO No 24/2016; BO
+No 50/2016
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -504,3 +512,5 @@ vigueur
 01.01.2005
 01.01.2010
 01.01.2015
+
+01.01.2017
