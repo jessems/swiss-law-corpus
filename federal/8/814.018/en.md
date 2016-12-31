@@ -4,8 +4,8 @@ sr: "814.018"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 lang: "en"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20130301/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20130301-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,19 +14,16 @@ English is not an official language of the Swiss Confederation. This translation
 provided for information purposes only and has no legal force.
 
 Ordinance
-on the Incentive Tax on
-Volatile Organic Compounds
+on the Incentive Tax on Volatile Organic Compounds
 (OVOC)
-of 12 November 1997 (Status as of 1 March 2013)
-
-Please note: this translation does not yet include the amendments of 1.1.2017
+of 12 November 1997 (Status as of 1 January 2017)
 
 The Swiss Federal Council,
-based on Articles 35a and 35c of the Environmental Protection Act
-of 7 October 19831 (EPA),
+based on Articles 35a and 35c of the Environmental Protection Act of
+7 October 19831 (EPA),
 ordains:
 
-Section 1:
+Section 1
 
 General Provisions
 
@@ -59,7 +56,8 @@ Customs legislation applies by analogy to the levying and refund of the tax, and
 the procedure where imports and exports are concerned.
 
 AS 2008 1765
-1 SR 814.01
+1
+SR 814.01
 
 1
 
@@ -67,7 +65,7 @@ AS 2008 1765
 
 Protection of the Ecological Balance
 
-Section 2:
+Section 2
 
 Implementation
 
@@ -145,7 +143,7 @@ Amended by No I of the Ordinance of 11 May 2011, in force since 1 Jan. 2012
 Expression in accordance with No I of the Ordinance of 27 June 2012, in force since
 1 Jan. 2013 (AS 2012 3785). This amendment has been made throughout the text.
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
 814.018
 
@@ -168,14 +166,14 @@ VOC balance sheet or who submit a request for refund.
 
 must be submitted to the implementing authorities on request.
 
-Section 3:
+Section 3
 
 Tax rate
 
 Art. 76
 The tax rate amounts to 3 Swiss francs per kilogram of VOCs.
 
-Section 4:
+Section 4
 
 Exemption from Tax and VOC Balance Sheet
 
@@ -233,7 +231,7 @@ with the preventive emission limits set by Articles 3 and 4 of the OAPC; and
 b.
 
 the air purification plant (APP) used therefor is in a good technical condition
-and is operational for 95 per cent of the operating time.
+and is operational for 95 per cent of the operating time;
 
 c.
 
@@ -299,7 +297,7 @@ Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 March 2013
 Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 March 2013
 (AS 2013 573).
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
 Art. 9b13
 
@@ -354,31 +352,30 @@ a.
 the stationary installation already meets the requirements set out in Annex 3;
 or
 
-b.
-
-the diffuse VOC emissions are reduced in accordance with the measures plan
+b.15 the diffuse VOC emissions are reduced in accordance with the measures plan
 approved by the Directorate General of Customs to the extent that the stationary installation fulfils the requirements set out in Annex 3 by
-31 December 2017 (the operating period) at the latest.
-
+31 December 2022 (the operating period) at the latest.
 2 The
 
 DETEC shall revise Annex 3 and the operating period under paragraph 1
 letter b every five years after consulting the industries and cantons concerned. In
 doing so, it shall take account of technical developments.
-Art. 9d15
+Art. 9d16
 
 Measures plan
 
 1 The measures plan under Article 9c paragraph 1 letter b shall comprise:
-
 13
 14
 15
+16
 
 Inserted by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 (AS 2012 3785).
 Inserted by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 (AS 2012 3785).
+Amended by No I of the DETEC Ordinance of 28 Nov. 2016, in force since 1 Jan. 2017
+(AS 2016 4923).
 Inserted by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 (AS 2012 3785).
 
@@ -407,7 +404,7 @@ the emissions reduction potential of each measure.
 2 It must provide that a minimum of half of the planned emissions reductions are met
 
 in the first three years of its duration.
-Art. 9e16
+Art. 9e17
 
 Application for approval of the measures plan
 
@@ -419,7 +416,7 @@ latest.
 
 tions who must submit a VOC balance sheet under Article 10 must include this with
 the measures plan.
-Art. 9f17
+Art. 9f18
 
 Revision of the measures plan in the case of measures
 with equivalent effect
@@ -432,7 +429,7 @@ measures can be replaced by other measures with at least the equivalent effect.
 2 The application for revision must be submitted to the cantonal authority six months
 
 at the latest before the beginning of the financial year in which it is planned to implement the revised measures plan.
-Art. 9g18
+Art. 9g19
 
 Revision of the measures plan in the event of modifications to the
 stationary installation
@@ -442,9 +439,9 @@ stationary installation
 must be reported to the cantonal authority immediately.
 2 If necessary, the measures plan shall be revised.
 
-16
 17
 18
+19
 
 6
 
@@ -455,9 +452,9 @@ Inserted by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 Inserted by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 (AS 2012 3785).
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
-Art. 9h19
+Art. 9h20
 
 814.018
 
@@ -489,7 +486,7 @@ VOC balance sheet
 
 paragraph 3 letter c or paragraph 4 of the EPA or an authorisation to obtain VOCs
 provisionally exempted from the tax (Art. 21) shall keep VOC accounts and prepare
-a VOC balance sheet.20
+a VOC balance sheet.21
 2 A VOC balance sheet shall contain:
 
 a.
@@ -521,12 +518,13 @@ General of Customs may accept other manners of presentation.
 
 torate General of Customs may grant exceptions to paragraphs 1 and 2.
 
-19
 20
+21
 
 Inserted by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 (AS 2012 3785).
-Amended by No I of the Ordinance of 14 Dec. 1998 (AS 1999 604).
+Amended by No I of the Ordinance of 14 Dec. 1998, in force since 1 Jan. 1999
+(AS 1999 604).
 
 7
 
@@ -534,7 +532,7 @@ Amended by No I of the Ordinance of 14 Dec. 1998 (AS 1999 604).
 
 Protection of the Ecological Balance
 
-Section 5:
+Section 5
 
 Collection of Tax within Switzerland
 
@@ -568,7 +566,7 @@ Tax declaration
 persons who supply VOCs wholesale and possess an authorisation to obtain VOCs
 provisionally exempted from the tax (Art. 21 para. 2) must submit a tax declaration
 to the Directorate General of Customs by the 25th day of the month following the
-origin of the tax demand.21
+origin of the tax demand.22
 2 Persons who are required to pay the tax subsequently in accordance with Article 22
 
 paragraph 2 must submit a tax declaration to the cantonal authorities within six
@@ -582,7 +580,7 @@ Customs may accept other manners of presentation.
 reserve the right of review.
 5 Any person who fails to complete the tax declaration in full or to submit it on time
 
-shall pay interest on the tax due.22
+shall pay interest on the tax due.23
 Art. 14
 
 Calculation of tax
@@ -595,16 +593,17 @@ Tax assessment and payment deadlines
 
 1 The Directorate General of Customs shall assess the amount of tax in a ruling.
 
-21
 22
+23
 
 8
 
 Amended by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 (AS 2012 3785).
-Inserted by No I of the Ordinance of 14 Dec. 1998 (AS 1999 604)
+Inserted by No I of the Ordinance of 14 Dec. 1998, in force since 1 Jan. 1999
+(AS 1999 604)
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
 814.018
 
@@ -640,7 +639,7 @@ by each official act by which the tax demand is made to the tax payer.
 
 year in which it originated.
 
-Section 6:
+Section 6
 
 Refund of Tax
 
@@ -650,7 +649,7 @@ Requirements for refund
 
 1 Tax is refunded only if the entitled persons prove that they have used the VOCs in
 
-such a way that these are exempt from the tax.23
+such a way that these are exempt from the tax.24
 2
 
 Entitled persons must retain all documents necessary for the justification of a
@@ -661,12 +660,12 @@ refund for five years after submitting a refund request.
 foregoing does not apply to refunds of at least 300 Swiss francs for the export of
 VOCs.
 3bis Two or more entitled persons may form a group and submit a joint refund request. The payment of the refund shall be made to the representative designated by
-the group.24
-4 Entitled persons must prove that the tax has been paid.25
+the group.25
+4 Entitled persons must prove that the tax has been paid.26
 
-23
 24
 25
+26
 
 Amended by No I of the Ordinance of 2 April 2008, in force since 1 Jan. 2009
 (AS 2008 1765).
@@ -725,10 +724,10 @@ c.
 any further information required for the calculation of the refund requested
 by the Directorate General of Customs.
 
-Section 7:
-Obtaining VOCs provisionally exempt from Tax (Procedure for Formal
-Commitment)26
-Art. 2127
+Section 7
+Obtaining VOCs provisionally exempt from Tax
+(Procedure for Formal Commitment)27
+Art. 2128
 
 Authorisation
 
@@ -738,18 +737,18 @@ sionally exempt from tax provided that they undertake:
 a.
 
 to use or handle at least 50 t of VOCs per annum in such a way that they are
-not released to the environment or
+not released to the environment; or
 
 b.
 
-to export at least 50 t of VOCs per annum.28
+to export at least 50 t of VOCs per annum.29
 
-1a …29
+1a …30
 
-26
 27
 28
 29
+30
 
 10
 
@@ -762,7 +761,7 @@ Amended by No I of the Ordinance of 26 June 2002, in force since 1 Dec. 2002
 Inserted by No I of the Ordinance of 4 Dec. 2000 (AS 2000 3049). Repealed by No I of
 the Ordinance of 27 June 2012, with effect from 1 Jan. 2013 (AS 2012 3785).
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
 814.018
 
@@ -781,17 +780,17 @@ they use at least 1 tonne of this substance each year; and
 c.
 
 due to chemical transformation caused by the process for using the substance, on average no more than 2 per cent of the substance is released to the
-environment.30
+environment.31
 
 2 Authorisation may also be granted to persons who deal wholesale in VOCs and
 
-prove average stocks of at least 50 t of VOCs.31
+prove average stocks of at least 50 t of VOCs.32
 3 The formal commitment or the proof must be submitted to the Directorate General
 
 of Customs.
 4 The Directorate General of Customs shall maintain a public register of persons who
 
-have been authorised to acquire provisionally exempted VOCs.32
+have been authorised to acquire provisionally exempted VOCs.33
 Art. 22
 
 Account
@@ -802,26 +801,26 @@ the cantonal authorities no later than six months after the end of the financial
 2 For VOCs used in such a way that they are not exempt from tax, payments of the
 
 tax must be made subsequently.
-3.…33
+3.…34
 4 Documents relating to the procedure for obtaining VOC provisionally exempt from
 
-tax must be retained for five years after submission of the VOC balance sheet.34
-Art. 22a35
+tax must be retained for five years after submission of the VOC balance sheet.35
+Art. 22a36
 
 Correcting the customs declaration
 
 Any person required to make a customs declaration who applies for a new customs
 assessment in accordance with Art. 34 paragraph 3 of the Customs Act of 18 March
-200536 must prove that an authorisation to obtain VOCs provisionally exempt from
+200537 must prove that an authorisation to obtain VOCs provisionally exempt from
 tax existed at the time of the original customs declaration.
 
-30
 31
 32
 33
 34
 35
 36
+37
 
 Inserted by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 (AS 2012 3785).
@@ -831,15 +830,16 @@ Inserted by No I of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
 (AS 2012 3785).
 Repealed by No I of the Ordinance of 2 April 2008, in force since 1 June 2008
 (AS 2008 1765)
-Amended by No I of the Ordinance of 14 Dec. 1998 (AS 1999 604).
+Amended by No I of the Ordinance of 14 Dec. 1998, in force since 1 Jan. 1999
+(AS 1999 604).
 Inserted by Annex 4 No. 43 of the Customs Ordinance of 1 Nov. 2006, in force since
-1 May 2007 (SR 631.01)
+1 May 2007 (AS 2007 1469)
 SR 631.0
 
 11
 
 814.018
-Art. 22b37
+Art. 22b38
 
 Protection of the Ecological Balance
 
@@ -862,11 +862,11 @@ submission being made, the Directorate General of Customs shall assess the tax d
 in accordance with due discretion and taking account of outgoings taxed in previous
 years.
 
-Section 8:
+Section 8
 
 Distribution of Revenue from the Tax
 
-Art. 2338
+Art. 2339
 1 The insurers shall distribute the revenue from the tax to the population as instructed
 
 by and under the supervision of the Federal Office.
@@ -880,21 +880,21 @@ cember including interest.
 
 a.
 
-insurers providing mandatory health insurance in accordance with the Federal Act of 18 March 199439 on Health Insurance (HIA);
+insurers providing mandatory health insurance in accordance with the Federal Act of 18 March 199440 on Health Insurance (HIA);
 
 b.
 
 the military insurance fund in accordance with the Federal Act of 19 June
-199240 on Military Insurance (MIA).
+199241 on Military Insurance (MIA).
 
 5 The insurers shall distribute the annual revenue in equal parts to all those who, in
 
 the year of distribution:
 
-37
 38
 39
 40
+41
 
 12
 
@@ -913,35 +913,31 @@ exception of para. 7 first sentence, in force since 1 Jan. 2011 (AS 2011 1951).
 SR 832.10
 SR 833.1
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
 814.018
 
 6 Persons who are insured for only part of the distribution year shall be entitled to a
 
-deduction pro rata temporis.41
+deduction pro rata temporis.42
 7 The insurers shall offset the amounts against the premiums due in the distribution
 
-year.42
-Art. 23a43
+year.43
+Art. 23a44
 
-Organisation
+Disbursement to the insurers
 
-1 Each insurer shall notify the Federal Office of Public Health by 20 March of the
+1 The annual revenue shall be disbursed to the insurers proportionately by 30 June of
 
-year of distribution of:
-a.
+each distribution year.
+2 The share paid to each insurer is calculated on the basis of the number of persons
 
-the number of persons that it insures who fulfil the conditions set out in Article 23 paragraph 5 as of 1 January of the year of distribution;
+that it has insured who meet the requirements of Article 23 paragraph 5 on 1 January
+of the distribution year.
+3 The difference between the share disbursed and the sum of the amounts actually
 
-b.
-
-the total of the amounts actually distributed in the previous year.
-
-2 The insurers shall inform the insured persons of the amount to be distributed when
-
-giving notice of the new premium for the year of distribution.
-Art. 23b44
+distributed will in each case be settled in the following year.
+Art. 23b45
 
 Organisation
 
@@ -950,7 +946,8 @@ Organisation
 March of the distribution year:
 a.
 
-the number of persons that it insures that meet the requirements of Article 23 paragraph 5 as of 1 January of the distribution year;
+the number of persons that it insures that meet the requirements of Article 23
+paragraph 5 as of 1 January of the distribution year;
 
 b.
 
@@ -959,30 +956,30 @@ the sum actually distributed in the previous year.
 2 The insurers shall inform the insured persons of the amount to be distributed when
 
 notifying them of the new premium for the distribution year.
-Art. 23c45
+Art. 23c46
 Compensation for the insurers
 Compensation for the insurers is governed by Article 123 of the CO2 Ordinance of
-30 November 201246.
+30 November 201247.
 
-41
 42
 43
 44
 45
-
 46
 
+47
+
 Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013
 (AS 2012 7005).
 Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013
 (AS 2012 7005).
-Inserted by No I of the Ordinance of 11 May 2011, in force since 1 Jan. 2012
-(AS 2011 1951).
+Inserted by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013
+(AS 2012 7005).
 Originally Art. 23a. Inserted by No I of the Ordinance of 11 May 2011, in force since
 1 Jan. 2012 (AS 2011 1951).
-Originally Art. 23b. Inserted by No I of the Ordinance of 11 May 2011, in force since
-1 Jan. 2012 (AS 2011 1951).Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012,
-in force since 1 Jan. 2013 (AS 2012 7005).
+Originally Art. 23b. Inserted by No I of the Ordinance of 11 May 2011 (AS 2011 1951).
+Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013
+(AS 2012 7005).
 SR 641.711
 
 13
@@ -991,7 +988,7 @@ SR 641.711
 
 Protection of the Ecological Balance
 
-Section 9:
+Section 9
 
 Final Provisions
 
@@ -1006,30 +1003,30 @@ Art. 25
 Commencement and first levy of incentive tax
 
 1 This Ordinance comes into force on 1 January 1998.
-2 The incentive tax shall be levied for the first time on 1 January 2000.47
+2 The incentive tax shall be levied for the first time on 1 January 2000.48
 
-Transitional Provision to the Amendment of 27 June 201248
+Transitional Provision to the Amendment of 27 June 201249
 Applications for the approval of a measures plan with a view to obtaining a tax
 exemption for 2013 must be submitted by 30 April 2013 at the latest.
 
-47
 48
+49
 
 14
 
-Amended by No I of the Ordinance of 14 Dec. 1998 (AS 1999 604)
+Amended by No I of the Ordinance of 14 Dec. 1998, in force since 1 Jan. 1999
+(AS 1999 604)
 AS 2012 3785
 
+Incentive Tax on Volatile Organic Compounds. Ordinance
+
 814.018
-
-Incentive Tax on Volatile Organic Compounds
-
-Annex 149
-(Art. 2 Letter a)
+Annex 150
+(Art. 2 let. a)
 
 Positive List of Substances (Volatile Organic Compounds (VOCs)
 subject to the Tax)
-Customs Tariff No50
+Customs Tariff No51
 
 2914.1100
 2707.5090
@@ -1052,39 +1049,39 @@ ex 2932.2000
 2902.1190
 ex 2914.2200
 ex 2902.9099 + ex 3805.9000
-49
 
 50
+
+51
 *
 
 Substance(s)/Group(s) of Substances
 
-CAS No.
+CAS No
 
 acetone
-aromatic hydrocarbon mixtures (including
-solvent naphtha)*
+aromatic hydrocarbon mixtures
+(including solvent naphtha)*
 benzene
 benzyl acetate
 bis(2-ethoxyethyl) ether
-(diethylene glycol diethyl ether,
-diethyl diglycol)
+(diethylene glycol diethyl ether, diethyl diglycol)
 bis(2-methoxyethyl) ether
-(diethylene glycol dimethyl ether,
-(dimethyl diglycol)
+(diethylene glycol dimethyl ether, (dimethyl
+diglycol)
 n-butane
 butane-1-ol (n-butyl alcohol)
 butane-2-ol (sec-butyl alcohol)
 2-n-butoxyethanol
 (ethylene glycol monobutyl ether, butyl glycol)
 2-(2-n-butoxyethoxy) ethanol
-(diethylen glycol monobutyl ether,
-butyl diglycol)
-2-n-butoxyethyl acetate (ethylene glycol
-monobutyl ether acetate, butyl glycol acetate)
+(diethylen glycol monobutyl ether, butyl diglycol)
+2-n-butoxyethyl acetate
+(ethylene glycol monobutyl ether acetate, butyl
+glycol acetate)
 butoxypropanols (mixture of isomers)
-1-n-butoxypropan-2-ol (propylene glycol
-monobutyl ether)
+1-n-butoxypropan-2-ol
+(propylene glycol monobutyl ether)
 1-tert-butoxypropan-2-ol
 n-butyl acetate
 4-butyrolactone
@@ -1116,11 +1113,9 @@ various
 108-94-1
 99-87-6
 
-Amended by No II of the Ordinance of 2 April 2008 (AS 2008 1765 3433). Revised in
-accordance with Annex 3 No 16 of the Ordinance of 22 June 2011 on the Amendment of
-the Customs Tariff, in force since 1 Jan. 2012 (AS 2011 3331) und by No II para. 1 of the
-Ordinance of 27 June 2012, in force since 1 Jan. 2013
-(AS 2012 3785).
+Amended by No II of the Ordinance of 2 April 2008 (AS 2008 1765). Revised in accordance with Annex 3 No 16 of the Ordinance of 22 June 2011 on the Amendment of the
+Customs Tariff (AS 2011 3331) and by No II para. 1 of the Ordinance of 27 June 2012, in
+force since 1 Jan. 2013 (AS 2012 3785).
 SR 632.10 Annex
 Fractions boiling at or below 240°C.
 
@@ -1128,7 +1123,7 @@ Fractions boiling at or below 240°C.
 
 814.018
 
-Customs Tariff No50
+Customs Tariff No51
 
 2903.1200
 ex 2909.1999
@@ -1170,14 +1165,14 @@ Protection of the Ecological Balance
 
 Substance(s)/Group(s) of Substances
 
-CAS No.
+CAS No
 
 dichloromethane (methylene chloride)
 
 75-09-2
 
-1,2-diethoxyethane (ethylene glycol diethyl
-ether, diethyl glycol)
+1,2-diethoxyethane
+(ethylene glycol diethyl ether, diethyl glycol)
 diethyl ether
 diisopropyl ether
 (2-isopropoxypropane)
@@ -1190,12 +1185,13 @@ Dipropylene glycol(mono)methylether
 di-n-propyl ether (propyl ether)
 acetic acid
 acetic anhydride
-ethanol, other than distilled liquids that are not
-for drinking or consumption (Art. 31 Alcohol
-Act)
-2-ethoxyethanol (ethylene glycol monoethyl
-ether, ethyl glycol)
-1-ethoxypropan-2-ol (propylene glycolmonoethyl ether)
+ethanol,
+other than distilled liquids that are not for
+drinking or consumption (Art. 31 Alcohol Act)
+2-ethoxyethanol
+(ethylene glycol monoethyl ether, ethyl glycol)
+1-ethoxypropan-2-ol
+(propylene glycolmonoethyl ether)
 ethyl acetate
 ethyl benzene
 ethyl formate
@@ -1207,7 +1203,7 @@ hexan-1-ol
 (Diacetone alcohol)
 isobutyl acetate
 isopropyl acetate
-light oils and preparations *
+light oils and preparations*
 d-limonene ((R)-p-mentha-1,8-dien)
 dl-limonene ((RS)-p-mentha-1,8-dien)
 l-limonene ((S)-p-mentha-1,8-dien)
@@ -1252,24 +1248,18 @@ various
 108-65-6
 109-86-4
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
-814.018
-
-Customs Tariff No50
+Customs Tariff No51
 
 Substance(s)/Group(s) of Substances
 
-CAS No.
-
 ex 2915. 3980
 
-2-methoxy ethyl acetate (methyl glycol acetate)
+2-methoxy ethyl acetate
+(methyl glycol acetate)
 1-methoxypropan-2-ol
 (propylene glycol monomethyl ether)
-
-110-49-6
-
 methyl acetate
 2-methyl butane (i-pentane)
 methylcyclohexane
@@ -1288,19 +1278,10 @@ pentan-2-ol (sec-amyl alcohol)
 pentanol (mixed isomers)
 petroleum ether and petroleum spirits
 (mainly non-aromatic hydrocarbon mixtures)
-petroleum (mainly non-aromatic hydrocarbon
-mixtures)*
-
-79-20-9
-78-78-4
-108-87-2
-78-93-3
-107-31-3
-107-83-5
-108-10-1
+petroleum
+(mainly non-aromatic hydrocarbon mixtures)*
 
 ex 2909.4999
-
 ex 2915.3980
 ex 2901.1099
 ex 2902.1999
@@ -1322,14 +1303,14 @@ ex 2905.1290
 ex 2905.1290
 ex 2909.4480
 ex 2915.3980
-2902.5000
 2903.2300
 2932.1100
 2707.2090 + 2902.3090
 2903.2200
 ex 2902.9099
 2710.1292
-
+2902.4190
+2902.4290
 *
 
 propane
@@ -1339,17 +1320,30 @@ propan-2-ol
 2-propoxyethanol
 (ethylene glycol monopropyl ether, propylglycol)
 n-propyl acetate
-styrene
 tetrachlorethylene (perchlorethylene, PER)
 tetrahydrofuran (oxolan)
 toluene
 trichlorethylene
 trimethylbenzenes
 (1,2,3-, 1,2,4- and 1,3,5-trimethylbenzene)
-white spirits (mainly non-aromatic hydrocarbon mixtures)*
+white spirits
+(mainly non-aromatic hydrocarbon mixtures)*
+o-xylene
+m-xylene
 
+814.018
+
+CAS No
+
+110-49-6
 107-98-2
-
+79-20-9
+78-78-4
+108-87-2
+78-93-3
+107-31-3
+107-83-5
+108-10-1
 75-28-5
 78-83-1
 872-50-4
@@ -1364,7 +1358,6 @@ various
 67-63-0
 2807-30-9
 109-60-4
-100-42-5
 127-18-4
 109-99-9
 108-88-3
@@ -1373,6 +1366,8 @@ various
 95-63-6
 108-67-8
 various
+95-47-6
+108-38-3
 
 Fractions boiling at or below 240°C.
 
@@ -1380,10 +1375,8 @@ Fractions boiling at or below 240°C.
 
 814.018
 
-Customs Tariff No50
+Customs Tariff No51
 
-2902.4190
-2902.4290
 2902.4390
 2707.3090 + 2902.4490
 
@@ -1393,28 +1386,23 @@ Protection of the Ecological Balance
 
 Substance(s)/Group(s) of Substances
 
-CAS No.
+CAS No
 
-o-xylene
-m-xylene
 p-xylene
 xylenes (mixtures of isomers)
 
-95-47-6
-108-38-3
 106-42-3
 various
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
 814.018
-Annex 251
+Annex 252
 (Art. 2 let. b)
 
 Positive List of Products (Volatile Organic Compounds (VOCs)
 subject to the Tax)
-Customs Tariff
-No52
+Customs Tariff No53
 
 Product(s)/Group(s) of Products
 
@@ -1422,14 +1410,13 @@ ex 2207.
 
 Undenatured ethyl alcohol of an alcoholic content of 80 % vol or higher;
 ethyl alcohol or other spirits, denatured of any strength; not for consumption
-– undenatured ethyl alcohol of an alcoholic strength of 80 % vol
-or higher
+– undenatured ethyl alcohol of an alcoholic strength of 80 % vol or higher
 – ethyl alcohol and spirits, denatured, of any strength
 Undenatured ethyl alcohol of an alcoholic strength of less than 80 % vol;
 spirits, liqueurs and other spirit beverages; not for consumption
 – other:
-– – undenatured ethyl alcohol of an alcoholic strength by volume
-of less than 80 % vol.
+– – undenatured ethyl alcohol of an alcoholic strength by volume of less
+than 80 % vol.
 Vinegar and substitutes for vinegar obtained from acetic acid, not for
 consumption
 Petroleum oils and oils obtained from bituminous minerals, other than
@@ -1438,8 +1425,8 @@ weight 70% or more of petroleum oils or of oils obtained from bituminous
 minerals, these oils being the basic constituents of the preparations, other
 than those that contain biodiesel and other than waste oils:
 – for other uses:
-– – mixed mineral oil distillates of which at least 20 % vol distils
-at under 300°C
+– – mixed mineral oil distillates of which at least 20 % vol distils at under
+300°C
 – – other distillates and substances
 Petroleum oils and oils obtained from bituminous minerals, other than
 crude; preparations not elsewhere specified or included, containing by
@@ -1452,14 +1439,18 @@ Petroleum gases and other gaseous hydrocarbons:
 – – other
 – – – other
 Bituminous mixtures based on natural asphalt, on natural bitumen, on
-petroleum bitumen, on mineral tar or on mineral tar pitch
-(e.g. asphalt mix, cutback bitumen)
+petroleum bitumen, on mineral tar or on mineral tar pitch (e.g. asphalt mix,
+cutback bitumen)
+Tanning extracts of vegetable origin; tannins and their salts, ether, ester
+and other derivatives:
+– Quebracho extract
+– Mimosa extract
 
 1000
 2000
 ex 2208.
 9010
-ex 2209. 0000
+ex 2209.0000
 2710.
 
 1994
@@ -1468,31 +1459,28 @@ ex 2209. 0000
 2090
 2711
 1990
-2715. 0000
-
-51
-
+2715.0000
+3201.
+1000
+2000
 52
+
+53
 
 Amended by No II of the Ordinance of 2 April 2008 (AS 2008 1765 3433). Revised in
 accordance with Annex 3 No 16 of the Ordinance of 22 June 2011 on the Amendment of
-the Customs Tariff, in force since 1 Jan. 2012 (AS 2011 3331) und by No II para. 2 of the
-Ordinance of 27 June 2012, in force since 1 Jan. 2013
-(AS 2012 3785).
+the Customs Tariff (AS 2011 3331), No II para. 2 of the Ordinance of 27 June 2012, AS
+2012 3785), by Annex 3 No 10 of the Ordinance of 10 June 2016 on the Amendment of
+the Customs Tariff (AS 2016 2445) and Annex 2 No 6 of the Ordinance of 29 June 2016
+on the Amendment of the Customs Tariff, in force since 1 Jan. 2017 (AS 2016 2647).
 SR 632.10 Annex
 
 19
 
 814.018
 
-Protection of the Ecological Balance
+Customs Tariff No53
 
-Customs Tariff
-No52
-
-3201.
-1000
-2000
 9000
 3202.
 1000
@@ -1501,8 +1489,6 @@ No52
 0010
 0090
 3204.
-
-.
 
 1100
 1210
@@ -1516,24 +1502,25 @@ No52
 1910
 1990
 2000
-
 9010
 9090
-3205. 0000
+3205.0000
 3206.
 
 1100
 1900
 2000
+4100
+4200
+4900
+5000
 
 20
 
+Protection of the Ecological Balance
+
 Product(s)/Group(s) of Products
 
-Tanning extracts of vegetable origin; tannins and their salts, ether, ester
-and other derivatives:
-– Quebracho extract
-– Mimosa extract
 – other
 Synthetic organic tanning substances; inorganic tanning substances;
 tanning preparations, whether or not containing natural substances; enzymatic preparations for pretanning:
@@ -1557,15 +1544,15 @@ thereon; mordant dyes and preparations based on these dyes:
 – – – products listed in Part 1b
 – – – other
 – – direct dyes and preparations based thereon
-– – vat dyes (including those usable in that state as pigments)
-and preparations based thereon.
+– – vat dyes (including those usable in that state as pigments) and preparations based thereon.
 – – reactive dyes and preparations based thereon.
 – – pigments and preparations based thereon.
-– – other, including mixtures of dyes of at least two subheadings
-Nos. 3204.11 to 3204.19:
+– – other, including mixtures of dyes of at least two subheadings Nos.
+3204.11 to 3204.19:
 – – – products listed in Part 1b
 – – – other
-– Synthetic organic products of a kind used in fluorescent brightening agents
+– Synthetic organic products of a kind used in fluorescent brightening
+agents
 – other:
 – – products listed in Part 1b
 – – other
@@ -1575,21 +1562,20 @@ other dyes; preparations as specified in Note 3 to this Chapter, other than
 those of heading Nos. 3203, 3204 or 3205; inorganic products of a kind
 used in luminophores, whether or not chemically defined:
 – pigments and preparations based on titanium dioxide:
-– – containing 80 % or more by weight of titanium dioxide
-calculated on the dry weight.
+– – containing 80 % or more by weight of titanium dioxide calculated on
+the dry weight.
 – – other
 – pigments and preparations based on chromium compounds
 – other dyes and other preparations:
+– – ultramarine and preparations based thereon
+– – lithopone and other pigments and preparations based on zinc sulphide
+– – other
+– inorganic products of a kind used as luminophores
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
-Customs Tariff
-No52
+Customs Tariff No53
 
-4100
-4200
-4900
-5000
 3207.
 
 1000
@@ -1603,8 +1589,8 @@ No52
 3209.
 1000
 9000
-3210. 0000
-3211. 0000
+3210.0000
+3211.0000
 3212.
 
 1000
@@ -1619,16 +1605,14 @@ No52
 1100
 1900
 9000
+9010
+
+9090
 
 814.018
 
 Product(s)/Group(s) of Products
 
-– – ultramarine and preparations based thereon
-– – lithopone and other pigments and preparations based on zinc
-sulphide
-– – other
-– inorganic products of a kind used as luminophores
 Prepared pigments, prepared opacifiers and prepared dyes, vitrifiable
 enamels and glazes, engobes (slips), liquid lustres and similar preparations
 of a kind used in ceramic, enamelling or glass industry; glass frit and other
@@ -1660,23 +1644,24 @@ forms or packaging.
 – colours in sets
 – other
 Glaziers’ putty, grafting putty and other mastics; painters’ fillings, nonrefractory surfacing preparations of a kind used for masonry work:
-– glaziers’ putty, grafting putty and other mastics; painters’
-fillings
+– glaziers’ putty, grafting putty and other mastics; painters’ fillings
 – other
 Printing ink, writing or drawing ink or other inks, whether or not concentrated or solid:
 – printing ink:
 – – black
 – – other
 – other
+Ink cartridges (with or without integrated print head) intended to be
+inserted into devices Nos 8443.31, 8443.32 or 8443.39 and containing
+mechanical or electrical components; solid ink in processed blocks for
+inserting into devices Nos 8443.31, 8443.32 or 8443.39
+– other
 
 21
 
 814.018
 
-Protection of the Ecological Balance
-
-Customs Tariff
-No52
+Customs Tariff No53
 
 3301.
 
@@ -1693,7 +1678,7 @@ No52
 3302.
 
 9000
-3303. 0000
+3303.0000
 3304.
 1000
 2000
@@ -1701,12 +1686,10 @@ No52
 9100
 9900
 3305.
-
 1000
 2000
 3000
 9000
-
 3306.
 1000
 2000
@@ -1714,6 +1697,8 @@ No52
 9090
 
 22
+
+Protection of the Ecological Balance
 
 Product(s)/Group(s) of Products
 
@@ -1730,12 +1715,9 @@ terpenic by-products of the deterpination of essential oils; aqueous distillates
 – – other mint oils
 – – other:
 – – – eucalyptus and sandalwood oils
-– – – anise, bay, camphor, ylang-ylang, caraway, spruce needle,
-geranium, guaiac wood, gurjun balm, kabriuva wood, lavenderand hybrid lavender-, lemongrass, litsea cubeba, clove,
-palmarosa, petitgrain, patchouli, ruta, rosewood
-(including Mexican linaloe oil), rosemary, sassafras,
-shiu (ho), spike, star anise, thyme, vetiver, juniper-,
-wormwood, cedarwood, cinnamon, citronella oils
+– – – anise, bay, camphor, ylang-ylang, caraway, spruce needle, geranium, guaiac wood, gurjun balm, kabriuva wood, lavender- and hybrid lavender-, lemongrass, litsea cubeba, clove, palmarosa,
+petitgrain, patchouli, ruta, rosewood (including Mexican linaloe
+oil), rosemary, sassafras, shiu (ho), spike, star anise, thyme, vetiver, juniper-, wormwood, cedarwood, cinnamon, citronella oils
 – – – other
 – – other:
 – – other
@@ -1766,10 +1748,9 @@ and creams; yarn used to clean the teeth (floss), in individual retail packaging
 – – dental fixative pastes
 – – other
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
-Customs Tariff
-No52
+Customs Tariff No53
 
 3307.
 
@@ -1810,7 +1791,7 @@ whether or not perfumed or having disinfectant properties:
 – perfumed bath salts and other bath preparations
 – preparations for perfuming or deodorizing rooms, including odoriferous
 preparations used during religious rites:
-– – “Agarbatti” and other odoriferous preparations which operate by
+– – «Agarbatti» and other odoriferous preparations which operate by
 burning
 – – other
 – other:
@@ -1832,7 +1813,7 @@ nonwovens, impregnated, coated or covered with soap or detergent:
 liquid or cream, and for retail sale, whether or not containing soap
 Organic surface-active agents (other than soap); organic surface-active
 agents surface-active agents and washing preparations (including auxiliary
-washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading No. 3401; with the exception of
+washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading No 3401; with the exception of
 conditioned textile detergents with the tariff numbers 3402.2000/9000.
 – organic surface-active agents, whether or not put up for retail sale:
 – – anionic:
@@ -1853,15 +1834,13 @@ release preparations, based on lubricants) and preparations of a kind used
 for the oil or grease treatment of textile materials, leather, fur skins or
 other materials, but excluding preparations containing, as basic constituents, 70% or more by weight of petroleum oils or oils obtained from
 bituminous materials:
+– containing petroleum oils or oils obtained from bituminous materials:
 
 23
 
 814.018
 
-Protection of the Ecological Balance
-
-Customs Tariff
-No52
+Customs Tariff No53
 
 1100
 1900
@@ -1877,9 +1856,8 @@ No52
 3506.
 1000
 
-9110
-9120
-9190
+9130
+9180
 9910
 9990
 3707.
@@ -1892,13 +1870,16 @@ No52
 9000
 3808.
 
-5010
+5200
+5900
+6100
 
 24
 
+Protection of the Ecological Balance
+
 Product(s)/Group(s) of Products
 
-– containing petroleum oils or oils obtained from bituminous materials:
 – – preparations to treat textile materials, leather, fur skins or other
 materials.
 – – other
@@ -1910,7 +1891,7 @@ Polishes and creams for footwear, furniture, floors, coachwork, glass or
 metal, scouring pastes and powders and similar preparations (whether or
 not in the form of paper, wadding, felt, nonwovens, cellular plastics or
 cellular rubber, or impregnated, coated or covered with such preparations),
-excluding waxes of heading No. 3404:
+excluding waxes of heading No 3404:
 – polishes, creams and similar preparations for footwear or leather
 – polishes, creams and similar preparations for maintenance of wooden
 furniture floors or other woodwork
@@ -1924,10 +1905,10 @@ sale as glues or adhesives, not exceeding a net weight of 1 kg:
 – products suitable for use as glues or adhesives put up for retail sale as
 glues or adhesives, not exceeding a net weight of 1 kg
 – other:
-– – adhesives based on rubber or plastics (including artificial
-resins):
-– – – in organic solvents
-– – – in water
+– – adhesives based on rubber or plastics (including artificial resins):
+– – – transparent adhesive films and curable transparent liquid adhesives
+of the type used exclusively or primarily in the manufacture of flat
+screens or touch-sensitive screens
 – – – other
 – – other:
 – – – for animal feed
@@ -1949,22 +1930,25 @@ and plant-growth regulators, disinfectants and similar products, put up in
 forms or packings for retail sale or as preparations or articles (for example,
 sulphur-treated bands, wicks and candles, and flypapers):
 – goods indicated in sub-number Note 1 to this Chapter:
-– – with a basis of sulphur or copper compounds
+– – DDT (ISO) (Clofenotane (INN)), in forms with a net weight not
+exceeding 300 g
+– – other
+– goods indicated in sub-number Note 2 to this Chapter:
+– – in forms with a net weight not exceeding 300 g
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
-Customs Tariff
-No52
+Customs Tariff No53
 
-5090
-9110
-9190
-9210
-9290
-9310
-9390
+6900
+9120
+9180
+9220
+9280
+9320
+9380
 9410
-9490
+9480
 9900
 3809.
 
@@ -1986,23 +1970,26 @@ No52
 9000
 3817.
 0090
-3820. 0000
+3820.0000
 3824.
+
+1010
+1090
+3000
 
 814.018
 
 Product(s)/Group(s) of Products
 
 – – other
-– other:
+– other
 – – insecticides:
-– – – with a basis of sulphur or copper compounds
+– – with a basis of sulphur or copper compounds
 – – – other
 – – fungicides:
 – – – with a basis of sulphur or copper compounds
 – – – other
-– – herbicides, anti-sprouting products and plant growth regula
-tors:
+– – herbicides, anti-sprouting products and plant growth regulators:
 – – – with a basis of sulphur or copper compounds
 – – – other
 – – disinfectants:
@@ -2037,101 +2024,97 @@ substance
 – – other
 – other
 Mixed alkylbenzenes and mixed alkylnaphthalenes, other than those of
-heading No. 2707 or 2902:
+heading No 2707 or 2902:
 – other
 Anti-freezing preparations and prepared de-icing
 Prepared binders for foundry moulds or cores; chemical products and
 preparations of the chemical or allied industries (including those consisting
 of mixtures of natural products), not elsewhere specified or included:
 – prepared binders for foundry moulds or cores:
+– – for animal feeding
+– – other
+– non-agglomerated metal carbides mixed together or with metal binder
 
 25
 
 814.018
 
-Protection of the Ecological Balance
+Customs Tariff No53
 
-Customs Tariff
-No52
-
-1010
-1090
-3000
 4000
 5000
 6000
 7100
-
 7200
 7300
 7400
-
 7500
 7600
 7700
 7800
 7900
-
 8100
 8200
 8300
+8400
 
-9011
-9019
+8500
+8600
+8700
+8800
+9100
 
+9911
+9919
+9991
+9999
 3825.
-
-9091
-9098
 
 1000
 2000
 3000
 4100
 4900
-5000
 
 26
 
+Protection of the Ecological Balance
+
 Product(s)/Group(s) of Products
 
-– – for animal feeding
-– – other
-– non-agglomerated metal carbides mixed together or with metal
-binder
 – prepared additives for cement, mortars or concretes
 – non-refractory mortars and concretes
-– sorbitol other than that of subheading No. 2905.44
-– mixtures containing halogenated derivatives of methane, ethane
-or propane:
-– – containing chlorinated fluorocarbons (CFC), including
-partially halogented fluorochlorocarbons (HCFC), perfluori
-nated hydrocarbons or partially fluorinated hydrocarbons
-(PFH)
-– – containing bromochlorodifluoromethane, bromotrifluoro
-methane or dibromotetrafluorethane
+– sorbitol other than that of subheading No 2905.44
+– mixtures containing halogenated derivatives of methane, ethane or
+propane:
+– – containing chlorinated fluorocarbons (CFC), including partially
+halogented fluorochlorocarbons (HCFC), perfluorinated hydrocarbons or partially fluorinated hydrocarbons (PFH)
+– – containing bromochlorodifluoromethane, bromotrifluoromethane or
+dibromotetrafluorethane
 – – containing partially halogenated bromo-fluorocarbons
-– – containing partially halogenated chlorofluorocarbons
-(HCFC), including perfluorinated hydrocarbons (PFH) or
-partially fluorinated hydrocarbons, but not containing fluor
-chlorocarbons (CFC)
+– – containing partially halogenated chlorofluorocarbons (HCFC),
+including perfluorinated hydrocarbons (PFH) or partially fluorinated
+hydrocarbons, but not containing fluor chlorocarbons (CFC)
 – – containing carbon tetrachloride
 – – containing 1,1,1-trichlorethane (methyl chloroform)
-– – containing bromomethane (methyl bromide) or bromo
-chloromethane
-– – containing perfluorinated hydrocarbons (PFH) or partially
-fluorinated hydrocarbons (HFC), but not containing
-fluorochlorocarbons (CFC) or partially halogented fluorcarbons (HCFC)
+– – containing bromomethane (methyl bromide) or bromo chloromethane
+– – containing perfluorinated hydrocarbons (PFH) or partially fluorinated
+hydrocarbons (HFC), but not containing fluorochlorocarbons (CFC)
+or partially halogented fluorcarbons (HCFC)
 – – other
-– mixtures and preparations containing oxirane (ethylene oxide),
-polybrominated biphenyls (PBB), polychlorinated biphenyls (PCB),
-polychlorinated terphenyles(PCT) or tris(2,3-dibrompropyl)phosphate:
 – – containing oxirane (ethylene oxide)
 – – containing polychlorinated biphenyls (PCB), polychlorinated terphenyls (PCT) or polybrominated biphenyls (PBB)
 – – containing tris(2,3-dibrompropyl) phosphate
+– – containing aldrin (ISO), camphochlor (ISO) (toxaphene), chlordane
+(ISO), chlordecone (ISO), DDT (ISO) (clofenotane (INN), 1,1,1trichloro-2,2-bis(p-chlorophenyl)ethane), dieldrin (ISO, INN), endosulfan (ISO), endrin ISO), heptachlor (ISO) or mirex (ISO)
+– – containing 1,2,3,4,5,6-hexachlorocyclohexane (HCH (ISO)), including lindane (ISO, INN)
+– – containing pentachlorobenzene (ISO) or hexachlorobenzene (ISO)
+– – containing perfluorooctansulfonic acid, ist salts, perfluorooctansulfonamide or perfluorooctansulfonyl fluoride
+– – containing tetra-, penta-,hexa-, hepta-or octabromodiphenyl ether
 – other:
-– – preparations for pharmaceutical use, preparations for food
-stuffs:
+– – mixtures and preparations consisting primarily of (5-ethyl-2-methyl2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl-methyl methylphosphonate and bis [(5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5yl)methyl] methylphosphonate
+– – other:
+– – preparations for pharmaceutical use, preparations for food stuffs:
 – – – products listed in Part 1b
 – – – other
 – – other:
@@ -2147,19 +2130,60 @@ specified in Note 6 to this Chapter (except special waste containing VOC
 – waste organic solvents:
 – – halogenated
 – – other
-– wastes of metal pickling liquors, hydraulic fluids, brake fluids
-and anti-freeze fluids
-– other wastes from chemical or allied industries:
 
-Incentive Tax on Volatile Organic Compounds
+Incentive Tax on Volatile Organic Compounds. Ordinance
 
-Customs Tariff
-No52
+Customs Tariff No53
 
-– – mainly containing organic constituents
-
+5000
+6100
 6900
+9010
+9090
+3826.
+0090
+3901.
+1000
+2000
+3000
+4000
+9010
+9090
+3902.
+1000
+2000
+3000
+9010
+9090
+3903.
+1100
+1900
+2000
+3000
+9000
+3904.
+1000
+2100
+2200
+3000
+4000
+5000
+6100
+6900
+9000
+3905.
+1200
+1900
+2100
+2900
 
+814.018
+
+Product(s)/Group(s) of Products
+
+– wastes of metal pickling liquors, hydraulic fluids, brake fluids and antifreeze fluids
+– other wastes from chemical or allied industries:
+– – mainly containing organic constituents
 – – other
 – other:
 – – for animal feeding
@@ -2171,6 +2195,8 @@ Polymers of ethylene, in primary forms:
 – polyethylene having a specific gravity of less than 0.94
 – polyethylene having a specific gravity of 0.94 or more
 – ethylene vinyl acetate copolymers
+– ethylene alpha olefin copolymers with a specific gravity of less than
+0.94
 – other:
 – – products listed in Part 1b
 – – other
@@ -2181,58 +2207,6 @@ Polymers of propylene or other olefins, in primary forms:
 – other:
 – – products listed in Part 1b
 – – other
-
-3826.
-0090
-1000
-2000
-3000
-9010
-9090
-3902.
-
-1000
-2000
-3000
-9010
-9090
-
-3903.
-1100
-1900
-2000
-3000
-9000
-3904.
-
-Product(s)/Group(s) of Products
-
-6100
-
-9010
-9090
-
-3901.
-
-814.018
-
-1000
-2100
-2200
-3000
-4000
-5000
-6100
-6900
-9000
-
-3905.
-1200
-1900
-2100
-2900
-3000
-
 Polymers of styrene, in primary forms:
 – polystyrene:
 – – expansible
@@ -2260,28 +2234,21 @@ vinyl polymers in primary forms:
 – vinyl acetate copolymers:
 – – in aqueous dispersion
 – – other
-– poly(vinyl alcohol), whether or not containing unhydrolyzed
-acetate groups
-– other:
 
 27
 
 814.018
 
-Protection of the Ecological Balance
+Customs Tariff No53
 
-Customs Tariff
-No52
-
+3000
 9100
 9910
 9990
 3906.
-
 1000
 9010
 9090
-
 3907.
 
 1010
@@ -2292,36 +2259,38 @@ No52
 3090
 4000
 5000
-6000
+6100
+6900
 7000
 9100
 9910
-9980
+9920
+9970
 3908.
-
 1000
 9000
-
 3909.
 1010
 1090
 2000
 3000
+3100
+3900
 4010
 4090
 5000
-3910. 0000
+3910.0000
 3911.
-
-1010
-1090
-9010
-9090
 
 28
 
+Protection of the Ecological Balance
+
 Product(s)/Group(s) of Products
 
+– poly(vinyl alcohol), whether or not containing unhydrolyzed acetate
+groups
+– other:
 – – copolymers
 – – other:
 – – – products listed in Part 1b
@@ -2331,8 +2300,8 @@ Acrylic polymers in primary forms:
 – other:
 – – products listed in Part 1b
 – – other
-Polyacetals, other polyethers and epoxy resins, in primary forms polycarbonates, alkyd resins, allyl polyesters and other polyesters,
-in primary forms:
+Polyacetals, other polyethers and epoxy resins, in primary forms polycarbonates, alkyd resins, allyl polyesters and other polyesters, in primary
+forms:
 – polyacetals:
 – – products listed in Part 1b
 – – other
@@ -2345,11 +2314,14 @@ in primary forms:
 – polycarbonates
 – alkyd resins
 – poly(ethylene terephthalate)
+– – with a viscosity number of 78 ml /g or more
+– – other
 – poly(lactic acid)
 – other polyesters:
 – – unsaturated
 – – other:
 – – – products listed in Part 1b
+– – – thermoplastic copolymers based on aromatic liquid-crystal polyesters
 – – – other
 Polyamide in primary forms
 – polyamide -6, -11, -12, -6,6, -6,9, -6,10 or -6,12
@@ -2360,7 +2332,8 @@ Amino-resins, phenolic resins and polyurethane, in primary forms:
 – – other
 – melamine resins
 – other amino resins
-– phenolic resins:
+– – Poly(methylene phenyl isocyanate) (raw MDI, polymer MDI)
+– – other
 – – products listed in Part 1b
 – – other
 – polyurethanes
@@ -2368,6 +2341,37 @@ Silicone, in primary forms
 Petroleum resins, coumarone-indene resins, polyterpenes, polysulphides,
 polysulphones and other products specified in Note 3 to this Chapter, not
 elsewhere specified or included, in primary forms:
+
+Incentive Tax on Volatile Organic Compounds. Ordinance
+
+Customs Tariff No53
+
+1010
+1090
+9010
+9090
+3912.
+1100
+1200
+2000
+3110
+3190
+3910
+3990
+9010
+9090
+3913.
+1000
+9010
+9090
+3914.
+0010
+0090
+
+814.018
+
+Product(s)/Group(s) of Products
+
 – petroleum resins, coumarone, indene or coumaro-indene resins and
 polyterpenes:
 – – dispersed or dissolved in non-aqueous medium
@@ -2375,21 +2379,6 @@ polyterpenes:
 – other:
 – – products listed in Part 1b
 – – other
-
-Incentive Tax on Volatile Organic Compounds
-
-Customs Tariff
-No52
-
-3912.
-
-814.018
-
-Product(s)/Group(s) of Products
-
-9010
-9090
-
 Cellulose and its chemical derivates, not elsewhere specified or included,
 in primary forms:
 – cellulose acetate:
@@ -2412,28 +2401,10 @@ rubber), not elsewhere specified or included, in primary forms:
 – other:
 – – products listed in Part 1b
 – – other
-
-0010
-0090
-
 Ion-exchangers based on polymers of headings Nos. 3901 to 3913, in
 primary forms:
 – products listed in Part 1b
 – other
-
-1100
-1200
-2000
-3110
-3190
-3910
-3990
-9010
-9090
-3913.
-1000
-
-3914.
 
 29
 
@@ -2441,11 +2412,10 @@ primary forms:
 
 Protection of the Ecological Balance
 
-Annex 353
+Annex 354
 (Art. 9 let. c)
 
 Reduction of Diffuse VOC Emissions
-
 1
 11
 111
@@ -2489,24 +2459,45 @@ b.
 
 components that are essential to the system are quickly replaced.
 
+8 The ventilation in working spaces with mechanically generated incoming air must
+
+be operated, provided this is technically and operationally possible and economically
+feasible, so that negative pressure is maintained if:
+
+54
+
+30
+
+a.
+
+a production building has only one working space and this emits an annual
+load at least 500 kg of VOCs;
+
+b.
+
+a production building has several working spaces and they emit an annual
+total load of at least 1000 kg of VOCs; or
+
+Inserted by No II para. 3 of the Ordinance of 27 June 2012 (AS 2012 3785). Revised by
+No II of the DETEC Ordinance of 28 Nov. 2016, in force since 1 Jan. 2017 (AS 2016
+4923).
+
+Incentive Tax on Volatile Organic Compounds. Ordinance
+
+c.
+
 113
+
+814.018
+
+a production building has several working spaces and one of these working
+spaces emits an annual load of at least 500 kg of VOCs.
 
 Container caps
 
 Containers for VOCs must be fitted with suitable caps.
 
-53
-
-30
-
-Inserted by No II para. 3 of the Ordinance of 27 June 2012, in force since 1 Jan. 2013
-(AS 2012 3785).
-
-Incentive Tax on Volatile Organic Compounds
-
 114
-
-814.018
 
 Work organisation
 
@@ -2523,8 +2514,8 @@ handling of solvents. Regulations must also be provided on how to deal with leak
 Documentation
 
 1 An up-to-date inventory of the sources of diffuse VOC emissions and the intake
-and exhaust air flows must be provided. This contains in particular:
 
+and exhaust air flows must be provided. This contains in particular:
 a.
 
 a ventilation plan;
@@ -2539,7 +2530,6 @@ a quantitative estimate of the emissions from each source.
 
 Process-specific requirements
 
-In addition to the general requirements set out in Number 11, the following processspecific requirements must be complied with:
 Processes
 
 Requirements
@@ -2561,17 +2551,8 @@ APP
 
 – Mixtures of substances
 
-– Drying and stoving
-when printing, laminating
-and coating
-– Cleaning of products and compo- – In closed cleaning systems: circulating air or vacunentsa
-um drying
-– In manual cleaning installations: forced closure of
-the cover
-– Cleaning of containers and general – Open cleaning and drying only in closed rooms;
-cleaning
-store cleaning utensils contaminated with solvents in
-sealed containers
+– Drying and stoving when
+printing, laminating and coating
 
 31
 
@@ -2583,14 +2564,32 @@ Processes
 
 Requirements
 
-– Storage
+– Cleaning of containers, products
+and componentsa and general
+cleaning
 
+– Cleaning if technically possible with water or VOCfree detergents. If VOCs are used, the following requirements apply:
+– If cleaning is carried out several times a week,
+cleaning may only take place in closed systems with
+(external) preparation of the waste solvents
+– Opening of the cleaning system to remove the
+cleaned container, products and components must be
+synchronised with the starting extraction via
+the ALURA so that no VOC emissions escape into
+the working space or into the environment
+– Open manual cleaning and drying only in closed
+spaces with exhaust air via APP; forced closure of
+the cover of the cleaning tank immediately after
+cleaning
+– Store cleaning utensils contaminated with solvents
+in sealed containers
 – In sealed containers or in the closed system; pressure
 balance with exhaust air via APP or back-pressure
 valve
 – Pipeline to waste disposal centre or by means of
 closed containers
 
+– Storage
 – Disposal
 a
 
@@ -2607,7 +2606,9 @@ extent.
 
 Industry-specific guidelines
 
-1 The FOEN shall issue industry-specific guidelines in order to specify the requirements in terms of this Annex. These may lay down additional industry-specific
+1 The FOEN shall issue industry-specific guidelines in order to specify the require-
+
+ments in terms of this Annex. These may lay down additional industry-specific
 requirements.
 2 It shall review the guidelines every five years.
 3 When issuing or reviewing the guidelines, it shall consult the industries and cantons
