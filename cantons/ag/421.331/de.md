@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2092/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen
 
-Vom 28.06.2000 (Stand 01.08.2015)
+Vom 28.06.2000 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -91,7 +91,7 @@ beschliesst:
 
 ###### § 10 Begleitung und Berichterstattung
 
-<sup>1</sup> Schulpflegen von Gemeinden und Gemeindeverbänden, die sich zur Führung von Regelklassen mit heilpädagogischer Unterstützung entschieden haben, werden bei Bedarf von einer durch das Departement Bildung, Kultur und Sport bezeichneten Stelle begleitet. Das Inspektorat kann jeweils am Ende jedes zweiten Schuljahrs einen Bericht verlangen. \*
+<sup>1</sup> Schulpflegen von Gemeinden und Gemeindeverbänden, die sich zur Führung von Regelklassen mit heilpädagogischer Unterstützung entschieden haben, werden bei Bedarf vom Departement Bildung, Kultur und Sport begleitet. Dieses kann jeweils am Ende jedes zweiten Schuljahrs einen Bericht verlangen. \*
 
 # 3. Integration fremdsprachiger Kinder und Jugendlicher
 
@@ -218,7 +218,7 @@ beschliesst:
 - b) Bericht einer psychologischen oder medizinischen Fachstelle.
 - c) \* Individuelle Lernvereinbarung.
 
-<sup>3</sup> Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981[^2] kann das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege und Empfehlung des Inspektorats unterstützende Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. \*
+<sup>3</sup> Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981[^2] kann das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege unterstützende Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. \*
 
 ###### § 26a \* Berichterstattung
 
@@ -264,7 +264,7 @@ beschliesst:
 - b) Bericht des Schulpsychologischen Dienstes zu den Auffälligkeiten, zu den möglichen Ursachen und zum Veränderungspotential;
 - c) schriftliche Erklärung der Eltern zur Kooperationsbereitschaft und Übernahme eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule.
 
-<sup>2</sup> Sie hat vorgängig das Inspektorat zu informieren und beim Departement Bildung, Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen.
+<sup>2</sup> Sie hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen. \*
 
 ###### § 34c \* Organisation
 
@@ -376,6 +376,9 @@ Pfirter
 | 21.01.2015 | 01.08.2015 | § 12 Abs. 1 | geändert | 2015/2-03 |
 | 21.01.2015 | 01.08.2015 | § 13 Abs. 1 | geändert | 2015/2-03 |
 | 21.01.2015 | 01.08.2015 | § 13 Abs. 2 | geändert | 2015/2-03 |
+| 26.10.2016 | 01.01.2017 | § 10 Abs. 1 | geändert | 2016/7-31 |
+| 26.10.2016 | 01.01.2017 | § 26 Abs. 3 | geändert | 2016/7-31 |
+| 26.10.2016 | 01.01.2017 | § 34b Abs. 2 | geändert | 2016/7-31 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -404,6 +407,7 @@ Pfirter
 | § 8 Abs. 4 | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-14 |
 | § 9 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 10 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
+| § 10 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
 | § 12 | 20.06.2006 | 01.01.2007 | totalrevidiert | 2006 S. 137 |
 | § 12 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 12 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
@@ -428,6 +432,7 @@ Pfirter
 | § 26 Abs. 1 | 08.11.2006 | 01.01.2007 | geändert | 2006 S. 233 |
 | § 26 Abs. 2, lit. c) | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 233 |
 | § 26 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
+| § 26 Abs. 3 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
 | § 26a | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | Titel 6. | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
 | Titel 6.1. | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
@@ -444,6 +449,7 @@ Pfirter
 | Titel 6<sup>bis</sup> | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34a | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34b | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34b Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
 | § 34c | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34d | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34e | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
