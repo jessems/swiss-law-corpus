@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Ordonnance du 14 février 2007 sur l'analyse génétique humaine (OAGH)"
 short: "OAGH"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20130101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’analyse génétique humaine
 810.122.1
 
 (OAGH)
-du 14 février 2007 (Etat le 1er janvier 2013)
+du 14 février 2007 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 8, al. 2 et 3, let. b, 12, al. 4, et 35, al. 1, de la loi fédérale du
@@ -46,9 +46,10 @@ c.
 la composition et l’organisation de la Commission d’experts pour l’analyse
 génétique humaine (commission d’experts).
 
-2 Elle fixe en outre les analyses génétiques qui ne sont pas soumises à autorisation.
+2 Elle fixe en outre les analyses cytogénétiques et moléculaires qui peuvent être
 
-Art. 22
+effectuées sans autorisation.2
+Art. 23
 
 Autorité fédérale compétente
 
@@ -65,22 +66,24 @@ RO 2007 651
 1
 RS 810.12
 2
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
+3
 Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 
 1
 
 810.122.1
-Art. 43
+Art. 44
 
 Médecine et dignité humaine
 
 Analyses non soumises à autorisation
 
-Ne sont pas soumises à autorisation les analyses génétiques visant la typisation des
-groupes sanguins et des caractéristiques sanguines et tissulaires, excepté si elles sont
-réalisées dans le but de détecter une maladie génétique ou une prédisposition à une
-maladie.
+Ne sont pas soumises à autorisation les analyses cytogénétiques et moléculaires
+visant la typisation des groupes sanguins et des caractéristiques sanguines et tissulaires, excepté si elles sont réalisées dans le but de détecter une maladie génétique ou
+une prédisposition à une maladie.
 
 Chapitre 2
 Section 1
@@ -111,78 +114,67 @@ Art. 6
 
 Qualification du chef de laboratoire
 
-1 Le chef de laboratoire doit avoir l’un des titres ou diplômes suivants: 4
+1 Le chef de laboratoire doit avoir l’un des titres ou diplômes suivants5:
 
-a.
-
-spécialiste FAMH en analyses de génétique médicale;
-
-b.
-
-spécialiste FAMH en analyses de chimie clinique;
-
-c.
-
-spécialiste FAMH en analyses d’hématologie;
-
-d.
-
-spécialiste FAMH en analyses d’immunologie clinique;
-
+a.6 spécialiste FAMH en analyses de génétique médicale ou spécialiste FAMH
+en médecine de laboratoire, génétique médicale;
+b.7 spécialiste FAMH en analyses de chimie clinique ou spécialiste FAMH en
+médecine de laboratoire, branche principale chimie clinique;
+c.8 spécialiste FAMH en analyses d’hématologie ou spécialiste FAMH en
+médecine de laboratoire, branche principale hématologie;
+d.9 spécialiste FAMH en analyses d’immunologie clinique ou spécialiste FAMH
+en médecine de laboratoire, branche principale immunologie clinique;
 e.
 
-spécialiste FAMH en analyses de laboratoire médical (pluridisciplinaire);
-
-f.5
-
-spécialiste en pathologie conformément à la loi du 23 juin 2006 sur les professions médicales (LPMéd)6, justifiant d’un certificat de formation approfondie en pathologie moléculaire délivré par la FMH;
-
-g.7 diplôme en chimie, en biochimie, en microbiologie ou en biologie délivré
-par une haute école universitaire au sens de l’art. 3, al. 1, de la loi du 8 octobre 1999 sur l’aide aux universités8 ou par une haute école universitaire
-étrangère accréditée ou reconnue par l’Etat;
-3
 4
 5
 6
 7
 8
+9
 
 2
 
+spécialiste FAMH en analyses de laboratoire médical (pluridisciplinaire);
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
 Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-RS 811.11
-Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-RS 414.20
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
 
 Analyse génétique humaine. O
 
 810.122.1
 
-h.9 diplôme universitaire en médecine humaine, en médecine dentaire, en médecine vétérinaire ou en pharmacie, conformément à la LPMéd.
+f.10 médecin spécialiste en pathologie, spéc. pathologie moléculaire;
+g.11 diplôme en chimie, en biochimie, en microbiologie ou en biologie délivré
+par une haute école universitaire au sens de l’art. 3, al. 1, de la loi du
+8 octobre 1999 sur l’aide aux universités12 ou par une haute école universitaire étrangère accréditée ou reconnue par l’Etat;
+h.13 diplôme universitaire en médecine humaine, en médecine dentaire, en médecine vétérinaire ou en pharmacie, conformément à la LPMéd.
 2 Si un titre mentionné à l’al. 1, let. b à e, a été obtenu avant le 1er mars 2003, le
 complément «diagnostic ADN/ARN» est nécessaire.
-3 Pour les titres mentionnés à l’al. 1, let. a à e, le Département fédéral de l’intérieur
+3 Pour les titres mentionnés à l’al. 1, let. a à e, l’OFSP décide de l’équivalence des
 
-(DFI) décide de l’équivalence des titres étrangers. 10
+titres étrangers.14
 3bis L’OFSP peut octroyer aux laboratoires dont le chef a un autre titre ou diplôme
-
 une autorisation limitée, pour la durée de la procédure nécessaire à la reconnaissance
-de l’équivalence. 11
-4 ...12
+de l’équivalence15.
+4 …16
 
-Art. 713
+Art. 717
 
 Qualification du personnel de laboratoire
 
 La moitié au moins du personnel de laboratoire qui effectue des analyses doit justifier:
 
-9
 10
 11
 12
@@ -191,11 +183,13 @@ La moitié au moins du personnel de laboratoire qui effectue des analyses doit j
 15
 16
 17
+18
+19
 
 a.
 
 d’un des diplômes ci-après conformément à la loi fédérale du 13 décembre
-2002 sur la formation professionnelle (LFPr)14:
+2002 sur la formation professionnelle (LFPr)18:
 1. un diplôme fédéral de technicien en analyses biomédicales,
 2. un certificat de laborantin CFC (biologie),
 3. un diplôme étranger reconnu, en vertu de l’art. 68 LFPr, comme équivalent aux formations selon les ch. 1 et 2;
@@ -203,24 +197,18 @@ d’un des diplômes ci-après conformément à la loi fédérale du 13 décembr
 b.
 
 d’un diplôme en chimie, en biochimie, en microbiologie ou en biologie délivré par une haute école universitaire au sens de l’art. 3, al. 1, de la loi du
-8 octobre 1999 sur l’aide aux universités15, ou par une haute école étrangère
+8 octobre 1999 sur l’aide aux universités19, ou par une haute école étrangère
 accréditée ou reconnue par l’Etat;
 
-c.
-
-d’un diplôme délivré par une haute école spécialisée au sens de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)16 ou d’un
-diplôme étranger en chimie, en biochimie, en microbiologie ou en biologie
-reconnu en vertu de l’art. 7, al. 5, LHES, ou
-
-d.
-
-d’un diplôme universitaire en médecine humaine, en médecine dentaire, en
-médecine vétérinaire ou en pharmacie, conformément à la LPMéd17.
-
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
 Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+RS 414.20
+Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
+Nouvelle teneur selon le ch. III de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4927).
 Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 Abrogé par le ch. I de l’O du 18 août 2010, avec effet au 15 sept. 2010 (RO 2010 3829).
@@ -228,15 +216,25 @@ Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 1
 (RO 2010 3829).
 RS 412.10
 RS 414.20
-RS 414.71
-RS 811.11
 
 3
 
 810.122.1
-Art. 8
 
 Médecine et dignité humaine
+
+c.
+
+d’un diplôme délivré par une haute école spécialisée au sens de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)20 ou d’un
+diplôme étranger en chimie, en biochimie, en microbiologie ou en biologie
+reconnu en vertu de l’art. 7, al. 5, LHES, ou
+
+d.
+
+d’un diplôme universitaire en médecine humaine, en médecine dentaire, en
+médecine vétérinaire ou en pharmacie, conformément à la LPMéd21.
+
+Art. 8
 
 Conditions d’exploitation
 
@@ -253,7 +251,7 @@ Demande d’autorisation
 
 1 L’autorisation d’effectuer des analyses cytogénétiques ou moléculaires doit être
 
-demandée à l’OFSP18.
+demandée à l’OFSP22.
 2 La demande doit comprendre:
 
 a.
@@ -286,39 +284,42 @@ Art. 11
 
 Portée de l’autorisation
 
-1 Les laboratoires dirigés par un spécialiste FAMH en analyses de génétique médica-
+1 Les laboratoires dirigés par un spécialiste FAMH en analyses de génétique médi-
 
-le sont autorisés à effectuer toutes les analyses cytogénétiques et moléculaires.
-2 Le DFI19 détermine quelles sont les analyses moléculaires que peuvent effectuer
-
-les laboratoires dirigés par un spécialiste portant un titre mentionné à l’art. 6, al. 1,
-let. b à f. Il tient compte des qualifications techniques nécessaires à la réalisation des
-différentes analyses.
-
-18
-19
+cale ou un spécialiste FAMH en médecine de laboratoire, génétique médicale, sont
+autorisés à effectuer toutes les analyses cytogénétiques et moléculaires.23
+20
+21
+22
+23
 
 4
 
+RS 414.71
+RS 811.11
 Nouvelle expression selon le ch. I de l’O du 18 août 2010, en vigueur depuis le
 15 sept. 2010 (RO 2010 3829). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle expression selon le ch. I de l’O du 18 août 2010, en vigueur depuis le
-15 sept. 2010 (RO 2010 3829). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
 
 Analyse génétique humaine. O
 
 810.122.1
 
+2 Le Département fédéral de l’intérieur (DFI) détermine quelles sont les analyses
+
+moléculaires que peuvent effectuer les laboratoires dirigés par un spécialiste portant
+un titre mentionné à l’art. 6, al. 1, let. b à f. Il tient compte des qualifications techniques nécessaires à la réalisation des différentes analyses.24
 3 Les laboratoires dont le chef est titulaire d’un diplôme mentionné à l’art. 6, al. 1,
 
 let. g ou h, peuvent être autorisés à effectuer les analyses génétiques qu’aucun des
 laboratoires autorisés selon l’art. 8 LAGH ne réalise. Le chef doit prouver qu’il
-dispose des compétences professionelles nécessaires à la réalisation et à l’interprétation de ces analyses.20
+dispose des compétences professionelles nécessaires à la réalisation et à l’interprétation de ces analyses25.
 4 Si, après l’octroi d’une autorisation au sens de l’al. 3, l’un des laboratoires auto-
 
 risés selon l’art. 8 LAGH propose d’effectuer les mêmes analyses, l’autorisation
-visée à l’art. 3 peut être renouvelée si le chef prouve qu’il possède encore les compétences professionelles nécessaires. En cas de changement à la tête du laboratoire,
-l’OFSP n’octroie plus qu’une autorisation au sens des al. 1 ou 2. 21
+visée à l’art. 3 peut être renouvelée si le chef prouve qu’il possède encore les
+compétences professionelles nécessaires. En cas de changement à la tête du laboratoire, l’OFSP n’octroie plus qu’une autorisation au sens des al. 1 ou 226.
 Art. 12
 
 Contrôle
@@ -336,11 +337,11 @@ Art. 13
 
 Laboratoires accrédités
 
-1 Lorsqu’un
+1 Lorsqu’un laboratoire autorisé au sens de l’art. 8, al. 1, LAGH est accrédité con-
 
-laboratoire autorisé au sens de l’art. 8, al. 1, LAGH est accrédité
-conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation22,
-les contrôles du Service d’accréditation suisse se substituent dans le domaine accrédité à l’inspection périodique au sens de l’art. 12, al. 1.
+formément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation27, les
+contrôles du Service d’accréditation suisse se substituent dans le domaine accrédité à
+l’inspection périodique au sens de l’art. 12, al. 1.
 2 Le Service d’accréditation suisse informe au fur et à mesure l’OFSP de l’octroi, du
 renouvellement, du retrait ou de la suspension d’une accréditation dans le domaine
 de la génétique médicale.
@@ -351,9 +352,24 @@ Retrait, suspension ou modification de l’autorisation
 
 1 L’OFSP peut retirer, suspendre ou modifier l’autorisation lorsque:
 
-20
-21
-22
+24
+25
+26
+27
+
+Nouvelle teneur selon le ch. III de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4927).
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+(RO 2010 3829).
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+(RO 2010 3829).
+RS 946.512
+
+5
+
+810.122.1
+
+Médecine et dignité humaine
 
 a.
 
@@ -368,18 +384,6 @@ c.
 
 les obligations visées aux art. 15 à 21 ne sont pas respectées.
 
-Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-RS 946.512
-
-5
-
-810.122.1
-
-Médecine et dignité humaine
-
 Section 3
 
 Obligations du laboratoire
@@ -391,9 +395,9 @@ Système de gestion de la qualité et contrôle de qualité externe
 1 Le laboratoire applique aux analyses cytogénétiques et moléculaires un système
 
 approprié de gestion de la qualité; il tient compte des normes énoncées dans
-l’annexe 1. Le DFI peut publier un guide.
+l’annexe 1. Le DFI28 peut publier un guide.
 2 Le laboratoire doit se soumettre régulièrement au contrôle de qualité externe au
-sens de l’annexe 2. 23
+sens de l’annexe 229.
 
 Art. 16
 
@@ -423,6 +427,12 @@ Acceptation de mandats
 
 Le laboratoire effectue une analyse cytogénétique ou moléculaire uniquement sur
 mandat:
+
+28
+29
+
+6
+
 a.
 
 d’un médecin habilité à exercer à titre indépendant ou sous la surveillance
@@ -432,10 +442,16 @@ b.
 
 d’un laboratoire autorisé en cas de sous-traitance;
 
-c.24
+Nouvelle expression selon le ch. I de l’O du 18 août 2010, en vigueur depuis le
+15 sept. 2010 (RO 2010 3829). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+(RO 2010 3829).
 
-d’un laboratoire à l’étranger habilité à effectuer des analyses génétiques.
+Analyse génétique humaine. O
 
+810.122.1
+
+c.30 d’un laboratoire à l’étranger habilité à effectuer des analyses génétiques.
 Art. 19
 
 Obligation d’annoncer et de faire rapport
@@ -444,23 +460,9 @@ Obligation d’annoncer et de faire rapport
 
 nagement des locaux dans un délai de trente jours.
 2 Il présente chaque année à l’OFSP un rapport d’activité.
-23
-24
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-
-Analyse génétique humaine. O
-
-810.122.1
-
 3 Le rapport d’activité est remis à l’OFSP au plus tard à la fin du mois de juin de
 
-l’année civile suivante et comprend notamment les informations suivantes: 25
+l’année civile suivante et comprend notamment les informations suivantes31:
 a.
 
 le nombre et le type d’analyses cytogénétiques ou moléculaires effectuées;
@@ -475,7 +477,7 @@ en cas de mandat sous-traité à l’étranger: le type et le nombre d’analyse
 cytogénétiques ou moléculaires, ainsi que le nom et l’adresse du laboratoire
 qui a exécuté le mandat;
 
-d.26 le récapitulatif des évaluations du contrôle de qualité externe prévu à
+d.32 le récapitulatif des évaluations du contrôle de qualité externe prévu à
 l’art. 15, al. 2.
 Art. 20
 
@@ -504,7 +506,23 @@ le nom du laboratoire étranger mandaté.
 3 La transmission de données concernant un patient à un laboratoire étranger est
 
 soumise aux exigences stipulées à l’art. 6 de la loi fédérale du 19 juin 1992 sur la
-protection des données27.
+protection des données33.
+30
+31
+32
+
+Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+(RO 2010 3829).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+(RO 2010 3829).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+(RO 2010 3829).
+
+7
+
+810.122.1
+
+Médecine et dignité humaine
 
 Chapitre 3
 
@@ -515,23 +533,6 @@ Art. 22
 Demande d’autorisation
 
 1 L’autorisation d’effectuer un dépistage doit être demandée à l’OFSP.
-
-25
-26
-27
-
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-RS 235.1
-
-7
-
-810.122.1
-
-Médecine et dignité humaine
-
 2 La demande doit comprendre:
 
 a.
@@ -603,6 +604,16 @@ Retrait, suspension ou modification de l’autorisation
 
 1 L’OFSP peut retirer, suspendre ou modifier l’autorisation lorsque:
 
+33
+
+8
+
+RS 235.1
+
+810.122.1
+
+Analyse génétique humaine. O
+
 a.
 
 les conditions liées à l’autorisation ne sont plus remplies;
@@ -619,12 +630,6 @@ de nouvelles connaissances scientifiques le requièrent.
 2 Toute modification importante du programme de dépistage doit être approuvée au
 
 préalable par l’OFSP.
-
-8
-
-810.122.1
-
-Analyse génétique humaine. O
 
 Chapitre 4
 
@@ -654,8 +659,7 @@ francs
 
 a.
 
-autorisation
-(octroi, refus, modification, retrait, suspension)
+autorisation (octroi, refus, modification, retrait, suspension)
 
 100 à 8000
 
@@ -667,7 +671,7 @@ inspection (par demi-journée et par inspecteur)
 
 2 Pour les décisions et prestations au sens de l’art. 5, al. 3, de l’ordonnance générale
 
-du 8 septembre 2004 sur les émoluments (OGEmol)28, un supplément de 50 % au
+du 8 septembre 2004 sur les émoluments (OGEmol)34, un supplément de 50 % au
 plus peut être perçu en sus du tarif ordinaire des émoluments.
 3 Au surplus, les dispositions de l’OGEmol sont applicables.
 
@@ -680,12 +684,20 @@ Art. 30
 Composition et nomination
 
 1 La commission d’experts prévue à l’art. 35 LAGH comprend 7 à 12 membres.
+
+34
+
+RS 172.041.1
+
+9
+
+810.122.1
+
+Médecine et dignité humaine
+
 2 Elle se compose de médecins qui prescrivent des analyses génétiques et de spécia-
 
 listes des domaines suivants:
-
-28
-
 a.
 
 génétique médicale;
@@ -701,14 +713,6 @@ médecine du travail;
 d.
 
 assurance de la qualité;
-
-RS 172.041.1
-
-9
-
-810.122.1
-
-Médecine et dignité humaine
 
 e.
 
@@ -755,30 +759,27 @@ Financement
 
 membres de la commission d’experts sont indemnisés conformément à
 l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration29.30
+l’administration35,36.
 
-Art. 3531
-
-Droit applicable
-
-Au surplus, les dispositions de l’ordonnance du 25 novembre 1998 sur l’organisation
-du gouvernement et de l’administration32 sont applicables.
-
-29
-30
-31
-32
+35
+36
 
 10
 
 RS 172.010.1
 Nouvelle teneur selon le ch. I 2.6 de l’O du 9 nov. 2011 (Réexamen des commissions
 extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-Nouvelle teneur selon le ch. I 2.6 de l’O du 9 nov. 2011 (Réexamen des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-RS 172.010.1
 
 Analyse génétique humaine. O
+
+Art. 3537
+
+810.122.1
+
+Droit applicable
+
+Au surplus, les dispositions de l’ordonnance du 25 novembre 1998 sur l’organisation
+du gouvernement et de l’administration38 sont applicables.
 
 Chapitre 7
 
@@ -788,30 +789,35 @@ Art. 36
 
 Adaptation des annexes
 
-810.122.1
-
 Le DFI peut adapter les annexes au contexte international et aux progrès techniques.
-Il consulte le Département fédéral de l’économie, de la formation et de la recherche33 lorsqu’une adaptation est susceptible de constituer un obstacle technique au
-commerce.
+Il consulte le Département fédéral de l’économie, de la formation et de la recherche39 lorsqu’une adaptation est susceptible de constituer un obstacle technique
+au commerce.
 Art. 37
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...34
+…40
 Art. 38
 
 Disposition transitoire
 
 L’OFSP peut octroyer une autorisation d’une durée de trois ans au plus aux laboratoires qui ont effectué des analyses génétiques avant l’entrée en vigueur de la présente ordonnance et qui ne remplissent pas les exigences visées aux art. 6, al. 1 à 3,
 et art. 7, pour autant qu’ils remplissent les autres conditions liées à l’autorisation.
-Art. 38a35
+Art. 38a41
 
 Dispositions transitoires de la modification du 18 août 2010
 
 1 L’OFSP peut octroyer une autorisation d’une durée de trois ans au plus aux labo-
 
 ratoires:
+
+37
+38
+39
+40
+41
+
 a.
 
 qui, avant l’entrée en vigueur de la modification du 18 août 2010 de la présente ordonnance, ont effectué des analyses génétiques, désormais soumises
@@ -821,6 +827,21 @@ b.
 
 qui remplissent les conditions d’autorisation, à l’exception des art. 6, al. 1
 à 3, et 7.
+
+Nouvelle teneur selon le ch. I 2.6 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+RS 172.010.1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+Les mod. peuvent être consultées au RO 2007 651.
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+(RO 2010 3829).
+
+11
+
+810.122.1
+
+Médecine et dignité humaine
 
 2 Les demandes d’autorisation doivent être déposées dans les trois mois qui suivent
 
@@ -832,63 +853,47 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-33
-34
-35
+12
 
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Les mod. peuvent être consultées au RO 2007 651.
-Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-
-11
+Analyse génétique humaine. O
 
 810.122.1
-
-Médecine et dignité humaine
-
-Annexe 136
+Annexe 142
 (art. 15, al. 1)
 
 Système de gestion de la qualité
 Norme européenne ISO/CEI 17025 (2005) (Exigences générales concernant la
 compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189 (2007) (Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la
-qualité et la compétence)37.
+qualité et la compétence)43.
 
-36
-37
+42
+43
 
-12
-
-Nouvelle teneur selon le ch. II de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
+Nouvelle teneur selon le ch. II de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4917).
 Le texte des normes en question peut être consulté auprès de l’Office fédéral de la santé
 publique, 3003 Berne; le document peut être commandé à l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour ou via l’adresse Internet www.snv.ch.
 
-Analyse génétique humaine. O
+13
 
 810.122.1
-Annexe 238
+
+Médecine et dignité humaine
+
+Annexe 244
 (art. 15, al. 2)
 
 Contrôle de qualité externe
 Concept d’assurance qualité dans le laboratoire médical (QUALAB, version 1.1.
-1999)39 ou un contrôle externe de qualité équivalent.
+1999)45 ou un contrôle externe de qualité équivalent.
 
-38
-39
+44
+45
+
+14
 
 Nouvelle teneur selon le ch. II de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 Le concept en question peut être commandé auprès du secrétariat de la Commission
 suisse pour l’assurance qualité dans le laboratoire médical (QUALAB), Ottikerstrasse 40,
 case postale 2567, 8033 Zurich ou consulté à partir de l’adresse Internet www.qualab.ch.
-
-13
-
-810.122.1
-
-14
-
-Médecine et dignité humaine
