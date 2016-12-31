@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/49970/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/202092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über das Arbeitsverhältnis der Mitarbeitenden des
 Kantons Graubünden (Personalgesetz, PG)
-Vom 14. Juni 2006 (Stand 1. November 2016)
+Vom 14. Juni 2006 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 50 der Kantonsverfassung2),
@@ -31,13 +31,12 @@ sozial verantwortbare Weise eingesetzt und die dazu nötigen und geeigneten Mass
 Art. 2
 Legaldefinition zur Bezeichnung Kanton
 1
-Die Bezeichnung Kanton in diesem Gesetz bezieht sich auf alle weiteren Arbeitge berinnen und Arbeitgeber gemäss Artikel 3 Absatz 2 Litera a und b, sofern sich aus
+Die Bezeichnung Kanton in diesem Gesetz bezieht sich auf alle weiteren Arbeitgeberinnen und Arbeitgeber gemäss Artikel 3 Absatz 2 Litera a und b, sofern sich aus
 dem Sinn des Gesetzes nicht etwas anderes ergibt.
 Art. 3
 Gegenstand und Geltungsbereich
 1
-Dieses Gesetz regelt das Arbeitsverhältnis der kantonalen Mitarbeitenden.
-
+Dieses Gesetz regelt das Arbeitsverhältnis der Mitarbeitenden der kantonalen Verwaltung. *
 1)
 2)
 3)
@@ -56,13 +55,13 @@ Seite 1989
 Es gilt ferner für die Mitarbeitenden
 a)
 der selbstständigen kantonalen Anstalten;
-b)
-der Gerichte.
+b) * der Gerichte und Schlichtungsbehörden.
 3
 Die Mitarbeitenden der Graubündner Kantonalbank sind vom Geltungsbereich dieses Gesetzes ausgenommen.
 4
 Nebenamtliche Mitarbeitende sind ausserhalb der engeren Verwaltungsorganisation
-tätig. Sie werden vom Gesetz oder von der Regierung als solche bezeichnet.
+tätig. Sie werden vom Gesetz, von der Regierung oder von den Gerichten als solche
+bezeichnet. *
 Art. 4
 Subsidiäres und abweichendes Recht
 1
@@ -141,7 +140,7 @@ Umgestaltung des Arbeitsverhältnisses
 1
 Akzeptiert eine Vertragspartei eine von der Gegenpartei offerierte zumutbare und
 sachlich gerechtfertigte Umgestaltung der Anstellungsbedingungen nicht, kann die
-Gegenpartei das Arbeitsverhältnis unter Einhaltung der Fristen und Termine kündigen. Bis zur Beendigung des Arbeitsverhältnisses gelten in diesem Falle die bisheri gen Anstellungsbedingungen.
+Gegenpartei das Arbeitsverhältnis unter Einhaltung der Fristen und Termine kündigen. Bis zur Beendigung des Arbeitsverhältnisses gelten in diesem Falle die bisherigen Anstellungsbedingungen.
 Art. 12
 Folgen bei missbräuchlicher oder ungerechtfertigter Kündigung
 1
@@ -175,9 +174,8 @@ Das Arbeitsverhältnis endet mit Erreichen des 65. Altersjahres.
 Die Regierung kann eine vorverschobene Pensionierung anordnen, wenn die Neubesetzung einer Stelle im öffentlichen Interesse liegt. Sie legt die Abfindung nach
 den Bestimmungen von Artikel 17 fest.
 3
-Die Mitarbeiterin oder der Mitarbeiter kann sich nach dem Reglement für die vor verschobene Alterspensionierung oder nach dem Rücktrittsmodell für das oberste
-Kader vorzeitig pensionieren lassen. Ein vorzeitiger Rücktritt darf in der Regel nicht
-zu Mehrkosten führen.
+Die Mitarbeiterin oder der Mitarbeiter kann sich nach dem Reglement über die vor zeitige Alterspensionierung vorzeitig pensionieren lassen. Ein vorzeitiger Rücktritt
+darf in der Regel nicht zu Mehrkosten führen. *
 4
 Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahres ist nur in Ausnahmefällen möglich und sofern eine solche im besonderen Interesse des Kantons liegt.
 Art. 16
@@ -231,13 +229,11 @@ Die Regierung legt den Mindestlohn fest, der in den unteren Gehaltsklassen vom
 Minimum nach oben abweicht, wenn es aus sozialpolitischen Gründen angezeigt ist
 und der Existenzsicherung der betroffenen Mitarbeitenden dient.
 Art. 19
-Gesamtlohnsumme
+Budget *
 1
-Die Regierung beantragt dem Grossen Rat im Rahmen des Budgets die prognostizierten Kosten für den Teuerungsausgleich sowie die vorgesehene prozentuale Erhöhung der Gesamtlohnsumme für die individuellen Lohnentwicklungen und für die
-Stellenbewirtschaftung.
+Der Grosse Rat legt mit den Budgets die erforderlichen Mittel für den Teuerungs ausgleich sowie für die individuellen Lohnentwicklungen und für die Stellenbewirtschaftung fest. *
 2
-Bei der Erhöhung der Gesamtlohnsumme für die individuellen Lohnentwicklungen
-werden insbesondere berücksichtigt:
+Bei der Festlegung der Mittel für die individuellen Lohnentwicklungen werden insbesondere berücksichtigt: *
 a)
 die Finanzlage des Kantons;
 b)
@@ -248,26 +244,24 @@ d)
 die allgemeine Lohnentwicklung in den öffentlichen Verwaltungen und in der
 Privatwirtschaft.
 3
-Für die individuellen Lohnentwicklungen wird die Ist-Lohnsumme, welche als Basislohnsumme für das Budget massgebend ist, jährlich um mindestens ein Prozent
-erhöht. Dazu kommt der Teuerungsausgleich gemäss Artikel 20.
+…*
 Art. 20
 Teuerungsausgleich
 1
 Die Regierung gleicht die Teuerung jeweils Ende Jahr für das folgende Kalenderjahr aus. Der Stand des Landesindexes der Konsumentenpreise per Ende November
 ist dabei richtungsweisend. In Zeiten schwacher Wirtschaftslage und angespannter
 Kantonsfinanzen kann vom vollen Teuerungsausgleich abgewichen werden. Bei veränderten Verhältnissen kann die Regierung die nicht ausgeglichene Teuerung zu einem späteren Zeitpunkt ganz oder teilweise wieder in den Grundlohn einbauen.
+2
+Die Regierung legt jährlich das Minimum und das Maximum jeder Gehaltsklasse
+fest. Diese bestehen aus den Lohnansätzen gemäss den Bestimmungen von Artikel 18 und 19 sowie dem eingebauten Teuerungsausgleich.
 5
 
 170.400
-2
-
-Die Regierung legt jährlich das Minimum und das Maximum jeder Gehaltsklasse
-fest. Diese bestehen aus den Lohnansätzen gemäss den Bestimmungen von Artikel 18 und 19 sowie dem eingebauten Teuerungsausgleich.
 Art. 21
 Einreihungsplan und Grundsätze der Lohnfestlegung
 1
 Die Regierung legt den Einreihungsplan fest. Dieser enthält nach Funktionsbereichen und Gehaltsklassen geordnete Richtpositionen, die auch für die selbstständigen
-kantonalen Anstalten und die kantonalen Gerichte gelten.
+kantonalen Anstalten und die Gerichte und Schlichtungsbehörden gelten. *
 2
 Für die Arbeitsplatzbewertung werden insbesondere die Grundanforderungen, die
 geistigen, charakterlichen und körperlichen Anforderungen sowie die Beanspruchungen und Arbeitsbedingungen berücksichtigt.
@@ -312,14 +306,13 @@ Die Leistungsprämie beträgt mindestens ein Prozent der Lohnsumme.
 Einmalige besondere Leistungen oder Engagements von Einzelpersonen oder
 Teams können mit einer Spontanprämie honoriert werden. Die Regierung beantragt
 dem Grossen Rat mit dem Budget einen entsprechenden Kredit.
+4
+Die Spontanprämie kann auch für die Finanzierung gemeinsamer Veranstaltungen
+oder Anlässe verwendet werden.
 
 6
 
 170.400
-4
-
-Die Spontanprämie kann auch für die Finanzierung gemeinsamer Veranstaltungen
-oder Anlässe verwendet werden.
 Art. 25
 13. Monatslohn
 1
@@ -358,22 +351,22 @@ Die Besondere Sozialzulage beträgt 2640 Franken im Jahr und wird grundsätzlich
 den Mitarbeitenden ausgerichtet, die finanzielle Unterstützungspflichten haben.
 2
 Die Regierung kann die Besondere Sozialzulage periodisch der Teuerung anpassen.
-
-7
-
-170.400
 Art. 30
 Familienzulagen für landwirtschaftliche Arbeitnehmende
 1
 Die Kinder- und Haushaltungszulagen für landwirtschaftliche Arbeitnehmende
 richten sich nach dem Recht des Bundes. Sind diese beiden Zulagen insgesamt
 tiefer, werden sie bis zur Höhe der Ansätze gemäss Artikel 28 und 29 ergänzt.
+
+7
+
+170.400
 Art. 31
 Personalfürsorgefonds
 1
 Der Kanton führt einen Personalfürsorgefonds.
 2
-In Notfällen können Mitarbeitende zu Lasten des Fonds finanziell unterstützt wer den. In begründeten Fällen können auch verzinsliche oder unverzinsliche Darlehen
+In Notfällen können Mitarbeitende zu Lasten des Fonds finanziell unterstützt werden. In begründeten Fällen können auch verzinsliche oder unverzinsliche Darlehen
 gewährt werden.
 3
 Prämienüberschüsse und allfällige Rückvergütungen der Unfallversicherung des
@@ -409,16 +402,16 @@ Lohnzahlung während Militär-, Zivil- und Zivilschutzdienst
 1
 Während des obligatorischen Militär-, Zivil- und Zivilschutzdienstes wird der volle
 Lohn ausgerichtet. Vorbehalten bleiben besondere Bestimmungen für den Aktivdienst und die Rekrutenschule.
-8
-
-170.400
 2
-
 Der Lohn während der Beförderungsdienste kann teilweise zurückverlangt werden,
 wenn das Arbeitsverhältnis gekündigt wird.
 3
 Ist eine Mitarbeiterin oder ein Mitarbeiter wegen der Verbüssung einer Strafe ausserhalb des ordentlichen Militär-, Zivil- oder Zivilschutzdienstes an der Arbeitsleistung verhindert, entfällt die Lohnzahlung für diese Zeit.
+8
+
+170.400
 4
+
 Die Regierung regelt die Lohnzahlung während freiwilliger Dienste und den Anspruch auf die Erwerbsausfall-Entschädigung.
 Art. 36
 Lohnzahlung während Krankheit
@@ -452,18 +445,12 @@ die Lohnzahlung während selbstverschuldeter Arbeitsunfähigkeit;
 c)
 die Aufteilung der Prämien auf die Vertragsparteien.
 Art. 38
-
-Lohnzahlung während der Schwangerschaft und nach der Niederkunft
+Lohnzahlung während der Schwangerschaft *
 1
-Während der Zeit, für die der Kanton eine Mutterschaftsentschädigung gemäss
-Bundesgesetz erhält, beträgt die Lohnzahlung 90 Prozent.
+Während nachgewiesener Arbeitsunfähigkeit infolge Schwangerschaft wird der
+volle Lohn ausgerichtet. *
 2
-Die zwei Wochen vor dem prognostizierten Geburtstermin können als bezahlter
-Schwangerschaftsurlaub bezogen werden.
-
-9
-
-170.400
+…*
 Art. 39
 Berufliche Vorsorge
 1
@@ -474,6 +461,10 @@ Die Mitarbeitenden sind verpflichtet, der Kantonalen Pensionskasse beizutreten, 
 Die Pensionskassenbeiträge werden zwischen den Mitarbeitenden und dem Kanton
 aufgeteilt. Bis zum 40. Altersjahr übernimmt der Kanton mindestens die Hälfte, ab
 dem 40. Altersjahr ansteigend mehr als die Hälfte der Beiträge.
+
+9
+
+170.400
 Art. 40
 Abgangsentschädigung
 1
@@ -513,20 +504,24 @@ ganz oder teilweise in Form einer Zulage bezogen werden. Dabei entspricht ein ni
 bezogener Urlaubstag einem Zwanzigstel des monatlichen Grundgehalts einschliesslich der Funktionszulagen gemäss Artikel 26.
 3
 Langjährige Mitarbeitende erhalten eine Ehrung und beim Austritt ein Abschiedsgeschenk.
+Art. 43
+Urlaube
+1
+Die Departemente können auf Antrag der Dienststelle und nach Anhören des Personalamtes bezahlte Urlaube bis zu einer Woche gewähren. Für längere bezahlte Ur laube ist die Regierung zuständig.
+2
+Für Ereignisse wie Geburten eigener Kinder, Adoptionen, Familienfeste, Todesfälle, Wohnungswechsel, sportliche und kulturelle Anlässe werden bezahlte Kurzurlaube gewährt. *
 
 10
 
 170.400
-Art. 43
-Urlaube
-1
-Die Departemente können auf Antrag der Dienststelle und nach Anhören des Personalamtes bezahlte Urlaube bis zu einer Woche gewähren. Für längere bezahlte Urlaube ist die Regierung zuständig.
-2
-Für Ereignisse, wie Familienfeste, Todesfälle, Wohnungswechsel, sportliche und
-kulturelle Anlässe, werden bezahlte Kurzurlaube gewährt.
 3
+
 Über die Gewährung von unbezahlten Urlauben entscheiden die Dienststellen unter
 Berücksichtigung der betrieblichen und individuellen Bedürfnisse.
+Art. 43a *
+Mutterschaftsurlaub
+1
+Nach der Niederkunft wird der Mitarbeiterin während 16 Wochen ein bezahlter Urlaub gewährt.
 Art. 44
 Arbeitszeugnis
 1
@@ -544,6 +539,16 @@ Schutz der Persönlichkeit, Gesundheit und Sicherheit
 1
 Der Kanton achtet und schützt die Persönlichkeit der Mitarbeitenden. Er fördert die
 Gesundheit und die Sicherheit der Mitarbeitenden am Arbeitsplatz.
+Art. 46a *
+Gesundheitsschutz bei Schwangerschaft und Mutterschaft
+1
+Während der Schwangerschaft darf die Mitarbeiterin auf blosse Anzeige hin der
+Arbeit fern bleiben oder diese verlassen.
+2
+Nach der Niederkunft darf die Mitarbeiterin während der ersten acht Wochen nicht
+und während der nächsten acht Wochen nur mit ihrem Einverständnis beschäftigt
+werden. Die Regierung kann vorsehen, dass für Arbeitseinsätze von geringem Umfang ausnahmsweise vom beidseitigen Beschäftigungsverbot abgewichen werden
+darf. Wenn die Mitarbeiterin während dieser Zeit wieder teilweise oder vollumfänglich arbeitet, wird ihr dafür der volle Lohn ausgerichtet.
 Art. 47
 Rechtsbeistand
 1
@@ -551,6 +556,9 @@ Der Kanton schützt die Mitarbeitenden vor ungerechtfertigten Angriffen und Ansp
 2
 Die Regierung regelt die Übernahme der daraus erwachsenden Kosten.
 
+11
+
+170.400
 4. Pflichten der Mitarbeitenden
 Art. 48
 Allgemeine Dienstpflichten
@@ -559,14 +567,11 @@ Die Mitarbeitenden haben die öffentlichen Interessen zu wahren. Es ist alles zu
 2
 Wenn es betrieblich erforderlich ist, sind die Mitarbeitenden verpflichtet, Überstunden zu leisten und Stellvertretungen zu übernehmen. Es können ihnen auch zumutbare Arbeiten übertragen werden, die nicht in ihren besonderen Tätigkeitsbereich
 fallen. Im Ausnahmefall kann auch ein anderer Arbeitsort zugewiesen werden.
-11
-
-170.400
 Art. 49
 Arbeitszeit
 1
 Die wöchentliche Arbeitszeit beträgt bei einem Vollzeitpensum im Jahresdurchschnitt 42 Stunden. Die jährliche Soll-Arbeitszeit wird erreicht, indem pro Woche
-durchschnittlich 43 Stunden gearbeitet wird und dafür jährlich fünf freie Tage bezo gen werden können.
+durchschnittlich 43 Stunden gearbeitet wird und dafür jährlich fünf freie Tage bezogen werden können.
 2
 Den Dienststellen kann eine andere Regelung gestattet werden, wenn es betrieblich
 erforderlich ist oder die Arbeit dadurch zweckmässiger und kundenorientierter organisiert werden kann.
@@ -580,7 +585,7 @@ Die Regierung regelt die Formen der Arbeitszeit und setzt die Feiertage sowie di
 arbeitsfreien Tage fest.
 Art. 50
 
-Geheimhaltungspflicht, Aktenedition, Zeugnis vor Gericht, Information der Medien
+Geheimhaltungspflicht, Aktenedition, Aussage vor Gericht, Information der Medien *
 1
 Die Mitarbeitenden sind gegenüber Dritten zur Verschwiegenheit über dienstliche
 Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Öffentlichkeitsgesetz besteht oder wenn
@@ -588,7 +593,7 @@ eine besondere gesetzliche Bestimmung dies vorsieht. *
 2
 Die Geheimhaltungspflicht gilt auch nach der Beendigung des Arbeitsverhältnisses.
 3
-Die Regierung regelt die Zuständigkeit für die Entbindung von der Geheimhal tungspflicht für die Aktenedition, für das Zeugnis vor Gericht und für die Informati on der Medien.
+Die Regierung regelt die Zuständigkeit für die Entbindung von der Geheimhaltungspflicht für die Aktenedition, für die Aussage vor Gericht und für die Information der Medien. *
 Art. 51
 Ausstand
 1
@@ -599,6 +604,9 @@ b)
 ihre Ehegattin oder ihr Ehegatte;
 c)
 die eingetragene Partnerin oder der eingetragene Partner;
+12
+
+170.400
 d)
 eine Person, mit welcher sie eine faktische Lebensgemeinschaft führen;
 e)
@@ -607,15 +615,7 @@ ein unmittelbares persönliches Interesse an einer Sache haben.
 2
 Die Anstellungsinstanz kann die Ausstandspflicht in begründeten Fällen erweitern.
 3
-Im Bereich der Rechtspflege richtet sich der Ausstand im Übrigen nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 1). *
-
-1)
-
-12
-
-BR 370.100
-
-170.400
+Im Bereich der Rechtspflege richtet sich der Ausstand im Übrigen nach den Bestimmungen des Verwaltungsrechtspflegegesetzes1). *
 Art. 52
 Verbot der Annahme von Geschenken
 1
@@ -650,33 +650,46 @@ Naturalleistungen
 1
 Die Regierung regelt die Verrechnung von Naturalleistungen, wie Verpflegungs-,
 Unterkunfts- und Wäschekosten.
-Art. 57
-Öffentliche Nebenämter und Nebenbeschäftigungen
-1
-Die Mitarbeitenden dürfen öffentliche Nebenämter oder Nebenbeschäftigungen
-ausüben, welche sich mit ihrer dienstlichen Stellung vertragen und ihre dienstlichen
-Aufgaben nicht beeinträchtigen.
-2
-Die Regierung bestimmt
-a)
-die bewilligungspflichtigen Nebenämter und Nebenbeschäftigungen;
-b)
-die Beanspruchung von Arbeitszeit;
-c)
-die Ablieferung von Gebühren und Entschädigungen.
-3
-Bewilligungsinstanz ist das Departement.
+
+1)
+
+BR 370.100
 
 13
 
 170.400
+Art. 57
+Öffentliche Nebenämter und Nebenbeschäftigungen
+1
+Die Mitarbeitenden dürfen öffentliche Nebenämter und Nebenbeschäftigungen ausüben, sofern und solange dies mit ihrer dienstlichen Stellung und Aufgabenverrichtung vereinbar ist. *
+2
+Die Mitarbeitenden müssen öffentliche Nebenämter und Nebenbeschäftigungen
+frühzeitig der Dienststelle melden. *
+a) * …
+b) * …
+c) * …
+3
+Die Regierung regelt die Einzelheiten. Sie erlässt Bestimmungen über: *
+a) * die Meldepflicht und das Meldeverfahren;
+b) * die bewilligungspflichtigen Nebenämter und Nebenbeschäftigungen und das
+Bewilligungsverfahren;
+c) * die Gewährung bezahlter Urlaube und die Pflicht zur Ablieferung von Einkünften.
+Für unbedeutende Nebenämter oder Nebenbeschäftigungen kann sie Ausnahmen
+von der Meldepflicht oder anderweitige Erleichterungen vorsehen.
+4
+Das Departement trifft nach Absprache mit dem Personalamt die erforderlichen
+Entscheide. *
+5
+Nicht als Nebenamt oder Nebenbeschäftigung gilt die Mitwirkung in Behörden,
+Kommissionen und anderen Institutionen oder Gremien, in denen Mitarbeitende aufgrund ihrer dienstlichen Tätigkeit beziehungsweise als Vertreter des Kantons Einsitz
+haben. *
 Art. 58
 Unvereinbarkeit von Ämtern
 1
 Die Mitarbeitenden dürfen nicht gleichzeitig Mitglied der Bundesversammlung,
-des Grossen Rates, der Regierung, der kantonalen Gerichte oder des Bankrates sein.
-Davon ausgenommen sind Mitarbeitende mit einem gesamten Arbeitsumfang beim
-Kanton von maximal 40 Prozent.
+des Grossen Rates, der Regierung, des Kantons- oder Verwaltungsgerichts oder des
+Bankrates sein. Davon ausgenommen sind Mitarbeitende mit einem gesamten
+Arbeitsumfang beim Kanton von maximal 40 Prozent. *
 2
 Wird eine Mitarbeiterin oder ein Mitarbeiter mit einem höheren Arbeitsumfang in
 eine dieser Behörden gewählt, ist der Arbeitsumfang entsprechend herabzusetzen. Ist
@@ -686,15 +699,42 @@ Art. 59
 Fach- und Beratungsstelle
 1
 Das Personalamt ist Fach- und Beratungsstelle für Personal- und Organisationsfragen. Es unterstützt die Regierung und die Verwaltung in der Umsetzung der Personalpolitik und in der einheitlichen Anwendung des Personalrechts.
+
+14
+
+170.400
 2
+
 Das Personalamt arbeitet mit allen Verwaltungszweigen direkt zusammen. Es bereitet die Verträge, Verfügungen und Beschlüsse personalrechtlicher Natur vor, sofern die Regierung nichts anderes bestimmt. Es prüft, ob die beabsichtigten Ent scheide den personalrechtlichen Erlassen und der Praxis entsprechen, und kann in
 seinem Aufgabengebiet fachtechnische Weisungen erlassen.
 Art. 60
+
 Datenbearbeitung
+1. Grundsätze *
 1
-Die mit dem Vollzug des Gesetzes beauftragten Stellen sind berechtigt, Personendaten zu bearbeiten, die für das Arbeitsverhältnis notwendig sind.
+Die zuständigen Instanzen bearbeiten Personendaten, soweit dies für die Begründung, Durchführung und Beendigung eines Arbeitsverhältnisses geeignet und erforderlich ist. *
 2
-Die zuständigen Stellen dürfen Personendaten an Dritte nur weitergeben, wenn dafür eine gesetzliche Grundlage besteht oder die betroffenen Personen der Datenweitergabe schriftlich zugestimmt haben.
+Das Personalamt trifft die notwendigen technischen Vorkehrungen, erlässt fachtechnische Weisungen und berät die zuständigen Instanzen im Hinblick auf die Einhaltung der datenschutzrechtlichen Vorgaben. *
+3
+Die Regierung regelt die Einzelheiten. *
+Art. 60a *
+
+2. Zentrale Personaldossiers, elektronische Datenbewirtschaftung,
+Datenzugang
+1
+Das Personalamt führt zentrale Personaldossiers und betreibt elektronische Personalinformationssysteme, die der einheitlichen, sachgerechten und vollständigen Abwicklung des Personalwesens dienen.
+2
+Den Mitarbeitenden können die sie betreffenden Personendaten in einem Abrufverfahren zugänglich gemacht werden. Der gleiche Zugang kann den vorgesetzten Personen eingeräumt werden.
+3
+Die Regierung erlässt Bestimmungen über:
+a)
+die Organisation und den Betrieb der Dossiers und Informationssysteme;
+b)
+die Zugriffsrechte auf die Daten;
+c)
+die Aufbewahrung und Speicherung der Daten;
+d)
+die Massnahmen der Datensicherheit.
 Art. 61
 
 Personalkommission
@@ -707,15 +747,15 @@ Art. 62
 2. Zusammensetzung und Wahl
 1
 Die Personalkommission besteht aus elf Mitgliedern und zehn Stellvertretenden.
-2
-Die Vorsteherin oder der Vorsteher des Finanzdepartements übt das Präsidium aus.
-Die Regierung wählt die übrigen Mitglieder, die Stellvertretenden und das Aktuariat.
 
-14
+15
 
 170.400
-3
+2
 
+Die Vorsteherin oder der Vorsteher des Finanzdepartements übt das Präsidium aus.
+Die Regierung wählt die übrigen Mitglieder, die Stellvertretenden und das Aktuariat.
+3
 Für die Wahl von sechs Mitgliedern und sechs Stellvertretenden haben die Personalverbände ein verbindliches Vorschlagsrecht. Wird für die Verteilung der Sitze keine Einigung erzielt, entscheidet abschliessend die Regierung.
 4
 Die Personalverbände können als Beobachtende zu den Sitzungen eingeladen werden.
@@ -732,8 +772,9 @@ Departementssekretärinnen und -sekretäre;
 b)
 die Departemente und die Standeskanzlei für die übrigen Mitarbeitenden ab
 der Gehaltsklasse 16;
-c)
-die Dienststellen für ihre Mitarbeitenden in den Gehaltsklassen 1 bis 15.
+c) * die Dienststellen für ihre Mitarbeitenden in den Gehaltsklassen 1 bis 15;
+d) * die oder der Vorsitzende der Schulleitung für die Lehrpersonen der kantonalen
+Schulen.
 2
 Die selbstständigen kantonalen Anstalten können die Anstellungs- und Kündigungskompetenzen nach anderen Kriterien festlegen.
 Art. 64
@@ -748,61 +789,61 @@ Standeskanzlei oder die Finanzkontrolle als zuständige Instanz. *
 Wird zwischen der zuständigen Instanz und dem Personalamt keine Einigung erzielt, entscheidet abschliessend die Regierung.
 Art. 65
 
-2. Für die selbstständigen kantonalen Anstalten und kantonalen Gerichte
+2. Für die selbstständigen kantonalen Anstalten sowie Gerichte und
+Schlichtungsbehörden *
 1
-Die selbstständigen kantonalen Anstalten und die kantonalen Gerichte haben die
-gleichen Befugnisse wie die Regierung. Davon ausgenommen sind die Bestimmungen von Artikel 4 Absatz 2, Artikel 20, Artikel 29 Absatz 2, Artikel 35 Absatz 4, Artikel 36 Absatz 2, Artikel 37 Absatz 2 und Artikel 73 Absatz 2.
-2
-Die selbstständigen kantonalen Anstalten und die kantonalen Gerichte bestimmen
-die zuständigen Instanzen. Vorbehalten bleiben besondere Bestimmungen in den Organisationsgesetzen.
+Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht haben die gleichen Befugnisse wie die Regierung. Davon ausgenommen sind
+die Bestimmungen von Artikel 20, Artikel 29 Absatz 2, Artikel 35 Absatz 4, Artikel 36 Absatz 2, Artikel 37 Absatz 2 und Artikel 73 Absatz 2. *
 
-15
+16
 
 170.400
-3
+2
 
+Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht bestimmen die zuständigen Instanzen. Vorbehalten bleiben besondere Bestimmungen in den Organisationsgesetzen. *
+3
 Das Personalamt bereitet auf Antrag und gegen Entschädigung personalrechtliche
-Verträge, Verfügungen und Beschlüsse der selbstständigen kantonalen Anstalten sowie der kantonalen Gerichte im Sinne von Artikel 59 Absatz 2 vor.
+Verträge, Verfügungen und Beschlüsse der selbstständigen kantonalen Anstalten sowie der Gerichte und Schlichtungsbehörden im Sinne von Artikel 59 Absatz 2 vor. *
 4
 Die Einreihung der Stellen ist mit dem Personalamt abzusprechen. Wird zwischen
-der Anstalt oder dem Gericht und dem Personalamt keine Einigung erzielt, entscheidet endgültig
+der Anstalt oder dem Gericht und dem Personalamt keine Einigung erzielt, entscheidet endgültig *
 a)
 bei den selbstständigen kantonalen Anstalten die Regierung;
-b)
-bei den kantonalen Gerichten die vom Grossen Rat bezeichnete Kommission.
+b) * beim Kantons- und Verwaltungsgericht die vom Grossen Rat bezeichnete
+Kommission.
 5
 Die selbstständigen kantonalen Anstalten können für ihre Mitarbeitenden die Ausführungsbestimmungen zu diesem Gesetz erlassen.
 
 6.2. RECHTSSCHUTZ UND VERFAHREN
 Art. 66
-Anfechtbarkeit personalrechtlicher Entscheide
+Personalrechtliche Streitigkeiten, Rechtsschutz *
 1
-Personalrechtliche Entscheide der Departemente, der Standeskanzlei, der Finanzkontrolle und der Dienststellen können mit Verwaltungsbeschwerde angefochten
-werden. *
+Kommt bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zustande, erlässt die zuständige Instanz auf Verlangen eine anfechtbare Verfügung. *
 2
-Personalrechtliche Entscheide der Dienststellen sind an die Departemente, personalrechtliche Entscheide der Departemente, der Standeskanzlei und der Finanzkontrolle an die Regierung weiterziehbar. *
+Verfügungen der Dienststellen können an das vorgesetzte Departement und Verfügungen der Departemente, der Standeskanzlei und der Finanzkontrolle an die Regierung weitergezogen werden. *
 3
-Gegen Beschwerdeentscheide der Departemente ist die Beschwerde an die Regierung nur zulässig, wenn der Weiterzug an das Verwaltungsgericht ausgeschlossen ist.
+Verfügungen und Beschwerdeentscheide der Regierung und Beschwerdeentscheide
+der Departemente können an das Verwaltungsgericht weitergezogen werden. *
 4
-Mit Beschwerde an das Verwaltungsgericht können innert 30 Tagen seit der schriftlichen Mitteilung weitergezogen werden
-a)
-Kündigungen des Arbeitsverhältnisses nach der Probezeit;
-b)
-Lohnkürzungen von mehr als einem Monatslohn und weitere vermögensrechtliche Ansprüche;
-c)
-Ansprüche gemäss Bundesgesetz über die Gleichstellung von Frau und Mann.
+Die Verfahren sind unter Vorbehalt mutwilliger Prozessführung kostenlos. *
+a) * …
+b) * …
+c) * …
 5
-Für die selbstständigen kantonalen Anstalten gilt, unter Vorbehalt besonderer Bestimmungen in den Organisationsgesetzen, das Verfahren betreffend die Anfechtbarkeit personalrechtlicher Entscheide sinngemäss.
+Personalrechtliche Entscheide der selbstständigen kantonalen Anstalten können an
+das Verwaltungsgericht weitergezogen werden. *
+5bis
+Personalrechtliche Entscheide der Regionalgerichte können an das Kantonsgericht weitergezogen werden. *
 6
-Personalrechtliche Entscheide eines kantonalen Gerichts können innert 30 Tagen
-seit der schriftlichen Mitteilung an das andere kantonale Gericht weitergezogen werden, soweit das kantonale Personalrecht die Anfechtbarkeit vorsieht.
+Personalrechtliche Entscheide des Kantonsgerichts, die dessen Mitarbeitende
+betreffen, können an das Verwaltungsgericht und personalrechtliche Entscheide des
+Verwaltungsgerichts, die dessen Mitarbeitende betreffen, an das Kantonsgericht weitergezogen werden. *
 Art. 67
 Gerichtsentscheide
 1
-Hält das Verwaltungsgericht einen personalrechtlichen Entscheid gemäss Artikel 66 Absatz 4 Litera a und b für ungerechtfertigt, erlässt es einen entsprechenden
-Feststellungsentscheid.
-
-16
+Hält ein Gericht eine Kündigung durch den Kanton für ungerechtfertigt, erlässt es
+einen entsprechenden Feststellungsentscheid. *
+17
 
 170.400
 Art. 68
@@ -872,7 +913,7 @@ Ausnahmesituationen kann die Regierung von diesen Ansätzen abweichen.
 3
 Die Regierung kann diese Ansätze periodisch der Teuerung anpassen.
 
-17
+18
 
 170.400
 8. Schlussbestimmungen
@@ -885,8 +926,8 @@ Art. 72
 1
 Dieses Gesetz gilt auch für hängige Verfahren. Soweit die Behörde oder Dienststelle mit einer Angelegenheit bereits befasst ist, bleibt ihre Zuständigkeit bestehen.
 2
-Für die Feststellung der individuellen Entlöhnung für das Jahr 2007 gelten die Bestimmungen der mit diesem Gesetz aufgehobenen Personalverordnung, insbesondere
-Artikel 14 Absätze 3 bis 5.
+Die Mittel für den Teuerungsausgleich sowie für die individuellen Lohnentwicklungen und für die Stellenbewirtschaftung werden erstmals mit den Budgets für das
+Jahr 2018 nach Artikel 19 festgelegt. *
 3
 Mitarbeitende, die vor dem In-Kraft-Treten dieses Gesetzes in eine Behörde
 gewählt worden sind, deren Mandat mit der Anstellung beim Kanton gemäss Artikel 58 unvereinbar ist, dürfen das Mandat bis zum Ablauf der Amtsperiode ausüben.
@@ -905,12 +946,12 @@ Kantonsverfassung angenommen wird4).
 3)
 4)
 
-18
-
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 27. Dezember 2006 unbenutzt abgelaufen.
 Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 Die Teilrevision wurde am 24. September 2006 vom Volke angenommen.
+
+19
 
 170.400
 
@@ -924,7 +965,61 @@ Beschluss
 19.10.2011
 19.10.2011
 19.10.2011
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 19.04.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+
+20
 
 Inkrafttreten
 01.01.2007
@@ -935,7 +1030,59 @@ Inkrafttreten
 01.03.2012
 01.03.2012
 01.03.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.11.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -946,7 +1093,59 @@ Art. 51 Abs. 3
 Art. 64 Abs. 1
 Art. 66 Abs. 1
 Art. 66 Abs. 2
+Art. 3 Abs. 1
+Art. 3 Abs. 2, b)
+Art. 3 Abs. 4
+Art. 21 Abs. 1
+Art. 50
+Art. 50 Abs. 3
+Art. 58 Abs. 1
+Art. 65
+Art. 65 Abs. 1
+Art. 65 Abs. 2
+Art. 65 Abs. 3
+Art. 65 Abs. 4
+Art. 65 Abs. 4, b)
+Art. 66 Abs. 5bis
+Art. 66 Abs. 6
 Art. 50 Abs. 1
+Art. 15 Abs. 3
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 43 Abs. 2
+Art. 43a
+Art. 46a
+Art. 57 Abs. 1
+Art. 57 Abs. 2
+Art. 57 Abs. 2, a)
+Art. 57 Abs. 2, b)
+Art. 57 Abs. 2, c)
+Art. 57 Abs. 3
+Art. 57 Abs. 3, a)
+Art. 57 Abs. 3, b)
+Art. 57 Abs. 3, c)
+Art. 57 Abs. 4
+Art. 57 Abs. 5
+Art. 60
+Art. 60 Abs. 1
+Art. 60 Abs. 2
+Art. 60 Abs. 3
+Art. 60a
+Art. 63 Abs. 1, c)
+Art. 63 Abs. 1, d)
+Art. 66
+Art. 66 Abs. 1
+Art. 66 Abs. 2
+Art. 66 Abs. 3
+Art. 66 Abs. 4
+Art. 66 Abs. 4, a)
+Art. 66 Abs. 4, b)
+Art. 66 Abs. 4, c)
 
 Änderung
 Erstfassung
@@ -958,63 +1157,500 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2010, 2550
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2016-019
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
 
-19
+170.400
+Beschluss
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 66 Abs. 5
+Art. 66 Abs. 5bis
+Art. 66 Abs. 6
+Art. 67 Abs. 1
+Art. 72 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+
+21
 
 170.400
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 2, b)
+Art. 3 Abs. 4
 Art. 4 Abs. 2
+Art. 15 Abs. 3
 Art. 18 Abs. 2
 Art. 18 Abs. 4
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 21 Abs. 1
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 43 Abs. 2
+Art. 43a
+Art. 46a
+Art. 50
 Art. 50 Abs. 1
+Art. 50 Abs. 3
 Art. 51 Abs. 3
+Art. 57 Abs. 1
+Art. 57 Abs. 2
+Art. 57 Abs. 2, a)
+Art. 57 Abs. 2, b)
+Art. 57 Abs. 2, c)
+Art. 57 Abs. 3
+Art. 57 Abs. 3, a)
+Art. 57 Abs. 3, b)
+Art. 57 Abs. 3, c)
+Art. 57 Abs. 4
+Art. 57 Abs. 5
+Art. 58 Abs. 1
+Art. 60
+Art. 60 Abs. 1
+Art. 60 Abs. 2
+Art. 60 Abs. 3
+Art. 60a
+Art. 63 Abs. 1, c)
+Art. 63 Abs. 1, d)
 Art. 64 Abs. 1
+Art. 65
+Art. 65 Abs. 1
+Art. 65 Abs. 2
+Art. 65 Abs. 3
+Art. 65 Abs. 4
+Art. 65 Abs. 4, b)
+Art. 66
+Art. 66 Abs. 1
 Art. 66 Abs. 1
 Art. 66 Abs. 2
+Art. 66 Abs. 2
+Art. 66 Abs. 3
+Art. 66 Abs. 4
+Art. 66 Abs. 4, a)
+Art. 66 Abs. 4, b)
+Art. 66 Abs. 4, c)
+Art. 66 Abs. 5
+Art. 66 Abs. 5bis
 
-20
+22
 
 Beschluss
 14.06.2006
+20.10.2015
+20.10.2015
+20.10.2015
 17.10.2006
+31.08.2016
 09.12.2008
 09.12.2008
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+20.10.2015
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+20.10.2015
 19.04.2016
+20.10.2015
 16.06.2010
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+20.10.2015
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
 19.10.2011
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+31.08.2016
 19.10.2011
+31.08.2016
 19.10.2011
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+31.08.2016
+20.10.2015
 
 Inkrafttreten
 01.01.2007
+01.01.2017
+01.01.2017
+01.01.2017
 01.05.2007
+01.01.2017
 01.04.2009
 01.04.2009
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.11.2016
+01.01.2017
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.03.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.03.2012
+01.01.2017
 01.03.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 aufgehoben
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+
+AGS Fundstelle
+2016-001
+2016-001
+2016-001
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-001
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-001
+2016-019
+2016-001
+2010, 2550
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-001
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-031
+2016-001
+
+170.400
+Element
+Art. 66 Abs. 5bis
+Art. 66 Abs. 6
+Art. 66 Abs. 6
+Art. 67 Abs. 1
+Art. 72 Abs. 2
+
+Beschluss
+31.08.2016
+20.10.2015
+31.08.2016
+31.08.2016
+31.08.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Änderung
+geändert
+geändert
+geändert
+geändert
 geändert
 
 AGS Fundstelle
-2016-019
-2010, 2550
--
+2016-031
+2016-001
+2016-031
+2016-031
+2016-031
+
+23
