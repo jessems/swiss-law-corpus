@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.16"
 title: "Verordnung zur Quellensteuer"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331.16/versions/982/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331.16/versions/1662/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2744"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Quellensteuer
 
-Vom 06.09.1994 (Stand 01.01.2015)
+Vom 06.09.1994 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -142,6 +142,15 @@ Die Tarife B, C, M und N gelten auch für eingetragene Partnerschaften. Die Kirc
 
 <sup>2</sup> Besitzen diese Arbeitnehmerinnen und Arbeiternehmer eine 120-Tage-Bewilligung, so sind sie für die in diesem Zeitraum erhaltenen Vergütungen quellensteuerpflichtig.
 
+###### § 12<sup>bis</sup> \* Empfänger von Mitarbeiterbeteiligungen
+
+<sup>1</sup> Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten Mitarbeiteroptionen im Ausland wohnhaft sind, werden für den geldwerten Vorteil anteilsmässig steuerpflichtig.
+
+<sup>2</sup> Die Steuer auf den geldwerten Vorteilen beträgt:
+
+- a. 14% für die Staatssteuer;
+- b. 7% für die Gemeindesteuer.
+
 # 3 Gemeinsame Bestimmungen
 
 ###### § 13 Bezugsminima
@@ -224,6 +233,7 @@ GS 31.699
 | 17.12.2013 | 01.01.2014 | § 11 Abs. 1 | geändert | GS 38.341 |
 | 17.12.2013 | 01.01.2014 | § 14a | totalrevidiert | GS 38.341 |
 | 19.08.2014 | 01.01.2015 | § 14 Abs. 1 | geändert | GS 2014.085 |
+| 06.12.2016 | 01.01.2017 | § 12<sup>bis</sup> | eingefügt | GS 2016.068 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -247,6 +257,7 @@ GS 31.699
 | § 10 Abs. 1 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
 | § 11 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | GS 38.341 |
 | § 12 Abs. 1 | 21.10.2008 | 01.01.2009 | geändert | GS 36.790 |
+| § 12<sup>bis</sup> | 06.12.2016 | 01.01.2017 | eingefügt | GS 2016.068 |
 | § 14 | 29.11.2011 | 01.01.2012 | totalrevidiert | GS 37.719 |
 | § 14 Abs. 1 | 19.08.2014 | 01.01.2015 | geändert | GS 2014.085 |
 | § 14a | 17.12.2013 | 01.01.2014 | totalrevidiert | GS 38.341 |
