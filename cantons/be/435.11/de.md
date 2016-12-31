@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/115240/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/115248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG)
-vom 14.06.2005 (Stand 01.01.2015)
+vom 14.06.2005 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 45 der Kantonsverfassung 1), gestützt auf Artikel 66
@@ -757,7 +757,7 @@ Interkantonale Schulgeldvereinbarungen
 Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über
 Schulgeldbeiträge abzuschliessen.
 
-6 Rechtspflege
+6 Rechtspflege und Datenschutz *
 Art. 55
 Verwaltungsrechtspflege
 1
@@ -798,6 +798,22 @@ Lehrkräfte sind von der Anzeigepflicht für von Amtes wegen zu verfolgende
 Verbrechen an die zuständige Strafverfolgungsbehörde gemäss Artikel 48 des
 Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 3) befreit, soweit
 das Wohl der Lernenden dies erfordert. *
+Art. 57a * Datenschutz
+1
+Die Bearbeitung und die Bekanntgabe von Personendaten von Lernenden
+richtet sich nach der Datenschutzgesetzgebung.
+2
+
+Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
+einander im Einzelfall Daten von Lernenden, einschliesslich besonders schützenswerter Daten, bekannt geben, wenn diese zur Erfüllung der jeweiligen ge setzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben vorbehalten.
+3
+
+Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
+Daten von Lernenden, einschliesslich besonders schützenswerter Daten, an
+die Behörden der abgebenden Schulen, wenn die Information der Qualitätssicherung der Schullaufbahnentscheide dient, bekannt geben.
+4
+
+Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung.
 
 7 Vollzug
 Art. 58
@@ -811,45 +827,45 @@ Art. 59
 Regierungsrat
 1
 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
+
+3)
+
+BSG 271.1
+
+17
 2
+
+435.11
 
 Er regelt durch Verordnung namentlich
 
 a
-b
-c
-d
-e
-f
-g
-h
-i
-k
-l
-m
-3)
 
 die Organisation des Berufsbildungsrats, der Schulräte und von Kommissionen,
+b
 die Brückenangebote,
+c
 die Bildung in beruflicher Praxis,
+d
 die Berufsfachschulen,
+e
 die disziplinarischen Massnahmen,
+f
 die Organisation und Durchführung der Qualifikationsverfahren und der
 Verfahren zur Anerkennung und Validierung nicht formal erworbener Bildung
+g
 die höhere Berufsbildung
+h
 die Weiterbildung,
+i
 die Berufs-, Studien- und Laufbahnberatung,
+k
 die Übertragung von Vollzugsaufgaben an Dritte und die Leistungsvereinbarungen und Leistungsverträge,
+l
 die Anreizsysteme, die Qualitätssysteme und die Wirkungskontrolle,
-die Finanzierung, die Beiträge und die Gebühren.
-BSG 271.1
-
-17
-
-435.11
-
+m * die Finanzierung, die Beiträge und die Gebühren,
+n * den Datenschutz.
 3
-
 Er kann seine Regelungsbefugnisse ganz oder teilweise der Erziehungsdirektion übertragen.
 
 8 Übergangs- und Schlussbestimmungen
@@ -867,9 +883,18 @@ für den Berufsbildungsrat und die übrigen Kommissionen mit dem Inkrafttreten d
 2
 Für Ausbildungsgänge, welche nach geltendem Recht begonnen worden
 sind, gelten bis zu deren Abschluss die bisherigen Gebührenregelungen.
+
+1)
+
+BSG 430.250
+
+435.11
+
+18
+
 3
 
-Beiträge für Angebote der allgemeinen Weiterbildung, die vor Inkrafttreten dieses Gesetzes bewilligt wurden, können längstens bis drei Monate nach Inkrafttreten gemäss dem Gesetz vom 10. Juni 1990 über die Förderung der Erwachsenenbildung (EFG)2) ausgerichtet werden. An Institutionen können in
+Beiträge für Angebote der allgemeinen Weiterbildung, die vor Inkrafttreten dieses Gesetzes bewilligt wurden, können längstens bis drei Monate nach Inkrafttreten gemäss dem Gesetz vom 10. Juni 1990 über die Förderung der Erwachsenenbildung (EFG)1) ausgerichtet werden. An Institutionen können in
 Ausnahmefällen längstens bis 31. Juli 2006 Betriebsbeiträge gewährt werden.
 Art. 61
 Änderung von Erlassen
@@ -880,9 +905,9 @@ Folgende Erlasse werden geändert:
 3.
 
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG):3)
-Kantonales Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG): 4)
-Kantonales Waldgesetz vom 5. Mai 1997 (KWaG):5)
+und der Verwaltung (Organisationsgesetz, OrG):2)
+Kantonales Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG): 3)
+Kantonales Waldgesetz vom 5. Mai 1997 (KWaG):4)
 
 Art. 62
 Aufhebung von Erlassen
@@ -890,28 +915,12 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1.
 2.
-
-1)
-2)
-3)
-4)
-5)
+3.
 
 Gesetz vom 10. Juni 1990 über die Förderung der Erwachsenenbildung
 (EFG) (BSG 434.1),
 Dekret vom 27. Juni 1991 über die Förderung der Erwachsenenbildung
 (BSG 434.11),
-BSG 430.250
-Aufgehoben; siehe Artikel 62
-BSG 152.01
-BSG 910.1
-BSG 921.11
-
-435.11
-3.
-
-18
-
 Gesetz vom 21. Januar 1998 über die Berufsbildung und die Berufsberatung (BerG) (BSG 435.11).
 
 Art. 63
@@ -932,16 +941,27 @@ Die nach neuem Recht zuständige Behörde beschliesst im Hinblick auf das Inkraf
 
 Änderungen im Anstellungsrecht gemäss Ziffer II dieser Änderung sind auf
 das dem Inkrafttreten folgende Schuljahr zu vollziehen.
+1)
+2)
+3)
+4)
 
-Bern, 14. Juni 2005
-
-Im Namen des Grossen Rates
-Der Präsident: Koch
-Der Vizestaatsschreiber: Krähenbühl
+Aufgehoben; siehe Artikel 62
+BSG 152.01
+BSG 910.1
+BSG 921.11
 
 19
+Bern, 19. November 2015
 
 435.11
+Im Namen des Grossen Rates
+Der Präsident: Jost
+Der Generalsekretär: Trees
+
+435.11
+
+20
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -965,6 +985,10 @@ Beschluss
 20.03.2014
 20.03.2014
 20.03.2014
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 
 Inkrafttreten
 01.01.2006
@@ -987,6 +1011,10 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -1009,6 +1037,10 @@ Art. 48 Abs. 4
 Art. 53 Abs. 3
 Titel T1
 Art. T1-1
+Titel 6
+Art. 57a
+Art. 59 Abs. 2, m
+Art. 59 Abs. 2, n
 
 Änderung
 Erstfassung
@@ -1030,6 +1062,10 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -1053,10 +1089,14 @@ BAG-Fundstelle
 14-76
 14-76
 14-76
+16-068
+16-068
+16-068
+16-068
+
+21
 
 435.11
-
-20
 
 Änderungstabelle - nach Artikel
 Element
@@ -1074,10 +1114,14 @@ Art. 48 Abs. 4
 Art. 51 Abs. 1
 Art. 51 Abs. 2
 Art. 53 Abs. 3
+Titel 6
 Art. 55 Abs. 1
 Art. 55 Abs. 3
 Art. 57
 Art. 57 Abs. 1
+Art. 57a
+Art. 59 Abs. 2, m
+Art. 59 Abs. 2, n
 Titel T1
 Art. T1-1
 
@@ -1096,10 +1140,14 @@ Beschluss
 27.03.2007
 27.03.2007
 20.03.2014
+19.11.2015
 29.10.2008
 10.04.2008
 11.06.2009
 11.06.2009
+19.11.2015
+19.11.2015
+19.11.2015
 20.03.2014
 20.03.2014
 
@@ -1118,10 +1166,14 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.01.2015
+01.01.2017
 01.01.2009
 01.01.2009
 01.01.2011
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
 
@@ -1141,9 +1193,13 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -1162,9 +1218,13 @@ BAG-Fundstelle
 08-7
 08-7
 14-76
+16-068
 08-123
 08-109
 09-148
 09-148
+16-068
+16-068
+16-068
 14-76
 14-76

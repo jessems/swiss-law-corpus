@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/115240/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/115248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (LFOP)
-du 14.06.2005 (état au 01.01.2015)
+du 14.06.2005 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 45 de la Constitution cantonale 1) et vu l’article 66 de la
@@ -28,15 +28,11 @@ arrête:
 Art. 1
 Champ d’application
 1
-La présente loi régit la mise en œuvre de la législation fédérale sur la
-formation professionnelle initiale, la formation professionnelle supérieure, la
-formation continue à des fins professionnelles ainsi que l’orientation scolaire et
-professionnelle. Elle régit la formation continue générale
+La présente loi régit la mise en œuvre de la législation fédérale sur la formation professionnelle initiale, la formation professionnelle supérieure, la formation continue à des fins professionnelles ainsi que l’orientation scolaire et professionnelle. Elle régit la formation continue générale
 2
 
-Elle vise à garantir une formation et une orientation professionnelles
-performantes, de qualité et attrayantes. Ces prestations sont axées sur les
-besoins de la société, du monde du travail et des personnes en formation.
+Elle vise à garantir une formation et une orientation professionnelles performantes, de qualité et attrayantes. Ces prestations sont axées sur les besoins
+de la société, du monde du travail et des personnes en formation.
 Art. 2
 Objectifs et effets
 1
@@ -84,12 +80,9 @@ entre les hommes et les femmes;
 corriger un déséquilibre qui s’est produit ou menace de se produire sur le
 marché de la formation professionnelle initiale;
 contribuer à une meilleure intégration des salariés et des salariées dans
-le monde du travail en reconnaissant et en validant les formations
-acquises par des voies informelles;
-contribuer à accroître la qualité et promouvoir l’innovation dans la
-formation professionnelle et la formation continue;
-renforcer le pouvoir économique du canton par le biais d’une offre de
-formation appropriée et
+le monde du travail en reconnaissant et en validant les formations acquises par des voies informelles;
+contribuer à accroître la qualité et promouvoir l’innovation dans la formation professionnelle et la formation continue;
+renforcer le pouvoir économique du canton par le biais d’une offre de formation appropriée et
 encourager l’harmonisation et la collaboration intercantonales.
 
 Art. 3
@@ -113,15 +106,13 @@ d
 
 des organisations du monde du travail (OMT),
 d’autres organisations,
-des prestataires de la formation professionnelle et de la formation
-continue et
+des prestataires de la formation professionnelle et de la formation continue et
 d’autres cantons.
 
 Art. 5
 Droit de participation
 1
-Les prestataires veillent à ce que le corps enseignant et les personnes en
-formation disposent d’un droit de participation approprié.
+Les prestataires veillent à ce que le corps enseignant et les personnes en formation disposent d’un droit de participation approprié.
 
 3
 
@@ -130,23 +121,18 @@ formation disposent d’un droit de participation approprié.
 Art. 6
 Conseil pour la formation professionnelle
 1
-Le Conseil pour la formation professionnelle conseille la Direction de
-l’instruction publique pour toutes les questions stratégiques relatives à la
-formation professionnelle, à la formation continue ainsi qu’à l’orientation
-scolaire et professionnelle. Il peut faire des propositions à la Direction de
-l’instruction publique.
+Le Conseil pour la formation professionnelle conseille la Direction de l’instruction publique pour toutes les questions stratégiques relatives à la formation
+professionnelle, à la formation continue ainsi qu’à l’orientation scolaire et professionnelle. Il peut faire des propositions à la Direction de l’instruction publique.
 2
 
 Il se compose en particulier de représentants et de représentantes des OMT,
 d’institutions de formation, d’organisations de la formation continue et de
-l’orientation professionnelle et des milieux scientifiques. Les régions
-linguistiques sont représentées de manière appropriée. La Direction de
-l’instruction publique nomme les membres de ce conseil.
+l’orientation professionnelle et des milieux scientifiques. Les régions linguistiques sont représentées de manière appropriée. La Direction de l’instruction
+publique nomme les membres de ce conseil.
 3
 
 Le Conseil-exécutif règle la composition, les tâches et l’organisation du
-conseil ainsi que la période de fonction de ses membres par voie
-d’ordonnance.
+conseil ainsi que la période de fonction de ses membres par voie d’ordonnance.
 
 2 Eventail de prestations
 2.1 Formation initiale
@@ -154,21 +140,11 @@ d’ordonnance.
 Art. 7
 But et organisation
 1
-La formation initiale conduit à l’attestation
-professionnelle ou au certificat fédéral de capacité.
-
-fédérale
-
-de
-
-formation
-
+La formation initiale conduit à l’attestation fédérale de formation professionnelle ou au certificat fédéral de capacité.
 2
 
-Elle est acquise dans l’entreprise d’apprentissage ou dans le réseau
-d’entreprises formatrices, à l’école professionnelle et dans des cours
-interentreprises. Au besoin, le canton peut gérer des écoles à plein temps et
-des écoles de métiers, qui dispensent la formation professionnelle initiale.
+Elle est acquise dans l’entreprise d’apprentissage ou dans le réseau d’entreprises formatrices, à l’école professionnelle et dans des cours interentreprises.
+Au besoin, le canton peut gérer des écoles à plein temps et des écoles de métiers, qui dispensent la formation professionnelle initiale.
 3
 
 Le canton gère des formations transitoires à titre de préparation à la formation
@@ -193,9 +169,7 @@ dessine sur le marché pour la formation professionnelle initiale.
 Art. 9
 Principe
 1
-Le canton gère un éventail approprié de formations transitoires; celles-ci
-préparent à la formation professionnelle initiale les personnes accusant des
-déficits de formation après la scolarité obligatoire.
+Le canton gère un éventail approprié de formations transitoires; celles-ci pré parent à la formation professionnelle initiale les personnes accusant des déficits de formation après la scolarité obligatoire.
 2
 
 Les formations transitoires proposées sont
@@ -219,17 +193,13 @@ Art. 11
 Admission
 1
 Est admis à une année scolaire de préparation professionnelle quiconque a
-besoin d’une préparation supplémentaire pour accéder à une formation
-professionnelle initiale et a réussi la procédure d’admission.
+besoin d’une préparation supplémentaire pour accéder à une formation professionnelle initiale et a réussi la procédure d’admission.
 2
 
-Est admis à un préapprentissage et à d’autres formations transitoires
-quiconque n’a pas trouvé de place de formation au cycle secondaire II.
+Est admis à un préapprentissage et à d’autres formations transitoires quiconque n’a pas trouvé de place de formation au cycle secondaire II.
 3
 
-Est admis à une formation transitoire préparant à une formation initiale
-spécifique quiconque a prouvé lors de la procédure d’admission qu’il ou elle
-possédait l’aptitude requise.
+Est admis à une formation transitoire préparant à une formation initiale spécifique quiconque a prouvé lors de la procédure d’admission qu’il ou elle possédait l’aptitude requise.
 4
 
 Une admission n’est possible que dans la limite des places disponibles.
@@ -244,9 +214,7 @@ qu’il n’existe pas de prescriptions fédérales.
 Art. 13
 Encadrement et surveillance
 1
-Le service compétent de la Direction de l’instruction publique encadre et
-surveille la formation à la pratique professionnelle dispensée par les
-prestataires.
+Le service compétent de la Direction de l’instruction publique encadre et surveille la formation à la pratique professionnelle dispensée par les prestataires.
 
 5
 
@@ -254,41 +222,24 @@ prestataires.
 
 2
 
-Pour ce faire, il peut avoir recours à des spécialistes de la pratique
-professionnelle.
+Pour ce faire, il peut avoir recours à des spécialistes de la pratique professionnelle.
 3
 
-Le Conseil-exécutif règle par voie d’ordonnance l’encadrement individuel
-spécialisé des personnes suivant la formation initiale en deux ans.
+Le Conseil-exécutif règle par voie d’ordonnance l’encadrement individuel spécialisé des personnes suivant la formation initiale en deux ans.
 Art. 14
 Formateurs et formatrices
 1
-Le canton assure une offre adaptée aux besoins pour la formation des
-formateurs et des formatrices à la pratique professionnelle.
+Le canton assure une offre adaptée aux besoins pour la formation des formateurs et des formatrices à la pratique professionnelle.
 2
 
-Le service compétent de la Direction de l’instruction publique reconnaît les
-filières de formation privées si elles satisfont aux exigences du droit fédéral
+Le service compétent de la Direction de l’instruction publique reconnaît les filières de formation privées si elles satisfont aux exigences du droit fédéral
 Art. 15
 Cours interentreprises
 1
-Les cours interentreprises complètent
-professionnelle et la formation scolaire.
-
-la
-
-formation
-
-à
-
-la
-
-pratique
-
+Les cours interentreprises complètent la formation à la pratique professionnelle et la formation scolaire.
 2
 
-Le canton veille à ce que l’offre soit suffisante, avec le concours des
-organisations du monde du travail.
+Le canton veille à ce que l’offre soit suffisante, avec le concours des organisations du monde du travail.
 
 2.1.4 Ecoles professionnelles
 Art. 16
@@ -296,22 +247,18 @@ Art. 16
 Généralités
 1. Organisation
 1
-Le canton assure la formation générale et la formation spécifique à la
-profession dans des écoles professionnelles.
+Le canton assure la formation générale et la formation spécifique à la profession dans des écoles professionnelles.
 2
 
 La direction dirige l’école professionnelle. Celle-ci peut se diviser en sections.
 
 3
 
-Le Conseil-exécutif statue sur la création et la suppression d’écoles
-professionnelles cantonales.
+Le Conseil-exécutif statue sur la création et la suppression d’écoles professionnelles cantonales.
 Art. 17
 2. Discipline, mesures
 1
-En cas d’entrave sérieuse au bon fonctionnement de l’enseignement, la
-direction de l’école peut exclure des personnes en formation pendant douze
-semaines au maximum.
+En cas d’entrave sérieuse au bon fonctionnement de l’enseignement, la direction de l’école peut exclure des personnes en formation pendant douze semaines au maximum.
 2
 
 a
@@ -334,41 +281,34 @@ suspensif, à moins que l’autorité d’instruction ne l’ordonne.
 Art. 18
 3. Conseil d’école
 1
-La Direction de l’instruction publique peut instituer pour les écoles
-professionnelles un conseil d’école qui constitue un organe consultatif pour les
-questions stratégiques et un trait d’union entre l’école professionnelle, le
-monde du travail et la société.
+La Direction de l’instruction publique peut instituer pour les écoles professionnelles un conseil d’école qui constitue un organe consultatif pour les questions
+stratégiques et un trait d’union entre l’école professionnelle, le monde du travail
+et la société.
 2
 
 Le Conseil-exécutif règle la composition, les tâches et l’organisation du
-conseil ainsi que la période de fonction de ses membres par voie
-d’ordonnance.
+conseil ainsi que la période de fonction de ses membres par voie d’ordonnance.
 3
 
 Pour les écoles professionnelles placées sous la responsabilité d’organismes
-privés, la composition et l’organisation du conseil ainsi que la période de
-fonction de ses membres sont fixées par les organismes responsables
+privés, la composition et l’organisation du conseil ainsi que la période de fonction de ses membres sont fixées par les organismes responsables
 Art. 19
 4. Echange d’informations
 1
-Les organes compétents des écoles professionnelles et des entreprises
-formatrices sont en droit et tenus d’échanger, si nécessaire, des informations
-sur les résultats scolaires et le comportement des personnes en formation.
+Les organes compétents des écoles professionnelles et des entreprises formatrices sont en droit et tenus d’échanger, si nécessaire, des informations sur
+les résultats scolaires et le comportement des personnes en formation.
 Art. 20
 Ecoles à plein temps et écoles de métiers
 1
 Si nécessaire, le canton peut gérer des écoles supérieures de commerce, des
-écoles de métiers ou d’autres institutions qui dispensent la formation
-professionnelle initiale.
+écoles de métiers ou d’autres institutions qui dispensent la formation professionnelle initiale.
 2
 
 Est admis dans la limite des places disponibles quiconque peut justifier de
 son aptitude lors de la procédure d’admission.
 3
 
-Le Conseil-exécutif règle l’organisation, l’admission et la promotion, pour
-autant que celles-ci ne soient pas régies par le droit fédéral, par voie
-d’ordonnance.
+Le Conseil-exécutif règle l’organisation, l’admission et la promotion, pour autant que celles-ci ne soient pas régies par le droit fédéral, par voie d’ordonnance.
 Art. 21
 Maturité professionnelle
 1
@@ -389,15 +329,13 @@ professionnelle.
 Art. 22
 Commission cantonale de maturité professionnelle (CCMP)
 1
-La Commission cantonale de maturité professionnelle (CCMP) dirige et
-coordonne les examens de maturité professionnelle reconnus par la
-Confédération et assure la qualité. La Direction de l’instruction publique
-nomme les membres de cette commission.
+La Commission cantonale de maturité professionnelle (CCMP) dirige et coordonne les examens de maturité professionnelle reconnus par la Confédération
+et assure la qualité. La Direction de l’instruction publique nomme les membres
+de cette commission.
 2
 
 Le Conseil-exécutif règle la composition, les tâches et l’organisation de la
-commission ainsi que la période de fonction de ses membres par voie
-d’ordonnance.
+commission ainsi que la période de fonction de ses membres par voie d’ordonnance.
 
 2.1.5 Ecoles professionnelles privées non subventionnées
 Art. 23
@@ -407,15 +345,13 @@ des personnes à la procédure de qualification menant au certificat fédéral d
 capacité ont besoin d’une autorisation de formation.
 2
 
-Le service compétent de la Direction de l’instruction publique délivre
-l’autorisation de formation si la formation proposée satisfait aux exigences de
-qualité suivantes:
+Le service compétent de la Direction de l’instruction publique délivre l’autorisation de formation si la formation proposée satisfait aux exigences de qualité
+suivantes:
 a
 b
 c
 
-les responsables de la formation professionnelle sont suffisamment
-qualifiés;
+les responsables de la formation professionnelle sont suffisamment qualifiés;
 la surveillance des entreprises de stage par l’école professionnelle privée
 est assurée;
 l’école professionnelle garantit le lien avec le monde du travail.
@@ -423,19 +359,13 @@ l’école professionnelle garantit le lien avec le monde du travail.
 2.1.6 Procédure de qualification, certificats et titres
 Art. 24
 1
-Le service compétent de la Direction de l’instruction publique organise la
-procédure de qualification ainsi que la procédure de reconnaissance et de
-validation d’une formation acquise par des voies informelles.
+Le service compétent de la Direction de l’instruction publique organise la procédure de qualification ainsi que la procédure de reconnaissance et de validation d’une formation acquise par des voies informelles.
 2
 
-Il délivre l’attestation fédérale de formation professionnelle et le certificat
-fédéral de capacité.
+Il délivre l’attestation fédérale de formation professionnelle et le certificat fédéral de capacité.
 3
 
-Le Conseil-exécutif règle par voie d’ordonnance l’organisation et le
-déroulement de la procédure de qualification ainsi que de la procédure de
-reconnaissance et de validation de la formation acquise par des voies
-informelles.
+Le Conseil-exécutif règle par voie d’ordonnance l’organisation et le déroulement de la procédure de qualification ainsi que de la procédure de reconnaissance et de validation de la formation acquise par des voies informelles.
 
 435.11
 
@@ -465,8 +395,7 @@ Les filières de formation professionnelle supérieure sont gérées par des
 écoles professionnelles ou d’autres institutions appropriées.
 2
 
-Le canton peut gérer des écoles supérieures ayant le statut d’institutions
-autonomes.
+Le canton peut gérer des écoles supérieures ayant le statut d’institutions autonomes.
 3
 
 Les dispositions générales régissant les écoles professionnelles s’appliquent
@@ -477,8 +406,7 @@ Promotion
 Le canton peut encourager la formation professionnelle supérieure.
 2
 
-Il peut encourager davantage les offres de formation professionnelle
-supérieure qui présentent un intérêt public particulier.
+Il peut encourager davantage les offres de formation professionnelle supérieure qui présentent un intérêt public particulier.
 3
 
 Le Conseil-exécutif détermine par voie d’ordonnance les offres qui présentent
@@ -490,9 +418,7 @@ Les prescriptions fédérales s’appliquent à l’admission.
 2
 
 Si la demande de places de formation est supérieure à l’offre, l’admission se
-fait dans la limite des places disponibles. L’aptitude des candidats et des
-candidates à la formation est contrôlée dans le cadre d’une procédure
-d’admission.
+fait dans la limite des places disponibles. L’aptitude des candidats et des candidates à la formation est contrôlée dans le cadre d’une procédure d’admission.
 
 9
 
@@ -502,18 +428,15 @@ d’admission.
 Art. 29
 Offre, principes
 1
-La formation continue permet aux adultes d’acquérir, d’entretenir et de
-développer leurs compétences ou leurs qualifications en vue d’accroître leurs
-chances professionnelles ou d’organiser de manière responsable leur vie
-sociale ou privée et de s’y affirmer.
+La formation continue permet aux adultes d’acquérir, d’entretenir et de développer leurs compétences ou leurs qualifications en vue d’accroître leurs
+chances professionnelles ou d’organiser de manière responsable leur vie sociale ou privée et de s’y affirmer.
 2
 
 Le canton veille à ce que l’offre de formation continue réponde aux besoins et
 soutient les mesures visant à en améliorer la qualité.
 3
 
-L’offre de formation continue doit couvrir les coûts. En sont exclues les
-formations et les mesures qui sont encouragées par le canton.
+L’offre de formation continue doit couvrir les coûts. En sont exclues les formations et les mesures qui sont encouragées par le canton.
 Art. 30
 Prestataires
 1
@@ -529,23 +452,20 @@ l’être en quantité suffisante, sans son soutien.
 2
 
 Présentent un intérêt public particulier les formations et les mesures qui
-contribuent à l’intégration de l’individu dans la société et dans le monde du
-travail. Sont notamment encouragées les formations et les mesures
+contribuent à l’intégration de l’individu dans la société et dans le monde du travail. Sont notamment encouragées les formations et les mesures
 a
 b
 c
 d
 e
 
-destinées à des groupes de population défavorisés du fait de leur
-situation;
+destinées à des groupes de population défavorisés du fait de leur situation;
 portant sur des domaines et des thèmes qui concernent la culture ainsi
 que la cohésion et l’évolution sociales;
 visant à soutenir des personnes qui sont concernées par de profondes
 mutations économiques ou technologiques;
 visant à soutenir des organisations dans le développement de la qualité et
-visant à atténuer les disparités régionales dans l’offre de formations
-continues.
+visant à atténuer les disparités régionales dans l’offre de formations continues.
 
 435.11
 
@@ -554,8 +474,7 @@ continues.
 Art. 32
 Dispositions régissant les engagements
 1
-Pour les activités de formation continue proposées dans des institutions
-cantonales, les enseignants et les enseignantes ainsi que les conférenciers et
+Pour les activités de formation continue proposées dans des institutions cantonales, les enseignants et les enseignantes ainsi que les conférenciers et
 conférencières peuvent être engagés par contrat de droit public conformément
 à la législation sur le personnel.
 
@@ -565,15 +484,13 @@ Art. 33
 Le canton assure l’orientation scolaire et professionnelle.
 2
 
-Il veille à ce que l’offre régionale en matière de services d’orientation et
-d’information réponde aux besoins.
+Il veille à ce que l’offre régionale en matière de services d’orientation et d’information réponde aux besoins.
 
 3. Pilotage de l’offre de prestations
 3.1 Recensement des besoins et planification
 Art. 34
 1
-La Direction de l’instruction publique recense et analyse régulièrement les
-besoins en prestations.
+La Direction de l’instruction publique recense et analyse régulièrement les besoins en prestations.
 2
 
 Elle veille à ce que les moyens disponibles soient utilisés de façon ciblée et
@@ -587,17 +504,14 @@ l’offre de prestations avec les offres de formation d’autres services canton
 3.2 Délégation à des prestataires privés
 Art. 35
 1
-Les tâches fixées dans la présente loi peuvent être confiées à des
-prestataires privés, en particulier lorsque ces derniers peuvent fournir des
-prestations plus économiques et de meilleure qualité. La délégation de ces
-tâches peut s’accompagner d’une délégation des pouvoirs relevant de la
-puissance publique. *
+Les tâches fixées dans la présente loi peuvent être confiées à des prestataires privés, en particulier lorsque ces derniers peuvent fournir des prestations
+plus économiques et de meilleure qualité. La délégation de ces tâches peut
+s’accompagner d’une délégation des pouvoirs relevant de la puissance publique. *
 2
 
 Le Conseil-exécutif statue, au moyen d’un contrat, sur la délégation à un
 prestataire privé de la gestion d’une école professionnelle au sens de l’article
-16, alinéa 3 et, lorsqu’il existe un intérêt public particulier, de filières de
-formation d’une école supérieure. *
+16, alinéa 3 et, lorsqu’il existe un intérêt public particulier, de filières de formation d’une école supérieure. *
 
 11
 
@@ -605,28 +519,23 @@ formation d’une école supérieure. *
 
 3
 
-Le service compétent de la Direction de l’instruction publique statue sur la
-délégation des autres formations à des prestataires privés.
+Le service compétent de la Direction de l’instruction publique statue sur la délégation des autres formations à des prestataires privés.
 
 3.3 Conventions de prestations et contrats de prestations
 Art. 36
 Conclusion
 1
 Le service compétent de la Direction de l’instruction publique conclut des
-conventions de prestations ou des contrats de prestations avec les
-prestataires.
+conventions de prestations ou des contrats de prestations avec les prestataires.
 2
 
 Lors de la conclusion des contrats de prestations avec des tiers, il faut veiller
-à l’égalité de traitement de tous les prestataires. Ceux-ci doivent garantir la
-tenue d’une comptabilité des coûts et des rentrées financières et l’application
-des dispositions légales et des prescriptions de qualité.
+à l’égalité de traitement de tous les prestataires. Ceux-ci doivent garantir la tenue d’une comptabilité des coûts et des rentrées financières et l’application des
+dispositions légales et des prescriptions de qualité.
 Art. 37
 Contenu
 1
-Les conventions de prestations et les contrats de prestations fixent les
-prestations à fournir, les prescriptions de qualité, les normes et les ressources
-financières qui sont liées à ces prestations et les responsabilités.
+Les conventions de prestations et les contrats de prestations fixent les prestations à fournir, les prescriptions de qualité, les normes et les ressources finan cières qui sont liées à ces prestations et les responsabilités.
 2
 
 Le service compétent de la Direction de l’instruction publique approuve les
@@ -651,9 +560,7 @@ prestation correcte et efficace.
 Art. 39
 Formation de formateurs et de formatrices
 1
-La participation du canton aux frais de formation des formateurs et des
-formatrices est de 30 pour cent au maximum. Les sommes versées sont
-forfaitaires.
+La participation du canton aux frais de formation des formateurs et des formatrices est de 30 pour cent au maximum. Les sommes versées sont forfaitaires.
 
 435.11
 
@@ -663,8 +570,7 @@ Art. 40
 Cours interentreprises
 1
 La participation du canton aux frais des cours interentreprises est de 50 pour
-cent au maximum. Les sommes versées sont forfaitaires et alignées sur les
-tarifs convenus au plan intercantonal.
+cent au maximum. Les sommes versées sont forfaitaires et alignées sur les tarifs convenus au plan intercantonal.
 2
 
 Il est possible de déroger pour de justes motifs à ces tarifs.
@@ -683,22 +589,18 @@ examens professionnels fédéraux supérieurs
 Le canton peut verser des subventions couvrant jusqu’à 75 pour cent des
 coûts des cours préparatoires aux examens professionnels fédéraux ou aux
 examens professionnels fédéraux supérieurs. Ce subventionnement prend la
-forme de forfaits par étudiant ou étudiante versés aux prestataires ou aux
-étudiants et aux étudiantes eux-mêmes.
+forme de forfaits par étudiant ou étudiante versés aux prestataires ou aux étudiants et aux étudiantes eux-mêmes.
 2
 
 Le canton peut accroître le montant de ces forfaits si les cours préparatoires
 présentent un intérêt public particulier au sens de l’article 27, alinéas 2 et 3.
 Art. 41b * Ecoles supérieures et filières d’études postgrades
 1
-Le canton peut subventionner les filières de formation des écoles
-supérieures. Ce subventionnement prend la forme de forfaits par étudiant ou
-étudiante versés aux prestataires, dont le montant correspond en règle
-générale aux tarifs convenus à l’échelle intercantonale.
+Le canton peut subventionner les filières de formation des écoles supérieures. Ce subventionnement prend la forme de forfaits par étudiant ou étudiante versés aux prestataires, dont le montant correspond en règle générale
+aux tarifs convenus à l’échelle intercantonale.
 2
 
-En règle générale, le canton ne subventionne pas les filières d’études
-postgrades.
+En règle générale, le canton ne subventionne pas les filières d’études postgrades.
 3
 
 Si les filières de formation ou d’études présentent un intérêt public particulier
@@ -730,10 +632,8 @@ puissent pas être gérées de manière à couvrir les coûts.
 Art. 44
 Autres efforts en faveur de la formation
 1
-Le canton peut soutenir financièrement d’autres efforts en faveur de la
-formation tels que des projets pilotes, l’encouragement à la création de places
-d’apprentissage, des mesures visant à développer la formation et la qualité
-ainsi que l’information et la documentation.
+Le canton peut soutenir financièrement d’autres efforts en faveur de la formation tels que des projets pilotes, l’encouragement à la création de places d’ap prentissage, des mesures visant à développer la formation et la qualité ainsi
+que l’information et la documentation.
 Art. 45
 Contributions à des projets intercantonaux
 1
@@ -744,17 +644,13 @@ oeuvrant pour la coordination intercantonale.
 Art. 46
 Champ d’application
 1
-Les dispositions qui suivent, relatives aux émoluments, s’appliquent aux
-prestations fournies par des organismes cantonaux ou des tiers auxquels des
+Les dispositions qui suivent, relatives aux émoluments, s’appliquent aux prestations fournies par des organismes cantonaux ou des tiers auxquels des
 tâches ont été déléguées conformément à l’article 35, alinéa 2. *
 Art. 47
 Exemption d’émoluments
 1
 La fréquentation de l’école professionnelle est gratuite pour les personnes qui
-suivent la formation professionnelle initiale et pour les personnes visées à
-l’article 32 de l’ordonnance fédérale du 19 novembre 2003 sur la formation
-professionnelle (OFPr)1) qui ne disposent pas d’un diplôme du cycle secondaire
-II.
+suivent la formation professionnelle initiale et pour les personnes visées à l’article 32 de l’ordonnance fédérale du 19 novembre 2003 sur la formation professionnelle (OFPr)1) qui ne disposent pas d’un diplôme du cycle secondaire II.
 2
 
 La fréquentation de l’enseignement préparant à la maturité professionnelle
@@ -763,6 +659,7 @@ est gratuite.
 
 L’approbation de contrats d’apprentissage ou de stage et la délivrance de
 l’autorisation de formation sont gratuites.
+
 1)
 
 RS 412.101
@@ -773,42 +670,31 @@ RS 412.101
 
 4
 
-Les examens visant à l’obtention du certificat fédéral de capacité, de
-l’attestation professionnelle fédérale et du certificat fédéral de maturité
-professionnelle dans le cadre de la formation professionnelle initiale sont
-gratuits. L’article 49, alinéa 2 est réservé.
+Les examens visant à l’obtention du certificat fédéral de capacité, de l’attestation professionnelle fédérale et du certificat fédéral de maturité professionnelle
+dans le cadre de la formation professionnelle initiale sont gratuits. L’article 49,
+alinéa 2 est réservé.
 5
 
-Les prestations de base de l’orientation scolaire et professionnelle sont
-gratuites.
+Les prestations de base de l’orientation scolaire et professionnelle sont gratuites.
 6
 
-Le Conseil-exécutif peut, par voie d’ordonnance, déclarer gratuites des
-formations transitoires au sens de l’article 9, alinéa 2, lettres b et c.
+Le Conseil-exécutif peut, par voie d’ordonnance, déclarer gratuites des formations transitoires au sens de l’article 9, alinéa 2, lettres b et c.
 Art. 48
 Emoluments de formation et de cours
 1
-Le montant de l’émolument prélevé pour la fréquentation de formations
-transitoires est de 300 à 1500 francs par semestre. Dans des cas de rigueur, le
-service compétent de la Direction de l’instruction publique peut, sur requête,
-renoncer partiellement ou totalement à cet émolument.
+Le montant de l’émolument prélevé pour la fréquentation de formations transitoires est de 300 à 1500 francs par semestre. Dans des cas de rigueur, le service compétent de la Direction de l’instruction publique peut, sur requête, renoncer partiellement ou totalement à cet émolument.
 2
 
-Le montant de l’émolument prélevé pour la fréquentation de l’école
-professionnelle auprès des personnes qui n’entrent pas dans la catégorie visée
-à l’article 47, alinéa 1 est de 300 à 1500 francs par semestre.
+Le montant de l’émolument prélevé pour la fréquentation de l’école professionnelle auprès des personnes qui n’entrent pas dans la catégorie visée à l’article 47, alinéa 1 est de 300 à 1500 francs par semestre.
 3
 
-Le montant de l’émolument prélevé pour la fréquentation d’une filière de
-formation professionnelle supérieure couvre les coûts restants après déduction
-du financement cantonal ou des subventions cantonales. L’alinéa 4 est
-réservé. *
+Le montant de l’émolument prélevé pour la fréquentation d’une filière de formation professionnelle supérieure couvre les coûts restants après déduction du
+financement cantonal ou des subventions cantonales. L’alinéa 4 est réservé. *
 4
 
-Le montant de l’émolument prélevé pour la fréquentation d’une filière de
-formation ou d’études dont les coûts restants sont couverts par le canton en
-vertu de l’article 41b, alinéa 3 correspond au moins au montant de l’émolument
-fixé dans la législation sur la Haute école spécialisée bernoise. *
+Le montant de l’émolument prélevé pour la fréquentation d’une filière de formation ou d’études dont les coûts restants sont couverts par le canton en vertu
+de l’article 41b, alinéa 3 correspond au moins au montant de l’émolument fixé
+dans la législation sur la Haute école spécialisée bernoise. *
 5
 
 Le montant de l’émolument prélevé pour la fréquentation d’une formation pour
@@ -817,8 +703,7 @@ par le canton couvre au moins les coûts restants.
 Art. 49
 Procédure d’admission et d’examen
 1
-Le Conseil-exécutif règle les émoluments prélevés pour la procédure
-d’admission et d’examen par voie d’ordonnance.
+Le Conseil-exécutif règle les émoluments prélevés pour la procédure d’admission et d’examen par voie d’ordonnance.
 2
 
 Un émolument au sens de l’alinéa 1 peut être prélevé en cas d’absence ou de
@@ -833,9 +718,7 @@ désistement injustifié à un examen ou en cas de répétition des examens vis�
 Art. 50
 1
 Le Conseil-exécutif règle par voie d’ordonnance l’indemnité des membres du
-Conseil pour la formation professionnelle, des conseils d’école, de la
-Commission cantonale de maturité professionnelle et d’autres participants et
-participantes.
+Conseil pour la formation professionnelle, des conseils d’école, de la Commission cantonale de maturité professionnelle et d’autres participants et participantes.
 
 4.5 Compétences en matière d’autorisation de dépenses
 Art. 51
@@ -849,15 +732,13 @@ en matière d’autorisation de dépenses sont réservées. *
 
 3
 
-Les compétences ordinaires en matière d’autorisation de dépenses
-s’appliquent aux investissements.
+Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
 
 4.6 Systèmes d’incitation
 Art. 52
 1
 Le Conseil-exécutif peut créer par voie d’ordonnance des systèmes collectifs
-d’incitation pour les prestataires cantonaux et privés conformément à la
-législation sur le pilotage des finances et des prestations.
+d’incitation pour les prestataires cantonaux et privés conformément à la législation sur le pilotage des finances et des prestations.
 
 5 Collaboration intercantonale
 Art. 53
@@ -893,20 +774,17 @@ Les conventions intercantonales sont réservées.
 Art. 54
 Conventions intercantonales sur les écolages
 1
-Le Conseil-exécutif est habilité à conclure avec d’autres cantons des
-conventions sur les contributions aux écolages.
+Le Conseil-exécutif est habilité à conclure avec d’autres cantons des conventions sur les contributions aux écolages.
 
-6 Voies de droit
+6 Voies de droit et protection des données *
 Art. 55
 Juridiction administrative
 1
-Les décisions rendues en vertu de la présente loi peuvent faire l’objet d’un
-recours auprès de la Direction de l’instruction publique. *
+Les décisions rendues en vertu de la présente loi peuvent faire l’objet d’un recours auprès de la Direction de l’instruction publique. *
 2
 
-Les décisions et les décisions sur recours rendues par la Direction de
-l’instruction publique peuvent être attaquées conformément aux dispositions de
-la loi sur la procédure et la juridiction administratives (LPJA) 1).
+Les décisions et les décisions sur recours rendues par la Direction de l’instruction publique peuvent être attaquées conformément aux dispositions de la
+loi sur la procédure et la juridiction administratives (LPJA)1).
 3
 
 …*
@@ -942,12 +820,29 @@ RSB 271.1
 
 435.11
 
+Art. 57a * Protection des données
+1
+Le traitement et la communication des données personnelles de personnes
+en formation est régi par la législation sur la protection des données.
+2
+
+De plus, les personnes chargées de l’exécution de la présente loi peuvent se
+communiquer au cas par cas les données de personnes en formation, y compris les données particulièrement dignes de protection, qui sont impérativement
+nécessaires pour l’accomplissement des différentes tâches légales. Les obligations particulières de garder le secret sont réservées.
+3
+
+De plus, les personnes chargées de l’exécution de la présente loi peuvent
+communiquer les données de personnes en formation, y compris les données
+particulièrement dignes de protection, aux autorités des écoles dont sont issues les personnes en formation, si ces informations contribuent à l’assurancequalité des décisions d’orientation.
+4
+
+Le traitement et la communication de données dans le cadre de la collaboration interinstitutionnelle (CII) sont régis par la législation cantonale sur le marché du travail.
+
 7 Exécution
 Art. 58
 Direction de l’instruction publique
 1
-Le service compétent de la Direction de l’instruction publique exerce la
-surveillance sur l’activité des prestataires.
+Le service compétent de la Direction de l’instruction publique exerce la surveillance sur l’activité des prestataires.
 2
 
 Il exécute la législation de la Confédération et du canton, pour autant que la
@@ -959,42 +854,42 @@ Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
 2
 
 a
+b
+c
+d
+e
+f
 
 Il règle par voie d’ordonnance notamment
-
 l’organisation du Conseil pour la formation professionnelle, des conseils
 d’école et des commissions,
-b
 les formations transitoires,
-c
 la formation à la pratique professionnelle,
-d
 les écoles professionnelles,
-e
 les mesures disciplinaires,
-f
-l’organisation et la conduite des procédures de qualification et de la
-procédure de reconnaissance et de validation d’une formation acquise par
+l’organisation et la conduite des procédures de qualification et de la procédure de reconnaissance et de validation d’une formation acquise par
 des voies informelles,
-g
-la formation professionnelle supérieure,
-h
-la formation continue,
-i
-l’orientation scolaire et professionnelle,
-k
-la délégation de tâches d’exécution à des tiers ainsi que les conventions
-de prestations et les contrats de prestations,
-l
-les systèmes d’incitation, la qualité et le contrôle d’efficacité,
-m le financement, les contributions et les émoluments.
-3
-Il peut déléguer en partie ou en totalité ses compétences législatives à la
-Direction de l’instruction publique.
 
 435.11
 
 18
+
+g
+h
+i
+k
+
+la formation professionnelle supérieure,
+la formation continue,
+l’orientation scolaire et professionnelle,
+la délégation de tâches d’exécution à des tiers ainsi que les conventions
+de prestations et les contrats de prestations,
+l
+les systèmes d’incitation, la qualité et le contrôle d’efficacité,
+m * le financement, les contributions et les émoluments,
+n * la protection des données.
+3
+Il peut déléguer en partie ou en totalité ses compétences législatives à la Direction de l’instruction publique.
 
 8 Dispositions transitoires et dispositions finales
 Art. 60
@@ -1004,8 +899,7 @@ La période de fonction des commissions constituées en vertu de l’ancien droi
 s’achève
 a
 
-à l’expiration de la période de fonction, mais au plus tard à l’entrée en
-vigueur de la modification du 25 septembre 2005 de la loi du 20 janvier
+à l’expiration de la période de fonction, mais au plus tard à l’entrée en vigueur de la modification du 25 septembre 2005 de la loi du 20 janvier
 1993 sur le statut du personnel enseignant (LSE) 1), pour les commissions
 scolaires
 b
@@ -1020,9 +914,19 @@ l’achèvement de la formation.
 Les contributions destinées à des activités de formation continue générale et
 accordées avant l’entrée en vigueur de la présente loi peuvent continuer d’être
 versées pendant au plus trois mois après l’entrée en vigueur, conformément à
-la loi du 10 juin 1990 sur l’aide à la formation des adultes 2). Dans des cas
-exceptionnels, des subventions d’exploitation peuvent être octroyées jusqu’au
-31 juillet 2006 au plus tard.
+la loi du 10 juin 1990 sur l’aide à la formation des adultes 2). Dans des cas exceptionnels, des subventions d’exploitation peuvent être octroyées jusqu’au 31
+juillet 2006 au plus tard.
+
+1)
+2)
+
+RSB 430.250
+RSB 434.1
+
+19
+
+435.11
+
 Art. 61
 Modification d’actes législatifs
 1
@@ -1031,10 +935,9 @@ Les actes législatifs suivants sont modifiés:
 2.
 3.
 
-Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de
-l’administration (Loi d’organisation, LOCA)3):
-Loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) 4):
-Loi cantonale du 5 mai 1997 sur les forêts (LCFo)5):
+Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (Loi d’organisation, LOCA)1):
+Loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) 2):
+Loi cantonale du 5 mai 1997 sur les forêts (LCFo)3):
 
 Art. 62
 Abrogation d’actes législatifs
@@ -1042,27 +945,11 @@ Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1.
 2.
-1)
-2)
-3)
-4)
-5)
+3.
 
 loi du 10 juin 1990 sur l’aide à la formation des adultes (LFA), (RSB
 434.1),
 décret du 27 juin 1991 sur l’aide à la formation des adultes (RSB 434.11),
-RSB 430.250
-RSB 434.1
-RSB 152.01
-RSB 910.1
-RSB 921.11
-
-19
-
-435.11
-
-3.
-
 loi du 21 janvier 1998 sur la formation et l’orientation professionnelles
 (LFOP) (RSB 435.11).
 
@@ -1080,19 +967,26 @@ ont déjà débuté au moment de l'entrée en vigueur de la présente modificati
 
 Les contrats de délégation en cours prennent fin à l'entrée en vigueur de la
 présente modification. L'autorité compétente selon le nouveau droit statue sur
-les délégations visées à l'article 35, alinéa 2 ou 3 dans la perspective de
-l'entrée en vigueur de la présente modification.
+les délégations visées à l'article 35, alinéa 2 ou 3 dans la perspective de l'en trée en vigueur de la présente modification.
 3
 
 Les modifications relatives au droit du personnel visées au chiffre II sont
 mises en œuvre à compter de l'année scolaire qui suit l'entrée en vigueur de la
 présente modification.
 
-Berne, le 14 juin 2005
+Berne, le 19 novembre 2015
+
+1)
+2)
+3)
+
+RSB 152.01
+RSB 910.1
+RSB 921.11
 
 Au nom du Grand Conseil,
-le président: Koch
-le vice-chancelier: Krähenbühl
+le président: Jost
+le secrétaire général: Trees
 
 435.11
 
@@ -1120,9 +1014,12 @@ Décision
 20.03.2014
 20.03.2014
 20.03.2014
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2006
 01.08.2008
 01.08.2008
@@ -1143,6 +1040,10 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -1170,6 +1071,10 @@ Art. 48 al. 4
 Art. 53 al. 3
 Titre T1
 Art. T1-1
+Titre 6
+Art. 57a
+Art. 59 al. 2, m
+Art. 59 al. 2, n
 
 première version
 modifié
@@ -1190,6 +1095,10 @@ modifié
 modifié
 modifié
 introduit
+introduit
+modifié
+introduit
+modifié
 introduit
 
 05-142
@@ -1212,6 +1121,10 @@ introduit
 14-76
 14-76
 14-76
+16-068
+16-068
+16-068
+16-068
 
 21
 
@@ -1236,10 +1149,14 @@ Art. 48 al. 4
 Art. 51 al. 1
 Art. 51 al. 2
 Art. 53 al. 3
+Titre 6
 Art. 55 al. 1
 Art. 55 al. 3
 Art. 57
 Art. 57 al. 1
+Art. 57a
+Art. 59 al. 2, m
+Art. 59 al. 2, n
 Titre T1
 Art. T1-1
 
@@ -1257,15 +1174,18 @@ Art. T1-1
 27.03.2007
 27.03.2007
 20.03.2014
+19.11.2015
 29.10.2008
 10.04.2008
 11.06.2009
 11.06.2009
+19.11.2015
+19.11.2015
+19.11.2015
 20.03.2014
 20.03.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2006
 01.01.2015
 01.08.2008
@@ -1280,10 +1200,14 @@ vigueur
 01.08.2008
 01.08.2008
 01.01.2015
+01.01.2017
 01.01.2009
 01.01.2009
 01.01.2011
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
 
@@ -1306,9 +1230,13 @@ modifié
 abrogé
 modifié
 modifié
+modifié
 abrogé
 titre modifié
 modifié
+introduit
+modifié
+introduit
 introduit
 introduit
 
@@ -1326,9 +1254,13 @@ introduit
 08-7
 08-7
 14-76
+16-068
 08-123
 08-109
 09-148
 09-148
+16-068
+16-068
+16-068
 14-76
 14-76
