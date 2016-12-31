@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.71"
 title: "Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69184/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/69186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13527"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die amtliche Schätzung der Grundstücke und
 das Grundpfandrecht
 (Schätzungs- und Grundpfandverordnung)
-vom 26. Oktober 2006 (Stand 1. Januar 2011)
+vom 26. Oktober 2006 (Stand 1. Januar 2017)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 22 des Gesetzes über die amtliche Schätzung der
 Grundstücke und das Grundpfandrecht vom 26. Oktober 20061),
@@ -29,21 +29,19 @@ Geltungsbereich
 1
 
 Diese Verordnung findet Anwendung auf die Grundstückschätzungen für
-die Errichtung von Grundpfandrechten und auf die Schätzung von
-Grundstücken und Anlagen bei Flur- und Wuhrgenossenschaften sowie
-für die Feststellung des Anrechnungswertes bei einer Erbteilung.
+die Errichtung von Grundpfandrechten, auf die Schätzung von Grundstücken und Anlagen bei Flur- und Wuhrgenossenschaften, für die Feststellung des Anrechnungswerts bei einer Erbteilung sowie auf die Schätzungen im Auftragsverhältnis für Dritte. *
 2
 
 Auf die Schätzungen nach Steuerrecht 2) findet sie Anwendung, soweit
 nicht besondere Vorschriften3) entgegenstehen.
 
-1
-2
-3
+1)
+2)
+3)
 
 GDB 213.7
 Art. 45 ff. StG (GDB 641.4)
-Ausführungsbestimmungen über das Schätzungsreglement (GDB 213.711)
+Ausführungsbestimmungen über die amtliche Steuerschätzung der nichtlandwirtschaftlichen Grundstücke (GDB 213.712)
 
 OGS 2006, 70
 
@@ -54,28 +52,19 @@ Schätzungsobjekte
 
 1
 
-Nach Massgabe dieser Verordnung werden mit ihren Bestandteilen
-geschätzt:
-a.
-die Grundstücke gemäss Art. 655 des Schweizerischen
-Zivilgesetzbuches (ZGB)4);
-b.
-die Gebäude, die nicht Bestandteil eines Grundstücks sind, unter
-Berücksichtigung des Heimfalls;
-c.
-die Bahn- und Seilanlagen;
-d.
-die Freileitungen und Kabelanlagen;
-e.
-die Wasserwerke und Wasserleitungen;
-f.
-die Kanalisationen;
-g.
-weitere Werke oder Anlagen, die der Perimeterpflicht unterliegen.
+Nach Massgabe dieser Verordnung werden mit ihren Bestandteilen die
+Grundstücke gemäss Art. 655 des Schweizerischen Zivilgesetzbuches
+(ZGB)4) geschätzt. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
+g. * …
 2
 
-Die mit den Grundstücken oder Anlagen verbundenen Rechte und
-Lasten sind bei der Bewertung zu berücksichtigen.
+Die mit den Grundstücken oder Anlagen verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen.
 1.1.2. Schätzung der landwirtschaftlichen Grundstücke
 Art. 3
 
@@ -83,19 +72,7 @@ Landwirtschaftliche Grundstücke
 
 1
 
-Als
-landwirtschaftlich
-gilt
-ein
-Grundstück,
-das
-gemäss
-Landwirtschaftsgesetzgebung
-für
-die
-landwirtschaftliche
-oder
-gartenbauliche Nutzung geeignet ist.
+Als landwirtschaftlich gilt ein Grundstück, das gemäss Landwirtschaftsgesetzgebung für die landwirtschaftliche oder gartenbauliche Nutzung geeignet ist.
 Art. 4
 
 Wertermittlung
@@ -103,23 +80,18 @@ Wertermittlung
 1
 
 Bei landwirtschaftlichen Grundstücken sind je nach Auftrag zu ermitteln:
-a.
-der Ertrags- bzw. der Steuerwert 5), der Schätzungswert und der
-Verkehrswert;
-b.
-die Belastungsgrenze für die Errichtung von Gülten gemäss Art. 848
-ZGB6);
-c.
-der Neuwert, der Minderwert und der Zeitwert der Gebäude.
+a. * der Ertrags- bzw. der Steuerwert 5);
+b. * der Grundpfandschätzungswert (Belastungsgrenze) für die Errichtung des Grundpfands gemäss Art. 793 ff. ZGB6);
+c. * der Verkehrswert.
 2
 
-Der Ertragswert und der Schätzungswert gemäss Absatz 1 werden nach
-den Bestimmungen des Bundesgesetzes über das bäuerliche
-Bodenrecht7) ermittelt.
-4
-5
-6
-7
+Der Ertrags- bzw. der Steuerwert und der Grundpfandschätzungswert
+(Belastungsgrenze) werden nach den Bestimmungen des Bundesgesetzes über das bäuerliche Bodenrecht7) und den dazu erlassenen Ausführungsbestimmungen ermittelt. *
+
+4)
+5)
+6)
+7)
 
 2
 
@@ -138,18 +110,10 @@ Der Ertragswert ist zugleich der Steuerwert.
 
 2
 
-Als
-Grundpfandschätzungswert
-(Belastungsgrenze)
-gilt
-der
-Schätzungswert im Sinne des Bundesgesetzes über das bäuerliche
-Bodenrecht8).
+Als Grundpfandschätzungswert (Belastungsgrenze) gilt der Schätzungswert im Sinne des Bundesgesetzes über das bäuerliche Bodenrecht 8).
 3
 
-Als Perimeterschätzungswert gilt der Ertragswert mit dem Zeitwert der
-Gebäude; bei Wäldern gilt ein bestimmter Ansatz je Quadratmeter, der
-vom kantonalen Amt für Wald und Raumentwicklung festzulegen ist.
+Bei Wäldern gilt ein bestimmter Ansatz je Quadratmeter, der vom kantonalen Amt für Wald und Raumentwicklung festzulegen ist. *
 1.1.3. Schätzung der nichtlandwirtschaftlichen Grundstücke
 Art. 6
 
@@ -157,71 +121,51 @@ Nichtlandwirtschaftliche Grundstücke
 
 1
 
-Als nichtlandwirtschaftliche Grundstücke gelten jene, die nicht der
-landwirtschaftlichen Nutzung gemäss Landwirtschaftsgesetzgebung
-dienen. Als nichtlandwirtschaftliche Grundstücke werden auch
-landwirtschaftliche Grundstücke behandelt, die zum Zwecke der
-Spekulation oder der Kapitalanlage erworben wurden und offensichtlich
-diesen Zwecken dienen.
+Als nichtlandwirtschaftliche Grundstücke gelten jene, die nicht der landwirtschaftlichen Nutzung gemäss Landwirtschaftsgesetzgebung dienen.
+Als nichtlandwirtschaftliche Grundstücke werden auch landwirtschaftliche
+Grundstücke behandelt, die zum Zwecke der Spekulation oder der Kapitalanlage erworben wurden und offensichtlich diesen Zwecken dienen.
 2
 
 Grundstücke, die ausschliesslich oder vorwiegend für gewerbliche oder
 industrielle Tierhaltungen, Gärtnereien, Baumschulen oder ähnliche
-Betriebe dienen, werden als nichtlandwirtschaftliche Grundstücke
-behandelt.
+Betriebe dienen, werden als nichtlandwirtschaftliche Grundstücke behandelt.
 Art. 7
 
 Wertermittlung
 
 1
 
-Bei nichtlandwirtschaftlichen Grundstücken sind je nach Auftrag zu
-ermitteln:
+Bei nichtlandwirtschaftlichen Grundstücken sind je nach Auftrag zu ermitteln:
 a.
 der Verkehrswert;
-b.
-der Steuerwert9);
-c.
-die Belastungsgrenze für die Errichtung von Gülten gemäss
-Art. 848 ZGB10);
-d.
-der Neuwert, der Minderwert und der Zeitwert der Gebäude.
-
-8
-9
-10
-
-SR 211.412.11
-Art. 45 ff. StG (GDB 641.4)
-SR 210
-3
-
-213.71
+b. * der Steuerwert9).
+c. * …
+d. * …
 Art. 8
 
 Wertanwendung
 
 1
 
-Als
-Grundpfandschätzungswert
-gilt
-Perimeterschätzungswert der Steuerwert 11).
+Als Grundlage für die Berechnung des Steuerwerts der nichtlandwirtschaftlichen Grundstücke dient der durch die Steuerverwaltung ermittelte
+Realwert oder Ertragswert. *
+
+8)
+9)
+
+SR 211.412.11
+Art. 45 ff. StG (GDB 641.4)
+3
+
+213.71
 Art. 9
-
-der
-
-Verkehrswert,
-
-als
 
 Verkehrswert im Allgemeinen
 
 1
 
-Der Verkehrswert ist der Schätzungswert, welcher in der Regel
-zwischen Realwert und Ertragswert liegt. Der erzielbare Kaufpreis ist
-angemessen zu berücksichtigen.
+Der Verkehrswert entspricht dem unter normalen Verhältnissen und
+ohne Rücksicht auf ungewöhnliche oder persönliche Verhältnisse erzielbaren Verkaufspreis am Stichtag. Der Begriff Verkehrswert ist dem ebenfalls verwendeten Begriff Marktwert gleichzusetzen. *
 2
 
 Preise, die zufolge persönlicher oder sonst im Einzelfall ungewöhnlicher
@@ -236,200 +180,234 @@ Verkehrswert von Bauland
 Bei der Ermittlung des Verkehrswertes von Bauland sind insbesondere
 die örtlichen Verhältnisse, die Lage, die Überbauungswahrscheinlichkeit
 sowie der Erschliessungsgrad angemessen zu berücksichtigen.
-Art. 11
+Art. 11 *
 
-Verkehrswert von gewerblichen
-und industriellen Betrieben
+…
 
-1
-
-Bei der Ermittlung des Verkehrswertes von Grundstücken, die
-ausschliesslich oder vorwiegend gewerblichen oder industriellen Zwecken
-dienen, sind insbesondere die technische Entwertung und die
-Zweckmässigkeit der Anlagen, die Nutzungsmöglichkeiten sowie die
-Möglichkeit des Grundstückverkaufs angemessen zu berücksichtigen.
 Art. 12
 
 Realwert
 
 1
 
-Der Realwert setzt sich zusammen aus der Summe des Bodenwertes,
-dem Zeitwert der Bauten sowie den Umgebungsanlagen und den
-Baunebenkosten.
+Der Realwert eines Grundstücks setzt sich zusammen aus der Summe
+des Landwerts, dem Zeitwert der Bauten sowie den Umgebungsanlagen
+und den Baunebenkosten. *
 2
 
-Als Bodenwert gilt der Wert, den Land im Baugebiet in ähnlicher Lage
-erreicht hat und der voraussichtlich während einer längeren Zeitspanne
-erreicht werden kann. Der Bodenwert soll in einem angemessenen
-Verhältnis zur Nutzung und zum Gesamtanlagewert des Grundstücks
-stehen (Lageklassen).
+Als Landwert gilt der Wert, den Land im Baugebiet in ähnlicher Lage er reicht hat und der voraussichtlich während einer längeren Zeitspanne erreicht werden kann. *
+3
 
-11
-
+Der Landwert soll in einem angemessenen Verhältnis zur Nutzung und
+zum Gesamtanlagewert des Grundstücks stehen (Lageklassen). *
 4
 
-Art. 45 ff. StG (GDB 641.4)
-
-213.71
+Der Zeitwert der Bauten entspricht dem Neuwert, abzüglich der dem Alter der Bauten entsprechenden Altersentwertung. *
 Art. 13
 
 Ertragswert
 
 1
 
-Der Ertragswert entspricht dem kapitalisierten Miet- bzw. Pachtwert des
-Grundstücks zu einem Satz, der nebst einer angemessenen Verzinsung
-des investierten Kapitals die bei der Bewirtschaftung des Grundstücks
-entstehenden Unkosten berücksichtigt. Zum Ertrag gehören auch die dem
-Eigenbedarf des Eigentümers oder der Eigentümerin dienenden
-Nutzungen des Grundstücks.
+Der Ertragswert eines Grundstücks entspricht dem kapitalisierten Mietbzw. Pachtwert des Grundstücks zu einem Satz, der nebst einer angemessenen Verzinsung des investierten Kapitals die bei der Bewirtschaftung des Grundstücks entstehenden Unkosten berücksichtigt. *
 2
 
-Der Ertragswert von Waldungen wird nach der durch den
-Wirtschaftsplan geregelten Nutzung oder nach der bei nachhaltiger
-Bewirtschaftung
-zulässigen
-Nutzung
-berechnet,
-wenn
-kein
-Wirtschaftsplan besteht. Wurde eine Waldung nicht genutzt, so wird auf
-den nach örtlichen Verhältnissen zu erwartenden jährlichen Holzzuwachs
-abgestellt.
+Zum Ertrag gehören auch die dem Eigenbedarf des Eigentümers oder
+der Eigentümerin dienenden Nutzungen des Grundstücks. *
+4
+
+213.71
+3
+
+Der Ertragswert von Waldungen wird nach der durch den Wirtschaftsplan geregelten Nutzung oder nach der bei nachhaltiger Bewirtschaftung
+zulässigen Nutzung berechnet, wenn kein Wirtschaftsplan besteht. Wurde
+eine Waldung nicht genutzt, so wird auf den nach örtlichen Verhältnissen
+zu erwartenden jährlichen Holzzuwachs abgestellt. *
 1.2. Schätzungsverfahren
 Art. 14
 
-Veranlassung der Grundpfandschätzung
+Landwert *
 
 1
 
-Der Eigentümer oder die Eigentümerin eines Grundstücks kann jederzeit
-eine Grundpfandschätzung verlangen. Nach Wertverminderungen ist er
-oder sie dazu verpflichtet.
+Innerhalb einer Gemeinde werden die Grundstücke bestimmten Landwertzonen zugeordnet. *
 2
 
-Hat das Grundbuch begründete Zweifel, ob eine Schätzung noch
-zutreffend ist, so kann es von sich aus eine neue Schätzung verlangen.
-Art. 15
+Für jede Landwertzone innerhalb der Bauzone wird der steuerlich
+massgebende Landwert festgelegt. *
+3
 
-Veranlassung der Perimeterschätzung
+Ausserhalb der Bauzonen gilt für überbaute Grundstücke ein reduzierter
+Landwert in Abhängigkeit der Distanz zur nächstgelegenen Landwertzone. *
+4
 
-1
+Bauzonen ohne zugewiesenen Landwert (Zonen für öffentliche Bauten
+und Anlagen, Klosterzonen, Kurzonen, Campingzonen, Grünzonen
+usw.) werden unter Berücksichtigung der jeweiligen Nutzung individuell
+durch die Steuerverwaltung bewertet. *
+5
 
-Die kantonale Steuerverwaltung wird tätig, wenn vom Regierungsrat ein
-entsprechender Auftrag erteilt wird.
-2
+Der Regierungsrat erlässt je Gemeinde einen Landwertplan mit höchstens acht Landwertzonen in der Preisbandbreite von Fr. 100.– bis 800.–
+pro m². Die Preisbandbreite kann entsprechend der Entwicklung auf dem
+Liegenschaftenmarkt gesenkt oder um höchstens 20 Prozent erhöht werden. *
+Art. 15 *
 
-Die zuständigen Organe der Genossenschaft können die Daten von
-Zwischenrevisionen unmittelbar bei der kantonalen Steuerverwaltung
-verlangen.
+…
+
 Art. 16
 
-Gesamt- und Teilrevision
+Teilrevision *
 
 1
 
-Jedes Grundstück ist in der Regel innert 15 Jahren von Amtes wegen
-einmal neu zu schätzen.
+Der Regierungsrat legt die Faktoren der schematischen, formelmässigen
+Bewertung für die Grundstückschätzung gemäss Artikel 17 dieser Verordnung alle acht Jahre fest. *
 2
 
-Der Regierungsrat kann eine Gesamt- oder Teilrevision auf einen
-bestimmten
-Stichtag oder im Rahmen eines fortlaufenden
-Schätzungsverfahrens durchführen lassen.
+Das Formular zur Festsetzung des Steuerwerts wird dem Grundeigentümer oder der Grundeigentümerin alle acht Jahre neu zugestellt. *
+
 5
 
 213.71
 Art. 17
 
-Zwischenrevision
+Grundstückschätzung *
 
 1
+
+Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen
+zur Festsetzung des Steuerwerts von Grundstücken, welcher dem Realoder Ertragswert entspricht. Die Schätzung wird anhand des Formulars
+zur Festsetzung des Steuerwerts vorgenommen. *
+2
+
+Sollte der nach Absatz 1 ermittelte Steuerwert nicht den tatsächlichen
+Verhältnissen entsprechen, kann der Steuerwert mittels individueller
+Schätzung nach anerkannten Grundsätzen der Liegenschaftenschätzung
+durch die kantonale Steuerverwaltung vorgenommen werden. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
+3
+
+…*
+
+4
+
+…*
+
+5
+
+…*
+
+6
+
+…*
+
+Art. 17a *
+
+Auftragsschätzung
+
+1
+
+Die amtliche Verkehrswert- oder Grundpfandschätzung ist in der Regel
+gestützt auf eine eingehende Besichtigung des Grundstücks oder der Anlage vorzunehmen.
+2
+
+Der Grundeigentümer, die Grundeigentümerin oder eine Stellvertretung
+hat der Besichtigung des Schätzungsobjekts beizuwohnen, Auskunft zu
+geben und auf Verlangen in Kauf-, Miet- und Pachtverträge, in Baupläne
+und kubische Berechnungen, sowie in Versicherungspolicen Einsicht zu
+gewähren.
+Art. 18
+1
+
+Neufestsetzung von Steuerwerten *
 
 Wenn im Bestand, in der rechtlichen oder tatsächlichen Qualität oder in
 der Nutzung eines Grundstücks eine wesentliche Änderung eingetreten
 ist, wird von Amtes wegen oder auf Begehren des Grundeigentümers
-oder der Grundeigentümerin eine Zwischenrevision vorgenommen.
-2
-
-Revisionsgründe sind insbesondere:
-a.
-Meliorationen,
-Güterzusammenlegungen,
-Entwässerungen,
-Aufforstungen,
-Rodungen,
-Verbauungen,
-raumplanerische
-Massnahmen;
-b.
-Errichtung, Umbau oder Abbruch von Dauerbauten;
-c.
-Änderung der Erschliessung durch Strassen, Kanalisationen und
-Leitungen aller Art;
-d.
-Handänderungen von landwirtschaftlichen Grundstücken zu einem
-nicht durch die landwirtschaftliche Nutzung bestimmten
-Erwerbspreis oder Anrechnungswert;
-e.
-Anstieg des Verkehrswertes landwirtschaftlicher Grundstücke auf
-eine nicht mehr durch die landwirtschaftliche Nutzung bestimmte
-Höhe;
-f.
-Teilung oder Vereinigung von Grundstücken, sofern diese dadurch
-in ihrer Gesamtheit eine Wertveränderung erfahren.
-3
-
-Die kantonale Steuerverwaltung
-Zwischenrevisionen vornehmen.
-
-kann
-
-nach
-
-Handänderungen
-
-4
-
-Sobald die Baubewilligungsbehörde einen Revisionsgrund feststellt, hat
-sie ihn von Amtes wegen zu melden. Sie prüft jährlich, ob die beantragten
-Revisionsschätzungen durchgeführt werden und erstattet hierüber dem
-Regierungsrat Bericht.
-5
-
-Die mit der Erhebung der Erbschafts- und Schenkungssteuer
-beauftragten Amtsstellen sind befugt, eine amtliche Verkehrs- oder
-Ertragswertschätzung zu verlangen.
-6
-
-Das Schätzungsbegehren ist bei der kantonalen Steuerverwaltung
-einzureichen.
-Art. 18
-1
-
-Schätzung
-
-Die Schätzung ist in der Regel gestützt auf eine eingehende
-Besichtigung des Grundstücks oder der Anlage vorzunehmen. Der
-Zeitpunkt der Besichtigung ist den Parteien rechtzeitig mitzuteilen.
+oder der Grundeigentümerin eine neue Schätzung vorgenommen. *
 
 6
 
 213.71
 2
 
-Der Eigentümer oder die Eigentümerin und andere Berechtigte haben
-den Schätzenden der kantonalen Steuerverwaltung innerhalb der
-üblichen Tageszeiten ungehindert Zutritt zu allen zu bewertenden
-Bereichen zu gewähren.
+Gründe sind insbesondere: *
+a. * Neubau, Erweiterung, Umbau, Renovation oder Abbruch von Dauerbauten;
+b. * Teilung oder Vereinigung von Grundstücken, sofern diese dadurch in
+ihrer Gesamtheit eine Wertveränderung erfahren;
+c. * Ein-, Um- und Auszonungen (Nutzungsplanungen).
 3
 
-Der Eigentümer oder die Eigentümerin oder eine Stellvertretung hat der
-Besichtigung des Schätzungsobjektes beizuwohnen, Auskunft zu geben
-und auf Verlangen in Kauf-, Miet- und Pachtverträge, in Baupläne,
-eingeschlossen kubische Berechnungen, sowie in Versicherungspolicen
-Einsicht zu gewähren.
+Die kantonale Steuerverwaltung kann nach Handänderungen neue
+Schätzungen vornehmen. *
+4
+
+Das Schätzungsbegehren ist bei der kantonalen Steuerverwaltung einzureichen. *
+Art. 18a *
+
+Pflichten des Grundeigentümers oder der Grundeigentümerin
+
+1
+
+Das Formular zur Festsetzung des Steuerwerts ist vom Grundeigentümer oder der Grundeigentümerin wahrheitsgetreu und vollständig auszufüllen und samt den vorgeschriebenen Beilagen innert der auf dem Formular aufgedruckten Frist bei der kantonalen Steuerverwaltung einzureichen.
+2
+
+Das passwortgeschützte Formular kann auch online ausgefüllt und eingereicht werden.
+3
+
+Die kantonale Steuerverwaltung gibt dem Grundeigentümer oder der
+Grundeigentümerin sämtliche ihr bekannten Daten, welche zur Festsetzung des Steuerwerts benötigt werden, auf dem Formular bekannt. Diese
+Werte sind durch den Grundeigentümer oder die Grundeigentümerin zu
+kontrollieren, zu korrigieren und zu ergänzen.
+4
+
+Unterlässt es der Grundeigentümer oder die Grundeigentümerin, das
+Formular oder die Beilagen (oder an deren Stelle den vorgegebenen Datenträger) einzureichen, oder reicht er oder sie ein mangelhaft ausgefülltes Formular ein, so kann er oder sie gemahnt werden, das Versäumte innert angemessener Frist nachzuholen. Die durch die schuldhafte Verletzung von Verfahrenspflichten verursachten Kosten, insbesondere auch für
+den Beizug von Sachverständigen, Durchführung von Augenscheinen,
+Kontrollen oder Beizug weiterer Dokumente, können ganz oder teilweise
+dem Grundeigentümer oder der Grundeigentümerin auferlegt werden.
+5
+
+Falls der Steuerverwaltung bereits alle Daten bekannt sind und es sich
+um kleinere Objekte handelt, kann auf den Versand des Formulars verzichtet werden. Die Schätzungswerte werden direkt mit einer schriftlichen
+Verfügung gemäss Art. 21 dieser Verordnung eröffnet.
+
+7
+
+213.71
+Art. 18b *
+1
+
+Aufgabe der kantonalen Steuerverwaltung
+
+Die kantonale Steuerverwaltung setzt den Steuerwert fest.
+
+2
+
+Sie kann insbesondere Sachverständige beiziehen, Augenscheine oder
+Kontrollen durchführen und Einsicht in weitere Dokumente wie Kaufverträge, Baupläne, Rechnungen, Versicherungspolicen usw. verlangen.
+3
+
+Die kantonale Steuerverwaltung kann den Steuerwert nach pflichtgemässem Ermessen festlegen:
+a.
+wenn der Grundeigentümer oder die Grundeigentümerin das Formular zur Festsetzung des Steuerwerts nicht einreicht;
+b.
+wenn die Schätzung mangels zuverlässigen Unterlagen nicht
+einwandfrei festgelegt werden kann.
+Art. 18c *
+
+Abrufverfahren
+
+1
+
+Der Datenbezug der Steuerverwaltung im Abrufverfahren erfolgt gemäss
+den Vorschriften des kantonalen Registerharmonisierungsgesetzes 10) und
+des kantonalen Datenschutzgesetzes11).
 Art. 19
 
 Berichtigung
@@ -441,95 +419,64 @@ Tatsachen oder infolge unrichtiger Rechtsanwendung in erheblichem
 Masse als unrichtig, so ist er von Amtes wegen neu festzusetzen.
 2
 
-Rechnungsfehler
-berichtigt.
+Rechnungsfehler werden von der kantonalen Steuerverwaltung berichtigt.
 Art. 20
-
-werden
-
-von
-
-der
-
-kantonalen
-
-Steuerverwaltung
+1
 
 Protokoll
 
-1
-
-Die kantonale Steuerverwaltung hat über jede Schätzung ein Protokoll
-aufzunehmen, das die Nachprüfung des Schätzungsergebnisses
-ermöglicht.
+Die kantonale Steuerverwaltung hat bei amtlichen Verkehrswert- oder
+Grundpfandschätzungen über jede Schätzung ein Protokoll aufzunehmen,
+das die Nachprüfung des Schätzungsergebnisses ermöglicht. *
 2
 
-Das Protokoll hat zu enthalten:
-a.
-die Namen der Parteien, der schätzenden Personen und der allfällig
-mitwirkenden Gutachter oder Gutachterinnen;
-b.
-den Namen und die genaue Bezeichnung des Grundstücks;
-c.
-die Grösse und Lage des Grundstücks, die Beschaffenheit des
-Bodens sowie das Alter und den Zustand der Anlagen;
-d.
-die angewandten Schätzungsregeln und Berechnungsarten;
-e.
-die ermittelten Werte;
-f.
-den Versicherungswert und das Jahr seiner letzten Anpassung;
-g.
-das Datum der Schätzung;
-h.
-die Unterschrift der schätzenden Personen.
+…*
+
+10)
+11)
+
+8
+
+GDB 131.4
+GDB 137.1
+
+213.71
 Art. 21
 
 Eröffnung der Schätzungswerte
 
 1
 
-Die Schätzungswerte werden den Parteien in einem schriftlichen Bericht
-eröffnet.
-7
-
-213.71
+Die Schätzungswerte werden dem Grundeigentümer oder der Grundeigentümerin oder einer Stellvertretung mit einer schriftlichen Verfügung
+eröffnet. *
 2
 
-Dem zuständigen Grundbuch wird auf Verlangen der Bericht zugestellt,
-sobald die Schätzung rechtskräftig geworden ist.
+Dem zuständigen Grundbuch wird der landwirtschaftliche Schätzungswert für die Belastungsgrenze zugestellt, sobald die Schätzung
+rechtskräftig geworden ist. *
 3
 
-Anstelle der Berichtzustellung kann bei Perimeterschätzungen während
-20 Tagen eine öffentliche Protokollauflage erfolgen.
+…*
+
 Art. 22
 
 Nachführung der Schätzungsakten
 
 1
 
-Das Grundbuch meldet der kantonalen Steuerverwaltung die
-Begründung von Stockwerkeigentum und Miteigentumsanteilen, die
-Handänderungen
-und
-Grundstückmutationen.
-Die
-kantonale
-Steuerverwaltung ist berechtigt in die Grundbuchdaten Einsicht zu
-nehmen, soweit dies für die Aufgabenerfüllung notwendig ist.
+Das Grundbuch meldet der kantonalen Steuerverwaltung die Begründung von Stockwerkeigentum und Miteigentumsanteilen, die Handänderungen und Grundstückmutationen. Die kantonale Steuerverwaltung ist
+berechtigt in die Grundbuchdaten Einsicht zu nehmen, soweit dies für die
+Aufgabenerfüllung notwendig ist.
 2
 
-Die Baubewilligungsbehörden melden der kantonalen Steuerverwaltung
-auch die nur auf Zeit bewilligten Bauten durch Zustellung der
-Bewilligungsentscheide.
+…*
+
 Art. 23
 
-Schätzungsreglement
+Ausführungsbestimmungen *
 
 1
 
-Der Regierungsrat regelt die Schätzungen mit verbindlichen Richtlinien
-und Bewertungsnormen12) .
+Der Regierungsrat regelt die nichtlandwirtschaftlichen Steuerschätzungen in Ausführungsbestimmungen. *
 2. Grundpfandrecht
 Art. 24 *
 
@@ -542,20 +489,12 @@ oder der Amtsnotarin
 
 1
 
-Der kantonale Amtsnotar oder die kantonale Amtsnotarin ist für die
-Überwachung der Auslosung und Tilgung von Gülten (Art. 882 Abs. 2
-ZGB13)) zuständig.
+Der kantonale Amtsnotar oder die kantonale Amtsnotarin ist für die Überwachung der Auslosung und Tilgung von Gülten zuständig. *
 2
 
-12
-13
+…*
 
-8
-
-In Engelberg kann auch der Talammann diese Aufgabe erfüllen.
-
-Ausführungsbestimmungen über das Schätzungsreglement (GDB 213.711)
-SR 210
+9
 
 213.71
 Art. 26
@@ -565,8 +504,8 @@ Hinterlegung der Zahlung
 1
 
 Zahlungen des Pfandschuldners oder der Pfandschuldnerin im Sinne
-von Art. 861 Abs. 2 ZGB14) können bei der Obwaldner Kantonalbank
-hinterlegt werden.
+von Art. 851 ZGB12) können bei der Obwaldner Kantonalbank hinterlegt
+werden. *
 3. Übergangs- und Schlussbestimmungen
 Art. 27
 
@@ -579,15 +518,13 @@ bis zu einer neuen Schätzung weiter.
 2
 
 Als Grundlage für Nachschätzungen bestehender Perimeter haben jene
-Ausgangswerte zu dienen, die in den einzelnen Perimeterprotokollen
-genannt sind. Um eine sachgerechte und rechtsgleiche Bewertung zu
-erhalten, sind nötigenfalls Ausgleiche zu treffen.
+Ausgangswerte zu dienen, die in den einzelnen Perimeterprotokollen genannt sind. Um eine sachgerechte und rechtsgleiche Bewertung zu erhalten, sind nötigenfalls Ausgleiche zu treffen.
 Art. 28
 1
 
 Änderung bisherigen Rechts
 
-...15)
+...13)
 
 Art. 29
 
@@ -595,36 +532,45 @@ Aufhebung bisherigen Rechts
 
 1
 
-Die Schätzungs- und Grundpfandverordnung vom 3. Juli 198616) wird
+Die Schätzungs- und Grundpfandverordnung vom 3. Juli 198614) wird
 aufgehoben.
 Art. 30
 1
 
-14
-15
-
-16
-17
-
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 17).
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 15).
+
+12)
+13)
+
+14)
+15)
+
+10
 
 SR 210
 Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
 können unter OGS 2006, 70 konsultiert werden
 OGS 1986, 118
 Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt
-9
 
 213.71
 Informationen zum Erlass
+Botschaft und Vorlage des Regierungsrats vom 4. Juli 2006
+Kantonsratsprotokolle vom 21. September und 26. Oktober 2006
+(23.06.05)
 Ursprüngliche Fundstelle: OGS 2006, 70
 geändert durch
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1.
-Januar 2011 (OGS 2010, 33 Ziff. III. 10., OGS 2010, 41)
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 10., OGS 2010, 41),
+- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April
+2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom
+3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April
+2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30.
+November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015,
+36)
 
-10
+11
 
 213.71
 
@@ -641,20 +587,467 @@ Fundstelle
 
 26.10.2006
 21.05.2010
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
 
 01.01.2007
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Erlass
 Art. 24
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a.
+Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, c.
+Art. 2 Abs. 1, d.
+Art. 2 Abs. 1, e.
+Art. 2 Abs. 1, f.
+Art. 2 Abs. 1, g.
+Art. 4 Abs. 1, a.
+Art. 4 Abs. 1, b.
+Art. 4 Abs. 1, c.
+Art. 4 Abs. 2
+Art. 5 Abs. 3
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 1, c.
+Art. 7 Abs. 1, d.
+Art. 8 Abs. 1
+Art. 9 Abs. 1
+Art. 11
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Art. 15
+Art. 16
+Art. 16 Abs. 1
 
 Erstfassung
 aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
 
 OGS 2006, 70
 OGS 2010, 33
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
 
-11
+12
+
+213.71
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+eingefügt
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+eingefügt
+
+OGS 2014, 50
+
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 16 Abs. 2
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 2,
+a.
+Art. 17 Abs. 2,
+b.
+Art. 17 Abs. 2,
+c.
+Art. 17 Abs. 2,
+d.
+Art. 17 Abs. 2,
+e.
+Art. 17 Abs. 2,
+f.
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 17 Abs. 6
+Art. 17a
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 2,
+a.
+Art. 18 Abs. 2,
+b.
+Art. 18 Abs. 2,
+c.
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 22 Abs. 2
+Art. 23
+
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+13
+
+213.71
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 23 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+
+geändert
+geändert
+aufgehoben
+geändert
+
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+
+14
 
 213.71
 
@@ -670,18 +1063,465 @@ Inkrafttreten
 Fundstelle
 
 Erlass
-Art. 24
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a.
+Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, c.
+Art. 2 Abs. 1, d.
+Art. 2 Abs. 1, e.
+Art. 2 Abs. 1, f.
+Art. 2 Abs. 1, g.
+Art. 4 Abs. 1, a.
+Art. 4 Abs. 1, b.
+Art. 4 Abs. 1, c.
+Art. 4 Abs. 2
+Art. 5 Abs. 3
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 1, c.
+Art. 7 Abs. 1, d.
+Art. 8 Abs. 1
+Art. 9 Abs. 1
+Art. 11
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Art. 15
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
 
 26.10.2006
-21.05.2010
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
 
 01.01.2007
-01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Erstfassung
+geändert
+geändert
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
 
 OGS 2006, 70
-OGS 2010, 33
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+15
 
-12
+213.71
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 2,
+a.
+Art. 17 Abs. 2,
+b.
+Art. 17 Abs. 2,
+c.
+Art. 17 Abs. 2,
+d.
+Art. 17 Abs. 2,
+e.
+Art. 17 Abs. 2,
+f.
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 17 Abs. 6
+Art. 17a
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 2,
+a.
+Art. 18 Abs. 2,
+b.
+Art. 18 Abs. 2,
+c.
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 22 Abs. 2
+Art. 23
+Art. 23 Abs. 1
+
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Titel geändert
+geändert
+geändert
+aufgehoben
+
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+aufgehoben
+
+OGS 2014, 50
+
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+eingefügt
+
+OGS 2014, 50
+
+16.04.2014
+
+01.01.2017
+
+eingefügt
+
+OGS 2014, 50
+
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+16.04.2014
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+
+16
+
+213.71
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 24
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+
+21.05.2010
+16.04.2014
+16.04.2014
+16.04.2014
+
+01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+OGS 2010, 33
+OGS 2014, 50
+OGS 2014, 50
+OGS 2014, 50
+
+17
