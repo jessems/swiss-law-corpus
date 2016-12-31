@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/134119/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/134123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Direktion und deren Aufgabenerfüllung.
 a. stellt die Umsetzung der Legislaturziele des Regierungsrates in der
 Direktion sicher,
 
-1. 4. 16 - 92
+1. 1. 17 - 95
 
 1
 
@@ -133,7 +133,7 @@ a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei ihren
 b. führt eine Geschäftskontrolle über die Direktionsgeschäfte,
 c. unterstützt und begleitet die Verwaltungseinheiten bei ihren Aufgaben und bringt dabei insbesondere die Sicht der Direktion ein,
 
-1. 4. 16 - 92
+1. 1. 17 - 95
 
 3
 
@@ -209,7 +209,7 @@ f. die Information und Kommunikation innerhalb der Verwaltungseinheit und nach a
 g. die nach dem übergeordneten Recht, insbesondere nach der Gesetzgebung über die Information und den Datenschutz, erforderlichen
 Regelungen für die Verwaltungseinheit.
 
-1. 4. 16 - 92
+1. 1. 17 - 95
 
 5
 
@@ -248,12 +248,13 @@ Die Entscheide werden dem Steueramt zu diesem Zweck mitgeteilt.
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
 Entscheidkompetenz für bestimmte Arten von Geschäften einer anderen Verwaltungseinheit, insbesondere dem Steueramt, übertragen. Entsprechende Regelungen werden im Internet veröffentlicht.
 
-Ausgaben
-a. Befugnisse
+c. Vertretung
+vor Rechtsmittelinstanzen
 
-§ 14. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
-beschliesst im Rahmen des übergeordneten Rechts über Ausgaben,
-soweit nicht die Verwaltungseinheiten zuständig sind.
+§ 13 a.7 1 Hat die Direktionsvorsteherin oder der Direktionsvorsteher namens der Direktion entschieden, vertritt sie oder er diese auch
+vor den Rechtsmittelinstanzen. Sie oder er kann eine Verwaltungseinheit zur Vertretung ermächtigen.
+2 Hat eine Verwaltungseinheit namens der Direktion entschieden,
+vertritt sie diese auch vor den Rechtsmittelinstanzen.
 
 6
 
@@ -261,9 +262,13 @@ Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
-2
+3 Hat eine Verwaltungseinheit in eigenem Namen entschieden, tritt
+sie in eigenem Namen vor den Rechtsmittelinstanzen auf.
 
-Die Verwaltungseinheiten beschliessen über:
+§ 14. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Ausgaben
+beschliesst im Rahmen des übergeordneten Rechts über Ausgaben, a. Befugnisse
+soweit nicht die Verwaltungseinheiten zuständig sind.
+2 Die Verwaltungseinheiten beschliessen über:
 a. neue oder gebundene einmalige Ausgaben bis Fr. 500 000,
 b. neue oder gebundene wiederkehrende Ausgaben bis jährlich
 Fr. 100 000,
@@ -278,8 +283,9 @@ a. die Annahme gesetzlicher Erbschaften gemäss § 49 Abs. 1 FCV sowie
 anderer Erbschaften und Zuwendungen gemäss § 49 Abs. 3 FCV
 bis zu einem Nettowert von Fr. 500 000, soweit die Finanzdirektion
 zuständig ist,
-b. die Anerkennung von (nicht versicherten) Staatshaftungsbegehren
-sowie den Abschluss von Vergleichen über solche bis Fr. 20 000.
+b.8 die Anerkennung von (nicht versicherten) Staatshaftungsbegehren
+und den Abschluss von Vergleichen über solche bis Fr. 500 000 sowie
+die Ablehnung von Staatshaftungsbegehren.
 § 15. 1 Ausgaben werden durch Verfügung der zuständigen Stelle b. Bewilligung
 oder durch Unterzeichnung des Rechnungsbelegs durch die berechtigte Person bewilligt.
 2 Die Unterzeichnung des Rechnungsbelegs durch die berechtigte
@@ -289,13 +295,8 @@ b. Löhne und Sozialleistungen,
 c. Versicherungsprämien,
 d. gesetzlich vorgeschriebene Abgaben und Gebühren,
 e. Rechnungen für Telefon (ohne Installationskosten und Gebührenablösungen) und Frankaturen,
-f. Gebühren und Spesen von Post und Banken,
-g. Strom-, Wasser- und Heizmaterialrechnungen,
-h. Zahlungen aufgrund von Urteilen verwaltungsunabhängiger Gerichtsbehörden,
-i. Kapitalrückzahlungen und Zinszahlungen,
-j. interne Verrechnungen.
 
-1. 4. 16 - 92
+1. 1. 17 - 95
 
 7
 
@@ -303,6 +304,11 @@ j. interne Verrechnungen.
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
+f. Gebühren und Spesen von Post und Banken,
+g. Strom-, Wasser- und Heizmaterialrechnungen,
+h. Zahlungen aufgrund von Urteilen verwaltungsunabhängiger Gerichtsbehörden,
+i. Kapitalrückzahlungen und Zinszahlungen,
+j. interne Verrechnungen.
 Unterschrift
 
 § 16. 1 Entscheide und Ausgabenbewilligungen werden von derjenigen Person unterzeichnet, die für den Entscheid oder die Ausgabenbewilligung zuständig ist.
@@ -333,19 +339,15 @@ a. Führung und Aufgabenerfüllung der Direktion,
 b. Direktionsstrategie in den Querschnittaufgaben,
 c. Schwerpunktthemen, die mehrere Verwaltungseinheiten betreffen,
 d. Geschäftsverwaltung.
-
-Amtsrapporte
-
-§ 19. 1 Zur Wahrnehmung der Führungs- und Aufsichtsfunktion
-führt die Direktionsvorsteherin oder der Direktionsvorsteher regelmässig Rapporte mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten durch. An den Rapporten nehmen auch die Generalsekretärin oder der Generalsekretär und bei Bedarf weitere Personen
-teil.
-
 8
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
+§ 19. 1 Zur Wahrnehmung der Führungs- und Aufsichtsfunktion Amtsrapporte
+führt die Direktionsvorsteherin oder der Direktionsvorsteher regelmässig Rapporte mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten durch. An den Rapporten nehmen auch die Generalsekretärin oder der Generalsekretär und bei Bedarf weitere Personen
+teil.
 2 In den Rapporten werden insbesondere die folgenden Inhalte
 thematisiert:
 a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
@@ -354,7 +356,6 @@ c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen
 d. Orientierung über wichtige Projekte, Entwicklungen, besondere
 Vorfälle und Personalia aus der Verwaltungseinheit und ihrem
 Umfeld.
-
 § 20. Für den persönlichen und vertraulichen Austausch führt die Chefgespräche
 Direktionsvorsteherin oder der Direktionsvorsteher regelmässig Chefgespräche mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten durch.
 
@@ -370,17 +371,21 @@ tionsvorsteherin oder den Direktionsvorsteher werden vorab den Ver- Stellungnahm
 waltungseinheiten, die in ihren Zuständigkeitsbereichen gemäss dem
 Anhang zu dieser Verordnung besonders betroffen sind, zur Stellungnahme unterbreitet.
 2 Die Stellungnahmen werden dem Antrag beigelegt.
-§ 23. Die Verantwortlichen der Verwaltungseinheiten für die Quer- Koordination
-schnittaufgaben Finanzen und Controlling, Personal, Informatik und bei QuerschnittKommunikation sorgen für die erforderliche Koordination unter den aufgaben
-Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen in ihrer jeweiligen Verwaltungseinheit.
 
-1. 4. 16 - 92
+1. 1. 17 - 95
 
 9
 
 172.110.3
 
 Organisationsverordnung der Finanzdirektion (OV FD)
+
+Koordination
+bei Querschnittaufgaben
+
+§ 23. Die Verantwortlichen der Verwaltungseinheiten für die Querschnittaufgaben Finanzen und Controlling, Personal, Informatik und
+Kommunikation sorgen für die erforderliche Koordination unter den
+Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen in ihrer jeweiligen Verwaltungseinheit.
 
 Information
 über Planungen
@@ -415,17 +420,14 @@ Gegenseitigkeitsprinzip
 § 26. Führungskräfte und Mitarbeitende kommunizieren aktiv
 und holen sich die für ihre Aufgabenerfüllung notwendigen Informationen.
 
-Vier-AugenPrinzip
-
-§ 27. Wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder finanziellen Auswirkungen, werden nach dem
-Vier-Augen-Prinzip vorbereitet, soweit keine gleichwertigen allgemeinen Vorkehren bestehen.
-
 10
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
+§ 27. Wichtige Entscheidungen, insbesondere solche mit wesent- Vier-Augenlichen rechtlichen oder finanziellen Auswirkungen, werden nach dem Prinzip
+Vier-Augen-Prinzip vorbereitet, soweit keine gleichwertigen allgemeinen Vorkehren bestehen.
 § 28. 1 Die zuständige Abteilung des Personalamtes steht den PersonalMitarbeitenden für personalrechtliche Fragen und für die persönliche auskünfte
 Beratung direkt zur Verfügung.
 2 Die Anfragen werden vertraulich behandelt.
@@ -452,19 +454,22 @@ arbeiten.
 2 Die oder der Kommunikationsbeauftragte übernimmt die Beantwortung der Medienanfragen und die Öffentlichkeitsarbeiten in der
 Regel selber. Bei Geschäften ohne besondere Tragweite kann sie oder
 er dies im Einzelfall oder allgemein für bestimmte Fälle der zuständigen Verwaltungseinheit überlassen.
-§ 32. 1 Medienmitteilungen und Medienkonferenzen werden von Medienmitteilungen
-der oder dem Kommunikationsbeauftragten koordiniert.
-und
-2 Sie oder er holt dafür vorab das Einverständnis der Direktions-konferenzen
-vorsteherin oder des Direktionsvorstehers ein und besorgt die Koordination mit der Kommunikationsabteilung des Regierungsrates.
 
-1. 4. 16 - 92
+1. 1. 17 - 95
 
 11
 
 172.110.3
 
 Organisationsverordnung der Finanzdirektion (OV FD)
+
+Medienmitteilungen
+und
+-konferenzen
+
+§ 32. 1 Medienmitteilungen und Medienkonferenzen werden von
+der oder dem Kommunikationsbeauftragten koordiniert.
+2 Sie oder er holt dafür vorab das Einverständnis der Direktionsvorsteherin oder des Direktionsvorstehers ein und besorgt die Koordination mit der Kommunikationsabteilung des Regierungsrates.
 
 Kommunikation
 mit dem
@@ -499,9 +504,14 @@ Organisationsreglemente
 der Direktionsvorsteherin oder des Direktionsvorstehers bis spätestens 30. September 2016 ein Organisationsreglement gemäss § 11, das
 spätestens auf den 1. Januar 2017 in Kraft gesetzt werden kann.
 
-Inkrafttreten
+12
+
+Organisationsverordnung der Finanzdirektion (OV FD)
+
+172.110.3
 
 § 37. 1 Diese Verordnung tritt am 1. April 2016 in Kraft.
+Inkrafttreten
 2 Die Organisationsverordnung der Finanzdirektion vom 15. Oktober 2014 wird auf diesen Zeitpunkt aufgehoben.
 
 1
@@ -512,13 +522,19 @@ LS 170.4.
 4 LS 172.11.
 5 LS 611.2.
 6 LS 631.51.
+7 Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07).
+In Kraft seit 1. Januar 2017.
+8 Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07).
+In Kraft seit 1. Januar 2017.
 2
 
-12
+1. 1. 17 - 95
 
-Organisationsverordnung der Finanzdirektion (OV FD)
+13
 
 172.110.3
+
+Organisationsverordnung der Finanzdirektion (OV FD)
 
 Anhang
 Zuständigkeitsbereiche der Verwaltungseinheiten gemäss § 7 OV FD
@@ -527,7 +543,9 @@ Bereich
 Zuständigkeit
 
 Zuständigkeitsbereiche der Direktion gemäss Anhang 1 VOG RR
-1. Finanz- und Rechnungswesen
+1.
+
+Finanz- und Rechnungswesen
 
 Finanzcontrolling
 
@@ -539,53 +557,77 @@ Finanzverwaltung
 Generalsekretariat
 (direktionsintern)
 
-2. Vermögensverwaltung und Tresorerie
+2.
+
+Vermögensverwaltung und Tresorerie
 
 Amt für Tresorerie
 
-3. Steuerwesen und Steuerverwaltung
+3.
+
+Steuerwesen und Steuerverwaltung
 
 Steueramt
 
-4. Finanzpolitik einschliesslich Finanz- und Lastenausgleich
+4.
+
+Finanzpolitik einschliesslich Finanz- und Lastenausgleich
 mit Bund und Kantonen
 
 Finanzverwaltung
 
-5. Versicherungswesen und Staatshaftung
+5.
+
+Versicherungswesen und Staatshaftung
 
 Generalsekretariat
 
-6. Salz- und Bergregal
+6.7 Erbschaften und Zuwendungen Dritter
 
 Generalsekretariat
 
-7. Aufsicht über den Gebührenbezug der Notariate
+7.8 Salzregal
 
 Generalsekretariat
 
-8. Lotteriefonds
+8.
+
+Aufsicht über den Gebührenbezug der Notariate
 
 Generalsekretariat
 
-9. Zentrales Personalwesen
+9.
+
+Lotteriefonds
+
+Generalsekretariat
+
+10.
+
+Zentrales Personalwesen
 
 Personalamt
 
-10. Personalvorsorge
+11.
+
+Personalvorsorge
 
 Personalamt
 
-11. Zentrale Beschaffung von Drucksachen und Material
+12.
+
+Zentrale Beschaffung von Drucksachen und Material
 
 Kantonale Drucksachenund Materialzentrale
 
-12. Querschnittdienstleistungen in den Bereichen:
+13.
+
+Querschnittdienstleistungen in den Bereichen:
 – Personalwesen und Personalentwicklung
 – Rechnungswesen
 – Informatik
 
-1. 4. 16 - 92
+14
 
 Personalamt
 Finanzverwaltung
@@ -598,20 +640,14 @@ eine von der Direktionsvorsteherin oder vom
 Direktionsvorsteher
 bestimmte Verwaltungseinheit)
 
-13
+Organisationsverordnung der Finanzdirektion (OV FD)
+Bereich
+Weitere Zuständigkeitsbereiche der Direktion
 
 172.110.3
 
-Organisationsverordnung der Finanzdirektion (OV FD)
-
-Bereich
-
 Zuständigkeit
-
-Weitere Zuständigkeitsbereiche der Direktion
-Erbschaften und Zuwendungen Dritter
-
-Generalsekretariat
+8
 
 Sicherstellung von Staatsbeiträgen und Erlass von Darlehen
 
@@ -630,4 +666,6 @@ gemäss besonderer
 Regelung der Direktionsvorsteherin oder des
 Direktionsvorstehers)
 
-14
+1. 1. 17 - 95
+
+15
