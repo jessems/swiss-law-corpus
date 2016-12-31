@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/4436/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/4438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 1
 
 172.111
@@ -49,18 +49,23 @@ Kommissionsmitglieder am 1. Juni, und es besteht keine Amtsperiode. Rücktritte
 sind spätestens 40 Tage im Voraus auf Ende Mai einzureichen.
 
 1 Mit Revisionen vom 9. Oktober 2001, 24. Juni, 1. Juli 2003, 13. August 2007, 3. Mai 2011, 15. Mai
-2012, 29. Januar 2013, 18. August 2014 und 1. Dezember 2015.
+2012, 29. Januar 2013, 18. August 2014, 1. Dezember 2015 und 20. Dezember 2016.
 2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003. Ingress abgeändert durch StKB vom
 18. August 2014.
 3 Eingefügt (Abs. 5) durch StKB vom 15. Mai 2012 (Inkrafttreten: 1. Juni 2012).
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.111
 
 2
 
-Art. 21
+Art. 1a1
+Als öffentliche Schalter gelten die Schalter folgender Amtsstellen: Kantonspolizei,
+Verwaltungspolizei, Zivilstandsamt, Strassenverkehrsamt, Handelsregisteramt und
+Betreibungsamt.
+Art. 22
 Bau- und Umweltdepartement
 1
 
@@ -70,7 +75,7 @@ Amtsstellen:
 – Landesbauamt
 – Amt für Umwelt
 – Jagd- und Fischereiverwaltung
-– Fachstelle Hochbau und Energie
+– Amt für Hochbau und Energie
 2
 
 Kommissionen:
@@ -86,7 +91,7 @@ Kommissionen:
 
 Weitere Aufgaben:
 – Kontrolle der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte
-Art. 32
+Art. 33
 Erziehungsdepartement
 1
 
@@ -96,27 +101,16 @@ Amtsstellen:
 – Amt für Pädagogisch-therapeutische Dienste
 – Amt für Mittel- und Hochschulen
 – Amt für Berufsbildung und Berufsberatung
-– Kulturamt
-– Sportamt
-– Gymnasium
-– Kastenvogtei
-2
-
-Kommissionen:
-– Landesschulkommission
-1 Abgeändert (Abs. 1) durch StKB vom 24. Juni 2003. Abgeändert (Abs. 1 und 2) durch StKB vom
+1 Eingefügt durch StKB vom 20. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abgeändert (Abs. 1) durch StKB vom 24. Juni 2003. Abgeändert (Abs. 1 und 2) durch StKB vom
 3. Mai 2011. Abgeändert (Abs. 2) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März 2013).
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-2 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
+Abgeändert (Abs. 1, Lemma 6) durch StKB vom 20. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
 vom 3. Mai 2011. Abgeändert (Abs. 1) durch StKB vom 18. August 2014.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 3
 
-–
-–
-–
-–
 –
 –
 –
@@ -124,15 +118,23 @@ Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 
 172.111
 
-Herausgabekommission "Innerrhoder Schriften"
-Kommission für Erwachsenenbildung
-Sportkommission
-Maturitätskommission
-Stiftungsrat "Pro Innerrhoden"
-Stiftungsrat "Innerrhoder Kunststiftung"
-Kinder- und Jugendkommission
-Fachkommission Denkmalpflege
+Kulturamt
+Sportamt
+Gymnasium
+Kastenvogtei
 
+2
+
+Kommissionen:
+– Landesschulkommission
+– Herausgabekommission "Innerrhoder Schriften"
+– Kommission für Erwachsenenbildung
+– Sportkommission
+– Maturitätskommission
+– Stiftungsrat "Pro Innerrhoden"
+– Stiftungsrat "Innerrhoder Kunststiftung"
+– Kinder- und Jugendkommission
+– Fachkommission Denkmalpflege
 3
 
 Weitere Aufgaben:
@@ -167,7 +169,7 @@ Weitere Aufgaben:
 
 1 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 3, Lemma 1) durch StKB vom 18. August 2014.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.111
 
@@ -217,13 +219,14 @@ Amtsstellen:
 – Kantonspolizei
 – Verwaltungspolizei
 – Amt für Ausländerfragen
+– Kreiskommando
 1 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1, 3 und 5) durch StKB vom 18. August
 2014. Abgeändert (Abs. 1, Lemma 6) und aufgehoben (Abs. 5, Lemma 2) durch StKB vom
 1. Dezember 2015 (Inkrafttreten: 1. Januar 2016).
 2 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 2) und eingefügt (Abs. 4) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März
 2013). Abgeändert (Abs. 1, Lemma 9) durch StKB vom 18. August 2014.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 5
 
 –
@@ -232,9 +235,7 @@ Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 –
 –
 –
-–
 
-Kreiskommando
 Zivilstandsamt
 Amt für Zivilschutz
 Eichamt
@@ -285,21 +286,20 @@ Kommissionen:
 Weitere Aufgaben:
 – Landwasserversorgung
 – Wildkirchli-Stiftung
+– Naturschutz
 1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
 
 172.111
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.111
 
-–
 –
 –
 
 6
 
-Naturschutz
 Bieneninspektorat
 Sanierung der Wohnverhältnisse im Berggebiet
 Art. 81
@@ -347,7 +347,7 @@ Kommissionen:
 2 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1) durch StKB vom 18. August
 2014.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 7
 
 172.111
