@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Ordinanza del 23 ottobre 2013 concernente i contributi per singole colture nella produzione vegetale e il supplemento per i cereali (Ordinanza sui contributi per singole colture, OCSC)"
 short: "OCSC"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nella produzione vegetale
 910.17
 
 (Ordinanza sui contributi per singole colture, OCSC)
-del 23 ottobre 2013 (Stato 1° gennaio 2016)
+del 23 ottobre 2013 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 54 capoverso 2, 170 capoverso 3 e 177 capoverso 1 della legge
@@ -74,11 +74,20 @@ superfici con colza, girasoli, zucche per l’estrazione di olio, lino per l’e
 e.
 
 superfici con zucche per l’estrazione di olio, che non sono trebbiate sul
-campo.
+campo;
+
+f.2
+
+fasce di colture estensive in campicoltura ai sensi dell’articolo 55 capoverso
+1 lettera j dell’ordinanza del 23 ottobre 20133 sui pagamenti diretti.
 
 RU 2013 5477
 1
 RS 910.1
+2
+Introdotta dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3313).
+3
+RS 910.13
 
 1
 
@@ -101,7 +110,6 @@ prima del 1° gennaio dell’anno di contribuzione non ha ancora compiuto i
 65 anni.
 
 2 In deroga al capoverso 1, anche persone giuridiche con sede in Svizzera, nonché
-
 Cantoni e Comuni hanno diritto a contributi, a condizione che siano gestori
 dell’azienda.
 3 Nel caso di società di persone, i contributi per singole colture di un’azienda sono
@@ -117,23 +125,20 @@ Condizioni generali
 a.
 
 il gestore fornisce la prova che le esigenze ecologiche sono rispettate
-secondo gli articoli 11–25 dell’ordinanza del 23 ottobre 20132 sui pagamenti
+secondo gli articoli 11–25 dell’ordinanza del 23 ottobre 20134 sui pagamenti
 diretti;
 
-b.
-
-nell’azienda sussiste un volume di lavoro di almeno 0,25 unità standard di
+b.5 nell’azienda sussiste un volume di lavoro di almeno 0,20 unità standard di
 manodopera secondo l’articolo 3 capoverso 2 dell’ordinanza del 7 dicembre
-19983 sulla terminologia agricola (OTerm); e
-
+19986 sulla terminologia agricola (OTerm); e
 c.
 
 almeno il 50 per cento dei lavori necessari alla gestione dell’azienda è svolto
 con manodopera propria dell’azienda.
 
 2 Il carico di lavoro di cui al capoverso 1 lettera c è calcolato in base al «Preventivo
+di lavoro ART 2009» di Agroscope, nella versione del 20137.
 
-di lavoro ART 2009» di Agroscope, nella versione del 20134.
 Art. 4
 
 Condizioni particolari
@@ -143,22 +148,23 @@ Condizioni particolari
 foraggio è concesso soltanto se il gestore ha stabilito per scritto una determinata
 superficie con un’organizzazione di moltiplicazione delle sementi autorizzata. La
 superficie deve soddisfare le esigenze stabilite in virtù dell’articolo 23 capoverso 1
-dell’ordinanza del DEFR del 7 dicembre 19985 sulle sementi e i tuberi-seme.
+dell’ordinanza del DEFR del 7 dicembre 19988 sulle sementi e i tuberi-seme.
 2 Il contributo per miscugli di favette, piselli proteici e lupini a scopo foraggero con
 
 cereali è concesso soltanto se la proporzione in peso delle colture aventi diritto a
 contributi nel raccolto è di almeno il 30 per cento.
-3 Il contributo per le barbabietole da zucchero è concesso soltanto se il gestore ha
 
-stabilito mediante contratto scritto con gli zuccherifici un determinato quantitativo
-2
-3
 4
 5
+6
+7
+8
 
 2
 
 RS 910.13
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3313).
 RS 910.91
 Il preventivo di lavoro può essere scaricato da:
 www.agroscope.admin.ch/arbeitsvoranschlag/.
@@ -168,13 +174,13 @@ O sui contributi per singole colture
 
 910.17
 
-da fornire. Per le colture convenzionali, il contributo ordinario è versato per un
-quantitativo concordato da fornire di almeno 8 tonnellate di zucchero per ettaro e per
-le colture biologiche per un quantitativo concordato da fornire di almeno 6 tonnellate di zucchero per ettaro (resa minima). Il contributo ordinario è ridotto se il quantitativo concordato da fornire è inferiore alla resa minima. In questo caso, il contributo è calcolato dividendo il quantitativo concordato da fornire per la resa minima e
-moltiplicando il risultato per il contributo ordinario.
+3 Il contributo per le barbabietole da zucchero è concesso soltanto se in un contratto
+scritto tra lo zuccherificio da un lato e il gestore oppure i membri di una comunità
+aziendale settoriale o di una comunità di produttori dall’altro è stato stabilito un
+determinato quantitativo da fornire.9
 
 Sezione 2: Contributi
-Art. 56
+Art. 510
 
 Contributi
 
@@ -188,7 +194,7 @@ c. sementi di graminacee da foraggio e leguminose da foraggio:
 d. soia:
 e. favette, piselli proteici e lupini a scopo foraggero, nonché miscugli ai
 sensi dell’articolo 4 capoverso 2:
-f.7 barbabietole da zucchero per la produzione di zucchero:
+f.11 barbabietole da zucchero per la produzione di zucchero:
 Art. 6
 
 700
@@ -204,40 +210,35 @@ Superfici coltivate per tradizione familiare
 
 tradizione familiare le aliquote dei contributi corrispondono a quelle all’interno del
 Paese.
-2 Dai contributi per singole colture vengono dedotti i pagamenti diretti dell’Unione
-
-europea (UE) versati in virtù del Regolamento (CE) n. 73/20098 per le superfici
-situate nel territorio estero della zona di confine coltivate per tradizione familiare, a
-condizione che gli stessi non siano dedotti dai pagamenti diretti conformemente
-all’articolo 54 capoverso 2 dell’ordinanza del 23 ottobre 20139 sui pagamenti diretti.
-
-6
-7
-8
+2 Se i pagamenti diretti che l’Unione europea (UE) versa a un gestore per le superfici
+situate nel territorio estero della zona di confine e coltivate per tradizione familiare
+non possono essere dedotti dai pagamenti diretti conformemente all’articolo 54
+capoverso 1 dell’ordinanza del 23 ottobre 201312 sui pagamenti diretti, essi sono
+dedotti dai contributi per singole colture.13
+3 Ai fini del calcolo delle deduzioni sono determinanti i pagamenti diretti dell’UE
+versati per l’anno precedente.
 
 9
+10
+11
+12
+13
 
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3313).
 Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2015
 (RU 2015 1745).
 Nuovo testo giusta il n. I dell’O del 20 apr. 2016, in vigore dal 1° gen. 2016
 (RU 2016 1273).
-Regolamento (CE) n. 73/2009 del Consiglio, del 19 gen. 2009, che stabilisce norme
-comuni relative ai regimi di sostegno diretto agli agricoltori nell’ambito della politica
-agricola comune e istituisce taluni regimi di sostegno a favore degli agricoltori, e che
-modifica i regolamenti (CE) n. 1290/2005, (CE) n. 247/2006, (CE) n. 378/2007 e abroga
-il regolamento (CE) n. 1782/2003, GU L 30 del 31.01.2009, pag. 16; modificato da
-ultimo dal regolamento (UE) n. 517/2013, GU L 158 del 10.06.2013, pag. 1.
 RS 910.13
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3313).
 
 3
 
 910.17
 
 Promovimento dell’agricoltura in generale
-
-3 Ai fini del calcolo delle deduzioni sono determinanti i pagamenti diretti dell’UE
-
-versati per l’anno precedente.
 
 Sezione 3: Procedura
 Art. 7
@@ -247,7 +248,7 @@ Domande
 1 I contributi per singole colture sono versati solo su richiesta.
 2 La domanda deve essere inoltrata dal gestore di un’azienda di cui all’articolo 6
 
-OTerm10 o di una comunità aziendale di cui all’articolo 10 OTerm che gestisce
+OTerm14 o di una comunità aziendale di cui all’articolo 10 OTerm che gestisce
 l’azienda il 31 gennaio all’autorità designata dal Cantone di domicilio o, nel caso di
 persone giuridiche, all’autorità designata dal Cantone dove ha sede.
 3 La domanda deve contenere in particolare i seguenti dati:
@@ -259,7 +260,7 @@ le colture secondo l’articolo 1 per le quali sono richiesti contributi;
 b.
 
 i dati aziendali e strutturali presumibili al 1° maggio conformemente
-all’ordinanza del 23 ottobre 201311 sui sistemi d’informazione nel campo
+all’ordinanza del 23 ottobre 201315 sui sistemi d’informazione nel campo
 dell’agricoltura;
 
 c.
@@ -274,6 +275,7 @@ zona di confine estera coltivate per tradizione familiare.
 4 I gestori di aziende con superfici nella zona di confine estera coltivate per tradi-
 
 zione familiare sono tenuti, su richiesta, a inoltrare al Cantone un attestato del servizio estero incaricato dei versamenti relativo ai pagamenti diretti dell’UE versati.
+
 5 Nella domanda e nei moduli di rilevazione il gestore deve attestare che i dati sono
 
 corretti. L’attestazione può avvenire mediante firma autografa o firma elettronica
@@ -284,12 +286,9 @@ a.
 
 se la domanda deve essere inoltrata in forma cartacea o elettronicamente;
 
-b.
-
-se le domande inoltrate elettronicamente possono essere munite di firma
-elettronica qualificata secondo l’articolo 2 lettera c della legge federale del
-19 dicembre 200312 sulla firma elettronica.
-
+b.16 se le domande presentate elettronicamente possono essere munite di firma
+elettronica qualificata secondo l’articolo 2 lettera e della legge del 18 marzo
+201617 sulla firma elettronica.
 Art. 8
 
 Termini di domanda e scadenze
@@ -298,24 +297,28 @@ Termini di domanda e scadenze
 
 designata dal Cantone di domicilio tra il 15 gennaio e il 28 febbraio.
 
-10
-11
-12
+2 I Cantoni possono fissare un termine di domanda nell’ambito delle scadenze di cui
+
+al capoverso 1.
+
+14
+15
+16
+17
 
 4
 
 RS 910.91
 RS 919.117.71
+Nuovo testo giusta il n. II 10 dell’all all’O del 23 nov. 2016 sulla firma elettronica, in
+vigore dal 1° gen. 2017 (RU 2016 4667).
 RS 943.03
 
 O sui contributi per singole colture
 
-910.17
-
-2 I Cantoni possono fissare un termine di domanda nell’ambito delle scadenze di cui
-
-al capoverso 1.
 Art. 9
+
+910.17
 
 Obbligo di notifica
 
@@ -324,11 +327,12 @@ Obbligo di notifica
 modificati, il gestore deve darne notifica per scritto all’autorità designata dal Cantone di domicilio. La notifica deve avvenire prima di procedere ad adeguamenti
 nella gestione.
 1bis Se il gestore non può adempiere le esigenze per i contributi per singole colture
-che ha richiesto nella domanda, deve darne notifica tempestivamente al servizio
-cantonale competente.13
-2 Variazioni successive delle superfici e delle colture principali nonché i cambi di
 
+che ha richiesto nella domanda, deve darne notifica tempestivamente al servizio
+cantonale competente.18
+2 Variazioni successive delle superfici e delle colture principali nonché i cambi di
 gestore vanno notificati entro il 1° maggio.
+
 Art. 10
 
 Determinazione dei contributi
@@ -336,6 +340,7 @@ Determinazione dei contributi
 1 Il Cantone verifica il diritto ai contributi e determina i contributi in base ai dati
 
 rilevati.
+
 2 Il Cantone registra i dati concernenti l’azienda, il gestore, le superfici e le colture
 
 tra il 15 gennaio e il 28 febbraio. I Cantoni registrano le variazioni entro il 1° maggio.
@@ -354,17 +359,15 @@ Versamento dei contributi al Cantone
 1 Il Cantone calcola i contributi entro il 10 ottobre. Richiede il rispettivo importo
 
 totale all’UFAG entro il 15 ottobre indicando i singoli tipi di contributi. Sono possibili ulteriori trattamenti fino al 20 novembre.
-2 Il Cantone calcola i contributi risultanti da ulteriori trattamenti di cui al capo-
-
-verso 1 entro il 20 novembre. Richiede il rispettivo importo totale all’UFAG entro il
+2 Il Cantone calcola i contributi risultanti da ulteriori trattamenti di cui al capoverso 1 entro il 20 novembre. Richiede il rispettivo importo totale all’UFAG entro il
 25 novembre indicando i singoli tipi di contributi.
 3 Il Cantone fornisce all’UFAG entro il 31 dicembre i dati elettronici concernenti i
+
 versamenti dei contributi per singole colture. Essi devono corrispondere ai versamenti di cui ai capoversi 1 e 2.
 4 L’UFAG controlla le distinte di pagamento del Cantone e gli versa l’importo
-
 totale.
 
-13
+18
 
 Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3963).
 
@@ -380,6 +383,7 @@ Notifica delle decisioni
 1 I Cantoni sono tenuti a trasmettere all’UFAG le decisioni relative ai contributi solo
 
 su richiesta.
+
 2 Notificano all’UFAG le decisioni su ricorso.
 
 Sezione 4: Controlli
@@ -390,9 +394,11 @@ Principio
 1 Il servizio di controllo verifica i dati forniti dai gestori, controlla il tipo di gestione
 
 e valuta, prima del raccolto, lo stato delle colture.
+
 2 La frequenza e il coordinamento dei controlli sono retti dall’ordinanza del 23
 
-ottobre 201314 sul coordinamento dei controlli.
+ottobre 201319 sul coordinamento dei controlli.
+
 3 I controlli sono in parte eseguiti senza preavviso.
 
 Art. 15
@@ -402,9 +408,10 @@ Ricorso a terzi
 1 Il Cantone può affidare l’esecuzione a organizzazioni che garantiscono un con-
 
 trollo competente e indipendente.
-2 Il Cantone verifica per campionatura l’attività di controllo delle organizzazioni
 
+2 Il Cantone verifica per campionatura l’attività di controllo delle organizzazioni
 coinvolte.
+
 Art. 16
 
 Procedura in caso di constatazione di irregolarità
@@ -414,6 +421,7 @@ Procedura in caso di constatazione di irregolarità
 stato insoddisfacente delle colture oppure l’inosservanza del tipo di gestione o di
 utilizzazione notificato, o se gli acquirenti gli segnalano tali fattispecie, il servizio di
 controllo lo comunica senza indugio al gestore.
+
 2 Se contesta i risultati del controllo, il gestore può chiedere, entro i tre giorni feriali
 
 seguenti, che il Cantone effettui, nel giro di 48 ore, un ulteriore controllo dell’azienda o dei campi.
@@ -427,11 +435,12 @@ Registrazione e rapporto
 1 Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
 
 vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 165d della legge del 29 aprile 1998 sull’agricoltura.
+
 2 Su indicazione dell’UFAG, il Cantone redige ogni anno un rapporto sui controlli
 
 eseguiti sul suo territorio e sulla sua attività di vigilanza.
 
-14
+19
 
 6
 
@@ -442,7 +451,7 @@ O sui contributi per singole colture
 910.17
 
 Sezione 5: Sanzioni amministrative
-Art. 1815
+Art. 1820
 
 Riduzione e diniego dei contributi
 
@@ -451,7 +460,7 @@ Riduzione e diniego dei contributi
 
 decisi. La registrazione completa nel sistema d’informazione centrale per i dati sui
 controlli conformemente all’articolo 165d LAgr è considerata un rapporto.
-Art. 1916
+Art. 1921
 
 Forza maggiore
 
@@ -482,7 +491,7 @@ forza maggiore, allegando le corrispondenti prove, entro dieci giorni da quando 
 viene a conoscenza.
 4 I Cantoni disciplinano la procedura.
 
-Art. 20 a 2417
+Art. 20 a 2422
 
 Sezione 6: Disposizioni finali
 Art. 25
@@ -494,9 +503,9 @@ Esecuzione
 incaricati della sua esecuzione.
 2 Vigila sull’esecuzione nei Cantoni
 
-15
-16
-17
+20
+21
+22
 
 Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3963).
@@ -513,27 +522,26 @@ Promovimento dell’agricoltura in generale
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 199818 sui contributi nella campicoltura è abrogata.
+L’ordinanza del 7 dicembre 199823 sui contributi nella campicoltura è abrogata.
 Art. 27
 
 Disposizioni transitorie
 
 1 Per i termini della rilevazione dei dati e i giorni di riferimento nel 2014 si appli-
 
-cano le disposizioni dell’ordinanza del 7 dicembre 199819 sui contributi nella campicoltura.
-2 Per
-
-le società di persone che nel 2013 hanno ricevuto contributi secondo
+cano le disposizioni dell’ordinanza del 7 dicembre 199824 sui contributi nella campicoltura.
+2 Per le società di persone che nel 2013 hanno ricevuto contributi secondo
 l’ordinanza del 7 dicembre 1998 sui contributi nella campicoltura, fino alla fine del
 2015 è determinante l’età del gestore più giovane.
+
 Art. 28
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
-18
-19
+23
+24
 
 8
 
@@ -545,7 +553,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 O sui contributi per singole colture
 
 910.17
-Allegato20
+Allegato25
 (art. 18 cpv. 1)
 
 Riduzione dei contributi per singole colture
@@ -601,10 +609,11 @@ del 25 per cento. Esso comunica tali decisioni all’UFAG.
 Se le infrazioni sono intenzionali o ripetute i Cantoni possono negare la
 concessione di contributi per cinque anni al massimo.
 
-20
+25
 
-Introdotto dal n. II dell’O del 29 ott. 2014 (RU 2014 3963). Aggiornato dal n. II dell’O
-del 20 mag. 2015, in vigore dal 1° gen. 2015 (RU 2015 1745).
+Introdotto dal n. II dell’O del 29 ott. 2014 (RU 2014 3963). Aggiornato dai n. II delle O
+del 20 mag. 2015 (RU 2015 1745) e del 18 ott. 2017, in vigore dal 1° gen. 2017 (RU 2017
+6079).
 
 9
 
@@ -618,10 +627,12 @@ Riduzioni dei contributi
 
 2.1
 
-Le disposizioni di cui all’allegato 8 numeri 2.2.1-2.2.6 dell’ordinanza del 23
-ottobre 201321 sui pagamenti diretti (OPD) sono applicabili nei casi in cui le
-riduzioni non possono essere effettuate o possono essere effettuate solo parzialmente nell’ambito dei pagamenti diretti. Se i punti di cui all’allegato 8
-numero 2.2 o 2.3 OPD sono uguali o superiori a 110, nell’anno di contribuzione non sono versati contributi per singole colture.
+Le disposizioni di cui all’allegato 8 numeri 2.2.1–2.2.6 dell’ordinanza del
+23 ottobre 201326 sui pagamenti diretti (OPD) sono applicabili nei casi in cui
+le riduzioni non possono essere effettuate o possono essere effettuate solo
+parzialmente nell’ambito dei pagamenti diretti. Se i punti in caso di recidiva
+di cui all’allegato 8 numero 2.2 o 2.3 OPD sono uguali o superiori a 110,
+nell’anno di contribuzione non sono versati contributi per singole colture.
 
 2.2
 
@@ -647,7 +658,7 @@ domanda; il controllo può
 essere effettuato
 regolarmente
 
-21
+26
 
 10
 
@@ -691,6 +702,20 @@ Lacuna per il punto di controllo
 
 Riduzione
 
+Correzione tenendo conto
+dell’indicazione corretta
+e, in più, riduzione di
+500 fr.
+120 % dei contributi per
+La coltura non è stata
+raccolta o il raccolto non singole colture interessati
+è stato effettuato al
+regolare stadio di maturazione oppure non ha avuto
+luogo una valorizzazione
+regolare del raccolto
+(valorizzazione agricola,
+tecnica o industriale)
+
 a. Colture con contributi per
 singole colture
 
@@ -708,26 +733,12 @@ sementi
 
 Valore troppo basso
 
-Correzione tenendo conto
-dell’indicazione corretta
-e, in più, riduzione di
-500 fr.
-120 % dei contributi per
-La coltura non è stata
-raccolta o il raccolto non singole colture interessati
-è stato effettuato al
-regolare stadio di maturazione oppure non ha avuto
-luogo una valorizzazione
-regolare del raccolto
-(valorizzazione agricola,
-tecnica o industriale)
-
 100 % dei contributi per
 singole colture per
 barbabietole da zucchero
 Quantitativo contrattuale Correzione tenendo conto
-discrepante
 dell’indicazione corretta
+discrepante
 
 Valore troppo alto
 
@@ -771,44 +782,37 @@ Promovimento dell’agricoltura in generale
 Controllo in azienda
 Lacuna per il punto di controllo
 
-2.8
+Riduzione
 
-a. Intralcio ai controlli; maggior dispendio a causa di
-collaborazione insufficiente
-o minacce
-
+a. Intralcio ai controlli;
 Collaborazione insuffi- 10 % di tutti i contributi
-ciente o minacce nel
+maggior dispendio a causa di ciente o minacce nel
 per singole colture, min.
-settore PER o protezione 500 fr., max. 10 000 fr.
+collaborazione insufficiente settore PER o protezione 500 fr., max. 10 000 fr.
+o minacce
 degli animali
 10 % dei contributi per
 Altri settori per
 singole colture interessati,
-min. 200 fr., max. 2000 fr.
 contributi per singole
+min. 200 fr., max. 2000 fr.
 colture
-
 b. Diniego del controllo
 
-Diniego nel settore PER
-o protezione degli
-animali
-Altri settori per
-contributi per singole
-colture
-
-100 % di tutti i contributi
-per singole colture
-120 % dei contributi per
-singole colture interessati
+2.8
 
 Gestione nell’azienda
 Lacuna per il punto di controllo
 
 12
 
-Riduzione
+Diniego nel settore PER 100 % di tutti i contributi
+o protezione degli animali per singole colture
+Altri settori per
+120 % dei contributi per
+contributi per singole
+singole colture interessati
+colture
 
 Riduzione
 

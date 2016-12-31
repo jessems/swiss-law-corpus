@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Ordonnance du 23 octobre 2013 sur les contributions à des cultures particulières dans la production végétale et sur le supplément pour les céréales (Ordonnance sur les contributions à des cultures particulières, OCCP)"
 short: "OCCP"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans la production végétale
 910.17
 
 (Ordonnance sur les contributions à des cultures particulières, OCCP)
-du 23 octobre 2013. (Etat le 1er janvier 2016)
+du 23 octobre 2013. (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 54, al. 2, 170, al. 3, et 177, al. 1, de la loi du 29 avril 1998
@@ -80,7 +80,7 @@ oléagineux, pavot, carthame des teinturiers, soja, féveroles, pois protéagine
 e.
 
 les surfaces affectées à la culture de courges à huile, qui ne sont pas battues
-sur le champ.
+sur le champ;
 
 RO 2013 5477
 1
@@ -89,10 +89,13 @@ RS 910.1
 1
 
 910.17
+f.2
+
 Art. 2
 
 Promotion de l’agriculture en général
 
+les bandes culturales extensives visées à l’art. 55, al. 1, let. j, de l’ordonnance du 23 octobre 2013 sur les paiements directs3.
 Exploitants ayant droit aux contributions
 
 1 Les exploitants d’une exploitation agricole ont droit aux contributions:
@@ -123,22 +126,19 @@ Conditions générales
 a.
 
 si l’exploitant fournit les prestations écologiques requises, conformément
-aux art. 11 à 25 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)2;
+aux art. 11 à 25 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)4;
 
-b.
-
-si la charge en travail de l’exploitation représente au moins 0,25 unité de
-main-d’œuvre standard au sens de l’art. 3, al. 2, de l’ordonnance du
-7 décembre 1998 sur la terminologie agricole (OTerm)3; et
-
+b.5 si la charge en travail de l’exploitation représente au moins 0,20 unité
+de main-d’œuvre standard au sens de l’art. 3, al. 2, de l’ordonnance du
+7 décembre 1998 sur la terminologie agricole (OTerm)6, et
 c.
 
 si 50 % au moins des travaux à effectuer dans l’exploitation sont accomplis
 par la main-d’œuvre de l’exploitation.
 
 2 La charge de travail visée à l’al. 1, let. c, est calculée d’après le «budget de travail
+ART 2009» établi par Agroscope, dans la version de l’année 20137.
 
-ART 2009» établi par Agroscope, dans la version de l’année 20134.
 Art. 4
 
 Conditions particulières
@@ -148,44 +148,47 @@ Conditions particulières
 maïs, les semences de graminées fourragères et les semences de légumineuses
 fourragères est lié à la condition qu’une surface déterminée soit convenue par écrit
 entre l’exploitant et l’organisation reconnue de multiplication de semences. La
-surface doit satisfaire aux exigences mentionnées à l’art. 23, al. 1, de l’ordonnance
-du DEFR du 7 décembre 1998 sur les semences et plants5.
-2 L’octroi de la contribution pour les mélanges de féveroles, de pois protéagineux et
-de lupins avec des céréales destinés à l’affouragement est lié à la condition que la
-part en poids des cultures donnant droit aux contributions représente au moins 30 %
-du produit de la récolte.
-
 2
 3
 4
 5
+6
+7
 
 2
 
+Introduite par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3313).
 RS 910.13
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3313).
 RS 910.91
 Le budget de travail d’Agroscope peut être téléchargé à l’adresse
 www.agroscope.admin.ch/arbeitsvoranschlag
-RS 916.151.1
 
 O sur les contributions à des cultures particulières
 
 910.17
 
+surface doit satisfaire aux exigences mentionnées à l’art. 23, al. 1, de l’ordonnance
+du DEFR du 7 décembre 1998 sur les semences et plants8.
+2 L’octroi de la contribution pour les mélanges de féveroles, de pois protéagineux et
+
+de lupins avec des céréales destinés à l’affouragement est lié à la condition que la
+part en poids des cultures donnant droit aux contributions représente au moins 30 %
+du produit de la récolte.
 3 L’octroi de la contribution pour les betteraves est lié à la condition qu’une quantité
 
-déterminée à livrer soit convenue par écrit dans un contrat entre l’exploitant et les
-sucreries. En culture traditionnelle, la contribution ordinaire est versée lorsque la
-quantité livrée permet de produire au moins 8 tonnes de sucre par hectare et en
-culture biologique, au moins 6 tonnes de sucre par hectare (rendement minimum). Si
-la quantité convenue ne permet pas d’atteindre le rendement minimum, la contribution ordinaire est réduite. Dans ce cas, la contribution se calcule en divisant la quantité convenue par le rendement minimum et en multipliant le résultat obtenu par la
-contribution ordinaire.
+déterminée à livrer soit convenue par écrit dans un contrat entre la sucrerie, d’une
+part, et l’exploitant ou les membres d’une communauté d’exploitation ou d’un
+groupement de producteurs, d’autre part.9
 
 Section 2
 
 Contributions
 
-Art. 56
+Art. 510
 
 Contributions
 
@@ -200,7 +203,7 @@ fourragères:
 d. pour le soja:
 e. pour les féveroles, les pois protéagineux et les lupins destinés à
 l’affouragement (et les mélanges visés à l’art. 4, al. 2):
-f.7 pour les betteraves sucrières destinées à la fabrication de sucre:
+f.11 pour les betteraves sucrières destinées à la fabrication de sucre:
 Art. 6
 
 700
@@ -215,29 +218,21 @@ Surfaces exploitées par tradition
 1 Les taux de contributions applicables aux surfaces exploitées par tradition dans la
 
 zone limitrophe étrangère sont identiques à ceux qui sont appliqués en Suisse.
-2 Les paiements directs de l’Union européenne (UE) octroyés en vertu du règlement
+2 Si les paiements directs octroyés par l’Union européenne (UE) pour des surfaces
+exploitées par tradition dans la zone limitrophe étrangère ne peuvent pas, conformément à l’art. 54, al. 1, de l’ordonnance du 23 octobre 2013 sur les paiements
 
-(CE) no 73/20098 pour des surfaces exploitées par tradition dans la zone limitrophe
-étrangère sont soustraits des contributions à des cultures particulières, dans la
-mesure où ils ne sont pas déduits des paiements directs conformément à l’art. 54,
-al. 2, OPD9.
-6
-7
 8
-
 9
+10
+11
 
+RS 916.151.1
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3313).
 Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2015
 (RO 2015 1745).
 Nouvelle teneur selon le ch. I de l’O du 20 avr. 2016, en vigueur depuis le 1er janv. 2016
 (RO 2016 1273).
-R (CE) no 73/2009 du Conseil du 19 janv. 2009 établissant des règles communes pour les
-régimes de soutien direct dans le cadre de la politique agricole commune et établissant
-certains régimes de soutien en faveur des agriculteurs et modifiant les R (CE)
-no 1290/2005, (CE) no 247/2006, (CE) no 378/2007 et abrogeant le R (CE) no 1782/2003,
-JO L 30 du 19.1.2009, p. 16; modifié en dernier lieu par le règlement (UE) no 517/2013,
-JO L 158 du 10.6.2013, p. 1.
-RS 910.13
 
 3
 
@@ -245,6 +240,8 @@ RS 910.13
 
 Promotion de l’agriculture en général
 
+directs12, être déduits des paiements directs, ils sont déduits des contributions à des
+cultures particulières.13
 3 Les paiements directs de l’UE octroyés pour l’année précédente sont déterminants
 
 pour le calcul des déductions.
@@ -259,9 +256,8 @@ Demandes
 
 1 Les contributions à des cultures particulières ne sont octroyées que sur demande.
 2 La demande doit être déposée à l’autorité désignée par le canton de domicile ou
-
 dans le cas de personnes morales, à l’autorité désignée par le canton d’établissement
-par l’exploitant d’une exploitation au sens de l’art. 6 OTerm10 ou d’une communauté
+par l’exploitant d’une exploitation au sens de l’art. 6 OTerm14 ou d’une communauté
 d’exploitation au sens de l’art. 10 OTerm, qui exploite l’entreprise le 31 janvier.
 3 La demande doit comprendre notamment les indications suivantes:
 
@@ -273,7 +269,7 @@ b.
 
 les données sur l’exploitation et les structures d’exploitation prévues pour le
 1er mai, selon l’ordonnance du 23 octobre 2013 sur les systèmes
-d’information dans le domaine de l’agriculture11;
+d’information dans le domaine de l’agriculture15;
 
 c.
 
@@ -285,7 +281,6 @@ les paiements directs de l’Union européenne touchés l’année précédente
 pour les surfaces exploitées par tradition dans la zone limitrophe étrangère.
 
 4 A la demande du canton, les exploitants d’entreprises agricoles ayant des surfaces
-
 exploitées par tradition dans la zone limitrophe étrangère doivent produire une
 attestation du service officiel étranger chargé du versement, sur laquelle figure le
 montant des paiements directs octroyés par l’UE.
@@ -299,13 +294,30 @@ a.
 
 si la demande doit être déposée sur support papier ou électroniquement;
 
-b.
+b.16 si les demandes qui sont déposées électroniquement peuvent être munies
+d’une signature électronique qualifiée au sens de l’art. 2, let. e, de la loi du
+18 mars 2016 sur la signature électronique17.
+12
+13
+14
+15
+16
 
-si les demandes qui sont déposées électroniquement peuvent être munies
-d’une signature électronique qualifiée au sens de l’art. 2, let. c, de la loi du
-19 décembre 2003 sur la signature électronique12.
+4
+
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3313).
+RS 910.91
+RS 919.117.71
+Nouvelle teneur selon le ch. II 10 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+
+O sur les contributions à des cultures particulières
 
 Art. 8
+
+910.17
 
 Délais de dépôt des demandes et échéances
 
@@ -313,24 +325,9 @@ Délais de dépôt des demandes et échéances
 
 demande de contributions à des cultures particulières doit être adressée à
 l’autorité désignée par le canton compétent entre le 15 janvier et le 28 février.
-
-10
-11
-12
-
-4
-
-RS 910.91
-RS 919.117.71
-RS 943.03
-
-910.17
-
-O sur les contributions à des cultures particulières
-
 2 Les cantons peuvent fixer un délai de demande dans les limites du délai prévu à
-
 l’al. 1.
+
 Art. 9
 
 Obligation d’annoncer
@@ -341,12 +338,11 @@ après le dépôt de la demande, l’exploitant doit l’annoncer par écrit à 
 d’exploitation.
 1bis Si l’exploitant n’est pas en mesure de remplir les exigences relatives aux contri-
 
-butions à des cultures particulières qu’il a demandées, il doit le signaler immédiatement au service cantonal compétent.13
+butions à des cultures particulières qu’il a demandées, il doit le signaler immédiatement au service cantonal compétent.18
 2 Les
 
 changements de surfaces et de cultures principales intervenus après coup
 doivent être annoncés au plus tard le 1er mai.
-
 Art. 10
 
 Fixation des contributions
@@ -354,6 +350,7 @@ Fixation des contributions
 1 Le canton vérifie le droit aux contributions et fixe les contributions sur la base des
 
 données relevées.
+
 2 Le canton saisit les données concernant l’exploitation, l’exploitant, les surfaces et
 
 les cultures entre le 15 janvier et le 28 février. Les cantons saisissent les changements intervenus avant le 1er mai.
@@ -365,11 +362,8 @@ Versement des contributions aux exploitants
 
 butions.
 
-. Le can-
+2 Les contributions qui n’ont pu être versées sont prescrites après cinq ans. Le canton doit les rembourser à l’Office fédéral de l’agriculture (OFAG).
 
-2 Les contributions qui n’ont pu être versées sont prescrites après cinq ans
-
-ton doit les rembourser à l’Office fédéral de l’agriculture (OFAG).
 Art. 12
 
 Transfert des contributions aux cantons
@@ -378,27 +372,34 @@ Transfert des contributions aux cantons
 
 total à l’OFAG au plus tard le 15 octobre en indiquant le détail des contributions. Le
 traitement ultérieur de la demande est possible jusqu’au 20 novembre.
+
 2 Le canton calcule les contributions suite au traitement ultérieur au plus tard le
 
 20 novembre. Il requiert le montant total correspondant à l’OFAG au plus tard le
 25 novembre en indiquant le détail des contributions.
-3 Le canton fournit les données électroniques relatives au versement concernant les
-contributions à des cultures particulières à l’OFAG au plus tard le 31 décembre. Les
-données doivent correspondre aux versements selon les al. 1 et 2.
-4 L’OFAG contrôle les listes de versement établies par le canton et lui verse le
 
-montant total.
-13
+17
+18
 
+RS 943.03
 Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3963).
 
 5
 
 910.17
-Art. 13
 
 Promotion de l’agriculture en général
+
+3 Le canton fournit les données électroniques relatives au versement concernant les
+
+contributions à des cultures particulières à l’OFAG au plus tard le 31 décembre. Les
+données doivent correspondre aux versements selon les al. 1 et 2.
+
+4 L’OFAG contrôle les listes de versement établies par le canton et lui verse le
+
+montant total.
+Art. 13
 
 Notification des décisions
 
@@ -418,9 +419,11 @@ Principe
 1 Le canton vérifie les données fournies par l’exploitant, contrôle le mode d’exploi-
 
 tation et apprécie l’état des cultures avant la récolte.
+
 2 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles14.
+23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles19.
+
 3 Les contrôles sont en partie effectués sans préavis.
 
 Art. 15
@@ -445,11 +448,23 @@ faits, il en informe immédiatement l’exploitant.
 
 vrables qui suivent, exiger que le canton procède à un nouveau contrôle de
 l’exploitation ou des champs dans les 48 heures.
+
 3 La
 
 récolte ne peut avoir lieu dans le champ concerné qu’après ce deuxième
 contrôle.
+
+19
+
+6
+
+RS 910.15
+
+O sur les contributions à des cultures particulières
+
 Art. 17
+
+910.17
 
 Enregistrement des données de contrôle et rapport
 
@@ -461,29 +476,19 @@ l’art. 165d de la loi du 29 avril 1998 sur l’agriculture.
 
 contrôles effectués sur son territoire et sur son activité de surveillance.
 
-14
-
-6
-
-RS 910.15
-
-O sur les contributions à des cultures particulières
-
 Section 5
 
 Sanctions administratives
 
-Art. 1815
+Art. 1820
 
 Réduction et refus des contributions
 
-910.17
-
 1 Les cantons réduisent ou refusent les contributions conformément à l’annexe.
 2 Ils établissent un rapport annuel relatif aux décisions de réduction ou de refus de
-
 contributions qu’ils ont prises. L’enregistrement complet dans le système d’information pour les données de contrôles visées à l’art. 165d LAgr tient lieu de rapport.
-Art. 1916
+
+Art. 1921
 
 Force majeure
 
@@ -514,7 +519,23 @@ surface de l’exploitation.
 où ils ont été constatés.
 4 Les cantons règlent la procédure.
 
-Art. 20 à 2417
+Art. 20 à 2422
+
+20
+21
+22
+
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3963).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3963).
+Abrogés par le ch. I de l’O du 29 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3963).
+
+7
+
+910.17
+
+Promotion de l’agriculture en général
 
 Section 6
 
@@ -527,28 +548,14 @@ Exécution
 1 L’OFAG exécute la présente ordonnance dans la mesure où cette tâche n’incombe
 
 pas aux cantons.
+
 2 Il surveille l’exécution dans les cantons.
 
-15
-16
-17
-
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3963).
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3963).
-Abrogés par le ch. I de l’O du 29 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3963).
-
-7
-
-910.17
 Art. 26
-
-Promotion de l’agriculture en général
 
 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les contributions à la culture des champs18 est
+L’ordonnance du 7 décembre 1998 sur les contributions à la culture des champs23 est
 abrogée.
 Art. 27
 
@@ -556,7 +563,7 @@ Dispositions transitoires
 
 1 Les dispositions de l’ordonnance du 7 décembre 1998 sur les contributions à la
 
-culture des champs19 s’appliquent pour les délais des relevés de données et les jours
+culture des champs24 s’appliquent pour les délais des relevés de données et les jours
 de référence en 2014.
 2 En ce qui concerne les sociétés de personnes qui ont obtenu en 2013 des contribu-
 
@@ -568,8 +575,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-18
-19
+23
+24
 
 8
 
@@ -582,7 +589,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2014.
 
 O sur les contributions à des cultures particulières
 
-Annexe20
+Annexe25
 (art. 18, al. 1)
 
 Réduction des contributions à des cultures particulières
@@ -635,10 +642,11 @@ réductions de 25 % au maximum. Il notifie ces décisions à l’OFAG.
 Si les infractions ont lieu de manière intentionnelle ou répétée, les cantons
 peuvent refuser le versement des contributions pendant cinq ans au maximum.
 
-20
+25
 
 Introduite par le ch. II de l’O du 29 oct. 2014 (RO 2014 3963). Mise à jour selon le ch. II
-de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2015 (RO 2015 1745).
+des O du 20 mai 2015 (RO 2015 1745) et du 18 oct. 2017, en vigueur depuis le
+1er janv. 2017 (RO 2017 6079).
 
 9
 
@@ -652,10 +660,11 @@ Réduction des contributions
 
 2.1
 
-Les dispositions selon l’annexe 8, ch. 2.2.1 à 2.2.6 de l’ordonnance du
-23 octobre 2013 sur les paiements directs (OPD)21 s’appliquent pour autant
-que les réductions ne concernent pas ou pas complètement les paiements directs. Si le nombre de points selon l’annexe 8, ch. 2.2 ou 2.3, OPD est de
-110 ou plus, aucune contribution aux cultures particulières n’est versée.
+Les dispositions selon l’annexe 8, ch. 2.2.1 à 2.2.6, de l’ordonnance du
+23 octobre 2013 sur les paiements directs (OPD)26 s’appliquent pour autant
+que les réductions ne concernent pas ou pas complètement les paiements
+directs. Si le nombre de points dus à des cas de récidive selon l’annexe 8,
+ch. 2.2 ou 2.3, OPD est de 110 ou plus, aucune contribution aux cultures particulières n’est versée au cours de l’année de contributions.
 
 2.2
 
@@ -672,10 +681,9 @@ versement des contributions est effectué selon les indications correctes.
 
 2.4
 
-Dépôt de la demande
-
 2.5
 
+Dépôt de la demande
 Manquement relatif au point de contrôle
 
 Réduction ou mesure
@@ -710,7 +718,7 @@ Manquement relatif au point de contrôle
 a. Cultures donnant droit à
 des contributions aux cultures particulières
 
-21
+26
 
 10
 
@@ -722,22 +730,10 @@ RS 910.13
 
 Réduction
 
-Les variétés et cultures
-présentes ne correspondent pas avec la déclaration
-La culture n’a pas été
-récoltée ou n’a pas été
-récoltée à maturité (au
-bon moment) et n’a pas
-été transformée de manière usuelle (utilisation
-aux plans agricole,
-technique ou industriel)
-
-Correction tenant compte
-de l’indication correcte et,
-en plus, 500 fr.
-120 % de la contribution
-aux cultures particulières
-concernée
+Les variétés et cultures Correction tenant compte
+présentes ne correspon- de l’indication correcte et,
+dent pas avec la déclara- en plus, 500 fr.
+tion
 
 910.17
 
@@ -747,6 +743,16 @@ Manquement relatif au point de contrôle
 
 Réduction
 
+La culture n’a pas été
+120 % de la contribution
+récoltée ou n’a pas été
+aux cultures particulières
+récoltée à maturité (au
+concernée
+bon moment) et n’a pas
+été transformée de manière usuelle (utilisation
+aux plans agricole,
+technique ou industriel)
 b. Contrat pour la livraison de
 sucre
 
@@ -754,10 +760,10 @@ Le contrat pour la livrai- 100 % de la contribution
 son de sucre fait défaut aux cultures particulières
 pour les betteraves
 sucrières
-Correction tenant compte
 Quantité contractuelle
-de l’indication correcte
+Correction tenant compte
 divergente
+de l’indication correcte
 
 c. Surface contractuelle de
 production de semences
@@ -784,18 +790,22 @@ Indication trop élevée
 Correction tenant compte
 de l’indication correcte
 Correction tenant compte
-de l’indication correcte et,
-en plus, réduction correspondant à la différence
-(indication déclarée moins
+de l’indication correcte
+et, en plus, réduction
+correspondant à la
+différence (indication
+déclarée moins
 indication correcte)
 
 Correction tenant compte
 de l’indication correcte
 Correction tenant compte
 de l’indication correcte et,
-en plus, réduction correspondant à la différence
-(indication déclarée moins
-indication correcte)
+en plus, réduction
+correspondant à la
+différence (indication
+déclarée moins indication
+correcte)
 
 Contrôles effectués dans l’exploitation
 Manquement relatif au point de contrôle
@@ -809,28 +819,30 @@ ou les menaces proférées
 dans le domaine des
 entrainent un surcroît de
 PER ou de la protection
-travail
 des animaux
-Autres domaines en
-relation avec les
-contributions aux
-cultures particulières
 
 10 % du total des contributions aux cultures
 particulières, au min.
 500 fr., au max. 10 000 fr.
 
+11
+
+910.17
+
+Promotion de l’agriculture en général
+
+Manquement relatif au point de contrôle
+
+travail
+
 b. entrave aux contrôles
 
-100 % de l’ensemble des
-contributions aux cultures
-particulières
-120 % de la contribution
-aux cultures particulières
-concernée
+2.8
 
-Entrave dans le domaine
-des PER ou de la protection des animaux
+12
+
+Réduction
+
 Autres domaines en
 relation avec les
 contributions aux
@@ -841,26 +853,32 @@ aux cultures particulières
 concernées, au min.
 200 fr., au max. 2000 fr.
 
-11
+Entrave dans le domaine
+des PER ou de la protection des animaux
+Autres domaines en
+relation avec les
+contributions aux
+cultures particulières
 
-910.17
-2.8
-
-12
-
-Promotion de l’agriculture en général
+100 % de l’ensemble des
+contributions aux cultures
+particulières
+120 % de la contribution
+aux cultures particulières
+concernée
 
 Exploitation au sein de l’entreprise agricole
 Manquement relatif au point de contrôle
 
 Réduction
 
-a. La surface n’est pas exploi- L’exploitation agricole
-tée par l’entreprise agricole. a mis la surface à la
-Les risques et périls
+a. La surface n’est pas
+L’exploitation agricole a
+exploitée par l’entreprise
+mis la surface à la
+agricole. Les risques et
 disposition d’un autre
-concernant la surface
-exploitant (gratuitement
+périls concernant la surface exploitant (gratuitement
 ne sont pas assumés par
 ou contre rémunération)
 l’exploitation agricole
@@ -871,14 +889,17 @@ l’indication correcte et, en
 plus, 500 fr./ha de la
 surface concernée
 
-b. Les surfaces ne sont pas
-exploitées à des fins
+b. Les surfaces ne sont
+pas exploitées à des fins
 agricoles (art. 16 OTerm)
 
 Exclusion de la surface de
-la SAU, pas de contributions pour cette surface
+la SAU, pas de
+contributions pour cette
+surface
 
 La surface n’est pas
 exploitée, est fortement
-envahie par les mauvaises herbes ou laissée
-en friche
+envahie par les
+mauvaises herbes ou
+laissée en friche
