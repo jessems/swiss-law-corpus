@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.1"
 title: "Gesetz über den Wasserbau und die Wassernutzung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.1/versions/105/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.1/versions/1118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13211"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wasserbau und die Wassernutzung
 
 (Wasserbaugesetz)
 
-vom 31.05.2001 (Stand 01.01.2008)
+vom 31.05.2001 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -456,9 +456,9 @@ beschliesst:
 
 |  | gedeckt | ungedeckt |
 |---|---|---|
-| Sarnersee | 9.– | 4.50 |
-| Alpnachersee | 12.– | 6.– |
-| Lungerersee | 5.– | 2.50 |
+| Sarnersee | 9.50 \* | 5.– \* |
+| Alpnachersee | 13.– \* | 6.50 \* |
+| Lungerersee | 5.50 \* | 2.50 |
 
 <sup>5</sup> Von der Abgabepflicht sind Anlagen ausgenommen, die kostenlos dem Gemeingebrauch dienen oder die öffentlichen Zwecken dienen und der Allgemeinheit zugänglich sind, wie Landestege für Kursschiffe und Flosse.
 
@@ -531,7 +531,8 @@ geändert durch:
 
 - Nachtrag vom 1. Dezember 2005, in Kraft seit 1. Januar 2006 (OGS 2005, 83),
 - das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61),
-- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38)
+- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 2001, 82
 
@@ -549,6 +550,11 @@ OGS 2001, 82
 | 29.06.2007 | 01.01.2008 | Art. 19 Abs. 2 | geändert | OGS 2007, 38 |
 | 29.06.2007 | 01.01.2008 | Art. 19 Abs. 3 | aufgehoben | OGS 2007, 38 |
 | 29.06.2007 | 01.01.2008 | Art. 20a | eingefügt | OGS 2007, 38 |
+| 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Sarnersee" / "gedeckt" | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Sarnersee" / "ungedeckt" | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Alpnachersee" / "gedeckt" | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Alpnachersee" / "ungedeckt" | geändert | OGS 2016, 35 |
+| 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Lungerersee" / "gedeckt" | geändert | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -562,6 +568,11 @@ OGS 2001, 82
 | Art. 46 Abs. 1, d. | 01.12.2005 | 01.01.2006 | geändert | OGS 2005, 83 |
 | Art. 46 Abs. 3 | 01.12.2005 | 01.01.2006 | aufgehoben | OGS 2005, 83 |
 | Art. 46a | 01.12.2005 | 01.01.2006 | eingefügt | OGS 2005, 83 |
+| Art. 46a Abs. 4, Tabelle, "Sarnersee" / "gedeckt" | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 46a Abs. 4, Tabelle, "Sarnersee" / "ungedeckt" | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 46a Abs. 4, Tabelle, "Alpnachersee" / "gedeckt" | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 46a Abs. 4, Tabelle, "Alpnachersee" / "ungedeckt" | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
+| Art. 46a Abs. 4, Tabelle, "Lungerersee" / "gedeckt" | 19.05.2016 | 01.01.2017 | geändert | OGS 2016, 35 |
 | Art. 48 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
 | Art. 48 Abs. 2 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
 
