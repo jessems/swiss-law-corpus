@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1200/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern
 
-vom 10.11.1992 (Stand 01.01.2016)
+vom 10.11.1992 (Stand 01.01.2017)
 
 # 1. Allgemeine Bestimmungen
 
@@ -692,6 +692,8 @@ vom 10.11.1992 (Stand 01.01.2016)
 
 <sup>4</sup> Für das Vollscanning der Steuerakten haben die Gemeinden eine Fallentschädigung von Fr. 5.– zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes verrechnet wird. \*
 
+<sup>5</sup> Für die Beschaffung und den Betrieb des Quellensteuerprogrammes hat jede Politische Gemeinde jährlich einen festen Betrag von Fr. 800.– sowie pro quellensteuerpflichtige Person Fr. 9.50 zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes verrechnet werden. \*
+
 ###### § 53 Ablieferung
 
 <sup>1</sup> Die im Laufe eines Monats eingegangenen Hauptsteuern sind bis zum Ende des folgenden Monats an den Kanton sowie die beteiligten Gemeinden abzuliefern.
@@ -952,6 +954,7 @@ ABl. 51/1992
 | § 52 Abs. 2 | 13.05.2008 | 01.01.2008 | aufgehoben | ABl. 49/2008 |
 | § 52 Abs. 2 | 30.11.2010 | 01.01.2011 | eingefügt | ABl. 48/2010 |
 | § 52 Abs. 4 | 30.11.2010 | 01.01.2011 | eingefügt | ABl. 48/2010 |
+| § 52 Abs. 5 | 06.12.2016 | 01.01.2017 | eingefügt | ABl. 49/2016 |
 | § 54a | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
 | § 54b | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
 | § 55 | 18.08.1998 | 01.01.1999 | Titel geändert | ABl. 33/1998 |
