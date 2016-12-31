@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2016-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/1446/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.03.2016)
+Vom 04.01.2000 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 39 Absatz 2 des Gesetzes über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Landschaft (Personalgesetz) vom 25. September 1997[^1] und § 4 Absätze 1 und 2 des Dekrets zum Personalgesetz (Personaldekret) vom 5. Februar 1998[^2],
+gestützt auf § 39 Absatz 2 des Gesetzes vom 25. September 1997[^1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Landschaft (Personalgesetz) und § 4 Absätze 1 und 2 des Dekrets zum Personalgesetz vom 5. Februar 1998[^2] (Personaldekret),
 
 beschliesst:
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 3 \* Arbeitszeitmodelle
 
-<sup>1</sup> Die Sollarbeitszeit wird je nach den betrieblichen Erfordernissen erbracht
+<sup>1</sup> Die Sollarbeitszeit wird je nach den betrieblichen Erfordernissen erbracht:
 
 - a. nach dem Fixzeitmodell;
 - b. nach dem Gleitzeitmodell.
@@ -156,14 +156,14 @@ beschliesst:
 
 <sup>1</sup> Es werden die folgenden Pausen gewährt:
 
-- a. ab einer Tagesarbeitszeit von 4 Stunden: 10 Minuten pro Tag;
-- b. ab einer Tagesarbeitszeit von 8 Stunden: 20 Minuten pro Tag.
+- a. ab einer Tagesarbeitszeit von 4 Stunden
+- b. ab einer Tagesarbeitszeit von 8 Stunden
 
 <sup>2</sup> Die bezahlten Pausen bleiben bei der Arbeitszeiterfassung unberücksichtigt. Sie dürfen insbesondere nicht zur Gutschrift von Sollarbeitszeit zu Beginn oder bei Beendigung der täglichen Arbeit verwendet werden.
 
 ###### § 12 \* Unbezahlte Pause
 
-<sup>1</sup> Bei einer mehr als siebenstündigen Tagesarbeitszeit muss eine unbezahlte Pause von mindestens 30 Minuten Dauer eingehalten werden.
+<sup>1</sup> Bei einer mehr als 7-stündigen Tagesarbeitszeit muss eine unbezahlte Pause von mindestens 30 Minuten Dauer eingehalten werden.
 
 <sup>2</sup> Wenn der Arbeitsplatz aus betrieblichen Gründen nicht verlassen werden kann, wird auf Anordnung der Anstellungsbehörde die Pause gemäss Absatz 1 als Arbeitszeit angerechnet.
 
@@ -198,6 +198,20 @@ beschliesst:
 <sup>4</sup> Bei Teilzeitarbeitenden im Fixzeitmodell wird bei einer längeren Abwesenheit aufgrund Krankheit oder Unfall ab dem 15. Tag der Arbeitsunfähigkeit die Absenzen entsprechend dem vertraglich vereinbarten Beschäftigungsgrad angerechnet. \*
 
 <sup>5</sup> Bei Absenzen aufgrund Ferien oder planbarer bezahlter Kurzurlaube wird Teilzeitarbeitenden die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit angerechnet. \*
+
+###### § 16a \* Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Urlaubs für Pilotanwender SAP Zeitwirtschaft
+
+<sup>1</sup> Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Urlaubs werden für die Zeiterfassung wie Arbeitszeit behandelt.
+
+<sup>2</sup> Für Vollzeitarbeitende gilt in jedem Fall die Sollarbeitszeit des jeweiligen Tages.
+
+<sup>3</sup> Teilzeitarbeitenden im Gleitzeitmodell wird bei Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Kurzurlaubs die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit angerechnet.
+
+<sup>4</sup> Teilzeitarbeitenden im Fixzeitenmodell wird bei Absenzen infolge:
+
+- a. öffentlicher Dienstleistungen oder nicht planbarer bezahlter Kurzurlaube die individuell bestimmte Arbeitszeit der Arbeitszeit angerechnet;
+- b. Krankheit oder Unfalls die individuell bestimmte feste Arbeitszeit bzw. ab dem 15. Tag der Arbeitsunfähigkeit die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit angerechnet;
+- c. Ferien oder planbarer bezahlter Kurzurlaube die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit angerechnet.
 
 ###### § 17 Arztbesuche, Therapien
 
@@ -490,6 +504,7 @@ GS 33.1033
 | 22.12.2015 | 01.03.2016 | § 29 Abs. 1 | geändert | GS 2015.093 |
 | 22.12.2015 | 01.03.2016 | § 34c | eingefügt | GS 2015.093 |
 | 22.12.2015 | 01.03.2016 | § 38 Abs. 1 | geändert | GS 2015.093 |
+| 15.11.2016 | 01.01.2017 | § 16a | eingefügt | GS 2016.062 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -526,6 +541,7 @@ GS 33.1033
 | § 16 Abs. 3 | 11.01.2011 | 01.01.2011 | geändert | GS 37.369 |
 | § 16 Abs. 4 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 16 Abs. 5 | 11.01.2011 | 01.01.2011 | eingefügt | GS 37.369 |
+| § 16a | 15.11.2016 | 01.01.2017 | eingefügt | GS 2016.062 |
 | § 17 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 17 Abs. 3 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 17 Abs. 4 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
@@ -569,8 +585,8 @@ GS 33.1033
 | § 38 Abs. 1 | 22.12.2015 | 01.03.2016 | geändert | GS 2015.093 |
 | § 39a | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 
-[^1]: SGS 150, GS 32.1008
-[^2]: SGS 150.1, GS 33.0017
+[^1]: GS 32.1008, SGS 150
+[^2]: GS 33.0017, SGS 150.1
 [^3]: GS 27.360, SGS 153.11
 [^4]: GS 25.348, SGS 157.91
 [^5]: GS 24.223, SGS 153.12
