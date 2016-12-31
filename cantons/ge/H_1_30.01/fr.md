@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30.01"
 title: "Règlement d’exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/171845/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/171846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31077"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (4) Service compétent
-1 Le département de la sécurité et de l’économie (13), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions de la loi. Il exerce la
-surveillance des activités autorisées.
+1 Le département de la sécurité et de l’économie (13), soit pour lui le service de police du commerce et de lutte contre le travail au noir (15) (ci-après : service), est chargé de
+l'application des dispositions de la loi. Il exerce la surveillance des activités autorisées.
 2 Le service prend les mesures nécessaires pour assurer le respect des buts fixés par la loi, notamment afin de préserver l'intérêt du public à disposer de services de transport de
 personnes sûrs, performants, bien organisés et favorisant l'image de Genève.
 3 Le service coordonne ses activités avec celles du département de l’environnement, des transports et de l’agriculture (13), chargé de l'application de la législation fédérale sur les
@@ -633,16 +633,14 @@ Art. 69 Tarifs
 a) tarif enregistré par le taximètre :
 1° prise en charge
 
-6,30
-F
+6,30 F
 
 2° tarif I / position 1, par km :
 intérieur du canton, sauf Céligny,
 le jour de 6h31 à 20h30, sauf le samedi dès 18h,
 le dimanche et les jours fériés
 
-3,20
-F
+3,20 F
 
 3° tarif II / position 2, par km :
 intérieur du canton,
@@ -650,34 +648,28 @@ la nuit de 20h31 à 6h30, le samedi dès 18h,
 le dimanche et les jours fériés;
 extérieur du canton et dans l’enclave de Céligny;
 transport de 4 personnes ou plus
-
 4° temps d’attente par heure
 
-3,80
-F
-60,00
-F
+3,80 F
+60,00 F
 
 b) supplément au tarif non enregistré par le taximètre :
 1° taxe de retour :
-si le lieu de la prise en charge et celui de fin de course se trouvent en dehors du canton et que le trajet s’effectue principalement en dehors du canton, un supplément au
-tarif II est perçu pour chaque kilomètre à vide en dehors du canton à partir du lieu de prise en charge ou de fin de course, soit celui de ces deux lieux qui est le plus
-proche de la frontière du canton, à l’exception de Céligny
+si le lieu de la prise en charge et celui de fin de course se trouvent en dehors du canton et que le trajet s’effectue principalement en dehors du canton, un
+supplément au tarif II est perçu pour chaque kilomètre à vide en dehors du canton à partir du lieu de prise en charge ou de fin de course, soit celui de ces deux
+lieux qui est le plus proche de la frontière du canton, à l’exception de Céligny
 2° bagages :
 2.1 par bagage de plus de 5 kg (sous réserve du ch. 2.3), paire de skis ou chien
 
-1,50
-F
+1,50 F
 
 2.2 transport de bagages, depuis le taxi au domicile ou à l’étage, par objet
 
-1,50
-F
+1,50 F
 
 2.3 par bagage de plus de 30 kg ou si le poids total des bagages dépasse 75 kg, par objet
 
-3,00
-F
+3,00 F
 
 3° colis lourds et/ou encombrants : le chauffeur peut percevoir un supplément dont le montant est fixé d’entente avec le client au début de la course
 4° le chauffeur ne peut demander aucun autre supplément que ceux énumérés aux chiffres 1 à 3.
@@ -695,12 +687,12 @@ Art. 71 Consultation et participation des milieux professionnels
 abordé :
 a) les milieux représentatifs de l'ensemble des professions de transport de personnes au moyen de voitures automobiles;
 b) les milieux représentatifs des taxis;
-
 c) les milieux représentatifs des limousines. (4)
 2 Chacun des groupes de l’alinéa premier comprend les représentants des catégories suivantes:
 a) les exploitants indépendants au sens des articles 10, 11 ou 14 de la loi;
 b) les chauffeurs employés et les indépendants au service d’une entreprise de taxis de service public;
 c) les entreprises au sens des articles 12 ou 15 de la loi;
+
 d) les centrales d’ordres de courses de taxis au sens de l’article 13 de la loi.
 3 Le service tient un registre des associations et autres organisations représentatives reconnues de chacun des milieux professionnels, selon les groupes et catégories définis cidessus.(4)
 4 Les milieux professionnels sont consultés ou participent à l’exécution de la loi et du présent règlement par les commissions au sens des articles 73 à 76 ou par l’institution commune
@@ -782,13 +774,13 @@ b) transfert des actions ou parts sociales d’une personne morale :
 4° délivrance des autorisations de transfert après leur adoption par le service; (4)
 c) gestion du fonds constitué aux fins d’améliorer les conditions sociales de la profession de chauffeur de taxi :
 1° détermination du nombre de permis de service public,
-
 2° détermination de la valeur de la taxe de délivrance et du montant compensatoire des permis de service public,
 3° tenue des listes d’attente pour la délivrance et l’annulation des permis de service public,
 4° réception des taxes de délivrance et paiement des montants compensatoires d’annulation des permis de service public,
 5° gestion des montants à disposition du fonds;
 d) Aéroport international de Genève :
 1° gestion et délivrance des cartes d’accès aux stations de taxis de service public,
+
 2° gestion du guichet,
 3° réception des demandes d’autorisations des taxis d’autres cantons et français,
 4° délivrance des autorisations et des vignettes après approbation du service; (4)
@@ -826,101 +818,76 @@ Chapitre XI Emoluments
 Art. 79 Emoluments
 1 Le montant des émoluments est le suivant : (2)
 F
-1°
+1° examen sommaire au sens de l’article 2, alinéa 3
 
 50
-examen sommaire au sens de l’article 2, alinéa 3
 
-2°
+2° carte professionnelle de chauffeur de taxi, de chauffeur de limousine ou de dirigeant d’une entreprise
 
 200
-carte professionnelle de chauffeur de taxi, de chauffeur de limousine ou de dirigeant d’une entreprise
 
-3°
-
-400
-autorisation d’exploiter un taxi de service public
-
-4°
+3° autorisation d’exploiter un taxi de service public
 
 400
-autorisation d’exploiter un taxi de service privé
 
-5°
+4° autorisation d’exploiter un taxi de service privé
+
+400
+
+5° feuillet d’information aux passagers des taxis
 
 30
-feuillet d’information aux passagers des taxis
 
-6°
+6° autorisation d’exploiter une limousine, y compris la vignette
 
 430
-autorisation d’exploiter une limousine, y compris la vignette
 
-7°
+7° autorisation d’exploiter une entreprise de taxis ou de limousines ou une centrale d’ordres de courses de taxis
 
 600
-autorisation d’exploiter une entreprise de taxis ou de limousines ou une centrale d’ordres de courses de taxis
 
-8°
+8° autorisation d’engager un chauffeur employé
 
 50
-autorisation d’engager un chauffeur employé
 
-9°
+9° autorisation de transférer le capital d’une personne morale titulaire de permis de service public (non-compris les frais d’expertise)
 
 400
-autorisation de transférer le capital d’une personne morale titulaire de permis de service public (non-compris les frais d’expertise)
 
-10°
+10° transfert d’une autorisation d’exploiter un taxi de service public par dévolution successorale
 
 200
-transfert d’une autorisation d’exploiter un taxi de service public par dévolution successorale
 
-11°
-
-100
-modification d’une autorisation d’exploiter
-
-12°
+11° modification d’une autorisation d’exploiter
 
 100
-autorisation temporaire au sens de l’article 18, alinéa 9, de la loi
 
-13°
+12° autorisation temporaire au sens de l’article 18, alinéa 9, de la loi
+
+100
+
+13° autorisation exceptionnelle au sens de l’article 25 de la loi
+14° autorisation annuelle délivrée aux chauffeurs de taxis en provenance d'autres cantons et de la communauté européenne
 
 50
-autorisation exceptionnelle au sens de l’article 25 de la loi
-
-14°
-
 400 (2)
-autorisation annuelle délivrée aux chauffeurs de taxis en provenance d'autres cantons et de la communauté européenne
 
 15°(2)
-16°
+16° duplicata d’une carte professionnelle ou d’une autorisation
+17° carte d’accès à l’aéroport au sens des articles 23, alinéa 4, et 28, alinéa 3, par véhicule :
+18° inscription aux examens, en fonction du nombre et de la durée des examens
 
 50
-duplicata d’une carte professionnelle ou d’une autorisation
-
-17°
-
 30
-carte d’accès à l’aéroport au sens des articles 23, alinéa 4, et 28, alinéa 3, par véhicule :
-
-18°
-
 100 à 1 200
-inscription aux examens, en fonction du nombre et de la durée des examens
 
-19°
+19° diplôme au sens de l’article 43, alinéa 4
 
 100
-diplôme au sens de l’article 43, alinéa 4
 
-20°
+20° dépôt d’une réclamation - examens
 
 200
-dépôt d’une réclamation - examens
 
 2 Lorsqu’une même opération donne lieu à plusieurs émoluments, ceux-ci sont additionnés et perçus en une seule fois.
 
@@ -932,7 +899,6 @@ peuvent demander à être inscrites sur la liste d’attente prévue à l’arti
 2 Les nouvelles inscriptions sur la liste d’attente sont effectuées durant la première année qui suit l’entrée en vigueur de la loi sur le seul critère de l’ancienneté. Le rang est déterminé
 par la date de début d’activité dans la profession de chauffeur de taxi, sans interruption supérieure à trois mois.
 3 Dès la deuxième année qui suit l’entrée en vigueur de la loi, les nouvelles inscriptions sur la liste d’attente pour la délivrance de permis de service public sont faites uniquement selon
-
 l’article 20, alinéa 4.
 4 Les personnes inscrites sur la liste d'attente pour l'annulation des permis de stationnement, établie en application de la loi sur les services de taxis, du 26 mars 1999, conservent leur
 rang à l'entrée en vigueur de la loi. Le service met à jour la liste en questionnant les personnes inscrites quant à leur intention de faire annuler leur permis de service public. Les
@@ -952,6 +918,7 @@ montants versés à mesure des disponibilités du fonds, sans intérêts. L'auto
 compensatoires, le service peut exiger des titulaires de permis de service public auxquels elle a accordé des facilités de paiement qu'ils versent tout ou partie du solde encore dû dans
 des délais plus rapprochés.(4)
 Art. 82 Montant compensatoire d’annulation d’un permis de service public délivré dans la période transitoire
+
 1 Les personnes qui obtiennent un permis de service public en vertu de l’article 58, alinéas 2 et 3 de la loi en payant une taxe unique réduite, reçoivent, en cas d’annulation durant les
 premières années après l’obtention, un montant compensatoire diminué.
 2 En cas d’annulation du permis dans l’année qui suit sa délivrance, le montant compensatoire de base est égal aux deux tiers du montant de la taxe payée.
@@ -1037,3 +1004,5 @@ a. : 34
 15.05.2014 15.05.2014
 14. n.t. : 48/2
 15.06.2016 01.07.2016
+15. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+01.01.2017 01.01.2017
