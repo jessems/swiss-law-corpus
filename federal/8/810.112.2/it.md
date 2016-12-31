@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordinanza del 4 dicembre 2000 sulla medicina della procreazione (OMP)"
 short: "OMP"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20130101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla medicina della procreazione
 810.112.2
 
 (OMP)
-del 4 dicembre 2000 (Stato 1° gennaio 2013)
+del 4 dicembre 2000 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 e 25 capoverso 3 della legge federale del 18 dicembre 19981
@@ -125,8 +125,10 @@ dell’articolo 24 della legge e dell’articolo 17 della presente ordinanza.
 
 2
 
-RS 811.11
-RS 811.11
+[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88. RU 2007 4031
+art. 61]. Vedi oggi: L del 23 giu. 2006 sulle professioni mediche (RS 811.11).
+[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88. RU 2007 4031
+art. 61]. Vedi oggi: L del 23 giu. 2006 sulle professioni mediche (RS 811.11).
 
 Medicina della procreazione. O
 
@@ -390,15 +392,10 @@ Trasmissione per via elettronica
 nica di registrarsi su una piattaforma riconosciuta per la trasmissione sicura ai sensi
 dell’articolo 2 dell’ordinanza del 18 giugno 201010 sulla comunicazione per via
 elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
-2I
+2 I medici utilizzano il modulo messo a disposizione dall’Ufficio sul suo sito Internet, sulla piattaforma per la trasmissione sicura oppure per invio postale.
+3 Il modulo deve essere munito di una firma elettronica qualificata ai sensi dell’arti-
 
-medici utilizzano il modulo messo a disposizione dall’Ufficio sul suo sito
-Internet, sulla piattaforma per la trasmissione sicura oppure per invio postale.
-
-3 Il modulo deve essere munito di una firma elettronica qualificata, basata su un
-
-certificato rilasciato da un prestatore di servizi di certificazione riconosciuto ai sensi
-della legge federale del 19 dicembre 200311 sulla firma elettronica.
+colo 2 lettera e della legge del 18 marzo 201611 sulla firma elettronica.12
 4 La firma elettronica qualificata non è richiesta se l’identificazione del mittente e
 
 l’integrità della trasmissione sono adeguatamente garantite per altri mezzi.
@@ -406,6 +403,7 @@ l’integrità della trasmissione sono adeguatamente garantite per altri mezzi.
 9
 10
 11
+12
 
 6
 
@@ -413,6 +411,8 @@ Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2
 Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
 RS 272.1
 RS 943.03
+Nuovo testo giusta il n. II 8 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in
+vigore dal 1° gen. 2017 (RU 2016 4667).
 
 Medicina della procreazione. O
 
@@ -445,7 +445,7 @@ Aggiornamento dei dati
 
 Su richiesta della coppia interessata, si aggiornano i dati figuranti nel registro dei
 donatori di sperma. La coppia fornisce le indicazioni relative.
-Art. 1912
+Art. 1913
 
 Sicurezza nella conservazione dei dati
 
@@ -455,7 +455,7 @@ di cui all’articolo 15b capoverso 2 siano conservati in modo sicuro secondo i 
 2 Provvede in particolare a proteggere i dati dal fuoco, dall’acqua, dal furto e dal
 
 trattamento abusivo.
-Art. 19a13
+Art. 19a14
 
 Supporti elettronici
 
@@ -466,14 +466,14 @@ Dopo la digitalizzazione, il supporto cartaceo è distrutto.
 
 accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità
 e la sicurezza. Si applica per analogia l’articolo 10a della legge federale del
-19 giugno 199214 sulla protezione dei dati.
+19 giugno 199215 sulla protezione dei dati.
 3 Su richiesta, l’Ufficio conferma che i documenti digitalizzati corrispondono agli
 
 originali cartacei.
 
-12
 13
 14
+15
 
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6097).
@@ -483,7 +483,7 @@ RS 235.1
 7
 
 810.112.2
-Art. 2015
+Art. 2016
 
 Medicina e dignità umana
 
@@ -539,7 +539,7 @@ in psicologia sociale.
 
 particolare nel caso in cui il figlio, per motivi di salute, sia impossibilitato a presentarsi presso l’Ufficio.
 
-15
+16
 
 8
 
@@ -574,14 +574,14 @@ Art. 26
 Emolumenti
 
 Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti
-dall’ordinanza del 27 ottobre 199916 sugli emolumenti in materia di stato civile.
+dall’ordinanza del 27 ottobre 199917 sugli emolumenti in materia di stato civile.
 
 Capitolo 3: Disposizioni finali
 Art. 27
 
 Modifica del diritto vigente
 
-…17
+…18
 Art. 28
 
 Disposizione transitoria
@@ -599,8 +599,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-16
 17
+18
 
 RS 172.042.110
 Le mod. possono essere consultate alla RU 2000 3068.
@@ -611,9 +611,9 @@ Le mod. possono essere consultate alla RU 2000 3068.
 
 Medicina e dignità umana
 
-Allegato18
+Allegato19
 
-18
+19
 
 10
 

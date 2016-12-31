@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordonnance du 4 décembre 2000 sur la procréation médicalement assistée (OPMA)"
 short: "OPMA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20130101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la procréation médicalement assistée
 810.112.2
 
 (OPMA)
-du 4 décembre 2000 (Etat le 1er janvier 2013)
+du 4 décembre 2000 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 14 et 25, al. 3, de la loi fédérale du 18 décembre 1998 sur la procréation
@@ -60,7 +60,9 @@ avoir l’autorisation cantonale d’exercer la profession à titre indépendant
 
 dons, il suffit qu’elle soit titulaire du titre postgrade fédéral en gynécologie et obstétrique ou d’un titre postgrade étranger équivalent et reconnu, ainsi que de
 l’autorisation cantonale d’exercer la profession à titre indépendant.
+3 Les titres FMH correspondants sont équivalents au titre postgrade fédéral selon les
 
+al. 1 et 2 jusqu’à l’entrée en vigueur de la modification de la loi fédérale du
 RO 2000 3068
 1
 RS 810.11
@@ -71,15 +73,12 @@ RS 810.11
 
 Médecine et dignité humaine
 
-3 Les titres FMH correspondants sont équivalents au titre postgrade fédéral selon les
-
-al. 1 et 2 jusqu’à l’entrée en vigueur de la modification de la loi fédérale du
 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien
 et de vétérinaire dans la Confédération suisse2.
 Art. 3
 
-Qualifications requises pour conserver et pratiquer la cession
-du patrimoine germinal
+Qualifications requises pour conserver et pratiquer la cession du
+patrimoine germinal
 
 1 Toute personne qui entend conserver des gamètes ou des ovules imprégnés ou pra-
 
@@ -132,12 +131,17 @@ l’art. 24 de la loi et de l’art. 17 de la présente ordonnance.
 3 Toute modification doit être annoncée à l’autorité de surveillance.
 
 2
+
 3
 
 2
 
-RS 811.11
-RS 811.11
+[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88. RO 2007
+4031 art. 61]. Voir actuellement la L du 23 juin 2006 sur les professions médicales
+(RS 811.11).
+[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88. RO 2007
+4031 art. 61]. Voir actuellement la L du 23 juin 2006 sur les professions médicales
+(RS 811.11).
 
 Procréation médicalement assistée. O
 
@@ -263,10 +267,6 @@ les centres de la médecine de la reproduction.
 met un formulaire à la disposition des autorités de surveillance. Ce formulaire peut
 également être utilisé pour établir le rapport d’activités selon l’al. 1.
 
-4
-
-Procréation médicalement assistée. O
-
 Chapitre 2
 Section 1
 
@@ -277,11 +277,20 @@ Art. 154
 
 Autorité compétente
 
-810.112.2
-
 1 L’Office fédéral de l’état civil (office) tient un registre contenant les données
 
 visées à l’art. 24 de la loi (registre des donneurs de sperme).
+4
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+Procréation médicalement assistée. O
+
+810.112.2
+
 2 L’office édicte un règlement sur l’institution et la tenue du registre, en particulier
 
 sur la structure et les processus ainsi que sur les autorisations d’accès.
@@ -314,10 +323,6 @@ Structure du registre des donneurs de sperme
 1 Le registre comprend un répertoire des donneurs de sperme.
 2 A chaque dossier de don de sperme sont rattachées les informations suivantes:
 
-4
-5
-6
-
 a.
 
 les données transmises par le médecin traitant au moyen du formulaire de
@@ -332,19 +337,7 @@ c.
 le cas échéant, les autres données consignées sur demande du donneur de
 sperme (art. 17).
 
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-
-5
-
-810.112.2
 Art. 167
-
-Médecine et dignité humaine
 
 Transmission des données à l’office
 
@@ -359,12 +352,32 @@ transmission visée à l’al. 1.
 
 a.
 
+5
+6
+7
+
 concernant le donneur:
 1. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou
 nationalité, profession et formation,
 2. date du don de sperme,
-3. résultats des examens médicaux,
-4. renseignements sur l’aspect physique: corpulence, taille, couleur des
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+5
+
+810.112.2
+
+Médecine et dignité humaine
+
+3.
+4.
+
+résultats des examens médicaux,
+renseignements sur l’aspect physique: corpulence, taille, couleur des
 cheveux, couleur des yeux, couleur de la peau, signes particuliers;
 
 b.
@@ -401,22 +414,7 @@ conformément à l’art. 25 de la loi.
 
 présente ordonnance doit être faite par lettre recommandée ou par un service de
 courrier privé.
-
-7
-8
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-
-Procréation médicalement assistée. O
-
 Art. 16b9
-
-810.112.2
 
 Transmission sous forme électronique
 
@@ -427,10 +425,31 @@ de poursuite pour dettes et de faillite10.
 2 Les médecins utilisent le formulaire électronique mis à leur disposition par l’office
 
 sur son site internet, sur la plateforme de messagerie sécurisée ou par envoi postal.
-3 Le formulaire doit être muni d’une signature électronique qualifiée basée sur un
+3 Le formulaire doit être muni d’une signature électronique qualifiée au sens de
 
-certificat qualifié qui émane d’un fournisseur reconnu de services de certification au
-sens de la loi du 19 décembre 2003 sur la signature électronique11.
+l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique11.12
+
+8
+9
+10
+11
+12
+
+6
+
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+RS 272.1
+RS 943.03
+Nouvelle teneur selon le ch. II 8 de l’annexe à l’O du 23 nov. 2016 sur la signature
+électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+
+Procréation médicalement assistée. O
+
+810.112.2
+
 4 Une signature électronique qualifiée n’est pas requise lorsque l’identification de
 
 l’expéditeur et l’intégrité de la communication sont assurées de manière adéquate
@@ -461,22 +480,7 @@ Mise à jour des données
 
 Le couple concerné peut demander une mise à jour des données consignées dans le
 registre des donneurs de sperme. Il transmet les indications nécessaires.
-
-9
-10
-11
-
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-RS 272.1
-RS 943.03
-
-7
-
-810.112.2
-Art. 1912
-
-Médecine et dignité humaine
+Art. 1913
 
 Sécurité des données
 
@@ -488,7 +492,7 @@ données.
 2 Il protège les données en particulier contre les risques d’incendie, d’inondation, de
 
 vol et de traitement non autorisé.
-Art. 19a13
+Art. 19a14
 
 Supports électroniques
 
@@ -498,12 +502,27 @@ les opérations de numérisation, le support papier est détruit.
 2 L’office peut confier ces opérations à une entreprise externe, qui s’engage à numé-
 
 riser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le
+
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+7
+
+810.112.2
+
+Médecine et dignité humaine
+
 cadre d’une convention écrite. L’art. 10a de la loi fédérale du 19 juin 1992 sur la
-protection des données14 est applicable par analogie.
+protection des données15 est applicable par analogie.
 3 L’office certifie sur demande que les documents numérisés sont conformes aux
 
 originaux figurant sur un support papier.
-Art. 2015
+Art. 2016
 
 Archivage et destruction des données
 
@@ -528,26 +547,6 @@ Demande d’information
 demande par écrit à l’office en vertu de l’art. 27, al. 1 ou al. 2, de la loi, en mentionnant l’identité de sa mère.
 2 Il doit attester de son identité et prouver que les conditions fixées par l’art. 27, al. 1
 ou 2, de la loi sont remplies.
-
-12
-13
-14
-15
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-RS 235.1
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6097).
-
-Procréation médicalement assistée. O
-
-810.112.2
-
 3 Si l’enfant n’est manifestement pas en mesure d’agir lui-même, l’office peut lui
 
 demander de faire appel à un représentant. S’il ne le fait pas dans le délai imparti,
@@ -567,7 +566,21 @@ gnements utiles sont tenues de prêter assistance à l’office s’il le demand
 3 L’office informe le donneur que son identité va être communiquée à l’enfant. Il lui
 
 impartit un délai raisonnable pour dire s’il accepte d’avoir des contacts avec ce dernier.
+
+15
+16
+
+8
+
+RS 235.1
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+Procréation médicalement assistée. O
+
 Art. 23
+
+810.112.2
 
 Information de l’enfant sur l’identité du donneur
 
@@ -606,16 +619,7 @@ Emoluments
 
 Les émoluments et les débours perçus pour la communication des informations sont
 réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état
-civil16.
-16
-
-RS 172.042.110
-
-9
-
-810.112.2
-
-Médecine et dignité humaine
+civil17.
 
 Chapitre 3
 
@@ -625,7 +629,7 @@ Art. 27
 
 Modification du droit en vigueur
 
-...17
+…18
 Art. 28
 
 Dispositions transitoires
@@ -637,24 +641,32 @@ d’exercer son activité jusqu’à ce que l’autorité de surveillance ait pr
 2 Le médecin doit obtenir le titre postgrade visé à l’art. 2, al. 1, de la présente ordon-
 
 nance avant le 1er juillet 2001.
+
+17
+18
+
+RS 172.042.110
+Les mod. peuvent être consultées au RO 2000 3068.
+
+9
+
+810.112.2
 Art. 29
+
+Médecine et dignité humaine
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-17
-
 10
-
-Les mod. peuvent être consultées au RO 2000 3068.
 
 Procréation médicalement assistée. O
 
 810.112.2
-Annexe18
+Annexe19
 
-18
+19
 
 Abrogée par le ch. II de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6097).
 
