@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "322.2"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/65939/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/65940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12776"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Gesetz
 (Denkmalschutzgesetz, DSchG)11
 vom 4. Februar 20041
 
-De r Landrat vo n Nid wa lden,
+D e r La ndrat v o n N i dwa ld en ,
 gestützt auf Art. 22 und 60 der Kantonsverfassung, in Ausführung von
 Art. 6, 702, 723 und 724 des Schweizerischen Zivilgesetzbuches (ZGB)2
 sowie der Bundesgesetzgebung über den Natur- und Heimatschutz3,
-b e sch li e s st:
+beschliess t:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
@@ -34,24 +34,24 @@ Art. 2
 
 Verpflichtung von Kanton und Gemeinden
 
-Der Kanton und die Gemeinden sorgen bei der Erfüllung ihrer Aufgaben dafür, dass Ortsbilder, geschichtliche Stätten sowie Kulturdenkmäler geschont und, wo das öffentliche Interesse an ihnen überwiegt, ungeschmälert erhalten bleiben.
-1
+1 Der Kanton und die Gemeinden sorgen bei der Erfüllung ihrer Aufgaben dafür, dass Ortsbilder, geschichtliche Stätten sowie Kulturdenkmäler geschont und, wo das öffentliche Interesse an ihnen überwiegt, ungeschmälert erhalten bleiben.
 
 Sie erfüllen diese Pflicht, indem sie:
-1. eigene Bauten und Anlagen entsprechend gestalten und unterhalten oder gänzlich auf ihre Errichtung verzichten;
+eigene Bauten und Anlagen entsprechend gestalten und unterhalten oder gänzlich auf ihre Errichtung verzichten;
 2. Konzessionen und Bewilligungen nur unter Bedingungen oder Auflagen erteilen oder aber verweigern;
 3. Beiträge nur bedingt gewähren oder ablehnen.
 2
+
+1.
 
 Art. 3
 
 Information und Zusammenarbeit
 
-Der Kanton und die Gemeinden informieren die Bevölkerung über die
+1 Der Kanton und die Gemeinden informieren die Bevölkerung über die
 Notwendigkeit des Denkmalschutzes, über Ziele und Inhalt der Schutzmassnahmen und über die Möglichkeiten der Eigeninitiative.
-1
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 1
 
@@ -59,9 +59,8 @@ Stand: 1. Januar 2016
 
 Denkmalschutzgesetz, DSchG
 
-Sie arbeiten bei der Information sowie bei der Vorbereitung und beim
+2 Sie arbeiten bei der Information sowie bei der Vorbereitung und beim
 Vollzug von Schutzmassnahmen untereinander und mit Dritten zusammen.
-2
 
 II.
 
@@ -82,31 +81,30 @@ Art. 5
 Inventare
 1. Aufnahme der Objekte
 
-Zur Bestandesaufnahme erarbeiten der Kanton und die Gemeinden
+1 Zur Bestandesaufnahme erarbeiten der Kanton und die Gemeinden
 gemeinsam Inventare der schutzwürdigen und der unter Schutz gestellten Objekte. Inventare der schutzwürdigen Objekte entfalten keine
 Rechtswirkung gegenüber Eigentümerinnen und Eigentümern.11
-1
-
-Die Inventare werden je separat für den Ortsbildschutz, den Denkmalschutz und die Bodenaltertümer erstellt.
-2
-
+2 Die Inventare werden je separat für den Ortsbildschutz, den Denkmalschutz und die Bodenaltertümer erstellt.
 3
 
 Sie sind regelmässig nachzuführen.11
 
 Art. 6
+1
+
+1.
+2.
+3.
 
 2. Inhalt, Einsichtnahme11
 
 Die Inventare enthalten:
-1. die Umschreibung der Objekte;
-2. die Einstufung der Objekte und die dazu massgebenden Kriterien;
-3. die getroffenen Schutzmassnahmen bei geschützten Objekten.
-1
+die Umschreibung der Objekte;
+die Einstufung der Objekte und die dazu massgebenden Kriterien;
+die getroffenen Schutzmassnahmen bei geschützten Objekten.
 
-Die Inventare der Ortsbilder enthalten zusätzlich Angaben über die
+2 Die Inventare der Ortsbilder enthalten zusätzlich Angaben über die
 für das Ortsbild wichtigen:
-2
 
 2
 
@@ -122,50 +120,43 @@ Einzelobjekte und Gebäudegruppen;
 Gebäudefluchten und Firstrichtungen;
 Freiräume und Bäume.
 
-Die Inventare können bei der zuständigen Direktion sowie bei der örtlichen Gemeindekanzlei eingesehen werden.
-3
+3 Die Inventare können bei der zuständigen Direktion sowie bei der örtlichen Gemeindekanzlei eingesehen werden.
 
 Art. 7
 
 3. Einstufung der geschützten Objekte11
 
-Die geschützten Objekte werden in solche von nationaler, regionaler
+1 Die geschützten Objekte werden in solche von nationaler, regionaler
 oder lokaler Bedeutung unterteilt.
-1
-
-Die Einstufung stützt sich auf Kriterien wie Seltenheit, Eigenart, typischer oder stilbildender Charakter, wissenschaftlicher und pädagogischer Wert, Lage, Vielfalt, Grösse und Verteilung.
-2
-
-Geschützte Objekte von nationaler Bedeutung werden vom Bund bezeichnet.
-3
+2 Die Einstufung stützt sich auf Kriterien wie Seltenheit, Eigenart, typischer oder stilbildender Charakter, wissenschaftlicher und pädagogischer Wert, Lage, Vielfalt, Grösse und Verteilung.
+3 Geschützte Objekte von nationaler Bedeutung werden vom Bund bezeichnet.
 
 III.
-Art. 8
 
 SCHUTZ DER ORTSBILDER
+
+Art. 8
+
 Ortsbildschutz
 
-Der Ortsbildschutz richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung4.13
-1
-
-Der Ortsbildschutz wird sichergestellt durch:
-1. den kantonalen Richtplan;
-2. Schutzzonen in den Zonenplänen und Vorschriften in den Bau- und
-Zonenreglementen der Gemeinden.
+1 Der Ortsbildschutz richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung4.13
 2
 
-Die Baubewilligungsbehörde darf im Bereich von geschützten Ortsbildern Neubauten und wesentliche Umbauten nur gestützt auf eine
+1.
+2.
+
+Der Ortsbildschutz wird sichergestellt durch:
+den kantonalen Richtplan;
+Schutzzonen in den Zonenplänen und Vorschriften in den Bau- und
+Zonenreglementen der Gemeinden.
+
+3 Die Baubewilligungsbehörde darf im Bereich von geschützten Ortsbildern Neubauten und wesentliche Umbauten nur gestützt auf eine
 Stellungnahme der Kommission für Denkmalpflege bewilligen.11
-3
-
-Für Bauten und Anlagen in geschützten Ortsbildern ist vor dem Entscheid über die Bewilligung eines Abbruchs die Genehmigung der
+4 Für Bauten und Anlagen in geschützten Ortsbildern ist vor dem Entscheid über die Bewilligung eines Abbruchs die Genehmigung der
 Kommission für Denkmalpflege einzuholen.13
-4
+5 Die Abbruchbewilligung ist zu verweigern, wenn berechtigte Interessen der Denkmalpflege entgegenstehen.13
 
-Die Abbruchbewilligung ist zu verweigern, wenn berechtigte Interessen der Denkmalpflege entgegenstehen.13
-5
-
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 3
 
@@ -176,14 +167,11 @@ Denkmalschutzgesetz, DSchG
 
 Beiträge
 
-Bei Objekten, die Teil geschützter Ortsbilder sind, jedoch nicht unter
+1 Bei Objekten, die Teil geschützter Ortsbilder sind, jedoch nicht unter
 Denkmalschutz stehen, kann der Kanton Beiträge an denkmalpflegerische Massnahmen leisten, wenn diese im Interesse des Ortsbildschutzes erfolgen und fachgerecht ausgeführt werden.
-1
-
-Die Gewährung von Beiträgen ist mit Bedingungen und Auflagen zu
+2 Die Gewährung von Beiträgen ist mit Bedingungen und Auflagen zu
 verbinden, welche die bestimmungsgemässe Verwendung der Beiträge
 sicherstellen.
-2
 
 IV.
 
@@ -197,65 +185,56 @@ Art. 10
 
 Zuständigkeit, Antragsberechtigung
 
-Der Regierungsrat ist zuständig, Kulturdenkmäler durch Verfügung
+1 Der Regierungsrat ist zuständig, Kulturdenkmäler durch Verfügung
 unter Schutz zu stellen.
-1
-
-Der Entscheid über die Unterschutzstellung erfolgt von Amtes wegen
+2 Der Entscheid über die Unterschutzstellung erfolgt von Amtes wegen
 oder auf Antrag; antragsberechtigt sind:11
 1. die Eigentümerinnen und Eigentümer;
 2. die Kommission für Denkmalpflege;
 3. die Gemeinden;
 4. die beschwerdeberechtigten Organisationen gemäss Art. 46
 Abs. 2.
-2
-
-Eigentümerinnen und Eigentümer, die ein aktuelles Interesse glaubhaft machen, können beantragen, dass ein Kulturdenkmal nicht unter
+3 Eigentümerinnen und Eigentümer, die ein aktuelles Interesse glaubhaft machen, können beantragen, dass ein Kulturdenkmal nicht unter
 Schutz gestellt wird; binnen Jahresfrist ist der negative Feststellungsentscheid zu treffen oder das Unterschutzstellungsverfahren einzuleiten.11
-3
-
-Der Regierungsrat kann von der Unterschutzstellung absehen, wenn
+4 Der Regierungsrat kann von der Unterschutzstellung absehen, wenn
 diese im Hinblick auf die Bedeutung des zu schützenden Objektes unverhältnismässig hohe Aufwendungen erfordern würde.11
-4
 
 Art. 11
 
 Inhalt
 
-Die Unterschutzstellung sichert die Erhaltung des Schutzobjektes,
+1 Die Unterschutzstellung sichert die Erhaltung des Schutzobjektes,
 verhindert Beeinträchtigungen, stellt dessen Pflege und Unterhalt sicher
 und ordnet nötigenfalls die Restaurierung an.
-1
 
 4
 
 Denkmalschutzgesetz, DSchG
 
+2
+
+1.
+2.
+3.
+
 322.2
 
 Die Verfügung enthält:
-1. die genaue Bezeichnung des Schutzobjektes;
-2. den Schutzzweck und die Beschreibung des Schutzwertes;
-3. den Schutzumfang sowie allfällige Unterhalts- oder Wiederherstellungsmassnahmen.
-2
+die genaue Bezeichnung des Schutzobjektes;
+den Schutzzweck und die Beschreibung des Schutzwertes;
+den Schutzumfang sowie allfällige Unterhalts- oder Wiederherstellungsmassnahmen.
 
 Art. 12
 
 Verfahren11
 
-Vor der Unterschutzstellung ist den betroffenen und den weiteren Eigentümerinnen und Eigentümern von im näheren Sichtbereich gelegenen Grundstücken, der Gemeinde sowie den beschwerdeberechtigten
+1 Vor der Unterschutzstellung ist den betroffenen und den weiteren Eigentümerinnen und Eigentümern von im näheren Sichtbereich gelegenen Grundstücken, der Gemeinde sowie den beschwerdeberechtigten
 Organisationen gemäss Art. 46 Abs. 2 Gelegenheit zu geben, sich zu
 der beabsichtigten Massnahme schriftlich zu äussern.
-1
-
-Den am Verfahren Beteiligten ist ein begründeter Entscheid zuzustellen.
-2
-
-Die Organe der Denkmalpflege sind befugt, die zu schützenden und
+2 Den am Verfahren Beteiligten ist ein begründeter Entscheid zuzustellen.
+3 Die Organe der Denkmalpflege sind befugt, die zu schützenden und
 die geschützten Objekte nach vorheriger Benachrichtigung der Eigentümerin oder des Eigentümers und der Besitzerin oder des Besitzers zu
 besichtigen.
-3
-
 4
 
 Die Unterschutzstellung ist im Amtsblatt zu veröffentlichen.
@@ -264,14 +243,11 @@ Art. 13
 
 Vorsorgliche Massnahmen
 
-Ist ein schutzwürdiges Objekt in seinem Fortbestand unmittelbar bedroht, kann die zuständige Direktion vorsorgliche Schutzmassnahmen
+1 Ist ein schutzwürdiges Objekt in seinem Fortbestand unmittelbar bedroht, kann die zuständige Direktion vorsorgliche Schutzmassnahmen
 verfügen.
-1
-
-Vorsorgliche Schutzmassnahmen fallen nach einem Jahr dahin. Die
+2 Vorsorgliche Schutzmassnahmen fallen nach einem Jahr dahin. Die
 Frist steht während des ordentlichen Unterschutzstellungsverfahrens
 still.
-2
 
 Art. 14
 
@@ -281,14 +257,11 @@ Art. 15
 
 Anmerkung im Grundbuch
 
-Unterschutzstellungen sind als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
-1
-
-Das Grundbuchamt teilt der zuständigen Direktion Handänderungen
+1 Unterschutzstellungen sind als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
+2 Das Grundbuchamt teilt der zuständigen Direktion Handänderungen
 solcher Grundstücke mit.
-2
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 5
 
@@ -299,26 +272,20 @@ Denkmalschutzgesetz, DSchG
 
 Archivierung
 
-Zu archivieren sind vom Kanton Akten, Pläne, Fotos und alle andern
+1 Zu archivieren sind vom Kanton Akten, Pläne, Fotos und alle andern
 Unterlagen, die im Zusammenhang:
 1. mit der Unterschutzstellung von Kulturobjekten stehen;
 2. mit Restaurierungsarbeiten dem Kanton im Rahmen des Verfahrens zur Gewährung von Beiträgen einzureichen sind.
-1
-
-Die Bewilligung für Reproduktion und Veröffentlichung von Archivgut
+2 Die Bewilligung für Reproduktion und Veröffentlichung von Archivgut
 ist Sache der Eigentümerin oder des Eigentümers.
-2
 
 Art. 17
 
 Aufhebung des Schutzes
 
-Fallen die massgebenden Gründe für den Schutz dahin, hebt der
+1 Fallen die massgebenden Gründe für den Schutz dahin, hebt der
 Regierungsrat die Unterschutzstellung auf.
-1
-
-Er veranlasst die Streichung im Inventar, die Löschung der Anmerkung im Grundbuch und die Veröffentlichung des Aufhebungsbeschlusses im Amtsblatt.
-2
+2 Er veranlasst die Streichung im Inventar, die Löschung der Anmerkung im Grundbuch und die Veröffentlichung des Aufhebungsbeschlusses im Amtsblatt.
 
 B.
 
@@ -328,27 +295,20 @@ Art. 18
 
 Eigentumsbeschränkungen
 
-Geschützte Kulturdenkmäler dürfen weder beseitigt noch zerstört
+1 Geschützte Kulturdenkmäler dürfen weder beseitigt noch zerstört
 werden. Sie sind so zu erhalten, dass sie in ihrem Bestand dauernd
 gesichert und in ihrer Wirkung nicht gefährdet sind. Schäden, die den
 Bestand bedrohen oder das Aussehen wesentlich beeinträchtigen, sind
 im Einvernehmen mit der Fachstelle zu beheben.
-1
-
-Geschützte Kulturdenkmäler dürfen durch bauliche Veränderungen in
+2 Geschützte Kulturdenkmäler dürfen durch bauliche Veränderungen in
 der Umgebung in ihrer Wirkung nicht beeinträchtigt werden. Als Umgebung gilt der nähere Sichtbereich des Objektes beziehungsweise die in
 der Nutzungsplanung festgesetzte Schutzzone.
-2
-
-Veränderungen am Schutzobjekt oder in dessen näherem Sichtbereich setzen die Zustimmung der Kommission für Denkmalpflege oder
+3 Veränderungen am Schutzobjekt oder in dessen näherem Sichtbereich setzen die Zustimmung der Kommission für Denkmalpflege oder
 eines Fachausschusses dieser Kommission voraus. Die Kommission
 kann für bestimmte Aufgaben diese Kompetenz der Fachstelle für
 Denkmalpflege übertragen.11
-3
-
-Bei Mobilien kann die Aufbewahrung des Gegenstandes an einem
+4 Bei Mobilien kann die Aufbewahrung des Gegenstandes an einem
 geeigneten, wenn möglich allgemein zugänglichen Ort angeordnet werden.
-4
 
 6
 
@@ -368,31 +328,26 @@ Art. 20
 
 Übernahmeanspruch
 
-Der Kanton kann die Übernahme eines geschützten Kulturdenkmals
+1 Der Kanton kann die Übernahme eines geschützten Kulturdenkmals
 zu Eigentum verlangen, wenn der Bestand des Objektes gefährdet ist,
 die Eigentümerin oder der Eigentümer den Bestand nicht gewährleistet,
 und dem Kanton die Betreuung ohne Eigentum nicht zugemutet werden
 kann.
-1
-
 2
 
 Der Übernahmeanspruch kann jederzeit geltend gemacht werden.
 
-Kommt darüber keine Einigung zustande, wird über den Anspruch
+3 Kommt darüber keine Einigung zustande, wird über den Anspruch
 auf verwaltungsgerichtliche Klage und über die Entschädigung nach
 dem Enteignungsgesetz5 entschieden.
-3
 
 Art. 21
 
 Heimschlagsrecht
 
-Bewirkt eine Unterschutzstellung eine materielle Enteignung, kann
+1 Bewirkt eine Unterschutzstellung eine materielle Enteignung, kann
 die Eigentümerin oder der Eigentümer verlangen, dass der Kanton das
 Objekt erwirbt.
-1
-
 2
 
 Der Erwerbspreis entspricht der Enteignungsentschädigung.
@@ -405,21 +360,17 @@ Art. 22
 
 Erwerbsrecht bei Veräusserungen
 
-Die Veräusserung (Verkauf, freiwillige Versteigerung, Tausch,
+1 Die
+Veräusserung (Verkauf, freiwillige Versteigerung, Tausch,
 Schenkung usw.) eines geschützten beweglichen Kulturobjektes ist
 durch die Veräusserin oder den Veräusserer der zuständigen Direktion
 schriftlich anzuzeigen. Nicht angezeigte Veräusserungen sind ungültig.
-1
-
-Der Kanton hat ein Vorkaufsrecht in der Höhe des Verkehrswertes.
+2 Der Kanton hat ein Vorkaufsrecht in der Höhe des Verkehrswertes.
 Kommt über den Verkehrswert keine Einigung zustande, wird dieser im
 Schätzungsverfahren nach dem Enteignungsgesetz5 festgesetzt.
-2
+3 Bei einer Veräusserung an die Ehegattin oder den Ehegatten beziehungsweise an die Partnerin oder den Partner einer eingetragenen
 
-Bei einer Veräusserung an die Ehegattin oder den Ehegatten beziehungsweise an die Partnerin oder den Partner einer eingetragenen
-3
-
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 7
 
@@ -429,12 +380,9 @@ Denkmalschutzgesetz, DSchG
 
 Partnerschaft oder an verwandte oder verschwägerte Personen, sofern
 diese im Kanton Wohnsitz haben, besteht kein Vorkaufsrecht.10
-Macht der Kanton nicht binnen eines Monats seit Kenntnis der Veräusserung das Vorkaufsrecht geltend, fällt dieses dahin.
-4
-
-Der Kanton hat der Standortgemeinde Meldung zu erstatten; diese
+4 Macht der Kanton nicht binnen eines Monats seit Kenntnis der Veräusserung das Vorkaufsrecht geltend, fällt dieses dahin.
+5 Der Kanton hat der Standortgemeinde Meldung zu erstatten; diese
 kann binnen Jahresfrist gegenüber dem Kanton ein Vorkaufsrecht geltend machen.
-5
 
 Art. 23
 
@@ -457,10 +405,8 @@ Art. 25
 
 Entschädigung bei Eigentumsbeschränkungen
 
-Bei Eigentumsbeschränkungen leistet der Kanton eine Entschädigung, wenn der Eingriff eine wichtige, dem Wesen und der Bestimmung
+1 Bei Eigentumsbeschränkungen leistet der Kanton eine Entschädigung, wenn der Eingriff eine wichtige, dem Wesen und der Bestimmung
 der Sache entsprechende, bis jetzt tatsächlich bestehende Nutzungsmöglichkeit aufhebt oder erheblich schmälert.
-1
-
 2
 
 Die Bemessung richtet sich nach dem Enteignungsgesetz5.
@@ -470,13 +416,10 @@ Art. 26
 Beiträge an die Pflege von geschützten Kulturobjekten
 1. Voraussetzungen
 
-An die Kosten der Erhaltung und der Restaurierung von geschützten
+1 An die Kosten der Erhaltung und der Restaurierung von geschützten
 Kulturobjekten leistet der Kanton Beiträge im Rahmen der verfügbaren
 Mittel, soweit über die ordentlichen Unterhaltskosten hinaus Mehraufwendungen entstehen.11
-1
-
-Beiträge werden nur für fachgerecht ausgeführte denkmalpflegerische Aufwendungen gewährt.
-2
+2 Beiträge werden nur für fachgerecht ausgeführte denkmalpflegerische Aufwendungen gewährt.
 
 8
 
@@ -488,29 +431,19 @@ Art. 27
 
 2. Bemessung9
 
-Die Beitragsbemessung richtet sich nach der Bedeutung der zu
+1 Die Beitragsbemessung richtet sich nach der Bedeutung der zu
 schützenden Objekte und der Wirksamkeit der Massnahmen.
-1
-
-Der Kanton leistet Beiträge an die beitragsberechtigten Kosten der
+2 Der Kanton leistet Beiträge an die beitragsberechtigten Kosten der
 vom Bund im Rahmen der Programmvereinbarung unterstützten Massnahmen. Die Leistung des Kantons beträgt höchstens:
 1. 65 Prozent für Objekte von nationaler Bedeutung;
 2. 50 Prozent für Objekte von regionaler Bedeutung;
 3. 35 Prozent für Objekte von lokaler Bedeutung.
-2
-
-Steht das geschützte Kulturobjekt im Eigentum des Kantons oder einer Gemeinde, wird der Beitragssatz um 5 Prozent-Punkte herabgesetzt.
-3
-
-Steht für die Restaurierung kein Anteil aus der Programmvereinbarung zur Verfügung, übernimmt der Kanton höchstens 25 Prozent der
+3 Steht das geschützte Kulturobjekt im Eigentum des Kantons oder einer Gemeinde, wird der Beitragssatz um 5 Prozent-Punkte herabgesetzt.
+4 Steht für die Restaurierung kein Anteil aus der Programmvereinbarung zur Verfügung, übernimmt der Kanton höchstens 25 Prozent der
 beitragsberechtigten Kosten; Abs. 3 bleibt vorbehalten.
-4
-
-Verfügt der Bund im Einzelfall Finanzhilfen und macht er diese von
+5 Verfügt der Bund im Einzelfall Finanzhilfen und macht er diese von
 einer bestimmten Leistung des Kantons abhängig, geht diese Leistung
 zu Lasten des Kantons.
-5
-
 6
 
 ...11
@@ -525,18 +458,13 @@ Art. 29
 
 4. Beginn der Arbeiten
 
-Mit den Arbeiten darf erst begonnen werden, wenn der Kantonsbeitrag zugesichert ist.
-1
-
-Auf begründetes Begehren hin kann ein vorzeitiger Arbeitsbeginn
+1 Mit den Arbeiten darf erst begonnen werden, wenn der Kantonsbeitrag zugesichert ist.
+2 Auf begründetes Begehren hin kann ein vorzeitiger Arbeitsbeginn
 bewilligt werden. Diese Bewilligung begründet keinen Anspruch auf eine
 Beitragsleistung.
-2
+3 Mit den Arbeiten ist innerhalb von zwölf Monaten nach erfolgter Beitragszusicherung zu beginnen. Nach Ablauf dieser Frist wird der Zusicherungsbeschluss hinfällig. In Ausnahmefällen kann eine Fristverlängerung bewilligt werden.
 
-Mit den Arbeiten ist innerhalb von zwölf Monaten nach erfolgter Beitragszusicherung zu beginnen. Nach Ablauf dieser Frist wird der Zusicherungsbeschluss hinfällig. In Ausnahmefällen kann eine Fristverlängerung bewilligt werden.
-3
-
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 9
 
@@ -558,16 +486,11 @@ Art. 31
 
 Zuständigkeit und Meldepflicht
 
-Für Bodenaltertümer ist die kantonale Fachstelle für Archäologie zuständig.
-1
-
-Behörden und Amtsstellen haben ihre Wahrnehmungen von planerischen und tatsächlichen Vorgängen, die Bodenaltertümer gefährden
+1 Für Bodenaltertümer ist die kantonale Fachstelle für Archäologie zuständig.
+2 Behörden und Amtsstellen haben ihre Wahrnehmungen von planerischen und tatsächlichen Vorgängen, die Bodenaltertümer gefährden
 können, sofort der Fachstelle zu melden.
-2
-
-Die Fachstelle trifft die notwendigen Vorkehrungen und teilt diese den
+3 Die Fachstelle trifft die notwendigen Vorkehrungen und teilt diese den
 Behörden, Amtsstellen und betroffenen Eigentümerinnen und Eigentümern mit.11
-3
 
 Art. 32
 
@@ -585,19 +508,14 @@ Art. 33
 
 Verhalten bei Bau- und Grabarbeiten
 
-Werden bei Bau- und Grabarbeiten Bodenaltertümer entdeckt, ist
+1 Werden bei Bau- und Grabarbeiten Bodenaltertümer entdeckt, ist
 dies unverzüglich der Fachstelle zu melden.
-1
-
-Die Arbeiten an der Fundstelle sind sofort einzustellen. Der Fund ist
+2 Die Arbeiten an der Fundstelle sind sofort einzustellen. Der Fund ist
 bis zum Eintreffen einer von der Fachstelle autorisierten Fachkraft unverändert in seiner ursprünglichen Lage zu belassen. Diese Verpflichtung erlischt nach Ablauf von drei Arbeitstagen seit der Anzeige, sofern
 die Fachstelle die Fundstelle nicht schon vorher freigegeben hat.
-2
-
-Binnen dieser Frist trifft die Fachstelle die zur Bergung, Verwahrung
+3 Binnen dieser Frist trifft die Fachstelle die zur Bergung, Verwahrung
 und Dokumentation des Fundes notwendigen Vorkehrungen und es
 können vorsorgliche Schutzmassnahmen gemäss Art. 33a verfügt werden.11
-3
 
 10
 
@@ -609,49 +527,36 @@ Art. 33a
 
 Vorsorgliche Schutzmassnahmen11
 
-In begründeten Fällen kann die zuständige Direktion für gefährdete
+1 In begründeten Fällen kann die zuständige Direktion für gefährdete
 Bodenaltertümer vorsorgliche Schutzmassnahmen, wie Veränderungsverbote, verfügen.
-1
-
-Vorsorgliche Schutzmassnahmen fallen spätestens drei Monate nach
+2 Vorsorgliche Schutzmassnahmen fallen spätestens drei Monate nach
 ihrem Beschluss dahin. In Ausnahmefällen kann der Regierungsrat die
 Schutzmassnahmen höchstens auf zwei Jahre verlängern.
-2
 
 Art. 34
 
 Grabungsschutzgebiete
 
-Gebiete, in denen Bodenaltertümer vorhanden sind oder vermutet
+1 Gebiete, in denen Bodenaltertümer vorhanden sind oder vermutet
 werden, können vom Regierungsrat zu Grabungsschutzgebieten erklärt
 werden; diese sind als Information in den Zonenplänen der Gemeinden
 abzubilden.11
-1
-
-Grabungsschutzgebiete dürfen nicht verändert, insbesondere weder
+2 Grabungsschutzgebiete dürfen nicht verändert, insbesondere weder
 aufgefüllt oder abgetragen werden, bevor sie von der Fachstelle freigegeben sind.
-2
-
-Die Bestimmungen betreffend Entschädigung und Beiträge sowie
+3 Die Bestimmungen betreffend Entschädigung und Beiträge sowie
 über die Anmerkung im Grundbuch beim Schutz der Kulturdenkmäler
 finden sinngemäss Anwendung.11
-3
 
 Art. 35
 
 Grabungen
 
-Für das Forschen und Graben nach Bodenaltertümern ist der Kanton
+1 Für das Forschen und Graben nach Bodenaltertümern ist der Kanton
 zuständig. Die zuständige Direktion kann ausgewiesene Fachpersonen
 und Organisationen mit Grabungen beauftragen.
-1
-
-Das Forschen und Graben nach Bodenaltertümern durch Dritte bedarf der Bewilligung der Fachstelle.
-2
-
-Eigentümerinnen und Eigentümer von Grundstücken, in denen sich
+2 Das Forschen und Graben nach Bodenaltertümern durch Dritte bedarf der Bewilligung der Fachstelle.
+3 Eigentümerinnen und Eigentümer von Grundstücken, in denen sich
 Bodenaltertümer befinden oder vermuten lassen, sind verpflichtet, Ausgrabungen gegen Ersatz des dadurch verursachten Schadens zu dulden.
-3
 
 Art. 36
 
@@ -660,7 +565,7 @@ Aufbewahrung der Bodenfunde
 Der Regierungsrat regelt die Dokumentation der Bodenfunde und der
 Ausgrabungen sowie die dauerhafte Aufbewahrung der Bodenfunde.
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 11
 
@@ -684,43 +589,40 @@ Fachstellen
 Die kantonale Fachstelle für Denkmalpflege ist die Fachstelle im Sinne von Art. 25 NHG2. Sie besorgt die laufenden Geschäfte der Denkmalpflege.
 1
 
-Die kantonale Fachstelle für Archäologie ist zuständig für den Vollzug
+2 Die kantonale Fachstelle für Archäologie ist zuständig für den Vollzug
 der Bestimmungen betreffend die Bodenaltertümer.
-2
 
 Art. 39
 
 Kommission für Denkmalpflege11
 1. Wahl
 
-Der Regierungsrat wählt eine Kommission für Denkmalpflege mit sieben bis neun Mitgliedern und bezeichnet das Präsidium.
-1
-
-Die Denkmalpflegekommission wird paritätisch zusammengesetzt
+1 Der Regierungsrat wählt eine Kommission für Denkmalpflege mit sieben bis neun Mitgliedern und bezeichnet das Präsidium.
+2 Die Denkmalpflegekommission wird paritätisch zusammengesetzt
 aus einem Präsidium mit Stichentscheid und je einer Gruppe aus Fachpersonen (Denkmalpflege, Architektur und Archäologie) und Vertretern
 (von Kanton, Gemeinden und Bausachverständigen).
-2
 
 Art. 39a
 
 2. Aufgaben
 
-Die Kommission erteilt die Zustimmung und Bewilligung gemäss
+1 Die Kommission erteilt die Zustimmung und Bewilligung gemäss
 Art. 18 Abs. 3.
-1
 
 Sie stellt Antrag zu:
-1. Unterschutzstellungen;
-2. Grabungsschutzgebieten;
-3. der Entrichtung von Beiträgen an freiwillige Leistungen gemäss
+Unterschutzstellungen;
+Grabungsschutzgebieten;
+der Entrichtung von Beiträgen an freiwillige Leistungen gemäss
 Art. 9 und Art. 42;
 4. Beitragsgesuchen an die Pflege geschützter Kulturobjekte; und
 5. Beitragsgesuchen an archäologische Aufwendungen.
 2
 
-Sie nimmt Stellung zu den Inventaren und zur Einstufung der inventarisierten Objekte.
-3
+1.
+2.
+3.
 
+3 Sie nimmt Stellung zu den Inventaren und zur Einstufung der inventarisierten Objekte.
 4
 
 12
@@ -731,9 +633,8 @@ Denkmalschutzgesetz, DSchG
 
 322.2
 
-Die Leitungen der Fachstellen nehmen bei Geschäften, die ihren
+5 Die Leitungen der Fachstellen nehmen bei Geschäften, die ihren
 Fachbereich betreffen, mit beratender Stimme an den Kommissionssitzungen teil.
-5
 
 Art. 40
 
@@ -749,51 +650,48 @@ Art. 41
 
 Denkmalpflegefonds
 
-Der Kanton führt einen Denkmalpflegefonds; die Fondsmittel werden
+1 Der Kanton führt einen Denkmalpflegefonds; die Fondsmittel werden
 eingesetzt für:11
 1. die Pflege geschützter Kulturobjekte;
 2. freiwillige Leistungen gemäss Art. 9 und Art. 42;
 3. ausserordentliche archäologische Aufwendungen für Grabungen
 und Baubegleitungen.
-1
 
-Dem Fonds werden zugewiesen:
+Dem Fonds werden zugewiesen:15
 1. 25 Prozent der dem Kanton zufliessenden Lotteriemittel, insbesondere aus Landeslotterie und Zahlenlotto, sowie der Gebühren aus
 Lotteriebewilligungen;
-2. die weiteren Lotteriemittel, die im betreffenden Jahr nicht anderweitig verwendet wurden;
-9
-3. die Finanzhilfen des Bundes;
-4.9 die vom Landrat bewilligten Mittel;
-5.9 die Zinsen des Fondsvermögens.
+2. die Finanzhilfen des Bundes;
+3. die vom Landrat mit dem Budget oder durch besonderen Beschluss
+bereitgestellten Mittel;
+4. die vom Regierungsrat aus dem Lotteriefonds bereitgestellten Mittel;
+5. Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zu
+Gunsten des Zwecks dieses Gesetzes;
+6. die Zinsen des Fondsvermögens.
 2
 
-Im Rahmen der verfügbaren Mittel sind zuständig:11
-1. die zuständige Direktion für Beitragszusicherungen gemäss Abs. 1
-Ziff. 1 und 2 bis Fr. 100‘000.-;
+Im Rahmen der verfügbaren Mittel sind zuständig:15
+1. die für die Denkmalpflege zuständige Direktion für Beitragszusicherungen gemäss Abs. 1 Ziff. 1 und 2 bis Fr. 100‘000.-;
 2. der Regierungsrat für Beitragszusicherungen gemäss Abs. 1 Ziff. 1
-und 2 über Fr. 100‘000.-, sowie Beitragszusicherungen gemäss
-Abs. 1 Ziff. 3; Er ist hierbei nicht an seine verfassungsmässigen Finanzkompetenzen gebunden.
+und 2 über Fr. 100‘000.- sowie für Beitragszusicherungen gemäss
+Abs. 1 Ziff. 3.
 3
 
+Stand: 1. Januar 2017
+
+13
+
+322.2
 Art. 42
+
+Denkmalschutzgesetz, DSchG
 
 Beiträge an freiwillige Leistungen11
 
 Der Kanton kann zu Lasten des Denkmalpflegefonds einmalige oder
 wiederkehrende Beiträge gewähren:
 1. zur Förderung freiwilliger Leistungen im Sinne dieses Gesetzes;
-Stand: 1. Januar 2016
-
-13
-
-322.2
-2.
-
-Denkmalschutzgesetz, DSchG
-
-an Organisationen der Denkmalpflege, sofern diese aufgrund ihrer
+2. an Organisationen der Denkmalpflege, sofern diese aufgrund ihrer
 Statuten kantonal oder regional tätig sind.
-
 Art. 43
 
 Einstellung, Rückerstattung
@@ -806,11 +704,9 @@ Art. 44
 
 Verwaltungskosten11
 
-Der Kanton trägt die ihm aus der Durchführung dieses Gesetzes erwachsenden Verwaltungskosten; insbesondere ist die Beratung Privater
+1 Der Kanton trägt die ihm aus der Durchführung dieses Gesetzes erwachsenden Verwaltungskosten; insbesondere ist die Beratung Privater
 durch die Kommission, die kantonalen Fachstellen oder andere von der
 zuständigen Direktion beigezogene Fachpersonen unentgeltlich.
-1
-
 2
 
 Er kann von Gemeinwesen Kosten erheben.
@@ -821,36 +717,36 @@ RECHTSSCHUTZ, VOLLSTRECKUNG, STRAFBESTIMMUNG
 
 Art. 45
 1
+2
+
+1.
+2.
+3.
 
 Aufschiebende Wirkung von Beschwerden14
 
 Beschwerden haben aufschiebende Wirkung.
-
 Keine aufschiebende Wirkung haben Beschwerden gegen:
-1. Schutzmassnahmen;
-2. vorsorgliche Massnahmen; oder
-3. Einstellungsverfügungen gemäss Art. 47.
-2
+Schutzmassnahmen;
+vorsorgliche Massnahmen; oder
+Einstellungsverfügungen gemäss Art. 47.
 
 Art. 46
 
 Beschwerdebefugnis
 
-Die Fachstellen sind im Rahmen ihrer sachlichen Zuständigkeit befugt, Verfügungen des Gemeinderates beim Regierungsrat anzufechten.
-1
-
-Die Rechtsmittel gegen kommunale und kantonale Verfügungen,
+1 Die Fachstellen sind im Rahmen ihrer sachlichen Zuständigkeit befugt, Verfügungen des Gemeinderates beim Regierungsrat anzufechten.
+2 Die Rechtsmittel gegen kommunale und kantonale Verfügungen,
 Entscheide und Erlasse, welche die Interessen der Denkmalpflege berühren, stehen kantonalen Organisationen und den Sektionen schweizerischer Vereinigungen offen, die seit mindestens zehn Jahren im Kanton
-tätig sind und nach deren Statuten die Denkmalpflege zu den dauernden Hauptaufgaben zählt.
-2
 
 14
 
 Denkmalschutzgesetz, DSchG
 
-Art. 47
-
 322.2
+
+tätig sind und nach deren Statuten die Denkmalpflege zu den dauernden Hauptaufgaben zählt.
+Art. 47
 
 Einstellungsverfügungen14
 
@@ -867,29 +763,26 @@ Art. 49
 
 Strafbestimmung11
 
-Vorsätzliche oder fahrlässige Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt darauf erlassene Ausführungsbestimmungen oder Verfügungen werden mit Busse bis Fr. 100‘000.- bestraft.
-1
-
+1 Vorsätzliche oder fahrlässige Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt darauf erlassene Ausführungsbestimmungen oder Verfügungen werden mit Busse bis Fr. 100‘000.- bestraft.
 2
 
 Versuch und Gehilfenschaft sind strafbar.
 
 Strafbar macht sich insbesondere, wer:
-1. gegen Eigentumsbeschränkungen geschützter Kulturobjekte verstösst;
+gegen Eigentumsbeschränkungen geschützter Kulturobjekte verstösst;
 2. vorsorglichen Schutzmassnahmen zuwiderhandelt;
 3. gegen Meldepflichten verstösst;
 4. gegen Einstellungsverfügungen verstösst.
 3
 
-Anstelle einer juristischen Person, Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht festgestellt werden,
+1.
+
+4 Anstelle einer juristischen Person, Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht festgestellt werden,
 wird die juristische Person oder die Gesellschaft zur Bezahlung der
 Busse verurteilt.
-4
-
-Die Strafverfolgung verjährt mit Ablauf von drei Jahren nach Kenntnis
+5 Die Strafverfolgung verjährt mit Ablauf von drei Jahren nach Kenntnis
 der Tat, spätestens aber nach 10 Jahren seit der letzten strafbaren
 Handlung.
-5
 
 Art. 49a
 
@@ -897,8 +790,7 @@ Strafantrag11
 
 Das Antragsrecht im Sinne von Art. 217 StGB12 steht den zuständigen
 Direktionen und den Fachstellen gemäss Art. 38 zu.
-
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 15
 
@@ -921,12 +813,9 @@ Art. 51
 
 Schutzmassnahmen nach bisherigem Recht bleiben rechtsgültig.
 
-Beim Inkrafttreten dieses Gesetzes hängige Verfahren sind nach
+2 Beim Inkrafttreten dieses Gesetzes hängige Verfahren sind nach
 neuem Recht zu entscheiden.
-2
-
-Die Regelung des Denkmalpflegefonds gemäss Art. 41 und des Kulturförderungsfonds gemäss dem Kulturförderungsgesetz7 findet erstmals auf das Rechnungsjahr 2004 Anwendung.
-3
+3 Die Regelung des Denkmalpflegefonds gemäss Art. 41 und des Kulturförderungsfonds gemäss dem Kulturförderungsgesetz7 findet erstmals auf das Rechnungsjahr 2004 Anwendung.
 
 Art. 52
 
@@ -941,16 +830,14 @@ Inkrafttreten
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Der Regierungsrat bestimmt unter Vorbehalt der Genehmigung des
+2 Der Regierungsrat bestimmt unter Vorbehalt der Genehmigung des
 Bundes den Zeitpunkt des Inkrafttretens1.
-2
 
 ______________________
 1
 
 A 2004, 213, 1111; vom Bund genehmigt am 5. März 2004; Datum des Inkrafttretens:
 1. Juli 2004
-2
 SR 210
 3
 SR 451
@@ -971,6 +858,7 @@ in Kraft seit 1. Januar 2008
 10
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft
 seit 1. Mai 2008
+2
 
 16
 
@@ -982,7 +870,6 @@ Denkmalschutzgesetz, DSchG
 
 Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 964, 1489; in Kraft seit
 1. September 2014
-12
 SR 311.0
 13
 Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in
@@ -990,7 +877,11 @@ Kraft seit 1. Januar 2015
 14
 Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
 1. Januar 2016
+15
+Fassung gemäss Landratsbeschluss vom 28. September 2016, A 2016, 1649, 2078; in
+Kraft seit 1. Januar 2017
+12
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 17
