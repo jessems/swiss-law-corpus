@@ -4,8 +4,8 @@ sr: "910.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20150101-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,15 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Agriculture
 (Agriculture Act, AgricA)
-of 29 April 1998 (Status as of 1 January 2014)
-
-Please note: this translation does not yet include the amendments of 1.1.2017
+of 29 April 1998 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
-based on articles 31bis, 31octies, 32 and 64bis of the Federal Constitution1,2
+based on Articles 102, 103, 104 paragraphs 1–3, and 120 paragraph 2 of the Federal
+Constitution1,2
 and having considered the Federal Council Dispatch dated 1 February 20123,
 decrees:
 
-Title 1:
+Title 1
 
 General Principles
 
@@ -64,18 +63,17 @@ products;
 
 b.5 to pay for public and ecological services provided by farms through direct
 subsidies;
+
 AS 1998 3033
 1
-BB1 2012 2075
+SR 101
 2
-SR 910.1
+Amended by Annex No 7 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
 3
 BBl 1996 IV 1
 4
 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-5
-Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
 1
@@ -135,11 +133,10 @@ tional on an activity in line with the principle of paragraph 1, letters a-c.12
 2 The measures in Part 2 Chapter 1 and those indicated in Parts 5 to 7 apply to horti-
 
 cultural businesses.13
-
+5
 6
 7
 8
-
 9
 10
 11
@@ -148,13 +145,14 @@ cultural businesses.13
 
 2
 
+Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Expression in accordance with No I of the Federal Act of 20 June 2003, in force since
-1 Jan. 2004 (AS 2003 4217; BBl 2002 4721 7234). This modification has been taken into
-account throughout the Act.
+Term amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004 (AS
+2003 4217; BBl 2002 4721 7234). This amendment has been made throughout the Act.
 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
@@ -210,7 +208,7 @@ Funding for the most important areas of activity shall be approved for a maximum
 period of four years on the basis of a Federal Council dispatch with a simple federal
 decree.
 
-Title 2:
+Title 2
 
 General Conditions for Production and Sales
 
@@ -239,8 +237,8 @@ Agriculture
 
 2 At the same time it shall take into account the necessity for product safety, consumer protection and reliable food supplies for the country.16
 
-Chapter 1:
-Section 1:
+Chapter 1
+Section 1
 
 General Economic Provisions
 Quality, Sales Promotion and Market Relief
@@ -418,7 +416,7 @@ structural factors.
 
 cantons or from interested organisations.
 
-Section 2:
+Section 2
 
 Labelling
 
@@ -505,11 +503,11 @@ include the requirements mentioned under paragraph 1 letter a.
 equivalent requirements.
 Art. 16
 
-Labels of origin and geographical indications
+Designations of origin and geographical34 indications
 
-1 The Federal Council shall set up a register of labels of origin and geographical
+1 The Federal Council shall set up a register of designations of origin and geograph-
 
-indications.
+ical indications.
 2 In particular it shall regulate:
 
 30
@@ -517,6 +515,7 @@ indications.
 
 32
 33
+34
 
 a.
 
@@ -529,61 +528,97 @@ the requirements for registration, in particular requirements regarding product 
 c.
 
 appeal and registration procedures;
-
-d.
-
-monitoring.
-
 Amended by No 8 of the Gene Technology Act of 21 March 2003, in force since 1 Jan.
 2004 (AS 2003 4803; BBl 2000 2391).
-Inserted by No I of the Federal Act of 22. Juni 2007 (AS 2007 6095; BBl 2006 6337).
+Inserted by No I of the Federal Act of 22 June 2007 (AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
+Term amended by Annex No 7 of the Federal Act of 21 June 2013, in force since 1 Jan.
+2017 (AS 2015 3631; BBl 2009 8533). This amendment has been made throughout the
+text.
 
 7
 
 910.1
+d.
 
 Agriculture
 
-3 Registered labels of origin or geographical indications may not be used as generic
+monitoring.
 
-names. Generic names may not be registered as labels of origin or as geographical
-indications.
-4 If the name of a canton or a locality is used in a label of origin or a geographical
+2bis Swiss and foreign designations of origin and geographical indications may be
 
-indication, it must be verified that registering the product complies with any relevant
-cantonal regulations.
-5 Registered labels of origin or geographical indications may not be registered as
-product brands if the terms of paragraph 7 apply.34
-6 Any person who uses a registered label of origin or geographical indication for
+entered in the register.35
+3 Registered designations of origin or geographical indications may not be used as
 
-identical or similar agricultural products or goods processed from them must comply
-with the regulations indicated in paragraph 2 letter b. This does not apply to the use
-of brands that are identical or similar to a registered label of origin or geographical
-indication and which have been deposited or registered in good faith or to which the
-right of use has been acquired in good faith:
+generic names. Generic names may not be registered as designations of origin or as
+geographical indications.
+4 If the name of a canton or a locality is used in a designation of origin or a geo-
+
+graphical indication, it must be verified that registering the product complies with
+any relevant cantonal regulations.
+5 Registered designations of origin or geographical indications may not be registered
+
+as product trade marks if the terms of paragraph 7 apply.36
+5bis If a trade mark is filed that contains a designation of origin or geographical
+indication that is identical or similar to a designation of origin or geographical
+indication that has been filed for registration for identical or comparable goods, the
+trade mark examination procedure shall be suspended until a legally binding decision has been taken on the application to register the designation of origin or the
+geographical indication.37
+6 Any person who uses a registered designation of origin or geographical indication
+
+for identical or similar agricultural products or goods processed from them must
+comply with the regulations indicated in paragraph 2 letter b. This does not apply to
+the use of trade marks that are identical or similar to a registered designation of
+origin or geographical indication and which have been deposited or registered in
+good faith or to which the right of use has been acquired in good faith:
 a.
 
 before 1 January 1996; or
 
 b.
 
-before the name of the registered label of origin or geographical indication
-came under protection under the terms of this Act or on another legal basis,
-insofar as none of the grounds for nullity or expiry indicated in the Trademark Protection Act of 28 August 199235 can be demonstrated for the
-brands.36
+before the name of the registered designation of origin or geographical indication came under protection under the terms of this Act or on another legal
+basis, insofar as none of the grounds for nullity or expiry indicated in the
+Trademark Protection Act of 28 August 199238 can be demonstrated for the
+trade mark.39
 
-6bis In assessing the legality of the use of a brand name acquired in good faith under
+6bis In assessing the legality of the use of a trade mark acquired in good faith under
 the terms of paragraph 6, particular attention should be given to the question of
-whether there is any risk of deception or a breach of genuine competition.37
-7 Registered labels of origin and geographical indications are protected in particular
+whether there is any risk of deception or a breach of genuine competition.40
 
-against:
+35
+36
+37
+38
+39
+40
+
+8
+
+Inserted by Annex No 7 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Inserted by Annex No 7 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+SR 232.11
+Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+
+910.1
+
+Federal Act
+
+7 Registered designations of origin and geographical indications are protected in
+
+particular against:
 a.
 
 any commercial use in relation to other products which takes advantage of
@@ -593,7 +628,7 @@ b.
 
 any form of usurpation, imitation or counterfeiting.
 
-Art. 16a38
+Art. 16a41
 
 Indications of particular characteristics or production methods
 
@@ -602,45 +637,23 @@ Indications of particular characteristics or production methods
 formation about their particular characteristics or the production methods used that
 come under the regulations (environmentally friendly production, proof of organic
 production or animal-friendly livestock management) or with information concerning the regulations.
-34
-35
-36
-37
-38
-
-8
-
-Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-SR 232.11
-Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Inserted by No I of the Federal Act of 24 March 2006, in force since 1 Oct. 2006
-(AS 2006 3861; BBl 2004 7069 7083).
-
-910.1
-
-Federal Act
-
 2 In particular, any such information must comply with the regulations on protection
 
 against deception under the terms of legislation on foodstuffs.
-Art. 16b39
+Art. 16b42
 
-Protection of labels of origin and geographical indications outside
-Switzerland
+Protection of designations of origin and geographical indications
+outside Switzerland
 
 1 The Confederation shall support the branch, producers’ and processors’ organisa-
 
 tions in protecting labels of Swiss origin and geographical indications outside Switzerland.
 2 It may take on part of the expenses accruing to Swiss missions abroad if the latter
 
-are asked by branch, producers’ or processors’ organisations to protect labels of
-origin or a geographical indications.
+are asked by branch, producers’ or processors’ organisations to protect designations
+of origin or a geographical indications.
 
-Section 3:
+Section 3
 
 Imports
 
@@ -659,7 +672,24 @@ banned in Switzerland
 
 introduce regulations concerning the declaration of products that have been obtained
 using methods that are banned in Switzerland; it shall raise import duties or ban the
-import of such products.40
+import of such products.43
+41
+42
+43
+
+Inserted by No I of the Federal Act of 24 March 2006, in force since 1 Oct. 2006
+(AS 2006 3861; BBl 2004 7069 7083).
+Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
+Amended by No I of the Federal act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+
+9
+
+910.1
+
+Agriculture
+
 2 Under the terms of paragraph 1, banned production methods include those methods
 
 which endanger
@@ -676,21 +706,7 @@ Art. 19
 Customs tariffs
 
 Unless this Act provides otherwise, responsibility and procedures for setting customs tariffs are governed by customs legislation.
-
-39
-40
-
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
-(AS 2007 6095; BBl 2006 6337).
-Amended by No I of the Federal act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-
-9
-
-910.1
-Art. 19a41
-
-Agriculture
+Art. 19a44
 
 Specific use of income from customs duties
 
@@ -717,28 +733,17 @@ Threshold prices
 terms of Article 17 apply.
 2 The threshold price corresponds to the target import price, comprising the price
 
-franco Swiss border and customs duties as well as charges with a similar effect.42 The Federal Council shall decide how the price franco Swiss border, untaxed,
-is calculated.43
+franco Swiss border and customs duties as well as charges with a similar effect.45 The Federal Council shall decide how the price franco Swiss border, untaxed,
+is calculated.46
 3 The Federal Council may set the threshold price for a group of products. The
 
-Federal Department of Economic Affairs, Education and Research (EAER)44 shall
+Federal Department of Economic Affairs, Education and Research (EAER)47 shall
 set a guideline import value for individual products.
-4 The EAER shall decide to what extent the sum of the customs duty rate and price
 
-franco Swiss border, untaxed, may deviate from the threshold price before the customs duty rate has to be adjusted (band).45
-5 The FOAG46 shall set the customs duty rate for products with a threshold price in
-
-such a way that the import price lies within the band.
-6 Insofar as the sale of similar domestic products does not come under threat, the
-
-EAER may set the customs duty rate lower than indicated in paragraph 5.
-41
-42
-43
 44
-
 45
 46
+47
 
 10
 
@@ -748,28 +753,33 @@ Amended by No III of the Federal Act of 24 March 2000 on the Repeal of the Grain
 with effect from 1 July 2001 (AS 2001 1539; BBl 1999 9261).
 Amended by the second sentence of No I of the Federal Act of 22 June 2007, in force
 since 1 Jan. 2008 (AS 2007 6095; BBl 2006 6337).
-Term used in No I 28 of the Ordinance of 15 June 2012 (Reorganisation of Federal
-Departments), in force since 1 Jan. 2013 (AS 2012 3655). This modification has been taken into account throughout the text.
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
-(AS 2007 6095; BBl 2006 6337).
-Ausdruck gemäss No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075). This modification has been taken into account
-throughout the text.
+Name amended by No I 28 of the Ordinance of 15 June 2012 (Reorganisation of Federal
+Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been
+made throughout the text.
 
 910.1
 
 Federal Act
 
+4 The EAER shall decide to what extent the sum of the customs duty rate and price
+
+franco Swiss border, untaxed, may deviate from the threshold price before the customs duty rate has to be adjusted (band).48
+5 The FOAG49 shall set the customs duty rate for products with a threshold price in
+
+such a way that the import price lies within the band.
+6 Insofar as the sale of similar domestic products does not come under threat, the
+
+EAER may set the customs duty rate lower than indicated in paragraph 5.
 7 The customs duty rates may not entail any elements of protection vis-à-vis indus-
 
-try.47
+try.50
 Art. 21
 
 Tariff quotas
 
 1 Tariff quotas for agricultural products are set out in Annex 2 to the Customs Tariff
 
-Act of 9 October 198648 (General Tariff).
+Act of 9 October 198651 (General Tariff).
 2 The Federal Council may modify tariff quotas and, if applicable, their staggered
 
 introduction as part of the General Tariff.
@@ -792,6 +802,13 @@ Allocation of tariff quotas
 2 The authorities responsible shall allocate tariff quotas according to the following
 
 procedures and criteria in particular:
+
+48
+49
+
+50
+51
+
 a.
 
 by auction;
@@ -808,7 +825,22 @@ d.
 
 according to the order of receipt of applications for permits;
 
-e.49 according to the order of assessments;
+Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
+Name amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075). This amendment has been made throughout the
+text.
+Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
+SR 632.10
+
+11
+
+910.1
+
+Agriculture
+
+e.52 according to the order of assessments;
 f.
 
 on the basis of the applicant’s imports to date.
@@ -823,21 +855,6 @@ entitlement.
 
 allocation of tariff quotas to the EAER.
 6 The allocation of tariff quotas shall be made public.
-47
-48
-49
-
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
-(AS 2007 6095; BBl 2006 6337).
-SR 632.10
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
-(AS 2007 6095; BBl 2006 6337).
-
-11
-
-910.1
-
-Agriculture
 
 Art. 23
 
@@ -871,18 +888,34 @@ agricultural products require an import permit.
 EAER is authorised to suspend the issuing of import permits until the Federal Council has taken a decision.
 3 The application of protection clauses in international agreements on the agricultur-
 
-al sector are governed by Article 11 of the Customs Tariff Act of 9 October 198650.
+al sector are governed by Article 11 of the Customs Tariff Act of 9 October 198653.
 4 Paragraph 2 does not apply to the application of protection clauses in international
 
 agreements under:
+
+52
+53
+54
+
+12
+
 a.
 
-Article 1 of the Federal Act of 25 June 198251 on International Trade
+Article 1 of the Federal Act of 25 June 198254 on International Trade
 Measures; and
 
 b.
 
 Article 7 of the Customs Tariff Act of 9 October 1986.
+
+Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
+SR 632.10
+SR 946.201
+
+910.1
+
+Federal Act
 
 Art. 25
 
@@ -898,56 +931,42 @@ It may delegate this task to the EAER.
 the taxes are modified at the same rate as customs duties. Deviation from this rule is
 allowed in justified cases.
 
-50
-51
-
-12
-
-SR 632.10
-SR 946.201
-
-910.1
-
-Federal Act
-
-Section 4:
+Section 4
 
 …
 
-Art. 2652
+Art. 2655
 
-Section 5:
+Section 5
 
-Market Observation53
+Market Observation56
 
 Art. 27
 1 The Federal Council shall observe market prices that are affected by federal agri-
 
 cultural measures at various levels, from production to consumption. It shall regulate
-the involvement of market players.54
+the involvement of market players.57
 2 The Federal Council shall designate the agency to carry out the necessary data
 
 collection and inform the general public.
 
-Section 6:55 Gene Technology
+Section 658
+
+Gene Technology
+
 Art. 27a
-1 Genetically modified agricultural products or aids to production56 may only be
+1 Genetically modified agricultural products or aids to production59 may only be
 
 produced, reared, imported, released or put into circulation if the requirements of this
 Act and in particular those of legislation on gene technology, environmental protection, animal protection and foodstuffs are met.
-2 Regardless of any further provision, in particular in legislation on gene technology,
 
-environmental protection and animal protection, the Federal Council may provide
-for mandatory permits or other measures for the production and sale of such goods
-or aids to production.
-
-52
-53
-54
 55
 56
+57
+58
+59
 
-Repealed in No I of the Federal Act of 22 June 2007, with effect from 1 Jan. 2010
+Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 Jan. 2010
 (AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -955,8 +974,9 @@ Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 Inserted by Annex to No 8 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-Term in accordance with No II 3 of the Federal Act of 19 March 2010, in force since
-1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This modification has been taken into account throughout the text.
+Term amended by No II 3 of the Federal Act of 19 March 2010, in force since 1 Aug.
+2010 (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the
+text.
 
 13
 
@@ -964,7 +984,13 @@ Term in accordance with No II 3 of the Federal Act of 19 March 2010, in force si
 
 Agriculture
 
-Section 7:57
+2 Regardless of any further provision, in particular in legislation on gene technology,
+
+environmental protection and animal protection, the Federal Council may provide
+for mandatory permits or other measures for the production and sale of such goods
+or aids to production.
+
+Section 760
 Patented Aids to Production and Agricultural Capital Goods
 Art. 27b
 1 If a patent holder has put aids to production or agricultural capital goods into
@@ -975,36 +1001,27 @@ circulation within Switzerland or abroad or has agreed to their being put into c
 and installations and their component parts that are intended predominantly for use
 in agriculture.
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 The Dairy Farming Sector
-Scope of Application58
+Scope of Application61
 
 Art. 28
 
-…59
+…62
 
 1 This Chapter applies to cow’s milk.
 2 The Federal Council may extend certain provisions, in particular Articles 38 and
 
-39, to cover goat’s and sheep’s milk.60
-Art. 2961
+39, to cover goat’s and sheep’s milk.63
+Art. 2964
 
-Section 2:
-
-…
-
-Art. 30–3662
-Art. 36a and 36b63
-
-57
-58
-59
 60
 61
 62
 63
+64
 
 14
 
@@ -1018,17 +1035,19 @@ Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Repealed by No I of the Federal Act of 20 June 2003, with effect from 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Inserted by No I of the Federal Act of 20. Juni 2003 (AS 2003 4217; BBl 2002 4721
-7234). Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan.
-2014 (AS 2013 3463 3863; BBl 2012 2075).
 
 910.1
 
 Federal Act
 
-Section 3:64 Standard Contract for the Milk Sector
+Section 2
+
+…
+
+Art. 30–3665
+Art. 36a and 36b66
+
+Section 367 Standard Contract for the Milk Sector
 Art. 37
 1 Branch organisations in the milk sector are responsible for drawing up a standard
 
@@ -1053,7 +1072,7 @@ to the jurisdiction of the civil courts.
 
 Council may issue temporary regulations on the purchase and sale of untreated milk.
 
-Section 4:
+Section 4
 
 Market Support
 
@@ -1066,27 +1085,17 @@ Additional payment for milk used in cheese-making
 used in cheese-making.
 2 The Federal Council shall fix the level of this additional payment and draw up the
 
-corresponding requirements.65
-3 The additional payment is fixed at 15 cents. The Federal Council may adjust this
-
-amount depending on trends in quantities.66
-Art. 39
-
-Additional payment for non-use of silage
-
-1 Producers of milk that is used in cheese-making and obtained without the use of
-
-silage receive an additional payment.
-
-64
+corresponding requirements.68
 65
 66
 
-Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+67
+
+Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Inserted by No I of the Federal Act of 22. Juni 2007 (AS 2007 6095; BBl 2006 6337).
+Inserted by No I of the Federal Act of 20 June 2003 (AS 2003 4217; BBl 2002 4721
+7234). Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan.
+2014 (AS 2013 3463 3863; BBl 2012 2075).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
@@ -1096,16 +1105,26 @@ Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 
 Agriculture
 
+3 The additional payment is fixed at 15 cents. The Federal Council may adjust this
+
+amount depending on trends in quantities.69
+Art. 39
+
+Additional payment for non-use of silage
+
+1 Producers of milk that is used in cheese-making and obtained without the use of
+
+silage receive an additional payment.
 2 The Federal Council shall fix the level of this additional payment and stipulate the
 
 degree of firmness of the cheese and the types of cheese that entitle the producer to
-an additional payment. It may exclude low-fat cheeses from entitlement.67
+an additional payment. It may exclude low-fat cheeses from entitlement.70
 3 This additional payment is fixed at 3 cents. The Federal Council may adjust this
 
-amount depending on trends in quantities.68
-Art. 40–4269
+amount depending on trends in quantities.71
+Art. 40–4272
 
-Section 5:
+Section 5
 
 Special Measures
 
@@ -1125,9 +1144,40 @@ how he or she has processed the milk.
 
 2 Producers who sell milk and dairy products direct must inform the agency of the
 quantities produced and sold direct.
-3 …70
+3 …73
 
-Art. 4471
+68
+69
+
+70
+71
+
+72
+73
+
+16
+
+Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Inserted by No I of the Federal Act of 22 June 2007 (AS 2007 6095; BBl 2006 6337).
+Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Inserted by No I of the Federal Act of 22 June 2007 (AS 2007 6095; BBl 2006 6337).
+Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Inserted by No I of the Federal Act of 20 June 2003 (AS 2003 4217; BBl 2002 4721
+7234). Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan.
+2014 (AS 2013 3463 3863; BBl 2012 2075).
+
+910.1
+
+Federal Act
+
+Art. 4474
 Art. 45
 
 Payment for collaboration
@@ -1135,35 +1185,8 @@ Payment for collaboration
 The Federal Council shall compensate the dairy farming organisations that it entrusts
 with duties under public law.
 
-67
-68
-
-69
-70
-
-71
-
-16
-
-Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Inserted by No I of the Federal Act of 22. Juni 2007 (AS 2007 6095; BBl 2006 6337).
-Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Inserted by No I of the Federal Act of 20. Juni 2003 (AS 2003 4217; BBl 2002 4721
-7234). Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan.
-2014 (AS 2013 3463 3863; BBl 2012 2075).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 Jan. 2008
-(AS 2007 6095; BBl 2006 6337).
-
-910.1
-
-Federal Act
-
-Chapter 3:
-Section 1:
+Chapter 3
+Section 1
 
 Animal Husbandry
 Structural Guidance
@@ -1184,7 +1207,7 @@ a.
 
 federal experimental farms and the agricultural research institutes, the poultry husbandry school in Zollikofen and the Swiss Testing Station for Fattening Performance and Carcass Quality in Sempach;
 
-b.72 farms that feed pigs with by-products issued from milk and food processing,
+b.75 farms that feed pigs with by-products issued from milk and food processing,
 thereby fulfilling disposal management tasks in the public interest that are of
 regional significance.
 Art. 47
@@ -1204,11 +1227,25 @@ ers shall pay a tax which is proportional to their share of livestock.
 
 not be recognised.
 
-Section 2:
+74
+75
 
-Slaughter Animals, Meat, Sheep’s Wool and Eggs73
+Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
+Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
 
-Art. 4874
+17
+
+910.1
+
+Agriculture
+
+Section 2
+
+Slaughter Animals, Meat, Sheep’s Wool and Eggs76
+
+Art. 4877
 
 Allocation of tariff quotas
 
@@ -1218,26 +1255,9 @@ Allocation of tariff quotas
 and for sheep shall be allocated at a rate of 10 per cent based on the number of
 animals purchased by auction from supervised public slaughter animal markets.
 Exempted therefrom is kosher and halal meat.
-72
-73
-74
-
-Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004. Paras 1
-and 2 come into force on 1 Oct. 2004 (AS 2003 4217; BBl 2002 4721 7234).
-
-17
-
-910.1
-
-Agriculture
-
 2bis The tariff quota shares for meat from cattle, sheep, goats and horses shall be
+allocated at a rate of 40 per cent based on the number of slaughtered animals. Exempted therefrom is kosher and halal meat.78
 
-allocated at a rate of 40 per cent based on the number of slaughtered animals. Exempted therefrom is kosher and halal meat.
 3 The Federal Council may dispense with allocation arrangements for certain prod-
 
 ucts under tariff headings 0206, 0210 and 1602.
@@ -1262,7 +1282,7 @@ cases.
 3 The Federal Council may delegate the task of determining the classification criteria
 
 to the FOAG.
-Art. 5075
+Art. 5079
 
 Subsidising measures to relieve the meat market
 
@@ -1279,6 +1299,26 @@ Delegation of public tasks
 
 1 The Federal Council may delegate the following tasks to private organisations:
 
+76
+77
+78
+79
+
+18
+
+Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004. Paras 1
+and 2 come into force on 1 Oct. 2004 (AS 2003 4217; BBl 2002 4721 7234).
+Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2015
+(AS 2013 3463 3863; BBl 2012 2075).
+Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+
+910.1
+
+Federal Act
+
 a.
 
 conducting temporary market relief measures in the case of seasonal or other
@@ -1290,49 +1330,31 @@ supervising market activities in public markets and in abattoirs;
 
 c.
 
-classifying living and slaughtered animals according to their quality.76
+classifying living and slaughtered animals according to their quality.80
 
-2 The private organisations shall be remunerated for carrying out these tasks.77
+2 The private organisations shall be remunerated for carrying out these tasks.81
 3 The Federal Council shall appoint an agency to verify whether the private organi-
 
 sations have carried out their tasks cost-effectively.
-
-75
-76
-77
-
-18
-
-Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-
-910.1
-
-Federal Act
-
-Art. 51bis 78
+Art. 51bis 82
 
 Sale of sheep’s wool
 
 The Confederation may take measures relating to the sale of sheep’s wool. It may
 support domestic sales through subsidies.
-Art. 5279
+Art. 5283
 
 Subsidies for domestic egg production
 
 The Confederation may provide subsidies for sales measures to benefit domestic egg
 production.
-Art. 5380
+Art. 5384
 
-Chapter 4:
+Chapter 4
 
 Arable Farming
 
-Art. 5481
+Art. 5485
 
 Subsidies for individual crops
 
@@ -1350,18 +1372,19 @@ ensure an adequate supply of fodder for livestock.
 2 The Federal Council decides on the crops and the amount of the subsidies.
 3 Subsidies may also be paid for farmland in the foreign part of the Swiss border
 
-zone under Article 43 paragraph 2 of the Customs Tariff Act of 18 March 200582.
-Art. 55 and 5683
-Art. 5784
-
-78
-79
+zone under Article 43 paragraph 2 of the Customs Tariff Act of 18 March 200586.
 80
 81
 82
 83
 84
+85
+86
 
+Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
@@ -1371,17 +1394,16 @@ Repealed by No I of the Federal Act of 20 June 2003, with effect from 1 Jan. 200
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 SR 631.0
-Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Repealed by No I of the Federal Act of 22. June 2007, with effect from 1. July 2009
-(AS 2007 6095; BBl 2006 6337).
 
 19
 
 910.1
-Art. 5885
 
 Agriculture
+
+Art. 55 and 5687
+Art. 5788
+Art. 5889
 
 Fruit
 
@@ -1393,11 +1415,11 @@ for processing fruit.
 
 and vegetables to market requirements. Such subsidies may be paid until the end of
 2017 at the latest.
-Art. 5986
+Art. 5990
 
-Chapter 5:
+Chapter 5
 
-Wine Production87
+Wine Production91
 
 Art. 60
 
@@ -1414,26 +1436,25 @@ registering the planting of vines. It may allow exceptions.
 5 The cantonal authorities may issue a temporary and regional ban on the planting of
 
 new vines if measures for relieving the market or for the conversion of vineyards are
-being funded or if the market situation requires such action to be taken.88
+being funded or if the market situation requires such action to be taken.92
 Art. 61
 
 Register of vineyards
 
 The cantonal authorities keep a register of vineyards that includes any special characteristics.
-Art. 62
-
-Register of grape varieties
-
-1 FOAG examines the suitability of grape varieties.
-2 It keeps a register of grape varieties with indications of suitability.
-
-85
-86
 87
 88
+89
+90
+91
+92
 
 20
 
+Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Repealed by No I of the Federal Act of 22. June 2007, with effect from 1. July 2009
+(AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
@@ -1447,7 +1468,14 @@ Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 
 Federal Act
 
-Art. 6389
+Art. 62
+
+Register of grape varieties
+
+1 FOAG examines the suitability of grape varieties.
+2 It keeps a register of grape varieties with indications of suitability.
+
+Art. 6393
 
 Classification
 
@@ -1485,7 +1513,7 @@ minimum requirements.
 6 The terms of Article 16 paragraphs 6, 6bis, 7 and 16b apply to the labelling of wines
 
 with appellation contrôlée and of other wines with geographical indications.
-Art. 6490
+Art. 6494
 
 Verification
 
@@ -1499,12 +1527,8 @@ and labels is not compromised, the Federal Council may allow exceptions and simp
 a central database. It shall stipulate requirements for such a database with regard to
 content and operation as well as data quality, and set out the conditions for access
 and use of the said data.
-3 The cantonal authorities are responsible for carrying out the grape harvest verifica-
-
-tion. The Confederation may offer a global amount to help fund the cantonal monitoring costs, the amount being based on the area of vineyards in the canton in question.
-
-89
-90
+93
+94
 
 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -1517,14 +1541,17 @@ Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 
 Agriculture
 
+3 The cantonal authorities are responsible for carrying out the grape harvest verifica-
+
+tion. The Confederation may offer a global amount to help fund the cantonal monitoring costs, the amount being based on the area of vineyards in the canton in question.
 4 The trade in wine is monitored by an agency designated by the Federal Council.
 
-Art. 6591
-Art. 6692
-Art. 67–6993
+Art. 6595
+Art. 6696
+Art. 67–6997
 
-Title 3:94
-Chapter 1:
+Title 398
+Chapter 1
 
 Direct Payments
 General Provisions
@@ -1570,26 +1597,13 @@ bridging subsidies.
 
 of the public services provided the work involved in providing such services and the
 potential market yield.
-Art. 70a
 
-Requirements
-
-1 Direct payments are made on condition that:
-
-91
-92
-93
-94
+95
+96
+97
+98
 
 22
-
-a.
-
-the business is run as a farm;
-
-b.
-
-proof of ecological performance can be provided;
 
 Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -1600,9 +1614,23 @@ Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 Jan. 200
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
+910.1
+
 Federal Act
 
-910.1
+Art. 70a
+
+Requirements
+
+1 Direct payments are made on condition that:
+
+a.
+
+the business is run as a farm;
+
+b.
+
+proof of ecological performance can be provided;
 
 c.
 
@@ -1649,7 +1677,7 @@ an adequate proportion of land set aside for biodiversity;
 d.
 
 regulation use of objects included in inventories of national interest under
-the terms of the Federal Act of 1 July 196695 on Nature and Cultural Heritage;
+the terms of the Federal Act of 1 July 196699 on Nature and Cultural Heritage;
 
 e.
 
@@ -1691,18 +1719,18 @@ f.
 shall set the limits in relation to the area per farm above which payments are
 graduated or reduced.
 
-4 The Federal Council may stipulate further requirements and obligations regarding
-
-direct payments.
-5 It shall decide on the areas for which direct payments are made.
-
-95 SR 451
+99 SR 451
 
 23
 
 910.1
 
 Agriculture
+
+4 The Federal Council may stipulate further requirements and obligations regarding
+
+direct payments.
+5 It shall decide on the areas for which direct payments are made.
 
 Art. 70b
 
@@ -1717,7 +1745,7 @@ livestock on summer pastures.
 with the exception of letter c.
 3 The Federal Council shall set out the farming requirements for summer pastures.
 
-Chapter 2:
+Chapter 2
 
 Subsidies
 
@@ -1764,6 +1792,9 @@ Subsidies for ensuring supplies
 1 Subsidies for ensuring supplies are paid to maintain reliable food supplies for the
 
 population. These subsidies include:
+
+24
+
 a.
 
 a basic payment per hectare to maintain production capacity;
@@ -1773,6 +1804,10 @@ b.
 a payment per hectare to ensure an adequate proportion of open farmland
 with long-term cropping;
 
+910.1
+
+Federal Act
+
 c.
 
 a graduated payment per hectare for degree of difficulty in upland and
@@ -1781,19 +1816,12 @@ mountain areas to maintain production capacity under climatic difficulties.
 2 In the case of grazing land, subsidies are only paid if the farm has a minimum
 
 number of cattle. The Federal Council shall stipulate minimum livestock numbers. It
-
-24
-
-910.1
-
-Federal Act
-
 may decide that no minimum is necessary for cultivated meadows and areas of land
 reserved for promoting biodiversity, and set a lower basic payment for the latter.
 3 Subsidies for ensuring supply may also be paid for land in other countries along
 
 the Swiss border under the terms of Article 43 paragraph a of the Customs Tariff Act
-of 18 March 200596.
+of 18 March 2005100.
 Art. 73
 
 Biodiversity subsidies
@@ -1843,6 +1871,17 @@ the targets and measures meet the requirements for sustainable spatial developme
 3 The Confederation shall provide a maximum of 90 per cent of the subsidies guar-
 
 anteed by the cantonal authorities.
+
+100
+
+SR 631.0
+
+25
+
+910.1
+
+Agriculture
+
 Art. 75
 
 Subsidies for production systems
@@ -1851,17 +1890,9 @@ Subsidies for production systems
 
 mentally and animal friendly types of production. These subsidies include:
 a.
-96
 
 a graduated payment per hectare, depending on type of use, for production
 methods used throughout the farm;
-SR 631.0
-
-25
-
-910.1
-
-Agriculture
 
 b.
 
@@ -1908,7 +1939,7 @@ Bridging subsidies
 2 Bridging subsidies are based on the approved credits minus subsidies under Arti-
 
 cles 71-76, 77a and 77b, and compensatory payments under Article 62a of the
-Federal Act on the Protection of Waters of 24 January 199197.
+Federal Act on the Protection of Waters of 24 January 1991101.
 3 Bridging subsidies are paid per farm. The subsidy for the individual farm is based
 
 on the difference between the general direct payments before the change of system
@@ -1917,7 +1948,7 @@ change of system. The difference is determined on the basis of the structure of 
 farm before the change of system.
 4 The Federal Council shall decide on:
 
-97
+101
 
 26
 
@@ -1929,22 +1960,19 @@ b.
 
 the modalities in the case of transfer of ownership of farms and major structural changes;
 
-c.
-
-limits in relation to the taxable income and wealth of the farmers above
-which subsidies are reduced or refused, a higher limit being set for married
-farmers.
-
 SR 814.20
 
 910.1
 
 Federal Act
 
-Title 3a:98
+c.
 
-Sustainable Use of Natural Resources
+limits in relation to the taxable income and wealth of the farmers above
+which subsidies are reduced or refused, a higher limit being set for married
+farmers.
 
+Title 3a:102 Sustainable Use of Natural Resources
 Art. 77a
 
 Principle
@@ -1972,16 +2000,16 @@ Level of subsidies
 the project, in particular the increase in efficiency when using substances and energy. The level amounts to a maximum of 80 per cent of the allowable costs of realising the projects and measures.
 2 If the Confederation simultaneously grants subsidies or compensatory payments
 
-under this Act or the Federal Act of 1 July 196699 on the Protection of Nature and
+under this Act or the Federal Act of 1 July 1966103 on the Protection of Nature and
 Cultural Heritage or compensatory payments under the Waters Protection Act of 24
-January 1991100 for the same measures on the same area of land, these subsidies or
+January 1991104 for the same measures on the same area of land, these subsidies or
 compensatory payments shall be deducted from the allowable costs.
 
-Title 4:
-Chapter 1:
+Title 4
+Chapter 1
 
-Social Support Measures101
-Support for Farmers102
+Social Support Measures105
+Support for Farmers106
 
 Art. 78
 
@@ -1990,17 +2018,12 @@ Basic principle
 1 The Confederation may provide funds to the cantonal authorities for support for
 
 farmers.
-2 The cantonal authorities may grant farmers support for their farm in order to alle-
 
-viate or prevent financial hardship incurred through no fault of their own or due to
-changed economic circumstances.103
-
-98
-99
-100
-101
 102
 103
+104
+105
+106
 
 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -2010,8 +2033,6 @@ Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
-(AS 2007 6095; BBl 2006 6337).
 
 27
 
@@ -2019,6 +2040,10 @@ Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 
 Agriculture
 
+2 The cantonal authorities may grant farmers support for their farm in order to alle-
+
+viate or prevent financial hardship incurred through no fault of their own or due to
+changed economic circumstances.107
 3 Intervention through federal funding is conditional on appropriate financial partici-
 
 pation by the cantonal authorities. Any contribution from third parties shall be taken
@@ -2039,20 +2064,21 @@ b.
 temporarily alleviate exceptional financial liabilities.
 
 1bis Farmers may also be granted support in the case of a farmer giving up his or her
-farm in order to convert existing loans or mandatory amortisation into an interestfree loan insofar as the debt is serviceable after such a loan has been granted .104
+
+farm in order to convert existing loans or mandatory amortisation into an interestfree loan insofar as the debt is serviceable after such a loan has been granted.108
 2 The loans are granted based on a ruling for a maximum of 20 years.
 3 If the loan is secured by a charge on immovable property, the public deed contain-
 
 ing the pledge agreement may be replaced by a ruling from the authorities which
-guarantees the loan.105
+guarantees the loan.109
 Art. 80
 
 Requirements
 
 1 As a rule, loans to support farmers under the terms of Article 79 paragraph 1 are
 
-granted if the following requirements are met:106
-a.107 the farm must provide a living in the longer term, if necessary with a second
+granted if the following requirements are met:110
+a.111 the farm must provide a living in the longer term, if necessary with a second
 income from outside the agricultural sector, and require an appropriate and
 at least a normal amount of labour;
 b.
@@ -2066,17 +2092,18 @@ the level of debt after a loan has been granted is serviceable.
 2 In order to ensure land-use or a sufficient population density, the Federal Council
 
 may set a lower level of labour than that indicated in paragraph 1 letter a for farms in
-upland and mountain areas.108
-3 The Federal Council may stipulate further requirements and obligations.
-
-104
-105
-106
+upland and mountain areas.112
 107
 108
+109
+110
+111
+112
 
 28
 
+Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
@@ -2092,6 +2119,8 @@ Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 
 Federal Act
 
+3 The Federal Council may stipulate further requirements and obligations.
+
 Art. 81
 
 Approval by the FOAG
@@ -2103,7 +2132,7 @@ farmers and investment loans exceeds a certain amount (limit), the cantonal auth
 
 proves of the decision taken or whether it will take a decision itself. Before taking a
 decision it consults the cantonal authorities.
-Art. 82109
+Art. 82113
 
 Repayment in the case of a profit on a sale
 
@@ -2150,7 +2179,20 @@ claim the Confederation’s share back and pass it on to another canton; or
 b.
 
 make the Confederation’s share of unused funds available to the canton for
-investment loans.110
+investment loans.114
+
+113
+
+Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+(AS 2007 6095; BBl 2006 6337).
+114 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+
+29
+
+910.1
+
+Agriculture
 
 Art. 86
 
@@ -2160,26 +2202,13 @@ Losses
 
 exceed the limit indicated in Article 81, including any legal costs, insofar as such
 losses are not covered through interest.
-109
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
-(AS 2007 6095; BBl 2006 6337).
-110 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-
-29
-
-910.1
-
-Agriculture
-
 2 The Confederation and the cantonal authorities are liable in proportion to their
 
 share of the loan for any losses and legal costs accruing from granting loans that
 were approved by the FOAG under the terms of Article 81, insofar as such losses are
 not covered through interest.
 
-Chapter 2:111 Support for Re-Training
+Chapter 2115 Support for Re-Training
 Art. 86a
 1 The Confederation may provide support for self-employed farmers or their partners
 
@@ -2187,10 +2216,10 @@ for re-training in a non-agricultural trade or profession.
 2 Such support is conditional on the cessation of farming. The Federal Council may
 
 stipulate further requirements and obligations.
-3 Support for re-training shall be provided until the end of 2019 at the latest. 112
+3 Support for re-training shall be provided until the end of 2019 at the latest. 116
 
-Title 5:
-Chapter 1:
+Title 5
+Chapter 1
 
 Structural Improvements
 General Provisions
@@ -2223,15 +2252,14 @@ e.
 
 encourage the renaturisation of small lakes and rivers to near-natural conditions.
 
-2 …113
-
-111
+2 …117
+115
 
 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-112 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+116 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-113 Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
+117 Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
 30
@@ -2242,7 +2270,7 @@ Federal Act
 
 Art. 88
 
-Requirements for comprehensive communal measures114
+Requirements for comprehensive communal measures118
 
 Comprehensive communal measures such as the reorganisation of real estate and the
 overall development of farmland are subsidised if:
@@ -2261,15 +2289,15 @@ Requirements for measures concerning individual farms
 1 Measures concerning individual farms are subsidised if the following requirements
 
 are met:
-a.115 the farm must provide an existence in the longer term, if necessary with a
+a.119 the farm must provide an existence in the longer term, if necessary with a
 second income from outside the agricultural sector, and require an appropriate and at least a normal amount of labour;
 b.
 
 the farm must be run on an efficient rational basis;
 
-c.116 the farm must be able to provide proof of ecological performance under the
+c.120 the farm must be able to provide proof of ecological performance under the
 terms of Article 70a paragraph 2 after the investment;
-d.117 the funding and acceptability of the planned investment in view of future
+d.121 the funding and acceptability of the planned investment in view of future
 economic conditions must be guaranteed;
 e.
 
@@ -2283,11 +2311,11 @@ the applicant must have a suitable training.
 
 letter a:
 
-114
-115
-116
-117
 118
+119
+120
+121
+122
 
 a.
 
@@ -2295,7 +2323,7 @@ in order to ensure the farm is operative or to guarantee an adequate population 
 
 b.
 
-in the case of measures aimed at diversifying activities within the agricultural or closely associated sectors.118
+in the case of measures aimed at diversifying activities within the agricultural or closely associated sectors.122
 
 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -2314,7 +2342,7 @@ Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 
 Agriculture
 
-Art. 89a119
+Art. 89a123
 
 Neutrality in relation to competition
 
@@ -2348,13 +2376,13 @@ Repayment in the case of a profit on a sale
 
 1 If the farm or a part thereof that is subsidised is sold at a profit, the vendor must
 
-repay investment loans for individual measures as follows:120
+repay investment loans for individual measures as follows:124
 a.
 
 all loans must be repaid unless the last payment was made more than 20
 years earlier;
 
-b.121 any outstanding amounts must be repaid.
+b.125 any outstanding amounts must be repaid.
 2 The payments must be made immediately after the sale.
 
 Art. 92
@@ -2364,13 +2392,13 @@ Monitoring
 Structural improvements are monitored by the cantonal authorities during work and
 after completion.
 
-119
+123
 
 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-120 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+124 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
-121 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+125 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
 32
@@ -2379,8 +2407,8 @@ Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 
 Federal Act
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Subsidies
 Granting of Subsidies
@@ -2400,12 +2428,12 @@ b.
 
 agricultural buildings;
 
-c.122 projects in connection with regional development and to promote local and
+c.126 projects in connection with regional development and to promote local and
 regional products in which agriculture plays a major role;
-d.123 buildings for small businesses in mountain areas insofar as they are for processing and selling agricultural products and thus add value; such businesses
+d.127 buildings for small businesses in mountain areas insofar as they are for processing and selling agricultural products and thus add value; such businesses
 must deal with at least the first stage of processing;
-e.124 joint initiatives taken by farmers aimed at lowering production costs.
-2 …125
+e.128 joint initiatives taken by farmers aimed at lowering production costs.
+2 …129
 3 Federal subsidies are only granted on condition that an appropriate contribution is
 
 made by the cantonal authorities and its public law territorial authorities.
@@ -2436,14 +2464,14 @@ b.
 
 alpine farms and barns;
 
-c.126 communal buildings in mountain areas that have been erected by farmers for
+c.130 communal buildings in mountain areas that have been erected by farmers for
 preparing, storing and selling local produce.
 
-122
-123
-124
-125
 126
+127
+128
+129
+130
 
 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
@@ -2488,7 +2516,7 @@ appropriate contribution from the cantonal authorities, the local authorities an
 public law funds.
 4 The Confederation may grant lump-sum subsidies for the periodic repair of land
 
-improvement works.127
+improvement works.131
 Art. 96
 
 Agricultural buildings
@@ -2509,23 +2537,23 @@ Project approval
 
 1 The cantonal authorities approve projects involving land improvements, agricultur-
 
-al buildings and regional development that receive federal subsidies.128
+al buildings and regional development that receive federal subsidies.132
 2 They ask the FOAG for its opinion in good time.
 3 They make the project available to the public and publish it in the official cantonal
 
 gazette is not required for projects that do not require a concession or planning
-permission under federal or cantonal legislation.129
+permission under federal or cantonal legislation.133
 4 They give organisations that play a legitimate role in relation to the protection of
 
 nature and cultural heritage, the environment or public hiking paths an opportunity
 
-127
+131
 
 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-128 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+132 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-129 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+133 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
 34
@@ -2535,7 +2563,7 @@ Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 Federal Act
 
 to lodge an objection concerning the projects published in the official cantonal
-gazette.130
+gazette.134
 5 If necessary, the FOAG consults other federal agencies whose scope of activity
 
 also covers the project. It informs the cantonal authorities of the requirements and
@@ -2545,8 +2573,8 @@ obligations entailed in the granting of a subsidy for that project.
 for its opinion.
 7 The FOAG shall decide whether or not to grant a subsidy only after the project has
 
-entered into effect.131
-Art. 97a132
+entered into effect.135
+Art. 97a136
 
 Programme agreements
 
@@ -2559,7 +2587,7 @@ gramme agreements.
 3 The procedure for approving projects to be subsidies by payments through pro-
 
 gramme agreements is subject to cantonal legislation.
-Art. 98133
+Art. 98137
 
 Provision of funds
 
@@ -2567,7 +2595,7 @@ The federal assembly issues an estimate and sets the relevant maximum amount up
 to which amounts under the terms of Article 93 paragraph 1 may be allocated during
 that year.
 
-Section 2:
+Section 2
 
 Connection with Other Works, Reapportionment of Land
 
@@ -2582,16 +2610,16 @@ tions with other works if appropriate in view of natural and technical circumsta
 
 compensation for the use of existing works insofar as such compensation is justified.
 
-130
+134
 
 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
-131 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+135 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-132 Inserted by No II 29 of the Federal Act of 6 Oct. 2006 on the New System of Fiscal
+136 Inserted by No II 29 of the Federal Act of 6 Oct. 2006 on the New System of Fiscal
 Equalisation and Division of Tasks between the Confederation and the Cantons, in force
 since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-133 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+137 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
 35
@@ -2600,7 +2628,7 @@ since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 Agriculture
 
-Art. 100134
+Art. 100138
 
 Prescribed land reapportionment
 
@@ -2618,12 +2646,12 @@ sharing of costs.
 
 the agreement on the transfer of ownership. The cantonal authorities may not levy
 any taxes on the transfer of ownership or similar charges.
-3 Article 802 of the Swiss Civil Code135 applies to the transfer of charges immovable
+3 Article 802 of the Swiss Civil Code139 applies to the transfer of charges immovable
 property and Article 954 paragraph 2 of the Swiss Civil Code applies to entries in
 the land register.
 4 The cantonal authorities are responsible for further procedures.
 
-Section 3:
+Section 3
 
 Security for Structural Improvements
 
@@ -2650,7 +2678,7 @@ Maintenance and use
 
 by the Confederation have been carried out:
 
-134
+138
 
 a.
 
@@ -2664,7 +2692,7 @@ order.
 
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-135 SR 210
+139 SR 210
 
 36
 
@@ -2688,7 +2716,7 @@ division, the mandatory maintenance and appropriate use and the repayment obliga
 
 land register. It shall also regulate on the deletion of such entries.
 
-Chapter 3:
+Chapter 3
 
 Investment Loans
 
@@ -2707,21 +2735,21 @@ b.
 
 communal measures;
 
-c.136 buildings and installations for small businesses.
+c.140 buildings and installations for small businesses.
 2 The cantonal authorities shall grant interest-free investment loans in a ruling.
 3 Loans must be repaid within 20 years at the most. The Federal Council shall regu-
 
 late the details.
 4 If the loan is secured by a charge on real estate, the order from the authorities
 
-granting the loan may replace the public deed containing the pledge agreement.137
+granting the loan may replace the public deed containing the pledge agreement.141
 Art. 106
 
 Investment loans for measures for individual farms
 
 1 Owners who run their own farms or will do so after investment receive investment
 
-loans:138
+loans:142
 a.
 
 as one-time start-up support for young farmers;
@@ -2731,13 +2759,13 @@ b.
 for the construction, conversion and improvement of residential and farm
 buildings;
 
-136
+140
 
 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
-137 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+141 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-138 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+142 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
 37
@@ -2746,9 +2774,9 @@ Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 
 Agriculture
 
-c.139 for measures aimed at diversifying activities in the agricultural and closely
+c.143 for measures aimed at diversifying activities in the agricultural and closely
 associated sectors in order to provide potential sources of additional income;
-d.140 for measures aimed at improving the production of special crops and adapting them to the market, as well as for renewing long-term crops.
+d.144 for measures aimed at improving the production of special crops and adapting them to the market, as well as for renewing long-term crops.
 2 Tenant farmers receive investment loans:
 
 a.
@@ -2765,45 +2793,45 @@ for the construction, conversion and improvement of residential and farm
 buildings on condition that the right to erect or own a building on the land in
 question can be demonstrated, or if the tenancy agreement is entered in the
 land register for the fixed duration of the loan according to Article 290 of the
-Swiss Code of Obligations141 and the land owner pledges the object of the
+Swiss Code of Obligations145 and the land owner pledges the object of the
 tenancy agreement as security for the loan;
 
-d.142 for measures aimed at diversifying activities in the agricultural and closely
+d.146 for measures aimed at diversifying activities in the agricultural and closely
 associated sectors in order to provide potential sources of additional income,
 insofar as the conditions set out under letter c are met;
-e.143 for measures aimed at improving the production of special crops and adapting them to the market as well as for the renewal of long-term crops insofar
+e.147 for measures aimed at improving the production of special crops and adapting them to the market as well as for the renewal of long-term crops insofar
 as the conditions under letter c are met.
 3 Investment loans are granted as lump-sums.
-4 Under the Federal Act of 4 October 1974144 on the Promotion of Housing Construction and Home Ownership and the Federal Act of 20 March 1970145, on the
+4 Under the Federal Act of 4 October 1974148 on the Promotion of Housing Construction and Home Ownership and the Federal Act of 20 March 1970149, on the
 Improvement of Living Conditions in Alpine Regions, financial assistance may also
 be sought, in addition to investment loans, for residential buildings.
 5 The Federal Council may stipulate requirements and obligations and allow excep-
 
 tions to the rule of owner/farmer and stipulate the granting of lump-sum investment
-loans.146
+loans.150
 
-139
-140
-
-141
-142
 143
-
 144
+
 145
 146
+147
+
+148
+149
+150
 
 38
 
 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-Inserted by No I of the Federal Act of 22. Juni 2007 (AS 2007 6095; BBl 2006 6337).
+Inserted by No I of the Federal Act of 22 June 2007 (AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 SR 220
 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-Inserted by No I of the Federal Act of 22. Juni 2007 (AS 2007 6095; BBl 2006 6337).
+Inserted by No I of the Federal Act of 22 June 2007 (AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 SR 843
@@ -2825,25 +2853,25 @@ a.
 
 land improvements;
 
-b.147 buildings, installations and machinery erected or purchased by farmers for
+b.151 buildings, installations and machinery erected or purchased by farmers for
 joint self-help projects in order to rationalise their operations, to facilitate the
 preparation, storage and marketing of local produce or to produce energy
 from biomass;
-c.148 setting up agricultural self-help organisations for market-orientated production and management;
-d.149 regional development projects and projects aimed at promoting local and regional products in which agriculture plays a major role.
+c.152 setting up agricultural self-help organisations for market-orientated production and management;
+d.153 regional development projects and projects aimed at promoting local and regional products in which agriculture plays a major role.
 2 In the case of larger projects, support may be granted in the form of building
 
-loans.150
+loans.154
 3 The Federal Council may stipulate requirements and obligations.
 
-Art. 107a151
+Art. 107a155
 
 Investment loans for small businesses
 
 1 Investment loans are granted for buildings and installations for small businesses
 
 insofar as they process and sell agricultural products, thus increasing their added
-value; the businesses must be involved at least in the first stage of processing.152
+value; the businesses must be involved at least in the first stage of processing.156
 2 The Federal Council may stipulate requirements and obligations.
 
 Art. 108
@@ -2855,17 +2883,17 @@ Approval
 financial support exceeds a certain sum (limit), the cantonal authorities shall submit
 their decision to the FOAG for approval. The Federal Council decides on the limit.
 1bis The FOAG decides whether to grant an investment loan only when the project
-has come into effect.153
+has come into effect.157
 2 The FOAG shall inform the cantonal authorities within 30 days whether it ap-
 
-proves the decision or not.154
-147
-148
-149
-150
+proves the decision or not.158
 151
 152
 153
+154
+155
+156
+157
 
 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -2930,10 +2958,10 @@ Administrative expenses
 
 The cantonal authorities are liable for administrative expenses.
 
-Title 6:
+Title 6
 Research and Advisory Services, Promotion of Plant and Animal
-Breeding and Genetic Resources155
-Chapter 1:156 Basic Principle
+Breeding and Genetic Resources159
+Chapter 1160 Basic Principle
 Art. 113
 
 Basic principle
@@ -2945,13 +2973,13 @@ sustainable manner through the acquisition and provision of knowledge.
 
 ticularly near-natural and environmentally and animal friendly.
 
-154
+158
 
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-155 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+159 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-156 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+160 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
 40
@@ -2960,8 +2988,8 @@ Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 
 Federal Act
 
-Chapter 1a: Research157
-Art. 114158
+Chapter 1a Research161
+Art. 114162
 
 Research stations
 
@@ -2971,11 +2999,11 @@ Research stations
 
 Art. 115
 
-The tasks of the research stations159
+The tasks of the research stations163
 
 1 The agricultural research stations have assigned the following tasks in particu-
 
-lar:160
+lar:164
 a.
 
 to process scientific findings and the technical principles for agricultural
@@ -3002,28 +3030,28 @@ f.
 
 to carry out implementation duties.
 
-2 …161
+2 …165
 
 Art. 116
 
-Service agreements, research mandates and financial assistance162
+Service agreements, research mandates and financial assistance166
 
 1 The FOAG may entrust institutes belonging to federal and cantonal universities or
 
 other institutes with research mandates. It may sign periodic service agreements
-with public or private organisations.163
+with public or private organisations.167
 2 The Confederation may provide financial support for experiments and investiga-
 
 tions carried out by organisations.
 
-157
-158
-159
-160
 161
-
 162
 163
+164
+165
+
+166
+167
 
 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
@@ -3053,20 +3081,20 @@ The Agricultural Research Committee
 1 The Federal Council shall appoint the Agricultural Research Standing Committee,
 
 comprising a maximum of 15 members. Interested parties, in particular producers,
-consumers and scientists, must be proportionally represented on the Research Committee.164
+consumers and scientists, must be proportionally represented on the Research Committee.168
 2 The
 
 Research Committee shall provide the FOAG with recommendations on
 agricultural research, in particular for its long-term planning.
 
-Chapter 2:
+Chapter 2
 
 …
 
-Art. 118–135165
+Art. 118–135169
 
-Chapter 2a:166 Advisory Services
-Art. 136167
+Chapter 2a170 Advisory Services
+Art. 136171
 
 Tasks and organisation
 
@@ -3082,19 +3110,19 @@ people are supported in their professional work and in relation to their further
 
 credits for advisory services to supra-regional or national organisations or institutions that are active in special areas, as well as to national advisory offices.
 3bis The Confederation may support preliminary investigations for communal project
-initiatives.168
+initiatives.172
 4 Support is provided for advisory activities aimed at promoting the exchange of
 
 knowledge, information and experience between researchers and those working in
 the field, between agricultural businesses and those mentioned in paragraph 1. The
-164
-165
-
-166
-
-167
-
 168
+169
+
+170
+
+171
+
+172
 
 42
 
@@ -3120,12 +3148,13 @@ services.
 5 The Federal Council shall regulate the requirements for the organisations, institu-
 
 tions and advisory offices and the advisors employed by them.
-Art. 137 and 138169
-Art. 139170
+Art. 137 and 138173
+Art. 139174
 
-Chapter 3:
-Horticulture, Livestock Breeding and Genetic Resources171
-Section 1: Horticulture
+Chapter 3
+Horticulture, Livestock Breeding and Genetic Resources175
+Section 1
+Horticulture
 Art. 140
 1 The Confederation may promote the breeding of commercial plants which:
 
@@ -3153,10 +3182,10 @@ b.
 
 experimental cultivation.
 
-c.172 …
+c.176 …
 3 It may subsidise the production of seeds and seedlings.
 
-Section 2:
+Section 2
 
 Livestock Breeding
 
@@ -3166,15 +3195,15 @@ Promotion of livestock breeding
 
 1 The Confederation may promote the breeding of livestock which:
 
-169
+173
 
 Repealed by No II 29 of the Federal Act of 6 Oct. 2006 on the New System of Fiscal
 Equalisation and Division of Tasks between the Confederation and the Cantons, with effect from 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-170 Repealed by No I of the Federal Act of 20 June 2003, with effect from 1 Jan. 2004
+174 Repealed by No I of the Federal Act of 20 June 2003, with effect from 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-171 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+175 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-172 Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
+176 Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
 43
@@ -3186,7 +3215,7 @@ Agriculture
 
 is adapted to the natural conditions prevailing;
 
-b.173 is healthy, productive and resistant; and
+b.177 is healthy, productive and resistant; and
 c.
 
 leads to the market-orientated and low-cost production of high-quality meat
@@ -3211,7 +3240,7 @@ b.
 
 programmes aimed at promoting performance and quality as well as at improving the quality and health of livestock.
 
-c.174 …
+c.178 …
 2 No subsidies are paid for breeding transgenic animals.
 
 Art. 143
@@ -3219,7 +3248,7 @@ Art. 143
 Requirements
 
 Subsidies are granted if:
-a.175 …
+a.179 …
 b.
 
 the breeders adopt reasonable self-help measures and help to fund promotional activities, and
@@ -3232,18 +3261,18 @@ Art. 144
 
 Recognition of organisations
 
-1 The FOAG recognises the organisations. …176
+1 The FOAG recognises the organisations. …180
 2 The Federal Council shall regulate the requirements.
 
-Art. 145177
-
-173
-174
-175
-
-176
+Art. 145181
 
 177
+178
+179
+
+180
+
+181
 
 44
 
@@ -3269,7 +3298,7 @@ Import requirements relating to livestock breeding and genealogy
 
 The Federal Council may introduce requirements relating to breeding and genealogy
 for the importing of animals for breeding, sperm, ova and embryos.
-Art. 146a178
+Art. 146a182
 
 Genetically modified livestock
 
@@ -3277,13 +3306,13 @@ The Federal Council may issue regulations concerning the breeding, importing or
 circulation of genetically modified livestock.
 Art. 147
 
-Stud179
+Stud183
 
-1 The Confederation shall maintain a national stud farm for the purposes of supporting horse-breeding.180
+1 The Confederation shall maintain a national stud farm for the purposes of supporting horse-breeding.184
 2 The FOAG is responsible for the stud farm.
-3 …181
+3 …185
 
-Section 3:182 Genetic Resources for Agriculture and Food Production
+Section 3186 Genetic Resources for Agriculture and Food Production
 Art. 147a
 
 Maintenance and sustainable use of genetic resources
@@ -3305,12 +3334,12 @@ Insofar as international commitments exist, the Federal Council shall regulate a
 to genetic resources and the allocation of advantages arising from the use of such
 resources.
 
-178
-179
-180
-181
-
 182
+183
+184
+185
+
+186
 
 Inserted by Annex No 8 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -3330,19 +3359,19 @@ Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 
 Agriculture
 
-Title 7:
-Chapter 1:
+Title 7
+Chapter 1
 
-Plant Protection and Aids to Production183
-Implementing Provisions184
+Plant Protection and Aids to Production187
+Implementing Provisions188
 
 Art. 148
 1 The Confederation shall draw up regulations for preventing damage caused by
 
 harmful organisms as well as by the circulation of inappropriate aids to production.
-2 In doing so it shall take into consideration the requirements of product safety.185
+2 In doing so it shall take into consideration the requirements of product safety.189
 
-Chapter 2:186 Preventive Measures
+Chapter 2190 Preventive Measures
 Art. 148a
 1 If the scientific information is insufficient to fully assess the risks pertaining to aids
 to production or plant material that may carry particularly dangerous harmful organisms, preventive measures may be taken if:
@@ -3360,7 +3389,7 @@ thereof could be far-reaching.
 time-frame in accordance with the latest scientific findings.
 3 With regard to preventive measures, the Federal Council may in particular:
 
-183
+187
 
 a.
 
@@ -3374,11 +3403,11 @@ material and goods that may carry particularly dangerous harmful organisms.
 
 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-184 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+188 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-185 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+189 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-186 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+190 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 
 46
@@ -3387,8 +3416,9 @@ Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 
 Federal Act
 
-Chapter 3:187 Plant Protection
-Section 1: Basic Principles
+Chapter 3191 Plant Protection
+Section 1
+Basic Principles
 Art. 149
 
 Confederation
@@ -3418,7 +3448,7 @@ principles of plant protection.
 
 gerous harmful organisms.
 
-Section 2:
+Section 2
 
 Special Measures
 
@@ -3438,7 +3468,7 @@ plant material and goods that may carry particularly dangerous harmful organisms
 
 2 In particular it may:
 
-187
+191
 
 a.
 
@@ -3491,7 +3521,7 @@ c.
 order the treatment, disinfection or destruction of crops, plant material, aids
 to production and objects which are or could be affected by particularly dangerous harmful organisms.
 
-Section 3:
+Section 3
 
 Cost of Combating Harmful Organisms
 
@@ -3521,7 +3551,7 @@ official combat measures or through disinfection or similar procedures, the owne
 may receive fair compensation.
 2 The definitive amount of the compensation shall be set through the simplest procedure possible, the claimant not being liable for any costs:
 
-188
+192
 
 48
 
@@ -3533,7 +3563,7 @@ border or within the country;
 b.
 
 by the relevant cantonal administration in the case of other measures within
-the country.188
+the country.192
 
 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
@@ -3545,7 +3575,7 @@ Federal Act
 3 The Confederation shall repay the cantons at least one third of the expenses in-
 
 curred through such compensation.
-Art. 157189
+Art. 157193
 
 Subsidies
 
@@ -3554,15 +3584,15 @@ Subsidies
 
 dates.
 
-Chapter 4:
+Chapter 4
 
-Aids to Production190
+Aids to Production194
 
 Art. 158
 
 Term and scope of application
 
-1 Aids to production191 are defined as material and organisms used in agricultural
+1 Aids to production195 are defined as material and organisms used in agricultural
 
 production. This includes in particular fertilisers, plant protection substances, fodder
 and plant propagation material.
@@ -3592,23 +3622,23 @@ on foodstuffs.
 
 2 Any person who uses aids to production must comply with the instructions for use.
 
-Art. 159a192
+Art. 159a196
 
 Regulations concerning import, circulation and use
 
 The Federal Council may draw up regulations concerning the import, circulation and
 use of aids to production. In particular it may restrict or ban the import, circulation
 and use of aids to production.
-189
+193
 
 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-190 Originally Chapter 2. Amended by No I of the Federal Act of 20 June 2003, in force since
+194 Originally Chapter 2. Amended by No I of the Federal Act of 20 June 2003, in force since
 1 Jan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
-191 Expression used in No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4217; BBl 2002 4721 7234). This modification has been taken into account
-throughout the text.
-192 Inserted by No I of the Federal Act of 20 June 2003 (AS 2003 4217; BBl 2002 4721
+195 Term amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4217; BBl 2002 4721 7234). This amendment has been made throughout the
+text.
+196 Inserted by No I of the Federal Act of 20 June 2003 (AS 2003 4217; BBl 2002 4721
 7234). Amended by Annex No 3 of the Federal Act of 12 June 2009, in force since 1 July
 2010 (AS 2010 2617; BBl 2008 7275).
 
@@ -3640,7 +3670,7 @@ c.
 
 producers of other aids to production insofar as verification of production
 methods play an important role in ensuring that such aids to production meet
-the requirements for release into circulation.193
+the requirements for release into circulation.197
 
 3 It shall stipulate which federal authorities must be included in the approval procedure.
 4 If aids to production are subject to compulsory approval under the terms of other
@@ -3653,7 +3683,7 @@ involved.
 
 conformity based on equal requirements shall be recognised insofar as the conditions
 for the use of the aids to production relating to agronomy and the environment are
-comparable. The Federal Council may allow exceptions.194
+comparable. The Federal Council may allow exceptions.198
 7 The import and circulation of aids to production approved in Switzerland and other
 
 countries shall be unrestricted. Such aids shall be designated by the agency responsible.
@@ -3663,24 +3693,24 @@ is forbidden. The authorities must be informed accordingly if such substances ar
 used for therapeutic purposes; a record must be kept of the treatment programme.
 The Federal Council shall stipulate measures concerning imported meat under the
 terms of Article 18.
-Art. 160a195
+Art. 160a199
 
 Imports
 
 Plant protection substances put into circulation lawfully in areas covered by the
-Agreement of 21 June 1999196 between the Swiss Confederation and the European
+Agreement of 21 June 1999200 between the Swiss Confederation and the European
 Union on Trade in Agricultural Products may be circulated in Switzerland. If this is
 contrary to the interests of the general public, the Federal Council may restrict or
 ban the import and circulation of such substances.
-193
+197
 
 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-194 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+198 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-195 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+199 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
-196 SR 0.916.026.81
+200 SR 0.916.026.81
 
 50
 
@@ -3725,12 +3755,8 @@ The Federal Council may require the producers of aids to production and trading
 firms to provide information about the quantities of aids to production that are
 brought into circulation in Switzerland.
 
-Title 7a:197
-Chapter 1:
-
-Further Provisions
-Preventive Measures
-
+Title 7a:201 Further Provisions
+Chapter 1 Preventive Measures
 Art. 165
 
 Information
@@ -3742,7 +3768,7 @@ ents with information as to their characteristics and intended use.
 
 the characteristics and intended use of aids to production.
 
-197
+201
 
 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
@@ -3785,7 +3811,7 @@ ing on the extent of the assessed risk.
 
 priate compensation.
 
-Chapter 2:
+Chapter 2
 Compulsory Tolerance of the Management of Fallow Land
 Art. 165b
 1 Land owners must tolerate the practice of leaving land fallow without claiming
@@ -3805,7 +3831,7 @@ tion; they shall decide in individual cases whether leaving land fallow is to be
 
 Federal Act
 
-Chapter 3:
+Chapter 3
 
 Information Systems
 
@@ -3824,13 +3850,13 @@ produce primary products, and data on farms and livestock.
 cies or people or pass on the data to them:
 a.
 
-the Federal Food Safety and Veterinary Office (FSVO)198: to ensure food
+the Federal Food Safety and Veterinary Office (FSVO)202: to ensure food
 safety, food hygiene, fodder safety, animal welfare and animal protection
 and faultless primary production;
 
 b.
 
-the Federal Office of Public Health (FOPH)199: to ensure food safety, food
+the Federal Office of Public Health (FOPH)203: to ensure food safety, food
 hygiene and protection against fraudulent misrepresentation;
 
 c.
@@ -3867,18 +3893,18 @@ monitoring procedures in accordance with this Act and for evaluating the results
 The information is intended in particular for verification of direct payments.
 2 The FOAG’s information system is part of the common central information system
 
-operated by the FOAG, the FSVO and the FOPH200 for the entire food chain and
+operated by the FOAG, the FSVO and the FOPH204 for the entire food chain and
 with the aim of ensuring food safety, fodder safety, animal welfare, animal protection and faultless primary production.
 3 The FOAG’s information system contains personal data including:
 
-198
+202
 
 The name of this administrative unit was changed on 1 Jan. 2014 by Art. 16 para. 3 of the
-Publications Ordinane of 17 November 2004 (SR 170.512.1). This change has been made
-throughout the text.
-199 Relates to the previous Food Safety Division at the FOPH, which became part of the
+Publications Ordinance of 17 November 2004 (SR 170.512.1). This change has been
+made throughout the text.
+203 Relates to the previous Food Safety Division at the FOPH, which became part of the
 FSVO on 1 Jan. 2014.
-200 Relates to the previous Food Safety Division at the FOPH, which became part of the
+204 Relates to the previous Food Safety Division at the FOPH, which became part of the
 FSVO on 1 Jan. 2014.
 
 53
@@ -3904,7 +3930,7 @@ the FSVO: to ensure food safety, food hygiene, fodder safety, animal welfare and
 
 b.
 
-the FOPH201: to ensure food safety, food hygiene and protection against
+the FOPH205: to ensure food safety, food hygiene and protection against
 fraudulent misrepresentation;
 
 c.
@@ -3925,7 +3951,7 @@ the FSVO: to ensure food safety, food hygiene, fodder safety, animal welfare and
 
 b.
 
-the FOPH202: to ensure food safety, food hygiene and protection against
+the FOPH206: to ensure food safety, food hygiene and protection against
 fraudulent misrepresentation;
 
 c.
@@ -3962,15 +3988,15 @@ tive tasks assigned to the federal and cantonal authorities under the terms of t
 for regional executive tasks.
 3 Access and use of the data are covered by the provisions of the Federal Act of 5
 
-October 2007203on Geographical Information.
+October 2007207on Geographical Information.
 
-201
+205
 
 Relates to the previous Food Safety Division at the FOPH, which became part of the
 FSVO on 1 Jan. 2014.
-202 Relates to the previous Food Safety Division at the FOPH, which became part of the
+206 Relates to the previous Food Safety Division at the FOPH, which became part of the
 FSVO on 1 Jan. 2014.
-203 SR 510.62
+207 SR 510.62
 
 54
 
@@ -4050,7 +4076,7 @@ h.
 
 archiving.
 
-Chapter 4:
+Chapter 4
 
 Intellectual Property
 
@@ -4058,9 +4084,9 @@ Art 165h
 1 With the exception of copyright, all rights concerning intangible goods produced
 
 by persons employed by the FOAG or by the research institutes under the terms of
-the Federal Personnel Act of 24 March 2000204, as part of their official tasks, belong
+the Federal Personnel Act of 24 March 2000208, as part of their official tasks, belong
 to the Confederation.
-204
+208
 
 SR 172.220.1
 
@@ -4080,9 +4106,9 @@ those who own the rights.
 
 and 2 must receive an appropriate share of any profit accruing from their commercialisation.
 
-Title 8:
+Title 8
 Rights of Appeal, Administrative Measures and Criminal Provisions
-Chapter 1: Rights of Appeal
+Chapter 1 Rights of Appeal
 Art. 166
 
 General
@@ -4094,9 +4120,9 @@ organisations and businesses under Article 180.
 
 courts of the last instance concerning the application of this Act and the provisions
 for its implementation may be filed with the Federal Administrative Court; this does
-not apply to cantonal rulings concerning structural improvements. 205
+not apply to cantonal rulings concerning structural improvements. 209
 2bis Before the Federal Administrative Court issues a decision on an objection concerning the import, export or circulation of plant protection substances, it shall
-consult the assessment boards involved in the pre-court procedure.206
+consult the assessment boards involved in the pre-court procedure.210
 3 The federal office responsible is entitled to take legal proceedings under the provi-
 
 sions of cantonal and federal law against orders issued by the cantonal authorities as
@@ -4104,22 +4130,22 @@ part of the application of this Act and the provisions for its implementation.
 4 The cantonal authorities shall give notice of its rulings immediately and without
 charge to the federal office responsible. The Federal Council may allow exceptions.
 
-Art. 167207
+Art. 167211
 Art. 168
 
 Opposition procedure
 
 In its implementation legislation, the Federal Council may include an opposition
 procedure against decisions of the court of first instance.
-205
+209
 
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-206 Inserted by Annex No II 4 of the Federal Chemicals Act of 15 Dec. 2000
+210 Inserted by Annex No II 4 of the Federal Chemicals Act of 15 Dec. 2000
 (AS 2004 4763; BBl 2000 687). Amended by Annex No 125 of the Federal Act of 17
 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007
 (AS 2006 2197; BBl 2001 4202).
-207 Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
+211 Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
 56
@@ -4128,7 +4154,7 @@ June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007
 
 Federal Act
 
-Chapter 2:
+Chapter 2
 
 Administrative Measures
 
@@ -4167,12 +4193,12 @@ g.
 
 confiscation of goods;
 
-h.208 payment of a penalty not exceeding 10,000 francs.
+h.212 payment of a penalty not exceeding 10,000 francs.
 2 If products are put into circulation unlawfully or subsidies are applied for or re-
 
 ceived unlawfully, a payment may be demanded corresponding to, at the most, the
 total amount received for circulating products unlawfully or the total amount of
-subsidies applied for or received unlawfully.209
+subsidies applied for or received unlawfully.213
 3 In order to restore the lawful position, the following measures may be taken in
 
 addition:
@@ -4191,7 +4217,7 @@ the potential risks of products;
 
 d.
 
-neutralisation, withdrawal or destruction of products.210
+neutralisation, withdrawal or destruction of products.214
 
 Art. 170
 
@@ -4203,14 +4229,14 @@ implementing provisions or rulings based thereon.
 2 The reduction or refusal applies at least for those years in which the applicant has
 
 been in infringement.
-208
+212
 
 Inserted by No I of the Federal Act of 20 June 2003 (AS 2003 4217; BB1 2002 4721
 7234). Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BB1 6337).
-209 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+213 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
-210 Inserted by No I of the Federal Act of 22. Juni 2007 (AS 2007 6095; BBl 2006 6337).
+214 Inserted by No I of the Federal Act of 22 June 2007 (AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
@@ -4220,9 +4246,9 @@ Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 
 Agriculture
 
-2bis In the event of non-compliance with the provisions of legislation on the protection of waters, the environment and animal welfare relating to agricultural production, reductions or withdrawal may be extended to all types of direct payments. 211
+2bis In the event of non-compliance with the provisions of legislation on the protection of waters, the environment and animal welfare relating to agricultural production, reductions or withdrawal may be extended to all types of direct payments. 215
 3 The Federal Council shall stipulate reductions in the case of an infringement of
-regulations on direct payments and arable farming.212
+regulations on direct payments and arable farming.216
 
 Art. 171
 
@@ -4235,44 +4261,42 @@ of the subsidies.
 2 Subsidies or financial advantages that have been granted wrongly shall be repaid or
 
 deducted regardless of the application of criminal provisions.
-Art. 171a213
+Art. 171a217
 
 Contra transactions by dominant undertakings
 
 1 Reciprocal transactions by dominant undertakings in the market for agricultural
 
 produce and aids to production in which the signing of a contract is made conditional on the purchase of goods and services at disproportionate prices are unlawful
-under Article 7 of the Cartel Act of 6 October 1995214 and are subject to sanctions
+under Article 7 of the Cartel Act of 6 October 1995218 and are subject to sanctions
 Article 49a or 50 of the same Act.
 2 A price is considered disproportionate in accordance with paragraph 1 if it differs
 
 considerably from the price of comparable goods or services in the regions covered
 by the Agreement between the Swiss Confederation and the European Community
-on Trade in Agricultural Products of 21 June 1999215.
-3 Articles 8 and 31 of the Cartel Act of 6 October 1995
-
-do not apply in procedures
+on Trade in Agricultural Products of 21 June 1999219.
+3 Articles 8 and 31 of the Cartel Act of 6 October 1995 do not apply in procedures
 conducted by the Competition Commission relating to paragraph 1.
 
-Chapter 3:
+Chapter 3
 
 Criminal Provisions
 
-Art. 172216
+Art. 172220
 
 Misdemeanours and felonies
 
-1 Any person who unlawfully uses a label of origin or a geographical indication
+1 Any person who unlawfully uses a designation of origin or a geographical indica-
 
-protected under Article 16 or a classification or label under Article 63 shall on
+tion protected under Article 16 or a classification or label under Article 63 shall on
 complaint be liable to a custodial sentence not exceeding one year or to a monetary
 penalty. In relation to classification and labelling under Article 63, monitoring
-211
-212
-213
-214
 215
 216
+217
+218
+219
+220
 
 58
 
@@ -4296,7 +4320,7 @@ the cantons also have the right to file a complaint.
 2 Any person suspected of committing an offence for commercial gain shall be
 
 prosecuted ex officio, and shall be liable to a custodial sentence not exceeding five
-years or a monetary penalty. A custodial sentence must be combined with a monetary penalty.217
+years or a monetary penalty. A custodial sentence must be combined with a monetary penalty.221
 Art. 173
 
 Contraventions
@@ -4304,11 +4328,11 @@ Contraventions
 1 Unless the offence carries a more severe penalty under a different provision, a
 
 person who wilfully commits any of the following acts shall be liable to a fine not
-exceeding 40,000 francs:218
-a.219 violates or makes unpermitted use of the common identity devised by the
+exceeding 40,000 francs:222
+a.223 violates or makes unpermitted use of the common identity devised by the
 Confederation under Article 12 paragraph 3;
-abis 220 infringes the labelling regulations that have been issued or recognised under Article 14 paragraph 1 letters a-c, e and f and Article 15;
-ater.221breaches the regulations on the use of official marks under Article 14 paragraph 4;
+abis 224 infringes the labelling regulations that have been issued or recognised under Article 14 paragraph 1 letters a-c, e and f and Article 15;
+ater.225breaches the regulations on the use of official marks under Article 14 paragraph 4;
 b.
 
 infringes the regulations issued under Article 18 paragraph 1 on the declaration of goods produced using methods that are banned in Switzerland;
@@ -4318,16 +4342,16 @@ c.
 refuses, falsifies or provides incomplete information when data is collected
 under Article 27 or Article 185;
 
-cbis 222 fails to meet the requirements of Article 27a paragraph 1 or fails to comply
+cbis 226 fails to meet the requirements of Article 27a paragraph 1 or fails to comply
 with a permit requirement or measures ordered under Article 27a paragraph
 2;
 
-217
-218
-219
-220
 221
 222
+223
+224
+225
+226
 
 d.
 
@@ -4339,7 +4363,7 @@ produces or sells milk or dairy products in breach of the regulations or orders 
 
 Third sentence inserted by No I of the Federal Act of 22 March 2013, in force since
 1 Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-Amended by No I of the Federal Act of 22. Juni 2007, in force since 1 Jan. 2008
+Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
 Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
@@ -4356,29 +4380,29 @@ Inserted by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 
 Agriculture
 
-f.223 plants vines without a permit, fails to comply with provisions on classification or fails to fulfil his or her obligations concerning trade in wine;
+f.227 plants vines without a permit, fails to comply with provisions on classification or fails to fulfil his or her obligations concerning trade in wine;
 g.
 
 infringes regulations on artificial insemination under Article 145;
 
-gbis 224 fails to comply with the provisions on the import of breeding animals,
+gbis 228 fails to comply with the provisions on the import of breeding animals,
 sperm, ova and embryos under Article 146;
-gter 225 infringes the regulations on the breeding, import or circulation of genetically modified livestock according to Article 146a;
-gquater 226 infringes the preventive measures issued under Article 148a;
+gter 229 infringes the regulations on the breeding, import or circulation of genetically modified livestock according to Article 146a;
+gquater 230 infringes the preventive measures issued under Article 148a;
 h.
 
 infringes the regulations on the protection of commercial crops under Articles 151, 152 or 153;
 
-i.227 fails to comply with the instructions for use under Article 159 paragraph 2 or
+i.231 fails to comply with the instructions for use under Article 159 paragraph 2 or
 the regulations on use under Article 159a;
-k.228 produces, imports, stocks, transports, circulates, sells or recommends aids to
+k.232 produces, imports, stocks, transports, circulates, sells or recommends aids to
 production that are subject to mandatory approval (Article 160), uses antibiotics and similar substances to enhance performance in livestock or fails to
 register their use for therapeutic purposes (Article 160 paragraph 8);
-kbis 229 produces, imports, stocks, transports, circulates, sells or recommends aids
+kbis 233 produces, imports, stocks, transports, circulates, sells or recommends aids
 to production without being approved or registered with the relevant authority;
-kter 230 infringes the regulations on labelling and packaging of aids to production
+kter 234 infringes the regulations on labelling and packaging of aids to production
 issued under Article 161;
-kquater 231 imports, stocks, transports, circulates, sells or recommends banned aids
+kquater 235 imports, stocks, transports, circulates, sells or recommends banned aids
 to production (Article 159a);
 l.
 
@@ -4387,15 +4411,15 @@ in a catalogue of plant varieties (Article 162);
 
 m. fails to comply with the safety distances set out in Article 163;
 n.
-223
-224
-225
-226
 227
 228
 229
 230
 231
+232
+233
+234
+235
 
 60
 
@@ -4434,7 +4458,7 @@ fine not exceeding. 10,000 francs.
 3 Unless the offence carries a more severe a person who wilfully commits any of the
 
 following acts shall be liable to a fine not exceeding. 5,000 francs:
-a.232 …
+a.236 …
 b.
 
 fails to comply with a provision on implementation whose contravention is
@@ -4448,7 +4472,7 @@ Art. 174
 Associations and legal entities
 
 If the offence has been committed by a legal entity or a group of persons, Articles 6
-and 7 of the Federal Act of 22 March 1974233 on Administrative Criminal Law
+and 7 of the Federal Act of 22 March 1974237 on Administrative Criminal Law
 apply.
 Art. 175
 
@@ -4459,23 +4483,23 @@ Prosecution
 
 goods shall be prosecuted and be liable to the penalties under the legislation on
 customs tariffs. The authorities may not proceed with a prosecution in particularly
-minor cases of violation concerning the use of import quotas for agricultural products.234
+minor cases of violation concerning the use of import quotas for agricultural products.238
 3 If an act simultaneously constitutes an offence under paragraph 2 and an offence
 
 prosecuted by the Federal Customs Administration, the penalty for the more serious
-offence applies; the penalty may be raised accordingly.235
+offence applies; the penalty may be raised accordingly.239
 Art. 176
 
 Exclusion of Articles 37-39 of the Subsidies Act
 
-Articles 37-39 of the Federal Subsidies Act of 5 October 1990236 on contraventions,
+Articles 37-39 of the Federal Subsidies Act of 5 October 1990240 on contraventions,
 fraudulent acquisition of an advantage and prosecution do not apply.
 
-232
-233
-234
-235
 236
+237
+238
+239
+240
 
 Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -4492,8 +4516,8 @@ SR 616.1
 
 Agriculture
 
-Title 9:
-Chapter 1:
+Title 9
+Chapter 1
 
 Final Provisions
 Implementation
@@ -4509,7 +4533,7 @@ insofar as responsibility is not assigned by law to another agency.
 
 or administrative to the EAER or to one of its departments or to subordinate federal
 agencies.
-Art. 177a237
+Art. 177a241
 
 International agreements
 
@@ -4521,7 +4545,7 @@ ture independently, with the exception of agreements on trade in agricultural pr
 conclude agreements of a technical nature with foreign agricultural authorities,
 public research institutions or international organisations regarding in particular:
 
-237
+241
 
 62
 
@@ -4544,7 +4568,7 @@ conditions and obligations concerning the sale or purchase of genetic resources 
 
 e.
 
-the recognition of labels of origin relating to agricultural produce;
+the recognition of designations of origin relating to agricultural produce;
 
 f.
 
@@ -4565,7 +4589,7 @@ Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 
 Federal Act
 
-Art. 177b238
+Art. 177b242
 
 Commercial services
 
@@ -4607,7 +4631,7 @@ Council shall do so as a temporary measure.
 
 fined basic data, record the necessary land and how it is used as well as the other
 necessary objects in the geographical information system in accordance with Article
-165e and calculate the subsidies for each farm on the basis of these data.239
+165e and calculate the subsidies for each farm on the basis of these data.243
 Art. 179
 
 General supervision by the Confederation
@@ -4628,11 +4652,11 @@ order to implement the Act or set up appropriate organisations to do so.
 
 the authorities. The tasks and powers transferred to them must be detailed by the
 
-238
+242
 
 Inserted by Annex No 5 of the Federal Act of 18 June 2010, in force since 1 Jan. 2011
 (AS 2010 5003; BBl 2009 7207).
-239 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+243 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
 63
@@ -4653,11 +4677,11 @@ Controls
 
 1 The agencies responsible for implementation shall regulate the necessary control
 
-measures and data collection as required for implementing this Act, its implementing provisions or the rulings based thereon.240
+measures and data collection as required for implementing this Act, its implementing provisions or the rulings based thereon.244
 1bis The Federal Council may draw up regulations in order to ensure that, for the
 implementation of this Act and of other legislation on agriculture, control activities
 are uniform, standardised and complementary and that the necessary information is
-exchanged among the control agencies responsible.241
+exchanged among the control agencies responsible.245
 2 Individuals, businesses or organisations that prompt the need for controls through
 
 their unlawful conduct, or hinder or prevent controls are liable for any costs incurred.
@@ -4680,19 +4704,19 @@ control analyses;
 
 d.
 
-fodder controls.242
+fodder controls.246
 
 5 It may stipulate that the importer has to pay for special controls owing to known or
-new risks in connection with certain aids to agricultural production or plants.243
+new risks in connection with certain aids to agricultural production or plants.247
 6 It may stipulate further charges insofar as Switzerland has undertaken to levy such
 
-charges under the terms of an international agreement.244
+charges under the terms of an international agreement.248
 
-240
-241
-242
-243
 244
+245
+246
+247
+248
 
 64
 
@@ -4711,14 +4735,14 @@ Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 
 Federal Act
 
-Art. 182245
+Art. 182249
 
 Prosecution of infringements
 
 1 The Federal Council shall coordinate the implementation of the Foodstuffs Act of
 
-9 October 1992246, the Customs Tariff Act of 18 March 2005247 and this Act; in
-addition it may require the Federal Tax Administration to pass on information.248
+9 October 1992250, the Customs Tariff Act of 18 March 2005251 and this Act; in
+addition it may require the Federal Tax Administration to pass on information.252
 2 The Federal Council shall set up a central office to investigate infringements
 
 concerning:
@@ -4734,7 +4758,7 @@ c.
 
 declaration of origin and production methods.
 
-Art. 183249
+Art. 183253
 
 Mandatory provision of information
 
@@ -4743,7 +4767,7 @@ requested in particular, as well as presenting proof and handing it over for exa
 the rulings based thereon; moreover, every individual must allow inspectors access
 to the business and to commercial and storage premises, to inspect the accounts and
 correspondence and to take samples.
-Art. 184250
+Art. 184254
 
 Administrative assistance between the authorities
 
@@ -4751,20 +4775,20 @@ The FOAG and the federal, cantonal and local authorities shall provide mutual
 support and exchange all the information required for fulfilling their tasks.
 Art. 185
 
-Data on implementation, monitoring and assessments251
+Data on implementation, monitoring and assessments255
 
 1 In order to create the essential basis for implementing the Act and for monitoring
 
 its effect, the Confederation shall collect and record data on certain sectors and on
 individual businesses concerning:
 
-245
-246
-247
-248
 249
 250
 251
+252
+253
+254
+255
 
 a.
 
@@ -4803,8 +4827,8 @@ Amended by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 Agriculture
 
 1bis It shall monitor the economic, ecological and social situation in the agricultural
-sector and the public services provided by agriculture.252
-1ter It shall assess the effectiveness of the measures under this Act.253
+sector and the public services provided by agriculture.256
+1ter It shall assess the effectiveness of the measures under this Act.257
 2 The Federal Council may issue directives in order to harmonise data collection and
 
 data recording and to standardise statistics on agriculture.
@@ -4814,7 +4838,7 @@ to collect data and keep a register. Remuneration is paid for this service.
 4 The federal agency responsible may process the data collected for statistical pur-
 
 poses.
-5 and 6 …254
+5 and 6 …258
 
 Art. 186
 
@@ -4823,35 +4847,35 @@ Advisory committee
 The Federal Council shall set up a standing advisory committee comprising at the
 most 15 members who advise the Council on the implementation of this Act.
 
-Chapter 2:
+Chapter 2
 
 Transitional Provisions
 
 Art. 187
 
-Transitional provisions to the Federal Act on Agriculture255
+Transitional provisions to the Federal Act on Agriculture259
 
 1 The provisions that have been repealed remain applicable to all facts occurring
 
 during their period of validity, with the exception of procedural regulations.
-2–9 …256
+2–9 …260
 10 The
 
 requirement regarding proof of ecological performance under Article 70
 paragraph 2 comes into force five years at the latest after this Act comes into force.
-11–13 …257
+11–13 …261
 14 The Federal Council shall stipulate requirements concerning the repayment of the
 loan to the joint organisation under Article 1 paragraph 2 of the Cheese Marketing
-Act of 27 June 1969258. The Departments and Offices designated by the Federal
+Act of 27 June 1969262. The Departments and Offices designated by the Federal
 Council are authorised to issue instructions to the joint organisation regarding the
-252
-253
-254
-
-255
 256
 257
 258
+
+259
+260
+261
+262
 
 66
 
@@ -4859,7 +4883,7 @@ Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Inserted by No I of the Federal Act of 22. Juni 2007 (AS 2007 6095; BBl 2006 6337).
+Inserted by No I of the Federal Act of 22 June 2007 (AS 2007 6095; BBl 2006 6337).
 Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Inserted by No III of the Federal Act of 24 March 2000 on the repeal of the Grain Act, in
@@ -4881,40 +4905,40 @@ organisation. The Federal Council shall ensure that no proceeds from the liquida
 go to the sponsors of the joint organisation; it shall also decide what proportion of
 the share capital must be repaid.
 15 Article 55 comes into force only when the repeal of the Grain Act of 20 March
-1959259 comes into force.
+1959263 comes into force.
 
-Art. 187a260
-Art. 187b261
+Art. 187a264
+Art. 187b265
 
 Transitional provisions to the Amendment 20 June 2003
 
-1–4 …262
+1–4 …266
 5 Article 138 comes into force only when the new Vocational and Professional
 
-Education and Training Act of 13 December 2002263 comes into force.
-6 and 7 …264
-8 …265
+Education and Training Act of 13 December 2002267 comes into force.
+6 and 7 …268
+8 …269
 
-Art. 187c266
+Art. 187c270
 
 Transitional provisions to the Amendment of 22 June 2007
 
 1 Wine produced in and before 2007 may be processed and labelled under the cur-
 
 rent legislation. It may be sold to consumers until supplies are exhausted.
-2 …267
+2 …271
 
-259
-260
-
-261
-262
 263
 264
-265
 
+265
 266
 267
+268
+269
+
+270
+271
 
 This law was repealed on 1 July 2001.
 Inserted by No III of the Federal Act of 24 March 2000 on the Repeal of the Grain Act
@@ -4941,7 +4965,7 @@ Repealed by No I of the Federal Act of 22 March 2013, with effect from 1 Jan. 20
 
 Agriculture
 
-Art. 187d268
+Art. 187d272
 
 Transitional provisions to the Amendment of 22 March 2013
 
@@ -4953,7 +4977,7 @@ consumers and the environment in comparison with standard agricultural products
 and aids to production. On the basis of the method presented, the Federal Council
 shall draw up a cost-effectiveness balance sheet for Switzerland of the genetically
 modified plants that exist when the amended version of this Act of 22 March
-2013269 comes into force.
+2013273 comes into force.
 2 In consultation with the cantons and the relevant sectors, the Federal Council shall
 
 set out the aims and strategies for recognising and monitoring resistance to antibiotics and the reduction of the use of antibiotics by the end of 2014.
@@ -4976,27 +5000,27 @@ current scientific knowledge.
 
 the aims mentioned in paragraph 2 have been achieved and, if necessary, take corresponding measures.
 
-Chapter 3:
+Chapter 3
 
 Referendum and Commencement
 
 Art. 188
-1 This Act is subject to an optional referendum .
+1 This Act is subject to an optional referendum.
 2 The Federal Council decides on the commencement date.
-3 Articles 40–42 apply until 31 December 2008.270
+3 Articles 40–42 apply until 31 December 2008.274
 
-Commencement date:271 1 Jan. 1999
+Commencement date:275 1 Jan. 1999
 Articles 28–45 and Annex letters l–n: 1 May 1999
 Article 160 paragraph 7 and Annex No 7: 1 Aug. 1999
 
-268
+272
 
 Inserted by No I of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-269 BBl 2013 …
-270 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
+273 BBl 2013 …
+274 Amended by No I of the Federal Act of 22 June 2007, in force since 1 Jan. 2008
 (AS 2007 6095; BBl 2006 6337).
-271 Federal Council Decree of 7 Dec. 1998
+275 Federal Council Decree of 7 Dec. 1998
 
 68
 
@@ -5009,68 +5033,69 @@ Repeal and modification of prior legislation
 Repeal of prior legislation
 The following are repealed:
 
-272
-273
-274
-
-275
 276
 277
 278
+
 279
 280
 281
+282
+283
+284
+285
 
 a.
 
-the Federal Decree of 20 June 1939272 on the assurance of a federal contribution to the cantons of Schwyz and Glarus for the construction of the
+the Federal Decree of 20 June 1939276 on the assurance of a federal contribution to the cantons of Schwyz and Glarus for the construction of the
 Pragelstrasse between Hinterthal and Vorauen;
 
 b.
 
-the Federal Decree of 25 September 1941273 on the assurance of a federal
+the Federal Decree of 25 September 1941277 on the assurance of a federal
 contribution to the canton of St. Gallen for the improvement of the Rhine
 plain;
 
 c.
 
-the Federal Agriculture Act of 3 October 1951274; subject to Article 187 paragraph 7 of this Act;
+the Federal Agriculture Act of 3 October 1951278; subject to Article 187 paragraph 7 of this Act;
 
 d.
 
-the Federal Act of 14 December 1979275 on Subsidies for Farming under
+the Federal Act of 14 December 1979279 on Subsidies for Farming under
 Difficult Conditions;
 
 e.
 
-the Federal Decree of 28 March 1952276 on Federal Subsidies for Improvements to Avert Natural Disasters;
+the Federal Decree of 28 March 1952280 on Federal Subsidies for Improvements to Avert Natural Disasters;
 
 f.
 
-the Federal Act of 23 March 1962277 on Investment Loans and Financial Assistance to Farmers;
+the Federal Act of 23 March 1962281 on Investment Loans and Financial Assistance to Farmers;
 
 g.
 
-the Sugar Decree of 23 June 1989278;
+the Sugar Decree of 23 June 1989282;
 
 h.
 
-the Federal Decree of 19 June 1992279 on the Wine Industry;
+the Federal Decree of 19 June 1992283 on the Wine Industry;
 
 i.
 
-the Federal Livestock Sales Act of 15 June 1962280; subject to Article 187
+the Federal Livestock Sales Act of 15 June 1962284; subject to Article 187
 paragraph 9 of this Act;
 
 k.
 
-the Federal Act of 28 June 1974281 on Contributions to Costs for Livestock
+the Federal Act of 28 June 1974285 on Contributions to Costs for Livestock
 Farmers in Upland and Mountain Areas;
 
 [BS 4 1056]
 [BS 4 1002]
-[AS 1953 1073, 1962 1144 art. 14, 1967 722, 1968 92, 1971 1465 Schl- and UeB X. Tit.
-art. 6 No 7, 1974 763, 1977 2249 No I 921 942 931, 942, 1979 2058, 1982 1676
+[AS 1953 1073, 1962 1144 art. 14, 1967 722, 1968 92, 1971 1465 Final and Transitional
+Provisions X. Tit. art. 6 No 7, 1974 763, 1977 2249 No I 921 942 931, 942, 1979 2058,
+1982 1676
 Annex No 6, 1988 640, 1989 504 art. 33 letter c, 1991 362 No II 51 857
 Annex No 25 2611, 1992 1860 art. 75 No 5 1986 art. 36 para 1, 1993 1410 art. 92 No 4
 1571 2080 Annex No 11, 1994 28, 1995 1469 art. 59 1837 3517 No I 2,
@@ -5092,29 +5117,29 @@ No II 2, 1997 1190 No II 3]
 
 Agriculture
 
-the Milk Decree of 29 September 1953282;
+the Milk Decree of 29 September 1953286;
 
 l.
 
-m. the Dairy Farming Decree of 16 December 1988283;
+m. the Dairy Farming Decree of 16 December 1988287;
 n.
 
-the Cheese Marketing Act of 27 June 1969284;
+the Cheese Marketing Act of 27 June 1969288;
 
 o.
 
-the Federal Act of 21 December 1960285 on Protected Product Prices and the
+the Federal Act of 21 December 1960289 on Protected Product Prices and the
 Price Compensation Fund for Eggs and Egg Products.
 
 Amendment of Current Legislation
-…286
+…290
 
-282
-
-283
-284
-285
 286
+
+287
+288
+289
+290
 
 70
 
