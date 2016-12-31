@@ -1,76 +1,62 @@
 ---
 jurisdiction: "VS"
 number: "935.304"
-title: "Beschluss betreffend die Kosten der freiwilligen Vorbereitungskurse, des Intensivtrainings und der obligatorischen Prüfung im Bereich der Beherbergung und der Bewirtung"
+title: "Beschluss betreffend die Kosten der freiwilligen Vorbereitungskurse und der obligatorischen Prüfung im Bereich der Beherbergung und der Bewirtung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/97609/fr"
+version: "2017-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.304/versions/2266/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19165"
-format: "pdf"
+format: "lexwork"
 ---
 
 935.304
--1-
 
-Arrêté
-fixant les finances des cours préparatoires
-facultatifs, du training intensif et de l'examen
-obligatoire dans le domaine de l'hébergement et de
-la restauration
-du 25 avril 2005
+Arrêté<br>fixant les finances des cours préparatoires facultatifs et de l'examen obligatoire dans le domaine de l'hébergement et de la restauration
+
+du 07.12.2016 (état 01.01.2017)
+
 Le Conseil d'Etat du canton du Valais
-vu l'article 16 de l'ordonnance concernant la loi sur l'hébergement, la
-restauration et le commerce de détail de boissons alcoolisées du 3 novembre
-2004;
-sur la proposition du département de l'économie, des institutions et de la
-sécurité,
+
+vu l'article 16 de l'ordonnance concernant la loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées du 3 novembre 2004;
+
+sur la proposition du Département de l’économie, de l’énergie et du territoire,
+
 arrête:
-Article unique
-1
-Les finances d'inscription et les frais d'écolage relatifs aux cours
-préparatoires facultatifs, au training intensif et à l'examen obligatoire pour
-l'obtention de l'attestation d'examen sont fixés comme suit:
-Finances d'inscription
-Cours préparatoires facultatifs
-1300 francs
-Training intensif
-700 francs
-Examen obligatoire et documentation
-1500 francs
-Finances d'inscription aux cours préparatoires /
-examen obligatoire (par modules)
-Module L (LHR, LFalc, hygiène, prévention, etc.)
-450 francs
-Module C (comptabilité/gestion et organisation)
-350 francs
-Module D (assurances sociales, droit du travail, etc.)
-500 francs
-Examen obligatoire et documentation (par module)
-500 francs
-Finances d'inscription au training intensif (par modules)
-Module L (LHR, LFalc, hygiène, prévention, etc.)
-150 francs
-Module C (comptabilité/gestion et organisation)
-250 francs
-Module D (assurances sociales, droit du travail, etc.)
-300 francs
-Finances d'examen (par modules, en cas de répétition)
-Module L (LHR, LFalc, hygiène, prévention)
-200 francs
-Module C (comptabilité/gestion et organisation)
-200 francs
-Module D (assurances sociales, droit du travail, etc.)
-200 francs
-2
-Ces finances d'inscription ne sont pas remboursables en cas de désistement
-moins de deux semaines avant le début des cours ou la date de l'examen.
-3
-Le présent arrêté sera publié au Bulletin officiel pour entrer en vigueur,
-rétroactivement, au 1er janvier 2005.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 25 avril 2005.
 
-935.304
--2Le président du Conseil d'Etat: Jean-René Fournier
-Le chancelier d'Etat: Henri v. Roten
+###### Art. 1
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> Les finances d'inscription et les frais d'écolage relatifs aux cours préparatoires facultatifs (cours théorique et training intensif) et à l’examen cantonal obligatoire dans le domaine de l'hébergement et de la restauration sont fixés comme suit:
+
+- a) finances d'inscription:
+  -  cours théorique
+  -  training intensif
+  -  examen obligatoire et documentation
+  -  examen obligatoire et documentation (par module)
+- b) finances d'inscription au cours théorique (par module):
+  -  module L (LHR, LFalc, hygiène, prévention, etc.)
+  -  module C (comptabilité/gestion et organisation)
+  -  module D (assurances sociales, droit du travail, etc.)
+- c) finances d'inscription au training intensif (par module):
+  -  module L (LHR, LFalc, hygiène, prévention, etc.)
+  -  module C (comptabilité/gestion et organisation)
+  -  module D (assurances sociales, droit du travail, etc.)
+- d) finances d'examen en cas de répétition (par module):
+  -  module L (LHR, LFalc, hygiène, prévention)
+  -  module C (comptabilité/gestion et organisation)
+  -  module D (assurances sociales, droit du travail, etc.)
+
+<sup>2</sup> Ces finances d'inscription ne sont pas remboursables en cas de désistement moins de deux semaines avant le début des cours ou la date de l'examen.
+
+RCV BO/Abl. 51/2016
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 07.12.2016 | 01.01.2017 | Acte législatif | première version | BO/Abl. 51/2016 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 07.12.2016 | 01.01.2017 | première version | BO/Abl. 51/2016 |
