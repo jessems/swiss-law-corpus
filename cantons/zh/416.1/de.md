@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "416.1"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/121796/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/121798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22000"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a. die Absolvierung einer berufsbezogenen, nicht staatlich anerkannten Ausbildun
 mindestens drei Jahren,
 b. eine vierjährige Erwerbstätigkeit nach erfüllter Schulpflicht ohne
 gleichzeitige Ausbildung.
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 1
 
@@ -149,7 +149,7 @@ dung im Ausland werden Beiträge ausgerichtet, sofern diese an einer Weiterbildu
 staatlichen oder staatlich anerkannten universitären Hochschule oder im Ausland
 Fachhochschule erfolgt.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 3
 
@@ -249,7 +249,7 @@ anderen Studienfach erworben werden kann als der Bachelor.
 Master eines gestuften Ausbildungsganges, so gilt der Master als erster
 ordentlicher Abschluss.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 5
 
@@ -346,7 +346,7 @@ Elternteils einer Person in Ausbildung gilt
 1. als Ehepartnerin bzw. Ehepartner dieses Elternteils
 2. als Stiefelternteil der Person in Ausbildung.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 7
 
@@ -425,7 +425,7 @@ dungsbedingten Kosten wird ein nach Ausbildungsstand abgestufter,
 pauschalierter Grundbetrag festgelegt (Ziff. 1.1–1.3 Anhang).
 2 Zuschläge werden gemäss den §§ 35–40 gewährt.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 9
 
@@ -524,7 +524,7 @@ e. gemeinnützige Zuwendungen, soweit sie Fr. 300 übersteigen.
 Zusatzleistungen zur AHV und IV hinzugerechnet, welche die Eltern
 während der Bemessungsperiode für sich und die mit ihnen zusammenlebenden Kinder beziehen.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 11
 
@@ -620,7 +620,7 @@ a. das 25. Altersjahr vollendet hat oder
 b. während mindestens zweier Jahre aufgrund eigener Erwerbstätigkeit finanziell unabhängig war und dabei mit Ausnahme berufsbegleitender Weiterbildungen nicht in Ausbildung stand.
 3 § 2 Abs. 2 und 3 gelten sinngemäss.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 13
 
@@ -703,7 +703,7 @@ oder
 b. die Bildung von Rückstellungen vor Beginn der Ausbildung zumutbar gewesen wäre.
 2 § 43 Abs. 2 gilt sinngemäss.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 15
 
@@ -795,7 +795,7 @@ vereinbart, bevor diese oder dieser gemahnt wurde, so ist der Verzugszins ab Zus
 5 Gerät die Schuldnerin oder der Schuldner mit der Ratenzahlung
 in Verzug, wird die gesamte Schuld zur Rückzahlung fällig.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 17
 
@@ -880,12 +880,8 @@ sinngemäss.
 Gesuches zugesprochen.
 2 Die gesuchstellende Person ist verpflichtet, sämtliche für die Gewährung von Ausbildungsbeiträgen erheblichen Umstände wahrheitsgetreu mitzuteilen und die nötigen Belege zur Verfügung zu stellen.
 3 Ist die Person in Ausbildung minderjährig, sind die Eltern verantwortlich.9
-§ 80. 1 Als Verwaltungsbehörden des Kantons und der Gemeinde Auskunftsim Sinn von § 19 Abs. 2 des Bildungsgesetzes2 gelten insbesondere das pflicht der
-kantonale Steueramt und die Steuerbehörden der Gemeinden. Sie Behörden
-haben dem Amt für Jugend und Berufsberatung die zur Prüfung der
-Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden Personen bekannt zu geben.
 
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 19
 
@@ -893,12 +889,15 @@ Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden
 
 Stipendienverordnung
 
-2 Kann die Person in Ausbildung die Steuererklärung und -belege
-ihrer Eltern nicht selber beschaffen, fordert das Amt die Eltern direkt
-auf, die entsprechenden Unterlagen einzureichen, mit der Androhung,
-dass die entsprechenden Auskünfte im Weigerungsfall gestützt auf § 19
-Abs. 2 des Bildungsgesetzes2 direkt bei den Steuerbehörden eingeholt
-werden müssten.
+Auskunftspflicht der
+Behörden
+
+§ 80. 1 Als Verwaltungsbehörden des Kantons und der Gemeinde
+im Sinn von § 19 Abs. 2* des Bildungsgesetzes2 gelten insbesondere das
+kantonale Steueramt und die Steuerbehörden der Gemeinden. Sie
+haben dem Amt für Jugend und Berufsberatung die zur Prüfung der
+Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden Personen bekannt zu geben.
+2 . . .13
 
 Eingabestelle
 
@@ -910,8 +909,8 @@ Eingabefrist
 2 Ein Wiederholungsgesuch muss sie vor Beginn des neuen Ausbildungsjahres einreichen.
 3 Der Beginn des Ausbildungsjahres richtet sich nach den für die
 Ausbildungsstätte massgeblichen Bestimmungen.
-4 Reicht die gesuchstellende Person das Gesuch verspätet ein, werden die Beiträge anteilmässig ab dem ersten des Monats, welcher der
-Gesuchseingabe folgt, bemessen.
+4 Reicht die gesuchstellende Person das Gesuch verspätet ein, werden die Beiträge anteilmässig ab dem ersten Tag des Monats, welcher
+der Gesuchseingabe folgt, bemessen. Die verbleibende beitragsberechtigte Dauer des Ausbildungsjahres muss mindestens drei Monate betragen.12
 5 Die vollen Beiträge können zugesprochen werden, wenn die
 gesuchstellende Person nicht grob nachlässig gehandelt hat und sie das
 Gesuch innert 30 Tagen nach Wegfall des Grundes, der die Einhaltung
@@ -932,16 +931,19 @@ Auszahlung
 
 § 84. 1 Beiträge werden in der Regel für ein Jahr zugesprochen.
 2 Zugesprochene Beiträge werden in der Regel in zwei Raten ausbezahlt.
-3 Die Auszahlung erfolgt nach Eingang einer Bestätigung über die
-Aufnahme bzw. Fortsetzung der Ausbildung sowie allfälliger weiterer
-noch nachzureichender Unterlagen oder Erfüllen besonderer Auflagen.
-4 Die Auszahlung von Darlehen erfolgt nach Eingang einer Annahmeerklärung.
+
+* Heute: Abs. 4.
 
 20
 
 Stipendienverordnung
 
 416.1
+
+3 Die Auszahlung erfolgt nach Eingang einer Bestätigung über die
+Aufnahme bzw. Fortsetzung der Ausbildung sowie allfälliger weiterer
+noch nachzureichender Unterlagen oder Erfüllen besonderer Auflagen.
+4 Die Auszahlung von Darlehen erfolgt nach Eingang einer Annahmeerklärung.
 
 § 85. 1 Die gesuchstellende Person hat dem Amt für Jugend und Meldepflicht
 Berufsberatung einen Abbruch oder vorzeitigen Abschluss der Ausbildung sowie sonstige Änderungen in den anspruchsbegründenden
@@ -963,11 +965,7 @@ abgezogen werden. Dasselbe gilt, wenn das Gesuchsformular unvollständig ausgef�
 § 87. Das Amt für Jugend und Berufsberatung vollzieht diese Vollzug
 Verordnung, soweit Gesetz und Verordnung keine andere Zuständigkeit vorsehen.
 
-7. Abschnitt: Schlussbestimmungen
-§ 88. 1 Hat die Bemessungsperiode vor dem Inkrafttreten dieser ÜbergangsVerordnung begonnen, bleibt bis zu deren Ende das alte Recht anwend- bestimmungen
-bar.
-
-1. 10. 16 - 94
+1. 1. 17 - 95
 
 21
 
@@ -975,6 +973,11 @@ bar.
 
 Stipendienverordnung
 
+7. Abschnitt: Schlussbestimmungen
+Übergangsbestimmungen
+
+§ 88. 1 Hat die Bemessungsperiode vor dem Inkrafttreten dieser
+Verordnung begonnen, bleibt bis zu deren Ende das alte Recht anwendbar.
 2 Personen in Ausbildung, die nach altem Recht Beiträge bezogen
 haben und ihre Beitragsberechtigung nach den Bestimmungen dieser
 Verordnung verlieren, können bis zum Ende der begonnenen Ausbildung weiter unterstützt werden. Dies gilt – mit Ausnahme von § 30
@@ -1004,13 +1007,6 @@ LS 410.1.
 In Kraft seit 1. Januar 2007.
 7 Fassung gemäss RRB vom 29. November 2006 (OS 61, 487; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
-8 Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit
-1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
-9 Fassung gemäss RRB vom 7. November 2012 (OS 67, 608; ABl 2012-11-16).
-In Kraft seit 1. Januar 2013.
-10 Aufgehoben durch RRB vom 7. November 2012 (OS 67, 608; ABl 2012-1116). In Kraft seit 1. Januar 2013.
-11 Aufgehoben durch RRB vom 9. März 2016 (OS 71, 114; ABl 2016-03-18). In
-Kraft seit 1. Oktober 2016.
 2
 
 22
@@ -1018,6 +1014,26 @@ Kraft seit 1. Oktober 2016.
 Stipendienverordnung
 
 416.1
+
+8
+
+Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit
+1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
+9 Fassung gemäss RRB vom 7. November 2012 (OS 67, 608; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
+10 Aufgehoben durch RRB vom 7. November 2012 (OS 67, 608; ABl 2012-1116). In Kraft seit 1. Januar 2013.
+11 Aufgehoben durch RRB vom 9. März 2016 (OS 71, 114; ABl 2016-03-18). In
+Kraft seit 1. Oktober 2016.
+12 Fassung gemäss RRB vom 23. November 2016 (OS 71, 490; ABl 2016-12-02).
+In Kraft seit 1. Januar 2017.
+13 Aufgehoben durch RRB vom 23. November 2016 (OS 71, 490; ABl 2016-1202). In Kraft seit 1. Januar 2017.
+1. 1. 17 - 95
+
+23
+
+416.1
+
+Stipendienverordnung
 
 Anhang: Bemessungsansätze
 Fr./Jahr
@@ -1092,13 +1108,11 @@ Ermittlung
 2.12 Freibetrag Vermögen Eltern- mit Stiefelternteil
 200 000
 
-1. 10. 16 - 94
-
-23
-
-416.1
+24
 
 Stipendienverordnung
+
+416.1
 Fr./Jahr
 
 Anrechenbare eigene Einnahmen (§§ 55–60)
@@ -1138,7 +1152,7 @@ Freibetrag Vermögen Person in Ausbildung
 mit Ehepartner/in je Kind, für welches eine
 Unterhaltspflicht besteht
 
-24
+1. 1. 17 - 95
 
 3 000
 7 200
@@ -1156,3 +1170,5 @@ Unterhaltspflicht besteht
 40 000
 
 10 000
+
+25
