@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20161001-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’imposition des huiles minérales
 641.61
 
 (Limpmin)
-du 21 juin 1996 (Etat le 1er octobre 2016)
+du 21 juin 1996 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 86 et 131, al. 1, let. e, et 2, de la Constitution1,2
@@ -1308,8 +1308,8 @@ No de tarif
 
 Désignation de la marchandise
 
-Taux
-de l’impôt
+Taux de
+l’impôt
 Fr.
 par 1000 l
 à 15 °C
@@ -1354,7 +1354,8 @@ goudrons de houille de haute température; produits analogues dans lesquels les 
 – – autre
 – autres mélanges d’hydrocarbures aromatiques distillant
 65 % ou plus de leur volume (y compris les pertes) à
-250 C d’après la méthode ASTM D 86:
+250 °C d’après la méthode ISO 3405 (équivalente à la
+méthode ASTM D 86):
 – – destinés à être utilisés comme carburant
 – – autres
 – autres:
@@ -1387,9 +1388,10 @@ Huiles brutes de pétrole ou de minéraux bitumineux:
 8.80
 
 Mise à jour selon le ch. 1 de l’annexe à l’O du 3 juil. 2001 (RO 2001 2091), le ch. I de
-l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995) et le ch. 1 de l’annexe 3 à l’O du
-22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012
-(RO 2011 3331).
+l’annexe 4 à l’O du 28 juin 2006 (RO 2006 2995), le ch. 1 de l’annexe 3 à l’O du
+22 juin 2011 modifiant le tarif des douanes (RO 2011 3331) et le ch. 2 de l’annexe 3 à
+l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017
+(RO 2016 2445).
 
 19
 
@@ -1445,8 +1447,8 @@ d’huiles:
 1991
 1992
 
-Taux
-de l’impôt
+Taux de
+l’impôt
 Fr.
 
 431.20
@@ -1515,8 +1517,8 @@ Imposition des huiles minérales. L
 
 No de tarif
 
-Taux
-de l’impôt
+Taux de
+l’impôt
 Fr.
 
 9900
@@ -1727,8 +1729,8 @@ et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés:
 
 22
 
-Taux
-de l’impôt
+Taux de
+l’impôt
 Fr.
 
 439.80
@@ -1759,21 +1761,11 @@ Imposition des huiles minérales. L
 
 No de tarif
 
-Taux
-de l’impôt
-Fr.
-
-2010
-3010
-
-4310
-4420
-4910
-5010
-
-6010
-
 Désignation de la marchandise
+
+Taux de
+l’impôt
+Fr.
 
 – – destinés à être utilisés comme carburant
 – éthers aromatiques et leurs dérivés halogénés, sulfonés,
@@ -1798,6 +1790,17 @@ nitrosés:
 – – destinés à être utilisés comme carburant
 
 420.60
+
+2010
+3010
+
+4310
+4420
+4910
+5010
+
+6010
+
 420.60
 
 420.60
@@ -1871,10 +1874,13 @@ Désignation de la marchandise
 3824.
 
 Liants préparés pour moules ou noyaux de fonderie;
-produits chimiques et préparations des industries chimiques ou des industries connexes (y compris celles
-consistant en mélanges de produits naturels), non dénommés ni compris ailleurs:
+produits chimiques et préparations des industries
+chimiques ou des industries connexes (y compris celles
+consistant en mélanges de produits naturels), non
+dénommés ni compris ailleurs:
 – autres:
-– – produits destinés à être utilisés comme carburants
+– – autres:
+– – – produits destinés à être utilisés comme carburants
 Biodiesel et ses mélanges, ne contenant pas d’huiles de
 pétrole ni de minéraux bitumineux ou en contenant moins
 de 70 % en poids:
@@ -1882,19 +1888,18 @@ de 70 % en poids:
 – destinés à d’autres usages (seulement part fossile)
 Carburants d’autres matières premières
 
+9920
 3826.
 
 …
 
 24
 
-9030
-
 0010
 0090
 
-Taux
-de l’impôt
+Taux de
+l’impôt
 Fr.
 
 420.60
@@ -2078,9 +2083,9 @@ par
 
 Introduite par le ch. I de la L du 23 mars 2007, en vigueur du 1er juil. 2008 au
 30 juin 2020 au plus tard (RO 2008 579 581; FF 2006 4057).
-RS 632.10, annexe; conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses modifications ne sont pas publiés
-au RO. Le tarif général est disponible sous www.ezv.admin.ch. Les mod. sont également
-insérées dans le tarif des douanes, qui peut être consulté sous www.tares.ch.
+RS 632.10, annexe; conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le
+tarif général est disponible sous www.ezv.admin.ch. Les mod. sont également insérées
+dans le tarif des douanes, qui peut être consulté sous www.tares.ch.
 Impôt sur les huiles minérales et surtaxe sur les huiles minérales.
 
 25
