@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.130"
 title: "Loi sur la procédure et la juridiction administratives"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/58450/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/58455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11050"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la procédure et la juridiction administratives (LPJA)
 
 Etat au
 er
-1 avril 2015
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -353,7 +353,7 @@ de l'amende.
 E. Délais et
 restitution
 
-Art. 2012) Les dispositions du CPC relatives aux délais et à la restitution sont
+Art. 2012) 1Les dispositions du CPC relatives aux délais et à la restitution sont
 applicables par analogie.
 2
 
@@ -796,7 +796,8 @@ Les autorités cantonales et communales ne paient pas les frais.
 3
 
 Le Grand Conseil fixe par décret le tarif des frais, sur proposition du Conseil
-d'Etat.
+d'Etat. Il le fera de telle manière que le montant des frais ne constitue jamais
+un obstacle disproportionné pour l'administré.
 4
 
 L'autorité de recours peut remettre la totalité des frais.
@@ -816,8 +817,8 @@ indemnité de dépens à l'administré qui a engagé des frais, à condition que
 mesures qu'il a prises lui paraissent justifiées.
 1bis
 
-L'annulation d'une décision pour des faits survenus postérieurement au
-prononcé de la décision attaquée ne donne pas lieu à l'allocation de dépens.
+Abrogé.
+
 2
 
 Le Grand Conseil fixe par décret le tarif des dépens, sur proposition du
@@ -842,25 +843,24 @@ Art. 5133) 1Lorsqu'une partie est représentée devant le Tribunal cantonal, le
 mandataire doit être choisi parmi les avocats inscrits à un registre cantonal ou
 au tableau public des avocats prévu à l'article 28, alinéa 1, lettre c, de la loi sur
 la profession d'avocat ou d'avocate (LAv), du 19 juin 200234).
-2
 
-Les dispositions du CPC concernant l'obligation de se faire représenter sont
-applicables par analogie.
 27)
 
 er
 
 Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 2 novembre 2010 (FO 2010 N°
 er
-Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1 janvier 2000, L du 2
 er
-décembre 2003 (FO 2003 N° 95) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1
-janvier 2011
+45) avec effet au 1 janvier 2011 et L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1
+janvier 2017
 29)
 er
-Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011 et L du 2
+Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011, L du 2
 er
-novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 26 avril 2016 (FO
+er
+2016 N° 19) avec effet au 1 janvier 2017
 30)
 er
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
@@ -880,14 +880,18 @@ RSN 165.10
 10
 
 152.130
+2
+
+Les dispositions du CPC concernant l'obligation de se faire représenter sont
+applicables par analogie.
 C. Entrée en
 matière
 
 Art. 5235) 1Le président de la cour concernée du Tribunal cantonal peut
 écarter, sans échange d'écritures ni débat:
 a) un recours manifestement irrecevable;
-b) un recours dont la motivation est manifestement insuffisante;
-c) un recours procédurier ou abusif.
+b) un recours procédurier ou abusif;
+c) abrogée.
 2
 
 Il peut en faire de même si le recourant, dûment averti, ne verse pas dans le
@@ -944,13 +948,14 @@ premier lieu.
 
 Les autorités inférieures sont liées par les considérants et le dispositif du
 jugement.
-G. Révision
-
 35)
 
 er
 
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et L du 26
+er
+avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
+36)
 er
 Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992 et L du 27
 er
@@ -965,11 +970,12 @@ Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
 er
 5) avec effet au 1 janvier 2011
-36)
 
 11
 
 152.130
+G. Révision
+
 Art. 5740) 1La cour concernée du Tribunal cantonal procède, d'office ou à la
 demande d'une partie, à la révision de sa décision lorsqu'un crime ou un délit
 l'a influencé.
@@ -1085,7 +1091,8 @@ Dépens à charge
 de l'Etat
 
 Art. 60f49) Lorsque la partie au bénéfice de l'assistance obtient gain de cause,
-aucuns dépens ne peuvent lui être alloués à la charge de l'Etat.
+et de ce fait a droit à des dépens, l'autorité saisie déclare la demande
+d'assistance sans objet.
 
 Recours
 
@@ -1104,10 +1111,6 @@ Art. 60h51) 1Lorsque l'assistance est accordée pour une cause instruite par
 une autorité autre qu'une autorité judiciaire ou administrative cantonale, la
 désignation de l'avocate ou de l'avocat chargé du mandat d'assistance est de
 la compétence de l'autorité saisie de la cause.
-2
-
-La rémunération de l'avocate ou de l'avocat est prise en charge par la
-collectivité dont relève l'autorité saisie de la cause.
 
 43)
 
@@ -1130,7 +1133,9 @@ er
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 49)
 er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et modifié par
+er
+L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
 50)
 er
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
@@ -1142,6 +1147,10 @@ Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 13
 
 152.130
+2
+
+La rémunération de l'avocate ou de l'avocat est prise en charge par la
+collectivité dont relève l'autorité saisie de la cause.
 Renvoi
 
 Art. 60i52) Les dispositions du code de procédure civile (CPC), du 19
@@ -1179,7 +1188,6 @@ Disposition transitoire à la modification du 2 décembre 200362)
 
 Disposition transitoire à la modification du 30 août 200563)
 Disposition transitoire à la modification du 7 novembre 200764)
-
 52)
 
 er
@@ -1380,7 +1388,7 @@ I. Principe ....................................................................
 II. Epuisement des voies de recours .......................................................
 B. Représentation ...................................................................................
 C. Entrée en matière ...............................................................................
-D. Admininistration des preuves ..............................................................
+D. Administration des preuves ................................................................
 E. Débats ................................................................................................
 I. Conclusions en cause ........................................................................
 II. Plaidoiries ...........................................................................................
