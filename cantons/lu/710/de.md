@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/60962/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/60964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11534"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 710
 Natur- und Landschaftsschutzverordnung *
 (NLV)
-vom 4. Juni 1991 (Stand 1. Januar 2014)
+vom 4. Juni 1991 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 55 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 19901,
@@ -222,12 +222,10 @@ der Nutzung von Streuflächen und der extensiven Nutzung von Weiden innerhalb de
 landwirtschaftlichen Nutzfläche, welche die Qualitätsstufe II gemäss Anhang 4 der Direktzahlungsverordnung nicht erreichen, werden abgegolten. Für die Höhe der Abgeltung gelten folgende Ansätze pro Jahr und Are:
 a.
 extensiv genutzte Wiesen
-1.
-Talzone, Hügelzone, Bergzone I und II
-Fr. 7.–
-2.
-Bergzone III und IV
+1. * Talzone, Hügelzone, Bergzone I und II
 Fr. 5.–
+2. * Bergzone III und IV
+Fr. 4.–
 b.
 wenig intensiv genutzte Wiesen
 1.
@@ -345,6 +343,8 @@ Titel 3.2
 § 12
 Titel 3.3
 § 13
+§ 13 Abs. 1, a., 1.
+§ 13 Abs. 1, a., 2.
 § 14
 § 17
 Titel 4
@@ -376,6 +376,8 @@ Beschlussdatum
 06.12.2013
 30.11.2007
 06.12.2013
+06.12.2016
+06.12.2016
 30.11.2007
 18.12.2009
 30.11.2007
@@ -407,6 +409,8 @@ Inkrafttreten
 01.01.2014
 01.01.2008
 01.01.2014
+01.01.2017
+01.01.2017
 01.01.2008
 01.01.2010
 01.01.2008
@@ -437,6 +441,8 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -469,6 +475,8 @@ G 2013 643
 G 2013 643
 G 2007 412
 G 2013 643
+G 2016-61
+G 2016-61
 G 2007 412
 G 2009 470
 G 2007 412
@@ -512,6 +520,8 @@ Beschlussdatum
 06.12.2013
 06.12.2013
 06.12.2013
+06.12.2016
+06.12.2016
 
 Inkrafttreten
 01.07.1991
@@ -543,6 +553,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -574,6 +586,8 @@ Titel 4
 § 11a
 § 12
 § 13
+§ 13 Abs. 1, a., 1.
+§ 13 Abs. 1, a., 2.
 
 Änderung
 Erstfassung
@@ -603,6 +617,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -636,3 +652,5 @@ G 2013 643
 G 2013 643
 G 2013 643
 G 2013 643
+G 2016-61
+G 2016-61
