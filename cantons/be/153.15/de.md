@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.15"
 title: "Verordnung über die Kantonsvertreterinnen und Kantonsvertreter"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/125669/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/125672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22506"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Kantonsvertreterinnen und Kantonsvertreter
-vom 24.08.1994 (Stand 01.06.2013)
+vom 24.08.1994 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 95 der Kantonsverfassung1),
@@ -50,10 +50,8 @@ zuständigen Direktion oder der Staatskanzlei ein.
 3
 
 Sie wachen über die Einhaltung der staatlichen Gesetzgebung und setzen
-sich für eine sparsame und wirtschaftliche Betriebsführung ein.
-4
+sich für eine sparsame, wirtschaftliche und gleichstellungsorientierte Betriebsführung ein. *
 
-Sie melden festgestellte Mängel und wichtige Ereignisse der zuständigen Direktion oder der Staatskanzlei oder, in Fragen der Finanzaufsicht, der Finanzkontrolle.
 1)
 
 BSG 101.1
@@ -64,6 +62,9 @@ BSG 101.1
 
 2
 
+4
+
+Sie melden festgestellte Mängel und wichtige Ereignisse der zuständigen Direktion oder der Staatskanzlei oder, in Fragen der Finanzaufsicht, der Finanzkontrolle.
 5
 
 Die zuständige Direktion oder die Staatskanzlei orientiert die Kantonsvertreterinnen und Kantonsvertreter über ihre Aufgaben.
@@ -72,19 +73,9 @@ Die zuständige Direktion oder die Staatskanzlei orientiert die Kantonsvertreter
 Der Regierungsrat kann weitere Weisungen erlassen.
 
 Art. 2a *
-Entschädigungen
-1
-Entschädigte Mandate, die nicht zwingend mit einer beruflichen Funktion verbunden sind, sind ausserhalb der Arbeitszeit wahrzunehmen. Entschädigungen
-und Sitzungsgelder stehen direkt der Kantonsvertreterin oder dem Kantonsvertreter zu.
-2
 
-Entschädigte Mandate, die zwingend mit einer Funktion verknüpft sind, sind
-während der Arbeitszeit wahrzunehmen. Sitzungsgelder stehen der Kantonsvertreterin oder dem Kantonsvertreter zu. Alle weiteren Entschädigungen stehen grundsätzlich dem Kanton zu. Über Ausnahmen entscheidet die betroffene
-Direktion, die Staatskanzlei oder die Justizleitung.
-3
+…
 
-Die Direktionen, die Staatskanzlei und die Justizleitung legen im Rahmen der
-Stellenbeschreibungen fest, ob ein Mandat zwingend mit der beruflichen Funktion verbunden ist.
 Art. 3
 Inkrafttreten
 1
@@ -106,17 +97,23 @@ Beschluss
 15.10.2008
 27.03.2013
 27.03.2013
+09.11.2016
+09.11.2016
 
 Inkrafttreten
 01.01.1995
 01.01.2009
 01.06.2013
 01.06.2013
+01.01.2017
+01.01.2017
 
 Element
 Erlass
 Art. 1 Abs. 2
 Art. 1 Abs. 3
+Art. 2a
+Art. 2 Abs. 3
 Art. 2a
 
 Änderung
@@ -124,12 +121,16 @@ Erstfassung
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
 
 BAG-Fundstelle
 94-85
 08-114
 13-21
 13-21
+16-080
+16-080
 
 153.15
 
@@ -140,28 +141,38 @@ Element
 Erlass
 Art. 1 Abs. 2
 Art. 1 Abs. 3
+Art. 2 Abs. 3
+Art. 2a
 Art. 2a
 
 Beschluss
 24.08.1994
 15.10.2008
 27.03.2013
+09.11.2016
 27.03.2013
+09.11.2016
 
 Inkrafttreten
 01.01.1995
 01.01.2009
 01.06.2013
+01.01.2017
 01.06.2013
+01.01.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
+aufgehoben
 
 BAG-Fundstelle
 94-85
 08-114
 13-21
+16-080
 13-21
+16-080

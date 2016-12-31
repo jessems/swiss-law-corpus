@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.15"
 title: "Verordnung über die Kantonsvertreterinnen und Kantonsvertreter"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/125669/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/125672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22506"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les représentants et les représentantes du canton
-du 24.08.1994 (état au 01.06.2013)
+du 24.08.1994 (état au 01.01.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 95 de la Constitution cantonale1),
@@ -24,16 +24,12 @@ arrête:
 Art. 1
 Période de fonction et limite d'âge
 1
-Les représentants et représentantes du canton au sein de conseils
-d'administration, d'administrations, de conseils de fondations et de
-commissions de surveillance sont nommés par le Conseil-exécutif pour une
-période de quatre ans au bout de laquelle ils peuvent être reconduits dans
-leurs fonctions.
+Les représentants et représentantes du canton au sein de conseils d'administration, d'administrations, de conseils de fondations et de commissions de surveillance sont nommés par le Conseil-exécutif pour une période de quatre ans
+au bout de laquelle ils peuvent être reconduits dans leurs fonctions.
 2
 
 Le mandat des agents et agentes cantonaux prend fin lorsqu’ils quittent le
-service du canton. Le Conseil-exécutif peut autoriser la prolongation du
-mandat. *
+service du canton. Le Conseil-exécutif peut autoriser la prolongation du mandat. *
 3
 
 Les représentants et les représentantes du canton se démettent de leurs
@@ -47,16 +43,15 @@ Les réglementations dérogatoires de la législation spéciale sont réservées
 Art. 2
 Tâches
 1
-Les représentants et représentantes du canton participent aux séances et
-défendent les intérêts du canton.
+Les représentants et représentantes du canton participent aux séances et défendent les intérêts du canton.
 2
 
 Pour les affaires particulièrement importantes, ils requièrent au préalable les
 instructions de la Direction concernée ou de la Chancellerie d'Etat.
 3
 
-Ils veillent à ce que les dispositions de la législation cantonale soient
-observées et interviennent en faveur d'une gestion économe et rentable.
+Ils veillent à ce que les dispositions de la législation cantonale soient observées et interviennent en faveur d'une gestion économe, rentable et axée sur
+l'égalité des sexes. *
 
 1)
 
@@ -82,24 +77,9 @@ et représentantes du canton des tâches qui leur incombent.
 Le Conseil-exécutif peut édicter d'autres directives.
 
 Art. 2a *
-Indemnités
-1
-Les mandats rémunérés qui ne sont pas impérativement liés à une fonction
-professionnelle doivent être exercés en dehors de l’horaire de travail. Les
-indemnités et les jetons de présence reviennent directement aux représentants
-et représentantes du canton.
-2
 
-Les mandats rémunérés qui sont impérativement liés à une fonction doivent
-être exercés pendant le temps de travail. Les jetons de présence sont dus aux
-représentants ou représentantes du canton. Toutes les autres indemnités
-reviennent en principe au canton. La Direction concernée, la Chancellerie
-d’Etat ou la Direction de la magistrature statue sur les dérogations.
-3
+…
 
-Les Directions, la Chancellerie d’Etat et la Direction de la magistrature
-spécifient dans les descriptions de postes si un mandat est impérativement lié
-à la fonction.
 Art. 3
 Entrée en vigueur
 1
@@ -121,13 +101,16 @@ Décision
 15.10.2008
 27.03.2013
 27.03.2013
+09.11.2016
+09.11.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1995
 01.01.2009
 01.06.2013
 01.06.2013
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -139,16 +122,22 @@ Texte législatif
 Art. 1 al. 2
 Art. 1 al. 3
 Art. 2a
+Art. 2 al. 3
+Art. 2a
 
 première version
 modifié
 modifié
 introduit
+modifié
+abrogé
 
 94-85
 08-114
 13-21
 13-21
+16-080
+16-080
 
 153.15
 
@@ -162,19 +151,24 @@ Décision
 Texte législatif
 Art. 1 al. 2
 Art. 1 al. 3
+Art. 2 al. 3
+Art. 2a
 Art. 2a
 
 24.08.1994
 15.10.2008
 27.03.2013
+09.11.2016
 27.03.2013
+09.11.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1995
 01.01.2009
 01.06.2013
+01.01.2017
 01.06.2013
+01.01.2017
 
 Modification
 
@@ -183,9 +177,13 @@ Référence ROB
 première version
 modifié
 modifié
+modifié
 introduit
+abrogé
 
 94-85
 08-114
 13-21
+16-080
 13-21
+16-080
