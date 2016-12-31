@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51169/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Gesetz über die Gemeinde- und Kirchensteuern (GKStG)
-Vom 31. August 2006 (Stand 1. Januar 2016)
+Vom 31. August 2006 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 94 der Kantonsverfassung2),
@@ -208,7 +208,8 @@ b)
 der Kanton und seine unselbständigen Anstalten;
 c)
 die selbständigen kantonalen Anstalten für Grundstücke, die unmittelbar öffentlichen Zwecken dienen;
-d) * der Bezirk, die Region, die Gemeinde (mit deren Anstalten) und die Bürgergemeinde für Grundstücke im eigenen Gebiet;
+d) * die Regionen, die Gemeinden (mit deren Anstalten) und die Bürgergemeinden
+für Grundstücke im eigenen Gebiet;
 e)
 die Landeskirchen und ihre Kirchgemeinden sowie die kirchlichen Stiftungen
 für Grundstücke im eigenen Gebiet, die unmittelbar kirchlichen Zwecken dienen sowie für die Pfarrhäuser;
@@ -280,7 +281,8 @@ Erbengemeinschaften, einfache Gesellschaften, Kollektiv- und Kommanditgesellscha
 3
 Es besteht eine Solidarhaftung des Eigentümers für den Nutzungsberechtigten sowie der Personenunternehmer untereinander.
 4
-Die subjektive Steuerbefreiung richtet sich nach den Bestimmungen über die Handänderungssteuer (Art. 11).
+Die subjektive Steuerbefreiung richtet sich nach den Bestimmungen über die
+Handänderungssteuer (Art. 11).
 Art. 18
 3. Steuerbemessung
 1
@@ -384,8 +386,7 @@ Gesamtfaktoren hälftig auf die beiden Ehegatten aufzuteilen.
 Steuerobjekt, Steuersatz und Bemessung der Steuer richten sich nach den Bestimmungen des kantonalen Steuergesetzes. Der allgemeine Fälligkeitstermin entspricht
 demjenigen der Gemeindesteuern.
 4
-Die Veranlagung erfolgt zusammen mit der Gemeindesteuer durch die dafür
-zuständige Behörde. Gleiches gilt für Einsprache-, Rechtsmittel- und weitere Entscheide.
+Die Veranlagung erfolgt zusammen mit der Gemeindesteuer durch die dafür zuständige Behörde. Gleiches gilt für Einsprache-, Rechtsmittel- und weitere Entscheide.
 5
 Für die Beurteilung der subjektiven Steuerpflicht ist die Kirchgemeinde zuständig.
 6
@@ -524,6 +525,7 @@ Beschluss
 31.08.2012
 31.08.2012
 13.01.2015
+02.02.2016
 
 Inkrafttreten
 01.01.2007
@@ -532,6 +534,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -539,6 +542,7 @@ Art. 4 Abs. 5
 Art. 8 Abs. 2, b)
 Art. 9 Abs. 1, b)
 Art. 21 Abs. 4
+Art. 11 Abs. 1, d)
 Art. 11 Abs. 1, d)
 
 Änderung
@@ -548,9 +552,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2015-005
+2016-001
 
 11
 
@@ -563,6 +569,7 @@ Art. 4 Abs. 5
 Art. 8 Abs. 2, b)
 Art. 9 Abs. 1, b)
 Art. 11 Abs. 1, d)
+Art. 11 Abs. 1, d)
 Art. 21 Abs. 4
 
 12
@@ -573,6 +580,7 @@ Beschluss
 31.08.2012
 31.08.2012
 13.01.2015
+02.02.2016
 31.08.2012
 
 Inkrafttreten
@@ -581,6 +589,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2016
+01.01.2017
 01.01.2013
 
 Änderung
@@ -590,7 +599,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2015-005
+2016-001
 -
