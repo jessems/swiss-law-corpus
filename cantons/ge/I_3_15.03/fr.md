@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/174016/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/174018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -40,7 +40,8 @@ prix pour une large part du hasard ou de circonstances inconnues du participant;
 c) l’installation et l’exploitation d’appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l’acquisition, la nature ou la valeur du prix promis en échange
 d’un versement ou lors de la conclusion d’un contrat dépendent pour une large part du hasard.
 Art. 2 (13) Requête
-1 L'autorisation doit être demandée par écrit au département de la sécurité et de l'économie (16), soit pour lui le service du commerce (ci-après : service).
+1 L'autorisation doit être demandée par écrit au département de la sécurité et de l'économie (16), soit pour lui le service de police du commerce et de lutte contre le travail au noir (18)
+(ci-après : service).
 2 Le service peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la consignation préalable des lots et
 l'expertise de ceux-ci aux frais des organisateurs.
 Art. 3 (13) Exigence de l’autorisation cantonale
@@ -92,8 +93,8 @@ Art. 13 Tirage, publication
 1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par le service et avec le concours d'un fonctionnaire délégué à cet effet. Ce dernier consigne dans un rapport
 toutes les opérations du tirage.(13)
 2 Le résultat de ce dernier doit être publié dans la Feuille d’avis officielle, dans un délai maximum de 15 jours.
-3 Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l’oeuvre à laquelle est destinée la loterie, s’ils ne sont pas réclamés dans un délai de 6 mois.
 
+3 Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l’oeuvre à laquelle est destinée la loterie, s’ils ne sont pas réclamés dans un délai de 6 mois.
 4 Un émolument de 25 F à 50 F par heure ou fraction d’heure est perçu lorsque le tirage est effectué après 24 heures. (6)
 Art. 14(13) Comptes
 Le ou les organisateurs responsables doivent adresser au service un rapport détaillé et rendre compte du résultat de la loterie dans le délai fixé.
@@ -109,7 +110,7 @@ b) les associations au sens des articles 60 à 79 du code civil constituées dep
 2° aucune autorisation n’est accordée pendant le mois de décembre,
 3° le loto ne peut être exploité que dans des locaux situés dans la commune, le quartier ou l’agglomération où se trouve le siège de la société,
 4° seuls les lots en nature sont admis,
-5° seules peuvent être utilisées les séries de cartons fournies par le service, (13)
+5° seules peuvent être utilisées les séries de cartons fournies par le service. (13)
 6° le prix maximum des cartons est fixé à 2 F. Toutefois 5 séries à 5 F peuvent être autorisées par loto.
 2 Aucune autorisation ne peut être délivrée aux sociétés d’épargne, de contemporains, aux amicales, « cagnottes » ou autres groupements analogues.
 
@@ -170,8 +171,8 @@ générale sur les contributions publiques, du 9 novembre 1887).
 
 Chapitre VII(13) Dispositions finales et transitoires
 Art. 30(13) Recours
-Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (15) dans les 30 jours.
 
+Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (15) dans les 30 jours.
 Art. 31(13) Dispositions pénales (12)
 1 Lorsque la loi fédérale n'en dispose pas autrement (art. 38 à 52) et sans préjudice des poursuites en cas de crimes ou délits, les contrevenants au présent règlement sont passibles
 de l'amende.(13)
@@ -235,15 +236,17 @@ du droit des pauvres
 01.01.2011
 15.05.2014
 28.10.2015
+01.01.2017
 
 18.05.2010
 01.01.2011
 15.05.2014
 01.01.2016
+01.01.2017
 
 Modifications :
 1. n.t. : chap. V
-Création du RSG
+Création du rs/GE
 2. n.t. : 8 in fine
 3. n. : 8/2; n.t. : 8/1
 4. n. : (d. : chap. II-V >> chap. III-VI) chap. II, 22A;
@@ -264,3 +267,4 @@ n.t. : intitulé du règlement, 2, 3, 7, 11/2, 11/3, 12/2, 13/1, 14, 15/1b 5°, 
 15. n.t. : rectification selon 7C/1, B 2 05 (30)
 16. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 17. n.t. : 15/1a
+18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
