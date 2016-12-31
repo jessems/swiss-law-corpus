@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20130301-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organischen Verbindungen
 814.018
 
 (VOCV)
-vom 12. November 1997 (Stand am 1. März 2013)
+vom 12. November 1997 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35a und 35c des Umweltschutzgesetzes
@@ -138,7 +138,7 @@ Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
 Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 3785). Diese Änd. wurde im ganzen Text vorgenommen.
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
 814.018
 
@@ -279,7 +279,7 @@ Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013
 Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013
 (AS 2013 573).
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
 Art. 9b13
 
@@ -335,13 +335,9 @@ Verminderung der diffusen VOC-Emissionen
 
 a.
 
-die stationäre Anlage den Anforderungen nach Anhang 3 bereits genügt;
-oder
+die stationäre Anlage den Anforderungen nach Anhang 3 bereits genügt; oder
 
-b.
-
-die diffusen VOC-Emissionen nach Massgabe eines von der Oberzolldirektion genehmigten Massnahmenplans so vermindert werden, dass die stationäre Anlage spätestens am 31. Dezember 2017 (Laufzeit) den Anforderungen nach Anhang 3 genügt.
-
+b.15 die diffusen VOC-Emissionen nach Massgabe eines von der Oberzolldirektion genehmigten Massnahmenplans so vermindert werden, dass die stationäre Anlage spätestens am 31. Dezember 2022 (Laufzeit) den Anforderungen nach Anhang 3 genügt.
 2 Das UVEK passt Anhang 3 sowie die Laufzeit nach Absatz 1 Buchstabe b alle
 
 fünf Jahre nach Anhörung der betroffenen Wirtschaftszweige und der Kantone an.
@@ -349,16 +345,19 @@ Es berücksichtigt dabei die technische Entwicklung.
 
 13
 14
+15
 
 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 3785).
 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 3785).
+Fassung gemäss Ziff. I der V des UVEK vom 28. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4923).
 
 5
 
 814.018
-Art. 9d15
+Art. 9d16
 
 Schutz des ökologischen Gleichgewichts
 
@@ -386,7 +385,7 @@ das Emissionsreduktionspotenzial jeder Massnahme.
 2 Er muss vorsehen, dass mindestens die Hälfte der geplanten Emissionsreduktion in
 
 den ersten drei Jahren seiner Dauer erbracht wird.
-Art. 9e16
+Art. 9e17
 
 Gesuch um Genehmigung des Massnahmenplans
 
@@ -396,7 +395,7 @@ spätestens am 30. April des Jahres vor Beginn der Abgabebefreiung einzureichen.
 2 Das Gesuch enthält den Massnahmenplan. Betreiber von stationären Anlagen, die
 
 eine VOC-Bilanz nach Artikel 10 einzureichen haben, müssen diese dem Massnahmenplan beilegen.
-Art. 9f17
+Art. 9f18
 
 Anpassung des Massnahmenplans bei Massnahmen
 mit gleicher Wirkung
@@ -408,7 +407,7 @@ Wirkung ersetzt werden können.
 2 Das Gesuch um Anpassung ist der kantonalen Behörde spätestens sechs Monate
 
 vor Beginn des Geschäftsjahres einzureichen, in dem der angepasste Massnahmenplan umgesetzt werden soll.
-Art. 9g18
+Art. 9g19
 
 Anpassung des Massnahmenplans bei Änderungen
 an der stationären Anlage
@@ -418,10 +417,10 @@ an der stationären Anlage
 Emissionen haben, sind der kantonalen Behörde unverzüglich zu melden.
 2 Soweit notwendig wird der Massnahmenplan angepasst.
 
-15
 16
 17
 18
+19
 
 6
 
@@ -434,9 +433,9 @@ Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013
 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 3785).
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
-Art. 9h19
+Art. 9h20
 
 814.018
 
@@ -466,7 +465,7 @@ VOC-Bilanz
 1 Wer eine Abgabebefreiung im Sinne von Artikel 35a Absatz 3 Buchstabe c oder
 
 Absatz 4 USG oder eine Bewilligung zum Bezug von vorläufig abgabebefreiten
-VOC (Art. 21) beansprucht, muss eine VOC-Buchhaltung führen und eine VOCBilanz erstellen.20
+VOC (Art. 21) beansprucht, muss eine VOC-Buchhaltung führen und eine VOCBilanz erstellen.21
 2 Die VOC-Bilanz enthält:
 
 a.
@@ -496,8 +495,8 @@ Restemissionen.
 
 kann die Oberzolldirektion Ausnahmen von den Absätzen 1 und 2 gewähren.
 
-19
 20
+21
 
 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 3785).
@@ -540,7 +539,7 @@ Abgabedeklaration
 den, sowie Personen, die Grosshandel mit VOC betreiben und eine Bewilligung zum
 Bezug von vorläufig abgabebefreiten VOC haben (Art. 21 Abs. 2), müssen der
 Oberzolldirektion eine Abgabedeklaration bis zum 25. Tag des Monats einreichen,
-der auf die Entstehung der Abgabeforderung folgt.21
+der auf die Entstehung der Abgabeforderung folgt.22
 2 Personen, die nach Artikel 22 Absatz 2 verpflichtet sind, die Abgabe nachzubezahlen, müssen der kantonalen Behörde eine Abgabedeklaration innerhalb von sechs
 Monaten nach Abschluss des Geschäftsjahres einreichen.
 3 Die Deklaration enthält Angaben über Art und Menge der in Verkehr gebrachten
@@ -551,7 +550,7 @@ oder verwendeten VOC. Sie erfolgt auf einem amtlichen Formular. Die Oberzolldire
 Prüfung bleibt vorbehalten.
 5 Wer die Abgabedeklaration nicht vollständig oder fristgerecht einreicht, muss auf
 
-der geschuldeten Abgabe einen Verzugszins bezahlen.22
+der geschuldeten Abgabe einen Verzugszins bezahlen.23
 Art. 14
 
 Abgabeberechnung
@@ -559,8 +558,8 @@ Abgabeberechnung
 Massgebend für die Berechnung der Abgabe ist die Menge der VOC im Zeitpunkt
 der Entstehung der Abgabeforderung.
 
-21
 22
+23
 
 8
 
@@ -569,7 +568,7 @@ Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013
 Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 604).
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
 Art. 15
 
@@ -617,7 +616,7 @@ Voraussetzungen der Rückerstattung
 
 1 Abgaben werden nur zurückerstattet, wenn die Berechtigten nachweisen, dass die
 
-VOC so verwendet wurden, dass diese von der Abgabe befreit sind.23
+VOC so verwendet wurden, dass diese von der Abgabe befreit sind.24
 2 Die Berechtigten müssen alle für die Begründung der Rückerstattung wesentlichen
 
 Unterlagen während fünf Jahren seit Einreichung des Rückerstattungsantrages aufbewahren.
@@ -625,9 +624,9 @@ Unterlagen während fünf Jahren seit Einreichung des Rückerstattungsantrages a
 
 ausbezahlt. Ausgenommen sind Rückerstattungsbeträge von mindestens 300 Franken für die Ausfuhr von VOC.
 3bis Mehrere Berechtigte können sich zu einer Gruppe zusammenschliessen und
-gemeinsam einen Rückerstattungsantrag stellen. Die Auszahlung des Rückerstattungsbetrags erfolgt an den von der Gruppe bezeichneten Vertreter.24
-23
+gemeinsam einen Rückerstattungsantrag stellen. Die Auszahlung des Rückerstattungsbetrags erfolgt an den von der Gruppe bezeichneten Vertreter.25
 24
+25
 
 Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 1765).
@@ -640,7 +639,7 @@ Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009
 
 Schutz des ökologischen Gleichgewichts
 
-4 Die Berechtigten müssen nachweisen, dass die Abgabe entrichtet wurde.25
+4 Die Berechtigten müssen nachweisen, dass die Abgabe entrichtet wurde.26
 5 Rückerstattungsanträge können, soweit sie nicht die Ausfuhr betreffen, nur nach
 
 Abschluss des Geschäftsjahres gestellt werden.
@@ -686,8 +685,8 @@ c.
 weitere für die Berechnung der Rückerstattung erforderliche Angaben, welche die Oberzolldirektion verlangt.
 
 7. Abschnitt:
-Bezug von vorläufig abgabebefreiten VOC (Verpflichtungsverfahren)26
-Art. 2127
+Bezug von vorläufig abgabebefreiten VOC (Verpflichtungsverfahren)27
+Art. 2128
 
 Bewilligung
 
@@ -696,9 +695,9 @@ Bewilligung
 abgabebefreiten VOC erteilen, wenn sie sich verpflichten, insgesamt jährlich mindestens 50 t VOC:
 a.
 
-25
 26
 27
+28
 
 10
 
@@ -711,15 +710,15 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 604).
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
 b.
 
 814.018
 
-zu exportieren.28
+zu exportieren.29
 
-1a …29
+1a …30
 1bis Sie kann diese Bewilligung auch Personen erteilen, die einen Stoff nach Anhang 1 dieser Verordnung verwenden, wenn sie nachweisen, dass:
 
 a.
@@ -734,14 +733,14 @@ sie jährlich mindestens 1 Tonne dieses Stoffes verwenden; und
 c.
 
 durch verfahrensbedingte chemische Umwandlung bei Verwendung dieses
-Stoffes im Durchschnitt höchstens 2 Prozent in die Umwelt gelangen können.30
+Stoffes im Durchschnitt höchstens 2 Prozent in die Umwelt gelangen können.31
 2 Die Bewilligung kann auch Personen erteilt werden, die Grosshandel mit VOC
 betreiben und einen durchschnittlichen Lagerbestand von mindestens 50 t VOC
-nachweisen.31
+nachweisen.32
 3 Die Verpflichtung oder der Nachweis ist bei der Oberzolldirektion zu hinterlegen.
 4 Die Oberzolldirektion führt ein öffentliches Register der Personen, die eine Bewil-
 
-ligung zum Bezug von vorläufig abgabebefreiten VOC haben.32
+ligung zum Bezug von vorläufig abgabebefreiten VOC haben.33
 Art. 22
 
 Abrechnung
@@ -752,18 +751,18 @@ Monate nach Abschluss des Geschäftsjahres der kantonalen Behörde einreichen.
 2 Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind,
 
 muss die Abgabe nachbezahlt werden.
-3 …33
+3 …34
 4 Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC
 
-sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.34
+sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.35
 
-28
 29
 30
 31
 32
 33
 34
+35
 
 Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002
 (AS 2002 3117).
@@ -783,17 +782,17 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999
 11
 
 814.018
-Art. 22a35
+Art. 22a36
 
 Schutz des ökologischen Gleichgewichts
 
 Berichtigung der Zollanmeldung
 
 Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absatz
-3 des Zollgesetzes vom 18. März 200536 beantragt, muss nachweisen, dass zum
+3 des Zollgesetzes vom 18. März 200537 beantragt, muss nachweisen, dass zum
 Zeitpunkt der ursprünglichen Zollanmeldung eine Bewilligung zum Bezug von
 vorläufig abgabebefreiten VOC vorhanden war.
-Art. 22b37
+Art. 22b38
 
 Mangelhafte Einreichung der VOC-Bilanz
 
@@ -813,7 +812,7 @@ Einreichungsfrist nach Artikel 22 Absatz 1 geschuldet.
 die nachzubezahlende Abgabe nach pflichtgemässem Ermessen und unter Berücksichtigung der belasteten Ausgänge der Vorjahre fest.
 
 8. Abschnitt: Verteilung des Abgabeertrages
-Art. 2338
+Art. 2339
 
 Grundsatz
 
@@ -830,22 +829,22 @@ Zinsen.
 
 4 Als Versicherer gelten:
 
-35
 36
 37
 38
 39
 40
+41
 
 12
 
 a.
 
-die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 199439 über die Krankenversicherung (KVG);
+die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 199440 über die Krankenversicherung (KVG);
 
 b.
 
-die Militärversicherung nach dem Bundesgesetz vom 19. Juni 199240 über
+die Militärversicherung nach dem Bundesgesetz vom 19. Juni 199241 über
 die Militärversicherung (MVG).
 
 Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
@@ -858,7 +857,7 @@ von Abs. 7 erster Satz, in Kraft seit 1. Jan. 2011 (AS 2011 1951).
 SR 832.10
 SR 833.1
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
 814.018
 
@@ -876,11 +875,11 @@ ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 
 6 An Personen, die während dem Verteilungsjahr nur zeitweise bei einem Versiche-
 
-rer versichert sind, werden die Beträge entsprechend dieser Zeitdauer verteilt.41
+rer versichert sind, werden die Beträge entsprechend dieser Zeitdauer verteilt.42
 7 Die Versicherer verrechnen die Beträge mit den im Verteilungsjahr fälligen Prä-
 
-mienrechnungen.42
-Art. 23a43
+mienrechnungen.43
+Art. 23a44
 
 Ausrichtung an die Versicherer
 
@@ -893,7 +892,7 @@ bei ihm versicherten Personen, die per 1. Januar des Verteilungsjahres die Vorau
 3 Die Differenz zwischen dem ausgerichteten Anteil und der Summe der tatsächlich
 
 verteilten Beträge wird jeweils im nächsten Jahr ausgeglichen.
-Art. 23b44
+Art. 23b45
 
 Organisation
 
@@ -911,19 +910,19 @@ die Summe der im Vorjahr tatsächlich verteilten Beträge.
 2 Die Versicherer informieren die versicherten Personen anlässlich der Mitteilung
 
 der neuen Prämie für das Verteilungsjahr über die Höhe des zu verteilenden Betrags.
-Art. 23c45
+Art. 23c46
 
 Entschädigung der Versicherer
 
 Für die Entschädigung der Versicherer gilt Artikel 123 der CO2-Verordnung vom
-30. November 201246.
-41
+30. November 201247.
 42
 43
 44
 45
-
 46
+
+47
 
 Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit
 1. Jan. 2013 (AS 2012 7005).
@@ -955,13 +954,13 @@ Art. 25
 Inkrafttreten und erstmalige Erhebung der Lenkungsabgabe
 
 1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.47
+2 Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.48
 
-Übergangsbestimmung der Änderung vom 27. Juni 201248
+Übergangsbestimmung der Änderung vom 27. Juni 201249
 Das Gesuch um Genehmigung des Massnahmenplans im Hinblick auf eine Abgabebefreiung im Jahr 2013 ist spätestens am 30. April 2013 einzureichen.
 
-47
 48
+49
 
 14
 
@@ -969,15 +968,15 @@ Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 604).
 AS 2012 3785
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
 814.018
-Anhang 149
+Anhang 150
 (Art. 2 Bst. a)
 
 Stoff-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.50
+Zolltarif-Nr.51
 
 2914.1100
 2707.5090
@@ -1000,11 +999,10 @@ ex 2932.2000
 2902.1190
 ex 2914.2200
 ex 2902.9099 + ex 3805.9000
-2903.1200
-
-49
 
 50
+
+51
 *
 
 Stoff(e)/Stoffgruppe(n)
@@ -1038,7 +1036,6 @@ Cumol (Isopropylbenzol)
 Cyclohexan
 Cyclohexanon
 p-Cymol
-Dichlormethan (Methylenchlorid)
 
 CAS-Nummer
 
@@ -1063,7 +1060,6 @@ diverse
 110-82-7
 108-94-1
 99-87-6
-75-09-2
 
 Fassung gemäss Ziff. II der V vom 2. April 2008 (AS 2008 1765 3433). Bereinigt gemäss
 Anhang 3 Ziff. 16 der V vom 22. Juni 2011 über die Änderung des Zolltarifs
@@ -1082,8 +1078,10 @@ Zolltarif-Nr.
 
 Stoff(e)/Stoffgruppe(n)
 
+2903.1200
 ex 2909.1999
 
+Dichlormethan (Methylenchlorid)
 1,2-Diethoxyethan (Ethylenglykoldiethylether,
 Diethylglykol)
 Diethylether
@@ -1094,7 +1092,7 @@ Diisopropylether
 Dimethylether
 1,4-Dioxan (Diethylendioxid)
 Dipropylenglykol(mono)methylether
-(DPM) (Isomerengemische)
+(DPM) (Einzelisomere und Isomerengemische)
 Di-n-propylether (Propylether)
 Essigsäure
 Essigsäureanhydrid
@@ -1123,8 +1121,6 @@ D-, DL- und L-Limonen aus terpenhaltigen
 Methanol
 1-Methoxy-2-propylacetat
 (Propylenglykolmonomethyletheracetat)
-2-Methoxyethanol
-(Ethylenglykolmonomethylether, Methylglykol)
 
 2909.1100
 ex 2909.1999
@@ -1155,7 +1151,6 @@ ex 2902.1999
 
 2905.1190
 ex 2915.3980
-ex 2909. 4480
 
 *
 
@@ -1165,6 +1160,7 @@ Fraktionen bis 240 °C
 
 CAS-Nummer
 
+75-09-2
 629-14-1
 60-29-7
 108-20-3
@@ -1195,21 +1191,20 @@ diverse
 
 67-56-1
 108-65-6
-109-86-4
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
 Zolltarif-Nr.
 
 Stoff(e)/Stoffgruppe(n)
 
-ex 2915. 3980
-ex 2909.4999
+ex 2909. 4480
 
+2-Methoxyethanol
+(Ethylenglykolmonomethylether, Methylglykol)
 2-Methoxyethylacetat (Methylglykolacetat)
 1-Methoxypropan-2-ol
 (Propylenglykolmonomethylether)
-2-(3-Methoxypropoxy)propan-1-ol
 Methylacetat
 2-Methylbutan (i-Pentan)
 Methylcyclohexan
@@ -1245,6 +1240,7 @@ Trichlorethen
 Trimethylbenzole
 (1,2,3-, 1,2,4- und 1,3,5-Trimethylbenzol)
 
+ex 2915. 3980
 ex 2909.4999
 ex 2915.3980
 ex 2901.1099
@@ -1274,21 +1270,19 @@ ex 2915.3980
 ex 2902.9099
 2710.1292
 2902.4190
-2902.4290
 *
 
 White Spirits (hauptsächlich
 nichtaromatische KW-Gemische)*
 o-Xylol
-m-Xylol
 
 814.018
 
 CAS-Nummer
 
+109-86-4
 110-49-6
 107-98-2
-34590-94-8
 79-20-9
 78-78-4
 108-87-2
@@ -1319,7 +1313,6 @@ diverse
 108-67-8
 diverse
 95-47-6
-108-38-3
 
 Fraktionen bis 240 °C.
 
@@ -1329,6 +1322,7 @@ Fraktionen bis 240 °C.
 
 Zolltarif-Nr.
 
+2902.4290
 2902.4390
 2707.3090 + 2902.4490
 
@@ -1338,1047 +1332,735 @@ Schutz des ökologischen Gleichgewichts
 
 Stoff(e)/Stoffgruppe(n)
 
+m-Xylol
 p-Xylol
 Xylole (Isomerengemische)
 
 CAS-Nummer
 
+108-38-3
 106-42-3
 diverse
 
 814.018
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
-Anhang 251
+Anhang 252
 (Art. 2 Bst. b)
 
 Produkte-Positivliste (der Abgabe unterstellte flüchtige
 organische Verbindungen, VOC)
-Zolltarif-Nr.52
+Zolltarif-Nr.53
 
-Produkt(e)/Produktegruppe(n)
+ex
 
-ex 2207.
+ex
 
-Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol
-oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem
-Alkoholgehalt; zu anderen als zu Trink- oder Genusszwecken
-– Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol
-oder mehr
-– Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt
-Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger als
-80 % Vol; Branntwein, Likör und andere Spirituosen; zu anderen als zu
-Trink- oder Genusszwecken
-– andere:
-– – Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von
-weniger als 80 % Vol
-Speiseessig und Speiseessigersatz aus Essigsäure, nicht zu Speisezwecken
-Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle) und
-anderweit weder genannte noch inbegriffene Zubereitungen mit einem
-Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von
-70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden,
-andere als solche die Biodiesel enthalten und andere als Ölabfälle:
-– zu anderen Zwecken:
-– – Mineralöldestillate, bei denen weniger als 20 % Vol vor 300 °C
-übergehen, vermischt
-– – andere Destillate und Produkte
-Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle) und
-anderweit weder genannte noch inbegriffene Zubereitungen mit einem
-Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von
-70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden,
-Biodiesel enthaltend, andere als Ölabfälle:
-– zu anderen Zwecken
-Erdgas und andere gasförmige Kohlenwasserstoffe:
-– verflüssigt:
-– – andere
-– – – andere
-Bituminöse Mischungen auf der Grundlage von Naturasphalt oder Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech
-(z.B. Asphaltmix, Verschnittbitumen)
-
-1000
-2000
-ex 2208.
-
-9010
-ex 2209. 0000
-2710.
-
-1994
-1999
-
-2090
-2711
-1990
-2715. 0000
-
-51
+ex
 
 52
 
+53
+
+Produkt(e)/Produktegruppe(n)
+
+2207.
+
+Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol oder
+mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt; zu anderen als zu Trink- oder Genusszwecken
+1000 – Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol
+oder mehr
+2000 – Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt
+2208.
+Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger als 80 %
+Vol; Branntwein, Likör und andere Spirituosen; zu anderen als zu Trink- oder
+Genusszwecken
+– andere:
+9010 – – Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger
+als 80 % Vol
+2209.0000 Speiseessig und Speiseessigersatz aus Essigsäure, nicht zu Speisezwecken
+2710.
+Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle) und anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in
+denen diese Öle den wesentlichen Bestandteil bilden,
+andere als solche die Biodiesel enthalten und andere als Ölabfälle:
+– zu anderen Zwecken:
+1994 – – Mineralöldestillate, bei denen weniger als 20 % Vol vor 300 °C übergehen, vermischt
+1999 – – andere Destillate und Produkte
+Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle) und anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in
+denen diese Öle den wesentlichen Bestandteil bilden,
+Biodiesel enthaltend, andere als Ölabfälle:
+2090 – zu anderen Zwecken
+2711.
+Erdgas und andere gasförmige Kohlenwasserstoffe:
+– verflüssigt:
+– – andere
+1990 – – – andere
+2715.0000 Bituminöse Mischungen auf der Grundlage von Naturasphalt oder Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z.B. Asphaltmix, Verschnittbitumen)
+3201.
+Gerbstoffauszüge pflanzlichen Ursprungs; Tannine und ihre Salze, Ether, Ester
+und andere Derivate:
+
 Fassung gemäss Ziff. II der V vom 2. April 2008 (AS 2008 1765). Bereinigt gemäss
-Anhang 3 Ziff. 16 der V vom 22. Juni 2011 über die Änderung des Zolltarifs
-(AS 2011 3331) und gemäss Ziff. II Abs. 2 der V vom 27. Juni 2012, in Kraft seit
-1. Jan. 2013(AS 2012 3785).
+Anhang 3 Ziff. 16 der V vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011
+3331), gemäss Ziff. II Abs. 2 der V vom 27. Juni 2012 (AS 2012 3785), gemäss Anhang 3
+Ziff. 10 der V vom 10. Juni 2016 über die Änderung des Zolltarifs (AS 2016 2445) und
+Anhang 2 Ziff. 6 der V vom 29. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit
+1. Jan. 2017 (AS 2016 2647).
 SR 632.10 Anhang
 
 19
 
 814.018
 
-Schutz des ökologischen Gleichgewichts
-
 Zolltarif-Nr.
 
-3201.
-1000
-2000
-9000
-3202.
-1000
-9000
-3203.
-
-0010
-0090
-3204.
-
-.
-
-1100
-
-1210
-1290
-1310
-1390
-1400
-1500
-1600
-1700
-
-1910
-1990
-2000
-9010
-9090
-3205. 0000
-
-20
+Schutz des ökologischen Gleichgewichts
 
 Produkt(e)/Produktegruppe(n)
 
-Gerbstoffauszüge pflanzlichen Ursprungs; Tannine und ihre Salze, Ether,
-Ester und andere Derivate:
-– Quebrachoauszug
-– Mimosaauszug
-– andere
-Synthetische organische Gerbstoffe; anorganische Gerbstoffe; Gerbstoffzubereitungen, auch natürliche Gerbstoffe enthaltend; Enzymzubereitungen zum Vorgerben:
-– synthetische organische Gerbstoffe
-– andere
-Farbstoffe pflanzlichen oder tierischen Ursprungs (einschliesslich Farbstoffauszüge, ausgenommen tierische Schwärzen), auch chemisch
-einheitlich; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen
-auf der Grundlage pflanzlicher oder tierischer Farbstoffe:
-– Erzeugnisse gemäss Listen im Teil 1b
-– andere
+1000 – Quebrachoauszug
+2000 – Mimosaauszug
+9000 – andere
+3202.
+Synthetische organische Gerbstoffe; anorganische Gerbstoffe;
+Gerbstoffzubereitungen, auch natürliche Gerbstoffe enthaltend; Enzymzubereitungen zum Vorgerben:
+1000 – synthetische organische Gerbstoffe
+9000 – andere
+3203.
+Farbstoffe pflanzlichen oder tierischen Ursprungs (einschliesslich Farbstoffauszüge, ausgenommen tierische Schwärzen), auch chemisch einheitlich; in
+Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage
+pflanzlicher oder tierischer Farbstoffe:
+0010 – Erzeugnisse gemäss Listen im Teil 1b
+0090 – andere
+3204.
 Synthetische organische Farbstoffe, auch chemisch einheitlich;
-in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der
-Grundlage synthetischer organischer Farbstoffe; synthetische organische
-Erzeugnisse der als fluoreszierende Aufheller oder als Luminophore
-verwendeten Art, auch chemisch einheitlich:
-– synthetische organische Farbstoffe und in Anmerkung 3 zu diesem
-Kapitel genannte Zubereitungen auf der Grundlage dieser Farbstoffe:
-– – Dispersionsfarbstoffe und Zubereitungen auf der Grundlage dieser
-Farbstoffe
-– – Säurefarbstoffe, auch metallisiert, und Zubereitungen auf der
-Grundlage dieser Farbstoffe; Beizenfarbstoffe und Zubereitungen
-auf der Grundlage dieser Farbstoffe:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
-– – basische Farbstoffe und Zubereitungen auf der Grundlage dieser
-Farbstoffe:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
-– – Direktfarbstoffe und Zubereitungen auf der Grundlage dieser
-Farbstoffe
-– – Küpenfarbstoffe (einschliesslich der in diesem Zustand als
-Pigmentfarben verwendbaren) und Zubereitungen auf der Grundlage
-dieser Farbstoffe
-– – Reaktivfarbstoffe und Zubereitungen auf der Grundlage dieser
-Farbstoffe
-– – Pigmentfarbstoffe und Zubereitungen auf der Grundlage dieser
-Farbstoffe
-– – andere, einschliesslich der Mischungen von mindestens zwei Farbstoffen der Nrn. 3204.11 bis 3204.19:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
-– synthetische organische Erzeugnisse der als fluoreszierende Aufheller
-verwendeten Art
+in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage
+synthetischer organischer Farbstoffe; synthetische organische Erzeugnisse der
+als fluoreszierende Aufheller oder als Luminophore verwendeten Art, auch
+chemisch einheitlich:
+– synthetische organische Farbstoffe und in Anmerkung 3 zu diesem Kapitel
+genannte Zubereitungen auf der Grundlage dieser Farbstoffe:
+1100 – – Dispersionsfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe
+– – Säurefarbstoffe, auch metallisiert, und Zubereitungen auf der Grundlage
+dieser Farbstoffe; Beizenfarbstoffe und Zubereitungen auf der Grundlage
+dieser Farbstoffe:
+1210 – – – Erzeugnisse gemäss Listen im Teil 1b
+1290 – – – andere
+– – basische Farbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe:
+1310 – – – Erzeugnisse ge
+mäss Listen im Teil 1b
+1390 – – – andere
+1400 – – Direktfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe
+1500 – – Küpenfarbstoffe (einschliesslich der in diesem Zustand als Pigmentfarben
+verwendbaren) und Zubereitungen auf der Grundlage dieser Farbstoffe
+1600 – – Reaktivfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe
+1700 – – Pigmentfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe
+– – andere, einschliesslich der Mischungen von mindestens zwei Farb-stoffen
+der Nrn. 3204.11 bis 3204.19:
+1910 – – Erzeugnisse gemäss Listen im Teil 1b
+1990 – – – andere
+2000 – synthetische organische Erzeugnisse der als fluoreszierende Aufheller verwendeten Art
 – andere:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
-Farblacke; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf
-der Grundlage dieser Farblacke
-
-Lenkungsabgabe auf flüchtige organische Verbindungen
-
-Zolltarif-Nr.52
-
+9010 – – Erzeugnisse gemäss Listen im Teil 1b
+9090 – – andere
+3205.0000 Farblacke; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der
+Grundlage dieser Farblacke
 3206.
+Andere Farbstoffe; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen, ausgenommen solche der Nrn. 3203, 3204 oder 3205; anorganische
+Erzeugnisse der als Luminophore verwendeten Art, auch chemisch einheitlich:
+– Pigmente und Zubereitungen auf der Grundlage von Titandioxid:
+1100 – – 80 % oder mehr Titandioxid enthaltend, auf die Trockensubstanz berechnet
+1900 – – andere
 
-1100
-1900
-2000
-4100
-4200
-4900
-5000
-3207.
+20
 
-1000
-2000
-3000
-4000
-3208.
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
-1000
-2000
-9000
-3209.
-1000
-9000
-3210. 0000
-3211. 0000
-3212.
-
-1000
-9000
-3213.
-1000
-9000
+Zolltarif-Nr.53
 
 814.018
 
 Produkt(e)/Produktegruppe(n)
 
-Andere Farbstoffe; in Anmerkung 3 zu diesem Kapitel genannte
-Zubereitungen, ausgenommen solche der Nrn. 3203, 3204 oder 3205;
-anorganische Erzeugnisse der als Luminophore verwendeten Art, auch
-chemisch einheitlich:
-– Pigmente und Zubereitungen auf der Grundlage von Titandioxid:
-– – 80 % oder mehr Titandioxid enthaltend, auf die Trockensubstanz
-berechnet
-– – andere
-– Pigmente und Zubereitungen auf der Grundlage von
-Chromverbindungen
+2000 – Pigmente und Zubereitungen auf der Grundlage von Chromverbindungen
 – andere Farbstoffe und andere Zubereitungen:
-– – Ultramarin und seine Zubereitungen
-– – Lithopone, andere Pigmente und Zubereitungen auf der Grundlage
-von Zinksulfid
-– – andere
-– anorganische Erzeugnisse der als Luminophore verwendeten Art
+4100 – – Ultramarin und seine Zubereitungen
+4200 – – Lithopone, andere Pigmente und Zubereitungen auf der Grundlage von
+Zinksulfid
+4900 – – andere
+5000 – anorganische Erzeugnisse der als Luminophore verwendeten Art
+3207.
 Zubereitete Pigmente, zubereitete Trübungsmittel und zubereitete Farben,
-Schmelzglasuren und andere verglasbare Massen, Engoben, flüssige
-Glanzmittel und ähnliche Zubereitungen, der in der Keramik-, Emaillieroder Glasindustrie verwendeten Art; Glasfritte und anderes Glas in Form
-von Pulver, Körnern, Schuppen oder Flocken:
-– Zubereitete Pigmente, zubereitete Trübungsmittel und zubereitete
-Farben und ähnliche Zubereitungen
-– Schmelzglasuren und andere verglasbare Massen, Engoben und
-ähnliche Zubereitungen
-– flüssige Glanzmittel und ähnliche Zubereitungen
-– Glasfritte und anderes Glas, in Form von Pulver, Körnern, Schuppen
-oder Flocken
+Schmelzglasuren und andere verglasbare Massen, Engoben, flüssige Glanzmittel und ähnliche Zubereitungen, der in der Keramik-, Emaillier- oder Glasindustrie verwendeten Art; Glasfritte und anderes Glas in Form von Pulver,
+Körnern, Schuppen oder Flocken:
+1000 – Zubereitete Pigmente, zubereitete Trübungsmittel und zubereitete Farben
+und ähnliche Zubereitungen
+2000 – Schmelzglasuren und andere verglasbare Massen, Engoben und ähnliche
+Zubereitungen
+3000 – flüssige Glanzmittel und ähnliche Zubereitungen
+4000 – Glasfritte und anderes Glas, in Form von Pulver, Körnern, Schuppen oder
+Flocken
+3208.
 Anstrichfarben und Lacke auf der Grundlage von synthetischen Polymeren
-oder modifizierten natürlichen Polymeren, in einem nicht wässerigen
-Medium dispergiert oder gelöst; Lösungen im Sinne der Anmerkung 4 zu
-diesem Kapitel:
-– auf der Grundlage von Polyestern
-– auf der Grundlage von Acryl – oder Vinylpolymeren
-– andere
+oder modifizierten natürlichen Polymeren, in einem nicht wässerigen Medium
+dispergiert oder gelöst; Lösungen im Sinne der Anmerkung 4 zu diesem
+Kapitel:
+1000 – auf der Grundlage von Polyestern
+2000 – auf der Grundlage von Acryl – oder Vinylpolymeren
+9000 – andere
+3209.
 Anstrichfarben und Lacke auf der Grundlage von synthetischen Polymeren
-oder modifizierten natürlichen Polymeren, in einem wässerigen
-Medium dispergiert oder gelöst:
-– auf der Grundlage von Acryl – oder Vinylpolymeren
-– andere
-Andere Anstrichfarben und Lacke; zubereitete Wasserpigmentfarben der
-zur Lederzurichtung verwendeten Art
-Zubereitete Sikkative
-Pigmente (einschliesslich Metallpulver und -flitter), in nichtwässerigen
-Medien dispergiert, flüssig oder pastenförmig, der zur Herstellung von
-Anstrichfarben verwendeten Art; Prägefolien; Färbemittel und andere
-Farbstoffe in Formen oder Verpackungen für den Einzelverkauf:
-– Prägefolien
-– andere
-Farben für Kunstmaler, für den Unterricht, für die Plakatmalerei, für Farbtönungen, zur Unterhaltung und ähnliche Farben, in Täfelchen, Tuben,
-Töpfchen, Fläschchen, Näpfchen oder ähnlichen Aufmachungen:
-– Farben in Zusammenstellungen
-– andere
+oder modifizierten natürlichen Polymeren, in einem wässerigen Medium
+dispergiert oder gelöst:
+1000 – auf der Grundlage von Acryl – oder Vinylpolymeren
+9000 – andere
+3210.0000 Andere Anstrichfarben und Lacke; zubereitete Wasserpigmentfarben der zur
+Lederzurichtung verwendeten Art
+3211.0000 Zubereitete Sikkative
+3212.
+Pigmente (einschliesslich Metallpulver und -flitter), in nichtwässerigen Medien
+dispergiert, flüssig oder pastenförmig, der zur Herstellung von Anstrichfarben
+verwendeten Art; Prägefolien; Färbemittel und andere Farbstoffe in Formen
+oder Verpackungen für den Einzelverkauf:
+1000 – Prägefolien
+9000 – andere
+3213.
+Farben für Kunstmaler, für den Unterricht, für die Plakatmalerei, für Farbtönungen, zur Unterhaltung und ähnliche Farben, in Täfelchen, Tuben, Töpfchen, Fläschchen, Näpfchen oder ähnlichen Aufmachungen:
+1000 – Farben in Zusammenstellungen
+9000 – andere
+3214.
+Glaserkitt, Harzzement und andere Kitte; Spachtelmassen für Malerarbeiten;
+nicht feuerfeste Verputzmassen in der für Maurerarbeiten verwendeten Art:
+1000 – Glaserkitte, Harzzemente und andere Kitte; Spachtelmassen für Malerarbeiten
+9000 – andere
+3215.
+Druckfarben, Tinten und Tuschen zum Schreiben oder Zeichnen sowie andere
+Tinten und Tuschen, auch konzentriert oder in fester Form:
+– Druckfarben:
+1100 – – schwarze
 
 21
 
 814.018
 
+Zolltarif-Nr.53
+
 Schutz des ökologischen Gleichgewichts
-
-Zolltarif-Nr.52
-
-3214.
-1000
-9000
-3215.
-1100
-1900
-9000
-3301.
-
-1200
-1300
-1900
-2400
-2500
-2910
-2930
-
-2980
-9090
-3302.
-
-9000
-3303. 0000
-3304.
-1000
-2000
-3000
-9100
-9900
-
-22
 
 Produkt(e)/Produktegruppe(n)
 
-Glaserkitt, Harzzement und andere Kitte; Spachtelmassen für Malerarbeiten; nicht feuerfeste Verputzmassen in der für Maurerarbeiten
-verwendeten Art:
-– Glaserkitte, Harzzemente und andere Kitte; Spachtelmassen für
-Malerarbeiten
-– andere
-Druckfarben, Tinten und Tuschen zum Schreiben oder Zeichnen sowie
-andere Tinten und Tuschen, auch konzentriert oder in fester Form:
-– Druckfarben:
-– – schwarze
-– – andere
-– andere
-Etherische Öle (auch terpenfrei gemacht), einschliesslich fester (konkreter)
-oder absoluter; Resinoide; Extraktions-Oleoresine; Konzentrate etherischer
-Öle in Fetten, nichtflüchtigen Ölen, Wachsen oder ähnlichen Stoffen,
-durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus der Herstellung terpenfreier etherischer Öle; destillierte aromatische Wässer und wässerige Lösungen etherischer Öle:
-– etherische Öle von Zitrusfrüchten:
-– – Orangenöl
-– – Zitronenöl
-– – andere
-– etherische Öle, ausgenommen von Zitrusfrüchten:
-– – Pfefferminzöl (Mentha piperita)
-– – andere Minzenöle
-– – andere:
-– – – Eucalyptus- und Sandelholzöle
-– – – Anis-, Bay-, Campher-, Cananga-, Carvi-, Fichtennadel-,
-Geranium-, Guajakholz-, Gurjunbalsam-, Kabriuvaholz-, Lavendelund Lavandin-, Lemongrass-, Litsea Cubeba-, Nelken-,
-Palmarosa-, Petitgrain-, Patchouli-, Rauten-, Rosenholz(einschliesslich mexikanisches Linaloeöl), Rosmarin-, Sassafras-,
-Shiu-(Ho-), Spick-, Sternanis-, Thymian-, Vetiver-, Wacholder-,
-Wermut-, Zedernholz-, Zimt-, Zitronellaöle
-– – – andere
-– – andere:
-– – – andere
-Mischungen von Riechstoffen und Mischungen (einschliesslich
-alkoholischer Lösungen) auf der Grundlage eines oder mehrerer dieser
-Stoffe, der als Industrierohstoffe verwendeten Art; andere Zubereitungen
-auf der Grundlage von Riechstoffen, der zum Herstellen von Getränken
-verwendeten Art:
-– andere
-Parfüm und Toilettenwasser
-Schönheitsmittel, Schminken und Hautpflegemittel, zubereitet,
-ausgenommen Arzneiwaren, einschliesslich Sonnenschutz- oder
-Bräunungsmittel; Zubereitungen für die Hand- oder Fusspflege:
-– Schminken für die Lippen
-– Schminken für die Augen
-– Zubereitungen für die Hand- oder Fusspflege
+1900 – – andere
 – andere:
-– – Puder, einschliesslich feste Puder
-– – andere
-
-Lenkungsabgabe auf flüchtige organische Verbindungen
-
-Zolltarif-Nr.52
-
+9010 – – Tintenpatronen (mit oder ohne integrierten Druckkopf), zum Einsetzen in
+Apparate der Nrn. 8443.31, 8443.32 oder 8443.39 bestimmt und mechanische oder elektrische Bauelemente aufweisend; feste Tinte in bearbeiteten
+Blöcken zum Einsetzen in Apparate der Nrn. 8443.31, 8443.32 oder 8443.39
+9090 – – andere
+3301.
+Etherische Öle (auch terpenfrei gemacht), einschliesslich fester (konkreter)
+oder absoluter; Resinoide; Extraktions-Oleoresine; Konzentrate etherischer Öle
+in Fetten, nichtflüchtigen Ölen, Wachsen oder ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige Nebenerzeugnisse aus der
+Herstellung terpenfreier etherischer Öle; destillierte aromatische Wässer und
+wässerige Lösungen etherischer Öle:
+– etherische Öle von Zitrusfrüchten:
+1200 – – Orangenöl
+1300 – – Zitronenöl
+1900 – – andere
+– etherische Öle, ausgenommen von Zitrusfrüchten:
+2400 – – Pfefferminzöl (Mentha piperita)
+2500 – – andere Minzenöle
+– – andere:
+2910 – – – Eucalyptus- und Sandelholzöle
+2930 – – – Anis-, Bay-, Campher-, Cananga-, Carvi-, Fichtennadel-, Geranium-,
+Guajakholz-, Gurjunbalsam-, Kabriuvaholz-, Lavendel- und Lavandin-,
+Lemongrass-, Litsea Cubeba-, Nelken-, Palmarosa-, Petitgrain-,
+Patchouli-, Rauten-, Rosenholz- (einschliesslich mexikanisches Linaloeöl), Rosmarin-, Sassafras-, Shiu-(Ho-), Spik-, Sternanis-, Thymian-,
+Vetiver-, Wacholder-, Wermut-, Zedernholz-, Zimt-, Zitronellaöle
+2980 – – – andere
+– – andere:
+9090 – – – andere
+3302.
+Mischungen von Riechstoffen und Mischungen (einschliesslich alkoholischer
+Lösungen) auf der Grundlage eines oder mehrerer dieser Stoffe, der als Industrierohstoffe verwendeten Art; andere Zubereitungen auf der Grundlage von
+Riechstoffen, der zum Herstellen von Getränken verwendeten Art:
+9000 – andere
+3303.0000 Parfüm und Toilettenwasser
+3304.
+Schönheitsmittel, Schminken und Hautpflegemittel, zubereitet, ausgenommen
+Arzneiwaren, einschliesslich Sonnenschutz- oder Bräunungsmittel; Zubereitungen für die Hand- oder Fusspflege:
+1000 – Schminken für die Lippen
+2000 – Schminken für die Augen
+3000 – Zubereitungen für die Hand- oder Fusspflege
+– andere:
+9100 – – Puder, einschliesslich feste Puder
+9900 – – andere
 3305.
-
-1000
-2000
-3000
-9000
-
+Zubereitungen für die Haarpflege:
+1000 – Haarwaschmittel
+2000 – Zubereitungen für die permanente Haarverformung
+3000 – Haarlacke
+9000 – andere
 3306.
-1000
-2000
-9010
-9090
-3307.
+Zubereitungen für die Mund- oder Zahnhygiene, einschliesslich Haftpuder und
+-cremen für künstliche Gebisse; Garne zur Reinigung der Zahnzwischenräume
+(Zahnseide), für den Einzelverkauf aufgemacht:
+1000 – Zahnpflegemittel
 
-1000
-2000
-3000
-4100
-4900
-9010
-9090
-ex 3401.
+22
 
-1100
-1990
-3000
-ex 3402.
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
+
+Zolltarif-Nr.53
 
 814.018
 
 Produkt(e)/Produktegruppe(n)
 
-Zubereitungen für die Haarpflege:
-– Haarwaschmittel
-– Zubereitungen für die permanente Haarverformung
-– Haarlacke
-– andere
-Zubereitungen für die Mund- oder Zahnhygiene, einschliesslich Haftpuder
-und -cremen für künstliche Gebisse; Garne zur Reinigung der Zahnzwischenräume (Zahnseide), für den Einzelverkauf aufgemacht:
-– Zahnpflegemittel
-– Garne zur Reinigung der Zahnzwischenräume (Zahnseide)
+2000 – Garne zur Reinigung der Zahnzwischenräume (Zahnseide)
 – andere:
-– – Haftmittel für Zahnprothesen
-– – andere
+9010 – – Haftmittel für Zahnprothesen
+9090 – – andere
+3307.
 Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren, Körperdesodorierungsmittel, zubereitete Badezusätze, Enthaarungsmittel, andere zubereitete Riechstoffe oder Körperpflegemittel und andere kosmetische Zubereitungen, anderweit weder genannt noch inbegriffen; zubereitete Raumdesodorierungsmittel, auch nicht parfümiert, auch mit desinfizierenden Eigenschaften:
-– Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren
-– Körperdesodorierungsmittel und Antitranspirationsmittel
-– parfümierte Salze und andere zubereitete Badezusätze
-– Zubereitungen zum Parfümieren oder Desodorieren von Räumen,
-einschliesslich der Riechstoffe für religiöse Zeremonien:
-– – «Agarbatti» (Räucherstäbchen) und andere Riechstoffe zum
-Abbrennen
-– – andere
+1000 – Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren
+2000 – Körperdesodorierungsmittel und Antitranspirationsmittel
+3000 – parfümierte Salze und andere zubereitete Badezusätze
+– Zubereitungen zum Parfümieren oder Desodorieren von Räumen, einschliesslich der Riechstoffe für religiöse Zeremonien:
+4100 – – «Agarbatti» (Räucherstäbchen) und andere Riechstoffe zum Abbrennen
+4900 – – andere
 – andere:
-– – Lösungen für Kontaktlinsen oder künstliche Augen
-– – andere
-Seifen; als Seife verwendbare organische grenzflächenaktive Erzeugnisse
-und Zubereitungen, in Stangen, Blöcken, geformten Stücken oder Figuren,
-auch Seife enthaltend; organisch grenzflächenaktive Erzeugnisse und
-Zubereitungen zum Waschen der Haut, in flüssiger oder dickflüssiger
-Form, in Aufmachung für den Einzelverkauf, auch Seife enthaltend;
-Papier, Watte, Filze und Vliesstoffe, mit Seife oder Reinigungsmitteln
-imprägniert, bestrichen oder überzogen:
+9010 – – Lösungen für Kontaktlinsen oder künstliche Augen
+9090 – – andere
+ex 3401.
+Seifen; als Seife verwendbare organische grenzflächenaktive Erzeugnisse und
+Zubereitungen, in Stangen, Blöcken, geformten Stücken oder Figuren, auch
+Seife enthaltend; organisch grenzflächenaktive Erzeugnisse und Zubereitungen
+zum Waschen der Haut, in flüssiger oder dickflüssiger Form, in Aufmachung
+für den Einzelverkauf, auch Seife enthaltend; Papier, Watte, Filze und
+Vliesstoffe, mit Seife oder Reinigungsmitteln imprägniert, bestrichen oder
+überzogen:
 – Seifen, organische grenzflächenaktive Erzeugnisse und Zubereitungen
-in Stangen, Blöcken, geformten Stücken oder Figuren; Papier, Watte,
-Filze und Vliesstoffe, mit Seife oder Reinigungsmitteln imprägniert,
-bestrichen oder überzogen:
-– – zur Körperpflege (einschliesslich derjenigen zu medizinischen
-Zwecken)
+in Stangen, Blöcken, geformten Stücken oder Figuren; Papier, Watte, Filze
+und Vliesstoffe, mit Seife oder Reinigungsmitteln imprägniert, bestrichen
+oder überzogen:
+1100 – – zur Körperpflege (einschliesslich derjenigen zu medizinischen Zwecken)
 – – andere:
-– – – andere (als gewöhnliche Seifen)
-– organisch grenzflächenaktive Erzeugnisse und Zubereitungen zum
-Waschen der Haut, in flüssiger oder dickflüssiger Form,
-in Aufmachung für den Einzelverkauf, auch Seife enthaltend
-Organische grenzflächenaktive Stoffe (ausgenommen Seifen); grenzflächenaktive Zubereitungen, zubereitete Waschmittel (einschliesslich
-Waschhilfsmittel) und zubereitete Reinigungsmittel, auch Seife enthaltend,
-ausgenommen solche der Nr. 3401; ausgenommen gebrauchsfertiger
-Textilwaschmittel der Tarifnummer 3402.2000/9000.
+1990 – – – andere (als gewöhnliche Seifen)
+3000 – organisch grenzflächenaktive Erzeugnisse und Zubereitungen zum Waschen
+der Haut, in flüssiger oder dickflüssiger Form, in Aufmachung für den Einzelverkauf, auch Seife enthaltend
+ex 3402.
+Organische grenzflächenaktive Stoffe (ausgenommen Seifen); grenzflächenaktive Zubereitungen, zubereitete Waschmittel (einschliesslich Waschhilfsmittel)
+und zubereitete Reinigungsmittel, auch Seife enthaltend, ausgenommen solche
+der Nr. 3401; ausgenommen gebrauchsfertiger Textilwaschmittel der Tarifnummer 3402.2000/9000.
+– organische grenzflächenaktive Stoffe, auch in Aufmachungen für den Einzelverkauf:
+– – anionaktiv:
+1110 – – – Ölsulfonate
+1190 – – – andere
+– – kationaktiv:
+1210 – – – Erzeugnisse gemäss Listen im Teil 1b
+1290 – – – andere
+– – nicht ionogen:
+1310 – – – Erzeugnisse gemäss Listen im Teil 1b
+1390 – – – andere
+1900 – – andere
+2000 – Zubereitungen in Aufmachungen für den Einzelverkauf
+9000 – andere
+3403.
+Zubereitete Schmiermittel (einschliesslich Schneidöle, Zubereitungen zum
 
 23
 
 814.018
 
+Zolltarif-Nr.53
+
 Schutz des ökologischen Gleichgewichts
-
-Zolltarif-Nr.52
-
-1110
-1190
-1210
-1290
-1310
-1390
-1900
-2000
-9000
-3403.
-
-1100
-1900
-9100
-9900
-3405.
-
-1000
-2000
-3000
-4000
-9000
-3506.
-
-1000
-
-9110
-9120
-9190
-
-24
 
 Produkt(e)/Produktegruppe(n)
 
-– organische grenzflächenaktive Stoffe, auch in Aufmachungen für den
-Einzelverkauf:
-– – anionaktiv:
-– – – Ölsulfonate
-– – – andere
-– – kationaktiv:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
-– – nicht ionogen:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
-– – andere
-– Zubereitungen in Aufmachungen für den Einzelverkauf
-– andere
-Zubereitete Schmiermittel (einschliesslich Schneidöle, Zubereitungen zum
-Lösen von Schrauben, zubereitete Rostschutz- oder Korrosionsschutzmittel und Formentrennmittel, auf der Grundlage von Schmierstoffen) und
-Zubereitungen der als Schmälzmittel für Spinnstoffe, Mittel zum Ölen
-oder Fetten von Leder, Pelzen oder anderen Stoffen verwendeten Art, ausgenommen solche, die als wesentlichen Bestandteil 70 Gewichtsprozent
-oder mehr Erdöl oder Öl aus bituminösen Mineralien enthalten:
+Lösen von Schrauben, zubereitete Rostschutz- oder Korrosionsschutzmittel
+und Formentrennmittel, auf der Grundlage von Schmierstoffen) und Zubereitungen der als Schmälzmittel für Spinnstoffe, Mittel zum Ölen oder Fetten von
+Leder, Pelzen oder anderen Stoffen verwendeten Art, ausgenommen solche,
+die als wesentlichen Bestandteil 70 Gewichtsprozent oder mehr Erdöl oder Öl
+aus bituminösen Mineralien enthalten:
 – Erdöl oder Öl aus bituminösen Mineralien enthaltend:
-– – Zubereitungen zum Behandeln von Spinnstoffen, Leder, Pelzen
-oder anderen Stoffen
-– – andere
+1100 – – Zubereitungen zum Behandeln von Spinnstoffen, Leder, Pelzen oder anderen Stoffen
+1900 – – andere
 – andere:
-– – Zubereitungen zum Behandeln von Spinnstoffen, Leder, Pelzen
-oder anderen Stoffen
-– – andere
-Schuhwichsen und Schuhcremen, Möbel- oder Fussbodenwachse, Poliermittel für Karosserien, Glas oder Metalle, Scheuerpasten und -pulver und
-ähnliche Zubereitungen (auch in Form von Papier, Watte, Filz, Vliesstoff,
-Zellkunststoff oder Zellkautschuk, mit diesen Zubereitungen imprägniert,
-bestrichen oder überzogen), ausgenommen Wachse der Nr. 3404:
-– Wichsen, Cremen und ähnliche Zubereitungen für Schuhe oder Leder
-– Wachse und ähnliche Zubereitungen für Holzmöbel, Parkette und
-andere Holzwaren
-– Poliermittel und ähnliche Zubereitungen für Karosserien, andere als
-Poliermittel für Metalle
-– Scheuerpasten, Scheuerpulver und andere zubereitete Scheuermittel
-– andere
+9100 – – Zubereitungen zum Behandeln von Spinnstoffen, Leder, Pelzen oder anderen Stoffen
+9900 – – andere
+3405.
+Schuhwichsen und Schuhcremen, Möbel- oder Fussbodenwachse, Poliermittel
+für Karosserien, Glas oder Metalle, Scheuerpasten und -pulver und ähnliche
+Zubereitungen (auch in Form von Papier, Watte, Filz, Vliesstoff, Zellkunststoff oder Zellkautschuk, mit diesen Zubereitungen imprägniert, bestrichen
+oder überzogen), ausgenommen Wachse der Nr. 3404:
+1000 – Wichsen, Cremen und ähnliche Zubereitungen für Schuhe oder Leder
+2000 – Wachse und ähnliche Zubereitungen für Holzmöbel, Parkette und andere
+Holzwaren
+3000 – Poliermittel und ähnliche Zubereitungen für Karosserien, andere als Poliermittel für Metalle
+4000 – Scheuerpasten, Scheuerpulver und andere zubereitete Scheuermittel
+9000 – andere
+3506.
 Zubereitete Klebstoffe, anderweit weder genannt noch inbegriffen;
 Erzeugnisse aller Art zur Verwendung als Klebstoff, in Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als 1 kg, als Klebstoff
 aufgemacht:
-– Erzeugnisse aller Art zur Verwendung als Klebstoff, in
-Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als
-1 kg, als Klebstoff aufgemacht
+1000 – Erzeugnisse aller Art zur Verwendung als Klebstoff, in Einzelverkaufspackungen mit einem Nettogewicht von nicht mehr als 1 kg, als Klebstoff aufgemacht
 – andere:
-– – Klebstoffe auf der Grundlage von Kautschuk oder Kunststoffen
-(einschliesslich Kunstharzen):
-– – – in organischen Lösungsmitteln
-– – – in Wasser
-– – – andere
-
-Lenkungsabgabe auf flüchtige organische Verbindungen
-
-Zolltarif-Nr.52
-
-9910
-9990
+– – Klebstoffe auf der Grundlage von Kautschuk oder Kunststoffen (einschliesslich Kunstharzen):
+9130 – – – durchsichtige Klebefolien und härtbare durchsichtige Flüssigklebstoffe
+der ausschliesslich oder hauptsächlich zur Herstellung von Flachbildschirmen oder berührungsempfindlichen Bildschirmen verwendeten Art
+9180 – – – andere
+9910 – – – zu Futterzwecken
+9990 – – – andere
 3707.
-
-1000
-9000
+Chemische Zubereitungen für photographische Zwecke, ausgenommen Lacke,
+Klebstoffe und ähnliche Zubereitungen; unvermischte Erzeugnisse, entweder
+für photographische Zwecke dosiert oder gebrauchsfertig in Aufmachungen für
+den Einzelverkauf:
+1000 – Emulsionen zur Erzeugung lichtempfindlicher Oberflächen
+9000 – andere
 3805.
+Balsamterpentinöl, Kienöl, Wurzelterpentinöl oder Sulfatterpentinöl und
+andere terpenhaltige Öle aus der Destillation oder einer anderen
+Behandlung der Nadelhölzer; Dipenten, roh; Sulfitterpentinöl und anderes PCymol, roh; Pine-Öl, als Hauptbestandteil alpha-Terpineol enthaltend:
+1000 – Balsamterpentinöl, Kienöl, Wurzelterpentinöl oder Sulfatterpentinöl
+9000 – andere
 
-1000
-9000
-3808.
+24
 
-5010
-5090
-9110
-9190
-9210
-9290
-9310
-9390
-9410
-9490
-9900
-3809.
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
-1010
-1090
-9100
-9200
-9300
+Zolltarif-Nr.53
 
 814.018
 
 Produkt(e)/Produktegruppe(n)
 
-– – andere:
-– – – zu Futterzwecken
-– – – andere
-Chemische Zubereitungen für photographische Zwecke, ausgenommen
-Lacke, Klebstoffe und ähnliche Zubereitungen; unvermischte Erzeugnisse,
-entweder für photographische Zwecke dosiert oder gebrauchsfertig in
-Aufmachungen für den Einzelverkauf:
-– Emulsionen zur Erzeugung lichtempfindlicher Oberflächen
-– andere
-Balsamterpentinöl, Kienöl, Wurzelterpentinöl oder Sulfatterpentinöl und
-andere terpenhaltige Öle aus der Destillation oder einer anderen
-Behandlung der Nadelhölzer; Dipenten, roh; Sulfitterpentinöl und anderes
-P-Cymol, roh; Pine-Öl, als Hauptbestandteil alpha-Terpineol enthaltend:
-– Balsamterpentinöl, Kienöl, Wurzelterpentinöl oder Sulfatterpentinöl
-– andere
+3808.
+
 Insekticide, Rodenticide, Fungicide, Herbicide, Keimhemmungsmittel und
-Pflanzenwuchsregulatoren, Desinfektionsmittel und ähnliche Erzeugnisse,
-in Formen oder Aufmachungen für den Einzelverkauf oder in Form von
-Zubereitungen oder Waren, wie Schwefelbänder, Schwefelfäden,
+Pflanzenwuchsregulatoren, Desinfektionsmittel und ähnliche Erzeugnisse, in
+Formen oder Aufmachungen für den Einzelverkauf oder in Form von Zubereitungen oder Waren, wie Schwefelbänder, Schwefelfäden,
 Schwefelkerzen und Fliegenfänger:
 – in Unternummern-Anmerkung 1 zu diesem Kapitel genannte Waren:
-– – auf der Grundlage von Schwefel oder Kupferverbindungen
-– – andere
+5200 – – DDT (ISO) (Clofenotan (INN)), in Aufmachungen mit einem
+Nettogewicht von nicht mehr als 300 g
+5900 – – andere
+– in Unternummern-Anmerkung 2 zu diesem Kapitel genannte Waren:
+6100 – – in Aufmachungen mit einem Nettogewicht von nicht mehr als 300 g
+6200 – – in Aufmachungen mit einem Nettogewicht von mehr als 300 g, jedoch
+nicht mehr als 7,5 kg
+6900 – – andere
 – andere:
 – – Insektizide:
-– – – auf der Grundlage von Schwefel oder Kupferverbindungen
-– – – andere
+9120 – – – auf der Grundlage von Schwefel oder Kupferverbindungen
+9180 – – – andere
 – – Fungizide:
-– – – auf der Grundlage von Schwefel oder Kupferverbindungen
-– – – andere
+9220 – – – auf der Grundlage von Schwefel oder Kupferverbindungen
+9280 – – – andere
 – – Herbizide, Keimhemmungsmittel und Pflanzenwuchsregulatoren:
-– – – auf der Grundlage von Schwefel oder Kupferverbindungen
-– – – andere
+9320 – – – auf der Grundlage von Schwefel oder Kupferverbindungen
+9380 – – – andere
 – – Desinfektionsmittel:
-– – – Erzeugnisse gemäss Listen im Teil 1 b
-– – – andere
-– – andere
-Appretur- oder Ausrüstungsmittel, Beschleuniger zum Färben oder
-Fixieren von Farbstoffen und andere Erzeugnisse und Zubereitungen
-(z. B. zubereitete Schlichtemittel und zubereitete Beizmittel), der in der
-Textilindustrie, Papierindustrie, Lederindustrie oder in ähnlichen
-Industrien verwendeten Art, anderweit weder genannt noch inbegriffen:
+9410 – – – Erzeugnisse gemäss Listen im Teil 1 b
+9480 – – – andere
+9900 – – andere
+3809.
+Appretur- oder Ausrüstungsmittel, Beschleuniger zum Färben oder Fixieren
+von Farbstoffen und andere Erzeugnisse und Zubereitungen (z. B. zubereitete
+Schlichtemittel und zubereitete Beizmittel), der in der Textilindustrie, Papierindustrie, Lederindustrie oder in ähnlichen Industrien verwendeten Art, anderweit weder genannt noch inbegriffen:
 – auf der Grundlage von Stärke oder Stärkederivaten:
-– – zu Futterzwecken
-– – andere
+1010 – – zu Futterzwecken
+1090 – – andere
 – andere:
-– – der in der Textilindustrie oder in ähnlichen Industrien verwendeten
-Art
-– – der in der Papierindustrie oder in ähnlichen Industrien verwendeten
-Art
-– – der in der Lederindustrie oder in ähnlichen Industrien verwendeten
-Art
+9100 – – der in der Textilindustrie oder in ähnlichen Industrien verwendeten Art
+9200 – – der in der Papierindustrie oder in ähnlichen Industrien verwendeten Art
+9300 – – der in der Lederindustrie oder in ähnlichen Industrien verwendeten Art
+3810.
+Zubereitungen zum Abbeizen von Metallen; Flussmittel und andere Hilfsmittel
+zum Schweissen oder Löten von Metallen; Pasten und Pulver zum Schweissen
+oder Löten, aus Metall und anderen Stoffen bestehend; Zubereitungen der als
+Überzugs- oder Füllmasse für Schweisselektroden oder Schweissstäbe verwendeten Art:
+1000 – Zubereitungen zum Abbeizen von Metallen; Pasten und Pulver zum
+Schweissen und Löten, aus Metall und anderen Stoffen bestehend
+9000 – andere
+3814.
+Zusammengesetzte organische Lösungs- und Verdünnungsmittel, anderweit
+weder genannt noch inbegriffen; Zubereitungen zum Entfernen von Farben
+oder Lacken:
+0090 – andere
+3815.
+Reaktionsauslöser, Reaktionsbeschleuniger und zubereitete Katalysatoren,
+anderweit weder genannt noch inbegriffen
+– auf Trägern fixierte Katalysatoren:
 
 25
 
 814.018
 
+Zolltarif-Nr.53
+
 Schutz des ökologischen Gleichgewichts
-
-Zolltarif-Nr.52
-
-3810.
-
-1000
-9000
-3814.
-0090
-3815.
-1100
-1200
-1900
-9000
-3817.
-0090
-3820. 0000
-3824.
-
-1010
-1090
-3000
-4000
-5000
-6000
-7100
-
-7200
-7300
-7400
-
-7500
-7600
-7700
-
-26
 
 Produkt(e)/Produktegruppe(n)
 
-Zubereitungen zum Abbeizen von Metallen; Flussmittel und andere Hilfsmittel zum Schweissen oder Löten von Metallen; Pasten und Pulver zum
-Schweissen oder Löten, aus Metall und anderen Stoffen bestehend;
-Zubereitungen der als Überzugs- oder Füllmasse für Schweisselektroden
-oder Schweissstäbe verwendeten Art:
-– Zubereitungen zum Abbeizen von Metallen; Pasten und Pulver zum
-Schweissen und Löten, aus Metall und anderen Stoffen bestehend
-– andere
-Zusammengesetzte organische Lösungs- und Verdünnungsmittel,
-anderweit weder genannt noch inbegriffen; Zubereitungen zum Entfernen
-von Farben oder Lacken:
-– andere
-Reaktionsauslöser, Reaktionsbeschleuniger und zubereitete Katalysatoren,
-anderweit weder genannt noch inbegriffen
-– auf Trägern fixierte Katalysatoren:
-– – mit Nickel oder einer Nickelverbindung als Aktivsubstanz
-– – mit Edelmetall oder einer Edelmetallverbindung als Aktivsubstanz
-– – andere
-– andere
-Alkylbenzol-Gemische und Alkylnaphthalin-Gemische, ausgenommen
-solche der Nrn. 2707 oder 2902:
-– andere
-Zubereitete Gefrierschutzmittel und zubereitete Flüssigkeiten zum
-Enteisen
-Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische
-Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter
-Industrien (einschliesslich Mischungen von Naturprodukten) anderweit
-weder genannt noch inbegriffen:
+1100 – – mit Nickel oder einer Nickelverbindung als Aktivsubstanz
+1200 – – mit Edelmetall oder einer Edelmetallverbindung als Aktivsubstanz
+1900 – – andere
+9000 – andere
+3817.
+Alkylbenzol-Gemische und Alkylnaphthalin-Gemische, ausgenommen solche
+der Nrn. 2707 oder 2902:
+0090 – andere
+3820.0000 Zubereitete Gefrierschutzmittel und zubereitete Flüssigkeiten zum Enteisen
+3824.
+Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter
+Industrien (einschliesslich Mischungen von Naturprodukten) anderweit weder
+genannt noch inbegriffen:
 – zubereitete Bindemittel für Giessereiformen oder -kerne:
-– – zu Futterzwecken
-– – andere
-– nicht gesinterte Metallcarbide, untereinander oder mit metallischen
-Bindemitteln gemischt
-– zubereitete Additive für Zement, Mörtel oder Beton
-– Mörtel und Beton, nicht feuerfest
-– Sorbit, ausgenommen solches der Nr. 2905.44
-– Mischungen, die Methan-, Ethan- oder Propan-Halogenderivate
-enthalten:
-– – Fluorchlorkohlenwasserstoffe (FCKW) enthaltend, auch teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW), perfluorierte
-Kohlenwasserstoffe (PFKW) oder teilfluorierte Kohlenwasserstoffe (HFKW) enthaltend
-– – Bromchlordifluormethan, Bromtrifluormethan oder Dibromtetrafluorethan enthaltend
-– – teilhalogenierte Brom-Fluor-Kohlenwasserstoffe (HBFKW)
-enthaltend
-– – teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW)
-enthaltend, auch perfluorierte Kohlenwasserstoffe (PFKW) oder teilfluorierte (KFKW) Kohlenwasserstoffe enthaltend, aber keine Fluorchlorkohlenwasserstoffe (FCKW) enthaltend
-– – Tetrachlorkohlenstoff enthaltend
-– – 1,1,1-Trichlorethan (Methylchloroform) enthaltend
-– – Brommethan (Methylbromid) oder Bromchlormethan enthaltend
+1010 – – zu Futterzwecken
+1090 – – andere
+3000 – nicht gesinterte Metallcarbide, untereinander oder mit metallischen Bindemitteln gemischt
+4000 – zubereitete Additive für Zement, Mörtel oder Beton
+5000 – Mörtel und Beton, nicht feuerfest
+6000 – Sorbit, ausgenommen solches der Nr. 2905.44
+– Mischungen, die Methan-, Ethan- oder Propan-Halogenderivate enthalten:
+7100 – – Fluorchlorkohlenwasserstoffe (FCKW) enthaltend, auch teilhalogenierte
+Fluorchlorkohlenwasserstoffe (HFCKW), perfluorierte Kohlenwasserstoffe (PFKW) oder teilfluorierte Kohlenwasserstoffe (HFKW) enthaltend
+7200 – – Bromchlordifluormethan, Bromtrifluormethan oder Dibromtetrafluorethan enthaltend
+7300 – – teilhalogenierte Brom-Fluor-Kohlenwasserstoffe (HBFKW) enthaltend
+7400 – – teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW) enthaltend, auch
+perfluorierte Kohlenwasserstoffe (PFKW) oder teilfluorierte (KFKW)
+Kohlenwasserstoffe enthaltend, aber keine Fluorchlorkohlenwasserstoffe
+(FCKW) enthaltend
+7500 – – Tetrachlorkohlenstoff enthaltend
+7600 – – 1,1,1-Trichlorethan (Methylchloroform) enthaltend
+7700 – – Brommethan (Methylbromid) oder Bromchlormethan enthaltend
+7800 – – perfluorierte Kohlenwasserstoffe (PFKW) oder teilfluorierte Kohlenwasserstoffe (HFKW) enthaltend, aber keine Fluorchlorkohlenwasserstoffe
+(FCKW) oder teilhalogenierte Fluorkohlenwasserstoffe (HFCKW) enthaltend
+7900 – – andere
+– in Unternummern-Anmerkung 3 zu diesem Kapitel genannte Waren
+8100 – – Oxiran (Ethylenoxid) enthaltend
+8200 – – polychlorierte Biphenyle (PCB), polychlorierte Terphenyle (PCT) oder
+polybromierte Biphenyle (PBB) enthaltend
+8300 – – Tris(2,3-dibrompropyl)phosphat enthaltend
+8400 – – Aldrin (ISO), Camphechlor (ISO) (Toxaphen), Chlordan (ISO), Chlordecon (ISO), DDT (ISO) (Clofenotan (INN), 1,1,1-Trichlor-2,2-bis(pchlorphenyl)ethan), Dieldrin (ISO, INN), Endosulfan (ISO), Endrin ISO),
+Heptachlor (ISO) oder Mirex (ISO) enthaltend
+8500 – – 1,2,3,4,5,6-Hexachlorcyclohexan (HCH (ISO)), einschliesslich Lindan
+(ISO, INN), enthaltend
+8600 – – Pentachlorbenzol (ISO) oder Hexachlorbenzol (ISO) enthaltend
+8700 – – Perfluoroctansulfonsäure, ihre Salze, Perfluoroctansulfonamid oder
+Perfluoroctansulfonylfluorid enthaltend
+8800 – – Tetra-, Penta-,Hexa-, Hepta-oder Octabromdiphenylether enthaltend
+– andere:
+9100 – – Mischungen und Zubereitungen hauptsächlich aus (5-Ethyl-2-methyl-2-
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+26
 
-Zolltarif-Nr.52
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
-7800
-
-7900
-
-8100
-8200
-8300
-
-9011
-9019
-
-3825.
-
-9091
-9098
-
-1000
-2000
-3000
-4100
-4900
-5000
-6100
-6900
-9010
-9090
-3826.
-0090
-3901.
-
-1000
-2000
-3000
-9010
-9090
-
-3902.
-
-1000
-2000
-3000
+Zolltarif-Nr.53
 
 814.018
 
 Produkt(e)/Produktegruppe(n)
 
-– – perfluorierte Kohlenwasserstoffe (PFKW) oder teilfluorierte
-Kohlenwasserstoffe (HFKW) enthaltend, aber keine Fluorchlorkohlenwasserstoffe (FCKW) oder teilhalogenierte Fluorkohlenwasserstoffe (HFCKW) enthaltend
-– – andere
-– Mischungen und Zubereitungen, die Oxiran (Ethylenoxid),
-polybromierte Biphenyle (PBB), polychlorierte Biphenyle (PCB),
-polychlorierte Terphenyle (PCT) oder Tris(2,3-dibrompropyl)phosphat
-enthalten:
-– – Oxiran (Ethylenoxid) enthaltend
-– – polychlorierte Biphenyle (PCB), polychlorierte Terphenyle (PCT)
-oder polybromierte Biphenyle (PBB) enthaltend
-– – Tris(2,3-dibrompropyl)phosphat enthaltend
-– andere:
-– – Zubereitungen für pharmazeutischen Gebrauch, Zubereitungen für
-Lebensmittel:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
+oxido-1,3,2-dioxaphosphinan-5-yl)methyl-methylmethylphosphonat und
+Bis [(5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl] methylphosphonat bestehend
 – – andere:
-– – – zu Futterzwecken
-– – – andere
-Rückstände der chemischen Industrie oder verwandter Industrien,
-anderweit weder genannt noch inbegriffen; Siedlungsmüll; Klärschlamm;
-andere in Anmerkung 6 zu diesem Kapitel erwähnten Abfälle
+– – – Zubereitungen für pharmazeutischen Gebrauch, Zubereitungen für
+Lebensmittel:
+9911 – – – – Erzeugnisse gemäss Listen im Teil 1 b
+9919 – – – – andere
+– – – andere:
+9991 – – – – zu Futterzwecken
+9999 – – – – andere
+3825.
+Rückstände der chemischen Industrie oder verwandter Industrien, anderweit
+weder genannt noch inbegriffen; Siedlungsmüll; Klärschlamm; andere in
+Anmerkung 6 zu diesem Kapitel erwähnten Abfälle
 (ausgenommen VOC-haltige Sonderabfälle [mit Begleitschein für Sonderabfälle]):
-– Siedlungsmüll
-– Klärschlamm
-– klinische Abfälle
+1000 – Siedlungsmüll
+2000 – Klärschlamm
+3000 – klinische Abfälle
 – Abfälle von organischen Lösungsmitteln:
-– – halogeniert
-– – andere
-– Abfälle von flüssigen Abbeizmitteln für Metalle, hydraulischen
-Flüssigkeiten, Bremsflüssigkeiten und Gefrierschutzflüssigkeiten
+4100 – – halogeniert
+4900 – – andere
+5000 – Abfälle von flüssigen Abbeizmitteln für Metalle, hydraulischen Flüssigkeiten, Bremsflüssigkeiten und Gefrierschutzflüssigkeiten
 – andere Abfälle der chemischen Industrie oder verwandter Industrien:
-– – vorwiegend organische Bestandteile enthaltend
-– – andere
+6100 – – vorwiegend organische Bestandteile enthaltend
+6900 – – andere
 – andere:
-– – zu Futterzwecken
-– – andere
+9010 – – zu Futterzwecken
+9090 – – andere
+3826.
 Biodiesel und seine Mischungen, keine Erdöle oder Öle aus bituminösen
-Mineralien enthaltend oder mit einem Gewichtsanteil an Erdölen oder
-Ölen aus bituminösen Mineralien von weniger als 70 %:
-– andere
+Mineralien enthaltend oder mit einem Gewichtsanteil an Erdölen oder Ölen aus
+bituminösen Mineralien von weniger als 70 %:
+0090 – andere
+3901.
 Polymere des Ethylens, in Primärformen:
-– Polyethylen mit einer Dichte von weniger als 0,94
-– Polyethylen mit einer Dichte von 0,94 oder mehr
-– Ethylen -Vinylacetat-Copolymere
+1000 – Polyethylen mit einer Dichte von weniger als 0,94
+2000 – Polyethylen mit einer Dichte von 0,94 oder mehr
+3000 – Ethylen -Vinylacetat-Copolymere
+4000 – Ethylen-alpha-Olefin-Copolymere mit einer Dichte von weniger als 0,94
 – andere:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
+9010 – – Erzeugnisse gemäss Listen im Teil 1b
+9090 – – andere
+3902.
 Polymere des Propylens oder anderer Olefine, in Primärformen:
-– Polypropylen
-– Polyisobutylen
-– Propylen-Copolymere
+1000 – Polypropylen
+2000 – Polyisobutylen
+3000 – Propylen-Copolymere
+– andere:
+9010 – – Erzeugnisse gemäss Listen im Teil 1b
+9090 – – andere
+3903.
+Polymere des Styrols, in Primärformen:
+– Polystyrol:
+1100 – – expandierbar
+1900 – – anderes
+2000 – Styrol-Acrylnitril-Copolymere (SAN)
+3000 – Acrylnitril-Butadien-Styrol-Copolymere (ABS)
+9000 – andere
 
 27
 
 814.018
 
-Schutz des ökologischen Gleichgewichts
+Zolltarif-Nr.53
 
-Zolltarif-Nr.52
-
-9010
-9090
-3903.
-1100
-1900
-2000
-3000
-9000
 3904.
-1000
-2100
-2200
-3000
-4000
-5000
-6100
-6900
-9000
-3905.
-1200
-1900
-2100
-2900
-3000
-9100
-9910
-9990
-3906.
 
-1000
-9010
-9090
-
-3907.
-
-1010
-1090
-2010
-2090
-3010
-3090
-
-28
+Schutz des ökologischen Gleichgewichts
 
 Produkt(e)/Produktegruppe(n)
 
-– andere:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
-Polymere des Styrols, in Primärformen:
-– Polystyrol:
-– – expandierbar
-– – anderes
-– Styrol-Acrylnitril-Copolymere (SAN)
-– Acrylnitril-Butadien-Styrol-Copolymere (ABS)
-– andere
-Polymere des Vinylchlorids oder anderer halogenierter Olefine,
-in Primärformen:
-– Poly(vinylchlorid), nicht mit anderen Stoffen gemischt
+Polymere des Vinylchlorids oder anderer halogenierter Olefine, in Primärformen:
+1000 – Poly(vinylchlorid), nicht mit anderen Stoffen gemischt
 – anderes Poly(vinylchlorid):
-– – nicht weich gemacht
-– – weich gemacht
-– Vinylchlorid-Vinylacetat-Copolymere
-– andere Copolymere des Vinylchlorids
-– Polymere des Vinylidenchlorids
+2100 – – nicht weich gemacht
+2200 – – weich gemacht
+3000 – Vinylchlorid-Vinylacetat-Copolymere
+4000 – andere Copolymere des Vinylchlorids
+5000 – Polymere des Vinylidenchlorids
 – fluorierte Polymere:
-– – Polytetrafluorethylen
-– – andere
-– andere
-Polymere des Vinylacetats oder anderer Vinylester, in Primärformen;
-andere Polymere des Vinyls, in Primärformen:
+6100 – – Polytetrafluorethylen
+6900 – – andere
+9000 – andere
+3905.
+Polymere des Vinylacetats oder anderer Vinylester, in Primärformen; andere
+Polymere des Vinyls, in Primärformen:
 – Poly(vinylacetat):
-– – in wässeriger Dispersion
-– – andere
+1200 – – in wässeriger Dispersion
+1900 – – andere
 – Copolymere des Vinylacetats:
-– – in wässeriger Dispersion
-– – andere
-– Poly(vinylalkohol), auch nicht hydrolisierte Acetatgruppen
-enthaltend
+2100 – – in wässeriger Dispersion
+2900 – – andere
+3000 – Poly(vinylalkohol), auch nicht hydrolisierte Acetatgruppen enthaltend
 – andere:
-– – Copolymere
+9100 – – Copolymere
 – – andere:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
+9910 – – – Erzeugnisse gemäss Listen im Teil 1b
+9990 – – – andere
+3906.
 Acrylpolymere in Primärformen:
-– Poly(methyl-metacrylat)
+1000 – Poly(methyl-metacrylat)
 – andere:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
-Polyacetale, andere Polyether und Epoxyharze, in Primärformen;
-Polycarbonate, Alkydharze, Allylpolyester und andere Polyester,
-in Primärformen:
+9010 – – Erzeugnisse gemäss Listen im Teil 1b
+9090 – – andere
+3907.
+Polyacetale, andere Polyether und Epoxyharze, in Primärformen; Polycarbonate, Alkydharze, Allylpolyester und andere Polyester, in Primärformen:
 – Polyacetale:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
+1010 – – Erzeugnisse gemäss Listen im Teil 1b
+1090 – – andere
 – andere Polyether:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
+2010 – – Erzeugnisse gemäss Listen im Teil 1b
+2090 – – andere
 – Epoxidharze:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
+3010 – – Erzeugnisse gemäss Listen im Teil 1b
+3090 – – andere
+4000 – Polycarbonate
+5000 – Alkydharze
+– Poly(ethylenterephthalat)
+6100 – – mit einer Viskositätszahl von 78 ml /g oder mehr
+6900 – – andere
+7000 – Poly(milchsäure)
+– andere Polyester:
+9100 – – ungesättigt
+– – andere:
+9910 – – – Erzeugnisse gemäss Listen im Teil 1b
+9920 – – – thermoplastische Copolymere auf der Grundlage von aromatischenFlüssigkristall-Polyestern
+9970 – – – andere
 
-Lenkungsabgabe auf flüchtige organische Verbindungen
+28
 
-Zolltarif-Nr.52
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
 
-4000
-5000
-6000
-7000
-9100
-9910
-9980
-3908.
-
-1000
-9000
-
-3909.
-1010
-1090
-2000
-3000
-4010
-4090
-5000
-3910. 0000
-3911.
-
-1010
-1090
-9010
-9090
-3912.
-1100
-1200
-2000
-3110
-3190
-3910
-3990
-9010
-9090
-3913.
-1000
-9010
+Zolltarif-Nr.53
 
 814.018
 
 Produkt(e)/Produktegruppe(n)
 
-– Polycarbonate
-– Alkydharze
-– Poly(ethylenterephthalat)
-– Poly(milchsäure)
-– andere Polyester:
-– – ungesättigt
-– – andere:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
+3908.
+
 Polyamide in Primärformen
-– Polyamid -6, -11, -12, -6,6, -6,9, -6,10 oder -6,12
-– andere
+1000 – Polyamid -6, -11, -12, -6,6, -6,9, -6,10 oder -6,12
+9000 – andere
+3909.
 Aminoharze, Phenolharze und Polyurethane, in Primärformen:
 – Harnstoffharze; Thioharnstoffharze:
-– Erzeugnisse gemäss Listen im Teil 1b
-– – andere
-– Melaminharze
+1010 – Erzeugnisse gemäss Listen im Teil 1b
+1090 – – andere
+2000 – Melaminharze
 – andere Aminoharze
-– Phenolharze:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
-– Polyurethane
-Silicone, in Primärformen
-Petroleumharze, Cumaron-Inden-Harze, Polyterpene, Polysulfide,
-Polysulfone und andere in Anmerkung 3 zu diesem Kapitel genannte
-Erzeugnisse, anderweit weder genannt noch inbegriffen, in Primärformen:
-– Petroleumharze, Cumaronharze, Indenharze, Cumaron-Inden-Harze
-und Polyterpene:
-– – in nicht wässerigen Medien dispergiert oder gelöst
-– – andere
+3100 – – Poly(methylenphenyl isocyanat) (roh MDI, polymeres MDI)
+3900 – – andere
+4010 – – Erzeugnisse gemäss Listen im Teil 1b
+4090 – – andere
+5000 – Polyurethane
+3910.0000 Silicone, in Primärformen
+3911.
+Petroleumharze, Cumaron-Inden-Harze, Polyterpene, Polysulfide, Polysulfone
+und andere in Anmerkung 3 zu diesem Kapitel genannte Erzeugnisse, anderweit weder genannt noch inbegriffen, in Primärformen:
+– Petroleumharze, Cumaronharze, Indenharze, Cumaron-Inden-Harze und
+Polyterpene:
+1010 – – in nicht wässerigen Medien dispergiert oder gelöst
+1090 – – andere
 – andere:
-– – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
+9010 – – Erzeugnisse gemäss Listen im Teil 1b
+9090 – – andere
+3912.
 Cellulose und ihre chemischen Derivate, anderweit weder genannt noch
 inbegriffen, in Primärformen:
 – Celluloseacetate:
-– – nicht weich gemacht
-– – weich gemacht
-– Cellulosenitrate (einschliesslich Collodium)
+1100 – – nicht weich gemacht
+1200 – – weich gemacht
+2000 – Cellulosenitrate (einschliesslich Collodium)
 – Celluloseether:
 – – Carboxymethylcellulose und ihre Salze:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – – andere
+3110 – – – Erzeugnisse gemäss Listen im Teil 1b
+3190 – – – andere
 – – andere:
-– – – Erzeugnisse gemäss Listen im Teil 1b
-– – andere
+3910 – – – Erzeugnisse gemäss Listen im Teil 1b
+3990 – – andere
 – andere:
-– – Erzeugnisse gemäss Listen im Teil 1 b
-– – andere
-Natürliche Polymere (z.B. Alginsäure) und modifizierte natürliche
-Polymere (z. B gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk), anderweit weder genannt noch inbegriffen, in Primärformen:
-– Alginsäure, ihre Salze und Ester
+9010 – – Erzeugnisse gemäss Listen im Teil 1 b
+9090 – – andere
+3913.
+Natürliche Polymere (z.B. Alginsäure) und modifizierte natürliche Polymere
+(z. B gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk),
+anderweit weder genannt noch inbegriffen, in Primärformen:
+1000 – Alginsäure, ihre Salze und Ester
 – andere:
-– – Erzeugnisse gemäss Listen im Teil 1b
+9010 – – Erzeugnisse gemäss Listen im Teil 1b
+9090 – – andere
+3914.
+Ionenaustauscher auf der Grundlage von Polymeren der Nrn. 3901 bis 3913, in
+Primärformen:
+0010 – Erzeugnisse gemäss Listen im Teil 1b
+0090 – andere
 
 29
 
@@ -2386,28 +2068,7 @@ Polymere (z. B gehärtete Eiweissstoffe, chemische Derivate von Naturkautschuk),
 
 Schutz des ökologischen Gleichgewichts
 
-Zolltarif-Nr.52
-
-9090
-3914.
-0010
-0090
-
-30
-
-Produkt(e)/Produktegruppe(n)
-
-– – andere
-Ionenaustauscher auf der Grundlage von Polymeren der Nrn. 3901 bis
-3913, in Primärformen:
-– Erzeugnisse gemäss Listen im Teil 1b
-– andere
-
-814.018
-
-Lenkungsabgabe auf flüchtige organische Verbindungen
-
-Anhang 353
+Anhang 354
 (Art. 9 Bst. c)
 
 Verminderung der diffusen VOC-Emissionen
@@ -2455,24 +2116,43 @@ b.
 
 systemkritische Komponenten schnell ersetzt werden.
 
+8 Die Lüftung in Betriebsräumen mit mechanisch erzeugter Zuluft ist, soweit dies
+
+technisch und betrieblich möglich und wirtschaftlich tragbar ist, so zu betreiben,
+dass ein Unterdruck herrscht, wenn:
+
+54
+
+30
+
+a.
+
+ein Produktionsgebäude einen einzigen Betriebsraum aufweist und aus diesem eine Jahresfracht von mindestens 500 kg VOC emittiert wird;
+
+b.
+
+ein Produktionsgebäude mehrere Betriebsräume aufweist und aus diesen eine Jahresfracht von insgesamt mindestens 1000 kg VOC emittiert wird; oder
+
+Eingefügt gemäss Ziff. II Abs. 3 der V vom 27. Juni 2012 (AS 2012 3785). Bereinigt
+gemäss Ziff. II der V des UVEK vom 28. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4923).
+
+Lenkungsabgabe auf flüchtige organische Verbindungen. V
+
+c.
+
 113
+
+814.018
+
+ein Produktionsgebäude mehrere Betriebsräume aufweist und aus einem dieser Betriebsräume eine Jahresfracht von mindestens 500 kg VOC emittiert
+wird.
 
 Gebindeabdeckungen
 
 Gebinde, die VOC enthalten, sind mit einer passenden Abdeckung auszurüsten.
 
-53
-
-Eingefügt gemäss Ziff. II Abs. 3 der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 3785).
-
-31
-
-814.018
-
 114
-
-Schutz des ökologischen Gleichgewichts
 
 Arbeitsorganisation
 
@@ -2508,8 +2188,6 @@ eine quantitative Abschätzung der Emissionen je Quelle.
 
 Prozessspezifische Anforderungen
 
-Zusätzlich zu den allgemeinen Anforderungen nach Ziffer 11 müssen die folgenden
-prozessspezifischen Anforderungen eingehalten werden:
 Prozesse
 
 Anforderungen
@@ -2521,8 +2199,7 @@ Anforderungen
 formangepassten Quellabsaugungen mit angemessener Absaugleistung über ALURA
 – Bei geschlossenen Mischanlagen: Lösungsmittelzufuhr durch geschlossenes System
 – Bei anderen Mischprozessen: Gebinde mit randdichter Abdeckung ausrüsten; Abluft aus Durchdringungen mittels Absaughauben oder formangepassten
-Quellabsaugungen mit angemessener Absaugleistung
-über ALURA
+Quellabsaugungen mit angemessener Absaugleistung über ALURA
 – Im geschlossenen System
 
 – Stoffmischungen
@@ -2530,42 +2207,58 @@ Quellabsaugungen mit angemessener Absaugleistung
 – Trocknen und Einbrennen
 beim Bedrucken, Kaschieren
 und Beschichten
-– Reinigung von Produkten
-und Teilena
 
-– Reinigung von Gebinden sowie
-allgemeine Reinigung
-
-32
-
-– Bei geschlossenen Reinigungsanlagen: Umluft- oder
-Vakuumtrocknung
-– Bei manuellen Reinigungsanlagen: Zwangsschliessung der Abdeckung
-– Offene Reinigung und Trocknung nur in geschlossenen Räumen; mit Lösungsmittel kontaminierte
-Putzutensilien in geschlossenen Gebinden lagern
-
-Lenkungsabgabe auf flüchtige organische Verbindungen
+31
 
 814.018
 
 Prozesse
 
+Schutz des ökologischen Gleichgewichts
+
 Anforderungen
 
+– Reinigung von Gebinden, Produk- –
+ten, Teilena sowie allgemeine Reinigung
+–
+–
+
+–
+
+–
 – Lagerung
 
-– In geschlossenen Gebinden oder im geschlossenen
-System; Druckausgleich mit Abluft über ALURA
-oder Gegendruckventil
-– Rohrleitung zum Entsorgungszentrum oder mittels
-geschlossenen Gebinden
+–
 
 – Entsorgung
+
+–
+
 a
 
-Beim Einsatz von halogenierten VOC ist Anhang 2 Ziffer 87 LRV zu beachten.
-
 13
+
+Reinigung soweit technisch möglich mit Wasser
+oder VOC-freien Reinigungsmitteln. Beim Einsatz
+von VOC gelten die folgenden Anforderungen:
+Erfolgt die Reinigung mehrmals pro Woche, darf
+nur in geschlossenen Systemen mit (externer) Aufbereitung der Abfalllösungsmittel gereinigt werden
+Das Öffnen der Reinigungsanlage zur Entnahme
+der gereinigten Gebinde, Produkte und Teile muss
+zeitlich so mit dem Anlaufen der Absaugung auf
+die ALURA abgestimmt sein, dass keine VOCEmissionen in den Raum und die Umwelt austreten
+Offene manuelle Reinigung sowie Trocknung nur in
+geschlossenen Räumen mit Abluft über ALURA;
+Zwangsschliessung der Abdeckung der Reinigungswanne unmittelbar nach der Reinigung
+Mit Lösungsmitteln kontaminierte Putzutensilien in
+geschlossenen Gebinden lagern
+In geschlossenen Gebinden oder im geschlossenen
+System; Druckausgleich mit Abluft über ALURA
+oder Gegendruckventil
+Rohrleitung zum Entsorgungszentrum oder mittels
+geschlossenen Gebinden
+
+Beim Einsatz von halogenierten VOC ist Anhang 2 Ziffer 87 LRV zu beachten.
 
 Gleichwertige Anforderungen
 
@@ -2585,10 +2278,4 @@ Anforderungen vorsehen.
 
 schaftszweige und die Kantone an und berücksichtigt die technische Entwicklung.
 
-33
-
-814.018
-
-34
-
-Schutz des ökologischen Gleichgewichts
+32

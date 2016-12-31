@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
 short: "OCOV"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20130301-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organici volatili
 814.018
 
 (OCOV)
-del 12 novembre 1997 (Stato 1° marzo 2013)
+del 12 novembre 1997 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35a e 35c della legge federale del 7 ottobre 19831 sulla protezione
@@ -78,8 +78,8 @@ parere degli esperti dell’UFAM.
 
 a.
 
-esegue le disposizioni sulla distribuzione del prodotto della tassa (art. 23
-a 23b);
+esegue le disposizioni sulla distribuzione del prodotto della tassa (art. 23 a
+23b);
 
 b.
 
@@ -89,9 +89,7 @@ sull’esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni
 
 c.
 
-esamina l’effetto sulla qualità dell’aria della tassa e dell’esenzione dalla
-tassa grazie a provvedimenti per ridurre le emissioni e pubblica a intervalli
-regolari i risultati.
+esamina l’effetto sulla qualità dell’aria della tassa e dell’esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni e pubblica a intervalli regolari i risultati.
 
 3 L’Amministrazione federale delle dogane mette a disposizione dell’UFAM i dati
 
@@ -141,7 +139,7 @@ Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 
 Nuova espr. giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 3785). Di detta mod. é tenuto conto in tutto il presente testo.
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 814.018
 
@@ -217,18 +215,15 @@ atmosferico (OIAt) sono esenti dalla tassa se:
 a.
 
 la quantità delle emissioni annue di COV di detto impianto è stata ridotta, a
-seguito dell’adozione di provvedimenti, di almeno il 50 per cento rispetto
-alla quantità di COV che sarebbe stata emessa all’anno per la medesima produzione rispettando la quantità massima ammessa conformemente alla limitazione preventiva delle emissioni secondo gli articoli 3 e 4 OIAt;
+seguito dell’adozione di provvedimenti, di almeno il 50 per cento rispetto alla quantità di COV che sarebbe stata emessa all’anno per la medesima produzione rispettando la quantità massima ammessa conformemente alla limitazione preventiva delle emissioni secondo gli articoli 3 e 4 OIAt;
 
 b.
 
-il dispositivo di abbattimento degli effluenti gassosi (dispositivo di abbattimento) impiegato a tal fine è tecnicamente in buono stato e disponibile
-durante il periodo d’esercizio al 95 per cento; e
+il dispositivo di abbattimento degli effluenti gassosi (dispositivo di abbattimento) impiegato a tal fine è tecnicamente in buono stato e disponibile durante il periodo d’esercizio al 95 per cento; e
 
 c.
 
-le emissioni di COV dell’impianto stazionario non evacuate mediante il
-dispositivo di abbattimento (emissioni diffuse di COV) sono ridotte secondo
+le emissioni di COV dell’impianto stazionario non evacuate mediante il dispositivo di abbattimento (emissioni diffuse di COV) sono ridotte secondo
 l’allegato 3.
 
 Art. 9a10
@@ -284,7 +279,7 @@ Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 201
 Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013
 (RU 2013 573).
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 814.018
 
@@ -311,8 +306,7 @@ l’autorità cantonale è stata informata immediatamente dell’evento straordi
 
 c.
 
-l’evento straordinario non è stato provocato da manutenzione lacunosa o
-impiego non conforme del dispositivo di abbattimento.
+l’evento straordinario non è stato provocato da manutenzione lacunosa o impiego non conforme del dispositivo di abbattimento.
 
 2 Se, a causa della sostituzione del dispositivo di abbattimento, durante un anno
 
@@ -344,29 +338,29 @@ a.
 
 l’impianto stazionario soddisfa già i requisiti secondo l’allegato 3; o
 
-b.
-
-le emissioni diffuse di COV dell’impianto stazionario sono ridotte conformemente a un piano di provvedimenti approvato dalla Direzione generale
-delle dogane, in modo tale da adempiere ai requisiti di cui all’allegato 3 entro il 31 dicembre 2017 (periodo di validità).
-
+b.16 le emissioni diffuse di COV dell’impianto stazionario sono ridotte conformemente a un piano di provvedimenti approvato dalla Direzione generale
+delle dogane, in modo tale da adempiere ai requisiti di cui all’allegato 3
+entro il 31 dicembre 2022 (periodo di validità).
 2 Ogni cinque anni il DATEC adegua l’allegato 3 nonché il periodo di validità
 
 secondo il capoverso 1 lettera b dopo aver sentito i rami economici interessati e i
 Cantoni. Esso tiene conto del progresso tecnico.
-
 13
 14
 15
+16
 
 Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013
 (RU 2013 573).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+Nuovo testo giusta il n. I dell’O del DATEC del 28 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4923).
 
 5
 
 814.018
-Art. 9d16
+Art. 9d17
 
 Protezione dell’equilibrio ecologico
 
@@ -376,8 +370,7 @@ Piano di provvedimenti
 
 a.
 
-dati sul grado di adempimento dei requisiti secondo l’allegato 3 (analisi
-situazione auspicata-effettiva);
+dati sul grado di adempimento dei requisiti secondo l’allegato 3 (analisi situazione auspicata-effettiva);
 
 b.
 
@@ -394,7 +387,7 @@ il potenziale di riduzione delle emissioni di ogni provvedimento.
 2 Esso deve prevedere che almeno la metà della riduzione delle emissioni prevista
 
 sia attuata nei suoi primi tre anni di validità.
-Art. 9e17
+Art. 9e18
 
 Domanda di approvazione del piano di provvedimenti
 
@@ -406,7 +399,7 @@ dalla tassa.
 
 tenuti a inoltrare un bilancio dei COV secondo l’articolo 10 devono allegare tale
 bilancio al piano dei provvedimenti.
-Art. 9f18
+Art. 9f19
 
 Adeguamento del piano di provvedimenti in caso di provvedimenti
 equivalenti
@@ -418,7 +411,7 @@ equivalente.
 2 La domanda di adeguamento deve essere presentata all’autorità cantonale entro sei
 
 mesi prima dall’inizio dell’anno d’esercizio in cui sarà attuato il piano di provvedimenti adeguato.
-Art. 9g19
+Art. 9g20
 
 Adeguamento del piano di provvedimenti in caso di modifiche
 dell’impianto stazionario
@@ -427,10 +420,10 @@ dell’impianto stazionario
 diffuse di COV devono essere notificate immediatamente all’autorità cantonale.
 2 Se necessario, il piano di provvedimenti è adeguato.
 
-16
 17
 18
 19
+20
 
 6
 
@@ -439,14 +432,14 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
-Art. 9h20
+Art. 9h21
 
 814.018
 
-Prova per l’esenzione dalla tassa in caso di provvedimenti
-di riduzione delle emissioni
+Prova per l’esenzione dalla tassa in caso di provvedimenti di
+riduzione delle emissioni
 
 1 Chi rivendica l’esenzione dalla tassa ai sensi dell’articolo 35a capoverso 4 LPAmb
 deve provare annualmente che sono soddisfatte le condizioni di esenzione secondo
@@ -458,9 +451,7 @@ l’impianto stazionario soddisfa i requisiti secondo l’allegato 3; o
 
 b.
 
-i provvedimenti previsti nel piano di provvedimenti approvato sono stati
-attuati entro il termine e l’impianto stazionario soddisfa i restanti requisiti
-secondo l’allegato 3.
+i provvedimenti previsti nel piano di provvedimenti approvato sono stati attuati entro il termine e l’impianto stazionario soddisfa i restanti requisiti secondo l’allegato 3.
 
 2 La prova deve essere presentata contemporaneamente al bilancio dei COV.
 3 Se la prova non può essere fornita, durante il corrispondente anno d’esercizio
@@ -473,7 +464,7 @@ Bilancio dei COV
 1 Chi rivendica l’esenzione dalla tassa ai sensi dell’articolo 35a capoverso 3 lettera c
 
 o capoverso 4 LPAmb oppure un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa (art. 21) deve tenere una contabilità dei COV e un
-bilancio dei COV.21
+bilancio dei COV.22
 2 Nel bilancio dei COV devono figurare:
 
 a.
@@ -511,8 +502,8 @@ Annuncio
 
 Le persone che fabbricano COV devono annunciarsi presso la Direzione generale
 delle dogane. Quest’ultima tiene un registro.
-20
 21
+22
 
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999
@@ -549,7 +540,7 @@ Dichiarazione della tassa
 nonché le persone che esercitano un commercio all’ingrosso di COV e possiedono
 un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa
 (art. 21 cpv. 2) devono inoltrare la dichiarazione della tassa alla Direzione generale
-delle dogane entro il 25 del mese che segue il sorgere del credito fiscale.22
+delle dogane entro il 25 del mese che segue il sorgere del credito fiscale.23
 2 Le persone tenute a pagare posticipatamente la tassa secondo l’articolo 22 capo-
 
 verso 2 devono inoltrare la dichiarazione della tassa alle autorità cantonali entro sei
@@ -563,7 +554,7 @@ generale delle dogane delle dogane può autorizzare altre forme.
 fica ufficiale.
 5 Chi inoltra una dichiarazione incompleta o non la inoltra entro il termine deve
 
-pagare un interesse di mora sulla tassa dovuta.23
+pagare un interesse di mora sulla tassa dovuta.24
 Art. 14
 
 Calcolo della tassa
@@ -580,8 +571,8 @@ della tassa.
 2 Il termine di pagamento è di 30 giorni.
 3 In caso di ritardo nel pagamento, è riscosso un interesse di mora.
 
-22
 23
+24
 
 8
 
@@ -589,7 +580,7 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 201
 (RU 2012 3785).
 Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 Art. 16
 
@@ -631,7 +622,7 @@ Premesse per la restituzione
 
 1 La tassa viene restituita soltanto se l’avente diritto attesta che i COV sono stati
 
-impiegati in modo tale che siano esenti dalla tassa.24
+impiegati in modo tale che siano esenti dalla tassa.25
 2 L’avente diritto deve conservare i documenti rilevanti per motivare la restituzione
 
 per cinque anni dall’inoltro della domanda.
@@ -641,15 +632,15 @@ importi di almeno 300 franchi in relazione con l’esportazione di COV.
 3bis Diversi aventi diritto possono unirsi in un gruppo e presentare una domanda
 
 collettiva di restituzione. L’importo della restituzione è versato al rappresentante
-designato dal gruppo.25
-4 L’avente diritto deve provare l’avvenuto pagamento della tassa.26
+designato dal gruppo.26
+4 L’avente diritto deve provare l’avvenuto pagamento della tassa.27
 5 Le domande di restituzione, ad eccezione di quelle che riguardano l’esportazione,
 
 possono essere presentate soltanto dopo la chiusura dell’anno d’esercizio.
 
-24
 25
 26
+27
 
 Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
 (RU 2008 1765).
@@ -704,8 +695,8 @@ su richiesta della Direzione generale delle dogane, altre indicazioni necessarie
 
 Sezione 7:
 Acquisto di COV temporaneamente non gravati dalla tassa
-(procedura di impegno volontario)27
-Art. 2128
+(procedura di impegno volontario)28
+Art. 2129
 
 Autorizzazione
 
@@ -720,14 +711,14 @@ oppure
 
 b.
 
-a esportarle.29
+a esportarle.30
 
-1a 30 ...
+1a 31 …
 
-27
 28
 29
 30
+31
 
 10
 
@@ -740,7 +731,7 @@ Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 200
 Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 3049). Abrogato dal n. I dell’O del
 27 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 3785).
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 814.018
 
@@ -759,19 +750,19 @@ c.
 
 attraverso la trasformazione chimica indotta dalla procedura di utilizzazione,
 l’emissione di tale sostanza nell’ambiente raggiunge in media il 2 per cento
-al massimo.31
+al massimo.32
 
 2 L’autorizzazione può essere accordata anche a persone che esercitano un commer-
 
 cio all’ingrosso di COV e provano di avere in media almeno 50 t di COV quali
-scorte di magazzino.32
+scorte di magazzino.33
 3 La dichiarazione di impegno volontario o la prova relativa alle scorte devono
 
 essere depositate presso la Direzione generale delle dogane.
 4 La Direzione generale delle dogane tiene un registro pubblico delle persone che
 
 possiedono un’autorizzazione per l’acquisto di COV temporaneamente non gravati
-dalla tassa.33
+dalla tassa.34
 Art. 22
 
 Conteggio
@@ -782,27 +773,27 @@ dei COV alle autorità cantonali entro sei mesi dalla chiusura dell’anno d’e
 2 La tassa sui COV impiegati in modo che non siano esenti deve essere pagata posti-
 
 cipatamente.
-3 …34
+3 …35
 4 I documenti relativi alla procedura per l’acquisto di COV temporaneamente non
 
 gravati dalla tassa devono essere conservati per cinque anni a contare dall’inoltro del
-bilancio dei COV.35
-Art. 22a36
+bilancio dei COV.36
+Art. 22a37
 
 Rettifica della dichiarazione doganale
 
 La persona soggetta all’obbligo di dichiarazione che richiede una nuova imposizione
 doganale conformemente all’articolo 34 capoverso 3 della legge del 18 marzo
-200537 sulle dogane deve provare che, al momento della dichiarazione doganale
+200538 sulle dogane deve provare che, al momento della dichiarazione doganale
 originaria, vi era già un’autorizzazione per l’acquisto di COV temporaneamente non
 gravati dalla tassa.
-31
 32
 33
 34
 35
 36
 37
+38
 
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
 Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
@@ -818,7 +809,7 @@ RS 631.0
 11
 
 814.018
-Art. 22b38
+Art. 22b39
 
 Protezione dell’equilibrio ecologico
 
@@ -843,7 +834,7 @@ valutazione coscienziosa e in considerazione delle uscite degli anni precedenti
 gravate dalla tassa.
 
 Sezione 8: Distribuzione del prodotto della tassa
-Art. 2339
+Art. 2340
 
 Principio
 
@@ -858,22 +849,21 @@ annuo dell’anno di riscossione.
 
 a.
 
-gli assicuratori dell’assicurazione malattie obbligatoria secondo la legge
-federale del 18 marzo 199440 sull’assicurazione malattie (LAMal);
+gli assicuratori dell’assicurazione malattie obbligatoria secondo la legge federale del 18 marzo 199441 sull’assicurazione malattie (LAMal);
 
 b.
 
-l’assicurazione militare secondo la legge federale del 19 giugno 199241
+l’assicurazione militare secondo la legge federale del 19 giugno 199242
 sull’assicurazione militare (LAM).
 
 5 Gli assicuratori distribuiscono il prodotto annuo in importi uguali a tutte le persone
 
 che nell’anno di distribuzione:
 
-38
 39
 40
 41
+42
 
 12
 
@@ -892,18 +882,18 @@ primo periodo, dal 1° gen. 2012 (RU 2011 1951).
 RS 832.10
 RS 833.1
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 814.018
 
 6 Alle persone assicurate soltanto temporaneamente presso un assicuratore durante
 
 l’anno di distribuzione, gli importi sono distribuiti proporzionalmente a questo lasso
-di tempo.42
+di tempo.43
 7 Gli assicuratori detraggono gli importi dai premi degli assicurati esigibili nell’anno
 
-di distribuzione.43
-Art. 23a44
+di distribuzione.44
+Art. 23a45
 
 Versamento agli assicuratori
 
@@ -916,7 +906,7 @@ da esso assicurate che il 1° gennaio dell’anno di distribuzione soddisfano le
 3 La differenza tra la quota versata e la somma degli importi effettivi distribuiti è
 
 compensata l’anno seguente.
-Art. 23b45
+Art. 23b46
 
 Organizzazione
 
@@ -935,20 +925,20 @@ la somma degli importi effettivi distribuiti l’anno precedente.
 2 In occasione della comunicazione dei nuovi premi per l’anno di distribuzione gli
 
 assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire.
-Art. 23c46
+Art. 23c47
 
 Indennizzo degli assicuratori
 
 L’indennizzo degli assicuratori è disciplinato dall’articolo 123 dell’ordinanza del
-30 novembre 201247 sul CO2.
+30 novembre 201248 sul CO2.
 
-42
 43
 44
 45
 46
-
 47
+
+48
 
 Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di
 CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
@@ -956,8 +946,8 @@ Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle 
 CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
 Introdotto dall’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in
 vigore dal 1° gen. 2013 (RU 2012 7005).
-Originario art. 23a. Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen.
-2012 (RU 2011 1951).
+Originario art. 23a. Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal
+1° gen. 2012 (RU 2011 1951).
 Originario 23b. Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 1951). Nuovo testo
 giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore
 dal 1° gen. 2013 (RU 2012 7005).
@@ -983,14 +973,14 @@ Entrata in vigore e prima riscossione della tassa d’incentivazione
 1 La presente ordinanza entra in vigore il 1° gennaio 1998.
 2 La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima
 
-volta il 1° gennaio 2000.48
+volta il 1° gennaio 2000.49
 
-Disposizione transitoria del 27 luglio 201249
+Disposizione transitoria del 27 luglio 201250
 La domanda di approvazione del piano di provvedimenti ai fini di un’esenzione dalla
 tassa nel 2013 deve essere presentata entro il 30 aprile 2013.
 
-48
 49
+50
 
 14
 
@@ -998,15 +988,15 @@ Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 199
 (RU 1999 604).
 RU 2012 3785
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 814.018
-Allegato 150
+Allegato 151
 (art. 2 lett. a)
 
-Elenco delle sostanze (composti organici volatili, COV,
-che sono soggetti alla tassa)
-N. di tariffa51
+Elenco delle sostanze (composti organici volatili, COV, che sono
+soggetti alla tassa)
+N. di tariffa52
 
 COV
 
@@ -1058,8 +1048,8 @@ etere di petrolio nonché benzina e sue
 diversi
 frazioni (miscele d’idrocarburi principalmente
 non aromatici)
-bis (2-etossietil) etere (dietilen glicol dietil
 112-36-7
+bis (2-etossietil) etere (dietilen glicol dietil
 etere, dietil carbitolo)
 bis (2-metossietil) etere (dietilene glicol dimetil 111-96-6
 etere, dimetil carbitolo)
@@ -1077,12 +1067,12 @@ butanone (etilmetilchetone, metiletilchetone)
 111-76-2
 2-(2-n-butossietossi) etanolo (etere mono112-34-5
 butilico di dietilenglicole)
-1-n-butossipropan-2-olo
 5131-66-8
-34590-94-8
-2-(3-metossipropossi)propano-1-olo
+1-n-butossipropan-2-olo
 1-tert-butossipropan-2-olo
 57018-52-7
+butossipropanolo (miscele di isomeri)
+diversi
 
 ex 2909.1999
 ex 2909.1999
@@ -1096,9 +1086,10 @@ ex 2909.4390
 ex 2909.4999
 ex 2909.4999
 ex 2909.4999
-50
 
 51
+
+52
 
 N.-CAS
 
@@ -1118,57 +1109,89 @@ N. di tariffa
 
 COV
 
-ex 2909.4999
 2902.1190
 ex 2914.2200
 ex 2902.9099 + ex 3805.9000
 2902.7090
 2903.1200
 
-butossipropanolo (miscele di isomeri)
 cicloesano
+110-82-7
 cicloesanone
+108-94-1
 p-cimene
+99-87-6
+98-82-8
 cumene (isopropilbenzene)
-diclorometano (dicloruro di metilene,
-cloruro di metilene)
+diclorometano (dicloruro di metilene, cloruro
+75-09-2
+di metilene)
+629-14-1
 1,2-dietossietano (etere dietilico
 di etilenglicole)
 1,2-dimetossietano
+110-71-4
 di-n-propil etere (dipropil etere)
+111-43-3
 1,4-diossano (diossido di dietilene)
+123-91-1
 Etere (mono)metilico di dipropilenglicole
-(DPM) (miscele d’isomeri)
+diversi
+(DPM) (isomeri individuali e miscele d’isomeri)
+142-82-5
 eptano
 esano
+110-54-3
 esan-1-olo
+111-27-3
 etanolo, se si tratta di alcool impropri al
-consumo come bevande o generi voluttuari
-(art. 31, legge sull’alcool)
+64-17-5
+consumo come bevande o generi voluttuari (art.
+31, legge sull’alcool)
 etilbenzene
+100-41-4
 4-idrossi-4-metilpentano-2-one
+123-42-2
 (diacetonalcol)
-2-etossietanolo (etere monoetilico
-di etilenglicole, glicole etilico)
+110-80-5
+2-etossietanolo (etere monoetilico di
+etilenglicole, glicole etilico)
+1569-02-4
 1-etossipropan-2-olo
 (etere 1-etilico di alfa-propilenglicole)
 formaldeide (metanale)
+50-00-0
 formiato di etile
+109-94-4
 formiato di metile
+107-31-3
 D-limonene ((R)-p-menta-1,8-dien)
+5989-27-5
+138-86-3
 DL-limonene ((RS)-p-menta-1,8-dien)
 L-limonene ((S)-p-menta-1,8-dien)
+5989-54-8
 D-, DL- e L-limoneni derivati da oli essenziali
 terpenati (ad es. oli essenziali terpenati di
 arancio, dipentene)
+67-56-1
 metanolo (alcole metilico)
+78-78-4
 2-metilbutano (isopentano)
 metilcicloesano
+108-87-2
 4-metilpentan-2-one
+108-10-1
 (metilisobutilchetone)
+872-50-4
 1-metil-2-pirrolidone (1-metil-2-pirrolidinona)
 2-metilpentano (isoesano)
+107-83-5
+75-28-5
 2-metilpropan (isobutano)
+2-metilpropan-1-olo
+78-83-1
+(alcole isobutilico, isobutanolo)
 
 ex 2909.1999
 ex 2909.1999
@@ -1197,64 +1220,24 @@ ex 2902.1999
 ex 2933.7900
 ex 2901.1099
 2711.1390 + ex 2901.1019
+ex 2905.1490
 
 16
 
 N.-CAS
 
-diversi
-110-82-7
-108-94-1
-99-87-6
-98-82-8
-75-09-2
-629-14-1
-110-71-4
-111-43-3
-123-91-1
-diversi
-142-82-5
-110-54-3
-111-27-3
-64-17-5
-100-41-4
-123-42-2
-110-80-5
-1569-02-4
-50-00-0
-109-94-4
-107-31-3
-5989-27-5
-138-86-3
-5989-54-8
-
-67-56-1
-78-78-4
-108-87-2
-108-10-1
-872-50-4
-107-83-5
-75-28-5
-
-Tassa d’incentivazione sui composti organici volatili
-
-814.018
+Tassa d’incentivazione sui composti organici volatili. O
 
 N. di tariffa
 
 COV
 
-N.-CAS
+ex 2909.4480
 
-ex 2905.1490
-
-2-metilpropan-1-olo
-(alcole isobutilico, isobutanolo)
 2-metossietanolo
 (glicole metilico, metilossitolo)
 1-metossipropan-2-olo
 (etere 1-metilico di alfa-propilenglicole)
-2-(3-metossipropossi)propano-1-olo
 miscele d’idrocarburi aromatici
 (tra cui solvente nafta)*
 oli leggeri e preparazioni*
@@ -1268,8 +1251,7 @@ pentan-2-olo (metilpropilcarbinolo)
 pentanolo (miscele d’isomeri)
 petrolio (principalmente miscele d’idrocarburi
 non-aromatici)*
-propan-1-olo (alcole propilico,
-n-propanolo)
+propan-1-olo (alcole propilico, n-propanolo)
 propan-2-olo (alcole isopropilico)
 propano
 2-propossietanolo
@@ -1278,10 +1260,6 @@ tetraidrofurano (ossolano)
 toluene
 tricloroetilene
 
-78-83-1
-
-ex 2909.4480
-ex 2909.4999
 ex 2909.4999
 2707.5090
 2710.1299+ 2710.2090
@@ -1302,16 +1280,11 @@ ex 2909.4480
 2707.2090 + 2902.3090
 2903.2200
 ex 2902.9099
+
+trimetilbenzene (1,2,3-,1,2,4- e 1,3,5trimetilbenzene)
+
 2710.1292
-2902.4190
-2902.4290
-2902.4390
-2707.3090 + 2902.4490
 
-*
-
-trimetilbenzene (1,2,3-,1,2,4- e
-1,3,5-trimetilbenzene)
 white spirits (principalmente miscele
 d’idrocarburi non aromatici)*
 o-xilene
@@ -1319,9 +1292,19 @@ m-xilene
 p-xilene
 xilene (miscele d’isomeri)
 
+2902.4190
+2902.4290
+2902.4390
+2707.3090 + 2902.4490
+
+*
+
+814.018
+
+N.-CAS
+
 109-86-4
 107-98-2
-34590-94-8
 diversi
 diversi
 60-29-7
@@ -1357,12 +1340,12 @@ Frazioni sino a 240 °C.
 
 Protezione dell’equilibrio ecologico
 
-Allegato 252
+Allegato 253
 (art. 2 lett. b)
 
 Elenco dei prodotti (miscele o oggetti importati contenenti COV
 soggetti alla tassa)
-N. di tariffa53
+N. di tariffa54
 
 Prodotto(i)/Gruppo(i) di prodotti
 
@@ -1371,8 +1354,8 @@ ex 2207.
 Alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol
 o più; alcole etilico e acquaviti, denaturati, di qualsiasi titolo; non atti al
 consumo come bevande o generi voluttuari
-– alcole etilico non denaturato con titolo alcolometrico volumico di
-80 % vol o più
+– alcole etilico non denaturato con titolo alcolometrico volumico di 80 %
+vol o più
 – alcole etilico e acquaviti, denaturati, di qualsiasi titolo
 Alcole etilico, non denaturato con titolo alcolometrico vomulico inferiore a
 80 %; acquaviti, liquori ed altre bevande contenenti alcole di distillazione:
@@ -1418,19 +1401,21 @@ ex 2209. 0000
 1990
 2715. 0000
 
-52
-
 53
+
+54
 
 18
 
 Nuovo testo giusta il n. II dell’O del 2 apr. 2008 (RU 2008 1765). Aggiornato dal
 n. 16 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale
-(RU 2011 3331) e dal n. II cpv. 2 dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 3785).
+(RU 2011 3331), dal n. II cpv. 2 dell’O del 27 giu. 2012 (RU 2012 3785), dal n. 10
+dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore
+dal 1° gen. 2017 (RU 2016 2445) e dal n. 6 dell’all. 2 dell’O del 29 giu. 2016 che modifica la tariffa doganale relativamente ai dazi doganali per alcuni prodotti delle tecnologie
+dell’informazione, in vigore dal 1° gen. 2017 (RU 2016 2647).
 RS 632.10, All.
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 N. di tariffa
 
@@ -1476,21 +1461,17 @@ derivati:
 – estratto di quebracho
 – estratto di mimosa
 – altri
-Prodotti per concia organici sintetici; prodotti per concia inorganici;
-preparazioni per concia, anche contenenti prodotti per concia naturali;
-preparazioni enzimatiche per preconcia:
+Prodotti per concia organici sintetici; prodotti per concia inorganici; preparazioni per concia, anche contenenti prodotti per concia naturali; preparazioni enzimatiche per preconcia:
 – prodotti per concia organici sintetici
 – altri
 Sostanze coloranti di origine vegetale o animale (compresi gli estratti per
 tinta ma esclusi i neri di origine animale), anche di costituzione chimica
-definita; preparazioni a base di sostanze coloranti di origine vegetale o
-animale previste nella nota 3 di questo capitolo:
+definita; preparazioni a base di sostanze coloranti di origine vegetale o animale previste nella nota 3 di questo capitolo:
 – – prodotti delle liste contenuti nella parte 1b
 – – altri
-Sostanze coloranti organiche sintetiche, anche di costituzione chimica
-definita; preparazioni a base di sostanze coloranti organiche sintetiche
-previste nella nota 3 di questo capitolo; prodotti organici sintetici dei tipi
-utilizzati come «agenti fluorescenti di avvivaggio» o come «sostanze
+Sostanze coloranti organiche sintetiche, anche di costituzione chimica definita; preparazioni a base di sostanze coloranti organiche sintetiche previste
+nella nota 3 di questo capitolo; prodotti organici sintetici dei tipi utilizzati
+come «agenti fluorescenti di avvivaggio» o come «sostanze
 luminescenti», anche di costituzione chimica definita:
 – sostanze coloranti organiche sintetiche e preparazioni a base di tali
 sostanze coloranti, previste nella nota 3 di questo capitolo:
@@ -1570,7 +1551,7 @@ Prodotto(i)/Gruppo(i) di prodotti
 3215.
 1100
 1900
-9000
+9010
 
 20
 
@@ -1581,16 +1562,15 @@ Prodotto(i)/Gruppo(i) di prodotti
 – – altri
 – prodotti inorganici dei tipi utilizzati come «sostanze luminescenti»
 Pigmenti, opacizzanti e colori preparati, preparazioni vetrificabili, ingobbi,
-lustri liquidi e preparazioni simili, dei tipi utilizzati per la ceramica,
-la smalteria o la vetreria; fritte di vetro e altri vetri, in forma di polvere,
-di granuli, di lamelle o di fiocchi:
+lustri liquidi e preparazioni simili, dei tipi utilizzati per la ceramica, la
+smalteria o la vetreria; fritte di vetro e altri vetri, in forma di polvere, di granuli, di lamelle o di fiocchi:
 – pigmenti, opacizzanti e colori preparati, e preparazioni simili
 – preparazioni vetrificabili, ingobbi e preparazioni simili
 – lustri liquidi e preparazioni simili
 – fritte di vetro e altri vetri, in forma di polvere, di granuli, di lamelle o di fiocchi
-Pitture e vernici a base di polimeri sintetici o di polimeri naturali
-modificati, dispersi o disciolti in un veicolo non acquoso; soluzioni previste
-nella nota 4 di questo capitolo:
+Pitture e vernici a base di polimeri sintetici o di polimeri naturali modificati,
+dispersi o disciolti in un veicolo non acquoso; soluzioni previste nella nota 4
+di questo capitolo:
 – a base di poliesteri
 – a base di polimeri acrilici o vinilici
 – altre
@@ -1601,15 +1581,12 @@ modificati, dispersi o disciolti in un veicolo acquoso:
 Altre pitture e vernici; pigmenti all’acqua preparati dei tipi utilizzati per la
 rifinitura del cuoio.
 Siccativi preparati
-Pigmenti (compresi le polveri e i fiocchi metallici) dispersi in veicoli non
-acquosi, sotto forma di liquido o di pasta, dei tipi utilizzati per la preparazione
-di pitture; fogli per l’impressione a caldo (carta pastello); tinture e altre
-sostanze coloranti presentate in forme o imballaggi per la vendita al minuto:
+Pigmenti (compresi le polveri e i fiocchi metallici) dispersi in veicoli non acquosi, sotto forma di liquido o di pasta, dei tipi utilizzati per la preparazione di
+pitture; fogli per l’impressione a caldo (carta pastello); tinture e altre sostanze
+coloranti presentate in forme o imballaggi per la vendita al minuto:
 – fogli per l’impressione a caldo (carta pastello)
 – altri
-Colori per la pittura artistica, l’insegnamento, la pittura di insegne,
-la modifica delle gradazioni di tinta, il divertimento e colori simili,
-in pastiglie, tubetti, barattoli, flaconi, scodellini o confezioni simili:
+Colori per la pittura artistica, l’insegnamento, la pittura di insegne, la modifica delle gradazioni di tinta, il divertimento e colori simili, in pastiglie, tubetti, barattoli, flaconi, scodellini o confezioni simili:
 – colori in assortimenti
 – altri
 Mastice da vetraio, cementi di resina e altri mastici; stucchi utilizzati nella
@@ -1622,15 +1599,22 @@ anche concentrati o in forme solide:
 – inchiostri da stampa:
 – – neri
 – – altri
-– altri
+– altri:
+– – cartucce d’inchiostro (con o senza testina di stampa integrata) da
+inserire negli apparecchi di cui alle sottovoci 8443.31, 8443.32 o
+8443.39 e contenenti componenti meccanici o elettrici; inchiostro
+solido in formati progettati per essere inseriti negli apparecchi di cui
+alle sottovoci 8443.31, 8443.32 o 8443.39
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 N. di tariffa
 
+3301.
+
 Prodotto(i)/Gruppo(i) di prodotti
 
-3301.
+9090
 
 1200
 1300
@@ -1668,6 +1652,7 @@ Prodotto(i)/Gruppo(i) di prodotti
 9010
 9090
 
+– – altri
 Oli essenziali (deterpenati o no) compresi quelli detti «concreti» o
 «assoluti»; resinoidi; oleoresine d’estrazione; soluzioni concentrate di oli
 essenziali nei grassi, negli oli fissi, nelle cere o nei prodotti analoghi,
@@ -1683,8 +1668,8 @@ soluzioni acquose di oli essenziali:
 – – di altra menta
 – – altri:
 – – – oli di eucalipto e legno di sandalo
-– – – oli di anice, oli di anice, di anice stellato (badiana), di assenzio,
-di balsamo di gurium, di bay (mircia), di cananga, di canfora, di cannella, di
+– – – oli di anice, oli di anice, di anice stellato (badiana), di assenzio, di
+balsamo di gurium, di bay (mircia), di cananga, di canfora, di cannella, di
 carvi, di citronella, di foglie di pino, di garofano, di geranio, di ginepro, di
 lavanda e lavandina,di legno di cabriuva, di legno di cedro, di legno di
 gaiaco, di le mongrass, di linaloe o legno di rosa (compreso il linaloe del
@@ -1694,14 +1679,11 @@ Messico), di litsea cubeba, di palmarosa, di pasciuli, di petitgrain, di rosmari
 – – – altri
 Miscugli di sostanze odorifere e miscugli (comprese le soluzioni alcoliche)
 a base di una o più di tali sostanze, dei tipi utilizzati come materie prime per
-l’industria: altre preparazioni a base di sostanze odorifere, dei tipi
-utilizzati nell’industria delle bevande:
+l’industria: altre preparazioni a base di sostanze odorifere, dei tipi utilizzati
+nell’industria delle bevande:
 – altri
 Profumi e acque da toeletta
-Prodotti di bellezza o per il trucco preparati e preparazioni per la
-conservazione o la cura della pelle, diversi dai medicamenti, comprese le
-preparazioni antisolari e le preparazioni per abbronzature; preparazione per
-manicure o pedicure:
+Prodotti di bellezza o per il trucco preparati e preparazioni per la conservazione o la cura della pelle, diversi dai medicamenti, comprese le preparazioni antisolari e le preparazioni per abbronzature; preparazione per manicure o pedicure:
 – prodotti per il trucco delle labbra
 – prodotti per il trucco degli occhi
 – preparazioni per manicure o pedicure
@@ -1763,9 +1745,8 @@ ex 3402.
 
 Preparazioni prebarba, da barba o dopobarba, deodoranti per la persona,
 preparazioni per il bagno, prodotti depilatori, altri prodotti per profumeria o
-per toeletta preparati e altre preparazioni cosmetiche, non nominati né
-compresi altrove; deodoranti per locali, preparati, anche non profumati,
-aventi o no proprietà disinfettanti:
+per toeletta preparati e altre preparazioni cosmetiche, non nominati né compresi altrove; deodoranti per locali, preparati, anche non profumati, aventi o
+no proprietà disinfettanti:
 – preparazioni prebarba, da barba o dopobarba
 – deodoranti per la persona o contro il sudore
 – sali profumati e altre preparazioni per il bagno
@@ -1817,7 +1798,7 @@ come costituenti di base 70 % o più, in peso, di oli di petrolio o di minerali
 bituminosi:
 – contenenti oli di petrolio o di minerali bituminosi:
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 N. di tariffa
 
@@ -1842,9 +1823,9 @@ Prodotto(i)/Gruppo(i) di prodotti
 3506.
 1000
 
-9110
-9120
-9190
+9130
+
+9180
 9910
 9990
 3707.
@@ -1857,9 +1838,8 @@ Prodotto(i)/Gruppo(i) di prodotti
 9000
 3808.
 
-5010
-5090
-9110
+5200
+5900
 
 – – preparazioni per il trattamento delle materie tessili, del cuoio,
 delle pelli o di altre materie
@@ -1885,10 +1865,10 @@ minuto come colle o adesivi, di peso netto non eccedente 1 kg:
 – prodotti di ogni specie da usare come colle o adesivi, condizionati per la
 vendita al minuto come colle o adesivi, di peso netto non eccedente 1 kg
 – altri:
-– – adesivi a base di gomma o di materie plastiche (comprese le resine
-artificiali):
-– – – in solventi organici
-– – – in acqua
+– – adesivi a base di polimeri delle voci da 3901 a 3913 o di gomma:
+– – – pellicole adesive trasparenti e adesivi liquidi trasparenti vulcanizzabili del tipo usato unicamente o principalmente per la fabbricazione
+di dispositivi di visualizzazione a schermo piatto o pannelli con
+schermi tattili
 – – – altri
 – – altri:
 – – – per l’alimentazione di animali
@@ -1910,11 +1890,10 @@ Insetticidi, rodenticidi, fungicidi, erbicidi, inibitori di germinazione e regol
 o imballaggi per la vendita al minuto oppure allo stato di preparazioni o in
 forma di oggetti quali nastri, stoppini e candele solforati e carte moschicide:
 – merci indicate nella nota di sottovoci 1 di questo capitolo:
-– – a base di zolfo o di prodotti cuprici
+– – DDT (ISO) (clofenotano (DCI)), in confezioni con contenuto in peso
+netto non eccedente 300 g
 – – altri
-– altri:
-– – insetticidi:
-– – – a base di zolfo o di prodotti cuprici
+– merci indicate nella nota di sottovoci 2 di questo capitolo:
 
 23
 
@@ -1926,13 +1905,17 @@ N. di tariffa
 
 Prodotto(i)/Gruppo(i) di prodotti
 
-9190
-9210
-9290
-9310
-9390
+6100
+6200
+6900
+9120
+9180
+9220
+9280
+9320
+9380
 9410
-9490
+9480
 9900
 3809.
 
@@ -1957,12 +1940,15 @@ Prodotto(i)/Gruppo(i) di prodotti
 3820. 0000
 3824.
 
-1010
-1090
-3000
-
 24
 
+– – in confezioni con contenuto in peso netto non eccedente 300 g
+– – in confezioni con contenuto in peso netto superiore a 300 g ma non
+eccedente 7,5 kg
+– – altri
+– altri:
+– – insetticidi:
+– – – a base di zolfo o di prodotti cuprici
 – – – altri
 – – fungicidi:
 – – – a base di zolfo o di prodotti cuprici
@@ -2010,19 +1996,16 @@ voci 2707 o 2902:
 Preparazioni anticongelanti e liquidi preparati per lo sbrinamento
 Leganti preparati per forme o per anime da fonderia; prodotti chimici e
 preparazioni delle industrie chimiche o delle industrie connesse (comprese
-quelle costituite da miscele naturali), non nominati né compresi altrove:
-– leganti preparati per forme o per anime da fonderia:
-– – per l’alimentazione di animali
-– – altri
-– carburi metallici non agglomerati, miscelati tra loro o con leganti
-metallici
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 N. di tariffa
 
 Prodotto(i)/Gruppo(i) di prodotti
 
+1010
+1090
+3000
 4000
 5000
 6000
@@ -2035,35 +2018,33 @@ Prodotto(i)/Gruppo(i) di prodotti
 7700
 7800
 7900
-
 8100
 8200
 8300
+8400
 
-9011
-9019
+8500
+8600
+8700
+8800
+9100
+
+9911
+9919
 
 3825.
 
-9091
-9098
-
-1000
-2000
-3000
-4100
-4900
-5000
-6100
-6900
-9010
-9090
-3826.
-0090
-3901.
-
 814.018
 
+9991
+9999
+
+quelle costituite da miscele naturali), non nominati né compresi altrove:
+– leganti preparati per forme o per anime da fonderia:
+– – per l’alimentazione di animali
+– – altri
+– carburi metallici non agglomerati, miscelati tra loro o con leganti
+metallici
 – additivi preparati per cementi, malte o calcestruzzo
 – malte e calcestruzzo, non refrattari
 – sorbitolo diverso da quello della voce 2905.44
@@ -2080,41 +2061,34 @@ dibromotetrafluoroetani
 – – contenenti perfluorocarburi (PFC) o idrofluorocarburi (HFC), ma non
 contenenti clorofluorocarburi (CFC) o idroclorofluorocarburi (HCFC)
 – – altri
-– miscugli e preparazioni contenenti ossirano (ossido di etilene), polibromobifenili (PBB), policlorobifenili (PCB), policlorotrifenili (PCT) o
-fosfato di tris(2,3-dibromopropile):
+– merci indicate nella nota di sottovoci 3 di questo capitolo:
 – – contenenti ossirano (ossido di etilene)
 – – contenenti polibromobifenili (PBB), policlorotrifenili (PCT) o
 policlorobifenili (PCB)
 – – contenenti fosfato di tris(2,3-dibromopropile)
+– – contenenti aldrina (ISO), camfecloro (ISO) (tossafene), clordano (ISO),
+clordecone (ISO), DDT (ISO) (clofenotano (DCI), 1,1,1-tricloro-2,2bis(p-clorofenil)etano), dieldrina (ISO, DCI), endosulfano (ISO),
+endrina (ISO), eptacloro (ISO) o mirex (ISO)
+– – contenenti 1,2,3,4,5,6-esaclorocicloesano (HCH (ISO)), compreso il
+lindano (ISO, DCI)
+– – contenenti pentaclorobenzene (ISO) o esaclorobenzene (ISO)
+– – contenenti acido perfluorottano solfonico, suoi sali, perfluorottano
+sulfonamide o floruro di perfluorottano solfonile
+– – contenenti eteri tetra-, penta-, esa-, epta- o ottabromodifenilici
 – altri:
-– – preparazioni per usi farmaceutici, preparazioni per le industrie
-alimentari:
-– – – prodotti delle liste contenuti nella parte 1b
-– – – altri
+– – miscele e preparazioni costituite principalmente da (5-etil-2-metil-2ossido-1,3,2-diossafosfinan-5-il)metil metil metilfosfonato e bis[(5-etil-2metil-2-ossido-1,3,2-diossafosfinan-5-il)metil] metilfosfonato
 – – altri:
-– – – per l’alimentazione di animali
-– – – altri
+– – – preparazioni per usi farmaceutici, preparazioni per le industrie
+alimentari:
+– – – – prodotti delle liste contenuti nella parte 1b
+– – – – altri
+– – – altri:
+– – – – per l’alimentazione di animali
+– – – – altri
 Prodotti residuali delle industrie chimiche o delle industrie connesse, non
 nominati né compresi altrove; rifiuti urbani; fanghi di depurazione; altri
 rifiuti menzionati alla nota 6 del presente capitolo (esclusi rifiuti speciali
 contenenti COV [con bolletta di scorta per rifiuti speciali]):
-– rifiuti urbani
-– fanghi di depurazione
-– rifiuti clinici
-– residui di solventi organici:
-– – alogenati
-– – altri
-– residui di liquidi decapanti per metalli, di liquidi idraulici, di liquidi
-per freni e di liquidi antigelo
-– altri rifiuti delle industrie chimiche o delle industrie connesse:
-– – contenenti principalmente costituenti organici
-– – altri
-– altri:
-– – per l’alimentazione di animali
-– – altri
-Biodiesel e sue miscele, non contenenti oli di petrolio né minerali bituminosi o contenenti, in peso, meno del 70 %:
-– altri
-Polimeri di etilene, in forme primarie:
 
 25
 
@@ -2129,8 +2103,24 @@ Prodotto(i)/Gruppo(i) di prodotti
 1000
 2000
 3000
+4100
+4900
+5000
+6100
+6900
 9010
 9090
+3826.
+0090
+3901.
+
+1000
+2000
+3000
+4000
+9010
+9090
+
 3902.
 
 1000
@@ -2159,24 +2149,30 @@ Prodotto(i)/Gruppo(i) di prodotti
 
 3905.
 1200
-1900
-2100
-2900
-3000
-9100
-9910
-9990
-3906.
-
-1000
-9010
-9090
 
 26
 
+– rifiuti urbani
+– fanghi di depurazione
+– rifiuti clinici
+– residui di solventi organici:
+– – alogenati
+– – altri
+– residui di liquidi decapanti per metalli, di liquidi idraulici, di liquidi
+per freni e di liquidi antigelo
+– altri rifiuti delle industrie chimiche o delle industrie connesse:
+– – contenenti principalmente costituenti organici
+– – altri
+– altri:
+– – per l’alimentazione di animali
+– – altri
+Biodiesel e sue miscele, non contenenti oli di petrolio né minerali bituminosi o contenenti, in peso, meno del 70 %:
+– altri
+Polimeri di etilene, in forme primarie:
 – polietilene di densità inferiore a 0,94
 – polietilene di densità uguale o superiore a 0,94
 – copolimeri di etilene e di acetato di vinile
+– copolimeri etilene-alfa-olefine, di densità inferiore a 0,94
 – altri:
 – – prodotti delle liste contenuti nella parte 1b
 – – altri
@@ -2210,6 +2206,62 @@ Polimeri di acetato di vinile o di altri esteri di vinile, in forme primarie;
 altri polimeri di vinile, in forme primarie:
 – poli(vinilacetato):
 – – in dispersione acquosa
+
+Tassa d’incentivazione sui composti organici volatili. O
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+1900
+2100
+2900
+3000
+9100
+9910
+9990
+3906.
+
+1000
+9010
+9090
+
+3907.
+
+1010
+1090
+2010
+2090
+3010
+3090
+4000
+5000
+6100
+6900
+7000
+9100
+9910
+9920
+9970
+3908.
+
+814.018
+
+1000
+9000
+
+3909.
+1010
+1090
+2000
+3100
+3900
+4010
+4090
+5000
+3910. 0000
+3911.
+
 – – altri
 – copolimeri di acetato di vinile:
 – – in dispersione acquosa
@@ -2225,56 +2277,6 @@ Polimeri acrilici in forme primarie:
 – altri:
 – – prodotti delle liste contenuti nella parte 1b
 – – altri
-
-Tassa d’incentivazione sui composti organici volatili
-
-N. di tariffa
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-3907.
-
-1010
-1090
-2010
-2090
-3010
-3090
-4000
-5000
-6000
-7000
-9100
-9910
-9980
-3908.
-
-814.018
-
-1000
-9000
-
-3909.
-1010
-1090
-2000
-3000
-4010
-4090
-5000
-3910. 0000
-3911.
-
-1010
-1090
-9010
-9090
-3912.
-1100
-1200
-2000
-3110
-
 Poliacetali, altri polieteri e resine epossidiche, in forme primarie;
 policarbonati, resine alchidiche, poliesteri allilici e altri poliesteri, in forme
 primarie:
@@ -2289,12 +2291,14 @@ primarie:
 – – altri
 – policarbonati
 – resine alchidiche
-– poli(etilenetereftalato)
+– – con un indice di viscosità di 78 ml/g o più
+– – altri
 – poli(acido lattico)
 – altri poliesteri:
 – – non saturi
 – – altri:
 – – – prodotti delle liste contenuti nella parte 1b
+– – – copolimeri termoplastici a base di poliestere aromatico a cristalli liquidi
 – – – altri
 Poliammidi in forme primarie:
 – poliammidi -6, -11, -12, -6,6, -6,9, -6,10 o -6, 12:
@@ -2304,15 +2308,51 @@ Resine amminiche, resine fenoliche e poliuretani, in forme primarie:
 – prodotti delle liste contenuti nella parte 1b
 – altri
 – resine melamminiche
-– altre resine amminiche
+– – poli(isocianato di metilenfenile) (MDI greggio, MDI polimerico)
+– – altri
 – resine fenoliche:
 – – prodotti delle liste contenuti nella parte 1b
 – – altri
 – poliuretani
 Siliconi in forme primarie:
-Resine di petrolio, resine di cumarone-indene, politerpeni, polisolfuri,
-polisolfoni e altri prodotti nominati nella nota 3 di questo capitolo,
-non nominati né compresi altrove, in forme primarie:
+Resine di petrolio, resine di cumarone-indene, politerpeni, polisolfuri, poli-
+
+27
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+1010
+1090
+9010
+9090
+3912.
+1100
+1200
+2000
+3110
+3190
+3910
+3990
+9010
+9090
+3913.
+1000
+9010
+9090
+3914.
+0010
+0090
+
+28
+
+solfoni e altri prodotti nominati nella nota 3 di questo capitolo, non nominati
+né compresi altrove, in forme primarie:
 – resine di petrolio, resine cumaroniche, resine indeniche, resine di
 cumarone-indene e politerpeni:
 – – dispersi o disciolti in veicoli non acquosi
@@ -2329,32 +2369,6 @@ in forme primarie:
 – eteri di cellulosa:
 – – carbossimetilcellulosa e suoi sali:
 – – – prodotti delle liste contenuti nella parte 1b
-
-27
-
-814.018
-
-Protezione dell’equilibrio ecologico
-
-N. di tariffa
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-3190
-3910
-3990
-9010
-9090
-3913.
-1000
-9010
-9090
-3914.
-0010
-0090
-
-28
-
 – – – altri
 – – altri:
 – – – prodotti delle liste contenuti nella parte 1b
@@ -2376,9 +2390,9 @@ primarie:
 
 814.018
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
-Allegato 354
+Allegato 355
 (art. 9 lett. c)
 
 Riduzione delle emissioni diffuse di COV
@@ -2421,9 +2435,6 @@ un dispositivo di abbattimento.
 7 Per il sistema di scarico dell’aria deve essere a disposizione un piano di manuten-
 
 zione aggiornato che stabilisca in particolare come garantire che:
-
-54
-
 a.
 
 il sistema di scarico dell’aria sia stagno;
@@ -2432,16 +2443,35 @@ b.
 
 le componenti critiche del sistema siano sostituibili rapidamente.
 
-Introdotto dal n. II cpv. 3 dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 3785).
+8 La ventilazione nei locali aziendali con immissione meccanica di aria deve essere
+
+impostata, se possibile dal punto di vista tecnico e dell’esercizio nonché sopportabile
+sotto il profilo economico, in modo da creare una depressione, quando:
+a.
+
+55
+
+un edificio di produzione dispone di un unico locale aziendale che emette un
+carico annuo di almeno 500 kg di COV;
+Introdotto dal n. II cpv. 3 dell’O del 27 giu. 2012 (RU 2012 3785). Aggiornato dal n. II
+dell’O del DATEC del 28 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4923).
 
 29
 
 814.018
 
-113
-
 Protezione dell’equilibrio ecologico
+
+b.
+
+un edificio di produzione dispone di più locali aziendali che emettono un
+carico annuo complessivo di almeno 1000 kg di COV; o
+
+c.
+
+un edificio di produzione dispone di più locali aziendali e uno di questi locali aziendali emette un carico annuo di almeno 500 kg di COV.
+
+113
 
 Copertura dei contenitori
 
@@ -2478,18 +2508,13 @@ una stima quantitativa delle emissioni per ogni singola fonte.
 2 Le emissioni diffuse di COV devono essere motivate.
 
 12
-
-Requisiti per processi specifici
-
-Oltre ai requisiti generali di cui al numero 11, per i seguenti processi devono essere
-rispettati requisiti specifici:
 Processi
 
+Requisiti per processi specifici
 Requisiti
 
-– Processi di riempimento e travaso – Se possibile dal punto di vista tecnico e dell’esercizio
-e sopportabile sotto il profilo economico: sistema di
-recupero dei vapori
+– Processi di riempimento e travaso – Se possibile dal punto di vista tecnico e
+dell’esercizio e sopportabile sotto il profilo economico: sistema di recupero dei vapori
 – In alternativa: convogliamento dell’aria di scarico
 verso il dispositivo di abbattimento mediante cappe
 di aspirazione o aspiratori alla fonte di forma e
@@ -2497,55 +2522,69 @@ potenza adatte
 – Miscele di sostanze
 – Per impianti di miscelazione chiusi: aggiunta del
 solvente all’interno del sistema chiuso
-– Per altri processi di miscelazione: dotare i contenitori
-di una copertura stagna; convogliare l’aria di scarico
-fuoriuscita verso il dispositivo di abbattimento
-mediante cappe di aspirazione o aspiratori alla fonte
-di forma e potenza adatte
-– Asciugatura e cottura durante
-– Da effettuare in sistemi chiusi
-la stampa, l’accoppiamento
-e il rivestimento
+– Per altri processi di miscelazione: dotare i contenitori di una copertura stagna; convogliare l’aria di
+scarico fuoriuscita verso il dispositivo di abbattimento mediante cappe di aspirazione o aspiratori
+alla fonte di forma e potenza adatte
 
 30
 
-Tassa d’incentivazione sui composti organici volatili
+Tassa d’incentivazione sui composti organici volatili. O
 
 Processi
 
-–
-
 Requisiti
 
-Pulizia di prodotti e componentia
-
-– Pulizia dei contenitori e pulizia
+– Asciugatura e cottura durante la –
+stampa, l’accoppiamento e il rivestimento
+– Pulizia di contenitori, prodotti
+–
+e componentia nonché pulizia
 generale
+–
+–
+
+–
+
+–
 – Stoccaggio
 
+–
+
 – Smaltimento
+
+–
+
 a
+
+13
 
 814.018
 
-– Per impianti di pulizia chiusi: asciugatura a ricircolo
-forzato o sotto vuoto
-– Per impianti di pulizia manuali: chiusura forzata del
-coperchio
-– Pulizia e asciugatura effettuati in sistemi non chiusi
-sono da attuare solo in locali chiusi; stoccaggio degli
-utensili di pulizia contaminati da solventi in contenitori chiusi
-– Contenitori o sistemi chiusi; convogliamento
+Da effettuare in sistemi chiusi
+Se possibile dal punto di vista tecnico: pulizia con
+acqua o detergenti senza COV. In caso di impiego di
+COV si applicano i seguenti requisiti:
+se la pulizia avviene più volte alla settimana: solo in
+sistemi chiusi con trattamento (esterno) dei rifiuti di
+solventi,
+l’apertura dell’impianto di pulizia per prelevare i
+contenitori, i prodotti e i componenti puliti va sincronizzata con l’avvio dell’aspirazione e il convogliamento dell’aria verso il dispositivo di abbattimento, in modo da escludere emissioni di COV nel
+locale e nell’ambiente,
+pulizia e asciugatura manuale in sistemi aperti:
+solo in locali chiusi con convogliamento dell’aria di
+scarico verso il dispositivo di abbattimento; chiusura
+forzata del coperchio della vasca di pulizia immediatamente dopo la pulizia,
+stoccaggio degli utensili di pulizia contaminati da
+solventi in contenitori chiusi.
+Contenitori o sistemi chiusi; convogliamento
 dell’aria di scarico derivante dalla compensazione
 della pressione al dispositivo di abbattimento; in
 alternativa utilizzo di una valvola di contropressione
-– Condotta fino al centro di smaltimento o trasporto
+Condotta fino al centro di smaltimento o trasporto
 mediante contenitori chiusi
 
 Nell’ambito dell’impiego di COV alogenati deve essere osservato l’allegato 2 numero 87
 OIAt.
-
-13
 
 Requisiti equivalenti
 
@@ -2558,6 +2597,7 @@ misura.
 Direttive settoriali specifiche
 
 1 Per concretizzare i requisiti secondo il presente allegato, l’UFAM emana direttive
+
 specifiche per settore. Tali direttive possono prevedere requisiti supplementari
 specifici per settore.
 2 Esso adegua le direttive ogni cinque anni.
