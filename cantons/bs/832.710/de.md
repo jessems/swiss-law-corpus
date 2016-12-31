@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/3208/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/4230/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-,
 
 (VELG)
 
-Vom 12. Dezember 1989 (Stand 1. Januar 2015)
+Vom 12. Dezember 1989 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -55,9 +55,9 @@ beschliesst:
 
 ###### § 5 \*
 
-<sup>1</sup> Als Heimtaxen, welche bei der Berechnung von Ergänzungsleistungen berücksichtigt werden, gelten bei Vertragsheimen mit Alterspflege die durch die Abteilung Langzeitpflege des Gesundheitsdepartements vereinbarten Taxen, bei gemäss der Verordnung zur Anerkennung von Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen (Anerkennungsverordnung) vom 16. Oktober 2007 anerkannten Institutionen die durch die Abteilung Behindertenhilfe des Departements für Wirtschaft, Soziales und Umwelt vereinbarten Taxen und bei den übrigen Heimen (Nichtvertragsheime) die als Höchstbetrag festgesetzten Taxen gemäss § 8 dieser Verordnung. \*
+<sup>1</sup> Als Heimtaxen, welche bei der Berechnung von Ergänzungsleistungen berücksichtigt werden, gelten bei Vertragsheimen mit Alterspflege die durch die Abteilung Langzeitpflege des Gesundheitsdepartements vereinbarten Taxen, bei gemäss dem Gesetz über die Behindertenhilfe (BHG) vom 14. September 2016 anerkannten Heimen, für Personen mit Behinderung im Sinne von § 4 BHG die Kosten für die nicht personalen Leistungen und für alle übrigen Personen die Kosten für die personalen und nicht personalen Leistungen und bei den übrigen Heimen (Nichtvertragsheime) die als Höchstbetrag festgesetzten Taxen gemäss § 8 dieser Verordnung. \*
 
-<sup>2</sup> In den Vertragsheimen mit Alterspflege kann das Amt für Sozialbeiträge die Berücksichtigung der nach Pflegestufen differenzierten Taxen von der Beurteilung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig machen. In den anerkannten Heimen ist eine Kostenübernahmegarantie der Abteilung Behindertenhilfe des Departements für Wirtschaft, Soziales und Umwelt gemäss der Verordnung betreffend die Kostenübernahme von Leistungen in anerkannten Institutionen für invalide Erwachsene (Kostenübernahmeverordnung) vom 16. Oktober 2007 erforderlich. \*
+<sup>2</sup> In den Vertragsheimen mit Alterspflege kann das Amt für Sozialbeiträge die Berücksichtigung der nach Pflegestufen differenzierten Taxen von der Beurteilung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig machen. In den anerkannten Heimen ist eine Bewilligung des Leistungsbezugs gemäss § 14 BHG erforderlich. \*
 
 <sup>3</sup> Versicherungsleistungen für Pflege, Unterkunft und Verpflegung werden als Einkünfte angerechnet, Hilflosenentschädigungen nur, wenn in der Taxe auch die Kosten für die Pflege einer hilflosen Person enthalten sind.
 
@@ -199,6 +199,8 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1990 wirksam.
 
+Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2017 wirksam.
+
 KB 30.12.1989
 
 # Änderungstabelle - Nach Beschluss
@@ -231,14 +233,14 @@ KB 30.12.1989
 | 18.12.2007 | 01.01.2008 | § 18 Abs. 2 | geändert | - |
 | 18.12.2007 | 01.01.2008 | § 19 | eingefügt | - |
 | 18.12.2007 | 01.01.2008 | § 22 | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 5 Abs. 1 | geändert | - |
-| 09.12.2008 | 01.01.2009 | § 5 Abs. 2 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 6 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 7 Abs. 2 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 15 Abs. 2 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 16 | eingefügt | - |
 | 20.12.2011 | 01.01.2012 | Titel (I.)VIII. | eingefügt | - |
 | 09.12.2014 | 01.01.2015 | § 12 | totalrevidiert | - |
+| 29.11.2016 | 01.01.2017 | § 5 Abs. 2 | geändert | KB 29.12.2016 |
+| 27.06.2017 | 01.01.2017 | § 5 Abs. 1 | geändert | KB 13.09.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -254,8 +256,8 @@ KB 30.12.1989
 | § 4 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | - |
 | § 4 Abs. 4 | 15.10.2002 | 01.01.2003 | aufgehoben | - |
 | § 5 | 18.12.2007 | 01.01.2008 | eingefügt | - |
-| § 5 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 5 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 5 Abs. 1 | 27.06.2017 | 01.01.2017 | geändert | KB 13.09.2017 |
+| § 5 Abs. 2 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
 | § 6 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 7 Abs. 2 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 8 | 18.12.2007 | 01.01.2008 | eingefügt | - |
