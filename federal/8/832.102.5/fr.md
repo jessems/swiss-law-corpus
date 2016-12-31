@@ -4,65 +4,69 @@ sr: "832.102.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/337"
 title: "Ordonnance du 20 juin 2014 sur la fixation et l'adaptation de structures tarifaires dans l'assurance-maladie"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20161001-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/337/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-337-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-sur l’adaptation de structures tarifaires
-dans l’assurance-maladie
+sur la fixation et l’adaptation de structures
+tarifaires dans l’assurance-maladie1
 
 832.102.5
 
-du 20 juin 2014 (Etat le 1er octobre 2016)
+du 20 juin 2014 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 43, al. 5bis, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
-(LAMal)1,
+vu l’art. 43, al. 5 et 5bis, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
+(LAMal)2,3
 arrête:
 
-Art. 1
+Art. 14
 
 Objet
 
-La présente ordonnance règle l’adaptation de structures tarifaires au sens de l’art. 43,
+La présente ordonnance règle la fixation de structures tarifaires au sens de l’art. 43,
+al. 5, 2e phrase, LAMal et l’adaptation de structures tarifaires au sens de l’art. 43,
 al. 5, 1re phrase, LAMal qui ont été approuvées conformément à l’art. 46, al. 4,
 LAMal.
-Art. 2
-
-Structure tarifaire pour les prestations médicales
-
-Les adaptations énumérées dans l’annexe sont apportées à la structure tarifaire pour
-les prestations médicales (TARMED), version 1.08, approuvée le 15 juin 2012 par le
-Conseil fédéral2.
-Art. 2a3
+Art. 25
+Art. 2a6
 
 Structure tarifaire pour les prestations de physiothérapie
 
 La structure tarifaire pour les prestations de physiothérapie est fixée conformément à
 l’annexe 2.
-Art. 3
+Art. 37
 
 Informations et données
 
-Sur demande, les partenaires tarifaires transmettent gratuitement au Département
+1 Sur demande, les partenaires tarifaires transmettent gratuitement au Département
+
 fédéral de l’intérieur toutes les informations et données qui sont nécessaires pour
-évaluer les effets des adaptations des structures tarifaires.
-Art. 4
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 2014.
+évaluer les effets de la fixation ou de l’adaptation des structures tarifaires.
+2 Les informations et les données englobent en particulier:
 
 RO 2014 1883
 1
-RS 832.10
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4635).
 2
-La structure tarifaire TARMED, version 1.08, peut être consultée à l’adresse
-www.tarmedsuisse.ch (version 1.08.0000).
+RS 832.10
 3
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4635).
+4
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4635).
+5
+Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet du 1er janv. 2017 au 31 déc. 2017
+(RO 2016 4635).
+6
 Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur du 1er oct. 2016 au 31 déc. 2017
+(RO 2016 4635).
+7
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4635).
 
 1
@@ -71,151 +75,50 @@ Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur du 1er oct. 2016 au 
 
 Assurance en cas de maladie et d’accidents
 
-Annexe 14
-(art. 2)
+a.
 
-Adaptations de TARMED
-1. Nouvelles positions tarifaires
-La position tarifaire suivante est insérée dans TARMED, version 1.08:
-Position tarifaire 00.0015:
-+ supplément pour prestations de médecine de famille au cabinet médical
-Valeur intrinsèque quantitative
-Valeur intrinsèque qualitative
+l’évolution globale du volume des points tarifaires de la structure tarifaire
+correspondante;
 
-Unité fonctionnelle
-Classe de risque anesthésique
-Prestations médicales (PM)
-(assistance comprise)
-Assistance
-Nombre d’assistance
-Prestation au sens restreint
-Préparation et finition
-Rapport
-Temps supplémentaire médical
-lié à la prestation
-Prestations techniques (PT)
-Temps d’occupation du local
-Temps d’attente
-Sexe
-Type de prestation
-Type de traitement
-Facteur de supplément, de
-réduction PM
-Facteur de supplément, de
-réduction PT
-Interprétation médicale
+b.
 
-4
+l’évolution du volume des points tarifaires de toutes les positions des prestations dans la structure tarifaire;
+
+c.
+
+les mouvements au niveau du volume de points tarifaires facturés au sein de
+la structure tarifaire;
+
+d.
+
+l’interprétation des évolutions du point de vue des partenaires tarifaires;
+
+e.
+
+les données concernant les coûts des positions des prestations détenues par
+les partenaires tarifaires ou l’organisation qu’ils ont mise en place pour la
+maintenance de la structure tarifaire.
+
+Art. 4
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er octobre 2014.
 
 2
 
-Anciennement annexe
-
-FMH 5
-Médecin détenteur du titre postgrade fédéral
-«médecine interne générale», «pédiatrie» ou
-«médecin praticien» (détenteurs de double titre
-compris)
-Salle de consultation
-–
-10 pts
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-Supplément à la prestation 00.0010
-–
-1.00
-–
-Ne peut être facturé que dans le contexte de
-prestations de la médecine de famille.
-Ne peut pas être facturé pour des prestations
-ambulatoires fournies par les hôpitaux.
-
 Adaptation de structures tarifaires dans l’assurance-maladie. O
 
-Interprétation technique
-Age
-Quantité
-Côté
-Loi
-
 832.102.5
+Annexe 18
+(art. 2)
 
-–
-–
-1 fois par jour au maximum
-–
-Ordonnance sur l’adaptation de structures tarifaires dans l’assurance-maladie
-
-2. Positions tarifaires adaptées
-Pour les positions tarifaires des chapitres de la structure tarifaire TARMED (version
-1.08) énumérés ci-dessous, les points des prestations techniques (PT) sont réduits de
-8,5 %, les valeurs étant arrondies à deux chiffres après la virgule:
-–
-
-4
-
-Peau, parties molles
-
-–
-
-5
-
-Système nerveux central et périphérique
-
-–
+Adaptations de TARMED
 
 8
 
-Œil
-
-–
-
-15 Diagnostic et traitement non chirurgical des voies respiratoires inférieures, y compris l’étude du sommeil
-
-–
-
-17 Diagnostic et traitement non chirurgical du cœur et des vaisseaux
-
-–
-
-19 Diagnostic et traitement non chirurgical du tractus gastro-intestinal
-
-–
-
-21 Diagnostic et traitement des reins et des voies urinaires ainsi que des
-organes génitaux masculins
-
-–
-
-24 Diagnostic et traitement de l’appareil locomoteur
-
-–
-
-31 Médecine nucléaire
-
-–
-
-32 Radio-oncologie, radiothérapie
-
-–
-
-35 Salle d’opération, salle de réveil, clinique de jour
-
-–
-
-37 Pathologie clinique (autopsie, histologie, cytologie) et médecine légale
-
-–
-
-39 Imagerie médicale
+Anciennement annexe. Abrogée par le ch. II al. 2 de l’O du 23 nov. 2016, avec effet du
+1er janv. 2017 au 31 déc. 2017 (RO 2016 4635).
 
 3
 
@@ -223,16 +126,18 @@ organes génitaux masculins
 
 Assurance en cas de maladie et d’accidents
 
-Annexe 25
+Annexe 29
 (art. 2a)
 
-Structure tarifaire pour les prestations de physiothérapie
+Structure tarifaire pour les prestations de physiothérapie10
 
-5
+9
+10
 
 4
 
 Introduite par le ch. II al. 1 de l’O du 23 nov. 2016, en vigueur du 1er oct. 2016 au
 31 déc. 2017 (RO 2016 4635).
-La structure tarifaire pour les prestations de physiothérapie n’est pas publiée au RO. Elle
-peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurancemaladie > Tarifs et prix > Physiothérapie.
+La structure tarifaire pour les prestations de physiothérapie n’est pas publiée au RO.
+Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Thèmes >
+Assurance-maladie > Tarifs et prix > Physiothérapie.
