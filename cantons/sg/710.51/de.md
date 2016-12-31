@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.51"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/85107/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/85109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den öffentlichen Verkehr
-vom 8. Dezember 2015 (Stand 1. Januar 2016)
+vom 8. Dezember 2015 (Stand 1. Januar 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -340,30 +340,54 @@ neuem Recht erledigt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 1
+Anhang 3
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2016-016
+2017-009
+2017-009
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 08.12.2015
+15.11.2016
+15.11.2016
+
+Vollzugsbeginn
 01.01.2016
+01.01.2017
+01.01.2017
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2016-016
+2017-009
+2017-009
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 08.12.2015
+15.11.2016
+15.11.2016
+
+Vollzugsbeginn
 01.01.2016
+01.01.2017
+01.01.2017
 
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2016-016
+Anhang 1
+Anhang 3
 
 7
 
@@ -502,7 +526,7 @@ Altstätten–Kriessern–Oberriet–Kobelwald
 80.333
 Altstätten–Landmark–St.Anton
 80.334
-Oberriet Bahnhof–Oberriet Grenze
+…1
 80.351
 Heerbrugg–Widnau–Lustenau–Dornbirn
 80.400
@@ -531,22 +555,25 @@ Flums–Flumserberg Portels–Flums
 Sargans–Flums–Flumserberg Tannenbodenalp
 80.442
 Walenstadt–Flums
-80.443
-Walenstadt–Walenstadtberg
-80.444
-Walenstadt–Unterterzen–Murg
+1
+
+Aufgehoben durch Nachtrag vom 15. November 2016, nGS 2017-009.
 
 710.51
 Linie Nr.
 
 Linie/Strecke
 
+80.443
+80.444
 80.451
 80.452
 80.453
 80.454
 80.456
+80.4602
 80.622
+80.6233
 80.628
 80.630
 80.631
@@ -577,20 +604,17 @@ Linie/Strecke
 80.765/766
 80.767/768
 80.770
-80.771
-80.772
-80.780
-80.790
-80.792
-80.942
-90.022
 
+Walenstadt–Walenstadtberg
+Walenstadt–Unterterzen–Murg
 Bad Ragaz–Vättis–Gigerwald
 Bad Ragaz–Valens–Vasön–Mapragg
 Bad Ragaz–Altes Bad Pfäfers
 Pfäfers–St.Margrethenberg
 Bad Ragaz–Pizolbahn
+Chur–Bad Ragaz–Sargans–Buchs–Gams (Nachtangebot)
 Rapperswil–Eschenbach–Wattwil
+Rapperswil–Uznach–Ricken–Rapperswil (Nachtangebot)
 Gommiswald–Gebertingen–Ricken
 Benken–Uznach–Eschenbach–Goldingen–Atzmännig
 Kaltbrunn–Uznach–Neuhaus–Eschenbach–Rüti ZH
@@ -621,15 +645,38 @@ Bazenheid–Kirchberg–Dietschwil
 Bütschwil–Mosnang–Libingen/Mühlrüti
 Bütschwil–Ganterschwil–Lütisburg–Rindal–Flawil
 Lichtensteig–Wattwil–Ebnat-Kappel
+
+2
+3
+
+Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
+Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
+
+710.51
+Linie Nr.
+
+Linie/Strecke
+
+80.771
+80.772
+80.780
+80.790
+80.792
+80.942
+80.N14
+80.N25
+90.022
+
 Dietfurt–Oberhelfenschwil–Brunnadern–Neckertal
 Krinau–Lichtensteig–Dietfurt
 Wattwil–Hemberg
 (Wattwil–)Nesslau–Alt St.Johann–Wildhaus–Buchs
 Schwägalp–Nesslau
 Amriswil–Muolen
+St.Gallen–Obersteinach (Nachtangebot)
+St.Gallen–Abtwil/St.Josefen (Nachtangebot)
 Bad Ragaz–Fläsch–Maienfeld–Jenins–Landquart
 
-710.51
 C. Schiffsverkehr
 Linie Nr.
 
@@ -663,7 +710,7 @@ Linie/Strecke
 80.007
 80.008
 80.009
-80.010
+80.0106
 80.011
 80.012
 80.203
@@ -677,11 +724,22 @@ St.Gallen Bahnhof–Schoren–Hölzli
 St.Gallen Neudorf–Bahnhof–Abtwil
 St.Gallen Bach St.Georgen–Bahnhof–Stocken
 St.Gallen Bahnhof Nord–Rotmonten–Neudorf–Gallusmarkt
-St.Gallen Bahnhof–Oberhofstetten
+St.Gallen Oberhofstetten–Bahnhof–Abacus-Platz
 St.Gallen Bahnhof–Mörschwil
-St.Gallen Bahnhof–Abacus-Platz
+…7
 St.Gallen Bahnhof–Kronbühl–Wittenbach
 
+4
+5
+6
+7
+
+Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
+Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
+Geändert durch Nachtrag vom 15. November 2016, nGS 2017-009.
+Aufgehoben durch Nachtrag vom 15. November 2016, nGS 2017-009.
+
+710.51
 Wil
 Linie Nr.
 
@@ -701,7 +759,6 @@ Wil Bahnhof–Wilerwald
 Wil Bahnhof–Bildfeld–Bronschhofen Himmelrich
 Wil Bahnhof–Bronschhofen–Braunau
 
-710.51
 Rapperswil-Jona
 Linie Nr.
 
@@ -828,8 +885,9 @@ Nachfrage*
 710.51
 Anhang 3
 
-Haltestellen mit abweichender Zuordnung nach Art. 17
+Haltestellen mit abweichender Zuordnung nach Art. 181
 – Gübsensee;
+– Häggenschwil-Winden;2
 – Heerbrugg;
 – Krummenau;
 – Lichtensteig;
@@ -840,3 +898,9 @@ Haltestellen mit abweichender Zuordnung nach Art. 17
 – Uzwil;
 – Wartensee;
 – Ziegelbrücke.
+
+1
+2
+
+Geändert durch Nachtrag vom 15. November 2016, nGS 2017-009.
+Eingefügt durch Nachtrag vom 15. November 2016, nGS 2017-009.
