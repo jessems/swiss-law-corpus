@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Gesetz über die Finanzaufsicht"
 lang: "rm"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/43650/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245149/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8137"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.300
 
 Lescha davart la surveglianza da las finanzas (LSFi)
-dals 19-10-2011 (versiun dals 01-11-2016)
+dals 19-10-2011 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala 2), suenter avair gì invista da
@@ -69,8 +69,7 @@ a)
 la contabilitad dal cussegl grond;
 b)
 l'administraziun chantunala;
-c)
-l'administraziun da la dretgira chantunala e da la dretgira administrativa;
+c) * l'administraziun da las dretgiras e da las autoritads da mediaziun;
 d)
 ils instituts da dretg public dal chantun;
 e)
@@ -138,9 +137,9 @@ gestiun las dumondas per surpassaments da credits e per credits posteriurs.
 Art. 7
 Post da revisiun extern
 1
-La cumissiun da gestiun incumbensescha in post da revisiun extern d'examinar il
-giudicament periodic da la qualitad e da las prestaziuns sco er il quint da la controlla
-da finanzas.
+La cumissiun da gestiun incumbensescha in post da revisiun extern da giuditgar
+periodicamain la qualitad e la prestaziun sco er d'examinar il quint da la controlla da
+finanzas. *
 Art. 8
 Correspundenza
 1
@@ -190,10 +189,10 @@ Art. 12
 Incumbensas generalas
 1
 La controlla da finanzas è cumpetenta per controllar tut las finanzas dal chantun, en
-spezial:
-a)
-per controllar il quint annual, ils quints separads dals posts da servetsch, dals
-instituts e dals manaschis dal chantun;
+spezial: *
+a) * per controllar il quint annual, ils quints separads dals posts da servetsch, dals
+instituts da dretg public, dals departaments, da las dretgiras e da las autoritads
+da mediaziun;
 b)
 per controllar ils sistems da controlla interns;
 c)
@@ -237,10 +236,11 @@ servetsch e d'ulteriuras controllas impurtantas sco er en cas da reclamaziuns ch
 ina impurtanza considerabla.
 2
 Il rapport che po vegnir collià cun propostas, vegn tramess al post da servetsch
-chantunal cumpetent, al departament cumpetent, a la chanzlia chantunala, a la
-dretgira chantunala u a la dretgira administrativa sco er al departament da finanzas e
-vischnancas. En cas da mandats sco post da revisiun vegn il rapport tramess a l'organ
-cumpetent.
+chantunal cumpetent, a la dretgira regiunala cumpetenta, a l'autoritad da mediaziun
+cumpetenta, al departament cumpetent, a la chanzlia chantunala, a la dretgira
+chantunala u a la dretgira administrativa ed al departament da finanzas e
+vischnancas. En cas da mandats sco post da revisiun vegn il rapport tramess a
+l'organ cumpetent. *
 3
 Ils rapports da la controlla da finanzas ed ils documents appartegnents n'èn betg
 accessibels publicamain en il senn da la lescha davart il princip da transparenza. *
@@ -260,10 +260,11 @@ vischnancas. Ella po recumandar mesiras da meglieraziun.
 Art. 16
 Liquidaziun e decisiun
 1
-La controlla da finanzas fixescha per regla in termin per il post da servetsch.
-Entaifer quest termin sto la contestaziun vegnir liquidada u sto vegnir dà
-suatientscha ad ina proposta. Il post da servetsch orientescha la controlla da finanzas
-entaifer il termin fixà davart la liquidaziun da las contestaziuns u da las propostas.
+La controlla da finanzas fixescha per regla in termin per il post da servetsch, per la
+dretgira regiunala u per l'autoritad da mediaziun. Entaifer quest termin sto la
+contestaziun vegnir liquidada u sto vegnir dà suatientscha ad ina proposta. Els
+orienteschan la controlla da finanzas entaifer il termin fixà davart la liquidaziun da
+las contestaziuns u da las propostas. *
 2
 Sch'ina contestaziun u sch'ina proposta na po betg vegnir liquidada entaifer il
 termin fixà u sche las contestaziuns e sche las propostas èn dispitaivlas, suttametta la
@@ -273,16 +274,17 @@ a la regenza, en cas che na pertutgan betg las dretgiras;
 b)
 a la cumissiun da surveglianza cumpetenta, per mauns dal cussegl grond, en
 cas che pertutgan la dretgira chantunala u la dretgira administrativa;
-c)
-a la dretgira chantunala, en cas che pertutgan ina dretgira che stat sut sia
-surveglianza.
-3
-Fin a la liquidaziun definitiva d'ina contestaziun u d'ina proposta da la controlla da
-finanzas na dastgan ni vegnir fatgs pajaments ni vegnir surpigliadas obligaziuns
-ch'èn chaussa da la procedura.
+c) * a la dretgira chantunala, en cas che pertutgan ina dretgira regiunala u
+in'autoritad da mediaziun.
+
 5
 
 710.300
+3
+
+Fin a la liquidaziun definitiva d'ina contestaziun u d'ina proposta da la controlla da
+finanzas na dastgan ni vegnir fatgs pajaments ni vegnir surpigliadas obligaziuns
+ch'èn chaussa da la procedura.
 Art. 17
 Rapport da gestiun
 1
@@ -292,7 +294,8 @@ accents da sia activitad da controlla sco er davart constataziuns impurtantas e 
 giudicaments impurtants.
 2
 Quest rapport po vegnir suttamess per part u dal tuttafatg al cussegl grond; el sto
-dentant tegnair quint dal secret d'uffizi e dals dretgs persunals.
+dentant tegnair quint dal secret d'uffizi e dals dretgs persunals. Almain ina giada per
+perioda da legislatura sto vegnir fatg in rapport. *
 
 5. Procedura
 Art. 18
@@ -311,32 +314,33 @@ finanzas la regenza sco er la cumissiun da gestiun davart ils indizis ch'ella ha
 Art. 19
 Documentaziun
 1
-Conclus e disposiziuns da la regenza, da la dretgira chantunala e da la dretgira
-administrativa, dals departaments e dals posts da servetsch che pertutgan las
-finanzas dal chantun, ston vegnir mess a disposiziun a la controlla da finanzas senza
-ch'i stoppia vegnir dumandà.
+Conclus e disposiziuns da la regenza, da las dretgiras, da las autoritads da
+mediaziun, dals departaments e dals posts da servetsch che pertutgan las finanzas dal
+chantun, ston vegnir mess a disposiziun a la controlla da finanzas senza ch'i stoppia
+vegnir dumandà. *
 Art. 20
 Access a las datas
 1
 La controlla da finanzas ha il dretg da consultar las datas ch'èn necessarias per
 ademplir la surveglianza da las finanzas inclusiv las datas da persunas or da
-collecziuns da datas dals departaments e dals posts da servetsch sco er da la dretgira
-chantunala u da la dretgira administrativa. Sche las datas èn adattadas e necessarias
+collecziuns da datas dals departaments e dals posts da servetsch sco er da las
+dretgiras e da las autoritads da mediaziun. Sche las datas èn adattadas e necessarias
 per ademplir las incumbensas, vala il dretg d'access er per las datas da persunas
-ch'èn spezialmain degnas da vegnir protegidas.
+ch'èn spezialmain degnas da vegnir protegidas. *
+
+6
+
+710.300
 2
+
 La controlla da finanzas dastga tegnair en salv u arcunar las datas da persunas, da
 las qualas ella ha prendì enconuschientscha en tala moda, mo fin che la procedura da
 revisiun è terminada. Ils access a las differentas collecziuns da datas ed ils intents
 che duain vegnir cuntanschids cun quai ston vegnir documentads.
 3
-Per la dretgira chantunala e per la dretgira administrativa sa restrenschan l'access
-als documents ed a las datas sin conclus e sin disposiziuns che stattan en connex cun
-la surveglianza da la giustia.
-
-6
-
-710.300
+Per las dretgiras e per las autoritads da mediaziun sa restrenscha l'access als
+documents ed a las datas sin conclus e sin disposiziuns che stattan en connex cun la
+surveglianza da la giustia. *
 Art. 21
 Cooperaziun ed obligaziun d'annunzia
 1
@@ -356,19 +360,19 @@ finanzas (art. 38 fin 57) da la lescha davart las finanzas e la surveglianza da 
 finanzas dals 30 d'avust 2007.
 Art. 23
 
-Midada dal dretg vertent1)
+Midada dal dretg vertent4)
 
 Art. 24
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 2).
+Questa lescha è suttamessa al referendum facultativ5).
 2
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 3).
+La regenza fixescha il termin da l'entrada en vigur da questa lescha6).
 
-1)
-2)
+4)
+5)
 
-3)
+6)
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 Il termin da referendum è scadì ils 25 da schaner 2012. Entaifer quest termin n'èn vegnids
@@ -382,23 +386,78 @@ mess en vigur cun CR dals 13 da favrer 2012 per il 1. da mars 2012
 Tabella da las modificaziuns - tenor conclus
 Conclus
 19-10-2011
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
 19-04-2016
 
 8
 
 Entrada en vigur
 01-03-2012
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-11-2016
 
 Element
 relasch
+Art. 2 al. 1, c)
+Art. 7 al. 1
+Art. 12 al. 1
+Art. 12 al. 1, a)
+Art. 14 al. 2
+Art. 16 al. 1
+Art. 16 al. 2, c)
+Art. 17 al. 2
+Art. 19 al. 1
+Art. 20 al. 1
+Art. 20 al. 3
 Art. 14 al. 3
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 integraziun
 
 Publicaziun en la CUL
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2016-019
 
 710.300
@@ -406,21 +465,76 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 2 al. 1, c)
+Art. 7 al. 1
+Art. 12 al. 1
+Art. 12 al. 1, a)
+Art. 14 al. 2
 Art. 14 al. 3
+Art. 16 al. 1
+Art. 16 al. 2, c)
+Art. 17 al. 2
+Art. 19 al. 1
+Art. 20 al. 1
+Art. 20 al. 3
 
 Conclus
 19-10-2011
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
 19-04-2016
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
+20-10-2015
 
 Entrada en vigur
 01-03-2012
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-11-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
+midada
+midada
 integraziun
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2016-019
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 9
