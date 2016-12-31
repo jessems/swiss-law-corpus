@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 1. Januar 2016)
+vom 25. September 1952 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -333,7 +333,7 @@ SR 831.10
 Fassung gemäss Ziff. II 2 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
 (AS 2015 187; BBl 2013 2105).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 Aufgehoben durch Ziff. I des BG vom 6. März 1959, mit Wirkung seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
@@ -1066,126 +1066,144 @@ sinngemäss anwendbar.
 
 Fünfter Abschnitt:108 Verhältnis zum europäischen Recht
 Art. 28a109
-1 Für die in Artikel 2 der Verordnung Nr. 1408/71110 bezeichneten Personen und in
-Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
-im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
+1 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
 
-a.111 das Abkommen vom 21. Juni 1999112 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 2004113 und vom
-27. Mai 2008114 über die Ausdehnung des Freizügigkeitsabkommens auf die
-neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
-Nr. 1408/71 und Nr. 574/72115 in ihrer angepassten Fassung;
+Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die
+Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge
+oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie
+auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die
+Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom
+21. Juni 1999110 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+
 107
 108
 109
 
 110
-
 111
 
 112
+
 113
-114
-115
+
+a.
+
+Verordnung (EG) Nr. 883/2004111;
+
+b.
+
+Verordnung (EG) Nr. 987/2009112;
+
+c.
+
+Verordnung (EWG) Nr. 1408/71113;
 
 SR 831.10
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-Fassung gemäss Art. 2 Ziff. 13 des BB vom 17. Dez. 2004 über die Genehmigung und
-Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
-EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
-EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
-flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979; BBl 2004 5891 6565).
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
-Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des revidierten EFTAÜbereinkommens.
-Fassung gemäss Art. 3 Ziff. 8 des BB vom 13. Juni 2008 über die Genehmigung der Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der Europäischen
-Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und die Umsetzung
-des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und
-Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411; BBl 2008 2135).
+Fassung gemäss Anhang Ziff. 8 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233;
+BBl 2016 2223).
 SR 0.142.112.681
-AS 2006 995
-SR 0.142.112.681.1
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
-Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
-Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom
+29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit
+(SR 0.831.109.268.1).
+Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom
+16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit
+(SR 0.831.109.268.11).
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
+Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw.
+des revidierten EFTA-Übereinkommens.
 
 15
 
 834.1
+d.
 
 Erwerbsersatz
 
-b.116 das Übereinkommen vom 4. Januar 1960117 zur Errichtung der Europäischen
-Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
-zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
-2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
+Verordnung (EWG) Nr. 574/72114.
 
-päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
-das in Absatz 1 Buchstabe a genannte Abkommen gilt.
+2 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
 
-Sechster Abschnitt:118 Schluss- und Übergangsbestimmungen
-Art. 29119
+Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als
+Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands,
+Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und
+Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des
+vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960115 zur
+Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+a.
+
+Verordnung (EG) Nr. 883/2004;
+
+b.
+
+Verordnung (EG) Nr. 987/2009;
+
+c.
+
+Verordnung (EWG) Nr. 1408/71;
+
+d.
+
+Verordnung (EWG) Nr. 574/72.
+
+3 Der Bundesrat passt die Verweise auf die in den Absätzen 1 und 2 aufgeführten
+
+Rechtsakte der Europäischen Union jeweils an, wenn eine Anpassung des Anhangs II des Freizügigkeitsabkommens und der Anlage 2 zu Anhang K des EFTAÜbereinkommens beschlossen wurde.
+4 Die Ausdrücke «Mitgliedstaaten der Europäischen Union», «Mitgliedstaaten der
+
+Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten der
+Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die
+das Freizügigkeitsabkommen gilt.
+
+Sechster Abschnitt:116 Schluss- und Übergangsbestimmungen
+Art. 29117
 
 Anwendbare Bestimmungen
 
-Die Bestimmungen des AHVG120 betreffend das Bearbeiten von Personendaten, die
+Die Bestimmungen des AHVG118 betreffend das Bearbeiten von Personendaten, die
 aufschiebende Wirkung, die Kostenübernahme und die Posttaxen sind sinngemäss
 anwendbar.
-Art. 29a121
+
+114
+
+115
+116
+117
+118
+
+16
+
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTAÜbereinkommens.
+SR 0.632.31
+Ursprünglich fünfter Abschn.
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+SR 831.10
+
+Erwerbsersatzgesetz
+
+Art. 29a119
+
+834.1
 
 Datenbekanntgabe
 
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten im Einzel-
 
 fall und auf schriftliches und begründetes Gesuch hin in Abweichung von Artikel 33
-ATSG122 an die mit der Durchführung des Bundesgesetzes vom 12. Juni 1959123
+ATSG120 an die mit der Durchführung des Bundesgesetzes vom 12. Juni 1959121
 über den Wehrpflichtersatz betrauten Behörden nach Artikel 24 des genannten
 Gesetzes bekannt gegeben werden.
-2 Im Übrigen ist Artikel 50a des AHVG124 mit seinen Abweichungen vom ATSG
+2 Im Übrigen ist Artikel 50a des AHVG122 mit seinen Abweichungen vom ATSG
 
 sinngemäss anwendbar.
-Art. 30125
-Art. 31126
-
-116
-117
-118
-119
-120
-121
-
-122
-123
-124
-125
-126
-
-16
-
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-SR 0.632.31
-Ursprünglich fünfter Abschn.
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-SR 831.10
-Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2770; BBl 2000 255).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-SR 830.1
-SR 661. Heute: das BG über die Wehrpflichtersatzabgabe.
-SR 831.10
-Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969
-(AS 1969 310; BBl 1968 II 85).
-Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-
-Erwerbsersatzgesetz
-
-834.1
-
-Art. 32127
+Art. 30123
+Art. 31124
+Art. 32125
 Art. 33
 
 Anpassung der kantonalen Erlasse und der Kassenreglemente
@@ -1198,13 +1216,46 @@ Art. 34
 Inkrafttreten und Vollzug
 
 1 Dieses Gesetz tritt am 1. Januar 1953 in Kraft.
-2 …128
+2 …126
 3 Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiefür erforderlichen
 
 Vorschriften.
 
-Schlussbestimmung der Änderung vom 20. März 1981129
-Schlussbestimmungen der Änderung vom 3. Oktober 2003130
+119
+
+120
+121
+122
+123
+124
+125
+
+126
+
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2770; BBl 2000 255).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+SR 830.1
+SR 661. Heute: das BG über die Wehrpflichtersatzabgabe.
+SR 831.10
+Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969
+(AS 1969 310; BBl 1968 II 85).
+Aufgehoben durch Ziff. II 45 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revision des
+Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), mit
+Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969
+(AS 1969 310; BBl 1968 II 85).
+
+17
+
+834.1
+
+Erwerbsersatz
+
+Schlussbestimmung der Änderung vom 20. März 1981127
+Schlussbestimmungen der Änderung vom 3. Oktober 2003128
 1. Entschädigung für Dienstleistende
 1 Die neuen Bestimmungen gelten für alle Dienstleistungen, die nach dem Inkraft-
 
@@ -1218,25 +1269,6 @@ ausgewiesene Abrechnungsperiode.
 Die neuen Bestimmungen gelten auch, wenn die Geburt höchstens 98 Tage vor dem
 Inkrafttreten dieser Änderung erfolgt ist. Die Entschädigungen werden jedoch frühestens ab dem Inkrafttreten dieser Änderung ausgerichtet und ausschliesslich für
 die Anspruchsdauer, die nach Artikel 16d zu diesem Zeitpunkt noch nicht abgelaufen ist.
-
-127
-
-Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revision des
-Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), mit
-Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-128 Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968, mit Wirkung am 1. Jan. 1969
-(AS 1969 310; BBl 1968 II 85).
-129 AS 1982 1676; BBl 1976 III 141. Aufgehoben durch Ziff. II 45 des BG vom
-20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit
-1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-130 AS 2005 1429; BBl 2002 7522, 2003 1112 2923
-
-17
-
-834.1
-
-Erwerbsersatz
-
 3. Versicherungsverträge
 1 Bestimmungen von Versicherungsverträgen, die Taggelder bei Mutterschaft vorse-
 
@@ -1244,5 +1276,12 @@ hen, fallen beim Inkrafttreten der Regelung über die Mutterschaftsentschädigun
 diesem Gesetz dahin. Über diesen Zeitpunkt hinaus vorausbezahlte Prämien werden
 zurückerstattet.
 2 Der Taggeldanspruch für eine Niederkunft, die vorher erfolgt ist, bleibt vorbehalten.
+
+127
+
+AS 1982 1676; BBl 1976 III 141. Aufgehoben durch Ziff. II 45 des BG vom
+20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit
+1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+128 AS 2005 1429; BBl 2002 7522, 2003 1112 2923
 
 18
