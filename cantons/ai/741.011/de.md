@@ -1,23 +1,23 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2016"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2017"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/4142/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/4143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – November 2016
 1
 
 741.011
 
 Standeskommissionsbeschluss
 über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2016
-vom 1. Dezember 2015
+für das Jahr 2017
+vom 22. November 2016
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
@@ -59,7 +59,7 @@ Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderb
 Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
 berechnet.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – November 2016
 
 741.011
 
@@ -191,7 +191,7 @@ Fr.
 40.—
 25.—
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – November 2016
 3
 
 741.011
@@ -346,7 +346,7 @@ Fr. 110.—
 Fr. 180.—
 Fr. 180.—
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – November 2016
 
 741.011
 
@@ -470,7 +470,7 @@ Fr.
 Fr.
 10.—
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – November 2016
 5
 
 7.
@@ -527,4 +527,4 @@ Fr. 5.— bis Fr. 200.—
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
 festgelegt.
 III. Inkrafttreten
-Dieser Beschluss tritt auf den 1. Januar 2016 in Kraft.
+Dieser Beschluss tritt auf den 1. Januar 2017 in Kraft.
