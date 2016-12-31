@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.111"
 title: "Verordnung über die Archivierung"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/132493/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/132496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23600"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Archivierung (ArchV)
-vom 04.11.2009 (Stand 01.06.2014)
+vom 04.11.2009 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 2, 11, 15 Absatz 2 und 27 des Gesetzes vom 31.
@@ -340,9 +340,10 @@ Gemeinde- und Kirchendirektion in Zusammenarbeit mit dieser Direktion.
 Es ist das kantonale Fachorgan für die Gemeindeaufsicht in Archivsachen.
 
 Art. 21
-Staats- und Gemeindewappen
+Wappenregister *
 1
-Das Staatsarchiv führt die Register der Staats- und Gemeindewappen.
+Das Staatsarchiv führt das Register der Kantonswappen und das Register der
+Gemeindewappen. *
 
 5 Benützung der Bestände des Staatsarchivs
 Art. 22
@@ -489,7 +490,7 @@ Art. 33
 2.
 
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)2):
-Gemeindeverordnung vom 16. Dezember 1998 (GV) 2):
+Gemeindeverordnung vom 16. Dezember 1998 (GV) 3):
 
 Art. 34
 Aufhebung von Erlassen
@@ -510,7 +511,7 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 Bern, 4. November 2009
 
 2)
-2)
+3)
 
 BSG 152.211
 BSG 170.111
@@ -527,22 +528,32 @@ Der Staatsschreiber: Nuspliger
 Beschluss
 04.11.2009
 19.02.2014
+09.11.2016
+09.11.2016
 
 Inkrafttreten
 01.01.2010
 01.06.2014
+01.01.2017
+01.01.2017
 
 Element
 Erlass
 Art. 11 Abs. 1
+Art. 21
+Art. 21 Abs. 1
 
 Änderung
 Erstfassung
 aufgehoben
+Titel geändert
+geändert
 
 BAG-Fundstelle
 09-137
 14-28
+16-074
+16-074
 
 108.111
 
@@ -552,19 +563,29 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 11 Abs. 1
+Art. 21
+Art. 21 Abs. 1
 
 Beschluss
 04.11.2009
 19.02.2014
+09.11.2016
+09.11.2016
 
 Inkrafttreten
 01.01.2010
 01.06.2014
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
 aufgehoben
+Titel geändert
+geändert
 
 BAG-Fundstelle
 09-137
 14-28
+16-074
+16-074
