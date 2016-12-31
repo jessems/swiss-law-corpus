@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "442.1"
 title: "Gesetz über die Kulturförderung und die Kulturpflege"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/442.1/versions/791/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/442.1/versions/2144/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18008"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über die Kulturförderung und die Kulturpflege
 
-vom 04.06.1993 (Stand 01.01.1994)
+(KulturG)
+
+vom 04.06.1993 (Stand 01.01.2017)
 
 # 1. Allgemeine Bestimmungen
 
@@ -60,7 +62,7 @@ vom 04.06.1993 (Stand 01.01.1994)
 
 <sup>1</sup> Der Kanton bestreitet die wiederkehrenden Beiträge für die Kulturförderung sowie die Aufwendungen zur künstlerischen Ausgestaltung kantonaler Bauten oder Anlagen aus allgemeinen Staatsmitteln.
 
-<sup>2</sup> Andere Beiträge kann der Regierungsrat aus dem Lotteriefonds gewähren.
+<sup>2</sup> Andere Beiträge können aus dem Lotteriefonds gewährt werden. \*
 
 # 3. Kulturpflege
 
@@ -86,9 +88,11 @@ vom 04.06.1993 (Stand 01.01.1994)
 
 ###### § 10 Finanzierung
 
-<sup>1</sup> Der Kanton bestreitet die Aufwendungen für die Kulturpflege aus allgemeinen Staatsmitteln.
+<sup>1</sup> Der Kanton bestreitet unter Vorbehalt der Abs. 2 und Abs. 3 die Aufwendungen für die Kulturpflege aus allgemeinen Staatsmitteln. \*
 
-<sup>2</sup> In besonderen Fällen kann der Regierungsrat einmalige Beiträge aus dem Lotteriefonds gewähren.
+<sup>2</sup> In besonderen Fällen können einmalige Beiträge aus dem Lotteriefonds gewährt werden. \*
+
+<sup>3</sup> Die Finanzierung der Kantonsbibliothek erfolgt in Ergänzung zu Abs. 1 und Abs. 2 durch einen Beitrag von jährlich maximal Fr. 500'000 der Politischen Gemeinden, aus welchen mehr als 4 % der Wohnbevölkerung die Kantonsbibliothek benutzen. Der Regierungsrat legt die Berechnungselemente jeweils für drei Jahre unter Anhörung der betroffenen Politischen Gemeinden fest. Der Beitrag einer Politischen Gemeinde an die eigene Gemeindebibliothek kann angemessen berücksichtigt werden. Der Regierungsrat kann den Maximalbetrag der allgemeinen Teuerung anpassen. \*
 
 # 4. Weitere Bestimmungen
 
@@ -125,6 +129,10 @@ ABl. 23/1993
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 04.06.1993 | 01.01.1994 | Erstfassung | ABl. 23/1993 |
+| § 7 Abs. 2 | 31.08.2016 | 01.01.2017 | geändert | 36/2016 |
+| § 10 Abs. 1 | 22.04.2015 | 01.01.2017 | geändert | 18/2015 |
+| § 10 Abs. 2 | 31.08.2016 | 01.01.2017 | geändert | 36/2016 |
+| § 10 Abs. 3 | 22.04.2015 | 01.01.2017 | eingefügt | 18/2015 |
 
-[^1]: 442.11
+[^1]: RB 442.11
 [^2]: In Kraft gesetzt auf den 1. Januar 1994.
