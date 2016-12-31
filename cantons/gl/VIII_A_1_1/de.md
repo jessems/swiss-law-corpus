@@ -3,16 +3,16 @@ jurisdiction: "GL"
 number: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/38127/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/38130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7504"
 format: "pdf"
 ---
 
 VIII A/1/1
-Gesetz über das Gesundheitswesen
-(Gesundheitsgesetz)
-Vom 6. Mai 2007 (Stand 1. Juli 2014)
+Gesetz über das Gesundheitswesen *
+(Gesundheitsgesetz, GesG)
+Vom 6. Mai 2007 (Stand 1. Januar 2017)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -206,7 +206,8 @@ Gesundheitsförderung und Prävention
 
 1
 
-Die Gesundheitsförderung bezweckt die Verbesserung des Gesundheitszustandes der Bevölkerung. Die Prävention dient der Verhütung und der Früherkennung von Krankheiten und Gesundheitsgefährdungen.
+Die Gesundheitsförderung bezweckt die Verbesserung des Gesundheitszustandes der Bevölkerung. Die Prävention dient der Verhütung und der
+Früherkennung von Krankheiten und Gesundheitsgefährdungen.
 2
 Der Regierungsrat erlässt ein Konzept über Gesundheitsförderung und
 Prävention. Er kann Massnahmen zur Gesundheitsförderung und Prävention
@@ -308,7 +309,9 @@ Er kann die Führung des Spitalbetriebs auf juristische Personen des öffentlich
 4
 Die Rechtsbeziehungen zwischen Kantonsspital und Patienten unterstehen
 dem öffentlichen Recht. Die Haftung richtet sich nach dem Staatshaftungsgesetz; dies gilt auch bei Leistungen ausserhalb der Grundversorgung (Art.
-16 Abs. 4) und bei zugelassener ärztlicher Tätigkeit ausserhalb eines Anstellungsverhältnisses zum Kantonsspital. Wird das Kantonsspital oder die Führung des Betriebs auf eine Organisation des Privatrechts übertragen, so haftet dieselbe wie das Gemeinwesen. *
+16 Abs. 4) und bei zugelassener ärztlicher Tätigkeit ausserhalb eines Anstellungsverhältnisses zum Kantonsspital. Wird das Kantonsspital oder die
+Führung des Betriebs auf eine Organisation des Privatrechts übertragen, so
+haftet dieselbe wie das Gemeinwesen. *
 Art. 16b * Spitalverordnung
 1
 
@@ -421,7 +424,8 @@ einwandfreie Betriebsführung gewährleistet ist. *
 Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Ein richtung im Rahmen ihrer Möglichkeiten für die beruflichen Aus-, Fort- und
 Weiterbildungen zur Verfügung stellt.
 5
-Die Betriebsbewilligung wird entzogen, wenn eine der Bedingungen gemäss Absatz 3 nicht mehr erfüllt ist.
+Die Betriebsbewilligung wird entzogen, wenn eine der Bedingungen
+gemäss Absatz 3 nicht mehr erfüllt ist.
 6
 Der Regierungsrat regelt die Einzelheiten 1). Er kann weitere Einrichtungen
 der Gesundheitspflege der Bewilligungspflicht unterstellen, wenn dies zum
@@ -622,7 +626,8 @@ ausgehändigt oder an eine von ihnen bezeichnete Person mit einer Berufsausübun
 Stirbt eine Person mit einer Berufsausübungsbewilligung, so gelangen die
 von ihr geführten Dossiers unter die Verantwortung des Kantonsarztes.
 6
-Die Absätze 1–4 gelten für Einrichtungen gemäss Artikel 23 Absatz 1 sinngemäss. *
+Die Absätze 1–4 gelten für Einrichtungen gemäss Artikel 23 Absatz 1
+sinngemäss. *
 Art. 33
 
 Beistandspflicht
@@ -652,7 +657,9 @@ Notfalldienst
 
 1
 
-Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte gemäss Artikel 25 Absatz 1 sind grundsätzlich zum Notfalldienst verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchstabe a tätig sind. *
+Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und
+Zahnärzte gemäss Artikel 25 Absatz 1 sind grundsätzlich zum Notfalldienst
+verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchstabe a tätig sind. *
 2
 Die Pflichtigen sorgen gemeinsam für eine zweckmässige Organisation des
 Notfalldienstes; sie können Ausnahmen von der Notfalldienstpflicht vorsehen.
@@ -709,9 +716,10 @@ Sie sind verpflichtet, die KESB zu benachrichtigen, wenn ihnen Missstände
 zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des Kindesschutzes erfordern. *
 3
 Sie sind im Weiteren befugt, ohne Rücksicht auf das Berufsgeheimnis, der
-Polizei Wahrnehmungen zu melden, die auf einen Gesetzesverstoss zum
-Nachteil von Menschen und Tieren schliessen lassen. Namentlich betrifft
-dies Verbrechen oder Vergehen gegen Leib und Leben, gegen die öffentliche Gesundheit oder gegen die Sittlichkeit.
+Polizei Wahrnehmungen zu melden, die auf Gewaltbereitschaft gegen Dritte
+oder auf einen Gesetzesverstoss zum Nachteil von Menschen und Tieren
+schliessen lassen. Namentlich betrifft dies Verbrechen oder Vergehen gegen
+Leib und Leben, gegen die öffentliche Gesundheit oder gegen die Sittlichkeit. *
 3bis
 Sie sind ferner vom Berufsgeheimnis befreit, soweit es um die Durchsetzung von Forderungen aus dem Behandlungsverhältnis geht. *
 4
@@ -855,7 +863,8 @@ Geheimhaltung
 
 1
 
-Dritten darf Auskunft über gesundheitliche Belange der Patienten grundsätzlich nur mit deren Einwilligung erteilt werden.
+Dritten darf Auskunft über gesundheitliche Belange der Patienten
+grundsätzlich nur mit deren Einwilligung erteilt werden.
 2
 Sofern aus den Umständen nicht auf einen Geheimhaltungswillen des Patienten geschlossen werden muss, wird die Einwilligung vermutet für
 a.
@@ -863,8 +872,7 @@ Auskünfte an die nächsten Bezugspersonen und die gesetzliche Vertretung;
 b.
 medizinisch notwendige Auskünfte an Personen, die zuweisen, mitbehandeln, nachbehandeln oder an der Therapie beteiligt sind.
 3
-Die Auskunftserteilung ist zulässig, wenn die vorgesetzte Verwaltungsbehörde einer Einrichtung der Gesundheitsversorgung oder das Departement
-die schriftliche Einwilligung erteilt. *
+Die Auskunftserteilung ist zulässig, wenn die vorgesetzte Verwaltungsbehörde einer Einrichtung der Gesundheitsversorgung oder das Departement die schriftliche Einwilligung erteilt. *
 15
 
 VIII A/1/1
@@ -991,7 +999,8 @@ VIII A/1/1
 Art. 51a * Transplantationen von Organen, Gewebe und Zellen
 1
 
-Das Departement ernennt einen lokalen Koordinator am Kantonsspital gemäss Artikel 56 Absatz 3 des eidgenössischen Transplantationsgesetzes.
+Das Departement ernennt einen lokalen Koordinator am Kantonsspital
+gemäss Artikel 56 Absatz 3 des eidgenössischen Transplantationsgesetzes.
 2
 Der Regierungsrat bezeichnet die unabhängige Instanz, die zuständig ist,
 ausnahmsweise der Entnahme von regenerierbarem Gewebe oder regenerierbaren Zellen von minderjährigen oder urteilsunfähigen Personen zuzustimmen. Er regelt das Verfahren.
@@ -1141,7 +1150,8 @@ der Beschluss der Landsgemeinde vom 5. Mai 1918 über die Unentgeltlichkeit des 
 c.
 das Gesetz vom 5. Mai 1957 über die Änderung des Gesetzes betreffend Errichtung einer kantonalen Irrenanstalt;
 d.
-der Beschluss der Landsgemeinde vom 2. Mai 1965 über die Gewährung von Ruhegehältern an Hebammen;
+der Beschluss der Landsgemeinde vom 2. Mai 1965 über die
+Gewährung von Ruhegehältern an Hebammen;
 e.
 die Vollziehungsverordnung vom 28. März 1989 zur Verordnung des
 Bundesrates über den Handel mit Wein.
@@ -2129,6 +2139,26 @@ aufgehoben
 
 SBE 2014 29
 
+01.05.2016
+
+01.01.2017
+
+Erlasstitel
+
+geändert
+
+SBE 2016 14
+
+01.05.2016
+
+01.01.2017
+
+Art. 35 Abs. 3
+
+geändert
+
+SBE 2016 14
+
 24
 
 VIII A/1/1
@@ -2143,6 +2173,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+01.05.2016
+
+01.01.2017
+
+geändert
+
+SBE 2016 14
 
 Art. 3a
 
@@ -2504,16 +2544,6 @@ geändert
 
 SBE 2014 29
 
-Art. 20 Abs. 2
-
-04.05.2014
-
-01.07.2014
-
-aufgehoben
-
-SBE 2014 29
-
 25
 
 VIII A/1/1
@@ -2526,6 +2556,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 20 Abs. 2
+
+04.05.2014
+
+01.07.2014
+
+aufgehoben
+
+SBE 2014 29
 
 Art. 22
 
@@ -2737,6 +2777,16 @@ geändert
 
 SBE XII/4 282
 
+Art. 35 Abs. 3
+
+01.05.2016
+
+01.01.2017
+
+geändert
+
+SBE 2016 14
+
 Art. 35 Abs. 3bis
 
 04.05.2014
@@ -2917,6 +2967,19 @@ geändert
 
 SBE 2014 28
 
+26
+
+VIII A/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 55
 
 04.05.2014
@@ -2936,19 +2999,6 @@ Art. 56
 aufgehoben
 
 SBE 2014 28
-
-26
-
-VIII A/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 57
 
