@@ -5,1588 +5,712 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/839"
 title: "Bundesgesetz vom 26. September 2014 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsgesetz, KVAG)"
 short: "KVAG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-839-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/839/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2015-839-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-betreffend die Aufsicht über die
-soziale Krankenversicherung
-
 832.12
+
+Bundesgesetz*<br>*betreffend die Aufsicht über die <br>soziale Krankenversicherung
 
 (Krankenversicherungsaufsichtsgesetz, KVAG)
-vom 26. September 2014 (Stand am 1. Januar 2016)
+
+vom 26. September 2014 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 117 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 20122,
+
+gestützt auf Artikel 117 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 2012[^2],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand und Zweck
+###### Art. 1 Gegenstand und Zweck
 
-1 Dieses Gesetz regelt die Aufsicht des Bundes im Bereich der sozialen Krankenver-
+<sup>1</sup>
 
-sicherung über:
-a.
+Dieses Gesetz regelt die Aufsicht des Bundes im Bereich der sozialen Krankenversicherung über:
 
-Krankenkassen;
+- a. Krankenkassen;
+- b. private Versicherungsunternehmen, die dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^3] (VAG) unterstehen;
+- c. Rückversicherer;
+- d. die gemeinsame Einrichtung nach Artikel 18 des Bundesgesetzes vom 18. März 1994[^4] über die Krankenversicherung (KVG).
 
-b.
+<sup>2</sup> Es bezweckt namentlich die Interessen der Versicherten nach dem KVG zu schützen, indem insbesondere die Transparenz in der sozialen Krankenversicherung und die Solvenz der Krankenkassen gewährleistet werden.
 
-private Versicherungsunternehmen, die dem Versicherungsaufsichtsgesetz
-vom 17. Dezember 20043 (VAG) unterstehen;
+###### Art. 2 Krankenkassen
 
-c.
+<sup>1</sup> Krankenkassen sind juristische Personen des privaten oder öffentlichen Rechts, die keinen Erwerbszweck verfolgen und die soziale Krankenversicherung nach dem KVG[^5] durchführen.
 
-Rückversicherer;
+<sup>2</sup> Es steht den Krankenkassen frei, neben der sozialen Krankenversicherung nach dem KVG auch Zusatzversicherungen anzubieten; ebenso können sie im Rahmen der vom Bundesrat festgesetzten Bedingungen und Höchstgrenzen weitere Versicherungsarten betreiben. Diese Versicherungen unterliegen dem Versicherungsvertragsgesetz vom 2. April 1908[^6].
 
-d.
+<sup>3</sup> Die Krankenkassen können zudem die Unfallversicherung mit der Einschränkung nach Artikel 70 Absatz 2 des Bundesgesetzes vom 20. März 1981[^7] über die Unfallversicherung betreiben.
 
-die gemeinsame Einrichtung nach Artikel 18 des Bundesgesetzes vom
-18. März 19944 über die Krankenversicherung (KVG).
+###### Art. 3 Private Versicherungsunternehmen, die dem VAG unterstehen
 
-2 Es bezweckt namentlich die Interessen der Versicherten nach dem KVG zu schüt-
+Die privaten Versicherungsunternehmen, die dem VAG[^8] unterstehen, können die soziale Krankenversicherung durchführen, soweit sie im Besitz einer Bewilligung im Sinne von Artikel 4–11 sind.
 
-zen, indem insbesondere die Transparenz in der sozialen Krankenversicherung und
-die Solvenz der Krankenkassen gewährleistet werden.
-Art. 2
+# 2. Kapitel: Bewilligung zur Durchführung der sozialen Krankenversicherung
 
-Krankenkassen
+###### Art. 4 Bewilligung
 
-1 Krankenkassen sind juristische Personen des privaten oder öffentlichen Rechts, die
+<sup>1</sup> Die Aufsichtsbehörde bewilligt den Versicherern im Sinne der Artikel 2 und 3 (Versicherer), welche die Anforderungen dieses Gesetzes erfüllen und die Interessen der Versicherten gewährleisten, die Durchführung der sozialen Krankenversicherung.
 
-keinen Erwerbszweck verfolgen und die soziale Krankenversicherung nach dem
-KVG5 durchführen.
+<sup>2</sup> Sie veröffentlicht eine Liste der zugelassenen Versicherer.
 
-AS 2015 5137
-1
-SR 101
-2
-BBl 2012 1941
-3
-SR 961.01
-4
-SR 832.10
-5
-SR 832.10
-
-1
-
-832.12
-
-Kranken- und Unfallversicherung
-
-2 Es steht den Krankenkassen frei, neben der sozialen Krankenversicherung nach
-
-dem KVG auch Zusatzversicherungen anzubieten; ebenso können sie im Rahmen
-der vom Bundesrat festgesetzten Bedingungen und Höchstgrenzen weitere Versicherungsarten betreiben. Diese Versicherungen unterliegen dem Versicherungsvertragsgesetz vom 2. April 19086.
-3 Die Krankenkassen können zudem die Unfallversicherung mit der Einschränkung
-
-nach Artikel 70 Absatz 2 des Bundesgesetzes vom 20. März 19817 über die Unfallversicherung betreiben.
-Art. 3
-
-Private Versicherungsunternehmen, die dem VAG unterstehen
-
-Die privaten Versicherungsunternehmen, die dem VAG8 unterstehen, können die
-soziale Krankenversicherung durchführen, soweit sie im Besitz einer Bewilligung
-im Sinne von Artikel 4–11 sind.
-
-2. Kapitel:
-Bewilligung zur Durchführung der sozialen Krankenversicherung
-Art. 4
-
-Bewilligung
-
-1 Die Aufsichtsbehörde bewilligt den Versicherern im Sinne der Artikel 2 und 3
-
-(Versicherer), welche die Anforderungen dieses Gesetzes erfüllen und die Interessen
-der Versicherten gewährleisten, die Durchführung der sozialen Krankenversicherung.
-2 Sie veröffentlicht eine Liste der zugelassenen Versicherer.
-
-Art. 5
-
-Bewilligungsvoraussetzungen
+###### Art. 5 Bewilligungsvoraussetzungen
 
 Die Versicherer müssen:
 
-6
-7
-8
+- a. die Rechtsform der Aktiengesellschaft, der Genossenschaft, des Vereins oder der Stiftung aufweisen;
+- b. ihren Sitz in der Schweiz haben;
+- c. über eine Organisation und eine Geschäftsführung verfügen, die die Einhaltung der gesetzlichen Vorschriften gewährleisten;
+- d. über ein ausreichendes Startkapital verfügen und jederzeit in der Lage sein, ihren finanziellen Verpflichtungen nachzukommen und insbesondere über die erforderlichen Reserven zu verfügen;
+- e. über eine zugelassene externe Revisionsstelle verfügen;
+- f. die soziale Krankenversicherung nach dem Grundsatz der Gegenseitigkeit durchführen und die Gleichbehandlung der Versicherten gewährleisten; sie dürfen die Mittel der sozialen Krankenversicherung nur zu deren Zwecken verwenden;
+- g. die soziale Krankenversicherung auch versicherungspflichtigen Personen anbieten, die in einem Mitgliedstaat der Europäischen Union, in Island oder in Norwegen wohnen; auf Gesuch hin und in besonderen Fällen kann die Aufsichtsbehörde Versicherer von dieser Verpflichtung befreien;
+- h. die freiwillige Taggeldversicherung nach dem KVG[^9] durchführen;
+- i. in ihrem örtlichen Tätigkeitsbereich jede versicherungspflichtige Person und jede Person, die berechtigt ist, einen Taggeldversicherungsvertrag abzuschliessen, aufnehmen;
+- j. in der Lage sein, alle anderen Anforderungen dieses Gesetzes und des KVG zu erfüllen.
 
-2
+###### Art. 6 Übertragung von Aufgaben
 
-a.
+<sup>1</sup> Die Versicherer dürfen einem anderen Unternehmen der Versicherungsgruppe, einem Verband der Versicherer oder Dritten Aufgaben übertragen.
 
-die Rechtsform der Aktiengesellschaft, der Genossenschaft, des Vereins oder der Stiftung aufweisen;
+<sup>2</sup>
 
-b.
+Nicht übertragen werden dürfen:
 
-ihren Sitz in der Schweiz haben;
+- a. die Oberleitung und die Kontrolle durch den Verwaltungsrat;
+- b. sonstige zentrale Führungsaufgaben, einschliesslich des Erlasses von Verfügungen im Sinne von Artikel 49 des Bundesgesetzes vom 6. Oktober 2000[^10] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
 
-c.
+<sup>3</sup> Die Versicherer müssen sicherstellen, dass die Aufsicht über übertragene Aufgaben uneingeschränkt wahrgenommen werden kann.
 
-über eine Organisation und eine Geschäftsführung verfügen, die die Einhaltung der gesetzlichen Vorschriften gewährleisten;
+###### Art. 7 Bewilligungsgesuch
 
-d.
+<sup>1</sup> Das Bewilligungsgesuch muss der Aufsichtsbehörde eingereicht werden.
 
-über ein ausreichendes Startkapital verfügen und jederzeit in der Lage sein,
-ihren finanziellen Verpflichtungen nachzukommen und insbesondere über
-die erforderlichen Reserven zu verfügen;
+<sup>2</sup>
 
-e.
+Dem Gesuch ist der Geschäftsplan beizulegen. Dieser muss folgende Angaben und Unterlagen enthalten:
 
-über eine zugelassene externe Revisionsstelle verfügen;
+- a. die Statuten des Versicherers, die Gründungsurkunde und den Handelsregisterauszug (Eintragung);
+- b. die Organisation des Versicherers und gegebenenfalls der Versicherungsgruppe, zu der der Versicherer gehört;
+- c. die namentliche Bezeichnung und die Lebensläufe der Mitglieder der Verwaltungs- und Leitungsorgane;
+- d. die namentliche Bezeichnung der externen Revisionsstelle und des leitenden Revisors oder der leitenden Revisorin;
+- e. Angaben über Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen am Versicherer beteiligt sind oder dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
+- f. Angaben zur finanziellen Ausstattung der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung nach dem KVG[^11];
+- g. die Eröffnungsbilanz der Krankenkasse;
+- h. die Planbilanzen und Planerfolgsrechnungen für die ersten drei Geschäftsjahre der Krankenkasse;
+- i. falls vorhanden, den Rückversicherungsplan und die Rückversicherungsverträge;
+- j. Angaben über die Erfassung, Begrenzung und Überwachung der Risiken;
+- k. Angaben über den örtlichen Tätigkeitsbereich des Versicherers;
+- l. falls vorhanden, die Verträge oder sonstige Absprachen, durch die wesentliche Aufgaben des Versicherers an Dritte übertragen werden sollen;
+- m. die Prämientarife der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung;
+- n. die Bestimmungen über die besonderen Versicherungsformen in der obligatorischen Krankenpflegeversicherung (Art. 62 KVG) und über die freiwillige Taggeldversicherung (Art. 67−77 KVG) sowie die allgemeinen Versicherungsbedingungen;
+- o. falls die Krankenkasse Zusatzversicherungen und weitere Versicherungsarten zu betreiben beabsichtigt, die Mitteilung, dass sie bei der Eidgenössischen Finanzmarktaufsicht (FINMA) ein entsprechendes Gesuch gestellt hat;
+- p. falls der Versicherer die Krankenversicherung im Fürstentum Liechtenstein durchführen will, die Mitteilung, dass er dort ein entsprechendes Gesuch gestellt hat.
 
-f.
+<sup>3</sup> Die Aufsichtsbehörde kann weitere Angaben und Unterlagen verlangen, sofern diese für die Beurteilung des Gesuchs erforderlich sind.
 
-die soziale Krankenversicherung nach dem Grundsatz der Gegenseitigkeit
-durchführen und die Gleichbehandlung der Versicherten gewährleisten; sie
-SR 221.229.1
-SR 832.20
-SR 961.01
+###### Art. 8 Änderungen des Geschäftsplans
 
-Krankenversicherungsaufsichtsgesetz
+<sup>1</sup> Änderungen, welche die Elemente des Geschäftsplans nach Artikel 7 Absatz 2 Buchstaben a, i und k–n betreffen, bedürfen einer Bewilligung der Aufsichtsbehörde.
 
-832.12
+<sup>2</sup> Änderungen, welche die Elemente des Geschäftsplans nach Artikel 7 Absatz 2 Buchstaben b–f, j, o und p betreffen, sind der Aufsichtsbehörde vorgängig mitzuteilen. Sie gelten als bewilligt, sofern die Aufsichtsbehörde nicht innert acht Wochen nach der Mitteilung eine Prüfung einleitet.
 
-dürfen die Mittel der sozialen Krankenversicherung nur zu deren Zwecken
-verwenden;
-g.
+###### Art. 9 Änderung der rechtlichen Struktur, Vermögensübertragung und Versichertenbestandübertragung
 
-die soziale Krankenversicherung auch versicherungspflichtigen Personen
-anbieten, die in einem Mitgliedstaat der Europäischen Union, in Island oder
-in Norwegen wohnen; auf Gesuch hin und in besonderen Fällen kann die
-Aufsichtsbehörde Versicherer von dieser Verpflichtung befreien;
+<sup>1</sup> Beabsichtigt ein Versicherer eine Änderung seiner rechtlichen Struktur oder eine Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 2003[^12], so hat er dies der Aufsichtsbehörde mitzuteilen.
 
-h.
+<sup>2</sup> Die Aufsichtsbehörde kann eine Änderung innert acht Wochen nach deren Mitteilung untersagen oder an Bedingungen knüpfen, wenn die Änderung nach Art und Umfang den Versicherer oder die Interessen der Versicherten gefährden kann.
 
-die freiwillige Taggeldversicherung nach dem KVG9 durchführen;
+<sup>3</sup> Beabsichtigt ein Versicherer seinen Versichertenbestand gestützt auf eine vertragliche Vereinbarung ganz oder teilweise auf einen anderen Versicherer zu übertragen, so bedarf dies der Bewilligung durch die Aufsichtsbehörde. Die Aufsichtsbehörde bewilligt die Übertragung, wenn die Interessen der Versicherten insgesamt gewahrt werden.
 
-i.
+###### Art. 10 Beteiligungen
 
-in ihrem örtlichen Tätigkeitsbereich jede versicherungspflichtige Person und
-jede Person, die berechtigt ist, einen Taggeldversicherungsvertrag abzuschliessen, aufnehmen;
+<sup>1</sup> Ein Versicherer, der beabsichtigt, sich an einem anderen Unternehmen zu beteiligen, hat dies der Aufsichtsbehörde mitzuteilen, wenn die Beteiligung 10, 20, 33 oder 50 Prozent des Kapitals oder der Stimmrechte des anderen Unternehmens erreicht oder überschreitet.
 
-j.
+<sup>2</sup> Wer beabsichtigt, sich direkt oder indirekt an einem Versicherer zu beteiligen, hat dies der Aufsichtsbehörde mitzuteilen, wenn die Beteiligung 10, 20, 33 oder 50 Prozent des Kapitals oder der Stimmrechte des Versicherers erreicht oder überschreitet.
 
-in der Lage sein, alle anderen Anforderungen dieses Gesetzes und des KVG
-zu erfüllen.
+<sup>3</sup> Wer beabsichtigt, seine Beteiligung an einem Versicherer unter die Schwellen von 10, 20, 33 oder 50 Prozent des Kapitals oder der Stimmrechte herabzusetzen oder die Beteiligung so zu verändern, dass ein Versicherer nicht mehr Tochtergesellschaft ist, hat dies der Aufsichtsbehörde mitzuteilen.
 
-Art. 6
+<sup>4</sup> Die Aufsichtsbehörde kann eine Beteiligung untersagen oder an Bedingungen knüpfen, wenn die Beteiligung nach Art und Umfang den Versicherer oder die Interessen der Versicherten gefährden kann.
 
-Übertragung von Aufgaben
+###### Art. 11 Vorbehalt anderer Erlasse
 
-1 Die
+Die Bestimmungen des Kartellgesetzes vom 6. Oktober 1995[^13] betreffend die Beurteilung von Unternehmenszusammenschlüssen sowie des Fusionsgesetzes vom 3. Oktober 2003[^14] bleiben vorbehalten.
 
-Versicherer dürfen einem anderen Unternehmen der Versicherungsgruppe,
-einem Verband der Versicherer oder Dritten Aufgaben übertragen.
+# 3. Kapitel: Ausübung der Versicherungstätigkeit
 
-2 Nicht übertragen werden dürfen:
+## 1. Abschnitt: Finanzierung
 
-a.
-
-die Oberleitung und die Kontrolle durch den Verwaltungsrat;
-
-b.
-
-sonstige zentrale Führungsaufgaben, einschliesslich des Erlasses von Verfügungen im Sinne von Artikel 49 des Bundesgesetzes vom 6. Oktober 200010
-über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
-
-3 Die Versicherer müssen sicherstellen, dass die Aufsicht über übertragene Aufga-
-
-ben uneingeschränkt wahrgenommen werden kann.
-Art. 7
-
-Bewilligungsgesuch
-
-1 Das Bewilligungsgesuch muss der Aufsichtsbehörde eingereicht werden.
-2 Dem Gesuch ist der Geschäftsplan beizulegen. Dieser muss folgende Angaben und
-
-Unterlagen enthalten:
-
-9
-10
-
-a.
-
-die Statuten des Versicherers, die Gründungsurkunde und den Handelsregisterauszug (Eintragung);
-
-b.
-
-die Organisation des Versicherers und gegebenenfalls der Versicherungsgruppe, zu der der Versicherer gehört;
-
-c.
-
-die namentliche Bezeichnung und die Lebensläufe der Mitglieder der Verwaltungs- und Leitungsorgane;
-
-d.
-
-die namentliche Bezeichnung der externen Revisionsstelle und des leitenden
-Revisors oder der leitenden Revisorin;
-
-SR 832.10
-SR 830.1
-
-3
-
-832.12
-
-Kranken- und Unfallversicherung
-
-e.
-
-Angaben über Personen, die direkt oder indirekt mit mindestens 10 Prozent
-des Kapitals oder der Stimmen am Versicherer beteiligt sind oder dessen
-Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
-
-f.
-
-Angaben zur finanziellen Ausstattung der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung nach dem KVG11;
-
-g.
-
-die Eröffnungsbilanz der Krankenkasse;
-
-h.
-
-die Planbilanzen und Planerfolgsrechnungen für die ersten drei Geschäftsjahre der Krankenkasse;
-
-i.
-
-falls vorhanden, den Rückversicherungsplan und die Rückversicherungsverträge;
-
-j.
-
-Angaben über die Erfassung, Begrenzung und Überwachung der Risiken;
-
-k.
-
-Angaben über den örtlichen Tätigkeitsbereich des Versicherers;
-
-l.
-
-falls vorhanden, die Verträge oder sonstige Absprachen, durch die wesentliche Aufgaben des Versicherers an Dritte übertragen werden sollen;
-
-m. die Prämientarife der obligatorischen Krankenpflegeversicherung und der
-freiwilligen Taggeldversicherung;
-n.
-
-die Bestimmungen über die besonderen Versicherungsformen in der obligatorischen Krankenpflegeversicherung (Art. 62 KVG) und über die freiwillige
-Taggeldversicherung (Art. 6777 KVG) sowie die allgemeinen Versicherungsbedingungen;
-
-o.
-
-falls die Krankenkasse Zusatzversicherungen und weitere Versicherungsarten zu betreiben beabsichtigt, die Mitteilung, dass sie bei der Eidgenössischen Finanzmarktaufsicht (FINMA) ein entsprechendes Gesuch gestellt
-hat;
-
-p.
-
-falls der Versicherer die Krankenversicherung im Fürstentum Liechtenstein
-durchführen will, die Mitteilung, dass er dort ein entsprechendes Gesuch gestellt hat.
-
-3 Die Aufsichtsbehörde kann weitere Angaben und Unterlagen verlangen, sofern
-
-diese für die Beurteilung des Gesuchs erforderlich sind.
-Art. 8
-
-Änderungen des Geschäftsplans
-
-1 Änderungen, welche die Elemente des Geschäftsplans nach Artikel 7 Absatz 2
-
-Buchstaben a, i und k–n betreffen, bedürfen einer Bewilligung der Aufsichtsbehörde.
-2 Änderungen, welche die Elemente des Geschäftsplans nach Artikel 7 Absatz 2
-
-Buchstaben b–f, j, o und p betreffen, sind der Aufsichtsbehörde vorgängig mitzuteilen. Sie gelten als bewilligt, sofern die Aufsichtsbehörde nicht innert acht Wochen
-nach der Mitteilung eine Prüfung einleitet.
-
-11
-
-4
-
-SR 832.10
-
-Krankenversicherungsaufsichtsgesetz
-
-Art. 9
-
-832.12
-
-Änderung der rechtlichen Struktur, Vermögensübertragung und
-Versichertenbestandübertragung
-
-1 Beabsichtigt ein Versicherer eine Änderung seiner rechtlichen Struktur oder eine
-
-Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 200312, so hat er
-dies der Aufsichtsbehörde mitzuteilen.
-2 Die Aufsichtsbehörde kann eine Änderung innert acht Wochen nach deren Mittei-
-
-lung untersagen oder an Bedingungen knüpfen, wenn die Änderung nach Art und
-Umfang den Versicherer oder die Interessen der Versicherten gefährden kann.
-3 Beabsichtigt ein Versicherer seinen Versichertenbestand gestützt auf eine vertrag-
-
-liche Vereinbarung ganz oder teilweise auf einen anderen Versicherer zu übertragen,
-so bedarf dies der Bewilligung durch die Aufsichtsbehörde. Die Aufsichtsbehörde
-bewilligt die Übertragung, wenn die Interessen der Versicherten insgesamt gewahrt
-werden.
-Art. 10
-
-Beteiligungen
-
-1 Ein Versicherer, der beabsichtigt, sich an einem anderen Unternehmen zu beteili-
-
-gen, hat dies der Aufsichtsbehörde mitzuteilen, wenn die Beteiligung 10, 20, 33 oder
-50 Prozent des Kapitals oder der Stimmrechte des anderen Unternehmens erreicht
-oder überschreitet.
-2 Wer beabsichtigt, sich direkt oder indirekt an einem Versicherer zu beteiligen, hat
-
-dies der Aufsichtsbehörde mitzuteilen, wenn die Beteiligung 10, 20, 33 oder 50
-Prozent des Kapitals oder der Stimmrechte des Versicherers erreicht oder überschreitet.
-3 Wer beabsichtigt, seine Beteiligung an einem Versicherer unter die Schwellen von
-
-10, 20, 33 oder 50 Prozent des Kapitals oder der Stimmrechte herabzusetzen oder
-die Beteiligung so zu verändern, dass ein Versicherer nicht mehr Tochtergesellschaft
-ist, hat dies der Aufsichtsbehörde mitzuteilen.
-4 Die
-
-Aufsichtsbehörde kann eine Beteiligung untersagen oder an Bedingungen
-knüpfen, wenn die Beteiligung nach Art und Umfang den Versicherer oder die
-Interessen der Versicherten gefährden kann.
-Art. 11
-
-Vorbehalt anderer Erlasse
-
-Die Bestimmungen des Kartellgesetzes vom 6. Oktober 199513 betreffend die Beurteilung von Unternehmenszusammenschlüssen sowie des Fusionsgesetzes vom
-3. Oktober 200314 bleiben vorbehalten.
-
-12
-13
-14
-
-SR 221.301
-SR 251
-SR 221.301
-
-5
-
-832.12
-
-Kranken- und Unfallversicherung
-
-3. Kapitel: Ausübung der Versicherungstätigkeit
-1. Abschnitt: Finanzierung
-Art. 12
-
-Finanzierungsverfahren
+###### Art. 12 Finanzierungsverfahren
 
 Die Versicherer müssen die soziale Krankenversicherung nach dem Bedarfsdeckungsverfahren finanzieren.
-Art. 13
 
-Versicherungstechnische Rückstellungen
+###### Art. 13 Versicherungstechnische Rückstellungen
 
-1 Die Versicherer sind verpflichtet, angemessene versicherungstechnische Rückstel-
+<sup>1</sup> Die Versicherer sind verpflichtet, angemessene versicherungstechnische Rückstellungen zu bilden.
 
-lungen zu bilden.
-2 Die versicherungstechnischen Rückstellungen umfassen die Leistungsrückstellun-
+<sup>2</sup> Die versicherungstechnischen Rückstellungen umfassen die Leistungsrückstellungen zur Deckung der Kosten von bereits durchgeführten, aber noch nicht abgerechneten Behandlungen, die Rückstellungen von noch nicht abgerechneten Versicherungsfällen in der freiwilligen Taggeldversicherung sowie Alterungsrückstellungen der freiwilligen Taggeldversicherung, falls die Prämien nach dem Eintrittsalter abgestuft werden.
 
-gen zur Deckung der Kosten von bereits durchgeführten, aber noch nicht abgerechneten Behandlungen, die Rückstellungen von noch nicht abgerechneten Versicherungsfällen in der freiwilligen Taggeldversicherung sowie Alterungsrückstellungen
-der freiwilligen Taggeldversicherung, falls die Prämien nach dem Eintrittsalter
-abgestuft werden.
-Art. 14
+###### Art. 14 Reserven
 
-Reserven
+<sup>1</sup> Die Versicherer müssen zur Sicherstellung der Solvenz im Bereich der sozialen Krankenversicherung ausreichende Reserven bilden.
 
-1 Die Versicherer müssen zur Sicherstellung der Solvenz im Bereich der sozialen
+<sup>2</sup> Der Bundesrat bestimmt ein Modell zur Ermittlung der Mindesthöhe der Reserven beziehungsweise der Solvenz. Dieses basiert auf den durch den Versicherer im gesamten Tätigkeitsbereich eingegangenen versicherungstechnischen Risiken, Markt- und Kreditrisiken.
 
-Krankenversicherung ausreichende Reserven bilden.
-2 Der Bundesrat bestimmt ein Modell zur Ermittlung der Mindesthöhe der Reserven
+###### Art. 15 Gebundenes Vermögen der sozialen Krankenversicherung
 
-beziehungsweise der Solvenz. Dieses basiert auf den durch den Versicherer im
-gesamten Tätigkeitsbereich eingegangenen versicherungstechnischen Risiken,
-Markt- und Kreditrisiken.
-Art. 15
+<sup>1</sup> Die Versicherer müssen die Ansprüche aus Versicherungsverhältnissen und Rückversicherungsverträgen durch ein gebundenes Vermögen der sozialen Krankenversicherung sicherstellen. Sie müssen der Aufsichtsbehörde den entsprechenden Nachweis jährlich erbringen; die Aufsichtsbehörde kann den Nachweis jederzeit verlangen.
 
-Gebundenes Vermögen der sozialen Krankenversicherung
+<sup>2</sup> Der Sollbetrag des gebundenen Vermögens der sozialen Krankenversicherung entspricht den versicherungstechnischen Rückstellungen.
 
-1 Die Versicherer müssen die Ansprüche aus Versicherungsverhältnissen und Rück-
+<sup>3</sup> Die Werte des gebundenen Vermögens der sozialen Krankenversicherung müssen gekennzeichnet sein. Sie dürfen ausschliesslich für die durch das gebundene Vermögen der sozialen Krankenversicherung sicherzustellenden Ansprüche verwendet werden.
 
-versicherungsverträgen durch ein gebundenes Vermögen der sozialen Krankenversicherung sicherstellen. Sie müssen der Aufsichtsbehörde den entsprechenden Nachweis jährlich erbringen; die Aufsichtsbehörde kann den Nachweis jederzeit
-verlangen.
-2 Der
+###### Art. 16 Genehmigung der Prämientarife
 
-Sollbetrag des gebundenen Vermögens der sozialen Krankenversicherung
-entspricht den versicherungstechnischen Rückstellungen.
+<sup>1</sup> Die Prämientarife für die obligatorische Krankenpflegeversicherung und die freiwillige Einzeltaggeldversicherung bedürfen der Genehmigung durch die Aufsichtsbehörde. Sie dürfen vor ihrer Genehmigung weder veröffentlicht noch angewendet werden.
 
-3 Die Werte des gebundenen Vermögens der sozialen Krankenversicherung müssen
+<sup>2</sup> Die Aufsichtsbehörde prüft, ob die vorgelegten Prämientarife die Solvenz des Versicherers und die Interessen der Versicherten nach dem KVG[^15] gewährleisten.
 
-gekennzeichnet sein. Sie dürfen ausschliesslich für die durch das gebundene Vermögen der sozialen Krankenversicherung sicherzustellenden Ansprüche verwendet
-werden.
-Art. 16
+<sup>3</sup> Die Prämien des Versicherers decken die kantonal unterschiedlichen Kosten. Massgebend ist der Wohnort der versicherten Person. Der Versicherer berücksichtigt insbesondere den Risikoausgleich, die Veränderungen der Rückstellungen sowie die Grösse und die laufende Veränderung des Versichertenbestandes im entsprechenden Kanton.
 
-Genehmigung der Prämientarife
+<sup>4</sup>
 
-1 Die Prämientarife für die obligatorische Krankenpflegeversicherung und die frei-
+Die Aufsichtsbehörde verweigert die Genehmigung des Prämientarifs, wenn dieser Prämien vorsieht, die:
 
-willige Einzeltaggeldversicherung bedürfen der Genehmigung durch die Aufsichts6
+- a. den gesetzlichen Vorgaben nicht entsprechen;
+- b. die Kosten im Sinne von Absatz 3 nicht decken;
+- c. unangemessen hoch über den Kosten im Sinne von Absatz 3 liegen;
+- d. zu übermässigen Reserven führen.
 
-Krankenversicherungsaufsichtsgesetz
+<sup>5</sup> Bei Nichtgenehmigung des Prämientarifs verfügt die Aufsichtsbehörde die zu ergreifenden Massnahmen.
 
-832.12
+<sup>6</sup> Vor der Genehmigung des Prämientarifs können die Kantone zu den für ihren Kanton geschätzten Kosten gegenüber den Versicherern und der Aufsichtsbehörde Stellung nehmen; das Genehmigungsverfahren darf dadurch nicht verzögert werden. Die Kantone können bei den Versicherern und der Aufsichtsbehörde die dazu benötigten Informationen einholen. Diese Informationen dürfen weder veröffentlicht noch weitergeleitet werden.
 
-behörde. Sie dürfen vor ihrer Genehmigung weder veröffentlicht noch angewendet
-werden.
-2 Die
+<sup>7</sup> Werden die Prämientarife für weniger als ein Jahr genehmigt, so verlangt die Aufsichtsbehörde, dass der Versicherer mit den Tarifen auch die Dauer der Genehmigung bekannt gibt.
 
-Aufsichtsbehörde prüft, ob die vorgelegten Prämientarife die Solvenz des
-Versicherers und die Interessen der Versicherten nach dem KVG15 gewährleisten.
+###### Art. 17 Ausgleich von zu hohen Prämieneinnahmen
 
-3 Die
+<sup>1</sup> Lagen die Prämieneinnahmen eines Versicherers in einem Kanton in einem Jahr deutlich über den kumulierten Kosten in diesem Kanton, so kann der Versicherer im betreffenden Kanton im Folgejahr einen Prämienausgleich machen. Die Höhe des entsprechenden Ausgleichs ist durch den Versicherer im Genehmigungsantrag klar auszuweisen und zu begründen. Der Antrag ist bis Ende Juni des Folgejahres bei der Aufsichtsbehörde einzureichen.
 
-Prämien des Versicherers decken die kantonal unterschiedlichen Kosten.
-Massgebend ist der Wohnort der versicherten Person. Der Versicherer berücksichtigt
-insbesondere den Risikoausgleich, die Veränderungen der Rückstellungen sowie die
-Grösse und die laufende Veränderung des Versichertenbestandes im entsprechenden
-Kanton.
-4 Die Aufsichtsbehörde verweigert die Genehmigung des Prämientarifs, wenn dieser
-Prämien vorsieht, die:
+<sup>2</sup> Der Prämienausgleich hat grundsätzlich das Gleichgewicht zwischen Prämien und Kosten wiederherzustellen.
 
-a.
+<sup>3</sup> Für die Beurteilung der Angemessenheit des Prämienausgleichs stützt sich die Aufsichtsbehörde auf das Verhältnis zwischen den Kosten und den Prämien des Versicherers. Sie berücksichtigt den Risikoausgleich, die Veränderungen der Rückstellungen sowie die Grösse und die laufende Veränderung des Versichertenbestandes im entsprechenden Kanton. Zusätzlich berücksichtigt sie die gesamte wirtschaftliche Situation des Versicherers.
 
-den gesetzlichen Vorgaben nicht entsprechen;
+<sup>4</sup> Der Bundesrat erlässt die notwendigen Ausführungsbestimmungen zum Prämienausgleich. Er hört dazu die Versicherer an.
 
-b.
+###### Art. 18 Modalitäten der Rückerstattung
 
-die Kosten im Sinne von Absatz 3 nicht decken;
+Die Rückerstattung erfolgt in der Form einer Rückvergütung des Versicherers an diejenigen Personen, welche am 31. Dezember des Jahres, dessen Prämien rückerstattet werden, versichert waren. Die Rückvergütung muss im Kalenderjahr erfolgen, in dem der Antrag gestellt wurde.
 
-c.
+###### Art. 19 Verwaltungskosten
 
-unangemessen hoch über den Kosten im Sinne von Absatz 3 liegen;
+<sup>1</sup> Die Versicherer müssen die Verwaltungskosten für die soziale Krankenversicherung auf das für eine wirtschaftliche Geschäftsführung erforderliche Mass beschränken. Zu den Verwaltungskosten zählen unter anderem die Kosten für Vermittlertätigkeiten und Werbung.
 
-d.
+<sup>2</sup> Der Versicherer weist in seiner Jahresrechnung den Aufwand für Werbung und Vermittlerprovisionen gesondert aus.
 
-zu übermässigen Reserven führen.
+<sup>3</sup> Die Versicherer können eine Vereinbarung abschliessen, in welcher die Telefonwerbung, den Verzicht auf Leistungen der Call Centers und die Einschränkung der Entschädigung der Vermittlertätigkeit geregelt wird.
 
-5 Bei
+## 2. Abschnitt: Unternehmensführung und Revision
 
-Nichtgenehmigung des Prämientarifs verfügt die Aufsichtsbehörde die zu
-ergreifenden Massnahmen.
+###### Art. 20 Gewähr für einwandfreie Geschäftstätigkeit
 
-6 Vor der Genehmigung des Prämientarifs können die Kantone zu den für ihren
+<sup>1</sup> Personen, die dem Verwaltungs- oder Leitungsorgan eines Versicherers oder der gemeinsamen Einrichtung angehören, müssen einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
 
-Kanton geschätzten Kosten gegenüber den Versicherern und der Aufsichtsbehörde
-Stellung nehmen; das Genehmigungsverfahren darf dadurch nicht verzögert werden.
-Die Kantone können bei den Versicherern und der Aufsichtsbehörde die dazu benötigten Informationen einholen. Diese Informationen dürfen weder veröffentlicht
-noch weitergeleitet werden.
-7 Werden die Prämientarife für weniger als ein Jahr genehmigt, so verlangt die
+<sup>2</sup> Der Bundesrat legt fest, welche beruflichen Fähigkeiten diese Personen haben müssen.
 
-Aufsichtsbehörde, dass der Versicherer mit den Tarifen auch die Dauer der Genehmigung bekannt gibt.
-Art. 17
+<sup>3</sup> Der oder die Vorsitzende des Verwaltungsorgans darf nicht zugleich dem Leitungsorgan vorsitzen.
 
-Ausgleich von zu hohen Prämieneinnahmen
+<sup>4</sup> Der Bundesrat erlässt Bestimmungen zur Offenlegung von Interessenbindungen und zur Vermeidung von Interessenkonflikten.
 
-1 Lagen die Prämieneinnahmen eines Versicherers in einem Kanton in einem Jahr
+###### Art. 21 Offenlegung des Entschädigungssystems und der Entschädigung der leitenden Organe
 
-deutlich über den kumulierten Kosten in diesem Kanton, so kann der Versicherer im
-betreffenden Kanton im Folgejahr einen Prämienausgleich machen. Die Höhe des
-entsprechenden Ausgleichs ist durch den Versicherer im Genehmigungsantrag klar
-auszuweisen und zu begründen. Der Antrag ist bis Ende Juni des Folgejahres bei der
-Aufsichtsbehörde einzureichen.
-2 Der Prämienausgleich hat grundsätzlich das Gleichgewicht zwischen Prämien und
+<sup>1</sup> Die Versicherer legen im Geschäftsbericht ihr Entschädigungssystem offen.
 
-Kosten wiederherzustellen.
+<sup>2</sup>
 
-15
+Sie veröffentlichen im Geschäftsbericht:
 
-SR 832.10
+- a. für das Verwaltungsorgan: den Gesamtbetrag der Entschädigungen und den höchsten auf ein Mitglied entfallenden Betrag ohne Nennung des Namens des betreffenden Mitglieds;
+- b. für das Leitungsorgan: den Gesamtbetrag der Entschädigungen und den höchsten auf ein Mitglied entfallenden Betrag ohne Nennung des Namens des betreffenden Mitglieds.
 
-7
+<sup>3</sup> Sie erläutern im Geschäftsbericht die Gründe für Veränderungen der Entschädigungen im Vergleich zum Vorjahr.
 
-832.12
+<sup>4</sup>
 
-Kranken- und Unfallversicherung
+Als Entschädigungen gelten insbesondere:
 
-3 Für die Beurteilung der Angemessenheit des Prämienausgleichs stützt sich die
-Aufsichtsbehörde auf das Verhältnis zwischen den Kosten und den Prämien des
-Versicherers. Sie berücksichtigt den Risikoausgleich, die Veränderungen der Rückstellungen sowie die Grösse und die laufende Veränderung des Versichertenbestandes im entsprechenden Kanton. Zusätzlich berücksichtigt sie die gesamte
-wirtschaftliche Situation des Versicherers.
-4 Der Bundesrat erlässt die notwendigen Ausführungsbestimmungen zum Prämien-
+- a. Honorare, Löhne, Bonifikationen und Gutschriften;
+- b. Antritts- und Abgangsentschädigungen;
+- c. sämtliche Leistungen für zusätzliche Arbeiten.
 
-ausgleich. Er hört dazu die Versicherer an.
-Art. 18
+###### Art. 22 Risikomanagement
 
-Modalitäten der Rückerstattung
+<sup>1</sup> Die Versicherer müssen so organisiert sein, dass sie insbesondere alle wesentlichen Risiken erfassen, begrenzen und überwachen können.
 
-Die Rückerstattung erfolgt in der Form einer Rückvergütung des Versicherers an
-diejenigen Personen, welche am 31. Dezember des Jahres, dessen Prämien rückerstattet werden, versichert waren. Die Rückvergütung muss im Kalenderjahr erfolgen,
-in dem der Antrag gestellt wurde.
-Art. 19
+<sup>2</sup> Der Bundesrat erlässt Vorschriften zum Ziel, zum Inhalt und zur Dokumentation des Risikomanagements sowie zur Überwachung der Risiken durch die Versicherer.
 
-Verwaltungskosten
+###### Art. 23 Interne Kontrolle
 
-1 Die
+<sup>1</sup> Die Versicherer richten ein wirksames internes Kontrollsystem zur Überwachung der Geschäftstätigkeit ein, das der Grösse und der Komplexität des Unternehmens angepasst ist. Sie bestellen eine von der Geschäftsführung unabhängige interne Revisionsstelle.
 
-Versicherer müssen die Verwaltungskosten für die soziale Krankenversicherung auf das für eine wirtschaftliche Geschäftsführung erforderliche Mass
-beschränken. Zu den Verwaltungskosten zählen unter anderem die Kosten für Vermittlertätigkeiten und Werbung.
+<sup>2</sup> Die interne Revisionsstelle erstellt über ihre Tätigkeit mindestens einmal jährlich einen Bericht und reicht ihn der externen Revisionsstelle ein.
 
-2 Der Versicherer weist in seiner Jahresrechnung den Aufwand für Werbung und
+###### Art. 24 Berichterstattung
 
-Vermittlerprovisionen gesondert aus.
-3 Die Versicherer können eine Vereinbarung abschliessen, in welcher die Telefon-
+<sup>1</sup> Die Versicherer erstellen jährlich auf den 31. Dezember einen Geschäftsbericht, der aus der Jahresrechnung, dem Jahresbericht und, wenn das Obligationenrecht (OR)[^16] dies vorschreibt, der Konzernrechnung besteht.
 
-werbung, den Verzicht auf Leistungen der Call Centers und die Einschränkung der
-Entschädigung der Vermittlertätigkeit geregelt wird.
+<sup>2</sup> Die Versicherer reichen der Aufsichtsbehörde den Geschäftsbericht über das abgelaufene Geschäftsjahr bis zum 30. April ein. Der Beschluss des zuständigen Organs des Versicherers über die Genehmigung der Rechnung kann bis zum 30. Juni nachgereicht werden.
 
-2. Abschnitt: Unternehmensführung und Revision
-Art. 20
+<sup>3</sup> Die Aufsichtsbehörde kann unterjährige Berichterstattungen anordnen.
 
-Gewähr für einwandfreie Geschäftstätigkeit
+<sup>4</sup> Der Bundesrat legt die Rechnungslegungsvorschriften fest. Er stellt Anforderungen an die Berichterstattung nach den Absätzen 1–3 zuhanden der Aufsichtsbehörde und kann besondere Anforderungen an den Geschäftsbericht stellen. Er kann diese Kompetenzen der Aufsichtsbehörde übertragen.
 
-1 Personen, die dem Verwaltungs- oder Leitungsorgan eines Versicherers oder der
+###### Art. 25 Externe Revisionsstelle
 
-gemeinsamen Einrichtung angehören, müssen einen guten Ruf geniessen und Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
-2 Der Bundesrat legt fest, welche beruflichen Fähigkeiten diese Personen haben
+<sup>1</sup>
 
-müssen.
-3 Der oder die Vorsitzende des Verwaltungsorgans darf nicht zugleich dem Lei-
+Die Versicherer bezeichnen eine zugelassene externe Revisionsstelle, die:
 
-tungsorgan vorsitzen.
-4 Der Bundesrat erlässt Bestimmungen zur Offenlegung von Interessenbindungen
+- a. die Jahresrechnung und gegebenenfalls die Konzernrechnung ordentlich prüft (Art. 727 ff. OR[^17]);
+- b. die Ordnungsmässigkeit der Geschäftsführung prüft.
 
-und zur Vermeidung von Interessenkonflikten.
+<sup>2</sup> Als Revisionsstelle tätig sein dürfen Revisionsunternehmen, die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^18] zugelassen sind.
 
-8
+<sup>3</sup> Als leitende Revisorin oder leitender Revisor tätig sein dürfen natürliche Personen, die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz zugelassen sind.
 
-Krankenversicherungsaufsichtsgesetz
+###### Art. 26 Aufgaben der externen Revisionsstelle
 
-Art. 21
+<sup>1</sup>
 
-832.12
+Die externe Revisionsstelle prüft:
 
-Offenlegung des Entschädigungssystems und der Entschädigung
-der leitenden Organe
+- a. ob die Jahresrechnung hinsichtlich Form und Inhalt den gesetzlichen Vorschriften, den Statuten und den Reglementen entspricht;
+- b. ob, nach Massgabe der Weisungen der Aufsichtsbehörde, die Bestimmungen dieses Gesetzes, des KVG[^19] und von deren Vollzugsverordnungen eingehalten sind.
 
-1 Die Versicherer legen im Geschäftsbericht ihr Entschädigungssystem offen.
-2 Sie veröffentlichen im Geschäftsbericht:
+<sup>2</sup> Die Aufsichtsbehörde kann der externen Revisionsstelle zusätzliche Aufträge erteilen und besondere Prüfungen anordnen. Liegt ein Hinweis auf Unregelmässigkeiten oder gesetzeswidrige Handlungen vor, so trägt der geprüfte Versicherer die Kosten.
 
-a.
+<sup>3</sup> Die externe Revisionsstelle hält ihre Prüfungsergebnisse und Feststellungen in einem Bericht nach Artikel 728*b* OR[^20] fest. Sie stellt diesen Bericht der Aufsichtsbehörde jeweils bis zum 30. April des Folgejahres zu.
 
-für das Verwaltungsorgan: den Gesamtbetrag der Entschädigungen und den
-höchsten auf ein Mitglied entfallenden Betrag ohne Nennung des Namens
-des betreffenden Mitglieds;
+###### Art. 27 Meldepflicht der externen Revisionsstelle
 
-b.
+Die externe Revisionsstelle meldet der Aufsichtsbehörde unverzüglich, wenn sie Folgendes feststellt:
 
-für das Leitungsorgan: den Gesamtbetrag der Entschädigungen und den
-höchsten auf ein Mitglied entfallenden Betrag ohne Nennung des Namens
-des betreffenden Mitglieds.
+- a. Straftaten;
+- b. schwerwiegende Unregelmässigkeiten;
+- c. Verstösse gegen die Grundsätze einer einwandfreien Geschäftstätigkeit;
+- d. Sachverhalte, die geeignet sind, die Solvenz des Versicherers oder die Interessen der Versicherten anderweitig zu gefährden.
 
-3 Sie erläutern im Geschäftsbericht die Gründe für Veränderungen der Entschädi-
+# 4. Kapitel: Rückversicherung
 
-gungen im Vergleich zum Vorjahr.
-4 Als Entschädigungen gelten insbesondere:
+###### Art. 28 Bewilligung
 
-a.
+<sup>1</sup> Die Aufsichtsbehörde erteilt die Bewilligung zur Durchführung der Rückversicherung der Versicherungsrisiken der sozialen Krankenversicherung, wenn der Rückversicherer die Anforderungen dieses Gesetzes erfüllt und die Interessen der Versicherten gewährleistet.
 
-Honorare, Löhne, Bonifikationen und Gutschriften;
+<sup>2</sup> Sie veröffentlicht eine Liste der zugelassenen Rückversicherer.
 
-b.
+###### Art. 29 Bewilligungsvoraussetzungen
 
-Antritts- und Abgangsentschädigungen;
+<sup>1</sup>
 
-c.
+Als Rückversicherer tätig sein können:
 
-sämtliche Leistungen für zusätzliche Arbeiten.
+- a. Versicherer nach Artikel 2 mit einem vom Bundesrat festgesetzten Mindestbestand an Versicherten;
+- b. private Versicherer, die nach dem VAG[^21] zur Rückversicherung zugelassen sind (private Rückversicherer).
 
-Art. 22
+<sup>2</sup>
 
-Risikomanagement
+Die Rückversicherer müssen:
 
-1 Die Versicherer müssen so organisiert sein, dass sie insbesondere alle wesentlichen
+- a. die Rechtsform der Aktiengesellschaft, der Genossenschaft, des Vereins oder der Stiftung aufweisen;
+- b. ihren Sitz in der Schweiz haben;
+- c. über eine Organisation und eine Geschäftsführung verfügen, die die Einhaltung der gesetzlichen Vorschriften gewährleisten;
+- d. jederzeit in der Lage sein, ihren finanziellen Verpflichtungen nachzukommen und insbesondere als Krankenkasse über ausreichende Reserven verfügen oder als privater Rückversicherer die finanziellen Anforderungen nach dem VAG erfüllen;
+- e. über eine zugelassene externe Revisionsstelle verfügen.
 
-Risiken erfassen, begrenzen und überwachen können.
-2 Der Bundesrat erlässt Vorschriften zum Ziel, zum Inhalt und zur Dokumentation
+###### Art. 30 Bewilligungsgesuch
 
-des Risikomanagements sowie zur Überwachung der Risiken durch die Versicherer.
-Art. 23
+<sup>1</sup> Das Bewilligungsgesuch muss der Aufsichtsbehörde eingereicht werden.
 
-Interne Kontrolle
+<sup>2</sup>
 
-1 Die Versicherer richten ein wirksames internes Kontrollsystem zur Überwachung
+Dem Gesuch ist ein Geschäftsplan beizulegen. Dieser muss folgende Angaben und Unterlagen enthalten:
 
-der Geschäftstätigkeit ein, das der Grösse und der Komplexität des Unternehmens
-angepasst ist. Sie bestellen eine von der Geschäftsführung unabhängige interne
-Revisionsstelle.
-2 Die interne Revisionsstelle erstellt über ihre Tätigkeit mindestens einmal jährlich
+- a. falls der Rückversicherer Risiken bei einer weiteren Gesellschaft rückversichern will, den Retrozessionsplan für die soziale Krankenversicherung;
+- b. für das Geschäft der Rückversicherung der sozialen Krankenversicherung in den nächsten drei Geschäftsjahren die geplanten Erfolgsrechnungen und Rückstellungen.
 
-einen Bericht und reicht ihn der externen Revisionsstelle ein.
-Art. 24
+<sup>3</sup>
 
-Berichterstattung
+Der Geschäftsplan eines privaten Rückversicherers muss zudem folgende Angaben und Unterlagen enthalten:
 
-1 Die Versicherer erstellen jährlich auf den 31. Dezember einen Geschäftsbericht,
+- a. die Organisation des privaten Rückversicherers und gegebenenfalls der Versicherungsgruppe, der er angehört;
+- b. die namentliche Bezeichnung und die Lebensläufe der Mitglieder der Verwaltungs- und Leitungsorgane;
+- c. Angaben über Personen, die direkt oder indirekt mit mindestens 10 Prozent des Kapitals oder der Stimmen am Rückversicherer beteiligt sind oder dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
+- d. Angaben zur finanziellen Ausstattung des Rückversicherers und eine Bestätigung der FINMA, wonach der Rückversicherer die finanziellen Anforderungen nach dem VAG[^22] erfüllt, um die Rückversicherung im Bereich der sozialen Krankenversicherung zu betreiben;
+- e. die namentliche Bezeichnung der externen Revisionsstelle und des leitenden Revisors oder der leitenden Revisorin.
 
-der aus der Jahresrechnung, dem Jahresbericht und, wenn das Obligationenrecht
-(OR)16 dies vorschreibt, der Konzernrechnung besteht.
+<sup>4</sup> Die Aufsichtsbehörde kann weitere Angaben und Unterlagen verlangen, sofern diese für die Beurteilung des Gesuchs erforderlich sind.
 
-16
-
-SR 220
-
-9
-
-832.12
-
-Kranken- und Unfallversicherung
-
-2 Die
-
-Versicherer reichen der Aufsichtsbehörde den Geschäftsbericht über das
-abgelaufene Geschäftsjahr bis zum 30. April ein. Der Beschluss des zuständigen
-Organs des Versicherers über die Genehmigung der Rechnung kann bis zum 30. Juni
-nachgereicht werden.
-
-3 Die Aufsichtsbehörde kann unterjährige Berichterstattungen anordnen.
-4 Der Bundesrat legt die Rechnungslegungsvorschriften fest. Er stellt Anforderungen
-
-an die Berichterstattung nach den Absätzen 1–3 zuhanden der Aufsichtsbehörde und
-kann besondere Anforderungen an den Geschäftsbericht stellen. Er kann diese
-Kompetenzen der Aufsichtsbehörde übertragen.
-Art. 25
-
-Externe Revisionsstelle
-
-1 Die Versicherer bezeichnen eine zugelassene externe Revisionsstelle, die:
-
-a.
-
-die Jahresrechnung und gegebenenfalls die Konzernrechnung ordentlich
-prüft (Art. 727 ff. OR17);
-
-b.
-
-die Ordnungsmässigkeit der Geschäftsführung prüft.
-
-2 Als Revisionsstelle tätig sein dürfen Revisionsunternehmen, die als Revisions-
-
-expertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz vom
-16. Dezember 200518 zugelassen sind.
-3 Als leitende Revisorin oder leitender Revisor tätig sein dürfen natürliche Personen,
-
-die als Revisionsexpertinnen und Revisionsexperten nach dem Revisionsaufsichtsgesetz zugelassen sind.
-Art. 26
-
-Aufgaben der externen Revisionsstelle
-
-1 Die externe Revisionsstelle prüft:
-
-a.
-
-ob die Jahresrechnung hinsichtlich Form und Inhalt den gesetzlichen Vorschriften, den Statuten und den Reglementen entspricht;
-
-b.
-
-ob, nach Massgabe der Weisungen der Aufsichtsbehörde, die Bestimmungen
-dieses Gesetzes, des KVG19 und von deren Vollzugsverordnungen eingehalten sind.
-
-2 Die
-
-Aufsichtsbehörde kann der externen Revisionsstelle zusätzliche Aufträge
-erteilen und besondere Prüfungen anordnen. Liegt ein Hinweis auf Unregelmässigkeiten oder gesetzeswidrige Handlungen vor, so trägt der geprüfte Versicherer die Kosten.
-
-3 Die externe Revisionsstelle hält ihre Prüfungsergebnisse und Feststellungen in
-
-einem Bericht nach Artikel 728b OR20 fest. Sie stellt diesen Bericht der Aufsichtsbehörde jeweils bis zum 30. April des Folgejahres zu.
-
-17
-18
-19
-20
-
-10
-
-SR 220
-SR 221.302
-SR 832.10
-SR 220
-
-Krankenversicherungsaufsichtsgesetz
-
-Art. 27
-
-832.12
-
-Meldepflicht der externen Revisionsstelle
-
-Die externe Revisionsstelle meldet der Aufsichtsbehörde unverzüglich, wenn sie
-Folgendes feststellt:
-a.
-
-Straftaten;
-
-b.
-
-schwerwiegende Unregelmässigkeiten;
-
-c.
-
-Verstösse gegen die Grundsätze einer einwandfreien Geschäftstätigkeit;
-
-d.
-
-Sachverhalte, die geeignet sind, die Solvenz des Versicherers oder die Interessen der Versicherten anderweitig zu gefährden.
-
-4. Kapitel: Rückversicherung
-Art. 28
-
-Bewilligung
-
-1 Die Aufsichtsbehörde erteilt die Bewilligung zur Durchführung der Rückversiche-
-
-rung der Versicherungsrisiken der sozialen Krankenversicherung, wenn der Rückversicherer die Anforderungen dieses Gesetzes erfüllt und die Interessen der Versicherten gewährleistet.
-2 Sie veröffentlicht eine Liste der zugelassenen Rückversicherer.
-
-Art. 29
-
-Bewilligungsvoraussetzungen
-
-1 Als Rückversicherer tätig sein können:
-
-a.
-
-Versicherer nach Artikel 2 mit einem vom Bundesrat festgesetzten Mindestbestand an Versicherten;
-
-b.
-
-private Versicherer, die nach dem VAG21 zur Rückversicherung zugelassen
-sind (private Rückversicherer).
-
-2 Die Rückversicherer müssen:
-
-21
-
-a.
-
-die Rechtsform der Aktiengesellschaft, der Genossenschaft, des Vereins oder der Stiftung aufweisen;
-
-b.
-
-ihren Sitz in der Schweiz haben;
-
-c.
-
-über eine Organisation und eine Geschäftsführung verfügen, die die Einhaltung der gesetzlichen Vorschriften gewährleisten;
-
-d.
-
-jederzeit in der Lage sein, ihren finanziellen Verpflichtungen nachzukommen und insbesondere als Krankenkasse über ausreichende Reserven verfügen oder als privater Rückversicherer die finanziellen Anforderungen nach
-dem VAG erfüllen;
-
-e.
-
-über eine zugelassene externe Revisionsstelle verfügen.
-
-SR 961.01
-
-11
-
-832.12
-
-Kranken- und Unfallversicherung
-
-Art. 30
-
-Bewilligungsgesuch
-
-1 Das Bewilligungsgesuch muss der Aufsichtsbehörde eingereicht werden.
-2 Dem Gesuch ist ein Geschäftsplan beizulegen. Dieser muss folgende Angaben und
-
-Unterlagen enthalten:
-a.
-
-falls der Rückversicherer Risiken bei einer weiteren Gesellschaft rückversichern will, den Retrozessionsplan für die soziale Krankenversicherung;
-
-b.
-
-für das Geschäft der Rückversicherung der sozialen Krankenversicherung in
-den nächsten drei Geschäftsjahren die geplanten Erfolgsrechnungen und
-Rückstellungen.
-
-3 Der Geschäftsplan eines privaten Rückversicherers muss zudem folgende Angaben
-
-und Unterlagen enthalten:
-a.
-
-die Organisation des privaten Rückversicherers und gegebenenfalls der Versicherungsgruppe, der er angehört;
-
-b.
-
-die namentliche Bezeichnung und die Lebensläufe der Mitglieder der Verwaltungs- und Leitungsorgane;
-
-c.
-
-Angaben über Personen, die direkt oder indirekt mit mindestens 10 Prozent
-des Kapitals oder der Stimmen am Rückversicherer beteiligt sind oder dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können;
-
-d.
-
-Angaben zur finanziellen Ausstattung des Rückversicherers und eine Bestätigung der FINMA, wonach der Rückversicherer die finanziellen Anforderungen nach dem VAG22 erfüllt, um die Rückversicherung im Bereich der
-sozialen Krankenversicherung zu betreiben;
-
-e.
-
-die namentliche Bezeichnung der externen Revisionsstelle und des leitenden
-Revisors oder der leitenden Revisorin.
-
-4 Die Aufsichtsbehörde kann weitere Angaben und Unterlagen verlangen, sofern
-
-diese für die Beurteilung des Gesuchs erforderlich sind.
-Art. 31
-
-Änderungen des Geschäftsplans
+###### Art. 31 Änderungen des Geschäftsplans
 
 Änderungen, welche die Elemente des Geschäftsplans betreffen, sind der Aufsichtsbehörde mitzuteilen.
-Art. 32
 
-Mindestanteil der Versicherer an den Versicherungsrisiken
+###### Art. 32 Mindestanteil der Versicherer an den Versicherungsrisiken
 
 Der Bundesrat legt den Mindestanteil der Versicherungsrisiken fest, den die Versicherer selbst übernehmen müssen.
-Art. 33
 
-Rückversicherungsverträge
+###### Art. 33 Rückversicherungsverträge
 
-1 Die Prämien für die Rückversicherung müssen den übernommenen Risiken ent-
+<sup>1</sup> Die Prämien für die Rückversicherung müssen den übernommenen Risiken entsprechen. Sie bedürfen der Genehmigung durch die Aufsichtsbehörde.
 
-sprechen. Sie bedürfen der Genehmigung durch die Aufsichtsbehörde.
-22
+<sup>2</sup> Die Rückversicherer haben der Aufsichtsbehörde jährlich Planerfolgsrechnungen für das Geschäft der Rückversicherung der sozialen Krankenversicherung und eine Abrechnung über jeden Rückversicherungsvertrag einzureichen.
 
-12
+# 5. Kapitel: Aufsicht
 
-SR 961.01
+## 1. Abschnitt: Allgemeines
 
-Krankenversicherungsaufsichtsgesetz
+###### Art. 34 Aufgaben, Befugnisse und Kompetenzen der Aufsichtsbehörde
 
-832.12
+<sup>1</sup>
 
-2 Die Rückversicherer haben der Aufsichtsbehörde jährlich Planerfolgsrechnungen
+Die Aufsichtsbehörde überwacht die Durchführung der sozialen Krankenversicherung. Sie hat insbesondere folgende Aufgaben:
 
-für das Geschäft der Rückversicherung der sozialen Krankenversicherung und eine
-Abrechnung über jeden Rückversicherungsvertrag einzureichen.
+- a. Sie wacht darüber, dass die Bestimmungen dieses Gesetzes und des KVG[^23] eingehalten werden.
+- b. Sie prüft, ob Gewähr für eine einwandfreie Geschäftstätigkeit geboten wird.
+- c. Sie wacht über die Einhaltung des Geschäftsplans.
+- d. Sie wacht darüber, dass die Versicherer solvent sind, die Reserven und Rückstellungen vorschriftsgemäss bilden, die Vermögenswerte ordnungsgemäss verwalten und anlegen sowie die gesamten Kapitalerträge der sozialen Krankenversicherung zukommen lassen.
+- e. Sie schützt die Versicherten vor Missbräuchen.
 
-5. Kapitel: Aufsicht
-1. Abschnitt: Allgemeines
-Art. 34
+<sup>2</sup> Sie sorgt für die gesetzeskonforme und dauerhafte Einhaltung der Bewilligungsvoraussetzungen durch die Versicherer. Bei Nichteinhaltung der Voraussetzungen verlangt die Aufsichtsbehörde die Wiederherstellung des gesetzlichen Zustandes.
 
-Aufgaben, Befugnisse und Kompetenzen der Aufsichtsbehörde
+<sup>3</sup> Sie kann den Versicherern Weisungen zur einheitlichen Anwendung des Bundesrechts erteilen und bei ihnen Inspektionen durchführen. Die Inspektionen können auch unangekündigt durchgeführt werden. Der Aufsichtsbehörde ist freier Zugang zu sämtlichen von ihr im Rahmen der Inspektion als relevant erachteten Informationen zu verschaffen.
 
-1 Die Aufsichtsbehörde überwacht die Durchführung der sozialen Krankenversiche-
+<sup>4</sup> Zur Überprüfung der Einhaltung dieses Gesetzes kann die Aufsichtsbehörde jederzeit Dritte heranziehen. Die Kosten können dem kontrollierten Unternehmen belastet werden, wenn bei der Kontrolle Unregelmässigkeiten oder gesetzeswidrige Handlungen festgestellt werden. Die beauftragten Personen sind gegenüber der Aufsichtsbehörde von der Geheimhaltungspflicht entbunden.
 
-rung. Sie hat insbesondere folgende Aufgaben:
-a.
+<sup>5</sup> Die Durchführung der Versicherungen nach Artikel 2 Absatz 2 wird von der FINMA nach dem VAG[^24] beaufsichtigt. Die Aufsichtsbehörde und die FINMA koordinieren ihre Aufsichtstätigkeiten. Sie informieren sich gegenseitig, sobald sie von Vorkommnissen Kenntnis haben, die für die andere Aufsichtsbehörde von Bedeutung sind.
 
-Sie wacht darüber, dass die Bestimmungen dieses Gesetzes und des KVG23
-eingehalten werden.
+###### Art. 35 Auskunfts- und Meldepflicht
 
-b.
+<sup>1</sup> Die beaufsichtigten Unternehmen sind verpflichtet, der Aufsichtsbehörde, der externen Revisionsstelle oder der von der Aufsichtsbehörde beauftragten Person alle erforderlichen Auskünfte zu erteilen und Belege einzureichen, die für die Aufsicht über die soziale Krankenversicherung erforderlich sind.
 
-Sie prüft, ob Gewähr für eine einwandfreie Geschäftstätigkeit geboten wird.
+<sup>2</sup> Sie sind verpflichtet, jährlich Angaben über die Daten zu machen, die im Rahmen ihrer Tätigkeit im Bereich der sozialen Krankenversicherung anfallen. Die Aufsichtsbehörde kann diese Angaben auch häufiger verlangen.
 
-c.
+<sup>3</sup> Die Versicherer müssen der Aufsichtsbehörde zudem unverzüglich Vorkommnisse melden, die für die Aufsicht von wesentlicher Bedeutung sind.
 
-Sie wacht über die Einhaltung des Geschäftsplans.
+###### Art. 36 Informationsaustausch und Amtshilfe
 
-d.
+<sup>1</sup> In Abweichung von Artikel 33 ATSG[^25] ist die Aufsichtsbehörde befugt, im Bereich der sozialen Krankenversicherung anderen schweizerischen Aufsichtsbehörden und den Kantonen nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen.
 
-Sie wacht darüber, dass die Versicherer solvent sind, die Reserven und
-Rückstellungen vorschriftsgemäss bilden, die Vermögenswerte ordnungsgemäss verwalten und anlegen sowie die gesamten Kapitalerträge der sozialen Krankenversicherung zukommen lassen.
+<sup>2</sup> Die Verwaltungs- und Rechtspflegebehörden des Bundes und der Kantone sind unter Vorbehalt spezialgesetzlicher Bestimmungen verpflichtet, an Abklärungen der Aufsichtsbehörde mitzuwirken und ihr die dafür notwendigen Daten auf schriftliche und begründete Anfrage bekannt zu geben. Für die Amtshilfe dürfen der Aufsichtsbehörde keine Kosten belastet werden.
 
-e.
+###### Art. 37 Veröffentlichung der Entscheide
 
-Sie schützt die Versicherten vor Missbräuchen.
+Die Aufsichtsbehörde kann die Öffentlichkeit in Abweichung von Artikel 33 ATSG[^26] über ihre Massnahmen und über strafrechtliche Sanktionen informieren.
 
-2 Sie sorgt für die gesetzeskonforme und dauerhafte Einhaltung der Bewilligungsvo-
+## 2. Abschnitt: Aufsichtsmassnahmen
 
-raussetzungen durch die Versicherer. Bei Nichteinhaltung der Voraussetzungen
-verlangt die Aufsichtsbehörde die Wiederherstellung des gesetzlichen Zustandes.
-3 Sie kann den Versicherern Weisungen zur einheitlichen Anwendung des Bundes-
+###### Art. 38 Sichernde Massnahmen
 
-rechts erteilen und bei ihnen Inspektionen durchführen. Die Inspektionen können
-auch unangekündigt durchgeführt werden. Der Aufsichtsbehörde ist freier Zugang
-zu sämtlichen von ihr im Rahmen der Inspektion als relevant erachteten Informationen zu verschaffen.
-4 Zur Überprüfung der Einhaltung dieses Gesetzes kann die Aufsichtsbehörde jeder-
+<sup>1</sup> Die Aufsichtsbehörde trifft die sichernden Massnahmen, die ihr zur Wahrung der Interessen der Versicherten erforderlich erscheinen, wenn ein Versicherer die Bestimmungen dieses Gesetzes und des KVG[^27], nicht einhält, Anordnungen der Aufsichtsbehörde nicht nachkommt oder die Interessen der Versicherten anderweitig gefährdet erscheinen.
 
-zeit Dritte heranziehen. Die Kosten können dem kontrollierten Unternehmen belastet
-werden, wenn bei der Kontrolle Unregelmässigkeiten oder gesetzeswidrige Handlungen festgestellt werden. Die beauftragten Personen sind gegenüber der Aufsichtsbehörde von der Geheimhaltungspflicht entbunden.
-5 Die
+<sup>2</sup>
 
-Durchführung der Versicherungen nach Artikel 2 Absatz 2 wird von der
-FINMA nach dem VAG24 beaufsichtigt. Die Aufsichtsbehörde und die FINMA
-koordinieren ihre Aufsichtstätigkeiten. Sie informieren sich gegenseitig, sobald sie
-von Vorkommnissen Kenntnis haben, die für die andere Aufsichtsbehörde von
-Bedeutung sind.
+Die Aufsichtsbehörde kann insbesondere:
 
-23
-24
+- a. die freie Verfügung über Vermögenswerte des Versicherers untersagen;
+- b. die Hinterlegung oder die Sperre der Vermögenswerte des Versicherers anordnen;
+- c. den Organen eines Versicherers zustehende Befugnisse ganz oder teilweise auf eine Drittperson übertragen;
+- d. den Versichertenbestand einem anderen Versicherer nach Artikel 40 übertragen;
+- e. die Verwertung des gebundenen Vermögens der sozialen Krankenversicherung anordnen;
+- f. die Abberufung der mit der Oberleitung, Aufsicht, Kontrolle oder Geschäftsführung betrauten Personen anordnen;
+- g. Prämienerhöhungen anordnen;
+- h. die Umsetzung eines Finanzierungs- oder Sanierungsplans anordnen;
+- i. eine Person ernennen und ihr besondere Aufträge und Befugnisse nach Artikel 39 erteilen;
+- j. Vermögenswerte des Versicherers dem gebundenen Vermögen der sozialen Krankenversicherung bis zur Höhe des Sollbetrages nach Artikel 15 Absatz 2 zuordnen;
+- k. bei Insolvenzgefahr eines Versicherers die Nachlassstundung nach den Artikeln 293−304 des Bundesgesetzes vom 11. April 1889[^28] über Schuldbetreibung und Konkurs anordnen;
+- l. vom Versicherer den Abschluss eines Rückversicherungsvertrages verlangen.
 
-SR 832.10
-SR 961.01
+<sup>3</sup> Ist die finanzielle Situation eines Versicherers gefährdet und ergreifen die statutarischen Organe keine ausreichenden Massnahmen, so kann die Aufsichtsbehörde die Massnahmen nach Absatz 2 Buchstaben g und h ergreifen, damit die gesetzlichen Vorgaben in den kommenden zwei Jahren erfüllt bleiben.
 
-13
+###### Art. 39 Von der Aufsichtsbehörde beauftragte Person
 
-832.12
+<sup>1</sup> Die Aufsichtsbehörde kann eine unabhängige und fachkundige Person damit beauftragen, bei einem beaufsichtigten Unternehmen Aufsichtsmassnahmen nach Artikel 38 umzusetzen.
 
-Kranken- und Unfallversicherung
+<sup>2</sup> Die Aufsichtsbehörde umschreibt die Aufgaben der beauftragten Person. Sie legt fest, in welchem Umfang die beauftragte Person anstelle der Organe des beaufsichtigten Unternehmens handeln darf.
 
-Art. 35
+<sup>3</sup> Für die Informationsbefugnisse der beauftragten Person und für die Auskunftspflicht des beaufsichtigten Unternehmens ihr gegenüber ist Artikel 35 sinngemäss anwendbar.
 
-Auskunfts- und Meldepflicht
+<sup>4</sup> Die Kosten für die beauftragte Person trägt das beaufsichtigte Unternehmen. Es hat auf Anordnung der Aufsichtsbehörde einen Kostenvorschuss zu leisten. In Ausnahmefällen kann die Aufsichtsbehörde die Kosten ganz oder teilweise erlassen.
 
-1 Die
+###### Art. 40 Verfahren bei der Übertragung des Versichertenbestandes
 
-beaufsichtigten Unternehmen sind verpflichtet, der Aufsichtsbehörde, der
-externen Revisionsstelle oder der von der Aufsichtsbehörde beauftragten Person alle
-erforderlichen Auskünfte zu erteilen und Belege einzureichen, die für die Aufsicht
-über die soziale Krankenversicherung erforderlich sind.
+<sup>1</sup> Im Hinblick auf die Übertragung eines Versichertenbestandes ist die Aufsichtsbehörde gegenüber interessierten Versicherern und Verbänden von Versicherern von ihrer Schweigepflicht entbunden.
 
-2 Sie sind verpflichtet, jährlich Angaben über die Daten zu machen, die im Rahmen
-ihrer Tätigkeit im Bereich der sozialen Krankenversicherung anfallen. Die Aufsichtsbehörde kann diese Angaben auch häufiger verlangen.
-3 Die Versicherer müssen der Aufsichtsbehörde zudem unverzüglich Vorkommnisse
+<sup>2</sup> Die Aufsichtsbehörde kann den Versichertenbestand eines Versicherers mit dem gebundenen Vermögen der sozialen Krankenversicherung, den Reserven und den Rechten und Pflichten, die damit zusammenhängen, ganz oder teilweise auf einen anderen Versicherer übertragen, sofern dieser seine Zustimmung erteilt. Sie verfügt die Bedingungen der Übertragung.
 
-melden, die für die Aufsicht von wesentlicher Bedeutung sind.
-Art. 36
+###### Art. 41 Konkurseröffnung
 
-Informationsaustausch und Amtshilfe
+<sup>1</sup> Die Eröffnung des Konkurses über einen Versicherer bedarf der Zustimmung der Aufsichtsbehörde. Diese erteilt die Zustimmung, wenn keine Sanierungsmöglichkeit besteht.
 
-1 In Abweichung von Artikel 33 ATSG25 ist die Aufsichtsbehörde befugt, im Be-
+<sup>2</sup> Sie kann die Eröffnung des Konkurses über eine Krankenkasse beim Konkursgericht beantragen.
 
-reich der sozialen Krankenversicherung anderen schweizerischen Aufsichtsbehörden
-und den Kantonen nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen.
-2 Die Verwaltungs- und Rechtspflegebehörden des Bundes und der Kantone sind
+###### Art. 42 Darlehen zur Überbrückung von Liquiditätsengpässen
 
-unter Vorbehalt spezialgesetzlicher Bestimmungen verpflichtet, an Abklärungen der
-Aufsichtsbehörde mitzuwirken und ihr die dafür notwendigen Daten auf schriftliche
-und begründete Anfrage bekannt zu geben. Für die Amtshilfe dürfen der Aufsichtsbehörde keine Kosten belastet werden.
-Art. 37
+<sup>1</sup> Zur Überbrückung von vorübergehenden Liquiditätsengpässen kann der Bundesrat der gemeinsamen Einrichtung Tresoreriedarlehen zu marktüblichen Bedingungen gewähren. Die Gewährung der Tresoreriedarlehen kann an Bedingungen geknüpft werden.
 
-Veröffentlichung der Entscheide
+<sup>2</sup> Zur Sicherstellung der Rückzahlung der Tresoreriedarlehen nach spätestens fünf Jahren kann der Bundesrat einen Prämienzuschlag zugunsten des Insolvenzfonds von höchstens 1 Prozent des Prämienvolumens der obligatorischen Krankenpflegeversicherung festlegen.
 
-Die Aufsichtsbehörde kann die Öffentlichkeit in Abweichung von Artikel 33
-ATSG26 über ihre Massnahmen und über strafrechtliche Sanktionen informieren.
+## 3. Abschnitt: Beendigung der Versicherungstätigkeit
 
-2. Abschnitt: Aufsichtsmassnahmen
-Art. 38
+###### Art. 43
 
-Sichernde Massnahmen
+<sup>1</sup> Die Aufsichtsbehörde entzieht einem Versicherer die Bewilligung zur Durchführung der sozialen Krankenversicherung oder einem Rückversicherer die Bewilligung zur Durchführung der Rückversicherung der sozialen Krankenversicherung, wenn er darum ersucht oder wenn er die gesetzlichen Voraussetzungen nicht mehr erfüllt.
 
-1 Die Aufsichtsbehörde trifft die sichernden Massnahmen, die ihr zur Wahrung der
+<sup>2</sup> Ein allfälliger Vermögensüberschuss fällt in den Insolvenzfonds der gemeinsamen Einrichtung, wenn die Bewilligung vollständig entzogen wird und das Vermögen und der Versichertenbestand nicht durch Vertrag auf eine anderen Versicherer übertragen werden.
 
-Interessen der Versicherten erforderlich erscheinen, wenn ein Versicherer die Bestimmungen dieses Gesetzes und des KVG27, nicht einhält, Anordnungen der Aufsichtsbehörde nicht nachkommt oder die Interessen der Versicherten anderweitig
-gefährdet erscheinen.
-2 Die Aufsichtsbehörde kann insbesondere:
+<sup>3</sup> Entzieht die Aufsichtsbehörde einem Versicherer die Bewilligung zur Durchführung der obligatorischen Krankenpflegeversicherung nur für Teile des örtlichen Tätigkeitsbereichs, so hat der Versicherer einen Anteil seiner Reserven abzugeben. Dieser Betrag ist auf die Versicherer umzuverteilen, welche die von der Einschränkung des örtlichen Tätigkeitsbereiches betroffenen Versicherten aufnehmen. Die Aufsichtsbehörde kann den Betrag festlegen und die Umverteilung des Betrags der gemeinsamen Einrichtung übertragen.
 
-a.
+<sup>4</sup> Beendet ein Versicherer oder ein Rückversicherer die Versicherungstätigkeit, so verfügt die Aufsichtsbehörde die Entlassung aus der Aufsicht.
 
-25
-26
-27
+<sup>5</sup> Die Aufsichtsbehörde teilt ihre Verfügung dem Handelsregisteramt mit und veröffentlicht sie auf Kosten des Unternehmens.
 
-14
+# 6. Kapitel: Besondere Bestimmungen zur Aufsicht über die Versicherer
 
-die freie Verfügung über Vermögenswerte des Versicherers untersagen;
+###### Art. 44
 
-SR 830.1
-SR 830.1
-SR 832.10
+<sup>1</sup> Die Aufsichtsbehörde kann die Transaktionen zwischen einem Versicherer in der sozialen Krankenversicherung und anderen Unternehmen überprüfen.
 
-Krankenversicherungsaufsichtsgesetz
+<sup>2</sup> Sie kann diese Prüfung an die externe Revisionsstelle delegieren.
 
-832.12
+<sup>3</sup> Sie kann Vorschriften zum Risikomanagement und zum internen Kontrollsystem erlassen, sofern die Versicherer davon betroffen sind.
 
-b.
+<sup>4</sup> Die Artikel 20 (einwandfreie Geschäftstätigkeit) und 38 Absatz 2 Buchstabe f (Abberufung von Personen) gelten sinngemäss für die Holdinggesellschaft.
 
-die Hinterlegung oder die Sperre der Vermögenswerte des Versicherers anordnen;
+<sup>5</sup> In Bezug auf die Absätze 1 und 3 gilt die Auskunftspflicht nach Artikel 35 sinngemäss für die führende Holdingsgesellschaft.
 
-c.
+# 7. Kapitel: Gemeinsame Einrichtung
 
-den Organen eines Versicherers zustehende Befugnisse ganz oder teilweise
-auf eine Drittperson übertragen;
+## 1. Abschnitt: Allgemeines
 
-d.
-
-den Versichertenbestand einem anderen Versicherer nach Artikel 40 übertragen;
-
-e.
-
-die Verwertung des gebundenen Vermögens der sozialen Krankenversicherung anordnen;
-
-f.
-
-die Abberufung der mit der Oberleitung, Aufsicht, Kontrolle oder Geschäftsführung betrauten Personen anordnen;
-
-g.
-
-Prämienerhöhungen anordnen;
-
-h.
-
-die Umsetzung eines Finanzierungs- oder Sanierungsplans anordnen;
-
-i.
-
-eine Person ernennen und ihr besondere Aufträge und Befugnisse nach Artikel 39 erteilen;
-
-j.
-
-Vermögenswerte des Versicherers dem gebundenen Vermögen der sozialen
-Krankenversicherung bis zur Höhe des Sollbetrages nach Artikel 15 Absatz 2 zuordnen;
-
-k.
-
-bei Insolvenzgefahr eines Versicherers die Nachlassstundung nach den Artikeln 293304 des Bundesgesetzes vom 11. April 188928 über Schuldbetreibung und Konkurs anordnen;
-
-l.
-
-vom Versicherer den Abschluss eines Rückversicherungsvertrages verlangen.
-
-3 Ist die finanzielle Situation eines Versicherers gefährdet und ergreifen die statutari-
-
-schen Organe keine ausreichenden Massnahmen, so kann die Aufsichtsbehörde die
-Massnahmen nach Absatz 2 Buchstaben g und h ergreifen, damit die gesetzlichen
-Vorgaben in den kommenden zwei Jahren erfüllt bleiben.
-Art. 39
-
-Von der Aufsichtsbehörde beauftragte Person
-
-1 Die
-
-Aufsichtsbehörde kann eine unabhängige und fachkundige Person damit
-beauftragen, bei einem beaufsichtigten Unternehmen Aufsichtsmassnahmen nach
-Artikel 38 umzusetzen.
-
-2 Die Aufsichtsbehörde umschreibt die Aufgaben der beauftragten Person. Sie legt
-
-fest, in welchem Umfang die beauftragte Person anstelle der Organe des beaufsichtigten Unternehmens handeln darf.
-3 Für
-
-die Informationsbefugnisse der beauftragten Person und für die Auskunftspflicht des beaufsichtigten Unternehmens ihr gegenüber ist Artikel 35 sinngemäss anwendbar.
-
-28
-
-SR 281.1
-
-15
-
-832.12
-
-Kranken- und Unfallversicherung
-
-4 Die Kosten für die beauftragte Person trägt das beaufsichtigte Unternehmen. Es hat
-
-auf Anordnung der Aufsichtsbehörde einen Kostenvorschuss zu leisten. In Ausnahmefällen kann die Aufsichtsbehörde die Kosten ganz oder teilweise erlassen.
-Art. 40
-
-Verfahren bei der Übertragung des Versichertenbestandes
-
-1 Im Hinblick auf die Übertragung eines Versichertenbestandes ist die Aufsichtsbe-
-
-hörde gegenüber interessierten Versicherern und Verbänden von Versicherern von
-ihrer Schweigepflicht entbunden.
-2 Die Aufsichtsbehörde kann den Versichertenbestand eines Versicherers mit dem
-
-gebundenen Vermögen der sozialen Krankenversicherung, den Reserven und den
-Rechten und Pflichten, die damit zusammenhängen, ganz oder teilweise auf einen
-anderen Versicherer übertragen, sofern dieser seine Zustimmung erteilt. Sie verfügt
-die Bedingungen der Übertragung.
-Art. 41
-
-Konkurseröffnung
-
-1 Die Eröffnung des Konkurses über einen Versicherer bedarf der Zustimmung der
-
-Aufsichtsbehörde. Diese erteilt die Zustimmung, wenn keine Sanierungsmöglichkeit
-besteht.
-2 Sie kann die Eröffnung des Konkurses über eine Krankenkasse beim Konkursge-
-
-richt beantragen.
-Art. 42
-
-Darlehen zur Überbrückung von Liquiditätsengpässen
-
-1 Zur Überbrückung von vorübergehenden Liquiditätsengpässen kann der Bundesrat
-
-der gemeinsamen Einrichtung Tresoreriedarlehen zu marktüblichen Bedingungen
-gewähren. Die Gewährung der Tresoreriedarlehen kann an Bedingungen geknüpft
-werden.
-2 Zur Sicherstellung der Rückzahlung der Tresoreriedarlehen nach spätestens fünf
-
-Jahren kann der Bundesrat einen Prämienzuschlag zugunsten des Insolvenzfonds
-von höchstens 1 Prozent des Prämienvolumens der obligatorischen Krankenpflegeversicherung festlegen.
-
-3. Abschnitt: Beendigung der Versicherungstätigkeit
-Art. 43
-1 Die Aufsichtsbehörde entzieht einem Versicherer die Bewilligung zur Durchfüh-
-
-rung der sozialen Krankenversicherung oder einem Rückversicherer die Bewilligung
-zur Durchführung der Rückversicherung der sozialen Krankenversicherung, wenn er
-darum ersucht oder wenn er die gesetzlichen Voraussetzungen nicht mehr erfüllt.
-2 Ein allfälliger Vermögensüberschuss fällt in den Insolvenzfonds der gemeinsamen
-
-Einrichtung, wenn die Bewilligung vollständig entzogen wird und das Vermögen
-
-16
-
-Krankenversicherungsaufsichtsgesetz
-
-832.12
-
-und der Versichertenbestand nicht durch Vertrag auf eine anderen Versicherer
-übertragen werden.
-3 Entzieht die Aufsichtsbehörde einem Versicherer die Bewilligung zur Durchfüh-
-
-rung der obligatorischen Krankenpflegeversicherung nur für Teile des örtlichen
-Tätigkeitsbereichs, so hat der Versicherer einen Anteil seiner Reserven abzugeben.
-Dieser Betrag ist auf die Versicherer umzuverteilen, welche die von der Einschränkung des örtlichen Tätigkeitsbereiches betroffenen Versicherten aufnehmen. Die
-Aufsichtsbehörde kann den Betrag festlegen und die Umverteilung des Betrags der
-gemeinsamen Einrichtung übertragen.
-4 Beendet ein Versicherer oder ein Rückversicherer die Versicherungstätigkeit, so
-
-verfügt die Aufsichtsbehörde die Entlassung aus der Aufsicht.
-5 Die Aufsichtsbehörde teilt ihre Verfügung dem Handelsregisteramt mit und veröf-
-
-fentlicht sie auf Kosten des Unternehmens.
-
-6. Kapitel:
-Besondere Bestimmungen zur Aufsicht über die Versicherer
-Art. 44
-1 Die Aufsichtsbehörde kann die Transaktionen zwischen einem Versicherer in der
-
-sozialen Krankenversicherung und anderen Unternehmen überprüfen.
-2 Sie kann diese Prüfung an die externe Revisionsstelle delegieren.
-3 Sie kann Vorschriften zum Risikomanagement und zum internen Kontrollsystem
-
-erlassen, sofern die Versicherer davon betroffen sind.
-4 Die Artikel 20 (einwandfreie Geschäftstätigkeit) und 38 Absatz 2 Buchstabe f
-
-(Abberufung von Personen) gelten sinngemäss für die Holdinggesellschaft.
-5 In Bezug auf die Absätze 1 und 3 gilt die Auskunftspflicht nach Artikel 35 sinn-
-
-gemäss für die führende Holdingsgesellschaft.
-
-7. Kapitel: Gemeinsame Einrichtung
-1. Abschnitt: Allgemeines
-Art. 45
-
-Externe Revisionsstelle
+###### Art. 45 Externe Revisionsstelle
 
 Die gemeinsame Einrichtung bezeichnet eine externe Revisionsstelle. Die Artikel 25–27 sind sinngemäss anwendbar.
-Art. 46
 
-Berichterstattung
+###### Art. 46 Berichterstattung
 
-Die gemeinsame Einrichtung reicht der Aufsichtsbehörde bis zum 30. Juni des
-Folgejahres einen Jahresbericht über ihre Tätigkeit ein. Dem Jahresbericht beizufügen sind:
-17
+Die gemeinsame Einrichtung reicht der Aufsichtsbehörde bis zum 30. Juni des Folgejahres einen Jahresbericht über ihre Tätigkeit ein. Dem Jahresbericht beizufügen sind:
 
-832.12
+- a. eine Betriebsrechnung für jeden Aufgabenbereich;
+- b. eine Gesamtbetriebsrechnung;
+- c. eine Bilanz;
+- d. eine Übersicht über die Reserven im Bereich der Prämienverbilligung;
+- e. der Bericht der Revisionsstelle.
 
-Kranken- und Unfallversicherung
+## 2. Abschnitt: Insolvenzfonds
 
-a.
+###### Art. 47 Führung eines Insolvenzfonds
 
-eine Betriebsrechnung für jeden Aufgabenbereich;
+Die gemeinsame Einrichtung führt einen Insolvenzfonds, dessen Zweck die Übernahme der Kosten für die gesetzlichen Leistungen anstelle von insolventen Versicherern nach Artikel 18 Absatz 2 KVG[^29] ist.
 
-b.
-
-eine Gesamtbetriebsrechnung;
-
-c.
-
-eine Bilanz;
-
-d.
-
-eine Übersicht über die Reserven im Bereich der Prämienverbilligung;
-
-e.
-
-der Bericht der Revisionsstelle.
-
-2. Abschnitt: Insolvenzfonds
-Art. 47
-
-Führung eines Insolvenzfonds
-
-Die gemeinsame Einrichtung führt einen Insolvenzfonds, dessen Zweck die Übernahme der Kosten für die gesetzlichen Leistungen anstelle von insolventen Versicherern nach Artikel 18 Absatz 2 KVG29 ist.
-Art. 48
-
-Finanzierung des Insolvenzfonds
+###### Art. 48 Finanzierung des Insolvenzfonds
 
 Der Insolvenzfonds wird finanziert durch:
-a.
 
-Beiträge der Versicherer;
+- a. Beiträge der Versicherer;
+- b. Vermögensüberschüsse von aufgelösten Versicherern deren Vermögen und Versichertenbestand nicht durch Vertrag auf einen anderen Versicherer übertragen worden sind;
+- c. Mehreinnahmen, die aus der Überprüfung der Wirtschaftlichkeit von Arzneimitteln der Spezialitätenliste resultieren und von den Pharmaunternehmen an die gemeinsame Einrichtung zurückerstattet werden;
+- d. mittels Rückgriff durchgesetzte Ansprüche (Art. 52 Abs. 4).
 
-b.
-
-Vermögensüberschüsse von aufgelösten Versicherern deren Vermögen und
-Versichertenbestand nicht durch Vertrag auf einen anderen Versicherer
-übertragen worden sind;
-
-c.
-
-Mehreinnahmen, die aus der Überprüfung der Wirtschaftlichkeit von Arzneimitteln der Spezialitätenliste resultieren und von den Pharmaunternehmen
-an die gemeinsame Einrichtung zurückerstattet werden;
-
-d.
-
-mittels Rückgriff durchgesetzte Ansprüche (Art. 52 Abs. 4).
-
-Art. 49
-
-Höhe des Insolvenzfonds
+###### Art. 49 Höhe des Insolvenzfonds
 
 Die gemeinsame Einrichtung setzt die Höhe des Insolvenzfonds fest.
-Art. 50
 
-Insolvenz
+###### Art. 50 Insolvenz
 
-1 Die Insolvenz eines Versicherers ist gegeben, wenn über ihn der Konkurs eröffnet
+<sup>1</sup> Die Insolvenz eines Versicherers ist gegeben, wenn über ihn der Konkurs eröffnet worden ist oder er sonst in absehbarer Zeit nicht mehr in der Lage sein wird, den finanziellen Verpflichtungen nachzukommen.
 
-worden ist oder er sonst in absehbarer Zeit nicht mehr in der Lage sein wird, den
-finanziellen Verpflichtungen nachzukommen.
-2 Die Aufsichtsbehörde stellt auf Antrag des Versicherers, auf Antrag der gemein-
+<sup>2</sup> Die Aufsichtsbehörde stellt auf Antrag des Versicherers, auf Antrag der gemeinsamen Einrichtung oder von Amtes wegen die Insolvenz des Versicherers formell fest. Gleichzeitig legt sie den Beginn der Leistungspflicht des Insolvenzfonds fest und informiert die gemeinsame Einrichtung.
 
-samen Einrichtung oder von Amtes wegen die Insolvenz des Versicherers formell
-fest. Gleichzeitig legt sie den Beginn der Leistungspflicht des Insolvenzfonds fest
-und informiert die gemeinsame Einrichtung.
+###### Art. 51 Art und Umfang der Leistungsübernahme
 
-29
+<sup>1</sup>
 
-18
+Die gemeinsame Einrichtung übernimmt zulasten des Insolvenzfonds den Betrag, der dem insolventen Versicherer für die Bezahlung der gesetzlichen Leistungen fehlt. Diese umfassen:
 
-SR 832.10
+- a. die Kosten für die Leistungen der obligatorischen Krankenpflegeversicherung;
+- b. die Leistungen der freiwilligen Taggeldversicherung;
+- c.[^30] die Risikoabgaben nach Artikel 16 Absatz 1 KVG[^31];
+- d. die mit der Gewährung der Leistungen nach den Buchstaben a–c verbundenen Verwaltungskosten.
 
-Krankenversicherungsaufsichtsgesetz
+<sup>2</sup> Die gemeinsame Einrichtung legt im Einzelfall die zweckmässige Art der Leistungsbearbeitung fest.
 
-Art. 51
+<sup>3</sup> Sie meldet die Höhe der vom Insolvenzfonds übernommenen Leistungen bei der Liquidations- oder Konkursverwaltung fortlaufend an. Die gemeldeten Leistungen werden als Liquidations- oder Konkursforderungen behandelt.
 
-832.12
+## 3. Abschnitt: Rückgriff
 
-Art und Umfang der Leistungsübernahme
+###### Art. 52
 
-1 Die gemeinsame Einrichtung übernimmt zulasten des Insolvenzfonds den Betrag,
+<sup>1</sup> Gegenüber einem haftbaren Organ oder einer Drittperson, die für die Insolvenz des Versicherers haftet, tritt die gemeinsame Einrichtung bis zur Höhe der vom Insolvenzfonds übernommenen gesetzlichen Leistungen in die Ansprüche des insolventen Versicherers ein. Sie gibt ihre Forderungen im Konkurs ein.
 
-der dem insolventen Versicherer für die Bezahlung der gesetzlichen Leistungen
-fehlt. Diese umfassen:
-a.
+<sup>2</sup> Mehrere Haftpflichtige haften für die Rückgriffsansprüche der gemeinsamen Einrichtung solidarisch.
 
-die Kosten für die Leistungen der obligatorischen Krankenpflegeversicherung;
+<sup>3</sup> Auf die übergegangenen Ansprüche sind die gleichen Verjährungsfristen anwendbar, wie sie gegenüber dem Versicherer anwendbar waren. Für den Rückgriffsanspruch der gemeinsamen Einrichtung beginnen die Verjährungsfristen erst mit Kenntnis der Leistungspflicht und der ersatzpflichtigen Person zu laufen.
 
-b.
+<sup>4</sup> Das Ergebnis dient nach Abzug der Inkassokosten zur Deckung des vom Insolvenzfonds nach Artikel 51 übernommenen Betrags. Der Überschuss fällt in die Konkursmasse.
 
-die Leistungen der freiwilligen Taggeldversicherung;
+<sup>5</sup> Die Ansprüche, die nicht auf die gemeinsame Einrichtung übergehen, bleiben der Konkursmasse gewahrt.
 
-c.
+# 8. Kapitel: Strafbestimmungen
 
-die Abgaben in den Risikoausgleich nach Ziffer 2 Absatz 1 der Übergangsbestimmungen zur Änderung vom 21. Dezember 200730 des KVG31 (Risikoausgleich);
+###### Art. 53 Vergehen
 
-d.
+<sup>1</sup>
 
-die mit der Gewährung der Leistungen nach den Buchstaben a–c verbundenen Verwaltungskosten.
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-2 Die gemeinsame Einrichtung legt im Einzelfall die zweckmässige Art der Leis-
+- a. ohne Bewilligung die soziale Krankenversicherung oder die Rückversicherung nach diesem Gesetz betreibt;
+- b. aus dem gebundenen Vermögen der sozialen Krankenversicherung Werte ausscheidet oder dem gebundenen Vermögen belastet, sodass der Sollbetrag nicht mehr gedeckt ist;
+- c. andere Handlungen vornimmt, welche die Sicherheit der Werte des gebundenen Vermögens der sozialen Krankenversicherung vermindern.
 
-tungsbearbeitung fest.
-3 Sie meldet die Höhe der vom Insolvenzfonds übernommenen Leistungen bei der
+<sup>2</sup> Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
 
-Liquidations- oder Konkursverwaltung fortlaufend an. Die gemeldeten Leistungen
-werden als Liquidations- oder Konkursforderungen behandelt.
+###### Art. 54 Übertretungen
 
-3. Abschnitt: Rückgriff
-Art. 52
-1 Gegenüber einem haftbaren Organ oder einer Drittperson, die für die Insolvenz des
+<sup>1</sup>
 
-Versicherers haftet, tritt die gemeinsame Einrichtung bis zur Höhe der vom Insolvenzfonds übernommenen gesetzlichen Leistungen in die Ansprüche des insolventen
-Versicherers ein. Sie gibt ihre Forderungen im Konkurs ein.
-2 Mehrere
+Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
-Haftpflichtige haften für die Rückgriffsansprüche der gemeinsamen
-Einrichtung solidarisch.
+- a. gegen eine Pflicht nach Artikel 8, 9, 10 oder 35 verstösst;
+- b. in Verletzung der Auskunftspflicht oder der Mitteilungspflicht nach diesem Gesetz unwahre Auskunft erteilt oder die Auskunft verweigert;
+- c. die nach Artikel 13 vorgesehenen Rückstellungen nicht bildet;
+- d. als Durchführungsorgan im Sinne dieses Gesetzes seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht;
+- e. sich einer von der Aufsichtsbehörde angeordneten Kontrolle widersetzt oder diese auf eine andere Weise verunmöglicht;
+- f. sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG[^32] und nach Artikel 82 KVG[^33] entzieht;
+- g. gegen das Verbot nach Artikel 62 Absatz 2<sup>bis</sup> oder Artikel 64 Absatz 8 KVG verstösst.
 
-3 Auf die übergegangenen Ansprüche sind die gleichen Verjährungsfristen anwend-
+<sup>2</sup> Wer in den Fällen nach Absatz 1 fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
 
-bar, wie sie gegenüber dem Versicherer anwendbar waren. Für den Rückgriffsanspruch der gemeinsamen Einrichtung beginnen die Verjährungsfristen erst mit
-Kenntnis der Leistungspflicht und der ersatzpflichtigen Person zu laufen.
-4 Das Ergebnis dient nach Abzug der Inkassokosten zur Deckung des vom Insol-
+<sup>3</sup>
 
-venzfonds nach Artikel 51 übernommenen Betrags. Der Überschuss fällt in die
-Konkursmasse.
-5 Die Ansprüche, die nicht auf die gemeinsame Einrichtung übergehen, bleiben der
+Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
-Konkursmasse gewahrt.
+- a. einer rechtskräftigen Verfügung der Aufsichtsbehörde oder einem Entscheid der Rechtsmittelinstanzen nicht Folge leistet oder zuwiderhandelt;
+- b. die Durchsetzung der Versicherungspflicht nach den Artikeln 4, 4*a*, 5 und 7 KVG erschwert;
+- c. Vorschriften über das Finanzierungsverfahren und die Rechnungslegung verletzt;
+- d. Vorschriften über die Leistungsvergütung nach Artikel 34 Absatz 1 KVG verletzt;
+- e. Vorschriften über die Kostenbeteiligung nach Artikel 64 KVG verletzt;
+- f. Vorschriften über die Prämien der Versicherten nach den Artikeln 61–63 KVG verletzt;
+- g. den Geschäftsbericht nicht innerhalb der gesetzlichen Frist einreicht.
 
-30
-31
+<sup>4</sup> Wer in den Fällen nach Absatz 3 Buchstaben b–f fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.
 
-AS 2009 4755
-SR 832.10
+<sup>5</sup> Haben die Aufsichtsbehörde oder beauftragte Personen Auskünfte unter Mitwirkung einer Person erlangt, so dürfen diese in einem Strafverfahren gegen dieselbe Person nur verwendet werden, wenn die Person zustimmt oder die Auskünfte auch ohne ihre Mitwirkung hätten erlangt werden können.
 
-19
+###### Art. 55 Widerhandlung in Geschäftsbetrieben
 
-832.12
+Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden, wenn:
 
-Kranken- und Unfallversicherung
+- a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^34] über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
+- b. eine Busse von höchstens 20 000 Franken in Betracht fällt.
 
-8. Kapitel: Strafbestimmungen
-Art. 53
+# 9. Kapitel: Zuständige Aufsichtsbehörde
 
-Vergehen
+###### Art. 56
 
-1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
-
-a.
-
-ohne Bewilligung die soziale Krankenversicherung oder die Rückversicherung nach diesem Gesetz betreibt;
-
-b.
-
-aus dem gebundenen Vermögen der sozialen Krankenversicherung Werte
-ausscheidet oder dem gebundenen Vermögen belastet, sodass der Sollbetrag
-nicht mehr gedeckt ist;
-
-c.
-
-andere Handlungen vornimmt, welche die Sicherheit der Werte des gebundenen Vermögens der sozialen Krankenversicherung vermindern.
-
-2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
-
-Art. 54
-
-Übertretungen
-
-1 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
-
-a.
-
-gegen eine Pflicht nach Artikel 8, 9, 10 oder 35 verstösst;
-
-b.
-
-in Verletzung der Auskunftspflicht oder der Mitteilungspflicht nach diesem
-Gesetz unwahre Auskunft erteilt oder die Auskunft verweigert;
-
-c.
-
-die nach Artikel 13 vorgesehenen Rückstellungen nicht bildet;
-
-d.
-
-als Durchführungsorgan im Sinne dieses Gesetzes seine Pflichten, namentlich die Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter,
-zum eigenen Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht;
-
-e.
-
-sich einer von der Aufsichtsbehörde angeordneten Kontrolle widersetzt oder
-diese auf eine andere Weise verunmöglicht;
-
-f.
-
-sich der Pflicht zur Amts- und Verwaltungshilfe nach Artikel 32 ATSG32
-und nach Artikel 82 KVG33 entzieht;
-
-g.
-
-gegen das Verbot nach Artikel 62 Absatz 2bis oder Artikel 64 Absatz 8 KVG
-verstösst.
-
-2 Wer in den Fällen nach Absatz 1 fahrlässig handelt, wird mit Busse bis zu 150 000
-
-Franken bestraft.
-3 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
-
-32
-33
-
-20
-
-a.
-
-einer rechtskräftigen Verfügung der Aufsichtsbehörde oder einem Entscheid
-der Rechtsmittelinstanzen nicht Folge leistet oder zuwiderhandelt;
-
-b.
-
-die Durchsetzung der Versicherungspflicht nach den Artikeln 4, 4a, 5 und 7
-KVG erschwert;
-
-c.
-
-Vorschriften über das Finanzierungsverfahren und die Rechnungslegung
-verletzt;
-SR 830.1
-SR 832.10
-
-Krankenversicherungsaufsichtsgesetz
-
-d.
-
-832.12
-
-Vorschriften über die Leistungsvergütung nach Artikel 34 Absatz 1 KVG
-verletzt;
-
-e.
-
-Vorschriften über die Kostenbeteiligung nach Artikel 64 KVG verletzt;
-
-f.
-
-Vorschriften über die Prämien der Versicherten nach den Artikeln 61–63
-KVG verletzt;
-
-g.
-
-den Geschäftsbericht nicht innerhalb der gesetzlichen Frist einreicht.
-
-4 Wer in den Fällen nach Absatz 3 Buchstaben b–f fahrlässig handelt, wird mit
-
-Busse bis zu 20 000 Franken bestraft.
-5 Haben die Aufsichtsbehörde oder beauftragte Personen Auskünfte unter Mitwir-
-
-kung einer Person erlangt, so dürfen diese in einem Strafverfahren gegen dieselbe
-Person nur verwendet werden, wenn die Person zustimmt oder die Auskünfte auch
-ohne ihre Mitwirkung hätten erlangt werden können.
-Art. 55
-
-Widerhandlung in Geschäftsbetrieben
-
-Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer
-Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden, wenn:
-a.
-
-die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom
-22. März 197434 über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
-
-b.
-
-eine Busse von höchstens 20 000 Franken in Betracht fällt.
-
-9. Kapitel: Zuständige Aufsichtsbehörde
-Art. 56
 Das Bundesamt für Gesundheit übt die Aufsicht nach diesem Gesetz aus.
 
-10. Kapitel: Schlussbestimmungen
-Art. 57
+# 10. Kapitel: Schlussbestimmungen
 
-Vollzug
+###### Art. 57 Vollzug
 
 Der Bundesrat vollzieht dieses Gesetz. Er erlässt die Ausführungsbestimmungen.
-Art. 58
 
-Änderung anderer Erlasse
+###### Art. 58 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse wird im Anhang geregelt.
 
-34
+###### Art. 59 Übergangsbestimmungen
 
-SR 313.0
+<sup>1</sup>
 
-21
+Die Versicherer müssen bis spätestens zwei Jahre nach Inkrafttreten dieses Gesetzes:
 
-832.12
-Art. 59
+- a. über einen Geschäftsplan nach Artikel 7 Absatz 2 Buchstaben a–f und i–p verfügen und diesen der Aufsichtsbehörde einreichen;
+- b. die Ansprüche aus Versicherungsverhältnissen und Rückversicherungsverträgen durch ein gebundenes Vermögen der sozialen Krankenversicherung nach Artikel 15 sicherstellen;
+- c. über ein Risikomanagement nach Artikel 22 verfügen;
+- d. über eine interne Revisionsstelle nach Artikel 23 verfügen.
 
-Kranken- und Unfallversicherung
+<sup>2</sup>
 
-Übergangsbestimmungen
+Sie müssen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes:
 
-1 Die Versicherer müssen bis spätestens zwei Jahre nach Inkrafttreten dieses Geset-
+- a. die Anforderungen im Zusammenhang mit der Übertragung von Aufgaben nach Artikel 6 erfüllen;
+- b. Gewähr für einwandfreie Geschäftstätigkeit nach Artikel 20 bieten.
 
-zes:
-a.
+###### Art. 60 Koordination mit der Änderung vom 21. März 2014 des KVG
 
-über einen Geschäftsplan nach Artikel 7 Absatz 2 Buchstaben a–f und i–p
-verfügen und diesen der Aufsichtsbehörde einreichen;
+*Unabhängig davon, ob zuerst die Änderung vom 21. März 2014*[^35]*des KVG*[^36]*oder das vorliegende Gesetz in Kraft tritt, lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgende Besti**m**mung wie folgt:*
 
-b.
+…[^37]
 
-die Ansprüche aus Versicherungsverhältnissen und Rückversicherungsverträgen durch ein gebundenes Vermögen der sozialen Krankenversicherung
-nach Artikel 15 sicherstellen;
+###### Art. 61 Referendum und Inkrafttreten
 
-c.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-über ein Risikomanagement nach Artikel 22 verfügen;
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-d.
+Datum des Inkrafttretens: 1. Januar 2016[^38]
 
-über eine interne Revisionsstelle nach Artikel 23 verfügen.
-
-2 Sie müssen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes:
-
-a.
-
-die Anforderungen im Zusammenhang mit der Übertragung von Aufgaben
-nach Artikel 6 erfüllen;
-
-b.
-
-Gewähr für einwandfreie Geschäftstätigkeit nach Artikel 20 bieten.
-
-Art. 60
-
-Koordination mit der Änderung vom 21. März 2014 des KVG
-
-Unabhängig davon, ob zuerst die Änderung vom 21. März 201435 des KVG36 oder
-das vorliegende Gesetz in Kraft tritt, lautet mit Inkrafttreten des später in Kraft
-tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgende Bestimmung wie folgt:
-Art. 51 Abs. 1 Bst. c
-1 Die gemeinsame Einrichtung übernimmt zulasten des Insolvenzfonds den Betrag,
-
-der dem insolventen Versicherer für die Bezahlung der gesetzlichen Leistungen
-fehlt. Diese umfassen:
-c. die Risikoabgaben nach Artikel 16 Absatz 1 KVG37;
-Art. 61
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 201638
-
-35
-36
-37
-38
-
-22
-
-AS 2014 3345
-SR 832.10
-SR 832.10
-BRB vom 18. November 2015
-
-Krankenversicherungsaufsichtsgesetz
-
-832.12
 Anhang
+
 (Art. 58)
 
-Änderung anderer Erlasse
+# Änderung anderer Erlasse
+
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…39
 
-39
+…[^39]
 
-Die Änderungen können unter AS 2015 5137 konsultiert werden.
-
-23
-
-832.12
-
-24
-
-Kranken- und Unfallversicherung
+[^1]: SR 101
+[^2]: BBl 2012 1941
+[^3]: SR 961.01
+[^4]: SR 832.10
+[^5]: SR 832.10
+[^6]: SR 221.229.1
+[^7]: SR 832.20
+[^8]: SR 961.01
+[^9]: SR 832.10
+[^10]: SR 830.1
+[^11]: SR 832.10
+[^12]: SR 221.301
+[^13]: SR 251
+[^14]: SR 221.301
+[^15]: SR 832.10
+[^16]: SR 220
+[^17]: SR 220
+[^18]: SR 221.302
+[^19]: SR 832.10
+[^20]: SR 220
+[^21]: SR 961.01
+[^22]: SR 961.01
+[^23]: SR 832.10
+[^24]: SR 961.01
+[^25]: SR 830.1
+[^26]: SR 830.1
+[^27]: SR 832.10
+[^28]: SR 281.1
+[^29]: SR 832.10
+[^30]: Fassung gemäss Art. 60, in Kraft seit 1. Jan. 2017.
+[^31]: SR 832.10
+[^32]: SR 830.1
+[^33]: SR 832.10
+[^34]: SR 313.0
+[^35]: AS 2014 3345
+[^36]: SR 832.10
+[^37]: Art. 51 Abs. 1 Bst. c eingefügt hiervor.
+[^38]: BRB vom 18. November 2015
+[^39]: Die Änderungen können unter AS 2015 5137 konsultiert werden.
