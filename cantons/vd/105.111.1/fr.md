@@ -3,61 +3,39 @@ jurisdiction: "VD"
 number: "105.111.1"
 title: "ARRÊTÉ Sceau du préfet, sous-préfets, tribunaux et municipalités"
 lang: "fr"
-version: "1803-04-14"
-source: "https://www.lexfind.ch/tolv/116177/fr"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/105.111.1?id=9c83265d-36b3-43d9-be71-238e9f52c8e6"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21222"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 23.04.1803, entrée en vigueur le 14.04.1803 - Etat au 01.04.2004 (en vigueur)
-
 ARRÊTÉ
-Sceau du préfet, sous-préfets, tribunaux et municipalités
-(ASC)
 
-105.111.1
+Sceau du préfet, sous-préfets, tribunaux et municipalités
+
+(ASC)
 
 du 23 avril 1803
 
-LE PETIT CONSEIL DU CANTON DE VAUD
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+
+vu la loi fédérale du 21 juin 2013 sur la protection des armoiries de la Suisse et des autres signes publics
+
+vu le décret du 16 avril 1803 Sceau et couleurs du Canton de Vaud
 
 arrête
-1
 
-1.
-2.
-3.
+###### Art. 1[^1]
 
-Le préfet, les sous-préfets, les tribunaux et les municipalités du canton auront un sceau dont l'empreinte sera
-conforme à celle du sceau décrété par le Grand Conseil.
-Le nom de l'autorité ne sera pas indiqué, mais le sceau sera disposé de manière à pouvoir l'y graver dans la
-suite.
-Le préfet est chargé de la notification du présent arrêté.
+<sup>1</sup> Les départements et services, les préfets, les tribunaux et les autorités communales du canton auront un sceau dont l'empreinte sera conforme à celle du sceau décrété par le Grand Conseil.
 
-Tableau des modifications ( ASC )
+###### Art. 2
 
-105.111.1
+<sup>1</sup> Le nom de l'autorité ne sera pas indiqué, mais le sceau sera disposé de manière à pouvoir l'y graver dans la suite.
 
-en vigueur
-Etat au 01.04.2004
+###### Art. 3[^2]
 
-Arrêté Sceau du préfet, sous-préfets, tribunaux et
-municipalités (ASC)
-du 23.04.1803
+<sup>1</sup> La Chancellerie d'Etat est chargée de l'exécution du présent arrêté.
 
-(RA/FAO 1803 69)
-
-ev le 14.04.1803
-
-(RA/FAO 1803 69)
-
-105.111.1
-
-Tableau des commentaires (ASC)
-
-lien vers acte en vigueur
-
-Arrêté Sceau du préfet, sous-préfets, tribunaux et municipalités (ASC)
-du 23.04.1803
-
-en vigueur
+[^1]: Historique: Modif. 1 du 21.12.2016 (Modification Art. 1; entrée en vigueur au 01.01.2017)
+[^2]: Historique: Modif. 1 du 21.12.2016 (Modification Art. 3; entrée en vigueur au 01.01.2017)
