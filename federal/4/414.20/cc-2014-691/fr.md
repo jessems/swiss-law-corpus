@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Loi fédérale du 30 septembre 2011 sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles (Loi sur l'encouragement et la coordination des hautes écoles, LEHE)"
 short: "LEHE"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20150101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 sur l’encouragement des hautes écoles et la coordination
 dans le domaine suisse des hautes écoles*
 (Loi sur l’encouragement et la coordination des hautes écoles, LEHE)
-du 30 septembre 2011 (Etat le 1er janvier 2015)
+du 30 septembre 2011 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 63a, 64, al. 2, 66, al. 1, et 95, al. 1, de la Constitution1,
@@ -145,8 +145,8 @@ des hautes écoles et celles proposées par les prestataires de la formation pro
 
 Art. 4
 
-Tâches et compétences de la Confédération dans le domaine
-des hautes écoles
+Tâches et compétences de la Confédération dans le domaine des
+hautes écoles
 
 1 La Confédération dirige la coordination des activités communes de la Confédéra-
 
@@ -895,17 +895,217 @@ services qu’ils fournissent.
 
 soumis à l’approbation du Conseil des hautes écoles.
 
-Chapitre 6
+Chapitre 67
+Coordination de la politique des hautes écoles à l’échelle nationale et
+répartition des tâches
+Art. 36
 
-…
+Principes
 
-Art. 36 à 407
+1 Dans le cadre de la Conférence suisse des hautes écoles, la Confédération établit
 
-Chapitre 7
+conjointement avec les cantons une coordination de la politique des hautes écoles à
+l’échelle nationale et une répartition des tâches dans les domaines particulièrement
+onéreux; elle respecte l’autonomie des hautes écoles et la spécificité des missions
+des hautes écoles universitaires, des hautes écoles spécialisées et des hautes écoles
+pédagogiques.
+2 La coordination comporte les éléments suivants:
 
-…
+a.
 
-Art. 41 à 448
+la définition de priorités découlant des objectifs communs énoncés à l’art. 3,
+let. a à g, et des mesures transversales nécessaires à cet égard;
+
+b.
+
+une planification financière à l’échelle nationale, notamment dans la perspective d’une harmonisation entre les contributions fédérales et cantonales et
+l’apport financier des collectivités responsables.
+
+3 La répartition des tâches dans les domaines particulièrement onéreux vise à distri-
+
+buer de manière efficace et appropriée les priorités de la formation et de la recherche
+dans le domaine des hautes écoles.
+Art. 37
+
+Au niveau des hautes écoles
+
+1 Les hautes écoles et les autres institutions du domaine des hautes écoles établissent
+
+une planification pluriannuelle en matière de financement et de développement.
+Celle-ci indique les objectifs et les priorités des institutions ainsi que les besoins
+financiers qui en découlent.
+2 Les hautes écoles, les autres institutions du domaine des hautes écoles et les collec-
+
+tivités responsables observent les décisions de la Conférence suisse des hautes
+écoles et les recommandations de la Conférence des recteurs des hautes écoles
+suisses.
+
+7
+
+En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
+
+13
+
+414.20
+Art. 38
+
+Haute école
+
+Au niveau de la Conférence des recteurs des hautes écoles suisses
+
+1 La Conférence des recteurs des hautes écoles suisses propose à la Conférence
+
+suisse des hautes écoles un projet de coordination de la politique des hautes écoles à
+l’échelle nationale et de répartition des tâches dans les domaines particulièrement
+onéreux.
+2 Elle se fonde pour ce faire sur la planification des hautes écoles et des autres institutions du domaine des hautes écoles en matière de financement et de développement et respecte:
+
+a.
+
+les décisions prises par la Conférence suisse des hautes écoles;
+
+b.
+
+les planifications financières de la Confédération et des cantons.
+
+3 Elle établit les besoins de coordination entre les hautes écoles pour la période
+
+considérée et prend les mesures appropriées.
+Art. 39
+
+Au niveau de la Conférence des hautes écoles
+
+1 Le Conseil des hautes écoles adopte la coordination de la politique des hautes
+
+écoles à l’échelle nationale et la répartition des tâches dans les domaines particulièrement onéreux et définit les priorités et les mesures transversales nécessaires à leur
+mise en œuvre à la lumière des objectifs communs.
+2 Il fait périodiquement une estimation des moyens financiers nécessaires à la réali-
+
+sation des objectifs à l’attention des autorités fédérales et cantonales.
+3 Il peut prévoir des mesures en faveur de la mise en place d’offres d’enseignement
+
+relevant d’un intérêt national mais insuffisamment couvertes par les offres existantes
+des hautes écoles.
+Art. 40
+
+Répartition des tâches dans les domaines particulièrement onéreux
+
+1 Sur proposition de la Conférence des recteurs des hautes écoles suisses, le Conseil
+
+des hautes écoles définit les domaines particulièrement onéreux et décide de la
+répartition des tâches dans ces domaines.
+2 Pour identifier les domaines particulièrement onéreux, les charges d’un domaine
+
+d’études ou d’une discipline en particulier sont mises en relation avec les charges de
+l’ensemble du domaine des hautes écoles. Un domaine d’études sera réputé particulièrement onéreux si ses charges représentent une proportion importante des charges
+globales du domaine suisse des hautes écoles.
+3 Si une collectivité responsable ne respecte pas les décisions visées à l’al. 1, les
+
+contributions fédérales allouées en vertu de la présente loi peuvent être réduites ou
+supprimées.
+
+14
+
+L sur l’encouragement et la coordination des hautes écoles
+
+414.20
+
+Chapitre 78 Financement
+Section 1
+Principes
+Art. 41
+1 La Confédération et les cantons garantissent que les pouvoirs publics fournissent
+
+au domaine des hautes écoles des fonds suffisants pour assurer un enseignement et
+une recherche de qualité.
+2 Ils
+
+participent au financement des hautes écoles et des autres institutions du
+domaine des hautes écoles et appliquent pour ce faire des principes de financement
+uniformes.
+
+3 Ils veillent à ce que les contributions publiques soient utilisées de manière écono-
+
+mique et efficace.
+4 Les hautes écoles et les autres institutions du domaine des hautes écoles s’efforcent
+
+d’obtenir des fonds de tiers appropriés.
+
+Section 2
+
+Détermination des fonds publics nécessaires
+
+Art. 42
+
+Procédure
+
+1 Le Conseil des hautes écoles détermine les fonds publics nécessaires au finance-
+
+ment des hautes écoles et des autres institutions du domaine des hautes écoles pour
+chaque période de financement.
+2 Il se fonde notamment sur les éléments suivants:
+
+a.
+
+les résultats statistiques pertinents de l’Office fédéral de la statistique;
+
+b.
+
+la comptabilité analytique des hautes écoles et des autres institutions du
+domaine des hautes écoles;
+
+c.
+
+les plans de financement et de développement des hautes écoles et des autres
+institutions du domaine des hautes écoles;
+
+d.
+
+les coûts de référence;
+
+e.
+
+les prévisions concernant les effectifs d’étudiants;
+
+f.
+
+la coordination de la politique des hautes écoles à l’échelle nationale.
+
+Art. 43
+
+Cadre financier
+
+La Conférence plénière définit, dans le cadre des planifications financières de la
+Confédération et des cantons, le cadre financier applicable à chaque période de
+financement; elle consulte préalablement la Conférence des recteurs des hautes
+écoles suisses.
+
+8
+
+En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
+
+15
+
+414.20
+
+Haute école
+
+Art. 44
+
+Coûts de référence
+
+1 Les coûts de référence sont les dépenses par étudiant nécessaires à un enseigne-
+
+ment de qualité.
+2 Les coûts de référence sont calculés sur la base des coûts moyens de l’enseigne-
+
+ment tels qu’ils ressortent de la comptabilité analytique des hautes écoles.
+3 Les valeurs de base sont adaptées de sorte que les contributions publiques couvrent
+
+le financement d’un enseignement de qualité et de la recherche qui va de pair. Les
+spécificités des hautes écoles universitaires, des hautes écoles spécialisées et de leurs
+domaines d’études et disciplines sont prises en compte.
+4 La Conférence plénière fixe les coûts de référence et les examine périodiquement.
 
 Chapitre 8
 Section 1
@@ -955,18 +1155,6 @@ nationale adoptée par le Conseil des hautes écoles.
 
 3 Un enseignement est réputé public s’il remplit les conditions suivantes:
 
-7
-8
-
-En vigueur dès le 1er janv. 2017; voir art. 81, al. 3 (RO 2014 4103).
-En vigueur dès le 1er janv. 2017; voir art. 81, al. 3 (RO 2014 4103).
-
-13
-
-414.20
-
-Haute école
-
 a.
 
 il répond à un besoin public;
@@ -987,10 +1175,421 @@ Décision
 1 Le Conseil fédéral décide du droit aux contributions des hautes écoles et des autres
 
 institutions du domaine des hautes écoles.
+16
+
+L sur l’encouragement et la coordination des hautes écoles
+
+414.20
+
 2 Il consulte au préalable la Conférence plénière.
 
-Section 2 à 59
-Art. 47 à 61
+Section 29
+
+Types de contributions et financement
+
+Art. 47
+
+Types de contributions
+
+1 Dans les limites des crédits autorisés, la Confédération octroie sous les formes
+
+suivantes des aides financières aux universités, aux hautes écoles spécialisées et aux
+autres institutions cantonales du domaine des hautes écoles ayant droit aux contributions:
+a.
+
+contributions de base;
+
+b.
+
+contributions d’investissements et participations aux frais locatifs;
+
+c.
+
+contributions liées à des projets.
+
+2 Les hautes écoles pédagogiques ont uniquement droit à des contributions liées à
+
+des projets.
+3 La Confédération peut allouer des aides financières sous la forme de contributions
+
+pour des infrastructures communes des hautes écoles et des autres institutions du
+domaine des hautes écoles lorsque ces infrastructures répondent à des besoins
+d’importance nationale. Les contributions couvrent 50 % au plus des frais d’exploitation.
+Art. 48
+
+Ouverture des crédits
+
+1 L’Assemblée
+
+fédérale alloue les moyens financiers destinés aux contributions
+fédérales par des plafonds de dépenses et des crédits d’engagement pluriannuels.
+
+2 Elle fixe dans un arrêté fédéral simple:
+
+a.
+
+un plafond de dépenses pour les contributions de base aux universités et à
+d’autres institutions du domaine des hautes écoles;
+
+b.
+
+un plafond de dépenses pour les contributions de base aux hautes écoles spécialisées et à d’autres institutions du domaine des hautes écoles.
+
+3 Les plafonds de dépenses sont fixés de manière à ce que les crédits de paiement
+
+annuels garantissent les taux de financement.
+4 L’Assemblée fédérale ouvre par voie d’arrêté fédéral simple:
+
+9
+
+a.
+
+un crédit d’engagement pour les contributions d’investissements, les participations aux frais locatifs et les contributions pour les infrastructures communes des hautes écoles et des autres institutions du domaine des hautes
+écoles;
+
+b.
+
+un crédit d’engagement pour les contributions liées à des projets.
+
+En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
+
+17
+
+414.20
+
+Haute école
+
+Section 310
+
+Contributions de base
+
+Art. 49
+
+Affectation
+
+Les contributions de base sont allouées à titre de participation aux frais d’exploitation.
+Art. 5011
+Art. 51
+
+Principes de calcul
+
+1 L’enveloppe financière annuelle est répartie entre les ayants droit principalement
+
+en fonction de leurs prestations d’enseignement et de recherche.
+2 Les contributions pour l’enseignement sont calculées en fonction des coûts de
+
+référence. Les critères suivants sont pris en considération:
+a.
+
+le nombre d’étudiants;
+
+b.
+
+le nombre de diplômes;
+
+c.
+
+la durée moyenne des études;
+
+d.
+
+les taux d’encadrement;
+
+e.
+
+la répartition des étudiants par discipline ou par domaine d’études;
+
+f.
+
+la qualité de la formation.
+
+3 Les contributions pour la recherche sont calculées en tenant compte des éléments
+
+suivants:
+a.
+
+les prestations en matière de recherche;
+
+b.
+
+les fonds de tiers, notamment du Fonds national suisse, des programmes de
+recherche de l’Union européenne, de la Commission pour la technologie et
+l’innovation et d’autres sources publiques ou privées.
+
+4 Dix pour cent au plus de l’enveloppe financière annuelle sont alloués aux ayants
+
+droit en fonction de la proportion d’étudiants étrangers inscrits chez eux par rapport
+au nombre total d’étudiants étrangers inscrits dans les hautes écoles suisses.
+5 Le Conseil fédéral fixe les contributions visées aux al. 2 à 4 ainsi que la combinai-
+
+son et la pondération des critères de calcul. Il procède de sorte que ces derniers
+contribuent à la réalisation des objectifs énoncés à l’art. 3. Il tient compte à cet effet
+des critères suivants:
+
+10
+11
+
+18
+
+a.
+
+les groupes de disciplines ou de domaines d’études définis par la Conférence
+plénière en vertu de la convention de coopération, leur pondération et la durée maximale des études;
+
+b.
+
+les spécificités des hautes écoles universitaires, des hautes écoles spécialisées et de leurs domaines d’études respectifs.
+
+En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
+En vigueur depuis le 1er janv. 2020.
+
+L sur l’encouragement et la coordination des hautes écoles
+
+414.20
+
+6 Le Conseil fédéral examine périodiquement les critères.
+7 Il édicte les dispositions d’exécution nécessaires au calcul des contributions.
+8 Il consulte au préalable la Conférence plénière.
+
+Art. 52
+
+Décision
+
+1 Le département compétent décide de l’octroi des contributions de base.
+2 Il peut déléguer la décision à l’office compétent.
+
+Art. 53
+
+Contributions fixes aux institutions du domaine des hautes écoles
+
+1 L’office compétent peut donner des mandats de prestations ou conclure des con-
+
+ventions de prestations avec les institutions du domaine des hautes écoles ayant droit
+aux contributions qui ne sont pas des hautes écoles et leur allouer une contribution
+fixe aux frais d’exploitation en lieu et place d’une contribution de base au sens des
+art. 50 à 52.
+2 La contribution fixe ne peut dépasser 45 % des frais d’exploitation.
+3 En vertu de la convention de coopération, le Conseil des hautes écoles édicte des
+
+principes relatifs à l’octroi de contributions fixes.
+
+Section 412
+Contributions d’investissements et participations aux frais locatifs
+Art. 54
+
+Affectation et exceptions
+
+1 Les contributions d’investissements et les participations aux frais locatifs sont
+
+allouées pour l’achat, l’usage à long terme, la construction et la transformation de
+bâtiments destinés à l’enseignement, à la recherche ou à d’autres services des hautes
+écoles.
+2 Ne donnent pas droit à une contribution:
+
+a.
+
+l’acquisition et l’équipement de terrains;
+
+b.
+
+l’entretien des bâtiments;
+
+c.
+
+les taxes, les amortissements et les intérêts.
+
+3 Les cliniques universitaires n’ont pas droit aux contributions d’investissements et
+
+aux participations aux frais locatifs.
+Art. 55
+
+Conditions
+
+1 Les contributions d’investissements sont allouées pour les projets de construction
+
+qui remplissent les conditions suivantes:
+a.
+12
+
+le coût dépasse cinq millions de francs;
+En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
+
+19
+
+414.20
+
+Haute école
+
+b.
+
+ils répondent à une logique économique;
+
+c.
+
+ils satisfont aux principes de la répartition des tâches et de la coopération
+entre les hautes écoles;
+
+d.
+
+ils répondent à des normes strictes en matière de protection de l’environnement et de consommation d’énergie;
+
+e.
+
+ils sont adaptés aux besoins des personnes handicapées.
+
+2 Les participations aux frais locatifs sont allouées aux conditions suivantes:
+
+a.
+
+l’usage des locaux occasionne des coûts annuels récurrents supérieurs à
+300 000 francs;
+
+b.
+
+l’usage des locaux fait l’objet d’un contrat d’une durée minimale de cinq
+ans;
+
+c.
+
+l’usage des locaux se justifie sur le plan économique;
+
+d.
+
+l’usage des locaux est conforme aux exigences de la répartition des tâches et
+de la coopération entre les hautes écoles;
+
+e.
+
+les locaux répondent à des normes strictes en matière de protection de
+l’environnement et de consommation d’énergie;
+
+f.
+
+les locaux sont adaptés aux besoins des personnes handicapées.
+
+Art. 56
+
+Taux maximal
+
+La part financée par la Confédération ne peut dépasser 30 % des dépenses imputables.
+Art. 57
+
+Calcul
+
+1 Le Conseil fédéral règle le calcul des dépenses imputables. Il consulte au préalable
+
+le Conseil des hautes écoles.
+2 Il peut prévoir un mode de calcul forfaitaire, notamment des taux maximaux par
+
+mètre carré de surface utile.
+Art. 58
+
+Décision
+
+1 Le département compétent statue sur les demandes de contributions d’investisse-
+
+ments et de participations aux frais locatifs.
+2 Il peut déléguer la décision à l’office compétent.
+
+20
+
+L sur l’encouragement et la coordination des hautes écoles
+
+Section 513
+
+Contributions liées à des projets
+
+Art. 59
+
+Affectation et conditions
+
+414.20
+
+1 Des contributions liées à des projets pluriannuels peuvent être allouées pour des
+
+tâches présentant un intérêt dans le système des hautes écoles.
+2 Les tâches suivantes notamment sont réputées présenter un intérêt dans le système
+
+des hautes écoles:
+a.
+
+la création de centres de compétences d’importance nationale ou régionale
+soutenus conjointement par plusieurs hautes écoles ou autres institutions du
+domaine des hautes écoles;
+
+b.
+
+la réalisation de programmes d’excellence au niveau international;
+
+c.
+
+le développement des profils des hautes écoles et la répartition des tâches
+entre ces dernières;
+
+d.
+
+la promotion du plurilinguisme dans le domaine des langues nationales;
+
+e.
+
+la promotion de l’égalité des chances et de l’égalité dans les faits entre les
+hommes et les femmes;
+
+f.
+
+la promotion du développement durable dans l’intérêt des générations actuelles et futures;
+
+g.
+
+la promotion de la participation des étudiants.
+
+3 Les cantons, les hautes écoles et les autres institutions du domaine des hautes
+
+écoles participant aux projets fournissent une contribution appropriée.
+4 Les hautes écoles pédagogiques peuvent bénéficier de contributions liées à des
+
+projets à condition que plusieurs hautes écoles spécialisées ou hautes écoles universitaires participent au projet en question.
+Art. 60
+
+Bases de calcul et délai
+
+1 Les contributions liées à des projets sont calculées en fonction des coûts de planifi-
+
+cation, de réalisation et d’exploitation d’un projet.
+2 Elles sont de durée limitée.
+
+Art. 61
+
+Décision et convention de prestations
+
+1 Le Conseil des hautes écoles décide de l’octroi des contributions liées à des pro-
+
+jets.
+2 Sur la base de la décision du Conseil des hautes écoles, le département compétent
+
+passe une convention de prestations avec les bénéficiaires. La convention précise les
+éléments suivants:
+a.
+
+13
+
+les objectifs à atteindre;
+
+En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
+
+21
+
+414.20
+
+Haute école
+
+b.
+
+les formes du contrôle des résultats;
+
+c.
+
+les conséquences encourues si les objectifs ne sont pas atteints.
 
 Chapitre 9
 Protection des appellations et des titres, sanctions et voies de droit
@@ -1026,17 +1625,7 @@ d’une amende de 100 000 francs au plus s’il agit par négligence.
 
 2 La poursuite pénale incombe au canton où l’établissement a son siège.
 
-9
-
-14
-
-En vigueur dès le 1er janv. 2017; voir art. 81, al. 3 (RO 2014 4103).
-
-L sur l’encouragement et la coordination des hautes écoles
-
 Art. 64
-
-414.20
 
 Mesures administratives
 
@@ -1060,9 +1649,20 @@ le retrait de l’accréditation.
 
 3 Les mesures administratives des autorités de subventionnement de la Confédéra-
 
-tion sont régies par la loi du 5 octobre 1990 sur les subventions10, celles des cantons,
+tion sont régies par la loi du 5 octobre 1990 sur les subventions14, celles des cantons,
 par le concordat sur les hautes écoles.
+
+14
+
+22
+
+RS 616.1
+
+L sur l’encouragement et la coordination des hautes écoles
+
 Art. 65
+
+414.20
 
 Voies de droit
 
@@ -1100,16 +1700,8 @@ la participation à des programmes et à des projets d’encouragement internati
 
 des accords concernant les tâches suivantes:
 a.
-10
 
 le contrôle financier et l’audit;
-RS 616.1
-
-15
-
-414.20
-
-Haute école
 
 b.
 
@@ -1134,6 +1726,12 @@ l’adhésion à des organisations internationales.
 rence des recteurs des hautes écoles suisses participent à la préparation des traités.
 La convention de coopération règle la procédure.
 
+23
+
+414.20
+
+Haute école
+
 Chapitre 11 Dispositions finales
 Section 1
 Exécution
@@ -1150,7 +1748,7 @@ intercantonaux
 
 La déclaration de force obligatoire générale de conventions intercantonales dans le
 domaine des hautes écoles est régie par l’art. 14 de la loi fédérale du 3 octobre 2003
-sur la péréquation financière et la compensation des charges11.
+sur la péréquation financière et la compensation des charges15.
 Art. 69
 
 Evaluation
@@ -1178,17 +1776,7 @@ la capacité des diplômés à trouver un emploi et leur entrée en activité.
 
 2 Le Conseil fédéral consulte préalablement le Conseil des hautes écoles.
 
-11
-
-16
-
-RS 613.2
-
-L sur l’encouragement et la coordination des hautes écoles
-
 Art. 70
-
-414.20
 
 Constatation de l’équivalence de diplômes étrangers
 
@@ -1205,6 +1793,14 @@ Abrogation et modification du droit en vigueur
 Art. 71
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
+15
+
+24
+
+RS 613.2
+
+L sur l’encouragement et la coordination des hautes écoles
+
 Section 3
 
 Dispositions transitoires
@@ -1212,6 +1808,8 @@ Dispositions transitoires
 Art. 72
 
 Adaptation des taux de financement
+
+414.20
 
 1 Si le volume moyen annuel des contributions fédérales de base déterminées pour la
 
@@ -1250,17 +1848,15 @@ b.
 une maturité fédérale ou une maturité reconnue par la Confédération ainsi
 qu’une expérience du monde du travail d’un an au moins ayant donné au
 candidat des connaissances pratiques et théoriques dans une profession apparentée au domaine d’études choisi.
-17
-
-414.20
-
-Haute école
 
 3 Pour l’admission en cycle bachelor dans une haute école spécialisée dans les
 
 domaines d’études santé, travail social, musique, arts de la scène et autres arts,
 psychologie appliquée et linguistique appliquée, les décisions ci-après valables au
-31 août 200412 sont applicables:
+31 août 200416 sont applicables:
+
+16
+
 a.
 
 décision de l’assemblée plénière de la Conférence suisse des directeurs cantonaux de la santé pour la formation en santé dans le cadre des hautes écoles
@@ -1272,7 +1868,16 @@ décision de l’assemblée plénière de la Conférence des directeurs cantonau
 de l’instruction publique pour la formation en travail social dans le cadre des
 hautes écoles spécialisées;
 
+Non publiées au RO. Ces décisions peuvent être obtenues auprès de du Secrétariat d’Etat
+à la formation, à la recherche et à l’innovation (SEFRI), Einsteinstrasse 2, 3003 Berne et
+consultées sur le site www.sbfi.admin.ch
+
+25
+
+414.20
 c.
+
+Haute école
 
 décision de l’assemblée plénière de la Conférence des directeurs cantonaux
 de l’instruction publique pour les hautes écoles de musique, des arts de la
@@ -1315,26 +1920,8 @@ obtenir leur accréditation d’institution au plus tard dans les huit ans qui s
 l’entrée en vigueur de la présente loi.
 2 Le droit aux contributions fondé sur la loi du 8 octobre 1999 sur l’aide aux univer-
 
-sités13 et sur la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées14 est
+sités17 et sur la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées18 est
 acquis jusqu’à ce que le Conseil suisse d’accréditation statue sur l’accréditation des
-12
-
-13
-14
-
-18
-
-Non publiées au RO. Ces décisions peuvent être obtenues auprès de du Secrétariat d’Etat
-à la formation, à la recherche et à l’innovation (SEFRI), Einsteinstrasse 2, 3003 Berne et
-consultées sur le site www.sbfi.admin.ch
-RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5,
-2008 307 3437 ch. II 18, 2012 3655 ch. I 10
-RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11
-
-L sur l’encouragement et la coordination des hautes écoles
-
-414.20
-
 institutions concernées, mais au plus pour les huit ans qui suivent l’entrée en vigueur
 de la présente loi. Les hautes écoles pédagogiques, les EPF et les autres institutions
 fédérales du domaine des hautes écoles ont droit aux contributions liées à des projets
@@ -1351,6 +1938,19 @@ Droit à l’appellation et sanctions
 
 Le droit à l’appellation et les sanctions pénales ou administratives prévues pour les
 hautes écoles et les autres institutions du domaine des hautes écoles qui ne sont pas
+17
+18
+
+26
+
+RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5,
+2008 307 3437 ch. II 18, 2012 3655 ch. I 10
+RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11
+
+L sur l’encouragement et la coordination des hautes écoles
+
+414.20
+
 accréditées en vertu de la présente loi ou dont l’accréditation d’institution selon
 l’ancien droit est acquise en vertu de l’art. 75, al. 3, sont régis par l’ancien droit pour
 les huit ans qui suivent l’entrée en vigueur de la présente loi.
@@ -1385,13 +1985,6 @@ Réglementations provisoires des cantons dans le domaine des hautes
 Les gouvernements des cantons peuvent adapter leur législation respective en
 matière de hautes écoles spécialisées par voie d’ordonnance dans les cinq ans suivant l’entrée en vigueur de la présente loi, dans la mesure où une telle adaptation est
 nécessaire.
-
-19
-
-414.20
-
-Haute école
-
 Art. 80
 
 Prorogation de disposition de la loi sur l’aide aux universités et de la
@@ -1400,17 +1993,30 @@ loi sur les hautes écoles spécialisées
 En cas de mise en vigueur de la présente loi selon l’art. 81, al. 3, le Conseil fédéral
 peut prévoir que les dispositions suivantes restent applicables pendant cinq ans au
 plus:
+
+19
+20
+
 a.
 
 les art. 13 à 21 (subventions fédérales) et 23 de la loi fédérale du 8 octobre
-1999 sur l’aide aux universités15;
+1999 sur l’aide aux universités19;
 
 b.
 
 les art. 18 à 21 (subventions fédérales) et 23 de la loi fédérale du 6 octobre
-1995 sur les hautes écoles spécialisées16.
+1995 sur les hautes écoles spécialisées20.
+
+RO 2000 948, 2003 187, 2007 5779, 2012 3655
+RO 1996 2588, 2005 4635
+
+27
+
+414.20
 
 Section 4
+
+Haute école
 
 Référendum et entrée en vigueur
 
@@ -1422,20 +2028,19 @@ Art. 81
 l’échelle nationale et à la répartition des tâches (chap. 6, art. 36 à 40), au financement (chap. 7, art. 41 à 44) et aux contributions fédérales (chap. 8, art. 45 à 61)
 entrent en vigueur au plus tard cinq ans après l’entrée en vigueur des autres dispositions.
 Date de l’entrée en vigueur:
-art. 1 à 35, 45, 46 et 62 à 81: 1er janv. 201517
-art. 36 à 44 et 47 à 61: 1er janv. 201718
+art. 1 à 35, 45, 46 et 62 à 81: 1er janv. 201521
+art. 36 à 44 et 47 à 61: 1er janv. 201722
+art. 50: 1er janv. 202023
 
-15
-16
-17
-18
+21
+22
+23
 
-20
+28
 
-RO 2000 948, 2003 187, 2007 5779, 2012 3655
-RO 1996 2588, 2005 4635
-ACF du 12 nov. 2014.
-ACF du 12 nov. 2014.
+ACF du 12 nov. 2014
+ACF du 12 nov. 2014
+ACF du 23 nov. 2016 (RO 2016 ...).
 
 L sur l’encouragement et la coordination des hautes écoles
 
@@ -1448,29 +2053,29 @@ I
 Les lois suivantes sont abrogées:
 1.
 
-loi fédérale du 8 octobre 1999 sur l’aide aux universités19;
+loi fédérale du 8 octobre 1999 sur l’aide aux universités24;
 
 2.
 
-loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées20.
+loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées25.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-…21
+…26
 
-19
-20
-21
+24
+25
+26
 
 [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5,
 2008 307 3437 ch. II 18, 2012 3655 ch. I 10]
 [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11]
 Les mod. peuvent être consultées au RO 2014 4103.
 
-21
+29
 
 414.20
 
-22
+30
 
 Haute école

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Legge federale del 30 settembre 2011 sulla promozione e sul coordinamento del settore universitario svizzero (LPSU)"
 short: "LPSU"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del settore universitario svizzero
 414.20
 
 (LPSU)
-del 30 settembre 2011 (Stato 1° gennaio 2015)
+del 30 settembre 2011 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 63a, 64 capoverso 2, 66 capoverso 1 e 95 capoverso 1
@@ -475,7 +475,7 @@ delle scuole universitarie.
 6
 
 La designazione è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004
-sulle pubblicazioni ufficiali (RS 170.512.1).
+sulle pubblicazioni ufficiali (RU 2004 4937).
 Priva d’oggetto.
 Nuovo testo giusta l’art. 57 cpv. 3 della LF del 14 dic. 2012 sulla promozione della
 ricerca e dell’innovazione (RU 2013 4425; FF 2011 7811).
@@ -610,8 +610,8 @@ Compiti e competenze
 La Conferenza svizzera dei rettori delle scuole universitarie ha i compiti e le competenze che la Convenzione sulla cooperazione le conferisce.
 
 Sezione 4:
-Consiglio svizzero di accreditamento e Agenzia svizzera
-di accreditamento e garanzia della qualità
+Consiglio svizzero di accreditamento e Agenzia svizzera di
+accreditamento e garanzia della qualità
 Art. 21
 
 Consiglio svizzero di accreditamento
@@ -745,17 +745,18 @@ Garanzia e sviluppo della qualità
 Le scuole universitarie e gli altri istituti accademici esaminano periodicamente la
 qualità del loro insegnamento, della loro ricerca e dei loro servizi e provvedono
 affinché la qualità sia garantita e sviluppata a lungo termine.
-Art. 28
-
-Accreditamento istituzionale e accreditamento di programmi
-
-1 Possono essere accreditati:
 
 10
 
 Promozione e sul coordinamento del settore universitario svizzero. LF
 
+Art. 28
+
 414.20
+
+Accreditamento istituzionale e accreditamento di programmi
+
+1 Possono essere accreditati:
 
 a.
 
@@ -820,16 +821,15 @@ b.
 
 le università, i PF e le scuole universitarie professionali offrono un insegnamento, una ricerca e servizi in più discipline o settori di studio;
 
-c.
-
-le scuole universitarie e gli altri istituti accademici, come pure gli enti che ne
-sono responsabili, presentano le garanzie per un esercizio duraturo.
-
 11
 
 414.20
+c.
 
 Scuola universitaria
+
+le scuole universitarie e gli altri istituti accademici, come pure gli enti che ne
+sono responsabili, presentano le garanzie per un esercizio duraturo.
 
 2 Il Consiglio delle scuole universitarie stabilisce le condizioni in direttive di accre-
 
@@ -888,10 +888,206 @@ Promozione e sul coordinamento del settore universitario svizzero. LF
 414.20
 
 Capitolo 6:7
-Art. 36 a 40
+Coordinamento della politica universitaria a livello nazionale e
+ripartizione dei compiti
+Art. 36
 
-Capitolo 7:8
-Art. 41 a 44
+Principi
+
+1 Nel quadro della Conferenza svizzera delle scuole universitarie, la Confederazione
+
+elabora insieme ai Cantoni il coordinamento della politica universitaria a livello
+nazionale e la ripartizione dei compiti nei settori con costi particolarmente onerosi; a
+tal fine preserva l’autonomia delle scuole universitarie e tiene conto dei diversi
+compiti delle università, dei PF, delle scuole universitarie professionali e delle alte
+scuole pedagogiche.
+2 Il coordinamento comprende:
+
+a.
+
+la definizione di priorità nell’ambito degli obiettivi comuni di cui all’articolo 3 lettere a–g e delle misure trasversali necessarie a tal fine;
+
+b.
+
+la pianificazione finanziaria a livello nazionale, in particolare nell’ottica dell’armonizzazione dei sussidi federali e cantonali e del finanziamento degli
+enti responsabili.
+
+3 La ripartizione dei compiti nei settori con costi particolarmente onerosi permette di
+
+stabilire in modo efficace e adeguato le priorità in materia di formazione e di ricerca
+nel settore universitario.
+Art. 37
+
+A livello di scuole universitarie
+
+1 Le scuole universitarie e gli altri istituti accademici elaborano una pianificazione
+
+finanziaria e di sviluppo pluriennale. Essa comprende gli obiettivi e le priorità pluriennali, nonché il fabbisogno finanziario.
+2 Le scuole universitarie, gli altri istituti accademici e i rispettivi enti responsabili
+
+tengono conto delle direttive della Conferenza svizzera delle scuole universitarie e
+delle raccomandazioni della Conferenza svizzera dei rettori delle scuole universitarie.
+Art. 38
+
+A livello di Conferenza svizzera dei rettori delle scuole universitarie
+
+1 La Conferenza svizzera dei rettori delle scuole universitarie presenta alla Confe-
+
+renza svizzera delle scuole universitarie una proposta per il coordinamento della
+politica universitaria a livello nazionale e la ripartizione dei compiti nei settori con
+costi particolarmente onerosi.
+2 A tal fine, essa si basa sulla pianificazione finanziaria e di sviluppo delle scuole
+
+universitarie e degli altri istituti accademici e tiene conto:
+
+7
+
+a.
+
+delle direttive della Conferenza delle scuole universitarie;
+
+b.
+
+della pianificazione finanziaria della Confederazione e dei Cantoni.
+
+In vigore dal 1° gen. 2017. Vedi art. 81 cpv. 3.
+
+13
+
+414.20
+
+Scuola universitaria
+
+3 Essa determina, per il periodo di pianificazione considerato, i bisogni di coordinamento tra le scuole universitarie e adotta le misure appropriate.
+
+Art. 39
+
+A livello di Conferenza svizzera delle scuole universitarie
+
+1 Il Consiglio delle scuole universitarie stabilisce il coordinamento della politica
+
+universitaria a livello nazionale e la ripartizione dei compiti nei settori con costi
+particolarmente onerosi e definisce, nell’ambito degli obiettivi comuni, le priorità e
+le misure trasversali necessarie.
+2 Esso presenta periodicamente alle autorità federali e cantonali competenti una
+stima dei fondi necessari al raggiungimento degli obiettivi.
+3 Esso può prevedere misure per ampliare l’offerta di cicli di studio che rientrano
+
+nell’interesse nazionale e di cui l’offerta delle singole scuole universitarie non tiene
+sufficientemente conto.
+Art. 40
+
+Ripartizione dei compiti nei settori con costi particolarmente onerosi
+
+1 Su
+
+proposta della Conferenza svizzera dei rettori delle scuole universitarie, il
+Consiglio delle scuole universitarie definisce i settori con costi particolarmente
+onerosi e decide in merito alla ripartizione dei compiti in questi settori.
+
+2 Per definire i settori con costi particolarmente onerosi, le spese di un settore di
+
+studio o di una disciplina devono essere messe in relazione con le spese dell’intero
+settore universitario. Un settore ha costi particolarmente onerosi se le spese a esso
+relative rappresentano una parte importante delle spese complessive del settore
+universitario svizzero.
+3 Se un ente responsabile di una scuola universitaria non ottempera alle decisioni di
+
+cui al capoverso 1, i sussidi federali concessi secondo la presente legge possono
+essere ridotti o rifiutati.
+
+Capitolo 7:8 Finanziamento
+Sezione 1: Principi
+Art. 41
+1 La
+
+Confederazione garantisce insieme ai Cantoni che l’ente pubblico metta a
+disposizione del settore universitario fondi sufficienti per assicurare un insegnamento e una ricerca di elevata qualità.
+
+2 Essa partecipa insieme ai Cantoni al finanziamento delle scuole universitarie e degli
+altri istituti accademici applicando a tal fine principi di finanziamento uniformi.
+3 Essa garantisce insieme ai Cantoni un impiego economico ed efficace dei sussidi
+
+erogati dall’ente pubblico.
+
+8
+
+14
+
+In vigore dal 1° gen. 2017. Vedi art. 81 cpv. 3.
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+4 Le scuole universitarie e gli altri istituti accademici si adoperano per ottenere fondi
+
+adeguati da parte di terzi.
+
+Sezione 2: Determinazione del fabbisogno di fondi pubblici
+Art. 42
+
+Procedura
+
+1 Per ogni periodo di finanziamento, il Consiglio delle scuole universitarie determina
+
+il fabbisogno di fondi pubblici delle scuole universitarie e degli altri istituti accademici.
+2 A tal fine esso si basa in particolare:
+
+a.
+
+sui pertinenti rilevamenti statistici dell’Ufficio federale di statistica;
+
+b.
+
+sulla contabilità analitica delle scuole universitarie e degli altri istituti accademici;
+
+c.
+
+sui piani di sviluppo e i piani finanziari delle scuole universitarie e degli altri
+istituti accademici;
+
+d.
+
+sui costi di riferimento;
+
+e.
+
+sul numero di studenti previsto;
+
+f.
+
+sul coordinamento della politica universitaria a livello nazionale.
+
+Art. 43
+
+Condizioni quadro finanziarie
+
+L’Assemblea plenaria definisce, nell’ambito delle pianificazioni finanziarie della
+Confederazione e dei Cantoni, le condizioni quadro finanziarie da applicare a ciascun periodo di pianificazione; sente dapprima la Conferenza svizzera dei rettori
+delle scuole universitarie.
+Art. 44
+
+Costi di riferimento
+
+1 I costi di riferimento sono le spese per studente necessarie per garantire un inse-
+
+gnamento di elevata qualità.
+2 I costi di riferimento sono calcolati a partire dai costi medi dell’insegnamento che
+
+risultano dalla contabilità analitica delle scuole universitarie.
+3 I costi medi vengono adeguati in modo che i sussidi pubblici garantiscano il finan-
+
+ziamento di un insegnamento di elevata qualità e della ricerca necessaria a tale
+scopo. In proposito è tenuto conto delle particolarità delle università, dei PF e delle
+scuole universitarie professionali e dei loro settori di studio e discipline.
+4 L’Assemblea plenaria definisce i costi di riferimento e li verifica periodicamente.
+
+15
+
+414.20
+
+Scuola universitaria
 
 Capitolo 8: Sussidi federali
 Sezione 1: Diritto ai sussidi
@@ -958,22 +1154,397 @@ Decisione
 1 Il Consiglio federale decide in merito al diritto ai sussidi delle scuole universitarie
 
 e degli altri istituti accademici.
-7
-8
+2 Esso sente dapprima l’Assemblea plenaria.
 
-In vigore dal 1° gen. 2017 vedi art. 81 cpv. 3 (RU 2014 4103).
-In vigore dal 1° gen. 2017 vedi art. 81 cpv. 3 (RU 2014 4103).
+Sezione 2:9 Generi di sussidi e finanziamento
+Art. 47
 
-13
+Generi di sussidi
+
+1 Entro i limiti dei crediti stanziati in favore delle università cantonali, delle scuole
+
+universitarie professionali e degli altri istituti accademici aventi diritto ai sussidi, la
+Confederazione eroga aiuti finanziari in forma di:
+a.
+9
+
+16
+
+sussidi di base;
+In vigore dal 1° gen. 2017. Vedi art. 81 cpv. 3.
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+b.
+
+sussidi per gli investimenti edilizi e le spese locative;
+
+c.
+
+sussidi vincolati a progetti.
+
+414.20
+
+2 Le alte scuole pedagogiche possono beneficiare unicamente di sussidi vincolati a
+
+progetti.
+3 La Confederazione può accordare aiuti finanziari in forma di sussidi a infrastrut-
+
+ture comuni delle scuole universitarie e degli altri istituti accademici se queste
+infrastrutture adempiono compiti di importanza nazionale. Tali sussidi ammontano
+al massimo al 50 per cento delle spese di gestione.
+Art. 48
+
+Stanziamento dei crediti
+
+1 L’Assemblea federale determina i fondi destinati a finanziare i sussidi federali
+
+mediante limiti di spesa pluriennali e crediti d’impegno.
+2 Essa stabilisce mediante decreto federale semplice un limite di spesa distinto per:
+
+a.
+
+i sussidi di base destinati alle università cantonali e ad altri istituti accademici;
+
+b.
+
+i sussidi di base destinati alle scuole universitarie professionali e ad altri istituti accademici.
+
+3 I limiti di spesa devono essere stabiliti in modo che i corrispondenti crediti di
+
+pagamento annui garantiscano le aliquote previste per i sussidi.
+4 L’Assemblea federale stanzia mediante decreto federale semplice un credito d’im-
+
+pegno distinto per:
+a.
+
+i sussidi per gli investimenti edili e le spese locative, nonché i sussidi alle
+infrastrutture comuni delle scuole universitarie e degli altri istituti accademici;
+
+b.
+
+i sussidi vincolati a progetti.
+
+Sezione 3:10 Sussidi di base
+Art. 49
+
+Impiego previsto
+
+I sussidi di base sono accordati per finanziare le spese di gestione.
+Art. 5011
+Art. 51
+
+Principi di calcolo
+
+1 L’importo globale annuo è ripartito tra gli aventi diritto principalmente in funzione
+
+delle loro prestazioni in materia d’insegnamento e di ricerca.
+10
+11
+
+In vigore dal 1° gen. 2017. Vedi art. 81 cpv. 3.
+In vigore dal 1° gen. 2020.
+
+17
 
 414.20
 
 Scuola universitaria
 
-2 Esso sente dapprima l’Assemblea plenaria.
+2 La quota relativa all’insegnamento è calcolata sulla base dei costi di riferimento. In
 
-Sezione 2 a 5:9
-Art. 47 a 61
+proposito sono considerati i seguenti criteri:
+a.
+
+il numero di studenti;
+
+b.
+
+il numero di diplomi;
+
+c.
+
+la durata media degli studi;
+
+d.
+
+il rapporto numerico tra professori e studenti;
+
+e.
+
+la ripartizione degli studenti per discipline o settori di studio;
+
+f.
+
+la qualità della formazione.
+
+3 Per il calcolo della quota relativa alla ricerca sono considerate:
+
+a.
+
+le prestazioni nel campo della ricerca;
+
+b.
+
+l’acquisizione di fondi di terzi, in particolare del Fondo nazionale svizzero,
+dei programmi di ricerca dell’UE, della Commissione per la tecnologia e
+l’innovazione, nonché di altre fonti pubbliche e private.
+
+4 Al massimo il 10 per cento dell’importo globale annuo è erogato a ciascun avente
+
+diritto in funzione della sua quota di studenti stranieri rispetto al totale di studenti
+stranieri nelle scuole universitarie svizzere.
+5 Il Consiglio federale definisce le quote di cui ai capoversi 2‒4, nonché la combinazione e la ponderazione dei criteri di calcolo. Definisce questi fattori in modo che
+contribuiscano al raggiungimento degli obiettivi di cui all’articolo 3. A tal fine, tiene
+conto:
+
+a.
+
+dei gruppi di discipline e di settori di studio definiti dall’Assemblea plenaria
+in virtù della Convenzione sulla cooperazione, della loro ponderazione, nonché della durata massima degli studi;
+
+b.
+
+delle particolarità delle università, dei PF e delle scuole universitarie professionali, nonché dei loro settori di studio.
+
+6 Il Consiglio federale verifica periodicamente i criteri di calcolo.
+7 Emana le disposizioni d’esecuzione necessarie al calcolo.
+8 Sente dapprima l’Assemblea plenaria.
+
+Art. 52
+
+Decisione
+
+1 Il Dipartimento competente decide in merito alla concessione dei sussidi di base.
+2 Esso può delegare la decisione all’Ufficio federale competente.
+
+Art. 53
+
+Sussidi fissi a istituti accademici
+
+1 L’Ufficio federale competente può conferire mandati di prestazioni agli istituti
+
+accademici aventi diritto ai sussidi che non sono scuole universitarie, oppure concludere con questi istituti convenzioni sulle prestazioni e concedere loro, invece dei
+sussidi di base secondo gli articoli 50–52, sussidi fissi per le spese d’esercizio.
+2 Un tale sussidio non può eccedere il 45 per cento delle spese di gestione.
+
+18
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+3 Il Consiglio delle scuole universitarie emana conformemente alla Convenzione
+
+sulla cooperazione principi sulla concessione di sussidi fissi.
+
+Sezione 4:12 Sussidi per gli investimenti edili e per le spese locative
+Art. 54
+
+Impiego previsto ed eccezioni
+
+1I
+
+sussidi per gli investimenti edili e per le spese locative sono concessi per
+l’acquisto, l’utilizzo a lungo termine, la costruzione o la ristrutturazione degli edifici
+destinati all’insegnamento, alla ricerca o ad altri scopi universitari.
+
+2 Non sono concessi sussidi per:
+
+a.
+
+l’acquisto o l’urbanizzazione dei terreni;
+
+b.
+
+la manutenzione degli edifici;
+
+c.
+
+tributi pubblici, ammortamenti e interessi sul capitale.
+
+3 Alle cliniche universitarie non sono concessi sussidi né per investimenti edili né
+
+per spese locative.
+Art. 55
+
+Condizioni
+
+1 I sussidi per gli investimenti edili sono concessi se il progetto:
+
+a.
+
+genera spese superiori a cinque milioni di franchi;
+
+b.
+
+risponde a principi economici;
+
+c.
+
+soddisfa le esigenze della ripartizione dei compiti e della cooperazione tra le
+scuole universitarie;
+
+d.
+
+soddisfa elevati standard ecologici ed energetici; e
+
+e.
+
+soddisfa le esigenze dei disabili.
+
+2 I sussidi per le spese locative sono concessi se:
+
+12
+
+a.
+
+l’utilizzo genera ogni anno costi superiori a 300 000 franchi;
+
+b.
+
+l’utilizzo è convenuto per almeno cinque anni;
+
+c.
+
+l’utilizzo risponde a principi economici;
+
+d.
+
+l’utilizzo soddisfa le esigenze della ripartizione dei compiti e della cooperazione tra le scuole universitarie;
+
+e.
+
+l’edificio utilizzato soddisfa elevati standard ecologici ed energetici; e
+
+f.
+
+l’edificio utilizzato soddisfa le esigenze dei disabili.
+
+In vigore dal 1° gen. 2017. Vedi art. 81 cpv. 3.
+
+19
+
+414.20
+
+Scuola universitaria
+
+Art. 56
+
+Quota massima
+
+La quota finanziata dalla Confederazione ammonta al massimo al 30 per cento delle
+spese computabili.
+Art. 57
+
+Calcolo
+
+1 Il Consiglio federale disciplina il calcolo delle spese computabili. Sente dapprima
+
+il Consiglio delle scuole universitarie.
+2 Esso può prevedere un metodo di calcolo forfetario, segnatamente aliquote mas-
+
+sime per metro quadrato di superficie utile.
+Art. 58
+
+Decisione
+
+1 Il Dipartimento competente decide in merito alle domande di sussidio per gli
+
+investimenti edili e per le spese locative.
+2 Esso può delegare la decisione all’Ufficio federale competente.
+
+Sezione 5:13 Sussidi vincolati a progetti
+Art. 59
+
+Impiego previsto e condizioni
+
+1 Per compiti importanti per la politica universitaria a livello nazionale possono
+
+essere erogati sussidi pluriennali vincolati a progetti.
+2 Sono considerati compiti importanti per la politica universitaria a livello nazionale
+
+in particolare:
+a.
+
+la costituzione di centri di competenza di importanza nazionale o regionale
+di cui sono congiuntamente responsabili diverse scuole universitarie o altri
+istituti accademici;
+
+b.
+
+la realizzazione di programmi straordinari a livello internazionale;
+
+c.
+
+lo sviluppo dei profili delle scuole universitarie e la ripartizione dei compiti
+tra di esse;
+
+d.
+
+la promozione del plurilinguismo per quanto concerne le lingue nazionali;
+
+e.
+
+la promozione delle pari opportunità e l’effettiva uguaglianza tra uomo e
+donna;
+
+f.
+
+la promozione dello sviluppo sostenibile per il benessere delle generazioni
+presenti e future;
+
+g.
+
+la promozione del diritto di partecipazione degli studenti.
+
+3 I Cantoni, le scuole universitarie e gli altri istituti accademici che partecipano ai
+
+progetti devono fornire una prestazione propria adeguata.
+
+13
+
+20
+
+In vigore dal 1° gen. 2017. Vedi art. 81 cpv. 3.
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+4 I sussidi vincolati a progetti per alte scuole pedagogiche presuppongono la parteci-
+
+pazione al progetto di più scuole universitarie professionali o di università e PF.
+Art. 60
+
+Basi di calcolo e limitazione nel tempo
+
+1 I sussidi vincolati a progetti sono erogati in funzione dei costi di pianificazione,
+
+attuazione ed esecuzione di un progetto.
+2 La loro erogazione è limitata nel tempo.
+
+Art. 61
+
+Decisione e convenzione sulle prestazioni
+
+1 Il Consiglio delle scuole universitarie decide in merito all’erogazione di sussidi
+
+vincolati a progetti.
+2 Fondandosi sulla decisione del Consiglio delle scuole universitarie, il Dipartimento
+
+competente stipula con i beneficiari una convenzione sulle prestazioni. Essa definisce:
+a.
+
+gli obiettivi da raggiungere;
+
+b.
+
+le modalità di verifica dei risultati;
+
+c.
+
+le conseguenze in caso di mancato raggiungimento degli obiettivi.
 
 Capitolo 9:
 Protezione delle denominazioni e dei titoli, sanzioni e rimedi giuridici
@@ -1008,6 +1579,12 @@ con una multa fino a 100 000 franchi se hanno agito per negligenza.
 
 2 Il perseguimento penale spetta al Cantone nel quale ha sede l’istituto.
 
+21
+
+414.20
+
+Scuola universitaria
+
 Art. 64
 
 Provvedimenti amministrativi
@@ -1018,10 +1595,6 @@ Consiglio svizzero di accreditamento adotta i provvedimenti amministrativi
 necessari se le condizioni dell’accreditamento non sono più soddisfatte o se eventuali oneri non sono stati adempiuti entro il termine impartito.
 
 2 Si applicano in particolare i seguenti provvedimenti amministrativi:
-
-9
-
-14
 
 a.
 
@@ -1035,15 +1608,9 @@ c.
 
 la revoca dell’accreditamento.
 
-In vigore dal 1° gen. 2017 vedi art. 81 cpv. 3 (RU 2014 4103).
-
-Promozione e sul coordinamento del settore universitario svizzero. LF
-
-414.20
-
 3 I provvedimenti amministrativi presi dalle autorità federali competenti in materia
 
-di sussidi sono retti dalla legge del 5 ottobre 199010 sui sussidi, quelli adottati dai
+di sussidi sono retti dalla legge del 5 ottobre 199014 sui sussidi, quelli adottati dai
 Cantoni dal Concordato sulle scuole universitarie.
 Art. 65
 
@@ -1082,6 +1649,10 @@ partecipazione a programmi e progetti internazionali di promozione.
 
 2 Negli accordi di cui al capoverso 1, il Consiglio federale può anche convenire:
 
+14
+
+22
+
 a.
 
 il controllo finanziario e gli audit;
@@ -1094,6 +1665,11 @@ c.
 
 la salvaguardia e l’attribuzione della proprietà intellettuale che è generata o è
 necessaria nell’ambito della cooperazione scientifica;
+RS 616.1
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
 
 d.
 
@@ -1107,16 +1683,6 @@ l’adesione a organizzazioni internazionali.
 
 rie e la Conferenza svizzera dei rettori delle scuole universitarie partecipano alla
 preparazione di tali accordi. La Convenzione sulla cooperazione disciplina la procedura di partecipazione.
-
-10
-
-RS 616.1
-
-15
-
-414.20
-
-Scuola universitaria
 
 Capitolo 11: Disposizioni finali
 Sezione 1: Esecuzione
@@ -1132,7 +1698,7 @@ universitarie
 
 Il conferimento dell’obbligatorietà generale agli accordi intercantonali nel settore
 delle scuole universitarie è retto dall’articolo 14 della legge federale del 3 ottobre
-200311 concernente la perequazione finanziaria e la compensazione degli oneri.
+200315 concernente la perequazione finanziaria e la compensazione degli oneri.
 Art. 69
 
 Valutazione
@@ -1168,22 +1734,23 @@ Determinazione dell’equivalenza di diplomi esteri
 
 valenza dei diplomi esteri con i diplomi delle scuole universitarie professionali
 svizzere nell’ottica di un loro impiego sul mercato del lavoro.
+
+15
+
+RS 613.2
+
+23
+
+414.20
+
+Scuola universitaria
+
 2 Esso può delegare a terzi il compito di definire tale equivalenza; i terzi possono
 riscuotere emolumenti per le loro prestazioni.
 
 Sezione 2: Abrogazione e modifica del diritto vigente
 Art. 71
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
-
-11
-
-16
-
-RS 613.2
-
-Promozione e sul coordinamento del settore universitario svizzero. LF
-
-414.20
 
 Sezione 3: Disposizioni transitorie
 Art. 72
@@ -1230,10 +1797,14 @@ il programma di studio.
 3 Per l’ammissione a livello di bachelor in una scuola universitaria professionale nei
 
 campi della sanità, del lavoro sociale, della musica, del teatro e delle altre arti, della
-psicologia applicata, nonché della linguistica applicata fanno stato le seguenti decisioni determinanti al 31 agosto 200412:
 
-12
+24
 
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+psicologia applicata, nonché della linguistica applicata fanno stato le seguenti decisioni determinanti al 31 agosto 200416:
 a.
 
 decisione dell’Assemblea generale della Conferenza nazionale dei direttori
@@ -1246,16 +1817,7 @@ decisione dell’Assemblea generale della Conferenza dei direttori cantonali
 dell’istruzione pubblica per la formazione in lavoro sociale nell’ambito delle
 scuole universitarie professionali;
 
-Non pubblicate nella RU. Il testo di queste Dec. può essere richiesto alla Segreteria di
-Stato per la formazione, la ricerca e l’innovazione (SEFRI), Einsteinstrasse 2,
-3003 Berna e consultato all’indirizzo www.sbfi.admin.ch.
-
-17
-
-414.20
 c.
-
-Scuola universitaria
 
 decisioni dell’Assemblea generale della Conferenza dei direttori cantonali
 dell’istruzione pubblica per le scuole universitarie di musica, di teatro, di arti
@@ -1294,11 +1856,29 @@ Diritto ai sussidi e accreditamento
 
 mento istituzionale al più tardi otto anni dopo l’entrata in vigore della presente
 legge.
-2 Il diritto ai sussidi secondo la legge dell’8 ottobre 199913 sull’aiuto alle università e
+2 Il diritto ai sussidi secondo la legge dell’8 ottobre 199917 sull’aiuto alle università e
 
-secondo la legge del 6 ottobre 199514 sulle scuole universitarie professionali permane fino alla decisione del Consiglio svizzero di accreditamento sull’accreditamento
+secondo la legge del 6 ottobre 199518 sulle scuole universitarie professionali permane fino alla decisione del Consiglio svizzero di accreditamento sull’accreditamento
 istituzionale, ma al più tardi per otto anni dall’entrata in vigore della presente legge.
 Le alte scuole pedagogiche, i PF e gli altri istituti accademici federali hanno diritto a
+16
+
+17
+18
+
+Non pubblicate nella RU. Il testo di queste Dec. può essere richiesto alla Segreteria di
+Stato per la formazione, la ricerca e l’innovazione (SEFRI), Einsteinstrasse 2,
+3003 Berna e consultato all’indirizzo www.sbfi.admin.ch.
+RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18,
+2012 3655 n. I 10
+RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11
+
+25
+
+414.20
+
+Scuola universitaria
+
 sussidi vincolati a progetti fino alla decisione del Consiglio svizzero di accreditamento sull’accreditamento istituzionale, ma al massimo per otto anni dall’entrata in
 vigore della presente legge.
 3 L’accreditamento istituzionale delle scuole universitarie e degli altri istituti acca-
@@ -1312,19 +1892,6 @@ Diritto alla denominazione e sanzioni
 Per le scuole universitarie e gli altri istituti accademici che non hanno ottenuto
 l’accreditamento istituzionale secondo la presente legge o che sono considerate
 accreditate ai sensi dell’articolo 75 capoverso 3, la protezione della denominazione e
-13
-14
-
-18
-
-RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18,
-2012 3655 n. I 10
-RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11
-
-Promozione e sul coordinamento del settore universitario svizzero. LF
-
-414.20
-
 le corrispondenti sanzioni penali e amministrative sono rette dal diritto anteriore fino
 a otto anni dall’entrata in vigore della presente legge.
 Art. 77
@@ -1360,38 +1927,33 @@ Nei cinque anni successivi all’entrata in vigore della presente legge, i Gover
 cantonali possono, se indispensabile, adeguare mediante ordinanza le loro legislazioni in materia di scuole universitarie professionali.
 Art. 80
 
-Mantenimento in vigore di disposizioni della legge sull’aiuto
-alle università e della legge federale sulle scuole universitarie
+Mantenimento in vigore di disposizioni della legge sull’aiuto alle
+università e della legge federale sulle scuole universitarie
 professionali
 
 In caso di entrata in vigore secondo l’articolo 81 capoverso 3, il Consiglio federale
 può prevedere che le disposizioni delle leggi seguenti restano applicabili per cinque
 anni al massimo:
+
+26
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
 a.
 
 le disposizioni sui sussidi federali (art. 13‒21) e l’articolo 23 della legge
-dell’8 ottobre 199915 sull’aiuto alle università;
+dell’8 ottobre 199919 sull’aiuto alle università;
 
 b.
 
 le disposizioni sui sussidi federali (art. 18‒21) e l’articolo 23 della legge
-federale del 6 ottobre 199516 sulle scuole universitarie professionali.
+federale del 6 ottobre 199520 sulle scuole universitarie professionali.
 
 Sezione 4: Referendum ed entrata in vigore
 Art. 81
 1 La presente legge sottostà a referendum facoltativo.
-15
-16
-
-RU 2000 948, 2003 187, 2007 5779, 2012 3655
-RU 1996 2588, 2005 4635
-
-19
-
-414.20
-
-Scuola universitaria
-
 2 Il Consiglio federale ne determina l’entrata in vigore.
 3 Le
 
@@ -1401,20 +1963,28 @@ nazionale e alla ripartizione dei compiti (cap. 6, art. 36–40), al finanziamen
 cinque anni dall’entrata in vigore delle altre disposizioni.
 
 Data dell’entrata in vigore:
-art. 1–35, 45, 46 e 62–81: 1° gennaio 201517
-art. 36–44 e 47–61: 1° gennaio 201718
+art. 1–35, 45, 46 e 62–81: 1° gennaio 201521
+art. 36–44 e 47–61: 1° gennaio 201722
+art. 50: 1° gen. 202023.
 
-17
-18
-
+19
 20
+21
+22
+23
 
+RU 2000 948, 2003 187, 2007 5779, 2012 3655
+RU 1996 2588, 2005 4635
 DFC del 12 nov. 2014.
 DCF del 12 nov. 2014.
+DFC del 23 nov. 2016 (RU 2016 ...).
 
-Promozione e sul coordinamento del settore universitario svizzero. LF
+27
 
 414.20
+
+Scuola universitaria
+
 Allegato
 (art. 71)
 
@@ -1423,29 +1993,23 @@ I
 Le leggi federali qui appresso sono abrogate:
 1.
 
-legge dell’8 ottobre 199919 sull’aiuto alle università;
+legge dell’8 ottobre 199924 sull’aiuto alle università;
 
 2.
 
-legge federale del 6 ottobre 199520 sulle scuole universitarie professionali.
+legge federale del 6 ottobre 199525 sulle scuole universitarie professionali.
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-...21
+...26
 
-19
-20
-21
+24
+25
+26
+
+28
 
 [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II
 18, 2012 3655 n. I 10]
 [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11]
 Le mod. possono essere consultate alla RU 2014 4103.
-
-21
-
-414.20
-
-22
-
-Scuola universitaria
