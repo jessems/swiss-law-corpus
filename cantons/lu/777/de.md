@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/59361/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/59363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ zum Gesetz über die Verkehrsabgaben und den
 Vollzug des eidgenössischen
 Strassenverkehrsrechtes *
 (Strassenverkehrsverordnung)
-vom 9. Dezember 1986 (Stand 1. Januar 2014)
+vom 9. Dezember 1986 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben
@@ -94,14 +94,14 @@ Fr. 120.–; jede weitere PS beträgt Fr. 24.–. *
 
 3
 
-Für Fahrräder und Motorfahrräder mit elektrischem Antrieb wird keine Steuer erhoben. *
-
 4
 
 5
 6
 
 7
+
+Für Fahrräder wird keine Steuer erhoben. *
 
 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
 der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
@@ -119,8 +119,7 @@ Nr. 777
 § 4a *
 
 Reduzierte Steuer
-Die Verkehrssteuer nach § 13 des Gesetzes beträgt für Fahrzeuge mit Elektro-, Gas-,
-Wasserstoff-, Brennstoffzellen- oder Hybridantrieb 20 Prozent des tiefsten Steueransatzes der entsprechenden Fahrzeugart.
+Die Verkehrssteuer für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellenoder Hybridantrieb der Fahrzeugarten gemäss § 13 Absatz 1d und 1h des Gesetzes beträgt 80 Prozent des entsprechenden Steueransatzes. *
 1
 
 2
@@ -250,10 +249,27 @@ Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben ber
 1
 
 2
+3
 
-1000 cm³ Hubraum entsprechen 5,093 Steuer-PS. Bei Fahrzeugen mit Elektro- oder
-Solarantrieb entspricht die angegebene Dauerleistung des Motors in Kilowatt der Anzahl
-Steuer-PS.
+1000 cm³ Hubraum entsprechen 5,093 Steuer-PS. *
+
+Bei Personenwagen, Motorrädern, Kleinmotorfahrzeugen und dreirädrigen
+Motorfahrzeugen mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb
+entspricht die Motorleistung in Kilowatt multipliziert mit einem Faktor der Anzahl
+Steuer-PS. Der Faktor beträgt: *
+a.
+für die ersten 75 kW
+0,075
+b.
+für die nächsten 75 kW
+0,065
+c.
+für die weiteren kW
+0,055
+
+Nr. 777
+
+5
 
 § 8*
 
@@ -265,11 +281,7 @@ Zahlungsfristen fest. In Härtefällen kann die Frist auf Gesuch hin erstreckt w
 2
 
 Die abgabepflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen.
-
-Nr. 777
 3
-
-5
 
 …*
 
@@ -313,8 +325,7 @@ Gutschriften werden bei einer Mutation verrechnet. Sie werden nicht verzinst.
 § 11 *
 
 Kleinbeträge
-Forderungen von weniger als 5 Franken werden nicht in Rechnung gestellt. Kundenguthaben von weniger als 5 Franken (nach Abzug der Zustellspesen) werden nicht
-zurückerstattet.
+Forderungen von weniger als 5 Franken werden nicht in Rechnung gestellt. Kundenguthaben von weniger als 5 Franken (nach Abzug der Zustellspesen) werden nicht zurückerstattet.
 1
 
 § 12 *
@@ -324,63 +335,41 @@ Die Forderungen verjähren fünf Jahre nach Ablauf des Kalenderjahrs, in dem sie
 geworden sind.
 1
 
+6
+
+Nr. 777
+
 2
 
 Irrtümlich bezahlte Verkehrssteuern, Abgaben und Gebühren kann der Pflichtige innert
 fünf Jahren zurückfordern.
 
-6
-
-Nr. 777
-
-4 Medizinische und psychologische
+4 Verkehrsmedizinische und verkehrspsychologische
 Untersuchungen *
 § 13 *
 
-Zuständige Personen und Stellen
-Das Strassenverkehrsamt ernennt die Ärztinnen und Ärzte, die vertrauensärztliche Untersuchungen von Fahrzeugführerinnen und -führern vornehmen dürfen.
+*
+Die Liste der vom Strassenverkehrsamt anerkannten Stufenärztinnen und -ärzte sowie
+Verkehrspsychologinnen und -psychologen wird im Internet veröffentlicht. *
 1
 
 2
 
-Es bezeichnet die Stellen, die verkehrsmedizinische und verkehrspsychologische Eignungsuntersuchungen vornehmen dürfen.
+Das Strassenverkehrsamt kann die anerkannten Stufenärztinnen und -ärzte sowie die
+anerkannten Verkehrspsychologinnen und -psychologen verpflichten, alle Informationen
+im Zusammenhang mit verkehrsmedizinischen Untersuchungsergebnissen und Abklärungen auf einer elektronischen Plattform mit dem Amt auszutauschen. Das Strassenverkehrsamt kann dafür eine angemessene Übergangsfrist festlegen. *
 
 § 14 *
 
-Voraussetzungen
-Zu Vertrauensärztinnen oder -ärzten können Personen ernannt werden, die mindestens
-folgende Voraussetzungen erfüllen:
-a.
-Facharzttitel für Allgemeinmedizin oder Innere Medizin,
-b.
-mehrjährige Berufserfahrung als Facharzt oder Fachärztin in der Allgemeinmedizin oder der Inneren Medizin,
-c.
-Berufsausübungsbewilligung für den Kanton Luzern als Arzt oder Ärztin.
-1
+…
 
 § 14a *
 
-Bewerbungsverfahren
-Wer sich als Vertrauensarzt oder -ärztin bewirbt, hat dem Strassenverkehrsamt ein
-schriftliches Gesuch mit Nachweisen über die Ausbildung, die bisherigen medizinischen
-Tätigkeiten und die Berufsausübungsbewilligung einzureichen.
-1
+…
 
 § 14b *
-1
 
-Ernennung
-Die Ernennung zum Vertrauensarzt oder zur Vertrauensärztin erfolgt durch Verfügung.
-
-2
-
-Das Amt ist auf fünf Jahre befristet. Es erneuert sich automatisch um jeweils fünf Jahre, sofern das Strassenverkehrsamt die Ernennung nicht widerruft.
-3
-
-Fällt eine Voraussetzung für die Ernennung nachträglich dahin, ist das Strassenverkehrsamt umgehend zu benachrichtigen.
-4
-
-Die Liste der Vertrauensärztinnen und -ärzte wird im Internet veröffentlicht.
+…
 
 5 Verkehrsunterricht
 § 15
@@ -389,15 +378,15 @@ Anordnung der Teilnahme
 Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, die Teilnahme am Verkehrsunterricht anordnen.
 1
 
-Nr. 777
-
-7
-
 § 16
 1
 
 Durchführung
 Das Strassenverkehrsamt organisiert den Verkehrsunterricht. Es zieht Fachleute bei.
+
+Nr. 777
+
+7
 
 6 Kontrollschilder *
 § 16a *
@@ -448,13 +437,13 @@ Dienststelle Verkehr und Infrastruktur
 Die Dienststelle Verkehr und Infrastruktur ist auf den öffentlichen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
 1
 
-8
-
-Nr. 777
-
 2
 
 Die Änderung der allgemeinen Höchstgeschwindigkeiten auf Nationalstrassen ist Sache des Regierungsrates.
+
+8
+
+Nr. 777
 
 § 18 *
 
@@ -506,6 +495,11 @@ Bauunternehmen
 Bauunternehmen müssen Arbeiten, die sich auf den Strassenverkehr auswirken, mindestens zehn Tage vor deren Beginn der für die Signalisation zuständigen Behörde melden. Diese trifft die erforderlichen Anordnungen.
 1
 
+2
+
+Die Meldepflicht entfällt für Baustellen, die mit Gefahrensignalen, Abschrankungen
+oder Drehkellen genügend gesichert werden können.
+
 8
 9
 
@@ -515,11 +509,6 @@ vgl. Grossratsbeschluss über die Einreihung der Kantonsstrassen vom 8.9.1998, S
 Nr. 777
 
 9
-
-2
-
-Die Meldepflicht entfällt für Baustellen, die mit Gefahrensignalen, Abschrankungen
-oder Drehkellen genügend gesichert werden können.
 
 § 23b *
 
@@ -572,6 +561,12 @@ Bei National- und Kantonsstrassen führt die Dienststelle Verkehr und Infrastruk
 den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
 1
 
+§ 26d *
+
+Gebühren
+Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeitund Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
+1
+
 10
 
 Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
@@ -579,12 +574,6 @@ Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187
 10
 
 Nr. 777
-
-§ 26d *
-
-Gebühren
-Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeitund Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
-1
 
 2
 
@@ -617,11 +606,17 @@ Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des
 eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983 15 wird aufgehoben.
 1
 
+§ 29 *
+1
+
 11
 12
 13
 14
 15
+
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
 
 SRL Nr. 681
 SRL Nr. 40
@@ -631,17 +626,7 @@ G 1983 253
 
 Nr. 777
 
-§ 29 *
-1
-
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
-
 11
-
-12
-
-Nr. 777
 
 Änderungstabelle - nach Paragraf
 Element
@@ -657,7 +642,9 @@ Ingress
 § 4 Abs. 1, d.
 § 4 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 3
 § 4a
+§ 4a Abs. 1
 § 4b
 § 4c
 § 4d
@@ -667,6 +654,8 @@ Ingress
 Titel 3
 §6
 §7
+§ 7 Abs. 2
+§ 7 Abs. 3
 §8
 § 8 Abs. 1
 § 8 Abs. 3
@@ -677,9 +666,16 @@ Titel 3
 § 11
 § 12
 Titel 4
+Titel 4
 § 13
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14
 § 14
 § 14a
+§ 14a
+§ 14b
 § 14b
 Titel 6
 § 16a
@@ -694,17 +690,6 @@ Titel 7.1
 § 19 Abs. 1
 § 19 Abs. 3
 § 20
-§ 21
-§ 22
-Titel 7.2
-§ 23
-§ 23
-§ 23a
-§ 23b
-§ 24
-§ 25
-§ 26
-§ 26a
 
 Beschlussdatum
 09.12.1986
@@ -719,7 +704,9 @@ Beschlussdatum
 10.12.1996
 19.12.1995
 21.06.2002
+22.03.2016
 21.06.2002
+22.03.2016
 09.08.1994
 09.08.1994
 21.02.2003
@@ -729,6 +716,8 @@ Beschlussdatum
 09.08.1994
 21.02.2003
 09.08.1994
+22.03.2016
+22.03.2016
 12.12.2000
 11.12.2007
 16.12.2003
@@ -739,10 +728,17 @@ Beschlussdatum
 09.08.1994
 09.08.1994
 11.12.2007
+06.12.2016
 11.12.2007
+06.12.2016
+06.12.2016
+06.12.2016
 11.12.2007
+06.12.2016
 11.12.2007
+06.12.2016
 11.12.2007
+06.12.2016
 12.12.2000
 12.12.2000
 04.12.2012
@@ -755,17 +751,6 @@ Beschlussdatum
 07.12.1999
 12.12.2006
 04.04.2006
-07.12.1999
-07.12.1999
-07.12.1999
-27.11.1987
-07.12.1999
-22.11.2002
-07.12.1999
-07.12.1999
-07.12.1999
-07.12.1999
-07.12.1999
 07.12.1999
 
 Inkrafttreten
@@ -781,7 +766,9 @@ Inkrafttreten
 01.01.1997
 01.01.1996
 01.01.2003
+01.01.2017
 01.01.2003
+01.01.2017
 01.10.1994
 01.10.1994
 01.04.2003
@@ -791,6 +778,8 @@ Inkrafttreten
 01.10.1994
 01.04.2003
 01.10.1994
+01.01.2017
+01.01.2017
 01.01.2001
 01.01.2008
 01.01.2004
@@ -801,10 +790,17 @@ Inkrafttreten
 01.10.1994
 01.10.1994
 01.01.2008
+01.01.2017
 01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2008
+01.01.2017
 01.01.2008
+01.01.2017
 01.01.2008
+01.01.2017
 01.01.2001
 01.01.2001
 01.01.2013
@@ -817,17 +813,6 @@ Inkrafttreten
 01.01.2000
 01.01.2007
 01.05.2006
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.1988
-01.01.2000
-01.01.2003
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2000
 01.01.2000
 
 Änderung
@@ -844,6 +829,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -854,6 +841,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -865,8 +854,15 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -880,17 +876,6 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
 
 Fundstelle G
 G 1986 262
@@ -905,7 +890,9 @@ G 1995 544
 G 1996 355
 G 1995 544
 G 2002 177
+G 2016-49
 G 2002 177
+G 2016-49
 G 1994 175
 G 1994 175
 G 2003 25
@@ -915,6 +902,8 @@ G 1994 175
 G 1994 175
 G 2003 25
 G 1994 175
+G 2016-49
+G 2016-49
 G 2000 408
 G 2007 539
 G 2003 442
@@ -925,10 +914,17 @@ G 2003 25
 G 1994 175
 G 1994 175
 G 2007 539
+G 2016-62
 G 2007 539
+G 2016-62
+G 2016-62
+G 2016-62
 G 2007 539
+G 2016-62
 G 2007 539
+G 2016-62
 G 2007 539
+G 2016-62
 G 2000 408
 G 2000 408
 G 2012 373
@@ -942,20 +938,20 @@ G 1999 338
 G 2006 400
 G 2006 56
 G 1999 338
-G 1999 338
-G 1999 338
-G 1987 300
-G 1999 338
-G 2002 541
-G 1999 338
-G 1999 338
-G 1999 338
-G 1999 338
-G 1999 338
-G 1999 338
 
-Nr. 777
+12
 Element
+§ 21
+§ 22
+Titel 7.2
+§ 23
+§ 23
+§ 23a
+§ 23b
+§ 24
+§ 25
+§ 26
+§ 26a
 § 26a Abs. 1
 § 26b
 § 26c
@@ -966,8 +962,19 @@ Titel 8
 § 28
 § 29
 
-13
+Nr. 777
 Beschlussdatum
+07.12.1999
+07.12.1999
+27.11.1987
+07.12.1999
+22.11.2002
+07.12.1999
+07.12.1999
+07.12.1999
+07.12.1999
+07.12.1999
+07.12.1999
 22.11.2002
 07.12.1999
 07.12.1999
@@ -979,6 +986,17 @@ Beschlussdatum
 27.11.1987
 
 Inkrafttreten
+01.01.2000
+01.01.2000
+01.01.1988
+01.01.2000
+01.01.2003
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
 01.01.2003
 01.01.2000
 01.01.2000
@@ -990,6 +1008,17 @@ Inkrafttreten
 01.01.1988
 
 Änderung
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1001,6 +1030,17 @@ geändert
 geändert
 
 Fundstelle G
+G 1999 338
+G 1999 338
+G 1987 300
+G 1999 338
+G 2002 541
+G 1999 338
+G 1999 338
+G 1999 338
+G 1999 338
+G 1999 338
+G 1999 338
 G 2002 541
 G 1999 338
 G 1999 338
@@ -1011,9 +1051,9 @@ G 1999 17
 G 1987 300
 G 1987 300
 
-14
-
 Nr. 777
+
+13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1326,7 +1366,7 @@ G 2003 442
 G 2006 56
 G 2006 377
 
-Nr. 777
+14
 Beschlussdatum
 12.12.2006
 11.12.2007
@@ -1337,8 +1377,19 @@ Beschlussdatum
 11.12.2007
 04.12.2012
 26.11.2013
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
 
-15
+Nr. 777
 Inkrafttreten
 01.01.2007
 01.01.2008
@@ -1349,6 +1400,17 @@ Inkrafttreten
 01.01.2008
 01.01.2013
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 § 19 Abs. 1
@@ -1360,6 +1422,17 @@ Titel 4
 § 14b
 § 16b
 § 9 Abs. 1
+§ 4 Abs. 3
+§ 4a Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
+Titel 4
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14
+§ 14a
+§ 14b
 
 Änderung
 geändert
@@ -1371,6 +1444,17 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 Fundstelle G
 G 2006 400
@@ -1382,3 +1466,14 @@ G 2007 539
 G 2007 539
 G 2012 373
 G 2013 618
+G 2016-49
+G 2016-49
+G 2016-49
+G 2016-49
+G 2016-62
+G 2016-62
+G 2016-62
+G 2016-62
+G 2016-62
+G 2016-62
+G 2016-62
