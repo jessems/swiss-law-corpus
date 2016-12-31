@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "641.21"
 title: "Verordnung des Regierungsrates über das Halten von Hunden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.21/versions/950/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.21/versions/2189/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17648"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über das Halten von Hunden
 
-vom 16.10.1984 (Stand 01.01.2008)
+vom 16.10.1984 (Stand 01.01.2017)
 
 # 1. Hundekontrolle und Hundehaltung
 
@@ -21,7 +21,7 @@ vom 16.10.1984 (Stand 01.01.2008)
 
 <sup>1</sup> Den Politischen Gemeinden obliegt der Vollzug der Gesetzgebung über das Halten von Hunden, soweit nichts anderes bestimmt ist.
 
-<sup>2</sup> Sie arbeiten mit Tierschutzorganisationen und kynologischen Gesellschaften zusammen.
+<sup>2</sup> Sie können mit Tierschutzorganisationen und kynologisch orientierten Organisationen zusammenarbeiten. \*
 
 ###### § 1a \* Zuständigkeit
 
@@ -29,19 +29,19 @@ vom 16.10.1984 (Stand 01.01.2008)
 
 ###### § 2 \* Kennzeichnung und Registrierung
 
-<sup>1</sup> Melde- und Registrierungsstelle im Sinne von § 9 Absatz 1 des Gesetzes ist die Animal Identity Service AG (ANIS).
+<sup>1</sup> Melde- und Registrierungsstelle im Sinne von § 9 Abs. 1 des Gesetzes ist die Hundedatenbank AMICUS der Identitas AG. \*
 
 <sup>2</sup> Die Rahmenbedingungen werden in einem Vertrag mit dem Departement geregelt.
 
 ###### § 3 \* Registrierungsgebühr
 
-<sup>1</sup> Für die Registrierung eines Hundes hat die ANIS Anspruch auf eine Gebühr von maximal Fr. 25.– zuzüglich Mehrwertsteuer. \*
+<sup>1</sup> Für die Registrierung eines Hundes in der Hundedatenbank AMICUS hat die Identitas AG Anspruch auf eine Gebühr von maximal Fr. 25 zuzüglich Mehrwertsteuer. \*
 
-<sup>2</sup> Der Tierarzt stellt dem Hundehalter die Registrierungsgebühr zusammen mit den Kosten für die Kennzeichnung des Hundes in Rechnung. Die Registrierungsgebühr ist an die ANIS zu überweisen.
+<sup>2</sup> Der Tierarzt stellt dem Hundehalter die Registrierungsgebühr und die Kosten im Zusammenhang mit der Kennzeichnung des Hundes und der Meldung der Kennzeichnungsdaten in Rechnung. Die Registrierungsgebühr ist an die Identitas AG zu überweisen. \*
 
 ###### § 4 \* Weitergehende Nutzung der Datenbank
 
-<sup>1</sup> Die ANIS kann mit den Politischen Gemeinden weitergehende Vereinbarungen über die Nutzung der Datenbank abschliessen und dabei insbesondere den Einzug der Hundesteuer regeln.
+<sup>1</sup> Die Identitas AG kann mit den Politischen Gemeinden weitergehende Vereinbarungen über die Nutzung der Hundedatenbank AMICUS abschliessen und dabei insbesondere den Einzug der Hundesteuer regeln. \*
 
 ###### § 5 \* Meldungen bei Hundebissvorfällen
 
@@ -63,9 +63,9 @@ vom 16.10.1984 (Stand 01.01.2008)
 
 ###### § 7a \* Hundeerziehungskurs
 
-<sup>1</sup> Die anerkannte praktische Hundeerziehung umfasst einen Kurs mit Lerninhalten wie Leinenführigkeit, allgemeinem Gehorsam und Verhalten in der Umwelt und, sofern es das Alter zulässt, einen Welpenkurs.
+<sup>1</sup> Die anerkannte praktische Hundeerziehung umfasst einen Kurs mit mindestens zehn Lektionen mit Lerninhalten wie Leinenführigkeit, allgemeinem Gehorsam und Verhalten in der Umwelt und, sofern es das Alter des Hundes zulässt, einen Welpenkurs. \*
 
-<sup>2</sup> Das Veterinäramt regelt die Anforderungen an die Kursleiterinnen und Kursleiter sowie den Inhalt und den Umfang des Hundeerziehungskurses. Es kann eine Liste der als anerkannt geltenden Kurse erstellen.
+<sup>2</sup> Der Hundehalter hat den Besuch des Hundeerziehungskurses auf Aufforderung der Gemeinde oder des Veterinäramtes nachzuweisen. \*
 
 ###### § 7b \* Bewilligungspflicht für potentiell gefährliche Hunde
 
@@ -129,13 +129,13 @@ vom 16.10.1984 (Stand 01.01.2008)
 
 ###### § 7f \* Verweigerung der Bewilligung
 
-<sup>1</sup> Wird das Bewilligungsgesuch nicht innert der verlangten Frist eingereicht oder rechtskräftig abgewiesen, ordnet das Veterinäramt die vorsorgliche Beschlagnahme oder die Einziehung des Hundes an.
+<sup>1</sup> Wird das Bewilligungsgesuch nicht innert der verlangten Frist eingereicht oder rechtskräftig abgewiesen oder wird die Bewilligung rechtskräftig widerrufen, ordnet das Veterinäramt die vorsorgliche Beschlagnahme oder die Einziehung des Hundes an. \*
 
 # 2. Hundesteuer
 
 ###### § 8 Hundezüchter und Hundehändler
 
-<sup>1</sup> Als Hundezüchter oder Hundehändler im Sinne des § 10 Absatz 2 des Gesetzes[^2] ist anerkannt,
+<sup>1</sup> Als Hundezüchter oder Hundehändler im Sinne des § 10 Abs. 2 des Gesetzes[^2] ist anerkannt,
 
 - 1. wer die gewerbsmässige Zucht von Hunden betreibt,
 - 2. wer gewerbsmässig mit Hunden Handel betreibt und im Besitze der kantonalen tierschutzrechtlichen Bewilligung ist und
@@ -179,12 +179,12 @@ vom 16.10.1984 (Stand 01.01.2008)
 
 <sup>1</sup> Übertretungen folgender Vorschriften der Gesetzgebung über das Halten von Hunden werden mit Ordnungsbussen bestraft:
 
-- 1. unbeaufsichtigtes Herumstreunenlassen des Hundes in Wäldern und an Waldrändern sowie zur Nachtzeit im Freien (§ 2 Absatz 2 Ziffer 2 des Gesetzes) mit 200 Franken;
-- 2. nicht korrekte Beseitigung von Hundekot auf Trottoirs und Fusswegen sowie in Park-, Schul-, Spiel- oder Sportanlagen, Gärten, Futterwiesen und Gemüsefeldern (§ 2 Absatz 2 Ziffer 3 des Gesetzes) mit 150 Franken;
-- 3. unangeleintes Mitführen des Hundes in Park-, Schul-, Spiel- oder Sportanlagen sowie an verkehrsreichen Strassen (§ 3 Absatz 1 des Gesetzes) mit 50 Franken;
-- 4. Mitführen des Hundes in Kirchen, Friedhöfen, Spital- oder Badeanlagen (§ 3 Absatz 2 des Gesetzes) mit 100 Franken;
-- 5. Verstoss gegen Anleingebote oder Betretverbote der Gemeinde (§ 3 Absatz 3 des Gesetzes) mit 100 Franken;
-- 6. Nichtmitführen oder Nichtvorweisen des Bewilligungsausweises (§ 7d) mit 50 Franken.
+- 1. unbeaufsichtigtes Herumstreunenlassen des Hundes in Wäldern und an Waldrändern sowie zur Nachtzeit im Freien (§ 2 Abs. 2 Ziff. 2 des Gesetzes) mit Fr. 200;
+- 2. nicht korrekte Beseitigung von Hundekot auf Trottoirs und Fusswegen sowie in Park-, Schul-, Spiel- oder Sportanlagen, Gärten, Futterwiesen und Gemüsefeldern (§ 2 Abs. 2 Ziff. 3 des Gesetzes) mit Fr. 150;
+- 3. unangeleintes Mitführen des Hundes in Park-, Schul-, Spiel- oder Sportanlagen sowie an verkehrsreichen Strassen (§ 3 Abs. 1 des Gesetzes) mit Fr. 50;
+- 4. Mitführen des Hundes in Kirchen, Friedhöfen, Spital- oder Badeanlagen (§ 3 Abs. 2 des Gesetzes) mit Fr. 100;
+- 5. Verstoss gegen Anleingebote oder Betretverbote der Gemeinde (§ 3 Abs. 3 des Gesetzes) mit Fr. 100;
+- 6. Nichtmitführen oder Nichtvorweisen des Bewilligungsausweises (§ 7d) mit Fr. 50.
 
 # 3. Schlussbestimmung
 
@@ -200,12 +200,17 @@ keine Angabe
 |---|---|---|---|---|
 | Erlass | 16.10.1984 | 01.01.1985 | Erstfassung | keine Angabe |
 | § 1 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 1 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | 51/2016 |
 | § 1a | 29.03.1994 | 01.04.1994 | eingefügt | 13/1994 |
 | § 1a Abs. 1 | 29.06.1999 | 03.07.1999 | geändert | 26/1999 |
 | § 2 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| § 2 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 51/2016 |
 | § 3 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
 | § 3 Abs. 1 | 04.07.2006 | 15.08.2006 | geändert | 27/2006 |
+| § 3 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 51/2016 |
+| § 3 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | 51/2016 |
 | § 4 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| § 4 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 51/2016 |
 | § 5 | 20.12.2005 | 01.01.2006 | aufgehoben | 51/2005 |
 | § 5 | 29.08.2006 | 01.09.2006 | eingefügt | 35/2006 |
 | § 5 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
@@ -213,14 +218,17 @@ keine Angabe
 | § 7 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
 | § 7 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
 | § 7a | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+| § 7a Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 51/2016 |
+| § 7a Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | 51/2016 |
 | § 7b | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
 | § 7c | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
 | § 7d | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
 | § 7e | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
 | § 7f | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+| § 7f Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | 51/2016 |
 | § 9 Abs. 1, 1. | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
 | § 13 | 29.06.1999 | 03.07.1999 | aufgehoben | 26/1999 |
 | § 13 | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
 
-[^1]: 641.2
-[^2]: 641.2
+[^1]: RB 641.2
+[^2]: RB 641.2
