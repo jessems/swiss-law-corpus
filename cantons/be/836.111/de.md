@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/103878/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/103884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -14,12 +14,14 @@ format: "pdf"
 836.111
 
 Arbeitsmarktverordnung (AMV)
-vom 29.10.2003 (Stand 01.01.2013)
+vom 29.10.2003 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 31 und 35 Absatz 1 des Arbeitsmarktgesetzes vom 23. Juni
-20031) (AMG) ,
-auf Antrag der Volkswirtschaftsdirektion,
+gestützt auf Artikel 41 Absatz 2 des Bundesgesetzes vom 6. Oktober 1989 über
+die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz,
+AVG)1) sowie Artikel 31 und 35 Absatz 1 des Arbeitsmarktgesetzes vom 23.
+Juni 2003 (AMG)2),
+auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
 1 Arbeitsaufsicht und Arbeitsmarktbeobachtung
@@ -55,19 +57,20 @@ Die Amtsdauer beträgt vier Jahre.
 
 Sie endet vorzeitig, wenn ein Kommissionsmitglied die Funktion aufgibt, auf
 Grund deren es gewählt wurde.
-3
-
 1)
 
-Ersatzernennungen erfolgen für den Rest der Amtsperiode.
-
+SR 823.11
 BSG 836.11
 * Änderungstabellen am Schluss des Erlasses
 03-99
+2)
 
 836.111
+3
 
 2
+
+Ersatzernennungen erfolgen für den Rest der Amtsperiode.
 
 Art. 3
 Aufgaben
@@ -89,8 +92,7 @@ nimmt Stellung zu den jährlichen Rahmenprojekten für die arbeitsmarktlichen Ma
 2
 Neben den in Absatz 1 aufgeführten, bundesrechtlichen Aufgaben nimmt die
 KAMKO Stellung zu kantonalen Massnahmen für die Förderung und Erhaltung
-eines ausgeglichenen Arbeitsmarktes sowie zu Grundsatzregelungen für die
-Zulassung von Ausländerinnen und Ausländern zur Erwerbstätigkeit.
+eines ausgeglichenen Arbeitsmarktes. *
 Art. 4
 Übertragung von Aufgaben
 1
@@ -107,21 +109,24 @@ Art. 6
 Sekretariat
 1
 Das Amt für Berner Wirtschaft (beco) führt das Sekretariat.
-Art. 7
-Entschädigung
-1
-Die Mitglieder der KAMKO werden gemäss der Verordnung vom 2. Juli 1980
-über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen2) entschädigt.
+2
+
+Das Sekretariat nimmt die Aufgaben gemäss Artikel 4 Absatz 1 Buchstabe d
+AMG wahr. *
+
 1)
-2)
 
 BSG 836.11
-BSG 152.256
 
 3
 
 836.111
 
+Art. 7
+Entschädigung
+1
+Die Mitglieder der KAMKO werden gemäss der Verordnung vom 2. Juli 1980
+über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen2) entschädigt.
 2
 
 Expertinnen und Experten, beauftragte Personen sowie Vertreterinnen und
@@ -136,37 +141,44 @@ Finanzen
 1
 Die KAMKO stellt dem finanzkompetenten Organ Antrag für die Entschädigungen.
 
-1.2 Paritätische Kommissionen: Übertragung von Aufgaben und
-Entschädigung im Vollzug der flankierenden Massnahmen
-Art. 9
-1
-Die KAMKO kann mit den Vertragsparteien von nicht allgemeinverbindlich erklärten Gesamtarbeitsverträgen Rahmenvereinbarungen abschliessen, die
-mindestens das Verfahren für die Durchführung der Aufträge, deren Umfang
-und die Entschädigung regeln.
-2
+1.2 … *
+Art. 9 *
 
-Die Rahmenvereinbarungen sind die Grundlage für die Übertragung von Kontrollaufgaben und die Prüfung von Einzelfällen.
-3
+…
 
-Die Entschädigung wird auf Grund bundesrechtlich festgelegter oder für vergleichbare Tätigkeiten in der Privatwirtschaft üblicher Ansätze bestimmt.
-
-1.3 Bekämpfung der Schwarzarbeit
+1.3 … *
 Art. 10 *
 
 …
 
-Art. 11
-Abklärung und Kontrolle
-1
-Das beco klärt die gemeldeten Fälle von Schwarzarbeit ab oder leitet sie an
-die auf Grund besonderer gesetzlicher oder kollektivvertraglicher Bestimmungen zuständige Stelle weiter.
-2
+Art. 11 *
 
-Es kann geeignete Dritte wie paritätische Kommissionen und Betriebskommissionen mit Abklärungen und Kontrollen beauftragen.
-Art. 12
-Kostenauflage
+…
+
+Art. 12 *
+
+…
+
+Art. 13 *
+
+…
+
+1.4 Arbeitsmarktbeobachtung
+Art. 14
 1
-Die Kosten der Kontrolle tragen die kontrollierten Personen oder Firmen, sofern Fälle von Schwarzarbeit aufgedeckt werden.
+Das beco erfasst und wertet regelmässig aus:
+a
+b
+c
+d
+2)
+
+Lohnerhebungen, Beschäftigtenstatistiken und Betriebszählungen des
+Bundesamtes für Statistik,
+Daten von Arbeitgeber- und Arbeitnehmerorganisationen zu den Lohnund Arbeitsbedingungen,
+Statistiken der Arbeitslosenversicherung,
+Daten über ausländische Erwerbstätige.
+BSG 152.256
 
 836.111
 
@@ -174,28 +186,6 @@ Die Kosten der Kontrolle tragen die kontrollierten Personen oder Firmen, sofern 
 
 2
 
-Verhalten sich diese kooperativ oder ist der Kontrollaufwand gering, so kann
-von einer Kostenauflage abgesehen werden.
-Art. 13
-Datenbekanntgabe
-1
-Soweit das beco gesetzlich zur Datenbekanntgabe befugt ist, können die erforderlichen Daten anderen zuständigen Stellen über gemeinsame Informationssysteme zugänglich gemacht werden.
-
-1.4 Arbeitsmarktbeobachtung
-Art. 14
-1
-Das beco erfasst und wertet regelmässig aus:
-a
-
-Lohnerhebungen, Beschäftigtenstatistiken und Betriebszählungen des
-Bundesamtes für Statistik,
-b
-Daten von Arbeitgeber- und Arbeitnehmerorganisationen zu den Lohnund Arbeitsbedingungen,
-c
-Statistiken der Arbeitslosenversicherung,
-d
-Daten über ausländische Erwerbstätige.
-2
 Es dokumentiert Gesamtarbeitsverträge sowie Branchenvereinbarungen und
 -empfehlungen zu Lohn- und Arbeitsbedingungen.
 3
@@ -204,15 +194,11 @@ Zur Beurteilung von Einzelfällen kann es Daten für einzelne Regionen,
 Wirtschaftssektoren oder Branchen erheben.
 
 2 Arbeitsvermittlung
-2.1 Öffentliche Arbeitsvermittlung
+2.1 … *
 Art. 15 *
-Aufgaben der Gemeinde *
-1
-Die Gemeinden werden von der Führung einer Anmeldestelle gemäss Artikel
-14 Absatz 2 AMG entbunden.
-2
 
-Sie melden dem zuständigen RAV Bezüge von Leistungen der Arbeitslosenversicherung, die möglicherweise missbräuchlich sind.
+…*
+
 Art. 16 *
 
 …
@@ -220,10 +206,6 @@ Art. 16 *
 Art. 17 *
 
 …
-
-5
-
-836.111
 
 2.1a Interinstitutionelle Zusammenarbeit (IIZ) *
 Art. 17a * Aufgaben und Zusammensetzung der Steuerungsgruppe
@@ -248,18 +230,28 @@ Die Beschlüsse der Steuerungsgruppe sind für die beteiligten Behörden verbind
 Die Steuerungsgruppe setzt sich aus den Leiterinnen und Leitern folgender
 Behörden zusammen:
 a
-b
-c
+b*
+c*
 d
 e
-f
+f*
+g*
+1)
 
 beco,
 Mittelschul- und Berufsbildungsamt (MBA),
-Zentralstelle Berufs-, Studien- und Laufbahnberatung des Amtes für Kindergarten, Volksschule und Beratung (AKVB),
+Berufs-, Studien- und Laufbahnberatung (BIZ) des Mittelschul- und
+Berufsbildungsamtes (MBA),
 IV-Stelle Bern (IVB),
 Sozialamt (SOA),
-Sozialamt der Stadt Bern.
+Sozialamt der Stadt Bern,
+Amt für Migration und Personenstand (MIP).
+
+BSG 836.11
+
+5
+
+836.111
 
 Art. 17b * Organisation der Steuerungsgruppe
 1
@@ -272,18 +264,18 @@ Sie kann ständige oder projektbezogene Arbeitsgruppen einsetzen.
 
 Das beco führt das Sekretariat der Steuerungsgruppe.
 
-Art. 17c * Sozialpartner
+Art. 17c *
+
+…
+
+Art. 17d * Datenbearbeitung
 1
-Die Steuerungsgruppe bezieht die Sozialpartner in die IIZ ein, indem sie die
-KAMKO regelmässig orientiert.
+Die fallführende Stelle holt für die Datenbearbeitung und Datenbekanntgabe
+eine Einwilligungserklärung bei der zu beurteilenden Person ein.
+2
 
-1)
-
-BSG 836.11
-
-836.111
-
-6
+Die Institutionen gemäss Artikel 14 AMG übermitteln der fallführenden Stelle
+nur die Personendaten, die zur Beurteilung notwendig sind.
 
 2.2 Private Arbeitsvermittlung und Personalverleih
 Art. 18
@@ -293,7 +285,7 @@ Das beco ist insbesondere berechtigt,
 a
 b
 c*
-d
+d*
 
 sich die Bücher vorlegen zu lassen,
 Inspektionen vorzunehmen,
@@ -304,12 +296,12 @@ Art. 19
 Kaution
 1
 Die nach bundesrechtlichen Vorschriften zu leistende Kaution ist bei folgenden Stellen zu hinterlegen:
-a
-b
+a*
+b*
 
-in Form einer Bürgschaft oder Kautionsversicherung beim beco,
-in Form von Kassenobligationen oder Bareinlagen bei der Berner Kantonalbank unter Vorlage einer entsprechenden Bankbescheinigung beim
-beco.
+in Form einer Bürgschaft, Garantieversicherung oder Kautionsversicherung beim beco,
+in Form von Kassenobligationen oder Bareinlagen bei einer in der
+Schweiz tätigen Bank unter Vorlage einer entsprechenden Bankbescheinigung beim beco.
 
 3 Kantonale arbeitsmarktliche Massnahmen
 Art. 20
@@ -317,6 +309,11 @@ Beiträge an Einzelpersonen
 1
 Mit Ausnahme der Taggelder sind zugunsten von Einzelpersonen die gleichen
 Massnahmen möglich, wie sie das Bundesrecht vorsieht.
+
+836.111
+
+6
+
 2
 
 Die bundesrechtlichen Bestimmungen über Kosten und Dauer arbeitsmarktlicher Massnahmen gelten grundsätzlich auch für kantonale Beiträge.
@@ -338,11 +335,8 @@ c
 Firmen für innerbetriebliche Umschulungen zur Vermeidung von Entlassungen.
 2
 Es besteht kein Rechtsanspruch auf einen Beitrag.
-
-7
 3
 
-836.111
 Beiträge können mit Auflagen und Bedingungen verbunden werden.
 
 4
@@ -371,7 +365,14 @@ Bei Inkrafttreten dieser Verordnung hängige Verfahren sind nach neuem
 Recht zu beurteilen.
 2
 
+1)
+
 …*
+BSG 836.11
+
+7
+
+836.111
 
 3
 
@@ -394,15 +395,6 @@ Art. 27
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-1)
-2)
-
-BSG 836.11
-Aufgehoben, siehe Art. 26
-
-836.111
-
-8
 
 A1 Anhang 1 *
 Bern, 29. Oktober 2003
@@ -413,9 +405,13 @@ Der Staatsschreiber: Nuspliger
 
 Vom eidgenössischen Volkswirtschaftsdepartement genehmigt am 4. Dezember 2003
 
-9
+2)
+
+Aufgehoben, siehe Art. 26
 
 836.111
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -435,6 +431,26 @@ Beschluss
 12.09.2012
 12.09.2012
 12.09.2012
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
 Inkrafttreten
 01.01.2004
@@ -453,6 +469,26 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -471,6 +507,26 @@ Art. 17
 Art. 22
 Art. 24
 Titel A1
+Ingress
+Art. 3 Abs. 2
+Art. 6 Abs. 2
+Titel 1.2
+Art. 9
+Titel 1.3
+Art. 11
+Art. 12
+Art. 13
+Titel 2.1
+Art. 15
+Art. 17a Abs. 3, b
+Art. 17a Abs. 3, c
+Art. 17a Abs. 3, f
+Art. 17a Abs. 3, g
+Art. 17c
+Art. 17d
+Art. 18 Abs. 1, d
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
 
 Änderung
 Erstfassung
@@ -482,13 +538,33 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 Titel geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 03-99
@@ -507,25 +583,65 @@ BAG-Fundstelle
 12-69
 12-69
 12-69
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+16-069
+
+9
 
 836.111
-
-10
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Art. 3 Abs. 1, e
+Art. 3 Abs. 2
+Art. 6 Abs. 2
+Titel 1.2
+Art. 9
+Titel 1.3
 Art. 10
+Art. 11
+Art. 12
+Art. 13
+Titel 2.1
+Art. 15
 Art. 15
 Art. 15
 Art. 16
 Art. 17
 Titel 2.1a
 Art. 17a
+Art. 17a Abs. 3, b
+Art. 17a Abs. 3, c
+Art. 17a Abs. 3, f
+Art. 17a Abs. 3, g
 Art. 17b
 Art. 17c
+Art. 17c
+Art. 17d
 Art. 18 Abs. 1, c
+Art. 18 Abs. 1, d
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
 Art. 22
 Art. 24
 Art. 25 Abs. 2
@@ -533,17 +649,37 @@ Titel A1
 
 Beschluss
 29.10.2003
+26.10.2016
+12.09.2012
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+19.09.2007
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+12.09.2012
+12.09.2012
+26.10.2016
+12.09.2012
 12.09.2012
 19.09.2007
-12.09.2012
-12.09.2012
-12.09.2012
-12.09.2012
+19.09.2007
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 19.09.2007
 19.09.2007
-19.09.2007
-19.09.2007
+26.10.2016
+26.10.2016
 14.10.2009
+26.10.2016
+26.10.2016
+26.10.2016
 12.09.2012
 12.09.2012
 19.09.2007
@@ -551,17 +687,37 @@ Beschluss
 
 Inkrafttreten
 01.01.2004
+01.01.2017
+01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2013
 01.01.2013
 01.01.2008
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2008
+01.01.2017
+01.01.2017
 01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
 01.01.2013
 01.01.2008
@@ -569,17 +725,37 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
 Titel geändert
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -587,17 +763,37 @@ aufgehoben
 
 BAG-Fundstelle
 03-99
+16-069
+12-69
+16-069
+16-069
+16-069
+16-069
+16-069
+07-100
+16-069
+16-069
+16-069
+16-069
+12-69
+12-69
+16-069
+12-69
 12-69
 07-100
-12-69
-12-69
-12-69
-12-69
+07-100
+16-069
+16-069
+16-069
+16-069
 07-100
 07-100
-07-100
-07-100
+16-069
+16-069
 09-119
+16-069
+16-069
+16-069
 12-69
 12-69
 07-100
