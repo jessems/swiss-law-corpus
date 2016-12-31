@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Verordnung vom 25. Mai 2016 über den Gütertransport durch Bahn- und Schifffahrtsunternehmen (Gütertransportverordnung, GüTV)"
 short: "GüTV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20160701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schifffahrtsunternehmen
 742.411
 
 (Gütertransportverordnung, GüTV)
-vom 25. Mai 2016 (Stand am 1. Juli 2016)
+vom 25. Mai 2016 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 5 Absatz 1, 6 Absatz 2, 14 Absatz 3,
@@ -222,7 +222,10 @@ a.
 
 Kosten für Traktionsmittel;
 
-b.5 …
+b.
+
+Kosten für die Anschlussvorrichtung;
+
 c.
 
 Entschädigungen an Behörden und Kommissionen;
@@ -280,11 +283,8 @@ bei Hafenanlagen: höchstens 50 Prozent der anrechenbaren Kosten.
 2 Das BAV legt die Höhe des Investitionsbeitrags aufgrund der Kriterien nach Arti-
 
 kel 8 Absatz 3 GüTG im Einzelfall fest.
-5
 
 4
-
-In Kraft ab 1. Jan. 2017.
 
 Gütertransportverordnung
 
@@ -548,7 +548,7 @@ Eisenbahnen
 2 Bestellt ein Kanton ein Angebot auf dem Netz der Schmalspurbahnen, so können
 
 die Betriebsbeiträge des Bundes bis zum prozentualen Anteil der Bundesbeteiligung
-nach Anhang 2 der Verordnung vom 11. November 20096 über die Abgeltung des
+nach Anhang 2 der Verordnung vom 11. November 20095 über die Abgeltung des
 regionalen Personenverkehrs (ARPV) erhöht werden.
 3 Das BAV schliesst gemeinsam mit dem Kanton eine Vereinbarung mit der Leis-
 
@@ -609,7 +609,7 @@ lungen der Kantone im Güterverkehr auf dem Schmal- und Normalspurnetz beteilige
 
 2027 fördern.
 
-6
+5
 
 8
 
@@ -721,7 +721,7 @@ schen Neuerung, die praktischen Resultate und den tatsächlichen Nutzen für den
 Gütertransport auf der Schiene.
 2 Die Inhalte des Berichts gelten nicht als Berufs-, Geschäfts- oder Fabrikations-
 
-geheimnis im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 20047.
+geheimnis im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 20046.
 
 5. Abschnitt:
 Investitions- und Betriebsbeiträge an den Transport begleiteter
@@ -732,7 +732,7 @@ Art. 24
 begleiteter Motorfahrzeuge (Autoverlad), so werden Investitionsbeiträge als unverzinsliche, rückzahlbare Darlehen oder als A-Fonds-perdu-Beiträge gewährt.
 2 Das Bestell- und Beitragsverfahren für die Ausrichtung der Betriebsbeiträge richtet
 
-sich nach den Artikeln 16–23 ARPV8.
+sich nach den Artikeln 16–23 ARPV7.
 
 6. Abschnitt:
 Anschlussgewährung, Planung und Bau von Anschlussgleisen
@@ -754,8 +754,8 @@ Die Infrastrukturbetreiberin und der direkte Anschliesser vereinbaren in einem
 Anschlussvertrag die Aufgaben und Zuständigkeiten namentlich bezüglich Bau,
 Betrieb, Instandhaltung und Rückbau der Anschlussvorrichtung.
 
+6
 7
-8
 
 10
 
@@ -822,13 +822,13 @@ Nähe von Anschlussgleisen, sofern diese Bauten und Anlagen den sicheren Betrieb
 der Anschlussgleise beeinträchtigen könnten.
 2 Nicht dieser Prüfung unterliegen Baugesuche für Bauten und Anlagen nach Arti-
 
-kel 1a der Verordnung vom 2. Februar 20009 über das Plangenehmigungsverfahren
+kel 1a der Verordnung vom 2. Februar 20008 über das Plangenehmigungsverfahren
 für Eisenbahnen (VPVE).
 3 Die zur Prüfung einzureichenden Unterlagen bestimmen sich nach Artikel 3 Ab-
 
 sätze 1 und 2 VPVE.
 
-9
+8
 
 SR 742.142.1
 
@@ -864,7 +864,7 @@ Betriebsbewilligung
 1 Die Erteilung der Betriebsbewilligung ist dem BAV spätestens drei Monate vor der
 
 geplanten Inbetriebnahme des Anschlussgleises zu beantragen. Für die einzureichenden Unterlagen gilt Artikel 8 der Eisenbahnverordnung vom 23. November
-198310 (EBV).
+19839 (EBV).
 2 Das BAV kann die Bewilligung entziehen, wenn ein sicherer Betrieb des An-
 
 schlussgleises, insbesondere wegen mangelhaften Unterhalts, nicht mehr gewährleistet ist.
@@ -884,15 +884,15 @@ gewährleisten.
 
 müssen darin insbesondere das Tragen der persönlichen Schutzausrüstung
 sowie die erforderlichen Massnahmen bei Ereignissen nach den Artikeln 15 und 16
-der Verordnung vom 17. Dezember 201411 über die Sicherheitsuntersuchung von
+der Verordnung vom 17. Dezember 201410 über die Sicherheitsuntersuchung von
 Zwischenfällen im Verkehrswesen vorschreiben.
 
 3 Anschliesser, die Fahrten selber durchführen, müssen die für einen sicheren Be-
 
 trieb auf dem Anschlussgleis notwendigen Betriebsvorschriften erlassen.
 
+9
 10
-11
 
 12
 
@@ -907,7 +907,7 @@ Gütertransportverordnung
 
 Monate vor der beabsichtigten Inkraftsetzung, dem BAV als Grundlage für dessen
 Aufsichtstätigkeit zur Verfügung stellen. Betriebsvorschriften, die von den gestützt
-auf Artikel 17 Absatz 3 EBG12 vom BAV erlassenen Fahrdienstvorschriften abweichen, sind spätestens drei Monate vor der beabsichtigten Inkraftsetzung dem BAV
+auf Artikel 17 Absatz 3 EBG11 vom BAV erlassenen Fahrdienstvorschriften abweichen, sind spätestens drei Monate vor der beabsichtigten Inkraftsetzung dem BAV
 zur Genehmigung zu unterbreiten.
 Art. 34
 
@@ -928,7 +928,7 @@ periodisch zu überprüfen.
 
 4 Für Personen, die auf Anschlussgleisen Triebfahrzeuge führen oder sicherheitsre-
 
-levante Tätigkeiten ausüben, gelten die gestützt auf die Verordnung vom 4. November 200913 über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich vom
+levante Tätigkeiten ausüben, gelten die gestützt auf die Verordnung vom 4. November 200912 über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich vom
 UVEK erlassenen Ausführungsbestimmungen.
 Art. 35
 
@@ -936,7 +936,7 @@ Fahrzeuge
 
 1 Für Fahrzeuge, die nur auf Anschlussgleisen verkehren, gelten die gestützt auf
 
-Artikel 81 EBV14 vom UVEK erlassenen Ausführungsbestimmungen.
+Artikel 81 EBV13 vom UVEK erlassenen Ausführungsbestimmungen.
 2 Diese Fahrzeuge bedürfen keiner Betriebsbewilligung.
 
 8. Abschnitt:
@@ -952,9 +952,9 @@ wichtige Rechtsgüter abzuwenden.
 sowie den Sicherheitsbestimmungen bewilligen, wenn der Gesuchsteller nachweist,
 dass:
 
+11
 12
 13
-14
 
 SR 742.101
 SR 742.141.2
@@ -992,7 +992,7 @@ die Sicherheit erfordert.
 
 3 Bei elektrischen Anlagen gilt der Anschliesser als Betriebsinhaber im Sinne von
 
-Artikel 46 EBV15.
+Artikel 46 EBV14.
 Art. 38
 
 Haftpflichtversicherung
@@ -1017,7 +1017,7 @@ insbesondere über die von den Anschliessern mitzuteilenden Angaben.
 den Betrieb von Anschlussgleisen durch.
 3 Es kann Aufsichtstätigkeiten Dritten übertragen.
 
-15
+14
 
 14
 
@@ -1094,24 +1094,24 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 4. November 200916 über die Förderung des Bahngüterverkehrs;
+Verordnung vom 4. November 200915 über die Förderung des Bahngüterverkehrs;
 
 2.
 
-Verordnung vom 26. Februar 199217 über die Anschlussgleise;
+Verordnung vom 26. Februar 199216 über die Anschlussgleise;
 
 3.
 
-Gütertransportverordnung vom 4. November 200918.
+Gütertransportverordnung vom 4. November 200917.
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…19
+…18
 
+15
 16
 17
 18
-19
 
 16
 
