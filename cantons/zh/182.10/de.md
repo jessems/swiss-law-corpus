@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2016-10-26"
-source: "https://www.lexfind.ch/tolv/133181/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/133185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -822,6 +822,8 @@ Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
 2016.
 17 Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft
 seit 26. Oktober 2016.
+18 Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft
+seit 1. Januar 2017.
 
 18
 
@@ -926,15 +928,16 @@ Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
-Hombrechtikon
+Hombrechtikon18
 
-Bubikon, Grüningen, Hombrechtikon
-
-Horgen
-Illnau-Effretikon
+Bubikon (Gemeindeteil Wolfhausen),
+Grüningen, Hombrechtikon
 
 Horgen
-17
+
+Horgen
+
+Illnau-Effretikon17
 
 Brütten, Illnau-Effretikon (ohne
 Gemeindeteil Kyburg), Lindau
@@ -1008,8 +1011,11 @@ Rümlang
 
 Rümlang
 
+18
+
 Rüti
 
+Bubikon (Gemeindeteil Bubikon),
 Dürnten, Rüti
 
 Schlieren
@@ -1033,13 +1039,15 @@ Turbenthal
 
 Turbenthal, Wila, Wildberg
 
-Urdorf
-
-Urdorf
-
 20
 
 Römisch-katholische Körperschaft – Kirchenordnung
+
+182.10
+
+Urdorf
+
+Urdorf
 
 Uster
 
@@ -1066,11 +1074,7 @@ Winterthur
 
 Winterthur
 
-Zell
-
-17
-
-182.10
+Zell17
 
 Illnau-Effretikon (Gemeindeteil
 Kyburg), Schlatt, Weisslingen, Zell
