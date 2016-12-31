@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "732.1.25"
-title: "Verordnung über den mittleren Baukostenindex der Gebäudeversicherung für 2016"
+title: "Verordnung über den mittleren Baukostenindex der Gebäudeversicherung für 2017"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/26522/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/26526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5787"
 format: "pdf"
 ---
 
 732.1.25
 Verordnung
-vom 30. November 2015
+vom 22. November 2016
 
 über den mittleren Baukostenindex der
-Gebäudeversicherung für 2016
+Gebäudeversicherung für 2017
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 30 Abs. 2 des Gesetzes vom 6. Mai 1965 über die
@@ -30,24 +30,24 @@ Freiburg stützt sich auf den Index des Espace Mittelland (Hochbau). Er
 wird vom Bundesamt für Statistik festgesetzt und gilt für den Kanton
 Freiburg.
 Zwischen dem 1. April 2011, Referenzdatum für unsere letzte Anpassung
-auf den 1. Januar 2012, und dem 1. April 2015 hat sich der Index Espace
-Mittelland (Hochbau) um 0,6 % vermindert.
+auf den 1. Januar 2012, und dem 1. April 2016 hat sich der Index Espace
+Mittelland (Hochbau) um 0,3 % vermindert.
 Aufgrund des geringfügigen Rückgangs dieses Indexes werden die
-Versicherungswerte der Gebäude per 1. Januar 2016 nicht indexiert. Der im
-Jahr 2016 angewendete Index beläuft sich damit auf 101,00 Punkte bei
+Versicherungswerte der Gebäude per 1. Januar 2017 nicht indexiert. Der im
+Jahr 2017 angewendete Index beläuft sich damit auf 101,1 Punkte bei
 einem Basisindex von 100 Punkten per 1. Oktober 2010.
 Auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-Der mittlere Baukostenindex zur Ermittlung des Versicherungswertes der
-Gebäude per 1. Januar 2016 wird auf der Grundlage von 2010 auf
-101,00 Punkte festgesetzt.
+Der mittlere Baukostenindex zur Ermittlung des Versicherungswerts der
+Gebäude per 1. Januar 2017 wird auf der Grundlage von 2010 auf
+101,1 Punkte festgesetzt.
 
 1
 
 732.1.25
 Art. 2
-Diese Verordnung tritt am 1. Januar 2016 in Kraft.
+Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 2
