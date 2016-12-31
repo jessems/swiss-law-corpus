@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4087/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/4089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 1
 
 172.311
@@ -19,7 +19,7 @@ zur Personalverordnung (StKB PeV)
 vom 13. April 19991
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November 1998, 2
+gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November 1998,2
 beschliesst:
 
 I. Anstellung und Auflösung des Arbeitsverhältnisses
@@ -30,15 +30,77 @@ Die Standeskommission ist als Anstellungsbehörde Vertragspartei bei Arbeitsvert
 
 Grundsatz
 
-Art. 2 - Art. 34
-Art. 4
-Die Anstellung von Aushilfskräften und Praktikanten erfolgt im Rahmen des budgetierten oder von der Standeskommission genehmigten Betrages durch den zuständigen Departementsvorsteher. Die Lohnvereinbarung erfolgt in Absprache mit dem
-Finanzdepartement.
+Art. 24
+Art. 35
+1
 
+Die Standeskommission erlässt einen Stellenplan.
+
+2
+
+Ordentliche Anstellungen ausserhalb des Stellenplans sind nur ausnahmsweise zulässig.
+3
+
+Der Stellenplan wird jährlich überprüft und bei Bedarf angepasst.
+
+1 Mit Revisionen vom 23. Januar 2001, 17. Dezember 2002, 1. Juli 2003, 11. Oktober 2005, 10. Januar 2006, 2. Februar 2010, 4. Oktober 2010, 6. September 2011, 25. Juni 2013 und 6. Dezember
+2016.
+2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003.
+3 Abgeändert durch StKB vom 1. Juli 2003.
+4 Aufgehoben durch StKB vom 1. Juli 2003.
+5 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Stellenplan
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+
+172.311
+
+2
+
+Art. 41
 Aushilfskräfte
-und Praktikanten
 
-Art. 55
+1
+
+Aushilfskräfte werden zur Überbrückung ausgewiesener Engpässe eingesetzt. Die
+Anstellung ist zu befristen, in der Regel höchstens für sechs Monate.
+2
+
+Die Aushilfskräfte werden unter vorgängiger Information der Standeskommission
+durch den Departementsvorsteher angestellt.
+3
+
+Im Falle von Personalausfällen kann der Departementsvorsteher unter vorgängiger
+Information der Standeskommission statt der Anstellung einer Aushilfe bestehende
+Pensen entsprechend erhöhen. Die Erhöhung fällt, gegebenenfalls unter Beachtung
+einer angemessenen Übergangsfrist, mit dem Wegfall des Personalausfalls dahin.
+4
+
+Für die Verpflichtung von Leihpersonal finden Abs. 1 und 2 sinngemäss Anwendung.
+Art. 4a2
+Praktikanten
+
+1
+
+Praktika dienen Ausbildungszwecken.
+
+2
+
+Praktikanten werden durch den Departementsvorsteher angestellt.
+
+3
+
+Die Anstellung ist zu befristen, in der Regel auf ein Semester.
+
+4
+
+Für juristische Praktikanten mit einem Masterabschluss gelten bei Facheinsätzen
+auf dem Gericht, bei der Staatsanwaltschaft oder in der Verwaltung die Lohnbestimmungen für den Kanton St.Gallen. Der Anteil für das 13. Monatsgehalt ist in
+den festgelegten monatlichen Ansätzen enthalten.
+Art. 53
+Teilzeitangestellte
+
 1
 
 Teilzeitangestellte sind den Vollzeitangestellten grundsätzlich gleichgestellt.
@@ -47,225 +109,225 @@ Teilzeitangestellte sind den Vollzeitangestellten grundsätzlich gleichgestellt.
 
 Abweichungen von der Gleichstellung ergeben sich bei den zeitgebundenen Rechten und Pflichten, insbesondere bei den Arbeitszeiten, bei Nebenbeschäftigungen,
 bei den Ferien, beim Urlaub oder beim Lohn.
+Art. 5a4
 
-1 Mit Revisionen vom 23. Januar 2001, 17. Dezember 2002, 1. Juli 2003, 11. Oktober 2005, 10. Januar 2006, 2. Februar 2010, 4. Oktober 2010, 6. September 2011 und 25. Juni 2013.
-2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003.
-3 Abgeändert durch StKB vom 1. Juli 2003.
-4 Aufgehoben durch StKB vom 1. Juli 2003.
-5 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+Lernende
 
-Teilzeitangestellte
+1
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Das Personalamt stellt für die Verwaltung jährlich mindestens drei Lernende an.
+Die Ausbildungsplätze werden in Zusammenarbeit mit dem Ratschreiber und den
+Departementssekretären festgelegt.
+2
+
+Das Personalamt legt im Rahmen der Personalgesetzgebung Inhalt und Ablauf der
+Ausbildung fest.
+
+1 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+4 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+3
 
 172.311
 
-2
-
 B. Stellenausschreibung
-Art. 6
-Öffentliche Ausschreibung
+Art. 61
+Die Ausschreibung erfolgt wahlweise im Internet, im amtlichen Publikationsorgan
+oder in weiteren Medien.
 
-1
+Ausschreibung
 
-Dauerstellen sind auszuschreiben. Dies gilt sowohl für Vollzeit- wie auch für Teilzeitstellen.
-2
+Art. 72
+Das Personalamt ist für die administrative Abwicklung der Ausschreibung und des
+Auswahlprozesses verantwortlich.
 
-Von der Ausschreibung kann beim Vorliegen besonderer Umstände abgesehen
-werden, insbesondere wenn:
- ein Lehrling, der beim Kanton seine Lehre absolviert hat, eine Stelle übernehmen
-will und die dafür notwendigen Qualifikationen aufweist
- eine Mitarbeiterin oder ein Mitarbeiter des Kantons eine Stelle übernehmen will
-und die dafür notwendigen Qualifikationen aufweist
- aus Diskretionsgründen eine Stelle nicht ausgeschrieben werden kann.
-Art. 7
 Zuständigkeit
 
-1
+Art. 83
+Die Bewerbungsgespräche werden im Regelfall unter Beizug des Personalamtes
+durchgeführt.
 
-Die Ausschreibungen werden durch die Fachstelle Personalwesen vorgenommen.
-
-2
-
-Die Bewerbungen werden durch die Fachstelle Personalwesen entgegengenommen und an die zuständigen Departemente weitergeleitet.
-Art. 8
 Bewerbungsgespräche
 
-Die Standeskommission bestimmt die Bewerbungskommission, welche nach erfolgten Bewerbungsgesprächen Antrag an die Standeskommission stellt.
 C. Anstellung
 Art. 9
+Die Anstellung erfolgt mit schriftlichem Vertrag aufgrund der Bedingungen, welche
+mit der Bewerberin oder dem Bewerber vereinbart worden sind.
 
 Vertrag
 
-Die Anstellung erfolgt mit schriftlichem Vertrag aufgrund der Bedingungen, welche
-mit der Bewerberin oder dem Bewerber vereinbart worden sind.
 D. Wohnsitzpflicht
-Art. 10
-
-Grundsatz
-
-Die Standeskommission kann die Wohnsitzpflicht festlegen, wenn dies die Art der
-Tätigkeit oder die besondere Bedeutung der Stelle rechtfertigen, insbesondere
-wenn:
-- rasche oder unvermittelte zeitliche Verfügbarkeit
-- Kontakt zur Bevölkerung
-- Kenntnis der lokalen Verhältnisse
-notwendig ist.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-3
-
-172.311
-
+Art. 104
 E. Mitarbeiterdaten
-Art. 11
-Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, der Fachstelle Personalwesen
-diejenigen Angaben mitzuteilen, welche für die Aktualisierung ihrer Personaldaten
-notwendig sind. Dies umfasst insbesondere Angaben und Änderungen der Wohnadresse, des Zivilstandes, von Geburten, des Anspruchs auf Kinderzulagen, von Todesfällen der engsten Familie sowie von Weiterbildungsabschlüssen.
+Art. 115
+Die Mitarbeitenden sind verpflichtet, dem Personalamt diejenigen Angaben mitzuteilen, welche für die Aktualisierung ihrer Personaldaten notwendig sind. Dies umfasst
+insbesondere Angaben und Änderungen der Wohnadresse, des Zivilstandes, von
+Geburten, des Anspruchs auf Kinderzulagen, von Todesfällen der engsten Familie
+sowie von Weiterbildungsabschlüssen.
+
+1 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4 Aufgehoben durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+5 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
 
 Meldepflicht
 
-F. Arbeitszeugnis
-Art. 121
-1
-
-Die Fachstelle Personalwesen verfasst die Arbeitszeugnisse. Das Departement liefert die Grundlagen.
-
-Ausstellung
-
-2
-
-Grundlage für das Arbeitszeugnis bilden die jährlichen Mitarbeitergespräche, welche schriftlich festgehalten werden.
-3
-
-Das Arbeitszeugnis wird vom Departementsvorsteher unterzeichnet.
-G. Auflösung des Arbeitsverhältnisses
-Art. 132
-Art. 14
-
-Die Mitarbeiterinnen und Mitarbeiter richten ihr Kündigungsschreiben an den Departementsvorsteher.
-
-Kündigungsschreiben
-
-H. Annahme von Geld, geldwerten Leistungen und Geschenken
-Art. 15
-Es ist den Mitarbeiterinnen und Mitarbeitern untersagt, Geld, geldwerte Leistungen
-oder Geschenke im Zusammenhang mit erkennbaren Gegenleistungen anzunehmen.
-
-Grundsatz
-
-Art. 16
-1
-
-Als Verfehlung im Sinne von Art. 20 der Personalverordnung gilt die Annahme von
-Geld, geldwerten Leistungen oder Geschenken im Werte von mehr als Fr. 100.--.
-1 Aufgehoben (Abs. 4) durch StKB vom 1. Juli 2003.
-2 Aufgehoben durch StKB vom 1. Juli 2003.
-
-Grenzwert
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.311
 
 4
 
-2
+Art. 11a1
+Aufbewahrung
 
-Verfehlungen gemäss Abs. 1 werden von der Standeskommission mit den ihr gut
-scheinenden Massnahmen geahndet.
-3
+Unterlagen, die für die Besetzung einer Stelle, die Dokumentation der Anstellung
+oder die Beurteilung von Mitarbeitenden von Bedeutung sind, sind beim Personalamt aufzubewahren.
+F. Arbeitszeugnis
+Art. 122
 
-Die gemäss Abs. 1 angenommenen Gelder etc. verfallen dem Kanton.
-Art. 17
-
-Verwendung unter dem Grenzwert
+Ausstellung des
+Arbeitszeugnisses
 
 1
 
-Bei der Annahme von Geld, geldwerten Leistungen und Geschenken bis zu einem
-Betrag von Fr. 100.-- gelten folgende Regelungen:
-a) Geld und geldwerte Leistungen sind einer allen Mitarbeiterinnen oder Mitarbeitern zugänglichen Kasse des Departementes oder der Abteilung zu übergeben.
-b) Andere Geschenke, insbesondere unteilbare, können von der jeweiligen Mitarbeiterin oder vom jeweiligen Mitarbeiter behalten werden.
+Das Personalamt verfasst die Arbeitszeugnisse. Das Departement liefert die
+Grundlagen.
 2
 
-Die Annahme von Beträgen von Fr. 50.-- bis Fr. 100.-- sind dem Departementsvorsteher und der Fachstelle Personalwesen zu melden.
+Grundlage für das Arbeitszeugnis bilden im Wesentlichen die Stellenbeschreibung
+und die jährlichen Mitarbeitergespräche.
+3
+
+Das Arbeitszeugnis wird vom Departementsvorsteher und dem Leiter des Personalamtes unterzeichnet.
+G. Auflösung des Arbeitsverhältnisses
+Art. 133
+Besondere Kündigungsfristen
+
+Für den Ratschreiber und die Departementssekretäre beträgt die Kündigungsfrist
+mindestens vier Monate.
+Art. 144
+
+Kündigungsschreiben
+
+Die Mitarbeitenden richten ihr Kündigungsschreiben an das Personalamt.
+H. Annahme von Geld, geldwerten Leistungen und Geschenken
+Art. 155
+
+Generelles
+Geschenkannahmeverbot
+
+1
+
+Die Mitarbeitenden dürfen weder für sich noch für andere Geschenke oder sonstige Vorteile fordern oder annehmen, wenn dies im Rahmen des Anstellungsverhältnisses geschieht.
+
+1 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Aufgehoben (Abs. 4) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 6. Dezember 2016
+(Inkrafttreten: 1. Januar 2017).
+3 Aufgehoben durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+5 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+5
+
+172.311
+
+2
+
+Wenn Mitarbeitende Höflichkeitsgeschenke nicht ablehnen können, so melden sie
+dies dem Departementsvorsteher. Dieser entscheidet über die Verwendung der
+Geschenke.
+3
+
+Die Departementsvorsteher können für bestimmte Ämter oder Dienststellen die
+Annahme von Höflichkeitsgeschenken abweichend regeln.
+Art. 161
+1
+
+Verstösse gegen das Verbot des Forderns oder der Annahme von Geld, geldwerten Leistungen oder Geschenken werden von der Standeskommission geahndet.
+
+Verstösse
+
+2
+
+Widerrechtlich angenommene Geschenke oder Gelder verfallen an den Kanton.
+Art. 172
+
 II. Stellenbeschreibungen
 
-Art. 18
-Zweck
-
+Art. 183
 1
 
 Für jede Stelle wird eine Stellenbeschreibung erstellt, welche jährlich zu überprüfen
 und gegebenenfalls anzupassen ist.
-2
-
-Die Stellenbeschreibung dient der Umschreibung eines Arbeitsplatzes im Hinblick
-auf die Aufgaben und Tätigkeiten, die Verantwortung und die Zuständigkeiten sowie
-die Kompetenzen.
-Art. 19
-Zuständigkeit
-
-1
-
-Die Departemente sind dafür verantwortlich, dass die Stellenbeschreibungen in
-den Departementen jährlich überprüft und gegebenenfalls aktualisiert werden. Die
-Fachstelle Personalwesen leistet dabei administrative Unterstützung.
-2
-
-Jeder Stelleninhaber aktualisiert in der Regel die Stellenbeschreibung für seine eigene Stelle.
-3
-Der direkte Vorgesetzte überprüft die geänderte Stellenbeschreibung und unterzeichnet diese, wenn er damit einverstanden ist. Der Departementssekretär visiert
-die geänderte Stellenbeschreibung.
-4
-
-Die Stellenbeschreibungen werden durch die Fachstelle Personalwesen aufbewahrt.
-Art. 20
-Inhalt
-
-Die Stellenbeschreibungen beinhalten
-vorgesetzte Stelle / Stellvertretung für / wird vertreten durch ...
-die Hauptaufgaben
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-5
-
--
-
-172.311
-
-gewünschte Anforderungen an den Stelleninhaber
-Kompetenzen
-Verantwortung
-III. Funktionsbewertung
-
-Art. 21
-Die Funktionsbewertung bildet den Rahmen für die lohnmässige Einstufung.
 
 Zweck
 
-Art. 22
-1
-
-Neue oder wesentlich geänderte Stellen sind neu zu bewerten.
-
-Überarbeitung
-
 2
 
-Die Funktionsbewertung erfolgt durch den betroffenen Departementsvorsteher. Er
-zieht dabei die Fachstelle Personalwesen und eine Vertretung des Staatspersonalverbandes bei.
+Die Stellenbeschreibung dient der Umschreibung der mit einer Stelle zusammenhängenden Aufgaben samt Verantwortung, Zuständigkeiten und Kompetenzen.
+Art. 194
+1
+
+Die Stellenbeschreibungen werden jährlich überprüft und gegebenenfalls aktualisiert.
+2
+
+Der Vorgesetzte erarbeitet die Aktualisierung unter Einbezug des Stelleninhabers.
+Das Personalamt leistet bei Bedarf administrative Unterstützung.
+3
+
+Der Departementsvorsteher visiert die aktualisierten Stellenbeschreibungen und
+lässt sie dem Personalamt zukommen.
+
+1 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Aufgehoben durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Abgeändert (Abs. 2) durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Aktualisierung
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+
+172.311
+
+6
+
+Art. 201
+Inhalt
+
+Die Stellenbeschreibungen enthalten insbesondere die Bezeichnung der vorgesetzten Stelle, die Stellvertretungsregelung sowie die Umschreibung der Hauptaufgaben, Kompetenzen und Verantwortung.
+III. Funktionsbewertung
+
+Art. 21
+Zweck
+
+Die Funktionsbewertung bildet den Rahmen für die lohnmässige Einstufung.
+Art. 222
+
+Neubewertung
+
+1
+
+Neue oder wesentlich geänderte Stellen werden von der Standeskommission neu
+bewertet.
+2
+
+Das Departement bereitet die Bewertung unter Beizug des Personalamtes vor und
+stellt Antrag.
 IV. Lohn
 
 A. Lohnsystem
 Art. 23
+Lohnrahmen
+
 1
 
 Die Standeskommission legt für jede Funktionsstufe den minimalen und den maximalen Lohn fest.
-
-Lohnrahmen
-
 2
 
 Der Gesamtlohnrahmen ist zweigeteilt, einerseits in den Funktionslohnrahmen und
@@ -277,28 +339,28 @@ höchstmöglichen Lohn begrenzt.
 4
 
 Der Leistungslohnrahmen ist für den internen Gebrauch und ist vertraulich zu behandeln.
+
+1 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+7
+
+172.311
+
 Art. 24
 1
 
 Der Funktionslohnrahmen beinhaltet die Entlöhnung bei durchschnittlicher Leistung. Im Funktionslohn ist auch die Erfahrung berücksichtigt.
+
+Begriffe
+
 2
 
 Der Leistungslohnrahmen beinhaltet die Entlöhnung für überdurchschnittliche
 Leistungen. Der Leistungslohn kann jährlich überprüft werden.
-
-Begriffe
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-172.311
-
-6
-
 B. Lohnfestsetzung
 Art. 25
-Lohnvereinbarung bei der
-Anstellung
-
 1
 
 Bei der Anstellung wird der Lohn aufgrund der Funktionsstufe, der Ausbildung, der
@@ -306,25 +368,30 @@ Erfahrung und des Arbeitsmarktes vereinbart.
 2
 
 Der Lohn wird vom Vorsteher des Finanzdepartementes zusammen mit dem zuständigen Departementsvorsteher festgelegt und mit der Bewerberin bzw. dem Bewerber vereinbart.
+
+Lohnvereinbarung bei der
+Anstellung
+
 3
 
 Die Standeskommission als Anstellungsbehörde genehmigt den Lohn, sofern nicht
 eine andere Instanz für die Anstellung als zuständig erklärt wird.
 Art. 26
+Der Lohn wird jeweils auf den 1. Januar für das folgende Kalenderjahr überprüft.
+
 Überprüfung des
 Lohnes
 
-Der Lohn wird jeweils auf den 1. Januar für das folgende Kalenderjahr überprüft.
+Art. 27
+1
+
+Beim bestehenden Arbeitsverhältnis sind ordentliche Anpassungen des Funktionslohnes möglich aufgrund
+- der Erfahrung und deren Umsetzung
+- der Aus- und Weiterbildung.
 
 Lohnanpassungen beim
 Funktionslohn
 
-1
-
-Art. 27
-Beim bestehenden Arbeitsverhältnis sind ordentliche Anpassungen des Funktionslohnes möglich aufgrund
-der Erfahrung und deren Umsetzung
-der Aus- und Weiterbildung.
 2
 
 Die Anpassung erfolgt aufgrund der Mitarbeiterbeurteilung, welche auch über die
@@ -334,9 +401,6 @@ Erfahrung und die Aus- und Weiterbildung Auskunft gibt.
 Bei einer Änderung der Funktionsstufe wird der Lohn neu vereinbart wie bei einer
 Neuanstellung.
 Art. 28
-Lohnanpassungen beim
-Leistungslohn
-
 1
 
 Das erstmalige Gewähren sowie Lohnanpassungen im Leistungslohn erfolgen aufgrund überdurchschnittlicher Leistungen. Die Mitarbeiterbeurteilung bildet die
@@ -344,6 +408,16 @@ Grundlage dazu.
 2
 
 Die Standeskommission kann in begründeten Ausnahmefällen vom Leistungslohnrahmen abweichen.
+
+Lohnanpassungen beim
+Leistungslohn
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+
+172.311
+
+8
+
 Art. 29
 Ausserordentliche Lohnanpassungen
 
@@ -356,395 +430,423 @@ Beim bestehenden Arbeitsverhältnis sind ausserordentliche Lohnanpassungen
 möglich aufgrund
 der Leistung
 der Erfahrung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-7
-
--
-
-172.311
-
 der Aus- und Weiterbildung
 Übernahme von zusätzlichen Aufgaben.
 Art. 30
+Einmalige Prämien
 
 1
 
 Es können für besondere Leistungen einmalige Prämien gewährt werden. Diese
 sind in der kantonalen Versicherungskasse nicht versichert.
-
-Einmalige Prämien
-
 2
 
 Die Beurteilung der besonderen Leistungen und die Festsetzung der daraus resultierenden einmaligen Prämie obliegt dem Departementsvorsteher.
 Art. 31
-Über Lohnanpassungen und das anzuwendende Verfahren entscheidet die Standeskommission.
-C. Lohnauszahlung
-
 Zuständigkeit
 und Verfahren
 bei Lohnanpassungen
 
+Über Lohnanpassungen und das anzuwendende Verfahren entscheidet die Standeskommission.
+C. Lohnauszahlung
 Art. 321
+
+Zeitpunkt
+
 1
 
 Die monatliche Lohnzahlung erfolgt unter Abzug der gesetzlich vorgeschriebenen
 sowie der reglementarischen Beiträge für die Vorsorge vor dem Ende des laufenden Monats, in der Regel am 25. auf ein Bank- oder Postkonto der Mitarbeiterin oder des Mitarbeiters.
-
-Zeitpunkt
-
 2
 
 Der 13. Monatslohn wird im November ausbezahlt.
 Art. 33
 
+13. Monatslohn
+
 1
 
 Bei Ein- oder Austritt während des Jahres sowie bei unbezahltem Urlaub wird der
 13. Monatslohn pro rata temporis ausgerichtet.
-
-13. Monatslohn
-
 2
 
 Während der Lohnfortzahlung infolge Krankheit, Unfall, Schwangerschaft oder Militärdienst erfolgt keine pro-rata-Kürzung des 13. Monatslohnes.
 3
 
 Bei einem Austritt während der Probezeit entfällt der Anspruch auf eine pro-rataZahlung des 13. Monatslohnes.
-Art. 33a2
-1
 
-Bei unregelmässigen oder kurzen Arbeitseinsätzen kann Stundenlohn abgemacht
-werden.
-2
-
-Im Stundenlohn sind die Feiertagsentschädigung, der 13. Monatslohn und die Ferien, bei einem Ferienanspruch von 4 Wochen pro Jahr mit insgesamt 8.33 %, bei
-einem solchen von 5 Wochen mit 10.64 %, abgegolten.
 1 Abgeändert durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
 
-Stundenlohn
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-172.311
-
-8
-
-D. Lohnzuschläge1
-Art. 33b2
-Pikettdienst
-
-1
-
-Mitarbeiterinnen und Mitarbeiter, die auf Anordnung des Departementsvorstehers
-Pikettdienst leisten, erhalten eine Entschädigung. Der Departementsvorsteher legt
-die Entschädigungen für die fragliche Personalkategorie unter Berücksichtigung der
-besonderen Umstände, insbesondere der konkreten Belastungen, in einem durch
-die Standeskommission zu genehmigenden Reglement fest.
-2
-
-Für jeden während der Pikettzeit geleisteten Einsatz werden pauschal Fr. 30.-vergütet. Die eine Stunde übersteigende Einsatzzeit kann kompensiert werden, bei
-Nachteinsätzen zwischen 21.00 Uhr und 6.00 Uhr oder bei Sonntagseinsätzen zwischen 6.00 und 21.00 Uhr im Verhältnis 1 zu 1.5.
-Art. 33c3
-Nacht- und
-Samstagsdienst,
-Arbeit an Ruhetagen
-
-1
-
-Mitarbeiterinnen und Mitarbeiter, die auf Anordnung der vorgesetzten Stelle Nachtdienst leisten müssen, erhalten für die Zeit ab 21.00 Uhr bis 6.00 Uhr einen Lohnzuschlag von Fr. 6.-- pro Arbeitsstunde.
-2
-
-Mitarbeiterinnen und Mitarbeiter, die auf Anordnung der vorgesetzten Stelle Arbeit
-an einem öffentlichen Ruhetag leisten müssen, erhalten für die Zeit ab 6.00 bis
-21.00 Uhr einen Lohnzuschlag von Fr. 6.-- pro Arbeitsstunde.
-3
-
-Mitarbeiterinnen und Mitarbeiter in Pflegeinstitutionen, die auf Anordnung der vorgesetzten Stelle an einem Samstag Arbeit leisten müssen, erhalten für die Zeit ab
-6.00 bis 21.00 Uhr einen Lohnzuschlag von Fr. 6.-- pro Arbeitsstunde.
-E. Treueprämie4
-Art. 33d5
-Voraussetzungen
-
-1
-
-Der Kanton richtet Mitarbeiterinnen und Mitarbeitern nach Erreichen einer bestimmten Dienstzeit folgende Treueprämie aus:
-10 Dienstjahre
-15 Dienstjahre
-20 Dienstjahre
-25 Dienstjahre
-
-100 % Monatsgehalt
-50 % Monatsgehalt
-100 % Monatsgehalt
-50 % Monatsgehalt
-
-1 Abschnitt eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-3 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abs. 2 abgeändert und
-Abs. 3 angefügt durch StKB vom 4. Oktober 2010 (Inkrafttreten: 1. Januar 2010).
-4 Abschnitt eingefügt durch StKB vom 6. September 2011 (Inkrafttreten: 1. Januar 2012).
-5 Eingefügt durch StKB vom 6. September 2011 (Inkrafttreten: 1. Januar 2012).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 9
 
 172.311
 
-30 Dienstjahre
-100 % Monatsgehalt
-35 Dienstjahre
-50 % Monatsgehalt
-40 Dienstjahre
-100 % Monatsgehalt
-2
-Für die Bemessung des Monatsgehalts wird auf den durchschnittlichen Beschäftigungsgrad während der letzten fünf anrechenbaren Dienstjahre vor Ausrichtung der
-Treueprämie abgestellt. Massgeblich ist das Lohnniveau zum Zeitpunkt der Ausrichtung der Treueprämie.
-3
-
-Für die Berechnung der Dienstzeit gilt:
-1. Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht an
-die Dienstzeit angerechnet.
-2. Bei einem Austritt und Wiedereintritt beim Kanton wird die beim Kanton geleistete Dienstzeit vor dem Austritt angerechnet.
-3. Bei einem Wechsel direkt aus einer Anstellung bei einer Schulgemeinde oder einem Bezirk des Kantons Appenzell I.Rh. werden die dort geleisteten Dienstjahre
-angerechnet. Über die Anrechnung von Dienstjahren bei weiteren Arbeitgebern,
-mit denen der Kanton besonders eng zusammenarbeitet, entscheidet der Departementsvorsteher in Rücksprache mit dem Personalamt.
-Art. 33e1
+Art. 33a1
 1
 
-Die Treueprämie kann mit Einwilligung des Departementsvorstehers statt in Geld
-ganz oder teilweise in Ferien bezogen werden, wobei ein volles Monatsgehalt vier
-Ferienwochen entspricht. Ein gemischter Bezug ist nur mit ganzen Ferienwochen
-möglich.
+Bei unregelmässigen oder kurzen Arbeitseinsätzen kann Stundenlohn abgemacht
+werden.
 
-Bezug
+Stundenlohn
 
 2
 
-Die Auszahlung erfolgt zusammen mit dem Lohn für den Monat, in dem die geforderte Dienstzeit vollendet wird.
-3
-
-Die Treueprämie ist nicht pensionskassenversichert.
-V. Mitarbeitergespräche
-
-Art. 34
+Im Stundenlohn sind die Feiertagsentschädigungen, der 13. Monatslohn und die
+Ferien abgegolten, bei einem Ferienanspruch von fünf Wochen pro Jahr mit insgesamt 10.64%, bei einem solchen von sechs Wochen mit 13.04%.
+D. Lohnzuschläge und Rückzahlung2
+Art. 33b3
 1
 
-Das Mitarbeitergespräch dient der Förderung und der Motivation der Mitarbeiterinnen und Mitarbeiter sowie der Leistungsbeurteilung.
+Mitarbeitende, die auf Anordnung des Departementsvorstehers Pikett-, Nacht- und
+Samstagsdienst oder Arbeit an Ruhetagen leisten, erhalten eine zusätzliche Entschädigung.
 
-Zweck
+Pikett-, Nacht-,
+Samstags- und
+Ruhetagedienst
 
 2
 
-Die Mitarbeiterinnen und Mitarbeiter haben dabei insbesondere auch die Gelegenheit, ihre Anliegen vorzubringen.
-Art. 35
-Die Fachstelle Personalwesen bereitet jährlich die Unterlagen für die Mitarbeitergespräche vor und stellt sie den Departementen rechtzeitig zur Verfügung.
-1 Eingefügt durch StKB vom 6. September 2011 (Inkrafttreten: 1. Januar 2012).
+Der Departementsvorsteher legt die Entschädigung für die fragliche Personalkategorie unter Berücksichtigung der besonderen Umstände in einem durch die Standeskommission zu genehmigenden Reglement fest.
+Art. 33c4
+1
 
-Vorbereitung der
-Gespräche
+Wird das Anstellungsverhältnis auf Veranlassung des Mitarbeitenden während
+eines Militär-, Rotkreuz-, Zivil- oder Zivilschutzdienstes oder bis 12 Monate danach
+aufgelöst, ist dem Kanton ein Teil des während der Dienstzeit erhaltenen Lohnes
+zurückzuzahlen.
+2
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Die Mitarbeitenden zahlen die Differenz zwischen dem erhaltenen Bruttolohn und
+den EO-Leistungen zurück, Mitarbeitende mit Unterstützungspflichten die Hälfte
+dieser Differenz.
+
+1 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert (Abs. 2)
+durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abschnittstitel eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch StKB
+vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abs. 2 abgeändert und
+Abs. 3 angefügt durch StKB vom 4. Oktober 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch
+StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Rückzahlung des
+Dienstlohnes
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.311
 
 10
 
-Art. 361
-Durchführung
-der Gespräche
+E. Treueprämie1
+Art. 33d2
+Voraussetzungen
 
 1
 
-Die Mitarbeitergespräche werden in der Regel einmal jährlich durchgeführt. Sie
-müssen spätestens bis Ende Dezember abgeschlossen sein.
+Der Kanton richtet Mitarbeitenden nach Erreichen von 10, 20, 30 und 40 Anstellungsjahren eine Treueprämie von je einem Monatsgehalt aus.
 2
 
-In der Regel führt der direkte Vorgesetzte die Gespräche mit seinen Mitarbeiterinnen und Mitarbeitern.
+Für die Bemessung des Monatsgehalts wird auf den durchschnittlichen Beschäftigungsgrad während der letzten fünf anrechenbaren Anstellungsjahre vor Ausrichtung der Treueprämie abgestellt. Massgeblich ist das Lohnniveau zum Zeitpunkt der
+Ausrichtung der Treueprämie.
 3
 
-Die Departementsvorsteher führen die Mitarbeitergespräche mit ihren Direktunterstellten.
+Für die Berechnung der Anstellungszeit gilt:
+1. Es werden unabhängig vom Beschäftigungsgrad alle Anstellungsjahre aller Anstellungsverhältnisse einschliesslich der Lehrzeit bei der kantonalen Verwaltung
+berücksichtigt.
+2. Bei einem Austritt und Wiedereintritt beim Kanton wird die beim Kanton geleistete Anstellungszeit vor dem Austritt angerechnet.
+3. Bei einem Wechsel direkt aus einer Anstellung bei einer Schulgemeinde oder einem Bezirk des Kantons Appenzell I.Rh. werden die dort geleisteten Jahre angerechnet. Über die Anrechnung von Anstellungsjahren bei weiteren Arbeitgebern,
+mit denen der Kanton besonders eng zusammenarbeitet, entscheidet der Departementsvorsteher in Rücksprache mit dem Personalamt.
+Art. 33e3
+Bezug
+
+1
+
+Die Treueprämie kann mit Einwilligung des Departementsvorstehers höchstens zur
+Hälfte in Ferien umgewandelt werden, wobei eine Ferienwoche einem Viertel eines
+Monatsgehalts entspricht. Eine Umwandlung ist nur mit ganzen Ferienwochen möglich.
+2
+
+Die Auszahlung erfolgt zusammen mit dem Lohn für den Monat, in dem die geforderte Dienstzeit vollendet wird.
+3
+
+Mit Bewilligung des Departementsvorstehers dürfen Ferientage aus der Treueprämie auf höchstens drei Kalenderjahre verteilt werden.
 4
 
-Der Departementsvorsteher legt fest, wer mit welchen Mitarbeiterinnen und Mitarbeitern das Mitarbeitergespräch führt.
-Art. 37
-Mitarbeiterbeurteilung
+Die Treueprämie ist nicht pensionskassenversichert.
 
-1
+1 Abschnitt eingefügt durch StKB vom 6. September 2011 (Inkrafttreten: 1. Januar 2012).
+2 Eingefügt durch StKB vom 6. September 2011 (Inkrafttreten: 1. Januar 2012). Abgeändert durch
+StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Eingefügt durch StKB vom 6. September 2011 (Inkrafttreten: 1. Januar 2012). ). Abgeändert durch
+StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
 
-Im Rahmen des Mitarbeitergespräches wird eine Mitarbeiterbeurteilung durchgeführt.
-2
-
-Die Mitarbeiterbeurteilung basiert auf der Selbstbeurteilung der Mitarbeiterinnen
-und Mitarbeiter und dient der Leistungsbeurteilung und der Zielvereinbarung.
-3
-
-Die Selbstbeurteilung gibt den Mitarbeiterinnen und Mitarbeitern die Möglichkeit,
-die eigenen Schwerpunkte ihrer Tätigkeit zu definieren, die Ziele für die Zukunft zu
-formulieren und eine kritische Selbsteinschätzung der erreichten Resultate vorzunehmen.
-4
-
-Eine regelmässige Standortbestimmung bietet die Möglichkeit, eine möglichst objektive Würdigung persönlicher Stärken, der eigenen Verbesserungspotentiale sowie der erreichten Fortschritte vorzunehmen.
-5
-
-Diese Standortbestimmung und das Gespräch mit dem Vorgesetzten sind Grundlage für die Festlegung der zukünftigen Entwicklung.
-6
-
-Der Departementsvorsteher entscheidet endgültig über die Mitarbeiterbeurteilung.
-Art. 38
-
-Schriftlichkeit
-
-1
-
-Für die Mitarbeitergespräche wird in der Regel ein einheitliches Formular verwendet, welches vom Finanzdepartement erarbeitet und von der Standeskommission
-genehmigt wird.
-2
-
-Die Mitarbeiterin oder der Mitarbeiter füllen das Formular gemeinsam mit dem Vorgesetzten aus. Abweichende Beurteilungen werden entsprechend festgehalten.
-3
-
-Die Formulare werden nach Beendigung des Gespräches von beiden unterzeichnet und in den Personalakten in der Fachstelle Personalwesen abgelegt. Die Mitarbeiterin oder der Mitarbeiter erhalten eine Kopie des unterzeichneten Formulars.
-
-1 Abgeändert (Abs. 1) durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 11
 
 172.311
 
-4
+V. Mitarbeitergespräche
 
-Die Aufbewahrungspflicht beträgt fünf Jahre. Der Departementsvorsteher kann eine längere Frist festlegen und meldet diese der Fachstelle Personalwesen.
-VI. Aus- und Weiterbildung
-
-Art. 39
+Art. 341
 1
 
-Die Standeskommission unterstützt die persönliche Initiative und Einsatzbereitschaft der Mitarbeiterinnen und Mitarbeiter, sich beruflich weiterzubilden.
+Das Mitarbeitergespräch dient der Förderung und der Motivation der Mitarbeitenden sowie der Leistungsbeurteilung.
 
 Zweck
 
 2
 
-Die Aus- und Weiterbildung soll die Mitarbeiterinnen und Mitarbeiter in fachlichen
-und persönlichen Belangen fördern.
-Art. 40
+Die Mitarbeitenden haben dabei insbesondere auch die Gelegenheit, ihre Anliegen
+vorzubringen.
+Art. 352
+Das Personalamt bereitet jährlich die Unterlagen für die Mitarbeitergespräche vor
+und stellt sie den Departementen rechtzeitig zur Verfügung.
+
+Vorbereitung der
+Gespräche
+
+Art. 363
+Die Mitarbeitergespräche werden mindestens einmal jährlich durchgeführt. Sie
+müssen spätestens Ende Dezember abgeschlossen sein.
+
+Durchführung
+der Gespräche
+
+Art. 374
 1
 
-Die Mitarbeiterinnen und Mitarbeiter haben keinen Rechtsanspruch, eine von ihnen
-gewünschte Aus- oder Weiterbildung während der Arbeitszeit oder auf Kosten des
-Staates zu besuchen.
+Im Rahmen des Mitarbeitergesprächs wird eine Mitarbeiterbeurteilung durchgeführt.
 
-Anspruch
+Mitarbeiterbeurteilung
 
 2
 
-Der Departementsvorsteher kann eine Aus- oder Weiterbildung für einzelne Mitarbeiterinnen und Mitarbeiter als obligatorisch erklären.
-Art. 41
+Die Mitarbeiterbeurteilung basiert auf der Beurteilung durch den Vorgesetzten und
+der Selbstbeurteilung der Mitarbeitenden. Sie dient der Einschätzung der Leistungen und bildet die Grundlage für die Zielsetzung.
+3
+
+Die Mitarbeitenden haben im Rahmen dieser Mitarbeiterbeurteilung die Gelegenheit, den Vorgesetzten zu beurteilen.
+4
+
+Der Departementsvorsteher entscheidet endgültig über strittige Mitarbeiterbeurteilungen.
+Art. 385
 1
 
-Die Departementsvorsteher entscheiden über den Besuch von Aus- oder Weiterbildungen, welche während der Arbeitszeit oder auf Kosten des Staates erfolgen.
-Die Ausbildungsvereinbarungen gemäss Art. 42 Abs. 3 sind vom Finanzdepartement zu genehmigen.
+Die Mitarbeitergespräche sind schriftlich festzuhalten, in der Regel auf dem von der
+Standeskommission genehmigten Formular.
+2
+
+Der Vorgesetzte füllt das Formular aus und bespricht gemeinsam mit den Mitarbeitenden die Beurteilung sowie die Zielsetzung.
+1 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Abgeändert (Abs. 1) durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert
+durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+5 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Schriftlichkeit
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+
+172.311
+
+12
+
+3
+
+Die schriftlichen Beurteilungen werden von beiden unterzeichnet und im Personaldossier abgelegt. Die Mitarbeitenden erhalten eine Kopie ihrer Beurteilung.
+4
+
+Die Aufbewahrungsfrist beträgt fünf Jahre nach Austritt des Mitarbeitenden. Der
+Departementsvorsteher kann eine längere Frist festlegen und meldet diese dem
+Personalamt.
+Art. 38a1
+Ausserordentliche Mitarbeitergespräche
+
+Sind die Leistungen oder das Verhalten ungenügend, sind zusätzliche Gespräche
+zu führen und eine enge Begleitung des Mitarbeitenden vorzunehmen.
+Art. 38b2
+
+Probezeit- und
+Austrittsgespräch
+
+1
+
+Spätestens 14 Tage vor Ablauf der Probezeit ist ein Mitarbeitergespräch zu führen.
+Das Ergebnis des Gesprächs ist schriftlich festzuhalten.
+2
+
+Mit austretenden Mitarbeitenden ist ein separates Gespräch zu führen, in der Regel kurz vor dem Austritt.
+3
+
+Diese Gespräche brauchen nicht auf einem genehmigten Formular festgehalten zu
+werden.
+VI. Aus- und Weiterbildung
+
+Art. 393
+Zweck
+
+1
+
+Die Standeskommission unterstützt die persönliche Initiative und Einsatzbereitschaft der Mitarbeitenden, sich beruflich weiterzubilden.
+2
+
+Die Aus- und Weiterbildung soll die Mitarbeitenden in fachlichen und persönlichen
+Belangen fördern.
+Art. 404
+Verpflichtung
+und Anspruch
+
+1
+
+Der Departementsvorsteher kann Aus- und Weiterbildungen für das Departement,
+für die Amtsstellen oder für einzelne Mitarbeitende obligatorisch erklären.
+2
+
+Die Mitarbeitenden haben keinen Anspruch, während der Arbeitszeit oder auf Kosten des Kantons eine von ihnen gewünschte Aus- oder Weiterbildung zu besuchen.
+3
+
+Aus dem Besuch einer Aus- oder Weiterbildung entsteht kein Anspruch auf Änderung der Funktion oder auf eine Lohnerhöhung.
+
+1 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+13
+
+172.311
+
+Art. 411
+1
+
+Der Departementsvorsteher entscheidet über den Besuch von Aus- und Weiterbildungen, wenn Arbeitszeit beansprucht wird oder der Kanton die Kosten übernimmt
+oder sich an diesen beteiligt.
 
 Zuständigkeit
 
 2
 
-Für die Aus- und Weiterbildung der Mitarbeiterinnen und Mitarbeiter des Spitals ist
-die Spitalleitung zuständig, wobei für jene Mitarbeiterinnen und Mitarbeiter, welche
-nicht in spitalspezifischen Berufen tätig sind, die allgemeinen Regeln dieses Standeskommissionsbeschlusses Geltung haben.
-Art. 42
+Der Kanton trägt die Kosten für die interne und die obligatorische Weiterbildung.
+Art. 422
+
 1
 
-Die Aus- oder Weiterbildung wird auf ihre Zweckmässigkeit sowohl für die berufliche Entwicklung der Mitarbeiterin oder des Mitarbeiters als auch für den Kanton geprüft.
+Die Aus- oder Weiterbildung wird auf ihre Zweckmässigkeit sowohl für die berufliche Entwicklung der Mitarbeitenden als auch für den Kanton geprüft.
+
+Beteiligung des
+Kantons
+
 2
 
 Der Kanton kann sich an den Kurskosten, Prüfungsgebühren sowie zusätzlichen
 Spesen beteiligen oder diese übernehmen. Er kann zudem Arbeitszeit zur Verfügung stellen, welche über den Kursbesuch hinausgeht.
 3
 
-Beteiligt sich der Kanton an den Kosten, übernimmt er sie oder wird Arbeitszeit zur
-Verfügung gestellt, wird mit der Mitarbeiterin oder dem Mitarbeiter eine Vereinbarung abgeschlossen, welche sie bei vorzeitigem Austritt zur Übernahme der Kosten
-pro rata temporis verpflichtet.
+Beteiligt sich der Kanton an den Kosten oder wird Arbeitszeit zur Verfügung gestellt, wird mit dem Mitarbeitenden eine Vereinbarung abgeschlossen. Darin werden
+die finanziellen und zeitlichen Eigenleistungen des oder der Mitarbeitenden sowie
+eine allfällige Rückzahlungspflicht geregelt.
+Art. 42a3
+1
 
-Beteiligung des
-Kantons
+Bei selbst verschuldetem Nichtantritt, beim Abbruch der Aus- oder Weiterbildung
+sowie im Falle einer selbstverschuldeten Auflösung des Anstellungsverhältnisses
+während der Aus- oder Weiterbildung sind die vom Kanton erbrachten und effektiv
+bezahlten Leistungen zurückzuerstatten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Rückzahlungspflicht
+
+2
+
+Bei freiwilligen Aus- oder Weiterbildungen entsteht bei einer freiwilligen oder
+selbstverschuldeten Beendigung des Anstellungsverhältnisses eine Rückzahlungspflicht, wenn die Beteiligung des Kantons unter Einschluss von gewährter bezahlter
+Arbeitszeit mehr als Fr. 1‘500.— ausmacht.
+3
+
+Die Rückzahlung umfasst im ersten Jahr die vollen Kosten, im zweiten Jahr zwei
+Drittel der Kosten und im dritten Jahr ein Drittel der Kosten. Ab dem vierten Jahr
+entfällt die Rückzahlungspflicht.
+Art. 43
+Das Finanzdepartement regelt die Details betreffend Übernahme und Rückerstattungspflicht der Kosten und der zur Verfügung gestellten Zeit bei der Aus- und Weiterbildung.
+
+1 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abgeändert (Abs. 1 und 3) durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Reglement
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.311
 
-12
+14
 
-Art. 43
-Reglement
-
-Das Finanzdepartement regelt die Details betreffend Übernahme und Rückerstattungspflicht der Kosten und der zur Verfügung gestellten Zeit bei der Aus- und Weiterbildung.
-Art. 44
-
-Fachstelle
+Art. 441
+Personalamt
 
 1
 
-Die Aus- und Weiterbildungen sind der Fachstelle Personalwesen zu melden, bevor die Bewilligung erteilt wird.
+Geplante Aus- und Weiterbildungen sind dem Personalamt vor der Erteilung der
+Bewilligung zu melden.
 2
 
-Die Fachstelle Personalwesen überprüft, ob für diese Aus- oder Weiterbildung eine
-Ausbildungsvereinbarung betreffend Übernahme von Kosten und/oder Zeit abgeschlossen werden muss.
+Das Personalamt überprüft, ob eine Aus- oder Weiterbildungsvereinbarung abgeschlossen werden muss.
+3
+
+Das Personalamt bereitet die Vereinbarungen vor, seitens des Kantons werden sie
+vom Departementsvorsteher unterzeichnet.
 VII. Ferien und Urlaub
 
 A. Ferien
-Art. 45
+Art. 452
 Zeitpunkt
-
-Der Zeitpunkt der Ferien wird grundsätzlich in gegenseitiger Absprache zwischen
-Vorgesetzten und Mitarbeiterinnen und Mitarbeitern bestimmt. Dabei ist auf die Bedürfnisse der Amtsstelle sowie der Kolleginnen und Kollegen Rücksicht zu nehmen.
-Art. 461
-
-Bezug
 
 1
 
-Die Ferien sind während dem laufenden Kalenderjahr zu beziehen.
-
+Der Zeitpunkt der Ferien wird in gegenseitiger Absprache zwischen dem Vorgesetzten und den Mitarbeitenden bestimmt, wobei auf die Bedürfnisse der Amtsstelle
+sowie der Kolleginnen und Kollegen Rücksicht zu nehmen ist.
 2
 
-Ferien, die als Treueprämie erlangt wurden, können mit Bewilligung des Departementsvorstehers auf maximal drei Jahre verteilt werden.
-3
+Ergibt sich keine Einigung, entscheidet der Departementsvorsteher oder eine durch
+diesen hierfür bestimmte Person.
+Art. 463
+Bezug
 
-Jährlich sind mindestens zwei Wochen Ferien ohne Unterbruch zu beziehen.
-Art. 46a2
+Die Ferien sind während dem laufenden Kalenderjahr zu beziehen.
+Art. 46a4
 
 Übertrag
 
 1
 
-Nicht bezogene Ferien verfallen, soweit sie nicht übertragen werden können.
-
+Ein Übertrag des Ferienanspruchs auf das Folgejahr ist als Ausnahme zu betrachten und ist nur mit schriftlicher Genehmigung des Departementsvorstehers möglich.
+Der Übertrag ist auf maximal zwei Wochen (10 Ferientage) begrenzt.
 2
 
-Ein Übertrag des Ferienanspruches auf das Folgejahr ist als Ausnahme zu betrachten und ist nur mit schriftlicher Genehmigung des Departementsvorstehers
-möglich. Der Übertrag ist auf maximal zwei Wochen (10 Ferientag) begrenzt. Bestehende grössere Überhänge sind bis Ende 2014 bis auf zwei Wochen (10 Ferientage) abzubauen, ansonsten sie im Umfang, mit dem sie dieses Maximum übersteigen, verfallen.
-1 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert (Abs. 2)
-durch StKB vom 25. Juni 2013 (Inkrafttreten: 1. Januar 2013).
+Dürfen Ferientage aus einer Treueprämie mit Bewilligung des Departementsvorstehers auf mehr als ein Jahr verteilt werden, können die entsprechenden Tage zusätzlich übertragen werden.
+3
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-13
+Die Standeskommission kann in Einzelfällen Ferienüberträge von mehr als 10 Tagen bewilligen.
+1 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+Aufgehoben (Abs. 2) durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert (Abs. 2)
+durch StKB vom 25. Juni 2013 (Inkrafttreten: 1. Januar 2013). Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+15
 
 172.311
 
-3
-
-Dürfen Ferientage aus einer Treueprämie mit Bewilligung des Departementsvorstehers auf mehr als ein Jahr verteilt werden, sind diese Tage von der Regelung
-gemäss Abs. 2 ausgenommen.
 4
 
-Die Fachstelle für Personalwesen überprüft, ob für den Übertrag von Ferienansprüchen auf das Folgejahr die schriftliche Genehmigung des Departementsvorstehers vorliegt.
+Die Ferienstände per Ende Jahr sind dem Personalamt schriftlich zu melden.
 Art. 47
+
 1
 
 Ist eine Mitarbeiterin oder ein Mitarbeiter in gekündigtem Arbeitsverhältnis, so darf
@@ -768,108 +870,127 @@ einzureichen.
 
 Arbeitsunfähigkeit während Ferien
 
-Art. 49
+Art. 492
 1
 
-Die Departementssekretäre melden die Ferienbezüge der Mitarbeiterinnen und
-Mitarbeiter der Fachstelle Personalwesen.
+Die Departementssekretäre melden die Ferienbezüge der Mitarbeitenden dem
+Personalamt.
 
 Ferienkontrolle
 
 2
 
-Die Fachstelle Personalwesen führt die Ferienkontrolle für alle Departemente.
+Das Personalamt führt die Ferienkontrolle für alle Departemente.
 B. Urlaub
-Art. 502
+Art. 503
 
 1
 
-Der bezahlte Urlaub nach Art. 14 Personalverordung ist zum Zeitpunkt des fraglichen Ereignisses oder zeitnah zu diesem zu beziehen. Für den zeitnahen Bezug ist
-die Einwilligung der oder des Vorgesetzten notwendig.
-2
+Bei folgenden Ereignissen wird bezahlter Urlaub gewährt:
+3 Tage:
+ Todesfälle von Ehepartnern, eingetragenen Partnern, Lebenspartnern und Kindern
+ Teilnahme an der Rekrutierung und an Orientierungstagen
+2 Tage:
+ Eigene Heirat oder Eintragung der Partnerschaft
+ Todesfälle von Eltern
 
-Zur unmittelbaren Ausübung eines öffentlichen Amtes im Kanton besteht Anspruch
-auf bezahlten Urlaub; kein Anspruch besteht für Tätigkeiten, die ausserhalb der Arbeitszeit erledigt werden können, insbesondere für Vor- und Nachbereitungen.
-3
+1 Abgeändert durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+2 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch
+StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
 
-Für Leiterinnen und Leiter von Veranstaltungen mit sozialem Bezug kann die Standeskommission pro Kalenderjahr bis zu fünf Tage bezahlten Urlaub gewähren; zu1 Abgeändert durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+Urlaub aus persönlichen und
+familiären Gründen
 
-Bezahlter Urlaub
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.311
 
-14
+16
 
-dem gilt das Recht auf Bezug von unbezahltem Urlaub nach Art. 329e des Schweizerischen Obligationenrechts.
+1 Tag:
+ Teilnahme an der Hochzeit oder der Beurkundung einer eingetragenen Partnerschaft von Kindern, Geschwistern, Eltern und Patenkindern, sofern der Anlass
+auf einen Arbeitstag fällt
+ Todesfälle von näheren Verwandten für die Teilnahme an der Beerdigung, sofern diese auf einen Arbeitstag fällt
+ Bei Wohnungswechsel während des ungekündigten Anstellungsverhältnisses
+ Teilnahme an der Jungbürgerfeier
+½ Tag:
+ Entlassung aus der Militärdienstpflicht
+2
+
+Arztbesuche, Therapien und ähnliche Verrichtungen sind nach Möglichkeit auf eine
+Zeit ausserhalb der individuell geltenden Arbeitszeit zu legen. Muss trotzdem solche
+Zeit beansprucht werden, wird der betreffende Ausfall nicht von der Arbeitszeit abgezogen.
+3
+
+Der Departementsvorsteher kann in ausgewiesenen Fällen zusätzlich zu den Urlauben nach Abs. 1 und bei weiteren persönlichen und familiären Gründen einzelfallweise bezahlte oder unbezahlte Urlaube bis drei Tage gewähren.
 4
 
-Für freiwillige Militär-, Zivil-, Zivilschutz- und Feuerwehrdienstleistungen besteht
-kein Anspruch auf bezahlten oder unbezahlten Urlaub.
-Art. 511
+Der Urlaub ist dem Vorgesetzten vorab zu melden und zeitnah zum Ereignis zu beziehen.
+Art. 50a1
+Öffentliches Amt
+oder Mithilfe an
+sozialen Veranstaltungen
+
+1
+
+Zur unmittelbaren Ausübung eines öffentlichen Amtes im Kanton besteht Anspruch
+auf bezahlten Urlaub von bis zu fünf Tagen; kein Anspruch besteht für Tätigkeiten,
+die ausserhalb der Arbeitszeit erledigt werden können, insbesondere für Vor- und
+Nachbereitungen.
+2
+
+Für Leiterinnen und Leiter sowie Hilfskräfte von Veranstaltungen mit sozialem Bezug kann die Standeskommission pro Kalenderjahr bis zu fünf Tagen bezahlten Urlaub gewähren; zudem gilt das Recht auf Bezug von unbezahltem Urlaub nach
+Art. 329e des Schweizerischen Obligationenrechts.
+Art. 512
 Unbezahlter
 Urlaub
 
 1
 
-Bei Gewährung von unbezahltem Urlaub soll die Mitarbeiterin oder der Mitarbeiter
-im Rahmen der gesetzlichen Vorgaben weiterhin in den Versicherungen des Kantons eingeschlossen bleiben können.
-2
+Während eines unbezahlten Urlaubs besteht der Versicherungsschutz im Rahmen
+der gesetzlichen Vorschriften.
 
-Für die Zeit von unbezahltem Urlaub
+1 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abgeändert durch StKB vom 1. Juli 2003. Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar
+2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+17
+
+172.311
+
+2
 
 -
 
+Für die Zeit von unbezahltem Urlaub
 werden die Ferien und das 13. Monatssalär anteilmässig gekürzt;
-werden keine Pauschalspesen ausgerichtet;
-entfällt der Anspruch auf Kinderzulagen;
-übernimmt die Mitarbeiterin oder der Mitarbeiter die Arbeitgeber- und Arbeitnehmerbeiträge für die Weiterführung der Versicherungen (Unfall, AHV/IV, kantonale Versicherungskasse).
+werden keine Pauschalentschädigungen ausgerichtet;
+entfällt der Anspruch auf Kinderzulagen.
 
 3
 
-Bei einem unbezahlten Urlaub für berufsbezogene Weiterbildung gelten die Folgen
-nach Abs. 2 erst für die Zeit ab einem Monat. Für den ersten Monat trägt der Kanton die Beiträge für die Versicherungen im bisherigen Umfang.
-4
-
-Für die Ermittlung der Dienstjahre wird die Dauer eines unbezahlten Urlaubes nicht
+Für die Ermittlung der Dienstjahre wird die Dauer eines unbezahlten Urlaubs nicht
 mitgerechnet.
-5
+4
 
 Weitere Details werden im Einzelfall vereinbart.
 VIII. Arbeitszeit, Überstunden und Sitzungsgelder
 
 A. Arbeitszeit
-Art. 522
-Ordentliche
-Arbeitszeit
-
+Art. 521
 1
 
-Die ordentliche Arbeitszeit beträgt 42.5 Stunden pro Woche.
+Für die geleistete Arbeitszeit ist eine Zeiterfassung zu führen.
+
+Zeiterfassung
 
 2
 
-Den Mitarbeiterinnen und Mitarbeitern werden pro Kalenderjahr vier Kompensationstage gewährt:
-- Freitag nach Auffahrt
-- Vormittag des 24. Dezembers
-- Vormittag des 31. Dezembers
-
-1 Abgeändert durch StKB vom 1. Juli 2003. Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Neu gefasst (Abs. 2) und angefügt (Abs. 3) durch StKB vom 11. Oktober 2005.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-15
-
-172.311
-
-- 2 Tage zur freien Auswahl gemäss Absprache mit dem Departementssekretär.
-3
-
-Falls der 24. und 31. Dezember auf einen Samstag oder Sonntag fallen, erhöhen
-sich die frei verfügbaren Kompensationstage gemäss Abs. 2 Lemma 4 dieses Artikels auf drei Tage.
+Die Zeiterfassung ist vom Vorgesetzten zu kontrollieren.
 Art. 53
+
 1
 
 Die Teilzeitbeschäftigung ist in Amtsstellen und Departementen, in welchen die
@@ -881,69 +1002,175 @@ Teilzeitarbeit
 
 Die Entlöhnung entspricht dem Beschäftigungsgrad und wird über die Abweichung
 von der ordentlichen Arbeitszeit ermittelt.
-Art. 541
+Art. 542
 1
 
 Die wöchentliche Arbeitszeit kann mit Zustimmung des Departementsvorstehers
-um eine halbe oder eine ganze Stunde erhöht werden. Dadurch erhöht sich der Ferienanspruch um zweieinhalb bzw. fünf Tage. Die Abgeltung erfolgt auf keinen Fall
-in Geldleistungen.
-
-Abweichungen
-von der ordentlichen Arbeitszeit
-
+um eine halbe oder eine ganze Stunde erhöht werden. Dadurch erhöht sich der Ferienanspruch, bezogen auf ein Jahr, um zweieinhalb bzw. um fünf Tage.
 2
 
-Die wöchentliche Arbeitszeit kann bei saisonalen Schwankungen in einzelnen Departementen oder Amtsstellen angepasst werden, wobei die Schalteröffnungszeiten
-zu berücksichtigen sind. Zuständig dafür sind die Departementsvorsteher.
+Die wöchentliche Sollarbeitszeit kann in besonderen Fällen, namentlich bei saisonalen Schwankungen und zum Ausgleich von Zeitguthaben, in einzelnen Departementen oder Amtsstellen angepasst werden, wobei die öffentlichen Schalteröffnungszeiten sowie die Blockzeiten zu berücksichtigen sind. Zuständig dafür ist der
+Departementsvorsteher.
 3
 
-Die Abweichungen von der ordentlichen Arbeitszeit und deren Folgen werden in
-einer schriftlichen Vereinbarung mit dem Departementsvorsteher festgelegt.
-Art. 552
-1
+Abweichungen von der wöchentlichen Sollarbeitszeit und die damit zusammenhängende Regelung sind schriftlich festzulegen und dem Personalamt zu melden.
 
-Die Mitarbeiterinnen und Mitarbeiter können ihre täglichen Arbeitszeiten individuell
-fix festlegen. Dabei müssen eine Mittagspause von mindestens 45 Minuten eingelegt und die Blockzeiten eingehalten werden.
+1 Neu gefasst (Abs. 2) und angefügt (Abs. 3) durch StKB vom 11. Oktober 2005. Abgeändert durch
+StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Aufgehoben (Abs. 4) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 6. Dezember 2016
+(Inkrafttreten: 1. Januar 2017).
 
-Arbeitszeitregelung
+Erhöhung der
+Arbeitszeit
 
-2
-
-Die individuell fixen Arbeitszeiten bedürfen der Zustimmung des Departementsvorstehers.
-3
-
-Bei der Kantonspolizei ist der Polizeikommandant für die Festlegung der Arbeitszeitregelung zuständig.
-4
-
-Die Fachstelle Personalwesen führt aufgrund der Arbeitszeitmeldungen der Departemente eine Übersicht.
-Art. 56
-Die Schalteröffnungszeiten dauern von 8 Uhr bis 12 Uhr und von 13.30 Uhr bis 17
-Uhr. Die Standeskommission legt den Schalterschluss vor Feiertagen fest.
-1 Aufgehoben (Abs. 4) durch StKB vom 1. Juli 2003.
-2 Abgeändert durch StKB vom 1. Juli 2003.
-
-Schalteröffnungszeiten
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.311
 
-16
+18
 
-Art. 57
-Blockzeiten
+Art. 54a1
+Bandbreitenmodell
 
-Die Blockzeiten werden wie folgt festgelegt:
-08.30 Uhr bis 11.30 Uhr
-14.00 Uhr bis 16.30 Uhr
-Art. 581
+1
 
+Die Mitarbeitenden der Funktionsstufen 1 bis 10 können als Sollarbeitszeit 43.5
+oder 44.5 Stunden pro Woche wählen. Bei der Erhöhung der wöchentlichen Sollarbeitszeit um eine Stunde erhalten die Mitarbeitenden eine Entschädigung in Form
+einer Barvergütung pro Kalenderjahr von 1% des Jahreslohnes; die Entschädigung
+beträgt bei zwei zusätzlichen Stunden zur wöchentlichen Sollarbeitszeit 2% des
+Jahreslohnes.
+2
+
+Das gewählte Modell ist bis Ende März für das folgende Jahr festzulegen und kann
+während des Jahres nicht abgeändert werden.
+3
+
+Die Wahl des Modells bedarf der Bewilligung des Departementsvorstehers. Es besteht kein Anspruch auf eine Bewilligung.
+Art. 54b2
+Vertrauensarbeitszeit
+
+1
+
+Mitarbeitende mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit befreit. Sie können Überstunden und Gleitzeit weder generieren noch kompensieren.
+2
+
+Mitarbeitende der Funktionsstufen 11 und 12 haben Vertrauensarbeitszeit.
+
+3
+
+Amtsleiter können jährlich bis Ende März für das folgende Jahr Vertrauensarbeitszeit wählen. Der Departementsvorsteher bewilligt die Vertrauensarbeitszeit im Einzelfall, es besteht kein Anspruch auf eine Bewilligung. Die Vertrauensarbeitszeit ist
+während eines Kalenderjahres beizubehalten. Wird das Modell der Vertrauensarbeit
+gewählt, steht das Bandbreitenmodell nicht zur Verfügung.
+4
+
+Anstelle der Kompensationsmöglichkeit für Überstunden und Gleitzeit kann Mitarbeitenden mit Vertrauensarbeitszeit, ausser solchen der Funktionsstufen 11 und 12,
+eine Entschädigung in Form einer jährlichen Barvergütung von 3% des Jahreslohnes entrichtet werden. Die Standeskommission entscheidet im Einzelfall über die
+Entschädigung.
+Art. 553
+Arbeitszeitregelung
+
+1
+
+Die Mitarbeitenden können in Absprache mit dem Vorgesetzten ihre täglichen Arbeitszeiten im Rahmen der Geschäftszeit individuell festlegen.
+2
+
+Der Departementsvorsteher kann für bestimmte Funktionen, Amts- und Dienststellen einheitliche Arbeitszeiten anordnen.
+3
+
+Bei der Kantonspolizei ist der Polizeikommandant für die Festlegung der Arbeitszeitregelung zuständig.
+
+1 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Abgeändert durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+19
+
+172.311
+
+Art. 55a1
+1
+
+Es müssen eine Mittagspause von mindestens 30 Minuten eingelegt, die Blockzeiten und die Schalteröffnungszeiten eingehalten werden.
+
+Besondere
+Bestimmungen
+
+2
+
+Die Mitarbeitenden können je Arbeitstag am Vormittag und am Nachmittag zu Lasten der Arbeitszeit eine Pause von 15 Minuten beziehen.
+3
+
+Die tägliche Arbeitszeit darf 10.5 Stunden grundsätzlich nicht überschreiten. Der
+Vorgesetzte kann Ausnahmen in besonderen Situationen genehmigen.
+Art. 55b2
+1
+
+Als Geschäftszeit wird die Zeit zwischen dem frühestmöglichen Arbeitsbeginn und
+dem spätestmöglichen Arbeitsschluss bezeichnet. Sie gilt für Werktage und umfasst die Zeit von 06.00 Uhr bis 20.00 Uhr.
+
+Geschäftszeiten
+und Blockzeiten
+
+2
+
+Während der Blockzeit müssen grundsätzlich alle Mitarbeitenden anwesend sein.
+Sie gilt für Werktage und umfasst die Zeit von 08.30 Uhr bis 11.30 Uhr und von
+14.00 Uhr bis 16.30 Uhr.
+3
+
+Die innerhalb der Geschäftszeit, aber ausserhalb der Blockzeit liegende Arbeitszeit
+wird als Gleitzeit bezeichnet.
+4
+
+In Ausnahmefällen kann mit Bewilligung des Vorgesetzten von den Geschäfts- und
+Blockzeiten abgewichen werden. Für dauerhafte Einzelabweichungen ist die Bewilligung des Departementsvorstehers erforderlich, für Abweichungen, die sich auf
+ganze Ämter und Dienststellen beziehen, die Standeskommission.
+Art. 55c3
+1
+
+Die Differenz zwischen der Sollarbeitszeit und der geleisteten Arbeitszeit wird als
+Arbeitszeitsaldo bezeichnet.
+
+Arbeitszeitsaldo
+
+2
+
+Liegt ein positiver Arbeitszeitsaldo vor, wird von Zeitguthaben gesprochen, im Falle
+eines negativen Arbeitszeitsaldos von Zeitdefizit.
+Art. 564
+1
+
+Die Schalteröffnungszeiten dauern von 08.00 Uhr bis 12.00 Uhr und von 13.30 Uhr
+bis 17.00 Uhr. Die Standeskommission legt den Schalterschluss vor Feiertagen
+fest.
+2
+
+Der Departementsvorsteher legt an einem Tag pro Woche abweichende Schalteröffnungszeiten fest, damit die Bevölkerung den Schalter ausserhalb der eigenen
+1 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Schalteröffnungszeiten
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+
+172.311
+
+20
+
+Arbeitszeiten benutzen kann. Die Schalteröffnungszeiten können vor 08.00 Uhr beginnen, über den Mittag dauern oder nach 17.00 Uhr enden.
+3
+
+Die Standeskommission kann in besonderen Fällen abweichende Regelungen festlegen. Für den Schalter der Kantonspolizei legt der Landesfähnrich die Öffnungszeiten fest.
+Art. 571
+Art. 582
 Arbeitsverhinderung
 
 1
 
-Die Mitarbeiterinnen und Mitarbeiter müssen die Vorgesetzten so früh wie möglich
-über bevorstehende Abwesenheiten (z.B. Militärdienst, Spitalaufenthalte) orientieren. Bei kurzfristiger Verhinderung (z.B. Krankheit) muss die Benachrichtigung unverzüglich erfolgen; dies gilt auch für Arbeitsverhinderungen während Ferien.
+Die Mitarbeitenden müssen die Vorgesetzten so früh wie möglich über bevorstehende Abwesenheiten (z.B. Militärdienst, Spitalaufenthalte) orientieren. Bei kurzfristiger Verhinderung (z.B. Krankheit) muss die Benachrichtigung unverzüglich erfolgen; dies gilt auch für Arbeitsverhinderungen während Ferien.
 2
 
 Bei Arbeitsunfähigkeit wegen Krankheit oder Unfall kann die vorgesetzte Stelle in
@@ -954,104 +1181,128 @@ einzureichen, bei Arbeitsunfähigkeit ab einem Monat ist monatlich ein neues Arz
 
 Arztzeugnisse sind schriftlich einzureichen. Der oder die Vorgesetzte kann eine
 beglaubigte Übersetzung in die deutsche Sprache verlangen.
-4
-
-Der Departementsvorsteher kann eine vertrauensärztliche Untersuchung anordnen.
-Art. 58a2
+Art. 58a3
 Änderung geplanter Arbeitszeiten
 
 Wird die Arbeitskraft für geplante Zeiten nicht benötigt, kann der Vorgesetzte Änderungen im Arbeitsplan anordnen, wenn erforderlich auch kurzfristig.
+B. Überstunden und Zeitguthaben4
+Art. 595
 
-B. Überstundenregelung
-Art. 59
 Grundsatz
 
-Es gelten die Bestimmungen von Art. 321 c OR, wonach die Mitarbeiterinnen und
-Mitarbeiter zur Leistung von Überstunden verpflichtet sind, soweit sie sie zu leisten
-vermögen und sie ihnen nach Treu und Glauben zugemutet werden können.
+Mitarbeitende sind verpflichtet, die notwendige Überstundenarbeit zu verrichten,
+soweit ihnen diese nach Treu und Glauben zugemutet werden kann und sie diese
+zu leisten vermögen.
+
+1 Aufgehoben durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert (Abs. 1
+- 3) und aufgehoben (Abs. 4) durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+4 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+5 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+21
+
+172.311
+
+Art. 601
+1
+
+Arbeitsstunden ausserhalb der Geschäftszeit werden als Überstunden bezeichnet
+und sind vom Vorgesetzten ausdrücklich im Voraus anzuordnen.
 
 Anordnung
 
+2
+
+Der Departementsvorsteher visiert die angeordneten und tatsächlich geleisteten
+Überstunden.
+Art. 612
 1
 
-Art. 60
-Die notwendige Überstundenarbeit wird vom Leiter der Amtsstelle angeordnet.
+Angeordnete Überstunden sind in der Regel im selben Jahr durch Freizeit von gleicher Dauer auszugleichen.
+
+Ausgleichung
 
 2
 
-Der Departementsvorsteher visiert die Überstunden.
+Soweit geleistete Überstunden nicht kompensiert werden können, können sie ausnahmsweise mit Genehmigung des Departementsvorstehers und des Finanzdepartementes ausbezahlt werden.
+3
 
-1 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+Der Departementsvorsteher kann im Einzelfall für Mitarbeitende einzelner Ämter
+und Dienststellen abweichende Regelungen festlegen. Sie sind vom Finanzdepartement zu genehmigen.
+Art. 623
+1
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-17
+Es können höchstens folgende Zeitguthaben auf das nächste Jahr übertragen
+werden:
+a) Mitarbeitende der Funktionsstufen 1 bis 3 höchstens 25 Stunden,
+b) Mitarbeitende der Funktionsstufen 4 bis 6 höchstens 50 Stunden und
+c) Mitarbeitende ab der Funktionsstufe 7 höchstens 75 Stunden.
+
+Übertrag Zeitguthaben
+
+2
+
+Die Departementsvorsteher können für Ämter oder Dienststellen mit saisonalen
+Schwankungen im Arbeitsanfall für die Übertragung einen anderen Zeitpunkt als
+den Anfang eines Kalenderjahres festlegen.
+Art. 62a4
+1
+
+Der Abbau eines Überhangs bei den Überstunden oder von Zeitguthaben ist im
+Voraus mit dem Vorgesetzten abzusprechen.
+2
+
+Die Kompensation von ganzen Tagen ist auf sechs pro Jahr begrenzt, jene von
+halben Tagen auf 12. Kompensationstage und -halbtage dürfen nicht zusammenhängend bezogen werden.
+
+1 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Angefügt (Abs. 7) durch StKB vom 17. Dezember 2002. Abgeändert durch StKB vom 6. Dezember
+2016 (Inkrafttreten: 1. Januar 2017).
+3 Aufgehoben durch StKB vom 17. Dezember 2002. Abgeändert durch StKB vom 6. Dezember 2016
+(Inkrafttreten: 1. Januar 2017).
+4 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Abbau Überstunden und
+Zeitguthaben
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.311
 
-Art. 611
+22
+
+Art. 62b1
+Verrechnung von
+Zeitdefizit
+
 1
 
-Die Überstunden sind in der Regel durch Freizeit von gleicher Dauer auszugleichen.
-
-Abgeltung
-
+Ein Zeitdefizit muss grundsätzlich innerhalb der ersten drei Monate des Folgejahres ausgeglichen werden, andernfalls kann ein entsprechender Lohnabzug erfolgen.
 2
 
-Bei einer Überstundenanzahl von bis zu 30 Stunden werden diese auf das neue
-Jahr übertragen. Ein weitergehender Übertrag kann nur in Ausnahmefällen gewährt
-werden und bedarf der Genehmigung durch den Departementsvorsteher und das
-Finanzdepartement.
-3
-
-Soweit Überstunden geleistet und nicht kompensiert werden können, werden sie
-mit Genehmigung des Departementsvorstehers und des Finanzdepartementes
-ausbezahlt. Werden mehr als 100 Überstunden pro Kalenderjahr geleistet, wird auf
-dem 100 Stunden übersteigenden Anteil ein Zuschlag von 25 % gewährt.
-4
-
-An die Mitarbeiterinnen und Mitarbeiter der Funktionsstufen 6 bis 8 werden 80
-Überstunden im Jahr nicht entschädigt. Diese sind im Jahreslohn abgegolten. Die
-darüber hinausgehenden Überstunden werden gemäss Abs. 3 entschädigt.
-5
-
-An die Mitarbeiterinnen und Mitarbeiter der Funktionsstufen 9 bis 12 werden keine
-Überstunden entschädigt. Diese sind im Jahreslohn abgegolten.
-6
-
-Für die Mitarbeiterinnen und Mitarbeiter einzelner Abteilungen können vom Departementsvorsteher Spezialbestimmungen erlassen werden. Sie sind vom Finanzdepartement zu genehmigen.
-7
-
-Für Teilzeitangestellte gelten die Bestimmungen wie für Vollzeitangestellte, jedoch
-im Verhältnis des Beschäftigungsgrades.
-Art. 622
+Ein Zeitdefizit wird mit Überstunden verrechnet.
 C. Sitzungsgelder
-Art. 633
-1
-
-Mitarbeiterinnen und Mitarbeiter, die in ihrer beruflichen Funktion an Sitzungen teilnehmen, haben keinen Anspruch auf Sitzungsgelder; allfällige durch Dritte geleistete Sitzungsgelder gehören dem Kanton.
-2
-
-Finden Sitzungen ausserhalb der Arbeitszeit statt, kompensieren sie die entsprechende Zeit nach Möglichkeit; ist eine Kompensation nicht möglich, erhalten sie mit
-Einwilligung des Departementsvorstehers ein Sitzungsgeld; mit der Auszahlung ist
-die entsprechende Überzeit abgegolten.
-
-1 Angefügt (Abs. 7) durch StKB vom 17. Dezember 2002.
-2 Aufgehoben durch StKB vom 17. Dezember 2002.
-3 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+Art. 632
 
 Sitzungsgeld
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+1
 
-172.311
+Mitarbeitende, die in ihrer beruflichen Funktion an Sitzungen teilnehmen, haben
+keinen Anspruch auf Sitzungsgelder; allfällige durch Dritte geleistete Sitzungsgelder
+gehören dem Kanton.
+2
 
-18
-
+Finden Sitzungen ausserhalb der Geschäftszeit statt, kompensieren die Mitarbeitenden die entsprechende Zeit nach Möglichkeit. Ist eine Kompensation nicht möglich, erhalten sie mit Einwilligung des Departementsvorstehers ein Sitzungsgeld
+gemäss Behördenverordnung und zugehörigem Standeskommissionsbeschluss. Mit
+der Auszahlung sind die Überstunden abgegolten.
 3
 
 Sitzungen ausserhalb der beruflichen Funktion sind ausserhalb der Arbeitszeit abzuhalten; werden Sitzungsgelder ausgerichtet, gilt die Tätigkeit als Nebenerwerb.
-IX. Spesenreglement
+IX. Spesen3
 
 Art. 64
 Grundsatz
@@ -1067,13 +1318,25 @@ Die Ausgaben müssen grundsätzlich nachgewiesen werden.
 3
 
 Aus Gründen der Praktikabilität und des administrativen Aufwandes können gewisse Spesen mit einem pauschalen Betrag vergütet werden.
-Art. 651
-Reiseentschädigung
 
+1 Neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert (Abs. 1
+und 2) durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+23
+
+172.311
+
+Art. 651
 1
 
 Für geschäftliche Reisen werden die Fahrspesen mit dem öffentlichen Verkehr für
 die 1. Klasse vergütet.
+
+Reiseentschädigung
+
 2
 
 Ist die Reise mit dem öffentlichen Verkehr sehr umständlich oder reisen mehrere
@@ -1088,28 +1351,18 @@ lediglich auf diesen Teil.
 Der Kanton hat für Dienstfahrten, bei welchen das private Fahrzeug benutzt wird,
 eine Haftpflichtversicherung abgeschlossen.
 Art. 65a2
-Pauschalvergütung
-
 1
 
 Auf Antrag der zuständigen Departementsvorsteher kann die Standeskommission
 für regelmässige Fahrten Pauschalvergütungen festlegen.
+
+Pauschalvergütung
+
 2
 
 Ist nichts anderes schriftlich vereinbart, sind in den Pauschalvergütungen für Privatfahrzeuge alle Fahrten mit Ziel innerhalb des Kantons sowie Fahrten mit einer
 Einwegdistanz von 20 Kilometern ab Appenzell abgegolten.
-
-1 Abgeändert und ergänzt (Abs. 2) durch StKB vom 23. Januar 2001 (Inkrafttreten: 1. Januar 2001).
-Abgeändert (Abs. 2) durch StKB vom 10. Januar 2006 (Inkrafttreten: 1. Januar 2006). Abgeändert
-durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-19
-
-172.311
-
-Art. 65b1
+Art. 65b3
 1
 
 Mitarbeiterinnen und Mitarbeiter, deren Reiseentschädigungen sich erfahrungsgemäss oder voraussichtlich auf mehr als das Doppelte des Preises für ein Halbtaxabonnement belaufen, erhalten die Kosten für ein Halbtaxabonnement vergütet.
@@ -1127,21 +1380,34 @@ Art. 66
 1
 
 Für Übernachtungen inklusive Morgenessen werden die effektiven Auslagen vergütet.
-
-Übernachtung
-
 2
 
 Es wird erwartet, dass die Mitarbeiterinnen und Mitarbeiter die Auslagen in einem
 angemessenen und vernünftigen Rahmen halten.
-Art. 672
+1 Abgeändert und ergänzt (Abs. 2) durch StKB vom 23. Januar 2001 (Inkrafttreten: 1. Januar 2001).
+Abgeändert (Abs. 2) durch StKB vom 10. Januar 2006 (Inkrafttreten: 1. Januar 2006). Abgeändert
+durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+3 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+
+Übernachtung
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+
+172.311
+
+24
+
+Art. 671
+Verpflegung
+
 1
 
 Für die Verpflegung, soweit diese nicht von Dritten offeriert wird, werden folgende
 Pauschalen vergütet:
-– Fr. 30.-- für Mittagessen oder Nachtessen inklusive Getränke;
-– Fr. 8.-- für Nebenauslagen für den ganzen Tag;
-– Fr. 4.-für Nebenauslagen für den halben Tag.
+– Fr. 30.— für Mittagessen oder Nachtessen inklusive Getränke;
+– Fr. 8.— für Nebenauslagen für den ganzen Tag;
+– Fr. 4.— für Nebenauslagen für den halben Tag.
 2
 
 Anspruch auf Essensentschädigung besteht, wenn dies vorab vom Departementsvorsteher ausdrücklich bewilligt worden ist sowie
@@ -1159,30 +1425,18 @@ Fr. 20.-- bezahlt.
 
 Mitarbeiterinnen und Mitarbeiter, denen durch die Einladung von Gästen Kosten
 entstehen, können für sich und die Gäste die effektiven Kosten geltend machen, sofern die Einladung im Voraus mit dem Departementsvorsteher vereinbart wurde.
-
-1 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Ergänzt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-
-Verpflegung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-172.311
-
-20
-
-Art. 681
+Art. 682
 Weitere Entschädigungen
 
 1
 
 Ist zur Ausübung des geschäftlichen Auftrages die Benutzung eines Mobiltelefons
 nötig, kann mit Bewilligung des Departementsvorstehers ein Amtstelefon benutzt
-werden; kann kein Amtstelefon gestellt werden, wird für die nachgewiesenen geschäftlichen Anrufe Fr. 1.-- pro Minute geleistet.
+werden; kann kein Amtstelefon gestellt werden, wird für die nachgewiesenen geschäftlichen Anrufe Fr. 1.— pro Minute geleistet.
 2
 
 Die Entschädigung für Mitarbeiterinnen und Mitarbeiter, die für ihre Funktion spezielle Kleidung brauchen, richtet sich nach Anhang 1.
-Art. 68a2
+Art. 68a3
 Spesenabrechnung
 
 1
@@ -1192,49 +1446,86 @@ Regel das vorgegebene Formular zu verwenden.
 2
 
 Die Spesenabrechnungen sind bis Mitte des Folgemonats einzureichen. Die Originalbelege sind der Spesenrechnung beizulegen.
+
+1 Ergänzt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+2 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+3 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+25
+
+172.311
+
 3
 
 In Absprache mit dem Departementsvorsteher oder mit Weisung des Vorstehers
 des Finanzdepartements kann die Abrechnung quartalsweise vorgenommen werden.
-Art. 693
+Art. 691
+Das Finanzdepartement kann das Nötige zur Durchführung von Anlässen zur
+Teambildung und für die Anerkennung von Diensttreue regeln und dafür Beiträge
+des Kantons festlegen.
+
 Ergänzende
 Bestimmungen
 
-Das Finanzdepartement kann ergänzende Bestimmungen erlassen, insbesondere
-zum Spesenvollzug.
-Art. 704
+X. Schlussbestimmung2
 
-Spezielle Bestimmungen für
-Polizei
+Art. 703
+1
 
-Spezielle Bestimmungen gemäss Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei vom 14. August 2006 und gestützt darauf erlassenen
-Weisungen gehen diesem Beschluss vor.
+Abweichende Regelungen gemäss Standeskommissionsbeschluss über das
+Dienstreglement der Kantonspolizei gehen diesem Beschluss vor.
 
-1 Neue Fassung durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-2 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-3 Abgeändert durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
-4 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010).
+Spezielle
+Bestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-21
+2
+
+Für das Personal des Bürgerheims gehen die Personalregelungen für das Kantonale Spital und Pflegeheim vor.
+3
+
+Für das Personal des Altersheims Torfnest kann das Gesundheits- und Sozialdepartement abweichende Bestimmungen zur Arbeitszeit erlassen.
+Art. 714
+Art. 725
+Art. 736
+1
+
+Die Mitarbeitenden erhalten die Treueprämien noch bis Ende 2018 nach der bisherigen Regelung von Art. 33d Abs. 1.
+2
+
+Die Standeskommission kann für Mitarbeitende ausnahmsweise einen Plan zum
+Abbau von Überstunden und Zeitguthaben gemäss ausgewiesenem Saldo per En-
+
+1 Abgeändert durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch
+StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+2 Abschnittstitel neu eingefügt durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+3 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert durch StKB
+vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+4 Eingefügt durch StKB vom 2. Februar 2010 (Inkrafttreten: 1. Januar 2010). Abgeändert und aufgehoben durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+5 Abgeändert und aufgehoben durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+6 Aufgehoben durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
+
+Übergangsbestimmung
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 172.311
 
-X. Schlussbestimmung
-Art. 71 - 731
-Art. 742
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+26
 
-1 Aufgehoben durch StKB vom 1. Juli 2003.
-2 Abgeändert durch StKB vom 1. Juli 2003.
-
+de 2016 bewilligen. Der Plan darf jeweils höchstens den Zeitraum bis Ende 2019
+umfassen.
+Art. 741
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+
+1 Abgeändert durch StKB vom 1. Juli 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+27
 
 172.311
-
-22
 
 Anhang
 Die nachfolgend aufgeführten Personen erhalten eine Kleiderentschädigung. Zahlungen an die Mitarbeiterin oder den Mitarbeiter dürfen nur gegen Vorweisen der
