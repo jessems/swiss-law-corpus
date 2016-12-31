@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.210"
 title: "Verordnung über die Gerichtsgebühren in Strafverfahren"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52150/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245136/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9828"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinaziun davart las taxas da dretgira en proceduras
 penalas (OTDPP)
-dals 14-12-2010 (versiun dals 01-01-2011)
+dals 14-12-2010 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 51a al. 3 da la constituziun chantunala 1) sco er sin l'art. 37 al. 4 lit.
-b da la lescha introductiva tar il cudesch da procedura penala svizzer 2)
+b da la lescha introductiva tar il cudesch da procedura penala svizzer2)
 relaschada da la dretgira chantunala ils 14 da december 2010
 
 1. Dretgira da mesiras repressivas
@@ -26,19 +26,19 @@ Proceduras davant la dretgira da mesiras repressivas
 En proceduras davant la dretgira da mesiras repressivas importa la taxa da dretgira
 200 fin 2000 francs.
 
-2. Proceduras davant la dretgira districtuala
+2. Proceduras davant la dretgira regiunala *
 Art. 2
 Proceduras principalas da l'emprima instanza
 1
-Per proceduras principalas da l'emprima instanza 3) vegn incassada ina taxa da
-dretgira da 2000 fin 20 000 francs.
+Per proceduras principalas da l'emprima instanza3) vegn incassada ina taxa da
+dretgira da 1000 fin 20 000 francs. *
 Art. 3
 
 Decisiuns davart mandats penals ed en la procedura da confiscaziun
 independenta
 1
-Per decisiuns davart mandats penals en il senn da l'artitgel 356 CPP 4) vegn
-incassada ina taxa da 300 fin 2000 francs.
+Per decisiuns davart mandats penals en il senn da l'artitgel 356 alinea 2 CPP4) vegn
+incassada ina taxa da 300 fin 5000 francs. *
 2
 Il medem rom da taxas vala per decisiuns da la dretgira en proceduras da
 confiscaziun independentas tenor l'artitgel 377 alinea 4 CPP.
@@ -60,19 +60,19 @@ CS 312.0
 Art. 4
 Proceduras scursanidas
 1
-En proceduras scursanidas1) importa la taxa da dretgira 1000 fin 5000 francs.
+En proceduras scursanidas5) importa la taxa da dretgira 1000 fin 5000 francs.
 Art. 5
 Decisiuns posteriuras independentas, refusa d'in nov giudicament
 1
-Per decisiuns posteriuras independentas2) incassescha la dretgira ina taxa da 500 fin
+Per decisiuns posteriuras independentas6) incassescha la dretgira ina taxa da 500 fin
 2000 francs.
 2
 Il medem rom da taxas vala per decisiuns che refusan la dumonda d'in nov
-giudicament3).
+giudicament7).
 Art. 6
 Renunzia ad ina motivaziun en scrit
 1
-Sche las partidas renunzian ad ina sentenzia motivada en scrit 4) vegn la taxa da
+Sche las partidas renunzian ad ina sentenzia motivada en scrit 8) vegn la taxa da
 dretgira reducida per maximalmain la mesadad.
 
 3. Proceduras da meds legals
@@ -89,9 +89,9 @@ Art. 9
 Proceduras da revisiun
 1
 Sch'ina dumonda da revisiun vegn liquidada en la procedura d'examinaziun
-preliminara5), importa la taxa da dretgira 500 fin 2000 francs.
+preliminara9), importa la taxa da dretgira 500 fin 2000 francs.
 2
-Per decisiuns da revisiun tenor l'artitgel 413 CPP 6) incassescha la dretgira
+Per decisiuns da revisiun tenor l'artitgel 413 CPP 10) incassescha la dretgira
 d'appellaziun ina taxa da 1000 fin 5000 francs.
 3
 Sche la dretgira d'appellaziun prenda sezza ina nova decisiun, vala per tala il rom
@@ -100,31 +100,31 @@ Art. 10
 Retratga, liquidaziun en cas clers
 1
 Sch'in med legal vegn retratg u liquidà en la procedura tenor l'artitgel 18 alinea 3
-LOG7), po la taxa da dretgira vegnir reducida tenor l'appreziar da la dretgira.
-1)
-2)
-3)
-4)
+LOG11), po la taxa da dretgira vegnir reducida tenor l'appreziar da la dretgira.
 5)
-6)
-7)
-
-2
 
 art. 358 ss. CPP, CS 312.0
 art. 363 ss. CPP, CS 312.0
+7)
 art. 368 ss. CPP, CS 312.0
+8)
 cf. art. 82 CPP, CS 312.0
+9)
 art. 412 al. 1 e 2 CPP, CS 312.0
+10)
 CS 312.0
+11)
 DG 173.000
+6)
+
+2
 
 350.210
 4. Proceduras penalas per giuvenils
 Art. 11
 Proceduras penalas cunter giuvenils
 1
-En proceduras penalas tenor la procedura penala per giuvenils 3) sto il rom da taxas
+En proceduras penalas tenor la procedura penala per giuvenils 12) sto il rom da taxas
 che vala per la procedura penala per persunas creschidas vegnir reducì per la
 mesadad.
 
@@ -147,7 +147,7 @@ Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. da schaner 2011.
 
-3)
+12)
 
 CS 312.1
 
@@ -158,37 +158,65 @@ CS 312.1
 Tabella da las modificaziuns - tenor conclus
 Conclus
 14-12-2010
+01-12-2016
+01-12-2016
+01-12-2016
 
 4
 
 Entrada en vigur
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
+Titel 2.
+Art. 2 al. 1
+Art. 3 al. 1
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2016-033
+2016-033
+2016-033
 
 350.210
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Titel 2.
+Art. 2 al. 1
+Art. 3 al. 1
 
 Conclus
 14-12-2010
+01-12-2016
+01-12-2016
+01-12-2016
 
 Entrada en vigur
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2016-033
+2016-033
+2016-033
 
 5
