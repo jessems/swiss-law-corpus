@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 05"
 title: "Loi sur l’office de l’enfance et de la jeunesse"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/173246/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/173248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31222"
 format: "pdf"
 ---
@@ -36,8 +36,7 @@ a) service de santé de l’enfance et de la jeunesse (19);
 b) service médico-pédagogique;
 c) service des loisirs éducatifs (19);
 d) service de protection des mineurs. (15)
-2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de
-l'office(19).(12)
+2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office (19).
 Art. 3 Appartenance
 1 L’office dépend du département chargé de l’instruction publique (ci-après : département).
 2 Dans son activité découlant de l'application du code civil, le service de protection des mineurs dépend en outre de l’autorité tutélaire. (15)
@@ -88,8 +87,8 @@ vestiaire.
 5 Il peut être chargé d’autres tâches particulières.
 Art. 12(15) Service de protection des mineurs
 1 Le service de protection des mineurs assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s'il y a lieu, intervient pour assurer leur sauvegarde. Il assume la
-
 surveillance des mineurs placés hors du domicile de leurs parents.
+
 2 Lorsqu’il y a lieu de prendre des mesures de protection de l’enfant ou de statuer sur le sort d’enfants mineurs dans le cadre de procédures relevant du droit matrimonial, le service de
 protection des mineurs, à la demande du Tribunal de protection de l’adulte et de l’enfant(20) ou du Tribunal civil :
 a) procède à l’audition de l’enfant;
@@ -183,6 +182,7 @@ L sur l’office de l’enfance et de la jeunesse
 03.06.2013
 11.11.2013
 19.03.2015
+01.01.2017
 
 14.08.1959
 22.01.1965
@@ -205,6 +205,7 @@ L sur l’office de l’enfance et de la jeunesse
 03.06.2013
 11.11.2013
 01.01.2016
+01.01.2017
 
 Modifications :
 1. n.t. : 2, 4/2; a. : 10
@@ -228,3 +229,4 @@ Modifications :
 19. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1, 1A phr. 1, 2/1 phr. 1, 2/1a, 2/1c, 2/2, 5/2, 8 (note), 8/1, 8/2, 13A (note), 13A/1)
 20. n.t. : rectification selon 7C/1, B 2 05 (12/2 phr. 1, 12/7)
 21. n. : 13A/3, 15A; n.t. : 13A/2c
+22. n.t. : rectification selon 7C/1, B 2 05 (2/1c, 13A (note), 13A/1, 13A/3, 15A/3)
