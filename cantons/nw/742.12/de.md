@@ -1,108 +1,75 @@
 ---
 jurisdiction: "NW"
 number: "742.12"
-title: "Einführungsverordnung betreffend die Kostenübernahme bei ausserkantonaler Hospitalisation"
+title: "Einführungsverordnung betreffend die Kostenübernahme bei Hospitalisation"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/64127/de"
+version: "2017-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.12/versions/725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12265"
-format: "pdf"
+format: "lexwork"
 ---
 
 742.12
-Einführungsverordnung
-betreffend die Kostenübernahme
-bei ausserkantonaler Hospitalisation
-vom 19. Dezember 2000 1
 
-De r Reg ieru ngsr a t von N idw alden ,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 41
-Abs. 3 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 2 ,
-beschliess t:
-§1
+Einführungsverordnung<br>betreffend die Kostenübernahme bei Hospitalisation
 
-Gegenstand
+vom 20.12.2016 (Stand 01.01.2017)
 
-Diese Verordnung regelt das Verfahren der Kostengutsprache und der
-Kostenübernahme durch den Kanton bei ausserkantonaler Hospitalisation gemäss Art. 41 Absatz 3 KVG.
-§2
-1
+Der Regierungsrat von Nidwalden,
 
-Kostengutsprache
-1. Grundsatz, Voraussetzungen
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 41 Abs. 3 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)[^1],
 
-Die Kostenübernahme bedarf einer Kostengutsprache.
+beschliesst:
 
-2 Medizinische Gründe für die ausserkantonale Hospitalisation liegen
-vor:
-1. wenn die erforderliche medizinische Leistung innerhalb des Kantons
-nicht erbracht werden kann;
-2. bei notfallmässiger Hospitalisation.
+###### § 1 Gegenstand
 
-§3
+<sup>1</sup> Diese Verordnung regelt das Verfahren der Kostengutsprache und der Kostenübernahme durch den Kanton bei Leistungen eines Spitals, welches nicht auf der Spitalliste des Wohnkantons aufgeführt ist.
 
-2. Gesuch
+###### § 2 Kostengutsprache 1. Gesuch
 
-1 Das Gesuch ist mindestens zehn Tage vor dem Spitaleintritt auf dem
-dafür vorgesehenen Formular beim Amt für Gesundheit einzureichen.
-2 Bei Notfalleinweisungen ist das Gesuch um Kostengutsprache unverzüglich, spätestens jedoch binnen 5 Tagen seit Spitaleintritt einzureichen.
+<sup>1</sup> Bei einer geplanten Hospitalisation ist das Gesuch um Kostenübernahme vorgängig auf dem dafür vorgesehenen Formular bei der Kantonsärztin oder beim Kantonsarzt einzureichen.
 
-1
-2
+<sup>2</sup> Bei Notfalleinweisungen ist das Gesuch um Kostengutsprache so rasch als möglich nach dem Spitaleintritt an die Kantonsärztin oder an den Kantonsarzt zu richten.
 
-A 2000, 1779
-SR 832.10
+###### § 3 2. Entscheid
 
-1.3.2001 - 31
+<sup>1</sup> Über das Gesuch einschliesslich des anwendbaren Tarifs entscheidet die Kantonsärztin oder der Kantonsarzt beziehungsweise die Stellvertreterin oder der Stellvertreter.
 
-1
+<sup>2</sup> Vor dem Entscheid über das Gesuch kann ein zusätzlicher ärztlicher Bericht eingeholt werden.
 
-742.12
-§4
+###### § 4 3. Vorbehalt
 
-3. Entscheid
+<sup>1</sup> Die Kostengutsprache gilt nur insoweit, als der Krankenversicherer seinerseits die Kosten anteilsmässig übernimmt.
 
-1 Über das Gesuch entscheidet die Kantonsärztin oder der Kantonsarzt beziehungsweise die Stellvertreterin oder der Stellvertreter.
-2 Vor dem Entscheid über das Gesuch kann ein zusätzliches ärztliches
-Gutachten eingeholt werden.
+###### § 5 Rechnungsstellung, Festsetzung des Betrages
 
-§5
+<sup>1</sup> Die Spitalrechnung ist dem Amt einzureichen.
 
-4. Verlängerung, Verlegung
+<sup>2</sup> Die Rechnung hat insbesondere die Kosten, die Leistung und die geltenden Tarife für Einwohnerinnen und Einwohner des Kantons zu enthalten.
 
-1 Ist absehbar, dass die Behandlung nicht innerhalb der Gültigkeitsdauer der Kostengutsprache abgeschlossen werden kann, hat die ausserkantonale Klinik rechtzeitig und begründet um eine Verlängerung zu
-ersuchen.
-2
+<sup>3</sup> Das Amt legt den vom Kanton zu übernehmenden Betrag fest.
 
-Vorbehalten bleibt eine Rückführung in das Kantonsspital Nidwalden.
+###### § 6 Aufhebung bisherigen Rechts
 
-3 Notfallpatientinnen oder -patienten sind in das Kantonsspital Nidwalden zu verlegen, sobald die Transportfähigkeit gegeben ist.
+<sup>1</sup> Die Einführungsverordnung vom 19. September 2000 betreffend die Kostenübernahme bei ausserkantonaler Hospitalisation[^2] wird aufgehoben.
 
-§6
+###### § 7 Inkrafttreten
 
-Rechnungsstellung, Festsetzung des Betrages
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
-1 Die Spitalrechnung ist zusammen mit einer Kopie der Kostengutsprache an die Abteilung für ausserkantonale Hospitalisationen einzureichen.
-2 Die Rechnung hat die Kosten und die geltenden Tarife für Einwohnerinnen und Einwohner des Kantons zu enthalten.
-3 Die Abteilung für ausserkantonale Hospitalisationen legt den vom
-Kanton zu übernehmenden Betrag fest.
+A 2017, 6
 
-§7
+# Änderungstabelle - Nach Beschluss
 
-Beschwerde
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.12.2016 | 01.01.2017 | Erlass | Erstfassung | A 2017, 6 |
 
-Gegen Verfügungen betreffend die Kostengutsprache und die Festlegung des zu übernehmenden Betrages kann binnen 20 Tagen nach
-erfolgter Zustellung bei der Gesundheits- und Sozialdirektion Beschwerde eingereicht werden.
-1
+# Änderungstabelle - Nach Artikel
 
-2 Gegen den Entscheid der Gesundheits- und Sozialdirektion kann
-binnen 30 Tagen nach erfolgter Zustellung beim Versicherungsgericht
-Beschwerde erhoben werden.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.12.2016 | 01.01.2017 | Erstfassung | A 2017, 6 |
 
-§8
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2001 in Kraft.
-
-2
+[^1]: SR 832.10
+[^2]: A 2000, 1779
