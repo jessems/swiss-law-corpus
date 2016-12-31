@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/768/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren in den Bereichen Gesundheit, Soziales
 und Zivilschutz *
-Vom 10. Juni 1991 (Stand 1. Januar 2016)
+Vom 10. Juni 1991 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
@@ -435,7 +435,7 @@ bis Fr. 2'000.–.
 Bei ausserordentlich hohem Aufwand kann die Gebühr bis maximal Fr. 5'000.–
 erhöht werden. *
 3
-Kontrollen, die zu keinen Beanstandungen führen, begründen keine Gebührenpflicht.
+…*
 4
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Anwendungsbewilligungen gemäss Art. 4 ChemRRV betragen Fr. 50.– bis Fr. 250.–.
 5
@@ -503,6 +503,9 @@ Fr. 5.60
 d)
 Schweine je Tier
 Fr. 3.70
+e)
+anderes Schlachtvieh
+Fr. 5.60
 
 1)
 2)
@@ -517,17 +520,12 @@ AS 1999 2748; aufgehoben (AS 2008 4377)
 SR 942.211
 
 301.151
-e)
 f)
-g) *
-h)
-
-anderes Schlachtvieh
-Fr. 5.60
 Hausgeflügel, Hauskaninchen je Tier
 Fr. 0.08
-Gehegewild je Tier
+g) * Gehegewild je Tier
 Fr. 5.60
+h)
 Federwild, Hasen, anderes Wild nach Aufwand pro
 Stunde
 Fr. 130.–
@@ -1105,6 +1103,7 @@ Beschluss
 04.11.2015
 09.12.2015
 09.12.2015
+09.11.2016
 
 14
 
@@ -1149,6 +1148,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 § 2 Abs. 1, lit. a)
@@ -1191,6 +1191,7 @@ Element
 § 7a Abs. 3
 § 8 Abs. 1
 Anhang 1
+§ 9 Abs. 3
 
 Änderung
 geändert
@@ -1233,6 +1234,7 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS2009 S. 442
@@ -1275,6 +1277,7 @@ AGS 2015/6-21
 AGS 2015/6-21
 AGS 2015/6-35
 AGS 2015/6-35
+AGS 2016/7-40
 
 301.151
 
@@ -1616,6 +1619,7 @@ Element
 § 8 Abs. 3
 §9
 § 9 Abs. 2
+§ 9 Abs. 3
 § 10
 § 10 Abs. 1
 § 10 Abs. 3
@@ -1660,6 +1664,7 @@ Beschluss
 04.07.2007
 23.11.2005
 04.07.2007
+09.11.2016
 20.11.1996
 04.07.2007
 23.11.2005
@@ -1702,6 +1707,7 @@ Inkrafttreten
 01.09.2007
 01.01.2006
 01.09.2007
+01.01.2017
 01.01.1997
 01.09.2007
 01.01.2006
@@ -1744,6 +1750,7 @@ geändert
 eingefügt
 totalrevidiert
 geändert
+aufgehoben
 totalrevidiert
 geändert
 geändert
@@ -1786,6 +1793,7 @@ AGS 2007 S. 129
 AGS 2007 S. 129
 AGS 2005 S. 723
 AGS 2007 S. 129
+AGS 2016/7-40
 AGS 1996 S. 381
 AGS 2007 S. 129
 AGS 2005 S. 747
