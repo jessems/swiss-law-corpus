@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/128415/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/128419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 1
 
@@ -146,7 +146,7 @@ die Leistungen vergleichbarer Leistungserbringer, soweit dies zweckmässig und m
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 3
 
@@ -236,11 +236,12 @@ kredit beantragen, wenn ein Budgetkredit nicht ausreicht.
 sind nicht zulässig.
 § 22.12 1 Der Regierungsrat kann in folgenden Fällen Kreditüber- Kreditüberschreitungen
 schreitungen bewilligen:
-a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton nachteilige Folgen hätte,
+a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton
+nachteilige Folgen hätte,
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 5
 
@@ -249,7 +250,7 @@ c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 Gesetz über Controlling und Rechnungslegung (CRG)
 
 d. für durchlaufende Beiträge,
-e. für Abschreibungen sowie Wertberichtigungen.
+e.22 für Abschreibungen, Wertberichtigungen und Rückstellungen.
 2 Kreditüberschreitungen sind nur zulässig, falls die Kompensation
 innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen
 hätte.
@@ -321,7 +322,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 7
 
@@ -410,7 +411,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 9
 
@@ -420,13 +421,10 @@ Gesetz über Controlling und Rechnungslegung (CRG)
 
 b. Formen
 
-§ 39.12 1 Der Verpflichtungskredit wird beschlossen:
+§ 39.22 1 Der Verpflichtungskredit wird beschlossen:
 a. bei einem Einzelvorhaben als Objektkredit,
-b. bei einem Programm als Rahmenkredit für die gesamten Ausgaben
-und als Objektkredite für die Ausgaben der einzelnen Teile des
-Programms.
-2 Der Regierungsrat entscheidet über die Aufteilung eines Rahmenkredits in einzelne Objektkredite. Der Kantonsrat kann sich bei der
-Bewilligung eines Rahmenkredits die Aufteilung in einzelne Objektkredite vorbehalten.
+b. bei einem Programm als Rahmenkredit für die gesamten Ausgaben.
+2 Der Regierungsrat entscheidet über die Aufteilung eines Rahmenkredits. Der Kantonsrat kann sich bei der Bewilligung eines Rahmenkredits diese Kompetenz vorbehalten.
 
 c. Grundsatz der
 Einheit
@@ -449,14 +447,13 @@ seine Kürzung oder Aufhebung
 a. der Kantonsrat auf Antrag des Regierungsrates, sofern die Herabsetzung die Grenze des fakultativen Finanzreferendums übersteigt,
 b. der Regierungsrat in den übrigen Fällen.
 
-f. Verwendung
+f. Kontrolle und
+Abrechnung22
 
-§ 43.12 1 Der Regierungsrat beschliesst über die Verwendung des
-Verpflichtungskredits.
-2 Die zuständige Verwaltungseinheit führt eine Kreditkontrolle.
-3 Verpflichtungskredite werden durch die zuständigen Verwaltungseinheiten abgerechnet, sobald das Vorhaben abgeschlossen ist und die
+§ 43.22 1 Die zuständige Verwaltungseinheit führt eine Kreditkontrolle.
+2 Verpflichtungskredite werden durch die zuständigen Verwaltungseinheiten abgerechnet, sobald das Vorhaben abgeschlossen ist und die
 Beiträge Dritter im Wesentlichen eingegangen sind.
-4 Der Kantonsrat genehmigt die Abrechnung.
+3 Der Kantonsrat genehmigt die Abrechnung.
 
 Zahlungsfristen
 
@@ -510,7 +507,7 @@ veräussert werden können. Das Verwaltungsvermögen umfasst jene
 Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung
 dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 11
 
@@ -543,20 +540,17 @@ Verwendung der Geldmittel. Sie ist nach betrieblicher Tätigkeit, Investitions- 
 
 Anhang
 
-a.
-b.
-c.
-d.
-
-§ 53.12 Der Anhang der Jahresrechnung
-nennt das für die Rechnungslegung angewandte Regelwerk und
+§ 53.12 1 Der Anhang der Jahresrechnung
+a. nennt das für die Rechnungslegung angewandte Regelwerk und
 begründet Abweichungen,
-fasst die Rechnungslegungsgrundsätze einschliesslich die wesentlichen Bilanzierungs- und Bewertungsgrundsätze zusammen,
-bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
-enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
+b. fasst die Rechnungslegungsgrundsätze einschliesslich die wesentlichen Bilanzierungs- und Bewertungsgrundsätze zusammen,
+c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
+d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
+2 Auf einen Anhang kann verzichtet werden, soweit die Angaben
+im Anhang zur konsolidierten Rechnung enthalten sind.21
 
 III. Konsolidierte Rechnung
-§ 54.12 1 Die konsolidierte Rechnung umfasst:
+§ 54.22 1 Die konsolidierte Rechnung umfasst:
 a. den Regierungsrat und die Verwaltung gemäss § 47,
 b. die Rechtspflege sowie die kantonalen Behörden, die von der
 Jahresrechnung nicht erfasst sind,
@@ -569,9 +563,7 @@ Gesetz über Controlling und Rechnungslegung (CRG)
 611
 
 2 Der Regierungsrat bezeichnet die von der konsolidierten Rechnung erfassten Behörden und Organisationen.
-3 Die wesentlichen Beteiligungen und Tatbestände, aus denen sich
-Verpflichtungen ergeben können (Gewährleistungen), werden gesondert ausgewiesen.
-4 Der Regierungsrat kann Vorschriften über die Rechnungslegung
+3 Der Regierungsrat kann Vorschriften über die Rechnungslegung
 erlassen, soweit das für die konsolidierte Rechnung erforderlich ist.
 
 IV. Bilanzierung und Bewertung
@@ -595,7 +587,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 13
 
@@ -684,7 +676,7 @@ Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 20
 für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
 2008 durch den Kantonsrat weiter.
 
-1. 1. 16 - 91
+1. 1. 17 - 95
 
 15
 
@@ -745,6 +737,10 @@ Kraft seit 1. Mai 2012.
 seit 1. Januar 2016.
 20 Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit
 1. Januar 2016.
-1. 1. 16 - 91
+21 Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit
+1. Januar 2017.
+22 Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit
+1. Januar 2017.
+1. 1. 17 - 95
 
 17
