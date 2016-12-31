@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2016-09-30"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/1132/show_as_json"
+version: "2017-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/1173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesundheitsgesetz
 
-vom 11.12.2007 (Stand 30.09.2016)
+vom 11.12.2007 (Stand 01.01.2017)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -119,15 +119,13 @@ verordnet:
 
 <sup>1</sup> Die Aufgaben der Heimaufsicht und -beratung sind in der Heimverordnung[^19] festgelegt. \*
 
-###### Art. 14 Spitexaufsicht und -beratung
-
-<sup>1</sup> Die Aufgaben der Spitexaufsicht und -beratung sind in der Spitex-Verordnung[^20] festgelegt.
+###### Art. 14 \* …
 
 # (3.) III. Leistungsvereinbarungen (Zuständigkeit und Inhalt)
 
 ###### Art. 15
 
-<sup>1</sup> Der Regierungsrat[^21] und das Departement Gesundheit und Soziales[^22] können Leistungsaufträge erteilen. \*
+<sup>1</sup> Der Regierungsrat[^20] und das Departement Gesundheit und Soziales[^21] können Leistungsaufträge erteilen. \*
 
 <sup>2</sup> Der Leistungsauftrag weist insbesondere die folgenden Merkmale auf: Er
 
@@ -149,7 +147,7 @@ verordnet:
 
 # (4.) IV. Gesundheitsförderung und Prävention
 
-###### Art. 16 Bekämpfung des Suchtmittelmissbrauchs[^23]
+###### Art. 16 Bekämpfung des Suchtmittelmissbrauchs[^22]
 
 <sup>1</sup> Ausgenommen vom Werbeverbot gemäss Art. 16 Abs. 2 Gesundheitsgesetz sind insbesondere Logos auf:
 
@@ -165,7 +163,7 @@ verordnet:
 
 <sup>3</sup> Bei Fest-, Kultur- und Sportanlässen auf Schularealen, die ausserhalb der Schulzeit stattfinden, können die Veranstaltenden abgegrenzte Raucherareale im Freien bezeichnen. \*
 
-###### Art. 17 Schutz vor Passivrauchen[^24]
+###### Art. 17 Schutz vor Passivrauchen[^23]
 
 <sup>1</sup> Das kantonale Lebensmittelinspektorat prüft bei den ordentlichen Kontrollen von Gastgewerbebetrieben, die mit einem Raucherraum geführt werden, ob die Voraussetzungen an die Zulassung erfüllt sind. \*
 
@@ -189,7 +187,7 @@ verordnet:
 
 <sup>2</sup> Ärztinnen und Ärzte sind ambulant tätig, wenn sie
 
-- a) als Leistungserbringer nach Art. 36 des Bundesgesetzes über die Krankenversicherung[^25] zugelassen sind,
+- a) als Leistungserbringer nach Art. 36 des Bundesgesetzes über die Krankenversicherung[^24] zugelassen sind,
 - b) in nach Art. 36a des Bundesgesetzes über die Krankenversicherung zugelassenen Einrichtungen arbeiten.
 
 # (5.) V. Schlussbestimmungen
@@ -238,6 +236,7 @@ Lf. Nr. / Abl. 1061
 | 27.09.2016 | 30.09.2016 | Art. 6 | aufgehoben | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 7 | Titel geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 7 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 20.12.2016 | 01.01.2017 | Art. 14 | aufgehoben | 1330 / 2016, S. 1710 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -255,6 +254,7 @@ Lf. Nr. / Abl. 1061
 | Art. 7 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 7 Abs. 1, b) | 13.12.2011 | 01.01.2012 | aufgehoben | 1200 / 2011, S. 1452 |
 | Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 | 20.12.2016 | 01.01.2017 | aufgehoben | 1330 / 2016, S. 1710 |
 | Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 16 Abs. 3 | 15.12.2009 | 01.05.2010 | eingefügt | 1146 / 2009, S. 1673 |
 | Art. 17 Abs. 1 | 15.12.2009 | 01.05.2010 | aufgehoben | 1146 / 2009, S. 1673 |
@@ -276,7 +276,7 @@ Lf. Nr. / Abl. 1061
 [^2]: Art. 39 lit. c Organisationsgesetz (bGS 142.12) und Art. 44 Abs. 4 Organisationsverordnung (bGS 142.121)
 [^3]: Insbesondere V über die Gesundheitsfachpersonen (bGS 811.13) und V über den Betrieb des Spitalverbundes AR (Betriebsverordnung; bGS 812.111)
 [^4]: Art. 9 Gesundheitsgesetz
-[^5]: bGS 811.113
+[^5]: bGS 811.14
 [^6]: KVG (SR 832.10)
 [^7]: BetmG (SR 812.121)
 [^8]: EpG (SR 818.101)
@@ -291,9 +291,8 @@ Lf. Nr. / Abl. 1061
 [^17]: MedBG (SR 811.11)
 [^18]: bGS 813.21
 [^19]: bGS 811.14
-[^20]: bGS 812.113
-[^21]: Vgl. Art. 7 lit. d Gesundheitsgesetz
-[^22]: Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
-[^23]: Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
-[^24]: Vgl. Art. 17 Gesundheitsgesetz
-[^25]: KVG (SR 832.10)
+[^20]: Vgl. Art. 7 lit. d Gesundheitsgesetz
+[^21]: Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
+[^22]: Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
+[^23]: Vgl. Art. 17 Gesundheitsgesetz
+[^24]: KVG (SR 832.10)
