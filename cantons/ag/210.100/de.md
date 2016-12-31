@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/1023/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/1025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 und Partnerschaftsgesetz * (EG ZGB)
-Vom 27. März 1911 (Stand 1. Juli 2015)
+Vom 27. März 1911 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Aargau,
 in Vollziehung des Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches 1),
@@ -28,12 +28,6 @@ nicht andere gesetzliche Bestimmungen darüber bestehen. *
 § 2
 1
 Wo das Zivilgesetzbuch von einer Behörde spricht, wird diese durch das gegenwärtige Einführungsgesetz bezeichnet.
-2
-Mit Beschwerde können angefochten werden: *
-a) * …
-b) * …
-c) * …
-d) * …
 
 1)
 
@@ -46,13 +40,20 @@ AGS Bd. 1 S. 603
 1
 
 210.100
+2
+
+Mit Beschwerde können angefochten werden: *
+a) * …
+b) * …
+c) * …
+d) * …
 e) * Entscheide des Regierungsrates über Namensänderungsgesuche, der Adoptionsbehörde und der kantonalen Aufsichtsbehörde im Zivilstandswesen, soweit
 sie nicht Disziplinarmassnahmen zum Gegenstand haben, beim Obergericht
 innert 20 Tagen seit Zustellung.
 § 2a *
+1
 Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
 Geschlechter.
-1
 
 0.2. … *
 § 3*
@@ -99,14 +100,14 @@ Geschlechter.
 
 …
 
+2
+
+210.100
 0.3. … *
 § 14 *
 
-2
-
 …
 
-210.100
 § 15 *
 
 …
@@ -172,9 +173,8 @@ Fernhaltung gemäss § 34 Abs. 2 und 3 des Gesetzes über die Gewährleistung de
 Wird die Verschollenerklärung ausgesprochen, so hat das Gericht den Zeitpunkt
 des Beginnes ihrer Wirkung (38 Abs. 2) genau festzustellen.
 § 24
-Das Ergebnis des Verfahrens ist von Amtes wegen in das Gerichtsprotokoll einzutragen, öffentlich bekannt zu machen und dem Gesuchsteller mitzuteilen.
 1
-
+Das Ergebnis des Verfahrens ist von Amtes wegen in das Gerichtsprotokoll einzutragen, öffentlich bekannt zu machen und dem Gesuchsteller mitzuteilen.
 § 25 *
 
 …
@@ -362,10 +362,10 @@ letzten Wohnsitzes des verstorbenen Vaters.
 …
 
 § 54
-1
 Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den
 Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März
 2001 1). *
+1
 
 1)
 
@@ -497,11 +497,6 @@ l) * Auskunftsbegehren (451 Abs. 2),
 m) * Vollstreckungen (450g),
 n) * Antragstellung auf Anordnung eines Erbschaftsinventars (553),
 o) * Erhebung des Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuchs [StGB] vom 21. Dezember 1937 1)).
-2
-In die Einzelzuständigkeit fallen ferner folgende Geschäfte des Kindesschutzes:
-a) * Neuregelung der elterlichen Sorge und der Obhut bei Einigkeit der Eltern und
-Genehmigung von Unterhaltsverträgen (134 Abs. 3, 179 Abs. 1, 287, 298d
-und 315b Abs. 2),
 
 1)
 
@@ -510,6 +505,12 @@ SR 311.0
 11
 
 210.100
+2
+
+In die Einzelzuständigkeit fallen ferner folgende Geschäfte des Kindesschutzes:
+a) * Neuregelung der elterlichen Sorge und der Obhut bei Einigkeit der Eltern und
+Genehmigung von Unterhaltsverträgen (134 Abs. 3, 179 Abs. 1, 287, 298d
+und 315b Abs. 2),
 abis) * Neuregelung des persönlichen Verkehrs oder der Betreuungsanteile in nichtstreitigen Fällen ohne Neubeurteilung der elterlichen Sorge oder des Unterhalts (134 Abs. 4, 179 Abs. 1 und 298d),
 ater) * Zustimmung zum Wechsel des Aufenthaltsorts des Kindes (301a Abs. 2),
 b)
@@ -549,10 +550,6 @@ d) * Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (381
 und 382 Abs. 3).
 e) * …
 f) * …
-g) * …
-h) * …
-i) * …
-k) * …
 1)
 
 12
@@ -560,8 +557,11 @@ k) * …
 SR 831.101
 
 210.100
+g) * …
+h) * …
+i) * …
+k) * …
 4
-
 Angelegenheiten gemäss den Absätzen 1–3 können durch das Kollegium entschieden werden, wenn prozessökonomische Gründe oder die Wichtigkeit beziehungsweise Komplexität der rechtlichen oder tatbeständlichen Verhältnisse dies verlangen. *
 § 60c * Summarisches Verfahren, Fristenstillstand, Novenrecht *
 1
@@ -598,11 +598,7 @@ e) * Dritte, die sich am Verfahren mit eigenen Anträgen beteiligen,
 f) * wer beigeladen ist.
 2
 …*
-§ 62a * Vertretung
-1
-In erstinstanzlichen Verfahren im Kindes- und Erwachsenenschutzrecht können
-sich die Beteiligten durch Personen nach freier Wahl verbeiständen und, soweit
-nicht persönliches Handeln oder Erscheinen nötig ist, vertreten lassen.
+
 1)
 
 SR 272.0
@@ -610,6 +606,12 @@ SR 272.0
 13
 
 210.100
+§ 62a * Vertretung
+In erstinstanzlichen Verfahren im Kindes- und Erwachsenenschutzrecht können
+sich die Beteiligten durch Personen nach freier Wahl verbeiständen und, soweit
+nicht persönliches Handeln oder Erscheinen nötig ist, vertreten lassen.
+1
+
 § 62b * Verfahrensbeistandschaft
 1
 Die Verfahrensbeiständin oder der Verfahrensbeistand (314abis, 449a,
@@ -647,19 +649,19 @@ Der Regierungsrat regelt die Einzelheiten durch Verordnung. *
 1
 Die betroffene Person wird unter Vorbehalt von Art. 447 Abs. 2 ZGB durch die
 Kindes- und Erwachsenenschutzbehörde oder ein einzelnes Mitglied der Kindesund Erwachsenenschutzbehörde angehört. *
-§ 64b * Vorgehen bei Kindesanhörung gemäss Art. 314a ZGB
-Die Kindes- und Erwachsenenschutzbehörde lädt das Kind zur Anhörung ein, orientiert es in altersgerechter Weise über seine Rechte und hört es an.
-2
-Das Kind wird in der Regel durch ein einzelnes Mitglied der Kindes- und Erwachsenenschutzbehörde angehört.
-1
 
 14
 
 210.100
+§ 64b * Vorgehen bei Kindesanhörung gemäss Art. 314a ZGB
+Die Kindes- und Erwachsenenschutzbehörde lädt das Kind zur Anhörung ein, orientiert es in altersgerechter Weise über seine Rechte und hört es an.
+2
+Das Kind wird in der Regel durch ein einzelnes Mitglied der Kindes- und Erwachsenenschutzbehörde angehört.
 3
-
 Verzichtet die Kindes- und Erwachsenenschutzbehörde entgegen dem Wunsch des
 Kindes auf die Anhörung, eröffnet sie dies dem urteilsfähigen Kind in einem Entscheid.
+1
+
 § 65
 Protokoll *
 1
@@ -694,20 +696,20 @@ Besondere Umstände, die den Verzicht auf die Erhebung von Gerichtskosten rechtf
 Keine Gerichtskosten werden erhoben in erster Instanz im Zusammenhang mit
 Art. 419 ZGB, es sei denn, das Verfahren ist mutwillig oder leichtfertig veranlasst
 oder dessen Durchführung in rechtlich vorwerfbarer Weise erschwert worden.
-4
-Im Übrigen sind die Bestimmungen der Zivilprozessordnung zu den Kosten anwendbar, insbesondere bei der Kostenverteilung, im Beschwerdeverfahren, für die
-Parteientschädigung sowie die unentgeltliche Rechtspflege.
 
 15
 
 210.100
+4
+
+Im Übrigen sind die Bestimmungen der Zivilprozessordnung zu den Kosten anwendbar, insbesondere bei der Kostenverteilung, im Beschwerdeverfahren, für die
+Parteientschädigung sowie die unentgeltliche Rechtspflege.
 § 65c * Mitteilung an Gemeinde und andere Behörden
+1
 Die Kindes- und Erwachsenenschutzbehörde informiert die Wohnsitzgemeinde
 über die Anordnung und Aufhebung von Massnahmen im Kindes- und Erwachsenenschutz, soweit nicht überwiegende Interessen entgegenstehen. Sie informiert
 weitere Amtsstellen und Behörden, soweit dies zur Erfüllung ihrer gesetzlichen
 Aufgaben erforderlich ist.
-1
-
 § 65d * Rechtsschutz; Rechtsmittelinstanz
 1
 Das Obergericht (Zivilgericht) beurteilt unter Vorbehalt von § 67q Beschwerden
@@ -721,6 +723,7 @@ Berufsbeistände oder geeignete Privatpersonen für die Führung von Beistandsch
 2
 Sie ist verantwortlich für die fachliche Führung, Instruktion und Unterstützung der
 Beiständinnen und Beistände. *
+
 1
 
 § 67
@@ -741,13 +744,15 @@ durch Verordnung. Bei volljährigen Personen wird die Entschädigung aus deren
 Vermögen entrichtet. Unterschreitet das Vermögen einen vom Regierungsrat durch
 Verordnung festzulegenden Mindestsatz, trägt die Gemeinde die Entschädigung
 sowie den Spesen- und Auslagenersatz. *
-5
-Bei Kindesschutzmassnahmen bevorschusst die Gemeinde die entsprechenden
-Kosten. Sie kann diese von den Eltern im Rahmen ihrer Unterhaltspflicht zurückfordern. *
 
 16
 
 210.100
+5
+
+Bei Kindesschutzmassnahmen bevorschusst die Gemeinde die entsprechenden
+Kosten. Sie kann diese von den Eltern im Rahmen ihrer Unterhaltspflicht zurückfordern. *
+
 2.3.2. Fürsorgerische Unterbringung *
 § 67a * Zuständigkeit bei Zurückbehaltung *
 1
@@ -769,30 +774,30 @@ b) * …
 …*
 § 67c * Zuständigkeit bei ärztlicher Unterbringung *
 1
-Alle kantonalen Amtsärztinnen und Amtsärzte und, wenn Gefahr im Verzug ist,
-die im Kanton niedergelassenen, zur Berufsausübung berechtigten Ärztinnen und
-Ärzte, die Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte
-der überweisenden Einrichtung können eine fürsorgerische Unterbringung einer
-volljährigen Person für längstens sechs Wochen anordnen (429). *
+Alle im Kanton zur Berufsausübung berechtigten Ärztinnen und Ärzte, die Kaderärztinnen und -ärzte sowie die Heimärztinnen und -ärzte der überweisenden Einrichtung können eine fürsorgerische Unterbringung einer volljährigen Person für längstens sechs Wochen anordnen (429). *
 2
 Das Gleiche gilt für die fürsorgerische Unterbringung einer minderjährigen Person
 zur Behandlung einer psychischen Störung (314b). *
+3
+Das Departement Gesundheit und Soziales organisiert aus dem Kreis der gemäss
+Absatz 1 berechtigten Ärztinnen und Ärzte einen besonderen Bereitschaftsdienst zur
+Anordnung von fürsorgerischen Unterbringungen. Es kann zu diesem Zweck Leistungsverträge abschliessen. *
 § 67d * Verfahren bei ärztlicher Unterbringung *
 1
 Je ein Exemplar des ärztlichen Unterbringungsentscheids ist der betroffenen Person, der Einrichtung, der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls der Beiständin oder dem Beistand zukommen zu lassen. *
+
+17
+
+210.100
 2
+
 Im Fall einer aus ärztlicher Sicht notwendigen Verlängerung der Unterbringung hat
 die Einrichtung den entsprechenden Antrag zusammen mit den Akten der Kindesund Erwachsenenschutzbehörde mindestens 10 Arbeitstage vor Ablauf der sechswöchigen Frist gemäss § 67c einzureichen. *
 3
 Wird innert der sechswöchigen Frist gemäss § 67c eine ärztliche Einweisung oder
 eine Ablehnung der Entlassung durch die Einrichtung in einem gerichtlichen Verfahren materiell überprüft und bestätigt, erübrigt sich ein Unterbringungsentscheid
 der Kindes- und Erwachsenenschutzbehörde gemäss Art. 429 Abs. 2 ZGB. *
-
-17
-
-210.100
 4
-
 Liegt ein gerichtliches Urteil gemäss Absatz 3 vor, ist bis zum Ablauf von sechs
 Wochen ab dem ärztlichen Unterbringungsentscheid die Einrichtung und danach die
 Kindes- und Erwachsenenschutzbehörde für die Entlassung der betroffenen Person
@@ -823,16 +828,17 @@ zwingend miteinzubeziehen. *
 1
 Bei Verlegung in eine andere Einrichtung ist ein neuer Unterbringungsentscheid zu
 erlassen. *
+
+18
+
+210.100
 2
+
 Bei ärztlicher Zuständigkeit sind auch die Kaderärztinnen und Kaderärzte sowie
 die Heimärztinnen und Heimärzte der überweisenden Einrichtung zur Anordnung
 der Verlegung befugt. *
 3
 Die gesamte Dauer der ärztlichen Einweisung darf sechs Wochen nicht übersteigen. *
-
-18
-
-210.100
 § 67i * Entlassung *
 1
 Ist die Einrichtung nicht selbst für die Entlassung zuständig, erstattet sie der Kindes- und Erwachsenenschutzbehörde unverzüglich Meldung, sobald die Voraussetzungen für die Unterbringung nicht mehr erfüllt sind. *
@@ -862,6 +868,10 @@ Stimmt die betroffene Person der Nachbetreuung zu, trifft die Einrichtung mit ih
 im Rahmen des Austrittsgesprächs eine schriftliche Vereinbarung über die Durchführung der Nachbetreuung. Ist diese Vereinbarung sachgerecht, wird sie im Entlassungsentscheid genehmigt. *
 3
 Fehlt die Zustimmung der betroffenen Person oder ist die Nachbetreuungsvereinbarung gemäss Absatz 2 nicht sachgerecht, entscheidet die für die Entlassung zuständige Stelle über die Nachbetreuung. *
+
+19
+
+210.100
 § 67l * Nachbetreuung bei Entlassung durch die Einrichtung *
 Ist die Einrichtung für die Entlassung zuständig, legen in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärztinnen und Kaderärzte die Nachbetreuung
 fest. *
@@ -869,13 +879,7 @@ fest. *
 Die Nachbetreuung ist auf höchstens sechs Monate zu befristen. Sie fällt spätestens
 mit Ablauf der festgelegten Dauer dahin, wenn keine Anordnung der Kindes- und
 Erwachsenenschutzbehörde vorliegt. *
-1
-
-19
-
-210.100
 3
-
 Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls der Beiständin oder dem Beistand eine Kopie des Entlassungsentscheids,
 einschliesslich der vorgesehenen Nachbetreuung, zukommen. *
 4
@@ -883,6 +887,8 @@ In Einrichtungen ohne ärztliche Leitung richtet sich die Nachbetreuung nach
 § 67m. *
 5
 Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig. *
+1
+
 § 67m * Nachbetreuung bei Entlassung durch die Kindes- und Erwachsenenschutzbehörde *
 1
 Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, entscheidet sie gestützt auf die ärztliche Beurteilung über die Anordnung der Nachbetreuung. Sie lässt ihren Entscheid gegebenenfalls der Beiständin oder dem Beistand
@@ -894,6 +900,7 @@ Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde ihren begründe
 4
 Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig. *
 § 67n * Ambulante Massnahmen *
+1
 Um die Einweisung in eine Einrichtung zu vermeiden, kann die Kindes- und Erwachsenenschutzbehörde bei einer Person, die an einer psychischen Störung oder an
 geistiger Behinderung leidet oder schwer verwahrlost ist, ambulante Massnahmen
 gegen den Willen der betroffenen Person anordnen, wenn die nötige Behandlung
@@ -903,18 +910,16 @@ ihren Entscheid gegebenenfalls der Beiständin oder dem Beistand zukommen. *
 Ambulante Massnahmen sind auf höchstens zwölf Monate zu befristen. Sie fallen
 spätestens mit Ablauf der festgelegten Dauer dahin, wenn keine neue Anordnung der
 Kindes- und Erwachsenenschutzbehörde vorliegt. *
-1
 
+20
+
+210.100
 § 67o * Rückmeldung der Durchführungsstelle *
 1
 Die mit der Durchführung der angeordneten Massnahmen im Einzelfall beauftragte
 Stelle hat der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten, sobald
 sich die betroffene Person nicht an die Anordnungen hält oder die Nachbetreuung
 beziehungsweise die ambulanten Massnahmen die gewünschte Wirkung nicht erzielen. *
-
-20
-
-210.100
 § 67p * Vollstreckung der Nachbetreuung und ambulanten Massnahmen *
 1
 Für das Vollstreckungsverfahren der angeordneten Nachbetreuung und ambulanten
@@ -947,6 +952,10 @@ Die schriftliche Eröffnung des Entscheids kann auf die Zustellung des Dispositi
 beschränkt werden mit dem Hinweis, dass der Entscheid rechtskräftig wird, wenn
 innert 30 Tagen keine Partei eine schriftlich begründete Ausfertigung verlangt. Verzichten die Parteien auf eine vollständige Ausfertigung, ist eine kurze Begründung
 in die Akten aufzunehmen. *
+
+21
+
+210.100
 § 67r * Kosten *
 1
 Die Kosten einer fürsorgerischen Unterbringung, der stationären oder ambulanten
@@ -955,9 +964,6 @@ Behandlung sowie der Nachbetreuung gehen zu Lasten der betroffenen Person. *
 Subsidiär werden die Kosten gemäss der Gesetzgebung über die öffentliche Sozialhilfe und die soziale Prävention von der Wohnsitzgemeinde der betroffenen Person
 getragen. *
 
-21
-
-210.100
 2.3.3. Verschiedene Bestimmungen *
 § 67s * Erfahrungsaustausch und Praxisentwicklung *
 Die Kindes- und Erwachsenenschutzbehörde sorgt für eine effiziente und wirkungsvolle Zusammenarbeit zwischen ihr, den Gemeinden, den mit den Abklärungen betrauten Personen sowie den Beiständinnen und Beiständen. *
@@ -971,7 +977,6 @@ In Wohn- oder Pflegeeinrichtungen sind Massnahmen zur Einschränkung der Bewegun
 2
 Die Einrichtungen bezeichnen in einem Reglement die Funktionen der für die Anordnung zuständigen Kaderpersonen.
 § 67u * Regress
-1
 Hat der Kanton Schadenersatz oder Genugtuung gemäss Art. 454 ZGB geleistet,
 kann er gegen die Mitglieder und Mitarbeitenden der Kindes- und Erwachsenenschutzbehörde sowie die von der Kindes- und Erwachsenenschutzbehörde als Beiständinnen und Beistände ernannten Privatpersonen Rückgriff nehmen, wenn diese
 den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
@@ -981,7 +986,15 @@ oder weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Geme
 3
 Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009 1) sind
 Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
+1
 
+1)
+
+22
+
+SAR 150.200
+
+210.100
 3. Ausführungsvorschriften zum Erbrecht
 3.1. Erbrechtliche Bestimmungen
 § 68 *
@@ -992,13 +1005,6 @@ Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
 
 …
 
-1)
-
-22
-
-SAR 150.200
-
-210.100
 3.2. Letztwillige Verfügungen
 § 70 *
 
@@ -1026,32 +1032,30 @@ Abs. 2 und 3) sowie der einer verschwundenen Person anfallende Erbteil (548
 Abs. 1) werden von der Kindes- und Erwachsenenschutzbehörde verwaltet. *
 2
 Sie entscheidet über die Höhe, die Art, die Dauer und die Rückgabe der Sicherheit.
-3
-Die Kindes- und Erwachsenenschutzbehörde, die das Vermögen oder den Erbteil
-einer verschwundenen Person verwaltet, kann die Verschollenerklärung verlangen
-(550), sobald die gesetzlichen Voraussetzungen zutreffen. *
 1
 
-§ 75
-1
-Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident 2) in allen
-Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
 1)
 
-2)
-
-Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
 
 23
 
 210.100
-§ 76
+3
+
+Die Kindes- und Erwachsenenschutzbehörde, die das Vermögen oder den Erbteil
+einer verschwundenen Person verwaltet, kann die Verschollenerklärung verlangen
+(550), sobald die gesetzlichen Voraussetzungen zutreffen. *
+§ 75
 1
+Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident 1) in allen
+Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
+§ 76
 Über die Anordnung der Siegelung (551, 552) und über das Verfahren bei der
 Aufnahme und Eröffnung der Inventare erlässt der Regierungsrat eine Verordnung.
+1
+
 § 76a *
 1
 Der Grosse Rat legt die Gebühren für die Ausstellung von Erbenverzeichnissen,
@@ -1076,14 +1080,19 @@ Ist eine Nacherbeneinsetzung verfügt, ordnet der Gerichtspräsident die Inventu
 
 …
 
+1)
+
+24
+
+Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+
+210.100
 3.5. Besondere Vorschrift über Teilungen
 § 81
 1
 Für die Teilung von Wies- oder Ackerland oder Waldboden (616) sind die Bestimmungen betreffend Zerstückelung von Grundstücken massgebend.
 
-24
-
-210.100
 4. Ausführungsvorschriften zum Sachenrecht und kantonale
 sachenrechtliche Bestimmungen
 4.1. Das Eigentum
@@ -1097,31 +1106,31 @@ Das öffentliche Gut, das dem Gebrauch von jedermann dient, wie Strassen, öffen
 Der Gebrauch dieses öffentlichen Gutes wird geordnet durch die Gesetze und Erlasse über das Strassenwesen, die Gewässer, die Wasserwerke, die Fischerei und die
 öffentlichen Anlagen.
 § 83
-1
 Das zum Vermögen des Staates oder einer Gemeinde gehörende Gut, das nicht zu
 jedermanns Gebrauche dient, wie die öffentlichen Gebäude mit dem dazu gehörenden Grund und Boden sowie das Staats- und Gemeindeland, wird verwaltet und
 benützt gemäss den für das Staatsgut und die Gemeindegüter geltenden Gesetzen
 und Verordnungen.
-§ 84
-Der Kultur nicht fähiges Land, wie Felswände und Schutthalden (herrenloses
-Land), gehört unter Vorbehalt anderweitigen Nachweises dem Staat.
 1
 
+§ 84
+1
+Der Kultur nicht fähiges Land, wie Felswände und Schutthalden (herrenloses
+Land), gehört unter Vorbehalt anderweitigen Nachweises dem Staat.
 § 84a *
 1
 Wird ein im Grundbuch eingetragenes Grundstück, das im Kataster der belasteten
 Standorte eingetragen ist, nach Ausweis des Grundbuchs herrenlos, fällt es in das
 Eigentum des Kantons.
 
+25
+
+210.100
 4.1.2. Inhalt und Beschränkungen des Grundeigentums
 4.1.2.1. Grenzstreitigkeiten
 § 85 *
 
 …
 
-25
-
-210.100
 4.1.2.2. Ableitung von Quellen
 § 86 *
 
@@ -1160,19 +1169,19 @@ Gegenüber Grundstücken in der Landwirtschaftszone müssen sie einen Grenzabsta
 3
 Mit schriftlicher Zustimmung der betroffenen Eigentümer können die Abstände
 reduziert oder aufgehoben werden.
-§ 90
-1
-Für die Abstände gegenüber den öffentlichen Strassen, Plätzen und Gewässern
-bleiben in allen Fällen besondere gesetzliche Bestimmungen vorbehalten.
 
 26
 
 210.100
-§ 91 *
+§ 90
 1
+Für die Abstände gegenüber den öffentlichen Strassen, Plätzen und Gewässern
+bleiben in allen Fällen besondere gesetzliche Bestimmungen vorbehalten.
+§ 91 *
 Der Eigentümer darf das Nachbargrundstück nach Vorankündigung betreten, um
 Gehölze an der Grenze zu schneiden sowie Mauern, Zäune und dergleichen an oder
 auf der Grenze zu unterhalten oder wieder in Stand zu setzen. Für daraus entstehenden Schaden hat er Ersatz zu leisten.
+1
 
 4.1.2.4. Betreten von Wald und Weide
 § 92
@@ -1203,14 +1212,15 @@ vorliegen.
 Verträge, die diesen Vorschriften zuwiderlaufen oder deren Umgehung bezwecken,
 sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
 
+27
+
+210.100
 4.1.2.7. Bodenverbesserungen
 4.1.2.7.1. Betreffend Flurgrundstücke
 § 96 *
 
 …
-27
 
-210.100
 § 97 *
 
 …
@@ -1236,13 +1246,14 @@ sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
 § 108 * …
 § 109 * …
 § 110 * …
+
+28
+
+210.100
 § 111 * …
 § 112 * …
 § 113 * …
 § 114 * …
-28
-
-210.100
 § 115 * …
 § 116 * …
 
@@ -1268,13 +1279,13 @@ betragen.
 Tretrechte können unter allen Umständen gegen Entschädigung abgelöst werden.
 § 119 * …
 
+29
+
+210.100
 4.2.2. Nutzniessung und Wohnrecht
 § 120 * …
 § 121 * …
 
-29
-
-210.100
 4.2.3. Grundpfandrecht
 § 122 * …
 § 123
@@ -1293,6 +1304,9 @@ Zahlungen des Pfandschuldners durch Hinterlegung (851 Abs. 2) sind an die Aargau
 
 § 131 * …
 
+30
+
+210.100
 4.2.4. Fahrnispfand
 § 132
 1
@@ -1302,17 +1316,14 @@ die Anstalten, die zur Ausgabe von Pfandbriefen berechtigt sein sollen (916 und
 § 133
 1
 Die Führung der Protokolle für die Viehverpfändung (885) ist Sache der Betreibungsbeamten.
-30
-
-210.100
 § 134 *
-1
 Der Regierungsrat erteilt die Bewilligung zur Ausübung des Pfandleihgewerbes,
 wenn der Betreiber oder die Betreiberin für eine ordnungsgemässe Geschäftsführung
 Gewähr bietet.
 2
 Die Anforderungen an eine ordnungsgemässe Geschäftsführung werden durch
 Verordnung geregelt.
+1
 
 4.3. Besitz und Grundbuch
 4.3.1. Besitzesklagen
@@ -1328,6 +1339,10 @@ Grundbuchführung.
 Das Grundbuch kann mit elektronischer Datenverarbeitung (EDV-Grundbuch)
 geführt werden.
 § 137 * …
+
+31
+
+210.100
 § 138
 1
 Die Grundbuchverwalterin oder der Grundbuchverwalter muss über *
@@ -1340,9 +1355,6 @@ c) * ein juristisches Masterdiplom oder ein juristisches Lizenziat einer schweiz
 Wer eine der Voraussetzungen gemäss Absatz 1 lit. c erfüllt, hat sich zusätzlich
 über ausreichende praktische Erfahrung auszuweisen. Diese muss sich auf die
 Rechtsgebiete beziehen, welche für eine fachlich qualifizierte Führung des Grundbuchs notwendig sind. *
-31
-
-210.100
 § 139 * …
 § 140 * …
 § 141 * …
@@ -1358,6 +1370,9 @@ der Einwohner- und Objektregister und der Liegenschaftsbeurkundung erforderliche
 Die Aufsicht über die Grundbuchämter führt der Regierungsrat (956–956b). Er
 erlässt darüber eine Verordnung. *
 
+32
+
+210.100
 4.3.2.2. Grundbuchrecht
 § 146
 1
@@ -1373,9 +1388,6 @@ und regelt das Verfahren durch Verordnung. Er kann dabei gemäss Art. 976c Abs. 
 ZGB weitere Erleichterungen und Abweichungen vom Bundesrecht vorsehen.
 1
 
-32
-
-210.100
 5. Anwendungs- und Einführungsbestimmungen
 5.1. Die Anwendung bisherigen und neuen Rechtes
 5.1.1. Eheliches Güterrecht
@@ -1390,6 +1402,14 @@ Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern 1).
 Das auf den 31. Dezember 1987 abgeschlossene Güterrechtsregister (Art. 10e des
 Schlusstitels ZGB) und die Verzeichnisse gemäss Art. 9e Abs. 1 und 10b Abs. 1 des
 Schlusstitels zum Zivilgesetzbuch werden auf dem Handelsregisteramt aufbewahrt.
+
+1)
+
+Heute: Departement Volkswirtschaft und Inneres
+
+33
+
+210.100
 § 151b *
 1
 Zuständig zur Entgegennahme von Erklärungen gemäss Art. 20 Abs. 1 des Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter, Fassung gemäss Ziff. II/1 des Bundesgesetzes vom
@@ -1406,13 +1426,6 @@ Soweit auf sie das neue Recht zur Anwendung kommt, unterstehen sie den Bestimmun
 3
 Ihre spätere Ersetzung durch Titel des neuen Rechtes bleibt einer Verordnung des
 Grossen Rates vorbehalten.
-1)
-
-Heute: Departement Volkswirtschaft und Inneres
-
-33
-
-210.100
 § 154
 1
 Vom 1. Januar 1912 hinweg bis zur Einführung des eigentlichen Grundbuches
@@ -1423,6 +1436,7 @@ Die Eintragung erfolgt nach den Vorschriften des Zivilgesetzbuches mit sofortige
 Grundbuchwirkung, aber noch ohne Grundbuchwirkung zu Gunsten gutgläubiger
 Dritter (Art. 48 des Schlusstitels).
 § 155
+1
 Der Anlegung des Grundbuches hat die Bereinigung der bisherigen Fertigungsprotokolle voranzugehen. Dabei werden von Amtes wegen diejenigen Rechte in das
 Grundbuch und das Interimregister übertragen, die in der letzten zu Recht bestehenden Eigentums- oder Lastenfertigung enthalten und infolge der Bereinigung nicht
 weggefallen sind.
@@ -1431,8 +1445,10 @@ Wenn sich in der letzten Fertigung noch Überbindungen laufender Ansprachen
 vorfinden, die auf Grund der bis 1. Juli 1887 in Geltung gewesenen §§ 519 und 520
 des Aargauischen Bürgerlichen Gesetzbuches vorgenommen wurden, so erfolgt eine
 Übertragung dieser Ansprachen von Amtes wegen nicht mehr.
-1
 
+34
+
+210.100
 § 156
 1
 Die bisherigen Fertigungsbehörden sind dem Staat dafür verantwortlich, dass ihre
@@ -1441,28 +1457,18 @@ Mitteilungen an den Grundbuchführer mit dem Fertigungsprotokoll übereinstimmen
 Sollte das Fertigungsprotokoll selber unrichtig sein, so ist für ihr Verhältnis zu den
 beteiligten Parteien das bisherige Recht massgebend.
 § 157
+1
 Die Grundbuchverwalter sind dem Staat verantwortlich für die Führung der Interimregister, die Durchführung der Bereinigung und die Anlegung des Grundbuches.
 Ihre Haftung ist dieselbe wie nachher für die Führung des Grundbuches (955
 Abs. 2).
 2
 Das Rückgriffsrecht für Schadenfälle, die vor Inkrafttreten des Haftungsgesetzes
 (HG) 1) vom 24. März 2009 eingetreten sind, richtet sich nach den §§ 12 ff. HG. *
-1
-
 § 158
 1
 Der Staat ist den Beteiligten für den Schaden verantwortlich, der ihnen aus der
 Führung der Interimregister entsteht.
-
-1)
-
-34
-
-SAR 150.200
-
-210.100
 2
-
 Er ist ihnen auch verantwortlich für den Schaden, der durch Unrichtigkeiten in der
 Bereinigung der bisherigen Fertigungsprotokolle entsteht, jedoch nicht für den
 Schaden, der dadurch verursacht wird, dass beim öffentlichen Aufruf Rechte nicht
@@ -1480,6 +1486,14 @@ den Zeitpunkt seines Inkrafttretens erlässt der Grosse Rat.
 1
 Für Gehölze in Baumschulen, die vor dem 1. Januar 2010 angepflanzt worden sind,
 beträgt der Grenzabstand (§ 88), ab Stockmitte gemessen, 60 cm.
+
+1)
+
+SAR 150.200
+
+35
+
+210.100
 § 160b *
 1
 Die Akten über bestehende Massnahmen und hängige Verfahren sind mit Inkrafttreten dieses Gesetzes unverzüglich der Kindes- und Erwachsenenschutzbehörde zu
@@ -1496,14 +1510,6 @@ Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember
 1984 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
-1)
-
-AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
-(SAR 221.100)
-
-35
-
-210.100
 5.2.2. Änderung des Gesetzes über das Verfahren bei
 Verwaltungsstreitigkeiten vom 25. Juni 1841
 § 162
@@ -1518,6 +1524,14 @@ Text im betreffenden Erlass eingefügt.
 1
 Text im betreffenden Erlass eingefügt.
 
+1)
+
+36
+
+AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
+(SAR 221.100)
+
+210.100
 5.2.4. Änderung des Gesetzes betreffend die Folgen des Konkurses
 und der fruchtlosen Pfändung vom 28. Mai 1894
 § 165
@@ -1541,16 +1555,7 @@ vom
 1
 Mit dem Inkrafttreten des Schweizerischen Zivilgesetzbuches treten alle ihm entgegenstehenden zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung ausser
 Kraft.
-1)
-
-36
-
-AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387
-(SAR 210.200)
-
-210.100
 § 167
-1
 Insbesondere treten mit 1. Januar 1912 ausser Kraft:
 1.
 das Allgemeine Bürgerliche Gesetzbuch des Kantons Aargau,
@@ -1562,16 +1567,27 @@ das Gesetz vom 29. Wintermonat 1867 betreffend Abänderung der Bestimmungen des 
 wegen Verschwendung und Verbeiständung der Weibspersonen und die Vollziehungsverordnung hiezu vom 17. Heumonat 1868,
 4. * die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz vom
 24. Christmonat 1874,
-5.
-die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer Hypothekarordnung,
-6.
-das Gesetz über Aufstellung von Bauvorschriften für Erweiterung von Ortschaften vom 24. Hornung 1875,
-7.
-die §§ 45 lit. a und 58 Abs. 2 des Forstgesetzes vom 29. Hornung 1860,
-8.
-die Regierungsverordnung vom 21. Christmonat 1847 betreffend Versicherung des Frauengutes.
-§ 168
 1
+
+1)
+
+AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387
+(SAR 210.200)
+
+37
+
+210.100
+5.
+6.
+7.
+8.
+
+die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer Hypothekarordnung,
+das Gesetz über Aufstellung von Bauvorschriften für Erweiterung von Ortschaften vom 24. Hornung 1875,
+die §§ 45 lit. a und 58 Abs. 2 des Forstgesetzes vom 29. Hornung 1860,
+die Regierungsverordnung vom 21. Christmonat 1847 betreffend Versicherung des Frauengutes.
+
+§ 168
 Durch nachfolgende Erlasse werden aufgehoben:
 1. * die Notariatsordnung vom 8. Mai 1811 und die beiden Gesetze vom
 5. Wintermonat 1849, soweit sie die Prüfung und die Beaufsichtigung der Notare betreffen, ferner die Verordnung über Prüfung der Fertigungsaktuare vom
@@ -1584,15 +1600,18 @@ mit dem Inkrafttreten der in diesem Einführungsgesetz vorgesehenen regierungsr�
 die Hypothekarordnung vom 1. März 1888, ferner die §§ 98–109 und 115 des
 Gemeindeorganisationsgesetzes vom 26. Wintermonat 1841 sowie die Bestimmung des Art. 47 lit. c der Staatsverfassung, wonach dem Gemeinderat
 das Fertigungs- und Hypothekarwesen zusteht, nach Massgabe der grossrätlichen Verordnung über die Einführung des Grundbuches.
+1
 
-37
-
-210.100
 5.4. Schlussbestimmung
 § 169
 1
 Der Regierungsrat hat dieses Gesetz der Volksabstimmung zu unterbreiten und
 dem Bundesrat zur Genehmigung vorzulegen.
+
+38
+
+210.100
+
 § 170 *
 1
 Der Regierungsrat regelt den Zeitpunkt und die Einzelheiten des Übergangs vom
@@ -1607,7 +1626,7 @@ DR. SCHULTHESS
 
 Inkrafttreten: 1. Januar 1912
 
-38
+39
 
 210.100
 
@@ -1675,6 +1694,8 @@ Beschluss
 28.10.1980
 28.10.1980
 11.11.1980
+
+40
 
 Inkrafttreten
 01.04.1969
@@ -1932,8 +1953,6 @@ AGS Bd. 10 S. 305
 AGS Bd. 10 S. 305
 AGS Bd. 10 S. 497
 
-39
-
 210.100
 Beschluss
 11.11.1980
@@ -2003,8 +2022,6 @@ Beschluss
 25.02.2003
 25.02.2003
 25.02.2003
-
-40
 
 Inkrafttreten
 01.01.1982
@@ -2282,6 +2299,8 @@ AGS 2003 S. 165
 AGS 2003 S. 165
 AGS 2003 S. 165
 
+41
+
 210.100
 Beschluss
 25.02.2003
@@ -2351,6 +2370,8 @@ Beschluss
 23.03.2010
 23.03.2010
 23.03.2010
+
+42
 
 Inkrafttreten
 01.09.2003
@@ -2628,8 +2649,6 @@ AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
 
-41
-
 210.100
 Beschluss
 23.03.2010
@@ -2699,8 +2718,6 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
-
-42
 
 Inkrafttreten
 01.01.2011
@@ -2965,352 +2982,6 @@ AGS 2012/4-1
 AGS 2012/4-1
 AGS 2012/4-1
 AGS 2012/4-1
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-
-210.100
-Beschluss
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-06.12.2011
-
-Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Element
-§ 59
-§ 59 Abs. 1
-§ 59 Abs. 2
-§ 59 Abs. 3
-§ 59 Abs. 4
-§ 59 Abs. 5
-§ 60
-§ 60 Abs. 1
-§ 60 Abs. 1, lit. a)
-§ 60 Abs. 1, lit. b)
-§ 60 Abs. 1, lit. c)
-§ 60 Abs. 2
-§ 60a
-Titel 2.3.1bis.
-§ 60b
-§ 60c
-§ 61
-§ 61 Abs. 1
-§ 61 Abs. 2
-§ 61 Abs. 3
-§ 62
-§ 62 Abs. 1
-§ 62 Abs. 1, lit. c)
-§ 62 Abs. 1, lit. d)
-§ 62 Abs. 1, lit. e)
-§ 62 Abs. 1, lit. f)
-§ 62 Abs. 2
-§ 62a
-§ 62b
-§ 63
-§ 63 Abs. 1
-§ 63 Abs. 2
-§ 63 Abs. 3
-§ 63 Abs. 4
-§ 64
-§ 64 Abs. 1
-§ 64 Abs. 2
-§ 64 Abs. 3
-§ 64 Abs. 4
-§ 64a
-§ 64a Abs. 1
-§ 64b
-§ 65
-§ 65 Abs. 1
-§ 65a
-§ 65b
-§ 65c
-§ 65d
-Titel 2.3.1ter.
-§ 66
-§ 66 Abs. 1
-§ 66 Abs. 2
-§ 67
-§ 67 Abs. 1
-§ 67 Abs. 2
-§ 67 Abs. 3
-§ 67 Abs. 4
-§ 67 Abs. 5
-Titel 2.3.2.
-§ 67a
-§ 67a Abs. 1
-§ 67a Abs. 2
-§ 67b
-§ 67b Abs. 1
-§ 67b Abs. 1, lit. a)
-§ 67b Abs. 1, lit. b)
-§ 67b Abs. 2
-
-Änderung
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-
-AGS Fundstelle
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
-AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
@@ -3468,6 +3139,352 @@ Inkrafttreten
 01.01.2013
 
 Element
+§ 59
+§ 59 Abs. 1
+§ 59 Abs. 2
+§ 59 Abs. 3
+§ 59 Abs. 4
+§ 59 Abs. 5
+§ 60
+§ 60 Abs. 1
+§ 60 Abs. 1, lit. a)
+§ 60 Abs. 1, lit. b)
+§ 60 Abs. 1, lit. c)
+§ 60 Abs. 2
+§ 60a
+Titel 2.3.1bis.
+§ 60b
+§ 60c
+§ 61
+§ 61 Abs. 1
+§ 61 Abs. 2
+§ 61 Abs. 3
+§ 62
+§ 62 Abs. 1
+§ 62 Abs. 1, lit. c)
+§ 62 Abs. 1, lit. d)
+§ 62 Abs. 1, lit. e)
+§ 62 Abs. 1, lit. f)
+§ 62 Abs. 2
+§ 62a
+§ 62b
+§ 63
+§ 63 Abs. 1
+§ 63 Abs. 2
+§ 63 Abs. 3
+§ 63 Abs. 4
+§ 64
+§ 64 Abs. 1
+§ 64 Abs. 2
+§ 64 Abs. 3
+§ 64 Abs. 4
+§ 64a
+§ 64a Abs. 1
+§ 64b
+§ 65
+§ 65 Abs. 1
+§ 65a
+§ 65b
+§ 65c
+§ 65d
+Titel 2.3.1ter.
+§ 66
+§ 66 Abs. 1
+§ 66 Abs. 2
+§ 67
+§ 67 Abs. 1
+§ 67 Abs. 2
+§ 67 Abs. 3
+§ 67 Abs. 4
+§ 67 Abs. 5
+Titel 2.3.2.
+§ 67a
+§ 67a Abs. 1
+§ 67a Abs. 2
+§ 67b
+§ 67b Abs. 1
+§ 67b Abs. 1, lit. a)
+§ 67b Abs. 1, lit. b)
+§ 67b Abs. 2
+
+Änderung
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+
+210.100
+Beschluss
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
 § 67c
 § 67c Abs. 1
 § 67c Abs. 2
@@ -3674,6 +3691,8 @@ AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
 
+45
+
 210.100
 Beschluss
 06.12.2011
@@ -3727,6 +3746,10 @@ Beschluss
 02.06.2015
 02.06.2015
 02.06.2015
+20.09.2016
+20.09.2016
+
+46
 
 Inkrafttreten
 01.01.2013
@@ -3780,6 +3803,8 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2017
+01.01.2017
 
 Element
 Titel 2.3.3.
@@ -3833,6 +3858,8 @@ Titel 2.3.3.
 § 60c Abs. 3
 § 67l Abs. 5
 § 67m Abs. 4
+§ 67c Abs. 1
+§ 67c Abs. 3
 
 Änderung
 eingefügt
@@ -3885,6 +3912,8 @@ geändert
 Titel geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -3939,8 +3968,8 @@ AGS 2015/3-19
 AGS 2015/3-19
 AGS 2015/3-19
 AGS 2015/3-19
-
-45
+AGS 2016/7-15
+AGS 2016/7-15
 
 210.100
 
@@ -4008,8 +4037,6 @@ Titel 1.1.2.
 § 39
 Titel 2.
 Titel 2.1.
-
-46
 
 Beschluss
 20.03.2007
@@ -4267,6 +4294,8 @@ AGS 2010/5-7
 AGS 2007 S. 319
 AGS 2007 S. 319
 
+47
+
 210.100
 Element
 Titel 2.1.1.
@@ -4336,6 +4365,8 @@ Titel 2.3.
 Titel 2.3.1.
 Titel 2.3.1.
 § 59
+
+48
 
 Beschluss
 20.03.2007
@@ -4613,8 +4644,6 @@ AGS Bd. 10 S. 305
 AGS 2012/6-3
 AGS Bd. 10 S. 201
 
-47
-
 210.100
 Element
 § 59
@@ -4684,8 +4713,6 @@ Titel 2.3.1bis.
 § 62 Abs. 1, lit. b)
 § 62 Abs. 1, lit. c)
 § 62 Abs. 1, lit. d)
-
-48
 
 Beschluss
 06.12.2011
@@ -4963,6 +4990,8 @@ AGS 2010/5-7
 AGS 2012/6-3
 AGS 2012/6-3
 
+49
+
 210.100
 Element
 § 62 Abs. 1, lit. e)
@@ -5017,7 +5046,9 @@ Titel 2.3.2.
 § 67c
 § 67c
 § 67c Abs. 1
+§ 67c Abs. 1
 § 67c Abs. 2
+§ 67c Abs. 3
 § 67d
 § 67d
 § 67d Abs. 1
@@ -5030,8 +5061,8 @@ Titel 2.3.2.
 § 67ebis
 § 67ebis
 § 67f
-§ 67f
-§ 67g
+
+50
 
 Beschluss
 06.12.2011
@@ -5086,7 +5117,9 @@ Beschluss
 28.10.1980
 06.12.2011
 06.12.2011
+20.09.2016
 06.12.2011
+20.09.2016
 28.10.1980
 06.12.2011
 06.12.2011
@@ -5097,8 +5130,6 @@ Beschluss
 06.12.2011
 06.12.2011
 16.11.1999
-06.12.2011
-28.10.1980
 06.12.2011
 28.10.1980
 
@@ -5155,7 +5186,9 @@ Inkrafttreten
 01.03.1981
 01.01.2013
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.03.1981
 01.01.2013
 01.01.2013
@@ -5166,8 +5199,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 03.12.1999
-01.01.2013
-01.03.1981
 01.01.2013
 01.03.1981
 
@@ -5224,6 +5255,8 @@ aufgehoben
 eingefügt
 Titel geändert
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
@@ -5234,8 +5267,6 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
-eingefügt
-aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -5293,7 +5324,9 @@ AGS 2012/6-3
 AGS Bd. 10 S. 305
 AGS 2012/6-3
 AGS 2012/6-3
+AGS 2016/7-15
 AGS 2012/6-3
+AGS 2016/7-15
 AGS Bd. 10 S. 305
 AGS 2012/6-3
 AGS 2012/6-3
@@ -5306,13 +5339,11 @@ AGS 2012/6-3
 AGS 1999 S. 367
 AGS 2012/6-3
 AGS Bd. 10 S. 305
-AGS 2012/6-3
-AGS Bd. 10 S. 305
-
-49
 
 210.100
 Element
+§ 67f
+§ 67g
 § 67g
 § 67g Abs. 1
 § 67g Abs. 2
@@ -5378,12 +5409,10 @@ Element
 § 67q Abs. 3
 § 67q Abs. 4
 § 67r
-§ 67r
-§ 67r Abs. 1
-
-50
 
 Beschluss
+06.12.2011
+28.10.1980
 06.12.2011
 06.12.2011
 06.12.2011
@@ -5449,10 +5478,10 @@ Beschluss
 06.12.2011
 06.12.2011
 28.10.1980
-06.12.2011
-06.12.2011
 
 Inkrafttreten
+01.01.2013
+01.03.1981
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5518,10 +5547,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.03.1981
-01.01.2013
-01.01.2013
 
 Änderung
+aufgehoben
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -5587,10 +5616,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Titel geändert
-geändert
 
 AGS Fundstelle
+AGS 2012/6-3
+AGS Bd. 10 S. 305
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
@@ -5656,11 +5685,13 @@ AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
 AGS Bd. 10 S. 305
-AGS 2012/6-3
-AGS 2012/6-3
+
+51
 
 210.100
 Element
+§ 67r
+§ 67r Abs. 1
 § 67r Abs. 2
 Titel 2.3.3.
 § 67s
@@ -5726,10 +5757,12 @@ Titel 2.3.3.
 § 122
 § 122
 § 124
-§ 124
-§ 125
+
+52
 
 Beschluss
+06.12.2011
+06.12.2011
 06.12.2011
 06.12.2011
 28.10.1980
@@ -5795,10 +5828,10 @@ Beschluss
 25.02.2003
 23.03.2010
 18.12.1984
-23.03.2010
-24.05.2011
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 01.03.1981
@@ -5864,10 +5897,10 @@ Inkrafttreten
 01.09.2003
 01.01.2011
 01.01.1988
-01.01.2011
-01.01.2012
 
 Änderung
+Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5933,10 +5966,10 @@ aufgehoben
 totalrevidiert
 aufgehoben
 totalrevidiert
-aufgehoben
-aufgehoben
 
 AGS Fundstelle
+AGS 2012/6-3
+AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
 AGS Bd. 10 S. 305
@@ -6002,13 +6035,11 @@ AGS 2010/5-7
 AGS 2003 S. 165
 AGS 2010/5-7
 AGS Bd. 12 S. 390
-AGS 2010/5-7
-AGS 2011/6-7
-
-51
 
 210.100
 Element
+§ 124
+§ 125
 § 126
 § 127
 § 128
@@ -6061,9 +6092,9 @@ Titel 5.2.5.
 § 168 Abs. 1, lit. 1.
 § 170
 
-52
-
 Beschluss
+23.03.2010
+24.05.2011
 24.05.2011
 24.05.2011
 24.05.2011
@@ -6117,6 +6148,8 @@ Beschluss
 09.03.1999
 
 Inkrafttreten
+01.01.2011
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -6174,6 +6207,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 totalrevidiert
@@ -6223,6 +6258,8 @@ geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2010/5-7
+AGS 2011/6-7
 AGS 2011/6-7
 AGS 2011/6-7
 AGS 2011/6-7
@@ -6274,3 +6311,5 @@ AGS 2003 S. 165
 AGS 2010/5-7
 AGS 2010/5-7
 AGS 1999 S. 116
+
+53
