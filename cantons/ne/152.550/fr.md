@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.550"
 title: "Loi sur la Caisse de pensions pour la fonction publique du canton de Neuchâtel"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/63841/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/63842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12196"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la Caisse de pensions pour la fonction publique du
 canton de Neuchâtel (LCPFPub)1)
 
 Etat au
-1er juillet 2016
+1er janvier 2017
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les préavis du Conseil d’administration de la Caisse de pensions de l’Etat
 de Neuchâtel, ainsi que des Comités de la Caisse de pensions du personnel
@@ -81,11 +81,11 @@ RS 831.40
 5)
 er
 er
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014, L du 1
+Teneur selon L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016, L du
 er
-décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016 et L du 24 mai 2016 (FO
+24 mai 2016 (FO 2016 N° 23) avec effet au 1 juillet 2016 et L du 6 décembre 2016 (FO 206
 er
-2016 N° 23) avec effet au 1 juillet 2016
+N° 51) avec effet au 1 janvier 2017
 
 1
 
@@ -104,11 +104,10 @@ Abrogé.
 4
 
 L'Etat est tenu à une participation unique d'assainissement de la Caisse d'un
-montant de 100 millions de francs augmenté des intérêts des années 2014 et
-2015 calculés au taux moyen des emprunts de l'Etat. Cette participation,
-destinée au découvert relatif au personnel actif et bénéficiaire de rentes de
-l'Etat, est exigée par la Caisse dès qu'elle institue un plan en primauté des
-cotisations au sens de l'article 4, alinéa 2, soit au plus tard le 1er janvier 2039.
+montant de 100 millions de francs. Cette participation, destinée au découvert
+relatif au personnel actif et bénéficiaire de rentes de l’Etat, est exigée par la
+Caisse dès qu'elle institue un plan en primauté des cotisations au sens de
+l'article 4, alinéa 2, soit au plus tard le 1er janvier 2039.
 5
 
 La Caisse peut instituer d'autres types de plans.
@@ -905,9 +904,9 @@ millions de francs que l'Etat est tenu du verser selon l'article 4, alinéa 4, e
 suspendu pour l'année 2016.
 
 Disposition transitoire à la modification du 24 mai 201646)
-À l'entrée en vigueur de la présente loi, et pour une période de trois ans au
-maximum, l'État garantit les prestations dues en vertu de la présente loi aux
-employé-e-s de tous les employeurs affiliés à la Caisse de pensions de l'État
+A l'entrée en vigueur de la présente loi, et pour une période de trois ans au
+maximum, l'Etat garantit les prestations dues en vertu de la présente loi aux
+employé-e-s de tous les employeurs affiliés à la Caisse de pensions de l'Etat
 au 31 décembre 2009.
 
 43)
