@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI)"
 short: "ResV-EDI"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ format: "pdf"
 Verordnung des EDI
 über die Reserven in der sozialen Krankenversicherung
 (ResV-EDI)
-vom 18. Oktober 2011 (Stand am 1. Januar 2016)
+vom 18. Oktober 2011 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf die Artikel 10 Absatz 5, 11 Absatz 2 und 13 Absatz 3 der soziale
+gestützt auf die Artikel 10 Absatz 5, 11 Absatz 2 und 13 Absatz 3 der
 Krankenversicherungsaufsichtsverordnung vom 18. November 20151 (KVAV),2
 verordnet:
 
@@ -199,8 +199,8 @@ Kranken- und Unfallversicherung
 Anhang8
 (Art. 8)
 
-Elektronisches Formular zur Ermittlung
-der Mindesthöhe der Reserven9
+Elektronisches Formular zur Ermittlung der Mindesthöhe
+der Reserven9
 
 8
 
@@ -209,9 +209,9 @@ der Mindesthöhe der Reserven9
 4
 
 Eingefügt durch Ziff. II der V des EDI vom 5. Dez. 2011 (AS 2011 6257). Fassung
-gemäss Ziff. I der V des EDI vom 9. Dez. 2013, in Kraft seit 1. Jan. 2014 (AS 2013
-5327).
-Das elektronische Formular wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes
-vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Es kann unter
-www.bag.admin.ch > Themen > Krankenversicherung > Versicherer und Aufsicht >
-KVG-Solvenztest eingesehen werden. Es gilt die Fassung vom 8. November 2013.
+gemäss Ziff. I der V des EDI vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4347).
+Das elektronische Formular wird in der AS nicht veröffentlicht. Es kann unter
+www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Versicherer
+und Aufsicht > Reporting > KVG-Solvenztest eingesehen werden. Es gilt die Fassung
+vom 9. November 2016.
