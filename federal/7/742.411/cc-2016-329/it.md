@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/329"
 title: "Ordinanza del 25 maggio 2016 concernente il trasporto di merci da parte di imprese ferroviarie e di navigazione (Ordinanza sul trasporto di merci, OTM)"
 short: "OTM"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20160701-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/329/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-329-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di imprese ferroviarie e di navigazione
 742.411
 
 (Ordinanza sul trasporto di merci, OTM)
-del 25 maggio 2016 (Stato 1° luglio 2016)
+del 25 maggio 2016 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 5 capoverso 1, 6 capoverso 2, 14 capoverso 3,
@@ -235,9 +235,9 @@ a.
 
 i costi dei mezzi di trazione;
 
-b.5
+b.
 
-...
+i costi del dispositivo di raccordo;
 
 c.
 
@@ -302,15 +302,7 @@ dei criteri previsti dall’articolo 8 capoverso 3 LTM.
 
 l’impianto:
 
-5
-
 4
-
-In vigore il dal 1° gen. 2017.
-
-O sul trasporto di merci
-
-742.411
 
 a.
 
@@ -320,6 +312,10 @@ all’articolo 3 LTM;
 b.
 
 presenta un’elevata efficienza dei sussidi;
+
+O sul trasporto di merci
+
+742.411
 
 c.
 
@@ -398,11 +394,6 @@ il volume di trasporto preventivato;
 e.
 
 un piano di situazione.
-5
-
-742.411
-
-Ferrovie
 
 4 Le domande concernenti progetti con un volume di investimenti superiore a cinque
 
@@ -410,6 +401,11 @@ milioni di franchi devono essere corredate dei seguenti documenti:
 a.
 
 i documenti enumerati al capoverso 3 lettere b–e;
+5
+
+742.411
+
+Ferrovie
 
 b.
 
@@ -476,6 +472,11 @@ Restituzione
 
 anni dall’ottenimento dell’aiuto finanziario l’impianto sovvenzionato non viene
 utilizzato.
+2 Esige
+
+la restituzione proporzionale dei contributi d’investimento se l’impianto
+sovvenzionato è definitivamente abbandonato oppure se il volume di trasbordo o di
+trasporto stabilito non viene raggiunto. L’importo da restituire è ridotto tenendo
 
 6
 
@@ -483,14 +484,8 @@ O sul trasporto di merci
 
 742.411
 
-2 Esige
-
-la restituzione proporzionale dei contributi d’investimento se l’impianto
-sovvenzionato è definitivamente abbandonato oppure se il volume di trasbordo o di
-trasporto stabilito non viene raggiunto. L’importo da restituire è ridotto tenendo
 conto di una durata di vita dell’impianto di 20 anni e del volume di trasbordo o di
 trasporto raggiunto.
-
 3 L’UFT esige la restituzione integrale o parziale dei contributi d’investimento se
 
 non è garantito l’accesso non discriminatorio all’impianto sovvenzionato.
@@ -552,11 +547,6 @@ Confederazione una domanda di contributi d’esercizio, tale domanda deve compre
 a.
 
 una bozza della convenzione sull’offerta di trasporto;
-7
-
-742.411
-
-Ferrovie
 
 b.
 
@@ -566,12 +556,17 @@ programma del traffico merci;
 c.
 
 l’importo del contributo richiesto alla Confederazione per il relativo periodo.
+7
+
+742.411
+
+Ferrovie
 
 2 Se un Cantone ordina un’offerta di trasporto sulla rete ferroviaria a scartamento
 
 ridotto, i contributi d’esercizio della Confederazione possono essere aumentati fino a
 concorrenza della quota percentuale della partecipazione federale secondo l’allegato
-2 dell’ordinanza dell’11 novembre 20096 sulle indennità per il traffico regionale
+2 dell’ordinanza dell’11 novembre 20095 sulle indennità per il traffico regionale
 viaggiatori (OITRV).
 3 L’UFT conclude insieme al Cantone una convenzione con il fornitore delle presta-
 
@@ -606,10 +601,6 @@ Limite di validità dei contributi d’esercizio
 
 1 I contributi d’esercizio della Confederazione sono limitati ai seguenti periodi:
 
-6
-
-8
-
 a.
 
 sino alla fine del 2023 per le prestazioni nel traffico combinato transalpino;
@@ -626,17 +617,21 @@ d.
 
 sino alla fine del 2016 per le prestazioni nel traffico merci sulla rete a scartamento ridotto.
 
-RS 745.16
-
-O sul trasporto di merci
-
-742.411
-
 2 Dopo
 
 queste scadenze, la Confederazione può partecipare alle ordinazioni dei
 Cantoni nel traffico merci sulla rete a scartamento ridotto e sulla rete normale al
 massimo sino alla fine del 2027.
+
+5
+
+8
+
+RS 745.16
+
+O sul trasporto di merci
+
+742.411
 
 3 Può promuovere nuove offerte del trasporto di merci per ferrovia al più tardi sino
 
@@ -711,16 +706,15 @@ e.
 
 un piano di progetto con obiettivi intermedi per l’ottenimento delle omologazioni tecniche e delle autorizzazioni d’esercizio necessarie per le innovazioni.
 
-9
-
-742.411
-
-Ferrovie
-
 3 L’UFT decide in merito alla domanda dopo aver sentito il settore interessato.
 4 Può, se del caso, esigere ulteriori documenti.
 
+9
+
+742.411
 Art. 22
+
+Ferrovie
 
 Assegnazione
 
@@ -744,7 +738,7 @@ Rapporto
 nica, i risultati pratici e il beneficio effettivo per il trasporto di merci su rotaia.
 2 I contenuti del rapporto non sono considerati segreti professionali, di fabbricazione
 
-o d’affari ai sensi della legge del 17 dicembre 20047 sulla trasparenza.
+o d’affari ai sensi della legge del 17 dicembre 20046 sulla trasparenza.
 
 Sezione 5:
 Contributi d’investimento e d’esercizio per il trasporto di veicoli
@@ -757,19 +751,7 @@ d’investimento sono accordati sotto forma di mutui rimborsabili o di contribut
 fondo perso.
 2 La procedura di ordinazione e di sovvenzionamento per l’erogazione dei contributi
 
-d’esercizio è retta dagli articoli 16–23 OITRV8.
-
-7
-8
-
-10
-
-RS 152.3
-RS 745.16
-
-O sul trasporto di merci
-
-742.411
+d’esercizio è retta dagli articoli 16–23 OITRV7.
 
 Sezione 6:
 Concessione del raccordo, pianificazione e costruzione di binari di
@@ -784,7 +766,19 @@ raccordo o l’autorità pianificatoria competente chiede al gestore dell’infr
 interessato di pronunciarsi sulla concessione del raccordo.
 2 Su tratta aperta il raccordo viene concesso solo in singoli casi motivati.
 
+6
+7
+
+10
+
+RS 152.3
+RS 745.16
+
+O sul trasporto di merci
+
 Art. 26
+
+742.411
 
 Contratto di raccordo
 
@@ -836,12 +830,7 @@ Principi applicabili alla pianificazione e alla costruzione
 zioni in materia di sicurezza previste dalla legislazione ferroviaria.
 2 Le disposizioni in materia di interoperabilità non sono applicabili.
 
-11
-
-742.411
 Art. 30
-
-Ferrovie
 
 Licenza di costruzione; verifica da parte dell’UFT
 
@@ -851,9 +840,16 @@ stanno alla verifica dell’UFT ai sensi dell’articolo 13 capoverso 2 LTM. Sot
 a tale verifica anche le domande di costruzione relative a opere e impianti che si
 trovano sopra, sotto e vicino a binari di raccordo e che potrebbero compromettere la
 sicurezza dell’esercizio dei binari di raccordo.
+
+11
+
+742.411
+
+Ferrovie
+
 2 Non sottostanno a tale verifica le domande di costruzione per opere e impianti ai
 
-sensi dell’articolo 1a dell’ordinanza del 2 febbraio 20009 sulla procedura d’approvazione dei piani di impianti ferroviari (OPAPIF).
+sensi dell’articolo 1a dell’ordinanza del 2 febbraio 20008 sulla procedura d’approvazione dei piani di impianti ferroviari (OPAPIF).
 3 I documenti da presentare ai fini della verifica sono definiti nell’articolo 3 capo-
 
 versi 1 e 2 OPAPIF.
@@ -884,27 +880,14 @@ Autorizzazione d’esercizio
 
 all’UFT al più tardi tre mesi prima della data prevista per la messa in esercizio del
 binario di raccordo. La documentazione da presentare è retta dall’articolo 8
-dell’ordinanza del 23 novembre 198310 sulle ferrovie (Oferr).
+dell’ordinanza del 23 novembre 19839 sulle ferrovie (Oferr).
 2 L’UFT può ritirare l’autorizzazione qualora non sia più garantito un esercizio
 
 sicuro del binario di raccordo, segnatamente a causa di una manutenzione lacunosa.
 3 Se non è necessaria un’autorizzazione d’esercizio, l’UFT può in qualsiasi momento
 
 ingiungere al raccordato di attestare la conformità dell’impianto al diritto o verificarla direttamente oppure incaricarne un perito.
-
-9
-10
-
-12
-
-RS 742.142.1
-RS 742.141.1
-
-O sul trasporto di merci
-
 Art. 33
-
-742.411
 
 Prescrizioni d’esercizio
 
@@ -913,7 +896,20 @@ Prescrizioni d’esercizio
 sicuro dell’esercizio ferroviario sia in caso di esercizio regolare sia in caso di perturbazione.
 2 Nelle prescrizioni d’esercizio prescrivono in particolare l’utilizzo dei dispositivi di
 protezione individuale e le misure necessarie in caso di evento ai sensi degli articoli
-15 e 16 dell’ordinanza del 17 dicembre 201411 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.
+
+8
+9
+
+12
+
+RS 742.142.1
+RS 742.141.1
+
+O sul trasporto di merci
+
+742.411
+
+15 e 16 dell’ordinanza del 17 dicembre 201410 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.
 3 I raccordati che effettuano corse essi stessi emanano le prescrizioni d’esercizio
 
 necessarie a garantire un esercizio sicuro sul binario di raccordo.
@@ -921,7 +917,7 @@ necessarie a garantire un esercizio sicuro sul binario di raccordo.
 
 pestivamente, ma almeno tre mesi prima della data prevista per l’entrata in vigore,
 quale base per l’attività di vigilanza dell’UFT. Le prescrizioni d’esercizio che derogano alle prescrizioni sulla circolazione dei treni emanate dall’UFT in virtù
-dell’articolo 17 capoverso 3 Lferr12 devono essere sottoposte all’UFT per approvazione al più tardi tre mesi prima della data prevista per l’entrata in vigore.
+dell’articolo 17 capoverso 3 Lferr11 devono essere sottoposte all’UFT per approvazione al più tardi tre mesi prima della data prevista per l’entrata in vigore.
 Art. 34
 
 Personale
@@ -938,7 +934,7 @@ periodicamente le conoscenze del servizio e le condizioni di salute del loro per
 4 Le persone che guidano veicoli motore delle ferrovie o che svolgono attività rile-
 
 vanti per la sicurezza su binari di raccordo sottostanno alle disposizioni d’esecuzione
-emanate dal DATEC in virtù dell’ordinanza del 4 novembre 200913 sulle attività
+emanate dal DATEC in virtù dell’ordinanza del 4 novembre 200912 sulle attività
 rilevanti per la sicurezza nel settore ferroviario.
 Art. 35
 
@@ -946,13 +942,21 @@ Veicoli
 
 1 I veicoli che circolano esclusivamente su binari di raccordo sottostanno alle dispo-
 
-sizioni d’esecuzione emanate dal DATEC in virtù dell’articolo 81 Oferr14.
+sizioni d’esecuzione emanate dal DATEC in virtù dell’articolo 81 Oferr13.
 2 Per tali veicoli non è necessaria un’autorizzazione d’esercizio.
 
+Sezione 8:
+Deroghe alle prescrizioni concernenti la costruzione, l’esercizio e
+la manutenzione dei binari di raccordo
+Art. 36
+1 L’UFT può ordinare deroghe alle prescrizioni tecniche e d’esercizio e alle disposi-
+
+zioni in materia di sicurezza allo scopo di prevenire pericoli per le persone, per le
+cose o per importanti beni giuridici.
+10
 11
 12
 13
-14
 
 RS 742.161
 RS 742.101
@@ -965,14 +969,6 @@ RS 742.141.1
 
 Ferrovie
 
-Sezione 8:
-Deroghe alle prescrizioni concernenti la costruzione, l’esercizio e
-la manutenzione dei binari di raccordo
-Art. 36
-1 L’UFT può ordinare deroghe alle prescrizioni tecniche e d’esercizio e alle disposi-
-
-zioni in materia di sicurezza allo scopo di prevenire pericoli per le persone, per le
-cose o per importanti beni giuridici.
 2 In casi singoli può accordare deroghe alle prescrizioni tecniche e d’esercizio e alle
 
 disposizioni in materia di sicurezza se il richiedente comprova che:
@@ -1000,7 +996,7 @@ conoscenze, alle condizioni quadro o alle prescrizioni modificate, se la sicurez
 esige.
 3 Nel caso degli impianti elettrici, il raccordato è considerato titolare dell’esercizio ai
 
-sensi dell’articolo 46 Oferr15.
+sensi dell’articolo 46 Oferr14.
 Art. 38
 
 Assicurazione di responsabilità civile
@@ -1012,16 +1008,6 @@ Svizzera o con un altro istituto riconosciuto dall’autorità di sorveglianza s
 2 L’assicurazione di responsabilità civile deve coprire i rischi dei trasporti effettuati
 sull’impianto di raccordo. La somma assicurata deve ammontare almeno a 5 milioni
 di franchi per sinistro e comprendere i danni materiali e alle persone.
-
-15
-
-14
-
-RS 742.141.1
-
-O sul trasporto di merci
-
-742.411
 
 Sezione 10: Vigilanza sui binari di raccordo
 Art. 39
@@ -1035,6 +1021,15 @@ della vigilanza summenzionata, effettua rilevamenti periodici
 dell’estensione e dell’esercizio dei binari di raccordo.
 
 3 Può delegare a terzi attività di vigilanza.
+14
+
+14
+
+RS 742.141.1
+
+O sul trasporto di merci
+
+742.411
 
 Sezione 11: Disposizioni finali
 Art. 40
@@ -1075,13 +1070,7 @@ diritto anteriore ai sensi dell’articolo 27 capoverso 1 LTM, ed effettivamente
 2 Alla procedura di ordinazione e all’offerta si applica l’articolo 15 capoversi 2–4
 
 e 6.
-
-15
-
-742.411
 Art. 43
-
-Ferrovie
 
 Disposizioni transitorie: contratti di raccordo
 
@@ -1096,11 +1085,12 @@ Entrata in vigore
 
 vigore il 1° gennaio 2017.
 
-16
-
-O sul trasporto di merci
+15
 
 742.411
+
+Ferrovie
+
 Allegato
 (art. 40)
 
@@ -1109,35 +1099,29 @@ I
 Sono abrogate:
 1.
 
-l’ordinanza del 4 novembre 200916 sul promovimento del trasporto di merci
+l’ordinanza del 4 novembre 200915 sul promovimento del trasporto di merci
 per ferrovia;
 
 2.
 
-l’ordinanza del 26 febbraio 199217 sui binari di raccordo;
+l’ordinanza del 26 febbraio 199216 sui binari di raccordo;
 
 3.
 
-l’ordinanza del 4 novembre 200918 sul trasporto di merci per ferrovia o idrovia.
+l’ordinanza del 4 novembre 200917 sul trasporto di merci per ferrovia o idrovia.
 
 II
 Gli atti normativi qui appresso sono modificati come segue:
-...19
+...18
 
+15
 16
 17
 18
-19
+
+16
 
 [RU 2009 5953]
 [RU 1992 573, 1994 10, 2000 741 art. 10 n. 3, 2009 6013]
 [RU 2009 6025, 2012 6541 all. 3 n II 1]
 Le mod. possono essere consultate alla RU 2016 1859.
-
-17
-
-742.411
-
-18
-
-Ferrovie
