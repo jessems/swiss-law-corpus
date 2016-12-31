@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892b"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892b/versions/2646/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892b/versions/2914/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10951"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Asylverordnung
 
-vom 24.11.2015 (Stand 01.01.2016)
+vom 24.11.2015 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Zuständige Dienststelle
 
-<sup>1</sup> Zuständige Dienststelle im Sinn dieser Verordnung ist die Dienststelle Soziales und Gesellschaft.
+<sup>1</sup> Zuständige Dienststelle im Sinn dieser Verordnung ist die Dienststelle Asyl- und Flüchtlingswesen. \*
 
 # 2 Begriffe
 
@@ -312,12 +312,14 @@ G 2015 285
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.11.2015 | 01.01.2016 | Erstfassung | G 2015 285 |
+| § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | G 2016-38 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 24.11.2015 | 01.01.2016 | Erlass | Erstfassung | G 2015 285 |
+| 30.08.2016 | 01.01.2017 | § 2 Abs. 1 | geändert | G 2016-38 |
 
 [^1]: SR 142.31
 [^2]: SR 142.20
