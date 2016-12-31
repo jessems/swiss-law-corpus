@@ -1,93 +1,145 @@
 ---
 jurisdiction: "SZ"
 number: "314.100"
-title: "Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden"
+title: "Kurtaxengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86094/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/86099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17512"
 format: "pdf-layout"
 ---
 
-# Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden[^1]
+# Kurtaxengesetz (KTG)[^1]
 
-(Vom 10. September 1970)[^2]
+(Vom 14. September 2016)
 
 Der Kantonsrat des Kantons Schwyz,
 
-auf Antrag des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates
 
 beschliesst:
 
-# 1. Einführung und Abgabepflicht
+# I. Allgemeine Bestimmungen
 
-###### § 1 Einführung
+###### § 1 Zweck
 
-<sup>1</sup> Durch Beschluss der Gemeindeversammlung können die Gemeinden eine Kurtaxe erheben.
+<sup>1</sup> Für die Finanzierung von touristischen Einrichtungen, Veranstaltungen und Dienstleistungen, die überwiegend im Interesse der Gäste liegen, können die Gemeinden eine Kurtaxe erheben.
 
-<sup>2</sup> Die Kurtaxe ist ausschliesslich zur Förderung des Fremdenverkehrs zu verwenden.
+<sup>2</sup> Kurtaxen dürfen nicht für Werbezwecke und die Finanzierung von ordentlichen Gemeindeaufgaben eingesetzt werden.
 
-<sup>3</sup> Die Gemeinden sind in der Ausgestaltung dieser Kurtaxe unter Vorbehalt der nachfolgenden Bestimmungen frei.
+<sup>3</sup> Die Gemeinde kann die Einnahmen der Kurtaxen auch für die regionale touristische Zusammenarbeit verwenden.
 
-###### § 2 Abgabepflicht und Ausnahmen
+# II. Abgabe
 
-<sup>1</sup> Wer in Hotels, Gasthäusern, Fremdenpensionen, Ferienheimen, Ferienwohnungen oder privaten Fremdenzimmern gegen Entgelt Gäste beherbergt, oder wer einen Campingplatz betreibt, hat die Kurtaxe zu entrichten.
+###### § 2 Abgabesubjekt
 
-<sup>2</sup> Die Gemeinden sind befugt, die Kurtaxe auf weitere Personen auszudehnen, namentlich auf Inhaber von Klubhäusern, privaten Plätzen für Wohnwagen und auf Eigentümer oder auf andere dinglich Berechtigte von Ferienhäusern oder Ferienwohnungen.
+<sup>1</sup> Die Kurtaxe ist von Gästen zu entrichten.
 
-<sup>3</sup> Die Kurtaxe kann auf den Gast abgewälzt werden.
+<sup>2</sup> Gast ist jede natürliche Person, die in der betreffenden Gemeinde übernachtet, ohne steuerrechtlichen Wohnsitz oder Aufenthalt zu begründen.
 
-<sup>4</sup> Die Kurtaxe darf nicht erhoben werden für Personen, die sich aus dienstlichen oder beruflichen Gründen oder zu Ausbildungszwecken am Abgabeort aufhalten oder dort steuerrechtlichen Wohnsitz haben.
+###### § 3 Einzugspflicht
 
-<sup>5</sup> Für Jugendliche unter 16 Jahren darf höchstens die Hälfte der Ansätze erhoben werden.
+Wer kurtaxenpflichtige Gäste beherbergt, ist zum Einzug und zur Ablieferung der Kurtaxen verpflichtet.
 
-###### § 3 Inhalt des Reglementes
+###### § 4 Ausnahmen
 
-<sup>1</sup> Die Gemeindeversammlung erlässt über die Erhebung von Kurtaxen ein Reglement, in welchem insbesondere zu regeln sind:
+<sup>1</sup> Von der Kurtaxe ausgenommen sind Personen:
 
-- a) die Abgabepflicht,
-- b) die Höhe der Kurtaxen,
-- c) die Verwendung der Abgaben,
-- d) die Veranlagung und der Einzug der Kurtaxen.
+- a) die sich zu dienstlichen oder beruflichen Zwecken in der Gemeinde aufhalten;
+- b) die sich zum Besuch einer Schule oder zur Erlernung eines Berufes in der Gemeinde aufhalten;
+- c) in Spitalpflege und Einrichtungen für Behinderte;
+- d) in Einrichtungen der Gesundheitspflege sowie Altersheimen, sofern sie die touristischen Einrichtungen nicht nutzen können;
+- e) im Straf- und Massnahmenvollzug und Personen in migrationsrechtlichen Zentren.
 
-<sup>2</sup> Das Reglement kann den Gemeinderat ermächtigen, in besonderen Fällen mit bestimmten Kategorien von Abgabepflichtigen Vereinbarungen über die Pauschalierung der Kurtaxe zu treffen.
+<sup>2</sup> Nicht von der Kurtaxe ausgenommen sind Seminar- und Kursteilnehmer.
 
-<sup>3</sup> Das Reglement bedarf der Genehmigung durch den Regierungsrat.
+###### § 5 Abgabeobjekt
 
-# 2. Veranlagung, Rechtsmittel und Strafbestimmungen
+Die Kurtaxe wird erhoben für:
 
-###### § 4 Veranlagung
+- a) entgeltliche Übernachtungen, insbesondere in Hotels, Gasthäusern, Pensionen, Ferienheimen, Häusern, Wohnungen, Zimmern, Jugendherbergen, Gruppenunterkünften sowie Campingeinrichtungen und entgeltliche Übernachtungen im Rahmen von Agrotourismus;
+- b) Übernachtungen in eigenen, dauergemieteten oder mitbenutzten Ferienhäusern und -wohnungen, Klubhäusern, Campingeinrichtungen, bewohnbaren Booten und dergleichen.
 
-<sup>1</sup> Das Gemeindereglement bestimmt die Bezugsstelle.
+###### § 6 Bemessung
 
-<sup>2</sup> Im Streitfall unterbreitet die Bezugsstelle die Angelegenheit dem Gemeinderat. Dieser trifft eine Veranlagung.
+<sup>1</sup> Die Kurtaxe wird pro Person und Übernachtung erhoben.
 
-###### § 5 Beschwerde
+<sup>2</sup> Höchstens die Hälfte des für Erwachsene geltenden Kurtaxenansatzes bezahlen Kinder und Jugendliche unter 18 Jahren.
 
-Gegen die Veranlagung kann Beschwerde beim Regierungsrat geführt werden.
+<sup>3</sup> Abgabepflichtige nach § 5 Bst. b können verpflichtet oder vor die Wahl gestellt werden, die Kurtaxe unabhängig von Dauer und Häufigkeit der Übernachtungen mittels einer Jahrespauschale zu entrichten. Mit dieser Pauschale sind auch Übernachtungen von Angehörigen der Abgabepflichtigen abgegolten.
 
-###### § 6[^3] Widerhandlungen
+###### § 7 Kurtaxenreglement
 
-<sup>1</sup> Wer die Kurtaxe ganz oder teilweise hinterzieht, hat eine Busse bis zum dreifachen Betrag der vorenthaltenen Abgabe zu entrichten. Die Anwendung bestehender schärferer Strafbestimmungen bleibt vorbehalten.
+<sup>1</sup> Die Gemeindeversammlung erlässt ein Reglement über die Erhebung von Kurtaxen, in welchem insbesondere zu regeln ist:
 
-<sup>2</sup> Verfahren und Zuständigkeit richten sich nach der Justizgesetz und der Schweizerischen Strafprozessordnung.
+- a) die Höhe der Abgaben;
+- b) ob Jahrespauschalen eingeführt werden und welche Berechnungsart dafür vorgesehen ist;
+- c) die Veranlagung und der Bezug;
+- d) die Verwaltung und Verwendung der Abgaben;
+- e) die Zuständigkeiten.
 
-# 3. Schlussbestimmungen
+<sup>2</sup> Der Gemeinderat kann darin ermächtigt werden, die Abgaben zu erhöhen, wenn Mehraufwendungen dies rechtfertigen. Die Erhöhung darf höchstens die seit der letzten Anpassung eingetretene Teuerung auf der Basis des Landesindexes der Konsumentenpreise ausgleichen.
 
-###### § 7 Anpassung bestehender Reglemente
+<sup>3</sup> Das Kurtaxenreglement bedarf der Genehmigung durch den Regierungsrat.
 
-Bestehende Gemeindereglemente über die Erhebung von Kurtaxen sind, soweit erforderlich, diesem Gesetz innert Jahresfrist seit dessen Inkrafttreten anzupassen.
+###### § 8 Zuständigkeiten
 
-###### § 8[^4] Referendum, Publikation, Inkrafttreten
+<sup>1</sup> Der Gemeinderat beaufsichtigt Bezug, Verwaltung und Verwendung der Abgaben. Er kann hierzu die Rechnungsprüfungskommission oder ein Revisionsunternehmen beiziehen.
 
-<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+<sup>2</sup> Die Bezugsstelle hat jährlich Rechenschaft über die Kurtaxeneinnahmen und deren Verwendung abzulegen.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+# III. Verfahrens- und Strafbestimmungen
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+###### § 9 Auskunfts- und Meldepflicht
 
-[^1]: GS 15-784 mit Änderung vom 18. November 2009 (JV, GS 22-82aa) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
-[^2]: Angenommen in der Volksabstimmung vom 15. November 1970 mit 8516 Ja gegen 4162 Nein (Abl 1970 1013).
-[^3]: Abs. 2 in der Fassung vom 18. November 2009.
-[^4]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^5]: 31. Dezember 1970 (Abl 1971 160); Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+<sup>1</sup> Die Abgabepflichtigen und die zum Einzug Verpflichteten sind gegenüber der Bezugsstelle, dem Gemeinderat und der beauftragten Rechnungsprüfungskommission oder der Revisionsunternehmung zur Auskunft über alle die Abgabe betreffenden Tatsachen verpflichtet.
+
+<sup>2</sup> Die Verwaltungsbehörden des Kantons, der Bezirke und Gemeinden haben den Bezugsstellen und dem Gemeinderat die für die Veranlagung notwendigen Daten zugänglich zu machen.
+
+###### § 10 Amtsgeheimnis
+
+Personen, die mit der Erhebung von Kurtaxen betraut sind, unterstehen dem Amtsgeheimnis.
+
+###### § 11 Veranlagung
+
+<sup>1</sup> Im Streitfall erlässt der Gemeinderat eine Veranlagungsverfügung.
+
+<sup>2</sup> Gegen die Veranlagungsverfügung kann gemäss Verwaltungsrechtspflegegesetz vom 6. Juni 1974[^2] innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+
+###### § 12 Widerhandlungen
+
+<sup>1</sup> Mit Busse wird bestraft:
+
+- a) wer als Abgabepflichtiger oder zum Einzug Verpflichteter die gesetzlichen Auskunfts- und Mitwirkungspflichten verletzt;
+- b) wer vorsätzlich Tatsachen verschweigt oder unrichtige Angaben macht, um keine oder zu niedrige Abgaben zu entrichten.
+
+<sup>2</sup> Anstiftung und Gehilfenschaft sind strafbar.
+
+<sup>3</sup> In leichten Fällen kann der Gemeinderat eine Verwarnung aussprechen.
+
+# IV. Schlussbestimmungen
+
+###### § 13 Anpassung bestehender Kurtaxenreglemente
+
+Bestehende Kurtaxenreglemente der Gemeinden sind binnen zweier Jahre nach Inkrafttreten dieses Gesetzes anzupassen.
+
+###### § 14 Aufhebung bisherigen Rechts
+
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. September 1970[^3] aufgehoben.
+
+###### § 15 Vollzug
+
+Der Regierungsrat wird mit dem Vollzug beauftragt, soweit der Vollzug nicht Sache der Gemeinden ist.
+
+###### § 16 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss wird dem Referendum gemäss §§ 34 und 35 der Kantonsverfassung unterstellt.
+
+<sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzessammlung aufgenommen.
+
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^4]
+
+[^1]: GS 24-79.
+[^2]: SRSZ 234.110.
+[^3]: GS 15-784.
+[^4]: 1. Januar 2017 (Abl 2016 2866).
