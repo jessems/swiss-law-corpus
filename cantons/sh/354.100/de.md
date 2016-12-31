@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.100"
 title: "Polizeigesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/71821/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/71822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14212"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ zu erfüllen.
 Amtsblatt 2000, S. 1355.
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2017
 
 1
 
@@ -87,12 +87,12 @@ Art. 6
 Verkehrspolizeiliche Aufgaben
 
 Die Verkehrspolizei sorgt für die Sicherheit und Ordnung im Verkehr auf öffentlichen Strassen und Gewässern.
-Art. 7
+Art. 7 15)
 
 Einsatz bei
 ausserordentlichen Ereignissen
 
-Im Katastrophenfall und bei anderen ausserordentlichen Ereignissen kommen überdies die Bestimmungen der kantonalen Katastrophen- und Nothilfegesetzgebung zur Anwendung.
+Im Katastrophenfall und bei anderen ausserordentlichen Ereignissen kommen überdies die Bestimmungen des kantonalen Bevölkerungsschutzgesetzes zur Anwendung.
 
 III. Aufgabenverteilung
 Art. 8
@@ -943,10 +943,12 @@ Polizeigesetz
 13) Natürliche und juristische Personen, die bei Inkrafttreten dieser Gesetzesänderungen Sicherheitsdienstleistungen erbringen oder anbieten, sind berechtigt, ihre Tätigkeit bis zum Entscheid über das Bewilligungsgesuch, längstens aber während sechs Monaten, bewilligungsfrei auszuüben.
 14) Fassung gemäss RRB vom 27. Oktober 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1513).
+15) Fassung gemäss G vom 22. August 2016, in Kraft getreten am
+1. Januar 2017 (Amtsblatt 2016, S. 1307, S. 1899).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 21
 
