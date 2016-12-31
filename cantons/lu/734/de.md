@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "734"
 title: "Verordnung zum Gesetz über die öffentlichen Beschaffungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/734/versions/2821/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/734/versions/2911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11391"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die öffentlichen Beschaffungen
 
 (öBV)
 
-vom 07.12.1998 (Stand 01.01.2011)
+vom 07.12.1998 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -232,11 +232,11 @@ beschliesst:
 
 ###### § 21a \*
 
-<sup>1</sup> Zuständig für die Vergabe bei öffentlichen Beschaffungen des Kantons sind:
+<sup>1</sup> Die Zuständigkeit für die Vergabe bei öffentlichen Beschaffungen des Kantons richtet sich nach der Vergabesumme. Danach sind zuständig: \*
 
-- a. der Regierungsrat, wenn im Folgenden nichts anderes geregelt ist,
-- b. die Departemente und die Staatskanzlei, wenn der geschätzte Wert die Schwellenwerte gemäss § 5 dieser Verordnung nicht erreicht,
-- c. die Dienststellen, wenn der geschätzte Wert die Schwellenwerte gemäss § 6 Absatz 1 dieser Verordnung nicht erreicht.
+- a. \* der Regierungsrat bei einer Vergabesumme von über 500 000 Franken,
+- b. \* die Departemente, die Staatskanzlei sowie die Dienststelle Immobilien und die Dienststelle Verkehr und Infrastruktur bis zu einer Vergabesumme von 500 000 Franken,
+- c. \* die übrigen Dienststellen bis zu einer Vergabesumme von 150 000 Franken.
 
 <sup>2</sup> Die Gemeinden und anderen Träger kantonaler und kommunaler Aufgaben bezeichnen die für die Vergabe zuständigen Stellen.
 
@@ -500,6 +500,10 @@ G 1998 493
 | § 19 Abs. 1 | 16.11.2004 | 30.11.2004 | geändert | G 2004 498 |
 | Titel 2.4 | 17.12.2010 | 01.01.2011 | eingefügt | G 2010 394 |
 | § 21a | 17.12.2010 | 01.01.2011 | eingefügt | G 2010 394 |
+| § 21a Abs. 1 | 27.09.2016 | 01.01.2017 | geändert | G 2016-46 |
+| § 21a Abs. 1, a. | 27.09.2016 | 01.01.2017 | geändert | G 2016-46 |
+| § 21a Abs. 1, b. | 27.09.2016 | 01.01.2017 | geändert | G 2016-46 |
+| § 21a Abs. 1, c. | 27.09.2016 | 01.01.2017 | geändert | G 2016-46 |
 | § 26 Abs. 2 | 16.11.2004 | 30.11.2004 | geändert | G 2004 498 |
 | § 31 | 16.11.2004 | 30.11.2004 | geändert | G 2004 498 |
 | § 32 Abs. 1, b. | 16.11.2004 | 30.11.2004 | geändert | G 2004 498 |
@@ -548,6 +552,10 @@ G 1998 493
 | 15.06.2010 | 01.07.2010 | § A3-1 | geändert | G 2010 108 |
 | 17.12.2010 | 01.01.2011 | Titel 2.4 | eingefügt | G 2010 394 |
 | 17.12.2010 | 01.01.2011 | § 21a | eingefügt | G 2010 394 |
+| 27.09.2016 | 01.01.2017 | § 21a Abs. 1 | geändert | G 2016-46 |
+| 27.09.2016 | 01.01.2017 | § 21a Abs. 1, a. | geändert | G 2016-46 |
+| 27.09.2016 | 01.01.2017 | § 21a Abs. 1, b. | geändert | G 2016-46 |
+| 27.09.2016 | 01.01.2017 | § 21a Abs. 1, c. | geändert | G 2016-46 |
 
 [^1]: SRL Nr. 733
 [^2]: SRL Nr. 733. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
