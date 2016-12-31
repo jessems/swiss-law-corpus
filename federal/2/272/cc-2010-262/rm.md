@@ -4,31 +4,30 @@ sr: "272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 lang: "rm"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20160101-rm-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20170101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 272
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
-Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
-nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
+La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Cudesch da procedura civila svizzer
 (Cudesch da procedura civila, CPC)
-dals 19 da december 2008 (versiun dal 1. da matg 2013)
-
-Attenziun: Las midadas per il 1-1-2017 n’èn betg anc integradas
-Attenziun: Las midadas per il 1-1-2018 n’èn betg anc integradas
+dals 19 da december 2008 (versiun dal 1. da schaner 2017)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 122 alinea 1 da la Constituziun federala1,
 suenter avair gì invista da la missiva dal Cussegl federal dals 28 da zercladur 20062,
 concluda:
 
-1. part: Disposiziuns generalas
-1. titel: Object e champ d’applicaziun
+1. part
+1. titel
+
+Disposiziuns generalas
+Object e champ d’applicaziun
+
 Art. 1
 
 Object
@@ -62,13 +61,14 @@ Art. 3
 Organisaziun da las dretgiras e da las autoritads da mediaziun
 
 L’organisaziun da las dretgiras e da las autoritads da mediaziun è chaussa dals chantuns, nun che questa lescha disponia insatge auter.
-CULF 2010 1739
+
+AS 2010 1739
 1
-CS 101
+SR 101
 2
-Fegl uffizial federal 2006 7221
+BBl 2006 7221
 3
-CS 291
+SR 291
 
 1
 
@@ -76,8 +76,12 @@ CS 291
 
 Giurisdicziun civila
 
-2. titel: Cumpetenza da las dretgiras e recusaziun
-1. chapitel: Cumpetenza materiala e funcziunala
+2. titel
+1. chapitel
+
+Cumpetenza da las dretgiras e recusaziun
+Cumpetenza materiala e funcziunala
+
 Art. 4
 
 Princips
@@ -123,13 +127,47 @@ plants cunter la Confederaziun;
 
 g.
 
-la nominaziun d’in controllader spezial tenor l’artitgel 697b dal dretg d’obligaziuns6 (DO);
+la nominaziun d’in controllader spezial tenor l’artitgel 697b dal Dretg
+d’obligaziuns6 (DO);
 
-h.
+h.7 dispitas tenor la Lescha dals 23 da zercladur 20068 davart las investiziuns
+collectivas, tenor la Lescha da bursas dals 24 da mars 19959 e tenor la
+Lescha da las infrastructuras da finanzas dals 19 da zercladur 201510;
+i.11 dispitas tenor la Lescha dals 21 da zercladur 201312 davart la protecziun da
+las vopnas, tenor la Lescha federala dals 25 da mars 195413 davart la pro4
+5
+6
+7
+8
+9
+10
+11
+12
+13
 
-dispitas tenor la lescha federala dals 23 da zercladur 20067 davart las investiziuns collectivas da chapital e tenor la lescha da bursas dals 24 da mars
-19958.
+2
 
+SR 241
+SR 732.44
+SR 220
+Versiun tenor la cifra 3 da l’agiunta da la Lescha da las infrastructuras da finanzas dals
+19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5339; BBl 2014 7483).
+SR 951.31
+SR 954.1
+SR 958.1
+Integrà tras la cifra II 3 da l’agiunta 3 da la Lescha da las vopnas dals 21 da zer. 2013
+davart la protecziun, en vigur dapi il 1. da schan. 2017 (AS 2015 3679; BBl 2009 8533).
+SR 232.21
+SR 232.22
+
+Cudesch da procedura civila
+
+272
+
+tecziun da l’emblem e dal num da la Crusch Cotschna e tenor la Lescha
+federala dals 15 da december 196114 davart la protecziun dals nums e dals
+emblems da l’Organisaziun da las Naziuns Unidas e d’autras organisaziuns
+interguvernamentalas.
 2 Questa instanza è er cumpetenta per ordinar mesiras preventivas avant l’entrada da
 
 la litispendenza d’in plant.
@@ -140,25 +178,6 @@ Dretgira commerziala
 1 Ils chantuns pon designar ina dretgira spezialisada ch’è cumpetenta sco suletta
 
 instanza chantunala per dispitas dal dretg commerzial (dretgira commerziala).
-
-4
-5
-6
-7
-8
-
-2
-
-CS 241
-CS 732.44
-CS 220
-CS 951.31
-CS 954.1
-
-Cudesch da procedura civila
-
-272
-
 2 I sa tracta d’ina dispita dal dretg commerzial, sche:
 
 a.
@@ -196,8 +215,8 @@ Dretgira per dispitas che resultan tras assicuranzas supplementaras a
 l’assicuranza da malsauns sociala
 
 Ils chantuns pon designar ina dretgira ch’è cumpetenta sco suletta instanza chantunala per dispitas che resultan tras assicuranzas supplementaras a l’assicuranza da
-malsauns sociala tenor la Lescha federala dals 18 da mars 19949 davart l’assicuranza
-da malsauns.
+malsauns sociala tenor la Lescha federala dals 18 da mars 199415 davart
+l’assicuranza da malsauns.
 Art. 8
 
 Plant direct davant la dretgira superiura
@@ -208,8 +227,24 @@ francs, po la partida accusanta sa drizzar directamain a la dretgira superiura, 
 partida accusada è d’accord.
 2 Questa dretgira decida sco suletta instanza chantunala.
 
-2. chapitel: Cumpetenza locala
-1. secziun: Disposiziuns generalas
+14
+15
+
+SR 232.23
+SR 832.10
+
+3
+
+272
+
+Giurisdicziun civila
+
+2. chapitel
+1. secziun
+
+Cumpetenza locala
+Disposiziuns generalas
+
 Art. 9
 
 Cumpetenza stringenta
@@ -218,16 +253,6 @@ Cumpetenza stringenta
 
 la lescha.
 2 D’ina dretgira cumpetenta stringenta na pon las partidas betg divergiar.
-
-9
-
-CS 832.10
-
-3
-
-272
-
-Giurisdicziun civila
 
 Art. 10
 
@@ -253,7 +278,7 @@ d.
 
 ina dretgira a la chapitala dal chantun per plants cunter in chantun.
 
-2 Il domicil sa determinescha tenor il Cudesch civil svizzer10 (CCS). L’artitgel 24
+2 Il domicil sa determinescha tenor il Cudesch civil svizzer16 (CCS). L’artitgel 24
 
 CCS n’è betg applitgabel.
 Art. 11
@@ -282,6 +307,14 @@ Mesiras preventivas
 
 Uschenavant che questa lescha na dispona nagut auter, è stringentamain cumpetenta
 per ordinar mesiras preventivas:
+16
+
+4
+
+SR 210
+
+Cudesch da procedura civila
+
 a.
 
 la dretgira ch’è cumpetenta per la chaussa principala; u
@@ -292,6 +325,8 @@ la dretgira dal lieu, nua che la mesira duai vegnir exequida.
 
 Art. 14
 
+272
+
 Cuntraplant
 
 1 A la dretgira che ha la cumpetenza locala per il plant principal pon ins inoltrar in
@@ -300,18 +335,7 @@ cuntraplant, sche quel stat en in connex material cun il plant principal.
 2 Questa dretgira resta cumpetenta, er sch’il plant principal scroda per in motiv u
 
 l’auter.
-
-10
-
-4
-
-CS 210
-
-Cudesch da procedura civila
-
 Art. 15
-
-272
 
 Litisconsorzi ed accumulaziun da plants
 
@@ -354,7 +378,16 @@ Giurisdicziun voluntara
 En chaussas da la giurisdicziun voluntara è stringentamain cumpetenta la dretgira u
 l’autoritad al domicil u a la sedia da la partida petenta, nun che questa lescha disponia insatge auter.
 
-2. secziun: Dretg da persunas
+5
+
+272
+
+Giurisdicziun civila
+
+2. secziun
+
+Dretg da persunas
+
 Art. 20
 
 Protecziun da la persunalitad e protecziun da datas
@@ -372,22 +405,16 @@ c.
 
 plants sin protecziun dal num e sin contestaziun d’ina midada dal num;
 
-5
-
-272
-
-Giurisdicziun civila
-
 d.
 
-plants e dumondas tenor l’artitgel 15 da la Lescha federala dals 19 da zercladur 199211 davart la protecziun da datas.
+plants e dumondas tenor l’artitgel 15 da la Lescha federala dals 19 da zercladur 199217 davart la protecziun da datas.
 
 Art. 21
 
 Decleranza da mort e da spariziun
 
 Per dumondas che concernan ina decleranza da mort u da spariziun (art. 34 fin 38
-CCS12) è stringentamain cumpetenta la dretgira a l’ultim domicil enconuschent da la
+CCS18) è stringentamain cumpetenta la dretgira a l’ultim domicil enconuschent da la
 persuna sparida.
 Art. 22
 
@@ -397,7 +424,10 @@ Per plants che concernan ina rectificaziun dal register da stadi civil è string
 cumpetenta la dretgira da quel circul d’uffizi, en il qual la documentaziun è vegnida
 rectifitgada u avess stuì vegnir rectifitgada.
 
-3. secziun: Dretg da famiglia
+3. secziun
+
+Dretg da famiglia
+
 Art. 23
 
 Inoltraziuns e plants dal dretg matrimonial
@@ -419,32 +449,34 @@ Art. 25
 Constataziun e contestaziun da la relaziun da figlialanza
 
 Per plants sin constataziun e sin contestaziun da la relaziun da figlialanza è stringentamain cumpetenta la dretgira al domicil d’ina da las partidas.
+17
+18
+
+6
+
+SR 235.1
+SR 210
+
+Cudesch da procedura civila
+
 Art. 26
+
+272
 
 Plants sin mantegniment e sin sustegn
 
 Per plants independents dals uffants sin mantegniment e sin sustegn cunter lur geniturs e per plants sin obligaziun da sustegn cunter parents è stringentamain cumpetenta la dretgira al domicil d’ina da las partidas.
-
-11
-12
-
-6
-
-CS 235.1
-CS 210
-
-Cudesch da procedura civila
-
 Art. 27
-
-272
 
 Pretensiuns da mammas betg maridadas
 
 Per pretensiuns da mammas betg maridadas è stringentamain cumpetenta la dretgira
 al domicil d’ina da las partidas.
 
-4. secziun: Dretg d’ierta
+4. secziun
+
+Dretg d’ierta
+
 Art. 28
 1 Per plants dal dretg d’ierta sco er per plants sin liquidaziun dals bains matrimonials
 
@@ -460,7 +492,10 @@ infurmescha l’autoritad dal lieu da la mort l’autoritad dal domicil e prenda
 
 tenor il dretg d’ierta pon er vegnir inoltrads al lieu, nua che l’object sa chatta.
 
-5. secziun: Dretgs reals
+5. secziun
+
+Dretgs reals
+
 Art. 29
 
 Bains immobigliars
@@ -490,6 +525,12 @@ lieu, nua ch’il bain immobigliar cun la surfatscha la pli gronda u nua che la 
 4 En chaussas da la giurisdicziun voluntara che sa refereschan a dretgs vi da bains
 
 immobigliars è stringentamain cumpetenta la dretgira en quel lieu, nua ch’il bain immobigliar è vegnì inscrit u stuess vegnir inscrit en il register funsil.
+7
+
+272
+
+Giurisdicziun civila
+
 Art. 30
 
 Chaussas moviblas
@@ -498,18 +539,15 @@ Chaussas moviblas
 
 siuns garantidas tras in pegn movibel è cumpetenta la dretgira al domicil u a la sedia
 da la partida accusada u la dretgira al lieu, nua che la chaussa sa chatta.
-7
-
-272
-
-Giurisdicziun civila
-
 2 En chaussas da la giurisdicziun voluntara è stringentamain cumpetenta la dretgira
 
 al domicil u a la sedia da la partida petenta u la dretgira al lieu, nua che la chaussa sa
 chatta.
 
-6. secziun: Plants che resultan tras contracts
+6. secziun
+
+Plants che resultan tras contracts
+
 Art. 31
 
 Princip
@@ -551,21 +589,27 @@ partida accusada u la dretgira al lieu, nua ch’il lavurant exequescha per ordi
 lavur.
 2 Per plants che vegnan inoltrads d’ina persuna che tschertga ina plazza e d’in lavu-
 
-rant sin basa da la Lescha federala dals 6 d’october 198913 davart l’intermediaziun
+rant sin basa da la Lescha federala dals 6 d’october 198919 davart l’intermediaziun
 da lavur e l’emprest da persunal è ultra da quai cumpetenta la dretgira al lieu da la
 sedia da la fatschenta da l’intermediatur u da l’emprestader.
+
+19
+
+8
+
+SR 823.11
+
+Cudesch da procedura civila
+
 Art. 35
+
+272
 
 Renunzia a las dretgiras cumpetentas tenor la lescha
 
 1 Betg renunziar gia ordavant u tras acceptaziun taciturna a las dretgiras cumpetentas
 
 tenor ils artitgels 32 fin 34 na pon:
-
-13
-
-8
-
 a.
 
 il consument;
@@ -573,10 +617,6 @@ il consument;
 b.
 
 il locatari u il fittadin da locals d’abitar u da fatschenta;
-
-CS 823.11
-
-Cudesch da procedura civila
 
 c.
 
@@ -586,13 +626,14 @@ d.
 
 la persuna che tschertga ina plazza u il lavurant.
 
-272
-
 2 Resalvada resta la conclusiun d’ina cunvegna davart la dretgira cumpetenta suenter
 
 l’entrada da la dispita.
 
-7. secziun: Plants che resultan d’acziuns scumandadas
+7. secziun
+
+Plants che resultan d’acziuns scumandadas
+
 Art. 36
 
 Princip
@@ -614,10 +655,11 @@ Accidents da vehichels a motor e da velos
 
 la dretgira al domicil u a la sedia da la partida accusada u la dretgira al lieu da
 l’accident.
-2 Per plants cunter il biro naziunal d’assicuranza (art. 74 da la lescha federala dals 19
-da december 195814 davart il traffic sin via; LTV) u cunter il fond naziunal da garanzia (art. 76 LTV) è ultra da quai cumpetenta la dretgira al lieu d’ina filiala da questas
-instituziuns.
+2 Per plants cunter il biro naziunal d’assicuranza (art. 74 da la Lescha federala dals
 
+19 da december 195820 davart il traffic sin via; LTV) u cunter il fond naziunal da
+garanzia (art. 76 LTV) è ultra da quai cumpetenta la dretgira al lieu d’ina filiala da
+questas instituziuns.
 Art. 39
 
 Plant d’adesiun
@@ -625,18 +667,9 @@ Plant d’adesiun
 Per giuditgar plants civils che vegnan fatgs valair sin via d’adesiun resta resalvada la
 cumpetenza da la dretgira penala.
 
-8. secziun: Dretg da commerzi
-Art. 40
+20
 
-Dretg da societads
-
-Per plants da responsabladad che resultan tras il dretg da societads è cumpetenta la
-dretgira al domicil u a la sedia da la partida accusada u la dretgira a la sedia da la
-societad.
-
-14
-
-CS 741.01
+SR 741.01
 
 9
 
@@ -644,12 +677,23 @@ CS 741.01
 
 Giurisdicziun civila
 
-Art. 4115
+8. secziun
+
+Dretg da commerzi
+
+Art. 40
+
+Dretg da societads
+
+Per plants da responsabladad che resultan tras il dretg da societads è cumpetenta la
+dretgira al domicil u a la sedia da la partida accusada u la dretgira a la sedia da la
+societad.
+Art. 4121
 Art. 42
 
 Fusiuns, partiziuns, transfurmaziuns e transferiments da facultad
 
-Per plants che sa basan sin la lescha da fusiun dals 3 d’october 200316 è cumpetenta
+Per plants che sa basan sin la Lescha da fusiun dals 3 d’october 200322 è cumpetenta
 la dretgira a la sedia d’in dals subjects giuridics participads.
 Art. 43
 
@@ -673,7 +717,7 @@ Art. 44
 Obligaziuns d’emprest
 
 La cumpetenza locala per l’autorisaziun da convocar la radunanza dals crediturs sa
-drizza tenor l’artitgel 1165 DO17.
+drizza tenor l’artitgel 1165 DO23.
 Art. 45
 
 Investiziuns collectivas
@@ -681,30 +725,34 @@ Investiziuns collectivas
 Per plants dals investiders sco er dal represchentant da la cuminanza dals investiders
 è stringentamain cumpetenta la dretgira a la sedia dal titular da la permissiun pertutgà.
 
-9. secziun: Dretg da scussiun e da concurs
-Art. 46
-Per plants tenor la Lescha federala dals 11 d’avrigl 188918 davart la scussiun ed il
-concurs (LSC) vegn la cumpetenza locala determinada tenor quest chapitel, nun che
-la LSC prevesia ina dretgira cumpetenta.
-
-15
-16
-17
-18
+21
+22
+23
 
 10
 
-Abolì tras la cifra II 1 da la LF dals 28 da settember 2012, en vigur dapi il 1. da matg
-2013 (CULF 2013 1103; Fegl uffizial federal 2011 6875)
-CS 221.301
-CS 220
-CS 281.1
+Abolì tras la cifra II 1 da la LF dals 28 da sett. 2012, cun effect dapi il 1. da matg 2013
+(AS 2013 1103; BBl 2011 6875).
+SR 221.301
+SR 220
 
 Cudesch da procedura civila
 
+9. secziun
+
 272
 
-3. chapitel: Recusaziun
+Dretg da scussiun e da concurs
+
+Art. 46
+Per plants tenor la Lescha federala dals 11 d’avrigl 188924 davart la scussiun ed il
+concurs (LSC) vegn la cumpetenza locala determinada tenor quest chapitel, nun che
+la LSC prevesia ina dretgira cumpetenta.
+
+3. chapitel
+
+Recusaziun
+
 Art. 47
 
 Motivs da recusaziun
@@ -718,7 +766,7 @@ ha in interess persunal vi da la chaussa;
 b.
 
 è stada participada a la medema chaussa en in’autra posiziun, en spezial sco
-commembra d’ina autoritad, sco assistenta giuridica, sco experta, sco perditga u sco mediatura extragiudiziala.
+commembra d’ina autoritad, sco assistenta giuridica, sco experta, sco perditga u sco mediatura extragiudiziala;
 
 c.
 
@@ -754,7 +802,7 @@ a la procedura da mediaziun;
 
 c.
 
-a l’avertura da dretg tenor ils artitgels 80 fin 84 LSC19;
+a l’avertura da dretg tenor ils artitgels 80 fin 84 LSC25;
 
 d.
 
@@ -770,7 +818,18 @@ Obligaziun d’annunzia
 
 La persuna giudiziala pertutgada annunzia a temp in eventual motiv da recusaziun e
 prenda recusaziun da sai anor, sch’ella è da l’avis ch’il motiv saja avant maun.
+24
+25
+
+SR 281.1
+SR 281.1
+
+11
+
+272
 Art. 49
+
+Giurisdicziun civila
 
 Dumonda da recusaziun
 
@@ -780,16 +839,7 @@ monda correspundenta a la dretgira, e quai uschespert ch’ella ha survegnì enc
 vegnir fatgs valair vardaivlamain.
 2 La persuna giudiziala pertutgada prenda posiziun davart la dumonda.
 
-19
-
-CS 281.1
-
-11
-
-272
 Art. 50
-
-Giurisdicziun civila
 
 Decisiun
 
@@ -813,8 +863,12 @@ da la dretgira.
 
 valan las disposiziuns davart la revisiun.
 
-3. titel: Princips da procedura e premissas per in process
-1. chapitel: Princips da procedura
+3. titel
+1. chapitel
+
+Princips da procedura e premissas per in process
+Princips da procedura
+
 Art. 52
 
 Agir en buna fai
@@ -839,6 +893,13 @@ Las decisiuns vegnan rendidas accessiblas a la publicitad.
 3 La publicitad po vegnir exclusa per part u dal tuttafatg, sche l’interess public u
 
 sche l’interess degn da vegnir protegì d’ina persuna pertutgada pretenda quai.
+
+12
+
+Cudesch da procedura civila
+
+272
+
 4 Las proceduras dal dretg da famiglia n’èn betg publicas.
 
 Art. 55
@@ -851,13 +912,7 @@ ed inditgar ils meds da cumprova.
 2 Resalvadas restan disposiziuns legalas davart la constataziun dals fatgs e davart la
 
 registraziun uffiziala da las cumprovas.
-12
-
-Cudesch da procedura civila
-
 Art. 56
-
-272
 
 Interrogaziun tras la dretgira
 
@@ -879,7 +934,10 @@ ch’ella pretenda e betg pli pauc che quai che la cuntrapartida ha renconuschì
 
 da las propostas da las partidas.
 
-2. chapitel: Premissas per in process
+2. chapitel
+
+Premissas per in process
+
 Art. 59
 
 Princip
@@ -918,6 +976,12 @@ Art. 60
 Examinaziun da las premissas per in process
 
 La dretgira examinescha d’uffizi, sche las premissas per in process èn ademplidas.
+13
+
+272
+
+Giurisdicziun civila
+
 Art. 61
 
 Cunvegna da cumpromiss
@@ -932,11 +996,6 @@ b.
 
 la dretgira constateschia che la cunvegna da cumpromiss saja evidentamain
 nunvalaivla u betg ademplibla; u
-13
-
-272
-
-Giurisdicziun civila
 
 c.
 
@@ -944,7 +1003,10 @@ la dretgira da cumpromiss na possia betg vegnir nominada per motivs che
 ston evidentamain vegnir attribuids a la partida accusada en la procedura da
 cumpromiss.
 
-4. titel: Litispendenza e consequenzas da la retratga dal plant
+4. titel
+
+Litispendenza e consequenzas da la retratga dal plant
+
 Art. 62
 
 Cumenzament da la litispendenza
@@ -964,7 +1026,7 @@ da nov davant l’autoritad da mediaziun u davant la dretgira cumpetenta entaife
 1 mais dapi la retratga u dapi la decisiun da betg entrar en chaussa, vala la data da
 l’emprima inoltraziun sco mument da l’entrada da la litispendenza.
 2 Il medem vala, sch’in plant n’è betg vegnì inoltrà cun la dretga procedura.
-3 Resalvads restan ils termins legals spezials per purtar plant tenor la LSC20.
+3 Resalvads restan ils termins legals spezials per purtar plant tenor la LSC26.
 
 Art. 64
 
@@ -984,7 +1046,18 @@ la cumpetenza locala vegn mantegnida.
 
 vegnì deponì u inoltrà u che sa basa sin in auter act che iniziescha la procedura, è
 decisiva la litispendenza tenor questa lescha.
+
+26
+
+14
+
+SR 281.1
+
+Cudesch da procedura civila
+
 Art. 65
+
+272
 
 Consequenzas da la retratga dal plant
 
@@ -992,18 +1065,12 @@ Tgi che retira in plant tar la dretgira cumpetenta, na po betg pli manar in segu
 process cunter la medema partida davart il medem object da dispita, sche la dretgira
 ha gia tramess il plant a la partida accusada e sche quella n’accepta betg la retratga.
 
-20
+5. titel
+1. chapitel
 
-14
+Partidas e participaziun da terzas persunas
+Capacitad d’esser partida e da processar
 
-CS 281.1
-
-Cudesch da procedura civila
-
-272
-
-5. titel: Partidas e participaziun da terzas persunas
-1. chapitel: Capacitad d’esser partida e da processar
 Art. 66
 
 Capacitad d’esser partida
@@ -1027,7 +1094,10 @@ b.
 prender sezza las mesiras provisoricas necessarias, sch’i resulta in privel dal
 retard.
 
-2. chapitel: Represchentanza da las partidas
+2. chapitel
+
+Represchentanza da las partidas
+
 Art. 68
 
 Represchentanza contractuala
@@ -1035,9 +1105,12 @@ Represchentanza contractuala
 1 Mintga partida ch’è capabla da processar po sa laschar represchentar en il process.
 2 Da represchentar professiunalmain las partidas èn autorisads:
 
+27
+28
+
 a.
 
-en tut las proceduras: advocats ch’èn autorisads da represchentar partidas davant dretgiras svizras tenor la Lescha dals 23 da zercladur 200021 davart las
+en tut las proceduras: advocats ch’èn autorisads da represchentar partidas davant dretgiras svizras tenor la Lescha dals 23 da zercladur 200027 davart las
 advocatas ed ils advocats;
 
 b.
@@ -1050,7 +1123,16 @@ prevesa quai;
 c.
 
 en chaussas da la procedura summarica tenor l’artitgel 251 da questa lescha:
-represchentants professiunals tenor l’artitgel 27 LSC22;
+represchentants professiunals tenor l’artitgel 27 LSC28;
+
+SR 935.61
+SR 281.1
+
+15
+
+272
+
+Giurisdicziun civila
 
 d.
 
@@ -1060,19 +1142,6 @@ davant dretgiras da locaziun e da lavur: represchentants cun las qualificaziuns 
 4 La dretgira po ordinar ch’ina partida represchentada stoppia sa preschentar persu-
 
 nalmain davant dretgira.
-
-21
-22
-
-CS 935.61
-CS 281.1
-
-15
-
-272
-
-Giurisdicziun civila
-
 Art. 69
 
 Incapacitad d’ina partida
@@ -1083,9 +1152,12 @@ intimar d’incumbensar in represchentant. Sche la partida na dat betg suatients
 questa intimaziun, nominescha la dretgira in represchentant per ella.
 2 La dretgira infurmescha l’autoritad da protecziun da creschids e d’uffants, sch’ella
 
-è da l’avis che mesiras da protecziun sajan inditgadas.23
+è da l’avis che mesiras da protecziun sajan inditgadas.29
 
-3. chapitel: Litisconsorzi
+3. chapitel
+
+Litisconsorzi
+
 Art. 70
 
 Litisconsorzi necessari
@@ -1116,29 +1188,35 @@ Represchentanza cuminaivla
 Ils litisconsorts pon designar in represchentant cuminaivel, uschiglio vegnan ils
 documents consegnads a mintga singul litisconsort.
 
-4. chapitel: Intervenziun
-1. secziun: Intervenziun principala
+29
+
+16
+
+Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739;
+BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+
+Cudesch da procedura civila
+
+4. chapitel
+1. secziun
+
+272
+
+Intervenziun
+Intervenziun principala
+
 Art. 73
 1 Tgi che pretenda d’avair in meglier dretg vi da l’object da dispita, ch’excluda per
 
 part u dal tuttafatg omaduas partidas, po purtar plant cunter omaduas partidas davant
 la dretgira tar la quala il process è pendent en emprima instanza.
-
-23
-
-16
-
-Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schaner 2013 (CULF 2010 1739;
-Fegl uffizial federal 2006 7221; CULF 2011 725; Fegl uffizial federal 2006 7001)
-
-Cudesch da procedura civila
-
-272
-
 2 La dretgira po ubain sistir il process, fin ch’il plant da l’intervenient principal è
 liquidà cun vigur legala, ubain unir las proceduras.
 
-2. secziun: Intervenziun accessorica
+2. secziun
+
+Intervenziun accessorica
+
 Art. 74
 
 Princip
@@ -1184,15 +1262,18 @@ b.
 
 la partida principala n’ha – intenziunadamain u per greva negligientscha –
 betg fatg valair meds d’attatga u da defensiun che l’intervenient n’enconuscha betg.
-
 17
 
 272
 
 Giurisdicziun civila
 
-5. chapitel: Convocaziun en ina dispita e delegaziun d’ina dispita
-1. secziun: Convocaziun simpla en ina dispita
+5. chapitel
+1. secziun
+
+Convocaziun en ina dispita e delegaziun d’ina dispita
+Convocaziun simpla en ina dispita
+
 Art. 78
 
 Princips
@@ -1228,7 +1309,10 @@ Effects da la delegaziun da la dispita
 
 L’artitgel 77 vala confurm al senn.
 
-2. secziun: Delegaziun d’ina dispita
+2. secziun
+
+Delegaziun d’ina dispita
+
 Art. 81
 
 Princips
@@ -1263,7 +1347,10 @@ Cudesch da procedura civila
 e la dimensiun da la correspundenza respectiva; l’artitgel 125 resta resalvà.
 4 Cunter la decisiun davart l’admissiun dal plant pon ins far recurs.
 
-6. chapitel: Midada da partida
+6. chapitel
+
+Midada da partida
+
 Art. 83
 1 Sche l’object da dispita vegn alienà durant il process, po l’acquistader entrar en il
 
@@ -1280,7 +1367,10 @@ ina garanzia per l’execuziun da la decisiun.
 consentiment da la cuntrapartida; resalvadas restan disposiziuns legalas spezialas
 davart la successiun da dretg.
 
-6. titel: Plants
+6. titel
+
+Plants
+
 Art. 84
 
 Plant sin condemnaziun ad ina prestaziun
@@ -1365,7 +1455,10 @@ b.
 
 il medem tip da procedura è applitgabel.
 
-7. titel: Valur en dispita
+7. titel
+
+Valur en dispita
+
 Art. 91
 
 Princip
@@ -1415,8 +1508,12 @@ pretensiun giuridica pli auta.
 
 plant ed il cuntraplant excludian in l’auter.
 
-8. titel: Custs da process e giurisdicziun gratuita
-1. chapitel: Custs da process
+8. titel
+1. chapitel
+
+Custs da process e giurisdicziun gratuita
+Custs da process
+
 Art. 95
 
 Noziuns
@@ -1580,7 +1677,10 @@ Meds legals
 Cunter las decisiuns davart la prestaziun da pajaments anticipads e da garanzia pon
 ins far recurs.
 
-2. chapitel: Repartiziun e liquidaziun dals custs da process
+2. chapitel
+
+Repartiziun e liquidaziun dals custs da process
+
 Art. 104
 
 Decisiun davart ils custs da process
@@ -1600,9 +1700,9 @@ Art. 105
 Fixaziun e repartiziun dals custs da process
 
 1 Ils custs da dretgira vegnan fixads e repartids d’uffizi.
-2 L’indemnisaziun da la partida vegn concedida da la dretgira tenor las tariffas (art.
+2 L’indemnisaziun da la partida vegn concedida da la dretgira tenor las tariffas
 
-96). Las partidas pon inoltrar ina nota dals custs.
+(art. 96). Las partidas pon inoltrar ina nota dals custs.
 Art. 106
 
 Princips da repartiziun
@@ -1721,7 +1821,10 @@ da basegnusadad permanenta pon ils custs da dretgira vegnir relaschads.
 2 Las pretensiuns scadan 10 onns suenter la finiziun da la procedura.
 3 Il tschains da retard importa 5 pertschient.
 
-3. chapitel: Regulaziuns spezialas areguard ils custs
+3. chapitel
+
+Regulaziuns spezialas areguard ils custs
+
 Art. 113
 
 Procedura da mediaziun
@@ -1733,11 +1836,11 @@ partidas. Resalvada resta l’indemnisaziun d’in assistent giuridic gratuit tr
 
 a.
 
-tenor la Lescha d’egualitad dals 24 da mars 199524;
+tenor la Lescha d’egualitad dals 24 da mars 199530;
 
 b.
 
-tenor la Lescha dals 13 da december 200225 davart l’egualitad da persunas
+tenor la Lescha dals 13 da december 200231 davart l’egualitad da persunas
 cun impediments;
 
 c.
@@ -1747,17 +1850,17 @@ che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatsc
 d.
 
 che resultan tras la relaziun da lavur sco er tenor la Lescha dals 6 d’october
-198926 davart l’intermediaziun da lavur fin ad ina valur en dispita da 30 000
+198932 davart l’intermediaziun da lavur fin ad ina valur en dispita da 30 000
 francs;
 
 e.
 
-tenor la Lescha da participaziun dals 17 da december 199327;
+tenor la Lescha da participaziun dals 17 da december 199333;
 
 f.
 
 che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns
-sociala tenor la Lescha federala dals 18 da mars 199428 davart l’assicuranza
+sociala tenor la Lescha federala dals 18 da mars 199434 davart l’assicuranza
 da malsauns.
 
 Art. 114
@@ -1766,30 +1869,30 @@ Procedura da decisiun
 
 En la procedura da decisiun na vegnan concedids nagins custs da dretgira en dispitas:
 
-24
-25
-26
-27
-28
-29
 30
+31
+32
+33
+34
+35
+36
 
 a.
 
-tenor la Lescha d’egualitad dals 24 da mars 199529;
+tenor la Lescha d’egualitad dals 24 da mars 199535;
 
 b.
 
-tenor la Lescha dals 13 da december 200230 davart l’egualitad da persunas
+tenor la Lescha dals 13 da december 200236 davart l’egualitad da persunas
 cun impediments;
 
-CS 151.1
-CS 151.3
-CS 823.11
-CS 822.14
-CS 832.10
-CS 151.1
-CS 151.3
+SR 151.1
+SR 151.3
+SR 823.11
+SR 822.14
+SR 832.10
+SR 151.1
+SR 151.3
 
 25
 
@@ -1800,17 +1903,17 @@ Giurisdicziun civila
 c.
 
 che resultan tras la relaziun da lavur sco er tenor la Lescha dals 6 d’october
-198931 davart l’intermediaziun da lavur fin ad ina valur en dispita da 30 000
+198937 davart l’intermediaziun da lavur fin ad ina valur en dispita da 30 000
 francs;
 
 d.
 
-tenor la Lescha da participaziun dals 17 da december 199332;
+tenor la Lescha da participaziun dals 17 da december 199338;
 
 e.
 
 che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns
-sociala tenor la Lescha federala dals 18 da mars 199433 davart l’assicuranza
+sociala tenor la Lescha federala dals 18 da mars 199439 davart l’assicuranza
 da malsauns.
 
 Art. 115
@@ -1828,7 +1931,10 @@ Liberaziun dals custs tenor il dretg chantunal
 
 raziuns da dretg chantunal valan er per la Confederaziun.
 
-4. chapitel: Giurisdicziun gratuita
+4. chapitel
+
+Giurisdicziun gratuita
+
 Art. 117
 
 Dretg
@@ -1863,15 +1969,15 @@ la nominaziun giudiziala d’in assistent giuridic, sche quai è necessari per d
 2 La giurisdicziun gratuita po vegnir concedida per part u cumplainamain.
 3 Ella na liberescha betg da pajar ina indemnisaziun a la cuntrapartida.
 
-31
-32
-33
+37
+38
+39
 
 26
 
-CS 823.11
-CS 822.14
-CS 832.10
+SR 823.11
+SR 822.14
+SR 832.10
 
 Cudesch da procedura civila
 
@@ -1955,8 +2061,12 @@ Giurisdicziun civila
 
 2 Il dretg dal chantun scada 10 onns suenter la fin da la procedura.
 
-9. titel: Direcziun dal process, agir processual e termins
-1. chapitel: Direcziun dal process
+9. titel
+1. chapitel
+
+Direcziun dal process, agir processual e termins
+Direcziun dal process
+
 Art. 124
 
 Princips
@@ -2033,26 +2143,44 @@ lur represchentants vegnir chastiads cun ina multa disciplinara fin a 2000 franc
 en cas da repetiziun fin a 5000 francs.
 4 Cunter la multa disciplinara pon ins far recurs.
 
-2. chapitel: Furmas da l’agir processual
-1. secziun: Lingua da procedura
+2. chapitel
+1. secziun
+
+Furmas da l’agir processual
+Lingua da procedura
+
 Art. 129
 La procedura vegn manada en la lingua uffiziala dal chantun cumpetent. En cas da
 pliras linguas uffizialas reglan ils chantuns il diever da las linguas.
 
-2. secziun: Inoltraziuns da las partidas
-Art. 130
+2. secziun
+
+Inoltraziuns da las partidas
+
+Art. 13040
 
 Furma
 
 1 Las inoltraziuns ston vegnir consegnadas a la dretgira sin palpiri u sin via electro-
 
 nica. Ellas ston vegnir suttascrittas.
-2 Sche la transmissiun ha lieu sin via electronica, sto il speditur avair munì il docu-
+2 En cas d’ina consegna electronica sto l’inoltraziun vegnir munida cun ina signatura
 
-ment che cuntegna l’inoltraziun e las agiuntas, cun ina signatura electronica renconuschida. Il Cussegl federal determinescha il format da la transmissiun.
-3 En cas d’ina transmissiun electronica po la dretgira pretender che l’inoltraziun e las
+electronica qualifitgada tenor la Lescha federala dals 18 da mars 201641 davart la
+signatura electronica. Il Cussegl federal regla:
+a.
 
-agiuntas vegnian consegnadas posteriuramain sin palpiri.
+il format da l’inoltraziun e da sias agiuntas;
+
+b.
+
+la moda e maniera da la transmissiun;
+
+c.
+
+las premissas, sut las qualas i po vegnir pretendì ch’ils documents vegnian
+anc tramess sin palpiri en cas da problems tecnics.
+
 Art. 131
 
 Dumber
@@ -2069,6 +2197,20 @@ Inoltraziuns manglusas, querulantas e giuridicamain abusivas
 
 curregidas entaifer in termin che vegn fixà da la dretgira. Cas cuntrari na vegn
 l’inoltraziun betg considerada.
+
+40
+41
+
+Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura
+electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001).
+SR 943.03
+
+29
+
+272
+
+Giurisdicziun civila
+
 2 Il medem vala per inoltraziuns illegiblas, nuncunvegnentas, nunchapiblas u bler
 
 memia extendidas.
@@ -2077,13 +2219,10 @@ memia extendidas.
 querulantas e giuridicamain abusivas vegnan tramessas enavos al
 speditur senza commentari.
 
-29
+3. secziun
 
-272
+Citaziun giudiziala
 
-Giurisdicziun civila
-
-3. secziun: Citaziun giudiziala
 Art. 133
 
 Cuntegn
@@ -2136,12 +2275,18 @@ b.
 
 sche quai vegn dumandà avant il termin.
 
-4. secziun: Consegna giudiziala
+4. secziun
+
+Consegna giudiziala
+
 Art. 136
 
 Documents da consegnar
 
 A las persunas pertutgadas trametta la dretgira en spezial:
+
+30
+
 a.
 
 citaziuns;
@@ -2154,7 +2299,11 @@ c.
 
 inoltraziuns da la cuntrapartida.
 
+Cudesch da procedura civila
+
 Art. 137
+
+272
 
 En cas da represchentanza
 
@@ -2166,13 +2315,6 @@ Furma
 1 Citaziuns, disposiziuns e decisiuns vegnan consegnadas per posta recumandada u
 
 confirmond la recepziun en autra moda.
-
-30
-
-Cudesch da procedura civila
-
-272
-
 2 La consegna vegn considerada sco succedida, sche la spediziun è vegnida recepida
 
 da l’adressat u d’ina persuna che ha almain 16 onns e ch’è emploiada u che viva en
@@ -2191,14 +2333,33 @@ en cas d’ina consegna persunala, sche l’adressat refusescha da recepir la sp
 
 4 Autras spediziuns po la dretgira consegnar per posta normala.
 
-Art. 139
+Art. 13942
 
 Consegna electronica
 
-1 Cun il consentiment da la persuna pertutgada po mintga consegna vegnir fatga sin
+1 Cun il consentiment da la persuna pertutgada pon citaziuns, disposiziuns e deci-
 
-via electronica.
-2 Il Cussegl federal fixescha ils detagls.
+siuns vegnir consegnadas sin via electronica. Ellas ston vegnir munidas cun ina
+signatura electronica tenor la Lescha federala dals 18 da mars 201643 davart la
+signatura electronica.
+2 Il Cussegl federal regla:
+
+a.
+
+la signatura che sto vegnir utilisada;
+
+b.
+
+il format da las citaziuns, da las disposiziuns e da las decisiuns sco er da lur
+agiuntas;
+
+c.
+
+la moda e maniera da la transmissiun;
+
+d.
+
+il mument, il qual la citaziun, la disposiziun u la decisiun vala sco consegnada.
 
 Art. 140
 
@@ -2206,6 +2367,20 @@ Domicil da consegna
 
 A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da designar in
 domicil da consegna en Svizra.
+
+42
+43
+
+Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura
+electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001).
+SR 943.03
+
+31
+
+272
+
+Giurisdicziun civila
+
 Art. 141
 
 Publicaziun uffiziala
@@ -2230,8 +2405,12 @@ da la dretgira – betg designà in domicil da consegna en Svizra.
 
 2 La consegna vegn considerada sco succedida il di da la publicaziun.
 
-3. chapitel: Periodas da scadenza, negligientscha e restituziun
-1. secziun: Periodas da scadenza
+3. chapitel
+1. secziun
+
+Periodas da scadenza, negligientscha e restituziun
+Periodas da scadenza
+
 Art. 142
 
 Cumenzament e calculaziun
@@ -2240,12 +2419,6 @@ Cumenzament e calculaziun
 
 da scadenza che dependan d’ina communicaziun u d’in eveniment,
 cumenzan il di suenter.
-
-31
-
-272
-
-Giurisdicziun civila
 
 2 Sche la perioda da scadenza è calculada en mais, finescha ella l’ultim mais, e quai
 
@@ -2263,10 +2436,10 @@ Observaziun
 
 perioda da scadenza u surdadas – per mauns da la dretgira – a la Posta svizra u ad
 ina represchentanza svizra diplomatica u consulara.
-2 En cas d’ina transmissiun electronica è il termin observà, sch’il sistem informatic
+2 Per l’observaziun d’in termin en cas d’ina inoltraziun electronica è decisiv il mu-
 
-respectiv ha confermà che l’inoltraziun saja entrada tar l’adressa da consegna da la
-dretgira il pli tard l’ultim di da la perioda da scadenza.
+ment, il qual vegn emessa la quittanza che conferma che la partida ha terminà tut ils
+pass ch’èn necessaris per la transmissiun.44
 3 La perioda da scadenza per in pajament a la dretgira è observada, sche l’import è
 
 vegnì surdà a la Posta svizra u pajà sin in conto da posta u da banca en Svizra a
@@ -2276,6 +2449,17 @@ Art. 144
 Prolungaziun
 
 1 Las periodas legalas na pon betg vegnir prolungadas.
+44
+
+32
+
+Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura
+electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001).
+
+Cudesch da procedura civila
+
+272
+
 2 Per motivs suffizients pon las periodas giudizialas da scadenza vegnir prolungadas,
 
 sche la dretgira vegn dumandada da far quai avant la fin da la perioda da scadenza.
@@ -2308,21 +2492,10 @@ b.
 la procedura summarica.
 
 3 Las partidas ston vegnir rendidas attentas a las excepziuns tenor l’alinea 2.
-4 Resalvadas restan las disposiziuns da la LSC34 davart las vacanzas da scussiun e
+4 Resalvadas restan las disposiziuns da la LSC45 davart las vacanzas da scussiun e
 
 davart il moratori.
-
-34
-
-32
-
-CS 281.1
-
-Cudesch da procedura civila
-
 Art. 146
-
-272
 
 Effects da l’interrupziun
 
@@ -2333,7 +2506,10 @@ Effects da l’interrupziun
 
 giudizialas, nun che las partidas sajan d’accord cun quai.
 
-2. secziun: Negligientscha e restituziun
+2. secziun
+
+Negligientscha e restituziun
+
 Art. 147
 
 Negligientscha e consequenzas
@@ -2357,6 +2533,16 @@ nagina culpa u mo ina pitschna culpa da la negligientscha.
 2 La dumonda sto vegnir inoltrada entaifer 10 dis suenter ch’il motiv da negligien-
 
 tscha è scrudà.
+45
+
+SR 281.1
+
+33
+
+272
+
+Giurisdicziun civila
+
 3 Sch’ina decisiun è vegnida communitgada, po la restituziun vegnir pretendida mo
 
 entaifer 6 mais dapi che la decisiun è entrada en vigur.
@@ -2367,8 +2553,12 @@ Procedura da restituziun
 La dretgira dat a la cuntrapartida la pussaivladad da prender posiziun e decida alura
 definitivamain.
 
-10. titel: Cumprova
-1. chapitel: Disposiziuns generalas
+10. titel
+1. chapitel
+
+Cumprova
+Disposiziuns generalas
+
 Art. 150
 
 Object da la cumprova
@@ -2377,13 +2567,7 @@ Object da la cumprova
 2 L’object da la cumprova pon er esser l’isanza, l’isanza locala, ed – en dispitas dal
 
 dretg patrimonial – il dretg ester.
-
-33
-
-272
 Art. 151
-
-Giurisdicziun civila
 
 Fatgs enconuschents
 
@@ -2417,7 +2601,14 @@ Avant che las cumprovas vegnan acceptadas, ston vegnir formulads ils decrets
 necessaris areguard las cumprovas. En quels vegnan surtut numnadas las cumprovas
 admessas ed i vegn fixà, per tge fatgs che mintga partida sto furnir cumprovas e
 cuntraprovas. Il decret areguard las cumprovas po adina vegnir midà u cumplettà.
+
+34
+
+Cudesch da procedura civila
+
 Art. 155
+
+272
 
 Examinaziun da las cumprovas
 
@@ -2449,12 +2640,6 @@ Cumprovas preventivas
 
 1 La dretgira examinescha da tut temp las cumprovas, sche:
 
-34
-
-Cudesch da procedura civila
-
-272
-
 a.
 
 la lescha conceda in dretg correspundent;
@@ -2473,8 +2658,12 @@ Organs d’ina persuna giuridica
 Sch’ina persuna giuridica è partida, vegnan ses organs tractads en la procedura da
 cumprova sco ina partida.
 
-2. chapitel: Obligaziun da cooperar e dretg da refusar la cooperaziun
-1. secziun: Disposiziuns generalas
+2. chapitel
+1. secziun
+
+Obligaziun da cooperar e dretg da refusar la cooperaziun
+Disposiziuns generalas
+
 Art. 160
 
 Obligaziun da cooperar
@@ -2486,21 +2675,30 @@ a.
 
 dir la vardad sco partidas u sco perditgas;
 
-b.35
-
-consegnar documents; exceptads da quai èn documents or dal contact d’ina
+b.46 consegnar documents; exceptads da quai èn documents or dal contact d’ina
 partida u d’ina terza persuna cun in advocat ch’è autorisà da represchentar
-professiunalmain la partida u la persuna u cun in advocat da patenta en il
-senn da l’artitgel 2 da la Lescha federala dals 20 da mars 200936 davart las
-advocatas ed ils advocats da patenta;
+46
 
+Versiun tenor la cifra I 4 da la LF dals 28 da sett. 2012 davart l’adattaziun da disposiziuns
+da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg
+2013 (AS 2013 847; BBl 2011 8181).
+
+35
+
+272
+
+Giurisdicziun civila
+
+professiunalmain la partida u la persuna u cun in advocat da patenta en il
+senn da l’artitgel 2 da la Lescha federala dals 20 da mars 200947 davart las
+advocatas ed ils advocats da patenta;
 c.
 
 tolerar ch’experts fan ina inspecziun da lur persuna u da lur proprietad.
 
 2 Davart l’obligaziun da cooperar d’ina persuna minorenna decida la dretgira tenor
 
-ses agen bainparair.37 Ella resguarda il bainstar da l’uffant.
+ses agen bainparair.48 Ella resguarda il bainstar da l’uffant.
 3 Terzas persunas ch’èn obligadas da cooperar han il dretg da vegnir indemnisadas
 
 adequatamain.
@@ -2515,23 +2713,6 @@ rar, davart il dretg da refusar la cooperaziun e davart las consequenzas da la n
 
 ella mo resguardar las cumprovas registradas, sche la persuna pertutgada dat ses
 consentiment u sche la refusa fiss stada nungiustifitgada.
-35
-
-36
-37
-
-Versiun tenor la cifra I 4 da la LF dals 28 da settember 2012 davart l’adattaziun da disposiziuns da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da
-matg 2013 (CULF 2013 847; Fegl uffizial federal 2011 8181)
-CS 935.62
-Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schaner 2013 (CULF 2010 1739;
-Fegl uffizial federal 2006 7221; CULF 2011 725; Fegl uffizial federal 2006 7001)
-
-35
-
-272
-
-Giurisdicziun civila
-
 Art. 162
 
 Cooperaziun refusada giustifitgadamain
@@ -2539,7 +2720,10 @@ Cooperaziun refusada giustifitgadamain
 Sch’ina partida u ina terza persuna refusescha giustifitgadamain la cooperaziun, na
 dastga la dretgira trair naginas conclusiuns areguard il fatg che sto vegnir cumprovà.
 
-2. secziun: Dretg da las partidas da refusar la cooperaziun
+2. secziun
+
+Dretg da las partidas da refusar la cooperaziun
+
 Art. 163
 
 Dretg da refusa
@@ -2553,20 +2737,39 @@ exponiss in da ses proxims en il senn da l’artitgel 165 ad ina persecuziun pen
 b.
 
 sa faschess chastiabla pervia da la violaziun d’in secret tenor l’artitgel 321
-dal Cudesch penal38 (CP); exceptads èn ils revisurs; l’artitgel 166 alinea 1
+dal Cudesch penal49 (CP); exceptads èn ils revisurs; l’artitgel 166 alinea 1
 litera b, terza part, vala tenor il senn.
 
 2 Persunas che portan auters secrets ch’èn protegids tras la lescha pon refusar la
 
 cooperaziun, sch’ellas fan valair vardaivlamain che l’interess da tegnair secret predominescha l’interess da chattar la vardad.
+
+47
+48
+49
+
+36
+
+SR 935.62
+Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739;
+BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+SR 311.0
+
+Cudesch da procedura civila
+
 Art. 164
+
+272
 
 Refusa nungiustifitgada
 
 Sch’ina partida refusescha nungiustifitgadamain la cooperaziun, vegn quai resguardà
 da la dretgira cun giuditgar las cumprovas.
 
-3. secziun: Dretg da terzas persunas da refusar la cooperaziun
+3. secziun
+
+Dretg da terzas persunas da refusar la cooperaziun
+
 Art. 165
 
 Dretg cumplessiv da refusar la cooperaziun
@@ -2592,27 +2795,19 @@ d.
 ils geniturs da tgira, ils uffants confidads ed ils uffants tratgs si sco fragliuns
 d’ina partida;
 
-e.39 la persuna nominada per l’avugadia u per la curatella d’ina partida.
+e.50 la persuna nominada per l’avugadia u per la curatella d’ina partida.
 2 Il partenadi registrà ha il medem status sco la lètg.
 3 Ils mezs fragliuns han il medem status sco ils fragliuns.
-38
-39
-
-36
-
-CS 311.0
-Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schaner 2013 (CULF 2010 1739;
-Fegl uffizial federal 2006 7221; CULF 2011 725; Fegl uffizial federal 2006 7001)
-
-Cudesch da procedura civila
 
 Art. 166
-
-272
 
 Dretg limità da refusar la cooperaziun
 
 1 Ina terza persuna po refusar la cooperaziun:
+
+50
+51
+52
 
 a.
 
@@ -2623,20 +2818,31 @@ civila;
 b.
 
 sch’ella sa faschess chastiabla pervia da la violaziun d’in secret tenor
-l’artitgel 321 CP40; exceptads èn ils revisurs; cun excepziun dals advocats e
+l’artitgel 321 CP51; exceptads èn ils revisurs; cun excepziun dals advocats e
 dals spirituals ston terzas persunas dentant cooperar, sch’ellas èn suttamessas ad in’obligaziun d’annunzia u sch’ellas èn vegnidas liberadas da l’obligaziun da tegnair secret, nun ch’ellas fetschian valair vardaivlamain che l’interess da tegnair secret predomineschia l’interess da chattar la vardad.
 
 c.
 
-sch’i sa tracta da constatar fatgs ch’èn vegnids confidads ad ella sco funcziunaria en il senn da l’artitgel 110 alinea 341 CP u sco commembra d’ina
-autoritad en sia funcziun uffiziala ubain fatgs ch’ella è vegnida a savair exequind ses uffizi; ella sto dar pled e fatg, sch’ella è suttamessa ad in’obligaziun d’annunzia u sch’ella è vegnida autorisada da sia autoritad superiura da
+sch’i sa tracta da constatar fatgs ch’èn vegnids confidads ad ella sco funcziunaria en il senn da l’artitgel 110 alinea 352 CP u sco commembra d’ina
+autoritad en sia funcziun uffiziala ubain fatgs ch’ella è vegnida a savair exequind ses uffizi; ella sto dar pled e fatg, sch’ella è suttamessa ad in’obliga-
+
+Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739;
+BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+SR 311.0
+Rectifitgà da la cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
+SR 171.10).
+
+37
+
+272
+
+Giurisdicziun civila
+
+ziun d’annunzia u sch’ella è vegnida autorisada da sia autoritad superiura da
 dar pled e fatg;
-
-d.
-
-sch’ella stuess dar pled e fatg sco mediatura publica u extragiudiziala davart
-fatgs ch’ella è vegnida a savair en il rom da l’activitad respectiva;
-
+d.53 sch’ella stuess dar pled e fatg sco mediatura publica, sco cussegliadra da lètg
+u da famiglia u sco mediatura extragiudiziala davart fatgs ch’ella è vegnida a
+savair en il rom da l’activitad respectiva;
 e.
 
 sch’i sa tracta da constatar l’identitad da l’autur u il cuntegn e las funtaunas
@@ -2657,18 +2863,13 @@ Refusa nungiustifitgada
 1 Sche la terza persuna refusescha nungiustifitgadamain la cooperaziun, po la dre-
 
 tgira:
-
-40
-41
-42
-
 a.
 
 ordinar ina multa disciplinara fin a 1000 francs;
 
 b.
 
-pronunziar la smanatscha da chasti tenor l’artitgel 292 CP42;
+pronunziar la smanatscha da chasti tenor l’artitgel 292 CP54;
 
 c.
 
@@ -2678,26 +2879,24 @@ d.
 
 adossar ils custs da process ch’èn resultads tras la refusa.
 
-CS 311.0
-Rectifitgà da la cumissiun da redacziun da l’Assamblea federala
-(art. 58 al. 1 LParl – CS 171.10)
-CS 311.0
-
-37
-
-272
-
-Giurisdicziun civila
-
 2 La negligientscha da la terza persuna ha las medemas consequenzas sco sch’ella
 
 refusass nungiustifitgadamain la cooperaziun.
 3 Cunter l’ordinaziun giudiziala po la terza persuna far recurs.
 
-3. chapitel: Cumprovas
-1. secziun: Cumprovas admissiblas
+3. chapitel
+1. secziun
+
+Cumprovas
+Cumprovas admissiblas
+
 Art. 168
 1 Sco cumprovas admissiblas valan:
+
+53
+54
+
+38
 
 a.
 
@@ -2715,6 +2914,12 @@ d.
 
 expertisas;
 
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+SR 311.0
+
+Cudesch da procedura civila
+
 e.
 
 infurmaziuns en scrit;
@@ -2723,11 +2928,16 @@ f.
 
 l’interrogaziun da las partidas e la deposiziun da cumprova.
 
+272
+
 2 Resalvadas restan las disposiziuns davart ils interess dals uffants en chaussas dal
 
 dretg da famiglia.
 
-2. secziun: Dar perditga
+2. secziun
+
+Dar perditga
+
 Art. 169
 
 Object
@@ -2750,18 +2960,7 @@ Furma da l’interrogaziun
 1 Avant l’interrogaziun vegn la perditga admonida da dir la vardad; sch’ella ha
 
 cumplenì il 14. onn da vegliadetgna, vegn ella plinavant infurmada davart las
-consequenzas penalas d’ina faussa perditga (art. 307 CP43).
-
-43
-
-38
-
-CS 311.0
-
-Cudesch da procedura civila
-
-272
-
+consequenzas penalas d’ina faussa perditga (art. 307 CP55).
 2 La dretgira interroghescha mintga perditga individualmain ed en absenza da las
 autras perditgas; resalvada resta la confruntaziun.
 3 La perditga sto s’exprimer libramain; la dretgira la po permetter da duvrar notizias
@@ -2775,6 +2974,9 @@ Art. 172
 Cuntegn da l’interrogaziun
 
 La dretgira interroghescha las perditgas davart:
+
+55
+
 a.
 
 lur persunalias;
@@ -2786,6 +2988,14 @@ lur relaziuns persunalas cun las partidas dal process sco er autras circumstanza
 c.
 
 las observaziuns ch’ellas han fatg en connex cun la chaussa.
+
+SR 311.0
+
+39
+
+272
+
+Giurisdicziun civila
 
 Art. 173
 
@@ -2811,28 +3021,19 @@ Protocol
 
 laschà leger da la perditga ed alura suttascrit da la perditga. Sch’ina partida pretenda
 quai, vegnan er protocolladas dumondas cumplementaras da las partidas ch’èn
-vegnidas refusadas.44
+vegnidas refusadas.56
 2 Supplementarmain pon las deposiziuns vegnir registradas sin bindel magnetic, sin
 video u cun auters meds tecnics adattads.
 3 Sche las deposiziuns vegnan registradas durant ina tractativa cun meds auxiliars
 
 tecnics tenor l’alinea 2, po la dretgira u il commember interrogant da la dretgira
 desister da preleger il protocol a la persuna interrogada u da laschar leger la persuna
+interrogada il protocol e da laschar suttascriver quel. Las registraziuns vegnan agiuntadas a las actas e conservadas ensemen cun il protocol.57
 
-44
+3. secziun
 
-Versiun tenor la cifra I 1 da la LF dals 28 da settember 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (CULF 2013 851; Fegl uffizial federal 2012 5707
-5719)
+Documents
 
-39
-
-272
-
-Giurisdicziun civila
-
-interrogada il protocol e da laschar suttascriver quel. Las registraziuns vegnan agiuntadas a las actas e conservadas ensemen cun il protocol.45
-
-3. secziun: Documents
 Art. 177
 
 Noziun
@@ -2846,7 +3047,21 @@ Autenticitad
 Ina partida che sa referescha ad in document sto cumprovar l’autenticitad da quest
 document, sche l’autenticitad vegn contestada da l’autra partida; la contestaziun sto
 vegnir motivada suffizientamain.
+56
+57
+
+40
+
+Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2012 (Prescripziuns da protocollaziun),
+en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719).
+Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (Prescripziuns da protocollaziun), en
+vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719).
+
+Cudesch da procedura civila
+
 Art. 179
+
+272
 
 Forza da cumprova da registers e da documents publics
 
@@ -2865,7 +3080,10 @@ motivads davart l’autenticitad.
 cas da documents voluminus sto vegnir inditgada la part relevanta per la
 registraziun da las cumprovas.
 
-4. secziun: Inspecziun
+4. secziun
+
+Inspecziun
+
 Art. 181
 
 Realisaziun
@@ -2877,26 +3095,17 @@ directamain ils fatgs u per survegnir ina meglra survista da la chaussa.
 3 L’object da l’inspecziun sto vegnir purtà davant dretgira, sche quai è pussaivel
 
 senza dischavantatgs.
-
-45
-
-40
-
-Integrà tras la cifra I 1 da la LF dals 28 da settember 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (CULF 2013 851; Fegl uffizial federal 2012 5707
-5719)
-
-Cudesch da procedura civila
-
 Art. 182
-
-272
 
 Protocol
 
 L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà cun
 plans, cun dissegns, cun fotografias u cun auters meds tecnics.
 
-5. secziun: Expertisa
+5. secziun
+
+Expertisa
+
 Art. 183
 
 Princips
@@ -2915,8 +3124,15 @@ Art. 184
 Dretgs ed obligaziuns da l’expert
 
 1 L’expert è obligà da dir la vardad e sto furnir sia expertisa entaifer il termin fixà.
+
+41
+
+272
+
+Giurisdicziun civila
+
 2 La dretgira renda attent l’expert a la chastiabladad d’ina faussa expertisa tenor
-l’artitgel 307 CP46 e da la violaziun dal secret d’uffizi tenor l’artitgel 320 CP sco er
+l’artitgel 307 CP58 e da la violaziun dal secret d’uffizi tenor l’artitgel 320 CP sco er
 a las consequenzas da la negligientscha e d’in adempliment manglus da l’incumbensa.
 3 L’expert ha il dretg da vegnir indemnisà. Cunter la decisiun giudiziala davart l’in-
 
@@ -2944,17 +3160,6 @@ vegnir preschentads en l’expertisa.
 2 Sin dumonda d’ina partida u d’uffizi po la dretgira anc far ina giada ils scleriments
 
 tenor las reglas da la procedura da cumprova.
-
-46
-
-CS 311.0
-
-41
-
-272
-
-Giurisdicziun civila
-
 Art. 187
 
 Furniziun da l’expertisa
@@ -2981,7 +3186,18 @@ revocar l’incumbensa ed incumbensar in auter expert.
 
 in’expertisa incumpletta, nunclera u motivada nunsuffizientamain ubain consultar in
 auter expert.
+
+58
+
+42
+
+SR 311.0
+
+Cudesch da procedura civila
+
 Art. 189
+
+272
 
 Expertisa da cumpromiss
 
@@ -3005,20 +3221,20 @@ c.
 l’expertisa da cumpromiss è vegnida redigida senza favurisar ina partida e
 n’è evidentamain betg faussa.
 
-6. secziun: Infurmaziun en scrit
+6. secziun
+
+Infurmaziun en scrit
+
 Art. 190
 1 La dretgira po dumandar infurmaziuns en scrit dals uffizis.
 2 Ella po dumandar infurmaziuns en scrit da persunas privatas, sch’i na para betg
 
 dad esser necessari d’interrogar perditgas.
 
-42
+7. secziun
 
-Cudesch da procedura civila
+Interrogaziun da las partidas e deposiziun da cumprova
 
-272
-
-7. secziun: Interrogaziun da las partidas e deposiziun da cumprova
 Art. 191
 
 Interrogaziun da las partidas
@@ -3039,7 +3255,18 @@ Deposiziun da cumprova
 partidas da dar pled e fatg.
 2 Avant che dar pled e fatg vegnan las partidas admonidas da dir la vardad e rendidas
 
-attentas a las consequenzas penalas d’ina faussa deposiziun (art. 306 CP47).
+attentas a las consequenzas penalas d’ina faussa deposiziun (art. 306 CP59).
+
+59
+
+SR 311.0
+
+43
+
+272
+
+Giurisdicziun civila
+
 Art. 193
 
 Protocol
@@ -3047,13 +3274,16 @@ Protocol
 Per protocollar l’interrogaziun da las partidas e la deposiziun da cumprova vala
 l’artitgel 176 confurm al senn.
 
-11. titel: Assistenza giudiziala tranter dretgiras svizras
+11. titel
+
+Assistenza giudiziala tranter dretgiras svizras
+
 Art. 194
 
 Princip
 
 1 Las dretgiras èn obligadas da prestar assistenza giudiziala ina a l’autra.
-2 Ellas communitgeschan directamain ina cun l’autra48.
+2 Ellas communitgeschan directamain ina cun l’autra60.
 
 Art. 195
 
@@ -3073,22 +3303,14 @@ po vegnir redigida en la lingua uffiziala dal chantun petent u dal chantun duman
 davart las uras da l’act processual.
 3 La dretgira dumandada po pretender ina indemnisaziun per sias expensas.
 
-47
-48
+2. part
+1. titel
+1. chapitel
 
-CS 311.0
-L’autoritad giudiziala svizra cumpetenta tut tenor il lieu per dumondas d’assistenza
-giudiziala pon ins eruir sin la pagina d’internet www.elorge.admin.ch.
+Disposiziuns spezialas
+Emprova da mediaziun
+Champ d’applicaziun ed autoritad da mediaziun
 
-43
-
-272
-
-Giurisdicziun civila
-
-2. part: Disposiziuns spezialas
-1. titel: Emprova da mediaziun
-1. chapitel: Champ d’applicaziun ed autoritad da mediaziun
 Art. 197
 
 Princip
@@ -3100,6 +3322,11 @@ Art. 198
 Excepziuns
 
 La procedura da mediaziun scroda:
+
+60
+
+44
+
 a.
 
 en la procedura summarica;
@@ -3108,6 +3335,15 @@ b.
 
 en cas da plants davart il stadi civil d’ina persuna;
 
+L’autoritad giudiziala svizra cumpetenta tut tenor il lieu per dumondas d’assistenza
+giudiziala pon ins eruir sin la pagina d’internet www.elorge.admin.ch.
+
+Cudesch da procedura civila
+
+272
+
+bbis.61 en cas da plants davart il mantegniment da l’uffant e davart ulteriuras dumondas concernent ils uffants, sch’in genitur ha appellà a l’autoritad per la
+protecziun d’uffants avant il plant (art. 298b e 298d CCS62);
 c.
 
 en la procedura da divorzi;
@@ -3118,13 +3354,13 @@ en la procedura per schliar il partenadi registrà;
 
 e.
 
-en cas da plants concernent la LSC49:
+en cas da plants concernent la LSC63:
 1. plant sin abgiudicaziun dal debit (art. 83 al. 2 LSC),
 2. plant da constataziun (art. 85a LSC),
 3. plant d’opposiziun (art. 106 fin 109 LSC),
 4. plant da participaziun (art. 111 LSC),
 5. plant sin revendicaziun da terzas persunas e sin revendicaziun da la
-massa (art. 242 LSC)
+massa (art. 242 LSC),
 6. plant da collocaziun (art. 148 e 250 LSC),
 7. plant sin constataziun d’ina nova facultad (art. 265a LSC),
 8. plant sin restituziun d’objects da retenziun (art. 284 LEF);
@@ -3152,10 +3388,6 @@ Renunzia a la procedura da mediaziun
 francs pon las partidas renunziar cuminaivlamain da far la procedura da mediaziun.
 2 La partida che porta plant po renunziar da sia vart a la procedura da mediaziun:
 
-49
-
-44
-
 a.
 
 sche la partida accusada ha sia sedia u ses domicil a l’exteriur;
@@ -3164,15 +3396,9 @@ b.
 
 sch’il lieu da dimora da la partida accusada n’è betg enconuschent;
 
-CS 281.1
-
-Cudesch da procedura civila
-
 c.
 
-272
-
-en dispitas tenor la Lescha d’egualitad dals 24 da mars 199550.
+en dispitas tenor la Lescha d’egualitad dals 24 da mars 199564.
 
 Art. 200
 
@@ -3181,12 +3407,29 @@ Autoritads da mediaziun pariteticas
 1 En cas da dispitas che resultan tras la locaziun e tras la fittanza da localitads d’abi-
 
 tar e da fatschenta sa cumpona l’autoritad da mediaziun d’in parsura e d’ina represchentanza paritetica.
-2 En
 
-cas da dispitas tenor la Lescha d’egualitad dals 24 mars 199551 consista
+61
+62
+63
+64
+
+Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+SR 210
+SR 281.1
+SR 151.1
+
+45
+
+272
+
+Giurisdicziun civila
+
+2 En cas da dispitas tenor la Lescha d’egualitad dals 24 mars 199565 consista
 l’autoritad da mediaziun d’in parsura e d’ina represchentanza paritetica da la vart dal
 patrun e da la vart da la persuna emploiada sco er dal sectur public e dal sectur
 privat; las schlattainas ston esser represchentadas en moda paritetica.
+
 Art. 201
 
 Incumbensas da l’autoritad da mediaziun
@@ -3200,7 +3443,10 @@ la procedura.
 
 segliaziun per dumondas da dretg.
 
-2. chapitel: Procedura da mediaziun
+2. chapitel
+
+Procedura da mediaziun
+
 Art. 202
 
 Iniziaziun
@@ -3227,18 +3473,6 @@ lura suenter che la correspundenza è terminada.
 2 L’autoritad da mediaziun prenda invista d’eventuals documents e po far ina inspec-
 
 ziun. Uschenavant ch’ina proposta da sentenzia tenor l’artitgel 210 u ina decisiun
-50
-51
-
-CS 151.1
-CS 151.1
-
-45
-
-272
-
-Giurisdicziun civila
-
 tenor l’artitgel 212 vegn en dumonda, po ella er examinar las ulteriuras cumprovas,
 sche quai na retardescha betg essenzialmain la procedura.
 3 La tractativa n’è betg publica. En las fatschentas tenor l’artitgel 200 po l’autoritad
@@ -3248,7 +3482,17 @@ public.
 4 Cun il consentiment da las partidas po l’autoritad da mediaziun far ulteriuras trac-
 
 tativas. La procedura sto vegnir terminada il pli tard suenter 12 mais.
+65
+
+46
+
+SR 151.1
+
+Cudesch da procedura civila
+
 Art. 204
+
+272
 
 Preschientscha persunala
 
@@ -3305,11 +3549,8 @@ Custs da la procedura da mediaziun
 1 Ils custs da la procedura da mediaziun vegnan adossads a la partida accusanta:
 
 a.
-46
 
 sch’ella retira la dumonda da mediaziun;
-
-Cudesch da procedura civila
 
 b.
 
@@ -3319,11 +3560,18 @@ c.
 
 sche la permissiun da purtar plant vegn concedida.
 
-272
-
 2 Sch’il plant vegn inoltrà, vegnan ils custs adossads a la chaussa principala.
 
-3. chapitel: Cunvegna e permissiun da purtar plant
+47
+
+272
+
+Giurisdicziun civila
+
+3. chapitel
+
+Cunvegna e permissiun da purtar plant
+
 Art. 208
 
 Consens da las partidas
@@ -3388,30 +3636,37 @@ d’inoltrar il plant a la dretgira.
 tar e da fatschenta sco er tras la fittanza agricula importa il termin da purtar plant 30
 dis. Resalvads restan ulteriurs termins legals spezials e giuridics per purtar plant.
 
-4. chapitel: Proposta da sentenzia e decisiun
+4. chapitel
+
+Proposta da sentenzia e decisiun
+
 Art. 210
 
 Proposta da sentenzia
 
 1 L’autoritad da mediaziun po proponer ina sentenzia a las partidas en:
 
-47
+66
 
-272
-
-Giurisdicziun civila
+48
 
 a.
 
-dispitas tenor la Lescha d’egualitad dals 24 da mars 199552.
+dispitas tenor la Lescha d’egualitad dals 24 da mars 199566.
 
 b.
 
 dispitas che resultan tras la locaziun e tras la fittanza da locals d’abitar e da
 fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il
+
+SR 151.1
+
+Cudesch da procedura civila
+
+272
+
 deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da
 locaziun e da fittanza abusivs, la protecziun cunter la desditga u la prolungaziun da la relaziun da locaziun e da fittanza;
-
 c.
 
 las ulteriuras dispitas dal dretg patrimonial fin ad ina valur en dispita da
@@ -3440,7 +3695,6 @@ b.
 en ils ulteriurs cas: a la partida accusanta.
 
 3 Sch’il plant en las fatschentas tenor l’artitgel 210 alinea 1 litera b na vegn betg
-
 inoltrà a temp, vala la proposta da sentenzia sco renconuschida ed ella ha l’effect
 d’ina decisiun legalmain valaivla.
 4 En la proposta da sentenzia ston las partidas vegnir rendidas attentas als effects
@@ -3455,7 +3709,10 @@ Decisiun
 l’autoritad da mediaziun, sche la partida accusanta fa ina proposta correspundenta.
 2 La procedura vegn fatga a bucca.
 
-2. titel: Mediaziun extragiudiziala
+2. titel
+
+Mediaziun extragiudiziala
+
 Art. 213
 
 Mediaziun extragiudiziala empè d’ina procedura da mediaziun
@@ -3466,17 +3723,6 @@ d’ina procedura da mediaziun.
 2 La proposta sto vegnir fatga en la dumonda da mediaziun u a la tractativa da me-
 
 diaziun.
-
-52
-
-48
-
-CS 151.1
-
-Cudesch da procedura civila
-
-272
-
 3 Sch’ina
 
 partida communitgescha a l’autoritad da mediaziun che la mediaziun
@@ -3486,6 +3732,13 @@ Art. 214
 Mediaziun extragiudiziala en la procedura da decisiun
 
 1 La dretgira po adina recumandar a las partidas da far ina mediaziun extragiudiziala.
+
+49
+
+272
+
+Giurisdicziun civila
+
 2 Las partidas pon adina proponer cuminaivlamain a la dretgira da conceder ad ellas
 
 ina mediaziun extragiudiziala.
@@ -3519,9 +3772,9 @@ Art. 218
 Custs da la mediaziun extragiudiziala
 
 1 Las partidas portan ils custs da la mediaziun extragiudiziala.
-2 En fatschentas dal dretg dals uffants che na concernan betg il dretg patrimonial han
+2 En fatschentas dal dretg dals uffants han las partidas il dretg sin ina mediaziun
 
-las partidas il dretg sin ina mediaziun extragiudiziala gratuita, sche:
+extragiudiziala gratuita, sche:67
 a.
 
 ils meds finanzials necessaris las mancan;
@@ -3532,19 +3785,31 @@ la dretgira recumonda da far ina mediaziun extragiudiziala.
 
 3 Il dretg chantunal po prevair ulteriuras reducziuns dals custs.
 
-49
+3. titel
+1. chapitel
 
-272
+Procedura ordinaria
+Champ d’applicaziun
 
-Giurisdicziun civila
-
-3. titel: Procedura ordinaria
-1. chapitel: Champ d’applicaziun
 Art. 219
 Las disposiziuns da quest titel valan per la procedura ordinaria sco er – confurm al
 senn – per tut las autras proceduras, nun che questa lescha disponia insatge auter.
 
-2. chapitel: Correspundenza e preparaziun da la tractativa principala
+67
+
+50
+
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+
+Cudesch da procedura civila
+
+272
+
+2. chapitel
+
+Correspundenza e preparaziun da la tractativa principala
+
 Art. 220
 
 Cumenzament
@@ -3616,13 +3881,7 @@ renconuschidas u refusadas.
 singulas dumondas u a singulas pretensiuns giuridicas (art. 125).
 4 Ella trametta la resposta al plant a la partida accusanta.
 
-50
-
-Cudesch da procedura civila
-
 Art. 223
-
-272
 
 Resposta al plant negligida
 
@@ -3632,6 +3891,13 @@ dretgira ina curta prolungaziun dal termin.
 2 Sche quest termin scada senza ch’el saja vegnì duvrà, prenda la dretgira ina deci-
 
 siun finala, premess che la fatschenta saja madira per la sentenzia. Cas cuntrari citescha ella las partidas a la tractativa principala.
+
+51
+
+272
+
+Giurisdicziun civila
+
 Art. 224
 
 Cuntraplant
@@ -3685,13 +3951,10 @@ tgira, sto quella transferir il process a la dretgira che ha ina cumpetenza mate
 auta.
 3 Igl è adina pussaivel da limitar il plant; la dretgira appellada resta cumpetenta.
 
-51
+3. chapitel
 
-272
+Tractativa principala
 
-Giurisdicziun civila
-
-3. chapitel: Tractativa principala
 Art. 228
 
 Emprims pleds da las partidas
@@ -3701,7 +3964,13 @@ Emprims pleds da las partidas
 motiveschan.
 2 La dretgira dat la pussaivladad da far ina replica e da far ina duplica.
 
+52
+
+Cudesch da procedura civila
+
 Art. 229
+
+272
 
 Novs fatgs e novas cumprovas
 
@@ -3760,13 +4029,7 @@ pled.
 2 Las partidas pon renunziar cuminaivlamain als pleds finals orals e pretender d’inol-
 
 trar en scrit ils pleds da las partidas. La dretgira fixescha in termin per quai.
-52
-
-Cudesch da procedura civila
-
 Art. 233
-
-272
 
 Renunzia a la tractativa principala
 
@@ -3778,6 +4041,12 @@ Negligientscha a la tractativa principala
 1 En cas d’ina negligientscha d’ina partida, resguarda la dretgira las inoltraziuns
 
 ch’èn vegnidas fatgas a norma da questa lescha. Dal rest po ella basar sia decisiun –
+53
+
+272
+
+Giurisdicziun civila
+
 cun resalva da l’artitgel 153 – sin las actas sco er sin ils motivs e sin ils arguments
 da la partida preschenta.
 2 En cas d’ina negligientscha da tuttas duas partidas vegn la procedura annullada
@@ -3785,7 +4054,10 @@ da la partida preschenta.
 pervia da mancanza d’object. Ils custs da dretgira vegnan adossads a las partidas
 mintgamai per la mesadad.
 
-4. chapitel: Protocol
+4. chapitel
+
+Protocol
+
 Art. 235
 1 La dretgira fa in protocol da mintga tractativa. Quel cuntegna en spezial:
 
@@ -3821,7 +4093,10 @@ Supplementarmain pon ellas vegnir registradas sin bindel magnetic, sin video u c
 auters meds tecnics adattads.
 3 Davart las dumondas per curreger il protocol decida la dretgira.
 
-5. chapitel: Decisiun
+5. chapitel
+
+Decisiun
+
 Art. 236
 
 Decisiun finala
@@ -3831,12 +4106,6 @@ Decisiun finala
 tras ina decisiun da betg entrar en chaussa.
 2 La dretgira giuditgescha sin basa d’ina decisiun da maioritad.
 3 Sin proposta da la partida gudagnanta decretescha ella mesiras d’execuziun.
-
-53
-
-272
-
-Giurisdicziun civila
 
 Art. 237
 
@@ -3850,7 +4119,13 @@ u da custs.
 2 La decisiun intermediara sto vegnir contestada en moda independenta; ina conte-
 
 staziun posteriura ensemen cun la decisiun finala è exclusa.
+54
+
+Cudesch da procedura civila
+
 Art. 238
+
+272
 
 Cuntegn
 
@@ -3910,24 +4185,18 @@ quai entaifer 10 dis suenter la communicaziun da la decisiun. Sch’i na vegn be
 u tras recurs.
 3 Resalvadas restan las disposiziuns da la Lescha federala dals 17 da zercladur
 
-200553 davart il Tribunal federal concernent la communicaziun da decisiuns, cunter
+200568 davart il Tribunal federal concernent la communicaziun da decisiuns, cunter
 las qualas i po vegnir recurrì tar il Tribunal federal.
 Art. 240
 
 Communicaziun e publicaziun da la sentenzia
 
 Sche la lescha prevesa quai u sche quai serva a l’execuziun, vegn la decisiun communitgada ad autoritads u a terzas persunas pertutgadas ubain publitgada.
-53
 
-54
+6. chapitel
 
-CS 173.110
+Terminaziun da la procedura senza decisiun
 
-Cudesch da procedura civila
-
-272
-
-6. chapitel: Terminaziun da la procedura senza decisiun
 Art. 241
 
 Accord, acceptanza dal plant, retratga dal plant
@@ -3935,6 +4204,17 @@ Accord, acceptanza dal plant, retratga dal plant
 1 Sch’i vegn dà a protocol davant dretgira in accord, in’acceptanza dal plant u ina
 
 retratga dal plant, ston las partidas suttascriver il protocol.
+
+68
+
+SR 173.110
+
+55
+
+272
+
+Giurisdicziun civila
+
 2 In accord, in’acceptanza dal plant u ina retratga dal plant correspundan ad ina
 
 decisiun legalmain valaivla.
@@ -3947,7 +4227,10 @@ Ina procedura che ha pers ses object per auters motivs
 Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella
 annullada.
 
-4. titel: Procedura simplifitgada
+4. titel
+
+Procedura simplifitgada
+
 Art. 243
 
 Champ d’applicaziun
@@ -3957,20 +4240,14 @@ Champ d’applicaziun
 en dispita da 30 000 francs.
 2 Ella vala senza resguardar la valur en dispita per dispitas:
 
-54
-55
-56
-57
-58
-
 a.
 
-tenor la Lescha d’egualitad dals 24 da mars 199554;
+tenor la Lescha d’egualitad dals 24 da mars 199569;
 
 b.
 
 pervia da violenza, pervia da smanatschas u pervia da persecuziuns tenor
-l’artitgel 28b CCS55;
+l’artitgel 28b CCS70;
 
 c.
 
@@ -3980,29 +4257,17 @@ locaziun e da fittanza abusivs, la protecziun cunter la desditga u la prolungazi
 
 d.
 
-per far valair il dretg d’infurmaziun tenor la Lescha federala dals 19 da zercladur 199256 davart la protecziun da datas;
+per far valair il dretg d’infurmaziun tenor la Lescha federala dals 19 da zercladur 199271 davart la protecziun da datas;
 
 e.
 
-tenor la Lescha da participaziun dals 17 da december 199357;
+tenor la Lescha da participaziun dals 17 da december 199372;
 
 f.
 
 che resultan tras assicuranzas supplementaras a l’assicuranza da malsaunas
-sociala tenor la Lescha federala dals 18 da mars 199458 davart l’assicuranza
+sociala tenor la Lescha federala dals 18 da mars 199473 davart l’assicuranza
 da malsauns.
-
-CS 151.1
-CS 210
-CS 235.1
-CS 822.14
-CS 832.10
-
-55
-
-272
-
-Giurisdicziun civila
 
 3 Ella na vegn betg applitgada per dispitas davant l’unica instanza chantunala tenor
 
@@ -4015,8 +4280,22 @@ Plant simplifitgà
 
 la dretgira. El cuntegna:
 a.
+69
+70
+71
+72
+73
+
+56
 
 la denominaziun da las partidas;
+SR 151.1
+SR 210
+SR 235.1
+SR 822.14
+SR 832.10
+
+Cudesch da procedura civila
 
 b.
 
@@ -4033,6 +4312,8 @@ sche necessari l’indicaziun da la valur en dispita;
 e.
 
 la data e la suttascripziun.
+
+272
 
 2 Ina motivaziun dal plant n’è betg necessaria.
 3 Sco agiuntas ston vegnir inoltrads:
@@ -4078,8 +4359,6 @@ Constataziun dals fatgs
 teschian indicaziuns nunsuffizientas concernent ils fatgs e designeschian las cumprovas.
 2 La dretgira constatescha d’uffizi ils fatgs:
 
-56
-
 a.
 
 en las fatschentas tenor l’artitgel 243 alinea 2;
@@ -4087,20 +4366,22 @@ en las fatschentas tenor l’artitgel 243 alinea 2;
 b.
 
 fin ad ina valur en dispita da 30 000 francs:
+1. en las ulteriuras dispitas che resultan tras la locaziun e tras la fittanza da
+locals d’abitar e da fatschenta sco er tras la fittanza agricula,
+2. en las ulteriuras dispitas dal dretg da lavur.
 
-Cudesch da procedura civila
-
-1.
-2.
+57
 
 272
 
-en las ulteriuras dispitas che resultan tras la locaziun e tras la fittanza da
-locals d’abitar e da fatschenta sco er tras la fittanza agricula,
-en las ulteriuras dispitas dal dretg da lavur.
+Giurisdicziun civila
 
-5. titel: Procedura summarica
-1. chapitel: Champ d’applicaziun
+5. titel
+1. chapitel
+
+Procedura summarica
+Champ d’applicaziun
+
 Art. 248
 
 Princip
@@ -4131,20 +4412,20 @@ Art. 249
 Cudesch civil svizzer
 
 La procedura summarica vala en spezial per las suandantas fatschentas:
-a.59 dretg da persunas:
+a.74 dretg da persunas:
 1. la fixaziun d’in termin per approvar fatschentas giuridicas d’ina persuna
 minorenna u d’ina persuna che stat sut curatella cumplessiva (art. 19a
-CCS),
+CCS75),
 2. il dretg da far ina replica (art. 28l CCS),
 3. la decleranza da spariziun (art. 35 fin 38 CCS),
 4. la correctura d’ina inscripziun en il register da stadi civil (art. 42 CCS);
+b.76 …
 
-59
-60
+74
+75
+76
 
-b.
-
-…60
+58
 
 c.
 
@@ -4159,24 +4440,23 @@ d.
 dretgs reals:
 1. las mesiras per mantegnair la valur e l’utilitad da la chaussa en cas da
 cumproprietad (art. 647 al. 2 cifra 1 CCS),
+2. l’inscripziun da dretgs reals vi da bains immobigliars en cas d’in acquist tras giudida extraordinari (art. 662 CCS),
+3. l’aboliziun dal dretg da far protesta cunter las disposiziuns davart in
+plaun (art. 712c al. 3 CCS),
 
-Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schaner 2013 (CULF 2010 1739;
-Fegl uffizial federal 2006 7221; CULF 2011 725; Fegl uffizial federal 2006 7001)
-Abolì tras l’agiunta 2 cifra 3, en vigur dapi il 1. da schaner 2013 (CULF 2010 1739; Fegl
-uffizial federal 2006 7221; CULF 2011 725; Fegl uffizial federal 2006 7001)
+Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739;
+BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+SR 210
+Abolì tras l’agiunta 2 cifra 3, cun effect dapi il 1. da schan. 2013 (AS 2010 1739;
+BBl 2006 7221; AS 2011 725; BBl 2006 7001).
 
-57
+Cudesch da procedura civila
 
 272
 
-Giurisdicziun civila
+4.
 
-2.
-
-l’inscripziun da dretgs reals vi da bains immobigliars en cas d’in acquist tras giudida extraordinari (art. 662 CCS),
-3. l’aboliziun dal dretg da far protesta cunter las disposiziuns davart in
-plaun (art. 712c al. 3 CCS),
-4. la nominaziun e la revocaziun da l’administratur en cas d’ina proprietad
+la nominaziun e la revocaziun da l’administratur en cas d’ina proprietad
 en condomini (art. 712q e 712r CCS),
 5. l’inscripziun provisorica da dretgs da pegn legals (art. 712i, 779d, 779k
 ed 837 fin 839 CCS),
@@ -4186,9 +4466,9 @@ la retratga dal possess (art. 760 e 762 CCS),
 (art. 766 CCS),
 8. las mesiras a favur dal creditur da pegn per garantir il pegn immobigliar
 (art. 808 al. 1 e 2 sco er art. 809 fin 811 CCS),
-9.61 l’ordinaziun davart la represchentanza en cas d’ina brev ipotecara
+9.77 l’ordinaziun davart la represchentanza en cas d’ina brev ipotecara
 (art. 850 al. 3 CCS),
-10.62 l’annullaziun d’ina brev ipotecara (art. 856 e 865 CCS),
+10.78l’annullaziun d’ina brev ipotecara (art. 856 e 865 CCS),
 11. la prenotaziun da restricziuns dal dretg da disponer ed inscripziuns
 provisoricas en il register funsil en cas da dispita (art. 960 al. 1 cifra 1,
 961 al. 1 cifra 1 e 966 al. 2 CCS).
@@ -4198,43 +4478,49 @@ Dretg d’obligaziuns
 
 La procedura summarica vala en spezial per las suandantas fatschentas:
 
-61
+77
 
-62
+78
 
-63
-64
-
-58
+79
+80
 
 a.
 
 part generala:
-1. il deposit tar la dretgira d’in plainpudair extinguì (art. 36 al. 1 DO63),
+1. il deposit tar la dretgira d’in plainpudair extinguì (art. 36 al. 1 DO79),
 2. la fixaziun d’in termin adequat per la garanzia (art. 83 al. 2 DO),
-3. il deposit e la vendita da la chaussa debitada en cas d’in retard dal creditur (art. 92 al. 2 e 93 al. 2 DO),
+3. il deposit e la vendita da la chaussa debitada en cas d’in retard dal
+creditur (art. 92 al. 2 e 93 al. 2 DO),
 4. l’autorisaziun da far la prestaziun (art. 98 DO),
-5. la fixaziun d’in termin per ademplir il contract (art. 107 al. 164 DO),
-6. il deposit d’ina summa dispitaivla (art. 168 al. 1 DO),
+5. la fixaziun d’in termin per ademplir il contract (art. 107 al. 180 DO),
+6. il deposit d’ina summa dispitaivla (art. 168 al. 1 DO);
 
 b.
 
 singulas relaziuns contractualas:
+1. la designaziun d’in expert per la controlla posteriura dal resultat da la
+fatschenta u dal rendaquint da provisiun (art. 322a al. 2 e 322c al. 2
+DO),
+2. la fixaziun d’in termin per prestar ina garanzia, sch’il salari è periclità
+(art. 337a DO),
 
-Versiun tenor la cifra II 3 da la LF dals 11 da december 2009 (brev ipotecara registrada
-ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schaner 2012
-(CULF 2011 4637; Fegl uffizial federal 2007 5283)
-Versiun tenor la cifra II 3 da la LF dals 11 da december 2009 (brev ipotecara registrada
-ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schaner 2012
-(CULF 2011 4637; Fegl uffizial federal 2007 5283)
-CS 220
-Rectifitgà da la cumissiun da redacziun da l’Assamblea federala
-(art. 58 al. 1 LParl – CS 171.10)
+Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada
+ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012
+(AS 2011 4637; BBl 2007 5283).
+Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada
+ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012
+(AS 2011 4637; BBl 2007 5283).
+SR 220
+Rectifitgà da la cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
+SR 171.10).
 
-Cudesch da procedura civila
+59
 
-1.
-2.
+272
+
+Giurisdicziun civila
+
 3.
 4.
 5.
@@ -4244,54 +4530,51 @@ Cudesch da procedura civila
 9.
 c.
 
-272
+81
 
-la designaziun d’in expert per la controlla posteriura dal resultat da la
-fatschenta u dal rendaquint da provisiun (art. 322a al. 2 e 322c al. 2
-DO),
-la fixaziun d’in termin per prestar ina garanzia, sch’il salari è periclità
-(art. 337a DO),
+60
+
 la fixaziun d’in termin en cas d’ina execuziun da la lavur cuntraria al
 contract (art. 366 al. 2 DO),
 la designaziun d’in expert per examinar l’ovra (art. 367 DO),
 la fixaziun d’in termin per ina nova ediziun d’ina ovra litterara u artistica (art. 383 al. 3 DO),
-la restituziun da la chaussa depositada a chaschun d’in sequester (art.
-480 DO),
+la restituziun da la chaussa depositada a chaschun d’in sequester
+(art. 480 DO),
 il giudicament da la garanzia dal pegn immobigliar en cas d’ina garanzia solidarica (art. 496 al. 2 DO),
 la suspensiun da la scussiun cunter il garant en cas da prestaziuns da garanzias realas (art. 501 al. 2 DO),
 la segirezza dal debitur principal e la liberaziun da la garanzia (art. 506
 DO);
 
 dretg da societads:
-1. la retratga provisorica da l’autorisaziun da represchentanza (art. 565 al.
-2, 603 e 767 al. 1 DO)
-2. la designaziun da la represchentanza cuminaivla (art. 690 al. 1, 764 al.
-2, 792 cifra 1 ed 847 al. 4 DO),
-3. la nominaziun, la revocaziun ed il remplazzament da liquidaturs (art.
-583 al. 2, 619, 740, 741, 770, 826 al. 2 e 913 DO),
+1. la retratga provisorica da l’autorisaziun da represchentanza (art. 565
+al. 2, 603 e 767 al. 1 DO),
+2. la designaziun da la represchentanza cuminaivla (art. 690 al. 1, 764
+al. 2, 792 cifra 1 ed 847 al. 4 DO),
+3. la nominaziun, la revocaziun ed il remplazzament da liquidaturs
+(art. 583 al. 2, 619, 740, 741, 770, 826 al. 2 e 913 DO),
 4. la vendita per in pretsch da cumpra global ed il gener da l’alienaziun da
 bains immobigliars (art. 585 al. 3 e 619 DO),
 5. la designaziun da l’expert per controllar il quint da gudogn e da perdita
 sco er la bilantscha da la societad commanditara (art. 600 al. 3 DO),
 6. la fixaziun d’in termin en cas d’in dumber nunsuffizient da commembers u en cas ch’ils organs necessaris mancan (art. 731b, 819 e 908
 DO),
-7. l’ordinaziun da dar infurmaziuns als acziunaris ed als crediturs d’ina societad anonima, als commembers d’ina societad cun responsabladad limitada ed als associads (art. 697 al. 4, 697h al. 2, 802 al. 4 ed 857 al. 3
-DO),
+7. l’ordinaziun da dar infurmaziuns als acziunaris ed als crediturs d’ina societad anonima, als commembers d’ina societad cun responsabladad limitada ed als associads (art. 697 al. 4, 697h al. 281, 802 al. 4 ed 857
+al. 3 DO),
 8. la controlla speziala tar la societad anonima (art. 697a fin 697g DO),
 9. la convocaziun da la radunanza generala d’ina societad anonima u d’ina
 associaziun, la tractandaziun d’in object da la tractativa e la convocaziun
 da la radunanza dals associads d’ina societad cun responsabladad limitada
 (art. 699 al. 4, 805 al. 5 cifra 2 ed 881 al. 3 DO),
-
-59
-
-272
-
-Giurisdicziun civila
-
 10. la designaziun d’ina represchentanza da la societad u da l’associaziun,
 sche conclus da la radunanza generala vegnan contestads da l’administraziun (art. 706a al. 2, 808c ed 891 al. 1 DO),
 11. la nominaziun e la revocaziun dal post da revisiun (art. 731b DO),
+
+Quest art. è abolì. Vesair ussa: art. 958e al. 2 DO.
+
+Cudesch da procedura civila
+
+272
+
 12. il deposit d’imports pretendids en cas d’ina liquidaziun (art. 744, 770,
 826 al. 2 e 913 DO),
 13. la revocaziun da l’administraziun e dal post da controlla da l’associaziun (art. 890 al. 2 DO);
@@ -4318,7 +4601,7 @@ dretgira da concurs, da la dretgira d’arrest e da la dretgira da moratori;
 
 b.
 
-la permissiun da l’opposiziun posteriura (art. 77 al. 3 LSC65) e da l’opposiziun en la scussiun da cambialas (art. 181 LSC);
+la permissiun da l’opposiziun posteriura (art. 77 al. 3 LSC82) e da l’opposiziun en la scussiun da cambialas (art. 181 LSC);
 
 c.
 
@@ -4332,7 +4615,10 @@ e.
 
 l’ordinaziun da la separaziun dals bains (art. 68b LSC).
 
-2. chapitel: Procedura e decisiun
+2. chapitel
+
+Procedura e decisiun
+
 Art. 252
 
 Dumonda
@@ -4341,24 +4627,24 @@ Dumonda
 2 La dumonda sto vegnir fatga en las furmas tenor l’artitgel 130; en cas simpels u en
 
 cas urgents po ella vegnir dada a protocol a bucca davant dretgira.
-
-65
-
-60
-
-CS 281.1
-
-Cudesch da procedura civila
-
 Art. 253
-
-272
 
 Posiziun
 
 Sche la dumonda na para betg dad esser evidentamain inadmissibla u evidentamain
 nunmotivada, dat la dretgira a la cuntrapartida la pussaivladad da prender posiziun a
 bucca u en scrit.
+
+82
+
+SR 281.1
+
+61
+
+272
+
+Giurisdicziun civila
+
 Art. 254
 
 Cumprovas
@@ -4403,7 +4689,10 @@ questa lescha disponia insatge auter.
 betg stada correcta, po ella vegnir abolida u midada d’uffizi u sin proposta, nun che
 questa lescha u la segirezza giuridica s’opponian a quai.
 
-3. chapitel: Protecziun giuridica en cas clers
+3. chapitel
+
+Protecziun giuridica en cas clers
+
 Art. 257
 1 La dretgira conceda ina protecziun giuridica en la procedura summarica, sche:
 
@@ -4422,13 +4711,10 @@ uffiziala.
 
 betg en la dumonda.
 
-61
+4. chapitel
 
-272
+Scumond giudizial
 
-Giurisdicziun civila
-
-4. chapitel: Scumond giudizial
 Art. 258
 
 Princip
@@ -4437,6 +4723,12 @@ Princip
 
 ch’ella scumondia mintga disturbi dal possess e ch’ina cuntravenziun vegnia chastiada, sin denunzia, cun ina multa da fin 2000 francs. Quest scumond po esser fixà
 per in temp limità u per in temp illimità.
+62
+
+Cudesch da procedura civila
+
+272
+
 2 Il petent sto cumprovar ses dretg real cun documents e sto far valair vardaivlamain
 
 ch’in disturbi exista u smanatscha.
@@ -4456,8 +4748,12 @@ na sto betg vegnir motivada.
 2 La protesta fa ch’il scumond na vala betg per la persuna che ha fatg la protesta. Per
 far valair il scumond stoi vegnir purtà plant davant dretgira.
 
-5. chapitel: Mesiras preventivas e document da protecziun
-1. secziun: Mesiras preventivas
+5. chapitel
+1. secziun
+
+Mesiras preventivas e document da protecziun
+Mesiras preventivas
+
 Art. 261
 
 Princip
@@ -4483,9 +4779,6 @@ Cuntegn
 
 Ina mesira preventiva po esser mintga ordinaziun giudiziala ch’è adattada da gidar
 ad evitar il dischavantatg smanatschant, en spezial:
-
-62
-
 a.
 
 in scumond;
@@ -4498,8 +4791,6 @@ c.
 
 ina instrucziun ad in uffizi da registraziun u ad ina terza persuna;
 
-Cudesch da procedura civila
-
 d.
 
 ina prestaziun materiala;
@@ -4508,9 +4799,13 @@ e.
 
 il pajament d’in import da daners en ils cas fixads da la lescha.
 
-Art. 263
+63
 
 272
+
+Giurisdicziun civila
+
+Art. 263
 
 Mesiras avant la litispendenza
 
@@ -4570,13 +4865,14 @@ Execuziun
 
 La dretgira che ordinescha la mesira preventiva prenda er las mesiras d’execuziun
 necessarias.
-63
 
-272
+64
 
-Giurisdicziun civila
+Cudesch da procedura civila
 
 Art. 268
+
+272
 
 Midada ed aboliziun
 
@@ -4594,25 +4890,28 @@ Resalva
 Resalvadas restan las disposiziuns:
 a.
 
-da la LSC66 concernent mesiras da segirezza tar l’execuziun da pretensiuns
+da la LSC83 concernent mesiras da segirezza tar l’execuziun da pretensiuns
 en daners;
 
 b.
 
-dal CCS67 concernent las disposiziuns da garanzia dal dretg d’ierta;
+dal CCS84 concernent las disposiziuns da garanzia dal dretg d’ierta;
 
 c.
 
-da la Lescha da patentas dals 25 da zercladur 195468 concernent il plant sin
+da la Lescha da patentas dals 25 da zercladur 195485 concernent il plant sin
 concessiun da la licenza.
 
-2. secziun: Document da protecziun
+2. secziun
+
+Document da protecziun
+
 Art. 270
 1 Tgi che ha motiv da supponer ch’i vegnia pretendì – senza al tadlar ordavant –
 
-d’ordinar ina mesira superprovisorica, in arrest tenor ils artitgels 271 fin 281 LSC69
+d’ordinar ina mesira superprovisorica, in arrest tenor ils artitgels 271 fin 281 LSC86
 u in’autra mesira cunter el, po preschentar preventivamain ses puntg da vista en in
-document da protecziun.70
+document da protecziun.87
 2 Il document da protecziun vegn communitgà a la cuntrapartida mo, sche quella
 
 iniziescha la procedura correspundenta.
@@ -4620,36 +4919,41 @@ iniziescha la procedura correspundenta.
 
 vegnì inoltrà.
 
-6. titel: Proceduras spezialas dal dretg matrimonial
-1. chapitel: Fatschentas da la procedura summarica
+6. titel
+1. chapitel
+
+Proceduras spezialas dal dretg matrimonial
+Fatschentas da la procedura summarica
+
 Art. 271
 
 Champ d’applicaziun
 
 La procedura summarica po vegnir applitgada – cun resalva dals artitgels 272 e 273
 – per mesiras per proteger la cuminanza conjugala, en spezial per:
-66
-67
-68
-69
-70
+83
+84
+85
+86
+87
 
-64
+SR 281.1
+SR 210
+SR 232.14
+SR 281.1
+Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun
+da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601;
+BBl 2009 1777).
 
-CS 281.1
-CS 210
-CS 232.14
-CS 281.1
-Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da december 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schaner 2011 (CULF 2010 5601;
-Fegl uffizial federal 2009 1777)
-
-Cudesch da procedura civila
+65
 
 272
 
+Giurisdicziun civila
+
 a.
 
-las mesiras tenor ils artitgels 172 fin 179 CCS71;
+las mesiras tenor ils artitgels 172 fin 179 CCS88;
 
 b.
 
@@ -4658,8 +4962,8 @@ conjugala (art. 166 al. 2 cifra 1 CCS);
 
 c.
 
-l’autorisaziun d’in conjugal da disponer da l’abitaziun da la famiglia (art.
-169 al. 2 CCS);
+l’autorisaziun d’in conjugal da disponer da l’abitaziun da la famiglia
+(art. 169 al. 2 CCS);
 
 d.
 
@@ -4707,25 +5011,29 @@ fatgs èn clers u incontestads sin basa da las inoltraziuns da las partidas.
 pervia da malsogna, pervia da vegliadetgna u per auters motivs impurtants.
 3 La dretgira sa stenta da chattar in consens tranter las partidas.
 
-2. chapitel: Procedura da divorzi
-1. secziun: Disposiziuns generalas
+2. chapitel
+1. secziun
+
+Procedura da divorzi
+Disposiziuns generalas
+
 Art. 274
 
 Iniziaziun
 
 La procedura da divorzi vegn iniziada cun inoltrar ina dumonda cuminaivla da divorzi u cun in plant da divorzi.
 
-71
+88
 
-CS 210
+66
 
-65
+SR 210
 
-272
-
-Giurisdicziun civila
+Cudesch da procedura civila
 
 Art. 275
+
+272
 
 Aboliziun da la chasada cuminaivla
 
@@ -4778,54 +5086,94 @@ Art. 280
 
 Cunvegna davart la prevenziun professiunala
 
-1 La
+1 La dretgira approvescha ina cunvegna davart la gulivaziun da las pretensiuns da la
 
-dretgira approvescha ina cunvegna davart la partiziun da las prestaziuns
-d’extrada da la prevenziun professiunala, sch’ils conjugals:
+prevenziun professiunala, sche:89
 
-66
+89
 
-a.
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
 
-èn s’accordads davart la partiziun sco er davart sia realisaziun;
-
-b.
-
-preschentan ina conferma da las instituziuns da la prevenziun professiunala
-participadas davart la realisabladad da la regulaziun fixada e davart l’autezza
-dals dabuns;
-
-Cudesch da procedura civila
-
-c.
+67
 
 272
 
-sche la dretgira è sa persvadida che la cunvegna correspunda a la lescha.
+Giurisdicziun civila
+
+a.90 ils conjugals èn s’accordads davart la gulivaziun sco er davart sia realisaziun;
+b.91 ils conjugals preschentan ina conferma da las instituziuns da la prevenziun
+professiunala participadas davart la realisabladad da la regulaziun fixada e
+davart l’autezza dals dabuns u da las rentas; e
+c.
+
+la dretgira è sa persvadida che la cunvegna correspunda a la lescha.
 
 2 La dretgira communitgescha a las instituziuns participadas ils puncts da la senten-
 
 zia valaivla che las concernan, inclusiv las indicaziuns necessarias per assegnar
 l’import fixà. La decisiun è lianta per las instituziuns.
-3 Sch’in conjugal renunzia en la cunvegna per part u dal tuttafatg a ses dretg,
-controllescha la dretgira d’uffizi, sch’ina prevenziun correspundenta per vegliadetgna e per invaliditad è garantida en autra moda.
+3 Sch’ils conjugals sa cunvegnan da divergiar da la partiziun mez a mez u da desister
 
+da la cumpensaziun da la prevenziun professiunala, controllescha la dretgira d’uffizi,
+sch’ina prevenziun adequata da vegliadetgna e d’invaliditad resta garantida.92
 Art. 281
 
-Mancanza d’ina cunvegna davart la partiziun da las prestaziuns
-d’extrada
+Mancanza d’ina cunvegna davart la cumpensaziun da la prevenziun
+professiunala93
 
-1 Sch’i na reussescha betg da far ina cunvegna e sche las prestaziuns d’extrada
+1 Sch’i na reussescha betg da far ina cunvegna, ma sch’ils dabuns e las rentas èn
 
-decisivas èn però fixadas, decida la dretgira tenor las prescripziuns dal CCS72 davart
-la proporziun da la partiziun (art. 122 e 123 CCS en cumbinaziun cun art. 22 e 22a
-da la Lescha davart la libra circulaziun dals 17 da december 199373), fixescha l’import che sto vegnir assegnà e sa procura – fixond in termin – tar las instituziuns participadas da la prevenziun professiunala la conferma che la regulaziun ch’è vegnida
-prendida en mira è realisabla.
+clers, decida la dretgira tenor las prescripziuns dal CCS94 e da la Lescha dals 17 da
+december 199395 davart la libra circulaziun (LFLP) davart la proporziun da la partiziun (art. 122–124e CCS en cumbinaziun cun art. 22–22f LFLP), fixescha l’import
+che sto vegnir assegnà e sa procura – fixond in termin – tar las instituziuns participadas da la prevenziun professiunala la conferma che la regulaziun ch’è vegnida
+prendida en mira è realisabla.96
 2 L’artitgel 280 alinea 2 vala tenor il senn.
-3 En ils auters cas assegna la dretgira, apaina che la decisiun davart la proporziun da
+3 En ils ulteriurs cas nua ch’i na reussescha betg da far ina cunvegna, assegna la
 
-la partiziun è entrada en vigur, d’uffizi la chaussa en dispita a la dretgira ch’è cumpetenta per quai tenor la Lescha davart la libra circulaziun dals 17 da december 1993
-e la communitgescha en spezial:
+dretgira, apaina che la decisiun davart la proporziun da la partiziun è entrada en
+vigur, d’uffizi la chaussa en dispita a la dretgira ch’è cumpetenta per quai tenor la
+LFLP e la communitgescha en spezial:97
+90
+
+91
+
+92
+
+93
+
+94
+95
+96
+
+97
+
+68
+
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+SR 210
+SR 831.42
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+
+Cudesch da procedura civila
+
 a.
 
 la decisiun davart la proporziun da la partiziun;
@@ -4834,14 +5182,12 @@ b.
 
 la data da la maridaglia e la data dal divorzi;
 
-c.
+272
 
-las instituziuns da la prevenziun professiunala, nua ch’ils conjugals han previsiblamain dabuns;
-
-d.
-
-l’autezza dals dabuns dals conjugals ch’èn vegnids declerads da questas instituziuns.
-
+c.98 las instituziuns da la prevenziun professiunala, nua ch’ils conjugals han
+previsiblamain dabuns, e l’autezza da quests dabuns;
+d.99 las instituziuns da la prevenziun professiunala che pajan rentas als conjugals,
+l’autezza da questas rentas e las parts da rentas concedidas.
 Art. 282
 
 Contribuziuns da mantegniment
@@ -4849,10 +5195,6 @@ Contribuziuns da mantegniment
 1 La cunvegna u la decisiun che fixescha contribuziuns da mantegniment sto indi-
 
 tgar:
-
-72
-73
-
 a.
 
 tge entradas e tge facultad da mintga conjugal ch’èn vegnidas resguardadas
@@ -4866,15 +5208,6 @@ c.
 
 tge import che manca per cuvrir il mantegniment duì dal conjugal sustegnì,
 sch’i vegn resalvà d’augmentar posteriuramain la renta;
-
-CS 210
-CS 831.42
-
-67
-
-272
-
-Giurisdicziun civila
 
 d.
 
@@ -4893,13 +5226,38 @@ Unitad da la decisiun
 2 Per motivs impurtants po la liquidaziun dals bains matrimonials vegnir attribuida
 
 ad ina procedura separada.
+3 La gulivaziun da pretensiuns da la prevenziun professiunala po vegnir attribuida
+
+sco unitad ad ina procedura separada, sch’i èn pertutgadas pretensiuns da prevenziun
+a l’exteriur e sche la gulivaziun permetta d’effectuar ina decisiun en il stadi respectiv. La dretgira po suspender la procedura separada, fin che la decisiun da l’exteriur
+è avant maun; ella po gia fixar la proporziun da la partiziun.100
+
+98
+
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+99
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+100 Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+
+69
+
+272
+
+Giurisdicziun civila
+
 Art. 284
 
 Midada da consequenzas dal divorzi decididas cun vigur legala
 
 1 Las premissas e la cumpetenza materiala per midar la decisiun sa drizzan tenor ils
 
-artitgels 129 e 134 CCS74.
+artitgels 124e alinea 2, 129 e 134 CCS101.102
 2 Midadas betg dispitaivlas pon las partidas fixar en ina simpla furma scritta; resal-
 
 vadas restan las disposiziuns dal CCS concernent las dumondas d’uffants (art. 134
@@ -4908,7 +5266,10 @@ al. 3 CCS).
 
 divorzi confurm al senn.
 
-2. secziun: Divorzi sin dumonda cuminaivla
+2. secziun
+
+Divorzi sin dumonda cuminaivla
+
 Art. 285
 
 Inoltraziun en cas d’ina cunvegna cumpletta
@@ -4948,25 +5309,34 @@ consequenzas dal divorzi davart las qualas els n’èn betg perina.
 2 Mintga conjugal po far propostas motivadas davart las consequenzas dal divorzi
 
 dispitaivlas.
-74
-
-68
-
-CS 210
-
-Cudesch da procedura civila
-
-272
-
 3 Dal rest vala l’artitgel 285 tenor il senn.
 
-Art. 28775
+Art. 287103
 
 Audiziun da las partidas
 
 Sche l’inoltraziun è cumpletta, citescha la dretgira las partidas ad in’audiziun. Quella
-sa drizza tenor las disposiziuns dal CCS76.
+sa drizza tenor las disposiziuns dal CCS104.
+
+101
+102
+
+SR 210
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+103 Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura
+da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 (AS 2010 281
+1861; BBl 2008 1959 1975).
+104 SR 210
+
+70
+
+Cudesch da procedura civila
+
 Art. 288
+
+272
 
 Cuntinuaziun da la procedura e decisiun
 
@@ -4975,11 +5345,11 @@ Cuntinuaziun da la procedura e decisiun
 zia la dretgira il divorzi ed approvescha la cunvegna.
 2 Sche consequenzas dal divorzi èn restadas dispitaivlas, vegn la procedura cunti-
 
-nuada en moda cuntradictorica concernent questas consequenzas.77 La dretgira po
+nuada en moda cuntradictorica concernent questas consequenzas.105 La dretgira po
 reparter las rollas da las partidas.
 3 Sche las premissas per in divorzi sin dumonda cuminaivla n’èn betg ademplidas,
 
-refusescha la dretgira la dumonda cuminaivla da divorzi e fixescha il medem mument in termin per mintga conjugal per inoltrar in plant da divorzi.78 Durant quest
+refusescha la dretgira la dumonda cuminaivla da divorzi e fixescha il medem mument in termin per mintga conjugal per inoltrar in plant da divorzi.106 Durant quest
 termin resta la procedura pendenta ed eventualas mesiras preventivas valan vinavant.
 Art. 289
 
@@ -4988,50 +5358,26 @@ Meds legals
 Il divorzi da la lètg po vegnir contestà cun appellaziun mo pervia da mancanzas da
 voluntad.
 
-3. secziun: Plant da divorzi
+3. secziun
+
+Plant da divorzi
+
 Art. 290
 
 Inoltraziun dal plant
 
 Il plant da divorzi po vegnir inoltrà senza ina motivaziun en scrit. El cuntegna:
-
-75
-
-76
-77
-
-78
-
-79
-
 a.
 
 ils nums e las adressas dals conjugals sco er la designaziun d’eventualas represchentanzas;
 
 b.
 
-la pretensiun giuridica che la lètg stoppia vegnir divorziada sco er la designaziun dal motiv dal divorzi (art. 114 u 115 CCS79);
+la pretensiun giuridica che la lètg stoppia vegnir divorziada sco er la designaziun dal motiv dal divorzi (art. 114 u 115 CCS107);
 
 c.
 
 las pretensiuns giuridicas areguard las consequenzas patrimonialas dal divorzi;
-Versiun tenor la cifra II da la LF dals 25 da settember 2009 (temp da reflexiun en la
-procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schaner 2011
-(CULF 2010 281 1861; Fegl uffizial federal 2008 1959 1975)
-CS 210
-Versiun tenor la cifra II da la LF dals 25 da settember 2009 (temp da reflexiun en la
-procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schaner 2011
-(CULF 2010 281 1861; Fegl uffizial federal 2008 1959 1975)
-Versiun tenor la cifra II da la LF dals 25 da settember 2009 (temp da reflexiun en la
-procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schaner 2011
-(CULF 2010 281 1861; Fegl uffizial federal 2008 1959 1975)
-CS 210
-
-69
-
-272
-
-Giurisdicziun civila
 
 d.
 
@@ -5052,6 +5398,23 @@ Tractativa da cunvegna
 1 La dretgira citescha ils conjugals ad ina tractativa e sclerescha, sch’il motiv dal
 
 divorzi è avant maun.
+
+105
+
+Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la
+procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011
+(AS 2010 281 1861; BBl 2008 1959 1975).
+106 Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la
+procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011
+(AS 2010 281 1861; BBl 2008 1959 1975).
+107 SR 210
+
+71
+
+272
+
+Giurisdicziun civila
+
 2 Sch’il motiv dal divorzi è segir, emprova la dretgira da cuntanscher tranter ils
 
 conjugals ina cunvegna davart las consequenzas dal divorzi.
@@ -5085,7 +5448,10 @@ Midada dal plant
 Il plant da divorzi po vegnir midà en in plant da separaziun fin al mument che la
 tractativa da la sentenzia cumenza.
 
-4. secziun: Plant sin nunvalaivladad da la lètg e plant da separaziun
+4. secziun
+
+Plant sin nunvalaivladad da la lètg e plant da separaziun
+
 Art. 294
 1 La
 
@@ -5096,14 +5462,12 @@ separaziun sa drizza tenor il senn segund las prescripziuns davart il plant da d
 
 tractativa da la sentenzia cumenza.
 
-70
+7. titel
+1. chapitel
 
-Cudesch da procedura civila
+Interess dals uffants en fatschentas dal dretg da famiglia
+Disposiziuns generalas
 
-272
-
-7. titel: Interess dals uffants en fatschentas dal dretg da famiglia
-1. chapitel: Disposiziuns generalas
 Art. 295
 
 Princip
@@ -5114,13 +5478,19 @@ Art. 296
 Princip d’inquisiziun e maxima uffiziala
 
 1 La dretgira eruescha d’uffizi ils fatgs.
+
+72
+
+Cudesch da procedura civila
+
+272
+
 2 Per sclerir la derivanza han las partidas e terzas persunas da cooperar tar examina-
 
 ziuns ch’èn necessarias e senza privel per la sanadad. Las disposiziuns davart ils
 dretgs da refusa da las partidas e da terzas persunas n’èn betg applitgablas.
 3 La dretgira decida independentamain davart las dumondas da las partidas.
 
-2. chapitel: Proceduras dal dretg matrimonial
 Art. 297
 
 Audiziun dals geniturs e mediaziun extragiudiziala
@@ -5152,29 +5522,41 @@ sco procuratur ina persuna che ha experientscha en dumondas dal provediment e da
 dretg.
 2 Ella examinescha, sch’ella duai ordinar la represchentanza, en spezial sche:
 
-a.
+a.108 ils geniturs fan differentas propostas areguard:
+1. l’attribuziun da la tgira genituriala,
+2. l’attribuziun da la surveglianza,
+3. dumondas impurtantas da la relaziun persunala cun l’uffant,
+4. la repartiziun da l’assistenza,
+5. la contribuziun da mantegniment;
+b.109 l’autoritad da protecziun d’uffants u in genitur dumonda ina represchentanza;
+c.
 
-ils geniturs fan differentas propostas areguard l’attribuziun da la tgira genituriala u areguard dumondas impurtantas da la relaziun persunala cun l’uffant;
+ella fa valair sa basond sin l’audiziun dals geniturs u da l’uffant ubain per
+auters motivs:110
 
-71
+108
+
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+109 Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739;
+BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+110 Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+
+73
 
 272
 
 Giurisdicziun civila
 
-b.80 l’autoritad da protecziun d’uffants u in genitur dumonda ina represchentanza;
-c.
-
-la dretgira fa valair sa basond sin l’audiziun dals geniturs u da l’uffant ubain
-per auters motivs:
-1. dubis considerabels, sche las dumondas cuminaivlas dals geniturs concernent l’attribuziun da la tgira genituriala u concernent la relaziun persunala cun l’uffant èn adequatas, u
-2. ponderaziuns da relaschar mesiras per la protecziun da l’uffant.
-
+1.111 dubis considerabels, sche las dumondas cuminaivlas dals geniturs
+areguard las dumondas tenor la litera a èn adequatas, u
+2. ponderaziuns da decretar mesiras per la protecziun da l’uffant.
 3 Sche l’uffant ch’è abel da giuditgar fa la dumonda d’ina represchentanza, sto
 
 quella vegnir ordinada. L’uffant po contestar cun recurs, sche la represchentanza na
 vegn betg ordinada.
-Art. 300
+Art. 300112
 
 Cumpetenzas da la represchentanza
 
@@ -5185,11 +5567,23 @@ l’attribuziun da la tgira genituriala;
 
 b.
 
-dumondas impurtantas da la relaziun persunala cun l’uffant;
+l’attribuziun da la surveglianza;
 
 c.
 
-mesiras per la protecziun da l’uffant.
+dumondas impurtantas da la relaziun persunala cun l’uffant;
+
+d.
+
+la repartiziun da l’assistenza;
+
+e.
+
+la contribuziun da mantegniment;
+
+f.
+
+las mesiras da protecziun da l’uffant.
 
 Art. 301
 
@@ -5204,57 +5598,114 @@ b.
 
 a l’uffant che ha cumplenì il 14. onn da vegliadetgna;
 
+c.113 eventualmain al procuratur, uschenavant ch’i sa tracta d’ina da las suandantas dumondas:
+1. l’attribuziun da la tgira genituriala.
+2. l’attribuziun da la surveglianza,
+3. dumondas impurtantas da la relaziun persunala cun l’uffant,
+4. la repartiziun da l’assistenza,
+5. la contribuziun da mantegniment,
+6. las mesiras da protecziun da l’uffant.
+
+111
+
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+112 Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+113 Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+
+74
+
+Cudesch da procedura civila
+
+Art. 301a114
+
+272
+
+Contribuziuns da mantegniment
+
+Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegniment
+u en la decisiun, stoi vegnir inditgà:
+a.
+
+tge entradas e tge facultad da mintga genitur che vegnan resguardadas per la
+calculaziun;
+
+b.
+
+tge import ch’è destinà a mintga uffant;
+
 c.
 
-eventualmain al procuratur, uschenavant ch’i sa tracta da l’attribuziun da la
-tgira genituriala, da dumondas impurtantas davart la relaziun persunala cun
-l’uffant u da mesiras per la protecziun da l’uffant.
+tge import che manca per cuvrir il mantegniment duì da mintga uffant;
 
-3. chapitel: Fatschentas da la procedura summarica
+d.
+
+sche ed en tge dimensiun che las contribuziuns da mantegniment vegnan
+adattadas a las midadas dals custs da viver.
+
+2. chapitel
+
+Procedura summarica: Champ d’applicaziun115
+
 Art. 302
 
-Champ d’applicaziun
+…116
 
 1 La procedura summarica è en spezial applitgabla per:
 
 a.
 
-80
-81
-82
-
-72
-
-decisiuns tenor la Convenziun da Den Haag dals 25 d’october 198081 davart
+decisiuns tenor la Convenziun da Den Haag dals 25 d’october 1980117 davart
 ils aspects civils dal rapiment internaziunal d’uffants e tenor la Convenziun
-europeica dals 20 da matg 198082 davart la renconuschientscha e l’execuziun
+europeica dals 20 da matg 1980118 davart la renconuschientscha e
+l’execuziun da decisiuns areguard il dretg da tgira dals uffants e davart il
+restabiliment dal dretg da tgira;
 
-Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schaner 2013 (CULF 2010 1739;
-Fegl uffizial federal 2006 7221; CULF 2011 725; Fegl uffizial federal 2006 7001)
-CS 0.211.230.02
-CS 0.211.230.01
-
-Cudesch da procedura civila
-
-272
-
-da decisiuns areguard il dretg da tgira dals uffants e davart il restabiliment
-dal dretg da tgira;
 b.
 
 il pajament d’ina contribuziun speziala en cas da basegns spezials imprevis
-da l’uffant (art. 286 al. 3 CCS83);
+da l’uffant (art. 286 al. 3 CCS119);
 
 c.
 
 l’avis als debiturs e la garanzia dal mantegniment dals uffants suenter il divorzi ordaifer in process davart l’obligaziun da mantegniment suenter il divorzi dals geniturs (art. 291 e 292 CCS).
 
-2 Resalvadas èn las disposiziuns da la Lescha federala dals 21 da december 200784
+2 Resalvadas èn las disposiziuns da la Lescha federala dals 21 da december 2007120
 
 davart il rapiment internaziunal d’uffants e davart las Convenziuns da Den Haag
 concernent la protecziun d’uffants e da persunas creschidas.
 
-4. chapitel: Plant sin mantegniment e plant da paternitad
+114
+115
+116
+117
+118
+119
+120
+
+Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+Abolì tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), cun effect dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+SR 0.211.230.02
+SR 0.211.230.01
+SR 210
+SR 211.222.32
+
+75
+
+272
+
+Giurisdicziun civila
+
+3. chapitel
+
+Plant sin mantegniment e plant da paternitad121
+
 Art. 303
 
 Mesiras preventivas
@@ -5280,35 +5731,33 @@ Art. 304
 
 Cumpetenza
 
-La dretgira ch’è cumpetenta per giuditgar il plant decida davart il deposit, davart il
+1 La dretgira ch’è cumpetenta per giuditgar il plant decida davart il deposit, davart il
+
 pajament provisoric, davart il sbursament da contribuziuns depositadas e davart la
 restituziun da pajaments provisorics.
+2 En cas d’in plant sin mantegniment decida la dretgira er davart la tgira genituriala e
 
-8. titel: Proceduras en cas d’in partenadi registrà
-1. chapitel: Fatschentas da la procedura summarica
+davart las ulteriuras dumondas concernent ils uffants.122
+
+8. titel
+1. chapitel
+
+Proceduras en cas d’in partenadi registrà
+Fatschentas da la procedura summarica
+
 Art. 305
 
 Champ d’applicaziun
 
 La procedura summarica è applitgabla per:
 
-83
-84
-
-CS 210
-CS 211.222.32
-
-73
-
-272
-
-Giurisdicziun civila
+121
 
 a.
 
 la fixaziun da contribuziuns en daners per il mantegniment ed ordinaziun a
 la debitura u al debitur (art. 13 al. 2 e 3 da la Lescha da partenadi dals 18 da
-zercladur 200485, LPart);
+zercladur 2004123, LPart);
 
 b.
 
@@ -5324,6 +5773,18 @@ d.
 
 l’obligaziun da la partenaria u dal partenari da dar infurmaziuns davart las
 entradas, davart la facultad e davart ils debits (art. 16 al. 2 LPart);
+
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+122 Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+123 SR 211.231
+
+76
+
+Cudesch da procedura civila
+
+272
 
 e.
 
@@ -5349,23 +5810,27 @@ Procedura
 
 Per la procedura valan ils artitgels 272 e 273 tenor il senn.
 
-2. chapitel: Schliaziun e nunvalaivladad dal partenadi registrà
+2. chapitel
+
+Schliaziun e nunvalaivladad dal partenadi registrà
+
 Art. 307
 Per la procedura per schliar e per declerar sco nunvalaivel il partenadi registrà valan
 las disposiziuns davart la procedura da divorzi tenor il senn.
 
-9. titel: Meds legals
-1. chapitel: Appellaziun
-1. secziun: Decisiuns contestablas e motivs d’appellaziun
+9. titel
+1. chapitel
+1. secziun
+
+Meds legals
+Appellaziun
+Decisiuns contestablas e motivs d’appellaziun
+
 Art. 308
 
 Decisiuns contestablas
 
 1 Cun appellaziun pon vegnir contestads:
-
-85
-
-74
 
 a.
 
@@ -5374,12 +5839,6 @@ decisiuns finalas e decisiuns intermediaras d’emprima instanza;
 b.
 
 decisiuns d’emprima instanza davart mesiras preventivas.
-
-CS 211.231
-
-Cudesch da procedura civila
-
-272
 
 2 En fatschentas dal dretg patrimonial è l’appellaziun mo admissibla, sche la valur en
 
@@ -5390,22 +5849,33 @@ Art. 309
 Excepziuns
 
 L’appellaziun è inadmissibla:
+
+124
+
 a.
 
 cunter decisiuns da la dretgira d’execuziun;
 
 b.
 
-en las suandantas fatschentas da la LSC86:
+en las suandantas fatschentas da la LSC124:
 1. aboliziun dal moratori (art. 57d LSC),
-2. permissiun d’ina opposiziun posteriura (art. 77 LSC ),
+
+SR 281.1
+
+77
+
+272
+
+Giurisdicziun civila
+
+2. permissiun d’ina opposiziun posteriura (art. 77 LSC),
 3. avertura da dretg (art. 80 fin 84 LSC),
 4. aboliziun u sistida da la scussiun (art. 85 LSC),
 5. permissiun da l’opposiziun en la scussiun da cambialas (art. 185 LSC),
-6.87 arrest (art. 272 e 278 LSC),
-7.88 decisiuns che tutgan tenor LSC en la cumpetenza da la dretgira da
+6.125 arrest (art. 272 e 278 LSC),
+7.126 decisiuns che tutgan tenor LSC en la cumpetenza da la dretgira da
 concurs u da la dretgira da moratori.
-
 Art. 310
 
 Motivs d’appellaziun
@@ -5419,7 +5889,8 @@ b.
 
 constataziun fallada dals fatgs.
 
-2. secziun: Appellaziun, resposta a l’appellaziun ed appellaziun adesiva
+2. secziun
+Appellaziun, resposta a l’appellaziun ed appellaziun adesiva
 Art. 311
 
 Inoltraziun da l’appellaziun
@@ -5429,24 +5900,6 @@ Inoltraziun da l’appellaziun
 recurs entaifer 30 dis suenter la consegna da la decisiun motivada respectivamain
 suenter la consegna posteriura da la motivaziun da la decisiun (art. 239).
 2 La decisiun contestada sto vegnir agiuntada.
-
-86
-87
-
-88
-
-CS 281.1
-Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da december 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schaner 2011 (CULF 2010 5601;
-Fegl uffizial federal 2009 1777)
-Integrà tras l’art. 3 cifra 1 dal COF dals 11 da december 2009 (approvaziun e realisaziun
-da la Cunvegna da Lugano), en vigur dapi il 1. da schaner 2011 (CULF 2010 5601; Fegl
-uffizial federal 2009 1777)
-
-75
-
-272
-
-Giurisdicziun civila
 
 Art. 312
 
@@ -5465,6 +5918,8 @@ Appellaziun adesiva
 1 En sia resposta a l’appellaziun po la cuntrapartida far in’appellaziun adesiva.
 2 L’appellaziun adesiva scroda, sche:
 
+125
+
 a.
 
 l’instanza da recurs n’entra betg en l’appellaziun;
@@ -5473,7 +5928,20 @@ b.
 
 l’appellaziun vegn refusada sco evidentamain nunmotivada;
 
+Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun
+da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601;
+BBl 2009 1777).
+126 Integrà tras l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la
+Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009
+1777).
+
+78
+
+Cudesch da procedura civila
+
 c.
+
+272
 
 l’appellaziun vegn retratga avant ch’il tractament da la sentenzia ha cumenzà.
 
@@ -5481,12 +5949,15 @@ Art. 314
 
 Procedura summarica
 
-1 Cunter ina decisiun ch’è vegnida relaschada en la procedura summarica importa il
+1 Cunter ina decisiun ch’è vegnida decretada en la procedura summarica importa il
 
 termin per inoltrar l’appellaziun e per la resposta a l’appellaziun mintgamai 10 dis.
 2 L’appellaziun adesiva n’è betg admissibla.
 
-3. secziun: Effects e proceduras da l’appellaziun
+3. secziun
+
+Effects e proceduras da l’appellaziun
+
 Art. 315
 
 Effect suspensiv
@@ -5512,20 +5983,13 @@ b.
 mesiras preventivas.
 
 5 L’execuziun da mesiras preventivas po vegnir suspendida excepziunalmain, sche la
-partida pertutgada vegn smanatschada d’in dischavantatg quasi irreparabel.
 
+partida pertutgada vegn smanatschada d’in dischavantatg quasi irreparabel.
 Art. 316
 
 Proceduras davant l’instanza da recurs
 
 1 L’instanza da recurs po realisar ina tractativa u decider sin basa da las actas.
-
-76
-
-Cudesch da procedura civila
-
-272
-
 2 Ella po ordinar ina segunda correspundenza.
 3 Ella po examinar cumprovas.
 
@@ -5549,6 +6013,12 @@ premura pretendibla.
 a.
 
 las premissas tenor l’artitgel 227 alinea 1 èn dadas;
+
+79
+
+272
+
+Giurisdicziun civila
 
 b.
 
@@ -5579,7 +6049,10 @@ refusar la chaussa per mauns da l’emprima instanza, sche:
 
 la procedura d’emprima instanza.
 
-2. chapitel: Recurs
+2. chapitel
+
+Recurs
+
 Art. 319
 
 Object contestà
@@ -5601,12 +6074,6 @@ c.
 
 en ils cas d’ina retardada da dretg.
 
-77
-
-272
-
-Giurisdicziun civila
-
 Art. 320
 
 Motivs da recurs
@@ -5627,10 +6094,16 @@ Inoltraziun dal recurs
 1 Il recurs sto vegnir inoltrà en scrit e cun ina motivaziun a l’instanza da recurs
 
 entaifer 30 dis suenter la consegna da la decisiun motivada ubain suenter la consegna posteriura da la motivaziun da la decisiun (art. 239).
-2 Sch’i vegn recurrì cunter ina decisiun ch’è vegnida relaschada en la procedura
+2 Sch’i vegn recurrì cunter ina decisiun ch’è vegnida decretada en la procedura
 
 summarica u cunter ina disposiziun processuala, importa il termin da recurs 10 dis,
 nun che questa lescha disponia insatge auter.
+80
+
+Cudesch da procedura civila
+
+272
+
 3 La
 
 decisiun contestada u la disposiziun processuala contestada sto vegnir
@@ -5677,13 +6150,7 @@ Novas dumondas, novs fatgs e novs meds da cumprova
 exclus.
 2 Disposiziuns spezialas da la lescha restan resalvadas.
 
-78
-
-Cudesch da procedura civila
-
 Art. 327
-
-272
 
 Procedura e decisiun
 
@@ -5705,24 +6172,33 @@ decida ella da nov, sche la chaussa è madira per la sentenzia.
 fixar a l’instanza precedenta in termin per tractar la chaussa.
 5 L’instanza da recurs communitgescha sia decisiun cun ina motivaziun en scrit.
 
-Art. 327a89
+81
+
+272
+
+Giurisdicziun civila
+
+Art. 327a127
 
 Decleranza d’executabilitad tenor la Cunvegna da Lugano
 
 1 Sch’il recurs sa drizza cunter ina decisiun da la dretgira d’execuziun tenor ils
 
-artitgels 38 fin 52 da la Cunvegna dals 30 d’october 200790 davart la cumpetenza
+artitgels 38 fin 52 da la Cunvegna dals 30 d’october 2007128 davart la cumpetenza
 giudiziala e la renconuschientscha e l’execuziun da decisiuns en chaussas civilas e
 commerzialas (Cunvegna da Lugano), examinescha l’instanza da recurs ils motivs
 da refusa ch’èn previs en la Cunvegna da Lugano cun tutta cogniziun.
 2 Il recurs ha in effect suspensiv. Mesiras da segirezza, en spezial l’arrest tenor
 
-l’artitgel 271 alinea 1 cifra 6 LSC91 èn resalvadas.
+l’artitgel 271 alinea 1 cifra 6 LSC129 èn resalvadas.
 3 Il termin dal recurs cunter la decleranza d’executabilitad sa drizza tenor l’artitgel
 
 43 alinea 5 da la Cunvegna da Lugano.
 
-3. chapitel: Revisiun
+3. chapitel
+
+Revisiun
+
 Art. 328
 
 Motivs da revisiun
@@ -5730,12 +6206,6 @@ Motivs da revisiun
 1 Ina partida po pretender ina revisiun da la decisiun legalmain valaivla davant la
 
 dretgira che ha decidì sco ultima instanza en chaussa, sche:
-
-89
-
-90
-91
-
 a.
 
 ella scuvra posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha betg pudì preschentar en la procedura precedenta; exclus èn
@@ -5748,18 +6218,6 @@ in crim u tras in delict a disfavur da la partida respectiva; ina condemnaziun
 tras la dretgira penala n’è betg necessaria; sche la procedura penala na po
 betg vegnir realisada, po la cumprova vegnir procurada en autra moda;
 
-Integrà tras l’art. 3 cifra 1 dal COF dals 11 da december 2009 (approvaziun e realisaziun
-da la Cunvegna da Lugano), en vigur dapi il 1. da schaner 2011 (CULF 2010 5601; Fegl
-uffizial federal 2009 1777)
-CS 0.275.12
-CS 281.1
-
-79
-
-272
-
-Giurisdicziun civila
-
 c.
 
 i vegn fatg valair che la renconuschientscha dal plant, la retratga dal plant u
@@ -5767,7 +6225,10 @@ l’accord giudizial n’hajan betg effect.
 
 2 La revisiun pervia d’ina violaziun da la Convenziun europeica dals dretgs umans
 
-dals 4 da november 195092 (CEDU) po vegnir pretendida, sche:
+dals 4 da november 1950130 (CEDU) po vegnir pretendida, sche:
+
+127
+
 a.
 
 la Curt europeica dals dretgs umans ha constatà en ina sentenzia definitiva
@@ -5782,7 +6243,20 @@ c.
 
 la revisiun è necessaria per eliminar la violaziun.
 
+Integrà tras l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la
+Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009
+1777).
+128 SR 0.275.12
+129 SR 281.1
+130 SR 0.101
+
+82
+
+Cudesch da procedura civila
+
 Art. 329
+
+272
 
 Dumonda da revisiun e termins da revisiun
 
@@ -5823,17 +6297,10 @@ precedenta e decida da nov.
 2 En la nova decisiun decida ella er davart ils custs da la procedura precedenta.
 3 Ella communitgescha sia decisiun cun ina motivaziun en scrit.
 
-92
+4. chapitel
 
-80
+Explicaziun e rectificaziun
 
-CS 0.101
-
-Cudesch da procedura civila
-
-272
-
-4. chapitel: Explicaziun e rectificaziun
 Art. 334
 1 Sch’il dispositiv n’è betg cler, sch’el è incoerent u incumplet u sch’el stat en
 
@@ -5849,8 +6316,18 @@ partidas da prender posiziun.
 recurs.
 4 La decisiun explitgada u rectifitgada vegn communitgada a las partidas.
 
-10. titel: Execuziun
-1. chapitel: Execuziun da decisiuns
+83
+
+272
+
+Giurisdicziun civila
+
+10. titel
+1. chapitel
+
+Execuziun
+Execuziun da decisiuns
+
 Art. 335
 
 Champ d’applicaziun
@@ -5858,10 +6335,10 @@ Champ d’applicaziun
 1 Las decisiuns vegnan exequidas tenor las disposiziuns da quest chapitel.
 2 Sche la decisiun ordinescha in pajament en daners u la prestaziun d’ina garanzia,
 
-vegn ella exequida tenor las disposiziuns da la LSC93.
+vegn ella exequida tenor las disposiziuns da la LSC131.
 3 La renconuschientscha, la decleranza d’executabilitad e l’execuziun da decisiuns
 
-estras sa drizzan tenor quest chapitel, nun ch’in contract internaziunal u la LDIP94
+estras sa drizzan tenor quest chapitel, nun ch’in contract internaziunal u la LDIP132
 fixeschia insatge auter.
 Art. 336
 
@@ -5871,8 +6348,8 @@ Executabilitad
 
 a.
 
-è legalmain valaivla e la dretgira n’ha betg suspendì l’execuziun (art. 325 al.
-2 e 331 al. 2); u
+è legalmain valaivla e la dretgira n’ha betg suspendì l’execuziun (art. 325
+al. 2 e 331 al. 2); u
 
 b.
 
@@ -5889,18 +6366,6 @@ Execuziun directa
 1 Sche la dretgira sentenzianta ha gia ordinà mesiras d’execuziun concretas (art. 236
 
 al. 3), po la decisiun vegnir exequida directamain.
-93
-94
-
-CS 281.1
-CS 291
-
-81
-
-272
-
-Giurisdicziun civila
-
 2 La partida che ha pers po dumandar la dretgira d’execuziun da sistir l’execuziun,
 
 l’artitgel 341 vala tenor il senn.
@@ -5922,8 +6387,16 @@ Cumpetenza e procedura
 
 è la dretgira:
 a.
+131
+132
+
+84
 
 al domicil u a la sedia da la partida che ha pers;
+SR 281.1
+SR 291
+
+Cudesch da procedura civila
 
 b.
 
@@ -5933,9 +6406,11 @@ c.
 
 al lieu, nua che la decisiun, che sto vegnir exequida, è vegnida prendida.
 
+272
+
 2 La dretgira decida en la procedura summarica.
 
-Art. 34095
+Art. 340133
 
 Mesiras da segirezza
 
@@ -5960,28 +6435,17 @@ La decisiun davart ina prestaziun cundiziunada u davart ina prestaziun che depen
 d’ina cuntraprestaziun po vegnir exequida pir, cur che la dretgira d’execuziun ha
 constatà che la premissa è entrada u che la cuntraprestaziun è vegnida purschida,
 prestada u garantida en moda suffizienta.
-
-95
-
-82
-
-Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da december 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schaner 2011 (CULF 2010 5601;
-Fegl uffizial federal 2009 1777)
-
-Cudesch da procedura civila
-
 Art. 343
-
-272
 
 Obligaziun da far, da tralaschar u da tolerar insatge
 
 1 Sche la decisiun pretenda in’obligaziun da far, da tralaschar u da tolerar insatge, po
 
 la dretgira d’execuziun ordinar:
-ina smanatscha da chasti tenor l’artitgel 292 CP96;
-
 a.
+
+ina smanatscha da chasti tenor l’artitgel 292 CP134;
+
 b.
 
 ina multa disciplinara fin a 5000 francs;
@@ -6002,6 +6466,20 @@ in’execuziun d’uffizi.
 2 La partida che ha pers e terzas persunas ston dar las infurmaziuns necessarias e
 
 tolerar las perquisiziuns necessarias.
+
+133
+
+Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun
+da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601;
+BBl 2009 1777).
+134 SR 311.0
+
+85
+
+272
+
+Giurisdicziun civila
+
 3 La persuna che sto far l’execuziun po pretender l’agid da las autoritads cumpeten-
 
 tas.
@@ -6040,17 +6518,10 @@ Meds legals da terzas persunas
 Terzas persunas, da las qualas ils dretgs èn pertutgads d’ina decisiun d’execuziun,
 pon recurrer cunter questa decisiun.
 
-96
+2. chapitel
 
-CS 311.0
+Execuziun da documents publics
 
-83
-
-272
-
-Giurisdicziun civila
-
-2. chapitel: Execuziun da documents publics
 Art. 347
 
 Executabilitad
@@ -6076,9 +6547,16 @@ Art. 348
 Excepziuns
 
 Betg directamain exequibels èn documents davart prestaziuns:
+
+86
+
+Cudesch da procedura civila
+
+272
+
 a.
 
-tenor la Lescha d’egualitad dals 24 da mars 199597;
+tenor la Lescha d’egualitad dals 24 da mars 1995135;
 
 b.
 
@@ -6086,11 +6564,11 @@ che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatsc
 
 c.
 
-tenor la Lescha da participaziun dals 17 da december 199398;
+tenor la Lescha da participaziun dals 17 da december 1993136;
 
 d.
 
-che resultan tras la relaziun da lavur e tenor la Lescha davart l’intermediaziun da lavur dals 6 d’october 198999;
+che resultan tras la relaziun da lavur e tenor la Lescha davart l’intermediaziun da lavur dals 6 d’october 1989137;
 
 e.
 
@@ -6101,7 +6579,7 @@ Art. 349
 Document davart ina prestaziun en daners
 
 Il document exequibel davart ina prestaziun en daners vala sco titel definitiv per
-iniziar la procedura da dretg tenor ils artitgels 80 ed 81 LSC100.
+iniziar la procedura da dretg tenor ils artitgels 80 ed 81 LSC138.
 Art. 350
 
 Document davart in’autra prestaziun
@@ -6114,24 +6592,7 @@ ademplir la prestaziun. La partida autorisada survegn ina copia da la consegna.
 2 Sch’il termin d’adempliment è scadì senza ch’el saja vegnì duvrà, po la partida
 
 autorisada far ina dumonda d’execuziun a la dretgira d’execuziun.
-
-97
-98
-99
-100
-
-84
-
-CS 151.1
-CS 822.14
-CS 823.11
-CS 281.1
-
-Cudesch da procedura civila
-
 Art. 351
-
-272
 
 Procedura davant la dretgira d’execuziun
 
@@ -6149,15 +6610,35 @@ Il giudicament giudizial da la prestaziun debitada resta resalvà en mintga cas.
 spezial po la partida obligada purtar da tut temp plant sin constataziun ch’il dretg
 n’exista betg u betg pli ubain ch’el n’è betg u betg pli prorogà.
 
-3. part: Giurisdicziun da cumpromiss
-1. titel: Disposiziuns generalas
+135
+136
+137
+138
+
+SR 151.1
+SR 822.14
+SR 823.11
+SR 281.1
+
+87
+
+272
+
+Giurisdicziun civila
+
+3. part
+1. titel
+
+Giurisdicziun da cumpromiss
+Disposiziuns generalas
+
 Art. 353
 
 Champ d’applicaziun
 
 1 Las disposiziuns da questa part valan per proceduras davant dretgiras da cumpro-
 
-miss cun sedia en Svizra, sche las disposiziuns dal 12. chapitel da la LDIP101 n’èn
+miss cun sedia en Svizra, sche las disposiziuns dal 12. chapitel da la LDIP139 n’èn
 betg applitgablas.
 2 Las partidas pon excluder la valaivladad da questa part tras ina decleranza expres-
 
@@ -6181,17 +6662,6 @@ da cumpromiss sezza sia sedia.
 3 Sche pliras dretgiras statalas èn cumpetentas, ha la dretgira da cumpromiss sia
 sedia al lieu da quella dretgira statala che vegn appellada sco emprima applitgond
 l’artitgel 356.
-
-101
-
-CS 291
-
-85
-
-272
-
-Giurisdicziun civila
-
 4 Sche las partidas n’han betg fixà insatge auter, po la dretgira da cumpromiss far
 
 sesidas, examinar las cumprovas e deliberar er en mintga auter lieu.
@@ -6215,8 +6685,14 @@ prender en consegna la sentenzia da cumpromiss per archivar ella e per confermar
 chantun da la sedia da la dretgira da cumpromiss è sco suletta instanza cumpetenta
 per:
 a.
+139
+
+88
 
 nominar, refusar, relaschar e remplazzar ils derschaders da cumpromiss;
+SR 291
+
+Cudesch da procedura civila
 
 b.
 
@@ -6226,10 +6702,15 @@ c.
 
 sustegnair la dretgira da cumpromiss en connex cun ils acts processuals.
 
-2. titel: Cunvegna da cumpromiss
+2. titel
+
+Cunvegna da cumpromiss
+
 Art. 357
 
 Cunvegna da cumpromiss
+
+272
 
 1 La cunvegna da cumpromiss po sa referir tant a dispitas existentas sco er a dispitas
 
@@ -6255,13 +6736,10 @@ la decisiun davart la chaussa principala.
 
 ch’entrar en la chaussa principala.
 
-86
+3. titel
 
-Cudesch da procedura civila
+Constituziun da la dretgira da cumpromiss
 
-272
-
-3. titel: Constituziun da la dretgira da cumpromiss
 Art. 360
 
 Dumber da commembers
@@ -6285,6 +6763,13 @@ commembers; quels elegian unanimamain in president.
 3 Sch’in derschader da cumpromiss vegn designà tenor sia funcziun, vala quella
 
 persuna sco nominada che occupa questa funcziun il mument ch’ella accepta l’uffizi.
+
+89
+
+272
+
+Giurisdicziun civila
+
 4 En las dispitas che resultan tras la locaziun e tras la fittanza d’abitaziuns pon las
 
 partidas designar mo l’autoritad da mediaziun sco dretgira da cumpromiss.
@@ -6326,12 +6811,6 @@ Obligaziun da transparenza
 immediatamain, sch’i dat fatgs che pudessan svegliar dubis legitims davart sia independenza u davart sia imparzialitad.
 2 Questa obligaziun vala durant l’entira procedura.
 
-87
-
-272
-
-Giurisdicziun civila
-
 Art. 364
 
 Acceptaziun da l’uffizi
@@ -6357,6 +6836,12 @@ limitar la perioda d’uffizi da la dretgira da cumpromiss.
 2 La perioda d’uffizi, entaifer la quala la dretgira da cumpromiss sto pronunziar la
 
 sentenzia da cumpromiss, po vegnir prolungada en ils suandants cas:
+90
+
+Cudesch da procedura civila
+
+272
+
 a.
 
 tras ina cunvegna tranter las partidas;
@@ -6366,7 +6851,8 @@ b.
 sin proposta d’ina partida u da la dretgira da cumpromiss tras ina decisiun da
 la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.
 
-4. titel: Refusa, revocaziun e remplazzament dals commembers da la
+4. titel
+Refusa, revocaziun e remplazzament dals commembers da la
 dretgira da cumpromiss
 Art. 367
 
@@ -6402,13 +6888,6 @@ ina influenza predominanta sin la nominaziun dals commembers. La refusa sto vegn
 2 La nova dretgira da cumpromiss vegn constituida en la procedura tenor ils artitgels
 
 361 e 362.
-
-88
-
-Cudesch da procedura civila
-
-272
-
 3 Las partidas han il dretg da puspè nominar sco derschaders da cumpromiss com-
 
 members da la dretgira da cumpromiss ch’èn vegnids refusads.
@@ -6427,6 +6906,13 @@ vegnì designà, da la dretgira statala ch’è cumpetenta tenor l’artitgel 35
 4 Sche las partidas n’han fixà nagut auter, po la dretgira da cumpromiss cuntinuar
 durant la procedura da refusa fin a la sentenzia da cumpromiss cun la procedura,
 senza excluder las persunas refusadas.
+
+91
+
+272
+
+Giurisdicziun civila
+
 5 La decisiun davart la refusa po vegnir contestada mo ensemen cun in recurs cunter
 
 l’emprima sentenzia da cumpromiss.
@@ -6463,13 +6949,10 @@ collavurà, che ston vegnir repetids.
 
 dretgira da cumpromiss sto pronunziar sia sentenzia da cumpromiss.
 
-89
+5. titel
 
-272
+Procedura da cumpromiss
 
-Giurisdicziun civila
-
-5. titel: Procedura da cumpromiss
 Art. 372
 
 Litispendenza
@@ -6489,7 +6972,13 @@ ch’ina partida iniziescha la procedura per constituir la dretgira da cumpromis
 
 vegnan inoltrads ad ina dretgira statala ed ad ina dretgira da cumpromiss, suspenda
 la dretgira ch’è vegnida appellada sco ultima la procedura, fin che la dretgira appellada sco emprima ha decidì davart la cumpetenza.
+92
+
+Cudesch da procedura civila
+
 Art. 373
+
+272
 
 Reglas generalas da procedura
 
@@ -6532,12 +7021,6 @@ mesiras per segirar cumprovas.
 
 vegnida ordinada da la dretgira da cumpromiss, dat la dretgira statala ils cumonds
 necessaris, e quai sin dumonda da la dretgira da cumpromiss u d’ina partida; sche la
-90
-
-Cudesch da procedura civila
-
-272
-
 proposta vegn fatga d’ina partida, sto ella dumandar il consentiment da la dretgira da
 cumpromiss.
 3 Sch’igl è da temair ch’i resultia in donn per l’autra partida, po la dretgira da
@@ -6558,6 +7041,13 @@ Art. 375
 Examinaziun da las cumprovas e cooperaziun da la dretgira statala
 
 1 La dretgira da cumpromiss examinescha sezza las cumprovas.
+
+93
+
+272
+
+Giurisdicziun civila
+
 2 Sch’ina assistenza giudiziala statala è necessaria per l’examinaziun da las cumpro-
 
 vas u per la realisaziun d’auters acts da la dretgira da cumpromiss, po la dretgira da
@@ -6599,12 +7089,6 @@ Cumpensaziun e cuntraplant
 
 fatga d’ina partida, schebain che la pretensiun, per la quala vegn dumandada la cumpensaziun na pertutga betg la cunvegna da cumpromiss u schebain ch’igl exista per
 ella in’autra cunvegna da cumpromiss u ina cunvegna davart la dretgira cumpetenta.
-91
-
-272
-
-Giurisdicziun civila
-
 2 In cuntraplant è admissibel, sch’el pertutga ina chaussa dispitaivla ch’è suttamessa
 
 ad ina cunvegna da cumpromiss concordanta da las partidas.
@@ -6623,7 +7107,14 @@ l’autra partida ubain pajar anticipadamain tut ils custs ubain renunziar a la 
 da cumpromiss. Sch’ella renunzia a la procedura da cumpromiss, po ella iniziar ina
 nova procedura da cumpromiss u purtar plant davant la dretgira statala per questa
 chaussa.
+
+94
+
+Cudesch da procedura civila
+
 Art. 379
+
+272
 
 Garanzia d’indemnisaziun da la partida
 
@@ -6637,7 +7128,10 @@ Giurisdicziun gratuita
 
 La giurisdicziun gratuita è exclusa.
 
-6. titel: Sentenzia da cumpromiss
+6. titel
+
+Sentenzia da cumpromiss
+
 Art. 381
 
 Dretg applitgabel
@@ -6669,12 +7163,6 @@ fixà insatge auter.
 3 La dretgira da cumpromiss pronunzia la sentenzia da cumpromiss cun la maioritad
 
 da las vuschs da ses commembers, nun che las partidas hajan fixà insatge auter.
-92
-
-Cudesch da procedura civila
-
-272
-
 4 Sch’i na resulta betg ina maioritad da las vuschs, pronunzia il president la senten-
 
 zia da cumpromiss.
@@ -6701,6 +7189,11 @@ l’indicaziun da la sedia da la dretgira da cumpromiss;
 c.
 
 la designaziun da las partidas e da lur represchentanza;
+95
+
+272
+
+Giurisdicziun civila
 
 d.
 
@@ -6745,13 +7238,6 @@ Art. 387
 Effects da la sentenzia da cumpromiss
 
 Tras la communicaziun ha la sentenzia da cumpromiss l’effect d’ina decisiun giudiziala legalmain valaivla ed executabla.
-
-93
-
-272
-
-Giurisdicziun civila
-
 Art. 388
 
 Rectificaziun, explicaziun e cumplettaziun da la sentenzia
@@ -6775,13 +7261,24 @@ n’èn betg vegnidas tractadas en la sentenzia da cumpromiss.
 
 2 La proposta sto vegnir fatga entaifer 30 dis dapi ch’il sbagl è vegnì scuvrì ubain
 dapi che las parts che basegnan explicaziuns e cumplettaziuns èn vegnidas pertschavidas, il pli tard dentant entaifer 1 onn dapi la consegna da la sentenzia da cumpromiss.
+
+96
+
+Cudesch da procedura civila
+
+272
+
 3 La proposta na suspenda betg ils termins da recurs. Sch’ina partida vegn engrev-
 
 giada tras il resultat da questa procedura, recumenza per ella il termin da recurs en
 quest punct.
 
-7. titel: Meds legals
-1. chapitel: Recurs
+7. titel
+1. chapitel
+
+Meds legals
+Recurs
+
 Art. 389
 
 Recurs tar il Tribunal federal
@@ -6789,7 +7286,7 @@ Recurs tar il Tribunal federal
 1 La sentenzia da cumpromiss è suttamessa al recurs tar il Tribunal federal.
 2 Per la procedura valan las disposiziuns da la Lescha federala dals 17 da zercladur
 
-2005 davart il Tribunal federal102, sche quest chapitel na fixescha nagut auter.
+2005140 davart il Tribunal federal, sche quest chapitel na fixescha nagut auter.
 Art. 390
 
 Recurs tar la dretgira chantunala
@@ -6806,18 +7303,7 @@ Subsidiaritad
 
 Il recurs è admissibel pir suenter ch’ils meds legals da cumpromiss previs en la
 cunvegna da cumpromiss èn consumads.
-
-102
-
-94
-
-CS 173.110
-
-Cudesch da procedura civila
-
 Art. 392
-
-272
 
 Sentenzias da cumpromiss contestablas
 
@@ -6836,6 +7322,9 @@ Art. 393
 Motivs da recurs
 
 Ina sentenzia da cumpromiss po vegnir contestada mo, sche:
+
+140
+
 a.
 
 il derschader singul da cumpromiss è vegnì nominà en moda irregulara u
@@ -6844,6 +7333,14 @@ sche la dretgira da cumpromiss è vegnida cumponida en moda irregulara;
 b.
 
 la dretgira da cumpromiss è sa declerada nungiustifitgadamain per cumpetenta u per incumpetenta;
+
+SR 173.110
+
+97
+
+272
+
+Giurisdicziun civila
 
 c.
 
@@ -6888,19 +7385,15 @@ da nov a norma da las consideraziuns en la decisiun da refusaziun.
 3 L’aboliziun po vegnir restrenschida a singulas parts da la sentenzia da cumpromiss,
 
 sche las autras parts na dependan betg da quellas.
-
-95
-
-272
-
-Giurisdicziun civila
-
 4 Sche la sentenzia da cumpromiss vegn contestada, perquai che las indemnisaziuns
 
 e las expensas dals derschaders da cumpromiss èn evidentamain excessivas, po
 l’instanza recurs decider sezza davart questas summas.
 
-2. chapitel: Revisiun
+2. chapitel
+
+Revisiun
+
 Art. 396
 
 Motivs da revisiun
@@ -6908,6 +7401,9 @@ Motivs da revisiun
 1 Ina partida po pretender la revisiun da la sentenzia da cumpromiss tar la dretgira
 
 statala ch’è cumpetenta tenor l’artitgel 356 alinea 1, sche:
+
+98
+
 a.
 
 ella vegn a savair posteriuramain fatgs relevants u chatta meds da cumprova
@@ -6918,15 +7414,19 @@ b.
 
 ina procedura penala ha mussà che la sentenzia da cumpromiss era vegnida
 influenzada tras in crim u tras in delict a disfavur da la partida respectiva;
+
+Cudesch da procedura civila
+
+272
+
 ina condemnaziun tras la dretgira penala n’è betg necessaria; sch’ina procedura penala n’è betg pussaivla, po la cumprova vegnir procurada sin in’autra
 via;
-
 c.
 
 i vegn fatg valair che la renconuschientscha dal plant, la retratga dal plant u
 l’accord tras la dretgira da cumpromiss n’hajan nagin effect.
 
-2 La revisiun pervia d’ina violaziun da la CEDU103 po vegnir pretendida, sche:
+2 La revisiun pervia d’ina violaziun da la CEDU141 po vegnir pretendida, sche:
 
 a.
 
@@ -6958,18 +7458,7 @@ Art. 398
 Procedura
 
 Per la procedura valan ils artitgels 330 e 331.
-
-103
-
-96
-
-CS 0.101
-
-Cudesch da procedura civila
-
 Art. 399
-
-272
 
 Refusaziun a la dretgira da cumpromiss
 
@@ -6978,19 +7467,33 @@ Refusaziun a la dretgira da cumpromiss
 cumpromiss e refusescha la chaussa a la dretgira da cumpromiss per laschar giuditgar da nov.
 2 Sche la dretgira da cumpromiss n’è betg cumpletta, vegn applitgà l’artitgel 371.
 
-4. part: Disposiziuns finalas
-1. titel: Execuziun
+4. part
+1. titel
+
+Disposiziuns finalas
+Execuziun
+
 Art. 400
 
 Princips
 
-1 Il Cussegl federal relascha las disposiziuns executivas.
+1 Il Cussegl federal decretescha las disposiziuns executivas.
 2 El metta a disposiziun formulars per ils documents da dretgira e per las inoltraziuns
 
 da las partidas. Ils formulars ch’èn destinads a las inoltraziuns da las partidas ston
 vegnir concepids uschia ch’els pon vegnir emplenids er d’ina partida che n’ha betg
 enconuschientschas giuridicas.
-3 El po incaricar l’Uffizi federal da giustia da relaschar prescripziuns administrativas
+141
+
+SR 0.101
+
+99
+
+272
+
+Giurisdicziun civila
+
+3 El po incaricar l’Uffizi federal da giustia da decretar prescripziuns administrativas
 
 e tecnicas.
 Art. 401
@@ -7002,7 +7505,10 @@ Projects da pilot
 
 ils projects da pilot.
 
-2. titel: Adattaziun da leschas
+2. titel
+
+Adattaziun da leschas
+
 Art. 402
 
 Aboliziun e midada dal dretg vertent
@@ -7012,17 +7518,15 @@ Art. 403
 
 Disposiziuns da coordinaziun
 
-La coordinaziun da las disposiziuns d’auters relaschs cun las disposiziuns da questa
+La coordinaziun da las disposiziuns d’auters decrets cun las disposiziuns da questa
 lescha vegn reglada en l’agiunta 2.
 
-97
+3. titel
+1. chapitel
 
-272
+Disposiziuns transitoricas
+Disposiziuns transitoricas dals 19 da december 2008142
 
-Giurisdicziun civila
-
-3. titel: Disposiziuns transitoricas
-1. chapitel: Disposiziuns transitoricas dals 19 da december 2008104
 Art. 404
 
 Applitgabladad dal dretg vertent
@@ -7050,7 +7554,18 @@ Cunvegna davart la dretgira cumpetenta
 
 La valaivladad d’ina cunvegna davart la dretgira cumpetenta vegn definida tenor
 quel dretg che valeva il mument ch’ella è vegnida fixada.
+142
+
+100
+
+Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (Prescripziuns da protocollaziun), en
+vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719).
+
+Cudesch da procedura civila
+
 Art. 407
+
+272
 
 Giurisdicziun da cumpromiss
 
@@ -7068,87 +7583,32 @@ sentenzia da cumpromiss.
 davant las dretgiras statalas ch’èn cumpetentas tenor l’artitgel 356 vala il dretg
 vertent.
 
-104
-
-98
-
-Integrà tras la cifra I 1 da la LF dals 28 da settember 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (CULF 2013 851; Fegl uffizial federal 2012 5707
-5719)
-
-Cudesch da procedura civila
-
-272
-
-2. chapitel:105
-Disposiziun transitorica tar la midada dals 28 da settember 2012
+2. chapitel143
+Disposiziun transitorica da la midada dals 28 da settember 2012
 Art. 407a
 En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 2012
 da questa lescha entra en vigur, vegnan ils acts processuals reglads tenor il dretg nov
 a partir dal mument da l’entrada en vigur.
 
-4. titel: Referendum ed entrada en vigur
-Art. 408
-1 Questa lescha è suttamessa al referendum facultativ.
-2 Il Cussegl federal fixescha l’entrada en vigur.
+3. chapitel144
+Disposiziun transitorica da la midada dals 20 da mars 2015
+Art. 407b
+1 Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals
 
-Data da l’entrada en vigur: 1. da schaner 2011106
+20 da mars 2015 vala il dretg nov.
+2 Novas pretensiuns giuridicas che vegnan iniziadas tras la midada dal dretg appli-
 
-105
+tgabel èn admissiblas; las parts d’ina decisiun che na vegnan betg contestadas restan
+liantas, uschenavant ch’ellas n’èn betg colliadas materialmain en moda uschè stretga
+cun pretensiuns giuridicas che ston anc vegnir giuditgadas, ch’i sto vegnir fatg
+raschunaivlamain in giudicament cumplessiv.
 
-Integrà tras la cifra I 1 da la LF dals 28 da settember 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (CULF 2013 851; Fegl uffizial federal 2012 5707
-5719)
-106 Conclus dal Cussegl federal dals 31 da mars 2010
+143
 
-99
-
-272
-
-Giurisdicziun civila
-
-Agiunta 1
-(art. 402)
-
-Aboliziun e midada dal dretg vertent
-
-I. Aboliziun dal dretg vertent
-La lescha federala dals 24 da mars 2000 davart la cumpetenza en chaussas civilas107
-vegn abolida.
-
-II. Midada dal dretg vertent
-Las leschas federalas qua sutvart vegnan midadas sco suonda:
-…108
-
-107
-
-[CULF 2000 2355, 2004 2617 agiunta cifra 3, 2005 5685 agiunta cifra 14, 2006 5379
-agiunta cifra II 2]
-108 Las midadas pon vegnir consultadas sut CULF 2010 1739
-
-100
-
-272
-
-Cudesch da procedura civila
-
-Agiunta 2
-(art. 403)
-
-Disposiziuns da coordinaziun
-
-3. Coordinaziun cun la midada dals 19 da december 2008 dal CCS
-(protecziun da creschids, dretg da persunas e dretg dals uffants)
-Independentamain dal fatg, sche la midada dals 19 da december 2008109 dal CCS
-(protecziun da creschids, dretg da persunas e dretg dals uffants) u sch’il Cudesch da
-procedura civila svizzer (CPC) entra en vigur sco emprim, vegn midà il CPC – tras
-la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a
-medem temp – sco suonda:
-…110
-
-109
-110
-
-CS 210
-Las midadas pon vegnir consultadas sut CULF 2010 1739.
+Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (Prescripziuns da protocollaziun), en
+vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719).
+144 Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals
+uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
 
 101
 
@@ -7156,16 +7616,152 @@ Las midadas pon vegnir consultadas sut CULF 2010 1739.
 
 Giurisdicziun civila
 
+4. chapitel145
+Disposiziun transitorica da la midada dals 19 da zercladur 2015
+Art. 407c
+1 En proceduras da divorzi ch’èn pendentas il mument da l’entrada en vigur da la
+
+midada dals 19 da zercladur 2015 vala il dretg nov.
+2 Novas pretensiuns giuridicas che vegnan iniziadas tras la midada dal dretg appli-
+
+tgabel èn admissiblas; las parts da la sentenzia che na vegnan betg contestadas restan
+liantas, uschenavant ch’ellas n’èn betg colliadas materialmain en moda uschè stretga
+cun pretensiuns giuridicas che ston anc vegnir giuditgadas, ch’i sto vegnir fatg
+raschunaivlamain in giudicament cumplessiv.
+
+4. titel
+
+Referendum ed entrada en vigur
+
+Art. 408
+1 Questa lescha è suttamessa al referendum facultativ.
+2 Il Cussegl federal fixescha l’entrada en vigur.
+
+Data da l’entrada en vigur: 1. da schaner 2011146
+
+145
+
+Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun
+da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+146 Conclus dal Cussegl federal dals 31 da mars 2010
+
+102
+
+Cudesch da procedura civila
+
+272
+Agiunta 1
+(art. 402)
+
+Aboliziun e midada dal dretg vertent
+I. Aboliziun dal dretg vertent
+La Lescha federala dals 24 da mars 2000147 davart la cumpetenza en chaussas civilas
+vegn abolida.
+
+II. Midada dal dretg vertent
+Las leschas federalas qua sutvart vegnan midadas sco suonda:
+…148
+
+147
+
+[AS 2000 2355, 2004 2617 agiunta cifra 3, 2005 5685 agiunta cifra 14, 2006 5379 agiunta
+cifra II 2]
+148 Las midadas pon vegnir consultadas en la AS 2010 1739.
+
+103
+
+272
+
+Giurisdicziun civila
+
+Agiunta 2
+(art. 403)
+
+Disposiziuns da coordinaziun
+1. Coordinaziun dal cudesch da procedura civila svizzer cun la nova
+Lescha federala davart la responsabladad civila per l’energia nucleara
+Independentamain dal fatg, sche la Lescha federala dals 13 da zercladur 2008149
+davart la responsabladad civila per l’energia nucleara (nova LRCN) u sch’il
+Cudesch da procedura civila svizzer dals 19 da december 2008 (CPC) entra en
+vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en
+cas che las duas leschas entran en vigur a medem temp – sco suonda:
+Art. 5 al. 1 lit. e
+1 Il dretg chantunal designescha la dretgira ch’è cumpetenta sco suletta instanza
+
+chantunala per:
+e.
+
+dispitas tenor la Lescha federala dals 13 da zercladur 2008150 davart la
+responsabladad civila per l’energia nucleara;
+
+Art. 38a
+
+Donns nuclears
+
+1 Per plants che resultan tras accidents nuclears è stringentamain cumpetenta la dre-
+
+tgira da quel chantun, nua che l’accident ha gì lieu.
+2 Sche quest chantun na po betg vegnir definì cun tschertezza, è stringentamain
+
+cumpetenta la dretgira da quel chantun, nua che l’implant nuclear dal possessur
+responsabel è situà.
+3 Sch’igl existan pliras dretgiras cumpetentas tenor questas reglas, è stringentamain
+
+cumpetenta la dretgira da quel chantun che ha il liom il pli stretg cun l’accident e
+ch’è pertutgà il pli fitg da las consequenzas da l’accident.
+
+2. Coordinaziun da la cifra 19 da l’agiunta 1 cun la nova LRCN
+Independentamain dal fatg, sche la nova LRCN151 u sch’il CPC entra en vigur sco
+emprim, vegn midada la cifra 19 da l’agiunta 1 dal CPC – tras la lescha che entra
+en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – e la
+nova LRCN vegn midada tenor la cifra 20 da l’agiunta 1 dal CPC.
+
+149
+150
+151
+
+104
+
+SR 732.44; BBl 2008 5341
+SR 732.44; BBl 2008 5341
+SR 732.44; BBl 2008 5341
+
+Cudesch da procedura civila
+
+272
+
+3. Coordinaziun cun la midada dals 19 da december 2008 dal CCS
+(protecziun da creschids, dretg da persunas e dretg dals uffants)
+Independentamain dal fatg, sche la midada dals 19 da december 2008152 dal CCS
+(protecziun da creschids, dretg da persunas e dretg dals uffants) u sch’il Cudesch da
+procedura civila svizzer (CPC) entra en vigur sco emprim, vegn midà il CPC – tras
+la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a
+medem temp – sco suonda:
+…153
+
+152
+153
+
+SR 210
+Las midadas pon vegnir consultadas en la AS 2010 1739.
+
+105
+
+272
+
+Giurisdicziun civila
+
 Cuntegn
-1. part: Disposiziuns generalas
-1. titel: Object e champ d’applicaziun
+1. part Disposiziuns generalas
+1. titel Object e champ d’applicaziun
 Object ............................................................................................. Art. 1
 Relaziuns internaziunalas .............................................................. Art. 2
 Organisaziun da las dretgiras e da las autoritads da
 mediaziun ....................................................................................... Art. 3
 
-2. titel: Cumpetenza da las dretgiras e recusaziun
-1. chapitel: Cumpetenza materiala e funcziunala
+2. titel Cumpetenza da las dretgiras e recusaziun
+1. chapitel Cumpetenza materiala e funcziunala
 Princips .......................................................................................... Art. 4
 Suletta instanza chantunala ............................................................ Art. 5
 Dretgira commerziala .................................................................... Art. 6
@@ -7173,8 +7769,8 @@ Dretgira per dispitas che resultan tras assicuranzas
 supplementaras a l’assicuranza da malsauns sociala ..................... Art. 7
 Plant direct davant la dretgira superiura ........................................ Art. 8
 
-2. chapitel: Cumpetenza locala
-1. secziun: Disposiziuns generalas
+2. chapitel Cumpetenza locala
+1. secziun Disposiziuns generalas
 Cumpetenza stringenta................................................................... Art. 9
 Domicil e sedia ............................................................................ Art. 10
 Lieu da dimora ............................................................................. Art. 11
@@ -7187,46 +7783,46 @@ Cunvegna davart la dretgira cumpetenta ..................................... Art
 Acceptaziun taciturna .................................................................. Art. 18
 Giurisdicziun voluntara ............................................................... Art. 19
 
-2. secziun: Dretg da persunas
+2. secziun Dretg da persunas
 Protecziun da la persunalitad e protecziun da datas .................... Art. 20
 Decleranza da mort e da spariziun ............................................... Art. 21
 Rectificaziun dal register da stadi civil ........................................ Art. 22
 
-3. secziun: Dretg da famiglia
+3. secziun Dretg da famiglia
 Inoltraziuns e plants dal dretg matrimonial ................................. Art. 23
 Inoltraziuns e plants concernent il partenadi registrà .................. Art. 24
-102
+Constataziun e contestaziun da la relaziun da figlialanza ........... Art. 25
+106
 
 Cudesch da procedura civila
 
 272
 
-Constataziun e contestaziun da la relaziun da figlialanza ............Art. 25
 Plants sin mantegniment e sin sustegn .........................................Art. 26
 Pretensiuns da mammas betg maridadas ......................................Art. 27
 
-4. secziun: Dretg d’ierta
+4. secziun Dretg d’ierta
 ......................................................................................................Art. 28
 
-5. secziun: Dretgs reals
+5. secziun Dretgs reals
 Bains immobigliars .......................................................................Art. 29
 Chaussas moviblas........................................................................Art. 30
 
-6. secziun: Plants che resultan tras contracts
+6. secziun Plants che resultan tras contracts
 Princip...........................................................................................Art. 31
 Contracts cun consuments ............................................................Art. 32
 Locaziun e fittanza da chaussas immoviblas ................................Art. 33
 Dretg da lavur ...............................................................................Art. 34
 Renunzia a las dretgiras cumpetentas tenor la lescha ...................Art. 35
 
-7. secziun: Plants che resultan d’acziuns scumandadas
+7. secziun Plants che resultan d’acziuns scumandadas
 Princip...........................................................................................Art. 36
 Indemnisaziun dal donn en cas da mesiras preventivas
 nungiustifitgadas...........................................................................Art. 37
 Accidents da vehichels a motor e da velos ...................................Art. 38
 Plant d’adesiun .............................................................................Art. 39
 
-8. secziun: Dretg da commerzi
+8. secziun Dretg da commerzi
 Dretg da societads.........................................................................Art. 40
 Abolì .............................................................................................Art. 41
 Fusiuns, partiziuns, transfurmaziuns e transferiments da
@@ -7236,27 +7832,25 @@ scumond da pajament ............................................................
 Obligaziuns d’emprest ..................................................................Art. 44
 Investiziuns collectivas .................................................................Art. 45
 
-9. secziun: Dretg da scussiun e da concurs
+9. secziun Dretg da scussiun e da concurs
 ......................................................................................................Art. 46
 
-3. chapitel: Recusaziun
+3. chapitel Recusaziun
 Motivs da recusaziun ....................................................................Art. 47
 Obligaziun d’annunzia..................................................................Art. 48
 Dumonda da recusaziun ...............................................................Art. 49
 Decisiun ........................................................................................Art. 50
-
-103
+Consequenzas da la violaziun da las prescripziuns da
+recusaziun .....................................................................................Art. 51
+107
 
 272
 
 Giurisdicziun civila
 
-Consequenzas da la violaziun da las prescripziuns da
-recusaziun .................................................................................... Art. 51
-
-3. titel:
+3. titel
 Princips da procedura e premissas per in process
-1. chapitel: Princips da procedura
+1. chapitel Princips da procedura
 Agir en buna fai ........................................................................... Art. 52
 Attenziun giuridica ...................................................................... Art. 53
 Publicitad da la procedura ........................................................... Art. 54
@@ -7265,12 +7859,12 @@ Interrogaziun tras la dretgira .................................................
 Dretg applitgà d’uffizi ................................................................. Art. 57
 Princip da disposiziun e maxima uffiziala ................................... Art. 58
 
-2. chapitel: Premissas per in process
+2. chapitel Premissas per in process
 Princip .......................................................................................... Art. 59
 Examinaziun da las premissas per in process .............................. Art. 60
 Cunvegna da cumpromiss ............................................................ Art. 61
 
-4. titel:
+4. titel
 Litispendenza e consequenzas da la retratga dal plant
 Cumenzament da la litispendenza ............................................... Art. 62
 Litispendenza en cas che la cumpetenza manca ed en cas
@@ -7278,51 +7872,50 @@ ch’il tip da procedura è fauss ..............................................
 Effects da la litispendenza ........................................................... Art. 64
 Consequenzas da la retratga dal plant .......................................... Art. 65
 
-5. titel: Partidas e participaziun da terzas persunas
-1. chapitel: Capacitad d’esser partida e da processar
+5. titel Partidas e participaziun da terzas persunas
+1. chapitel Capacitad d’esser partida e da processar
 Capacitad d’esser partida ............................................................. Art. 66
 Capacitad da processar ................................................................ Art. 67
 
-2. chapitel: Represchentanza da las partidas
+2. chapitel Represchentanza da las partidas
 Represchentanza contractuala ...................................................... Art. 68
 Incapacitad d’ina partida.............................................................. Art. 69
 
-3. chapitel: Litisconsorzi
+3. chapitel Litisconsorzi
 Litisconsorzi necessari ................................................................. Art. 70
 Litisconsorzi simpel ..................................................................... Art. 71
 Represchentanza cuminaivla ....................................................... Art. 72
 
-104
+4. chapitel Intervenziun
+1. secziun Intervenziun principala
+..................................................................................................... Art. 73
+108
 
 Cudesch da procedura civila
 
 272
 
-4. chapitel: Intervenziun
-1. secziun: Intervenziun principala
-......................................................................................................Art. 73
-
-2. secziun: Intervenziun accessorica
+2. secziun Intervenziun accessorica
 Princip...........................................................................................Art. 74
 Dumonda ......................................................................................Art. 75
 Dretgs da l’intervenient ................................................................Art. 76
 Effects da l’intervenziun...............................................................Art. 77
 
-5. chapitel:
+5. chapitel
 Convocaziun en ina dispita e delegaziun d’ina dispita
-1. secziun: Convocaziun simpla en ina dispita
+1. secziun Convocaziun simpla en ina dispita
 Princips .........................................................................................Art. 78
 Posiziun dal convocà ....................................................................Art. 79
 Effects da la delegaziun da la dispita............................................Art. 80
 
-2. secziun: Delegaziun d’ina dispita
+2. secziun Delegaziun d’ina dispita
 Princips .........................................................................................Art. 81
 Procedura ......................................................................................Art. 82
 
-6. chapitel: Midada da partida
+6. chapitel Midada da partida
 ......................................................................................................Art. 83
 
-6. titel: Plants
+6. titel Plants
 Plant sin condemnaziun ad ina prestaziun ....................................Art. 84
 Plant sin ina pretensiun betg quantifitgada ...................................Art. 85
 Plant parzial ..................................................................................Art. 86
@@ -7331,31 +7924,32 @@ Plant da constataziun ..........................................................
 Plant collectiv ...............................................................................Art. 89
 Accumulaziun da plants ...............................................................Art. 90
 
-7. titel: Valur en dispita
+7. titel Valur en dispita
 Princip...........................................................................................Art. 91
 Utilisaziuns e prestaziuns periodicas ............................................Art. 92
 Litisconsorzi simpel ed accumulaziun da plants ..........................Art. 93
 Cuntraplant ...................................................................................Art. 94
 
-8. titel: Custs da process e giurisdicziun gratuita
-1. chapitel: Custs da process
+8. titel Custs da process e giurisdicziun gratuita
+1. chapitel Custs da process
 Noziuns .........................................................................................Art. 95
-105
+Tariffas .........................................................................................Art. 96
+Infurmaziun davart ils custs da process ........................................Art. 97
+Pajament anticipà dals custs .........................................................Art. 98
+
+109
 
 272
 
 Giurisdicziun civila
 
-Tariffas ......................................................................................... Art. 96
-Infurmaziun davart ils custs da process ....................................... Art. 97
-Pajament anticipà dals custs ........................................................ Art. 98
 Garanzia per l’indemnisaziun da la partida ................................. Art. 99
 Gener ed autezza da la garanzia................................................. Art. 100
 Prestaziun dal pajament anticipà e da la garanzia ..................... Art. 101
 Pajament anticipà per la registraziun da las cumprovas ............ Art. 102
 Meds legals ................................................................................ Art. 103
 
-2. chapitel:
+2. chapitel
 Repartiziun e liquidaziun dals custs da process
 Decisiun davart ils custs da process........................................... Art. 104
 Fixaziun e repartiziun dals custs da process .............................. Art. 105
@@ -7368,13 +7962,13 @@ Liquidaziun dals custs da process ..............................................
 Prorogaziun, relasch, scadenza e tschains dals custs da
 dretgira ....................................................................................... Art. 112
 
-3. chapitel: Regulaziuns spezialas areguard ils custs
+3. chapitel Regulaziuns spezialas areguard ils custs
 Procedura da mediaziun ............................................................. Art. 113
 Procedura da decisiun ................................................................ Art. 114
 Obligaziun da surpigliar ils custs ............................................... Art. 115
 Liberaziun dals custs tenor il dretg chantunal ........................... Art. 116
 
-4. chapitel: Giurisdicziun gratuita
+4. chapitel Giurisdicziun gratuita
 Dretg .......................................................................................... Art. 117
 Dimensiun .................................................................................. Art. 118
 Dumonda e procedura ................................................................ Art. 119
@@ -7383,37 +7977,37 @@ Meds legals ....................................................................
 Liquidaziun dals custs da process .............................................. Art. 122
 Restituziun ................................................................................. Art. 123
 
-9. titel:
+9. titel
 Direcziun dal process, agir processual e termins
-1. chapitel: Direcziun dal process
+1. chapitel Direcziun dal process
 Princips ...................................................................................... Art. 124
-106
+Simplificaziun dal process ......................................................... Art. 125
+Sistida da la procedura ............................................................... Art. 126
+Surdada en cas da proceduras connexas .................................... Art. 127
+110
 
 Cudesch da procedura civila
 
 272
 
-Simplificaziun dal process ..........................................................Art. 125
-Sistida da la procedura................................................................Art. 126
-Surdada en cas da proceduras connexas .....................................Art. 127
 Disciplina en la procedura e process da levsenn ........................Art. 128
 
-2. chapitel: Furmas da l’agir processual
-1. secziun: Lingua da procedura
+2. chapitel Furmas da l’agir processual
+1. secziun Lingua da procedura
 ....................................................................................................Art. 129
 
-2. secziun: Inoltraziuns da las partidas
+2. secziun Inoltraziuns da las partidas
 Furma ..........................................................................................Art. 130
 Dumber .......................................................................................Art. 131
 Inoltraziuns manglusas, querulantas e giuridicamain
 abusivas ......................................................................................Art. 132
 
-3. secziun: Citaziun giudiziala
+3. secziun Citaziun giudiziala
 Cuntegn.......................................................................................Art. 133
 Termin ........................................................................................Art. 134
 Spustament dal termin d’audiziun ..............................................Art. 135
 
-4. secziun: Consegna giudiziala
+4. secziun Consegna giudiziala
 Documents da consegnar ............................................................Art. 136
 En cas da represchentanza ..........................................................Art. 137
 Furma ..........................................................................................Art. 138
@@ -7421,30 +8015,30 @@ Consegna electronica ...........................................................
 Domicil da consegna ..................................................................Art. 140
 Publicaziun uffiziala ...................................................................Art. 141
 
-3. chapitel:
+3. chapitel
 Periodas da scadenza, negligientscha e restituziun
-1. secziun: Periodas da scadenza
+1. secziun Periodas da scadenza
 Cumenzament e calculaziun .......................................................Art. 142
 Observaziun ................................................................................Art. 143
 Prolungaziun ...............................................................................Art. 144
 Interrupziun da las periodas da scadenza ...................................Art. 145
 Effects da l’interrupziun .............................................................Art. 146
 
-2. secziun: Negligientscha e restituziun
+2. secziun Negligientscha e restituziun
 Negligientscha e consequenzas ..................................................Art. 147
 Restituziun ..................................................................................Art. 148
 Procedura da restituziun .............................................................Art. 149
 
-107
+10. titel Cumprova
+1. chapitel Disposiziuns generalas
+Object da la cumprova ................................................................Art. 150
+Fatgs enconuschents ...................................................................Art. 151
+111
 
 272
 
 Giurisdicziun civila
 
-10. titel: Cumprova
-1. chapitel: Disposiziuns generalas
-Object da la cumprova ............................................................... Art. 150
-Fatgs enconuschents .................................................................. Art. 151
 Dretg d’inoltrar cumprovas........................................................ Art. 152
 Cumprovas registradas d’uffizi.................................................. Art. 153
 Decrets areguard las cumprovas ................................................ Art. 154
@@ -7454,55 +8048,55 @@ Liber giudicat a basa da las cumprovas ..................................... Art
 Cumprovas preventivas ............................................................. Art. 158
 Organs d’ina persuna giuridica .................................................. Art. 159
 
-2. chapitel:
+2. chapitel
 Obligaziun da cooperar e dretg da refusar la cooperaziun
-1. secziun: Disposiziuns generalas
+1. secziun Disposiziuns generalas
 Obligaziun da cooperar .............................................................. Art. 160
 Infurmaziun................................................................................ Art. 161
 Cooperaziun refusada giustifitgadamain ................................... Art. 162
 
-2. secziun:
+2. secziun
 Dretg da las partidas da refusar la cooperaziun
 Dretg da refusa ........................................................................... Art. 163
 Refusa nungiustifitgada ............................................................. Art. 164
 
-3. secziun:
+3. secziun
 Dretg da terzas persunas da refusar la cooperaziun
 Dretg cumplessiv da refusar la cooperaziun .............................. Art. 165
 Dretg limità da refusar la cooperaziun....................................... Art. 166
 Refusa nungiustifitgada ............................................................. Art. 167
 
-3. chapitel: Cumprovas
-1. secziun: Cumprovas admissiblas
+3. chapitel Cumprovas
+1. secziun Cumprovas admissiblas
 ................................................................................................... Art. 168
 
-2. secziun: Dar perditga
+2. secziun Dar perditga
 Object ......................................................................................... Art. 169
 Citaziun ...................................................................................... Art. 170
 Furma da l’interrogaziun ........................................................... Art. 171
 Cuntegn da l’interrogaziun ........................................................ Art. 172
 Dumondas cumplementaras ....................................................... Art. 173
-108
+Confruntaziun ............................................................................ Art. 174
+Perditga tras in expert ................................................................ Art. 175
+Protocol ...................................................................................... Art. 176
+
+112
 
 Cudesch da procedura civila
 
 272
 
-Confruntaziun .............................................................................Art. 174
-Perditga tras in expert .................................................................Art. 175
-Protocol.......................................................................................Art. 176
-
-3. secziun: Documents
+3. secziun Documents
 Noziun ........................................................................................Art. 177
 Autenticitad ................................................................................Art. 178
 Forza da cumprova da registers e da documents publics............Art. 179
 Inoltraziun...................................................................................Art. 180
 
-4. secziun: Inspecziun
+4. secziun Inspecziun
 Realisaziun .................................................................................Art. 181
 Protocol.......................................................................................Art. 182
 
-5. secziun: Expertisa
+5. secziun Expertisa
 Princips .......................................................................................Art. 183
 Dretgs ed obligaziuns da l’expert ...............................................Art. 184
 Incumbensa .................................................................................Art. 185
@@ -7511,38 +8105,39 @@ Furniziun da l’expertisa .....................................................
 Negligientscha e mancanzas .......................................................Art. 188
 Expertisa da cumpromiss ............................................................Art. 189
 
-6. secziun: Infurmaziun en scrit
+6. secziun Infurmaziun en scrit
 ....................................................................................................Art. 190
 
-7. secziun:
+7. secziun
 Interrogaziun da las partidas e deposiziun da cumprova
 Interrogaziun da las partidas .......................................................Art. 191
 Deposiziun da cumprova ............................................................Art. 192
 Protocol.......................................................................................Art. 193
 
-11. titel:
+11. titel
 Assistenza giudiziala tranter dretgiras svizras
 Princip.........................................................................................Art. 194
 Acts processuals exequids directamain en in auter chantun .......Art. 195
 Assistenza giudiziala ..................................................................Art. 196
 
-109
+2. part Disposiziuns spezialas
+1. titel Emprova da mediaziun
+1. chapitel
+Champ d’applicaziun ed autoritad da mediaziun
+Princip.........................................................................................Art. 197
+Excepziuns ..................................................................................Art. 198
+Renunzia a la procedura da mediaziun .......................................Art. 199
+
+113
 
 272
 
 Giurisdicziun civila
 
-2. part: Disposiziuns spezialas
-1. titel: Emprova da mediaziun
-1. chapitel:
-Champ d’applicaziun ed autoritad da mediaziun
-Princip ........................................................................................ Art. 197
-Excepziuns ................................................................................. Art. 198
-Renunzia a la procedura da mediaziun ...................................... Art. 199
 Autoritads da mediaziun pariteticas........................................... Art. 200
 Incumbensas da l’autoritad da mediaziun.................................. Art. 201
 
-2. chapitel: Procedura da mediaziun
+2. chapitel Procedura da mediaziun
 Iniziaziun ................................................................................... Art. 202
 Tractativa ................................................................................... Art. 203
 Preschientscha persunala ........................................................... Art. 204
@@ -7550,16 +8145,16 @@ Confidenzialitad da la procedura ...............................................
 Negligientscha ........................................................................... Art. 206
 Custs da la procedura da mediaziun .......................................... Art. 207
 
-3. chapitel: Cunvegna e permissiun da purtar plant
+3. chapitel Cunvegna e permissiun da purtar plant
 Consens da las partidas .............................................................. Art. 208
 Permissiun da purtar plant ......................................................... Art. 209
 
-4. chapitel: Proposta da sentenzia e decisiun
+4. chapitel Proposta da sentenzia e decisiun
 Proposta da sentenzia ................................................................. Art. 210
 Effects ........................................................................................ Art. 211
 Decisiun ..................................................................................... Art. 212
 
-2. titel: Mediaziun extragiudiziala
+2. titel Mediaziun extragiudiziala
 Mediaziun extragiudiziala empè d’ina procedura da
 mediaziun ................................................................................... Art. 213
 Mediaziun extragiudiziala en la procedura da decisiun ............. Art. 214
@@ -7568,28 +8163,28 @@ Relaziun envers la procedura giudiziala .................................... Art
 Approvaziun d’in accord ........................................................... Art. 217
 Custs da la mediaziun extragiudiziala ....................................... Art. 218
 
-3. titel: Procedura ordinaria
-1. chapitel: Champ d’applicaziun
+3. titel Procedura ordinaria
+1. chapitel Champ d’applicaziun
 ................................................................................................... Art. 219
 
-110
+2. chapitel
+Correspundenza e preparaziun da la tractativa principala
+Cumenzament ............................................................................ Art. 220
+Plant ........................................................................................... Art. 221
+Resposta al plant ........................................................................ Art. 222
+Resposta al plant negligida ........................................................ Art. 223
+Cuntraplant ................................................................................ Art. 224
+Segunda correspundenza ........................................................... Art. 225
+Audienzas d’instrucziun ............................................................ Art. 226
+114
 
 Cudesch da procedura civila
 
 272
 
-2. chapitel:
-Correspundenza e preparaziun da la tractativa principala
-Cumenzament .............................................................................Art. 220
-Plant ............................................................................................Art. 221
-Resposta al plant .........................................................................Art. 222
-Resposta al plant negligida .........................................................Art. 223
-Cuntraplant .................................................................................Art. 224
-Segunda correspundenza ............................................................Art. 225
-Audienzas d’instrucziun .............................................................Art. 226
 Midada dal plant .........................................................................Art. 227
 
-3. chapitel: Tractativa principala
+3. chapitel Tractativa principala
 Emprims pleds da las partidas ....................................................Art. 228
 Novs fatgs e novas cumprovas ...................................................Art. 229
 Midada dal plant .........................................................................Art. 230
@@ -7598,59 +8193,59 @@ Pleds finals....................................................................
 Renunzia a la tractativa principala .............................................Art. 233
 Negligientscha a la tractativa principala.....................................Art. 234
 
-4. chapitel: Protocol
+4. chapitel Protocol
 ....................................................................................................Art. 235
 
-5. chapitel: Decisiun
+5. chapitel Decisiun
 Decisiun finala ............................................................................Art. 236
 Decisiun intermediara .................................................................Art. 237
 Cuntegn.......................................................................................Art. 238
 Communicaziun e motivaziun ....................................................Art. 239
 Communicaziun e publicaziun da la sentenzia ...........................Art. 240
 
-6. chapitel: Terminaziun da la procedura senza decisiun
+6. chapitel Terminaziun da la procedura senza decisiun
 Accord, acceptanza dal plant, retratga dal plant .........................Art. 241
 Ina procedura che ha pers ses object per auters motivs ..............Art. 242
 
-4. titel: Procedura simplifitgada
+4. titel Procedura simplifitgada
 Champ d’applicaziun ..................................................................Art. 243
 Plant simplifitgà..........................................................................Art. 244
 Citaziun a la tractativa e prender posiziun..................................Art. 245
 Disposiziuns processualas ..........................................................Art. 246
 Constataziun dals fatgs ...............................................................Art. 247
 
-111
+5. titel Procedura summarica
+1. chapitel Champ d’applicaziun
+Princip.........................................................................................Art. 248
+Cudesch civil svizzer ..................................................................Art. 249
+Dretg d’obligaziuns ....................................................................Art. 250
+Lescha federala dals 11 d’avrigl 1889 davart la scussiun
+ed il concurs ................................................................................Art. 251
+
+2. chapitel Procedura e decisiun
+Dumonda ....................................................................................Art. 252
+Posiziun ......................................................................................Art. 253
+115
 
 272
 
 Giurisdicziun civila
 
-5. titel: Procedura summarica
-1. chapitel: Champ d’applicaziun
-Princip ........................................................................................ Art. 248
-Cudesch civil svizzer ................................................................. Art. 249
-Dretg d’obligaziuns ................................................................... Art. 250
-Lescha federala dals 11 d’avrigl 1889 davart la scussiun
-ed il concurs ............................................................................... Art. 251
-
-2. chapitel: Procedura e decisiun
-Dumonda.................................................................................... Art. 252
-Posiziun...................................................................................... Art. 253
 Cumprovas ................................................................................. Art. 254
 Princip d’inquisiziun .................................................................. Art. 255
 Decisiun ..................................................................................... Art. 256
 
-3. chapitel: Protecziun giuridica en cas clers
+3. chapitel Protecziun giuridica en cas clers
 ................................................................................................... Art. 257
 
-4. chapitel: Scumond giudizial
+4. chapitel Scumond giudizial
 Princip ........................................................................................ Art. 258
 Publicaziun ................................................................................ Art. 259
 Protesta ...................................................................................... Art. 260
 
-5. chapitel:
+5. chapitel
 Mesiras preventivas e document da protecziun
-1. secziun: Mesiras preventivas
+1. secziun Mesiras preventivas
 Princip ........................................................................................ Art. 261
 Cuntegn ...................................................................................... Art. 262
 Mesiras avant la litispendenza ................................................... Art. 263
@@ -7661,127 +8256,129 @@ Execuziun ......................................................................
 Midada ed aboliziun .................................................................. Art. 268
 Resalva ....................................................................................... Art. 269
 
-2. secziun: Document da protecziun
+2. secziun Document da protecziun
 ................................................................................................... Art. 270
 
-112
+6. titel Proceduras spezialas dal dretg matrimonial
+1. chapitel Fatschentas da la procedura summarica
+Champ d’applicaziun ................................................................. Art. 271
+Princip d’inquisiziun .................................................................. Art. 272
+Procedura ................................................................................... Art. 273
+
+2. chapitel Procedura da divorzi
+1. secziun Disposiziuns generalas
+Iniziaziun ................................................................................... Art. 274
+Aboliziun da la chasada cuminaivla .......................................... Art. 275
+Mesiras preventivas ................................................................... Art. 276
+Constataziun dals fatgs .............................................................. Art. 277
+Preschientscha persunala ........................................................... Art. 278
+Approvaziun da la cunvegna ..................................................... Art. 279
+116
 
 Cudesch da procedura civila
 
 272
 
-6. titel: Proceduras spezialas dal dretg matrimonial
-1. chapitel: Fatschentas da la procedura summarica
-Champ d’applicaziun ..................................................................Art. 271
-Princip d’inquisiziun ..................................................................Art. 272
-Procedura ....................................................................................Art. 273
-
-2. chapitel: Procedura da divorzi
-1. secziun: Disposiziuns generalas
-Iniziaziun ....................................................................................Art. 274
-Aboliziun da la chasada cuminaivla ...........................................Art. 275
-Mesiras preventivas ....................................................................Art. 276
-Constataziun dals fatgs ...............................................................Art. 277
-Preschientscha persunala ............................................................Art. 278
-Approvaziun da la cunvegna ......................................................Art. 279
 Cunvegna davart la prevenziun professiunala ............................Art. 280
-Mancanza d’ina cunvegna davart la partiziun da las
-prestaziuns d’extrada ..................................................................Art. 281
+Mancanza d’ina cunvegna davart la cumpensaziun da la
+prevenziun professiunala ............................................................Art. 281
 Contribuziuns da mantegniment .................................................Art. 282
 Unitad da la decisiun ..................................................................Art. 283
 Midada da consequenzas dal divorzi decididas cun vigur
 legala...........................................................................................Art. 284
 
-2. secziun: Divorzi sin dumonda cuminaivla
+2. secziun Divorzi sin dumonda cuminaivla
 Inoltraziun en cas d’ina cunvegna cumpletta .............................Art. 285
 Inoltraziun en cas d’ina cunvegna parziala.................................Art. 286
 Audiziun da las partidas .............................................................Art. 287
 Cuntinuaziun da la procedura e decisiun ....................................Art. 288
 Meds legals .................................................................................Art. 289
 
-3. secziun: Plant da divorzi
+3. secziun Plant da divorzi
 Inoltraziun dal plant ....................................................................Art. 290
 Tractativa da cunvegna ...............................................................Art. 291
 Midada al divorzi sin dumonda cuminaivla ...............................Art. 292
 Midada dal plant .........................................................................Art. 293
 
-4. secziun: Plant sin nunvalaivladad da la lètg e plant da
+4. secziun Plant sin nunvalaivladad da la lètg e plant da
 separaziun
 ....................................................................................................Art. 294
 
-113
+7. titel
+Interess dals uffants en fatschentas dal dretg da
+famiglia
+1. chapitel Disposiziuns generalas
+Princip.........................................................................................Art. 295
+Princip d’inquisiziun e maxima uffiziala....................................Art. 296
+Audiziun dals geniturs e mediaziun extragiudiziala ...................Art. 297
+Audiziun da l’uffant ...................................................................Art. 298
+Ordinaziun d’ina represchentanza da l’uffant ............................Art. 299
+Cumpetenzas da la represchentanza ...........................................Art. 300
+Communicaziun da la decisiun ...................................................Art. 301
+Contribuziuns da mantegniment ...............................................Art. 301a
+
+2. chapitel Procedura summarica: Champ d’applicaziun
+....................................................................................................Art. 302
+
+3. chapitel Plant sin mantegniment e plant da paternitad
+Mesiras preventivas ....................................................................Art. 303
+117
 
 272
 
 Giurisdicziun civila
 
-7. titel: Interess dals uffants en fatschentas dal dretg
-da famiglia
-1. chapitel: Disposiziuns generalas
-Princip ........................................................................................ Art. 295
-Princip d’inquisiziun e maxima uffiziala ................................... Art. 296
-
-2. chapitel: Proceduras dal dretg matrimonial
-Audiziun dals geniturs e mediaziun extragiudiziala .................. Art. 297
-Audiziun da l’uffant ................................................................... Art. 298
-Ordinaziun d’ina represchentanza da l’uffant............................ Art. 299
-Cumpetenzas da la represchentanza .......................................... Art. 300
-Communicaziun da la decisiun .................................................. Art. 301
-
-3. chapitel: Fatschentas da la procedura summarica
-Champ d’applicaziun ................................................................. Art. 302
-
-4. chapitel: Plant sin mantegniment e plant da paternitad
-Mesiras preventivas ................................................................... Art. 303
 Cumpetenza ............................................................................... Art. 304
 
-8. titel: Proceduras en cas d’in partenadi registrà
-1. chapitel: Fatschentas da la procedura summarica
+8. titel Proceduras en cas d’in partenadi registrà
+1. chapitel Fatschentas da la procedura summarica
 Champ d’applicaziun ................................................................. Art. 305
 Procedura ................................................................................... Art. 306
 
-2. chapitel:
+2. chapitel
 Schliaziun e nunvalaivladad dal partenadi registrà
 ................................................................................................... Art. 307
 
-9. titel: Meds legals
-1. chapitel: Appellaziun
-1. secziun: Decisiuns contestablas e motivs d’appellaziun
+9. titel Meds legals
+1. chapitel Appellaziun
+1. secziun Decisiuns contestablas e motivs d’appellaziun
 Decisiuns contestablas ............................................................... Art. 308
 Excepziuns ................................................................................. Art. 309
 Motivs d’appellaziun ................................................................. Art. 310
 
-2. secziun: Appellaziun, resposta a l’appellaziun ed
-appellaziun adesiva
+2. secziun
+Appellaziun, resposta a l’appellaziun ed appellaziun
+adesiva
 Inoltraziun da l’appellaziun ....................................................... Art. 311
 Resposta a l’appellaziun ............................................................ Art. 312
 Appellaziun adesiva ................................................................... Art. 313
 Procedura summarica................................................................. Art. 314
-114
+
+3. secziun Effects e proceduras da l’appellaziun
+Effect suspensiv ......................................................................... Art. 315
+Proceduras davant l’instanza da recurs ...................................... Art. 316
+Novs fatgs, novs meds da cumprova e midada dal plant ........... Art. 317
+Decisiun ..................................................................................... Art. 318
+
+2. chapitel Recurs
+Object contestà........................................................................... Art. 319
+Motivs da recurs ........................................................................ Art. 320
+Inoltraziun dal recurs ................................................................. Art. 321
+Resposta al recurs ...................................................................... Art. 322
+Recurs successiv ........................................................................ Art. 323
+Posiziun da l’instanza precedenta .............................................. Art. 324
+Effect suspensiv ......................................................................... Art. 325
+Novas dumondas, novs fatgs e novs meds da cumprova ........... Art. 326
+Procedura e decisiun .................................................................. Art. 327
+118
 
 Cudesch da procedura civila
 
 272
 
-3. secziun: Effects e proceduras da l’appellaziun
-Effect suspensiv ..........................................................................Art. 315
-Proceduras davant l’instanza da recurs.......................................Art. 316
-Novs fatgs, novs meds da cumprova e midada dal plant ............Art. 317
-Decisiun ......................................................................................Art. 318
-
-2. chapitel: Recurs
-Object contestà ...........................................................................Art. 319
-Motivs da recurs .........................................................................Art. 320
-Inoltraziun dal recurs ..................................................................Art. 321
-Resposta al recurs .......................................................................Art. 322
-Recurs successiv .........................................................................Art. 323
-Posiziun da l’instanza precedenta ...............................................Art. 324
-Effect suspensiv ..........................................................................Art. 325
-Novas dumondas, novs fatgs e novs meds da cumprova............Art. 326
-Procedura e decisiun ...................................................................Art. 327
 Decleranza d’executabilitad tenor la Cunvegna da Lugano .....Art. 327a
 
-3. chapitel: Revisiun
+3. chapitel Revisiun
 Motivs da revisiun ......................................................................Art. 328
 Dumonda da revisiun e termins da revisiun ...............................Art. 329
 Posiziun da la cuntrapartida........................................................Art. 330
@@ -7789,11 +8386,11 @@ Effect suspensiv ...............................................................
 Decisiun davart la dumonda da revisiun ....................................Art. 332
 Nova decisiun en chaussa ...........................................................Art. 333
 
-4. chapitel: Explicaziun e rectificaziun
+4. chapitel Explicaziun e rectificaziun
 ....................................................................................................Art. 334
 
-10. titel: Execuziun
-1. chapitel: Execuziun da decisiuns
+10. titel Execuziun
+1. chapitel Execuziun da decisiuns
 Champ d’applicaziun ..................................................................Art. 335
 Executabilitad .............................................................................Art. 336
 Execuziun directa .......................................................................Art. 337
@@ -7804,39 +8401,39 @@ Examinaziun da l’executabilitad e posiziun da la partida
 che ha pers ..................................................................................Art. 341
 Execuziun d’ina prestaziun cundiziunada u d’ina
 prestaziun che dependa d’ina cuntraprestaziun ..........................Art. 342
-115
+Obligaziun da far, da tralaschar u da tolerar insatge ..................Art. 343
+Deposiziun d’ina decleranza da voluntad ...................................Art. 344
+Indemnisaziun dal donn e transfurmaziun en daners..................Art. 345
+Meds legals da terzas persunas ...................................................Art. 346
+
+2. chapitel Execuziun da documents publics
+Executabilitad .............................................................................Art. 347
+Excepziuns ..................................................................................Art. 348
+Document davart ina prestaziun en daners .................................Art. 349
+Document davart in’autra prestaziun..........................................Art. 350
+Procedura davant la dretgira d’execuziun ..................................Art. 351
+Giudicament giudizial ................................................................Art. 352
+
+3. part Giurisdicziun da cumpromiss
+1. titel Disposiziuns generalas
+Champ d’applicaziun ..................................................................Art. 353
+119
 
 272
 
 Giurisdicziun civila
 
-Obligaziun da far, da tralaschar u da tolerar insatge ................. Art. 343
-Deposiziun d’ina decleranza da voluntad .................................. Art. 344
-Indemnisaziun dal donn e transfurmaziun en daners ................. Art. 345
-Meds legals da terzas persunas .................................................. Art. 346
-
-2. chapitel: Execuziun da documents publics
-Executabilitad ............................................................................ Art. 347
-Excepziuns ................................................................................. Art. 348
-Document davart ina prestaziun en daners ................................ Art. 349
-Document davart in’autra prestaziun ......................................... Art. 350
-Procedura davant la dretgira d’execuziun.................................. Art. 351
-Giudicament giudizial ................................................................ Art. 352
-
-3. part: Giurisdicziun da cumpromiss
-1. titel: Disposiziuns generalas
-Champ d’applicaziun ................................................................. Art. 353
 Object d’ina procedura da cumpromiss ..................................... Art. 354
 Sedia da la dretgira da cumpromiss ........................................... Art. 355
 Dretgiras statalas cumpetentas ................................................... Art. 356
 
-2. titel: Cunvegna da cumpromiss
+2. titel Cunvegna da cumpromiss
 Cunvegna da cumpromiss .......................................................... Art. 357
 Furma ......................................................................................... Art. 358
 Contestaziun da la cumpetenza da la dretgira da
 cumpromiss ................................................................................ Art. 359
 
-3. titel: Constituziun da la dretgira da cumpromiss
+3. titel Constituziun da la dretgira da cumpromiss
 Dumber da commembers ........................................................... Art. 360
 Nominaziun tras las partidas ...................................................... Art. 361
 Nominaziun tras la dretgira statala ............................................ Art. 362
@@ -7845,35 +8442,35 @@ Acceptaziun da l’uffizi ......................................................
 Secretariat .................................................................................. Art. 365
 Perioda d’uffizi .......................................................................... Art. 366
 
-4. titel: Refusa, revocaziun e remplazzament dals
+4. titel
+Refusa, revocaziun e remplazzament dals
 commembers da la dretgira da cumpromiss
 Refusa d’in commember ............................................................ Art. 367
 Refusa da la dretgira da cumpromiss ......................................... Art. 368
 Procedura da refusa.................................................................... Art. 369
 Revocaziun ................................................................................ Art. 370
-116
+Remplazzament d’in commember da la dretgira da
+cumpromiss ................................................................................ Art. 371
+
+5. titel Procedura da cumpromiss
+Litispendenza ............................................................................. Art. 372
+Reglas generalas da procedura................................................... Art. 373
+Mesiras preventivas, segirezza ed indemnisaziun dal donn ...... Art. 374
+Examinaziun da las cumprovas e cooperaziun da la
+dretgira statala ............................................................................ Art. 375
+Litisconsorzi, accumulaziun da plants e participaziun da
+terzas persunas ........................................................................... Art. 376
+Cumpensaziun e cuntraplant ...................................................... Art. 377
+Pajament anticipà dals custs ...................................................... Art. 378
+Garanzia d’indemnisaziun da la partida .................................... Art. 379
+Giurisdicziun gratuita ................................................................ Art. 380
+120
 
 Cudesch da procedura civila
 
 272
 
-Remplazzament d’in commember da la dretgira da
-cumpromiss.................................................................................Art. 371
-
-5. titel: Procedura da cumpromiss
-Litispendenza ..............................................................................Art. 372
-Reglas generalas da procedura ...................................................Art. 373
-Mesiras preventivas, segirezza ed indemnisaziun dal donn .......Art. 374
-Examinaziun da las cumprovas e cooperaziun da la
-dretgira statala ............................................................................Art. 375
-Litisconsorzi, accumulaziun da plants e participaziun da
-terzas persunas ............................................................................Art. 376
-Cumpensaziun e cuntraplant.......................................................Art. 377
-Pajament anticipà dals custs .......................................................Art. 378
-Garanzia d’indemnisaziun da la partida .....................................Art. 379
-Giurisdicziun gratuita .................................................................Art. 380
-
-6. titel: Sentenzia da cumpromiss
+6. titel Sentenzia da cumpromiss
 Dretg applitgabel ........................................................................Art. 381
 Tractativa e votaziun ..................................................................Art. 382
 Sentenzias da cumpromiss intermediaras e parzialas .................Art. 383
@@ -7884,8 +8481,8 @@ Effects da la sentenzia da cumpromiss .......................................Art
 Rectificaziun, explicaziun e cumplettaziun da la sentenzia
 da cumpromiss ............................................................................Art. 388
 
-7. titel: Meds legals
-1. chapitel: Recurs
+7. titel Meds legals
+1. chapitel Recurs
 Recurs tar il Tribunal federal ......................................................Art. 389
 Recurs tar la dretgira chantunala ................................................Art. 390
 Subsidiaritad ...............................................................................Art. 391
@@ -7895,40 +8492,51 @@ Refusaziun per rectifitgar u per cumplettar la sentenzia
 da cumpromiss ............................................................................Art. 394
 Decisiun ......................................................................................Art. 395
 
-2. chapitel: Revisiun
+2. chapitel Revisiun
 Motivs da revisiun ......................................................................Art. 396
 Termins .......................................................................................Art. 397
-117
+Procedura ....................................................................................Art. 398
+Refusaziun a la dretgira da cumpromiss .....................................Art. 399
+
+4. part Disposiziuns finalas
+1. titel Execuziun
+Princips .......................................................................................Art. 400
+Projects da pilot ..........................................................................Art. 401
+
+2. titel Adattaziun da leschas
+Aboliziun e midada dal dretg vertent .........................................Art. 402
+Disposiziuns da coordinaziun .....................................................Art. 403
+
+121
 
 272
 
 Giurisdicziun civila
 
-Procedura ................................................................................... Art. 398
-Refusaziun a la dretgira da cumpromiss .................................... Art. 399
-
-4. part: Disposiziuns finalas
-1. titel: Execuziun
-Princips ...................................................................................... Art. 400
-Projects da pilot ......................................................................... Art. 401
-
-2. titel: Adattaziun da leschas
-Aboliziun e midada dal dretg vertent......................................... Art. 402
-Disposiziuns da coordinaziun .................................................... Art. 403
-
-3. titel: Disposiziuns transitoricas
-1. chapitel:
+3. titel Disposiziuns transitoricas
+1. chapitel
 Disposiziuns transitoricas dals 19 da december 2008
 Applitgabladad dal dretg vertent ............................................... Art. 404
 Meds legals ................................................................................ Art. 405
 Cunvegna davart la dretgira cumpetenta ................................... Art. 406
 Giurisdicziun da cumpromiss .................................................... Art. 407
 
-2. chapitel: Disposiziun transitorica tar la midada
+2. chapitel
+Disposiziun transitorica da la midada
 dals 28 da settember 2012
 ................................................................................................. Art. 407a
 
-4. titel: Referendum ed entrada en vigur
+3. chapitel
+Disposiziun transitorica da la midada dals
+20 da mars 2015
+................................................................................................. Art. 407b
+
+4. chapitel
+Disposiziun transitorica da la midada dals
+19 da zercladur 2015
+..................................................................................................Art. 407c
+
+4. titel Referendum ed entrada en vigur
 ................................................................................................... Art. 408
 
-118
+122
