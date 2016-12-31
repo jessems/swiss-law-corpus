@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/57912/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/57914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 892a
 Sozialhilfeverordnung
 (SHV)
-vom 24. November 2015 (Stand 1. Januar 2016)
+vom 24. November 2015 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 18 Absatz 2, 30 Absatz 1, 31 Absätze 1 und 2, 32 und 45 Unterabsatz
@@ -67,8 +67,7 @@ Zivilrechtlicher Wohnsitz im Sinn dieser Verordnung ist der Wohnsitz nach den Be
 § 3
 
 Zuständige Dienststelle
-Die für die Sozialhilfe des Kantons zuständige Dienststelle ist die Dienststelle Soziales
-und Gesellschaft.
+Die Dienststelle Soziales und Gesellschaft ist die für die Sozialhilfe des Kantons zuständige Dienststelle, soweit der Regierungsrat keine andere Dienststelle bezeichnet. *
 1
 
 § 4
@@ -679,18 +678,23 @@ Nr. 892a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 1
 
 Beschlussdatum
 24.11.2015
+30.08.2016
 
 Inkrafttreten
 01.01.2016
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2015 273
+G 2016-38
 
 14
 
@@ -699,15 +703,20 @@ Nr. 892a
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 24.11.2015
+30.08.2016
 
 Inkrafttreten
 01.01.2016
+01.01.2017
 
 Element
 Erlass
+§ 3 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2015 273
+G 2016-38
