@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.201.0"
 title: "Arrêté relatif à la classification des fonctions et à l'indice horaire des membres de la direction et du personnel enseignant du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2015-10-19"
-source: "https://www.lexfind.ch/tolv/61382/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/61383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11600"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ des membres de la direction et du personnel enseignant
 du Conservatoire de musique neuchâtelois
 
 Etat au
-19 octobre 2015
+er
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
@@ -42,21 +43,20 @@ membres de la direction et du personnel enseignant du Conservatoire de
 musique neuchâtelois, pour les classes professionnelles et non
 professionnelles, sont les suivants:
 Membres de la direction:
-– directeur:
+– directrice ou directeur:
 classe S
-– chargés de mission, coordinateurs:
-classe 7a
-Personnel enseignant:
-– professeurs et chargés de cours enseignant
-(enseignement non professionnel):
-classes 13a – 12a – 11a ............................................
-
+– chargé-e-s de mission, coordinatrices et coordinateurs:
+classe G
 Indice général
+Personnel enseignant:
+– professeur-e-s et chargé-e-s de cours enseignant
+(enseignement non professionnel):
+classe B
 
 30
 
 Les stagiaires sont colloqués au minimum de la classe
-13a. Une réduction de salaire de 10% est opérée.
+B. Une réduction de salaire de 10% est opérée.
 
 o
 
@@ -68,14 +68,16 @@ RSN 451.200.5
 3)
 RSN 451.200.1
 4)
-Teneur selon A du 14 octobre 2015 (FO 2015 N° 41) avec effet au 19 octobre 2015
+Teneur selon A du 14 octobre 2015 (FO 2015 N° 41) avec effet au 19 octobre 2015 et A du 5
+er
+décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
 
 1
 
 451.201.0
-– professeurs et chargés de cours enseignant
+– professeur-e-s et chargé-e-s de cours enseignant
 (enseignement préprofessionnel et professionnel):
-classes 10a – 9a – 8a ................................................
+classe E
 
 24
 
