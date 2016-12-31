@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/52264/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/52265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 575a
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung)
-vom 20. Mai 2014 (Stand 1. April 2016)
+vom 20. Mai 2014 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 20131,
@@ -285,8 +285,8 @@ Nr. 575a
 
 2
 
-Der pauschale Freibetrag besteht aus einem Grundbetrag von 12500 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die
-Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet.
+Der pauschale Freibetrag besteht aus einem Grundbetrag von 10 400 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die
+Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. *
 3
 
 Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um
@@ -549,23 +549,30 @@ Ausbildungsbeiträge werden in der Regel jährlich und nur in der Schweiz ausbez
 § 32
 1
 
+2
+
 Aufhebung eines Erlasses
 
 Die Verordnung zum Stipendiengesetz vom 25. März 20032 wird aufgehoben.
-
-§ 33
-
-Inkrafttreten
-Die Verordnung tritt rückwirkend auf den 19. Mai 2014 in Kraft. Sie ist zu veröffentlichen.
-1
-
-2
 
 G 2003 46 (SRL Nr. 575a)
 
 Nr. 575a
 
 11
+
+§ 32a *
+
+Übergangsbestimmung der Änderung vom 20. Dezember 2016
+Für am 1. Januar 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung
+in der Fassung vom 1. April 20163.
+1
+
+§ 33
+
+Inkrafttreten
+Die Verordnung tritt rückwirkend auf den 19. Mai 2014 in Kraft. Sie ist zu veröffentlichen.
+1
 
 Anhang 1: Pauschalen
 A1.1 Pauschalen im Familien-/Elternbudget (§§ 10–19)
@@ -634,6 +641,14 @@ Ruswil, Schenkon, Sempach, Sursee, Udligenswil, Werthenstein, Wolhusen und alle
 Gemeinden ausserhalb des Kantons Luzern.
 3
 
+SRL Nr. 575a, Fassung in Kraft seit dem 1. April 2016 (G 2016 18)
+
+12
+
+Nr. 575a
+
+3
+
 Region 3:
 a.
 1 Person
@@ -650,15 +665,11 @@ Fr. 19 200.– pro Jahr
 Fr. 20 400.– pro Jahr
 + Fr. 600.– pro Jahr
 
-12
-
-Nr. 575a
-
 § A1-3
 
 Gesundheitskosten (§ 15)
 Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung
-von Prämien der Krankenversicherung vom 12. Dezember 19953 erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz
+von Prämien der Krankenversicherung vom 12. Dezember 19954 erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz
 gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 1
 
@@ -673,10 +684,6 @@ Ausbildungskosten (§ 23)
 a.
 b.
 c.
-d.
-e.
-f.
-g.
 
 Brückenangebote
 Fr. 1000.– pro Jahr
@@ -692,6 +699,11 @@ Fr. 3500.– pro Jahr
 Tertiärstufe B und Weiterbildungen
 effektive Kosten
 ausserordentliche Ausbildungskosten (§ 23 Abs. 4) maximal Fr. 1000.– pro Jahr
+
+d.
+e.
+f.
+g.
 
 § A1-5
 
@@ -714,8 +726,19 @@ Lebenshaltungskosten bei eigenem Haushalt ohne eigene Familie
 
 1
 
-a. * Grundbedarf
+a. *
+4
+
+Grundbedarf
+
+SRL Nr. 866a
+
 Fr. 9060.– pro Jahr
+
+Nr. 575a
+
+13
+
 b.
 Wohnkosten
 Fr. 7800.– pro Jahr
@@ -723,16 +746,9 @@ Fr. 7800.– pro Jahr
 Gesundheitskosten: Aktuelle Richtprämie des Kantons Luzern nach Altersgruppe und
 Prämienregion. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 
-3
-
-SRL Nr. 866a
-
-Nr. 575a
-
 § A1-7
 1
 
-13
 Lebenshaltungskosten bei eigenem Haushalt mit eigener Familie
 (§§ 20 Abs. 2 und 25 Abs. 3 und 4)
 
@@ -765,50 +781,60 @@ Nr. 575a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 17 Abs. 2
 § 24 Abs. 3
 § 26 Abs. 1
 § 27 Abs. 1
 § 29 Abs. 2
+§ 32a
 § A1-6 Abs. 1, a.
 § A1-7 Abs. 1
 § A1-8
 
 Beschlussdatum
 20.05.2014
+20.12.2016
 08.03.2016
 08.03.2016
 08.03.2016
 08.03.2016
+20.12.2016
 08.03.2016
 08.03.2016
 08.03.2016
 
 Inkrafttreten
 19.05.2014
+01.01.2017
 01.04.2016
 01.04.2016
 01.04.2016
 01.04.2016
+01.01.2017
 01.04.2016
 01.04.2016
 01.04.2016
 
 Änderung
 Erstfassung
+geändert
 eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 eingefügt
 
 Fundstelle G
 G 2014 227
+G 2016-71
 G 2016 18
 G 2016 18
 G 2016 18
 G 2016 18
+G 2016-71
 G 2016 18
 G 2016 18
 G 2016 18
@@ -827,6 +853,8 @@ Beschlussdatum
 08.03.2016
 08.03.2016
 08.03.2016
+20.12.2016
+20.12.2016
 
 Inkrafttreten
 19.05.2014
@@ -837,6 +865,8 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.04.2016
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -847,6 +877,8 @@ Erlass
 § A1-6 Abs. 1, a.
 § A1-7 Abs. 1
 § A1-8
+§ 17 Abs. 2
+§ 32a
 
 Änderung
 Erstfassung
@@ -856,6 +888,8 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+geändert
 eingefügt
 
 Fundstelle G
@@ -867,3 +901,5 @@ G 2016 18
 G 2016 18
 G 2016 18
 G 2016 18
+G 2016-71
+G 2016-71
