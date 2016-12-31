@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "851.12"
-title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2016"
+title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2017"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/69943/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/69944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13784"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 Kantonsratsbeschluss
 über den Selbstbehalt bei der Individuellen
 Prämienverbilligung in der Krankenversicherung
-für das Jahr 2016
-vom 14. April 2016 (Stand 1. Januar 2016)
+für das Jahr 2017
+vom 24. März 2017 (Stand 1. Januar 2017)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 70 Ziffer 4, 5 und 14 der Kantonsverfassung vom
 19. Mai 19681) sowie Artikel 2 Absatz 2 des Einführungsgesetzes zum
@@ -25,7 +25,7 @@ Ziff. 1
 1
 
 Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum
-Krankenversicherungsgesetz beträgt für 2016 bis Fr. 35 000.– anrechenbares Einkommen 11,25 Prozent, danach steigt der Selbstbehalt für jede
+Krankenversicherungsgesetz beträgt für 2017 bis Fr. 35 000.– anrechenbares Einkommen 11,25 Prozent, danach steigt der Selbstbehalt für jede
 weitere Fr. 100.– um 0,01 Prozent.
 Ziff. 2
 1
@@ -38,7 +38,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 GDB 101.0
 GDB 851.1
 
-OGS 2016, 27
+OGS 2017. 13
 
 851.12
 
@@ -53,15 +53,15 @@ Element
 
 Fundstelle
 
-14.04.2016
+24.03.2017
 
-01.01.2016
+01.01.2017
 
 Erlass
 
 Erstfassung
 
-OGS 2016, 27
+OGS 2017. 13
 
 2
 
@@ -80,12 +80,12 @@ Fundstelle
 
 Erlass
 
-14.04.2016
+24.03.2017
 
-01.01.2016
+01.01.2017
 
 Erstfassung
 
-OGS 2016, 27
+OGS 2017. 13
 
 3
