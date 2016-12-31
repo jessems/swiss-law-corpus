@@ -3,19 +3,18 @@ jurisdiction: "BL"
 number: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/14659/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/14663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3496"
 format: "pdf"
 ---
 
-1
-
 833
 
-Ergänzungsleistungsgesetz zur AHV und IV
-Vom 15. Februar 1973 (Stand 1. Januar 2016)
+1
 
+Ergänzungsleistungsgesetz zur AHV und IV
+Vom 15. Februar 1973 (Stand 1. Januar 2017)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -27,16 +26,12 @@ Zweck
 1
 Dieses Gesetz regelt die Ausrichtung von Leistungen nach der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 § 1a *
-Heime
+Heime (Art 25a Absatz 1 ELV3)) *
 1
-Als im bundesrechtlichen Sinne kantonal anerkannte Heime gelten:
-a.
-die gemäss der kantonalen Sozialhilfegesetzgebung generell anerkannten sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten
-Heime;
-b.
-die übrigen Heime gemäss der kantonalen Sozialhilfegesetzgebung bis
-zum 31. Dezember 2010, sofern eine Tarifvereinbarung mit dem Kanton
-besteht;
+Als im bundesrechtlichen Sinne kantonal bewilligte und anerkannte Heime
+gelten: *
+a. * die gemäss der kantonalen Sozialhilfegesetzgebung bewilligten bzw. generell anerkannten sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten Heime;
+b. * die gemäss dem Gesetz vom 29. September 2016 4) über die Behindertenhilfe (BHG) anerkannten Heime;
 c.
 die auf den kantonalen Pflegeheimlisten aufgeführten Heime;
 d.
@@ -47,8 +42,15 @@ Persönliche Auslagen
 Der Regierungsrat legt für Personen, die in Heimen oder Spitälern leben, die
 Höhe der Beiträge für persönliche Auslagen fest.
 
-1) GS 29.276, SGS 100
-2) In der Volksabstimmung vom 20. Mai 1973 angenommen.
+1)
+2)
+3)
+4)
+
+GS 29.276, SGS 100
+In der Volksabstimmung vom 20. Mai 1973 angenommen.
+SR 831.301
+GS 2016.071, SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -71,14 +73,17 @@ sowie am Kostenanteil der versicherten Person für Pflegeleistungen. *
 Anrechenbare Kosten in Heimen für Kinder, Jugendliche und
 Erwachsene
 1
-Bei Personen, die in einem Heim leben, gelten die Taxen als anrechenbare
-Heimkosten.
+Bei Personen, die in einem Heim leben, gelten grundsätzlich die Taxen als
+anrechenbare Heimkosten. *
+2
+In der Behindertenhilfe entsprechen die Taxen den Kosten für die nicht personalen Leistungen gemäss § 19 des Gesetzes vom 29. September 2016 1) über
+die Behindertenhilfe (BHG). *
 § 2c *
 Krankheits- und Behinderungskosten
 1
 Der Regierungsrat legt fest:
 a.
-die Vergütungen für die einzelnen Krankheits- und Behinderungskosten,
+die Vergütungen für die einzelnen Krankheits- und Behinderungskosten;
 b.
 die Höchstbeträge für die zusätzlich zur jährlichen Ergänzungsleistung
 vergüteten Krankheits- und Behinderungskosten.
@@ -104,11 +109,8 @@ Die Durchführung dieses Gesetzes wird der Ausgleichskasse des Kantons
 Basel-Landschaft übertragen. Die sich daraus ergebenden Verwaltungskosten
 werden ihr aus der Staatskasse vergütet. Die Ausgleichskasse informiert die
 möglichen Anspruchsberechtigten durch regelmässige und gezielte Massnahmen. *
-2
-Die Mitwirkung der Gemeindezweigstellen richtet sich sinngemäss nach der
-Gesetzgebung über die Alters- und Hinterlassenenversicherung. Die Kosten,
-die den Gemeindezweigstellen aufgrund dieses Gesetzes erwachsen, gehen
-zulasten der Einwohnergemeinden.
+1) GS 2016.071, SGS 853
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.130
@@ -116,6 +118,12 @@ GS 25.130
 3
 
 833
+
+Die Mitwirkung der Gemeindezweigstellen richtet sich sinngemäss nach der
+Gesetzgebung über die Alters- und Hinterlassenenversicherung. Die Kosten,
+die den Gemeindezweigstellen aufgrund dieses Gesetzes erwachsen, gehen
+zulasten der Einwohnergemeinden.
+2
 
 § 7
 Auskunfts- und Schweigepflicht
@@ -149,14 +157,6 @@ Berichterstattung
 1
 Die kantonale Ausgleichskasse erstattet über die Ergänzungsleistungen jährlich Bericht und legt die Jahresrechnung vor.
 
-3 Rechtspflege
-§ 11 *
-Einsprache
-1
-Gegen Verfügungen der Ausgleichskasse Basel-Landschaft kann innerhalb
-von 30 Tagen bei dieser schriftlich oder bei persönlicher Vorsprache mündlich
-und begründet Einsprache erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.130
@@ -164,7 +164,14 @@ GS 25.130
 833
 
 4
+3 Rechtspflege
 
+§ 11 *
+Einsprache
+1
+Gegen Verfügungen der Ausgleichskasse Basel-Landschaft kann innerhalb
+von 30 Tagen bei dieser schriftlich oder bei persönlicher Vorsprache mündlich
+und begründet Einsprache erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
 § 12 *
 Beschwerde
 1
@@ -190,6 +197,14 @@ Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 25.130
+
+5
+
+833
+
 § 15
 Aufhebung bisherigen Rechts
 1
@@ -197,11 +212,12 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden das Gesetz
 vom 7. März 19661) über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung und der Landratsbeschluss vom 2. November
 19722) betreffend die Erhöhung der Einkommensgrenzen und der Einkommensabzüge für die Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
 § 16
-Inkrafttreten, Verordnung
+In-Kraft-Treten, Verordnung
 1
-Der Landrat bestimmt das Inkrafttreten dieses Gesetzes. 3)
+Der Landrat bestimmt das In-Kraft-Treten dieses Gesetzes.3)
 2
 Der Regierungsrat erlässt die Verordnung zu diesem Gesetz. *
+
 1) GS 23.286
 2) GS 24.835
 3) Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
@@ -212,7 +228,7 @@ GS 25.130
 
 833
 
-5
+6
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -425,13 +441,83 @@ Name und Inhalt geändert
 
 GS 2016.003
 
+29.09.2016
+
+01.01.2017
+
+§ 1a
+
+Titel geändert
+
+GS 2016.071
+
+29.09.2016
+
+01.01.2017
+
+§ 1a Abs. 1
+
+geändert
+
+GS 2016.071
+
+29.09.2016
+
+01.01.2017
+
+§ 1a Abs. 1, lit. a.
+
+geändert
+
+GS 2016.071
+
+29.09.2016
+
+01.01.2017
+
+§ 1a Abs. 1, lit. b.
+
+geändert
+
+GS 2016.071
+
+29.09.2016
+
+01.01.2017
+
+§ 2b Abs. 1
+
+geändert
+
+GS 2016.071
+
+29.09.2016
+
+01.01.2017
+
+§ 2b Abs. 2
+
+eingefügt
+
+GS 2016.071
+
+29.09.2016
+
+01.01.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.071
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.130
 
 833
 
-6
+7
 
 Änderungstabelle - Nach Artikel
 Element
@@ -484,6 +570,46 @@ eingefügt
 
 GS 36.268
 
+§ 1a
+
+29.09.2016
+
+01.01.2017
+
+Titel geändert
+
+GS 2016.071
+
+§ 1a Abs. 1
+
+29.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.071
+
+§ 1a Abs. 1, lit. a.
+
+29.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.071
+
+§ 1a Abs. 1, lit. b.
+
+29.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.071
+
 §2
 
 21.06.2007
@@ -523,6 +649,26 @@ GS 37.483
 eingefügt
 
 GS 36.268
+
+§ 2b Abs. 1
+
+29.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.071
+
+§ 2b Abs. 2
+
+29.09.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.071
 
 § 2c
 
@@ -640,11 +786,22 @@ Anhang 1
 
 01.01.2016
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2016.003
 
+dert
+Anhang 1
+
+29.09.2016
+
+01.01.2017
+
 * Änderungstabellen am Schluss des Erlasses
+
+Inhalt geändert
+
+GS 2016.071
 
 GS 25.130
 
@@ -677,6 +834,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+29.09.2016
+
+2016.071
+
+01.01.2017
+
+LRV 2015-243
 
 28.01.2016
 
