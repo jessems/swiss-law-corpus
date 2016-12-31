@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "327"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2016-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/327/versions/2899/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/327/versions/3066/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10258"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Justizvollzug
 
 (JVV)
 
-vom 24.03.2016 (Stand 01.07.2016)
+vom 24.03.2016 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -52,11 +52,13 @@ beschliesst:
 
 <sup>4</sup> Sie entscheidet auf Antrag des Arztes oder der Ärztin über die Anordnung der Zwangsmedikation nach § 36 JVG oder der Zwangsernährung nach § 39 JVG.
 
-<sup>5</sup> 5 Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug von Strafen und Massnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010 (FLG)[^5] ab.
+<sup>5</sup> Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug von Strafen und Massnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010 (FLG)[^5] ab.
+
+<sup>6</sup> Sie ist die kantonale Koordinationsstelle nach dem Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^6]. \*
 
 ###### § 4 Aufgabenbereich des Vollzugs- und Bewährungsdienstes
 
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst vollzieht die Strafbefehle und -urteile der Staatsanwaltschaft und der kantonalen Gerichte, soweit das Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 2010[^6] und diese Verordnung die Zuständigkeit nicht einer anderen Dienststelle beziehungsweise das Bundesrecht einer richterlichen Behörde überträgt.
+<sup>1</sup> Der Vollzugs- und Bewährungsdienst vollzieht die Strafbefehle und -urteile der Staatsanwaltschaft und der kantonalen Gerichte, soweit das Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 2010[^7] und diese Verordnung die Zuständigkeit nicht einer anderen Dienststelle beziehungsweise das Bundesrecht einer richterlichen Behörde überträgt.
 
 <sup>2</sup> Er vollzieht namentlich Strafbefehle und -urteile betreffend
 
@@ -69,17 +71,17 @@ beschliesst:
 - g. vorzeitig angeordnete Freiheitsstrafen und Massnahmen,
 - h. andere Massnahmen, soweit diese in dieser Verordnung oder einem anderen Erlass nicht einer anderen Behörde übertragen sind.
 
-<sup>3</sup> Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetz- buch und zum Militärstrafgesetz vom 19. September 2006[^7] Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des Bundes sowie Strafverfügungen des Auditors und Urteile der Militärgerichte.
+<sup>3</sup> Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetz- buch und zum Militärstrafgesetz vom 19. September 2006[^8] Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des Bundes sowie Strafverfügungen des Auditors und Urteile der Militärgerichte.
 
 <sup>4</sup> Er prüft die gesetzlichen Voraussetzungen zum Vollzug von Amtes wegen.
 
-<sup>5</sup> Er informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme im Sinn von § 13 Absatz 3 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^8].
+<sup>5</sup> Er informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme im Sinn von § 13 Absatz 3 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^9].
 
 ###### § 5 Oberstaatsanwaltschaft
 
 <sup>1</sup> Die Oberstaatsanwaltschaft
 
-- a. ist gemäss Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^9] zuständige Behörde für Stellungnahmen und Informationen zuhanden der Bundesbehörden, für die Geltendmachung von Rückerstattungsansprüchen und für das Einlegen von Rechtsmitteln,
+- a. ist gemäss Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^10] zuständige Behörde für Stellungnahmen und Informationen zuhanden der Bundesbehörden, für die Geltendmachung von Rückerstattungsansprüchen und für das Einlegen von Rechtsmitteln,
 - b. schliesst mit privaten Einrichtungen im Jugendstrafbereich, denen die Bewilligung zum Vollzug von Schutzmassnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von § 20i FLG ab.
 
 ###### § 6 Jugendanwaltschaft
@@ -88,7 +90,7 @@ beschliesst:
 
 ###### § 7 Vollzugseinrichtungen
 
-<sup>1</sup> Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^10] (Strafvollzugskonkordat) vollzogen.
+<sup>1</sup> Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^11] (Strafvollzugskonkordat) vollzogen.
 
 <sup>2</sup> Sie können auch in anderen Vollzugseinrichtungen vollzogen werden, wenn die Art der Sanktion und das Bundesrecht dies zulassen.
 
@@ -101,9 +103,9 @@ beschliesst:
 - a. Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug,
 - b. Freiheits- und Ersatzfreiheitsstrafen in der Form der Halbgefangenschaft gemäss den Artikeln 77b und 79 StGB,
 - c. Freiheits- und Ersatzfreiheitsstrafen in der Form des tageweisen Vollzuges gemäss Artikel 79 StGB,
-- d. Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom 20. Juni 2003[^11],
+- d. Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom 20. Juni 2003[^12],
 - e. Untersuchungs- und Sicherheitshaft,
-- f. fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^12],
+- f. fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^13],
 - g. vorläufigen Festnahme,
 - h. Zwangsmassnahmen im Ausländerrecht.
 
@@ -441,7 +443,7 @@ nicht vollzogen werden kann.
 
 ###### § 52 Landesverweisung
 
-<sup>1</sup> Das Amt für Migration vollzieht Landesverweisungen nach den Artikeln 66a und 66a<sup>bis</sup> StGB und den Artikeln 49a und 49a<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^13].
+<sup>1</sup> Das Amt für Migration vollzieht Landesverweisungen nach den Artikeln 66a und 66a<sup>bis</sup> StGB und den Artikeln 49a und 49a<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^14].
 
 <sup>2</sup> Der Vollzugs- und Bewährungsdienst teilt dem Amt für Migration den Zeitpunkt der bedingten oder endgültigen Entlassung aus dem Sanktionenvollzug rechtzeitig mit.
 
@@ -712,7 +714,7 @@ nicht vollzogen werden kann.
 
 ###### § 90 Aufsichtsbeschwerden
 
-<sup>1</sup> Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^14].
+<sup>1</sup> Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^15].
 
 # 11 Aufsichtskommissionen
 
@@ -744,7 +746,7 @@ nicht vollzogen werden kann.
 
 ###### § 94 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über den Justizvollzug vom 12. Dezember 2006[^15] wird aufgehoben.
+<sup>1</sup> Die Verordnung über den Justizvollzug vom 12. Dezember 2006[^16] wird aufgehoben.
 
 ###### § 95 Inkrafttreten
 
@@ -757,25 +759,28 @@ G 2016 42
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.03.2016 | 01.07.2016 | Erstfassung | G 2016 42 |
+| § 3 Abs. 6 | 02.11.2016 | 01.01.2017 | eingefügt | G 2016-57 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 24.03.2016 | 01.07.2016 | Erlass | Erstfassung | G 2016 42 |
+| 02.11.2016 | 01.01.2017 | § 3 Abs. 6 | eingefügt | G 2016-57 |
 
 [^1]: G 2016 21 (SRL Nr. 305)
 [^2]: SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SR 312.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^4]: SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^5]: SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^6]: SRL Nr. 260
-[^7]: SR 311.01
-[^8]: SRL Nr. 354
-[^9]: SR 312.4
-[^10]: SRL Nr. 325
-[^11]: SR 311.1
-[^12]: SR 210
-[^13]: SR 321.0
-[^14]: SRL Nr. 40
-[^15]: G 2006 422 (SRL Nr. 327)
+[^6]: SR 150.2
+[^7]: SRL Nr. 260
+[^8]: SR 311.01
+[^9]: SRL Nr. 354
+[^10]: SR 312.4
+[^11]: SRL Nr. 325
+[^12]: SR 311.1
+[^13]: SR 210
+[^14]: SR 321.0
+[^15]: SRL Nr. 40
+[^16]: G 2006 422 (SRL Nr. 327)
