@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° gennaio 2016)
+del 4 aprile 2007 (Stato 1° gennaio 2017)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
@@ -243,86 +243,114 @@ territorio doganale estero sono esenti da dazio.
 
 devono essere esportati se vengono distrutti in detto territorio. Occorre presentare
 all’ufficio doganale un certificato di distruzione ufficiale.
-Art. 14
+Art. 147
 
 Controlli
 (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-L’Amministrazione delle dogane è abilitata a verificare il registro del bestiame
-durante il pascolo transfrontaliero.
+L’Amministrazione federale delle dogane (AFD) è abilitata a verificare il registro
+del bestiame durante il pascolo transfrontaliero.
 
 Sezione 4: Obbligazione doganale
-Art. 15
+Art. 158
 
 Modalità di pagamento
 (art. 73 cpv. 2 LD)
 
-1 L’obbligazione doganale può essere pagata come segue:
+L’obbligazione doganale può essere pagata come segue:
+7
+8
 
 4
 
-a.
-
-nell’ambito della procedura accentrata di conteggio dell’Amministrazione
-delle dogane (PCD): non in contanti mediante fattura;
-
-b.
-
-nell’ambito del traffico turistico: in contanti e in franchi svizzeri o mediante
-carta di addebito o credito accettata dall’Amministrazione delle dogane;
+Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3681).
+Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3681).
 
 Dogane. O del DFF
 
-c.
-
 631.011
 
-negli altri casi: in contanti e in franchi svizzeri o mediante assegni accettati
-dall’Amministrazione delle dogane.
+a.
 
-2 In casi eccezionali l’Amministrazione delle dogane può accettare anche valute
+nell’ambito della procedura accentrata di conteggio dell’AFD (PCD): non in
+contanti mediante fattura;
 
-estere.
+b.
+
+in contanti e in franchi svizzeri;
+
+c.
+
+in contanti e nelle valute estere accettate dall’AFD al tasso di cambio fissato
+da quest’ultima;
+
+d.
+
+mediante carta di debito o credito accettata dall’AFD;
+
+e.
+
+mediante assegni accettati dall’AFD.
+
 Art. 16
 
 Agevolazioni di pagamento
 (art. 73 cpv. 2 LD)
 
-1 Nell’ambito della PCD il termine di pagamento è di 60 giorni al massimo, a condizione che venga effettuato un deposito in contanti.
-2 L’Amministrazione delle dogane può, su richiesta, autorizzare pagamenti rateali
+1 Nell’ambito della PCD il termine di pagamento è di 60 giorni al massimo, a condi-
 
-se, a causa della situazione del debitore, il pagamento dell’intera obbligazione doganale comporterebbe per esso notevoli difficoltà economiche o sociali.
-Art. 177
+zione che venga effettuato un deposito in contanti.
+2 L’AFD9 può, su richiesta, autorizzare pagamenti rateali se, a causa della situazione
+del debitore, il pagamento dell’intera obbligazione doganale comporterebbe per esso
+notevoli difficoltà economiche o sociali.
+
+Art. 1710
 
 Interesse di mora e rimunerativo
 (art. 74 cpv. 2 e 4 LD; art. 187 cpv. 1 e 188 cpv. 2 OD)
 
 L’importo dell’interesse di mora e di quello rimunerativo nonché la deroga
 all’obbligo di pagamento dell’interesse sono disciplinati nell’ordinanza del DFF
-dell’11 dicembre 20098 concernente l’interesse moratorio e rimuneratorio.
+dell’11 dicembre 200911 concernente l’interesse moratorio e rimuneratorio.
 
 Sezione 5: Realizzazione del pegno doganale e vendita di titoli
-Art. 189
+Art. 1812
 Art. 19
 
 Avviso d’incanto
 
-(art. 87 cpv. 3 LD; art. 221d OD)10
+(art. 87 cpv. 3 LD; art. 221d OD)13
 
-1 L’Amministrazione delle dogane annuncia l’incanto di un pegno doganale con
+1 L’AFD annuncia l’incanto di un pegno doganale con bando pubblico.
 
-bando pubblico.
-2 Essa informa le seguenti persone per lettera raccomandata in merito alla realizza-
-
-zione, sempre che esse risultino note all’Amministrazione delle dogane e siano
-domiciliate o abbiano un recapito in Svizzera:11
-
-7
-8
 9
 10
 11
+12
+13
 
+Nuova espr. giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3681). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1073).
+RS 641.207.1
+Abrogato dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012
+(RU 2012 3845).
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
+1° ago. 2012 (RU 2012 3845).
+
+5
+
+631.011
+
+Ordinamento generale delle dogane
+
+2 Essa informa le seguenti persone per lettera raccomandata in merito alla realizza-
+
+zione, sempre che esse risultino note all’AFD e siano domiciliate o abbiano un
+recapito in Svizzera:14
 a.
 
 il debitore doganale o il fideiussore;
@@ -334,30 +362,16 @@ il proprietario del pegno doganale;
 c.
 
 le persone che possiedono o custodiscono la merce o la cosa.
-Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
-RS 641.207.1
-Abrogato dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012
-(RU 2012 3845).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-Nuovo testo giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012
-(RU 2012 3845).
 
-5
-
-631.011
 Art. 20
-
-Ordinamento generale delle dogane
 
 Condizioni dell’incanto
 
-(art. 87 cpv. 3 LD; art. 221d OD)12
+(art. 87 cpv. 3 LD; art. 221d OD)15
 
-1 Prima di procedere all’incanto, l’Amministrazione delle dogane stabilisce le condi-
+1 Prima di procedere all’incanto, l’AFD stabilisce le condizioni dello stesso. Esse
 
-zioni dello stesso. Esse comprendono:
+comprendono:
 a.
 
 il modo di chiamata delle merci all’asta (isolatamente o a lotti);
@@ -372,16 +386,16 @@ il modo di pagamento; e
 
 d.
 
-l’indicazione che l’incanto ha luogo senza garanzia (art. 234 cpv. 3 del Codice delle obbligazioni, CO13).
+l’indicazione che l’incanto ha luogo senza garanzia (art. 234 cpv. 3 del Codice delle obbligazioni, CO16).
 
-2 L’Amministrazione delle dogane stabilisce il prezzo minimo di aggiudicazione in
+2 L’AFD stabilisce il prezzo minimo di aggiudicazione in modo tale che corrisponda
 
-modo tale che corrisponda all’importo del credito garantito dal pegno doganale.
+all’importo del credito garantito dal pegno doganale.
 Art. 21
 
 Modo di procedere
 
-(art. 87 cpv. 3 LD; art. 221d OD)14
+(art. 87 cpv. 3 LD; art. 221d OD)17
 
 1 Gli uffici d’esecuzione oppure le autorità o le organizzazioni competenti secondo il
 
@@ -390,40 +404,26 @@ diritto cantonale sono responsabili dello svolgimento delle vendite all’incant
 3 L’ufficio competente per l’incanto aggiudica la merce o la cosa in vendita al mag-
 
 gior offerente, qualora l’offerta raggiunga il prezzo minimo di aggiudicazione.
-D’intesa con l’Amministrazione delle dogane, esso può consentire la delibera anche
-ad un prezzo inferiore se dalle circostanze si può inferire l’improbabilità che un
-secondo incanto dia miglior risultato.
+D’intesa con l’AFD, esso può consentire la delibera anche ad un prezzo inferiore se
+dalle circostanze si può inferire l’improbabilità che un secondo incanto dia miglior
+risultato.
 4 Detto
 
 ufficio deve redigere un verbale dell’incanto e trasmetterne una copia
-all’Amministrazione delle dogane.
+all’AFD.
 
-5 L’incanto può essere impugnato conformemente all’articolo 230 CO15.
+5 L’incanto può essere impugnato conformemente all’articolo 230 CO18.
 
-Art. 22
-
-Pagamento del prezzo della delibera
-(art. 87 cpv. 3 LD; art. 221d OD)16
-
-1 La persona alla quale è fatta la delibera è vincolata dalla propria offerta (art. 231
-
-CO17).
-2 La merce o la cosa aggiudicata non è consegnata se non dopo il pagamento o la
-
-prestazione d’una garanzia. La conservazione avviene per conto e a rischio del
-deliberatario.
-12
-13
 14
 15
 16
 17
+18
 
 6
 
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-RS 220
+Nuovo testo giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012
+(RU 2012 3845).
 Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
 1° ago. 2012 (RU 2012 3845).
 RS 220
@@ -433,17 +433,28 @@ RS 220
 
 Dogane. O del DFF
 
+Art. 22
+
 631.011
 
-3 Se il deliberatario non osserva i propri impegni, l’Amministrazione delle dogane
+Pagamento del prezzo della delibera
+(art. 87 cpv. 3 LD; art. 221d OD)19
 
-può sia rescindere il contratto di vendita sia esigere il prezzo ricorrendo alla garanzia
-in sue mani.
+1 La persona alla quale è fatta la delibera è vincolata dalla propria offerta (art. 231
+
+CO20).
+2 La merce o la cosa aggiudicata non è consegnata se non dopo il pagamento o la
+
+prestazione d’una garanzia. La conservazione avviene per conto e a rischio del
+deliberatario.
+3 Se il deliberatario non osserva i propri impegni, l’AFD può sia rescindere il con-
+
+tratto di vendita sia esigere il prezzo ricorrendo alla garanzia in sue mani.
 Art. 23
 
 Secondo incanto
 
-(art. 87 cpv. 3 LD; art. 221d OD)18
+(art. 87 cpv. 3 LD; art. 221d OD)21
 
 1 Se non vi fu aggiudicazione o se il contratto di vendita fu rescisso, viene ordinato
 
@@ -453,19 +464,20 @@ un secondo incanto.
 4 Se il pegno doganale rimane invenduto anche dopo il secondo incanto, si procede a
 una vendita a trattativa privata.
 
-Art. 24 e 2519
+Art. 24 e 2522
 Art. 26
 
 Vendita di titoli
+(art. 87 cpv. 3 LD; art. 221d OD)23
 
-(art. 87 cpv. 3 LD; art. 221d OD)20
+1 Prima di procedere alla vendita dei titoli depositati, l’AFD fissa un termine per il
 
-1 Prima di procedere alla vendita dei titoli depositati, l’Amministrazione delle dogane fissa un termine per il pagamento del debito doganale.
+pagamento del debito doganale.
 2 La vendita di titoli è ammessa soltanto se:
 
 a.
 
-vi è una decisione dell’Amministrazione delle dogane passata in giudicato; e
+vi è una decisione dell’AFD passata in giudicato; e
 
 b.
 
@@ -474,32 +486,25 @@ il termine fissato per il pagamento del debito doganale secondo l’articolo 196
 3 La
 
 vendita di titoli viene effettuata dalla Banca nazionale svizzera su ordine
-dell’Amministrazione delle dogane.
+dell’AFD.
 
 4 Per il rimanente si applica per analogia l’articolo 25.
 
-Sezione 6: Amministrazione delle dogane
-Art. 27
-
-Funzioni e gradi nel Corpo delle guardie di confine
-(art. 91 cpv. 1 LD; art. 221a cpv. 3 OD)21
-
-1 Le funzioni dei membri del Corpo delle guardie di confine e i gradi ad esse asse-
-
-gnati figurano nell’allegato 2.
-18
 19
 20
 21
+22
+23
 
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
+1° ago. 2012 (RU 2012 3845).
+RS 220
 Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
 1° ago. 2012 (RU 2012 3845).
 Abrogati dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012
 (RU 2012 3845).
 Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
 1° ago. 2012 (RU 2012 3845).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
-1° apr. 2011 (RU 2011 1073).
 
 7
 
@@ -507,6 +512,15 @@ Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vig
 
 Ordinamento generale delle dogane
 
+Sezione 6: Amministrazione federale delle dogane24
+Art. 27
+
+Funzioni e gradi nel Corpo delle guardie di confine
+(art. 91 cpv. 1 LD; art. 221a cpv. 3 OD)25
+
+1 Le funzioni dei membri del Corpo delle guardie di confine e i gradi ad esse asse-
+
+gnati figurano nell’allegato 2.
 2 Se a una funzione sono assegnati più gradi, il capo del Corpo delle guardie di
 
 confine stabilisce il grado nel singolo caso.
@@ -516,21 +530,23 @@ Corpo delle guardie di confine decide se il grado attuale può essere mantenuto.
 4 Il capo del Corpo delle guardie di confine può assegnare temporaneamente un
 
 grado superiore ai membri del Corpo delle guardie di confine che, nell’esercizio
-della loro funzione, espletano compiti particolarmente impegnativi.22
-Art. 28
-
-Accordi concernenti l’adempimento di compiti di polizia
-nell’area di confine
-(art. 97 cpv. 3 LD)
-
-La Direzione generale delle dogane è autorizzata a concludere con i Cantoni di
-confine accordi concernenti l’adempimento dei compiti di polizia nell’area di confine.
+della loro funzione, espletano compiti particolarmente impegnativi.26
+Art. 2827
 Art. 29
 
 Circondari doganali
-(art. 91 cpv. 1 LD; art. 221a cpv. 2 OD)23
+(art. 91 cpv. 1 LD; art. 221a cpv. 2 OD)28
 
 Il territorio della Confederazione è suddiviso nei seguenti circondari doganali:
+
+24
+25
+26
+27
+28
+
+8
+
 a.
 
 primo circondario doganale, con sede a Basilea: comprende i Cantoni di
@@ -550,7 +566,22 @@ d.
 
 quarto circondario doganale, con sede a Lugano: comprende il Cantone Ticino e il distretto grigionese di Moesa.
 
-Art. 29a24
+Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3681).
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1073).
+Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1073).
+Abrogato dal n. I dell’O del DFF del 19 ott. 2016, con effetto dal 1° gen. 2017
+(RU 2016 3681).
+Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1073).
+
+Dogane. O del DFF
+
+Art. 29a29
+
+631.011
 
 Regioni guardie di confine
 (art. 91 cpv. 2 LD; art. 221a cpv. 2 OD)
@@ -559,24 +590,8 @@ Il territorio della Confederazione è costituito dalle sette regioni guardie di 
 indicate di seguito:
 a.
 
-22
-23
-24
-
-8
-
 regione guardie di confine I con sede del comando a Basilea: comprende i
 Cantoni di Berna, Lucerna, Obvaldo, Nidvaldo, Soletta, Basilea Città, Basilea Campagna e Argovia;
-Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
-1° apr. 2011 (RU 2011 1073).
-Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
-
-Dogane. O del DFF
-
-631.011
 
 b.
 
@@ -620,13 +635,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
+29
+
+Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1073).
+
 9
 
 631.011
 
 Ordinamento generale delle dogane
 
-Allegato 125
+Allegato 130
 (art. 3)
 
 Tariffa doganale per il traffico turistico
@@ -687,7 +707,7 @@ esenti
 
 5
 
-25
+30
 
 10
 
@@ -701,7 +721,7 @@ n. I dell’O del DFF del 5 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5655
 
 Dogane. O del DFF
 
-Allegato 226
+Allegato 231
 (art. 27 cpv. 1)
 
 Funzioni e gradi nel Corpo delle guardie di confine
@@ -771,9 +791,9 @@ Capo del traffico turistico
 Sergente maggiore o sergente nel
 Cgcf
 
-26
+31
 
-Nuovo testo giusta il n. I del’O del DFF del 17 set. 2015, in vigore dal 1° gen. 2016
+Nuovo testo giusta il n. I dell’O del DFF del 17 set. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4039).
 
 11
@@ -809,50 +829,50 @@ Allegato 3
 Diritto previgente: abrogazione
 I seguenti atti normativi sono abrogati:
 
-27
-28
-29
-30
-31
 32
 33
 34
+35
+36
+37
+38
+39
 
 1.
 
-Ordinanza del DFF del 5 ottobre 195927 concernente la regione di Samnaun
+Ordinanza del DFF del 5 ottobre 195932 concernente la regione di Samnaun
 e di Sampuoir esclusa dal territorio doganale svizzero;
 
 2.
 
-Ordinanza del 24 agosto 197328 concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
+Ordinanza del 24 agosto 197333 concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
 
 3.
 
-Ordinanza del DFF del 1° marzo 196829 concernente il deposito in transito
+Ordinanza del DFF del 1° marzo 196834 concernente il deposito in transito
 nei porti renani;
 
 4.
 
-Ordinanza del DFF del 31 dicembre 196430 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
+Ordinanza del DFF del 31 dicembre 196435 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
 
 5.
 
-Ordinanza del 4 aprile 197231 concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
+Ordinanza del 4 aprile 197236 concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
 
 6.
 
-Ordinanza del DFF del 1° febbraio 200232 concernente la tariffa doganale
+Ordinanza del DFF del 1° febbraio 200237 concernente la tariffa doganale
 per il traffico viaggiatori;
 
 7.
 
-Ordinanza del DFF del 10 dicembre 200233 sulle competenze penali
+Ordinanza del DFF del 10 dicembre 200238 sulle competenze penali
 dell’Amministrazione delle dogane;
 
 8.
 
-Regolamento del 2 dicembre 197134 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
+Regolamento del 2 dicembre 197139 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
 
 [RU 1959 895]
 [RU 1973 1389]
@@ -861,7 +881,7 @@ Regolamento del 2 dicembre 197134 concernente l’importazione in franchigia di 
 [RU 1972 616]
 [RU 2002 335, 2007 35 37]
 [RU 2002 4206]
-Raccolta del Foglio ufficiale militare (RFM) 88 921
+Raccolta del Foglio ufficiale militare (RFM) 88 921.
 
 13
 
