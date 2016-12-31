@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sull’archiviazione
 152.11
 
 (Ordinanza sull’archiviazione, OLAr)
-dell’8 settembre 1999 (Stato 1° gennaio 2016)
+dell’8 settembre 1999 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 26 giugno 19981 sull’archiviazione (legge, LAr),
@@ -676,9 +676,9 @@ inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti, in vigore 
 1° feb. 2015 (RU 2015 215).
 RS 172.010.1
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 
 11
 
@@ -745,7 +745,7 @@ Commissione di arbitrato in materia ferroviaria
 Autorità indipendente di ricorso in materia radiotelevisiva (AIRR)
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013.
 
 152.11
@@ -862,8 +862,7 @@ Osservazioni
 E1002
 
 Bundesrat:
-Notizhefte der Protokollführer
-(1919–2005)
+Notizhefte der Protokollführer (1919–2005)
 Bundesrat:
 Verhandlungsprotokolle und
 Beschlussprotokolle II (1946–1992)
@@ -876,21 +875,6 @@ Bundesrat:
 Geheimprotokolle (1914–1985)
 Bundeskanzlei:
 Zentrale Ablage (1987–2010)
-Bundeskanzlei:
-Handakten Karl Huber,
-Bundeskanzler (1968–1981)
-Bundeskanzlei:
-Handakten Walter Buser,
-Bundeskanzler (1981–1991)
-Bundeskanzlei:
-Handakten François Couchepin,
-Bundeskanzler (1991–1999)
-Bundeskanzlei:
-Handakten Hanna Muralt-Müller,
-Vizekanzlerin (1991–2005)
-Bundeskanzlei:
-Handakten Achille Casanova,
-Vizekanzler (1981–2005)
 
 50 anni
 
@@ -909,19 +893,36 @@ E1030.6
 
 14
 
+Bundeskanzlei:
+Handakten Karl Huber,
+Bundeskanzler (1968–1981)
+Bundeskanzlei:
+Handakten Walter Buser,
+Bundeskanzler (1981–1991)
+Bundeskanzlei:
+Handakten François Couchepin,
+Bundeskanzler (1991–1999)
+Bundeskanzlei:
+Handakten Hanna Muralt-Müller,
+Vizekanzlerin (1991–2005)
+Bundeskanzlei:
+Handakten Achille Casanova,
+Vizekanzler (1981–2005)
+
 50 anni
 50 anni
 50 anni
 50 anni
-50 anni; vale solo per le posizioni 143.7 e 238.1
+50 anni; vale solo per le posizioni 143.7, 238.1 e per il
+versamento 2015/76
 50 anni
 50 anni
 50 anni
 50 anni
 50 anni
 
-Nuovo testo giusta il n. I dell’O del DFI del 22 set. 2015, in vigore dal 1° gen. 2016
-(RU 2015 3785).
+Nuovo testo giusta il n. I dell’O del DFI del 2 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3895).
 
 152.11
 
@@ -961,8 +962,7 @@ E1050.7A
 E1050.7B
 
 Bundesversammlung:
-Geschäftsprüfungskommissionen
-(1995–)
+Geschäftsprüfungskommissionen (1995–)
 
 E1050.8
 
@@ -977,14 +977,14 @@ Sicherheitspolitische Kommission
 Ständerat:
 Sicherheitspolitische Kommission
 (1996–2001)
-Parlamentarische Untersuchungskommission des eidgenössischen
+Parlamentarische Untersuchungskommission des Eidgenössischen
 Justiz- und Polizeidepartements:
 Zentrale Ablage (1989–1990)
-Parlamentarische Untersuchungskommission des eidgenössischen
+Parlamentarische Untersuchungskommission des Eidgenössischen
 Justiz- und Polizeidepartements:
 Tonaufnahmen und Schlussbericht
 (1989–1990)
-Parlamentarische Untersuchungskommission des eidgenössischen
+Parlamentarische Untersuchungskommission des Eidgenössischen
 Militärdepartements:
 Zentrale Ablage (1990–1991)
 
@@ -998,10 +998,8 @@ E1060.2
 16
 
 50 anni
-50 anni; vale solo
-per il versamento 2002/114
-50 anni; vale solo
-per il versamento 2006/34
+50 anni; vale solo per il versamento 2002/114
+50 anni; vale solo per il versamento 2006/34
 50 anni; vale solo per i versamenti 1987/184, 2011/113 e i
 volumi 60 e 61 del versamento
 1999/272
@@ -1042,7 +1040,7 @@ Osservazioni
 
 E1060.3
 
-Parlamentarische Untersuchungskommission der eidgenössischen
+Parlamentarische Untersuchungskommission der Eidgenössischen
 Versicherungskasse:
 Zentrale Ablage (1995–1996)
 Bundesversammlung:
@@ -1121,8 +1119,14 @@ vale solo per la posizione 104
 50 anni; documenti prodotti
 dalle Commissioni della
 gestione; vale solo per la
-posizione 103-05 e per il
-versamento 2011/107
+posizione 103-05 e per i
+versamenti 2011/107, 2015/278
+e 20167108
+50 anni; documenti prodotti
+dalle Commissioni della
+gestione e dalle Commissioni
+delle finanze; vale solo per la
+posizione 103-09
 50 anni; documenti prodotti
 dalla Delegazione delle
 Commissioni della gestione;
@@ -1134,8 +1138,9 @@ finanze; vale solo per le posizioni 103-02 e 305-03
 50 anni; documenti prodotti
 dalla Delegazione di vigilanza
 della NFTA; vale solo per i
-versamenti 2010/265 e
-2011/147
+versamenti 2010/265,
+2011/147, 2012/774, 2012/226,
+2014/137 e 2015/234
 80 anni; documenti prodotti
 delle Commissioni della
 politica di sicurezza; vale solo
@@ -1149,10 +1154,6 @@ delle Commissioni
 dell’economia e dei tributi;
 vale solo per il versamento
 2010/296
-50 anni; documenti prodotti
-delle Commissioni degli affari
-giuridici; vale solo per il
-versamento 2010/294
 
 152.11
 
@@ -1162,8 +1163,6 @@ Segnatura
 
 Titolo
 
-Osservazioni
-
 E1070-04
 
 Bundesversammlung:
@@ -1172,94 +1171,90 @@ Ratsorgane (2001–)
 
 E1070-04
 
-Bundesversammlung:
-Parlamentarische Geschäfte, Räte und
-Ratsorgane (2001–)
+E1070-04
+
+E1100-01
 
 E2001E
 
-Abteilung für politische
-Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
 E2001E-01
 
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
 E2003-01A
-
-Abteilung für internationale
-Organisationen:
-Fremde Interessen (1950–1972)
-Politische Direktion:
-Fremde Interessen (1973–1984)
-
-50 anni; documenti prodotti
-della Commissione giudiziaria;
-vale solo per la posizione
-302-23
-50 anni; documenti prodotti
-della Commissione di riabilitazione; vale solo per il versamento 2010/295
-50 anni; vale solo per i
-documenti relativi a mandati
-di rappresentanza di interessi
-esteri (posizione B.24), ad
-eccezione dei mandati conclusi
-prima del 1966
-50 anni; vale solo per i documenti relativi a mandati di
-rappresentanza di interessi
-esteri (posizione B.24), ad
-eccezione dei mandati conclusi
-prima del 1966
-50 anni; ad eccezione dei
-documenti relativi a mandati
-conclusi prima del 1966
-50 anni; ad eccezione dei
-documenti relativi a mandati
-conclusi prima del 1966
-50 anni; vale solo per i documenti delle posizioni 252.0,
-252.1, 252.2, 252.3, 252.4
-
 E2003-06
 E2006A
 
 E2010A
 
 E2010-03A
+E2012
 E2023-01A
-E2026-20
-E2200 […]
 
-Eidgenössisches Departement
-für auswärtige Angelegenheiten:
-Zentrale Ablage des Einheitsregistraturplans EDA (1997–)
-Politische Direktion:
-Zentrale Ablage (1982–2000)
-Politische Direktion: Registraturfindmittel (1973–)
-Politische Direktion:
-Fremde Interessen (1985–)
-Direktion für Entwicklung und
-Zusammenarbeit:
-Koordinationsbüro Bamako (1970–)
-Schweizerische Vertretung, [Ort]:
-Zentrale Ablage
+Osservazioni
 
-50 anni, vale solo per i documenti relativi a mandati di
-rappresentanza di interessi
-esteri (posizione B.24)
-50 anni; vale solo per il versamento 2004/444
-50 anni
-50 anni; vale solo per il versamento 2013/262
-120 anni, vale solo per i documenti relativi ad adozioni, in
-particolare nelle posizioni
-123.32 e 141.2
-50 anni, vale solo per i documenti relativi a mandati di
-rappresentanza di interessi
-esteri (dal 1966 nella posizione
-82 e in altre posizioni), ad
+50 anni; documenti prodotti
+delle Commissioni degli affari
+giuridici; vale solo per il
+versamento 2010/294
+Bundesversammlung:
+50 anni; documenti prodotti
+Parlamentarische Geschäfte, Räte und
+della Commissione giudiziaria;
+Ratsorgane (2001–)
+vale solo per la posizione
+302-23
+Bundesversammlung:
+50 anni; documenti prodotti
+Parlamentarische Geschäfte, Räte und
+della Commissione di riabilitaRatsorgane (2001–)
+zione; vale solo per il versamento 2010/295
+Parlamentsdienste:
+50 anni; vale solo per il versaZentrale Ablage (2000–)
+mento 2016/105 per i documenti del reclutamento di posti
+di quadro superiori del Consiglio federale
+Abteilung für politische Angelegenheiten:
+50 anni; vale solo per i
+Zentrale Ablage (1950–1973)
+documenti relativi a mandati
+di rappresentanza di interessi
+esteri (posizione B.24), ad
 eccezione dei mandati conclusi
 prima del 1966
+Politische Direktion:
+50 anni; vale solo per i docuZentrale Ablage (1973–1981)
+menti relativi a mandati di
+rappresentanza di interessi
+esteri (posizione B.24), ad
+eccezione dei mandati conclusi
+prima del 1966
+Abteilung für internationale Organisationen: 50 anni; ad eccezione dei
+Fremde Interessen (1950–1972)
+documenti relativi a mandati
+conclusi prima del 1966
+Politische Direktion:
+50 anni; ad eccezione dei
+Fremde Interessen (1973–1984)
+documenti relativi a mandati
+conclusi prima del 1966
+50 anni; vale solo per i docuEidgenössisches Departement für
+menti delle posizioni 252.0,
+auswärtige Angelegenheiten:
+252.1, 252.2, 252.3, 252.4
+Zentrale Ablage des Einheitsregistraturplans EDA (1997–)
+Politische Direktion:
+50 anni, vale solo per i docuZentrale Ablage (1982–2000)
+menti relativi a mandati di
+rappresentanza di interessi
+esteri (posizione B.24)
+50 anni; vale solo per il versaPolitische Direktion:
+mento 2004/444
+Registraturfindmittel (1973–)
+50 anni
+Eidgenössisches Departement für
+auswärtige Angelegenheiten:
+Taskforce Libyen-Affäre
+Politische Direktion:
+50 anni
+Fremde Interessen (1985–)
 
 17
 
@@ -1273,43 +1268,63 @@ Titolo
 
 Osservazioni
 
+E2026-20
+
+Direktion für Entwicklung und
+Zusammenarbeit:
+Koordinationsbüro Bamako (1970–)
+Schweizerische Vertretung, [Ort]:
+Zentrale Ablage
+
+50 anni; vale solo per il versamento 2013/262
+
+E2200 […]
+
 E2210.7-05
 
 Ständige Mission der Schweiz bei den
 internationalen Organisationen, Genf:
 Zentrale Ablage (1977–1992)
 
-E3240A
+E2210.7-06
 
+Ständige Mission der Schweiz bei den
+internationalen Organisationen, Genf:
+Zentrale Ablage (1993–)
+
+E2600-02
+
+Direktion für Völkerrecht:
+Unterlagen zur Libyen-Affäre
 Direktion der eidgenössischen Bauten:
 Zentrale Ablage (1848–1995)
 
+E3240A
 E3240B
+E3240C-04
 
 Amt für Bundesbauten:
 Zentrale Ablage (1996–1998)
+Bundesamt für Bauten und Logistik:
+Bauprojektakten (1999–)
+
+E3241
+
 Direktion der eidgenössischen Bauten:
 Liegenschaftsverträge (1848–1998)
 
-50 anni; vale solo per i documenti del gruppo principale 1
-(organisations internationales,
-missions permanentes)
-50 anni; vale per i documenti
-che riguardano edifici e infrastrutture ancora in funzione
-80 anni
-
-E3241
 E3242
-E4001D
 
 Direktion der eidgenössischen Bauten:
 Ingenieurbau (Tiefbau) (1848–1998)
-Departementssekretariat des eidgenössischen Justiz- und Polizeidepartements:
+Departementssekretariat des Eidgenössischen Justiz- und Polizeidepartements:
 Zentrale Ablage (1952–1979)
+
+E4001D
 
 E4001E
 
-Generalsekretariat des eidgenössischen
+Generalsekretariat des Eidgenössischen
 Justiz- und Polizeidepartements:
 Zentrale Ablage (1979–1984)
 
@@ -1318,13 +1333,65 @@ E4002-01
 Stab Bundesrat Abteilung Presse und
 Funkspruch:
 Zentrale Ablage (1997–2004)
+
+18
+
+120 anni, vale solo per i documenti relativi ad adozioni, in
+particolare nelle posizioni
+123.32 e 141.2
+50 anni, vale solo per i documenti relativi a mandati di
+rappresentanza di interessi
+esteri (dal 1966 nella posizione
+82 e in altre posizioni), ad
+eccezione dei mandati conclusi
+prima del 1966
+50 anni; vale solo per i documenti del gruppo principale 1
+(Organisations internationales,
+Missions permanentes)
+50 anni; vale solo per i documenti del gruppo principale 1
+(Questions État-hôte avec les
+Missions et les Organisations
+internationales)
+50 anni
+50 anni; vale per i documenti
+che riguardano edifici e infrastrutture ancora in funzione
+80 anni
+50 anni; vale solo per i documenti classificati nelle posizioni riguardanti le Rappresentanze svizzere all’estero
+50 anni; vale per i documenti
+che riguardano edifici e infrastrutture ancora in funzione
+80 anni
+50 anni; vale solo per i
+documenti classificati nella
+posizione 006 (Ministero
+pubblico della Confederazione)
+50 anni; vale solo per i
+documenti classificati nella
+posizione 0006 (Ministero
+pubblico della Confederazione)
+50 anni; vale solo per i
+versamenti 2005/385 e 2006/59
+
+152.11
+
+O sull’archiviazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
+E4002-02
+
 Stab Bundesrat Abteilung Presse und
 Funkspruch:
 Info Regiment 1 (1997–2004)
 Sonderbeauftragter für Staatsschutzakten:
 Zentrale Ablage (1991–1996)
 
-E4002-02
+50 anni; vale solo per i
+versamenti 2005/80 e 2008/166
+
 E4005
 
 E4005-01
@@ -1343,59 +1410,24 @@ Zentrale Ablage (2006–)
 
 E4010A
 
-Generalsekretariat des eidgenössischen
+Generalsekretariat des Eidgenössischen
 Justiz- und Polizeidepartements:
 Zentrale Ablage (1983–1996)
 
 E4010-02
 
-Generalsekretariat des eidgenössischen
+Generalsekretariat des Eidgenössischen
 Justiz- und Polizeidepartements:
 Programmorganisation Schengen/Dublin
 (2007–2009)
+Bundesamt für Justiz:
+Teilablage Abteilung für internationale
+Angelegenheiten
 
-18
-
-50 anni; vale per i documenti
-che riguardano edifici e infrastrutture ancora in funzione
-80 anni
-50 anni; vale solo per i
-documenti classificati nella
-posizione 006 (Ministero
-pubblico della Confederazione)
-50 anni; vale solo per i
-documenti classificati nella
-posizione 0006 (Ministero
-pubblico della Confederazione)
-50 anni; vale solo per i
-versamenti 2005/385 e 2006/59
-50 anni; vale solo per i
-versamenti 2005/80 e 2008/166
-50 anni; vale solo per i
-versamenti 1994/79, 1995/1,
-1995/41, 1995/44, 1995/304 e
-1995/305
-50 anni
-50 anni
-50 anni; vale solo per il
-versamento 2014/195 per i
-documenti classificati nella
-posizione 1-04
-50 anni; vale solo per i documenti classificati nella posizione 405 (Ministero pubblico
-della Confederazione)
-50 anni
-
-152.11
-
-O sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
+E4110-03
 
 E4113A
+E4114A
 
 Dienst für kriegsnotrechtliche
 Sonderfragen:
@@ -1403,9 +1435,6 @@ Zentrale Ablage (1963–1983)
 Bundesamt für Justiz:
 Zentrale Ablage (1984–)
 
-50 anni
-
-E4114A
 E4160A
 
 Eidgenössisches Amt für das
@@ -1429,76 +1458,42 @@ E4161
 Eidgenössisches Amt für das
 Zivilstandswesen:
 Parallelakten (1923–)
-Bundesamt für Polizei:
-Informatisiertes StaatsschutzInformations-System (ISIS) (1994–)
-Bundesamt für Polizei:
-Dienst für Analyse und Prävention
-(2000–)
-Bundesamt für Polizei:
-Ablage Registratur (2000–)
 
-E4268-02
-E4268-05
-E4268-06
-E4320B
-E4320C
-E4320-01C
-E4320-02C
-E4320-03C
-E4320-04C
-E4320-05C
-E4320-06C
+50 anni; vale solo per i
+versamenti 1994/79, 1995/1,
+1995/41, 1995/44, 1995/304 e
+1995/305
+50 anni
+50 anni
+50 anni; vale solo per il
+versamento 2014/195 per i
+documenti classificati nella
+posizione 1-04
+50 anni; vale solo per i documenti classificati nella posizione 405 (Ministero pubblico
+della Confederazione)
+50 anni
 
-Bundesanwaltschaft:
-Polizeidienst (1931–1959)
-Bundesanwaltschaft:
-Polizeidienst (1960–1999)
-Bundesanwaltschaft:
-Fichen, Karteien und Sammlungen
-des Polizeidienstes (1960–1992)
-Bundesanwaltschaft:
-Jura-Konflikt (1960–1992)
-Bundesanwaltschaft:
-Divine Light Zentrum (1960–1992)
-Bundesanwaltschaft:
-Ablage Gegenoperationen
-des Polizeidienstes (1960–1992)
-Bundesanwaltschaft:
-Ablage Internationales
-des Polizeidienstes (1960–1992)
-Bundesanwaltschaft:
-Ablage Ungarn des Polizeidienstes
-(1960–1992)
-
+120 anni; vale solo per i
+documenti d’adozione nella
+posizione J.016 del versamento
+2008/300
+50 anni
 120 anni; vale solo per i
 documenti d’adozione nella
 posizione 74
 120 anni; vale solo per i
 documenti classificati nella
-posizione H.4 (diritto che
-regola i minori)
+posizione H.4 (diritto della
+filiazione)
 120 anni; vale solo per i
 documenti classificati nelle
-posizioni J (diritto che regola i
-minori) e P (adozioni)
+posizioni J (diritto della filiazione) e P (adozioni)
 120 anni; vale per i documenti
 d’adozione classificati nella
 posizione D 12 dei versamenti
-1998/170 e 2001/57
+1998/170 e 2002/57
 120 anni; vale per il versamento 1994/184 (schedario relativo
 alle comunicazioni d’adozione)
-50 anni
-50 anni
-50 anni; vale solo per i documenti del gruppo principale 1
-(categorie di fatti)
-50 anni
-50 anni
-50 anni
-50 anni
-50 anni
-50 anni
-50 anni
-50 anni
 
 19
 
@@ -1512,8 +1507,59 @@ Titolo
 
 Osservazioni
 
-E4320-07C
+E4268-02
 
+Bundesamt für Polizei:
+Informatisiertes StaatsschutzInformations-System (ISIS) (1994–)
+Bundesamt für Polizei:
+Dienst für Analyse und Prävention (2000–)
+Bundesamt für Polizei:
+Ablage Registratur (2000–)
+
+50 anni
+
+E4268-05
+E4268-06
+E4320B
+E4320C
+E4320-01C
+E4320-02C
+E4320-03C
+E4320-04C
+E4320-05C
+E4320-06C
+E4320-07C
+E4321-00
+E4321A
+E4321-01
+
+E4322
+E4323A
+E4324A
+E4326A
+
+20
+
+Bundesanwaltschaft:
+Polizeidienst (1931–1959)
+Bundesanwaltschaft:
+Polizeidienst (1960–1999)
+Bundesanwaltschaft:
+Fichen, Karteien und Sammlungen
+des Polizeidienstes (1960–1992)
+Bundesanwaltschaft:
+Jura-Konflikt (1960–1992)
+Bundesanwaltschaft:
+Divine-Light-Zentrum (1960–1992)
+Bundesanwaltschaft:
+Ablage Gegenoperationen
+des Polizeidienstes (1960–1992)
+Bundesanwaltschaft:
+Ablage Internationales des Polizeidienstes
+(1960–1992)
+Bundesanwaltschaft:
+Ablage Ungarn des Polizeidienstes
+(1960–1992)
 Bundesanwaltschaft:
 Verbindungsbüro des Polizeidienstes
 (1960–1992)
@@ -1526,18 +1572,50 @@ Bundesanwaltschaft:
 Aktenverwaltungs- und Geschäftskontrollsystem des Rechtsdienstes
 (REGIRED) (1989–2002)
 Schweizerisches Zentralpolizeibüro:
-Datensammlungen und
-Dokumentationen (1848–1992)
+Datensammlungen und Dokumentationen
+(1848–1992)
 Schweizerisches Zentralpolizeibüro:
 Falschgeld (1848–1992)
 Schweizerisches Zentralpolizeibüro:
 Betäubungsmittel (1848–1992)
 Schweizerisches Zentralpolizeibüro:
 Interpol-Dienst (1848–1992)
+
+50 anni
+50 anni; vale solo per i documenti del gruppo principale 1
+(categorie di fatti)
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+
+50 anni
+50 anni
+50 anni
+50 anni
+
+152.11
+
+O sull’archiviazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
+E4327
+
 Bundesanwaltschaft:
-Registraturfindmittel und diverse
-Unterlagen des Polizeidienstes
-(1935–1992)
+Registraturfindmittel und diverse Unterlagen des Polizeidienstes (1935–1992)
 Bundesanwaltschaft:
 Diverses Polizei- und Rechtsdienst
 (1944–2001)
@@ -1547,17 +1625,10 @@ Zentrale Ablage (1888–1979)
 Bundesamt für geistiges Eigentum:
 Zentrale Ablage (1979–1995)
 
+50 anni; vale solo per i
+documenti concernenti la
+protezione dello Stato
 50 anni
-
-E4321-00
-E4321A
-E4321-01
-
-E4322
-E4323A
-E4324A
-E4326A
-E4327
 
 E4333-02
 E4380A
@@ -1582,52 +1653,14 @@ Adjunkt (1931–2000)
 Bundesanwaltschaft:
 Handakten Carla del Ponte,
 Bundesanwältin (1994–1998)
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1971)
 
 E4800.3-01
 E4800.7
 E4800-01
-
-20
-
-50 anni
-50 anni
-50 anni
-
-50 anni
-50 anni
-50 anni
-50 anni
-50 anni; vale solo per i
-documenti concernenti la
-protezione dello Stato
-50 anni
-50 anni; vale solo per i
-documenti classificati nella
-posizione 162
-50 anni; vale solo per i documenti classificati nella posizione 226.1 (Reintegrazione –
-casi singoli)
-50 anni; vale solo per i documenti classificati nella posizione 100.8 (relazioni con altri
-stati)
-50 anni
-50 anni
-50 anni
-50 anni
-
-152.11
-
-O sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
 E5001F
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1971)
 
 E5001G
 
@@ -1643,9 +1676,20 @@ Atombewaffnung (1945–1996)
 Eidgenössische Militärbibliothek:
 Diverse Provenienzen Eidgenössisches
 Militärdepartement (1848–1997)
-Kriegstechnische Abteilung:
-Zentrale Ablage (1908–1967)
 
+E5003-02
+
+50 anni; vale solo per i
+documenti classificati nella
+posizione 162
+50 anni; vale solo per i documenti classificati nella posizione 226.1 (Reintegrazione – casi
+singoli)
+50 anni; vale solo per i documenti classificati nella posizione 100.8 (relazioni con altri
+stati)
+50 anni
+50 anni
+50 anni
+50 anni
 80 anni; vale solo per i documenti relativi all’infrastruttura
 militare particolarmente
 protetta secondo l’art. 1 cpv. 1
@@ -1661,9 +1705,24 @@ della legge federale del
 protezione delle opere militari
 (RS 510.518)
 85 anni
+50 anni; vale solo per il versamento 2009/193
 
-E5003-02
+21
+
+152.11
+
+Libertà d’opinione e d'informazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
 E5150A
+
+Kriegstechnische Abteilung:
+Zentrale Ablage (1908–1967)
 
 E5150C-01
 
@@ -1679,12 +1738,15 @@ E5157-01
 
 Laboratorium Wimmis:
 Fachbereichsthemen (1925–1981)
-Labor Spiez:
-Zentrale Ablage (2004–)
 
 E5159-01
 
-50 anni; vale solo per il versamento 2009/193
+Labor Spiez:
+Zentrale Ablage (2004–)
+Eidgenössische Konstruktionswerkstätte,
+Thun:
+Handakten der Direktion (1863–1995)
+
 80 anni; vale solo per i volumi
 16, 17, 18, 19, 20, 21, 22, 23,
 24, 25, 26 del versamento
@@ -1710,107 +1772,37 @@ della legge federale del
 23 giugno 1950 concernente la
 protezione delle opere militari
 (RS 510.518)
-50 anni; vale solo per il versamento 2013/343
+80 anni; vale solo per il versamento 2015/107 con documenti
+relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
 50 anni; vale solo per il versamento 2005/207
-
-21
-
-152.11
-
-Libertà d’opinione e d'informazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
+80 anni; vale solo per i documenti dei gruppi principali 3
+(documenti riguardanti i
+blindati) e 5 (artiglieria di
+fortezza)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
 
 E5205-01
 
-Eidgenössische Konstruktionswerkstätte,
-Thun:
-Handakten der Direktion (1863–1995)
-
 E5206
+
+22
 
 Eidgenössische Konstruktionswerkstätte
 Thun:
 Datensammlungen und Dokumentationen
 (1861–1995)
-
-E5230-01
-
-Schweizerische Unternehmung für
-Waffensysteme:
-Geschäftsleitung (1996–1999)
-
-E5301-06
-
-Personelles der Armee:
-Personalinformationssystem
-der Armee PISA2000 (2002–)
-Führungsstab der Armee/Personelles
-der Armee:
-Armeeorganisation & Personalsteuerung
-Personelles der Armee:
-Zentrale Datenbank für die Armeeführung
-(ZDA 1)
-Militärakademie an der ETH Zürich:
-Handakten A. Stahel, Dozent
-an der militärischen Führungsschule
-(2002–2005)
-Stab der Gruppe für Ausbildung:
-Zentrale Ablage (1945–1995)
-
-80 anni; vale solo per i documenti dei gruppi principali 3
-(documenti riguardanti i
-blindati) e 5 (artiglieria di
-fortezza)
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-80 anni; vale solo per i documenti dei gruppi principali 3
-(documenti riguardanti i
-blindati) e 5 (artiglieria di
-fortezza)
-50 anni
-
-E5301-08
-E5301-09
-E5307-02
-
-E5360A
-
-E5460A
-
-22
-
-Abteilung für Flugwesen und
-Fliegerabwehr:
-Zentrale Ablage (1950–1975)
-
-50 anni
-50 anni
-50 anni
-
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
 
 152.11
 
@@ -1822,11 +1814,99 @@ Titolo
 
 Osservazioni
 
+E5230-01
+
+Schweizerische Unternehmung für
+Waffensysteme:
+Geschäftsleitung (1996–1999)
+
+E5301-05
+
+Untergruppe Personelles der Armee:
+Personalinformationssystem der Armee
+(PISA) (1996–2001)
+Personelles der Armee:
+Personalinformationssystem der Armee
+PISA2000 (2002–)
+Führungsstab der Armee/Personelles
+der Armee:
+Armeeorganisation & Personalsteuerung
+Personelles der Armee:
+Zentrale Datenbank für die Armeeführung
+(ZDA 1)
+Bundesamt für Adjutantur:
+Personalinformationssystem der Armee
+(PISA) (1984–1995)
+Militärakademie an der ETH Zürich:
+Handakten A. Stahel, Dozent an der
+militärischen Führungsschule (2002–2005)
+Stab der Gruppe für Ausbildung:
+Zentrale Ablage (1945–1995)
+
+80 anni; vale solo per i documenti dei gruppi principali 3
+(documenti riguardanti i
+blindati) e 5 (artiglieria di
+fortezza)
+50 anni
+
+E5301-06
+E5301-08
+E5301-09
+E5303
+E5307-02
+E5360A
+
+E5460A
+
+Abteilung für Flugwesen und
+Fliegerabwehr:
+Zentrale Ablage (1950–1975)
+
 E5460B
 
 Bundesamt für Militärflugwesen
 und Fliegerabwehr:
 Zentrale Ablage (1976–1995)
+
+50 anni
+50 anni
+50 anni
+50 anni
+50 anni
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+50 anni; vale solo per i documenti classificati nella posizione 446.12
+
+23
+
+152.11
+
+Libertà d’opinione e d'informazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
 
 E5460-01
 
@@ -1857,56 +1937,6 @@ E5465A
 Direktion der Militärflugplätze:
 Zentrale Ablage (1942–1952)
 
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-50 anni; vale solo per i documenti classificati nella posizione 446.12
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla protezione d’informazioni militari
-(RU 1990 887)
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla protezione d’informazioni militari
-(RU 1990 887)
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-
-23
-
-152.11
-
-Libertà d’opinione e d'informazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
 E5465B
 
 Abteilung für Militärflugplätze:
@@ -1916,6 +1946,62 @@ E5465B-01
 
 Direktion der Militärflugplätze:
 Zentrale Ablage (1936–1968)
+
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla protezione d’informazioni militari
+(RU 1990 887)
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla protezione d’informazioni militari
+(RU 1990 887)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+
+24
+
+152.11
+
+O sull’archiviazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
 
 E5465C
 
@@ -1937,20 +2023,24 @@ E5471-02
 Luftwaffe:
 Zentrale Ablage (1996–)
 
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
+E5480A
+
+Abteilung und Waffenchef für Genie:
+Zentrale Ablage (1910–1950)
+
+E5480A-01
+
+Abteilung für Genie:
+Teilregistratur Genie und Altablagen
+(1895–1950)
+
+E5480B
+
+Abteilung für Genie und Festungen:
+Zentrale Ablage (1968–1979)
+Bundesamt für Genie und Festungen:
+Zentrale Ablage (1979–1995)
+
 80 anni; vale solo per i documenti relativi all’infrastruttura
 militare particolarmente
 protetta secondo l’art. 1 cpv. 1
@@ -1980,41 +2070,6 @@ della legge federale del
 protezione delle opere militari
 (RS 510.518)
 50 anni; vale solo per il versamento 2004/582
-
-24
-
-152.11
-
-O sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5480A
-
-Abteilung und Waffenchef für Genie:
-Zentrale Ablage (1910–1950)
-
-E5480A-01
-
-Abteilung für Genie:
-Teilregistratur Genie und Altablagen
-(1895–1950)
-
-E5480B
-
-Abteilung für Genie und Festungen:
-Zentrale Ablage (1968–1979)
-Bundesamt für Genie und Festungen:
-Zentrale Ablage (1979–1995)
-Kommando Festungswachtkorps:
-Zentrale Ablage (1996–2003)
-Büro für Befestigungsbauten:
-Zentrale Ablage (1886–1950)
-
 80 anni; vale solo per i documenti relativi all’infrastruttura
 militare particolarmente
 protetta secondo l’art. 1 cpv. 1
@@ -2032,7 +2087,30 @@ protezione delle opere militari
 80 anni
 
 E5480C
+
+80 anni
+
+25
+
+152.11
+
+Libertà d’opinione e d'informazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
 E5480-02
+
+Kommando Festungswachtkorps:
+Zentrale Ablage (1996–2003)
+Büro für Befestigungsbauten:
+Zentrale Ablage (1886–1950)
+
+50 anni
+
 E5481
 
 E5485A
@@ -2041,21 +2119,36 @@ E5520A
 
 E5522-01
 E5522-02
+E5522-03
+
+E5523-01
+
+E5560C
+
+26
 
 Festungsbüro Sargans:
 Zentrale Ablage (1938–1964)
 Baubüro Sargans:
 Zentrale Ablage (1939–1947)
-Abteilung für Uebermittlungstruppen:
+Abteilung für Übermittlungstruppen:
 Zentrale Ablage (1951–1954)
 
 Untergruppe Führungsunterstützung:
 Registraturfindmittel (1996–2003)
 Untergruppe Führungsunterstützung:
 Zentrale Ablage (1996)
+Untergruppe Führungsunterstützung:
+Zentrale Ablage (1996–2003)
 
-80 anni
-50 anni
+Bundesamt für Unterstützungstruppen
+(1996–2003):
+Altablagen des Bundesamtes für
+Unterstützungstruppen und Vorgänger
+(1943–2003)
+Generalstabsabteilung:
+Zentrale Ablage (1946–1968)
+
 80 anni; vale solo per i documenti relativi all’infrastruttura
 militare particolarmente
 protetta secondo l’art. 1 cpv. 1
@@ -2074,34 +2167,6 @@ protezione delle opere militari
 (RS 510.518)
 50 anni
 50 anni; vale solo per il versamento 2004/445
-
-25
-
-152.11
-
-Libertà d’opinione e d'informazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5522-03
-
-Untergruppe Führungsunterstützung:
-Zentrale Ablage (1996–2003)
-
-E5523-01
-
-Bundesamt für Unterstützungstruppen
-(1996–2003):
-Altablagen des Bundesamtes für
-Unterstützungstruppen und Vorgänger
-(1943–2003)
-Generalstabsabteilung:
-Zentrale Ablage (1946–1968)
-
 80 anni; vale solo per i documenti relativi all’infrastruttura
 militare particolarmente
 protetta secondo l’art. 1 cpv. 1
@@ -2111,22 +2176,29 @@ protezione delle opere militari
 (RS 510.518)
 50 anni; vale solo per i versamenti 2004/383, 2004/447 e
 2008/221
-50 anni; vale solo per il
-versamento 2005/261
+50 anni; vale solo per il versamento 2005/261
 
-E5560C
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per posizione
+6 (fortificazioni)
+
+152.11
+
+O sull’archiviazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
 
 E5560D
-E5560D-01
-E5560D-03
-E5560-01
-E5560-03
-
-E5562
-E5563
-E5564
-
-26
 
 Stab der Gruppe für Generalstabsdienste:
 Zentrale Ablage (1964–1995)
@@ -2140,6 +2212,24 @@ Rechtsdienst (1996–2003)
 Untergruppe Logistik:
 Altablagen diverser Vorläuferorganisationen (1996–2001)
 
+80 anni
+
+E5560D-01
+E5560D-03
+E5560-01
+E5560-03
+
+E5562
+E5563
+E5564
+E5565-01
+
+E5571A
+
+E5571-02
+
+E5571-03
+
 Militärische Sicherheitsdienste:
 Zentrale Ablage (1972–1991)
 Stab der Gruppe für Generalstabsdienste:
@@ -2147,17 +2237,12 @@ Projekt 26 (1968–1995)
 Untergruppe Nachrichtendienst
 und Abwehr:
 Verschiedene Unterlagen (1969–1991)
+Nachrichtendienst des Bundes:
+Informatisiertes StaatsschutzInformations-System Neue Technologie
+(ISIS-NT) (2005–)
+Generalstab:
+Bau und Liegenschaftswesen (1996–2003)
 
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-80 anni; vale solo per posizione
-6 (fortificazioni)
-80 anni
 50 anni
 50 anni; vale solo per i versamenti 2007/106 e 2007/171
 50 anni; vale solo per il versamento 2005/258
@@ -2171,63 +2256,8 @@ protezione delle opere militari
 50 anni
 50 anni
 50 anni
-
-152.11
-
-O sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5565-01
-
-Nachrichtendienst des Bundes:
-Informatisiertes StaatsschutzInformations-System Neue Technologie
-(ISIS-NT) (2005–)
-Generalstab:
-Bau und Liegenschaftswesen
-(1996–2003)
-
 50 anni
 
-E5571A
-
-E5571-02
-
-E5571-03
-E5572-01
-
-Generalstab:
-Zentrale Ablage Generalstabchef,
-Stab des Generalstabchefs,
-Militärprotokoll, Verteidigungsattachés
-und Zentrale Dienste (1997–2003)
-Untergruppe Planung:
-Registraturgemeinschaft mit Generalstab
-(1995–2003)
-Untergruppe Friedensförderung und
-Sicherheitskooperation des Generalstabs:
-Zentrale Ablage (1998–2003)
-
-E5610B
-
-Oberkriegskommissariat:
-Verwaltung der Waffen- und
-Schiessplätze (1964–1995)
-
-E5671B
-
-Direktion der Armeemotorfahrzeugparks:
-Zentrale Ablage (1968–)
-
-E5676
-
-Kriegsmaterialverwaltung:
-Zentrale Ablage (1875–1995)
-
 80 anni; vale solo per i documenti relativi all’infrastruttura
 militare particolarmente
 protetta secondo l’art. 1 cpv. 1
@@ -2235,40 +2265,18 @@ della legge federale del
 23 giugno 1950 concernente la
 protezione delle opere militari
 (RS 510.518)
-50 anni; vale solo
-per il versamento 2003/351
+50 anni; vale solo per il versamento 2003/351
 80 anni; vale solo per i versamenti 2010/107 e 2010/144
 
-50 anni; vale solo
-per il versamento 2007/166
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
+Generalstab:
+Zentrale Ablage Generalstabchef, Stab
+des Generalstabchefs, Militärprotokoll,
+Verteidigungsattachés und Zentrale Dienste
+(1997–2003)
+50 anni; vale solo per il versaUntergruppe Planung:
+mento 2007/166
+Registraturgemeinschaft mit Generalstab
+(1995–2003)
 
 27
 
@@ -2281,6 +2289,28 @@ Segnatura
 Titolo
 
 Osservazioni
+
+E5572-01
+
+Untergruppe Friedensförderung und
+Sicherheitskooperation des Generalstabs:
+Zentrale Ablage (1998–2003)
+
+E5610B
+
+Oberkriegskommissariat:
+Verwaltung der Waffen- und Schiessplätze
+(1964–1995)
+
+E5671B
+
+Direktion der Armeemotorfahrzeugparks:
+Zentrale Ablage (1968–)
+
+E5676
+
+Kriegsmaterialverwaltung:
+Zentrale Ablage (1875–1995)
 
 E5680C
 
@@ -2301,6 +2331,70 @@ Grenzbrigade 6:
 Zentrale Ablage 1938–1995
 Flugwaffenbrigade 31:
 Zentrale Ablage (1968–1995)
+
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+50 anni
+
+E5716-01
+E5717-01
+E5718-01
+E5719-03
+E5725
+
+28
+
+50 anni
+50 anni; vale solo per il versamento 2003/158
+50 anni; vale solo per il versamento 2003/148
+50 anni; vale solo per il versamento 2003/162
+50 anni
+
+152.11
+
+O sull’archiviazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
+E5725-01
+
 Flugwaffenbrigade 31:
 Büro und Kommando (1968–1981)
 Flugwaffenbrigade 31:
@@ -2329,80 +2423,6 @@ Territorialzone 4:
 Zentrale Ablage (1970–1995)
 Informatikbrigade 34:
 Zentrale Ablage (1995–2003)
-
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-50 anni
-
-E5716-01
-E5717-01
-E5718-01
-E5719-03
-E5725
-E5725-01
-E5725-02
-E5726-05
-E5727-05
-E5728-01
-E5729-01
-E5730-04
-E5731
-E5732
-E5732-03
-E5733
-E5733-04
-E5735-01
-E5736
-
-28
-
-50 anni
-50 anni; vale solo
-per il versamento 2003/158
-50 anni; vale solo
-per il versamento 2003/148
-50 anni; vale solo
-per il versamento 2003/162
-50 anni
-50 anni
-50 anni
-50 anni; vale solo
-per il versamento 2004/189
-50 anni; vale solo
-per il versamento 2004/192
-50 anni
-50 anni
-50 anni; vale solo
-per il versamento 2003/464
-50 anni
-50 anni
-50 anni; vale solo
-per il versamento 2004/285
-50 anni
-50 anni; vale solo
-per il versamento 2004/280
-50 anni; vale solo
-per il versamento 2003/174
-50 anni; vale solo
-per il versamento 2004/199
-
-152.11
-
-O sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5736-01
-
 Informatikbrigade 34:
 Büro (1995–2003)
 Festungsbrigade 13:
@@ -2416,42 +2436,46 @@ Zentrale Ablage (1951–1995)
 Festungsbrigade 23:
 Zentrale Ablage (1995–2003)
 
-50 anni; vale solo
-per il versamento 2004/197
 50 anni
 
+E5725-02
+E5726-05
+E5727-05
+E5728-01
+E5729-01
+E5730-04
+E5731
+E5732
+E5732-03
+E5733
+E5733-04
+E5735-01
+E5736
+E5736-01
 E5737
 E5737-02
 E5737-04
 E5738
 E5738-01
 
-E5738-02
-E5738-03
-
-E5739
-E5741
-
-E5742
-
-Festungsbrigade 23:
-Kommando (1951–1995)
-Festungsbrigade 23:
-Büro und Stab (1995–2003)
-
-Reduitbrigade 21:
-Zentrale Ablage (1948–1995)
-Reduitbrigade 22:
-Zentrale Ablage (1948–1995)
-
-Reduitbrigade 24:
-Zentrale Ablage (1948–1995)
-
 50 anni
-50 anni; vale solo
-per il versamento 2004/310
-50 anni; vale solo
-per il versamento 1999/384
+50 anni; vale solo per il versamento 2004/189
+50 anni; vale solo per il versamento 2004/192
+50 anni
+50 anni
+50 anni; vale solo per il versamento 2003/464
+50 anni
+50 anni
+50 anni; vale solo per il versamento 2004/285
+50 anni
+50 anni; vale solo per il versamento 2004/280
+50 anni; vale solo per il versamento 2003/174
+50 anni; vale solo per il versamento 2004/199
+50 anni; vale solo per il versamento 2004/197
+50 anni
+50 anni
+50 anni; vale solo per il versamento 2004/310
+50 anni; vale solo per il versamento 1999/384
 80 anni; vale solo per i documenti relativi all’infrastruttura
 militare particolarmente
 protetta secondo l’art. 1 cpv. 1
@@ -2460,56 +2484,51 @@ della legge federale del
 protezione delle opere militari
 (RS 510.518)
 50 anni; vale solo per i versamenti 2004/8 e 2004/308
-50 anni
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-50 anni; vale solo
-per il versamento 2004/306
-50 anni; vale solo
-per il versamento 1999/377
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
-50 anni
-80 anni; vale solo per i documenti relativi all’infrastruttura
-militare particolarmente
-protetta secondo l’art. 1 cpv. 1
-della legge federale del
-23 giugno 1950 concernente la
-protezione delle opere militari
-(RS 510.518)
 
 29
 
 152.11
 
-Segnatura
-
-E5743
-E5744
-E5747
-E5748
-E5750-01
-E5751-01
-E5755
-
 Libertà d’opinione e d'informazione
 
+Segnatura
+
 Titolo
+
+Osservazioni
+
+E5738-02
+
+Festungsbrigade 23:
+Kommando (1951–1995)
+Festungsbrigade 23:
+Büro und Stab (1995–2003)
+
+50 anni
+
+E5738-03
+
+E5739
+E5741
+
+Reduitbrigade 21:
+Zentrale Ablage (1948–1995)
+Reduitbrigade 22:
+Zentrale Ablage (1948–1995)
+
+E5742
+
+Reduitbrigade 24:
+Zentrale Ablage (1948–1995)
+
+E5743
 
 Territorialzone 10:
 Zentrale Ablage (1970–1995)
 Territorialzone 12:
 Zentrale Ablage (1970–1995)
+Territorialzone 12:
+Kommando (1970–1995)
 Grenzbrigade 11:
 Zentrale Ablage (1951–1995)
 Grenzbrigade 12:
@@ -2518,81 +2537,48 @@ Panzerbrigade 1:
 Büro (1995–2003)
 Panzerbrigade 2:
 Büro (1996–2003)
-Telecombrigade 40:
-Zentrale Ablage (1996–2003)
 
-E5756
-
-Übermittlungsbrigade 41:
-Zentrale Ablage (1996–2003)
-
-E5757-05
-
-Armeetruppen:
-Zentrale Ablage (1995–2003)
-
-E5757-06
-
-Armeetruppen:
-Militärischer Sicherheitsdienst
-(1995–2003)
-Armeetruppen: Büro
-Flughafenregiment 4 (1995–2003)
-Festungsbrigade 10:
-Zentrale Ablage (1951–1997)
-Festungsbrigade 10:
-Büro (1995–2003)
-Mechanisierte Division 1:
-Zentrale Ablage (1961–1995)
-Mechanisierte Division 4:
-Büro (1961–1995)
-
-E5757-07
-E5758-02
-E5758-04
-E5759-01
-E5760-02
+E5744
+E5744-01
+E5747
+E5748
+E5750-01
+E5751-01
 
 30
 
-Osservazioni
-
-50 anni; vale solo
-per i versamenti 1999/386 e
-2013/301
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+50 anni; vale solo per il versamento 2004/306
+50 anni; vale solo per il versamento 1999/377
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+50 anni
+80 anni; vale solo per i documenti relativi all’infrastruttura
+militare particolarmente
+protetta secondo l’art. 1 cpv. 1
+della legge federale del
+23 giugno 1950 concernente la
+protezione delle opere militari
+(RS 510.518)
+50 anni; vale solo per il versamento 1999/386
 50 anni
 50 anni
+50 anni; vale solo per il versamento 2015/205
 50 anni
-50 anni; vale solo
-per il versamento 1999/385
-50 anni; vale solo
-per il versamento 2004/322
-50 anni; vale solo
-per il versamento 2004/352
-50 anni; vale solo per la posizione 01 (ordini del comando
-del Servizio dei telefoni e del
-telegrafo da campo, raccolta di
-ordini, Brigata Telecom 40,
-messa fuori uso)
-50 anni; vale solo per la posizione 03-01 (Servizio
-dell’informazione alla truppa),
-posizione 04-01 (preparazione
-ed esecuzione dei servizi
-d’istruzione), posizione 04-06
-(esercizi), posizione 05-01
-(preparazione ed esecuzione
-dei servizi d’istruzione, parte 1
-e 2) nel versamento 2004/25
-50 anni; vale solo per la posizione 01-03-03-01 (preparazione ed esecuzione dei servizi
-d’istruzione, parte 1 e 2) nel
-versamento 2004/24 e per il
-versamento 2004/183
-50 anni; vale solo per il versamento 2004/20
-50 anni; vale solo per il versamento 2004/180
-50 anni; vale solo per il versamento 2003/171
-50 anni; vale solo per il versamento 2003/476
-50 anni; vale solo per i versamenti 2003/163 e 2004/339
-50 anni
+50 anni; vale solo per il versamento 1999/385
+50 anni; vale solo per il versamento 2004/322
+50 anni; vale solo per il versamento 2004/352
 
 152.11
 
@@ -2602,26 +2588,110 @@ Segnatura
 
 Titolo
 
+E5755
+
+Telecombrigade 40:
+Zentrale Ablage (1996–2003)
+
+E5756
+
+E5757-05
+
+E5757-06
+E5757-07
+E5758-02
+E5758-04
+E5759-01
+E5760-02
+E5761-04
+E5762-02
+E5762-03
+E5763-02
+E5764-02
+E5765-03
+E5766-02
+E5766-03
+
 Osservazioni
 
-E5761-04
-
+50 anni; vale solo per la posizione 01 (ordini del comando
+del Servizio dei telefoni e del
+telegrafo da campo, raccolta di
+ordini, Brigata Telecom 40,
+messa fuori uso)
+Übermittlungsbrigade 41:
+50 anni; vale solo per la posiZentrale Ablage (1996–2003)
+zione 03-01 (Servizio
+dell’informazione alla truppa),
+posizione 04-01 (preparazione
+ed esecuzione dei servizi
+d’istruzione), posizione 04-06
+(esercitazioni), posizione 05-01
+(preparazione ed esecuzione
+dei servizi d’istruzione, parte 1
+e 2) nel versamento 2004/25
+Armeetruppen:
+50 anni; vale solo per la posiZentrale Ablage (1995–2003)
+zione 01-03-03-01 (preparazione ed esecuzione dei servizi
+d’istruzione, parte 1 e 2) nel
+versamento 2004/24 e per il
+versamento 2004/183
+50 anni; vale solo per il versaArmeetruppen:
+Militärischer Sicherheitsdienst (1995–2003) mento 2004/20
+50 anni; vale solo per il versaArmeetruppen: Büro
+mento 2004/180
+Flughafenregiment 4 (1995–2003)
+50 anni; vale solo per il versaFestungsbrigade 10:
+mento 2003/171
+Zentrale Ablage (1951–1997)
+Festungsbrigade 10:
+50 anni; vale solo per il versaBüro (1995–2003)
+mento 2003/476
+50 anni; vale solo per i versaMechanisierte Division 1:
+menti 2003/163 e 2004/339
+Zentrale Ablage (1961–1995)
+50 anni
+Mechanisierte Division 4:
+Büro (1961–1995)
 Territorialdivision 1:
+50 anni; vale solo per il versaBüro (1995–2003)
+mento 2004/325
+50 anni; vale solo per il versaTerritorialdivision 4:
+mento 2004/110
 Büro (1995–2003)
-Territorialdivision 4:
-Büro (1995–2003)
-Territorialdivision 4:
+50 anni; vale solo per il versaTerritorialdivision 4:
+mento 2004/112
 Zentrale Ablage (1995–2003)
 Territorialdivision 9:
-Büro und Stab (1995–1999)
-Territorialbrigade 12:
+50 anni; vale solo per il versaBüro und Stab (1995–1999)
+mento 2004/302
+50 anni; vale solo per i versaTerritorialbrigade 12:
+menti 2004/297 e 2015/203
 Büro (1995–2003)
-Territorialbrigade 10:
+50 anni; vale solo per il versaTerritorialbrigade 10:
+mento 2004/300
 Büro (1995–2003)
 Territorialdivision 2:
-Büro (1995–1999)
-Territorialdivision 2:
+50 anni; vale solo per il versaBüro (1995–1999)
+mento 2004/172
+50 anni; vale solo per il versaTerritorialdivision 2:
+mento 2004/260
 Zentrale Ablage (1995–2003)
+
+31
+
+152.11
+
+Libertà d’opinione e d'informazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
+E5767-01
+
 Feldarmeekorps 1:
 Zentrale Ablage (1961–1994)
 Feldarmeekorps 1:
@@ -2654,25 +2724,10 @@ Felddivision 7:
 Zentrale Ablage (1981–2003)
 Felddivision 7:
 Büro (1995–2003)
+Gebirgsdivision 9
 
-50 anni; vale solo per il versamento 2004/325
-50 anni; vale solo per il versamento 2004/110
-50 anni; vale solo per il versamento 2004/112
-50 anni; vale solo per il versamento 2004/302
-50 anni; vale solo per il versamento 2004/297
-50 anni; vale solo per il versamento 2004/300
-50 anni; vale solo per il versamento 2004/172
-50 anni; vale solo per il versamento 2004/260
 50 anni
 
-E5762-02
-E5762-03
-E5763-02
-E5764-02
-E5765-03
-E5766-02
-E5766-03
-E5767-01
 E5767-04
 E5767-05
 E5768-02
@@ -2688,6 +2743,23 @@ E5774-06
 E5775-01
 E5775-03
 E5775-04
+E5776
+
+E5776-03
+E5778
+E5779-01
+E5782-05
+
+32
+
+Gebirgsdivision 9:
+Büro und Stab (1995–2003)
+Fliegerbrigade 31:
+Zentrale Ablage (1995–2003)
+Flieger und Fliegerabwehrpark 35:
+Zentrale Ablage (1980–1995)
+Feldarmeekorps 4:
+Zentrale Ablage (1995–2003)
 
 50 anni; vale solo per il versamento 2004/258
 50 anni; vale solo per il versamento 2004/255
@@ -2704,40 +2776,6 @@ E5775-04
 50 anni
 50 anni; vale solo per il versamento 2004/118
 50 anni; vale solo per il versamento 2004/115
-
-31
-
-152.11
-
-Libertà d’opinione e d'informazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5776
-
-Gebirgsdivision 9
-
-E5776-03
-
-Gebirgsdivision 9:
-Büro und Stab (1995–2003)
-Fliegerbrigade 31:
-Zentrale Ablage (1995–2003)
-Flieger und Fliegerabwehrpark 35:
-Zentrale Ablage (1980–1995)
-Feldarmeekorps 4:
-Zentrale Ablage (1995–2003)
-Feldarmeekorps 4:
-Zentrale Ablage (1961–1998)
-Feldarmeekorps 4:
-Büro (1995–2003)
-Persönlicher Stab des Generals Guisan:
-Zentrale Ablage (1939–1945)
-
 80 anni; vale solo per i documenti relativi all’infrastruttura
 militare particolarmente
 protetta secondo l’art. 1 cpv. 1
@@ -2749,28 +2787,56 @@ protezione delle opere militari
 50 anni; vale solo per il versamento 2004/187
 50 anni; vale solo per il versamento 2004/417
 50 anni; vale solo per il versamento 2004/130
+
+152.11
+
+O sull’archiviazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
+E5782-06
+
+Feldarmeekorps 4:
+Zentrale Ablage (1961–1998)
+Feldarmeekorps 4:
+Büro (1995–2003)
+Persönlicher Stab des Generals Guisan:
+Zentrale Ablage (1939–1945)
+
 50 anni
 
-E5778
-E5779-01
-E5782-05
-E5782-06
 E5782-07
 E5795
 
 E5850.3
 
 E6104
+E6301B
+E6301A
+E6302B
+E6310
 E6310-01
 E6351G
 
-Eidgenössisches Departement
-für Verteidigung, Bevölkerungsschutz
-und Sport: Handakten Samuel Schmid,
+Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport:
+Handakten Samuel Schmid,
 Bundesrat (2001–2008)
 Kontrollstelle für die Bekämpfung
 der Geldwäscherei:
 Zentrale Ablage (1995–2008)
+Eidgenössische Steuerverwaltung:
+Handakten Direktor Urs Ursprung
+Eidgenössische Steuerverwaltung:
+Wehropfer und Wehrsteuer (1918–1994)
+Eidgenössische Steuerverwaltung:
+Direkte Bundessteuer (1995–)
+Eidgenössische Steuerverwaltung:
+Warenumsatzsteuer, Ausgleichssteuer,
+Luxussteuer (1918–1994)
 Eidgenössische Steuerverwaltung:
 Mehrwertsteuer (1994–)
 Oberzolldirektion:
@@ -2791,7 +2857,11 @@ Banken und Sparkassen (1997–2008)
 
 E6521C
 
-32
+E6600-01
+
+Staatssekretariat für internationale
+Finanzfragen:
+Zentrale Ablage (2012–)
 
 50 anni; vale solo per il versamento 2004/132
 80 anni; vale solo per i documenti relativi all’infrastruttura
@@ -2804,33 +2874,37 @@ protezione delle opere militari
 50 anni
 
 50 anni; vale solo per il versamento 2008/287
+50 anni; vale solo per i documenti delle posizioni 1 e 2
+50 anni; vale solo per i documenti delle posizioni 1, 61 e 63
+50 anni; vale solo per i documenti delle posizioni 61, 62,
+63, 64, 65 e 66
+50 anni; vale solo per i documenti delle posizioni 1-11,
+1-12, 2-2 e 3-2
 100 anni
 50 anni; vale solo per i documenti delle posizioni 3, 3.00,
 da 3.00-501 a 3.00-600, da
 3.01-601 a 3.01-615
 50 anni; vale solo per i documenti delle posizioni da 31-01
-a 31-97, da 322 a 329 e 363
-50 anni; vale solo
-per il versamento 1988/160
+a 31-97, da 322 a 329 e 363 e
+per documenti della posizione
+62 (ricerca (SISI)
+50 anni; vale solo per il versamento 1988/160
 50 anni; vale solo per i documenti delle posizioni 101, 103,
 111.1, 111.3, 112.1, 112.2, 113,
-12, 13, 14, 17-2, 182, 190, 404
+12, 13, 14, 17-2, 182, 190
+50 anni, vale solo per i documenti del gruppo principale 4
+(rappresentanza degli interessi
+bilaterali)
+
+33
 
 152.11
 
-O sull’archiviazione
+Libertà d’opinione e d'informazione
 
 Segnatura
 
 Titolo
-
-Osservazioni
-
-E6600-01
-
-Staatssekretariat für internationale
-Finanzfragen:
-Zentrale Ablage (2012–)
 
 E7310B
 
@@ -2840,51 +2914,55 @@ Zentrale Ablage (1969–1979)
 
 E8003
 
-Büro für Flugunfalluntersuchungen:
-Zentrale Ablage (1960–)
+E8003-01
+
+E8003-02
 
 E8170D
-
-Eidgenössisches Amt für
-Wasserwirtschaft:
-Zentrale Ablage (1938–1979)
-Eidgenössisches Amt für
-Wasserwirtschaft:
-Teilregistratur Flussbau und Talsperren
-(1930–1979)
-Kommission für militärische
-Landesverteidigung:
-Zentrale Ablage (1968–1995)
-Aktenkommission Kinder der Landstrasse:
-Zentrale Ablage (1928–1993)
-
-50 anni, vale solo per i documenti del gruppo principale 4
-(rappresentanza degli interessi
-bilaterali)
-50 anni; vale solo per i documenti classificati nella posizione 159.2 (trasferimento di
-sede)
-50 anni; vale solo per i documenti classificati nella posizione 2 (infortuni aeronautici), 3
-(infortuni aeronautici con
-rapporto finale) e 5 (grandi
-infortuni aeronautici)
-50 anni; vale solo per la posizione 33 (sbarramenti e misure
-d’economia di guerra)
-80 anni
-
 E8171
-
 E9500.52
 E9500.222
 
-80 anni
-100 anni; ad eccezione degli
-atti generali dei volumi 1–6 del
-versamento 1993/116
-
-33
-
-152.11
-
 34
 
-Libertà d’opinione e d'informazione
+Osservazioni
+
+50 anni; vale solo per i documenti classificati nella posizione 159.2 (trasferimento di
+sede)
+Büro für Flugunfalluntersuchungen:
+50 anni; vale solo per i docuZentrale Ablage (1960–)
+menti classificati nella posizione 2 (infortuni aeronautici), 3
+(infortuni aeronautici con
+rapporto finale) e 5 (grandi
+infortuni aeronautici)
+Schweizerische Sicherheits50 anni; vale solo per i docuuntersuchungsstelle SUST:
+menti classificati nella posizioZentrale Ablage (2011–)
+ne 21 (indagini nell’ambito
+dell’aviazione), 22 (eventi
+conclusi senza rapporto successivi all’immatricolazione), 23
+(eventi successivi
+all’immatricolazione riguardanti gli aeromobili svizzeri
+all’estero), 31 (indagini
+nell’ambito dei trasporti
+pubblici), 32 (eventi conclusi
+senza rapporto)
+Unfalluntersuchungsstelle für Bahne
+50 anni; vale solo per i docuund Schiffe:
+menti classificati nelle posizioZentrale Ablage (2000–2011)
+ni 31 (indagini nell’ambito dei
+trasporti pubblici) e 32 (eventi
+conclusi senza rapporto)
+Eidgenössisches Amt für Wasserwirtschaft: 50 anni; vale solo per la posiZentrale Ablage (1938–1979)
+zione 33 (sbarramenti e misure
+d’economia di guerra)
+Eidgenössisches Amt für Wasserwirtschaft: 80 anni
+Teilregistratur Flussbau und Talsperren
+(1930–1979)
+80 anni
+Kommission für militärische
+Landesverteidigung:
+Zentrale Ablage (1968–1995)
+Aktenkommission Kinder der Landstrasse: 100 anni; ad eccezione degli
+Zentrale Ablage (1928–1993)
+atti generali dei volumi 1–6 del
+versamento 1993/116
