@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/169804/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/169805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -126,40 +126,42 @@ b) le service de médiation scolaire; (7)
 c) le service de l’enseignement privé; (7)
 d) le service de la recherche en éducation; (7)
 e) le service écoles-médias;(7)
-f) le service cantonal de la culture; (7)
-g) le service cantonal du sport; (7)
-h) la direction générale de l'office de l'enfance et de la jeunesse, qui comprend :
+f) la direction générale de l’office cantonal de la culture et du sport :
+1° le service de la culture,
+2° le service du sport,
+3° le service des loisirs; (15)
+g) la direction générale de l'office de l'enfance et de la jeunesse, qui comprend :
 1° la direction de la promotion de la santé et de la prévention pour l'enfance et la jeunesse, qui comprend :
 – le service de santé de l'enfance et de la jeunesse,
-– le service dentaire scolaire,
-– le service des loisirs éducatifs,
+– le service dentaire scolaire, (15)
 2° la direction de la protection de l'enfance et de la jeunesse, qui comprend :
 – le service de protection des mineurs,
 3° la direction de la coordination des prestations déléguées et de la surveillance, qui comprend :
 – le secrétariat à la pédagogie spécialisée,
 – le service d'autorisation et de surveillance de l'accueil de jour,
-– le service d'autorisation et de surveillance des lieux de placement; (7)
-i) la direction générale de l'office médico-pédagogique,
+– le service d'autorisation et de surveillance des lieux de placement,
+– le service d’évaluation et d’accompagnement de la séparation parentale; (15)
+h) la direction générale de l'office médico-pédagogique,
 1° qui comprend :
 – l'enseignement spécialisé,
 – la consultation médico-psychologique,
 2° dont dépend :
-– l'unité d'enseignement et de recherche;(7)
-j) la direction générale de l'enseignement obligatoire, qui comprend :
-1° les 79 établissements scolaires primaires,
-2° les 20 établissements scolaires du cycle d’orientation; (7)
-k) la direction générale de l'enseignement secondaire II, qui comprend :
+– l'unité d'enseignement et de recherche;(15)
+i) la direction générale de l'enseignement obligatoire, qui comprend :
+1° les 58 établissements scolaires primaires,
+2° les 19 établissements scolaires du cycle d’orientation; (15)
+j) la direction générale de l'enseignement secondaire II, qui comprend :
 1° les 11 établissements du collège de Genève y compris le collège pour adultes,
 2° les 3 établissements de l'école de culture générale y compris l'école de culture générale pour adultes,
 3° le service de l'accueil de l’enseignement secondaire II,
 4° le centre de la transition professionnelle,
-5° les 7 centres de formation professionnelle; (7)
-l) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
+5° les 7 centres de formation professionnelle; (15)
+k) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
 1° le service d'information scolaire et professionnelle,
 2° le service d'orientation scolaire et professionnelle,
 3° le service de la formation professionnelle,
 4° le service de la formation continue,
-5° le service des bourses et prêts d'études. (7)
+5° le service des bourses et prêts d'études. (15)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) l'Université de Genève;
 b) la Haute école spécialisée HES-SO Genève;
@@ -176,8 +178,7 @@ a) le secrétariat général, qui comprend :
 4° la direction de l’organisation, de la sécurité de l'information et de la logistique,
 5° la direction juridique,
 6° la direction administrative,
-7° la cellule communication,
-8° le service de la promotion économique; (12)
+7° la cellule communication;
 b) le corps de police, qui comprend :
 1° police-secours,
 2° la police judiciaire,
@@ -192,7 +193,7 @@ b) le corps de police, qui comprend :
 11° la direction des ressources humaines,
 12° les commissaires de police,
 13° l'inspection générale des services; (14)
-c) l'office cantonal de la détention, qui comprend :
+c) l'office cantonal de la détention, auquel est rattaché le service des mesures institutionnelles pour les aspects sécuritaires, qui comprend : (16)
 1° la direction générale, (9)
 2° le service de l'application des peines et mesures, (9)
 3° le service de probation et d'insertion, (9)
@@ -203,9 +204,10 @@ c) l'office cantonal de la détention, qui comprend :
 8° l'établissement de Villars, (2)
 9° l'établissement ouvert Le Vallon, (2)
 10° l'établissement ouvert de Montfleury, (2)
-11° le centre éducatif de détention et d'observation de la Clairière; (2)
-d) l'office cantonal de la population et des migrations, qui comprend :
+11° le centre éducatif de détention et d'observation de la Clairière, (2)
 
+12° la brigade de sécurité et des audiences; (16)
+d) l'office cantonal de la population et des migrations, qui comprend :
 1° le bureau de l’intégration des étrangers,
 2° le service Suisses,
 3° le service étrangers,
@@ -219,10 +221,9 @@ e) l'office cantonal de la protection de la population et des affaires militaire
 f) l’office cantonal de l’inspection et des relations du travail, qui comprend :
 1° le service de la main-d’œuvre étrangère,
 2° le service de l’inspection du travail,
-3° le service du travail au noir,
-4° le service du commerce, (9)
-5° le registre du commerce;(9)
-g) (4)
+3° le service de police du commerce et de lutte contre le travail au noir, (16)
+4° le registre du commerce;(16)
+g) la direction générale du développement économique, de la recherche et de l'innovation; (16)
 h) la direction générale des systèmes d’information, qui comprend :
 1° la direction des services aux clients,
 2° la direction des infrastructures,
@@ -307,8 +308,8 @@ e) la direction générale de l’environnement, qui comprend :
 2° le service de géologie, sols et déchets,
 3° le service de l’air, du bruit et des rayonnements non ionisants;
 f) la direction générale de l’eau, qui comprend :
-1° le service de la planification de l’eau,
 
+1° le service de la planification de l’eau,
 2° le service de l’écologie de l’eau,
 3° le service du lac, de la renaturation des cours d'eau et de la pêche; (13)
 g) la direction générale de l'agriculture et de la nature, qui comprend :
@@ -434,10 +435,17 @@ Entrée en vigueur
 01.09.2015
 
 28.10.2015
+15.06.2016
+16.11.2016
 
 01.01.2016
 17.05.2016
 01.07.2016
+01.01.2017
+
+21.12.2016
+
+01.01.2017
 
 Modifications :
 1. n.t. : 7/1e 1°;
@@ -462,5 +470,8 @@ a. : 5/1a 8° (d. : 5/1a 9° >> 5/1a 8°)
 13. a. : 7/1e 4° (d. : 7/1e 5° >> 7/1e 4°);
 n.t. : 7/1f 3°, 7/1g; a. : 7/1h
 14. n.t. : 2/1c, 5/1b, 8/2i; a. : 7/1e 4°, 8/2j
-
-15.06.2016
+15. n.t. : 4/1f, 4/1g 1°, 4/1g 3°, 4/1i;
+a. : 4/1g (d. : 4/1h-l >> 4/1g-k)
+16. n. : 5/1c 12°, 5/1g;
+n.t. : 5/1c phr. 1, 5/1f 3°;
+a. : 5/1a 8°, 5/1f 4° ( d. : 5/1f 5° >> 5/1f 4°)
