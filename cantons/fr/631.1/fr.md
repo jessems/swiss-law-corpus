@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180787/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "pdf"
 ---
@@ -4769,9 +4769,9 @@ Prescription de la poursuite pénale
 Art. 229
 1 La poursuite pénale se prescrit :
 
-a) en cas de violation des obligations de procédure par deux ans et en cas
-de tentative de soustraction d’impôt par quatre ans à compter de la
-clôture définitive de la procédure au cours de laquelle la violation des
+a) en cas de violation des obligations de procédure par trois ans et en cas
+de tentative de soustraction d’impôt par six ans à compter de la clôture
+définitive de la procédure au cours de laquelle la violation des
 obligations de procédure ou la tentative de soustraction a été commise ;
 b) en cas de soustraction d’impôt consommée par dix ans à compter de la
 fin de la période fiscale pour laquelle la taxation n’a pas été effectuée
@@ -4782,17 +4782,19 @@ impôt perçu en vertu de l’article 39 était dû, ou au cours de laquelle une
 restitution d’impôt illégale ou une remise d’impôt injustifiée a été
 obtenue, ou des biens ont été dissimulés ou distraits dans la procédure
 d’inventaire.
-2 La prescription est interrompue par tout acte de procédure tendant à la
-poursuite du contribuable ou de l’une des personnes visées à l’article 222.
-L’interruption est opposable tant au contribuable qu’à ces autres personnes.
-Un nouveau délai commence à courir à chaque interruption ; la prescription
-ne peut toutefois être prolongée de plus de la moitié de sa durée initiale.
+2 La prescription ne court plus si une décision a été rendue par l’autorité
+cantonale compétente avant l’échéance du délai de prescription.
 SECTION 6
 Perception et prescription des amendes et des frais
 Art. 230
 1 Les amendes et les frais résultant de la procédure pénale sont perçus selon
 les dispositions des articles 207 et 210 à 217.
-2 Pour la prescription, l’article 152 s’applique par analogie.
+2 La perception des amendes et des frais se prescrit par cinq ans à compter
+de l’entrée en force de la taxation.
+3 La suspension et l’interruption de la prescription sont régies par l’article
+151 al. 2 et 3.
+4 La prescription est acquise dans tous les cas dix ans après la fin de l’année
+au cours de laquelle les impôts ont été fixés définitivement.
 
 95
 
@@ -4809,16 +4811,22 @@ contenu tels que des livres comptables, des bilans, des comptes de résultats
 ou des certificats de salaire et autres attestations de tiers, dans le dessein de
 tromper l’autorité fiscale,
 est puni d’une peine privative de liberté de trois ans au plus ou d’une peine
-pécuniaire.
+pécuniaire. Une peine avec sursis peut être assortie d’une amende de
+10 000 francs au plus.
 2 La répression de la soustraction d’impôt demeure réservée.
 3 En cas de dénonciation spontanée au sens des articles 220 al. 3 ou 226a al.
 1, il est renoncé à la poursuite pénale pour toutes les infractions commises
 dans le but de soustraire des impôts. Cette disposition s’applique également
 aux cas visés aux articles 222 al. 3 et 226a al. 3 et 4.
-Art. 232 Détournement de l’impôt à la source
+Art. 232
+
+Détournement de l’impôt à la source
+
 1 Celui qui, tenu de percevoir l’impôt à la source, détourne les montants
+
 perçus à son profit ou à celui d’un tiers est puni d’une peine privative de
-liberté de trois ans au plus ou d’une peine pécuniaire.
+liberté de trois ans au plus ou d’une peine pécuniaire. Une peine avec sursis
+peut être assortie d’une amende de 10 000 francs au plus.
 2 En cas de dénonciation spontanée au sens des articles 220 al. 3 ou 226a al.
 1, il est renoncé à la poursuite pénale pour détournement de l’impôt à la
 source et pour les autres infractions commises dans le but de détourner des
@@ -4834,15 +4842,13 @@ Art. 234
 
 Prescription de la poursuite pénale
 
-1 La poursuite pénale des délits fiscaux se prescrit par dix ans à compter du
+1 La poursuite pénale des délits fiscaux se prescrit par quinze ans à compter
 
-jour où le délinquant a exercé son activité coupable.
-La prescription est interrompue par tout acte de procédure tendant à
-poursuivre l’auteur du délit, l’instigateur ou le complice. L’interruption est
-opposable à chacune de ces personnes. Un nouveau délai commence à
-courir à chaque interruption ; la prescription ne peut toutefois être
-prolongée de plus de cinq ans.
-2
+du jour où l’auteur a commis sa dernière infraction.
+
+2 La prescription ne court plus si un jugement de première instance a été
+
+rendu avant l’échéance du délai de prescription.
 
 96
 
@@ -5100,9 +5106,18 @@ Impôts cantonaux directs – L
 
 631.1
 
+Art. 248d Disposition transitoire relative à la modification du 9 septembre
+2016
+Le nouveau droit s’applique au jugement des infractions commises au cours
+de périodes fiscales précédant l’entrée en vigueur de la modification du 9
+septembre 2016 s’il est plus favorable que le droit en vigueur au cours de
+ces périodes fiscales.
 CHAPITRE 2
 Dispositions finales
-Art. 249 Abrogation
+Art. 249
+
+Abrogation
+
 La loi du 7 juillet 1972 sur les impôts cantonaux (RSF 631.1) est abrogée.
 Art. 250
 
@@ -5139,22 +5154,21 @@ e) Loi sur les impôts communaux
 La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est modifiée
 comme il suit :
 ...
-Art. 255
-
-f) Loi sur les droits de mutation et les droits sur les gages
-immobiliers
-er
-La loi du 1 mai 1996 sur les droits de mutation et les droits sur les gages
-immobiliers (RSF 635.1.1) est modifiée comme il suit :
-...
 
 102
 
 Impôts cantonaux directs – L
 
-Art. 256
-
 631.1
+
+Art. 255
+
+f) Loi sur les droits de mutation et les droits sur les gages
+immobiliers
+La loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages
+immobiliers (RSF 635.1.1) est modifiée comme il suit :
+...
+Art. 256
 
 g) Loi sur les droits d’enregistrement
 
@@ -5169,7 +5183,10 @@ La loi du 23 mai 1957 portant imposition spéciale des immeubles
 appartenant aux sociétés, associations et fondations (RSF 635.3.1) est
 modifiée comme il suit :
 ...
-Art. 258 i) Loi sur l’imposition des bateaux
+Art. 258
+
+i) Loi sur l’imposition des bateaux
+
 La loi du 25 septembre 1974 sur l’imposition des bateaux (RSF 635.4.2) est
 modifiée comme il suit :
 ...
@@ -5194,16 +5211,17 @@ d’allégements fiscaux
 La loi du 20 septembre 1988 sur la constitution de réserves de crise
 bénéficiant d’allégements fiscaux (RSF 866.3.3) est modifiée comme il
 suit :
-...
-Art. 262 Exécution et entrée en vigueur
-Le Conseil d’Etat est chargé de l’exécution de la présente loi qui entre en
-vigueur le 1er janvier 2001.
 
 103
 
 Impôts cantonaux directs – L
 
 631.1
+
+...
+Art. 262 Exécution et entrée en vigueur
+Le Conseil d’Etat est chargé de l’exécution de la présente loi qui entre en
+vigueur le 1er janvier 2001.
 
 Approbation
 La modification du 8.9.2011 a été approuvée par le Département fédéral de
