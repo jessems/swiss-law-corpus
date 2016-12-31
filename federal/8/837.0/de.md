@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG)"
 short: "AVIG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20140101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.0
 
 (Arbeitslosenversicherungsgesetz, AVIG)
-vom 25. Juni 1982 (Stand am 1. Januar 2014)
+vom 25. Juni 1982 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34ter Absatz 1 Buchstaben a und e und 34novies
@@ -33,7 +33,9 @@ nen Teil des Sozialversicherungsrechts (ATSG) sind auf die obligatorische Arbeit
 2 Artikel 21 ATSG ist nicht anwendbar. Artikel 24 Absatz 1 ATSG ist nicht anwend-
 
 bar auf den Anspruch auf ausstehende Leistungen.6
-3 Das ATSG7 ist, mit Ausnahme der Artikel 32 und 33, nicht anwendbar auf die Gewährung von Beiträgen für kollektive arbeitsmarktliche Massnahmen.8
+3 Das ATSG ist, mit Ausnahme der Artikel 32 und 33, nicht anwendbar auf die Ge-
+
+währung von Beiträgen für kollektive arbeitsmarktliche Massnahmen.7
 
 AS 1982 2184
 1
@@ -54,8 +56,6 @@ SR 830.1
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3475; BBl 2002 803).
 7
-SR 830.1
-8
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 
@@ -65,8 +65,8 @@ Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 
 Arbeitslosenversicherung
 
-Erster Titel a:9 Zweck
-Art. 1a10
+Erster Titel a:8 Zweck
+Art. 1a9
 1 Das Gesetz will den versicherten Personen einen angemessenen Ersatz garantieren
 
 für Erwerbsausfälle wegen:
@@ -88,7 +88,7 @@ Zahlungsunfähigkeit des Arbeitgebers.
 
 2 Es will drohende Arbeitslosigkeit verhüten, bestehende Arbeitslosigkeit bekämpfen
 
-und die rasche und dauerhafte Eingliederung in den Arbeitsmarkt fördern.11
+und die rasche und dauerhafte Eingliederung in den Arbeitsmarkt fördern.10
 
 Zweiter Titel: Beiträge
 Art. 2
@@ -97,30 +97,30 @@ Beitragspflicht
 
 1 Für die Arbeitslosenversicherung (Versicherung) ist beitragspflichtig:
 
-a.12 der Arbeitnehmer (Art. 10 ATSG13), der nach dem Bundesgesetz vom
-20. Dezember 194614 über die Alters- und Hinterlassenenversicherung
+a.11 der Arbeitnehmer (Art. 10 ATSG12), der nach dem Bundesgesetz vom
+20. Dezember 194613 über die Alters- und Hinterlassenenversicherung
 (AHVG) versichert und für Einkommen aus unselbstständiger Tätigkeit beitragspflichtig ist;
 b.
 
-der Arbeitgeber (Art. 11 ATSG), der nach Artikel 12 AHVG beitragspflichtig ist.15
+der Arbeitgeber (Art. 11 ATSG), der nach Artikel 12 AHVG beitragspflichtig ist.14
 
 2 Von der Beitragspflicht ausgenommen sind:
 
 a.
 
+8
 9
 10
 11
 12
 13
 14
-15
 
-16
+15
 
 2
 
-…16
+…15
 
 Bisheriger Erster Titel.
 Bisheriger Art. 1.
@@ -138,20 +138,20 @@ Arbeitslosenversicherungsgesetz
 
 837.0
 
-b.17 mitarbeitende Familienglieder nach Artikel 1a Absatz 2 Buchstaben a und b
-des Bundesgesetzes vom 20. Juni 195218 über die Familienzulagen in der
+b.16 mitarbeitende Familienglieder nach Artikel 1a Absatz 2 Buchstaben a und b
+des Bundesgesetzes vom 20. Juni 195217 über die Familienzulagen in der
 Landwirtschaft, die den selbstständigen Landwirten gleichgestellt sind;
-c.19 Arbeitnehmer ab Ende des Monats, in dem sie das Rentenalter nach Artikel 21 AHVG erreichen;
-d.20 Arbeitgeber für Lohnzahlungen an Personen nach den Buchstaben b und c;
-e.21 Arbeitslose für Entschädigungen nach Artikel 22a Absatz 1 und die Arbeitslosenkassen für den entsprechenden Arbeitgeberanteil;
-f.22 die nach Artikel 2 AHVG versicherten Personen.
-Art. 2a23
+c.18 Arbeitnehmer ab Ende des Monats, in dem sie das Rentenalter nach Artikel 21 AHVG erreichen;
+d.19 Arbeitgeber für Lohnzahlungen an Personen nach den Buchstaben b und c;
+e.20 Arbeitslose für Entschädigungen nach Artikel 22a Absatz 1 und die Arbeitslosenkassen für den entsprechenden Arbeitgeberanteil;
+f.21 die nach Artikel 2 AHVG versicherten Personen.
+Art. 2a22
 
 Freiwillige Beiträge
 
 Schweizer Angestellte eines institutionellen Begünstigten nach Artikel 2 Absatz 1
-des Gaststaatgesetzes vom 22. Juni 200724, die Vorrechte, Immunitäten und Erleichterungen geniessen, können Beiträge bezahlen, sofern sie auf Grund eines Abkommens mit diesem Begünstigten nicht obligatorisch bei der Alters- und Hinterlassenenversicherung versichert sind.
-Art. 325
+des Gaststaatgesetzes vom 22. Juni 200723, die Vorrechte, Immunitäten und Erleichterungen geniessen, können Beiträge bezahlen, sofern sie auf Grund eines Abkommens mit diesem Begünstigten nicht obligatorisch bei der Alters- und Hinterlassenenversicherung versichert sind.
+Art. 324
 
 Beitragsbemessung und Beitragssatz
 
@@ -161,20 +161,20 @@ Lohn im Sinne der AHV-Gesetzgebung zu entrichten.
 2 Bis zum massgebenden, auf den Monat umgerechneten Höchstbetrag des versi-
 
 cherten Verdienstes der obligatorischen Unfallversicherung beträgt der Beitragssatz
-2,2 Prozent.26
+2,2 Prozent.25
+
+16
 
 17
-
 18
 19
 20
 21
 22
-23
 
+23
 24
 25
-26
 
 Fassung gemäss Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
@@ -186,8 +186,8 @@ Berichtigung des Verweises durch die Redaktionskommission der BVers (Art. 33 GVG
 AS 1974 1051).
 Eingefügt durch Anhang Ziff. 7 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Eingefügt durch Anhang Ziff. 2 des BG vom 23. Juni 2000 (AS 2000 2677;
-BBl 1999 4983). Fassung gemäss Anhang Ziff. II 13 des Gaststaatgesetzes vom 22. Juni
-2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
+BBl 1999 4983). Fassung gemäss Anhang Ziff. II 13 des Gaststaatgesetzes vom
+22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 SR 192.12
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
@@ -202,15 +202,15 @@ Arbeitslosenversicherung
 
 3 Arbeitgeber und Arbeitnehmer tragen den Beitrag je zur Hälfte. Arbeitnehmer von
 
-nicht beitragspflichtigen Arbeitgebern (Art. 6 AHVG27) zahlen den ganzen Beitrag.
+nicht beitragspflichtigen Arbeitgebern (Art. 6 AHVG26) zahlen den ganzen Beitrag.
 4 Bei
 
 einer Beschäftigungsdauer von weniger als einem Jahr wird der jährliche
 Höchstbetrag des versicherten Verdienstes anteilsmässig angerechnet. Der Bundesrat
 bestimmt den Umrechnungssatz.
-Art. 428
+Art. 427
 
-Art. 4a29
+Art. 4a28
 Art. 5
 
 Beitragszahlung
@@ -221,29 +221,29 @@ ab und entrichtet ihn zusammen mit seinem eigenen Anteil der zuständigen AHVAus
 2 Arbeitnehmer von nicht beitragspflichtigen Arbeitgebern entrichten ihre Beiträge
 
 zusammen mit den AHV-Beiträgen der AHV-Ausgleichskasse, der sie angeschlossen sind.
-Art. 630
+Art. 629
 
 Anwendbare Vorschriften der AHV-Gesetzgebung
 
 Soweit dieses Gesetz nichts anderes bestimmt, gilt für den Bereich der Beiträge und
 der Zuschläge auf den Beiträgen die AHV-Gesetzgebung sinngemäss mit ihren
-jeweiligen Abweichungen vom ATSG31.
+jeweiligen Abweichungen vom ATSG30.
 
 Dritter Titel: Leistungen
 Erstes Kapitel: Leistungsarten
-Art. 732
+Art. 731
 1 Zur
 
 Verhütung und Bekämpfung der Arbeitslosigkeit leistet die Versicherung
 finanzielle Beiträge für:
 
+26
 27
 28
-29
 
+29
 30
 31
-32
 
 4
 
@@ -273,7 +273,7 @@ c.
 
 837.0
 
-weitere Massnahmen nach diesem Gesetz.33
+weitere Massnahmen nach diesem Gesetz.32
 
 2 Die Versicherung richtet folgende Leistungen aus:
 
@@ -283,7 +283,7 @@ Arbeitslosenentschädigung;
 
 b.
 
-…34
+…33
 
 c.
 
@@ -317,8 +317,8 @@ c.
 
 in der Schweiz wohnt (Art. 12);
 
-d.35 die obligatorische Schulzeit zurückgelegt und weder das Rentenalter der
-AHV erreicht hat noch eine Altersrente der AHV bezieht.
+d.34 die obligatorische Schulzeit zurückgelegt und weder das Rentenalter der
+AHV erreicht hat noch eine Altersrente der AHV bezieht;
 e.
 
 die Beitragszeit erfüllt hat oder von der Erfüllung der Beitragszeit befreit ist
@@ -342,11 +342,11 @@ Rahmenfristen
 
 1 Für den Leistungsbezug und für die Beitragszeit gelten, sofern dieses Gesetz nichts
 
-anderes vorsieht, zweijährige Rahmenfristen.36
+anderes vorsieht, zweijährige Rahmenfristen.35
+32
 33
 34
 35
-36
 
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
@@ -371,8 +371,8 @@ sämtliche Anspruchsvoraussetzungen erfüllt sind.
 
 sicherte wieder Arbeitslosenentschädigung, so gelten, sofern dieses Gesetz nichts
 anderes vorsieht, erneut zweijährige Rahmenfristen für den Leistungsbezug und die
-Beitragszeit.37
-Art. 9a38
+Beitragszeit.36
+Art. 9a37
 
 Rahmenfristen nach Aufnahme einer selbstständigen
 Erwerbstätigkeit ohne Förderung durch die Arbeitslosenversicherung
@@ -395,7 +395,7 @@ um die Dauer der selbstständigen Erwerbstätigkeit, höchstens jedoch um zwei J
 verlängert.
 3 Die Taggelder dürfen insgesamt die Höchstzahl nach Artikel 27 nicht übersteigen.
 
-Art. 9b39
+Art. 9b38
 
 Rahmenfristen im Falle von Erziehungszeiten
 
@@ -418,9 +418,9 @@ zehn Jahren gewidmeten Erziehung keine Rahmenfrist für den Leistungsbezug lief.
 3 Durch jede weitere Niederkunft wird die Rahmenfrist nach Absatz 2 um jeweils
 
 höchstens zwei Jahre verlängert.
+36
 37
 38
-39
 
 6
 
@@ -462,7 +462,7 @@ b.
 eine Teilzeitbeschäftigung hat und eine Vollzeit- oder eine weitere Teilzeitbeschäftigung sucht.
 
 2bis Nicht als teilweise arbeitslos gilt ein Arbeitnehmer, dessen normale Arbeitszeit
-vorübergehend verkürzt wurde (Kurzarbeit).40
+vorübergehend verkürzt wurde (Kurzarbeit).39
 3 Der Arbeitsuchende gilt erst dann als ganz oder teilweise arbeitslos, wenn er sich
 
 beim Arbeitsamt seines Wohnorts zur Arbeitsvermittlung gemeldet hat.
@@ -476,7 +476,7 @@ Anrechenbarer Arbeitsausfall
 1 Der Arbeitsausfall ist anrechenbar, wenn er einen Verdienstausfall zur Folge hat
 
 und mindestens zwei aufeinander folgende volle Arbeitstage dauert.
-2 …41
+2 …40
 3 Nicht anrechenbar ist ein Arbeitsausfall, für den dem Arbeitslosen Lohnansprüche
 
 oder wegen vorzeitiger Auflösung des Arbeitsverhältnisses Entschädigungsansprüche zustehen.
@@ -485,10 +485,10 @@ oder wegen vorzeitiger Auflösung des Arbeitsverhältnisses Entschädigungsanspr
 ausfalls, auch wenn sie eine Entschädigung für nicht bezogene Mehrstunden erhalten
 hat, wenn sie bei Beendigung ihres Arbeitsverhältnisses eine Ferienentschädigung
 bezogen hat oder wenn eine Ferienentschädigung im Lohn eingeschlossen war. Der
-Bundesrat kann für Sonderfälle eine abweichende Regelung erlassen.42
+Bundesrat kann für Sonderfälle eine abweichende Regelung erlassen.41
+39
 40
 41
-42
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Jan. 1992
 (AS 1991 2125; BBl 1989 III 377).
@@ -506,7 +506,7 @@ Arbeitslosenversicherung
 5 Der Bundesrat bestimmt, wie der Arbeitsausfall bei der vorläufigen Einstellung in
 
 einem öffentlich–rechtlichen Dienstverhältnis (Art. 10 Abs. 4) angerechnet wird.
-Art. 11a43
+Art. 11a42
 
 Freiwillige Leistungen des Arbeitgebers bei Auflösung
 des Arbeitsverhältnisses
@@ -521,11 +521,11 @@ Höchstbetrag nach Artikel 3 Absatz 2 übersteigen.
 3 Der Bundesrat regelt die Ausnahmen, wenn freiwillige Leistungen in die berufliche
 
 Vorsorge fliessen.
-Art. 1244
+Art. 1243
 
 In der Schweiz wohnende Ausländer
 
-In Abweichung von Artikel 13 ATSG45 gelten Ausländer ohne Niederlassungsbewilligung als in der Schweiz wohnend, solange sie sich auf Grund einer Aufenthaltsbewilligung zur Erwerbstätigkeit oder einer Saisonbewilligung tatsächlich in
+In Abweichung von Artikel 13 ATSG44 gelten Ausländer ohne Niederlassungsbewilligung als in der Schweiz wohnend, solange sie sich auf Grund einer Aufenthaltsbewilligung zur Erwerbstätigkeit oder einer Saisonbewilligung tatsächlich in
 der Schweiz aufhalten.
 Art. 13
 
@@ -533,22 +533,22 @@ Beitragszeit
 
 1 Die Beitragszeit hat erfüllt, wer innerhalb der dafür vorgesehenen Rahmenfrist
 
-(Art. 9 Abs. 3) während mindestens zwölf Monaten eine beitragspflichtige Beschäftigung ausgeübt hat.46
+(Art. 9 Abs. 3) während mindestens zwölf Monaten eine beitragspflichtige Beschäftigung ausgeübt hat.45
 2 Angerechnet werden auch:
 
 a.
 
 Zeiten, in denen der Versicherte als Arbeitnehmer tätig ist, bevor er das Alter erreicht, von dem an er AHV-Beiträge bezahlen muss;
 
-b.47 schweizerischer Militär-, Zivil- und Schutzdienst, ferner obligatorische
+b.46 schweizerischer Militär-, Zivil- und Schutzdienst, ferner obligatorische
 Hauswirtschaftskurse, die ganztägig und ununterbrochen während mindestens drei Wochen geführt werden;
 
+42
 43
-44
 
+44
 45
 46
-47
 
 8
 
@@ -567,20 +567,20 @@ Arbeitslosenversicherungsgesetz
 
 837.0
 
-c.48 Zeiten, in denen der Versicherte zwar in einem Arbeitsverhältnis steht, aber
-wegen Krankheit (Art. 3 ATSG49) oder Unfalls (Art. 4 ATSG) keinen Lohn
+c.47 Zeiten, in denen der Versicherte zwar in einem Arbeitsverhältnis steht, aber
+wegen Krankheit (Art. 3 ATSG48) oder Unfalls (Art. 4 ATSG) keinen Lohn
 erhält und daher keine Beiträge bezahlt;
-d.50 Arbeitsunterbrüche wegen Mutterschaft (Art. 5 ATSG), soweit sie durch Arbeitnehmerschutzbestimmungen vorgeschrieben oder gesamtarbeitsvertraglich vereinbart sind.
-2bis–2ter …51
+d.49 Arbeitsunterbrüche wegen Mutterschaft (Art. 5 ATSG), soweit sie durch Arbeitnehmerschutzbestimmungen vorgeschrieben oder gesamtarbeitsvertraglich vereinbart sind.
+2bis–2ter …50
 3 Um den ungerechtfertigten gleichzeitigen Bezug von Altersleistungen der beruf-
 
 lichen Vorsorge und von Arbeitslosenentschädigung zu verhindern, kann der Bundesrat die Anrechnung von Beitragszeiten für diejenigen Personen abweichend
-regeln, die vor Erreichen des Rentenalters nach Artikel 21 Absatz 1 AHVG52 pensioniert wurden, jedoch weiterhin als Arbeitnehmer tätig sein wollen.53
+regeln, die vor Erreichen des Rentenalters nach Artikel 21 Absatz 1 AHVG51 pensioniert wurden, jedoch weiterhin als Arbeitnehmer tätig sein wollen.52
 4 Für Versicherte, die im Anschluss an eine Tätigkeit in einem Beruf arbeitslos
 
 werden, in dem häufig wechselnde oder befristete Anstellungen üblich sind, kann
-der Bundesrat die Berechnung und die Dauer der Beitragszeit unter Berücksichtigung der besonderen Gegebenheiten regeln.54
-5 Die Einzelheiten regelt die Verordnung.55
+der Bundesrat die Berechnung und die Dauer der Beitragszeit unter Berücksichtigung der besonderen Gegebenheiten regeln.53
+5 Die Einzelheiten regelt die Verordnung.54
 
 Art. 14
 
@@ -590,26 +590,23 @@ Befreiung von der Erfüllung der Beitragszeit
 
 menfrist (Art. 9 Abs. 3) während insgesamt mehr als zwölf Monaten nicht in einem
 Arbeitsverhältnis standen und die Beitragszeit nicht erfüllen konnten wegen:
+a.55 einer Schulausbildung, einer Umschulung, einer Aus- und Weiterbildung,
+sofern sie während mindestens zehn Jahren in der Schweiz Wohnsitz hatten;
+b.
+
+47
 
 48
-
 49
+
 50
 
 51
-
 52
 53
 54
 55
 56
-
-a.
-
-einer Schulausbildung, Umschulung oder Weiterbildung, sofern sie während
-mindestens zehn Jahren in der Schweiz Wohnsitz hatten;
-
-b.
 
 Krankheit (Art. 3 ATSG56), Unfall (Art. 4 ATSG) oder Mutterschaft (Art. 5
 ATSG), sofern sie während dieser Zeit Wohnsitz in der Schweiz hatten;
@@ -631,6 +628,8 @@ Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
+Fassung gemäss Anhang Ziff. 40 des BG vom 20. Juni 2014 über die Weiterbildung, in
+Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
 SR 830.1
 
 9
@@ -972,8 +971,8 @@ Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 Aufgehoben durch Ziff. I des BG vom 22. März 2002, mit Wirkung seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 Aufgehoben durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
-185 910, 1994 V 921,
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921,
 1999 4523).
 
 Arbeitslosenversicherungsgesetz
@@ -1716,7 +1715,7 @@ Der Arbeitgeber ist verpflichtet:
 a.
 
 die Kurzarbeitsentschädigung vorzuschiessen und den Arbeitnehmern am
-ordentlichen Zahltagstermin auszurichten:
+ordentlichen Zahltagstermin auszurichten;
 
 b.146 die Kurzarbeitsentschädigung für die Karenzzeit (Art. 32 Abs. 2) zu seinen
 Lasten zu übernehmen;
@@ -2866,8 +2865,9 @@ Abschluss der Planungsphase
 
 phase, spätestens aber mit dem Bezug des letzten Taggeldes mitteilen, ob er eine
 selbstständige Erwerbstätigkeit aufnimmt. Hat der Versicherte einer Organisation
-nach Artikel 3 des Bundesgesetzes vom 6. Oktober 2006240 über die Finanzhilfen
-an gewerbeorientierte Bürgschaftsorganisationen ein Projekt zur Beurteilung vorgelegt, so obliegt die Mitteilungspflicht dieser.241
+nach Artikel 3 des Bundesgesetzes vom 6. Oktober 2006240 über die Finanzhilfen an
+gewerbeorientierte Bürgschaftsorganisationen ein Projekt zur Beurteilung vorgelegt,
+so obliegt die Mitteilungspflicht dieser.241
 2 Nimmt die versicherte Person eine selbstständige Erwerbstätigkeit auf, so wird für
 
 den allfälligen Bezug weiterer Taggelder die laufende Rahmenfrist für den Leis233
@@ -3020,6 +3020,11 @@ b.
 
 die Ausgleichsstelle der Versicherung mit dem Ausgleichsfonds (Art. 83 und 84);
 
+c.
+
+die von den Kantonen bezeichneten kantonalen Durchführungsorgane: die
+kantonale Amtsstelle (Art. 85), die Regionalen Arbeitsvermittlungszentren
+
 Aufgehoben durch Ziff. I des BG vom 22. März 2002, mit Wirkung seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 250 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
@@ -3035,13 +3040,8 @@ Arbeitslosenversicherungsgesetz
 
 837.0
 
-c.
-
-die von den Kantonen bezeichneten kantonalen Durchführungsorgane: die
-kantonale Amtsstelle (Art. 85), die Regionalen Arbeitsvermittlungszentren
 (RAV, Art. 85b) und die Logistikstelle für arbeitsmarktliche Massnahmen
 (LAM-Stelle, Art. 85c);
-
 d.
 
 die tripartiten Kommissionen (Art. 85d);
@@ -3090,6 +3090,9 @@ Private Kassen
 naler oder kantonaler Bedeutung können einzeln oder gemeinsam private Kassen
 errichten. Sie müssen dafür die Anerkennung der Ausgleichsstelle einholen. Kassen
 werden anerkannt, wenn ihre Träger Gewähr für eine ordnungsgemässe und rationelle Geschäftsführung bieten.
+2 Private Kassen können ihren Tätigkeitsbereich auf ein bestimmtes Gebiet oder auf
+
+einen bestimmten Personen- oder Berufskreis beschränken.
 253
 
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
@@ -3097,7 +3100,7 @@ Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 254 Aufgehoben durch Ziff. I des BG vom 22. März 2002, mit Wirkung seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 255 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 256 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
@@ -3106,12 +3109,9 @@ wurde im ganzen Text vorgenommen.
 
 837.0
 
-Arbeitslosenversicherung
-
-2 Private Kassen können ihren Tätigkeitsbereich auf ein bestimmtes Gebiet oder auf
-
-einen bestimmten Personen- oder Berufskreis beschränken.
 Art. 79
+
+Arbeitslosenversicherung
 
 Errichtung, Organisation und Rechtsnatur der Kassen
 
@@ -3161,6 +3161,8 @@ Aufgaben der Kassen
 
 1 Die Kassen erfüllen insbesondere die folgenden Aufgaben:
 
+a.
+
 257
 258
 259
@@ -3168,6 +3170,8 @@ Aufgaben der Kassen
 261
 
 46
+
+sie klären die Anspruchsberechtigung ab, soweit diese Aufgabe nicht ausdrücklich einer anderen Stelle vorbehalten ist;
 
 Fassung des Satzes gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
@@ -3182,10 +3186,6 @@ Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 Arbeitslosenversicherungsgesetz
 
 837.0
-
-a.
-
-sie klären die Anspruchsberechtigung ab, soweit diese Aufgabe nicht ausdrücklich einer anderen Stelle vorbehalten ist;
 
 b.
 
@@ -3298,8 +3298,7 @@ oder Dritten übertragen;
 cbis.272 prüft die Erfüllung der den Kassen und den kantonalen Amtsstellen übertragenen Aufgaben;
 d.
 
-überprüft die Auszahlungen der Kassen oder überträgt die Revision ganz
-oder teilweise den Kantonen oder einer anderen Stelle;
+überprüft die Auszahlungen der Kassen oder überträgt die Revision ganz oder teilweise den Kantonen oder einer anderen Stelle;
 
 e.273 erteilt den Kassenträgern und den kantonalen Amtsstellen Weisungen;
 f.274 entscheidet über Ersatzansprüche des Bundes gegenüber dem Träger, dem
@@ -3357,12 +3356,11 @@ sorgt für die Koordination mit den übrigen Sozialversicherungen;
 nbis.279 sorgt zusammen mit den Kantonen für die Zusammenarbeit im Rahmen
 des EURES-Netzes (European Employment Services) nach Artikel 11 des
 Anhangs I zum Abkommen vom 21. Juni 1999280 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und
-ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 2004281 und vom
-27. Mai 2008282 über die Ausdehnung des Freizügigkeitsabkommens auf die
-neuen EG-Mitgliedstaaten;
-o.283 führt das Informatikzentrum der Arbeitslosenkassen;
-p.284 koordiniert die Durchführung von arbeitsmarktlichen Massnahmen und kann
+ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen);
+o.281 führt das Informatikzentrum der Arbeitslosenkassen;
+p.282 koordiniert die Durchführung von arbeitsmarktlichen Massnahmen und kann
 solche konzeptionell vorbereiten;
+q.283 trifft Vorkehren zur Anwendung von Artikel 59a;
 
 275
 276
@@ -3374,7 +3372,6 @@ solche konzeptionell vorbereiten;
 281
 282
 283
-284
 
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 273; BBl 1994 I 340).
@@ -3388,11 +3385,12 @@ Eingefügt durch Art. 2 Ziff. 15 des BB vom 17. Dez. 2004 über die Genehmigung 
 Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
 EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der flankierenden Massnahmen zur Personenfreizügigkeit
-(AS 2006 979; BBl 2004 5891 6565). Fassung gemäss Art. 3 Ziff. 11 des BB vom
-13. Juni 2008 (Weiterführung des Freizügigkeitsabkommens sowie Ausdehnung auf Bulgarien und Rumänien), in Kraft seit 1. Juni 2009 (AS 2009 2411; BBl 2008 2135).
+(AS 2006 979; BBl 2004 5891 6565). Fassung gemäss Anhang Ziff. 10 des BB vom
+17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in
+Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
 SR 0.142.112.681
-AS 2006 995
-SR 0.142.112.681.1
+Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 273; BBl 1994 I 340).
 Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 273; BBl 1994 I 340).
 Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
@@ -3404,10 +3402,9 @@ Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 
 Arbeitslosenversicherung
 
-q.285 trifft Vorkehren zur Anwendung von Artikel 59a;
-r.286 entscheidet in Abweichung von Artikel 35 ATSG287 Streitigkeiten über die
+r.284 entscheidet in Abweichung von Artikel 35 ATSG285 Streitigkeiten über die
 örtliche Zuständigkeit der kantonalen Amtsstellen;
-s.288 entscheidet Fälle nach Artikel 31 Absatz 1bis, die ihr von der kantonalen
+s.286 entscheidet Fälle nach Artikel 31 Absatz 1bis, die ihr von der kantonalen
 Amtsstelle unterbreitet werden.
 2 Die Ausgleichsstelle unterbreitet der Aufsichtskommission:
 
@@ -3419,15 +3416,15 @@ b.
 
 weitere periodische Rechnungsablagen;
 
-c.289 periodische Berichte über Geschäftsführungsprüfungen und Revisionen der
+c.287 periodische Berichte über Geschäftsführungsprüfungen und Revisionen der
 Auszahlungen bei den Kassen sowie über die Entscheide der kantonalen
 Amtsstellen im Bereich der arbeitsmarktlichen Massnahmen;
-d.290 Gesuche um Beiträge zur Förderung der Arbeitsmarktforschung (Art. 73);
-e.291 die Rechenschaftsberichte nach Artikel 59c Absatz 3;
-f.292 Budget und Rechnung des Informatikzentrums.
+d.288 Gesuche um Beiträge zur Förderung der Arbeitsmarktforschung (Art. 73);
+e.289 die Rechenschaftsberichte nach Artikel 59c Absatz 3;
+f.290 Budget und Rechnung des Informatikzentrums.
 3 Das SECO führt die Ausgleichsstelle.
 
-Art. 83a293
+Art. 83a291
 
 Revision und Arbeitgeberkontrolle
 
@@ -3442,21 +3439,18 @@ die erforderlichen Weisungen.
 
 Kasse.
 
+284
+
 285
 286
-
 287
 288
 289
 290
 291
-292
-293
 
 50
 
-Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1996 273; BBl 1994 I 340).
 Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
@@ -3489,7 +3483,7 @@ Rechnung gesondert ausgewiesen.
 3 Das Vermögen des Ausgleichsfonds wird vom Bund verwaltet.
 4 Es ist gemäss den Richtlinien der Aufsichtskommission auf Rechnung der Ver-
 
-sicherung so anzulegen, dass eine genügende Liquidität, Sicherheit sowie ein marktkonformer Ertrag gewährleistet sind.294
+sicherung so anzulegen, dass eine genügende Liquidität, Sicherheit sowie ein marktkonformer Ertrag gewährleistet sind.292
 5 Die Jahresrechnung und die Bilanz werden veröffentlicht.
 
 Art. 85
@@ -3498,7 +3492,7 @@ Kantonale Amtsstellen
 
 1 Die kantonalen Amtsstellen:
 
-a.295 beraten die Arbeitslosen und bemühen sich, ihnen Arbeit zu vermitteln, allenfalls in Zusammenarbeit mit paritätischen oder von Trägerorganisationen
+a.293 beraten die Arbeitslosen und bemühen sich, ihnen Arbeit zu vermitteln, allenfalls in Zusammenarbeit mit paritätischen oder von Trägerorganisationen
 geführten Stellenvermittlungsinstitutionen oder mit privaten Stellenvermittlern; sie sorgen innerhalb des ersten Monats kontrollierter Arbeitslosigkeit
 für eine umfassende Abklärung der Wiedereingliederungsmöglichkeiten des
 Versicherten;
@@ -3514,7 +3508,7 @@ d.
 
 überprüfen die Vermittlungsfähigkeit der Arbeitslosen;
 
-e.296 entscheiden die Fälle, die ihnen von den Kassen nach den Artikeln 81 Absatz 2 und 95 Absatz 3 unterbreitet werden;
+e.294 entscheiden die Fälle, die ihnen von den Kassen nach den Artikeln 81 Absatz 2 und 95 Absatz 3 unterbreitet werden;
 f.
 
 führen die Kontrollvorschriften des Bundesrates durch;
@@ -3525,17 +3519,17 @@ stellen den Versicherten in den in Artikel 30 Absätze 2 und 4 vorgesehenen Fäl
 vom Anspruch auf Kurzarbeits- oder Schlechtwetterentschädigung (Art. 41
 Abs. 5 und 50);
 
-h.297 nehmen Stellung zu Gesuchen um Beiträge für arbeitsmarktliche Massnahmen (Art. 59c Abs. 3) und sorgen für ein bedarfsbezogenes und ausreichendes Angebot an solchen Massnahmen;
-294
+h.295 nehmen Stellung zu Gesuchen um Beiträge für arbeitsmarktliche Massnahmen (Art. 59c Abs. 3) und sorgen für ein bedarfsbezogenes und ausreichendes Angebot an solchen Massnahmen;
+292
 
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-295 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+293 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 273; BBl 1994 I 340).
-296 Fassung gemäss Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+294 Fassung gemäss Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-297 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
+295 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 
 51
@@ -3544,15 +3538,15 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 Arbeitslosenversicherung
 
-i.298 üben die übrigen Befugnisse aus, die ihnen das Gesetz überträgt, insbesondere nach den Artikeln 36 Absatz 4, 45 Absatz 4 und 59c Absatz 2;
-j.299 erstatten der Ausgleichsstelle zuhanden der Aufsichtskommission periodisch
+i.296 üben die übrigen Befugnisse aus, die ihnen das Gesetz überträgt, insbesondere nach den Artikeln 36 Absatz 4, 45 Absatz 4 und 59c Absatz 2;
+j.297 erstatten der Ausgleichsstelle zuhanden der Aufsichtskommission periodisch
 Bericht über ihre Entscheide im Bereich der arbeitsmarktlichen Massnahmen;
-k.300 legen nach den Weisungen der Ausgleichsstelle zuhanden der Aufsichtskommission periodisch Rechnung ab über die Verwaltungskosten der kantonalen
+k.298 legen nach den Weisungen der Ausgleichsstelle zuhanden der Aufsichtskommission periodisch Rechnung ab über die Verwaltungskosten der kantonalen
 Amtsstelle, der Regionalen Arbeitsvermittlungszentren und der Logistikstellen für arbeitsmarktliche Massnahmen.
-2 …301
+2 …299
 
-Art. 85a302
-Art. 85b303
+Art. 85a300
+Art. 85b301
 
 Regionale Arbeitsvermittlungszentren
 
@@ -3560,7 +3554,7 @@ Regionale Arbeitsvermittlungszentren
 
 Kantone richten Regionale Arbeitsvermittlungszentren ein. Sie übertragen
 ihnen Aufgaben der kantonalen Amtsstelle. Sie können ihnen die Durchführung der
-Anmeldung zur Arbeitsvermittlung nach Artikel 17 Absatz 2 übertragen.304
+Anmeldung zur Arbeitsvermittlung nach Artikel 17 Absatz 2 übertragen.302
 
 2 Die Arbeitsvermittlungszentren können zur Erfüllung ihrer Aufgaben Private bei-
 
@@ -3570,17 +3564,17 @@ ziehen.
 zentrum übertragenen Aufgaben und Kompetenzen.
 4 Der Bundesrat legt die beruflichen Anforderungen für die mit der öffentlichen
 
-Arbeitsvermittlung betrauten Personen fest.305
+Arbeitsvermittlung betrauten Personen fest.303
 
+296
+297
 298
 299
 300
+
 301
 302
-
 303
-304
-305
 
 52
 
@@ -3605,7 +3599,7 @@ Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 
 Arbeitslosenversicherungsgesetz
 
-Art. 85c306
+Art. 85c304
 
 837.0
 
@@ -3613,7 +3607,7 @@ Logistikstellen für arbeitsmarktliche Massnahmen
 
 Jeder Kanton kann zur Bereitstellung arbeitsmarktlicher Massnahmen höchstens eine
 Logistikstelle einrichten. Er kann ihr Aufgaben der kantonalen Amtsstelle übertragen.
-Art. 85d307
+Art. 85d305
 
 Tripartite Kommissionen
 
@@ -3634,7 +3628,7 @@ Sozialpartnern Aufgaben nach Artikel 85 übertragen.
 5 Die Vertreter der Sozialpartner in den tripartiten Kommissionen wirken in ihren
 
 Organisationen darauf hin, dass diese zu einem ausreichenden Angebot an arbeitsmarktlichen Massnahmen beitragen.
-Art. 85e308
+Art. 85e306
 
 Förderung der interkantonalen Zusammenarbeit
 
@@ -3647,15 +3641,15 @@ Bundesrat und die Ausgleichsstelle geben den Kantonen betriebliche und
 finanzielle Rahmenbedingungen vor, welche die interkantonale Zusammenarbeit
 fördern.
 
-306
+304
 
 Eingefügt durch Ziff. I des BG vom 23. Juni 1995 (AS 1996 273; BBl 1994 I 340).
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-307 Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453;
+305 Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453;
 BBl 2002 803). Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit
 1. Juli 2003 (AS 2003 1728; BBl 2001 2245).
-308 Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+306 Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921,
 1999 4523). Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
@@ -3666,7 +3660,7 @@ des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921,
 
 Arbeitslosenversicherung
 
-Art. 85f 309
+Art. 85f 307
 
 Förderung der interinstitutionellen Zusammenarbeit
 
@@ -3709,9 +3703,9 @@ Versicherter wichtig sind.
 
 2 Den in Absatz 1 Buchstaben a–h genannten Stellen kann in Abweichung von den
 
-Artikeln 32 und 33 ATSG310 im Einzelfall Zugriff auf Akten sowie Daten aus dem
+Artikeln 32 und 33 ATSG308 im Einzelfall Zugriff auf Akten sowie Daten aus dem
 Informationssystem nach Artikel 35a Absatz 1 des Arbeitsvermittlungsgesetzes vom
-6. Oktober 1989311 gewährt werden, sofern:
+6. Oktober 1989309 gewährt werden, sofern:
 a.
 
 die betroffene Person Leistungen von einer dieser Stellen bezieht und der
@@ -3742,18 +3736,18 @@ Person und in Abweichung von Artikel 32 ATSG im Einzelfall auch mündlich
 erfolgen. Die betroffene Person ist anschliessend über den erfolgten Datenaustausch
 und dessen Inhalt zu informieren.
 
-309
+307
 
 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-310 SR 830.1
-311 SR 823.11
+308 SR 830.1
+309 SR 823.11
 
 54
 
 Arbeitslosenversicherungsgesetz
 
-Art. 85g312
+Art. 85g310
 
 837.0
 
@@ -3776,12 +3770,12 @@ schädigenden Handlung.
 5 Der Ausgleichsfonds vergütet dem Kanton das Haftungsrisiko angemessen. Der
 
 Bundesrat legt die Höhe der Haftungsrisikovergütung fest und bestimmt, in welchem
-Umfang der Kanton pro Schadenfall belastet wird.313
-Art. 85 h314
+Umfang der Kanton pro Schadenfall belastet wird.311
+Art. 85 h312
 
 Haftung der Kantone gegenüber Versicherten und Dritten
 
-1 Ersatzansprüche von Versicherten und Dritten nach Artikel 78 ATSG315 sind bei
+1 Ersatzansprüche von Versicherten und Dritten nach Artikel 78 ATSG313 sind bei
 
 der zuständigen kantonalen Behörde geltend zu machen; diese entscheidet darüber
 durch Verfügung.
@@ -3807,25 +3801,25 @@ b.
 
 überweist die eingenommenen Beiträge dem Ausgleichsfonds der Arbeitslosenversicherung;
 
-c.
-
-legt der Ausgleichsstelle der Arbeitslosenversicherung jährlich Rechnung ab.
-
-312
+310
 
 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-313 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
+311 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
 (AS 2011 1167; BBl 2008 7733).
-314 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
+312 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-315 SR 830.1
+313 SR 830.1
 
 55
 
 837.0
 
 Arbeitslosenversicherung
+
+c.
+
+legt der Ausgleichsstelle der Arbeitslosenversicherung jährlich Rechnung ab.
 
 2 Der Bundesrat regelt die Zusammenarbeit zwischen der Zentralen Ausgleichsstelle
 
@@ -3850,33 +3844,29 @@ c.
 
 erfüllen die sie betreffenden Vorschriften über die Kurzarbeits-, Schlechtwetter- und Insolvenzentschädigung;
 
-d.316 erfüllen die vorgeschriebene Auskunfts- und Meldepflicht; in Abweichung
-von Artikel 28 Absatz 3 ATSG317 bedarf es hierzu keiner Ermächtigung
+d.314 erfüllen die vorgeschriebene Auskunfts- und Meldepflicht; in Abweichung
+von Artikel 28 Absatz 3 ATSG315 bedarf es hierzu keiner Ermächtigung
 durch die Versicherungsleistungen beanspruchende Person.
 2 Sie haften dem Bund für alle Schäden, die sie oder von ihnen beauftragte Personen
 
-absichtlich oder fahrlässig verursachen. Artikel 82 Absätze 3 und 4 gilt sinngemäss.318
-2bis Entstehen durch missbräuchlichen Bezug von Leistungen Mehrkosten im Rahmen der Arbeitgeberkontrolle, so sind diese von den Arbeitgebern zu tragen.319
+absichtlich oder fahrlässig verursachen. Artikel 82 Absätze 3 und 4 gilt sinngemäss.316
+2bis Entstehen durch missbräuchlichen Bezug von Leistungen Mehrkosten im Rahmen der Arbeitgeberkontrolle, so sind diese von den Arbeitgebern zu tragen.317
 2ter Hat der Arbeitgeber missbräuchlich Kurzarbeits- oder Schlechtwetterentschädi-
 
 gung erwirkt, so kann die Ausgleichsstelle verfügen, dass er in Abweichung von
-Artikel 25 Absatz 1 ATSG320 einen Betrag bis zum Doppelten der erhaltenen Leistungen zu bezahlen hat. Das Inkasso obliegt der Kasse.321
+Artikel 25 Absatz 1 ATSG318 einen Betrag bis zum Doppelten der erhaltenen Leistungen zu bezahlen hat. Das Inkasso obliegt der Kasse.319
 3 Der Schadenersatzanspruch verjährt zwei Jahre, nachdem die Ausgleichsstelle vom
 Schaden Kenntnis erhalten hat, jedenfalls fünf Jahre nach Eintritt des Schadens.
 Diese Fristen können unterbrochen werden. Der Arbeitgeber kann auf die Einrede
-der Verjährung verzichten.322
-4 Wird der Schadenersatzanspruch aus einer strafbaren Handlung hergeleitet, für die
+der Verjährung verzichten.320
 
-das Strafrecht eine längere Verjährung vorschreibt, so gilt diese Frist.323
+314
+315
 316
 317
 318
 319
 320
-321
-322
-
-323
 
 56
 
@@ -3893,15 +3883,15 @@ Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 Arbeitslosenversicherungsgesetz
 
 837.0
 
-5 Die Haftung nach Artikel 78 ATSG ist ausgeschlossen.324
+4 Wird der Schadenersatzanspruch aus einer strafbaren Handlung hergeleitet, für die
+
+das Strafrecht eine längere Verjährung vorschreibt, so gilt diese Frist.321
+5 Die Haftung nach Artikel 78 ATSG ist ausgeschlossen.322
 
 Art. 89
 
@@ -3914,42 +3904,36 @@ selbst erstellen. Sie erlässt Richtlinien für die Anlage des Ausgleichsfonds.
 2 Sie berät den Bundesrat in allen finanziellen Fragen der Versicherung, insbeson-
 
 dere bei Änderungen des Beitragssatzes, wobei sie selbst Antrag stellen kann, sowie
-bei der Bestimmung der anrechenbaren Verwaltungskosten der Kassen, der kantonalen Amtsstellen, der Regionalen Arbeitsvermittlungszentren und der Logistikstellen für arbeitsmarktliche Massnahmen.325
+bei der Bestimmung der anrechenbaren Verwaltungskosten der Kassen, der kantonalen Amtsstellen, der Regionalen Arbeitsvermittlungszentren und der Logistikstellen für arbeitsmarktliche Massnahmen.323
 3 Sie berät den Bundesrat im Rechtsetzungsverfahren und kann ihm Anträge stellen,
 
-besonders im Bereich der arbeitsmarktlichen Massnahmen.326
-4 Sie entscheidet über Beiträge für die Arbeitsmarktforschung (Art. 73 Abs. 2).327 Sie
+besonders im Bereich der arbeitsmarktlichen Massnahmen.324
+4 Sie entscheidet über Beiträge für die Arbeitsmarktforschung (Art. 73 Abs. 2).325 Sie
 
 ist befugt, zuhanden der Ausgleichsstelle im Rahmen der gesetzlichen Vorschriften
 allgemeine Richtlinien für die Durchführung arbeitsmarktlicher Massnahmen zu
-erlassen.328
+erlassen.326
 5 Sie hat bezüglich der Verwaltungskosten der Kassen und der Kantone sowie der
 
-Ausgleichsstelle (Art. 92) eine Budget- und Rechnungskompetenz.329
+Ausgleichsstelle (Art. 92) eine Budget- und Rechnungskompetenz.327
 6 Die Kommission besteht aus je sieben Vertretern der Arbeitgeber und der Arbeit-
 
 nehmer sowie aus sieben Vertretern von Bund, Kantonen und Wissenschaft.
 7 Der Bundesrat wählt die Mitglieder und bestimmt den Vorsitzenden.
 
-Art. 89a330
+321
 
-Haftung von Bundesstellen und Ausgleichskassen
+322
 
-1 Ersatzansprüche von Versicherten und Dritten nach Artikel 78 ATSG331 gegen die
-
-Ausgleichsstelle, den Ausgleichsfonds, AHV-Ausgleichskassen, die Zentrale Ausgleichsstelle der AHV oder die Aufsichtskommission sind bei der betreffenden
-Stelle einzureichen; diese entscheidet darüber durch Verfügung.
+323
 324
-
 325
 326
 327
-328
-329
-330
 
-331
-
+Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
@@ -3963,10 +3947,6 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 273; BBl 1994 I 340).
 Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3093; BBl 2000 1673).
-Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-SR 830.1
 
 57
 
@@ -3974,12 +3954,20 @@ SR 830.1
 
 Arbeitslosenversicherung
 
+Art. 89a328
+
+Haftung von Bundesstellen und Ausgleichskassen
+
+1 Ersatzansprüche von Versicherten und Dritten nach Artikel 78 ATSG329 gegen die
+
+Ausgleichsstelle, den Ausgleichsfonds, AHV-Ausgleichskassen, die Zentrale Ausgleichsstelle der AHV oder die Aufsichtskommission sind bei der betreffenden
+Stelle einzureichen; diese entscheidet darüber durch Verfügung.
 2 Für die Haftung der AHV-Ausgleichskassen gegenüber dem Bund gilt Artikel 70
 
-AHVG332 sinngemäss. Die Ansprüche werden von der Ausgleichsstelle durch Verfügung geltend gemacht.
+AHVG330 sinngemäss. Die Ansprüche werden von der Ausgleichsstelle durch Verfügung geltend gemacht.
 
 Fünfter Titel: Finanzierung
-Art. 90333
+Art. 90331
 
 Beschaffung der Mittel
 
@@ -3996,41 +3984,30 @@ c.
 
 die Vermögenserträge des Ausgleichsfonds.
 
-Art. 90a334
+Art. 90a332
 
 Beteiligung des Bundes
 
 1 Die Beteiligung nach Artikel 90 Buchstabe b beträgt 0,159 Prozent der von der
 
 Beitragspflicht erfassten Lohnsumme.
-2 Im Jahre 2011 wird die Beteiligung um 500 Millionen Franken erhöht.335
+2 Im Jahre 2011 wird die Beteiligung um 500 Millionen Franken erhöht.333
 
-Art. 90b336
+328
 
-Jährlicher Rechnungsausgleich
-
-Reichen die Mittel nach Artikel 90 nicht aus, um die Ausgaben der Versicherung zu
-decken, so gewährt der Bund Tresoreriedarlehen zu Marktbedingungen nach Artikel 36 des Finanzhaushaltgesetzes vom 6. Oktober 1989337.
-Art. 90c338
-
-Konjunkturrisiko
-
-1 Erreicht der Schuldenstand des Ausgleichsfonds Ende Jahr 2,5 Prozent der von der
-
-Beitragspflicht erfassten Lohnsumme, so muss der Bundesrat innert einem Jahr eine
+329
+330
+331
 332
+
 333
-334
-
-335
-
-336
-337
-
-338
 
 58
 
+Eingefügt durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+SR 830.1
 SR 831.10
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
@@ -4040,24 +4017,28 @@ Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
 Eingefügt durch Ziff. I 3 des BG vom 30. Sept. 2011 über Massnahmen zur Abfederung
 der Frankenstärke und zur Verbesserung der Wettbewerbsfähigkeit, in Kraft vom
 1. Okt. 2011 bis zum 30. Sept. 2012 (AS 2011 4497; BBl 2011 6749).
-Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
-(AS 2003 1728; BBl 2001 2245).
-[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
-Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
-Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute das
-Finanzhaushaltgesetz vom 7. Oktober 2005 (SR 611.0).
-Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
-(AS 2003 1728; BBl 2001 2245).
 
 Arbeitslosenversicherungsgesetz
 
+Art. 90b334
+
 837.0
 
+Jährlicher Rechnungsausgleich
+
+Reichen die Mittel nach Artikel 90 nicht aus, um die Ausgaben der Versicherung zu
+decken, so gewährt der Bund Tresoreriedarlehen zu Marktbedingungen nach Artikel 36 des Finanzhaushaltgesetzes vom 6. Oktober 1989335.
+Art. 90c336
+
+Konjunkturrisiko
+
+1 Erreicht der Schuldenstand des Ausgleichsfonds Ende Jahr 2,5 Prozent der von der
+
+Beitragspflicht erfassten Lohnsumme, so muss der Bundesrat innert einem Jahr eine
 Gesetzesrevision für eine Neuregelung der Finanzierung vorlegen. Er erhöht vorgängig den Beitragssatz nach Artikel 3 Absatz 2 um höchstens 0,3 Lohnprozente
 und stellt den Lohnanteil ab dem Höchstbetrag des versicherten Verdienstes unter
 die Beitragspflicht. Der Beitrag für diesen Lohnanteil darf höchstens 1 Prozent
-betragen.339
+betragen.337
 2 Erreicht das Eigenkapital des Ausgleichsfonds abzüglich des für den Betrieb not-
 
 wendigen Betriebskapitals von 2 Milliarden Franken Ende Jahr 2,5 Prozent der von
@@ -4085,29 +4066,20 @@ Verwaltungskosten
 1 Der Aufwand der AHV-Ausgleichskassen für den Beitragsbezug wird aus dem
 
 Ausgleichsfonds der Arbeitslosenversicherung angemessen vergütet.
-2 Die Verwaltungskosten, die der Zentralen Ausgleichsstelle der AHV durch die
 
-Arbeitslosenversicherung entstehen, werden aus dem Ausgleichsfonds der Arbeitslosenversicherung gedeckt.
-3 Die Verwaltungskosten der Ausgleichsstelle für die Durchführung der Versiche-
+334
 
-rung gehen zu Lasten des Ausgleichsfonds.340
-4 Die übrigen Verwaltungskosten der Ausgleichsstelle wie Aufwendungen für Füh-
-
-rungs- oder Stabsaufgaben werden aus allgemeinen Bundesmitteln gedeckt.341
-5 Die Kosten der Aufsichtskommission gehen zu Lasten des Ausgleichsfonds.342
-6 Der Ausgleichsfonds vergütet den Trägern der Kassen die anrechenbaren Kosten,
-
-die ihnen bei der Erfüllung ihrer Aufgaben nach Artikel 81 entstehen. Der Bundesrat
-339
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
+Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
+(AS 2003 1728; BBl 2001 2245).
+335 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
+Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
+Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute das
+Finanzhaushaltgesetz vom 7. Oktober 2005 (SR 611.0).
+336 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
+(AS 2003 1728; BBl 2001 2245).
+337 Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3519; BBl 2013 1915). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-340 Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3093; BBl 2000 1673).
-341 Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3093; BBl 2000 1673).
-342 Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3093; BBl 2000 1673).
 
 59
 
@@ -4115,41 +4087,51 @@ Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 
 Arbeitslosenversicherung
 
+2 Die Verwaltungskosten, die der Zentralen Ausgleichsstelle der AHV durch die
+
+Arbeitslosenversicherung entstehen, werden aus dem Ausgleichsfonds der Arbeitslosenversicherung gedeckt.
+3 Die Verwaltungskosten der Ausgleichsstelle für die Durchführung der Versiche-
+
+rung gehen zu Lasten des Ausgleichsfonds.338
+4 Die übrigen Verwaltungskosten der Ausgleichsstelle wie Aufwendungen für Füh-
+
+rungs- oder Stabsaufgaben werden aus allgemeinen Bundesmitteln gedeckt.339
+5 Die Kosten der Aufsichtskommission gehen zu Lasten des Ausgleichsfonds.340
+6 Der Ausgleichsfonds vergütet den Trägern der Kassen die anrechenbaren Kosten,
+
+die ihnen bei der Erfüllung ihrer Aufgaben nach Artikel 81 entstehen. Der Bundesrat
 bestimmt auf Vorschlag der Aufsichtskommission die anrechenbaren Kosten. Er
 berücksichtigt die Bereitschaftskosten zur Überbrückung von Schwankungen des
 Arbeitsmarktes und das Haftungsrisiko (Art. 82) angemessen. Die anrechenbaren
 Kosten werden in Abhängigkeit zur erbrachten Leistung vergütet. Das WBF kann
-mit den Trägern Leistungsvereinbarungen abschliessen.343
+mit den Trägern Leistungsvereinbarungen abschliessen.341
 7 Der Ausgleichsfonds vergütet den Kantonen die anrechenbaren Kosten, die ihnen
 
 bei der Durchführung der öffentlichen Arbeitsvermittlung, bei der Erfüllung ihrer
 Aufgaben nach den Artikeln 83 Absatz 1 Buchstabe nbis und 85 Absatz 1 Buchstaben d, e und g–k sowie aus dem Betrieb der Regionalen Arbeitsvermittlungszentren
 nach Artikel 85b und der Logistikstellen für arbeitsmarktliche Massnahmen nach
-Artikel 85c entstehen.344 Der Bundesrat bestimmt auf Vorschlag der Aufsichtskommission die anrechenbaren Kosten. Er berücksichtigt angemessen die Bereitschaftskosten zur Überbrückung von Schwankungen des Arbeitsmarktes, das Haftungsrisiko (Art. 85g) sowie die vorübergehenden Mehrkosten, die auf Grund der
+Artikel 85c entstehen.342 Der Bundesrat bestimmt auf Vorschlag der Aufsichtskommission die anrechenbaren Kosten. Er berücksichtigt angemessen die Bereitschaftskosten zur Überbrückung von Schwankungen des Arbeitsmarktes, das Haftungsrisiko (Art. 85g) sowie die vorübergehenden Mehrkosten, die auf Grund der
 interkantonalen (Art. 85e) und der interinstitutionellen (Art. 85f) Zusammenarbeit
 entstehen. Die anrechenbaren Kosten werden in Abhängigkeit zur Wirkung der
-erbrachten Leistungen vergütet. Das WBF kann mit den Kantonen Leistungsvereinbarungen abschliessen.345
-7bis Die Kantone beteiligen sich mit einem Betrag, der 0,053 Prozent der von der
-Beitragspflicht erfassten Lohnsumme entspricht, an den Kosten für die Durchführung der öffentlichen Arbeitsvermittlung und der arbeitsmarktlichen Massnahmen.346 Der Bundesrat setzt die Anteile der Kantone in einem Verteilungsschlüssel fest; er berücksichtigt dabei die jährliche Anzahl der Tage kontrollierter Arbeitslosigkeit.347 Der Kantonsanteil wird den Kantonen von ihrer Vergütung nach Absatz
-7 abgezogen.348
-8 Die Verwaltungskosten des Informatikzentrums gehen zu Lasten des Ausgleichs-
+erbrachten Leistungen vergütet. Das WBF kann mit den Kantonen Leistungsvereinbarungen abschliessen.343
 
-fonds.349
+338
+339
+340
+341
+
+342
 
 343
 
-344
-
-345
-
-346
-347
-
-348
-349
-
 60
 
+Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3093; BBl 2000 1673).
+Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3093; BBl 2000 1673).
+Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3093; BBl 2000 1673).
 Eingefügt durch Art. 42 Abs. 1 AVG (AS 1991 392; BBl 1985 III 556). Fassung gemäss
 Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3093;
 BBl 2000 1673).
@@ -4162,26 +4144,23 @@ flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
 Eingefügt durch Ziff. I des BG vom 23. Juni 1995 (AS 1996 273; BBl 1994 I 340).
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
-Fassung zweiter Satz gemäss Ziff. II 28 des BG vom 6. Okt. 2006 zur Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft
-seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
-(AS 2003 1728; BBl 2001 2245).
-Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1996 273; BBl 1994 I 340).
 
 Arbeitslosenversicherungsgesetz
 
 837.0
 
+7bis Die Kantone beteiligen sich mit einem Betrag, der 0,053 Prozent der von der
+Beitragspflicht erfassten Lohnsumme entspricht, an den Kosten für die Durchführung der öffentlichen Arbeitsvermittlung und der arbeitsmarktlichen Massnahmen.344 Der Bundesrat setzt die Anteile der Kantone in einem Verteilungsschlüssel fest; er berücksichtigt dabei die jährliche Anzahl der Tage kontrollierter Arbeitslosigkeit.345 Der Kantonsanteil wird den Kantonen von ihrer Vergütung nach Absatz
+7 abgezogen.346
+8 Die Verwaltungskosten des Informatikzentrums gehen zu Lasten des Ausgleichs-
+
+fonds.347
 9 Der
 
 Aufwand für die Durchführung der beruflichen Vorsorge nach Artikel 60
-Absatz 2 Buchstabe e des Bundesgesetzes vom 25. Juni 1982350 über die berufliche
+Absatz 2 Buchstabe e des Bundesgesetzes vom 25. Juni 1982348 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge wird der Auffangeinrichtung aus
-dem Ausgleichsfonds angemessen vergütet.351
+dem Ausgleichsfonds angemessen vergütet.349
 Art. 93
 
 Gerichts- und Parteikosten
@@ -4192,32 +4171,33 @@ wurden. Nicht ersetzt werden Kosten, die dem Träger einer Kasse oder einem Kant
 werden.
 
 Sechster Titel: Verschiedene Bestimmungen
-Art. 94352
+Art. 94350
 
-Verrechnung, Drittauszahlung, Zwangsvollstreckung353
+Verrechnung, Drittauszahlung, Zwangsvollstreckung351
 
 1 Rückforderungen und fällige Leistungen aufgrund dieses Gesetzes können sowohl
 
 untereinander als auch mit Rückforderungen sowie fälligen Renten und Taggeldern
-der AHV, der Invalidenversicherung, der beruflichen Vorsorge, aufgrund des Erwerbsersatzgesetzes vom 25. September 1952354, der Militärversicherung, der obligatorischen Unfallversicherung, der Krankenversicherung sowie mit Ergänzungsleistungen zur AHV/IV und mit gesetzlichen Familienzulagen verrechnet werden.355
-2 Hat eine Kasse einem andern Sozialversicherer die Verrechnung einer fälligen
+der AHV, der Invalidenversicherung, der beruflichen Vorsorge, aufgrund des Erwerbsersatzgesetzes vom 25. September 1952352, der Militärversicherung, der obli344
+345
 
-Leistung angezeigt, so kann dieser seine Leistung im Umfang der Verrechnung nicht
-mehr befreiend an die versicherte Person bezahlen. Diese Regelung gilt auch für den
-umgekehrten Fall.
-3 Haben öffentliche oder private Fürsorgestellen für einen Zeitraum, für den rück-
-
-wirkend Taggelder ausgerichtet werden, Vorschussleistungen für den Lebensunterhalt erbracht, so können sie die Nachzahlung bis zur Höhe ihrer Vorschussleistungen beanspruchen. In diesem Umfang ist der Anspruch auf Taggelder
-der Zwangsvollstreckung entzogen.356
-
+346
+347
+348
+349
 350
 351
 352
-353
-354
-355
-356
 
+Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
+Fassung zweiter Satz gemäss Ziff. II 28 des BG vom 6. Okt. 2006 zur Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
+(AS 2003 1728; BBl 2001 2245).
+Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 273; BBl 1994 I 340).
 SR 831.40
 Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 273, 1997 60 Ziff. II 1; BBl 1994 I 340).
@@ -4226,62 +4206,62 @@ Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
 (AS 2011 1167; BBl 2008 7733).
 SR 834.1
-Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
-Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
 
 61
 
 837.0
 
-Art. 95357
-
 Arbeitslosenversicherung
+
+gatorischen Unfallversicherung, der Krankenversicherung sowie mit Ergänzungsleistungen zur AHV/IV und mit gesetzlichen Familienzulagen verrechnet werden.353
+2 Hat eine Kasse einem andern Sozialversicherer die Verrechnung einer fälligen
+
+Leistung angezeigt, so kann dieser seine Leistung im Umfang der Verrechnung nicht
+mehr befreiend an die versicherte Person bezahlen. Diese Regelung gilt auch für den
+umgekehrten Fall.
+3 Haben öffentliche oder private Fürsorgestellen für einen Zeitraum, für den rück-
+
+wirkend Taggelder ausgerichtet werden, Vorschussleistungen für den Lebensunterhalt erbracht, so können sie die Nachzahlung bis zur Höhe ihrer Vorschussleistungen beanspruchen. In diesem Umfang ist der Anspruch auf Taggelder
+der Zwangsvollstreckung entzogen.354
+Art. 95355
 
 Rückforderung von Leistungen
 
-1 Die Rückforderung richtet sich nach Artikel 25 ATSG358 ausser in den Fällen nach
+1 Die Rückforderung richtet sich nach Artikel 25 ATSG356 ausser in den Fällen nach
 
-den Artikeln 55 und 59cbis Absatz 4.359
+den Artikeln 55 und 59cbis Absatz 4.357
 1bis Eine versicherte Person, die Arbeitslosenentschädigung bezogen hat und später
-für denselben Zeitraum Renten oder Taggelder der Invalidenversicherung, der beruflichen Vorsorge, aufgrund des Erwerbsersatzgesetzes vom 25. September 1952360,
+für denselben Zeitraum Renten oder Taggelder der Invalidenversicherung, der beruflichen Vorsorge, aufgrund des Erwerbsersatzgesetzes vom 25. September 1952358,
 der Militärversicherung, der obligatorischen Unfallversicherung, der Krankenversicherung oder gesetzliche Familienzulagen erhält, ist zur Rückerstattung der in
-diesem Zeitraum bezogenen Arbeitslosentaggelder verpflichtet.361 In Abweichung
+diesem Zeitraum bezogenen Arbeitslosentaggelder verpflichtet.359 In Abweichung
 von Artikel 25 Absatz 1 ATSG beschränkt sich die Rückforderungssumme auf die
 Höhe der von den obgenannten Institutionen für denselben Zeitraum ausgerichteten
-Leistungen.362
+Leistungen.360
 1ter Hat eine Kasse für Umschulungen, Weiterbildungen oder Eingliederungen finan-
 
 zielle Leistungen erbracht, für die ein anderer Sozialversicherer hätte aufkommen
-müssen, so fordert sie ihre Leistungen von diesem zurück.363
+müssen, so fordert sie ihre Leistungen von diesem zurück.361
 2 Zu Unrecht ausbezahlte Kurzarbeits- und Schlechtwetterentschädigungen fordert
 
-die Kasse vom Arbeitgeber zurück. Hat der Arbeitgeber die unrechtmässige Auszahlung zu verantworten, so ist für ihn jede Rückforderung gegenüber den Arbeitnehmern ausgeschlossen.
-3 Die Kasse unterbreitet ein Erlassgesuch der kantonalen Amtsstelle zum Entscheid.
+die Kasse vom Arbeitgeber zurück. Hat der Arbeitgeber die unrechtmässige Auszah-
 
-Art. 96364
+353
+354
+355
 
-Verwendung der Versichertennummer der AHV
-
-Die mit der Durchführung dieses Gesetzes beauftragten Stellen sind berechtigt, die
-Versichertennummer der AHV nach den Bestimmungen des AHVG365 für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
-Art. 96a366
-
+356
 357
-
 358
 359
 360
 361
-362
-363
-364
-365
-366
 
 62
 
+Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
+Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
 Fassung gemäss Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
@@ -4295,22 +4275,27 @@ Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-Fassung gemäss Anhang Ziff. 14 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-SR 831.10
-Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2772; BBl 2000 255).
-Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan.
-2003 (AS 2002 3453; BBl 2002 803).
 
 Arbeitslosenversicherungsgesetz
 
-Art. 96b367
-
 837.0
+
+lung zu verantworten, so ist für ihn jede Rückforderung gegenüber den Arbeitnehmern ausgeschlossen.
+3 Die Kasse unterbreitet ein Erlassgesuch der kantonalen Amtsstelle zum Entscheid.
+
+Art. 96362
+
+Verwendung der Versichertennummer der AHV
+
+Die mit der Durchführung dieses Gesetzes beauftragten Stellen sind berechtigt, die
+Versichertennummer der AHV nach den Bestimmungen des AHVG363 für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
+Art. 96a364
+Art. 96b365
 
 Bearbeiten von Personendaten
 
 Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder
-bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:368
+bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:366
 a.
 
 Versicherte, die Versicherungsleistungen beanspruchen, zu erfassen, zu vermitteln und zu beraten;
@@ -4348,8 +4333,32 @@ i.
 
 Statistiken zu führen;
 
-j.369 die Versichertennummer der AHV zuzuweisen oder zu verifizieren.
-Art. 96c370
+j.367 die Versichertennummer der AHV zuzuweisen oder zu verifizieren.
+362
+363
+364
+
+365
+366
+367
+
+Fassung gemäss Anhang Ziff. 14 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+SR 831.10
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2772; BBl 2000 255).
+Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan.
+2003 (AS 2002 3453; BBl 2002 803).
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2772; BBl 2000 255).
+Fassung gemäss Anhang Ziff. 14 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+Eingefügt durch Anhang Ziff. 14 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+
+63
+
+837.0
+
+Arbeitslosenversicherung
+
+Art. 96c368
 
 Abrufverfahren
 
@@ -4376,21 +4385,6 @@ die regionalen Arbeitsvermittlungszentren;
 e.
 
 die Logistikstellen für arbeitsmarktliche Massnahmen.
-
-367
-
-Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2772; BBl 2000 255).
-368 Fassung gemäss Anhang Ziff. 14 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-369 Eingefügt durch Anhang Ziff. 14 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-370 Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2772; BBl 2000 255).
-
-63
-
-837.0
-
-Arbeitslosenversicherung
 
 2 Sie
 
@@ -4434,31 +4428,21 @@ i.
 Sicherstellung eines ausreichenden Angebots an arbeitsmarktlichen Massnahmen.
 
 2bis Soweit es für den Vollzug dieses Gesetzes und des Arbeitsvermittlungsgesetzes
-vom 6. Oktober 1989371 (AVG) notwendig ist, dürfen Personendaten, einschliesslich
+vom 6. Oktober 1989369 (AVG) notwendig ist, dürfen Personendaten, einschliesslich
 besonders schützenswerter Daten und Persönlichkeitsprofile, zwischen den Informationssystemen der Arbeitslosenversicherung (Art. 83 Abs. 1 Bst. i) und den Informationssystemen der öffentlichen Arbeitsvermittlung (Art. 35 AVG) ausgetauscht
-werden.372
+werden.370
 2ter Die Organe der Sozialhilfe dürfen mittels Abrufverfahren auf die von der Aus-
 
-gleichstelle betriebenen Informationssysteme (Art. 83 Abs. 1 Bst. i) zurückgreifen.
+gleichsstelle betriebenen Informationssysteme (Art. 83 Abs. 1 Bst. i) zurückgreifen.
 Der Bundesrat schränkt den Zugriff und die Verwendung der Informationen ein,
-welche der Dossierverwaltung und der beruflichen Wiedereingliederung von Arbeitslosen und sozialhilfeabhängigen Ausgesteuerten dienen.373
-3 Der Bundesrat regelt die Verantwortung für den Datenschutz, die zu erfassenden
 
-Daten und deren Aufbewahrungsfristen, den Zugriff auf die Daten, die Organisation
-und den Betrieb der Informationssysteme, die Zusammenarbeit zwischen den in
-Absatz 1 aufgeführten Behörden und die Datensicherheit.
-Art. 96d374
+368
 
-371
-372
-
-SR 823.11
-Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2772; BBl 2000 255).
+369 SR 823.11
+370 Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
 (AS 2011 1167; BBl 2008 7733).
-373 Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
-374 Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2772; BBl 2000 255). Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
 
 64
 
@@ -4466,15 +4450,22 @@ Arbeitslosenversicherungsgesetz
 
 837.0
 
-Art. 97375
-Art. 97a376
+welche der Dossierverwaltung und der beruflichen Wiedereingliederung von Arbeitslosen und sozialhilfeabhängigen Ausgesteuerten dienen.371
+3 Der Bundesrat regelt die Verantwortung für den Datenschutz, die zu erfassenden
+
+Daten und deren Aufbewahrungsfristen, den Zugriff auf die Daten, die Organisation
+und den Betrieb der Informationssysteme, die Zusammenarbeit zwischen den in
+Absatz 1 aufgeführten Behörden und die Datensicherheit.
+Art. 96d372
+Art. 97373
+Art. 97a374
 
 Datenbekanntgabe
 
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mit
 
 der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses
-Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG377 bekannt geben:378
+Gesetzes betraut sind, Daten in Abweichung von Artikel 33 ATSG375 bekannt geben:376
 a.
 
 anderen mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung
@@ -4486,39 +4477,26 @@ b.
 Organen einer anderen Sozialversicherung, wenn sich in Abweichung von
 Artikel 32 Absatz 2 ATSG eine Pflicht zur Bekanntgabe aus einem Bundesgesetz ergibt;
 
-bbis.379Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
-bter.380 den Ausländerbehörden, nach Artikel 97 Absatz 3 des Ausländergesetzes
-vom 16. Dezember 2005381;
-c.
+bbis.377Organen einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
+bter.378 den Ausländerbehörden, nach Artikel 97 Absatz 3 des Ausländergesetzes
+vom 16. Dezember 2005379;
 
-den für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und
-100 des Bundesgesetzes vom 14. Dezember 1990382 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
+371
+372
 
-d.
+373
 
-den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom
-9. Oktober 1992383;
-
-e.
-
-den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung
-eines Verbrechens die Datenbekanntgabe erfordert;
-
-ebis.384 dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen
-der Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a
-
+374
 375
-
 376
 377
 378
 379
-380
-381
-382
-383
-384
 
+Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2772; BBl 2000 255). Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
 Aufgehoben durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
 185 910, 1994 V 921, 1999 4523).
@@ -4530,10 +4508,6 @@ Eingefügt durch Anhang Ziff. 14 des BG vom 23. Juni 2006 (Neue AHV-Versicherten
 Eingefügt durch Anhang Ziff. 3 des BG vom 14. Dez. 2012, in Kraft seit 1. Jan. 2014
 (AS 2013 4375; BBl 2010 4455, 2011 7325).
 SR 142.20
-SR 642.11
-SR 431.01
-Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
 
 65
 
@@ -4541,50 +4515,58 @@ Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011, in Kraft seit 16. Jul
 
 Arbeitslosenversicherung
 
-des Bundesgesetzes vom 21. März 1997385 über Massnahmen zur Wahrung
+c.
+
+den für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und
+100 des Bundesgesetzes vom 14. Dezember 1990380 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
+
+d.
+
+den Organen der Bundesstatistik, nach dem Bundesstatistikgesetz vom
+9. Oktober 1992381;
+
+e.
+
+den Strafuntersuchungsbehörden, wenn die Anzeige oder die Abwendung
+eines Verbrechens die Datenbekanntgabe erfordert;
+
+ebis.382 dem Nachrichtendienst des Bundes (NDB) oder den Sicherheitsorganen
+der Kantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a
+des Bundesgesetzes vom 21. März 1997383 über Massnahmen zur Wahrung
 der inneren Sicherheit (BWIS) erfüllt sind;
 f.
 
-im Einzelfall und auf schriftlich begründetes Gesuch hin:
-1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung
-oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
-2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder
-erbrechtlichen Streitfalles erforderlich sind,
-3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
-Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
-4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des SchKG386,
-5. Steuerbehörden, wenn die Daten für die Anwendung der Steuergesetze
-erforderlich sind,
-6.387 den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB388;
-389
-7. den Ausländerbehörden, wenn die Daten für den Vollzug des Bundesgesetzes vom 16. Dezember 2005390 über die Ausländerinnen und Ausländer sowie zum Vollzug des Abkommens vom 21. Juni 1999391 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die
-Freizügigkeit samt Anhängen und Protokollen sowie der dazugehörigen
-schweizerischen Ausführungsgesetzgebung notwendig sind,
-8.392 dem NDB oder den Sicherheitsorganen der Kantone zuhanden des
-NDB, wenn die Voraussetzungen von Artikel 13a BWIS erfüllt sind.393
-
-2 Die
-
-zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen von den
-betroffenen Behörden des Bundes, der Kantone und der Gemeinden nach den Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005394 gegen die Schwarzarbeit
-bekannt gegeben werden.395
-2bis Die öffentlichen und privaten Arbeitslosenkassen dürfen an die Organe nach
-Artikel 7 des Bundesgesetzes vom 8. Oktober 1999396 über die in die Schweiz
+380
+381
+382
+383
+384
 385
 386
 387
 388
 389
-390
-391
-392
-393
-394
-395
-396
 
 66
 
+im Einzelfall und auf schriftlich begründetes Gesuch hin:
+1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
+2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder
+erbrechtlichen Streitfalles erforderlich sind,
+3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
+Abklärung eines Verbrechens oder eines Vergehens erforderlich sind,
+4. Betreibungsämtern, nach den Artikeln 91, 163 und 222 des SchKG384,
+5. Steuerbehörden, wenn die Daten für die Anwendung der Steuergesetze
+erforderlich sind,
+6.385 den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB386;
+7.387 den Ausländerbehörden, wenn die Daten für den Vollzug des Bundesgesetzes vom 16. Dezember 2005388 über die Ausländerinnen und Ausländer sowie zum Vollzug des Abkommens vom 21. Juni 1999389 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die
+Freizügigkeit samt Anhängen und Protokollen sowie der dazugehörigen
+schweizerischen Ausführungsgesetzgebung notwendig sind,
+
+SR 642.11
+SR 431.01
+Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
 SR 120
 SR 281.1
 Eingefügt durch Anhang Ziff. 32 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
@@ -4593,28 +4575,29 @@ Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
 (AS 2011 1167; BBl 2008 7733).
 SR 142.20
 SR 0.142.112.681
-Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3453; BBl 2002 803).
-SR 822.41
-Fassung gemäss Anhang Ziff. 8 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, in
-Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
-SR 823.20
 
 Arbeitslosenversicherungsgesetz
 
 837.0
 
+8.390 dem NDB oder den Sicherheitsorganen der Kantone zuhanden des
+NDB, wenn die Voraussetzungen von Artikel 13a BWIS erfüllt sind.391
+2 Die
+
+zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen von den
+betroffenen Behörden des Bundes, der Kantone und der Gemeinden nach den Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005392 gegen die Schwarzarbeit
+bekannt gegeben werden.393
+2bis Die öffentlichen und privaten Arbeitslosenkassen dürfen an die Organe nach
+Artikel 7 des Bundesgesetzes vom 8. Oktober 1999394 über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer die für die Kontrolle der Einhaltung der minimalen Arbeits- und Lohnbedingungen erforderlichen Daten bekannt
-geben.397
+geben.395
 3 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
 
 Gesetzes beziehen, dürfen in Abweichung von Artikel 33 ATSG veröffentlicht
-werden. Die Anonymität der Versicherten muss gewahrt bleiben.398
+werden. Die Anonymität der Versicherten muss gewahrt bleiben.396
 4 In den übrigen Fällen dürfen Daten in Abweichung von Artikel 33 ATSG an Dritte
 
-wie folgt bekannt gegeben werden:399
+wie folgt bekannt gegeben werden:397
 a.
 
 nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
@@ -4635,45 +4618,53 @@ betroffenen Person.
 
 rat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige Arbeiten
 erforderlich sind.
-Art. 98400
-Art. 98a401
 
-Verhältnis zur Militärversicherung
-
-Treffen Leistungen nach diesem Gesetz mit solchen nach dem Bundesgesetz vom
-19. Juni 1992402 über die Militärversicherung zusammen, so gehen grundsätzlich die
-Leistungen der Militärversicherung vor.
-
+390
+391
+392
+393
+394
+395
+396
 397
-398
-399
-400
 
-401
-402
-
+Eingefügt durch Anhang Ziff. 14 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3453; BBl 2002 803).
+SR 822.41
+Fassung gemäss Anhang Ziff. 8 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, in
+Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
+SR 823.20
 Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
 (AS 2011 1167; BBl 2008 7733).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453; BBl 2002 803).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453; BBl 2002 803).
-Aufgehoben durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
-185 910, 1994 V 921, 1999 4523).
-Eingefügt durch Anhang Ziff. 8 des BG vom 19. Juni 1992 über die Militärversicherung,
-in Kraft seit 1. Jan. 1994 (AS 1993 3043; BBl 1990 III 201).
-SR 833.1
 
 67
 
 837.0
 
+Art. 98398
+
 Arbeitslosenversicherung
 
-Art. 99403
+Pflicht zur Datenbekanntgabe
 
-Siebenter Titel:404
+Die Ausgleichsstelle der Arbeitslosenversicherung stellt der Suva gegen Entschädigung die zur Risikoanalyse der Unfälle von arbeitslosen Personen erforderlichen
+Personendaten anonymisiert zur Verfügung.
+Art. 98a399
+
+Verhältnis zur Militärversicherung
+
+Treffen Leistungen nach diesem Gesetz mit solchen nach dem Bundesgesetz vom
+19. Juni 1992400 über die Militärversicherung zusammen, so gehen grundsätzlich die
+Leistungen der Militärversicherung vor.
+Art. 99401
+
+Siebenter Titel:402
 Besonderheiten des Verfahrens und der Rechtspflege
 Art. 100
 
@@ -4681,51 +4672,46 @@ Grundsätze
 
 1 Verfügungen sind in den Fällen nach den Artikeln 36 Absatz 4, 45 Absatz 4 und
 
-59c sowie in den besonders bezeichneten Fällen für Ersatzansprüche zu erlassen.405
-Im Übrigen kommt in Abweichung von Artikel 49 Absatz 1 ATSG406 das formlose
+59c sowie in den besonders bezeichneten Fällen für Ersatzansprüche zu erlassen.403
+Im Übrigen kommt in Abweichung von Artikel 49 Absatz 1 ATSG404 das formlose
 Verfahren nach Artikel 51 ATSG zur Anwendung, ausser in den Fällen, in denen
 dem Ersuchen des Betroffenen nicht oder nicht vollumfänglich entsprochen wird.
 2 Die Kantone können in Abweichung von Artikel 52 Absatz 1 ATSG die Behand-
 
 lung von Einsprachen gegen Verfügungen, die im Rahmen von Artikel 85b von den
 Regionalen Arbeitsvermittlungszentren erlassen werden, den kantonalen Amtsstellen
-übertragen.407
+übertragen.405
 3 Der
 
-Bundesrat kann die örtliche Zuständigkeit des kantonalen Versicherungsgerichtes in Abweichung von Artikel 58 Absatz 1 und 2 ATSG regeln.408
+Bundesrat kann die örtliche Zuständigkeit des kantonalen Versicherungsgerichtes in Abweichung von Artikel 58 Absatz 1 und 2 ATSG regeln.406
 
-4 Einsprachen oder Beschwerden gegen Verfügungen nach den Artikeln 15 und 30
+398
 
-haben keine aufschiebende Wirkung.409
-Art. 101410
+399
+400
+401
 
-Besondere Beschwerdeinstanz
-
-Gegen Entscheide und Beschwerdeentscheide des SECO sowie gegen Entscheide
-der Ausgleichsstelle kann in Abweichung von Artikel 58 Absatz 1 ATSG411 beim
-Bundesverwaltungsgericht Beschwerde erhoben werden.
+402
 
 403
-
 404
-
 405
 406
-407
-408
-409
-
-410
-411
 
 68
 
+Fassung gemäss Anhang Ziff. 4 des BG vom 25. Sept. 2015 (Unfallversicherung und
+Unfallverhütung), in Kraft seit seit 1. Jan. 2017 (AS 2016 4375; BBl 2008 5395,
+2014 7911).
+Eingefügt durch Anhang Ziff. 8 des BG vom 19. Juni 1992 über die Militärversicherung,
+in Kraft seit 1. Jan. 1994 (AS 1993 3043; BBl 1990 III 201).
+SR 833.1
 Aufgehoben durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
-185 910, 1994 V 921, 1999 4523).
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Fassung gemäss Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
-910, 1994 V 921, 1999 4523).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 SR 830.1
@@ -4733,18 +4719,22 @@ Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
 (AS 2011 1167; BBl 2008 7733).
 Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3475; BBl 2002 803).
-Eingefügt durch Ziff. I des BG vom 22. März 2002 (AS 2003 1728; BBl 2001 2245).
-Fassung gemäss Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Fassung gemäss Anhang Ziff. 115 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in
-Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-SR 830.1
 
 Arbeitslosenversicherungsgesetz
 
-Art. 102412
-
 837.0
+
+4 Einsprachen oder Beschwerden gegen Verfügungen nach den Artikeln 15 und 30
+
+haben keine aufschiebende Wirkung.407
+Art. 101408
+
+Besondere Beschwerdeinstanz
+
+Gegen Entscheide und Beschwerdeentscheide des SECO sowie gegen Entscheide
+der Ausgleichsstelle kann in Abweichung von Artikel 58 Absatz 1 ATSG409 beim
+Bundesverwaltungsgericht Beschwerde erhoben werden.
+Art. 102410
 
 Besondere Beschwerdelegitimation
 
@@ -4768,14 +4758,39 @@ Wer durch unwahre oder unvollständige Angaben oder in anderer Weise für sich
 oder einen andern zu Unrecht Versicherungsleistungen erwirkt;
 wer durch unwahre oder unvollständige Angaben oder in anderer Weise Leistungen
 zugunsten des Trägers einer Kasse aus dem Ausgleichsfonds erwirkt, die dem Träger
-nicht zustehen:
+nicht zustehen;
 wer die Schweigepflicht verletzt;
 wer bei der Durchführung dieses Gesetzes seine Stellung als Angestellter einer
 Kasse zum eigenen Vorteil oder zum Vorteil des Trägers oder zum Nachteil eines
-anderen missbraucht,413
+anderen missbraucht,411
+
+407
+
+408
+409
+410
+411
+
+Eingefügt durch Ziff. I des BG vom 22. März 2002 (AS 2003 1728; BBl 2001 2245).
+Fassung gemäss Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Fassung gemäss Anhang Ziff. 115 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in
+Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+SR 830.1
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3475; BBl 2002 803).
+Fassung vierter Absatz gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit
+1. April 2011 (AS 2011 1167; BBl 2008 7733).
+
+69
+
+837.0
+
+Arbeitslosenversicherung
+
 wird, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen
-des Strafgesetzbuches414 vorliegt, mit Gefängnis bis zu sechs Monaten oder mit
-Geldstrafe bis zu 180 Tagessätzen bestraft.415
+des Strafgesetzbuches412 vorliegt, mit Gefängnis bis zu sechs Monaten oder mit
+Geldstrafe bis zu 180 Tagessätzen bestraft.413
 Art. 106
 
 Übertretungen
@@ -4785,35 +4800,44 @@ Auskunft erteilt oder die Auskunft verweigert;
 wer seine Meldepflicht verletzt;
 wer sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder
 diese auf andere Weise verunmöglicht;
-
-412
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3475; BBl 2002 803).
-413 Fassung vierter Absatz gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit
-1. April 2011 (AS 2011 1167; BBl 2008 7733).
-414 SR 311.0
-415 Fassung fünfter Absatz gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit
-1. April 2011 (AS 2011 1167; BBl 2008 7733).
-
-69
-
-837.0
-
-Arbeitslosenversicherung
-
 wer die vorgeschriebenen Formulare nicht oder nicht wahrheitsgetreu ausfüllt;
-wer als Angestellter einer Kasse oder einer kantonalen Vollzugsstelle deren Geschäftsverhältnisse in Rechnungen oder in sonstigen Unterlagen vorsätzlich unrichtig oder unvollständig darstellt oder416
+wer als Angestellter einer Kasse oder einer kantonalen Vollzugsstelle deren Geschäftsverhältnisse in Rechnungen oder in sonstigen Unterlagen vorsätzlich unrichtig oder unvollständig darstellt oder414
 wer als Träger einer Verbandskasse für deren Zahlungsverkehr keine besonderen
 Konten führt oder diese zweckwidrig verwendet,
-wird, falls nicht ein Tatbestand nach Artikel 105 vorliegt, mit Busse bestraft.417
+wird, falls nicht ein Tatbestand nach Artikel 105 vorliegt, mit Busse bestraft.415
 Art. 107
 
 Vergehen und Übertretungen in Geschäftsbetrieben
 
 Wird das Vergehen oder die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Personengesellschaft oder einer Einzelfirma oder im Betrieb einer Körperschaft oder Anstalt des öffentlichen Rechts begangen, so gelten die Artikel 6 und 7
-des Bundesgesetzes vom 22. März 1974418 über das Verwaltungsstrafrecht.
-Art. 108419
+des Bundesgesetzes vom 22. März 1974416 über das Verwaltungsstrafrecht.
+Art. 108417
+
+412
+413
+414
+415
+416
+417
+
+70
+
+SR 311.0
+Fassung fünfter Absatz gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit
+1. April 2011 (AS 2011 1167; BBl 2008 7733).
+Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
+(AS 2003 1728; BBl 2001 2245).
+Fassung Absatz gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
+SR 313.0
+Aufgehoben durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
+185 910, 1994 V 921,
+1999 4523).
+
+Arbeitslosenversicherungsgesetz
+
+837.0
 
 Neunter Titel: Schlussbestimmungen
 Erstes Kapitel: Vollzugsbestimmungen
@@ -4824,51 +4848,21 @@ Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen. Er hört zuvor die Kantone
 und die interessierten Organisationen an.
-Art. 110420
+Art. 110418
 
 Aufsicht
 
-Die Aufsichtsbehörden (Art. 76 ATSG421) sorgen insbesondere für die einheitliche
+Die Aufsichtsbehörden (Art. 76 ATSG419) sorgen insbesondere für die einheitliche
 Rechtsanwendung. Sie können den Durchführungsorganen Weisungen erteilen.
-
-416
-417
-418
-419
-
-420
-
-421
-
-70
-
-Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
-(AS 2003 1728; BBl 2001 2245).
-Fassung Absatz gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
-SR 313.0
-Aufgehoben durch Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
-185 910, 1994 V 921,
-1999 4523).
-Fassung gemäss Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-SR 830.1
-
-Arbeitslosenversicherungsgesetz
-
-837.0
-
-Art. 110a–110b422
-Art. 111–112423
+Art. 110a–110b420
+Art. 111–112421
 
 2. Abschnitt: Kantone
 Art. 113
 1 Die Kantone vollziehen die Massnahmen, die ihnen dieses Gesetz und der Bundes-
 
 rat übertragen. Sie erlassen die Ausführungsbestimmungen und legen sie dem
-Bund424 zur Genehmigung vor.
+Bund422 zur Genehmigung vor.
 2 Die Kantone:
 
 a.
@@ -4879,25 +4873,22 @@ b.
 
 bezeichnen die zuständigen Amtsstellen und Beschwerdeinstanzen;
 
-c.425 richten regionale Arbeitsvermittlungszentren nach Artikel 85b ein;
-d.426 setzen tripartite Kommissionen nach Artikel 85c ein;
-e.427 erlassen die Verfahrensvorschriften;
-f.428 sorgen für eine wirksame Zusammenarbeit der für die Versicherung und für
-die Arbeitsvermittlung zuständigen Stellen;
-g.429 bezeichnen fünf Feiertage, für die nach Artikel 19 Anspruch auf Arbeitslosenentschädigung besteht.
-3 …430
+c.423 richten regionale Arbeitsvermittlungszentren nach Artikel 85b ein;
+d.424 setzen tripartite Kommissionen nach Artikel 85c425 ein;
+418
 
+419
+420
+
+421
 422
-
 423
 424
-425
-426
-427
-428
-429
-430
 
+Fassung gemäss Anhang Ziff. 16 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+SR 830.1
 Eingefügt durch Ziff. I des BG vom 23. Juni 1995 (AS 1996 273; BBl 1994 I 340).
 Aufgehoben durch Ziff. I des BG vom 22. März 2002, mit Wirkung seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
@@ -4909,20 +4900,18 @@ Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 273; BBl 1994 I 340).
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 273; BBl 1994 I 340).
-Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1996 273; BBl 1994 I 340).
-Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1996 273; BBl 1994 I 340).
-Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1996 273; BBl 1994 I 340).
-Aufgehoben durch Ziff. I des BG vom 23. Juni 1995, mit Wirkung seit 1. Jan. 1996
-(AS 1996 273; BBl 1994 I 340).
 
 71
 
 837.0
 
 Arbeitslosenversicherung
+
+e.426 erlassen die Verfahrensvorschriften;
+f.427 sorgen für eine wirksame Zusammenarbeit der für die Versicherung und für
+die Arbeitsvermittlung zuständigen Stellen;
+g.428 bezeichnen fünf Feiertage, für die nach Artikel 19429 Anspruch auf Arbeitslosenentschädigung besteht.
+3 …430
 
 Zweites Kapitel:
 Änderung, Aufhebung und Verlängerung bisherigen Rechts
@@ -4946,21 +4935,49 @@ Invalidenvorsorge
 
 …436
 
-2. Abschnitt: Aufhebung bisherigen Rechts
-Art. 118
-1 Es werden aufgehoben:
-
+425
+426
+427
+428
+429
+430
 431
 432
 433
 434
 435
 436
-437
-438
-439
 
 72
+
+Heute: nach Art. 85d.
+Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 273; BBl 1994 I 340).
+Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 273; BBl 1994 I 340).
+Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 273; BBl 1994 I 340).
+Dieser Art. ist heute aufgehoben.
+Aufgehoben durch Ziff. I des BG vom 23. Juni 1995, mit Wirkung seit 1. Jan. 1996
+(AS 1996 273; BBl 1994 I 340).
+Aufgehoben durch Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Die Änderung kann unter AS 1982 2184 konsultiert werden.
+Aufgehoben durch Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Die Änderung kann unter AS 1982 2184 konsultiert werden.
+Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Juli 1997
+(AS 1996 273, 1997 60 Ziff. II 1 806; BBl 1994 I 340).
+Die Änderung kann
+unter AS 1996 273 konsultiert werden.
+
+Arbeitslosenversicherungsgesetz
+
+837.0
+
+2. Abschnitt: Aufhebung bisherigen Rechts
+Art. 118
+1 Es werden aufgehoben:
 
 a.
 
@@ -4974,23 +4991,6 @@ c.
 
 die Ziffern I–III sowie VI des Bundesbeschlusses vom 20. Juni 1975439 über
 Massnahmen auf dem Gebiete der Arbeitslosenversicherung und des Arbeitsmarktes zur Bekämpfung von Beschäftigungs- und Einkommenseinbrüchen;
-Aufgehoben durch Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Die Änderung kann unter AS 1982 2184 konsultiert werden.
-Aufgehoben durch Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Die Änderung kann unter AS 1982 2184 konsultiert werden.
-Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Juli 1997
-(AS 1996 273, 1997 60 Ziff. II 1 806; BBl 1994 I 340).
-Die Änderungen können unter AS 1996 273 konsultiert werden.
-[AS 1977 208, 1982 166 1894]
-[AS 1951 1163, 1959 537, 1965 321 Art. 61, 1967 25, 1968 90, 1973 1535, 1975 1078
-Ziff. I, II, VI, 1977 208 Art. 38 Abs. 1 Bst. a, 1982 1209]
-[AS 1975 1078, 1977 208 Art. 37]
-
-Arbeitslosenversicherungsgesetz
-
-837.0
 
 d.440 der Bundesbeschluss vom 19. März 1993441 über Massnahmen in der Arbeitslosenversicherung.
 2 Die aufgehobenen Bestimmungen gelten weiterhin für Tatsachen, die vor dem
@@ -5005,6 +5005,16 @@ Anerkannte Kassen444
 
 Von den beim Inkrafttreten dieses Gesetzes bereits bestehenden Kassen gelten ohne
 neues Anerkennungsverfahren weiterhin als anerkannt:
+
+437
+438
+439
+440
+441
+442
+443
+444
+
 a.
 
 die öffentlichen Kassen, deren Träger ein Kanton ist und deren Tätigkeitsbereich sich auf den ganzen Kanton erstreckt;
@@ -5012,6 +5022,26 @@ die öffentlichen Kassen, deren Träger ein Kanton ist und deren Tätigkeitsbere
 b.
 
 die Verbandskassen mit Ausnahme der Betriebskassen.
+
+[AS 1977 208, 1982 166 1894]
+[AS 1951 1163, 1959 537, 1965 321 Art. 61, 1967 25, 1968 90, 1973 1535, 1975 1078
+Ziff. I, II, VI, 1977 208 Art. 38 Abs. 1 Bst. a, 1982 1209]
+[AS 1975 1078, 1977 208 Art. 37]
+Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 273; BBl 1994 I 340).
+[AS 1993 1066]
+Aufgehoben durch Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+Fassung gemäss Ziff. I 5 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
+Eingefügt durch Ziff. I 5 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
+
+73
+
+837.0
+
+Arbeitslosenversicherung
 
 Art. 120a445
 
@@ -5027,105 +5057,125 @@ der Schuldenstand des Ausgleichsfonds Ende 2006 oder Ende 2007
 2,5 Prozent der von der Beitragspflicht erfassten Lohnsumme, so wird die Kürzung
 der Bundesbeteiligung nicht weiter geführt.
 
-440
-441
-442
-443
-444
-445
-
-Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
-(AS 1996 273; BBl 1994 I 340).
-[AS 1993 1066]
-Aufgehoben durch Ziff. II 46 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-Fassung gemäss Ziff. I 5 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
-in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
-Eingefügt durch Ziff. I 5 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
-in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
-Eingefügt durch Ziff. I 5 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
-in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
-
-73
-
-837.0
-
-Arbeitslosenversicherung
-
 Viertes Kapitel:446 Verhältnis zum europäischen Recht
 Art. 121447
-1 Für die in Artikel 2 der Verordnung Nr. 1408/71448 bezeichneten Personen und in
-Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
-im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
+1 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
 
-a.449 das Abkommen vom 21. Juni 1999450 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 2004451 und vom
-27. Mai 2008452 über die Ausdehnung des Freizügigkeitsabkommens auf
-die neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
-Nr. 1408/71 und Nr. 574/72453 in ihrer angepassten Fassung;
-b.454 das Übereinkommen vom 4. Januar 1960455 zur Errichtung der Europäischen
-Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
-zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
-2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
+Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die
+Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge
+oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie
+auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die
+Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Freizügigkeitsabkommens448 anwendbar:
 
-päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
-das in Absatz 1 Buchstabe a genannte Abkommen gilt.
-
+445
 446
 
 447
 
 448
-
 449
 
 450
-451
-452
-453
 
-454
-455
+451
 
 74
 
+a.
+
+Verordnung (EG) Nr. 883/2004449;
+
+b.
+
+Verordnung (EG) Nr. 987/2009450;
+
+c.
+
+Verordnung (EWG) Nr. 1408/71451;
+
+Eingefügt durch Ziff. I 5 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
+in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
 Eingefügt durch Ziff. I 12 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits
 über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701; BBl 1999 6128).
-Fassung gemäss Art. 2 Ziff. 15 des BB vom 17. Dez. 2004 über die Genehmigung und
-Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
-EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
-EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
-flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979; BBl 2004 5891 6565).
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
-Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des revidierten EFTAÜbereinkommens.
-Fassung gemäss Art. 3 Ziff. 11 des BB vom 13. Juni 2008 (Weiterführung des Freizügigkeitsabkommens sowie Ausdehnung auf Bulgarien und Rumänien), in Kraft seit
-1. Juni 2009 (AS 2009 2411; BBl 2008 2135).
+Fassung gemäss Anhang Ziff. 10 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233;
+BBl 2016 2223).
 SR 0.142.112.681
-AS 2006 995
-SR 0.142.112.681.1
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
-Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-SR 0.632.31
+Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom
+29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit,
+(SR 0.831.109.268.1).
+Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom
+16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit,
+(SR 0.831.109.268.11).
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
+Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw.
+des revidierten EFTA-Übereinkommens.
 
 Arbeitslosenversicherungsgesetz
 
+d.
+
 837.0
 
-Fünftes Kapitel:456 Referendum und Inkrafttreten
-Art. 122457
+Verordnung (EWG) Nr. 574/72452.
+
+2 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
+
+Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als
+Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands,
+Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und
+Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des
+vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960453 zur
+Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+a.
+
+Verordnung (EG) Nr. 883/2004;
+
+b.
+
+Verordnung (EG) Nr. 987/2009;
+
+c.
+
+Verordnung (EWG) Nr. 1408/71;
+
+d.
+
+Verordnung (EWG) Nr. 574/72.
+
+3 Der Bundesrat passt die Verweise auf die in den Absätzen 1 und 2 aufgeführten
+
+Rechtsakte der Europäischen Union jeweils an, wenn eine Anpassung des Anhangs II des Freizügigkeitsabkommens und der Anlage 2 zu Anhang K des EFTAÜbereinkommens beschlossen wurde.
+4 Die Ausdrücke «Mitgliedstaaten der Europäischen Union», «Mitgliedstaaten der
+
+Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten der
+Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die
+das Freizügigkeitsabkommen gilt.
+
+452
+
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTAÜbereinkommens.
+453 SR 0.632.31
+
+75
+
+837.0
+
+Arbeitslosenversicherung
+
+Fünftes Kapitel:454 Referendum und Inkrafttreten
+Art. 122455
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-Art. 51–58 und 109: 1. Januar 1983458
-Die übrigen Artikel: 1. Januar 1984459
+Art. 51–58 und 109: 1. Januar 1983456
+Die übrigen Artikel: 1. Januar 1984457
 
-Übergangsbestimmung zur Änderung vom 22. März 2002460
-Übergangsbestimmung zur Änderung vom 19. März 2010461
-Übergangsbestimmung zur Änderung vom 21. Juni 2013462
+Übergangsbestimmung zur Änderung vom 22. März 2002458
+Übergangsbestimmung zur Änderung vom 19. März 2010459
+Übergangsbestimmung zur Änderung vom 21. Juni 2013460
 Bis zum Jahresende, an welchem das Eigenkapital des Ausgleichsfonds abzüglich
 des für den Betrieb notwendigen Betriebskapitals mindestens 0,5 Milliarden Franken
 erreicht, wird auf dem Lohnanteil ab dem Höchstbetrag des versicherten Verdienstes
@@ -5133,11 +5183,11 @@ ein Beitrag von 1 Prozent erhoben. Die Kompetenz des Bundesrates, auf diesem
 Lohnanteil einen Beitrag von höchstens 1 Prozent nach Artikel 90c Absatz 1 zu
 erheben, entfällt.
 
+454
+455
 456
 457
 458
-459
-460
 
 Ursprünglich Viertes Kap.
 Ursprünglich Art. 121.
@@ -5146,14 +5196,8 @@ V vom 31. Aug. 1983 (AS 1983 1204).
 AS 2003 1728. Aufgehoben durch Ziff. II 46 des BG vom 20. März 2008 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437;
 BBl 2007 6121).
-461 AS 2011 1167. Aufgehoben durch Ziff. II des BG vom 21. Juni 2013, mit Wirkung seit
+459 AS 2011 1167. Aufgehoben durch Ziff. II des BG vom 21. Juni 2013, mit Wirkung seit
 1. Jan. 2014 (AS 2013 3519; BBl 2013 1915).
-462 AS 2013 3519; BBl 2013 1915
-
-75
-
-837.0
+460 AS 2013 3519; BBl 2013 1915
 
 76
-
-Arbeitslosenversicherung
