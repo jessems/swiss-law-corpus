@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/44544/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Unterstützung Bedürftiger (Kantonales
 Unterstützungsgesetz)
-Vom 3. Dezember 1978 (Stand 1. Januar 2016)
+Vom 3. Dezember 1978 (Stand 1. Januar 2017)
 
 Vom Volke angenommen am 3. Dezember 19781)
 
@@ -113,18 +113,32 @@ Absicht dauernden Verbleibens aufhält.
 3
 Bei blossem Aufenthalt obliegt die Unterstützungshilfe für Kantonsbürger und für
 Bürger anderer Kantone, soweit gemäss Bundesgesetz über die Zuständigkeit für die
-Unterstützung Bedürftiger 1) eine Unterstützungspflicht im Kanton besteht, der
+Unterstützung Bedürftiger3) eine Unterstützungspflicht im Kanton besteht, der
 Gemeinde, in welcher sich der Bedürftige aufhält.
 4
 Für die Unterstützung von Ausländern mit Wohnsitz oder Aufenthalt im Kanton
-gelten sinngemäss die Bestimmungen des Bundesgesetzes 2).
+gelten sinngemäss die Bestimmungen des Bundesgesetzes4).
 5
 …*
+Art. 5a *
+Unbegleitete Minderjährige
+1
+Der Kanton betreut und unterstützt unbegleitete Minderjährige bis zum Abschluss
+einer angemessenen Erstausbildung, längstens bis zum vollendeten 25. Lebensjahr.
+2
+Er übernimmt für diese Personen auch die den Wohnsitzgemeinden anfallenden
+Kosten von Massnahmen der Kindes- und Erwachsenenschutzbehörden sowie die
+durch die Führung einer Beistandschaft entstehenden Kosten.
+3
+Die durch Bundesbeiträge nicht gedeckten Kosten gemäss den Absätzen 1 und 2
+werden auf die Gemeinden im Verhältnis der ständigen Wohnbevölkerung verteilt.
+Grundlage für die jährliche Verrechnung der Nettoaufwendungen bildet die vom
+Kanton geführte Kosten- und Leistungsrechnung des Vorjahrs.
 Art. 6 *
 Wohnsitz
 1
 Begründung und Aufgabe des Wohnsitzes richten sich nach den Grundsätzen, die
-gemäss Bundesgesetz3) im interkantonalen Verhältnis gelten.
+gemäss Bundesgesetz5) im interkantonalen Verhältnis gelten.
 2
 Verlegt ein Bürger eines anderen Kantons den Wohnsitz innerhalb des Kantons, so
 geht die Unterstützungspflicht mit sofortiger Wirkung auf die neue Wohngemeinde
@@ -133,8 +147,19 @@ geht die Unterstützungspflicht mit sofortiger Wirkung auf die neue Wohngemeinde
 Der Aufenthalt in einem Heim, einem Spital oder in einer anderen Einrichtung sowie behördliche oder durch die Kindes- und Erwachsenenschutzbehörde angeordnete Unterbringung in Familienpflege begründet keinen Unterstützungswohnsitz. *
 Art. 7 *
 
+3)
+4)
+5)
+
 …
 
+SR 851.1
+SR 851.1
+SR 851.1
+
+3
+
+546.250
 Art. 8 *
 
 …
@@ -147,17 +172,6 @@ Art. 10 *
 
 …
 
-1)
-2)
-3)
-
-SR 851.1
-SR 851.1
-SR 851.1
-
-3
-
-546.250
 Art. 11
 Rückerstattungen
 1
@@ -165,8 +179,9 @@ Beiträge, die von unterstützungspflichtigen Verwandten geleistet werden, sind 
 welcher der Betroffene sein Bürgerrecht hat, im Verhältnis der auf sie entfallenden
 Unterstützungskosten zu verteilen. *
 2
-Verbessern sich die Vermögens- oder Erwerbsverhältnisse des Unterstützten, so hat
-er die in den letzten 15 Jahren bezogene Unterstützungshilfe ohne Zins zurückzuerstatten. Die Rückerstattung hat nur soweit zu erfolgen, als dadurch keine neue Bedürftigkeit entsteht. *
+Verbessern sich die Vermögens- oder Erwerbsverhältnisse des Unterstützten, so
+hat er die in den letzten 15 Jahren bezogene Unterstützungshilfe ohne Zins zurückzuerstatten. Die Rückerstattung hat nur soweit zu erfolgen, als dadurch keine neue
+Bedürftigkeit entsteht. *
 3
 Eine zu Unrecht bezogene Unterstützung muss mit Zinsen zurückerstattet werden.
 4
@@ -184,7 +199,7 @@ oder Arbeitsangeboten des zweiten Arbeitsmarktes unterliegen nicht der Rückerst
 Art. 12
 Meldewesen
 1
-Die Meldepflicht der Wohngemeinde wird in der Vollziehungsverordnung 1) näher
+Die Meldepflicht der Wohngemeinde wird in der Vollziehungsverordnung 6) näher
 geregelt.
 2
 Die Missachtung der Meldepflicht führt zum Verlust des Ersatzanspruches.
@@ -194,18 +209,18 @@ Streitigkeiten
 …*
 2
 Über Streitigkeiten, die sich aus der Anwendung des Unterstützungsgesetzes ergeben, entscheidet das Verwaltungsgericht.
-3
-Bei der Anwendung des Gesetzes gelten sinngemäss die Grundsätze des Bundesgesetzes2), soweit dieses Gesetz nicht selbst Vorschriften enthält.
 
-1)
-2)
+6)
 
 4
 
 BR 546.260
-BG vom 24. Juni 1977 über die Unterstützung Bedürftiger, SR 851.1
 
 546.250
+3
+
+Bei der Anwendung des Gesetzes gelten sinngemäss die Grundsätze des Bundesgesetzes7), soweit dieses Gesetz nicht selbst Vorschriften enthält.
+
 3. Leistungen des Kantons
 Art. 14 *
 Aufgaben des Kantons *
@@ -232,7 +247,7 @@ Vorbehalten bleiben interne Regelungen zwischen der politischen Gemeinde und
 der entsprechenden Bürgergemeinde, sofern das Departement für Justiz, Sicherheit
 und Gesundheit dieser Bürgergemeinde auf Gesuch hin gestattet hat, diese Aufgaben
 für ihre Bürger anstelle der politischen Gemeinde wahrzunehmen. Das Gesuch ist
-innert eines Jahres seit Inkrafttreten des Gesetzes über den Lastenausgleich für bestimmte Sozialleistungen1) einzureichen.
+innert eines Jahres seit Inkrafttreten des Gesetzes über den Lastenausgleich für bestimmte Sozialleistungen8) einzureichen.
 Art. 16
 Amtliche Veröffentlichungen
 1
@@ -242,24 +257,26 @@ Art. 17
 Kantonale Behörden
 1
 Dem kantonalen Sozialdienst obliegt der Verkehr mit ausserkantonalen Stellen sowie mit den Gemeinden. Dieser hat auch die Abrechnungen der Gemeinden zu überprüfen. *
-2
-Das zuständige Departement2) erteilt den kommunalen Sozialbehörden die erforderlichen Weisungen für den Vollzug dieses Gesetzes.
-Art. 18
-Aufsicht der Regierung
-1
-Die Regierung überwacht die Handhabung dieses Gesetzes.
-1)
-2)
 
+7)
+8)
+
+BG vom 24. Juni 1977 über die Unterstützung Bedürftiger, SR 851.1
 BR 546.300
-DVS
 
 5
 
 546.250
 2
 
-Sie kann Gemeinden, welche die erlassenen Weisungen nicht befolgen, nach vorheriger Androhung die über diesem Gesetz vorgesehenen Kantonsbeiträge für eine angemessene Zeit ganz oder teilweise entziehen.
+Das zuständige Departement9) erteilt den kommunalen Sozialbehörden die erforderlichen Weisungen für den Vollzug dieses Gesetzes.
+Art. 18
+Aufsicht der Regierung
+1
+Die Regierung überwacht die Handhabung dieses Gesetzes.
+2
+Sie kann Gemeinden, welche die erlassenen Weisungen nicht befolgen, nach vorheriger Androhung die über diesem Gesetz vorgesehenen Kantonsbeiträge für eine
+angemessene Zeit ganz oder teilweise entziehen.
 Art. 19
 Beratung
 1
@@ -279,50 +296,50 @@ Weisungen nicht befolgt.
 2
 Widerhandlungen gegen diese Bestimmungen werden durch die ordentlichen Strafbehörden beurteilt.
 3
-Das Recht zur Strafanzeige richtet sich nach der Strafprozessordnung 1) und der
-kantonalen Einführungsgesetzgebung2).
+Das Recht zur Strafanzeige richtet sich nach der Strafprozessordnung 10) und der
+kantonalen Einführungsgesetzgebung11).
 
 6. Schlussbestimmungen *
 Art. 20
 Vollzug
 1
-Der Grosse Rat erlässt die erforderliche Vollziehungsverordnung 3).
+Der Grosse Rat erlässt die erforderliche Vollziehungsverordnung12).
 Art. 20a *
 Übergangsbestimmung
 1
 Die Verjährung des Rückerstattungsanspruches gemäss Artikel 11 gilt auch rückwirkend für die bereits bezogene Unterstützungshilfe.
+9)
+
+DVS
+SR 312.0
+11)
+BR 350.100
+12)
+BR 546.260
+10)
+
+6
+
+546.250
 Art. 21
 Inkrafttreten, Aufhebung und Änderung bisherigen Rechtes
 1
 Dieses Gesetz tritt auf den 1. Januar 1979 in Kraft.
 2
 Der Armenfonds ist über die Verwaltungsrechnung aufzulösen.
-
-1)
-2)
-3)
-
-6
-
-SR 312.0
-BR 350.100
-BR 546.260
-
-546.250
 3
-
-Auf den Zeitpunkt des Inkrafttretens des Gesetzes wird das Gesetz über die öffentliche Armenfürsorge vom 24. April 19554) aufgehoben.
+Auf den Zeitpunkt des Inkrafttretens des Gesetzes wird das Gesetz über die öffentliche Armenfürsorge vom 24. April 195513) aufgehoben.
 4
 Gleichzeitig wird Artikel 31bis Absatz 1 des Gesetzes über das Wandergewerbe und
-die Spiel- und Filmpolizei vom 16. Oktober 19662) wie folgt geändert:3)
+die Spiel- und Filmpolizei vom 16. Oktober 196614) wie folgt geändert:15)
 
-4)
-2)
-3)
+13)
 
 aRB 1431 und Revision AGS 1967, 356
 BR 935.100
+15)
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+14)
 
 7
 
@@ -368,6 +385,7 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
+01.09.2016
 
 8
 
@@ -410,6 +428,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -450,6 +469,7 @@ Art. 14 Abs. 1, d)
 Art. 14 Abs. 2
 Art. 14 Abs. 3
 Art. 20a
+Art. 5a
 
 Änderung
 Erstfassung
@@ -490,6 +510,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2010, 2406
@@ -514,6 +535,7 @@ AGS Fundstelle
 2014-031
 2014-031
 2014-031
+2016-030
 
 546.250
 
@@ -528,6 +550,7 @@ Art. 3
 Art. 4a
 Art. 5
 Art. 5 Abs. 5
+Art. 5a
 Art. 6
 Art. 6 Abs. 3
 Art. 7
@@ -568,6 +591,7 @@ Beschluss
 18.11.2014
 12.06.1994
 18.11.2014
+01.09.2016
 12.06.1994
 07.12.2011
 12.06.1994
@@ -608,6 +632,7 @@ Inkrafttreten
 01.01.2016
 01.10.1994
 01.01.2016
+01.01.2017
 01.10.1994
 01.01.2013
 01.10.1994
@@ -648,6 +673,7 @@ totalrevidiert
 eingefügt
 totalrevidiert
 aufgehoben
+eingefügt
 totalrevidiert
 geändert
 aufgehoben
@@ -681,6 +707,7 @@ eingefügt
 AGS Fundstelle
 2014-031
 2014-031
+2016-030
 2014-031
 2014-031
 2014-031

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/44544/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245008/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'assistenza alle persone nel bisogno (Legge
 cantonale sull'assistenza)
-del 3 dicembre 1978 (stato 1 gennaio 2016)
+del 3 dicembre 1978 (stato 1 gennaio 2017)
 
 accettata dal Popolo il 3 dicembre 19781)
 
@@ -64,7 +64,7 @@ Nel valutare la necessità di aiuto la competente autorità sociale tiene conto 
 prestazioni di assicurazioni, di altri contributi sociali nonché delle assegnazioni di
 terzi.
 3
-Le persone nel bisogno hanno diritto alla stessa tariffa che gli indigeni negli ospe dali, negli ospizi e in altri istituti di assistenza. *
+Le persone nel bisogno hanno diritto alla stessa tariffa che gli indigeni negli ospedali, negli ospizi e in altri istituti di assistenza. *
 4
 Per il risarcimento di tali spese da parte dello stato d'origine in caso di stranieri nel
 bisogno valgono le norme di eventuali trattati internazionali.
@@ -73,7 +73,7 @@ Nel caso di stranieri ammessi provvisoriamente che vengono sostenuti finanziaria
 vengono applicati gli stessi principi applicati per il sostegno a richiedenti l'asilo. *
 6
 Nel caso di stranieri che senza un valido motivo non adempiono ai loro obblighi
-d'integrazione economica, sociale e culturale, le prestazioni assistenziali devono ve nire ridotte. In casi gravi queste possono venire limitate all'aiuto d'urgenza. *
+d'integrazione economica, sociale e culturale, le prestazioni assistenziali devono venire ridotte. In casi gravi queste possono venire limitate all'aiuto d'urgenza. *
 7
 Agli stranieri privi di diritto di soggiorno o che si trovano in Svizzera per un soggiorno che non richiede un permesso va garantito unicamente l'aiuto d'urgenza. *
 Art. 3 *
@@ -108,11 +108,21 @@ l'intenzione di stabilirsi.
 In caso di sola dimora la prestazione assistenziale per cittadini del Cantone e per
 cittadini di altri cantoni spetta al comune nel quale dimora la persona nel bisogno,
 nella misura in cui giusta la legge federale sulla competenza ad assistere le persone
-nel bisogno1) esista un obbligo d'assistenza nel Cantone.
+nel bisogno3) esista un obbligo d'assistenza nel Cantone.
 4
-Per l'assistenza di stranieri con domicilio o dimora nel Cantone fanno stato per ana logia le disposizioni della legge federale.
+Per l'assistenza di stranieri con domicilio o dimora nel Cantone fanno stato per analogia le disposizioni della legge federale.
 5
 …*
+Art. 5a *
+Minori non accompagnati
+1
+Il Cantone assiste e sostiene minori non accompagnati fino alla conclusione di una
+prima formazione idonea, al massimo fino al compimento del 25° anno d'età.
+2
+Per queste persone esso si fa carico anche delle spese risultanti ai comuni di domicilio in relazione a misure delle autorità di protezione dei minori e degli adulti, non ché delle spese risultanti a seguito della gestione di una curatela.
+3
+Le spese conformemente ai capoversi 1 e 2 non coperte da contributi federali vengono ripartite tra i comuni in rapporto alla popolazione residente permanente. La base per la fatturazione annua delle spese nette è costituita dalla contabilità analitica,
+riferita all'anno precedente, tenuta dal Cantone.
 Art. 6 *
 Domicilio
 1
@@ -132,6 +142,13 @@ Art. 8 *
 
 …
 
+3)
+
+RS 851.1
+
+3
+
+546.250
 Art. 9 *
 
 …
@@ -145,16 +162,7 @@ Restituzioni
 1
 I contributi versati da parenti con obbligo d'assistenza vanno ripartiti tra il Cantone,
 il comune di domicilio e quel comune politico nel quale l'interessato ha il proprio diritto di cittadinanza, in proporzione alle spese d'assistenza da essi dovute. *
-
-1)
-
-RS 851.1
-
-3
-
-546.250
 2
-
 Se le condizioni di sostanza o di reddito dell'assistito migliorano, egli deve restituire senza interessi le prestazioni assistenziali percepite negli ultimi 15 anni. La restituzione deve avvenire solo in misura da non provocare una nuova situazione di bisogno. *
 3
 Una prestazione percepita illegalmente dev'essere restituita con gli interessi.
@@ -172,7 +180,7 @@ Spese di assistenza versate per la partecipazione a programmi occupazionali o a 
 Art. 12
 Notifica
 1
-L'obbligo di notifica del comune di domicilio è regolato più precisamente nell'ordinanza d'esecuzione della presente legge. 1)
+L'obbligo di notifica del comune di domicilio è regolato più precisamente nell'ordinanza d'esecuzione della presente legge.4)
 2
 Il comune che non osserva l'obbligo di notifica perde il diritto a rimborso.
 Art. 13
@@ -183,8 +191,17 @@ Controversie
 Il Tribunale amministrativo decide controversie risultanti dall'applicazione della
 presente legge.
 3
-Nell'applicazione della legge fanno stato per analogia i principi della legge federale,2) ove la presente legge non contenga norme.
+Nell'applicazione della legge fanno stato per analogia i principi della legge federale,5) ove la presente legge non contenga norme.
 
+4)
+5)
+
+4
+
+CSC 546.260
+LF sulla competenza ad assistere le persone nel bisogno, RS 851.1
+
+546.250
 3. Prestazioni del Cantone
 Art. 14 *
 Compiti del Cantone *
@@ -194,15 +211,6 @@ a) * indigenti di passaggio;
 b) * persone con procedura d'asilo pendente, nonché stranieri ammessi provvisoriamente;
 c) * persone la cui domanda d'asilo è stata respinta con una decisione passata in
 giudicato o persone senza diritto di soggiorno;
-1)
-2)
-
-4
-
-CSC 546.260
-LF sulla competenza ad assistere le persone nel bisogno, RS 851.1
-
-546.250
 d) * casi straordinari.
 2
 Il Cantone si assume le spese dell'aiuto agli indigenti per persone di cittadinanza
@@ -217,7 +225,7 @@ Autorità comunali, organizzazione
 1
 L'organizzazione dell'aiuto assistenziale è compito dei comuni politici. *
 2
-Restano riservati ordinamenti interni tra il comune politico e il relativo comune patriziale, ove il Dipartimento di giustizia, sicurezza e sanità abbia permesso allo stesso comune patriziale su domanda di svolgere tali compiti per i propri attinenti al po sto del comune politico. La domanda deve essere presentata entro un anno dall'entra ta in vigore della legge sul conguaglio degli oneri per determinate prestazioni sociali.1)
+Restano riservati ordinamenti interni tra il comune politico e il relativo comune patriziale, ove il Dipartimento di giustizia, sicurezza e sanità abbia permesso allo stesso comune patriziale su domanda di svolgere tali compiti per i propri attinenti al po sto del comune politico. La domanda deve essere presentata entro un anno dall'entrata in vigore della legge sul conguaglio degli oneri per determinate prestazioni sociali.6)
 Art. 16
 Pubblicazioni ufficiali
 1
@@ -227,22 +235,13 @@ Autorità cantonali
 1
 Al Servizio sociale cantonale incombe la cura dei rapporti con gli uffici- extracantonali e con i comuni. Esso deve verificare anche i conteggi dei comuni. *
 2
-Il Dipartimento competente2) dà le necessarie istruzioni alle autorità sociali comunali per l'esecuzione della presente legge.
+Il Dipartimento competente7) dà le necessarie istruzioni alle autorità sociali comunali per l'esecuzione della presente legge.
 Art. 18
 Vigilanza governativa
 1
 Il Governo vigila sull'applicazione della presente legge.
-2
-Per un periodo di tempo adeguato esso può negare del tutto o in parte i contributi
-previsti in questa legge a quei comuni che non obbediscono alle istruzioni ricevute,
-previa comminatoria.
-Art. 19
-Consulenza
-1
-Il competente Organo cantonale di assistenza pubblica è a disposizione delle auto rità comunali per consigli.
-
-1)
-2)
+6)
+7)
 
 CSC 546.300
 DEPS
@@ -250,6 +249,16 @@ DEPS
 5
 
 546.250
+2
+
+Per un periodo di tempo adeguato esso può negare del tutto o in parte i contributi
+previsti in questa legge a quei comuni che non obbediscono alle istruzioni ricevute,
+previa comminatoria.
+Art. 19
+Consulenza
+1
+Il competente Organo cantonale di assistenza pubblica è a disposizione delle autorità comunali per consigli.
+
 5. Disposizioni penali *
 Art. 19a *
 Punibilità
@@ -263,14 +272,14 @@ impartite in virtù della presente legge.
 2
 Infrazioni alla presente disposizione sono giudicate dalle autorità penali ordinarie.
 3
-Il diritto di presentare denuncia penale si conforma al Codice di procedura penale 1)
-e alla legislazione d'applicazione cantonale 2).
+Il diritto di presentare denuncia penale si conforma al Codice di procedura penale 8)
+e alla legislazione d'applicazione cantonale9).
 
 6. Disposizioni finali *
 Art. 20
 Esecuzione
 1
-Il Gran Consiglio emana un'ordinanza d'esecuzione. 3)
+Il Gran Consiglio emana un'ordinanza d'esecuzione.10)
 Art. 20a *
 Disposizione transitoria
 1
@@ -282,27 +291,33 @@ La presente legge entra in vigore il 1° gennaio 1979.
 2
 Il fondo pauperile è da sopprimere assegnando i mezzi al conto amministrativo.
 3
-Alla data dell'entrata in vigore della presente legge è abrogata la legge sulla pubbli ca assistenza nel Cantone dei Grigioni del 24 aprile 1955 4).
-4
-Contemporaneamente l'articolo 31bis capoverso 1 della legge del 16 ottobre 1966
-sulle professioni ambulanti e la polizia dei giochi e dei film 5) viene così nuovamente
-formulato:6)
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-6
+Alla data dell'entrata in vigore della presente legge è abrogata la legge sulla pubblica assistenza nel Cantone dei Grigioni del 24 aprile 195511).
+8)
 
 RS 312.0
 CSC 350.100
+10)
 CSC 546.260
+11)
 PDG, 546, con revisione nella RC 1967, 356
+9)
+
+6
+
+546.250
+4
+
+Contemporaneamente l'articolo 31bis capoverso 1 della legge del 16 ottobre 1966
+sulle professioni ambulanti e la polizia dei giochi e dei film12) viene così nuovamente
+formulato:13)
+
+12)
+13)
+
 CSC 935.100
 Le modifiche del diritto previgente non vengono indicate.
+
+7
 
 546.250
 
@@ -346,6 +361,9 @@ Decisione
 18.11.2014
 18.11.2014
 18.11.2014
+01.09.2016
+
+8
 
 Entrata in vigore
 01.01.1979
@@ -386,6 +404,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Elemento
 atto normativo
@@ -426,6 +445,7 @@ Art. 14 cpv. 1, d)
 Art. 14 cpv. 2
 Art. 14 cpv. 3
 Art. 20a
+Art. 5a
 
 Cambiamento
 prima versione
@@ -466,6 +486,7 @@ introduzione
 modifica
 introduzione
 introduzione
+introduzione
 
 Rimando AGS
 2010, 2406
@@ -490,8 +511,7 @@ Rimando AGS
 2014-031
 2014-031
 2014-031
-
-7
+2016-030
 
 546.250
 
@@ -506,6 +526,7 @@ Art. 3
 Art. 4a
 Art. 5
 Art. 5 cpv. 5
+Art. 5a
 Art. 6
 Art. 6 cpv. 3
 Art. 7
@@ -536,8 +557,6 @@ Art. 19a
 Titolo 6.
 Art. 20a
 
-8
-
 Decisione
 03.12.1978
 07.12.2011
@@ -548,6 +567,7 @@ Decisione
 18.11.2014
 12.06.1994
 18.11.2014
+01.09.2016
 12.06.1994
 07.12.2011
 12.06.1994
@@ -588,6 +608,7 @@ Entrata in vigore
 01.01.2016
 01.10.1994
 01.01.2016
+01.01.2017
 01.10.1994
 01.01.2013
 01.10.1994
@@ -628,6 +649,7 @@ revisione totale
 introduzione
 revisione totale
 abrogazione
+introduzione
 revisione totale
 modifica
 abrogazione
@@ -661,6 +683,7 @@ introduzione
 Rimando AGS
 2014-031
 2014-031
+2016-030
 2014-031
 2014-031
 2014-031
@@ -681,3 +704,5 @@ Rimando AGS
 2010, 2406
 2010, 2406
 2014-031
+
+9
