@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "520.100"
 title: "Legge sulla protezione civile"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/105603/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/105610/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20154"
 format: "pdf"
 ---
 
-1.5.4.1
+520.100
+
 Legge
 sulla protezione civile
 (del 26 febbraio 2007)
@@ -38,8 +39,7 @@ Autorità competente per l’applicazione della legge
 Art. 2
 competente per l’applicazione della legge e per lo svolgimento dei compiti conferiti al Cantone
 dalle norme federali e cantonali non delegati ad altre autorità dalla presente legge. Le Autorità di
-1
-protezione civile agiscono in conformità alle direttive federali e cantonali.
+protezione civile agiscono in conformità alle direttive federali e cantonali.1
 2Esso approva ogni quattro anni la pianificazione della protezione civile secondo le modalità
 stabilite nel regolamento.
 Comuni
@@ -55,26 +55,25 @@ Regioni di protezione civile
 Art. 4
 costituita una regione di protezione civile (Regione).
 2La costituzione delle Regioni avviene in accordo con il Cantone, mediante la creazione di
-2
-Consorzi di Comuni secondo le norme sul consorziamento dei Comuni.
+Consorzi di Comuni secondo le norme sul consorziamento dei Comuni.2
 3Il Consiglio di Stato disciplina il contenuto minimo dello statuto.
 Competenze
 a) Regioni
-3
-Art. 5
+Art. 53
 Le Regioni sono competenti per l’assolvimento di tutti i compiti di protezione civile al
 fine di garantire l’intervento in caso di bisogno, segnatamente:
 a) realizzare e gestire secondo la pianificazione cantonale le costruzioni protette, le attrezzature
 speciali e quelle dell’allarme della popolazione;
 b) mettere a disposizione delle autorità competenti i dati, le informazioni e le loro pianificazioni;
+Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+3 Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
 1
-
-Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-3
-Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
 2
 
+1
+
+520.100
 c)
 d)
 e)
@@ -144,7 +143,9 @@ Art. 13
 Le Regioni provvedono alla copertura assicurativa di responsabilità civile e di
 protezione giuridica in favore dei militi e del proprio personale professionale per eventi verificatisi
 nell’esercizio delle loro funzioni.
+2
 
+520.100
 Capitolo IV
 Istruzione
 Durata
@@ -206,38 +207,32 @@ Formazioni d’intervento
 1Il Consiglio di Stato, sentite le Regioni, definisce le formazioni d’intervento.
 Art. 24
 2Esso disciplina le esigenze minime per ogni formazione.
-Reperibilità
 
+3
+
+520.100
+Reperibilità
 Art. 25
 
 Le Regioni garantiscono la costante reperibilità di un responsabile professionale.
-4
 
-Picchetto e indennità
+Picchetto e indennità4
 1Nel caso in cui l’evoluzione della situazione lasci presagire la necessità d’intervento da
 Art. 26
 parte della protezione civile, il Dipartimento e le Regioni istituiscono un servizio di picchetto.
-2Il Consiglio di Stato fissa le indennità per il servizio di picchetto. 5
+2Il Consiglio di Stato fissa le indennità per il servizio di picchetto.5
 Art. 27
 
-6
-
-…
-
+…6
 Capitolo VI
-7
-Materiale di protezione civile e sistemi d’allarme
-8
+Materiale di protezione civile e sistemi d’allarme7
 
-Materiale d’intervento ed equipaggiamento
-9
-Art. 28
-Il Dipartimento, sentite le Regioni, stabilisce il materiale minimo d’intervento di base
+Materiale d’intervento ed equipaggiamento8
+Art. 289 Il Dipartimento, sentite le Regioni, stabilisce il materiale minimo d’intervento di base
 destinato all’equipaggiamento delle organizzazioni di protezione civile e dei rispettivi militi,
 definendone il relativo standard.
 Sistemi d’allarme
-10
-Art. 28a 1I sistemi per allarmare la popolazione forniti dalla Confederazione sono di proprietà
+Art. 28a10 1I sistemi per allarmare la popolazione forniti dalla Confederazione sono di proprietà
 del Cantone.
 2Le Regioni si occupano della gestione dei sistemi d’allarme, curandone la prontezza d’impiego e
 assumendosi i costi d’esercizio e di manutenzione non coperti dal Cantone o dalla
@@ -270,33 +265,27 @@ c) Rifugi obbligatori
 1I proprietari di immobili versano i contributi sostitutivi in luogo dell’edificazione:
 Art. 31
 a) nelle zone di valutazione in cui vi sono posti protetti a sufficienza;
+Nota marginale modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+Cpv. introdotto dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+6 Art. abrogato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+7 Titolo modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+8 Nota marginale modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+9 Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+10 Art. introdotto dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+4
+5
 
 4
 
-Nota marginale modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-Cpv. introdotto dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-6
-Art. abrogato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-7
-Titolo modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-8
-Nota marginale modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-9
-Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-10
-Art. introdotto dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-5
-
+520.100
 b)
 
 per gli edifici ubicati in zone particolarmente minacciate, segnatamente in regioni densamente
 edificate o ad elevato rischio d’incendio;
 c) per gli edifici il cui numero di posti protetti è inferiore a venticinque (equivalenti a 38 locali
-11
-abitabili);
+abitabili);11
 d) per gli ospedali, case per anziani e di cura, in caso di impedimenti tecnici alla realizzazione
-12
-del rifugio secondo le istruzioni federali;
+del rifugio secondo le istruzioni federali;12
 e) per gli edifici privi di interrato.
 2I proprietari di edifici isolati, abitati solo saltuariamente, sono esentati dalla realizzazione dei rifugi
 e dal versamento dei contributi sostitutivi.
@@ -318,9 +307,7 @@ g) Contributi sostitutivi
 Art. 35
 2Il Dipartimento fissa l’ammontare dei contributi.
 h) Fondo contributi sostitutivi
-13 14 1
-Art. 36
-I contributi sostitutivi sono incassati dal Cantone. Essi sono registrati per singolo
+Art. 3613 14 1I contributi sostitutivi sono incassati dal Cantone. Essi sono registrati per singolo
 Comune e vengono gestiti dal Dipartimento mediante lo specifico «Fondo contributi sostitutivi
 PCi».
 2I contributi sostitutivi possono essere utilizzati come segue:
@@ -339,14 +326,10 @@ l’istruzione;
 le pianificazioni e i preparativi;
 –
 l’impiego in caso di catastrofe o di eventi straordinari;
-11
-
 Lett. modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
 Lett. modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-13
-Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-14
-Norma transitoria introdotta dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+13 Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+14 Norma transitoria introdotta dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
 1I contributi sostitutivi incassati dai Comuni fino al 31 dicembre 2011 vengono riversati alle Regioni. Il
 Dipartimento ne stabilisce la modalità ed i termini.
 2Essi vengono gestiti come segue:
@@ -361,8 +344,12 @@ all’equipaggiamento, all’esercizio, alla manutenzione e al rinnovamento dei 
 il rinnovamento dei rifugi privati;
 – secondariamente (al massimo 50%) per altri scopi di protezione civile ai sensi dell’articolo 36
 capoverso 4.
+11
 12
 
+5
+
+520.100
 –
 –
 
@@ -401,7 +388,8 @@ l’equipaggiamento, il rimodernamento e la manutenzione dei rifugi e degli impi
 IV. Tasse
 1Per ogni decisione di esonero dalla costruzione di rifugi obbligatori conformemente
 Art. 41
-alla legislazione federale il Dipartimento percepisce una tassa dell’ammontare massimo di fr. 500.-.
+alla legislazione federale il Dipartimento percepisce una tassa dell’ammontare massimo di fr.
+1’000.–.15
 2Per ogni collaudo la Regione percepisce una tassa dell’ammontare massimo di fr. 500.--.
 3Il Consiglio di Stato fissa l’ammontare delle tasse.
 Capitolo VIII
@@ -412,9 +400,7 @@ Se i provvedimenti prescritti non sono eseguiti, il Dipartimento provvede a spes
 proprietario.
 Art. 43
 
-15
-
-…
+…16
 
 Blocco dei lavori
 Art. 44
@@ -428,9 +414,14 @@ Principio
 Art. 45
 in ragione della relativa competenza.
 15
+16
 
+6
+
+Cpv. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 449.
 Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 472.
 
+520.100
 2Dati gli estremi dello stato di necessità, si applicano i disposti dell’art. 26 della legge sulla
 
 gestione finanziaria dello Stato rispettivamente dell’art. 165 cpv. 3 della legge organica comunale.
@@ -438,7 +429,7 @@ Spese d’intervento
 1Il finanziamento delle spese d’intervento è di principio a carico della Regione sulla
 Art. 46
 quale esso si svolge.
-2In casi eccezionali e in quelli indicati all’art. 20, il Cantone finanzia le spese di intervento.16
+2In casi eccezionali e in quelli indicati all’art. 20, il Cantone finanzia le spese di intervento.17
 Oneri particolari assunti dal Cantone
 Art. 47
 Il Cantone si assume i costi:
@@ -447,8 +438,7 @@ b) dell’acquisto del materiale e dell’equipaggiamento speciali di valenza ca
 Contributi cantonali
 1Il Cantone contribuisce al finanziamento dell’istruzione, nonché del materiale
 Art. 48
-17
-d’intervento e dell’equipaggiamento definiti all’art. 28.
+d’intervento e dell’equipaggiamento definiti all’art. 28.18
 2Il contributo annuale è fissato dal Gran Consiglio ogni quattro anni mediante decreto legislativo.
 Finanziamento delle Regioni
 Art. 49
@@ -464,16 +454,13 @@ Art. 50
 del 10 marzo 1987.
 2Contro la decisione del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
 impugnabili al Tribunale amministrativo; è applicabile la legge sulla procedura amministrativa del
-18
-24 settembre 2013.
+24 settembre 2013.19
 3In deroga ai precedenti capoversi, il Consiglio di Stato decide quale ultima istanza cantonale le
 controversie impugnabili davanti alle autorità federali ai sensi della legge federale.
 4Dichiarato lo stato di necessità, tutte le decisioni sono immediatamente esecutive; i ricorsi non
 hanno effetto sospensivo.
 Responsabilità per danni
-19
-Art. 51
-Il Dipartimento è competente a trattare le pretese per titolo di risarcimento danni a
+Art. 5120 Il Dipartimento è competente a trattare le pretese per titolo di risarcimento danni a
 norma della legislazione federale; è applicabile la legge del 19 aprile 1966 di procedura per le
 cause amministrative.
 Diritto di regresso
@@ -487,20 +474,19 @@ Art. 53
 Le infrazioni alla legislazione federale e cantonale in materia di protezione civile sono
 perseguite:
 a) dal Dipartimento nei casi di multa o ammonimento secondo la legge del 20 aprile 2010 di
-20
-procedura per le contravvenzioni;
+procedura per le contravvenzioni;21
 b) dall’autorità giudiziaria nei casi di pena detentiva o pena pecuniaria.
-16
-
 Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
 Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
-18
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-19
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-20
-Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+19 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+20 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+21 Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 17
+18
+
+7
+
+520.100
 
 Capitolo XII
 Disposizioni finali
@@ -515,10 +501,12 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 55
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne determina la data di entrata in vigore. 21
+2Il Consiglio di Stato ne determina la data di entrata in vigore.22
 
 Pubblicata nel BU 2008, 312.
 
-21
+22
+
+8
 
 Entrata in vigore: 1° luglio 2008 - BU 2008, 312.
