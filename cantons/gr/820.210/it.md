@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.210"
 title: "Energieverordnung des Kantons Graubünden"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/41250/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/41255/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.210
 
 Ordinanza sull'energia del Cantone dei Grigioni (OGE)
-del 12 ottobre 2010 (stato 1 gennaio 2014)
+del 12 ottobre 2010 (stato 1 gennaio 2017)
 
 Decretata dal Governo il 12 ottobre 2010
 
@@ -70,7 +70,7 @@ g)
 Norma SIA 416/1 "Indicatori per le installazioni degli edifici – Misurazioni
 dei locali, unità di riferimento e indicatori per la fisica edile", edizione 2007;
 h) * Foglio d'istruzione SIA 2024 "Condizioni di utilizzo standard per l'energia e le
-installazioni dell'edificio", edizione 2006;
+installazioni dell'edificio", edizione 2015;
 i) * Foglio d'istruzione SIA 2028 "Dati climatici per la fisica edile, l'energia e
 l'impiantistica degli edifici", edizione 2010.
 3
@@ -674,10 +674,12 @@ risanamento delle installazioni di distribuzione del riscaldamento.
 Art. 36
 Funzione di modello
 1
-I nuovi edifici devono raggiungere lo standard MINERGIE P, edizione 2009, oppure uno standard equivalente, nella misura in cui ciò è fattibile dal punto di vista tec nico e sostenibile economicamente.
+I nuovi edifici devono raggiungere lo standard MINERGIE-P oppure uno standard
+equivalente, nella misura in cui ciò è fattibile dal punto di vista tecnico e sostenibile
+economicamente. *
 2
 Le modifiche rilevanti e le costruzioni annesse rilevanti devono raggiungere lo
-standard MINERGIE P, edizione 2009, oppure uno standard equivalente, nella misura tecnicamente fattibile dal punto di vista tecnico e economicamente sostenibile.
+standard MINERGIE oppure uno standard equivalente, nella misura in cui ciò è fattibile dal punto di vista tecnico e sostenibile economicamente. *
 3
 Gli edifici e le installazioni tecniche di proprietà del Cantone vanno gestite e mantenute in modo appropriato dal punto di vista energetico. Il Dipartimento competente
 rilascia le relative istruzioni, in particolare per gli apparecchi da utilizzare, l'illumi nazione e i requisiti energetici al momento dell'acquisto.
@@ -691,128 +693,142 @@ sulla costruzione che tenga conto del consumo energetico e dell'ambiente. Nel va
 Art. 38
 Nuovi edifici con carattere esemplare
 1
-Per nuovi edifici ed edifici sostitutivi con carattere esemplare possono essere versati sussidi conformemente all'articolo 18 della legge, se i seguenti presupposti sono
-soddisfatti:
-a)
-il fabbisogno termico dell'edificio è di almeno il 40 percento inferiore al valo re limite della norma tecnica determinante per i nuovi edifici;
-b)
-l'edificio deve essere dotato di un impianto di ventilazione con sistema di recupero del calore;
-c)
-le esigenze delle norme determinanti relative al consumo di energia elettrica
-all'interno dell'edificio sono soddisfatte;
-d)
-le esigenze delle norme determinanti relative all'ermeticità della superficie di
-tamponamento sono soddisfatte;
+Per nuovi edifici ed edifici sostitutivi possono essere versati sussidi conformemen te all'articolo 18 della legge, se sono soddisfatti lo standard MINERGIE-P oppure
+uno standard equivalente. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+
 15
 
 820.210
-e)
-
-per i riscaldamenti ad aria calda il fabbisogno di calore specifico ammonta ad
-al massimo 10 W/m² di superficie di riferimento energetico.
-
 Art. 39
 Superficie di tamponamento
 1
 I sussidi conformemente all'articolo 19 della legge possono essere versati se il risanamento termotecnico della superficie di tamponamento avviene nell'ambito di un
-risanamento totale.
+risanamento parziale o totale. *
 2
-È dato un risanamento totale quando tutte e tre le superfici principali di un edificio
-(facciata, finestre, tetto/solaio) vengono rinnovate contemporaneamente e se soddisfano le esigenze energetiche conformemente all'allegato 10.
-Art. 40
-Installazioni tecniche
-1
-Tra le installazioni tecniche per il riscaldamento di locali e per l'acqua calda sanitaria aventi diritto a sussidi conformemente agli articoli 20 e 22 della legge, rientrano
-in particolare le pompe termiche e i riscaldamenti a legna. Gli impianti termo-fotovoltaici e gli scaldaacqua a pompa di calore sottostanno a una regolamentazione particolare.
-2
-Nel caso di impianti per la produzione del calore, solo il sistema di riscaldamento
-principale ha diritto a sussidi. La potenza termica va fornita con almeno il 75 percento di energia rinnovabile.
+Hanno diritto a sussidi componenti edili della superficie di tamponamento termico,
+per le quali è richiesto in particolare che soddisfino i requisiti energetici conformemente all'allegato 10. Le finestre hanno diritto a sussidi soltanto se viene risanata
+contemporaneamente la superficie circostante della facciata o del tetto. *
 3
-Quali misure per l'incremento dell'efficienza energetica valgono in particolare
-l'installazione o la sostituzione di un impianto di aerazione controllata.
+Per risanamenti completi il Cantone può concedere un bonus sul sussidio. È dato
+un risanamento totale quando tutte e tre le superfici principali di un edificio (facciata, finestre, tetto/solaio) vengono rinnovate contemporaneamente e soddisfano le
+condizioni di promozione. *
 4
-Possono essere versati sussidi a condizione che due delle tre superfici principali
-(facciata, finestre, tetto/solaio) dell'edificio in questione raggiungano i requisiti conformemente all'allegato 11.
+Quale condizione per il versamento di sussidi promozionali può essere richiesto un
+certificato energetico cantonale degli edifici con rapporto di consulenza (CECE
+Plus). *
+Art. 40
+Pompe di calore, riscaldamenti a legna e impianti solari termici *
+1
+Tra le installazioni tecniche aventi diritto a sussidi conformemente agli articoli 20 e
+22 della legge rientrano impianti per il riscaldamento di locali e per l'acqua calda sanitaria in edifici esistenti, come in particolare pompe termiche, riscaldamenti a legna
+e impianti solari termici. Per reti di teleriscaldamento valgono le prescrizioni previ ste dall'articolo 41. *
+2
+Nel caso di impianti per la produzione di calore, solo il sistema di riscaldamento
+principale ha diritto a sussidi. La quantità di calore deve essere prodotta per almeno
+il 75 percento con energia rinnovabile e deve essere sostituito un riscaldamento a
+olio, a gas naturale oppure a resistenza elettrica. *
+3
+Per le installazioni ex novo di sistemi di distribuzione del calore possono essere
+versati sussidi supplementari, se queste avvengono contemporaneamente all'installazione di impianti per la produzione di calore aventi diritto a sussidi. *
+4
+Per impianti solari termici per la produzione di acqua calda sanitaria e per supporto
+al riscaldamento possono essere versati sussidi, se si tratta di un'installazione ex
+novo di un impianto avente una potenza termica nominale del collettore di almeno
+2 kW o di un ampliamento dell'impianto, la cui potenza termica nominale supplementare del collettore ammonta ad almeno 2 kW. *
 5
-Quale condizione per il versamento di sussidi promozionali può essere richiesta
-una comprova della garanzia della qualità. Per impianti con una potenza termica su periore ai 70 kW può essere richiesta una gestione della qualità supplementare.
+Possono beneficiare di sostegno solo impianti che corrispondono allo stato della
+tecnica. Quale condizione per il versamento di sussidi promozionali può essere richiesta una comprova della garanzia della qualità. Per impianti con una potenza termica superiore ai 70 kW può essere richiesta una gestione della qualità supplementa re. *
+
+16
+
+820.210
 Art. 40a *
 Pompe di calore aria/acqua
 1
 Per pompe di calore aria/acqua possono essere versati sussidi se sono adempite le
 condizioni conformemente all'articolo 40 e se gli impianti vengono realizzati in
-un'ubicazione con una temperatura media annua superiore ai 7,3 °C.
+un'ubicazione con una temperatura media annua superiore ai 7,3 °C. Il requisito supplementare concernente la temperatura media annua nell'ubicazione non vale per
+pompe di calore aria/acqua a funzionamento bivalente. *
 2
-La temperatura media annua viene calcolata conformemente al capoverso 1 secondo la norma SIA 381/3 e sulla base dei dati meteorologici secondo il foglio d'istruzione SIA 2028 (edizione 2010). Se la pompa di calore aria/acqua si trova in uno dei
-comuni elencati nell'appendice 12, il richiedente può essere esonerato dall'obbligo di
-dimostrare la temperatura media annua.
-
-16
-
-820.210
+Per la temperatura media annua secondo il capoverso 1 sono determinanti i dati
+meteo dell'Ufficio federale di meteorologia e climatologia (Meteo Svizzera), record
+Tnorm8110. *
 Art. 40b *
-Impianti bivalenti
-1
-Per pompe di calore aria/acqua a funzionamento bivalente possono essere versati
-sussidi se sono adempite le condizioni conformemente all'articolo 40 e se gli impianti mostrano un'elevata efficienza energetica.
-2
-Il sussidio promozionale viene calcolato in base alla quantità di calore generata
-dalla pompa.
+
+…
+
 Art. 41 *
 Rete di teleriscaldamento
 1
-Alle condizioni dell'articolo 40 possono essere versati sussidi a una rete di teleriscaldamento e ai relativi allacciamenti. Se l'allacciamento avviene nel corso della
-costruzione o dell'ampliamento di una rete di teleriscaldamento, vengono meno i requisiti dell'articolo 40 capoverso 4.
+Sussidi secondo gli articoli 20 e 22 della legge possono essere versati per la nuova
+costruzione o l'ampliamento di reti di teleriscaldamento (installazione per la produzione di calore e rete di riscaldamento), se il calore distribuito viene impiegato per il
+riscaldamento di locali e per la produzione di acqua calda sanitaria in edifici esistenti. *
 2
-Una rete di teleriscaldamento ha diritto a sussidi se l'installazione per la produzione
-del calore fornisce una potenza termica di almeno 70 kW, di cui una quota pari ad almeno il 75 per cento viene coperta con energie rinnovabili.
+Le reti di teleriscaldamento hanno diritto a sussidi se l'impianto per la produzione
+del calore fornisce una potenza termica di almeno 70 kW e la quantità di calore viene prodotta per almeno il 75 percento con energie rinnovabili. Se la rete di teleriscaldamento viene alimentata tramite calore residuo di termovalorizzazione, affinché
+possano essere versati sussidi la quantità di calore deve essere prodotta per almeno il
+50 percento con energie rinnovabili. *
 3
-Se la rete di teleriscaldamento viene alimentata tramite calore residuo di termovalorizzazione, affinché possano essere versati sussidi la potenza termica deve essere
-coperta per almeno il 50 percento con energie rinnovabili.
+Per il calcolo della potenza termica secondo il capoverso 2 è determinante il consumo di calore degli edifici esistenti nei quali grazie all'allacciamento alla rete di tele riscaldamento vengono sostituiti riscaldamenti a olio, a gas naturale oppure a resistenza elettrica esistenti. *
 4
-Per il calcolo della potenza termica è determinante unicamente il consumo di calore degli edifici esistenti.
+Per allacciamenti a reti di teleriscaldamento in funzione possono essere versati sussidi se in tal modo vengono sostituiti riscaldamenti a olio, a gas naturale oppure a resistenza elettrica esistenti e non si verifica un ampliamento di reti di teleriscalda mento ai sensi del capoverso 1. *
+5
+Possono beneficiare di sostegno solo impianti che corrispondono allo stato della
+tecnica. Quale condizione per il versamento di sussidi promozionali può essere richiesta una comprova della garanzia della qualità e una gestione della qualità supplementare. *
+
+17
+
+820.210
 Art. 42
-Edifici e impianti tecnici esistenti
+Impianti di aerazione controllata *
 1
-Per quanto riguarda il diritto a sussidi, gli edifici e gli impianti tecnici sono considerati esistenti se sono stati realizzati oltre cinque anni prima.
+Quale misura volta ad aumentare l'efficienza energetica conformemente all'articolo 20 della legge è considerata in particolare l'installazione ex novo di un impianto di
+areazione controllata con immissione d'aria, aspirazione d'aria e recupero del calore
+in un edificio esistente. Possono beneficiare di sostegno solo impianti che corrispondono allo stato della tecnica. *
 Art. 43
-Impianti termo-fotovoltaici e scaldaacqua a pompa di calore
+Edifici e impianti tecnici esistenti *
 1
-Possono essere versati sussidi conformemente all'articolo 20 della legge a impianti
-termo-fotovoltaici e a scaldaacqua a pompa di calore per la produzione di acqua calda sanitaria e per supporto al riscaldamento, indipendentemente dalla qualità energetica dell'edificio in questione.
+Per quanto riguarda la determinazione del diritto a sussidi, gli edifici e gli impianti
+tecnici sono considerati esistenti se sono stati realizzati oltre cinque anni prima. *
 2
-La superficie assorbente di impianti termo-fotovoltaici deve ammontare ad almeno
-4 m². Essa non può oltrepassare il 7 percento della superficie di riferimento energetico.
+Sussidi conformemente all'articolo 19 della legge vengono versati solo per provvedimenti a edifici o parti di edifici esistenti la cui realizzazione è stata autorizzata pri ma dell'anno 2000 (anno di rilascio della licenza edilizia). *
 3
-Quale condizione per il versamento di sussidi promozionali può essere richiesta
-una comprova della garanzia della qualità.
+…*
 Art. 44
 Miglioramenti dell'indice di utilizzazione
 1
 I sussidi per provvedimenti a impianti in processi artigianali e industriali conformemente all'articolo 21 della legge possono essere versati a condizione che l'indice di
 utilizzazione venga aumentato del 25 percento tramite miglioramenti tecnici.
-
-17
-
-820.210
 Art. 45
 Limiti contributivi
 1
 Conformemente all'articolo 18 della legge, ai nuovi edifici con carattere esemplare
 vengono versati sussidi fino a 100 000 franchi.
 2
-Conformemente all'articolo 19 della legge, per misure che interessano la superficie
-di tamponamento vengono versati sussidi fino a 100 000 franchi.
+Conformemente all'articolo 19 della legge, per provvedimenti che interessano la
+superficie di tamponamento vengono versati sussidi fino a 200 000 franchi (compreso un eventuale bonus per risanamento completo). *
 3
-Conformemente agli articoli 20 e 22 della legge vengono versati i seguenti sussidi:
-a)
-per misure a impianti tecnici, fino a 200 000 franchi;
-b)
-per impianti termo-fotovoltaici e per scaldaacqua a pompa di calore, fino a
-50 000 franchi;
-c) * per reti di teleriscaldamento, fino a 200 000 franchi.
+Conformemente agli articoli 20 e 22 della legge vengono versati i seguenti sussidi
+per misure a impianti tecnici in edifici: *
+a) * per riscaldamenti a legna e pompe di calore fino a 200 000 franchi (compreso
+un eventuale sussidio supplementare per il sistema di distribuzione del calore);
+b) * per impianti solari termici fino a 50 000 franchi;
+c) * per reti di teleriscaldamento fino a 200 000 franchi per la rete di riscaldamento;
+d) * per allacciamenti a una rete di teleriscaldamento in funzione fino a
+100 000 franchi (compreso un eventuale sussidio supplementare per il sistema
+di distribuzione del calore);
+e) * per impianti di aerazione controllata fino a 100 000 franchi.
 4
 Conformemente all'articolo 21 della legge, ai miglioramenti dell'indice di utilizzazione vengono versati sussidi fino a 100 000 franchi.
+
+18
+
+820.210
 Art. 45a *
 Effetto delle misure promosse sulla riduzione del CO2
 1
@@ -820,6 +836,8 @@ Se una misura promossa finanziariamente dal Cantone permette di conseguire un
 effetto sotto forma di riduzione delle emissioni di CO2, il Cantone fa valere nei confronti della Confederazione questo effetto di riduzione del CO2 per il calcolo dei
 contributi globali. L'effetto di riduzione del CO2 non può essere suddiviso o ceduto
 ad altre organizzazioni.
+2
+Le imprese esentate dalla tassa sul CO2 secondo quanto previsto dalla legge fede rale sulla riduzione delle emissioni di CO21) non hanno diritto a sussidi promozionali, se si tratta di programmi di promozione che vengono cofinanziati dalla Confederazione mediante contributi globali. *
 Art. 46
 Disposizioni esecutive
 1
@@ -838,9 +856,6 @@ Esso su richiesta consiglia i comuni nell'esecuzione delle disposizioni sull'ene
 nell'istituzione e nella gestione di centri regionali di consulenza energetica nonché in
 questioni energetiche generali.
 
-18
-
-820.210
 4. Esecuzione
 Art. 48
 Competenze
@@ -853,6 +868,14 @@ ed emana delle disposizioni secondo l'articolo 14 della legge, nella misura in c
 sia stato stabilito altrimenti. *
 3
 La competenza per l'esecuzione di procedure secondo il titolo 5. della legge, segnatamente per il perseguimento e il giudizio di contravvenzioni, spetta in affari cantonali all'Ufficio dell'energia e dei trasporti. *
+
+1)
+
+RS 641.71
+
+19
+
+820.210
 Art. 49
 Contenuto della domanda di costruzione
 1
@@ -888,10 +911,6 @@ Art. 52
 Delega di compiti esecutivi a privati
 1
 Gli incarichi del Cantone a terzi allo scopo di delegare compiti esecutivi, in particolare nei settori del monitoraggio energetico, dell'esame di domande di promozione, della consulenza energetica, nonché della formazione e del perfezionamento professionale, vengono distribuiti dall'Ufficio dell'energia e dei trasporti.
-
-19
-
-820.210
 Art. 53
 Entrata in vigore
 1
@@ -915,6 +934,51 @@ Decisione
 17.12.2013
 17.12.2013
 17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
 
 Entrata in vigore
 01.01.2011
@@ -929,6 +993,51 @@ Entrata in vigore
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -943,6 +1052,51 @@ Art. 45 cpv. 3, c)
 Art. 45a
 Art. 48 cpv. 2
 Art. 48 cpv. 3
+Art. 3 cpv. 2, h)
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 38 cpv. 1
+Art. 38 cpv. 1, a)
+Art. 38 cpv. 1, b)
+Art. 38 cpv. 1, c)
+Art. 38 cpv. 1, d)
+Art. 38 cpv. 1, e)
+Art. 39 cpv. 1
+Art. 39 cpv. 2
+Art. 39 cpv. 3
+Art. 39 cpv. 4
+Art. 40
+Art. 40 cpv. 1
+Art. 40 cpv. 2
+Art. 40 cpv. 3
+Art. 40 cpv. 4
+Art. 40 cpv. 5
+Art. 40a cpv. 1
+Art. 40a cpv. 2
+Art. 40b
+Art. 41 cpv. 1
+Art. 41 cpv. 2
+Art. 41 cpv. 3
+Art. 41 cpv. 4
+Art. 41 cpv. 5
+Art. 42
+Art. 42 cpv. 1
+Art. 43
+Art. 43 cpv. 1
+Art. 43 cpv. 2
+Art. 43 cpv. 3
+Art. 45 cpv. 2
+Art. 45 cpv. 3
+Art. 45 cpv. 3, a)
+Art. 45 cpv. 3, b)
+Art. 45 cpv. 3, c)
+Art. 45 cpv. 3, d)
+Art. 45 cpv. 3, e)
+Art. 45a cpv. 2
+Allegato 05
+Allegato 10
+Allegato 11
+Allegato 12
 
 Cambiamento
 prima versione
@@ -957,9 +1111,98 @@ modifica
 introduzione
 modifica
 introduzione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+contenuto modificato
+contenuto modificato
+abrogazione
+abrogazione
 
 Rimando AGS
--
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
 
 21
 
@@ -970,15 +1213,60 @@ Elemento
 atto normativo
 Art. 3 cpv. 2, d)
 Art. 3 cpv. 2, h)
+Art. 3 cpv. 2, h)
 Art. 3 cpv. 2, i)
 Art. 27 cpv. 1
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 38 cpv. 1
+Art. 38 cpv. 1, a)
+Art. 38 cpv. 1, b)
+Art. 38 cpv. 1, c)
+Art. 38 cpv. 1, d)
+Art. 38 cpv. 1, e)
+Art. 39 cpv. 1
+Art. 39 cpv. 2
+Art. 39 cpv. 3
+Art. 39 cpv. 4
+Art. 40
+Art. 40 cpv. 1
+Art. 40 cpv. 2
+Art. 40 cpv. 3
+Art. 40 cpv. 4
+Art. 40 cpv. 5
 Art. 40a
+Art. 40a cpv. 1
+Art. 40a cpv. 2
+Art. 40b
 Art. 40b
 Art. 41
+Art. 41 cpv. 1
+Art. 41 cpv. 2
+Art. 41 cpv. 3
+Art. 41 cpv. 4
+Art. 41 cpv. 5
+Art. 42
+Art. 42 cpv. 1
+Art. 43
+Art. 43 cpv. 1
+Art. 43 cpv. 2
+Art. 43 cpv. 3
+Art. 45 cpv. 2
+Art. 45 cpv. 3
+Art. 45 cpv. 3, a)
+Art. 45 cpv. 3, b)
 Art. 45 cpv. 3, c)
+Art. 45 cpv. 3, c)
+Art. 45 cpv. 3, d)
+Art. 45 cpv. 3, e)
 Art. 45a
+Art. 45a cpv. 2
 Art. 48 cpv. 2
 Art. 48 cpv. 3
+Allegato 05
+Allegato 10
+Allegato 11
+Allegato 12
 
 22
 
@@ -986,29 +1274,119 @@ Decisione
 12.10.2010
 17.12.2013
 17.12.2013
+25.10.2016
 17.12.2013
 17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+17.12.2013
+25.10.2016
+25.10.2016
+17.12.2013
+25.10.2016
+17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
+17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+17.12.2013
+25.10.2016
 17.12.2013
 17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
+25.10.2016
+25.10.2016
+25.10.2016
+25.10.2016
 
 Entrata in vigore
 01.01.2011
 01.01.2014
 01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Cambiamento
 prima versione
@@ -1016,16 +1394,105 @@ abrogazione
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
 introduzione
 introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+abrogazione
 revisione totale
 modifica
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 introduzione
 modifica
 introduzione
+contenuto modificato
+contenuto modificato
+abrogazione
+abrogazione
 
 Rimando AGS
--
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
 
 820.210-A1
 
@@ -1396,88 +1863,30 @@ Piscine coperte
 
 820.210-A5
 
-Appendice 5: Stazioni climatologiche alle quali i singoli
+Allegato 5: Stazioni climatologiche alle quali i singoli
 comuni devono fare riferimento per la comprova del
 sistema (art. 7 OGE)
-(stato 1° gennaio 2014)
-
-I comuni del Cantone dei Grigioni sono assegnati a una delle 6 stazioni climatologiche (Coira, Davos, Disentis, Samedan, Scuol e Robbia) I dati climatici delle singole
-stazioni sono contenuti nel promemoria SIA 2028 "Dati climatici per la fisica edile,
-l'energia e l'impiantistica degli edifici", edizione 2010.
-
-Comune/Luogo
+(Stato 1° gennaio 2017)
+I comuni del Cantone dei Grigioni sono assegnati a una delle 6 stazioni climatologiche (Coira, Davos, Disentis, Samedan, Scuol e Robbia). I dati climatici delle singole
+stazioni sono contenuti nel foglio d'istruzioni SIA 2028 "Dati climatici per la fisica
+della costruzione, per l'energia e per l'impiantistica negli edifici", edizione 2010.
+Comune
 
 Stazione
 
-Comune/Luogo
+Comune
 
 Stazione
 
-Almens
-
-Coira
-
-Brusio
-
-Robbia
-
-Alvaneu
+Albula/Alvra
 
 Davos
-
-Buseno
-
-Robbia
-
-Alvaschein
-
-Davos
-
-Cama
-
-Robbia
-
-Andeer
-
-Davos
-
-Castaneda
-
-Robbia
-
-Andiast
-
-Disentis
-
-Casti-Wergenstein
-
-Davos
-
-Ardez
-
-Scuol
-
-Cauco
-
-Robbia
-
-Arosa
-
-Davos
-
-Cazis
-
-Coira
-
-Arvigo
-
-Robbia
 
 Celerina/Schlarigna
 
 Samedan
 
-Avers
+Andeer
 
 Davos
 
@@ -1485,87 +1894,79 @@ Coira
 
 Coira
 
-Bergün/Bravuogn
+Andiast
 
-Davos
+Disentis
 
 Churwalden
 
 Davos
 
-Bever
+Arosa
 
-Samedan
+Davos
 
 Conters i.P.
 
 Davos
 
-Bivio
-
-Davos
-
-Cunter
-
-Davos
-
-Bonaduz
-
-Coira
+Avers
 
 Davos
 
 Davos
 
-Braggio
+Davos
 
-Robbia
+Bergün/Bravuogn
+
+Davos
 
 Disentis/Mustér
 
 Disentis
 
-Bregaglia
+Bever
 
-Robbia
+Samedan
 
 Domat/Ems
 
 Coira
 
-Breil/Brigels
+Bonaduz
 
-Disentis
+Coira
+
+Domleschg
+
+Coira
+
+Bregaglia
+
+Robbia
 
 Donat
 
 Davos
 
-1
+Breil/Brigels
 
-820.210-A5
-
-Comune/Luogo
-
-Stazione
-
-Comune/Luogo
-
-Stazione
-
-Brienz/Brinzauls
-
-Davos
+Disentis
 
 Falera
 
 Disentis
 
+Brusio
+
+Robbia
+
 Felsberg
 
 Coira
 
-Leggia
+Buseno
 
 Robbia
 
@@ -1573,15 +1974,15 @@ Ferrera
 
 Davos
 
-Lohn
+Calanca
 
-Davos
+Robbia
 
 Fideris
 
 Coira
 
-Lostallo
+Cama
 
 Robbia
 
@@ -1589,83 +1990,49 @@ Filisur
 
 Davos
 
-Lumnezia
+Castaneda
 
-Disentis
+Robbia
 
 Fläsch
 
 Coira
 
-Luzein
+Casti-Wergenstein
 
-Coira
+Davos
 
 Flerden
 
 Coira
 
-Madulain
+Cazis
 
-Samedan
+Coira
 
 Flims
 
 Disentis
+1
 
-Maienfeld
+820.210-A5
+Comune
 
-Coira
+Stazione
 
-Ftan
+Comune
 
-Scuol
-
-Maladers
-
-Coira
+Stazione
 
 Furna
 
 Coira
 
-Malans
-
-Coira
-
-Fürstenau
-
-Coira
-
-Marmorera
-
-Davos
-
-Grono
-
-Robbia
-
-Masein
-
-Coira
-
-Grüsch
-
-Coira
-
-Mathon
-
-Davos
-
-Guarda
-
-Scuol
-
 Medel/Lucmagn
 
 Disentis
 
-Haldenstein
+Fürstenau
 
 Coira
 
@@ -1673,35 +2040,59 @@ Mesocco
 
 Robbia
 
+Grono
+
+Robbia
+
+Mutten
+
+Davos
+
+Grüsch
+
+Chur
+
+Nufenen
+
+Davos
+
+Haldenstein
+
+Coira
+
+Obersaxen Mundaun
+
+Disentis
+
 Hinterrhein
 
 Davos
 
-Mon
+Pontresina
 
-Davos
+Samedan
 
 Ilanz/Glion
 
 Disentis
 
-Mulegns
+Poschiavo
 
-Davos
+Robbia
 
 Jenaz
 
 Coira
 
-Mundaun
+Rhäzüns
 
-Disentis
+Coira
 
 Jenins
 
 Coira
 
-Mutten
+Rongellen
 
 Davos
 
@@ -1709,115 +2100,19 @@ Klosters-Serneus
 
 Davos
 
-Nufenen
+Rossa
 
-Davos
+Robbia
 
 Küblis
 
 Davos
 
-Obersaxen
-
-Disentis
-
-Laax
-
-Disentis
-
-Paspels
-
-Coira
-
-Landquart
-
-Coira
-
-Pontresina
-
-Samedan
-
-Lantsch/Lenz
-
-Davos
-
-Poschiavo
-
-Robbia
-
-Lavin
-
-Scuol
-
-Pratval
-
-Coira
-
-2
-
-820.210-A5
-
-Comune/Luogo
-
-Stazione
-
-Comune/Luogo
-
-Stazione
-
-La Punt Chamuesch
-
-Samedan
-
-Schmitten
-
-Davos
-
-Rhäzüns
-
-Coira
-
-Scuol
-
-Scuol
-
-Riom-Parsonz
-
-Davos
-
-Seewis i.P.
-
-Coira
-
-Rodels
-
-Coira
-
-Selma
-
-Robbia
-
-Rongellen
-
-Davos
-
-Sent
-
-Scuol
-
-Rossa
-
-Robbia
-
-Sils i.D.
-
-Coira
-
 Rothenbrunnen
 
 Coira
 
-Sils i.E./Segl
+La Punt Chamues-ch
 
 Samedan
 
@@ -1825,119 +2120,63 @@ Roveredo
 
 Robbia
 
-Silvaplana
-
-Samedan
-
-San Vittore
-
-Robbia
-
-Soazza
-
-Robbia
-
-St. Antönien
-
-Davos
-
-Splügen
-
-Davos
-
-St. Martin
+Laax
 
 Disentis
-
-Stierva
-
-Davos
-
-St. Moritz
-
-Samedan
-
-Sufers
-
-Davos
-
-Sta. Maria i.C.
-
-Robbia
-
-Sumvitg
-
-Disentis
-
-Saas i.P.
-
-Davos
-
-Sur
-
-Davos
 
 Safiental
 
 Disentis
 
-Surava
+Landquart
 
-Davos
+Coira
 
 Sagogn
 
 Disentis
 
-Susch
-
-Scuol
-
-Salouf
+Lantsch/Lenz
 
 Davos
 
-Tamins
-
-Coira
-
 Samedan
 
 Samedan
 
-Tarasp
+Leggia
 
-Scuol
+Robbia
 
 Samnaun
 
 Scuol
 
-Thusis
-
-Coira
-
-Savognin
+Lohn
 
 Davos
 
-Tiefencastel
+San Vittore
 
-Davos
+Robbia
+
+Lostallo
+
+Robbia
 
 S-chanf
 
 Samedan
 
-Tinizong-Rona
+Lumnezia
 
-Davos
+Disentis
 
 Scharans
 
 Coira
 
-Tomils
+Luzein
 
 Coira
 
@@ -1945,51 +2184,74 @@ Schiers
 
 Coira
 
-Trimmis
+Madulain
 
-Coira
+Samedan
 
 Schluein
 
 Disentis
 
-Trin
-
-Disentis
-
-Trun
-
-Disentis
-
-Valsot
-
-Scuol
-
-3
-
-820.210-A5
-
-Comune/Luogo
-
-Stazione
-
-Comune/Luogo
-
-Stazione
-
-Tschappina
+Maienfeld
 
 Coira
 
-Vaz/Obervaz
+Schmitten
 
 Davos
 
-TschiertschenPraden
+Maladers
+
+Coira
+
+Scuol
+
+Scuol
+
+Malans
+
+Coira
+
+Seewis i.P.
+
+Coira
+
+Masein
+
+Coira
+
+Sils i.D.
+
+Coira
+
+Mathon
 
 Davos
 
-Verdabbio
+Sils i.E./Segl
+
+Samedan
+
+2
+
+820.210-A5
+Comune
+
+Stazione
+
+Comune
+
+Stazione
+
+Silvaplana
+
+Samedan
+
+Tschiertschen-Praden
+
+Davos
+
+Soazza
 
 Robbia
 
@@ -1997,11 +2259,71 @@ Tujetsch
 
 Disentis
 
+Splügen
+
+Davos
+
+Untervaz
+
+Coira
+
+St. Moritz
+
+Samedan
+
+Urmein
+
+Coira
+
+Sta. Maria i.C.
+
+Robbia
+
+Val Müstair
+
+Scuol
+
+Sufers
+
+Davos
+
+Vals
+
+Disentis
+
+Sumvitg
+
+Disentis
+
+Valsot
+
+Scuol
+
+Surses
+
+Davos
+
+Vaz/Obervaz
+
+Davos
+
+Tamins
+
+Coira
+
+Verdabbio
+
+Robbia
+
+Thusis
+
+Coira
+
 Waltensburg/Vuorz
 
 Disentis
 
-Untervaz
+Trimmis
 
 Coira
 
@@ -2009,31 +2331,31 @@ Zernez
 
 Scuol
 
-Urmein
+Trin
 
-Coira
+Disentis
 
 Zillis-Reischen
 
 Davos
 
-Val Müstair
+Trun
 
-Scuol
+Disentis
 
 Zizers
 
 Coira
 
-Vals
+Tschappina
 
-Disentis
+Coira
 
 Zuoz
 
 Samedan
 
-4
+3
 
 820.210-A6
 
@@ -2229,19 +2551,20 @@ fino a λ ≤ 0,05 W/mK
 
 820.210-A10
 
-Appendice 10: Valori limite dei coefficienti di trasmissione
+Allegato 10: Valori limite dei coefficienti di trasmissione
 termica U per sussidi promozionali alla superficie di
 tamponamento (art. 39 OGE)
-(stato 1° gennaio 2014)
+(Stato 1° gennaio 2017)
 
-Valori limite U li in W/m2K
-Elemento involucro
+Valori limite Uli in W/m2K
+Elemento dell'involucro esterno o interrati a meno di locali non riscaldati o inter2m
+rati a più di 2 m
 contro
-
-esterno o interrati a meno
-di 2 m
-
-locali non riscaldati o interrati a più di 2 m
+elementi
+Elementi opachi
+- tetto, soffitto
+- muro, pavimento
+Finestre, Uvetro
 
 0,20
 0,20
@@ -2253,168 +2576,10 @@ locali non riscaldati o interrati a più di 2 m
 
 0,70
 
-elementi
-Elementi opachi
--
-
-tetto, soffitto
-muro, pavimento
-
-Finestre, U vetro
-
-1
-
-820.210-A11
-
-Appendice 11: Valori limite dei coefficienti di trasmissione
-termica U per sussidi promozionali a impianti tecnici
-(art. 40 OGE)
-(stato 1° gennaio 2014)
-
-Valori limite U li in W/m2K
-Elemento involucro
-contro
-
-esterno o interrati a meno
-di 2 m
-
-locali non riscaldati o interrati a più di 2 m
-
-0,30
-0,30
-
-0,40
-0,40
-
-1,20
-
-1,20
-
-elementi
-Elementi opachi
--
-
-tetto, soffitto
-muro, pavimento
-
-Finestre, U vetro
-
-1
-
-820.210-A12
-
-Appendice 12: Comuni con una temperatura media annua
-superiore ai 7,3° C (art. 40a OGE)
-(stato 1° gennaio 2014)
-
-Calcolata conformemente alla norma SIA 381/3 e sulla base dei dati meteorologici
-secondo il Foglio d'istruzione SIA 2028 (edizione 2010).
-Almens
-
-Fläsch
-
-Masein
-
-Schluein
-
-Arvigo
-
-Fürstenau
-
-Mesocco
-
-Selma
-
-Bonaduz
-
-Grono
-
-Paspels
-
-Sils i.D.
-
-Bregalia
-
-Grüsch
-
-Poschiavo
-
-Soazza
-
-Brusio
-
-Haldenstein
-
-Pratval
-
-Sta. Maria i.C.
-
-Buseno
-
-Jenaz
-
-Rhäzüns
-
-Tamins
-
-Cama
-
-Jenins
-
-Rodels
-
-Thusis
-
-Castaneda
-
-Landquart
-
-Rossa
-
-Tomils
-
-Cauco
-
-Leggia
-
-Rothenbrunnen
-
-Trimmis
-
-Cazis
-
-Lostallo
-
-Roveredo
-
-Untervaz
-
-Chur
-
-Luzein
-
-Sagogn
-
-Verdabbio
-
-Domat/Ems
-
-Maienfeld
-
-San Vittore
-
-Zizers
-
-Felsberg
-
-Maladers
-
-Scharans
-
-Fideris
-
-Malans
-
-Schiers
+Distanziatore in plastica o
+acciaio inossidabile
+
+Distanziatore in plastica o
+acciaio inossidabile
 
 1

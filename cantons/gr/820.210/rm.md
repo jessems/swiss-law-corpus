@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.210"
 title: "Energieverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/41250/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/41255/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.210
 
 Ordinaziun d'energia dal chantun Grischun (OEG)
-dals 12-10-2010 (versiun dals 01-01-2014)
+dals 12-10-2010 (versiun dals 01-01-2017)
 
 concludida da la regenza ils 12 d'october 2010
 
@@ -79,7 +79,7 @@ norma SIA 416/1 "Indicaturs per la tecnica d'edifizis – mesiraziuns da parts
 d'edifizis, grondezzas da referiment ed indicaturs per la fisica da
 construcziun", ediziun 2007;
 h) * fegl d'infurmaziun 2024 SIA "Cundiziuns d'utilisaziun da standard per la
-tecnica d'energia e d'edifizis", ediziun 2006;
+tecnica d'energia e d'edifizis", ediziun 2015;
 i) * fegl d'infurmaziun 2028 SIA "Datas climatologicas per la fisica da
 construcziun sco er per la tecnica d'energia e d'edifizis", ediziun 2010.
 3
@@ -779,13 +779,13 @@ ubain sch'il sistem da reparter la chalur en chasas da pliras famiglias vegn san
 Art. 36
 Funcziun d'exempel
 1
-Edifizis novs ston ademplir il standard da MINERGIE-P, ediziun 2009, ubain in
-standard cumparegliabel, uschenavant che quai è tecnicamain realisabel ed
-economicamain supportabel.
+Edifizis novs ston ademplir il standard da MINERGIE-P ubain in standard
+cumparegliabel, uschenavant che quai è tecnicamain realisabel ed economicamain
+supportabel. *
 2
 Renovaziuns fundamentalas e construcziuns annexas considerablas ston ademplir il
-standard da MINERGIE-P, ediziun 2009, ubain in standard cumparegliabel,
-uschenavant che quai è tecnicamain realisabel ed economicamain supportabel.
+standard da MINERGIE ubain in standard cumparegliabel, uschenavant che quai è
+tecnicamain realisabel ed economicamain supportabel. *
 3
 Ils edifizis e stabiliments tecnics dal chantun ston vegnir administrads e
 mantegnids en moda cumpetenta areguard l'energia. Il departament cumpetent
@@ -807,123 +807,136 @@ ina valitaziun correspundenta.
 Art. 38
 Edifizis novs che han in caracter exemplaric
 1
-Ad edifizis novs ed ad edifizis cumpensatorics novs che han in caracter exemplaric
-pon vegnir pajadas contribuziuns tenor l'artitgel 18 da la lescha, sche las suandantas
-premissas èn ademplidas:
-a)
-il basegn da chalur da stgaudar da l'edifizi è almain 40 pertschient sut la limita
-da la norma spezialisada decisiva tar edifizis novs;
-b)
-l'edifizi è equipà cun in indriz da ventilaziun effizient che recuperescha la
-chalur;
-c)
-las pretensiuns da la norma spezialisada decisiva al consum d'energia electrica
-en l'edifizi vegnan ademplidas;
-d)
-las pretensiuns da la norma spezialisada decisiva a l'ermeticitad dals mirs
-exteriurs da l'edifizi vegnan ademplidas;
-e)
-il basegn specific da prestaziun termica importa tar stgaudaments sin basa
-d'aria maximalmain 10 W/m² da la surfatscha che retira energia.
+Ad edifizis novs ed ad edifizis cumpensatorics novs pon vegnir pajadas
+contribuziuns tenor l'artitgel 18 da la lescha, sch'els adempleschan il standard da
+MINERGIE-P ubain in standard cumparegliabel. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
 Art. 39
 Mirs exteriurs
 1
 Contribuziuns tenor l'artitgel 19 da la lescha pon vegnir pajadas, sche la sanaziun
-termica dals mirs exteriurs vegn fatga en il rom d'ina sanaziun totala.
+termica dals mirs exteriurs vegn fatga en il rom d'ina sanaziun parziala u totala. *
 2
-Ina sanaziun totala èsi, sche tut las trais surfatschas principalas da l'edifizi
-(fatschada, fanestras, tetg/palantschieu dal surchombras) vegnan renovadas a medem
-temp e sch'ellas adempleschan las pretensiuns energeticas tenor l'agiunta 10.
-Art. 40
-Tecnica da chasa
-1
-Tar ils indrizs da la tecnica da chasa subvenziunabels per stgaudar locals e l'aua da
-diever tenor ils artitgels 20 e 22 da la lescha tutgan en spezial las pumpas da chalur
-ed ils stgaudaments da laina. Ad ina regulaziun separada suttastattan ils implants
-solars termics ed ils boilers da las pumpas da chalur.
-2
-En cas d'indrizs per producir chalur è subvenziunabel mo il sistem da stgaudar
-principal. La prestaziun da stgaudar sto resultar per almain 75 pertschient d'energia
-regenerabla.
+Subvenziunablas èn las parts dals mirs exteriurs termics dals edifizis, per las qualas
+vegn pretendì en spezial ch'ellas adempleschian las pretensiuns energeticas tenor
+l'agiunta 10. Las fanestras èn subvenziunablas mo, sch'i vegn sanà a medem temp la
+surfatscha da la fatschada u dal tetg che las circumdescha. *
 3
-Sco mesira per augmentar l'effizienza energetica vala en spezial l'installaziun u la
-substituziun d'in indriz da ventilaziun da confort.
+Per sanaziuns totalas po il chantun conceder in bonus da contribuziun. D'ina
+sanaziun totala sa tracti, sche tut las trais surfatschas principalas da l'edifizi
+(fatschada, fanestras, tetg/palantschieu dal surchombras) vegnan renovadas a medem
+temp e sch'ellas adempleschan las premissas da promoziun. *
+4
+Sco premissa per survegnir contribuziuns da promoziun po vegnir pretendì in
+certificat energetic chantunal dals edifizis cun obligaziun da cussegliaziun (CECE
+plus). *
+Art. 40
+
+Pumpas da chalur, stgaudaments da laina ed implants solars
+termics *
+1
+Tar la tecnica da chasa subvenziunabla tenor ils artitgels 20 e 22 da la lescha tutgan
+ils indrizs per stgaudar locals e l'aua da diever en edifizis existents, sco en spezial
+pumpas da chalur, stgaudaments da laina ed implants solars termics. Per
+corporaziuns da chalur valan las prescripziuns da l'artitgel 41. *
+
 15
 
 820.210
-4
+2
 
-Contribuziuns pon vegnir pajadas sut la premissa che duas da las trais surfatschas
-principalas (fatschada, fanestras, tetg/palantschieu dal surchombras) da l'edifizi
-pertutgà correspundan a las pretensiuns tenor l'agiunta 11.
+En cas d'indrizs per producir chalur è subvenziunabel mo il sistem da stgaudar
+principal. Almain 75 pertschient da la quantitad da chalur sto vegnir producida cun
+energia regenerabla ed i sto vegnir remplazzà in stgaudament dad ieli, in
+stgaudament da gas natiral u in stgaudament electric da resistenza existent. *
+3
+Per emprimas installaziuns da sistems per distribuir chalur pon vegnir pajadas
+contribuziuns supplementaras, sche quellas vegnan fatgas ensemen cun la montascha
+d'indrizs subvenziunabels per producir chalur. *
+4
+Per implants solars termics per producir aua chauda da diever sco er per sustegnair
+il stgaudament pon vegnir pajadas contribuziuns, sch'i sa tracta da l'emprima
+installaziun d'in implant cun ina prestaziun nominala per collectur termic d'almain
+2 kW u da l'engrondiment d'in implant, tar il qual la prestaziun nominala
+supplementara dal collectur termic importa almain 2 kW. *
 5
-Sco premissa per pajar contribuziuns da promoziun po vegnir pretendida la
-cumprova davart la garanzia da qualitad. En cas d'indrizs cun ina prestaziun da
-stgaudar da passa 70 kW po ultra da quai vegnir pretendì in manaschament da
-qualitad.
+Promovids vegnan mo indrizs che correspundan al stadi da la tecnica. Sco premissa
+per survegnir contribuziuns da promoziun po vegnir pretendida ina cumprova davart
+la garanzia da qualitad. En cas d'indrizs cun ina prestaziun da stgaudar da passa
+70 kW po ultra da quai vegnir pretendì in manaschament da qualitad. *
 Art. 40a *
 Pumpas da chalur sin basa da l'aria e da l'aua
 1
 Per pumpas da chalur sin basa da l'aria e da l'aua pon vegnir pajadas contribuziuns,
 sche las premissas tenor l'artitgel 40 èn ademplidas e sche l'indriz vegn installà en in
-lieu cun ina media annuala da la temperatura da passa 7,3° C.
+lieu cun ina media annuala da la temperatura da passa 7,3° C. Las pretensiuns
+supplementaras areguard la media annuala da la temperatura al lieu d'installaziun na
+valan betg per pumpas da chalur sin basa da l'aria e da l'aua bivalentas. *
 2
-La media annuala da la temperatura tenor l'alinea 1 vegn calculada sa basond sin la
-norma SIA 381/3 e sin las datas meteorologicas confurm al fegl d'infurmaziun 2028
-SIA (ediziun 2010). Sche la pumpa da chalur sin basa da l'aria e da l'aua sa chatta en
-ina da las vischnancas che figureschan sin la glista en l'agiunta 12, po la petenta u il
-petent vegnir deliberà da l'obligaziun da cumprovar la media annuala da la
-temperatura.
+Per la media annuala da la temperatura tenor l'alinea 1 èn decisivas las datas
+meteorologicas da l'uffizi federal per meteorologia e climatologia (MeteoSvizra),
+unitad da datas Tnorm8110. *
 Art. 40b *
-Indrizs bivalents
-1
-Per pumpas da chalur sin basa da l'aria e da l'aua che vegnan duvradas en moda
-bivalenta pon vegnir pajadas contribuziuns, sche las premissas tenor l'artitgel 40 èn
-ademplidas ed ils indrizs han ina gronda effizienza energetica.
-2
-La contribuziun da promoziun vegn calculada tenor la quantitad da chalur che vegn
-producida cun la pumpa da chalur.
+
+…
+
 Art. 41 *
 Corporaziun da chalur
 1
-Sut las premissas da l'artitgel 40 pon vegnir pajadas contribuziuns ad ina
-corporaziun da chalur sco er a las colliaziuns respectivas. Sche la colliaziun vegn
-fatga en il rom da la nova construcziun u da l'amplificaziun d'ina corporaziun da
-chalur, scrodan las pretensiuns da l'artitgel 40 alinea 4.
+Contribuziuns tenor ils artitgels 20 e 22 da la lescha pon vegnir pajadas per
+installar da nov u per amplifitgar corporaziuns da chalur (indriz per producir chalur e
+rait da chalur), sche la chalur distribuida vegn duvrada per stgaudar locals e l'aua da
+diever en edifizis existents. *
 2
-Ina corporaziun da chalur è subvenziunabla, sche l'indriz che producescha chalur
-furnescha ina prestaziun da stgaudar d'almain 70 kW e sche almain 75 pertschient da
-quella vegn cuvrida cun energia regenerabla.
-3
-Sche la corporaziun da chalur vegn furnida cun chalur persa d'in stabiliment per
-arder ruments, sto la prestaziun da stgaudar vegnir cuvrida per almain 50 pertschient
-cun energia regenerabla per ch'ella survegnia contribuziuns.
-4
-Decisiv per la calculaziun da la prestaziun da stgaudar è mo il consum da chalur
-d'edifizis existents.
+Corporaziuns da chalur èn subvenziunablas, sche l'indriz che producescha chalur
+ha ina prestaziun da stgaudar d'almain 70 kW e sche almain 75 pertschient da la
+quantitad da chalur vegn producida cun energia regenerabla. Sche la corporaziun da
+chalur vegn furnida cun chalur persa d'in stabiliment per arder ruments, sto la
+quantitad da chalur vegnir producida per almain 50 pertschient cun energia
+regenerabla, per ch'ella survegnia contribuziuns. *
 
 16
 
 820.210
+3
+
+Decisiv per calcular la prestaziun da stgaudar tenor l'alinea 2 è il consum da chalur
+d'edifizis existents, nua ch'i vegnan remplazzads stgaudaments dad ieli,
+stgaudaments da gas natiral u stgaudaments electrics da resistenza en consequenza
+da la colliaziun cun ina rait da chalur. *
+4
+Per colliaziuns cun corporaziuns da chalur existentas pon vegnir pajadas
+contribuziuns, sch'i vegnan remplazzads tras quai stgaudaments dad ieli,
+stgaudaments da gas natiral u stgaudaments electrics da resistenza existents e sch'i
+na sa tracta betg d'ina amplificaziun da la corporaziun da chalur en il senn da
+l'alinea 1. *
+5
+Promovids vegnan mo indrizs che correspundan al stadi da la tecnica. Sco premissa
+per survegnir contribuziuns da promoziun pon vegnir pretendidas ina cumprova
+davart la garanzia da qualitad e supplementarmain in manaschament da qualitad. *
 Art. 42
-Edifizis ed indrizs da la tecnica da chasa existents
+Indrizs da ventilaziun da confort *
+1
+Sco mesira per augmentar l'effizienza energetica tenor l'artitgel 20 da la lescha vala
+en spezial l'emprima installaziun d'in indriz da ventilaziun da confort cun aria
+entranta, cun aria sortinta e cun recuperaziun da la chalur en in edifizi existent.
+Promovids vegnan mo indrizs che correspundan al stadi da la tecnica. *
+Art. 43
+Edifizis ed indrizs da la tecnica da chasa existents *
 1
 Edifizis ed indrizs da la tecnica da chasa valan sco existents per fixar il dretg da
-survegnir contribuziuns, sch'els èn vegnids construids u installads avant passa 5
-onns.
-Art. 43
-Implants solars termics e boilers da pumpas da chalur
-1
-Contribuziuns tenor l'artitgel 20 da la lescha pon vegnir pajadas a favur d'implants
-solars termics e da boilers da pumpas da chalur per producir aua chauda da diever
-sco er per sustegnair il stgaudament, independentamain da la qualitad energetica da
-l'edifizi existent.
+survegnir contribuziuns, sch'els èn vegnids construids u installads avant passa
+5 onns. *
 2
-La surfatscha d'absorpziun d'implants solars termics sto esser almain 4 m². Ella na
-dastga betg surpassar 7 pertschient da la surfatscha che retira energia.
+Contribuziuns tenor l'artitgel 19 da la lescha vegnan pajadas mo per mesiras vi
+d'edifizis existents u vi da parts d'edifizis existents ch'èn vegnids permess avant l'onn
+2000 (onn da la permissiun da construcziun). *
 3
-Sco premissa per pajar contribuziuns da promoziun po vegnir pretendida la
-cumprova davart la garanzia da qualitad.
+…*
 Art. 44
 Augment dal grad d'utilisaziun
 1
@@ -936,16 +949,25 @@ Rom da las contribuziuns
 Tenor l'artitgel 18 da la lescha vegnan pajadas contribuziuns fin a 100 000 francs
 per edifizis novs che han in caracter exemplaric.
 2
-Tenor l'artitgel 19 da la lescha vegnan pajadas contribuziuns fin a 100 000 francs
-per mesiras vi dals mirs exteriurs d'edifizis.
+Tenor l'artitgel 19 da la lescha vegnan pajadas contribuziuns fin a 200 000 francs
+per mesiras vi dals mirs exteriurs d'edifizis (inclusiv in eventual bonus per sanaziuns
+totalas). *
+
+17
+
+820.210
 3
-Tenor ils artitgels 20 e 22 da la lescha vegnan pajadas las suandantas contribuziuns:
-a)
-per mesiras vi d'indrizs da la tecnica da chasa: fin a 200 000 francs;
-b)
-per implants solars termics e per boilers da pumpas da chalur: fin a 50 000
-francs;
-c) * per corporaziuns da chalur: fin a 200 000 francs.
+
+Tenor ils artitgels 20 e 22 da la lescha vegnan pajadas las suandantas contribuziuns
+per mesiras vi d'indrizs da la tecnica da chasa: *
+a) * per stgaudaments da laina e pumpas da chalur: fin a 200 000 francs (inclusiv
+in'eventuala contribuziun supplementara per il sistem per distribuir chalur);
+b) * per implants solars termics: fin a 50 000 francs;
+c) * per corporaziuns da chalur: fin a 200 000 francs per la rait da chalur;
+d) * per colliaziuns cun ina corporaziun da chalur existenta: fin a 100 000 francs
+(inclusiv in'eventuala contribuziun supplementara per il sistem per distribuir
+chalur);
+e) * per indrizs da ventilaziun da confort: fin a 100 000 francs.
 4
 Tenor l'artitgel 21 da la lescha vegnan pajadas contribuziuns fin a 100 000 francs
 per augmentar il grad d'utilisaziun.
@@ -956,13 +978,16 @@ Sch'ina mesira ch'il chantun promova cun meds finanzials chaschuna ina reducziun
 da l'emissiun da CO2, dovra il chantun questa reducziun per facturar las
 contribuziuns globalas envers la confederaziun. La reducziun da l'emissiun da CO2
 na po betg vegnir dividida u cedida ad autras organisaziuns.
+2
+Las interpresas ch'èn deliberadas da la taxa da CO2 tenor la lescha federala davart
+la reducziun da las emissiuns da CO2) 1) n'èn betg subvenziunablas, sch'i sa tracta da
+programs da promoziun che vegnan cofinanziads da la confederaziun cun
+contribuziuns globalas. *
 Art. 46
 Directivas d'execuziun
 1
 Il departament cumpetent fixescha ils detagls dal program da promoziun.
-17
 
-820.210
 3.3. INFURMAZIUN, CUSSEGLIAZIUN, FURMAZIUN
 SUPPLEMENTARA
 Art. 47
@@ -976,6 +1001,13 @@ El cusseglia – sin dumonda – las vischnancas tar l'execuziun da las disposiz
 d'energia, tar l'installaziun e tar l'administraziun da posts da cussegliaziun d'energia
 regiunals sco er en dumondas d'energia en general.
 
+1)
+
+18
+
+CS 641.71
+
+820.210
 4. Execuziun
 Art. 48
 Cumpetenzas
@@ -1012,10 +1044,6 @@ d'examinaziun ch'ella u ch'el ha chaschunà.
 3
 La proprietaria u il proprietari sto eliminar mancanzas contestadas sin agens custs
 entaifer in termin adequat.
-
-18
-
-820.210
 Art. 51
 Registraziun da las datas da basa
 1
@@ -1033,12 +1061,16 @@ L'uffizi d'energia e da traffic surdat incaricas dal chantun a terzas persunas c
 l'intenziun da delegar incumbensas d'execuziun, en spezial en ils secturs dal
 monitoring d'energia, da l'examinaziun da dumondas da promoziun, da la
 cussegliaziun d'energia sco er da la scolaziun e da la furmaziun supplementara.
+
+19
+
+820.210
 Art. 53
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. da schaner 2011.
 
-19
+20
 
 820.210
 
@@ -1056,8 +1088,51 @@ Conclus
 17-12-2013
 17-12-2013
 17-12-2013
-
-20
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
 
 Entrada en vigur
 01-01-2011
@@ -1072,6 +1147,51 @@ Entrada en vigur
 01-01-2014
 01-01-2014
 01-01-2014
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -1086,6 +1206,51 @@ Art. 45 al. 3, c)
 Art. 45a
 Art. 48 al. 2
 Art. 48 al. 3
+Art. 3 al. 2, h)
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 38 al. 1
+Art. 38 al. 1, a)
+Art. 38 al. 1, b)
+Art. 38 al. 1, c)
+Art. 38 al. 1, d)
+Art. 38 al. 1, e)
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 39 al. 4
+Art. 40
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 40 al. 3
+Art. 40 al. 4
+Art. 40 al. 5
+Art. 40a al. 1
+Art. 40a al. 2
+Art. 40b
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 41 al. 3
+Art. 41 al. 4
+Art. 41 al. 5
+Art. 42
+Art. 42 al. 1
+Art. 43
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 43 al. 3
+Art. 45 al. 2
+Art. 45 al. 3
+Art. 45 al. 3, a)
+Art. 45 al. 3, b)
+Art. 45 al. 3, c)
+Art. 45 al. 3, d)
+Art. 45 al. 3, e)
+Art. 45a al. 2
+Agiunta 05
+Agiunta 10
+Agiunta 11
+Agiunta 12
 
 Modificaziun
 emprima versiun
@@ -1100,9 +1265,100 @@ midada
 integraziun
 midada
 integraziun
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+integraziun
+midada dal titel
+midada
+midada dal titel
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada dal cuntegn
+midada dal cuntegn
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
--
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+
+21
 
 820.210
 
@@ -1111,43 +1367,180 @@ Element
 relasch
 Art. 3 al. 2, d)
 Art. 3 al. 2, h)
+Art. 3 al. 2, h)
 Art. 3 al. 2, i)
 Art. 27 al. 1
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 38 al. 1
+Art. 38 al. 1, a)
+Art. 38 al. 1, b)
+Art. 38 al. 1, c)
+Art. 38 al. 1, d)
+Art. 38 al. 1, e)
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 39 al. 4
+Art. 40
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 40 al. 3
+Art. 40 al. 4
+Art. 40 al. 5
 Art. 40a
+Art. 40a al. 1
+Art. 40a al. 2
+Art. 40b
 Art. 40b
 Art. 41
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 41 al. 3
+Art. 41 al. 4
+Art. 41 al. 5
+Art. 42
+Art. 42 al. 1
+Art. 43
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 43 al. 3
+Art. 45 al. 2
+Art. 45 al. 3
+Art. 45 al. 3, a)
+Art. 45 al. 3, b)
 Art. 45 al. 3, c)
+Art. 45 al. 3, c)
+Art. 45 al. 3, d)
+Art. 45 al. 3, e)
 Art. 45a
+Art. 45a al. 2
 Art. 48 al. 2
 Art. 48 al. 3
+Agiunta 05
+Agiunta 10
+Agiunta 11
+Agiunta 12
+
+22
 
 Conclus
 12-10-2010
 17-12-2013
 17-12-2013
+25-10-2016
 17-12-2013
 17-12-2013
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+17-12-2013
+25-10-2016
+25-10-2016
+17-12-2013
+25-10-2016
+17-12-2013
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
+17-12-2013
+25-10-2016
+25-10-2016
+25-10-2016
+17-12-2013
+25-10-2016
 17-12-2013
 17-12-2013
-17-12-2013
-17-12-2013
-17-12-2013
-17-12-2013
-17-12-2013
+25-10-2016
+25-10-2016
+25-10-2016
+25-10-2016
 
 Entrada en vigur
 01-01-2011
 01-01-2014
 01-01-2014
+01-01-2017
 01-01-2014
 01-01-2014
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2014
+01-01-2017
+01-01-2017
+01-01-2014
+01-01-2017
+01-01-2014
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2014
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2014
+01-01-2017
 01-01-2014
 01-01-2014
-01-01-2014
-01-01-2014
-01-01-2014
-01-01-2014
-01-01-2014
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Modificaziun
 emprima versiun
@@ -1155,18 +1548,105 @@ aboliziun
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
 integraziun
 integraziun
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada
+integraziun
+aboliziun
 revisiun totala
 midada
+midada
+midada
+midada
+integraziun
+midada dal titel
+midada
+midada dal titel
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
 integraziun
 midada
 integraziun
+midada dal cuntegn
+midada dal cuntegn
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
--
-
-21
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
+2016-025
 
 820.210-A1
 
@@ -1562,95 +2042,21 @@ bogns cuverts
 Agiunta 5: Las staziuns climatologicas da las singulas
 vischnancas che servan sco basa per la cumprova dal sistem
 (art. 7 OEG)
-(versiun dals 01-01-2014)
-
-Las vischnancas dal chantun Grischun èn attribuidas mintgina ad 1 da totalmain 6
-staziuns climatologicas (Cuira, Tavau, Mustér, Samedan, Scuol e Robbia). Las datas
-climatologicas da las singulas staziuns èn fixadas en il fegl d'infurmaziun da la SIA
-2028 "Datas climatologicas per la fisica da construcziun sco er per la tecnica
+(versiun dals 01-01-2017)
+Las vischnancas dal chantun Grischun èn attribuidas mintgamai ad ina da totalmain
+sis staziuns climatologicas (Cuira, Mustér, Robbia, Samedan, Scuol e Tavau). Las
+datas climatologicas da las singulas staziuns èn fixadas en il fegl d'infurmaziun da la
+SIA 2028 "Datas climatologicas per la fisica da construcziun sco er per la tecnica
 d'energia e d'edifizis", ediziun 2010.
-
-Vischnanca/lieu
-
-Staziun
-
-Vischnanca/lieu
+Vischnanca
 
 Staziun
 
-Almen
+Vischnanca
 
-Cuira
+Staziun
 
-Brusio
-
-Robbia
-
-Alvagni
-
-Tavau
-
-Buseno
-
-Robbia
-
-Alvaschagn
-
-Tavau
-
-Cama
-
-Robbia
-
-Andeer
-
-Tavau
-
-Castaneda
-
-Robbia
-
-Andiast
-
-Mustér
-
-Casti-Vargistagn
-
-Tavau
-
-Ardez
-
-Scuol
-
-Cauco
-
-Robbia
-
-Arosa
-
-Tavau
-
-Cazas
-
-Cuira
-
-Arvigo
-
-Robbia
-
-Schlarigna
-
-Samedan
-
-Avras
-
-Tavau
-
-Cuira
-
-Cuira
-
-Bravuogn
+Alvra
 
 Tavau
 
@@ -1658,216 +2064,7 @@ Churwalden
 
 Tavau
 
-Bever
-
-Samedan
-
-Cunter en il
-Partenz
-
-Tavau
-
-Beiva
-
-Tavau
-
-Cunter
-
-Tavau
-
-Panaduz
-
-Cuira
-
-Tavau
-
-Tavau
-
-Braggio
-
-Robbia
-
-Mustér
-
-Mustér
-
-Bregaglia
-
-Robbia
-
-Domat
-
-Cuira
-
-1
-
-820.210-A5
-
-Vischnanca/lieu
-
-Staziun
-
-Vischnanca/lieu
-
-Staziun
-
-Breil
-
-Mustér
-
-Donat
-
-Tavau
-
-Brinzauls
-
-Tavau
-
-Falera
-
-Mustér
-
-Favugn
-
-Cuira
-
-Leggia
-
-Robbia
-
-Farera
-
-Tavau
-
-Lon
-
-Tavau
-
-Fideris
-
-Cuira
-
-Lostallo
-
-Robbia
-
-Filisur
-
-Tavau
-
-Lumnezia
-
-Mustér
-
-Fläsch
-
-Cuira
-
-Luzein
-
-Cuira
-
-Flearda
-
-Cuira
-
-Madulain
-
-Samedan
-
-Flem
-
-Mustér
-
-Maiavilla
-
-Cuira
-
-Ftan
-
-Scuol
-
-Maladers
-
-Cuira
-
-Furna
-
-Cuira
-
-Malans
-
-Cuira
-
-Farschno
-
-Cuira
-
-Murmarera
-
-Tavau
-
-Grono
-
-Robbia
-
-Masagn
-
-Cuira
-
-Grüsch
-
-Cuira
-
-Maton
-
-Tavau
-
-Guarda
-
-Scuol
-
-Medel/Lucmagn
-
-Mustér
-
-Haldenstein
-
-Cuira
-
-Mesauc
-
-Robbia
-
-Valragn
-
-Tavau
-
-Mon
-
-Tavau
-
-Ilanz/Glion
-
-Mustér
-
-Mulegns
-
-Tavau
-
-Jenaz
-
-Cuira
-
-Mundaun
-
-Mustér
-
-Jenins
-
-Cuira
-
-Mut
+Andeer
 
 Tavau
 
@@ -1875,27 +2072,154 @@ Claustra-Serneus
 
 Tavau
 
+Andiast
+
+Mustér
+
+Cuira
+
+Cuira
+
+Arosa
+
+Tavau
+
+Cunter en il Partenz
+
+Tavau
+
+Avras
+
+Tavau
+
+Domat
+
+Cuira
+
+Bever
+
+Samedan
+
+Donat
+
+Tavau
+
+Bravuogn
+
+Tavau
+
+Falera
+
+Mustér
+
+Bregaglia
+
+Robbia
+
+Farera
+
+Tavau
+
+Breil
+
+Mustér
+
+Farschno
+
+Cuira
+
+Brusio
+
+Robbia
+
+Favugn
+
+Cuira
+
+Buseno
+
+Robbia
+
+Fideris
+
+Cuira
+
+Calanca
+
+Robbia
+
+Filisur
+
+Tavau
+
+Cama
+
+Robbia
+
+Fläsch
+
+Cuira
+
+Castaneda
+
+Robbia
+
+Flearda
+
+Cuira
+
+Casti-Vargistagn
+
+Tavau
+
+Flem
+
+Mustér
+
+Cazas
+
+Cuira
+
+Furna
+
+Cuira
+
+1
+
+820.210-A5
+Vischnanca
+
+Staziun
+
+Vischnanca
+
+Staziun
+
+Giuvaulta
+
+Cuira
+
+Mut
+
+Tavau
+
+Glion
+
+Mustér
+
 Nufenen
 
 Tavau
 
-Küblis
+Grono
 
-Tavau
+Robbia
 
-Sursaissa
-
-Mustér
-
-Laax
-
-Mustér
-
-Pasqual
+Panaduz
 
 Cuira
 
-Landquart
+Grüsch
 
 Cuira
 
@@ -1903,118 +2227,79 @@ Puntraschigna
 
 Samedan
 
-Lantsch
+Haldenstein
 
-Tavau
+Cuira
 
 Puschlav
 
 Robbia
 
-Lavin
-
-Scuol
-
-Pratval
+Jenaz
 
 Cuira
-
-2
-
-820.210-A5
-
-Vischnanca/lieu
-
-Staziun
-
-Vischnanca/lieu
-
-Staziun
-
-La Punt-Chamuesch
-Samedan
-
-Schmitten
-
-Tavau
 
 Razén
 
 Cuira
 
-Scuol
-
-Scuol
-
-Riom-Parsonz
-
-Tavau
-
-Seewis
+Jenins
 
 Cuira
-
-Roten
-
-Cuira
-
-Selma
-
-Robbia
-
-Runtgaglia
-
-Tavau
-
-Sent
-
-Scuol
 
 Rossa
 
 Robbia
 
-Seglias
+Küblis
 
-Cuira
-
-Giuvaulta
-
-Cuira
-
-Segl
-
-Samedan
+Tavau
 
 Roveredo
 
 Robbia
 
-Silvaplauna
+Laax
+
+Mustér
+
+Runtgaglia
+
+Tavau
+
+Landquart
+
+Cuira
+
+Sagogn
+
+Mustér
+
+Lantsch
+
+Tavau
 
 Samedan
+
+Samedan
+
+La Punt Chamues-ch
+
+Samedan
+
+Samignun
+
+Scuol
+
+Leggia
+
+Robbia
 
 San Vittore
 
 Robbia
 
-Soazza
-
-Robbia
-
-St. Antönien
-
-Tavau
-
-Spleia
-
-Tavau
-
-S. Martin
-
-Mustér
-
-Stierva
+Lon
 
 Tavau
 
@@ -2022,87 +2307,23 @@ San Murezzan
 
 Samedan
 
-Sur (Valragn)
-
-Tavau
-
-Sta. Maria i.C.
+Lostallo
 
 Robbia
-
-Sumvitg
-
-Mustér
-
-Saas
-
-Tavau
-
-Sur
-
-Tavau
-
-Val Stussavgia
-
-Mustér
-
-Surava
-
-Tavau
-
-Sagogn
-
-Mustér
-
-Susch
-
-Scuol
-
-Salouf
-
-Tavau
-
-Tumein
-
-Cuira
-
-Samedan
-
-Samedan
-
-Tarasp
-
-Scuol
-
-Samignun
-
-Scuol
-
-Tusaun
-
-Cuira
-
-Savognin
-
-Tavau
-
-Casti
-
-Tavau
 
 S-chanf
 
 Samedan
 
-Tinizong-Rona
+Lumnezia
 
-Tavau
+Mustér
 
-Scharans
+Scharàns
 
 Cuira
 
-Tumegl
+Luzein
 
 Cuira
 
@@ -2110,7 +2331,15 @@ Schiers
 
 Cuira
 
-Trimmis
+Madulain
+
+Samedan
+
+Schlarigna
+
+Samedan
+
+Maiavilla
 
 Cuira
 
@@ -2118,67 +2347,90 @@ Schluein
 
 Mustér
 
-Trin
-
-Mustér
-
-Trun
-
-Mustér
-
-Valsot
-
-Scuol
-
-3
-
-820.210-A5
-
-Vischnanca/lieu
-
-Staziun
-
-Vischnanca/lieu
-
-Staziun
-
-Tschappina
+Maladers
 
 Cuira
 
-Vaz
+Schmitten
 
 Tavau
 
-TschiertschenPraden
+Malans
+
+Cuira
+
+Scuol
+
+Scuol
+
+Masagn
+
+Cuira
+
+Seewis
+
+Cuira
+
+Maton
 
 Tavau
 
-Verdabbio
+Segl
+
+Samedan
+
+Medel/Lucmagn
+
+Mustér
+
+Seglias
+
+Cuira
+
+Mesauc
 
 Robbia
 
-Tujetsch
+Silvaplauna
+
+Samedan
 
 Mustér
 
-Vuorz
-
 Mustér
 
-Vaz sut
+Soazza
+
+Robbia
+
+2
+
+820.210-A5
+Vischnanca
+
+Staziun
+
+Vischnanca
+
+Staziun
+
+Spleia
+
+Tavau
+
+Tusaun
 
 Cuira
 
-Zernez
+Sta. Maria i.C.
 
-Scuol
+Robbia
 
 Urmagn
 
 Cuira
 
-Ziràn-Reschen
+Sufers
 
 Tavau
 
@@ -2186,19 +2438,101 @@ Val Müstair
 
 Scuol
 
-Zizers
+Sumvitg
 
-Cuira
+Mustér
+
+Valragn
+
+Tavau
+
+Sursaissa Mundaun
+
+Mustér
 
 Val S. Pieder
 
 Mustér
 
+Surses
+
+Tavau
+
+Valsot
+
+Scuol
+
+Tavau
+
+Tavau
+
+Val Stussavgia
+
+Mustér
+
+Trimmis
+
+Cuira
+
+Vaz
+
+Tavau
+
+Trin
+
+Mustér
+
+Vaz sut
+
+Cuira
+
+Trun
+
+Mustér
+
+Verdabbio
+
+Robbia
+
+Tschappina
+
+Cuira
+
+Vuorz
+
+Mustér
+
+Tschiertschen-Praden Tavau
+
+Zernez
+
+Scuol
+
+Tujetsch
+
+Mustér
+
+Ziràn-Reschen
+
+Tavau
+
+Tumein
+
+Cuira
+
+Zizers
+
+Cuira
+
+Tumleastga
+
+Cuira
+
 Zuoz
 
 Samedan
 
-4
+3
 
 820.210-A6
 
@@ -2406,9 +2740,9 @@ tar λ > 0,03 W/mK fin λ ≤ 0,05 W/mK
 
 Agiunta 10: Limitas da la valur U tar contribuziuns da
 promoziun als mirs exteriurs (art. 39 OEG)
-(versiun dals 01-01-2014)
+(versiun dals 01-01-2017)
 
-Limitas U li en W/(m2K)
+Limitas Uli en W/(m2K)
 part da l'edifizi
 vers
 
@@ -2419,181 +2753,28 @@ locals betg stgaudads u
 sfundrà dapli che 2 m en il
 terren
 
-0,20
-
-0,25
-
-0,20
-
-0,25
-
-0,70
-
-0,70
-
-part da l'edifizi
 parts opacas da l'edifizi
--
-
-tetg, palantschieu
-sura,
-paraid, palantschieu
-
-fanestras, U vaider
-
-1
-
-820.210-A11
-
-Agiunta 11: Limitas da la valur U tar contribuziuns da
-promoziun ad indrizs da la tecnica da chasa (art. 40 OEG)
-(versiun dals 01-01-2014)
-
-Limitas U li en W/(m2K)
-part da l'edifizi
-vers
-
-il clima exteriur u sfundrà
-main che 2 m en il terren
-
-locals betg stgaudads u
-sfundrà dapli che 2 m en il
-terren
-
-- tetg, palantschieu sura,
+- tetg, palantschieu sura
 - paraid, palantschieu
 
-0,30
-0,30
+0,20
+0,20
 
-0,40
-0,40
+0,25
+0,25
 
-fanestras, U vaider
+fanestras, Uvaider
 
-1,20
+0,70
 
-1,20
+0,70
 
 part da l'edifizi
-parts opacas da l'edifizi
 
-1
-
-820.210-A12
-
-Agiunta 12: Vischnancas cun ina media annuala da la
-temperatura da passa 7,3° C (art. 40a OEG)
-(versiun dals 01-01-2014)
-
-Calculà tenor la norma SIA 381/3 e sa basond sin las datas meteorologicas tenor il
-fegl d'infurmaziun 2028 SIA (ediziun 2010).
-Almen
-
-Fläsch
-
-Masagn
-
-Schluein
-
-Arvigo
-
-Farschno
-
-Mesauc
-
-Selma
-
-Panaduz
-
-Grono
-
-Pasqual
-
-Seglias
-
-Bregaglia
-
-Grüsch
-
-Puschlav
-
-Soazza
-
-Brusio
-
-Haldenstein
-
-Pratval
-
-Sta. Maria i.C.
-
-Buseno
-
-Jenaz
-
-Razén
-
-Tumein
-
-Cama
-
-Jenins
-
-Roten
-
-Tusaun
-
-Castaneda
-
-Landquart
-
-Rossa
-
-Tumegl
-
-Cauco
-
-Leggia
-
-Giuvaulta
-
-Trimmis
-
-Cazas
-
-Lostallo
-
-Roveredo
-
-Vaz sut
-
-Cuira
-
-Luzein
-
-Sagogn
-
-Verdabbio
-
-Domat
-
-Maiavilla
-
-San Vittore
-
-Zizers
-
-Favugn
-
-Maladers
-
-Scharans
-
-Fideris
-
-Malans
-
-Schiers
+indriz da materia sintetica u indriz da materia sintetica u
+d'atschal raffinà per tegnair d'atschal raffinà per tegnair
+la distanza tranter ils
+la distanza tranter ils vaivaiders
+ders
 
 1
