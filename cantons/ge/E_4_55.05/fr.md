@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.05"
 title: "Règlement sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes"
 lang: "fr"
-version: "2016-10-26"
-source: "https://www.lexfind.ch/tolv/180243/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31951"
 format: "pdf"
 ---
@@ -49,10 +49,7 @@ de jugement, et sous réserve de délégation de compétences.
 Art. 3 Définition
 1 Est une personne condamnée au sens du présent règlement celle à l’endroit de laquelle les autorités pénales ont prononcé une peine ou ordonné une mesure.
 2 Toute désignation de personne, de statut et de fonction utilisée dans le présent règlement s’applique indifféremment aux femmes et aux hommes.
-Art. 4 Mesures particulières de sécurité
-Le département chargé de la sécurité est seul compétent pour apprécier le caractère dangereux du détenu qui a commis un crime visé à l’article 64, alinéa 1, du code pénal suisse, et,
-lorsqu’il ne peut se prononcer d’une manière catégorique sur cette question, saisir la commission d’évaluation de la dangerosité, puis statuer sur d’éventuels allégements dans
-l’exécution de la sanction (art. 75a et 90, al. 4bis, CP).
+Art. 4 (2)
 
 Chapitre II Service des contraventions
 Art. 5 Compétences
@@ -95,20 +92,29 @@ sont de nature à impliquer une décision de leur part.
 Art. 11 Compétences
 1 Le service de l’application des peines et mesures est compétent pour :
 a) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38 et 107, al. 2, CP);
-
 b) exprimer son point de vue en cas d’échec de la mise à l’épreuve consécutive à la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a,
 al. 1, CP);
 c) faire exécuter la peine privative de liberté de substitution (art. 36, al. 5, et 106, al. 5, CP);
-d) arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP);
-e) prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des
-décisions visées aux articles 75, alinéas 2 et 6, 75a, alinéa 1, et 86 à 89 du code pénal suisse;
+
+d) statuer sur la demande de la victime, de ses proches ou d'un tiers à être informés en matière d'exécution d'une peine ou d'une mesure (art. 92a CP); (2)
+e) prendre toutes les décisions relatives à l'exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l'exclusion des
+décisions visées aux articles 75, alinéa 6, et 86 à 89 du code pénal suisse, l'alinéa 3 de la présente disposition étant réservé;(2)
 f) faire exécuter les peines et les mesures (art. 372 CP);
 g) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al. 2, CP);
 h) assurer la constitution et le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une mesure;
 i) contrôler l’observation des règles de conduite et présenter les rapports constatant l’inobservation ou l’impossibilité d’exécuter des règles de conduite lorsqu’aucune assistance
 de probation n’a été ordonnée.
+j) arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP); (2)
+k) édicter l’ordre d’exécution de la peine ou de la mesure (art. 439, al. 2, CPP), d'office s'agissant de l'exécution d'une peine privative de liberté de substitution, et sur injonction du
+Ministère public dans les autres cas;(2)
+l) examiner si la peine est prescrite (art. 441, al. 2, CPP). (2)
 2 Les dispositions du règlement sur l’exécution d’une phase du régime de fin de peine sous forme des arrêts domiciliaires, du 7 juillet 1999, et du règlement sur l’exécution des courtes
 peines privatives de liberté sous forme des arrêts domiciliaires, du 7 juillet 1999, sont réservées.
+3 Le service de l'application des peines et mesures est compétent, pour un détenu qui a commis un crime visé à l'article 64, alinéa 1, CP, pour :
+a) s'agissant du placement dans un établissement ouvert ou de l'octroi d'allégements dans l'exécution, apprécier le caractère dangereux pour la collectivité de ce détenu et,
+lorsqu'il ne peut se prononcer de manière catégorique sur cette question, saisir la commission d'évaluation de la dangerosité (art. 75a, al. 1, et art. 90, al. 4bis, CP);
+b) statuer sur le placement dans un établissement ouvert ou l'octroi d'allégements dans l'exécution.
+Les décisions prises dans l'exercice de ces compétences nécessitent impérativement l'approbation de la direction générale de l'office cantonal de la détention. (2)
 Art. 12 Décisions
 1 Les décisions du service de l’application des peines et mesures sont motivées.
 2 Lorsque, dans le cadre du régime de type progressif, il est question d’un placement dans un établissement d’exécution des peines ouvert ou de l’octroi d’allégements dans l’exécution
@@ -141,10 +147,13 @@ g) prestations personnelles pour mineurs.
 Art. 15 Compétences
 Le service de probation et d’insertion est compétent pour :
 a) déterminer la nature et la forme du travail d’intérêt général, en fixer les conditions d’exécution et en arrêter les charges (art. 39, al. 1, et 375, al. 2, CP);
-b) fournir l’assistance de probation et présenter les rapports y relatifs (art. 93 et 95, al. 1, CP);
-c) contrôler l’observation des règles de conduite et présenter les rapports y relatifs (art. 94 et 95, al. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans
-le jugement ou l’ordonnance pénale;
-d) prononcer l'avertissement à l'encontre du condamné qui n'exécute pas le travail d'intérêt général.
+b) ordonner l'utilisation d'un appareil technique fixé à l'auteur pour exécuter l'interdiction de contact ou l'interdiction géographique (art. 67b, al. 3 CP); (2)
+c) fournir l’assistance de probation et présenter les rapports y relatifs (art. 93 et 95, al. 1, CP); (2)
+d) contrôler l’observation des règles de conduite et présenter les rapports y relatifs (art. 94 et 95, al. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans
+le jugement ou l’ordonnance pénale;(2)
+e) contrôler l’exécution de l’interdiction d’exercer une activité, de l’interdiction de contact et de l’interdiction géographique, ainsi que rédiger les rapports y relatifs (art. 95, al. 1, phr.
+1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale;(2)
+f) prononcer l'avertissement à l'encontre du condamné qui n'exécute pas le travail d'intérêt général. (2)
 
 Chapitre VI Etablissements d’exécution des peines et des mesures
 Art. 16 Organisation et missions
@@ -173,6 +182,7 @@ Art. 19(1) Directives
 Le département chargé de la sécurité, ses offices et ses services édictent les directives nécessaires à l’application du présent règlement.
 Art. 20(1) Clause abrogatoire
 Le règlement désignant les autorités compétentes en matière d’application du code pénal, du 10 mars 1942, est abrogé.
+
 Art. 21(1) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
@@ -194,8 +204,13 @@ jeunes adultes
 Entrée en vigueur
 
 19.10.2016
+21.12.2016
 
 26.10.2016
+01.01.2017
 
 Modifications :
 1. n. : (d. : chap. VII >> chap. VIII) chap. VII, (d. : 18-20 >> 19-21) 18
+2. n. : (d. : 11/1d >> 11/1j) 11/1d, 11/1k, 11/1l, 11/3, ( d. : 15/b-c >> 15/c-d) 15/b, ( d. : 15/d >> 15/f) 15/e;
+n.t. : 11/1e;
+a. : 4
