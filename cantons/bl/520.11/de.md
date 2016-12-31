@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "520.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2014-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/520.11/versions/1683/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/520.11/versions/1686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdverordnung)
 
-Vom 30.10.2007 (Stand 01.05.2014)
+Vom 30.10.2007 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -90,7 +90,10 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 4 Anerkennung ausländischer Jagdprüfungen
 
-<sup>1</sup> Anerkannt werden ausländische Jagdprüfungen, wenn die Prüfungsanforderungen mit jenen des Kantons Basel-Landschaft vergleichbar sind.
+<sup>1</sup> Anerkannt werden ausländische Jagdprüfungen, wenn die Prüfungsanforderungen mit jenen des Kantons Basel-Landschaft vergleichbar sind und wenn: \*
+
+- a. \* ein geeigneter Nachweis eines mindestens 2-jährigen Wohnsitzes im entsprechenden Prüfungsland vor und während der Zeit des Absolvierens der ausländischen Jagdprüfung erbracht wird oder
+- b. \* ein geeigneter Nachweis des Hegejahres gemäss § 4 der Verordnung über die Jagdprüfung[^1] erbracht wird.
 
 <sup>2</sup> Die Fachstelle führt eine Liste der Länder mit anerkannten Jagdprüfungen.
 
@@ -148,14 +151,14 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 <sup>5</sup> Für die Jagd auf Schwarzwild sind erlaubt: \*
 
 - a. Kugel- und Flintenlaufgeschosse für alle Altersklassen;
-- b. Schrot für Schwarzwild bis 30 kg Körpergewicht aufgebrochen auf der lauten Jagd und bei Drückjagden.
+- b. \* Schrot für gestreifte Frischlinge auf der lauten Jagd und bei Drückjagden.
 
 ###### § 9 \* Schussdistanzen
 
 <sup>1</sup> Die maximalen Schussdistanzen betragen:
 
-- a. 25 m für den Schrotschuss auf das Schwarzwild;
-- b. 35 m für den Schrotschuss auf anderes Wild als Schwarzwild und für Flintenlaufgeschosse;
+- a. \* …
+- b. \* 35 m für den Schrotschuss und für Flintenlaufgeschosse;
 - c. 200 m für den Kugelschuss.
 
 ###### § 10 \* Verwendung von Motorfahrzeugen
@@ -166,9 +169,11 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Die Einzeljagd ist am 1. Mai, am 1. August, am Oster- und Pfingstmontag sowie am Stephanstag erlaubt.
 
-<sup>2</sup> Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an öffentlichen Ruhetagen gemäss Gesetz vom 10. Juni 2010[^1] über die öffentlichen Ruhetage und den Sonntagsverkauf gestattet. \*
+<sup>2</sup> Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an öffentlichen Ruhetagen gemäss Gesetz vom 10. Juni 2010[^2] über die öffentlichen Ruhetage und den Sonntagsverkauf gestattet. \*
 
-<sup>3</sup> Schwarzwild, Fuchs und Dachs dürfen auch nachts bejagt werden. Schwarzwild darüber hinaus in der Nacht von Samstag auf Sonntag bis zum Anbruch der Dämmerung.
+<sup>3</sup> Schwarzwild, Fuchs und Dachs dürfen auch nachts bejagt werden. \*
+
+<sup>4</sup> Schwarzwild darf darüber hinaus in der Nacht von Samstag auf Sonntag bis vor Anbruch der Dämmerung und in der Nacht von Sonntag auf Montag ab Anbruch der Dämmerung bejagt werden. \*
 
 ###### § 12 \* Laute Jagd
 
@@ -178,15 +183,15 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 12a \* Drückjagd
 
-<sup>1</sup> Die Drückjagd ist eine Gesellschaftsjagd mit 3 oder mehr Jagdberechtigten, bei der das Wild durch möglichst wenig Beunruhigung durch die Treiber vor die Schützen gebracht wird. \*
+<sup>1</sup> Die Drückjagd ist eine Gesellschaftsjagd, bei der das Wild durch Treiber mit möglichst wenig Beunruhigung vor die Schützen gebracht wird. \*
 
-<sup>2</sup> Drückjagden dürfen im vorgesehenen Revierteil nicht durchgeführt werden, wenn in diesem die geschlossene Schneedecke eine Höhe von mehr als 20 cm aufweist.
+<sup>2</sup> … \*
 
 <sup>3</sup> Drückjagden dürfen durchgeführt werden:
 
-- a. ausschliesslich auf Schwarzwild aller Altersklassen, wenn Schwarzwild vorher im entsprechenden Revierteil bestätigt worden ist;
+- a. \* ausschliesslich auf Schwarzwild aller Altersklassen, wenn Schwarzwild im entsprechenden Revierteil regelmässig vorkommt oder unmittelbar bestätigt wurde;
 - b. bei Bedarf in landwirtschaftlichen Kulturen, vom 1. Juli bis 30. September;
-- c. höchstens 1-mal pro Kalenderwoche auf dem Feld und im Wald, vom 16. Dezember bis 31. Januar.
+- c. \* höchstens 1-mal pro Kalenderwoche auf dem Feld und im Wald, vom 16. Dezember bis Ende Februar;
 
 <sup>4</sup> In begründeten Fällen kann die Fachstelle mehr als 1 Drückjagd pro Kalenderwoche bewilligen.
 
@@ -222,7 +227,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Die Fachstelle kann den Einsatz verbotener Hilfsmittel erlauben.
 
-###### § 16 Verbot bestimmter Hunde
+###### § 16 Einsatz von Hunden auf der Jagd \*
 
 <sup>1</sup> Auf der Jagd dürfen keine Hunde verwendet werden, die das Wild anhaltend verfolgen oder hetzen.
 
@@ -240,7 +245,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>2</sup> An den Kirrungen dürfen ausschliesslich einheimische Futtermittel, wie beispielsweise Mais, als Lockfutter ausgebracht werden.
 
-<sup>3</sup> Die ausgebrachte Futtermenge darf, bezogen auf deren Trockengehalt und die Grösse der Kirrung, höchstens 1 kg pro Tag betragen.
+<sup>3</sup> Die ausgebrachte Futtermenge darf, bezogen auf deren Trockengewicht, höchstens 1 kg pro Tag betragen. \*
 
 <sup>4</sup> Die Fachstelle kann die Anzahl, Lage und den Betrieb von Kirrungen beschränken.
 
@@ -449,7 +454,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 <sup>1</sup> Ein Fehlabschuss liegt vor, wenn von jagdbaren Tieren:
 
 - a. führende Muttertiere versehentlich erlegt worden sind, deren Jungtiere noch nicht selbständig sind und auf den Schutz des Muttertieres angewiesen sind (Laktation, Schutz);
-- b. solche in deren Schonzeit versehentlich erlegt worden sind.
+- b. \* solche in deren Schonzeit, unter Einhaltung der üblichen jagdlichen Vorsichtsmassnahmen, versehentlich erlegt worden sind.
 
 <sup>2</sup> Der Abschuss von geschützten Tieren gilt nicht als Fehlabschuss und muss zur Anzeige gebracht werden.
 
@@ -457,11 +462,11 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Die Fachstelle verfügt bei einem Fehlabschuss eine Gebühr von:
 
-- a. 100% des Verwertungserlöses, wenn innerhalb der letzten 12 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
+- a. \* 100% des Verwertungserlöses, wenn innerhalb der letzten 12 Monate maximal 1 Fehlabschuss des Jagdberechtigten verzeichnet ist;
 - b. 50% des Verwertungserlöses, wenn innerhalb der letzten 18 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
 - c. 20% des Verwertungserlöses, wenn innerhalb der letzten 24 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind.
 
-<sup>2</sup> 2 und mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige gebracht.
+<sup>2</sup> 3 und mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige gebracht. \*
 
 <sup>3</sup> Keine Gebühr wird erhoben, wenn glaubhaft dargelegt werden kann, dass die allgemein üblichen jagdlichen Vorsichtsmassnahmen getroffen worden sind. \*
 
@@ -500,8 +505,8 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Aufgehoben werden:
 
-- a. die Jagdverordnung vom 30. März 1993[^2];
-- b. die Verordnung vom 26. Februar 2002[^3] über die Jagdpassgebühren, Wildschadenzuschläge sowie Gebühren von Jagdfähigkeitsausweisen, Abschuss- und Haltebewilligungen (Jagdgebührenverordnung).
+- a. die Jagdverordnung vom 30. März 1993[^3];
+- b. die Verordnung vom 26. Februar 2002[^4] über die Jagdpassgebühren, Wildschadenzuschläge sowie Gebühren von Jagdfähigkeitsausweisen, Abschuss- und Haltebewilligungen (Jagdgebührenverordnung).
 
 ###### § 40 Inkrafttreten
 
@@ -550,6 +555,23 @@ GS 36.0358
 | 25.03.2014 | 01.05.2014 | § 3c | eingefügt | GS 2014.028 |
 | 25.03.2014 | 01.05.2014 | § 37 Abs. 1 | geändert | GS 2014.028 |
 | 25.03.2014 | 01.05.2014 | § 37 Abs. 2 | geändert | GS 2014.028 |
+| 06.12.2016 | 01.01.2017 | § 4 Abs. 1 | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 4 Abs. 1, Bst. a. | eingefügt | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 4 Abs. 1, Bst. b. | eingefügt | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 8 Abs. 5, Bst. b. | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 9 Abs. 1, Bst. a. | aufgehoben | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 9 Abs. 1, Bst. b. | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 11 Abs. 3 | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 11 Abs. 4 | eingefügt | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 12a Abs. 1 | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 12a Abs. 2 | aufgehoben | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 12a Abs. 3, Bst. a. | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 12a Abs. 3, Bst. c. | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 16 | Titel geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 17 Abs. 3 | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 35 Abs. 1, Bst. b. | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 36 Abs. 1, Bst. a. | geändert | GS 2016.069 |
+| 06.12.2016 | 01.01.2017 | § 36 Abs. 2 | geändert | GS 2016.069 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -560,20 +582,34 @@ GS 36.0358
 | § 3a | 25.03.2014 | 01.05.2014 | eingefügt | GS 2014.028 |
 | § 3b | 25.03.2014 | 01.05.2014 | eingefügt | GS 2014.028 |
 | § 3c | 25.03.2014 | 01.05.2014 | eingefügt | GS 2014.028 |
+| § 4 Abs. 1 | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
+| § 4 Abs. 1, Bst. a. | 06.12.2016 | 01.01.2017 | eingefügt | GS 2016.069 |
+| § 4 Abs. 1, Bst. b. | 06.12.2016 | 01.01.2017 | eingefügt | GS 2016.069 |
 | § 5 | 26.02.2013 | 01.04.2013 | totalrevidiert | GS 38.64 |
 | § 7 Abs. 2, Bst. c. | 21.10.2008 | 15.11.2008 | geändert | GS 36.793 |
 | § 8 Abs. 1 | 21.10.2008 | 15.11.2008 | geändert | GS 36.793 |
 | § 8 Abs. 5 | 21.10.2008 | 15.11.2008 | geändert | GS 36.793 |
+| § 8 Abs. 5, Bst. b. | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
 | § 9 | 21.10.2008 | 15.11.2008 | totalrevidiert | GS 36.793 |
+| § 9 Abs. 1, Bst. a. | 06.12.2016 | 01.01.2017 | aufgehoben | GS 2016.069 |
+| § 9 Abs. 1, Bst. b. | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
 | § 10 | 26.02.2013 | 01.04.2013 | totalrevidiert | GS 38.64 |
 | § 11 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | GS 37.316 |
+| § 11 Abs. 3 | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
+| § 11 Abs. 4 | 06.12.2016 | 01.01.2017 | eingefügt | GS 2016.069 |
 | § 12 | 25.01.2011 | 01.03.2011 | totalrevidiert | GS 37.379 |
 | § 12a | 25.01.2011 | 01.03.2011 | eingefügt | GS 37.379 |
 | § 12a Abs. 1 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 12a Abs. 1 | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
+| § 12a Abs. 2 | 06.12.2016 | 01.01.2017 | aufgehoben | GS 2016.069 |
+| § 12a Abs. 3, Bst. a. | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
+| § 12a Abs. 3, Bst. c. | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
 | § 13 Abs. 1, Bst. b. | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
 | § 13 Abs. 1, Bst. c. | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
 | § 13 Abs. 3 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 16 | 06.12.2016 | 01.01.2017 | Titel geändert | GS 2016.069 |
 | § 16 Abs. 3 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 17 Abs. 3 | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
 | § 17 Abs. 5 | 26.02.2013 | 01.04.2013 | eingefügt | GS 38.64 |
 | § 22 Abs. 1, Bst. h. | 26.02.2013 | 01.04.2013 | aufgehoben | GS 38.64 |
 | § 23 Abs. 2<sup>bis</sup> | 26.02.2013 | 01.04.2013 | aufgehoben | GS 38.64 |
@@ -589,10 +625,14 @@ GS 36.0358
 | § 34 Abs. 2 | 25.01.2011 | 01.03.2011 | geändert | GS 37.379 |
 | § 34 Abs. 3 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
 | § 34 Abs. 5 | 26.02.2013 | 01.04.2013 | geändert | GS 38.64 |
+| § 35 Abs. 1, Bst. b. | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
+| § 36 Abs. 1, Bst. a. | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
+| § 36 Abs. 2 | 06.12.2016 | 01.01.2017 | geändert | GS 2016.069 |
 | § 36 Abs. 3 | 21.10.2008 | 15.11.2008 | eingefügt | GS 36.793 |
 | § 37 Abs. 1 | 25.03.2014 | 01.05.2014 | geändert | GS 2014.028 |
 | § 37 Abs. 2 | 25.03.2014 | 01.05.2014 | geändert | GS 2014.028 |
 
-[^1]: GS 37.198, SGS 547
-[^2]: GS 31.211, SGS 520.11
-[^3]: GS 34.435, SGS 521.21
+[^1]: GS 36.0645, SGS 521.11
+[^2]: GS 37.198, SGS 547
+[^3]: GS 31.211, SGS 520.11
+[^4]: GS 34.435, SGS 521.21
