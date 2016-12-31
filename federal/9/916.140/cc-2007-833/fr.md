@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordonnance du 14 novembre 2007 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20150101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la viticulture et l’importation de vin
 916.140
 
 (Ordonnance sur le vin)
-du 14 novembre 2007 (Etat le 1er janvier 2015)
+du 14 novembre 2007 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 4, 63, al 2, 4 et 5, 64, al. 1, 2 et 4, 170, al. 3, et 177 de la loi du
@@ -71,6 +71,10 @@ e.
 
 des conditions hydrologiques du sol;
 
+f.
+
+de l’importance de la surface au regard de la protection de la nature.
+
 RO 2007 6267
 1
 RS 910.1
@@ -82,14 +86,10 @@ RS 0.916.026.81
 1
 
 916.140
-f.
 
 Production agricole
 
-de l’importance de la surface au regard de la protection de la nature.
-
 3 Pour les nouvelles plantations non destinées à la production vinicole, le canton
-
 peut remplacer le régime de l’autorisation par la notification obligatoire.
 4 Aucune
 
@@ -387,10 +387,10 @@ conformément à l’al. 2.
 
 teneurs suivantes:
 cépages blancs
-°Brix
+Brix
 
 cépages rouges
-°Brix
+Brix
 
 Région Suisse romande
 
@@ -476,7 +476,8 @@ pour les raisins de cépages blancs et de 15,2 °Brix pour les raisins de cépag
 
 c.
 
-la production à l’unité de surface est limitée à 1,8 kg/m2 s’agissant des raisins de cépages blancs et à 1,6 kg/m2 s’agissant des raisins de cépages rouges.
+la production à l’unité de surface est limitée à 1,8 kg/m2 s’agissant des raisins de cépages blancs et à 1,6 kg/m2 s’agissant des raisins de cépages
+rouges.
 
 2 La surface viticole affectée à la production de vin de pays par l’exploitant doit être
 
@@ -1082,16 +1083,17 @@ Art. 43
 Exceptions au régime du permis d’importation
 
 Un permis général d’importation (PGI) n’est pas nécessaire dans les cas suivants:
-a.
-
-importations, dans le cadre du «contingent particulier», de vins naturels correspondant aux numéros du tarif douanier 2204.2921, 2922, 2931 et 2932;
-
+a.28 importations, dans le cadre du «contingent particulier», de vins naturels correspondant aux numéros du tarif douanier 2204.2221, 2222, 2231, 2232,
+2923, 2924, 2933 et 2934;
 b.
 
 importations provenant de vignes en propre, effectuées en vertu de l’art. 46;
 
-c.28 importations de vins doux, de spécialités et de mistelles du numéro du tarif
+c.29
+
+importations de vins doux, de spécialités et de mistelles du numéro du tarif
 douanier 2204.2150.
+
 Art. 44
 
 Conditions particulières pour l’attribution des parts de contingent
@@ -1110,6 +1112,11 @@ qui remplissent les obligations décrites à l’art. 34.
 
 2 Les parts du «contingent particulier» ne sont attribuées qu’aux personnes:
 
+28
+29
+
+14
+
 a.
 
 qui importent les vins dans des récipients d’une contenance supérieure à 2
@@ -1120,6 +1127,15 @@ b.
 qui les destinent uniquement à leurs clients particuliers (hôteliers et restaurateurs inclus), qui achètent les vins pour leur propre usage ou le débit dans
 leur restaurant ou hôtel, toute autre forme de commerce étant exclue.
 
+Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
+Nouvelle teneur selon le ch. 8 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
+agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+
+916.140
+
+O sur le vin
+
 Art. 45
 
 Attribution des parts de contingent tarifaire
@@ -1129,22 +1145,10 @@ Attribution des parts de contingent tarifaire
 «contingent particulier» mentionné à l’al. 3) sont attribuées dans l’ordre de réception
 des déclarations d’importation.
 2 La répartition du contingent tarifaire de jus de raisin n’est pas réglementée.
-
-28
-
-14
-
-Nouvelle teneur selon le ch. 8 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-
-916.140
-
-O sur le vin
-
 3 Les parts du «contingent particulier» sont attribuées chaque année pour un volume
 
 de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la
-gestion du contingent de vins français destinés à la clientèle particulière suisse29. Les
+gestion du contingent de vins français destinés à la clientèle particulière suisse30. Les
 importations ne sont pas imputées au contingent tarifaire.
 Art. 46
 
@@ -1152,8 +1156,8 @@ Importations provenant de vignes en propre
 
 1 Une quantité de 100 litres de vin provenant de vignes en propre figurant aux numé-
 
-ros du tarif douanier 2204.2921, 2931 et 2932 peut être importée annuellement par
-ménage ou par entreprise au TC à condition:
+ros du tarif douanier 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 et 2934 peut
+être importée annuellement par ménage ou par entreprise au TC à condition:31
 a.
 
 que les vins soient importés dans des récipients d’une contenance supérieure
@@ -1194,39 +1198,43 @@ l’ancien droit fédéral.
 3 Les cantons doivent adapter leurs dispositions relatives aux vins d’appellation
 
 d’origine contrôlée le 1er juin 2009 au plus tard.
-Art. 49
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins30 et l’ordonnance du 7 décembre 1998 sur le vin31 sont abrogées.
-
-29
 30
 31
 
 RS 0.946.293.492.1
-[RO 1997 1182, 1999 303 ch. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
-ch. II 102]
-[RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53]
+Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des
+douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
 
 15
 
 916.140
-Art. 50
+Art. 49
 
 Production agricole
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins32 et l’ordonnance du 7 décembre 1998 sur le vin33 sont abrogées.
+Art. 50
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
+32
+33
+
 16
+
+[RO 1997 1182, 1999 303 ch. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
+ch. II 102]
+[RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53]
 
 916.140
 
 O sur le vin
 
-Annexe 132
+Annexe 134
 (art. 19, al. 1)
 
 Termes vinicoles spécifiques
@@ -1237,63 +1245,74 @@ Définitions
 Auslese/Sélection/
 Selezione
 
-Dénomination pour un vin d’appellation d’origine
-contrôlée définie par la législation cantonale.
+Dénomination pour un vin d’appellation d’origine contrôlée
+définie par la législation cantonale.
 
-Beerenauslese/
-Sélection
-de grains nobles
-
-Vin d’appellation d’origine contrôlée élaboré avec des
-raisins atteints par la pourriture noble. La teneur naturelle
-minimale en sucre est fixée par les cantons. Elle est au
-minimum de 26,0 % Brix. Tout enrichissement ou
-concentration est interdit.
-
+Beerenauslese/Sélection de Vin d’appellation d’origine contrôlée élaboré avec des raisins
+grains nobles
+atteints par la pourriture noble. La teneur naturelle minimale en
+sucre est fixée par les cantons. Elle est au minimum de 26,0 %
+Brix. Tout enrichissement ou concentration est interdit.
 Beerli/Beerliwein
 
-Vin rouge d’appellation d’origine contrôlée vinifié sans
-les rafles.
+Vin rouge d’appellation d’origine contrôlée vinifié sans les rafles.
 
-Château/Castello/
-Schloss
+Château/Castello/Schloss
 
-Dénomination pour un vin d’appellation d’origine
-contrôlée définie par la législation cantonale.
+Dénomination pour un vin d’appellation d’origine contrôlée
+définie par la législation cantonale.
 
 Eiswein/Vin de glace
 
-Vin d’appellation d’origine contrôlée issu de raisins gelés
-sur souche au moment de la récolte et pressés avant
-leur dégel. La récolte doit avoir lieu à une température
-inférieure ou égale à –7 °C. Tout enrichissement ou
-concentration est interdit. Minimum 15 % vol. d’alcool
-en puissance, soit 25,3 % Brix minimum.
+Vin d’appellation d’origine contrôlée issu de raisins
+gelés sur souche au moment de la récolte et pressés avant leur
+dégel. La récolte doit avoir lieu à une température inférieure ou
+égale à –7 °C. Tout enrichissement ou concentration est interdit.
+Minimum 15 % vol. d’alcool en puissance, soit 25,3 % Brix
+minimum.
 
-Federweiss/
-Weissherbst
+Federweiss/Weissherbst
 
-Vin d’appellation d’origine contrôlée de Suisse alémanique
-issu de raisins de cépages rouges pressés avant ou en début
-de la fermentation.
+Vin d’appellation d’origine contrôlée de Suisse alémanique issu
+de raisins de cépages rouges pressés avant ou en début de la
+fermentation.
 
 Flétri, flétri sur souche
 
-Vin doux d’appellation d’origine contrôlée issu de raisins
-flétris sur souche, d’une teneur de 13 % vol. d’alcool
-en puissance au minimum, n’ayant subi aucune addition
-d’alcool, de sucre ou de jus de raisin concentré, et qui
-contient encore du sucre résiduel après fermentation
-normale. Tout enrichissement ou concentration est interdit.
-Les dénominations mi-flétri, semi-flétri, etc. sont interdites.
+Vin doux d’appellation d’origine contrôlée issu de raisins flétris
+sur souche, d’une teneur de 13 % vol. d’alcool en puissance au
+minimum, n’ayant subi aucune addition d’alcool, de sucre ou de
+jus de raisin concentré, et qui contient encore du sucre résiduel
+après fermentation normale. Tout enrichissement ou concentration
+est interdit. Les dénominations mi-flétri, semi-flétri, etc. sont
+interdites.
 
 Gletscherwein/
 Vin des Glaciers
 
-Vin d’appellation d’origine contrôlée du canton du Valais
-définie par la législation cantonale.
+Vin d’appellation d’origine contrôlée du canton du Valais définie
+par la législation cantonale.
 
-32
+Œil-de-Perdrix
+
+Vin rosé d’appellation d’origine contrôlée issu de raisins du
+cépage Pinot noir. Il peut être coupé uniquement avec du Pinot
+gris ou du Pinot blanc jusqu’à concurrence de 10 %.
+
+Passerillé/Strohwein/
+Sforzato
+
+Vin d’appellation d’origine contrôlée élaboré à partir de raisins
+blancs ou rouges séchés sur de la paille, des claies, des cagettes ou
+par autre méthode appropriée. Tout enrichissement ou
+concentration est interdit.
+
+Pressé doux/Süssdruck
+
+Vin rosé élaboré à partir de raisins rouges pressés avant ou durant
+la phase initiale de fermentation.
+
+34
 
 Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009 (RO 2010 733). Nouvelle teneur
 selon le ch. II al. 2 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
@@ -1309,49 +1328,23 @@ Désignations
 
 Définitions
 
-Œil-de-Perdrix
-
-Vin rosé d’appellation d’origine contrôlée issu de raisins
-du cépage Pinot noir. Il peut être coupé uniquement avec
-du Pinot gris ou du Pinot blanc jusqu’à concurrence de
-10 %.
-
-Passerillé/Strohwein/
-Sforzato
-
-Vin d’appellation d’origine contrôlée élaboré à partir de
-raisins blancs ou rouges séchés sur de la paille, des claies,
-des cagettes ou par autre méthode appropriée. Tout
-enrichissement ou concentration est interdit.
-
-Pressé doux/Süssdruck
-
-Vin rosé élaboré à partir de raisins rouges pressés avant
-ou durant la phase initiale de fermentation.
-
 Primeur/Novello/
 Vin nouveau
 
-Vin vinifié et mis en bouteille avant la fin de l’année
-de récolte.
+Vin vinifié et mis en bouteille avant la fin de l’année de récolte.
 
 Reserve/Réserve/
 Riserva/Reserva
 
-Vin d’appellation d’origine contrôlée selon la législation
-cantonale mis dans le commerce après une période de
-vieillissement d’au moins 18 mois pour les vins rouges et
-12 mois pour les vins blancs à partir du 1er octobre de
-l’année de récolte.
+Vin d’appellation d’origine contrôlée selon la législation cantonale
+mis dans le commerce après une période de vieillissement d’au
+moins 18 mois pour les vins rouges et 12 mois pour les vins blancs
+à partir du 1er octobre de l’année de récolte.
 
-Spätlese/
-Vendange tardive/
+Spätlese/Vendange tardive/ Vin d’appellation d’origine contrôlée issu de raisins récoltés selon
 Vendemmia tardiva
-
-Vin d’appellation d’origine contrôlée issu de raisins récoltés selon des critères définis dans la législation cantonale.
-La richesse naturelle en sucre doit être supérieure à la
-moyenne de l’année.
-
+des critères définis dans la législation cantonale. La richesse
+naturelle en sucre doit être supérieure à la moyenne de l’année.
 Sur lie(s)/auf der Hefe
 ausgebaut
 
@@ -1359,23 +1352,21 @@ Vin élevé sur lie pendant au moins un hiver.
 
 Trockenbeerenauslese
 
-Vin d’appellation d’origine contrôlée, constitué par des
-raisins flétris sur souche, récoltés et vinifiés selon la
-tradition en Suisse alémanique. Teneur naturelle minimale
-de 34,3 % Brix. Tout enrichissement ou concentration est
-interdit.
+Vin d’appellation d’origine contrôlée, constitué par des raisins
+flétris sur souche, récoltés et vinifiés selon la tradition en Suisse
+alémanique. Teneur naturelle minimale de 34,3 % Brix. Tout
+enrichissement ou concentration est interdit.
 
 Village(s)
 
-Dénomination pour un vin d’appellation d’origine
-contrôlée définie par la législation cantonale.
+Dénomination pour un vin d’appellation d’origine contrôlée
+définie par la législation cantonale.
 
 Vin doux naturel
 
-Synonyme pour un vin de liqueur répondant à une
-définition cantonale précise en matière de limitation de la
-production et de la teneur en sucre. Tout enrichissement ou
-concentration est interdit.
+Synonyme pour un vin de liqueur répondant à une définition
+cantonale précise en matière de limitation de la production et de la
+teneur en sucre. Tout enrichissement ou concentration est interdit.
 
 18
 
@@ -1383,7 +1374,7 @@ concentration est interdit.
 
 O sur le vin
 
-Annexe 233
+Annexe 235
 (art. 21, al.5)
 
 Table de conversion des degrés Brix et des degrés Oechslé
@@ -1653,7 +1644,7 @@ Température de référence: 20 °C
 128.1
 129.1
 
-33
+35
 
 Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
@@ -1662,14 +1653,9 @@ Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1e
 
 916.140
 
-20
-
 Production agricole
 
-O sur le vin
-
-916.140
-Annexe 334
+Annexe 336
 (art. 23, al. 1, let. b)
 
 Dénominations traditionnelles
@@ -1685,22 +1671,27 @@ Nostrano (TI et Mesolcina)
 Salvagnin (VD)
 Païen ou Heida (VS)
 
-34
+36
+
+20
 
 Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
+
+O sur le vin
+
+916.140
+Annexe 437
+
+37
+
+Abrogée par le ch. II al. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
 
 21
 
 916.140
 
-Production agricole
-
-Annexe 435
-
-35
-
 22
 
-Abrogée par le ch. II al. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3965).
+Production agricole
