@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/328"
 title: "Bundesgesetz vom 25. September 2015 über den Gütertransport durch Bahn- und Schifffahrtsunternehmen (Gütertransportgesetz, GüTG)"
 short: "GüTG"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-328-20160701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-328-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 

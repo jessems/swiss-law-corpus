@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/328"
 title: "Loi fédérale du 25 septembre 2015 sur le transport de marchandises par des entreprises de chemin de fer ou de navigation (Loi sur le transport de marchandises, LTM)"
 short: "LTM"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-328-20160701-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-328-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
