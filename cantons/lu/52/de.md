@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/53025/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/53026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. August 2016)
+vom 24. September 2002 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -1871,6 +1871,7 @@ Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
+Anhang 2
 
 Beschlussdatum
 24.09.2002
@@ -1923,6 +1924,7 @@ Beschlussdatum
 24.03.2015
 14.04.2016
 04.12.2012
+24.05.2016
 24.05.2016
 
 Inkrafttreten
@@ -1977,6 +1979,7 @@ Inkrafttreten
 12.06.2016
 01.08.2015
 01.08.2016
+01.01.2017
 
 Änderung
 Erstfassung
@@ -2026,6 +2029,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2083,6 +2087,7 @@ G 2015 109
 G 2016 113
 G 2012 377
 G 2016 83
+G 2016 83
 
 Nr. 52
 
@@ -2137,6 +2142,7 @@ Beschlussdatum
 12.04.2016
 14.04.2016
 24.05.2016
+24.05.2016
 05.07.2016
 05.07.2016
 05.07.2016
@@ -2190,6 +2196,7 @@ Inkrafttreten
 01.08.2016
 12.06.2016
 01.08.2016
+01.01.2017
 01.08.2016
 01.08.2016
 01.08.2016
@@ -2242,6 +2249,7 @@ Anhang 1
 § 63 Abs. 2
 § 78 Abs. 2
 Anhang 1
+Anhang 2
 Anhang 2
 § 4 Abs. 1, e.
 § 4 Abs. 1, f.
@@ -2296,6 +2304,7 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 geändert
 geändert
 eingefügt
@@ -2348,6 +2357,7 @@ G 2015 109
 G 2015 115
 G 2016 89
 G 2016 113
+G 2016 83
 G 2016 83
 G 2016 118
 G 2016 118
@@ -2571,7 +2581,7 @@ Nr. 52-A2
 
 1
 Anhang 2
-(Stand 01.08.2016)
+(Stand 01.01.2017)
 
 Entlastungen an kantonalen Schulen (§ 80)
 A. Kantonsschulen
@@ -2702,16 +2712,29 @@ Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
 Entlastungen an Volksschulen (§ 80)
 Schulleitung
 –
+–
 
 pro Klasse
+zusätzliches Sockelpensum in Gemeinden mit
+– bis zu 60 Lernenden
+– 61 bis 120 Lernenden
+– 121 bis 180 Lernenden
 
-13⁄8
+11⁄2
 
 Lektionen
 
-Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste
-und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung
-erlässt Richtlinien.
+2
+21⁄2
+3
+
+Lektionen
+Lektionen
+Lektionen
+
+Integrative Förderung, integrative Sonderschulung, Tagesstrukturen und schulische
+Dienste sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt
+Richtlinien.
 Sonderfunktionen (Schulpool)
 –
 
