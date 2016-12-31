@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.113"
 title: "Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum)"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/111597/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/236641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20754"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Berufsbildung (Prüfungs- und Promotionsreglement für die
 Berufsmaturität am Gewerblich-industriellen
 Bildungszentrum und am Kaufmännischen
 Bildungszentrum)
-Vom 21. November 2005 (Stand 1. August 2007)
+Vom 21. November 2005 (Stand 1. Januar 2017)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung)
@@ -78,14 +78,16 @@ Promotionskonferenz
 Der Promotionskonferenz gehören die Leitung der Berufsmaturitätsschule
 und die Lehrpersonen, die während dem Semester unterrichtet haben, an.
 2
-Die Promotionskonferenz nimmt unter dem Vorsitz der Leitung der Berufsmaturitätsschule die Schlussbeurteilung vor und stellt das Promotionsergebnis fest.
+Die Promotionskonferenz nimmt unter dem Vorsitz der Leitung der
+Berufsmaturitätsschule die Schlussbeurteilung vor und stellt das Promotionsergebnis fest.
 3
 Die Schlussbeurteilung und die Festsetzung der Semesternote kann im Zirkularverfahren vorgenommen werden.
 § 5
 Promotion
 1
 Für die lehrbegleitenden Modelle und berufsbegleitenden Teilzeitmodelle
-gelten die Promotionsvorschriften gemäss Art. 14 der eidgenössischen Berufsmaturitätsverordnung1). *
+gelten die Promotionsvorschriften gemäss Art. 17 der eidgenössischen
+Berufsmaturitätsverordnung1). *
 2
 Beim einjährigen Vollzeitmodell für gelernte Berufsleute kann die Promotion vom ersten ins zweite Semester nur definitiv erfolgen. Wer nicht promoviert wird, muss die Schule verlassen.
 § 6
@@ -124,12 +126,12 @@ Interdisziplinäre Projektarbeit
 Eine Interdisziplinäre Projektarbeit (IDPA) ist obligatorischer Bestandteil
 der Berufsmaturität.
 2
-Die IDPA wird mit Titel, Gesamtnote und Bezeichnung der beurteilten Fächer im BM-Abschlusszeugnis ausgewiesen.
+Die IDPA wird mit Gesamtnote und Titel der IDPA im BM-Abschlusszeugnis ausgewiesen. *
 § 10
 Abwesenheit
 1
-Kandidatinnen und Kandidaten, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen an den Prüfungen nicht teilnehmen können, haben
-dies unverzüglich der Leitung der Berufsmaturitätsschule oder der Prüfungsleitung zu melden. Bei Krankheit oder Unfall ist ein Arztzeugnis einzureichen.
+Kandidatinnen und Kandidaten, die wegen Krankheit, Unfall oder aus
+anderen wichtigen Gründen an den Prüfungen nicht teilnehmen können, haben dies unverzüglich der Leitung der Berufsmaturitätsschule oder der Prüfungsleitung zu melden. Bei Krankheit oder Unfall ist ein Arztzeugnis einzureichen.
 2
 Bei Fernbleiben ohne wichtigen Grund wird im entsprechenden Fach die
 Note 1 erteilt.
@@ -154,7 +156,7 @@ nicht ablegen, nicht rechtzeitig oder nicht am vorgegebenen Prüfungsort erschei
 2
 Bei leichtem Verschulden kann die Prüfungsleitung auf Gesuch der Kandidatin/ des Kandidaten eine Nachprüfung ansetzen. Die Kandidatin/der Kandidat trägt die Kosten der Nachprüfung bis maximal Fr. 500.– pro Fach.
 3
-§ 16 Abs. 2 und 3 der Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung der Lehrabschlussprüfungen) 1) gelten sinngemäss.
+§ 16 Abs. 2 und 3 der Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung der Lehrabschlussprüfungen)2) gelten sinngemäss.
 § 13
 Weitere Bestimmungen
 1
@@ -172,7 +174,7 @@ Dieses Reglement tritt rückwirkend am 1. August 2005 in Kraft.
 2
 Mit dem Inkrafttreten dieses Reglements werden alle ihm vorangegangenen und widersprechenden Erlasse aufgehoben.
 
-1)
+2)
 
 4
 
@@ -189,6 +191,8 @@ Beschluss
 22.10.2007
 22.10.2007
 22.10.2007
+22.11.2016
+22.11.2016
 
 Inkrafttreten
 01.08.2005
@@ -198,6 +202,8 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2007
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -207,6 +213,8 @@ Erlass
 §8
 §9
 § 14 Abs. 1
+§ 5 Abs. 1
+§ 9 Abs. 2
 
 Änderung
 Erstfassung
@@ -215,6 +223,8 @@ eingefügt
 geändert
 aufgehoben
 totalrevidiert
+geändert
+geändert
 geändert
 
 GS Fundstelle
@@ -225,6 +235,8 @@ GS 29, 367
 GS 29, 367
 GS 29, 367
 GS 29, 367
+GS 2016/051
+GS 2016/051
 
 5
 
@@ -236,8 +248,10 @@ Erlass
 § 1 Abs. 2, f)
 § 2 Abs. 1, e)
 § 5 Abs. 1
+§ 5 Abs. 1
 §8
 §9
+§ 9 Abs. 2
 § 14 Abs. 1
 
 6
@@ -247,8 +261,10 @@ Beschluss
 22.10.2007
 22.10.2007
 22.10.2007
+22.11.2016
 22.10.2007
 22.10.2007
+22.11.2016
 22.10.2007
 
 Inkrafttreten
@@ -256,8 +272,10 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2007
+01.01.2017
 01.08.2007
 01.08.2007
+01.01.2017
 01.08.2007
 
 Änderung
@@ -265,8 +283,10 @@ Erstfassung
 eingefügt
 eingefügt
 geändert
+geändert
 aufgehoben
 totalrevidiert
+geändert
 geändert
 
 GS Fundstelle
@@ -274,6 +294,8 @@ GS 28, 539
 GS 29, 367
 GS 29, 367
 GS 29, 367
+GS 2016/051
 GS 29, 367
 GS 29, 367
+GS 2016/051
 GS 29, 367
