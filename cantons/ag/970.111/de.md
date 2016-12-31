@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.111"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/465/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/100"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über das Gastgewerbe und den Kleinhandel mit
 alkoholhaltigen Getränken (Gastgewerbeverordnung,
 GGV)
-Vom 25. März 1998 (Stand 1. September 2015)
+Vom 25. März 1998 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf §§ 2 Abs. 2, 9 Abs. 2, 10 Abs. 2, 11 Abs. 3 und 12 Abs. 1 des Gesetzes
@@ -63,11 +63,12 @@ b)
 ein stark eingeschränktes Speise- und Getränkesortiment führt.
 § 4
 Einzelanlässe
-1
 Landwirtschaftsbetriebe sowie Vereine und ähnliche Organisationen dürfen Anlässe mit Wirtetätigkeit ohne Beizug einer Person mit einem Fähigkeitsausweis durchführen, sofern die Durchführung solcher Anlässe als Nebentätigkeit des Betriebs,
 des Vereins oder der Organisation erscheint.
 2
 Für die Durchführung von Degustationen ist kein Fähigkeitsausweis erforderlich.
+1
+
 § 5
 Zwischenregelung
 1
@@ -105,7 +106,8 @@ Prüfung des Fähigkeitsausweises
 Der Gemeinderat prüft den eingereichten aargauischen Fähigkeitsausweis auf die
 Gültigkeit.
 2
-Er übermittelt nichtaargauische Fähigkeitsausweise dem Departement Volkswirtschaft und Inneres zur Durchführung des Anerkennungsverfahrens. *
+Er übermittelt nichtaargauische Fähigkeitsausweise dem Departement Gesundheit
+und Soziales (DGS) zur Durchführung des Anerkennungsverfahrens. *
 
 1.4. Aargauischer Fähigkeitsausweis
 § 8
@@ -117,8 +119,7 @@ Die Wirtefachprüfung ist vor der kantonalen Wirteprüfungskommission abzulegen.
 § 9
 Wirteprüfungskommission
 1
-Das Departement Volkswirtschaft und Inneres wählt eine kantonale Wirteprüfungskommission, die sich aus einer Präsidentin oder einem Präsidenten sowie den
-erforderlichen Fachpersonen zusammensetzt. *
+Das DGS wählt eine kantonale Wirteprüfungskommission, die sich aus einer Präsidentin oder einem Präsidenten sowie den erforderlichen Fachpersonen zusammensetzt. *
 2
 Die Wirteprüfungskommission bestimmt die Termine sowie den Ablauf der Prüfungen.
 § 10
@@ -127,7 +128,7 @@ Zulassung zur Wirtefachprüfung
 Zur Wirtefachprüfung wird zugelassen, wer eine praktische Tätigkeit von mindestens sechs Monaten nachweist, bei der die erforderlichen praktischen Kenntnisse
 über die Hygiene erworben werden konnten.
 2
-Über die Zulassung zur Wirtefachprüfung entscheidet das Departement Volkswirtschaft und Inneres. *
+Über die Zulassung zur Wirtefachprüfung entscheidet das DGS. *
 3
 Nach dem Zulassungsentscheid ist die Prüfungsgebühr zu entrichten.
 
@@ -205,13 +206,13 @@ Grund einer Fachprüfung, die der aargauischen Wirtefachprüfung gleichwertig is
 ausgestellt worden sind, und die ausweistragende Person eine ausreichende praktische Tätigkeit gemäss § 10 nachweist.
 § 18
 Zuständigkeit und Verfahren
-1
-Das Departement Volkswirtschaft und Inneres ist zuständig für die Anerkennung
-von Fähigkeitsausweisen. *
+Das DGS ist zuständig für die Anerkennung von Fähigkeitsausweisen. *
 2
 Der Entscheid wird der ausweistragenden Person schriftlich eröffnet.
 3
 Das Anerkennungsverfahren ist kostenlos.
+1
+
 § 19
 Ergänzungsprüfung
 1
@@ -231,9 +232,6 @@ Das Gesuch für die Bewilligung der Verlängerung der Öffnungszeit für einen b
 Gemeinderat eingereicht werden.
 1
 
-5
-
-970.111
 2. Beherbergung
 § 21
 Aufbewahrungsfrist
@@ -241,13 +239,16 @@ Die Unterlagen der Gästekontrolle sind während fünf Jahren aufzubewahren.
 
 1
 
+5
+
+970.111
 3. Kleinhandel mit Spirituosen
 § 22
 Bewilligung
 1
 Die Bewilligung für den Kleinhandel mit Spirituosen lautet auf die für die Betriebsführung verantwortliche natürliche Person.
 2
-Die Bewilligung wird durch das Departement Volkswirtschaft und Inneres erteilt. *
+Die Bewilligung wird durch das DGS erteilt. *
 
 4. Abgaben
 § 23
@@ -275,20 +276,18 @@ Fr. 30.– bis Fr. 100.–
 
 § 24
 Alkoholabgabe
-Die Inhaber und Inhaberinnen einer Bewilligung für den Kleinhandel mit Spirituosen sind verpflichtet, die zur Festlegung der Alkoholabgabe erforderlichen Umsatzzahlen dem Departement Volkswirtschaft und Inneres mitzuteilen. *
+Die Inhaberinnen und Inhaber einer Bewilligung für den Kleinhandel mit Spirituosen sind verpflichtet, die zur Festlegung der Alkoholabgabe erforderlichen Umsatzzahlen dem DGS mitzuteilen. *
 2
 Die Festsetzung der jährlich zu entrichtenden Alkoholabgabe erfolgt alle vier Jahre
-durch Verfügung des Departements Volkswirtschaft und Inneres auf Grund des Umsatzes im vorletzten Jahr der vergangenen Veranlagungsperiode. *
+durch Verfügung des DGS auf Grund des Umsatzes im vorletzten Jahr der vergangenen Veranlagungsperiode. *
 3
 Bei Aufnahme der Wirte- oder Verkaufstätigkeit während einer Veranlagungsperiode wird die Alkoholabgabe bis zur nächsten ordentlichen Veranlagung nach Ermessen festgesetzt.
 4
 Die Alkoholabgabe ist im Voraus zu entrichten.
 1
 
-6
-
-970.111
 § 24a * Einzelanlässe
+1
 Die Alkoholabgabe für den Kleinhandel mit Spirituosen an Einzelanlässen beträgt:
 a)
 Für Einzelanlässe, die höchstens einen Tag dauern
@@ -299,8 +298,9 @@ Fr. 10.– bis Fr. 30.–
 c)
 Für Einzelanlässe, die mehrere Tage dauern und mehrere Festwirtschaften umfassen
 Fr. 250.– bis Fr. 2'000.–
-1
+6
 
+970.111
 5. Verfahren
 § 25
 Zuständigkeit
@@ -334,12 +334,16 @@ Text im betreffenden Erlass eingefügt.
 Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom
 8. November 1982 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+§ 28 *
+
 1)
 2)
 3)
 4)
 5)
 6)
+
+…
 
 AGS Bd. 9 S. 314; aufgehoben (AGS 2000 S. 307)
 AGS Bd. 6 S. 238
@@ -351,18 +355,13 @@ AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109; 1996 S. 79; 1997 S. 69 (SAR 1
 7
 
 970.111
-§ 28 * Übergangsbestimmung
-Für bestehende Bewilligungen, die zum Verkauf oder Ausschank von Spirituosen
-berechtigen, stellt das Departement Volkswirtschaft und Inneres bei Bedarf, spätestens aber bei Ablauf der Gültigkeit, ohne Kostenfolge neue Dokumente aus.
-1
-
 § 29
 Publikation; Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt zusammen
 mit dem Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen
 Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997 1) am 1. Mai 1998
 in Kraft.
+1
 
 Aarau, 25. März 1998
 
@@ -392,6 +391,14 @@ Beschluss
 10.08.2005
 01.07.2015
 01.07.2015
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
 
 Inkrafttreten
 01.09.2005
@@ -404,6 +411,14 @@ Inkrafttreten
 01.09.2005
 01.09.2015
 01.09.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 § 7 Abs. 2
@@ -416,6 +431,14 @@ Element
 § 28
 § 23 Abs. 1, lit. d)
 § 24a
+§ 7 Abs. 2
+§ 9 Abs. 1
+§ 10 Abs. 2
+§ 18 Abs. 1
+§ 22 Abs. 2
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 28
 
 Änderung
 geändert
@@ -428,6 +451,14 @@ geändert
 totalrevidiert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2005 S. 461
@@ -440,6 +471,14 @@ AGS 2005 S. 461
 AGS 2005 S. 462
 AGS 2015/4-3
 AGS 2015/4-3
+AGS 2016/7-39
+AGS 2016/7-39
+AGS 2016/7-39
+AGS 2016/7-39
+AGS 2016/7-39
+AGS 2016/7-39
+AGS 2016/7-39
+AGS 2016/7-39
 
 9
 
@@ -448,41 +487,65 @@ AGS 2015/4-3
 Änderungstabelle - Nach Paragraph
 Element
 § 7 Abs. 2
+§ 7 Abs. 2
+§ 9 Abs. 1
 § 9 Abs. 1
 § 10 Abs. 2
+§ 10 Abs. 2
 § 18 Abs. 1
+§ 18 Abs. 1
+§ 22 Abs. 2
 § 22 Abs. 2
 § 23 Abs. 1, lit. d)
 § 24 Abs. 1
+§ 24 Abs. 1
+§ 24 Abs. 2
 § 24 Abs. 2
 § 24a
+§ 28
 § 28
 
 10
 
 Beschluss
 10.08.2005
+02.11.2016
 10.08.2005
+02.11.2016
 10.08.2005
+02.11.2016
 10.08.2005
+02.11.2016
 10.08.2005
+02.11.2016
 01.07.2015
 10.08.2005
+02.11.2016
 10.08.2005
+02.11.2016
 01.07.2015
 10.08.2005
+02.11.2016
 
 Inkrafttreten
 01.09.2005
+01.01.2017
 01.09.2005
+01.01.2017
 01.09.2005
+01.01.2017
 01.09.2005
+01.01.2017
 01.09.2005
+01.01.2017
 01.09.2015
 01.09.2005
+01.01.2017
 01.09.2005
+01.01.2017
 01.09.2015
 01.09.2005
+01.01.2017
 
 Änderung
 geändert
@@ -493,17 +556,33 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 totalrevidiert
+aufgehoben
 
 AGS Fundstelle
 AGS 2005 S. 461
+AGS 2016/7-39
 AGS 2005 S. 461
+AGS 2016/7-39
 AGS 2005 S. 461
+AGS 2016/7-39
 AGS 2005 S. 461
+AGS 2016/7-39
 AGS 2005 S. 461
+AGS 2016/7-39
 AGS 2015/4-3
 AGS 2005 S. 461
+AGS 2016/7-39
 AGS 2005 S. 461
+AGS 2016/7-39
 AGS 2015/4-3
 AGS 2005 S. 462
+AGS 2016/7-39
