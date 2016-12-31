@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.211"
 title: "Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut)"
 lang: "de"
-version: "2016-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/414.211/versions/1053/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/414.211/versions/1144/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13606"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Kantonsschule (Organisationsstatut)
 
-vom 20.06.2011 (Stand 01.08.2016)
+vom 20.06.2011 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 - a. \* es beträgt nach Abschluss der Schulpflicht Fr. 800.– je Jahr für Studierende, deren unterstützungspflichtige Erziehungsberechtigte zivilrechtlichen Wohnsitz im Kanton haben;
 - b. es entspricht für ausserkantonale Schülerinnen und Schüler sowie Studierende aus Kantonen, die im Rahmen des Regionalen Schulabkommens Innerschweiz Beiträge für den ausserkantonalen Schulbesuch ihrer Studierenden entrichten, dem Schulgeld für Obwaldner Schülerinnen und Schüler sowie Studierende;
-- c. es entspricht für ausserkantonale Schülerinnen und Schüler sowie Studierende aus Kantonen, die keine Beiträge für den ausserkantonalen Schulbesuch ihrer Schülerinnen und Schüler sowie Studierenden entrichten, dem Beitrag, welcher der Kanton im Rahmen des Regionalen Schulabkommens Innerschweiz für Obwaldner Schülerinnen und Schüler sowie Studierende bezahlt, die eine ausserkantonale Maturitätsschule besuchen. Vom festgelegten Betrag gelten Fr. 500.– als eigentlicher Schulgeldbeitrag, der Rest als Betriebskostenbeitrag.
+- c. \* es entspricht für ausserkantonale Schülerinnen und Schüler sowie Studierende aus Kantonen, die keine Beiträge für den ausserkantonalen Schulbesuch ihrer Schülerinnen und Schüler sowie Studierenden entrichten, dem Beitrag, welcher der Kanton im Rahmen des Regionalen Schulabkommens Innerschweiz für Obwaldner Schülerinnen und Schüler sowie Studierende bezahlt, die eine ausserkantonale Maturitätsschule besuchen. Vom festgelegten Betrag gelten Fr. 800.– als eigentlicher Schulgeldbeitrag, der Rest als Betriebskostenbeitrag.
 
 <sup>2</sup> Das Schulgeld ist für das laufende Schuljahr Ende Oktober fällig und ist jeweils für ein volles Schuljahr zu entrichten, auch wenn ein vorzeitiger Austritt oder ein späterer Eintritt erfolgt.
 
@@ -162,7 +162,7 @@ beschliesst:
 
 <sup>4</sup> Die Klassenlehrperson kontrolliert und registriert mindestens einmal monatlich die An- und Abwesenheiten. Sie meldet unentschuldigte Abwesenheiten gemäss Art. 23 dieser Ausführungsbestimmungen der Administration.
 
-<sup>5</sup> Die entschuldigten und unentschuldigten Abwesenheiten (Anzahl Lektionen) werden im Zeugnis vermerkt.
+<sup>5</sup> Die entschuldigten und unentschuldigten Abwesenheiten (Anzahl Abwesenheitsereignisse und Anzahl Lektionen) werden im Zeugnis vermerkt. \*
 
 <sup>6</sup> Das Rektorat kann zu den Abwesenheiten Einzelheiten in Weisungen regeln.
 
@@ -194,13 +194,13 @@ beschliesst:
 
 <sup>2</sup> Es gelten folgende Richtlinien:
 
-- a. bis drei unentschuldigte Lektionen: mündlicher Verweis;
-- b. vier bis zehn Lektionen: schriftlicher Verweis;
-- c. elf und mehr Lektionen: befristeter Ausschluss aus der Schule. Das Rektorat kann ergänzende Massnahmen vorschreiben.
+- a. \* ein oder zwei unentschuldigte Abwesenheitsereignisse (je eine bis mehrere Lektionen): mündlicher Verweis;
+- b. \* drei unentschuldigte Abwesenheitsereignisse (je eine bis mehrere Lektionen): schriftlicher Verweis;
+- c. \* vier und mehr unentschuldigte Abwesenheitsereignisse (je eine bis mehrere Lektionen): befristeter Ausschluss aus der Schule. Das Rektorat kann ergänzende Massnahmen vorschreiben.
 
 Die Massnahmen gemäss Buchstaben a und b sind in der Regel mit Nacharbeiten und/oder Arbeitsleistungen zu kombinieren.
 
-<sup>3</sup> Die Anzahl Lektionen gemäss Absatz 2 kann sich aus einer einzigen unentschuldigten Abwesenheit oder aus mehreren einzelnen unentschuldigten Abwesenheiten ergeben.
+<sup>3</sup> … \*
 
 <sup>4</sup> Im Wiederholungsfall, insbesondere bei Vorliegen des Tatbestandes gemäss Absatz 2 Buchstaben b und c können die Schülerin oder der Schüler beziehungsweise die Studierenden ganz aus der Schule ausgeschlossen werden.
 
@@ -229,7 +229,7 @@ Die Massnahmen gemäss Buchstaben a und b sind in der Regel mit Nacharbeiten und
 
 <sup>2</sup> Die Leistungsbeurteilungen haben kriterienorientiert zu erfolgen und verschiedene Kompetenzbereiche abzudecken.
 
-<sup>3</sup> Die Anzahl Leistungsbeurteilungen gemäss Absatz 1 haben pro Semester in der Regel der Anzahl Jahreslektionen eines Faches zu entsprechen.
+<sup>3</sup> Die Anzahl Leistungsbeurteilungen gemäss Absatz 1 haben pro Semester in der Regel der Anzahl Wochenlektionen eines Faches zu entsprechen. \*
 
 <sup>4</sup> Pro Semester müssen mindestens zwei Leistungsbeurteilungen erfolgen. Es darf höchstens eine Leistungsbeurteilung ins zweite Semester verschoben werden.
 
@@ -240,7 +240,7 @@ Die Massnahmen gemäss Buchstaben a und b sind in der Regel mit Nacharbeiten und
 - a. das der Information über den Stand der erbrachten Leistungen dienende Zeugnis am Ende des ersten Semesters;
 - b. das promotionswirksame Zeugnis am Ende des zweiten Semesters.
 
-<sup>3</sup> Im Informationszeugnis nach dem ersten Semester ist für jede Zeugnisnote die Anzahl Leistungsbeurteilungen aufzuzeigen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die promotionswirksame Zeugnisnote pro Fach ergibt sich aus dem Durchschnitt aller Einzelnoten des Schuljahres.
 
@@ -332,7 +332,8 @@ Ursprüngliche Fundstelle: OGS 2011, 35
 geändert durch
 
 - AB über die Benützung der kantonalen Gebäude und Anlagen vom 20. Dezember 2011, in Kraft seit 1. Februar 2012 (OGS 2012, 2),
-- Nachtrag vom 26. Januar 2016, in Kraft seit 1. August 2016 (OGS 2016, 10)
+- Nachtrag vom 26. Januar 2016, in Kraft seit 1. August 2016 (OGS 2016, 10),
+- Nachtrag vom 8. November 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 65)
 
 OGS 2011, 35
 
@@ -343,6 +344,14 @@ OGS 2011, 35
 | 20.06.2011 | 01.08.2011 | Erlass | Erstfassung | OGS 2011, 35 |
 | 20.12.2011 | 01.02.2012 | Art. 19 | totalrevidiert | OGS 2012, 2 |
 | 26.01.2016 | 01.08.2016 | Art. 7 Abs. 1, a. | geändert | OGS 2016, 10 |
+| 08.11.2016 | 01.01.2017 | Art. 7 Abs. 1, c. | geändert | OGS 2016, 65 |
+| 08.11.2016 | 01.01.2017 | Art. 20 Abs. 5 | geändert | OGS 2016, 65 |
+| 08.11.2016 | 01.01.2017 | Art. 24 Abs. 2, a. | geändert | OGS 2016, 65 |
+| 08.11.2016 | 01.01.2017 | Art. 24 Abs. 2, b. | geändert | OGS 2016, 65 |
+| 08.11.2016 | 01.01.2017 | Art. 24 Abs. 2, c. | geändert | OGS 2016, 65 |
+| 08.11.2016 | 01.01.2017 | Art. 24 Abs. 3 | aufgehoben | OGS 2016, 65 |
+| 08.11.2016 | 01.01.2017 | Art. 26 Abs. 3 | geändert | OGS 2016, 65 |
+| 08.11.2016 | 01.01.2017 | Art. 27 Abs. 3 | aufgehoben | OGS 2016, 65 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -350,7 +359,15 @@ OGS 2011, 35
 |---|---|---|---|---|
 | Erlass | 20.06.2011 | 01.08.2011 | Erstfassung | OGS 2011, 35 |
 | Art. 7 Abs. 1, a. | 26.01.2016 | 01.08.2016 | geändert | OGS 2016, 10 |
+| Art. 7 Abs. 1, c. | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 65 |
 | Art. 19 | 20.12.2011 | 01.02.2012 | totalrevidiert | OGS 2012, 2 |
+| Art. 20 Abs. 5 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 65 |
+| Art. 24 Abs. 2, a. | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 65 |
+| Art. 24 Abs. 2, b. | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 65 |
+| Art. 24 Abs. 2, c. | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 65 |
+| Art. 24 Abs. 3 | 08.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 65 |
+| Art. 26 Abs. 3 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 65 |
+| Art. 27 Abs. 3 | 08.11.2016 | 01.01.2017 | aufgehoben | OGS 2016, 65 |
 
 [^1]: GDB 410.1
 [^2]: GDB 410.1
