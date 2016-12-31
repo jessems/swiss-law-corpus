@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.311.1"
 title: "Verordnung über die Zulassungsvoraussetzungen und die Abschlussbeurteilung der Berufsvorbereitungsjahre"
 lang: "de"
-version: "2016-02-01"
-source: "https://zh.odat.ch/cc/413.311.1-091.html"
+version: "2017-01-01"
+source: "https://zh.odat.ch/cc/413.311.1-095.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23963"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,7 +30,7 @@ In ein Berufsvorbereitungsjahr werden Jugendliche zugelassen, welche:
 - b.
   - 1. nicht älter sind als 21 Jahre beim integrationsorientierten Angebot,
   - 2. bei den übrigen Angeboten nicht älter sind als 17 Jahre oder nahtlos an die Volksschule in das Berufsvorbereitungsjahr übertreten, und
-- c. noch nicht fähig sind, eine Lehrstelle anzutreten, oder belegen, dass sie sich in mindestens zwei Berufen erfolglos um eine Lehrstelle bemüht haben, oder belegen, dass sie nach einer Lehrvertragsauflösung trotz Bemühungen noch keine neue Lehrstelle gefunden haben.
+- c. [^5] aufgrund individueller Bildungsdefizite noch nicht fähig sind, eine Lehrstelle anzutreten.
 
 ###### § 2 Ausnahmen
 
@@ -74,3 +74,4 @@ Die Schule stellt jeweils auf Semesterende ein Zeugnis aus.
 [^2]: Inkrafttreten: 1. Februar 2014.
 [^3]: LS 413.31.
 [^4]: Fassung gemäss B vom 14. Dezember 2015 (OS 71, 7; ABl 2015-12-24). In Kraft seit 1. Februar 2016.
+[^5]: Fassung gemäss B vom 14. November 2016 (OS 71, 482; ABl 2016-12-02). In Kraft seit 1. Januar 2017.
