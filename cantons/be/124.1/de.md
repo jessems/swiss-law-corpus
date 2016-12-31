@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "124.1"
 title: "Gesetz über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133786/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/133789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23872"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Integration der ausländischen Bevölkerung (Integrationsgesetz,
 IntG)
-vom 25.03.2013 (Stand 01.01.2015)
+vom 25.03.2013 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 4 und 10 der Kantonsverfassung 1) und gestützt auf
@@ -362,33 +362,16 @@ eine der Aufgabe entsprechende Organisation der Leistungserbringerin
 oder des Leistungserbringers.
 3
 Die Voraussetzungen gemäss Absatz 2 gelten auch für Beiträge, die mit Verfügung gewährt werden.
-Art. 22
-2. Inhalt
-1
-Die Leistungsverträge regeln insbesondere
-a
-b
-c
-d
+Art. 22 *
 
-die vom Kanton oder von der Gemeinde bestellten Leistungen,
-die Beiträge,
-die zu erreichenden Leistungs- und Wirkungsziele,
-die regelmässige Überprüfung der Zielerreichung,
+…
 
 124.1
 
 8
 
-e
-
-die Bereitstellung der notwendigen Daten und Informationen.
-Der Abschluss eines Leistungsvertrags setzt voraus, dass die Gesamtarbeitsverträge bzw. die orts- und branchenüblichen Arbeitsbedingungen eingehalten
-werden.
-2
-
 Art. 23
-3. Verletzung der Verträge
+2. Verletzung der Verträge *
 1
 Verletzt eine Leistungserbringerin oder ein Leistungserbringer vertragliche
 Pflichten, kann die zuständige Stelle des Kantons oder der Gemeinde die Beiträge nach erfolgloser Mahnung kürzen, einstellen oder sie samt Zins seit der
@@ -426,20 +409,21 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
+Bern, 25. März 2013
+
 1)
 
 BSG 152.01
 
-9
-Bern, 25. März 2013
-
-124.1
 Im Namen des Grossen Rates
 Die Präsidentin: Rufer-Wüthrich
 Die Vizestaatsschreiberin: Aeschmann
 
+9
 RRB Nr. 1245 vom 22. Oktober 2014:
 Inkraftsetzung auf den 1. Januar 2015
+
+124.1
 
 124.1
 
@@ -448,18 +432,28 @@ Inkraftsetzung auf den 1. Januar 2015
 Änderungstabelle - nach Beschluss
 Beschluss
 25.03.2013
+09.09.2015
+09.09.2015
 
 Inkrafttreten
 25.03.2013
+01.01.2017
+01.01.2017
 
 Element
 Erlass
+Art. 22
+Art. 23
 
 Änderung
 Erstfassung
+aufgehoben
+Titel geändert
 
 BAG-Fundstelle
 14-80
+16-079
+16-079
 
 11
 
@@ -468,15 +462,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 22
+Art. 23
 
 Beschluss
 25.03.2013
+09.09.2015
+09.09.2015
 
 Inkrafttreten
 25.03.2013
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+aufgehoben
+Titel geändert
 
 BAG-Fundstelle
 14-80
+16-079
+16-079
