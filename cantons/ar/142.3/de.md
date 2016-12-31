@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.3"
 title: "Gesetz über eGovernment und Informatik"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.3/versions/744/show_as_json"
+version: "2017-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.3/versions/1553/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2673"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über eGovernment und Informatik
 
 (eGovG)
 
-vom 04.06.2012 (Stand 01.01.2013)
+vom 04.06.2012 (Stand 01.01.2017)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -198,6 +198,16 @@ Urnäsch 29, Herisau 105, Schwellbrunn 23, Hundwil 21, Stein 23, Schönengrund 1
 
 <sup>2</sup> Die Geschäftsleitung ist Ansprech- und Koordinationsstelle für die Bedürfnisse von Kanton und Gemeinden sowie der Kunden.
 
+<sup>3</sup> Die Geschäftsleitung bezeichnet eine verantwortliche Person, welche die Einhaltung der Datenschutzvorschriften im Betrieb überwacht und dem kantonalen Datenschutz-Kontrollorgan als fachliche Anlaufstelle dient.
+
+###### Art. 18a \* Massgebliches Personalrecht
+
+<sup>1</sup> Die Arbeitsverhältnisse in der ARI bestimmen sich nach dem Personalgesetz und der Besoldungsverordnung.
+
+<sup>2</sup> Der Verwaltungsrat erlässt die Ausführungsbestimmungen zum Personalgesetz und zur Besoldungsverordnung für die Anstellungsverhältnisse der ARI.
+
+<sup>3</sup> Der Verwaltungsrat regelt die personalrechtlichen Zuständigkeiten und Aufgaben.
+
 ###### Art. 19 Rechnungslegung
 
 <sup>1</sup> Die Rechnungslegung richtet sich nach den Bestimmungen des kantonalen Finanzhaushaltsgesetzes.
@@ -231,12 +241,14 @@ Lf. Nr. / Abl. 1223 / 2012, S. 724
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 04.06.2012 | 01.01.2013 | Erlass | Erstfassung | 1223 / 2012, S. 724 |
+| 26.09.2016 | 01.01.2017 | Art. 18a | eingefügt | 1317 / 2016, S. 1304 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 04.06.2012 | 01.01.2013 | Erstfassung | 1223 / 2012, S. 724 |
+| Art. 18a | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
 
 [^1]: KV (bGS 111.1)
 [^2]: OrG (bGS 142.12)
