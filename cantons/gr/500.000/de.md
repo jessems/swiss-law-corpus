@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45930/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über das Gesundheitswesen des Kantons
 Graubünden (Gesundheitsgesetz)
-Vom 2. Dezember 1984 (Stand 1. Januar 2016)
+Vom 2. Dezember 1984 (Stand 1. Januar 2017)
 
 Vom Volke angenommen am 2. Dezember 19841)
 
@@ -115,7 +115,7 @@ vier Jahre gewählt. Sie sind die gesundheitspolizeilichen Aufsichts- und Vollzu
 Jeder im Kanton praktizierende Arzt kann zur Übernahme amtlicher Aufgaben verpflichtet werden, wenn besondere Fachkenntnisse erforderlich sind oder der Amtsarzt beziehungsweise sein Stellvertreter im Ausstand ist oder nicht zur Verfügung
 steht. *
 3
-Die Regierung regelt durch Verordnung die Rechte und Pflichten der Bezirksärzte.
+Die Regierung regelt durch Verordnung die Rechte und Pflichten der Amtsärzte. *
 Art. 10 *
 
 …
@@ -278,7 +278,7 @@ Art. 22 *
 Art. 22a *
 Unabhängige Instanz für Transplantationen
 1
-Der Bezirksgerichtspräsident beurteilt die Zulässigkeit der Entnahme regenerierbarer Gewebe und Zellen bei urteilsunfähigen oder minderjährigen Personen. *
+Der Einzelrichter am Regionalgericht beurteilt die Zulässigkeit der Entnahme regenerierbarer Gewebe und Zellen bei urteilsunfähigen oder minderjährigen Personen. *
 2
 Für das Verfahren gelten die Bestimmungen der Zivilprozessordnung 2) über das
 summarische Verfahren. *
@@ -425,8 +425,7 @@ Podologin;
 q)
 Psychotherapeutin.
 3
-Die Regierung kann zum Schutze der öffentlichen Gesundheit weitere schulmedizi nische oder andere Tätigkeiten des Gesundheitswesens mit klar umschriebenem
-Tätigkeitsgebiet und eigenem Berufsbild der Bewilligungspflicht unterstellen.
+Die Regierung kann zum Schutze der öffentlichen Gesundheit weitere schulmedizi nische oder andere Tätigkeiten des Gesundheitswesens mit klar umschriebenem Tätigkeitsgebiet und eigenem Berufsbild der Bewilligungspflicht unterstellen.
 
 8
 
@@ -456,7 +455,8 @@ Bewilligungsvoraussetzungen
 1
 Die Bewilligung zur Berufsausübung wird erteilt, wenn die gesuchstellende Person:
 a)
-ein entsprechendes eidgenössisches, ein eidgenössisch oder gesamtschweizerisch anerkanntes Diplom oder einen entsprechenden Fähigkeitsausweis besitzt;
+ein entsprechendes eidgenössisches, ein eidgenössisch oder gesamtschweizerisch anerkanntes Diplom oder einen entsprechenden Fähigkeitsausweis
+besitzt;
 b)
 zivilrechtlich handlungsfähig ist;
 c)
@@ -506,8 +506,8 @@ geistige Mängel oder körperliche Behinderungen vorliegen, die mit der Ausübun
 Der Entzug kann für die ganze oder einen Teil der Berufstätigkeit auf bestimmte
 oder unbestimmte Zeit erfolgen.
 3
-Besteht ein begründeter Verdacht, dass ein Grund für den Entzug der Berufsausü bungsbewilligung gemäss Absatz 1 vorliegt, kann zum Schutze von Leib und Leben
-die Bewilligung vorsorglich entzogen werden. *
+Besteht ein begründeter Verdacht, dass ein Grund für den Entzug der Berufsausübungsbewilligung gemäss Absatz 1 vorliegt, kann zum Schutze von Leib und
+Leben die Bewilligung vorsorglich entzogen werden. *
 Art. 32 *
 Einschränkungen der bewilligungsfreien Tätigkeiten
 1
@@ -1097,6 +1097,8 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
+20.10.2015
 
 Inkrafttreten
 01.04.2006
@@ -1151,6 +1153,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 
 Element
 Art. 53 Abs. 2
@@ -1205,6 +1209,8 @@ Art. 9
 Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 30a Abs. 2
+Art. 9 Abs. 3
+Art. 22a Abs. 1
 
 Änderung
 aufgehoben
@@ -1259,6 +1265,8 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 1799
@@ -1277,6 +1285,8 @@ AGS Fundstelle
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
 
 17
 
@@ -1300,6 +1310,7 @@ Art. 9
 Art. 9
 Art. 9 Abs. 1
 Art. 9 Abs. 2
+Art. 9 Abs. 3
 Art. 10
 Art. 11
 Art. 12 Abs. 2
@@ -1329,6 +1340,7 @@ Art. 20 Abs. 4
 Art. 22
 Art. 22a
 Art. 22a Abs. 1
+Art. 22a Abs. 1
 Art. 22a Abs. 2
 Art. 23
 Art. 24 Abs. 1
@@ -1343,8 +1355,6 @@ Art. 28b
 Art. 28c
 Art. 28d
 Titel 6.
-Titel 6.1.
-Art. 29
 
 18
 
@@ -1365,6 +1375,7 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
 19.10.2005
 19.10.2005
 04.03.2001
@@ -1394,6 +1405,7 @@ Beschluss
 19.04.2007
 19.04.2007
 07.12.2011
+20.10.2015
 16.06.2010
 31.08.2012
 07.12.2011
@@ -1407,8 +1419,6 @@ Beschluss
 04.03.2001
 04.03.2001
 04.03.2001
-19.10.2005
-19.10.2005
 19.10.2005
 
 Inkrafttreten
@@ -1428,6 +1438,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 01.04.2006
 01.04.2006
 01.01.2002
@@ -1457,6 +1468,7 @@ Inkrafttreten
 01.03.2008
 01.03.2008
 01.01.2013
+01.01.2017
 01.01.2011
 01.01.2013
 01.01.2013
@@ -1470,8 +1482,6 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
-01.04.2006
-01.04.2006
 01.04.2006
 
 Änderung
@@ -1491,6 +1501,7 @@ Titel geändert
 Titel geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1521,6 +1532,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
 Titel geändert
@@ -1534,23 +1546,25 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
-totalrevidiert
 
 AGS Fundstelle
 2006, 1799
 2015-005
 2015-005
 2015-005
+2016-001
 2014-031
 2014-031
 2014-031
 2010, 2405
+2016-001
 2010, 2491
 -
 
 500.000
 Element
+Titel 6.1.
+Art. 29
 Art. 29a
 Art. 29b
 Art. 30
@@ -1609,6 +1623,8 @@ Beschluss
 19.10.2005
 19.10.2005
 19.10.2005
+19.10.2005
+19.10.2005
 13.01.2015
 19.10.2005
 19.10.2005
@@ -1663,6 +1679,8 @@ Inkrafttreten
 01.04.2006
 01.04.2006
 01.04.2006
+01.04.2006
+01.04.2006
 01.01.2016
 01.04.2006
 01.04.2006
@@ -1713,6 +1731,8 @@ Inkrafttreten
 01.04.2006
 
 Änderung
+eingefügt
+totalrevidiert
 eingefügt
 eingefügt
 totalrevidiert

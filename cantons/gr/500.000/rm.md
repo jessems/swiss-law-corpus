@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45930/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45932/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart ils fatgs da sanadad dal chantun Grischun
 (lescha da sanadad)
-dals 02-12-1984 (versiun dals 01-01-2016)
+dals 02-12-1984 (versiun dals 01-01-2017)
 
 acceptada dal pievel ils 2 da december 19841)
 
@@ -128,7 +128,7 @@ incumbensas uffizialas, sche enconuschientschas spezialas fan da basegn u sch'il
 medi uffizial respectivamain ses substitut ha prendì recusaziun u na stat betg a
 disposiziun. *
 3
-La regenza regla tras ordinaziun ils dretgs e las obligaziuns dals medis districtuals.
+La regenza regla tras ordinaziun ils dretgs e las obligaziuns dals medis uffizials. *
 Art. 10 *
 
 …
@@ -308,8 +308,8 @@ Art. 22 *
 Art. 22a *
 Instanza independenta per transplantaziuns
 1
-Il president da la dretgira districtuala giuditgescha, sch'igl è admissibel da prelevar
-tessids regenerabels e cellas regenerablas da persunas che n'èn betg ablas da
+Il derschader singul da la dretgira regiunala giuditgescha, sch'igl è admissibel da
+prelevar tessids regenerabels e cellas regenerablas da persunas che n'èn betg ablas da
 giuditgar u ch'èn minorennas. *
 2
 Per la procedura valan las disposiziuns dal cudesch da procedura civila davart la
@@ -1203,6 +1203,8 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+20-10-2015
+20-10-2015
 
 Entrada en vigur
 01-04-2006
@@ -1257,6 +1259,8 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
 
 Element
 Art. 53 al. 2
@@ -1311,6 +1315,8 @@ Art. 9
 Art. 9 al. 1
 Art. 9 al. 2
 Art. 30a al. 2
+Art. 9 al. 3
+Art. 22a al. 1
 
 Modificaziun
 aboliziun
@@ -1365,6 +1371,8 @@ midada dal titel
 midada
 midada
 midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 1799
@@ -1383,6 +1391,8 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
 
 17
 
@@ -1406,6 +1416,7 @@ Art. 9
 Art. 9
 Art. 9 al. 1
 Art. 9 al. 2
+Art. 9 al. 3
 Art. 10
 Art. 11
 Art. 12 al. 2
@@ -1435,6 +1446,7 @@ Art. 20 al. 4
 Art. 22
 Art. 22a
 Art. 22a al. 1
+Art. 22a al. 1
 Art. 22a al. 2
 Art. 23
 Art. 24 al. 1
@@ -1449,8 +1461,6 @@ Art. 28b
 Art. 28c
 Art. 28d
 Titel 6.
-Titel 6.1.
-Art. 29
 
 18
 
@@ -1471,6 +1481,7 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+20-10-2015
 19-10-2005
 19-10-2005
 04-03-2001
@@ -1500,6 +1511,7 @@ Conclus
 19-04-2007
 19-04-2007
 07-12-2011
+20-10-2015
 16-06-2010
 31-08-2012
 07-12-2011
@@ -1513,8 +1525,6 @@ Conclus
 04-03-2001
 04-03-2001
 04-03-2001
-19-10-2005
-19-10-2005
 19-10-2005
 
 Entrada en vigur
@@ -1534,6 +1544,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
 01-04-2006
 01-04-2006
 01-01-2002
@@ -1563,6 +1574,7 @@ Entrada en vigur
 01-03-2008
 01-03-2008
 01-01-2013
+01-01-2017
 01-01-2011
 01-01-2013
 01-01-2013
@@ -1576,8 +1588,6 @@ Entrada en vigur
 01-01-2002
 01-01-2002
 01-01-2002
-01-04-2006
-01-04-2006
 01-04-2006
 
 Modificaziun
@@ -1597,6 +1607,7 @@ midada dal titel
 midada dal titel
 midada
 midada
+midada
 aboliziun
 aboliziun
 midada
@@ -1627,6 +1638,7 @@ aboliziun
 integraziun
 midada
 midada
+midada
 revisiun totala
 midada
 midada dal titel
@@ -1640,23 +1652,25 @@ integraziun
 integraziun
 integraziun
 midada
-integraziun
-revisiun totala
 
 Publicaziun en la CUL
 2006, 1799
 2015-005
 2015-005
 2015-005
+2016-001
 2014-031
 2014-031
 2014-031
 2010, 2405
+2016-001
 2010, 2491
 -
 
 500.000
 Element
+Titel 6.1.
+Art. 29
 Art. 29a
 Art. 29b
 Art. 30
@@ -1715,6 +1729,8 @@ Conclus
 19-10-2005
 19-10-2005
 19-10-2005
+19-10-2005
+19-10-2005
 13-01-2015
 19-10-2005
 19-10-2005
@@ -1769,6 +1785,8 @@ Entrada en vigur
 01-04-2006
 01-04-2006
 01-04-2006
+01-04-2006
+01-04-2006
 01-01-2016
 01-04-2006
 01-04-2006
@@ -1819,6 +1837,8 @@ Entrada en vigur
 01-04-2006
 
 Modificaziun
+integraziun
+revisiun totala
 integraziun
 integraziun
 revisiun totala
