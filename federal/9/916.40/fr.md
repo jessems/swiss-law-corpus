@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)"
 short: "LFE"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20140101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur les épizooties
 916.40
 
 (LFE)1
-du 1er juillet 1966 (Etat le 1er janvier 2014)
+du 1er juillet 1966 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 118, al. 2, let. b, de la Constitution2,3
@@ -26,9 +26,9 @@ Art. 1
 
 Epizooties5
 
-1 Sont considérées comme épizooties au sens de la présente loi, les maladies anima-
+1 Sont considérées comme épizooties au sens de la présente loi, les maladies ani-
 
-les transmissibles qui:
+males transmissibles qui:
 a.
 
 peuvent se transmettre à l’homme (zoonoses);
@@ -163,7 +163,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 Art. 3a9
 
@@ -242,7 +242,9 @@ Production agricole
 2 La
 
 participation de ces organismes est placée sous surveillance officielle.
-L’autorité compétente définit leurs attributions et pouvoirs. Ils doivent rendre compte à cette autorité de leur activité dans le cadre des missions qui leur ont été officiellement confiées.
+L’autorité compétente définit leurs attributions et pouvoirs. Ils doivent rendre
+compte à cette autorité de leur activité dans le cadre des missions qui leur ont été
+officiellement confiées.
 
 3 La responsabilité des organes et employés de ces organismes est régie par la législation sur la responsabilité de la Confédération, des membres de ses autorités et de
 ses fonctionnaires, à moins qu’elle ne le soit par des dispositions du canton même.
@@ -304,7 +306,7 @@ Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 Art. 10
 
@@ -327,9 +329,8 @@ l’abattage ou la mise à mort et l’élimination de ces animaux;
 d’une épizootie;
 4.
 
-l’isolement des animaux infectés ou suspects de l’être, la mise sous séquestre d’étables, de fermes, de pâturages et de localités pour le trafic du bétail,
-la désinfection et la restriction à la circulation des personnes et au trafic des
-marchandises;
+l’isolement des animaux infectés ou suspects de l’être, la mise sous séquestre d’étables, de fermes, de pâturages et de localités pour le trafic du bétail, la désinfection et la restriction à la circulation des personnes et au trafic
+des marchandises;
 
 5.
 
@@ -458,7 +459,7 @@ Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 travaillant dans les établissements d’élimination et les organes de la police et des
 douanes sont également soumis à cette obligation.32
@@ -505,8 +506,8 @@ gistré.
 35
 36
 
-Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2012, en vigueur depuis
-le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
+1er mai 2013 (RO 2013 907; FF 2011 6479).
 Introduit par le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juil. 1977
 (RO 1977 1187; FF 1975 II 114).
 Introduit par le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juil. 1977
@@ -596,7 +597,7 @@ Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er juil. 
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 2 Les frais liés à la mise sur pied de la banque de données centrale sont à la charge
 
@@ -729,7 +730,7 @@ Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 2 Si un examen de la situation épizootique dans la région de provenance, de l’état
 
@@ -759,10 +760,9 @@ Art. 2552
 
 Contrôle vétérinaire officiel
 
-1 Le Conseil fédéral décide quels animaux, produits animaux et substances suscepti-
+1 Le Conseil fédéral décide quels animaux, produits animaux et substances suscep-
 
-bles d’être les vecteurs d’épizooties doivent être contrôlés par un vétérinaire officiel
-au moment de leur importation, de leur transit ou de leur exportation.
+tibles d’être les vecteurs d’épizooties doivent être contrôlés par un vétérinaire officiel au moment de leur importation, de leur transit ou de leur exportation.
 2 Si les conditions d’importation, de transit ou d’exportation ne sont pas remplies,
 les animaux, les produits animaux et les substances susceptibles d’être les vecteurs
 d’épizooties sont refoulés.
@@ -788,7 +788,7 @@ Produits immuno-biologiques
 Nouvelle expression selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 907; FF 2011 6479). La désignation de l’unité administrative a été
 adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les
-publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le
+publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le
 texte.
 Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 907; FF 2011 6479).
@@ -807,11 +807,13 @@ avec effet au 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
 
 Production agricole
 
-2 Lorsque des mesures officielles sont prises pour combattre des épizooties, le Con-
+2 Lorsque
 
-seil fédéral fixe les conditions auxquelles des corps simples ou composés et des
+des mesures officielles sont prises pour combattre des épizooties, le
+Conseil fédéral fixe les conditions auxquelles des corps simples ou composés et des
 produits naturels ou combinés peuvent être proposés à la vente ou vendus pour
 prévenir ou traiter ces épizooties.56
+
 3 Lorsqu’un contrôle des produits visés à l’al. 2 est prescrit, les frais sont à la charge
 
 du fabricant ou de l’importateur.57
@@ -872,7 +874,7 @@ Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept.
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 2 …63
 3 La Confédération verse les indemnités pour pertes d’animaux dues aux épizooties
@@ -1028,7 +1030,7 @@ FF 2011 6479).
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 6.
 
@@ -1153,7 +1155,8 @@ tions suivantes:
 
 a.
 
-les prestations sont en lien étroit avec les domaines de recherche ou les tâches d’exécution de l’IVI;
+les prestations sont en lien étroit avec les domaines de recherche ou les
+tâches d’exécution de l’IVI;
 
 b.
 
@@ -1177,7 +1180,7 @@ Introduite par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 Art. 4382
 Art. 44
@@ -1237,10 +1240,10 @@ Introduit par le ch. 8 de l’annexe à la LF du 22 mars 2013, en vigueur depuis
 
 Production agricole
 
-5 La somme des contributions ne doit pas dépasser les recettes de la mise aux enchè-
+5 La somme des contributions ne doit pas dépasser les recettes de la mise aux en-
 
-res des contingents tarifaires pour le bétail de boucherie et la viande prévue par l’art.
-48 de la loi du 29 avril 1998 sur l’agriculture85.
+chères des contingents tarifaires pour le bétail de boucherie et la viande prévue par
+l’art. 48 de la loi du 29 avril 1998 sur l’agriculture85.
 
 VI. Dispositions pénales86
 Art. 4687
@@ -1313,7 +1316,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 Art. 48a90
 
@@ -1421,7 +1424,7 @@ Reprise de dispositions et de normes internationales harmonisées
 des recommandations ainsi que des dispositions et des normes techniques harmonisées sur le plan international.
 2 Il peut, dans les limites de la présente loi, déclarer applicables des dispositions et
 des normes techniques harmonisées sur le plan international. Il peut habiliter
-l’OSAV à déclarer applicables des modifications mineures d’ordre technique apportées à ces dispositions et à ces normes.
+
 95
 96
 97
@@ -1437,7 +1440,8 @@ RS 923.0
 Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 907; FF 2011 6479).
 101 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
-(RO 2013 907; FF 2011 6479).
+(RO 2013 907; FF 2011 6479). La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que le texte italien (RO 2016 689;
+FF 2013 3265).
 102 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 907; FF 2011 6479).
 103 Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008
@@ -1447,8 +1451,9 @@ Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
+l’OSAV à déclarer applicables des modifications mineures d’ordre technique apportées à ces dispositions et à ces normes.
 3 A titre exceptionnel, il peut fixer un mode de publication particulier des disposi-
 
 tions et des normes déclarées applicables et décider de renoncer à une traduction
@@ -1487,10 +1492,6 @@ Système d’information central
 1 La Confédération exploite un système d’information central destiné à faciliter les
 
 tâches d’exécution fédérales et cantonales prescrites par la loi.
-2 Le système d’information contient les données nécessaires à l’accomplissement
-
-des tâches dans le domaine des épizooties, de la protection des animaux et de
-l’hygiène relative aux denrées alimentaires.
 
 104
 105
@@ -1519,6 +1520,10 @@ Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 20
 
 Production agricole
 
+2 Le système d’information contient les données nécessaires à l’accomplissement
+
+des tâches dans le domaine des épizooties, de la protection des animaux et de
+l’hygiène relative aux denrées alimentaires.
 3 Dans le cadre de leurs tâches légales, les autorités d’exécution peuvent traiter des
 données personnelles sensibles ainsi que des profils de la personnalité et des profils
 d’exploitation.
@@ -1584,12 +1589,11 @@ tions et vérifications opérées à la frontière douanière ou à l’intérie
 
 produits animaux à la frontière douanière ainsi que pour le contrôle des produits
 visés par l’art. 27, al. 3, est destiné à couvrir les dépenses résultant pour la Confédération de l’exécution des tâches que lui confie la présente loi.
-
 22
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 3 Les cantons perçoivent les taxes pour les contrôles de surveillance du cheptel
 suisse (art. 57, al. 3, let. c) ayant donné lieu à des contestations.110
@@ -1728,7 +1732,7 @@ d’actes législatifs des cantons par la Confédération, en vigueur depuis le 
 
 916.40
 
-Epizooties. LF
+Epizooties. L
 
 Art. 61
 
@@ -1766,8 +1770,8 @@ Les autres dispositions: 1er janvier 1968130
 129
 130
 
-[RS 9 257; RO 1950 II 1528 art. 12 al. 2 1566, 1954 573 ch. I 1 963 art. 1 al. 1,
-1956 138 art. 1 1285, 1959 642]
+[RS 9 257; RO 1950 II 1528 art. 12 al. 2 1566, 1954 573 ch. I 1 963 art. 1 al. 1, 1956 138
+art. 1 1285, 1959 642]
 [RO 1963 181]
 Introduit par le ch. I de la LF du 20 juin 1980 (RO 1980 1776; FF 1980 I 477). Abrogé
 par le ch. 8 de l’annexe à la LF du 22 mars 2013, avec effet au 1er janv. 2014
