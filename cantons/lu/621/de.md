@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51795/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 621
 Steuerverordnung
 (StV)
-vom 12. Dezember 2000 (Stand 1. Januar 2016)
+vom 12. Dezember 2000 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz
@@ -582,17 +582,15 @@ Errichtung des Nachlassinventars für die direkte Bundessteuer 7 sinngemäss.
 
 Verzinsung von Vorauszahlungen
 Vorauszahlungen sind entsprechend ihrem Zahlungseingang, frühestens ab 1. Januar
-der Steuerperiode, bis zur Fälligkeit der Abgabeforderung zu verzinsen.
+der Steuerperiode, bis zur Fälligkeit der Steuerforderung zu verzinsen. *
 1
 
 2
 
-Die provisorische oder definitive Verrechnungssteuergutschrift wird ab 1. Juni der Veranlagungsperiode bis zur Fälligkeit der Abgabeforderung verzinst, wenn die steuerpflichtige Person das Wertschriftenverzeichnis bis zum 31. März der Veranlagungsperiode einreicht.
+Die provisorische oder definitive Verrechnungssteuergutschrift wird der Veranlagungsperiode gutgeschrieben und ab Eingang der vollständigen Steuererklärung verzinst. *
 3
 
-Wird das Wertschriftenverzeichnis nach dem 31. März der Veranlagungsperiode eingereicht, gilt die provisorische oder definitive Verrechnungssteuergutschrift ab Datum der
-Gutschrift bei der Einwohnergemeinde, frühestens ab 1. Juni der Veranlagungsperiode,
-als Vorauszahlung, die bis zur Fälligkeit der Abgabeforderung zu verzinsen ist.
+…*
 
 § 34
 
@@ -600,14 +598,6 @@ Verzinsung zu viel bezahlter Beträge
 Bezahlte Beträge, die den definitiven Rechnungsbetrag übersteigen, sind ab Fälligkeit
 oder späterem Zahlungseingang bis zur Rückzahlung zu verzinsen.
 1
-
-7
-
-SR 642.113
-
-12
-
-Nr. 621
 
 § 35
 
@@ -617,6 +607,14 @@ Tage nach Zustellung der Rechnung in den Fällen von § 191 Absatz 2 StG nicht b
 ist, ist er ab diesem Zeitpunkt bis zum Eingang der ausstehenden Zahlung oder bis zur
 früheren Ausstellung der Schlussrechnung zu verzinsen.
 1
+
+7
+
+SR 642.113
+
+12
+
+Nr. 621
 
 § 36
 
@@ -661,10 +659,6 @@ Die Bezugsbehörde kann die für eine bestimmte Steuerperiode eingegangene Zahlu
 mit offenen Forderungen aus anderen Steuerperioden verrechnen.
 1
 
-Nr. 621
-
-13
-
 § 39
 
 Mahngebühren
@@ -676,6 +670,10 @@ Für die erste Mahnung wird keine Gebühr erhoben.
 
 Mahngebühren werden zusammen mit den Staats- und Gemeindesteuern in Rechnung
 gestellt und bezogen. Sie fallen der Bezugsbehörde zu.
+
+Nr. 621
+
+13
 
 § 40
 
@@ -996,6 +994,9 @@ Titel 1.2.4
 § 26 Abs. 1
 § 26 Abs. 3
 § 30
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 3
 § 36a
 § 37 Abs. 3
 § 41
@@ -1038,6 +1039,9 @@ Beschlussdatum
 30.04.2013
 30.04.2013
 27.10.2009
+15.11.2016
+15.11.2016
+15.11.2016
 30.04.2013
 01.12.2006
 30.04.2013
@@ -1080,6 +1084,9 @@ Inkrafttreten
 01.07.2013
 01.07.2013
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.07.2013
 01.01.2007
 01.07.2013
@@ -1121,6 +1128,9 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -1164,6 +1174,9 @@ G 2013 169
 G 2013 169
 G 2013 169
 G 2009 339
+G 2016-51
+G 2016-51
+G 2016-51
 G 2013 169
 G 2006 377
 G 2013 169
@@ -1222,6 +1235,9 @@ Beschlussdatum
 03.03.2015
 03.03.2015
 03.03.2015
+15.11.2016
+15.11.2016
+15.11.2016
 
 Inkrafttreten
 01.01.2001
@@ -1264,6 +1280,9 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -1306,6 +1325,9 @@ Titel 2.2
 § 12d
 § 20b
 § 41 Abs. 5
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 3
 
 Änderung
 Erstfassung
@@ -1347,6 +1369,9 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
+geändert
+geändert
 aufgehoben
 
 Fundstelle G
@@ -1390,3 +1415,6 @@ G 2015 89
 G 2015 89
 G 2015 89
 G 2015 89
+G 2016-51
+G 2016-51
+G 2016-51
