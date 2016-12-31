@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892a/versions/2613/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892a/versions/2913/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-vom 24.11.2015 (Stand 01.01.2016)
+vom 24.11.2015 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 3 Zuständige Dienststelle
 
-<sup>1</sup> Die für die Sozialhilfe des Kantons zuständige Dienststelle ist die Dienststelle Soziales und Gesellschaft.
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft ist die für die Sozialhilfe des Kantons zuständige Dienststelle, soweit der Regierungsrat keine andere Dienststelle bezeichnet. \*
 
 ###### § 4 Gesuche
 
@@ -339,12 +339,14 @@ G 2015 273
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 24.11.2015 | 01.01.2016 | Erstfassung | G 2015 273 |
+| § 3 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | G 2016-38 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 24.11.2015 | 01.01.2016 | Erlass | Erstfassung | G 2015 273 |
+| 30.08.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | G 2016-38 |
 
 [^1]: SRL Nr. 892
 [^2]: SRL Nr. 40
