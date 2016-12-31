@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49083/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Bevorschussung von
 Unterhaltsbeiträgen für unterhaltsberechtigte Kinder *
-Vom 31. Mai 1986 (Stand 1. Januar 2013)
+Vom 31. Mai 1986 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB) 1) und
 Art. 51b2) des kantonalen Einführungsgesetzes zum ZGB 3)
@@ -40,8 +40,8 @@ Art. 3 *
 Begrenzung
 1. Leistungen
 1
-Die Unterhaltsbeiträge werden höchstens bis zum Betrage von 737 Franken je Kind
-und Monat bevorschusst.
+Die Unterhaltsbeiträge werden höchstens bis zum Betrage von 724 Franken je Kind
+und Monat bevorschusst. *
 1)
 2)
 3)
@@ -65,15 +65,15 @@ Art. 4
 Der Anspruch auf Bevorschussung von Unterhaltsbeiträgen besteht nur soweit, als
 zusammen mit den bevorschussten Unterhaltsbeiträgen folgende Einkommensgrenzen nicht überschritten werden: *
 a) * beim nicht verpflichteten alleinstehenden Elternteil ein jährliches Einkommen
-von 44 211 Franken zuzüglich 7368 Franken für jedes weitere unterhaltsberechtigte Kind;
+von 43 435 Franken zuzüglich 7239 Franken für jedes weitere unterhaltsberechtigte Kind;
 b) * beim nicht verpflichteten verheirateten oder in eheähnlichem Verhältnis lebenden Elternteil ein unter Einschluss des Einkommens des Partners jährliches
-Nettoeinkommen von 58 947 Franken zuzüglich 7368 Franken für jedes weitere unterhaltsberechtigte Kind;
-c) * beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 737 Franken.
+Nettoeinkommen von 57 913 Franken zuzüglich 7239 Franken für jedes weitere unterhaltsberechtigte Kind;
+c) * beim Halbwaisenkind ein jährliches Nettoeinkommen von 14 478 Franken.
 2
 Hat der nichtverpflichtete Elternteil oder sein Partner den Unterhalt für Kinder zu
 erbringen, die sich nicht unter seiner Obhut befinden, so erhöht sich die Einkommensgrenze um den Betrag der effektiven Unterhaltszahlungen.
 3
-Der den Freibetrag von 73 684 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel dem Einkommen zugerechnet. *
+Der den Freibetrag von 72 392 Franken übersteigende Teil des gesamten Nettovermögens wird zu einem Zehntel dem Einkommen zugerechnet. *
 Art. 5 *
 3. Bemessungsgrundlagen
 1
@@ -202,6 +202,11 @@ Beschluss
 15.01.2013
 15.01.2013
 15.01.2013
+22.12.2016
+22.12.2016
+22.12.2016
+22.12.2016
+22.12.2016
 
 Inkrafttreten
 01.01.1987
@@ -217,6 +222,11 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -228,6 +238,11 @@ Art. 12
 Art. 9 Abs. 1
 Art. 4 Abs. 1
 Art. 3
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 3
+Art. 3 Abs. 1
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, c)
@@ -247,11 +262,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 4266
 2007, 1028
--
+2016-035
+2016-035
+2016-035
+2016-035
+2016-035
 
 5
 
@@ -263,10 +287,15 @@ Erlass
 Erlasstitel
 Art. 1
 Art. 3
+Art. 3 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 1, c)
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 5
 Art. 8 Abs. 1
@@ -280,11 +309,16 @@ Beschluss
 29.11.1995
 29.11.1995
 15.01.2013
+22.12.2016
 21.12.2010
 15.01.2013
+22.12.2016
 15.01.2013
+22.12.2016
 15.01.2013
+22.12.2016
 15.01.2013
+22.12.2016
 29.11.1995
 29.11.1995
 06.12.2006
@@ -295,11 +329,16 @@ Inkrafttreten
 01.01.1996
 01.01.1996
 01.01.2013
+01.01.2017
 01.01.2011
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.1996
 01.01.1996
 01.04.2007
@@ -315,11 +354,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
 totalrevidiert
 
 AGS Fundstelle
+2016-035
+2016-035
+2016-035
+2016-035
+2016-035
 2007, 1028
 2006, 4266

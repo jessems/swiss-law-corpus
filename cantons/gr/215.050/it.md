@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49083/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49088/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'anticipo di contributi per il mantenimento
 di figli aventi diritto al mantenimento *
-del 31 maggio 1986 (stato 1 gennaio 2013)
+del 31 maggio 1986 (stato 1 gennaio 2017)
 
 emanata dal Gran Consiglio il 31 maggio 19861)
 ai sensi dell'art. 293 cpv. 2 del codice civile svizzero (CC) 2) e dell'art. 51b3) della legge cantonale d'introduzione al CC4)
@@ -40,7 +40,7 @@ Limite
 a) Prestazioni
 1
 I contributi al mantenimento vengono anticipati al massimo fino a un importo di
-737 franchi al mese per ogni figlio.
+724 franchi al mese per ogni figlio. *
 
 1)
 2)
@@ -65,16 +65,16 @@ b) Diritto
 Il diritto all'anticipo di contributi al mantenimento sussiste soltanto nella misura in
 cui con i contributi anticipati non vengano superati i seguenti limiti di reddito: *
 a) * per il genitore solo e non soggetto all'obbligo di contributo un reddito annuo
-di 44 211 franchi più 7368 franchi per ogni altro figlio avente diritto al mantenimento;
+di 43 435 franchi più 7239 franchi per ogni altro figlio avente diritto al mantenimento;
 b) * per il genitore non soggetto all'obbligo di contributo, coniugato o vivente in
 un rapporto simile al matrimonio, un reddito annuo netto composto dal reddito
-proprio e da quello del partner di 58 947 franchi più 7368 franchi per ogni altro figlio avente diritto al mantenimento;
-c) * per l'orfano di un genitore un reddito annuo netto di 14 737 franchi.
+proprio e da quello del partner di 57 913 franchi più 7239 franchi per ogni altro figlio avente diritto al mantenimento;
+c) * per l'orfano di un genitore un reddito annuo netto di 14 478 franchi.
 2
 Se il genitore non soggetto all'obbligo di contributo o il suo partner deve provvedere al mantenimento di figli, di cui non ha la custodia, il limite di reddito viene aumentato dell'importo degli alimenti effettivi.
 3
 Un decimo di quella parte della sostanza netta complessiva che supera la franchigia
-di 73 684 franchi viene aggiunto al reddito. *
+di 72 392 franchi viene aggiunto al reddito. *
 Art. 5 *
 c) Basi di computo
 1
@@ -203,6 +203,11 @@ Decisione
 15.01.2013
 15.01.2013
 15.01.2013
+22.12.2016
+22.12.2016
+22.12.2016
+22.12.2016
+22.12.2016
 
 Entrata in vigore
 01.01.1987
@@ -218,6 +223,11 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -229,6 +239,11 @@ Art. 12
 Art. 9 cpv. 1
 Art. 4 cpv. 1
 Art. 3
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 1, c)
+Art. 4 cpv. 3
+Art. 3 cpv. 1
 Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, c)
@@ -248,11 +263,20 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 4266
 2007, 1028
--
+2016-035
+2016-035
+2016-035
+2016-035
+2016-035
 
 5
 
@@ -264,10 +288,15 @@ atto normativo
 titolo dell'atto normativo
 Art. 1
 Art. 3
+Art. 3 cpv. 1
 Art. 4 cpv. 1
 Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, c)
+Art. 4 cpv. 1, c)
+Art. 4 cpv. 3
 Art. 4 cpv. 3
 Art. 5
 Art. 8 cpv. 1
@@ -281,11 +310,16 @@ Decisione
 29.11.1995
 29.11.1995
 15.01.2013
+22.12.2016
 21.12.2010
 15.01.2013
+22.12.2016
 15.01.2013
+22.12.2016
 15.01.2013
+22.12.2016
 15.01.2013
+22.12.2016
 29.11.1995
 29.11.1995
 06.12.2006
@@ -296,11 +330,16 @@ Entrata in vigore
 01.01.1996
 01.01.1996
 01.01.2013
+01.01.2017
 01.01.2011
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.1996
 01.01.1996
 01.04.2007
@@ -316,11 +355,21 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 revisione totale
 modifica
 modifica
 revisione totale
 
 Rimando AGS
+2016-035
+2016-035
+2016-035
+2016-035
+2016-035
 2007, 1028
 2006, 4266

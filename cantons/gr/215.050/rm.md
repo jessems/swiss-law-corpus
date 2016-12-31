@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49083/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49088/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart il pajament anticipà da contribuziuns al
 mantegniment per uffants cun dretg da mantegniment *
-dals 31-05-1986 (versiun dals 01-01-2013)
+dals 31-05-1986 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 293 al. 2 dal cudesch civil svizzer (CCS)1) e sin l'art. 51b2) da la
 lescha introductiva chantunala tar il CCS3)
@@ -42,8 +42,8 @@ Art. 3 *
 Limitaziun
 1. prestaziuns
 1
-Las contribuziuns al mantegniment vegnan anticipadas sin il pli fin a la summa da
-737 francs per uffant e per mais.
+Las contribuziuns al mantegniment vegnan anticipadas sin il pli fin a la summa
+da 724 francs per uffant e per mais. *
 1)
 2)
 3)
@@ -68,19 +68,19 @@ Il dretg sin il pajament anticipà da contribuziuns al mantegniment exista mo,
 uschenavant ch'ils suandants limits d'entrada na vegnan betg surpassads ensemen
 cun las contribuziuns al mantegniment anticipadas: *
 a) * tar il genitur senza obligaziun che viva sulet in'entrada annuala da
-44 211 francs plus 7368 francs per mintga uffant supplementar cun dretg da
+43 435 francs plus 7239 francs per mintga uffant supplementar cun dretg da
 mantegniment;
 b) * tar il genitur senza obligaziun ch'è maridà u che viva en ina relaziun
-sumeglianta a la lètg in'entrada annuala netta da 58 947 francs inclusiv
-l'entrada da la partenaria u dal partenari plus 7368 francs per mintga uffant
+sumeglianta a la lètg in'entrada annuala netta da 57 913 francs inclusiv
+l'entrada da la partenaria u dal partenari plus 7239 francs per mintga uffant
 supplementar cun dretg da mantegniment;
-c) * tar la mesa orfna u tar il mez orfen in'entrada annuala netta da 14 737 francs.
+c) * tar la mesa orfna u tar il mez orfen in'entrada annuala netta da 14 478 francs.
 2
 Sch'il genitur senza obligaziun ubain sche sia partenaria u sche ses partenari sto
 procurar per il mantegniment d'uffants che n'èn betg affidads a sia tgira, s'augmenta
 il limit d'entrada per l'import dals pajaments da mantegniment effectivs.
 3
-La part da tut la facultad netta che surpassa l'import liber da 73 684 francs vegn
+La part da tut la facultad netta che surpassa l'import liber da 72 392 francs vegn
 quintada per in 10avel tar l'entrada. *
 Art. 5 *
 3. basa da calculaziun
@@ -223,6 +223,11 @@ Conclus
 15-01-2013
 15-01-2013
 15-01-2013
+22-12-2016
+22-12-2016
+22-12-2016
+22-12-2016
+22-12-2016
 
 Entrada en vigur
 01-01-1987
@@ -238,6 +243,11 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2013
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -249,6 +259,11 @@ Art. 12
 Art. 9 al. 1
 Art. 4 al. 1
 Art. 3
+Art. 4 al. 1, a)
+Art. 4 al. 1, b)
+Art. 4 al. 1, c)
+Art. 4 al. 3
+Art. 3 al. 1
 Art. 4 al. 1, a)
 Art. 4 al. 1, b)
 Art. 4 al. 1, c)
@@ -268,11 +283,20 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 4266
 2007, 1028
--
+2016-035
+2016-035
+2016-035
+2016-035
+2016-035
 
 5
 
@@ -284,10 +308,15 @@ relasch
 titel dal relasch
 Art. 1
 Art. 3
+Art. 3 al. 1
 Art. 4 al. 1
 Art. 4 al. 1, a)
+Art. 4 al. 1, a)
+Art. 4 al. 1, b)
 Art. 4 al. 1, b)
 Art. 4 al. 1, c)
+Art. 4 al. 1, c)
+Art. 4 al. 3
 Art. 4 al. 3
 Art. 5
 Art. 8 al. 1
@@ -301,11 +330,16 @@ Conclus
 29-11-1995
 29-11-1995
 15-01-2013
+22-12-2016
 21-12-2010
 15-01-2013
+22-12-2016
 15-01-2013
+22-12-2016
 15-01-2013
+22-12-2016
 15-01-2013
+22-12-2016
 29-11-1995
 29-11-1995
 06-12-2006
@@ -316,11 +350,16 @@ Entrada en vigur
 01-01-1996
 01-01-1996
 01-01-2013
+01-01-2017
 01-01-2011
 01-01-2013
+01-01-2017
 01-01-2013
+01-01-2017
 01-01-2013
+01-01-2017
 01-01-2013
+01-01-2017
 01-01-1996
 01-01-1996
 01-04-2007
@@ -336,11 +375,21 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
 revisiun totala
 midada
 midada
 revisiun totala
 
 Publicaziun en la CUL
+2016-035
+2016-035
+2016-035
+2016-035
+2016-035
 2007, 1028
 2006, 4266
