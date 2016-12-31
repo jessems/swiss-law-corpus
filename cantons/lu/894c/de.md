@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894c"
 title: "Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/894c/versions/2736/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/894c/versions/2951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32112"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Beschluss<br>über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 d
 
 (Beitragsbeschluss)
 
-vom 11.12.2007 (Stand 01.01.2013)
+vom 11.12.2007 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -58,10 +58,10 @@ beschliesst:
 
 <sup>1</sup> Das Kostgeld in anerkannten Sonderschulinternaten beträgt pro Person und Monat.
 
-- a. bei 4 oder 5 Übernachtungen in der Woche
-- b. bei 3 Übernachtungen in der Woche
-- c. bei 2 Übernachtungen in der Woche
-- d. bei 1 Übernachtung in der Woche
+- a. \* bei 4 oder 5 Übernachtungen in der Woche
+- b. \* bei 3 Übernachtungen in der Woche
+- c. \* bei 2 Übernachtungen in der Woche
+- d. \* bei 1 Übernachtung in der Woche
 
 <sup>2</sup> Treten Kinder und Jugendliche während des Schuljahres in ein anerkanntes Sonderschulinternat ein oder aus einem solchen aus, wird der Ein- oder Austrittsmonat anteilsmässig in Rechnung gestellt.
 
@@ -81,12 +81,12 @@ beschliesst:
 
 ###### § 5 \* Kostenbeteiligung
 
-<sup>1</sup> Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten, die keinen Lohn ausrichten, beträgt pro Person und Tag
+<sup>1</sup> Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten, die keinen Lohn ausrichten, beträgt pro Person und Tag bei einer \*
 
-- a. ohne besonderen Pflegebedarf (keine Hilflosenentschädigung)
-- b. mit geringem Pflegebedarf (Entschädigung für Hilflosigkeit leichten Grades)
-- c. mit mittlerem Pflegebedarf (Entschädigung für Hilflosigkeit mittleren Grades)
-- d. mit hohem Pflegebedarf (Entschädigung für Hilflosigkeit schweren Grades)
+- a. \* Person ohne Hilflosenentschädigung
+- b. \* Person mit einer Entschädigung für Hilflosigkeit leichten Grades
+- c. \* Person mit einer Entschädigung für Hilflosigkeit mittleren Grades
+- d. \* Person mit einer Entschädigung für Hilflosigkeit schweren Grades
 
 ###### § 6 Ermässigung
 
@@ -120,8 +120,17 @@ G 2007 558
 | § 3 | 02.03.2010 | 01.01.2010 | geändert | G 2010 41 |
 | § 3a | 02.03.2010 | 01.01.2010 | eingefügt | G 2010 41 |
 | § 3b | 02.03.2010 | 01.01.2010 | eingefügt | G 2010 41 |
+| § 3b Abs. 1, a. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 3b Abs. 1, b. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 3b Abs. 1, c. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 3b Abs. 1, d. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
 | § 3c | 02.03.2010 | 01.01.2010 | eingefügt | G 2010 41 |
 | § 5 | 27.11.2012 | 01.01.2013 | geändert | G 2012 326 |
+| § 5 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 5 Abs. 1, a. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 5 Abs. 1, b. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 5 Abs. 1, c. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 5 Abs. 1, d. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
 | § 6 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | G 2008 423 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -135,6 +144,15 @@ G 2007 558
 | 02.03.2010 | 01.01.2010 | § 3b | eingefügt | G 2010 41 |
 | 02.03.2010 | 01.01.2010 | § 3c | eingefügt | G 2010 41 |
 | 27.11.2012 | 01.01.2013 | § 5 | geändert | G 2012 326 |
+| 20.12.2016 | 01.01.2017 | § 3b Abs. 1, a. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 3b Abs. 1, b. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 3b Abs. 1, c. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 3b Abs. 1, d. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1, a. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1, b. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1, c. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1, d. | geändert | G 2016-74 |
 
 [^1]: SRL Nr. 894. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 896
