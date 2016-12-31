@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/1937/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/1938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Schulgeld
-Vom 16. Dezember 1985 (Stand 1. Januar 2016)
+Vom 16. Dezember 1985 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 52 Abs. 4 und § 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1),
@@ -71,10 +71,10 @@ Der Annuitätsanteil geteilt durch die Anzahl Schüler der in Betracht fallenden
 Schulabteilungen ergibt den Anlagekostenanteil des Schulgeldes.
 2
 Der Wert der für die Schulgeldberechnung massgebenden Kosteneinheit für Schulbauten, die im Basisjahr in Betrieb genommen worden sind, beträgt Fr. 454'680.–.
-Erhöht oder senkt sich der Zürcher Baukostenindex (Stand per 1. April 2014: 126.3
-Punkte, Basis April 1998) um jeweils 10 %, verändert sich der Wert der Kosteneinheit entsprechend. Für Schulanlagen, die vor dem Basisjahr in Betrieb genommen
-worden sind, vermindert sich der Wert für jedes Jahr um 1.5 %, höchstens um 30 %
-(Altersentwertung). *
+Erhöht oder senkt sich der Zürcher Baukostenindex (Stand per 1. April 2014:
+126.3 Punkte, Basis April 1998) um jeweils 10 %, verändert sich der Wert der
+Kosteneinheit entsprechend. Für Schulanlagen, die vor dem Basisjahr in Betrieb genommen worden sind, vermindert sich der Wert für jedes Jahr um 1.5 %, höchstens
+um 30 % (Altersentwertung). *
 3
 Die Schulabteilungen weisen folgende Kosteneinheiten auf: *
 a)
@@ -84,8 +84,7 @@ b)
 Oberstufe der Volksschule
 4.3 Kosteneinheiten
 3bis
-Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist angemessen zu kürzen,
-wenn einzelne Schulräume nicht vorhanden oder nicht bedürfnisgerecht sind. *
+…*
 4
 Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Nettoinvestitionsausgaben, erhöht um die Teuerung gemäss Baukostenindex (Wiedererstellungswert).
 5
@@ -94,6 +93,7 @@ Absatz 1 lit. d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höhe
 als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der In vestitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung)
 vom 19. September 2012 1). Entsprechende Einnahmen sind in Abzug zu bringen,
 und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. *
+
 1)
 
 2
@@ -165,6 +165,7 @@ Beschluss
 18.03.2015
 18.03.2015
 18.03.2015
+14.09.2016
 
 4
 
@@ -192,6 +193,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 § 1 Abs. 3
@@ -217,6 +219,7 @@ Element
 § 4 Abs. 3bis
 § 5 Abs. 1
 § 5 Abs. 2
+§ 4 Abs. 3bis
 
 Änderung
 aufgehoben
@@ -242,6 +245,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS Bd. 12 S. 731
@@ -267,6 +271,7 @@ AGS 2015/5-1
 AGS 2015/5-1
 AGS 2015/5-1
 AGS 2015/5-1
+AGS 2016/6-7
 
 403.151
 
@@ -283,6 +288,7 @@ Element
 § 4 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 3bis
 § 4 Abs. 3bis
 § 4 Abs. 3bis
 § 4 Abs. 5
@@ -310,6 +316,7 @@ Beschluss
 08.04.1998
 08.04.1998
 18.03.2015
+14.09.2016
 26.02.1990
 19.09.2012
 08.04.1998
@@ -335,6 +342,7 @@ Inkrafttreten
 30.06.1998
 30.06.1998
 01.01.2016
+01.01.2017
 01.01.1990
 01.01.2014
 30.06.1998
@@ -360,6 +368,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -385,6 +394,7 @@ AGS 2015/5-1
 AGS 1998 S.155
 AGS 1998 S. 155
 AGS 2015/5-1
+AGS 2016/6-7
 AGS Bd. 13 S. 233
 AGS 2013/7-3
 AGS 1998 S. 155
