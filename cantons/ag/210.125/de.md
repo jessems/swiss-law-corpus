@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.125"
 title: "Verordnung über das Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.125/versions/1624/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.125/versions/2311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1612"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Kindes- und Erwachsenenschutzrecht
 
 (V KESR)
 
-Vom 30.05.2012 (Stand 01.01.2013)
+Vom 30.05.2012 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -127,13 +127,17 @@ beschliesst:
 
 ###### § 13 Entschädigung der Beiständinnen und Beistände; Allgemeines
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde bemisst die Entschädigung entweder nach dem notwendigen zeitlichen Aufwand oder nach einem nach Schwierigkeit des Mandats zu bestimmenden Pauschalbetrag.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde bemisst die Entschädigung nach einem nach Schwierigkeit des Mandats zu bestimmenden Pauschalbetrag. \*
 
-<sup>2</sup> Der Stundenansatz beträgt Fr. 80.–. Die Entschädigung für eine zweijährige Rechnungs- beziehungsweise Berichtsperiode beträgt im Gesamten maximal Fr. 20'000.–. In begründeten Einzelfällen kann vom Stundenansatz und vom Gesamtbetrag abgewichen werden.
+<sup>2</sup> Der Pauschalbetrag für eine zweijährige Rechnungs- beziehungsweise Berichtsperiode beträgt Fr. 500.– bis Fr. 4'000.–. \*
 
-<sup>3</sup> Der Pauschalbetrag für eine zweijährige Rechnungs- beziehungsweise Berichtsperiode beträgt Fr. 500.– bis Fr. 4'000.–.
+<sup>3</sup> In begründeten Einzelfällen kann die Kindes- und Erwachsenenschutzbehörde einen höheren Pauschalbetrag festlegen oder die Entschädigung nach dem notwendigen zeitlichen Aufwand im Stundenansatz bemessen. \*
+
+<sup>3<sup>bis</sup></sup> Der Stundenansatz beträgt Fr. 80.–. Die Entschädigung für eine zweijährige Rechnungs- beziehungsweise Berichtsperiode beträgt im Gesamten maximal Fr. 20'000.–. Sind besondere Fachkenntnisse erforderlich, kann vom Stundenansatz und vom Gesamtbetrag abgewichen werden. \*
 
 <sup>4</sup> Ausgewiesene Spesen und Auslagen sind zusätzlich zu ersetzen. Für Reisespesen gelten die §§ 4 bis 10 der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001[^2]. Bei geringfügigem Spesenaufwand kann eine Pauschale in der Höhe von Fr. 20.– bis Fr. 50.– gewährt werden.
+
+<sup>5</sup> Die mit der Führung einer Beistandschaft beauftragte Privatperson kann auf die Entschädigung sowie den Spesen- und Auslagenersatz verzichten. \*
 
 ###### § 14 Kostentragung
 
@@ -141,11 +145,11 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden können für den Fall, dass eine Berufsbeiständin oder ein Berufsbeistand bestellt ist (§ 66 Abs. 1 EG ZGB), diese oder diesen selbst besolden und die von der Kindes- und Erwachsenenschutzbehörde festgelegte Entschädigung sowie den Spesen- und Auslagenersatz aus dem Vermögen der verbeiständeten Person für die Gemeinde vereinnahmen.
 
-###### § 15 Aktenführung
+###### § 15 Aktenführung und -aufbewahrung \*
 
 <sup>1</sup> Die Beiständin oder der Beistand hat alle für die betroffene Person wichtigen Unterlagen bis zur Beendigung des Mandats sicher aufzubewahren und wesentliche Ereignisse in geeigneter Form festzuhalten.
 
-<sup>2</sup> Nach Beendigung des Mandats sind die Akten der Kindes- und Erwachsenenschutzbehörde zu übergeben.
+<sup>2</sup> Nach Beendigung der Massnahme sind die Akten der Kindes- und Erwachsenenschutzbehörde zu übergeben. Diese kann Berufsbeiständinnen und -beiständen die Aufbewahrung von Akten auch nach Beendigung der Massnahme erlauben, wenn ein Verzeichnis dieser Akten bei der Kindes- und Erwachsenenschutzbehörde geführt wird. \*
 
 # 3. Erfahrungsaustausch, Praxisentwicklung und Fachtagung
 
@@ -157,7 +161,11 @@ beschliesst:
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde führt für die Gemeinden, die mit den Abklärungen betrauten Personen sowie die Beiständinnen und Beistände regelmässig eine Fachtagung zu ausgewählten Fachfragen durch.
 
-# 4. Schlussbestimmung
+# 4. Schluss- und Übergangsbestimmungen \*
+
+###### § 17a \* Übergangsrecht
+
+<sup>1</sup> Für Mandate, deren Rechnungs- beziehungsweise Berichtsperiode vor dem 1. Januar 2017 beginnt, bemisst sich die Entschädigung der Beiständinnen und Beistände nach dem bisherigen Recht.
 
 ###### § 18 Inkrafttreten
 
@@ -182,12 +190,30 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 30.05.2012 | 01.01.2013 | Erlass | Erstfassung | 2012/6-07 |
+| 28.09.2016 | 01.01.2017 | § 13 Abs. 1 | geändert | 2016/7-18 |
+| 28.09.2016 | 01.01.2017 | § 13 Abs. 2 | geändert | 2016/7-18 |
+| 28.09.2016 | 01.01.2017 | § 13 Abs. 3 | geändert | 2016/7-18 |
+| 28.09.2016 | 01.01.2017 | § 13 Abs. 3<sup>bis</sup> | eingefügt | 2016/7-18 |
+| 28.09.2016 | 01.01.2017 | § 13 Abs. 5 | eingefügt | 2016/7-18 |
+| 28.09.2016 | 01.01.2017 | § 15 | Titel geändert | 2016/7-18 |
+| 28.09.2016 | 01.01.2017 | § 15 Abs. 2 | geändert | 2016/7-18 |
+| 28.09.2016 | 01.01.2017 | Titel 4. | geändert | 2016/7-18 |
+| 28.09.2016 | 01.01.2017 | § 17a | eingefügt | 2016/7-18 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.2012 | 01.01.2013 | Erstfassung | 2012/6-07 |
+| § 13 Abs. 1 | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
+| § 13 Abs. 2 | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
+| § 13 Abs. 3 | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
+| § 13 Abs. 3<sup>bis</sup> | 28.09.2016 | 01.01.2017 | eingefügt | 2016/7-18 |
+| § 13 Abs. 5 | 28.09.2016 | 01.01.2017 | eingefügt | 2016/7-18 |
+| § 15 | 28.09.2016 | 01.01.2017 | Titel geändert | 2016/7-18 |
+| § 15 Abs. 2 | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
+| Titel 4. | 28.09.2016 | 01.01.2017 | geändert | 2016/7-18 |
+| § 17a | 28.09.2016 | 01.01.2017 | eingefügt | 2016/7-18 |
 
 [^1]: SAR 210.100
 [^2]: SAR 165.171
