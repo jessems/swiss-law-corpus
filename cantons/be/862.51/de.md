@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/101918/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/101922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Betreuung und Pflege von Personen in Heimen und privaten
 Haushalten (Heimverordnung; HEV)
-vom 18.09.1996 (Stand 01.01.2010)
+vom 18.09.1996 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 65 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG1)),
@@ -66,7 +66,7 @@ a
 b
 c
 d
-e
+e*
 f
 
 die der Spitalversorgungsgesetzgebung unterstehenden Einrichtungen,
@@ -74,7 +74,7 @@ die kantonalen Heime,
 Heime, die der Aufsicht der Justiz-, Gemeinde- und Kirchendirektion oder
 der Polizei- und Militärdirektion unterstehen,
 Pflegekinderverhältnisse,
-die Familienpflege im Auftrag und unter Aufsicht einer kantonalen psychiatrischen Klinik,
+…
 die Betreuung und Pflege durch Familienangehörige sowie Personen in
 eingetragener Partnerschaft oder familienähnlicher Gemeinschaft.
 
@@ -701,6 +701,13 @@ unterstellt worden sind, gelten nach Inkrafttreten der Verordnungsänderung als
 provisorisch bewilligt. Spätestens nach Ablauf von zehn Jahren müssen diese
 Heime über eine definitive Bewilligung verfügen.
 
+T2 Übergangsbestimmungen der Änderung vom 26.10.2016 *
+Art. T2-1 *
+1
+Bestehende Betreuungsverhältnisse, die vor dem 1. Januar 2017 als Familienpflege unter Aufsicht einer kantonalen psychiatrischen Klinik geführt wurden
+und aus mehr als drei Personen zur Betreuung und Pflege bestehen, gelten
+bis fünf Jahre nach Inkrafttreten der Verordnungsänderung als private Haushalte.
+
 Bern, 18. September 1996
 
 Im Namen des Regierungsrates
@@ -751,6 +758,9 @@ Beschluss
 26.10.2005
 26.04.2006
 14.10.2009
+26.10.2016
+26.10.2016
+26.10.2016
 
 Inkrafttreten
 01.01.1997
@@ -791,6 +801,9 @@ Inkrafttreten
 01.01.2006
 01.01.2007
 01.01.2010
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -831,6 +844,9 @@ Art. 6 Abs. 4
 Art. 4
 Art. 45
 Art. 34 Abs. 3
+Art. 4 Abs. 1, e
+Titel T2
+Art. T2-1
 
 Änderung
 Erstfassung
@@ -871,6 +887,9 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 96-71
@@ -911,6 +930,9 @@ BAG-Fundstelle
 05-122
 06-56
 09-119
+16-070
+16-070
+16-070
 
 862.51
 
@@ -921,6 +943,7 @@ Element
 Erlass
 Ingress
 Art. 4
+Art. 4 Abs. 1, e
 Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 3
@@ -956,11 +979,14 @@ Art. 42
 Art. 45
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 
 Beschluss
 18.09.1996
 24.10.2001
 26.10.2005
+26.10.2016
 24.10.2001
 24.01.2001
 24.01.2001
@@ -996,11 +1022,14 @@ Beschluss
 26.04.2006
 24.10.2001
 24.10.2001
+26.10.2016
+26.10.2016
 
 Inkrafttreten
 01.01.1997
 01.01.2002
 01.01.2006
+01.01.2017
 01.01.2002
 01.02.2001
 01.02.2001
@@ -1036,11 +1065,14 @@ Inkrafttreten
 01.01.2007
 01.01.2002
 01.01.2002
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1074,6 +1106,8 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -1081,6 +1115,7 @@ BAG-Fundstelle
 96-71
 01-78
 05-122
+16-070
 01-78
 01-15
 01-15
@@ -1116,3 +1151,9 @@ BAG-Fundstelle
 06-56
 01-78
 01-78
+16-070
+16-070
+
+17
+
+862.51
