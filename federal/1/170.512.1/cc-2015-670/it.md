@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/670"
 title: "Ordinanza del 7 ottobre 2015 sulle raccolte del diritto federale e sul Foglio federale (Ordinanza sulle pubblicazioni ufficiali, OPubb)"
 short: "OPubb"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sul Foglio federale
 170.512.1
 
 (Ordinanza sulle pubblicazioni ufficiali, OPubb)
-del 7 ottobre 2015 (Stato 1° gennaio 2016)
+del 7 ottobre 2015 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 vista la legge del 18 giugno 20041 sulle pubblicazioni ufficiali (LPubb),
@@ -73,7 +73,7 @@ RS 510.10
 
 170.512.1
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
 
 e.
 
@@ -226,7 +226,7 @@ RS 171.10
 
 170.512.1
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
 
 Sezione 3: Pubblicazione ordinaria
 Art. 10
@@ -354,7 +354,7 @@ accessibile.
 
 170.512.1
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
 
 Sezione 6: Pubblicazione straordinaria
 Art. 17
@@ -489,7 +489,7 @@ RS 172.010
 
 170.512.1
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
 
 Sezione 2: Menzioni
 Art. 24
@@ -619,7 +619,7 @@ unitamente a un riassunto nelle altre lingue ufficiali.
 
 170.512.1
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
 
 Sezione 4: Modalità di pubblicazione
 Art. 34
@@ -763,7 +763,7 @@ RS 172.010.1
 
 170.512.1
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
 
 b.
 
@@ -898,7 +898,7 @@ LPubb, sono rimossi se lo ordina l’autorità competente.
 170.512.1
 Art. 46
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
 
 Dati personali degni di particolare protezione nelle edizioni stampate
 e nei dati definitivi
@@ -1035,7 +1035,7 @@ RS 172.041.11
 
 170.512.1
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
 
 2 La CaF gestisce applicazioni specifiche nel settore delle pubblicazioni secondo la
 
@@ -1074,7 +1074,7 @@ La mod. può essere consultata alla RU 2015 3989.
 O sulle pubblicazioni ufficiali
 
 170.512.1
-Allegato
+Allegato18
 (art. 29 cpv. 1, 30 cpv. 1 e 52 cpv. 3)
 
 Requisiti tecnici
@@ -1090,24 +1090,32 @@ Firma elettronica
 
 2.1
 
-La firma elettronica di cui all’articolo 30 è una firma elettronica avanzata
-realizzata utilizzando un dispositivo sicuro per la creazione di una firma e
-fondata su un certificato valido rilasciato da un prestatore di servizi di certificazione riconosciuto secondo la legge del 19 dicembre 200318 sulla firma
-elettronica (FiEle).
+La firma elettronica di cui all’articolo 30 è un sigillo elettronico regolamentato ai sensi dell’articolo 2 lettera d della legge del 18 marzo 201619 sulla
+firma elettronica (FiEle).
 
 2.2
 
-La validità del certificato deve essere verificata al momento della creazione
-della firma.
+La validità del certificato deve essere verificata al momento dell’apposizione
+del sigillo.
 
 2.3
 
-La firma deve essere provvista di una marca temporale rilasciata da un
-prestatore di servizi di certificazione riconosciuto secondo la FiEle.
+Il sigillo deve essere provvisto di una marca temporale elettronica qualificata
+ai sensi dell’articolo 2 lettera j FiEle.
+
+2.4
+
+Fintanto che non sono realizzati i requisiti tecnici necessari per l’apposizione
+del sigillo, i testi sono firmati secondo il diritto previgente20.
 
 18
+19
+20
 
+Aggiornato dal n. II 1 dell’O del 23 nov. 2016 sulla firma elettronica (RU 2016 4667) e
+dal n. I dell’O della CaF dell’8 mar. 2017, in vigore dal 1° gen. 2017 (RU 2017 709).
 RS 943.03
+RU 2015 3989
 
 17
 
@@ -1115,4 +1123,4 @@ RS 943.03
 
 18
 
-Disposizioni generali delle Autorità federali
+Disposizioni generali delle autorità federali
