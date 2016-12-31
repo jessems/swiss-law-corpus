@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.1"
 title: "Gesetz über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/27056/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/27060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5864"
 format: "pdf"
 ---
@@ -31,13 +31,15 @@ Art. 1
 
 Objet
 
-La présente loi règle, sous réserve des dispositions fédérales, les conditions
-d’acquisition et de perte des droits de cité cantonal et communal et du statut
-de bourgeois, ainsi que la procédure y relative.
+1
+
+La présente loi règle, sous réserve des dispositions fédérales, les
+conditions d’acquisition et de perte des droits de cité cantonal et communal
+et du statut de bourgeois, ainsi que la procédure y relative.
+2 Les dispositions de la loi sur les communes relatives au droit de cité en
+cas de fusion de communes sont réservées.
 Art. 2
-
 Modes d’acquisition et de perte des droits de cité
-
 Le droit de cité cantonal et le droit de cité communal s’acquièrent et se
 perdent selon les cas :
 a) par l’effet de la loi, en application des règles du code civil suisse et de
@@ -45,7 +47,6 @@ la loi sur la nationalité ;
 b) par décision de l’autorité fédérale ;
 c) par décision de l’autorité cantonale ;
 d) par décision de l’autorité communale.
-
 1
 
 Droit de cité fribourgeois – L
