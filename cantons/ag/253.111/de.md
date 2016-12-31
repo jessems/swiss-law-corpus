@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2016-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2280/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 09.07.2003 (Stand 01.10.2016)
+Vom 09.07.2003 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -176,7 +176,7 @@ beschliesst:
 
 <sup>1</sup> In der Regel ist der Vollzug innert drei Monaten seit Rechtskraft des Urteils anzutreten. In dringenden Fällen kann die Vollzugsbehörde auf Gesuch hin einen Vollzugsaufschub gewähren.
 
-<sup>2</sup> Auf ein begründetes Gesuch der einzuweisenden Person hin lässt die Vollzugsbehörde deren Hafterstehungsfähigkeit durch einen Amtsarzt beziehungsweise eine Amtsärztin oder, sofern dies erforderlich ist, durch einen Facharzt beziehungsweise eine Fachärztin überprüfen und schiebt den Vollzug bis zum Vorliegen des Arztberichts auf. Das Gesuch muss vor dem Vollzugsantritt eingereicht werden.
+<sup>2</sup> Auf ein begründetes Gesuch der einzuweisenden Person hin lässt die Vollzugsbehörde deren Hafterstehungsfähigkeit durch eine Ärztin oder einen Arzt überprüfen und schiebt den Vollzug bis zum Vorliegen des Arztberichts auf. Das Gesuch muss vor dem Vollzugsantritt eingereicht werden. Die Vollzugsbehörde bestimmt, welche im Kanton zur Berufsausübung berechtigten Ärztinnen und Ärzte die Prüfung der Hafterstehungsfähigkeit vornehmen dürfen. Die Vollzugsbehörde kann mit der Ärzteschaft Leistungsverträge abschliessen. \*
 
 <sup>3</sup> Der Vollzug der gemeinnützigen Arbeit kann wegen Arbeitsunfähigkeit längstens für 12 Monate seit Zustellung der Vollzugsankündigung aufgeschoben werden. \*
 
@@ -584,7 +584,7 @@ beschliesst:
 
 ###### § 67 6. Gesundheit und Betreuung
 
-<sup>1</sup> Die Gefangenen erhalten während des Vollzugs eine ausreichende medizinische Grundversorgung, die in der Regel durch die Amtsärztin oder den Amtsarzt gewährleistet wird. Bei einer Einweisung in ein Spital muss die öffentliche Sicherheit gewahrt bleiben. \*
+<sup>1</sup> Die Gefangenen erhalten während des Vollzugs eine ausreichende medizinische Grundversorgung. Die Vollzugsbehörde ist für die Sicherstellung der notwendigen medizinischen Grundversorgung verantwortlich. Sie kann zu diesem Zweck mit der Ärzteschaft Leistungsverträge abschliessen. Bei einer Einweisung in ein Spital muss die öffentliche Sicherheit gewahrt bleiben. \*
 
 <sup>2</sup> Die Gefangenen erhalten dreimal täglich eine Mahlzeit. Diätkost und zusätzliche Verpflegung werden nur auf Anordnung einer ärztlichen Fachperson abgegeben.
 
@@ -1166,6 +1166,8 @@ Pfirter
 | 29.10.2014 | 01.01.2015 | § 90 | Titel geändert | 2014/6-09 |
 | 29.10.2014 | 01.01.2015 | § 90 Abs. 1 | geändert | 2014/6-09 |
 | 09.03.2016 | 01.10.2016 | § 91a | eingefügt | 2016/5-02 |
+| 02.11.2016 | 01.01.2017 | § 20 Abs. 2 | geändert | 2016/7-36 |
+| 02.11.2016 | 01.01.2017 | § 67 Abs. 1 | geändert | 2016/7-36 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1225,6 +1227,7 @@ Pfirter
 | § 18 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 19 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 19 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
+| § 20 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-36 |
 | § 20 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 20 Abs. 4 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 21 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
@@ -1329,6 +1332,7 @@ Pfirter
 | § 66 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 66 Abs. 3 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 347 |
 | § 67 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 67 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-36 |
 | § 68 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 348 |
 | § 69 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 70 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
