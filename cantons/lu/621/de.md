@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/2611/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/2921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2016)
+vom 12.12.2000 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -298,11 +298,11 @@ beschliesst:
 
 ###### § 33 Verzinsung von Vorauszahlungen
 
-<sup>1</sup> Vorauszahlungen sind entsprechend ihrem Zahlungseingang, frühestens ab 1. Januar der Steuerperiode, bis zur Fälligkeit der Abgabeforderung zu verzinsen.
+<sup>1</sup> Vorauszahlungen sind entsprechend ihrem Zahlungseingang, frühestens ab 1. Januar der Steuerperiode, bis zur Fälligkeit der Steuerforderung zu verzinsen. \*
 
-<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird ab 1. Juni der Veranlagungsperiode bis zur Fälligkeit der Abgabeforderung verzinst, wenn die steuerpflichtige Person das Wertschriftenverzeichnis bis zum 31. März der Veranlagungsperiode einreicht.
+<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird der Veranlagungsperiode gutgeschrieben und ab Eingang der vollständigen Steuererklärung verzinst. \*
 
-<sup>3</sup> Wird das Wertschriftenverzeichnis nach dem 31. März der Veranlagungsperiode eingereicht, gilt die provisorische oder definitive Verrechnungssteuergutschrift ab Datum der Gutschrift bei der Einwohnergemeinde, frühestens ab 1. Juni der Veranlagungsperiode, als Vorauszahlung, die bis zur Fälligkeit der Abgabeforderung zu verzinsen ist.
+<sup>3</sup> … \*
 
 ###### § 34 Verzinsung zu viel bezahlter Beträge
 
@@ -508,6 +508,9 @@ G 2000 430
 | § 26 Abs. 1 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
 | § 26 Abs. 3 | 30.04.2013 | 01.07.2013 | aufgehoben | G 2013 169 |
 | § 30 | 27.10.2009 | 01.01.2011 | aufgehoben | G 2009 339 |
+| § 33 Abs. 1 | 15.11.2016 | 01.01.2017 | geändert | G 2016-51 |
+| § 33 Abs. 2 | 15.11.2016 | 01.01.2017 | geändert | G 2016-51 |
+| § 33 Abs. 3 | 15.11.2016 | 01.01.2017 | aufgehoben | G 2016-51 |
 | § 36a | 30.04.2013 | 01.07.2013 | eingefügt | G 2013 169 |
 | § 37 Abs. 3 | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
 | § 41 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
@@ -564,6 +567,9 @@ G 2000 430
 | 03.03.2015 | 01.01.2015 | § 12d | eingefügt | G 2015 89 |
 | 03.03.2015 | 01.01.2016 | § 20b | aufgehoben | G 2015 89 |
 | 03.03.2015 | 01.01.2016 | § 41 Abs. 5 | aufgehoben | G 2015 89 |
+| 15.11.2016 | 01.01.2017 | § 33 Abs. 1 | geändert | G 2016-51 |
+| 15.11.2016 | 01.01.2017 | § 33 Abs. 2 | geändert | G 2016-51 |
+| 15.11.2016 | 01.01.2017 | § 33 Abs. 3 | aufgehoben | G 2016-51 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
