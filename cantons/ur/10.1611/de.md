@@ -1,207 +1,148 @@
 ---
 jurisdiction: "UR"
 number: "10.1611"
-title: "VERORDNUNG über das sonderpädagogische Angebot im Kanton Uri"
+title: "Verordnung über das sonderpädagogische Angebot im Kanton Uri"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/89277/de"
+version: "2017-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.1611/versions/889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18033"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.1611
-VERORDNUNG
-über das sonderpädagogische Angebot im Kanton Uri
-(vom 24. September 2007 1 ; Stand am 1. Januar 2013)
+
+Verordnung<br>über das sonderpädagogische Angebot im Kanton Uri
+
+Vom 24.09.2007 (Stand 01.01.2017)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 13 Absatz 2 und Artikel 67 des Schulgesetzes vom
-2. März 1997 2 und auf Artikel 90 Absatz 2 der Kantonsverfassung 3 ,
+
+gestützt auf Artikel 13 Absatz 2 und Artikel 67 des Schulgesetzes vom 2. März 1997 (RB 10.1111) und auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Diese Verordnung regelt die Organisation und die Finanzierung des sonderpädagogischen Angebots im Kanton Uri.
 
-Diese Verordnung regelt die Organisation und die Finanzierung des sonderpädagogischen Angebots im Kanton Uri.
-2. Abschnitt:
+# 2 Sonderpädagogisches Angebot
 
-Sonderpädagogisches Angebot
+###### Artikel 2 Anspruch auf ein sonderpädagogisches Angebot
 
-Artikel 2
+<sup>1</sup> Die Anspruchsberechtigung auf ein sonderpädagogisches Angebot richtet sich nach Artikel 12 Absatz 1 und Artikel 27 des Schulgesetzes.
 
-Anspruch auf ein sonderpädagogisches Angebot
+<sup>2</sup> Der Kanton übernimmt zudem die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung und führt sie sinngemäss weiter.
 
-1 Die Anspruchsberechtigung auf ein sonderpädagogisches Angebot richtet
+###### Artikel 3 Angebot
 
-sich nach Artikel 12 Absatz 1 und Artikel 27 des Schulgesetzes.
-2 Der Kanton übernimmt zudem die bisherigen Leistungen der Invalidenver-
+<sup>1</sup> Das sonderpädagogische Angebot umfasst:
 
-sicherung an die Sonderschulung und führt sie sinngemäss weiter.
-Artikel 3
+- a) die heilpädagogische Früherziehung
+- b) die Logopädie
+- c) die Psychomotoriktherapie
+- d) die Beratung
+- e) ergänzende individuelle Massnahmen bei der Schulung in der Regelklasse
+- f) den Sonderschulunterricht in Sonderschulen
+- g) die teilstationäre oder stationäre Unterbringung in Heimen
+- h) die Organisation des Transports
 
-Angebot
+###### Artikel 4 Beratung
 
-Das sonderpädagogische Angebot umfasst:
-a) die heilpädagogische Früherziehung;
-b) die Logopädie;
-c) die Psychomotoriktherapie;
-d) die Beratung;
-e) ergänzende individuelle Massnahmen bei der Schulung in der Regelklasse;
-___________
-1
-2
-3
+<sup>1</sup> Kinder und Jugendliche mit einer Behinderung sowie deren Eltern werden durch die Träger des sonderpädagogischen Angebots beraten.
 
-AB vom 5. Oktober 2007
-RB 10.1111
-RB 1.1101
+###### Artikel 5 Ergänzende individuelle Massnahmen bei der Schulung in der Regelklasse
 
-1
+<sup>1</sup> Ergänzende individuelle Massnahmen bei der Schulung in der Regelklasse werden ergriffen:
 
-10.1611
-f) den Sonderschulunterricht in Sonderschulen;
-g) die teilstationäre oder stationäre Unterbringung in Heimen;
-h) die Organisation des Transports.
-Artikel 4
+- a) bei Schülerinnen und Schülern mit einer Behinderung im Sinne von Artikel 8 Absatz 2 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (SR 830.1)
+- b) bei Schülerinnen und Schülern, die trotz angepasster Lernziele dem Unterricht nur mit zusätzlicher Unterstützung zu folgen vermögen
 
-Beratung
+###### Artikel 6 Organisation des Transports
 
-Kinder und Jugendliche mit einer Behinderung sowie deren Eltern werden
-durch die Träger des sonderpädagogischen Angebots beraten.
-Artikel 5
+<sup>1</sup> Für Kinder, Jugendliche oder junge Erwachsene, die sich aufgrund ihrer Behinderung nicht selbst fortbewegen können, wird durch die entsprechende Schule ein Transport bis zur Schule oder Therapiestelle organisiert.
 
-Ergänzende individuelle Massnahmen bei der Schulung
-in der Regelklasse
+# 3 Organisation
 
-Ergänzende individuelle Massnahmen bei der Schulung in der Regelklasse
-werden ergriffen:
-a) bei Schülerinnen und Schülern mit einer Behinderung im Sinne von Artikel 8 Absatz 2 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts 4 ;
-b) bei Schülerinnen und Schülern, die trotz angepasster Lernziele dem Unterricht nur mit zusätzlicher Unterstützung zu folgen vermögen.
-Artikel 6
+###### Artikel 7 Träger
 
-Organisation des Transports
+<sup>1</sup> Träger des sonderpädagogischen Angebots können der Kanton oder Private sein.
 
-Für Kinder, Jugendliche oder junge Erwachsene, die sich aufgrund ihrer
-Behinderung nicht selbst fortbewegen können, wird durch die entsprechende Schule ein Transport bis zur Schule oder Therapiestelle organisiert.
-3. Abschnitt:
+<sup>2</sup> Sind Private Träger des sonderpädagogischen Angebots, schliesst der Regierungsrat mit der betreffenden Organisation eine Programmvereinbarung ab. Diese hat unter anderem sicherzustellen, dass die Trägerschaft die Schulgesetzgebung einhält.
 
-Organisation
+<sup>3</sup> Die Träger des sonderpädagogischen Angebots unterstehen der Aufsicht des Erziehungsrats.
 
-Artikel 7
+###### Artikel 8 Zuweisung
 
-Träger
+<sup>1</sup> Der Erziehungsrat regelt das Verfahren für die Abklärung und die Zuweisung der Schülerinnen und Schüler zum sonderpädagogischen Angebot.
 
-1 Träger des sonderpädagogischen Angebots können der Kanton oder Pri-
+# 4 Finanzierung
 
-vate sein.
-Private Träger des sonderpädagogischen Angebots, schliesst der
-Regierungsrat mit der betreffenden Organisation eine Programmvereinbarung ab. Diese hat unter anderem sicherzustellen, dass die Trägerschaft die
-Schulgesetzgebung einhält.
-3 Die Träger des sonderpädagogischen Angebots unterstehen der Aufsicht
-des Erziehungsrats.
-2 Sind
+###### Artikel 9 Grundsatz
 
-Artikel 8
+<sup>1</sup> Der Kanton trägt die Kosten des sonderpädagogischen Angebots, soweit sie nicht von den Gemeinden oder den Eltern zu übernehmen sind.
 
-Zuweisung
+<sup>2</sup> Vorausgesetzt ist, dass die entsprechende Massnahme durch die zuständige Stelle des Kantons bewilligt oder durch die Kindes- und Erwachsenenschutzbehörde (KESB) angeordnet wurde. \*
 
-Der Erziehungsrat regelt das Verfahren für die Abklärung und die Zuweisung der Schülerinnen und Schüler zum sonderpädagogischen Angebot.
-___________
-4
+###### Artikel 10 \* Kostenbeteiligung der Gemeinden: Ergänzende individuelle Massnahmen in der Regelklasse
 
-SR 830.1
+<sup>1</sup> Die Gemeinden tragen die Kosten für ergänzende individuelle Massnahmen bei der Schulung in der Regelklasse gemäss Artikel 3 Buchstabe e.
 
-2
+###### Artikel 10a \* Kostenbeteiligung der Gemeinden: Sonderschulen und Heime
 
-10.1611
-4. Abschnitt:
+<sup>1</sup> Die betroffene Gemeinde beteiligt sich an den Kosten der Massnahmen nach Artikel 3 Buchstabe f und g mit folgenden Beitragspauschalen pro Fall und Jahr:
 
-Finanzierung
+- a) Sonderschulunterricht in Sonderschulen: 25'000 Franken
+- b) teilstationäre oder stationäre Unterbringung in Heimen: 35'000 Franken
 
-Artikel 9
+<sup>2</sup> Bei Aufenthaltsdauern von unter einem Jahr verringert sich die Beitragspauschale anteilsmässig.
 
-Grundsatz
+<sup>3</sup> Die Gemeinden entrichten ihre Beiträge dem Kanton.
 
-1 Der Kanton trägt die Kosten des sonderpädagogischen Angebots, soweit
+<sup>4</sup> Der Regierungsrat kann die Beitragspauschalen gemäss Absatz 1 Buchstabe a und b aufgrund der Entwicklung der Kosten anpassen.
 
-sie nicht von den Gemeinden oder den Eltern zu übernehmen sind.
-2 Voraussetzung ist, dass die entsprechende Massnahme durch die zustän-
+###### Artikel 11 Kostenbeitrag der Eltern
 
-dige Stelle des Kantons bewilligt wurde.
-Artikel 10
+<sup>1</sup> Die Eltern haben einen angemessenen Beitrag an die Kosten der Verpflegung und der Betreuung zu entrichten. Der Regierungsrat regelt die Höhe dieses Beitrags.
 
-Kostenbeteiligung der Gemeinden
+# 5 Schlussbestimmungen
 
-1 Die Gemeinden beteiligen sich an den Kosten der Massnahmen nach Arti-
+###### Artikel 12 Vollzug
 
-kel 3 Buchstabe f und g mit folgendem Beitrag pro Schülerin oder Schüler.
-Diese Standardkosten betragen:
-a) Kindergartenstufe 9 000 Franken;
-b) Primarstufe 12 000 Franken;
-c) Oberstufe 16 000 Franken.
-2 Der Regierungsrat erstellt jährlich einen Index für die Kostenentwicklung
-an den Volksschulen. Gestützt darauf passt er die Standardkosten nach
-Absatz 1 der Kostenentwicklung an.
-3 Bei Massnahmen nach Artikel 3 Buchstabe g, die nicht aufgrund einer Invalidität im Sinne von Artikel 8 des Bundesgesetzes über den Allgemeinen
-Teil des Sozialversicherungsrechts 5 angeordnet werden, haben die Gemeinden die entsprechenden Kosten zu tragen. Vorbehalten bleibt Artikel
-11. 6
-Artikel 11
+<sup>1</sup> Der Regierungsrat und, soweit diese Verordnung es bestimmt, der Erziehungsrat vollziehen diese Verordnung.
 
-Kostenbeitrag der Eltern
+###### Artikel 13 Aufhebung bisherigen Rechts
 
-Die Eltern haben einen angemessenen Beitrag an die Kosten der Verpflegung und der Betreuung zu entrichten. Der Regierungsrat regelt die Höhe
-dieses Beitrags.
-5. Abschnitt:
+<sup>1</sup> Folgende Rechtserlasse werden aufgehoben:
 
-Schlussbestimmungen
+- a) Verordnung vom 18. April 1984 über Beiträge an Sonderschulen
+- b) Verordnung vom 24. April 1991 über die pädagogisch-therapeutischen Schuldienste
 
-Artikel 12
+###### Artikel 14 Inkrafttreten
 
-Vollzug
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-Der Regierungsrat und, soweit diese Verordnung es bestimmt, der Erziehungsrat vollziehen diese Verordnung.
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^1]. Er kann sie schrittweise in Kraft setzen.
 
-___________
-5
+AB 05.10.2007
 
-SR 830.1
-Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 1. Juli 2011).
-6
+# Änderungstabelle - Nach Beschluss
 
-3
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | AB 05.10.2007 |
+| 16.03.2016 | 01.01.2017 | Artikel 9 Abs. 2 | geändert | AB 24.03.2016 |
+| 16.03.2016 | 01.01.2017 | Artikel 10 | totalrevidiert | AB 24.03.2016 |
+| 16.03.2016 | 01.01.2017 | Artikel 10a | eingefügt | AB 24.03.2016 |
 
-10.1611
-Artikel 13
+# Änderungstabelle - Nach Artikel
 
-Aufhebung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | AB 05.10.2007 |
+| Artikel 9 Abs. 2 | 16.03.2016 | 01.01.2017 | geändert | AB 24.03.2016 |
+| Artikel 10 | 16.03.2016 | 01.01.2017 | totalrevidiert | AB 24.03.2016 |
+| Artikel 10a | 16.03.2016 | 01.01.2017 | eingefügt | AB 24.03.2016 |
 
-Folgende Rechtserlasse werden aufgehoben:
-1. Verordnung vom 18. April 1984 über Beiträge an Sonderschulen 7 ,
-2. Verordnung vom 24. April 1991 über die pädagogisch-therapeutischen
-Schuldienste.
-Artikel 14
-
-Inkrafttreten
-
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 8 . Er kann sie schrittwei-
-
-se in Kraft setzen.
-
-Im Namen des Landrats
-Der Präsident: Leo Arnold
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-7
-8
-
-RB 10.1611
-Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2008 (AB vom 25. Januar 2008).
-
-4
+[^1]: Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2008 (AB vom 25. Januar 2008).
