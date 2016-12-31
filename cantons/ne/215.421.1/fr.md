@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.421.1"
 title: "Arrêté concernant les émoluments du service de la géomatique et du registre foncier (domaine de la géomatique)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59471/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/59473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11255"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et du registre foncier (domaine de la géomatique)1)
 
 Etat au
 er
-1 août 2013
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre
@@ -106,8 +106,9 @@ Suppléments pour
 les travaux de
 terrain
 
-Art. 6 1Pour les travaux de terrain, y compris la matérialisation, le service
-perçoit les suppléments suivants:
+Art. 68) 1Pour les travaux de terrain et ceux de matérialisation (standard,
+complémentaire, différée, matériel et fourniture), le service perçoit les
+suppléments suivants:
 a) supplément de pente;
 b) supplément pour difficultés de visibilité;
 c) supplément pour le trafic.
@@ -116,6 +117,10 @@ c) supplément pour le trafic.
 Les suppléments pour difficultés de visibilité ou de trafic ne sont comptés que
 si ces difficultés sont inévitables, même avec une autre disposition des levés
 (par exemple: station libre).
+3
+
+Lorsque la matérialisation est différée, elle est facturée avec la division
+cadastrale.
 a) Supplément de
 pente
 
@@ -145,9 +150,9 @@ Art. 9 L’ensemble des émoluments des travaux de terrain, matérialisation
 incluse, peut être majoré d’un supplément pour le trafic. Le supplément se
 monte à:
 10%
-20%
 
 7)
+8)
 
 2
 
@@ -157,22 +162,27 @@ monte à:
 ........................................................... pour difficulté très importante
 
 ........................................................... pour difficulté moyenne
-........................................................... pour difficulté importante
 
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
+er
+Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
 
 215.421.1
+20%
+
+........................................................... pour difficulté importante
+
 Coordination avec
 les autres
 dispositions
 législatives et
 réglementaires
 
-Art. 108) Pour les prestations de coordination avec les autres dispositions
-législatives ou réglementaires, un émolument de 30 à 120 francs (TVA non
+Art. 109) Pour les prestations de coordination avec les autres dispositions
+législatives ou réglementaires, un émolument de 50 à 200 francs (TVA non
 comprise) peut être perçu suivant la nature de l’affaire.
 
 Facteur correctif
@@ -252,18 +262,16 @@ concernant les bâtiments.
 Propriété par
 étages
 
-Art. 129) 1Les émoluments suivants sont appliqués pour l’examen des
-dossiers des plans de répartition des unités juridiques des propriétés par
-étages (TVA non comprise):
+Art. 1210) 1Les émoluments suivants sont appliqués pour l’examen des
+dossiers de répartition des unités juridiques des propriétés par étages (TVA
+non comprise):
 Fr.
 
 Prix de base ...................................................................................
-Par unité juridique et annexes simples ...........................................
-Par unité juridique et annexes complexes ......................................
+Par unité juridique et annexes ........................................................
 
 200.–
-20.–
-40.–
+50.–
 
 2
 
@@ -274,40 +282,44 @@ CHAPITRE 3
 Emoluments selon le temps consacré
 Prestations
 
-Art. 1310) Les prestations selon le temps consacré sont facturées aux prix
+Art. 1311) Les prestations selon le temps consacré sont facturées aux prix
 horaire suivants (TVA non comprise):
 Fr.
 
-Géomètre cantonal ...........................................................................
-Ingénieur en géomatique ..................................................................
-Technicien en géomatique ................................................................
-Géomaticien ......................................................................................
-Collaborateur technique ....................................................................
-Personnel de secrétariat ...................................................................
-Aide-géomètre ..................................................................................
+Géomètre cantonal-e ......................................................................
+Ingénieur-e en géomatique .............................................................
+Technicien-ne en géomatique / spécialiste qualifié-e ......................
+Géomaticien-ne...............................................................................
 
-165. –
-145. –
-120. –
-95. –
-85. –
-85. –
-85. –
+182.–
+157.–
+133.–
+111.–
 
-8)
-
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-10)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
 9)
+
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18) et A du 21 décembre 2016 (FO 2016 N° 51)
+er
+avec effet au 1 janvier 2017
+10)
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18) et A du 21 décembre 2016 (FO 2016 N° 51)
+er
+avec effet au 1 janvier 2017
+11)
+Teneur selon A du 28 novembre 2001 (FO 2001 N° 91), A du 6 mai 2009 (FO 2009 N° 18) et
+er
+A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
 
 3
 
 215.421.1
+Collaborateur, collaboratrice technique ...........................................
+Personnel de secrétariat .................................................................
+Apprenant-e ....................................................................................
+
 CHAPITRE 4
 Emoluments de diffusion des plans
-mensuration officielle et du SITN11)
+mensuration officielle et du SITN12)
 Extraits
 a) Plans du
 registre foncier
@@ -318,11 +330,15 @@ et
 
 documents
 
+101.–
+97.–
+73.–
+
 de
 
 la
 
-Art. 1412) 1Les émoluments suivants sont dus pour la fourniture de copies de
+Art. 1413) 1Les émoluments suivants sont dus pour la fourniture de copies de
 plans du registre foncier et du plan d’ensemble (TVA non comprise):
 A4
 
@@ -366,19 +382,19 @@ perçu pour tous travaux spéciaux (ex: scannage de documents, plan spécial).
 
 Pour les collectivités publiques, une réduction de 50% est accordée sur
 chacun des émoluments.
-Art. 1513) Abrogé.
+Art. 1514) Abrogé.
 b) Protocoles des
 points fixes
 planimétriques
 et altimétriques
 
-Art. 1614) Les protocoles des points fixes planimétriques et altimétriques sont
+Art. 1615) Les protocoles des points fixes planimétriques et altimétriques sont
 facturés 5 francs par unité (TVA non comprise).
 
 c) Documents
 techniques
 
-Art. 1715) Les documents techniques de la mensuration officielle sont facturés
+Art. 1716) Les documents techniques de la mensuration officielle sont facturés
 (TVA non comprise):
 Fr.
 
@@ -396,22 +412,22 @@ SITN
 4.–
 10.–
 
-Art. 17a16) 1Les émoluments suivants sont dus pour la fourniture de plans
+Art. 17a17) 1Les émoluments suivants sont dus pour la fourniture de plans
 issus des données du SITN (TVA non comprise):
 
-11)
+12)
 
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
-13)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
 14)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
 15)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
 16)
+Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
+17)
 Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
-12)
+13)
 
 4
 
@@ -451,10 +467,10 @@ Le travail de préparation des plans est facturé selon le temps consacré, déf
 
 CHAPITRE 5
 Emoluments de diffusion des données
-mensuration officielle et du SITN17)
+mensuration officielle et du SITN18)
 Généralités
 
-Art. 1818)
+Art. 1819)
 
 numériques
 
@@ -490,7 +506,7 @@ diffusion
 a) première
 livraison
 
-Art. 1919) 1Les émoluments de diffusion de l’ensemble des couches
+Art. 1920) 1Les émoluments de diffusion de l’ensemble des couches
 vectorisées de la mensuration officielle provenant aussi bien de nouvelle
 mensuration, de renouvellement ou de digitalisation qualifiée sont les suivants
 sous réserve des alinéas 2 et 3:
@@ -525,13 +541,13 @@ III
 
 Part aux frais de
 fonctionnement
-17)
+18)
 
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
-19)
+20)
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-18)
+19)
 
 5
 
@@ -618,7 +634,7 @@ s’acquitte pas de l’émolument de diffusion pour la livraison initiale du pr
 utilisateur permanent de la commune car elle a subventionné lesdits travaux.
 b) Mise à jour
 
-Art. 2020) Les émoluments annuels de mise à jour des données pour les
+Art. 2021) Les émoluments annuels de mise à jour des données pour les
 utilisateurs permanents correspondent à la part des frais de fonctionnement
 informatique et d’entretien de l’œuvre cadastrale, respectivement à 5 francs,
 0 fr. 10 et 0 fr. 10 par hectare selon les types de zones (TVA non comprise).
@@ -627,7 +643,7 @@ Division par
 couches
 d'information
 
-Art. 2121) 1Les données
+Art. 2122) 1Les données
 d’information suivantes:
 
 peuvent
@@ -673,8 +689,8 @@ Coûts
 
 La couche "Points fixes" est obligatoire et représente une contribution de
 base.
-20)
 21)
+22)
 
 6
 
@@ -688,7 +704,7 @@ d'ensemble sous
 forme d'image
 numérique
 
-Art. 2222) L'émolument de diffusion pour les données informatiques du plan
+Art. 2223) L'émolument de diffusion pour les données informatiques du plan
 d’ensemble sous forme pixel est de 40 francs par plan.
 
 Emoluments de
@@ -697,7 +713,7 @@ données
 numériques du
 SITN
 
-Art. 22a23) 1Les émoluments de diffusion des données numériques du SITN
+Art. 22a24) 1Les émoluments de diffusion des données numériques du SITN
 sont les suivants:
 a) Données du modèle numérique de terrain (MNT), du modèle numérique de
 surface (MNS) et de produits dérivés:
@@ -759,7 +775,7 @@ La diffusion des données dans le cadre de mandats cantonaux est gratuite.
 Frais de mise à
 disposition
 
-Art. 2324) Les frais de mise à disposition sont facturés selon le temps
+Art. 2325) Les frais de mise à disposition sont facturés selon le temps
 consacré et pour les fournitures, selon les frais effectifs. Un montant minimum
 de 50 francs sera perçu.
 
@@ -768,7 +784,7 @@ Dispositions finales
 Abrogation
 
 Art. 24 L’arrêté fixant les émoluments des travaux exécutés par le service
-des mensurations cadastrales, du 12 décembre 197525), est abrogé.
+des mensurations cadastrales, du 12 décembre 197526), est abrogé.
 
 Entrée en vigueur
 
@@ -778,15 +794,15 @@ Art. 25
 
 Le présent arrêté entrera en vigueur le 1er janvier 1996.
 
-22)
+23)
 
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
 Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
-24)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 25)
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+26)
 RLN VI 306
-23)
+24)
 
 7
 
@@ -802,7 +818,7 @@ neuchâteloise.
 ANNEXE
 
 Tableau des émoluments perçus pour la mise à jour par le
-service26)
+service27)
 Prix unitaire
 (TVA non comprise)
 Unité
@@ -1030,7 +1046,7 @@ Points fixes planimétriques
 2.15
 2.16
 
-26)
+27)
 
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 
