@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.1"
 title: "Gesetz über die öffentlichen Gaststätten"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27179/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/27181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5879"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Loi
 du 24 septembre 1991
 
 sur les établissements publics (LEPu)
+
 Le Grand Conseil du canton de Fribourg
 Vu les articles 3, 31 et 31ter de la Constitution fédérale ;
 Vu le message du Conseil d’Etat du 5 février 1990 ;
@@ -25,15 +26,10 @@ Dispositions générales
 CHAPITRE PREMIER
 But et champ d’application
 Art. 1
-
 Objet et but
-
-La présente loi régit l’hôtellerie et la restauration, dans le but de
+1 La présente loi régit l’hôtellerie et la restauration, dans le but de
 sauvegarder l’ordre et le bien-être publics.
-1
-
 2 Elle vise entre autres à :
-
 a) promouvoir un développement équilibré de l’hôtellerie et de la
 restauration, notamment pour favoriser le tourisme ;
 b) prévenir la consommation excessive d’alcool ;
@@ -43,9 +39,7 @@ Art. 2
 
 Champ d’application
 a) Activités soumises à la loi
-
 1
-
 Les activités suivantes sont soumises à la présente loi :
 a) le service ou la vente au public, contre rémunération, de mets et de
 boissons à consommer sur place ;
@@ -56,6 +50,8 @@ Etablissements publics – L
 952.1
 
 abis)l'exercice à titre professionnel de l'activité de traiteur ;
+ater) la vente à emporter au public, à partir d’une installation mobile, de
+denrées alimentaires cuisinées ou transformées sur place ;
 b) l’hébergement d’hôtes en la forme commerciale ;
 c) la mise à disposition, contre rémunération, d’emplacements pour
 camper ;
@@ -88,7 +84,8 @@ les cantines de chantiers et autres locaux analogues, pour autant que
 l’accès à ces endroits soit réservé au personnel des entreprises
 concernées et que le commerce des boissons ne soit pas exploité dans
 un but lucratif ;
-e) la vente de mets et de boissons exclusivement à emporter.
+e) la vente de mets et de boissons exclusivement à emporter, sous réserve
+des prestations de cuisine ambulante.
 2 Sont en outre réservées les dispositions de la législation fédérale.
 
 2
@@ -100,26 +97,20 @@ Etablissements publics – L
 CHAPITRE 2
 Organes d’application
 Art. 4
-
 Conseil d’Etat
-
 1 Le Conseil d’Etat exerce la haute surveillance en matière d’établissements
-
 publics.
-
 2 Il édicte les dispositions d’exécution de la présente loi.
-
 Art. 5
 
 Direction
 
+1
+
 La Direction en charge de la police du commerce 1) (ci-après : la
 Direction) veille à l’application de la présente loi et de ses dispositions
 d’exécution.
-1
-
 2 Elle a notamment les attributions suivantes :
-
 a) elle octroie et retire les patentes, à l’exclusion des patentes B+ et K ;
 b) elle prononce la fermeture d’un établissement public en l’absence de
 patente ;
@@ -137,7 +128,6 @@ l) elle approuve la dénomination d’un établissement public ainsi que sa
 modification ;
 m) elle fixe l’horaire exceptionnel d’ouverture prévu à l’article 46a al. 1.
 3 Elle rend, en outre, les décisions que la présente loi ou ses dispositions
-
 d’exécution ne placent pas dans la compétence d’une autre autorité.
 1) Actuellement : Direction de la sécurité et de la justice.
 
@@ -219,11 +209,8 @@ f ) il peut, dans les limites de ses attributions, charger les organes
 compétents d’effectuer des contrôles ;
 g) il fixe l’horaire exceptionnel d’ouverture prévu à l’article 46a al. 2.
 Art. 9
-
 Service de l’environnement
-
 1 Le Service de l’environnement a les attributions suivantes :
-
 a) il vérifie la bonne facture et les réglages des installations destinées à la
 sonorisation ou à l’amplification du son ;
 b) il contrôle le niveau sonore de la musique diffusée.
@@ -232,7 +219,6 @@ nuisances sonores produites par l’exploitation d’un établissement public
 nouveau ou existant.
 3 Au besoin, il établit un rapport à l’intention du Service et du préfet.
 4 Il peut faire appel à un bureau d’ingénieurs spécialisé ou, sur requête de la
-
 commune, charger un des services communaux de procéder à certains
 contrôles.
 Art. 10
@@ -242,9 +228,7 @@ Service de la sécurité alimentaire et des affaires vétérinaires
 1 Le Service de la sécurité alimentaire et des affaires vétérinaires vérifie le
 
 respect par les établissements publics des dispositions du droit alimentaire.
-
 2 Au besoin, il établit un rapport à l’intention du Service et du préfet.
-
 Art. 11
 ...
 Art. 12
@@ -256,6 +240,7 @@ Commission des examens professionnels
 composée de cinq membres, dont un représentant de la Direction et trois
 représentants désignés sur la proposition des milieux professionnels
 intéressés.
+
 5
 
 Etablissements publics – L
@@ -265,22 +250,18 @@ Etablissements publics – L
 2 Les membres sont nommés pour une période administrative de quatre ans.
 3 La présidence et le secrétariat sont assumés par la Direction.
 4 La Commission est chargée d’organiser les sessions d’examens et d’en
-
 assurer le déroulement. Elle propose à la Direction les experts chargés
 d’examiner les candidats.
+
 CHAPITRE 3
 Voies de droit
 Art. 13
-
-Les décisions prises en application de la présente loi sont sujettes à
+1 Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
 2 Les décisions de la Commission des examens professionnels peuvent faire
 l’objet d’un recours préalable à la Direction.
-1
-
 3 ...
-
 TITRE II
 Hôtellerie et restauration
 CHAPITRE PREMIER
@@ -289,18 +270,15 @@ Art. 14
 
 En général
 
-Toute personne exerçant une activité énumérée à l’article 2 let. a, abis, b ou
-c doit être au bénéfice de l’une des patentes suivantes :
+Toute personne exerçant une activité énumérée à l’article 2 al. 1 let. a, abis,
+ater, b ou c doit être au bénéfice de l’une des patentes suivantes :
 A Patente d’hôtellerie;
 B Patente ordinaire d’établissement avec alcool ;
 B+ Patente complémentaire de la patente B ;
 C Patente d’établissement sans alcool ;
 D Patente de discothèque ou de cabaret ;
 E Patente complémentaire de bar d’hôtel ;
-F
-
-Patente de restaurant de nuit;
-
+F Patente de restaurant de nuit;
 G Patente d’établissement dépendant d’un commerce d’alimentation;
 H Patente spéciale ;
 6
@@ -308,23 +286,24 @@ H Patente spéciale ;
 Etablissements publics – L
 
 I
+K
+T
+U
+V
 
 952.1
 
 Patente d’établissement parahôtelier ;
+Patente de courte durée ;
+Patente de traiteur ;
+Patente de bar dépendant d’un local de prostitution ;
+Patente de cuisine ambulante.
 
-K Patente de courte durée ;
-T Patente de traiteur ;
-U Patente de bar dépendant d’un local de prostitution.
 Art. 15
-
 Patente A
-
 1 La patente A donne le droit de loger des hôtes, de servir des mets et des
-
 boissons à consommer sur place ainsi que de les vendre à emporter.
 2 ...
-
 Art. 16
 Patentes B et B+
 1 La patente B donne le droit de servir des boissons à consommer sur place
@@ -341,11 +320,15 @@ Elle est réservée aux établissements qui, par leur emplacement et leur
 concept d’exploitation, garantissent une exploitation compatible avec le
 voisinage.
 Art. 17
+
 Patente C
+
 La patente C donne le droit de servir des mets et des boissons sans alcool à
 consommer sur place ainsi que de les vendre à emporter.
 Art. 18
+
 Patente D
+
 La patente D de discothèque ou de cabaret donne le droit de servir des mets
 et des boissons à consommer sur place et de présenter des attractions, avec
 l’obligation de disposer d’une piste de danse pour le public.
@@ -356,11 +339,8 @@ Patente E
 1 La patente E donne le droit de servir des boissons dans un local approprié
 
 d’un établissement hôtelier.
-
 2 Elle ne peut être octroyée que pour les établissements comptant au moins
-
 40 lits. Sont pris en compte au maximum deux lits d’adulte par chambre.
-
 7
 
 Etablissements publics – L
@@ -371,7 +351,6 @@ Etablissements publics – L
 
 établissement sis en zone rurale qui travaille à la promotion du tourisme,
 sans qu’il ait le nombre minimal de lits.
-
 Art. 20
 
 Patente F
@@ -382,25 +361,28 @@ boissons à consommer sur place ainsi que de les vendre à emporter.
 le territoire du canton, quatre patentes de ce type peuvent être
 octroyées, dont une est réservée exclusivement et à des conditions
 particulières à l’exploitation d’un casino.
-
 2 Pour
 
 Art. 21
+
 Patente G
+
 1 La patente G donne, dans un cadre restreint, le droit de servir pour la
+
 consommation sur place les mets et les boissons qu’un commerce
 permanent de denrées alimentaires vend principalement à emporter.
-2 Elle ne donne pas le droit d’exercer des activités ambulantes consistant à
-vendre des mets et des boissons à l’aide d’une installation non fixe ou
-temporaire.
+2…
 Art. 22
+
 Patente H
-1 La patente H donne le droit de servir, accessoirement à une activité
+
+1 La
+
+patente H donne le droit de servir, accessoirement à une activité
 sportive, culturelle ou sociale non permanente ou saisonnière, des mets et
 des boissons à consommer sur place ainsi qu’exceptionnellement celui de
 les vendre à emporter.
 2 Une patente H peut notamment être obtenue pour :
-
 a) les buvettes de cinémas, de théâtres ou de salles de concert ;
 b) les buvettes des terrains et salles de sport ainsi que des piscines ;
 c) les buvettes des sociétés de remontées mécaniques et les chalets
@@ -410,7 +392,6 @@ d’établissements analogues ;
 e) les colonies étrangères, dans la mesure où l’effectif de la communauté
 l’exige.
 3 Le règlement d’exécution fixe les autres conditions d’exploitation.
-
 Art. 23
 
 Patente I
@@ -418,6 +399,8 @@ Patente I
 1 La patente I donne le droit d’exploiter un établissement d’hébergement
 
 parahôtelier tel que maison d’hébergement collectif, camp de tentes, de
+caravanes, de pavillons ou logement rural permettant de loger plus de cinq
+personnes.
 
 8
 
@@ -425,9 +408,8 @@ Etablissements publics – L
 
 952.1
 
-caravanes, de pavillons ou logement rural permettant de loger plus de cinq
-personnes.
 2 Elle peut en outre donner le droit de servir des mets et des boissons à
+
 consommer sur place aux conditions fixées par le règlement d’exécution.
 Art. 24
 
@@ -448,21 +430,22 @@ Art. 24b Patente U
 à consommer sur place dans un local affecté à l’exercice de la prostitution.
 2 Le respect des prescriptions spéciales en matière d’exercice de la
 prostitution demeure expressément réservé.
-CHAPITRE 2
-Conditions d’octroi et de retrait de la patente
-SECTION PREMIÈRE :
-En général
-Art. 25
+Art. 24c
 
-Principes
+Patente V
 
-La patente est personnelle et intransmissible. Elle est accordée à la
-personne qui dirige elle-même l’exploitation ou qui est responsable de la
-manifestation temporaire.
-2 Elle est délivrée pour une période limitée et pour une activité, un lieu et
-des locaux déterminés. En outre, elle peut être assortie de charges et de
-conditions.
-1
+1 La patente V donne le droit de vendre à emporter des mets cuisinés ou
+
+transformés dans un véhicule ou une remorque dont l’équipement est
+adapté à la restauration.
+2 Elle donne également le droit de vendre des boissons sans alcool.
+3 Elle englobe, le cas échéant, les prestations de traiteur fournies à partir de
+la même installation, à la condition que cette activité complémentaire soit
+conforme au droit alimentaire.
+4 Les conditions dont est assortie la patente V font l’objet d’une adaptation
+par le préfet dans le cas où son titulaire entend exploiter l’installation
+mobile dans le cadre d’une manifestation temporaire soumise à la patente
+K.
 
 9
 
@@ -470,10 +453,22 @@ Etablissements publics – L
 
 952.1
 
-3 Si l’exploitant n’est pas lui-même propriétaire de l’immeuble dans lequel
-
-il entend exploiter un établissement, il doit avoir le consentement du
-propriétaire.
+CHAPITRE 2
+Conditions d’octroi et de retrait de la patente
+SECTION PREMIÈRE :
+En général
+Art. 25
+Principes
+1 La patente est personnelle et intransmissible. Elle est accordée à la
+personne qui dirige elle-même l’exploitation ou qui est responsable de la
+manifestation temporaire.
+2 Elle est délivrée pour une période limitée et pour une activité clairement
+définie. Elle est liée à un lieu et à des locaux précis ou à une installation
+mobile déterminée, complétée d’éventuels locaux de stockage ou de
+fabrication. Elle peut en outre être assortie de charges et de conditions.
+3 Si l’exploitant n’est pas lui-même propriétaire de l’immeuble abritant les
+locaux destinés à l’établissement ou de l’installation de cuisine mobile et de
+ses éventuelles annexes, il doit disposer du consentement du propriétaire.
 Art. 26
 
 Personne morale
@@ -499,6 +494,13 @@ présente loi et aux prescriptions en matière de sécurité sociale, de droit
 du travail et de police des étrangers.
 2 La condition énumérée à l’alinéa 1 let. e doit également être remplie par
 le conjoint ou le partenaire enregistré de l’exploitant et les autres personnes
+
+10
+
+Etablissements publics – L
+
+952.1
+
 faisant ménage commun avec lui, dans la mesure où ils sont appelés à
 exercer des responsabilités dans l’exploitation de l’établissement.
 Art. 28
@@ -520,13 +522,7 @@ Durée des patentes
 1 La durée des patentes est de :
 
 a) cinq ans pour les patentes A, B, C, D, E, F et I ;
-10
-
-Etablissements publics – L
-
-952.1
-
-b) un à trois ans pour les patentes B+, G, H, T et U ;
+b) un à trois ans pour les patentes B+, G, H, T, U et V ;
 c) un à vingt jours pour la patente K.
 2 La durée des patentes peut être réduite si des raisons particulières
 l’exigent.
@@ -545,12 +541,22 @@ exploitant d’établissement public.
 2 Les personnes qui désirent obtenir une patente H ou I ne doivent être au
 bénéfice d’un tel certificat que dans les cas prévus par le règlement
 d’exécution.
-3 Les personnes qui désirent obtenir une patente G, T ou U doivent être au
-bénéfice d’un document attestant qu’elles ont acquis une formation dont le
-contenu est déterminé par le règlement d’exécution.
+3 Les personnes qui désirent obtenir une patente G, T, U ou V doivent être
+au bénéfice d’un document attestant qu’elles ont acquis une formation dont
+le contenu est déterminé par le règlement d’exécution.
+
+11
+
+Etablissements publics – L
+
 Art. 32
+
+952.1
+
 Cours et examens d'aptitude
+
 1 L'obtention du certificat de capacité est subordonnée à la réussite d'un
+
 examen destiné à vérifier que les candidats à l'exploitation d'un
 établissement possèdent les connaissances nécessaires au regard des buts
 poursuivis par la loi.
@@ -560,10 +566,10 @@ les milieux professionnels, en collaboration avec la Direction.
 matières sur lesquelles porte l'examen, en fonction du type de patente
 sollicitée ainsi que des certificats, diplômes ou pratiques déjà acquis.
 Art. 33
+...
 
 Cours professionnel
 
-...
 Art. 34
 
 Exceptions
@@ -572,34 +578,45 @@ Exceptions
 
 enregistré survivant, les enfants ou l’associé de l’exploitant peuvent
 continuer l’exploitation sans être au bénéfice d’un certificat de capacité
-11
-
-Etablissements publics – L
-
-952.1
-
 professionnelle, durant le temps nécessaire, fixé par l’autorité, pour obtenir
 ce certificat.
 2 Le conjoint ou le partenaire enregistré bénéficie du même droit lorsque le
 titulaire de la patente cesse son activité d’exploitant à la suite d’un divorce,
 d’une séparation ou d’une dissolution judiciaire du partenariat.
 Art. 35
+
 Validité du certificat
+
 1 Le certificat de capacité n’est plus valable si son titulaire n’a pas exploité
+
 d’établissement pendant plus de cinq ans.
 2 Exceptionnellement, sa validité dépasse les cinq ans si, dès l’année qui a
 suivi l’examen, son titulaire a collaboré effectivement à l’exploitation d’un
 établissement en qualité de membre de la famille, de partenaire enregistré
 ou de personne assumant des responsabilités.
 SECTION III :
-Locaux
+Locaux et installations mobiles
 Art. 36
 1 Tout établissement doit répondre aux exigences de sécurité, de salubrité et
+
 d’hygiène prévues par la législation spéciale en matière de police des
 constructions, de police du feu et de santé. Les dispositions en matière de
+
+12
+
+Etablissements publics – L
+
+952.1
+
 protection de l’environnement et d’accessibilité pour les personnes
 handicapées demeurent réservées.
-2…
+2 Il en va de même des véhicules ou des remorques abritant une cuisine
+ambulante et de ses éventuels locaux annexes. L’usage de chaque
+emplacement est également soumis au consentement préalable du
+propriétaire énonçant les conditions de mise à disposition de son domaine
+public ou privé. La mise en exploitation d’une installation mobile sur un
+emplacement précis fait en outre l’objet d’une autorisation de police
+délivrée par l’autorité communale.
 3 Le règlement d’exécution fixe les conditions particulières que doit remplir
 en outre chaque exploitation selon le type de patente auquel elle est
 soumise.
@@ -608,32 +625,20 @@ privé, est englobée dans l’examen de la demande de patente. Les
 dispositions de la législation sur le domaine public ainsi que celles de la
 législation sur l’aménagement du territoire et les constructions sont en outre
 réservées.
-
 SECTION IV :
 Clause du besoin
 Art. 37
 ...
-
-12
-
-Etablissements publics – L
-
-952.1
-
 SECTION V :
 Retrait de la patente
 Art. 38
-
 Retrait facultatif
-
-La patente peut être retirée lorsque l’exploitant ne respecte pas les
+1 La patente peut être retirée lorsque l’exploitant ne respecte pas les
 obligations imposées par la présente loi, par son règlement d’exécution ou
 par la législation spéciale, en particulier la législation sur les denrées
 alimentaires, le tourisme, les assurances sociales, le travail et les étrangers.
 2 Elle peut également être retirée lorsque les conditions et charges
 auxquelles était assorti son octroi ne sont pas respectées.
-1
-
 Art. 39
 
 Retrait obligatoire
@@ -642,7 +647,11 @@ Retrait obligatoire
 
 des charges à laquelle elle est assortie n’est pas remplie de manière durable
 ou répétée.
+13
 
+952.1
+
+Etablissements publics – L
 2 Elle doit en outre être retirée :
 
 a) à l’exploitant dont l’établissement a dû être fermé provisoirement pour
@@ -657,33 +666,26 @@ Nouvelle demande de patente
 1 En cas de retrait de patente, un délai de trois à cinq ans est fixé durant
 lequel l’exploitant ne peut présenter une nouvelle demande de patente.
 2 Ce délai court dès le jour où la décision de retrait est devenue exécutoire.
-
 CHAPITRE 3
 Taxes et émoluments
 Art. 41
-
 Principes
-
 1 Toute patente est soumise à :
-
 a) un émolument d’octroi ;
 b) une taxe d’exploitation ;
 c) un émolument en cas de renouvellement.
-13
-
-952.1
-
-Etablissements publics – L
-
 2 Le Conseil d’Etat fixe le tarif des émoluments perçus pour les décisions
-
 prises en application de la présente loi.
-
 Art. 42
 Taxe d’exploitation
 1 La taxe d’exploitation est fixée selon la nature, le chiffre d’affaires et la
 durée d’ouverture de l’exploitation. Elle est perçue annuellement.
 2 Elle se situe entre les montants minimaux et maximaux suivants:
+
+a) patentes A, B, E, G, H, I, T, U, V
+abis) patentes B+
+b) patentes C
+c) patentes D, F
 
 Minimum
 
@@ -693,48 +695,36 @@ Fr.
 
 Fr.
 
-a) patentes A, B, E, G, H, I, T, U
-
 100.–
-
-4000.–
-
-abis)
-
 500.–
-
-1500.–
-
-b) patentes C
-
-patentes B+
-
 100.–
-
-3000.–
-
-c) patentes D, F
-
 1000.–
 
+4000.–
+1500.–
+3000.–
 5000.–
 
+14
+
+Etablissements publics – L
+
+952.1
+
 d) patentes K
-
 30.–
-
 4000.–
-
 3…
 4 Le produit des taxes est réparti comme il suit:
-
 a) 20 % pour la formation professionnelle continue des exploitants et du
 personnel des établissements publics, pour autant que les cours de
 perfectionnements soient donnés;
 b) 40 % au Fonds d’équipement touristique;
 c) le solde à l’Etat.
 Art. 43
+
 Débiteur
+
 La taxe d’exploitation ainsi que les émoluments d’octroi et de
 renouvellement sont dus par le titulaire de la patente.
 Art. 44
@@ -746,12 +736,6 @@ Intérêts de retard
 dont relèvent les impôts directs 1) en matière de perception des créances
 fiscales.
 1) Actuellement : Direction des finances.
-
-14
-
-Etablissements publics – L
-
-952.1
 
 CHAPITRE 4
 Exploitation
@@ -769,6 +753,13 @@ demeurent réservées.
 4 Une activité temporaire ou une manifestation ne peut en aucun cas
 prendre pour dénomination le nom d'une boisson alcoolisée distillée ou la
 marque d'une boisson alcoolisée.
+
+15
+
+Etablissements publics – L
+
+952.1
+
 Art. 46
 
 Heures d’ouverture et de fermeture
@@ -784,31 +775,26 @@ peuvent être ouverts de 14 heures à 4 heures du matin.
 4 ...
 5 Les bars d’hôtels peuvent être ouverts de 11 heures à 3 heures du matin.
 6 Les établissements soumis à la patente F de restaurant de nuit peuvent être
-
 ouverts de 11 heures à 6 heures du matin.
-
 7 Les établissement bénéficiant de la patente G ne peuvent être exploités
-
 qu’aux heures d’ouverture du commerce d’alimentation dont ils dépendent.
 8 Pour les patentes H, l’horaire est fixé par le règlement d’exécution.
+9 Les cuisines ambulantes soumises à la patente V peuvent être exploitées
+conformément à la législation sur les heures d’ouverture des commerces.
+Toutefois, les communes peuvent autoriser leur ouverture jusqu’à 22
+heures.
+Art. 46a
 
-Art. 46a abis) Horaire exceptionnel
+abis) Horaire exceptionnel
+
 1 A l’occasion de manifestations de caractère national, la Direction peut
 fixer un horaire d’ouverture exceptionnel des établissements publics, en
 tenant compte notamment des régions et des catégories d’établissements
 concernées.
-
-15
-
-Etablissements publics – L
-
-952.1
-
-2 Dans
-
-le cadre des autorisations temporaires qu’elle accorde, le préfet
+2 Dans le cadre des autorisations temporaires qu’elle accorde, le préfet
 bénéficie de la même compétence pour les manifestations d’intérêt cantonal
 ou régional.
+
 Art. 47
 
 b) Ouverture anticipée
@@ -823,6 +809,12 @@ c) Prolongations
 
 établissement au-delà de l’heure légale de fermeture, mais au maximum
 jusqu’à 3 heures du matin, selon les modalités suivantes :
+16
+
+Etablissements publics – L
+
+952.1
+
 a) pour les établissements au bénéfice d’une patente A, B, C, H, I ou K,
 l’autorisation délivrée doit demeurer exceptionnelle ;
 b) pour les établissements au bénéfice d’une patente B+, l’autorisation
@@ -846,20 +838,17 @@ d) Ouverture nocturne
 …
 Art. 49bis Utilisation des locaux
 1
+
 Les locaux d’un établissement public ne peuvent être exploités que durant
 les heures d’ouverture autorisées.
 2 Pour les patentes spéciales H, l’exploitation en dehors de ces heures est
 soumise à l’octroi d’une patente K.
-
-16
-
-Etablissements publics – L
-
-952.1
-
 Art. 50
+
 Ordre et tranquillité publics
+
 1 L’exploitant est responsable du maintien de l’ordre à l’intérieur et aux
+
 abords immédiats de son établissement ; en cas de nécessité, il fait appel à
 la police.
 2 Il prend toutes les mesures nécessaires pour que l’exploitation de son
@@ -869,20 +858,27 @@ public doivent lui être imposées.
 4 Le préfet doit ordonner la fermeture provisoire d’un établissement où se
 produit du désordre. La durée de la mesure ne peut en principe excéder
 trente jours.
+
+17
+
+Etablissements publics – L
+
 Art. 51
+
+952.1
+
 Obligation de servir
+
 1 L’exploitant a l’obligation, sauf motifs valables, de recevoir ses hôtes et
+
 de leur assurer les prestations propres à son genre d’établissement.
 2 Aux heures de repas, l’exploitant d’un établissement avec restauration a
 également l’obligation de vendre à l’emporter des mets.
 3 L’exploitant d’un restaurant de nuit a l’obligation de servir des menus
 chauds jusqu’à 5 heures du matin.
 4…
-
 Art. 52
-
 Refus de recevoir et de servir un client
-
 Durant les heures d’ouverture, l’exploitant peut refuser de recevoir et de
 servir un client, si celui-ci, par son comportement, trouble l’ordre et la
 tranquillité dans l’établissement.
@@ -898,16 +894,13 @@ c) aux jeunes gens de moins de 18 ans révolus, s’il s’agit de boissons
 distillées.
 2 La vente de boissons alcooliques à emporter est interdite à partir de 22
 heures.
-Art. 53a Interdiction des jeux et des concours liés à l’alcool
+Art. 53a
+
+Interdiction des jeux et des concours liés à l’alcool
+
 La mise sur pied de concours et de jeux destinés à favoriser la
 consommation d’alcool est interdite, à l'exception des concours de
 dégustation.
-17
-
-Etablissements publics – L
-
-952.1
-
 Art. 54
 Boissons sans alcool
 L’exploitant autorisé à débiter des boissons alcooliques doit offrir au moins
@@ -917,46 +910,43 @@ Art. 55
 
 Age d’admission
 
+1
+
 Les mineurs âgés de moins de 15 ans révolus n’ont accès à un
 établissement public au bénéfice d’une patente A, B, C, F, G, H, I ou K que
 s’ils sont accompagnés d’un adulte auquel ils sont confiés. Dès 22 heures,
 l’exploitant d’un établissement public au bénéfice d’une patente B+ peut
 toutefois refuser de recevoir et de servir les mineurs.
+18
+
+Etablissements publics – L
+
+952.1
+
 2 Les mineurs n’ont pas accès à un établissement public au bénéfice d’une
+
 patente D, E ou U.
-1
 
 3 L’exploitant est responsable de l’observation de ces limites d’âge.
-4 Lorsque
-les circonstances le justifient, notamment lorsqu’une
+4
+
+Lorsque les circonstances le justifient, notamment lorsqu’une
 manifestation est organisée dans un établissement public spécialement à
 l’intention d’adolescents, le préfet peut abaisser ou même supprimer les
 limites d’âge fixées aux alinéas 1 et 2 et, au besoin, assortir sa décision de
 conditions et de charges. A l’inverse, lors d’événements particuliers, il est
 habilité à élever cette limite.
-
 Art. 56
-
 Jeux
-
 1 Les jeux comprenant un gain sont interdits dans les établissements lorsque
-
 l’enjeu dépasse le montant de l’écot.
-
 2 La législation spéciale relative aux appareils de jeu est réservée.
-
 Art. 57
-
 Niveau sonore
-
 1 Tout exploitant doit prendre les mesures propres à préserver l’ouïe de ses
-
 hôtes.
-Les prescriptions fédérales destinées à protéger le public contre les
+2 Les prescriptions fédérales destinées à protéger le public contre les
 nuisances sonores sont applicables.
-
-2
-
 Art. 58
 
 Lumière laser
@@ -964,32 +954,28 @@ Lumière laser
 1 L’utilisation de la lumière laser est soumise à l’autorisation préalable de la
 
 Direction.
-
 2 Les conditions particulières fixées par la législation fédérale et destinées à
-
 offrir au public des garanties suffisantes de protection sont applicables.
-
-18
-
-Etablissements publics – L
-
-952.1
-
 Art. 59
+
 Logement de l’exploitant
+
 Celui qui exploite un hôtel ou tout établissement d’hébergement analogue
 est tenu de loger dans l’immeuble où se trouve son établissement, à moins
 qu’un service de nuit ne soit institué.
 Art. 60
-
 Contrôle des hôtes
-
 1 Celui qui exploite un hôtel ou tout établissement d’hébergement analogue
-
 doit tenir un registre des personnes qu’il loge.
 2 Il fait remplir par l’hôte un bulletin qui est remis à la Police cantonale et à
 l’Union fribourgeoise du tourisme.
 3 Les dispositions en matière de contrôle des habitants sont réservées.
+
+19
+
+Etablissements publics – L
+
+952.1
 
 TITRE III
 Danse
@@ -1016,12 +1002,6 @@ l’exploitant, trouble l’ordre dans un établissement.
 infligée.
 3 Est passible des peines et mesures prévues par la loi fédérale régissant la
 condition pénale des mineurs :
-19
-
-Etablissements publics – L
-
-952.1
-
 a) le mineur qui, refusant de se conformer aux injonctions de l’exploitant,
 trouble l’ordre dans un établissement ;
 b) le mineur qui contrevient aux dispositions de l’article 55 de la présente
@@ -1031,6 +1011,13 @@ Art. 72
 Procédure
 
 La peine est prononcée par le préfet conformément à la loi sur la justice.
+
+20
+
+Etablissements publics – L
+
+952.1
+
 CHAPITRE 2
 Dispositions transitoires
 Art. 73 à 76
@@ -1038,14 +1025,18 @@ Art. 73 à 76
 CHAPITRE 3
 Dispositions finales
 Art. 77
+
 Modification
+
 La loi du 21 novembre 1972 sur les établissements publics, la danse et le
 commerce des boissons est modifié comme suit :
 ...
 Art. 78
+
 Entrée en vigueur
+
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 1993 (ACE 10.2.1992).
 
-20
+21
