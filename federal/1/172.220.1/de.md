@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Bundespersonalgesetz vom 24. März 2000 (BPG)"
 short: "BPG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundespersonalgesetz
 172.220.1
 
 (BPG)
-vom 24. März 2000 (Stand am 1. Januar 2016)
+vom 24. März 2000 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -81,7 +81,7 @@ das Strafbehördenorganisationsgesetz vom 19. März 201010 und das Patentgericht
 
 g.12 des Bundesgerichts nach dem Bundesgerichtsgesetz vom 17. Juni 200513;
 h.14 des Sekretariats der Aufsichtsbehörde über die Bundesanwaltschaft;
-i.15 der Bundesanwaltschaft nach Artikel 22 Absatz 2 des Strafbehördenorganisationsgesetzes vom 19. März 201016.
+i.15 der Bundesanwaltschaft nach Artikel 22 Absatz 2 des Strafbehördenorganisationsgesetzes vom 19. März 2010.
 2 Es gilt nicht:
 
 a.
@@ -89,16 +89,25 @@ a.
 für die von der Bundesversammlung nach Artikel 168 der Bundesverfassung
 gewählten Personen;
 
-b.17 für die Lehrlinge, die dem Berufsbildungsgesetz vom 13. Dezember 200218
+b.16 für die Lehrlinge, die dem Berufsbildungsgesetz vom 13. Dezember 200217
 unterstehen;
-c.19 für das im Ausland rekrutierte und eingesetzte Personal;
-d.20 für das Personal der Organisationen und Personen des öffentlichen oder privaten Rechts ausserhalb der Bundesverwaltung, die mit Verwaltungsaufgaben betraut werden, mit Ausnahme der Schweizerischen Bundesbahnen.
+c.18 für das im Ausland rekrutierte und eingesetzte Personal;
+d.19 für das Personal der Organisationen und Personen des öffentlichen oder privaten Rechts ausserhalb der Bundesverwaltung, die mit Verwaltungsaufgaben betraut werden, mit Ausnahme der Schweizerischen Bundesbahnen.
 Art. 3
 
 Arbeitgeber
 
 1 Arbeitgeber nach diesem Gesetz sind:
 
+a.
+
+der Bundesrat als oberstes Führungsorgan der Bundesverwaltung;
+
+b.
+
+die Bundesversammlung für die Parlamentsdienste;
+
+c.20 …
 8
 9
 10
@@ -115,14 +124,6 @@ Arbeitgeber
 
 2
 
-a.
-
-der Bundesrat als oberstes Führungsorgan der Bundesverwaltung;
-
-b.
-
-die Bundesversammlung für die Parlamentsdienste;
-
 Fassung gemäss Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 SR 173.32
@@ -135,7 +136,6 @@ Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
-SR 173.71
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
 SR 412.10
@@ -143,12 +143,11 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
+Aufgehoben durch Anhang Ziff. II 1 des Postorganisationsgesetzes vom 17. Dez. 2010,
+mit Wirkung seit 1. Okt. 2012 (AS 2012 5043; BBl 2009 5265).
 
 Bundespersonalgesetz
 
-172.220.1
-
-c.21 …
 d.
 
 die Schweizerischen Bundesbahnen;
@@ -157,16 +156,21 @@ e.
 
 das Bundesgericht;
 
-f.22 die Bundesanwaltschaft;
-g.23 die Aufsichtsbehörde über die Bundesanwaltschaft.
-2 Die Departemente, die Bundeskanzlei, die Gruppen und Ämter sowie die dezent-
+f.21
 
-ralisierten Verwaltungseinheiten gelten als Arbeitgeber, soweit ihnen der Bundesrat
-die entsprechenden Befugnisse überträgt.24
+die Bundesanwaltschaft;
+
+172.220.1
+
+g.22 die Aufsichtsbehörde über die Bundesanwaltschaft.
+2 Die Departemente, die Bundeskanzlei, die Gruppen und Ämter sowie die dezen-
+
+tralisierten Verwaltungseinheiten gelten als Arbeitgeber, soweit ihnen der Bundesrat
+die entsprechenden Befugnisse überträgt.23
 3 Das
 
 Bundesverwaltungsgericht, das Bundesstrafgericht und das Bundespatentgericht gelten als Arbeitgeber, soweit ihnen die einschlägigen Gesetze oder der
-Bundesrat die entsprechenden Befugnisse übertragen.25
+Bundesrat die entsprechenden Befugnisse übertragen.24
 
 Art. 4
 
@@ -185,10 +189,8 @@ a.
 
 zur Gewinnung und Erhaltung von geeignetem Personal;
 
-b.
-
-zur persönlichen und beruflichen Entwicklung, zur Weiterbildung und Motivierung ihres Personals sowie zu dessen vielseitiger Einsetzbarkeit;
-
+b.25 zur persönlichen und beruflichen Entwicklung, zur Aus- und Weiterbildung
+und zur Motivierung ihres Personals sowie zu dessen vielseitiger Einsetzbarkeit;
 c.
 
 zur Kaderförderung und Managemententwicklung;
@@ -199,17 +201,17 @@ für die Chancengleichheit von Frau und Mann und zu deren Gleichstellung;
 
 e.26 zur Sicherstellung der Vertretung der Sprachgemeinschaften im Personal
 entsprechend ihrem Anteil an der Wohnbevölkerung;
-
+ebis.27 zur Förderung der Sprachkenntnisse der für die Ausübung der Funktion
+erforderlichen Amtssprachen, insbesondere zur Förderung der aktiven
 21
 22
 23
 24
+
 25
-
 26
+27
 
-Aufgehoben durch Anhang Ziff. II 1 des Postorganisationsgesetzes vom 17. Dez. 2010,
-mit Wirkung seit 1. Okt. 2012 (AS 2012 5043; BBl 2009 5265).
 Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 Eingefügt durch Anhang Ziff. II 4 des Strafbehördenorganisationsgesetzes vom
@@ -218,7 +220,11 @@ Fassung gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes vom 17. Juni 200
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Eingefügt durch Anhang Ziff. 5 des Strafgerichtsgesetzes vom 4. Okt. 2002
 (AS 2003 2133; BBl 2001 4202). Fassung gemäss Anhang Ziff. 1 des Patentgerichtsgesetzes vom 20. März 2009, in Kraft seit 1. März 2010 (AS 2010 513; BBl 2008 455).
+Fassung gemäss Anhang Ziff. 4 des BG vom 20. Juni 2014 über die Weiterbildung, in
+Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
+(AS 2013 1493; BBl 2011 6703).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
 
 3
@@ -227,8 +233,6 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 
 Bundesrat und Bundesverwaltung
 
-ebis.27 zur Förderung der Sprachkenntnisse der für die Ausübung der Funktion
-erforderlichen Amtssprachen, insbesondere zur Förderung der aktiven
 Kenntnisse einer zweiten Amtssprache und der passiven Kenntnisse einer
 dritten Amtssprache beim höheren Kader;
 f.
@@ -285,16 +289,19 @@ geregelten Rechten und Pflichten.
 
 gelten für das Arbeitsverhältnis sinngemäss die einschlägigen Bestimmungen des
 Obligationenrechts29 (OR).30
+3 Das Arbeitsverhältnis wird im Rahmen der Bestimmungen nach Absatz 2 durch
 
-27
+Ausführungsbestimmungen (Art. 37), insbesondere den
+(Art. 38), und den Arbeitsvertrag (Art. 8) näher geregelt.
+
 28
 29
 30
 
 4
 
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
-(AS 2013 1493; BBl 2011 6703).
+Gesamtarbeitsvertrag
+
 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
 SR 220
@@ -303,13 +310,6 @@ Die Berichtigung der Redaktionskommission der BVers vom 18. März 2015, veröffe
 Bundespersonalgesetz
 
 172.220.1
-
-3 Das Arbeitsverhältnis wird im Rahmen der Bestimmungen nach Absatz 2 durch
-
-Ausführungsbestimmungen (Art. 37), insbesondere den
-(Art. 38), und den Arbeitsvertrag (Art. 8) näher geregelt.
-
-Gesamtarbeitsvertrag
 
 4 Bei
 
@@ -338,7 +338,7 @@ und Anstalten des Bundes
 a.
 
 den Lohn (einschliesslich Nebenleistungen) des obersten Kaders sowie desjenigen Personals, das in vergleichbarer Höhe entlöhnt wird:
-1.33 der Schweizerischen Bundesbahnen (SBB);
+1.33 der Schweizerischen Bundesbahnen (SBB),
 2. von andern Unternehmen und Anstalten des Bundes, die als dezentralisierte Verwaltungseinheiten diesem Gesetz unterstehen;
 
 b.
@@ -352,7 +352,11 @@ Anstalten nach Buchstabe a.
 
 Absatz 1 vereinbart werden, namentlich über die berufliche Vorsorge und über
 Abgangsentschädigungen.
+3 Er erlässt Grundsätze über Nebenbeschäftigungen von Personen nach Absatz 1
 
+Buchstabe a. Entgeltliche Nebenbeschäftigungen, welche die Leistungsfähigkeit im
+Arbeitsverhältnis mit dem Unternehmen oder der Anstalt vermindern oder zu einem
+Konflikt mit deren Interessen führen können, bedürfen der Zustimmung des Bundesrates. Dieser regelt die Pflicht zur Ablieferung der daraus resultierenden Einnahmen.
 31
 32
 
@@ -376,11 +380,6 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 
 Bundesrat und Bundesverwaltung
 
-3 Er erlässt Grundsätze über Nebenbeschäftigungen von Personen nach Absatz 1
-
-Buchstabe a. Entgeltliche Nebenbeschäftigungen, welche die Leistungsfähigkeit im
-Arbeitsverhältnis mit dem Unternehmen oder der Anstalt vermindern oder zu einem
-Konflikt mit deren Interessen führen können, bedürfen der Zustimmung des Bundesrates. Dieser regelt die Pflicht zur Ablieferung der daraus resultierenden Einnahmen.
 4 Die
 
 Gesamtsumme der ausgerichteten Löhne beziehungsweise Honorare (einschliesslich Nebenleistungen) der Personen nach Absatz 1 sowie die weiteren mit
@@ -394,7 +393,7 @@ Unternehmen und Anstalten, die diesem Gesetz unterstellt sind, kapital- und stim
 6 Der Bundesrat sorgt dafür, dass die Grundsätze nach den Absätzen 1–5 für alle
 
 privatrechtlichen Unternehmen sinngemäss angewendet werden, die der Bund kapital- und stimmenmässig beherrscht und die ihren Sitz in der Schweiz haben. Ausgenommen sind Gesellschaften, deren Aktien an einer Börse kotiert sind. Für diese
-gelten die Artikel 663bbis und 663c Absatz 3 des Obligationenrechts35.36
+gelten die Artikel 663bbis und 663c Absatz 3 OR35.36
 Art. 7
 
 Ausschreibung
@@ -414,6 +413,9 @@ rechtlichen Arbeitsvertrags.37
 2 Die Ausführungsbestimmungen regeln die Dauer der Probezeit. Sie können für
 
 Spezialfunktionen eine maximale Dauer der Probezeit von sechs Monaten vorsehen.38
+3 Wenn dies für die Erfüllung hoheitlicher Aufgaben notwendig ist, regelt der Bun-
+
+desrat durch Verordnung:
 
 35
 36
@@ -421,6 +423,15 @@ Spezialfunktionen eine maximale Dauer der Probezeit von sechs Monaten vorsehen.3
 38
 
 6
+
+a.
+
+welche Arbeitsverhältnisse nur Personen mit Schweizer Bürgerrecht zugänglich sind;
+
+b.
+
+welche Arbeitsverhältnisse nur Personen zugänglich sind, die ausschliesslich
+über das Schweizer Bürgerrecht verfügen.
 
 SR 220
 Fassung gemäss Ziff. II des BG vom 7. Okt. 2005, in Kraft seit 1. Jan. 2007
@@ -432,21 +443,9 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 
 Bundespersonalgesetz
 
-172.220.1
-
-3 Wenn dies für die Erfüllung hoheitlicher Aufgaben notwendig ist, regelt der Bun-
-
-desrat durch Verordnung:
-a.
-
-welche Arbeitsverhältnisse nur Personen mit Schweizer Bürgerrecht zugänglich sind;
-
-b.
-
-welche Arbeitsverhältnisse nur Personen zugänglich sind, die ausschliesslich
-über das Schweizer Bürgerrecht verfügen.
-
 Art. 939
+
+172.220.1
 
 Dauer
 
@@ -509,6 +508,7 @@ Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung.
 4 Die Vertragsparteien können befristete und unbefristete Arbeitsverhältnisse aus
 
 wichtigen Gründen fristlos kündigen.
+
 39
 40
 41
@@ -775,7 +775,8 @@ c.
 bestimmte Geräte, Arbeitskleider und Sicherheitsvorrichtungen zu verwenden;
 
 cbis.56 sich in andere Funktionen beziehungsweise Arbeitsbereiche versetzen zu
-lassen, sofern das Personal einer Versetzungspflicht gemäss Buchstabe a untersteht;
+lassen, sofern das Personal einer Versetzungspflicht gemäss Buchstabe a
+untersteht;
 d.57 sich an Massnahmen zu beteiligen, die nach einer krankheits- oder unfallbedingten Abwesenheit die Wiedereingliederung in den Arbeitsprozess zum
 Ziel haben.
 2 Die Ausführungsbestimmungen können das Personal verpflichten, Einkommen aus
@@ -1100,11 +1101,11 @@ diese vor dem Zugriff unberechtigter Dritter geschützt sind.
 5 Der Arbeitgeber oder die zuständige Verwaltungseinheit ist verantwortlich für den
 
 Schutz der Daten und die Sicherheit des Informationssystems; vorbehalten ist die
-Verantwortung der Departemente, deren Fachdienstleistungszentren Personal Zugriff auf Bewerbungsdossiers haben.
+Verantwortung der Departemente, deren Fachdienstleistungszentren Personal
+Zugriff auf Bewerbungsdossiers haben.
 6 Am Ende des Bewerbungsverfahrens werden die Daten der Bewerberinnen und
 
-Bewerber, die angestellt werden, in das Personalinformationssystem nach Artikel
-27a übertragen.
+Bewerber, die angestellt werden, in das Personalinformationssystem nach Artikel 27a übertragen.
 7 Den
 
 abgewiesenen Bewerberinnen und Bewerbern werden die in Papierform
@@ -1180,7 +1181,8 @@ l.
 
 Entscheide der IV-Stelle, der SUVA und der Militärversicherung;
 
-m. Daten nach Artikel 3 des Bundesgesetzes vom 24. März 200069 über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten;
+m. Daten nach Artikel 3 des Bundesgesetzes vom 24. März 200069 über die
+Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten;
 n.
 
 Religionszugehörigkeit der versetzungspflichtigen Angestellten des Eidgenössischen Departements für auswärtige Angelegenheiten;
@@ -1207,7 +1209,8 @@ geschützt sind.
 4 Der Arbeitgeber oder die zuständige Verwaltungseinheit ist verantwortlich für den
 
 Schutz der Daten und die Sicherheit des Informationssystems; vorbehalten ist die
-Verantwortung der Departemente, deren Fachdienstleistungszentren Personal Zugriff auf die Personaldossiers haben.
+Verantwortung der Departemente, deren Fachdienstleistungszentren Personal
+Zugriff auf die Personaldossiers haben.
 68
 69
 
@@ -1612,7 +1615,7 @@ PUBLICA-Gesetzes vom 20. Dezember 200682 erfolgt über einen öffentlichrecht-
 
 Eingefügt durch Anhang des PUBLICA-Gesetzes vom 20. Dez. 2006, in Kraft seit
 1. Mai 2007 für Art. 32e Abs. 3 und 1. Juli 2008 für die übrigen Bestimmungen
-(AS 2007 2239 2008 577; BBl 2005 5829).
+(AS 2007 2239, 2008 577; BBl 2005 5829).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
 SR 172.222.1
@@ -2017,7 +2020,7 @@ sind.
 
 unter Würdigung aller Umstände festgelegt. Sie beträgt in der Regel mindestens
 sechs Monatslöhne und höchstens einen Jahreslohn.
-Art 34c104
+Art. 34c104
 
 Weiterbeschäftigung der angestellten Person
 
@@ -2029,7 +2032,8 @@ einem der folgenden Gründe gutgeheissen hat:
 a.
 
 Die Kündigung wurde ausgesprochen, weil die angestellte Person in guten
-Treuen eine Anzeige nach Artikel 22a Absatz 1 oder eine Meldung nach Artikel 22a Absatz 4 erstattet oder weil sie als Zeuge oder Zeugin ausgesagt
+Treuen eine Anzeige nach Artikel 22a Absatz 1 oder eine Meldung nach
+Artikel 22a Absatz 4 erstattet oder weil sie als Zeuge oder Zeugin ausgesagt
 hat.
 
 b.
@@ -2101,7 +2105,8 @@ Art. 36a111
 Streitigkeiten über leistungsabhängige Lohnanteile
 
 In Streitigkeiten über leistungsabhängige Lohnanteile ist die Beschwerde an eine
-richterliche Instanz (Art. 36) nur zulässig, soweit sie die Gleichstellung der Geschlechter betrifft.
+richterliche Instanz (Art. 36) nur zulässig, soweit sie die Gleichstellung der
+Geschlechter betrifft.
 
 7. Abschnitt: Ausführungsbestimmungen
 Art. 37
@@ -2205,8 +2210,8 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 Kraft seit 1. Okt. 2012 (AS 2012 5043; BBl 2009 5265).
 117 Fassung des zweiten Teilsatzes gemäss Anhang Ziff. 12 des Verwaltungsgerichtsgesetzes
 vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-118 [BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
-1853, 2001 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]
+118 [BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411
+Ziff. II 1853, 2001 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]
 
 30
 
@@ -2302,8 +2307,7 @@ dass für Frauen, die zwischen dem vollendeten 64. und 65. Altersjahr in Pension
 b.
 
 dass die Projektion der Altersguthaben zur Ermittlung der Leistungen bei
-Invalidität und Tod für Männer und Frauen bis zum vollendeten
-65. Altersjahr erfolgt.
+Invalidität und Tod für Männer und Frauen bis zum vollendeten 65. Altersjahr erfolgt.
 
 3 Die Vorsorgereglemente sehen für die aktiven Versicherten, die beim Inkrafttreten
 
