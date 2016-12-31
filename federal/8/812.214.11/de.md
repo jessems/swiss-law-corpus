@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20160701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Juli 2016)
+vom 9. November 2001 (Stand am 1. Januar 2017)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -32,13 +32,12 @@ Pharmakopöe
 Als Pharmakopöe gelten:
 a.
 
-Pharmacopoea Europaea, 8. Ausgabe7 (Ph. Eur. 8), vom November 2012,
-Nachtrag 8.1 zur Pharmacopoea Europaea vom März 2013, Nachtrag 8.2
-zur Pharmacopoea Europaea vom Juni 2013, Nachtrag 8.3 zur Pharmacopoea Europaea vom November 2013, Nachtrag 8.4 zur Pharmacopoea
-Europaea vom März 2014, Nachtrag 8.5 zur Pharmacopoea Europaea vom
-Juni 2014, Nachtrag 8.6 zur Pharmacopoea Europaea vom November 2014,
-Nachtrag 8.7 zur Pharmacopoea Europaea vom März 2015 und Nachtrag
-8.8 zur Pharmacopoea Europaea vom Juni 2015;
+Pharmacopoea Europaea, 9. Ausgabe7 (Ph. Eur. 9), vom November 2015;
+
+b.
+
+Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11) vom März 2012,
+Supplement 11.1 zur Pharmacopoea Helvetica vom Juni 2013 und Supplement 11.2 zur Pharmacopoea Helvetica vom Mai 2015.
 
 AS 2001 3008
 1
@@ -54,27 +53,26 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 13. Mai 2016, in Kraft seit
-1. Juli 2016 (AS 2016 1689).
+Fassung gemäss Ziff. I der V des Institutsrats vom 16. Sept. 2016, in Kraft seit
+1. Jan. 2017 (AS 2016 3229).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
-Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in
+Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch zu den in
 der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11)
 vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung
 können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
+8
+Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
+BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch
+zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden.
 
 1
 
 812.214.11
-b.
+Art. 1a9
 
 Heilmittel
-
-Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11) vom März 2012,
-Supplement 11.1 zur Pharmacopoea Helvetica vom Juni 2013 und Supplement 11.2 zur Pharmacopoea Helvetica vom Mai 2015.
-
-Art. 1a9
 
 Anerkannte Arzneibücher
 
@@ -86,15 +84,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-8
-
 9
 
 2
 
-Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
-BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch,
-zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden.
 Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 
@@ -132,8 +125,9 @@ Herstellungsvorschriften Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 und 1213.
 
 Eingefügt durch Anhang 7 Ziff. II der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
-Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter www.davbuchhandlung.de oder beim Govi-Verlag/Pharmazeutischer Verlag GmbH Eschborn unter
-www.govi.de bezogen werden.
+Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter
+www.dav-buchhandlung.de oder beim Govi-Verlag/Pharmazeutischer Verlag GmbH
+Eschborn unter www.govi.de bezogen werden.
 Dieses Arzneibuch kann bei Le moniteur des pharmacies et des laboratoires unter der
 www.moniteurpharmacies.com/librairie bezogen werden.
 Dieses Arzneibuch kann bei British Association of Homoeopathic Manufacturers,
