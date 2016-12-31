@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.100"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48406/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/48414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Zivilprozessordnung (EGzZPO)
-Vom 16. Juni 2010 (Stand 1. Januar 2013)
+Vom 16. Juni 2010 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -59,13 +59,13 @@ Art. 2
 Verfahrenssprache
 1
 Die Verfahrenssprachen der Schlichtungsbehörden und der Zivilgerichte im Kanton
-Graubünden richten sich nach dem kantonalen Sprachengesetz 1).
+Graubünden richten sich nach dem kantonalen Sprachengesetz 4).
 
 2. Zuständigkeit der Schlichtungsbehörden und Zivilgerichte
 Art. 3
 Schlichtungsbehörden
 1
-Die Aufgaben der Schlichtungsbehörde gemäss Zivilprozessordnung 2) obliegen:
+Die Aufgaben der Schlichtungsbehörde gemäss Zivilprozessordnung 5) obliegen:
 a)
 dem Vermittleramt, soweit nicht eine andere Schlichtungsbehörde zuständig
 ist;
@@ -74,7 +74,7 @@ der Schlichtungsbehörde für Mietsachen bei Streitigkeiten aus Miete und
 Pacht von Wohn- und Geschäftsräumen;
 c)
 der Schlichtungsbehörde für Gleichstellungssachen bei Streitigkeiten nach
-dem bundesrechtlichen Gleichstellungsgesetz 3).
+dem bundesrechtlichen Gleichstellungsgesetz 6).
 2
 Die örtliche Zuständigkeit der Schlichtungsbehörde richtet sich nach den Bestimmungen der Zivilprozessordnung über den Gerichtsstand.
 Art. 4
@@ -82,8 +82,7 @@ Art. 4
 Erstinstanzliches Gericht
 1. Einzelrichterin, Einzelrichter
 1
-Soweit das Bundesrecht oder das kantonale Recht nichts anderes bestimmen, entscheidet die Präsidentin beziehungsweise der Präsident oder ein anderes Mitglied
-des Bezirksgerichts in einzelrichterlicher Kompetenz:
+Soweit das Bundesrecht oder das kantonale Recht nichts anderes bestimmt, entscheidet ein Mitglied des Regionalgerichts in einzelrichterlicher Kompetenz: *
 a)
 in Angelegenheiten, für die das summarische Verfahren gilt;
 b)
@@ -94,22 +93,21 @@ Partnerschaft auf gemeinsames Begehren bei umfassender Einigung;
 d)
 über die Vollstreckung;
 e)
-über Widerhandlungen gegen gerichtliche Verbote im Sinn der Zivilprozessordnung4).
+über Widerhandlungen gegen gerichtliche Verbote im Sinn der Zivilprozessordnung7).
 2
-Sie oder er erledigt Rechtshilfegesuche, soweit nicht das Kantonsgericht dafür
-zuständig ist.
+Sie oder er erledigt Rechtshilfegesuche, soweit nicht das Kantonsgericht dafür zuständig ist.
 Art. 5
 2. Kollegialgericht
 1
-Das Bezirksgericht amtet als erstinstanzliches Zivilgericht, soweit nicht die Einzelrichterin oder der Einzelrichter zuständig ist.
+Das Regionalgericht amtet als erstinstanzliches Zivilgericht, soweit nicht die Einzelrichterin oder der Einzelrichter zuständig ist. *
 2
 Es entscheidet in Fünferbesetzung:
 a)
 in Angelegenheiten, für die das ordentliche Verfahren gilt;
-1)
-2)
-3)
 4)
+5)
+6)
+7)
 
 2
 
@@ -128,7 +126,7 @@ c)
 d)
 auf Anordnung der oder des Vorsitzenden.
 3
-In den anderen Fällen entscheidet das Bezirksgericht in Dreierbesetzung.
+In den anderen Fällen entscheidet das Regionalgericht in Dreierbesetzung. *
 Art. 6
 3. Kantonsgericht
 1
@@ -247,8 +245,7 @@ a)
 das in der Hauptsache zuständige Gericht;
 b)
 das Gericht in Ausstandsfällen bei einzelrichterlichen Zuständigkeiten;
-c)
-das Bezirksgericht in Ausstandsfällen bei Schlichtungsbehörden.
+c) * das Regionalgericht in Ausstandsfällen bei Schlichtungsbehörden.
 2
 Die Beschlussfähigkeit richtet sich nach dem Gerichtsorganisationsgesetz 2).
 Art. 14
@@ -422,44 +419,82 @@ Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetzt.
 Beschluss
 16.06.2010
 11.12.2012
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 8
 
 Inkrafttreten
 01.01.2011
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
 Art. 9 Abs. 2
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 3
+Art. 13 Abs. 1, c)
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2016-001
+2016-001
+2016-001
+2016-001
 
 320.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 3
 Art. 9 Abs. 2
+Art. 13 Abs. 1, c)
 
 Beschluss
 16.06.2010
+02.02.2016
+02.02.2016
+02.02.2016
 11.12.2012
+02.02.2016
 
 Inkrafttreten
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
+01.01.2017
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2016-001
+2016-001
+2016-001
+2016-001
 
 9
