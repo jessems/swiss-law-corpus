@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/121833/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/201966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 213.223
 
 Pflegekinderverordnung
-vom 04.07.1979 (Stand 01.03.2014)
+vom 04.07.1979 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 in Ausführung des Artikels 316 des Schweizerischen Zivilgesetzbuches (ZGB 1)),
@@ -229,7 +229,7 @@ g*
 h*
 
 Pflegefamilien mit mehr als drei Pflegekindern, unabhängig davon, ob einzelne Kinder nur tagsüber betreut werden;
-Tagespflegefamilien mit mehr als fünf Tagespflegekindern;
+Tagespflegefamilien mit mehr als fünf Tagespflegeplätzen;
 private Kinder- und Jugendheime, die zur Aufnahme von mehr als drei
 Minderjährigen bestimmt sind;
 private Schulinternate für Kinder und Jugendliche, welche zur Aufnahme
@@ -443,11 +443,7 @@ Die burgerliche Kindes- und Erwachsenenschutzbehörde führt die Aufsicht
 
 Die Aufsichtsbehörden richten sich bei der Erfüllung ihrer Aufgaben nach den
 Richtlinien und Weisungen des Kantonalen Jugendamtes. *
-Art. 16
-
-…
-
-Art. 17 *
+Art. 16–17 *
 
 …
 
@@ -478,7 +474,10 @@ Widerhandlungen
 1
 Vorsätzliche und fahrlässige Widerhandlungen gegen die vorliegende Verordnung sowie gegen darauf sich stützende Einzelverfügungen werden mit Busse
 bis zu 1000 Franken bestraft.
+2
 
+Widerhandlungen gemäss Artikel 26 der PAVO und gemäss Absatz 1 dieses
+Artikels werden vom Strafrichter beurteilt. *
 1)
 
 BSG 213.316
@@ -486,11 +485,6 @@ BSG 213.316
 213.223
 
 10
-
-2
-
-Widerhandlungen gemäss Artikel 26 der PAVO und gemäss Absatz 1 dieses
-Artikels werden vom Strafrichter beurteilt. *
 
 8 Übergangs- und Schlussbestimmungen
 Art. 21
@@ -526,6 +520,11 @@ Bewilligung bis zum 1. Juni 2014 bei der zuständigen Behörde einzureichen.
 2
 
 Neu meldepflichtige Angebote sind bis zum 1. Juni 2014 der zuständigen Behörde zu melden.
+
+T3 Übergangsbestimmungen der Änderung vom 16.11.2016 *
+Art. T3-1 *
+1
+Die Änderung ist bis spätestens am 1. August 2017 umzusetzen.
 
 11
 Bern, 4. Juli 1979
@@ -782,6 +781,10 @@ Beschluss
 18.12.2013
 18.12.2013
 18.12.2013
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
 
 213.223
 Inkrafttreten
@@ -805,6 +808,10 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.03.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 10 Abs. 1
@@ -827,6 +834,10 @@ Art. 20 Abs. 2
 Art. 22 Abs. 1
 Titel T2
 Art. T2-1
+Art. 8 Abs. 1
+Art. 8 Abs. 1, b
+Titel T3
+Art. T3-1
 
 Änderung
 geändert
@@ -844,6 +855,10 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -871,6 +886,10 @@ BAG-Fundstelle
 14-17
 14-17
 14-17
+16-083
+16-083
+16-083
+16-083
 
 213.223
 
@@ -902,7 +921,9 @@ Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 2
 Art. 8 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, c
 Art. 8 Abs. 1, g
@@ -918,8 +939,6 @@ Art. 12 Abs. 1
 Art. 12 Abs. 3
 Art. 13 Abs. 2
 Art. 13 Abs. 2, d
-Art. 14 Abs. 1
-Titel 4a
 
 Beschluss
 04.07.1979
@@ -946,8 +965,10 @@ Beschluss
 26.10.2005
 24.10.2012
 18.12.2013
+16.11.2016
 18.12.2013
 03.12.2003
+16.11.2016
 18.12.2013
 18.12.2013
 12.11.2008
@@ -957,8 +978,6 @@ Beschluss
 18.12.2013
 12.11.2008
 24.10.2012
-18.12.2013
-18.12.2013
 18.12.2013
 18.12.2013
 18.12.2013
@@ -990,8 +1009,10 @@ Inkrafttreten
 01.01.2006
 01.01.2013
 01.03.2014
+01.01.2017
 01.03.2014
 01.03.2004
+01.01.2017
 01.03.2014
 01.03.2014
 01.02.2009
@@ -1001,8 +1022,6 @@ Inkrafttreten
 01.03.2014
 01.02.2009
 01.01.2013
-01.03.2014
-01.03.2014
 01.03.2014
 01.03.2014
 01.03.2014
@@ -1038,20 +1057,20 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 1979 d 112 | f 113
@@ -1078,8 +1097,10 @@ BAG-Fundstelle
 05-128
 12-97
 14-17
+16-083
 14-17
 04-3
+16-083
 14-17
 14-17
 08-128
@@ -1094,11 +1115,11 @@ BAG-Fundstelle
 14-17
 14-17
 14-17
-14-17
-14-17
 
 15
 Element
+Art. 14 Abs. 1
+Titel 4a
 Art. 14a
 Art. 14b
 Art. 14c
@@ -1119,9 +1140,13 @@ Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1
 
 213.223
 Beschluss
+18.12.2013
+18.12.2013
 18.12.2013
 18.12.2013
 18.12.2013
@@ -1142,8 +1167,12 @@ Beschluss
 14.11.1990
 18.12.2013
 18.12.2013
+16.11.2016
+16.11.2016
 
 Inkrafttreten
+01.03.2014
+01.03.2014
 01.03.2014
 01.03.2014
 01.03.2014
@@ -1164,8 +1193,12 @@ Inkrafttreten
 01.01.1991
 01.03.2014
 01.03.2014
+01.01.2017
+01.01.2017
 
 Änderung
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1182,12 +1215,16 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+14-17
+14-17
 14-17
 14-17
 14-17
@@ -1208,3 +1245,5 @@ BAG-Fundstelle
 1990 d 469 | f 484
 14-17
 14-17
+16-083
+16-083
