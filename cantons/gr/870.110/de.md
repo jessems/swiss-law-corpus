@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/40966/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/40969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zum Bundesgesetz
 über den Strassenverkehr (RVzEGzSVG)
-Vom 8. Dezember 2008 (Stand 1. Januar 2015)
+Vom 8. Dezember 2008 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 8. Dezember 2008
@@ -208,8 +208,8 @@ Art. 15
 Ermässigung von Amtes wegen
 1
 Die Verkehrssteuer wird ermässigt:
-a) * um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 120 g/km;
-b) * um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 105 g/km;
+a) * um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 110 g/km;
+b) * um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 95 g/km;
 c)
 um 80 Prozent für schwere Motorfahrzeuge der jeweils strengsten auf dem
 Schweizer Markt erhältlichen EURO-Klasse.
@@ -319,6 +319,8 @@ Beschluss
 09.09.2014
 09.09.2014
 09.09.2014
+27.09.2016
+27.09.2016
 
 Inkrafttreten
 01.01.2009
@@ -329,6 +331,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.10.2014
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -339,6 +343,8 @@ Art. 14 Abs. 1
 Art. 15 Abs. 1, a)
 Art. 15 Abs. 1, b)
 Art. 16 Abs. 1, b)
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, b)
 
 Änderung
 Erstfassung
@@ -349,12 +355,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 4817
 2010, 4817
 2010, 4817
--
+2016-022
+2016-022
 
 7
 
@@ -366,6 +375,8 @@ Erlass
 Art. 3 Abs. 1, d)
 Art. 14 Abs. 1
 Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, b)
 Art. 16 Abs. 1, b)
 Art. 19 Abs. 3
@@ -378,7 +389,9 @@ Beschluss
 21.12.2010
 09.09.2014
 09.09.2014
+27.09.2016
 09.09.2014
+27.09.2016
 09.09.2014
 21.12.2010
 21.12.2010
@@ -388,7 +401,9 @@ Inkrafttreten
 01.01.2011
 01.01.2015
 01.01.2015
+01.01.2017
 01.01.2015
+01.01.2017
 01.10.2014
 01.01.2011
 01.01.2011
@@ -401,9 +416,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
 
 AGS Fundstelle
 2010, 4817
+2016-022
+2016-022
 2010, 4817
 2010, 4817

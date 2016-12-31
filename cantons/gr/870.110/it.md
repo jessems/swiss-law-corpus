@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/40966/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/40969/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione della legge federale
 sulla circolazione stradale (OLALCStr)
-del 8 dicembre 2008 (stato 1 gennaio 2015)
+del 8 dicembre 2008 (stato 1 gennaio 2017)
 
 emanata dal Governo l'8 dicembre 2008
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -219,10 +219,10 @@ Art. 15
 Riduzione d'ufficio
 1
 L'imposta di circolazione viene ridotta:
-a) * del 60 percento per veicoli a motore leggeri con emissioni massime di CO2 di
-120 g/km;
-b) * dell'80 percento per veicoli a motore leggeri con emissioni massime di CO2 di
-105 g/km;
+a) * del 60 per cento per veicoli a motore leggeri con emissioni massime di CO2 di
+110 g/km;
+b) * dell'80 per cento per veicoli a motore leggeri con emissioni massime di CO2
+di 95 g/km;
 c)
 dell'80 percento per veicoli a motore pesanti della classe EURO con i limiti
 più severi ottenibile sul mercato svizzero.
@@ -325,6 +325,8 @@ Decisione
 09.09.2014
 09.09.2014
 09.09.2014
+27.09.2016
+27.09.2016
 
 Entrata in vigore
 01.01.2009
@@ -335,6 +337,8 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.10.2014
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -345,6 +349,8 @@ Art. 14 cpv. 1
 Art. 15 cpv. 1, a)
 Art. 15 cpv. 1, b)
 Art. 16 cpv. 1, b)
+Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, b)
 
 Cambiamento
 prima versione
@@ -355,12 +361,15 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
 
 Rimando AGS
 2010, 4817
 2010, 4817
 2010, 4817
--
+2016-022
+2016-022
 
 7
 
@@ -372,6 +381,8 @@ atto normativo
 Art. 3 cpv. 1, d)
 Art. 14 cpv. 1
 Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, b)
 Art. 15 cpv. 1, b)
 Art. 16 cpv. 1, b)
 Art. 19 cpv. 3
@@ -384,7 +395,9 @@ Decisione
 21.12.2010
 09.09.2014
 09.09.2014
+27.09.2016
 09.09.2014
+27.09.2016
 09.09.2014
 21.12.2010
 21.12.2010
@@ -394,7 +407,9 @@ Entrata in vigore
 01.01.2011
 01.01.2015
 01.01.2015
+01.01.2017
 01.01.2015
+01.01.2017
 01.10.2014
 01.01.2011
 01.01.2011
@@ -407,9 +422,13 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
 revisione totale
 
 Rimando AGS
 2010, 4817
+2016-022
+2016-022
 2010, 4817
 2010, 4817
