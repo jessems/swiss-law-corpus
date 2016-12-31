@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/680"
 title: "Verordnung vom 23. September 2011 über die elektronische öffentliche Beurkundung (EÖBV)"
 short: "EÖBV"
 lang: "de"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20121101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/680/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-680-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Verordnung
 943.033
 
 (EÖBV)
-vom 23. September 2011 (Stand am 1. November 2012)
+vom 23. September 2011 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 55a Absatz 4 des Schlusstitels des Zivilgesetzbuches1
-und die Artikel 7 Absatz 3 und 8 Absatz 2 des Bundesgesetzes
-vom 19. Dezember 20032 über die elektronische Signatur (ZertES),
+gestützt auf Artikel 55a Absatz 4 des Schlusstitels des Zivilgesetzbuches1 und
+die Artikel 7 Absatz 4 und 9 Absatz 4 des Bundesgesetzes vom 18. März 20162 über
+die elektronische Signatur (ZertES),3
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -67,15 +67,14 @@ a.
 Sie erstellt das elektronische Dokument in den Fällen nach den Artikeln 10,
 11 und 13.
 
-b.
-
-Sie speichert das Dokument in einem anerkannten elektronischen Format.
-
 AS 2011 4779
 1
 SR 210
 2
 SR 943.03
+3
+Fassung gemäss Anhang Ziff. II 11 der V vom 23. Nov. 2016 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
 
 1
 
@@ -83,16 +82,17 @@ SR 943.03
 
 Ausübung des Handels
 
+b.
+
+Sie speichert das Dokument in einem anerkannten elektronischen Format.
+
 c.
 
 Sie fügt dem gespeicherten Dokument die erforderliche Bestätigung (Verbal) bei.
 
-d.
-
-Sie signiert das Dokument mit einer qualifizierten elektronischen Signatur,
-die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten nach ZertES beruht, zusammen mit dem Nachweis der
-Berechtigung zur Beurkundung und einem anerkannten Zeitstempel.
-
+d.4 Sie signiert das Dokument mit einer qualifizierten elektronischen Signatur
+mit qualifiziertem elektronischem Zeitstempel nach Artikel 2 Buchstaben e
+und j ZertES, zusammen mit dem Nachweis der Berechtigung zur Beurkundung.
 2 Der Nachweis der Berechtigung zur Beurkundung wird erbracht durch eine sepa-
 
 rate, für die jeweilige Beurkundung aus dem Register der Urkundspersonen abgerufene Zulassungsbestätigung, die folgende Angaben enthält:
@@ -108,12 +108,12 @@ Abkürzung des zulassenden Kantons;
 
 c.
 
-den Verweis auf den Eintrag im Register.3
+den Verweis auf den Eintrag im Register.5
 
 3 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) bezeichnet die aner-
 
 kannten elektronischen Formate in einer Verordnung und regelt die technischen und
-organisatorischen Vorgaben.4
+organisatorischen Vorgaben.6
 Art. 4
 
 Sorgfaltspflicht der Urkundspersonen
@@ -136,25 +136,30 @@ gen sind den Ausfertigungen und Beglaubigungen auf Papier gleichgestellt.
 2 Sie können im Verkehr mit allen Behörden verwendet werden, die den elektroni-
 
 schen Geschäftsverkehr eingeführt haben.
+
+4
+5
+6
+
+2
+
+Fassung gemäss Anhang Ziff. II 11 der V vom 23. Nov. 2016 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5433).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5433).
+
+Elektronische öffentliche Beurkundung. V
+
 Art. 6
+
+943.033
 
 Anwendbarkeit ausländischen Rechts
 
 Ist eine elektronische Ausfertigung oder Beglaubigung für die Verwendung im
 Ausland bestimmt, so kann sie in Abweichung von den Vorschriften dieser Verordnung nach den dort gültigen Anforderungen erstellt werden, sofern diese eine vergleichbare Integrität, Authentizität und Sicherheit bieten.
-3
-4
-
-2
-
-Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5433).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5433).
-
-Elektronische öffentliche Beurkundung
-
-943.033
 
 2. Abschnitt: Schweizerisches Register der Urkundspersonen
 Art. 7
@@ -199,7 +204,7 @@ Berufs- oder Funktionsbezeichnung nach kantonalem Recht sowie Abkürzung des zul
 d.
 
 Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom
-18. Juni 20105 über die Unternehmens-Identifikationsnummer und gegebenenfalls im Kanton verwendete Nummer der Urkundsperson;
+18. Juni 20107 über die Unternehmens-Identifikationsnummer und gegebenenfalls im Kanton verwendete Nummer der Urkundsperson;
 
 e.
 
@@ -219,14 +224,7 @@ stabe g.
 3 Für jede erneute Zulassung einer schon einmal zugelassenen Urkundsperson wird
 
 im Register ein neuer Eintrag erstellt. Frühere Einträge werden nicht gelöscht.
-4 Die
-
-Kantone können weitere Daten der Urkundspersonen im Register führen,
-sofern dafür eine gesetzliche Grundlage besteht.
-
-5 Die Daten des Registers, ausgenommen diejenigen nach Absatz 4, sind öffentlich.
-
-5
+7
 
 SR 431.03
 
@@ -235,6 +233,13 @@ SR 431.03
 943.033
 
 Ausübung des Handels
+
+4 Die
+
+Kantone können weitere Daten der Urkundspersonen im Register führen,
+sofern dafür eine gesetzliche Grundlage besteht.
+
+5 Die Daten des Registers, ausgenommen diejenigen nach Absatz 4, sind öffentlich.
 
 3. Abschnitt: Verfahren für Ausfertigungen und Beglaubigungen
 Art. 10
@@ -280,6 +285,9 @@ richtig wiedergibt.
 
 son die Signatur und dokumentiert auf dem Papierausdruck das Prüfungsergebnis
 hinsichtlich:
+
+4
+
 a.
 
 Integrität des Dokuments;
@@ -292,21 +300,15 @@ c.
 
 Gültigkeit und Qualität der Signatur einschliesslich allfälliger rechtlich bedeutender Attribute;
 
-d.
-
-Zeitpunkt der Signatur und Angabe, ob das Dokument mit einen anerkannten
-Zeitstempel versehen ist.
-
-4 Sie datiert und unterschreibt den mit dem Verbal versehenen Papierausdruck nach
-
-kantonalem Recht.
-
-4
-
-Elektronische öffentliche Beurkundung
+Elektronische öffentliche Beurkundung. V
 
 943.033
 
+d.8 Zeitpunkt der Signatur und Angabe, ob das Dokument mit einem qualifizierten elektronischen Zeitstempel nach Artikel 2 Buchstabe j ZertES versehen
+ist.
+4 Sie datiert und unterschreibt den mit dem Verbal versehenen Papierausdruck nach
+
+kantonalem Recht.
 5 Sie kann auch Papierausdrucke von elektronischen Dokumenten in nicht anerkann-
 
 ten Formaten beglaubigen. In diesem Fall bestätigt sie ausschliesslich das, was sie
@@ -353,37 +355,40 @@ als selber vorgenommene elektronische Signatur anerkannt wurde.
 
 Absatz 1.
 
-4. Abschnitt: Schlussbestimmungen6
-Art. 14a7
+8
+
+Fassung gemäss Anhang Ziff. II 11 der V vom 23. Nov. 2016 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+
+5
+
+943.033
+
+Ausübung des Handels
+
+4. Abschnitt: Schlussbestimmungen9
+Art. 14a10
 
 Übergangsbestimmung zur Änderung vom 21. September 2012
 
 Das EJPD kann bis zur Bereitstellung des Registers nach Artikel 7 Bestimmungen
 erlassen, wie der Nachweis der Berechtigung zur Beurkundung ohne Abruf der
 Zulassungsbestätigung nach Artikel 3 Absatz 2 erbracht werden kann. Diese Bestimmungen gelten längstens bis 31. Dezember 2013.
+Art. 15
+
+Inkrafttreten11
+
+Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+9
+10
+11
 
 6
-7
 
 Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
 (AS 2012 5433).
 Eingefügt durch Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
 (AS 2012 5433).
-
-5
-
-943.033
-Art. 15
-
-Ausübung des Handels
-
-Inkrafttreten8
-
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
-
-8
-
-6
-
 Eingefügt durch Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Nov. 2012
 (AS 2012 5433).
