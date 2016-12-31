@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49206/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49216/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
 
 210.300
 
-Legge sul notariato
-del 18 ottobre 2004 (stato 1 gennaio 2016)
+Legge sul notariato * (LNot)
+del 18 ottobre 2004 (stato 1 gennaio 2017)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 31 della Costituzione cantonale1),
@@ -82,8 +82,7 @@ a) * una notaia o un notaio con patente, una notaia regionale o un notaio region
 e una o un ufficiale del registro fondiario con patente;
 b)
 tre titolari del certificato grigionese di capacità per notaie e notai;
-c)
-un membro di un Tribunale cantonale.
+c) * un membro del Tribunale cantonale o del Tribunale amministrativo.
 3
 La Commissione notarile si autocostituisce. Può dotarsi di una segreteria e di
 un'attuaria o di un attuario.
@@ -738,8 +737,8 @@ Il Governo stabilisce l'entrata in vigore 2) della presente legge.
 14
 
 Le modifiche del diritto previgente non vengono indicate.
-Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del
-1° feb. 2005 con effetto retroattivo al 1° gen. 2005.
+Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore il 1° mag.
+2005 con DG del 26 apr. 2005.
 
 210.300
 3
@@ -788,6 +787,8 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
+02.02.2016
 
 16
 
@@ -827,6 +828,8 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -864,6 +867,8 @@ Art. 43 cpv. 1, 2.
 Art. 43 cpv. 3
 Art. 48 cpv. 1
 Art. 51a
+titolo dell'atto normativo
+Art. 4 cpv. 2, c)
 
 Cambiamento
 prima versione
@@ -901,6 +906,8 @@ modifica
 modifica
 modifica
 introduzione
+modifica
+modifica
 
 Rimando AGS
 2006, 3312
@@ -934,12 +941,15 @@ Rimando AGS
 2015-006
 2015-006
 2015-006
+2016-001
+2016-001
 
 210.300
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+titolo dell'atto normativo
 Art. 1 cpv. 1
 Art. 1 cpv. 1, b)
 Art. 1 cpv. 2
@@ -948,6 +958,7 @@ Art. 2 cpv. 3
 Art. 3 cpv. 2
 Art. 4 cpv. 2
 Art. 4 cpv. 2, a)
+Art. 4 cpv. 2, c)
 Art. 8 cpv. 1, a)
 Art. 9
 Titolo 3.
@@ -977,6 +988,7 @@ Art. 51a
 
 Decisione
 18.10.2004
+02.02.2016
 13.01.2015
 13.01.2015
 13.01.2015
@@ -985,6 +997,7 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
 13.01.2015
 31.08.2006
 13.01.2015
@@ -1014,6 +1027,7 @@ Decisione
 
 Entrata in vigore
 01.01.2005
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1022,6 +1036,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 01.01.2016
 01.01.2007
 01.01.2016
@@ -1060,6 +1075,8 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
 revisione totale
 modifica
 modifica titolo
@@ -1087,6 +1104,7 @@ modifica
 introduzione
 
 Rimando AGS
+2016-001
 2015-006
 2015-006
 2015-006
@@ -1095,6 +1113,7 @@ Rimando AGS
 2015-006
 2015-006
 2015-006
+2016-001
 2015-006
 2006, 3312
 2015-006

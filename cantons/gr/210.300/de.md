@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49206/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
 
 210.300
 
-Notariatsgesetz
-Vom 18. Oktober 2004 (Stand 1. Januar 2016)
+Notariatsgesetz * (NotG)
+Vom 18. Oktober 2004 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 31 der Kantonsverfassung 1),
@@ -35,8 +35,7 @@ von der Regierung gewählte und amtierende Notariatsperson führen. *
 Art. 2
 Zuständigkeit für Beurkundungen
 1
-Patentierte Notarinnen und Notare sind für alle öffentlichen Beurkundungen
-zuständig. Sie üben ihre Tätigkeit auf dem ganzen Kantonsgebiet aus.
+Patentierte Notarinnen und Notare sind für alle öffentlichen Beurkundungen zuständig. Sie üben ihre Tätigkeit auf dem ganzen Kantonsgebiet aus.
 
 1)
 2)
@@ -67,8 +66,7 @@ Zuständigkeit für Beglaubigungen
 Patentierte Notarinnen und Notare sind für alle Beglaubigungen im ganzen
 Kantonsgebiet zuständig.
 2
-Regionalnotarinnen und Regionalnotare sind für alle Beglaubigungen in ihrem
-Zuständigkeitsbereich zuständig. *
+Regionalnotarinnen und Regionalnotare sind für alle Beglaubigungen in ihrem Zuständigkeitsbereich zuständig. *
 3
 Grundbuchverwalterinnen und Grundbuchverwalter sind für alle Beglaubigungen
 in ihrem Grundbuchkreis zuständig. Vorbehalten sind amtliche Identitätsbescheinigungen nach Bundesrecht.
@@ -88,8 +86,7 @@ a) * eine patentierte Notarin oder ein patentierter Notar, eine Regionalnotarin 
 ein Regionalnotar und eine patentierte Grundbuchverwalterin oder ein patentierter Grundbuchverwalter;
 b)
 drei Inhaberinnen oder Inhaber des Bündner Fähigkeitsausweises für Notariatspersonen;
-c)
-ein Mitglied eines kantonalen Gerichtes.
+c) * ein Mitglied des Kantons- oder Verwaltungsgerichts.
 
 2
 
@@ -360,8 +357,7 @@ a) * sie selber, ihr Ehegatte, ihre Ehegattin, ihr eingetragener Partner, ihre e
 Vertreterin oder Vertreter beteiligt sind oder wenn eine Verfügung zu ihren
 oder deren Gunsten getroffen wird;
 b)
-eine Kollektiv- oder Kommanditgesellschaft, welcher sie als Mitglied angehört, beteiligt ist oder wenn eine Verfügung zu ihren Gunsten getroffen
-wird;
+eine Kollektiv- oder Kommanditgesellschaft, welcher sie als Mitglied angehört, beteiligt ist oder wenn eine Verfügung zu ihren Gunsten getroffen wird;
 c)
 eine Körperschaft oder Anstalt des privaten oder öffentlichen Rechts, deren
 Organen sie angehört, beteiligt ist;
@@ -378,8 +374,7 @@ Art. 23
 Unmittelbarkeit
 1
 Die Notariatsperson darf nur Tatsachen oder Vorgänge festhalten, welche sie selber
-wahrgenommen hat. Sie muss Beglaubigungsformeln und öffentliche Urkunden
-gemäss ihren Wahrnehmungen unmissverständlich abfassen.
+wahrgenommen hat. Sie muss Beglaubigungsformeln und öffentliche Urkunden gemäss ihren Wahrnehmungen unmissverständlich abfassen.
 2
 Die Notariatsperson kann den Wechsel- oder Checkprotest durch eine Hilfskraft
 entgegennehmen lassen.
@@ -570,8 +565,7 @@ Erklärt eine Partei, dass sie weder mit ihrem Namen unterschreiben noch ein Han
 2
 Ist eine Partei taub, muss sie die öffentliche Urkunde selber lesen.
 3
-Ist eine Partei stumm, muss sie auf der öffentlichen Urkunde unterschriftlich
-bestätigen, dass diese ihrem Willen entspreche.
+Ist eine Partei stumm, muss sie auf der öffentlichen Urkunde unterschriftlich bestätigen, dass diese ihrem Willen entspreche.
 4
 Ist eine Person taubstumm, gelten die Absätze 2 und 3 kumulativ.
 5
@@ -590,8 +584,7 @@ b)
 die Notariatsperson ihre Ausstandspflicht gemäss Artikel 22 Absatz 1 Litera a
 bis c verletzt;
 c)
-die Notariatsperson die beurkundeten Willenserklärungen, Vorgänge oder
-Zustände nicht selber wahrgenommen hat;
+die Notariatsperson die beurkundeten Willenserklärungen, Vorgänge oder Zustände nicht selber wahrgenommen hat;
 d)
 eine Partei nicht in vorgeschriebener Weise von ihr Kenntnis erhalten oder ihr
 zugestimmt hat;
@@ -743,8 +736,8 @@ Betroffenen günstiger ist.
 2)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
-Die Referendumsfrist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar
-2005 rückwirkend auf den 1. Januar 2005 in Kraft gesetzt.
+Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 26. April
+2005 auf den 1. Mai 2005 in Kraft gesetzt.
 
 15
 
@@ -787,6 +780,8 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
+02.02.2016
 
 16
 
@@ -826,6 +821,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -863,6 +860,8 @@ Art. 43 Abs. 1, 2.
 Art. 43 Abs. 3
 Art. 48 Abs. 1
 Art. 51a
+Erlasstitel
+Art. 4 Abs. 2, c)
 
 Änderung
 Erstfassung
@@ -900,6 +899,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2006, 3312
@@ -933,12 +934,15 @@ AGS Fundstelle
 2015-006
 2015-006
 2015-006
+2016-001
+2016-001
 
 210.300
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Art. 1 Abs. 1
 Art. 1 Abs. 1, b)
 Art. 1 Abs. 2
@@ -947,6 +951,7 @@ Art. 2 Abs. 3
 Art. 3 Abs. 2
 Art. 4 Abs. 2
 Art. 4 Abs. 2, a)
+Art. 4 Abs. 2, c)
 Art. 8 Abs. 1, a)
 Art. 9
 Titel 3.
@@ -976,6 +981,7 @@ Art. 51a
 
 Beschluss
 18.10.2004
+02.02.2016
 13.01.2015
 13.01.2015
 13.01.2015
@@ -984,6 +990,7 @@ Beschluss
 13.01.2015
 13.01.2015
 13.01.2015
+02.02.2016
 13.01.2015
 31.08.2006
 13.01.2015
@@ -1013,6 +1020,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2005
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1021,6 +1029,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 01.01.2016
 01.01.2007
 01.01.2016
@@ -1059,6 +1068,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
 geändert
 Titel geändert
@@ -1086,6 +1097,7 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2016-001
 2015-006
 2015-006
 2015-006
@@ -1094,6 +1106,7 @@ AGS Fundstelle
 2015-006
 2015-006
 2015-006
+2016-001
 2015-006
 2006, 3312
 2015-006
