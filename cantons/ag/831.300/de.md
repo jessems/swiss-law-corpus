@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.300"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.300/versions/1674/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.300/versions/2306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1342"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invaliden
 
 (Ergänzungsleistungsgesetz Aargau, ELG-AG)
 
-Vom 26.06.2007 (Stand 01.01.2013)
+Vom 26.06.2007 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 39 der Kantonsverfassung sowie die Art. 10 Abs. 2, 14 und 21 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^1],
+gestützt auf § 39 der Kantonsverfassung sowie die Art. 10 Abs. 2, 11 Abs. 2, 14 und 21 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^1], \*
 
 beschliesst:
 
@@ -40,6 +40,10 @@ beschliesst:
   -  27 % des allgemeinen Lebensbedarfs gemäss Art. 10 Abs. 1 lit. a Ziff. 1 ELG bei Personen in stationären Einrichtungen für erwachsene Menschen mit Behinderungen.
 
 <sup>2</sup> Die Tagestaxe gemäss Absatz 1 lit. a Ziff. 1 umfasst nur die Kosten für Unterkunft, Verpflegung und Betreuung. Sie erhöht sich um die Patientenbeteiligung gemäss § 14a Abs. 1 des Pflegegesetzes (PflG) vom 26. Juni 2007[^2] sowie die jeweiligen Leistungen der Hilflosenentschädigung der AHV, IV, Militär- oder Unfallversicherung. \*
+
+###### § 2a \* Vermögensverzehr
+
+<sup>1</sup> Der als Einnahme anzurechnende Vermögensverzehr wird bei Altersrentnerinnen und -rentnern in Heimen oder Spitälern auf einen Fünftel festgelegt.
 
 ###### § 3 Krankheits- und Behinderungskosten
 
@@ -100,18 +104,22 @@ i.V. Ommerli
 | 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. b), 1. | eingefügt | 2012/7-01 |
 | 28.06.2011 | 01.01.2013 | § 2 Abs. 1, lit. b), 2. | eingefügt | 2012/7-01 |
 | 28.06.2011 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/7-01 |
+| 13.09.2016 | 01.01.2017 | Ingress | geändert | 2016/7-13 |
+| 13.09.2016 | 01.01.2017 | § 2a | eingefügt | 2016/7-13 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2007 | 01.01.2008 | Erstfassung | 2007 S. 338 |
+| Ingress | 13.09.2016 | 01.01.2017 | geändert | 2016/7-13 |
 | § 2 Abs. 1, lit. a), 2. | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 | § 2 Abs. 1, lit. a), 3. | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 | § 2 Abs. 1, lit. b) | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 | § 2 Abs. 1, lit. b), 1. | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 | § 2 Abs. 1, lit. b), 2. | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 | § 2 Abs. 2 | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
+| § 2a | 13.09.2016 | 01.01.2017 | eingefügt | 2016/7-13 |
 
 [^1]: SR 831.30
 [^2]: SAR 301.200
