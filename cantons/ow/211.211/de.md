@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.211"
 title: "Ausführungsbestimmungen zum Kindes- und Adoptionsrecht"
 lang: "de"
-version: "2014-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.211/versions/809/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.211/versions/1131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13206"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Kindes- und Adoptionsrecht
 
-vom 06.12.1977 (Stand 01.01.2014)
+vom 06.12.1977 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -80,7 +80,7 @@ beschliesst:
 
 <sup>1</sup> Das Sozialamt ist zuständig für:
 
-- a. Die Entgegennahmen von Meldungen und die Beaufsichtigung der Dienstleistungsangebote in der Familienpflege (Art. 20a bis Art. 20f der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977; PAVO; SR 211.222.338).
+- a. \* Die Entgegennahmen von Meldungen und die Beaufsichtigung der Dienstleistungsangebote in der Familienpflege (Art. 20a bis Art. 20f der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977; PAVO; SR 211.222.338). Es gelten die Empfehlungen der Zentralschweizer Gesundheits- und Sozialdirektorenkonferenz[^6].
 
 ###### Art. 7 \* Adoptionsverfahren
 
@@ -92,7 +92,7 @@ beschliesst:
 
 ###### Art. 10 Änderungen des EGzZGB
 
-<sup>1</sup> ...[^6]
+<sup>1</sup> ...[^7]
 
 ###### Art. 11 \* …
 
@@ -102,11 +102,11 @@ beschliesst:
 
 ###### Art. 13 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Ausführungsbestimmungen zum Bundesgesetz über die Adoption vom 30. Januar 1973[^7] werden aufgehoben.
+<sup>1</sup> Die Ausführungsbestimmungen zum Bundesgesetz über die Adoption vom 30. Januar 1973[^8] werden aufgehoben.
 
 ###### Art. 14 Inkrafttreten
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch den Bundesrat[^8], mit dem Bundesgesetz über die Änderung des Schweizerischen Zivilgesetzbuches (Kindesverhältnis) am 1. Januar 1978 in Kraft.
+<sup>1</sup> Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch den Bundesrat[^9], mit dem Bundesgesetz über die Änderung des Schweizerischen Zivilgesetzbuches (Kindesverhältnis) am 1. Januar 1978 in Kraft.
 
 **Informationen zum Erlass**
 
@@ -119,7 +119,8 @@ geändert durch
 - die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivil- und Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 86),
 - die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48)
 - das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69 und OGS 2013, 2)
-- Nachtrag vom 19. November 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 48)
+- Nachtrag vom 19. November 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 48),
+- Nachtrag vom 15. November 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 67)
 
 OGS 1978, 26
 
@@ -145,6 +146,7 @@ OGS 1978, 26
 | 06.12.2012 | 01.02.2013 | Art. 4 Abs. 3 | eingefügt | OGS 2012, 69 |
 | 06.12.2012 | 01.02.2013 | Art. 5a | eingefügt | OGS 2012, 69 |
 | 19.11.2013 | 01.01.2014 | Art. 6b | eingefügt | OGS 2013, 48 |
+| 15.11.2016 | 01.01.2017 | Art. 6b Abs. 1, a. | geändert | OGS 2016, 67 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -162,6 +164,7 @@ OGS 1978, 26
 | Art. 6a | 20.04.2004 | 01.01.2003 | eingefügt | OGS 2004, 31 |
 | Art. 6a | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
 | Art. 6b | 19.11.2013 | 01.01.2014 | eingefügt | OGS 2013, 48 |
+| Art. 6b Abs. 1, a. | 15.11.2016 | 01.01.2017 | geändert | OGS 2016, 67 |
 | Art. 7 | 20.04.2004 | 01.01.2003 | totalrevidiert | OGS 2004, 31 |
 | Art. 7 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
 | Art. 8 | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
@@ -174,6 +177,7 @@ OGS 1978, 26
 [^3]: SR 210
 [^4]: GDB 101.0
 [^5]: SR 211.221.36
-[^6]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1978, 26 konsultiert werden
-[^7]: OGS 1974, 54
-[^8]: Vom Bundesrat genehmigt am 12. Januar 1978
+[^6]: www.ow.ch >Verwaltung >Dienste A-Z >Melde- u. Aufsichtsraster für Dienstleister in der Familienpflege im Kanton Obwalden gemäss Art. 20 a-f
+[^7]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1978, 26 konsultiert werden
+[^8]: OGS 1974, 54
+[^9]: Vom Bundesrat genehmigt am 12. Januar 1978
