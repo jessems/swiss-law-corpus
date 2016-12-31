@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/170813/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/170814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -118,7 +118,7 @@ Art. 7 Consultation
 Communication
 
 2 Le service des contraventions est autorisé à communiquer photocopie de la fiche de contravention aux autorités désignées aux articles 2, 4 et 6, aux juridictions pénales, à la chambre
-administrative de la Cour de justice(19) et au service du commerce.
+administrative de la Cour de justice(19) et au service de police du commerce et de lutte contre le travail au noir (29).
 3 Dans ce dernier cas, la demande doit être signée par le chef du service ou son remplaçant.
 
 Chapitre IV Certificats de bonne vie et mœurs
@@ -226,6 +226,7 @@ Entrée en vigueur
 15.05.2014
 09.09.2014
 15.11.2014
+01.01.2017
 
 11.11.2008
 18.05.2010
@@ -241,6 +242,7 @@ Entrée en vigueur
 15.05.2014
 01.05.2016
 15.11.2014
+01.01.2017
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -274,3 +276,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 4/1d, 4/1e, 6/2)
 27. n.t. : 1/1
 28. n.t. : rectification selon 7C/1, B 2 05 (1/4, 4/1 phr. 1)
+29. n.t. : rectification selon 7C/1, B 2 05 (7/2)
