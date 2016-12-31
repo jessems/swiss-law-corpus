@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "173.050"
-title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der kantonalen Gerichte"
+title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder des Kantons- und des Verwaltungsgerichts"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51468/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51471/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9761"
 format: "pdf"
 ---
@@ -12,8 +12,9 @@ format: "pdf"
 173.050
 
 Legge sugli stipendi e la previdenza professionale dei
-membri dei Tribunali cantonali (LSPT)
-del 19 ottobre 2006 (stato 1 gennaio 2009)
+membri del Tribunale cantonale e del Tribunale
+amministrativo * (LSPT)
+del 19 ottobre 2006 (stato 1 gennaio 2017)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2);
@@ -44,7 +45,6 @@ Stipendio in caso di impedimento al lavoro
 Lo stipendio in caso di impedimento al lavoro, in particolare in seguito a malattia,
 infortunio professionale e non professionale, nonché durante la gravidanza e dopo il
 parto si conforma alle disposizioni della legislazione cantonale sul personale.
-
 1)
 2)
 3)
@@ -151,6 +151,7 @@ Decisione
 19.10.2006
 19.10.2006
 19.10.2006
+02.02.2016
 
 4
 
@@ -166,6 +167,7 @@ Entrata in vigore
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2017
 
 Elemento
 atto normativo
@@ -179,6 +181,7 @@ Art. 11
 Art. 12
 Art. 13
 Art. 14
+titolo dell'atto normativo
 
 Cambiamento
 prima versione
@@ -192,15 +195,17 @@ abrogazione
 abrogazione
 abrogazione
 abrogazione
+modifica
 
 Rimando AGS
--
+2016-001
 
 173.050
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+titolo dell'atto normativo
 Art. 1 cpv. 1
 Art. 5 cpv. 1
 Art. 7
@@ -214,6 +219,7 @@ Art. 14
 
 Decisione
 19.10.2006
+02.02.2016
 19.10.2006
 19.10.2006
 19.10.2006
@@ -227,6 +233,7 @@ Decisione
 
 Entrata in vigore
 01.01.2007
+01.01.2017
 01.01.2009
 01.01.2009
 01.01.2009
@@ -242,6 +249,7 @@ Cambiamento
 prima versione
 modifica
 modifica
+modifica
 abrogazione
 abrogazione
 abrogazione
@@ -252,6 +260,7 @@ abrogazione
 abrogazione
 
 Rimando AGS
+2016-001
 -
 
 5
