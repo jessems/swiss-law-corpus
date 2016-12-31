@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/71184/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/71187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -166,34 +166,36 @@ Meldepflicht,
 4
 
 § 6 17)
-Personen, welche innert 30 Tagen nach Versand der Mahnung
+1 Personen, welche innert 30 Tagen nach Versand der Mahnung
 gemäss § 5 Abs. 2 die einverlangten Unterlagen nicht beibringen,
 werden umgehend einem Versicherer zugewiesen.
 2 In besonderen Fällen, insbesondere wenn offensichtlich kein genügender Versicherungsschutz vorhanden ist und keine Anstrengungen der Betroffenen zur Beseitigung des Mangels erkennbar
 sind, kann eine vorzeitige Zuweisung zu einem Versicherer vorgenommen werden.
-1
-
 § 7 17)
 1 Personen, die von der Versicherungspflicht in der Schweiz befreit
 werden möchten, reichen bei der AHV-Ausgleichkasse ein entsprechendes Gesuch mit allen erforderlichen Unterlagen ein.
 Rentnerinnen und Rentner nach § 5 Abs. 5 reichen das Gesuch
 bei der Gemeinsamen Einrichtung ein.
-2 Die AHV-Ausgleichskasse entscheidet über die eingegangenen
+2
+Die AHV-Ausgleichskasse entscheidet über die eingegangenen
 Gesuche im Rahmen der bundesrechtlichen Vorgaben unter Mitteilung an die Gesuchsteller und an die Gemeinde, in welcher sie
 wohnen.
 3 Das Gesuch ist auf dem offiziellen Formular zu stellen, welches
 bei der Gemeinde oder bei der AHV-Ausgleichskasse erhältlich ist.
 § 8
 1 Personen, deren Gesuch abgewiesen wurde, haben der Gemeinde innert 60 Tage nach Erhalt des Verfügung einen Versicherungsnachweis einzureichen.
-2 Im Falle eines Rechtsmittelverfahrens ist der Versicherungsnachweis innert 30 Tagen ab dem Erwachsen des Entscheides in
+2
+Im Falle eines Rechtsmittelverfahrens ist der Versicherungsnachweis innert 30 Tagen ab dem Erwachsen des Entscheides in
 Rechtskraft einzureichen.
-3 Im Säumnisfall verfährt die Gemeinde im Sinne von § 5 Abs. 2
+3
+Im Säumnisfall verfährt die Gemeinde im Sinne von § 5 Abs. 2
 und § 6.
 § 9
 1 Von der Versicherungspflicht befreite Personen sind zur umgehenden Meldung an die Stelle, welche die Befreiung verfügt hat,
 verpflichtet, wenn kein gleichwertiger Versicherungsschutz bei einem ausländischen Versicherer mehr besteht oder wenn andere
 Voraussetzungen für die Befreiung von der Versicherungspflicht
 dahinfallen. 17)
+
 Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
@@ -303,17 +305,16 @@ die betroffenen Personen. 22)
 3 Personen, die während des Jahres den Anspruch auf Ergänzungsleistungen verlieren, können einen Anspruch auf Prämienverbilligungsbeiträge bis zum 31. Dezember des gleichen Jahres
 geltend machen. Die bei der Berechnung der Ergänzungsleistungen bereits berücksichtigten Beiträge werden bei der Berechnung
 der Prämienverbilligungsbeiträge angerechnet.
-4
-… 33)
+4 … 33)
 § 21
-1
-Bei Personen, die an der Quelle besteuert werden, wird das an- Quellensteuer,
+1 Bei Personen, die an der Quelle besteuert werden, wird das an- Quellensteuer,
 rechenbare Einkommen aufgrund von 75 Prozent des der Quellen- Beitragsberechtigung
 steuer zugrundeliegenden Einkommens zuzüglich 10 Prozent des
 steuerpflichtigen Vermögens berechnet.
 2 In der Regel ist das Einkommen massgebend, welches im zweiten dem Zahlungsjahr vorangehenden Jahr erzielt wurde. In besonderen Fällen kann auf das Einkommen des Vorjahres oder das
 zu erwartende Einkommen des laufenden Jahres abgestellt werden. 29)
-3 Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten
+3
+Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten
 (Saisonniers), werden die Beiträge anteilsmässig ausbezahlt. 7)
 § 21bis 16)
 Anspruchsberechtigte Personen, die in einem Mitgliedstaat der EG-Bewohner,
@@ -427,6 +428,7 @@ berechtigung
 a) Leistungserbringer mit einer KVG-Zulassung;
 auf die Liste
 b) die für die Sozialhilfe zuständigen Stellen der Schaffhauser
+Gemeinden.
 Schaffhauser Rechtsbuch 1997
 
 1/2014
@@ -437,10 +439,9 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-Gemeinden.
+2
 Die Zugriffsberechtigten sind betreffend die aus der Liste bezogenen Daten verantwortlich für die Einhaltung des Berufs- beziehungsweise Amtsgeheimnisses und der Vorschriften des Datenschutzgesetzes. Bei Missbrauch kann die AHV-Ausgleichskasse
 die Zugriffsberechtigung sperren. Vorbehalten bleibt die strafrechtliche Verfolgung nach Art. 320 StGB 2).
-2
 
 Abfrage
 
@@ -507,7 +508,7 @@ Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlu
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 11
 
@@ -518,62 +519,57 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung im
-Jahre 2016 38)
-1.
-
-Berechnungsgrundlagen, ordentliches
+Jahre 2017 38)
+1. Berechnungsgrundlagen, ordentliches
 Verfahren
-
-Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
+1 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien)
 werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1990 und älter
-Fr. 4‘355
-b) Personen der Jahrgänge 1991 - 1997
-Fr. 3’519
-c) Kinder (Jahrgänge 1998 und jünger)
-Fr. 1'010
-2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1990 und älter
-Fr. 4'049
-b) Personen der Jahrgänge 1991 - 1997
-Fr. 3‘231
-c) Kinder (Jahrgänge 1998 und jünger)
-Fr. 928
-3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
-§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2016 verfügbar
+a) Personen der Jahrgänge 1991 und älter
+Fr. 4‘539
+b) Personen der Jahrgänge 1992 - 1998
+Fr. 3’735
+c) Kinder (Jahrgänge 1999 und jünger)
+Fr. 1'061
+2 Für Personen mit Wohnsitz in der Prämienregion 2
+(übrige Gemeinden) gelten folgende Richtprämien:
+a) Personen der Jahrgänge 1991 und älter
+Fr. 4'192
+b) Personen der Jahrgänge 1992 - 1998
+Fr. 3‘411
+c) Kinder (Jahrgänge 1999 und jünger)
+Fr. 969
+3
+Zur Bestimmung des anrechenbaren Einkommens im Sinne von
+§ 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2017 verfügbar
 sind.
+
+2. Versand Antragsformulare
 1
-
-2.
-
-Versand Antragsformulare
-
 Antragsformulare sind durch die AHV-Ausgleichskasse in der
 Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12
 des Dekrets über den Vollzug des Krankenversicherungsgesetzes
 die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1990 und älter
-Fr. 28'370
-b) Alleinstehende Jahrgang 1991 bis 1995
-Fr. 22'795
+a) Alleinstehende Jahrgang 1991 und älter
+Fr. 29'600
+b) Alleinstehende Jahrgang 1992 bis 1996
+Fr. 24'240
 c) Verheiratete (gemeinsam besteuert)
-Fr. 57'400
-d) Zuschlag pro Kind Jahrgang 1998 und jünger
-Fr. 6'735
-e) Zuschlag pro Kind Jahrgang 1996 / 1997
-Fr. 23‘460
+Fr. 59'850
+d) Zuschlag pro Kind Jahrgang 1999 und jünger
+Fr. 7'075
+e) Zuschlag pro Kind Jahrgang 1997 / 1998
+Fr. 24'900
 2 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1990 und älter
-Fr. 26‘330
-b) Alleinstehende Jahrgang 1991 bis 1995
-Fr. 20‘875
+a) Alleinstehende Jahrgang 1991 und älter
+Fr. 27'285
+b) Alleinstehende Jahrgang 1992 bis 1996
+Fr. 22'080
 c) Verheiratete (gemeinsam besteuert)
-Fr. 53'320
-d) Zuschlag pro Kind Jahrgang 1998 und jünger
-Fr. 6‘190
-e) Zuschlag pro Kind Jahrgang 1996 / 1997
-Fr. 21'540
-1
+Fr. 55'235
+d) Zuschlag pro Kind Jahrgang 1999 und jünger
+Fr. 6'460
+e) Zuschlag pro Kind Jahrgang 1997 / 1998
+Fr. 22'740
 
 12
 
@@ -581,17 +577,14 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-3.
-
 832.111
 
-Fristen
-
+3. Fristen
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2016;
-b) ordentliche Frist zur Einreichung der Anträge: 30. April 2016;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2017;
+b) ordentliche Frist zur Einreichung der Anträge: 30. April 2017;
 c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. Juni 2016.
+15. Juni 2017.
 
 Fussnoten:
 1) SHR 832.110.
@@ -630,7 +623,7 @@ am 1. Januar 2008 (Amtsblatt 2007, S. 1929, 2008, S. 84).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 13
 
@@ -652,8 +645,8 @@ am 1. Juni 2012 (Amtsblatt 2012, S. 745).
 am 1. Januar 2014 (Amtsblatt 2013, S. 1866).
 37) Aufgehoben durch RRB vom 10. Dezember 2013, in Kraft getreten
 am 1. Januar 2014 (Amtsblatt 2013, S. 1866).
-38) Fassung gemäss RRB vom 10. November 2015, in Kraft getreten
-am 1. Januar 2016 (Amtsblatt 2015, S. 1577).
+38) Fassung gemäss RRB vom 25. Oktober 2016, in Kraft getreten am
+1. Januar 2017 (Amtsblatt 2016, S. 1711).
 
 14
 
