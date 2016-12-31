@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.111"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2015-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/2139/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/2339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/100"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getr
 
 (Gastgewerbeverordnung, GGV)
 
-Vom 25.03.1998 (Stand 01.09.2015)
+Vom 25.03.1998 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat prüft den eingereichten aargauischen Fähigkeitsausweis auf die Gültigkeit.
 
-<sup>2</sup> Er übermittelt nichtaargauische Fähigkeitsausweise dem Departement Volkswirtschaft und Inneres zur Durchführung des Anerkennungsverfahrens. \*
+<sup>2</sup> Er übermittelt nichtaargauische Fähigkeitsausweise dem Departement Gesundheit und Soziales (DGS) zur Durchführung des Anerkennungsverfahrens. \*
 
 ## 1.4. Aargauischer Fähigkeitsausweis
 
@@ -89,7 +89,7 @@ beschliesst:
 
 ###### § 9 Wirteprüfungskommission
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres wählt eine kantonale Wirteprüfungskommission, die sich aus einer Präsidentin oder einem Präsidenten sowie den erforderlichen Fachpersonen zusammensetzt. \*
+<sup>1</sup> Das DGS wählt eine kantonale Wirteprüfungskommission, die sich aus einer Präsidentin oder einem Präsidenten sowie den erforderlichen Fachpersonen zusammensetzt. \*
 
 <sup>2</sup> Die Wirteprüfungskommission bestimmt die Termine sowie den Ablauf der Prüfungen.
 
@@ -97,7 +97,7 @@ beschliesst:
 
 <sup>1</sup> Zur Wirtefachprüfung wird zugelassen, wer eine praktische Tätigkeit von mindestens sechs Monaten nachweist, bei der die erforderlichen praktischen Kenntnisse über die Hygiene erworben werden konnten.
 
-<sup>2</sup> Über die Zulassung zur Wirtefachprüfung entscheidet das Departement Volkswirtschaft und Inneres. \*
+<sup>2</sup> Über die Zulassung zur Wirtefachprüfung entscheidet das DGS. \*
 
 <sup>3</sup> Nach dem Zulassungsentscheid ist die Prüfungsgebühr zu entrichten.
 
@@ -150,7 +150,7 @@ beschliesst:
 
 ###### § 18 Zuständigkeit und Verfahren
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres ist zuständig für die Anerkennung von Fähigkeitsausweisen. \*
+<sup>1</sup> Das DGS ist zuständig für die Anerkennung von Fähigkeitsausweisen. \*
 
 <sup>2</sup> Der Entscheid wird der ausweistragenden Person schriftlich eröffnet.
 
@@ -182,7 +182,7 @@ beschliesst:
 
 <sup>1</sup> Die Bewilligung für den Kleinhandel mit Spirituosen lautet auf die für die Betriebsführung verantwortliche natürliche Person.
 
-<sup>2</sup> Die Bewilligung wird durch das Departement Volkswirtschaft und Inneres erteilt. \*
+<sup>2</sup> Die Bewilligung wird durch das DGS erteilt. \*
 
 # 4. Abgaben
 
@@ -198,9 +198,9 @@ beschliesst:
 
 ###### § 24 Alkoholabgabe
 
-<sup>1</sup> Die Inhaber und Inhaberinnen einer Bewilligung für den Kleinhandel mit Spirituosen sind verpflichtet, die zur Festlegung der Alkoholabgabe erforderlichen Umsatzzahlen dem Departement Volkswirtschaft und Inneres mitzuteilen. \*
+<sup>1</sup> Die Inhaberinnen und Inhaber einer Bewilligung für den Kleinhandel mit Spirituosen sind verpflichtet, die zur Festlegung der Alkoholabgabe erforderlichen Umsatzzahlen dem DGS mitzuteilen. \*
 
-<sup>2</sup> Die Festsetzung der jährlich zu entrichtenden Alkoholabgabe erfolgt alle vier Jahre durch Verfügung des Departements Volkswirtschaft und Inneres auf Grund des Umsatzes im vorletzten Jahr der vergangenen Veranlagungsperiode. \*
+<sup>2</sup> Die Festsetzung der jährlich zu entrichtenden Alkoholabgabe erfolgt alle vier Jahre durch Verfügung des DGS auf Grund des Umsatzes im vorletzten Jahr der vergangenen Veranlagungsperiode. \*
 
 <sup>3</sup> Bei Aufnahme der Wirte- oder Verkaufstätigkeit während einer Veranlagungsperiode wird die Alkoholabgabe bis zur nächsten ordentlichen Veranlagung nach Ermessen festgesetzt.
 
@@ -241,9 +241,7 @@ beschliesst:
 
 *Text im betreffenden Erlass eingefügt.*
 
-###### § 28 \* Übergangsbestimmung
-
-<sup>1</sup> Für bestehende Bewilligungen, die zum Verkauf oder Ausschank von Spirituosen berechtigen, stellt das Departement Volkswirtschaft und Inneres bei Bedarf, spätestens aber bei Ablauf der Gültigkeit, ohne Kostenfolge neue Dokumente aus.
+###### § 28 \* …
 
 ###### § 29 Publikation; Inkrafttreten
 
@@ -278,6 +276,14 @@ Pfirter
 | 10.08.2005 | 01.09.2005 | § 28 | totalrevidiert | 2005 S. 462 |
 | 01.07.2015 | 01.09.2015 | § 23 Abs. 1, lit. d) | geändert | 2015/4-03 |
 | 01.07.2015 | 01.09.2015 | § 24a | eingefügt | 2015/4-03 |
+| 02.11.2016 | 01.01.2017 | § 7 Abs. 2 | geändert | 2016/7-39 |
+| 02.11.2016 | 01.01.2017 | § 9 Abs. 1 | geändert | 2016/7-39 |
+| 02.11.2016 | 01.01.2017 | § 10 Abs. 2 | geändert | 2016/7-39 |
+| 02.11.2016 | 01.01.2017 | § 18 Abs. 1 | geändert | 2016/7-39 |
+| 02.11.2016 | 01.01.2017 | § 22 Abs. 2 | geändert | 2016/7-39 |
+| 02.11.2016 | 01.01.2017 | § 24 Abs. 1 | geändert | 2016/7-39 |
+| 02.11.2016 | 01.01.2017 | § 24 Abs. 2 | geändert | 2016/7-39 |
+| 02.11.2016 | 01.01.2017 | § 28 | aufgehoben | 2016/7-39 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -285,15 +291,23 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 25.03.1998 | 01.05.1998 | Erstfassung | 1998 S. 111 |
 | § 7 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 7 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 9 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 9 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 10 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 10 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 18 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 18 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 22 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 22 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 23 Abs. 1, lit. d) | 01.07.2015 | 01.09.2015 | geändert | 2015/4-03 |
 | § 24 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 24 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 24 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 24 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 24a | 01.07.2015 | 01.09.2015 | eingefügt | 2015/4-03 |
 | § 28 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 462 |
+| § 28 | 02.11.2016 | 01.01.2017 | aufgehoben | 2016/7-39 |
 
 [^1]: SAR 970.100
 [^2]: AGS Bd. 9 S. 314; aufgehoben (AGS 2000 S. 307)
