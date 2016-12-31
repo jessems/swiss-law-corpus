@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.112"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/6429/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/6432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1719"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug der eidgenössischen
 Epidemiengesetzgebung (VV EpiG)
-Vom 28. Oktober 2015 (Stand 1. Januar 2016)
+Vom 28. Oktober 2015 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 102
@@ -31,8 +31,7 @@ Vollzugsorgane
 Die Kantonsärztin oder der Kantonsarzt ist unter Aufsicht des Departements Gesundheit und Soziales (DGS) mit dem Vollzug beauftragt.
 2
 Sie oder er wird unterstützt durch
-a)
-die Amtsärztinnen und -ärzte,
+a) * die Infektionsärztinnen und -ärzte,
 b)
 die Kantonsapothekerin oder den Kantonsapotheker,
 c)
@@ -122,3 +121,43 @@ Staatsschreiber
 Grünenfelder
 
 3
+
+320.112
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+02.11.2016
+
+4
+
+Inkrafttreten
+01.01.2017
+
+Element
+§ 2 Abs. 2, lit. a)
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2016/7-37
+
+320.112
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 2 Abs. 2, lit. a)
+
+Beschluss
+02.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2016/7-37
+
+5
