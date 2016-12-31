@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.11"
 title: "Gesetz über den Spitalverbund Appenzell Ausserrhoden"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/812.11/versions/1044/show_as_json"
+version: "2017-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/812.11/versions/1162/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1928"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Spitalverbund Appenzell Ausserrhoden
 
 (Spitalverbundgesetz; SVARG)
 
-vom 19.09.2011 (Stand 01.01.2016)
+vom 19.09.2011 (Stand 01.01.2017)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -77,7 +77,7 @@ beschliesst:
 - f) verabschiedet zuhanden des Regierungsrates Anträge für den Voranschlag und besondere Kredite des Kantons sowie den Geschäftsbericht, die Jahresrechnung und den Revisionsbericht;
 - g) erlässt ein Finanzreglement, das namentlich die Ausgabenkompetenzen, die Grundzüge des Rechnungswesens und das interne Controlling bestimmt;
 - h) erlässt eine Tarifordnung für ambulante und zusätzliche stationäre Leistungen;
-- i) regelt die privatärztlichen Tätigkeiten und die Benützung der Einrichtungen des SVAR für diese Tätigkeiten;
+- i) \* regelt die Rahmenbedingungen für die Belegärzteschaft;
 - j) beaufsichtigt die Geschäftsleitung;
 - k) beurteilt das Konzept für Errichtung, Erneuerung und Unterhalt der Bauten und technischen Einrichtungen unter Kenntnisgabe an den Regierungsrat;
 - l) gewährleistet die interne Kontrolle sowie das Qualitätsmanagement des SVAR;
@@ -87,7 +87,9 @@ beschliesst:
 - p) stellt den Betrieb in ausserordentlichen Lagen sicher;
 - q) behandelt weitere grundlegende Aufgaben des SVAR;
 - r) genehmigt das Personalleitbild sowie das Personalreglement;
-- s) erlässt ein Reglement für die Personalkommission.
+- s) erlässt ein Reglement für die Personalkommission;
+- t) \* ernennt eine eigenständige Funktionsbewertungskommission und erlässt deren Reglement;
+- u) \* informiert die Vertretung der Angestellten frühzeitig und umfassend über beabsichtigte Entscheide, hört sie an und gewährt ihr sowie den Personalverbänden das Recht, sich vernehmen zu lassen.
 
 ###### Art. 7 Geschäftsleitung a) Aufgaben
 
@@ -140,7 +142,7 @@ beschliesst:
 - c) schliesst den Rahmenvertrag des Kantons mit dem SVAR ab;
 - d) stellt zuhanden des Kantonsrates Anträge für den Voranschlag und besondere Kredite des Kantons und bringt dem Kantonsrat den Geschäftsbericht sowie die Jahresrechnung zur Kenntnis;
 - e) genehmigt das Finanzreglement und nimmt von der mehrjährigen Aufgaben- und Finanzplanung des SVAR Kenntnis;
-- f) erlässt eine Verordnung über die besondere Honorierung der Ärzteschaft sowie über besondere Besoldungen von spezialisierten Angestellten;
+- f) \* genehmigt die vom Verwaltungsrat erlassenen Ausführungsvorschriften zum Personalgesetz und zur Besoldungsverordnung;
 - g) genehmigt Beschlüsse des Verwaltungsrates über die Verselbständigung oder die Veräusserung einzelner Betriebsbereiche oder über die Beteiligung an oder die Übernahme von anderen Unternehmen;
 - h) schliesst für den SVAR auf Antrag des Verwaltungsrates Vereinbarungen mit anderen Kantonen über die Übernahme und Abgeltung von Spitalleistungen ab.
 
@@ -152,25 +154,23 @@ beschliesst:
 
 <sup>2</sup> Es beaufsichtigt zuhanden des Regierungsrates die Aufgabenerfüllung des SVAR, insbesondere bezüglich Wirksamkeit, Wirtschaftlichkeit und Rechtmässigkeit der Tätigkeiten des SVAR.
 
-<sup>3</sup> Es genehmigt gemäss Art. 7 Abs. 4 des Personalgesetzes[^5] das Reglement über die Personalkommission.
+<sup>3</sup> … \*
 
 # (III.) III. Personal
 
 ###### Art. 14 Massgebliches Personalrecht
 
-<sup>1</sup> Die Arbeitsverhältnisse im SVAR bestimmen sich nach dem kantonalen Personalrecht.
+<sup>1</sup> Die Arbeitsverhältnisse im SVAR bestimmen sich nach dem Personalgesetz und der Besoldungsverordnung. Der Verwaltungsrat erlässt die Ausführungsbestimmungen dazu. \*
 
-<sup>2</sup> Der Regierungsrat kann, unter Berücksichtigung des Personalgesetzes[^6], für die Entschädigung von Inkonvenienzen, Überzeit und Spesen sowie für den Pikett-, Präsenz-, Nacht- und Wochenenddienst und weitere ausserordentliche Arbeitszeiten auf Antrag des Verwaltungsrates besondere Bestimmungen erlassen, soweit diese aus medizinischen oder betrieblichen Gründen notwendig sind.
+<sup>2</sup> Für die Besoldung der Ärzteschaft, der Geschäftsleitung und spezialisierter Angestellter kann der Verwaltungsrat eine von der Besoldungsverordnung abweichende Entlöhnung festlegen. \*
 
-###### Art. 15 Besondere Verträge
+<sup>3</sup> Der Verwaltungsrat regelt die personalrechtlichen Zuständigkeiten und Aufgaben. \*
 
-<sup>1</sup> Der Verwaltungsrat kann mit Ärztinnen und Ärzten und anderen spezialisierten Angestellten besondere Verträge abschliessen, namentlich wenn auf dem Arbeitsmarkt zu den Bedingungen des kantonalen Personalrechts keine entsprechenden Mitarbeitenden gefunden werden können.
-
-<sup>2</sup> Der Regierungsrat erlässt durch Verordnung nähere Bestimmungen.
+###### Art. 15 \* …
 
 ###### Art. 16 Berufliche Vorsorge
 
-<sup>1</sup> Die Angestellten des SVAR sind bei der Pensionskasse von Appenzell Ausserrhoden gemäss dem Pensionskassenrecht[^7] versichert.
+<sup>1</sup> Die Angestellten des SVAR sind bei der Pensionskasse von Appenzell Ausserrhoden gemäss dem Pensionskassenrecht[^5] versichert.
 
 # (IV.) IV. Patientinnen und Patienten
 
@@ -198,7 +198,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton räumt dem SVAR auf allen Grundstücken der Spitäler Heiden und Herisau, soweit diese Grundstücke betriebsnotwendig sind, einschliesslich der mit diesen verbundenen selbständigen und dauernden Rechten, auf den Zeitpunkt der Verselbständigung des SVAR, ein Baurecht ein. Dieses ist selbständig und auf 60 Jahre befristet. Es kann von den Vertragsparteien verlängert werden.
 
-<sup>2</sup> Das Baurecht richtet sich nach den Grundsätzen der Art. 779–779l des ZGB[^8].
+<sup>2</sup> Das Baurecht richtet sich nach den Grundsätzen der Art. 779–779l des ZGB[^6].
 
 <sup>3</sup> Der Kanton überträgt im Baurecht dem SVAR alle Bauten der Spitäler Heiden und Herisau, die im Zeitpunkt der Verselbständigung Bestandteil der Grundstücke nach Abs. 1 sind, in Form einer Sacheinlage zu bedingtem Eigentum. Ausgenommen sind die geschützten Operationsstellen der Spitäler Heiden und Herisau.
 
@@ -247,7 +247,7 @@ beschliesst:
 
 ###### Art. 26 Leistungsentschädigungen
 
-<sup>1</sup> Die Leistungen des SVAR werden nach Massgabe des Bundesgesetzes über die Krankenversicherung[^9] entschädigt.
+<sup>1</sup> Die Leistungen des SVAR werden nach Massgabe des Bundesgesetzes über die Krankenversicherung[^7] entschädigt.
 
 <sup>2</sup> Patientinnen und Patienten, die über die Grundversicherung hinausgehende Leistungen beanspruchen, entrichten besondere Leistungsentschädigungen. Ergänzend kann ein ärztliches Zusatzhonorar in Rechnung gestellt werden.
 
@@ -255,7 +255,7 @@ beschliesst:
 
 ###### Art. 27 Rechnungsführung
 
-<sup>1</sup> Der SVAR führt seine Rechnungen entsprechend den Vorgaben der Bundesgesetzgebung über die Krankenversicherung, den Grundsätzen des Finanzhaushaltsgesetzes[^10], dem Finanzreglement und den im schweizerischen Spitalwesen üblichen Grundsätzen.
+<sup>1</sup> Der SVAR führt seine Rechnungen entsprechend den Vorgaben der Bundesgesetzgebung über die Krankenversicherung, den Grundsätzen des Finanzhaushaltsgesetzes[^8], dem Finanzreglement und den im schweizerischen Spitalwesen üblichen Grundsätzen.
 
 # (VII.) VII. Haftung
 
@@ -315,13 +315,13 @@ beschliesst:
 
 ###### Art. 33 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesundheitsgesetz vom 25. November 2007[^11] wird wie folgt geändert:[^12]
+<sup>1</sup> Das Gesundheitsgesetz vom 25. November 2007[^9] wird wie folgt geändert:[^10]
 
 ###### Art. 34 Referendum und Inkfraftreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^13]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^11]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^14]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^12]
 
 Lf. Nr. / Abl. 1199 / 2011, S. 1104
 
@@ -332,26 +332,42 @@ Lf. Nr. / Abl. 1199 / 2011, S. 1104
 | 19.09.2011 | 01.01.2012 | Erlass | Erstfassung | 1199 / 2011, S. 1104 |
 | 11.05.2015 | 01.01.2016 | Art. 13 | Titel geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 13 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 26.09.2016 | 01.01.2017 | Art. 6 Abs. 1, i) | geändert | 1317 / 2016, S. 1304 |
+| 26.09.2016 | 01.01.2017 | Art. 6 Abs. 1, t) | eingefügt | 1317 / 2016, S. 1304 |
+| 26.09.2016 | 01.01.2017 | Art. 6 Abs. 1, u) | eingefügt | 1317 / 2016, S. 1304 |
+| 26.09.2016 | 01.01.2017 | Art. 12 Abs. 1, f) | geändert | 1317 / 2016, S. 1304 |
+| 26.09.2016 | 01.01.2017 | Art. 13 Abs. 3 | aufgehoben | 1317 / 2016, S. 1304 |
+| 26.09.2016 | 01.01.2017 | Art. 14 Abs. 1 | geändert | 1317 / 2016, S. 1304 |
+| 26.09.2016 | 01.01.2017 | Art. 14 Abs. 2 | geändert | 1317 / 2016, S. 1304 |
+| 26.09.2016 | 01.01.2017 | Art. 14 Abs. 3 | eingefügt | 1317 / 2016, S. 1304 |
+| 26.09.2016 | 01.01.2017 | Art. 15 | aufgehoben | 1317 / 2016, S. 1304 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.09.2011 | 01.01.2012 | Erstfassung | 1199 / 2011, S. 1104 |
+| Art. 6 Abs. 1, i) | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 6 Abs. 1, t) | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
+| Art. 6 Abs. 1, u) | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
+| Art. 12 Abs. 1, f) | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 13 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
 | Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 3 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
+| Art. 14 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 14 Abs. 2 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 14 Abs. 3 | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
+| Art. 15 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
 
 [^1]: KV (bGS 111.1)
 [^2]: bGS 811.1
 [^3]: PG (bGS 142.21)
 [^4]: bGS 612.0
-[^5]: PG (bGS 142.21)
-[^6]: PG (bGS 142.21)
-[^7]: V über die Pensionskasse von Appenzell Ausserrhoden (bGS 142.213)
-[^8]: SR 210
-[^9]: KVG (SR 832.10)
-[^10]: bGS 612.0
-[^11]: bGS 811.1
-[^12]: Die Änderungen wurden in den betreffenden Erlass eingefügt.
-[^13]: Die Referendumsfrist ist am 22. November 2011 unbenützt abgelaufen (RRB vom 13. Dezember 2011; Abl. 2011, S. 1451).
-[^14]: 1. Januar 2012 (RRB vom 13. Dezember 2011; Abl. 2011, S. 1451).
+[^5]: V über die Pensionskasse von Appenzell Ausserrhoden (bGS 142.213)
+[^6]: SR 210
+[^7]: KVG (SR 832.10)
+[^8]: bGS 612.0
+[^9]: bGS 811.1
+[^10]: Die Änderungen wurden in den betreffenden Erlass eingefügt.
+[^11]: Die Referendumsfrist ist am 22. November 2011 unbenützt abgelaufen (RRB vom 13. Dezember 2011; Abl. 2011, S. 1451).
+[^12]: 1. Januar 2012 (RRB vom 13. Dezember 2011; Abl. 2011, S. 1451).
