@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/29505/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/29510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -207,11 +207,13 @@ suivantes :
 a) le Service de législation (SLeg) ;
 b) le Service d’achat du matériel et des imprimés (SAMI) ;
 c) les Archives de l’Etat (AEF).
-2 Lui est en outre rattachée administrativement l’Autorité cantonale de la
-transparence et de la protection des données (ATPrD).
-
+2 Lui sont en outre rattachés administrativement l’Autorité cantonale de la
+transparence et de la protection des données (ATPrD) ainsi que le
+médiateur ou la médiatrice cantonal-e.
 Art. 9
+
 Services centraux
+
 Sont des services centraux au sens de l’article 51 LOCEA les unités
 administratives suivantes :
 a) le Service de législation ;
@@ -222,8 +224,11 @@ e) le Service des bâtiments ;
 f) le Service d’achat du matériel et des imprimés ;
 g) les Archives de l’Etat.
 Art. 10
+
 Organigrammes
+
 1 Les organigrammes officiels des Directions du Conseil d’Etat et de la
+
 Chancellerie d’Etat figurent en annexe à la présente ordonnance.
 
 5
