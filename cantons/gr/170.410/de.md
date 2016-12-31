@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49908/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.410
 
 Personalverordnung (PV)
-Vom 12. Dezember 2006 (Stand 1. Januar 2015)
+Vom 12. Dezember 2006 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und auf das Gesetz über das
 Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden (Personalgesetz,
@@ -135,8 +135,7 @@ begründeten Fällen Ausnahmen von diesen Regelungen bewilligen. *
 4
 Die Anstellungsinstanz kann die vorverschobene Pensionierung gemäss Artikel 15 Absatz 2 PG1) anordnen. *
 5
-Über die vorzeitige Versetzung in den Ruhestand aus gesundheitlichen Gründen
-gemäss Artikel 16 PG entscheidet die Anstellungsinstanz nach Kenntnisnahme vom
+Über die vorzeitige Versetzung in den Ruhestand aus gesundheitlichen Gründen gemäss Artikel 16 PG entscheidet die Anstellungsinstanz nach Kenntnisnahme vom
 Entscheid der kantonalen IV-Stelle. *
 Art. 8
 Aufhebung einer Stelle
@@ -677,43 +676,29 @@ privaten UVG-Versicherten übersteigt. *
 Erwächst aus der Lohnzahlung während der Krankheit oder des Unfalls und aus
 allfälligen Versicherungsleistungen ein finanzieller Vorteil, ist der Lohn entsprechend zu kürzen.
 3
-Ist der Unfall auf grobes Verschulden der Mitarbeiterin oder des Mitarbeiters
-zurückzuführen, entscheidet das Departement auf Antrag des PA über eine Lohnkür zung.
+Ist der Unfall auf grobes Verschulden der Mitarbeiterin oder des Mitarbeiters zu rückzuführen, entscheidet das Departement auf Antrag des PA über eine Lohnkür zung.
 Art. 43
-Urlaub während der Schwangerschaft und nach der Niederkunft
+Lohnzahlung während der Schwangerschaft *
 1
-Die Mitarbeiterin hat den Bezug des bezahlten Schwangerschafts- und Mutterschaftsurlaubs gemäss Artikel 38 PG1) rechtzeitig mit einer ärztlichen Bestätigung
-über den voraussichtlichen Geburtstermin der Dienststelle zuhanden des PA zu melden.
+Bei Arbeitsunfähigkeit infolge Schwangerschaft gelten Artikel 38 und Artikel 39 Absatz 3 Satz 2 sinngemäss. *
 2
-Fällt die Geburt nicht mit dem prognostizierten Termin zusammen, kann der nicht
-konsumierte Schwangerschaftsurlaub bei früherer Geburt nicht nachbezogen werden. Die bei späterer Geburt über den zweiwöchigen Schwangerschaftsurlaub hinaus
-gehende Zeit wird wie im Krankheitsfall bezahlt.
+…*
 3
-Bei schwankendem Arbeitsumfang ist für die Berechnung des Durchschnittslohnes
-der in den neun Monaten vor der Geburt bezogene Lohn massgebend.
+…*
 4
-Die Lohnzahlung während des Mutterschaftsurlaubs wird für den Teil, der in die
-Ferien fällt, nicht reduziert.
-
-1)
-
-BR 170.400
-
-13
-
-170.410
+…*
 5
-
-Sprechen keine schwerwiegenden betrieblichen Gründe dagegen, gewährt die
-Dienststelle anschliessend an den bezahlten Mutterschaftsurlaub einen unbezahlten
-Urlaub, wenn die Mitarbeiterin dies beantragt und das Arbeitsverhältnis nach der
-Niederkunft fortgesetzt wird.
+…*
 6
-Die Mitarbeiterin kann das Arbeitsverhältnis bis spätestens zehn Tage nach der Geburt auf das Ende des Mutterschaftsurlaubs künden.
+…*
 Art. 44
 Pensionskasse, Aufteilung der Beiträge
 1
 Die Pensionskassenbeiträge werden in Abhängigkeit zum Alter zwischen Mitarbeitenden und der kantonalen Verwaltung wie folgt aufgeteilt: *
+
+13
+
+170.410
 BVG-Alter
 (Mann/Frau)
 
@@ -811,9 +796,6 @@ Todesfallkapital
 Beim Tod einer versicherten Mitarbeiterin oder eines versicherten Mitarbeiters
 während des Arbeitsverhältnisses erhalten die gemäss Pensionskassengesetz anspruchsberechtigten hinterbliebenen Personen ein einmaliges Todesfallkapital von
 25 000 Franken. Die Prämie für diese Versicherung trägt der Kanton.
-14
-
-170.410
 Art. 45
 Abgangsentschädigung
 1
@@ -825,7 +807,16 @@ b)
 mindestens 20 Jahre beim Kanton tätig war und
 c)
 nicht oder gemäss Absatz 4 nicht genügend pensionsversichert ist.
+
+1)
+
+14
+
+BR 170.400
+
+170.410
 2
+
 Die Abgangsentschädigung wird wie folgt festgesetzt: (Dienstjahre / Alter, Abgangsentschädigung in Monatslöhnen)
 DJ
 
@@ -1227,19 +1218,13 @@ Lohndurchschnitt der letzten zwei Jahre vor dem Austritt.
 4
 Ist die Mitarbeiterin oder der Mitarbeiter pensionsversichert, aber unterschreiten
 die vom Kanton gesamthaft geleisteten Prämien an die Pensionskasse die Abgangsentschädigung gemäss Absatz 2, ist die Differenz geschuldet.
-
-1)
-
-BR 170.400
+5
+Wird ein Arbeitsverhältnis wegen schuldhaften Verhaltens einer Mitarbeiterin oder
+eines Mitarbeiters aufgelöst, wird der Anspruch gemäss Absatz 2 auf die Hälfte reduziert.
 
 15
 
 170.410
-5
-
-Wird ein Arbeitsverhältnis wegen schuldhaften Verhaltens einer Mitarbeiterin oder
-eines Mitarbeiters aufgelöst, wird der Anspruch gemäss Absatz 2 auf die Hälfte reduziert.
-
 3.5. WEITERE RECHTE
 Art. 46
 Ferienanspruch bei Stundenlohn
@@ -1262,26 +1247,31 @@ c)
 Als Bruttolohn gelten alle Lohnbezüge mit Ausnahme des 13. Monatslohnes und
 der Dienstalterszulage gemäss Artikel 42 Absatz 2 PG1) .
 Art. 47
-Ausgleich von Krankheits- oder Unfalltagen während der Ferien
+Krankheit, Schwangerschaft oder Unfall während der Ferien *
 1
-Ferientage, die durch Krankheit oder Unfall beeinträchtigt werden, dürfen nachbezogen werden, wenn der Erholungszweck der Ferien dadurch vereitelt wird.
+Ferientage, die durch Krankheit, Schwangerschaft oder Unfall beeinträchtigt werden, dürfen nachbezogen werden, wenn der Erholungszweck der Ferien dadurch vereitelt wird. *
 2
 Der Ausgleich ist mit einem Arztzeugnis, das die Arbeitsunfähigkeit vom ersten
 Tag an bescheinigt, geltend zu machen.
 3
-Werden die Ferien während teilweiser krankheits- oder unfallbedingter Arbeitsunfähigkeit bezogen, zählen sie voll. Davon ausgenommen ist der Bezug einzelner Ferientage.
+Werden die Ferien während teilweiser krankheits-, schwangerschafts- oder unfallbedingter Arbeitsunfähigkeit bezogen, zählen sie voll. Davon ausgenommen ist der
+Bezug einzelner Ferientage. *
 4
 Diese Bestimmungen gelten nicht für Lehrpersonen an kantonalen Schulen.
 Art. 48
 Ferienkürzung infolge Arbeitsabwesenheit
 1
 Betragen die Arbeitsabwesenheiten wegen Krankheit, Unfalls, militärischen Beförderungsdienstes, Rekrutenschule oder Zivildienstes in einem Kalenderjahr gesamthaft mehr als acht Wochen, werden die Ferien um einen halben Tag für jede ganze
-Woche der darüber hinaus dauernden Abwesenheit gekürzt. Bezahlte Urlaube
-während der Schwangerschaft und nach der Niederkunft sowie Erholungsurlaube
-gemäss Artikel 40 fallen nicht darunter.
+Woche der darüber hinaus dauernden Abwesenheit gekürzt. *
 2
 Bei einem unbezahlten Urlaub sind die Ferien ab der dritten Woche der Arbeitsabwesenheit nach der gleichen Regel wie in Absatz 1 zu kürzen. Wenn der Kanton am
 unbezahlten Urlaub ein Interesse hat, kann eine Kürzung ab der neunten Woche erfolgen. Die Dienststelle entscheidet nach Anhören des PA.
+3
+Bei anderen Arbeitsabwesenheiten werden die Ferien in der Regel nicht gekürzt.
+Über Ausnahmen entscheidet die Dienststelle nach Anhören des PA.
+4
+Diese Bestimmungen gelten nicht für Lehrpersonen an kantonalen Schulen.
+
 1)
 
 16
@@ -1289,12 +1279,6 @@ unbezahlten Urlaub ein Interesse hat, kann eine Kürzung ab der neunten Woche er
 BR 170.400
 
 170.410
-3
-
-Bei anderen Arbeitsabwesenheiten werden die Ferien in der Regel nicht gekürzt.
-Über Ausnahmen entscheidet die Dienststelle nach Anhören des PA.
-4
-Diese Bestimmungen gelten nicht für Lehrpersonen an kantonalen Schulen.
 Art. 49
 Übertragung der Ferien
 1
@@ -1335,6 +1319,7 @@ der Lohn des Auszahlungsmonats massgebend.
 2
 Die Zulage an Mitarbeitende mit schwankendem Arbeitsumfang richtet sich in der
 Regel nach dem durchschnittlichen Monatsbezug der zwei Jahre, die dem Auszahlungsmonat vorausgegangen sind.
+
 1)
 
 BR 170.400
@@ -1356,6 +1341,30 @@ Der Wert des Geschenkes darf nach 5 Dienstjahren höchstens 100 Franken, nach 10
 Dienstjahren höchstens 200 Franken und nach 15 Dienstjahren höchstens 400 Franken betragen.
 3
 Die Departemente können diese Ansätze in besonderen Fällen angemessen erhöhen.
+Art. 54a *
+Mutterschaftsurlaub
+1
+Die Mitarbeiterin hat den Bezug des Mutterschaftsurlaubs möglichst frühzeitig mit
+einer ärztlichen Bestätigung über den voraussichtlichen Geburtstermin der Dienststelle zuhanden des PA zu melden.
+2
+Der Mutterschaftsurlaub beginnt am Tag der Geburt:
+a)
+wenn das Kind lebensfähig geboren wird; oder
+b)
+wenn die Schwangerschaft mindestens 23 Wochen gedauert hat.
+3
+Der Mutterschaftsurlaub wird auf Antrag aufgeschoben, wenn mit einem Arztzeugnis belegt wird, dass das Kind kurz nach der Geburt mindestens drei Wochen im
+Krankenhaus verbleiben muss. Der Mutterschaftsurlaub beginnt, wenn das Kind zur
+Mutter zurückkehrt oder stirbt. Während des Aufschubs wird der volle Lohn ausge richtet.
+4
+Bei schwankendem Arbeitsumfang ist für die Berechnung des Lohnes der in den
+zwölf Monaten vor der Geburt durchschnittlich bezogene Lohn massgebend.
+5
+Sprechen keine schwerwiegenden betrieblichen Gründe dagegen, gewährt die
+Dienststelle auf Antrag anschliessend an den bezahlten Mutterschaftsurlaub einen
+unbezahlten Urlaub.
+6
+Die Mitarbeiterin kann das Arbeitsverhältnis bis spätestens zehn Tage nach der Geburt auf Ende des Mutterschaftsurlaubs kündigen.
 Art. 55
 Unbezahlte Urlaube
 1
@@ -1363,7 +1372,12 @@ Die Dienststellen können den Mitarbeitenden bis zu zehn unbezahlte Urlaubstage
 pro Kalenderjahr bewilligen. Die Anzahl der bewilligten Tage ist einmal jährlich
 dem PA für den Lohnabzug zu melden. Längere unbezahlte Urlaube sind rechtzeitig
 vor dem Bezug dem PA mitzuteilen.
+
+18
+
+170.410
 2
+
 Bei unbezahlten Urlauben bis zu zehn Arbeitstagen übernehmen die Mitarbeitenden und der Kanton die Beiträge an die Pensionskasse. Bei einem Urlaub von mehr
 als zehn Arbeitstagen übernimmt die beurlaubte Person die Arbeitgeber- und Arbeitnehmerbeiträge.
 3
@@ -1377,8 +1391,7 @@ a)
 drei Tage für ihre Heirat;
 b)
 einen Tag für die Heirat eigener Kinder, Geschwister und Eltern;
-c)
-drei Tage für die Geburt eigener Kinder oder für die Adoption;
+c) * fünf Tage für die Geburt eigener Kinder oder für die Adoption;
 d)
 drei Tage beim Hinschied von Ehegatten, von eigenen Kindern, Eltern und
 Geschwistern;
@@ -1391,21 +1404,13 @@ unausweichlich mit der ordentlichen Arbeitszeit zusammen fallen und der Urlaub i
 unmittelbarem Zusammenhang mit dem Ereignis bezogen wird: *
 a)
 höchstens zwei Tage beim Hinschied von Schwiegereltern, Schwiegertöchtern, Schwiegersöhnen, Grosseltern und Enkelkindern;
-1)
-
-18
-
-BR 170.400
-
-170.410
 b)
-
 höchstens einen Tag beim Hinschied von Verschwägerten, Tanten, Onkeln,
 Nichten und Neffen. Beim Hinschied von Grosseltern, Tanten, Onkeln, Nichten und Neffen der Ehegattin oder des -gatten wird derselbe Urlaub gewährt;
 c)
 höchstens drei Tage für dienstlich befohlene Wohnortswechsel;
 d)
-höchstens zwei Tage in öffentlichen Angelegenheiten unter Vorbehalt von Artikel 57 PG1) und Artikel 61. Anspruch auf bezahlten Urlaub für Behördenbesuche und -vorladungen besteht nur, wenn diese im öffentlichen Interesse liegen;
+höchstens zwei Tage in öffentlichen Angelegenheiten unter Vorbehalt von Artikel 57 PG2) und Artikel 61. Anspruch auf bezahlten Urlaub für Behördenbesuche und -vorladungen besteht nur, wenn diese im öffentlichen Interesse liegen;
 e)
 höchstens fünf Tage für die Leiterausbildung in J+S, bei den Jungschützen
 und bei anderen Jugendorganisationen. Bei der Teilnahme als Kursleiterin
@@ -1419,11 +1424,22 @@ g)
 für die Dauer des obligatorischen Feuerwehrdienstes;
 h)
 für die Dauer der militärischen Rekrutierung und Inspektionen;
+
+1)
+2)
+
+BR 170.400
+BR 170.400
+
+19
+
+170.410
 i)
+
 höchstens drei Tage pro Fall bei Krankheit eigener Kinder oder pflegebedürftiger Personen, wenn die Hilfeleistung nicht von einer anderen Person wahr genommen werden kann;
 j) * gesamthaft einen halben Tag für die Stellensuche nach der Kündigung der
 Arbeitsstelle;
-k) * die für das Stillen oder Abpumpen von Milch im ersten Lebensjahr der eigenen Kinder erforderliche Zeit, maximal jedoch die Zeit gemäss Artikel 60 Absatz 2 der eidgenössischen Verordnung 1 zum Arbeitsgesetz2).
+k) * die für das Stillen oder Abpumpen von Milch im ersten Lebensjahr der eigenen Kinder erforderliche Zeit, maximal jedoch die Zeit gemäss Artikel 60 Absatz 2 der eidgenössischen Verordnung 1 zum Arbeitsgesetz1).
 3
 Die Bestimmungen gemäss den Absätzen 1 und 2 gelten sinngemäss auch für Mitarbeitende in eingetragener Partnerschaft und für Mitarbeitende in faktischer
 Lebensgemeinschaft.
@@ -1441,18 +1457,12 @@ Schutz der Gesundheit
 1
 Der Kanton trifft geeignete Massnahmen für die gesundheitliche Vorsorge und den
 Schutz der Mitarbeitenden gegen psychische und physische Belästigung am Arbeitsplatz, insbesondere gegen sexuelle Belästigung, Mobbing und Diskriminierung.
-
-1)
-2)
-
-BR 170.400
-SR 822.111
-
-19
-
-170.410
+1bis
+Während der ersten acht Wochen nach der Geburt gilt ein absolutes Beschäfti gungsverbot. Während der zweiten acht Wochen nach der Geburt kann die Mitarbeiterin mit ihrem Einverständnis mit Arbeiten von geringer zeitlicher, körperlicher
+oder anderweitiger Belastung beschäftigt werden, wenn ein dringendes Bedürfnis
+besteht. Der pro rata temporis darauf entfallende Lohn darf den Betrag nach Artikel 34d Absatz 1 der Verordnung über die Alters- und Hinterlassenenversicherung 2)
+nicht übersteigen. Die Mitarbeiterin kann ihr Einverständnis jederzeit zurückziehen. *
 2
-
 Mit einem Rehabilitations-Management wird die Erhaltung der Arbeitsfähigkeit sowie die rasche und erfolgreiche Wiedereingliederung der erkrankten oder verunfallten Person angestrebt.
 3
 Das PA kann im Auftrag der zuständigen Instanz Massnahmen zur Erhaltung der
@@ -1461,8 +1471,18 @@ Art. 57a *
 Kostenübernahme Rechtsbeistand
 1
 Das Departement entscheidet über die Kostenübernahme für einen Rechtsbeistand
-gemäss Artikel 47 PG2).
+gemäss Artikel 47 PG3).
+1)
+2)
+3)
 
+20
+
+SR 822.111
+SR 831.101
+BR 170.400
+
+170.410
 4. Pflichten der Mitarbeitenden
 Art. 58
 Allgemeine Dienstpflichten
@@ -1491,44 +1511,180 @@ die Regierung.
 Die Mitwirkung als Partei, Zeugin oder Zeuge sowie als Sachverständige oder
 Sachverständiger in einem Gerichtsverfahren bedarf der Ermächtigung des Departements, sofern eine Entbindung vom Amtsgeheimnis erforderlich ist. Die Ermächti gungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses.
 
-2)
+5. Verschiedene Bestimmungen
+Art. 60a *
 
-20
-
-BR 170.400
+Datenbearbeitung
+1. Führung und Inhalte von Personaldossiers und Personalakten
+1
+Das PA führt für jedes Arbeitsverhältnis zentral ein elektronisches Personaldossier
+und ein Personaldossier in Papierform.
+2
+In die elektronischen Personaldossiers werden insbesondere Unterlagen abgelegt,
+die erstellt wurden im Zusammenhang mit:
+a)
+Bewerbungen;
+b)
+Vertragsabschlüssen und -änderungen;
+c)
+Lohn und Versicherungen;
+d)
+Arbeitszeugnissen;
+e)
+Nebentätigkeiten;
+f)
+Aus- und Weiterbildungen;
+21
 
 170.410
-5. Verschiedene Bestimmungen
-Art. 61
-Öffentliche Nebenämter und Nebenbeschäftigungen
-1
-Das Gesuch um Bewilligung von Nebenämtern und Nebenbeschäftigungen ist
-grundsätzlich vor der Übernahme über den Dienstweg dem Departement einzureichen. Finden Nominationen statt, ist eine provisorische Bewilligung nach Möglichkeit vorher einzuholen.
-2
-Bewilligungspflichtig im Sinne von Artikel 57 Absatz 2 Litera a PG1) sind insbesondere:
-a)
-alle Tätigkeiten, die ganz oder teilweise in die ordentliche Arbeitszeit fallen;
-b)
-alle Tätigkeiten, die zu Interessenkollisionen führen können;
-c)
-die Ausübung öffentlicher Ämter, mit Ausnahme von Ämtern mit geringer Beanspruchung;
-d)
-Präsidien in bedeutenden regionalen, kantonalen oder schweizerischen Organisationen;
-e)
-Vorstandstätigkeiten in Organisationen von gesamtschweizerischer Bedeutung;
-f)
-Verwaltungsratsmandate;
 g)
-nebenamtliche Lehrtätigkeiten mit mehr als vier Lektionen pro Woche;
 h)
-bezahlte Nebenbeschäftigungen mit einem ausserdienstlichen wöchentlichen
-Zeitaufwand von mehr als zehn Stunden.
+
+persönlichen und beruflichen Qualifikationen unter Vorbehalt von Absatz 6;
+personal- und aufsichtsrechtlichen Auseinandersetzungen, Massnahmen, Verfahren und Entscheiden;
+i)
+Aus- und Übertritten.
+3
+In die Personaldossiers in Papierform werden zusätzlich folgende Dokumente im
+Original abgelegt:
+a)
+Arbeitsverträge;
+b)
+Weiterbildungsvereinbarungen;
+c)
+Darlehensverträge;
+d)
+Kündigungen von Mitarbeitenden;
+e)
+Aufhebungsverträge;
+f)
+personal- und aufsichtsrechtliche Verfügungen und Entscheide.
+4
+Nicht in die zentralen Personaldossiers abgelegt werden Unterlagen, die im Rahmen der Willensbildung im Hinblick auf aktuell oder absehbar zu fällende personalrechtliche Entscheide anfallen, wie interne Anträge, Entwürfe und Notizen sowie
+Mitberichte, Korrespondenz und Unterlagen aus internen oder externen Untersuchungen.
+5
+Die Dienststellen dürfen für ihre Mitarbeitenden Kopien von Dokumenten und Unterlagen nach den Absätzen 2 und 3 sowie Unterlagen nach Absatz 4 aufbewahren.
+6
+Die Mitarbeiterbeurteilungen nach Artikel 67 werden von den Dienststellen im Original aufbewahrt oder dem PA zur Ablage in das elektronische Personaldossier übergeben.
+Art. 60b *
+2. Fristen für die Aufbewahrung und Vernichtung von Personendaten
+1
+Die Daten von ehemaligen Mitarbeitenden werden nach dem Austritt während
+höchstens zehn Jahren aufbewahrt und anschliessend vernichtet.
+2
+Vorbehalten sind:
+a)
+gesetzliche Aufbewahrungspflichten, insbesondere aufgrund des Gesetzes
+über die Aktenführung und Archivierung und der zugehörigen Verordnung;
+b)
+Fälle, in denen eine drohende oder hängige personalrechtliche Streitigkeit eine
+längere Aufbewahrung erfordert.
+3
+Die Daten von Personen, die sich ohne Erfolg auf eine Stelle beworben haben,
+müssen zurückgegeben oder vernichtet werden. Mit Einwilligung der betroffenen
+Person können ihre Daten im Bewerberpool des PA während längstens sechs Monaten oder in den ständigen Wartelisten der Dienststellen auch länger aufbewahrt werden.
+4
+Für Spontan- oder Blindbewerbungen gilt Absatz 3 sinngemäss.
+Art. 60c *
+3. Verantwortlichkeiten
+1
+Die Dienststellen sind dafür verantwortlich, dass dem PA die in die zentralen Personaldossiers abzulegenden Unterlagen und Dokumente zur Verfügung stehen.
+
+22
+
+170.410
+2
+
+Das PA ist dafür verantwortlich, dass die von ihm betriebenen elektronischen Personalinformationssysteme und Personaldossiers und die Zugriffs- und Bearbeitungsrechte hinsichtlich der darin enthaltenen Personendaten nach Massgabe der datenschutzrechtlichen Vorgaben, insbesondere des Kantonalen Datenschutzgesetzes und
+der Verordnung über den Einsatz der Informatik in der Verwaltung Graubünden, eingerichtet und geführt werden.
+3
+Die beteiligten Instanzen sind gemeinsam dafür verantwortlich, dass datenschutzrechtliche Ansprüche nach ihrer Geltendmachung innert angemessener Frist erfüllt
+werden.
+4
+Wer Daten von Mitarbeitenden und Bewerbenden bearbeitet, hat die allgemeinen
+datenschutzrechtlichen Vorgaben, insbesondere das Kantonale Datenschutzgesetz
+und die Verordnung über den Einsatz der Informatik in der Verwaltung Graubünden
+zu beachten.
+Art. 61
+
+Öffentliche Nebenämter und Nebenbeschäftigungen
+1. Meldepflicht und -verfahren *
+1
+Öffentliche Nebenämter und Nebenbeschäftigungen sind der Dienststelle nach
+Möglichkeit vor der Kandidatur, Nomination, Übernahme oder Ausübung zu melden. *
+2
+Von der Meldepflicht ausgenommen sind Nebenbeschäftigungen, bei denen Interessenkonflikte mit der dienstlichen Stellung und Aufgabenverrichtung der Mitarbeitenden je einzeln sowie insgesamt ausgeschlossen sind. Als solche kommen namentlich Nebenbeschäftigungen in Freizeitvereinen in Frage. Im Zweifel sind Nebenbeschäftigungen zu melden. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+f) * …
+g) * …
+h) * …
+3
+…*
+4
+…*
+Art. 61a *
+2. Bewilligungspflicht und -verfahren
+1
+Bewilligungspflichtig sind die Übernahme und Ausübung von:
+a)
+öffentlichen Ämtern;
+b)
+Stiftungsrats- und Verwaltungsratsmandaten und vergleichbaren Funktionen;
+c)
+Tätigkeiten mit einem wöchentlichen Zeitaufwand von mehr als zehn Stunden, namentlich für Mitarbeitende mit einem Vollzeitpensum;
+d)
+Tätigkeiten, für deren Ausübung Urlaub beansprucht wird, namentlich für
+Mitarbeitende mit einem Vollzeitpensum;
+23
+
+170.410
+e)
+
+Tätigkeiten, bei denen Konflikte mit bedeutenden Interessen des Kantons
+nicht ausgeschlossen sind.
+2
+Im Hinblick auf eine Kandidatur oder eine Nomination kann vom Departement ein
+provisorischer Entscheid über die Bewilligungspflicht und die Bewilligungserteilung
+verlangt werden.
 3
 Werden mehrere einzeln nicht bewilligungspflichtige öffentliche Nebenämter oder
 Nebenbeschäftigungen ausgeübt oder bestehen Zweifel über die Bewilligungspflicht, hat das PA diese zu prüfen.
 4
-Über die Gewährung eines bezahlten Urlaubs und die Ablieferung allfälliger Gebühren und Entschädigungen entscheidet das Departement unter Berücksichtigung
-der Rahmenordnung der Regierung.
+Besteht eine Bewilligungspflicht, leitet die Dienststelle nach Rücksprache mit der
+Mitarbeiterin oder dem Mitarbeiter deren beziehungsweise dessen Meldungen nach
+Artikel 61 als Gesuch um Bewilligungserteilung an das Departement weiter. Die
+Mitarbeiterin oder der Mitarbeiter und die Dienststelle können begründete Anträge
+stellen.
+5
+Eine Bewilligung kann befristet oder mit Auflagen verbunden werden.
+Art. 61b *
+3. Bezahlter Urlaub, Vergütungen Dritter bei dienstlicher Delegation
+1
+Für die Ausübung eines öffentlichen Nebenamtes oder einer Nebenbeschäftigung
+werden unter Berücksichtigung der konkreten Umstände insbesondere folgende bezahlte Urlaube pro Kalenderjahr gewährt:
+a)
+bis zu fünf Tage:
+1.
+für ein Präsidium in einem Gemeinde-, Bürger-, Schul- oder Kirchgemeinderat,
+2.
+für eine Vorstandstätigkeit in einer gesamtschweizerischen Organisation
+in den Bereichen Beruf, Kultur oder Sport;
+b)
+bis zu drei Tage:
+1.
+für eine Einsitznahme in einen Gemeinde-, Bürger-, Schul- oder Kirchgemeinderat beziehungsweise in eine Kommission einer Gemeinde oder
+Region,
+2.
+für die Tätigkeit als Richterin oder Richter an einem Regionalgericht
+oder in vergleichbaren Funktionen.
+2
+Werden Mitarbeitende im Sinne von Artikel 57 Absatz 5 PG im Rahmen ihres
+Arbeitsverhältnisses in eine Behörde, eine Kommission oder eine andere Institution
+beziehungsweise ein anderes Gremium entsandt, stehen Vergütungen, die für die Tätigkeit in dieser Institution beziehungsweise diesem Gremium von Dritten ausgerichtet werden, dem Kanton zu.
 Art. 62
 
 Personalförderung und -entwicklung,
@@ -1540,17 +1696,12 @@ und des Lernpersonals.
 Die Mitarbeitenden bemühen sich persönlich um berufliche Weiterbildung. Sie
 können zur Weiterbildung verpflichtet werden.
 
-1)
-
-BR 170.400
-
-21
+24
 
 170.410
 3
 
-Für jeden bezahlten Urlaubstag gemäss Artikel 42 Absatz 1 PG1), der für die im Interesse des Kantons liegende Aus- oder Weiterbildung eingesetzt wird, wird ein
-zusätzlicher bezahlter Aus- oder Weiterbildungstag gewährt, sofern dies betrieblich
+Für jeden bezahlten Urlaubstag gemäss Artikel 42 Absatz 1 PG1), der für die im Interesse des Kantons liegende Aus- oder Weiterbildung eingesetzt wird, wird ein zusätzlicher bezahlter Aus- oder Weiterbildungstag gewährt, sofern dies betrieblich
 möglich ist. Diese vom Kanton zusätzlich zur Verfügung gestellten Aus- oder Weiterbildungstage dürfen während der gesamten Anstellungszeit beim Kanton nicht
 mehr als 30 Tage ausmachen. Diese Bestimmungen gelten nicht für Lehrpersonen an
 kantonalen Schulen.
@@ -1613,9 +1764,9 @@ bis zu 100 Prozent
 
 1)
 
-22
-
 BR 170.400
+
+25
 
 170.410
 5
@@ -1657,7 +1808,7 @@ Betriebliche Vorschläge
 1
 Vorschläge der Mitarbeitenden für Verbesserungen der Wirtschaftlichkeit, der Organisation, der Sicherheit oder der Zusammenarbeit können belohnt werden.
 
-23
+26
 
 170.410
 6. Schlussbestimmungen
@@ -1677,9 +1828,9 @@ Artikel 16 Absatz 2 und Absatz 3 sowie Artikel 42 Absatz 1 dritter Satz treten a
 
 1)
 
-24
-
 Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+27
 
 170.410
 
@@ -1790,6 +1941,8 @@ Inkrafttreten
 
 01.01.2015
 
+28
+
 Element
 Erlass
 Art. 16 Abs. 2
@@ -1808,9 +1961,9 @@ Art. 44 Abs. 1
 Art. 44 Abs. 1, Tabelle,
 "18–19"
 Art. 44 Abs. 1, Tabelle,
-"18–19" / "Gesamtbeitrag Prozent"
-Art. 44 Abs. 1, Tabelle,
 "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"18–19" / "Gesamtbeitrag Prozent"
 Art. 44 Abs. 1, Tabelle,
 "Mitarbeitende Prozent"
 Art. 44 Abs. 1, Tabelle,
@@ -1868,6 +2021,10 @@ AGS Fundstelle
 2014-027
 2014-027
 
+umbenannt
+
+2014-027
+
 geändert
 
 2014-027
@@ -1877,26 +2034,6 @@ umbenannt
 2014-027
 
 umbenannt
-
-2014-027
-
-umbenannt
-
-2014-027
-
-umbenannt
-
-2014-027
-
-geändert
-
-2014-027
-
-geändert
-
-2014-027
-
-geändert
 
 2014-027
 
@@ -1940,7 +2077,21 @@ geändert
 
 2014-027
 
-25
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+umbenannt
+
+2014-027
+
+geändert
+
+2014-027
 
 170.410
 Beschluss
@@ -2009,13 +2160,59 @@ Inkrafttreten
 11.11.2014
 11.11.2014
 11.11.2014
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
-
-26
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 44 Abs. 1, Tabelle,
@@ -2056,6 +2253,30 @@ Art. 56 Abs. 2
 Art. 56 Abs. 2, j)
 Art. 56 Abs. 2, k)
 Art. 56 Abs. 4
+Art. 43
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 43 Abs. 3
+Art. 43 Abs. 4
+Art. 43 Abs. 5
+Art. 43 Abs. 6
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 3
+Art. 48 Abs. 1
+Art. 54a
+Art. 56 Abs. 1, c)
+Art. 57 Abs. 1bis
+Art. 60a
+Art. 60b
+Art. 60c
+Art. 61
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 61 Abs. 2, a)
+Art. 61 Abs. 2, b)
+Art. 61 Abs. 2, c)
+Art. 61 Abs. 2, d)
 
 Änderung
 geändert
@@ -2123,11 +2344,114 @@ geändert
 geändert
 eingefügt
 aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 2014-027
 2014-027
 2014-027
 2014-027
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+
+29
+
+170.410
+Beschluss
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+
+30
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 61 Abs. 2, e)
+Art. 61 Abs. 2, f)
+Art. 61 Abs. 2, g)
+Art. 61 Abs. 2, h)
+Art. 61 Abs. 3
+Art. 61 Abs. 4
+Art. 61a
+Art. 61b
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 
 170.410
 
@@ -2143,6 +2467,13 @@ Art. 13 Abs. 6
 Art. 16 Abs. 2
 Art. 18 Abs. 2
 Art. 42 Abs. 1
+Art. 43
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 43 Abs. 3
+Art. 43 Abs. 4
+Art. 43 Abs. 5
+Art. 43 Abs. 6
 Art. 44 Abs. 1
 Art. 44 Abs. 1, Tabelle,
 "18–19"
@@ -2181,13 +2512,6 @@ Art. 44 Abs. 1, Tabelle,
 Prozent"
 Art. 44 Abs. 1, Tabelle,
 "30–34" / "Kanton Prozent"
-Art. 44 Abs. 1, Tabelle,
-"35–39"
-Art. 44 Abs. 1, Tabelle,
-"35–39" / "Gesamtbeitrag Prozent"
-Art. 44 Abs. 1, Tabelle,
-"35–39" / "Mitarbeitende
-Prozent"
 
 Beschluss
 12.12.2006
@@ -2200,6 +2524,13 @@ Beschluss
 12.12.2006
 28.10.2008
 12.12.2006
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 11.11.2014
 11.11.2014
 
@@ -2214,6 +2545,13 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
 
@@ -2228,10 +2566,24 @@ eingefügt
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 umbenannt
 
 AGS Fundstelle
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 2014-027
 2014-027
 
@@ -2363,34 +2715,17 @@ geändert
 
 2014-027
 
-11.11.2014
-
-01.01.2015
-
-umbenannt
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-geändert
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-geändert
-
-2014-027
-
-27
+31
 
 170.410
 Element
+Art. 44 Abs. 1, Tabelle,
+"35–39"
+Art. 44 Abs. 1, Tabelle,
+"35–39" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"35–39" / "Mitarbeitende
+Prozent"
 Art. 44 Abs. 1, Tabelle,
 "35–39" / "Kanton Prozent"
 Art. 44 Abs. 1, Tabelle,
@@ -2424,13 +2759,29 @@ Art. 44 Abs. 1, Tabelle,
 "ab 55"
 Art. 44a
 Art. 44b
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 3
+Art. 48 Abs. 1
+Art. 54a
+Art. 56 Abs. 1, c)
 Art. 56 Abs. 2
 Art. 56 Abs. 2, j)
 Art. 56 Abs. 2, k)
 Art. 56 Abs. 4
+Art. 57 Abs. 1bis
 Art. 57a
+Art. 60a
+Art. 60b
+Art. 60c
+Art. 61
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 61 Abs. 2, a)
+Art. 61 Abs. 2, b)
+Art. 61 Abs. 2, c)
 
-28
+32
 
 Beschluss
 11.11.2014
@@ -2439,9 +2790,33 @@ Inkrafttreten
 01.01.2015
 
 Änderung
-geändert
+umbenannt
 
 AGS Fundstelle
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
 2014-027
 
 11.11.2014
@@ -2550,30 +2925,151 @@ eingefügt
 
 08.03.2011
 11.08.2009
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 11.11.2014
 11.11.2014
 11.11.2014
 11.11.2014
+20.12.2016
 28.10.2008
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 
 01.01.2011
 01.09.2009
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2017
 01.01.2009
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 totalrevidiert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 2014-027
 2014-027
 2014-027
 2014-027
--
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+
+170.410
+Element
+Art. 61 Abs. 2, d)
+Art. 61 Abs. 2, e)
+Art. 61 Abs. 2, f)
+Art. 61 Abs. 2, g)
+Art. 61 Abs. 2, h)
+Art. 61 Abs. 3
+Art. 61 Abs. 4
+Art. 61a
+Art. 61b
+
+Beschluss
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+
+33
