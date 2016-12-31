@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "315.1_Anhang"
 title: "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Anhang: Vertretung im Hochschulrat gemäss Artikel 6 und Zuordnung von Punkten bei der Gewichtung der Stimmen bei Beschlüssen des Hochschulrats gemäss Artikel 7)"
 lang: "de"
-version: "2015-02-26"
-source: "https://www.lexfind.ch/tolv/69672/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/69673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13653"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 Anhang 315.1
 Vertretung im Hochschulrat gemäss Artikel 6 und Zuordnung von
 Punkten bei der Gewichtung der Stimmen bei Beschlüssen des
-Hochschulrats gemäss Artikel 7
+Hochschulrats gemäss Artikel 71
 Die Berechnung der Punkte erfolgt alle zwei Jahre aufgrund der Durchschnittswerte der vorangehenden Jahre. Die Konferenz der Vereinbarungskantone veröffentlicht die jeweils aktuelle Zuteilung in diesem Anhang zur Vereinbarung. Die nachstehend aufgelisteten Punkte basieren
-auf dem Durchschnitt der Studierendenzahlen 2012/2013 und
-2013/2014 (Quelle: Bundesamt für Statistik) sowie auf den Angaben der
+auf dem Durchschnitt der Studierendenzahlen 2014/2015 und
+2015/2016 (Quelle: Bundesamt für Statistik) sowie auf den Angaben der
 Kantone.
 VERTRETUNG IM HOCHSCHULRAT UND PUNKTEVERTEILUNG
 1. Vertretung der Universitätskantone
@@ -24,8 +24,8 @@ Zürich:
 Universität Zürich, Zürcher Fachhochschule, Pädagogische Hochschule
 Zürich, Interkantonale Hochschule für Heilpädagogik
 
-Punkte1
-44
+Punkte
+45
 
 Bern:
 Universität Bern, Berner Fachhochschule, Pädagogische Hochschule
@@ -39,13 +39,13 @@ Universität Lausanne, Haute école pédagogique du canton de Vaud,
 Standorte der Haute école spécialisée de Suisse occidentale im
 Kanton Waadt
 
-21
+22
 
 Genf:
 Universität Genf, Standorte der Haute école spécialisée de Suisse
 occidentale im Kanton Genf
 
-19
+20
 
 Basel-Stadt:
 Universität Basel, Standorte der Fachhochschule Nordwestschweiz im
@@ -64,9 +64,9 @@ Universität St. Gallen, Pädagogische Hochschule St. Gallen, Schweizer
 Hochschule für Logopädie Rorschach, Standorte der Fachhochschule
 Ostschweiz im Kanton St. Gallen
 
-Stand: 1. April 2015
+Stand: 1. Februar 2017
 
-12
+13
 
 9
 
@@ -77,7 +77,7 @@ Hochschulkonkordat
 Luzern:
 Universität Luzern, Standorte der Fachhochschule Zentralschweiz (Hochschule Luzern) im Kanton Luzern, Pädagogische Hochschule Luzern
 
-10
+11
 
 Tessin:
 Universität der italienischen Schweiz, Scuola universitaria professionale
@@ -87,7 +87,8 @@ della Svizzera italiana
 
 Neuenburg:
 Universität Neuenburg, Standorte der Haute école spécialisée de Suisse
-occidentale im Kanton Neuenburg, Standorte der Haute école pédagogique BEJUNE im Kanton Neuenburg
+occidentale im Kanton Neuenburg, Standorte der Haute école pédagogique
+BEJUNE im Kanton Neuenburg
 
 6
 
@@ -121,11 +122,14 @@ Standorte der Fachhochschule Ostschweiz im Kanton Graubünden
 
 
 Die Zahl der Studierenden sämtlicher Hochschulen entspricht einem
-Total von 185 Punkten. Davon entfallen 13 Punkte auf die unter Ziffer 2
+Total von 193 Punkten. Davon entfallen 16 Punkte auf die unter Ziffer 2
 des Anhangs aufgeführten Hochschulen.
-_____________________
+II.
+Die Änderungen treten auf den 1. Januar 2017 in Kraft.
+_________________________
 1
 
-Beschluss der Konferenz der Vereinbarungskantone vom 26. Februar 2015
+Beschluss der Konferenz der Vereinbarungskantone 23. Juni 2016, A 2017, 82; in Kraft
+seit 1. Januar 2017
 
 10
