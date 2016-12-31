@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.110"
 title: "Regolamento della legge tributaria"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/119206/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/119210/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21598"
 format: "pdf"
 ---
@@ -126,11 +126,12 @@ Art. 11
 comunale può chiedere l’intervento della polizia per l’esecuzione del suo mandato.
 2Egli informa immediatamente dell’accaduto l’Ufficio delle imposte di successione e donazione per
 l’eventuale azione penale di cui agli art. 257 e seguenti LT.
-Contenuto dell’inventario
+
 6
 
 Nota marginale modificata dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
 
+Contenuto dell’inventario
 (art. 176 LT)
 Art. 12
 L’inventario deve contenere:
@@ -156,6 +157,7 @@ Al Dipartimento delle Finanze e dell’Economia è affidata la vigilanza sull’
 Legge tributaria e della Legge sull’imposta di bollo e sugli spettacoli cinematografici.
 Autorità di applicazione
 (art. 80 LT)
+8
 1Quale autorità di tassazione sono designati i seguenti uffici:
 Art. 14
 a) gli Uffici circondariali di tassazione per le imposte sul reddito, sulla sostanza e sugli utili
@@ -169,9 +171,26 @@ donazioni.
 2Le multe per violazione degli obblighi procedurali (art. 266 cpv. 1 LT) sono di pertinenza delle autorità
 di tassazione e degli altri uffici competenti per materia; i ricuperi d’imposta (art. 236 LT), le procedure
 semplificate di ricupero d’imposta per gli eredi (art. 238a LT), le autodenunce esenti da pena (art. 258
-cpv. 3 LT) e le altre procedure penali amministrative (art. 266 cpv. 2 LT) sono di competenza
+cpv. 3 e 265a LT) e le altre procedure penali amministrative (art. 266 cpv. 2 LT) sono di competenza
+dell’Ufficio delle procedure speciali, salvo nei casi di contravvenzioni fiscali di lieve entità (procedura
+semplificata per casi bagattella) che possono essere decisi anche dalla competente autorità di
+tassazione.
+2bisLa procedura semplificata per casi bagattella è applicabile, di principio, a tutti i casi di lieve entità di
+cui agli art. 258 cpv. 3, 258 cpv. 4, 258 cpv. 1-2, 259 e 238a LT, ove il contribuente, rispettivamente
+l’erede, abbia chiesto l’applicazione di questa procedura, abbia firmato il verbale di audizione e gli
+importi non dichiarati non superino (condizioni cumulative):
+a) fr. 10’000.– di reddito lordo non dichiarato, per ogni periodo fiscale, per un massimo, nei periodi
+fiscali non prescritti, di fr. 100’000.–;
+b) fr. 200’000.– di sostanza lorda non dichiarata, per ogni periodo fiscale, per un massimo, nei
+periodi fiscali non prescritti, di fr. 2’000’000.–.
+
+7
+
+Art. introdotto dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
+Art. modificato dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 500; precedente modifica: BU 2015,
+582.
 8
-dell’Ufficio delle procedure speciali.
+
 Criteri di attribuzione dei contribuenti
 ai singoli uffici
 (art. 180 LT)
@@ -186,27 +205,11 @@ b) l’Ufficio circondariale di Lugano Città comprende i comuni di Lugano, Mass
 c) l’Ufficio circondariale di Lugano Campagna comprende i restanti comuni del Distretto di Lugano
 11
 (ad eccezione di quelli del circolo del Ceresio) e il comune di Medeglia;
-7
-
-Art. introdotto dal R 19.12.2000; in vigore dal 1.1.2001 - BU 2000, 406.
-Cpv. modificato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 582.
-9
-Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 454.
-10
-Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedenti modifiche: BU 2004,
-454; BU 2009, 537; BU 2012, 615.
-8
-
-d)
-e)
-f)
-
-l’Ufficio circondariale di Locarno comprende i comuni dei Distretti di Locarno e Vallemaggia ad
+d) l’Ufficio circondariale di Locarno comprende i comuni dei Distretti di Locarno e Vallemaggia ad
 eccezione di quelli del Circolo del Gambarogno;
-l’Ufficio circondariale di Bellinzona comprende i Comuni del Distretto di Bellinzona e quelli del
+e) l’Ufficio circondariale di Bellinzona comprende i Comuni del Distretto di Bellinzona e quelli del
 Circolo del Gambarogno;
-l’Ufficio circondariale di Biasca comprende i Comuni dei Distretti di Blenio, Leventina e Riviera.
-
+f) l’Ufficio circondariale di Biasca comprende i Comuni dei Distretti di Blenio, Leventina e Riviera.
 Criteri di attribuzione dei contribuenti ai singoli uffici
 (art. 180 LT)
 a) imposizione delle persone fisiche
@@ -245,19 +248,14 @@ trasferimento o al quale il trasferimento imponibile si riferisce.
 3In presenza di una comunione ereditaria l’ufficio di tassazione competente per la tassazione è quello
 17
 in cui è situato l’immobile oggetto di trasferimento o al quale l’imposizione fa riferimento.
-Informazioni di altre autorità
-(art. 185 LT)
-Art. 18
-La Divisione delle contribuzioni disciplina il genere e le modalità di trasmissione delle
-informazioni che le autorità amministrative e giudiziarie devono comunicare in modo sistematico e
-senza preventiva richiesta all’autorità fiscale per l’applicazione della legge tributaria.
-Diffida per mancato inoltro della
-dichiarazione d’imposta
-(art. 198 LT)
+9
 
+Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 454.
+Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554; precedenti modifiche: BU 2004,
+454; BU 2009, 537; BU 2012, 615.
 11
-
 Lett. modificata dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
+12
 Cifra modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 13
 Cifra introdotta dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 702.
@@ -267,13 +265,18 @@ Lett. modificata dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 16
 Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
-17
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precedente modifica: BU 2009,
-537.
-12
+10
 
+Informazioni di altre autorità
+(art. 185 LT)
+Art. 18
+La Divisione delle contribuzioni disciplina il genere e le modalità di trasmissione delle
+informazioni che le autorità amministrative e giudiziarie devono comunicare in modo sistematico e
+senza preventiva richiesta all’autorità fiscale per l’applicazione della legge tributaria.
+Diffida per mancato inoltro della
+dichiarazione d’imposta
+(art. 198 LT)
 18
-
 Art. 19
 Per ogni diffida inviata al contribuente che non osserva i termini di consegna della
 dichiarazione d’imposta o dei conteggi delle imposte trattenute alla fonte viene percepita una tassa di
@@ -300,9 +303,8 @@ Diffida per inosservanza dei termini di pagamento
 21
 (art. 242 LT, art. 253a LT)
 22
-1
+1Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di imposte,
 Art. 21
-Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di imposte,
 di interessi, di multe o di spese viene percepita una tassa di fr. 50.--.
 2Per ogni diffida inviata al contribuente che non osserva i termini di versamento del deposito o di
 23
@@ -315,21 +317,14 @@ Art. 22
 la nuova disciplina del condono dell’imposta del 20 giugno 2014 e dalla relativa ordinanza federale
 24
 concernente l’esame delle domande di condono dell’imposta federale diretta.
-Autorità competente per le certificazioni sulla
-crescita in giudicato delle decisioni
-25
-Art. 22a 1Ogni singolo Ufficio è competente a certificare la crescita in giudicato delle proprie
-decisioni. Per le decisioni oggetto di una procedura esecutiva la certificazione è rilasciata dall’Ufficio
-esazione e condoni, rispettivamente dal competente Ufficio di tassazione quando oggetto della
-26
-procedura esecutiva è un’imposta comunale.
-2Le certificazioni che attestano la crescita in giudicato delle decisioni dell’Ufficio imposte alla fonte
-sono sempre di competenza di quest’ultimo ufficio.
-Tassa per il rilascio di attestazioni fiscali
 
+17
+
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precedente modifica: BU 2009,
+537.
 18
-
 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+19
 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 20
 Cpv. modificato dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537;
@@ -342,14 +337,19 @@ Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 Cpv. introdotto dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
 24
 Cpv. modificato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 582.
+
+Autorità competente per le certificazioni sulla
+crescita in giudicato delle decisioni
 25
-Art. introdotto dal R 5.7.2005; in vigore dall'8.7.2005 - BU 2005, 216.
+Art. 22a 1Ogni singolo Ufficio è competente a certificare la crescita in giudicato delle proprie
+decisioni. Per le decisioni oggetto di una procedura esecutiva la certificazione è rilasciata dall’Ufficio
+esazione e condoni, rispettivamente dal competente Ufficio di tassazione quando oggetto della
 26
-Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
-19
-
+procedura esecutiva è un’imposta comunale.
+2Le certificazioni che attestano la crescita in giudicato delle decisioni dell’Ufficio imposte alla fonte
+sono sempre di competenza di quest’ultimo ufficio.
+Tassa per il rilascio di attestazioni fiscali
 27
-
 (191a LT)
 28
 1Per ogni attestazione fiscale rilasciata o fotocopie di documenti, può essere prelevata una
@@ -388,23 +388,16 @@ Capitolo VIII
 Disposizioni finali
 Abrogazioni
 Art. 25
-Con l’entrata in vigore del presente Regolamento sono abrogati:
-a) il decreto esecutivo concernente la tassazione dei terreni agricoli e forestali del 21 dicembre
-1976;
-b) il decreto esecutivo concernente il Dipartimento competente in materia fiscale e l’organizzazione
-dell’Amministrazione cantonale delle contribuzioni del 1° settembre 1992;
-c) il decreto esecutivo concernente il Comune di iscrizione a ruolo dei coniugi ai fini della
-determinazione dell’ufficio giurisdizionale competente per la tassazione ed il riparto del 20
-dicembre 1988;
-d) il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico di
-assuntori d’aziende agricole del 21 dicembre 1976;
-e) il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
-assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
-f) il regolamento di applicazione della legge tributaria in materia di previdenza professionale dell’11
-dicembre 1986;
-27
 
+25
+
+Con l’entrata in vigore del presente Regolamento sono abrogati:
+
+Art. introdotto dal R 5.7.2005; in vigore dall'8.7.2005 - BU 2005, 216.
+Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
+27
 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+28
 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 29
 Cpv. modificato dal R 17.12.2014; in vigore dal 1.3.2015 - BU 2015, 57.
@@ -415,13 +408,33 @@ Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precede
 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 32
 Cpv. introdotto dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566.
-28
+26
 
+a)
+b)
+c)
+
+d)
+e)
+f)
 g)
 h)
 i)
 l)
 
+il decreto esecutivo concernente la tassazione dei terreni agricoli e forestali del 21 dicembre
+1976;
+il decreto esecutivo concernente il Dipartimento competente in materia fiscale e l’organizzazione
+dell’Amministrazione cantonale delle contribuzioni del 1° settembre 1992;
+il decreto esecutivo concernente il Comune di iscrizione a ruolo dei coniugi ai fini della
+determinazione dell’ufficio giurisdizionale competente per la tassazione ed il riparto del 20
+dicembre 1988;
+il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico di
+assuntori d’aziende agricole del 21 dicembre 1976;
+il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
+assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
+il regolamento di applicazione della legge tributaria in materia di previdenza professionale dell’11
+dicembre 1986;
 il regolamento di applicazione della legge tributaria in materia di imposte di successione e
 donazione del 17 novembre 1987;
 il regolamento di applicazione della legge 17 dicembre 1964 concernente l’imposta sul maggior
