@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.42"
 title: "Arrêté concernant les assistants techniques des écoles professionnelles"
 lang: "fr"
-version: "2016-08-15"
-source: "https://www.lexfind.ch/tolv/61198/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/61199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11571"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Arrêté
 concernant les assistants techniques des écoles
 professionnelles
 
-Etat en
-août 2016
+Etat au
+er
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 23 juin 19811);
@@ -189,12 +190,11 @@ Ils ne peuvent avoir, en dehors de l'école, des activités lucratives sans êtr
 bénéfice d'une autorisation du département.
 Traitement
 
-Art. 712) Les assistants techniques sont mis au bénéfice des classes de
-traitement prévues à l'article 10 du règlement concernant les traitements de la
-fonction publique, soit:
-a) assistants techniques junior: 17a-16a-15a;
-b) assistants techniques ES/HES: 13a-12a-11a;
-c) assistants techniques senior: 12a-11a-10a.
+Art. 712) Les assistants techniques sont mis au bénéficie des classes de
+traitements de l’échelle du personnel enseignant suivantes:
+a) assistants techniques junior: classe A;
+b) assistants techniques ES/HES: classe B;
+c) assistants techniques senior: classe C.
 
 Vacances
 
@@ -226,8 +226,10 @@ inséré au Recueil de la législation neuchâteloise.
 Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
 modifié par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20162017
 12)
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
-A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009, A
+du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017 et A du 5
+er
+décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
 13)
 Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
 A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
