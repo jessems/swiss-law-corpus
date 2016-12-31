@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Ordinanza del 20 ottobre 2010 sul contratto normale di lavoro per il personale domestico (CNL personale domestico)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20140101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,12 @@ format: "pdf"
 Ordinanza
 sul contratto normale di lavoro per il personale domestico
 (CNL personale domestico)
-del 20 ottobre 2010 (Stato 1° gennaio 2014)
+del 20 ottobre 2010 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 360a del Codice delle obbligazioni (CO)1,
 ordina:
+
 Art. 1
 
 Campo d’applicazione territoriale
@@ -71,12 +72,6 @@ c.
 persone che custodiscono bambini al di fuori della famiglia (mamme diurne,
 servizio di refezione);
 
-d.
-
-praticanti che nell’ambito di una formazione professionale di base svolgono
-un periodo di pratica professionale presso un istituto di formazione situato in
-Svizzera;
-
 RU 2010 5053
 1
 RS 220
@@ -85,7 +80,13 @@ RS 220
 
 221.215.329.4
 
-Disposizioni di complemento e d'applicazione del CO
+Disposizioni di complemento e d’applicazione del CO
+
+d.
+
+praticanti che nell’ambito di una formazione professionale di base svolgono
+un periodo di pratica professionale presso un istituto di formazione situato in
+Svizzera;
 
 e.
 
@@ -170,9 +171,6 @@ qualificato.
 2 L’esperienza professionale nell’economia domestica è riconosciuta se comprende
 
 diverse attività di economia domestica la cui durata minima è di cinque ore alla
-settimana in media. Al momento dell’entrata in servizio il lavoratore deve essere in
-grado di comprovare la sua esperienza professionale.
-
 2
 
 2
@@ -183,6 +181,8 @@ CNL personale domestico
 
 221.215.329.4
 
+settimana in media. Al momento dell’entrata in servizio il lavoratore deve essere in
+grado di comprovare la sua esperienza professionale.
 3 Sono considerati qualificati i lavoratori in possesso di:
 
 a.
@@ -210,26 +210,27 @@ a.
 
 per lavoratori non qualificati
 
-18.55
-
 b.
 
 per lavoratori non qualificati con almeno quattro anni
 di esperienza professionale nell’economia domestica
 
-20.35
+18.90
+20.75
 
 c.
 
 per lavoratori qualificati con AFC
 
-22.40
+22.85
 
 d.
 
 per lavoratori qualificati con CFP
 
-20.35.3
+20.75
+
+.3
 
 2 La Segreteria di Stato dell’economia pubblica i salari mensili calcolati in base a
 
@@ -248,26 +249,23 @@ minimi fungono da valori di riferimento.
 2 La deroga al salario minimo deve fondarsi su un accordo scritto facente riferimento
 alla capacità di rendimento compromessa del lavoratore.
 
+3
+
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4825).
+
+3
+
+221.215.329.4
 Art. 7
+
+Disposizioni di complemento e d’applicazione del CO
 
 Salario in natura
 
 Se un lavoratore percepisce una parte del salario sotto forma di vitto o alloggio, il
 valore di queste prestazioni si basa sugli importi indicati all’articolo 11 dell’ordinanza del 31 ottobre 19474 sull’assicurazione per la vecchiaia e per i superstiti.
-
-3
-4
-
-Nuovo testo giusta il n. I dell’O del 13 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4109).
-RS 831.101
-
-3
-
-221.215.329.4
 Art. 8
-
-Disposizioni di complemento e d'applicazione del CO
 
 Applicabilità ai rapporti di lavoro esistenti
 
@@ -285,9 +283,16 @@ presente ordinanza entra in vigore il 1° gennaio 2011 con effetto sino al
 2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 
 2016.5
+3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 
+2019.6
+
+4
 5
+6
 
 4
 
+RS 831.101
 Introdotto dal n. I dell’O del 13 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4109).
+Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4825).

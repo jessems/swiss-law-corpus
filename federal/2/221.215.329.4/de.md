@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Verordnung vom 20. Oktober 2010 über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft (NAV Hauswirtschaft)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20140101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Verordnung
 über den Normalarbeitsvertrag für Arbeitnehmerinnen
 und Arbeitnehmer in der Hauswirtschaft
 (NAV Hauswirtschaft)
-vom 20. Oktober 2010 (Stand am 1. Januar 2014)
+vom 20. Oktober 2010 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 360a des Obligationenrechts (OR)1,
 verordnet:
+
 Art. 1
 
 Räumlicher Geltungsbereich
@@ -209,26 +210,26 @@ a.
 
 ungelernt
 
-18.55
+18.90
 
 b.
 
 ungelernt mit mindestens vier Jahren Berufserfahrung
 in der Hauswirtschaft
 
-20.35
+20.75
 
 c.
 
 gelernt mit EFZ
 
-22.40
+22.85
 
 d.
 
 gelernt mit EBA
 
-20.35.3
+20.75.3
 
 2 Das Staatssekretariat für Wirtschaft publiziert die auf Basis dieser Stundenlöhne
 
@@ -258,8 +259,8 @@ von Unterkunft oder Verpflegung, so richtet sich der Wert dieser Leistungen nach
 
 3
 
-Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4109).
+Fassung gemäss Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4825).
 
 3
 
@@ -284,12 +285,18 @@ Inkrafttreten und Geltungsdauer
 2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2016 verlän-
 
 gert.5
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2019 verlän-
+
+gert.6
 
 4
 5
+6
 
 4
 
 SR 831.101
 Eingefügt durch Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4109).
+Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4825).
