@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "932.1"
 title: "Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/62985/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/62987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11975"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ gewerbsmässigen Wetten
 (Kantonales Lotteriegesetz, kLG)11
 vom 7. Juni 20061
 
-De r Landrat vo n Nid wa ld en,
+D e r La ndrat v o n N i dwa ld en ,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten (LG)2, der Interkantonalen Vereinbarung vom 26. Mai
 1937 betreffend die gemeinsame Durchführung von Lotterien (IKV)3 und
 der Interkantonalen Vereinbarung vom 7. Januar 2005 über die Aufsicht
 sowie die Bewilligung und Ertragsverwendung von interkantonal oder
 gesamtschweizerisch durchgeführten Lotterien und Wetten (IKVLW)4,
-b e sch li e s st:
+beschliess t:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
@@ -37,23 +37,18 @@ Art. 2
 
 Zuständigkeit, Bewilligungsbehörden
 
-Das Amt vollzieht alle dem Kanton zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
-1
-
-Das Amt ist insbesondere zuständig für:
-1. die Bewilligung von Tombolas gemäss Art. 4-11;
+1 Das Amt vollzieht alle dem Kanton zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
+2 Das Amt ist insbesondere zuständig für:
+1.11 die Bewilligung von Tombolas gemäss Art. 4-11;
 2. die Durchführungsbewilligungen gemäss Art. 15 IKVLW4;
 3. die Bewilligung von Lotterien gemäss Art. 5 LG2 im Rahmen von
 Art. 8 IKV3.
-2
-
-11
 
 Die Direktion ist zuständig für Bewilligungen gemäss Art. 34 LG2 für
 das gewerbsmässige Vermitteln und Eingehen von Wetten.
 3
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 1
 
@@ -64,19 +59,14 @@ Kantonales Lotteriegesetz, kLG
 
 Aufsicht
 
-Das Amt beaufsichtigt die Durchführung der bewilligten Lotterien,
+1 Das Amt beaufsichtigt die Durchführung der bewilligten Lotterien,
 insbesondere das Ziehungsverfahren, die Ausrichtung der Gewinne und
 die Verwendung des den Veranstaltern zufliessenden Ertrages.
-1
-
-Das Amt übt die unmittelbare Kontrolle über die Lotterien aus. Es
+2 Das Amt übt die unmittelbare Kontrolle über die Lotterien aus. Es
 kann den Veranstaltern Weisungen erteilen und bei schweren Unregelmässigkeiten den Unterbruch des Verkaufs von Losen und den Abbruch
 der Lotterie verfügen.
-2
-
-Das Amt überwacht die Einhaltung des Lotterie- und Wettrechts und
+3 Das Amt überwacht die Einhaltung des Lotterie- und Wettrechts und
 ergreift bei Verstössen die notwendigen Massnahmen.
-3
 
 II.
 Art. 4
@@ -84,37 +74,29 @@ Art. 4
 TOMBOLAS11
 Grundsatz11
 
-Bei Unterhaltungsanlässen können Verlosungen veranstaltet werden,
+1 Bei Unterhaltungsanlässen können Verlosungen veranstaltet werden,
 deren Gewinne nicht in Geldbeträgen bestehen und bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne in
 unmittelbarem Zusammenhang mit dem Unterhaltungsanlass erfolgen
 (Tombola); Lottomatch, Glücksrad und dergleichen gelten unter diesen
 Voraussetzungen als Tombolas.
-1
-
-Tombolas können als selbständige Unterhaltungsanlässe durchgeführt werden.
-2
+2 Tombolas können als selbständige Unterhaltungsanlässe durchgeführt werden.
 
 Art. 5
 
 Zugelassene Veranstalterinnen und Veranstalter
 
-Die Durchführung von Tombolas ist nur Vereinen, Genossenschaften, Stiftungen, öffentlichrechtlichen Körperschaften oder Anstalten mit
+Die Durchführung von Tombolas ist nur Vereinen, Genossenschaften, Stiftungen, öffentlich-rechtlichen Körperschaften oder Anstalten mit
 Sitz im Kanton gestattet.
 1
 
-Einzelpersonen, Personenvereinigungen, die einen geschlossenen
+2 Einzelpersonen, Personenvereinigungen, die einen geschlossenen
 Charakter aufweisen oder im öffentlichen Leben nicht in Erscheinung
 treten, sowie Erwerbsunternehmungen sind von der Durchführung von
 Tombolas ausgeschlossen.
-2
-
-Die Durchführung und die Bewilligung für Tombolas sind nicht übertragbar.
-3
-
-Der gleichen Veranstalterin oder dem gleichen Veranstalter dürfen in
+3 Die Durchführung und die Bewilligung für Tombolas sind nicht übertragbar.
+4 Der gleichen Veranstalterin oder dem gleichen Veranstalter dürfen in
 einer Gemeinde je Jahr zwei Bewilligungen für die Durchführung einer
 Tombola erteilt werden.11
-4
 
 2
 
@@ -129,8 +111,7 @@ Verkauf der Lose
 
 Der Preis des einzelnen Loses darf Fr. 5.- nicht übersteigen.
 
-Die Lose dürfen nur in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass verkauft werden.11
-2
+2 Die Lose dürfen nur in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass verkauft werden.11
 
 Art. 7
 
@@ -140,29 +121,24 @@ Der Wert der bereitgestellten Gewinne muss mindestens 40 Prozent
 der Plansumme entsprechen.
 1
 
-Als Gewinne sind ausschliesslich Waren sowie Gutscheine für nach
+2 Als Gewinne sind ausschliesslich Waren sowie Gutscheine für nach
 Art und Wert genau bezeichnete Waren und Dienstleistungen zugelassen.
-2
 
 Art. 8
 
 Bewilligungspflicht11
 
-Tombolas ab einer Plansumme von Fr. 10'000.- sind bewilligungspflichtig.
-1
-
-Bewilligungen können mit Auflagen und Bedingungen versehen werden.
-2
+1 Tombolas ab einer Plansumme von Fr. 10'000.- sind bewilligungspflichtig.
+2 Bewilligungen können mit Auflagen und Bedingungen versehen werden.
 
 Art. 9
 
 Gesuch11
 
-Das Gesuch um Bewilligung ist mindestens 20 Tage vor der geplanten Tombola auf amtlichem Formular einzureichen.
-1
+1 Das Gesuch um Bewilligung ist mindestens 20 Tage vor der geplanten Tombola auf amtlichem Formular einzureichen.
 
 Es hat zu enthalten:
-1. die Angaben über die Veranstalterin oder den Veranstalter sowie
+die Angaben über die Veranstalterin oder den Veranstalter sowie
 der Personen, welche die Verantwortung für die richtige Durchführung der Tombola übernehmen;
 2. die Angabe des Zwecks, für den der Ertrag der Tombola verwendet
 werden soll;
@@ -174,11 +150,12 @@ und
 6. den Ort und den Zeitpunkt der Ausgabe der Gewinne.
 2
 
-Das Gesuch ist auf Verlangen der Bewilligungsbehörde mit weiteren
-Unterlagen zu ergänzen.
-3
+1.
 
-Stand: 1. Januar 2016
+3 Das Gesuch ist auf Verlangen der Bewilligungsbehörde mit weiteren
+Unterlagen zu ergänzen.
+
+Stand: 1. Januar 2017
 
 3
 
@@ -220,17 +197,17 @@ VERTEILUNG DER MITTEL
 
 Art. 14
 
-Kultur, Denkmalpflege, Sport
+13
 
-Die dem Kanton zufliessenden Lotteriemittel werden gemäss den gesetzlichen Bestimmungen folgenden Fonds zugewiesen:
+Fonds
+
+1 Die dem Kanton zufliessenden Lotteriemittel werden gemäss den gesetzlichen Bestimmungen folgenden Fonds zugewiesen:
 1. Kulturfonds (Art. 12 Kulturförderungsgesetz6);
 2. Denkmalpflegefonds (Art. 41 Denkmalschutzgesetz7);
 3. Sportfonds (Art. 10 Sportgesetz8).
-1
-
-Die für die Verteilung der Mittel aus den Fonds zuständige Instanz
+4.13 Lotteriefonds (Art. 15).
+2 Die für die Verteilung der Mittel aus den Fonds zuständige Instanz
 sowie die Kriterien für die Unterstützung von Massnahmen und Projekten richten sich nach den betreffenden Gesetzen.
-2
 
 4
 
@@ -240,39 +217,43 @@ Art. 15
 
 932.1
 
-Weitere gemeinnützige und wohltätige Zwecke
-1. Mittel und Zuständigkeit
+Lotteriefonds
+1. Finanzierung, Zuständigkeit13
 
-Für weitere gemeinnützige und wohltätige Zwecke stehen 15 Prozent
-der Lotteriemittel zur Verfügung.
-1
+1 Der Kanton führt für weitere gemeinnützige und wohltätige Zwecke
+einen Lotteriefonds.
 
-Für die Verteilung ist zuständig:
-1. die Finanzdirektion für Beiträge bis Fr. 20'000.-;
-2. der Regierungsrat für Beiträge über Fr. 20'000.-.
+Dem Fonds werden zugewiesen:
+10 Prozent der dem Kanton jährlich zufliessenden Lotteriemittel,
+insbesondere aus Landeslotterie und Zahlenlotto sowie der Gebühren aus Lotteriebewilligungen;
+2. die vom Landrat mit dem Budget oder durch besonderen Beschluss
+bereitgestellten Mittel;
+3. Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zu
+Gunsten gemeinnütziger und wohltätiger Zwecke, die nicht im engeren Sinn für kulturelle, denkmalpflegerische oder sportliche Zwecke gewidmet wurden;
+4. die Zinsen des Fondsvermögens.
 2
 
-Soweit diese Lotteriemittel in einem Jahr nicht verwendet werden,
-fliessen sie gemäss Art. 41 Abs. 2 Ziff. 2 des Denkmalschutzgesetzes7
-in den Denkmalpflegefonds.
+1.
+
 3
+
+1.
+2.
+
+Für die Verteilung ist im Rahmen der verfügbaren Mittel zuständig:
+die Finanzdirektion für Beiträge bis Fr. 20'000.-;
+der Regierungsrat für Beiträge über Fr. 20'000.-.
 
 Art. 16
 
 2. Verteilkriterien
 
-Die Lotteriemittel werden ausschliesslich für wohltätige, gemeinnützige und kulturelle Projekte verwendet.
-1
-
-Sie werden in erster Linie für Vorhaben im Kanton eingesetzt. Bei der
+1 Die Lotteriemittel werden ausschliesslich für wohltätige, gemeinnützige und kulturelle Projekte verwendet.
+2 Sie werden in erster Linie für Vorhaben im Kanton eingesetzt. Bei der
 Unterstützung von Projekten mit regionaler oder nationaler Bedeutung
 wird eine namhafte Beteiligung des Standortkantons zwingend vorausgesetzt.
-2
-
-Lotteriemittel stehen auch für Projekte der in- und ausländischen
+3 Lotteriemittel stehen auch für Projekte der in- und ausländischen
 Entwicklungszusammenarbeit sowie der Katastrophenhilfe und der humanitären Hilfe im In- und Ausland zur Verfügung.
-3
-
 4
 
 Es werden nur konkrete und kontrollierbare Projekte unterstützt.
@@ -285,29 +266,26 @@ Art. 17
 
 Bericht
 
-Die für die Verteilung zuständigen Instanzen veröffentlichen jährlich
+1 Die für die Verteilung zuständigen Instanzen veröffentlichen jährlich
 gemeinsam einen Bericht gemäss Art. 28 IKVLW4.
-1
-
 2
 
 Die Finanzverwaltung erarbeitet den Bericht.
 
+Stand: 1. Januar 2017
+
+5
+
+932.1
 Art. 18
+
+Kantonales Lotteriegesetz, kLG
 
 Spielsuchtabgabe
 
 Die Gesundheits- und Sozialdirektion entscheidet über die zweckgebundene Verwendung der dem Kanton zufliessenden Spielsuchtabgabe
 gemäss Art. 18 IKVLW4.
-
-Stand: 1. Januar 2016
-
-5
-
-932.1
 V.
-
-Kantonales Lotteriegesetz, kLG
 
 GEBÜHREN, RECHTSMITTEL, STRAFBESTIMMUNG
 
@@ -319,9 +297,8 @@ Die Erhebung amtlicher Kosten für das Bewilligungsverfahren und die
 Beaufsichtigung richtet sich nach der Gebührengesetzgebung9.
 1
 
-Für Tombolas und Lotterien, deren Erträge gemeinnützigen oder
+2 Für Tombolas und Lotterien, deren Erträge gemeinnützigen oder
 wohltätigen Zwecken dienen, kann die Gebühr teilweise oder ganz erlassen werden.
-2
 
 Art. 20
 
@@ -361,10 +338,15 @@ Aufhebung bisherigen Rechts
 
 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind
 aufgehoben, insbesondere die Einführungsverordnung vom 5. Januar
-1929 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten10.
-Art. 25
 
 6
+
+Kantonales Lotteriegesetz, kLG
+
+932.1
+
+1929 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten10.
+Art. 25
 
 Inkrafttreten
 
@@ -375,10 +357,6 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 2
 
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens1.
-
-Kantonales Lotteriegesetz, kLG
-
-932.1
 
 1
 
@@ -406,8 +384,11 @@ Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 960; 1489; in Kraft 
 12
 Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
 1. Januar 2016
+13
+Fassung gemäss Landratsbeschluss vom 28. September 2016, A 2016,1649, 2078; in
+Kraft sei 1. Januar 2017
 2
 
-Stand: 1. Januar 2016
+Stand: 1. Januar 2017
 
 7
