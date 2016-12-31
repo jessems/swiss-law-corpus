@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2205"
 title: "REGLEMENT über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/89540/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/89541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18074"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienreglement)
-(vom 8. Juli 2003 1 ; Stand am 1. Januar 2016)
+(vom 8. Juli 2003 1 ; Stand am 1. Januar 2017)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 24 der Verordnung vom 11. Dezember 2002 über die
@@ -174,8 +174,8 @@ a) ausbildungsbedingte Lebenshaltungskosten
 Ausbildung Kosten für Unterkunft und Verpflegung ausserhalb des Elternhauses an, gelten folgende Beträge als anerkannt:
 a) nur Mittagessen auswärts: 3 000 Franken;
 b) Kost und Logis auswärts: für Ausbildungen auf der Sekundarstufe II
-8 500 Franken, für die übrigen Ausbildungen oder im Jahr, nachdem die
-gesuchstellende Person das 19. Altersjahr erfüllt hat, 11 000 Franken; 9
+9 500 Franken, für die übrigen Ausbildungen oder im Jahr, nachdem die
+gesuchstellende Person das 19. Altersjahr erfüllt hat, 12 000 Franken; 9
 c) Aufenthalt in einem Internat: tatsächliche Kosten, höchstens aber die
 Beträge nach Buchstabe b.
 2 Die Ansätze gelten für Vollzeitausbildungen und für ein Jahr. Für Teilzeitausbildungen und für Ausbildungen, die weniger als ein Jahr dauern, sind
@@ -195,8 +195,8 @@ ___________
 Eingefügt durch RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
 (AB vom 23. April 2004).
 9
-Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2010).
+Fassung gemäss RRB vom 13. September 2016, in Kraft gesetzt auf den 1. Januar 2017
+(AB vom 23. September 2016).
 10
 Eingefügt durch RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
 (AB vom 23. April 2004).
@@ -265,7 +265,7 @@ Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 201
 
 10.2205
 c) auf der Tertiärstufe 3 000 Franken.
-3 Bei Lernenden wird beim Lohn ein Freibetrag von 3 000 Franken in Abzug
+3 Bei Lernenden wird beim Lohn ein Freibetrag von 4 000 Franken in Abzug
 gebracht. 20
 4 Liegt bei Vollzeitausbildung der tatsächliche Ferienverdienst über 15 000
 Franken, wird der darüber liegende Betrag zum obligatorischen Ferienverdienst hinzugerechnet. 21
@@ -300,8 +300,8 @@ von 50 000 Franken.
 ___________
 20
 
-Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2010).
+Fassung gemäss RRB vom 13. September 2016, in Kraft gesetzt auf den 1. Januar
+2017 (AB vom 23. September 2016).
 21
 Eingefügt durch RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
 (AB vom 23. Januar 2015).
@@ -328,15 +328,15 @@ Stipendienrechtliche Abzüge
 
 1 Die stipendienrechtlichen Abzüge betragen:
 
-a) 60 000 Franken 28 für in rechtlich und tatsächlich ungetrennter Ehe oder
-eingetragener Partnerschaft Lebende;
-b) 50 000 Franken für Alleinerziehende;
-c) 7 000 Franken für jedes minderjährige oder in Ausbildung stehende
+a) 65 000 Franken für in rechtlich und tatsächlich ungetrennter Ehe oder
+eingetragener Partnerschaft Lebende; 28
+b) 55 000 Franken für Alleinerziehende; 29
+c) 8 000 Franken für jedes minderjährige oder in Ausbildung stehende
 Kind, für dessen Unterhalt die Eltern oder der allein erziehende Elternteil
-sorgt;
+sorgt; 30
 d) die Staats-, Gemeinde-, Kirchen- und Bundessteuern der massgebenden Steuerveranlagung.
-2 Der Abzug gemäss Absatz 1 Buchstabe c entfällt in den Fällen nach Artikel 9b Absatz 1 Buchstabe c und Artikel 9b Absatz 2. 29
-Artikel 13a 30 Besondere Fälle
+2 Der Abzug gemäss Absatz 1 Buchstabe c entfällt in den Fällen nach Artikel 9b Absatz 1 Buchstabe c und Artikel 9b Absatz 2. 31
+Artikel 13a 32 Besondere Fälle
 1 Ist ein Elternteil der gesuchstellenden Person mit einer neuen Partnerin
 
 oder einem neuen Partner verheiratet, werden die stipendienrechtlichen
@@ -350,18 +350,24 @@ Teilweise Eltern unabhängige Berechnung
 
 Bei der teilweisen Eltern unabhängigen Berechnung nach Artikel 13 Absatz 3 der Stipendienverordnung wird als Fremdleistung nur jener Teil des
 Elternbeitrages angerechnet, der nach Abzug allfälliger Beiträge an die weiteren sich in Ausbildung befindenden Kinder 40 000 Franken übersteigt.
-
 ___________
 27
 
 Fassung gemäss RRB vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007
 (AB vom 25. August 2006).
 28
-Berichtigung gemäss RRB vom 26. Juni 2007 (AB vom 6. Juli 2007).
+Fassung gemäss RRB vom 13. September 2016, in Kraft gesetzt auf den 1. Januar
+2017 (AB vom 23. September 2016).
 29
+Fassung gemäss RRB vom 13. September 2016, in Kraft gesetzt auf den 1. Januar
+2017 (AB vom 23. September 2016).
+30
+Fassung gemäss RRB vom 13. September 2016, in Kraft gesetzt auf den 1. Januar
+2017 (AB vom 23. September 2016).
+31
 Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2011).
-30
+32
 Eingefügt durch RRB vom 6. März 2012, in Kraft gesetzt auf den 1. April 2012
 (AB vom 16. März 2012).
 
@@ -376,10 +382,10 @@ Artikel 15
 
 Höchst- und Mindestansätze
 
-1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 31
+1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 33
 
-a) 12 000 Franken bei unmündigen gesuchstellenden Personen; 32
-b) 16 000 Franken bei mündigen gesuchstellenden Personen; 33
+a) 12 000 Franken bei unmündigen gesuchstellenden Personen; 34
+b) 16 000 Franken bei mündigen gesuchstellenden Personen; 35
 c) 19 000 Franken bei verheirateten oder in eingetragener Partnerschaft
 lebenden gesuchstellenden Personen;
 d) 32 000 Franken bei verheirateten oder in eingetragener Partnerschaft
@@ -412,19 +418,19 @@ Verzinsung
 
 folgenden Monat zu verzinsen. Der Beginn der Verzinsung kann in begründeten Fällen aufgeschoben werden.
 2 Das Direktionssekretariat der Bildungs- und Kulturdirektion setzt den Beginn der Zinspflicht in Form einer Verfügung schriftlich fest.
-3 Sofern das Darlehen innert vier Monaten ab Beginn der Zinspflicht vollständig zurückbezahlt wird, entfällt die Zahlung eines Zinses. 34
+3 Sofern das Darlehen innert vier Monaten ab Beginn der Zinspflicht vollständig zurückbezahlt wird, entfällt die Zahlung eines Zinses. 36
 ___________
-31
+33
 
 Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2010).
-32
-Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
-(AB vom 19. Januar 2016).
-33
-Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
-(AB vom 19. Januar 2016).
 34
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 19. Januar 2016).
+35
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 19. Januar 2016).
+36
 Eingefügt durch RRB vom 14. April 2015, in Kraft gesetzt auf den 1. Mai 2015 (AB vom
 24. April 2015).
 
@@ -487,7 +493,7 @@ Ausfertigung des Darlehensvertrages
 1 Das Direktionssekretariat der Bildungs- und Kulturdirektion fertigt den Dar-
 
 lehensvertrag aus und unterbreitet ihn der Darlehensnehmerin oder dem
-Darlehensnehmer zur Unterzeichnung. 35
+Darlehensnehmer zur Unterzeichnung. 37
 2 Bei unmündigen Personen ist der Darlehensvertrag zusätzlich von der
 gesetzlichen Vertretung zu unterzeichnen.
 Artikel 24
@@ -504,7 +510,7 @@ Artikel 25
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 36 wird aufgehoben.
+Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 38 wird aufgehoben.
 Artikel 26
 
 Inkrafttreten
@@ -516,11 +522,11 @@ Frau Landammann: Dr. Gabi Huber
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-35
+37
 
 Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
 (AB vom 23. April 2004).
-36
+38
 RB 10.2205
 
 10
