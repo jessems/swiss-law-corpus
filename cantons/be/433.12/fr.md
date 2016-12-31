@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/131547/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/131552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les écoles moyennes (LEM)
-du 27.03.2007 (état au 01.08.2015)
+du 27.03.2007 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 43 de la Constitution cantonale 1),
@@ -29,8 +29,7 @@ Objectifs d’effet
 La présente loi doit garantir une offre de formation qui
 a
 
-prépare aux formations en haute école et à d’autres formations
-supérieures;
+prépare aux formations en haute école et à d’autres formations supérieures;
 b
 dispense aux élèves un enseignement général étendu et approfondi;
 c
@@ -49,16 +48,13 @@ e
 
 1)
 
-permettre l’acquisition d’une formation à large spectre après l’école
-obligatoire, qui satisfait à des exigences de qualité élevées en
-comparaison intercantonale;
-permettre aux élèves d’acquérir l’aptitude générale nécessaire pour
-entreprendre des études universitaires;
+permettre l’acquisition d’une formation à large spectre après l’école obligatoire, qui satisfait à des exigences de qualité élevées en comparaison
+intercantonale;
+permettre aux élèves d’acquérir l’aptitude générale nécessaire pour entreprendre des études universitaires;
 favoriser la perméabilité entre les différentes formations;
 développer chez les élèves la capacité à communiquer, le comportement
 éthique et la compréhension de l’environnement culturel;
-garantir des formations équivalentes pour les élèves francophones et
-germanophones;
+garantir des formations équivalentes pour les élèves francophones et germanophones;
 
 RSB 101.1
 * Tableaux des modifications à la fin du document
@@ -69,10 +65,8 @@ f
 
 2
 
-contribuer à équilibrer les chances de formation aux plans social,
-socioculturel et régional, à réaliser l’égalité de fait entre hommes et
-femmes et à éliminer les discriminations à l’égard des individus atteints de
-handicaps.
+contribuer à équilibrer les chances de formation aux plans social, socioculturel et régional, à réaliser l’égalité de fait entre hommes et femmes et
+à éliminer les discriminations à l’égard des individus atteints de handicaps.
 
 Art. 2
 Mesures
@@ -97,8 +91,7 @@ d’enseignement général du degré secondaire II et comprennent les gymnases
 et les écoles de culture générale. *
 2
 
-Le degré secondaire II désigne le degré de formation qui suit la scolarité
-obligatoire. *
+Le degré secondaire II désigne le degré de formation qui suit la scolarité obligatoire. *
 3
 
 Le degré tertiaire désigne le degré de formation qui suit le degré secondaire
@@ -106,10 +99,9 @@ II. *
 Art. 5
 Collaboration
 1
-La Direction de l’instruction publique crée les conditions propices à la
-collaboration entre les écoles moyennes d’une part, et les universités
-cantonales, les écoles polytechniques fédérales, les hautes écoles
-spécialisées et les hautes écoles pédagogiques d’autre part.
+La Direction de l’instruction publique crée les conditions propices à la collaboration entre les écoles moyennes d’une part, et les universités cantonales, les
+écoles polytechniques fédérales, les hautes écoles spécialisées et les hautes
+écoles pédagogiques d’autre part.
 
 2 Formations cantonales
 2.1 Dispositions générales
@@ -131,10 +123,8 @@ c
 d*
 
 peut proposer des formations en école de culture générale;
-peut proposer d’autres formations générales débouchant sur des
-diplômes d’enseignement général du degré secondaire II reconnus;
-peut proposer des formations spéciales préparant à l’entrée dans des
-filières de hautes écoles déterminées.
+peut proposer d’autres formations générales débouchant sur des diplômes d’enseignement général du degré secondaire II reconnus;
+peut proposer des formations spéciales préparant à l’entrée dans des filières de hautes écoles déterminées.
 
 e
 
@@ -143,27 +133,21 @@ Art. 7
 Vocation des formations
 1
 Les formations gymnasiales préparent les élèves à suivre des études dans
-une haute école universitaire ou pédagogique et dispensent une formation
-initiale à large spectre permettant d’accéder à d’autres formations du degré
-tertiaire.
+une haute école universitaire ou pédagogique et dispensent une formation initiale à large spectre permettant d’accéder à d’autres formations du degré tertiaire.
 2
 
-Elles transmettent des connaissances spécifiques approfondies et des
-compétences générales qui favorisent la compréhension de la méthodologie du
-travail scientifique.
+Elles transmettent des connaissances spécifiques approfondies et des compétences générales qui favorisent la compréhension de la méthodologie du travail scientifique.
 3
 
 Elles favorisent chez les élèves
 
 a
 
-la capacité à trouver leurs marques dans l’environnement social,
-économique et culturel suisse et international et à y jouer un rôle;
+la capacité à trouver leurs marques dans l’environnement social, économique et culturel suisse et international et à y jouer un rôle;
 b
 la capacité à se livrer à des analyses critiques;
 c
-la capacité à comprendre l’évolution des connaissances et à
-l’appréhender de manière globale;
+la capacité à comprendre l’évolution des connaissances et à l’appréhender de manière globale;
 d
 la pensée interdisciplinaire;
 e
@@ -176,9 +160,8 @@ plan suisse.
 Art. 8
 Vocation particulière des formations
 1
-Les formations gymnasiales peuvent conduire à une maturité bilingue,
-soutenir des talents particuliers ou être spécifiquement axées sur les besoins
-des adultes.
+Les formations gymnasiales peuvent conduire à une maturité bilingue, soutenir des talents particuliers ou être spécifiquement axées sur les besoins des
+adultes.
 2
 
 Elles peuvent satisfaire d’autres besoins de formation particuliers.
@@ -202,28 +185,23 @@ par l’enseignement donné en 9 e année d’école obligatoire dans la section
 préparant aux écoles de maturité (section p), dans la partie francophone
 du canton.
 3
-Le Conseil-exécutif peut fixer une durée différente pour des formations
-gymnasiales à vocation particulière (art. 8) par voie d’ordonnance. ll peut
-déléguer partiellement ou totalement cette compétence à la Direction de
-l’instruction publique.
+Le Conseil-exécutif peut fixer une durée différente pour des formations gym nasiales à vocation particulière (art. 8) par voie d’ordonnance. ll peut déléguer
+partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 a
 
 Art. 10
 Organisation
 1
-L’enseignement gymnasial de 9e année est dispensé dans des classes
-spéciales des établissements communaux de la scolarité obligatoire ou dans
-des gymnases cantonaux.
+L’enseignement gymnasial de 9e année est dispensé dans des classes spéciales des établissements communaux de la scolarité obligatoire ou dans des
+gymnases cantonaux.
 2
 
 La commune décide si l’enseignement gymnasial de 9 e année est dispensé
 dans des établissements communaux de la scolarité obligatoire ou dans des
-gymnases cantonaux. S’il est dispensé dans des gymnases cantonaux, la
-commune conclut un contrat avec le canton.
+gymnases cantonaux. S’il est dispensé dans des gymnases cantonaux, la commune conclut un contrat avec le canton.
 3
 
-De la 10e à la 12e année scolaire, les formations gymnasiales sont
-dispensées dans des gymnases cantonaux.
+De la 10e à la 12e année scolaire, les formations gymnasiales sont dispensées dans des gymnases cantonaux.
 Enseignement gymnasial de 9e année: surveillance, direction et
 pouvoirs décisionnels
 1
@@ -236,26 +214,12 @@ Art. 11
 2
 
 S’il est dispensé dans un gymnase cantonal, la surveillance, la direction et les
-pouvoirs décisionnels reviennent aux autorités compétentes en vertu de la
-législation sur les écoles moyennes.
+pouvoirs décisionnels reviennent aux autorités compétentes en vertu de la législation sur les écoles moyennes.
 Art. 12
 Plans d'études
 1
-Le Conseil-exécutif édicte
-gymnasiales.
+Le Conseil-exécutif édicte les plans d’études pour les formations gymnasiales.
 2
-
-les
-
-plans
-
-d’études
-
-pour
-
-les
-
-formations
 
 Il peut déléguer partiellement ou totalement cette compétence à la Direction
 de l’instruction publique.
@@ -266,8 +230,7 @@ de l’instruction publique.
 
 Art. 13
 
-Moyens d’enseignement obligatoires pour l’enseignement
-gymnasial de 9e année
+Moyens d’enseignement obligatoires pour l’enseignement gymnasial de 9e année
 1
 La Direction de l’instruction publique peut déclarer obligatoire l’utilisation de
 certains moyens d’enseignement pour l’enseignement gymnasial de 9 e année,
@@ -280,9 +243,7 @@ qualités requises pour pouvoir suivre un enseignement aux exigences élevées
 dans la perspective d’études ultérieures dans une haute école universitaire.
 2
 
-Le Conseil-exécutif fixe les conditions et règle la procédure par voie
-d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à
-la Direction de l’instruction publique.
+Le Conseil-exécutif fixe les conditions et règle la procédure par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 15
 
 Restrictions d’admission
@@ -292,22 +253,18 @@ Le Conseil-exécutif peut fixer des restrictions d’admission pour les formatio
 gymnasiales à vocation particulière.
 2
 
-La fixation de restrictions d’admission présuppose que des mesures
-appropriées aient été prises pour éviter les restrictions et
+La fixation de restrictions d’admission présuppose que des mesures appropriées aient été prises pour éviter les restrictions et
 a
 b
 
-que les moyens financiers du canton ne permettent pas d’améliorer la
-capacité d’admission ou
-que la formation ne puisse plus être assurée autrement dans des
-conditions satisfaisantes.
+que les moyens financiers du canton ne permettent pas d’améliorer la capacité d’admission ou
+que la formation ne puisse plus être assurée autrement dans des conditions satisfaisantes.
 
 Art. 16
 2 Aptitudes
 1
-En cas de restrictions d’admission, les candidats et les candidates à la
-formation gymnasiale à vocation particulière sont sélectionnés en fonction de
-leurs aptitudes.
+En cas de restrictions d’admission, les candidats et les candidates à la formation gymnasiale à vocation particulière sont sélectionnés en fonction de leurs
+aptitudes.
 2
 
 La sélection est opérée sur la base d’une procédure d’admission portant sur
@@ -315,8 +272,7 @@ la formation concernée.
 3
 
 Le Conseil-exécutif règle la sélection par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction
-publique.
+partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 
 433.12
 
@@ -352,8 +308,7 @@ la Direction de l’instruction publique.
 Art. 20
 Commission cantonale de maturité
 1
-La Commission cantonale de maturité est responsable des examens de
-maturité gymnasiale.
+La Commission cantonale de maturité est responsable des examens de maturité gymnasiale.
 2
 
 Elle coordonne les examens de maturité et en assure la qualité.
@@ -383,9 +338,8 @@ Les formations en école de culture générale préparent les élèves à des
 
 2
 
-Elles dispensent une formation générale approfondie qui est axée sur les
-exigences des formations subséquentes du degré tertiaire et mettent l’accent
-sur l’application des connaissances dans les champs professionnels proposés.
+Elles dispensent une formation générale approfondie qui est axée sur les exigences des formations subséquentes du degré tertiaire et mettent l’accent sur
+l’application des connaissances dans les champs professionnels proposés.
 3
 
 Elles développent
@@ -402,8 +356,7 @@ les compétences dans le domaine éthique,
 les compétences dans le domaine esthétique,
 les capacités physiques.
 4
-Elles débouchent sur le certificat d’école de culture générale ou sur le
-certificat de maturité spécialisée reconnus sur le plan suisse.
+Elles débouchent sur le certificat d’école de culture générale ou sur le certificat de maturité spécialisée reconnus sur le plan suisse.
 Art. 22
 Vocation particulière des formations
 1
@@ -420,9 +373,7 @@ Durée
 Les formations en école de culture générale durent au moins trois ans.
 2
 
-Le Conseil-exécutif fixe la durée par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction
-publique.
+Le Conseil-exécutif fixe la durée par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 24
 Organisation
 1
@@ -446,22 +397,17 @@ de l’instruction publique.
 Art. 26
 Admission
 1
-Sont admis dans les formations en école de culture générale les élèves
-présumés avoir les aptitudes requises pour le domaine professionnel visé et
-pour satisfaire aux exigences de l’enseignement dans la perspective d’études
-ultérieures en haute école spécialisée.
+Sont admis dans les formations en école de culture générale les élèves présumés avoir les aptitudes requises pour le domaine professionnel visé et pour
+satisfaire aux exigences de l’enseignement dans la perspective d’études ultérieures en haute école spécialisée.
 2
 
-Le Conseil-exécutif fixe les conditions et règle la procédure par voie
-d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à
-la Direction de l’instruction publique.
+Le Conseil-exécutif fixe les conditions et règle la procédure par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 27
 
 Restrictions d’admission
 1 Fixation
 1
-Le Conseil-exécutif peut fixer des restrictions d’admission pour des
-formations en école de culture générale déterminées.
+Le Conseil-exécutif peut fixer des restrictions d’admission pour des formations en école de culture générale déterminées.
 2
 
 a
@@ -470,15 +416,12 @@ b
 La fixation de restrictions d’admission présuppose que
 les places proposées dans la formation subséquente du degré tertiaire
 soient en nombre insuffisant et que
-les moyens financiers du canton ne permettent pas d’améliorer la
-capacité d’admission.
+les moyens financiers du canton ne permettent pas d’améliorer la capacité d’admission.
 
 Art. 28
 2 Aptitudes
 1
-En cas de restrictions d’admission, les candidats et les candidates à la
-formation en école de culture générale sont sélectionnés en fonction de leurs
-aptitudes.
+En cas de restrictions d’admission, les candidats et les candidates à la formation en école de culture générale sont sélectionnés en fonction de leurs aptitudes.
 2
 
 La sélection est opérée sur la base d’une procédure d’admission portant sur
@@ -486,8 +429,7 @@ la formation concernée.
 3
 
 Le Conseil-exécutif règle la sélection par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction
-publique.
+partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 29
 Lieu de formation
 1
@@ -508,16 +450,13 @@ Promotion et examens finaux
 1
 Le Conseil-exécutif règle les promotions et les examens de certificat d’école
 de culture générale ou de maturité spécialisée par voie d’ordonnance. Il peut
-déléguer partiellement ou totalement cette compétence à la Direction de
-l’instruction publique.
+déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 31
 
-Commission cantonale d’examen pour les écoles de culture
-générale
+Commission cantonale d’examen pour les écoles de culture générale
 1
 La Commission cantonale d’examen pour les écoles de culture générale est
-responsable des examens de certificat d’école de culture générale et des
-examens de maturité spécialisée.
+responsable des examens de certificat d’école de culture générale et des examens de maturité spécialisée.
 2
 
 Elle coordonne les examens de certificat d’école de culture générale et les
@@ -540,10 +479,9 @@ spéciales préparant à l’entrée dans des filières de hautes écoles
 déterminées *
 Art. 32
 1
-Les autres formations générales débouchant sur des diplômes
-d’enseignement général du degré secondaire II reconnus sont régies par les
-prescriptions fédérales ou intercantonales y afférentes. Elles débouchent sur
-des certificats reconnus aux niveaux fédéral ou intercantonal. *
+Les autres formations générales débouchant sur des diplômes d’enseignement général du degré secondaire II reconnus sont régies par les prescriptions
+fédérales ou intercantonales y afférentes. Elles débouchent sur des certificats
+reconnus aux niveaux fédéral ou intercantonal. *
 2
 
 Les formations spéciales préparant à l’entrée dans des filières de hautes
@@ -555,9 +493,8 @@ L’admission et la compétence d’édicter les plans d’études sont régies 
 analogie par les dispositions relatives aux formations gymnasiales.
 4
 
-Le Conseil-exécutif règle ces formations et les examens finaux par voie
-d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à
-la Direction de l’instruction publique.
+Le Conseil-exécutif règle ces formations et les examens finaux par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la
+Direction de l’instruction publique.
 
 433.12
 
@@ -579,8 +516,7 @@ par voie d’ordonnance. Il veille à laisser une autonomie appropriée à ces
 écoles.
 4
 
-L’organisation détaillée des écoles moyennes ainsi que les tâches et les
-attributions des organes scolaires sont réglées dans les règlements d’école.
+L’organisation détaillée des écoles moyennes ainsi que les tâches et les attributions des organes scolaires sont réglées dans les règlements d’école.
 Art. 34
 Direction
 1
@@ -591,8 +527,7 @@ Plusieurs formations peuvent être subordonnées à la même direction d’écol
 
 3
 
-Les directions d’école sont responsables de la direction pédagogique, de
-l’exploitation et du développement de la qualité de l’école.
+Les directions d’école sont responsables de la direction pédagogique, de l’exploitation et du développement de la qualité de l’école.
 4
 
 Le service compétent de la Direction de l’instruction publique nomme les
@@ -601,8 +536,7 @@ membres des directions d’école qui assument la responsabilité générale des
 5
 
 Le Conseil-exécutif règle les tâches et les attributions des directions d’école
-par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette
-compétence à la Direction de l’instruction publique.
+par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 35
 Conférence des directions d’école
 1
@@ -613,14 +547,12 @@ représentants et représentantes.
 
 La Conférence des directions d’école de culture générale se compose d’un
 membre de chaque direction d’école de culture générale cantonale ou section
-d’école de culture générale cantonale. Elle peut être complétée par d’autres
-représentants et représentantes.
+d’école de culture générale cantonale. Elle peut être complétée par d’autres représentants et représentantes.
 3
 
-Les conférences sont en particulier responsables de la coordination
-opérationnelle des procédures d’admission. Elles conseillent le service
-compétent de la Direction de l’instruction publique pour les questions générales
-concernant les écoles moyennes et les formations.
+Les conférences sont en particulier responsables de la coordination opérationnelle des procédures d’admission. Elles conseillent le service compétent de
+la Direction de l’instruction publique pour les questions générales concernant
+les écoles moyennes et les formations.
 
 11
 
@@ -645,8 +577,7 @@ a
 b
 
 soutient l’ancrage régional des écoles;
-édicte les règlements d’école, sous réserve de l’approbation par la
-Direction de l’instruction publique;
+édicte les règlements d’école, sous réserve de l’approbation par la Direction de l’instruction publique;
 c
 ordonne les renvois d’élèves au sens de l’article 44, alinéa 4 et
 d
@@ -658,24 +589,19 @@ d’ordonnance.
 Art. 37
 Conférences du corps enseignant
 1
-Les conférences du corps enseignant sont des organes consultatifs de la
-direction d’école.
+Les conférences du corps enseignant sont des organes consultatifs de la direction d’école.
 2
 
-Elles examinent notamment les questions relatives à la pédagogie, aux
-innovations scolaires et à l’organisation de l’école.
+Elles examinent notamment les questions relatives à la pédagogie, aux innovations scolaires et à l’organisation de l’école.
 Art. 38
 Corps enseignant
 1
-Par l’enseignement qu’il dispense, le corps enseignant assume une
-responsabilité déterminante dans l’accomplissement de la vocation des
-formations.
+Par l’enseignement qu’il dispense, le corps enseignant assume une responsabilité déterminante dans l’accomplissement de la vocation des formations.
 Art. 39
 Statut du corps enseignant
 1
 Le statut du corps enseignant et des personnes qui assument une fonction
-dans la direction d’école, dans l’administration d’école ou dans des projets
-relevant de l’école est régi par la législation sur le statut du corps enseignant.
+dans la direction d’école, dans l’administration d’école ou dans des projets relevant de l’école est régi par la législation sur le statut du corps enseignant.
 2
 
 Les collaborateurs et les collaboratrices qui assument d’autres fonctions sont
@@ -689,16 +615,14 @@ Art. 40
 Participation du corps enseignant
 1
 Une délégation représentant le corps enseignant participe aux délibérations
-de la commission scolaire; elle a voix consultative et peut émettre des
-propositions.
+de la commission scolaire; elle a voix consultative et peut émettre des propositions.
 Art. 41
 Participation des élèves
 1
 Le Conseil-exécutif règle la participation des élèves par voie d’ordonnance. Il
 peut déléguer partiellement ou totalement cette compétence à la Direction de
 l’instruction publique.
-Absences et discipline dans l’enseignement gymnasial de 9e
-année
+Absences et discipline dans l’enseignement gymnasial de 9e année
 1
 Les absences, les dispenses, les mesures disciplinaires et la libération de
 l’obligation scolaire pour l’enseignement gymnasial de 9 e année sont régies par
@@ -711,32 +635,24 @@ Art. 43
 Règles applicables à la cohabitation et à la fréquentation des
 cours à partir de la 10e année
 1
-Les élèves sont tenus de respecter les règles arrêtées par l’école pour la
-cohabitation ainsi que les ordres du corps enseignant et de la direction d’école.
+Les élèves sont tenus de respecter les règles arrêtées par l’école pour la cohabitation ainsi que les ordres du corps enseignant et de la direction d’école.
 2
 
 La fréquentation des cours par les élèves est obligatoire, pour autant que la
 direction d’école n’en dispose pas autrement.
 3
 
-Le Conseil-exécutif règle les absences et les dispenses par voie
-d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à
-la Direction de l’instruction publique.
+Le Conseil-exécutif règle les absences et les dispenses par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 44
 Discipline et mesures à partir de la 10e année
 1
-Pour assurer la bonne marche de l’école, la direction de l’école et le corps
-enseignant prennent en premier lieu des mesures d’encadrement
-pédagogiques.
+Pour assurer la bonne marche de l’école, la direction de l’école et le corps enseignant prennent en premier lieu des mesures d’encadrement pédagogiques.
 2
 
-Ils prennent à l’encontre des élèves ayant contrevenu aux règles
-disciplinaires les mesures nécessaires pour assurer la bonne marche de
-l’enseignement.
+Ils prennent à l’encontre des élèves ayant contrevenu aux règles disciplinaires les mesures nécessaires pour assurer la bonne marche de l’enseignement.
 3
 
-Si l’élève contrevient gravement ou de manière répétée aux règles
-disciplinaires, la direction de l’école peut lui adresser une réprimande écrite.
+Si l’élève contrevient gravement ou de manière répétée aux règles disciplinaires, la direction de l’école peut lui adresser une réprimande écrite.
 
 13
 
@@ -746,8 +662,7 @@ disciplinaires, la direction de l’école peut lui adresser une réprimande éc
 
 Dans des cas particulièrement graves, la commission scolaire peut menacer
 l’élève de le ou la renvoyer ou l’exclure pendant une durée pouvant atteindre
-douze semaines. Si ces mesures restent sans effet, elle peut ordonner son
-renvoi.
+douze semaines. Si ces mesures restent sans effet, elle peut ordonner son renvoi.
 5
 
 Les parties doivent être entendues au préalable. Les éventuels recours n’ont
@@ -755,20 +670,16 @@ pas d’effet suspensif, à moins que l’autorité d’instruction ne l’ordon
 Art. 45
 Exemption de l’obligation de dénoncer
 1
-Pour autant que le bien des élèves l’exige, les services de conseil, les
-services de santé, le corps enseignant et leurs autorités de surveillance sont
-exemptés de l’obligation de dénoncer à l’autorité de poursuite pénale
-compétente les crimes poursuivis d’office conformément à l’article 48 de la loi
-du 11 juin 2009 portant introduction du code de procédure civile, du code de
-procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
+Pour autant que le bien des élèves l’exige, les services de conseil, les services de santé, le corps enseignant et leurs autorités de surveillance sont
+exemptés de l’obligation de dénoncer à l’autorité de poursuite pénale compétente les crimes poursuivis d’office conformément à l’article 48 de la loi du 11
+juin 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
 (LiCPM)1). *
 Art. 46
 
 Parents
 1 Enseignement gymnasial de 9e année
 1
-Les droits et les obligations des parents d’élèves suivant l’enseignement
-gymnasial de 9e année sont régis par la législation sur l’école obligatoire.
+Les droits et les obligations des parents d’élèves suivant l’enseignement gymnasial de 9e année sont régis par la législation sur l’école obligatoire.
 Art. 47
 2 A partir de la 10e année scolaire
 1
@@ -786,8 +697,7 @@ moyenne. *
 4
 
 Les droits et les devoirs conférés aux parents sont respectivement exercés et
-assumés par les personnes désignées dans le Code civil suisse 2) et
-conformément à ses dispositions.
+assumés par les personnes désignées dans le Code civil suisse 2) et conformément à ses dispositions.
 
 1)
 2)
@@ -814,57 +724,47 @@ d
 accomplissent leur vocation et d’éventuelles vocations particulières;
 respectent le plan d’études cantonal;
 respectent les droits fondamentaux des élèves;
-respectent les dispositions fédérales et intercantonales sur la
-reconnaissance des certificats de maturité gymnasiale et
+respectent les dispositions fédérales et intercantonales sur la reconnaissance des certificats de maturité gymnasiale et
 e
-se terminent par des examens de maturité se déroulant sous la
-responsabilité de la Commission cantonale de maturité et selon les
-dispositions cantonales.
+se terminent par des examens de maturité se déroulant sous la responsabilité de la Commission cantonale de maturité et selon les dispositions
+cantonales.
 2
-En ce qui concerne l’enseignement gymnasial de 9 e année, la
-reconnaissance de diplômes de fin d’études gymnasiales a valeur
-d’autorisation de gestion d’une école privée au sens de la législation sur l’école
-obligatoire.
+En ce qui concerne l’enseignement gymnasial de 9 e année, la reconnaissance de diplômes de fin d’études gymnasiales a valeur d’autorisation de gestion d’une école privée au sens de la législation sur l’école obligatoire.
 3
 
 Le service compétent de la Direction de l’instruction publique reconnaît des
-diplômes de fin d’études en école de culture générale délivrés par des
-institutions privées, si les formations
+diplômes de fin d’études en école de culture générale délivrés par des institutions privées, si les formations
 a
 
-accomplissent leur vocation et d’éventuelles autres vocations
-particulières;
+accomplissent leur vocation et d’éventuelles autres vocations particulières;
 b
 respectent le plan d’études cantonal;
 c
 respectent les droits fondamentaux des élèves;
 d
-respectent les dispositions intercantonales sur la reconnaissance des
-certificats délivrés par les écoles de culture générale et
+respectent les dispositions intercantonales sur la reconnaissance des certificats délivrés par les écoles de culture générale et
 e
 se terminent par des examens de certificat d’école de culture générale ou
 des examens de maturité spécialisée se déroulant sous la responsabilité
-de la Commission cantonale d’examen pour les écoles de maturité et
-selon les dispositions cantonales.
+de la Commission cantonale d’examen pour les écoles de maturité et selon les dispositions cantonales.
 4
 Le service compétent de la Direction de l’instruction publique peut reconnaître
 des diplômes sanctionnant des formations générales du degré secondaire II
 dispensées par des institutions privées si les formations *
 a
 b
+c
 
 respectent les droits fondamentaux des élèves;
 respectent les dispositions suisses ou intercantonales et
+se terminent par des examens se déroulant sous la responsabilité d’une
+commission cantonale et conformément aux dispositions cantonales.
 
 15
+5
 
 433.12
 
-c
-
-se terminent par des examens se déroulant sous la responsabilité d’une
-commission cantonale et conformément aux dispositions cantonales.
-5
 Le Conseil-exécutif règle la reconnaissance par voie d’ordonnance.
 
 4 Octroi de subventions
@@ -874,9 +774,8 @@ Subventions à des formations d’institutions privées sanctionnées
 par des diplômes reconnus
 1
 Le canton peut verser des subventions pour des formations et des diplômes
-d’institutions privées, si les diplômes font l’objet d’une reconnaissance
-cantonale et si la garantie est donnée que les consignes en matière de qualité
-sont respectées.
+d’institutions privées, si les diplômes font l’objet d’une reconnaissance cantonale et si la garantie est donnée que les consignes en matière de qualité sont
+respectées.
 2
 
 Les subventions sont des aides financières au sens de la législation sur les
@@ -899,15 +798,11 @@ Le Conseil-exécutif règle les détails par voie d’ordonnance.
 Art. 50
 Autres subventions
 1
-Le canton peut verser des subventions pour des formations spéciales
-d’institutions privées qui préparent à des filières de hautes écoles déterminées,
-pour autant que les prescriptions cantonales soient respectées.
+Le canton peut verser des subventions pour des formations spéciales d’institutions privées qui préparent à des filières de hautes écoles déterminées, pour
+autant que les prescriptions cantonales soient respectées.
 2
 
-Le canton peut soutenir par le biais de subventions d’autres formations
-générales du degré secondaire II, pour autant qu’elles contribuent à accroître
-le potentiel économique du canton et qu’elles permettent d’accéder à un
-diplôme reconnu au niveau international. *
+Le canton peut soutenir par le biais de subventions d’autres formations générales du degré secondaire II, pour autant qu’elles contribuent à accroître le potentiel économique du canton et qu’elles permettent d’accéder à un diplôme reconnu au niveau international. *
 3
 
 Le canton peut soutenir par le biais de subventions d’autres efforts en faveur
@@ -923,9 +818,7 @@ du plan d’études, des manifestations culturelles organisées par et pour les
 Art. 51
 Compétence en matière d’autorisation de dépenses
 1
-Les subventions et les charges liées à leur affectation sont du ressort de
-l’organe compétent selon la législation sur le pilotage des finances et des
-prestations.
+Les subventions et les charges liées à leur affectation sont du ressort de l’organe compétent selon la législation sur le pilotage des finances et des prestations.
 Art. 52
 Contrats de prestations
 1
@@ -944,17 +837,14 @@ La Direction de l’instruction publique détermine et analyse régulièrement l
 besoins en prestations et fixe les normes qualitatives pour les formations.
 2
 
-Les prestations d’institutions privées sont prises en compte dans la
-détermination des besoins et la planification.
+Les prestations d’institutions privées sont prises en compte dans la détermination des besoins et la planification.
 3
 
-La Direction de l’instruction publique veille à une utilisation ciblée des
-ressources disponibles et à une offre de formations qui réponde aux besoins,
-dans le cadre des directives stratégiques du Conseilexécutif.
+La Direction de l’instruction publique veille à une utilisation ciblée des ressources disponibles et à une offre de formations qui réponde aux besoins, dans
+le cadre des directives stratégiques du Conseilexécutif.
 4
 
-Le service compétent de la Direction de l’instruction publique contrôle
-régulièrement la qualité des formations.
+Le service compétent de la Direction de l’instruction publique contrôle régulièrement la qualité des formations.
 Art. 54
 Formations
 1
@@ -994,15 +884,13 @@ sens de la loi du 14 juin 2005 sur la formation professionnelle, la formation
 continue et l’orientation professionnelle (LFOP)1).
 3
 
-Le service compétent de la Direction de l’instruction publique veille à un
-reporting et un controlling réguliers.
+Le service compétent de la Direction de l’instruction publique veille à un reporting et un controlling réguliers.
 
 6 Financement des formations cantonales
 Art. 57
 Financement de l’enseignement gymnasial de 9e année *
 1
-Le financement de l’enseignement gymnasial de 9 e année est régi par la
-législation sur la péréquation financière et la compensation des charges.
+Le financement de l’enseignement gymnasial de 9 e année est régi par la législation sur la péréquation financière et la compensation des charges.
 Art. 58 *
 
 …
@@ -1016,14 +904,11 @@ Art. 60
 Cantines et internats
 1
 Le canton peut prendre à sa charge une partie des frais annuels de cantines
-et d’internats, dans la mesure où ces institutions sont nécessaires pour des
-raisons pédagogiques ou liées à l’organisation de l’enseignement et où elles ne
+et d’internats, dans la mesure où ces institutions sont nécessaires pour des raisons pédagogiques ou liées à l’organisation de l’enseignement et où elles ne
 peuvent pas être proposées avec une couverture complète des coûts.
 2
 
-Le Conseil-exécutif règle le financement par voie d’ordonnance. Il peut
-déléguer partiellement ou totalement cette compétence à la Direction de
-l’instruction publique.
+Le Conseil-exécutif règle le financement par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 61
 
 Taxes
@@ -1042,8 +927,7 @@ RSB 435.11
 Art. 62
 2 A partir de la 10e année scolaire
 1
-L’enseignement à partir de la 10e année scolaire est gratuit. L’alinéa 2 est
-réservé.
+L’enseignement à partir de la 10e année scolaire est gratuit. L’alinéa 2 est réservé.
 2
 
 Un écolage couvrant au plus 50 pour cent des coûts peut être prélevé pour
@@ -1059,8 +943,7 @@ c
 les prestations supplémentaires proposées dans les filières de formation
 qui soutiennent les talents particuliers.
 3
-Des taxes peuvent être prélevées pour les procédures d’admission et
-d’examen.
+Des taxes peuvent être prélevées pour les procédures d’admission et d’examen.
 4
 
 Les élèves financent eux-mêmes les frais de matériel scolaire personnel ainsi
@@ -1072,21 +955,16 @@ Le Conseil-exécutif règle les taxes par voie d’ordonnance.
 Art. 63
 Indemnités
 1
-Le Conseil-exécutif fixe l’indemnité des membres de la Commission
-cantonale de maturité, de la Commission cantonale d’examen pour les écoles
-de culture générale ainsi que des experts et expertes d’examen par voie
-d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à
-la Direction de l’instruction publique.
+Le Conseil-exécutif fixe l’indemnité des membres de la Commission cantonale de maturité, de la Commission cantonale d’examen pour les écoles de
+culture générale ainsi que des experts et expertes d’examen par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 64
 Compétences en matière d’autorisation de dépenses
 1
 Le Conseil-exécutif autorise les dépenses nécessaires au financement des
-formations cantonales. Les compétences en matière d’autorisation de
-dépenses de la Direction de l’instruction publique sont réservées.
+formations cantonales. Les compétences en matière d’autorisation de dépenses de la Direction de l’instruction publique sont réservées.
 2
 
-Les compétences ordinaires en matière d’autorisation de dépenses
-s’appliquent aux investissements.
+Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
 
 19
 
@@ -1098,15 +976,12 @@ Fréquentation scolaire intercantonale
 1
 Le service compétent de la Direction de l’instruction publique peut autoriser
 des élèves dont le domicile légal en matière de subsides de formation est situé
-en dehors du canton à suivre une formation dans une école moyenne
-cantonale, dans le cadre des places disponibles, si la prise en charge des frais
-par le canton de domicile, l’élève ou un tiers est garantie.
+en dehors du canton à suivre une formation dans une école moyenne cantonale, dans le cadre des places disponibles, si la prise en charge des frais par le
+canton de domicile, l’élève ou un tiers est garantie.
 2
 
-Les écolages applicables aux élèves dont le domicile légal en matière de
-subsides de formation est situé en dehors du canton sont conformes aux tarifs
-fixés dans la Convention scolaire régionale (CSR 2000) concernant l’accueil
-réciproque d’élèves1).
+Les écolages applicables aux élèves dont le domicile légal en matière de subsides de formation est situé en dehors du canton sont conformes aux tarifs
+fixés dans la Convention scolaire régionale (CSR 2000) concernant l’accueil réciproque d’élèves1).
 3
 
 Les élèves ayant leur domicile légal en matière de subsides de formation
@@ -1115,8 +990,7 @@ formations proposées dans les écoles moyennes cantonales peuvent voir leurs
 frais pris en charge totalement ou partiellement par le canton.
 4
 
-Les conventions scolaires intercantonales sont réservées, pour autant
-toutefois que le canton ait accepté les formations extracantonales concrètes.
+Les conventions scolaires intercantonales sont réservées, pour autant toutefois que le canton ait accepté les formations extracantonales concrètes.
 5
 
 Le Conseil-exécutif règle la fréquentation scolaire extracantonale par voie
@@ -1124,31 +998,42 @@ d’ordonnance.
 Art. 66
 Conventions scolaires intercantonales sur les écolages
 1
-Le Conseil-exécutif est habilité à conclure des conventions sur les
-contributions aux écolages avec d’autres cantons.
+Le Conseil-exécutif est habilité à conclure des conventions sur les contributions aux écolages avec d’autres cantons.
 
 8 Protection des données et voies de droit
 Art. 67
 Protection des données
 1
-Le Conseil-exécutif règle par voie d’ordonnance le traitement et la
-communication dans les écoles de données personnelles qui ne sont pas
-particulièrement dignes de protection.
+Le traitement et la communication des données personnelles d’élèves sont
+régis par la législation sur la protection des données. *
 2
 
-En vue de garantir la qualité de la procédure d’admission, les notes de
-bulletin des élèves peuvent être communiquées à la fin du premier semestre
-aux écoles dont ils sont issus.
+De plus, les personnes chargées de l’exécution de la présente loi peuvent se
+communiquer au cas par cas les données d’élèves, y compris les données particulièrement dignes de protection, qui sont impérativement nécessaires pour
+l’accomplissement des différentes tâches légales. Les obligations particulières
+de garder le secret sont réservées. *
 1)
 
-Abrogée par AGC du 27.1.2009 relatif à l'adhésion à la Convention scolaire régionale
-concernant l'accueil réciproque d'élèves et le versement de contributions (CSR 2009); RSB
-439.14
+Abrogée par AGC du 27.1.2009 relatif à l'adhésion à la Convention scolaire régionale concernant l'accueil réciproque d'élèves et le versement de contributions (CSR 2009); RSB 439.14
 
 433.12
 
 20
 
+3
+
+De plus, les personnes chargées de l’exécution de la présente loi peuvent
+communiquer les données d’élèves, y compris les données particulièrement
+dignes de protection, aux autorités des écoles dont sont issus les élèves, si la
+communication des données contribue à l’assurance-qualité des décisions
+d’orientation. *
+4
+
+Le traitement et la communication de données dans le cadre de la collaboration interinstitutionnelle (CII) sont régis par la législation cantonale sur le marché du travail. *
+5
+
+Le Conseil-exécutif règle par voie d’ordonnance le traitement des données
+personnelles qui ne sont pas particulièrement dignes de protection. *
 Art. 68
 Voies de droit
 1
@@ -1156,8 +1041,7 @@ Les décisions qui sont rendues en vertu de la présente loi sont susceptibles
 de recours devant la Direction de l’instruction publique. L’alinéa 4 est réservé. *
 2
 
-Les décisions et les décisions sur recours de la Direction de l’instruction
-publique peuvent être attaquées conformément aux dispositions de la loi du 23
+Les décisions et les décisions sur recours de la Direction de l’instruction publique peuvent être attaquées conformément aux dispositions de la loi du 23
 mai 1989 sur la procédure et la juridiction administratives (LPJA) 1).
 3
 
@@ -1165,60 +1049,51 @@ Les recours en contestation de notes de bulletin et de résultats d’examen ne
 sont examinés qu’au regard des violations du droit.
 4
 
-Les décisions rendues en vertu de la présente loi par des autorités
-communales sont susceptibles de recours conformément aux dispositions de la
-législation sur l’école obligatoire. *
+Les décisions rendues en vertu de la présente loi par des autorités communales sont susceptibles de recours conformément aux dispositions de la législation sur l’école obligatoire. *
 
 9 Exécution
 Art. 69
 Conseil-exécutif
 1
-Le Conseil-exécutif arrête les dispositions nécessaires à l’exécution de la
-présente loi par voie d’ordonnance.
+Le Conseil-exécutif arrête les dispositions nécessaires à l’exécution de la présente loi par voie d’ordonnance.
 Art. 70
 Direction de l’instruction publique
 1
 La Direction de l’instruction publique approuve les règlements d’école.
 2
 
-Elle peut autoriser ou organiser des évaluations, des enquêtes et des
-expériences pédagogiques.
+Elle peut autoriser ou organiser des évaluations, des enquêtes et des expériences pédagogiques.
 3
 
-Le service compétent de la Direction de l’instruction publique
-
 a
-b
-c
-
-statue sur la création et la suppression de classes;
-édicte des directives sur le nombre d’élèves par classe;
-nomme sur proposition de la commission scolaire les membres des
-directions d’école qui assument la responsabilité générale des
-établissements;
-d
-est responsable du reporting et du controlling d’institutions privées;
-e
-exerce la surveillance des commissions scolaires et de l’activité des
-prestataires de formations.
-4
-Elle exécute la législation fédérale et la législation cantonale pour autant que
-celles-ci n’en attribuent pas la compétence à d’autres unités administratives.
-
 1)
 
+Le service compétent de la Direction de l’instruction publique
+statue sur la création et la suppression de classes;
 RSB 155.21
 
 21
 
 433.12
 
+b
+c
+
+édicte des directives sur le nombre d’élèves par classe;
+nomme sur proposition de la commission scolaire les membres des directions d’école qui assument la responsabilité générale des établissements;
+d
+est responsable du reporting et du controlling d’institutions privées;
+e
+exerce la surveillance des commissions scolaires et de l’activité des prestataires de formations.
+4
+Elle exécute la législation fédérale et la législation cantonale pour autant que
+celles-ci n’en attribuent pas la compétence à d’autres unités administratives.
+
 10 Dispositions transitoires et dispositions finales
 Art. 71
 Formations selon l’ancien droit
 1
-Les élèves qui ont commencé des formations régies par l’ancien droit les
-terminent conformément à ce droit.
+Les élèves qui ont commencé des formations régies par l’ancien droit les terminent conformément à ce droit.
 Art. 72
 Procédures pendantes
 1
@@ -1243,8 +1118,7 @@ Les actes législatifs suivants sont modifiés:
 7.
 
 Loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
-minorité francophone du district bilingue de Bienne (Loi sur le statut
-particulier, LStP; RSB 102.1)
+minorité francophone du district bilingue de Bienne (Loi sur le statut particulier, LStP; RSB 102.1)
 Loi du 23 janvier 1993 sur le statut du personnel enseignant (LSE; RSB
 430.250), y compris modification du 25 septembre 2005
 Loi du 19 mars 1992 sur l’école obligatoire (LEO; RSB 432.210)
@@ -1256,6 +1130,10 @@ Loi du 5 septembre 1996 sur l’Université (LUni; RSB 436.11)
 Loi du 8 septembre 2004 sur la Haute école pédagogique germanophone
 (LEHP; RSB 436.91)
 
+433.12
+
+22
+
 Art. 75
 Abrogation d’actes législatifs
 1
@@ -1266,10 +1144,6 @@ Les actes législatifs suivants sont abrogés:
 loi du 12 septembre 1995 sur les écoles de maturité (LEMa) (RSB
 433.11),
 loi du 17 février 1986 sur l’Ecole du degré diplôme (RSB 433.51).
-
-433.12
-
-22
 
 Art. 76
 Entrée en vigueur
@@ -1312,9 +1186,13 @@ Décision
 21.03.2012
 21.03.2012
 21.01.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.01.2009
 01.01.2011
@@ -1332,6 +1210,11 @@ vigueur
 01.08.2012
 01.08.2013
 01.08.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -1356,6 +1239,11 @@ Art. 48 al. 4
 Art. 50 al. 2
 Art. 68 al. 4
 Art. 21 al. 1
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 3
+Art. 67 al. 4
+Art. 67 al. 5
 
 première version
 modifié
@@ -1374,6 +1262,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 
 08-7
 08-123
@@ -1392,6 +1285,11 @@ modifié
 12-61
 12-61
 15-46
+16-068
+16-068
+16-068
+16-068
+16-068
 
 433.12
 
@@ -1417,6 +1315,11 @@ Art. 48 al. 4
 Art. 50 al. 2
 Art. 57
 Art. 58
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 3
+Art. 67 al. 4
+Art. 67 al. 5
 Art. 68 al. 1
 Art. 68 al. 4
 
@@ -1435,11 +1338,15 @@ Art. 68 al. 4
 21.03.2012
 01.02.2011
 01.02.2011
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 29.10.2008
 21.03.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2013
 01.08.2013
@@ -1455,6 +1362,11 @@ vigueur
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2009
 01.08.2013
 
@@ -1479,6 +1391,11 @@ titre modifié
 abrogé
 modifié
 modifié
+introduit
+introduit
+introduit
+modifié
+modifié
 
 08-7
 12-61
@@ -1495,5 +1412,10 @@ modifié
 12-61
 11-105 | 12-11
 11-105 | 12-11
+16-068
+16-068
+16-068
+16-068
+16-068
 08-123
 12-61
