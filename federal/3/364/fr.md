@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC)"
 short: "LUsC"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20110101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la Confédération
 364
 
 (Loi sur l’usage de la contrainte, LUsC)
-du 20 mars 2008 (Etat le 1er janvier 2011)
+du 20 mars 2008 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 57, al. 2, 121 et 123, al. 1, de la Constitution1,
@@ -71,7 +71,7 @@ RS 101
 2
 FF 2006 2429
 3
-Nouvelle teneur selon le ch. II 11 de l'annexe à la loi du 19 mars 2010 sur l’organisation
+Nouvelle teneur selon le ch. II 11 de l’annexe à la L du 19 mars 2010 sur l’organisation
 des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
 
 1
@@ -157,7 +157,7 @@ ou rétablir une situation conforme au droit, en particulier:
 
 2
 
-Loi sur l'usage de la contrainte
+L sur l’usage de la contrainte
 
 364
 
@@ -200,9 +200,9 @@ Art. 10
 
 Avertissement
 
-1 Si les circonstances et le but visé le permettent, la contrainte et les mesures policiè-
+1 Si les circonstances et le but visé le permettent, la contrainte et les mesures poli-
 
-res doivent être précédées d’un avertissement.
+cières doivent être précédées d’un avertissement.
 2 L’avertissement doit être donné si possible dans une langue que comprend la
 
 personne concernée.
@@ -322,7 +322,7 @@ b.
 
 avant d’établir la liste des moyens auxiliaires et des armes visés à l’art. 16.
 
-Loi sur l'usage de la contrainte
+L sur l’usage de la contrainte
 
 364
 
@@ -414,9 +414,9 @@ Art. 25
 
 Médicaments
 
-1 Les médicaments ne peuvent pas être utilisés en lieu et place de moyens auxiliai-
+1 Les médicaments ne peuvent pas être utilisés en lieu et place de moyens auxi-
 
-res.
+liaires.
 2 Ils ne peuvent être prescrits, remis ou administrés que sur indication médicale et
 
 par des personnes autorisées en vertu de la législation sur les médicaments.
@@ -472,7 +472,7 @@ b.
 
 lorsque l’état de la personne laisse supposer des problèmes de santé.
 
-Loi sur l'usage de la contrainte
+L sur l’usage de la contrainte
 
 Art. 28
 
@@ -490,7 +490,7 @@ triement sont soumises à l’autorité du commandant de bord.
 
 Section 7
 
-Formation et formation continue
+Formation et formation continue5
 
 Art. 29
 
@@ -513,6 +513,9 @@ Contenu
 
 La formation et la formation continue doivent en particulier porter sur les points
 suivants:
+
+5
+
 a.
 
 comportement envers les personnes opposant de la résistance ou affichant
@@ -528,7 +531,8 @@ usage de moyens auxiliaires et d’armes;
 
 d.
 
-évaluation des risques d’atteinte à la santé résultant de l’utilisation de la force;
+évaluation des risques d’atteinte à la santé résultant de l’utilisation de la
+force;
 
 e.
 
@@ -542,6 +546,9 @@ g.
 
 comportement envers les personnes de cultures différentes.
 
+La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le
+1er janv. 2017, ne concerne que le texte italien (RO 2016 689; FF 2013 3265).
+
 7
 
 364
@@ -553,7 +560,7 @@ Section 8
 Responsabilité pour les dommages
 
 Art. 31
-1 La Confédération répond selon la loi du 14 mars 1958 sur la responsabilité5 des
+1 La Confédération répond selon la loi du 14 mars 1958 sur la responsabilité6 des
 
 dommages:
 a.
@@ -586,17 +593,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 20096
+Date de l’entrée en vigueur: 1er janvier 20097
 
-5
 6
+7
 
 8
 
 RS 170.32
 ACF du 12 nov. 2008
 
-Loi sur l'usage de la contrainte
+L sur l’usage de la contrainte
 
 364
 Annexe
@@ -604,9 +611,9 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
-…7
+…8
 
-7
+8
 
 Les modifications peuvent être consultées au RO 2008 5463.
 

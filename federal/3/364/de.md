@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG)"
 short: "ZAG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20110101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 und polizeilicher Massnahmen im Zuständigkeitsbereich
 des Bundes
 (Zwangsanwendungsgesetz, ZAG)
-vom 20. März 2008 (Stand am 1. Januar 2011)
+vom 20. März 2008 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 57 Absatz 2, 121 und 123 Absatz 1 der Bundesverfassung1,
@@ -57,6 +57,9 @@ e.
 
 für Private, die von diesen Behörden für die Erfüllung ihrer Aufgaben beigezogen werden.
 
+2 Für die Armee gilt das Gesetz nur, soweit sie im Inland Assistenzdienst für zivile
+
+Behörden des Bundes leistet.
 AS 2008 5463
 1
 SR 101
@@ -69,13 +72,9 @@ Fassung gemäss Anhang Ziff. II 11 des Strafbehördenorganisationsgesetzes vom
 1
 
 364
+Art. 3
 
 Polizeikoordination und Dienstleistungen
-
-2 Für die Armee gilt das Gesetz nur, soweit sie im Inland Assistenzdienst für zivile
-
-Behörden des Bundes leistet.
-Art. 3
 
 Verhältnis zum Verfahrensrecht des Bundes
 
@@ -139,20 +138,20 @@ Besondere Ausbildung
 
 Personen, die zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen
 eingesetzt werden, müssen dazu ausgebildet sein.
-
-2
-
-Zwangsanwendungsgesetz
-
 Art. 9
-
-364
 
 Grundsätze
 
 1 Polizeilicher Zwang und polizeiliche Massnahmen dürfen nur zur Aufrechterhal-
 
 tung oder Herstellung eines rechtmässigen Zustandes angewendet werden, insbesondere:
+
+2
+
+Zwangsanwendungsgesetz
+
+364
+
 a.
 
 zur Abwehr einer Gefahr;
@@ -167,8 +166,7 @@ zur Durchführung des Transportes von Personen, die Freiheitsbeschränkungen unt
 
 d.
 
-zur Verhinderung der Flucht von Personen, die Freiheitsbeschränkungen
-unterstehen;
+zur Verhinderung der Flucht von Personen, die Freiheitsbeschränkungen unterstehen;
 
 e.
 
@@ -210,8 +208,7 @@ sie eine schwere Straftat begangen haben;
 
 b.
 
-der dringende Verdacht besteht, dass sie eine schwere Straftat begangen
-haben.
+der dringende Verdacht besteht, dass sie eine schwere Straftat begangen haben.
 
 3 Ein Warnschuss darf nur abgegeben werden, wenn ein Warnruf wirkungslos bleibt
 
@@ -224,6 +221,7 @@ Identifizierbarkeit
 
 Personen, die zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen
 eingesetzt werden, müssen identifizierbar sein.
+
 3
 
 364
@@ -431,11 +429,9 @@ Art. 27
 
 Vorbereitung von Rückführungen auf dem Luftweg
 
-1 Die
+1 Die zwangsweise Rückführung von Personen auf dem Luftwege ist von den zu-
 
-zwangsweise Rückführung von Personen auf dem Luftwege ist von den
-zuständigen Behörden jeweils aufgrund der konkreten Umstände vorzubereiten.
-
+ständigen Behörden jeweils aufgrund der konkreten Umstände vorzubereiten.
 2 Die betroffenen Personen sind vorgängig zu orientieren und anzuhören, soweit
 
 der Vollzug selbst dadurch nicht in Frage gestellt wird; es ist ihnen insbesondere
@@ -471,7 +467,7 @@ müssen sie Gelegenheit haben, sich an eine Person ihres Geschlechts zu wenden.
 
 personen der Bordgewalt des Kommandanten oder der Kommandantin des Luftfahrzeugs.
 
-7. Abschnitt: Aus- und Weiterbildung
+7. Abschnitt: Aus- und Weiterbildung5
 Art. 29
 
 Programme und Koordination
@@ -490,6 +486,9 @@ Art. 30
 Inhalt
 
 In der Aus- und Weiterbildung werden insbesondere folgende Themen behandelt:
+
+5
+
 a.
 
 Umgang mit widerstandwilligen und gewaltbereiten Personen;
@@ -518,20 +517,19 @@ g.
 
 Umgang mit Personen aus anderen Kulturkreisen.
 
-8. Abschnitt: Haftung für Schäden
-Art. 31
-1 Der Bund haftet nach dem Verantwortlichkeitsgesetz vom 14. März 19585 für
-
-Schäden, die:
-5
-
-SR 170.32
+Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit
+1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689; BBl 2013 3729).
 
 7
 
 364
 
 Polizeikoordination und Dienstleistungen
+
+8. Abschnitt: Haftung für Schäden
+Art. 31
+1 Der Bund haftet nach dem Verantwortlichkeitsgesetz vom 14. März 19586 für
+Schäden, die:
 
 a.
 
@@ -540,8 +538,7 @@ haben;
 
 b.
 
-Organe der Kantone oder Private, die unmittelbar im Auftrag oder unter Leitung der Bundesbehörden tätig gewesen sind, widerrechtlich verursacht
-haben.
+Organe der Kantone oder Private, die unmittelbar im Auftrag oder unter Leitung der Bundesbehörden tätig gewesen sind, widerrechtlich verursacht haben.
 
 2 Hat der Bund Ersatz geleistet, so steht ihm der Rückgriff auf den Kanton zu, in
 
@@ -562,12 +559,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 20096
+Datum des Inkrafttretens: 1. Januar 20097
 
 6
+7
 
 8
 
+SR 170.32
 BRB vom 12. Nov. 2008
 
 Zwangsanwendungsgesetz
@@ -578,9 +577,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wir folgt geändert:
-…7
+…8
 
-7
+8
 
 Die Änderungen können unter AS 2008 5463 konsultiert werden.
 

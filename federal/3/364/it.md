@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe)"
 short: "LCoe"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20110101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-759-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ negli ambiti di competenza della Confederazione
 364
 
 (Legge sulla coercizione, LCoe)
-del 20 marzo 2008 (Stato 1° gennaio 2011)
+del 20 marzo 2008 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale1;
@@ -158,7 +158,7 @@ b.
 
 proteggere le autorità, gli edifici e le installazioni della Confederazione;
 
-Legge sulla coercizione
+L sulla coercizione
 
 c.
 
@@ -321,7 +321,7 @@ b.
 avere la possibilità di entrare in contatto con le persone incaricate della sua
 sorveglianza nel caso in cui necessitasse di aiuto.
 
-Legge sulla coercizione
+L sulla coercizione
 
 364
 
@@ -457,29 +457,29 @@ dante dell’aeromobile.
 
 6
 
-Legge sulla coercizione
+L sulla coercizione
 
 364
 
-Sezione 7: Formazione e perfezionamento
+Sezione 7: Formazione e formazione continua5
 Art. 29
 
 Programmi e coordinamento
 
-1 Il Consiglio federale disciplina i programmi di formazione e di perfezionamento
+1 Il Consiglio federale disciplina i programmi di formazione e di formazione conti-
 
-delle persone alle quali sono conferiti compiti che possono includere la coercizione
-di polizia e misure di polizia nel campo d’applicazione della presente legge. Consulta in merito i Cantoni e provvede al coordinamento necessario tra i servizi federali
-interessati e le autorità cantonali.
+nua delle persone alle quali sono conferiti compiti che possono includere la coercizione di polizia e misure di polizia nel campo d’applicazione della presente legge.6
+Consulta in merito i Cantoni e provvede al coordinamento necessario tra i servizi
+federali interessati e le autorità cantonali.
 2 Il Consiglio federale tiene conto dell’evoluzione della scienza e della tecnica.
-3 La Confederazione sostiene i programmi specifici di formazione e di perfeziona-
+3 La Confederazione sostiene i programmi specifici di formazione e di formazione
 
-mento delle persone incaricate del rinvio coatto per via aerea.
+continua delle persone incaricate del rinvio coatto per via aerea.7
 Art. 30
 
 Contenuto
 
-La formazione e il perfezionamento devono in particolare trattare i temi seguenti:
+La formazione e la formazione continua devono in particolare trattare i temi seguenti:8
 a.
 
 comportamento con le persone che oppongono resistenza e tendono a far uso
@@ -511,12 +511,34 @@ comportamento con persone di diversa provenienza culturale.
 
 Sezione 8: Responsabilità per danni
 Art. 31
-1 La Confederazione risponde conformemente alla legge del 14 marzo 19585 sulla
+1 La Confederazione risponde conformemente alla legge del 14 marzo 19589 sulla
 
 responsabilità per i danni causati illecitamente da:
 a.
 
+5
+6
+7
+8
+9
+
 organi federali nell’esecuzione della presente legge;
+
+Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+RS 170.32
+
+7
+
+364
+
+Coordinamento e prestazioni di servizio della polizia
 
 b.
 
@@ -527,16 +549,6 @@ o sotto la direzione delle autorità federali.
 
 tone al cui servizio si trova la persona che ha causato il danno. La procedura è retta
 dall’articolo 10 capoverso 1 della legge del 14 marzo 1958 sulla responsabilità.
-
-5
-
-RS 170.32
-
-7
-
-364
-
-Coordinamento e prestazioni di servizio della polizia
 
 Sezione 9: Disposizioni finali
 Art. 32
@@ -551,15 +563,15 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 20096
+Data dell’entrata in vigore: 1° gennaio 200910
 
-6
+10
 
 8
 
-DCF del 12 nov. 2008
+DCF del 12 nov. 2008.
 
-Legge sulla coercizione
+L sulla coercizione
 
 364
 Allegato
@@ -567,11 +579,11 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
-...7
+...11
 
-7
+11
 
-Le modifiche possono essere consultate alla RU 2008 5463.
+Le mod. possono essere consultate alla RU 2008 5463.
 
 9
 
