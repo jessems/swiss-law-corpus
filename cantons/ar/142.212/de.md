@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.212"
 title: "Personalverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9039/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/191422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2487"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalverordnung
 (PGV)
-vom 20. November 2007 (Stand 1. Januar 2016)
+vom 20. November 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 20051),
@@ -32,86 +32,40 @@ Diese Verordnung regelt das Nähere zum PG, soweit nicht der Kantonsrat
 zuständig ist.
 2
 
-Sie gilt für alle Angestellten des Kantons, die dem PG unterstellt sind.
+Sie gilt für die Angestellten des Kantons, sofern keine besondere Regelung
+besteht. *
+Art. 2 *
 
-Art. 2
-1
+…
 
-Nach den Vorschriften des Obligationenrechts2) werden angestellt:
-
-a)
-b)
-c)
-d)
-2
-
-Privatrechtliches Arbeitsverhältnis (Art. 4 PG)
-
-Lernende;
-Praktikantinnen und Praktikanten;
-Aushilfen;
-kurzfristige Stellvertreterinnen und Stellvertreter an Schulen.
-
-Nach den Vorschriften des OR können angestellt werden:
-
-a)
-b)
-c)
-d)
-
-Lehrende im Bereich der Weiterbildung;
-Landwirtschaftliche Kontrolleure;
-Jagdaufseherinnen und Jagdaufseher;
-Dolmetscherinnen und Dolmetscher;
-
-1)
-
-PG (bGS 142.21)
-OR (SR 220)
-* vgl. Änderungstabelle am Schluss des Erlasses
-Lf. Nr. / Abl. 1001
-2)
-
-1
-
-142.212
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-
-Ausserrhodische Gesetzessammlung
-
-Lehrabschlussprüfungsexpertinnen und -experten;
-Grundbuchinspektorin und Grundbuchinspektor;
-Landweibelin und Landweibel;
-Grundstückschätzerin und Grundstückschätzer;
-Tierärztinnen und Tierärzte;
-Nachtarbeitende im Durchgangszentrum;
-Assistenzlehrpersonen;
-Eichmeisterin und Eichmeister.
-
-3
-
-Für Angestellte, die nach den Vorschriften des OR beschäftigt werden, gelten sämtliche Vorschriften des PG und der Ausführungsvorschriften bezüglich Organisation und Zuständigkeit sowie diejenigen gesetzlichen Bestimmungen, deren Anwendung die Ausübung hoheitlicher Funktionen erfordert.
 Art. 3
 
-Gesamtarbeitsvertrag (Art. 5 PG)
+Gesamtarbeitsvertrag *
 
 1
 
 Der Regierungsrat beantragt dem Kantonsrat, gegebenenfalls Verhandlungen über einen Gesamtarbeitsvertrag aufzunehmen. Gleichzeitig gibt er
 nach Rücksprache mit der Vertretung der Angestellten die Zusammensetzung der Verhandlungsdelegation bekannt.
 
+1)
+
+PG (bGS 142.21)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1001
+
+1
+
+142.212
+
+Ausserrhodische Gesetzessammlung
+
 II. Personalpolitik und Sozialpartnerschaft
 Art. 4
 1
 
-Leitbild (Art. 6 PG)
+(2.)
+
+Leitbild *
 
 Das Leitbild zur Personalpolitik richtet sich nach folgenden Grundsätzen:
 
@@ -122,39 +76,29 @@ c)
 
 d)
 e)
-2
-
-(2.)
-
-Orientierung an der Aufgabenerfüllung des Kantons, den Bedürfnissen
-der Angestellten und der Bevölkerung, an den Möglichkeiten des Finanzhaushaltes sowie am sozialpartnerschaftlichen Verhältnis zwischen Kanton und Angestellten;
-Gewinnung und Erhaltung von geeigneten und motivierten Angestellten, die verantwortungsbewusst und leistungsorientiert handeln;
-Entwicklung und Nutzung des Potenzials der Angestellten, indem sie
-entsprechend ihrer Eignung und Fähigkeiten eingesetzt und gefördert
-werden;
-Regelmässige Förderung der Führungsfähigkeit der Vorgesetzten;
-besondere Sorgfalt bei der Besetzung der vorgesetzten Stelle;
-
-Ausserrhodische Gesetzessammlung
-
 f)
 g)
 h)
 i)
 j)
 
-142.212
+Art. 5
 
+Orientierung an der Aufgabenerfüllung des Kantons, den Bedürfnissen der Angestellten und der Bevölkerung, an den Möglichkeiten des
+Finanzhaushaltes sowie am sozialpartnerschaftlichen Verhältnis zwischen Kanton und Angestellten;
+Gewinnung und Erhaltung von geeigneten und motivierten Angestellten, die verantwortungsbewusst und leistungsorientiert handeln;
+Entwicklung und Nutzung des Potenzials der Angestellten, indem sie
+entsprechend ihrer Eignung und Fähigkeiten eingesetzt und gefördert
+werden;
+Regelmässige Förderung der Führungsfähigkeit der Vorgesetzten;
+besondere Sorgfalt bei der Besetzung der vorgesetzten Stelle;
 Unterstützung und Förderung des Angebots von Ausbildungsplätzen;
 Berücksichtigung und Unterstützung der Übernahme von Verantwortung in Familie und Gesellschaft;
 Gleichbehandlung von Frauen und Männern;
 Schutz der Gesundheit der Angestellten sowie Förderung der Arbeitssicherheit und der Gesundheitsprävention;
 Treffen von Vorkehrungen zum Schutz vor Diskriminierung und sexueller Belästigung am Arbeitsplatz.
-
-Art. 5
-
-Sozialpartnerkonferenz (Art. 7 PG)
-a) Zusammensetzung
+Sozialpartnerkonferenz
+a) Zusammensetzung *
 
 1
 
@@ -168,6 +112,13 @@ aus seiner Mitte und der Leiterin oder dem Leiter des Personalamtes vertreten.
 
 Die Personalverbände bestimmen die Vertretung der Angestellten. Sofern
 sich die Personalverbände zu einer Verbändekonferenz zusammenschliessen, bestimmt diese die Vertretung in der Sozialpartnerkonferenz.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
+142.212
+
 4
 
 Die Sozialpartner informieren einander frühzeitig über die Themen und die
@@ -185,45 +136,57 @@ b) Entschädigung
 Die Vertretung der Angestellten nach Art. 7 Abs. 1 PG erhält insgesamt
 eine pauschale Entschädigung von Fr. 3 000.– pro Jahr.
 
-III. Zuständigkeiten (Art. 9 PG)
+III. Zuständigkeiten *
 Art. 7
 
 (3.)
 
-Arbeitgeber – Anstalten und Betriebe
+Anstellungsbehörden *
 
 1
 
 Die Anstellung und Kündigung von Angestellten nachfolgender Anstalten
-und Betriebe gemäss Art. 9 Abs. 4 PG erfolgt durch deren Leitung:
-a)
+und Betriebe erfolgt durch deren Leitung: *
+a) *
+…
+b)
+Kantonsschule;
+c)
+Berufsbildungszentrum;
+d)–e) * …
+f)
+Strafanstalt Gmünden;
+g)
+Arbeitslosenkasse;
+h)
+RAV.
+2
 
-Spitalverbund Appenzell Ausserrhoden;
+Soweit keine abweichende Regelung besteht, erfolgen Anstellung und Kündigung von Angestellten der Departemente durch die Vorsteherin oder den
+Vorsteher des Departements. *
+Art. 7a *
+
+Aufgabendelegation
+
+1
+
+Die Anstellungsbehörde kann personalrechtliche Tätigkeiten an unterstellte
+Organisationseinheiten delegieren.
+2
+
+Nicht delegierbar sind Begründung, Änderung und Beendigung von
+Arbeitsverhältnissen sowie der Erlass von Verfügungen im Sinne von Art. 70
+Abs. 1bis PG.
+
 3
 
 142.212
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-
-Kantonsschule;
-Berufsbildungszentrum;
-IV-Stelle;
-Ausgleichskasse;
-Strafanstalt Gmünden;
-Arbeitslosenkasse;
-RAV.
-
 Art. 8
 1
 
 Ausserrhodische Gesetzessammlung
 
-Vorgesetzte Stelle (Art. 11 PG)
+Vorgesetzte Stelle *
 
 Die vorgesetzte Stelle ist in ihrem Bereich verantwortlich für
 
@@ -241,56 +204,18 @@ die Überstundenkontrolle.
 
 Art. 9
 
-Personalamt und Personaldienste (Art. 12 PG)
-a) Personalamt
+Personalamt *
 
 1
 
-Zur Sicherstellung der einheitlichen Anwendung des PG und dessen Ausführungsbestimmungen sind sämtliche Weisungen, Richtlinien und dergleichen durch das Personalamt zu prüfen.
+Das Personalamt sorgt für eine einheitliche Anwendung des Personalrechts. *
 2
 
-Die Arbeitgeber melden an das Personalamt die
+Das Personalamt erstattet dem Regierungsrat nach den Anweisungen des
+Departements Finanzen periodisch Bericht über die Entwicklung des Personalbereichs und den Vollzug des Personalrechts. *
+Art. 10–11 *
 
-a)
-b)
-c)
-
-1)
-
-4
-
-Informationen nach Art. 8;
-in ihrem Bereich angewendeten Arbeitszeitmodelle;
-die von den Angestellten wahrgenommenen öffentlichen Ämter und
-Nebentätigkeiten, sofern eine Bewilligung erteilt worden ist.
-
-BVO (bGS 142.211)
-
-Ausserrhodische Gesetzessammlung
-
-Art. 10
-
-142.212
-
-b) Personaldienste (Art. 12 Abs. 5 PG)
-
-1
-
-Der Spitalverbund Appenzell Ausserrhoden und die Kantonsschule führen
-einen Personaldienst. Diese Personaldienste übernehmen die Aufgaben und
-Pflichten des Personalamtes.
-2
-
-Die Personaldienste des Spitalverbundes Appenzell Ausserrhoden und der
-Kantonsschule und das Personalamt koordinieren den Vollzug des PG und
-der Ausführungsvorschriften und gewährleisten den gegenseitigen Informationsaustausch.
-Art. 11
-
-c) Organisationseinheiten mit personalrechtlichen Tätigkeiten
-
-1
-
-Das Personalamt kann einzelne Organisationseinheiten mit personalrechtlichen Tätigkeiten beauftragen.
+…
 
 IV. Beginn des Arbeitsverhältnisses
 Art. 12
@@ -301,62 +226,66 @@ Stellenbeschrieb
 
 1
 
-Der Arbeitgeber erlässt für jede Stelle einen Stellenbeschrieb, der über Aufgaben, Verantwortung und Kompetenzen Auskunft gibt. Im Weiteren enthält
-der Stellenbeschrieb Angaben über die Anstellungsart (öffentlich oder privatrechtlich), das Arbeitspensum (Vollzeit, Teilzeit oder stundenweiser Einsatz)
-und einen Hinweis auf die Funktionsbewertung.
+Die Anstellungsbehörde erlässt für jede Stelle einen Stellenbeschrieb. Dieser gibt Auskunft über Aufgaben, Verantwortung, Kompetenzen, Anforderungsprofil und besondere Arbeitsbedingungen und dient als Grundlage für
+die Funktionsbewertung. *
 2
 
-Der Stellenbeschrieb wird regelmässig und bei jedem Stellenwechsel oder
-bei wesentlichen organisatorischen Veränderungen überprüft und allenfalls
-angepasst und ist vom Arbeitgeber und der oder dem Angestellten zu unterzeichnen.
+Der Stellenbeschrieb wird regelmässig sowie bei jedem Stellenwechsel
+und bei wesentlichen organisatorischen Veränderungen überprüft und allenfalls angepasst. Anstellungsbehörden und Angestellte unterzeichnen ihn mit
+Datumsvermerk. *
 3
 
-Das Personalamt erlässt Weisungen über die Gestaltung und den Inhalt
-des Stellenbeschriebs.
-Art. 13
+Das Personalamt stellt verbindliche Musterformulare zur Verfügung. *
 
-Ausschreibung einer Stelle (Art. 13 PG)
+1)
 
-1
+BVO (bGS 142.211)
 
-Das Personalamt ist in Zusammenarbeit mit den Arbeitgebern für die Stellenausschreibung zuständig.
-2
-
-Die Stellenausschreibung richtet sich nach dem Stellenbeschrieb und dem
-Anforderungsprofil.
-
-5
-
-142.212
+4
 
 Ausserrhodische Gesetzessammlung
 
+Art. 13
+
+142.212
+
+Ausschreibung einer Stelle *
+
+1
+
+Das Personalamt ist in Zusammenarbeit mit der Anstellungsbehörde für die
+Stellenausschreibung zuständig. *
+2
+
+Die Stellenausschreibung richtet sich nach dem Anforderungsprofil des
+Stellenbeschriebs. *
 3
 
 Sie gilt als öffentlich, wenn sie im Amtsblatt, im Internet und in einem Medium erscheint, welches einer unbestimmten Anzahl möglicher Interessentinnen und Interessenten zugänglich ist und von diesen üblicherweise konsultiert wird.
 4
 
-Ausnahmsweise kann auf eine öffentliche Ausschreibung insbesondere
-dann verzichtet werden, wenn bereits eine grössere Anzahl von Interessentinnen oder Interessenten bekannt ist, eine Ausschreibung mit unverhältnismässigen Kosten verbunden wäre oder ein interner Wechsel aufgrund des
-Anforderungsprofils möglich ist. Soll auf eine öffentliche Ausschreibung verzichtet werden, ist dazu in jedem Fall vorgängig die Zustimmung des Personalamtes einzuholen.
+Auf eine öffentliche Ausschreibung kann verzichtet werden, wenn bereits
+eine grössere Anzahl von Interessentinnen oder Interessenten bekannt ist
+oder eine Stelle intern besetzt wird. *
 Art. 14
 
-Auswahl der Angestellten (Art. 14 PG)
+Auswahl der Angestellten *
 
 1
 
-Das Personalamt bestätigt den Eingang der Bewerbungsunterlagen zusammen mit der Mitteilung über das weitere Vorgehen und retourniert nach
-der Vorselektion den nicht berücksichtigten Stellenbewerbenden die Bewerbungsdossiers mit einer schriftlichen Absage.
+Dem Personalamt obliegt die administrative Abwicklung der Personalgewinnung. *
 2
 
-Der Arbeitgeber führt zusammen mit dem Personalamt die Selektionsgespräche. Die Gespräche sind strukturiert zu führen und zu protokollieren.
-Das Personalamt kann auf eine Teilnahme verzichten.
+Die Anstellungsbehörde führt zusammen mit dem Personalamt die Selektionsgespräche. *
 3
 
-Das zuständige Departement kann, in Absprache mit dem Personalamt
-und im Rahmen der finanziellen Vorgaben, als weitere Entscheidungsgrundlage Gutachten einholen oder Assessments durchführen.
+Das Personalamt kann für die Entscheidfindung in Absprache mit der Anstellungsbehörde und mit Zustimmung der Bewerberin oder des Bewerbers
+Gutachten einholen oder Assessments durchführen lassen. Das Gutachten
+oder der Assessmentbericht sind der Bewerberin oder dem Bewerber zu eröffnen. *
 Art. 15
 1
+
+Arbeitsvertrag
 
 Im Arbeitsvertrag ist mindestens festzuhalten:
 
@@ -368,11 +297,6 @@ e)
 f)
 g)
 h)
-i)
-
-6
-
-Arbeitsvertrag
 
 die Vertragsparteien;
 die Stellenbezeichnung;
@@ -382,17 +306,23 @@ der Beginn des Arbeitsverhältnisses;
 die Dauer des Arbeitsverhältnisses;
 der Beschäftigungsgrad;
 der Lohn;
-die Abgeltungen;
+5
+
+142.212
+i)
+j) *
+k) *
+l) *
+2
 
 Ausserrhodische Gesetzessammlung
 
-j)
-2
+die Abgeltungen;
+die zusätzlichen Vereinbarungen;
+die Dauer der Probezeit oder den Verzicht darauf;
+die Kündigungsfrist.
 
-142.212
-
-die zusätzlichen Vereinbarungen.
-Das Personalamt erlässt verbindliche Musterarbeitsverträge.
+…*
 
 V. Arbeitsverhältnisse für Lehrende an kantonalen Schulen
 
@@ -410,14 +340,15 @@ c)
 
 unbefristete mit einem fixen Beschäftigungsgrad;
 unbefristete mit einem variablen Beschäftigungsgrad innerhalb einer
-Bandbreite. Der Arbeitgeber legt jeweils für ein Schuljahr den Beschäftigungsgrad innerhalb der vertraglich vereinbarten Bandbreite fest. Er
-teilt den Entscheid sowie den angepassten Lohn spätestens einen Monat vor Schuljahresbeginn der oder dem Lehrenden schriftlich mit. Die
-Bandbreite beträgt unabhängig vom Beschäftigungsgrad maximal:
+Bandbreite. Der Arbeitgeber legt jeweils für ein Schuljahr den Beschäftigungsgrad innerhalb der vertraglich vereinbarten Bandbreite
+fest. Er teilt den Entscheid sowie den angepassten Lohn spätestens
+einen Monat vor Schuljahresbeginn der oder dem Lehrenden schriftlich mit. Die Bandbreite beträgt unabhängig vom Beschäftigungsgrad
+maximal:
 1.
-Vier Lektionen für Lehrende, die nach Anhang 3 bei einem vollen
-Pensum 23 oder 25 Wochenlektionen unterrichten;
+Vier Lektionen für Lehrende, die nach Anhang 3 bei einem vollen Pensum 23 oder 25 Wochenlektionen unterrichten;
 2.
-Sechs Lektionen für Lehrende, die nach Anhang 3 bei einem vollen Pensum 29 Wochenlektionen unterrichten;
+Sechs Lektionen für Lehrende, die nach Anhang 3 bei einem
+vollen Pensum 29 Wochenlektionen unterrichten;
 befristete mit einem fixen Beschäftigungsgrad.
 
 2
@@ -427,42 +358,40 @@ a)
 
 b)
 
+6
+
 der fixe Beschäftigungsgrad erhöht oder die Bandbreite überschritten
-werden. Der positive Saldo darf maximal 4 Wochenlektionen betragen.
-Er ist nach Rücksprache mit der oder dem Lehrenden baldmöglichst
-durch Kompensation abzubauen.
+werden. Der positive Saldo darf maximal 4 Wochenlektionen betragen. Er ist nach Rücksprache mit der oder dem Lehrenden baldmöglichst durch Kompensation abzubauen.
 der fixe Beschäftigungsgrad reduziert oder die Bandbreite unterschritten werden. Der negative Saldo darf maximal 2 Wochenlektionen betragen und ist im folgenden Schuljahr zu kompensieren.
-
-7
-
-142.212
 
 Ausserrhodische Gesetzessammlung
 
 VI. Einzelheiten zu den Rechten
 Art. 17
 
+142.212
 (6.)
 
-Ferien, Feiertage, Freitage und Urlaub (Art. 50 und Art. 51 PG)
-a) Ferien
+Ferien *
 
 1
 
 Der Ferienbezug wird so früh als möglich, in der Regel 3 Monate im Voraus, festgelegt. In Ausnahmefällen, namentlich bei Beendigung des Arbeitsverhältnisses, ist eine kurzfristige Anordnung zulässig, sofern dies den Ferienzweck nicht vereitelt.
 2
 
-In Ausnahmefällen kann der Arbeitgeber einen zeitlich befristeten Ferienstopp anordnen, sofern die betrieblichen Verhältnisse eine solche Massnahme erfordern. Der Arbeitgeber veranlasst die Entschädigung der bei den Angestellten durch den Ferienstopp nutzlos gewordenen Aufwendungen.
+In Ausnahmefällen kann die Anstellungsbehörde einen zeitlich befristeten
+Ferienstopp anordnen, sofern die betrieblichen Verhältnisse eine solche
+Massnahme erfordern. Sie veranlasst die Entschädigung der bei den Angestellten durch den Ferienstopp nutzlos gewordenen Aufwendungen. *
 3
 
-Ferienansprüche, welche im Folgejahr nicht bezogen wurden, verfallen entschädigungslos. Über Ausnahmen entscheidet der Regierungsrat.
+Ferien, welche trotz rechtzeitiger Anordnung auch im Folgejahr nicht bezogen wurden, verfallen entschädigungslos. *
 4
 
 Die Kürzung der Ferien bei Arbeitsverhinderung infolge Krankheit, Unfall,
 militärischen oder ähnlichen Dienstleistungen wird pro Kalenderjahr berechnet.
 Art. 18
 
-b) Feiertage und Freitage (Art. 52 PG)
+Feiertage und Freitage *
 
 1
 
@@ -483,8 +412,6 @@ d)
 
 e)
 
-8
-
 eigene Hochzeit: 2 Tage
 Hochzeit der Kinder, Stiefkinder oder Pflegekinder, Geschwister, Eltern: 1 Tag
 Geburt des eigenen Kindes oder Adoption eines Kindes: 2 Tage
@@ -499,28 +426,29 @@ Lebenspartnerin/ Lebenspartner: 3 Tage
 3.
 in der Familie oder im eigenen Haushalt: 3 Tage
 
-Ausserrhodische Gesetzessammlung
+7
 
 142.212
+
+Ausserrhodische Gesetzessammlung
 
 4.
 
 f)
+4
 
 naher Verwandter ausserhalb des eigenen Haushaltes: 1 bis 3
 Tage
-5.
-anderer Verwandter oder naher Bekannter: Teilnahme an der Bestattung
+5. *
+anderer Verwandter oder naher Bekannter: maximal ½ Tag
 Umzug des eigenen Haushaltes, ausser während der Kündigungsfrist
 des Arbeitsverhältnisses: 1 Tag
 
-4
+…*
 
-Der Regierungsrat legt jährlich im Zusammenhang mit der Feiertagsregelung (Brückenbildung) einen und in besonderen Fällen zwei arbeitsfreie Tage
-oder entsprechende Halbtage fest. *
 Art. 19
 
-c) Mutterschaftsurlaub (Art. 42 PG)
+Mutterschaftsurlaub *
 
 1
 
@@ -530,18 +458,37 @@ dem voraussichtlichen Geburtstermin der vorgesetzten Stelle mitzuteilen.
 
 Nach Ablauf des Mutterschaftsurlaubs hat die Mutter Anspruch auf unbezahlten Urlaub von maximal drei Monaten. Dieser ist 3 Monate im Voraus
 der vorgesetzten Stelle mitzuteilen.
-Art. 20
-
-d) Unbezahlter Urlaub (Art. 53 PG)
-
+Art. 19a * Vaterschaftsurlaub
 1
 
-Das Gesuch der oder des Angestellten um unbezahlten Urlaub ist mindestens 3 Monate im Voraus schriftlich einzureichen. Der Arbeitgeber entscheidet nach Rücksprache mit der vorgesetzten Stelle. Der Entscheid ist der
-oder dem Angestellten schriftlich, und auf deren oder dessen Wunsch in
-Form einer Verfügung mitzuteilen.
+Der Vaterschaftsurlaub kann nach der Geburt in Absprache mit der vorgesetzten Stelle gesamthaft oder tageweise bezogen werden. Mehrlingsgeburten geben keinen Anspruch auf verlängerten Vaterschaftsurlaub.
+Art. 19b * Dienstaltersgeschenk
+1
+
+Die vorgesetzte Stelle meldet der Lohnzahlstelle zwei Monate vor dem
+Dienstjubiläum die Bezugsart des Dienstaltersgeschenkes.
+2
+
+Die Ferientage aus dem Dienstaltersgeschenk sind innerhalb von 5 Jahren
+zu beziehen.
+Art. 20
+1
+
+Unbezahlter Urlaub *
+
+Das Gesuch um unbezahlten Urlaub ist mindestens 4 Monate im Voraus
+schriftlich einzureichen. Die Anstellungsbehörde entscheidet nach Rücksprache mit der vorgesetzten Stelle. Der Entscheid ist der oder dem Angestellten
+schriftlich und auf Wunsch in Form einer Verfügung mitzuteilen. *
+
+8
+
+Ausserrhodische Gesetzessammlung
+
 Art. 21
 
-Mitarbeitendengespräch / Vorgesetzenbeurteilung (Art. 55 PG)
+142.212
+
+Mitarbeitendengespräch / Vorgesetzenbeurteilung *
 
 1
 
@@ -555,21 +502,15 @@ Aufbau und Methodik von Mitarbeitendengesprächen sowie der Vorgesetztenbeurteil
 3
 
 Vor Ablauf der Probezeit ist mit der oder dem Angestellten ein Mitarbeitendengespräch zu führen.
-9
-
-142.212
 Art. 22
 
-Ausserrhodische Gesetzessammlung
-
-Förderung der Angestellten (Art. 56 PG)
-a) Im Allgemeinen
+Förderung der Angestellten
+a) Im Allgemeinen *
 
 1
 
-Die individuelle Ausbildung ist notwendig für die Ausübung einer bestimmten Funktion. Sie wird gemeinsam mit der oder dem Angestellten, dem
-Arbeitgeber und in Absprache mit dem Personalamt vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet die Kostenübernahme durch
-den Kanton sowie die Rückzahlungspflicht der oder des Angestellten.
+Die individuelle Ausbildung ist notwendig für die Ausübung einer bestimmten Funktion. Sie wird gemeinsam mit der oder dem Angestellten, der Anstellungsbehörde und in Absprache mit dem Personalamt vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet die Kostenübernahme durch
+den Kanton sowie die Rückzahlungspflicht der oder des Angestellten. *
 2
 
 Fortbildung ist obligatorisch und der Kanton trägt die Kosten. Es besteht
@@ -577,9 +518,9 @@ keine Rückzahlungspflicht der oder des Angestellten.
 3
 
 Die individuelle Weiterbildung wird auf Antrag der oder des Angestellten
-oder des Arbeitgebers in Absprache mit dem Personalamt gemeinsam vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet eine allfällige Kostenbeteilung durch den Kanton sowie die Rückerstattungspflicht der
-oder des Angestellten. Die Kostenbeteiligung des Kantons ist abhängig vom
-Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten Kosten.
+oder der Anstellungsbehörde in Absprache mit dem Personalamt gemeinsam vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet eine
+allfällige Kostenbeteiligung durch den Kanton sowie die Rückerstattungspflicht der oder des Angestellten. Die Kostenbeteiligung ist abhängig vom
+Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten Kosten. *
 4
 
 Die gesamten Kosten der Aus- oder Weiterbildung setzen sich zusammen
@@ -587,30 +528,29 @@ aus der ausfallenden Arbeitszeit, den Kurskosten, den Prüfungsgebühren
 und den Spesen, die im Rahmen der Aus- oder Weiterbildung anfallen.
 5
 
-Hat der Arbeitgeber mindestens einen Drittel der Kosten der Aus- oder
-Weiterbildung übernommen, so sind diese im Falle der durch die Angestellte
-oder den Angestellten ausgesprochene Kündigung wie folgt zurückzuzahlen:
+Hat der Kanton mindestens einen Drittel der Kosten der Aus- oder Weiterbildung übernommen, so sind diese im Falle der durch die Angestellte oder
+den Angestellten ausgesprochene Kündigung wie folgt zurückzuzahlen: *
 a)
 b)
-c)
 
 im ersten Jahr nach Abschluss der Aus- oder Weiterbildung zu 3/3;
 im zweiten Jahr nach Abschluss der Aus- oder Weiterbildung zu 2/3;
+
+9
+
+142.212
+c)
+
+Ausserrhodische Gesetzessammlung
+
 im dritten Jahr nach Abschluss der Aus- oder Weiterbildung zu 1/3.
 
-Über Ausnahmen entscheidet der Regierungsrat.
+Über Ausnahmen entscheidet die Anstellungsbehörde.
 6
 
 Das Personalamt orientiert den Regierungsrat periodisch über die Aus-,
 Fort- und Weiterbildung.
-
-10
-
-Ausserrhodische Gesetzessammlung
-
 Art. 23
-
-142.212
 
 b) Lehrende an kantonalen Schulen
 
@@ -646,101 +586,47 @@ Unterkunft) selbst zu tragen.
 
 Die Rückerstattungspflicht des bezogenen Lohnes richtet sich nach
 Art. 22 Abs. 5.
-Art. 24
+Art. 24 *
 
-c) Chef-, Co-Chef- und Leitende Ärztinnen und Ärzte
+10
 
-1
-
-Die Kosten der «Fortbildung zum Erhalt des ärztlichen Fachausweises»
-gehen zulasten der Ärztinnen und Ärzte.
-2
-
-Den Chef-, Co-Chef- und Leitenden Ärztinnen und Ärzten stehen für die
-Teilnahme an Kongressen und Ähnlichem zehn Arbeitstage pro Jahr (ohne
-Wochenendtage) zur Verfügung. Nach Vollendung von sieben Dienstjahren
-stehen ihnen jeweils drei Monate für «Intensiv-Weiterbildung» zur Verfügung. Die «Intensiv-Weiterbildung» hat im Interesse des Spitals zu erfolgen
-und ist von der Geschäftsleitung zu genehmigen.
-
-11
-
-142.212
+…
 
 Ausserrhodische Gesetzessammlung
 
-3
-
-Der Lohn gemäss Art. 17 der Besoldungsverordnung1)sowie die Kosten der
-Stellvertretung gehen zulasten des Kantons. Die Kosten der «Intensiv-Weiterbildung» tragen die Chef-, Co-Chef- und Leitenden Ärztinnen und Ärzte
-selbst.
-4
-
-Die Rückerstattungspflicht des bezogenen Lohnes richtet sich nach
-Art. 22 Abs. 5.
 Art. 25
 
-Arbeitszeugnis und Arbeitsbestätigung (Art. 57 PG)
+142.212
+
+Arbeitszeugnis und Arbeitsbestätigung *
 
 1
 
-Bei Beendigung des Arbeitsverhältnisses oder Wechsel der oder des Vorgesetzten erstellt der Arbeitgeber nach Rücksprache mit der oder dem Angestellten ein Arbeitszeugnis oder eine Arbeitsbestätigung.
+Bei Beendigung des Arbeitsverhältnisses oder Wechsel der oder des Vorgesetzten erstellt die Anstellungsbehörde nach Rücksprache mit der oder
+dem Angestellten ein Arbeitszeugnis oder eine Arbeitsbestätigung. *
 2
 
-Das Arbeitszeugnis oder die Arbeitsbestätigung ist vom Arbeitgeber zu unterzeichnen. Das Personalamt stellt die formellen Kriterien und die inhaltlichen Eckwerte zur Verfügung.
-Art. 26
+Das Arbeitszeugnis oder die Arbeitsbestätigung ist von der Anstellungsbehörde und dem Personalamt zu unterzeichnen. Das Personalamt stellt die
+formellen Kriterien und die inhaltlichen Eckwerte zur Verfügung. *
+Art. 26 *
 
-Freiwillige Leistungen
-
-1
-
-Der Regierungsrat kann den Angestellten insbesondere folgende Leistungen gewähren:
-a)
-b)
-c)
-d)
-
-private Nutzung von Dienstfahrzeugen;
-Abgabe von vergünstigten Reka-Checks;
-Vergünstigung der Verpflegung im Spitalrestaurant;
-Nutzung des Mobility-Angebotes für private Fahrten.
+…
 
 VII. Einzelheiten zu den Pflichten
 Art. 27
 
 (7.)
 
-Arbeitszeit (Art. 60 PG)
-a) Begriff
+Arbeitszeit
+a) Begriff *
 
 1
 
 Als Arbeitszeit gilt die Zeit, während der sich die Angestellten zur Erfüllung
 der Aufgaben zur Verfügung halten.
+Art. 28 *
 
-1)
-
-12
-
-BVO (bGS 142.211)
-
-Ausserrhodische Gesetzessammlung
-
-Art. 28
-1
-
-142.212
-
-b) Abweichende Arbeitszeit
-
-In Abweichung von Art. 60 Abs. 1 lit. a PG gelten folgende Arbeitszeiten:
-
-a)
-
-b)
-
-für die Chef-, Co-Chef-, Leitenden sowie Ober-Ärztinnen und -Ärzte 50
-Stunden pro Woche. Diese Arbeitszeit dient der Erfüllung des Berufsauftrages;
-für die Assistenzärztinnen und -ärzte bis zu 50 Stunden pro Woche.
+…
 
 Art. 29
 
@@ -758,52 +644,47 @@ d) Arbeitszeitmodelle
 
 Die zulässigen Arbeitszeitmodelle oder die Einzelheiten zur Arbeitszeit werden geregelt im:
 a)
-b)
-c)
-d)
-
 Anhang 1 für die kantonale Verwaltung;
-Anhang 2 für den Spitalverbund Appenzell Ausserrhoden;
-…
+b)–c) * …
+d)
 Anhang 4 für die Fachpersonen der Logopädie und Psychomotorik.
 
-Art. 31
-1
-
-e) Überstunden (Art. 62 PG)
-
-Im Lohn sind folgende Überstunden inbegriffen:
-
-a)
-b)
-c)
-d)
-
-Angestellte in Gehaltsklassen 11–12
-3h/Monat
-Angestellte in Gehaltsklassen 13–15
-6h/Monat
-Angestellte in Gehaltsklassen 16–18
-9h/Monat
-Angestellte mit Leitungsfunktion nach Art. 9 Abs. 1 sowie Art. 10 PG
-15h/Monat
-
-2
-
-Bei Teilzeitangestellten wird die Anzahl Überstunden aufgrund des Beschäftigungsgrades reduziert.
-3
-
-Vorbehalten bleibt die Vertrauensarbeitszeit gemäss Art. 22 Arbeitszeitreglement.
-
-13
+11
 
 142.212
-Art. 32
-1
+Art. 31
 
 Ausserrhodische Gesetzessammlung
 
-Meldepflichten (Art. 63 PG)
+e) Vertrauensarbeitszeit *
+
+1
+
+Angestellte mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit
+befreit. Sie bestimmen aufgrund der ihnen übertragenen Aufgaben selbst
+über Umfang und Lage der Arbeitszeit. *
+2
+
+Kaderangestellte mit Vertrauensarbeitszeit sind: *
+
+a) *
+b) *
+c) *
+d) *
+
+Ratschreiberin oder Ratschreiber und deren Stellvertretung;
+Departementssekretärinnen und Departementssekretäre;
+Amtsleiterinnen und Amtsleiter;
+Leiterinnen und Leiter von unselbständigen Anstalten und Betrieben.
+
+3
+
+Für Abteilungsleiterinnen und Abteilungsleiter, stellvertretende Departementssekretärinnen und Departementssekretäre sowie Prorektorinnen und
+Prorektoren kann Vertrauensarbeitszeit im Arbeitsvertrag vereinbart werden. *
+Art. 32
+1
+
+Meldepflichten *
 
 Die Meldepflicht der Angestellten umfasst insbesondere:
 
@@ -811,24 +692,63 @@ a)
 b)
 c)
 d)
-e)
+e) *
+f) *
 
 Änderung des Zivilstandes;
 Geburt oder Adoption eines Kindes;
 Todesfälle;
 Invalidität;
-Änderung des Wohnortes.
+Änderung des Wohnortes;
+jegliche Art der Arbeitsverhinderung, insbesondere bei Krankheit und
+Unfall.
 
-Art. 33
-
-Vertrauensärztliche Untersuchung (Art. 64 PG)
-
+Art. 32a * Ärztliches Zeugnis
 1
 
+Dauert eine krankheits- oder unfallbedingte Arbeitsverhinderung länger als
+drei Arbeitstage, ist in der Regel ein ärztliches Zeugnis zu verlangen; in jedem Fall aber, wenn die Arbeitsverhinderung länger als fünf Arbeitstage dauert.
+Art. 33
+1
+
+Vertrauensärztliche Untersuchung *
+
 Die Vertrauensärztin oder der Vertrauensarzt ist gegenüber dem Personalamt im notwendigen Umfang vom Arztgeheimnis befreit.
+
+12
+
+Ausserrhodische Gesetzessammlung
+
+142.212
+
+Art. 33a * Gesundheitsmanagement
+1
+
+Das Gesundheitsmanagement dient der Gesundheit und dem Wohlbefinden der Mitarbeitenden am Arbeitsplatz. Es fördert ihre persönlichen Kompetenzen und Leistungsfähigkeit.
+2
+
+Das Departement Finanzen unterbreitet dem Regierungsrat zu diesem
+Zweck ein Konzept mit Massnahmen. Es bezeichnet eine Fachstelle für Gesundheitsmanagement, das die Massnahmen koordiniert und die Organisationseinheiten bei der Umsetzung unterstützt.
+Art. 33b * Case Management
+1
+
+Das Departement Finanzen stellt sicher, dass für Angestellte mit gesundheitlichen Beeinträchtigungen ein Case Management zur Verfügung steht.
+Es kann zu diesem Zweck Leistungsvereinbarungen mit Dritten abschliessen.
+2
+
+Das Case Management leistet Unterstützung und Beratung im Sozial-, Gesundheits- und Versicherungsbereich. Es orientiert sich dabei an fachlichen
+Standards und untersteht der Schweigepflicht.
+3
+
+Das Personalamt koordiniert das Case Management. Es ist berechtigt,
+Auskünfte über den Stand des Case Managements einzuholen.
+4
+
+Angestellte können im Rahmen des Case Managements zur Mitwirkung an
+Eingliederungsmassnahmen verpflichtet werden.
 Art. 34
 
-Öffentliche Ämter und Nebentätigkeiten (Art. 65 PG)
+Öffentliche Ämter und Nebentätigkeiten *
 
 1
 
@@ -837,13 +757,21 @@ a)
 b)
 c)
 
-die Führungs- oder Vorstandstätigkeit in Parteien, Verbänden und Vereinen, ausgenommen Freizeitvereine;
+die Führungs- oder Vorstandstätigkeit in Parteien, Verbänden und
+Vereinen, ausgenommen Freizeitvereine;
 die Nebentätigkeit in Unternehmungen;
 alle Nebentätigkeiten, mit denen ein Nebenerwerb erzielt wird.
 
 2
 
 Bei Ausübung eines öffentlichen Amtes wird in der Regel ein bezahlter Urlaub bis maximal 10 Arbeitstage pro Kalenderjahr gewährt. Für die Festlegung der Dauer des Urlaubes sowie für den entsprechenden Besoldungsanspruch sind die effektive zeitliche Beanspruchung und die Höhe der Entschädigung, die der Amtsperson ausgerichtet wird, zu berücksichtigen. Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
+
+13
+
+142.212
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Bei Nebentätigkeiten ist die nicht geleistete Arbeitszeit vollumfänglich zu
@@ -857,21 +785,13 @@ Arbeitsleistung gekürzt werden.
 
 Vor dem Erlass von Auflagen ist der oder dem Angestellten das rechtliche
 Gehör zu gewähren.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-142.212
-
 6
 
-Für die privatärztliche Tätigkeit von Chef-, Co-Chef-, Leitenden Ärztinnen
-und Ärzten ist die besondere Verordnung massgebend. Im Übrigen findet
-Art. 65 PG Anwendung.
+…*
+
 Art. 35
 
-Besondere Verpflichtungen (Art. 66 PG)
+Besondere Verpflichtungen *
 
 1
 
@@ -880,149 +800,155 @@ Arbeitgeber für deren zur Verfügungstellung und Instandhaltung zuständig.
 Art. 36
 1
 
-Einschränkung des Streikrechts (Art. 67 PG)
+Einschränkung des Streikrechts *
 
 Den nachfolgenden Angestellten ist das Streiken namentlich untersagt:
 
-a)
+a) *
 b)
 
-Angestellten des Spitalverbundes Appenzell Ausserrhoden soweit ein
-Streik die medizinische Grundversorgung beeinträchtigen könnte;
+…
 Angestellten der Polizei, soweit ein Streik die Gewährleistung der öffentlichen Sicherheit beeinträchtigen könnte.
 
 Art. 37
 
-Datenschutz (Art. 68 PG)
+Personalinformationssystem *
 
 1
 
-Das Personalamt ist befugt, die für die Bearbeitung der Versicherungsfälle
-erforderlichen Daten privaten Versicherungsgesellschaften bekannt zu geben.
+Das Departement Finanzen betreibt ein Personalinformationssystem. Der
+technische Betrieb erfolgt durch die AR Informatik AG. *
+2
+
+Das Personalinformationssystem dient der zentralen Verwaltung von Personendaten der Angestellten des Kantons zum Zweck der Personal-, Lohnund Versicherungsbewirtschaftung durch die zuständigen Verwaltungsstellen. Es kann die Personendaten von Angestellten weiterer Organisationen
+enthalten, soweit deren Bewirtschaftung nach Gesetz oder Vereinbarung
+dem Kanton übertragen ist. *
+3
+
+Die Anstellungsbehörden, das Personalamt, das Amt für Finanzen und die
+für den technischen Support zuständigen Stellen haben Zugriff auf das Personalinformationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist. Sie sind für den Schutz der Daten verantwortlich. *
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+142.212
+
+Art. 37a * Personaldossier
+1
+
+Das Personaldossier enthält alle Informationen, die im Zusammenhang mit
+dem Arbeitsverhältnis wesentlich sind. Es kann besonders schützenswerte
+Personendaten enthalten, namentlich Bewerbungsunterlagen, Leistungsbeurteilungen, Persönlichkeitsprofile, öffentliche Ämter und Nebenbeschäftigungen, Arztzeugnisse, sozialversicherungsrechtliche Meldungen und Bescheide, Lohnpfändungen, Arbeitszeugnisse.
+2
+
+Zugriff auf das Personaldossier haben nur die Anstellungsbehörden und
+das Personalamt. Andere Verwaltungsstellen haben Zugang zu Dokumenten
+des Personaldossiers, soweit es für die Erfüllung ihrer Aufgaben notwendig
+ist. Vorbehalten bleiben die Bestimmungen des Archivgesetzes.
+3
+
+Das Personaldossier kann zum Zweck der Personal-, Lohn- und Versicherungsbewirtschaftung im Personalinformationssystem bearbeitet werden. Es ist vor unberechtigtem Zugriff zu schützen.
 
 VIII. Massnahmen bei ungenügender Leistung oder
-Pflichtverletzung (Art. 69 PG)
+Pflichtverletzung *
 
 (8.)
 
 Art. 38
 1
 
-Der Arbeitgeber hat folgende Verfahrensvorschriften zu beachten:
+Zieht die Anstellungsbehörde eine Massnahme nach Art. 69 Abs. 2 PG in
+Erwägung, hat sie vor der Eröffnung des Verfahrens das Personalamt beizuziehen. *
+2
 
-a)
+Vor dem Erlass der Massnahme ist der oder dem Angestellten das rechtliche Gehör zu gewähren. *
+Art. 38a * Konfliktlösungsverfahren
+1
 
-b)
+Zur Beilegung von Streitigkeiten aus dem Arbeitsverhältnis können die Beteiligten jederzeit die Durchführung eines Konfliktlösungsverfahrens beantragen. Das Personalamt hat von Amtes wegen auf diese Möglichkeit hinzuweisen. Es kann geeignete Personen als neutrale Vermittler vorschlagen.
+2
 
-c)
+Haben sich die Beteiligten über Durchführung und Person verständigt, organisiert das Personalamt das weitere Verfahren. Das Ergebnis des Verfahrens ist schriftlich festzuhalten.
 
-vor Erlass einer Massnahme ist der oder dem Angestellten das rechtliche Gehör zu gewähren, sofern keine überwiegenden Interessen entgegen stehen;
-falls der Arbeitgeber eine Massnahme gemäss Art. 69 Abs. 2 lit. b–
-e PG in Betracht zieht, ist das Personalamt vorgängig zu informieren
-und wird bei der Gewährung des rechtlichen Gehörs beteiligt, insbesondere im Falle einer Anhörung der oder des Angestellten;
-jede Massnahme ist der vorgesetzten Stelle der oder des Angestellten
-und dem Personalamt zu melden.
 15
 
 142.212
 
 Ausserrhodische Gesetzessammlung
 
-IX. Änderung des Arbeitsverhältnisses (Art. 33 PG)
+…*
 
 (9.)
 
-Art. 39
-1
+Art. 39 *
 
-Die einvernehmliche Änderung des Arbeitsverhältnisses erfolgt durch Vereinbarung eines neuen, schriftlichen Arbeitsvertrages.
+…
 
 X. Beendigung des Arbeitsverhältnisses
-Art. 40
+Art. 40–41 *
+Art. 42
 
 (10.)
 
-Vorzeitige Pensionierung (Art. 20 PG)
-a) Bewilligung
-
-1
-
-Der Regierungsrat bewilligt das Gesuch um vorzeitige Pensionierung nach
-Rücksprache mit dem Arbeitgeber und dem Personalamt, es sei denn, es
-liegen triftige Gründe für eine Verweigerung vor.
-Art. 41
-
-b) Berechnung des Jahreslohnes (Art. 39 PG)
-
-1
-
-Der Jahreslohn nach Art. 39 Abs. 2 PG berechnet sich nach dem Durchschnitt der Jahreslöhne der letzten 3 Jahre.
-Art. 42
+…
 
 Kündigung durch die oder den Angestellten
 
 1
 
 Die schriftliche Kündigung durch die Angestellte oder den Angestellten ist
-an das Personalamt zu richten. Das Personalamt informiert den Arbeitgeber
-und bestätigt der oder dem Angestellten den Eingang der Kündigung.
+an das Personalamt zu richten. Dieses bestätigt den Eingang der Kündigung
+und informiert die Anstellungsbehörde. *
 2
 
-Der Arbeitgeber legt das Weitere nach Art. 43 Abs. 1 lit. a–e fest und teilt
-es der oder dem Angestellten schriftlich mit.
+Die Anstellungsbehörde legt das Weitere nach Art. 43 Abs. 1 lit. a-e fest
+und teilt es der oder dem Angestellten schriftlich mit. *
 Art. 43
 1
+
+Kündigung durch die Anstellungsbehörde *
 
 Die schriftliche Kündigung enthält insbesondere:
 
 a)
-b)
-c)
-
-16
-
-Kündigung durch den Arbeitgeber (Art. 27 PG)
 
 die Mitteilung, dass und auf welchen Zeitpunkt das Arbeitsverhältnis
 endet;
 falls notwendig, die Anordnung einer Freistellung;
 falls notwendig, die Anordnung zur Kompensation von Überstunden
 oder den Bezug ausstehender Ferien;
-
-Ausserrhodische Gesetzessammlung
-
-d)
-e)
-f)
-g)
-
-142.212
-
 falls notwendig, die Modalitäten betreffend Übergabe des Arbeitsplatzes an die Nachfolgerin oder den Nachfolger;
 falls notwendig, den Hinweis auf die Pflicht zur Rückzahlung der für
 Aus- oder Weiterbildung übernommenen Kosten (Art. 56 Abs. 5 PG);
 eine Begründung;
 die Rechtsmittelbelehrung.
 
-2
+b)
+c)
+d)
+e)
+f)
+g)
+2–3
 
-Die Kündigung ist von denjenigen Personen oder zuständigen Stellen zu
-unterzeichnen, welche den Arbeitsvertrag unterzeichnet haben.
-3
-
-Dem Personalamt ist eine Kopie der Kündigung zuzustellen.
+…*
 
 Art. 44
-
-Kündigungstermin für kantonale Lehr- und Fachpersonen
-(Art. 26 PG)
-
 1
 
+Kündigungstermin für kantonale Lehr- und Fachpersonen *
+
 Für kantonale Lehr- und Fachpersonen gilt als Kündigungstermin das Semesterende.
+16
+
+Ausserrhodische Gesetzessammlung
+
 Art. 45
 
-Sozialplan (Art. 31 PG)
+142.212
+
+Sozialplan *
 
 1
 
@@ -1034,20 +960,13 @@ ausgesprochen wurden.
 Der Regierungsrat erlässt in Zusammenarbeit mit der Vertretung der Angestellten einen Mustersozialplan.
 Art. 46
 
-Grundloses Nichtantreten oder Verlassen des Arbeitsplatzes
-(Art. 32 PG)
+Grundloses Nichtantreten oder Verlassen des Arbeitsplatzes *
 
 1
 
 Ein grundloses Nichtantreten oder Verlassen des Arbeitsplatzes durch die
 oder den Angestellten ist von der vorgesetzten Stelle in jedem Fall innert
-nützlicher Frist an den Arbeitgeber und das Personalamt zu melden.
-
-17
-
-142.212
-
-Ausserrhodische Gesetzessammlung
+nützlicher Frist an die Anstellungsbehörde und das Personalamt zu melden. *
 
 XI. Schlussbestimmungen
 Art. 47
@@ -1055,12 +974,12 @@ Art. 47
 (11.)
 
 Übergangsbestimmung betreffend ordentlicher und vorzeitiger
-Pensionierung (Art. 77 PG)
+Pensionierung *
 
 1
 
-Angestellte des Kantons, die bis zum 31. Dezember 2010 das 63. Altersjahr vollenden und mit der Vollendung des 63. Altersjahres in den Ruhestand treten wollen, haben dies dem Arbeitgeber sechs Monate im Voraus
-mitzuteilen; vorbehalten bleibt Absatz 2.
+Angestellte des Kantons, die bis zum 31. Dezember 2010 das 63. Altersjahr vollenden und mit der Vollendung des 63. Altersjahres in den Ruhestand
+treten wollen, haben dies dem Arbeitgeber sechs Monate im Voraus mitzuteilen; vorbehalten bleibt Absatz 2.
 2
 
 Angestellte des Kantons, die bis zum 31. Juli 2008 in den Ruhestand treten
@@ -1069,6 +988,18 @@ wollen, haben dies dem Arbeitgeber bis zum 31. Januar 2008 mitzuteilen.
 
 Wenn bis zum vorgegebenen Zeitpunkt keine Mitteilung erfolgt, richtet sich
 die Pensionierung nach Art. 19 und 20 PG.
+Art. 47a * Übergangsbestimmung betreffend Vertrauensarbeitszeit
+1
+
+Für Angestellte nach Art. 31 Abs. 2, die bis anhin noch keine Vertrauensarbeitszeit leisteten, sind die Arbeitsverträge unter Einhaltung der Kündigungsfrist bis zum 30. September 2017 anzupassen. Überzeitsaldi sind vorgängig
+zu kompensieren. Abgeltungen sind nicht möglich.
+
+17
+
+142.212
+
+Ausserrhodische Gesetzessammlung
+
 Art. 48
 1
 
@@ -1089,28 +1020,633 @@ Beschluss
 09.12.2014
 09.12.2014
 11.05.2015
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
 
 Inkrafttreten
 12.12.2014
 01.01.2015
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+06.12.2016
+06.12.2016
+06.12.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 18 Abs. 4
 Anhang 3
 Art. 23 Abs. 4
+Art. 1 Abs. 2
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Titel 3.
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, e)
+Art. 7 Abs. 2
+Art. 7a
+Art. 8
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a)
+Art. 9 Abs. 2, b)
+Art. 9 Abs. 2, c)
+Art. 10
+Art. 11
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 4
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15 Abs. 1, j)
+Art. 15 Abs. 1, k)
+Art. 15 Abs. 1, l)
+Art. 15 Abs. 2
+Art. 17
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 18
+Art. 18 Abs. 3, e),
+5.
+Art. 18 Abs. 4
+Art. 19
+Art. 19a
 
 Änderung
 geändert
 aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 Lf. Nr. / Abl.
 1278 / 2014, S. 1378
 1277 / 2014, S. 1356
 1287 / 2015, S. 588
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+
+aufgehoben
+Titel geändert
+eingefügt
+
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
 
 19
+
+142.212
+Beschluss
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+
+20
+
+Ausserrhodische Gesetzessammlung
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 19b
+Art. 20
+Art. 20 Abs. 1
+Art. 21
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 3
+Art. 22 Abs. 5
+Art. 24
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26
+Art. 27
+Art. 28
+Art. 30 Abs. 1, b)
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 1, a)
+Art. 31 Abs. 1, b)
+Art. 31 Abs. 1, c)
+Art. 31 Abs. 1, d)
+Art. 31 Abs. 2
+Art. 31 Abs. 2, a)
+Art. 31 Abs. 2, b)
+Art. 31 Abs. 2, c)
+Art. 31 Abs. 2, d)
+Art. 31 Abs. 3
+Art. 32
+Art. 32 Abs. 1, e)
+Art. 32 Abs. 1, f)
+Art. 32a
+Art. 33
+Art. 33a
+Art. 33b
+Art. 34
+Art. 34 Abs. 6
+Art. 35
+Art. 36
+Art. 36 Abs. 1, a)
+Art. 37
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 3
+Art. 37a
+Titel 8.
+Art. 38 Abs. 1
+Art. 38 Abs. 1, a)
+Art. 38 Abs. 1, b)
+Art. 38 Abs. 1, c)
+Art. 38 Abs. 2
+Art. 38a
+Titel 9.
+Art. 39
+
+Änderung
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+Titel geändert
+Titel geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+
+Lf. Nr. / Abl.
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 40
+Art. 41
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 43
+Art. 43 Abs. 2
+Art. 43 Abs. 3
+Art. 44
+Art. 45
+Art. 46
+Art. 46 Abs. 1
+Art. 47
+Art. 47a
+Anhang 1
+Anhang 2
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+eingefügt
+Inhalt geändert
+aufgehoben
+
+142.212
+Lf. Nr. / Abl.
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+
+21
 
 142.212
 
@@ -1118,30 +1654,635 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 1 Abs. 2
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Titel 3.
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, e)
+Art. 7 Abs. 2
+Art. 7a
+Art. 8
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a)
+Art. 9 Abs. 2, b)
+Art. 9 Abs. 2, c)
+Art. 10
+Art. 11
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 4
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15 Abs. 1, j)
+Art. 15 Abs. 1, k)
+Art. 15 Abs. 1, l)
+Art. 15 Abs. 2
+Art. 17
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 18
+Art. 18 Abs. 3, e),
+5.
 Art. 18 Abs. 4
-Art. 23 Abs. 4
-Anhang 3
+Art. 18 Abs. 4
+Art. 19
+Art. 19a
+Art. 19b
+Art. 20
 
-20
+22
 
 Beschluss
-09.12.2014
-11.05.2015
-09.12.2014
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
 
 Inkrafttreten
-12.12.2014
-01.01.2016
-01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 geändert
+aufgehoben
+Titel geändert
+Titel geändert
+Titel geändert
 geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+
+Lf. Nr. / Abl.
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+
+09.12.2014
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+
+12.12.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+geändert
+aufgehoben
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+
+1278 / 2014, S. 1378
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Art. 20 Abs. 1
+Art. 21
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 3
+Art. 22 Abs. 5
+Art. 23 Abs. 4
+Art. 24
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26
+Art. 27
+Art. 28
+Art. 30 Abs. 1, b)
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 1, a)
+Art. 31 Abs. 1, b)
+Art. 31 Abs. 1, c)
+Art. 31 Abs. 1, d)
+Art. 31 Abs. 2
+Art. 31 Abs. 2, a)
+Art. 31 Abs. 2, b)
+Art. 31 Abs. 2, c)
+Art. 31 Abs. 2, d)
+Art. 31 Abs. 3
+Art. 32
+Art. 32 Abs. 1, e)
+Art. 32 Abs. 1, f)
+Art. 32a
+Art. 33
+Art. 33a
+Art. 33b
+Art. 34
+Art. 34 Abs. 6
+Art. 35
+Art. 36
+Art. 36 Abs. 1, a)
+Art. 37
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 3
+Art. 37a
+Titel 8.
+Art. 38 Abs. 1
+Art. 38 Abs. 1, a)
+Art. 38 Abs. 1, b)
+Art. 38 Abs. 1, c)
+Art. 38 Abs. 2
+Art. 38a
+Titel 9.
+Art. 39
+Art. 40
+
+Beschluss
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+11.05.2015
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Änderung
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+Titel geändert
+Titel geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+
+142.212
+Lf. Nr. / Abl.
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1287 / 2015, S. 588
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+
+23
+
+142.212
+Element
+Art. 41
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 43
+Art. 43 Abs. 2
+Art. 43 Abs. 3
+Art. 44
+Art. 45
+Art. 46
+Art. 46 Abs. 1
+Art. 47
+Art. 47a
+Anhang 1
+Anhang 2
+Anhang 3
+
+24
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+09.12.2014
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+
+Änderung
+aufgehoben
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+eingefügt
+Inhalt geändert
+aufgehoben
 aufgehoben
 
 Lf. Nr. / Abl.
-1278 / 2014, S. 1378
-1287 / 2015, S. 588
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
 1277 / 2014, S. 1356
 
 Anhang 1
@@ -1149,6 +2290,7 @@ Anhang 1
 142.212
 
 Anhang 1: Arbeitszeitreglement kantonale Verwaltung
+
 I. Allgemeine Bestimmungen
 Art. 1
 
@@ -1158,8 +2300,7 @@ Geltungsbereich
 
 1
 
-Dieser Anhang gilt für alle Angestellten, die der Personalverordnung unterstellt sind, ausgenommen diejenigen des Spitalverbunds, die Lehrenden an
-kantonalen Schulen und die Fachpersonen der Logopädie und Psychomotorik.
+Dieser Anhang gilt für alle Angestellten, die der Personalverordnung unterstellt sind, ausgenommen die Fachpersonen der Logopädie und Psychomotorik.
 Art. 2
 
 Rahmenbedingungen
@@ -1187,10 +2328,7 @@ vor Feiertagen bis 16.00 Uhr
 
 2
 
-Die Organisationseinheiten können im Einvernehmen mit den Departementsvorsteherinnen und -vorstehern oder den Leiterinnen und Leitern der
-Stabsstellen des Regierungsrates abweichende Öffnungszeiten vorsehen.
-Im Bedarfsfall können die Departementsvorsteherinnen und -vorsteher sowie die Leiterinnen und Leiter der Stabsstellen des Regierungsrates andere
-Öffnungszeiten anordnen.
+Die Departemente und die Kantonskanzlei können für einzelne Organisationseinheiten abweichende Öffnungszeiten vorsehen.
 
 1
 
@@ -1212,9 +2350,10 @@ Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)
 mit den betroffenen Mitarbeitenden festgelegte Ausnahmeregelungen aufgrund von Notsituationen zur Erfüllung des gesetzlichen Leistungsauftrages
 sind durch das zuständige Departement zu genehmigen.
 Art. 5
+
 1
 
-Überstunden (Art. 31 PGV1))
+Überstunden
 
 Als Überstunden gelten:
 
@@ -1232,19 +2371,18 @@ ausserhalb des Dienstplanes als Überstunde.
 
 2
 
-Sitzungen und Abordnungen mit Behördemitgliedern während diesen Zeiten gelten in jedem Fall als «angeordnet».
-
+Sitzungen und Abordnungen mit Behördemitgliedern während diesen Zeiten
+gelten in jedem Fall als «angeordnet».
 3
 
-Anrechenbare Überstunden sind mit Freizeit von gleicher Dauer zu kompensieren. Vorbehalten bleibt Art. 31 PGV2). Die Kompensation während der
-Blockzeit ist zulässig. Die Kompensation kann angeordnet werden. Sofern
-die Überstunden nicht kompensiert werden können, ist der Bezug im ersten
-Quartal des Folgejahres anzuordnen. In Ausnahmefällen kann der Arbeitgeber eine Auszahlung zum ordentlichen Stundenlohn bewilligen.
+Anrechenbare Überstunden sowie die Zeitgutschrift von 20%, sind separat
+zu erfassen und auszuweisen. Sie sind mit Freizeit von gleicher Dauer zu
+kompensieren. Die Kompensation während der Blockzeit ist zulässig. Die
+Kompensation kann angeordnet werden. Sofern die Überstunden nicht kompensiert werden können, ist der Bezug im ersten Quartal des Folgejahres
+anzuordnen. In Ausnahmefällen kann die Anstellungsbehörde eine Auszahlung zum ordentlichen Stundenlohn bewilligen.
 Art. 6
 
-Ordentliche und ausserordentliche Arbeitszeit, Pikettdienst (Art.
-3)
-9 BVO )
+Ordentliche und ausserordentliche Arbeitszeit, Pikettdienst
 
 1
 
@@ -1252,34 +2390,30 @@ Als ordentliche Arbeitszeit gilt diejenige Zeit, während der die Verwaltung
 in der Regel ihre Aufgaben erfüllt. Sie dauert von Montag bis Freitag von
 07.00 bis 19.00 Uhr.
 
-1)
-
-bGS 142.212
-bGS 142.212
-3)
-bGS 142.211
-2)
-
 2
-
-Anhang 1
-2
-
-142.212
 
 Als ausserordentliche Arbeitszeit gilt:
 
 a)
 b)
 
+2
+
 Montag bis Freitag von 19.00 bis 07.00 Uhr
 Samstag, Sonn- und Feiertag
 
-Erfordert die Aufgabenerfüllung regelmässige Einsätze in diesem Zeitraum,
-müssen Dienstpläne erstellt werden. Die Departementsvorsteherinnen und vorsteher sowie die Leiterinnen und Leiter der Stabsstellen des Regierungsrates bestimmen die jeweils zuständige Stelle für die Erstellung der Dienstpläne.
+142.212
+
+Anhang 1
+
 3
 
-Der Pikettdienst richtet sich nach Art. 61 PG1).
+Für Organisationseinheiten, deren Angestellte regelmässig ausserordentliche Arbeitszeit leisten, sind Dienstpläne zu erstellen.
+4
+
+1)
+
+Der Pikettdienst richtet sich nach Art. 61 PG .
 
 Art. 7
 
@@ -1320,6 +2454,17 @@ Für ganztägige bezahlte Abwesenheiten wird die tägliche Sollarbeitszeit
 von 8 Stunden 24 Minuten angerechnet. Ist die tatsächliche Arbeitszeit länger, kann diese mit Zustimmung der oder des Vorgesetzten angerechnet
 werden.
 
+2
+
+Bei Dienstplänen werden bei bezahlten Abwesenheiten die Sollzeiten für
+maximal 2 Wochen der Arbeitsverhinderung gemäss erstelltem Dienstplan
+gutgeschrieben, bei 2 Wochen übersteigenden Absenzen die Arbeitszeit
+gemäss Beschäftigungsgrad.
+3
+
+Bei planbaren Absenzen und bezahlten Freitagen werden die Stunden
+gemäss Beschäftigungsgrad gutgeschrieben.
+
 1)
 
 bGS 142.21
@@ -1330,25 +2475,10 @@ bGS 142.21
 
 Anhang 1
 
-2
-
-Bei Dienstplänen werden bei bezahlten Abwesenheiten die Sollzeiten für
-maximal 2 Wochen der Arbeitsverhinderung gemäss erstelltem Dienstplan
-gutgeschrieben, bei 2 Wochen übersteigenden Absenzen die Arbeitszeit
-gemäss Beschäftigungsgrad.
-
-3
-
-Bei planbaren Absenzen und bezahlten Freitagen werden die Stunden
-gemäss Beschäftigungsgrad gutgeschrieben.
-
 4
 
-Private Abwesenheiten gelten nicht als Arbeitszeit und haben in der Regel
-ausserhalb der Blockzeit zu erfolgen, darunter fallen namentlich Zahnarzt-,
-Arzt-, Physiotherapietermine.
+Private Abwesenheiten gelten nicht als Arbeitszeit. Darunter fallen namentlich Zahnarzt-, Arzt-, Physiotherapietermine.
 Art. 10
-
 1
 
 Arbeitsweg
@@ -1360,7 +2490,7 @@ Der Arbeitsweg zählt nicht zur Arbeitszeit.
 Wird die Arbeit an verschiedenen Standorten geleistet, gilt die Zeit für
 Standortwechsel während eines Dienstes als Arbeitszeit.
 
-III. Arbeitszeitmodelle (Art. 60 PG1))
+III. Arbeitszeitmodelle
 Art. 11
 
 (3.)
@@ -1373,7 +2503,6 @@ a) Zweck, Grundsatz
 Die gleitende Arbeitszeit ermöglicht den Angestellten innerhalb bestimmter
 Zeitspannen Beginn und Ende der täglichen Arbeitszeit sowie die Mittagspause frei zu wählen, sofern aus betrieblichen Gründen keine Einschränkungen angeordnet werden.
 Art. 12
-
 1
 
 b) Gleit- und Blockzeiten
@@ -1400,25 +2529,11 @@ Gleitzeit
 
 Blockzeit
 
-1)
-
-4
-
-bGS 142.21
-
-Anhang 1
-
-Zeit
-
-Gleit- / Blockzeit
-
 16.00 bis 19.00 Uhr
 
 Gleitzeit
 
 Art. 13
-
-142.212
 
 c) Gleitzeitsaldo, anrechenbare Arbeitszeit
 
@@ -1426,12 +2541,18 @@ c) Gleitzeitsaldo, anrechenbare Arbeitszeit
 
 Aus der Differenz zwischen der täglich anrechenbaren Arbeitszeit abzüglich der Sollarbeitszeit von 8 Stunden 24 Minuten ergeben sich Zeitguthaben
 und Zeitschulden.
-
 2
 
 Als anrechenbare Arbeitszeit gilt die geleistete Arbeitszeit sowie bezahlte
 Abwesenheiten.
+
+4
+
+Anhang 1
+
 Art. 14
+
+142.212
 
 d) Kompensation
 
@@ -1454,6 +2575,7 @@ e) Übertragung des Gleitzeitsaldos am Jahresende
 Ein positiver oder ein negativer Gleitzeitsaldo kann im Umfang von höchstens 100 Stunden auf das Folgejahr übertragen werden. Zeitguthaben, die
 100 Stunden übersteigen, verfallen. Zeitschulden werden durch Lohnabzug
 ausgeglichen, soweit sie 100 Stunden übersteigen.
+
 2
 
 Bei Teilzeitangestellten bemisst sich der Übertrag eines Gleitzeitsaldos im
@@ -1466,24 +2588,18 @@ a) Zweck, Grundsatz
 1
 
 Aus organisatorischen oder anderen betrieblichen Gründen können die
-Departementsvorsteherinnen und -vorsteher sowie die Leiterinnen und Leiter der Stabsstellen des Regierungsrates Arbeitsbeginn und Arbeitsende pro
-Bereich oder individuell nach Dienstplan festlegen.
+Departementsvorsteherinnen und -vorsteher sowie die Ratschreiberin oder
+der Ratschreiber Arbeitsbeginn und Arbeitsende pro Bereich oder individuell
+nach Dienstplan festlegen.
 
 2
 
-Vorbehalten bleiben die Arbeitsverhältnisse nach Art. 6 Abs. 2 dieses Anhangs, für die Dienstpläne erstellt werden müssen.
-
-5
-
-142.212
-
-Anhang 1
+Vorbehalten bleiben die Arbeitsverhältnisse nach Art. 6 Abs. 3 dieses Anhangs, für die Dienstpläne erstellt werden müssen.
 
 3
 
 Alle Angestellten haben Anspruch auf mindestens ein freies Wochenende
 pro Monat.
-
 4
 
 Es dürfen maximal 7 ganze Arbeitstage an aneinanderfolgenden Tagen
@@ -1501,6 +2617,11 @@ b) Zeitsaldo
 
 Abweichungen von der geplanten Arbeitszeit werden dem Zeitsaldo angerechnet. Ein positiver Zeitsaldo ist durch Freizeit, ein negativer Zeitsaldo
 durch Arbeit gleicher Dauer auszugleichen.
+5
+
+142.212
+
+Anhang 1
 
 2
 
@@ -1523,7 +2644,6 @@ oder mit unterschiedlichen Teilpensen während eines Kalenderjahres erbracht wer
 2
 
 Die Verteilung der jährlichen Arbeitszeit wird zwischen der oder dem Angestellten und der oder dem Vorgesetzten im Voraus vereinbart.
-
 3
 
 Die vereinbarte Jahresarbeitszeit muss innerhalb eines Kalenderjahres
@@ -1531,17 +2651,11 @@ geleistet werden. Der Übertrag eines Saldos auf das Folgejahr richtet sich
 nach Art. 15 des Anhangs 1.
 Art. 19
 
-1
-
 b) Besoldung
 
+1
+
 Die Besoldung erfolgt ungeachtet unterschiedlicher monatlicher Arbeitszeiten in Form von gleichbleibenden Monatsgehältern.
-
-6
-
-Anhang 1
-
-142.212
 
 2
 
@@ -1556,19 +2670,28 @@ c) Bezahlte Abwesenheiten
 
 Bezahlte Abwesenheiten werden entsprechend dem für die Besoldung
 massgeblichen Beschäftigungsgrad angerechnet. Art. 9 Abs. 1 dieses Anhangs wird angewendet.
-
 2
 
 Durch bezahlte Abwesenheiten dürfen keine ungerechtfertigten Vor- und
 Nachteile entstehen.
+
+1)
+
+6
+
+bGS 142.21
+
+Anhang 1
+
 Art. 21
+
+142.212
 
 Gruppenarbeitszeit
 
 1
 
 Die oder der Vorgesetzte kann mit Gruppen von mindestens zwei Personen Gruppenarbeitszeiten vereinbaren.
-
 2
 
 Die Gruppe kann die Einsatzplangestaltung, die Ferieneinteilung und den
@@ -1578,30 +2701,10 @@ und 9 dieses Anhangs gelten für die Gruppe als Ganzes.
 3
 
 Die oder der Vorgesetzte kann der Gruppe bezüglich Präsenzzeiten Auflagen machen.
-Art. 22
 
-Vertrauensarbeitszeit
+Art. 22 Aufgehoben
 
-1
-
-Die Angestellten sind verantwortlich für das Zeitmanagement und entscheiden, wann und mit welchem Aufwand sie die Arbeit erledigen. Die Arbeitszeit muss nicht erfasst werden.
-
-2
-
-Die Vertrauensarbeitszeit gilt für die Angestellten der Gehaltsklasse 19 und
-20 und kann für Angestellte der Lohnklassen 16–18 im Arbeitsvertrag vereinbart werden.
-
-1)
-
-bGS 142.21
-
-7
-
-142.212
-
-Anhang 1
-
-Beendigung des Arbeitsverhältnisses
+IV. Beendigung des Arbeitsverhältnisses
 
 (IV.)
 
@@ -1609,10 +2712,7 @@ Art. 23
 1
 
 Bei Beendigung des Arbeitsverhältnisses ist der positive oder negative
-Stundensaldo innerhalb der Kündigungsfrist auszugleichen. Arbeitgeber und
-Angestellte oder Angestellter vereinbaren den Ausgleich der Zeitsaldi; dabei
-kann von Art. 19 abgewichen werden.
-
+Stundensaldo innerhalb der Kündigungsfrist auszugleichen. Die Anstellungsbehörde und die oder der Angestellte vereinbaren den Ausgleich der Zeitsaldi.
 2
 
 Ein bei Stellenaustritt noch bestehender positiver Zeitsaldo wird vergütet.
@@ -1630,451 +2730,17 @@ Die Angestellten erfassen täglich ihre Arbeitszeit, das heisst jeden Arbeitsbeg
 
 2
 
-Das Personalamt und die Arbeitgeber können Weisungen und Vorlagen für
-die Erfassung und Kontrolle der Arbeitszeit erlassen.
+Das Personalamt stellt die Instrumente für die Erfassung und Kontrolle der
+Arbeitszeit zur Verfügung.
 
 3
 
-Für Angestellte, die von Art. 31 PGV1) betroffen sind, sind Überzeit und
-Überstunden separat zu erfassen und auf der monatlichen Abrechnung auszuweisen.
-4
-
-Der einzelne Arbeitgeber meldet die Informationen gemäss Art. 9 PGV2) bis
-Ende Januar für das vergangene Jahr dem Personalamt.
-
-1)
-2)
-
-8
-
-bGS 142.212
-bGS 142.212
-
-Anhang 2
-
-142.212
-
-Anhang 2: Arbeitszeitreglement Spitalverbund
-I. Allgemeine Bestimmungen
-Art. 1
-
-(1.)
-
-Geltungsbereich
-
-1
-
-Dieser Anhang gilt für alle Angestellten des Spitalverbundes Appenzell
-Ausserrhoden, die der Personalverordnung unterstellt sind.
-Art. 2
-
-Rahmenbedingungen
-
-1
-
-Bei der Einteilung und Abstimmung der Arbeitszeiten sind die betrieblichen
-Bedürfnisse zu berücksichtigen. Die Interessen des Arbeitgebers und der
-Organisationseinheiten haben Vorzug gegenüber den Interessen der Angestellten.
-Art. 3
-1
-
-Dienstbetrieb der Bereiche
-
-Der Pflegedienst leistet ganzjährig Arbeitszeit rund um die Uhr
-
-2
-
-Die infrastrukturellen Dienste (Verpflegung, Hauswirtschaft, technischer
-Dienst, Rezeption, Informatik) leisten ihre Arbeit in der ordentlichen und
-ausserordentlichen Arbeitszeit. Sie leisten Bereitschaftsdienste, soweit dies
-für die Sicherstellung des Betriebes notwendig ist.
-
-3
-
-Die übrigen Bereiche arbeiten in der ordentlichen Arbeitszeit. Sie arbeiten
-in der ausserordentlichen Arbeitszeit und leisten Pikettdienste in Form von
-Präsenz- oder Bereitschaftsdiensten, soweit dies für die Sicherstellung der
-Notfallversorgung nötig ist.
+…
 
 4
 
-Die Geschäftsleitung bestimmt, welche Bereiche nach dem Gleitzeitarbeitszeitmodell arbeiten, alle anderen Bereiche arbeiten nach Dienstplan.
-Art. 4
-
-Erreichbarkeit für die Öffentlichkeit
-
-1
-
-Für administrative Belange ist die Erreichbarkeit für die Öffentlichkeit von
-Montag bis Freitag mindestens wie folgt sicherzustellen:
-a)
-b)
-
-von 08.00 bis 11.30 Uhr
-von 14.00 bis 17.00 Uhr
-1
-
-142.212
-c)
-
-Anhang 2
-
-vor Feiertagen bis 16.00 Uhr
-
-II. Arbeitszeiten
-Art. 5
-
-(2.)
-
-Rahmenbedingungen
-
-1
-
-Die tägliche Arbeitszeit ist so zu gestalten, dass sie den Vorschriften des
-Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) in der Regel nicht widerspricht. Zeitlich befristete und in Absprache
-mit den betroffenen Mitarbeitenden festgelegte Ausnahmeregelungen aufgrund von Notsituationen zur Erfüllung des gesetzlichen Leistungsauftrages
-sind von der Geschäftsleitung zu genehmigen und dem Departement Gesundheit mitzuteilen.
-Art. 6
-1
-
-1)
-
-Überstunden (Art. 31 PGV )
-
-Als Überstunden gelten:
-
-a)
-b)
-c)
-d)
-
-angeordnete Arbeitszeit ausserhalb der Gleitzeit, d.h. vor 07.00 Uhr
-und nach 19.00Uhr;
-angeordnete Arbeitszeit am Samstag, Sonntag und an Feiertagen;
-angeordnete Arbeitszeit, welche 10 Stunden pro Tag überschreitet;
-bei Angestellten nach Dienstplan gilt jede angeordnete Arbeitszeit
-ausserhalb des Dienstplanes als Überstunde.
-
-2
-
-Sitzungen und Abordnungen mit Behördemitgliedern während diesen Zeiten gelten in jedem Fall als «angeordnet» .
-
-3
-
-Anrechenbare Überstunden sind mit Freizeit von gleicher Dauer zu kompensieren. Vorbehalten bleibt Art. 31 PGV2). Die Kompensation während der
-Blockzeit ist zulässig. Es ist Aufgabe der vorgesetzten Stelle dafür besorgt
-zu sein, dass Überstunden bis Ende des Jahres abgetragen sind. Die Kompensation kann angeordnet werden. Sofern die Überstunden nicht kompensiert werden können, ist der Bezug im ersten Quartal des Folgejahres anzuordnen. In Ausnahmefällen kann der Arbeitgeber eine Auszahlung zum ordentlichen Stundenlohn anordnen.
-
-1)
-2)
-
-2
-
-bGS 142.212
-bGS 142.212
-
-Anhang 2
-
-Art. 7
-
-142.212
-
-Wochenarbeitszeit Assistenzärztinnen und -ärzte
-
-1
-
-Die Geschäftsleitung des Spitalverbundes legt die Wochenarbeitszeit fest,
-diese darf 50 Stunden nicht überschreiten. Änderungen können nur auf Anfang eines Kalenderjahres vorgenommen werden und bestehende Arbeitsverträge sind unter Berücksichtigung der gesetzlichen Vorschriften anzupassen. Die relevanten Bestimmungen des Arbeitsgesetzes, die für die Assistenzärztinnen und -ärzte gelten, und die Ausbildungsvorschriften müssen
-eingehalten werden.
-Art. 8
-
-Mittagspause, Arbeitspause
-
-1
-
-Bei einer zusammenhängenden Arbeitszeit von mindestens 4 Stunden wird
-eine bezahlte Pause von 15 Min. gewährt. Täglich sind höchstens zwei solche Pausen möglich. Aus betrieblichen Gründen kann stattdessen eine bezahlte Pause von 30 Min. pro Tag gewährt werden. Die Pause dient der Erholung. Die Pausen dürfen weder kurz nach Arbeitsbeginn noch kurz vor
-Arbeitsende eingeschaltet werden. Können diese Pausen nicht bezogen
-werden, besteht kein Anspruch auf Zeitentschädigung.
-
-2
-
-Bei einer zusammenhängenden Arbeitszeit von mindestens 7 Stunden ist
-eine unbezahlte Pause von mindestens 30 Min. einzulegen und zu stempeln. Dienste bei denen keine unbezahlte Pause möglich ist, müssen von
-der Geschäftsleitung genehmigt werden.
-Art. 9
-
-Abwesenheiten
-
-1
-
-Für ganztägige bezahlte Abwesenheiten wird die tägliche Sollarbeitszeit
-von 8 Stunden 24 Minuten angerechnet. Ist die tatsächliche Arbeitszeit länger, kann diese mit Zustimmung der oder des Vorgesetzten angerechnet
-werden.
-
-2
-
-Bei Dienstplänen werden bei bezahlten Abwesenheiten die Sollzeiten für
-maximal 2 Wochen der Arbeitsverhinderung gemäss erstelltem Dienstplan
-gutgeschrieben, bei 2 Wochen übersteigenden Absenzen die Arbeitszeit
-gemäss Beschäftigungsgrad.
-
-3
-
-Bei planbaren Absenzen und bezahlten Freitagen werden die Stunden
-gemäss Beschäftigungsgrad gutgeschrieben.
-
-4
-
-Private Abwesenheiten gelten nicht als Arbeitszeit und haben in der Regel
-ausserhalb der Blockzeit zu erfolgen, darunter fallen namentlich Zahnarzt-,
-Arzt-, Physiotherapietermine.
-
-3
-
-142.212
-Art. 10
-1
-
-Anhang 2
-
-Arbeitsweg
-
-Der Arbeitsweg zählt nicht zur Arbeitszeit.
-
-2
-
-Wird die Arbeit an verschiedenen Standorten geleistet, gilt die Zeit für
-Standortwechsel während eines Dienstes als Arbeitszeit.
-
-III. Arbeitszeitmodelle (Art. 60 PG1))
-Art. 11
-
-(3.)
-
-Gleitende Arbeitszeit
-a) Zweck, Grundsatz
-
-1
-
-Die gleitende Arbeitszeit ermöglicht den Angestellten innerhalb bestimmter
-Zeitspannen Beginn und Ende der täglichen Arbeitszeit sowie die Mittagspause frei zu wählen, sofern aus betrieblichen Gründen keine Einschränkungen angeordnet werden.
-
-2
-
-Die Arbeitszeit wird im elektronischen Personaleinsatz- und Planungsprogramm erfasst.
-
-3
-
-Zu stempeln sind jeder Arbeitsbeginn, jedes Arbeitsende und jeder Arbeitsunterbruch, ausgenommen sind die bezahlten Pausen.
-Art. 12
-
-1
-
-b) Gleit- und Blockzeiten
-
-Es gelten folgende Gleit- und Blockzeiten:
-
-Zeit
-
-Gleit- / Blockzeit
-
-07.00 bis 08.30 Uhr
-
-Gleitzeit
-
-08.30 bis 11.00 Uhr
-
-Blockzeit
-
-11.00 bis 14.00 Uhr
-
-Gleitzeit
-
-14.00 bis 16.00 Uhr
-
-Blockzeit
-
-16.00 bis 19.00 Uhr
-
-Gleitzeit
-
-1)
-
-4
-
-bGS 142.21
-
-Anhang 2
-
-Art. 13
-
-142.212
-
-c) Gleitzeitsaldo, anrechenbare Arbeitszeit
-
-1
-
-Aus der Differenz zwischen der täglich anrechenbaren Arbeitszeit abzüglich der Sollarbeitszeit von 8 Stunden 24 Minuten ergeben sich Zeitguthaben
-und Zeitschulden.
-
-2
-
-Als anrechenbare Arbeitszeit gilt die geleistete Arbeitszeit sowie bezahlte
-Abwesenheiten.
-Art. 14
-
-d) Kompensation
-
-1
-
-Zeitguthaben müssen grundsätzlich während der Gleitzeit kompensiert
-werden.
-
-2
-
-Während der Blockzeit ist eine Kompensation höchstens im Rahmen von
-vier Tagen je Monat möglich. Sie bedarf der vorgängigen Zustimmung der
-oder des Vorgesetzen.
-Art. 15
-
-e) Übertragung des Gleitzeitsaldos am Jahresende
-
-1
-
-Ein positiver oder ein negativer Gleitzeitsaldo kann im Umfang von höchstens 100 Stunden auf das Folgejahr übertragen werden. Zeitguthaben, die
-100 Stunden übersteigen, verfallen. Zeitschulden werden durch Lohnabzug
-ausgeglichen, soweit sie 100 Stunden übersteigen.
-2
-
-Bei Teilzeitangestellten bemisst sich der Übertrag eines Gleitzeitsaldos im
-Verhältnis zum Beschäftigungsgrad.
-Art. 16
-
-Arbeitszeit nach Dienstplan
-a) Zweck, Grundsatz
-
-1
-
-Die Bereiche, die gemäss Art. 3 nach Dienstplan arbeiten, planen die
-Dienste und die Abwesenheiten im elektronischen Personaleinsatz- und
-Planungsprogramm.
-
-2
-
-Die Dienstpläne werden im Voraus erstellt und den Angestellten spätestens zwei Wochen vor Diensteinsatz zugänglich gemacht. Bei der Planung
-sind die Interessen der Angestellten, soweit betrieblich möglich, zu berücksichtigen.
-3
-
-Alle Angestellten haben Anspruch auf mindestens ein freies Wochenende
-pro Monat.
-
-5
-
-142.212
-
-Anhang 2
-
-4
-
-Es dürfen maximal 7 ganze Arbeitstage an aneinanderfolgenden Tagen
-geplant werden, im Anschluss an 7 ganze Arbeitstage ist eine Ruhezeit von
-mindestens 24 Std. zu gewähren.
-
-5
-
-Pikettdienste in Form von Präsenz- oder Bereitschaftsdiensten sind höchstens an 7 aneinanderfolgenden Tagen zu planen.
-Art. 17
-
-b) Arbeitszeiterfassung
-
-1
-
-Die Arbeitszeit wird im elektronischen Personaleinsatz- und Planungsprogramm erfasst.
-
-2
-
-Zu stempeln sind jeder Arbeitsbeginn, jedes Arbeitsende und jeder Arbeitsunterbruch, ausgenommen sind die bezahlten Pausen.
-Art. 18
-
-c) Zeitsaldo
-
-1
-
-Abweichungen von der geplanten Arbeitszeit werden dem Zeitsaldo angerechnet. Ein positiver Zeitsaldo ist durch Freizeit, ein negativer Zeitsaldo
-durch Arbeit gleicher Dauer auszugleichen.
-
-2
-
-Die Kompensation eines positiven Zeitsaldos kann nach vorgängiger Absprache mit der oder dem Vorgesetzten stundenweise oder zusammenhängend in Form von ganzen oder halben Tagen erfolgen.
-
-3
-
-Der positive oder negative Zeitsaldo soll Ende Jahr 50 Stunden nicht überschreiten. Überschreitungen zwischen 50 bis 100 Stunden sind begründet
-und Überschreitungen über 100 Stunden zusätzlich mit einem Massnahmeplan dem Personaldienst zu melden.
-Art. 19
-
-Vertrauensarbeitszeit
-
-1
-
-Die Angestellten sind verantwortlich für das Zeitmanagement und entscheiden, wann und mit welchem Aufwand sie die Arbeit erledigen. Die Arbeitszeit muss nicht erfasst werden.
-
-2
-
-Die Vertrauensarbeitszeit gilt für die honorarberechtigten Ärztinnen und
-Ärzte, für Angestellte der Gehaltsklasse 19 und 20 und kann für Angestellte
-der Lohnklasse 16–18 im Arbeitsvertrag vereinbart werden.
-
-6
-
-Anhang 2
-
-IV. Beendigung des Arbeitsverhältnisses
-
-142.212
-(4.)
-
-Art. 20
-1
-
-Bei Beendigung des Arbeitsverhältnisses ist der positive oder negative
-Stundensaldo innerhalb der Kündigungsfrist auszugleichen. Arbeitgeber und
-Angestellte oder Angestellter vereinbaren den Ausgleich der Zeitsaldi; dabei
-kann von Art. 19 abgewichen werden.
-
-2
-
-Ein bei Stellenaustritt noch bestehender positiver Zeitsaldo wird vergütet.
-Ein allfälliger negativer Restsaldo führt zu einer anteilsmässigen Besoldungsreduktion, allenfalls zu einer Rückforderung. Eine Verrechnung erfolgt
-nur, wenn der Saldo mehr als plus oder minus 8,4 Stunden beträgt.
-
-V. Zeiterfassung, Kontrolle und Verantwortlichkeiten
-
-(5.)
-
-Art. 21
-1
-
-Der Personaldienst erlässt Weisungen für die Erfassung und Kontrolle der
-Arbeitszeit.
-
-2
-
-Für Angestellte, die vom Art. 31 PGV1) betroffen sind, sind Überzeit und
-Überstunden separat zu erfassen und auf der monatlichen Abrechnung auszuweisen.
-
-1)
-
-bGS 142.212
-
+…
 7
-
-142.212
-
-8
-
-Anhang 2
 
 Anhang 4
 
