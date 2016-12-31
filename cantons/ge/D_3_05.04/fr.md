@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/177276/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/177277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -291,61 +291,61 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(239) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2016 :
+Art. 11C(241) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2017 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-74%
+75%
 
 2. Anières
 
 20% 25. Hermance
 
-64%
+61%
 
 3. Avully
 
 80% 26. Jussy
 
-50%
+64%
 
 4. Avusy
 
 80% 27. Laconnex
 
-59%
+69%
 
 5. Bardonnex
 
 78% 28. Lancy
 
-57%
+58%
 
 6. Bellevue
 
-40% 29. Meinier
+35% 29. Meinier
 
-76%
+71%
 
 7. Bernex
 
 80% 30. Meyrin
 
-42%
+41%
 
 8. Carouge
 
-26% 31. Onex
+27% 31. Onex
 
 80%
 
 9. Cartigny
 
-80% 32. Perly-Certoux
+75% 32. Perly-Certoux
 
-54%
+57%
 
 10. Céligny
 
@@ -355,23 +355,23 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 11. Chancy
 
-80% 34. Pregny-Chambésy 27%
+80% 34. Pregny-Chambésy 28%
 
-12. Chêne-Bougeries 25% 35. Presinge
+12. Chêne-Bougeries 26% 35. Presinge
 
-31%
+37%
 
 13. Chêne-Bourg
 
-75% 36. Puplinge
+78% 36. Puplinge
 
 77%
 
 14. Choulex
 
-53% 37. Russin
+48% 37. Russin
 
-58%
+53%
 
 15. Collex-Bossy
 
@@ -387,17 +387,17 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 40. Thônex
 
-59%
+62%
 
 18. Confignon
 
 80% 41. Troinex
 
-63%
+58%
 
 19. Corsier
 
-29% 42. Vandœuvres
+28% 42. Vandœuvres
 
 20%
 
@@ -411,18 +411,18 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 28% 44. Versoix
 
-79%
+78%
 
 22. Genthod
 
 20% 45. Veyrier
 
-46%
+49%
 
-23. Grand-Saconnex 45%
+23. Grand-Saconnex 46%
 
-Art. 12(239) Péréquation centimes additionnels 2016
-Le nombre de centimes additionnels à percevoir en 2016 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(241) Péréquation centimes additionnels 2017
+Le nombre de centimes additionnels à percevoir en 2017 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -689,7 +689,7 @@ b) fabrication et gros
 87. Ingénieurs, agents de brevets, bureaux techniques et géologues
 
 0,6(221)
-0,6(225)
+1,2(242)
 1,2(232)
 
 88. (114)
@@ -713,15 +713,15 @@ b) fabrication et gros
 101. Meubles (fabrication et vente)
 102. Meubles et objets d’occasion, entreprises de récupération
 
-1,8(225)
+1,3(242)
 0,3(232)
 0,6(238)
 0,6(225)
 1,1(238)
 0,9(232)
 2,5(238)
-5,8(225)
-0,7(225)
+5,4(242)
+1,2(242)
 0,7(232)
 
 103. (238)
@@ -747,9 +747,9 @@ b) fabrication et gros
 115. Papiers et cartonnage (fabriques et commerce de gros)
 
 0,2(238)
-1,3(225)
-1,4(225)
-0,8(225)
+1,4(242)
+1,7(242)
+1,0(242)
 0,6(186)
 1,0(238)
 
@@ -792,19 +792,15 @@ b) fabrication et gros
 133. (133)
 134. Professions paramédicales
 a) physiothérapeutes
-
-3,4(225)
-
 b) autres
-
-2,1(225)
-
 135. Psychologues et professions assimilées
 136. Publicité
 a) agences de publicité, communication et conception
 b) entreprises de publicité et d’affichage s/chiffres d’affaires
 
-5,0(225)
+3,4
+1,1(242)
+4,0(242)
 0,7(232)
 1,0(232)
 
@@ -816,7 +812,7 @@ c) (225)
 
 0,4(232)
 4,8(238)
-1,1(225)
+1,2(242)
 
 141. (108)
 142. (114)
@@ -829,7 +825,7 @@ et autres services
 148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
 
 1,5(238)
-0,2(225)
+0,3(242)
 1,7(232)
 0,3(238)
 0,8(232)
@@ -845,55 +841,50 @@ b) société de base
 
 3,0(216)
 2,0(180)
-0,4(235)
+0,3(242)
 
 152. (114)
 153. Tabac (grossistes et manufactures)
 154. Kiosques, tabacs-journaux
 155. Tapissiers, décorateurs d’intérieur, pose de papiers peints, de moquettes et de revêtements de sols
 156. Tapis
+157. Téléphonie : fixe, mobile et connexion Internet
 
 0,5(225)
 0,5(238)
-0,7(216)
-2,9(225)
-
-157. Téléphonie : fixe, mobile et connexion Internet
-
-3,0(225)
+1,0(242)
+3,0(242)
+2,1(242)
 
 158. (124)
 159. Organisation de spectacles et manifestations
-a) s/chiffre d’affaires
-b) s/commissions et honoraires
 160. Timbres-poste et monnaies
 
-0,6(225)
-1,1(225)
+0,7(242)
 0,4(225)
 
 161. (108)
 162. Transports aériens
 163. Transports internationaux, transitaires et déclarants en douane
 164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
-165. Treillageurs, stores et clôtures
+165. Treillages et clôtures
 
 0,8(232)
 1,0(232)
 0,7(238)
-0,4(232)
+0,4(242)
 
 166. (108)
 167. (114)
 168. (213)
-169. Vitrerie, miroiterie et encadrements
+169. Vitrerie, stores et encadrements
 
-0,7(225)
+0,7(242)
 
 2 Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰ sous réserve d’un taux différent fixé pour un groupe professionnel
-
 particulier.(108)
 3 Le coefficient applicable aux gains réalisés par un contribuable sur des opérations immobilières est de 5,5‰. (108)
+
 4 Sauf disposition contraire, le coefficient applicable est le même pour tous les stades d’activité d’un même groupe professionnel. Lorsqu’une fabrique vend au détail une partie de sa
 production, cette part est taxée au taux des ventes au détail si un tel taux est prévu.(108)
 5 Par ventes en gros, il faut entendre les ventes de marchandises à une entreprise en vue de leur transformation ou de leur revente. (108)
@@ -922,7 +913,7 @@ c) l’adjoint à la direction du service de la taxe professionnelle communale d
 d) un membre représentant le département des finances (166);
 e) un membre délégué par l’Association des communes genevoises;
 f) 3 représentants des milieux économiques.
-Art. 13A(222)
+Art. 13A Rémunération des membres(242)
 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 
 3e partie(220)
@@ -965,8 +956,8 @@ Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
 2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
+Art. 29B Rétrocession aux communes(242)
 
-Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
 
@@ -1040,6 +1031,7 @@ Tout changement apporté à un bateau de nature à entraîner une modification d
 Art. 45A(218)
 
 Chapitre IV(125)
+
 [Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
 
 Chapitre V Taxe sur les compagnies d’assurance contre l’incendie
@@ -1646,6 +1638,9 @@ a. : 12A/1 (n° : 5, 9, 17, 28, 50, 52, 132)
 a. : 12A/1 (n° : 103)
 239. n.t. : 11C, 12
 240. n.t. : 12A/1 (n° : 1, 15, 20, 31, 32, 34, 40, 49, 55, 62, 65, 71, 76, 78, 81)
+241. n.t. : 11C, 12
+242. n. : 13A (note), 29B (note);
+n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 155, 156, 157, 159, 165, 169)
 
 15.02.2014 15.02.2014
 03.12.2014 01.01.2015
@@ -1657,3 +1652,5 @@ a. : 12A/1 (n° : 103)
 
 14.10.2015 01.01.2016
 16.12.2015 01.01.2016
+02.11.2016 01.01.2017
+21.12.2016 01.01.2017
