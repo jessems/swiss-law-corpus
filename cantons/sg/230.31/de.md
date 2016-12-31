@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "230.31"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/82643/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/185280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16754"
 format: "pdf"
 ---
@@ -16,20 +16,20 @@ Gesetzessammlung des Kantons St.Gallen
 Interkantonale Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen
 (Diplomanerkennungsvereinbarung)
-vom 18. Februar 1993 (Stand 1. November 2015)
+vom 18. Februar 1993 (Stand 1. Januar 2017)
 1
 
 Art. 1
 
 Zweck
 
-Die Vereinbarung regelt die Anerkennung kantonaler Ausbildungsabschlüsse, die
-Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie eines
-Registers über Gesundheitsfachpersonen.*
+Die Vereinbarung regelt die Anerkennung kantonaler Ausbildungsabschlüsse,
+die Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie
+eines Registers über Gesundheitsfachpersonen.*
 1
 
-Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung
-ausländischer Ausbildungsabschlüsse.*
+Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung ausländischer Ausbildungsabschlüsse sowie die Umsetzung der Meldepflicht
+von Dienstleistungserbringerinnen und -erbringern.*
 2
 
 Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsausübung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte Schweiz sicherzustellen.
@@ -54,28 +54,29 @@ In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig sind,
 sind gemeinsame Lösungen anzustreben.
 1
 
-Die Zusammenarbeit mit dem Bund erfolgt insbesondere in den Bereichen:
-a) Anerkennung der Maturität (allgemeine Hochschulreife),
-2
-
 1
 
-Von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren im Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren beschlossen am 18. Februar 1993, in
-Vollzug ab 1. Januar 1995. Beitritt des Kantons St.Gallen am 1. August 2006, sGS 230.3; in
-Vollzug ab 11. Mai 2007. Änderung vom 16. Juni 2005, in Vollzug ab 1. Januar 2008.
+Von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren im Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren beschlossen am 18. Februar
+1993, in Vollzug ab 1. Januar 1995. Beitritt des Kantons St.Gallen am 1. August 2006, sGS
+230.3; in Vollzug ab 11. Mai 2007. Änderung vom 16. Juni 2005, in Vollzug ab 1. Januar
+2008.
 
 nGS 42-114
 
 230.31
+Die Zusammenarbeit mit dem Bund erfolgt insbesondere in den Bereichen:
+a) Anerkennung der Maturität (allgemeine Hochschulreife),
 b) Anerkennung der Fachmaturität im Besonderen und der Fachhochschulreife
 im Allgemeinen,
 c) Anerkennung der Lehrdiplome für Berufsfachschulen,
 d) Festlegung der Grundsätze für das Angebot an Diplomstudiengängen im
 Fachhochschulbereich und
 e) Mitsprache und Mitwirkung der Kantone in internationalen Angelegenheiten.
-Die Zuständigkeit für den Abschluss von Vereinbarungen gemäss Art. 1 Abs. 4
-liegt bei der Plenarversammlung der EDK. Im Bereich der Gesundheitsberufe ist
-die GDK in die Verhandlungen zum Abschluss einer Vereinbarung einzubeziehen.
+2
+
+Die Zuständigkeit für den Abschluss von Vereinbarungen nach Art. 1 Abs. 4 liegt
+bei der Plenarversammlung der EDK. Im Bereich der Gesundheitsberufe ist die
+GDK in die Verhandlungen zum Abschluss einer Vereinbarung einzubeziehen.*
 3
 
 Art. 4
@@ -110,23 +111,24 @@ Anerkennungsreglemente
 
 Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder für
 Gruppen verwandter Ausbildungsabschlüsse insbesondere fest:
-a) die Voraussetzungen der Anerkennung (Art. 7),
-b) das Anerkennungsverfahren und
-c) die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
+a)* die Voraussetzungen der Anerkennung (Art. 7),
+b)* das Anerkennungsverfahren,
+c)* die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse und
+d)* das Verfahren betreffend die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern.
 1
 
 Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten
 Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall
 einer Delegation des Vollzugs nach Art. 5 Abs. 3 obliegt ihr die Genehmigung des
-Anerkennungsreglements.
+Anerkennungsreglements.*
 2
-
-Das Anerkennungsreglement, bzw. dessen Genehmigung, bedarf der Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen Anerkennungsbehörde.
-3
 
 2
 
 230.31
+Das Anerkennungsreglement, bzw. dessen Genehmigung, bedarf der Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen Anerkennungsbehörde.
+3
+
 Art. 7
 
 Anerkennungsvoraussetzungen
@@ -174,24 +176,23 @@ Dokumentation, Publikation
 Die EDK führt eine Dokumentation über die anerkannten Ausbildungsabschlüsse.
 1
 
-Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in den
-amtlichen Publikationsorganen zu veröffentlichen.
-2
-
 3
 
 230.31
+Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in
+den amtlichen Publikationsorganen zu veröffentlichen.
+2
+
 Art. 10*
 
 Rechtsschutz
 
-Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes.
+Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes.*
 1
 
-Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten
-binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz
-eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben
-werden. Die Vorschriften des Verwaltungsgerichtsgesetzes finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können gemäss Art. 82 des Bundesgerichtsgesetzes beim Bundesgericht mit Beschwerde angefochten werden.
+Gegen Entscheide der Anerkennungsbehörden sowie gegen Entscheide betreffend die Gebühren nach Art. 12 ter Abs. 8 kann von betroffenen Privaten binnen 30
+Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden.
+Die Vorschriften des Verwaltungsgerichtsgesetzes 2 finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können von den Anerkennungsbehörden wie auch von den betroffenen Privaten gestützt auf die Art. 82 ff. des Bundesgerichtsgesetzes3 beim Bundesgericht mit Beschwerde angefochten werden.*
 2
 
 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement.
@@ -203,37 +204,55 @@ Strafbestimmung
 
 Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über einen
 anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet,
-der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
+der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.*
 1
 
 Art. 12*
 
-Kosten
+Kosten und Gebühren*
 
 Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt
-von Abs. 2 und 3 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen.
+von Abs. 2, 3 und 4 von den Vereinbarungskantonen nach Massgabe der
+Einwohnerzahl getragen.*
 1
 
-Für Entscheide und Beschwerdeentscheide betreffend die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms oder die Anerkennung ausländischer Berufsdiplome können Entscheidgebühren in der Höhe von
-mindestens Fr. 100.– bis höchstens Fr. 2000.– erhoben werden. Die Entscheidgebühr bemisst sich nach dem Zeit- und Arbeitsaufwand für die Bearbeitung des
-Anerkennungsgesuchs.
 2
-
-Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in
-einem Gebührenreglement fest.
 3
 
 4
 
+Bundesgesetz über das Bundesverwaltungsgericht vom 17. Juni 2005 (Verwaltungsgerichtsgesetz, VGG); SR 173.32.
+Bundesgesetz über das Bundesgericht vom 17. Juni 2005 (Bundesgerichtsgesetz, BGG); SR
+173.110.
+
 230.31
+Für das Ausstellen von Bescheinigungen über die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms und von Bescheinigungen im Zusammenhang mit der Meldepflicht der Dienstleistungserbringerinnen und erbringer sowie für die Erfassung der gemäss Art. 12ter Abs. 5 notwendigen Daten
+und für die Erteilung von Auskünften aus dem Register der Gesundheitsfachpersonen gemäss Art. 12ter Abs. 8 können Gebühren in der Höhe von mindestens
+CHF 100.– bis höchstens CHF 1000.– erhoben werden.*
+2
+
+Für Entscheide und Beschwerdeentscheide betreffend*
+a)* die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms,
+b)* die Anerkennung ausländischer Ausbildungsabschlüsse,
+c)* die Meldepflicht für Dienstleistungserbringerinnen und -erbringer und
+d)* die Nachprüfung der beruflichen Qualifikationen der Dienstleistungserbringerinnen und -erbringer
+können Gebühren in der Höhe von mindestens CHF 100.– bis höchstens CHF
+3000.– erhoben werden.
+3
+
+Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in
+einem Gebührenreglement fest. Sie bemisst sich nach dem jeweiligen Zeit- und
+Arbeitsaufwand sowie nach dem öffentlichen Interesse an der jeweiligen Tätigkeit.*
+4
+
 Art. 12bis*
 
 Liste über Lehrpersonen ohne Unterrichtsberechtigung
 
-Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung
+Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines kantonalen
+Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung
 entzogen wurde. Die Kantone sind verpflichtet, die Personendaten gemäss Abs. 2
-dem Generalsekretariat der EDK nach Rechtskraft des entsprechenden Entscheides
-mitzuteilen.
+dem Generalsekretariat der EDK nach Rechtskraft des entsprechenden Entscheides mitzuteilen.
 1
 
 Die Liste enthält den Namen der Lehrperson, das Datum des Diploms oder der
@@ -249,9 +268,12 @@ Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung
 oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
 4
 
+5
+
+230.31
 Betroffene Lehrpersonen können sich gemäss den Listeneintrag innert 30 Tagen
 seit Zustellung des Eintragungsbescheides bei der Rekurskommission nach
-Art. 10 Abs. 2 schriftlich und begründet beschweren.
+Art. 10 Abs. 2 schriftlich und begründet beschweren.*
 5
 
 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
@@ -262,52 +284,69 @@ Art. 12ter*
 
 Register über Gesundheitsfachpersonen
 
-Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser Vereinbarung
-aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an Dritte delegieren.
+Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen, im Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie die Inhaberinnen und Inhaber
+entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD 4 gemeldet haben und über den Abschluss in einem Beruf gemäss Anhang verfügen.*
 1
 
-Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten Stand
-an.
 2
 
-Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung
-sowie zu statistischen Zwecken.
+Die GDK kann die Führung des Registers an Dritte delegieren.*
+
 3
 
-5
+Der Vorstand der GDK passt den Anhang jeweils dem neuesten Stand an.*
 
-230.31
-Das Register enthält die Personendaten (Name, Mädchenname, Geburtsdatum
-und Geburtsort, Nationalität) der Diplominhaberinnen und -inhaber. Es enthält
-ausserdem die Diplomart, das Datum und den Ort der Diplomausstellung sowie
-Angaben zu allfälligen von den zuständigen Behörden erteilten Berufsausübungsbewilligungen einschliesslich deren Erlöschen. Entzug, Verweigerung und Änderungen der Bewilligungen sowie andere rechtskräftige aufsichtsrechtliche Massnahmen werden unter Nennung der verfügenden Behörde und Angabe des Verfügungsdatums im Register eingetragen.
+Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung
+sowie zu statistischen Zwecken. Es dient ausserdem der Vereinfachung der für die
+Erteilung der Berufsausübungsbewilligungen notwendigen Abläufe.*
 4
 
-Die für die Diplomerteilung zuständigen und die in den Kantonen mit der Aufsicht über die Berufe des Gesundheitswesens betrauten Stellen sorgen für die unverzügliche Übermittlung der Daten.
+Das Register enthält die Daten, die zur Erreichung des Zwecks nach Abs. 4 benötigt werden. Dazu gehören auch die in Abs. 7 Satz 2 genannten besonders schützenswerten Personendaten. Im Register wird ebenfalls die Versichertennummer
+gemäss Art. 50e Abs. 3 des Bundesgesetzes vom 20. Dezember 19465 über die Alters- und Hinterlassenenversicherung zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie der Aktualisierung der Personendaten systematisch verwendet. Der Vorstand der GDK erlässt nähere Bestimmungen.*
 5
 
-Bei Nachweis eines berechtigten Interesses werden auf schriftliche Anfrage Auskünfte über konkrete Einträge gemäss Abs. 4 Satz 1 und 2, insbesondere an kantonale und ausländische Behörden, Krankenversicherer und Arbeitgeber erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche Massnahmen werden nur den
-für die Erteilung von Berufsausübungsbewillligungen zuständigen Behörden erteilt.
+4
+5
+
 6
 
-Für die Erteilung von Auskünften an Private und ausserkantonale Stellen wird
-eine Kanzleigebühr erhoben.
+Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von
+Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD).
+SR 831.10.
+
+230.31
+Die für die Erteilung von inländischen und die für die Anerkennung von ausländischen Ausbildungsabschlüssen zuständigen Stellen teilen der registerführenden
+Stelle unverzüglich jeden erteilten bzw. anerkannten Ausbildungsabschluss mit.
+Die zuständigen kantonalen Behörden teilen der registerführenden Stelle unverzüglich die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur Berufsausübung, namentlich jede Einschränkung der Berufsausübung, jede andere aufsichtsrechtliche Massnahme sowie die Personen mit, die
+sich nach dem BGMD gemeldet haben und ihre Tätigkeit ausüben dürfen. Die in
+Abs. 1 genannten Personen liefern der registerführenden Stelle alle im Sinne des
+Abs. 5 erforderlichen Daten, soweit sie über diese verfügen und nicht andere Stellen zur Datenlieferung verpflichtet sind.*
+6
+
+Die im Register enthaltenen Daten werden durch ein Abrufverfahren bekannt gegeben. Gründe für den Entzug beziehungsweise die Verweigerung der Berufsausübungsbewilligungen sowie Daten zu aufgehobenen Einschränkungen und zu
+anderen aufsichtsrechtlichen Massnahmen stehen nur den für die Erteilung von
+Berufsausübungsbewilligungen sowie den für die Aufsicht zuständigen Behörden
+zur Verfügung. Die Versichertennummer steht nur der registerführenden Stelle
+sowie den für die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden zur Verfügung. Alle anderen Daten sind öffentlich zugänglich.*
 7
 
-Alle Eintragungen zu einer Person werden mit Vollendung des 70. Lebensjahres
-oder wenn eine Behörde deren Ableben meldet aus dem Register entfernt. Verwarnungen, Verweise und Bussen werden fünf Jahre nach deren Anordnung, der Eintrag von Einschränkungen der Berufsausübung fünf Jahre nach deren Aufhebung
-im Register mit dem Vermerk «gelöscht» versehen. Beim Eintrag eines befristeten
-Berufsausübungsverbotes wird zehn Jahre nach dessen Aufhebung der Vermerk
-«gelöscht» angebracht.
+Für die Erfassung der nach Abs. 5 notwendigen Daten werden bei den in Abs. 1
+genannten Personen, für die Erteilung von Auskünften an Private und ausserkantonale Stellen von den Auskunftsersuchenden Gebühren gemäss Art. 12 erhoben.*
 8
 
-Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit
-gewährleistet.
+Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form
+für statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung, der Eintrag von Einschränkungen der Bewilligung fünf Jahre nach deren Aufhebung entfernt. Beim
+Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach seiner
+Aufhebung im Register der Vermerk «gelöscht» angebracht.*
 9
 
-Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
-sinngemäss Anwendung.
+Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit
+gewährleistet.*
 10
+
+Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
+sinngemäss Anwendung.*
+11
 
 Art. 13
 
@@ -318,22 +357,23 @@ Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt. Dieser teilt 
 Beitrittserklärung dem Bundesrat mit.
 1
 
+7
+
+230.31
 Die Vereinbarung kann je auf Ende eines Kalenderjahres, unter Beachtung einer
 Frist von drei Jahren, gekündigt werden.
 2
 
-6
-
-230.31
 Art. 14
 
 Inkrafttreten
 
-Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in Kraft,
-wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom Bund genehmigt worden ist.
+Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in
+Kraft, wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom Bund
+genehmigt worden ist.
 1
 
-7
+8
 
 230.31
 
@@ -342,17 +382,42 @@ Bestimmung
 Erlass
 Art. 1, Abs. 1
 Art. 1, Abs. 2
+Art. 1, Abs. 2
 Art. 1, Abs. 4
 Art. 3
+Art. 3, Abs. 3
 Art. 4, Abs. 1
 Art. 5, Abs. 2
 Art. 5, Abs. 3
+Art. 6, Abs. 1, a)
+Art. 6, Abs. 1, b)
+Art. 6, Abs. 1, c)
+Art. 6, Abs. 1, d)
+Art. 6, Abs. 2
 Art. 10
+Art. 10, Abs. 1
+Art. 10, Abs. 2
+Art. 11, Abs. 1
 Art. 12
+Art. 12
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 12, Abs. 3
+Art. 12, Abs. 3, a)
+Art. 12, Abs. 3, b)
+Art. 12, Abs. 3, c)
+Art. 12, Abs. 3, d)
+Art. 12, Abs. 4
 Art. 12bis
+Art. 12bis, Abs. 5
 Art. 12ter
-Anhang 1
-Anhang 1
+Art. 12ter, Abs. 1
+Art. 12ter, Abs. 2
+Art. 12ter, Abs. 3
+Art. 12ter, Abs. 4
+Art. 12ter, Abs. 5
+Art. 12ter, Abs. 6
+Art. 12ter, Abs. 7
 
 Änderungstyp
 Grunderlass
@@ -367,42 +432,159 @@ geändert
 geändert
 geändert
 geändert
-Inhalt geändert
-Inhalt geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 42-114
-------
+-
 
 Erlassdatum
 18.02.1993
 16.06.2005
 16.06.2005
+21.11.2013
+16.06.2005
+16.06.2005
+21.11.2013
 16.06.2005
 16.06.2005
 16.06.2005
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
 16.06.2005
+21.11.2013
+21.11.2013
+21.11.2013
 16.06.2005
-16.06.2005
-16.06.2005
-16.06.2005
-16.06.2005
-09.04.2015
-22.10.2015
+21.11.2013
 
 Vollzugsbeginn
 01.01.1995
 01.01.2008
 01.01.2008
+01.01.2017
+01.01.2008
+01.01.2008
+01.01.2017
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2008
+01.01.2017
+
+-
+
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+16.06.2005
+21.11.2013
+16.06.2005
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2008
+01.01.2017
 01.01.2008
-01.01.2008
-01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+9
+
+230.31
+Bestimmung
+Art. 12ter, Abs. 8
+Art. 12ter, Abs. 9
+Art. 12ter, Abs. 10
+Art. 12ter, Abs. 11
+Anhang 1
+Anhang 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+------
+
+Erlassdatum
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+09.04.2015
+22.10.2015
+
+Vollzugsbeginn
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.05.2015
 01.11.2015
 
@@ -419,12 +601,30 @@ geändert
 geändert
 geändert
 geändert
-Inhalt geändert
-Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 nGS-Fundstelle
 42-114
-------
+-
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -440,10 +640,17 @@ Erlassdatum
 16.06.2005
 16.06.2005
 16.06.2005
-09.04.2015
-22.10.2015
-
-8
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
 
 Vollzugsbeginn
 01.01.1995
@@ -458,8 +665,17 @@ Vollzugsbeginn
 01.01.2008
 01.01.2008
 01.01.2008
-01.05.2015
-01.11.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Bestimmung
 Erlass
@@ -474,8 +690,117 @@ Art. 10
 Art. 12
 Art. 12bis
 Art. 12ter
+Art. 1, Abs. 2
+Art. 3, Abs. 3
+Art. 6, Abs. 1, a)
+Art. 6, Abs. 1, b)
+Art. 6, Abs. 1, c)
+Art. 6, Abs. 1, d)
+Art. 6, Abs. 2
+Art. 10, Abs. 1
+Art. 10, Abs. 2
+Art. 11, Abs. 1
+Art. 12
+
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 12, Abs. 3
+Art. 12, Abs. 3, a)
+Art. 12, Abs. 3, b)
+Art. 12, Abs. 3, c)
+Art. 12, Abs. 3, d)
+Art. 12, Abs. 4
+Art. 12bis, Abs. 5
+
+10
+
+-
+
+230.31
+Erlassdatum
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+21.11.2013
+09.04.2015
+22.10.2015
+
+Vollzugsbeginn
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.05.2015
+01.11.2015
+
+Bestimmung
+Art. 12ter, Abs. 1
+Art. 12ter, Abs. 2
+Art. 12ter, Abs. 3
+Art. 12ter, Abs. 4
+Art. 12ter, Abs. 5
+Art. 12ter, Abs. 6
+Art. 12ter, Abs. 7
+Art. 12ter, Abs. 8
+Art. 12ter, Abs. 9
+Art. 12ter, Abs. 10
+Art. 12ter, Abs. 11
 Anhang 1
 Anhang 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+------
+
+11
 
 230.31
 Anhang1
