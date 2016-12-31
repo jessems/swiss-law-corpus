@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490.10"
 title: "Verordnung über Förderungsbeiträge nach dem Energiegesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/8520/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/8521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2341"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über Förderbeiträge nach dem Energiegesetz
-Vom 15. Dezember 2009 (Stand 1. Januar 2010)
-
+Vom 15. Dezember 2009 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
 der Kantonsverfassung vom 17. Mai 19841), beschliesst:
 § 1
@@ -147,15 +146,15 @@ Das AUE darf von den Resultaten der geförderten Vorhaben Gebrauch machen. Es da
 § 10
 Übergangsbestimmungen
 1
-Für Gesuche, die vor dem 1. Januar 2010 eingereicht worden sind, aber noch
-keine Beitragszusicherung rechtskräftig ist, gilt das neue Recht.
+Für alle Gesuche, die vor dem 1. Januar 2017 eingereicht wurden und noch
+nicht rechtskräftig einem Entscheid zugeführt worden sind, gilt das bisherige
+Recht. *
 2
-Für alle übrigen Gesuche, die vor dem 1. Januar 2010 eingereicht worden
-sind, gilt das bisherige Recht.
+…*
 § 11
 Schlussbestimmungen
 1
-Die Verordnung vom 28. März 1995 1) über Förderungsbeiträge nach dem
+Die Verordnung vom 28. März 19951) über Förderungsbeiträge nach dem
 Energiegesetz wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
@@ -191,6 +190,36 @@ Erstfassung
 
 GS 36.1293
 
+17.01.2017
+
+01.01.2017
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2017.007
+
+17.01.2017
+
+01.01.2017
+
+§ 10 Abs. 2
+
+aufgehoben
+
+GS 2017.007
+
+17.01.2017
+
+01.01.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
@@ -220,171 +249,215 @@ Erstfassung
 
 GS 36.1293
 
+§ 10 Abs. 1
+
+17.01.2017
+
+01.01.2017
+
+geändert
+
+GS 2017.007
+
+§ 10 Abs. 2
+
+17.01.2017
+
+01.01.2017
+
+aufgehoben
+
+GS 2017.007
+
+Anhang 1
+
+17.01.2017
+
+01.01.2017
+
+Inhalt geändert
+
+GS 2017.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
 
-Anhang
-Beitragssätze Fördergegenstände ab 1. Januar 2010
-Gebäudesanierung
+Anhang 1
+Beitragssätze ab 1. Januar 2017
+Gebäudehülle
 
 Holzenergie
-
 1)
 
-Einzelbauteil
- Fenster
-70 CHF/m2
- Dach/Wand/Boden gegen
-aussen, Wand und Boden im
-Erdreich (bis 2m)
-40 CHF/m2
- Wand/Decke/Boden gegen
-unbeheizt, Wand/Boden im
+Wärmedämmung Gebäudehülle
 2
-Erdreich (über 2m) 15 CHF/m
-Bonus Gesamtsanierung
- Bonus ohne Minergie2)
-25%
+ Fenster
+40 CHF/m
+2
+ Dach
+50 CHF/m
+ Fassade/Boden/Wand
+2
+- gegen aussen
+70 CHF/m
+2
+- im Erdreich > 2m 40 CHF/m
+ Wand/Decke/Boden gegen un2
+beheizt
+10 CHF/m
+2)
+Bonus Gebäudehülleneffizienz
+2
+ Gebäudehülleneff.
+10 CHF/m
 3)
-50 CHF/m2
- Bonus Minergie
- Bonus Minergie-P3) 100 CHF/m2
+Gesamtsanierung
+ Minergie-Zertifikat
+2
+ EFH
+120 CHF/m
+2
+ MFH
+80 CHF/m
+2
+ Nicht-Wohnbau 60 CHF/m
+ Minergie-P- Zertifikat
+2
+ EFH
+175 CHF/m
+2
+ MFH
+110 CHF/m
+2
+ Nicht-Wohnbau 85 CHF/m
+2
+ Zusatz Eco
+10 CHF/m
 1)
 
-Beiträge für diejenigen Gebäudekategorien,
-welche nicht vom nationalen Gebäudesanierungsprogramm übernommen werden. Der
-minimale Förderbeitrag muss mindestens
-CHF 1 000.-- betragen. Beiträge bei Normraumtemperatur von 20 °C.
+Der Förderbeitrag muss mindestens CHF
+500 betragen.
 2)
-Prozentuale Erhöhung des Beitrags
-Einzelbauteile bei Gesamtsanierung, für
-diejenigen Bauteile, die saniert werden.
+Erhöhung des Beitrags Dach und Fassade,
+sofern 90% dieser Fläche erneuert wird.
 3)
 Beitrag pro Quadratmeter Energiebezugsfläche (EBF).
 
 Stückholzfeuerung/Pelletfeuerung mit Tagesbehälter
- Neuanlage
+ Ersatz Öl-, Gas-, Elektroheizung
 pauschal CHF 3'000
- Kesselersatz (Holz -> Holz)
-40% von Neuanlagen
- Grossanlage ab 70 kW
+ Erstinstallation Wärmeverteilsystem
+pauschal CHF 2'000
+ Einbau gleichzeitig mit Hausneubau
+pauschal CHF 2'500
+ Ersatz einer bestehenden Holzheizung
+pauschal CHF 1'200
+4)
+Automatische Holzfeuerung bis 70 kW
+ Ersatz Öl-, Gas-, Elektroheizung
+CHF 4'000 + CHF 50 pro kW
+ Erstinstallation Wärmeverteilsystem
+CHF 1'600 + CHF 40 pro kW
+ Einbau gleichzeitig mit Hausneubau
+CHF 4'000 + CHF 30 pro kW
+ Ersatz einer bestehenden Holzheizung
+CHF 1'200 + CHF 20 pro kW
+4)
+Automatische Holzfeuerung über 70 kW
+ Ersatz Öl-, Gas-, Elektroheizung ≤500 kW
+CHF 250 pro kW
+ Erstinstallation Wärmeverteilsystem
+CHF 1'600 + CHF 40 pro kW
+ Einbau gleichzeitig mit Hausneubau
+CHF 150 pro kW
+ Ersatz einer bestehenden Holzheizung
+CHF 100 pro kW
+ Automatische Holzfeuerung >500kW
 fallweise Beurteilung
-Automatische Holzfeuerung bis 25 kW
- Neuanlage
-pauschal CHF 5'000
- Kesselersatz (Holz -> Holz)
-40% von Neuanlagen
-Automatische Holzfeuerung ab 25 kW bis 70 kW
- Neuanlage
-CHF 1'250 + CHF 150 pro kW
- Kesselersatz (Holz -> Holz)
-40% von Neuanlagen
-Automatische Holzfeuerung ab 70 kW1)
-(LRV-Grenzwerte 2012 eingehalten)
- Neuanlage bis 1 000 MWh/Jahr
-CHF 30'000 + CHF 65 pro MWh/a
- Neuanlage ab 1 000 bis 2 000 MWh/Jahr
-CHF 60'000 + CHF 35 pro
-MWh/a
- Neuanlage ab 2 000 MWh/Jahr
-fallweise Beurteilung
- Kesselersatz (Holz -> Holz)
-40% von Neuanlagen
-Holz-Wärmenetze Neubau und Anschluss an bestehende Netze
- Beitrag an Wärmeverbundsbetreiber
-CHF 50 pro MWh/a
- Beitrag an AnschliesserIn an Wärmeverbund
-CHF 50 pro MWh/a
-1)
 
-Neubauten
+Anschluss an ein Wärmenetz (Erneuerbar/Abwärme)
+ Ersatz Öl-, Gas-, Elektroheizung ≤500 kW
+ Einbau gleichzeitig mit Hausneubau
+ Erstinstallation Wärmeverteilsystem
+4)
+ Ersatz Öl-, Gas-, Elektroheizung >500kW
+
+4)
+
+Beratung
+
+Wärmepumpe
+
+GEAK Plus
+ Ein-/Zweifamilienhaus
+pauschal
+CHF 800
+ Mehrfamilienhaus
+pauschal
+CHF 1'500
+
+Sole/Wasser und Wasser/Wasser
+ Ersatz Öl-, Gas-, Elektroheizung ≤500 kW
+ Erstinstallation Wärmeverteilsystem
+ Einbau gleichzeitig mit Hausneubau
+ Wärmepumpe >500kW
+
+Komplexe Projekte
+ werden fallweise beurteilt
+
+Luft/Wasser
+ Ersatz Elektroheizung
+ Erstinstallation Wärmeverteilsystem
+
+Neubau/Ersatzneubau
+
+Thermische Solaranlage ≥ 2 kW5)
+
+CHF 4'000 + CHF 20 pro kW
+CHF 4'000 + CHF 12 pro kW
+CHF 1'600 + CHF 40 pro kW
+fallweise Beurteilung
+
+4)
+
+CHF 3'000 + CHF 200 pro kW
+CHF 1'600 + CHF 40 pro kW
+CHF 3'000 + CHF 120 pro kW
+fallweise Beurteilung
+
+4)
+
 Minergie-P
-
-Mit Sekundärmassnahmen (z.B. Gewebe-/Elektrofilter, Rauchgaswäscher mit WRG usw.)
-
-Thermische Solaranlagen
-100 CHF/m
+ EFH
+ MFH
+ Nicht Wohnen
+ Zusatz Eco
 
 2
 
-Energieanalyse / Coach
-Energieanalyse
- Ein-/Zweifamilienhaus
-50%
-der Kosten, maximal
-CHF 800
- Mehrfamilienhaus
-50%
-der Kosten, maximal CHF 1'500
-Coach bei Gesamtsanierung
- Ein-/Zweifamilienhaus
-100%
-der Kosten, maximal CHF 2'500
- Mehrfamilienhaus
-100%
-der Kosten, maximal CHF 3'000
-Komplexe Projekte
- werden fallweise beurteilt
+100 CHF/m
+2
+70 CHF/m
+2
+50 CHF/m
+2
+5 CHF/m
 
-Einbau auf bestehendes Gebäude
-Brauchwarmwasseraufbereitung
- Flachkollektoren verglast
-CHF 1'000 + 200 CHF/m2
- Röhrenkollektoren
-CHF 1'000 + 250 CHF/m2
-Brauchwarmwasseraufbereitung mit Heizungsunterstützung
- Flachkollektoren verglast
-CHF 1'000 + 150 CHF/m2
- Röhrenkollektoren
-CHF 1'000 + 200 CHF/m2
+ Einbau auf bestehendes Haus
+ Einbau gleichzeitig mit Hausneubau
 
-Einbau gleichzeitig mit Gebäude-Neubau
- sofern nicht gesetzlich gefordert
+CHF 2'000 + CHF 100 pro kW
+CHF 1'600 + CHF 40 pro kW
 
-75% von Beitrag Einbau
-auf bestehendes Haus
+CHF 1'500 + 600 CHF/kW
+CHF 1‘500 + CHF 360 pro kW
 
-Abwärmenutzung mit Wärmenetz
- Beitrag Wärmenetzbetreiber
- Beitrag AnschliesserIn an Wärmenetz
+4)
 
-CHF 50 pro MWh/a
-CHF 50 pro MWh/a
+Maximal anrechenbare Leistung von 50 Wth pro Quadratmeter Energiebezugsfläche.
+5)
+Minimal notwendige zugebaute Leistung nach Abzug der gesetzlich geforderten Leistung.
 
-Wärmepumpen
-
-Ersatz Elektroheizung
-
-Sole/Wasser und Wasser/Wasser
-
-Wohnbauten bis max. 2 Wohneinheiten, Ersatz von
- Zentralspeicher durch WP Luft/Wasser
-pauschal CHF 2'000
- Zentralspeicher durch WP Sole/Wasser
-pauschal CHF 5'000
- Zentralspeicher durch Holzfeuerung
-pauschal CHF 5'000
- Einzelspeicher durch WP Luft/Wasser
-pauschal CHF 3'000
- Einzelspeicher durch WP Sole/Wasser
-pauschal CHF 7'500
- Einzelspeicher durch Holzfeuerung
-pauschal CHF 7'500
- Anbindung Brauchwarmwasser, zusätzlich
-pauschal CHF 1'000
-Übrige Bauten
- Projekte werden fallweise beurteilt.
-
-(Bei Anlagen in Neubauten oder beim
-Ersatz einer fossilen Heizung)
-
- bis 20 kWth pauschal CHF 5'000
- ab 20 kWthCHF 4'000+50 CHF/kW
- Anbindung Brauchwarmwasser
-zusätzlich pauschal CHF 1'000
- Grossanlagen ab 100 kWth
-werden fallweise beurteilt.
-
-Projekte mit einem Beitrag über CHF 100'000 werden fallweise beurteilt
+Projekte mit einem Beitrag über CHF 100‘000 werden fallweise beurteilt.
 Nicht standardisierte Fördergegenstände gemäss diesem Anhang werden fallweise beurteilt.
