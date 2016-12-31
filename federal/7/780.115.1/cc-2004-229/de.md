@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/229"
 title: "Verordnung vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (GebV-ÜPF)"
 short: "GebV-ÜPF"
 lang: "de"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20121106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20121106-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/229/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-229-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ Verordnung
 780.115.1
 
 (GebV-ÜPF)1
-vom 7. April 2004 (Stand am 1. Januar 2012)
+vom 7. April 2004 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 2 des Bundesgesetzes vom 6. Oktober 20002
 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF),
 verordnet:
+
 Art. 1
 
 Grundsatz
@@ -44,7 +45,7 @@ Art. 24
 
 Gebühren und Entschädigungen
 
-Die Gebühren und Entschädigungen (inklusive Mehrwertsteuer) betragen:
+Die Gebühren und Entschädigungen betragen inklusive Mehrwertsteuer:
 
 AS 2004 2021
 1
@@ -56,141 +57,85 @@ SR 780.1
 Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5967).
 4
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5967).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4337).
 
 1
 
 780.115.1
 
-Überwachung
+Überwachung des Post- und Fernmeldeverkehrs
 
 A. Leitungsvermittelte Fernmeldedienste
-Überwachungstypen
+Überwachungstypen Erläuterung
 und Auskünfte
 
-Erläuterung
+Zu überwachendes /
+bekanntes Adressierungselement
 
-Zu überwachendes/bekanntes
-Adressierungselement
+Total Gebühren
+in Fr.
 
-Circuit
-Switched (CS)
-CS 1–35 jede
-Kombination
-
-Nutzinformationen
-nach Art. 16 Bst. a, b
-und d der Verordnung
+Circuit SwitNutzinformationen
+Rufnummer (Fest2530
+ched (CS) CS 1– nach Art. 16 Bst. a, b
+oder Mobilnetz),
+5
+3 jede Kombina- und d der Verordnung
+IMEI oder IMSI
+tion
 vom 31. Okt. 20016
-über die Überwachung
-des Post- und Fernmeldeverkehrs (VÜPF)
+Bei einer Hauptnumüber die Überwachung
+mer mit Mehrfachdes Post- und Fernmel- nummern gelten die
+deverkehrs (VÜPF)
+Ansätze für jede
 sowie Verkehrsdaten
+einzelne Rufnummer
 nach Art. 16 Bst. c
 VÜPF (Echtzeit-Überwachung)
-Historische Verkehrsdaten nach
-Art. 16 Bst. d VÜPF
-(rückwirkende
-Überwachung)
-Antennensuchlauf
-nach Art. 16 Bst. e
-Netzanalyse im
-Rahmen eines
-Antennensuchlaufs
-Antennensuchlauf
-nach Art. 16 Bst. e
-Zellanalyse im
-Rahmen eines
-Antennensuchlaufes
-Letzter im System
-gespeicherter
-Standort gemäss
-Art. 16a VÜPF
-Verkehrsdaten (Echtzeit) einschliesslich
-Standortermittlung
-nach Art. 16a VÜPF
-Verkehrsdaten (rückwirkend) einschliesslich Standortermittlung
-nach Art. 16a VÜPF
-Basisinformationen
-über Teilnehmeranschlüsse nach
-Art. 14 Abs. 1
-Bst. a–c BÜPF)
-
-Rufnummer (Fest2410
-oder Mobilnetz),
-IMEI oder IMSI
-Bei einer Hauptnummer mit Mehrfachnummern gelten die
-Ansätze für jede
-einzelne Rufnummer
-
-1330
-
-Rufnummer
-(Festnetz/Mobilnetz),
-IMEI oder IMSI
-
-700
-
-540
-
-Geografische
-Koordinaten
-
-2200
-
-2000
-
-Cell ID
-
-600
-
-600
-
-Rufnummer
-(Mobilnetz), IMEI
-oder IMSI
-
-550
-
-550
-
-Rufnummer,
-IMEI oder IMSI
-
-580
-
-580
-
-Rufnummer,
-IMEI oder IMSI
-
-700
-
-700
-
-Bsp. Rufnummer
-Festnetz, MSISDN,
-Teilnehmeradresse,
-SIM-Nummer
-
-4
-
-4
-
 CS 4
-
+Historische VerkehrsRufnummer (Fest735
+daten nach Art. 16 Bst. d netz/Mobilnetz), IMEI
+VÜPF (rückwirkende
+oder IMSI
+Überwachung)
 CS 5
-
+Antennensuchlauf nach Geografische Koordi- 2310
+Art. 16 Bst. e Netzana- naten
+lyse im Rahmen eines
+Antennensuchlaufs
+630
 CS 6
-
+Antennensuchlauf nach Cell ID
+Art. 16 Bst. e Zellanalyse im Rahmen eines
+Antennensuchlaufes
 N1
-
+Letzter im System gespei- Rufnummer (Mobil580
+cherter Standort gemäss netz), IMEI oder IMSI
+Art. 16a VÜPF
 N2
-
+Verkehrsdaten (Echtzeit) Rufnummer,
+610
+einschliesslich Standort- IMEI oder IMSI
+ermittlung nach Art. 16a
+VÜPF
 N3
-
+Verkehrsdaten (rückwir- Rufnummer,
+735
+kend) einschliesslich
+IMEI oder IMSI
+Standortermittlung nach
+Art. 16a VÜPF
+5
 Auskünfte (A)
+Basisinformationen über Bsp. Rufnummer
+Festnetz, MSISDN,
 A0
+Teilnehmeranschlüsse
+Teilnehmeradresse,
+nach Art. 14 Abs. 1
+SIM-Nummer
+Bst. a–c BÜPF)
 
 5
 6
@@ -200,25 +145,35 @@ A0
 Wobei CS 3 (nach Art. 16 Bst. c VÜPF) obligatorisch ist.
 SR 780.11
 
-Total Gebühren
-in Fr.
-
 Entschädigung
 an Fernmeldedienstanbieter
 (FDA) in Fr.
 
+1330
+
+540
+
+2000
+
+600
+
+550
+580
+
+700
+
+4
+
 780.115.1
 
-Gebühren und Entschädigungen für die
-Überwachung des Post- und Fernmeldeverkehrs
+Gebühren und Entschädigungen für die Überwachung des Post- und
+Fernmeldeverkehrs. V
 
-Überwachungstypen
+Überwachungstypen Erläuterung
 und Auskünfte
 
-Erläuterung
-
-Zu überwachendes/bekanntes
-Adressierungselement
+Zu überwachendes /
+bekanntes Adressierungselement
 
 Total Gebühren
 in Fr.
@@ -229,11 +184,6 @@ an Fernmeldedienstanbieter
 
 A 1, 2, 3, 4
 
-Verschiedene Angaben
-zu den Fernmeldeanschlüssen nach
-Art. 14 Abs. 1
-Bst. a–c BÜPF
-
 Bsp.
 A1: PUK, IMSI,
 IMEI, Refill-CardNummer
@@ -243,7 +193,7 @@ A3: Geografische
 Koordinaten, Zellabdeckungskarten
 A4: Feste Umleitungen, Service-Nummern
 
-360
+380
 
 250
 
@@ -254,56 +204,27 @@ Entschädigung
 an Fernmeldedienstanbieter
 (FDA) in Fr.
 
-4160
+4370
 
 1330
 
-800
+840
 
 640
 
-2410
+2530
 
 1330
 
+Verschiedene Angaben
+zu den Fernmeldeanschlüssen nach Art. 14
+Abs. 1 Bst. a–c BÜPF
+
 B. Paketvermittelte Fernmeldedienste
-Überwachungstypen
+Überwachungstypen Erläuterung
 und Auskünfte
 
-Erläuterung
-
-Packet
-Switched (PS)
-PS 1
-
-Überwachung eines
-Nutzinformationen
-Internetzugangs (Über- und Verkehrsdaten
-mittlung sämtlicher
-Daten) nach Art. 24a
-Bst. a VÜPF sowie
-Bereitstellung und
-simultane oder periodische Übermittlung von
-Angaben über den
-Internetzugang nach
-Art. 24a Bst. b VÜPF
-Bereitstellung und
-Verkehrsdaten
-simultane oder periodische Übermittlung
-von Angaben über den
-Internetzugang nach
-Art. 24a Bst. b VÜPF
-Übertragung der Nutz- Nutzinformationen
-und Verkehrsdaten
-informationen der
-überwachten Anwendung gemäss Art. 24a
-Bst. c VÜPF sowie
-Bereitstellung und
-simultane oder periodische Übertragung
-von Kommunikationsparametern aus der
-Überwachung einer
-Anwendung gemäss
-Art. 24a Bst. d VÜPF
+Packet Switched (PS) PS 1
 
 PS 2
 
@@ -313,89 +234,44 @@ Informationen über
 den Zugang und die
 Internetanwendungen
 
+Überwachung eines
+Nutzinformationen
+Internetzugangs (Über- und Verkehrsdaten
+mittlung sämtlicher
+Daten) nach Art. 24a
+Bst. a VÜPF sowie
+Bereitstellung und simultane oder periodische
+Übermittlung
+von Angaben über den
+Internetzugang nach
+Art. 24a Bst. b VÜPF
+Bereitstellung und simul- Verkehrsdaten
+tane oder periodische
+Übermittlung
+von Angaben über den
+Internetzugang nach
+Art. 24a Bst. b VÜPF
+Nutzinformationen
+Übertragung der Nutzinformationen der über- und Verkehrsdaten
+wachten Anwendung
+gemäss Art. 24a Bst. c
+VÜPF sowie Bereitstellung und simultane oder
+periodische Übertragung
+von Kommunikationsparametern aus der
+Überwachung einer
+Anwendung gemäss
+Art. 24a Bst. d VÜPF
+
 3
 
 780.115.1
 
-Überwachung
+Überwachung des Post- und Fernmeldeverkehrs
 
-Überwachungstypen
+Überwachungstypen Erläuterung
 und Auskünfte
 
-Erläuterung
-
-Informationen über
-den Zugang und die
-Internetanwendungen
-
-Total Gebühren
-in Fr.
-
-Entschädigung
-an Fernmeldedienstanbieter
-(FDA) in Fr.
-
 PS 4
-
-Bereitstellung und
-simultane oder periodische Übertragung
-von Kommunikationsparametern aus der
-Überwachung einer
-Anwendung nach
-Art. 24a Bst. d VÜPF
-Angaben über
-Verkehrsdaten nach
-Art. 24b Bst. a VÜPF
-
-Verkehrsdaten
-einer Anwendung
-
-800
-
-640
-
-– Angaben nach
-700
-den Ziffern 1
-und 6
-– Angaben nach
-250
-den Ziffern 2,3,4
-und 5 (jede Kombination möglich)
-Übermittlung der
-Benutzeridentifika700
-Verkehrsdaten bei
-tion des asynchronen
-Versand oder Empfang Postdienstes (Bsp.
-von Meldungen durch E-Mail-Adresse)
-einen asynchronen
-elektronischen Postdienst nach Art. 24b
-Bst. b VÜPF
-Basisinformationen
-Bsp.
-10
-über Internet-TeilStatische
-nehmer/innen und
-IP-Adresse,
-E-Mail-Adressen
-E-Mail-Adresse
-nach Art. 27 VÜPF
-Basisinformationen
-Bsp.
-250
-über Internet-TeilDynamische
-nehmer/innen nach
-IP-Adresse
-Art. 14 Abs. 4 BÜPF
-360
-Verschiedene Angaben Bsp.
-A 2: Vertragskopie,
-zu den FernmeldeRechnungsdaten
-anschlüssen nach
-Art. 14 Abs. 1
-Bst. a–c BÜPF
-
-540
 
 PS 5
 
@@ -408,13 +284,79 @@ A 0.2
 
 A 1, 2, 3, 4
 
-250
+Informationen über
+den Zugang und die
+Internetanwendungen
+
+Bereitstellung und simul- Verkehrsdaten einer
+tane oder periodische
+Anwendung
+Übertragung von Kommunikationsparametern
+aus der Überwachung
+einer Anwendung nach
+Art. 24a Bst. d VÜPF
+Angaben über Verkehrs- – Angaben nach den
+daten nach Art. 24b
+Ziffern 1 und 6
+Bst. a VÜPF
+– Angaben nach
+den Ziffern 2,3,4
+und 5 (jede Kombination möglich)
+Übermittlung der VerBenutzeridentifikakehrsdaten bei Versand tion des asynchronen
+oder Empfang von Mel- Postdienstes (Bsp.
+dungen durch einen
+E-Mail-Adresse)
+asynchronen elektronischen Postdienst nach
+Art. 24b Bst. b VÜPF
+Basisinformationen
+Bsp.
+über Internet-TeilStatische IP-Adresse,
+nehmer/innen und
+E-Mail-Adresse
+E-Mail-Adressen nach
+Art. 27 VÜPF
+Basisinformationen
+Bsp.
+über Internet-TeilDynamische IPnehmer/innen nach
+Adresse
+Art. 14 Abs. 4 BÜPF
+Verschiedene Angaben Bsp.
+zu den FernmeldeA 2: Vertragskopie,
+anschlüssen nach Art. 14 Rechnungsdaten
+Abs. 1 Bst. a–c BÜPF
+
+Total Gebühren
+in Fr.
+
+Entschädigung
+an Fernmeldedienstanbieter
+(FDA) in Fr.
+
+840
+
+640
+
+735
 
 540
 
-10
+265
 
 250
+
+735
+
+540
+
+11
+
+10
+
+265
+
+250
+
+380
 
 250
 
@@ -432,34 +374,32 @@ in Fr.
 
 Nach Art. 12 VÜPF
 
-Überwachung des
-Postverkehrs
+Überwachung des Postverkehrs
 
-80
+85
 
 40
 
 4
 
-Gebühren und Entschädigungen für die
-Überwachung des Post- und Fernmeldeverkehrs
+Gebühren und Entschädigungen für die Überwachung des Post- und
+Fernmeldeverkehrs. V
 
 Art. 37
 
 780.115.1
 
-Zusätzliche Pauschalen für Dienstleistungen
-ausserhalb der Normalarbeitszeit
+Zusätzliche Pauschalen für Dienstleistungen ausserhalb
+der Normalarbeitszeit
 
-Für Dienstleistungen, die ausserhalb der Zeit von Montag bis Freitag zwischen
-8 Uhr und 17 Uhr erbracht werden, erhebt der Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) (Dienst) eine zusätzliche Fallpauschale von 250 Franken pro
-Beauftragung. Die Fallpauschale wird hälftig dem Dienst und den Post- und Fernmeldedienstanbieterinnen sowie den Internetzugangsanbieterinnen gutgeschrieben.
+Für Dienstleistungen, die ausserhalb der Zeit von Montag bis Freitag zwischen 8 und
+17 Uhr erbracht werden, erhebt der Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) (Dienst) eine zusätzliche Fallpauschale von 265 Franken pro Beauftragung. Die Fallpauschale wird hälftig dem Dienst und den Post- und Fernmeldedienstanbieterinnen sowie den Internetzugangsanbieterinnen gutgeschrieben.
 Art. 3a8
 
 Zusätzliche Auslieferung von Datenträgern
 
 Für die Lieferung von zusätzlichen Datenträgern mit bereits ausgelieferten Daten
-erhebt der Dienst von der anordnenden Behörde eine Gebühr von 125 Franken pro
+erhebt der Dienst von der anordnenden Behörde eine Gebühr von 130 Franken pro
 Datenträger.
 Art. 49
 
@@ -468,11 +408,11 @@ Gebühren für nicht aufgeführte Dienstleistungen
 1 Der Dienst legt die Höhe der Gebühren für Dienstleistungen, für die keine Pau-
 
 schale gilt, im Einzelfall nach Zeit- und Sachaufwand fest.
-2 Der Stundenansatz beträgt 160 Franken.
+2 Der Stundenansatz beträgt 170 Franken.10
 3 Die Kosten für die Bereitstellung von Geräten und Material werden durch den
 
 Dienst zusätzlich in Rechnung gestellt.
-Art. 4a10
+Art. 4a11
 
 Entschädigungen für nicht aufgeführte Dienstleistungen
 
@@ -491,57 +431,90 @@ Tätigkeit anzugeben. Der Sachaufwand ist detailliert mit Rechnung zu belegen.
 8
 9
 10
+11
 
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4337).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011 (AS 2011 5967). Fassung gemäss
+Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4337).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5967).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5967).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5967).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4337).
 Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5967).
 
 5
 
 780.115.1
-Art. 5
+Art. 512
 
-Überwachung
+Überwachung des Post- und Fernmeldeverkehrs
 
-Abrechnung
+Rechnungsstellung
 
-1 Der Dienst stellt der anordnenden Behörde nach Abschluss der einzelnen Über-
+1 Der Dienst stellt der anordnenden Behörde nach Übermittlung des Auftrags Rech-
 
-wachung Rechnung für die von ihm sowie von den Post- und Fernmeldedienstanbieterinnen erbrachten Dienstleistungen.
-2 Er kann den Fernmeldedienstanbieterinnen Anfang und Mitte eines Kalenderjahres
+nung für die eigenen Dienstleistungen sowie für diejenigen der Post- und Fernmeldedienstanbieterinnen.
+2 Die Fernmeldedienstanbieterinnen sind berechtigt, dem Dienst Rechnung zu stel-
 
-auf Basis der im Vorjahr erbrachten Dienstleistungen Vorauszahlungen leisten.
-Diese werden am Ende des Jahres mit den tatsächlichen erbrachten Dienstleistungen
-verrechnet.
-3 Postanbieterinnen werden pro Dienstleistung entschädigt. Die Abrechnung erfolgt
+len, sobald sie ihm die Ausführung des Auftrags bestätigt oder die verlangte Auskunft erteilt haben.
+3 Sie erstellen pro Kalendermonat eine detaillierte Rechnung. Diese ist dem Dienst
+bis zum fünften Arbeitstag des Folgemonats einzureichen.
+4 Die Postdienstanbieterinnen werden pro Dienstleistung entschädigt. Die Abrech-
 
-halbjährlich.
-Art. 5a11
+nung erfolgt halbjährlich.
+5 Bei der Rechnungsstellung sind die Vorgaben des Dienstes über die Form und den
+
+Inhalt der Rechnung sowie die Übertragungsmodalitäten zu beachten. Der Dienst
+stellt den Post- und Fernmeldedienstanbieterinnen entsprechende Vorlagen zur
+Verfügung.
+Art. 5a13
 
 Gebühren für nicht genehmigte Massnahmen
 
 Die Gebühren und Entschädigungen fallen auch dann an, wenn eine Überwachungsmassnahme angeordnet und durchgeführt, aber nicht genehmigt wurde.
-Art. 5b12
+Art. 5b14
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200413.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200415.
 Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des UVEK vom 21. Juni 200014 über die Gebühren und Entschädigungen bei der Überwachung des Post- und Fernmeldeverkehrs wird aufgehoben.
+Die Verordnung des UVEK vom 21. Juni 200016 über die Gebühren und Entschädigungen bei der Überwachung des Post- und Fernmeldeverkehrs wird aufgehoben.
 Art. 7
 
 Änderung bisherigen Rechts
 
-…15
+…17
+
+12
+13
+14
+15
+16
+17
+
+6
+
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4337).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5967).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5967).
+SR 172.041.1
+[AS 2000 1760]
+Die Änderung kann unter AS 2004 2021 konsultiert werden.
+
+Gebühren und Entschädigungen für die Überwachung des Post- und
+Fernmeldeverkehrs. V
+
 Art. 8
+
+780.115.1
 
 Übergangsbestimmungen
 
@@ -552,29 +525,7 @@ krafttreten angeordnet werden.
 
 Art fallweise entschädigt. Die erste Vorauszahlung kann per Anfang 2005 erfolgen,
 basierend auf der Statistik des Vorjahres.
-
-11
-12
-13
-14
-15
-
-6
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5967).
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5967).
-SR 172.041.1
-[AS 2000 1760]
-Die Änderung kann unter AS 2004 2021 konsultiert werden.
-
-Gebühren und Entschädigungen für die
-Überwachung des Post- und Fernmeldeverkehrs
-
 Art. 9
-
-780.115.1
 
 Inkrafttreten
 
@@ -586,4 +537,4 @@ Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 
 8
 
-Überwachung
+Überwachung des Post- und Fernmeldeverkehrs
