@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Abkommen vom 3. Dezember 2015 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Österreich über die Zusammenarbeit in konsularischen Angelegenheiten (mit Anhängen)"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20160401-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ die Zusammenarbeit in konsularischen Angelegenheiten
 Abgeschlossen am 3. Dezember 2015
 In Kraft getreten durch Notenaustausch am 1. April 2016
 
-(Stand am 1. April 2016)
+(Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 vertreten durch den Vorsteher des Eidgenössischen Departements für auswärtige
@@ -45,7 +45,9 @@ Ziel und Zweck
 können den Angehörigen der anderen Vertragspartei im Rahmen dieses Abkommens
 und des Anhangs I konsularische Dienstleistungen in jenen Empfangsstaaten erbringen, in denen die eine der beiden Vertragsparteien über keine Vertretung verfügt.
 Diese Dienstleistungserbringung kann auch in Empfangsstaaten erbracht werden, in
-denen beide Vertragsparteien über Vertretungen mit konsularischen Dienstleistungen verfügen, aber sich eine Dienstleistungserbringung durch die andere VertragsAS 2016 1059
+denen beide Vertragsparteien über Vertretungen mit konsularischen Dienstleistungen verfügen, aber sich eine Dienstleistungserbringung durch die andere Vertrags-
+
+AS 2016 1059
 1
 SR 0.191.02
 2
@@ -435,17 +437,80 @@ prüfen.
 
 Diplomatische und konsularische Beziehungen. Sondermissionen
 
-Anhang II
+Anhang II5
 
 Liste der Empfangsstaaten, in denen die Übertragung
 konsularischer Aufgaben wahrgenommen wird
 A) Übernahme durch Österreich
-Gambia
+Europa
+
+Vertretung durch Botschaft
+
+Vertretung durch HK
+
+Kischinau (Moldau)
+
 Kreta (Griechenland)
 Madeira (Portugal)
 
+Afrika
+
+Banjul (Gambia)
+
+Amerika
+
+Scarborough (Tobago)
+Basseterre (St. Kitts & Nevis)
+Castries (St. Lucia)
+
+Asien
+
+Ad-hoc/Notfall Vertretung
+
+Malé (Malediven)
+
 B) Übernahme durch die Schweiz
+Vertretung durch Botschaft
+
+Vertretung durch HK
+
+Dar-es-Salaam (Tansania)
+
+Bissau (Guinea-Bissau)
+Freetown (Sierra Leone)
+Monrovia (Liberia)
+
+Europa
+Afrika
+
+Ad-hoc/Notfall Vertretung
+
+Korfu (Griechenland)
+
+Amerika
+
+San José (Costa Rica)
+Port of Spain (Trinidad)
+Maracaibo (Venezuela)
+
+Asien
+
 Bali (Indonesien)
-Tahiti (Frankreich)
+Papeete (Thaiti)
+
+Doha (Katar)
+
+Ozeanien
+
+Apia (Samoa)
+Papeete (Thaiti)
+Suva (Fidschi)
+
+Wellington (Neuseeland)
+
+5
 
 10
+
+Fassung gemäss der durch den Gemischten Ausschuss angenommenen Änd. vom
+21. April 2017, in Kraft seit 1. Jan. 2017 (AS 2017 3659).

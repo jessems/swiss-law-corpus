@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accordo del 3 dicembre 2015 fra il Consiglio federale svizzero e il Governo della Repubblica d'Austria sulla collaborazione in affari consolari (con all.)"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20160401-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-199-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ sulla collaborazione in affari consolari
 Concluso il 3 dicembre 2015
 Entrato in vigore mediante scambio di note il 1° aprile 2016
 
-(Stato 1° aprile 2016)
+(Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 rappresentato dal Capo del Dipartimento federale degli affari esteri,
@@ -452,17 +452,80 @@ dei dati biometrici e le basi legali necessarie a tale cooperazione.
 
 Relazioni diplomatiche e consolari. Missioni speciali
 
-Appendice II
+Appendice II6
 
-Elenco degli Stati di residenza nei quali si trasferiscono funzioni
-consolari
-A) Assunzione da parte dell’Austria
-Gambia
+Elenco dei paesi ospitanti in cui è assicurato il trasferimento di
+funzioni consolari.
+A) Preso in carica dall’Austria
+Rappresentato dall’Ambasciata Rappresentato da un CO
+
+Europa
+
+Chisinau (Moldavia)
+
+Rappresentanza
+ad hoc/Emergenza
+
 Creta (Grecia)
 Madeira (Portogallo)
 
-B) Assunzione da parte della Svizzera
+Africa
+
+Banjul (Gambia)
+
+America
+
+Scarborough (Tobago)
+Basseterre (St. Kitts & Nevis)
+Castries (Santa Lucia)
+
+Asia
+
+Male (Maldive)
+
+B) Preso in carica dalla Svizzera
+Rappresentato dall’Ambasciata
+
+Rappresentato da un CO
+
+Dar-es-Salaam (Tanzania)
+
+Bissau (Guinea Bissau)
+Freetown (Sierra Leone)
+Monrovia (Liberia)
+
+Europa
+Africa
+
+Rappresentanza
+ad hoc/Emergenza
+
+Corfù (Grecia)
+
+America
+
+San José (Costa Rica)
+Port of Spain (Trinidad)
+Maracaibo (Venezuela)
+
+Asia
+
 Bali (Indonesia)
-Tahiti (Francia)
+
+Doha (Qatar)
+
+Oceania
+
+Apia (Samoa)
+Papeete (Tahiti)
+Suva (Fiji)
+
+Wellington (Nuova
+Zelanda)
+
+6
 
 10
+
+Nuovo testo giusta la mod. adottata dal Comitato misto il 21 apr. 2016, in vigore il
+1° gen. 2017 (RU 2017 3659).
