@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)"
 short: "USG"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20160801-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.01
 
 (Umweltschutzgesetz, USG)
-vom 7. Oktober 1983 (Stand am 1. August 2016)
+vom 7. Oktober 1983 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 74 Absatz 1 der Bundesverfassung1,2
@@ -487,7 +487,8 @@ Art. 14
 Immissionsgrenzwerte für Luftverunreinigungen
 
 Die Immissionsgrenzwerte für Luftverunreinigungen sind so festzulegen, dass nach
-dem Stand der Wissenschaft oder der Erfahrung Immissionen unterhalb dieser Werte
+dem Stand der Wissenschaft oder der Erfahrung Immissionen unterhalb dieser
+Werte:
 a.
 
 Menschen, Tiere und Pflanzen, ihre Lebensgemeinschaften und Lebensräume nicht gefährden;
@@ -512,6 +513,12 @@ Die Immissionsgrenzwerte für Lärm und Erschütterungen sind so festzulegen, da
 nach dem Stand der Wissenschaft oder der Erfahrung Immissionen unterhalb dieser
 Werte die Bevölkerung in ihrem Wohlbefinden nicht erheblich stören.
 
+8
+
+Umweltschutzgesetz
+
+814.01
+
 3. Abschnitt: Sanierungen
 Art. 16
 
@@ -520,12 +527,6 @@ Sanierungspflicht
 1 Anlagen, die den Vorschriften dieses Gesetzes oder den Umweltvorschriften ande-
 
 rer Bundesgesetze nicht genügen, müssen saniert werden.
-8
-
-Umweltschutzgesetz
-
-814.01
-
 2 Der Bundesrat erlässt Vorschriften über die Anlagen, den Umfang der zu treffen-
 
 den Massnahmen, die Fristen und das Verfahren.
@@ -575,24 +576,26 @@ bestehenden Strassen, Flughäfen, Eisenbahnanlagen oder anderen öffentlichen od
 konzessionierten ortsfesten Anlagen durch Massnahmen bei der Quelle nicht unter
 den Alarmwert herabsetzen, so werden die Eigentümer der betroffenen Gebäude
 verpflichtet, Räume, die dem längeren Aufenthalt von Personen dienen, mit Schallschutzfenstern zu versehen oder durch ähnliche bauliche Massnahmen zu schützen.
+
+9
+
+814.01
+
+Schutz des ökologischen Gleichgewichts
+
 2 Die Eigentümer der lärmigen ortsfesten Anlagen tragen die Kosten für die notwen-
 
 digen Schallschutzmassnahmen, sofern sie nicht nachweisen, dass zum Zeitpunkt
 der Baueingabe des betroffenen Gebäudes:
 a.
 
-die Immissionsgrenzwerte schon überschritten wurden, oder
+die Immissionsgrenzwerte schon überschritten wurden; oder
 
 b.
 
 die Anlageprojekte bereits öffentlich aufgelegt waren.
 
-9
-
-814.01
 Art. 21
-
-Schutz des ökologischen Gleichgewichts
 
 Schallschutz bei neuen Gebäuden
 
@@ -632,15 +635,7 @@ Werte durch planerische, gestalterische oder bauliche Massnahmen eingehalten wer
 
 Bauzone für Wohngebäude oder andere Gebäude, die dem längeren Aufenthalt von
 Personen dienen, überschritten, so sind sie einer weniger lärmempfindlichen Nutzungsart zuzuführen, sofern nicht durch planerische, gestalterische oder bauliche
-Massnahmen im überwiegenden Teil dieser Zone die Planungswerte eingehalten
-werden können.
-Art. 25
 
-Errichtung ortsfester Anlagen
-
-1 Ortsfeste Anlagen dürfen nur errichtet werden, wenn die durch diese Anlagen
-
-allein erzeugten Lärmimmissionen die Planungswerte in der Umgebung nicht überschreiten; die Bewilligungsbehörde kann eine Lärmprognose verlangen.
 30
 31
 
@@ -655,6 +650,15 @@ Umweltschutzgesetz
 
 814.01
 
+Massnahmen im überwiegenden Teil dieser Zone die Planungswerte eingehalten
+werden können.
+Art. 25
+
+Errichtung ortsfester Anlagen
+
+1 Ortsfeste Anlagen dürfen nur errichtet werden, wenn die durch diese Anlagen
+
+allein erzeugten Lärmimmissionen die Planungswerte in der Umgebung nicht überschreiten; die Bewilligungsbehörde kann eine Lärmprognose verlangen.
 2 Besteht ein überwiegendes öffentliches, namentlich auch raumplanerisches Inter-
 
 esse an der Anlage und würde die Einhaltung der Planungswerte zu einer unverhältnismässigen Belastung für das Projekt führen, so können Erleichterungen gewährt
@@ -686,6 +690,11 @@ Information der Abnehmer
 
 1 Wer Stoffe in Verkehr bringt, muss den Abnehmer:
 
+32
+33
+34
+35
+
 a.
 
 über die umweltbezogenen Eigenschaften informieren;
@@ -695,16 +704,6 @@ b.
 so anweisen, dass beim vorschriftsgemässen Umgang mit den Stoffen die
 Umwelt oder mittelbar der Mensch nicht gefährdet werden kann.
 
-2 Der Bundesrat erlässt Vorschriften über Art, Inhalt und Umfang der Information
-
-der Abnehmer.36
-
-32
-33
-34
-35
-36
-
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
@@ -713,8 +712,6 @@ Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
-Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
-seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
 
 11
 
@@ -722,6 +719,9 @@ seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
 
 Schutz des ökologischen Gleichgewichts
 
+2 Der Bundesrat erlässt Vorschriften über Art, Inhalt und Umfang der Information
+
+der Abnehmer.36
 Art. 2837
 
 Umweltgerechter Umgang
@@ -773,14 +773,8 @@ gesetz vom 21. März 200339.
 
 schen vor unmittelbaren Gefährdungen durch Organismen bezwecken, bleiben
 vorbehalten.
-Art. 29b
 
-Tätigkeiten in geschlossenen Systemen
-
-1 Wer mit pathogenen Organismen umgeht, die er weder im Versuch freisetzen
-
-(Art. 29c) noch für Verwendungen in der Umwelt in Verkehr bringen darf
-
+36
 37
 38
 
@@ -788,6 +782,8 @@ Tätigkeiten in geschlossenen Systemen
 
 12
 
+Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft
+seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
 Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995 (AS 1997 1155; BBl 1993 II 1445).
@@ -797,8 +793,15 @@ SR 814.91
 
 Umweltschutzgesetz
 
+Art. 29b
+
 814.01
 
+Tätigkeiten in geschlossenen Systemen
+
+1 Wer mit pathogenen Organismen umgeht, die er weder im Versuch freisetzen
+
+(Art. 29c) noch für Verwendungen in der Umwelt in Verkehr bringen darf
 (Art. 29d), muss alle Einschliessungsmassnahmen treffen, die insbesondere wegen
 der Gefährlichkeit der Organismen für Umwelt und Mensch notwendig sind.
 2 Der Bundesrat führt für den Umgang mit pathogenen Organismen eine Melde-
@@ -909,7 +912,7 @@ einschränken oder verbieten;
 
 c.
 
-zur Bekämpfung bestimmter Organismen oder zur Verhütung ihres Auftretens Massnahmen vorschreiben.
+zur Bekämpfung bestimmter Organismen oder zur Verhütung ihres Auftretens Massnahmen vorschreiben;
 
 d.
 
@@ -2313,6 +2316,7 @@ Umweltschutzmassnahmen bei den Hauptstrassen, die mit Bundeshilfe auszubauen
 sind, und bei den übrigen Strassen.
 
 103
+
 104
 105
 106
@@ -2322,6 +2326,9 @@ sind, und bei den übrigen Strassen.
 34
 
 Fassung gemäss Anhang Ziff. 18 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369).
+Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit
+1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689;
+BBl 2013 3729).
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
@@ -2621,7 +2628,7 @@ notwendigen Rechte enteignen oder dieses Recht Dritten übertragen.127
 2 Die
 
 Kantone können in ihren Ausführungsvorschriften das Bundesgesetz vom
-20. Juni 1930 über die Enteignung128 für anwendbar erklären. Sie sehen vor, dass:
+20. Juni 1930128 über die Enteignung für anwendbar erklären. Sie sehen vor, dass:
 a.
 
 die Kantonsregierung über streitig gebliebene Einsprachen entscheidet;
@@ -2878,14 +2885,14 @@ Das Rückgriffsrecht verjährt nach Artikel 59c. Die dreijährige Frist beginnt 
 laufen, sobald die Ersatzleistung vollständig erbracht und die mithaftpflichtige
 Person bekannt ist.
 
-5. Titel:144 Strafbestimmungen145
+5. Titel:144 Strafbestimmungen
 Art. 60
 
 Vergehen
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
-lich:146
+lich:145
 a.
 
 die zur Verhinderung von Katastrophen verfügten Sicherheitsmassnahmen
@@ -2906,27 +2913,22 @@ d.
 mit Stoffen entgegen den Anweisungen so umgeht, dass sie, ihre Folgeprodukte oder Abfälle die Umwelt oder mittelbar den Menschen gefährden
 können (Art. 28);
 
-e.147 Vorschriften über Stoffe oder Organismen verletzt (Art. 29, 29b Abs. 2, 29f,
+e.146 Vorschriften über Stoffe oder Organismen verletzt (Art. 29, 29b Abs. 2, 29f,
 30a Bst. b und 34 Abs. 1);
-f.148 mit Organismen so umgeht, dass die Grundsätze von Artikel 29a Absatz 1
+f.147 mit Organismen so umgeht, dass die Grundsätze von Artikel 29a Absatz 1
 verletzt werden;
-g.149 beim Umgang mit pathogenen Organismen nicht alle notwendigen Einschliessungsmassnahmen trifft (Art. 29b Abs. 1);
+g.148 beim Umgang mit pathogenen Organismen nicht alle notwendigen Einschliessungsmassnahmen trifft (Art. 29b Abs. 1);
 
 143
 144
 145
-
 146
 147
 148
-149
 
 Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Ursprünglich 4. Tit.
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
@@ -2942,15 +2944,15 @@ Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kra
 
 Schutz des ökologischen Gleichgewichts
 
-h.150 pathogene Organismen ohne Bewilligung im Versuch freisetzt oder für
+h.149 pathogene Organismen ohne Bewilligung im Versuch freisetzt oder für
 Verwendungen in der Umwelt in Verkehr bringt (Art. 29c Abs. 1 und 29d
 Abs. 3 und 4);
-i.151 Organismen, von denen er weiss oder wissen muss, dass bei bestimmten
+i.150 Organismen, von denen er weiss oder wissen muss, dass bei bestimmten
 Verwendungen die Grundsätze von Artikel 29a Absatz 1 verletzt werden, in
 Verkehr bringt (Art. 29d Abs. 1);
-j.152 Organismen in Verkehr bringt, ohne den Abnehmer entsprechend zu informieren und anzuweisen (Art. 29e Abs. 1);
-k.153 mit Organismen entgegen den Anweisungen umgeht (Art. 29e Abs. 2);
-l.154 …
+j.151 Organismen in Verkehr bringt, ohne den Abnehmer entsprechend zu informieren und anzuweisen (Art. 29e Abs. 1);
+k.152 mit Organismen entgegen den Anweisungen umgeht (Art. 29e Abs. 2);
+l.153 …
 m. eine Deponie ohne Bewilligung errichtet oder betreibt (Art. 30e Abs. 2);
 n.
 
@@ -2967,15 +2969,16 @@ p.
 
 Vorschriften über den Verkehr mit Sonderabfällen verletzt (Art. 30f Abs. 1);
 
-q.155 Vorschriften über Abfälle (Art. 30a Bst. b) verletzt.
-2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.156
+q.154 Vorschriften über Abfälle (Art. 30a Bst. b) verletzt.
+2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.155
 
 Art. 61
 
 Übertretungen
 
-1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:157
+1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:156
 
+149
 150
 151
 152
@@ -2983,7 +2986,6 @@ Art. 61
 154
 155
 156
-157
 
 44
 
@@ -3062,39 +3064,39 @@ m. Vorschriften über physikalische Belastungen und die Nutzung des Bodens
 (Art. 33 Abs. 2 und 34 Abs. 1 und 2) sowie über Massnahmen zur Verminderung der Bodenbelastung (Art. 34 Abs. 3) verletzt;
 n.
 
-Vorschriften über das Inverkehrbringen serienmässig hergestellter Anlagen158 verletzt (Art. 40);
+Vorschriften über das Inverkehrbringen serienmässig hergestellter Anlagen157 verletzt (Art. 40);
 
 o.
 
 von der zuständigen Behörde verlangte Auskünfte verweigert oder unrichtige Angaben macht (Art. 46);
 
-p.159 Vorschriften über die Sicherstellung der Haftpflicht verletzt (Art. 59b).
+p.158 Vorschriften über die Sicherstellung der Haftpflicht verletzt (Art. 59b).
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 3 Versuch und Gehilfenschaft sind strafbar.
 
-Art. 61a160
+Art. 61a159
 
 Widerhandlungen gegen die Vorschriften über die Lenkungsabgaben
-und über die biogenen Treib- und Brennstoffe161
+und über die biogenen Treib- und Brennstoffe160
 
 1 Wer vorsätzlich oder fahrlässig eine Abgabe nach den Artikeln 35a, 35b oder
 
 35bbis hinterzieht, gefährdet oder sich oder einem anderen einen unrechtmässigen
 Abgabevorteil (Befreiung oder Rückerstattung von Abgaben) verschafft, wird mit
 Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe oder des
-Vorteils bestraft. Kann der Abgabebetrag zahlenmässig nicht genau ermittelt werden, so wird er geschätzt.162
+Vorteils bestraft. Kann der Abgabebetrag zahlenmässig nicht genau ermittelt werden, so wird er geschätzt.161
 
+157
 158
-159
 
 Früher: Typenprüfungen und Kennzeichnungen
 Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
-160 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+159 Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
-161 Fassung gemäss Anhang des BG vom 21. März 2014, in Kraft vom 1. Aug. 2016 bis zum
+160 Fassung gemäss Anhang des BG vom 21. März 2014, in Kraft vom 1. Aug. 2016 bis zum
 30. Juni 2020 (AS 2016 2661; BBl 2013 5737 5783).
-162 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+161 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4215; BBl 2002 6464).
 
 45
@@ -3106,27 +3108,27 @@ Schutz des ökologischen Gleichgewichts
 2 Wer vorsätzlich oder fahrlässig biogene Treib- oder Brennstoffe ohne Zulassung
 
 nach Artikel 35d in Verkehr bringt oder eine Zulassung mit falschen, unwahren oder
-unvollständigen Angaben erschleicht, wird mit Busse bis zu 500 000 Franken bestraft.163
-3 Der Versuch einer Widerhandlung nach den Absätzen 1 und 2 ist strafbar.164
-4 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.165
+unvollständigen Angaben erschleicht, wird mit Busse bis zu 500 000 Franken bestraft.162
+3 Der Versuch einer Widerhandlung nach den Absätzen 1 und 2 ist strafbar.163
+4 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.164
 5 Erfüllt eine Handlung zugleich den Tatbestand einer Widerhandlung nach den
 
 Absätzen 1–3 und einer anderen durch die Eidgenössische Zollverwaltung zu verfolgenden Widerhandlung gegen einen Erlass des Bundes, so wird die für die
 schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht
-werden.166
+werden.165
 Art. 62
 
 Anwendung des Verwaltungsstrafrechts
 
-1 Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974167 über das Verwal-
+1 Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974166 über das Verwal-
 
 tungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
 2 Für Widerhandlungen nach Artikel 61a gelten zudem die übrigen Bestimmungen
 
-des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht.168
+des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht.167
 
-6. Titel:169 Schlussbestimmungen
-Art. 63170
+6. Titel:168 Schlussbestimmungen
+Art. 63169
 Art. 64
 
 Anpassung von Verordnungen des Bundes
@@ -3134,15 +3136,15 @@ Anpassung von Verordnungen des Bundes
 Wenn aufgrund anderer Bundesgesetze erlassene Umweltvorschriften diesem Gesetz
 widersprechen oder ihm nicht genügen, sind sie nach einem vom Bundesrat festzulegenden Programm anzupassen oder zu ergänzen.
 
+162
 163
 164
 165
 166
 167
-168
 
+168
 169
-170
 
 46
 
@@ -3160,7 +3162,7 @@ Fassung gemäss Anhang des BG vom 21. März 2014, in Kraft vom 1. Aug. 2016 bis 
 30. Juni 2020 (AS 2016 2661; BBl 2013 5737 5783).
 Ursprünglich 5. Tit.
 Aufgehoben durch Ziff. II 32 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
 Umweltschutzgesetz
 
@@ -3177,20 +3179,20 @@ des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikatio
 2 Die Kantone dürfen keine neuen Immissionsgrenzwerte, Alarmwerte oder Planungs-
 
 werte festlegen und keine neuen Bestimmungen über Konformitätsbewertungen
-serienmässig hergestellter Anlagen sowie über den Umgang mit Stoffen oder Organismen erlassen.171 Bestehende kantonale Vorschriften gelten bis zum Inkrafttreten
+serienmässig hergestellter Anlagen sowie über den Umgang mit Stoffen oder Organismen erlassen.170 Bestehende kantonale Vorschriften gelten bis zum Inkrafttreten
 entsprechender Vorschriften des Bundesrates.
-Art. 65a172
+Art. 65a171
 
 Übergangbestimmung zur Änderung vom 26. September 2014
 
-Gesuche um Abgeltungen an die Kosten von Massnahmen nach Artikel 32e Absatz 4 Buchstabe b Ziffer 2 werden in Abweichung von Artikel 36 des Subventionsgesetzes vom 5. Oktober 1990173 nach dem im Zeitpunkt der Gesuchseinreichung geltenden Recht beurteilt, wenn mit den Massnahmen vor Inkrafttreten der
+Gesuche um Abgeltungen an die Kosten von Massnahmen nach Artikel 32e Absatz 4 Buchstabe b Ziffer 2 werden in Abweichung von Artikel 36 des Subventionsgesetzes vom 5. Oktober 1990172 nach dem im Zeitpunkt der Gesuchseinreichung geltenden Recht beurteilt, wenn mit den Massnahmen vor Inkrafttreten der
 Änderung vom 26. September 2014 begonnen wurde. Die Gesuche sind spätestens
 bis zwei Jahre nach Inkrafttreten dieser Änderung einzureichen.
 Art. 66
 
 Änderung von Bundesgesetzen
 
-…174
+…173
 Art. 67
 
 Referendum und Inkrafttreten
@@ -3198,13 +3200,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1985175
+Datum des Inkrafttretens: 1. Januar 1985174
 
+170
 171
 172
 173
 174
-175
 
 Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).

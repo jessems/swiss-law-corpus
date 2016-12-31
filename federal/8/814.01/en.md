@@ -4,8 +4,8 @@ sr: "814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)"
 lang: "en"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20160801/en/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20160801-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Protection of the Environment
 (Environmental Protection Act, EPA)
-of 7 October 1983 (Status as of 1 August 2016)
-
-Please note: this translation does not yet include the amendments of 01.01.2017
-Please note: this translation does not yet include the amendments of 01.07.2020
+of 7 October 1983 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
 based on the Article 74 paragraphs 1 of the Federal Constitution1,2
@@ -105,10 +102,12 @@ Art. 7
 
 Definitions
 
-1 «Effects» are air pollution, noise, vibrations, radiation, water pollution or other
+1 Effects are air pollution, noise, vibrations, radiation, water pollution or other inter-
 
-interference in water, soil pollution, modifications of the genetic material of organisms or modifications of biological diversity caused by the construction and operation of installations, by the handling of substances, organisms or waste, or by the
-cultivation of the soil.9
+ference in water, soil pollution, modifications of the genetic material of organisms or
+modifications of biological diversity caused by the construction and operation of
+installations, by the handling of substances, organisms or waste, or by the cultivation
+of the soil.9
 2 Air pollution, noise, vibrations and radiation are referred to as emissions when
 
 discharged from installations, and as ambient pollution levels10 at their point of
@@ -129,7 +128,7 @@ Amended by No I of the Federal Act of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-Repealed by Art. 2 No 1 of the Federal Decree of 27 Sept. 2013 (Aarhus Convention),
+Repealed by Art. 2 No I of the Federal Decree of 27 Sept. 2013 (Aarhus Convention),
 with effect from 1 June 2014 (AS 2014 1021; BBl 2012 4323).
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -140,38 +139,37 @@ Environmental Protection Act
 
 814.01
 
-3 «Air pollution» means modification of the natural condition of the air, in particu-
-
-lar, through smoke, soot, dust, gases, aerosols, steams, odours or waste heat.11
+3 Air pollution means modification of the natural condition of the air, in particular,
+through smoke, soot, dust, gases, aerosols, steams, odours or waste heat.11
 4 Infrasound and ultra sound are regarded as noise.
-4bis «Soil pollution» is the physical, chemical and biological modification of the
-natural condition of the soil. Soil means the unsealed top layer of land where plants
-may grow.12
-5 «Substances» are natural or manufactured chemical elements and their compounds.
+4bis Soil pollution is the physical, chemical and biological modification of the natural
+condition of the soil. Soil means the unsealed top layer of land where plants may
+grow.12
+5 Substances are natural or manufactured chemical elements and their compounds.
 
 Preparations (mixtures, blends and solutions) and articles containing such substances
 are also regarded as substances.13
-5bis «Organisms» are any cellular or non-cellular biological entity capable of replication or of transferring genetic material. Mixtures and articles containing such entities
+5bis Organisms are any cellular or non-cellular biological entity capable of replication or of transferring genetic material. Mixtures and articles containing such entities
 are also regarded as organisms.14
-5ter «Genetically modified organisms» are organisms whose genetic material has
+5ter Genetically modified organisms are organisms whose genetic material has been
 
-been changed in a way that does not occur under natural conditions by crossbreeding
-or natural recombination.15
-5quater «Pathogenic organisms» are organisms that can cause disease.16
-6 «Waste» is any moveable material disposed of by its holder or the disposal of
+changed in a way that does not occur under natural conditions by crossbreeding or
+natural recombination.15
+5quater Pathogenic organisms are organisms that can cause disease.16
+6 Waste is any moveable material disposed of by its holder or the disposal of which
 
-which is required in the public interest.17
-6bis «Disposal of waste» includes its recovery or deposit in a landfill as well as the
+is required in the public interest.17
+6bis Disposal of waste includes its recovery or deposit in a landfill as well as the
 
 preliminary stages of collection, transport, storage and treatment. «Treatment» is any
 physical, chemical or biological modification of the waste.18
-6ter «Handling» means any activity in connection with substances, organisms or
+6ter Handling means any activity in connection with substances, organisms or waste,
 
-waste, and in particular their manufacture, import, export, putting in circulation, use,
-storage, transport or disposal.19
-7 «Installations» are buildings, traffic routes and other fixed facilities as well as
-modifications of the terrain. Appliances, machines, vehicles, ships and aircraft are
-also regarded as installations.
+and in particular their manufacture, import, export, putting in circulation, use, storage, transport or disposal.19
+7 Installations are buildings, traffic routes and other fixed facilities as well as modi-
+
+fications of the terrain. Appliances, machines, vehicles, ships and aircraft are also
+regarded as installations.
 11
 12
 13
@@ -192,7 +190,7 @@ Inserted by No I of the Federal Act of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Inserted by No I of the Federal Act of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
-Inserted by Annex No. 4 of the Gene Technology Act of 21 March 2003, in force since
+Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Amended by No I of the Federal Act of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -252,7 +250,7 @@ natural environment adequately.
 
 4
 
-Inserted by Art. 2 No 1 of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in
+Inserted by Art. 2 No I of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in
 force since 1 June 2014 (AS 2014 1021; BBl 2012 4323).
 Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA;
 SR 171.10).
@@ -324,7 +322,7 @@ the opportunity to state their opinions.
 
 Inserted by No I of the Federal Act of 20 Dec. 2006, in force since 1 July 2007
 (AS 2007 2701; BBl 2005 5351 5391).
-Amended by Art. 2 No 1 of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in
+Amended by Art. 2 No I of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in
 force since 1 June 2014 (AS 2014 1021; BBl 2012 4323).
 
 5
@@ -389,7 +387,7 @@ records.
 
 6
 
-Inserted by Art. 2 No 1 of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in
+Inserted by Art. 2 No I of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in
 force since 1 June 2014 (AS 2014 1021; BBl 2012 4323).
 
 Environmental Protection Act
@@ -970,7 +968,7 @@ Art. 29h45
 14
 
 SR 814.91
-Repealed by Art. 2 No 1 of the Federal Decree of 27 Sept. 2013 (Aarhus Convention),
+Repealed by Art. 2 No I of the Federal Decree of 27 Sept. 2013 (Aarhus Convention),
 with effect from 1 June 2014 (AS 2014 1021; BBl 2012 4323).
 
 Environmental Protection Act
@@ -1907,10 +1905,11 @@ circulation, the Federal Council may provide that certain biogenic motor and the
 78
 79
 
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 No. III, 1973 644, 1974 1857 Annex No. 7,
-1980 1793 No. I 1, 1992 1670 No. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Annex 2 No. 2, 1997 2465 Annex No. 13, 2000 1300 Art. 92 1891 No. VI 6, 2002 248
-No. I 1 Art. 41, 2004 4763 Annex No. II 1, 2006 2197 Annex No. 50. AS 2007 1411
-Art. 131 para. 1]. See now: Customs Act 18 March 2005 (SR 631.0).
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 No III, 1973 644, 1974 1857 Annex No 7,
+1980 1793 No I 1, 1992 1670 No III, 1994 1634 No I 3, 1995 1816, 1996 3371 Annex 2
+No 2, 1997 2465 Annex No 13, 2000 1300 Art. 92 1891 No VI 6, 2002 248 No I 1 Art.
+41, 2004 4763 Annex No II 1, 2006 2197 Annex No 50. AS 2007 1411 Art. 131 para. 1].
+See now: Customs Act 18 March 2005 (SR 631.0).
 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4215; BBl 2002 6464).
 SR 641.61
@@ -2059,7 +2058,7 @@ waste), 31a paragraph 2 and 31c paragraph 3 (Federal waste disposal measures),
 85
 86
 
-Inserted by Annex No. II 2 of the Chemicals Act of 15 Dec. 2000, in force since
+Inserted by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since
 1 Jan. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
 Amended by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since
 1 Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
@@ -2273,9 +2272,9 @@ Amended by No I of the Federal Act of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Amended by No I of the Federal Act of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
-Amended by Art. 2 No 1 of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in
+Amended by Art. 2 No I of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in
 force since 1 June 2014 (AS 2014 1021; BBl 2012 4323).
-Repealed by Art. 2 No 1 of the Federal Decree of 27 Sept. 2013 (Aarhus Convention),
+Repealed by Art. 2 No I of the Federal Decree of 27 Sept. 2013 (Aarhus Convention),
 with effect from 1 June 2014 (AS 2014 1021; BBl 2012 4323).
 Amended by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since
 1 Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
@@ -2303,9 +2302,9 @@ Art. 49
 
 Training and research
 
-1 The Confederation may promote the basic and advanced training of personnel
+1 The Confederation may promote the basic and continuing education and training of
 
-entrusted with duties in terms of this Act.105
+personnel entrusted with duties in terms of this Act.105
 2 It may commission or support research studies and technology assessments.106
 3 It may promote the development of installations and processes that can reduce
 
@@ -2323,6 +2322,7 @@ roads
 highways charge, the Confederation shall contribute to the cost:
 
 105
+
 106
 107
 108
@@ -2343,7 +2343,10 @@ the remainder of the road network on the basis of programme agreements
 with the cantons; the level of the contributions is based on the effectiveness
 of the measures.
 
-Amended by Annex No 18 of the Federal Act of 5 Oct. 1990 on Financial Aid and Subsidies (Subsidies Act), in force since 1 April 1991 (AS 1991 857; BBl 1997 I 369).
+Amended by Annex No 18 of the Federal Act of 5 Oct. 1990 on Financial Aid and Subsidies (Subsidies Act), in force since 1 April 1991 (AS 1991 857; BBl 1997 I 369). The
+amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education
+and Training, in force since 1 Jan. 2017, relates only to the French and Italian texts
+(AS 2016 689; BBl 2013 3729).
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Inserted by No I of the Federal Act of 21 Dec. 1995, in force since 1 July 1997
@@ -2413,7 +2416,7 @@ Act and reports to the Federal Assembly thereon.
 
 Amended by No I of the Federal Act of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
-111 Inserted by Annex No. 18 of the Subsidies Act of 5 Oct. 1990, in force since 1 April 1991
+111 Inserted by Annex No 18 of the Subsidies Act of 5 Oct. 1990, in force since 1 April 1991
 (AS 1991 857; BBl 1997 I 369).
 112 Repealed by Annex No 18 of the Subsidies Act of 5 Oct. 1990 (AS 1991 857;
 BBl 1997 I 369). Amended by No I of the Federal Act of 20 June 2003, in force since
@@ -2766,7 +2769,7 @@ Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force sinc
 SR 220
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-Inserted by Annex No. 4 of the Gene Technology Act of 21 March 2003, in force since
+Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 
 39
@@ -2906,7 +2909,7 @@ the pathogenic organisms were put into circulation.
 SR 220
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-143 Inserted by Annex No. 4 of the Gene Technology Act of 21 March 2003, in force since
+143 Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 144 SR 220
 
@@ -2972,7 +2975,7 @@ h.150 without authorisation, releases pathogenic organisms for experimental purp
 
 42
 
-Inserted by Annex No. 4 of the Gene Technology Act of 21 March 2003, in force since
+Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Originally Title 4.
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
@@ -3199,10 +3202,11 @@ Amended by the Annex to the Federal Act of 21 March 2014, in force from 1 Aug. 2
 until 30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
 Amended by the Annex to the Federal Act of 21 March 2014, in force from 1 Aug. 2016
 until 30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 No. III, 1973 644, 1974 1857 Annex No. 7,
-1980 1793 No. I 1, 1992 1670 No. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Annex 2 No. 2, 1997 2465 Annex No. 13, 2000 1300 Art. 92 1891 No. VI 6, 2002 248
-No. I 1 Art. 41, 2004 4763 Annex No. II 1, 2006 2197 Annex No. 50. AS 2007 1411
-Art. 131 para. 1]. See now: Customs Act 18 March 2005 (SR 631.0).
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 No III, 1973 644, 1974 1857 Annex No 7,
+1980 1793 No I 1, 1992 1670 No III, 1994 1634 No I 3, 1995 1816, 1996 3371 Annex 2
+No 2, 1997 2465 Annex No 13, 2000 1300 Art. 92 1891 No VI 6, 2002 248 No I 1 Art.
+41, 2004 4763 Annex No II 1, 2006 2197 Annex No 50. AS 2007 1411 Art. 131 para. 1].
+See now: Customs Act 18 March 2005 (SR 631.0).
 Amended by Annex 2 No 6 of the Mineral Oil Tax Act of 21 June 1996, in force since
 1 Jan. 1997 (AS 1996 3376; BBl 1995 III 137).
 SR 313.0

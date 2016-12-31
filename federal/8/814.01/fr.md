@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE)"
 short: "LPE"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20160801-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de l’environnement
 814.01
 
 (Loi sur la protection de l’environnement, LPE)
-du 7 octobre 1983 (Etat le 1er août 2016)
+du 7 octobre 1983 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 74, al. 1, de la Constitution1,2
@@ -185,8 +185,9 @@ Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil.
 (RO 1997 1155; FF 1993 II 1337).
 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 déc. 2000 sur les produits
 chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
-Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle
-teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle
 teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 Introduit par le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en
@@ -1108,7 +1109,7 @@ de certains déchets.
 
 16
 
-Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Rectifié par la CdR rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051)
 
 L sur la protection de l’environnement
 
@@ -1394,8 +1395,8 @@ chaque année à l’autorité le montant de la garantie.
 
 Anciennement art. 32a.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette mod. dans tout le texte.
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
+de cette mod. dans tout le texte.
 
 L sur la protection de l’environnement
 
@@ -1729,8 +1730,8 @@ propres à réduire les atteintes portées au sol de manière à permettre au mo
 exploitation inoffensive.
 Art. 35
 
-Valeurs indicatives et valeurs d’assainissement applicables aux
-atteintes aux sols
+Valeurs indicatives et valeurs d’assainissement applicables
+aux atteintes aux sols
 
 1 Le Conseil fédéral peut fixer des valeurs indicatives et des valeurs d’assainissement
 
@@ -2365,9 +2366,9 @@ Art. 49
 
 Formation et recherche
 
-1 La Confédération peut encourager la formation et le perfectionnement profession-
+1 La Confédération peut encourager la formation et la formation continue des per-
 
-nels des personnes chargées d’assumer des tâches relevant de la présente loi.105
+sonnes chargées d’assumer des tâches relevant de la présente loi.105
 
 99
 100
@@ -2391,8 +2392,8 @@ Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 15 déc. 2000 sur le
 chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
 Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
-Nouvelle teneur selon le ch. 18 de l’annexe à la LF du 5 oct. 1990 sur les subventions, en
-vigueur depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
+Nouvelle teneur selon le ch. 31 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 L sur la protection de l’environnement
 
@@ -2506,7 +2507,7 @@ présente loi et en rend compte à l’Assemblée fédérale.
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997
 (RO 1997 1155; FF 1993 II 1337).
 111 Introduit par le ch. 18 de l’annexe à la LF du 5 oct. 1990 sur les subventions, en vigueur
-depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
+depuis le 1er avr. 1991 (RO 1991 857; FF 1987 I 369).
 112 Abrogé par le ch. 18 de l’annexe à la LF du 5 oct. 1990 sur les subventions (RO 1991 857;
 FF 1987 I 369). Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis
 le 1er janv. 2004 (RO 2003 4061; FF 2002 7337).
@@ -3070,9 +3071,9 @@ l’utilisation d’organismes pathogènes (art. 29b, al. 1);
 Introduit par le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en
 vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 Anciennement tit. quatrième.
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon
-la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la
-LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 mars 2003 sur le génie génétique,
