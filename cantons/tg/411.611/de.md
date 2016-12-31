@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/1097/show_as_json"
+version: "2017-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/1326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulg
 
 (Beitragsverordnung)
 
-vom 28.09.2010 (Stand 01.01.2015)
+vom 28.09.2010 (Stand 01.01.2017)
 
 # 1. Beiträge an den Besoldungsaufwand
 
@@ -40,7 +40,7 @@ vom 28.09.2010 (Stand 01.01.2015)
 <sup>2</sup> Die Lektionenfaktoren betragen: \*
 
 - 1. Kindergarten:
-- 2. Primarschule:
+- 2. \* Primarschule:
 - 3. \* Sekundarschule:
 
 ###### § 3 Besoldung Schulleitung
@@ -112,13 +112,15 @@ vom 28.09.2010 (Stand 01.01.2015)
 
 ###### § 13 \* …
 
+###### § 13a \* Integrationsklassen
+
+<sup>1</sup> Der Kanton leistet für Mehrkosten, die mit der Führung der Integrationskurse im Rahmen des kantonalen Integrationsprogramms anfallen, eine jährliche Pauschale von Fr. 70 000.– pro Integrationsklasse. Das Departement schliesst mit den verantwortlichen Schulgemeinden Leistungsvereinbarungen ab.
+
 ###### § 14 Abgangsentschädigung
 
 <sup>1</sup> Abgangsentschädigungen nach § 22 der Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen[^2] werden zu 80 % vom Kanton übernommen.
 
-###### § 15 Primarschulgemeinde ohne Sekundarschule
-
-<sup>1</sup> Bei Schulgemeinden, die keiner Sekundarschulgemeinde angehören, wird der anzurechnende Ertrag auf 68 Steuerprozente angehoben.
+###### § 15 \* …
 
 # 4. Verfahrensvorschriften
 
@@ -126,7 +128,7 @@ vom 28.09.2010 (Stand 01.01.2015)
 
 <sup>1</sup> Die Anzahl Schülerinnen und Schüler pro Kalenderjahr und der Anteil ausländischer Schülerinnen und Schüler aus fremdsprachigen Ländern ergibt sich aus dem Durchschnitt der Schülerbestände am 15. Februar und 15. September.
 
-<sup>2</sup> Schülerinnen und Schüler, deren Schulort sich nach § 36 Absatz 1 des Gesetzes über die Volksschule[^3] ausserhalb des Kantons befindet, werden bei der Ermittlung der massgebenden Schülerzahl nicht angerechnet. Das Departement regelt die Anrechnung weiterer Sonderfälle.
+<sup>2</sup> Schülerinnen und Schüler, deren Wohn- oder tatsächlicher Aufenthaltsort sich ausserhalb des Kantons befindet, werden bei der Ermittlung der massgebenden Schülerzahl nicht angerechnet. Vorbehalten bleiben anderslautende Vereinbarungen in Staatsverträgen. Das Departement regelt die Anrechnung weiterer Sonderfälle. \*
 
 <sup>3</sup> Erfolgt durch die Schulaufsicht eine Umteilung im Rahmen von § 36 Absatz 2 des Gesetzes über die Volksschule oder besucht eine Schülerin oder ein Schüler im Rahmen der Begabtenförderung eine andere Schule, werden die Schülerinnen und Schüler dieser Schulgemeinde angerechnet.
 
@@ -177,6 +179,7 @@ ABl. 39/2010
 | § 1 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 2 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 2 Abs. 2 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
+| § 2 Abs. 2, 2. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 2 Abs. 2, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 5 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
@@ -186,12 +189,18 @@ ABl. 39/2010
 | § 9 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 1. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 1. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
+| § 10 Abs. 1, 1. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 10 Abs. 1, 2. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 2. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
+| § 10 Abs. 1, 2. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 10 Abs. 1, 3. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
+| § 10 Abs. 1, 3. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 12 Abs. 1 | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 13 | 12.08.2014 | 01.01.2015 | aufgehoben | 33/2014 |
+| § 13a | 06.12.2016 | 01.01.2017 | eingefügt | 49/2016 |
+| § 15 | 06.12.2016 | 01.01.2017 | aufgehoben | 49/2016 |
+| § 16 Abs. 2 | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
 | § 18 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 18 Abs. 2 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 21 | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
@@ -202,4 +211,3 @@ ABl. 39/2010
 
 [^1]: 411.111
 [^2]: 411.114
-[^3]: 411.11
