@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/115816/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/115823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'école obligatoire (LEO)
-du 19.03.1992 (état au 01.08.2013)
+du 19.03.1992 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 87 de la Constitution du canton de Berne 1),
@@ -25,8 +25,7 @@ arrête:
 1 Champ d'application
 Art. 1
 1
-La présente loi réglemente la scolarité obligatoire, qui comprend l’école
-enfantine, le degré primaire et le degré secondaire I. *
+La présente loi réglemente la scolarité obligatoire, qui comprend l’école enfantine, le degré primaire et le degré secondaire I. *
 
 2 Ecole obligatoire
 Art. 2
@@ -38,8 +37,7 @@ L'école obligatoire seconde la famille dans l'éducation des enfants.
 2
 
 Elle favorise le développement harmonieux des capacités des jeunes êtres
-humains dans le respect de la tradition chrétienne et démocratique de la
-civilisation occidentale. *
+humains dans le respect de la tradition chrétienne et démocratique de la civili sation occidentale. *
 3
 
 Elle favorise le bien-être corporel, mental et social des élèves et protège leur
@@ -47,15 +45,13 @@ intégrité psychique et physique. Elle veille au maintien d’un climat de resp
 de confiance. *
 4
 
-Elle fait naître en eux la volonté de tolérance, le sens de la responsabilité
-active à l'égard d'autrui et de l'environnement et le respect des autres langues
-et des autres cultures. *
+Elle fait naître en eux la volonté de tolérance, le sens de la responsabilité ac tive à l'égard d'autrui et de l'environnement et le respect des autres langues et
+des autres cultures. *
 5
 
 L'école obligatoire transmet à l'élève les connaissances et aptitudes propres à
-lui permettre d'accéder à une formation professionnelle, de suivre
-l'enseignement délivré par les écoles qui font suite à l'école obligatoire et de
-s'engager dans une formation permanente.
+lui permettre d'accéder à une formation professionnelle, de suivre l'enseignement délivré par les écoles qui font suite à l'école obligatoire et de s'engager
+dans une formation permanente.
 1)
 
 Abrogée par la Constitution du canton de Berne du 6.6.1993; RSB 101.1
@@ -69,17 +65,14 @@ Abrogée par la Constitution du canton de Berne du 6.6.1993; RSB 101.1
 Art. 2a *
 2 Mission de l’école enfantine
 1
-L’école enfantine a pour but de favoriser le développement de l’élève, de
-l’introduire dans une communauté élargie et ainsi de faciliter son passage au
-degré primaire.
+L’école enfantine a pour but de favoriser le développement de l’élève, de l’introduire dans une communauté élargie et ainsi de faciliter son passage au degré primaire.
 Art. 3
 Structure; définitions
 1
 La scolarité obligatoire dure en règle générale onze ans. *
 2
 
-L’école enfantine dure deux ans, le degré primaire six ans et le degré
-secondaire I trois ans. *
+L’école enfantine dure deux ans, le degré primaire six ans et le degré secondaire I trois ans. *
 3
 
 L’enseignement dispensé au degré secondaire I comprend les écoles ou
@@ -92,9 +85,8 @@ organisationnel.
 5
 
 L’école enfantine et le degré primaire correspondent au degré primaire au
-sens de l’article 6 de l’Accord intercantonal du 27 septembre 2009 sur
-l’harmonisation de la scolarité obligatoire (concordat HarmoS) 1) et de l’article 5
-de la Convention scolaire romande du 8 septembre 2008 2). *
+sens de l’article 6 de l’Accord intercantonal du 27 septembre 2009 sur l’harmonisation de la scolarité obligatoire (concordat HarmoS) 1) et de l’article 5 de la
+Convention scolaire romande du 8 septembre 2008 2). *
 Art. 4
 Libertés individuelles et droits des parents
 1
@@ -158,17 +150,14 @@ commune si des raisons majeures l’exigent, notamment si ses déplacements
 entre son lieu de résidence et l’école s’en trouvent sensiblement facilités. *
 3
 
-Si une commune pourvue d'une école secondaire n'est pas disposée à
-accueillir les élèves de communes n'offrant pas d'enseignement secondaire, le
-service compétent de la Direction de l'instruction publique décide, sur
-présentation d'une demande, de l'affectation desdits élèves ou statue sur la
-mise en place de cet enseignement.
+Si une commune pourvue d'une école secondaire n'est pas disposée à accueillir les élèves de communes n'offrant pas d'enseignement secondaire, le
+service compétent de la Direction de l'instruction publique décide, sur présentation d'une demande, de l'affectation desdits élèves ou statue sur la mise en
+place de cet enseignement.
 4
 
 La commune définit l'organisation de l'enseignement gymnasial dispensé en
 neuvième année. Si elle n'offre pas cet enseignement, elle réglemente par
-contrat l'accès des élèves à une autre école secondaire ou à un gymnase
-cantonal. *
+contrat l'accès des élèves à une autre école secondaire ou à un gymnase cantonal. *
 5
 
 …*
@@ -180,11 +169,9 @@ cantonal. *
 Art. 7a *
 Formations spécifiques destinées aux élèves surdoués
 1
-Ne sont admis aux formations spécifiques destinées aux élèves surdoués
-selon les dispositions de l’accord intercantonal du 20 février 2003 sur les
-écoles offrant des formations spécifiques aux élèves surdoués 1) que les élèves
-qui disposent d’une garantie de prise en charge des frais délivrée par la
-commune bernoise où se trouve leur domicile civil.
+Ne sont admis aux formations spécifiques destinées aux élèves surdoués selon les dispositions de l’accord intercantonal du 20 février 2003 sur les écoles
+offrant des formations spécifiques aux élèves surdoués 1) que les élèves qui disposent d’une garantie de prise en charge des frais délivrée par la commune
+bernoise où se trouve leur domicile civil.
 
 1)
 
@@ -198,9 +185,7 @@ RSB 439.38
 
 La commune de domicile de l’élève délivre une garantie de prise en charge
 des frais si la formation spécifique permet de concilier plus favorablement la
-formation scolaire et l’encouragement de l’élève surdoué que la formation
-publique ordinaire proposée sur le lieu de résidence et si l’élève présente une
-attestation de sa surdouance délivrée par un organe qualifié.
+formation scolaire et l’encouragement de l’élève surdoué que la formation publique ordinaire proposée sur le lieu de résidence et si l’élève présente une attestation de sa surdouance délivrée par un organe qualifié.
 3
 
 …*
@@ -219,8 +204,7 @@ La Direction de l’instruction publique fixe les dates des vacances en tenant
 compte des différences régionales. *
 4
 
-Au surplus, la commission scolaire répartit les semaines de classe et les
-vacances librement dans les limites fixées par les plans d’études, par les dates
+Au surplus, la commission scolaire répartit les semaines de classe et les vacances librement dans les limites fixées par les plans d’études, par les dates
 de vacances fixées et par la présente loi. *
 Art. 8a *
 
@@ -229,9 +213,8 @@ Art. 8a *
 Art. 9
 Formes et exigences de l'enseignement
 1
-L’école enfantine associe des activités ludiques à l’apprentissage
-systématique. Elle tient compte des acquis, des capacités et du rythme
-d’apprentissage des élèves. *
+L’école enfantine associe des activités ludiques à l’apprentissage systématique. Elle tient compte des acquis, des capacités et du rythme d’apprentissage
+des élèves. *
 2
 
 L’enseignement dispensé aux degrés primaire et secondaire I comprend des
@@ -240,15 +223,12 @@ des contenus et formes d’enseignement interdisciplinaires. *
 3
 
 Dans la perspective de la préparation à l’enseignement dispensé au degré
-secondaire I et de la préparation aux écoles moyennes et aux formations
-professionnelles faisant suite à l’enseignement dispensé au degré secondaire
-I, les contenus d’enseignement sont définis par concertation entre les différents
+secondaire I et de la préparation aux écoles moyennes et aux formations professionnelles faisant suite à l’enseignement dispensé au degré secondaire I,
+les contenus d’enseignement sont définis par concertation entre les différents
 degrés scolaires. *
 4
 
-Il utilise des formes d'apprentissage de nature à permettre aux élèves
-d'acquérir la capacité d'effectuer un travail et un apprentissage autonomes et la
-capacité de collaborer.1)
+Il utilise des formes d'apprentissage de nature à permettre aux élèves d'acquérir la capacité d'effectuer un travail et un apprentissage autonomes et la capacité de collaborer.1)
 
 1)
 
@@ -276,8 +256,7 @@ motifs d’ordre historique.
 3
 
 Les commissions scolaires peuvent autoriser l’autre langue nationale comme
-langue d’enseignement dans certaines disciplines si le corps enseignant
-dispose des qualifications requises.
+langue d’enseignement dans certaines disciplines si le corps enseignant dispose des qualifications requises.
 4
 
 La Direction de l’instruction publique fixe dans le plan d’études les conditions
@@ -293,9 +272,7 @@ langues: une solide culture linguistique dans la langue locale (maîtrise
 orale et écrite) et des compétences essentielles dans une deuxième
 langue nationale et dans une autre langue étrangère au moins;
 b * mathématiques et sciences naturelles: une culture mathématique et
-scientifique, permettant de maîtriser les notions et les procédures
-mathématiques essentielles ainsi que de saisir les fondements des
-sciences naturelles et techniques;
+scientifique, permettant de maîtriser les notions et les procédures mathématiques essentielles ainsi que de saisir les fondements des sciences naturelles et techniques;
 c * sciences humaines et sociales: une culture scientifique permettant de
 connaître et de comprendre les fondements de l’environnement physique,
 humain, social et politique;
@@ -303,10 +280,8 @@ d * musique, arts et activités créatrices: une culture artistique théorique e
 pratique diversifiée, orientée sur le développement de la créativité, de
 l’habileté manuelle et du sens esthétique, ainsi que sur l’acquisition de
 connaissances relatives au patrimoine artistique et culturel;
-e * mouvement et santé: une éducation au mouvement ainsi qu’une
-éducation à la santé axées sur le développement des capacités motrices
-et des aptitudes physiques et favorisant l’épanouissement physique et
-psychique.
+e * mouvement et santé: une éducation au mouvement ainsi qu’une éducation à la santé axées sur le développement des capacités motrices et des
+aptitudes physiques et favorisant l’épanouissement physique et psychique.
 2
 …*
 3
@@ -319,8 +294,7 @@ psychique.
 
 4
 
-L’enseignement facultatif vise à consolider, approfondir et élargir les
-compétences acquises dans le cadre de l’enseignement obligatoire. *
+L’enseignement facultatif vise à consolider, approfondir et élargir les compétences acquises dans le cadre de l’enseignement obligatoire. *
 5
 
 …*
@@ -328,16 +302,13 @@ compétences acquises dans le cadre de l’enseignement obligatoire. *
 Art. 11
 Cours à niveaux et cours d'approfondissement
 1
-Au degré secondaire I, les formes d’enseignement ci-après peuvent être
-introduites dans certaines disciplines sur proposition des communes: *
+Au degré secondaire I, les formes d’enseignement ci-après peuvent être introduites dans certaines disciplines sur proposition des communes: *
 a
 
-cours à niveaux: cours organisés en groupes aux niveaux d'exigences
-différents entre lesquels les élèves sont répartis en fonction de leurs dons
-et de leurs possibilités;
+cours à niveaux: cours organisés en groupes aux niveaux d'exigences différents entre lesquels les élèves sont répartis en fonction de leurs dons et
+de leurs possibilités;
 cours d'approfondissement: cours destinés aux élèves aptes à accéder à
-un cours de niveau supérieur ou à passer de l'école ou d'une classe
-générale à l'école ou à une classe secondaire.
+un cours de niveau supérieur ou à passer de l'école ou d'une classe générale à l'école ou à une classe secondaire.
 
 b
 
@@ -358,8 +329,7 @@ Les horaires blocs sont les mêmes au sein d’une commune.
 
 5
 
-La commission scolaire peut accorder des dérogations concernant les
-horaires blocs dans les cas suivants:
+La commission scolaire peut accorder des dérogations concernant les horaires blocs dans les cas suivants:
 a
 b
 c
@@ -367,8 +337,7 @@ d*
 
 à l’occasion de jours fériés locaux ou de jours servant à prolonger des
 week-ends comprenant un ou plusieurs jours feriés;
-à certaines occasions particulières comme la formation continue du
-collège des enseignants et des enseignantes;
+à certaines occasions particulières comme la formation continue du collège des enseignants et des enseignantes;
 si le transport des élèves l’exige;
 au degré secondaire I.
 
@@ -410,8 +379,7 @@ scolarité obligatoire et les compétences pour édicter celui-ci sont régis pa
 dispositions intercantonales.
 2
 
-Le Conseil-exécutif édicte les parties complémentaires des plans d’études
-nécessaires dans le canton de Berne, en particulier en ce qui concerne
+Le Conseil-exécutif édicte les parties complémentaires des plans d’études nécessaires dans le canton de Berne, en particulier en ce qui concerne
 a
 b
 c
@@ -456,8 +424,7 @@ compétences ordinaires en matière d'autorisations de dépense sont réservées
 Art. 14a * 2 Utilisation
 1
 La Direction de l'instruction publique peut imposer l'usage de certains moyens
-d'enseignement lorsque les idées et les objectifs du plan d'études ou la
-coordination l'exigent.
+d'enseignement lorsque les idées et les objectifs du plan d'études ou la coordination l'exigent.
 2
 
 a
@@ -476,8 +443,7 @@ Art. 14b *
 Art. 14c * Commissions des moyens d'enseignement et des plans d'études
 1
 La Direction de l'instruction publique institue une commission des moyens
-d'enseignement et des plans d'études pour chaque partie linguistique du
-canton.
+d'enseignement et des plans d'études pour chaque partie linguistique du canton.
 2
 
 Les commissions conseillent la Direction de l'instruction publique pour ce qui
@@ -512,9 +478,8 @@ continue pour lesquels la demande est suffisante. *
 4
 
 Elles peuvent déléguer en partie ou en totalité la gestion des modules d’école
-à journée continue à des organismes privés, à condition toutefois que la
-surveillance soit assurée par la commission scolaire et que la collaboration
-avec la direction d’école soit garantie. *
+à journée continue à des organismes privés, à condition toutefois que la surveillance soit assurée par la commission scolaire et que la collaboration avec la
+direction d’école soit garantie. *
 
 9
 
@@ -522,11 +487,10 @@ avec la direction d’école soit garantie. *
 
 5
 
-Le Conseil-exécutif règle par voie d’ordonnance le seuil à partir duquel la
-demande est suffisante au sens de l’alinéa 3. Il édicte en outre des
-prescriptions minimales régissant les normes de qualité relatives notamment à
-la formation du personnel et aux locaux ainsi que des prescriptions régissant la
-gestion de la qualité. *
+Le Conseil-exécutif règle par voie d’ordonnance le seuil à partir duquel la demande est suffisante au sens de l’alinéa 3. Il édicte en outre des prescriptions
+minimales régissant les normes de qualité relatives notamment à la formation
+du personnel et aux locaux ainsi que des prescriptions régissant la gestion de
+la qualité. *
 Art. 14e * 2 Coûts
 1
 Les coûts de traitements normatifs sont pris en charge conjointement par le
@@ -534,22 +498,17 @@ canton et les communes conformément à la compensation des charges des
 traitements du corps enseignant, après déduction des revenus imputables.
 2
 
-Le Conseil-exécutif fixe les coûts de traitements normatifs et les revenus
-imputables par voie d’ordonnance. Il peut fixer d’autres barèmes pour les
-modules d’école à journée continue dont le niveau d’exigences pédagogiques
-est peu élevé.
+Le Conseil-exécutif fixe les coûts de traitements normatifs et les revenus imputables par voie d’ordonnance. Il peut fixer d’autres barèmes pour les modules d’école à journée continue dont le niveau d’exigences pédagogiques est
+peu élevé.
 3
 
 Afin de garantir l’équilibre des finances, le Conseil-exécutif peut plafonner
-l’étendue de l’offre de modules d’école à journée continue qui doit être
-proposée par les communes et qui est financée au titre de la compensation
-des charges. Il veille à ce que l’accomplissement de la mission et l’organisation
-de l’école obligatoire soient efficaces et les meilleurs possibles.
+l’étendue de l’offre de modules d’école à journée continue qui doit être propo sée par les communes et qui est financée au titre de la compensation des
+charges. Il veille à ce que l’accomplissement de la mission et l’organisation de
+l’école obligatoire soient efficaces et les meilleurs possibles.
 Art. 14f * 3 Restriction de l’offre
 1
-Si la demande dépasse l’offre proposée de modules d’école à journée
-continue financée au titre de la compensation des charges (art. 14e, al. 3), la
-commune peut restreindre l’admission.
+Si la demande dépasse l’offre proposée de modules d’école à journée continue financée au titre de la compensation des charges (art. 14e, al. 3), la commune peut restreindre l’admission.
 2
 
 Si l’admission doit être restreinte, sont favorisés les enfants dont l’intégration
@@ -576,8 +535,7 @@ laissée à l’appréciation des parents.
 
 Art. 14h * 5 Emoluments
 1
-Les communes prélèvent des émoluments auprès des parents pour la
-fréquentation des modules d’école à journée continue.
+Les communes prélèvent des émoluments auprès des parents pour la fréquentation des modules d’école à journée continue.
 2
 
 Les émoluments sont calculés en fonction des dépenses et tiennent compte
@@ -595,24 +553,18 @@ les services d'orientation professionnelle.
 Art. 16
 Enseignement religieux
 1
-L'horaire des leçons de la dernière année pendant laquelle l'enseignement
-religieux est assuré est établi de telle façon que deux leçons par semaine
-soient réservées à cet enseignement pendant les heures de classe.
-Cependant, le nombre de leçons obligatoires de l'élève ne sera pas inférieur au
-nombre hebdomadaire fixé dans le plan d'études.
+L'horaire des leçons de la dernière année pendant laquelle l'enseignement religieux est assuré est établi de telle façon que deux leçons par semaine soient
+réservées à cet enseignement pendant les heures de classe. Cependant, le
+nombre de leçons obligatoires de l'élève ne sera pas inférieur au nombre hebdomadaire fixé dans le plan d'études.
 2
 
 Les autorités ecclésiastiques locales et la direction d’école peuvent adopter
-une réglementation différente, le nombre total d’heures réservé à cet
-enseignement en vertu de l’alinéa 1 ne pouvant toutefois pas être dépassé. Si
-aucune entente ne peut être trouvée, le service compétent de la Direction de
-l’instruction publique statue. *
+une réglementation différente, le nombre total d’heures réservé à cet enseignement en vertu de l’alinéa 1 ne pouvant toutefois pas être dépassé. Si aucune
+entente ne peut être trouvée, le service compétent de la Direction de l’instruction publique statue. *
 3
 
-Au besoin, les communes fournissent des locaux aux églises nationales
-reconnues afin qu’elles puissent assurer leur enseignement religieux. En cas
-de différend, le service compétent de la Direction de l’instruction publique
-statue. *
+Au besoin, les communes fournissent des locaux aux églises nationales reconnues afin qu’elles puissent assurer leur enseignement religieux. En cas de
+différend, le service compétent de la Direction de l’instruction publique statue. *
 4
 
 A la demande des autorités ecclésiastiques compétentes, la direction d'école
@@ -642,14 +594,10 @@ Intégration et mesures particulières
 En règle générale, il convient d'offrir aux élèves qui présentent des troubles
 ou des handicaps de nature à perturber leur formation scolaire, aux élèves qui
 sont aux prises avec des difficultés d'intégration linguistique et culturelle ainsi
-qu'aux élèves qui ont des dons extraordinaires la possibilité de suivre
-l'enseignement dans des classes régulières. *
+qu'aux élèves qui ont des dons extraordinaires la possibilité de suivre l'enseignement dans des classes régulières. *
 2
 
-Au besoin, des mesures particulières comme l'enseignement spécialisé,
-l'appui pédagogique ou la scolarisation de l'élève dans une classe spéciale
-généralement intégrée à une école régulière seront adoptées si les objectifs de
-formation ne peuvent être atteints d'une autre manière.
+Au besoin, des mesures particulières comme l'enseignement spécialisé, l'appui pédagogique ou la scolarisation de l'élève dans une classe spéciale généralement intégrée à une école régulière seront adoptées si les objectifs de formation ne peuvent être atteints d'une autre manière.
 3
 
 Le Conseil–exécutif fixe les modalités de détail par voie d'ordonnance, en
@@ -659,8 +607,7 @@ b*
 c*
 
 l'organisation de l'enseignement spécialisé et des classes spéciales,
-les mesures compensatoires et les mesures destinées à favoriser le
-développement d'aptitudes,
+les mesures compensatoires et les mesures destinées à favoriser le développement d'aptitudes,
 les procédures concernant la scolarisation dans une classe spéciale.
 
 Art. 17a * Classes de préparation au retour
@@ -679,8 +626,7 @@ Autres formes de scolarisation
 1
 L'enfant qui ne peut être scolarisé ni dans une classe régulière ni dans une
 classe spéciale doit soit être envoyé dans un foyer ou une école spécialisée,
-soit recevoir sous une autre forme les soins, l'éducation et l'assistance
-nécessaires ainsi qu'une formation appropriée.
+soit recevoir sous une autre forme les soins, l'éducation et l'assistance nécessaires ainsi qu'une formation appropriée.
 
 432.210
 
@@ -689,29 +635,20 @@ nécessaires ainsi qu'une formation appropriée.
 2
 
 L'inspection scolaire régionale autorise une autre forme de scolarisation ou
-d'appui après avoir consulté les parents, l'enseignant ou l'enseignante et la
-direction d'école et en se fondant sur le préavis, motivé, du service
-psychologique pour enfants et, le cas échéant, du service de pédopsychiatrie
-ou du service médical scolaire. *
+d'appui après avoir consulté les parents, l'enseignant ou l'enseignante et la direction d'école et en se fondant sur le préavis, motivé, du service psychologique pour enfants et, le cas échéant, du service de pédopsychiatrie ou du service médical scolaire. *
 3
 
 La commission scolaire veille à ce que les parents de l'enfant prennent en
-temps utile les mesures nécessaires. S'ils n'y pourvoient pas, elle avise
-l'autorité de protection de l’enfant et de l’adulte. *
+temps utile les mesures nécessaires. S'ils n'y pourvoient pas, elle avise l'autorité de protection de l’enfant et de l’adulte. *
 Art. 19
 Dispositions particulières, législation sur les œuvres sociales
 1
-L'enseignement délivré dans les écoles spécialisées et dans les foyers, la
-nomination des enseignants et enseignantes qui l'assurent et la surveillance
-desdits foyers et écoles sont régis par des ordonnances édictées par le
-Conseil-exécutif. Au surplus, les foyers et les écoles spécialisées sont soumis
-à la législation sur les œuvres sociales.
+L'enseignement délivré dans les écoles spécialisées et dans les foyers, la nomination des enseignants et enseignantes qui l'assurent et la surveillance desdits foyers et écoles sont régis par des ordonnances édictées par le Conseilexécutif. Au surplus, les foyers et les écoles spécialisées sont soumis à la législation sur les œuvres sociales.
 Art. 20
 Enseignement dispensé aux enfants hospitalisés
 1
-Les maisons de repos, les sanatoriums et les hôpitaux qui accueillent des
-enfants pour une période relativement longue doivent leur offrir un
-enseignement adapté à leur état.
+Les maisons de repos, les sanatoriums et les hôpitaux qui accueillent des enfants pour une période relativement longue doivent leur offrir un enseignement
+adapté à leur état.
 2
 
 Le canton prend les frais de cet enseignement à sa charge dans les limites du
@@ -726,19 +663,15 @@ Le canton de Berne verse aux communes des subventions aux frais du travail
 social en milieu scolaire.
 2
 
-Les subventions s’élèvent au maximum à 30 pour cent des coûts de
-traitements. Elles peuvent être versées de manière forfaitaire.
+Les subventions s’élèvent au maximum à 30 pour cent des coûts de traitements. Elles peuvent être versées de manière forfaitaire.
 3
 
 Il n’est pas versé de subventions pour de faibles montants.
 
 4
 
-Le Conseil-exécutif est seul compétent pour statuer sur les moyens mis à
-disposition pour les subventions aux frais du travail social en milieu scolaire
-des communes. Le service compétent de la Direction de l’instruction publique
-statue sur le versement de chaque subvention dans la limite des moyens
-accordés.
+Le Conseil-exécutif est seul compétent pour statuer sur les moyens mis à disposition pour les subventions aux frais du travail social en milieu scolaire des
+communes. Le service compétent de la Direction de l’instruction publique statue sur le versement de chaque subvention dans la limite des moyens accordés.
 5
 
 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
@@ -760,29 +693,23 @@ Tout enfant qui a quatre ans révolus au 31 juillet entre à l’école enfantin
 août suivant. *
 2
 
-Les parents peuvent faire entrer leur enfant en première année d’école
-enfantine un an plus tard. *
+Les parents peuvent faire entrer leur enfant en première année d’école enfantine un an plus tard. *
 Art. 23 *
 
 …
 
 Art. 24
 
-Libération de l'obligation scolaire avant la fin de la scolarité
-obligatoire, année scolaire supplémentaire
+Libération de l'obligation scolaire avant la fin de la scolarité obligatoire, année scolaire supplémentaire
 1
 Si des raisons impérieuses l’exigent, la commission scolaire peut libérer
 l’élève de l’obligation scolaire dès la fin de l’avant-dernière année scolaire à la
-demande des parents ou sur proposition de la direction d’école, après avoir
-entendu les parents. Le corps enseignant et, en règle générale, le Service
-psychologique pour enfants et adolescents sont préalablement consultés. *
+demande des parents ou sur proposition de la direction d’école, après avoir entendu les parents. Le corps enseignant et, en règle générale, le Service psychologique pour enfants et adolescents sont préalablement consultés. *
 2
 
 Si un élève a déjà effectué onze années de scolarité obligatoire et qu’il n’est
-plus disposé à apprendre ou que son comportement pose des problèmes
-particuliers, la commission scolaire peut lui refuser la fréquentation de la
-dernière année de la scolarité obligatoire, que l’année scolaire ait débuté ou
-non. *
+plus disposé à apprendre ou que son comportement pose des problèmes particuliers, la commission scolaire peut lui refuser la fréquentation de la dernière
+année de la scolarité obligatoire, que l’année scolaire ait débuté ou non. *
 3
 
 …*
@@ -790,9 +717,7 @@ non. *
 Art. 25
 Parcours scolaire *
 1
-Le temps nécessaire pour parcourir la scolarité obligatoire dépend du
-développement personnel de chaque élève. Il peut, à titre exceptionnel, être
-prolongé ou raccourci d’une ou au maximum de deux années. *
+Le temps nécessaire pour parcourir la scolarité obligatoire dépend du développement personnel de chaque élève. Il peut, à titre exceptionnel, être prolongé ou raccourci d’une ou au maximum de deux années. *
 2
 
 Des rapports d’évaluation ou des bulletins sont délivrés régulièrement à
@@ -804,6 +729,7 @@ de la troisième année du degré primaire. *
 1)
 
 Le Conseil-exécutif fixe les dispositions de détail1).
+
 Ancien alinéa 2
 
 432.210
@@ -813,26 +739,21 @@ Ancien alinéa 2
 Art. 26
 Admission au degré secondaire I, perméabilité
 1
-Pour être admis au degré secondaire I, l’élève doit remplir les conditions
-suivantes:
+Pour être admis au degré secondaire I, l’élève doit remplir les conditions suivantes:
 a
 
 admission en classe générale: avoir suivi l'enseignement délivré à l'école
 primaire;
 b
-admission en classe secondaire: avoir obtenu un résultat suffisant à
-l'issue de la procédure d'admission;
+admission en classe secondaire: avoir obtenu un résultat suffisant à l'issue de la procédure d'admission;
 c * admission dans les classes à enseignements coordonnés visées à l'article
 46, alinéa 4: l'admission est déterminée par les résultats obtenus à l'issue
 de la procédure d'admission.
 2
-Les classes secondaires accueillent des élèves présumés satisfaire,
-justification à l'appui, aux exigences élevées de l'enseignement qui y est
-dispensé.
+Les classes secondaires accueillent des élèves présumés satisfaire, justification à l'appui, aux exigences élevées de l'enseignement qui y est dispensé.
 3
 
-La procédure d'admission appliquée dans le canton est uniforme. Le Conseilexécutif arrête les dispositions de détail, notamment celles qui régissent la
-collaboration des parents, la participation des enseignants et enseignantes de
+La procédure d'admission appliquée dans le canton est uniforme. Le Conseilexécutif arrête les dispositions de détail, notamment celles qui régissent la collaboration des parents, la participation des enseignants et enseignantes de
 l'école ou de la classe dont vient l'élève et de celle qui l'accueille à l'évaluation
 de ses aptitudes, et la procédure qui préside à la décision d'admission. *
 4
@@ -859,13 +780,11 @@ En outre, ils peuvent permettre à leur enfant de fréquenter la première anné
 de l’école enfantine avec un programme réduit. *
 5
 
-En outre, la direction d’école peut dispenser l’élève d’une partie de
-l’enseignement ou, temporairement, de tout l’enseignement si les
-circonstances le justifient. *
+En outre, la direction d’école peut dispenser l’élève d’une partie de l’enseignement ou, temporairement, de tout l’enseignement si les circonstances le
+justifient. *
 6
 
-Le Conseil-exécutif règle les absences et les dispenses par voie
-d’ordonnance. *
+Le Conseil-exécutif règle les absences et les dispenses par voie d’ordonnance. *
 
 15
 
@@ -875,9 +794,8 @@ Art. 28
 Discipline, mesures disciplinaires
 1
 L'école veille à assurer le bon fonctionnement de l'enseignement et à créer un
-climat favorisant le développement des élèves. Les élèves doivent se
-soumettre aux règles en vigueur à l'école pour la vie en communauté ainsi
-qu'aux instructions du corps enseignant et de la direction d'école. *
+climat favorisant le développement des élèves. Les élèves doivent se soumettre aux règles en vigueur à l'école pour la vie en communauté ainsi qu'aux
+instructions du corps enseignant et de la direction d'école. *
 2
 
 L’enseignant ou l’enseignante et la direction d’école ont le droit de prendre à
@@ -887,29 +805,24 @@ marche de l'école. *
 
 L'école informe la commission scolaire en temps utile et consulte un service
 spécialisé. Si nécessaire, des mesures telles que le transfert de l'élève dans
-une autre classe, dans une autre école ou dans une école d'une autre
-commune sont ordonnées. *
+une autre classe, dans une autre école ou dans une école d'une autre commune sont ordonnées. *
 4
 
 Si les manquements à la discipline sont graves ou répétés, la commission
-scolaire peut adresser par écrit à l'élève une réprimande ou une menace
-d'exclusion au sens du 5e alinéa. *
+scolaire peut adresser par écrit à l'élève une réprimande ou une menace d'exclusion au sens du 5e alinéa. *
 5
 
-Les élèves qui, par leur comportement, entravent sérieusement le bon
-fonctionnement de l'enseignement, peuvent être exclus partiellement ou
-totalement de l'enseignement par la commission scolaire pendant 12 semaines
-au plus par année scolaire. *
+Les élèves qui, par leur comportement, entravent sérieusement le bon fonctionnement de l'enseignement, peuvent être exclus partiellement ou totalement
+de l'enseignement par la commission scolaire pendant 12 semaines au plus
+par année scolaire. *
 6
 
 En cas d’exclusion, le service spécialisé mandaté par la commune prévoit
 une activité appropriée en coopération avec les parents et avec l’aide du corps
-enseignant et de la direction d’école. L’école prépare en temps utile la
-réintégration de l’élève. *
+enseignant et de la direction d’école. L’école prépare en temps utile la réintégration de l’élève. *
 7
 
-Il convient d'entendre l'élève concerné et ses parents avant de rendre une
-décision au sens des 3e, 4e et 5e alinéas. La commission scolaire peut décider
+Il convient d'entendre l'élève concerné et ses parents avant de rendre une décision au sens des 3e, 4e et 5e alinéas. La commission scolaire peut décider
 qu'un éventuel recours contre une telle décision n'a pas d'effet suspensif. *
 8
 
@@ -918,9 +831,7 @@ La dignité de l'élève et les droits des parents seront respectés.
 Art. 29
 Négligence dans l'éducation et les soins donnés à l'enfant
 1
-Si des signes de négligence apparaissent dans l’éducation ou les soins
-donnés à l’élève ou si ce dernier semble être menacé de toute autre manière,
-l’enseignant, l’enseignante ou la direction d’école le signale aux parents. *
+Si des signes de négligence apparaissent dans l’éducation ou les soins donnés à l’élève ou si ce dernier semble être menacé de toute autre manière, l’enseignant, l’enseignante ou la direction d’école le signale aux parents. *
 2
 
 Au besoin, la commission scolaire avise l'autorité de protection de l’enfant et
@@ -938,26 +849,20 @@ Art. 31
 Collaboration et consultation des parents
 1
 Les droits et devoirs conférés aux parents par la présente loi sont exercés par
-les personnes désignées dans le Code civil suisse 1) et conformément aux
-principes qui y sont définis.
+les personnes désignées dans le Code civil suisse 1) et conformément aux principes qui y sont définis.
 2
 
-La commission scolaire, la direction d’école, le corps enseignant et les
-parents sont tenus de collaborer. *
+La commission scolaire, la direction d’école, le corps enseignant et les parents sont tenus de collaborer. *
 3
 
 L'école informera les parents régulièrement et sous une forme appropriée des
-progrès et de la conduite de leur enfant et des projets ou manifestations
-importants organisés dans le cadre de l'enseignement ou de l'école. *
+progrès et de la conduite de leur enfant et des projets ou manifestations importants organisés dans le cadre de l'enseignement ou de l'école. *
 4
 
-L'enseignant ou l'enseignante, la direction de l'école ou la commission
-scolaire entendent et conseillent les parents individuellement ou collectivement
-si ces derniers en font la demande. Les parents ont le droit d'assister
-occasionnellement aux cours donnés à leur enfant. L'école a notamment le
-devoir d'entendre et d'informer les parents lorsqu'elle prépare l'orientation des
-élèves et statue sur leur admission dans une classe supérieure à l'intérieur de
-l'école obligatoire.
+L'enseignant ou l'enseignante, la direction de l'école ou la commission scolaire entendent et conseillent les parents individuellement ou collectivement si
+ces derniers en font la demande. Les parents ont le droit d'assister occasionnellement aux cours donnés à leur enfant. L'école a notamment le devoir d'entendre et d'informer les parents lorsqu'elle prépare l'orientation des élèves et
+statue sur leur admission dans une classe supérieure à l'intérieur de l'école
+obligatoire.
 5
 
 La commune peut prévoir d'autres formes de collaboration et de consultation
@@ -968,8 +873,7 @@ Fréquentation de l'école: responsabilité
 Les parents sont tenus d’envoyer leur enfant à l’école. *
 2
 
-Toute personne qui contrevient par sa faute à l'obligation qui lui est faite
-d'envoyer l'enfant à l'école s'expose à des sanctions pénales. En pareil cas, la
+Toute personne qui contrevient par sa faute à l'obligation qui lui est faite d'en voyer l'enfant à l'école s'expose à des sanctions pénales. En pareil cas, la
 commission scolaire dénoncera ladite personne au juge après avoir entendu
 les intéressés. *
 3
@@ -980,8 +884,7 @@ Art. 33
 Peine encourue en cas d'absence de l'élève, mesures
 1
 La peine encourue si l’élève manque l’école est l’amende. Le juge en fixe le
-montant conformément aux principes généraux de la mesure de la peine en
-tenant compte, notamment, des heures d’enseignement manquées. *
+montant conformément aux principes généraux de la mesure de la peine en tenant compte, notamment, des heures d’enseignement manquées. *
 1)
 
 RS 210
@@ -993,20 +896,17 @@ RS 210
 2
 
 Le jugement passé en force de chose jugée est communiqué sans délai à la
-commission scolaire et à la direction d’école. Les amendes perçues sont
-versées à la commune. *
+commission scolaire et à la direction d’école. Les amendes perçues sont versées à la commune. *
 3
 
 Si le tribunal constate que l'enfant est en danger ou moralement abandonné,
-il en informe l'autorité de protection de l’enfant et de l’adulte et signale sa
-démarche à la commission scolaire et la direction d’école compétente. *
+il en informe l'autorité de protection de l’enfant et de l’adulte et signale sa dé marche à la commission scolaire et la direction d’école compétente. *
 
 7 Organisation et conduite des écoles *
 Art. 34 *
 Organisation
 1
-Les communes définissent les écoles comme les unités administratives
-chargées d’accomplir la mission de l’école obligatoire. *
+Les communes définissent les écoles comme les unités administratives chargées d’accomplir la mission de l’école obligatoire. *
 2
 
 Les écoles sont surveillées par des commissions scolaires et dirigées par des
@@ -1017,9 +917,7 @@ Les communes peuvent déléguer à la direction d’école ou à d’autres auto
 communales des tâches et des compétences attribuées par la législation sur
 l’école obligatoire ou par la législation sur le statut du corps enseignant aux
 commissions scolaires. Elles tiennent compte néanmoins de la séparation
-entre les activités de surveillance exercées par les autorités politiques
-communales et la conduite pédagogique ainsi que la direction des tâches
-d’exploitation des écoles exercées par les directions d’école. *
+entre les activités de surveillance exercées par les autorités politiques communales et la conduite pédagogique ainsi que la direction des tâches d’exploitation des écoles exercées par les directions d’école. *
 Art. 35 *
 Commissions scolaires
 1
@@ -1032,8 +930,7 @@ c
 d
 
 Les commissions scolaires
-veillent à ce que tout enfant accomplisse sa scolarité obligatoire
-conformément à la législation cantonale;
+veillent à ce que tout enfant accomplisse sa scolarité obligatoire conformément à la législation cantonale;
 veillent à l’ancrage des écoles dans la commune;
 définissent l’orientation stratégique des écoles;
 accomplissent les autres tâches et compétences définies par la législation
@@ -1076,8 +973,7 @@ Art. 42 *
 Art. 43
 Corps enseignant *
 1
-Par son activité, le corps enseignant contribue de manière décisive à
-l’accomplissement de la mission de l’école obligatoire. *
+Par son activité, le corps enseignant contribue de manière décisive à l’accomplissement de la mission de l’école obligatoire. *
 2
 
 La participation et l’information du corps enseignant sont garanties dans un
@@ -1117,10 +1013,9 @@ Si les particularités locales l'exigent, les élèves de l'école primaire et l
 élèves de l'école générale peuvent être réunis dans une même classe.
 3
 
-Dans les cas où cela s’avère nécessaire pour que les enfants soient
-scolarisés à proximité de leur domicile, il est possible, à titre exceptionnel, de
-réunir les élèves de l’école enfantine et les élèves des premières années du
-degré primaire dans une même classe pour tout ou partie de l’enseignement. *
+Dans les cas où cela s’avère nécessaire pour que les enfants soient scolarisés à proximité de leur domicile, il est possible, à titre exceptionnel, de réunir
+les élèves de l’école enfantine et les élèves des premières années du degré
+primaire dans une même classe pour tout ou partie de l’enseignement. *
 
 19
 
@@ -1129,9 +1024,7 @@ degré primaire dans une même classe pour tout ou partie de l’enseignement. *
 4
 
 Les communes peuvent édicter un règlement prévoyant de réunir les élèves
-du degré secondaire I dans une même classe pour tout ou partie de
-l’enseignement. En pareil cas, des formes d’enseignement spécifiques doivent
-être adoptées. Le Conseil-exécutif fixe les dispositions de détail. *
+du degré secondaire I dans une même classe pour tout ou partie de l’enseignement. En pareil cas, des formes d’enseignement spécifiques doivent être adoptées. Le Conseil-exécutif fixe les dispositions de détail. *
 5
 
 Au degré secondaire I, la préparation aux écoles qui font suite à la scolarité
@@ -1157,16 +1050,13 @@ e
 le canton et les communes peuvent fournir des ressources en personnel
 suffisantes.
 2
-Les décisions qui relèvent de l’alinéa 1 sont soumises à l’approbation du
-service compétent de la Direction de l’instruction publique.
+Les décisions qui relèvent de l’alinéa 1 sont soumises à l’approbation du service compétent de la Direction de l’instruction publique.
 3
 
 Afin de garantir l’équilibre des finances du canton, le Conseil-exécutif peut
-contingenter les ressources en personnel allouées pour l’enseignement
-commun au sens de l’alinéa 1. Il fixe les critères régissant la distribution de ces
-ressources en veillant à ce que les élèves soient scolarisés près de leur
-domicile, à ce que l’organisation des écoles soit optimisée et à ce que les
-offres soient bien réparties entre les régions.
+contingenter les ressources en personnel allouées pour l’enseignement commun au sens de l’alinéa 1. Il fixe les critères régissant la distribution de ces ressources en veillant à ce que les élèves soient scolarisés près de leur domicile,
+à ce que l’organisation des écoles soit optimisée et à ce que les offres soient
+bien réparties entre les régions.
 Art. 47 *
 Décisions des communes
 1
@@ -1200,24 +1090,19 @@ la commmune prendra des décisions autonomes sur les domaines visés au
 premier alinéa. *
 4
 
-Le Conseil-exécutif peut édicter des directives sur les domaines visés au
-premier alinéa, notamment sur les effectifs des classes.
+Le Conseil-exécutif peut édicter des directives sur les domaines visés au premier alinéa, notamment sur les effectifs des classes.
 5
 
-La Direction de l'instruction publique peut statuer en lieu et place de la
-commune si les décisions prises en vertu du premier alinéa ne sont pas
-conformes aux directives. *
+La Direction de l'instruction publique peut statuer en lieu et place de la commune si les décisions prises en vertu du premier alinéa ne sont pas conformes
+aux directives. *
 6
 
-Le service compétent de la Direction de l'instruction publique statue, sur
-proposition de la commune, sur la mise en place ou la suppression de cours
-d'approfondissement ou de cours à niveaux au degré secondaire I. *
+Le service compétent de la Direction de l'instruction publique statue, sur proposition de la commune, sur la mise en place ou la suppression de cours d'approfondissement ou de cours à niveaux au degré secondaire I. *
 Art. 48
 Installations scolaires
 1
 Les communes pourvoient à la construction, à l'entretien, au fonctionnement
-et à l'équipement des installations scolaires. Les écoles disposeront
-d'équipements appropriés pour l'éducation physique.
+et à l'équipement des installations scolaires. Les écoles disposeront d'équipements appropriés pour l'éducation physique.
 2
 
 Les inspections scolaires régionales conseillent les communes. *
@@ -1225,13 +1110,11 @@ Les inspections scolaires régionales conseillent les communes. *
 3
 
 Pour assurer le bon fonctionnement de l'enseignement, le Conseil-exécutif
-édicte des prescriptions minimales qui régissent la construction et la
-transformation des installations et des équipements sportifs scolaires. *
+édicte des prescriptions minimales qui régissent la construction et la transformation des installations et des équipements sportifs scolaires. *
 4
 
-Les installations scolaires et les équipements sportifs scolaires doivent
-pouvoir être utilisés aussi à des fins non scolaires pour autant que l'utilisation
-qui en est faite soit appropriée.
+Les installations scolaires et les équipements sportifs scolaires doivent pouvoir être utilisés aussi à des fins non scolaires pour autant que l'utilisation qui
+en est faite soit appropriée.
 5
 
 Il est interdit de fumer dans les bâtiments scolaires. *
@@ -1249,14 +1132,12 @@ obligatoire des ressources destinées à la tenue de secrétariats.
 Art. 49
 *
 1
-Le canton peut octroyer aux communes des subventions destinées au
-financement des bibliothèques et des médiathèques. Le Conseil-exécutif fixe
-les modalités de détail par voie d'ordonnance. *
+Le canton peut octroyer aux communes des subventions destinées au financement des bibliothèques et des médiathèques. Le Conseil-exécutif fixe les
+modalités de détail par voie d'ordonnance. *
 2
 
-Le Conseil-exécutif autorise l'octroi des subventions sous réserve de la
-compétence de la Direction de l'instruction publique en matière d'autorisation
-de dépenses. *
+Le Conseil-exécutif autorise l'octroi des subventions sous réserve de la compétence de la Direction de l'instruction publique en matière d'autorisation de
+dépenses. *
 3
 
 …*
@@ -1273,33 +1154,26 @@ particulier de la proportion d’élèves concernés par des trajets excessifs j
 l’école, des conditions topographiques et de la structure de l’habitat.
 2
 
-Les subventions couvrent 30 à 50 pour cent des coûts imputables à une
-gestion efficace des transports d’élèves.
+Les subventions couvrent 30 à 50 pour cent des coûts imputables à une gestion efficace des transports d’élèves.
 3
 
-Dans certains cas, le service compétent de la Direction de l’instruction
-publique peut augmenter les subventions ou élargir le cercle des communes
-qui ont droit à des subventions si
+Dans certains cas, le service compétent de la Direction de l’instruction publique peut augmenter les subventions ou élargir le cercle des communes qui
+ont droit à des subventions si
 a
 
-une adaptation de la structure scolaire permet au canton de faire des
-économies ou
+une adaptation de la structure scolaire permet au canton de faire des économies ou
 b
 les communes qui répondent aux critères définis à l’alinéa 1 connaissent
 une situation extrême.
 4
-Afin d’assurer l’équilibre des finances, le canton peut plafonner les
-subventions. Les priorités sont définies en fonction des critères définis à
-l’alinéa 1.
+Afin d’assurer l’équilibre des finances, le canton peut plafonner les subventions. Les priorités sont définies en fonction des critères définis à l’alinéa 1.
 5
 
-Le Conseil-exécutif est seul compétent pour autoriser l’octroi des
-subventions, sous réserve des compétences de la Direction de l’instruction
-publique en matière d’autorisation de dépenses.
+Le Conseil-exécutif est seul compétent pour autoriser l’octroi des subventions, sous réserve des compétences de la Direction de l’instruction publique
+en matière d’autorisation de dépenses.
 6
 
-Il règle le droit aux subventions, le calcul de celles-ci et les modalités
-d’exécution par voie d’ordonnance.
+Il règle le droit aux subventions, le calcul de celles-ci et les modalités d’exécution par voie d’ordonnance.
 
 432.210
 
@@ -1311,8 +1185,7 @@ Art. 49b * Principe
 Le canton gère l’Ecole cantonale de langue française de Berne.
 Art. 49c * But
 1
-L’Ecole cantonale de langue française contribue au renforcement du
-bilinguisme du canton et au plurilinguisme de la Confédération.
+L’Ecole cantonale de langue française contribue au renforcement du bilinguisme du canton et au plurilinguisme de la Confédération.
 2
 
 Elle permet aux élèves francophones de préserver leur identité ainsi que leur
@@ -1320,9 +1193,7 @@ particularité linguistique et culturelle.
 3
 
 Elle permet aux enfants des employés et employées du canton et de la
-Confédération, ainsi qu’à ceux des collaborateurs et collaboratrices des
-organisations dont l’existence sert la Confédération, de fréquenter une école
-obligatoire francophone.
+Confédération, ainsi qu’à ceux des collaborateurs et collaboratrices des organisations dont l’existence sert la Confédération, de fréquenter une école obligatoire francophone.
 Art. 49d * Mission
 1
 L’Ecole cantonale de langue française assure une scolarité obligatoire en
@@ -1345,14 +1216,12 @@ que des attaches des enfants avec la langue française et avec leur particularit
 culturelle.
 Art. 49f * Organisation
 1
-Le Conseil-exécutif règle les principes régissant l’organisation de l’Ecole
-cantonale de langue française par voie d’ordonnance. Il lui accorde une
-autonomie appropriée.
+Le Conseil-exécutif règle les principes régissant l’organisation de l’Ecole cantonale de langue française par voie d’ordonnance. Il lui accorde une autonomie
+appropriée.
 2
 
 Les détails concernant l’organisation ainsi que les tâches et les compétences
-des organes scolaires sont réglés dans un règlement de l’école devant être
-approuvé par la Direction de l’instruction publique.
+des organes scolaires sont réglés dans un règlement de l’école devant être approuvé par la Direction de l’instruction publique.
 
 23
 
@@ -1360,8 +1229,7 @@ approuvé par la Direction de l’instruction publique.
 
 Art. 49g * Commission scolaire
 1
-La Direction de l’instruction publique institue une commission scolaire en
-tenant compte de manière appropriée des intérêts de la Confédération.
+La Direction de l’instruction publique institue une commission scolaire en tenant compte de manière appropriée des intérêts de la Confédération.
 2
 
 La commission scolaire assure la bonne gestion de l’Ecole cantonale de
@@ -1378,8 +1246,7 @@ est responsable de l’admission des élèves;
 assure l’ancrage de l’école au sein de la population francophone;
 édicte le règlement de l’école sous réserve d’approbation par la Direction
 de l’instruction publique;
-fixe l’orientation stratégique en approuvant notamment le projet
-d’établissement;
+fixe l’orientation stratégique en approuvant notamment le projet d’établissement;
 nomme et dirige la direction d’école;
 garantit le cycle de pilotage;
 assume les autres tâches et compétences définies par le règlement de
@@ -1391,12 +1258,10 @@ La direction d’école assume la conduite pédagogique et la direction des
 tâches d’exploitation de l’école.
 Art. 49i * Détermination des besoins, planification et offre
 1
-Le service compétent de la Direction de l’instruction publique constate et
-analyse régulièrement le nombre de places de formation nécessaires.
+Le service compétent de la Direction de l’instruction publique constate et analyse régulièrement le nombre de places de formation nécessaires.
 2
 
-La Direction de l’instruction publique détermine le nombre de places de
-formation disponibles.
+La Direction de l’instruction publique détermine le nombre de places de formation disponibles.
 Art. 49k * Convention de prestations
 1
 Le service compétent de la Direction de l’instruction publique conclut une
@@ -1409,9 +1274,7 @@ formation, les prescriptions à respecter en termes de qualité et les ressource
 financières qui en découlent, ainsi que les responsabilités.
 Art. 49l * Financement
 1
-Les coûts de traitements du corps enseignant sont pris en charge par le
-canton et les communes conformément à la compensation des charges des
-traitements du corps enseignant, déduction faite des contributions fédérales.
+Les coûts de traitements du corps enseignant sont pris en charge par le canton et les communes conformément à la compensation des charges des traitements du corps enseignant, déduction faite des contributions fédérales.
 
 432.210
 
@@ -1423,8 +1286,7 @@ Les autres frais de l’Ecole cantonale de langue française sont pris en charge
 par le canton.
 3
 
-Les frais de transport d’élèves sont pris en charge, le cas échéant, par les
-parents.
+Les frais de transport d’élèves sont pris en charge, le cas échéant, par les parents.
 
 10 Pilotage, compétences, surveillance et communication *
 10.1 Pilotage *
@@ -1451,12 +1313,10 @@ b * complète et précise les conditions générales;
 c * est responsable de la mise en œuvre;
 d * contrôle les résultats et prend les mesures nécessaires.
 3
-Elle présente régulièrement au canton un rapport structuré sur les
-conclusions du contrôle des résultats et les mesures prises. *
+Elle présente régulièrement au canton un rapport structuré sur les conclusions du contrôle des résultats et les mesures prises. *
 Art. 51a * Assurance de la qualité
 1
-Le canton évalue les résultats présentés dans le rapport de la commune et
-informe celle-ci des conclusions de son évaluation.
+Le canton évalue les résultats présentés dans le rapport de la commune et informe celle-ci des conclusions de son évaluation.
 2
 
 Il peut proposer des mesures visant à améliorer la qualité. Au surplus, l’article
@@ -1484,8 +1344,7 @@ des tâches.
 Art. 52 *
 Conseil et assurance de la qualité *
 1
-Les inspections scolaires régionales conseillent les communes et sont
-responsables de l’assurance de la qualité.
+Les inspections scolaires régionales conseillent les communes et sont responsables de l’assurance de la qualité.
 Art. 52a * Surveillance cantonale
 1
 Les inspections scolaires régionales assurent la surveillance cantonale des
@@ -1497,9 +1356,8 @@ Au surplus, les articles 85 à 91 de la loi du 16 mars 1998 sur les communes
 Art. 53
 Exécution *
 1
-Le service compétent de la Direction de l’instruction publique assure
-l’exécution de la législation sur l’école obligatoire, pour autant que la présente
-loi n’en dispose pas autrement. *
+Le service compétent de la Direction de l’instruction publique assure l’exécution de la législation sur l’école obligatoire, pour autant que la présente loi n’en
+dispose pas autrement. *
 Art. 54
 Communication et organe de publication officiel *
 1
@@ -1511,35 +1369,34 @@ offres de soutien cantonales. *
 Il peut éditer un organe de publication officiel pour le système de formation.
 Le Conseil-exécutif est compétent pour autoriser les dépenses nécessaires au
 financement de l’organe de publication officiel. *
-
-1)
-
-RSB 170.11
-
-432.210
 Art. 55 *
 
-26
 1)
+2)
+
+2)
+
+RSB 170.11
+Les articles 55 et 55a de la modification du 16 juin 1997 de la loi du 19 mars 1992 sur l’école
+obligatoire (ROB 97-137) n’entreront jamais en vigueur puisqu’ils sont abrogés par la présente
+loi.
+
+432.210
+
+26
 
 Art. 56
 Expériences pédagogiques
 1
-La Direction de l'instruction publique peut autoriser ou mettre en uvre des
-expériences pédagogiques destinées notamment à expérimenter de nouveaux
+La Direction de l'instruction publique peut autoriser ou mettre en uvre des expériences pédagogiques destinées notamment à expérimenter de nouveaux
 moyens d'enseignement, de nouvelles méthodes, de nouvelles disciplines ou
 de nouvelles structures scolaires.
 2
 
-Le canton prend à sa charge les frais supplémentaires engendrés par les
-expériences pédagogiques mises en œuvre par la Direction de l'instruction
-publique. Par ailleurs, il alloue des subventions pour les frais supplémentaires
-occasionnés par la réalisation d'expériences pédagogiques autorisées.
+Le canton prend à sa charge les frais supplémentaires engendrés par les expériences pédagogiques mises en œuvre par la Direction de l'instruction publique. Par ailleurs, il alloue des subventions pour les frais supplémentaires occasionnés par la réalisation d'expériences pédagogiques autorisées.
 3
 
-Le Conseil-exécutif statue définitivement sur la prise en charge des frais
-supplémentaires dans les limites du budget, sous réserve des compétences
-financières attribuées à la Direction de l'instruction publique.
+Le Conseil-exécutif statue définitivement sur la prise en charge des frais supplémentaires dans les limites du budget, sous réserve des compétences financières attribuées à la Direction de l'instruction publique.
 4
 
 La Direction de l'instruction publique suit les expériences pédagogiques et en
@@ -1549,58 +1406,40 @@ La Direction de l'instruction publique suit les expériences pédagogiques et en
 11.1 Collaboration avec des tiers
 Art. 57
 1
-Le canton peut adhérer à des conventions intercantonales contribuant à
-l'harmonisation des conditions de formation et collaborer à cette fin avec des
-institutions privées ou publiques.
+Le canton peut adhérer à des conventions intercantonales contribuant à l'harmonisation des conditions de formation et collaborer à cette fin avec des institutions privées ou publiques.
 2
 
 Dans l'intérêt de la collaboration intercantonale, le Conseil-exécutif peut, par
-voie d'ordonnance, prévoir pour la partie francophone du canton des
-dérogations aux dispositions de la présente loi. *
+voie d'ordonnance, prévoir pour la partie francophone du canton des dérogations aux dispositions de la présente loi. *
 
 11.2 Fréquentation scolaire intercantonale *
 Art. 58
 Principes *
 1
-La fréquentation scolaire intercantonale est régie par les conventions
-intercantonales et à titre complémentaire par les dispositions ci-après. *
+La fréquentation scolaire intercantonale est régie par les conventions intercantonales et à titre complémentaire par les dispositions ci-après. *
+2
 
-1)
-
-Les articles 55 et 55a de la modification du 16 juin 1997 de la loi du 19 mars 1992 sur l’école
-obligatoire (ROB 97-137) n’entreront jamais en vigueur puisqu’ils sont abrogés par la présente
-loi.
+Le service compétent de la Direction de l’instruction publique peut, pour de
+justes motifs, autoriser la fréquentation d’un établissement de la scolarité obligatoire situé dans un autre canton et émettre une garantie de prise en charge
+pour les contributions aux écolages demandées. *
 
 27
 
 432.210
 
-2
-
-Le service compétent de la Direction de l’instruction publique peut, pour de
-justes motifs, autoriser la fréquentation d’un établissement de la scolarité
-obligatoire situé dans un autre canton et émettre une garantie de prise en
-charge pour les contributions aux écolages demandées. *
 3
 
-Il peut autoriser des élèves ayant leur domicile civil en dehors du canton à
-fréquenter un établissement de la scolarité obligatoire dans la limite des places
-disponibles s’il est établi que le canton de domicile prend en charge les
-contributions aux écolages. L’alinéa 4 est réservé. *
+Il peut autoriser des élèves ayant leur domicile civil en dehors du canton à fréquenter un établissement de la scolarité obligatoire dans la limite des places
+disponibles s’il est établi que le canton de domicile prend en charge les contributions aux écolages. L’alinéa 4 est réservé. *
 4
 
 La fréquentation d’un établissement de la scolarité obligatoire par des enfants
-placés qui résident dans le canton de Berne en raison de mesures de
-protection de l’enfant ne nécessite pas d’autorisation ni de versement de
-contributions aux écolages. *
+placés qui résident dans le canton de Berne en raison de mesures de protection de l’enfant ne nécessite pas d’autorisation ni de versement de contributions aux écolages. *
 5
 
-Le montant des contributions aux écolages pour les élèves ayant leur
-domicile civil en dehors du canton de Berne est conforme aux tarifs fixés dans
-la Convention scolaire régionale du 23 novembre 2007 concernant l’accueil
-réciproque d’élèves et le versement de contributions (CSR 2009) 1). Il peut être
-réduit pour correspondre au montant que le canton de domicile demande de
-son côté pour accueillir dans ses établissements les élèves bernois. *
+Le montant des contributions aux écolages pour les élèves ayant leur domicile civil en dehors du canton de Berne est conforme aux tarifs fixés dans la
+Convention scolaire régionale du 23 novembre 2007 concernant l’accueil réciproque d’élèves et le versement de contributions (CSR 2009) 1). Il peut être réduit pour correspondre au montant que le canton de domicile demande de son
+côté pour accueillir dans ses établissements les élèves bernois. *
 6
 
 La répartition à l’intérieur du canton des écolages versés et perçus est régie
@@ -1626,20 +1465,20 @@ scolaire soumet régulièrement les élèves, les enseignants et enseignantes et
 personnel à un examen médical destiné à contrôler leur état de santé. *
 2
 
+Le Conseil-exécutif fixe les dispositions de détail par ordonnance.
+
+Art. 60
+Service dentaire scolaire
+1
+Le service dentaire scolaire a pour but de prévenir la détérioration de la dentition et d'en assurer le traitement à des coûts avantageux. *
 1)
 
-Le Conseil-exécutif fixe les dispositions de détail par ordonnance.
 RSB 439.14
 
 432.210
 
 28
 
-Art. 60
-Service dentaire scolaire
-1
-Le service dentaire scolaire a pour but de prévenir la détérioration de la
-dentition et d'en assurer le traitement à des coûts avantageux. *
 2
 
 Les communes organisent le service dentaire scolaire des écoles publiques
@@ -1669,19 +1508,15 @@ La Direction de l'instruction publique édicte des recommandations. *
 
 Art. 61
 
-Services psychologiques pour enfants et service de
-pédopsychiatrie
+Services psychologiques pour enfants et service de pédopsychiatrie
 1
 La création et la gestion des services psychologiques régionaux pour enfants
 et du service de pédopsychiatrie incombent au canton.
 2
 
-Les services psychologiques pour enfants pourvoient aux besoins qui
-relèvent des domaines de la psychologie de l’enfant et de l’adolescent et de la
+Les services psychologiques pour enfants pourvoient aux besoins qui relèvent des domaines de la psychologie de l’enfant et de l’adolescent et de la
 psychologie scolaire à l’école obligatoire, dans les écoles professionnelles et
-dans les écoles moyennes. Ils encouragent toutes les mesures visant à
-améliorer les conditions d’éducation, de scolarisation et de développement de
-l’enfant. *
+dans les écoles moyennes. Ils encouragent toutes les mesures visant à améliorer les conditions d’éducation, de scolarisation et de développement de l’enfant. *
 3
 
 Le service de pédopsychiatrie fournit ses prestations en complément à celles
@@ -1692,46 +1527,38 @@ Les services psychologiques pour enfants et le service de pédopsychiatrie
 épaulent, par des conseils et des instructions, les parents, les familles, le corps
 enseignant, d'autres personnes assumant des tâches éducatives, les autorités
 et les institutions. *
-
-29
-
-432.210
-
 5
 
-Les consultations, les examens et les traitements des services
-psychologiques pour enfants et du service de pédopsychiatrie sont gratuits
-pour les parents. Les franchises usuelles ou celles éventuellement convenues
-entre les parents et les caisses maladie sont exceptées. *
+Les consultations, les examens et les traitements des services psychologiques pour enfants et du service de pédopsychiatrie sont gratuits pour les parents. Les franchises usuelles ou celles éventuellement convenues entre les
+parents et les caisses maladie sont exceptées. *
+
+29
 6
+
+432.210
 
 …*
 
 7
 
-Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance, en
-particulier *
+Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance, en particulier *
 a
 b
 c
 d*
 
-les tâches, l'organisation et la collaboration entre les services
-psychologiques pour enfants et le service de pédopsychiatrie,
+les tâches, l'organisation et la collaboration entre les services psychologiques pour enfants et le service de pédopsychiatrie,
 la formation et la remise des diplômes des conseillers et des conseillères
 d'éducation,
-les conditions d'engagement des conseillers et des conseillères
-d'éducation.
+les conditions d'engagement des conseillers et des conseillères d'éducation.
 …
 
 Art. 61a * Exemption de l’obligation de dénoncer *
 1
 Lorsque le bien de l’enfant l’exige, les services de santé et les services de
 conseil ainsi que le corps enseignant et ses autorités de surveillance sont
-exemptés de l’obligation de dénoncer à l’autorité de poursuite pénale
-compétente les crimes poursuivis d’office conformément à l’article 48 de la loi
-du 11 juin 2009 portant introduction du code de procédure civile, du code de
-procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
+exemptés de l’obligation de dénoncer à l’autorité de poursuite pénale compétente les crimes poursuivis d’office conformément à l’article 48 de la loi du 11
+juin 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
 (LiCPM)1). *
 
 11.4 Actions de formation périscolaires
@@ -1749,6 +1576,12 @@ Il peut prendre à sa charge tout ou partie des droits d'auteur dus par les
 Il favorise en particulier la fréquentation d'écoles francophones par des élèves
 germanophones et vice-versa. *
 
+11.5 Ecoles suisses à l'étranger
+Art. 63
+1
+Le canton peut seconder les écoles suisses à l'étranger qu'il patronne en leur
+allouant des subventions ou en leur prodiguant une assistance.
+
 1)
 
 RSB 271.1
@@ -1756,12 +1589,6 @@ RSB 271.1
 432.210
 
 30
-
-11.5 Ecoles suisses à l'étranger
-Art. 63
-1
-Le canton peut seconder les écoles suisses à l'étranger qu'il patronne en leur
-allouant des subventions ou en leur prodiguant une assistance.
 
 12 Enseignement privé
 12.1 Principe
@@ -1785,40 +1612,34 @@ b*
 
 qu’elle accomplit la mission définie à l’article 2 ou à l’article 2a;
 que les personnes qui dispensent l’enseignement sont guidées dans leur
-travail et contrôlées par des personnes dotées des qualifications
-pédagogiques requises;
+travail et contrôlées par des personnes dotées des qualifications pédagogiques requises;
 c * qu’elle dispose d’équipements suffisants;
-d * qu’elle transmet les contenus et atteint les objectifs d’enseignement
-assignés aux classes d’école enfantine, aux classes primaires ou aux
-classes générales publiques dans les niveaux d’enseignement
-correspondants et
+d * qu’elle transmet les contenus et atteint les objectifs d’enseignement assignés aux classes d’école enfantine, aux classes primaires ou aux classes
+générales publiques dans les niveaux d’enseignement correspondants et
 e * que la langue d’enseignement est déterminée, sous réserve de l’alinéa 2,
 en fonction de la langue officielle de la région concernée.
 2
-L’école privée peut être autorisée à dispenser dans certaines disciplines
-l’enseignement dans une autre langue si elle garantit que les personnes qui
-enseignent ont les qualifications requises. *
-
-31
-
-432.210
-
+L’école privée peut être autorisée à dispenser dans certaines disciplines l’enseignement dans une autre langue si elle garantit que les personnes qui enseignent ont les qualifications requises. *
 Art. 66a *
 
-Conditions requises pour l’octroi d’une autorisation aux écoles
-privées spéciales
+Conditions requises pour l’octroi d’une autorisation aux écoles privées spéciales
 1
-Toute école privée à vocation internationale qui accueille des enfants dont
-l’intégration ne s’impose pas se voit octroyer une autorisation si l’école garantit
+Toute école privée à vocation internationale qui accueille des enfants dont l’intégration ne s’impose pas se voit octroyer une autorisation si l’école garantit
 a*
 b
 c
-d
 
 qu’elle accomplit la mission définie à l’article 2 ou à l’article 2a;
 que la responsabilité de l’enseignement est assumée par des personnes
 dotées des qualifications pédagogiques requises;
 qu’elle dispose d’équipements suffisants et
+
+31
+
+432.210
+
+d
+
 que les contenus et les objectifs d’enseignement permettent aux élèves
 d’accéder aux filières de formation publiques d’Etats tiers.
 
@@ -1834,14 +1655,10 @@ respect des conditions d’autorisation requises.
 
 Elles sont tenues de donner tous les renseignements nécessaires à l’autorité
 de surveillance, de lui donner accès aux dossiers ainsi qu’aux équipements
-scolaires et de la soutenir dans tous les domaines, pour autant que ces
-mesures soient nécessaires à l’exercice de sa surveillance. Elles ne peuvent
-invoquer aucune obligation légale de garder le secret vis-à-vis de l’autorité de
-surveillance.
+scolaires et de la soutenir dans tous les domaines, pour autant que ces mesures soient nécessaires à l’exercice de sa surveillance. Elles ne peuvent invoquer aucune obligation légale de garder le secret vis-à-vis de l’autorité de surveillance.
 4
 
-Si les conditions d’autorisation ne sont pas remplies ou si l’obligation de
-renseigner ou de communiquer n’est pas respectée, la Direction de l’instruction
+Si les conditions d’autorisation ne sont pas remplies ou si l’obligation de ren seigner ou de communiquer n’est pas respectée, la Direction de l’instruction
 publique révoque l’autorisation.
 Art. 67
 Subventions
@@ -1850,8 +1667,7 @@ Le canton peut allouer des subventions aux écoles privées, pour autant que
 celles-ci *
 a*
 
-admettent les élèves sans les exclure notamment en raison de leur
-origine culturelle ou religieuse;
+admettent les élèves sans les exclure notamment en raison de leur origine culturelle ou religieuse;
 b * ne soient pas axées sur le profit;
 c * appliquent les prescriptions à respecter en termes de qualité et
 d * remplissent les conditions énoncées à l’alinéa 2.
@@ -1861,14 +1677,7 @@ a*
 
 qui renforcent de manière décisive l’attractivité du canton comme lieu
 d’implantation d’entreprises internationales ou
-
-432.210
-
-32
-
-b*
-
-qui ont une taille appropriée et sont établies depuis longtemps, et peuvent
+b * qui ont une taille appropriée et sont établies depuis longtemps, et peuvent
 ainsi justifier d’une demande durable.
 3
 Les subventions sont des aides financières au sens de la législation sur les
@@ -1878,11 +1687,15 @@ subventions cantonales. *
 Les subventions sont versées sous la forme de forfaits par élève et ne
 peuvent dépasser 20 pour cent des frais correspondants applicables aux
 écoles publiques. *
+
+432.210
+
+32
+
 5
 
-Le Conseil-exécutif est seul compétent pour autoriser l’octroi des
-subventions, sous réserve des compétences de la Direction de l’instruction
-publique en matière d’autorisation de dépenses. *
+Le Conseil-exécutif est seul compétent pour autoriser l’octroi des subventions, sous réserve des compétences de la Direction de l’instruction publique
+en matière d’autorisation de dépenses. *
 Art. 67a * Contrats de prestations
 1
 Le service compétent de la Direction de l’instruction publique conclut des
@@ -1890,15 +1703,12 @@ contrats de prestations avec les écoles privées ayant droit à des subventions
 2
 
 Les contrats de prestations règlent les prestations à fournir, les prescriptions
-à respecter en termes de qualité, ainsi que les rapports à établir et le
-controlling.
+à respecter en termes de qualité, ainsi que les rapports à établir et le controlling.
 Art. 68
 Contrôle de la présence de l'élève
 1
-La présence de l'élève est contrôlée, à l'école privée comme à l'école
-publique, par la direction de l'école. Elle signale à la commission scolaire
-compétente les absences inexcusées et répréhensibles. Au surplus, les articles
-32 et 33 s'appliquent à l'école privée.
+La présence de l'élève est contrôlée, à l'école privée comme à l'école publique, par la direction de l'école. Elle signale à la commission scolaire compétente les absences inexcusées et répréhensibles. Au surplus, les articles 32 et
+33 s'appliquent à l'école privée.
 Art. 69
 Admission et renvoi
 1
@@ -1914,13 +1724,7 @@ l'obligation scolaire en avise la commission scolaire compétente par écrit dan
 un délai d'une semaine. *
 3
 
-Le propriétaire de l'école privée répond de toute violation des présentes
-dispositions.
-
-33
-
-432.210
-
+Le propriétaire de l'école privée répond de toute violation des présentes dispositions.
 Art. 70
 Exploitation et fréquentation d'une école non autorisée
 1
@@ -1931,6 +1735,10 @@ amende de 40'000 francs au plus. *
 Les parents qui envoient fautivement leur enfant dans une classe ou une
 école dont la gestion n'a pas été autorisée, sont passibles des peines fixées
 aux articles 32 et 33.
+
+33
+
+432.210
 
 12.3 Instruction privée
 Art. 71 *
@@ -1947,14 +1755,11 @@ b
 
 que la mission définie à l’article 2 ou à l’article 2a est accomplie;
 que les personnes qui dispensent l’enseignement sont guidées dans leur
-travail par des personnes dotées des qualifications pédagogiques
-requises;
+travail par des personnes dotées des qualifications pédagogiques requises;
 c
 qu’ils disposent d’équipements suffisants;
 d * que les contenus et les objectifs d’enseignement assignés aux classes
-d’école enfantine, aux classes primaires ou aux classes générales
-publiques dans les niveaux d’enseignement correspondants sont
-respectivement transmis et atteints et
+d’école enfantine, aux classes primaires ou aux classes générales publiques dans les niveaux d’enseignement correspondants sont respectivement transmis et atteints et
 e
 que la langue d’enseignement est déterminée, sous réserve de l’alinéa 2,
 en fonction de la langue officielle de la région concernée.
@@ -1967,10 +1772,6 @@ Art. 71b * Surveillance et révocation de l’autorisation
 L’article 66b s’applique par analogie à la surveillance de l’instruction privée et
 à la révocation de l’autorisation.
 
-432.210
-
-34
-
 13 Voies de droit et protection des données *
 Art. 72
 Voies de droit *
@@ -1981,8 +1782,12 @@ loi. *
 2
 
 La Direction de l’instruction publique statue sur les recours formés contre les
-décisions et les décisions sur recours émanant des inspections scolaires
-régionales. *
+décisions et les décisions sur recours émanant des inspections scolaires régionales. *
+
+432.210
+
+34
+
 3
 
 L'inspection scolaire tranche sans retard les recours concernant le passage
@@ -1993,41 +1798,31 @@ Un recours formé contre des notes de bulletin ou le résultat d’un examen ne
 peut invoquer qu’une violation du droit. *
 5
 
-Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction
-administratives (LPJA)1) est applicable. *
+Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1) est applicable. *
 Art. 73 *
 Protection des données
 1
-En vue de garantir la qualité des décisions d’orientation, les notes du bulletin
-des élèves peuvent être communiquées à la fin du premier semestre du degré
-secondaire I aux directions d’école dont ils sont issus. *
+Le traitement et la communication des données personnelles d’élèves sont
+régis par la législation sur la protection des données. *
 2
 
-La communication de données est régie par la législation sur la protection des
-données.
+De plus, les personnes chargées de l’exécution de la présente loi peuvent se
+communiquer au cas par cas les données d’élèves, y compris les données particulièrement dignes de protection, qui sont impérativement nécessaires pour
+l’accomplissement des différentes tâches légales. Les obligations particulières
+de garder le secret sont réservées. *
 3
 
-De plus, les services de santé et de conseil, les membres du corps
-enseignant, les autres membres du personnel d’encadrement, les directions
-d’école, les commissions scolaires et les autorités de surveillance cantonales
-peuvent d’eux-mêmes communiquer, au cas par cas, des données
-personnelles, y compris des données particulièrement dignes de protection sur
-les élèves, si le ou la destinataire exerce une des fonctions mentionnées dans
-le cadre de l’article 2 et que les données lui soient absolument nécessaires
-pour l’accomplissement de sa tâche légale. Les obligations particulières de
-garder le secret sont réservées.
+De plus, les personnes chargées de l’exécution de la présente loi peuvent
+communiquer les données d’élèves, y compris les données particulièrement
+dignes de protection, aux autorités des écoles dont sont issus les élèves ou de
+celles qui les accueillent, si la communication des données contribue à l’assurance-qualité des décisions d’orientation. *
 4
 
+Le traitement et la communication de données dans le cadre de la collaboration interinstitutionnelle (CII) sont régis par la législation cantonale sur le marché du travail. *
+5
+
 Le Conseil-exécutif règle par voie d’ordonnance le traitement des données
-personnelles qui ne sont pas particulièrement dignes de protection.
-
-1)
-
-RSB 155.21
-
-35
-
-432.210
+personnelles qui ne sont pas particulièrement dignes de protection. *
 
 14 Dispositions transitoires et finales
 Art. 74
@@ -2036,12 +1831,17 @@ Exécution
 Le Conseil-exécutif arrête les dispositions d'exécution nécessaires.
 2
 
-Il peut déléguer à la Direction de l’instruction publique tout ou partie des
-compétences qui lui sont attribuées par l’article 12, alinéas 1 et 2, l’article 12a,
-alinéa 2, l’article 17, alinéa 3, l’article 25, alinéa 3, l’article 26, alinéas 3 et 4,
-l’article 27, alinéa 6, l’article 46, alinéa 4, l’article 46a, alinéa 3, l’article 47,
-alinéas 3 et 4, l’article 49a, alinéa 6, l’article 49f, alinéa 1, l’article 54, alinéa 2
-ainsi que l’article 61, alinéa 7. *
+Il peut déléguer à la Direction de l’instruction publique tout ou partie des com pétences qui lui sont attribuées par l’article 12, alinéas 1 et 2, l’article 12a, alinéa 2, l’article 17, alinéa 3, l’article 25, alinéa 3, l’article 26, alinéas 3 et 4, l’article 27, alinéa 6, l’article 46, alinéa 4, l’article 46a, alinéa 3, l’article 47, alinéas
+3 et 4, l’article 49a, alinéa 6, l’article 49f, alinéa 1, l’article 54, alinéa 2 ainsi que
+l’article 61, alinéa 7. *
+1)
+
+RSB 155.21
+
+35
+
+432.210
+
 Art. 75
 Dispositions transitoires
 1
@@ -2049,38 +1849,20 @@ Le Conseil-exécutif édicte les dispositions transitoires nécessaires, qui se
 fondent entre autres sur les principes suivants:
 a*
 
-b*
-
-c*
-
 Les titulaires d'un brevet d'enseignement primaire délivré par le canton de
-Berne ou d'un certificat d'éligibilité permettant d'enseigner à l'école
-primaire peuvent être engagés pour une durée indéterminée dans les
+Berne ou d'un certificat d'éligibilité permettant d'enseigner à l'école primaire peuvent être engagés pour une durée indéterminée dans les
 classes primaires et dans les classes générales. Les titulaires d'un brevet
-d'enseignement secondaire délivré par le canton de Berne ou d'un titre
-reconnu équivalent peuvent être engagés pour une durée indéterminée
-dans les classes secondaires, dans les classes générales et dans les
-cinquième et sixième années primaires.
-Les enseignants et enseignantes qui étaient nommés définitivement dans
+d'enseignement secondaire délivré par le canton de Berne ou d'un titre reconnu équivalent peuvent être engagés pour une durée indéterminée
+dans les classes secondaires, dans les classes générales et dans les cinquième et sixième années primaires.
+b * Les enseignants et enseignantes qui étaient nommés définitivement dans
 un type d'école de la scolarité obligatoire peuvent exceptionnellement être
 engagés pour une durée indéterminée dans un autre type d'école de la
-scolarité obligatoire, auquel cas les deux postes réunis ne doivent pas
-représenter un degré d'occupation de plus de 100 pour cent. Leur
-traitement est régi par les dispositions fixées aux lettres d et e.
-Les titulaires d'un brevet d'enseignement primaire ou d'un brevet
-d'enseignement secondaire délivrés par le canton de Berne peuvent être
-engagés pour une durée indéterminée dans les classes qui réunissent
-des élèves d'école générale et des élèves d'école secondaire.
-Exceptionnellement, la Direction de l'instruction publique peut autoriser
-des personnes au bénéfice d'un autre diplôme ou brevet d'enseignement
-à être engagées pour une durée indéterminée.
-
-432.210
-
-36
-
+scolarité obligatoire, auquel cas les deux postes réunis ne doivent pas représenter un degré d'occupation de plus de 100 pour cent. Leur traitement
+est régi par les dispositions fixées aux lettres d et e.
+c * Les titulaires d'un brevet d'enseignement primaire ou d'un brevet d'enseignement secondaire délivrés par le canton de Berne peuvent être engagés pour une durée indéterminée dans les classes qui réunissent des
+élèves d'école générale et des élèves d'école secondaire. Exceptionnellement, la Direction de l'instruction publique peut autoriser des personnes
+au bénéfice d'un autre diplôme ou brevet d'enseignement à être engagées pour une durée indéterminée.
 d
-
 Les traitements sont régis par les dispositions applicables en la matière.
 Si l'enseignement relève de l'article 46, 3 e alinéa, c'est-à-dire si les élèves
 d'école générale et les élèves d'école secondaire sont réunis dans une
@@ -2089,12 +1871,16 @@ de l'enseignant ou de l'enseignante.
 e* …
 2
 Les commissions d'école secondaire font le nécessaire, en concertation avec
-les commissions d'école primaire concernées, pour que les enseignants et
-enseignantes qui ne peuvent plus exercer leur activité dans une école
-secondaire puissent continuer à enseigner dans une autre école. Dans les cas
-de rigueur, la Direction de l'instruction publique prend les mesures de nature à
-assurer une activité professionnelle aux enseignants et enseignantes qui ne
-peuvent plus enseigner.
+les commissions d'école primaire concernées, pour que les enseignants et enseignantes qui ne peuvent plus exercer leur activité dans une école secondaire
+puissent continuer à enseigner dans une autre école. Dans les cas de rigueur,
+la Direction de l'instruction publique prend les mesures de nature à assurer une
+activité professionnelle aux enseignants et enseignantes qui ne peuvent plus
+enseigner.
+
+432.210
+
+36
+
 Art. 76
 Modification de textes législatifs
 1
@@ -2114,8 +1900,7 @@ Les textes législatifs ci-après sont abrogés:
 3.
 4.
 
-loi du 24 juin 1856 sur l'organisation de l'instruction publique dans le
-canton de Berne;
+loi du 24 juin 1856 sur l'organisation de l'instruction publique dans le canton de Berne;
 loi du 2 décembre 1951 sur l'école primaire;
 décret du 16 novembre 1971 sur les contributions aux frais d'instruction
 d'enfants placés dans des foyers ou dans des établissements hospitaliers
@@ -2126,12 +1911,17 @@ particulières dans les cinquième et sixième années de l'école primaire.
 Art. 78
 Entrée en vigueur
 1
-La date d'entrée en vigueur de la présente loi sera fixée par le Conseilexécutif. Au besoin, la loi entrera en vigueur par étapes.
+La date d'entrée en vigueur de la présente loi sera fixée par le Conseil-exécu tif. Au besoin, la loi entrera en vigueur par étapes.
 2
 
-Si la loi entre en vigueur par étapes, le Conseil-exécutif précisera, dans
-l'arrêté fixant la date d'entrée en application, quels articles de la loi sur l'école
-primaire et de la loi sur les écoles moyennes sont abrogés.
+Si la loi entre en vigueur par étapes, le Conseil-exécutif précisera, dans l'arrêté fixant la date d'entrée en application, quels articles de la loi sur l'école primaire et de la loi sur les écoles moyennes sont abrogés.
+
+T1 Disposition transitoire de la modification du 05.09.2001 *
+Art. T1-1 *
+1
+Pour les demandes de subventions qui ont été déposées avant l'abrogation
+du décret sur les constructions scolaires, le montant de la subvention est calculé selon les dispositions légales qui ont été abrogées.
+
 1)
 2)
 
@@ -2142,97 +1932,69 @@ Abrogée par la modification du 21.3.2012 sur l'école obligatoire (LEO); RSB 43
 
 432.210
 
-T1 Disposition transitoire de la modification du 05.09.2001 *
-Art. T1-1 *
-1
-Pour les demandes de subventions qui ont été déposées avant l'abrogation
-du décret sur les constructions scolaires, le montant de la subvention est
-calculé selon les dispositions légales qui ont été abrogées.
-
 T2 Dispositions transitoires de la modification du 29.01.2008 *
 Art. T2-1 *
 1
 La période de fonction des membres de la commission scolaire de l'Ecole
-cantonale de langue française prend fin le 31 juillet 2008. La Direction de
-l'instruction publique nomme pour la première fois au 1 er août 2008 la
-commission scolaire au sens de la présente modification.Les élèves qui, au 31
-juillet 2008, fréquentent l'Ecole cantonale de langue française, peuvent
-continuer de la fréquenter.
+cantonale de langue française prend fin le 31 juillet 2008. La Direction de l'instruction publique nomme pour la première fois au 1 er août 2008 la commission
+scolaire au sens de la présente modification.Les élèves qui, au 31 juillet 2008,
+fréquentent l'Ecole cantonale de langue française, peuvent continuer de la fréquenter.
 2
 
 La Direction de l'instruction publique fixe pour la première fois les dates des
 vacances pour l'année scolaire 2010/2011.
 3
 
-Les communes instituent les horaires blocs au sens de la présente
-modification d'ici au 1er août 2009.
+Les communes instituent les horaires blocs au sens de la présente modification d'ici au 1er août 2009.
 4
 
 Les communes adaptent leurs dispositions à la présente modification d'ici au
 1er août 2010 au plus tard, sous réserve du alinéa 5.
+5
+
+Les communes peuvent instituer des modules d'école à journée continue au
+sens de la législation sur l'école obligatoire dès l'entrée en vigueur de la présente modification. Les communes instituent les modules d'école à journée
+continue au sens de la législation sur l'école obligatoire au plus tard à partir du
+1er août 2010. Les communes qui, lors de l'entrée en vigueur de la présente
+modification, gèrent une école à journée continue, une cantine ou une école
+gardienne à temps complet en vertu des dispositions de la législation sur l'aide
+sociale instaurent des modules d'école à journée continue au sens de la législation sur l'école obligatoire au début d'une année scolaire, mais au plus tôt au
+1er août 2009. Les autorisations délivrées par la Direction de la santé publique
+et de la prévoyance sociale et valables à la date d'entrée en vigueur de la présente modification ne peuvent être dénoncées que pour la fin d'une année scolaire. La dénonciation doit être annoncée six mois à l'avance à la Direction de
+la santé publique et de la prévoyance sociale. Les autorisations non dénoncées arrivent à échéance le 31 juillet 2010. L'ouverture ou l'extension d'écoles
+à journée continue, de cantines ou d'écoles gardiennes à temps complet en
+vertu de la législation sur l'aide sociale n'est plus autorisée dès l'entrée en vigueur de la présente modification.
+6
+
+Les écoles privées au bénéfice d'une autorisation selon l'ancien droit présentent d'ici au 31 juillet 2009 une demande d'autorisation au sens de la présente modification. Les subventions ne peuvent être versées qu'à partir du 1 er
+août 2009 et seulement aux écoles privées autorisées au sens de la présente
+modification.
 
 432.210
 
 38
 
-5
-
-Les communes peuvent instituer des modules d'école à journée continue au
-sens de la législation sur l'école obligatoire dès l'entrée en vigueur de la
-présente modification. Les communes instituent les modules d'école à journée
-continue au sens de la législation sur l'école obligatoire au plus tard à partir du
-1er août 2010. Les communes qui, lors de l'entrée en vigueur de la présente
-modification, gèrent une école à journée continue, une cantine ou une école
-gardienne à temps complet en vertu des dispositions de la législation sur l'aide
-sociale instaurent des modules d'école à journée continue au sens de la
-législation sur l'école obligatoire au début d'une année scolaire, mais au plus
-tôt au 1er août 2009. Les autorisations délivrées par la Direction de la santé
-publique et de la prévoyance sociale et valables à la date d'entrée en vigueur
-de la présente modification ne peuvent être dénoncées que pour la fin d'une
-année scolaire. La dénonciation doit être annoncée six mois à l'avance à la
-Direction de la santé publique et de la prévoyance sociale. Les autorisations
-non dénoncées arrivent à échéance le 31 juillet 2010. L'ouverture ou
-l'extension d'écoles à journée continue, de cantines ou d'écoles gardiennes à
-temps complet en vertu de la législation sur l'aide sociale n'est plus autorisée
-dès l'entrée en vigueur de la présente modification.
-6
-
-Les écoles privées au bénéfice d'une autorisation selon l'ancien droit
-présentent d'ici au 31 juillet 2009 une demande d'autorisation au sens de la
-présente modification. Les subventions ne peuvent être versées qu'à partir du
-1er août 2009 et seulement aux écoles privées autorisées au sens de la
-présente modification.
 7
 
 Les procédures pendantes sont réglées par l'autorité compétente en vertu de
 l'ancien droit. Les voies de recours obéissent à la présente modification.
 8
 
-Il est possible de former un recours administratif contre les décisions sur
-recours rendues par les inspections scolaires régionales avant le 1 er janvier
-2009 auprès du Conseil-exécutif, pour autant qu'un recours de droit
-administratif auprès du Tribunal administratif ne soit pas admis.
+Il est possible de former un recours administratif contre les décisions sur recours rendues par les inspections scolaires régionales avant le 1 er janvier 2009
+auprès du Conseil-exécutif, pour autant qu'un recours de droit administratif auprès du Tribunal administratif ne soit pas admis.
 
 T3 Dispositions transitoires de la modification du 21.03.2012 *
 Art. T3-1 *
 1
 Les communes sont tenues de proposer l'école enfantine de deux ans à partir
 de l'entrée en vigueur de la présente modification.
-
-39
-
-432.210
-
 2
 
-Les 1er août 2013 et 2014, les enfants ayant atteint l'âge de quatre ans
-révolus avant le 1er mai de l'année considérée entrent à l'école enfantine. Les
-enfants ayant atteint l'âge de quatre ans révolus avant le 31 juillet peuvent
-entrer à l'école enfantine si la commune prévoit cette possibilité.
+Les 1er août 2013 et 2014, les enfants ayant atteint l'âge de quatre ans révolus avant le 1er mai de l'année considérée entrent à l'école enfantine. Les enfants ayant atteint l'âge de quatre ans révolus avant le 31 juillet peuvent entrer
+à l'école enfantine si la commune prévoit cette possibilité.
 3
 
-Les écoles privées doivent obtenir d'ici au 31 juillet 2014 l'autorisation de
-gérer une école enfantine au sens de la présente modification.
+Les écoles privées doivent obtenir d'ici au 31 juillet 2014 l'autorisation de gérer une école enfantine au sens de la présente modification.
 
 Berne, le 19 mars 1992
 
@@ -2240,12 +2002,15 @@ Au nom du Grand Conseil,
 le président: Suter
 le chancelier: Nuspliger
 
+39
+
+432.210
+
 ACE n° 1940 du 19 mai 1993:
 1. La loi du 19 mars 1992 sur l'école obligatoire (LEO) entrera en vigueur
 comme suit:
-a le 1er août 1993: les articles 45, 50, 51 et 75; les communes adaptent le
-fonctionnement de l'école aux dispositions de la LEO dans leur règlement,
-avant le 1er août 1996;
+a le 1er août 1993: les articles 45, 50, 51 et 75; les communes adaptent le fonctionnement de l'école aux dispositions de la LEO dans leur règlement, avant
+le 1er août 1996;
 b le 1er août 1994: les articles 1 à 7, 12, 2e alinéa, lettres d et i, 13, 15 à 24, 26
 à 44, 47 à 49, 53 à 74; c le 1er août 1996: les articles 8 à 12, 14, 25, 46, 52, 76
 chiffre 2, 77.
@@ -2311,8 +2076,7 @@ Décision
 16.06.1997
 16.06.1997
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1993
 01.08.1994
 01.08.1994
@@ -2535,8 +2299,7 @@ Décision
 05.09.2001
 
 432.210
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.01.1998
 01.08.2001
@@ -2771,8 +2534,7 @@ Décision
 29.01.2008
 
 42
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2002
 01.01.2002
 01.01.2008
@@ -3007,8 +2769,7 @@ Décision
 29.01.2008
 
 432.210
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2008
@@ -3243,8 +3004,7 @@ Décision
 29.01.2008
 
 44
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2008
@@ -3370,8 +3130,8 @@ modifié
 introduit
 introduit
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 titre modifié
 modifié
@@ -3479,8 +3239,7 @@ Décision
 21.03.2012
 
 432.210
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2008
@@ -3715,8 +3474,7 @@ Décision
 21.03.2012
 
 46
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2013
 01.08.2013
 01.08.2013
@@ -3951,8 +3709,7 @@ Décision
 21.03.2012
 
 432.210
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2013
 01.08.2013
 01.08.2013
@@ -4141,54 +3898,54 @@ modifié
 
 432.210
 Décision
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
 
 48
-Entrée en
-vigueur
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-
 Elément
 
 Modification
 
 Référence ROB
+
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+
+Entrée en vigueur
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Art. 61 al. 2
 Art. 61 al. 6
@@ -4230,6 +3987,30 @@ introduit
 introduit
 modifié
 
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 73 al. 3
+Art. 73 al. 4
+Art. 73 al. 5
+
+modifié
+modifié
+modifié
+modifié
+introduit
+
 12-61
 12-61
 12-61
@@ -4249,6 +4030,11 @@ modifié
 12-61
 12-61
 Kindergartenoder Schuljahres
+16-068
+16-068
+16-068
+16-068
+16-068
 
 49
 
@@ -4343,8 +4129,7 @@ Art. 9 al. 3
 21.03.2012
 21.03.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.1993
 01.08.2001
 01.08.2013
@@ -4573,8 +4358,7 @@ Art. 14g
 29.01.2008
 29.01.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2013
@@ -4812,8 +4596,7 @@ Art. 27 al. 4
 21.03.2012
 21.03.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2008
@@ -5051,8 +4834,7 @@ Art. 36 al. 1
 20.01.1993
 29.01.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2002
@@ -5290,8 +5072,7 @@ Art. 49 al. 2
 05.09.2001
 16.06.1997
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2013
 01.08.1994
 01.08.1994
@@ -5529,8 +5310,7 @@ Art. 54
 29.01.2008
 21.03.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2002
 01.01.1998
 01.01.1998
@@ -5617,8 +5397,8 @@ introduit
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 introduit
 titre modifié
 modifié
@@ -5768,8 +5548,7 @@ Art. 64 al. 1
 05.09.2001
 21.03.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2013
@@ -5951,8 +5730,7 @@ Référence ROB
 21.03.2012
 21.03.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2013
 01.08.2008
@@ -6159,6 +5937,11 @@ Art. 72 al. 5
 Art. 73
 Art. 73
 Art. 73 al. 1
+Art. 73 al. 1
+Art. 73 al. 2
+Art. 73 al. 3
+Art. 73 al. 4
+Art. 73 al. 5
 Art. 74 al. 2
 Art. 74 al. 2
 Art. 74 al. 2
@@ -6180,6 +5963,11 @@ Art. T3-1
 20.01.1993
 29.01.2008
 21.03.2012
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
 16.06.1997
 05.09.2001
 29.01.2008
@@ -6197,12 +5985,16 @@ Art. T3-1
 21.03.2012
 21.03.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.1994
 01.08.2008
 01.08.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.1998
 01.01.2002
 01.08.2008
@@ -6228,6 +6020,11 @@ modifié
 abrogé
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -6249,6 +6046,11 @@ introduit
 94-47
 08-75
 12-61
+16-068
+16-068
+16-068
+16-068
+16-068
 97-137
 02-22
 08-75

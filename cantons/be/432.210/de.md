@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/115816/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/115823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.210
 
 Volksschulgesetz (VSG)
-vom 19.03.1992 (Stand 01.08.2013)
+vom 19.03.1992 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 87 der Staatsverfassung1),
@@ -1723,26 +1723,25 @@ Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (
 Art. 73 *
 Datenschutz
 1
-Zur Qualitätssicherung der Übertrittsentscheide dürfen die Zeugnisnoten der
-Schülerinnen und Schüler am Ende des ersten Semesters der Sekundarstufe I
-den Schulleitungen der vorher besuchten Schulen mitgeteilt werden. *
+Die Bearbeitung und die Bekanntgabe von Personendaten von Schülerinnen
+und Schülern richten sich nach der Datenschutzgesetzgebung. *
 2
 
-Die Datenbekanntgabe richtet sich nach der Datenschutzgesetzgebung.
-
+Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
+einander im Einzelfall Daten von Schülerinnen und Schülern, einschliesslich
+besonders schützenswerter Daten, bekannt geben, wenn diese zur Erfüllung
+der jeweiligen gesetzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben vorbehalten. *
 3
 
-Zusätzlich dürfen die Gesundheits- und Beratungsdienste, die Lehrkräfte, die
-weiteren betreuenden Mitarbeiterinnen und Mitarbeiter, die Schulleitungen, die
-Schulkommissionen und die kantonalen Aufsichtsbehörden von sich aus im
-Einzelfall Personendaten einschliesslich besonders schützenswerter Personendaten über Schülerinnen und Schüler bekannt geben, wenn der Empfänger
-ebenfalls eine der aufgeführten Funktionen im Rahmen von Artikel 2 ausübt
-und die Daten für den Empfänger zur Erfüllung seiner gesetzlichen Aufgabe
-zwingend erforderlich sind. Besondere Geheimhaltungspflichten bleiben vorbehalten.
+Zusätzlich können die mit dem Vollzug dieses Gesetzes betrauten Personen
+Daten von Schülerinnen und Schülern, einschliesslich besonders schützenswerter Daten, bekannt geben an die Behörden der abgebenden oder aufnehmenden Schulen, wenn die Bekanntgabe der Qualitätssicherung der Schullaufbahnentscheide dient. *
 4
 
+Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung. *
+5
+
 Der Regierungsrat regelt die Bearbeitung nicht besonders schützenswerter
-Personendaten durch Verordnung.
+Personendaten durch Verordnung. *
 
 14 Übergangs- und Schlussbestimmungen
 Art. 74
@@ -3042,8 +3041,8 @@ geändert
 eingefügt
 eingefügt
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 Titel geändert
 geändert
@@ -3824,6 +3823,9 @@ geändert
 12-61
 
 432.210
+
+46
+
 Beschluss
 21.03.2012
 21.03.2012
@@ -3838,7 +3840,6 @@ Beschluss
 21.03.2012
 21.03.2012
 
-46
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -3881,6 +3882,30 @@ eingefügt
 eingefügt
 geändert
 
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 73 Abs. 1
+Art. 73 Abs. 2
+Art. 73 Abs. 3
+Art. 73 Abs. 4
+Art. 73 Abs. 5
+
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
 BAG-Fundstelle
 12-61
 12-61
@@ -3894,6 +3919,11 @@ BAG-Fundstelle
 12-61
 12-61
 Kindergartenoder Schuljahres
+16-068
+16-068
+16-068
+16-068
+16-068
 
 47
 
@@ -5244,8 +5274,8 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -5664,9 +5694,9 @@ Art. 72 Abs. 5
 Art. 73
 Art. 73
 Art. 73 Abs. 1
-Art. 74 Abs. 2
-Art. 74 Abs. 2
-Art. 74 Abs. 2
+Art. 73 Abs. 1
+Art. 73 Abs. 2
+Art. 73 Abs. 3
 
 14.12.2004
 29.01.2008
@@ -5686,9 +5716,9 @@ Art. 74 Abs. 2
 20.01.1993
 29.01.2008
 21.03.2012
-16.06.1997
-05.09.2001
-29.01.2008
+19.11.2015
+19.11.2015
+19.11.2015
 
 01.01.2007
 01.08.2008
@@ -5708,9 +5738,9 @@ Art. 74 Abs. 2
 01.08.1994
 01.08.2008
 01.08.2013
-01.01.1998
-01.01.2002
-01.08.2008
+01.01.2017
+01.01.2017
+01.01.2017
 
 geändert
 geändert
@@ -5730,7 +5760,7 @@ geändert
 aufgehoben
 eingefügt
 geändert
-eingefügt
+geändert
 geändert
 geändert
 
@@ -5776,12 +5806,17 @@ Kindergartenoder Schuljahres
 94-47
 08-75
 12-61
-97-137
-02-22
-08-75
+16-068
+16-068
+16-068
 
 55
 Element
+Art. 73 Abs. 4
+Art. 73 Abs. 5
+Art. 74 Abs. 2
+Art. 74 Abs. 2
+Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 75 Abs. 1, a
@@ -5798,6 +5833,11 @@ Art. T3-1
 
 432.210
 Beschluss
+19.11.2015
+19.11.2015
+16.06.1997
+05.09.2001
+29.01.2008
 01.02.2011
 21.03.2012
 20.01.1993
@@ -5813,6 +5853,11 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.1998
+01.01.2002
+01.08.2008
 01.08.2012
 01.08.2013
 01.08.1994
@@ -5829,6 +5874,11 @@ Inkrafttreten
 
 Änderung
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5843,6 +5893,11 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+16-068
+16-068
+97-137
+02-22
+08-75
 11-105 | 12-11
 12-61
 94-47
