@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/44461/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44463/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,11 +13,13 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha chantunala da
 sustegn * (DEtLS)
-dals 08-11-2005 (versiun dals 01-01-2016)
+dals 08-11-2005 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
 chantunala da sustegn2)
 relaschadas da la regenza ils 8 da november 2005
+
+1. Prestaziuns da sustegn da la vischnanca *
 Art. 1
 Princip
 1
@@ -49,10 +51,6 @@ supplementaras renconuschids da la vischnanca cumpetenta plus ils custs per
 l'alloschi e per la dunsena en cas ch'ina dimora ordaifer è necessaria;
 h)
 custs per participar a mesiras d'integraziun.
-Art. 3 *
-Basegn fundamental
-1
-Il basegn fundamental per l'existenza importa en cas da:
 1)
 2)
 
@@ -64,6 +62,10 @@ DG 546.250
 1
 
 546.270
+Art. 3 *
+Basegn fundamental
+1
+Il basegn fundamental per l'existenza importa en cas da:
 Grondezza da la chasada
 
 pauschala per mais
@@ -148,7 +150,6 @@ fr. 10 000.–
 2
 Il mobigliar ed ils effects persunals na ston betg vegnir integrads en la calculaziun
 da la facultad.
-
 2
 
 546.270
@@ -283,6 +284,107 @@ Obligaziun d'annunzia dals servetschs socials
 Ils servetschs socials èn obligads d'annunziar directamain a la vischnanca
 cumpetenta las infurmaziuns che pudessan chaschunar ina reducziun da la
 contribuziun da sustegn da las persunas sustegnidas.
+
+2. Pauschalas globalas da la confederaziun per fugitivas e fugitivs
+renconuschids ed admess provisoricamain *
+Art. 12a *
+Utilisaziun da las pauschalas globalas
+1
+Las pauschalas globalas che la confederaziun paja al chantun per fugitivas e
+fugitivs renconuschids ed admess provisoricamain tenor l'ordinaziun d'asil 2
+concernent dumondas da finanziaziun 3) vegnan utilisadas per:
+a)
+ils custs da l'agid social da las vischnancas per fugitivas e fugitivs
+renconuschids ed admess provisoricamain;
+b)
+incumbensas surordinadas da las vischnancas en il sectur da las fugitivas e
+dals fugitivs, che vegnan exequidas tras il chantun.
+
+1)
+2)
+3)
+
+CS 0.142.112.681
+CS 0.632.31
+CS 142.312
+
+5
+
+546.270
+Art. 12b *
+Utilisaziun per ils custs da l'agid social da las vischnancas
+1
+Or da las pauschalas globalas paja il chantun a las vischnancas contribuziuns als
+custs da l'agid social per fugitivas e fugitivs renconuschids ed admess
+provisoricamain.
+2
+Las contribuziuns vegnan pauschalisadas e pajadas en moda graduada tenor la
+grondezza dal dossier. La basa per la grondezza dal dossier è il sistem d'infurmaziun
+central davart la migraziun (SIMIC).
+3
+Per la graduaziun tenor la grondezza dal dossier valan ils suandants facturs da
+valitaziun che sa drizzan tenor il basegn fundamental per ils custs da viver e tenor
+las normas per tschains da locaziun:
+Grondezza dal dossier
+
+Factur da valitaziun per persuna
+
+1 persuna
+
+1.00
+
+2 persunas
+
+0.71
+
+3 persunas
+
+0.58
+
+4 persunas
+
+0.51
+
+5 persunas
+
+0.46
+
+6 persunas
+
+0.41
+
+a partir da 7 persunas
+
+0.38
+
+Art. 12c *
+
+Utilisaziun per incumbensas surordinadas da las vischnancas en il
+sectur da las fugitivas e dals fugitivs
+1
+Or da las pauschalas globalas cuvra il chantun ils custs per incumbensas
+surordinadas da las vischnancas en il sectur da las fugitivas e dals fugitivs.
+Incumbensas surordinadas èn:
+a)
+l'assistenza e la collocaziun temporara da fugitivas e fugitivs renconuschids ed
+admess provisoricamain che vivan en las structuras da l'uffizi da migraziun e
+da dretg civil;
+b)
+l'assistenza e la collocaziun temporara da fugitivas e fugitivs renconuschids en
+il rom da la recolonisaziun duraivla (resettlement) da la confederaziun;
+c)
+l'intermediaziun d'abitaziuns per fugitivas e fugitivs renconuschids ed admess
+provisoricamain.
+Art. 12d *
+Controlla periodica
+1
+L'uffizi chantunal dal servetsch social controlla periodicamain il grad da la cuvrida
+dals custs da las contribuziuns pajadas a las vischnancas sco er las incumbensas
+surordinadas ed ils custs da talas.
+
+6
+
+546.270
 Art. 13
 Disposiziun finala e transitorica *
 1
@@ -291,13 +393,7 @@ Questas disposiziuns executivas entran en vigur il 1. da schaner 2006.
 Cas da sustegn currents vegnan liquidads a partir dal 1. d'avrigl 2016 tenor las
 disposiziuns che valan a partir dal 1. da schaner 2016. *
 
-1)
-2)
-
-CS 0.142.112.681
-CS 0.632.31
-
-5
+7
 
 546.270
 
@@ -361,6 +457,12 @@ Entrada en vigur
 15-12-2015
 15-12-2015
 15-12-2015
+24-01-2017
+24-01-2017
+24-01-2017
+24-01-2017
+24-01-2017
+24-01-2017
 
 01-01-2016
 01-01-2016
@@ -373,8 +475,14 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
-6
+8
 
 Element
 relasch
@@ -413,6 +521,12 @@ Art. 11 al. 1, b)
 Art. 11 al. 2
 Art. 13
 Art. 13 al. 2
+Titel 1.
+Titel 2.
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
 
 Modificaziun
 emprima versiun
@@ -458,6 +572,12 @@ midada
 integraziun
 midada dal titel
 midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 2015-048
 2015-048
@@ -470,6 +590,12 @@ midada
 2015-048
 2015-048
 2015-048
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
 
 546.270
 
@@ -477,6 +603,7 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 titel dal relasch
+Titel 1.
 Art. 3
 Art. 3 al. 1, tabella, "5
 persunas"
@@ -509,29 +636,38 @@ Art. 11 al. 1, a)
 Art. 11 al. 1, a)
 Art. 11 al. 1, b)
 Art. 11 al. 2
+Titel 2.
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
 Art. 13
 Art. 13 al. 2
 
 Conclus
 08-11-2005
 14-04-2015
+24-01-2017
 06-11-2012
 15-12-2015
 
 Entrada en vigur
 01-01-2006
 01-05-2015
+01-01-2017
 01-01-2013
 01-01-2016
 
 Modificaziun
 emprima versiun
 midada
+integraziun
 revisiun totala
 nova denominaziun
 
 Publicaziun en la CUL
 2015-016
+2017-001
 2015-048
 
 15-12-2015
@@ -573,6 +709,11 @@ integraziun
 15-12-2015
 15-12-2015
 15-12-2015
+24-01-2017
+24-01-2017
+24-01-2017
+24-01-2017
+24-01-2017
 15-12-2015
 15-12-2015
 
@@ -599,6 +740,11 @@ integraziun
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2016
 01-01-2016
 
@@ -625,6 +771,11 @@ midada
 midada
 midada
 integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 midada dal titel
 midada
 
@@ -638,7 +789,12 @@ midada
 2015-048
 2015-048
 2015-048
+2017-001
+2017-001
+2017-001
+2017-001
+2017-001
 2015-048
 2015-048
 
-7
+9
