@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "442.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Kulturförderung und die Kulturpflege"
 lang: "de"
-version: "2005-12-24"
-source: "https://www.lexfind.ch/tolv/86685/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/86691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17618"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Kulturförderung und die Kulturpflege
-vom 6. August 2002 (Stand 24. Dezember 2005)
+vom 6. August 2002 (Stand 1. Januar 2017)
 
 1. Organisation
 § 1
@@ -30,8 +30,12 @@ und -pflege. Wo es nicht selbst entscheidet, stellt es Antrag.
 § 3*
 Kulturkommission
 1 Die Kulturkommission besteht aus höchstens neun Mitgliedern. Sie konstituiert
-sich selber. Das Kulturamt führt das Sekretariat.
-2 Sie berät das Departement und den Regierungsrat in allen wichtigen kulturpolitischen Fragen. Sie beobachtet den Kulturbetrieb im Kanton und erstattet dem Departement jährlich Bericht.
+sich selbst. Die Leiterin oder der Leiter des Kulturamtes nimmt mit beratender Stimme an den Sitzungen teil. Das Kulturamt führt das Sekretariat. *
+2 Sie berät das Departement und den Regierungsrat in allen wichtigen Fragen der
+Kulturförderung und der Kulturpflege und nimmt Stellung zu Beiträgen aus dem
+Lotteriefonds von mehr als Fr. 200 000.–, soweit der Beitrag ihren Sachbereich
+betrifft. Sie beobachtet den Kulturbetrieb im Kanton und erstattet dem Departement
+jährlich Bericht. *
 3 Sie gibt sich eine Geschäftsordnung, die vom Regierungsrat zu genehmigen ist.
 4 Sie stellt Antrag für die Verleihung des Thurgauer Kulturpreises.
 
@@ -61,21 +65,18 @@ Arbeit zusammenführen.
 Voraussetzungen und Beitragsgewährung
 1 Gesuchstellung, Beitragsvoraussetzungen und -gewährung samt Widerruf und
 Rückforderung richten sich nach den Bestimmungen der Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds 2).
-2 Das Departement erlässt für seinen Zuständigkeitsbereich ein für jeweils drei Jahre
-geltendes Kulturkonzept. Dieses enthält neben den Kriterien der Beitragsgewährung
-eine Tabelle über die geplanten Leistungsvereinbarungen und die Fördersparten mit
-einer nach Sparten gegliederten Kosten-zusammenstellung. Das Konzept ist vom
-Regierungsrat zu genehmigen.
+2 Das Departement erlässt für seinen Zuständigkeitsbereich ein für jeweils vier Jahre
+geltendes Kulturkonzept. Dieses definiert die Förderschwerpunkte des Kantons. Das
+Departement erlässt zudem die Kriterien der Beitragsgewährung und führt eine Tabelle mit den Leistungsvereinbarungen. Konzept, Kriterien und Leistungsvereinbarungen sind vom Regierungsrat zu genehmigen. *
 3 Die Kulturstiftung kann eigene Voraussetzungen oder Modalitäten vorsehen.
 § 6
 Entscheid
-1 Die Entscheidbefugnisse von Kulturamt, Departement und Regierungsrat richten
-sich nach der Verordnung des Regierungsrates über die Verwendung der Mittel aus
-dem Lotteriefonds.
+1 Die Entscheidbefugnisse des Departementes und des Kulturamtes richten sich nach
+der Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds. *
 § 6a *
 Wiederkehrende Beiträge
 1 Beiträge gelten als wiederkehrend im Sinne von § 7 des Gesetzes, wenn ein Projekt
-oder eine Unterstützung länger als drei Jahre dauert und für die ganze Zeit ein unbedingter Anspruch auf periodische Teilleistungen des Kantons besteht.
+oder eine Unterstützung länger als vier Jahre dauert und für die ganze Zeit ein unbedingter Anspruch auf periodische Teilleistungen des Kantons besteht. *
 
 1)
 2)
@@ -88,6 +89,18 @@ oder eine Unterstützung länger als drei Jahre dauert und für die ganze Zeit e
 RRV Kulturförderung und Kulturpflege (KulturV)
 
 442.11
+
+§ 6b *
+Beiträge an die Kantonsbibliothek
+1 Die Beiträge der für die Finanzierung der Kantonsbibliothek verpflichteten Politischen Gemeinden werden alle drei Jahre auf der Grundlage der durchschnittlichen
+Einwohner- und Benutzungszahlen der vorangegangenen drei Kalenderjahre festgelegt.
+2 Der Beitrag setzt sich aus einem Sockel- und einem Benutzerbeitrag zusammen.
+Der Sockelbeitrag richtet sich nach der Einwohnerzahl, der Benutzerbeitrag nach der
+Zahl der aktiven Benutzerinnen und Benutzer der Kantonsbibliothek einer Politischen Gemeinde.
+3 Als aktive Benutzerin oder aktiver Benutzer gilt, wer mindestens einmal im Jahr
+ein Medium entliehen hat.
+4 Für die Politischen Gemeinden, die Beiträge an die eigene Gemeindebibliothek
+leisten, reduziert sich der Sockelbeitrag entsprechend.
 
 3. Schlussbestimmungen
 § 7
@@ -116,31 +129,61 @@ RRV Kulturförderung und Kulturpflege (KulturV)
 Element
 Erlass
 §3
+§ 3 Abs. 1
+§ 3 Abs. 2
 §5
+§ 5 Abs. 2
+§ 6 Abs. 1
 § 6a
+§ 6a Abs. 1
+§ 6b
 
 4
 
 Beschluss
 06.08.2002
 20.12.2005
+13.12.2016
+13.12.2016
 20.12.2005
+29.09.2015
+13.12.2016
 20.12.2005
+29.09.2015
+29.09.2015
 
 Inkrafttreten
 01.09.2002
 24.12.2005
+01.01.2017
+01.01.2017
 24.12.2005
+01.01.2017
+01.01.2017
 24.12.2005
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 
 Amtsblatt
 ABl. 32/2002
 51/2005
+50/2016
+50/2016
 51/2005
+40/2015
+50/2016
 51/2005
+40/2015
+40/2015
