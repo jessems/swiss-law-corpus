@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45930/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45932/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'igiene pubblica del Cantone dei Grigioni (Legge
 sull'igiene pubblica)
-del 2 dicembre 1984 (stato 1 gennaio 2016)
+del 2 dicembre 1984 (stato 1 gennaio 2017)
 
 accettata dal Popolo il 2 dicembre 19841)
 
@@ -118,7 +118,7 @@ compiti d'ufficio. *
 Ogni medico esercitante nel Cantone può essere obbligato ad assumersi compiti
 d'ufficio, se occorrono specifiche conoscenze professionali oppure se il medico delegato o il suo sostituto deve ricusarsi oppure non è disponibile. *
 3
-Il Governo regola mediante un'ordinanza i diritti e i doveri dei medici distrettuali.
+Il Governo regola mediante un'ordinanza i diritti e i doveri dei medici delegati. *
 Art. 10 *
 
 …
@@ -283,8 +283,8 @@ CSC 350.000
 Art. 22a *
 Autorità indipendente per i trapianti
 1
-Il presidente del tribunale distrettuale giudica l'ammissibilità del prelievo di tessuti
-e cellule rigenerabili da persone incapaci di discernimento o minorenni. *
+Il giudice unico presso il tribunale regionale giudica l'ammissibilità del prelievo di
+tessuti e cellule rigenerabili da persone incapaci di discernimento o minorenni. *
 2
 Per la procedura fanno stato le disposizioni Codice di procedura civile 2) concernenti la procedura sommaria. *
 Art. 23 *
@@ -1090,6 +1090,8 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
+20.10.2015
 
 Entrata in vigore
 01.04.2006
@@ -1144,6 +1146,8 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 
 Elemento
 Art. 53 cpv. 2
@@ -1198,6 +1202,8 @@ Art. 9
 Art. 9 cpv. 1
 Art. 9 cpv. 2
 Art. 30a cpv. 2
+Art. 9 cpv. 3
+Art. 22a cpv. 1
 
 Cambiamento
 abrogazione
@@ -1252,6 +1258,8 @@ modifica titolo
 modifica
 modifica
 modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 1799
@@ -1270,6 +1278,8 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
 
 17
 
@@ -1293,6 +1303,7 @@ Art. 9
 Art. 9
 Art. 9 cpv. 1
 Art. 9 cpv. 2
+Art. 9 cpv. 3
 Art. 10
 Art. 11
 Art. 12 cpv. 2
@@ -1322,6 +1333,7 @@ Art. 20 cpv. 4
 Art. 22
 Art. 22a
 Art. 22a cpv. 1
+Art. 22a cpv. 1
 Art. 22a cpv. 2
 Art. 23
 Art. 24 cpv. 1
@@ -1336,8 +1348,6 @@ Art. 28b
 Art. 28c
 Art. 28d
 Titolo 6.
-Titolo 6.1.
-Art. 29
 
 18
 
@@ -1358,6 +1368,7 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
 19.10.2005
 19.10.2005
 04.03.2001
@@ -1387,6 +1398,7 @@ Decisione
 19.04.2007
 19.04.2007
 07.12.2011
+20.10.2015
 16.06.2010
 31.08.2012
 07.12.2011
@@ -1400,8 +1412,6 @@ Decisione
 04.03.2001
 04.03.2001
 04.03.2001
-19.10.2005
-19.10.2005
 19.10.2005
 
 Entrata in vigore
@@ -1421,6 +1431,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
 01.04.2006
 01.04.2006
 01.01.2002
@@ -1450,6 +1461,7 @@ Entrata in vigore
 01.03.2008
 01.03.2008
 01.01.2013
+01.01.2017
 01.01.2011
 01.01.2013
 01.01.2013
@@ -1463,8 +1475,6 @@ Entrata in vigore
 01.01.2002
 01.01.2002
 01.01.2002
-01.04.2006
-01.04.2006
 01.04.2006
 
 Cambiamento
@@ -1484,6 +1494,7 @@ modifica titolo
 modifica titolo
 modifica
 modifica
+modifica
 abrogazione
 abrogazione
 modifica
@@ -1514,6 +1525,7 @@ abrogazione
 introduzione
 modifica
 modifica
+modifica
 revisione totale
 modifica
 modifica titolo
@@ -1527,23 +1539,25 @@ introduzione
 introduzione
 introduzione
 modifica
-introduzione
-revisione totale
 
 Rimando AGS
 2006, 1799
 2015-005
 2015-005
 2015-005
+2016-001
 2014-031
 2014-031
 2014-031
 2010, 2405
+2016-001
 2010, 2491
 -
 
 500.000
 Elemento
+Titolo 6.1.
+Art. 29
 Art. 29a
 Art. 29b
 Art. 30
@@ -1602,6 +1616,8 @@ Decisione
 19.10.2005
 19.10.2005
 19.10.2005
+19.10.2005
+19.10.2005
 13.01.2015
 19.10.2005
 19.10.2005
@@ -1656,6 +1672,8 @@ Entrata in vigore
 01.04.2006
 01.04.2006
 01.04.2006
+01.04.2006
+01.04.2006
 01.01.2016
 01.04.2006
 01.04.2006
@@ -1706,6 +1724,8 @@ Entrata in vigore
 01.04.2006
 
 Cambiamento
+introduzione
+revisione totale
 introduzione
 introduzione
 revisione totale
