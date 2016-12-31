@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Ordonnance du 30 novembre 2012 sur les liquidités des banques et des maisons de titres (Ordonnance sur les liquidités, OLiq)"
 short: "OLiq"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-883-20150101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-883-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les liquidités des banques
 952.06
 
 (Ordonnance sur les liquidités, OLiq)
-du 30 novembre 2012 (Etat le 1er janvier 2015)
+du 30 novembre 2012 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2, 10, al. 4, let. a, et 56 de la loi du 8 novembre 1934
@@ -287,8 +287,8 @@ l’établissement individuel, pour:
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 2321).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015,
+sauf l’art. 17a al. 2 et 3, en vigueur depuis le 1er janv. 2017 (RO 2014 2321).
 
 O sur les liquidités
 
@@ -851,7 +851,13 @@ Publication
 1 Les banques informent régulièrement et de manière adéquate le public de leur
 
 LCR.
-2 et 3 …13
+2 Les banques d’importance systémique publient leur LCR en tant que moyenne
+
+journalière des 90 derniers jours. Si l’obligation de publication n’est que semestrielle, c’est la moyenne journalière des 180 derniers jours qui fait foi.
+3 Si elle le juge opportun du point de vue des risques ou aux fins de l’information du
+
+public, la FINMA peut obliger d’autres banques à publier leur LCR en tant que
+moyenne journalière.
 4 La FINMA règle les modalités de publication. Elle définit en particulier quelles
 informations concernant le LCR doivent être publiées en sus de ce dernier.
 
@@ -863,11 +869,7 @@ La société d’audit confirme, conformément aux prescriptions du système d�
 l’exactitude des données communiquées dans le justificatif de liquidité ainsi que le
 respect du LCR.
 
-13
-
 12
-
-Entrent en vigueur le 1er janv. 2017.
 
 O sur les liquidités
 
@@ -877,14 +879,14 @@ Section 3
 
 Exigences quantitatives applicables aux dépôts privilégiés
 
-Art. 1814
+Art. 1813
 1 Les banques communiquent à la FINMA, dans le cadre du système d’annonce
 
 général, la somme:
 a.
 
 des dépôts inscrits aux positions du bilan à la clôture de l’exercice selon les
-ch. 2.3 et 2.7 de l’annexe 1 à l’ordonnance du 30 avril 2014 sur les banques15;
+ch. 2.3 et 2.7 de l’annexe 1 à l’ordonnance du 30 avril 2014 sur les banques14;
 
 b.
 
@@ -922,11 +924,11 @@ obligations de paiement même si elles se trouvent dans une situation exceptionn
 2 Elles doivent remplir, outre les exigences auxquelles toutes les banques sont sou-
 
 mises, les exigences quantitatives particulières en matière de liquidités arrêtées dans
-le présent chapitre.16
+le présent chapitre.15
 
+13
 14
 15
-16
 
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 2321).
@@ -1204,10 +1206,10 @@ Dispositions transitoires
 
 exiger de toutes les banques qu’elles présentent des rapports sur ces périodes
 d’observation.
-2 Conformément aux directives du Comité de Bâle17, la période d’observation prend
-fin au plus tard lors de l’entrée en vigueur du NSFR.18
+2 Conformément aux directives du Comité de Bâle16, la période d’observation prend
+fin au plus tard lors de l’entrée en vigueur du NSFR.17
 
-Art. 31a19
+Art. 31a18
 
 Dispositions transitoires de la modification du 25 juin 2014
 
@@ -1215,10 +1217,10 @@ Dispositions transitoires de la modification du 25 juin 2014
 
 ces du LCR visées à l’art. 14, al. 1 et 2, à hauteur d’au moins:
 
-17
+16
 
+17
 18
-19
 
 a.
 
@@ -1258,7 +1260,7 @@ Art. 32
 
 Modification du droit en vigueur
 
-…20
+…19
 Art. 33
 
 Entrée en vigueur
@@ -1273,7 +1275,7 @@ des art. 5 à 10 à partir du 1er janvier 2014.
 
 adoption par l’Assemblée fédérale.
 
-20
+19
 
 18
 
@@ -1283,13 +1285,13 @@ La mod. peut être consultée au RO 2012 7251.
 
 O sur les liquidités
 
-Annexe 121
+Annexe 120
 (art. 15a, al. 2, let. c, et 15b, al. 2, let. b)
 
 Etablissement financier
 A. Sont réputées établissements financiers les entreprises fournissant un ou plusieurs des services qui sont énumérés ci-dessous par domaine:
 
-21
+20
 
 1.
 
@@ -1347,7 +1349,7 @@ sociétés du groupe.
 
 O sur les liquidités
 
-Annexe 222
+Annexe 221
 (art. 16, al. 3)
 
 Sorties de trésorerie et taux de sortie
@@ -1421,7 +1423,7 @@ centraux, banques centrales, collectivités territoriales
 subordonnées et autres corporations de droit public ainsi
 que banques multilatérales de développement:
 
-22
+21
 
 Introduite par le ch. II de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 2321).
@@ -1949,7 +1951,7 @@ Sorties de trésorerie internes à un groupe
 
 O sur les liquidités
 
-Annexe 323
+Annexe 322
 (art. 16, al. 5)
 
 Entrées de trésorerie et taux d’entrée
@@ -2030,7 +2032,7 @@ réseau financier)
 
 0
 
-23
+22
 
 Introduite par le ch. II de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 2321).
