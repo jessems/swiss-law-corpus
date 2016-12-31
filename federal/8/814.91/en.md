@@ -4,8 +4,8 @@ sr: "814.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Bundesgesetz vom 21. März 2003 über die Gentechnik im Ausserhumanbereich (Gentechnikgesetz, GTG)"
 lang: "en"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20140601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20140601-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Non-Human Gene Technology
 (Gene Technology Act, GTA)
-of 21 March 2003 (Status as of 1 June 2014)
-
-Please note: this translation does not yet include the amendments of 01.01.2017
+of 21 March 2003 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
 based on Articles 74 paragraph 1, 118 paragraph 2 letter a and 120 paragraph 2 of
@@ -27,10 +25,10 @@ in implementation of the Convention of 5 June 19922 on Biological Diversity and 
 Cartagena Protocol of 29 January 20003 on Biosafety to the Convention on Biodiversity,
 and having considered the Dispatch of the Federal Council dated 1 March 20004
 and the Report of the Council of States’ Committee for Science, Education and
-Culture dated 30 April 20015,6
+Culture dated 30 April 20015 6
 decrees:
 
-Chapter 1:
+Chapter 1
 
 General Provisions
 
@@ -142,8 +140,7 @@ entities are also regarded as organisms.
 
 been altered in a way that does not occur under natural conditions by crossing or
 natural recombination.
-3 Harm: means any harmful effect or nuisance caused by genetically modified
-organisms to human beings, animals or the environment.
+3 Harm means any harmful effect or nuisance caused by genetically modified organisms to human beings, animals or the environment.
 4 Handling means any activity undertaken in connection with organisms, in particu-
 
 lar their production, experimental release, putting into circulation, import, export,
@@ -154,7 +151,7 @@ land, in particular by sale, exchange, giving as a gift, renting, lending or sen
 approval, as well as their import; supply for activities in contained systems or experimental release does not count as putting into circulation.
 2
 
-Federal Act on Non Human Gene Technology
+Gene Technology Act
 
 814.91
 
@@ -163,8 +160,8 @@ Federal Act on Non Human Gene Technology
 modifications to the land. Appliances, machines, vehicles, ships and aircraft are also
 regarded as installations.
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Handling Genetically Modified Organisms
 General Principles
@@ -314,7 +311,7 @@ activities in contained systems.
 
 4
 
-Federal Act on Non Human Gene Technology
+Gene Technology Act
 
 Art. 11
 
@@ -399,7 +396,7 @@ or may grant exemptions if, according to the current state of knowledge or exper
 
 putting into circulation certain genetically modified organisms, the person or company responsible shall monitor compliance with the principles of Articles 6–9 themselves. The Federal Council enacts regulations covering the form, extent and monitoring of the self-supervision.
 
-Section 2:
+Section 2
 
 Special Provisions
 
@@ -448,7 +445,7 @@ details.
 Expression in accordance with No I of the Federal Act of 19 March 2010, in force since
 1 Aug. 2010. (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the text.
 
-Federal Act on Non Human Gene Technology
+Gene Technology Act
 
 814.91
 
@@ -525,7 +522,7 @@ Protection of the Ecological Balance
 
 hold public consultations in connection with authorisation procedures.
 
-Chapter 3:
+Chapter 3
 
 Enforcement
 
@@ -584,7 +581,7 @@ about its activities.
 
 8
 
-Federal Act on Non Human Gene Technology
+Gene Technology Act
 
 Art. 23
 
@@ -659,14 +656,15 @@ ments.
 Protection of the Ecological Balance
 
 2 It promotes public knowledge and public dialogue concerning the uses, opportunities and risks of biotechnology.
-3 It may promote the basic or advanced training of persons entrusted with tasks
-under this Act.
+3 It may promote the basic and continuing education and training of persons entrust-
 
-Chapter 4:
+ed with tasks under this Act.12
+
+Chapter 4
 
 Legal Procedures
 
-Art. 2712
+Art. 2713
 
 Appeal procedure
 
@@ -687,7 +685,7 @@ Art. 29
 
 Appeal by the authorities
 
-1 The Federal Office for the Environment13 has the right to avail itself of cantonal
+1 The Federal Office for the Environment14 has the right to avail itself of cantonal
 
 and federal law in contesting decisions by cantonal authorities in application of this
 Act and its implementing regulations.
@@ -695,7 +693,7 @@ Act and its implementing regulations.
 
 territory from neighbouring cantons is disputed.
 
-Chapter 5:
+Chapter 5
 
 Liability
 
@@ -708,28 +706,34 @@ Principles
 genetically modified organisms in contained systems, releases such organisms for
 experimental purposes or puts them into circulation without permission is liable for
 any loss or damage that occurs during this handling that is due to the genetic modification.
-2 The person subject to the authorisation requirement is solely liable for any loss or
 
-damage that occurs to agricultural or forestry enterprises or to consumers of products of these enterprises through the permitted putting into circulation of genetically
 12
+
 13
+14
 
 10
 
+The amendment in accordance with the Federal Act of 20 June 2014 on Continuing
+Education and Training, in force since 1 Jan. 2017, relates only to the French and Italian
+texts (AS 2016 689; BBl 2013 3729).
 Amended by Annex No. 93 of the Administrative Court Act of 17 June 2005, in force
-since 1. Jan. 2007 (SR 173.32).
-The title of this administrative unit was modified in accordance with Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512.1).
+since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+The title of this administrative unit was modified by Art. 16 para. 3 of the Publications
+Ordinance of 17 Nov. 2004 (AS 2004 4937).
 
-Federal Act on Non Human Gene Technology
+Gene Technology Act
 
 814.91
 
+2 The person subject to the authorisation requirement is solely liable for any loss or
+
+damage that occurs to agricultural or forestry enterprises or to consumers of products of these enterprises through the permitted putting into circulation of genetically
 modified organisms that is a result of the modification of genetic material if the
 organisms:
 a.
 
-are contained in agricultural or forestry inputs14; or
+are contained in agricultural or forestry inputs15; or
 
 b.
 
@@ -781,21 +785,13 @@ the transmission of the modified genetic material of the organisms.
 
 was caused by an Act of God or through gross misconduct by the injured party or a
 third party.
-9 Articles 42–47 and 49–53 of the Swiss Code of Obligations15 apply.
+9 Articles 42–47 and 49–53 of the Swiss Code of Obligations16 apply.
 10 The Confederation, cantons and communes are also liable in accordance with
 paragraphs 1–9.
 
-Art. 31
-
-Damage to the environment
-
-1 The person who is liable for handling genetically modified organisms must also
-
-reimburse the costs of necessary and appropriate measures that are taken to repair
-destroyed or damaged environmental components, or to replace them with components of equal value.
-14
-
 15
+
+16
 
 Expression in accordance with No I of the Federal Act of 19 March 2010, in force since
 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the text.
@@ -804,9 +800,16 @@ SR 220
 11
 
 814.91
+Art. 31
 
 Protection of the Ecological Balance
 
+Damage to the environment
+
+1 The person who is liable for handling genetically modified organisms must also
+
+reimburse the costs of necessary and appropriate measures that are taken to repair
+destroyed or damaged environmental components, or to replace them with components of equal value.
 2 If the destroyed or damaged environmental components are not the object of a right
 in rem or if the eligible person does not take the measures that the situation calls for,
 the damages are awarded to the community responsible.
@@ -870,16 +873,16 @@ d.
 require that the guarantee is not suspended or does not cease until 60 days
 after receipt of the notification.
 
-Federal Act on Non Human Gene Technology
+Gene Technology Act
 
-Chapter 6:
+Chapter 6
 
 814.91
 
-Criminal Provisions16
+Criminal Provisions
 
 Art. 35
-1 Any person who wilfully
+1 Any person who wilfully:
 
 a.
 
@@ -916,12 +919,12 @@ modified organisms (Art. 17 para. 4);
 
 i.
 
-puts genetically modified organisms into circulation and labels them as “not
-genetically modified” (Art. 17 para. 5);
+puts genetically modified organisms into circulation and labels them as «not
+genetically modified» (Art. 17 para. 5);
 
 j.
 
-violates special provisions on the handling of genetically modified organisms (Art. 19)
+violates special provisions on the handling of genetically modified organisms (Art. 19).
 
 is liable to a custodial sentence not exceeding three years or to a monetary penalty.19
 2 …20
@@ -929,16 +932,12 @@ is liable to a custodial sentence not exceeding three years or to a monetary pen
 
 not exceeding 180 daily penalty units.21
 
-16
-
 17
 18
 19
 20
 21
 
-From 1 Jan. 2007, the penalties and the limitation periods must be interpreted or recalculated in application of Art. 333 paras. 2-6 of the Swiss Criminal Code (SR 311.0) in the
-version contained in the Federal Act of 13 Dec. 2002 (AS 2006 3459).
 Amended by No I of the Federal Act of 19 March 2010, in force since 1 Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
 Amended by No I of the Federal Act of 19 March 2010, in force since 1 Aug. 2010
@@ -956,7 +955,7 @@ Amended by No I of the Federal Act of 19 March 2010, in force since 1 Aug. 2010
 
 Protection of the Ecological Balance
 
-Chapter 7:
+Chapter 7
 
 Final Provisions
 
@@ -1000,14 +999,14 @@ the other articles in Annex No. 3: at a later date
 
 14
 
-Inserted by No I of the Federal Act of 19 March 2010 AS 2010 3233; BBl 2009 5435).
-Amended by Annex No 7 of the Federal Act of 22 March 2013, in force since 1 Nov.
-2013 (AS 2013 3463; BBl 2012 2075).
-Federal Council Decree of 19 Nov. 2003 (AS 2003 4816)
+Inserted by No I of the Federal Act of 19 March 2010 (AS 2010 3233; BBl 2009 5435).
+Amended by Annex No 7 of the Federal Act of 22 March 2013, in force since
+1 Nov. 2013 (AS 2013 3463; BBl 2012 2075).
+Federal Council Decree of 19 Nov. 2003.
 AS 2005 2601 2293
 AS 2006 1425
 
-Federal Act on Non Human Gene Technology
+Gene Technology Act
 
 814.91
 Annex

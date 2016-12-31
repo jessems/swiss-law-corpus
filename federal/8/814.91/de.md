@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Bundesgesetz vom 21. März 2003 über die Gentechnik im Ausserhumanbereich (Gentechnikgesetz, GTG)"
 short: "GTG"
 lang: "de"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20140601-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.91
 
 (Gentechnikgesetz, GTG)
-vom 21. März 2003 (Stand am 1. Juni 2014)
+vom 21. März 2003 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74 Absatz 1, 118 Absatz 2 Buchstabe a und 120 Absatz 2
@@ -63,6 +63,14 @@ d.
 
 die Wahlfreiheit der Konsumentinnen und Konsumenten ermöglichen;
 
+e.
+
+die Täuschung über Erzeugnisse verhindern;
+
+f.
+
+die Information der Öffentlichkeit fördern;
+
 AS 2003 4803
 1
 SR 101
@@ -81,23 +89,13 @@ Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 1
 
 814.91
-
-Schutz des ökologischen Gleichgewichts
-
-e.
-
-die Täuschung über Erzeugnisse verhindern;
-
-f.
-
-die Information der Öffentlichkeit fördern;
-
 g.
-
-der Bedeutung der wissenschaftlichen Forschung im Bereich der Gentechnologie für Mensch, Tier und Umwelt Rechnung tragen.
 
 Art. 2
 
+Schutz des ökologischen Gleichgewichts
+
+der Bedeutung der wissenschaftlichen Forschung im Bereich der Gentechnologie für Mensch, Tier und Umwelt Rechnung tragen.
 Vorsorge- und Verursacherprinzip
 
 1 Im Sinne der Vorsorge sind Gefährdungen und Beeinträchtigungen durch gentech-
@@ -509,7 +507,7 @@ den Umgang mit bestimmten gentechnisch veränderten Organismen einer
 speziellen Bewilligung unterstellen, einschränken oder verbieten;
 
 SR 814.01
-Fassung gemäss Art. 2 Ziff. 3 des BB vom 27. Sept. 2013(Aarhus-Konvention), in Kraft
+Fassung gemäss Art. 2 Ziff. 3 des BB vom 27. Sept. 2013 (Aarhus-Konvention), in Kraft
 seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
 
 7
@@ -680,10 +678,10 @@ Auftrag geben oder unterstützen.
 Einsatz sowie die Chancen und Risiken der Biotechnologie.
 3 Er kann die Aus- und Weiterbildung der mit Aufgaben nach diesem Gesetz betrau-
 
-ten Personen fördern.
+ten Personen fördern.12
 
 4. Kapitel: Rechtspflege
-Art. 2712
+Art. 2713
 
 Beschwerdeverfahren
 
@@ -704,26 +702,32 @@ Art. 29
 
 Behördenbeschwerde
 
-1 Das Bundesamt für Umwelt13 ist berechtigt, gegen Verfügungen von kantonalen
+1 Das Bundesamt für Umwelt14 ist berechtigt, gegen Verfügungen von kantonalen
 
 Behörden in Anwendung dieses Gesetzes und seiner Ausführungserlasse die
 Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.
-2 Die gleiche Berechtigung steht auch Kantonen zu, soweit Beeinträchtigungen aus
-
-Nachbarkantonen auf ihr Gebiet strittig sind.
 12
+
 13
+14
 
 10
 
+Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit
+1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689;
+BBl 2013 3729).
 Fassung gemäss Anhang Ziff. 93 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR AS 2006 2197; BBl 2001 4202).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 
 Gentechnikgesetz
 
 814.91
+
+2 Die gleiche Berechtigung steht auch Kantonen zu, soweit Beeinträchtigungen aus
+
+Nachbarkantonen auf ihr Gebiet strittig sind.
 
 5. Kapitel: Haftpflicht
 Art. 30
@@ -742,7 +746,7 @@ veränderte Organismen wegen der Veränderung des genetischen Materials entsteht
 haftet ausschliesslich die bewilligungspflichtige Person, wenn die Organismen:
 a.
 
-in land- oder waldwirtschaftlichen Produktionsmitteln14 enthalten sind; oder
+in land- oder waldwirtschaftlichen Produktionsmitteln15 enthalten sind; oder
 
 b.
 
@@ -778,6 +782,8 @@ der Zeitpunkt, in dem sie in Verkehr gebracht wurden.
 fehlerhaft, weil später ein verbessertes Produkt in Verkehr gebracht wurde.
 7 Der Schaden muss entstanden sein wegen:
 
+15
+
 a.
 
 der neuen Eigenschaften der Organismen;
@@ -790,12 +796,6 @@ c.
 
 der Weitergabe des veränderten Erbmaterials der Organismen.
 
-8 Von der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere
-
-Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
-
-14
-
 Ausdruck gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
@@ -805,7 +805,10 @@ Ausdruck gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 
 Schutz des ökologischen Gleichgewichts
 
-9 Die Artikel 42–47 und 49–53 des Obligationenrechts15 sind anwendbar.
+8 Von der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere
+
+Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
+9 Die Artikel 42–47 und 49–53 des Obligationenrechts16 sind anwendbar.
 10 Bund, Kantone und Gemeinden haften ebenfalls nach den Absätzen 1–9.
 
 Art. 31
@@ -859,24 +862,23 @@ Art. 34
 Sicherstellung
 
 Der Bundesrat kann zum Schutz von Geschädigten:
+a.
 
-15
+16
 
 12
 
-a.
-
 den bewilligungs- oder meldepflichtigen Personen vorschreiben, dass sie ihre Haftpflicht durch Versicherung oder in anderer Form sicherstellen;
-
-b.
-
-den Umfang und die Dauer der Sicherstellung festlegen oder dies im Einzelfall der Behörde überlassen;
 
 SR 220
 
 Gentechnikgesetz
 
 814.91
+
+b.
+
+den Umfang und die Dauer der Sicherstellung festlegen oder dies im Einzelfall der Behörde überlassen;
 
 c.
 
@@ -888,7 +890,7 @@ d.
 vorsehen, dass die Sicherstellung erst 60 Tage nach Eingang der Meldung
 aussetzt oder aufhört.
 
-6. Kapitel: Strafbestimmungen16
+6. Kapitel: Strafbestimmungen
 Art. 35
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
@@ -921,8 +923,6 @@ zur Vermeidung von Verunreinigungen verletzt (Art. 16);
 
 g.19 gentechnisch veränderte Organismen in Verkehr bringt, ohne sie für die Abnehmerin oder den Abnehmer als solche zu kennzeichnen (Art. 17 Abs. 1);
 
-16
-
 17
 18
 19
@@ -937,9 +937,9 @@ i.
 gentechnisch veränderte Organismen in Verkehr bringt und sie als «nicht
 gentechnisch verändert» kennzeichnet (Art. 17 Abs. 5);
 
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+j.
+
+besondere Vorschriften über den Umgang mit gentechnisch veränderten Organismen (Art. 19) verletzt.
 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
@@ -950,11 +950,8 @@ Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 13
 
 814.91
-j.
 
 Schutz des ökologischen Gleichgewichts
-
-besondere Vorschriften über den Umgang mit gentechnisch veränderten Organismen (Art. 19) verletzt.
 
 2 …20
 3 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu
@@ -992,6 +989,7 @@ Datum des Inkrafttretens: 1. Januar 200423
 Anhang Ziff. 4 Art. 54 Abs. 2 zweiter Satz: 1. August 200524
 Anhang Ziff. 3 Art. 7a, 7c und 29 Ziff. 1 Bst. abis und aquater: 2. Mai 200625
 die anderen Art. des Anhangs Ziff. 3: zu einem späteren Zeitpunkt
+
 20
 21
 22
