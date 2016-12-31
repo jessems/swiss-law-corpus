@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "643.11"
 title: "Verordnung zum Allgemeinen Gebührengesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/643.11/versions/131/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/643.11/versions/1114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13530"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Allgemeinen Gebührengesetz
 
-vom 21.04.2005 (Stand 01.01.2011)
+vom 21.04.2005 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -41,6 +41,8 @@ beschliesst:
 ###### Art. 3 Inkassogebühren
 
 <sup>1</sup> Ab zweiter Mahnung werden Fr. 20.– bis Fr. 50.– Mahnkosten erhoben.
+
+<sup>2</sup> Für die Einleitung eines Betreibungsverfahrens ist eine Gebühr bis Fr. 150.– zu bezahlen. \*
 
 ###### Art. 4 Protokollierung
 
@@ -103,7 +105,8 @@ Ursprüngliche Fundstelle: OGS 2005, 30
 
 geändert durch:
 
-- das Gesetz über die Justizreform vom 21. Mai 2010, inKraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 19., OGS 2010, 41)
+- das Gesetz über die Justizreform vom 21. Mai 2010, inKraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 19., OGS 2010, 41),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 2005, 30
 
@@ -113,6 +116,7 @@ OGS 2005, 30
 |---|---|---|---|---|
 | 21.04.2005 | 01.07.2005 | Erlass | Erstfassung | OGS 2005, 30 |
 | 21.05.2010 | 01.01.2011 | Art. 1 Abs. 1, b. | geändert | OGS 2010, 33 |
+| 19.05.2016 | 01.01.2017 | Art. 3 Abs. 2 | eingefügt | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -120,6 +124,7 @@ OGS 2005, 30
 |---|---|---|---|---|
 | Erlass | 21.04.2005 | 01.07.2005 | Erstfassung | OGS 2005, 30 |
 | Art. 1 Abs. 1, b. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 3 Abs. 2 | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
 
 [^1]: GDB 643.1
 [^2]: GDB 133.21
