@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/948/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Förderung von Kindern und Jugendlichen mit
 besonderen schulischen Bedürfnissen
-Vom 28. Juni 2000 (Stand 1. August 2015)
+Vom 28. Juni 2000 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 15a Abs. 3 und 91 Abs. 1 des Schulgesetzes vom
@@ -108,7 +108,8 @@ Bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung u
 Kleinklassen dürfen die vom Kanton zugeteilten Lektionen insgesamt nicht höher
 sein als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein. *
 4
-Das Departement Bildung, Kultur und Sport formuliert Standards für die heilpädagogische Unterstützung von Regelklassen. *
+Das Departement Bildung, Kultur und Sport formuliert Standards für die
+heilpädagogische Unterstützung von Regelklassen. *
 § 9
 Lehrplan
 1
@@ -118,9 +119,8 @@ Begleitung und Berichterstattung
 1
 Schulpflegen von Gemeinden und Gemeindeverbänden, die sich zur Führung von
 Regelklassen mit heilpädagogischer Unterstützung entschieden haben, werden bei
-Bedarf von einer durch das Departement Bildung, Kultur und Sport bezeichneten
-Stelle begleitet. Das Inspektorat kann jeweils am Ende jedes zweiten Schuljahrs
-einen Bericht verlangen. *
+Bedarf vom Departement Bildung, Kultur und Sport begleitet. Dieses kann jeweils
+am Ende jedes zweiten Schuljahrs einen Bericht verlangen. *
 
 3. Integration fremdsprachiger Kinder und Jugendlicher
 § 11
@@ -148,8 +148,7 @@ es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche 
 Stützkurse
 1
 Schülerinnen und Schüler der Einschulungsklasse sowie der 1. und 2. Klasse der
-Primarschule und der Kleinklasse, deren Erstsprache nicht Deutsch ist, haben
-während dieser Zeit einen Anspruch auf den Besuch eines Stützkurses. *
+Primarschule und der Kleinklasse, deren Erstsprache nicht Deutsch ist, haben wäh rend dieser Zeit einen Anspruch auf den Besuch eines Stützkurses. *
 1bis
 Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen
 Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. *
@@ -182,8 +181,7 @@ Die Lektionen sind gleichmässig über die Woche zu verteilen. *
 § 15
 Einschulungsbegleitung
 1
-Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs
-gewährt werden. *
+Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs gewährt werden. *
 2
 Das Departement Bildung, Kultur und Sport kann als Einschulungsbegleitung pro
 Schülerin bzw. Schüler eine Lektion während 12 Schulwochen bewilligen.
@@ -226,7 +224,7 @@ nicht zu folgen vermögen, sowie der Schule vor Ort ab und koordiniert die entsp
 2
 
 Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und
-Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligungen des Departement Bildung, Kultur und Sportes vorliegen.
+Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligun gen des Departement Bildung, Kultur und Sportes vorliegen.
 
 4. Fördermassnahmen für Schülerinnen und Schüler mit
 besonderen Begabungen
@@ -250,11 +248,10 @@ Die Schulpflege kann in Ergänzung zur bestehenden Schulorganisation Gruppenund 
 § 21
 Gruppenangebote
 1
-Sind die innerhalb der bestehenden Schulorganisation möglichen Fördermassnahmen ausgeschöpft, kann das Departement Bildung, Kultur und Sport auf
-Gesuch der Schulpflege die Kosten für ein Gruppenangebot zu Gunsten von mindes tens 3 Schülerinnen und Schülern übernehmen, deren besondere Begabungen durch
-ihre Lehrperson, eine andere Fachperson oder eine Fachstelle bestätigt sind.
+Sind die innerhalb der bestehenden Schulorganisation möglichen Fördermassnahmen ausgeschöpft, kann das Departement Bildung, Kultur und Sport auf Gesuch der
+Schulpflege die Kosten für ein Gruppenangebot zu Gunsten von mindestens 3 Schülerinnen und Schülern übernehmen, deren besondere Begabungen durch ihre Lehrperson, eine andere Fachperson oder eine Fachstelle bestätigt sind.
 2
-Die Schulpflege hat mit ihrem schriftlichen Gesuch einen Detailbeschrieb des vorgesehenen Gruppenangebots einzureichen.
+Die Schulpflege hat mit ihrem schriftlichen Gesuch einen Detailbeschrieb des vor gesehenen Gruppenangebots einzureichen.
 3
 Wird die erforderliche Mindestgrösse der Gruppe nicht erreicht, können die betroffenen Gemeinden ein regionales Angebot bereitstellen.
 § 22
@@ -330,7 +327,8 @@ Bericht einer psychologischen oder medizinischen Fachstelle.
 c) * Individuelle Lernvereinbarung.
 3
 Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981 1) kann das Departement Bildung, Kultur und Sport auf
-Antrag der Schulpflege und Empfehlung des Inspektorats unterstützende Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. *
+Antrag der Schulpflege unterstützende Massnahmen im Einzelfall bis maximal 6
+Lektionen pro Woche bewilligen. *
 § 26a * Berichterstattung
 1
 Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
@@ -400,8 +398,8 @@ c)
 schriftliche Erklärung der Eltern zur Kooperationsbereitschaft und Übernahme
 eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule.
 2
-Sie hat vorgängig das Inspektorat zu informieren und beim Departement Bildung,
-Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen.
+Sie hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung
+zur beabsichtigten Zuweisung einzuholen. *
 
 9
 
@@ -777,6 +775,9 @@ Beschluss
 21.01.2015
 21.01.2015
 21.01.2015
+26.10.2016
+26.10.2016
+26.10.2016
 
 12
 
@@ -785,14 +786,23 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 § 13 Abs. 2
 § 12 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 2
+§ 10 Abs. 1
+§ 26 Abs. 3
+§ 34b Abs. 2
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -803,6 +813,9 @@ AGS 2014/3-15
 AGS 2015/2-3
 AGS 2015/2-3
 AGS 2015/2-3
+AGS 2016/7-31
+AGS 2016/7-31
+AGS 2016/7-31
 
 421.331
 
@@ -830,6 +843,7 @@ Titel 2.
 § 8 Abs. 4
 § 9 Abs. 1
 § 10 Abs. 1
+§ 10 Abs. 1
 § 12
 § 12 Abs. 1
 § 12 Abs. 1
@@ -854,6 +868,7 @@ Titel 2.
 § 26 Abs. 1
 § 26 Abs. 2, lit. c)
 § 26 Abs. 3
+§ 26 Abs. 3
 § 26a
 Titel 6.
 Titel 6.1.
@@ -867,8 +882,6 @@ Titel 6.3.
 § 33
 Titel 6.4.
 § 34
-Titel 6bis
-§ 34a
 
 Beschluss
 27.06.2012
@@ -893,6 +906,7 @@ Beschluss
 27.06.2012
 27.04.2011
 20.06.2006
+26.10.2016
 20.06.2006
 27.06.2012
 26.03.2014
@@ -917,6 +931,7 @@ Beschluss
 08.11.2006
 08.11.2006
 20.06.2006
+26.10.2016
 20.06.2006
 19.08.2009
 19.08.2009
@@ -930,8 +945,6 @@ Beschluss
 19.08.2009
 19.08.2009
 19.08.2009
-20.11.2013
-20.11.2013
 
 Inkrafttreten
 01.08.2013
@@ -956,6 +969,7 @@ Inkrafttreten
 01.08.2013
 01.08.2011
 01.01.2007
+01.01.2017
 01.01.2007
 01.08.2013
 01.08.2014
@@ -980,6 +994,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2017
 01.01.2007
 01.08.2010
 01.08.2010
@@ -993,8 +1008,6 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
-01.08.2014
-01.08.2014
 
 Änderung
 geändert
@@ -1017,6 +1030,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 totalrevidiert
@@ -1043,6 +1057,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1056,8 +1071,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
-eingefügt
 
 AGS Fundstelle
 AGS 2012/7-14
@@ -1082,6 +1095,7 @@ AGS 2012/7-14
 AGS 2012/7-14
 AGS 2011/3-22
 AGS 2006 S. 137
+AGS 2016/7-31
 AGS 2006 S. 137
 AGS 2012/7-14
 AGS 2014/3-15
@@ -1106,6 +1120,7 @@ AGS 2002 S. 193
 AGS 2006 S. 233
 AGS 2006 S. 233
 AGS 2006 S. 137
+AGS 2016/7-31
 AGS 2006 S. 137
 AGS 2010 S. 54
 AGS 2010 S. 54
@@ -1119,14 +1134,15 @@ AGS 2010 S. 54
 AGS 2010 S. 54
 AGS 2010 S. 54
 AGS 2010 S. 54
-AGS 2014/3-7
-AGS 2014/3-7
 
 13
 
 421.331
 Element
+Titel 6bis
+§ 34a
 § 34b
+§ 34b Abs. 2
 § 34c
 § 34d
 § 34e
@@ -1137,10 +1153,16 @@ Beschluss
 20.11.2013
 20.11.2013
 20.11.2013
+26.10.2016
+20.11.2013
+20.11.2013
 20.11.2013
 
 Inkrafttreten
 01.08.2014
+01.08.2014
+01.08.2014
+01.01.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1149,10 +1171,16 @@ Inkrafttreten
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
 AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2016/7-31
 AGS 2014/3-7
 AGS 2014/3-7
 AGS 2014/3-7
