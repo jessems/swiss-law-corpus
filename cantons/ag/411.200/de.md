@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.200"
 title: "Gesetz über die Anstellung von Lehrpersonen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/4692/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/4694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1298"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Anstellung von Lehrpersonen (GAL)
-Vom 17. Dezember 2002 (Stand 1. August 2016)
+Vom 17. Dezember 2002 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28 Abs. 3 und 75 Abs. 3 der Kantonsverfassung,
@@ -475,12 +475,25 @@ Lehrpersonen können in begründeten Fällen zu einer vertrauensärztlichen Unte
 eine Personengruppe festgelegt werden.
 2
 Es müssen mehrere Ärztinnen und Ärzte wahlweise zur Verfügung stehen.
+§ 32a * Case Management
+1
+Ist abzusehen, dass die Arbeitsunfähigkeit von Schulleitungs- und Lehrpersonen
+länger als 30 Tage dauert, meldet dies die Anstellungsbehörde umgehend dem zuständigen Departement.
+2
+Arbeitsunfähige Personen können verpflichtet werden, sich von einer durch das
+zuständige Departement bezeichneten externen Fachstelle im Rahmen eines Case
+Managements begleiten zu lassen.
 § 33
 Geistiges Eigentum
 1
 Für die Rechte an Erfindungen, gewerblichen Mustern und Modellen sowie an
 weiterem geistigen Eigentum gelten die Bestimmungen des Schweizerischen Obligationenrechts und der übrigen Bundesgesetzgebung.
+
+10
+
+411.200
 2
+
 Werke, die von Lehrpersonen in Erfüllung der dienstlichen Pflichten geschaffen
 werden, können von der Arbeitgeberin beziehungsweise vom Arbeitgeber im Rahmen der Urheberrechtsgesetzgebung des Bundes 1) entschädigungslos und ohne
 zeitliche und räumliche Beschränkung verwendet, verändert oder veräussert werden.
@@ -488,16 +501,9 @@ zeitliche und räumliche Beschränkung verwendet, verändert oder veräussert we
 Bei Lehrpersonen an den Fachhochschulen kann der Regierungsrat vorsehen, dass
 diese an der Verwertung ihrer Rechte gemäss Absatz 1 beteiligt werden, die sie in
 Ausübung ihrer Pflichten aus dem Anstellungsverhältnis gemacht haben.
-
-1)
-
-10
-
-SR 231.1
-
-411.200
 § 34
 Haftung
+1
 Lehrpersonen sind für den Schaden verantwortlich, den sie der Arbeitgeberin beziehungsweise dem Arbeitgeber absichtlich oder grobfahrlässig zufügen.
 2
 Haben mehrere Personen den Schaden verursacht, werden die Ersatzansprüche
@@ -509,41 +515,38 @@ die Lehrpersonen unverhältnismässig hart treffen würde.
 Schadenersatzansprüche verjähren 5 Jahre nach der schädigenden Handlung. Wird
 der Anspruch aus einer strafbaren Handlung hergeleitet, gelten die strafrechtlichen
 Verjährungsfristen, sofern sie länger sind.
-1
 
 5. Rechtsschutz
 § 35 * Schlichtungsverfahren
-Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gerichtlichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten, einschliesslich derjenigen nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 1), der Schlichtungskommission gemäss § 37
+Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gerichtlichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten, einschliesslich derjenigen nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 2), der Schlichtungskommission gemäss § 37
 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
-16. Mai 2000 2) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist
+16. Mai 2000 3) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist
 von 30 Tagen nach Zustellung einzuhalten.
 2
 Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid oder eine
 neue Verfügung zu. Die betroffene Person kann innert sechs Monaten nach Zustellung des neuen Entscheids gerichtliche Klage gemäss § 36 einreichen beziehungsweise innert 30 Tagen nach Zustellung der neuen Verfügung gerichtliche Beschwerde gemäss § 37 erheben. *
 1
 
+1)
+2)
+3)
+
+SR 231.1
+SR 151.1
+SAR 165.100
+
+11
+
+411.200
 § 36
 Gerichtliche Klage
 1
-Das Verwaltungsgericht beurteilt im Klageverfahren 3) *
+Das Verwaltungsgericht beurteilt im Klageverfahren 1) *
 a)
 vertragliche Streitigkeiten aus dem Anstellungsverhältnis;
 b)
 Schadenersatzforderungen der Arbeitgeberin beziehungsweise des Arbeitgebers gegen die Lehrperson und umgekehrt;
 c) * …
-
-1)
-2)
-3)
-
-SR 151.1
-SAR 165.100
-Rückwirkende Inkraftsetzung auf den 1. Oktober 2004 durch Regierungsratsbeschluss vom
-13. Oktober 2004 (AGS 2004 S. 161).
-
-11
-
-411.200
 § 37 * Gerichtliche Beschwerde
 1
 Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem
@@ -561,7 +564,7 @@ erhoben und keine Parteikosten zugesprochen. *
 Im Verfahren vor Verwaltungsgericht werden bis zu einem Streitwert von
 Fr. 30'000.– keine Verfahrenskosten erhoben.
 2
-Die Verlegung der Parteikosten richtet sich nach den Bestimmungen über das Beschwerdeverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
+Die Verlegung der Parteikosten richtet sich nach den Bestimmungen über das Beschwerdeverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2).
 
 6. Mitwirkungsrechte
 § 39
@@ -575,6 +578,18 @@ nach Möglichkeit im Voraus über Entwicklungen und Vorhaben, die für ihre Tät
 3
 Der Regierungsrat regelt das Recht auf Information und die Mitwirkungsrechte der
 Lehrerschaft in Fragen der Arbeitssicherheit und des Gesundheitsschutzes.
+
+1)
+
+2)
+
+12
+
+Rückwirkende Inkraftsetzung auf den 1. Oktober 2004 durch Regierungsratsbeschluss vom
+13. Oktober 2004 (AGS 2004 S. 161).
+SAR 271.200
+
+411.200
 § 40
 Personalverbände
 1
@@ -586,13 +601,7 @@ in der Verwaltungsorganisation und bei grossen Stellenverschiebungen rechtzeitig
 zu informieren.
 3
 Die Verbände sind zur Vertretung ihrer Mitglieder im Rechtsmittelverfahren berechtigt.
-1)
 
-12
-
-SAR 271.200
-
-411.200
 7. Besondere Bestimmungen zu den Rechtsverhältnissen im
 Volksschul- und Kindergartenbereich
 § 41
@@ -625,9 +634,12 @@ Die Schulleitung ist in jedem Fall bei allen Personalentscheiden anzuhören.
 Versicherung
 1
 Die Gemeinde beziehungsweise der Gemeindeverband versichert das Berufshaftpflichtrisiko ihrer Lehrpersonen und übernimmt die Prämien.
+
+13
+
+411.200
 § 44
 Stellenbewirtschaftung
-1
 Die Gemeinde beziehungsweise der Gemeindeverband ist verpflichtet, sich bei der
 Anstellung von Lehrpersonen an ihren Schulen an die Vorgaben des Kantons zur
 Stellenbewirtschaftung zu halten.
@@ -638,13 +650,10 @@ Volksschulen vom Kanton finanziert werden.
 3
 Er kann der Gemeinde beziehungsweise dem Gemeindeverband ausnahmsweise
 gestatten, darüber hinaus auf eigene Rechnung zusätzliche Lehrpersonen anzustellen, soweit die kantonalen Qualitäts- und Lohnvorgaben angewendet werden.
+1
 
-13
-
-411.200
 § 45
 Besondere Kostentragung
-1
 Die Gemeinde beziehungsweise der Gemeindeverband kann verpflichtet werden,
 die in Anwendung von § 13 oder § 14 Abs. 2 dieses Gesetzes entstandenen Entschädigungsansprüche der an ihren Volksschulen angestellten Lehrpersonen zu tragen.
 2
@@ -653,13 +662,15 @@ Versäumnissen der Arbeitgeberin oder des Arbeitgebers entstehen.
 3
 Der Grosse Rat regelt die Voraussetzungen und den Umfang der Kostentragung
 durch Dekret.
+1
+
 § 46
 Lehrpersonen an Kindergärten
+1
 Trifft der Grosse Rat Regelungen über den vorzeitigen Ruhestand im Sinne von
 § 14 Abs. 2 und 3 dieses Gesetzes auch für die Lehrpersonen an den Kindergärten,
 beteiligt sich der Kanton angemessen an den entstehenden Kosten. Der Grosse Rat
 regelt den Umfang.
-1
 
 8. Schluss- und Übergangsbestimmungen
 § 47
@@ -672,6 +683,10 @@ Dienstverhältnisses entspricht.
 1
 Laufende Anstellungsverhältnisse von Kindergartenlehrpersonen, die Ende 2018
 noch nicht über die erforderlichen Fachkompetenzen für das Unterrichten in Mundart verfügen, sind frist- und termingerecht auf Ende Schuljahr 2018/19 aufzulösen.
+
+14
+
+411.200
 § 48
 Publikation und Inkrafttreten
 1
@@ -681,47 +696,40 @@ Aufhebung und Anpassung geltenden Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Festsetzung des
 Schuljahresbeginns auf den Spätsommer vom 23. Juni 1987 1) aufgehoben.
-
-1)
-
-14
-
-AGS Bd. 12 S. 523
-
-411.200
 2
-
 Das Gesetz über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsgesetz,
-FHG) vom 3. Juli 1990 1) wird wie folgt geändert:
+FHG) vom 3. Juli 1990 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 3
-Das Schulgesetz vom 17. März 1981 2) wird wie folgt geändert:
+Das Schulgesetz vom 17. März 1981 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 4
 Das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) vom
-8. November 1983 3) wird wie folgt geändert:
+8. November 1983 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 5
-Das Aargauische Fachhochschulgesetz (AFHG) vom 27. Mai 1997 4) wird wie
+Das Aargauische Fachhochschulgesetz (AFHG) vom 27. Mai 1997 5) wird wie
 folgt geändert:
 Text im betreffenden Erlass eingefügt.
 6
 Das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime (Erziehungsheimgesetz)
-vom 6. Oktober 1964 5) wird wie folgt geändert:
+vom 6. Oktober 1964 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 7
 Das Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
-16. Mai 2000 6) wird wie folgt geändert:
+16. Mai 2000 7) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
 1)
 2)
-
 3)
+
 4)
 5)
 6)
+7)
 
+AGS Bd. 12 S. 523
 AGS Bd. 14 S. 397; 1997 S. 348; 2002 S. 340; 2003 S. 249 (SAR 611.100)
 AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283;
 1998 S. 175, 191; 1999 S. 119; 2000 S. 89, 111, 155, 242; 2002 S. 329, 390; 2003 S. 250
@@ -734,7 +742,6 @@ AGS 2000 S. 228 (SAR 165.100)
 15
 
 411.200
-
 § 50
 Übergangsrecht
 Die bestehenden auf Amtsdauer eingegangenen Dienstverhältnisse werden im
@@ -803,6 +810,7 @@ Beschluss
 05.06.2012
 05.06.2012
 12.01.2016
+13.09.2016
 
 Inkrafttreten
 01.07.2008
@@ -833,6 +841,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.08.2016
+01.01.2017
 
 Element
 § 16 Abs. 4
@@ -863,6 +872,7 @@ Element
 § 38a
 § 50 Abs. 3
 § 47a
+§ 32a
 
 Änderung
 geändert
@@ -890,6 +900,7 @@ eingefügt
 geändert
 Titel geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -923,6 +934,7 @@ AGS 2012/7-6
 AGS 2012/7-6
 AGS 2012/7-6
 AGS 2016/3-17
+AGS 2016/7-8
 
 17
 
@@ -945,6 +957,7 @@ Element
 § 13 Abs. 2
 § 16 Abs. 4
 § 18a
+§ 32a
 § 35
 § 35 Abs. 2
 § 36 Abs. 1
@@ -977,6 +990,7 @@ Beschluss
 04.12.2007
 24.10.2006
 05.06.2012
+13.09.2016
 04.12.2007
 05.06.2012
 06.12.2011
@@ -1007,6 +1021,7 @@ Inkrafttreten
 01.01.2009
 01.07.2008
 01.01.2013
+01.01.2017
 01.01.2009
 01.01.2013
 01.01.2013
@@ -1036,6 +1051,7 @@ totalrevidiert
 aufgehoben
 eingefügt
 geändert
+eingefügt
 eingefügt
 totalrevidiert
 geändert
@@ -1067,6 +1083,7 @@ AGS 2008 S. 93
 AGS 2008 S. 364
 AGS 2008 S. 67
 AGS 2012/7-6
+AGS 2016/7-8
 AGS 2008 S. 364
 AGS 2012/7-6
 AGS 2012/5-2
