@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.14"
 title: "Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.14/versions/1858/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.14/versions/2185/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14010"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften
 
-vom 18.09.2014 (Stand 01.01.2015)
+vom 18.09.2014 (Stand 01.01.2017)
 
 Das Interkantonale Organ technische Handelshemmnisse
 
@@ -26,10 +26,10 @@ beschliesst:[^2]
 <sup>1</sup> Folgende revidierte Brandschutzvorschriften VKF werden für verbindlich erklärt:
 
 - a) Brandschutznorm (1_15de/1.1.2015);
-- b) Brandschutzrichtlinie «Begriffe und Definitionen» (10_15de/1.1.2015);
+- b)\* Brandschutzrichtlinie «Begriffe und Definitionen» (10_15de/1.1.2017);
 - c) Brandschutzrichtlinie «Qualitätssicherung im Brandschutz» (11_15de/1.1.2015);
 - d) Brandschutzrichtlinie «Brandverhütung und organisatorischer Brandschutz» (12_15de/1.1.2015);
-- e) Brandschutzrichtlinie «Baustoffe und Bauteile» (13_15de/1.1.2015);
+- e)\* Brandschutzrichtlinie «Baustoffe und Bauteile» (13_15de/1.1.2017);
 - f) Brandschutzrichtlinie «Verwendung von Baustoffen» (14_15de/1.1.2015);
 - g) Brandschutzrichtlinie «Brandschutzabstände Tragwerke Brandabschnitte» (15_15de/1.1.2015);
 - h) Brandschutzrichtlinie «Flucht- und Rettungswege» (16_15de/1.1.2015);
@@ -53,12 +53,16 @@ nGS 2015-045
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-045 | 18.09.2014 | 01.01.2015 |
+| Ziff. 1, Abs. 1, b) | geändert | – | 22.09.2016 | 01.01.2017 |
+| Ziff. 1, Abs. 1, e) | geändert | – | 22.09.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 18.09.2014 | 01.01.2015 | Erlass | Grunderlass | 2015-045 |
+| 22.09.2016 | 01.01.2017 | Ziff. 1, Abs. 1, b) | geändert | – |
+| 22.09.2016 | 01.01.2017 | Ziff. 1, Abs. 1, e) | geändert | – |
 
 [^1]: sGS 552.531.
 [^2]: In Vollzug ab 1. Januar 2015.
