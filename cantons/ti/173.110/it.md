@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2015-10-02"
-source: "https://www.lexfind.ch/tolv/107012/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/107015/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -151,9 +151,10 @@ pubblicazione del bando di concorso.
 Persone disabili e casi sociali
 1Le persone disabili o con problemi sociali che possono essere integrate
 Art. 12
-professionalmente nell’amministrazione cantonale, ma non rispondono o non rispondono appieno
-ai requisiti della funzione vengono assunte in base al regolamento sul personale ausiliario dello
-Stato del 3 aprile 1990.
+professionalmente nell’Amministrazione cantonale, ma non rispondono o non rispondono appieno
+ai requisiti della funzione, sono assunte con un contratto di lavoro di durata indeterminata in base
+2
+al regolamento sul personale ausiliario dello Stato.
 2I dipendenti dello Stato che successivamente al periodo di prova divengono persone disabili o
 con problemi sociali devono essere mantenuti nella medesima funzione o reintegrati in un’altra
 funzione per quanto ciò sia ragionevolmente esigibile, grazie anche alle misure di cui all’art. 5a
@@ -193,16 +194,19 @@ Valutazione periodica
 Art. 15
 e a quello incaricato.
 2Ai docenti si applicano le disposizioni per i loro rispettivi ordini di scuola.
+
+2
+
+Cpv. modificato dal R 18.5.2016; in vigore dal 1.1.2017 - BU 2016, 234.
+
 Occupazione accessoria
 a) Per gli impiegati
-
 1L’autorizzazione per l’esercizio di un’occupazione accessoria è di competenza del
 Art. 16
 Direttore di divisione o del Segretario generale, sentito il rispettivo funzionario dirigente. È
 riservata la facoltà dell’Autorità di nomina di revocare in ogni tempo l’autorizzazione se dovessero
 manifestarsi ragioni di opportunità contrarie.
 2L’autorizzazione deve essere trasmessa ai servizi centrali.
-
 b) Per i docenti
 1Per i docenti cantonali l’autorizzazione è di competenza del servizio centrale, sentiti i
 Art. 17
@@ -257,9 +261,10 @@ di famiglia, di domicilio o d’indirizzo.
 immediatamente all’Ufficio degli stipendi e delle assicurazioni i fatti suscettibili di fondare,
 modificare o estinguere il diritto alla percezione. Le indennità indebitamente percepite sono
 compensate sullo stipendio, riservate le eventuali sanzioni disciplinari.
-3I beneficiari di indennità che omettono la notifica, perdono il diritto al rimborso trascorsi sei mesi
-dalla fine del mese in cui si è verificato l’evento.
 
+3I beneficiari di indennità che omettono la notifica, perdono il diritto al rimborso trascorsi sei mesi
+
+dalla fine del mese in cui si è verificato l’evento.
 Fumo
 1All’interno dell’Amministrazione cantonale e nei veicoli dello Stato è vietato fumare.
 Art. 23
@@ -297,7 +302,7 @@ parziale) usufruendo dei propri giorni di vacanza o di gratifica, previa autoriz
 medico curante e per i casi d’infortunio anche dell’assicurazione LAINF, in ogni caso con
 comunicazione al servizio medico del personale; i giorni di assenza per il periodo di vacanza
 sono computati quali giorni interi, di vacanza o di gratifica, anche in caso di inabilità lavorativa
-2
+3
 parziale;
 d) deve, se l’assenza supera tre giorni consecutivi (festivi compresi), esibire un certificato
 d’inabilità lavorativa su modulo ufficiale redatto da un medico autorizzato a esercitare in
@@ -313,6 +318,11 @@ d’inabilità lavorativa già dal primo giorno di assenza quando le assenze inf
 ripetono con frequenza.
 5I servizi centrali del personale possono, autonomamente o su richiesta dei funzionari dirigenti,
 procedere a controlli diretti delle assenze.
+
+3
+
+Lett. modificata dal R 13.5.2015; in vigore dal 1.6.2015 - BU 2015, 243.
+
 Medico del personale
 1Il Medico del personale:
 Art. 27
@@ -320,11 +330,7 @@ a) autorizza eccezioni ai divieti prescritti all’art. 26 cpv. 1 lett. b;
 b) autorizza preventivamente la fisioterapia e le altre cure mediche riconosciute
 dall’assicurazione di base contro le malattie (LAMal); la domanda va presentata con la
 necessaria documentazione medica almeno 15 giorni prima dell’inizio delle stesse;
-2
-
-Lett. modificata dal R 13.5.2015; in vigore dal 1.6.2015 - BU 2015, 243.
-
-decide previa richiesta scritta, con l’allegazione di un certificato medico dal primo giorno della
+c) decide previa richiesta scritta, con l’allegazione di un certificato medico dal primo giorno della
 presa a carico, il recupero di vacanze o di congedi per gratifica sensibilmente turbati da
 malattia o da infortunio del dipendente, ammesso che ciò abbia causato il rientro anticipato al
 domicilio per problemi di salute o l’ospedalizzazione. Per i docenti il recupero è limitato ai
@@ -339,8 +345,6 @@ sua abilità lavorativa.
 3L’assenza per malattia del dipendente che per decisione del Medico del personale non è
 giustificata è considerata arbitraria. Resta riservata la procedura disciplinare.
 4Il Consiglio di Stato può designare, a sostegno del Medico del personale, dei medici di fiducia.
-c)
-
 Assenze per visita medica o simili
 1Le assenze programmabili di visite mediche, fisioterapia e simili devono tenere conto
 Art. 28
@@ -380,6 +384,7 @@ dell’anno scolastico.
 godute è dato, fino a un massimo di quattro settimane, soltanto se interviene:
 a) nel corso del primo anno d’impiego;
 b) da aprile a giugno negli anni successivi.
+
 Congedi pagati
 A. In generale
 1Il diritto al congedo pagato è proporzionato al grado d’occupazione del momento in cui
@@ -387,10 +392,8 @@ Art. 32
 inizia l’evento.
 2La richiesta dei congedi di cui all’art. 46 cpv. 1 lett. a), b), c), d) LORD deve essere sottoposta
 con ragionevole anticipo al proprio funzionario dirigente, accompagnata dalla relativa attestazione.
-
 3Il congedo è concesso nella misura in cui sia compatibile con le esigenze di servizio.
 4Per gli impiegati i congedi pagati vengono decisi dal servizio centrale su preavviso dei funzionari
-
 dirigenti.
 5Per i docenti cantonali i congedi dell’art. 47 e 48 LORD vengono decisi dal servizio centrale su
 preavviso del direttore dell’istituto scolastico sede di servizio e del superiore diretto, mentre i
@@ -402,7 +405,7 @@ e 48 LORD devono essere comunicati tempestivamente al proprio funzionario dirige
 direttore dell’istituto scolastico.
 B. In particolare
 I. Affari sindacali
-3
+4
 1Per gli impiegati i congedi per affari o per formazione sindacale riconosciuti sono
 Art. 33
 concessi nel seguente modo:
@@ -443,6 +446,10 @@ servizio, entro 30 giorni dall’evento.
 3Per i docenti il diritto al recupero decade se l’evento si verifica durante le vacanze scolastiche e i
 giorni di diritto si estinguono all’interno delle stesse. Se i giorni di diritto non si estinguono, i giorni
 rimanenti prolungano le vacanze scolastiche.
+4
+
+Art. modificato dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 454.
+
 V. Trasloco
 Art. 37
 
@@ -452,12 +459,7 @@ Gratifica per anzianità di servizio
 1Per gli impiegati e i docenti la gratifica corrisponde a un mese di congedo pagato ed è
 Art. 38
 pari a 20 giorni lavorativi.
-3
-
-Art. modificato dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 454.
-
 2Il diritto alla gratifica è ridotto proporzionalmente al grado d’occupazione del giorno in cui matura
-
 il diritto.
 3Per gli impiegati la gratifica deve essere consumata entro i quattro anni successivi all’anno in cui
 è maturata.
@@ -508,6 +510,7 @@ rapporto d’impiego o, in via eccezionale previa autorizzazione dell’autorit�
 per un massimo di 6 anni se il congedo è preso parzialmente.
 6Il diritto al congedo non pagato è proporzionato al grado d’occupazione del dipendente al
 momento della relativa decisione.
+
 Congedi pagati o non pagati a tempo parziale
 Art. 43
 I congedi devono essere effettuati nei termini massimi previsti dalla legge,
@@ -517,9 +520,7 @@ Congedo per dipendenti occupati a turni
 1I dipendenti occupati a turni hanno diritto almeno a 102 giorni di congedo all’anno
 Art. 44
 comprese le festività previste dall’art. 46 cpv. 3 LORD.
-
 2Le singole unità amministrative regolano, in modo autonomo, la compensazione dei congedi
-
 annuali, ritenuto che il dipendente goda di regola 8,5 giorni effettivi di congedo al mese equamente
 ripartiti.
 3Il dipendente che entra o che lascia il servizio nel corso dell’anno, ha diritto a un numero di giorni
@@ -567,6 +568,7 @@ se del caso, esercitata dal Autorità di nomina.
 i diritti del dipendente di cui all’art. 36 cpv. 2 LORD.
 6Copia delle decisioni disciplinari deve essere trasmessa al servizio centrale e al dipartimento
 interessato.
+
 Attestato di servizio
 1L’attestato di servizio, steso dal rispettivo funzionario dirigente, è controfirmato e
 Art. 48
@@ -578,9 +580,7 @@ Commissione conciliativa
 1La commissione è composta da cinque membri, due designati dal Consiglio di Stato,
 Art. 49
 due designati dalle Associazioni del personale e da un presidente designato di comune accordo.
-
 2La commissione resta in carica quattro anni. La sua elezione avviene entro il 31 dicembre
-
 dell’anno in cui è eletto il Consiglio di Stato e con effetto a contare dal 1° gennaio dell’anno
 successivo.
 3Il presidente è tenuto a indire entro un termine di 15 giorni, a decorrere dalla prospettazione di
@@ -627,6 +627,7 @@ l’assenza superiore ai 15 giorni consecutivi. Durante il periodo biennale tutt
 computate per stabilire il diritto allo stipendio secondo l’art. 23 cpv. 1 LStip.
 2La decisione di riduzione o di soppressione del diritto allo stipendio secondo l’art. 23 cpv. 8 LStip
 spetta ai servizi centrali.
+
 Trattenute sullo stipendio
 1La compensazione per pretese dello Stato sullo stipendio del dipendente può avvenire
 Art. 53
@@ -641,7 +642,6 @@ si applica l’art. 7 cpv. 3 della LStip.
 2Alle docenti e ai docenti di scuola elementare, speciale e media per l’assistenza alla refezione
 degli allievi è riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di fr. 16.– per 1 ora
 effettiva di assistenza.
-
 Modalità di pagamento dello stipendio
 Art. 55
 Lo stipendio viene accreditato su di un conto corrente personale postale o bancario in
@@ -686,6 +686,7 @@ oppure nell’ambito della medesima funzione, il passaggio nelle classi indicate
 medesima funzione.
 3La riclassificazione consiste nell’assegnazione di una nuova classe di stipendio a una
 determinata funzione.
+
 b) Stipendio
 1Nei casi di promozione o di riclassificazione, il nuovo stipendio corrisponde almeno
 Art. 59
@@ -703,9 +704,7 @@ Art. 60
 sostituzione.
 2Per periodi superiori, la sostituzione può essere concessa dalla Sezione delle risorse umane su
 richiesta motivata e preavvisata dal rispettivo Direttore di Divisione e dei segretari generali.
-
 3Deroghe al cpv. 1 sono decise di volta in volta dalla Sezione delle risorse umane, sentito il
-
 rispettivo Direttore di divisione e dei segretari generali.
 Supplenze
 a) in generale
@@ -753,7 +752,9 @@ conseguito o presumibile, fino a un massimo del 50% di riduzione, quando il post
 è a tempo parziale oppure quando il dipendente o beneficiario intraprende un’attività indipendente.
 6Per posto di lavoro adeguato ai sensi dell’art. 18a LStip si intende quello conforme alle capacità,
 e/o alle qualifiche professionali del dipendente.
+
 7Le prestazioni di cui all’art. 18 cpv. 3 LStip sono sospese quando il dipendente o il beneficiario
+
 accetta o trova un posto di lavoro nel settore privato; essa ricomincia a decorrere qualora
 l’interessato sia licenziato senza sua colpa.
 Trasferimento in funzione inferiore
@@ -768,10 +769,7 @@ nella classe della nuova funzione con gli aumenti maturati maggiorati dell’ind
 calcolata come differenziale fra i massimi delle due classi. L’indennità d’uscita viene corrisposta
 giusta l’art. 18 LStip (indennità unica per dipendenti fino al 49° anno d’età; indennità ricorrente per
 i dipendenti dal 50° al 59° anno d’età compreso).
-
-3In
-
-caso di trasferimento a una funzione inferiore in seguito a incapacità, inadempienze e
+3In caso di trasferimento a una funzione inferiore in seguito a incapacità, inadempienze e
 mancanza di produttività, situazioni conflittuali, il titolare viene inserito nella classe della nuova
 funzione con gli aumenti maturati.
 Protezione giuridica
