@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "450.11"
 title: "Verordnung des Regierungsrates zum Gesetz zum Schutz und zur Pflege der Natur und der Heimat"
 lang: "de"
-version: "2016-10-29"
-source: "https://www.lexfind.ch/tolv/91887/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/91893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18420"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz zum Schutz
 und zur Pflege der Natur und der Heimat
-vom 29. März 1994 (Stand 29. Oktober 2016)
+vom 29. März 1994 (Stand 1. Januar 2017)
 
 1. Allgemeines
 § 1
@@ -435,8 +435,7 @@ Inventare
 der kantonale Richtplan,
 2.
 das Inventar der Kunstdenkmäler,
-3.
-das Hinweisinventar alter Bauten und Ortsbilder im Kanton Thurgau,
+3. * das Hinweisinventar Bauten,
 4.
 das Inventar der kirchlichen Kunst.
 2 Als Inventare des Bundes sind namentlich zu beachten:
@@ -449,13 +448,17 @@ das Inventar der neueren Schweizer Architektur;
 das Inventar schützenswerter Ortsbilder der Schweiz;
 4.
 das Inventar der historischen Verkehrswege.
-§ 44
-Historischer Mehrwert
-1 Die Bezeichnung der Gebäude, bei welchen der Kanton gemäss § 18 Absatz 4 des
-Gesetzes die Gebäudeversicherungsprämie für den historischen Mehrwert übernimmt, erfolgt auf Gesuch des Eigentümers oder von Amtes wegen mit dessen Zustimmung.
-2 Der historische Mehrwert des Gebäudes wird aufgrund einer Schätzung durch die
-Gebäudeversicherung unter Mitwirkung des Amtes für Denkmalpflege ermittelt und
-zur Information des Eigentümers auf der Versicherungspolice aufgeführt.
+§ 43a * Hinweisinventar Bauten
+1 Im Hinweisinventar Bauten werden nach denkmalpflegerischen Grundsätzen Bauten erfasst, welche von kulturgeschichtlicher Bedeutung sind oder sein könnten.
+2 Die erfassten Bauten werden, abgestuft nach ihrer kulturgeschichtlichen Bedeutung, als "besonders wertvoll" oder "wertvoll" klassiert.
+3 Über "besonders wertvolle" und "wertvolle" Objekte ist ein Entscheid nach § 10
+des Gesetzes zu fällen.
+4 Bei "besonders wertvollen" und "wertvollen" Objekten wird im Hinweisinventar
+Bauten in geeigneter Weise vermerkt, ob
+1.
+das Objekt rechtskräftig unter Schutz gestellt wurde;
+2.
+das Objekt rechtskräftig nicht unter Schutz gestellt wurde;
 
 11
 
@@ -463,6 +466,21 @@ zur Information des Eigentümers auf der Versicherungspolice aufgeführt.
 
 RRV Natur- und Heimatschutz (RRV NHG)
 
+3.
+über das Objekt noch kein Entscheid über den Schutz gefällt wurde.
+5 Das Hinweisinventar Bauten kann Informationen zu weiteren Bauten enthalten,
+insbesondere über solche, welche durch ihre Stellung im Ortsbild oder ihre Wechselwirkung mit anderen Objekten von Bedeutung sein können. Solche Bauten werden
+als "bemerkenswert" klassiert.
+6 Bauten, welche im Rahmen der Inventarisationsarbeiten weder als "besonders
+wertvoll", noch als "wertvoll" oder "bemerkenswert" klassiert wurden, werden im
+Hinweisinventar Bauten als "aufgenommen" bezeichnet.
+§ 44
+Historischer Mehrwert
+1 Die Bezeichnung der Gebäude, bei welchen der Kanton gemäss § 18 Absatz 4 des
+Gesetzes die Gebäudeversicherungsprämie für den historischen Mehrwert übernimmt, erfolgt auf Gesuch des Eigentümers oder von Amtes wegen mit dessen Zustimmung.
+2 Der historische Mehrwert des Gebäudes wird aufgrund einer Schätzung durch die
+Gebäudeversicherung unter Mitwirkung des Amtes für Denkmalpflege ermittelt und
+zur Information des Eigentümers auf der Versicherungspolice aufgeführt.
 § 45
 Gebäudeversicherung
 1 Der Kanton versichert den historischen Mehrwert sämtlicher vom Regierungsrat
@@ -479,26 +497,6 @@ Besondere Aufgaben der Fachstelle
 1 Der Fachstelle obliegen insbesondere
 1.
 die Wahrung der archäologischen Fundstellen und Objekte,
-2.
-die Durchführung und Beaufsichtigung sämtlicher archäologischer Grabungen
-sowie in Absprache mit dem Amt für Denkmalpflege die bauanalytischen Untersuchungen,
-3.
-die Sicherstellung archäologischer Bodenfunde und Befunde sowie von Naturkörpern erd- und vegetationsgeschichtlicher Art,
-4.
-der Unterhalt von Ruinen,
-5.
-die archäologische Prospektion,
-6.
-die Bearbeitung und Nachführung des archäologischen Fundstelleninventars
-sowie die Inventarisierung der Bodenfunde.
-§ 47
-Such- und Untersuchungsbewilligung
-1 Die Bewilligung nach § 9 des Gesetzes erteilt die Fachstelle.
-2 Der Bewilligungspflicht unterliegen insbesondere das Graben, Tauchen und systematische Absuchen nach archäologischen Gegenständen.
-3 Die Bewilligung wird nur erteilt, wenn Gewähr für fachkundiges Vorgehen besteht
-und die Eigentumsrechte des Kantons nicht geschmälert werden.
-4 Die Bewilligung kann mit Auflagen bezüglich der Pflicht zur Dokumentation und
-Publikation verbunden werden. Das Publikationsrecht ist dem Kanton vorbehalten.
 
 1)
 
@@ -508,8 +506,30 @@ Publikation verbunden werden. Das Publikationsrecht ist dem Kanton vorbehalten.
 
 RRV Natur- und Heimatschutz (RRV NHG)
 
+2.
+3.
+4.
+5.
+6.
+
 450.11
 
+die Durchführung und Beaufsichtigung sämtlicher archäologischer Grabungen
+sowie in Absprache mit dem Amt für Denkmalpflege die bauanalytischen Untersuchungen,
+die Sicherstellung archäologischer Bodenfunde und Befunde sowie von Naturkörpern erd- und vegetationsgeschichtlicher Art,
+der Unterhalt von Ruinen,
+die archäologische Prospektion,
+die Bearbeitung und Nachführung des archäologischen Fundstelleninventars
+sowie die Inventarisierung der Bodenfunde.
+
+§ 47
+Such- und Untersuchungsbewilligung
+1 Die Bewilligung nach § 9 des Gesetzes erteilt die Fachstelle.
+2 Der Bewilligungspflicht unterliegen insbesondere das Graben, Tauchen und systematische Absuchen nach archäologischen Gegenständen.
+3 Die Bewilligung wird nur erteilt, wenn Gewähr für fachkundiges Vorgehen besteht
+und die Eigentumsrechte des Kantons nicht geschmälert werden.
+4 Die Bewilligung kann mit Auflagen bezüglich der Pflicht zur Dokumentation und
+Publikation verbunden werden. Das Publikationsrecht ist dem Kanton vorbehalten.
 § 48
 Begriffe
 1 Fundstellen sind Fundstätten aus urgeschichtlicher und historischer oder neuerer
@@ -522,6 +542,17 @@ tierischer oder pflanzlicher Herkunft, Mooreichen, Findlinge, Mineralien und der
 Sicherung von Funden
 1 Zur Sicherung des Eigentums an wissenschaftlichen Gegenständen gemäss Artikel 724 des Schweizerischen Zivilgesetzbuches 1) kann die Fachstelle die erforderlichen Massnahmen, insbesondere die Einstellung von Bauarbeiten, anordnen. Die
 Anordnungen sind sofort vollstreckbar.
+
+1)
+
+SR 210
+
+13
+
+450.11
+
+RRV Natur- und Heimatschutz (RRV NHG)
+
 § 50
 Meldepflicht
 1 Finder von herrenlosen Naturkörpern oder Altertümern oder der Eigentümer des
@@ -535,7 +566,7 @@ Fachstelle zu melden.
 4. Übergangs-, Schluss- und Strafbestimmungen
 § 51
 Strafbestimmung
-1 Soweit nicht die Strafbestimmungen des Bundesgesetzes über den Natur- und Heimatschutz2) zur Anwendung kommen, wird mit Busse bis Fr. 5000.– bestraft, wer
+1 Soweit nicht die Strafbestimmungen des Bundesgesetzes über den Natur- und Heimatschutz1) zur Anwendung kommen, wird mit Busse bis Fr. 5000.– bestraft, wer
 vorsätzlich oder fahrlässig
 1.
 gegen das Sammel- und Fangverbot nach § 36 verstösst,
@@ -545,19 +576,6 @@ die Bestimmungen zum Schutz der Pilze nach den §§ 38 bis 40 missachtet,
 gegen das Abbrennverbot nach § 41 verstösst oder
 4.
 seinen Pflichten nach § 50 Absatz 1 nicht nachkommt.
-
-1)
-2)
-
-SR 210
-SR 451
-
-13
-
-450.11
-
-RRV Natur- und Heimatschutz (RRV NHG)
-
 § 52
 Beiträge, Abgeltungen
 1 Beiträge und Abgeltungen nach § 18 des Gesetzes werden nur für Massnahmen
@@ -571,7 +589,11 @@ Inkrafttreten
 1 Das Gesetz zum Schutz und zur Pflege der Natur und der Heimat vom
 8. April 1992 und diese Verordnung treten auf den 1. April 1994 in Kraft.
 
+1)
+
 14
+
+SR 451
 
 450.11
 
@@ -611,6 +633,8 @@ Titel 2.3.4.
 § 38 Abs. 2
 § 38 Abs. 4
 § 39 Abs. 1
+§ 43 Abs. 1, 3.
+§ 43a
 § 53
 Anhang II
 
@@ -647,6 +671,8 @@ Beschluss
 25.10.2016
 25.10.2016
 25.10.2016
+13.12.2016
+13.12.2016
 19.03.2002
 25.10.2016
 
@@ -683,6 +709,8 @@ Inkrafttreten
 29.10.2016
 29.10.2016
 29.10.2016
+01.01.2017
+01.01.2017
 01.04.2002
 29.10.2016
 
@@ -720,6 +748,8 @@ aufgehoben
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
 Inhalt geändert
 
 Amtsblatt
@@ -755,6 +785,8 @@ ABl. 13/1994
 43/2016
 43/2016
 43/2016
+50/2016
+50/2016
 12/2002
 43/2016
 
