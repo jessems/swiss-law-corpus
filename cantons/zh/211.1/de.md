@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2016-11-07"
-source: "https://www.lexfind.ch/tolv/125479/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/125484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -113,8 +113,10 @@ A. Organisation
 § 8. 1 Jedes Bezirksgericht besteht aus einer vollamtlichen Präsi- Mitglieder
 dentin oder einem vollamtlichen Präsidenten sowie vollamtlichen und
 teilamtlichen Mitgliedern.
-2 Der Kantonsrat legt auf Antrag des Obergerichts für jedes Bezirksgericht die Stellenprozente und die Mindestzahl der Mitglieder fest.
-3 Das Obergericht bestimmt jeweils vor den Wahlen für jedes Bezirksgericht nach dessen Anhörung die Zahl der voll- und teilamtlichen Mitglieder und legt die Beschäftigungsgrade für die Teilämter
+2 Wählbar als Mitglied ist, wer ein juristisches Studium gemäss Art. 7
+Abs. 1 lit. a des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 (BGFA)40 abgeschlossen hat.54
+3 Der Kantonsrat legt auf Antrag des Obergerichts für jedes Bezirksgericht die Stellenprozente und die Mindestzahl der Mitglieder fest.
+4 Das Obergericht bestimmt jeweils vor den Wahlen für jedes Bezirksgericht nach dessen Anhörung die Zahl der voll- und teilamtlichen Mitglieder und legt die Beschäftigungsgrade für die Teilämter
 fest. Dies gilt auch bei Ersatzwahlen.
 § 9. 1 Das Obergericht bestimmt die Zahl der Vizepräsidentin- Vizepräsidien
 nen und -präsidenten sowie der Einzelrichterinnen und -richter der und Einzelrichter
@@ -129,7 +131,6 @@ gerichte
 a. des Arbeitsgerichts,
 b. des Mietgerichts,
 c. des Jugendgerichts.
-
 1. 1. 17 - 95
 
 3
@@ -143,7 +144,7 @@ Ersatzmitglieder
 § 11. 1 Das Obergericht kann auf Antrag eines Bezirksgerichts
 Ersatzmitglieder ernennen. Es bestimmt deren Befugnisse.
 2 Als Ersatzmitglied kann ernannt werden, wer in der Schweiz politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen
-Rechte vom 17. Dezember 197624 hat.
+Rechte vom 17. Dezember 197624 hat und ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a BGFA40 abgeschlossen hat.55
 
 Wahl der
 Beisitzenden
@@ -946,7 +947,7 @@ Tätigkeit länger als acht Jahre zurückliegt.
 § 98. 1 Die Oberstaatsanwaltschaft erteilt das Wahlfähigkeits- b. Erteilung
 und Entzug
 zeugnis an Bewerberinnen oder Bewerber, die
-a. ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a des Anwaltsgesetzes vom 23. Juni 2000 (BGFA)40 abgeschlossen haben,
+a. ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a BGFA40, 55 abgeschlossen haben,
 b. über mehrjährige Berufstätigkeit in Rechtspflege oder Advokatur
 in der Schweiz verfügen und
 c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
@@ -1925,6 +1926,12 @@ von ab dem 1. Juli 2012
 a. nachträglich erhobenen Nichtigkeitsbeschwerden,
 b. eingereichten Revisionsbegehren gegen Entscheide des Kassationsgerichts.
 3 Das Obergericht entscheidet in Fünferbesetzung.
+
+Übergangsbestimmung zur Änderung vom 30. November 2015
+(OS 71, 439)
+Wer im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2015 als Mitglied eines Bezirksgerichts gewählt ist, kann wiedergewählt werden, auch wenn diese Person die Voraussetzung gemäss § 8
+Abs. 2 nicht erfüllt.
+
 1
 
 OS 65, 520.
@@ -1941,8 +1948,18 @@ Inkrafttreten: 1. Januar 2011.
 12 LS 211.17.
 13 LS 211.23.
 14 LS 213.23.
-15 LS 230.
-16 LS 232.3.
+2
+
+42
+
+GOG
+
+211.1
+
+15
+
+LS 230.
+LS 232.3.
 17 LS 351.
 18 LS 550.1.
 19 LS 551.1.
@@ -1955,18 +1972,8 @@ Inkrafttreten: 1. Januar 2011.
 26 SR 220.
 27 SR 221.213.2.
 28 SR 272.
-2
-
-42
-
-GOG
-
-211.1
-
-29
-
-SR 281.1.
-SR 291.
+29 SR 281.1.
+30 SR 291.
 31 SR 311.0.
 32 SR 311.1.
 33 SR 312.0.
@@ -1993,7 +2000,18 @@ Kraft seit 1. Juni 2015.
 Kraft seit 1. Juni 2015.
 48 Eingefügt durch G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In
 Kraft seit 1. Juni 2015.
-49 Fassung gemäss G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In
+16
+
+1. 1. 17 - 95
+
+43
+
+211.1
+49
+
+GOG
+
+Fassung gemäss G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In
 Kraft seit 1. Juni 2015.
 50 Eingefügt durch G über das Meldewesen und die Einwohnerregister vom
 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
@@ -2002,8 +2020,9 @@ Kraft seit 1. Juni 2015.
 52 Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
 53 Fassung gemäss G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In
 Kraft seit 7. November 2016 (ABl 2016-11-18).
-30
+54 Eingefügt durch G vom 30. November 2015 (OS 71, 439; ABl 2015-04-24). In
+Kraft seit 1. Januar 2017.
+55 Fassung gemäss G vom 30. November 2015 (OS 71, 439; ABl 2015-04-24). In
+Kraft seit 1. Januar 2017.
 
-1. 1. 17 - 95
-
-43
+44
