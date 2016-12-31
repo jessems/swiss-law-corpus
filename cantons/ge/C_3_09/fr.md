@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 3 09"
 title: "Loi relative au Fonds cantonal d'art contemporain"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/179793/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/179794/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31858"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ du 7 mai 2010
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 Art. 1 Buts
-Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds propre affecté de l'Etat, rattaché au service cantonal de la culture du département de l’instruction publique,
-de la culture et du sport (ci-après : département), et qui a pour buts :
+Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds propre affecté de l'Etat, rattaché au service de la culture (2) du département de l’instruction publique, de la
+culture et du sport (ci-après : département), et qui a pour buts :
 a) de promouvoir et soutenir la création actuelle dans les domaines de l’art contemporain et du design dans le canton de Genève et sa région;
 b) de contribuer à la qualité artistique des édifices et espaces publics ainsi qu'à la mise en valeur des sites et paysages;
 c) d’enrichir le patrimoine artistique de l'Etat dans les domaines précités;
@@ -31,11 +31,11 @@ Art. 2 Financement
 1 Le montant de l'attribution budgétaire annuelle pour les activités décrites à l'article 3 est inscrit au budget de la politique publique concernée. Le montant de l'attribution est dans la
 règle de 1 500 000 F; il n'est accordé qu'à la condition et dans la mesure de l'autorisation de dépense octroyée par le Grand Conseil au Conseil d'Etat dans le cadre du vote du budget
 annuel.(1)
-2 Le service cantonal de la culture gère les crédits alloués au Fonds pour les activités décrites à l'article 3 conformément aux dispositions de la loi sur la gestion administrative et
-financière de l'Etat, du 4 octobre 2013.(1)
-3 La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du service cantonal de la culture.
+2 Le service de la culture (2) gère les crédits alloués au Fonds pour les activités décrites à l'article 3 conformément aux dispositions de la loi sur la gestion administrative et financière
+de l'Etat, du 4 octobre 2013.(1)
+3 La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du service de la culture (2).
 Art. 3 Utilisation des crédits alloués
-1 Les crédits alloués au service cantonal de la culture pour le Fonds sont destinés à l'accomplissement des buts décrits à l'article 1.
+1 Les crédits alloués au service de la culture (2) pour le Fonds sont destinés à l'accomplissement des buts décrits à l'article 1.
 2 Ils sont notamment utilisés pour :
 a) effectuer des commandes d'œuvres conçues en rapport aux édifices et espaces publics, aux sites et paysages;
 b) acquérir des œuvres mobiles d’art moderne ou contemporain afin d'enrichir la collection d'art de l'Etat (ci-après : la collection du Fonds);
@@ -50,7 +50,7 @@ h) conserver les œuvres de la collection du Fonds conformément à l'article 7,
 Art. 4 Appel et concours
 1 Les commandes d'œuvres ou de réalisations intégrées sont effectuées soit par appel direct, soit par concours ouvert, ou sur invitation.
 2 L'attribution de bourses peut également se faire sur concours.
-3 Les jurys appelés à juger les concours sont désignés par le service cantonal de la culture pour chaque concours.
+3 Les jurys appelés à juger les concours sont désignés par le service de la culture (2) pour chaque concours.
 Art. 5 Commission consultative
 1 Il est constitué une commission consultative (ci-après : la commission) ayant les attributions suivantes :
 a) donner son préavis :
@@ -66,10 +66,10 @@ leur intérêt en matière artistique.
 5 La commission est présidée par le conseiller culturel en art contemporain.
 6 Des experts peuvent être adjoints à la commission à titre temporaire.
 Art. 6 Règlement interne
-Le service cantonal de la culture édicte un règlement interne pour assurer le bon fonctionnement des travaux de la commission.
+Le service de la culture (2) édicte un règlement interne pour assurer le bon fonctionnement des travaux de la commission.
 Art. 7 Gestion du Fonds
-1 Le Fonds dépend du service cantonal de la culture.
-2 Le service cantonal de la culture :
+1 Le Fonds dépend du service de la culture (2).
+2 Le service de la culture (2) :
 a) a la compétence exclusive pour toute acquisition d'œuvre d'art pour le compte de l'Etat;
 b) assume les tâches administratives et scientifiques liées à l'accomplissement des buts énoncés à l'article 1;
 c) peut soumettre à la commission toute proposition allant dans le sens de la réalisation de ces buts;
@@ -79,8 +79,8 @@ f) dresse l'inventaire, assure la conservation et la restauration des œuvres co
 g) développe les outils de connaissance artistique et théorique nécessaires à la documentation et à la diffusion des œuvres de la collection du Fonds;
 h) met en valeur la collection du Fonds dans le respect du droit de la propriété intellectuelle.
 Art. 8 Soutien aux communes
-1 Les communes peuvent solliciter le service cantonal de la culture pour un conseil d'ordre artistique, une aide technique, ou un appui financier pour tout projet de commande publique.
-2 La commune intéressée adresse un dossier de projet au service cantonal de la culture, qui en saisit la commission pour préavis.
+1 Les communes peuvent solliciter le service de la culture (2) pour un conseil d'ordre artistique, une aide technique, ou un appui financier pour tout projet de commande publique.
+2 La commune intéressée adresse un dossier de projet au service de la culture (2), qui en saisit la commission pour préavis.
 3 Le département décide de l'octroi et du montant de l'aide, compte tenu, notamment, de la capacité financière de la commune.
 Art. 9 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
@@ -102,8 +102,11 @@ Entrée en vigueur
 06.07.2010
 
 04.10.2013
+01.01.2017
 
 01.01.2014
+01.01.2017
 
 Modifications :
 1. n.t. : 2/1, 2/2
+2. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2)
