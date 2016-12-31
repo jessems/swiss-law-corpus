@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 10.03"
 title: "Règlement d'application des dispositions fédérales sur l'indication des prix"
 lang: "fr"
-version: "2015-04-22"
-source: "https://www.lexfind.ch/tolv/180347/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31990"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Le présent règlement désigne les autorités cantonales chargées de mettre en
 Art. 2 Autorités compétentes
 1 Le département de la sécurité et de l’économie est chargé de l’application des dispositions légales mentionnées en préambule; ses compétences sont exercées conformément aux
 alinéas 2 et 3.
-2 Le service du commerce assure la mise en œuvre des articles 16 à 20 de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, et de l’ordonnance fédérale sur
-l’indication des prix, du 11 décembre 1978; il procède aux contrôles et enquêtes préliminaires.
+2 Le service de police du commerce et de lutte contre le travail au noir (1) assure la mise en œuvre des articles 16 à 20 de la loi fédérale contre la concurrence déloyale, du 19
+décembre 1986, et de l’ordonnance fédérale sur l’indication des prix, du 11 décembre 1978; il procède aux contrôles et enquêtes préliminaires.
 3 Le service des contraventions est chargé de poursuivre et juger les contraventions; il prononce l’amende pénale prévue à l’article 24 de la loi fédérale contre la concurrence déloyale,
 du 19 décembre 1986.
 4 Sont réservées les compétences attribuées à d’autres autorités par les dispositions fédérales et cantonales relatives au contrôle des denrées alimentaires et des objets usuels.
@@ -48,10 +48,17 @@ I 1 10.03
 
 R d’application des dispositions fédérales sur l'indication des prix
 
-Modification : néant
-
 Date d'adoption
-15.04.2015
 
 Entrée en vigueur
+
+15.04.2015
+
 22.04.2015
+
+01.01.2017
+
+01.01.2017
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/2)
