@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE)"
 short: "LFE"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20140101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle epizoozie
 916.40
 
 (LFE)
-del 1° luglio 1966 (Stato 1° gennaio 2014)
+del 1° luglio 1966 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 118 capoverso 2 lettera b della Costituzione
@@ -158,7 +158,7 @@ Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 201
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 Art. 3a8
 
@@ -309,7 +309,7 @@ FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
 (RU 1995 3711; FF 1993 I 609).
 
-L sulle epizoozie
+Epizoozie. L
 
 916.40
 
@@ -409,8 +409,7 @@ di disinfezione ecc.) di cui devono disporre i Cantoni per la lotta contro le ep
 fortemente contagiose.
 Art. 10b29
 
-Limitazione del commercio delle derrate
-alimentari
+Limitazione del commercio delle derrate alimentari
 
 Il Consiglio federale può limitare il commercio delle derrate alimentari per motivi
 inerenti alla polizia delle epizoozie. Può affidare il controllo agli organi del controllo
@@ -460,7 +459,7 @@ Nuovo testo del per. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1°
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 IIIa.32 Servizi d’igiene veterinaria
 Art. 11a
@@ -550,7 +549,7 @@ registrato in una banca dati centrale.
 2 I detentori di animali sono tenuti ad annunciare al servizio designato dal Cantone
 
 tutti gli aumenti e le diminuzioni degli effettivi.
-3 La Confederazione può gestire autonomamente la baca dati o affidarne la gestione
+3 La Confederazione può gestire autonomamente la banca dati o affidarne la gestione
 
 a terzi.
 4 Il Consiglio federale stabilisce le esigenze quanto al contenuto, al funzionamento e
@@ -586,7 +585,7 @@ FF 1996 IV 1).
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 Art. 1639
 
@@ -720,14 +719,14 @@ Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 201
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008
 (RU 2008 2269; FF 2006 5015).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259).
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 a.
 
@@ -866,7 +865,7 @@ FF 1993 I 609).
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 Art. 31a62
 
@@ -1001,8 +1000,7 @@ Per la distruzione della selvaggina ordinata dall’autorità allo scopo di evit
 propagazione di una epizoozia, i Cantoni possono pagare premi.
 Art. 36
 
-Stima degli animali, importo della indennità
-e utilizzazione
+Stima degli animali, importo della indennità e utilizzazione
 
 1 In funzione del calcolo delle indennità per perdita di animali, è effettuata, di rego-
 
@@ -1027,7 +1025,7 @@ FF 2011 6259).
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 2I
 
@@ -1161,7 +1159,7 @@ FF 1980 I 469).
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 Art. 45
 
@@ -1292,7 +1290,7 @@ FF 1975 II 105).
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 2 Il padrone d’azienda, il datore di lavoro, il mandante o la persona rappresentata
 
@@ -1373,8 +1371,8 @@ Art. 53
 Competenze del Consiglio federale
 
 1 Il Consiglio federale emana le disposizioni esecutive della presente legge.98
-1bis Il Consiglio federale disciplina la formazione e il perfezionamento delle persone
-che svolgono funzioni nell’ambito dell’esecuzione della presente legge.99
+1bis Il Consiglio federale disciplina la formazione e la formazione continua delle
+persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.99
 2 Il Consiglio federale vigila sull’esecuzione della presente legge da parte dei Canto-
 
 ni.
@@ -1410,8 +1408,9 @@ RS 923.0
 Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259).
 99
-Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
-FF 2011 6259).
+Introdotto dal n. I della LF del 16 mar. 2012 (RU 2013 907; FF 2011 6259). Nuovo testo
+giusta il n. 41 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1°
+gen. 2017 (RU 2016 689; FF 2013 3085).
 100 Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
 FF 2011 6259).
 101 Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008 (RU 2008 2269;
@@ -1421,7 +1420,7 @@ FF 2006 5015).
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 Art. 53b102
 
@@ -1570,7 +1569,7 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 Art. 56a109
 
@@ -1706,7 +1705,7 @@ di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1°
 
 916.40
 
-L sulle epizoozie
+Epizoozie. L
 
 Art. 61
 
