@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "480.112"
 title: "Verordnung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen"
 lang: "de"
-version: "2016-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/480.112/versions/1559/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/480.112/versions/1987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4125"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen
 
-Vom 05.07.2016 (Stand 01.08.2016)
+Vom 05.07.2016 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -28,6 +28,33 @@ beschliesst:
 <sup>1</sup> Diese Verordnung regelt den Vollzug der Vereinbarung vom 25. August 2015[^2] über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen.
 
 # 2 Berechtigte Personen
+
+###### § 2 \* Berücksichtigung von Einkommen und Vermögen
+
+<sup>1</sup> Bei der Prüfung der Anspruchsberechtigung werden das Einkommen und das Vermögen der antragstellenden Person berücksichtigt.
+
+<sup>2</sup> Bei Personen, die Ergänzungsleistungen zur Invalidenversicherung oder zur Alters- und Hinterlassenenversicherung beziehen, werden das Einkommen und das Vermögen nicht berücksichtigt.
+
+<sup>3</sup> Die Grundlage für die Prüfung bildet die aktuelle Staatssteuereinschätzung des Kantons Basel-Landschaft oder, bei Personen, die Ergänzungsleistungen zur Invalidenversicherung oder zur Alters- und Hinterlassenenversicherung beziehen, die Verfügung über die Ergänzungsleistungen.
+
+<sup>4</sup> Das anrechenbare Einkommen setzt sich zusammen aus:
+
+- a. dem Zwischentotal der Einkünfte der gesuchstellenden Person (Position 399 der Staatssteuereinschätzung des Kantons Basel-Landschaft), wobei das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften angerechnet wird (das Nettoeinkommen entspricht den steuerbaren Einkünften aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftskosten);
+- b. zuzüglich 10% des steuerbaren Vermögens (Position 910);
+- c. abzüglich der geleisteten Unterhaltsbeiträge;
+- d. \* abzüglich des Kinderabzuges von CHF 5‘000 pro Kind, das zu einem Steuerabzug berechtigt;
+- e. \* abzüglich der abzugsberechtigten Kosten für Krankheit, Unfall und behinderungsbedingte Kosten (Positionen 720, 730).
+
+<sup>5</sup> Werden die folgenden Einkommensgrenzen überschritten, besteht keine Anspruchsberechtigung:
+
+|  | Anrechenbares Einkommen \* |  |
+|---|---|---|
+| a. | CHF 80'000 | 1. Personen im erwerbsfähigen Alter |
+|  |  | 2. Elternteile mit behinderten Kindern |
+| b. | CHF 100'000 | 1. Ehepaare im erwerbsfähigen Alter |
+|  |  | 2. Eltern mit behinderten Kindern |
+| c. | CHF 50'000 | 1. Personen im AHV-Alter |
+| d. | CHF 59'000 | 1. Ehepaare im AHV-Alter |
 
 # 3 Beiträge an Fahrten
 
@@ -76,12 +103,20 @@ GS 2016.028
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 05.07.2016 | 01.08.2016 | Erlass | Erstfassung | GS 2016.028 |
+| 05.07.2016 | 01.01.2017 | § 2 | eingefügt | GS 2016.028 |
+| 06.12.2016 | 01.01.2017 | § 2 Abs. 4, Bst. d. | geändert | GS 2016.074 |
+| 06.12.2016 | 01.01.2017 | § 2 Abs. 4, Bst. e. | eingefügt | GS 2016.074 |
+| 06.12.2016 | 01.01.2017 | § 2 Abs. 5, Tabelle, "Anrechenbares Einkommen" | umbenannt | GS 2016.074 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 05.07.2016 | 01.08.2016 | Erstfassung | GS 2016.028 |
+| § 2 | 05.07.2016 | 01.01.2017 | eingefügt | GS 2016.028 |
+| § 2 Abs. 4, Bst. d. | 06.12.2016 | 01.01.2017 | geändert | GS 2016.074 |
+| § 2 Abs. 4, Bst. e. | 06.12.2016 | 01.01.2017 | eingefügt | GS 2016.074 |
+| § 2 Abs. 5, Tabelle, "Anrechenbares Einkommen" | 06.12.2016 | 01.01.2017 | umbenannt | GS 2016.074 |
 
 [^1]: GS 2015.070, SGS 480.111
 [^2]: GS 2015.070, SGS 480.111
