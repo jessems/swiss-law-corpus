@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/102638/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/102651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.08.2016)
+vom 02.11.2011 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -291,7 +291,8 @@ in Kindertagesstätten mit mehr Plätzen müssen entsprechend mehr
 Betreuungspersonen nach dem Betreuungsschlüssel gemäss Buchstaben
 a bis e anwesend sein.
 2
-Bei der Beurteilung des Betreuungsschlüssels sind für Kinder unter zwölf Monaten 1,5 Plätze zu berechnen.
+Bei der Beurteilung des Betreuungsschlüssels sind für Kinder unter zwölf Monaten 1,5 Plätze und für Kinder ab Eintritt in den Kindergarten 0,75 Plätze zu
+berechnen. *
 3
 
 Kinder mit besonderen Bedürfnissen beanspruchen je nach Betreuungsbedarf
@@ -330,6 +331,11 @@ Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten
 
 860.113
 
+Art. 19a * Tagesfamilien
+1
+Bei der Beurteilung der Tagespflegeplätze nach Artikel 8 Absatz 1 Buchstabe
+b der Pflegekinderverordnung sind für Kinder unter 12 Monaten und für Kinder
+mit besonderen Bedürfnissen 1,5 Plätze sowie für Kinder ab Eintritt in den Kindergarten 0,75 Plätze zu berechnen.
 Art. 20
 Tagesfamilienorganisationen
 1
@@ -375,14 +381,6 @@ Grundsatz
 1
 Die Leistungserbringer erheben von den Eltern Gebühren für die Betreuung
 der Kinder.
-2
-
-Der Gebührentarif ist nach der wirtschaftlichen Leistungsfähigkeit der Eltern
-abgestuft.
-3
-
-Die Kosten für die Verpflegung sind im Tarif für die Betreuung nicht enthalten
-und werden den Eltern von den Leistungserbringern separat in Rechnung gestellt.
 1)
 
 SR 210
@@ -391,6 +389,14 @@ SR 210
 
 8
 
+2
+
+Der Gebührentarif ist nach der wirtschaftlichen Leistungsfähigkeit der Eltern
+abgestuft.
+3
+
+Die Kosten für die Verpflegung sind im Tarif für die Betreuung nicht enthalten
+und werden den Eltern von den Leistungserbringern separat in Rechnung gestellt.
 Art. 22
 Bemessungsgrundlagen
 1
@@ -432,27 +438,26 @@ b
 c
 d
 e
+f
+1)
 
 den Nettolohn gemäss Lohnausweis,
 das steuerpflichtige Ersatzeinkommen,
 die erhaltenen Unterhaltsbeiträge,
 fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
 den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei Jahre),
-f
 Familienzulagen, soweit sie nicht bereits im Nettolohn enthalten sind.
-2
-Wohnt das Kind nur bei einem Elternteil, ist neben dessen Einkommen und
-Vermögen auch das Einkommen und Vermögen einer Partnerin oder eines
-Partners zu berücksichtigen, mit dem dieser Elternteil in einer Ehe, einer eingetragenen Partnerschaft oder in einem Konkubinat zusammen lebt.
-
-1)
-
 BSG 661.11
 
 9
 
 860.113
 
+2
+
+Wohnt das Kind nur bei einem Elternteil, ist neben dessen Einkommen und
+Vermögen auch das Einkommen und Vermögen einer Partnerin oder eines
+Partners zu berücksichtigen, mit dem dieser Elternteil in einer Ehe, einer eingetragenen Partnerschaft oder in einem Konkubinat zusammen lebt.
 3
 
 Einkommen und Vermögen einer Konkubinatspartnerin oder eines Konkubinatspartners werden berücksichtigt, wenn die Partner gemeinsame Kinder haben oder wenn das Konkubinat länger als fünf Jahre dauert.
@@ -461,12 +466,12 @@ Art. 25
 1
 Vom anrechenbaren Einkommen werden die geleisteten Unterhaltsbeiträge
 abgezogen sowie pro Familienmitglied ein Pauschalbetrag von *
-a * 3760 Franken bei einer Familiengrösse von drei Personen,
-b * 5900 Franken bei einer Familiengrösse von vier Personen,
-c * 6970 Franken bei einer Familiengrösse von fünf Personen,
-d * 7500 Franken bei einer Familiengrösse von sechs oder mehr Personen.
+a * 3800 Franken bei einer Familiengrösse von drei Personen,
+b * 5960 Franken bei einer Familiengrösse von vier Personen,
+c * 7040 Franken bei einer Familiengrösse von fünf Personen,
+d * 7580 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 2
-Massgebend für die abzugsberechtigten Pauschalbeträge sind die Verhältnisse am 31. Dezember des Vorjahres.
+Massgebend für die abzugsberechtigten Pauschalbeträge ist die aktuelle Familiengrösse. *
 Art. 26
 3. Nachweis
 1
@@ -487,21 +492,28 @@ die Gebühren rückwirkend angepasst und zuzüglich Verzugszinsen nachgefordert.
 
 Kann infolge mangelhafter oder fehlender Angaben das massgebende Einkommen nicht ermittelt werden, wird der Maximaltarif angewendet.
 Art. 27
-Bemessungszeitraum
+Bemessungszeitraum und Gebührenanpassung *
 1
-Die Gebühren werden jeweils auf den 1. August neu festgesetzt.
+Die Gebühren werden jeweils auf den 1. August für ein Jahr festgesetzt. *
 2
 
-Zur Ermittlung des massgebenden Einkommens und der Abzüge für Unterhaltsbeiträge sind die Verhältnisse des Vorjahres zu berücksichtigen.
-3
-
-Wenn das Einkommen des laufenden Jahres um mehr als 20 Prozent tiefer ist
-als das Vorjahreseinkommen, bildet auf Antrag der Eltern das tiefere Einkommen ab Eintritt der Änderung die neue Bemessungsgrundlage.
+Für die Bestimmung des anrechenbaren Einkommens und der Abzüge für geleistete Unterhaltsbeiträge sind die Verhältnisse des Kalenderjahres massgebend, das der Gebührenfestsetzung nach Absatz 1 vorangegangen ist. *
 
 860.113
 
 10
 
+3
+
+Wenn das massgebende Einkommen des laufenden Kalenderjahres ohne
+Abzug des Pauschalbetrags gemäss Familiengrösse um mehr als 20 Prozent
+tiefer ist als das massgebende Einkommen des aktuellen Bemessungszeitraums ohne Abzug des Pauschalbetrags gemäss Familiengrösse, bildet auf
+Antrag der Eltern das tiefere Einkommen ab Beginn des Monats nach Eintritt
+der Änderung die neue Bemessungsgrundlage. *
+4
+
+Bei einer Änderung der Familiengrösse werden die Gebühren zu Beginn des
+darauffolgenden Monats angepasst. *
 Art. 28
 Betreuungsdauer
 1
@@ -513,13 +525,13 @@ Die Gebühren sind auch geschuldet, wenn das Kind aus Gründen, die in seiner Pe
 Art. 29
 Minimal- und Maximaltarif
 1
-Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 42'540
-Franken erhoben und beträgt 0.75 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
+Die Minimalgebühr wird bis zu einem massgebenden Einkommen von 42‘970
+Franken erhoben und beträgt 0.76 Franken je Betreuungsstunde für Kindertagesstätten und die Betreuung durch Tagesfamilien. *
 2
 
-Die Maximalgebühr wird ab einem massgebenden Einkommen von 158'690
-Franken erhoben und beträgt je Betreuungsstunde für Kindertagesstätten 11.91
-Franken und für die Betreuung durch Tagesfamilien 9.16 Franken. *
+Die Maximalgebühr wird ab einem massgebenden Einkommen von 160‘280
+Franken erhoben und beträgt je Betreuungsstunde für Kindertagesstätten
+12.03 Franken und für die Betreuung durch Tagesfamilien 9.25 Franken. *
 Art. 30
 Gebührenberechnung
 1
@@ -528,6 +540,11 @@ massgebenden Einkommen festgelegt.
 2
 
 Die Berechnung der für ein Kind pro Betreuungsstunde zu erhebenden Gebühr erfolgt gemäss der Formel A im Anhang.
+
+11
+
+860.113
+
 Art. 31
 
 Berechnung der Gebühr
@@ -549,13 +566,7 @@ b
 
 halbtags ohne Mittagessen: 50 Prozent der Tagespauschale,
 halbtags mit Mittagessen: 75 Prozent der Tagespauschale.
-
-11
-
-860.113
-
 3
-
 Die Gemeinden können anordnen, dass in den von ihnen finanzierten Kindertagesstätten bei der Betreuung von Kindergarten- und Schulkindern 50 Prozent
 der Tagespauschale verrechnet werden, sofern die Gesamtbetreuungsdauer inklusive Mittagessen weniger als 4,5 Stunden beträgt.
 Art. 32
@@ -580,29 +591,29 @@ Anpassung der Tarifansätze
 Die GEF kann die für die Berechnung der Gebühren massgebenden Tarifansätze nach Artikel 25 und 29 jeweils auf den 1. August im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter
 anpassen.
 
+860.113
+
+12
+
 2.4 Lastenausgleichsberechtigte Aufwendungen
 Art. 35
 Grundsatz
 1
 Zum Lastenausgleich zugelassen sind die anrechenbaren Beiträge der
-Gemeinde an die Leistungserbringer abzüglich eines Selbstbehalts gemäss Artikel 42.
+Gemeinde an die Leistungserbringer abzüglich eines Selbstbehalts gemäss Artikel 41. *
 Art. 36
 Anrechenbare Beiträge
 1
 Die anrechenbaren Beiträge berechnen sich wie folgt:
 a
 b
-c
+c*
 d
 
 der Betriebsbeitrag in der Höhe des tatsächlichen Aufwands ohne Verpflegungskosten bis maximal zur Höhe der Normkosten, abzüglich der Erträge gemäss Artikel 38,
 die Ausbildungspauschale,
-die Aufbaupauschale,
+…
 die Pauschale für die Risikoabdeckung bei ungenügender Auslastung.
-
-860.113
-
-12
 
 Art. 37
 Normkosten
@@ -612,8 +623,8 @@ Anrechenbar sind die Normkosten für die gemäss Ermächtigung zugelassenen und 
 
 Die Normkosten für die Betreuung je Kind und Stunde betragen bei maximal
 neun Stunden pro Tag und 240 Tagen pro Jahr *
-a * in Kindertagesstätten 11.91 Franken und
-b * in Tagesfamilien 9.16 Franken.
+a * in Kindertagesstätten 12.03 Franken und
+b * in Tagesfamilien 9.25 Franken.
 3
 Die vollen Normkosten können nur geltend gemacht werden, sofern das Angebot bei Kindertagesstätten mindestens 11,5 Stunden pro Tag und mindestens 235 Tage pro Jahr zur Verfügung steht.
 4
@@ -629,7 +640,13 @@ b
 die Gebührenerträge für die Betreuung,
 die übrigen Betriebserträge (ohne freiwillige zweckbestimmte Zuwendungen Dritter, Mitgliederbeiträge an die Leistungserbringer, Finanzhilfen des
 Bundes und Erträge für Verpflegung).
+
+13
+
+860.113
+
 2
+
 Falls eine Gemeinde für die von ihr finanzierten Angebote weniger hohe Gebühren in Rechnung stellt als diese Verordnung vorsieht, hat sie die Differenz
 zum Ertrag gemäss Gebührentarif selbst zu tragen. Für die Ermittlung der lastenausgleichsberechtigten Aufwendungen sind die Erträge nach dem Gebührentarif zu berechnen und gegenüber dem SOA auszuweisen.
 Art. 39
@@ -645,10 +662,6 @@ Ausbildungsjahr,
 je 7000 Franken im ersten und zweiten, sowie 6000 Franken im dritten
 Ausbildungsjahr, sofern die lernende Person die Berufsmaturitätsschule
 besucht.
-
-13
-
-860.113
 
 Art. 40
 
@@ -682,6 +695,11 @@ Gewinn und Verlust
 1
 Die Gemeinde regelt mit dem Leistungserbringer die Deckung eines allfälligen
 Verlusts und die Verwendung eines allfälligen Gewinns.
+
+860.113
+
+14
+
 2
 
 Ein Gewinn ist für Zwecke der familienergänzenden Kinderbetreuung zu verwenden, wobei damit in erster Linie Reserven zur Deckung von allfälligen Verlusten geschaffen werden sollen.
@@ -691,10 +709,6 @@ Anpassung der Abgeltungsansätze
 Die GEF kann die Ansätze gemäss den Artikeln 37 Absatz 2 und 39 jeweils
 auf Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal
 beschlossenen Anhebung der Gehälter anpassen.
-
-860.113
-
-14
 
 3 Offene Kinder- und Jugendarbeit
 3.1 Allgemeines
@@ -733,20 +747,22 @@ Der Kanton stellt Angebote bereit, die insbesondere folgende Aufgaben
 betreffen:
 a
 b
-c
-d
-e
 
 Vernetzung und Zusammenarbeit der Leistungserbringer und der in der
 offenen Kinder- und Jugendarbeit tätigen Personen,
 Fort- und Weiterbildung der in der offenen Kinder- und Jugendarbeit tätigen Personen,
-inhaltliche Weiterentwicklung der offenen Kinder- und Jugendarbeit,
-Wahrnehmung der Öffentlichkeitsarbeit,
-Bereitstellung von überregionalen Angeboten für Kinder und Jugendliche.
 
 15
 
 860.113
+
+c*
+d
+e
+
+inhaltliche Weiterentwicklung der offenen Kinder- und Jugendarbeit,
+Wahrnehmung der Öffentlichkeitsarbeit,
+Bereitstellung von überregionalen Angeboten für Kinder und Jugendliche.
 
 3.2 Anforderungen an die Leistungsangebote der Gemeinden
 Art. 48
@@ -860,7 +876,7 @@ Höchstbetrag der anrechenbaren Beiträge
 Der in den Ermächtigungen festgelegte Höchstbetrag besteht aus *
 a*
 
-einem Grundbetrag von 77.43 Franken multipliziert mit der Anzahl Kinder
+einem Grundbetrag von 78.20 Franken multipliziert mit der Anzahl Kinder
 und Jugendliche bis zum vollendeten zwanzigsten Altersjahr des entsprechenden Einzugsgebiets,
 b
 einem Zusatzbetrag gemäss Soziallastenindex und
@@ -960,6 +976,16 @@ Die Artikel 9 und 21 bis 32 treten am 1. August 2012 in Kraft.
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
 Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
+T1 Übergangsbestimmungen der Änderung vom 16.11.2016 *
+Art. T1-1 *
+1
+Die Änderung ist bis spätestens am 1. August 2017 umzusetzen.
+
+T2 Übergangsbestimmungen der Änderung vom 06.02.2017 *
+Art. T2-1 *
+1
+Die Änderungen der Artikel 25 und 29 werden erst ab 1. August 2017 anwendbar.
+
 Bern, 2. November 2011
 
 1)
@@ -1005,6 +1031,19 @@ Beschluss
 25.01.2016
 25.01.2016
 25.01.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
 
 Inkrafttreten
 01.01.2012
@@ -1036,6 +1075,19 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -1067,6 +1119,19 @@ Art. 29 Abs. 2
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, b
 Art. 59 Abs. 1, a
+Art. 16 Abs. 2
+Art. 19a
+Art. 25 Abs. 2
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 35 Abs. 1
+Art. 36 Abs. 1, c
+Art. 47 Abs. 1, c
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -1098,6 +1163,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 11-133
@@ -1129,26 +1207,119 @@ BAG-Fundstelle
 16-010
 16-010
 16-010
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
 
 21
+Beschluss
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
 
 860.113
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
+Art. 25 Abs. 1, c
+Art. 25 Abs. 1, d
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 37 Abs. 2, a
+Art. 37 Abs. 2, b
+Art. 59 Abs. 1, a
+Titel T2
+Art. T2-1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+17-014
+17-014
+17-014
+17-014
+17-014
+17-014
+17-014
+17-014
+17-014
+17-014
+17-014
+
+860.113
+
+22
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 16 Abs. 2
+Art. 19a
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, a
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, c
 Art. 25 Abs. 1, c
+Art. 25 Abs. 1, c
 Art. 25 Abs. 1, d
 Art. 25 Abs. 1, d
+Art. 25 Abs. 1, d
+Art. 25 Abs. 2
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
@@ -1157,80 +1328,107 @@ Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 35 Abs. 1
+Art. 36 Abs. 1, c
 Art. 37 Abs. 2
 Art. 37 Abs. 2
 Art. 37 Abs. 2
 Art. 37 Abs. 2, a
-Art. 37 Abs. 2, b
-Art. 59 Abs. 1
-Art. 59 Abs. 1, a
-Art. 59 Abs. 1, a
+Art. 37 Abs. 2, a
 
 Beschluss
 02.11.2011
+16.11.2016
+16.11.2016
 27.03.2012
 16.09.2012
 03.03.2014
 27.04.2015
 27.04.2015
 25.01.2016
+06.02.2017
 27.04.2015
 25.01.2016
+06.02.2017
 27.04.2015
 25.01.2016
+06.02.2017
 27.04.2015
 25.01.2016
+06.02.2017
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
 27.03.2012
 03.03.2014
 27.04.2015
 25.01.2016
+06.02.2017
 27.03.2012
 03.03.2014
 27.04.2015
 25.01.2016
+06.02.2017
+16.11.2016
+16.11.2016
 17.03.2012
 03.03.2014
 27.04.2015
 25.01.2016
-25.01.2016
-03.03.2014
-27.04.2015
-25.01.2016
+06.02.2017
 
 Inkrafttreten
 01.01.2012
+01.01.2017
+01.01.2017
 01.08.2012
 01.08.2012
 01.08.2014
 01.08.2015
 01.08.2015
 01.08.2016
+01.01.2017
 01.08.2015
 01.08.2016
+01.01.2017
 01.08.2015
 01.08.2016
+01.01.2017
 01.08.2015
 01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.08.2012
 01.08.2014
 01.08.2015
 01.08.2016
+01.01.2017
 01.08.2012
 01.08.2014
 01.08.2015
 01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2012
 01.01.2014
 01.01.2015
 01.01.2016
-01.01.2016
-01.01.2014
-01.01.2015
-01.01.2016
+01.01.2017
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1248,11 +1446,23 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1261,34 +1471,114 @@ geändert
 
 BAG-Fundstelle
 11-133
+16-083
+16-083
 12-32
 12-76
 14-33
 15-38
 15-38
 16-010
+17-014
 15-38
 16-010
+17-014
 15-38
 16-010
+17-014
 15-38
 16-010
+17-014
+16-083
+16-083
+16-083
+16-083
+16-083
+16-083
 12-32
 14-33
 15-38
 16-010
+17-014
 12-32
 14-33
 15-38
 16-010
+17-014
+16-083
+16-083
 12-32
 14-33
 15-38
 16-010
+17-014
+
+23
+Element
+Art. 37 Abs. 2, b
+Art. 37 Abs. 2, b
+Art. 47 Abs. 1, c
+Art. 59 Abs. 1
+Art. 59 Abs. 1, a
+Art. 59 Abs. 1, a
+Art. 59 Abs. 1, a
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+
+860.113
+Beschluss
+25.01.2016
+06.02.2017
+16.11.2016
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+16.11.2016
+16.11.2016
+06.02.2017
+06.02.2017
+
+Inkrafttreten
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 16-010
+17-014
+16-083
 14-33
 15-38
 16-010
+17-014
+16-083
+16-083
+17-014
+17-014
 
 1
 
