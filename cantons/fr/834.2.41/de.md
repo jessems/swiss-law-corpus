@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/23364/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/23368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Verordnung
 vom 3. Juli 2007
 
 über die Liste der Pflegeheime des Kantons Freiburg
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 39 des Bundesgesetzes vom 18. März 1994 über
 die Krankenversicherung (KVG);
@@ -40,19 +39,31 @@ SAANE
 
 Betten für Langzeitaufenthalte
 1.1 Home médicalisé de la Sarine, 1752 Villars-sur-Glâne
-1.2 EMS La Providence, 1700 Freiburg
-1.3 Résidence des Chênes, 1700 Freiburg
-1.4 Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg
-1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
-1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
-1.7 Résidence Les Epinettes, 1723 Marly
 
 110
+
+1.2 EMS La Providence, 1700 Freiburg
+
 92
+
+1.3 Résidence des Chênes, 1700 Freiburg
+
 70
+
+1.4 Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg
+
 87
+
+1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
+
 32
-68
+
+1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
+
+100
+
+1.7 Résidence Les Epinettes, 1723 Marly
+
 50
 1
 
@@ -61,28 +72,41 @@ Liste der Pflegeheime – V
 834.2.41
 
 1.8 Résidence Saint-Martin, 1741 Cottens
-1.9 Home du Gibloux, 1726 Farvagny
-1.10 Le Manoir, 1762 Givisiez
-1.11 Villa Beausite, 1700 Freiburg
-1.12 Maison Sainte Jeanne-Antide, 1762 Givisiez
 
 102
-48
-55
-80
-32
 
-Betten für Kurzaufenthalte
-1.2 EMS La Providence, 1700 Freiburg
-1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
-1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
-1.8 Résidence Saint-Martin, 1741 Cottens
+1.9 Home du Gibloux, 1726 Farvagny
+
+71
+
+1.10 Résidence Le Manoir, 1762 Givisiez
+
+87
+
 1.11 Villa Beausite, 1700 Freiburg
 
+80
+
+1.12 …
+Betten für Kurzaufenthalte
+1.2 EMS La Providence, 1700 Freiburg
+
 19
+
+1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
+
 4
+
+1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
+
 3
+
+1.8 Résidence Saint-Martin, 1741 Cottens
+
 2
+
+1.11 Villa Beausite, 1700 Freiburg
+
 5
 
 Betreuungsplätze im Tagesheim
@@ -99,11 +123,23 @@ SENSE
 
 Betten für Langzeitaufenthalte
 2.1 Pflegeheim Maggenberg, 1712 Tafers
+
+90
+
 2.2 …
 2.3 …
 2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
+
+34
+
 2.5 Pflegeheim Bachmatte, 1716 Oberschrot
+
+45
+
 2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
+
+46
+
 2.7 …
 2.9 …
 2.10 Stiftung St. Wolfgang, 3186 Düdingen
@@ -111,13 +147,7 @@ Betten für Langzeitaufenthalte
 3186 Düdingen; Pflegeheim Auried, 3175 Flamatt;
 Pflegeheim Bachtela, 3178 Bösingen)
 
-93
-
-34
-44
-45
-
-159
+160
 
 Betten für Kurzaufenthalte
 2
@@ -127,31 +157,39 @@ Liste der Pflegeheime – V
 834.2.41
 
 2.1 Pflegeheim Maggenberg, 1712 Tafers
+
+2
+
 2.2 …
 2.3 …
-2.5 Pflegeheim Bachmatte, 1716 Oberschrot
 2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
+
+1
+
+2.5 Pflegeheim Bachmatte, 1716 Oberschrot
+
+2
+
 2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
+
+3
+
 2.7 …
 2.8 La Famille au Jardin, 1717 St. Ursen
 2.10 Stiftung St. Wolfgang, 3186 Düdingen
 (Pflegeheim Sonnmatt, 3185 Schmitten; Pflegeheim Wolfacker,
 3186 Düdingen; Pflegeheim Auried, 3175 Flamatt;
 Pflegeheim Bachtela, 3178 Bösingen)
+
+2
+6
+
 Betreuungsplätze im Tagesheim
 2.3 …
 2.8 La Famille au Jardin, 1717 St. Ursen
 2.10 Stiftung St. Wolfgang, 3186 Düdingen
 (Tagesheim St. Wolfgang, 3186 Düdingen)
 3
-
-3
-
-1
-1
-3
-2
-6
 
 11
 15
@@ -160,28 +198,43 @@ GREYERZ
 
 Betten für Langzeitaufenthalte
 3.1 EMS d’Humilimont, 1633 Marsens
+
+33
+
 3.2 …
 3.3 Home de la Vallée de la Jogne, 1637 Charmey
+
+48
+
 3.4 Foyer La Rose des Vents, 1636 Broc
+
+44
+
 3.5 Foyer Saint-Joseph, 1634 La Roche
+
+47
+
 3.6 …
 3.7 Home de la Vallée de l’Intyamon, 1666 Villars-sous-Mont
+
+44
+
 3.8 Foyer Saint-Vincent, 1628 Vuadens
+
+40
+
 3.9 Foyer Saint-Germain, 1663 Gruyères
+
+31
+
 3.10 Foyer Saint-Joseph, 1625 Sâles
+
+31
+
 3.11 …
 3.12 Foyer Saint-Joseph, 1642 Sorens
 
-33
-48
-44
-47
-44
-40
-31
-31
 25
-
 3
 
 834.2.41
@@ -198,47 +251,57 @@ Maison
 
 Betten für Kurzaufenthalte
 3.3 Home de la Vallée de la Jogne, 1637 Charmey
+
+2
+
 3.10 Foyer Saint-Joseph, 1625 Sâles
+
+3
+
 Betreuungsplätze im Tagesheim
 3.3 Home de la Vallée de la Jogne, 1637 Charmey
 4
 
-2
-3
 7
 
 SEE
 
 Betten für Langzeitaufenthalte
-4.1
-4.2
-4.3
-4.4
-4.5
-4.6
-4.7
-
-Medizinisches Pflegeheim des Seebezirks, 3280 Murten
-Pflegeheim Jeuss, 1793 Jeuss
-Home médicalisé Saint-François, 1784 Courtepin
-Home pour personnes âgées du Vully, 1786 Sugiez
-Alters- und Pflegeheim Kerzers, 3210 Kerzers
-Altersheim Ulmiz, 3214 Ulmiz
-Résidence Beaulieu, 3280 Murten
+4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Murten
 
 65
+
+4.2 Pflegeheim Jeuss, 1793 Jeuss
+
 46
+
+4.3 Home médicalisé Saint-François, 1784 Courtepin
+
 44
+
+4.4 Home pour personnes âgées du Vully, 1786 Sugiez
+
 32
+
+4.5 Alters- und Pflegeheim Kerzers, 3210 Kerzers
+
 34
+
+4.6 Altersheim Ulmiz, 3214 Ulmiz
+
 18
+
+4.7 Résidence Beaulieu, 3280 Murten
+
 20
 
 Betten für Kurzaufenthalte
 4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Murten
-4.2 Pflegeheim Jeuss, 1793 Jeuss
 
 3
+
+4.2 Pflegeheim Jeuss, 1793 Jeuss
+
 3
 
 Betreuungsplätze im Tagesheim
@@ -320,16 +383,20 @@ VIVISBACH
 
 Betten für Langzeitaufenthalte
 7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
-7.2 Le Châtelet, 1616 Attalens
 
 81
+
+7.2 Le Châtelet, 1616 Attalens
+
 68
 
 Betten für Kurzaufenthalte
 7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
-7.2 Le Châtelet, 1616 Attalens
 
 3
+
+7.2 Le Châtelet, 1616 Attalens
+
 1
 
 Betreuungsplätze im Tagesheim
