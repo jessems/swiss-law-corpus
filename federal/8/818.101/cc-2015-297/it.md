@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Legge federale del 28 settembre 2012 sulla lotta contro le malattie trasmissibili dell'essere umano (Legge sulle epidemie, LEp)"
 short: "LEp"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-297-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-297-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’essere umano
 818.101
 
 (Legge sulle epidemie, LEp)
-del 28 settembre 2012 (Stato 1° gennaio 2016)
+del 28 settembre 2012 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 40 capoverso 2, 118 capoverso 2 lettera b, 119 capoverso 2 e
@@ -362,8 +362,8 @@ l’obbligo di dichiarazione a determinati medici, ospedali, altre istituzioni p
 o private del settore sanitario e a taluni laboratori.
 Art. 14
 
-Dichiarazioni ai fini della sorveglianza epidemiologica
-e a scopi di ricerca
+Dichiarazioni ai fini della sorveglianza epidemiologica e a scopi di
+ricerca
 
 1 Ai fini della sorveglianza epidemiologica e a scopi di ricerca, l’UFSP può concor-
 
@@ -630,6 +630,9 @@ Art. 29
 Altre disposizioni del Consiglio federale
 
 Il Consiglio federale può:
+
+6
+
 a.
 
 disciplinare il trasporto di agenti patogeni e subordinare ad autorizzazione
@@ -639,14 +642,16 @@ b.
 
 limitare o vietare l’utilizzazione di determinati agenti patogeni;
 
-c.
+c.6
 
-stabilire i requisiti per l’equipaggiamento dei sistemi chiusi e la formazione
-delle persone che utilizzano agenti patogeni;
+stabilire i requisiti per l’equipaggiamento dei sistemi chiusi nonché la formazione e la formazione continua delle persone che utilizzano agenti patogeni;
 
 d.
 
 prescrivere l’etichettatura dei contenitori di agenti patogeni.
+
+Nuovo testo giusta il n. 34 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 
 9
 
@@ -677,11 +682,9 @@ Art. 31
 
 Prescrizione di provvedimenti
 
-1 Le
+1 Le autorità cantonali competenti ordinano i provvedimenti di cui agli articoli 33–
 
-autorità cantonali competenti ordinano i provvedimenti di cui agli articoli
-33–38.
-
+38.
 2 Le autorità federali competenti assistono i Cantoni nell’ambito dell’identificazione
 
 e dell’informazione delle persone, in particolare dei viaggiatori nel traffico internazionale.
@@ -757,8 +760,7 @@ Le persone malate, sospette malate, contagiate, sospette contagiate o che espell
 agenti patogeni possono essere tenute a sottoporsi a una cura medica.
 Art. 38
 
-Limitazione di determinate attività e dell’esercizio
-della professione
+Limitazione di determinate attività e dell’esercizio della professione
 
 1 Alle persone malate, sospette malate, contagiate, sospette contagiate o che espel-
 
@@ -784,8 +786,8 @@ necessari provvedimenti delle autorità, ne informano l’autorità cantonale co
 L sulle epidemie
 
 Sezione 2:
-Provvedimenti nei confronti della popolazione e di gruppi specifici
-di persone
+Provvedimenti nei confronti della popolazione e di gruppi specifici di
+persone
 Art. 40
 1 Le autorità cantonali competenti ordinano provvedimenti al fine di impedire la
 
@@ -867,7 +869,7 @@ per attuare i provvedimenti di cui all’articolo 41. Dispongono di propri piani
 2 Il Consiglio federale designa gli esercenti di impianti portuali e di aeroporti che
 
 devono approntare le capacità necessarie secondo l’allegato 1 B del Regolamento
-sanitario internazionale (2005) del 23 maggio 20056.
+sanitario internazionale (2005) del 23 maggio 20057.
 Art. 43
 
 Obbligo di collaborare
@@ -912,10 +914,10 @@ Approvvigionamento con agenti terapeutici
 Consiglio federale assicura l’approvvigionamento della popolazione con gli
 agenti terapeutici più importanti per lottare contro le malattie trasmissibili, per
 quanto non lo possa garantire con i provvedimenti previsti nella legge dell’8 ottobre
-19827 sull’approvvigionamento del Paese.
+19828 sull’approvvigionamento del Paese.
 
-6
 7
+8
 
 RS 0.818.103
 RS 531
@@ -1329,7 +1331,7 @@ del servizio sanitario coordinato, per lo svolgimento dei suoi compiti.
 zione dei dati e disciplina i diritti d’accesso.
 9 Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’infor-
 
-mazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 19928 sulla protezione dei dati. Le domande di accesso ai dati
+mazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 19929 sulla protezione dei dati. Le domande di accesso ai dati
 personali e di rettifica devono essere indirizzate all’UFSP.
 Art. 61
 
@@ -1350,7 +1352,7 @@ concernenti la salute, se lo Stato interessato, e in particolare la sua legislaz
 l’organizzazione sopranazionale o internazionale garantiscono un’adeguata protezione della personalità della persona interessata.
 2 Possono essere comunicati in particolare i dati seguenti:
 
-8
+9
 
 a.
 
@@ -1432,11 +1434,11 @@ Riparazione morale
 1 Chi subisce un danno in seguito a una vaccinazione ordinata o raccomandata dalle
 
 autorità ha diritto a una riparazione morale se la gravità della lesione lo giustifica;
-gli articoli 47 e 49 del Codice delle obbligazioni9 si applicano per analogia.
+gli articoli 47 e 49 del Codice delle obbligazioni10 si applicano per analogia.
 2 La riparazione morale è calcolata in base alla gravità della lesione.
 3 Essa ammonta a 70 000 franchi al massimo.
 
-9
+10
 
 20
 
@@ -1550,15 +1552,15 @@ con agenti terapeutici secondo l’articolo 44.
 alle condizioni previste:
 a.
 
-nella legge federale del 18 marzo 199410 sull’assicurazione malattie;
+nella legge federale del 18 marzo 199411 sull’assicurazione malattie;
 
 b.
 
-nella legge federale del 20 marzo 198111 sull’assicurazione contro gli infortuni;
+nella legge federale del 20 marzo 198112 sull’assicurazione contro gli infortuni;
 
 c.
 
-nella legge federale del 19 giugno 199212 sull’assicurazione militare.
+nella legge federale del 19 giugno 199213 sull’assicurazione militare.
 
 3 Se non sono assunte, in tutto o in parte, secondo il capoverso 2, le spese sono a
 
@@ -1574,9 +1576,9 @@ quarantena, all’isolamento e alla cura di viaggiatori nel trasporto internazio
 questi provvedimenti sono stati ordinati dai suoi organi, nonché le spese relative
 all’adempimento dell’obbligo di collaborare di cui all’articolo 43 capoverso 1 lettere b, d ed e.
 
-10
 11
 12
+13
 
 22
 
@@ -1693,7 +1695,7 @@ il trasporto transfrontaliero di cadaveri.
 con organizzazioni internazionali.
 3 L’UFSP assume i compiti del Centro nazionale previsto dal Regolamento sanitario
 
-internazionale (2005) del 23 maggio 200513. In particolare comunica all’OMS gli
+internazionale (2005) del 23 maggio 200514. In particolare comunica all’OMS gli
 eventi che possono costituire una situazione d’emergenza sanitaria di portata internazionale.
 Art. 81
 
@@ -1708,10 +1710,10 @@ Delitti
 
 1 È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
 
-non si tratti di un reato più grave secondo il Codice penale14, chiunque intenzionalmente:
+non si tratti di un reato più grave secondo il Codice penale15, chiunque intenzionalmente:
 
-13
 14
+15
 
 24
 
@@ -1821,7 +1823,7 @@ Competenza e diritto penale amministrativo
 2 Gli articoli 6 e 7 (Infrazioni commesse nell’azienda), nonché 15 (Falsità in docu-
 
 menti, conseguimento fraudolento di una falsa attestazione) della legge federale del
-22 marzo 197415 sul diritto penale amministrativo si applicano anche alle autorità
+22 marzo 197416 sul diritto penale amministrativo si applicano anche alle autorità
 cantonali.
 
 Capitolo 12: Disposizioni finali
@@ -1832,11 +1834,11 @@ Diritto previgente: abrogazione
 Le seguenti leggi federali sono abrogate:
 1.
 
-legge federale del 18 dicembre 197016 per la lotta contro le malattie trasmissibili dell’uomo;
+legge federale del 18 dicembre 197017 per la lotta contro le malattie trasmissibili dell’uomo;
 
 2.
 
-legge federale del 13 giugno 192817 per la lotta contro la tubercolosi.
+legge federale del 13 giugno 192818 per la lotta contro la tubercolosi.
 
 Art. 86
 
@@ -1844,14 +1846,14 @@ Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…18
+…19
 Art. 87
 
 Disposizioni transitorie
 
 1 Le autorizzazioni di cui agli articoli 5 capoverso 1bis, 29a capoverso 1 e 29c capo-
 
-verso 2 della legge del 18 dicembre 197019 sulle epidemie restano valide sino alla
+verso 2 della legge del 18 dicembre 197020 sulle epidemie restano valide sino alla
 loro scadenza, ma al massimo fino a cinque anni dopo l’entrata in vigore della
 presente legge.
 2 I riconoscimenti di cui all’articolo 5 capoverso 1 della legge del 18 dicembre 1970
@@ -1862,12 +1864,12 @@ anni dopo l’entrata in vigore della presente legge.
 autorizzazione e non disponevano di un riconoscimento valido, ma che secondo il
 nuovo diritto necessitano di un’autorizzazione, sono tenuti a presentare una domanda in tal senso entro un anno dall’entrata in vigore della presente legge. I laboratori
 interessati possono continuare a eseguire analisi finché l’autorità federale competente non ha preso una decisione in merito all’autorizzazione.
-15
 16
-
 17
+
 18
 19
+20
 
 26
 
@@ -1891,9 +1893,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 201620
+Data dell’entrata in vigore: 1° gennaio 201621
 
-20
+21
 
 DCF del 29 apr. 2015.
 

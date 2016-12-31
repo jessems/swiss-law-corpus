@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies, LEp)"
 short: "LEp"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-297-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-297-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’homme
 818.101
 
 (Loi sur les épidémies, LEp)
-du 28 septembre 2012 (Etat le 1er janvier 2016)
+du 28 septembre 2012 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 40, al. 2, 118, al. 2, let. b, 119, al. 2, et 120, al. 2, de la Constitution1,
@@ -655,11 +655,7 @@ b.
 
 restreindre ou interdire l’utilisation de certains agents pathogènes;
 
-c.
-
-fixer les conditions auxquelles doivent répondre l’équipement du milieu
-confiné et la formation des personnes qui utilisent des agents pathogènes;
-
+c.5 fixer les conditions auxquelles doivent répondre l’équipement du milieu confiné ainsi que la formation et la formation continue des personnes qui utilisent des agents pathogènes;
 d.
 
 prescrire que les contenants renfermant des agents pathogènes doivent porter
@@ -678,16 +674,22 @@ Principe
 1 Les mesures visées aux art. 33 à 38 ne peuvent être ordonnées qu’aux conditions
 
 suivantes:
-a.
+5
 
-des mesures moins contraignantes ne sont pas de nature à prévenir la propagation d’une maladie transmissible ou n’y suffisent pas;
+Nouvelle teneur selon le ch. 34 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 
 9
 
 818.101
-b.
 
 Lutte contre les maladies
+
+a.
+
+des mesures moins contraignantes ne sont pas de nature à prévenir la propagation d’une maladie transmissible ou n’y suffisent pas;
+
+b.
 
 la mesure concernée permet de prévenir un risque sérieux pour la santé
 d’autrui.
@@ -742,6 +744,9 @@ Quarantaine et isolement
 1 Si la surveillance médicale se révèle insuffisante, les mesures suivantes peuvent
 
 être prises:
+
+10
+
 a.
 
 mise en quarantaine des personnes présumées malades ou présumées infectées;
@@ -751,15 +756,13 @@ b.
 mise en isolement des personnes malades, infectées ou qui excrètent des
 agents pathogènes.
 
-2 Au besoin, les personnes concernées peuvent être placées dans un hôpital ou une
-
-autre institution appropriée.
-10
-
 L sur les épidémies
 
 818.101
 
+2 Au besoin, les personnes concernées peuvent être placées dans un hôpital ou une
+
+autre institution appropriée.
 3 L’hôpital ou l’institution doivent veiller à ce que le personnel et toutes autres
 
 personnes susceptibles de courir un risque soient protégés contre les contagions.
@@ -809,7 +812,6 @@ Art. 40
 autorités cantonales compétentes ordonnent les mesures nécessaires pour
 empêcher la propagation de maladies transmissibles au sein de la population ou dans
 certains groupes de personnes. Elles coordonnent leur action.
-
 11
 
 818.101
@@ -898,7 +900,7 @@ L sur les épidémies
 
 2 Le Conseil fédéral désigne les exploitants de ports ou d’aéroports devant mettre à
 disposition les capacités requises à l’annexe 1B du Règlement sanitaire international
-(2005) du 23 mai 20055.
+(2005) du 23 mai 20056.
 
 Art. 43
 
@@ -951,11 +953,11 @@ Approvisionnement en produits thérapeutiques
 
 peutiques les plus importants en matière de lutte contre les maladies transmissibles,
 dans la mesure où cet approvisionnement ne peut être garanti au moyen des mesures
-prévues par la loi du 8 octobre 1982 sur l’approvisionnement du pays6.
+prévues par la loi du 8 octobre 1982 sur l’approvisionnement du pays7.
 2 Il peut édicter des dispositions sur les mesures suivantes:
 
-5
 6
+7
 
 a.
 
@@ -1381,7 +1383,7 @@ des données, et il définit les droits d’accès.
 9 Le droit d’obtenir des renseignements sur les données figurant dans le système
 
 d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de
-la loi fédérale du 19 juin 1992 sur la protection des données7. Les demandes visant à
+la loi fédérale du 19 juin 1992 sur la protection des données8. Les demandes visant à
 obtenir un droit d’accès à des données personnelles et celles visant à faire rectifier
 des données inexactes doivent être adressées à l’OFSP.
 Art. 61
@@ -1431,7 +1433,7 @@ mesures de prévention et de lutte contre une maladie transmissible.
 3 En l’absence de législation assurant un niveau de protection adéquat, il n’est possible de communiquer des données personnelles à l’étranger que si l’une au moins
 des conditions suivantes est remplie:
 
-7
+8
 
 a.
 
@@ -1489,7 +1491,7 @@ Réparation morale
 1 Toute personne ayant subi un préjudice à la suite d’une vaccination ordonnée ou
 
 recommandée par les autorités peut faire valoir un droit à réparation morale lorsque
-la gravité de l’atteinte le justifie; les art. 47 et 49 du code des obligations8 sont
+la gravité de l’atteinte le justifie; les art. 47 et 49 du code des obligations9 sont
 applicables par analogie.
 2 Le montant de la réparation morale est fixé en fonction de la gravité de l’atteinte.
 3 Il ne peut excéder 70 000 francs.
@@ -1499,7 +1501,7 @@ tions de tiers, ou si celles-ci étaient insuffisantes. Les prestations que l’
 reçues de tiers à titre de réparation morale sont déduites du montant de la réparation
 morale accordée.
 
-8
+9
 
 20
 
@@ -1618,15 +1620,15 @@ produits thérapeutiques prévu à l’art. 44.
 par:
 a.
 
-la loi fédérale du 18 mars 1994 sur l’assurance-maladie9;
+la loi fédérale du 18 mars 1994 sur l’assurance-maladie10;
 
 b.
 
-la loi fédérale du 20 mars 1981 sur l’assurance-accidents10;
+la loi fédérale du 20 mars 1981 sur l’assurance-accidents11;
 
 c.
 
-la loi fédérale du 19 juin 1992 sur l’assurance militaire11.
+la loi fédérale du 19 juin 1992 sur l’assurance militaire12.
 
 3 Lorsque les coûts ne sont pas ou pas entièrement pris en charge conformément à
 
@@ -1646,9 +1648,9 @@ ou routières ainsi que les voyagistes assument les coûts liés à l’applicat
 l’art. 42 et à l’obligation de collaborer prévue à l’art. 43, al. 1, let. a et c. La Confédération peut participer aux frais ou dépenses extraordinaires s’ils entraînent une
 charge excessive pour les entreprises concernées.
 
-9
 10
 11
+12
 
 22
 
@@ -1767,7 +1769,7 @@ le transport transfrontalier de cadavres.
 étrangères ainsi qu’avec les organisations internationales.
 3 L’OFSP assume les tâches du «point focal national» conformément au Règlement
 
-sanitaire international (2005) du 23 mai 200512. Il signale en particulier à l’OMS les
+sanitaire international (2005) du 23 mai 200513. Il signale en particulier à l’OMS les
 événements susceptibles de présenter une urgence de santé publique de portée internationale.
 Art. 81
 
@@ -1780,13 +1782,13 @@ Art. 82
 
 Délits
 
-1 A moins qu’il n’ait commis une infraction plus grave selon le code pénal13, est
+1 A moins qu’il n’ait commis une infraction plus grave selon le code pénal14, est
 
 puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire
 quiconque, intentionnellement,
 
-12
 13
+14
 
 24
 
@@ -1891,9 +1893,9 @@ Compétences et droit pénal administratif
 2 Les art. 6, 7 (infractions commises dans une entreprise) et 15 (faux dans les titres,
 
 obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif14 s’appliquent également aux autorités cantonales.
+sur le droit pénal administratif15 s’appliquent également aux autorités cantonales.
 
-14
+15
 
 RS 313.0
 
@@ -1911,25 +1913,24 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-la loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l’homme15;
+la loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l’homme16;
 
 2.
 
-la loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose16.
+la loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose17.
 
 Art. 86
 
 Modification du droit en vigueur
 
-Les lois mentionnées ci-après sont modifiées comme suit:
-…17
+…18
 Art. 87
 
 Dispositions transitoires
 
 1 Les autorisations au sens des art. 5, al. 1bis, 29a, al. 1, et 29c, al. 2, de la loi du
 
-18 décembre 1970 sur les épidémies18 restent valables jusqu’à leur date d’expiration
+18 décembre 1970 sur les épidémies19 restent valables jusqu’à leur date d’expiration
 mais pendant cinq ans au plus à compter de l’entrée en vigueur de la présente loi.
 2 Les reconnaissances au sens de l’art. 5, al. 1, de la loi du 18 décembre 1970 sur les
 
@@ -1949,14 +1950,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 201619
-
-15
+Date de l’entrée en vigueur: 1er janvier 201620
 
 16
+
 17
 18
 19
+20
 
 26
 
@@ -1968,4 +1969,4 @@ annexe ch. II 3, 2005 2293, 2006 2197 annexe ch. 95 4137, 2008 3437 ch. II 34,
 ch. II 406, 2006 2197 annexe ch. 96.]
 Les mod. peuvent être consultées au RO 2015 1435.
 RO 1997 1155, 2001 2790
-ACF du 29 avr. 2015.
+ACF du 29 avr. 2015
