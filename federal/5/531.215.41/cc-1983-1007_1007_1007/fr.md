@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de carburants et combustibles liquides"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20130101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de carburants et combustibles liquides
 
 531.215.41
 
-du 6 juillet 1983 (Etat le 1er janvier 2013)
+du 6 juillet 1983 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52 et 55 de la loi du 8 octobre 1982 sur l’approvisionnement du pays
@@ -23,6 +23,7 @@ vu les art. 8, 27, 52 et 55 de la loi du 8 octobre 1982 sur l’approvisionnemen
 vu les art. 42, al. 3, et 71, al. 1, de la loi fédérale du 1er octobre 1925 sur les douanes
 (LD)2,
 arrête:
+
 Art. 1
 
 Principe
@@ -61,23 +62,22 @@ Désignation de la marchandise
 
 Huiles et autres produits provenant de la distillation des goudrons de
 houille de haute température; produits analogues dans lesquels les
-constituants aromatiques prédominent en poids par rapport aux
-constituants non aromatiques:
+constituants aromatiques prédominent en poids par rapport aux constituants non aromatiques:
 – destinés à être utilisés comme carburant:
 – – benzol (benzène)
 – – toluol (toluène)
 – – xylol (xylènes)
 – – naphtalène
-– – autres mélanges d’hydrocarbures aromatiques distillant 65 %
-ou plus de leur volume (y compris les pertes) à 250° C d’après
-la méthode ASTM D 86
+– – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou
+plus de leur volume (y compris les pertes) à 250 °C d’après la
+méthode ISO 3405 (équivalente à la méthode ASTM D 86)
 – – huiles de créosote
 – – autres
 – pour le chauffage:
 – – naphtalène
-– – autres mélanges d’hydrocarbures aromatiques distillant 65 %
-ou plus de leur volume (y compris les pertes) à 250° C d’après
-la méthode ASTM D 86
+– – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou
+plus de leur volume (y compris les pertes) à 250 °C d’après la
+méthode ISO 3405 (équivalente à la méthode ASTM D 86)
 – – huiles de créosote
 – – autres
 Huiles brutes de pétrole ou de minéraux bitumineux:
@@ -133,23 +133,25 @@ ex
 4110
 4210
 4310
+4410
+6010
+7010
 
 2
 
-Défense économique
+Approvisionnement économique
 
 Désignation de la marchandise
 
 Huiles de pétrole ou de minéraux bitumineux, autres que les huiles
 brutes; préparations non dénommées ni comprises ailleurs, contenant
-en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base; déchets
-d’huiles:
-– huiles de pétrole ou de minéraux bitumineux (autres que les huiles
-brutes) et préparations non dénommées ni comprises ailleurs,
-contenant en poids 70 % ou plus d’huiles de pétrole ou de
-minéraux bitumineux et dont ces huiles constituent l’élément de
-base, autres que celles contenant du biodiesel et autres que les
-déchets d’huiles:
+en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux
+et dont ces huiles constituent l’élément de base; déchets d’huiles:
+– huiles de pétrole ou de minéraux bitumineux (autres que les
+huiles brutes) et préparations non dénommées ni comprises ailleurs,
+contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux
+bitumineux et dont ces huiles constituent l’élément de base, autres
+que celles contenant du biodiesel et autres que les déchets d’huiles:
 – – huiles légères et préparations:
 – – – destinées à être utilisées comme carburant:
 – – – – essence et ses fractions
@@ -171,13 +173,12 @@ industriel
 – – – – gas-oil pour le lavage de gaz bruts; spikes de gas-oil
 – huiles de pétrole ou de minéraux bitumineux (autres que les huiles
 brutes) et préparations non dénommées ni comprises ailleurs,
-contenant en poids 70 % ou plus d’huiles de pétrole ou de
-minéraux bitumineux et dont ces huiles constituent l’élément de
-base, contenant du biodiesel, autres que les déchets d’huiles:
+contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux
+bitumineux et dont ces huiles constituent l’élément de base,
+contenant du biodiesel, autres que les déchets d’huiles:
 – – destinées à être utilisées comme carburant
 – – destinées à d’autres usages
-Hydrocarbures et leurs dérivés halogénés, sulfonés, nitrés
-ou nitrosés
+Hydrocarbures et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
 Hydrocarbures acycliques:
 – destinés à être utilisés comme carburant:
 – – saturés:
@@ -195,14 +196,14 @@ cycloterpéniques
 – – o-xylène
 – – m-xylène
 – – p-xylène
+– – isomères du xylène en mélange
+– – éthylbenzène
+– – cumène
 
-Réserves obligatoires de carburants et combustibles liquides
+Constitution de réserves obligatoires de carburants et combustibles liquides. O
 
 Numéro du tarif douanier
 
-4410
-6010
-7010
 9010
 2905.
 
@@ -237,22 +238,22 @@ ex
 0010
 3817.
 0010
+3824.
+
+9920
 
 531.215.41
 
 Désignation de la marchandise
 
-– – isomères du xylène en mélange
-– – éthylbenzène
-– – cumène
 – – autres
-Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés
-ou nitrosés:
+Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou
+nitrosés:
 – destinés à être utilisés comme carburant:
 – – monoalcools saturés:
 – – – méthanol (alcool méthylique)
-– – – propane-1-ol (alcool propylique) et propane-2-ol
-alcool iso propylique)
+– – – propane-1-ol (alcool propylique) et propane-2-ol iso
+propylique)
 – – – autres butanols
 – – – octanol (alcool octylique) et ses isomères
 – – – autres
@@ -262,64 +263,58 @@ alcool iso propylique)
 – – – autres
 Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols,
 peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones
-(de constitution chimique définie ou non), et leurs dérivés
-halogénés, sulfonés, nitrés ou nitrosés:
+(de constitution chimique définie ou non), et leurs dérivés halogénés,
+sulfonés, nitrés ou nitrosés:
 – destinés à être utilisés comme carburant:
-– – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés
-ou nitrosés, autres que l’éther diéthylique
-– – éthers aromatiques et leurs dérivés halogénés, sulfonés, nitrés
-et nitrosés
-– – éthers cyclaniques, cycléniques, cycloterpéniques et leurs
-dérivés halogénés, sulfonés, nitrés ou nitrosés
+– – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés ou
+nitrosés, autres que l’éther diéthylique
+– – éthers aromatiques et leurs dérivés halogénés, sulfonés, nitrés et
+nitrosés
+– – éthers cyclaniques, cycléniques, cycloterpéniques et leurs dérivés
+halogénés, sulfonés, nitrés ou nitrosés
 – – éthers monobutyliques de l’éthylène glycol ou du diéthylène
 glycol
-– – autres éthers monoalkyliques de l’éthylène glycol ou du
-diéthylène glycol
+– – autres éthers monoalkyliques de l’éthylène glycol ou du diéthylène glycol
 – – autres
-– – éthers-phénols, éthers-alcools-phénols et leurs dérivés
-halogénés, sulfonés, nitrés ou nitrosés
-– – peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones,
-et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
+– – éthers-phénols, éthers-alcools-phénols et leurs dérivés halogénés,
+sulfonés, nitrés ou nitrosés
+– – peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones, et
+leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
 Huiles de goudron de bois
 – pour le chauffage
 Préparations antidétonantes, inhibiteurs d’oxydation, additifs
 peptisants, améliorants de viscosité, additifs anticorrosifs et autres
-additifs préparés, pour huiles minérales (y compris l’essence)
-ou pour autres liquides utilisés aux mêmes fins que les huiles
-minérales:
+additifs préparés, pour huiles minérales (y compris l’essence) ou pour
+autres liquides utilisés aux mêmes fins que les huiles minérales:
 – destinés à être utilisés comme carburant
-Solvants et diluants organiques composites, non dénommés ni
-compris ailleurs; préparations conçues pour enlever les peintures
-ou les vernis:
+Solvants et diluants organiques composites, non dénommés ni compris
+ailleurs; préparations conçues pour enlever les peintures ou les vernis:
 – destinés à être utilisés comme carburant
 Alkylbenzènes en mélanges et alkylnaphtalènes en mélanges, autres
 que ceux des no 2707 ou 2902:
 – destinés à être utilisés comme carburant
+Liants préparés pour moules ou noyaux de fonderie; produits
+chimiques et préparations des industries chimiques ou des industries
+connexes (y compris celles consistant en mélanges de produits
+naturels), non dénommés ni compris ailleurs:
+– produits destinés à être utilisés comme carburant.
 
 3
 
 531.215.41
 
-Défense économique
+Approvisionnement économique
 
 Numéro du tarif douanier
 
-3824.
-
-9030
 3826.
 0010
 0090
 
 Désignation de la marchandise
 
-Liants préparés pour moules ou noyaux de fonderie; produits
-chimiques et préparations des industries chimiques ou des
-industries connexes (y compris celles consistant en mélanges de
-produits naturels), non dénommés ni compris ailleurs:
-– produits destinés à être utilisés comme carburant.
-Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni
-de minéraux bitumineux ou en contenant moins de 70 % en poids:
+Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni de
+minéraux bitumineux ou en contenant moins de 70 % en poids:
 – destinés à être utilisés comme carburant
 – autres
 .4
@@ -328,7 +323,7 @@ de minéraux bitumineux ou en contenant moins de 70 % en poids:
 
 «Carbura» est compétent pour octroyer l’autorisation. Il agit sur mandat de l’Office
 fédéral pour l’approvisionnement économique du pays (Office fédéral).
-3 ...5
+3 …5
 4 Les quantités de marchandises n’excédant pas 20 kg bruts peuvent être importées
 
 sans permis.
@@ -354,6 +349,12 @@ réserve obligatoire de carburants et de combustibles liquides.
 
 dises non soumises au stockage obligatoire (art. 5) peuvent être octroyés si l’importateur s’engage par écrit à assumer les mêmes charges financières que celles qui
 résulteraient pour lui d’un contrat de stockage.
+Art. 4
+
+Retrait et refus de permis individuels ou de licences générales
+
+L’Office fédéral peut, de son propre chef ou sur proposition de Carbura, retirer ou
+refuser des permis individuels ou des licences générales lorsque l’importateur enfreint ou ne remplit pas les conditions liées à l’octroi du permis ou de la licence
 
 4
 
@@ -363,25 +364,20 @@ résulteraient pour lui d’un contrat de stockage.
 4
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 1987 (RO 1987 2338). Mis à jour selon
-l’art. 3 ch. 5 de l’O du 25 oct. 1995 (RO 1995 4932), le ch. 6 de l’annexe à l’O
-du 3 juillet 2001 (RO 2001 2091), le ch. II 4 de l’annexe 4 à l’O du 28 juin 2006
-(RO 2006 2995) et le ch. 5 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
-douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+l’art. 3 ch. 5 de l’O du 25 oct. 1995 (RO 1995 4932), le ch. 6 de l’annexe à l’O du
+3 juil. 2001 (RO 2001 2091), le ch. II 4 de l’annexe 4 à l’O du 28 juin 2006
+(RO 2006 2995), le ch. 5 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
+douanes (RO 2011 3331) et le ch. 3 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif
+des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
 Abrogé par le ch. I de l’O du 30 nov. 1987, avec effet au 1er janv. 1988 (RO 1987 2338).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
-Réserves obligatoires de carburants et combustibles liquides
-
-Art. 4
+Constitution de réserves obligatoires de carburants et combustibles liquides. O
 
 531.215.41
 
-Retrait et refus de permis individuels ou de licences générales
-
-L’Office fédéral peut, de son propre chef ou sur proposition de Carbura, retirer ou
-refuser des permis individuels ou des licences générales lorsque l’importateur enfreint ou ne remplit pas les conditions liées à l’octroi du permis ou de la licence
 générale, qu’elles concernent les réserves obligatoires ou l’exemption de l’obligation
 de constituer de telles réserves.
 Art. 5
@@ -427,33 +423,29 @@ Dispositions finales
 
 1.
 
-7
-8
-9
-
 l’arrêté du Conseil fédéral du 7 juillet 19619 sur la constitution de réserves de
 carburants et de combustibles liquides;
 
-Introduit par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles
-minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3393).
-Abrogé par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles
-minérales, avec effet au 1er janv. 1997 (RO 1996 3393).
-[RO 1961 551, 1974 2011]
-
-5
-
-531.215.41
 2.
 
 l’arrêté du Conseil fédéral du 8 février 195710 concernant le placement en
 entrepôt privé, exempt d’intérêt, de carburants constituant des réserves obligatoires.
 
 3 La présente ordonnance entre en vigueur le 1er septembre 1983.
-
+7
+8
+9
 10
+
+Introduit par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3393).
+Abrogé par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles minérales, avec effet au 1er janv. 1997 (RO 1996 3393).
+[RO 1961 551, 1974 2011]
+[RO 1957 141]
+
+5
+
+531.215.41
 
 6
 
-Défense économique
-
-[RO 1957 141]
+Approvisionnement économique
