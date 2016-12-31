@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "151.2"
 title: "Gesetz über die Rechtsstellung der Mitglieder des Regierungsrats"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/151.2/versions/1272/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/151.2/versions/1599/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20138"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Gesetz<br>über die Rechtsstellung der Mitglieder des Regierungsrats \*
 
-Vom 1. Februar 1990 (Stand 1. Januar 2014)
+Vom 1. Februar 1990 (Stand 1. Januar 2017)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>3</sup> Der Landammann oder die Frau Landammann bezieht eine Zulage von 10 Prozent, der Statthalter oder die Frau Statthalter eine solche von 5 Prozent des Gehaltes. \*
 
-<sup>4</sup> Honorare und Entschädigungen aus Mandaten, die ein Mitglied des Regierungsrates im Auftrage des Kantons bei öffentlich-rechtlichen oder gemischtwirtschaftlichen Gesellschaften und Institutionen ausübt, fallen in die Staatskasse. Sitzungsgelder bis zu 300 Franken pro Sitzung sowie die Entschädigung für besondere Funktionen wie das Präsidium oder die Mitgliedschaft in Arbeitsgruppen, Kommissionen und dgl. verbleiben dem Mandatsträger.
+<sup>4</sup> Sämtliche Honorare und Entschädigungen (inklusive Sitzungsgelder) aus Mandaten, die ein Mitglied des Regierungsrats im Auftrag des Kantons ausübt, fallen in die Staatskasse. \*
 
 ###### § 6 Spesen
 
@@ -72,36 +72,32 @@ beschliesst:
 
 ###### § 7 \* Abgangsentschädigung
 
-<sup>1</sup> Beim Ausscheiden aus dem Amt vor Vollendung des 64. Altersjahres wird zulasten der Staatskasse eine Abgangsentschädigung in Form einer teilweisen Gehaltsfortzahlung ausgerichtet. Diese beträgt 50 Prozent des zuletzt bezogenen Gehalts, jedoch ohne Landammann- und Statthalterzulage, und zwar
+<sup>1</sup> Beim Ausscheiden aus dem Amt vor Vollendung des 65. Altersjahrs infolge unverschuldeter Nichtwiederwahl wird zulasten der Staatskasse eine Abgangsentschädigung in Form einer teilweisen Gehaltsfortzahlung ausgerichtet. Diese beträgt 6 Monatsgehälter. Bemessungsgrundlage ist das zuletzt bezogene Bruttogehalt einschliesslich Teuerungszulage und Sozialzulagen, jedoch ohne Landammann- und Statthalterzulage. \*
 
-- a) bei weniger als 4 Amtsjahren: für die Dauer von 6 Monaten
-- b) bei 4 und mehr Amtsjahren: für die Dauer von 12 Monaten
+- a) \* …
+- b) \* …
 
 <sup>2</sup> Die Abgangsentschädigung entfällt mit dem Bezug einer Pensionskassenrente.
 
+<sup>3</sup> Ist das Ausscheiden aus dem Amt auf eine schwere Amtspflichtverletzung oder auf ein Verbrechen oder Vergehen des Mitglieds des Regierungsrats zurückzuführen, wird die Abgangsentschädigung gekürzt, ganz verweigert oder ganz oder teilweise zurückgefordert. Zuständig für die Kürzung, die Verweigerung oder die ganze oder teilweise Rückforderung der Abgangsentschädigung ist der Regierungsrat. \*
+
+<sup>4</sup> Die Abgangsentschädigung ist um ein erzieltes Einkommen oder einen Anspruch gegenüber der Arbeitslosenversicherung während 6 Monaten nach dem Ausscheiden aus dem Amt zu kürzen. Ein entsprechendes Einkommen ist unverzüglich dem Personalamt zu melden. \*
+
 ###### § 8 \* Pensionskasse
 
-<sup>1</sup> Die Mitglieder des Regierungsrats sind bei der Zuger Pensionskasse nach den Vorschriften des Pensionskassengesetzes versichert, jedoch mit folgenden Abweichungen: \*
+<sup>1</sup> Die Mitglieder des Regierungsrats sind bei der Zuger Pensionskasse nach den Vorschriften des Pensionskassengesetzes[^2] versichert. \*
 
-- a) \* Der Kanton bezahlt zusätzlich zum gesetzlichen Sparbeitrag des Arbeitgebers die folgenden ausserordentlichen Sparbeiträge in Prozenten des versicherten Lohnes. Die Berechnung der massgebenden Jahre erfolgt vom Tag des Amtsantritts bis zum Tag des Austritts aus dem Amt. Die ausserordentlichen Sparbeiträge werden unabhängig vom Alter der Versicherten deren individuellem Sparkonto gutgeschrieben.
-  -  im 1. bis 4. Jahr: 20 Prozent;
-  -  im 5. bis 8. Jahr: 15 Prozent;
-  -  im 9. bis 12. Jahr: 10 Prozent.
-  -  …
-  -  …
+- a) \* …
 - b) \* …
-- c) \* Scheiden die Versicherten vor Vollendung des 65. Altersjahrs aus dem Regierungsrat aus, so haben sie im Zeitpunkt des Ausscheidens aus dem Amt die Wahl zwischen:
-  -  dem Austritt aus der Kasse mit dem Anspruch auf die gesetzlichen Freizügigkeitsleistungen;
-  -  dem Bezug einer Altersrente gemäss Bst. d, was frühestens ab dem vollendeten 58. Altersjahr möglich ist;
-  -  der Weiterführung der Versicherung bei der Pensionskasse bis zur Vollendung des 65. Altersjahrs auf eigene Kosten gemäss Bst. e, mit der Möglichkeit des jederzeitigen Austritts aus der Kasse im Rahmen des Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Altersrente ab dem vollendeten 58. Altersjahr.
-- d) \* Wählen die Versicherten die Altersrenten, so wird ihr Sparguthaben in eine Rente umgewandelt; der für das Rücktrittsalter 65 geltende Umwandlungssatz der Zuger Pensionskasse reduziert sich für jeden bis zum Alter 65 fehlenden Monat um 0,01 Prozentpunkte. Bei Rentenbeginn vor dem vollendeten 65. Altersjahr erstattet der Kanton der Pensionskasse die Kosten für das zusätzlich zu stellende Vorsorgekapital samt Rückstellungen, welches sich aufgrund des gegenüber der Zuger Pensionskasse höheren Umwandlungssatzes bestimmt.
-- e) \* Wird die Versicherung bei der Pensionskasse weitergeführt, so haben die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten; Einkäufe bis zur maximal vorgesehen Höhe ihres Sparkontos sind zulässig.
+- c) \* …
+- d) \* …
+- e) \* …
 
 # 4. Schlussbestimmungen
 
 ###### § 9 Änderung bisherigen Rechts
 
-<sup>1</sup> Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates vom 1. Dezember 1932[^2] wird wie folgt geändert:
+<sup>1</sup> Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates vom 1. Dezember 1932[^3] wird wie folgt geändert:
 
 ###### § 10 \* Übergangsrecht und Besitzstand
 
@@ -121,6 +117,8 @@ beschliesst:
   -  Diese Einlage wird zum BVG-Zinssatz pro rata verzinst, wie wenn sie durch jährliche Beiträge geäufnet worden wäre.
   -  An diese Einlage werden die vom Kanton nach früherem Recht geleisteten Eintritts- und Einkaufsgelder samt Zins angerechnet.
 - d) Für den Anspruch auf die Abgangsentschädigung (§ 7 Abs. 1) und die ausserordentlichen Sparbeiträge (§ 8 Bst. a) werden die bisherigen Amtsjahre angerechnet.
+
+<sup>3</sup> § 7 und § 8 Abs. 1 Bst. a des Gesetzes über die Rechtsstellung der Mitglieder des Regierungsrats in der Fassung vom 29. August 2013 (in Kraft seit 1. Januar 2014) gelten weiterhin bis zum Ende der Legislatur 2015–2018 am 31. Dezember 2018 für die Mitglieder des Regierungsrats, die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung im Amt sind. \*
 
 ###### § 11 Inkrafttreten
 
@@ -174,6 +172,19 @@ GS 23, 493
 | 29.08.2013 | 01.01.2014 | § 8 Abs. 1, c), 3. | geändert | GS 2013/065 |
 | 29.08.2013 | 01.01.2014 | § 8 Abs. 1, d) | geändert | GS 2013/065 |
 | 29.08.2013 | 01.01.2014 | § 8 Abs. 1, e) | geändert | GS 2013/065 |
+| 27.10.2016 | 01.01.2017 | Ingress | geändert | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 5 Abs. 4 | geändert | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 7 Abs. 1 | geändert | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 7 Abs. 1, a) | aufgehoben | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 7 Abs. 1, b) | aufgehoben | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 7 Abs. 3 | eingefügt | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 7 Abs. 4 | eingefügt | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 8 Abs. 1 | geändert | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 8 Abs. 1, a) | aufgehoben | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 8 Abs. 1, c) | aufgehoben | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 8 Abs. 1, d) | aufgehoben | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 8 Abs. 1, e) | aufgehoben | GS 2017/001 |
+| 27.10.2016 | 01.01.2017 | § 10 Abs. 3 | eingefügt | GS 2017/001 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -181,6 +192,7 @@ GS 23, 493
 |---|---|---|---|---|
 | Erlass | 01.02.1990 | 01.01.1991 | Erstfassung | GS 23, 493 |
 | Erlasstitel | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| Ingress | 27.10.2016 | 01.01.2017 | geändert | GS 2017/001 |
 | Titel 1. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 1 Abs. 1 | 26.02.2009 | 01.01.2009 | geändert | GS 30, 119 |
 | § 2 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
@@ -200,10 +212,18 @@ GS 23, 493
 | § 4 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 5 Abs. 1 | 26.02.2009 | 01.01.2009 | geändert | GS 30, 119 |
 | § 5 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 5 Abs. 4 | 27.10.2016 | 01.01.2017 | geändert | GS 2017/001 |
 | § 7 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
+| § 7 Abs. 1 | 27.10.2016 | 01.01.2017 | geändert | GS 2017/001 |
+| § 7 Abs. 1, a) | 27.10.2016 | 01.01.2017 | aufgehoben | GS 2017/001 |
+| § 7 Abs. 1, b) | 27.10.2016 | 01.01.2017 | aufgehoben | GS 2017/001 |
+| § 7 Abs. 3 | 27.10.2016 | 01.01.2017 | eingefügt | GS 2017/001 |
+| § 7 Abs. 4 | 27.10.2016 | 01.01.2017 | eingefügt | GS 2017/001 |
 | § 8 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
 | § 8 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1 | 27.10.2016 | 01.01.2017 | geändert | GS 2017/001 |
 | § 8 Abs. 1, a) | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, a) | 27.10.2016 | 01.01.2017 | aufgehoben | GS 2017/001 |
 | § 8 Abs. 1, a), 1. | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
 | § 8 Abs. 1, a), 2. | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
 | § 8 Abs. 1, a), 3. | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
@@ -212,15 +232,20 @@ GS 23, 493
 | § 8 Abs. 1, b) | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
 | § 8 Abs. 1, c) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 8 Abs. 1, c) | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, c) | 27.10.2016 | 01.01.2017 | aufgehoben | GS 2017/001 |
 | § 8 Abs. 1, c), 2. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 8 Abs. 1, c), 3. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 8 Abs. 1, c), 3. | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
 | § 8 Abs. 1, d) | 31.08.2006 | 01.01.2008 | geändert | GS 29, 435 |
 | § 8 Abs. 1, d) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 8 Abs. 1, d) | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, d) | 27.10.2016 | 01.01.2017 | aufgehoben | GS 2017/001 |
 | § 8 Abs. 1, e) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 8 Abs. 1, e) | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 8 Abs. 1, e) | 27.10.2016 | 01.01.2017 | aufgehoben | GS 2017/001 |
 | § 10 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
+| § 10 Abs. 3 | 27.10.2016 | 01.01.2017 | eingefügt | GS 2017/001 |
 
 [^1]: BGS 111.1
-[^2]: Die Änderungen sind in der GO KR publiziert.
+[^2]: BGS 154.31
+[^3]: Die Änderungen sind in der GO KR publiziert.
