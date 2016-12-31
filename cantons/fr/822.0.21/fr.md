@@ -3,996 +3,1096 @@ jurisdiction: "FR"
 number: "822.0.21"
 title: "Verordnung über die Liste der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/19177/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/220325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
 
 822.0.21
-Ordonnance
-du 31 mars 2015
+Ordonnance fixant la liste des hôpitaux et des maisons de
+naissance
+du 31.03.2015 (version entrée en vigueur le 01.01.2017)
 
-fixant la liste des hôpitaux et des maisons de naissance
-
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie, notamment les
-articles 39 et 41 ;
-Vu l’ordonnance fédérale du 27 juin 1995 sur l’assurance-maladie,
-notamment la section 11 relative aux critères de planification ;
-Vu la loi du 16 novembre 1999 sur la santé, notamment les articles 6 et 20 ;
-Vu la planification hospitalière du 31 mars 2015 ;
+Le Conseil d'Etat du canton de Fribourg
+Vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie, notamment les
+articles 39 et 41;
+Vu l'ordonnance fédérale du 27 juin 1995 sur l'assurance-maladie, notamment la section 11 relative aux critères de planification;
+Vu la loi du 16 novembre 1999 sur la santé, notamment les articles 6 et 20;
+Vu la planification hospitalière du 31 mars 2015;
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
-Arrête :
+Arrête:
 Art. 1
-
-But et champ d’application
-
-1 La présente ordonnance a pour but de fixer la liste des hôpitaux et des
-
-maisons de naissance admis à pratiquer à la charge de l’assurance
-obligatoire des soins.
-2 La convention intercantonale du 14 mars 2008 relative à la médecine
-hautement spécialisée (CIMHS) demeure réservée.
+But et champ d'application
+1
+La présente ordonnance a pour but de fixer la liste des hôpitaux et des maisons de naissance admis à pratiquer à la charge de l'assurance obligatoire des
+soins.
+2
+La convention intercantonale du 14 mars 2008 relative à la médecine hautement spécialisée (CIMHS) demeure réservée.
 Art. 2
 Soins somatiques aigus
-1 Les établissements suivants sont admis à fournir des prestations en soins
-somatiques aigus :
-– hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
-Morat et Billens ;
-– Hôpital Daler, Fribourg ;
-– Clinique Générale, Fribourg ;
-– Hôpital intercantonal de la Broye (HIB), site de Payerne ;
-– Maison de naissance Le Petit Prince, Villars-sur-Glâne ;
-– Hôpital neuchâtelois (HNE) ;
-– Klinik Bethesda, Tschugg ;
+1
+Les établissements suivants sont admis à fournir des prestations en soins somatiques aigus:
+a) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
+Morat et Billens;
+b) Hôpital Daler, Fribourg;
+c) Clinique Générale, Fribourg;
+d) Hôpital intercantonal de la Broye (HIB), site de Payerne;
+e) Maison de naissance Le Petit Prince, Villars-sur-Glâne;
+f)
+Hôpital neuchâtelois (HNE);
+g) Klinik Bethesda, Tschugg;
 1
 
 Liste des hôpitaux et des maisons de naissance – O
 
 822.0.21
 
-–
-–
-–
-
-Centre hospitalier universitaire vaudois (CHUV), Lausanne ;
-Hôpital de l’Ile, Berne ;
+h) Centre hospitalier universitaire vaudois (CHUV), Lausanne;
+i)
+Hôpital de l'Ile, Berne;
+j)
 Hôpitaux universitaires de Genève (HUG), Genève.
-2 L’étendue des mandats de prestations est définie à l’annexe 1.
+2
+L'étendue des mandats de prestations est définie à l'annexe 1.
 Art. 3
 Soins palliatifs spécialisés
-L’hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
-Morat et Billens, est admis à fournir des prestations en soins palliatifs
-spécialisés.
+1
+L'hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–Morat et Billens, est admis à fournir des prestations en soins palliatifs spécialisés.
 Art. 4
-
 Réadaptation
-
 1
-
-Les établissements suivants sont admis à fournir des prestations en
-réadaptation :
-– hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
-Morat et Billens ;
-– Hôpital intercantonal de la Broye (HIB), site d’Estavayer-le-Lac ;
-– Clinique Bernoise, Montana ;
-– Klinik Bethesda, Tschugg ;
-– Institution de Lavigny, Lavigny ;
-– Centre suisse de paraplégiques, Nottwil ;
-– REHAB Basel, Bâle ;
-– Clinique romande de réadaptation, Sion.
-2 L’étendue des mandats de prestations est définie à l’annexe 2.
+Les établissements suivants sont admis à fournir des prestations en réadaptation:
+a) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
+Morat et Billens;
+b) Hôpital intercantonal de la Broye (HIB), site d'Estavayer-le-Lac;
+c) Clinique Bernoise, Montana;
+d) Klinik Bethesda, Tschugg;
+e) Institution de Lavigny, Lavigny;
+f)
+Centre suisse de paraplégiques, Nottwil;
+g) REHAB Basel, Bâle;
+h) Clinique romande de réadaptation, Sion.
+2
+L'étendue des mandats de prestations est définie à l'annexe 2.
 Art. 5
-
 Psychiatrie
-
 1
-
-Les établissements suivants sont admis à fournir des prestations en
-psychiatrie :
-– Réseau fribourgeois de soins en santé mentale (RFSM) ;
-– hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
-Morat et Billens ;
-– Privatklinik Meiringen, Meiringen ;
-– Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup.
-2 L’étendue des mandats de prestations est définie à l’annexe 3.
+Les établissements suivants sont admis à fournir des prestations en psychiatrie:
+a) Réseau fribourgeois de soins en santé mentale (RFSM);
+b) hôpital fribourgeois (HFR), sites de Fribourg, Tafers, Riaz, Meyriez–
+Morat et Billens;
+c) Privatklinik Meiringen, Meiringen;
+d) Etablissements Hospitaliers du Nord Vaudois (eHnv), Saint-Loup.
+2
+L'étendue des mandats de prestations est définie à l'annexe 3.
 
 2
 
 Liste des hôpitaux et des maisons de naissance – O
 
-Art. 6
-
 822.0.21
 
+Art. 6
 Abrogation
-
-L’ordonnance du 31 janvier 2012 fixant la liste des hôpitaux et des maisons
+1
+L'ordonnance du 31 janvier 2012 fixant la liste des hôpitaux et des maisons
 de naissance (RSF 822.0.21) est abrogée.
 Art. 7
-
 Entrée en vigueur
-
+1
 La présente ordonnance entre en vigueur le 1er avril 2015.
+
+ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+Annexe 1:
+Annexe 2:
+Annexe 3:
+
+Liste de mandats de prestations pour les soins somatiques aigus
+(art. 2 al. 2)
+Liste de mandats de prestations pour la réadaptation (art. 4 al.
+2)
+Liste de mandats de prestations pour la psychiatrie (art. 5 al. 2)
 
 3
 
-Oncologie dermatologique
-Affections cutanées graves
-Traitement des plaies
+822.0.21
+
+Liste des hôpitaux et des maisons de naissance – O
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+31.03.2015
+05.12.2016
+
+Acte
+Annexe 1
+
+Type de
+modification
+acte de base
+contenu modifié
+
+Entrée en
+vigueur
+01.04.2015
+01.01.2017
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.04.2015
+01.01.2017
+
+Source (ROF depuis 2002)
+
+2015_033
+2016_156
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Annexe 1
+
+Type de
+modification
+acte de base
+contenu modifié
+
+Adoption
+31.03.2015
+05.12.2016
+
+4
+
+2015_033
+2016_156
+
+822.0.21
+
+Liste des hôpitaux et des maisons de naissance - O
+
+ANNEXE 1
+
+Dermatologie (y c. vénéréologie)
 
 DER1.1
 
+Oncologie dermatologique
+
 DER1.2
 
+Affections cutanées graves
+
 DER2
-Chirurgie cervico-faciale
 
-Interventions ORL complexes (chirurgie tumorale interdisciplinaire)
-Chirurgie élargie du nez et des sinus
-Chirurgie élargie du nez et des sinus avec ouverture de la dure-mère
-(chirurgie interdisciplinaire de la base du crâne)
+Traitement des plaies
 
-HNO1.1.1
-
-HNO1.2
-
-HNO1.2.1
+HNO1
 
 Oto-rhino-laryngologie (chirurgie ORL)
 
 HNO1.1
 
-Oto-rhino-laryngologie HNO1
+Chirurgie cervico-faciale
 
-Dermatologie (y c. vénéréologie)
+HNO1.1.1
+
+Interventions ORL complexes (chirurgie tumorale interdisciplinaire)
+
+HNO1.2
+
+Chirurgie élargie du nez et des sinus
+
+HNO1.2.1
+
+Chirurgie élargie du nez et des sinus avec ouverture de la dure-mère
+(chirurgie interdisciplinaire de la base du crâne)
+
+Oto-rhino-laryngologie
+
+1
+
+HUG
 
 DER1
 
+Hôpital de l’Ile
+
 Dermatologie
 
-Paquet de base
+CHUV
+
 Paquet de base programmé
+
+Klinik Bethesda
 
 BPE
 
+HNE
+
+Paquet de base
+
 Paquet de base
 programmé
+
+Petit Prince
 
 Désignations
 
 BP
 
+HIB
+
 Sigles
+Paquet de base
+
+Daler
 
 Groupes de prestations
-
-Paquet de base
+HFR
 
 Domaines
 de prestations
 
-Liste de mandats de prestations pour les soins somatiques aigus
-
-ANNEXE 1
-
-822.0.21
-
-Hôpital de l’Ile
-CHUV
-
-Klinik Bethesda
-
-Liste des hôpitaux et des maisons de naissance – O
-
-4
-
-HUG
-HNE
-
-Petit Prince
-HIB
-
 Clinique Générale
-Daler
-HFR
 
-Ophtalmologie
-
-Neurologie
+Liste de mandats de prestations pour les soins somatiques aigus (art. 2 al. 2)
 
 Neurochirurgie
 
-Domaines
-de prestations
+Neurologie
 
-Epileptologie : diagnostic complexe
-Epileptologie : traitement complexe
-
-NEU4
-
-NEU4.1
 Ophtalmologie
 
-Maladies cérébrovasculaires avec stroke unit (CIMHS)
+Chirurgie de la thyroïde et des parathyroïdes
 
-NEU3.1
+KIE1
 
-AUG1
+Chirurgie maxillaire
 
-Tumeur primaire du système nerveux (sans patients palliatifs)
-Maladies cérébrovasculaires
+NCH1
 
-NEU3
+Neurochirurgie crânienne
+
+NCH1.1
+
+Neurochirurgie spécialisée
+
+NCH2
+
+Neurochirurgie spinale
+
+NCH3
+
+Neurochirurgie périphérique
+
+NEU1
+
+Neurologie
+
+NEU2
 
 Tumeur maligne secondaire du système nerveux
 
 NEU2.1
 
-NEU2
+Tumeur primaire du système nerveux (sans patients palliatifs)
 
-Neurochirurgie périphérique
+NEU3
 
-NCH3
-Neurologie
+Maladies cérébrovasculaires
 
-Neurochirurgie spinale
+NEU3.1
 
-NCH2
+Maladies cérébrovasculaires avec stroke unit (CIMHS)
 
-NEU1
+NEU4
 
-Neurochirurgie spécialisée
+Epileptologie : diagnostic complexe
 
-NCH1.1
+NEU4.1
 
-Chirurgie maxillaire
+Epileptologie : traitement complexe
 
-KIE1
-Neurochirurgie crânienne
+AUG1
 
-Chirurgie de la thyroïde et des parathyroïdes
+Ophtalmologie
+
+2
+
+HUG
+
+Implants cochléaires (CIMHS)
 
 HNO2
 
-NCH1
+Hôpital de l’Ile
 
 Chirurgie élargie de l'oreille interne et/ou ouverture de la dure-mère
-Implants cochléaires (CIMHS)
 
 HNO1.3.2
+
+CHUV
+
+HNO1.3.1
+
+HNE
 
 Chirurgie de l'oreille moyenne (tympanoplasie, chirurgie
 mastoïdienne, ossiculoplastie, y c. chirurgie stapédienne)
 
+Petit Prince
+
 HNO1.3
 
-HNO1.3.1
+HIB
 
 Désignations
 
+Clinique Générale
+
 Sigles
 
-Groupes de prestations
+Daler
 
-CHUV
+Groupes de prestations
+HFR
+
+Domaines
+de prestations
 
 Klinik Bethesda
 
 822.0.21
 
-Hôpital de l’Ile
+Liste des hôpitaux et des maisons de naissance - O
 
-Liste des hôpitaux et des maisons de naissance – O
-
-5
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Hématologie
-
-Lymphomes agressifs et leucémies aiguës
-Lymphomes très agressifs et leucémies aiguës avec chimiothérapie
-curative
-
-HAE1.1
-
-Interventions sur le bas rectum (CIMHS)
-
-VIS1.5
-
-HAE1
-
-Chirurgie bariatrique
-Chirurgie bariatrique spécialisée (CIMHS)
-
-VIS1.4.1
-
-VIS1.3
-
-VIS1.4
-
-Interventions majeures sur le foie (CIMHS)
-Chirurgie de l'œsophage (CIMHS)
-
-VIS1.2
-
-Chirurgie viscérale
-Interventions majeures sur le pancréas (CIMHS)
-
-VIS1.1
-
-Gastroentérologie spécialisée
-
-VIS1
-
-GAE1.1
-
-Chirurgie viscérale
+Affections du corps vitré, de la cornée
 
 Endocrinologie
+
+END1
+
+Endocrinologie
+
 Gastroentérologie
 
 GAE1
 
 Gastroentérologie
 
-Affections du corps vitré, de la cornée
+GAE1.1
+
+Gastroentérologie spécialisée
+
+VIS1
+
+Chirurgie viscérale
+
+VIS1.1
+
+Interventions majeures sur le pancréas (CIMHS)
+
+VIS1.2
+
+Interventions majeures sur le foie (CIMHS)
+
+VIS1.3
+
+Chirurgie de l'œsophage (CIMHS)
+
+VIS1.4
+
+Chirurgie bariatrique
+
+VIS1.4.1
+
+Chirurgie bariatrique spécialisée (CIMHS)
+
+VIS1.5
+
+Interventions sur le bas rectum (CIMHS)
+
+HAE1
+
+Lymphomes agressifs et leucémies aiguës
+
+HAE1.1
+
+Lymphomes très agressifs et leucémies aiguës avec chimiothérapie
+curative
+
+Chirurgie viscérale
+
+Hématologie
+
+3
+
+HUG
+
+Cataracte
 
 AUG1.5
 
-END1
+Hôpital de l’Ile
 
 Chirurgie spécialisée du segment antérieur
-Cataracte
-
-Orbite, paupières, voies lacrymales
-
-AUG1.2
 
 AUG1.4
 
-Strabologie
+CHUV
 
-AUG1.1
+Orbite, paupières, voies lacrymales
 
 AUG1.3
 
+HNE
+
+Strabologie
+
+AUG1.2
+
+Petit Prince
+
+AUG1.1
+
+HIB
+
 Désignations
+
+Clinique Générale
 
 Sigles
 
-Groupes de prestations
+Daler
 
-Endocrinologie
+Groupes de prestations
+HFR
 
 Domaines
 de prestations
-
-CHUV
 
 Klinik Bethesda
 
 822.0.21
 
-Hôpital de l’Ile
-
-Liste des hôpitaux et des maisons de naissance – O
-
-6
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Cœur
+Liste des hôpitaux et des maisons de naissance - O
 
 Vaisseaux
 
-Domaines
-de prestations
+Cœur
 
-Radiologie interventionnelle (ou seulement diagnostique pour les
-vaisseaux)
+GEF1
 
-RAD1
-Chirurgie cardiaque simple
+Chirurgie vasculaire périphérique (artérielle)
 
-Interventions sur les vaisseaux intracrâniens (interventions électives,
-excl. AVC)
+ANG1
 
-ANG4
+Interventions sur les vaisseaux périphériques (artérielles)
 
-HER1
+GEF2
 
-Interventions sur la carotide et les vaisseaux extracrâniens
+Chirurgie des vaisseaux intra-abdominaux
+
+ANG2
+
+Interventions sur les vaisseaux intra-abdominaux
+
+GEF3
 
 Chirurgie carotidienne
 
-GEF3
+ANG3
+
+Interventions sur la carotide et les vaisseaux extracrâniens
+
+GEF4
 
 Chirurgie vasculaire des vaisseaux intracrâniens (interventions
 électives, excl. AVC)
 
-Interventions sur les vaisseaux intra-abdominaux
+ANG4
 
-ANG2
+Interventions sur les vaisseaux intracrâniens (interventions électives,
+excl. AVC)
 
-GEF4
+RAD1
 
-Chirurgie des vaisseaux intra-abdominaux
+Radiologie interventionnelle (ou seulement diagnostique pour les
+vaisseaux)
 
-GEF2
+HER1
 
-ANG3
+Chirurgie cardiaque simple
 
-Chirurgie vasculaire périphérique (artérielle)
-Interventions sur les vaisseaux périphériques (artérielles)
+4
+
+HUG
 
 Transplantation allogénique de cellules souches hématopoïétiques
 (CIMHS)
 
-HAE5
-
-GEF1
+Hôpital de l’Ile
 
 Transplantation autologue de cellules souches hématopoïétiques
 
+HAE5
+
+CHUV
+
+Affections myéloprolifératives et syndromes myélodysplasiques
+
 HAE4
 
-ANG1
+HNE
 
 Lymphomes indolents et leucémies chroniques
-Affections myéloprolifératives et syndromes myélodysplasiques
 
 HAE3
 
-Désignations
+Petit Prince
 
 HAE2
 
+HIB
+
+Désignations
+
+Clinique Générale
+
 Sigles
 
-Groupes de prestations
+Daler
 
-CHUV
+Groupes de prestations
+HFR
+
+Domaines
+de prestations
 
 Klinik Bethesda
 
 822.0.21
 
-Hôpital de l’Ile
+Liste des hôpitaux et des maisons de naissance - O
 
-Liste des hôpitaux et des maisons de naissance – O
+Chirurgie et interventions sur l'aorte thoracique
 
-7
+HER1.1.4
 
-HUG
-HNE
+Chirurgie de la valve aortique
 
-Petit Prince
+HER1.1.5
 
-HIB
+Chirurgie de la valve mitrale
 
-Clinique Générale
+KAR1
 
-Daler
+Cardiologie (y c. stimulateur cardiaque)
 
-HFR
+KAR1.1
 
-Urologie sans titre de formation approfondie « Urologie opératoire »
-Urologie avec titre de formation approfondie « Urologie opératoire »
-Prostatectomie radicale
-Cystectomie radicale
+Cardiologie interventionnelle (interventions coronariennes)
 
-URO1
+KAR1.1.1
 
-URO1.1
+Cardiologie interventionnelle (interventions spéciales)
 
-URO1.1.1
+KAR1.2
 
-URO1.1.2
+Electrophysiologie (ablations)
 
-Urologie
+KAR1.3
+
+Défibrillateur implantable (ICD) / Pacemaker biventriculaire (CRT)
+
+Néphrologie
+
+NEP1
 
 Néphrologie (défaillance rénale aiguë et insuffisance rénale chronique
 terminale)
 
-Défibrillateur implantable (ICD) / Pacemaker biventriculaire (CRT)
+Urologie
 
-KAR1.3
+URO1
 
-NEP1
+Urologie sans titre de formation approfondie « Urologie opératoire »
 
-Cardiologie interventionnelle (interventions spéciales)
-Electrophysiologie (ablations)
+URO1.1
 
-KAR1.2
+Urologie avec titre de formation approfondie « Urologie opératoire »
 
-Cardiologie interventionnelle (interventions coronariennes)
+URO1.1.1
 
-KAR1.1
+Prostatectomie radicale
 
-KAR1.1.1
+URO1.1.2
 
-Chirurgie de la valve mitrale
-Cardiologie (y c. stimulateur cardiaque)
+Cystectomie radicale
 
-KAR1
+5
 
-HER1.1.4
+HUG
 
-HER1.1.5
-
-Chirurgie et interventions sur l'aorte thoracique
-Chirurgie de la valve aortique
+Chirurgie cardiaque congénitale complexe
 
 HER1.1.3
 
+Hôpital de l’Ile
+
 Chirurgie coronarienne (PAC)
-Chirurgie cardiaque congénitale complexe
 
 HER1.1.2
 
-HER1.1
+CHUV
 
 HER1.1.1
 
-Désignations
+HNE
+
 Chirurgie cardiaque et chirurgie vasculaire avec machine cœurpoumons (sans chirurgie coronarienne)
+
+Petit Prince
+
+HER1.1
+
+HIB
+
+Désignations
+
+Clinique Générale
 
 Sigles
 
-Groupes de prestations
+Daler
 
-Néphrologie
+Groupes de prestations
+HFR
 
 Domaines
 de prestations
-
-CHUV
 
 Klinik Bethesda
 
 822.0.21
 
-Hôpital de l’Ile
-
-Liste des hôpitaux et des maisons de naissance – O
-
-8
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Transplantations
-
-Chirurgie thoracique
+Liste des hôpitaux et des maisons de naissance - O
 
 Pneumologie
 
-Domaines
-de prestations
+Chirurgie thoracique
 
-Transplantations cardiaques (CIMHS)
-Transplantations pulmonaires (CIMHS)
+Transplantations
 
-TPL1
+Plastie reconstructive de l’urètre
 
-Chirurgie du médiastin
+URO1.1.7
 
-THO1.2
+Implantation d’un sphincter urinaire artificiel
 
-TPL2
+URO1.1.8
+
+Néphrostomie percutanée avec fragmentation de calculs
+
+PNE1
+
+Pneumologie
+
+PNE1.1
+
+Pneumologie avec assistance ventilatoire spéciale
+
+PNE1.2
+
+Evaluation avant ou status après transplantation
+
+PNE1.3
+
+Mucoviscidose
+
+PNE2
+
+Polysomnographie
+
+THO1
+
+Chirurgie thoracique
+
+THO1.1
 
 Néoplasmes malins du système respiratoire (résection curative par
 lobectomie / pneumonectomie)
 
-Polysomnographie
+THO1.2
 
-PNE2
+Chirurgie du médiastin
 
-THO1.1
+TPL1
 
-Mucoviscidose
+Transplantations cardiaques (CIMHS)
 
-PNE1.3
-Chirurgie thoracique
+TPL2
 
-Evaluation avant ou status après transplantation
+Transplantations pulmonaires (CIMHS)
 
-PNE1.2
+6
 
-THO1
+HUG
 
-Pneumologie avec assistance ventilatoire spéciale
-
-URO1.1.8
-Pneumologie
-
-Implantation d’un sphincter urinaire artificiel
-Néphrostomie percutanée avec fragmentation de calculs
-
-URO1.1.7
-
-PNE1.1
-
-Plastie reconstructive de l’urètre
+Plastie reconstructive de la jonction pyélo-urétérale
 
 URO1.1.6
 
-PNE1
+Hôpital de l’Ile
 
 Surrénalectomie isolée
-Plastie reconstructive de la jonction pyélo-urétérale
 
 URO1.1.5
+
+CHUV
+
+URO1.1.4
+
+HNE
 
 Chirurgie complexe des reins (néphrectomie pour tumeur et résection
 partielle du rein)
 
+Petit Prince
+
 URO1.1.3
 
-URO1.1.4
+HIB
 
 Désignations
 
+Clinique Générale
+
 Sigles
 
-Groupes de prestations
+Daler
 
-CHUV
+Groupes de prestations
+HFR
+
+Domaines
+de prestations
 
 Klinik Bethesda
 
 822.0.21
 
-Hôpital de l’Ile
-
-Liste des hôpitaux et des maisons de naissance – O
-
-9
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Rhumatologie
+Liste des hôpitaux et des maisons de naissance - O
 
 Orthopédie
 
-Domaines
-de prestations
+Rhumatologie
 
 Transplantation de rate
 
-BEW6
-
-BEW10
-
-BEW11
-Rhumatologie
-
-Chirurgie du plexus
-Réimplantations
-
-BEW9
-
-RHE1
-
-Chirurgie spécialisée de la colonne vertébrale
-Tumeurs osseuses
-
-BEW8.1
-
-Reconstruction de membres inférieurs
-
-Reconstruction de membres supérieurs
-
-BEW5
-
-Chirurgie de la colonne vertébrale
-
-Arthroscopie du genou
-
-BEW4
-
-BEW8
-
-Arthroscopie de l'épaule et du coude
-
-BEW3
-
-BEW7
-
-Orthopédie
-Chirurgie de la main
-
-BEW2
+BEW1
 
 Chirurgie de l'appareil locomoteur
 
-TPL7
+BEW2
 
-BEW1
+Orthopédie
 
-Transplantations rénales (CIMHS)
+BEW3
+
+Chirurgie de la main
+
+BEW4
+
+Arthroscopie de l'épaule et du coude
+
+BEW5
+
+Arthroscopie du genou
+
+BEW6
+
+Reconstruction de membres supérieurs
+
+BEW7
+
+Reconstruction de membres inférieurs
+
+BEW8
+
+Chirurgie de la colonne vertébrale
+
+BEW8.1
+
+Chirurgie spécialisée de la colonne vertébrale
+
+BEW9
+
+Tumeurs osseuses
+
+BEW10
+
+Chirurgie du plexus
+
+BEW11
+
+Réimplantations
+
+RHE1
+
+Rhumatologie
+
+7
+
+HUG
+
 Transplantations intestinales
 
-Transplantations pancréatiques (CIMHS)
+TPL7
 
-TPL4
+Hôpital de l’Ile
+
+Transplantations rénales (CIMHS)
 
 TPL6
 
-Transplantations hépatiques (CIMHS)
+CHUV
 
-TPL3
+Transplantations pancréatiques (CIMHS)
 
 TPL5
 
+HNE
+
+Transplantations hépatiques (CIMHS)
+
+TPL4
+
+Petit Prince
+
+TPL3
+
+HIB
+
 Désignations
+
+Clinique Générale
 
 Sigles
 
-Groupes de prestations
+Daler
 
-CHUV
+Groupes de prestations
+HFR
+
+Domaines
+de prestations
 
 Klinik Bethesda
 
 822.0.21
 
-Hôpital de l’Ile
-
-Liste des hôpitaux et des maisons de naissance – O
-
-10
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Nouveau-nés
-
-Obstétrique
+Liste des hôpitaux et des maisons de naissance - O
 
 Gynécologie
 
-Domaines
-de prestations
+Obstétrique
 
-Néonatologie (dès âge gestationnel 32 0/7 SA et PN 1250 g)
-Néonatologie spécialisée
-(dès âge gestationnel 28 0/7 SA et PN 1000 g)
+Nouveau-nés
 
-NEO1.1
+Néoplasmes malins du corps utérin
 
-NEO1.1.1
+GYN1.4
+
+Néoplasmes malins de l’ovaire
+
+GYN2
+
+Néoplasmes malins de la glande mammaire
+
+PLC1
+
+Interventions liées à la transsexualité
+
+GEBH
+
+Maisons de naissance (à partir de la 37e semaine)
+
+GEB1
+
+Soins de base en obstétrique (à partir de la 34e semaine et ≥ 2000 g)
+
+GEB1.1
+
+Obstétrique (à partir de la 32e semaine et ≥ 1250 g)
+
+GEB1.1.1
 
 Obstétrique spécialisée
 
-GEB1.1.1
+NEO1
 
 Soins de base aux nouveau-nés
 (dès âge gestationnel 34 0/7 SA et PN 2000 g)
 
-Obstétrique (à partir de la 32e semaine et ≥ 1250 g)
+NEO1.1
 
-GEB1.1
+Néonatologie (dès âge gestationnel 32 0/7 SA et PN 1250 g)
 
-NEO1
+NEO1.1.1
 
-Soins de base en obstétrique (à partir de la 34e semaine et ≥ 2000 g)
+Néonatologie spécialisée
+(dès âge gestationnel 28 0/7 SA et PN 1000 g)
 
-PLC1
+NEO1.1.1.1 Néonatologie très spécialisée
+(âge gestationnel < 28 0/7 SA et PN < 1000 g)
 
-GEB1
+8
 
-Néoplasmes malins de la glande mammaire
-Interventions liées à la transsexualité
-
-GYN2
-Maisons de naissance (à partir de la 37e semaine)
-
-Néoplasmes malins de l’ovaire
-
-GYN1.4
-
-GEBH
+HUG
 
 Néoplasmes malins du col de l’utérus
-Néoplasmes malins du corps utérin
 
 GYN1.3
+
+Hôpital de l’Ile
 
 Néoplasmes malins de la vulve et du vagin
 
 GYN1.2
 
-GYN1.1
+CHUV
 
-Rhumatologie interdisciplinaire
 Gynécologie
 
-RHE2
+GYN1.1
+
+HNE
+
+Rhumatologie interdisciplinaire
 
 GYN1
 
+Petit Prince
+
+RHE2
+
+HIB
+
 Désignations
+
+Clinique Générale
 
 Sigles
 
-Groupes de prestations
+Daler
 
-CHUV
+Groupes de prestations
+HFR
+
+Domaines
+de prestations
 
 Klinik Bethesda
 
 822.0.21
 
-Hôpital de l’Ile
+Liste des hôpitaux et des maisons de naissance - O
 
-Liste des hôpitaux et des maisons de naissance – O
+(Radio-)oncologie
 
-11
-
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
+Traumatismes graves
 
 Domaines
 pluridisciplinaires
 
-Traumatismes graves
-
-(Radio-)oncologie
-
-Domaines
-de prestations
-Désignations
-
-Chirurgie pédiatrique
-Chirurgie pédiatrique de base
-Centre de compétence en gériatrie aiguë
-
-KINC
-
-KINB
-
-GER
-Unité de crise
-
-Pédiatrie
-
-Brûlures étendues (CIMHS)
+Chirurgie d’urgence spécialisée (traumatismes cranio-cérébraux)
 
 UNF2
 
+Brûlures étendues (CIMHS)
+
 KINM
 
-Chirurgie d’urgence (polytraumatismes)
-Chirurgie d’urgence spécialisée (traumatismes cranio-cérébraux)
+Pédiatrie
 
-NUK1
+KINC
+
+Chirurgie pédiatrique
+
+KINB
+
+Chirurgie pédiatrique de base
+
+GER
+
+Centre de compétence en gériatrie aiguë
+Unité de crise
+
+9
+
+HUG
+
+Chirurgie d’urgence (polytraumatismes)
 
 UNF1.1
 
-Médecine nucléaire
+Hôpital de l’Ile
 
-RAO1
+Médecine nucléaire
 
 UNF1
 
-Oncologie
+CHUV
+
 Radio-oncologie
+
+NUK1
+
+HNE
+
+Oncologie
+
+RAO1
+
+Petit Prince
 
 ONK1
 
-NEO1.1.1.1 Néonatologie très spécialisée
-(âge gestationnel < 28 0/7 SA et PN < 1000 g)
+HIB
+
+Désignations
+
+Clinique Générale
 
 Sigles
 
-Groupes de prestations
+Daler
 
-CHUV
+Groupes de prestations
+HFR
+
+Domaines
+de prestations
 
 Klinik Bethesda
 
 822.0.21
 
-Hôpital de l’Ile
+Liste des hôpitaux et des maisons de naissance - O
 
-Liste des hôpitaux et des maisons de naissance – O
+822.0.21
 
-12
+Liste des hôpitaux et des maisons de naissance - O
 
-HUG
-HNE
-
-Petit Prince
-
-HIB
-
-Clinique Générale
-
-Daler
-
-HFR
-
-Paraplégique
-
-Pulmonaire
-
-Neurologique
-
-Cardio-vasculaire
-
-Interne et oncologique
-
-Musculo-squelettique
-
-Polyvalente gériatrique
+ANNEXE 2
+Liste de mandats de prestations pour la réadaptation (art. 4 al. 2)
 
 Réadaptation
 
@@ -1003,14 +1103,18 @@ HIB
 Clinique
 Bernoise
 
-Liste de mandats de prestations pour la réadaptation
-
-ANNEXE 2
-
-Liste des hôpitaux et des maisons de naissance – O
-
 Klinik
 Bethesda
+
+Polyvalente gériatrique
+Musculo-squelettique
+Interne et oncologique
+Cardio-vasculaire
+Neurologique
+Pulmonaire
+Paraplégique
+
+1
 
 Institution
 de Lavigny
@@ -1021,45 +1125,40 @@ de paraplégiques
 REHAB
 Basel
 
-13
-
 Clinique
 romande de
 réadaptation
 
 822.0.21
 
+Liste des hôpitaux et des maisons de naissance - O
+
+ANNEXE 3
+Liste de mandats de prestations pour la psychiatrie (art. 5 al. 2)
+RFSM
+
+HFR
+
+Privatklinik Meiringen
+
+eHnv
+
+Pédopsychiatrie
+(0–17 ans)
+
 Prise en charge
 anorexie–boulimie
+
+Psychiatrie adulte
+(18–64 ans)
+
 Prise en charge
 anorexie–boulimie
 
 Psychogériatrie
 (65 ans et plus)
 
-eHnv
-
-Psychiatrie adulte
-(18–64 ans)
-
-Privatklinik Meiringen
-
 Prise en charge
 anorexie–boulimie
 
-HFR
-
-14
-
-822.0.21
-
-Pédopsychiatrie
-(0–17 ans)
-
-RFSM
-
-Liste de mandats de prestations pour la psychiatrie
-
-ANNEXE 3
-
-Liste des hôpitaux et des maisons de naissance – O
+1
