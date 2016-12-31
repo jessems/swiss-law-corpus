@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Verordnung vom 21. August 2013 über die Kontrolle von Chemikalien mit ziviler und militärischer Verwendungsmöglichkeit (Chemikalienkontrollverordnung, ChKV)"
 short: "ChKV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20160701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und militärischer Verwendungsmöglichkeit
 946.202.21
 
 (Chemikalienkontrollverordnung, ChKV)
-vom 21. August 2013 (Stand am 1. Juli 2016)
+vom 21. August 2013 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -32,7 +32,9 @@ Zweck und Geltungsbereich
 1 Diese Verordnung regelt den Vollzug des Chemiewaffenübereinkommens vom
 
 13. Januar 19932 (CWÜ).
-2 Sie gilt für die Chemikalien, die in den Listen im Anhang (Chemikalienlisten) aufgeführt sind.
+2 Sie gilt für die Chemikalien, die in den Listen im Anhang (Chemikalienlisten)
+
+aufgeführt sind.
 3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)
 
 führt die Chemikalienlisten nach, wenn internationale Verpflichtungen der Schweiz
@@ -479,8 +481,8 @@ Bewilligungsfreie Ausfuhr
 
 1 Wer Chemikalien ausführt, die unter die Zolltarifkapitel15 28–30 (Tarifnummern
 
-3002.1000–9000), 34, 36–40 und 81 fallen und deren Ausfuhr nicht bewilligungspflichtig ist, muss auf der Ausfuhrzollanmeldung den Vermerk «bewilligungsfrei»
-anbringen.
+3002.1100–9000), 34, 36–40 und 81 fallen und deren Ausfuhr nicht bewilligungspflichtig ist, muss auf der Ausfuhrzollanmeldung den Vermerk «bewilligungsfrei»
+anbringen.16
 2 Auf Verlangen des SECO muss jederzeit nachgewiesen werden können, dass die
 Ausfuhr zu Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt zehn
 Jahre nach der Zollveranlagung.
@@ -499,24 +501,24 @@ landes oder Herkunftslandes entspricht.
 
 beim Verbringen in das Zollgebiet zu liefern. In begründeten Fällen kann der Nachweis nach Absprache mit der zuständigen Behörde zu einem späteren Zeitpunkt
 erfolgen.
-4 Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ16 widerspricht, so
+4 Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ17 widerspricht, so
 
 verbietet das SECO diese.
-5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem offenen Zolllager,
-
-einem Lager für Massengüter oder einem Zollfreilager.
 12
 13
 14
 15
 16
+17
 
 SR 0.515.08
 Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
 (AS 2015 517).
 Aufgehoben durch Ziff. I der V vom 28. Jan. 2015, mit Wirkung seit 1. März 2015
 (AS 2015 517).
-Der Zolltarif ist im Internet abrufbar unter: www.tares.ch.
+SR 632.10 Anhang
+Fassung gemäss Anhang 3 Ziff. 15 der V vom 10. Juni 2016 über die Änderung des
+Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
 SR 0.515.08
 
 7
@@ -524,6 +526,10 @@ SR 0.515.08
 946.202.21
 
 Aussenhandel
+
+5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem offenen Zolllager,
+
+einem Lager für Massengüter oder einem Zollfreilager.
 
 3. Abschnitt: Verfahren
 Art. 19
@@ -536,12 +542,12 @@ reichen.
 2 Bescheinigungen des Empfangsstaates nach den Artikeln 13 Absatz 4 und 15
 
 Absatz 2 können in deutscher, französischer, italienischer oder englischer Sprache
-eingereicht werden. Übersetzungen aus anderen Sprachen ist eine amtliche Beglaubigung beizulegen.17
+eingereicht werden. Übersetzungen aus anderen Sprachen ist eine amtliche Beglaubigung beizulegen.18
 Art. 20
 
 Verweigerung der Bewilligungen
 
-1 Die Bewilligung wird nicht erteilt, wenn die beabsichtigte Tätigkeit dem CWÜ18
+1 Die Bewilligung wird nicht erteilt, wenn die beabsichtigte Tätigkeit dem CWÜ19
 
 widerspricht.
 2 Die Generalausfuhrbewilligung (GAB) wird nicht erteilt, wenn die Gesuchstellerin
@@ -555,8 +561,8 @@ das Güterkontrollgesetz vom 13. Dezember 1996,
 b.
 
 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes vom
-13. Dezember 199619, des Kernenergiegesetzes vom 21. März 200320 oder
-des Bundesgesetzes vom 25. Juni 198221 über aussenwirtschaftliche Massnahmen.
+13. Dezember 199620, des Kernenergiegesetzes vom 21. März 200321 oder
+des Bundesgesetzes vom 25. Juni 198222 über aussenwirtschaftliche Massnahmen.
 
 Art. 21
 
@@ -570,16 +576,13 @@ nach den Chemikalienlisten sowie deren Ausfuhr eine Einzelbewilligung erteilen.
 2 Eine Einzelbewilligung ist nicht übertragbar.
 3 Sie ist für zwei Jahre gültig. Ihre Gültigkeitsdauer kann einmal um zwei Jahre
 
-verlängert werden.22
-4 Sie kann mit Bedingungen und Auflagen verbunden werden.
-5 Das SECO widerruft die Bewilligung, wenn:
-
-17
+verlängert werden.23
 18
 19
 20
 21
 22
+23
 
 8
 
@@ -595,6 +598,9 @@ seit 1. Juli 2016 (AS 2016 2195).
 Chemikalienkontrollverordnung
 
 946.202.21
+
+4 Sie kann mit Bedingungen und Auflagen verbunden werden.
+5 Das SECO widerruft die Bewilligung, wenn:
 
 a.
 
@@ -629,7 +635,7 @@ Art. 23
 Voraussetzung für die Erteilung einer GAB
 
 Eine GAB kann erteilt werden, wenn die Chemikalien für Endverbraucherinnen oder
-Endverbraucher mit Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ23 bestimmt
+Endverbraucher mit Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ24 bestimmt
 sind und die Gesuchstellerin oder der Gesuchsteller nachweisen kann, dass:
 a.
 
@@ -650,7 +656,7 @@ Auflagen für Inhaberinnen und Inhaber einer GAB
 
 Die Inhaberin oder der Inhaber einer GAB muss folgende Auflagen erfüllen:
 
-23
+24
 
 a.
 
@@ -662,18 +668,17 @@ Sie oder er muss Geschäftspapiere, die sich auf die Ausfuhr beziehen, mit
 dem folgenden oder einem inhaltlich gleichwertigen Hinweis versehen:
 «Diese Güter unterliegen internationalen Exportkontrollen».
 
-c.
-
-Sie oder er muss alle für die Ausfuhr wesentlichen Unterlagen während zehn
-Jahren vom Datum der Zollveranlagung an aufbewahren und den zuständigen Behörden auf Verlangen aushändigen.
-
 SR 0.515.08
 
 9
 
 946.202.21
+c.
 
 Aussenhandel
+
+Sie oder er muss alle für die Ausfuhr wesentlichen Unterlagen während zehn
+Jahren vom Datum der Zollveranlagung an aufbewahren und den zuständigen Behörden auf Verlangen aushändigen.
 
 5. Kapitel: Meldepflichten
 1. Abschnitt: Herstellung, Verarbeitung und Verbrauch
@@ -743,18 +748,18 @@ die Beschreibung des Werks, den genauen Standort mit Adresse und die Bezeichnung
 b.
 
 die Nennung aller Betriebe innerhalb des Werks, in denen eine meldepflichtige Tätigkeit nach Absatz 1 durchgeführt wurde oder voraussichtlich durchgeführt wird, mit Bezeichnung der genauen Standorte, der Firmen, die sie
+
+Chemikalienkontrollverordnung
+
+946.202.21
+
 betreiben, ihrer hauptsächlichen Tätigkeiten und der Herstellungskapazitäten
 für die gemeldeten Chemikalien;
-
 c.
 
 die genaue Bezeichnung der Chemikalien, mit Angabe der jeweiligen Mengen und Verwendungszwecke;
 
-Chemikalienkontrollverordnung
-
 d.
-
-946.202.21
 
 im Falle der Meldung voraussichtlicher Tätigkeiten: den Zeitraum der Ausübung.
 
@@ -811,7 +816,12 @@ a.
 
 nach Jahresende eine Meldung über die Tätigkeiten im abgelaufenen Kalenderjahr;
 
+11
+
+946.202.21
 b.
+
+Aussenhandel
 
 vor Jahresbeginn eine Meldung über die voraussichtlichen Tätigkeiten im
 folgenden Kalenderjahr.
@@ -821,11 +831,6 @@ folgenden Kalenderjahr.
 a.
 
 die Beschreibung des Werks, den genauen Standort mit Adresse und die Bezeichnung der Firma, die es betreibt;
-11
-
-946.202.21
-
-Aussenhandel
 
 b.
 
@@ -898,13 +903,13 @@ c.
 
 den genauen Standort mit Adresse;
 
-d.
-
-die Bezeichnung der Firma, die das Werk betreibt.
-
 Chemikalienkontrollverordnung
 
+d.
+
 946.202.21
+
+die Bezeichnung der Firma, die das Werk betreibt.
 
 2. Abschnitt: Ein- und Ausfuhr
 Art. 31
@@ -974,17 +979,18 @@ Mittel zur Bekämpfung von Unruhen
 
 Spezialeinsätzen eingesetzt werden, sowie der Erwerb von chemischen Hilfsmitteln
 zur Anwendung von polizeilichem Zwang, sind dem Labor Spiez innerhalb von
-zehn Tagen nach Erwerb unter Angabe der chemischen Bezeichnung der aktiven
-Komponenten und der CAS-Nummern zu melden.
-2 Nicht gemeldet werden müssen Mittel, die als aktive Komponenten ausschliesslich
 
-folgende Stoffe enthalten:
 13
 
 946.202.21
 
 Aussenhandel
 
+zehn Tagen nach Erwerb unter Angabe der chemischen Bezeichnung der aktiven
+Komponenten und der CAS-Nummern zu melden.
+2 Nicht gemeldet werden müssen Mittel, die als aktive Komponenten ausschliesslich
+
+folgende Stoffe enthalten:
 a.
 
 CS, o-Chlorbenzylidenmalodinitril, CAS-Nr. 2698-41-1;
@@ -1053,6 +1059,10 @@ b.
 
 Es sorgt für den Schutz vertraulicher Daten und Einrichtungen.
 
+Chemikalienkontrollverordnung
+
+946.202.21
+
 c.
 
 Es sorgt für die Klassifizierung der zugänglichen Informationen.
@@ -1062,10 +1072,6 @@ d.
 Es entscheidet nach Absprache mit den Vertreterinnen und Vertretern des
 Werks darüber, welche vertraulichen Informationen dem Inspektionsteam
 zur Verfügung stehen müssen.
-
-Chemikalienkontrollverordnung
-
-946.202.21
 
 e.
 
@@ -1088,7 +1094,7 @@ Werks Zugriff darauf haben.
 
 2 Die Haftung für Schäden, die auf widerrechtliches Verhalten der Vertreterinnen
 
-und Vertreter des Bundes im Begleitteam zurückgehen, richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195824.
+und Vertreter des Bundes im Begleitteam zurückgehen, richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195825.
 Art. 38
 
 Inspektionsvereinbarungen
@@ -1114,7 +1120,7 @@ Personen des Begleitteams mit.
 
 indem sie insbesondere:
 
-24
+25
 
 a.
 
@@ -1130,11 +1136,6 @@ die dazugehörige Verwaltung und Logistik informieren;
 c.
 
 dem Inspektions- und dem Begleitteam Fernmeldeeinrichtungen, Arbeitsräume mit elektrischen Anschlüssen und die erforderlichen Transportmittel
-innerhalb des Werks zur Verfügung stellen, soweit dies für die ordnungsgemässe Durchführung der Inspektion erforderlich ist;
-
-d.
-
-die zur Erfüllung des Inspektionsauftrags notwendige Unterstützung gewähren;
 
 SR 170.32
 
@@ -1143,6 +1144,11 @@ SR 170.32
 946.202.21
 
 Aussenhandel
+
+innerhalb des Werks zur Verfügung stellen, soweit dies für die ordnungsgemässe Durchführung der Inspektion erforderlich ist;
+d.
+
+die zur Erfüllung des Inspektionsauftrags notwendige Unterstützung gewähren;
 
 e.
 
@@ -1160,7 +1166,7 @@ g.
 dem Inspektionsteam durch Vorlage geeigneter Unterlagen oder auf sonstige
 Weise darlegen, dass Teile und Gegenstände des Werks, zu denen im Laufe
 der Inspektion oder Untersuchung kein Zugang gewährt wurde, nicht für
-Zwecke verwendet wurden oder werden, die nach dem CWÜ25 verboten
+Zwecke verwendet wurden oder werden, die nach dem CWÜ26 verboten
 sind;
 
 h.
@@ -1186,10 +1192,10 @@ Inspektionsbefugnisse
 
 1 Das Inspektionsteam ist, soweit dies zur Durchführung der Inspektionen nach den
 
-Artikeln VI und IX CWÜ26 erforderlich ist, befugt, insbesondere:
+Artikeln VI und IX CWÜ27 erforderlich ist, befugt, insbesondere:
 
-25
 26
+27
 
 16
 
@@ -1214,6 +1220,13 @@ e.
 
 mit Einwilligung der Vertreterinnen und Vertreter des Werks oder der Leitung des Begleitteams Proben zu entnehmen;
 
+SR 0.515.08
+SR 0.515.08
+
+Chemikalienkontrollverordnung
+
+946.202.21
+
 f.
 
 Proben innerhalb des Werks mit der zugelassenen Ausrüstung zu analysieren
@@ -1224,13 +1237,6 @@ g.
 in Anlagen, in denen Chemikalien der Liste 1 hergestellt werden, Instrumente zur ständigen Überwachung dieser Anlagen zu installieren, soweit
 dies die Funktionalität nicht behindert, und dort Fotoaufnahmen, Pläne und
 sonstige Unterlagen zu lagern.
-
-SR 0.515.08
-SR 0.515.08
-
-Chemikalienkontrollverordnung
-
-946.202.21
 
 2 Es ist, soweit dies zur Durchführung von Inspektionen nach Artikel IX CWÜ
 
@@ -1267,14 +1273,14 @@ Art. 42
 
 Aufhebung bisherigen Rechts
 
-Die Chemikalienkontrollverordnung vom 17. Oktober 200727 wird aufgehoben.
+Die Chemikalienkontrollverordnung vom 17. Oktober 200728 wird aufgehoben.
 Art. 43
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2013 in Kraft.
 
-27
+28
 
 [AS 2007 5057, 2009 6937 Anhang 4 II 23]
 
@@ -1287,8 +1293,8 @@ Aussenhandel
 Anhang
 (Art. 1 Abs. 2 und 3)
 
-Chemikalienlisten28
-(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 25. Juni 199729)
+Chemikalienlisten29
+(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 25. Juni 199730)
 Liste 1A Toxische Chemikalien
 
 1.
@@ -1363,9 +1369,9 @@ HN2: Bis-(2-chlorethyl)-methylamin
 
 6.
 
-28
-
 29
+
+30
 
 18
 
