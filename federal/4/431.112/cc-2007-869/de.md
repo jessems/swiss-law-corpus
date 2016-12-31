@@ -4,458 +4,235 @@ sr: "431.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/869"
 title: "Bundesgesetz vom 22. Juni 2007 über die eidgenössische Volkszählung (Volkszählungsgesetz)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/869/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-869-20080101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/869/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2007-869-20170101-de-xml-9.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die eidgenössische Volkszählung
-
 431.112
+
+Bundesgesetz *<br>*über die eidgenössische Volkszählung
 
 (Volkszählungsgesetz)
-vom 22. Juni 2007 (Stand am 1. Januar 2008)
+
+vom 22. Juni 2007 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 65 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 29. November 20062,
+
+gestützt auf Artikel 65 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 29. November 2006[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Grundsätze
+###### Art. 1 Grundsätze
 
-1 Über
+<sup>1</sup> Über die Bevölkerungsstruktur und die gesellschaftliche Entwicklung in der Schweiz werden jährlich oder in kürzeren Abständen Daten erhoben.
 
-die Bevölkerungsstruktur und die gesellschaftliche Entwicklung in der
-Schweiz werden jährlich oder in kürzeren Abständen Daten erhoben.
+<sup>2</sup>
 
-2 Daten werden erhoben zu:
+Daten werden erhoben zu:
 
-a.
+- a. Stand, Struktur und Entwicklung der Bevölkerung;
+- b. Familien, Haushalten und Wohnverhältnissen;
+- c. Arbeit und Erwerb;
+- d. Gesundheit und Sozialem;
+- e.[^3] Aus- und Weiterbildung;
+- f. Migration;
+- g. Sprachen, Religionen und Kultur;
+- h. Verkehr und Umwelt;
+- i. Gebäuden, Wohnungen sowie Arbeits- und Schulorten.
 
-Stand, Struktur und Entwicklung der Bevölkerung;
+<sup>3</sup> Die Datenerhebung stützt sich so weit als möglich auf amtliche Register.
 
-b.
+<sup>4</sup> Für die nicht in den Registern enthaltenen Merkmale werden Stichprobenerhebungen durchgeführt.
 
-Familien, Haushalten und Wohnverhältnissen;
+###### Art. 2 Gegenstand
 
-c.
+Die Volkszählung ist eine Personen-, Haushalts- sowie Gebäude- und Wohnungserhebung, die den Behörden, der Wirtschaft, der Forschung und weiteren interessierten Kreisen statistische Daten zur Verfügung stellt, welche Grundlage bilden für:
 
-Arbeit und Erwerb;
+- a. Planungen;
+- b. politische Entscheide;
+- c. die Forschung;
+- d. die Information der Öffentlichkeit;
+- e. die Erstellung anderer Statistiken.
 
-d.
+###### Art. 3 Grundgesamtheiten und Erhebungsmerkmale
 
-Gesundheit und Sozialem;
+<sup>1</sup> Der Bundesrat legt die Grundgesamtheiten und die Erhebungsmerkmale zur Volkszählung in einer Übersicht fest.
 
-e.
+<sup>2</sup> Er aktualisiert die Übersicht regelmässig.
 
-Aus- und Weiterbildung;
+<sup>3</sup> Er konsultiert vorgängig die Kantone und sucht die Zusammenarbeit mit ihnen.
 
-f.
+# 2. Abschnitt: Bestandteile der Volkszählung
 
-Migration;
+###### Art. 4 Registererhebungen und Stichprobenerhebungen
 
-g.
+<sup>1</sup> Die Volkszählung setzt sich zusammen aus Registererhebungen und ergänzenden Stichprobenerhebungen.
 
-Sprachen, Religionen und Kultur;
+<sup>2</sup> Als Volkszählung gilt die Gesamtheit aller Register- und Stichprobenerhebungen nach diesem Gesetz während zehn Jahren.
 
-h.
+<sup>3</sup>
 
-Verkehr und Umwelt;
+Der Bundesrat erlässt für die Volkszählung im Allgemeinen nähere Vorschriften insbesondere über:
 
-i.
+- a. den Erhebungsgegenstand;
+- b. die Erhebungsmodalitäten;
+- c. die Identifikatoren;
+- d. die qualitätssichernden Massnahmen.
 
-Gebäuden, Wohnungen sowie Arbeits- und Schulorten.
+###### Art. 5 Registererhebung
 
-3 Die Datenerhebung stützt sich so weit als möglich auf amtliche Register.
-4 Für die nicht in den Registern enthaltenen Merkmale werden Stichprobenerhebun-
+<sup>1</sup>
 
-gen durchgeführt.
+Bei den Registererhebungen werden zur Erstellung von Personen- und Haushaltsstatistiken sowie von Gebäude- und Wohnungsstatistiken Daten auf elektronischem Weg oder in Form von Datenträgern erhoben aus:
 
-AS 2007 6743
-1
-SR 101
-2
-BBl 2007 53
+- a. den harmonisierten amtlichen Personenregistern des Bundes, der Kantone und der Gemeinden;
+- b. dem eidgenössischen Wohnungs- und Gebäuderegister.
 
-1
+<sup>2</sup>
 
-431.112
-Art. 2
+Die Datenlieferungen richten sich nach:
 
-Statistik
+- a. dem Registerharmonisierungsgesetz vom 23. Juni 2006[^4] (RHG) und den dazugehörigen Ausführungsbestimmungen;
+- b. den Bestimmungen über das eidgenössische Gebäude- und Wohnungsregister.
 
-Gegenstand
+<sup>3</sup> Sind amtliche Personenregister des Bundes, der Kantone und der Gemeinden nicht innert der Fristen gemäss RHG und den dazugehörigen Ausführungsbestimmungen harmonisiert, so müssen die entsprechenden registerführenden Stellen die Daten in anderweitig geeigneter Form auf den gleichen Stichtag wie die harmonisierten Registerdaten liefern. Der Bundesrat kann das Bundesamt für Statistik mit dem Erlass von Weisungen zur Regelung der Einzelheiten beauftragen.
 
-Die Volkszählung ist eine Personen-, Haushalts- sowie Gebäude- und Wohnungserhebung, die den Behörden, der Wirtschaft, der Forschung und weiteren interessierten
-Kreisen statistische Daten zur Verfügung stellt, welche Grundlage bilden für:
-a.
+###### Art. 6 Stichprobenerhebungen
 
-Planungen;
+<sup>1</sup> Die Stichprobenerhebungen sind repräsentative Erhebungen von Daten bei einem nach wissenschaftlichen Grundsätzen zufällig ausgewählten Teil der Bevölkerung oder einer anderen zu untersuchenden Grundgesamtheit.
 
-b.
+<sup>2</sup>
 
-politische Entscheide;
+Sie umfassen:
 
-c.
+- a. eine Strukturerhebung: Stichprobenerhebung zu Merkmalen, die nicht im eidgenössischen Wohnungs- und Gebäuderegister sowie den harmonisierten amtlichen Personenregistern des Bundes, der Kantone und der Gemeinden enthalten sind;
+- b. thematische Stichprobenerhebungen: Stichprobenerhebungen zu verschiedenen gesellschaftlichen, demografischen und kulturellen Themenbereichen.
 
-die Forschung;
+<sup>3</sup>
 
-d.
+Der Bundesrat erlässt zu jeder Stichprobenerhebung nähere Vorschriften insbesondere über:
 
-die Information der Öffentlichkeit;
+- a. den Erhebungsgegenstand;
+- b. das Erhebungsorgan;
+- c. die Periodizität;
+- d. den Zeitpunkt;
+- e. die Durchführung;
+- f. die Methode.
 
-e.
+###### Art. 7 Standardprogramm
 
-die Erstellung anderer Statistiken.
+<sup>1</sup> Das Standardprogramm besteht aus den Registererhebungen und denjenigen Stichprobenerhebungen, die vom Bund regelmässig und unabhängig von den Bestellungen der Kantone durchgeführt werden.
 
-Art. 3
+<sup>2</sup> Es wird im ganzen Gebiet der Schweiz durchgeführt.
 
-Grundgesamtheiten und Erhebungsmerkmale
+<sup>3</sup> Der Bundesrat legt das Standardprogramm fest. Er veröffentlicht das Standardprogramm gleichzeitig mit der Übersicht der Grundgesamtheiten und Erhebungsmerkmale.
 
-1 Der
+###### Art. 8 Zusatzaufträge
 
-Bundesrat legt die Grundgesamtheiten und die Erhebungsmerkmale zur
-Volkszählung in einer Übersicht fest.
+<sup>1</sup> Die Kantone können beim Bundesamt für Statistik eine Aufstockung der Strukturerhebung und der thematischen Stichprobenerhebungen bestellen. Die aufgestockten thematischen Stichprobenerhebungen umfassen keine neuen Themenbereiche.
 
-2 Er aktualisiert die Übersicht regelmässig.
-3 Er konsultiert vorgängig die Kantone und sucht die Zusammenarbeit mit ihnen.
+<sup>2</sup> Der Bundesrat regelt Zuständigkeit, Gebietsabgrenzungen, Umfang, Fristen und Kosten bei Bestellungen sowie Rechte und Pflichten der Besteller.
 
-2. Abschnitt: Bestandteile der Volkszählung
-Art. 4
+<sup>3</sup> Das Bundesamt für Statistik und der bestellende Kanton schliessen über den Zusatzauftrag eine Vereinbarung ab.
 
-Registererhebungen und Stichprobenerhebungen
+# 3. Abschnitt: Erhebungsorgan
 
-1 Die Volkszählung setzt sich zusammen aus Registererhebungen und ergänzenden
+###### Art. 9
 
-Stichprobenerhebungen.
-2 Als Volkszählung gilt die Gesamtheit aller Register- und Stichprobenerhebungen
+<sup>1</sup> Erhebungsorgan ist das Bundesamt für Statistik.
 
-nach diesem Gesetz während zehn Jahren.
-3 Der Bundesrat erlässt für die Volkszählung im Allgemeinen nähere Vorschriften
+<sup>2</sup> Das Bundesamt für Statistik kann Dritte mit den Erhebungen betrauen.
 
-insbesondere über:
-a.
+# 4. Abschnitt: Auskunftspflicht, Datenverwendung und Datenschutz, <br>Veröffentlichung
 
-den Erhebungsgegenstand;
+###### Art. 10 Auskunftspflicht
 
-b.
+<sup>1</sup> Wer im Rahmen der Strukturerhebung befragt wird, ist zur Auskunft verpflichtet.
 
-die Erhebungsmodalitäten;
+<sup>2</sup> Bei den thematischen Stichprobenerhebungen kann der Bundesrat eine Auskunftspflicht vorsehen.
 
-c.
+<sup>3</sup> Auskunftspflichtig sind natürliche Personen für sich und für Personen, die sie gesetzlich vertreten.
 
-die Identifikatoren;
+<sup>4</sup> Die Befragten müssen den Erhebungsstellen die Auskünfte wahrheitsgemäss, fristgemäss und unentgeltlich erteilen.
 
-d.
+<sup>5</sup> Das Verfahren bei Verletzung der Auskunftspflicht richtet sich nach kantonalem Recht.
 
-die qualitätssichernden Massnahmen.
+###### Art. 11 Aufwandgebühren
 
-Art. 5
+<sup>1</sup> Wer trotz Auskunftspflicht die Fragen unvollständig oder falsch beantwortet oder die Erhebungspapiere oder andere Unterlagen trotz Mahnung nicht fristgerecht einreicht, muss der zuständigen Behörde für den zusätzlichen Aufwand eine Gebühr bezahlen.
 
-Registererhebung
+<sup>2</sup> Der Bundesrat legt den Stundenansatz fest. Die Gebühr darf 1000 Franken nicht übersteigen.
 
-1 Bei den Registererhebungen werden zur Erstellung von Personen- und Haushalts-
+<sup>3</sup> Von der Gebührenpflicht ausgenommen sind Personen, die nicht in der Lage sind, die Fragen zu beantworten, die Erhebungspapiere zu bearbeiten oder bearbeiten zu lassen.
 
-statistiken sowie von Gebäude- und Wohnungsstatistiken Daten auf elektronischem
-Weg oder in Form von Datenträgern erhoben aus:
+###### Art. 12 Datenherrschaft, Datenschutz und Amtsgeheimnis
 
-2
+<sup>1</sup> Die Herrschaft über die Daten aus dem Standardprogramm hat das Bundesamt für Statistik.
 
-a.
+<sup>2</sup> Die Herrschaft über die Daten aus den Zusatzaufträgen haben das Bundesamt für Statistik und der jeweilige Bestellerkanton gemeinsam.
 
-den harmonisierten amtlichen Personenregistern des Bundes, der Kantone
-und der Gemeinden;
+<sup>3</sup> Sobald die Daten der Volkszählung bereinigt sind, werden sie anonymisiert und die Personenbezeichnungen vernichtet. Artikel 16 Absatz 3 RHG[^5] bleibt vorbehalten.
 
-b.
+<sup>4</sup> Die Daten aus der Volkszählung dürfen für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik verwendet werden. Die Resultate der Erhebung dürfen nur so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind.
 
-dem eidgenössischen Wohnungs- und Gebäuderegister.
+<sup>5</sup> Der Bundesrat erlässt nähere Bestimmungen über den Datenschutz, insbesondere über die Rechte der Auskunftspflichtigen und die Vernichtung der Erhebungspapiere nach der Datenerfassung.
 
-Volkszählungsgesetz
+<sup>6</sup> Wer mit der Durchführung der Volkszählung beauftragt ist, untersteht dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^6].
 
-431.112
+###### Art. 13 Veröffentlichung der Wohnbevölkerungszahlen
 
-2 Die Datenlieferungen richten sich nach:
+Der Bundesrat stellt die Wohnbevölkerungszahlen alle vier Jahre verbindlich fest und veröffentlicht sie im Bundesblatt. Massgebend sind die Zahlen aus den Registererhebungen, die jeweils im ersten Kalenderjahr nach den Gesamterneuerungswahlen des Nationalrats durchgeführt werden.
 
-a.
+# 5. Abschnitt: Kosten
 
-dem Registerharmonisierungsgesetz vom 23. Juni 20063 (RHG) und den dazugehörigen Ausführungsbestimmungen;
+###### Art. 14
 
-b.
+<sup>1</sup> Der Bund trägt die Kosten für die Volkszählung gemäss Standardprogramm, insbesondere für die Durchführung, für die Erfassung und Auswertung der Daten sowie für die Veröffentlichung der Resultate.
 
-den Bestimmungen über das eidgenössische Gebäude- und Wohnungsregister.
+<sup>2</sup> Die Bundesversammlung kann für die Volkszählung mit einfachem Bundesbeschluss einen Zahlungsrahmen bewilligen.
 
-3 Sind amtliche Personenregister des Bundes, der Kantone und der Gemeinden nicht
+<sup>3</sup> Die Kosten für die Zusatzaufträge werden vollumfänglich vom bestellenden Kanton getragen.
 
-innert der Fristen gemäss RHG und den dazugehörigen Ausführungsbestimmungen
-harmonisiert, so müssen die entsprechenden registerführenden Stellen die Daten in
-anderweitig geeigneter Form auf den gleichen Stichtag wie die harmonisierten
-Registerdaten liefern. Der Bundesrat kann das Bundesamt für Statistik mit dem
-Erlass von Weisungen zur Regelung der Einzelheiten beauftragen.
-Art. 6
+# 6. Abschnitt: Schlussbestimmungen
 
-Stichprobenerhebungen
+###### Art. 15 Ergänzendes Recht
 
-1 Die Stichprobenerhebungen sind repräsentative Erhebungen von Daten bei einem
+Es gelten im Übrigen die Bestimmungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^7] und die dazugehörigen Ausführungsbestimmungen.
 
-nach wissenschaftlichen Grundsätzen zufällig ausgewählten Teil der Bevölkerung
-oder einer anderen zu untersuchenden Grundgesamtheit.
-2 Sie umfassen:
+###### Art. 16 Aufhebung bisherigen Rechts
 
-a.
+Das Bundesgesetz vom 26. Juni 1998[^8] über die eidgenössische Volkszählung wird aufgehoben.
 
-eine Strukturerhebung: Stichprobenerhebung zu Merkmalen, die nicht im
-eidgenössischen Wohnungs- und Gebäuderegister sowie den harmonisierten
-amtlichen Personenregistern des Bundes, der Kantone und der Gemeinden
-enthalten sind;
-
-b.
-
-thematische Stichprobenerhebungen: Stichprobenerhebungen zu verschiedenen gesellschaftlichen, demografischen und kulturellen Themenbereichen.
-
-3 Der Bundesrat erlässt zu jeder Stichprobenerhebung nähere Vorschriften insbeson-
-
-dere über:
-a.
-
-den Erhebungsgegenstand;
-
-b.
-
-das Erhebungsorgan;
-
-c.
-
-die Periodizität;
-
-d.
-
-den Zeitpunkt;
-
-e.
-
-die Durchführung;
-
-f.
-
-die Methode.
-
-Art. 7
-
-Standardprogramm
-
-1 Das Standardprogramm besteht aus den Registererhebungen und denjenigen Stich-
-
-probenerhebungen, die vom Bund regelmässig und unabhängig von den Bestellungen der Kantone durchgeführt werden.
-2 Es wird im ganzen Gebiet der Schweiz durchgeführt.
-
-3
-
-SR 431.02
-
-3
-
-431.112
-
-Statistik
-
-3 Der Bundesrat legt das Standardprogramm fest. Er veröffentlicht das Standardpro-
-
-gramm gleichzeitig mit der Übersicht der Grundgesamtheiten und Erhebungsmerkmale.
-Art. 8
-
-Zusatzaufträge
-
-1 Die Kantone können beim Bundesamt für Statistik eine Aufstockung der Struktur-
-
-erhebung und der thematischen Stichprobenerhebungen bestellen. Die aufgestockten
-thematischen Stichprobenerhebungen umfassen keine neuen Themenbereiche.
-2 Der Bundesrat regelt Zuständigkeit, Gebietsabgrenzungen, Umfang, Fristen und
-
-Kosten bei Bestellungen sowie Rechte und Pflichten der Besteller.
-3 Das
-
-Bundesamt für Statistik und der bestellende Kanton schliessen über den
-Zusatzauftrag eine Vereinbarung ab.
-
-3. Abschnitt: Erhebungsorgan
-Art. 9
-1 Erhebungsorgan ist das Bundesamt für Statistik.
-2 Das Bundesamt für Statistik kann Dritte mit den Erhebungen betrauen.
-
-4. Abschnitt:
-Auskunftspflicht, Datenverwendung und Datenschutz,
-Veröffentlichung
-Art. 10
-
-Auskunftspflicht
-
-1 Wer im Rahmen der Strukturerhebung befragt wird, ist zur Auskunft verpflichtet.
-2 Bei den thematischen Stichprobenerhebungen kann der Bundesrat eine Auskunfts-
-
-pflicht vorsehen.
-3 Auskunftspflichtig sind natürliche Personen für sich und für Personen, die sie
-
-gesetzlich vertreten.
-4 Die
-
-Befragten müssen den Erhebungsstellen die Auskünfte wahrheitsgemäss,
-fristgemäss und unentgeltlich erteilen.
-
-5 Das Verfahren bei Verletzung der Auskunftspflicht richtet sich nach kantonalem
-
-Recht.
-Art. 11
-
-Aufwandgebühren
-
-1 Wer trotz Auskunftspflicht die Fragen unvollständig oder falsch beantwortet oder
-
-die Erhebungspapiere oder andere Unterlagen trotz Mahnung nicht fristgerecht
-einreicht, muss der zuständigen Behörde für den zusätzlichen Aufwand eine Gebühr
-bezahlen.
-4
-
-Volkszählungsgesetz
-
-431.112
-
-2 Der Bundesrat legt den Stundenansatz fest. Die Gebühr darf 1000 Franken nicht
-
-übersteigen.
-3 Von der Gebührenpflicht ausgenommen sind Personen, die nicht in der Lage sind,
-
-die Fragen zu beantworten, die Erhebungspapiere zu bearbeiten oder bearbeiten zu
-lassen.
-Art. 12
-
-Datenherrschaft, Datenschutz und Amtsgeheimnis
-
-1 Die Herrschaft über die Daten aus dem Standardprogramm hat das Bundesamt für
-
-Statistik.
-2 Die Herrschaft über die Daten aus den Zusatzaufträgen haben das Bundesamt für
-
-Statistik und der jeweilige Bestellerkanton gemeinsam.
-3 Sobald die Daten der Volkszählung bereinigt sind, werden sie anonymisiert und
-
-die Personenbezeichnungen vernichtet. Artikel 16 Absatz 3 RHG4 bleibt vorbehalten.
-4 Die
-
-Daten aus der Volkszählung dürfen für nicht personenbezogene Zwecke,
-insbesondere für Forschung, Planung und Statistik verwendet werden. Die Resultate
-der Erhebung dürfen nur so veröffentlicht werden, dass die betroffenen Personen
-nicht bestimmbar sind.
-
-5 Der Bundesrat erlässt nähere Bestimmungen über den Datenschutz, insbesondere
-
-über die Rechte der Auskunftspflichtigen und die Vernichtung der Erhebungspapiere
-nach der Datenerfassung.
-6 Wer mit der Durchführung der Volkszählung beauftragt ist, untersteht dem Amts-
-
-geheimnis nach Artikel 320 des Strafgesetzbuches5.
-Art. 13
-
-Veröffentlichung der Wohnbevölkerungszahlen
-
-Der Bundesrat stellt die Wohnbevölkerungszahlen alle vier Jahre verbindlich fest
-und veröffentlicht sie im Bundesblatt. Massgebend sind die Zahlen aus den Registererhebungen, die jeweils im ersten Kalenderjahr nach den Gesamterneuerungswahlen des Nationalrats durchgeführt werden.
-
-5. Abschnitt: Kosten
-Art. 14
-1 Der
-
-Bund trägt die Kosten für die Volkszählung gemäss Standardprogramm,
-insbesondere für die Durchführung, für die Erfassung und Auswertung der Daten
-sowie für die Veröffentlichung der Resultate.
-
-2 Die Bundesversammlung kann für die Volkszählung mit einfachem Bundesbe-
-
-schluss einen Zahlungsrahmen bewilligen.
-4
-5
-
-SR 431.02
-SR 311.0
-
-5
-
-431.112
-
-Statistik
-
-3 Die Kosten für die Zusatzaufträge werden vollumfänglich vom bestellenden Kan-
-
-ton getragen.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 15
-
-Ergänzendes Recht
-
-Es gelten im Übrigen die Bestimmungen des Bundesstatistikgesetzes vom 9. Oktober 19926 und die dazugehörigen Ausführungsbestimmungen.
-Art. 16
-
-Aufhebung bisherigen Rechts
-
-Das Bundesgesetz vom 26. Juni 19987 über die eidgenössische Volkszählung wird
-aufgehoben.
-Art. 17
-
-Änderung bisherigen Rechts
+###### Art. 17 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Bundesgesetz vom 17. Dezember 19768 über die politischen Rechte
-Art. 16
-...
-2. Bundesstatistikgesetz vom 9. Oktober 19929
-Art. 4 Abs. 5
-...
-Art. 18
 
-Übergangsbestimmungen
+…[^9]
 
-1 Die Volkszählung nach neuem Recht wird ab 2010 durchgeführt.
+###### Art. 18 Übergangsbestimmungen
 
-2 Der Bundesrat legt der Bundesversammlung zu gegebener Zeit einen Evaluationsbericht über die Volkszählung 2010 vor. Er stellt die Ergebnisse in den einzelnen
-Erhebungsbereichen dar und bewertet die Auswirkungen des Systemwechsels.
+<sup>1</sup> Die Volkszählung nach neuem Recht wird ab 2010 durchgeführt.
 
-6
-7
-8
-9
+<sup>2</sup> Der Bundesrat legt der Bundesversammlung zu gegebener Zeit einen Evaluationsbericht über die Volkszählung 2010 vor. Er stellt die Ergebnisse in den einzelnen Erhebungsbereichen dar und bewertet die Auswirkungen des Systemwechsels.
 
-6
+###### Art. 19 Referendum und Inkrafttreten
 
-SR 431.01
-[AS 1999 917]
-SR 161.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 431.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Volkszählungsgesetz
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Art. 19
+Datum des Inkrafttretens: 1. Januar 2008[^10]
 
-431.112
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 200810
-
-10
-
-BRB vom 7. Dez. 2007 (AS 2007 6749)
-
-7
-
-431.112
-
-8
-
-Statistik
+[^1]: SR 101
+[^2]: BBl 2007 53
+[^3]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
+[^4]: SR 431.02
+[^5]: SR 431.02
+[^6]: SR 311.0
+[^7]: SR 431.01
+[^8]: [AS 1999 917]
+[^9]: Die Änderungen können unter AS 2007 6743 konsultiert werden.
+[^10]: BRB vom 7. Dez. 2007.
