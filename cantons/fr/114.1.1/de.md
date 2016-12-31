@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.1"
 title: "Gesetz über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/27056/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/27060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5864"
 format: "pdf"
 ---
@@ -31,8 +31,14 @@ Art. 1
 
 Zweck
 
-Dieses Gesetz regelt unter Vorbehalt der bundesrechtlichen Bestimmungen
-die Bedingungen für den Erwerb und Verlust des Kantons-, des Gemeindeund des Ortsbürgerrechts sowie das diesbezügliche Verfahren.
+1
+
+Dieses Gesetz regelt unter Vorbehalt der bundesrechtlichen
+Bestimmungen die Bedingungen für den Erwerb und Verlust des Kantons-,
+des Gemeinde- und des Ortsbürgerrechts sowie das diesbezügliche
+Verfahren.
+2 Die Bestimmungen des Gesetzes über die Gemeinden zum Bürgerrecht
+bei Gemeindezusammenschlüssen bleiben vorbehalten.
 Art. 2
 
 Arten des Erwerbs und Verlusts der Bürgerrechte
@@ -49,20 +55,16 @@ a) von Gesetzes wegen, in Anwendung der Bestimmungen des
 Schweizerischen Zivilgesetzbuchs und des Bürgerrechtsgesetzes;
 b) durch Beschluss der Bundesbehörde;
 c) durch Beschluss der Kantonsbehörde;
-d) durch Beschluss der Gemeindebehörde.
-
 1
 
 114.1.1
 
 Freiburgisches Bürgerrecht – G
 
+d) durch Beschluss der Gemeindebehörde.
 Art. 3
-
 Begriffe
-
 1 Als Ausländer der zweiten Generation gilt das in der Schweiz geborene
-
 Kind von eingewanderten ausländischen Eltern sowie das Kind, das in die
 Schweiz eingereist ist und hier den grössten Teil seiner obligatorischen
 Schulzeit verbracht hat.
@@ -74,13 +76,18 @@ Erwerb des freiburgischen Bürgerrechts
 1. ABSCHNITT
 Erwerb von Gesetzes wegen
 Art. 4
+
 Grundsatz
+
 Der Erwerb des freiburgischen Bürgerrechts von Gesetzes wegen untersteht
 unter Vorbehalt von Artikel 5 dem Bürgerrechtsgesetz und dem
 Schweizerischen Zivilgesetzbuch.
 Art. 4a
+
 Nicht mit dem Vater verheiratete Mutter
+
 1
+
 Ein Kind, dessen Mutter in einer freiburgischen Gemeinde
 heimatberechtigt und nicht mit dem Vater verheiratet ist, erwirbt das
 freiburgische Bürgerrecht seiner Mutter.
@@ -109,14 +116,16 @@ Findelkind
 
 dem Kantonsbürgerrecht das Bürgerrecht der Gemeinde, in der es
 aufgefunden wurde.
-2 Der Staatsrat stellt das freiburgische Bürgerrecht gestützt auf den Bericht
-der für die Einbürgerungen zuständigen Direktion 1) (die Direktion) fest.
+
 2
 
 Freiburgisches Bürgerrecht – G
 
 114.1.1
 
+2 Der Staatsrat stellt das freiburgische Bürgerrecht gestützt auf den Bericht
+
+der für die Einbürgerungen zuständigen Direktion 1) (die Direktion) fest.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 2. ABSCHNITT
@@ -155,14 +164,14 @@ b) die Beachtung der für das friedliche Zusammenleben in der
 Gesellschaft elementaren Verhaltensregeln;
 c) die Respektierung der grundlegenden verfassungsmässigen Prinzipien
 und die Beachtung der schweizerischen Lebensgewohnheiten;
-d) die Fähigkeit, sich in einer der im Kanton gesprochenen Amtssprachen
-ausdrücken zu können;
 3
 
 Freiburgisches Bürgerrecht – G
 
 114.1.1
 
+d) die Fähigkeit, sich in einer der im Kanton gesprochenen Amtssprachen
+ausdrücken zu können;
 e) angemessene Kenntnisse des öffentlichen und politischen Lebens.
 3 Bei der Auslegung des Integrationsbegriffs berücksichtigen die
 zuständigen Behörden die persönlichen Fähigkeiten des Gesuchstellers.
@@ -204,8 +213,11 @@ wohnen.
 6 Die Gemeinden dürfen die Anforderungen an den Wohnsitz auf dem
 Gemeindegebiet nicht auf mehr als 3 Jahre festlegen.
 Art. 8a
+
 e) Aufenthaltstitel
+
 1
+
 Wer
 ein
 Einbürgerungsgesuch
@@ -215,23 +227,21 @@ muss
 eine
 Niederlassungsbewilligung, eine Aufenthaltsbewilligung oder einen
 Aufenthaltstitel für diplomatisches oder internationales Personal verfügen.
-2 Für minderjährige Gesuchsteller oder junge Erwachsene in Ausbildung,
-die vorläufig aufgenommen wurden, können Ausnahmen gemacht werden,
-um sie in ihrer beruflichen Zukunft nicht zu benachteiligen. Ausnahmen
-können sich auch aus humanitären Gründen rechtfertigen.
+
 4
 
 Freiburgisches Bürgerrecht – G
 
-Art. 8b
-
 114.1.1
 
+2 Für minderjährige Gesuchsteller oder junge Erwachsene in Ausbildung,
+
+die vorläufig aufgenommen wurden, können Ausnahmen gemacht werden,
+um sie in ihrer beruflichen Zukunft nicht zu benachteiligen. Ausnahmen
+können sich auch aus humanitären Gründen rechtfertigen.
+Art. 8b
 f) Minderjährige Kinder
-
-1
-
-Die minderjährigen Kinder des Gesuchstellers werden in die
+1 Die minderjährigen Kinder des Gesuchstellers werden in die
 Einbürgerung einbezogen; ab 16 Jahren ist ihre schriftliche Zustimmung
 erforderlich. Die Zustimmung des gesetzlichen Vertreters ist erforderlich,
 wenn der Gesuchsteller nicht über die elterliche Sorge verfügt.
@@ -267,31 +277,31 @@ Die Registrierung in der Zivilstandsdatenbank (Infostar) kann erst erfolgen,
 nachdem die Zivilstandsangaben kontrolliert worden sind. Gegebenenfalls
 können die vorgelegten Ausweise einem Verfahren zur Überprüfung der
 Echtheit unterzogen werden.
+5
+
+Freiburgisches Bürgerrecht – G
+
 Art. 11
+
+114.1.1
 
 c) Entscheid der Gemeinde
 
 Nach Abschluss der administrativen Erhebung und der Überprüfung der
 Zivilstandsdaten leitet das Amt das Einbürgerungsgesuch für den Entscheid
-5
-
-Freiburgisches Bürgerrecht – G
-
-114.1.1
-
 über die Erteilung des Gemeindebürgerrechts an die Gemeindebehörde
 weiter.
-Art. 11a
-
-d) Eidgenössische Einbürgerungsbewilligung
-
+Art. 11a d) Eidgenössische Einbürgerungsbewilligung
 Wurde das Gemeindebürgerrecht erteilt, so leitet das Amt das
 Einbürgerungsgesuch mit der Stellungnahme des Kantons für die Erteilung
 der eidgenössischen Einbürgerungsbewilligung an die Bundesbehörde
 weiter.
 Art. 12
+
 e) Prüfung durch den Staatsrat
+
 1
+
 Wurde dem Gesuchsteller das Gemeindebürgerrecht und die
 eidgenössische Einbürgerungsbewilligung erteilt, so wird das Dossier dem
 Staatsrat zur Überprüfung weitergeleitet.
@@ -299,8 +309,12 @@ Staatsrat zur Überprüfung weitergeleitet.
 Grossen Rat weiter. Er kann eine Stellungnahme zuhanden des Grossen
 Rates abgeben.
 Art. 13
+
 f) Einbürgerungsentscheid des Grossen Rates
-1 Die Einbürgerungskommission des Grossen Rates prüft das Dossier
+
+1
+
+Die Einbürgerungskommission des Grossen Rates prüft das Dossier
 vorgängig und hört den Gesuchsteller an. Sie verfasst eine Stellungnahme
 zuhanden des Grossen Rates.
 2 Der Grosse Rat entscheidet über die Erteilung des Kantonsbürgerrechts
