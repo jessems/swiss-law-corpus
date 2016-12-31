@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.45"
 title: "Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.45/versions/2097/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.45/versions/2183/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15747"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter
 
-vom 30.03.1976 (Stand 23.11.2010)
+vom 30.03.1976 (Stand 01.01.2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -58,7 +58,7 @@ als Verordnung:[^2]
 
 ###### Art. 6\* Prüfung
 
-<sup>1</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird jährlich einmal durchgeführt, wenn mindestens sechs Bewerber angemeldet sind, welche die Zulassungsbedingungen nach Art. 5 Abs. 1 dieses Erlasses erfüllen. Erfüllen weniger Bewerber die Zulassungsbedingungen, so entscheidet die Prüfungskommission unter Berücksichtigung der Dringlichkeit.
+<sup>1</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Sie wird in den Jahren mit ungerader Jahreszahl einmal durchgeführt. In den übrigen Jahren findet sie statt, wenn mindestens sechs Bewerber angemeldet sind, welche die Zulassungsbedingungen nach Art. 5 Abs. 1 dieses Erlasses erfüllen.\*
 
 ###### Art. 7 Prüfungsstoff
 
@@ -82,25 +82,43 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die mündliche Prüfung dauert höchstens drei Stunden. Es werden gleichzeitig nicht mehr als drei Kandidaten geprüft.
 
-###### Art. 10\* Prüfungsergebnis
+###### Art. 10\* Prüfungsergebnis a) Grundsatz\*
 
-<sup>1</sup> Nach der mündlichen Prüfung wird das Ergebnis der gesamten Prüfung bewertet und der Antrag der Prüfungskommission an das Departement des Innern dem Kandidaten in der Regel mündlich eröffnet.
+<sup>1</sup> Das Gesamtergebnis aus schriftlicher und mündlicher Prüfung wird mit bestanden, knapp nicht bestanden oder nicht bestanden bewertet.\*
 
-<sup>2</sup> Ist das Prüfungsergebnis nur knapp ungenügend, so kann die Wiederholung der mündlichen Prüfung innert Jahresfrist bewilligt werden.
+<sup>2</sup> Knapp nicht bestanden hat, wessen Gesamtergebnis knapp ungenügend ist.\*
 
-###### Art. 11 Nichtbestehen der Prüfung
+<sup>3</sup> Nicht bestanden hat:\*
 
-<sup>1</sup> Wer nach der schriftlichen Prüfung nicht zur mündlichen Prüfung zugelassen wird oder eine ungenügende Gesamtprüfung ablegt, hat nicht bestanden.
+- a) wer die Anmeldung nach Prüfungsbeginn zurückzieht;
+- b) wer zur Prüfung nicht erscheint;
+- c) wessen Zulassung zur Prüfung widerrufen wird;
+- d) wer nach der schriftlichen Prüfung nicht zur mündlichen Prüfung zugelassen wird;
+- e) wessen Gesamtergebnis ungenügend ist.
 
-<sup>2</sup> Die Prüfung gilt auch dann als nicht bestanden, wenn der Kandidat die Anmeldung nach Prüfungsbeginn zurückzieht, zur Prüfung nicht erscheint oder wenn die Zulassung zur Prüfung widerrufen wird.
+###### Art. 11\* …
 
-<sup>3</sup> Kandidaten, welche die Prüfung nicht bestanden haben, müssen bei einer erneuten Anmeldung die Zulassungsbedingungen gemäss Art. 5 dieser Verordnung erfüllen und die gesamte Prüfung wiederholen.
+###### Art. 11a\* b) Verfahren
 
-<sup>4</sup> Kandidaten, welche die Prüfung dreimal nicht bestanden haben, werden zu einer weiteren Prüfung nicht mehr zugelassen.
+<sup>1</sup> Das Departement des Innern entscheidet auf Antrag der Prüfungskommission über die Nichtzulassung zur mündlichen Prüfung und die Bewertung des Gesamtergebnisses. Es eröffnet den Entscheid dem Kandidaten schriftlich.
+
+<sup>2</sup> Wird die Prüfung als knapp nicht bestanden oder nicht bestanden bewertet, kann der Kandidat innert 14 Tagen seit Eröffnung beim Departement des Innern eine schriftlich begründete Verfügung verlangen.
+
+<sup>3</sup> Die Prüfungskommission teilt dem Kandidaten den Antrag betreffend die Nichtzulassung zur mündlichen Prüfung schriftlich und denjenigen betreffend das Gesamtergebnis mündlich mit.
+
+###### Art. 11b\* Wiederholung der mündlichen Prüfung
+
+<sup>1</sup> Wer knapp nicht bestanden hat, kann die mündliche Prüfung innert Jahresfrist einmal wiederholen.
+
+###### Art. 11c\* Wiederholung der gesamten Prüfung
+
+<sup>1</sup> Wer nicht bestanden hat, muss bei einer erneuten Anmeldung die Zulassungsbedingungen nach Art. 5 dieses Erlasses erfüllen und die gesamte Prüfung wiederholen.
+
+<sup>2</sup> Wer dreimal nicht bestanden hat, wird zu einer weiteren Prüfung nicht mehr zugelassen.
 
 ###### Art. 12\* Erlass der Prüfung
 
-<sup>1</sup> Das Departement des Innern kann auf Antrag der Prüfungskommission die Prüfung einem Bewerber ausnahmsweise ganz oder teilweise erlassen, wenn seine Befähigung aufgrund seiner bisherigen amtlichen Stellung oder Berufstätigkeit feststeht.
+<sup>1</sup> Das Departement des Innern kann auf Antrag der Prüfungskommission die Prüfung einem Bewerber ausnahmsweise ganz oder teilweise erlassen, wenn seine Befähigung aufgrund seiner Ausbildung und Berufstätigkeit feststeht.\*
 
 ###### Art. 13\* Erneuerungsprüfung
 
@@ -156,8 +174,18 @@ nGS 46–98
 | Art. 2 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 5 | geändert | 46–38 | 23.11.2010 | *keine Angabe* |
 | Art. 6 | geändert | 46–38 | 23.11.2010 | *keine Angabe* |
+| Art. 6, Abs. 1 | geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
 | Art. 10 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 10 | Artikeltitel geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 10, Abs. 1 | geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 10, Abs. 2 | geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 10, Abs. 3 | eingefügt | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 11 | aufgehoben | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 11a | eingefügt | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 11b | eingefügt | 2017-012 | 13.12.2016 | 01.01.2017 |
+| Art. 11c | eingefügt | 2017-012 | 13.12.2016 | 01.01.2017 |
 | Art. 12 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 12, Abs. 1 | geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
 | Art. 13 | geändert | 46–38 | 23.11.2010 | *keine Angabe* |
 | Art. 14 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 15 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
@@ -175,6 +203,16 @@ nGS 46–98
 | 23.11.2010 | *keine Angabe* | Art. 5 | geändert | 46–38 |
 | 23.11.2010 | *keine Angabe* | Art. 6 | geändert | 46–38 |
 | 23.11.2010 | *keine Angabe* | Art. 13 | geändert | 46–38 |
+| 13.12.2016 | 01.01.2017 | Art. 6, Abs. 1 | geändert | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 10 | Artikeltitel geändert | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 10, Abs. 1 | geändert | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 10, Abs. 2 | geändert | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 10, Abs. 3 | eingefügt | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 11 | aufgehoben | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 11a | eingefügt | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 11b | eingefügt | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 11c | eingefügt | 2017-012 |
+| 13.12.2016 | 01.01.2017 | Art. 12, Abs. 1 | geändert | 2017-012 |
 
 [^1]: sGS 911.1.
 [^2]: In Vollzug ab 1. Mai 1976.
