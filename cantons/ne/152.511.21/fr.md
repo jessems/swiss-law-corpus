@@ -1,109 +1,102 @@
 ---
 jurisdiction: "NE"
 number: "152.511.21"
-title: "Arrêté concernant l'évolution des traitements et l'allocation de renchérissement des titulaires de fonctions publiques ainsi que des membres de la magistrature de l'ordre judiciaire pour l'année 2016"
+title: "Arrêté concernant l'évolution des traitements et l'allocation de renchérissement des titulaires de fonctions publiques ainsi que des membres de la magistrature de l'ordre judiciaire pour l'année 2017"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/64577/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/64579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12399"
 format: "pdf"
 ---
 
 152.511.21
-11
+23
 janvier
-2016
+2017
 
 Arrêté
-concernant l'évolution des traitements et l'allocation de
+concernant l’évolution des traitements et l'allocation de
 renchérissement des titulaires de fonctions publiques,
 ainsi que des membres de la magistrature de l'ordre
-judiciaire pour l'année 2016
+judiciaire pour l'année 2017
 
-Etat au
+État au
 er
-1 janvier 2016
+1 janvier 2017
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu les articles 53 et 56 de la loi sur le statut de la fonction publique (LSt), du 28
 juin 19951) ;
 vu les articles 18ss de la loi sur la magistrature de l'ordre judiciaire et la
 surveillance des autorités judiciaires (LMSA), du 27 janvier 20102) ;
-considérant que les traitements annuels de base versés par l'État aux titulaires
+considérant que les traitements annuels de base versés par l'Etat aux titulaires
 de fonctions publiques conformément au tableau annexé à la loi sur le statut
 de la fonction publique (LSt), du 28 juin 1995, font référence à un indice des
-prix à la consommation (IPC) de 99,8 points, de mai 2012, selon base 100 de
+prix à la consommation (IPC) de 99.8 points, de mai 2012, selon base 100 de
 décembre 2010 ;
 considérant que la LSt prévoit que l'allocation de renchérissement versée
 annuellement aux titulaires de fonctions publiques se base sur la valeur de
 l'IPC du 31 mai de l'année précédente ;
-considérant qu'au 31 mai 2015, l'IPC était de 98,3 points ;
+considérant qu'au 31 mai 2016, l'IPC était de 97.9 points ;
 sur la proposition des conseillers d'État, chef du Département de la justice, de
 la sécurité et de la culture, et cheffe du Département de l'éducation et de la
 famille,
 arrête :
 
-Article premier 1L'augmentation annuelle automatique de traitement à
-laquelle ont droit en 2016, s'ils n'ont pas déjà atteint le maximum de leur classe
-de traitement, les fonctionnaires au sens de l'article 6 du Règlement
-concernant les traitements de la fonction publique (RTFP), du 9 mars 2005, et
-les membres de la magistrature de l'ordre judiciaire est de 0,5%.
-2
-
-Au moment de leur nomination, le traitement des fonctionnaires est augmenté
-de 0,5% pour chaque échéance d'augmentation ordinaire écoulée durant la
-période d'engagement provisoire (à l'exclusion des six premiers mois)
-précédant la nomination.
-3
-
-Il n'est attribué aucun échelon, ou autre mode d'augmentation automatique ou
-complémentaire du traitement.
-4
-
-La somme des rétributions spéciales que le Conseil d'État peut accorder
-individuellement ou collectivement (art. 40 RTFP) est fixée à 0,1% de la masse
-salariale brute concernée au 1er janvier 2016.
-
-o
-
-FO 2016 N 2
-1)
-RSN 152.510
-2)
-RSN 162.7
-
-1
-
-152.511.21
-Art. 2 Jusqu'à concurrence du plafond prévu pour la fonction, l'augmentation
-annuelle automatique de traitement à laquelle ont droit en 2016, en vertu du
-RTFP, les membres d'une direction d'école et les formatrices ou formateurs
-d'adultes qui n'ont pas déjà atteint le maximum de leur classe de traitement,
-est de 1'170 francs, cas échéant réduite en proportion de leur taux d'activité.
-Art. 3 1Jusqu'à concurrence du plafond prévu pour la fonction, l'augmentation
-annuelle automatique de traitement à laquelle ont droit en 2016, en vertu du
-RTFP, les membres du personnel enseignant qui n'ont pas déjà atteint le
-maximum de leur classe de traitement ou qui auraient ordinairement acquis en
-2015 la dixième annuité de haute-paie, est de 1'170 francs, cas échéant
-réduite en proportion de leur taux d'activité.
-2
-
-Pour les membres du personnel enseignant qui auraient ordinairement acquis
-en 2016 la cinquième ou dixième annuité de haute-paie selon le RTFP, cette
-augmentation est de 2'340 francs jusqu'à concurrence du plafond prévu pour la
-fonction, cas échéant réduite en proportion de leur taux d'activité.
-Art. 4 1Dès le 1er janvier 2016, le taux de l'allocation unique de
+Article premier 1Dès le 1er janvier 2017, le taux de l'allocation unique de
 renchérissement servie aux titulaires de fonctions publiques et aux membres
-de la magistrature de l'ordre judiciaire reste fixé à - 0,32%.
+de la magistrature de l'ordre judiciaire reste fixé à - 0.32%.
 2
 
 L'allocation se déduit du traitement annuel de base 2013 défini par la LSt et la
 LMSA.
+Art. 2 1Les membres de direction de la scolarité obligatoire sont réintégrés
+dans les échelons au sens de l’article 23b RTFP3), base 2013, sans montant
+forfaitaire mensuel.
+2
+
+La transposition se fait sur la base du traitement de base à 100% du mois de
+décembre 2016, sans allocations et sans rétribution complémentaire, mais
+tenant compte des augmentations annuelles automatiques 2015 et 2016,
+ajusté à l’échelon correspondant à un traitement égal ou directement
+supérieur.
+o
+
+FO 2017 N 4
+1)
+RSN 152.510
+2)
+RSN 162.7
+3)
+RSN 152.511.10
+
+1
+
+152.511.21
+3
+
+Le processus de réintégration au sens des alinéas 1 et 2 se substitue à l’octroi
+d’un échelon au 1er janvier 2017.
+Art. 3 1S’agissant des membres de direction de l’enseignement
+postobligatoire, le traitement de base à 100% de décembre 2016, sans
+allocations et sans rétribution complémentaire, mais tenant compte des
+augmentations annuelles automatiques 2015 et 2016, est ajusté à la hautepaie correspondant à un traitement égal ou directement supérieur.
+2
+
+Le processus de réintégration au sens de l’alinéa 1 se substitue à l’octroi
+d’une haute-paie au 1er janvier 2017.
+Art. 4 1S’agissant des magistrats, le traitement de base à 100% de décembre
+2016, sans allocations et sans rétribution complémentaire, est ajusté à
+l’échelon correspondant à un traitement égal ou directement supérieur.
+2
+
+Le processus de réintégration dans les échelons de l’article 16 LMSA se
+substitue à l’octroi d’un échelon au 1er janvier 2017.
 Art. 5 Le Département de la justice, de la sécurité et de la culture et le
 Département de l'éducation et de la famille sont chargés de l'application du
 présent arrêté.
-Art. 6 Le présent arrêté entre en vigueur au 1er janvier 2016. Il a effet
-jusqu'au 31 décembre 2016.
+Art. 6 Le présent arrêté entre en vigueur au 1er janvier 2017. Il a effet
+jusqu'au 31 décembre 2017.
 Art. 7 Le présent arrêté est publié dans la Feuille officielle et inséré au
 Recueil systématique de la législation neuchâteloise.
 
