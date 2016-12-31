@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090601-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales dans l’agriculture
 836.1
 
 (LFA)1
-du 20 juin 1952 (Etat le 1er juin 2009)
+du 20 juin 1952 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 3, let. b, et 64bis de la constitution2,3
@@ -48,29 +48,30 @@ une entreprise agricole ont droit à des allocations familiales pour travailleur
 
 RO 1952 843
 1
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis
-le 1er avril 1980 (RO 1980 276 280; FF 1979 II 737). Selon la même disposition,
-les titres marginaux ont été remplacés par des titres médians.
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980
+(RO 1980 276 280; FF 1979 II 737). Selon la même disp., les tit. marginaux ont été
+remplacés par des tit. médians.
 2
-[RS 1 3; RO 1996 2502]. Aux dispositions mentionnées correspondent actuellement les
-art. 104 et 123 de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1996 2502]. Aux disp. mentionnées correspondent actuellement les art. 104
+et 123 de la Cst. du 18 avr. 1999 (RS 101).
 3
-Nouvelle teneur selon le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
-la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
+Suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes,
+en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
 4
 FF 1952 I 208
 5
-Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en
+vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897,
+1999 4168).
 6
 RS 830.1
 7
-Introduit par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Introduit par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis
+le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 8
-Introduit par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Introduit par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis
+le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 
 1
 
@@ -115,7 +116,48 @@ sionnelle correspondent aux montants minimaux fixés à l’art. 5, al. 1 et 2, 
 ils sont toutefois supérieurs de 20 francs en zone de montagne.16
 4 …17
 
+9
+10
+11
+
+12
+
+13
+14
+
+15
+16
+
+17
+
+2
+
+RS 830.1
+RS 836.2
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
+RS 836.2
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1973, en vigueur depuis le 1er avr. 1974
+(RO 1974 689; FF 1973 I 1370).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255; FF 1999 2942,
+2000 4422, 2004 6459 6513).
+Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 350; FF 1983 IV 213). Abrogé
+par ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, avec effet au
+1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422, 2004 6459 6513).
+
+Allocations familiales dans l’agriculture. LF
+
 Art. 3
+
+836.1
 
 Allocation de ménage
 
@@ -123,43 +165,6 @@ Allocation de ménage
 
 a.18 les travailleurs qui font ménage commun avec leur conjoint ou avec leurs
 enfants;
-9
-10
-11
-12
-13
-14
-15
-16
-17
-
-18
-
-2
-
-RS 830.1
-RS 836.2
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
-RS 836.2
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1973, en vigueur depuis
-le 1er avril 1974 (RO 1974 689; FF 1973 I 1370).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2; RO 2008 6255).
-Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 350; FF 1983 IV 213). Abrogé
-par ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations familiales, avec effet au
-1er janv. 2009 (RS 836.2).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis
-le 1er avril 1980 (RO 1980 276 280; FF 1979 II 737).
-
-Dans l’agriculture – LF
-
-836.1
-
 b.
 
 les travailleurs qui vivent en communauté domestique avec l’employeur et
@@ -195,16 +200,22 @@ Paiement d’un salaire correspondant aux taux locaux usuels
 Les allocations familiales ne peuvent être versées que si le salaire payé par
 l’employeur correspond au moins aux taux locaux usuels pour les travailleurs agricoles.
 
+18
 19
 20
+
 21
 
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis
-le 1er avril 1984 (RO 1984 350 352; FF 1983 IV 213).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
-Introduit par le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations familiales,
-en vigueur depuis le 1er janv. 2009 (RS 836.2).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980
+(RO 1980 276 280; FF 1979 II 737).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er avr. 1984
+(RO 1984 350 352; FF 1983 IV 213).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
+Introduit par le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, en
+vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422, 2004 6459
+6513).
 
 3
 
@@ -254,24 +265,25 @@ l’art. 18 de la présente loi.
 23
 24
 25
+
 26
 27
 
 4
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
+de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2008 323 324; FF 2006 6027).
-Nouvelle teneur selon le ch. 114 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2; RO 2008 6255).
+Nouvelle teneur selon le ch. 114 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255; FF 1999 2942,
+2000 4422, 2004 6459 6513).
 RS 836.2
 RS 831.10
 
-Dans l’agriculture – LF
+Allocations familiales dans l’agriculture. LF
 
 836.1
 
@@ -328,30 +340,36 @@ période une des deux sortes d’allocation.34
 3 Les agriculteurs indépendants qui exercent leur activité à titre accessoire ainsi que
 les exploitants d’alpages n’ont droit aux allocations familiales que pour le temps
 qu’ils consacrent à l’exploitation de leur domaine agricole ou de l’alpage.35
-
 28
+
 29
 30
 31
 32
+
 33
 34
+
 35
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
 RS 836.2
 RS 830.1
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis
-le 1er avril 1980 (RO 1980 276 280; FF 1979 II 737).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980
+(RO 1980 276 280; FF 1979 II 737).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2008 323 324; FF 2006 6027).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
 
 5
 
@@ -373,7 +391,8 @@ Art. 13
 Tâches des caisses de compensation
 
 Il incombe aux caisses de compensation cantonales prévues à l’art. 61 LAVS39
-(caisses de compensation) de déterminer et de payer les allocations familiales, comme aussi de prélever les contributions des employeurs conformément à l’art. 18.
+(caisses de compensation) de déterminer et de payer les allocations familiales,
+comme aussi de prélever les contributions des employeurs conformément à l’art. 18.
 Art. 14
 
 Exercice du droit aux allocations; paiement des allocations
@@ -404,25 +423,27 @@ sont applicables par analogie.
 39
 40
 41
+
 42
 43
 
 6
 
 RS 220
-Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
-Abrogés par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
+(RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
+Abrogés par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, avec effet au
+1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 831.10
 RS 830.1
-Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Abrogé par le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations familiales,
-avec effet au 1er janv. 2009 (RS 836.2).
+Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en
+vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999
+4168).
+Abrogé par le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations familiales, avec
+effet au 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422, 2004 6459 6513).
 RS 831.10
 
-Dans l’agriculture – LF
+Allocations familiales dans l’agriculture. LF
 
 Art. 16
 
@@ -471,20 +492,24 @@ leurs subventions.
 47
 48
 49
+
 50
 51
 
 RS 831.10
-Abrogé par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+Abrogé par le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, avec effet au
+1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 831.10
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis
-le 1er avril 1980 (RO 1980 276 280; FF 1979 II 737).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980
+(RO 1980 276 280; FF 1979 II 737).
 RS 830.1
-Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957 (RO 1958 189; FF 1957 I 1045).
-Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957 (RO 1958 189; FF 1957 I 1045).
+Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en
+vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897,
+1999 4168).
+Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le
+1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
+Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le
+1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
 
 7
 
@@ -542,6 +567,7 @@ LAVS58 est applicable par analogie.59
 55
 
 56
+
 57
 58
 59
@@ -549,22 +575,22 @@ LAVS58 est applicable par analogie.59
 8
 
 [RS 5 851; RO 1954 578. RO 2008 3455 ch. I 14]
-Nouvelle teneur selon le ch. I de la LF du 10 oct. 1969, en vigueur depuis
-le 1er janv. 1970 (RO 1970 73 74; FF 1969 I 1089).
+Nouvelle teneur selon le ch. I de la LF du 10 oct. 1969, en vigueur depuis le
+1er janv. 1970 (RO 1970 73 74; FF 1969 I 1089).
 Abrogé par le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
 et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641)
 Nouvelle teneur selon le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la LPGA, en
+vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897,
+1999 4168).
 RS 830.1
 RS 831.10
-Nouvelle teneur selon le ch. 114 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 114 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Dans l’agriculture – LF
+Allocations familiales dans l’agriculture. LF
 
 Art. 23
 
@@ -580,58 +606,69 @@ V.61
 Relation avec le droit européen
 
 Art. 23a62
-1 Sont
+1 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité
 
-également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/7163 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
-qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-a.64 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
-d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)65
-dans la version des protocoles du 26 octobre 200466 et du 27 mai 200867
-relatifs à l’extension de l’accord sur la libre circulation des personnes
-aux nouveaux Etats membres de la CE, son annexe II et les règlements
-nos 1408/71 et 574/7268 dans leur version adaptée;
+sociale de la Suisse ou d’un ou de plusieurs Etats de l’Union européenne et qui sont
+des ressortissants suisses ou des ressortissants de l’un des Etats de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un Etat de
+l’Union européenne, ainsi que pour les membres de la famille et les survivants de
+ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de
+l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse,
+d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la
+libre circulation des personnes (accord sur la libre circulation des personnes)63 sont
+applicables aux prestations comprises dans le champ d’application de la présente loi:
+a.
 
+le règlement (CE) no 883/200464;
+
+b.
+
+le règlement (CE) no 987/200965;
+
+c.
+
+le règlement (CEE) no 1408/7166;
+
+d.
+
+le règlement (CEE) no 574/7267.
+
+2 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité
+
+sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des
 60
 61
 
 62
 
 63
-
 64
-
 65
 66
+
 67
-68
 
 RS 831.10
-Introduit par le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
-la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon l’art. 2 ch. 14 de l’AF du 17 déc. 2004 (extension de l’ac. sur la
-libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
-d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979 994;
-FF 2004 5523 6187).
+Introduit par le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et,
+d’autre part, la CE et ses Etats membres sur la libre circulation des personnes, en vigueur
+depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’AF du 17 juin 2016 (Extension de l’Ac. sur
+la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017
+(RO 2016 5233; FF 2016 2059).
+RS 0.142.112.681
+Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004
+portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009
+fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
 Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
 membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
-version en vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.1) et la Convention AELE révisée.
-Nouvelle teneur selon l’art. 3 ch. 9 de l’AF du 13 juin 2008 (reconduction et extension de
-l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueur depuis le
-1er juin 2009 (RO 2009 2411 2420; FF 2008 1927).
-RS 0.142.112.681
-RO 2006 995
-RS 0.142.112.681.1
+version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121,
+2008 4219 4273, 2009 4831) et la convention AELE révisée.
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
 d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
-sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
-famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
-vigueur selon l’accord sur la libre circulation des personnes (RS 0.831.109.268.11) et la
-Convention AELE révisée.
+sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur
+selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273,
+2009 621 4845) et la convention AELE révisée.
 
 9
 
@@ -639,38 +676,91 @@ Convention AELE révisée.
 
 Allocations familiales
 
-b.69 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange70 dans la version de l’Accord du 21 juin 2001 amendant la
-Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
-nos 1408/71 et 574/72 dans leur version adaptée.
-2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
+ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de
+la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui
+lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier
+1960 instituant l’Association européenne de libre-échange68 (convention AELE)
+sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+a.
 
-de la Communauté européenne» figurent dans la présente loi, elles désignent les
-Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
+le règlement (CE) no 883/2004;
 
-VI.71
+b.
+
+le règlement (CE) no 987/2009;
+
+c.
+
+le règlement (CEE) no 1408/71;
+
+d.
+
+le règlement (CEE) no 574/72.
+
+3 Le Conseil fédéral adapte les renvois aux actes de l’Union européenne visés aux
+
+al. 1 et 2 chaque fois qu’une modification de l’annexe II de l’accord sur la libre
+circulation des personnes et de l’appendice 2 de l’annexe K de la convention AELE
+est adoptée.
+4 Lorsque les expressions «Etats membres de l’Union européenne», «Etats membres
+
+de la Communauté européenne», «Etats de l’Union européenne» et «Etats de la
+Communauté européenne» figurent dans la présente loi, elles désignent les Etats
+auxquels s’applique l’accord sur la libre circulation des personnes.
+
+VI.69
 
 Dispositions d’exécution et dispositions finales
 
-Art. 2472
+Art. 2470
 
 Relation avec le droit cantonal
 
 En complément de la présente loi, les cantons peuvent fixer des allocations plus
 élevées ainsi que d’autres genres d’allocations familiales; ils peuvent en outre percevoir des contributions spéciales en vue de leur financement.
-Art. 2573
+Art. 2571
 
-Application de la LAFam74 et de la LAVS75 76
+Application de la LAFam72 et de la LAVS73 74
 
-1 Si la présente loi et la LPGA77 ne règlent pas l’exécution de manière exhaustive,
+1 Si la présente loi et la LPGA75 ne règlent pas l’exécution de manière exhaustive,
+les dispositions de la LAFam et de la LAVS sont applicables par analogie.76
+68
+69
+70
 
-les dispositions de la LAFam et de la LAVS sont applicables par analogie.78
+71
+72
+73
+74
+
+75
+
+10
+
+RS 0.632.31
+Anciennement V.
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+RS 836.2
+RS 831.10
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
+RS 830.1
+
+Allocations familiales dans l’agriculture. LF
+
+836.1
+
 2 L’art. 49a LAVS s’applique par analogie au traitement de données personnelles;
 l’art. 50a LAVS, y compris ses dérogations à la LPGA, s’applique par analogie à la
 communication de données.
 3 La responsabilité pour les dommages causés par les organes de l’AVS définis à
-
 l’art. 49 LAVS est régie par l’art. 78 LPGA et par les art. 52, 70 et 71a LAVS.
+
 Art. 26
 
 Entrée en vigueur et exécution
@@ -680,30 +770,16 @@ Entrée en vigueur et exécution
 
 cation.
 
-69
-70
-71
-72
-73
-74
-75
 76
-77
-78
 
-10
+Nouvelle teneur selon le ch. 2 de l’annexe à la L du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-RS 0.632.31
-Anciennement V.
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-RS 836.2
-RS 831.10
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
-RS 830.1
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
+11
+
+836.1
+
+12
+
+Allocations familiales

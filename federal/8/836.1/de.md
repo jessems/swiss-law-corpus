@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft (FLG)"
 short: "FLG"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090601-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.1
 
 (FLG)1
-vom 20. Juni 1952 (Stand am 1. Juni 2009)
+vom 20. Juni 1952 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 3 Buchstabe b und 64bis
@@ -47,7 +47,8 @@ BBl 1999 6128).
 BBl 1952 I 206
 5
 Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
+910, 1994 V 921, 1999 4523).
 6
 SR 830.1
 
@@ -91,14 +92,16 @@ Art. 2
 
 Arten der Zulagen; Ansätze12
 
-1 Die Familienzulagen für landwirtschaftliche Arbeitnehmer umfassen eine Haushal-
+1 Die Familienzulagen für landwirtschaftliche Arbeitnehmer umfassen eine Haus-
 
-tungszulage sowie Kinder- und Ausbildungszulagen nach Artikel 3 Absatz 1
+haltungszulage sowie Kinder- und Ausbildungszulagen nach Artikel 3 Absatz 1
 FamZG13.14
 2 Die Haushaltungszulage beträgt 100 Franken im Monat.15
 
 7
+
 8
+
 9
 10
 11
@@ -110,22 +113,24 @@ FamZG13.14
 2
 
 Eingefügt durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
+910, 1994 V 921, 1999 4523).
 Eingefügt durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
+910, 1994 V 921, 1999 4523).
 SR 830.1
 SR 836.2
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 Gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980 wurden die Randtit.
 in Sachüberschriften umgewandelt (AS 1980 276 279; BBl 1979 II 769).
 SR 836.2
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1973, in Kraft seit 1. April 1975
 (AS 1974 689; BBl 1973 I 1426).
 
-In der Landwirtschaft – BG
+Familienzulagen in der Landwirtschaft. BG
 
 836.1
 
@@ -142,12 +147,10 @@ Haushaltungszulage
 
 1 Anspruch auf Haushaltungszulage haben:
 
-a.19 Arbeitnehmer, die mit ihrem Ehegatten oder mit ihren Kindern einen
-gemeinsamen Haushalt führen;
+a.19 Arbeitnehmer, die mit ihrem Ehegatten oder mit ihren Kindern einen gemeinsamen Haushalt führen;
 b.
 
-Arbeitnehmer, die in Hausgemeinschaft mit dem Arbeitgeber leben, und
-deren Ehegatte oder deren Kinder einen eigenen Haushalt führen, für dessen
+Arbeitnehmer, die in Hausgemeinschaft mit dem Arbeitgeber leben, und deren Ehegatte oder deren Kinder einen eigenen Haushalt führen, für dessen
 Kosten der Arbeitnehmer aufzukommen hat;
 
 c.
@@ -171,12 +174,10 @@ Art. 421
 
 Anspruch auf Familienzulagen
 
-Bei Arbeitskräften in Dauerstellung werden nur ganze Zulagen ausgerichtet.
-Anspruch auf Zulagen hat, wer auf einem jährlichen Erwerbseinkommen, das mindestens dem halben jährlichen Betrag der minimalen vollen Altersrente der AHV
-entspricht, AHV-Beiträge entrichtet.
-
+Bei Arbeitskräften in Dauerstellung werden nur ganze Zulagen ausgerichtet. Anspruch auf Zulagen hat, wer auf einem jährlichen Erwerbseinkommen, das mindestens dem halben jährlichen Betrag der minimalen vollen Altersrente der AHV entspricht, AHV-Beiträge entrichtet.
 16
 17
+
 18
 
 19
@@ -185,16 +186,18 @@ entspricht, AHV-Beiträge entrichtet.
 
 SR 836.2
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2; AS 2008 6255).
+in Kraft seit 1. Jan. 2009 (AS 2008 131, 2008 6255; BBl 1999 3220, 2000 4784,
+2004 6887 6941).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1983 (AS 1984 350; BBl 1983 IV 205).
 Aufgehoben durch Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-mit Wirkung seit 1. Jan. 2009 (SR 836.2).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887
+6941).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 (AS 1980 276 279; BBl 1979 II 769).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. April 1984
 (AS 1984 350 352; BBl 1983 IV 205).
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 
 3
 
@@ -206,8 +209,7 @@ Familienzulagen
 Bezahlung des ortsüblichen Lohnes
 
 Die Familienzulagen dürfen nur ausgerichtet werden, wenn der Arbeitgeber einen
-Lohn zahlt, der mindestens den ortsüblichen Ansätzen für landwirtschaftliche
-Arbeitnehmer entspricht.
+Lohn zahlt, der mindestens den ortsüblichen Ansätzen für landwirtschaftliche Arbeitnehmer entspricht.
 
 2. Familienzulagen für selbstständigerwerbende Landwirte23
 Art. 524
@@ -248,13 +250,14 @@ schulden, verrechnet werden.
 24
 25
 26
+
 27
 28
 
 4
 
 Eingefügt durch Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 Ausdruck gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2008 323 324; BBl 2006 6337). Diese Änderung ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -262,11 +265,12 @@ Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
 Fassung gemäss Anhang Ziff. 114 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2; AS 2008 6255).
+in Kraft seit 1. Jan. 2009 (AS 2008 131, 2008 6255; BBl 1999 3220, 2000 4784,
+2004 6887 6941).
 SR 836.2
 SR 831.10
 
-In der Landwirtschaft – BG
+Familienzulagen in der Landwirtschaft. BG
 
 836.1
 
@@ -275,11 +279,9 @@ Art. 929
 
 Kinder- und Ausbildungszulagen
 
-1 Zum
+1 Zum Bezug von Kinder- und Ausbildungszulagen nach Artikel 3 Absatz 1 Fa-
 
-Bezug von Kinder- und Ausbildungszulagen nach Artikel 3 Absatz 1
-FamZG30 berechtigen Kinder nach dessen Artikel 4 Absatz 1.
-
+mZG30 berechtigen Kinder nach dessen Artikel 4 Absatz 1.
 2 Die folgenden Bestimmungen des FamZG mit ihren Abweichungen vom ATSG31
 gelten sinngemäss:
 
@@ -333,19 +335,19 @@ Familienzulagen.36
 36
 
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 SR 836.2
 SR 830.1
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 (AS 1980 276 279; BBl 1979 II 769).
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2008 323 324; BBl 2006 6337).
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 
 5
 
@@ -393,10 +395,13 @@ sinngemäss anwendbar.
 37
 38
 39
+
 40
 41
 42
+
 43
+
 44
 
 6
@@ -405,16 +410,19 @@ SR 220
 Eingefügt durch Anhang Ziff. 4 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
 Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
+des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921,
+1999 4523).
 SR 831.10
 SR 830.1
 Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
+910, 1994 V 921, 1999 4523).
 Aufgehoben durch Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-mit Wirkung seit 1. Jan. 2009 (SR 836.2).
+mit Wirkung seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887
+6941).
 SR 831.10
 
-In der Landwirtschaft – BG
+Familienzulagen in der Landwirtschaft. BG
 
 Art. 16
 
@@ -457,24 +465,30 @@ Gemeinden zur Beitragsleistung heranziehen.
 
 45
 46
+
 47
 48
 49
 50
+
 51
 52
 
 SR 831.10
 Aufgehoben durch Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts (SR 830.1).
+des Sozialversicherungsrechts (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999
+4523).
 SR 831.10
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1979, in Kraft seit 1. April 1980
 (AS 1980 276 279; BBl 1979 II 769).
 SR 830.1
 Fassung gemäss Anhang Ziff. 4 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Fassung gemäss Ziff. I des BG vom 20. Dez. 1957 (AS 1958 183; BBl 1957 I 1019).
-Fassung gemäss Ziff. I des BG vom 20. Dez. 1957 (AS 1958 183; BBl 1957 I 1019).
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
+910, 1994 V 921, 1999 4523).
+Fassung gemäss Ziff. I des BG vom 20. Dez. 1957, in Kraft seit 1. Jan. 1958
+(AS 1958 183; BBl 1957 I 1019).
+Fassung gemäss Ziff. I des BG vom 20. Dez. 1957, in Kraft seit 1. Jan. 1958
+(AS 1958 183; BBl 1957 I 1019).
 
 7
 
@@ -530,6 +544,7 @@ hat. Artikel 85bis Absätze 2 und 3 AHVG59 gilt sinngemäss.60
 56
 
 57
+
 58
 59
 60
@@ -544,13 +559,14 @@ seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Fassung gemäss Ziff. II 27 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Fassung gemäss Anhang Ziff. 15 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
-des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185
+910, 1994 V 921, 1999 4523).
 SR 830.1
 SR 831.10
 Fassung gemäss Anhang Ziff. 114 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-In der Landwirtschaft – BG
+Familienzulagen in der Landwirtschaft. BG
 
 Art. 23
 
@@ -563,15 +579,15 @@ Bestimmungen umschriebenen Weise die Vorschriften dieses Gesetzes verletzen.
 
 V.62 Verhältnis zum europäischen Recht
 Art. 23a63
-1 Für die in Artikel 2 der Verordnung Nr. 1408/7164 bezeichneten Personen und in
+1 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
 
-Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
-im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
-a.65 das Abkommen vom 21. Juni 199966 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200467 und vom
-27. Mai 200868 über die Ausdehnung des Freizügigkeitsabkommens auf
-die neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
-Nr. 1408/71 und Nr. 574/7269 in ihrer angepassten Fassung;
+Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die
+Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge
+oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie
+auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die
+Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom
+21. Juni 199964 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
 61
 62
@@ -579,43 +595,50 @@ Nr. 1408/71 und Nr. 574/7269 in ihrer angepassten Fassung;
 63
 
 64
-
 65
 
 66
+
 67
+
 68
-69
+
+a.
+
+Verordnung (EG) Nr. 883/200465;
+
+b.
+
+Verordnung (EG) Nr. 987/200966;
+
+c.
+
+Verordnung (EWG) Nr. 1408/7167;
+
+d.
+
+Verordnung (EWG) Nr. 574/7268.
 
 SR 831.10
 Eingefügt durch Ziff. I 11 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
 andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
 BBl 1999 6128).
-Fassung gemäss Art. 2 Ziff. 14 des BB vom 17. Dez. 2004 über die Genehmigung und
-Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
-EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
-EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
-flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
-(AS 2006 979 994; BBl 2004 5891 6565).
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
-Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
-gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des
-revidierten EFTA-Übereinkommens.
-Fassung gemäss Art. 3 Ziff. 9 des BB vom 13. Juni 2008 über die Genehmigung der
-Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der
-Europäischen Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und
-die Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf
-Bulgarien und Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411 2420;
-BBl 2008 2135).
+Fassung gemäss Anhang Ziff. 9 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233;
+BBl 2016 2223).
 SR 0.142.112.681
-AS 2006 995
-SR 0.142.112.681.1
+Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom
+29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit
+(SR 0.831.109.268.1).
+Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom
+16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit
+(SR 0.831.109.268.11).
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
+Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw.
+des revidierten EFTA-Übereinkommens.
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
-Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
-Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTAÜbereinkommens.
 
 9
 
@@ -623,30 +646,74 @@ Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigk
 
 Familienzulagen
 
-b.70 das Übereinkommen vom 4. Januar 196071 zur Errichtung der Europäischen
-Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
-zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
-Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
-angepassten Fassung.
-2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
+2 In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der
 
-päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
-das in Absatz 1 Buchstabe a genannte Abkommen gilt.
+Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als
+Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands,
+Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und
+Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des
+vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 196069 zur
+Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+a.
 
-VI.72 Ausführungs- und Schlussbestimmungen73
-Art. 2474
+Verordnung (EG) Nr. 883/2004;
+
+b.
+
+Verordnung (EG) Nr. 987/2009;
+
+c.
+
+Verordnung (EWG) Nr. 1408/71;
+
+d.
+
+Verordnung (EWG) Nr. 574/72.
+
+3 Der Bundesrat passt die Verweise auf die in den Absätzen 1 und 2 aufgeführten
+
+Rechtsakte der Europäischen Union jeweils an, wenn eine Anpassung des Anhangs II des Freizügigkeitsabkommens und der Anlage 2 zu Anhang K des EFTAÜbereinkommens beschlossen wurde.
+4 Die Ausdrücke «Mitgliedstaaten der Europäischen Union», «Mitgliedstaaten der
+
+Europäischen Gemeinschaft», «Staaten der Europäischen Union» und «Staaten der
+Europäischen Gemeinschaft» im vorliegenden Gesetz bezeichnen die Staaten, für die
+das Freizügigkeitsabkommen gilt.
+
+VI.70 Ausführungs- und Schlussbestimmungen71
+Art. 2472
 
 Verhältnis zum kantonalen Recht
 
 Die Kantone können in Ergänzung zu diesem Gesetz höhere und andere Zulagen
 festsetzen und zu deren Finanzierung besondere Beiträge erheben.
-Art. 2575
 
-Anwendbarkeit des FamZG76 und des AHVG77 78
+69
+70
+71
 
-1 Soweit dieses Gesetz und das ATSG79 den Vollzug nicht abschliessend regeln,
+72
 
-gelten die Bestimmungen des FamZG und des AHVG sinngemäss.80
+10
+
+SR 0.632.31
+Ursprünglich V. Abschn.
+Fassung gemäss Ziff. I 10 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
+die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
+in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
+Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+
+Familienzulagen in der Landwirtschaft. BG
+
+Art. 2573
+
+836.1
+
+Anwendbarkeit des FamZG74 und des AHVG75 76
+
+1 Soweit dieses Gesetz und das ATSG77 den Vollzug nicht abschliessend regeln,
+
+gelten die Bestimmungen des FamZG und des AHVG sinngemäss.78
 2 Für das Bearbeiten von Personendaten gilt sinngemäss Artikel 49a AHVG, für die
 
 Datenbekanntgabe gilt Artikel 50a AHVG mit den Abweichungen vom ATSG.
@@ -662,35 +729,27 @@ Inkrafttreten und Vollzug
 
 Bundesrat wird mit dem Vollzug beauftragt; er erlässt die Ausführungsbestimmungen.
 
-70
-71
-72
 73
-
 74
 75
 76
 77
 78
-79
-80
 
-10
-
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-SR 0.632.31
-Ursprünglich V. Abschn.
-Fassung gemäss Ziff. I 10 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
-Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453 3471; BBl 2002 803).
 SR 836.2
 SR 831.10
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
 SR 830.1
 Fassung gemäss Anhang Ziff. 2 des Familienzulagengesetzes vom 24. März 2006,
-in Kraft seit 1. Jan. 2009 (SR 836.2).
+in Kraft seit 1. Jan. 2009 (AS 2008 131; BBl 1999 3220, 2000 4784, 2004 6887 6941).
+
+11
+
+836.1
+
+12
+
+Familienzulagen
