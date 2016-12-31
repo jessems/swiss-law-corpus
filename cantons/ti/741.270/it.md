@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "741.270"
 title: "Decreto esecutivo concernente l’attuazione di un a politica energetica integrata attraverso un programma di incentivi per l’ impiego parsimonioso e razionale dell’energia (efficienza energetica), la produzione e l’utilizzazione di energia da fonti indigene rinnovabili e la distribuzione di energia termica tramite reti di teleriscaldamento, nonché attraverso il sostegno e la promozione della formazione, della postformazione e della consulenza nel settore dell’energia"
 lang: "it"
-version: "2016-05-02"
-source: "https://www.lexfind.ch/tolv/128881/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/128886/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22958"
 format: "pdf"
 ---
@@ -34,65 +34,78 @@ consulenza nel settore dell’energia;
 il decreto legislativo del 25 gennaio 2016 concernente l’approvazione della seconda tranche
 di 30 milioni di franchi del credito quadro complessivo di 65 milioni per il periodo 2011-2020;
 –
+il decreto legislativo del 12 dicembre 2016 concernente l’aumento di fr. 40’000’000.–, per un
+totale complessivo di fr. 70’000’000.– per il periodo 2016-2020, del credito quadro approvato
+con il decreto legislativo del 25 gennaio 2016 concernente l’approvazione della seconda
+tranche di fr. 30’000’000.– del credito quadro complessivo, per il periodo 2011-2020, di fr.
+65’000’000.–;
+–
 la legge cantonale sull’energia (Len) dell’8 febbraio 1994;
 –
 la legge edilizia cantonale del 13 marzo 1991;
 –
-la legge federale sulla riduzione delle emissioni di CO 2 (Legge sul CO2) del 23 dicembre
+la legge federale sulla riduzione delle emissioni di CO2 (Legge sul CO2) del 23 dicembre
+1
 2011;
 decreta:
 Capitolo primo
 Generalità
 Scopo
+2
 Art. 1
 Il presente decreto regola le condizioni e le modalità per la concessione degli incentivi
-cantonali per la promozione dell’impiego parsimonioso e razionale dell’energia, la produzione e
-l’utilizzazione di energia da fonti indigene rinnovabili, la distribuzione di energia termica tramite reti
-di teleriscaldamento e per il sostegno alle politiche energetiche degli enti locali e fissa il credito allo
-scopo destinato per il periodo 2016-2020.
+cantonali per l’impiego parsimonioso e razionale dell’energia (efficienza energetica), la produzione
+e l’utilizzazione di energia da fonti indigene rinnovabili e la distribuzione di energia termica tramite
+reti di teleriscaldamento, nonché attraverso il sostegno e la promozione della formazione, della
+postformazione e della consulenza nel settore dell’energia e fissa il credito allo scopo destinato
+per il periodo 2016-2020.
 Ripartizione del credito quadro
+3
 Art. 2
 Per l’incentivazione dei provvedimenti di cui all’art. 1 l’importo disponibile è fissato a fr.
-28’000’000.– ed è così ripartito:
+68’000’000.– ed è così ripartito:
 Efficienza energetica
+54.5
 – Risanamento edifici
+50.5
 – Nuovi edifici con standard Minergie-P o Minergie-A
-– Processi industriali, commercio e servizi
-
-14.5
-10.5
 3.5
+– Processi industriali, commercio e servizi
 0.5
-
 Produzione di energia termica da fonti rinnovabili
+9
+
+1
+
+Ingresso modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+Art. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+3
+Art. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+2
+
 – Energia solare termica (senza risanamento dell’involucro)
 – Energia legno
 – Energia biomassa vegetale
 – Pompe di calore di grande potenza
 – Conversione da riscaldamento elettrico o alimentato con olio
 combustibile
-
-9
-2
-4
-0.5
-0.5
-2
-
 Distribuzione di energia termica
 – Reti di teleriscaldamento
-
-4
-4
-
-Informazione, sensibilizzazione, formazione, postformazione e
-consulenza
+Informazione, sensibilizzazione, formazione,
+postformazione e consulenza
 – Provvedimenti indiretti della politica energetica comunale
 Totale
 
+2
+4
 0.5
 0.5
-28
+2
+4
+4
+0.5
+0.5
+68
 
 Capitolo secondo
 Autorità competenti e procedura
@@ -121,73 +134,133 @@ informazioni supplementari su un determinato impianto, edificio o rapporto.
 Capitolo terzo
 Condizioni e ammontare degli incentivi
 Condizioni generali
+4
 1La concessione o il versamento degli incentivi sono negati qualora i lavori di
 Art. 5
 realizzazione delle opere siano iniziati prima dell’emanazione della decisione di incentivo. Fanno
 eccezione i casi espressamente autorizzati dalla SPAAS o, per gli impianti di cui all’art. 9, dalla
 SF. L’autorizzazione preventiva non conferisce, comunque, diritto alla concessione dell’incentivo.
-2Salvo diversa disposizione del presente decreto, il diritto all’incentivo decade se entro dodici mesi
-dalla data della decisione di incentivo i lavori o i provvedimenti incentivati non sono stati realizzati
-e la loro conclusione confermata alla SPAAS tramite l’apposito formulario di dichiarazione
-d’esecuzione, debitamente compilato e corredato della documentazione richiesta.
-3A seguito di una motivata richiesta, la SPAAS o la SF può prorogare il termine di decadenza
-dell’incentivo.
-4Gli incentivi previsti agli art. 6, 7, 10, 11, 12, 13, 14 cpv. 3 possono essere concessi soltanto se
-gli interventi e le opere da incentivare sono al beneficio di una licenza edilizia cresciuta in
+2…
+3A seguito di una motivata richiesta, la SPAAS o la SF può prorogare i termini di decadenza
+indicati negli articoli seguenti.
+4Gli incentivi previsti agli art. 6a, 6b, 7, 10, 11, 12, 13, 14 cpv. 3 possono essere concessi soltanto
+se gli interventi e le opere da incentivare sono al beneficio di una licenza edilizia cresciuta in
 giudicato o dell’autorizzazione comunale nel caso di annuncio per l’art. 10. Quest’ultima deve
 essere allegata alla domanda di incentivo, pena l’irricevibilità della stessa.
 5Il versamento dell’incentivo, sempre che siano confermate le condizioni che hanno portato alla
 decisione di concessione dello stesso, è esigibile dal momento in cui l’esecuzione dei
 provvedimenti incentivati è confermata alla SPAAS o alla SF tramite l’apposito formulario di
-dichiarazione d’esecuzione, debitamente compilato e corredato dalla documentazione richiesta.
-Per gli incentivi di cui agli art. 9 e 14 la SPAAS e la SF possono autorizzare il versamento di
-acconti sino a concorrenza dell’80% dell’importo di incentivo concesso.
+dichiarazione di fine lavori, debitamente compilato e corredato dalla documentazione richiesta. Per
+gli incentivi di cui agli art. 9 e 14 la SPAAS e la SF possono autorizzare il versamento di acconti
+sino a concorrenza dell’80% dell’importo di incentivo concesso.
+
+4
+
+Art. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+
 6Ogni beneficiario, persona fisica o giuridica, può ricevere complessivamente, cumulando gli
-incentivi e i contributi previsti nel presente decreto, esclusi quelli di cui agli art. 9 e 14, al massimo
-un importo di fr. 400’000.–.
+
+incentivi e i contributi previsti nel presente decreto, esclusi quelli di cui agli art. 6a, 9 e 14, al
+massimo un importo di fr. 400’000.–.
 7Oggetti che hanno come unico proprietario la Confederazione o il Cantone non possono
 accedere agli incentivi del presente decreto.
-
+8Per l’ottenimento degli incentivi di cui al presente decreto deve essere raggiunto un ammontare
+minimo di fr. 2’000.– per ogni richiesta.
+9Una lista d’attesa può essere introdotta qualora sulla base delle decisioni di concessione la
+disponibilità finanziaria non fosse sufficiente.
 Risanamento energetico degli edifici
-(incentivi complementari al Programma Edifici)
-1Per risanamenti di edifici che beneficiano degli incentivi finanziari previsti dal
+5
+1Edifici esistenti soggetti ad un miglioramento dell’isolamento termico sono al beneficio
 Art. 6
-Programma nazionale di risanamento degli edifici (in seguito Programma Edifici) sono accordati i
-seguenti incentivi, ritenuto un massimo di fr. 100’000.–:
-a) un incentivo pari al 80% della sovvenzione federale del Programma Edifici accordata, se
-l’edificio raggiunge almeno la classe C alla voce «efficienza energetica dell’involucro» del
-Certificato Energetico Cantonale degli Edifici (CECE) Plus;
-b) un incentivo pari al 100% della sovvenzione federale del Programma Edifici accordata, se
-l’edificio raggiunge almeno la classe CB (efficienza energetica dell’involucro ed efficienza
-energetica globale) del CECE Plus;
-c) un incentivo pari al 140% della sovvenzione federale del Programma Edifici accordata, se
-l’edificio raggiunge almeno la classe BB (efficienza energetica dell’involucro ed efficienza
-energetica globale) del CECE Plus;
-d) un incentivo pari al 160% della sovvenzione federale del Programma Edifici accordata, se
-l’edificio raggiunge almeno la classe AB (efficienza energetica dell’involucro ed efficienza
-energetica globale) del CECE Plus.
-2Per risanamenti di edifici certificati con lo standard Minergie sono accordati i seguenti incentivi,
-ritenuto un massimo di fr. 200’000.–:
-a) un incentivo pari al 220% della sovvenzione federale del Programma Edifici accordata, se
-l’edificio raggiunge lo standard Minergie o Minergie-A;
-b) un incentivo pari al 260% della sovvenzione federale del Programma Edifici accordata, se
-l’edificio raggiunge lo standard Minergie-P;
-c) per il raggiungimento di una delle certificazioni Minergie combinata con una certificazione
-Minergie-Eco, è accordato un ulteriore incentivo forfetario di fr. 10’000.–.
-3Gli incentivi di cui al cpv. 1 non possono essere cumulati con quelli al cpv. 2.
+degli incentivi di cui all’art. 6a. Ulteriori incentivi sono concessi per il raggiungimento di uno
+standard energetico in accordo all’art. 6b.
+2Per edifici esistenti si intende costruiti prima del 2000; fa stato la data di rilascio della licenza
+edilizia.
+3Sono al beneficio degli incentivi di cui agli art. 6a e 6b solo gli edifici già soggetti a riscaldamento.
+4Gli edifici soggetti all’esenzione dalla tassa sul CO2 non possono beneficiare degli incentivi di cui
+agli art. 6a e 6b.
+Risanamento energetico degli edifici 6
+Risanamento Base
+7
+1Per miglioramenti dell’isolamento termico di edifici esistenti è accordato un incentivo
+Art. 6a
+pari a 40 fr/m2 per i singoli elementi costruttivi seguenti:
+a) tetto, a condizione di raggiungere un coefficiente U ≤ 0.20 W/m2K;
+b) pareti verso l’esterno (facciate) e/o muri verso terra interrati fino a 2 metri, a condizione di
+raggiungere un coefficiente U ≤ 0.20 W/m2K. Se interrati oltre i 2 metri deve essere raggiunto
+un coefficiente U ≤ 0.25 W/m2K;
+c) pavimenti verso l’esterno (intradosso) e/o pavimenti verso terra interrati fino a 2 metri, a
+condizione di raggiungere un coefficiente U ≤ 0.20 W/m2K. Se interrati oltre i 2 metri deve
+essere raggiunto un coefficiente U ≤ 0.25 W/m2K;
+d) lucernari e/o finestre, a condizione di raggiungere un coefficiente Uvetro ≤ 0.70 W/m2K e che
+l’involucro circostante sia risanato termicamente conformemente ai punti a) per i lucernari e b)
+per le finestre.
+2Le singole richieste di cui al cpv. 1 soggette ad incentivi a partire da fr. 10’000.– devono essere
+corredate da un rapporto di consulenza CECE Plus.
+3In linea di principio, tutti i lavori possono essere eseguiti per conto proprio. La prestazione propria
+2
+non può essere rivendicata e vengono pertanto riconosciuti tutti i m fino all’importo massimo dei
+costi dei materiali.
+4Per l’allestimento della richiesta di incentivo di cui al presente articolo fanno stato le indicazioni
+contenute nelle «Linee guida al Risanamento Base», ottenibili dal sito internet www.ti.ch/incentivi.
+5Gli incentivi di cui al presente articolo non sono cumulabili con gli incentivi ottenuti in ambito del
+Programma Edifici federale.
+6Il diritto all’incentivo decade se entro 24 mesi dalla data della decisione di incentivo i lavori non
+sono stati realizzati e la loro conclusione confermata alla SPAAS tramite l’apposito formulario di
+dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
+Risanamento energetico degli edifici Edifici certificati
+8
+1Per risanamenti di edifici che beneficiano degli incentivi di cui all’art. 6a (in seguito
+Art. 6b
+Risanamento Base) sono accordati i seguenti incentivi, ritenuto un massimo di fr. 100’000.–:
+a) un incentivo pari all’80% del Risanamento Base, se l’edificio raggiunge almeno la classe C
+alla voce «efficienza energetica dell’involucro» del rapporto di consulenza CECE Plus;
+b) un incentivo pari al 100% del Risanamento Base, se l’edificio raggiunge almeno la classe CB
+(efficienza energetica dell’involucro ed efficienza energetica globale) del rapporto di
+consulenza CECE Plus;
+5
+
+Art. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+Nota marginale modificata dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+7
+Art. introdotto dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+8
+Art. introdotto dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+6
+
+un incentivo pari al 140% del Risanamento Base, se l’edificio raggiunge almeno la classe BB
+(efficienza energetica dell’involucro ed efficienza energetica globale) del rapporto di
+consulenza CECE Plus;
+d) un incentivo pari al 160% del Risanamento Base, se l’edificio raggiunge almeno la classe AB
+(efficienza energetica dell’involucro ed efficienza energetica globale) del rapporto di
+consulenza CECE Plus.
+2Per risanamenti di edifici che beneficiano del Risanamento Base sono accordati i seguenti
+incentivi, ritenuto un massimo di fr. 200’000.–:
+a) un incentivo pari al 220% del Risanamento Base, se l’edificio ottiene la certificazione Minergie
+o Minergie-A;
+b) un incentivo pari al 260% del Risanamento Base, se l’edificio ottiene la certificazione
+Minergie-P;
+c) un ulteriore incentivo forfetario di fr. 10’000.– per l’ottenimento del complemento MinergieEco.
+3Gli incentivi di cui al cpv. 1 non possono essere cumulati con quelli di cui al cpv. 2.
 4Il rapporto di consulenza CECE Plus per gli incentivi di cui al cpv. 1 rispettivamente la
 certificazione provvisoria Minergie per gli incentivi di cui al cpv. 2 devono essere allestiti e
 presentati prima dell’inizio dei lavori di risanamento.
 5La concessione degli incentivi di cui al cpv. 1 relativi ad edifici che non possono essere certificati
-secondo il CECE Plus, ma che presentano miglioramenti attestati dell’efficienza energetica e
+secondo il CECE, ma che presentano miglioramenti attestati dell’efficienza energetica e
 dell’involucro analoghe a quest’ultimo, sarà valutata caso per caso dalla SPAAS.
 6Edifici provvisti di un rapporto di consulenza CECE Plus rispettivamente di un certificato Minergie
 per i quali è già stato versato un incentivo cantonale tramite il presente o precedenti crediti quadro
 non sono incentivabili ai sensi del presente decreto.
-7Il diritto all’incentivo decade se entro 24 mesi dalla data della decisione di incentivo i lavori non
+7Nel caso siano già stati ottenuti degli incentivi in ambito del Programma Edifici federale, questi
+possono essere ritenuti validi al pari del Risanamento Base per l’ottenimento degli incentivi di cui
+ai cpv. 1 e 2.
+8Il diritto all’incentivo decade se entro 24 mesi dalla data della decisione di incentivo i lavori non
 sono stati realizzati e la loro conclusione confermata alla SPAAS tramite l’apposito formulario di
-dichiarazione d’esecuzione, debitamente compilato e corredato della documentazione richiesta.
+dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
+c)
+
 Nuovi edifici con standard Minergie-P o Minergie-A
+9
 1Per la realizzazione di nuovi edifici certificati con lo standard Minergie-P o Minergie-A,
 Art. 7
 sono accordati i seguenti incentivi, ritenuto un importo complessivo massimo di fr. 200’000.–:
@@ -195,8 +268,8 @@ sono accordati i seguenti incentivi, ritenuto un importo complessivo massimo di 
 Minergie-A: fr. 50.–/mq di AE (superficie di riferimento energetico);
 –
 Minergie-P: fr. 100.–/mq di AE.
-2Per il raggiungimento di una delle certificazioni Minergie di cui al cpv. 1 combinata con una
-certificazione Minergie-Eco è accordato un ulteriore incentivo di fr. 20.–/mq di AE.
+2Per l’ottenimento del complemento Minergie-Eco ad una delle certificazioni Minergie di cui al cpv.
+1 è accordato un ulteriore incentivo di fr. 20.-/m² di AE.
 3La certificazione provvisoria Minergie per gli incentivi di cui ai cpv. 1 e 2 deve essere allestita e
 presentata prima dell’inizio dei lavori.
 4Edifici nuovi provvisti di un certificato Minergie per i quali è già stato versato un incentivo
@@ -204,13 +277,12 @@ cantonale tramite precedenti crediti quadro non sono incentivabili ai sensi del 
 Sono esclusi gli ampliamenti della superficie di riferimento energetico.
 5Il diritto all’incentivo decade se entro 24 mesi dalla data della decisione di incentivo i lavori non
 sono stati realizzati e la loro conclusione confermata alla SPAAS tramite il formulario di
-dichiarazione d’esecuzione debitamente compilato e corredato della documentazione richiesta.
-
+dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
 Processi industriali, commercio e servizi
 1Per la realizzazione di studi di analisi energetica di grandi consumatori e piccoleArt. 8
-medie imprese può essere accordato il seguente incentivo:
-–
-50% del costo di studi di analisi energetica min. fr. 2’000.– max. fr. 10’000.–.
+medie imprese può essere accordato un incentivo pari al 50% del costo dello studio, ritenuto un
+10
+importo massimo di fr. 10’000.-.
 2La SPAAS può rifiutare l’incentivo a dipendenza della pertinenza e della qualità del rapporto.
 3In alternativa all’incentivo per lo studio possono essere riconosciuti, fino ad un massimo di
 fr.10’000.–, i seguenti costi:
@@ -220,7 +292,13 @@ tassa del primo anno di adesione all’Agenzia dell’energia per l’economia (
 tassa del primo anno di adesione a Cleantech Agentur Schweiz (act);
 –
 analisi energetica sulle potenzialità di riduzione di CO 2 alla base della convenzione con
-l’UFAM per il rimborso della tassa sul CO2;
+l’UFAM per il rimborso della tassa sul CO 2;
+9
+10
+
+Art. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+Cpv. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+
 –
 l’ammontare del primo anno di prestazioni fornite da energo;
 –
@@ -233,7 +311,7 @@ stato versato un incentivo cantonale tramite il presente o precedenti crediti qu
 Impianti a legna
 1Per la realizzazione di impianti a legna con potenza termica nominale minima di 200
 Art. 9
-kW th è accordato un incentivo se sono soddisfatte le seguenti condizioni:
+kWth è accordato un incentivo se sono soddisfatte le seguenti condizioni:
 –
 l’impianto è dotato di filtro per l’abbattimento di polveri sottili;
 –
@@ -246,10 +324,11 @@ essere
 conforme
 alle
 direttive
-«QM-Holzheiwerke»
+«QM-Holzheizwerke»
 (www.qmholzheizwerke.ch);
 –
 il combustibile è di provenienza indigena, vale a dire di produzione ticinese conformemente
+11
 all’art. 28 della legge cantonale sulle foreste (LCFo) (escluso il pellets).
 2L’incentivo corrisponde a fr. 25.–/mq di superficie di riferimento energetico AE ritenuto un
 massimo pari al 40% dell’investimento riconosciuto.
@@ -262,8 +341,9 @@ modo saltuario o adibite per la maggior parte ad imprese della lavorazione del l
 falegnamerie, carpenterie, imprese forestali ecc.).
 6Il diritto all’incentivo decade se entro 18 mesi dalla data della decisione di incentivo non vengono
 deliberati i lavori dell’impianto.
+12
+
 Impianti solari termici
-(senza risanamento dell’involucro)
 1Per la realizzazione su edifici già esistenti di impianti solari termici, repertoriati su
 Art. 10
 www.listacollettori.ch e che dispongono della garanzia di prestazione validata (GPV) di
@@ -273,7 +353,11 @@ viene concesso unicamente per impianti con potenza termica nominale di almeno 2 
 edilizia.
 3Gli impianti la cui potenza termica nominale supera i 20 kW th devono essere dotati di un sistema
 di sorveglianza attiva secondo le prescrizioni di Swissolar.
-4L’incentivo non può essere cumulato con gli incentivi di cui all’art. 6.
+4L’incentivo non può essere cumulato con gli incentivi di cui all’art. 6b. 13
+5Il diritto all’incentivo decade se entro 12 mesi dalla data della decisione di incentivo i lavori non
+sono stati realizzati e la loro conclusione confermata alla SPAAS tramite il formulario di
+14
+dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
 Impianti per lo sfruttamento della biomassa vegetale
 1Per la realizzazione di impianti per lo sfruttamento energetico della biomassa vegetale
 Art. 11
@@ -284,13 +368,23 @@ l’impianto tratta almeno 1’000 tonnellate di biomassa all’anno;
 l’impianto è conforme al Piano di gestione dei rifiuti (PGR).
 2L’ammontare dell’incentivo è determinato in funzione dell’efficienza energetica e ambientale della
 soluzione proposta, ritenuto un importo massimo di fr. 100’000.–.
-
 3Il diritto all’incentivo decade se entro 24 mesi dalla data della decisione di incentivo i lavori non
-
 sono stati realizzati e la loro conclusione confermata alla SPAAS tramite il formulario di
-dichiarazione d’esecuzione dell’impianto debitamente compilato e corredato della documentazione
-richiesta.
+15
+dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
 Pompe di calore di grande potenza
+11
+
+Cpv. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+Nota marginale modificata dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+13
+Cpv. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+14
+Cpv. introdotto dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+15
+Cpv. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+12
+
 1Per la realizzazione di impianti per la produzione di energia termica attraverso lo
 Art. 12
 sfruttamento del calore ambiente (pompa di calore) è accordato un incentivo di fr. 50’000.– + fr.
@@ -301,28 +395,36 @@ la potenza termica nominale dell’impianto è di almeno 200 kW th;
 l’impianto alimenta una rete di teleriscaldamento.
 2Il diritto all’incentivo decade se entro 24 mesi dalla data della decisione di incentivo i lavori non
 sono stati realizzati e la loro conclusione confermata alla SPAAS tramite il formulario di
-dichiarazione d’esecuzione dell’impianto debitamente compilato e corredato della documentazione
-richiesta.
+16
+dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta .
+
 Conversione di impianti di riscaldamento
-elettrici diretti o alimentati con olio
-combustibile (senza risanamento dell’involucro)
-1Per la conversione di impianti di riscaldamento elettrici diretti o alimentati con olio
+17
+elettrici diretti o alimentati con olio combustibile
+18
+1
 Art. 13
-combustibile a uso principale in impianti a energie rinnovabili è accordato un incentivo se la
-sostituzione avviene con una pompa di calore (aria-acqua, acqua-acqua, salamoia-acqua) o con
-l’allacciamento dell’edificio a una rete di teleriscaldamento:
+Per la conversione di impianti di riscaldamento elettrici diretti o alimentati con olio
+combustibile a uso principale sono accordati i seguenti incentivi se la sostituzione avviene con una
+pompa di calore (aria-acqua, acqua-acqua, salamoia-acqua) o con l’allacciamento dell’edificio a
+una rete di teleriscaldamento:
 –
-pompa di calore aria/acqua:
-fr. 2’500.– + fr. 100.–/kW th, massimo fr. 5’000.–;
+pompa di calore aria/acqua: fr. 2’500.– + fr. 100.–/kWth, massimo fr. 5’000.–;
 –
-pompa di calore acqua/acqua:
-fr. 3’500.– + fr. 175.–/kW th, massimo fr. 7’500.–;
+pompa di calore acqua/acqua: fr. 3’500.– + fr. 175.–/kWth, massimo fr. 7’500.–;
 –
-pompa di calore salamoia/acqua: fr. 3’500.– + fr. 175.–/kW th, massimo fr. 7’500.–;
+pompa di calore salamoia/acqua: fr. 3’500.– + fr. 175.–/kWth, massimo fr. 7’500.–;
 –
 teleriscaldamento:
-potenza allacciata fino a 500 kW th: fr. 7’000.– + fr. 50.–/kW th;
-potenza allacciata da 500 kW th: fr. 22’000.– + fr. 20.–/kW th, massimo fr. 60’000.–.
+potenza allacciata fino a 500 kWth: fr. 7’000.– + fr. 50.–/kWth;
+potenza allacciata da 500 kWth: fr. 22’000.– + fr. 20.–/kWth, massimo fr. 60’000.–.
+1bisPer l’allacciamento dell’edificio a una rete di teleriscaldamento a basse temperature per la
+quale è richiesta l’installazione di una pompa di calore sono accordati i seguenti incentivi, non
+cumulabili con gli incentivi di cui al cpv. 1:
+–
+potenza allacciata fino a 500 kWth: fr. 13’000.– + fr. 50.–/kWth;
+–
+potenza allacciata da 500 kWth: fr. 28’000.– + fr. 20.–/kWth, massimo fr. 66’000.-.
 2Le pompe di calore con potenze fino a 100 kW th devono essere munite del «modulo di sistema
 per pompe di calore (PdC-modulo di sistema)» oppure del «marchio di qualità internazionale
 dell’Associazione professionale svizzera delle pompe di calore APP». Per le sonde geotermiche le
@@ -331,9 +433,13 @@ sonde geotermiche».
 3Qualora la conversione implicasse l’installazione, per la prima volta, di un sistema idraulico per la
 distribuzione del calore all’interno dell’edificio è concesso un ulteriore bonus di fr. 2’500.– + fr.
 100.–/kW th fino ad un massimo di fr. 5’000.–.
-4L’incentivo di cui al cpv. 1 non può essere cumulato con l’incentivo di cui all’art. 6 e all’art. 14 cpv.
-3.
+4Gli incentivi di cui al presente articolo non possono essere cumulati con gli incentivi di cui agli art.
+6b e 14.
+5Il diritto all’incentivo decade se entro 12 mesi dalla data della decisione di incentivo i lavori non
+sono stati realizzati e la loro conclusione confermata alla SPAAS tramite il formulario di
+dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
 Reti di teleriscaldamento
+19
 1Per la realizzazione di reti di teleriscaldamento è concesso un incentivo massimo del
 Art. 14
 20% dei costi d’investimento riconosciuti, su base di un progetto definitivo valutato e approvato
@@ -349,12 +455,31 @@ incentivi:
 potenza allacciata fino a 500 kW th fr. 7’000.– + fr. 50.–/kW th;
 –
 potenza allacciata da 500 kW th fr. 22’000.– + fr. 20.–/kW th, massimo fr. 60’000.–.
-4L’incentivo di cui al cpv. 3 non è cumulabile con quello di cui all’art. 6 e all’art. 13 cpv. 1.
-5Per l’incentivo di cui al cpv. 1 il diritto all’incentivo decade se entro 18 mesi dalla data della
-decisione di incentivo i lavori non sono stati iniziati e se entro 36 mesi non sono stati terminati. La
-conclusione dei lavori deve essere confermata alla SPAAS tramite il formulario di dichiarazione
-d’esecuzione dell’impianto debitamente compilato e corredato della documentazione richiesta.
 
+16
+
+Cpv. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+Nota marginale modificata dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+18
+Art. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+19
+Art. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
+17
+
+3bisPer l’allacciamento dell’edificio a una rete di teleriscaldamento a basse temperature per la
+
+quale è richiesta l’installazione di una pompa di calore sono accordati i seguenti incentivi, non
+cumulabili con gli incentivi di cui al cpv. 3:
+–
+potenza allacciata fino a 500 kWth: fr. 13’000.– + fr. 50.–/kWth;
+–
+potenza allacciata da 500 kWth: fr. 28’000.– + fr. 20.–/kWth, massimo fr. 66’000.–.
+4Gli incentivi di cui al presente articolo non possono essere cumulati con gli incentivi di cui agli art.
+6b e 13.
+5Per l’incentivo di cui al cpv. 1 il diritto decade se entro 18 mesi dalla data della decisione di
+incentivo i lavori non sono stati iniziati e se entro 36 mesi non sono stati terminati. La conclusione
+dei lavori deve essere confermata alla SPAAS tramite il formulario di dichiarazione di fine lavori,
+debitamente compilato e corredato della documentazione richiesta.
 Politica energetica nei Comuni
 1Ai Comuni sono concessi incentivi per le seguenti attività approvate dal competente
 Art. 15
@@ -376,8 +501,7 @@ certificazione «città dell’energia» (costi effettivi sostenuti);
 applicazione Controllo prescrizioni in cantiere (CPC);
 –
 altri progetti comunali esemplari e innovativi.
-2L’ammontare dell’incentivo corrisponde al 50% dei costi effettivi riconosciuti, ritenuto un minimo di
-fr. 2’000.– per richiesta.
+2L’ammontare dell’incentivo corrisponde al 50% dei costi effettivi riconosciuti. 20
 3L’UACER si riserva la facoltà di rifiutare l’incentivo a dipendenza della pertinenza e della qualità
 della documentazione accompagnante la richiesta di incentivo.
 4Per lo stesso progetto o attività il comune non può beneficiare di altri incentivi ai sensi di questo
@@ -401,3 +525,7 @@ energetiche degli enti locali è abrogato.
 3Esso decade con l’esaurimento del credito o al più tardi il 31 dicembre 2020.
 
 Pubblicato nel BU 2016, 213.
+
+20
+
+Cpv. modificato dal DE 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 515.
