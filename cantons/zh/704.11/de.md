@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.11"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/133873/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/133875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23901"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ B. Geodätische Bezugssysteme und Bezugsrahmen
 § 4. 1 Der Lage- und Höhenbezug der Geobasisdaten richtet sich
 nach den für die amtliche Vermessung geltenden geodätischen Bezugssystemen.
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 1
 
@@ -115,7 +115,7 @@ b. beschränkt öffentlich zugängliche Geobasisdaten: Stufe B,
 c. nicht öffentlich zugängliche Geobasisdaten:
 Stufe C.
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 3
 
@@ -207,7 +207,7 @@ werden.
 3 Die Strategie gemäss Abs. 2 lit. b bedarf der Genehmigung durch
 den Regierungsrat.
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 5
 
@@ -248,6 +248,8 @@ Inkrafttreten: 1. November 2012.
 5 SR 510.620.
 6 Eingefügt durch RRB vom 29. Januar 2014 (OS 69, 118; ABl 2014-02-14). In
 Kraft seit 1. April 2014.
+7 Eingefügt durch RRB vom 5. Oktober 2016 (OS 71, 472; ABl 2016-10-21). In
+Kraft seit 1. Januar 2017.
 2
 
 6
@@ -259,17 +261,50 @@ Kantonale Geoinformationsverordnung (KGeoIV)
 Anhang 1
 Zuständigkeit von Kanton und Gemeinden für Geobasisdaten
 des Bundesrechts
-g
-Bezeichnung
+Rechtsgrundlage Kanton
 
-LS 252
+Zuständige Stelle
+gemäss Art. 8 des
+Bundesgesetzes
+vom 5. Oktober
+2007 über
+Geoinformation
+[Kantonale
+Fachstelle]
+
+Grundbuch: Grundstücksbezeichnung,
+Grundstücksbeschreibung,
+Eigentümer, Eigentumsform,
+Erwerbsdatum
 
 LS 252
 
 OG
+
+7
+
+Grundbuch: übrige Daten gemäss
+eGRISDM
+
+LS 252
+
+OG
+
+8
+
 TBA
 
 14
+
+Strassenverkehrszählung regionales
+und lokales Netz
+
+Identifikator
+
+Bezeichnung
+
+Inventar der historischen
+Verkehrswege der Schweiz regional
 
 LS 700.1
 
@@ -305,7 +340,8 @@ ALN
 
 23A
 
-Übrige Biotope von lokaler Bedeutung
+Übrige Biotope von lokaler
+Bedeutung
 
 LS 700.1 § 203 Abs. 1 lit. g, Abs. 2
 LS 702.11 §§ 4, 6, 7 lit. a, 13
@@ -365,7 +401,7 @@ von nationaler und regionaler
 Bedeutung
 
 LS 700.1 § 203 Abs. 1 lit. a, g, Abs. 2
-LS 702.11 §§ 4, 6, 7 lit. a, b, § 13
+LS 702.11 §§ 4, 6, 7 lit. a, b, 13
 
 ALN
 
@@ -375,51 +411,35 @@ Kantonales Inventar der Flachmoore
 von lokaler Bedeutung
 
 LS 700.1 § 203 Abs. 1 lit. a, g, Abs. 2
-LS 702.11 §§ 4, 6, 7 lit. a, b, § 13
+LS 702.11 §§ 4, 6, 7 lit. a, b, 13
 
 Gemeinden
 [ALN]
 
 28B
 
-Identifikator
+1. 1. 17 - 95
 
-Grundbuch: Grundstücksbezeichnung,
-Grundstücksbeschreibung,
-Eigentümer, Eigentumsform,
-Erwerbsdatum
-Grundbuch: übrige Daten gemäss
-eGRISDM
-Strassenverkehrszählung regionales
-und lokales Netz
-Inventar der historischen
-Verkehrswege der Schweiz regional
+7
+
+Kantonale Geoinformationsverordnung (KGeoIV)
+
+Bezeichnung
+
+Rechtsgrundlage Kanton
 
 Zuständige Stelle
-gemäss Art. 8
-des
+gemäss Art. 8 des
 Bundesgesetzes
 vom 5. Oktober
 2007 über
 Geoinformation
 [Kantonale
 Fachstelle]
-OG
 
-1. 4. 14 - 84
-
-Rechtsgrundlage Kanton
-
-7
-
-8
-
-7
+Identifikator
 
 704.11
-
-Kantonale Geoinformationsverordnung (KGeoIV)
-Rechtsgrundlage Kanton
 
 Kantonales Inventar der
 Amphibienlaichgebiete von nationaler
@@ -427,6 +447,10 @@ und regionaler Bedeutung
 
 LS 700.1 § 203 Abs. 1 lit. g, Abs. 2
 LS 702.11 §§ 4, 6, 7 lit. a, 13
+
+ALN
+
+29A
 
 Kantonales Inventar der
 Amphibienlaichgebiete von lokaler
@@ -442,20 +466,25 @@ Gemeinden
 
 Plan für das Grundbuch (amtliche
 Vermessung)
-Basisplan-AV-CH (amtliche
-Vermessung)
-Fixpunkte LFP2, HFP2 (amtliche
-Vermessung)
 
 LS 704.12 §§ 1, 16
 
+Gemeinden
+[ARE]
+
 51
+
+Basisplan-AV-CH (amtliche
+Vermessung)
 
 LS 704.12 §§ 1, 24
 
-Gemeinden
-[ARE]
 ARE
+
+52
+
+Fixpunkte LFP2, HFP2 (amtliche
+Vermessung)
 
 LS 704.12 §§ 1ff.
 
@@ -463,8 +492,16 @@ ARE
 
 54A
 
-Fixpunkte LFP3, HFP3 (amtliche
-Vermessung)
+Fixpunkte LFP3, HFP3
+(amtliche Vermessung)
+
+LS 704.12 §§ 1ff.
+
+Gemeinden
+[ARE]
+
+54B
+
 Bodenbedeckung (amtliche
 Vermessung)
 
@@ -472,14 +509,15 @@ LS 704.12 §§ 1ff.
 
 Gemeinden
 [ARE]
-Gemeinden
-[ARE]
 
-54B
+55
 
 Einzelobjekte (amtliche Vermessung)
 
 LS 704.12 §§ 1ff.
+
+Gemeinden
+[ARE]
 
 56
 
@@ -487,97 +525,90 @@ Höhen (amtliche Vermessung)
 
 LS 704.12 §§ 1ff.
 
+Gemeinden
+[ARE]
+
+57
+
 Nomenklatur (amtliche Vermessung)
 
 LS 704.12 §§ 1ff.
 
-Liegenschaften (amtliche Vermessung)
+Gemeinden
+[ARE]
 
-LS 704.12 §§ 1ff.
+58
+
+Liegenschaften (amtliche Vermessung) LS 704.12 §§ 1ff.
 
 Gemeinden
 [ARE]
-Gemeinden
-[ARE]
-Gemeinden
-[ARE]
-Gemeinden
-[ARE]
-ARE
+
+59
 
 Gebäudeadressen, Teil Ortschaften
 (amtliche Vermessung)
-Gebäudeadressen, übrige Objekte und
-Attribute (amtliche Vermessung)
-Dauernde Bodenverschiebungen
-(amtliche Vermessung)
-Hoheitsgrenzen (amtliche
-Vermessung)
-Administrative Einteilungen (amtliche
-Vermessung)
-Rohrleitungen (amtliche Vermessung)
-Inventar Trinkwasserversorgung in
-Notlagen
-Velowegnetze regional
-Velowegnetze lokal
-Fruchtfolgeflächen gemäss Sachplan
-FFF
 
-8
+LS 704.12 §§ 1, 2, 31–34
 
-LS 704.12 §§ 1ff.
+ARE
 
-LS 704.12 §§ 1–2, 31–34
-LS 704.12 §§ 1–2, 31–34
-LS 704.12 §§ 1ff.
-LS 704.12 §§ 1ff.
-LS 704.12 §§ 1ff.
-LS 704.12 §§ 1ff.
-
-Zuständige Stelle
-gemäss Art. 8
-des
-Bundesgesetzes
-vom 5. Oktober
-2007 über
-Geoinformation
-[Kantonale
-Fachstelle]
-ALN
-
-Identifikator
-
-Bezeichnung
-
-29A
-
-52
-
-55
-
-57
-58
-59
 60A
 
+Gebäudeadressen, übrige Objekte und
+Attribute (amtliche Vermessung)
+
+LS 704.12 §§ 1, 2, 31–34
+
 Gemeinden
 [ARE]
-Gemeinden
-[ARE]
-Gemeinden
-[ARE]
-Gemeinden
-[ARE]
-Gemeinden
-[ARE]
-AWEL
 
 60B
+
+Dauernde Bodenverschiebungen
+(amtliche Vermessung)
+
+LS 704.12 §§ 1ff.
+
+Gemeinden
+[ARE]
+
 61
+
+Hoheitsgrenzen (amtliche
+Vermessung)
+
+LS 704.12 §§ 1ff.
+
+Gemeinden
+[ARE]
+
 62
+
+Administrative Einteilungen (amtliche LS 704.12 §§ 1ff.
+Vermessung)
+
+Gemeinden
+[ARE]
+
 63
+
+Rohrleitungen (amtliche Vermessung)
+
+Gemeinden
+[ARE]
+
 64
+
+AWEL
+
 66
+
+LS 704.12 §§ 1ff.
+
+Inventar Trinkwasserversorgung
+in Notlagen
+Velowegnetze regional
 
 LS 722.1
 LS 700.1
@@ -588,6 +619,8 @@ LS 700.1
 TBA/AFV
 
 67A
+
+Velowegnetze lokal
 
 LS 722.1
 LS 700.1
@@ -600,6 +633,11 @@ Gemeinden
 
 67B
 
+Fruchtfolgeflächen gemäss Sachplan
+FFF
+
+8
+
 ALN
 
 68
@@ -610,10 +648,23 @@ Kantonale Geoinformationsverordnung (KGeoIV)
 
 Rechtsgrundlage Kanton
 
+Zuständige Stelle
+gemäss Art. 8 des
+Bundesgesetzes
+vom 5. Oktober
+2007 über
+Geoinformation
+[Kantonale
+Fachstelle]
+
 Kantonaler Richtplan
 
 LS 700.1 §§ 2, 18–20, 21–26, 32 Abs. 1, 4
 LS 701.11
+
+ARE
+
+69
 
 Nutzungsplanung: kantonale und
 regionale Nutzungszonen
@@ -627,7 +678,7 @@ ARE
 
 Nutzungsplanung: kommunale Bauund Zonenordnung
 
-LS 700.1 §§ 2, 45, 46, 47–78, 88–89
+LS 700.1 §§ 2, 45, 46, 47–78, 88 und 89
 LS 701.12
 
 Gemeinden
@@ -635,17 +686,25 @@ Gemeinden
 
 73B
 
+Gemeinden
+[ARE]
+
+74
+
+Stand der Erschliessung
+
+Identifikator
+
+Bezeichnung
+
+Planungszonen
+
 LS 700.1
 
 § 346
 
-Gemeinden
-[ARE]
 ARE
 
-74
-
-Planungszonen
 Fuss- und Wanderwegnetze
 überkommunal
 
@@ -659,11 +718,6 @@ ARE/AFV
 
 79A
 
-Fuss- und Wanderwegnetze kommunal
-
-LS 722.1
-LS 700.1
-
 §§ 1ff.
 § 31 Abs. 2
 
@@ -671,6 +725,11 @@ Gemeinden
 [ARE/AFV]
 
 79B
+
+Fuss- und Wanderwegnetze kommunal LS 722.1
+LS 700.1
+
+76
 
 Hochwasserschutz und -sicherheit
 (kantonale und regionale
@@ -696,23 +755,27 @@ Gemeinden
 
 Einschränkungen für die
 Binnenschifffahrt
-Risikokataster (chemische und
-biologische Risiken)
-Abfallanlagen
 
 LS 747.1
 
 §3
 
+KAPO/AWEL/
+ALN
+
 100
+
+Risikokataster (chemische und
+biologische Risiken)
 
 LS 710.6
 
 § 2 Abs. 3
 
-KAPO/AWEL/
-ALN
 AWEL
+
+113
+
 AWEL
 
 114
@@ -733,58 +796,42 @@ LS 712.1
 
 § 30
 
+Abfallanlagen
+
 AWEL
 
 116
 
-Stand der Erschliessung
-
 Kantonale Erhebungen der
 Luftbelastung (Messnetze)
-Ergebnisse Kantonale Überwachung
-Bodenbelastung
-Regionale Entwässerungsplanung REP
-Kommunale Entwässerungsplanung
-GEP
-
-Zuständige Stelle
-gemäss Art. 8
-des
-Bundesgesetzes
-vom 5. Oktober
-2007 über
-Geoinformation
-[Kantonale
-Fachstelle]
-ARE
-
-Identifikator
-
-Bezeichnung
-
-69
-
-76
-
-113
 
 AWEL
 
 122
+
+Ergebnisse Kantonale Überwachung
+Bodenbelastung
+Regionale Entwässerungsplanung REP
 
 ALN
 
 125
 
 LS 711.11 § 3
-LS 711.11 § 2 lit. g, § 8
-LS 711.1 § 14
 
 AWEL
+
+128
+
+Kommunale Entwässerungsplanung
+GEP
+
+LS 711.11 §§ 2 lit. g, 8
+LS 711.1 § 14
+
 Gemeinden
 [AWEL]
 
-128
 129
 
 Gewässerschutzbereiche
@@ -798,7 +845,7 @@ AWEL
 
 Grundwasserschutzzonen
 
-LS 711.1 §§ 3, 7 Abs. 2 lit. b, § 34
+LS 711.1 §§ 3, 7 Abs. 2 lit. b, 34
 LS 711.11 § 2 lit. h
 
 Gemeinden
@@ -815,7 +862,7 @@ AWEL
 
 132
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 9
 
@@ -825,105 +872,164 @@ Bezeichnung
 
 Rechtsgrundlage Kanton
 
-Wasserqualität (weitere Erhebungen)
-Hydrologische Verhältnisse (weitere
-Erhebungen)
-Trinkwasserversorgung (weitere
-Erhebungen)
-Inventar über Grundwasservorkommen
-Inventar über
-Wasserversorgungsanlagen
-Inventar der bestehenden
-Wasserentnahmen
-Grundwasseraustritte, -fassungen
-und -anreicherungsanlagen
-
-LS 711.11 § 3 lit. c
-LS 724.11 § 8
-
-Lärmbelastungskataster für
-Staatsstrassen (ZH ohne Städte Zürich
-und Winterthur)
-Lärmbelastungskataster für
-Staatsstrassen (nur Städte Zürich und
-Winterthur)
-Lärmbelastungskataster für Strassen
-der Gemeinden
-Lärmempfindlichkeitsstufen
-(in Nutzungszonen)
-Rebbaukataster
-Hang- und Steillagen
-Landwirtschaftliche Kulturflächen
-
-LS 724.11 § 27 Abs. 1
-LS 724.11 § 30 lit. b
-LS 724.11 §§ 27, 30 lit. b
-LS 724.11 §§ 36ff., 70ff.
-LS 711.1 §§ 3, 35ff.
-LS 711.11 § 3 Abs. 1 lit. v
-
-LS 700.21 § 14
-
 Zuständige Stelle
-gemäss Art. 8
-des
+gemäss Art. 8 des
 Bundesgesetzes
 vom 5. Oktober
 2007 über
 Geoinformation
 [Kantonale
 Fachstelle]
-AWEL
-AWEL
-Gemeinden
-[AWEL]
-AWEL
-Gemeinden
-[AWEL]
-AWEL
 
 Identifikator
 
 704.11
 
+Wasserqualität (weitere Erhebungen)
+
+LS 711.11 § 3 lit. c
+
+AWEL
+
 134
+
+Hydrologische Verhältnisse (weitere
+Erhebungen)
+
+LS 724.11 § 8
+
+AWEL
+
 136
+
+Trinkwasserversorgung (weitere
+Erhebungen)
+
+LS 724.11 § 27 Abs. 1
+
+Gemeinden
+[AWEL]
+
 138
+
+Inventar über Grundwasservorkommen
+
+LS 724.11 § 30 lit. b
+
+AWEL
+
 139A
+
+Inventar über
+Wasserversorgungsanlagen
+
+LS 724.11 §§ 27, 30 lit. b
+
+Gemeinden
+[AWEL]
+
 139B
+
+Inventar der bestehenden
+Wasserentnahmen
+
+LS 724.11 §§ 36 ff., 70 ff.
+
+AWEL
+
 140
+
+Grundwasseraustritte, -fassungen
+und -anreicherungsanlagen
+
+LS 711.1 §§ 3, 35 ff.
+LS 711.11 § 3 Abs. 1 lit. v
 
 AWEL
 
 141
 
+Lärmbelastungskataster für
+Staatsstrassen (ZH ohne Städte Zürich
+und Winterthur)
+
 TBA
 
 144A
+
+Lärmbelastungskataster für
+Staatsstrassen (nur Städte Zürich und
+Winterthur)
 
 Gemeinden
 [TBA]
 
 144B
 
+Lärmbelastungskataster für Strassen
+der Gemeinden
+
 Gemeinden
 [TBA]
-Gemeinden
-[ARE]
-ALN
-ALN
-ALN
 
 144C
+
+Lärmempfindlichkeitsstufen
+(in Nutzungszonen)
+
+LS 700.21 § 14
+
+Gemeinden
+[ARE]
+
+145
+
+Rebbaukataster
+
+LS 916.51 §§ 13, 15
+
+ALN
+
+151
+
+Hang- und Steillagen
+
+LS 910.1
+
+§ 171 Abs. 2
+
+ALN
+
+152
+
+Landwirtschaftliche Kulturflächen
+
+LS 702.11 § 13 Abs. 2
+LS 702.25 §§ 1ff.
+
+ALN
+
+153
+
+Gebietsüberwachung
+Schadorganismen
+
+LS 910.1
 
 AWEL/ALN
 
 154
 
-ALN
+Waldfeststellungen
+
 ALN
 
 156
+
+Waldgrenzen (in Bauzonen)
+
+ALN
+
 157
 
 Gemeinden
@@ -931,30 +1037,13 @@ Gemeinden
 
 159
 
-145
-
-LS 916.51
-LS 910.1
-LS 702.11
-LS 702.25
-
-§§ 13, 15
-§ 171 Abs. 2
-§ 13 Abs. 2
-§§ 1ff.
-
-Gebietsüberwachung
-Schadorganismen
-Waldfeststellungen
-Waldgrenzen (in Bauzonen)
-
-LS 910.1
-
 § 161
 
 Waldabstandslinien
 
 LS 700.1
+
+§§ 66, 262
 
 Waldreservate
 
@@ -975,20 +1064,24 @@ ALN
 161
 
 Gefahrenkarten
-Gefahrenkataster (Ereigniskataster
-Hochwasser)
-Jagdbanngebiete kantonal
-(Wildschongebiete)
-Vogelschutzgebiete
 
 LS 724.11 § 22 Abs. 2
-LS 724.11 § 22 Abs. 2
 
-AWEL
 AWEL
 
 166
+
+Gefahrenkataster (Ereigniskataster
+Hochwasser)
+
+LS 724.11 § 22 Abs. 2
+
+AWEL
+
 167
+
+Jagdbanngebiete kantonal
+(Wildschongebiete)
 
 LS 922.1
 
@@ -997,6 +1090,8 @@ LS 922.1
 ALN
 
 168
+
+Vogelschutzgebiete
 
 LS 922.1
 
@@ -1016,19 +1111,11 @@ ALN
 
 10
 
-§§ 66, 262
-
-151
-152
-153
-
-Bezeichnung
-
+Kantonale Geoinformationsverordnung (KGeoIV)
 Rechtsgrundlage Kanton
 
 Zuständige Stelle
-gemäss Art. 8
-des
+gemäss Art. 8 des
 Bundesgesetzes
 vom 5. Oktober
 2007 über
@@ -1037,46 +1124,32 @@ Geoinformation
 Fachstelle]
 AWEL
 
+182
+
+Stromversorgungssicherheit:
+Netzgebiete
+
 LS 730.1
 
 AWEL
 
-Radondatenbank
-Stromversorgungssicherheit:
-Netzgebiete
-Kantonale Ausnahmetransportrouten
+183
 
-§ 8a
+Kantonale Ausnahmetransportrouten
 
 LS 722.15 § 22
 
+Radondatenbank
+§ 8a
+
 Rodungen und Rodungsersatz
 Pärke von nationaler Bedeutung
-Kantonales Inventar der Kulturgüter
-von lokaler Bedeutung
-Kantonales Inventar der Kulturgüter
-von regionaler Bedeutung
-Kantonales Inventar der
-Trockenwiesen und -weiden von
-lokaler Bedeutung
-Kantonales Inventar der
-Trockenwiesen und -weiden von
-nationaler und regionaler Bedeutung
-Gewässerraum
-Planung der Revitalisierungen von
-Gewässern
-Planung und Berichterstattung der
-Sanierung Wasserkraft
-Stauanlagen unter kantonaler Aufsicht
 
-1. 4. 14 - 84
+Identifikator
+
+Bezeichnung
 
 704.11
-
-LS 702.11 § 23
-
-182
-183
 
 AFV
 
@@ -1087,20 +1160,31 @@ ALN
 185
 
 ALN
-LS 702.11 § 23
-
-Identifikator
-
-Kantonale Geoinformationsverordnung (KGeoIV)
 
 187
 
+Kantonales Inventar der Kulturgüter
+von lokaler Bedeutung
+
+LS 702.11 § 23
+
 Gemeinden
 [ARE]
-ARE
 
 188A
+
+Kantonales Inventar der Kulturgüter
+von regionaler Bedeutung
+
+LS 702.11 § 23
+
+ARE
+
 188B
+
+Kantonales Inventar der
+Trockenwiesen und -weiden
+von lokaler Bedeutung
 
 LS 700.1
 
@@ -1111,6 +1195,10 @@ Gemeinden
 
 189A
 
+Kantonales Inventar der
+Trockenwiesen und -weiden von
+nationaler und regionaler Bedeutung
+
 LS 700.1
 
 §§ 203, 211 Abs. 1
@@ -1119,23 +1207,35 @@ ALN
 
 189B
 
+Gewässerraum
+
+LS 724.112 § 15
+
 AWEL
 
 190
+
+Planung der Revitalisierungen von
+Gewässern
 
 AWEL
 
 191
 
+Planung und Berichterstattung
+der Sanierung Wasserkraft
+
 AWEL
 
 192
+
+Stauanlagen unter kantonaler Aufsicht
 
 AWEL
 
 194
 
-LS 724.112 § 15
+1. 1. 17 - 95
 
 11
 
@@ -1144,15 +1244,23 @@ LS 724.112 § 15
 Kantonale Geoinformationsverordnung (KGeoIV)
 
 Anhang 2
-Geobasisdaten des kantonalen Rechts in der Zuständigkeit
-von Kanton und Gemeinden
+
+Zuständige Stelle
+gemäss
+§ 6 KGeoIG
+[Kantonale
+Fachstelle]
+
+Download-Dienst
+optional
 
 Priorität
 
 Identifikator
 
-LS 131.1
-§ 1 Abs. 1, §§ 2, 4
+Gebietseinteilung der
+Primarschulgemeinden
+
 LS 131.1
 § 1 Abs. 1, §§ 2, 4
 
@@ -1165,6 +1273,12 @@ X
 2
 
 1-ZH
+
+Gebietseinteilung der
+Schulen der Oberstufe
+
+LS 131.1
+§ 1 Abs. 1, §§ 2, 4
 
 GAZ
 
@@ -1195,8 +1309,6 @@ X
 Gebietseinteilung der
 vereinigten
 Schulgemeinden
-Gebietseinteilung der
-Zweckverbände
 
 LS 131.1
 § 1 Abs. 1, §§ 2, 4
@@ -1210,6 +1322,9 @@ X
 2
 
 4-ZH
+
+Gebietseinteilung der
+Zweckverbände
 
 LS 131.1
 §7
@@ -1227,9 +1342,6 @@ X
 Gebietseinteilung der
 interkommunalen
 Anstalten
-Verwaltungskreise der
-Gemeinden
-Wahlkreise
 
 LS 131.1
 § 15b
@@ -1244,14 +1356,14 @@ X
 
 6-ZH
 
+Verwaltungskreise der
+Gemeinden
+
 LS 131.1
 § 100a
-LS 131.1
-§ 101 Abs. 3, 4
 
 Gemeinden
 [GAZ]
-GAZ
 
 A
 
@@ -1261,6 +1373,13 @@ X
 
 7-ZH
 
+Wahlkreise
+
+LS 131.1
+§ 101 Abs. 3, 4
+
+GAZ
+
 A
 
 X
@@ -1269,11 +1388,29 @@ X
 
 8-ZH
 
+Download-Dienst
+obligatorisch
+
+Rechtsgrundlage
+
+ÖREB-Kataster
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Geobasisdaten des kantonalen Rechts in der Zuständigkeit
+von Kanton und Gemeinden
+
+LS 161.1
+§ 86
+Schulkreise
+
+LS 131.1
+§ 114a
+
 Gemeinden
 [GAZ]
-Gemeinden
-[GAZ]
-AFV
 
 A
 
@@ -1283,6 +1420,14 @@ X
 
 9-ZH
 
+Stimmkreise
+
+LS 161
+§ 17
+
+Gemeinden
+[GAZ]
+
 A
 
 X
@@ -1290,6 +1435,15 @@ X
 1
 
 10-ZH
+
+Strategische Planung
+Verkehrsnetze
+
+LS 172.11
+Anhang 1 Kap. D,
+Ziff. 1 und 3
+
+AFV
 
 A
 
@@ -1299,6 +1453,18 @@ X
 
 11-ZH
 
+Gebiets- und Bezirkseinteilung der evangelisch-reformierten
+Kirchgemeinden
+
+LS 180.1
+§ 10
+LS 181.10
+Art. 151, Anhang
+
+Evangelischreformierte
+Landeskirche des
+Kantons Zürich
+
 A
 
 X
@@ -1307,81 +1473,16 @@ X
 
 12-ZH
 
-Schulkreise
-Stimmkreise
-Strategische Planung
-Verkehrsnetze
-Gebiets- und Bezirkseinteilung der evangelisch-reformierten
-Kirchgemeinden
 Gebietseinteilung der
 römisch-katholischen
 Kirchgemeinden
 
-LS 161.1
-§ 86
-LS 131.1
-§ 114a
-LS 161
-§ 17
-LS 172.11
-Anhang 1 Kap. D,
-Ziff. 1 und 3
-LS 180.1
-§ 10
-LS 181.10
-Art. 151, Anhang
 LS 180.1
 § 10
 
-Gebietseinteilung der
-christkatholischen
-Kirchgemeinden
-
-LS 180.1
-§ 10
-
-Amtsbezirke und
-Amtskreise der Gerichte
-
-LS 211.1
-§§ 2, 4, 8, 14, 26
-Abs. 1
-
-12
-
-Download-Dienst
-obligatorisch
-
-Download-Dienst
-optional
-
-Gebietseinteilung der
-Primarschulgemeinden
-Gebietseinteilung der
-Schulen der Oberstufe
-
-ÖREB-Kataster
-
-Rechtsgrundlage
-
-Zugangsberechtigungsstufe
-
-g
-Zuständige Stelle
-gemäss
-§ 6 KGeoIG
-[Kantonale
-Fachstelle]
-
-Bezeichnung
-
-Evangelischreformierte
-Landeskirche des
-Kantons Zürich
 Römischkatholische
 Körperschaft des
 Kantons Zürich
-GAZ
 
 A
 
@@ -1391,6 +1492,15 @@ X
 
 13-ZH
 
+Gebietseinteilung der
+christkatholischen
+Kirchgemeinden
+
+LS 180.1
+§ 10
+
+GAZ
+
 A
 
 X
@@ -1398,6 +1508,13 @@ X
 3
 
 14-ZH
+
+Amtsbezirke und
+Amtskreise der Gerichte
+
+LS 211.1
+§§ 2, 4, 8, 14, 26
+Abs. 1
 
 OG
 
@@ -1408,6 +1525,8 @@ X
 3
 
 15-ZH
+
+12
 
 704.11
 
@@ -1449,7 +1568,6 @@ X
 
 17-ZH
 
-LS 242.5
 LS 245
 
 OG
@@ -1462,11 +1580,9 @@ X
 
 18-ZH
 
-Grundbuch: Mehrinhalte
+Grundbuch: Mehrinhalte LS 252
 und Rechtstitel gemäss
 kantonalem Recht
-
-LS 252
 
 OG
 
@@ -1518,7 +1634,7 @@ gemäss DM.01-AV-ZH
 (Erweiterung von 54A)
 
 LS 704.12
-§§ 1ff.
+§ 1ff.
 
 ARE
 
@@ -1536,6 +1652,21 @@ Erweiterungen und
 Mehranforderungen
 gemäss DM.01-AV-ZH
 (Erweiterung von 54B)
+
+LS 704.12
+§§ 1ff.
+
+Gemeinden
+[ARE]
+
+A
+
+X
+
+1
+
+23-ZH
+
 Bodenbedeckung
 (amtliche Vermessung),
 Erweiterungen und
@@ -1555,29 +1686,7 @@ X
 
 1
 
-23-ZH
-
-LS 704.12
-§§ 1ff.
-
-Gemeinden
-[ARE]
-
-A
-
-X
-
-1
-
 24-ZH
-
-Grundbuch- und
-Notariatskreise
-
-LS 231.1
-§1
-LS 230
-§ 221
 
 Download-Dienst
 obligatorisch
@@ -1592,11 +1701,20 @@ Zugangsberechtigungsstufe
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
+LS 231.1
+§1
+Grundbuch- und
+Notariatskreise
+
+LS 230
+§ 221
 LS 242
 §2
+LS 242.5
+
 Notarialische Fertigungsgrenze ZH-TG
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 X
 
@@ -1614,18 +1732,6 @@ Erweiterungen und
 Mehranforderungen
 gemäss DM.01-AV-ZH
 (Erweiterung von 56)
-Höhen (amtliche
-Vermessung),
-Erweiterungen und
-Mehranforderungen
-gemäss DM.01-AV-ZH
-(Erweiterung von 57)
-Nomenklatur (amtliche
-Vermessung),
-Erweiterungen und
-Mehranforderungen
-gemäss DM.01-AV-ZH
-(Erweiterung von 58)
 
 LS 704.12
 §§ 1ff.
@@ -1641,6 +1747,13 @@ X
 
 25-ZH
 
+Höhen (amtliche
+Vermessung),
+Erweiterungen und
+Mehranforderungen
+gemäss DM.01-AV-ZH
+(Erweiterung von 57)
+
 LS 704.12
 §§ 1ff.
 
@@ -1654,6 +1767,13 @@ X
 1
 
 26-ZH
+
+Nomenklatur (amtliche
+Vermessung),
+Erweiterungen und
+Mehranforderungen
+gemäss DM.01-AV-ZH
+(Erweiterung von 58)
 
 LS 704.12
 §§ 1ff.
@@ -1675,20 +1795,6 @@ Erweiterungen und
 Mehranforderungen
 gemäss DM.01-AV-ZH
 (Erweiterung von 59)
-Gebäudeadressen, Teil
-Ortschaften (amtliche
-Vermessung),
-Erweiterungen und
-Mehranforderungen
-gemäss DM.01-AV-ZH
-(Erweiterung von 60A)
-Gebäudeadressen, übrige
-Objekte und Attribute
-(amtliche Vermessung),
-Erweiterungen und
-Mehranforderungen
-gemäss DM.01-AV-ZH
-(Erweiterung von 60B)
 
 LS 704.12
 §§ 1ff.
@@ -1704,8 +1810,16 @@ X
 
 28-ZH
 
+Gebäudeadressen, Teil
+Ortschaften (amtliche
+Vermessung),
+Erweiterungen und
+Mehranforderungen
+gemäss DM.01-AV-ZH
+(Erweiterung von 60A)
+
 LS 704.12
-§§ 1–2, 31–34
+§§ 1, 2, 31–34
 
 ARE
 
@@ -1717,8 +1831,14 @@ X
 
 29-ZH
 
-LS 704.12
-§§ 1–2, 31–34
+Gebäudeadressen, übrige LS 704.12
+Objekte und Attribute
+§§ 1, 2, 31–34
+(amtliche Vermessung),
+Erweiterungen und
+Mehranforderungen
+gemäss DM.01-AV-ZH
+(Erweiterung von 60B)
 
 Gemeinden
 [ARE]
@@ -1737,12 +1857,6 @@ Erweiterungen und
 Mehranforderungen
 gemäss DM.01-AV-ZH
 (Erweiterung von 61)
-Hoheitsgrenzen
-(amtliche Vermessung),
-Erweiterungen und
-Mehranforderungen
-gemäss DM.01-AV-ZH
-(Erweiterung von 62)
 
 LS 704.12
 §§ 1ff.
@@ -1757,6 +1871,13 @@ X
 1
 
 31-ZH
+
+Hoheitsgrenzen
+(amtliche Vermessung),
+Erweiterungen und
+Mehranforderungen
+gemäss DM.01-AV-ZH
+(Erweiterung von 62)
 
 LS 704.12
 §§ 1ff.
@@ -1809,6 +1930,7 @@ Erweiterungen und
 Mehranforderungen
 gemäss DM.01-AV-ZH
 (Erweiterung von 63)
+Gemeinden
 
 LS 704.12
 §§ 1ff.
@@ -1841,7 +1963,7 @@ X
 
 34-ZH
 
-Dienstbarkeiten (amt(liche Vermessung ZH)
+Dienstbarkeiten (amtliche Vermessung ZH)
 
 LS 704.12
 §§ 1ff.
@@ -1861,11 +1983,18 @@ Kantonale Kartenwerke
 (Übersichtsplan,
 Orthofotos, Luftbilder,
 digitale Terrainmodelle)
-Betreibungskreise
 
 LS 704.1
 §§ 17 Abs. 2, 21
 Abs. 1
+
+Betreibungskreise
+
+LS 281.1
+§§ 1, 2
+
+Gebietseinteilung
+der Zivilschutzorganisationen
 
 Download-Dienst
 optional
@@ -1897,9 +2026,6 @@ X
 
 36-ZH
 
-LS 281.1
-§§ 1, 2
-
 GAZ
 
 A
@@ -1924,6 +2050,9 @@ X
 
 38-ZH
 
+Ausbildungsregionen
+Zivilschutz
+
 LS 521
 § 4 Abs. 1 lit. c
 
@@ -1937,9 +2066,13 @@ X
 
 39-ZH
 
+Zivilschutzkataster
+
+LS 521
+§§ 41, 42
+
 Gemeinden
 [AMZ]
-AMZ
 
 A
 
@@ -1953,9 +2086,9 @@ Zivilschutzkataster
 Flughafen
 
 LS 521
-§§ 41–42
-LS 521
 § 21
+
+AMZ
 
 A
 
@@ -1984,7 +2117,7 @@ X
 Regionaler Richtplan
 
 LS 700.1
-§§ 2, 18–19,
+§§ 2, 18, 19,
 30, 32 Abs. 2, 4
 
 ARE
@@ -1997,9 +2130,10 @@ X
 
 43-ZH
 
-LS 701.11
+Kommunaler Richtplan
+
 LS 700.1
-§§ 2, 18–19,
+§§ 2, 18, 19,
 31, 32 Abs. 3, 4
 
 Gemeinden
@@ -2016,7 +2150,6 @@ X
 Gestaltungspläne
 kantonal und regional
 
-LS 701.11
 LS 700.1
 §§ 44a, 84 Abs. 2
 
@@ -2067,15 +2200,11 @@ X
 
 47-ZH
 
-Gebietseinteilung
-der Zivilschutzorganisationen
-Ausbildungsregionen
-Zivilschutz
-Zivilschutzkataster
+LS 701.11
 
-Kommunaler Richtplan
+LS 701.11
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 15
 
@@ -2101,86 +2230,75 @@ X
 
 A
 
-Baulinien der kantonalen
+Baulinien der kantonalen LS 700.1
 Nutzungsplanung
-(ZH ohne Städte Zürich
-und Winterthur)
-Baulinien der kantonalen
-Nutzungsplanung
-(nur Städte Zürich und
-Winterthur)
-Baulinien der
-kommunalen
-Nutzungsplanung
-Niveaulinien der
-kantonalen
-Nutzungsplanung
-(ZH ohne Städte Zürich
-und Winterthur)
-Niveaulinien der
-kantonalen
-Nutzungsplanung
-(nur Städte Zürich und
-Winterthur)
-Niveaulinien der
-kommunalen
-Nutzungsplanung
-Ski- und Schlittellinien
-
-LS 700.1
 §§ 96–105, 108,
-110–110a
+(ZH ohne Städte Zürich 110, 110a
+und Winterthur)
 
-AFV / AWEL
+AFV/AWEL
 
 X
 
+Baulinien der kantonalen
+Nutzungsplanung
+(nur Städte Zürich und
+Winterthur)
+
 LS 700.1
 §§ 96–105, 108,
-110–110a
+110, 110a
 
 Gemeinden
 [AFV/AWEL]
 
+Baulinien der
+kommunalen
+Nutzungsplanung
+
 LS 700.1
 §§ 96–105,
 108–110a
-LS 700.1
-§§ 106–107,
-108, 110–110a
 
 Gemeinden
-[ARE/AFV/
-AWEL]
+[ARE/AFV/AWEL]
+
+Niveaulinien der
+kantonalen
+Nutzungsplanung
+(ZH ohne Städte Zürich
+und Winterthur)
+
+LS 700.1
+§§ 106–108,
+110, 110a
+
 ARE/AFV
 
-LS 700.1
-§§ 106–107,
-108, 110–110a
-LS 700.1
-§§ 106–107,
-108–110a
-LS 700.1
-§§ 111–113
-LS 700.1
-§§ 114–115
+A
 
-Werkpläne kantonaler
-Werke
-Werkpläne kommunaler
-Werke
-Quartierplan
+Niveaulinien der
+kantonalen
+Nutzungsplanung
+(nur Städte Zürich und
+Winterthur)
 
-Gebietssanierungen/
-Gesamterneuerungen
-Inventar der
-Waldstandorte von
-naturkundlicher
-Bedeutung (WNB)
-Lärmübersicht für
-Bauvorhaben
+LS 700.1
+§§ 106–108,
+110, 110a
 
-16
+Gemeinden
+[ARE/AFV]
+
+Niveaulinien der
+kommunalen
+Nutzungsplanung
+
+LS 700.1
+§§ 106–108,
+110a
+
+Ski- und Schlittellinien
 
 Priorität
 
@@ -2246,18 +2364,11 @@ X
 
 52-ZH
 
-A
-
-A
-
 X
 
 2
 
 53-ZH
-
-Gemeinden
-[ARE/AFV]
 
 A
 
@@ -2278,9 +2389,11 @@ X
 
 55-ZH
 
+LS 700.1
+§§ 111–113
+
 Gemeinden
 [ARE]
-ARE
 
 A
 
@@ -2290,6 +2403,14 @@ X
 
 56-ZH
 
+Werkpläne kantonaler
+Werke
+
+LS 700.1
+§§ 114, 115
+
+ARE
+
 A
 
 X
@@ -2298,25 +2419,47 @@ X
 
 57-ZH
 
+Werkpläne kommunaler
+Werke
+
 LS 700.1
-§§ 114–115
+§§ 114, 115
+
+Gemeinden
+[ARE]
+
+A
+
+X
+
+1
+
+58-ZH
+
+Quartierplan
+
 LS 700.1
 §§ 123–177
 
 Gemeinden
 [ARE]
-Gemeinden
-[ARE]
 
-LS 701.13
+A
+
+X
+
+1
+
+59-ZH
+
+Gebietssanierungen/
+Gesamterneuerungen
+
 LS 700.1
 §§ 186–202
-LS 700.1
-§ 203 Abs. 2
 
 Gemeinden
 [ARE]
-ALN
 
 A
 
@@ -2326,6 +2469,16 @@ X
 
 60-ZH
 
+Inventar der
+Waldstandorte von
+naturkundlicher
+Bedeutung (WNB)
+
+LS 700.1
+§ 203 Abs. 2
+
+ALN
+
 A
 
 X
@@ -2333,6 +2486,13 @@ X
 1
 
 61-ZH
+
+Lärmübersicht für
+Bauvorhaben
+
+LS 700.6
+§ 7, Anhang
+Ziff. 3.2
 
 TBA
 
@@ -2344,31 +2504,15 @@ X
 
 62-ZH
 
-LS 700.6
-§ 7, Anhang
-Ziff. 3.2
-
 A
 
-X
+LS 701.13
 
-1
-
-58-ZH
-
-A
-
-X
-
-1
-
-59-ZH
+16
 
 Anforderungen für
 Bauvorhaben im
 Fluglärmbereich
-Lärmbelastungskataster
-für zivile Schiessanlagen
 
 LS 700.6
 Anhang Ziff. 3.2
@@ -2377,54 +2521,60 @@ TBA
 
 A
 
+Lärmbelastungskataster
+für zivile Schiessanlagen
+
 LS 700.6
 § 7, Anhang
 Ziff. 3.2
-LS 702.11
-§§ 4–6, 7 lit. a,
-§§ 8, 13–22
 
 TBA
 
 A
 
-ALN/ARE
-
-Inventar der Denkmalschutzobjekte von
-kantonaler und
-regionaler Bedeutung
-Inventar der Denkmalschutzobjekte von
-kommunaler Bedeutung
-
-Inventar der
-archäologischen Zonen
-
-Inventar der Ortsbildschutzobjekte von
-kantonaler und
-regionaler Bedeutung
-Inventar der Ortsbildschutzobjekte von
-kommunaler Bedeutung
-
-Öffentlich-rechtliche
-Schutzerlasse zu
-Natur- und Landschaftsschutzobjekten
+Inventar der Natur- und
+Landschaftsschutzobjekte von
 überkommunaler
 Bedeutung
 
-1. 4. 14 - 84
+LS 702.11
+§§ 4–6, 7 lit. a,
+8, 13–22
+
+ALN/ARE
+
+Inventar der Denkmalschutzobjekte von
+kommunaler Bedeutung
+
+LS 700.1
+§ 203
+LS 702.11
+§§ 4–6, 7 lit. c,
+8, 23–28
 
 Identifikator
 
-Inventar der Natur- und
-Landschaftsschutzobjekte von kommunaler
-Bedeutung
+Inventar der Denkmalschutzobjekte von
+kantonaler und
+regionaler Bedeutung
+
+LS 700.1
+§ 203
+LS 702.11
+§§ 4–6, 7 lit. c,
+8, 23–28
 
 Priorität
 
 Inventar der Natur- und
 Landschaftsschutzobjekte von
-überkommunaler
-Bedeutung
+kommunaler Bedeutung
+
+LS 700.1
+§ 203
+LS 702.11
+§§ 4–6, 7 lit. a,
+8, 13–22
 
 Download-Dienst
 optional
@@ -2500,12 +2650,6 @@ X
 
 68-ZH
 
-LS 700.1
-§ 203
-LS 702.11
-§§ 4–6, 7 lit. d,
-§8
-
 ARE
 
 A
@@ -2515,12 +2659,6 @@ X
 2
 
 69-ZH
-
-LS 700.1
-§ 203
-LS 702.11
-§§ 4–6, 7 lit. e,
-§§ 8, 23–28
 
 ARE
 
@@ -2555,27 +2693,39 @@ X
 
 LS 700.1
 § 203
-LS 702.11
-§§ 4–6, 7 lit. a,
-§§ 8, 13–22
-LS 700.1
-§ 203
-LS 702.11
-§§ 4–6, 7 lit. c,
-§§ 8, 23–28
-LS 700.1
-§ 203
-LS 702.11
-§§ 4–6, 7 lit. c,
-§§ 8, 23–28
+Inventar der
+archäologischen Zonen
 
+LS 702.11
+§§ 4–6, 7 lit. d, 8
+LS 700.1
+§ 203
+
+Inventar der Ortsbildschutzobjekte von
+kantonaler und
+regionaler Bedeutung
+Inventar der Ortsbildschutzobjekte von
+kommunaler Bedeutung
+
+LS 702.11
+§§ 4–6, 7 lit. e,
+8, 23–28
 LS 700.1
 § 203
 LS 702.11
 §§ 4–6, 7 lit. e,
-§§ 8, 23–28
+8, 23–28
 LS 700.1
 § 203
+
+Öffentlich-rechtliche
+Schutzerlasse zu
+Natur- und Landschaftsschutzobjekten
+überkommunaler
+Bedeutung
+
+1. 1. 17 - 95
+
 LS 702.11
 §§ 13–18a, 19–22
 
@@ -2600,28 +2750,6 @@ Identifikator
 Schutzerlasse zu
 Naturschutzobjekten
 lokaler Bedeutung
-Umgebungsschutz und
-Ortsbildschutz für
-Ortsbild- und
-Denkmalschutzobjekte
-nationaler und regionaler
-Bedeutung
-Umgebungsschutz und
-Ortsbildschutz für
-Ortsbild- und
-Denkmalschutzobjekte
-lokaler Bedeutung
-Flächen mit NHGBeiträgen (Naturschutzverträge)
-Vernetzungsprojekte
-nach ÖQV (ÖkoQualitätsverordnung)
-Kantonales Gebäudeund Wohnungsregister6
-Industrie- und
-Gewerbekataster
-Kataster der Abwassereinleitungen in Oberflächengewässern
-Kataster der bewilligten
-Versickerungsanlagen
-Kantonaler Tankkataster
-(ohne Stadt Zürich)
 
 LS 702.11
 §§ 13–18a
@@ -2637,6 +2765,13 @@ X
 
 73-ZH
 
+Umgebungsschutz und
+Ortsbildschutz für
+Ortsbild- und
+Denkmalschutzobjekte
+nationaler und regionaler
+Bedeutung
+
 LS 702.11
 §§ 24, 26
 
@@ -2649,6 +2784,12 @@ X
 1
 
 76-ZH
+
+Umgebungsschutz und
+Ortsbildschutz für
+Ortsbild- und
+Denkmalschutzobjekte
+lokaler Bedeutung
 
 LS 702.11
 §§ 24, 26
@@ -2664,6 +2805,8 @@ X
 
 77-ZH
 
+Flächen mit NHGBeiträgen (Naturschutzverträge)
+
 LS 702.25
 §§ 1ff.
 
@@ -2674,6 +2817,9 @@ B
 1
 
 78-ZH
+
+Vernetzungsprojekte
+nach ÖQV (ÖkoQualitätsverordnung)
 
 LS 702.25
 §2
@@ -2689,12 +2835,10 @@ X
 
 79-ZH
 
+Kantonales Gebäudeund Wohnungsregister6
+
 LS 704.16
 §§ 1–6
-LS 711.11
-§ 3 Abs. 1 lit. w
-LS 711.11
-§ 3 Abs. 1 lit. w
 
 ARE
 
@@ -2706,6 +2850,12 @@ X
 
 79a-ZH
 
+Industrie- und
+Gewerbekataster
+
+LS 711.11
+§ 3 Abs. 1 lit. w
+
 AWEL
 
 B
@@ -2715,6 +2865,11 @@ X
 3
 
 80-ZH
+
+Kataster der Abwassereinleitungen in Oberflächengewässern
+
+LS 711.11
+§ 3 Abs. 1 lit. w
 
 AWEL
 
@@ -2726,14 +2881,14 @@ X
 
 81-ZH
 
+Kataster der bewilligten
+Versickerungsanlagen
+
 LS 711.11
 § 3a Abs. 1 lit. f
-LS 711.11
-§§ 20, 28
 
 Gemeinden
 [AWEL]
-AWEL
 
 A
 
@@ -2743,6 +2898,14 @@ X
 
 82-ZH
 
+Kantonaler Tankkataster
+(ohne Stadt Zürich)
+
+LS 711.11
+§§ 20, 28
+
+AWEL
+
 B
 
 1
@@ -2750,23 +2913,25 @@ B
 83-ZH
 
 Kommunaler Tankkataster (nur Stadt Zürich)
-Wärmenutzungsatlas
 
 LS 711.11
 §§ 20, 28
-LS 711.11
-§ 36
-LS 713.11
 
 Gemeinden
 [AWEL]
-AWEL
 
 B
 
 1
 
 84-ZH
+
+Wärmenutzungsatlas
+
+LS 711.11
+§ 36
+
+AWEL
 
 A
 
@@ -2775,6 +2940,11 @@ X
 1
 
 85-ZH
+
+Kantonaler Anlagekataster der Feuerungsanlagen (ZH ohne Städte
+Zürich und Winterthur)
+
+LS 713.11
 
 AWEL
 
@@ -2785,6 +2955,9 @@ X
 3
 
 86-ZH
+
+Kommunaler Anlagekataster der Feuerungsanlagen (nur Städte
+Zürich und Winterthur)
 
 LS 713.11
 
@@ -2799,6 +2972,9 @@ X
 
 87-ZH
 
+Inventar der Betriebsliegenschaften
+des Kantons
+
 LS 721.1
 §§ 1ff.
 
@@ -2812,6 +2988,11 @@ X
 
 88-ZH
 
+Strassennetz
+Staatsstrassen (ohne
+Städte Zürich
+und Winterthur)
+
 LS 722.1
 §§ 3–5, 12 Abs. 1
 
@@ -2824,17 +3005,6 @@ X
 2
 
 89-ZH
-
-Kantonaler Anlagekataster der Feuerungsanlagen (ZH ohne Städte
-Zürich und Winterthur)
-Kommunaler Anlagekataster der Feuerungsanlagen (nur Städte
-Zürich und Winterthur)
-Inventar der Betriebsliegenschaften
-des Kantons
-Strassennetz
-Staatsstrassen (ohne
-Städte Zürich und
-Winterthur)
 
 18
 
@@ -2872,20 +3042,6 @@ Strassennetz
 Staatsstrassen (nur
 Städte Zürich und
 Winterthur)
-Kataster Kunstbauten
-inkl. Lärmschutzwände
-an Staatsstrassen
-(ohne Städte Zürich
-und Winterthur)
-Kataster Kunstbauten
-inkl. Lärmschutzwände
-an Staatsstrassen (nur
-Städte Zürich und
-Winterthur)
-Strassenentwässerung
-Staatsstrassen (ohne
-Städte Zürich und
-Winterthur)
 
 LS 722.1
 §§ 3–5, 12 Abs. 1,
@@ -2902,6 +3058,12 @@ X
 
 90-ZH
 
+Kataster Kunstbauten
+inkl. Lärmschutzwände
+an Staatsstrassen
+(ohne Städte Zürich
+und Winterthur)
+
 LS 722.1
 §§ 3 lit. b und d,
 12 Abs. 1
@@ -2915,6 +3077,11 @@ X
 1
 
 91-ZH
+
+Kataster Kunstbauten
+inkl. Lärmschutzwände
+an Staatsstrassen
+(nur Städte Zürich und
 
 LS 722.1
 §§ 3 lit. b und d,
@@ -2931,12 +3098,6 @@ X
 
 92-ZH
 
-LS 722.1
-§§ 3 lit. e,
-12 Abs. 1
-
-TBA
-
 A
 
 X
@@ -2944,18 +3105,6 @@ X
 1
 
 93-ZH
-
-Strassenentwässerung
-Staatsstrassen (nur
-Städte Zürich und
-Winterthur)
-
-LS 722.1
-§§ 3 lit. e,
-12 Abs. 1
-
-Gemeinden
-[TBA]
 
 A
 
@@ -2965,32 +3114,6 @@ X
 
 94-ZH
 
-Beleuchtungskataster
-Staatsstrassen (ohne
-Städte Zürich und
-Winterthur)
-Beleuchtungskataster
-Staatsstrassen (nur
-Städte Zürich und
-Winterthur)
-Regionale
-Parkierungsanlagen des
-Kantons
-Strassenpläne
-Gemeindestrassen
-(und Nebenanlagen)
-Unterhaltsbezirke
-und -regionen
-Strasseninspektorat
-Gewässernetz (kantonale
-Festlegungen)
-
-LS 722.1
-§§ 3 lit. g,
-12 Abs. 1
-
-TBA
-
 A
 
 X
@@ -2998,74 +3121,6 @@ X
 1
 
 95-ZH
-
-LS 722.1
-§§ 3 lit. g,
-12 Abs. 1
-
-Gemeinden
-[TBA]
-
-A
-
-X
-
-1
-
-96-ZH
-
-LS 722.1
-§§ 4 und
-12 Abs. 1
-LS 722.1
-§§ 3–5
-
-TBA
-
-A
-
-X
-
-1
-
-97-ZH
-
-Gemeinden
-[TBA]
-
-A
-
-X
-
-1
-
-98-ZH
-
-LS 722.1
-§§ 25–26
-
-TBA
-
-A
-
-X
-
-1
-
-99-ZH
-
-LS 724.11
-§§ 1, 7
-
-AWEL
-
-A
-
-X
-
-1
-
-100-ZH
 
 Download-Dienst
 obligatorisch
@@ -3080,16 +3135,123 @@ Zugangsberechtigungsstufe
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
-LS 704.14
-§ 2 Abs. 1 lit. d
+Winterthur)
+Strassenentwässerung
+Staatsstrassen (ohne
+Städte Zürich und
+Winterthur)
+Strassenentwässerung
+Staatsstrassen (nur
+Städte Zürich und
+Winterthur)
+Beleuchtungskataster
+Staatsstrassen (ohne
+Städte Zürich und
+Winterthur)
 
+LS 722.1
+TBA
+§§ 3 lit. e, 12 Abs. 1
 LS 704.14
 § 2 Abs. 1 lit. d
+LS 722.1
+Gemeinden
+§§ 3 lit. e, 12 Abs. 1 [TBA]
+LS 704.14
+§ 2 Abs. 1 lit. d
+LS 722.1
+TBA
+§§ 3 lit. g, 12 Abs. 1
+
+Beleuchtungskataster
+Staatsstrassen (nur
+Städte Zürich und
+Winterthur)
+
+LS 722.1
+Gemeinden
+§§ 3 lit. g, 12 Abs. 1 [TBA]
+
+A
+
+X
+
+1
+
+96-ZH
+
+Regionale
+Parkierungsanlagen
+des Kantons
+
+LS 722.1
+§§ 4, 12 Abs. 1
+
+TBA
+
+A
+
+X
+
+1
+
+97-ZH
+
+Strassenpläne
+Gemeindestrassen
+(und Nebenanlagen)
+
+LS 722.1
+§§ 3–5
+
+Gemeinden
+[TBA]
+
+A
+
+X
+
+1
+
+98-ZH
+
+Unterhaltsbezirke
+und -regionen
+Strasseninspektorat
+
+LS 722.1
+§§ 25, 26
+
+TBA
+
+A
+
+X
+
+1
+
+99-ZH
+
+Gewässernetz (kantonale
+Festlegungen)
+
+LS 724.11
+§§ 1, 7
+
+AWEL
+
+A
+
+X
+
+1
+
+100-ZH
 
 LS 724.112
 §§ 1, 2
 
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 19
 
@@ -3130,7 +3292,7 @@ Seebautenkataster
 Bauten und Anlagen)
 
 LS 724.11
-§ 75 lit. a, § 76
+§§ 75 lit. a, 76
 
 AWEL
 
@@ -3145,7 +3307,7 @@ X
 Landanlagen in Oberflächengewässern
 
 LS 724.11
-§ 75 lit. b, § 78
+§§ 75 lit. b, 78
 
 AWEL
 
@@ -3188,23 +3350,6 @@ X
 
 106-ZH
 
-ZVV
-
-A
-
-X
-
-2
-
-107-ZH
-
-Wasserrechtsverzeichnis
-
-LS 747.4
-§ 2 Abs. 2, § 3
-LS 724.211
-§ 15
-
 Download-Dienst
 obligatorisch
 
@@ -3218,28 +3363,45 @@ Zugangsberechtigungsstufe
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
+LS 747.4
+§ 2 Abs. 2, § 3
+Wasserrechtsverzeichnis
+
+LS 724.211
+§ 15
+LS 724.11
+§§ 36 ff.
+
 Energieplanung
 (kantonal)
 
-LS 724.11
-§§ 36ff.
 LS 730.1
 §§ 4–6, 8
+LS 730.11
+§§ 1–7
 
 Energieplanung
 (kommunal)
 
+LS 730.1
+§§ 7, 8
 LS 730.11
 §§ 1–7
-LS 730.1
-§§ 7 und 8
 
 Perimeter Verkehrsverbund
 
-LS 730.11
-§§ 1–7
 LS 740.1
 § 12
+
+ZVV
+
+A
+
+X
+
+2
+
+107-ZH
 
 Tarifzonen Verkehrsverbund
 
@@ -3275,7 +3437,7 @@ X
 
 LS 740.3
 LS 741.2
-§§ 3ff.
+§§ 3 ff.
 
 KAPO
 
@@ -3287,8 +3449,13 @@ X
 
 110-ZH
 
+Verkehrsanordnungen
+Staatsstrassen (nur
+Städte Zürich und
+Winterthur)
+
 LS 741.2
-§§ 3ff., 27
+§§ 3 ff., 27
 
 Gemeinden
 [KAPO]
@@ -3302,24 +3469,10 @@ X
 111-ZH
 
 Verkehrsanordnungen
-Staatsstrassen (ohne
-Städte Zürich und
-Winterthur)
-Verkehrsanordnungen
-Staatsstrassen (nur
-Städte Zürich und
-Winterthur)
-Verkehrsanordnungen
 Gemeindestrassen
-Verkehrsanordnungen
-Strassennetz Flughafenbereich
-
-20
 
 LS 741.2
-§§ 3ff.
-LS 741.2
-§§ 3ff., 22
+§§ 3 ff.
 
 KAPO
 
@@ -3331,6 +3484,12 @@ X
 
 112-ZH
 
+Verkehrsanordnungen
+Strassennetz Flughafenbereich
+
+LS 741.2
+§§ 3 ff., 22
+
 KAPO
 
 A
@@ -3340,6 +3499,13 @@ X
 1
 
 113-ZH
+
+Verkehrsanordnungen
+Staatsstrassen (ohne
+Städte Zürich und
+Winterthur)
+
+20
 
 704.11
 
@@ -3374,10 +3540,6 @@ X
 
 Strassenverkehrsunfallstatistik (nur Städte
 Zürich und Winterthur)
-Pläne und Bewilligungen der nicht eidgenössisch konzessionierten Seilbahnen und
-Skilifte
-Verkehrsanordnungen
-auf Gewässern
 
 LS 741.2
 §§ 23, 27
@@ -3393,6 +3555,9 @@ X
 
 115-ZH
 
+Pläne und Bewilligungen der nicht eidgenössisch konzessionierten Seilbahnen und
+Skilifte
+
 LS 743.1
 
 AFV
@@ -3405,6 +3570,12 @@ X
 
 116-ZH
 
+Verkehrsanordnungen
+auf Gewässern
+
+LS 747.1
+§ 4 Abs. 1 lit. a
+
 KAPO
 
 A
@@ -3414,16 +3585,6 @@ X
 2
 
 117-ZH
-
-KAPO
-
-A
-
-X
-
-2
-
-118-ZH
 
 Download-Dienst
 obligatorisch
@@ -3440,30 +3601,33 @@ Kantonale Geoinformationsverordnung (KGeoIV)
 
 LS 743.2
 
-LS 747.1
-§ 4 Abs. 1 lit. a
 LS 747.11
 §§ 8, 11
-
+LS 747.2
+Art. 15
 Kantonale Sperrgebiete
 Schifffahrt
 
-LS 747.2
-Art. 15
 LS 747.11
 § 10 Abs. 2
 
+KAPO
+
+A
+
+X
+
+2
+
+118-ZH
+
 Kommunale Sperrgebiete Schifffahrt
-Uferzonen Zürichsee
 
 LS 747.11
 § 10 Abs. 1
-LS 747.2
-Art. 8
 
 Gemeinden
 [KAPO]
-KAPO
 
 A
 
@@ -3472,6 +3636,13 @@ X
 3
 
 119-ZH
+
+Uferzonen Zürichsee
+
+LS 747.2
+Art. 8
+
+KAPO
 
 A
 
@@ -3531,6 +3702,21 @@ C
 
 124-ZH
 
+LS 747.11
+§ 14
+Einsatzgebiete Seerettungsdienste Zürichsee
+Belegung der Schifffahrts-Liegeplätze
+(Stationierungswesen)
+
+LS 747.2
+Art. 27
+LS 747.11
+§§ 15 ff.
+LS 747.4
+§§ 17, 18
+
+Pläne betreffend Abtretung von Privatrechten
+
 LS 781
 § 22
 
@@ -3576,21 +3762,7 @@ X
 
 127-ZH
 
-Einsatzgebiete Seerettungsdienste Zürichsee
-Belegung der Schifffahrts-Liegeplätze
-(Stationierungswesen)
-Pläne betreffend Abtretung von Privatrechten
-
-1. 4. 14 - 84
-
-LS 747.11
-§ 14
-LS 747.2
-Art. 27
-LS 747.11
-§§ 15ff.
-LS 747.4
-§§ 17, 18
+1. 1. 17 - 95
 
 21
 
@@ -3609,7 +3781,8 @@ Priorität
 
 Identifikator
 
-Einsatzgebiete Stützpunktfeuerwehren
+Einsatzgebiete
+Stützpunktfeuerwehren
 
 LS 861.1
 § 19
@@ -3624,24 +3797,8 @@ X
 
 128-ZH
 
-Download-Dienst
-obligatorisch
-
-Rechtsgrundlage
-
-ÖREB-Kataster
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Kantonale Geoinformationsverordnung (KGeoIV)
-
-LS 861.2
-§4
-Einsatzgebiet Flughafenfeuerwehr
-
-LS 861.1
+Einsatzgebiet Flughafen- LS 861.1
+feuerwehr
 § 21
 
 GVZ
@@ -3699,22 +3856,49 @@ A
 
 132-ZH
 
+Download-Dienst
+obligatorisch
+
+Rechtsgrundlage
+
+ÖREB-Kataster
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Kantonale Geoinformationsverordnung (KGeoIV)
+
+LS 861.2
+§4
+
+X
+
+LS 704.12
+§ 17 Abs. 2 lit. f
+Beizugsgebiete Bodenverbesserungs- und
+Unterhaltsgenossenschaften
+
+LS 910.1
+§ 50
+
 ALN
 
 A
+
+X
 
 2
 
 133-ZH
 
+Flurwegverzeichnis
+
 LS 910.1
 § 108 Abs. 1 lit. b
-LS 910.1
-§ 108 Abs. 1 lit. a
 
 Gemeinden
 [ALN]
-ALN
 
 A
 
@@ -3723,6 +3907,13 @@ X
 3
 
 134-ZH
+
+Genossenschaftswegverzeichnis
+
+LS 910.1
+§ 108 Abs. 1 lit. a
+
+ALN
 
 A
 
@@ -3764,11 +3955,11 @@ X
 
 137-ZH
 
+LS 916.22
+§ 14
 Bieneninspektionskreise
 und -regionen
 
-LS 916.22
-§ 14
 LS 916.22
 §7
 
@@ -3781,6 +3972,13 @@ X
 3
 
 138-ZH
+
+Kantonale
+Walderhebungen
+(Planungsgrundlagen)
+
+LS 921.1
+§ 14
 
 ALN
 
@@ -3800,9 +3998,22 @@ B
 
 140-ZH
 
+Forstliche Ausführungsplanung (Betriebspläne)
+
+LS 921.11
+§9
+LS 921.1
+§ 13
+LS 921.11
+§§ 7, 8
+
+Forstreviere
+
+LS 921.1
+§ 26
+
 Gemeinden
 [ALN]
-ALN
 
 A
 
@@ -3812,6 +4023,14 @@ X
 
 141-ZH
 
+Schutzwald (gravitative
+Naturgefahren)
+
+LS 921.11
+§9
+
+ALN
+
 A
 
 X
@@ -3819,6 +4038,10 @@ X
 1
 
 142-ZH
+
+Forstkreise
+
+LS 921.2
 
 ALN
 
@@ -3830,45 +4053,7 @@ X
 
 143-ZH
 
-Beizugsgebiete Bodenverbesserungs- und
-Unterhaltsgenossenschaften
-Flurwegverzeichnis
-Genossenschaftswegverzeichnis
-
-Kantonale
-Walderhebungen
-(Planungsgrundlagen)
-Forstliche Ausführungsplanung (Betriebspläne)
-
-Forstreviere
-Schutzwald (gravitative
-Naturgefahren)
-Forstkreise
-
 22
-
-LS 704.12
-§ 17 Abs. 2 lit. f
-LS 910.1
-§ 50
-
-LS 921.1
-§ 14
-LS 921.11
-§9
-LS 921.1
-§ 13
-LS 921.11
-§§ 7, 8
-LS 921.1
-§ 26
-LS 921.11
-§9
-LS 921.2
-
-X
-
-X
 
 704.11
 
@@ -3901,8 +4086,24 @@ X
 
 144-ZH
 
+Download-Dienst
+obligatorisch
+
+Rechtsgrundlage
+
+ÖREB-Kataster
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Kantonale Geoinformationsverordnung (KGeoIV)
+
 LS 922.11
 § 17 Abs. 1
+Wildschongebiete
+der Gemeinden
+
 LS 922.1
 §3
 
@@ -3916,22 +4117,6 @@ X
 1
 
 145-ZH
-
-Wildschongebiete der
-Gemeinden
-
-Download-Dienst
-obligatorisch
-
-Rechtsgrundlage
-
-ÖREB-Kataster
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Kantonale Geoinformationsverordnung (KGeoIV)
 
 Freiangelfischerei
 
@@ -3952,7 +4137,7 @@ Fischfangreviere
 (Pachtgewässer)
 
 LS 923.1
-§ 4 Abs. a, b, § 12
+§§ 4 Abs. a, b, 12
 
 ALN
 
@@ -3969,7 +4154,7 @@ Fischfanggebiete
 
 LS 923.1
 §§ 3, 4 Abs. c, d,
-§ 20
+20
 
 ALN
 
@@ -3981,7 +4166,25 @@ X
 
 148-ZH
 
-1. 4. 14 - 84
+Gewässerraum ZH
+(Erweiterung von 190)7
+
+LS 724.112
+§ 15
+
+AWEL
+
+1
+
+149-ZH
+
+1. 1. 17 - 95
+
+X
+
+A
+
+X
 
 23
 
@@ -4103,24 +4306,6 @@ X
 
 26-GIS-ZH
 
-AFV
-
-X
-
-27-GIS-ZH
-
-ALN
-AWEL
-ALN
-
-X
-X
-X
-
-28-GIS-ZH
-29-GIS-ZH
-30-GIS-ZH
-
 24
 
 Identifikator
@@ -4181,6 +4366,24 @@ Download-Dienst
 optional
 
 Bezeichnung
+
+AFV
+
+X
+
+27-GIS-ZH
+
+ALN
+AWEL
+ALN
+
+X
+X
+X
+
+28-GIS-ZH
+29-GIS-ZH
+30-GIS-ZH
 
 704.11
 
@@ -4273,43 +4476,7 @@ X
 
 50-GIS-ZH
 
-ALN
-
-X
-
-51-GIS-ZH
-
-ALN
-
-X
-
-52-GIS-ZH
-
-ALN
-
-X
-
-53-GIS-ZH
-
-ALN
-
-X
-
-54-GIS-ZH
-
-TBA
-KAPO
-AWEL
-
-X
-X
-X
-
-55-GIS-ZH
-56-GIS-ZH
-57-GIS-ZH
-
-1. 4. 14 - 84
+1. 1. 17 - 95
 
 Identifikator
 
@@ -4371,6 +4538,42 @@ Download-Dienst
 optional
 
 Bezeichnung
+
+ALN
+
+X
+
+51-GIS-ZH
+
+ALN
+
+X
+
+52-GIS-ZH
+
+ALN
+
+X
+
+53-GIS-ZH
+
+ALN
+
+X
+
+54-GIS-ZH
+
+TBA
+KAPO
+AWEL
+
+X
+X
+X
+
+55-GIS-ZH
+56-GIS-ZH
+57-GIS-ZH
 
 25
 
