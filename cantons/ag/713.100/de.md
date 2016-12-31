@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2016-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/2226/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/2303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.05.2016)
+Vom 19.01.1993 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -158,7 +158,7 @@ beschliesst:
 
 <sup>2<sup>ter</sup></sup> Sie legen die zum Schutz vor Naturgefahren notwendigen Vorschriften in der Nutzungsplanung fest.
 
-<sup>3</sup> Der Kanton unterstützt die Erarbeitung und Umsetzung der Nutzungsplanung der Gemeinden durch Beiträge. Der Grosse Rat bestimmt durch Dekret die Voraussetzungen und die Höhe der Beitragsleistungen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Kanton fördert die Abstimmung von Siedlung und Verkehr durch Massnahmen zur Gestaltung des Verkehrsablaufs in Strassennetzen und durch gute Angebote des öffentlichen Verkehrs.
 
@@ -1832,6 +1832,7 @@ Bd. 14 S. 309
 | 20.10.2015 | 01.05.2016 | § 127 Abs. 4, lit. d) | eingefügt | 2016/2-07 |
 | 20.10.2015 | 01.05.2016 | § 128 Abs. 1 | geändert | 2016/2-07 |
 | 20.10.2015 | 01.05.2016 | § 170 Abs. 2 | geändert | 2016/2-07 |
+| 13.09.2016 | 01.01.2017 | § 13 Abs. 3 | aufgehoben | 2016/7-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1862,6 +1863,7 @@ Bd. 14 S. 309
 | § 10 Abs. 6 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 12a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 13 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
+| § 13 Abs. 3 | 13.09.2016 | 01.01.2017 | aufgehoben | 2016/7-11 |
 | Titel 2.3.2. | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 15 Abs. 1 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 15 Abs. 2, lit. g) | 19.09.2006 | 01.01.2008 | eingefügt | 2007 S. 172 |
