@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.111"
 title: "Ausführungsbestimmungen zum Polizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/510.111/versions/143/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.111/versions/1626/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13283"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Polizeigesetz
 
-vom 23.08.2010 (Stand 01.01.2011)
+(AB PolG)
+
+vom 23.08.2010 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -33,9 +35,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat stellt die Polizeikommandantin oder den Polizeikommandanten sowie einen Polizeioffizier als Stellvertreterin oder als Stellvertreter der Polizeikommandantin oder des Polizeikommandanten an.
 
-###### Art. 3 Sicherheits- und Justizdepartement
+###### Art. 3 Sicherheits- und Sozialdepartement[^3]
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement nimmt auf Antrag der Polizeikommandantin oder des Polizeikommandanten die Beförderung von Angehörigen des Polizeikorps vor.
+<sup>1</sup> Das Sicherheits- und Sozialdepartement nimmt auf Antrag der Polizeikommandantin oder des Polizeikommandanten die Beförderung von Angehörigen des Polizeikorps vor.
 
 ###### Art. 4 Polizeikommandantin oder Polizeikommandant
 
@@ -92,7 +94,7 @@ beschliesst:
 
 ###### Art. 9 Arbeitszeiten a. Grundsätze
 
-<sup>1</sup> Die Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung[^3] betreffend die Öffnungszeiten (Art. 4), die Block- und Gleitzeiten (Art. 5), die gleitende Arbeitszeit (Art. 9 bis 12) sowie die Jahresarbeitszeit (Art. 15 bis 17) sind für Angehörige der Kantonspolizei nicht anwendbar.
+<sup>1</sup> Die Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung[^4] betreffend die Öffnungszeiten (Art. 4), die Block- und Gleitzeiten (Art. 5), die gleitende Arbeitszeit (Art. 9 bis 12) sowie die Jahresarbeitszeit (Art. 15 bis 17) sind für Angehörige der Kantonspolizei nicht anwendbar.
 
 <sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant kann für zivile Angestellte Ausnahmen vorsehen.
 
@@ -136,7 +138,7 @@ beschliesst:
 
 ###### Art. 15 Aus- und Weiterbildung
 
-<sup>1</sup> Die Angehörigen des Polizeikorps können zum Erhalt der polizeilichen Handlungskompetenzen zum Besuch von Weiterbildungen und zur Teilnahme an Trainings verpflichtet werden. Die Ausführungsbestimmungen über die Weiterbildung bei der kantonalen Verwaltung[^4] finden in diesen Fällen grundsätzlich keine Anwendung.
+<sup>1</sup> Die Angehörigen des Polizeikorps können zum Erhalt der polizeilichen Handlungskompetenzen zum Besuch von Weiterbildungen und zur Teilnahme an Trainings verpflichtet werden. Die Ausführungsbestimmungen über die Weiterbildung bei der kantonalen Verwaltung[^5] finden in diesen Fällen grundsätzlich keine Anwendung.
 
 ###### Art. 16 Überstunden
 
@@ -210,6 +212,12 @@ beschliesst:
 
 <sup>4</sup> Die Rückzahlung der Ausbildungskosten richtet sich nach der vertraglichen Regelung.
 
+# 3a. Polizeiliche Massnahmen \*
+
+###### Art. 24a \* Mitteilung nach Überwachung
+
+<sup>1</sup> Nach einer Überwachung gemäss Art. 22 Abs. 5 PolG gilt die Mitteilungspflicht laut Art. 283 StPO sinngemäss.
+
 # 4. Polizeilicher Zwang
 
 ###### Art. 25 Grundsätze
@@ -254,7 +262,7 @@ beschliesst:
 
 ###### Art. 32 Bewilligungsverfahren
 
-<sup>1</sup> Bewilligungsgesuche gemäss Art. 42 ff. PolG sind beim Sicherheits- und Justizdepartement einzureichen.
+<sup>1</sup> Bewilligungsgesuche gemäss Art. 42 ff. PolG sind beim Sicherheits- und Sozialdepartement einzureichen.
 
 <sup>2</sup> Das Gesuch hat insbesondere Angaben zu machen über:
 
@@ -285,6 +293,14 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2010, 54
+
+Geändert durch:
+
+- Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGs 2016, 82)
+
 OGS 2010, 54
 
 # Änderungstabelle - Nach Beschluss
@@ -292,14 +308,19 @@ OGS 2010, 54
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 23.08.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 54 |
+| 06.12.2016 | 01.01.2017 | Titel 3a. | eingefügt | OGS 2016, 82 |
+| 06.12.2016 | 01.01.2017 | Art. 24a | eingefügt | OGS 2016, 82 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.08.2010 | 01.01.2011 | Erstfassung | OGS 2010, 54 |
+| Titel 3a. | 06.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 82 |
+| Art. 24a | 06.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 82 |
 
 [^1]: SR 312.0
 [^2]: GDB 501.1
-[^3]: GDB 141.113
-[^4]: GDB 141.115
+[^3]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^4]: GDB 141.113
+[^5]: GDB 141.115
