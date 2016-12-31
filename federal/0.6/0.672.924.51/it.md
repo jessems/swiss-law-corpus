@@ -4,26 +4,22 @@ sr: "0.672.924.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/324"
 title: "Convenzione del 2 aprile 2008 tra la Confederazione Svizzera e la Repubblica del Cile per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Prot.)"
 lang: "it"
-version: "2010-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/324/20100505/it/xml/fedlex-data-admin-ch-eli-cc-2010-324-20100505-it-xml-1.xml"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/324/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2010-324-20170101-it-xml-8.xml"
 format: "akn"
 ---
 
 0.672.924.51
 
-RU **2010** 2269; FF **2008** 7675
+<sup></sup>RU **2010** 2269; FF **2008** 7675
 
-Traduzione*[^1]*
+Traduzione
 
-Convenzione <br>tra la Confederazione Svizzera e la Repubblica del Cile <br>per evitare le doppie imposizioni in materia di imposte <br>sul reddito e sul patrimonio
+Convenzione <br>tra la Confederazione Svizzera e la Repubblica del Cile per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio
 
-Conclusa il 2 aprile 2008
+Conclusa il 2 aprile 2008<br>Approvata dall’Assemblea federale il 23 settembre 2009[^1]<br>Entrata in vigore mediante scambio di note il 5 maggio 2010
 
-Approvata dall’Assemblea federale il 23 settembre 2009[^2]
-
-Entrata in vigore mediante scambio di note il 5 maggio 2010
-
-(Stato 5 maggio 2010)
+(Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica del Cile,
 
@@ -222,13 +218,21 @@ Le disposizioni del presente paragrafo non limitano l’applicazione dell’impo
 Tuttavia, tali interessi possono essere tassati anche nello Stato contraente dal quale essi provengono e in conformità alla legislazione di detto Stato, ma, se il beneficiario effettivo degli interessi è un residente dell’altro Stato contraente, l’imposta così applicata non può eccedere:
 
 - a)
-  il 5 per cento dell’ammontare lordo degli interessi percepiti:
-  - (i) sui prestiti concessi da banche e imprese di assicurazione,
-  - (ii) su obbligazioni di prestiti o titoli negoziati in modo importante e regolare in un mercato borsistico regolamentato,
-  - (iii) sulla vendita a credito di macchinari e impianti pagati dall’acquirente a un beneficiario effettivo che è il venditore di tali macchine o impianti;
-- b) il 15 per cento dell’ammontare lordo degli interessi, in tutti gli altri casi.
+  il 4 per cento dell’ammontare lordo degli interessi se il beneficiario effettivo degli interessi è:
+  - (i) una banca,
+  - (ii) un’impresa di assicurazione,
+  - (iii) un’impresa che ricava la maggior parte dei suoi redditi lordi dall’esercizio attivo e regolare di un’attività di prestito o di finanziamento implicante transazioni con persone non associate, se l’impresa non è collegata alla persona che paga gli interessi. Ai fini della presente disposizione, l’espressione «attività di prestito o di finanziamento» comprende l’attività di emissione di lettere di credito, di concessione di garanzie o di fornitura di servizi di carte di credito,
+  - (iv) un’impresa che vende macchinari o impianti, se gli interessi sono pagati in relazione al debito contratto per la vendita a credito di questi macchinari o impianti, o
+  - (v) una qualsiasi altra impresa, a condizione che, durante i tre anni fiscali che precedono l’anno fiscale nel corso del quale sono pagati gli interessi, l’impresa percepisca più del 50 per cento dei suoi impegni dall’emissione di obbligazioni di prestiti sui mercati finanziari o dall’accettazione di depositi contro il pagamento di interessi, e che più del 50 per cento degli attivi dell’impresa sia costituito da crediti nei confronti di persone non associate;
+- b) il 5 per cento dell’ammontare lordo degli interessi maturati su obbligazioni di prestiti o titoli negoziati in modo importante e regolare in un mercato borsistico regolamentato;
+- c) il 15 per cento (il 10 % a partire dal 1° gennaio 2019) dell’ammontare lordo degli interessi, in tutti gli altri casi.
 
-Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità di applicazione di dette limitazioni.
+Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità di applicazione di dette limitazioni.[^2]
+
+2*a*. Ai fini dei numeri (iii) e (v) della lettera a del paragrafo 2, un’impresa non è collegata a una persona se l’impresa non intrattiene con tale persona una relazione come quella menzionata alle lettere a o b del paragrafo 1 dell’articolo 9.[^3]
+
+- 2*b*. a) Nonostante le disposizioni della lettera a del paragrafo 2, se gli interessi indicati in questa lettera sono pagati nel quadro di un accordo comprendente prestiti bilaterali (prestiti «back-to-back») o di altri accordi equivalenti sotto il profilo economico e intesi ad avere un effetto simile a quello di un accordo comprendente prestiti bilaterali, questi interessi possono essere tassati nello Stato contraente dal quale provengono, ma l’imposta così riscossa non può eccedere il 10 per cento dell’ammontare lordo degli interessi nei casi previsti ai numeri (iii) e (v) della lettera summenzionata; e non può eccedere il 5 per cento dell’ammontare lordo degli interessi nei casi previsti ai numeri (i), (ii) e (iv) della stessa lettera.
+- b) Resta inteso che l’espressione «accordo comprendente prestiti bilaterali» include, tra l’altro, qualsiasi tipo di accordo strutturato in modo che un istituto finanziario residente di uno Stato contraente percepisca interessi dall’altro Stato contraente e versi interessi equivalenti a un’altra persona che non avrebbe diritto alla limitazione dell’imposta in virtù della lettera a del paragrafo 2 in riferimento a detti interessi nell’altro Stato contraente se questa persona ricevesse gli interessi direttamente da questo altro Stato.[^4]
 
 <sup>3.</sup> Ai fini del presente articolo, il termine «interessi» designa i redditi provenienti da crediti di ogni natura, corredati o no di diritti di pegno e segnatamente i redditi provenienti da prestiti pubblici e obbligazioni e altri redditi che secondo la legislazione dello Stato da cui provengono soggiacciono allo stesso trattamento fiscale riservato ai redditi da prestiti. Il termine «interessi» non include tuttavia gli elementi considerati dividendi secondo le disposizioni dell’articolo 10.
 
@@ -244,10 +248,10 @@ Le autorità competenti degli Stati contraenti regolano di comune accordo le mod
 
 <sup>2.</sup>
 
-Tuttavia, tali canoni possono essere tassati anche nello Stato contraente dal quale essi provengono e in conformità alla legislazione di detto Stato, ma, se il beneficiario effettivo degli interessi è un residente dell’altro Stato contraente, l’imposta così applicata non può eccedere:
+Tuttavia, tali canoni possono essere tassati anche nello Stato contraente dal quale provengono e in conformità alla legislazione di detto Stato, ma, se il beneficiario effettivo dei canoni è un residente dell’altro Stato contraente, l’imposta così applicata non può eccedere:
 
-- a) il 5 per cento dell’ammontare lordo dei canoni per l’uso o il diritto all’uso di un equipaggiamento industriale, commerciale o scientifico;
-- b) il 10 per cento dell’ammontare lordo dei canoni, in tutti gli altri casi.
+- a) il 2 per cento dell’ammontare lordo dei canoni per l’uso o il diritto all’uso di un equipaggiamento industriale, commerciale o scientifico;
+- b) il 10 per cento dell’ammontare lordo dei canoni, in tutti gli altri casi.[^5]
 
 <sup>3.</sup> Ai fini del presente articolo, il termine «canoni» designa i compensi di ogni natura pagati per l’uso o la concessione in uso di un diritto d’autore su un’opera letteraria, artistica o scientifica (comprese le pellicole cinematografiche o le pellicole, cassette o altri mezzi di riproduzione di suono o di immagini), di brevetti, marchi di fabbrica o di commercio, disegni o modelli, progetti, formule o processi segreti oppure di qualsiasi altro bene o diritto simile nonché per l’uso o la concessione in uso di un equipaggiamento industriale, commerciale o scientifico oppure per informazioni relative a esperienze di carattere industriale, commerciale o scientifico.
 
@@ -436,7 +440,7 @@ Nonostante le disposizioni dell’articolo 4, ogni persona fisica che è membro 
 
 <sup>1.</sup> Per quanto concerne i conti o i fondi d’investimento collettivi (come ad esempio quelli contemplati nella legge cilena n. 18 657 sui fondi d’investimento dei capitali esteri) che sono assoggettati a un’imposta sul rimpatrio («remittance tax») e devono essere amministrati da un residente del Cile, le disposizioni della presente Convenzione non possono essere interpretate come se limitassero il diritto del Cile, in relazione con gli investimenti in beni situati in Cile, di assoggettare tali conti o fondi all’imposta sul rimpatrio.
 
-<sup>2.</sup> Ai fini del paragrafo 3 dell’articolo XXII (Consultazioni) dell’Accordo generale sugli scambi di servizi[^3], gli Stati contraenti convengono che, nonostante le disposizioni di detto paragrafo, in caso di disaccordo fra di loro nello stabilire se una misura rientri nel campo d’applicazione della presente Convenzione, ciascuno di essi ha la facoltà di sottoporre la questione al Consiglio per gli scambi di servizi soltanto con il consenso dei due Stati contraenti, come previsto dal presente paragrafo. Qualsiasi dubbio sull’interpretazione del presente paragrafo deve essere risolto conformemente al paragrafo 3 dell’articolo 24 o, in assenza di un accordo, secondo qualsiasi altra procedura convenuta dagli Stati contraenti.
+<sup>2.</sup> Ai fini del paragrafo 3 dell’articolo XXII (Consultazioni) dell’Accordo generale sugli scambi di servizi[^6], gli Stati contraenti convengono che, nonostante le disposizioni di detto paragrafo, in caso di disaccordo fra di loro nello stabilire se una misura rientri nel campo d’applicazione della presente Convenzione, ciascuno di essi ha la facoltà di sottoporre la questione al Consiglio per gli scambi di servizi soltanto con il consenso dei due Stati contraenti, come previsto dal presente paragrafo. Qualsiasi dubbio sull’interpretazione del presente paragrafo deve essere risolto conformemente al paragrafo 3 dell’articolo 24 o, in assenza di un accordo, secondo qualsiasi altra procedura convenuta dagli Stati contraenti.
 
 <sup>3.</sup> Nessuna disposizione della presente Convenzione limita l’applicazione delle disposizioni della legislazione cilena DL 600 (Statuto dell’investimento estero) in vigore al momento della firma della presente Convenzione e quelle che potranno essere ulteriormente modificate senza alterarne il principio generale.
 
@@ -463,7 +467,7 @@ Le disposizioni della presente Convenzione si applicheranno:
   - (i) alle imposte prelevate alla fonte sui redditi accreditati o pagati il, o dopo il, 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore della Convenzione,
   - (ii) alle rimanenti imposte sul reddito e sul patrimonio per gli anni fiscali che iniziano il, o dopo il, 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore della Convenzione.
 
-<sup>3.</sup> L’Accordo del 1° giugno 2007[^4] tra la Confederazione Svizzera e la Repubblica del Cile per evitare la doppia imposizione di imprese di navigazione aerea internazionale cessa di esplicare i suoi effetti alla data in cui la presente Convenzione entra in vigore.
+<sup>3.</sup> L’Accordo del 1° giugno 2007[^7] tra la Confederazione Svizzera e la Repubblica del Cile per evitare la doppia imposizione di imprese di navigazione aerea internazionale cessa di esplicare i suoi effetti alla data in cui la presente Convenzione entra in vigore.
 
 ###### Art. 29 Disdetta
 
@@ -482,9 +486,8 @@ La presente Convenzione rimarrà in vigore sino alla denuncia da parte di uno de
 
 Fatto a Santiago, il 2 aprile 2008, in duplice esemplare nelle lingue francese, spagnola e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione fra il testo francese e quello spagnolo, prevarrà il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo della Repubblica del Cile: |
+| Per il <br>Consiglio federale svizzero: Michael Ambühl | Per il <br>Governo della Repubblica del Cile: Maria Olivia Recart |
 |---|---|
-| Michael Ambühl | Maria Olivia Recart |
 
 Protocollo
 
@@ -545,7 +548,7 @@ Resta inteso che nei casi di frode fiscale:
 Se il Cile divenisse membro dell’OCSE, le autorità competenti degli Stati contraenti si scambieranno su richiesta le informazioni necessarie per l’amministrazione o l’applicazione della legislazione interna relativa alle imposte oggetto della presente Convenzione nel caso delle società holding.
 
 - a) Gli Stati contraenti convengono che per l’applicazione di questa disposizione saranno scambiate solo le informazioni in possesso delle autorità fiscali e il cui ottenimento non necessita di particolari misure d’indagine.
-- b) Per quanto concerne il presente paragrafo, resta inteso che le società svizzere contemplate dall’articolo 28 capoverso 2 della legge federale del 14 dicembre 1990[^5] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni e le società cilene equivalenti alle suddette società svizzere sono considerate società holding.
+- b) Per quanto concerne il presente paragrafo, resta inteso che le società svizzere contemplate dall’articolo 28 capoverso 2 della legge federale del 14 dicembre 1990[^8] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni e le società cilene equivalenti alle suddette società svizzere sono considerate società holding.
 - c)
   Il presente scambio di informazioni si applicherà alle informazioni concernenti gli anni fiscali che iniziano il, o dopo il, 1° gennaio successivo alla data più recente in cui:
   - (i) il Cile è divenuto membro dell’OCSE, o
@@ -553,12 +556,14 @@ Se il Cile divenisse membro dell’OCSE, le autorità competenti degli Stati con
 
 Fatto a Santiago, il 2 aprile 2008, in duplice esemplare nelle lingue francese, spagnola e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione fra il testo francese e quello spagnolo, prevarrà il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo della Repubblica del Cile: |
+| Per il <br>Consiglio federale svizzero: Michael Ambühl | Per il <br>Governo della Repubblica del Cile: Maria Olivia Recart |
 |---|---|
-| Michael Ambühl | Maria Olivia Recart |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 2010 2267
-[^3]: RS 0.632.20 all. 1.B
-[^4]: [RU 2009 5129 5323]
-[^5]: RS 642.14
+[^1]: RU 2010 2267
+[^2]: Nuovo testo giusta il n. 1 dell’Acc. amichevole del 29 mar. 2021, in vigore dal 29 mar. 2021 e con effetto dal 1° gen. 2017 (RU 2021 350).
+[^3]: Introdotto dal n. 1 dell’Acc. amichevole del 29 mar. 2021, in vigore dal 29 mar. 2021 e con effetto dal 1° gen. 2017 (RU 2021 350).
+[^4]: Introdotto dal n. 1 dell’Acc. amichevole del 29 mar. 2021, in vigore dal 29 mar. 2021 e con effetto dal 1° gen. 2017 (RU 2021 350).
+[^5]: Nuovo testo giusta il n. 2 dell’Acc. amichevole del 29 mar. 2021, in vigore dal 29 mar. 2021 e con effetto dal 1° gen. 2017 (RU 2021 350).
+[^6]: RS 0.632.20 Allegato 1B
+[^7]: [RU 2009 5129, 5323]
+[^8]: RS 642.14

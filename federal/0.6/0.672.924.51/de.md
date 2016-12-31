@@ -4,8 +4,8 @@ sr: "0.672.924.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/324"
 title: "Abkommen vom 2. April 2008 zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.)"
 lang: "de"
-version: "2010-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/324/20100505/de/xml/fedlex-data-admin-ch-eli-cc-2010-324-20100505-de-xml-1.xml"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/324/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2010-324-20170101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 2. April 2008 <br>Von der Bundesversammlung genehmigt am 23. Se
 
 In Kraft getreten durch Notenaustausch am 5. Mai 2010
 
-(Stand am 5. Mai 2010)
+(Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik Chile,
 
@@ -217,16 +217,24 @@ Die Bestimmungen dieses Absatzes schränken die chilenischen Vorschriften über 
 
 <sup>2.</sup>
 
-Diese Zinsen können jedoch auch in dem Vertragsstaat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der Nutzungsberechtigte der Zinsen eine im anderen Vertragsstaat ansässige Person ist, nicht übersteigen:
+Diese Zinsen können jedoch auch in dem Vertragsstaat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn die zur Nutzung der Zinsen berechtigte Person eine im anderen Vertragsstaat ansässige Person ist, nicht übersteigen:
 
 - a)
-  5 Prozent des Bruttobetrags der Zinsen:
-  - (i) auf Darlehen, die von Banken und Versicherungsgesellschaften gewährt werden,
-  - (ii) auf Obligationenanleihen oder anderen Wertschriften, die regelmässig und in erheblichem Ausmass an einer anerkannten Börse gehandelt werden,
-  - (iii) auf Kreditverkäufen von Maschinen und Ausrüstungen für die vom Käufer einem Nutzungsberechtigten, der der Verkäufer der Maschinen und Ausrüstungen ist, gezahlten Zinsen;
-- b) 15 Prozent des Bruttoertrages der Zinsen in allen andern Fällen.
+  4 Prozent des Bruttobetrags der Zinsen, wenn die zur Nutzung der Zinsen berechtigte Person eine der folgenden Personen ist:
+  - (i) eine Bank,
+  - (ii) eine Versicherungsgesellschaft,
+  - (iii) ein Unternehmen, das seine Bruttoeinkünfte hauptsächlich aus der aktiven und regelmässigen Ausübung einer Darlehens- oder Finanzierungstätigkeit erzielt, die Transaktionen mit nicht verbundenen Personen umfasst, wenn das Unternehmen nicht mit dem Zahler der Zinsen verbunden ist. Im Sinne dieser Bestimmung umfasst der Ausdruck «Darlehens- oder Finanzierungstätigkeit» die Tätigkeit der Ausstellung von Kreditbriefen, der Gewährung von Garantien oder der Erbringung von Kreditkartendienstleistungen,
+  - (iv) ein Unternehmen, das Maschinen oder Ausrüstungen verkauft, wenn die Zinsen im Zusammenhang mit der Schuld aus dem Kreditverkauf dieser Maschinen oder Ausrüstungen gezahlt werden, oder
+  - (v) ein anderes Unternehmen, sofern in den drei dem Steuerjahr, in dem die Zinsen gezahlt werden, vorangegangenen Steuerjahren mehr als 50 Prozent seiner Verbindlichkeiten aus der Ausgabe von Obligationen auf Finanzmärkten oder der Entgegennahme von Einlagen gegen Zins stammen und sofern mehr als 50 Prozent der Aktiven des Unternehmens Forderungen gegenüber Personen sind, die nicht mit dem Unternehmen verbunden sind;
+- b) 5 Prozent des Bruttobetrags der Zinsen auf Obligationenanleihen oder anderen Wertschriften, die regelmässig und in erheblichem Ausmass an einer anerkannten Börse gehandelt werden;
+- c) 15 (vom 01.01.2019 an 10) Prozent des Bruttoertrags der Zinsen in allen anderen Fällen.
 
-Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmungen durchzuführen sind.
+Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmungen durchzuführen sind.[^3]
+
+2a. Im Sinne von Absatz 2 Buchstabe a Ziffern iii und v ist ein Unternehmen nicht mit einer Person verbunden, wenn das Unternehmen mit dieser Person nicht in einer Beziehung steht wie in Artikel 9 Absatz 1 Buchstaben a oder b beschrieben.[^4]
+
+- 2b. a) Ungeachtet des Absatzes 2 Buchstabe a können Zinsen im Sinne von Buchstabe a, wenn sie als Teil einer Vereinbarung mit Gegendarlehen («back-to-back loans») oder einer anderen Vereinbarung, die wirtschaftlich gleichwertig ist und mit der eine ähnliche Wirkung wie mit Gegendarlehen beabsichtigt wird, gezahlt werden, in dem Vertragsstaat, aus dem sie stammen, besteuert werden; die Steuer darf aber in den Fällen von Buchstabe a Ziffern iii und v 10 Prozent des Bruttobetrags der Zinsen und in den Fällen von Buchstabe a Ziffern i, ii und iv 5 Prozent des Bruttobetrags der Zinsen nicht übersteigen.
+- b) Es besteht Einvernehmen darüber, dass der Ausdruck «Vereinbarung mit Gegendarlehen» unter anderem jede Art von Vereinbarung umfasst, die so strukturiert ist, dass ein in einem Vertragsstaat ansässiges Finanzinstitut Zinsen aus dem anderen Vertragsstaat erhält und das Finanzinstitut entsprechende Zinsen an eine andere Person zahlt, die keinen Anspruch auf die Steuerbegrenzung nach Absatz 2 Buchstabe a hinsichtlich dieser Zinsen im anderen Vertragsstaat hätte, wenn sie die Zinsen unmittelbar aus diesem Vertragsstaat erhielte.[^5]
 
 <sup>3.</sup> Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus Forderungen jeder Art, auch wenn die Forderungen durch Pfandrechte an Grundstücken gesichert sind, und insbesondere Einkünfte aus öffentlichen Anleihen und aus Obligationen sowie andere Einkünfte, die nach der Steuergesetzgebung des Staates, aus dem sie stammen, der gleichen steuerlichen Behandlung unterliegen wie Einkünfte aus Darlehen. Der Ausdruck «Zinsen» umfasst jedoch nicht Einkünfte, die nach Artikel 10 als Dividenden gelten.
 
@@ -242,10 +250,10 @@ Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einverneh
 
 <sup>2.</sup>
 
-Diese Lizenzgebühren können jedoch auch in dem Vertragsstaat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der Nutzungsberechtigte der Lizenzgebühren eine in dem anderen Vertragsstaat ansässige Person ist, nicht übersteigen:
+Diese Lizenzgebühren können jedoch auch in dem Vertragsstaat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn die zur Nutzung der Lizenzgebühren berechtigte Person eine im anderen Vertragsstaat ansässige Person ist, nicht übersteigen:
 
-- a) 5 Prozent des Bruttobetrags der Lizenzgebühren für die Benutzung oder das Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen;
-- b) 10 Prozent des Bruttobetrags der Lizenzgebühren in allen andern Fällen.
+- a) 2 Prozent des Bruttobetrags der Lizenzgebühren für die Benutzung oder das Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen;
+- b) 10 Prozent des Bruttobetrags der Lizenzgebühren in allen anderen Fällen.[^6]
 
 <sup>3.</sup> Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematografischer Filme und Filme, Kassetten und anderer Aufzeichnungen für die Wiedergabe von Ton oder Bild, von Patenten, Marken, Mustern oder Modellen, Plänen, geheimen Formeln oder Verfahren sowie von allen anderen ähnlichen Gütern oder Rechten oder für die Benutzung oder das Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.
 
@@ -432,7 +440,7 @@ Ungeachtet des Artikels 4 gilt eine natürliche Person, die Mitglied einer diplo
 
 <sup>1.</sup> In Bezug auf chilenische kollektive Anlagekonten oder Anlagefonds (beispielsweise Anlagefonds gemäss dem chilenischen Gesetz Nr. 18 657 über Anlagefonds ausländischen Kapitals in Chile), die einer Überweisungssteuer unterworfen sind und von einer in Chile ansässigen Person verwaltet werden müssen, dürfen die Bestimmungen dieses Abkommens nicht dahin ausgelegt werden, dass in Bezug auf in Chile getätigten Investitionen das Recht Chiles auf Besteuerung von Überweisungen an solche kollektiven Anlagekonten oder -Fonds eingeschränkt würde.
 
-<sup>2.</sup> Im Sinne von Artikel XXII Absatz 3 (Konsultationen) des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^3] besteht Einigkeit zwischen den Vertragsstaaten, dass ungeachtet jener Bestimmung eine Meinungsverschiedenheit über die Frage, ob eine Massnahme unter den Anwendungsbereich dieses Abkommens fällt, nur mit Zustimmung beider Vertragsstaaten im Sinne jener Bestimmung vor den Rat für Dienstleistungshandel gebracht werden kann. Zweifel über die Auslegung dieses Absatzes sind in Anwendung von Artikel 24 Absatz 3 oder, wenn eine Einigung nicht zustande kommt, aufgrund eines anderen von den beiden Vertragsstaaten vereinbarten Verfahrens zu beseitigen.
+<sup>2.</sup> Im Sinne von Artikel XXII Absatz 3 (Konsultationen) des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^7] besteht Einigkeit zwischen den Vertragsstaaten, dass ungeachtet jener Bestimmung eine Meinungsverschiedenheit über die Frage, ob eine Massnahme unter den Anwendungsbereich dieses Abkommens fällt, nur mit Zustimmung beider Vertragsstaaten im Sinne jener Bestimmung vor den Rat für Dienstleistungshandel gebracht werden kann. Zweifel über die Auslegung dieses Absatzes sind in Anwendung von Artikel 24 Absatz 3 oder, wenn eine Einigung nicht zustande kommt, aufgrund eines anderen von den beiden Vertragsstaaten vereinbarten Verfahrens zu beseitigen.
 
 <sup>3.</sup> Dieses Abkommen ist nicht so auszulegen, als schränke es Chile ein, seine innerstaatlichen Bestimmungen DL 600 (Status ausländischer Investitionen) gemäss der im Zeitpunkt der Unterzeichnung des Abkommens geltenden Fassung oder einer allenfalls später modifizierten, jedoch nicht von deren allgemeinem Grundsatz abweichenden Fassung anzuwenden.
 
@@ -459,7 +467,7 @@ Die Bestimmungen dieses Abkommens finden Anwendung:
   - (i) hinsichtlich der an der Quelle erhobenen Steuern auf Beträge, die am oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden Kalenderjahres gezahlt oder gutgeschrieben werden,
   - (ii) hinsichtlich der übrigen Steuern für die Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden Kalenderjahres beginnen.
 
-<sup>3.</sup> Das Abkommen vom 1. Juni 2007[^4] zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile zur Vermeidung der Doppelbesteuerung von Betrieben der Luftfahrt wird mit dem Inkrafttreten dieses Abkommens aufgehoben.
+<sup>3.</sup> Das Abkommen vom 1. Juni 2007[^8] zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile zur Vermeidung der Doppelbesteuerung von Betrieben der Luftfahrt wird mit dem Inkrafttreten dieses Abkommens aufgehoben.
 
 ###### Art. 29 Kündigung
 
@@ -540,7 +548,7 @@ Es besteht Einvernehmen darüber, dass in Bezug auf Steuerbetrugsfälle:
 Wird Chile Mitglied der OECD, so werden die zuständigen Behörden der Vertragsstaaten auf Ersuchen hin die Informationen austauschen, die zur Verwaltung oder Anwendung von innerstaatlichem Recht im Falle von Holdinggesellschaften notwendig sind.
 
 - a) Die Vertragsstaaten stimmen überein, dass aufgrund dieser Bestimmung nur die Informationen ausgetauscht werden, die sich im Besitz der Steuerbehörden befinden und keiner besonderen Ermittlungsmassnahmen bedürfen.
-- b) Es besteht hinsichtlich dieser Bestimmung Einvernehmen darüber, dass die von Artikel 28 Absatz 2 des Bundesgesetzes vom 14. Dezember 1990[^5] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden erfassten schweizerischen Gesellschaften sowie die Gesellschaften des chilenischen Rechts, die den vorerwähnten schweizerischen Gesellschaften entsprechen, als Holdinggesellschaften gelten.
+- b) Es besteht hinsichtlich dieser Bestimmung Einvernehmen darüber, dass die von Artikel 28 Absatz 2 des Bundesgesetzes vom 14. Dezember 1990[^9] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden erfassten schweizerischen Gesellschaften sowie die Gesellschaften des chilenischen Rechts, die den vorerwähnten schweizerischen Gesellschaften entsprechen, als Holdinggesellschaften gelten.
 - c)
   Dieser Informationsaustausch findet Anwendung für Steuerjahre, die am oder nach dem 1. Januar des Jahres beginnen, das auf das Jahr folgt, in dem:
   - (i) Chile Mitglied der OECD geworden ist; oder
@@ -553,6 +561,10 @@ Geschehen zu Santiago, am 2. April 2008, im Doppel in französischer, spanischer
 
 [^1]: AS 2010 2267
 [^2]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass vorgenommen.
-[^3]: SR 0.632.20 Anhang 1.B
-[^4]: [AS 2009 5129 5323]
-[^5]: SR 642.14
+[^3]: Fassung gemäss Ziff. 1 der Verständigungsvereinbarung vom 29. März 2021, in Kraft seit 29. März 2021 und mit Wirkung seit 1. Jan. 2017 (AS 2021 350).
+[^4]: Eingefügt durch Ziff. 1 der Verständigungsvereinbarung vom 29. März 2021, in Kraft seit 29. März 2021 und mit Wirkung seit 1. Jan. 2017 (AS 2021 350).
+[^5]: Eingefügt durch Ziff. 1 der Verständigungsvereinbarung vom 29. März 2021, in Kraft seit 29. März 2021 und mit Wirkung seit 1. Jan. 2017 (AS 2021 350).
+[^6]: Fassung gemäss Ziff. 2 der Verständigungsvereinbarung vom 29. März 2021, in Kraft seit 29. März 2021 und mit Wirkung seit 1. Jan. 2017 (AS 2021 350).
+[^7]: SR 0.632.20 Anhang 1B
+[^8]: [AS 2009 5129, 5323]
+[^9]: SR 642.14
