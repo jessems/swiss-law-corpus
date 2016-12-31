@@ -4,15 +4,15 @@ sr: "420.124.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/816"
 title: "Regolamento sui sussidi del 13 novembre 2013 della Commissione per la tecnologia e l'innovazione"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/816/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-816-20140101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/816/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-816-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 420.124.2
 Regolamento sui sussidi
 della Commissione per la tecnologia e l’innovazione
-del 13 novembre 2013 (Stato 1° gennaio 2014)
+del 13 novembre 2013 (Stato 1° gennaio 2017)
 approvato dal Consiglio federale il 29 novembre 2013
 
 La Commissione per la tecnologia e l’innovazione (CTI),
@@ -106,10 +106,10 @@ a.
 
 una descrizione del progetto;
 
-b.
+b.3
 
-i costi complessivi previsti, ripartiti in base agli anni secondo le categorie di
-spesa di cui all’articolo 8 capoverso 2;
+il probabile preventivo di progetto, ripartito in base agli anni secondo le
+categorie di spesa di cui all’articolo 8 capoverso 2;
 
 c.
 
@@ -147,21 +147,25 @@ il contributo allo sviluppo sostenibile.
 
 4 La domanda deve essere conforme ai requisiti formali della CTI. Per presentare la
 
-domanda occorre avvalersi del relativo modulo di richiesta3.
-5 La domanda può essere presentata in italiano, francese, tedesco o inglese.
+domanda occorre avvalersi del relativo modulo di richiesta4.
 
 3
+4
 
 2
 
-Reperibile nel seguente link: www.kti.admin.ch > Promozione di R&S > Domanda
-di progetto
+Nuovo testo giusta il n. I del R della CTI dell’11 ott. 2016, approvato dal CF il 16 nov.
+2016, in vigore dal 1° gen. 2017 (RU 2016 4255).
+Reperibile nel seguente link: www.kti.admin.ch > Possibilità di promozione > Per
+ricercatori > Progetti R&S
 
 Sussidi della CTI. R
 
-Art. 5
-
 420.124.2
+
+5 La domanda può essere presentata in italiano, francese, tedesco o inglese.
+
+Art. 5
 
 Prestazioni in contanti dei partner attuatori
 (art. 19 cpv. 2 lett. d LPRI; art. 30 O-LPRI)
@@ -218,46 +222,41 @@ le disposizioni e i termini di consegna dei rapporti alla CTI.
 
 2 Se la CTI esige dai richiedenti una convenzione sulla proprietà intellettuale e sui
 
-diritti di utilizzazione, tale convenzione deve adempiere i requisiti di cui all’articolo 41 O-LPRI4 ed essere disponibile al momento della conclusione del contratto.
+diritti di utilizzazione, tale convenzione deve adempiere i requisiti di cui all’articolo 41 O-LPRI5 ed essere disponibile al momento della conclusione del contratto.
 3 La CTI fornisce le sue prestazioni solo dopo che il contratto è stato firmato da tutte
 le parti coinvolte nel progetto.
 
-Art. 8
-
-Calcolo dei sussidi
-(art. 19 cpv. 2 lett. d e 24 cpv. 3 LPRI; art. 37 e 38 O-LPRI)
-
-1 I sussidi della CTI e la partecipazione dei partner attuatori sono calcolati in base ai
-
-costi complessivi computabili del progetto.
-4
+5
 
 RS 420.11
 
 3
 
 420.124.2
+Art. 86
 
 Promozione della ricerca e dell'innovazione
 
-2 Sono considerati costi complessivi computabili del progetto:
+Calcolo dei sussidi per il progetto
+(art. 19 cpv. 2 lett. d e 23 cpv. 1 lett. b LPRI)
 
+1 I sussidi della CTI per il progetto sono calcolati in base al preventivo presentato.
+2 Per il calcolo dei sussidi della CTI per il progetto sono computabili i seguenti costi
+
+del progetto preventivati:
 a.
 
-i costi per il personale che collabora al progetto e la retribuzione per le prestazioni relative al progetto fornite da terzi nell’ambito della ricerca;
+i costi per il personale di cui all’articolo 8b;
 
 b.
 
-i costi per apparecchiature e materiale connessi al progetto;
+i costi materiali, purché siano necessari alla realizzazione del progetto, non
+riguardino la dotazione di base di un centro di ricerca e non siano coperti
+dalle prestazioni in contanti del partner attuatore secondo l’articolo 5; possono esservi inclusi i costi per apparecchiature, materiale di consumo, prestazioni di terzi e viaggi; i costi materiali possono essere fatti valere come
+costi d’investimento o come costi di utilizzazione.
 
-c.
+3 Non sono computabili segnatamente i costi per:
 
-i costi per l’utilizzazione di apparecchiature, impianti sperimentali e di produzione e altri costi connessi al progetto, segnatamente per l’infrastruttura e
-le spese di viaggio.
-
-3 Non rientrano tra i costi complessivi computabili del progetto, segnatamente i costi
-
-per:
 a.
 
 l’ottimizzazione del prodotto;
@@ -274,15 +273,103 @@ d.
 
 la commercializzazione.
 
-4 I sussidi della CTI sono di norma calcolati in modo tale da coprire i costi dei centri
+Art. 8a7
 
-di ricerca aventi diritto al sussidio secondo il capoverso 2 lettera a e, in casi motivati,
-i costi secondo il capoverso 2 lettera b.
-5 In ogni caso, la CTI si assume al massimo la metà dei costi complessivi computa-
+Partecipazione dei partner attuatori ai costi di progetto
+(art.19 cpv. 2 lett. d e 23 cpv. 1 lett. b LPRI)
 
-bili del progetto. Sono fatti salvi i sussidi della CTI di maggiore entità per i progetti
-di cui all’articolo 19 capoverso 3 LPRI e l’articolo 30 O-LPRI5.
-6 ...6
+1 I partner attuatori partecipano ai costi di progetto con un importo pari almeno ai
+sussidi della CTI calcolati secondo l’articolo 8 capoverso 2.
+2 Ai costi per il personale computabili del partner attuatore si applicano le tariffe
+massime di cui all’articolo 8b capoverso 2.
+3I
+
+costi materiali computabili del partner attuatore devono essere direttamente
+riconducibili al progetto e corrispondere ai costi effettivi.
+
+4 La CTI può corrispondere sussidi di importo maggiore per i progetti secondo
+
+l’articolo 19 capoverso 3 LPRI e l’articolo 30 O-LPRI8.
+Art. 8b9
+
+Costi per il personale considerati nel calcolo dei sussidi
+per il progetto
+(art. 19 cpv. 2 lett. d e 23 cpv. 1 lett. b LPRI)
+
+1 Per il versamento dei costi salariali, la CTI calcola tariffe medie per ogni funzione
+
+e centro di ricerca per il periodo finanziario successivo al conteggio. Sono determinanti i salari lordi secondo la tabella salariale dei centri di ricerca. Se le tariffe medie
+6
+7
+8
+9
+
+4
+
+Nuovo testo giusta il n. I del R della CTI dell’11 ott. 2016, approvato dal CF il 16 nov.
+2016, in vigore dal 1° gen. 2017 (RU 2016 4255).
+Introdotto dal n. I del R della CTI dell’11 ott. 2016, approvato dal CF il 16 nov. 2016,
+in vigore dal 1° gen. 2017 (RU 2016 4255).
+RS 420.11
+Introdotto dal n. I del R della CTI dell’11 ott. 2016, approvato dal CF il 16 nov. 2016,
+in vigore dal 1° gen. 2017 (RU 2016 4255).
+
+Sussidi della CTI. R
+
+420.124.2
+
+sono superiori alle tariffe massime di cui al capoverso 2, queste ultime sono determinanti.
+2 Per le seguenti funzioni si applicano le tariffe massime orarie elencate di seguito:
+
+a.
+
+responsabile di progetto,
+
+105 franchi;
+
+b.
+
+sostituto responsabile di progetto,
+
+87 franchi;
+
+c.
+
+scienziato esperto,
+
+71 franchi;
+
+d.
+
+collaboratore scientifico,
+
+60 franchi;
+
+e.
+
+collaboratore specializzato,
+
+54 franchi;
+
+f.
+
+dottorando / ausiliario,
+
+32 franchi.
+
+3 Per
+
+ogni persona possono essere conteggiate al massimo 1824 ore lavorative
+all’anno. Nel caso del responsabile di progetto e del sostituto responsabile di progetto, il numero di ore può essere ridotto fino al 20 per cento delle ore lavorative annuali in base al carico di lavoro inerente alla funzione.
+
+4A
+
+titolo d’indennizzo per i contributi del datore di lavoro secondo
+LAVS/LAI/LIPG/LPP e LADI, la CTI versa un importo forfettario corrispondente al
+20 per cento dei costi salariali secondo il capoverso 1.
+
+5 Per i collaboratori al progetto la cui assunzione è già finanziata interamente
+dall’ente pubblico o da terzi non possono essere fatti valere costi per il personale.
 
 Art. 9
 
@@ -300,11 +387,6 @@ Tipi di progetto e condizioni
 
 1 La CTI può sostenere progetti senza partner attuatori se:
 
-5
-6
-
-4
-
 a.
 
 si tratta di un progetto con un potenziale innovativo superiore alla media;
@@ -314,14 +396,7 @@ b.
 allo stato attuale della ricerca i rischi dello sfruttamento dell’innovazione sul
 mercato sono considerati elevati e di, conseguenza, la partecipazione finanziaria dei partner attuatori non è realizzabile; e
 
-RS 420.11
-Non ancora in vigore. Vedi l’art . 26 cpv. 2 qui appresso.
-
-Sussidi della CTI. R
-
 c.
-
-420.124.2
 
 grazie al progetto l’obiettivo di convincere potenziali partner attuatori dell’attrattività di uno sfruttamento commerciale dei risultati della ricerca appare raggiungibile.
 
@@ -331,7 +406,12 @@ a.
 
 per 18 mesi al massimo;
 
+5
+
+420.124.2
 b.
+
+Promozione della ricerca e dell'innovazione
 
 per 36 mesi al massimo se si tratta di progetti nell’ambito dei mandati attribuiti dal Consiglio federale per la realizzazione di programmi di promozione
 nel settore energetico.
@@ -354,7 +434,7 @@ Art. 12
 definisce i dettagli relativi al bando di concorso e alla valutazione del progetto.
 2 Se la CTI concede una parte del proprio sussidio per lavori legati al progetto a un
 
-partner di ricerca straniero (art. 32 cpv. 2 O-LPRI7), il partner di ricerca svizzero
+partner di ricerca straniero (art. 32 cpv. 2 O-LPRI10), il partner di ricerca svizzero
 conclude un accordo con il partner di ricerca straniero. Tale accordo stabilisce la
 quota legata alle prestazioni del partner di ricerca straniero. L’accordo deve essere
 disponibile al momento della conclusione di un contratto secondo l’articolo 7.
@@ -376,16 +456,6 @@ ricerca avente diritto al sussidio.
 2 Gli studi preliminari servono a valutare il potenziale di sfruttamento dei progetti
 
 d’innovazione delle imprese. Si tratta in particolare di:
-7
-
-RS 420.11
-
-5
-
-420.124.2
-
-Promozione della ricerca e dell'innovazione
-
 a.
 
 studio dei concept e ideazione di progetti;
@@ -397,10 +467,18 @@ analisi del potenziale d’innovazione e di mercato di processi, prodotti, servi
 3 Gli accrediti non sono concessi per progetti che:
 
 a.
+10
+
+6
 
 sono stati avviati prima della presentazione della domanda; o
+RS 420.11
+
+Sussidi della CTI. R
 
 b.
+
+420.124.2
 
 beneficiano già di altri fondi pubblici.
 
@@ -461,11 +539,35 @@ deve essere presentata una domanda secondo l’articolo 4.
 domanda secondo l’articolo 4. Il sussidio accordato può differire dall’importo della
 garanzia di assunzione dei costi.
 
-6
-
-Sussidi della CTI. R
+7
 
 420.124.2
+
+Promozione della ricerca e dell'innovazione
+
+Sezione 7:11 Sussidi overhead
+(art. 24 cpv. 3 LPRI; art. 37 e 38 O-LPRI)
+
+Art. 16a
+1 I sussidi per i costi indiretti di ricerca (overhead) sono concessi nel quadro della
+
+promozione degli strumenti di cui all’articolo 2 lettere a, b e d.
+2 I sussidi overhead sono calcolati in base all’aliquota in vigore al momento della
+
+presentazione della domanda.
+3 L’aliquota applicabile al calcolo dei sussidi overhead è definita, per l’anno civile
+
+successivo, nell’anno in cui è effettuato il calcolo.
+4 I sussidi overhead sono calcolati in base ai costi per il personale approvati nel
+
+singolo caso in base all’articolo 8b.
+5 I costi materiali non danno diritto a sussidi overhead.
+6 I sussidi overhead sono dichiarati separatamente per l’intero progetto nella deci-
+
+sione di promozione dei progetti.
+7 I sussidi overhead sono versati unitamente alle rate dei sussidi per i costi diretti di
+
+ricerca e secondo la medesima percentuale di ripartizione degli stessi.
 
 Capitolo 3: Sostegno all’imprenditorialità fondata sulla scienza
 (art. 20 LPRI)
@@ -473,8 +575,8 @@ Capitolo 3: Sostegno all’imprenditorialità fondata sulla scienza
 Art. 17
 
 Provvedimenti di sensibilizzazione e formazione
-(art. 20 cpv. 1 LPRI)
 
+(art. 20 cpv. 1 LPRI)
 1 Mediante sussidi la CTI sostiene programmi e iniziative di sensibilizzazione desti-
 
 nati a potenziali imprenditori e alla formazione di giovani imprenditori prima e dopo
@@ -497,7 +599,18 @@ la motivazione dei partecipanti e la qualità della loro idea commerciale.
 di scelta dei partecipanti, il contenuto, la portata e la valutazione del programma o
 dell’iniziativa, nonché un tetto massimo di spesa.
 
+11
+
+8
+
+Introdotta dal n. I del R della CTI dell’11 ott. 2016, approvato dal CF il 16 nov. 2016,
+in vigore dal 1° gen. 2017 (RU 2016 4255).
+
+Sussidi della CTI. R
+
 Art. 18
+
+420.124.2
 
 Sostegno alla costituzione e allo sviluppo di imprese la cui attività
 è fondata sulla scienza
@@ -540,12 +653,7 @@ b.
 
 i diritti e i doveri dei giovani imprenditori o dell’impresa.
 
-7
-
-420.124.2
 Art. 19
-
-Promozione della ricerca e dell'innovazione
 
 Marchio CTI start-up
 
@@ -574,8 +682,12 @@ le reti tematiche nazionali;
 b.
 
 il mentoring per l’innovazione;
+9
 
+420.124.2
 c.
+
+Promozione della ricerca e dell'innovazione
 
 le piattaforme tematiche.
 
@@ -611,8 +723,6 @@ Sussidi alle reti tematiche nazionali
 1 La CTI promuove le reti tematiche di portata nazionale.
 2 Le reti devono segnatamente soddisfare le seguenti condizioni:
 
-8
-
 a.
 
 il tema d’innovazione trattato dalla rete ha un potenziale considerevole per
@@ -622,10 +732,6 @@ b.
 
 la ricerca applicata in tale ambito richiede un periodo dai quattro agli otto
 anni;
-
-Sussidi della CTI. R
-
-420.124.2
 
 c.
 
@@ -647,7 +753,7 @@ domanda deve costituire una base sufficiente per la valutazione tecnicoscientifi
 
 5 Deve essere conforme ai requisiti formali della CTI e va presentata utilizzando il
 
-relativo modulo di richiesta8.
+relativo modulo di richiesta12.
 6 Se approva una domanda la CTI conclude un contratto con il richiedente secondo
 
 l’articolo 20 capoverso 2.
@@ -656,6 +762,17 @@ l’articolo 20 capoverso 2.
 una componente legata alle prestazioni e di una componente che dipende dalla
 capacità della rete di far confluire fondi di terzi. L’importo massimo annuale per
 ciascuna rete ammonta a 500 000 franchi.
+12
+
+10
+
+www.kti.admin.ch > Possibilità di promozione > Altre possibilità di promozione >
+Promozione di eventi
+
+Sussidi della CTI. R
+
+420.124.2
+
 8 I sussidi sono concessi per quattro anni.
 9 Un
 
@@ -687,8 +804,6 @@ l’articolo 18.
 3 La CTI seleziona mentori dell’innovazione nei limiti dei fondi disponibili.
 4 I mentori devono soddisfare le seguenti condizioni:
 
-8
-
 a.
 
 attestare una lunga esperienza nell’economia e nella ricerca applicata;
@@ -697,14 +812,7 @@ b.
 
 avere ottimi contatti con le istituzioni di ricerca pubblica;
 
-www.kti.admin.ch > Promozione TST
-
-9
-
-420.124.2
 c.
-
-Promozione della ricerca e dell'innovazione
 
 disporre di ottime conoscenze nel campo del trasferimento di sapere e tecnologie a livello nazionale e internazionale.
 
@@ -713,7 +821,7 @@ disporre di ottime conoscenze nel campo del trasferimento di sapere e tecnologie
 propria candidatura alla CTI.
 6 La candidatura deve essere conforme ai requisiti formali della CTI. Il dossier di
 
-candidatura va presentato insieme al relativo modulo.9
+candidatura va presentato insieme al relativo modulo.13
 7 Se
 
 approva una candidatura la CTI conclude un contratto con il mentore
@@ -740,6 +848,16 @@ incontri e piattaforme virtuali destinati allo scambio di informazioni tra i cen
 riceca e l’economia su temi importanti legati all’innovazione.
 2 Le piattaforme devono segnatamente soddisfare le seguenti condizioni:
 
+13
+
+www.kti.admin.ch > Promozione TST > Mentori dell’innovazione
+
+11
+
+420.124.2
+
+Promozione della ricerca e dell'innovazione
+
 a.
 
 la piattaforma tematica apporta un notevole valore aggiunto all’economia o
@@ -759,23 +877,11 @@ la piattaforma può dimostrare che svolge compiti secondo il capoverso 1 sulla b
 domanda deve costituire una base sufficiente per la valutazione tecnicoscientifica ed economica.
 
 4 Deve essere conforme ai requisiti formali della CTI. Per presentare la domanda
-occorre avvalersi del relativo modulo di richiesta10.
+occorre avvalersi del relativo modulo di richiesta14.
 5 Se approva una domanda la CTI conclude un contratto con il richiedente secondo
 
 l’articolo 20 capoverso 2.
 6 I sussidi della CTI ammontano al massimo alla metà delle spese dichiarate.
-
-9
-10
-
-10
-
-www.kti.admin.ch > Promozione TST > Mentori dell’innovazione
-www.kti.admin.ch > Promozione TST > Piattaforme di informazioni
-
-Sussidi della CTI. R
-
-420.124.2
 
 Capitolo 5:
 Integrità scientifica e buona prassi scientifica; obblighi d’informare
@@ -795,22 +901,52 @@ Obblighi d’informare
 Chi conclude con la CTI un accordo di sostegno è tenuto a informare spontaneamente e tempestivamente la CTI su tutti gli aspetti essenziali del rapporto contrattuale, in
 particolare su fatti che possano compromettere il corretto adempimento degli obblighi contrattuali.
 
-Capitolo 6: Entrata in vigore
+Capitolo 6: Disposizioni finali15
+Art. 25a16
+
+Disposizione transitoria della modifica dell’11 ottobre 2016
+
+Le domande presentate entro il 31 dicembre 2016 sono valutate in base al diritto
+anteriore.
+
+14
+15
+16
+
+12
+
+www.kti.admin.ch > Promozione TST > Piattaforme di informazioni
+Nuovo testo gisuta il n. I del R della CTI dell’11 ott. 2016, approvato dal CF il 16 nov.
+2016, in vigore dal 1° gen. 2017 (RU 2016 4255).
+Introdotto dal n. I del R della CTI dell’11 ott. 2016, approvato dal CF il 16 nov. 2016, in
+vigore dal 1° gen. 2017 (RU 2016 4255).
+
+Sussidi della CTI. R
+
 Art. 26
-1 Fatto salvo il capoverso 2, il presente regolamento entra in vigore il 1° gennaio
-2014.
-2 L’articolo 8 capoverso 6 entra in vigore contemporaneamente agli articoli 37 e 38
-
-O-LPRI11.
-
-11
-
-RS 420.11
-
-11
 
 420.124.2
 
-12
+Entrata in vigore17
+
+1 Fatto salvo il capoverso 2, il presente regolamento entra in vigore il 1° gennaio
+2014.
+2 L’articolo 8 capoverso 618 entra in vigore contemporaneamente agli articoli 37 e
+38 O-LPRI19.
+
+17
+18
+19
+
+Introdotta dal n. I del R della CTI dell’11 ott. 2016, approvato dal CF il 16 nov. 2016, in
+vigore dal 1° gen. 2017 (RU 2016 4255).
+Privo d'oggetto.
+RS 420.11
+
+13
+
+420.124.2
+
+14
 
 Promozione della ricerca e dell'innovazione

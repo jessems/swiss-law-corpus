@@ -4,8 +4,8 @@ sr: "420.124.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/816"
 title: "Beitragsreglement vom 13. November 2013 der Kommission für Technologie und Innovation"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/816/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-816-20140101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/816/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-816-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ der Kommission für Technologie und Innovation
 
 420.124.2
 
-vom 13. November 2013 (Stand am 1. Januar 2014)
+vom 13. November 2013 (Stand am 1. Januar 2017)
 vom Bundesrat genehmigt am 29. November 2013
 
 Die Kommission für Technologie und Innovation (KTI),
@@ -62,6 +62,10 @@ b.
 
 Beiträge an Projekte ohne Umsetzungspartner;
 
+c.
+
+Gutschriften für Vorstudien (Innovationsschecks);
+
 AS 2013 4627
 1
 SR 420.1
@@ -71,19 +75,12 @@ SR 420.11
 1
 
 420.124.2
+d.
+Art. 3
 
 Förderung der Forschung und Innovation
 
-c.
-
-Gutschriften für Vorstudien (Innovationsschecks);
-
-d.
-
 Kostengutsprachen.
-
-Art. 3
-
 Beitragsdauer
 
 Die KTI unterstützt ein Projekt höchstens bis zum Nachweis der Marktfähigkeit der
@@ -106,10 +103,9 @@ a.
 
 einen Projektbeschrieb;
 
-b.
+b.3
 
-die voraussichtlichen Gesamtprojektkosten, aufgeschlüsselt pro Jahr nach
-den Aufwandkategorien gemäss Artikel 8 Absatz 2;
+das voraussichtliche Projektbudget, aufgeschlüsselt pro Jahr nach den Aufwandkategorien gemäss Artikel 8 Absatz 2;
 
 c.
 
@@ -147,15 +143,18 @@ den Beitrag zur nachhaltigen Entwicklung.
 
 4 Das Gesuch muss in formeller Hinsicht den Anforderungen der KTI entsprechen.
 
-Es ist mit dem entsprechenden Gesuchformular einzureichen.3
-
+Es ist mit dem entsprechenden Gesuchformular einzureichen.4
 3
+4
 
 2
 
-Zu finden unter www.kti.admin.ch > F&E-Projektförderung > Projekt beantragen
+Fassung gemäss Ziff. I des R der KTI vom 11. Okt. 2016, vom BR genehmigt am
+16. Nov. 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 4255).
+Zu finden unter www.kti.admin.ch > Unsere Förderangebote > Für Forschende >
+F&E-Projekte
 
-Beitragsreglement der KTI
+Kommission für Technologie und Innovation. Beitragsreglement
 
 420.124.2
 
@@ -221,10 +220,10 @@ KTI.
 
 2 Verlangt die KTI von den Gesuchstellerinnen und Gesuchstellern eine Vereinba-
 
-rung über das geistige Eigentum und die Nutzungsrechte, so muss diese den Anforderungen von Artikel 41 V-FIFG4 entsprechen und beim Abschluss des Vertrags
+rung über das geistige Eigentum und die Nutzungsrechte, so muss diese den Anforderungen von Artikel 41 V-FIFG5 entsprechen und beim Abschluss des Vertrags
 vorliegen.
 
-4
+5
 
 SR 420.11
 
@@ -237,32 +236,31 @@ Förderung der Forschung und Innovation
 3 Die KTI erbringt ihre Leistungen erst dann, wenn der Vertrag von allen am Projekt
 
 beteiligten Parteien unterzeichnet ist.
-Art. 8
+Bemessung der Projektbeiträge
 
-Bemessung der Beiträge
-(Art. 19 Abs. 2 Bst. d und 24 Abs. 3 FIFG; Art. 37 und 38 V-FIFG)
+Art. 86
 
-1 Die Beiträge der KTI sowie die Beteiligung der Umsetzungspartner werden auf der
-Grundlage der anrechenbaren Gesamtprojektkosten bemessen.
-2 Zu den anrechenbaren Gesamtprojektkosten gehören:
+(Art. 19 Abs. 2 Bst. d und 23 Abs. 1 Bst. b FIFG)
+1 Die Projektbeiträge der KTI werden auf der Grundlage des eingereichten Projekt-
 
+budgets bemessen.
+2 Für die Berechnung der Projektbeiträge der KTI sind von den budgetierten Pro-
+
+jektkosten anrechenbar:
 a.
 
-die Personalkosten für Projektmitarbeiterinnen und -mitarbeiter sowie das
-Entgelt für projektbezogene Leistungen Dritter im Bereich der Forschung;
+die Personalkosten nach Artikel 8b;
 
 b.
 
-die projektbezogenen Kosten für Apparate sowie Materialkosten;
+die Sachkosten, soweit sie für die Realisierung des Projekts erforderlich
+sind, nicht die Grundausstattung einer Forschungsstätte betreffen und nicht
+durch die Barleistungen des Umsetzungspartners nach Artikel 5 gedeckt
+sind; darunter können Kosten für Apparate, Verbrauchsmaterial, Drittleistungen und Reisen fallen; die Sachkosten können als Investition oder als
+Nutzung geltend gemacht werden.
 
-c.
+3 Nicht anrechenbar sind namentlich die Kosten für:
 
-die Kosten für die Nutzung von Apparaten, Versuchs- und Produktionsanlagen sowie weitere projektbezogene Kosten namentlich für Infrastruktur und
-Reisespesen.
-
-3 Nicht zu den anrechenbaren Gesamtprojektkosten zählen namentlich die Kosten
-
-für:
 a.
 
 die Optimierung des Produkts;
@@ -279,34 +277,106 @@ d.
 
 die Markteinführung.
 
-4 Die KTI-Beiträge werden in der Regel so bemessen, dass sie die den beitragsbe-
+Art. 8a7
 
-rechtigten Forschungsstätten entstandenen Kosten nach Absatz 2 Buchstabe a, in
-begründeten Fällen zudem die Kosten nach Absatz 2 Buchstabe b decken.
-5 In jedem Fall übernimmt die KTI jedoch höchstens die Hälfte der anrechenbaren
+Beteiligung der Umsetzungspartner an den Projektkosten
+(Art. 19 Abs. 2 Bst. d und 23 Abs. 1 Bst. b FIFG)
 
-Gesamtprojektkosten. Vorbehalten bleiben höhere KTI-Beiträge für Projekte nach
-Artikel 19 Absatz 3 FIFG und Artikel 30 V-FIFG5.
-6 …6
+1 Die Umsetzungspartner beteiligen sich an den Projektkosten in mindestens der
 
+Höhe der nach Artikel 8 Absatz 2 berechneten Projektbeiträge der KTI.
+2 Für die anrechenbaren Personalkosten der Umsetzungspartner gelten die Maximal-
+
+tarife nach Artikel 8b Absatz 2.
+3 Die
+
+anrechenbaren Sachkosten der Umsetzungspartner müssen in direktem
+Zusammenhang mit dem Projekt stehen und den tatsächlichen Kosten entsprechen.
+
+4 Vorbehalten bleiben höhere KTI-Beiträge für Projekte nach Artikel 19 Absatz 3
+
+FIFG und nach Artikel 30 V-FIFG8.
+
+6
+7
+8
+
+4
+
+Fassung gemäss Ziff. I des R der KTI vom 11. Okt. 2016, vom BR genehmigt am
+16. Nov. 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 4255).
+Eingefügt durch Ziff. I des R der KTI vom 11. Okt. 2016, vom BR genehmigt am
+16. Nov. 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 4255).
+SR 420.11
+
+Kommission für Technologie und Innovation. Beitragsreglement
+
+Art. 8b9
+
+420.124.2
+
+Personalkosten zur Berechnung der Projektbeiträge
+(Art. 19 Abs. 2 Bst. d und 23 Abs. 1 Bst. b FIFG)
+
+1 Zur
+
+Entrichtung der Lohnkosten berechnet die KTI pro Personalfunktion und
+Forschungsstätte Durchschnittstarife für die der Berechnung folgende Finanzperiode. Massgebend sind die Bruttolöhne gemäss Gehaltstabellen der Forschungsstätten. Liegen die Durchschnittstarife über den Maximaltarifen nach Absatz 2, so
+kommen Letztere zur Anwendung.
+
+2 Es gelten für folgende Personalfunktionen die nachstehenden Maximaltarife pro
+
+Stunde:
+a.
+
+Projektleiterin/Projektleiter:
+
+105 Franken;
+
+b.
+
+stellvertretende Projektleiterin / stellvertretender Projektleiter:
+
+87 Franken;
+
+c.
+
+erfahrene Wissenschaftlerin / erfahrener Wissenschaftler:
+
+71 Franken;
+
+d.
+
+wissenschaftliche Mitarbeiterin / wissenschaftlicher Mitarbeiter: 60 Franken;
+
+e.
+
+Fachmitarbeiterin/Fachmitarbeiter:
+
+54 Franken;
+
+f.
+
+Doktorandin/Doktorand und Hilfskraft:
+
+32 Franken.
+
+3 Pro Person können höchstens 1824 Arbeitsstunden pro Jahr angerechnet werden.
+
+Für die Projektleitung und die stellvertretende Projektleitung kann die Stundenanzahl je nach funktionsbezogenem Aufwand bis auf 20 Prozent der Jahresarbeitsstunden begrenzt werden.
+4 Zur Abgeltung der Arbeitgeberbeiträge nach AHVG/IVG/EOG, BVG und AVIG
+
+entrichtet die KTI eine Pauschale von 20 Prozent basierend auf den Lohnkosten
+nach Absatz 1.
+5 Für Projektmitarbeiterinnen und -mitarbeiter, deren Anstellung durch die öffent-
+
+liche Hand oder andere Drittmittel bereits voll finanziert ist, können keine Personalkosten geltend gemacht werden.
 Art. 9
 
 Ausschluss direkter Beiträge an die Umsetzungspartner
 
 Direkte Beiträge an die Umsetzungspartner beitragsberechtigter Forschungsstätten
 sind ausgeschlossen.
-
-5
-6
-
-4
-
-SR 420.11
-Noch nicht in Kraft. Siehe Art. 26 Abs. 2 hiernach.
-
-Beitragsreglement der KTI
-
-420.124.2
 
 3. Abschnitt: Beiträge an Projekte ohne Umsetzungspartner
 (Art. 19 Abs. 3 FIFG)
@@ -319,8 +389,18 @@ Art der Projekte und Voraussetzungen
 
 a.
 
+9
+
 es sich um Vorhaben mit überdurchschnittlich hohem Innovationspotenzial
 handelt;
+Eingefügt durch Ziff. I des R der KTI vom 11. Okt. 2016, vom BR genehmigt am
+16. Nov. 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 4255).
+
+5
+
+420.124.2
+
+Förderung der Forschung und Innovation
 
 b.
 
@@ -358,23 +438,22 @@ Die Vereinbarung legt die Einzelheiten der Programmausschreibung und der Projekt
 2 Gewährt
 
 sie einen Teil ihres Beitrags für Projektarbeiten eines ausländischen
-Forschungspartners (Art. 32 Abs. 2 V-FIFG7), so schliesst der schweizerische Forschungspartner mit dem ausländischen Forschungspartner eine Vereinbarung ab. Die
+Forschungspartners (Art. 32 Abs. 2 V-FIFG10), so schliesst der schweizerische Forschungspartner mit dem ausländischen Forschungspartner eine Vereinbarung ab. Die
 Vereinbarung legt den Leistungsanteil des ausländischen Forschungspartners fest.
 Sie muss beim Abschluss des Vertrags nach Artikel 7 vorliegen.
-
 3 Das Verfahren zur Gewährung der Beiträge sowie deren Bemessung richten sich
 
 nach diesem Reglement.
 
-7
+10
+
+6
 
 SR 420.11
 
-5
+Kommission für Technologie und Innovation. Beitragsreglement
 
 420.124.2
-
-Förderung der Forschung und Innovation
 
 5. Abschnitt: Gutschriften für Vorstudien (Innovationsschecks)
 (Art. 19 Abs. 4 FIFG)
@@ -408,9 +487,8 @@ b.
 
 bereits durch andere öffentliche Mittel gefördert werden.
 
-4 Ein Unternehmen kann alle zwei Jahre höchstens einen Innovationsscheck erhal-
+4 Ein Unternehmen kann alle zwei Jahre höchstens einen Innovationsscheck erhalten.
 
-ten.
 Art. 14
 
 Verfahren
@@ -435,8 +513,6 @@ Gesuch
 partner bei der KTI vorerst ein Gesuch um eine Kostengutsprache einreichen.
 2 Das Gesuch muss umfassen:
 
-6
-
 a.
 
 einen Projektbeschrieb, der den Innovationsgehalt erkennen lässt, gemessen
@@ -453,12 +529,12 @@ die beantragte Kostengutsprache;
 d.
 
 die voraussichtlichen Eigenleistungen der Umsetzungspartner.
-
-Beitragsreglement der KTI
-
-Art. 16
+7
 
 420.124.2
+Art. 16
+
+Förderung der Forschung und Innovation
 
 Entscheid der KTI
 
@@ -471,6 +547,32 @@ Gesuch nach Artikel 4 eingereicht werden muss.
 
 Gesuchs nach Artikel 4. Der bewilligte Beitrag kann vom Betrag der Kostengutsprache abweichen.
 
+7. Abschnitt:11 Overheadbeiträge
+(Art. 24 Abs. 3 FIFG; Art. 37 und 38 V-FIFG)
+
+Art. 16a
+1 Overheadbeiträge werden im Rahmen der Förderung der Instrumente nach Arti-
+
+kel 2 Buchstaben a, b und d gewährt.
+2 Der Overheadbeitrag wird gestützt auf den zum Zeitpunkt der Gesuchseinreichung
+
+geltenden Prozentsatz bemessen.
+3 Der
+
+zur Bemessung des Overheadbeitrags anwendbare Prozentsatz wird im
+Berechnungsjahr für das folgende Kalenderjahr bestimmt.
+
+4 Der Overheadbeitrag bemisst sich nach den gestützt auf Artikel 8b im Einzelfall
+
+zugesprochenen Personalkosten.
+5 Sachkosten berechtigen nicht zu Overheadbeiträgen.
+6 Der Overheadbeitrag wird für das gesamte Projekt im Entscheid über die Projekt-
+
+förderung gesondert ausgewiesen.
+7 Er wird zusammen mit den Beitragstranchen für die direkten Forschungskosten
+
+und prozentual gleich aufgeteilt wie die Letzteren entrichtet.
+
 3. Kapitel: Unterstützung des wissenschaftsbasierten Unternehmertums
 (Art. 20 FIFG)
 
@@ -480,10 +582,22 @@ Sensibilisierungs- und Schulungsmassnahmen
 (Art. 20 Abs. 1 FIFG)
 
 1 Die KTI unterstützt mit Beiträgen Programme und Initiativen zur Sensibilisierung
+
 potenzieller Unternehmerinnen und Unternehmer und zur Schulung von Jungunternehmerinnen und Jungunternehmern vor und nach der Unternehmensgründung.
 2 Die Programme und Initiativen müssen mindestens die folgenden Voraussetzungen
 
 erfüllen:
+11
+
+8
+
+Eingefügt durch Ziff. I des R der KTI vom 11. Okt. 2016, vom BR genehmigt am
+16. Nov. 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 4255).
+
+Kommission für Technologie und Innovation. Beitragsreglement
+
+420.124.2
+
 a.
 
 Die Trainerinnen und Trainer verfügen über eine erfolgreiche, ausgewiesene
@@ -512,12 +626,6 @@ Finanzierungsmöglichkeiten, Information sowie Kommunikations- und Vernetzungsma
 
 entscheidet, ob das Gesuch bewilligt wird oder nicht.
 3 Die Vorhaben müssen mindestens die folgenden Voraussetzungen erfüllen:
-
-7
-
-420.124.2
-
-Förderung der Forschung und Innovation
 
 a.
 
@@ -557,6 +665,12 @@ innovative Geschäftsidee vor einem KTI-Expertengremium erfolgreich vertreten.
 2 Sie kann für Unternehmen, die sie mit dem KTI-Start-up-Label ausgezeichnet hat,
 
 während höchstens dreier Jahre nach der Erteilung des Labels Unterstützungsleistungen nach Artikel 18 erbringen, wenn dies zur erfolgreichen Positionierung des
+9
+
+420.124.2
+
+Förderung der Forschung und Innovation
+
 Unternehmens im Markt, zur Sicherung von Immaterialgüterrechten oder zur Beschaffung von Krediten notwendig ist.
 
 4. Kapitel: Förderung des Wissens- und Technologietransfers
@@ -586,9 +700,6 @@ thematische Plattformen.
 2 Die Unterstützungsmassnahmen nach Absatz 1 Buchstaben a und c werden in
 
 einem Vertrag vereinbart. Darin werden namentlich festgelegt:
-
-8
-
 a.
 
 der Gegenstand, die Dauer und der Umfang der Fördermassnahme;
@@ -601,11 +712,7 @@ c.
 
 ein jährliches Kostendach im Rahmen der verfügbaren Mittel;
 
-Beitragsreglement der KTI
-
 d.
-
-420.124.2
 
 die Vorgaben und die Termine für die Berichterstattungen zuhanden der
 KTI.
@@ -621,6 +728,8 @@ Beiträge an nationale thematische Netzwerke
 
 1 Die KTI fördert national ausgerichtete thematische Netzwerke.
 2 Die Netzwerke müssen namentlich die folgenden Voraussetzungen erfüllen:
+
+10
 
 a.
 
@@ -639,7 +748,11 @@ d.
 
 Die Netzwerkpartner können forschungsseitig die notwendige kritische Masse einbringen, um ein mittelfristig relevantes Innovationsthema von internationaler Bedeutung in nationaler Abdeckung zu bearbeiten.
 
+Kommission für Technologie und Innovation. Beitragsreglement
+
 e.
+
+420.124.2
 
 Geeignete Mechanismen des Transfers in die Wirtschaft können sichergestellt werden.
 
@@ -649,7 +762,7 @@ Geeignete Mechanismen des Transfers in die Wirtschaft können sichergestellt wer
 und die wirtschaftliche Beurteilung darstellen.
 5 Es muss in formeller Hinsicht den Anforderungen der KTI entsprechen. Es ist mit
 
-dem entsprechenden Gesuchformular einzureichen.8
+dem entsprechenden Gesuchformular einzureichen.12
 6 Heisst die KTI ein Gesuch gut, so schliesst sie mit der Gesuchstellerin oder dem
 
 Gesuchsteller einen Vertrag nach Artikel 20 Absatz 2 ab.
@@ -662,16 +775,7 @@ Netzwerk beträgt 500 000 Franken.
 9 Eine Unterstützung kann um höchstens vier Jahre verlängert werden. Vor einer
 allfälligen Verlängerung wird die Beitragsberechtigung überprüft.
 
-8
-
-www.kti.admin.ch > WTT-Support
-
-9
-
-420.124.2
 Art. 22
-
-Förderung der Forschung und Innovation
 
 Innovationsmentoring
 
@@ -701,6 +805,9 @@ baren Mittel.
 4 Innovationsmentorinnen und -mentoren müssen die folgenden Voraussetzungen
 
 erfüllen:
+
+12
+
 a.
 
 Sie müssen grosse Erfahrung in der Wirtschaft und der anwendungsorientierten Forschung haben.
@@ -709,7 +816,15 @@ b.
 
 Sie müssen sehr gute Kontakte zu den Institutionen der öffentlichen Forschung haben.
 
+Zu finden unter www.kti.admin.ch > Unsere Förderangebote > Weitere Förderangebote >
+Thematische Veranstaltungen
+
+11
+
+420.124.2
 c.
+
+Förderung der Forschung und Innovation
 
 Sie müssen sehr gute Kenntnisse des nationalen und des internationalen
 Wissens- und Technologietransfers haben.
@@ -720,7 +835,7 @@ der KTI bewerben.
 6 Die Bewerbung muss in formeller Hinsicht den Anforderungen der KTI entspre-
 
 chen. Das Bewerbungsdossier ist gemeinsam mit dem entsprechenden Formular
-einzureichen.9
+einzureichen.13
 7 Heisst die KTI eine Bewerbung gut, so schliesst sie mit der Innovationsmentorin
 
 oder dem Innovationsmentor einen Vertrag ab. Darin werden namentlich festgelegt:
@@ -745,16 +860,6 @@ Beiträge an thematische Plattformen
 
 staltungen und virtuelle Plattformen fördert, die den Informationsaustausch zwischen den Forschungsstätten und der Wirtschaft zu relevanten Innovationsthemen
 intensivieren.
-9
-
-10
-
-www.kti.admin.ch > WTT-Support > Innovationsmentoren
-
-Beitragsreglement der KTI
-
-420.124.2
-
 2 Die Plattformen müssen namentlich die folgenden Voraussetzungen erfüllen:
 
 a.
@@ -775,13 +880,25 @@ Die Plattform kann nachweisen, dass sie Aufgaben nach Absatz 1 nach einem länge
 und die wirtschaftliche Beurteilung darstellen.
 4 Es muss in formeller Hinsicht den Anforderungen der KTI entsprechen. Es ist mit
 
-dem entsprechenden Gesuchformular einzureichen.10
+dem entsprechenden Gesuchformular einzureichen.14
 5 Heisst die KTI ein Gesuch gut, so schliesst sie mit der Gesuchstellerin oder dem
 
 Gesuchsteller einen Vertrag nach Artikel 20 Absatz 2 ab.
 6 Die Beiträge der KTI betragen höchstens die Hälfte der ausgewiesen Aufwendun-
 
 gen.
+
+13
+14
+
+12
+
+www.kti.admin.ch > WTT-Support > Innovationsmentoren
+www.kti.admin.ch > WTT-Support > Plattformen
+
+Kommission für Technologie und Innovation. Beitragsreglement
+
+420.124.2
 
 5. Kapitel:
 Wissenschaftliche Integrität und gute wissenschaftliche Praxis;
@@ -802,23 +919,40 @@ Wer mit der KTI eine Unterstützungsvereinbarung abgeschlossen hat, ist verpflic
 wesentlichen Aspekte zu informieren, insbesondere über Tatsachen, welche die
 ordnungsgemässe Erfüllung vertraglicher Verpflichtungen gefährden können.
 
-10
+6. Kapitel: Schlussbestimmungen15
+Art. 25a16
 
-www.kti.admin.ch > WTT-Support > Plattformen
+Übergangsbestimmung zur Änderung vom 11. Oktober 2016
 
-11
+Gesuche, die bis zum 31. Dezember 2016 eingereicht werden, werden nach bisherigem Recht beurteilt.
+Art. 26
+
+Inkrafttreten17
+
+1 Dieses Reglement tritt unter Vorbehalt von Absatz 2 am 1. Januar 2014 in Kraft.
+2 Artikel 8 Absatz 6 tritt gleichzeitig mit den Artikeln 37 und 38 V-FIFG18 in
+
+Kraft.19
+
+15
+16
+17
+18
+19
+
+Fassung gemäss Ziff. I des R der KTI vom 11. Okt. 2016, vom BR genehmigt am
+16. Nov. 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 4255).
+Eingefügt durch Ziff. I des R der KTI vom 11. Okt. 2016, vom BR genehmigt am
+16. Nov. 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 4255).
+Eingefügt durch Ziff. I des R der KTI vom 11. Okt. 2016, vom BR genehmigt am
+16. Nov. 2016 und in Kraft seit 1. Jan. 2017 (AS 2016 4255).
+SR 420.11
+Diese Bestimmung ist heute gegenstandslos (siehe AS 2016 4255).
+
+13
 
 420.124.2
 
+14
+
 Förderung der Forschung und Innovation
-
-6. Kapitel: Inkrafttreten
-Art. 26
-1 Dieses Reglement tritt unter Vorbehalt von Absatz 2 am 1. Januar 2014 in Kraft.
-2 Artikel 8 Absatz 6 tritt gleichzeitig mit den Artikeln 37 und 38 V-FIFG11 in Kraft.
-
-11
-
-12
-
-SR 420.11
