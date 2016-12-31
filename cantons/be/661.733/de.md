@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/109389/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/109391/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung
 Inkasso übertragenen Forderungen, über Zahlungserleichterungen,
 Erlass sowie Abschreibungen infolge Uneinbringlichkeit *
 (Bezugsverordnung, BEZV)
-vom 18.10.2000 (Stand 01.01.2013)
+vom 18.10.2000 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 Gestützt auf Artikel 246 des Steuergesetzes vom 21. Mai 2000 (StG) 1),
@@ -776,15 +776,39 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 A1 Anhang 1: Art 12 Abs. 1
 Art. A1-1 *
 1
-In den Steuerjahren 1997 bis 2013 gelten für die Verzugs- und Vergütungszinsen und für den Vorauszahlungszins die Prozentsätze gemäss nachstehender
-Tabelle:
+In den Steuerjahren 1997 bis 2017 gelten für die Verzugs- und Vergütungszinsen und für den Vorauszahlungszins die Prozentsätze gemäss nachstehender
+Tabelle: *
 Steuerjahr
 
 Verzugs- und Vergütungszins (in Prozenten)
 
 Vorauszahlungszins (in Prozenten)
 
-2013
+2017 *
+
+3,00
+
+0
+
+2016 *
+
+3,00
+
+0,25
+
+2015 *
+
+3,00
+
+0,25
+
+2014 *
+
+3,00
+
+0,25
+
+20131) *
 
 3,00
 
@@ -796,31 +820,31 @@ Vorauszahlungszins (in Prozenten)
 
 1,00
 
-20111)
+20112)
 
 3,00
 
 1,00
 
-20102)
+20103)
 
 3,25
 
 –
 
-20093)
+20094)
 
 3,50
 
 –
 
-20084)
+20085)
 
 4,00
 
 –
 
-20075)
+20076)
 
 3,50
 
@@ -838,43 +862,19 @@ Vorauszahlungszins (in Prozenten)
 
 –
 
-20046)
-
-3,25
-
-–
-
-20037)
-
-3,50
-
-–
-
-20028)
-
-3,75
-
-–
-
 1)
 2)
 3)
 4)
 5)
 6)
-7)
 
-8)
-
+Änderung des Anhangs der Bezugsverordnung vom 28.11.2012
 Änderung des Anhangs der Bezugsverordnung vom 08.12.2010
 Änderung des Anhangs der Bezugsverordnung vom 02.12.2009
 Änderung des Anhangs der Bezugsverordnung vom 17.12.2008
 Änderung des Anhangs der Bezugsverordnung vom 12.12.2007
 Änderung des Anhangs der Bezugsverordnung vom 29.11.2006
-Änderung der Bezugsverordnung vom 29.10.2003
-Verordnung vom 27.11.2002 über Verzugs- und Vergütungszins bei den direkten Steuern für das
-Steuerjahr 2003
-RRB vom 19.12.2001 für das Steuerjahr 2002
 
 661.733
 
@@ -886,31 +886,49 @@ Verzugs- und Vergütungszins (in Prozenten)
 
 Vorauszahlungszins (in Prozenten)
 
-20019)
+20041)
+
+3,25
+
+–
+
+20032)
+
+3,50
+
+–
+
+20023)
+
+3,75
+
+–
+
+20014)
 
 4,25
 
 –
 
-200110)
+20015)
 
 4,00
 
 –
 
-199911)
+19996)
 
 4,00
 
 –
 
-199812)
+19987)
 
 4,00
 
 –
 
-199713)
+19978)
 
 4,50
 
@@ -918,21 +936,29 @@ Vorauszahlungszins (in Prozenten)
 
 Bern, 18. Oktober 2000
 
-9)
+1)
+2)
+
+3)
+4)
+5)
+6)
+7)
+8)
 
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 
+Änderung der Bezugsverordnung vom 29.10.2003
+Verordnung vom 27.11.2002 über Verzugs- und Vergütungszins bei den direkten Steuern für das
+Steuerjahr 2003
+RRB vom 19.12.2001 für das Steuerjahr 2002
 RRB vom 20.12.2000 für das Steuerjahr 2001
 RRB vom 14.12.1999 für das Steuerjahr 2000
-11)
 RRB vom 20.12.1998 für das Steuerjahr 1999
-12)
 RRB vom 22.10.1997 für das Steuerjahr 1998
-13)
 RRB vom 13.11.1996 für das Steuerjahr 1997
-10)
 
 17
 
@@ -1160,6 +1186,9 @@ BAG-Fundstelle
 10-49
 
 661.733
+
+18
+
 Beschluss
 02.06.2010
 02.06.2010
@@ -1170,8 +1199,9 @@ Beschluss
 06.04.2011
 06.04.2011
 28.11.2012
+09.11.2016
+09.11.2016
 
-18
 Inkrafttreten
 01.01.2011
 01.01.2011
@@ -1182,6 +1212,24 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.01.2013
+01.01.2017
+01.01.2017
+
+09.11.2016
+
+01.01.2017
+
+09.11.2016
+
+01.01.2017
+
+09.11.2016
+
+01.01.2017
+
+09.11.2016
+
+01.01.2017
 
 Element
 Art. 43
@@ -1193,6 +1241,17 @@ Art. 42a Abs. 1
 Art. 42a Abs. 2
 Art. 42a Abs. 3
 Art. A1-1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+Tabelle, "2017"
+Art. A1-1 Abs. 1,
+Tabelle, "2016"
+Art. A1-1 Abs. 1,
+Tabelle, "2015"
+Art. A1-1 Abs. 1,
+Tabelle, "2014"
+Art. A1-1 Abs. 1,
+Tabelle, "2013"
 
 Änderung
 geändert
@@ -1204,6 +1263,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 10-49
@@ -1215,6 +1276,24 @@ BAG-Fundstelle
 11-39
 11-39
 12-109
+16-075
+16-075
+
+eingefügt
+
+16-075
+
+eingefügt
+
+16-075
+
+eingefügt
+
+16-075
+
+umbenannt
+
+16-075
 
 19
 
@@ -1452,6 +1531,17 @@ Art. 51
 Art. 51
 Art. 53
 Art. A1-1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+Tabelle, "2017"
+Art. A1-1 Abs. 1,
+Tabelle, "2016"
+Art. A1-1 Abs. 1,
+Tabelle, "2015"
+Art. A1-1 Abs. 1,
+Tabelle, "2014"
+Art. A1-1 Abs. 1,
+Tabelle, "2013"
 
 20
 Beschluss
@@ -1464,6 +1554,8 @@ Beschluss
 29.10.2008
 02.06.2010
 28.11.2012
+09.11.2016
+09.11.2016
 
 Inkrafttreten
 01.01.2011
@@ -1475,6 +1567,8 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.01.2013
+01.01.2017
+01.01.2017
 
 Änderung
 aufgehoben
@@ -1486,6 +1580,8 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 10-49
@@ -1497,3 +1593,37 @@ BAG-Fundstelle
 08-122
 10-49
 12-109
+16-075
+16-075
+
+09.11.2016
+
+01.01.2017
+
+eingefügt
+
+16-075
+
+09.11.2016
+
+01.01.2017
+
+eingefügt
+
+16-075
+
+09.11.2016
+
+01.01.2017
+
+eingefügt
+
+16-075
+
+09.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-075
