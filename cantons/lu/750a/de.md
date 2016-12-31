@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "750a"
 title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/750a/versions/2436/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/750a/versions/2915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebäudeversicherungsverordnung
 
 (GVV)
 
-vom 10.09.1976 (Stand 01.06.2015)
+vom 10.09.1976 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -145,7 +145,7 @@ beschliesst:
 
 <sup>2</sup> Als massiv gelten Gebäude, deren Umfassungswände, Bedachung und Decken als Ganzes zu 80 % aus nichtbrennbaren Bauelementen bestehen. Alle andern Gebäude gelten als nichtmassiv.
 
-<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,59 ‰ des Versicherungswertes, für nicht-massive 0,72 ‰. \*
+<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,55 ‰ des Versicherungswertes, für nicht-massive 0,68 ‰. \*
 
 <sup>4</sup> Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen. \*
 
@@ -276,6 +276,7 @@ G 1976 179
 | § 5 Abs. 5 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 17 | 21.09.2010 | 01.01.2011 | Titel geändert | G 2010 228 |
 | § 17 Abs. 3 | 21.09.2010 | 01.01.2011 | geändert | G 2010 228 |
+| § 17 Abs. 3 | 06.09.2016 | 01.01.2017 | geändert | G 2016-41 |
 | § 17 Abs. 4 | 21.09.2010 | 01.01.2011 | eingefügt | G 2010 228 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -291,6 +292,7 @@ G 1976 179
 | 14.12.2010 | 01.01.2011 | § 1 Abs. 3 | geändert | G 2010 358 |
 | 14.12.2010 | 01.01.2011 | § 1 Abs. 4 | geändert | G 2010 358 |
 | 19.05.2015 | 01.06.2015 | § 1 Abs. 2 | geändert | G 2015 189 |
+| 06.09.2016 | 01.01.2017 | § 17 Abs. 3 | geändert | G 2016-41 |
 
 [^1]: SRL Nr. 750
 [^2]: G X 415. Änderung: V XIII 530.
