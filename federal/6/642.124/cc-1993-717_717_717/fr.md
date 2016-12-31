@@ -4,24 +4,24 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du DFF
 sur l’échéance et les intérêts en matière
-d’impôt fédéral direct
+d’impôt fédéral direct1
 
 642.124
 
-du 10 décembre 1992 (Etat le 1er janvier 2016)
+du 10 décembre 1992 (Etat le 1er janvier 2017)
 
-Le Département fédéral des finances,
-vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 1990
-sur l’impôt fédéral direct (LIFD)1,
+Le Département fédéral des finances (DFF),
+vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 1990 sur
+l’impôt fédéral direct (LIFD)2,
 vu l’art. 1, let. c, de l’ordonnance du 18 décembre 1991 sur la délégation
-d’attributions au Département des finances en matière d’impôt fédéral direct2,
+d’attributions au Département des finances en matière d’impôt fédéral direct3,
 arrête:
 
 Art. 1
@@ -32,7 +32,7 @@ Termes d’échéance
 
 fiscale. Un bordereau définitif ou provisoire est établi pour ce terme d’échéance,
 conformément à l’art. 162, al. 1, LIFD. Le canton peut toutefois renoncer à
-l’établissement de bordereaux provisoires d’un montant inférieur à 300 francs.3
+l’établissement de bordereaux provisoires d’un montant inférieur à 300 francs.4
 2 Sont réservés les termes spéciaux d’échéance prévus à l’art. 161, al. 3 et 4, LIFD.
 3 Pour les personnes morales dont l’exercice commercial ne coïncide pas avec l’an-
 
@@ -52,10 +52,13 @@ acomptes préalables.
 
 RO 1993 717
 1
-RS 642.11
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 oct. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 3683).
 2
-RS 642.118
+RS 642.11
 3
+RS 642.118
+4
 Phrase introduite par le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis le
 1er janv. 2001 (RO 2001 1057). Elle s’applique pour la première fois aux impôts de
 l’année fiscale 2001 (ch. II de ladite mod.).
@@ -136,13 +139,13 @@ première fois aux impôts de l’année 1995.
 
 2
 
+Echéance et intérêts en matière d’impôt fédéral direct. O du DFF
+
 642.124
 
-Echéance et les intérêts en matière d’impôt fédéral direct. O
-
-Annexe4
+Annexe5
 (art. 3, al. 2, 4, al. 3, et 5, al. 2)
-Le tableau5 ci-dessous indique, pour l’année civile 2016, les taux applicables à
+Le tableau6 ci-dessous indique, pour l’année civile 2017, les taux applicables à
 l’intérêt moratoire (art. 3, al. 2), à l’intérêt rémunératoire (art. 4, al. 3) et à l’intérêt
 sur les montants à rembourser (art. 5, al. 2).
 En vigueur pour
@@ -155,38 +158,31 @@ Intérêt rémunératoire
 sur paiements préalables
 (en %)
 
-2016
-20156
-20147
-20138
-20129
-201110
-201011
-200912
-200813
-200714
-200615
-200516
-200417
-200318
-200219
+2017
+20167
+20158
+20149
+201310
+201211
+201112
+201013
+200914
+200815
+200716
 
 3,0
 3,0
 3,0
 3,0
 3,0
+3,0
 3,5
 3,5
 4,0
 4,0
 3,5
-3,5
-3,5
-3,5
-4,0
-4,0
 
+0
 0,25
 0,25
 0,25
@@ -197,15 +193,9 @@ sur paiements préalables
 1,5
 1,5
 1,0
-1,0
-1,0
-1,0
-1,5
-1,5
-
-4
 
 5
+
 6
 7
 8
@@ -217,29 +207,22 @@ sur paiements préalables
 14
 15
 16
-17
-18
-19
 
 Introduite par le ch. I de l’O du DFF du 29 nov. 1994 (RO 1994 2786). Nouvelle teneur
-selon le ch. I de l’O du DFF du 21 août 2015, en vigueur depuis le 1er janv. 2015
-(RO 2015 2949).
+selon le ch. II de l’O du DFF du 17 oct. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3683).
 Pour mémoire, le tableau contient également les taux d’intérêts fixés antérieurement et
 auxquels on a encore souvent recours.
-Modification du 19 août 2014, RO 2014 2751
-Modification du 27 sept. 2013, RO 2013 3507
-Modification du 21 sept. 2012, RO 2012 5425
-Modification du 29 sept. 2011, RO 2011 4545
-Modification du 23 nov. 2010, RO 2010 5189
-Modification du 22 sept. 2009, RO 2009 5397
-Modification du 18 nov. 2008, RO 2008 5735
-Modification du 17 sept. 2007, RO 2007 4701
-Modification du 9 nov. 2006, RO 2006 4661
-Modification du 21 oct. 2005, RO 2005 5027
-Modification du 2 nov. 2004, RO 2004 4621
-Modification du 19 nov. 2003, RO 2003 4287
-Modification du 19 nov. 2002, RO 2002 4055
-Modification du 28 nov. 2001, RO 2001 3088
+Mod. du 21 août 2015, RO 2015 2949
+Mod. du 19 août 2014, RO 2014 2751
+Mod. du 27 sept. 2013, RO 2013 3507
+Mod. du 21 sept. 2012, RO 2012 5425
+Mod. du 29 sept. 2011, RO 2011 4545
+Mod. du 23 nov. 2010, RO 2010 5189
+Mod. du 22 sept. 2009, RO 2009 5397
+Mod. du 18 nov. 2008, RO 2008 5735
+Mod. du 17 sept. 2007, RO 2007 4701
+Mod. du 9 nov. 2006, RO 2006 4661
 
 3
 
