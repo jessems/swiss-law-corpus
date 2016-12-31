@@ -3,17 +3,19 @@ jurisdiction: "GL"
 number: "I F/2"
 title: "Datenschutzverordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/2/versions/1681/show_as_json"
+version: "2017-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/2/versions/2268/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7334"
 format: "lexwork"
 ---
 
 I F/2
 
-Datenschutzverordnung
+Datenschutzverordnung \*
 
-Vom 20.05.2003 (Stand 01.09.2014)
+(DSV)
+
+Vom 20.05.2003 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -112,17 +114,22 @@ beschliesst:
 
 ###### Art. 12a \* Register
 
-<sup>1</sup>
-
-Die Aufsichtsstelle holt mindestens ein Mal pro Jahr Angaben über wesentliche Änderungen bei den von den öffentlichen Organen geführten Registern ein und führt das zentrale öffentliche Register nach.
+<sup>1</sup> Die Aufsichtsstelle holt mindestens ein Mal pro Jahr Angaben über wesentliche Änderungen bei den von den öffentlichen Organen geführten Registern ein und führt das zentrale öffentliche Register nach.
 
 ###### Art. 13 Videoüberwachung
 
-<sup>1</sup> Die durch öffentliche Organe veranlasste präventiv-beobachtende Videoüberwachung ist zulässig zur Erreichung eines in einem erheblichen öffentlichen Interesse begründeten Zweckes, namentlich zum Schutz von Polizeigütern, sowie unter Beachtung der allgemein für die Bearbeitung von Personendaten geltenden Grundsätze.
+<sup>1</sup> Die Videoüberwachung ist sachlich, räumlich und zeitlich auf das zum Erreichen des konkreten Zwecks Erforderliche zu beschränken. \*
 
-<sup>2</sup> Die aufgenommenen Bilder sind innert Wochenfrist zu vernichten, soweit sie nicht für den Überwachungszweck ausgewertet und aufbewahrt werden müssen.
+<sup>2</sup> Die Aufsichtsstelle führt ein öffentlich zugängliches Verzeichnis von Videoüberwachungen. \*
 
-<sup>3</sup> Die polizeiliche Videoüberwachung zur Beschattung einer tatverdächtigen Person richtet sich nach den strafprozessualen Vorschriften.
+<sup>3</sup> Das Verzeichnis gibt insbesondere Auskunft über: \*
+
+- a. \* den überwachten Ort;
+- b. \* den Überwachungszweck;
+- c. \* die Art der Überwachung;
+- d. \* den Überwachungsperimeter;
+- e. \* die Anzahl eingesetzter Kameras;
+- f. \* das für die Überwachung verantwortliche Organ.
 
 ###### Art. 14 Aufbewahrungsfristen
 
@@ -163,17 +170,37 @@ SBE VIII/8 467
 | 03.07.2014 | 01.09.2014 | Art. 11 Abs. 3 | geändert | SBE 2014 54 |
 | 03.07.2014 | 01.09.2014 | Art. 12a | eingefügt | SBE 2014 54 |
 | 03.07.2014 | 01.09.2014 | Art. 15 Abs. 2 | geändert | SBE 2014 54 |
+| 30.08.2016 | 01.01.2017 | Erlasstitel | geändert | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 1 | geändert | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 2 | geändert | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3 | geändert | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, a. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, b. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, c. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, d. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, e. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, f. | eingefügt | SBE 2016 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.05.2003 | 01.07.2003 | Erstfassung | SBE VIII/8 467 |
+| Erlasstitel | 30.08.2016 | 01.01.2017 | geändert | SBE 2016 23 |
 | Art. 2 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
 | Art. 10 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
 | Art. 10 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
 | Art. 11 Abs. 3 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
 | Art. 12a | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 54 |
+| Art. 13 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | SBE 2016 23 |
+| Art. 13 Abs. 2 | 30.08.2016 | 01.01.2017 | geändert | SBE 2016 23 |
+| Art. 13 Abs. 3 | 30.08.2016 | 01.01.2017 | geändert | SBE 2016 23 |
+| Art. 13 Abs. 3, a. | 30.08.2016 | 01.01.2017 | eingefügt | SBE 2016 23 |
+| Art. 13 Abs. 3, b. | 30.08.2016 | 01.01.2017 | eingefügt | SBE 2016 23 |
+| Art. 13 Abs. 3, c. | 30.08.2016 | 01.01.2017 | eingefügt | SBE 2016 23 |
+| Art. 13 Abs. 3, d. | 30.08.2016 | 01.01.2017 | eingefügt | SBE 2016 23 |
+| Art. 13 Abs. 3, e. | 30.08.2016 | 01.01.2017 | eingefügt | SBE 2016 23 |
+| Art. 13 Abs. 3, f. | 30.08.2016 | 01.01.2017 | eingefügt | SBE 2016 23 |
 | Art. 15 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 54 |
 
 [^1]: GS I F/1
