@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/11946/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/11950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. März 2016)
-
+Vom 4. Januar 2000 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 39 Absatz 2 des Gesetzes über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Landschaft (Personalgesetz)
-vom 25. September 19971) und § 4 Absätze 1 und 2 des Dekrets zum Personalgesetz (Personaldekret) vom 5. Februar 19982),
+gestützt auf § 39 Absatz 2 des Gesetzes vom 25. September 19971) über die
+Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons BaselLandschaft (Personalgesetz) und § 4 Absätze 1 und 2 des Dekrets zum Personalgesetz vom 5. Februar 19982) (Personaldekret),
 beschliesst:
 
 1 Geltungsbereich, Arbeitszeit und Arbeitszeitmodelle
@@ -36,7 +35,7 @@ Tägliche Sollarbeitszeit
 1
 Die tägliche Sollarbeitszeit beträgt in der Regel 8,4 Stunden bzw. 10 Stunden
 für Ärztinnen und Ärzte des Kantonsspitals Baselland und der Psychiatrie
-Baselland bzw. 12 Stunden für gewisse Arbeitsbereiche der Polizei Basel-Landschaft.
+Baselland bzw. 12 Stunden für gewisse Arbeitsbereiche der Polizei BaselLandschaft.
 2
 Für Teilzeitmitarbeitende reduziert sich die tägliche Sollarbeitszeit entsprechend dem vertraglich vereinbarten Beschäftigungsgrad.
 § 2a *
@@ -47,8 +46,8 @@ Arbeitszeit sowie durch Abzug der gesetzlichen Feiertage, welche nicht auf
 einen Samstag oder Sonntag fallen, und der weiteren, bezahlten, arbeitsfreien
 Tage oder Halbtage bestimmt.
 
-1) SGS 150, GS 32.1008
-2) SGS 150.1, GS 33.0017
+1) GS 32.1008, SGS 150
+2) GS 33.0017, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -65,7 +64,7 @@ Der Regierungsrat kann nach Anhörung der Arbeitsgemeinschaft Basellandschaftlic
 § 3*
 Arbeitszeitmodelle
 1
-Die Sollarbeitszeit wird je nach den betrieblichen Erfordernissen erbracht
+Die Sollarbeitszeit wird je nach den betrieblichen Erfordernissen erbracht:
 a.
 nach dem Fixzeitmodell;
 b.
@@ -110,7 +109,6 @@ GS 33.1033
 153.11
 
 3
-4
 
 Es besteht kein Rechtsanspruch auf Telearbeit noch kann diese angeordnet
 werden.
@@ -120,6 +118,8 @@ Die Anstellungsbehörde entscheidet über den Antrag auf Telearbeit.
 Die Telearbeitenden haben dafür Gewähr zu bieten, dass auch am Telearbeitsplatz das Dienstgeheimnis sowie die datenschutzrechtlichen Bestimmungen jederzeit eingehalten werden.
 7
 Das Nähere regelt das Personalamt in einer Richtlinie.
+4
+
 § 6a *
 
 …
@@ -214,20 +214,22 @@ GS 33.1033
 
 153.11
 
-3
-
 Für Auszubildende und Mitarbeiterinnen und Mitarbeiter, die das 20. Lebensjahr nicht vollendet haben, beträgt die tägliche Höchstarbeitszeit 9 Stunden.
 4
 Für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende
 Ärzte besteht keine tägliche Höchstarbeitszeit. *
+3
+
 § 11
 Bezahlte Pausen
 1
 Es werden die folgenden Pausen gewährt:
 a.
-ab einer Tagesarbeitszeit von 4 Stunden: 10 Minuten pro Tag;
+ab einer Tagesarbeitszeit von 4 Stunden
+10 Minuten pro Tag;
 b.
-ab einer Tagesarbeitszeit von 8 Stunden: 20 Minuten pro Tag.
+ab einer Tagesarbeitszeit von 8 Stunden
+20 Minuten pro Tag.
 2
 Die bezahlten Pausen bleiben bei der Arbeitszeiterfassung unberücksichtigt.
 Sie dürfen insbesondere nicht zur Gutschrift von Sollarbeitszeit zu Beginn oder
@@ -235,8 +237,8 @@ bei Beendigung der täglichen Arbeit verwendet werden.
 § 12 *
 Unbezahlte Pause
 1
-Bei einer mehr als siebenstündigen Tagesarbeitszeit muss eine unbezahlte
-Pause von mindestens 30 Minuten Dauer eingehalten werden.
+Bei einer mehr als 7-stündigen Tagesarbeitszeit muss eine unbezahlte Pause
+von mindestens 30 Minuten Dauer eingehalten werden.
 2
 Wenn der Arbeitsplatz aus betrieblichen Gründen nicht verlassen werden
 kann, wird auf Anordnung der Anstellungsbehörde die Pause gemäss Absatz 1
@@ -269,9 +271,10 @@ Tage oder Halbtage können nicht nachbezogen werden.
 
 GS 33.1033
 
+6
+
 153.11
 
-6
 3 Absenzen
 § 16
 
@@ -294,6 +297,39 @@ aufgrund Krankheit oder Unfall ab dem 15. Tag der Arbeitsunfähigkeit die Absenz
 Bei Absenzen aufgrund Ferien oder planbarer bezahlter Kurzurlaube wird
 Teilzeitarbeitenden die ihrem vertraglichen Beschäftigungsgrad entsprechende
 tägliche Sollarbeitszeit der Arbeitszeit angerechnet. *
+§ 16a *
+
+Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher
+Dienstleistung oder bezahlten Urlaubs für Pilotanwender SAP
+Zeitwirtschaft
+1
+Absenzen infolge Krankheit, Unfalls, Ferien, öffentlicher Dienstleistung oder
+bezahlten Urlaubs werden für die Zeiterfassung wie Arbeitszeit behandelt.
+2
+Für Vollzeitarbeitende gilt in jedem Fall die Sollarbeitszeit des jeweiligen Tages.
+3
+Teilzeitarbeitenden im Gleitzeitmodell wird bei Absenzen infolge Krankheit,
+Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Kurzurlaubs die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit
+der Arbeitszeit angerechnet.
+4
+Teilzeitarbeitenden im Fixzeitenmodell wird bei Absenzen infolge:
+a.
+öffentlicher Dienstleistungen oder nicht planbarer bezahlter Kurzurlaube
+die individuell bestimmte Arbeitszeit der Arbeitszeit angerechnet;
+b.
+Krankheit oder Unfalls die individuell bestimmte feste Arbeitszeit bzw. ab
+dem 15. Tag der Arbeitsunfähigkeit die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit angerechnet;
+c.
+Ferien oder planbarer bezahlter Kurzurlaube die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit
+angerechnet.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+7
+
 § 17
 Arztbesuche, Therapien
 1
@@ -318,14 +354,6 @@ von Arbeitszeit im Einzelfall zu vereinbaren.
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-7
-
-153.11
-
 § 20
 Absenzen infolge höherer Gewalt
 1
@@ -346,6 +374,14 @@ Für unaufschiebbare private Verpflichtungen ist unbezahlter Kurzurlaub zu
 gewähren. *
 2
 Die benötigte Arbeitszeit ist zu kompensieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+8
+
+153.11
 
 4 Zeiterfassung
 § 22
@@ -375,14 +411,6 @@ a.
 Arbeitsbeginn jeweils am Vormittag und am Nachmittag;
 b.
 Arbeitsende jeweils am Vormittag und am Nachmittag;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-8
-
-153.11
-
 c.
 jede an die Sollarbeitszeit anzurechnende Abwesenheit mit Begründung.
 2
@@ -396,7 +424,15 @@ Falsche Eintragungen
 Vorsätzlich falsche Eintragungen des Beginnes oder des Endes der Arbeitszeit oder die wahrheitswidrige Begründung von Absenzen können im Wiederholungsfall Grund zur fristlosen Auflösung des Arbeitsverhältnisses gemäss
 § 20 des Personalgesetzes sein.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+9
 5 Überzeit
+
 § 25 *
 Definition
 1
@@ -425,16 +461,7 @@ Die Kompensation erfolgt im Rahmen der betrieblichen Möglichkeiten und in
 Absprache mit der vorgesetzten Person. *
 2
 Die Überzeit ist in der Regel durch Freizeit innerhalb von 12 Monaten zu kompensieren. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-9
 3
-
 Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant
 ist, darf pro Woche maximal 1 Arbeitstag in Höhe der täglichen Sollarbeitszeit
 kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensiert werden. *
@@ -450,6 +477,14 @@ schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 § 30 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+10
+
+153.11
 
 6 Nacht-, Samstags-, Sonntags- und Feiertagsarbeit *
 § 31 *
@@ -470,7 +505,7 @@ Die von der Anstellungsbehörde bezeichnete Stelle ordnet die Nacht-, Samstags-,
 § 33
 Zulage
 1
-Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10. *
+Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntags arbeit beträgt je Stunde CHF 10. *
 2
 Die Zulagen werden bezogen auf die Arbeitsdauer pro rata ausbezahlt. Die
 minimale Anrechnungszeit beträgt 15 Minuten pro Stunde.
@@ -479,18 +514,8 @@ Nacht-, Samstags- und Sonntagsarbeitszulagen können nicht kumuliert werden.
 4
 Eine Indexierung der Zulagen gemäss § 49 des Personaldekretes findet nicht
 statt. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-10
-
-153.11
-
 5
-
-Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zulage abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit ersetzt werden. Letztere darf die Höhe des in Absatz 1 erwähnten Ansatzes pro
+Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zulage abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit er setzt werden. Letztere darf die Höhe des in Absatz 1 erwähnten Ansatzes pro
 Einsatz nicht übertreffen.
 6
 Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem 1. Tag. *
@@ -501,12 +526,22 @@ Begriff Pikettdienst *
 1
 Als Pikettdienst gilt die angeordnete und auf die sofortige Abrufmöglichkeit
 beschränkte Einsatzbereitschaft, die ausserhalb des angestammten Arbeitsortes und ausserhalb der vereinbarten Sollarbeitszeit geleistet wird.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+11
+
+153.11
+
 Die grundsätzlich dauernd bestehende Einsatzbereitschaft von Mitarbeiterinnen und Mitarbeitern für den Einsatz zur Bewältigung ausserordentlicher Ereignisse (wie Katastrophen, Behebung schwerwiegender technischer Pannen) gilt
 nicht als Pikettdienst im Sinne von Absatz 1. *
 3
 Die Einsatzbereitschaft gemäss Absatz 2 kann mit einer vertraglich zu vereinbarenden einmaligen Pauschalentschädigung abgegolten werden. Die Bestimmungen über den Pikettdienst gelten mit Ausnahme von § 36 Absätze 1 und 2
 sinngemäss.
+2
+
 § 34a * Begriff Bereitschaftsdienst
 1
 Als Bereitschaftsdienst gilt die am Arbeitsort während der Arbeitszeit geleistete Einsatzbereitschaft.
@@ -521,15 +556,6 @@ Ist entsprechend dem Einsatzplan die Anwesenheit im Spital zwingend erforderlich
 2
 Falls die Anwesenheit im Spital aufgrund dienstfremder Gründe erfolgt, z.B.
 ferner Wohnort usw., gilt dies nicht als Arbeitszeit, sondern wird gleichbehandelt wie der Pikettdienst von zu Hause aus.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-11
-
-153.11
-
 § 34c *
 
 Begriff Pikettdienst bei der Staatsanwaltschaft, der Jugendanwaltschaft und der Polizei
@@ -554,6 +580,14 @@ Lohnklassen 28 bis und mit 11 pro Stunde CHF 2. *
 Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
 3
 ... *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+12
+
+153.11
+
 § 37
 Auszahlung
 1
@@ -573,16 +607,7 @@ Arbeitszeit angerechnet.
 Übergangsbestimmungen
 1
 Die Verordnung ist bis spätestens 30. Juni 2000 umzusetzen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-12
 2
-
 Erfolgt die Umstellung ganz oder teilweise erst per 30. Juni 2000, gelten die
 bisherigen Bestimmungen sinngemäss bis zu diesem Zeitpunkt weiter. Entsprechende Zeitsaldi sind auf die Sollarbeitszeit anzurechnen.
 3
@@ -601,17 +626,28 @@ Durch diese Verordnung werden unter Vorbehalt von § 39 Absatz 2 aufgehoben:
 a.
 Verordnung vom 22. Januar 19801) über die Einteilung der Arbeitszeit;
 b.
-Verordnung vom 21. Dezember 19732) über die Zulagen für unregelmässige Arbeitszeit;
+Verordnung vom 21. Dezember 1973 2) über die Zulagen für unregelmässige Arbeitszeit;
+1) GS 27.360, SGS 153.11
+2) GS 25.348, SGS 157.91
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+13
+
+153.11
+
 c.
+
 Verordnung vom 27. Januar 1970 3) über die arbeitsfreien Tage des
 Staatspersonals.
+
 § 41
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 
-1) GS 27.360, SGS 153.11
-2) GS 25.348, SGS 157.91
 3) GS 24.223, SGS 153.12
 
 * Änderungstabellen am Schluss des Erlasses
@@ -620,7 +656,7 @@ GS 33.1033
 
 153.11
 
-13
+14
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1019,7 +1055,7 @@ GS 33.1033
 
 153.11
 
-14
+15
 Beschluss
 
 Inkraft seit
@@ -1380,13 +1416,23 @@ geändert
 
 GS 2015.093
 
+15.11.2016
+
+01.01.2017
+
+§ 16a
+
+eingefügt
+
+GS 2016.062
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
 
 153.11
 
-15
+16
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1709,6 +1755,16 @@ eingefügt
 
 GS 37.369
 
+§ 16a
+
+15.11.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.062
+
 § 17 Abs. 2
 
 18.09.2012
@@ -1769,23 +1825,13 @@ aufgehoben
 
 GS 37.1039
 
-§ 21 Abs. 1
-
-18.09.2012
-
-01.01.2013
-
-geändert
-
-GS 37.1039
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
 
 153.11
 
-16
+17
 Element
 
 Beschluss
@@ -1795,6 +1841,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 21 Abs. 1
+
+18.09.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1039
 
 § 22 Abs. 2
 
