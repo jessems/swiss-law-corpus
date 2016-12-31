@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/4212/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/4694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2014)
+Vom 28.10.1997 (Stand 01.01.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -354,7 +354,7 @@ beschliesst:
 
 ###### § 4
 
-<sup>1</sup> Im Kanton Solothurn bestehen folgende römisch-katholischen Kirchgemeinden:
+<sup>1</sup> Im Kanton Solothurn bestehen folgende römisch-katholische Kirchgemeinden:
 
 - a) Bezirke Solothurn und Lebern
   -  Solothurn (Solothurn exkl. Steingrubenquartier)
@@ -378,14 +378,14 @@ beschliesst:
 - c) Bezirk Thal
   -  Aedermannsdorf (Aedermannsdorf)
   -  Balsthal (Balsthal)
-  -  Gänsbrunnen (Gänsbrunnen)
+  -  …
   -  Herbetswil (Herbetswil)
   -  Holderbank (Holderbank)
   -  Laupersdorf (Laupersdorf)
   -  Matzendorf (Matzendorf)
   -  Mümliswil (Ortsteil Mümliswil)
   -  Ramiswil (Ortsteil Ramiswil)
-  -  Welschenrohr (Welschenrohr)
+  -  Welschenrohr-Gänsbrunnen (Welschenrohr-Gänsbrunnen)
 - d) Bezirk Gäu
   -  Egerkingen (Egerkingen)
   -  Härkingen (Härkingen)
@@ -444,7 +444,7 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> Im Kanton Solothurn bestehen folgende christkatholischen Kirchgemeinden:
+<sup>1</sup> Im Kanton Solothurn bestehen folgende christkatholische Kirchgemeinden:
 
 - a) Bezirke Solothurn, Lebern, Bucheggberg und Kriegstetten
   -  Solothurn (Solothurn, Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Niederwil, Oberdorf, Riedholz, Rüttenen, Aetigkofen, Aetingen, Balm b. Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüsslingen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Mühledorf, Nennigkofen, Oberramsern, Schnottwil, Tscheppach, Unterramsern, Aeschi, Biberist, Bolken, Deitingen, Derendingen, Etziken, Gerlafingen, Halten, Heinrichswil-Winstorf, Hersiwil, Horriwil, Hüniken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil)
@@ -460,7 +460,7 @@ beschliesst:
 
 ###### § 6
 
-<sup>1</sup> Im Kanton Solothurn bestehen folgende evangelisch-reformierten Kirchgemeinden:
+<sup>1</sup> Im Kanton Solothurn bestehen folgende evangelisch-reformierte Kirchgemeinden:
 
 - a) Bezirke Solothurn und Lebern
   -  Grenchen-Bettlach (Grenchen, Bettlach)
@@ -617,6 +617,8 @@ GS 94, 269
 | 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 10. | aufgehoben | GS 2013, 27 |
 | 26.06.2013 | 01.01.2014 | § 2 Abs. 1, c), 19. | aufgehoben | GS 2013, 27 |
 | 26.06.2013 | 01.01.2014 | § 3 Abs. 1, c), 21. | eingefügt | GS 2013, 27 |
+| 09.11.2016 | 01.01.2017 | § 4 Abs. 1, c), 3. | aufgehoben | GS 2016, 37 |
+| 09.11.2016 | 01.01.2017 | § 4 Abs. 1, c), 10. | geändert | GS 2016, 37 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -723,6 +725,8 @@ GS 94, 269
 | § 3 Abs. 1, i), 8. | 11.05.2005 | 01.01.2005 | aufgehoben | - |
 | § 3 Abs. 1, i), 10. | 26.03.2002 | 01.01.2001 | aufgehoben | - |
 | § 3 Abs. 1, k), 2. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
+| § 4 Abs. 1, c), 3. | 09.11.2016 | 01.01.2017 | aufgehoben | GS 2016, 37 |
+| § 4 Abs. 1, c), 10. | 09.11.2016 | 01.01.2017 | geändert | GS 2016, 37 |
 | § 5 Abs. 1, b), 1. | 24.06.2009 | 01.01.2009 | geändert | - |
 | § 5 Abs. 1, b), 2. | 24.06.2009 | 01.01.2009 | aufgehoben | - |
 | § 5 Abs. 1, b), 4. | 08.09.1999 | 01.01.1999 | aufgehoben | - |
