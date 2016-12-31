@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.300"
 title: "Verordnung über die Gebühren für Verrichtungen beim Erbgang"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48770/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242152/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9199"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 219.300
 
 Ordinaziun davart las taxas per la procedura d'ierta
-dals 01-05-1978 (versiun dals 01-01-2011)
+dals 01-05-1978 (versiun dals 01-01-2017)
 
 relaschada da la regenza il 1. da matg 1978
 
@@ -31,9 +31,9 @@ publicaziuns e.u.v.).
 Art. 3
 1
 L'indemnisaziun per persunas consultadas (persunal auxiliar, stimadras e stimaders,
-translaturas e translaturs e.u.v.) vegn fixada d'in cas a l'auter tras la presidenta
-cirquitala u tras il president cirquital tenor ses appreziar duaivel sin basa da las
-tariffas ch'èn usitadas al lieu.
+translaturas e translaturs e.u.v.) vegn fixada d'in cas a l'auter tras la presidenta u il
+president da la dretgira regiunala tenor ses appreziar duaivel sin basa da las tariffas
+ch'èn usitadas al lieu. *
 Art. 4 *
 1
 Acts che n'èn betg previs en questa tariffa ston vegnir indemnisads confurm al senn
@@ -135,8 +135,7 @@ clom da quints (592) fr. 50.–
 9.
 retschaiver e protocollar ina refusa da l'ierta fr. 35.–
 10. nominar l'administratura u l'administratur d'ierta per l'inventari public fr. 35.–
-11. dissigillar l'ierta (LI 77 al. 1) e preschientscha da la presidenta cirquitala u dal
-president cirquital fr. 35.– fin 180.–
+11. * dissigillar l'ierta (LI 77 al. 1) fr. 35.– fin 180.–
 12. administrar l'ierta (LI 76 al. 2, 78): medema taxa sco en l'artitgel 7 cifra 5
 Art. 9 *
 1
@@ -179,9 +178,9 @@ Art. 11
 1
 Questa ordinaziun entra en vigur il 1. da fanadur 1978. Per quest termin vegn
 abolida l'ordinaziun davart las taxas per segirar la successiun d'ierta, per far
-l'inventari public e per cooperar tar la partiziun dals 9 d'avrigl 19621).
+l'inventari public e per cooperar tar la partiziun dals 9 d'avrigl 19623).
 
-1)
+3)
 
 4
 
@@ -200,6 +199,8 @@ Conclus
 26-08-1997
 20-03-2007
 21-12-2010
+24-05-2016
+24-05-2016
 
 Entrada en vigur
 01-07-1978
@@ -211,6 +212,8 @@ Entrada en vigur
 01-10-1997
 01-04-2007
 01-01-2011
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -222,6 +225,8 @@ Art. 10
 Art. 6
 Art. 7 al. 1, 8.
 Art. 5
+Art. 3 al. 1
+Art. 8 al. 1, 11.
 
 Modificaziun
 emprima versiun
@@ -233,10 +238,13 @@ revisiun totala
 revisiun totala
 midada
 revisiun totala
+midada
+midada
 
 Publicaziun en la CUL
 2007, 1032
--
+2016-010
+2016-010
 
 5
 
@@ -245,12 +253,14 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 1
 Art. 4
 Art. 5
 Art. 6
 Art. 7
 Art. 7 al. 1, 8.
 Art. 8
+Art. 8 al. 1, 11.
 Art. 9
 Art. 10
 
@@ -258,37 +268,45 @@ Art. 10
 
 Conclus
 01-05-1978
+24-05-2016
 11-04-1995
 21-12-2010
 26-08-1997
 11-04-1995
 20-03-2007
 11-04-1995
+24-05-2016
 11-04-1995
 11-04-1995
 
 Entrada en vigur
 01-07-1978
+01-01-2017
 01-06-1995
 01-01-2011
 01-10-1997
 01-06-1995
 01-04-2007
 01-06-1995
+01-01-2017
 01-06-1995
 01-06-1995
 
 Modificaziun
 emprima versiun
+midada
 revisiun totala
 revisiun totala
 revisiun totala
 revisiun totala
 midada
 revisiun totala
+midada
 revisiun totala
 revisiun totala
 
 Publicaziun en la CUL
+2016-010
 2007, 1032
+2016-010
 -

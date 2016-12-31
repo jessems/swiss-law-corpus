@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "219.300"
 title: "Verordnung über die Gebühren für Verrichtungen beim Erbgang"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48770/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9199"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Gebühren für Verrichtungen beim
 Erbgang
-Vom 1. Mai 1978 (Stand 1. Januar 2011)
+Vom 1. Mai 1978 (Stand 1. Januar 2017)
 
 Von der Regierung erlassen am 1. Mai 1978
 
@@ -30,7 +30,7 @@ Ausser den tarifmässigen Gebühren sind alle notwendigen Barauslagen (Abschrift
 Art. 3
 1
 Die Entschädigung für zugezogene Personen (Hilfspersonal, Schätzer, Übersetzer
-usw.) wird von Fall zu Fall vom Kreispräsidenten auf Grund der ortsüblichen Ansätze nach billigem Ermessen festgesetzt.
+usw.) wird von Fall zu Fall vom Regionalgerichtspräsidenten auf Grund der ortsüblichen Ansätze nach billigem Ermessen festgesetzt. *
 Art. 4 *
 1
 In diesem Tarif nicht vorgesehene Verrichtungen sind sinngemäss nach Zeitaufwand zu entschädigen, wobei je nach den Verhältnissen ein Stundenlohn von 20 bis
@@ -127,7 +127,7 @@ Rechnungsruf (592): Fr. 50.–
 9.
 Entgegennahme und Protokollierung der Erbschaftsausschlagung: Fr. 35.–
 10. Ernennung des Erbschaftsverwalters beim öffentlichen Inventar: Fr. 35.–
-11. Entsiegelung der Erbschaft (EG 77 Abs. 1) und Anwesenheit des Kreispräsidenten: Fr. 35.– bis 180.–
+11. * Entsiegelung der Erbschaft (EG 77 Abs. 1): Fr. 35.– bis 180.–
 12. Verwaltung der Erbschaft (EG 76 Abs. 2, 78): gleiche Gebühr wie Artikel 7 Ziffer 5
 Art. 9 *
 1
@@ -151,7 +151,8 @@ Verschiebung der Teilung (605): Fr. 35.– bis 180.–
 Mitwirkung bei der Teilung auf Verlangen eines Gläubigers: Fr. 100.– bis
 900.–
 6.
-Mitwirkung bei der Losbildung auf Verlangen eines Erben: Fr. 100.– bis 350.–
+Mitwirkung bei der Losbildung auf Verlangen eines Erben: Fr. 100.– bis
+350.–
 7.
 Entscheid betreffend Versteigerung: Fr. 100.– bis 350.–
 8.
@@ -166,10 +167,12 @@ Bestellung der Sachverständigen: Fr. 100.– bis 350.–
 3. Schlussbestimmung
 Art. 11
 1
-Diese Verordnung tritt am 1. Juli 1978 in Kraft. Auf diesen Zeitpunkt wird die Verordnung über die Gebühren für die Sicherung des Erbganges, die Durchführung des
-öffentlichen Inventars und die Mitwirkung bei der Teilung vom 9. April 19621) aufgehoben.
+Diese Verordnung tritt am 1. Juli 1978 in Kraft. Auf diesen Zeitpunkt wird die
+Verordnung über die Gebühren für die Sicherung des Erbganges, die Durchführung
+des öffentlichen Inventars und die Mitwirkung bei der Teilung vom 9. April 19623)
+aufgehoben.
 
-1)
+3)
 
 4
 
@@ -188,6 +191,8 @@ Beschluss
 26.08.1997
 20.03.2007
 21.12.2010
+24.05.2016
+24.05.2016
 
 Inkrafttreten
 01.07.1978
@@ -199,6 +204,8 @@ Inkrafttreten
 01.10.1997
 01.04.2007
 01.01.2011
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -210,6 +217,8 @@ Art. 10
 Art. 6
 Art. 7 Abs. 1, 8.
 Art. 5
+Art. 3 Abs. 1
+Art. 8 Abs. 1, 11.
 
 Änderung
 Erstfassung
@@ -221,10 +230,13 @@ totalrevidiert
 totalrevidiert
 geändert
 totalrevidiert
+geändert
+geändert
 
 AGS Fundstelle
 2007, 1032
--
+2016-010
+2016-010
 
 5
 
@@ -233,12 +245,14 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
 Art. 4
 Art. 5
 Art. 6
 Art. 7
 Art. 7 Abs. 1, 8.
 Art. 8
+Art. 8 Abs. 1, 11.
 Art. 9
 Art. 10
 
@@ -246,37 +260,45 @@ Art. 10
 
 Beschluss
 01.05.1978
+24.05.2016
 11.04.1995
 21.12.2010
 26.08.1997
 11.04.1995
 20.03.2007
 11.04.1995
+24.05.2016
 11.04.1995
 11.04.1995
 
 Inkrafttreten
 01.07.1978
+01.01.2017
 01.06.1995
 01.01.2011
 01.10.1997
 01.06.1995
 01.04.2007
 01.06.1995
+01.01.2017
 01.06.1995
 01.06.1995
 
 Änderung
 Erstfassung
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
 geändert
 totalrevidiert
+geändert
 totalrevidiert
 totalrevidiert
 
 AGS Fundstelle
+2016-010
 2007, 1032
+2016-010
 -
