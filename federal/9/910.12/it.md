@@ -4,24 +4,24 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20150101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-sulla protezione delle denominazioni di origine
-e delle indicazioni geografiche dei prodotti agricoli
-e dei prodotti agricoli trasformati
-
 910.12
-
+Ordinanza
+sulla protezione delle denominazioni di origine e delle
+indicazioni geografiche dei prodotti agricoli, dei prodotti
+agricoli trasformati, dei prodotti silvicoli e dei prodotti
+silvicoli trasformati1
 (Ordinanza DOP/IGP)
-del 28 maggio 1997 (Stato 1° gennaio 2015)
+del 28 maggio 1997 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
-visti gli articoli 14 capoverso 1 lettera d, 16 e 177 della legge del 29 aprile 19981
-sull’agricoltura (LAgr),2
+visti gli articoli 14 capoverso 1 lettera d, 16 capoversi 1 e 2 e 177 della legge
+del 29 aprile 19982 sull’agricoltura (LAgr),
+visto l’articolo 41a della legge del 4 ottobre 19913 sulle foreste (LFo),4
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -29,44 +29,41 @@ Art. 1
 
 Principio
 
-1 Le denominazioni di origine e le indicazioni geografiche dei prodotti agricoli e dei
+1 Le denominazioni di origine e le indicazioni geografiche dei prodotti agricoli, dei
 
-prodotti agricoli trasformati che sono iscritti nel registro federale sono protette.
+prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati
+(di seguito «prodotti») che sono iscritte nel registro federale sono protette.5
 2 Possono essere utilizzate soltanto alle condizioni stabilite dalla presente ordinanza.
 
-Possono essere utilizzate da ogni operatore che commercializza prodotti agricoli o
-prodotti agricoli trasformati conformi al relativo elenco degli obblighi.3
+Possono essere utilizzate da ogni operatore che commercializza prodotti conformi al
+relativo elenco degli obblighi.6
 2bis Le derrate alimentari ottenute a partire da prodotti agricoli sono equiparate, in
-ogni tappa della trasformazione, ai prodotti agricoli trasformati.4
-3 Le denominazioni dei vini sono disciplinate dall’ordinanza del 14 novembre 20075
-sul vino.6
-
-Art. 27
-
-Denominazione di origine
-
-1 Quale denominazione di origine può essere registrato il nome di una regione, di un
-
-luogo o, eccezionalmente, di un Paese che serve a designare un prodotto agricolo o
-un prodotto agricolo trasformato:
+ogni tappa della trasformazione, ai prodotti agricoli trasformati.7
+3 Le denominazioni dei vini sono disciplinate dall’ordinanza del 14 novembre 20078
+sul vino.9
 
 RU 1997 1198
 1
-RS 910.1
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
 2
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4867).
+RS 910.1
 3
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
+RS 921.0
 4
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
 5
-RS 916.140
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
 6
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
 7
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+8
+RS 916.140
+9
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6109).
 
@@ -76,6 +73,26 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 
 Promovimento dell’agricoltura in generale
 
+Art. 1a10
+
+Prodotti silvicoli e prodotti silvicoli trasformati
+
+Nella presente ordinanza s’intende per:
+a.
+
+prodotti silvicoli: il legname tondo;
+
+b.
+
+prodotti silvicoli trasformati: il legname segato grezzo o piallato.
+
+Art. 211
+
+Denominazione di origine
+
+1 Quale denominazione di origine può essere registrato il nome di una regione, di un
+
+luogo o, eccezionalmente, di un Paese che serve a designare un prodotto:12
 a.
 
 originario di tale regione, di tale luogo o di tale Paese;
@@ -88,18 +105,16 @@ c.
 
 che è prodotto, trasformato ed elaborato in un’area geografica determinata.
 
-2 Le denominazioni tradizionali dei prodotti agricoli e dei prodotti agricoli trasfor-
+2 Le denominazioni tradizionali dei prodotti che adempiono le condizioni di cui al
 
-mati che adempiono le condizioni di cui al capoverso 1 possono essere registrate
-come denominazioni di origine.
-Art. 38
+capoverso 1 possono essere registrate come denominazioni di origine.13
+Art. 314
 
 Indicazione geografica
 
 1 Quale indicazione geografica può essere registrato il nome di una regione, di un
 
-luogo o, eccezionalmente, di un Paese che serve a designare un prodotto agricolo o
-un prodotto agricolo trasformato:
+luogo o, eccezionalmente, di un Paese che serve a designare un prodotto:15
 a.
 
 originario di tale regione, di tale luogo o di tale Paese;
@@ -112,10 +127,9 @@ c.
 
 che è prodotto, trasformato o elaborato in un’area geografica determinata.
 
-2 Le denominazioni tradizionali dei prodotti agricoli e dei prodotti agricoli trasfor-
+2 Le denominazioni tradizionali dei prodotti che adempiono le condizioni di cui al
 
-mati che adempiono le condizioni di cui al capoverso 1 possono essere registrate
-come indicazioni geografiche.
+capoverso 1 possono essere registrate come indicazioni geografiche.16
 Art. 4
 
 Denominazione generica
@@ -123,14 +137,43 @@ Denominazione generica
 1 Una denominazione generica non può essere registrata come denominazione di
 
 origine o indicazione geografica.
+
+10
+11
+12
+13
+14
+15
+16
+
+2
+
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+
+910.12
+
+O DOP/IGP
+
 2 Per denominazione generica si intende il nome di un prodotto che, pur collegato
 
 con il nome del luogo in cui tale prodotto è stato inizialmente ottenuto o commercializzato, è diventato un nome comune che lo designa.
 3 Per determinare se una denominazione è divenuta generica si tiene conto di tutti i
 
 fattori determinanti, segnatamente dell’opinione dei produttori e dei consumatori,
-soprattutto di quelli della regione in cui il nome ha la sua origine.9
-Art. 4a10
+soprattutto di quelli della regione in cui il nome ha la sua origine.17
+Art. 4a18
 
 Denominazioni omonime
 
@@ -138,29 +181,13 @@ Denominazioni omonime
 
 strata e la denominazione da registrare induce il pubblico a presumere che i prodotti
 sono originari di un’altra regione o di un altro luogo, tale denominazione non può
-essere registrata nonostante si tratti della denominazione esatta della regione o della
-località di origine dei prodotti agricoli o dei prodotti agricoli trasformati.
-8
-9
-10
-
-2
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
-
-910.12
-
-O DOP/IGP
-
+essere registrata nonostante si tratti della denominazione esatta della regione o del
+luogo di origine dei prodotti.19
 2 L’utilizzazione
 
 della denominazione omonima registrata successivamente deve
 differenziarsi chiaramente dall’utilizzazione di quella già registrata, al fine di garantire il trattamento adeguato dei produttori e di non indurre in errore i consumatori.
-Art. 4b11
+Art. 4b20
 
 Nome di una varietà vegetale o di una razza animale
 
@@ -181,14 +208,33 @@ Diritto di presentare la domanda
 
 1 Ogni raggruppamento di produttori rappresentativo di un prodotto può presentare
 
-all’Ufficio federale dell’agricoltura (UFAG)12 una domanda di registrazione.
+all’Ufficio federale dell’agricoltura (UFAG)21 una domanda di registrazione.
+
+17
+18
+19
+20
+21
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4867).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Nuova espr. giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3903). Di detta mod. é tenuto conto in tutto il presente testo.
+
+3
+
+910.12
+
+Promovimento dell’agricoltura in generale
+
 1bis Un raggruppamento è considerato rappresentativo se:
 
-a.
-
-i suoi membri producono, trasformano o elaborano almeno la metà delle
-quantità del prodotto;
-
+a.22 i suoi membri producono, trasformano o elaborano almeno la metà del
+volume del prodotto;
 b.
 
 almeno il 60 per cento dei produttori, il 60 per cento dei trasformatori e il
@@ -196,11 +242,28 @@ almeno il 60 per cento dei produttori, il 60 per cento dei trasformatori e il
 
 c.
 
-fornisce la prova di essere organizzato secondo principi democratici.13
+fornisce la prova di essere organizzato secondo principi democratici.23
+
+1ter Per i prodotti silvicoli e i prodotti silvicoli trasformati, un raggruppamento è
+
+considerato rappresentativo se:
+a.
+
+i suoi membri producono, trasformano o elaborano almeno la metà del
+volume del prodotto;
+
+b.
+
+i suoi membri rappresentano almeno il 60 per cento della superficie forestale
+e il 60 per cento dei trasformatori; e
+
+c.
+
+fornisce la prova di essere organizzato secondo principi democratici.24
 
 2 Per una denominazione di origine, il raggruppamento deve riunire i produttori di
-
 tutte le fasi di produzione, vale a dire, a seconda del prodotto:
+
 a.
 
 quelli che producono la materia prima;
@@ -222,20 +285,11 @@ Contenuto della domanda
 ottenere la denominazione di origine o l’indicazione geografica sono soddisfatte.
 2 Contiene in particolare:
 
-11
-12
-13
+22
+23
+24
 
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-Nuova espr. giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3903). Di detta mod. é tenuto conto in tutto il presente testo.
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-
-3
-
-910.12
-
-Promovimento dell’agricoltura in generale
+4
 
 a.
 
@@ -264,10 +318,16 @@ geografico );
 f.
 
 la descrizione di eventuali metodi locali, leali e costanti;
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
 
-g.14
+910.12
 
-un riassunto con le seguenti indicazioni:
+O DOP/IGP
+
+g.25 un riassunto con le seguenti indicazioni:
 – il nome, l’indirizzo e la composizione del raggruppamento richiedente,
 – il nome del prodotto,
 – la protezione chiesta,
@@ -280,10 +340,9 @@ e umani dovuti all’ambiente geografico,
 – la descrizione dei metodi locali, leali e costanti,
 – gli elementi principali dell’elenco degli obblighi (area geografica,
 descrizione del prodotto e delle sue principali caratteristiche, descrizione del metodo di ottenimento, organismo di certificazione, etichettatura e tracciabilità).
-
 3 Deve essere corredata di un elenco degli obblighi e della prova che la domanda è
 
-stata accolta dall’assemblea dei rappresentanti del raggruppamento.15
+stata accolta dall’assemblea dei rappresentanti del raggruppamento.26
 Art. 7
 
 Elenco degli obblighi
@@ -292,11 +351,6 @@ Elenco degli obblighi
 
 a.
 
-14
-15
-
-4
-
 il nome del prodotto, inclusa la denominazione di origine o l’indicazione
 geografica;
 
@@ -304,25 +358,38 @@ b.
 
 la delimitazione dell’area geografica;
 
-c.
-
-la descrizione del prodotto, segnatamente le sue materie prime e le sue principali caratteristiche fisiche, chimiche, microbiologiche e organolettiche;
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3903).
-
-910.12
-
-O DOP/IGP
-
+c.27 la descrizione del prodotto, segnatamente le sue materie prime e le sue principali caratteristiche fisiche, chimiche, microbiologiche e organolettiche; per
+i prodotti silvicoli e i prodotti silvicoli trasformati, comprende la descrizione
+del materiale forestale e delle caratteristiche fisiche o di altre qualità intrinseche;
 d.
 
 la descrizione del metodo di ottenimento del prodotto;
 
-e.16 la designazione di uno o più organismi di certificazione nonché le esigenze
+e.28 la designazione di uno o più organismi di certificazione nonché le esigenze
 minime relative al controllo;
-f.17 ...
+f.29 ...
 2 Esso può pure comprendere le indicazioni seguenti:
+
+25
+26
+27
+28
+29
+
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3903).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3903).
+Abrogata dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
+
+5
+
+910.12
+
+Promovimento dell’agricoltura in generale
 
 a.
 
@@ -337,7 +404,7 @@ c.
 gli elementi relativi al confezionamento se il raggruppamento richiedente
 può giustificare che questo, al fine di salvaguardare la qualità del prodotto
 nonché di garantirne la tracciabilità o il controllo, deve essere effettuato
-nell’area geografica determinata.18
+nell’area geografica determinata.30
 
 Art. 8
 
@@ -349,7 +416,7 @@ indicazioni geografiche (Commissione, art. 22).
 2 Invita parimenti le autorità cantonali e federali interessate a esprimere il loro pare-
 
 re.
-Art. 8a19
+Art. 8a31
 
 Procedura di registrazione delle denominazioni estere
 
@@ -369,24 +436,7 @@ Se la domanda è redatta in un’altra lingua l’UFAG può ordinarne una traduz
 inoltre esserne fornita una trascrizione in tali caratteri.
 5 L’UFAG chiede il parere della Commissione e delle autorità federali interessate.
 
-16
-17
-18
-19
-
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3903).
-Abrogata dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
-Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4867). Nuovo testo giusta il n. I
-dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-
-5
-
-910.12
 Art. 9
-
-Promovimento dell’agricoltura in generale
 
 Decisione e pubblicazione
 
@@ -404,10 +454,21 @@ Opposizione
 1 Possono opporsi alla registrazione:
 
 a.
+30
+31
+
+6
 
 le persone in grado di far valere un interesse degno di protezione;
+Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4867). Nuovo testo giusta il n. I
+dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
 
-b.20 i Cantoni, qualora si tratti di una denominazione svizzera, di una denominazione transfrontaliera ai sensi dell’articolo 8a capoverso 2 o di una denominazione estera totalmente o parzialmente omonima a un’entità geografica
+910.12
+
+O DOP/IGP
+
+b.32 i Cantoni, qualora si tratti di una denominazione svizzera, di una denominazione transfrontaliera ai sensi dell’articolo 8a capoverso 2 o di una denominazione estera totalmente o parzialmente omonima a un’entità geografica
 cantonale.
 2 L’opposizione deve essere inoltrata per scritto all’UFAG entro tre mesi dalla data
 
@@ -426,16 +487,17 @@ c.
 
 il raggruppamento non è rappresentativo;
 
-d.21 la registrazione prevista rischia di arrecare pregiudizio a un marchio o a una
+d.33
+
+la registrazione prevista rischia di arrecare pregiudizio a un marchio o a una
 denominazione completamente o parzialmente omonima utilizzata da parecchio tempo.
-Art. 11
+
+Art. 1134
 
 Decisione su opposizione
 
-1 L’UFAG decide sull’opposizione dopo aver sentito la Commissione.
-2 Sente parimenti l’Istituto federale della proprietà intellettuale nel caso in cui l’op-
-
-posizione si basa sul motivo menzionato all’articolo 10 capoverso 3 lettera d.
+L’UFAG decide sull’opposizione dopo aver sentito la Commissione nonché le
+autorità federali e cantonali interessate.
 Art. 12
 
 Registrazione e pubblicazione
@@ -443,31 +505,13 @@ Registrazione e pubblicazione
 1 La denominazione viene iscritta nel registro delle denominazioni di origine e delle
 
 indicazioni geografiche:
-
-20
-21
-22
-
-6
-
 a.
 
 se non sono state presentate opposizioni entro i termini prescritti;
 
-b.22
+b.35
 
 se eventuali opposizioni o ricorsi sono stati respinti.
-
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3903).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4867).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3903).
-
-910.12
-
-O DOP/IGP
 
 2 La registrazione viene pubblicata nel Foglio ufficiale svizzero di commercio.
 
@@ -480,6 +524,11 @@ Registro
 grafiche.
 2 Il registro contiene:
 
+32
+33
+34
+35
+
 a.
 
 la denominazione, la menzione DOP (denominazione d’origine protetta) o
@@ -488,6 +537,21 @@ IGP (indicazione geografica protetta) e il suo numero;
 b.
 
 il nome del raggruppamento;
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3903).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4867).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3903).
+
+7
+
+910.12
+
+Promovimento dell’agricoltura in generale
 
 c.
 
@@ -527,34 +591,16 @@ modifica degli elementi specifici dell’etichettatura;
 c.
 
 modifica della descrizione dell’area geografica se le entità geografiche sono
-rinominate, segnatamente in caso di aggregazioni comunali.23
+rinominate, segnatamente in caso di aggregazioni comunali.36
 
 3 Nella procedura semplificata si rinuncia a chiedere il parere di cui all’articolo 8 e
 
 alla pubblicazione della decisione di cui all’articolo 9, inoltre non si applica la
-procedura d’opposizione di cui agli articoli 10 e 1124
+procedura d’opposizione di cui agli articoli 10 e 1137
 
-Sezione 2a: Procedura di cancellazione25
-Art. 1526
+Sezione 2a: Procedura di cancellazione38
+Art. 1539
 1 L’UFAG cancella la registrazione di una denominazione protetta:
-
-23
-24
-25
-26
-
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3903).
-Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
-Introdotto dal n. I dell’O del 26 nov. 2007, in vigore dal 1° gen. 2004 (RU 2003 4867).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4867).
-
-7
-
-910.12
-
-Promovimento dell’agricoltura in generale
 
 a.
 
@@ -566,51 +612,80 @@ b.
 se è accertato che il rispetto dell’elenco degli obblighi della denominazione
 protetta non è più garantito per motivi fondati;
 
-c.27 se non è più protetta nel suo Paese d’origine secondo l’articolo 8a.
+c.40 se non è più protetta nel suo Paese d’origine secondo l’articolo 8a.
 2 L’UFAG consulta previamente le autorità cantonali e federali interessate nonché la
 
-Commissione qualora si tratti di una denominazione svizzera o di una denominazione transfrontaliera ai sensi dell’articolo 8a capoverso 2. Sente le parti conformemente all'articolo 30a della legge federale del 20 dicembre 196828 sulla procedura
-amministrativa.29
-3 La cancellazione è pubblicata sul Foglio ufficiale svizzero di commercio.
+Commissione qualora si tratti di una denominazione svizzera o di una denominazione transfrontaliera ai sensi dell’articolo 8a capoverso 2. Sente le parti conforme-
 
-Sezione 3: Protezione
-Art. 1630
-
-Divieto di impiego delle menzioni DOC, DOP o IGP e
-di menzioni simili31
-
-1 Le menzioni «denominazione di origine controllata», «denominazione di origine
-
-protetta» e «indicazione geografica protetta» e le rispettive abbreviazioni (DOC,
-DOP, IGP) non possono essere impiegate per prodotti agricoli o prodotti agricoli
-trasformati la cui denominazione non è stata registrata conformemente alla presente
-ordinanza.
-2 È parimenti vietato l’impiego di menzioni simili a quelle di cui al capoverso 1 o di
-
-menzioni che possono indurre in errore.
-3 I capoversi 1 e 2 si applicano anche ai prodotti agricoli o ai prodotti agricoli tra-
-
-sformati la cui denominazione, benché registrata, non è stata certificata conformemente all’articolo 18.
-4 Sono fatte salve le denominazioni estere registrate nel loro Paese di origine.
-
-Art. 16a32
-
-Menzioni DOC, DOP o IGP33
-
-1 Le menzioni «denominazione di origine controllata», «denominazione di origine
-
-protetta» o «indicazione geografica protetta» oppure le rispettive abbreviazioni
-27
-28
-29
-30
-31
-32
-33
+36
+37
+38
+39
+40
 
 8
 
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3903).
+Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+Introdotto dal n. I dell’O del 26 nov. 2007, in vigore dal 1° gen. 2004 (RU 2003 4867).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4867).
 Introdotta dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+
+910.12
+
+O DOP/IGP
+
+mente all'articolo 30a della legge federale del 20 dicembre 196841 sulla procedura
+amministrativa.42
+3 La cancellazione è pubblicata sul Foglio ufficiale svizzero di commercio.
+
+Sezione 3: Protezione
+Art. 1643
+
+Divieto di impiego delle menzioni DOC, DOP o IGP e di menzioni
+simili44
+
+1 Le menzioni «denominazione di origine controllata», «denominazione di origine
+
+protetta» e «indicazione geografica protetta» nonché le rispettive abbreviazioni
+(DOC, DOP, IGP) non possono essere impiegate per prodotti la cui denominazione
+non è stata registrata conformemente alla presente ordinanza.45
+2 È parimenti vietato l’impiego di menzioni simili a quelle di cui al capoverso 1 o di
+
+menzioni che possono indurre in errore.
+3 I capoversi 1 e 2 si applicano anche ai prodotti la cui denominazione, benché
+
+registrata, non è stata certificata conformemente all’articolo 18.46
+4 Sono fatte salve le denominazioni estere registrate nel loro Paese di origine.
+
+Art. 16a47
+
+Menzioni DOC, DOP e IGP
+
+1 Le menzioni «denominazione di origine controllata», «denominazione di origine
+
+protetta» e «indicazione geografica protetta» oppure le rispettive abbreviazioni
+(DOC, DOP, IGP) devono figurare in una delle lingue ufficiali sull’etichetta dei
+prodotti la cui denominazione è stata registrata conformemente alla presente ordinanza.
+2 L’impiego delle menzioni e abbreviazioni secondo il capoverso 1 è facoltativo nel
+
+caso di prodotti la cui denominazione è stata registrata conformemente all’articolo 8a.
+Art. 17
+
+Estensione della protezione
+
+1 L’impiego commerciale diretto o indiretto di una denominazione protetta è vietato:
+
+41
+42
+43
+44
+45
+46
+47
+
 RS 172.021
 Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3903).
@@ -618,26 +693,18 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 (RU 2007 6109).
 Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3903).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3903).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6109). Nuovo testo giusta il n. I
+dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+
+9
 
 910.12
 
-O DOP/IGP
-
-(DOC, DOP, IGP) devono figurare in una delle lingue ufficiali sull’etichetta dei
-prodotti agricoli o dei prodotti agricoli trasformati la cui denominazione è stata
-registrata conformemente alla presente ordinanza.34
-2 L’impiego delle menzioni e abbreviazioni secondo il capoverso 1 è facoltativo nel
-
-caso di prodotti agricoli e di prodotti agricoli trasformati la cui denominazione è
-stata registrata conformemente all’articolo 8a.
-Art. 17
-
-Estensione della protezione
-
-1 L’impiego commerciale diretto o indiretto di una denominazione protetta è vietato:
+Promovimento dell’agricoltura in generale
 
 a.
 
@@ -666,10 +733,7 @@ d.
 
 se la provenienza del prodotto è indicata;
 
-e.35
-
-se il prodotto è utilizzato come ingrediente.
-
+e.48 se il prodotto è utilizzato come ingrediente o come componente.
 3 Sono parimenti vietati:
 
 a.
@@ -681,44 +745,40 @@ b.
 
 qualsiasi impiego di un recipiente o di un imballaggio che può indurre in errore sull’origine del prodotto;
 
-c.36 qualsiasi ricorso alla forma particolare del prodotto ai sensi dell’articolo 7
+c.49 qualsiasi ricorso alla forma particolare del prodotto ai sensi dell’articolo 7
 capoverso 2 lettera b.
-Art. 17a37
+Art. 17a50
 
 Prodotti non conformi all’elenco degli obblighi
 
-1 I prodotti agricoli e i prodotti agricoli trasformati che non adempiono le condizioni
+1 I prodotti che non adempiono le condizioni per l’impiego di una denominazione
 
-per l’impiego di una denominazione d’origine o indicazione geografica registrata,
-ma che prima della pubblicazione della domanda di registrazione sono stati immessi
-legalmente in commercio sotto questa denominazione per almeno cinque anni,
-34
-35
-36
-37
+d’origine o di un’indicazione geografica registrata, ma che prima della pubblicazione della domanda di registrazione sono stati legalmente commercializzati sotto
+questa denominazione per almeno cinque anni, possono ancora essere fabbricati,
+confezionati ed etichettati secondo il diritto anteriore per due anni dopo la pubblicazione della registrazione. Possono essere commercializzati in tale forma per tre anni
+dopo la pubblicazione della registrazione.
+2 Se l’elenco degli obblighi è modificato conformemente all’articolo 14 capoverso 1,
 
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3903).
-Introdotta dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
+i prodotti possono ancora essere fabbricati, confezionati, etichettati e commercializzati secondo il diritto anteriore per due anni dopo la pubblicazione della modifica.
+
+48
+49
+50
+
+10
+
+Introdotta dal n. I dell’O del 29 ott. 2014 (RU 2014 3903). Nuovo testo giusta il n. I
+dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6109).
 Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I
-dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-
-9
+dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
 
 910.12
 
-Promovimento dell’agricoltura in generale
+O DOP/IGP
 
-possono ancora essere fabbricati, confezionati ed etichettati secondo il diritto anteriore per due anni dopo la pubblicazione della registrazione. Possono essere commercializzati in tale forma per tre anni dopo la pubblicazione della registrazione.
-2 Se l’elenco degli obblighi è modificato conformemente all’articolo 14 capoverso 1,
-
-i relativi prodotti agricoli e prodotti agricoli trasformati possono ancora essere
-fabbricati, confezionati ed etichettati secondo il diritto anteriore per due anni dopo la
-pubblicazione della modifica.
-
-Sezione 4: Controllo
+Sezione 4: Controllo ed esecuzione51
 Art. 18
 
 Denominazione dell’organismo di certificazione
@@ -727,80 +787,241 @@ Denominazione dell’organismo di certificazione
 
 fica deve affidare a un organismo di certificazione definito nell’elenco degli obblighi
 il controllo della produzione, della trasformazione o dell’elaborazione del prodotto.
-2 Il Dipartimento federale dell’economia, della formazione e della ricerca38 stabilisce
-le esigenze minime relative al controllo.39
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca52 stabilisce
 
-Art. 19
+le esigenze minime relative al controllo.53
+Art. 1954
 
-Organismi di certificazione
+Esigenze poste agli organismi di certificazione
 
-1 Gli organismi di certificazione devono essere accreditati conformemente all’ordi-
+1 Gli organismi di certificazione devono essere accreditati per la loro attività con-
 
-nanza del 17 giugno 199640 sull’accreditamento e sulla designazione per il relativo
-prodotto. Per ogni denominazione per la quale svolgono i controlli, gli organismi di
-certificazione devono disporre dell’estensione del settore di accreditamento per il
-relativo prodotto.41
-1bis Gli organismi di certificazione esteri che certificano prodotti con denominazioni
+formemente all’ordinanza del 17 giugno 199655 sull’accreditamento e sulla designazione (OAccD). Per ogni denominazione per la quale svolgono i controlli, gli organismi di certificazione devono disporre dell’estensione del settore di accreditamento
+al relativo prodotto.
+2 Gli organismi di certificazione devono soddisfare le esigenze seguenti:
 
-estere conformemente all’articolo 8a devono essere accreditati secondo norme
-internazionali conformi alle esigenze di cui al capoverso 1.42
-2 L’UFAG
+a.
 
-riconosce, dopo aver udito il Servizio d’accreditamento svizzero, gli
-organismi esteri d’accreditamento che desiderano svolgere la loro attività sul territorio svizzero, se sono in grado di comprovare qualifiche equivalenti a quelle richieste
-in Svizzera. Essi dovranno in particolare dimostrare di essere a conoscenza della
-pertinente legislazione svizzera.
+disporre di una struttura organizzativa e di una procedura di certificazione e
+di controllo (procedura di controllo standard) in cui sono segnatamente fissati i criteri che le aziende sottoposte al controllo di un organismo di certificazione sono tenute a osservare come oneri nonché di un piano di provvedimenti adeguati applicabili in caso di irregolarità;
 
-3 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 199543
-sugli ostacoli tecnici al commercio.
+b.
 
-38
+offrire garanzie di obiettività e imparzialità adeguate e disporre di personale
+qualificato nonché delle risorse necessarie per assolvere le loro funzioni.
 
-39
-40
-41
-42
-43
+Art. 19a56
 
-10
+Organismi di certificazione esteri
 
+1 Dopo aver sentito il Servizio d’accreditamento svizzero (SAS), l’UFAG riconosce
+
+gli organismi di certificazione esteri per l’esercizio dell’attività sul territorio svizzero, se gli stessi provano di possedere una qualificazione equivalente a quella
+richiesta in Svizzera.
+2 Gli organismi di certificazione esteri devono segnatamente:
+
+51
+52
+
+53
+54
+55
+56
+
+a.
+
+adempiere le esigenze di cui all’articolo 19 capoverso 2;
+
+b.
+
+conoscere la legislazione svizzera pertinente;
+
+c.
+
+avere sede sociale in Svizzera.
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016
+3281).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013.
 Introdotto dal n. I 10 dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 303).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
 RS 946.512
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3903).
-RS 946.51
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+
+11
 
 910.12
 
-O DOP/IGP
+Promovimento dell’agricoltura in generale
 
-Art. 2044
+3 All’atto della presentazione di una domanda di riconoscimento occorre dichiarare
+
+che le esigenze di cui ai capoversi 1 e 2 sono adempiute.
+4 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 199557
+
+sugli ostacoli tecnici al commercio.
+5 L’UFAG può accordare riconoscimenti limitati nel tempo e subordinarli a oneri.
+
+Può segnatamente imporre all’organismo di certificazione estero gli oneri seguenti:
+a.
+
+consentire i controlli dell’UFAG sulle attività esercitate in Svizzera e cooperarvi;
+
+b.
+
+fornire all’UFAG informazioni dettagliate sulle attività esercitate in Svizzera;
+
+c.
+
+utilizzare i dati e le informazioni raccolti in occasione dei controlli unicamente per fini di controllo e rispettare le prescrizioni svizzere relative alla
+protezione dei dati;
+
+d.
+
+concordare preventivamente con l’UFAG qualsiasi modifica dei fatti importanti per il riconoscimento;
+
+e.
+
+contrarre un’assicurazione responsabilità civile appropriata o costituire
+riserve sufficienti.
+
+6 L’UFAG può annullare il riconoscimento se le esigenze, gli obblighi e gli oneri
+
+non sono adempiuti.
+Art. 2058
 
 Denuncia di irregolarità
 
 Gli organismi di certificazione notificano all’UFAG, ai chimici cantonali competenti
 e ai raggruppamenti le irregolarità constatate in occasione dei loro controlli.
-Art. 2145
+Art. 2159
 
-Autorità esecutiva
+Esecuzione da parte dell’UFAG
 
-1 L’esecuzione della presente ordinanza spetta all’UFAG fatto salvo il capoverso 2.
+1 L’UFAG esegue la presente ordinanza conformemente alla legislazione sull’agri-
 
-Nel caso in cui non siano interessate derrate alimentari, esso applica la legislazione
-sull’agricoltura.
-2 L’esecuzione secondo la legislazione sulle derrate alimentari della Sezione 3 della
+coltura, purché non si tratti di derrate alimentari.
+2 È inoltre incaricato di:
 
-presente ordinanza spetta agli organi cantonali di controllo delle derrate alimentari.
-3 Gli organi cantonali di controllo delle derrate alimentari notificano all’UFAG, agli
+a.
 
-organismi di certificazione e ai raggruppamenti le irregolarità constatate.46
-4 L’UFAG sorveglia gli organismi di certificazione con riserva della sorveglianza
+tenere un elenco degli organismi di certificazione accreditati o riconosciuti
+nel campo d’applicazione della presente ordinanza;
 
-prevista dall’ordinanza del 17 giugno 199647 sull’accreditamento e sulla designazione. Esso può emanare istruzioni.
+b.
+
+registrare le infrazioni constatate e le sanzioni inflitte;
+
+c.
+
+sorvegliare gli organismi di certificazione (art. 19 e 19a).
+
+3 Può ricorrere a esperti.
+
+57
+58
+59
+
+12
+
+RS 946.51
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3281).
+
+910.12
+
+O DOP/IGP
+
+Art. 21a60
+
+Sorveglianza degli organismi di certificazione
+
+1 L’attività di sorveglianza dell’UFAG comprende in particolare:
+
+a.
+
+la valutazione delle procedure interne degli organismi di certificazione
+riguardanti i controlli, la gestione e l’esame dei fascicoli di controllo per
+quanto attiene al rispetto delle esigenze fissate nella presente ordinanza;
+
+b.
+
+la verifica della procedura nel caso di situazioni di non conformità, di opposizioni e di ricorsi.
+
+2 L’UFAG coordina la sua attività di sorveglianza con quella del SAS.
+3 Nel quadro della sua attività di sorveglianza assicura il rispetto delle esigenze di
+
+cui agli articoli 19 e 19a capoverso 2.
+4 Può chiedere al SAS una sospensione o una revoca dell’accreditamento ai sensi
+
+dell’articolo 21 OAccD61, nel campo d’applicazione della presente ordinanza, se un
+organismo di certificazione non applica le prescrizioni della presente ordinanza o
+non soddisfa le esigenze contenutevi.
+5 Può emanare istruzioni all’attenzione degli organismi di certificazione. Queste
+
+comprendono altresì un elenco di misure per l’armonizzazione delle procedure degli
+organismi di certificazione in caso di irregolarità.
+Art. 21b62
+
+Ispezione annuale degli organismi di certificazione
+
+1 L’UFAG procede a un’ispezione annuale presso gli organismi di certificazione
+
+ammessi in Svizzera conformemente agli articoli 19 e 19a, se ciò non è garantito nel
+quadro dell’accreditamento.
+2 Verifica in particolare se l’organismo di certificazione dispone di procedure e
+
+modelli scritti e se li applica per i compiti seguenti:
+a.
+
+elaborazione di una strategia basata sui rischi per il controllo delle aziende,
+
+b.
+
+scambio di informazioni con altri organismi di certificazione o con terzi
+incaricati da questi ultimi e con le autorità esecutive,
+
+c.
+
+applicazione e monitoraggio delle misure adottate in virtù dell’articolo 21a
+capoverso 5 nel caso di irregolarità o infrazioni,
+
+d.
+
+rispetto delle disposizioni della legge federale del 19 giugno 199263 sulla
+protezione dei dati.
+
+Art. 21c64
+
+Esecuzione da parte dei Cantoni
+
+1 Gli organi cantonali di controllo delle derrate alimentari eseguono la sezione 3
+
+conformemente alla legislazione sulle derrate alimentari, fatto salvo l’articolo 21.
+
+60
+61
+62
+63
+64
+
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+RS 946.512
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+RS 235.1
+Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+
+13
+
+910.12
+
+Promovimento dell’agricoltura in generale
+
+2 Segnalano all’UFAG e agli organismi di certificazione le irregolarità constatate.
 
 Sezione 5: Disposizioni finali
 Art. 22
@@ -810,11 +1031,11 @@ geografiche
 
 1 Il Consiglio federale istituisce una Commissione delle denominazioni di origine e
 
-delle indicazioni geografiche.48
+delle indicazioni geografiche.65
 2 La Commissione consiglia l’UFAG nell’esecuzione della presente ordinanza.
-3 ...49
+3 ...66
 
-Art. 2350
+Art. 2367
 
 Disposizioni transitorie della modifica del 14 novembre 2007
 
@@ -826,32 +1047,6 @@ domande di registrazione pendenti all’entrata in vigore della modifica del
 2 In deroga all’articolo 16a, i prodotti agricoli e i prodotti agricoli trasformati che
 
 recano una denominazione registrata possono essere etichettati secondo il diritto
-44
-45
-46
-47
-48
-49
-50
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4867).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-RS 946.512
-Nuovo testo giusta il n. I 6.6 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-
-11
-
-910.12
-
-Promovimento dell’agricoltura in generale
-
 anteriore fino al 1° giugno 2008 e possono essere commercializzati in tale forma
 fino a scadenza della loro data di consumazione.
 3 Il previgente articolo 17a si applica a tutte le denominazioni registrate per le quali
@@ -861,38 +1056,45 @@ Art. 24
 
 Modifica del diritto previgente
 
-... 51
-Art. 2552
-Art. 2653
+... 68
+Art. 2569
+Art. 2670
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
-51
-52
-53
+65
+66
+67
+68
+69
+70
 
-12
+14
 
+Nuovo testo giusta il n. I 6.6 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
 La mod. può essere consultata alla RU 1997 1198.
 Abrogato dal n. I dell’O del 12 gen. 2000, con effetto dal 1° gen. 2000 (RU 2000 379).
-Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 573).
+Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal
+1° mag. 2002 (RU 2002 573).
 
 O DOP/IGP
 
 910.12
-Allegato54
+Allegato71
 
-54
+71
 
 Abrogato dal n. I 10 dell’O del 7 dic. 1998, con effetto dal 1° gen. 1999 (RU 1999 303).
 
-13
+15
 
 910.12
 
-14
+16
 
 Promovimento dell’agricoltura in generale
