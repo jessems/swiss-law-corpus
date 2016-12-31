@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/826.11/versions/348/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.11/versions/1579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20193"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Spitalgesetz
 
-Vom 29. Oktober 1998 (Stand 1. Januar 2012)
+Vom 29. Oktober 1998 (Stand 1. Januar 2017)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -99,7 +99,7 @@ beschliesst:
 
 <sup>1</sup> Die Gesundheitsdirektion nimmt alle Aufgaben wahr, welche nicht einem anderen Organ übertragen sind.
 
-<sup>2</sup> Die Gesundheitsdirektion ist insbesondere zuständig, mit Listenspitälern Vereinbarungen über die Modalitäten der Leistungserbringung wie die Qualität, die Zulässigkeit der Untervergabe von Supportleistungen, die Bereitstellung von Daten und Teilzahlungen zu treffen. Kommt keine Einigung zustande, setzt sie die Modalitäten in einer Verfügung fest. \*
+<sup>2</sup> Die Gesundheitsdirektion ist insbesondere zuständig, mit Listenspitälern Vereinbarungen über die Modalitäten der Leistungserbringung wie die Qualität, die Zulässigkeit der Untervergabe von Supportleistungen, die Bereitstellung von Daten, Teilzahlungen und den Anschluss an das Informations- und Einsatz-System des Koordinierten Sanitätsdienstes (IES-KSD) zu treffen. Kommt keine Einigung zustande, setzt sie die Modalitäten in einer Verfügung fest. \*
 
 ###### § 7a \* Gemeinden
 
@@ -243,6 +243,7 @@ GS 26, 283
 | 29.09.2011 | 01.01.2012 | § 10 Abs. 5 | eingefügt | GS 31, 319 |
 | 29.09.2011 | 01.01.2012 | § 10a | aufgehoben | GS 31, 319 |
 | 29.09.2011 | 01.01.2012 | § 11a | eingefügt | GS 31, 319 |
+| 25.08.2016 | 01.01.2017 | § 7 Abs. 2 | geändert | GS 2016/045 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,6 +272,7 @@ GS 26, 283
 | § 6 Abs. 2 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
 | § 6 Abs. 3, a) | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
 | § 7 Abs. 2 | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
+| § 7 Abs. 2 | 25.08.2016 | 01.01.2017 | geändert | GS 2016/045 |
 | § 7a | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
 | § 8 | 29.09.2011 | 01.01.2012 | Titel geändert | GS 31, 319 |
 | § 8 Abs. 1 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
