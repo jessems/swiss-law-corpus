@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "170.600"
 title: "Finanz- und Lastenausgleichgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/170.600/versions/3269/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/170.600/versions/3954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanz- und Lastenausgleichgesetz
 
 (FiLaG)
 
-Vom 6. Juni 2007 (Stand 1. Januar 2008)
+Vom 6. Juni 2007 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### § 7 Abgeltung der zentralörtlichen Leistungen
 
-<sup>1</sup> Die Einwohnergemeinden Bettingen und Riehen leisten an die zentralörtlichen Leistungen der Einwohnergemeinde Basel eine pauschale lineare Abgeltung in Höhe von 2,5 Prozent des kantonalen und kommunalen Einkommenssteuerpotenzials.
+<sup>1</sup> Die Einwohnergemeinden Bettingen und Riehen leisten an die zentralörtlichen Leistungen der Einwohnergemeinde Basel eine pauschale lineare Abgeltung in Höhe von 3,0 Prozent des kantonalen und kommunalen Einkommenssteuerpotenzials. \*
 
 <sup>2</sup> Der Regierungsrat setzt jährlich das Einkommenssteuerpotenzial jeder Gemeinde aufgrund der Zahlen der letzten beiden verfügbaren Rechnungsjahre mit Wirkung für das Folgejahr fest.
 
@@ -75,11 +75,19 @@ beschliesst:
 
 <sup>1</sup> Die Kantons- und die Gemeindesteuerquoten richten sich nach § 2 und §§ 228 bis 228b des Gesetzes über die direkten Steuern vom 12. April 2000.
 
-###### § 9 Feststellung des Anpassungsbedarfs
+###### § 9 Ausgleichszahlungen bei Lastenverschiebungen \*
 
-<sup>1</sup> Der Regierungsrat überprüft mit den Gemeinden alle zehn Jahre die Auswirkungen neuer oder geänderter Verfassungs-, Gesetzes- und Verordnungsbestimmungen von Bund und Kanton auf die Finanzen von Kanton und Gemeinden, soweit diese nicht bereits gemäss § 9 Abs. 2 berücksichtigt worden sind. Bei wesentlichen Änderungen der Finanzbelastung beantragt der Regierungsrat dem Grossen Rat die Anpassung dieses Gesetzes.
+<sup>1</sup> Übernehmen die Einwohnergemeinden Aufgaben vom Kanton oder geben sie Aufgaben an den Kanton ab und führt dies zu einer wesentlichen Verschiebung von Finanzlasten zwischen Kanton und Einwohnergemeinden, dann werden diese Verschiebungen mittels Ausgleichszahlungen ausgeglichen. \*
 
-<sup>2</sup> Haben die Gemeinden aufgrund von Gesetz oder Vereinbarung mit dem Kanton vor Ablauf der zehn Jahre wesentliche neue Aufgaben zu übernehmen oder wesentliche Aufgaben abzugeben, werden die Mehr- oder Minderaufwendungen bei der Ermittlung des Steuerbedarfs angerechnet. Der Regierungsrat beantragt dem Grossen Rat eine Anpassung des Finanz- und Lastenausgleichs.
+<sup>2</sup> Verschiebungen der Finanzlasten gelten dann als wesentlich, wenn sie jährlich ein Viertel Prozent des durchschnittlichen Ressourcenpotentials der betroffenen Einwohnergemeinden Riehen oder Bettingen der letzten drei Jahre übersteigen. \*
+
+<sup>3</sup> Kleinere Lastenverschiebungen werden berücksichtigt, wenn sie kumuliert innerhalb eines Zeitraums von drei Jahren in der jährlichen Summe diesen Schwellenwert erreichen. \*
+
+<sup>4</sup> Die Ausgleichszahlungen werden mittels Vertrag zwischen dem Kanton Basel-Stadt und den Einwohnergemeinden Bettingen und Riehen geregelt. Auf Seiten des Kantons liegt die Zuständigkeit für den Abschluss dieses Vertrags beim Regierungsrat. \*
+
+###### § 9a \* Gesamtüberprüfung
+
+<sup>1</sup> Der Regierungsrat überprüft bei Bedarf von sich aus oder auf gemeinsamen Antrag der Einwohnergemeinden Bettingen und Riehen zusammen mit den Einwohnergemeinden den Finanz- und Lastenausgleich und beantragt dem Grossen Rat gegebenenfalls eine Anpassung.
 
 ###### § 10 Ausführungsbestimmungen
 
@@ -90,6 +98,10 @@ beschliesst:
 ###### § 11 Festlegung des Ressourcen- und Einkommenssteuerpotenzials
 
 <sup>1</sup> Die Berechnung des Ressourcenpotenzials gemäss § 3 Abs. 3 sowie des Einkommenssteuerpotenzials gemäss § 7 Abs. 2 erfolgt erstmals per 1. Januar 2008, basierend auf den Steuererträgen der Rechnungsjahre 2005–2006.
+
+###### § 11a \* Übergangsjahr 2017
+
+<sup>1</sup> Im Übergangsjahr 2017 leistet der Kanton eine einmalige Transferzahlung von 10'967'000 Franken an die Gemeinde Riehen.
 
 ###### § 12 Aufwand der Primarschulübernahme
 
@@ -120,12 +132,28 @@ KB 09.06.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.06.2007 | 01.01.2008 | Erlass | Erstfassung | KB 09.06.2007 |
+| 21.09.2016 | 01.01.2017 | § 7 Abs. 1 | geändert | KB 24.09.2016 |
+| 21.09.2016 | 01.01.2017 | § 9 | Titel geändert | KB 24.09.2016 |
+| 21.09.2016 | 01.01.2017 | § 9 Abs. 1 | geändert | KB 24.09.2016 |
+| 21.09.2016 | 01.01.2017 | § 9 Abs. 2 | geändert | KB 24.09.2016 |
+| 21.09.2016 | 01.01.2017 | § 9 Abs. 3 | eingefügt | KB 24.09.2016 |
+| 21.09.2016 | 01.01.2017 | § 9 Abs. 4 | eingefügt | KB 24.09.2016 |
+| 21.09.2016 | 01.01.2017 | § 9a | eingefügt | KB 24.09.2016 |
+| 21.09.2016 | 01.01.2017 | § 11a | eingefügt | KB 24.09.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.06.2007 | 01.01.2008 | Erstfassung | KB 09.06.2007 |
+| § 7 Abs. 1 | 21.09.2016 | 01.01.2017 | geändert | KB 24.09.2016 |
+| § 9 | 21.09.2016 | 01.01.2017 | Titel geändert | KB 24.09.2016 |
+| § 9 Abs. 1 | 21.09.2016 | 01.01.2017 | geändert | KB 24.09.2016 |
+| § 9 Abs. 2 | 21.09.2016 | 01.01.2017 | geändert | KB 24.09.2016 |
+| § 9 Abs. 3 | 21.09.2016 | 01.01.2017 | eingefügt | KB 24.09.2016 |
+| § 9 Abs. 4 | 21.09.2016 | 01.01.2017 | eingefügt | KB 24.09.2016 |
+| § 9a | 21.09.2016 | 01.01.2017 | eingefügt | KB 24.09.2016 |
+| § 11a | 21.09.2016 | 01.01.2017 | eingefügt | KB 24.09.2016 |
 
 [^1]: SG 111.100.
 [^2]: SG 640.100.
