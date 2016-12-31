@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/111335/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/111339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le pilotage des finances et des prestations (LFP)
-du 26.03.2002 (état au 01.01.2016)
+du 26.03.2002 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -74,13 +74,12 @@ le canton agisse conformément à la Constitution et à la loi;
 
 2
 
-b
+b*
 
-le compte de fonctionnement soit équilibré à moyen terme (art. 101, al.1
-de la Constitution cantonale; ConstC1));
-c
-le découvert du bilan soit réduit à moyen terme au moyen d'excédents du
-compte de fonctionnement;
+le compte de résultats soit équilibré à moyen terme (art. 101, al.1 de la
+Constitution cantonale; ConstC1));
+c * le découvert du bilan soit réduit à moyen terme au moyen d'excédents du
+compte de résultats;
 d
 la situation conjoncturelle soit prise en considération (art. 101, al.1
 ConstC);
@@ -108,15 +107,13 @@ les actes législatifs et les arrêtés fassent l'objet d'une évaluation
 qualitative et quantitative de leur impact.
 4
 Mettre l'accent sur les prestations implique en particulier que
-a
+a*
 
-le management de l'administration s'exerce en fonction d'objectifs de
-prestation fixés au niveau approprié;
-b
-les prestations soient fournies de manière efficiente avec un haut degré
+le management de l'administration s'exerce en fonction de conventions de
+prestations fixés au niveau approprié;
+b * les prestations soient fournies de manière efficiente avec un haut degré
 de qualité et en fonction des besoins des citoyens et des citoyennes;
-c
-l'évaluation des prestations soit réalisée en regard des objectifs.
+c* …
 5
 Mettre l'accent sur les coûts et les rentrées financières implique en particulier
 que
@@ -185,25 +182,28 @@ disposition des systèmes collectifs d'incitation.
 2.1 Finances et comptabilité
 2.1.1 Généralités
 Art. 5
-Principes régissant le contenu
+But, principes et normes applicables *
 1
-Les finances et la comptabilité donnent une vue d'ensemble de la gestion
-financière du canton.
+La présentation des comptes donne une image fidèle à la réalité du
+patrimoine, de la situation financière et des revenus du canton. *
 2
 
-Elles sont soumises notamment aux principes de l'annualité, de la clarté, de
-l'universalité, de la vérité, de la légalité, du produit brut, de l'échéance et du
-détail.
-3
-
-Elles respectent les normes reconnues.
+Elle est régie par les principes de l’intelligibilité, de l’importance relative, de la
+fiabilité, de la comparabilité, de la continuité et du produit brut. Les charges et
+les revenus sont tous enregistrés dans la période où ils ont été générés. *
 
 620.0
-4
 
 4
 
-Le Conseil-exécutif règle les détails par voie d'ordonnance.
+3
+
+La présentation des comptes se fonde sur les normes généralement
+reconnues en la matière. Le Conseil-exécutif désigne les règles applicables par
+voie d’ordonnance et détermine les dérogations éventuelles à ces règles. *
+4
+
+…*
 
 Art. 6 *
 Principes régissant l'organisation
@@ -237,29 +237,50 @@ Fonction de la comptabilité financière
 La comptabilité financière enregistre chronologiquement et systématiquement
 les opérations externes ainsi que les imputations internes.
 Art. 9
-Compte administratif
+Comptes annuels *
 1
-Le compte administratif comprend le compte de fonctionnement et le compte
-des investissements.
-Art. 10
-Compte de fonctionnement
-1
-Le compte de fonctionnement comprend, pour une année civile, les charges
-et les revenus.
+Les comptes annuels comprennent les comptes du Grand Conseil, du
+Conseil-exécutif et de l’administration cantonale ainsi que des autorités
+judiciaires et du Ministère public, à l’exception des établissements non
+autonomes qui tiennent leur propre comptabilité. *
 2
 
-Le solde du compte de fonctionnement modifie la fortune nette ou le
-découvert du bilan.
-
+a
+b
+c
 1)
 2)
 
+Ils se composent des éléments suivants: *
+le bilan,
+le compte de résultats,
+le compte des investissements,
 Ancien alinéa 2
 Ancien alinéa 3
 
 5
+d
+e
+f
 
 620.0
+le tableau des flux de trésorerie,
+l’état du capital propre,
+l’annexe.
+
+Art. 10
+Compte de résultats *
+1
+Le compte de résultats comprend *
+a * les charges et les revenus d’une année civile,
+b * le résultat des activités d’exploitation,
+c * le résultat financier.
+2
+Le solde du compte de résultats modifie le capital propre ou le découvert du
+bilan. *
+3
+
+Les charges et les revenus sont classés selon leur nature. *
 
 Art. 11
 Compte des investissements
@@ -274,42 +295,36 @@ du patrimoine administratif au bilan.
 Art. 12
 Bilan
 1
-Le bilan comprend les actifs et les passifs du canton.
+Le bilan se compose à l’actif des actifs patrimoniaux, et au passif des
+engagements ainsi que du capital propre ou du découvert. *
 2
 
-L'actif comprend le patrimoine administratif, le patrimoine financier, les
-avances aux financements spéciaux et, le cas échéant, le découvert.
+Les actifs patrimoniaux se répartissent entre patrimoine financier et
+patrimoine administratif. *
 3
 
-Le patrimoine administratif comprend
-l'accomplissement des tâches publiques.
-
-les
-
-biens
-
-indispensables
-
-à
-
+Le patrimoine financier comprend les biens qui peuvent être aliénés sans
+nuire à l’exécution des tâches publiques. *
 4
 
-Le patrimoine financier comprend les biens qui peuvent être aliénés sans
-nuire à l'exécution des tâches publiques.
+Le patrimoine administratif comprend les biens qui sont indispensables à
+l’accomplissement des tâches publiques. *
 5
 
-Le découvert se compose du montant des fonds de tiers qui excède la fortune
-et des engagements envers les financements spéciaux.
+…*
+
 6
 
-Le passif comprend les fonds de tiers, les engagements envers les
-financements spéciaux et, le cas échéant, la fortune nette.
+…*
+
 7
 
-Les provisions sont des risques de perte ou des engagements identifiables
-comme faisant partie des fonds de tiers, précisément délimités et chiffrables,
-dont l'occurrence est probable ou certaine à la date du bilan mais dont ni le
-montant ni la date de paiement ne sont connus avec précision.
+…*
+
+620.0
+
+6
+
 Art. 12a * Provisions
 1
 Faisant partie des capitaux de tiers, les provisions sont des risques de perte
@@ -317,16 +332,11 @@ ou des engagements précisément délimités et chiffrables, dont l’occurrence
 probable ou certaine, mais dont ni le montant ni la date de survenance ne sont
 connus avec précision à la clôture de l’exercice.
 Art. 13
-Tableau de financement
+Tableau des flux de trésorerie *
 1
-Le tableau de financement renseigne sur la variation des liquidités et ses
-causes. Il indique les sources et l'emploi des fonds qui sont à l'origine de ces
-variations.
-
-620.0
-
-6
-
+Le tableau des flux de trésorerie renseigne sur la variation des liquidités et
+ses causes. Il indique les sources et l'emploi des fonds qui sont à l'origine de
+ces variations. *
 Art. 14
 Financements spéciaux
 1
@@ -345,10 +355,10 @@ dépasser ni les recettes affectées aux buts fixés à ces financements, ni les
 montants inscrits au budget ou prescrits par la loi.
 4
 
-Les avances octroyées aux financements spéciaux sur le compte de
-fonctionnement ne sont autorisées que lorsque les recettes affectées aux buts
-fixés à ces financements ou les avoirs de ces financements ne suffisent pas,
-momentanément, à couvrir leurs charges.
+Les avances octroyées aux financements spéciaux sur le compte de résultats
+ne sont autorisées que lorsque les recettes affectées aux buts fixés à ces
+financements ou les avoirs de ces financements ne suffisent pas,
+momentanément, à couvrir leurs charges. *
 5
 
 La totalité des frais occasionnés par la gestion du financement spécial est
@@ -358,6 +368,15 @@ le Conseil-exécutif peut fixer des montants forfaitaires à revoir régulièrem
 
 Les avoirs des financements spéciaux ne sont pas rémunérés, sous réserve
 de la législation spéciale.
+7
+
+Les financements spéciaux sont classés dans le capital propre ou dans les
+capitaux de tiers. *
+
+7
+
+620.0
+
 Art. 15 *
 Annexe aux comptes annuels
 1
@@ -369,52 +388,53 @@ Berne.
 Art. 16
 Critères d'évaluation
 1
-Les actifs figurent au bilan pour un montant inférieur ou égal à leur prix
-d'achat ou de revient. L'évaluation obéit au principe de la valeur la plus basse.
+Les éléments du patrimoine financier sont inscrits au bilan à leur valeur
+vénale. *
+2
+
+Les éléments du patrimoine administratif sont inscrits au bilan à leur coût
+d’acquisition, déduction faite des amortissements, ou à leur valeur vénale si
+celle-ci est inférieure. *
 Art. 17
 Amortissements
 1
-Les biens du patrimoine administratif sont amortis selon le principe d'un
-autofinancement des dépenses d'investissement qui soit financièrement et
-économiquement approprié. L'amortissement est effectué sur la valeur
-résiduelle des dépenses.
-1)
-
-RS 220
-
-7
-
-620.0
-
+La dépréciation du patrimoine administratif du fait de son utilisation est prise
+en compte par le biais de l’amortissement planifié sur la durée d’utilisation
+supposée. *
 2
 
-Des amortissements supplémentaires sur le patrimoine administratif doivent
-être comptabilisés pour autant que la situation financière et conjoncturelle le
-permette. Ils doivent figurer au budget.
+Si une diminution durable de la valeur est à prévoir pour un élément du
+patrimoine administratif, la valeur au bilan est corrigée. *
 3
 
-Les prêts et les participations du patrimoine administratif sont amortis selon
-les principes commerciaux.
+…*
+
 4
 
-Les dispositions spéciales concernant l'amortissement des biens du
-patrimoine des établissements sont réservées.
+…*
 
 2.1.3 Comptabilité analytique d'exploitation
 Art. 18
 Fonction et éléments de la comptabilité analytique d'exploitation
 1
 La comptabilité analytique d'exploitation enregistre chronologiquement et
-systématiquement les opérations, à l'exception des charges et des revenus à
-caractère exceptionnel qui ne sont pas nécessaires à l'exploitation. Elle
-détermine les coûts et les rentrées financières de la fourniture d'une prestation
-déterminée.
+systématiquement les opérations, à l'exception des charges et des revenus qui
+ne sont pas nécessaires à l'exploitation. Elle détermine les coûts et les rentrées
+financières de la fourniture d'une prestation déterminée. *
 2
 
-Elle comprend le compte de résultats (art. 19), le bilan d'exploitation (art. 20),
-le calcul des coûts et des rentrées financières (art. 21), le calcul des marges
-contributives (art. 22), le calcul des coûts unitaires (art. 23) et les comptabilités
-auxiliaires (art.26 à 28).
+Elle comprend le compte de résultats (art. 19), le calcul des coûts et des
+rentrées financières (art. 21), le calcul des marges contributives (art. 22), le
+calcul des coûts unitaires (art. 23) et les comptabilités auxiliaires (art.26 à 28). *
+
+1)
+
+RS 220
+
+620.0
+
+8
+
 Art. 19
 Compte de résultats
 1
@@ -449,10 +469,6 @@ financière. *
 
 …*
 
-620.0
-
-8
-
 Art. 21
 Calcul des coûts et des rentrées financières
 1
@@ -483,6 +499,11 @@ Art. 23
 Calcul des coûts unitaires
 1
 Un calcul des coûts unitaires doit être établi par unité d'œuvre.
+
+9
+
+620.0
+
 2
 
 Il sert en particulier à fixer les émoluments et les prix, à apprécier l'opportunité
@@ -503,10 +524,6 @@ Facturation des prestations
 1
 Les prestations sont facturées conformément aux dispositions sur le calcul
 des prestations (art. 41).
-
-9
-
-620.0
 
 2.1.4 Comptabilités auxiliaires
 Art. 26
@@ -541,6 +558,10 @@ Autres comptabilités auxiliaires
 Le Conseil-exécutif peut prévoir d'autres comptabilités auxiliaires par voie
 d'ordonnance.
 
+620.0
+
+10
+
 2.1.5 Revenus, recouvrement et renonciation à une recette
 Art. 29 *
 Gestion des revenus
@@ -557,19 +578,15 @@ La renonciation à percevoir une recette est considérée comme une dépense
 au sens des articles 42 et suivants.
 2
 
-a
-
 Il peut être renoncé totalement ou partiellement à percevoir une recette si
-le service compétent constate ou doit présumer que la créance est
-irrécouvrable;
 
-620.0
+a
 b
 c
 d*
 
-10
-
+le service compétent constate ou doit présumer que la créance est
+irrécouvrable;
 le paiement constitue une rigueur excessive pour les personnes
 redevables;
 la législation spéciale le prévoit;
@@ -598,6 +615,14 @@ la personne redevable en Suisse.
 Les délais de prescription et de péremption prévus dans la législation
 spéciale sont réservés.
 
+1)
+
+RS 220
+
+11
+
+620.0
+
 2.1.6 Patrimoine et gestion du patrimoine
 Art. 33
 Principe
@@ -619,15 +644,6 @@ pour une affectation déterminée.
 
 La législation peut prévoir l'affectation de fonds publics à des legs ou à des
 fondations non autonomes.
-
-1)
-
-RS 220
-
-11
-
-620.0
-
 3
 
 Les legs et les fondations non autonomes peuvent, dans les limites de leur
@@ -649,6 +665,10 @@ Les compétences en matière d'autorisation de dépenses du peuple et du
 Grand Conseil pour les dépenses au débit de legs ou de fondations non
 autonomes sont déléguées au Conseil-exécutif. Au surplus, les compétences
 ordinaires en matière d'autorisation de dépenses sont applicables.
+
+620.0
+
+12
 
 2.1.7 Comptes spéciaux
 Art. 36
@@ -682,11 +702,6 @@ Art. 36a * Autorités judiciaires et Ministère public
 1
 Les autorités judiciaires et le Ministère public tiennent un compte spécial
 conformément à l’article 36.
-
-620.0
-
-12
-
 2
 
 En dérogation à l’article 36, alinéa 2, la Direction de la magistrature fixe dans
@@ -705,6 +720,11 @@ qualitatives et quantitatives).
 
 Avec le calcul des coûts et des rentrées financières (art. 21), il forme le calcul
 des coûts, des prestations et des rentrées financières (CCPR).
+
+13
+
+620.0
+
 3
 
 Le calcul des prestations détermine la structure du calcul des coûts par unité
@@ -754,11 +774,6 @@ Relevé des prestations et imputation
 Les données relatives à l'exploitation sont enregistrées et affectées aux
 produits; les prestations en temps de travail et les prestations matérielles sont
 enregistrées et imputées aux produits.
-
-13
-
-620.0
-
 2
 
 Le décompte horaire des prestations fait l'objet d'une comptabilité auxiliaire
@@ -778,6 +793,11 @@ aux autres.
 
 Elle sert à attribuer objectivement les prestations internes aux unités
 d'imputation.
+
+620.0
+
+14
+
 3
 
 Le Conseil-exécutif règle les principes régissant la facturation des prestations
@@ -793,42 +813,37 @@ financier à l'accomplissement de tâches publiques.
 2
 
 Une dépense peut entraîner soit une consommation de moyens (compte de
-fonctionnement), soit un accroissement du patrimoine administratif (compte
-des investissements).
+résultats), soit un accroissement du patrimoine administratif (compte des
+investissements). *
 3
+
+Constituent également une dépense
 
 a
 b
-c
-d
 
-Constituent également une dépense
 l'octroi de cautionnements et de garanties,
 le transfert d'un élément du patrimoine financier au patrimoine
 administratif,
+c
 le versement aux financements spéciaux, dans le cas où il n'existe pas de
 marge d'action relativement importante quant à l'utilisation ultérieure des
 fonds,
+d
 la renonciation à une recette (art. 31).
-
-620.0
-
-14
-
 4
-
-Ne constitue pas une dépense, mais un placement, une opération financière
-à laquelle correspond une contre-valeur librement réalisable et qui n'entraîne
-qu'une modification à l'intérieur du patrimoine financier sans en faire varier le
-total. Constituent notamment un placement
+Un placement ne constitue pas une dépense, mais une opération financière à
+laquelle correspond une contre-valeur librement réalisable et qui n’entraîne
+qu’une modification au sein du patrimoine financier sans en faire varier le total.
+Constituent notamment un placement *
 a
-b
+b*
 
 l'acquisition par le canton d'immeubles de réserve pour couvrir ses
 besoins ultérieurs en locaux,
 l'octroi de prêts et l'acquisition de participations à condition qu'ils
 respectent les principes commerciaux reconnus quant à la sécurité et au
-rendement ou que l'intérêt public ne soit pas prépondérant dans
+rendement et que l'intérêt public ne soit pas prépondérant dans
 l'accomplissement de la tâche soutenue par le prêt ou la participation.
 
 Art. 43
@@ -836,6 +851,11 @@ Conditions préalables pour les autorisations de dépenses
 1
 Toute dépense présuppose une base juridique, un crédit budgétaire et une
 autorisation de dépenses accordée par l'organe compétent.
+
+15
+
+620.0
+
 Art. 44
 Bases juridiques des dépenses
 1
@@ -863,10 +883,6 @@ contraignante et qu'elles sont économiquement assurées.
 Les charges directes d'étude de projet font l'objet d'une autorisation de
 dépenses distincte. Lors de la réalisation du projet, elles sont ajoutées au total
 servant à déterminer la compétence en matière d'autorisation de dépenses.
-
-15
-
-620.0
 
 3.2 Types de dépense
 Art. 46
@@ -897,6 +913,11 @@ dépenses périodiques.
 
 Pour les dépenses périodiques, la compétence en matière d'autorisation de
 dépenses est déterminée sur la base des charges nettes annuelles.
+
+620.0
+
+16
+
 Art. 48 *
 Dépenses nouvelles et dépenses liées
 1
@@ -923,10 +944,6 @@ dépenses. *
 Les autorisations de dépenses du Conseil-exécutif doivent en outre être
 publiées dans la Feuille officielle lorsqu'il s'agit de dépenses liées qui
 relèveraient de la votation facultative si elles étaient nouvelles.
-
-620.0
-
-16
 
 3.3 Formes d'autorisation de dépenses
 Art. 49
@@ -961,6 +978,11 @@ financiers jusqu’à un montant déterminé pour un projet déterminé. *
 
 Les crédits d'engagement sont autorisés sous forme de crédits d'objet ou de
 crédits-cadres.
+
+17
+
+620.0
+
 Art. 51
 2 Affectation et décompte
 1
@@ -993,11 +1015,7 @@ Crédit-cadre
 1
 Un crédit-cadre est un crédit d'engagement, limité dans le temps, pour un
 programme.
-
-17
 2
-
-620.0
 
 L'arrêté octroyant le crédit-cadre précise l'autorité ou le service compétent
 
@@ -1026,6 +1044,11 @@ Il n'est pas nécessaire de demander un crédit complémentaire pour des
 dépenses additionnelles liées au renchérissement ou à l'évolution des devises
 si l'autorisation de dépenses contient une clause d'indexation des prix ou des
 taux de change.
+
+620.0
+
+18
+
 4
 
 L'unité administrative compétente dans le domaine d'activité concerné peut
@@ -1043,24 +1066,17 @@ Conseil-exécutif en informe sans délai la Commission des finances. *
 Art. 55
 Crédit budgétaire
 1
-Un crédit budgétaire autorise le service compétent de la Direction sous
-réserve des compétences en matière d'autorisation de dépenses d'autres
-organes,
-a
-b
+Un crédit budgétaire autorise le service compétent de la Direction ou de la
+Chancellerie d’Etat, sous réserve des compétences en matière d’autorisation
+de dépenses d’autres organes, *
+a*
 
-à débiter le compte administratif, pour le but déterminé et jusqu'à
+à débiter le compte de résultats et le compte des investissements, pour le
+but déterminé et jusqu'à concurrence du montant fixé;
+b * à débiter la comptabilité d’exploitation, pour un produit ou un groupe de
+produits précis, dans le respect des prestations fixées et jusqu’à
 concurrence du montant fixé;
-à débiter la comptabilité d'exploitation, pour un groupe de produits précis,
-dans le respect des prestations fixées et jusqu'à concurrence du montant
-fixé;
-
-620.0
-
-18
-
 c
-
 à verser des subventions cantonales, pour le but déterminé et jusqu'à
 concurrence du montant fixé.
 2
@@ -1087,6 +1103,11 @@ subventions cantonales. *
 
 Les reports de crédit sont portés à la connaissance du Grand Conseil dans le
 cadre du rapport de gestion. *
+
+19
+
+620.0
+
 Art. 57
 
 Crédit supplémentaire
@@ -1110,26 +1131,22 @@ et approuvés par le Grand Conseil. Les compétences du Conseil-exécutif
 conformément aux articles 58 et 59 sont réservées.
 4
 
-a
+Toute demande de crédit supplémentaire contient les indications suivantes:
+
+a*
 b
 c
 d
 
-Toute demande de crédit supplémentaire contient les indications suivantes:
-les répercussions sur le solde du compte de fonctionnement,
+les répercussions sur le solde du compte de résultats,
 les répercussions sur le solde du compte des investissements,
 les répercussions sur le calcul des prestations,
 les compensations éventuellement prévues et les répercussions des
 compensations sur le calcul des prestations.
-
-19
-
-620.0
-
 5
-
 Le Grand Conseil approuve les dépassements des crédits budgétaires dans
-le compte administratif lors de l'adoption du rapport de gestion.
+le compte de résultats et le compte des investissements lors de l'adoption du
+rapport de gestion. *
 Art. 58
 2 Engagements impossibles à différer
 1
@@ -1146,6 +1163,10 @@ million de francs par groupe de produits.
 
 Le Grand Conseil approuve les dépassements de crédit autorisés par le
 Conseil-exécutif au moment de l'adoption du rapport de gestion.
+
+620.0
+
+20
 
 4 Instruments de pilotage et pilotage
 Art. 60
@@ -1164,43 +1185,30 @@ prestations à moyen terme.
 
 A l'échelon du canton, il contient
 
-a
+a*
 b*
 c
-d
-e
-f
-g
-1)
 
-des indications sur la concordance avec le programme gouvernemental
-de législature,
-des indications sur la concordance avec le plan directeur cantonal, le plan
-des investissements et les principales planifications sectorielles,
+…
+des indications sur la planification des investissements,
 des données de référence en matière de politique financière et de
 politique économique,
+d
 le bilan,
-le compte administratif,
+e * le compte de résultats,
+e1 * le compte des investissements,
+f
 les financements spéciaux,
+g
 les comptes spéciaux,
-
-RSB 152.01
-
-620.0
-
-20
-
 h
-i
-
 les crédits,
-le tableau de financement.
+i * le tableau des flux de trésorerie.
 3
 Pour chaque Direction et la Chancellerie d'Etat, il contient
-a
+a * le compte de résultats,
+a1 * le compte des investissements,
 b
-
-le compte administratif,
 le calcul des coûts, des prestations et des rentrées financières des
 groupes de produits.
 4
@@ -1214,60 +1222,56 @@ Art. 62
 Budget
 1
 Le budget sert à piloter les finances et les prestations à court terme.
+
+1)
+
+RSB 152.01
+
+21
 2
+
+620.0
 
 A l'échelon du canton, il contient
 
-a
-
-des indications sur la concordance avec le programme gouvernemental
-de législature,
-b
-des indications sur la concordance avec le plan directeur cantonal et les
-principales planifications sectorielles,
+a*
+b*
 c
+
+…
+…
 des données de référence en matière de politique financière et de
 politique économique,
 d
 le bilan,
-e
-le compte administratif,
+e * le compte de résultats,
+e1 * le compte des investissements,
 f
 les financements spéciaux,
 g
 les comptes spéciaux,
 h
 les crédits,
-i
-le tableau de financement.
+i * le tableau des flux de trésorerie.
 3
 Pour chaque Direction et la Chancellerie d'Etat, il contient
-a
+a * le compte de résultats,
+a1 * le compte des investissements,
 b
-
-le compte administratif,
 le calcul des coûts, des prestations et des rentrées financières des
 groupes de produits.
 4
 Il est soumis au Grand Conseil sous la forme
-a
+a*
 
-d'une proposition d'arrêté émanant du Conseil-exécutif pour ce qui est
-des soldes du compte de fonctionnement et du compte des
-investissements du canton, des Directions et de la Chancellerie d'Etat,
-des variations de la fortune des financements spéciaux, des chiffres des
-comptes spéciaux et des soldes de chaque groupe de produits ainsi que
+d’une proposition d’arrêté émanant du Conseil-exécutif pour ce qui est
+des soldes du compte de résultats et du compte des investissements du
+canton, des Directions et de la Chancellerie d’Etat, des variations de la
+fortune des financements spéciaux, des chiffres des comptes spéciaux,
+des soldes de chaque groupe de produits et de chaque produit ainsi que
 des valeurs-cadres des subventions cantonales,
-
-21
-
-620.0
-
-b
-
-d'un rapport du Conseil-exécutif pour ce qui est des autres parties et des
-chiffres clés (art.58ss de la loi du 8 novembre 1988 sur le Grand Conseil;
-LGC1)).
+b * d'un rapport du Conseil-exécutif pour ce qui est des autres parties et des
+chiffres clés (art. 52 de la loi du 4 juin 2013 sur le Grand Conseil [LGC]).
 5
 Le Grand Conseil traite le budget au plus tard en novembre de l'exercice
 précédent. S'il ne l'arrête pas, le Conseil-exécutif lui en présente un nouveau
@@ -1287,6 +1291,7 @@ l’activité de l’administration et les comptes annuels. *
 
 …*
 
+620.0
 4
 
 …*
@@ -1294,6 +1299,8 @@ l’activité de l’administration et les comptes annuels. *
 5
 
 Il est soumis à l'approbation du Grand Conseil.
+
+22
 
 Art. 64 *
 Pilotage parlementaire
@@ -1310,16 +1317,14 @@ de controlling adapté et intégré.
 2
 
 Le controlling porte sur les effets, les prestations, les coûts et les rentrées
-financières ainsi que sur les valeurs de référence financières du compte
-administratif.
+financières ainsi que sur les valeurs de référence financières du compte de
+résultats et du compte des investissements. *
+3
 
-1)
-
-Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
-
-620.0
-
-22
+Pour les projets impliquant des dépenses de plus de dix millions de francs, la
+Direction compétente ou la Chancellerie d’Etat rend compte chaque année du
+déroulement du crédit à la commission permanente du Grand Conseil qui est
+chargée du contrôle de l’exécution. *
 
 5 Emoluments
 Art. 66
@@ -1334,17 +1339,25 @@ Exemption
 1
 Aucun émolument n'est perçu
 a
+b*
+
+c
 
 pour les procédures administratives concernant les subventions
 cantonales,
-b * pour les prestations du Conseil-exécutif et de l’administration cantonale
+pour les prestations du Conseil-exécutif et de l’administration cantonale
 ainsi que, dans le domaine de l’administration de la justice, des autorités
 judiciaires et du Ministère public concernant des questions de droit du
 personnel,
-c
 pour des prestations en faveur des autorités et des unités administratives
 du canton et de ses établissements,
+
+23
+
+620.0
+
 d
+
 pour des prestations nécessitant peu de travail en dehors de toute
 procédure administrative ou de justice administrative.
 2
@@ -1361,10 +1374,10 @@ prestation publique correspondante, la loi fixe le cadre du barème des
 émoluments.
 3
 
+Les barèmes peuvent être conçus comme suit:
+
 a
 b
-
-Les barèmes peuvent être conçus comme suit:
 
 l'émolument est fixé sous la forme d'un montant déterminé (barème fixe);
 le montant de l'émolument doit être fixé au cas par cas entre une limite
@@ -1375,11 +1388,6 @@ part de l'agent ou de l'agente de l'administration cantonale pour fournir la
 prestation (barème en fonction du travail requis).
 4
 Les barèmes indiquent des montants exprimés en francs ou en points.
-
-23
-
-620.0
-
 Art. 69
 
 Détermination des barèmes
@@ -1398,16 +1406,22 @@ l'émolument fixé dans le barème est limité à la valeur objective de la pres
 Le barème peut en outre prévoir, dans les cas suivants, des émoluments dont
 le montant ne couvre pas les coûts:
 a
+b
+c
 
 si un émolument couvrant les coûts est en contradiction avec l'objectif de
 la prestation cantonale correspondante;
-b
 si le montant de l'émolument constitue une incitation à contourner la
 prestation du canton;
-c
 s'il s'agit de tenir compte de la capacité économique des bénéficiaires de
 prestations;
+
+620.0
+
+24
+
 d
+
 s'il s'agit de procédures judiciaires et de procédures de justice
 administrative.
 4
@@ -1440,10 +1454,6 @@ de l'importance de l'affaire pour le ou la bénéficiaire de la prestation et de
 l'intérêt de celui-ci ou de celle-ci à l'opération, ainsi que
 de la capacité économique du ou de la bénéficiaire de la prestation.
 
-620.0
-
-24
-
 Art. 72
 2 dans les barèmes en fonction du travail requis
 1
@@ -1469,6 +1479,11 @@ qui suivent.
 
 Un intérêt moratoire est dû à partir du 31e jour. Le taux d'intérêt correspond
 au taux en vigueur pour les intérêts moratoires en matière d'impôts.
+
+25
+
+620.0
+
 3
 
 La législation peut prévoir des dérogations à l'exigibilité et au taux d'intérêt
@@ -1484,39 +1499,31 @@ Grand Conseil
 1
 Le Grand Conseil dispose des compétences suivantes:
 a
-b
-c*
-d
-e
-f
-g
-h
-i
-k
 
 exercer la haute surveillance sur toutes les autorités, unités
 administratives et établissements relevant du champ d'application de la
 présente loi;
+b
 arrêter le budget (art. 62, al. 4, lit.a);
-approuver le plan intégré mission-financement (art. 61, al. 5);
+c * approuver le plan intégré mission-financement (art. 61, al. 5);
+d
 autoriser les comptes spéciaux (art. 36, al. 1);
+e
 déclarer les plans financiers obligatoires (art. 36, al. 4);
+f
 approuver le rapport de gestion (art. 63, al. 5);
+g
 autoriser les crédits supplémentaires;
+h
 approuver les dépassements de crédit (art. 59, al. 2);
+i
 arrêter les dépenses dans le cadre des compétences que lui confère la
 Constitution;
+k
 fixer le cadre d'un nouvel endettement;
-
-25
-
-620.0
-
 l
-m
-
 prendre connaissance des résultats de l'évaluation des effets;
-prendre connaissance du programme périodique de contrôle des tâches
+m prendre connaissance du programme périodique de contrôle des tâches
 ainsi que des résultats des contrôles des tâches effectués.
 2
 Il édicte par voie de décret les barèmes des émoluments
@@ -1535,20 +1542,27 @@ Conseil-exécutif
 1
 Le Conseil-exécutif dispose des compétences suivantes:
 a*
+b*
 
 adopter le budget (art. 62, al. 4), le plan intégré mission-financement (art.
 61, al. 5) et le rapport de gestion (art. 63, al. 5) à l’intention du Grand
 Conseil;
-b* …
+…
+
+620.0
+
+26
+
 c
-arrêter les reports de crédit (art. 56);
 d
-demander les crédits supplémentaires (art. 57);
 e
-contracter les engagements impossibles à différer (art. 58);
 f
-approuver les dépassements de crédit (art. 59, al. 1);
 g
+
+arrêter les reports de crédit (art. 56);
+demander les crédits supplémentaires (art. 57);
+contracter les engagements impossibles à différer (art. 58);
+approuver les dépassements de crédit (art. 59, al. 1);
 arrêter les dépenses dans le cadre des compétences en matière
 d'autorisation de dépenses que lui confère la Constitution;
 h
@@ -1570,48 +1584,50 @@ n
 fixer les produits et les groupes de produits.
 2
 Il peut déléguer aux Directions la compétence de fixer les produits. *
-
-620.0
-
-26
-
 Art. 77
 2 Législation
 1
 Le Conseil-exécutif règle par voie d'ordonnance
 a
 b
+c
+d
+e
+f
+g
+h
+i
+k
+l
+m
+n
+o
 
 les systèmes d'incitation (art. 4),
 les principes régissant le contenu et l'organisation des finances et de la
 comptabilité (art.5 et 6),
-c
 le décompte horaire par prestation (art. 27),
-d
 les autres comptabilités auxiliaires (art. 28),
-e
 le recouvrement (art. 30),
-f
 les comptes spéciaux (art. 36),
-g
 les principes régissant la tenue du calcul des prestations,
-h
 la structure du patrimoine administratif et du patrimoine financier,
-i
 la structure et les subdivisions du plan intégré «mission-financement», du
 budget et du rapport de gestion,
-k
 l'évaluation des biens,
-l
 les amortissements (art. 17),
-m la procédure des mandats de paiement,
-n
+la procédure des mandats de paiement,
 l'exécution des paiements et la gestion du patrimoine,
-o
 la tenue de la comptabilité des immobilisations (art. 26),
+
+27
+
+620.0
+
 p
-les principes régissant la facturation des prestations (art. 41, al. 3),
 q
+
+les principes régissant la facturation des prestations (art. 41, al. 3),
 le domaine décentralisé des statistiques ainsi que la coordination et les
 compétences en la matière au sein de l'administration,
 r
@@ -1636,11 +1652,6 @@ Le Conseil-exécutif peut, par voie d’ordonnance, déléguer la totalité ou u
 partie des compétences en matière d’autorisation de dépenses que lui
 confèrent la Constitution et la loi aux Directions et à la Chancellerie d’Etat ainsi
 qu’à d’autres autorités. *
-
-27
-
-620.0
-
 2
 
 Il peut, par voie d'ordonnance, habiliter les Directions et la Chancellerie d'Etat
@@ -1660,13 +1671,6 @@ f
 g
 h
 i*
-k
-l
-
-m
-n
-o
-p
 
 de diriger et de coordonner la gestion financière et la tenue des comptes;
 d'organiser la comptabilité;
@@ -1681,6 +1685,18 @@ de remettre un corapport sur toutes les affaires du Conseil-exécutif ayant
 trait à la gestion financière;
 de tenir la comptabilité du groupe et la trésorerie;
 d’emprunter des ressources financières et d’en fixer les conditions;
+
+620.0
+k
+l
+
+m
+n
+o
+p
+
+28
+
 de gérer le patrimoine, celui des fonds compris, et de le placer de manière
 sûre et efficiente;
 d'établir la statistique financière, de coordonner d'autres relevés
@@ -1704,15 +1720,9 @@ a
 
 faire un usage économe et efficient des crédits et des biens de patrimoine
 qui sont mis à leur disposition;
-
-620.0
-
-28
-
 b
-c
-
 faire valoir, en temps utile, les créances du canton envers les tiers;
+c
 contrôler les crédits d'engagement et les crédits budgétaires et de tenir
 les autres livres et la comptabilité des immobilisations conformément aux
 prescriptions;
@@ -1736,18 +1746,25 @@ Objectifs de réforme
 La généralisation de la Nouvelle gestion publique poursuit les objectifs d'effet
 suivants:
 a
-b
-c
-d
-e
 
 améliorer les bases et les processus du pilotage politique du canton;
+
+29
+
+620.0
+
+b
+c
+
 créer des conditions-cadres optimales pour le pilotage de l'administration;
 inciter l'administration à exercer ses activités de manière effective et
 efficace, en les axant sur les besoins et les prestations;
 inciter le personnel de l'administration à prendre davantage conscience de
 ses responsabilités;
 accroître la transparence des prestations publiques.
+
+d
+e
 
 Art. 82
 
@@ -1764,14 +1781,6 @@ Pour les années civiles dont le budget a été établi et approuvé en vertu de
 dispositions de la LF, les Directions concernées ou la Chancellerie d'Etat
 établissent également les comptes annuels conformément aux dispositions de
 la LF.
-1)
-
-RSB 620.0
-
-29
-
-620.0
-
 3
 
 Jusqu'à la date où la présente loi entrera en vigueur pour toutes les Directions
@@ -1781,7 +1790,7 @@ comptes spéciaux au sens de l'article 36, alinéas 1 à 3.
 Art. 83
 2 Exploitations-pilotes NOG
 1
-Les comptes spéciaux au sens de l'article 10a LF 1) des exploitations-pilotes
+Les comptes spéciaux au sens de l'article 10a LF 2) des exploitations-pilotes
 NOG existantes et de la Promotion économique continuent d'être tenus comme
 des comptes spéciaux au sens de l'article 36 jusqu'à la date d'entrée en
 vigueur de la présente loi pour la Direction à laquelle appartient l'exploitationpilote.
@@ -1793,6 +1802,17 @@ justice, des affaires communales et des affaires ecclésiastiques, les
 dispositions de la présente loi s'appliquent aux unités administratives de
 l'administration décentralisée de la justice (préfectures, office du registre du
 commerce, offices des poursuites et faillites, bureaux du registre foncier). *
+
+1)
+2)
+
+RSB 620.0
+RSB 620.0
+
+620.0
+
+30
+
 2
 
 Ils tiennent un compte spécial conformément à l'article 36, sans calcul des
@@ -1825,14 +1845,6 @@ Art. 86
 A compter de l'entrée en vigueur de la présente loi pour la Chancellerie d'Etat
 et jusqu'à l'entrée en vigueur d'une réglementation définitive dans la législation
 régissant le Grand Conseil, le Grand Conseil tient un compte spécial.
-1)
-
-RSB 620.0
-
-620.0
-
-30
-
 Art. 87
 Suivi des bonus et malus accumulés
 1
@@ -1861,6 +1873,10 @@ concevoir des instruments de pilotage dérogeant aux articles 60 à 63;
 ordonner la tenue d'un compte spécial conformément à l'article 36 avec
 un calcul des coûts, des prestations et des rentrées financières différent.
 
+31
+
+620.0
+
 Art. 89
 Adaptation de la législation
 1
@@ -1882,11 +1898,6 @@ de l'administration, du nouveau modèle de pilotage et des bases légales
 présentée sous l'angle des sciences administratives, de l'économie d'entreprise
 et du droit. Si nécessaire, le Conseil-exécutif présentera au Grand Conseil
 dans le même temps un projet de révision de la législation.
-
-31
-
-620.0
-
 3
 
 Le Bureau du Grand Conseil présente au Grand Conseil, au plus tard en
@@ -1906,17 +1917,30 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 3.
-4.
-5.
+
+1)
+2)
+3)
 
 Loi du 8 novembre 1988 sur le Grand Conseil (LGC)1):
 Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de
 l'administration (Loi d'organisation, LOCA)2):
 Loi du 5 novembre 1992 sur le statut général de la fonction publique (Loi
 sur le personnel, LPers)3):
+
+Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
+RSB 152.01
+RSB 153.01
+
+620.0
+4.
+5.
+
+32
+
 Loi du 21 janvier 1998 sur la formation et l'orientation professionnelles
-(LFOP)4):
-Loi du 12 mars 1997 sur le développement de l'économie (LDE) 5):
+(LFOP)1):
+Loi du 12 mars 1997 sur le développement de l'économie (LDE) 2):
 
 Art. 92
 Abrogation d'actes législatifs
@@ -1938,27 +1962,31 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Il peut prévoir une entrée en vigueur de toute la loi ou de certaines parties,
 échelonnée dans le temps et par unités administratives.
 
+T1 Disposition transitoire de la modification du 28.11.2013 *
+Art. T1-1 *
+1
+Une réserve destinée à la réévaluation est constituée à la date d’entrée en
+vigueur de la modification du 28 novembre 2013 de la présente loi, à hauteur
+de la réévaluation des actifs financés par des financements spéciaux. Elle sera
+dissoute dans les 15 ans en tranches annuelles d’un quinzième chacune.
+
+Berne, le 26 mars 2002
+
 1)
+
 2)
-3)
-4)
 
-5)
+Au nom du Grand Conseil,
+la présidente: Egger-Jenzer
+le vice-chancelier: Krähenbühl
 
-Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
-RSB 152.01
-RSB 153.01
 Abrogée par L du 14. 6. 2005 sur la formation professionnelle, la formation continue et
 l'orientation professionnelle (LFOP); RSB 435.11
 RSB 901.1
 
-620.0
-Berne, le 26 mars 2002
+33
 
-32
-Au nom du Grand Conseil,
-la présidente: Egger-Jenzer
-le vice-chancelier: Krähenbühl
+620.0
 
 ACE n° 3231 du 19 novembre 2003
 Entrée en vigueur:
@@ -1982,17 +2010,17 @@ exceptions mentionnées au chiffre 3, toutes les autres dispositions de la LFP
 entreront en vigueur le 1er janvier 2005.
 3. L'article 41 et l'article 69, alinéa 5 LFP n'entreront pas en vigueur le 1 er
 janvier 2005.
-ACE n° 1518 du 7 septembre 20111)
+ACE n° 1518 du 7 septembre 20113)
 L'article 41 de la loi du 23 mars 2002 sur le pilotage des finances et des
 prestations (LFP) est entré en vigueur le 1er janvier 2012.
 
-1)
+3)
 
 ROB 15-52
 
-33
-
 620.0
+
+34
 
 Tableau des modifications par date de décision
 Décision
@@ -2066,21 +2094,21 @@ vigueur
 01.06.2014
 01.06.2014
 01.06.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -2114,21 +2142,21 @@ Art. 64
 Art. 75 al. 1, c
 Art. 76 al. 1, a
 Art. 76 al. 1, b
+Art. 3 al. 2, b
+Art. 3 al. 2, c
+Art. 3 al. 4, a
+Art. 3 al. 4, b
+Art. 3 al. 4, c
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 5 al. 4
 Art. 6
-Art. 11 al. 1
-Art. 12a
-Art. 15
-Art. 20 al. 1
-Art. 20 al. 2
-Art. 20 al. 3
-Art. 20 al. 4
-Art. 20 al. 5
-Art. 20 al. 6
-Art. 20 al. 7
-Art. 26 al. 1
-Art. 29
-Art. 31 al. 2, d
-Art. 32 al. 3
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 10
 
 première version
 modifié
@@ -2158,19 +2186,19 @@ modifié
 abrogé
 modifié
 modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
 introduit
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-introduit
-modifié
+titre modifié
 
 03-115
 04-48
@@ -2214,6 +2242,242 @@ modifié
 14-88
 14-88
 
+35
+Décision
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+
+620.0
+Entrée en
+vigueur
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 10 al. 1
+Art. 10 al. 1, a
+Art. 10 al. 1, b
+Art. 10 al. 1, c
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 4
+Art. 12 al. 5
+Art. 12 al. 6
+Art. 12 al. 7
+Art. 12a
+Art. 13
+Art. 13 al. 1
+Art. 14 al. 4
+Art. 14 al. 7
+Art. 15
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 20 al. 4
+Art. 20 al. 5
+Art. 20 al. 6
+Art. 20 al. 7
+Art. 26 al. 1
+Art. 29
+Art. 31 al. 2, d
+Art. 32 al. 3
+Art. 38 al. 2
+Art. 38 al. 2, b
+Art. 38 al. 2, c
+Art. 39 al. 2
+Art. 39 al. 2, b
+
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+
 620.0
 Décision
 28.11.2013
@@ -2239,29 +2503,71 @@ Décision
 28.11.2013
 28.11.2013
 28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
 
-34
+36
 Entrée en
 vigueur
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2273,37 +2579,56 @@ Modification
 
 Référence ROB
 
-Art. 38 al. 2
-Art. 38 al. 2, b
-Art. 38 al. 2, c
-Art. 39 al. 2
-Art. 39 al. 2, b
 Art. 39 al. 2, c
 Art. 39 al. 2, d
+Art. 42 al. 2
+Art. 42 al. 4
+Art. 42 al. 4, b
 Art. 50 al. 1
 Art. 50 al. 2
 Art. 50 al. 3
 Art. 51 al. 5
 Art. 52
 Art. 54 al. 2
+Art. 55 al. 1
+Art. 55 al. 1, a
+Art. 55 al. 1, b
 Art. 56 al. 3
 Art. 56 al. 4
+Art. 57 al. 4, a
+Art. 57 al. 5
+Art. 61 al. 2, a
+Art. 61 al. 2, b
+Art. 61 al. 2, e
+Art. 61 al. 2, e1
+Art. 61 al. 2, i
+Art. 61 al. 3, a
+Art. 61 al. 3, a1
+Art. 62 al. 2, a
+Art. 62 al. 2, b
+Art. 62 al. 2, e
+Art. 62 al. 2, e1
+Art. 62 al. 2, i
+Art. 62 al. 3, a
+Art. 62 al. 3, a1
+Art. 62 al. 4, a
+Art. 62 al. 4, b
 Art. 63 al. 1
 Art. 63 al. 2
 Art. 63 al. 3
 Art. 63 al. 4
+Art. 65 al. 2
+Art. 65 al. 3
 Art. 76 al. 1, i
 Art. 76 al. 2
 Art. 79 al. 1
 Art. 79 al. 1, i
 
 modifié
-modifié
 abrogé
 modifié
 modifié
 modifié
-abrogé
 modifié
 abrogé
 abrogé
@@ -2313,9 +2638,32 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+abrogé
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 abrogé
 abrogé
 abrogé
+modifié
+introduit
 abrogé
 modifié
 modifié
@@ -2344,10 +2692,57 @@ modifié
 14-88
 14-88
 14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
 
-35
+37
+Décision
+28.11.2013
+28.11.2013
 
 620.0
+Entrée en
+vigueur
+01.01.2017
+01.01.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Titre T1
+Art. T1-1
+
+introduit
+introduit
+
+14-88
+14-88
+
+620.0
+
+38
 
 Tableau des modifications par disposition
 Elément
@@ -2355,10 +2750,232 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 2, b
+Art. 3 al. 2, c
+Art. 3 al. 4, a
+Art. 3 al. 4, b
+Art. 3 al. 4, c
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 5 al. 4
 Art. 6
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 1, a
+Art. 10 al. 1, b
+Art. 10 al. 1, c
+Art. 10 al. 2
+Art. 10 al. 3
 Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 4
+Art. 12 al. 5
+Art. 12 al. 6
+Art. 12 al. 7
 Art. 12a
+Art. 13
+Art. 13 al. 1
+Art. 14 al. 4
+Art. 14 al. 7
 Art. 15
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
+
+26.03.2002
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+
+Entrée en
+vigueur
+01.01.2004
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+
+03-115
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+
+39
+
+620.0
+
+Elément
+
+Décision
+
+Art. 17 al. 4
+Art. 18 al. 1
+Art. 18 al. 2
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 20 al. 3
@@ -2379,6 +2996,9 @@ Art. 39 al. 2
 Art. 39 al. 2, b
 Art. 39 al. 2, c
 Art. 39 al. 2, d
+Art. 42 al. 2
+Art. 42 al. 4
+Art. 42 al. 4, b
 Art. 48
 Art. 48 al. 3
 Art. 50 al. 1
@@ -2389,15 +3009,15 @@ Art. 52
 Art. 54 al. 2
 Art. 54 al. 5
 Art. 54 al. 5
+Art. 55 al. 1
+Art. 55 al. 1, a
+Art. 55 al. 1, b
 Art. 56 al. 3
 Art. 56 al. 4
-Art. 61 al. 2, b
-Art. 61 al. 5
-Art. 63 al. 1
-Art. 63 al. 2
+Art. 57 al. 4, a
+Art. 57 al. 5
+Art. 61 al. 2, a
 
-26.03.2002
-28.11.2013
 28.11.2013
 28.11.2013
 28.11.2013
@@ -2414,6 +3034,9 @@ Art. 63 al. 2
 28.11.2013
 11.06.2009
 11.06.2009
+28.11.2013
+28.11.2013
+28.11.2013
 28.11.2013
 28.11.2013
 28.11.2013
@@ -2433,18 +3056,18 @@ Art. 63 al. 2
 19.01.2009
 28.11.2013
 28.11.2013
-04.06.2013
-04.06.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
 28.11.2013
 28.11.2013
 
 Entrée en
 vigueur
-01.01.2004
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2465,6 +3088,9 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 01.06.2014
 01.01.2005
 01.01.2015
@@ -2475,21 +3101,21 @@ vigueur
 01.01.2015
 01.01.2005
 01.06.2010
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2015
 01.01.2015
-01.06.2014
-01.06.2014
-01.01.2016
-01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
 
 Modification
 
 Référence ROB
 
-première version
+abrogé
 modifié
-modifié
-introduit
 modifié
 modifié
 abrogé
@@ -2514,8 +3140,13 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2528,8 +3159,6 @@ modifié
 modifié
 abrogé
 
-03-115
-14-88
 14-88
 14-88
 14-88
@@ -2553,6 +3182,9 @@ abrogé
 14-88
 14-88
 14-88
+14-88
+14-88
+14-88
 13-86
 04-48
 14-88
@@ -2565,23 +3197,46 @@ abrogé
 09-86
 14-88
 14-88
-13-86
-13-86
+14-88
+14-88
+14-88
+14-88
 14-88
 14-88
 
 620.0
 
-36
+40
 
 Elément
 
 Décision
 
+Art. 61 al. 2, b
+Art. 61 al. 2, b
+Art. 61 al. 2, e
+Art. 61 al. 2, e1
+Art. 61 al. 2, i
+Art. 61 al. 3, a
+Art. 61 al. 3, a1
+Art. 61 al. 5
+Art. 62 al. 2, a
+Art. 62 al. 2, b
+Art. 62 al. 2, e
+Art. 62 al. 2, e1
+Art. 62 al. 2, i
+Art. 62 al. 3, a
+Art. 62 al. 3, a1
+Art. 62 al. 4, a
+Art. 62 al. 4, b
+Art. 63 al. 1
+Art. 63 al. 2
 Art. 63 al. 2, g
 Art. 63 al. 3
 Art. 63 al. 4
 Art. 64
+Art. 65 al. 2
+Art. 65 al. 3
 Art. 67 al. 1, b
 Art. 69 al. 5
 Art. 73 al. 2
@@ -2602,10 +3257,31 @@ Art. 90 al. 1
 Art. 90 al. 3
 Art. 90 al. 3
 
+04.06.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+04.06.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
+28.11.2013
 20.11.2012
 28.11.2013
 28.11.2013
 04.06.2013
+28.11.2013
+28.11.2013
 20.11.2012
 11.06.2009
 20.11.2012
@@ -2628,10 +3304,31 @@ Art. 90 al. 3
 
 Entrée en
 vigueur
+01.06.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.06.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2016
+01.01.2016
 01.06.2013
 01.01.2016
 01.01.2016
 01.06.2014
+01.01.2017
+01.01.2017
 01.06.2013
 01.01.2011
 01.06.2013
@@ -2657,9 +3354,30 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
 abrogé
 abrogé
 modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+modifié
+introduit
 modifié
 abrogé
 modifié
@@ -2680,10 +3398,31 @@ modifié
 modifié
 modifié
 
+13-86
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+13-86
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
+14-88
 13-23
 14-88
 14-88
 13-86
+14-88
+14-88
 13-23
 09-147 | 10-44
 13-23
@@ -2703,3 +3442,32 @@ modifié
 07-36
 04-48
 07-36
+
+41
+
+620.0
+
+Elément
+
+Décision
+
+Titre T1
+Art. T1-1
+
+28.11.2013
+28.11.2013
+
+Entrée en
+vigueur
+01.01.2017
+01.01.2017
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+
+14-88
+14-88
