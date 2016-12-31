@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "734"
 title: "Verordnung zum Gesetz über die öffentlichen Beschaffungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60224/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/184752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11391"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 734
 Verordnung
 zum Gesetz über die öffentlichen Beschaffungen
 (öBV)
-vom 7. Dezember 1998 (Stand 1. Januar 2011)
+vom 7. Dezember 1998 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3 und 36 Absatz 2 des Gesetzes über die öffentlichen Beschaffungen vom 19. Oktober 19981 (öBG),
@@ -251,8 +251,7 @@ k.
 besondere Bedingungen betreffend Varianten, Teilangebote und Bildung von Losen,
 l.
 Ort und Zeitpunkt einer allfälligen Begehung,
-m.
-Ort und Zeitpunkt der Offertöffnung, Hinweis auf die Teilnahmeberechtigung im
+m. Ort und Zeitpunkt der Offertöffnung, Hinweis auf die Teilnahmeberechtigung im
 offenen und im selektiven Verfahren,
 n.
 die Stelle, wo zusätzliche Auskünfte verlangt werden können,
@@ -353,7 +352,9 @@ Angebote sind vom Ablauf der Eingabefrist an gerechnet während 72 Tagen verbind
 § 15
 
 Vergütung
-Anbieterinnen haben keinen Anspruch auf eine Vergütung für die Ausarbeitung des Angebots und die Lieferung von dazugehörigen Plänen, Mustern und Modellen. Auf Ausnahmen ist in den Ausschreibungsunterlagen ausdrücklich hinzuweisen.
+Anbieterinnen haben keinen Anspruch auf eine Vergütung für die Ausarbeitung des
+Angebots und die Lieferung von dazugehörigen Plänen, Mustern und Modellen. Auf
+Ausnahmen ist in den Ausschreibungsunterlagen ausdrücklich hinzuweisen.
 1
 
 Nr. 734
@@ -443,13 +444,13 @@ Auf den Widerruf eines Zuschlags durch die Auftraggeberin sind sinngemäss die B
 § 21a *
 1
 
-Zuständig für die Vergabe bei öffentlichen Beschaffungen des Kantons sind:
-a.
-der Regierungsrat, wenn im Folgenden nichts anderes geregelt ist,
-b.
-die Departemente und die Staatskanzlei, wenn der geschätzte Wert die Schwellenwerte gemäss § 5 dieser Verordnung nicht erreicht,
-c.
-die Dienststellen, wenn der geschätzte Wert die Schwellenwerte gemäss § 6 Absatz 1 dieser Verordnung nicht erreicht.
+Die Zuständigkeit für die Vergabe bei öffentlichen Beschaffungen des Kantons richtet
+sich nach der Vergabesumme. Danach sind zuständig: *
+a. * der Regierungsrat bei einer Vergabesumme von über 500 000 Franken,
+b. * die Departemente, die Staatskanzlei sowie die Dienststelle Immobilien und die
+Dienststelle Verkehr und Infrastruktur bis zu einer Vergabesumme von 500 000
+Franken,
+c. * die übrigen Dienststellen bis zu einer Vergabesumme von 150 000 Franken.
 2
 Die Gemeinden und anderen Träger kantonaler und kommunaler Aufgaben bezeichnen
 die für die Vergabe zuständigen Stellen.
@@ -686,25 +687,24 @@ Die Auftraggeberin veröffentlicht den Zuschlag spätestens 72 Tage nach dessen 
 a–f öBG.
 1
 
+Nr. 734
+
+13
+
 § 37a *
 
 Bericht über Vergaben
 Die Auftraggeberin erstellt über jeden freihändig oder im Einladungsverfahren vergebenen Auftrag einen Bericht. Dieser enthält
 a.
 den Namen der Auftraggeberin,
-1
-
-Nr. 734
 b.
-c.
-d.
-
-13
-
 Art und Wert der beschafften Leistung,
+c.
 das Ursprungsland der Leistung,
+d.
 die Bestimmung aus § 6 Absatz 2, gemäss welcher der Auftrag freihändig oder im
 Einladungsverfahren vergeben wurde.
+1
 
 4 Schlussbestimmungen
 § 38
@@ -741,9 +741,6 @@ März 20015 erstellen die im Staatsvertragsbereich verpflichteten Auftraggeberin
 die meldepflichtigen Aufträge gesondert eine jährliche Statistik und stellen sie der Lustat
 Statistik Luzern6 zu. Diese leitet sie dem Interkantonalen Organ zuhanden des Bundes
 weiter. *
-4
-
-Die Vergabeakten sind nach Abschluss des Verfahrens während dreier Jahre aufzubewahren. *
 
 4
 
@@ -759,6 +756,10 @@ vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Beze
 14
 
 Nr. 734
+
+4
+
+Die Vergabeakten sind nach Abschluss des Verfahrens während dreier Jahre aufzubewahren. *
 
 § 39
 
@@ -801,9 +802,6 @@ Anhang 1: Dienstleistungen (§ 1a Absatz 2) *
 5.
 6.
 
-7.
-8.
-9.
 7
 8
 9
@@ -817,15 +815,15 @@ Funkrufdienst und Satellitenkommunikation)
 Versicherungs- und Bankdienstleistungen mit Ausnahme von finanziellen Dienstleistungen im Zusammenhang mit Ausgabe, Verkauf, Ankauf oder Übertragung
 von Wertpapieren oder anderen Finanzinstrumenten sowie Dienstleistungen der
 Zentralbanken
-Informatik und damit verbundene Tätigkeiten
-Buchführung, -haltung und -prüfung
-Markt- und Meinungsforschung
 V XVIII 694 (SRL Nr. 734)
 G 1997 177 (SRL Nr. 733b)
 K 1998 2610. Das Gesetz über die öffentlichen Beschaffungen (SRL Nr. 733) trat nach unbenütztem
 Ablauf der Referendumsfrist am 23. Dezember 1998 am 1. Januar 1999 in Kraft.
 
 Nr. 734
+7.
+8.
+9.
 10.
 11.
 12.
@@ -838,6 +836,9 @@ Nr. 734
 
 15
 
+Informatik und damit verbundene Tätigkeiten
+Buchführung, -haltung und -prüfung
+Markt- und Meinungsforschung
 Unternehmensberatung und damit verbundene Tätigkeiten
 Architektur, Stadt- und Landschaftsplanung
 Technische Beratung und Planung, integrierte technische Leistungen, zugehörige
@@ -883,19 +884,25 @@ b.
 Auswahlkriterien
 c.
 einzureichende Bewerbungsunterlagen
-d.
-Anmeldefrist für die Teilnahme
-e.
-voraussichtliches Datum des Teilnahmeentscheides
-f.
-voraussichtlicher Abgabetermin für die Wettbewerbsarbeiten
 
 16
 
 Nr. 734
 
 6.
+7.
+8.
+9.
+10.
+11.
+12.
 
+d.
+Anmeldefrist für die Teilnahme
+e.
+voraussichtliches Datum des Teilnahmeentscheides
+f.
+voraussichtlicher Abgabetermin für die Wettbewerbsarbeiten
 Allenfalls Angabe, dass die Teilnahme einem besonderen Berufsstand vorbehalten
 ist
 Zuschlagskriterien
@@ -904,13 +911,6 @@ Gesamtpreissumme
 Angabe, ob die Anbieterinnen Anspruch auf eine feste Entschädigung haben
 Art und Umfang der gemäss Wettbewerbsprogramm zu vergebenden weiteren planerischen Aufträge oder Zuschläge
 Bezugsquelle für das Wettbewerbsprogramm
-
-7.
-8.
-9.
-10.
-11.
-12.
 
 Anhang 3: Schwellenwerte im
 Staatsvertragsbereich *
@@ -1020,6 +1020,10 @@ Erlass
 § 19 Abs. 1
 Titel 2.4
 § 21a
+§ 21a Abs. 1
+§ 21a Abs. 1, a.
+§ 21a Abs. 1, b.
+§ 21a Abs. 1, c.
 § 26 Abs. 2
 § 31
 § 32 Abs. 1, b.
@@ -1050,6 +1054,10 @@ Beschlussdatum
 16.11.2004
 17.12.2010
 17.12.2010
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
 16.11.2004
 16.11.2004
 16.11.2004
@@ -1080,6 +1088,10 @@ Inkrafttreten
 30.11.2004
 01.01.2011
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 30.11.2004
 30.11.2004
 30.11.2004
@@ -1114,6 +1126,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 Titel geändert
@@ -1140,6 +1156,10 @@ G 2004 498
 G 2004 498
 G 2010 394
 G 2010 394
+G 2016-46
+G 2016-46
+G 2016-46
+G 2016-46
 G 2004 498
 G 2004 498
 G 2004 498
@@ -1190,6 +1210,10 @@ Beschlussdatum
 15.06.2010
 17.12.2010
 17.12.2010
+27.09.2016
+27.09.2016
+27.09.2016
+27.09.2016
 
 Inkrafttreten
 01.01.1999
@@ -1220,6 +1244,10 @@ Inkrafttreten
 01.07.2010
 01.01.2011
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -1250,6 +1278,10 @@ Titel Anhang 3:
 § A3-1
 Titel 2.4
 § 21a
+§ 21a Abs. 1
+§ 21a Abs. 1, a.
+§ 21a Abs. 1, b.
+§ 21a Abs. 1, c.
 
 Änderung
 Erstfassung
@@ -1280,6 +1312,10 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 1998 493
@@ -1310,3 +1346,7 @@ G 2010 108
 G 2010 108
 G 2010 394
 G 2010 394
+G 2016-46
+G 2016-46
+G 2016-46
+G 2016-46
