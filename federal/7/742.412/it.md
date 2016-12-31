@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordinanza del 31 ottobre 2012 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20160701-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente il trasporto di merci pericolose per ferrovia
 e tramite impianti di trasporto a fune
 (RSD)
-del 31 ottobre 2012 (Stato 1° luglio 2016)
+del 31 ottobre 2012 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1, 20 capoverso 3 e 24 capoverso 1 della legge del 25
@@ -252,19 +252,17 @@ Allegato 18
 (art. 3 cpv. 2)
 
 Versione applicabile del RID
-Si applicano le prescrizioni dell’edizione 2015 del RID9.
+Si applicano le prescrizioni dell’edizione 2017 del RID9.
 
 8
 9
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del DEFR del 19 nov. 2014, in vigore dal
-1° gen. 2015 (RU 2014 4349).
-Il RID (appendice C alla Conv. del 9 mag. 1980 relativa ai trasporti internazionali
-ferroviari, COTIF; RS 0.742.403.12) non è pubblicato né nella RU né nella RS. Estratti
-dell’allegato e delle sue modifiche possono essere richiesti all’Ufficio federale delle
-costruzioni e della logistica (UFCL), Vendita delle pubblicazioni federali,
-3003 Berna, oppure direttamente all’Organizzazione intergovernativa per i trasporti
-internazionali per ferrovia (OTIF), www.otif.org.
+Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4915).
+Il RID (appendice C alla Convenzione del 9 maggio 1980 relativa ai trasporti internazionali ferroviari, COTIF; RS 0.742.403.12) non è pubblicato nella RU. Il testo può essere
+consultato in francese, tedesco e inglese sul sito Internet dell’Organizzazione
+intergovernativa per i trasporti internazionali per ferrovia (OTIF): www.otif.org >
+Marchandises dangereuses.
 
 5
 
