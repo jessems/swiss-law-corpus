@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Loi du 26 juin 1998 sur l'énergie (LEne)"
 short: "LEne"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20140501-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’énergie
 730.0
 
 (LEne)
-du 26 juin 1998 (Etat le 1er mai 2014)
+du 26 juin 1998 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24septies et 24octies de la constitution1,
@@ -159,7 +159,7 @@ RS 946.51
 
 730.0
 
-Energie. LF
+Energie. L
 
 Chapitre 2
 
@@ -222,8 +222,7 @@ les possibilités d’utiliser judicieusement les rejets de chaleur.
 
 Anciennement art. 5bis. Introduit par le ch. II 6 de l’annexe à la LF du 21 mars 2003 sur
 l’énergie nucléaire (RO 2004 4719; FF 2001 2529). Nouvelle teneur selon le ch. 2 de
-l’annexe à la LF du 23 mars 2007 sur l’approvisionnement en électricité, en vigueur
-depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775; FF 2005 1493).
+l’annexe à la LF du 23 mars 2007 sur l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775; FF 2005 1493).
 
 3
 
@@ -297,7 +296,7 @@ Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 
 
 730.0
 
-Energie. LF
+Energie. L
 
 Art. 7a12
 
@@ -453,7 +452,7 @@ Introduit par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 
 
 730.0
 
-Energie. LF
+Energie. L
 
 d.
 
@@ -557,11 +556,10 @@ b.
 
 introduire des instruments économiques.
 
-3 Le Conseil fédéral se réfère à la rentabilité et aux meilleures technologies disponi-
+3 Le Conseil fédéral se réfère à la rentabilité et aux meilleures technologies dispo-
 
-bles et tient compte des normes internationales et des recommandations des organisations spécialisées reconnues. Les exigences relatives à la mise en circulation et les
-objectifs des instruments économiques doivent être adaptés à l’état de la technique et
-aux développements internationaux.
+nibles et tient compte des normes internationales et des recommandations des organisations spécialisées reconnues. Les exigences relatives à la mise en circulation et
+les objectifs des instruments économiques doivent être adaptés à l’état de la technique et aux développements internationaux.
 4 Le Conseil fédéral peut déclarer que les exigences relatives à la mise en circulation
 
 des installations, véhicules et appareils produits en série s’appliquent aussi à l’usage
@@ -592,7 +590,7 @@ l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 
 
 730.0
 
-Energie. LF
+Energie. L
 
 3 Les cantons édictent notamment des dispositions concernant:
 
@@ -667,15 +665,17 @@ Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 
 Energie en général
 
 seiller le public. La Confédération peut soutenir les cantons et les organisations privées dans leurs activités d’informations et de conseils.
-Art. 11
+Art. 1124
 
-Formation et perfectionnement
+Formation et formation continue
 
-1 En collaboration avec les cantons, la Confédération encourage la formation et le
+1 En collaboration avec les cantons, la Confédération encourage la formation et la
 
-perfectionnement des personnes chargées de tâches découlant de la présente loi.
-2 Elle peut soutenir la formation et le perfectionnement des spécialistes de l’énergie.
+formation continue des personnes chargées de tâches découlant de la présente loi.
+2 Elle
 
+peut soutenir la formation et la formation continue des spécialistes de
+l’énergie.
 Art. 12
 
 Recherche, développement et démonstration
@@ -726,32 +726,36 @@ Aides financières et forme des contributions
 1 Lorsque l’encouragement des mesures énumérées ci-dessus passe par une aide
 
 financière destinée à un objet spécifique, celle-ci revêt en général la forme de versements non remboursables. Des contributions aux frais d’exploitation ne sont accordées qu’à titre exceptionnel. Tout soutien rétroactif est exclu.
-2 Les aides financières ne peuvent dépasser 40 % des coûts pris en compte. Si un
-
-bénéfice est réalisé, elles seront remboursées en fonction du montant du produit.
+24
 
 10
 
+Nouvelle teneur selon le ch. 26 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+
 730.0
 
-Energie. LF
+Energie. L
 
+2 Les aides financières ne peuvent dépasser 40 % des coûts pris en compte. Si un
+
+bénéfice est réalisé, elles seront remboursées en fonction du montant du produit.
 3 Pour les aides financières au titre des art. 12, al. 2, et 13, sont réputés coûts pris en
 
 compte les frais non amortis qui dépassent les coûts des techniques conventionnelles
-et, en cas d’assainissement énergétique des bâtiments, les investissements qui dépassent les coûts des techniques conventionnelles.24 Sont prises en compte pour les
+et, en cas d’assainissement énergétique des bâtiments, les investissements qui dépassent les coûts des techniques conventionnelles.25 Sont prises en compte pour les
 autres aides financières les dépenses effectives absolument nécessaires à l’exécution
 correcte de la tâche correspondante.
 4 A titre exceptionnel, les aides financières prévues à l’al. 2 peuvent atteindre 60 %
 
 des coûts pris en compte. La dérogation est fonction de la qualité du projet concerné,
 des intérêts particuliers de la Confédération et de la situation financière du bénéficiaire de l’aide.
-5 …25
+5 …26
 
-Art. 14a26
+Art. 14a27
 
-Contributions globales pour les programmes relevant
-des art. 10 et 11
+Contributions globales pour les programmes relevant des art.
+10 et 11
 
 1 La Confédération peut verser des contributions globales annuelles aux cantons
 
@@ -769,7 +773,7 @@ les conditions de versement et les critères d’octroi de la contribution.
 
 Art. 15
 
-Contributions globales pour les programmes relevant de l'art. 1327
+Contributions globales pour les programmes relevant de l'art. 1328
 
 1 En vue d’agir sur l’utilisation de l’énergie ainsi que sur la récupération des rejets
 
@@ -783,16 +787,15 @@ donné sont réservés à la promotion de mesures prises par des particuliers.
 3 Le montant global ne peut dépasser le crédit annuel libéré par le canton pour la
 
 réalisation du programme. Il se calcule d’après l’importance de ce crédit et l’efficacité du programme promotionnel du canton.
-
-24
 25
 26
 27
+28
 
 Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5065; FF 2009 4781).
-Abrogé par le ch. I de la LF du 18 juin 2010, avec effet au 1er janv. 2011
-(RO 2010 5065; FF 2009 4781).
+Abrogé par le ch. I de la LF du 18 juin 2010, avec effet au 1er janv. 2011 (RO 2010 5065;
+FF 2009 4781).
 Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5065; FF 2009 4781).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le
@@ -812,7 +815,7 @@ de l’efficacité du programme et de ses effets, ainsi que de l’usage fait de
 
 fédération. L’office peut toutefois accepter leur report sur le programme de l’année
 suivante.
-Art. 15a28
+Art. 15a29
 
 Couverture des risques
 
@@ -823,18 +826,18 @@ des cautions à hauteur de 50 % au plus des frais d’investissement de ces inst
 2 Le Conseil fédéral règle les modalités. Il peut notamment fixer des exigences
 
 minimales auxquelles doivent répondre les installations visées à l’al. 1.
-Art. 15abis29
+Art. 15abis30
 
 Indemnisation du concessionnaire
 
 1 En accord avec l’Office fédéral de l’environnement et le canton concerné et après
 
 consultation du concessionnaire, la société nationale du réseau de transport rembourse au concessionnaire la totalité des coûts des mesures prises en vertu de
-l’art. 83a de la loi fédérale du 24 janvier 1991 sur la protection des eaux30 ou selon
-l’art. 10 de la loi fédérale du 21 juin 1991 sur la pêche31.
+l’art. 83a de la loi fédérale du 24 janvier 1991 sur la protection des eaux31 ou selon
+l’art. 10 de la loi fédérale du 21 juin 1991 sur la pêche32.
 2 Le Conseil fédéral règle les modalités.
 
-Art. 15b32
+Art. 15b33
 
 Supplément sur les coûts de transport des réseaux à haute tension
 
@@ -851,15 +854,15 @@ b.
 les coûts des appels d’offres publics concernant les mesures d’efficacité
 énergétique au sens de l’art. 7a, al. 3;
 
-bbis.33 les coûts de la rétribution unique au sens de l’art. 7abis;
-28
-
+bbis.34 les coûts de la rétribution unique au sens de l’art. 7abis;
 29
+
 30
 31
 32
-
 33
+
+34
 
 12
 
@@ -878,32 +881,31 @@ Introduite par le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv.
 
 730.0
 
-Energie. LF
+Energie. L
 
 c.
 
 les pertes éventuelles résultant de cautions accordées en vertu de l’art. 15a,
 al. 1;
 
-d.34 l’indemnisation du concessionnaire au sens de l’art. 15abis.
+d.35 l’indemnisation du concessionnaire au sens de l’art. 15abis.
 2 La société nationale peut reporter le supplément sur les gestionnaires de réseau
 
 situés en aval, qui peuvent eux-mêmes le reporter sur les consommateurs finaux.
-3 …35
-4 Le
+3 …36
+4 Le produit du supplément ne doit pas dépasser 1,5 centime par kWh de la con-
 
-produit du supplément ne doit pas dépasser 1,5 centime par kWh de la
-consommation finale annuelle, dont 0,1 centime au plus est affecté à l’indemnisation
-du concessionnaire au sens de l’art. 15abis.36 La somme des cautions en cours et des
+sommation finale annuelle, dont 0,1 centime au plus est affecté à l’indemnisation du
+concessionnaire au sens de l’art. 15abis.37 La somme des cautions en cours et des
 pertes résultant de cautions reportées sur les coûts de transport des réseaux à haute
-tension ne doit pas dépasser 150 millions de francs. Le Conseil fédéral adapte graduellement le montant du supplément en tenant compte de la rentabilité et du potentiel des technologies.37
+tension ne doit pas dépasser 150 millions de francs. Le Conseil fédéral adapte graduellement le montant du supplément en tenant compte de la rentabilité et du potentiel des technologies.38
 5 La société nationale peut constituer un fonds alimenté en fonction des besoins par
 
 le supplément sur les coûts de transport des réseaux à haute tension.
-Art. 15bbis 38
+Art. 15bbis 39
 
-Remboursement du supplément sur les coûts de transport
-des réseaux à haute tension
+Remboursement du supplément sur les coûts de transport des réseaux
+à haute tension
 
 1 Les consommateurs finaux dont les coûts d’électricité représentent au moins 10 %
 
@@ -913,12 +915,12 @@ du supplément dont ils se sont acquittés; le montant du remboursement est fix�
 fonction du rapport entre les coûts d’électricité et la valeur ajoutée brute.
 2 Le remboursement est accordé aux conditions suivantes:
 
-34
 35
 36
 37
-
 38
+
+39
 
 a.
 
@@ -975,25 +977,25 @@ documents nécessaires et à leurs installations pendant les heures de travail o
 de la convention d’objectifs, les éventuels délais et modalités applicables lors de
 l’élaboration de la convention d’objectifs, la périodicité du remboursement et son
 déroulement. Il peut déléguer des tâches en relation avec l’exécution de ces dispositions à des organisations privées. Il fixe les émoluments perçus par ces organisations.
-Art. 15bter 39
+Art. 15bter 40
 
 Cas de rigueur
 
 Dans les cas de rigueur, le Conseil fédéral peut aussi prévoir un remboursement partiel du supplément pour d’autres consommateurs finaux, si la compétitivité de ces
 derniers devait être fortement entravée par ce supplément.
 
-Chapitre 4a40
+Chapitre 4a41
 
 Conventions internationales
 
 Art. 15c
 Sous réserve de l’art. 7a, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration41, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
+du gouvernement et de l’administration42, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
 
-39
 40
-
 41
+
+42
 
 14
 
@@ -1006,7 +1008,7 @@ RS 172.010
 
 730.0
 
-Energie. LF
+Energie. L
 
 Chapitre 5
 
@@ -1042,10 +1044,10 @@ b.
 convenir des procédures d’essai relatives à la consommation d’énergie
 (art. 8, al. 1, let. b);
 
-c.42 convenir des valeurs-cibles visant à réduire la consommation spécifique
+c.43 convenir des valeurs-cibles visant à réduire la consommation spécifique
 d’énergie des installations, véhicules et appareils produits en série (art. 8,
 al. 2, let. a);
-d.43 mettre en œuvre des instruments économiques (art. 8, al. 2, let. b);
+d.44 mettre en œuvre des instruments économiques (art. 8, al. 2, let. b);
 e.
 
 convenir de programmes visant à promouvoir l’utilisation économe et
@@ -1069,8 +1071,8 @@ favoriser la conclusion de conventions en indiquant des objectifs et des délais
 
 fédérales et cantonales et avec les autres organisations concernées.
 
-42
 43
+44
 
 Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2012 3231; FF 2011 2273).
@@ -1113,7 +1115,7 @@ Exécution par les cantons
 
 1 Les cantons exécutent les art. 6 et 9; la Confédération les soutient dans cette
 
-tâche.44 Dans la mesure où une loi fédérale confie la mise en œuvre d’un domaine à
+tâche.45 Dans la mesure où une loi fédérale confie la mise en œuvre d’un domaine à
 une autorité fédérale, celle-ci applique également les dispositions de la présente loi
 qui s’y rapportent.
 2 Les cantons informent régulièrement le département des mesures prises.
@@ -1131,7 +1133,7 @@ sente loi et leur contribution aux objectifs fixés à l’art. 1.
 présente loi et fait rapport à l’Assemblée fédérale sur les résultats obtenus et sur la
 situation dans l’optique des objectifs mentionnés à l’art. 1. S’il apparaît que ceux-ci
 ne peuvent pas être atteints, il propose simultanément les mesures supplémentaires
-requises.45
+requises.46
 Art. 21
 
 Obligation de renseigner
@@ -1143,9 +1145,9 @@ renseignements requis pour préparer et réaliser les mesures ainsi que pour en 
 2 Les personnes concernées fournissent les documents nécessaires aux autorités et
 
 leur garantissent l’accès à leurs installations pendant les heures de travail normales.
-44
-
 45
+
+46
 
 16
 
@@ -1158,7 +1160,7 @@ l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2009 (RO 
 
 730.0
 
-Energie. LF
+Energie. L
 
 Art. 22
 
@@ -1185,7 +1187,7 @@ Emoluments
 1 La Confédération perçoit des émoluments pour les décisions, les contrôles et les
 
 prestations particulières qu’elle fournit, y compris en relation avec le remboursement
-visé aux art. 15bbis et 15bter.46 Le Conseil fédéral en fixe le montant.
+visé aux art. 15bbis et 15bter.47 Le Conseil fédéral en fixe le montant.
 2 Les informations et les conseils fournis par l’office en vertu de l’art. 10, al. 1, sont
 
 gratuits.
@@ -1200,9 +1202,9 @@ Voies de recours
 
 1 La procédure et les voies de recours sont régies par les dispositions générales de la
 
-procédure fédérale.47
+procédure fédérale.48
 1bis Les litiges portant sur les conditions de raccordement des installations productrices d’énergie et les suppléments sur les coûts de transport (art. 7, 7a, 15b et 28a)
-relèvent de la Commission de l’électricité.48
+relèvent de la Commission de l’électricité.49
 2 Les litiges portant sur le décompte des frais de chauffage et d’eau chaude (art. 9,
 al. 3) relèvent des tribunaux civils. Dans les litiges entre bailleurs et locataires, la
 procédure de contestation est régie par le droit du bail.
@@ -1214,9 +1216,9 @@ Recours des autorités
 L’office est habilité à faire usage des voies de recours prévues par le droit fédéral
 pour s’opposer à des décisions des autorités cantonales prises en exécution de la
 présente loi et de ses dispositions d’application.
-46
 47
 48
+49
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4505; FF 2013 1527 1725).
@@ -1245,7 +1247,7 @@ tiers.
 2 Les
 
 cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur
-l’expropriation49. Ils prévoient que:
+l’expropriation50. Ils prévoient que:
 a.
 
 le gouvernement cantonal tranche les points litigieux qui n’ont pas été réglés
@@ -1261,18 +1263,18 @@ cantons, le droit fédéral en matière d’expropriation est applicable.
 
 Chapitre 7
 
-Disposition pénale50
+Disposition pénale51
 
 Art. 28
 1 Sera puni de l’emprisonnement ou d’une amende de 40 000 francs au plus qui-
 
-conque aura, intentionnellement:51
+conque aura, intentionnellement:52
 a.
 
 enfreint les dispositions relatives aux installations, aux véhicules et aux
 appareils prévues à l’art. 8;
 
-abis.52 enfreint les dispositions relatives au marquage distinctif de l’électricité
+abis.53 enfreint les dispositions relatives au marquage distinctif de l’électricité
 (art. 5a);
 b.
 
@@ -1288,14 +1290,14 @@ prévue dans le présent art.
 2 Si l’auteur agit par négligence, il sera puni d’une amende jusqu’à 10 000 francs.
 3 Les infractions commises contre la présente loi sont poursuivies et jugées confor-
 
-mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif53.
+mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif54.
 L’autorité compétente est l’office.
-49
 50
-
 51
+
 52
 53
+54
 
 18
 
@@ -1303,21 +1305,20 @@ RS 711
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF
 du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie
-nucléaire, en vigueur depuis le 1er janv. 2005 (RO 2004 4719; FF 2001 2529).
-Introduite par le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
-en vigueur depuis le 1er janv. 2005 (RO 2004 4719; FF 2001 2529).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er janv. 2005 (RO 2004 4719; FF 2001 2529).
+Introduite par le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire, en
+vigueur depuis le 1er janv. 2005 (RO 2004 4719; FF 2001 2529).
 RS 313.0
 
 730.0
 
-Energie. LF
+Energie. L
 
 Chapitre 8
 
 Dispositions finales
 
-Art. 28a54
+Art. 28a55
 
 Dispositions transitoires relatives à la modification du 23 mars 2007
 
@@ -1325,7 +1326,7 @@ Dispositions transitoires relatives à la modification du 23 mars 2007
 
 pendants pour la reprise d’électricité produite par des installations utilisant des
 énergies renouvelables, les conditions de raccordement au sens de l’art. 7 dans sa
-version du 26 juin 199855 sont applicables jusqu’au 31 décembre 2035 pour les
+version du 26 juin 199856 sont applicables jusqu’au 31 décembre 2035 pour les
 installations hydroélectriques et jusqu’au 31 décembre 2025 pour toutes les autres
 installations.
 2 S’agissant des contrats au sens de l’al. 1 qui portent sur la reprise de l’électricité
@@ -1333,37 +1334,37 @@ produite par les centrales hydrauliques, la Commission de l’électricité peut
 dans certains cas la rétribution de manière appropriée lorsqu’il existe un décalage
 manifeste entre le prix de reprise et les coûts de production.
 
-Art. 28b56
+Art. 28b57
 
 Dispositions transitoires relatives à la modification du 18 juin 2010
 
 1 Le produit du supplément visé à l’art. 15b, al. 4, est fixé à 0,7 centime au plus par
 
-kWh jusqu’à la fin de l’année 2012.57
+kWh jusqu’à la fin de l’année 2012.58
 2 Le Conseil fédéral soumet à l’Assemblée fédérale d’ici au 30 juin 2012 un rapport
 
 présentant le potentiel actuel et à venir des différents domaines de la production
 d’électricité issue des énergies renouvelables.
-Art. 28c58
+Art. 28c59
 
-Coordination avec la modification du 11 décembre 2009
-de la loi 24 janvier 1991 sur la protection des eaux, ch. II/2
+Coordination avec la modification du 11 décembre 2009 de la loi du
+24 janvier 1991 sur la protection des eaux, ch. II/2
 
 Quel que soit l’ordre dans lequel la présente loi et la modification du 11 décembre
-200959 de la loi du 24 janvier 1991 sur la protection des eaux60, ch. II/2, entrent en
+200960 de la loi du 24 janvier 1991 sur la protection des eaux61, ch. II/2, entrent en
 vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur
 simultanée, les articles mentionnés ci-après ont la teneur suivante:
-…61
-
-54
+…62
 
 55
+
 56
 57
 58
 59
 60
 61
+62
 
 Introduit par le ch. 2 de l’annexe à la LF du 23 mars 2007 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2007 3425 6827, 2008 45 775;
@@ -1381,7 +1382,7 @@ Ces articles peuvent être consultés au RO 2010 5061 ch. I 2.
 19
 
 730.0
-Art. 28d62
+Art. 28d63
 
 Energie en général
 
@@ -1409,7 +1410,7 @@ Art. 29
 Abrogation du droit en vigueur
 
 L’arrêté fédéral du 14 décembre 1990 pour une utilisation économe et rationnelle de
-l’énergie63 est abrogé.
+l’énergie64 est abrogé.
 Art. 30
 
 Référendum et entrée en vigueur
@@ -1417,12 +1418,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:64 1er janvier 1999
+Date de l’entrée en vigueur:65 1er janvier 1999
 Art. 15: 1er janvier 2000
 
-62
 63
 64
+65
 
 20
 
