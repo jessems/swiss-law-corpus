@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV)"
 short: "FZV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20130101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ Hinterlassenen- und Invalidenvorsorge
 831.425
 
 (Freizügigkeitsverordnung, FZV)
-vom 3. Oktober 1994 (Stand am 1. Januar 2013)
+vom 3. Oktober 1994 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 26 des Freizügigkeitsgesetzes (FZG) vom 17. Dezember 19931,
-und Artikel 99 des Bundesgesetzes vom 2. April 1908 über den
-Versicherungsvertrag2 (VVG),
+gestützt auf Artikel 26 Absatz 1 des Freizügigkeitsgesetzes vom
+17. Dezember 19931 (FZG),
+Artikel 124a Absatz 3 des Zivilgesetzbuches (ZGB)2
+und Artikel 99 des Versicherungsvertragsgesetzes vom 2. April 19083,4
 verordnet:
 
 1. Abschnitt: Freizügigkeitsfall
@@ -39,26 +40,32 @@ des Beschäftigungsgrades aus gesundheitlichen Gründen erfolgt ist.
 che neue Vorsorgeeinrichtung oder an welche Freizügigkeitseinrichtung die Austrittsleistung zu überweisen ist.
 3 Die Arbeitgeber müssen Versicherte, die heiraten oder eine eingetragene Partner-
 
-schaft eingehen, der Vorsorgeeinrichtung melden.3
-Art. 2
+schaft eingehen, der Vorsorgeeinrichtung melden.5
+Art. 26
 
-Feststellungs- und Mitteilungspflicht
+Festhalten und Mitteilung der Austrittsleistung
 
-1 Die Vorsorgeeinrichtung hat für Versicherte, die nach dem 1. Januar 1995 das
+1 Die
 
-50. Altersjahr erreicht haben, eine Ehe schliessen oder eine eingetragene Partnerschaft eingehen, die Austrittsleistung zu diesem Zeitpunkt festzuhalten.4
+Vorsorge- oder Freizügigkeitseinrichtung muss für Versicherte, die das
+50. Altersjahr vollenden oder die eine Ehe schliessen oder eine eingetragene Partnerschaft eingehen, die bis zu diesem Zeitpunkt erworbene Austrittsleistung festhalten.
 
 AS 1994 2399
 1
 SR 831.42
 2
-SR 221.229.1
+SR 210
 3
-Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
-Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+SR 221.229.1
 4
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+5
 Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+6
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
 
 1
 
@@ -66,21 +73,14 @@ Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-2 Sie hat ferner für alle Versicherten festzuhalten:
+2 Sie muss für Versicherte, die vor dem 1. Januar 1995 geheiratet haben, die erste
 
-a.
+Austrittsleistung, die nach dem 1. Januar 1995 aufgrund von Artikel 24 FZG mitgeteilt oder fällig wurde, sowie den Zeitpunkt der Mitteilung beziehungsweise Fälligkeit festhalten.
+3 Bei der Übertragung der Austrittsleistung auf eine neue Vorsorge- oder Freizügig-
 
-die erste aufgrund von Artikel 24 FZG mitgeteilte Austrittsleistung nach
-dem 1. Januar 1995 und den Zeitpunkt dieser Mitteilung; oder
-
-b.
-
-die erste Austrittsleistung, die nach dem 1. Januar 1995, aber vor der ersten
-Mitteilung nach Artikel 24 FZG fällig wird sowie den Zeitpunkt ihrer Fälligkeit.
-
-3 Im Freizügigkeitsfall teilt die Vorsorgeeinrichtung die Angaben nach den Absät-
-
-zen 1 und 2 der neuen Vorsorgeeinrichtung oder der Freizügigkeitseinrichtung mit.
+keitseinrichtung muss die bisherige Vorsorge- oder Freizügigkeitseinrichtung der
+neuen Einrichtung die Angaben nach den Absätzen 1 und 2 mitteilen. Fehlen diese
+Angaben, so muss die neue Einrichtung sie von der bisherigen Einrichtung verlangen.
 Art. 3
 
 Übermittlung medizinischer Daten
@@ -110,11 +110,11 @@ ten die Beiträge und Eintrittsleistungen der Versicherten. Wurden während eine
 gewissen Zeit nur Risikobeiträge bezahlt, so fallen diese ausser Betracht.
 2 Der Zinssatz nach Artikel 17 Absätze 1 und 4 FZG entspricht dem Mindestzinssatz
 
-nach dem Bundesgesetz vom 25. Juni 19825 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG). Während der Dauer einer Unterdeckung kann
+nach dem Bundesgesetz vom 25. Juni 19827 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG). Während der Dauer einer Unterdeckung kann
 der Zinssatz, sofern das Reglement dies vorsieht, höchstens reduziert werden:
 a.
 
-5
+7
 
 2
 
@@ -129,7 +129,7 @@ b.
 831.425
 
 bei versicherungsmässig geführten Beitragsprimatkassen und bei Vorsorgeeinrichtungen im Leistungsprimat: auf den um 0.5 Prozentpunkte reduzierten
-BVG-Mindestzinssatz.6
+BVG-Mindestzinssatz.8
 
 3 Teile von eingebrachten Eintrittsleistungen, welche für Aufwendungen nach Arti-
 
@@ -143,40 +143,40 @@ Bei hinreichender Begründung kann diese Frist höchstens zehn Jahre betragen.
 5 Der Zuschlag nach Artikel 17 Absatz 1 FZG beträgt im Alter 21 4 Prozent und
 
 erhöht sich jährlich um 4 Prozent.
-Art. 6a7
+Art. 6a9
 
 Aufnahme in die reglementarischen Leistungen
 
 Für den Einkauf in die vollen reglementarischen Leistungen (Art. 9 Abs. 2 FZG) gilt
-die Einschränkung nach Artikel 60a der Verordnung vom 18. April 19848 über die
+die Einschränkung nach Artikel 60a der Verordnung vom 18. April 198410 über die
 berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2).
-Art. 79
+Art. 711
 
 Verzugszinssatz
 
 Der Verzugszinssatz entspricht dem BVG-Mindestzinssatz plus einem Prozent.
-Artikel 65d Absatz 4 BVG10 ist nicht anwendbar.
-Art. 811
+Artikel 65d Absatz 4 BVG12 ist nicht anwendbar.
+Art. 813
 
 Technischer Zinssatz
 
 Der Zinsrahmen für den technischen Zinssatz beträgt 2,5–4,5 Prozent.
-Art. 8a12
+Art. 8a14
 
 Zinssatz bei der Teilung der Austrittsleistung infolge Scheidung oder
-gerichtlicher Auflösung einer eingetragenen Partnerschaft13
+gerichtlicher Auflösung einer eingetragenen Partnerschaft15
 
 1 Bei der Teilung der Austrittsleistung infolge Scheidung nach Artikel 22 FZG wird
 
 für die Aufzinsung der im Zeitpunkt der Eheschliessung erworbenen Austritts- und
-Freizügigkeitsleistungen und der Einmaleinlagen bis zum Zeitpunkt der Eheschei6
-7
-8
+Freizügigkeitsleistungen und der Einmaleinlagen bis zum Zeitpunkt der Eheschei8
 9
 10
 11
 12
 13
+14
+15
 
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
@@ -200,11 +200,11 @@ Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 Alters-, Hinterlassenen- und Invalidenversicherung
 
 dung der im entsprechenden Zeitraum gültige BVG-Mindestzinssatz nach Artikel 12
-BVV 214 angewandt. Artikel 65d Absatz 4 BVG15 ist nicht anwendbar.16
-1bis Absatz 1 gilt sinngemäss bei der Teilung der Austrittsleistung infolge gerichtlicher Auflösung einer eingetragenen Partnerschaft, nach Artikel 22d FZG.17
+BVV 216 angewandt. Artikel 65d Absatz 4 BVG17 ist nicht anwendbar.18
+1bis Absatz 1 gilt sinngemäss bei der Teilung der Austrittsleistung infolge gerichtlicher Auflösung einer eingetragenen Partnerschaft, nach Artikel 22d FZG.19
 2 Für die Zeit vor dem 1. Januar 1985 gilt der Zinssatz von 4 Prozent.
 
-Art. 918
+Art. 920
 
 2. Abschnitt: Erhaltung des Vorsorgeschutzes
 Art. 10
@@ -225,29 +225,29 @@ Gruppe; oder
 
 b.
 
-einer öffentlich-rechtlichen Versicherungseinrichtung nach Artikel 67 Absatz 1 des BVG19.
+einer öffentlich-rechtlichen Versicherungseinrichtung nach Artikel 67 Absatz 1 des BVG21.
 
 3 Als Freizügigkeitskonten gelten besondere, ausschliesslich und unwiderruflich der
 
 Vorsorge dienende Verträge mit einer Stiftung, welche die Voraussetzungen nach
-Artikel 1920 erfüllt. Diese Verträge können durch eine Versicherung für den Todesoder Invaliditätsfall ergänzt werden.
+Artikel 1922 erfüllt. Diese Verträge können durch eine Versicherung für den Todesoder Invaliditätsfall ergänzt werden.
 Art. 11
 
 Gesundheitliche Vorbehalte
 
-Artikel 14 FZG und Artikel 331c des Obligationenrechts (OR)21 gelten sinngemäss
+Artikel 14 FZG und Artikel 331c des Obligationenrechts (OR)23 gelten sinngemäss
 für Freizügigkeitspolicen sowie für Zusatzversicherungen nach Artikel 10 Absatz 3
 zweiter Satz.
 
-14
-15
 16
 17
-
 18
 19
+
 20
 21
+22
+23
 
 4
 
@@ -265,7 +265,7 @@ SR 220
 
 Freizügigkeitsverordnung
 
-Art. 1222
+Art. 1224
 
 831.425
 
@@ -287,19 +287,19 @@ Vertrag oder Reglement.
 2 Die Leistungen werden nach Vertrag oder Reglement als Rente oder als Kapital-
 
 abfindung ausbezahlt. Als Leistungen gelten auch die Barauszahlung (Art. 5 FZG)
-und der Vorbezug (Art. 30c BVG23 und Art. 331e OR24).
+und der Vorbezug (Art. 30c BVG25 und Art. 331e OR26).
 3 Die Hinterlassenen- und die Invalidenrenten sind im Umfange der gesetzlichen
 
 Mindestvorsorge der Preisentwicklung nach Artikel 36 Absatz 1 BVG anzupassen.
 Die gesetzliche Mindestvorsorge wird aufgrund des nach BVG erworbenen Altersguthabens im Freizügigkeitsfall berechnet.
 4 Bei der Freizügigkeitspolice entspricht die Höhe des Vorsorgekapitals dem De-
 
-ckungskapital.25
+ckungskapital.27
 5 Beim Freizügigkeitskonto in Form der reinen Sparlösung entspricht die Höhe des
 
 Vorsorgekapitals der eingebrachten Austrittsleistung mit Zins, beim Freizügigkeitskonto in Form der anlagegebundenen Sparlösung (Wertschriftensparen) dem
 aktuellen Wert der Anlage. Verwaltungskosten sowie Aufwendungen für Zusatzversicherungen nach Artikel 10 Absatz 3 zweiter Satz können abgezogen werden, wenn
-dies schriftlich vereinbart ist.26
+dies schriftlich vereinbart ist.28
 Art. 14
 
 Barauszahlung
@@ -315,13 +315,13 @@ a.
 
 im Erlebensfall die Versicherten;
 
-b.27 im Todesfall in nachstehender Reihe:
-22
-23
+b.29 im Todesfall in nachstehender Reihe:
 24
 25
 26
 27
+28
+29
 
 Fassung gemäss Ziff. II der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3086).
@@ -340,7 +340,7 @@ Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 20
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-1.28 die Hinterlassenen nach Artikel 19, 19a und 20 BVG29,
+1.30 die Hinterlassenen nach Artikel 19, 19a und 20 BVG31,
 2. natürliche Personen, die von der versicherten Person in erheblichem
 Masse unterstützt worden sind, oder die Person, die mit dieser in den
 letzten fünf Jahren bis zu ihrem Tod ununterbrochen eine Lebensgemeinschaft geführt hat oder die für den Unterhalt eines oder mehrerer
@@ -349,41 +349,30 @@ gemeinsamer Kinder aufkommen muss,
 4. die übrigen gesetzlichen Erben, unter Ausschluss des Gemeinwesens.
 2 Die Versicherten können im Vertrag die Ansprüche der Begünstigten näher be-
 
-zeichnen und den Kreis von Personen nach Absatz 1 Buchstabe b Ziffer 1 mit solchen nach Ziffer 2 erweitern.30
-Art. 1631
+zeichnen und den Kreis von Personen nach Absatz 1 Buchstabe b Ziffer 1 mit solchen nach Ziffer 2 erweitern.32
+Art. 1633
 
 Auszahlung der Altersleistungen
 
 1 Altersleistungen von Freizügigkeitspolicen und Freizügigkeitskonten dürfen frü-
 
 hestens fünf Jahre vor und spätestens fünf Jahre nach Erreichen des Rentenalters
-nach Artikel 13 Absatz 1 BVG32 ausbezahlt werden.
+nach Artikel 13 Absatz 1 BVG34 ausbezahlt werden.
 2 Beziehen die Versicherten eine volle Invalidenrente der Eidgenössischen Invali-
 
 denversicherung und wird das Invaliditätsrisiko nach Artikel 10 Absätze 2 und 3
 zweiter Satz nicht zusätzlich versichert, so wird die Altersleistung auf Begehren der
 Versicherten vorzeitig ausbezahlt.
-Art. 1733
+3 Ist die versicherte Person verheiratet oder lebt sie in eingetragener Partnerschaft, so
 
-Abtretung und Verpfändung
+ist die Auszahlung der Altersleistung in Kapitalform nur zulässig, wenn der Ehegatte, der eingetragene Partner oder die eingetragene Partnerin schriftlich zustimmt.
+Kann die versicherte Person die Zustimmung nicht einholen oder wird sie ihr verweigert, so kann sie das Zivilgericht anrufen.35
 
-Das Vorsorgekapital oder der nicht fällige Leistungsanspruch kann weder verpfändet
-noch abgetreten werden. Vorbehalten bleiben die Artikel 22 und 22d FZG sowie die
-Artikel 30b BVG34 und 331d OR35.
-Art. 18
-
-Finanzierung
-
-1 Die Leistungen werden durch die eingebrachte Austrittsleistung finanziert.
-
-28
-
-29
 30
+
 31
 32
 33
-
 34
 35
 
@@ -397,20 +386,30 @@ Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 20
 Fassung gemäss Ziff. I der V vom 9. Dez. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3450).
 SR 831.40
-Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
-Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-SR 831.40
-SR 220
+Eingefügt durch Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
 
 Freizügigkeitsverordnung
 
+Art. 1736
+
 831.425
 
+Abtretung und Verpfändung
+
+Das Vorsorgekapital oder der nicht fällige Leistungsanspruch kann weder verpfändet
+noch abgetreten werden. Vorbehalten bleiben die Artikel 22 und 22d FZG sowie die
+Artikel 30b BVG37 und 331d OR38.
+Art. 18
+
+Finanzierung
+
+1 Die Leistungen werden durch die eingebrachte Austrittsleistung finanziert.
 2 Aufwendungen für die zusätzliche Deckung der Risiken Tod und Invalidität kön-
 
 nen auf dem Vorsorgekapital erhoben oder durch zusätzliche Prämien finanziert
 werden.
-Art. 1936
+Art. 1939
 
 Anlagevorschriften
 
@@ -421,26 +420,53 @@ den Vorschriften von Artikel 13 Absatz 5 entsprechen.
 2 Gelder, die eine Freizügigkeitsstiftung im eigenen Namen bei einer Bank anlegt,
 
 gelten als Spareinlagen der einzelnen Versicherten im Sinne des Bankengesetzes
-vom 8. November 193437.
+vom 8. November 193440.
 3 Die Auffangeinrichtung untersteht bei der Anlage der Gelder im Freizügigkeits-
 
-bereich den Anlagevorschriften für Vorsorgeeinrichtungen nach Artikel 71 BVG38
-und den Artikeln 49–58 BVV 239. Sie muss insbesondere darauf achten, dass das
+bereich den Anlagevorschriften für Vorsorgeeinrichtungen nach Artikel 71 BVG41
+und den Artikeln 49–58 BVV 242. Sie muss insbesondere darauf achten, dass das
 Vermögen zweckgemäss verwendet wird und dass bei der Anlage des Vermögens
 die Sicherheit ihrer Leistungen ausreichend gewährleistet ist.
 4 Die Aufsichtsbehörde über die Auffangeinrichtung kann insbesondere Gutachten
 
 und Stresstests anordnen. Erweist sich die Sicherheit der Leistungen als ungenügend,
 so trifft sie angemessene Massnahmen; sie kann auch die Anpassung der Vermögensanlage verlangen.
-Art. 19a40
+Art. 19a43
 
 Anlagevorschriften beim Wertschriftensparen
 
 1 Beim Wertschriftensparen muss die versicherte Person ausdrücklich auf die jewei-
 
 ligen Risiken hingewiesen werden.
-2 Für die Anlage des Vermögens gelten die Artikel 49–58 BVV 241 sinngemäss. Bei
+36
 
+37
+38
+39
+40
+41
+42
+43
+
+Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+SR 831.40
+SR 220
+Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4431).
+SR 952.0
+SR 831.40
+SR 831.441.1
+Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4431).
+
+7
+
+831.425
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+2 Für die Anlage des Vermögens gelten die Artikel 49–58 BVV 244 sinngemäss. Bei
 der Beurteilung der Risikofähigkeit und der Diversifikation nach Anlagekategorien
 kann die Höhe des Vorsorgekapitals auf Freizügigkeitskonten in Form der reinen
 Sparlösung mitberücksichtigt werden.
@@ -450,34 +476,11 @@ Aufsicht der FINMA unterstehen. Die Effektenhändler müssen von der FINMA für
 die Depotverwahrung zugelassen sein. Folgende Anlagemöglichkeiten sind zulässig:
 a.
 
-36
-37
-38
-39
-40
-41
-
 Anleihensobligationen mit direkter oder indirekter Garantie von Bund oder
 Kantonen, schweizerische Pfandbriefe, Kassenobligationen und Festgelder
-von der Aufsicht der FINMA unterstellten Banken; entsprechende Forderun-
-
-Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4431).
-SR 952.0
-SR 831.40
-SR 831.441.1
-Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4431).
-SR 831.441.1
-
-7
-
-831.425
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-gen müssen auf Schweizer Franken lauten; von einer Begrenzung einzelner
+von der Aufsicht der FINMA unterstellten Banken; entsprechende Forderungen müssen auf Schweizer Franken lauten; von einer Begrenzung einzelner
 Schuldner kann abgesehen werden;
+
 b.
 
 kollektive Kapitalanlagen, die der Aufsicht der FINMA unterstehen oder von
@@ -491,31 +494,41 @@ hat; die Ermittlung, der Kauf und die Rücknahme der Anteile an solchen Anlagen,
 im Vermögensverwaltungsvertrag ist die sinngemässe Einhaltung der Artikel
 49–58 BVV 2 ausdrücklich festzuhalten.
 
-Abschnitt 2a:42 Zentralstelle 2. Säule
-Art. 19abis 43
+2a. Abschnitt:45 Zentralstelle 2. Säule46
+Art. 19abis 47
 
-Register der vergessenen Guthaben
+Register der gemeldeten Personen mit Vorsorgeguthaben48
 
-1 Die Zentralstelle 2. Säule führt ein zentrales Register (Register), in dem eingetra-
+1 Die Zentralstelle 2. Säule führt ein zentrales Register (Register), in das die nach
 
-gen werden:
-a.
-
-die vergessenen Guthaben im Sinne von Artikel 24a FZG;
-
-b.
-
-die Freizügigkeitskonten und -policen von Versicherten, mit denen die entsprechenden Einrichtungen keinen Kontakt mehr herstellen können (Art. 24b
-Abs. 2 FZG);
-
-c.
-
-der gesamte Versichertenbestand im Sinne von Artikel 24b Absatz 3 FZG.
-
+Artikel 24a FZG gemeldeten Personen mit Vorsorgeguthaben eingetragen werden.49
 2 Der Sicherheitsfonds ist für die Führung und die Verwaltung des Registers verant-
 
 wortlich. Er sorgt insbesondere für die Beachtung der Bestimmungen der Datenschutzgesetzgebung und für die Datensicherheit.
 3 In das Register werden folgende Daten aufgenommen:
+44
+45
+46
+47
+48
+49
+
+8
+
+SR 831.441.1
+Eingefügt durch Ziff. I der V vom 19. April 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1773).
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+Ursprünglich Art. 19a.
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+
+Freizügigkeitsverordnung
+
+831.425
 
 a.
 
@@ -525,56 +538,76 @@ b.
 
 der Name der Vorsorgeeinrichtungen oder der Einrichtungen, die für die betroffenen Versicherten Freizügigkeitskonten oder -policen führen.
 
+4 Im Register wird vermerkt, ob die Vorsorge- oder Freizügigkeitseinrichtung mit
+
+der gemeldeten Person noch einen Kontakt herstellen kann oder nicht.50
 Art. 19b
 
 Einsicht in das Register
 
 Das Register kann eingesehen werden durch:
 a.
-42
-43
 
-8
-
-das Bundesamt für Sozialversicherungen44 (BSV);
-Eingefügt durch Ziff. I der V vom 19. April 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1773).
-Ursprünglich Art. 19a.
-
-Freizügigkeitsverordnung
+das Bundesamt für Sozialversicherungen51 (BSV);
 
 b.
 
-831.425
-
 die kantonalen Aufsichtsbehörden;
 
-c.45 die Oberaufsichtskommission.
-Art. 19c
+c.52 die Oberaufsichtskommission.
+Art. 19c53
 
-Meldepflicht
+Vergessene und kontaktlose Vorsorgeguthaben
 
-1 Vorsorgeeinrichtungen oder Einrichtungen, die Freizügigkeitskonten und -policen
+1 Als Vorsorgeguthaben, die nach Artikel 24d Absatz 2 FZG als vergessene Gut-
 
-führen, melden Versicherte der Zentralstelle 2. Säule, soweit sie die betreffende Person nicht mehr erreichen können.
-2 Die
+haben zu melden sind, gelten Guthaben von Personen, die das Rentenalter nach
+Artikel 13 Absatz 1 BVG54 erreicht haben und ihren Anspruch auf Auszahlung der
+Altersleistungen noch nicht geltend gemacht haben.
+2 Als kontaktlose Vorsorgeguthaben gelten Guthaben von Personen, mit denen die
 
-Vorsorgeeinrichtungen oder Einrichtungen, die Freizügigkeitskonten und
--policen führen und die auf die periodische Kontaktaufnahme verzichten, melden der
-Zentralstelle 2. Säule ihren gesamten Versichertenbestand mindestens einmal im
-Jahr (Art. 24b Abs. 3 FZG).
-Art. 19d
+Vorsorge- oder Freizügigkeitseinrichtung keinen Kontakt mehr herstellen kann.
+3 Die Vorsorge- oder Freizügigkeitseinrichtungen teilen der Zentralstelle 2. Säule bei
+
+der Meldung nach Artikel 24a FZG mit, für welche der gemeldeten Personen sie ein
+kontaktloses Vorsorgeguthaben führen.
+Art. 19d55
 
 Auskünfte an Versicherte und Begünstigte
 
-1 Auf Verlangen teilt die Zentralstelle 2. Säule den Versicherten mit, welche Ein-
+1 Die Zentralstelle 2. Säule teilt versicherten Personen auf deren Verlangen mit,
 
-richtungen sie betreffend Vorsorgeguthaben, Freizügigkeitskonten oder -policen
-führen könnten.
-2 Dieselbe Auskunftspflicht besteht im Todesfall des Versicherten gegenüber den
+welche Einrichtungen gemeldet haben, dass sie im Dezember des Vorjahres ein
+Vorsorgeguthaben für sie führten.
+2 Dieselbe Auskunftspflicht besteht bei einem hängigen Scheidungsverfahren ge-
 
+genüber dem Gericht und nach dem Tod der versicherten Person gegenüber den
 Begünstigten.
+50
+51
+52
+53
+54
+55
+
+Eingefügt durch Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+Eingefügt durch Anhang Ziff. 2 der V vom 10. und 22. Juni 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 3435).
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+SR 831.40
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+
+9
+
+831.425
 Art. 19e
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Berichterstattung
 
@@ -586,69 +619,222 @@ Finanzierung
 
 1 Der Sicherheitsfonds deckt die in seiner Rechnung separat auszuweisenden Kosten
 
-für die Zentralstelle 2. Säule aus den Beiträgen nach Artikel 16 der Verordnung vom
-22. Juni 199846 über den Sicherheitsfonds BVG.
+für die Zentralstelle 2. Säule aus den Mitteln nach Artikel 12a der Verordnung vom
+22. Juni 199856 über den Sicherheitsfonds BVG.57
 2 Der Sicherheitsfonds kann von Einrichtungen, die Freizügigkeitskonten oder -poli-
 
 cen führen, jeweils per Jahresende einen kostendeckenden Beitrag für die vermittelten Fälle erheben.
 
-44
-45
-46
+2b. Abschnitt:58
+Scheidung und gerichtliche Auflösung der eingetragenen Partnerschaft
+Art. 19g
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Anhang Ziff. 2 der V vom 10. und 22. Juni 2011, in Kraft seit
-1. Jan. 2012 (AS 2011 3435).
+Berechnung der Austrittsleistung bei Erreichen des Rentenalters
+während des Scheidungsverfahrens
+(Art. 22a Abs. 4 FZG)
+
+1 Tritt beim verpflichteten Ehegatten während des Scheidungsverfahrens der Vor-
+
+sorgefall Alter ein, so kann die Vorsorgeeinrichtung den nach Artikel 123 ZGB zu
+übertragenden Teil der Austrittsleistung und die Altersrente kürzen. Die Kürzung
+entspricht höchstens der Summe, um die die Rentenzahlungen bis zur Rechtskraft
+des Scheidungsurteils tiefer ausgefallen wären, wenn ihrer Berechnung ein um den
+übertragenen Teil der Austrittsleistung vermindertes Guthaben zugrunde gelegt
+worden wäre. Die Kürzung wird je hälftig auf die beiden Ehegatten verteilt.
+2 Bezieht der verpflichtete Ehegatte eine Invalidenrente und erreicht er während des
+
+Scheidungsverfahrens das reglementarische Rentenalter, so kann die Vorsorgeeinrichtung die Austrittsleistung nach Artikel 124 Absatz 1 ZGB und die Rente kürzen.
+Die Kürzung entspricht höchstens der Summe, um die die Rentenzahlungen zwischen dem Erreichen des reglementarischen Rentenalters und der Rechtskraft des
+Scheidungsurteils tiefer ausgefallen wären, wenn ihrer Berechnung ein um den
+übertragenen Teil der Austrittsleistung vermindertes Guthaben zugrunde gelegt
+worden wäre. Die Kürzung wird je hälftig auf die beiden Ehegatten verteilt.
+
+56
+57
+58
+
+10
+
 SR 831.432.1
+Fassung gemäss Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+Eingefügt durch Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
 
-9
+Freizügigkeitsverordnung
+
+Art. 19h
+
+831.425
+
+Umrechnung des Rentenanteils in eine lebenslange Rente
+(Art. 124a Abs. 3 Ziff. 1 ZGB)
+
+1 Die Vorsorgeeinrichtung des verpflichteten Ehegatten rechnet den dem berechtig-
+
+ten Ehegatten zugesprochenen Rentenanteil nach der Formel im Anhang in eine
+lebenslange Rente um. Das BSV macht kostenlos ein elektronisches Umrechnungsprogramm zugänglich.59
+2 Für die Umrechnung massgebend ist der Zeitpunkt, in dem die Scheidung rechts-
+
+kräftig wird.
+Art. 19i
+
+Ausgleich bei Aufschub der Altersrente
+(Art. 124a Abs. 3 Ziff. 2 ZGB)
+
+Hat ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens das ordentliche reglementarische Rentenalter erreicht und den Bezug der Altersleistung aufgeschoben, so ist sein in diesem Zeitpunkt vorhandenes Vorsorgeguthaben wie eine
+Austrittsleistung zu teilen.
+Art. 19j
+
+Modalitäten der Übertragung eines zugesprochenen Rentenanteils in
+eine Vorsorge- oder Freizügigkeitseinrichtung
+(Art. 22c Abs. 3 FZG)
+
+1 Die lebenslange Rente nach Artikel 124a Absatz 2 ZGB ist von der Vorsorgeein-
+
+richtung des verpflichteten Ehegatten an die Vorsorge- oder Freizügigkeitseinrichtung des berechtigten Ehegatten zu übertragen. Die Übertragung umfasst die für ein
+Kalenderjahr geschuldete Rente und ist jährlich jeweils bis zum 15. Dezember des
+betreffenden Jahres vorzunehmen.
+2 Entsteht während des betreffenden Jahres ein Anspruch auf Auszahlung aufgrund
+
+von Alter oder Invalidität (Art. 22e FZG) oder stirbt der berechtigte Ehegatte, so
+umfasst die Übertragung die vom Beginn dieses Jahres bis zu diesem Zeitpunkt
+geschuldete Rente.
+3 Der berechtigte Ehegatte informiert seine Vorsorge- oder Freizügigkeitseinrichtung
+über seinen Anspruch auf eine lebenslange Rente und nennt ihr die Vorsorgeeinrichtung des verpflichteten Ehegatten. Wechselt er seine Vorsorge- oder Freizügigkeitseinrichtung, so informiert er die Vorsorgeeinrichtung des verpflichteten Ehegatten
+bis spätestens am 15. November des betreffenden Jahres darüber.
+4 Wird der Vorsorgeeinrichtung des verpflichteten Ehegatten die Vorsorge- oder
+
+Freizügigkeitseinrichtung des berechtigten Ehegatten nicht mitgeteilt, so überweist
+sie frühestens sechs Monate, spätestens aber zwei Jahre nach dem Termin für diese
+Übertragung den Betrag an die Auffangeinrichtung. Sie überweist die folgenden
+Übertragungen jährlich an die Auffangeinrichtung, bis sie eine Information nach
+Absatz 3 erhält.
+
+59
+
+Das elektronische Umrechnungsprogramm ist ab dem 1. Januar 2017 unter
+www.bsv.admin.ch/fzv19h-umrechnung zugänglich.
+
+11
 
 831.425
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
+5 Die Vorsorgeeinrichtung des verpflichteten Ehegatten schuldet auf dem Betrag der
+
+jährlichen Übertragung einen Zins, welcher der Hälfte des für das betreffende Jahr
+geltenden reglementarischen Zinssatzes entspricht.
+Art. 19k
+
+Informationen
+(Art. 24 Abs. 4 FZG)
+
+Im Falle der Scheidung hat die Vorsorge- oder Freizügigkeitseinrichtung der versicherten Person oder dem Gericht auf Verlangen zusätzlich zu den Angaben nach
+Artikel 24 Absatz 3 FZG folgende Auskünfte zu geben:
+a.
+
+ob und in welchem Umfang die Freizügigkeitsleistung im Rahmen der
+Wohneigentumsförderung vorbezogen wurde;
+
+b.
+
+die Höhe der Austrittsleistung im Zeitpunkt eines allfälligen Vorbezugs;
+
+c.
+
+ob und in welchem Umfang die Freizügigkeits- oder die Vorsorgeleistung
+verpfändet ist;
+
+d.
+
+die voraussichtliche Höhe der Altersrente;
+
+e.
+
+ob Kapitalabfindungen ausgerichtet wurden;
+
+f.
+
+die Höhe der Invaliden- oder Altersrente;
+
+g.
+
+ob und in welchem Umfang eine Invalidenrente gekürzt wird, ob sie wegen
+Zusammentreffens mit Invalidenrenten der Unfall- oder Militärversicherung
+gekürzt wird und in diesem Fall, ob sie auch ohne Anspruch auf Kinderrenten gekürzt würde;
+
+h.
+
+die Höhe der Austrittsleistung, die dem Bezüger oder der Bezügerin einer
+Invalidenrente nach Aufhebung der Invalidenrente zukommen würde;
+
+i.
+
+die Kürzung der Invalidenrente nach Artikel 24 Absatz 5 BVG60;
+
+j.
+
+weitere Auskünfte, die für die Durchführung des Vorsorgeausgleichs nötig
+sind.
+
 3. Abschnitt: Schlussbestimmungen
-Art. 2047
+Art. 2061
 Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. November 198648 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
+Die Verordnung vom 12. November 198662 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
+
+60
+61
+62
+
+12
+
+SR 831.40
+Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[AS 1986 2008]
+
+Freizügigkeitsverordnung
+
 Art. 22
+
+831.425
 
 Änderung bisherigen Rechts
 
-…49
-Art. 2350
-Art. 23a51
+…63
+Art. 2364
+Art. 23a65
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 19. September 200852
-Schlussbestimmung der Änderung vom 17. September 201053
+Schlussbestimmung der Änderung vom 19. September 200866
+Schlussbestimmung der Änderung vom 17. September 201067
 Die Anlage der Gelder der Freizügigkeitsstiftungen ist bis zum 1. Januar 2012 an die
-Bestimmungen der Änderungen vom 19. September 200854 und vom 17. September
+Bestimmungen der Änderungen vom 19. September 200868 und vom 17. September
 2010 anzupassen.
 
-47
-48
-49
-50
-51
+Übergangsbestimmung zur Änderung vom 10. Juni 201669
+Im Jahr 2017 müssen die Vorsorgeeinrichtungen und die Einrichtungen, welche
+Freizügigkeitskonten oder -policen führen, ihre Meldepflicht nach Artikel 24a FZG
+bis am 31. März erfüllen.
 
-52
-53
-54
+63
+64
+65
 
-10
+66
+67
+68
+69
 
-Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[AS 1986 2008]
 Die Änderungen können unter AS 1994 2399 konsultiert werden.
 Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
@@ -659,3 +845,62 @@ AS 2008 4651. Aufgehoben durch Ziff. I der V vom 17. Sept. 2010, mit Wirkung sei
 1. Jan. 2011 (AS 2010 4431).
 AS 2010 4431
 AS 2008 4651
+AS 2016 2347
+
+13
+
+831.425
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+Anhang70
+(Art. 19h)
+
+Umrechnung des Rentenanteils in eine lebenslange Rente
+1. Der dem berechtigten Ehegatten zugesprochene Rentenanteil wird wie folgt in
+eine lebenslange Rente umgerechnet:
+lebenslange Rente = Rentenanteil ×
+
+ä
+
+12
+
++
+
+×
+ä
+
+12
+
+12
+
+2. Dabei bezeichnet:
+
+ä 12 den Barwert einer lebenslang in monatlichen Raten zahlbaren Rente des
+verpflichteten Ehegatten (in Abhängigkeit seines Geschlechts und Alters);
+
+ä
+
+12
+
+12
+
+den Barwert einer lebenslang in monatlichen Raten zahlbaren Rente des
+berechtigten Ehegatten (in Abhängigkeit seines Geschlechts und Alters);
+die mit der kollektiven Methode berechnete Anwartschaft des verpflichteten Ehegatten (in Abhängigkeit seines Geschlechts und Alters) auf die
+lebenslang in monatlichen Raten zahlbare Ehegattenrente;
+das Verhältnis zwischen der Höhe der reglementarischen Ehegattenrente und
+der laufenden Rente des verpflichteten Ehegatten.
+
+3. Die Barwerte und Anwartschaften werden auf der Basis der technischen Grundlagen BVG 2015 berechnet. Dabei werden die im Kalenderjahr der Berechnung
+gültigen unverstärkten Generationentafeln und der dannzumal geltende technische
+Referenzzinssatz71 der Schweizerischen Kammer der Pensionskassenexperten verwendet.
+
+70
+71
+
+14
+
+Eingefügt durch Anhang Ziff. 1 der V vom 10. Juni 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 2347).
+www.skpe.ch
