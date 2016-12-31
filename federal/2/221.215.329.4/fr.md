@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Ordonnance du 20 octobre 2010 sur le contrat-type de travail pour les travailleurs de l'économie domestique (CTT économie domestique)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20140101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Ordonnance
 sur le contrat-type de travail
 pour les travailleurs de l’économie domestique
 (CTT économie domestique)
-du 20 octobre 2010 (Etat le 1er janvier 2014)
+du 20 octobre 2010 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 360a du code des obligations (CO)1,
 arrête:
+
 Art. 1
 
 Champ d’application territorial
@@ -72,11 +73,6 @@ c.
 personnes qui prennent en charge des enfants en dehors de la famille
 (mamans de jour, accueil à midi);
 
-d.
-
-stagiaires qui effectuent un stage pour une formation professionnelle initiale
-dans un centre de formation en Suisse;
-
 RO 2010 5053
 1
 RS 220
@@ -84,8 +80,12 @@ RS 220
 1
 
 221.215.329.4
+d.
 
 Dispositions complémentaires et d’exécution du CO
+
+stagiaires qui effectuent un stage pour une formation professionnelle initiale
+dans un centre de formation en Suisse;
 
 e.
 
@@ -174,8 +174,6 @@ employé qualifié.
 
 professionnelle dans l’économie domestique est reconnue si elle
 englobe plusieurs activités domestiques représentant au moins cinq heures de travail
-hebdomadaire en moyenne. Le travailleur doit pouvoir attester de son expérience
-professionnelle lors de sa prise d’emploi.
 
 2
 
@@ -183,10 +181,12 @@ professionnelle lors de sa prise d’emploi.
 
 RS 192.12
 
-CTT économie domestique. O
+CTT économie domestique
 
 221.215.329.4
 
+hebdomadaire en moyenne. Le travailleur doit pouvoir attester de son expérience
+professionnelle lors de sa prise d’emploi.
 3 Sont considérés comme employés qualifiés les travailleurs:
 
 a.
@@ -211,25 +211,26 @@ a.
 
 employé non qualifié
 
-18,55
+18,90
 
 b.
 
-employé non qualifié avec au moins quatre ans d’expérience professionnelle dans l’économie domestique
+employé non qualifié avec au moins quatre ans
+d’expérience professionnelle dans l’économie domestique
 
-20,35
+20,75
 
 c.
 
 employé qualifié avec CFC
 
-22,40
+22,85
 
 d.
 
 employé qualifié avec AFP
 
-20,35
+20,75
 
 .3
 
@@ -257,12 +258,11 @@ Salaire en nature
 Si un travailleur reçoit une partie de son salaire sous la forme d’un logement ou de
 nourriture, la valeur de ces prestations est déterminée par les montants fixés à
 l’art. 11 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants4.
-
 3
 4
 
-Nouvelle teneur selon le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4109).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4825).
 RS 831.101
 
 3
@@ -286,10 +286,16 @@ Entrée en vigueur et durée de validité
 2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
 2016.5
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
+
+2019.6
 
 5
+6
 
 4
 
 Introduit par le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4109).
+Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4825).
