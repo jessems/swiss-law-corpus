@@ -4,8 +4,8 @@ sr: "641.207.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/834"
 title: "Verordnung des EFD vom 11. Dezember 2009 über die Verzugs- und die Vergütungszinssätze"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20140101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EFD
 
 641.207.1
 
-vom 11. Dezember 2009 (Stand am 1. Januar 2014)
+vom 11. Dezember 2009 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf Artikel 74 Absatz 4 des Zollgesetzes vom 18. März 20051 (ZG),
@@ -24,6 +24,7 @@ auf Artikel 108 des Mehrwertsteuergesetzes vom 12. Juni 20093 (MWSTG)
 und auf Artikel 22 Absatz 3 das Mineralölsteuergesetzes vom 21. Juni 19964
 (MinöStG),5
 verordnet:
+
 Art. 1
 
 Verzugszins
@@ -57,12 +58,6 @@ f.9
 
 bei verspäteter Entrichtung der Steuer aufgrund des MinöStG.
 
-2 Der Zinssatz beträgt pro Jahr:
-
-a.
-
-4,0 % ab dem 1. Januar 2012;
-
 AS 2009 6835
 1
 SR 631.0
@@ -92,6 +87,12 @@ Eingefügt durch Art. 13 der V des EFD vom 22. Nov. 2013 über die Steuerbegüns
 
 Steuern
 
+2 Der Zinssatz beträgt pro Jahr:
+
+a.
+
+4,0 % ab dem 1. Januar 2012;
+
 b.
 
 4,5 % vom 1. Januar 2010 bis zum 31. Dezember 2011;
@@ -108,8 +109,15 @@ e.
 
 5 % bis zum 30. Juni 1990.10
 
-3 Verzugszinsen werden erst ab einem Zinsbetrag von 100 Franken bezogen.
+3 Verzugszinsen werden erst ab einem Zinsbetrag von 100 Franken erhoben. Vor-
 
+behalten bleiben Verzugszinsen für Forderungen, die im Rahmen des Zwangsvollstreckungsverfahrens geltend gemacht werden.11
+4 Kein Verzugszins nach Absatz 1 Buchstabe a, c oder d wird erhoben bei einer
+
+Nachforderung der Einfuhrsteuer, wenn der Importeur oder die Importeurin im
+Zeitpunkt der Einfuhr im Inland als steuerpflichtige Person eingetragen war und die
+der Eidgenössischen Zollverwaltung nachzuentrichtende Steuer als Vorsteuer hätte
+abziehen können.12
 Art. 2
 
 Vergütungszins
@@ -127,13 +135,42 @@ und Artikel 188 ZV;
 
 c.
 
-bei verspäteter Rückerstattung der Steuer aufgrund des Mehrwertsteuergesetzes vom 2. September 199911;
+bei verspäteter Rückerstattung der Steuer aufgrund des Mehrwertsteuergesetzes vom 2. September 199913;
 
 d.
 
-bei verspäteter Rückerstattung der Steuer aufgrund der Mehrwertsteuerverordnung vom 22. Juni 199412;
+bei verspäteter Rückerstattung der Steuer aufgrund der Mehrwertsteuerverordnung vom 22. Juni 199414;
 
-e.13 bei verspäteter Rückerstattung der Mineralölsteuer beziehungsweise des Mineralölsteuerzuschlags auf Treibstoffen nach Artikel 106a der Mineralölsteuerverordnung vom 20. November 199614.
+e.15 bei verspäteter Rückerstattung der Mineralölsteuer beziehungsweise des Mineralölsteuerzuschlags auf Treibstoffen nach Artikel 106a der Mineralölsteuerverordnung vom 20. November 199616.
+
+10
+11
+12
+13
+
+14
+15
+16
+
+2
+
+Fassung gemäss Ziff. I der V des EFD vom 24. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6203).
+Fassung gemäss Ziff. I der V des EFD vom 13. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3573).
+Eingefügt durch Ziff. I der V des EFD vom 13. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3573).
+[AS 2000 1134 1300, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411
+Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]
+[AS 1994 1464, 1995 4669, 1996 2378, 1997 2779 Ziff. II 37, 1998 1801]
+Eingefügt durch Art. 13 der V des EFD vom 22. Nov. 2013 über die Steuerbegünstigungen bei der Mineralölsteuer, in Kraft seit 1. Jan. 2014 (AS 2013 4489).
+SR 641. 611
+
+Verzugs- und Vergütungszinssätze. V des EFD
+
+641.207.1
+
 2 Der Zinssatz beträgt pro Jahr:
 
 a.
@@ -146,7 +183,7 @@ b.
 
 c.
 
-5 % vom 1. Januar 1995 bis zum 31. Dezember 2009.15
+5 % vom 1. Januar 1995 bis zum 31. Dezember 2009.17
 
 3 Vergütungszinsen werden erst ab einem Zinsbetrag von 100 Franken ausgerichtet.
 
@@ -154,40 +191,19 @@ Art. 3
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EFD vom 4. April 200716 über die Verzugs- und Vergütungszinssätze wird aufgehoben.
-
-10
-11
-
-12
-13
-14
-15
-16
-
-2
-
-Fassung gemäss Ziff. I der V des EFD vom 24. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6203).
-[AS 2000 1134 1300, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
-Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411
-Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]
-[AS 1994 1464, 1995 4669, 1996 2378, 1997 2779 Ziff. II 37, 1998 1801]
-Eingefügt durch Art. 13 der V des EFD vom 22. Nov. 2013 über die Steuerbegünstigungen bei der Mineralölsteuer, in Kraft seit 1. Jan. 2014 (AS 2013 4489).
-SR 641. 611
-Fassung gemäss Ziff. I der V des EFD vom 24. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6203).
-[AS 2007 1801]
-
-Verzugs- und Vergütungszinssätze. V des EFD
-
+Die Verordnung des EFD vom 4. April 200718 über die Verzugs- und Vergütungszinssätze wird aufgehoben.
 Art. 4
-
-641.207.1
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+
+17
+18
+
+Fassung gemäss Ziff. I der V des EFD vom 24. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6203).
+[AS 2007 1801]
 
 3
 
