@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.200"
 title: "Verordnung über die politischen Rechte im Kanton Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50343/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9514"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die politischen Rechte im Kanton
 Graubünden (VPR)
-Vom 20. September 2005 (Stand 1. Januar 2016)
+Vom 20. September 2005 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 104 des Gesetzes über
 die politischen Rechte im Kanton Graubünden2)
@@ -38,7 +38,8 @@ Funktion, Inhalt
 Das Stimmregister bildet die ausschliessliche Grundlage der Stimmabgabe. Das
 Stimmrecht kann nur von den im Register eingetragenen Personen ausgeübt werden.
 2
-Das Stimmregister umfasst alle in eidgenössischen, kantonalen, regionalen, Bezirks- und Gemeindeangelegenheiten Stimmberechtigten. *
+Das Stimmregister umfasst alle in eidgenössischen, kantonalen, regionalen und
+kommunalen Angelegenheiten Stimmberechtigten. *
 
 1)
 2)
@@ -119,9 +120,10 @@ Die Stimmrechtsausweise werden den Gemeinden für den Versand an die Stimmberech
 Art. 10
 Stimmzettel, Kontrollstempel
 1
-Die Gemeinden, in ihren Angelegenheiten auch die Regionen und die Bezirke, können vorschreiben, dass die Stimmzettel vor der Abgabe an die Stimmberechtigten
-mit einem Stempel versehen werden und dass Stimmzettel, die diesen Stempel nicht
-tragen, ungültig sind. *
+Die Gemeinden, in ihren Angelegenheiten auch die Regionen können vorschreiben,
+dass die Stimmzettel vor der Abgabe an die Stimmberechtigten mit einem Stempel
+versehen werden und dass Stimmzettel, die diesen Stempel nicht tragen, ungültig
+sind. *
 2
 Die Gemeinden können vorschreiben, dass die Stimmzettel bei der Stimmabgabe
 auf der Rückseite abzustempeln sind und Stimmzettel, die diesen Kontrollstempel
@@ -273,6 +275,8 @@ Beschluss
 23.06.2015
 23.06.2015
 23.06.2015
+24.05.2016
+24.05.2016
 
 Inkrafttreten
 01.01.2006
@@ -290,6 +294,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -307,6 +313,8 @@ Titel 6.
 Art. 3 Abs. 2
 Art. 10 Abs. 1
 Art. 20 Abs. 2
+Art. 3 Abs. 2
+Art. 10 Abs. 1
 
 Änderung
 Erstfassung
@@ -324,11 +332,15 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 2015-019
 2015-019
 2015-019
+2016-010
+2016-010
 
 7
 
@@ -342,10 +354,12 @@ Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 2
+Art. 3 Abs. 2
 Art. 3a
 Art. 4
 Art. 9
 Art. 9a
+Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 20 Abs. 2
 Titel 5.
@@ -361,11 +375,13 @@ Beschluss
 02.06.2009
 02.06.2009
 23.06.2015
+24.05.2016
 02.06.2009
 02.06.2009
 02.06.2009
 02.06.2009
 23.06.2015
+24.05.2016
 23.06.2015
 01.07.2014
 01.07.2014
@@ -378,11 +394,13 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.01.2016
+01.01.2017
 01.07.2009
 01.07.2009
 01.07.2009
 01.07.2009
 01.01.2016
+01.01.2017
 01.01.2016
 01.01.2015
 01.01.2015
@@ -395,10 +413,12 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 totalrevidiert
 Titel geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -407,6 +427,8 @@ eingefügt
 
 AGS Fundstelle
 2015-019
+2016-010
 2015-019
+2016-010
 2015-019
 -
