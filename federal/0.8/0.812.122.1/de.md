@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2016)
+(Stand am 1. Januar 2017)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -559,15 +559,15 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Anhang6
 
-Liste der verbotenen Wirkstoffe und Methoden 2016/Welt-AntiDoping-Code: Jederzeit verbotene Wirkstoffe und Methoden
+Liste der verbotenen Wirkstoffe und Methoden 2017/Welt-AntiDoping-Code: Jeder-zeit verbotene Wirkstoffe und Methoden
 (in und ausserhalb von Wettkämpfen)
 
 6
 
 12
 
-Dieser Anhang wird in der AS nicht veröffentlicht. Er ist beim Bundesamt für Sport
-BASPO, 2532 Magglingen, erhältlich (AS 2016 263).
+Dieser Anhang wird in der AS nicht veröffentlicht. Er ist beim Bundesamt für Sport,
+2532 Magglingen, erhältlich (AS 2017 465).
 
 0.812.122.1
 
@@ -788,13 +788,6 @@ Zypern
 1. Januar
 1. Januar
 
-*
-
-a
-b
-
-14
-
 Inkrafttreten
 
 1995
@@ -843,10 +836,6 @@ Inkrafttreten
 1. Januar
 1. Januar
 
-1995
-2009
-2009
-
 1. Januar
 2009
 1. März
@@ -888,10 +877,16 @@ Inkrafttreten
 1. April
 1994
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
-Gilt nicht für Grönland und die Färöer.
-Für das Königreich in Europa.
+a Gilt nicht für Grönland und die Färöer.
+b Für das Königreich in Europa.
+
+14
+
+1995
+2009
+2009

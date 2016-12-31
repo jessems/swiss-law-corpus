@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2016)
+(Stato 1° gennaio 2017)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione culturale europea3 come pure gli altri Stati firmatari della presente Convenzione;
@@ -125,7 +125,8 @@ sportive all’applicazione effettiva, da parte di queste ultime, delle norme an
 (3) Inoltre, le Parti:
 a)
 
-aiutano le loro organizzazioni sportive a finanziare i controlli e le analisi antidoping, sia mediante sovvenzioni o sussidi diretti, sia tenendo conto del costo di tali controlli e analisi nel fissare l’ammontare globale delle sovvenzioni o dei sussidi da concedere a queste organizzazioni;
+aiutano le loro organizzazioni sportive a finanziare i controlli e le analisi antidoping, sia mediante sovvenzioni o sussidi diretti, sia tenendo conto del
+costo di tali controlli e analisi nel fissare l’ammontare globale delle sovvenzioni o dei sussidi da concedere a queste organizzazioni;
 
 b)
 
@@ -527,14 +528,14 @@ Doping. Conv.
 0.812.122.1
 Allegato5
 
-Elenco dei divieti 2016/Codice mondiale contro il doping: agenti
+Elenco dei divieti 2017/Codice mondiale contro il doping: agenti
 dopanti e metodi di doping vietati in permanenza (in e fuori
 competizione)
 
 5
 
-L’all. non è pubblicato nella RU (RU 2016 263). L’all. è ottenibile presso l’Ufficio
-federale dello sport, 2532 Macolin.
+Non pubblicato nella RU (RU 2017 465) , ottenibile presso l’Ufficio federale dello sport,
+2532 Macolin.
 
 11
 
