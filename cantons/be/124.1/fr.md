@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "124.1"
 title: "Gesetz über die Integration der ausländischen Bevölkerung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133786/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/133789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23872"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l’intégration de la population étrangère (Loi sur l’intégration, LInt)
-du 25.03.2013 (état au 01.01.2015)
+du 25.03.2013 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 4 et 10 de la Constitution du canton de Berne 1) et vu
@@ -50,8 +50,7 @@ respect mutuel de la population suisse et de la population étrangère selon
 l’ordre juridique suisse.
 2
 
-Il convient de permettre aux personnes étrangères de se former et de
-participer à la vie économique, sociale et culturelle.
+Il convient de permettre aux personnes étrangères de se former et de participer à la vie économique, sociale et culturelle.
 3
 
 L’encouragement de l’intégration se limite aux personnes pour lesquelles le
@@ -80,8 +79,7 @@ c
 d
 
 en s’engageant dans la mesure de leurs capacités et de leurs possibilités
-à apprendre la langue officielle ou l’une des langues officielles de
-l’arrondissement administratif dans lequel elles sont domiciliées;
+à apprendre la langue officielle ou l’une des langues officielles de l’arrondissement administratif dans lequel elles sont domiciliées;
 en s’efforçant de subvenir à leurs besoins par leurs propres moyens;
 en s’efforçant d’acquérir la formation leur permettant de participer à la vie
 économique, sociale et culturelle;
@@ -90,9 +88,8 @@ en respectant la sécurité et l’ordre public.
 Art. 4
 Encouragement de l’intégration
 1
-L’encouragement de l’intégration s’effectue dans le cadre des structures
-publiques et privées existantes. Des mesures spécifiques au sens de la
-présente loi ne sont proposées qu’à titre complémentaire.
+L’encouragement de l’intégration s’effectue dans le cadre des structures publiques et privées existantes. Des mesures spécifiques au sens de la présente
+loi ne sont proposées qu’à titre complémentaire.
 2
 
 L’encouragement de l’intégration est fondé sur
@@ -106,25 +103,20 @@ le potentiel et les ressources de la personne;
 l’acceptation de l’égalité entre femmes et hommes;
 les besoins des familles et de l’éducation et
 le principe que personne ne peut être discriminé, notamment pour une
-question de race, de couleur de peau, de sexe, d’âge, de langue,
-d’origine, de mode de vie, d’orientation sexuelle, de convictions politiques
-ou religieuses ou en raison d’un handicap corporel, mental ou psychique.
+question de race, de couleur de peau, de sexe, d’âge, de langue, d’origine, de mode de vie, d’orientation sexuelle, de convictions politiques ou
+religieuses ou en raison d’un handicap corporel, mental ou psychique.
 3
-L’intégration des enfants et des adolescents, qui implique leurs parents,
-commence le plus tôt possible.
+L’intégration des enfants et des adolescents, qui implique leurs parents, commence le plus tôt possible.
 Art. 5
 Premier entretien dans la commune
 1
 Les personnes étrangères récemment arrivées de l’étranger ainsi que celles
-qui résidaient depuis moins de douze mois dans un autre canton suisse se
-présentent personnellement au service compétent de leur commune de
-domicile.
+qui résidaient depuis moins de douze mois dans un autre canton suisse se présentent personnellement au service compétent de leur commune de domicile.
 2
 
 Lors du premier entretien, le service compétent de la commune informe les
 personnes visées à l’alinéa 1 de manière suffisante de leurs droits et de leurs
-obligations, ainsi que des conditions de vie locales et des offres
-d’encouragement à l’intégration.
+obligations, ainsi que des conditions de vie locales et des offres d’encouragement à l’intégration.
 
 3
 
@@ -132,10 +124,8 @@ d’encouragement à l’intégration.
 
 3
 
-S’il constate lors de l’entretien personnel que la personne nouvellement
-arrivée ou ses enfants mineurs pourraient avoir des besoins particuliers
-d’information sur l’intégration, il les annonce à une antenne d’intégration en
-mentionnant le motif.
+S’il constate lors de l’entretien personnel que la personne nouvellement arrivée ou ses enfants mineurs pourraient avoir des besoins particuliers d’information sur l’intégration, il les annonce à une antenne d’intégration en mentionnant
+le motif.
 4
 
 Des besoins particuliers d’information peuvent apparaître en particulier
@@ -147,8 +137,7 @@ des langues officielles de l’arrondissement administratif dans lequel elles
 sont domiciliées ou que leurs connaissance de la langue sont faibles;
 b
 si elles ne possèdent pas de qualifications professionnelles reconnues en
-Suisse, n’effectuent pas un perfectionnement ou n’exercent aucune
-activité lucrative;
+Suisse, n’effectuent pas un perfectionnement ou n’exercent aucune activité lucrative;
 c
 si elles ont des enfants mineurs.
 5
@@ -158,13 +147,11 @@ Art. 6
 Envoi à une antenne d’intégration
 1
 Les personnes adressées à une antenne d’intégration ont l’obligation de s’y
-rendre. Faute de respecter cette obligation, elles ne sauraient obtenir une
-autorisation relevant du droit des étrangers.
+rendre. Faute de respecter cette obligation, elles ne sauraient obtenir une autorisation relevant du droit des étrangers.
 2
 
 Cette disposition équivaut à une recommandation pour les ressortissants et
-ressortissantes des pays membres de l’Union européenne (UE) et de
-l’Association européenne de libre-échange (AELE).
+ressortissantes des pays membres de l’Union européenne (UE) et de l’Association européenne de libre-échange (AELE).
 3
 
 L’antenne d’intégration annonce à l’autorité compétente pour l’exécution de la
@@ -173,8 +160,7 @@ ne se sont pas présentées.
 Art. 7
 Antennes d’intégration
 1
-Les antennes d’intégration conseillent aussi bien les particuliers que les
-organisations privées ou publiques.
+Les antennes d’intégration conseillent aussi bien les particuliers que les organisations privées ou publiques.
 2
 
 La Direction de la santé publique et de la prévoyance sociale garantit que
@@ -195,26 +181,21 @@ des organisations privées par contrat de prestations.
 Art. 8
 Conseil et suivi
 1
-Lors de la consultation, l’antenne d’intégration détermine le besoin de
-mesures d’intégration particulières.
+Lors de la consultation, l’antenne d’intégration détermine le besoin de mesures d’intégration particulières.
 2
 
 Elle communique le résultat à l’autorité de migration.
 
 3
 
-Elle recommande les mesures à prendre aux personnes concernées, les
-accompagne et contrôle l’accomplissement des mesures, si une convention
-d’intégration selon l’article 9 ne peut pas être conclue mais qu’un besoin
-d’intégration se fait sentir.
+Elle recommande les mesures à prendre aux personnes concernées, les accompagne et contrôle l’accomplissement des mesures, si une convention d’intégration selon l’article 9 ne peut pas être conclue mais qu’un besoin d’intégration se fait sentir.
 Art. 9
 
 Convention d’intégration avec l’autorité de migration
 1. Antenne d’intégration
 1
-S’il s’avère que des mesures d’intégration particulières sont nécessaires,
-l’antenne d’intégration détermine avec l’autorité de migration si celle-ci
-envisage de conclure une convention d’intégration.
+S’il s’avère que des mesures d’intégration particulières sont nécessaires, l’antenne d’intégration détermine avec l’autorité de migration si celle-ci envisage
+de conclure une convention d’intégration.
 2
 
 L’antenne d’intégration élabore le projet de convention avec la personne
@@ -233,13 +214,11 @@ Art. 10
 La convention d’intégration mentionne
 a
 
-l’obligation de suivre et d’achever un cours de langue ou toute autre
-mesure nécessaire selon le droit de séjour;
+l’obligation de suivre et d’achever un cours de langue ou toute autre mesure nécessaire selon le droit de séjour;
 b
 les conséquences si l’objectif convenu n’est pas atteint.
 2
-La personne concernée assume le coût des mesures d’intégration selon
-l’alinéa 1, lettre a.
+La personne concernée assume le coût des mesures d’intégration selon l’alinéa 1, lettre a.
 Art. 11
 3. Suivi, contrôle et conséquences
 1
@@ -256,10 +235,8 @@ Elle en fait rapport à l’autorité de migration et à la commune de domicile.
 
 3
 
-Les autorités chargées de l’exécution de la législation sur le droit des
-étrangers tiennent compte de l’accomplissement des mesures convenues au
-moment d’attribuer une autorisation de séjour ou d’établissement, de la
-prolonger ou de la révoquer.
+Les autorités chargées de l’exécution de la législation sur le droit des étrangers tiennent compte de l’accomplissement des mesures convenues au moment d’attribuer une autorisation de séjour ou d’établissement, de la prolonger
+ou de la révoquer.
 
 3. Tâches du canton, des communes et des employeurs
 Art. 12
@@ -267,9 +244,8 @@ Art. 12
 Tâches du canton et des communes
 1. Conditions générales de l’intégration
 1
-Le canton et les communes accomplissent leur mission d’intégration en
-collaboration avec les organisations publiques ou privées, y compris les
-partenaires sociaux et les associations de personnes étrangères.
+Le canton et les communes accomplissent leur mission d’intégration en collaboration avec les organisations publiques ou privées, y compris les partenaires
+sociaux et les associations de personnes étrangères.
 2
 
 Ils prennent les mesures requises pour que les personnes étrangères aient
@@ -278,13 +254,11 @@ l’intégration.
 Art. 13
 2. Canton et communes en qualité d’employeurs
 1
-Le canton et les communes accordent aux personnes étrangères à
-qualifications égales le même accès aux emplois et aux places d’apprentissage
-qu’aux personnes de nationalité suisse.
+Le canton et les communes accordent aux personnes étrangères à qualifications égales le même accès aux emplois et aux places d’apprentissage qu’aux
+personnes de nationalité suisse.
 2
 
-Sont réservées les dispositions de la législation spéciale qui exigent la
-nationalité suisse comme condition préalable à un engagement.
+Sont réservées les dispositions de la législation spéciale qui exigent la nationalité suisse comme condition préalable à un engagement.
 3
 
 Le canton et les communes assurent la formation en matière d’intégration de
@@ -294,14 +268,10 @@ Art. 14
 3. Protection contre la discrimination
 1
 Le canton et les communes veillent à prévenir la discrimination envers les
-personnes étrangères comme envers celles de nationalité suisse et à la
-combattre.
+personnes étrangères comme envers celles de nationalité suisse et à la combattre.
 2
 
-Ils peuvent notamment prendre des mesures de communication et de
-sensibilisation ciblées et offrir des prestations de conseil pour les personnes
-concernées. Ils collaborent avec les autorités fédérales compétentes et avec
-les institutions publiques et privées opérant dans ce secteur.
+Ils peuvent notamment prendre des mesures de communication et de sensibilisation ciblées et offrir des prestations de conseil pour les personnes concernées. Ils collaborent avec les autorités fédérales compétentes et avec les institutions publiques et privées opérant dans ce secteur.
 
 124.1
 
@@ -322,10 +292,7 @@ de langue appropriés.
 Art. 17
 3. Commission de l’intégration
 1
-Le Conseil-exécutif peut instituer une commission consultative pour la
-politique cantonale d’intégration, qui conseille le gouvernement ainsi que
-l’administration cantonale et les communes dans la mise en oeuvre de la
-présente loi.
+Le Conseil-exécutif peut instituer une commission consultative pour la politique cantonale d’intégration, qui conseille le gouvernement ainsi que l’administration cantonale et les communes dans la mise en oeuvre de la présente loi.
 Art. 18
 Employeurs
 1
@@ -355,9 +322,8 @@ Art. 20
 Autres mesures et projets
 1
 Le canton et les communes peuvent, sur la base de la présente loi, prendre
-d’autres mesures de promotion de l’intégration dans leurs domaines de
-compétences respectifs, mener des projets d’encouragement à l’intégration ou
-en subventionner.
+d’autres mesures de promotion de l’intégration dans leurs domaines de compétences respectifs, mener des projets d’encouragement à l’intégration ou en
+subventionner.
 
 7
 
@@ -366,13 +332,11 @@ en subventionner.
 2
 
 Le financement au sens de l’article 17 ou un subventionnement sont accordés
-dans la mesure du possible en complément aux contributions de la
-Confédération ou de tiers.
+dans la mesure du possible en complément aux contributions de la Confédération ou de tiers.
 3
 
 Les autorités compétentes du canton selon la présente loi ou la législation
-spéciale accordent des subventions pour les mesures et les projets selon
-l’alinéa 1 par voie de décision ou par le biais de contrats de prestations.
+spéciale accordent des subventions pour les mesures et les projets selon l’alinéa 1 par voie de décision ou par le biais de contrats de prestations.
 
 5 Contrat de prestations
 Art. 21
@@ -384,55 +348,29 @@ Le canton et les communes peuvent conclure un contrat de prestations pour
 la réalisation des mesures d’intégration, soit entre eux, soit avec des tiers.
 2
 
-La conclusion d’un contrat de prestations est soumise aux conditions
-préalables suivantes:
+La conclusion d’un contrat de prestations est soumise aux conditions préalables suivantes:
 a
 b
 
 l’offre répond à un besoin avéré;
-le personnel disposant d’une formation suffisante pour fournir les
-prestations spécialisées est disponible;
+le personnel disposant d’une formation suffisante pour fournir les prestations spécialisées est disponible;
 c
-le ou la prestataire soutient la politique cantonale d’intégration,
-notamment en poursuivant les objectifs et en proposant les mesures
-prévus par la loi sur l’intégration selon le principe d’encourager et d’exiger,
-et
+le ou la prestataire soutient la politique cantonale d’intégration, notamment en poursuivant les objectifs et en proposant les mesures prévus par
+la loi sur l’intégration selon le principe d’encourager et d’exiger, et
 d
 l’organisation du ou de la prestataire est adaptée à la mission.
 3
-Les conditions figurant à l’alinéa 2 valent également pour les subventions
-accordées par voie de décision.
-Art. 22
-2. Contenu
-1
-Le contrat de prestations règle en particulier
-a
-b
-c
-d
-e
+Les conditions figurant à l’alinéa 2 valent également pour les subventions accordées par voie de décision.
+Art. 22 *
 
-les prestations à fournir pour le canton ou pour la commune,
-le versement des subventions,
-les objectifs d’effet et les objectifs de prestation,
-l’examen régulier de leur effet,
-la mise à disposition des données et informations requises.
-2
-La conclusion d’un contrat de prestations présuppose le respect des
-conventions collectives ou des conditions de travail usuelles du lieu et de la
-branche.
-
-124.1
-
-8
+…
 
 Art. 23
-3. Violation du contrat
+2. Violation du contrat *
 1
 En cas de violation des obligations contractuelles par le ou la prestataire et
-après sommation infructueuse, le service compétent du canton ou de la
-commune peut, par voie de décision, diminuer la subvention, la supprimer,
-voire en exiger le remboursement avec intérêts dès la date du versement.
+après sommation infructueuse, le service compétent du canton ou de la commune peut, par voie de décision, diminuer la subvention, la supprimer, voire en
+exiger le remboursement avec intérêts dès la date du versement.
 2
 
 Une violation grave des obligations contractuelles peut entraîner la résiliation
@@ -442,27 +380,28 @@ immédiate du contrat.
 Art. 24
 1
 Le Conseil-exécutif édicte les dispositions d’exécution de la présente loi.
+
+124.1
+
+8
+
 2
 
 Il analyse la situation des personnes étrangères sous l’angle de l’intégration,
 fait élaborer des plans de mesures pour l’application de la présente loi dans
-l’ensemble des domaines d’activité de l’administration cantonale et adopte
-lesdits plans.
+l’ensemble des domaines d’activité de l’administration cantonale et adopte lesdits plans.
 3
 
 Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale coordonne les mesures d’intégration du canton. Il fait office
-d’interlocuteur des autorités fédérales, cantonales, des communes et des
-organisations privées. Il contrôle l’exécution des mesures d’intégration en
-collaboration, en particulier, avec la Direction de la police et des affaires
-militaires.
+sociale coordonne les mesures d’intégration du canton. Il fait office d’interlocuteur des autorités fédérales, cantonales, des communes et des organisations
+privées. Il contrôle l’exécution des mesures d’intégration en collaboration, en
+particulier, avec la Direction de la police et des affaires militaires.
 
 7 Dispositions finales
 Art. 25
 Modification d’un acte législatif
 1
-La loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de
-l’administration (loi d’organisation, LOCA)1) est modifiée comme suit:
+La loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation, LOCA)1) est modifiée comme suit:
 Art. 26
 Entrée en vigueur
 1
@@ -470,31 +409,31 @@ Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
 Berne, le 25 mars 2013
 
-1)
-
-RSB 152.01
-
 Au nom du Grand Conseil,
 la présidente: Rufer-Wüthrich
 la vice-chancelière: Aeschmann
 
-9
 ACE no 1245 du 22 octobre 2014:
 entrée en vigueur le 1er janvier 2015
 
-124.1
+1)
+
+RSB 152.01
+
+9
 
 124.1
-
-10
 
 Tableau des modifications par date de décision
 Décision
 25.03.2013
+09.09.2015
+09.09.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 25.03.2013
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -503,14 +442,20 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 22
+Art. 23
 
 première version
+abrogé
+titre modifié
 
 14-80
-
-11
+16-079
+16-079
 
 124.1
+
+10
 
 Tableau des modifications par disposition
 Elément
@@ -518,17 +463,26 @@ Elément
 Décision
 
 Texte législatif
+Art. 22
+Art. 23
 
 25.03.2013
+09.09.2015
+09.09.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 25.03.2013
+01.01.2017
+01.01.2017
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
+titre modifié
 
 14-80
+16-079
+16-079
