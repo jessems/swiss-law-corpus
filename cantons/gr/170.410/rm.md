@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49908/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49915/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.410
 
 Ordinaziun dal persunal (OP)
-dals 12-12-2006 (versiun dals 01-01-2015)
+dals 12-12-2006 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin la lescha davart la
 relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun
@@ -812,37 +812,26 @@ Sche l'accident sto vegnir attribuì ad ina greva culpa da la collavuratura u da
 collavuratur, decida il departament sin proposta dal UP davart ina reducziun dal
 salari.
 Art. 43
-Congedis durant la gravidanza e suenter la naschientscha
+Pajament dal salari durant la gravidanza *
 1
-La collavuratura sto annunziar a temp la retratga dal congedi da gravidanza e da
-maternitad pajà tenor l'artitgel 38 LP2) al post da servetsch per mauns dal UP, e quai
-cun ina conferma da la media u dal medi davart il termin da naschientscha probabel.
+En cas d'ina incapacitad da lavurar pervia d'ina gravidanza valan l'artitgel 38 e
+l'artitgel 39 alinea 3 frasa 2 confurm al senn. *
 2
-Sche la naschientscha na n'ha betg lieu il termin prognostitgà, na po il congedi da
-gravidanza che na vegn betg consumà en cas d'ina naschientscha tempriva betg
-vegnir retratg posteriuramain. Il temp che surpassa il congedi da gravidanza da duas
-emnas en cas d'ina naschientscha tardiva vegn pajà sco en cas da malsogna.
+…*
 3
-Per calcular la media dal salari tar in grad d'occupaziun che variescha è decisiv il
-salari retratg durant ils nov mais avant la naschientscha.
+…*
 4
-Il pajament dal salari durant il congedi da maternitad na vegn betg reducì per
-quella part che ha lieu en las vacanzas.
+…*
 5
-Sch'i na dat nagins motivs da manaschi gravants cunter quai, conceda il post da
-servetsch gist suenter il congedi da maternitad pajà in congedi betg pajà, sche la
-collavuratura dumonda quai e sch'i vegn cuntinuà cun la relaziun da lavur suenter la
-naschientscha.
+…*
 6
-La collavuratura po desdir la relaziun da lavur fin il pli tard diesch dis suenter la
-naschientscha per la fin dal congedi da maternitad.
+…*
+
 1)
-2)
 
 14
 
 CS 832.20
-DG 170.400
 
 170.410
 Art. 44
@@ -967,7 +956,7 @@ CS 831.40
 Art. 45
 Indemnisaziun da partenza
 1
-L'indemnisaziun da partenza tenor l'artitgel 40 LP2) vegn pajada, sch'ina
+L'indemnisaziun da partenza tenor l'artitgel 40 LP1) vegn pajada, sch'ina
 collavuratura u sch'in collavuratur:
 a)
 ha surpassà il 50avel onn da vegliadetgna tar l'extrada; e
@@ -1380,7 +1369,7 @@ salari durant ils ultims dus onns avant l'extrada.
 Sche la collavuratura u sch'il collavuratur ha in'assicuranza da pensiun, ma sche las
 premias ch'il chantun ha pajà en tut a la cassa da pensiun sutpassan l'indemnisaziun
 da partenza tenor l'alinea 2, vegn debitada la differenza.
-2)
+1)
 
 16
 
@@ -1416,18 +1405,18 @@ c)
 Sco salari brut valan tut las retratgas da salari cun excepziun dal 13avel salari
 mensil e dal supplement per onns da lavur tenor l'artitgel 42 alinea 2 LP1).
 Art. 47
-Cumpensaziun da dis da malsogna u d'accident durant las vacanzas
+Malsogna, gravidanza u accident durant las vacanzas *
 1
-Dis da vacanzas che vegnan restrenschids pervia da malsogna u pervia d'accident
-pon vegnir retratgs posteriuramain, sche questas restricziuns impedeschan l'intent da
-recreaziun da las vacanzas.
+Dis da vacanzas che vegnan restrenschids pervia da malsogna, pervia da
+gravidanza u pervia d'accident pon vegnir retratgs posteriuramain, sche questas
+restricziuns impedeschan l'intent da recreaziun da las vacanzas. *
 2
 La cumpensaziun sto vegnir fatga valair cun in attest da la media u dal medi che
 conferma l'incapacitad da lavurar a partir da l'emprim di.
 3
 Sche las vacanzas vegnan retratgas durant ina incapacitad da lavurar parziala per
-motivs da malsogna u d'accident, dumbran ellas cumplainamain. Exceptada da quai
-è la retratga da singuls dis da vacanzas.
+motivs da malsogna, da gravidanza u d'accident, quintan ellas cumplainamain.
+Exceptada da quai è la retratga da singuls dis da vacanzas. *
 4
 Questas disposiziuns na valan betg per persunas d'instrucziun da scolas
 chantunalas.
@@ -1437,10 +1426,12 @@ Reducziun da vacanzas pervia d'absenza da la lavur
 Sche las absenzas da la lavur pervia da malsogna, pervia d'accident, pervia da
 servetsch militar da promoziun, pervia da recruta u pervia da servetsch civil
 importan en in onn chalendar passa otg emnas, vegnan reducidas las vacanzas per in
-mez di, e quai per mintga emna entira che l'absenza dura pli ditg. Congedis pajads
-durant la gravidanza e suenter la naschientscha sco er congedis da recreaziun tenor
-l'artitgel 40 na tutgan betg tar questas disposiziuns.
-
+mez di, e quai per mintga emna entira che l'absenza dura pli ditg. *
+2
+Tar in congedi betg pajà ston las vacanzas vegnir reducidas a partir da la terza
+emna da l'absenza da la lavur tenor la medema regla sco en l'alinea 1. Sch'il chantun
+ha in interess dal congedi betg pajà, po vegnir fatga ina reducziun a partir da la
+novavla emna. Il post da servetsch decida suenter avair tadlà il UP.
 1)
 
 DG 170.400
@@ -1448,13 +1439,8 @@ DG 170.400
 17
 
 170.410
-2
-
-Tar in congedi betg pajà ston las vacanzas vegnir reducidas a partir da la terza
-emna da l'absenza da la lavur tenor la medema regla sco en l'alinea 1. Sch'il chantun
-ha in interess dal congedi betg pajà, po vegnir fatga ina reducziun a partir da la
-novavla emna. Il post da servetsch decida suenter avair tadlà il UP.
 3
+
 Tar autras absenzas da la lavur na vegnan las vacanzas per regla betg reducidas.
 Davart excepziuns decida il post da servetsch suenter avair tadlà il UP.
 4
@@ -1502,16 +1488,21 @@ Il congedi po vegnir repartì sin maximalmain tschintg onns.
 3
 A persunas d'instrucziun po il congedi pajà vegnir concedì er en furma d'ina
 reducziun dal dumber da lecziuns obligatoricas.
-
-18
-
-170.410
 Art. 52
 Transfurmaziun dal congedi per onns da lavur en in supplement
 1
 Per calcular il supplement tenor l'artitgel 42 alinea 2 LP1) è per regla decisiv il
 salari dal mais da pajament.
+
+1)
+
+18
+
+DG 170.400
+
+170.410
 2
+
 Il supplement a collavuraturas ed a collavuraturs cun in grad d'occupaziun variabel
 sa drizza per regla tenor la media dal salari ch'è vegnì retratg per mais durant ils dus
 onns avant il mais da pajament.
@@ -1532,6 +1523,37 @@ lavur, maximalmain 200 francs suenter 10 onns da lavur e maximalmain 400 francs
 suenter 15 onns da lavur.
 3
 En cas spezials pon ils departaments auzar adequatamain questas tariffas.
+Art. 54a *
+Congedi da maternitad
+1
+La collavuratura sto annunziar uschè baud sco pussaivel la retratga dal congedi da
+maternitad al post da servetsch per mauns dal UP, e quai cun ina conferma da la
+media u dal medi davart il termin da naschientscha probabel.
+2
+Il congedi da maternitad cumenza il di da la naschientscha:
+a)
+sche l'uffant nascha ed è abel da viver; u
+b)
+sche la gravidanza ha durà almain 23 emnas.
+3
+Il congedi da maternitad vegn suspendì sin dumonda, sch'i vegn cumprovà cun in
+attest da la media u dal medi che l'uffant sto star curt suenter la naschientscha almain
+trais emnas a l'ospital. Il congedi da maternitad cumenza, cur che l'uffant turna tar la
+mamma u cur ch'el mora. Durant la suspensiun vegn pajà il salari cumplain.
+4
+Per calcular il salari en cas d'in grad d'occupaziun che variescha è decisiv il salari
+retratg en media durant ils dudesch mais avant la naschientscha.
+5
+Sch'i na dat nagins motivs da manaschi gravants cunter quai, conceda il post da
+servetsch – sin dumonda – in congedi betg pajà gist suenter il congedi da maternitad
+pajà.
+6
+La collavuratura po desdir la relaziun da lavur fin il pli tard diesch dis suenter la
+naschientscha per la fin dal congedi da maternitad.
+
+19
+
+170.410
 Art. 55
 Congedis betg pajads
 1
@@ -1548,7 +1570,7 @@ contribuziuns da las patrunas e dals patruns sco er las contribuziuns da las lav
 e dals lavurants.
 3
 Congedis betg pajads da passa sis mais na vegnan betg quintads per fixar il congedi
-per onns da lavur tenor l'artitgel 42 LP2).
+per onns da lavur tenor l'artitgel 42 LP1).
 Art. 56
 Congedis curts
 1
@@ -1558,19 +1580,8 @@ a)
 trais dis per lur nozzas;
 b)
 in di per las nozzas d'agens uffants, d'agens fragliuns e dals agens geniturs;
-1)
-2)
-
-DG 170.400
-DG 170.400
-
-19
-
-170.410
-c)
+c) * tschintg dis per la naschientscha d'agens uffants u per l'adopziun;
 d)
-
-trais dis per la naschientscha d'agens uffants u per l'adopziun;
 trais dis tar la mort da la conjugala u dal conjugal, d'agens uffants, dals agens
 geniturs u d'agens fragliuns;
 e)
@@ -1591,11 +1602,22 @@ c)
 maximalmain trais dis per midadas da domicil ch'èn vegnidas ordinadas
 uffizialmain;
 d)
-maximalmain dus dis en chaussas publicas cun resalva da l'artitgel 57 LP1) e
+maximalmain dus dis en chaussas publicas cun resalva da l'artitgel 57 LP2) e
 da l'artitgel 61. Il dretg dal congedi pajà per visitas e per citaziuns davant
 autoritads exista mo, sche questas visitas e sche questas citaziuns èn en
 l'interess public;
+
+1)
+2)
+
+20
+
+DG 170.400
+DG 170.400
+
+170.410
 e)
+
 maximalmain tschintg dis per la scolaziun da manadra u da manader da G+S,
 per la scolaziun tar las tiraduras giuvnas e tar ils tiradurs giuvens sco er per la
 scolaziun tar autras organisaziuns da giuvenils. Per sa participar sco manadra
@@ -1618,24 +1640,14 @@ j) * totalmain in mez di per tschertgar ina plazza suenter la desditga da la pla
 da lavur;
 k) * il temp ch'i dovra per tezzar u per pumpar giu il latg durant l'emprim onn da
 vita dals agens uffants, maximalmain dentant il temp tenor l'artitgel 60 alinea
-2 da l'ordinaziun federala 1 tar la lescha da lavur 2).
+2 da l'ordinaziun federala 1 tar la lescha da lavur 1).
 3
 Las disposiziuns tenor ils alineas 1 e 2 valan confurm al senn er per collavuraturas
 e per collavuraturs en partenadi registrà sco er per collavuraturas e per collavuraturs
 che vivan facticamain en ina communitad da vita.
 4
 …*
-1)
-2)
-
-20
-
-DG 170.400
-CS 822.111
-
-170.410
 5
-
 Sche la collavuratura u sch'il collavuratur sto preparar la sepultura tar mortoris u
 sch'il viadi a la sepultura dovra in temp pli lung, importa la durada dal congedi
 maximalmain trais dis.
@@ -1649,7 +1661,25 @@ Il chantun prenda mesiras adattadas per la prevenziun da la sanadad e per la
 protecziun da las collavuraturas e dals collavuraturs cunter mulestas psichicas e
 fisicas a la plazza da lavur, cunzunt cunter mulestas sexualas, cunter il mobing e
 cunter la discriminaziun.
+1bis
+Durant las emprimas otg emnas suenter la naschientscha vala in scumond
+d'occupaziun absolut. Durant las segundas otg emnas suenter la naschientscha po la
+collavuratura vegnir occupada – cun ses consentiment – cun lavurs ch'èn
+temporalmain, corporalmain u autramain pauc grevas, premess ch'igl existia in
+basegn urgent. Il salari che resulta qua tras pro rata temporis na dastga betg
+surpassar l'import tenor l'artitgel 34d alinea 1 da l'ordinaziun davart l'assicuranza per
+vegls e survivents2). La collavuratura po revocar da tut temp ses consentiment. *
+1)
+2)
+
+CS 822.111
+CS 831.101
+
+21
+
+170.410
 2
+
 Cun in manaschament da reabilitaziun vegn prendì en mira da mantegnair la
 capacitad da lavurar da las persunas malsaunas u da las persunas che han gì in
 accident sco er da reintegrar questas persunas cun success.
@@ -1660,7 +1690,7 @@ Art. 57a *
 Surpigliada dals custs per in'assistenza giuridica
 1
 Il departament decida davart la surpigliada dals custs per in'assistenza giuridica
-tenor l'artitgel 47 LP2).
+tenor l'artitgel 47 LP3).
 
 4. Obligaziuns da las collavuraturas e dals collavuraturs
 Art. 58
@@ -1679,14 +1709,6 @@ Indrizs da lavur dastgan vegnir utilisads per chaussas privatas mo en cas
 indispensabels. Las taxas per discurs da telefon privats sco er l'utilisaziun privata
 d'indrizs da lavur sco l'internet ed apparats da copiar ston vegnir indemnisads al
 chantun tenor las directivas entaifer l'administraziun.
-
-2)
-
-DG 170.400
-
-21
-
-170.410
 Art. 60
 
 Obligaziun dal secret professiunal ed ediziun d'actas, cooperaziun a
@@ -1706,51 +1728,219 @@ u sco expert basegni l'autorisaziun dal departament, sch'ina liberaziun dal secr
 d'uffizi è necessaria. L'obligaziun d'autorisaziun vala er suenter la finiziun da la
 relaziun da lavur.
 
-5. Differentas disposiziuns
-Art. 61
-Uffizis accessorics publics ed occupaziuns accessoricas publicas
-1
-La dumonda per la permissiun d'uffizis accessorics e d'occupaziuns accessoricas
-sto da princip vegnir inoltrada al departament sin la via uffiziala, e quai avant
-l'entrada en uffizi. Sch'igl han lieu nominaziuns, sto – sche pussaivel – vegnir
-dumandada l'emprim ina permissiun provisorica.
-2
-A l'obligaziun da dumandar ina permissiun en il senn da l'artitgel 57 alinea 2 litera
-a LP1) èn suttamess cunzunt:
-a)
-tut las activitads che han lieu dal tuttafatg u per part durant il temp da lavur
-ordinari;
-b)
-tut las activitads che pon chaschunar collisiuns d'interess;
-c)
-l'execuziun d'uffizis publics, cun excepziun d'uffizis cun ina pitschna
-pretensiun;
-d)
-presidis en organisaziuns regiunalas, chantunalas u svizras impurtantas;
-e)
-activitads en suprastanzas d'organisaziuns d'impurtanza naziunala;
-f)
-mandats en cussegls d'administraziun;
-g)
-activitads d'instrucziun en uffizi accessoric cun passa quatter lecziuns per
-emna;
-h)
-occupaziuns accessoricas pajadas, en las qualas vegn impundì ordaifer la lavur
-mintga emna passa diesch uras.
-3
-Sch'i vegnan exequids plirs uffizis accessorics u pliras occupaziuns accessoricas
-che n'èn sulets betg suttamess a l'obligaziun da dumandar ina permissiun, sto il UP
-examinar quai.
-4
-Davart la concessiun d'in congedi pajà e davart la consegna d'eventualas taxas ed
-indemnisaziuns decida il departament cun resguardar l'urden da basa da la regenza.
-1)
+3)
 
 22
 
 DG 170.400
 
 170.410
+5. Differentas disposiziuns
+Art. 60a *
+
+Elavuraziun da datas
+1. gestiun e cuntegns da dossiers dal persunal e d'actas persunalas
+1
+Per mintga relaziun da lavur maina il UP centralmain in dossier dal persunal en
+furma electronica ed in dossier dal persunal sin palpiri.
+2
+En ils dossiers electronics dal persunal vegnan mess en spezial documents ch'èn
+vegnids emess en connex cun:
+a)
+annunzias;
+b)
+conclusiuns e midadas da contracts;
+c)
+il salari ed assicuranzas;
+d)
+attestats da lavur;
+e)
+activitads accessoricas;
+f)
+scolaziuns e furmaziuns supplementaras;
+g)
+qualificaziuns persunalas e professiunalas cun resalva da l'alinea 6;
+h)
+cuntraversas, mesiras, proceduras e decisiuns concernent il dretg da persunal e
+da surveglianza;
+i)
+extradas e midadas da plazzas.
+3
+En ils dossiers dal persunal sin palpiri vegnan messas ultra da quai las versiuns
+originalas dals suandants documents:
+a)
+contracts da lavur;
+b)
+cunvegnas da furmaziun supplementara;
+c)
+contracts d'emprest;
+d)
+desditgas da collavuraturas e collavuraturs;
+e)
+contracts d'annullaziun;
+f)
+disposiziuns e decisiuns concernent il dretg da persunal e da surveglianza.
+4
+Betg mess en ils dossiers centrals dal persunal na vegnan documents che resultan
+en il rom da la furmaziun da la voluntad en vista a decisiuns che ston vegnir
+prendidas actualmain u previsiblamain concernent il dretg da persunal, sco propostas
+e notizias internas, sbozs interns sco er cunrapports, correspundenzas e documents
+da retschertgas internas u externas.
+5
+Per lur collavuraturas e collavuraturs dastgan ils posts da servetsch tegnair en salv
+copias d'actas e da documents tenor ils alineas 2 e 3 sco er da documents tenor
+l'alinea 4.
+6
+Ils posts da servetsch tegnan en salv ils giudicaments da las collavuraturas e dals
+collavuraturs tenor l'artitgel 67 en la versiun originala u surdattan quests
+giudicaments al UP per metter en il dossier electronic dal persunal.
+Art. 60b *
+2. termins per tegnair en salv e per destruir datas persunalas
+1
+Las datas d'anteriuras collavuraturas e d'anteriurs collavuraturs vegnan tegnidas en
+salv durant maximalmain diesch onns suenter l'extrada e lura destruidas.
+
+23
+
+170.410
+2
+
+Resalvads restan:
+a)
+obligaziuns da conservaziun legalas, en spezial sin basa da la lescha davart la
+gestiun da documents e l'archivaziun e sin basa da l'ordinaziun respectiva;
+b)
+cas, nua ch'ina dispita smanatschanta u pendenta concernent il dretg da
+persunal pretenda da tegnair en salv pli ditg las datas.
+3
+Las datas da persunas ch'èn s'annunziadas senza success per ina plazza, ston vegnir
+dadas enavos u vegnir destruidas. Cun il consentiment da la persuna pertutgada pon
+sias datas vegnir tegnidas en salv durant maximalmain sis mais en il pool
+d'annunzias dal UP u er pli ditg en las glistas da spetga permanentas dals posts da
+servetsch.
+4
+Per annunzias spontanas u per annunzias a bun gartetg vala l'alinea 3 confurm al
+senn.
+Art. 60c *
+3. responsabladads
+1
+Ils posts da servetsch èn responsabels che las actas ed ils documents che ston
+vegnir mess en ils dossiers centrals dal persunal stettian a disposiziun al UP.
+2
+Il UP è responsabel ch'ils sistems electronics d'infurmaziun dal persunal ed ils
+dossiers electronics dal persunal, ch'el maina, sco er ils dretgs d'access e
+d'elavuraziun vegnian endrizzads e manads a norma da las prescripziuns dal dretg
+davart la protecziun da datas, en spezial da la lescha chantunala davart la protecziun
+da datas e da l'ordinaziun davart l'applicaziun da l'informatica en l'administraziun
+chantunala dal Grischun.
+3
+Las instanzas participadas èn responsablas cuminaivlamain che las pretensiuns dal
+dretg davart la protecziun da datas vegnian ademplidas entaifer in termin adequat,
+suenter ch'ellas èn vegnidas fatgas valair.
+4
+Tgi ch'elavura datas da collavuraturas e collavuraturs, sto resguardar las
+prescripziuns generalas dal dretg davart la protecziun da datas, en spezial la lescha
+chantunala davart la protecziun da datas e l'ordinaziun davart l'applicaziun da
+l'informatica en l'administraziun chantunala dal Grischun.
+Art. 61
+
+Uffizis accessorics publics ed occupaziuns accessoricas
+1. obligaziun e procedura d'annunzia *
+1
+Uffizis accessorics publics ed occupaziuns accessoricas ston vegnir annunziads al
+post da servetsch sche pussaivel avant la candidatura, la nominaziun, la surpigliada u
+l'execuziun. *
+2
+Exceptadas da l'obligaziun d'annunzia èn occupaziuns accessoricas, nua che
+conflicts d'interess èn exclus mintgamai per sasezs sco er tuts ensemen cun la
+posiziun da servetsch e cun la liquidaziun da las incumbensas da las collavuraturas e
+dals collavuraturs. Sco talas vegnan en dumonda particularmain occupaziuns
+accessoricas en uniuns da temp liber. En cas da dubi ston occupaziuns accessoricas
+vegnir annunziadas. *
+a) * …
+24
+
+170.410
+b) * …
+c) * …
+d) * …
+e) * …
+f) * …
+g) * …
+h) * …
+3
+…*
+4
+…*
+Art. 61a *
+2. obligaziun e procedura da permissiun
+1
+Ina permissiun è necessaria per surpigliar ed exequir:
+a)
+uffizis publics;
+b)
+mandats en cussegls da fundaziun e d'administraziun ed en funcziuns
+cumparegliablas;
+c)
+activitads, per las qualas i sto vegnir impundì dapli che diesch uras per emna,
+en spezial per collavuraturas e collavuraturs cun in pensum cumplain;
+d)
+activitads che premettan in congedi per pudair vegnir exequidas, en spezial
+per collavuraturas e collavuraturs cun in pensum cumplain;
+e)
+activitads, nua che conflicts cun interess considerabels dal chantun n'èn betg
+exclus.
+2
+En vista ad ina candidatura u ad ina nominaziun po vegnir pretendida dal
+departament ina decisiun provisorica davart l'obligaziun d'avair permissiun e davart
+la concessiun da la permissiun.
+3
+Sch'i vegnan exequids plirs uffizis accessorics publics u pliras occupaziuns
+accessoricas, che n'èn sulets betg suttamess a l'obligaziun da permissiun, u sch'i dat
+dubis areguard l'obligaziun d'avair ina permissiun, sto il UP examinar quai.
+4
+Sch'ina permissiun è necessaria, consultescha il post da servetsch la collavuratura u
+il collavuratur e trametta lura vinavant al departament sias annunzias tenor
+l'artitgel 61 sco dumonda da survegnir ina permissiun. La collavuratura u il
+collavuratur ed il post da servetsch pon far propostas motivadas.
+5
+Ina permissiun po vegnir concedida per ina durada limitada u sut tschertas
+cundiziuns.
+Art. 61b *
+
+3. congedi pajà, indemnisaziuns da terzas persunas en cas d'ina
+delegaziun da servetsch
+1
+Per exequir in uffizi accessoric public u in'occupaziun accessorica vegnan
+concedids – resguardond las circumstanzas concretas – en spezial ils suandants
+congedis pajads per onn chalendar:
+a)
+fin a tschintg dis:
+1.
+per in presidi en in cussegl communal, en in cussegl da burgais, en in
+cussegl da scola u en in cussegl parochial,
+25
+
+170.410
+2.
+
+per l'activitad en la suprastanza d'ina organisaziun naziunala dals secturs
+professiun, cultura u sport;
+b)
+fin a trais dis:
+1.
+per far part d'in cussegl communal, d'in cussegl da burgais, d'in cussegl
+da scola u d'in cussegl parochial respectivamain d'ina cumissiun
+communala u regiunala,
+2.
+per l'activitad sco derschadra u derschader d'ina dretgira regiunala u en
+funcziuns cumparegliablas.
+2
+Sche collavuraturas e collavuraturs en il senn da l'artitgel 57 alinea 5 LP vegnan
+delegads en in'autoritad, en ina cumissiun u en in'autra instituziun respectivamain en
+in auter gremi en il rom da lur relaziun da lavur, survegn il chantun las
+indemnisaziuns che terzas varts pajan per l'activitad en questa instituziun
+respectivamain en quest gremi.
 Art. 62
 
 Promoziun e svilup dal persunal
@@ -1785,6 +1975,14 @@ l'artitgel 65 alinea 1 importan passa 8000 francs, decida il post da servetsch s
 avair tadlà il UP. En quests cas sto la regulaziun davart la scolaziun e davart la
 furmaziun supplementara vegnir fixada en scrit cun la collavuratura u cun il
 collavuratur.
+
+1)
+
+26
+
+DG 170.400
+
+170.410
 Art. 64
 3. surpigliada dals custs
 1
@@ -1807,13 +2005,6 @@ grad d'interess 3: la scolaziun u la furmaziun supplementara è per gronda part
 u exclusivamain en l'interess da la collavuratura u dal collavuratur.
 4
 La surpigliada dals custs vegn per regla calculada tenor il suandant schema:
-1)
-
-DG 170.400
-
-23
-
-170.410
 grad d'interess
 
 custs da curs e spesas
@@ -1860,7 +2051,12 @@ termin da dus onns sa reducescha l'import che sto vegnir rembursà per 1/24.
 Il termin da dus onns tenor l'alinea 2 po vegnir prolungà en cas che la scolaziun u
 che la furmaziun supplementara ha chaschunà gronds custs ubain vegnir scursanì en
 il cas excepziunal.
+
+27
+
+170.410
 4
+
 Il chantun po pretender enavos ils custs ch'èn gia vegnids pajads e che resultan anc,
 sche la collavuratura u sch'il collavuratur na cumenza betg cun la scolaziun u cun la
 furmaziun supplementara, sch'ella u sch'el interrumpa definitivamain tala ubain
@@ -1881,10 +2077,6 @@ Sche la scolaziun u sche la furmaziun supplementara ha lieu durant il temp liber
 sch'ella è voluntara e sch'igl èn avant maun motivs plausibels, po il post da servetsch
 – suenter avair tadlà il UP – la metter a quint excepziunalmain per part u dal
 tuttafatg sco temp da lavur.
-
-24
-
-170.410
 Art. 67
 Giudicament da las collavuraturas e dals collavuraturs
 1
@@ -1906,6 +2098,10 @@ Disposiziuns transitoricas
 Per fixar la salarisaziun individuala per l'onn 2007 valan las disposiziuns da las
 disposiziuns executivas tar l'ordinaziun dal persunal ch'èn vegnidas abolidas tras
 questa ordinaziun, cunzunt ils artitgels 12 e 17.
+
+28
+
+170.410
 Art. 70
 Aboliziun dal dretg vertent, entrada en vigur
 1
@@ -1923,7 +2119,7 @@ L'artitgel 16 alineas 2 e 3 sco er l'artitgel 42 alinea 1 terza frasa entran en 
 messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
 DG 170.400
 
-25
+29
 
 170.410
 
@@ -2022,7 +2218,7 @@ Entrada en vigur
 
 01-01-2015
 
-26
+30
 
 Element
 relasch
@@ -2042,11 +2238,11 @@ Art. 44 al. 1
 Art. 44 al. 1, tabella,
 "18–19"
 Art. 44 al. 1, tabella,
-"18–19" / "contribuziun
-totala pertschient"
-Art. 44 al. 1, tabella,
 "contribuziun totala
 pertschient"
+Art. 44 al. 1, tabella,
+"18–19" / "contribuziun
+totala pertschient"
 Art. 44 al. 1, tabella,
 "collavuraturas
 e collavuraturs
@@ -2111,11 +2307,11 @@ Publicaziun en la CUL
 2014-027
 2014-027
 
-midada
+nova denominaziun
 
 2014-027
 
-nova denominaziun
+midada
 
 2014-027
 
@@ -2250,11 +2446,29 @@ Entrada en vigur
 11-11-2014
 11-11-2014
 11-11-2014
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
 
 01-01-2015
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 Art. 44 al. 1, tabella,
@@ -2318,6 +2532,15 @@ Art. 56 al. 2
 Art. 56 al. 2, j)
 Art. 56 al. 2, k)
 Art. 56 al. 4
+Art. 43
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 43 al. 3
+Art. 43 al. 4
+Art. 43 al. 5
+Art. 43 al. 6
+Art. 47
+Art. 47 al. 1
 
 Modificaziun
 midada
@@ -2397,13 +2620,159 @@ midada
 midada
 integraziun
 aboliziun
+midada dal titel
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada dal titel
+midada
 
 2014-027
 2014-027
 2014-027
 2014-027
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 
-27
+31
+
+170.410
+Conclus
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+
+32
+
+Entrada en vigur
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+
+Element
+Art. 47 al. 3
+Art. 48 al. 1
+Art. 54a
+Art. 56 al. 1, c)
+Art. 57 al. 1bis
+Art. 60a
+Art. 60b
+Art. 60c
+Art. 61
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 61 al. 2, a)
+Art. 61 al. 2, b)
+Art. 61 al. 2, c)
+Art. 61 al. 2, d)
+Art. 61 al. 2, e)
+Art. 61 al. 2, f)
+Art. 61 al. 2, g)
+Art. 61 al. 2, h)
+Art. 61 al. 3
+Art. 61 al. 4
+Art. 61a
+Art. 61b
+
+Modificaziun
+midada
+midada
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+integraziun
+integraziun
+
+Publicaziun en la CUL
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 
 170.410
 
@@ -2419,6 +2788,13 @@ Art. 13 al. 6
 Art. 16 al. 2
 Art. 18 al. 2
 Art. 42 al. 1
+Art. 43
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 43 al. 3
+Art. 43 al. 4
+Art. 43 al. 5
+Art. 43 al. 6
 Art. 44 al. 1
 Art. 44 al. 1, tabella,
 "18–19"
@@ -2465,16 +2841,6 @@ Art. 44 al. 1, tabella,
 Art. 44 al. 1, tabella,
 "30–34" / "contribuziun
 totala pertschient"
-Art. 44 al. 1, tabella,
-"30–34" /
-"collavuraturas
-e collavuraturs
-pertschient"
-Art. 44 al. 1, tabella,
-"30–34" / "chantun
-pertschient"
-
-28
 
 Conclus
 12-12-2006
@@ -2487,6 +2853,13 @@ Conclus
 12-12-2006
 28-10-2008
 12-12-2006
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
 11-11-2014
 11-11-2014
 
@@ -2501,6 +2874,13 @@ Entrada en vigur
 01-01-2008
 01-01-2009
 01-01-2008
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2015
 01-01-2015
 
@@ -2515,10 +2895,24 @@ integraziun
 midada
 midada
 midada
+midada dal titel
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 midada
 nova denominaziun
 
 Publicaziun en la CUL
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 2014-027
 2014-027
 
@@ -2634,24 +3028,18 @@ midada
 
 2014-027
 
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
+33
 
 170.410
 Element
+Art. 44 al. 1, tabella,
+"30–34" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"30–34" / "chantun
+pertschient"
 Art. 44 al. 1, tabella,
 "35–39"
 Art. 44 al. 1, tabella,
@@ -2708,11 +3096,14 @@ Art. 44 al. 1, tabella, "55
 e dapli"
 Art. 44a
 Art. 44b
-Art. 56 al. 2
-Art. 56 al. 2, j)
-Art. 56 al. 2, k)
-Art. 56 al. 4
-Art. 57a
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 3
+Art. 48 al. 1
+Art. 54a
+Art. 56 al. 1, c)
+
+34
 
 Conclus
 11-11-2014
@@ -2721,9 +3112,25 @@ Entrada en vigur
 01-01-2015
 
 Modificaziun
-nova denominaziun
+midada
 
 Publicaziun en la CUL
+2014-027
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+11-11-2014
+
+01-01-2015
+
+nova denominaziun
+
 2014-027
 
 11-11-2014
@@ -2856,32 +3263,166 @@ integraziun
 
 08-03-2011
 11-08-2009
-11-11-2014
-11-11-2014
-11-11-2014
-11-11-2014
-28-10-2008
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
 
 01-01-2011
 01-09-2009
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2009
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 revisiun totala
 integraziun
+midada dal titel
+midada
+midada
+midada
+integraziun
+midada
+
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+
+170.410
+Element
+Art. 56 al. 2
+Art. 56 al. 2, j)
+Art. 56 al. 2, k)
+Art. 56 al. 4
+Art. 57 al. 1bis
+Art. 57a
+Art. 60a
+Art. 60b
+Art. 60c
+Art. 61
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 61 al. 2, a)
+Art. 61 al. 2, b)
+Art. 61 al. 2, c)
+Art. 61 al. 2, d)
+Art. 61 al. 2, e)
+Art. 61 al. 2, f)
+Art. 61 al. 2, g)
+Art. 61 al. 2, h)
+Art. 61 al. 3
+Art. 61 al. 4
+Art. 61a
+Art. 61b
+
+Conclus
+11-11-2014
+11-11-2014
+11-11-2014
+11-11-2014
+20-12-2016
+28-10-2008
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+
+Entrada en vigur
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2017
+01-01-2009
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+
+Modificaziun
 midada
 midada
 integraziun
 aboliziun
 integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+integraziun
+integraziun
 
+Publicaziun en la CUL
 2014-027
 2014-027
 2014-027
 2014-027
--
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 
-29
+35
