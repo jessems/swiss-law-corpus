@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06"
 title: "Loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/179673/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/199847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31845"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ K 1 06
 
 Tableau historique
 du 26 juin 2008
-(Entrée en vigueur : 1 er février 2010)
+(Entrée en vigueur : 1er février 2010)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi sur la santé, du 7 avril 2006,
@@ -35,12 +35,13 @@ personnes et de gestion des ressources.
 Art. 3 Maintien à domicile
 Par maintien à domicile on entend toutes les prestations médicales et/ou sociales, d'aide, de soins et d'accompagnement, qui s'adressent à des personnes dont l'état de santé et/ou de
 dépendance ne nécessite pas un placement de longue durée ou une hospitalisation.
-Art. 4 Rôle de l'Etat et des communes
-1 L'Etat assure la mise en œuvre de la présente loi, en coordination avec les communes.
-2 Il les associe à la planification des locaux qu'elles seront chargées de mettre à la disposition de l'aide à domicile moyennant l'octroi de subventions tenant compte de leur capacité
-financière.
-3 Les communes favorisent le maintien à domicile par toute mesure utile adoptée en concertation avec l'Etat.
-4 En fonction des besoins, elles développent des actions visant à renforcer les réseaux familiaux et associatifs.
+Art. 4 (4) Rôle de l'Etat et des communes
+1 Conformément à l'article 4, alinéa 1, de la loi sur la répartition des tâches entre les communes et le canton (1 er train), du 18 mars 2016, la politique de maintien à domicile est une
+tâche conjointe des communes et du canton.
+2 Les communes sont exclusivement compétentes pour les tâches de proximité, telles que définies à l'article 4, alinéa 2, de la loi sur la répartition des tâches entre les communes et le
+canton (1 er train), du 18 mars 2016.
+3 Le canton est exclusivement compétent pour les tâches définies à l'article 4, alinéas 4 à 8, de la loi sur la répartition des tâches entre les communes et le canton (1 er train), du 18
+mars 2016.
 
 Titre II Réseau de soins
 Art. 5 Missions
@@ -90,11 +91,11 @@ Art. 11 Fonctionnement de la commission
 1 La commission est présidée par le département chargé de la santé.
 2 Elle se réunit aussi souvent que l'intérêt du réseau de soins l'exige, mais au minimum 6 fois par an.
 3 Elle est composée des partenaires du réseau de soins (directions et professionnels). Sa composition fait l'objet d'un arrêté du Conseil d'Etat. Le nombre maximum de ses membres
+
 est de 13.
 4 Le Conseil d’Etat fixe par règlement les modalités de fonctionnement de la commission et du groupe d'experts désigné par celle-ci.
 Art. 12 Communication
 1 Afin de favoriser l'orientation et le suivi adéquats des bénéficiaires dans le cadre du réseau de soins, la communication de données personnelles, y compris par voie électronique, est
-
 autorisée, avec le consentement du bénéficiaire, entre les différents partenaires publics et/ou privés lorsqu'elles sont nécessaires à l'accomplissement des tâches prévues par la
 présente loi.
 2 L'institution compétente en matière d'orientation peut obtenir, y compris par voie électronique, d'autres institutions publiques ou privées les données personnelles nécessaires à
@@ -130,11 +131,19 @@ Art. 17 Définition
 Les organisations d'aide et de soins à domicile sont des institutions de santé au sens de la loi sur la santé, du 7 avril 2006.
 Art. 18 Prestations
 1 Les organisations d'aide et de soins à domicile dispensent les prestations suivantes :
-a) les mesures diagnostiques et thérapeutiques décidées par le médecin traitant;
-b) les soins effectués sur prescription médicale, d'ordre curatif, palliatif, d'éducation à la santé et de prévention des maladies et accidents;
-c) l'aide, qui inclut les tâches d'économie domestique, la suppléance parentale, l'alimentation, la sécurité à domicile et le maintien du lien social;
-d) l'accompagnement, notamment social, des bénéficiaires, et un appui administratif.
+a) les prestations prévues à l’article 7 de l’ordonnance du DFI sur les prestations dans l’assurance obligatoire des soins en cas de maladie, du 29 septembre 1995 (ci-après :
+l’ordonnance fédérale), à savoir :
+1° l’évaluation, les conseils et la coordination,
+2° les examens et les traitements,
+3° les soins de base;
+b) les prestations d’ergothérapie prévues à l’article 6 de l’ordonnance fédérale;
+c) les prestations d’aide, comprenant notamment la suppléance parentale, l'alimentation, la sécurité à domicile et le maintien du lien social;
+d) les prestations d’aide au ménage, incluant notamment les tâches d’économie domestique, pour autant que les besoins requis aient fait l’objet d’une évaluation;
+e) les prestations d'accompagnement, notamment social, des bénéficiaires, et un appui administratif;
+f) les prestations et mesures de soutien et d'accompagnement aux proches aidants. (4)
 2 Le Conseil d'Etat fixe par règlement la liste des prestations d’aide fournies par les organisations d’aide et de soins à domicile.
+3 Conformément à l’article 4, alinéa 3, de la loi sur la répartition des tâches entre les communes et le canton (1 er train), du 18 mars 2016, les organisations d’aide et de soins à domicile
+peuvent en outre dispenser des tâches de proximité relevant de la compétence exclusive des communes sur délégation de ces dernières.(4)
 
 Chapitre III Structures intermédiaires
 Art. 19 Définition
@@ -164,6 +173,7 @@ c) sont autorisées en qualité de professionnels de la santé ou d'institution 
 d) appliquent les tarifs des prestations de maintien à domicile approuvés ou fixés par le Conseil d'Etat; (2)
 e) poursuivent une politique salariale conforme aux conventions collectives, ou, à défaut, répondent aux normes appliquées dans le canton aux professions concernées;
 f) consacrent une part prépondérante de leur activité au maintien à domicile;
+
 g) suivent ou offrent à leur personnel une formation continue et permanente adéquate. (2)
 Art. 23(2) Aides et indemnités financières
 Des indemnités ou des aides financières peuvent être accordées par l'Etat aux organisations d'aide et de soins à domicile, aux infirmières et infirmiers pratiquant à titre indépendant,
@@ -177,7 +187,6 @@ Art. 25 Evaluation
 2 Le Conseil d’Etat décide si une évaluation ultérieure est nécessaire.
 3 Le Conseil d'Etat remet au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 Art. 26 Clause abrogatoire
-
 Les lois suivantes sont abrogées :
 a) la loi sur l'aide à domicile, du 16 février 1992;
 b) la loi sur les centres d'action sociale et de santé, du 21 septembre 2001.
@@ -210,11 +219,14 @@ Entrée en vigueur
 08.02.2011
 
 18.03.2011
+18.03.2016
 
 01.01.2012
+01.01.2017
 
 Modifications :
 1. n. : 28/2
 2. n. : (d. : 14/b-c >> 14/c-d) 14/b;
 n.t. : 22 phr. 1, 22/c, 22/d, 22/g, 23
 3. n.t. : 12/2, 16/c
+4. n. : 18/3; n.t. : 4, 18/1
