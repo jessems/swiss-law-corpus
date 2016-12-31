@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20110601-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 680
 
 (Alkoholgesetz)
-vom 21. Juni 1932 (Stand am 1. Juni 2011)
+vom 21. Juni 1932 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 32bis der Bundesverfassung1,2
@@ -165,8 +165,7 @@ Rückstände und Abfälle, Enzianwurzeln, Beerenfrüchte und
 
 b.
 
-für Lohnbrennereien, d. h. feststehende oder fahrbare Brennereien, die für Dritte gegen Lohn die in Artikel 3 Absatz 3
-genannten Rohstoffe brennen.
+für Lohnbrennereien, d. h. feststehende oder fahrbare Brennereien, die für Dritte gegen Lohn die in Artikel 3 Absatz 3 genannten Rohstoffe brennen.
 
 4 Unter den vom Bundesrat aufzustellenden Bedingungen können für
 
@@ -226,11 +225,9 @@ b. Verfahren
 1 Die Konzessionen werden auf Gesuch hin durch die Eidgenössische
 
 Alkoholverwaltung erteilt und erneuert. Sie sind gebührenfrei.
-2 Über
+2 Über die Erteilung und Erneuerung der Konzession wird eine Ur-
 
-die Erteilung und Erneuerung der Konzession wird eine
-Urkunde ausgestellt.
-
+kunde ausgestellt.
 3 Werden Konzessionsbedingungen nicht eingehalten oder fällt eine
 
 Voraussetzung der Konzessionserteilung weg, so kann die Eidgenössische Alkoholverwaltung die Konzession nach Anhörung des Inhabers
@@ -348,8 +345,7 @@ festgesetzt werden.19
 3 Die Preise für gebrannte Wasser, welche die Eidgenössische Alko-
 
 holverwaltung zur Marktentlastung übernimmt, werden nach der
-Menge gestaffelt festgesetzt. Sie müssen tiefer sein als die nach
-Absatz 2 festgesetzten Preise.20
+Menge gestaffelt festgesetzt. Sie müssen tiefer sein als die nach Absatz 2 festgesetzten Preise.20
 4–5 …21
 6 Der den Industriebrennereien und Alkoholfabriken zu bezahlende
 
@@ -390,8 +386,7 @@ a. Spezialitätenbrennerei22
 1 Das
 
 Brennrecht der Spezialitätenbrennereien ist weder nach der
-Menge der Erzeugnisse, noch nach der Herkunft der Rohstoffe
-beschränkt.
+Menge der Erzeugnisse, noch nach der Herkunft der Rohstoffe beschränkt.
 
 2 Die
 
@@ -1108,11 +1103,9 @@ Art. 40a72
 1 Die Bewilligung wird für ein Kalenderjahr gegen Vorauszahlung
 
 einer Gebühr von 300 Franken erteilt.
-2 Unterhält
+2 Unterhält der Bewilligungsinhaber mehrere Abgabestellen für ge-
 
-der Bewilligungsinhaber mehrere Abgabestellen für
-gebrannte Wasser, so hat er für jede Abgabestelle die Gebühr zu entrichten.
-
+brannte Wasser, so hat er für jede Abgabestelle die Gebühr zu entrichten.
 3 Der Bundesrat kann bei einer wesentlichen Änderung der Verhält-
 
 nisse die Gebühr entsprechend erhöhen oder herabsetzen.
@@ -1161,8 +1154,7 @@ durch Sammelbestellungen;
 
 e.
 
-durch unaufgefordertes Aufsuchen von Konsumenten zur
-Bestellungsaufnahme;
+durch unaufgefordertes Aufsuchen von Konsumenten zur Bestellungsaufnahme;
 
 f.
 
@@ -1183,8 +1175,7 @@ durch Abgabe an Kinder und Jugendliche unter 18 Jahren;
 
 k.
 
-durch unentgeltliche Abgabe zu Werbezwecken an einen
-unbestimmten Personenkreis, namentlich durch Verteilen von
+durch unentgeltliche Abgabe zu Werbezwecken an einen unbestimmten Personenkreis, namentlich durch Verteilen von
 Warenmustern oder Durchführung von Degustationen.
 
 2 Die zuständige Behörde kann jedoch Ausnahmen bewilligen für
@@ -1325,16 +1316,13 @@ ist;
 
 g.
 
-auf Packungen und Gebrauchsgegenständen, die keine
-gebrannten Wasser enthalten oder damit nicht im Zusammenhang stehen.
+auf Packungen und Gebrauchsgegenständen, die keine gebrannten Wasser enthalten oder damit nicht im Zusammenhang stehen.
 
-4 Es
+4 Es dürfen keine Wettbewerbe durchgeführt werden, bei denen ge-
 
-dürfen keine Wettbewerbe durchgeführt werden, bei denen
-gebrannte Wasser als Werbeobjekt oder Preis dienen oder ihr Erwerb
+brannte Wasser als Werbeobjekt oder Preis dienen oder ihr Erwerb
 Teilnahmebedingung ist.
 Art. 4381
-
 VII. Koordination
 
 Die Eidgenössische Alkoholverwaltung fördert die Koordination unter
@@ -1543,14 +1531,12 @@ von Abgaben
 einen sonstigen unrechtmässigen Abgabevorteil (Erlass, Rückerstattung u. dgl. von Fiskalabgaben) verschafft, wird mit Busse bis zum
 Fünffachen der hinterzogenen Fiskalabgabe oder des erlangten Vorteils bestraft.97
 
-1bis Wird die Widerhandlung gewerbs- oder gewohnheitsmässig
-begangen, so wird das Höchstmass der angedrohten Busse um die
-Hälfte erhöht. Zugleich kann auf Gefängnis erkannt werden.98
+1bis Wird die Widerhandlung gewerbs- oder gewohnheitsmässig begangen, so wird das Höchstmass der angedrohten Busse um die Hälfte
+erhöht. Zugleich kann auf Gefängnis erkannt werden.98
 2 Wer
 
 die Erhebung einer Fiskalabgabe vorsätzlich oder fahrlässig
-gefährdet oder sich oder einem andern einen sonstigen unrechtmässigen Abgabevorteil zu verschaffen versucht, insbesondere durch
-unrichtige Buchungen, durch Unterlassung vorgeschriebener Buchun-
+gefährdet oder sich oder einem andern einen sonstigen unrechtmässigen Abgabevorteil zu verschaffen versucht, insbesondere durch unrichtige Buchungen, durch Unterlassung vorgeschriebener Buchungen
 
 96
 97
@@ -1568,7 +1554,7 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 
 Alkoholgesetz
 
-gen oder Meldungen oder durch falsche Auskünfte, wird mit Busse bis
+oder Meldungen oder durch falsche Auskünfte, wird mit Busse bis
 zum Dreifachen der gefährdeten Abgabe oder Gebühr bestraft.99
 3 Die Absätze 1 und 2 finden nur Anwendung, sofern nicht die Straf-
 
@@ -2062,13 +2048,151 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 
 Alkoholgesetz
 
+Art. 76b142
+Ib. Übergangsbestimmungen
+zur Änderung
+vom 30. September 2016
+1. …
+
+Art. 76c143
+2. Privatisierung
+des Profitcenters
+Alcosuisse der
+EAV
+
+1 Der Bundesrat überführt die dem Profitcenter zugeordneten Teile der
+
+EAV in die «alcosuisse ag» und veräussert die Beteiligungen der EAV
+an der «alcosuisse ag» spätestens 18 Monate nach der Überführung.
+2 Der Bundesrat regelt die Einzelheiten und fasst die für die Überfüh-
+
+rung und die Veräusserung notwendigen Beschlüsse, namentlich:
+a.
+
+bestimmt er den Zeitpunkt der Überführung;
+
+b.
+
+bezeichnet er die Grundstücke und benennt die beschränkten
+dinglichen Rechte sowie die obligatorischen Vereinbarungen,
+weitere Rechte, Pflichten und Werte, die im Rahmen einer
+Überführung nach Absatz 1, unter Beachtung anerkannter
+Bewertungsgrundsätze, in die «alcosuisse ag» eingebracht
+werden;
+
+c.
+
+beschliesst er die Überführungsbilanz der «alcosuisse ag»;
+
+d.
+
+genehmigt er mit der Inkraftsetzung von Artikel 76b die letzte
+Rechnung und den letzten Geschäftsbericht der EAV, regelt
+die Übertragung der verbleibenden Rechte und Pflichten sowie
+der damit verbundenen Verträge auf den Bund und passt die
+Staatsrechnung des Bundes an;
+
+e.
+
+kann er Vermögenswerte, die nicht in die «alcosuisse ag»
+überführt werden, direkt auf Dritte übertragen.
+
+3 Auf die Überführung nach Absatz 1 sind die Bestimmungen des
+
+Fusionsgesetzes vom 3. Oktober 2003144 nicht anwendbar. Von der
+Überführung betroffene privatrechtliche Rechtsverhältnisse werden
+dadurch nicht verändert.
+4 Die Rechtsgeschäfte nach den Absätzen 1 und 2 Buchstabe e sowie
+
+nach Artikel 76b Absatz 2 sind von jeglichen direkten und indirekten
+Steuern des Bundes, der Kantone und der Gemeinden befreit.
+
+142
+143
+
+Noch nicht in Kraft.
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2017 777; BBl 2016 3649).
+144 SR 221.301
+
+33
+
+680
+
+Alkoholmonopol
+
+5 Eintragungen in das Grundbuch, in das Handelsregister und in ande-
+
+re öffentliche Register im Zusammenhang mit der Umsetzung des
+Vorhabens nach den Absätzen 1 und 2 sind steuer- und gebührenfrei.
+6 Im Hinblick auf zukünftige Ausgaben für die Stilllegung und den
+
+Rückbau von nicht veräusserten Aktiven kann die EAV entsprechende
+Rückstellungen bilden.
+Art. 76d145
+3. Überführung
+öffentlichrechtlicher in
+privatrechtliche
+Arbeitsverhältnisse
+
+1 Die
+
+öffentlich-rechtlichen Arbeitsverhältnisse des Personals des
+Profitcenters gehen mit dem Tag der Betriebsübernahme auf die
+«alcosuisse ag» über, sofern sie im Zeitpunkt der Übernahme nicht
+gekündigt sind. Sie werden mit der Übernahme zu privatrechtlichen
+Arbeitsverhältnissen und unterstehen den personalrechtlichen Bestimmungen, die auf die neue Arbeitgeberin anwendbar sind.
+
+2 Während eines Jahres nach der Übernahme besteht Anspruch auf den
+
+bisherigen Lohn. Die neuen Arbeitsverträge können durch die neue
+Arbeitgeberin frühestens nach Ablauf eines Jahres aufgelöst werden.
+3 Die vor der Übernahme des Arbeitsverhältnisses bei der EAV und
+
+bei Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe a Bundespersonalgesetz vom 24. März 2000146 ununterbrochen geleisteten
+Dienstjahre werden angerechnet.
+4 Die übrigen im Zeitpunkt der Aufhebung der Rechtspersönlichkeit
+
+der EAV nicht gekündigten öffentlich-rechtlichen Arbeitsverhältnisse
+gehen auf die übernehmende Verwaltungseinheit des Bundes über.
+5 Angestellte, deren Arbeitsverhältnisse nach den Absätzen 1 und 4
+
+übergehen, haben keinen Anspruch auf Weiterführung der bisherigen
+Funktion und der organisatorischen Einordnung. Ihnen darf im neuen
+Arbeitsvertrag keine Probezeit angesetzt werden.
+Art. 76e147
+4. Rentenbeziehende des
+Profitcenters
+Alcosuisse der
+EAV
+
+145
+
+Der Bundesrat wird ermächtigt, aus dem Vermögen der EAV die
+Finanzierung der Arbeitgeberpflichten für die Rentenbeziehenden des
+Profitcenter zu übernehmen, die Anspruch auf Leistungen aus dem
+Vorsorgewerk Bund haben, wenn die Vorsorgeeinrichtung der «alcosuisse ag» die Rentenbeziehenden nicht übernimmt oder deren Verbleib im Vorsorgewerk Bund im finanziellen Interesse des Bundes
+liegt.
+
+Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2017 777; BBl 2016 3649).
+146 SR 172.220.1
+147 Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017
+(AS 2017 777; BBl 2016 3649).
+
+34
+
+680
+
+Alkoholgesetz
+
 Art. 77
 II. Aufhebung
 bestehender
 Erlasse
 
 Mit dem Inkrafttreten dieses Gesetzes sind das Bundesgesetz vom
-29. Juni 1900142 über gebrannte Wasser sowie sämtliche übrigen mit
+29. Juni 1900148 über gebrannte Wasser sowie sämtliche übrigen mit
 dem vorliegenden Gesetz im Widerspruch stehenden früheren Erlasse
 aufgehoben.
 Art. 78
@@ -2076,20 +2200,19 @@ Art. 78
 III. Inkrafttreten
 und Vollzug
 
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
-Gesetzes. Er erlässt die zum Vollzug erforderlichen Vorschriften.
-Datum des Inkrafttretens: 1. Januar 1933143
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die zum Vollzug erforderlichen Vorschriften.
+Datum des Inkrafttretens: 1. Januar 1933149
 
-142
-143
+148
+149
 
 [AS 18 297, 23 663]
 Art. 160 der VV vom 19. Dez. 1932 [BS 6 887].
 
-33
+35
 
 680
 
-34
+36
 
 Alkoholmonopol
