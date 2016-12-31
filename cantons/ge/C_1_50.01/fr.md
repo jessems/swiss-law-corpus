@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 50.01"
 title: "Règlement d'application de la loi sur le sport"
 lang: "fr"
-version: "2015-04-08"
-source: "https://www.lexfind.ch/tolv/180334/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31986"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ dans le calcul du nombre de mandats.
 Art. 4 Fonctionnement
 1 Le conseil se réunit, en principe, 2 fois par année.
 2 L’ordre du jour des séances est arrêté par le président du conseil, après consultation de ses membres.
-3 Le service cantonal du sport (ci-après : service) convoque le conseil et en assure le secrétariat.
+3 Le service du sport convoque le conseil et en assure le secrétariat. (1)
 4 Les fonctionnaires chargés du sport du canton, de la Ville de Genève et de l'Association des communes genevoises assistent aux séances avec voix consultative.
 5 Le conseil peut faire appel à des experts externes.
 6 Le conseil peut constituer en son sein des groupes de travail permanents ou ad hoc selon un cahier des charges et un calendrier établis.
@@ -67,10 +67,17 @@ C 1 50.01
 
 R d'application de la loi sur le sport
 
-Modification : néant
-
 Date d'adoption
-01.04.2015
 
 Entrée en vigueur
+
+01.04.2015
+
 08.04.2015
+
+16.11.2016
+
+01.01.2017
+
+Modification :
+1. n.t. : 4/3
