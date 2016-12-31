@@ -4,15 +4,15 @@ sr: "923.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF)"
 lang: "rm"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20131001/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20131001-rm-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20170101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 923.0
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
 Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
+rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant
 nagina validitad legala.
 
 Lescha federala
@@ -27,7 +27,10 @@ sa basond sin ils art. 78 al. 4 e 79 da la Constituziun federala2,3
 suenter avair gì invista da la missiva dal Cussegl federal dals 25 da matg 19884,
 concluda:
 
-1. secziun: Intent e champ d’applicaziun
+1. secziun
+
+Intent e champ d’applicaziun
+
 Art. 1
 
 Intent
@@ -61,18 +64,18 @@ Champ d’applicaziun
 
 1 Questa lescha vala per las auas publicas e privatas.
 
-CULF 1991 2259
+AS 1991 2259
 1
-Integrà tras la cifra I 18 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la
-simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000
-(CULF 1999 3071; Fegl uffizial federal 1998 2591)
+Integrà tras la cifra I 18 da la LF dals 18 da zercl. 1999 davart la coordinaziun e la
+simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000
+(AS 1999 3071; BBl 1998 2591)
 2
-CS 101
+SR 101
 3
 Versiun tenor la cifra II 4 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
-(CULF 2010 3233; Fegl uffizial federal 2009 5435)
+(AS 2010 3233; BBl 2009 5435)
 4
-Fegl uffizial federal 1988 II 1333
+BBl 1988 II 1333
 
 1
 
@@ -87,7 +90,10 @@ via natirala, valan sulettamain las disposiziuns davart las spezias, las razzas 
 varietads estras (art. 6 e 16 lit. c e d). Per ils stabiliments per l’allevament da peschs
 valan ultra da quai las disposiziuns davart intervenziuns tecnicas (art. 8–10).
 
-2. secziun: Protecziun ed utilisaziun dals peschs e dals giombers
+2. secziun
+
+Protecziun ed utilisaziun dals peschs e dals giombers
+
 Art. 3
 
 Gestiun
@@ -211,7 +217,10 @@ permissiun.
 
 duvradas sco peschs d’estga vivs.
 
-3. secziun: Protecziun dals spazis da viver
+3. secziun
+
+Protecziun dals spazis da viver
+
 Art. 7
 
 Mantegniment, meglierament e restabiliment da spazis da viver
@@ -244,9 +253,9 @@ b.
 
 regular ils lais;
 
-Abolì tras la cifra I 18 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la
-simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000
-(CULF 1999 3071; Fegl uffizial federal 1998 2591)
+Abolì tras la cifra I 18 da la LF dals 18 da zercl. 1999 davart la coordinaziun e la
+simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000
+(AS 1999 3071; BBl 1998 2591)
 
 3
 
@@ -340,7 +349,7 @@ intervenziuns tecnicas.
 
 4
 
-CS 814.20
+SR 814.20
 
 923.0
 
@@ -353,11 +362,17 @@ Mesiras per stabiliments existents
 Ils chantuns procuran ch’i vegnian prendidas mesiras tenor l’artitgel 9 alinea 1 tar
 stabiliments existents, uschenavant che quellas èn economicamain supportablas.
 
-4. secziun: Procuraziun da las premissas
+4. secziun
+
+Procuraziun da las premissas
+
 Art. 117
 Ils chantuns mainan ina statistica da pestga tenor ils princips da la Confederaziun.
 
-5. secziun: Promoziun da la pestga
+5. secziun
+
+Promoziun da la pestga
+
 Art. 12
 
 Agids finanzials
@@ -394,26 +409,26 @@ Scolaziun e furmaziun supplementara
 organisar ils curs necessaris per la scolaziun specifica dals pestgaders professiunals e
 dals pisciculturs.11
 7
-
 8
 
 9
 
 10
+11
 
-Versiun tenor la cifra 12 da l’agiunta da la LF dals 9 d’october 1992 davart la statistica
-federala, en vigur dapi il 1. d’avust 1993 (CULF 1993 2080; Fegl uffizial federal
-1992 I 373)
-Versiun tenor la cifra II 32 da la LF dals 6 d’october 2006 davart la refurma da la
-gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
-ils chantuns (NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial
-federal 2005 6029)
-Abolì tras la cifra II 32 da la LF dals 6 d’october 2006 davart la refurma da la gulivaziun
+Versiun tenor la cifra 12 da l’agiunta da la LF dals 9 d’oct. 1992 davart la statistica
+federala, en vigur dapi il 1. d’avust 1993 (AS 1993 2080; BBl 1992 I 373)
+Versiun tenor la cifra II 32 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun
 da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns
-(NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial federal
-2005 6029)
+(NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029)
+Abolì tras la cifra II 32 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da
+finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns
+(NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029)
 La designaziun da l’unitad administrativa è vegnida adattada, applitgond l’art. 16 al. 3 da
-l’Ordinaziun dals 17 da november 2004 davart las publicaziuns uffizialas (CS 170.512.1)
+l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
+Versiun tenor la cifra I 18 da la LF dals 18 da zercl. 1999 davart la coordinaziun e la
+simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000
+(AS 1999 3071; BBl 1998 2591)
 
 5
 
@@ -433,7 +448,10 @@ Ils pestgaders professiunals che van a pestga sco activitad principala han il dr
 survegnir supplements per uffants tenor la Lescha federala dals 20 da zercladur
 195212 davart ils supplements da famiglia en l’agricultura.
 
-6. secziun: Responsabladad
+6. secziun
+
+Responsabladad
+
 Art. 15
 1 Las
 
@@ -447,7 +465,10 @@ donnegiada.
 
 el reparar il donn uschè svelt sco pussaivel.
 
-7. secziun: Disposiziuns penalas
+7. secziun
+
+Disposiziuns penalas
+
 Art. 16
 
 Delicts
@@ -479,7 +500,6 @@ peschs d’estga vivs (art. 6 al. 4).
 delinquent agescha per negligientscha, importa la multa fin a 20 000
 
 francs.14
-11
 
 12
 13
@@ -487,14 +507,11 @@ francs.14
 
 6
 
-Versiun tenor la cifra I 18 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la
-simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000
-(CULF 1999 3071; Fegl uffizial federal 1998 2591)
-CS 836.1
+SR 836.1
 Versiun tenor la cifra II 4 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
-(CULF 2010 3233; Fegl uffizial federal 2009 5435)
+(AS 2010 3233; BBl 2009 5435)
 Versiun tenor la cifra II 4 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
-(CULF 2010 3233; Fegl uffizial federal 2009 5435)
+(AS 2010 3233; BBl 2009 5435)
 
 923.0
 
@@ -559,17 +576,17 @@ medem temp ina cuntravenziun cunter la Lescha da duana dals 18 da mars 200520 u
 20
 
 Versiun tenor la cifra II 4 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
-(CULF 2010 3233; Fegl uffizial federal 2009 5435)
+(AS 2010 3233; BBl 2009 5435)
 Versiun tenor la cifra II 4 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010
-(CULF 2010 3233; Fegl uffizial federal 2009 5435)
-CS 313.0
+(AS 2010 3233; BBl 2009 5435)
+SR 313.0
 Versiun tenor la cifra 6 da l’agiunta 1 da la LF dals 16 da mars 2012 davart il traffic cun
-spezias d’animals e da plantas protegidas, en vigur dapi il 1. d’october 2013
-(CULF 2013 3095; Fegl uffizial federal 2011 6985)
-La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schaner 2014
-applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da november 2004 davart las
-publicaziuns uffizialas (CS 170.512.1).
-CS 631.0
+spezias d’animals e da plantas protegidas, en vigur dapi il 1. d’oct. 2013 (AS 2013 3095;
+BBl 2011 6985)
+La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schan. 2014
+applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas
+(AS 2004 4937).
+SR 631.0
 
 7
 
@@ -592,7 +609,10 @@ d’october 199224 davart victualias ed objects da diever, cunter la Lescha fede
 medema autoritad federala, vegn applitgà il chasti smanatschà per la cuntravenziun
 la pli greva. Quest chasti po vegnir augmentà adequatamain.
 
-8. secziun: Execuziun
+8. secziun
+
+Execuziun
+
 Art. 21
 
 Confederaziun
@@ -629,18 +649,18 @@ regla il Cussegl federal l’execuziun tras ils servetschs federals pertutgads.2
 
 8
 
-CS 641.20
-CS 453
-CS 455
-CS 817.0
-CS 916.40
-CS 172.010
-Integrà tras la cifra I 18 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la
-simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000
-(CULF 1999 3071; Fegl uffizial federal 1998 2591)
-Integrà tras la cifra I 18 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la
-simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000
-(CULF 1999 3071; Fegl uffizial federal 1998 2591)
+SR 641.20
+SR 453
+SR 455
+SR 817.0
+SR 916.40
+SR 172.010
+Integrà tras la cifra I 18 da la LF dals 18 da zercl. 1999 davart la coordinaziun e la
+simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000
+(AS 1999 3071; BBl 1998 2591)
+Integrà tras la cifra I 18 da la LF dals 18 da zercl. 1999 davart la coordinaziun e la
+simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000
+(AS 1999 3071; BBl 1998 2591)
 
 923.0
 
@@ -717,8 +737,8 @@ las spezias e razzas periclitadas (art. 5).
 
 29
 
-Integrà tras la cifra 3 da l’agiunta da la LF dals 21 da december 1995, en vigur dapi il
-1. da fanadur 1997 (CULF 1997 1155; Fegl uffizial federal 1993 II 1445)
+Integrà tras la cifra 3 da l’agiunta da la LF dals 21 da dec. 1995, en vigur dapi il
+1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445)
 
 9
 
@@ -729,7 +749,10 @@ Pestga
 Art. 26a30
 Art. 26b31
 
-9. secziun: Disposiziuns finalas
+9. secziun
+
+Disposiziuns finalas
+
 Art. 27
 
 Aboliziun e midada da leschas federalas
@@ -765,23 +788,20 @@ Data da l’entrada en vigur: 1. da schaner 199435
 32
 33
 34
-
 35
 
 10
 
 Integrà tras la cifra 11 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica
-genetica (CULF 2003 4803; Fegl uffizial federal 2000 2391). Abolì tras la cifra 129 da
-l’agiunta tar la LF dals 17 da zercladur 2005 davart il Tribunal administrativ federal, en
-vigur dapi il 1. da schaner 2007 (CULF 2006 2197; Fegl uffizial federal 2001 4202)
-Art. 26a d’enfin ussa. Integrà tras la cifra I 18 da la LF dals 18 da zercladur 1999 davart la
-coordinaziun e la simplificaziun da las proceduras da decisiun (CULF 1999 3071; Fegl
-uffizial federal 1998 2591). Abolì tras la cifra 129 da l’agiunta tar la LF dals 17 da
-zercladur 2005 davart il Tribunal administrativ federal, en vigur dapi il 1. da schaner 2007
-(CULF 2006 2197; Fegl uffizial federal 2001 4202)
-[CULF 1975 2345, 1985 660 cifra I 81, 1991 362 cifra III, 1992 1860 art. 75 cifra 1]
-Las midadas pon vegnir consultadas sut CULF 1991 2259
+genetica (AS 2003 4803; BBl 2000 2391). Abolì tras la cifra 129 da l’agiunta tar la LF
+dals 17 da zercl. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197;
+BBl 2001 4202)
+Art. 26a d’enfin ussa. Integrà tras la cifra I 18 da la LF dals 18 da zercl. 1999 davart la
+coordinaziun e la simplificaziun da las proceduras da decisiun (AS 1999 3071; BBl 1998
+2591). Abolì tras la cifra 129 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TAF,
+en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202)
+[AS 1975 2345, 1985 660 cifra I 81, 1991 362 cifra III, 1992 1860 art. 75 cifra 1]
+Las midadas pon vegnir consultadas sut AS 1991 2259
 Abolì tras la cifra II 51 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, en vigur dapi il 1. d’avust 2008 (CULF 2008 3437; Fegl uffizial federal
-2007 6121)
-COCF dal 1. d’october 1991
+dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121)
+COCF dal 1. d’oct. 1991
