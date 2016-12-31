@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/43999/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/44000/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Lescha da polizia dal chantun Grischun (LPol)
-dals 20-10-2004 (versiun dals 01-01-2013)
+dals 20-10-2004 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 79 da la constituziun chantunala1), suenter avair gì invista da la
@@ -304,20 +304,21 @@ Intervenziun en cas da violenza a chasa
 1
 La polizia chantunala po disponer l'expulsiun immediata tenor
 l'artitgel 28b alinea 4 CCS per maximalmain 10 dis. La disposiziun sto esser munida
-cun ina indicaziun dals meds legals e:
+cun ina indicaziun dals meds legals e: *
 a)
 sto vegnir dada en scrit a la persuna expulsada ed a la victima il pli tard
 suenter l'intervenziun;
-b) * sto vegnir communitgada al presidi da la dretgira districtuala e, sche uffants
-èn pertutgads, a l'autoritad per la protecziun d'uffants entaifer 24 uras;
+b) * sto vegnir communitgada a la derschadra singula u al derschader singul da la
+dretgira regiunala e, sche uffants èn pertutgads, a l'autoritad per la protecziun
+d'uffants entaifer 24 uras;
 c)
 sto vegnir communitgada al post da cussegliaziun per persunas violentas,
 eventualmain cun ulteriurs documents necessaris.
 2
 Cunter la disposiziun da la polizia chantunala poi vegnir recurrì en scrit durant
-l'expulsiun tar il presidi da la dretgira districtuala. En il recurs sto vegnir inditgà cun
-ina curta motivaziun, tge puncts che vegnan contestads e tge midadas che vegnan
-pretendidas. *
+l'expulsiun tar la derschadra singula u tar il derschader singul da la dretgira
+regiunala. En il recurs sto vegnir inditgà cun ina curta motivaziun, tge puncts che
+vegnan contestads e tge midadas che vegnan pretendidas. *
 3
 La polizia chantunala infurmescha:
 a)
@@ -357,7 +358,6 @@ La polizia chantunala po perquirir vehichels ed auters objects, sche:
 a)
 els vegnan tegnids en salv d'ina persuna che dastga vegnir perquirida tenor
 l'artitgel 17;
-
 6
 
 613.000
@@ -773,6 +773,9 @@ Conclus
 16-10-2010
 07-12-2011
 07-12-2011
+02-02-2016
+02-02-2016
+02-02-2016
 
 14
 
@@ -798,6 +801,9 @@ Entrada en vigur
 01-01-2011
 01-01-2013
 01-01-2013
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -821,6 +827,9 @@ Titel 11.
 Art. 1 al. 3
 Art. 14
 Art. 16 al. 1, b)
+Art. 16 al. 1
+Art. 16 al. 1, b)
+Art. 16 al. 2
 
 Modificaziun
 emprima versiun
@@ -844,6 +853,9 @@ integraziun
 midada
 revisiun totala
 midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2010, 2491
@@ -863,7 +875,9 @@ Publicaziun en la CUL
 2010, 2407
 2010, 2407
 2010, 2407
--
+2016-001
+2016-001
+2016-001
 
 613.000
 
@@ -873,7 +887,10 @@ relasch
 Art. 1 al. 3
 Art. 14
 Art. 16
+Art. 16 al. 1
 Art. 16 al. 1, b)
+Art. 16 al. 1, b)
+Art. 16 al. 2
 Art. 16 al. 2
 Art. 22 al. 2
 Art. 26 al. 2
@@ -896,8 +913,11 @@ Conclus
 16-10-2010
 07-12-2011
 27-08-2009
+02-02-2016
 07-12-2011
+02-02-2016
 16-06-2010
+02-02-2016
 16-06-2010
 16-06-2010
 16-06-2010
@@ -919,8 +939,11 @@ Entrada en vigur
 01-01-2011
 01-01-2013
 01-01-2010
+01-01-2017
 01-01-2013
+01-01-2017
 01-01-2011
+01-01-2017
 01-01-2011
 01-01-2011
 01-01-2011
@@ -947,6 +970,9 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
 integraziun
 integraziun
 integraziun
@@ -962,7 +988,10 @@ integraziun
 
 Publicaziun en la CUL
 2010, 2407
+2016-001
+2016-001
 2010, 2491
+2016-001
 2010, 2407
 2010, 2407
 2010, 2407
