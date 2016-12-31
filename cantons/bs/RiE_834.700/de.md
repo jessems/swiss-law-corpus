@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 834.700"
 title: "Reglement des Sozialhilfe- und Gesundheitsfonds der Gemeinde Riehen"
 lang: "de"
-version: "2011-12-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20834.700/versions/3085/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20834.700/versions/3950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4821"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 834.700
 
 Reglement des Sozialhilfe- und Gesundheitsfonds der Gemeinde Riehen
 
-Vom 29. November 2011 (Stand 11. Dezember 2011)
+Vom 29. November 2011 (Stand 1. Januar 2017)
 
 Der Gemeinderat Riehen
 
@@ -25,20 +25,20 @@ erlässt gestützt auf die Gemeindeordnung der Einwohnergemeinde Riehen vom 27. 
 
 ###### § 2 Destinatärinnen und Destinatäre
 
-<sup>1</sup> Aus dem Sozialhilfe- und Gesundheitsfonds können Einwohnerinnen und Einwohner der Gemeinde Riehen, die Anspruch auf Leistungen der Sozialhilfe oder Anspruch auf Ergänzungsleistungen oder Beihilfen haben, unterstützt werden.
+<sup>1</sup> Aus dem Sozialhilfe- und Gesundheitsfonds können von Armut betroffene Einwohnerinnen und Einwohner der Gemeinde Riehen unterstützt werden, wenn eine bestimmte Leistung weder von der Sozialhilfe noch von den Ergänzungsleistungen oder sonstigen Leistungsträgern finanziert wird. \*
 
-<sup>2</sup> In Ausnahmefällen können weitere von Armut betroffene Personen in den Genuss von Leistungen kommen, insbesondere Kinder, welche in Riehen wohnhaft sind.
+<sup>2</sup> Als von Armut betroffen gilt eine Person, welche Sozialhilfe, Ergänzungsleistungen oder eine Prämienverbilligung der Einkommensgruppe 1 - 9 bezieht. \*
 
-###### § 3 Zweck
+###### § 3 Beiträge \*
 
-<sup>1</sup> Der Sozialhilfe- und Gesundheitsfonds bezweckt die Unterstützung der Destinatärinnen und Destinatäre zur Vermeidung von Härtefällen.
+<sup>1</sup> Bei Familien mit Anspruch auf Ergänzungsleistungen oder auf Prämienverbilligung der Einkommensgruppen 1 - 9 werden für Kinder und Jugendliche bis 18 Jahre Beiträge an Freizeitaktivitäten mit gesundheitsförderndem Inhalt bis maximal CHF 600 pro Jahr übernommen. \*
 
-<sup>2</sup> Er wird dort eingesetzt, wo
+<sup>2</sup> Sofern die Aktivität aus sozialarbeiterischer Sicht sinnvoll ist, können bei Sozialhilfebeziehenden ab 25 Jahren auf Antrag der zuständigen Sozialarbeiterin oder des zuständigen Sozialarbeiters Beiträge an Freizeitaktivitäten mit gesundheitsförderndem Inhalt bis maximal 80% der Kosten und CHF 300 pro Jahr übernommen werden. \*
 
-- a) die Leistungen der öffentlichen Sozialhilfe und der Ergänzungsleistungen durch gesetzliche oder reglementarische Bestimmungen eingeschränkt sind oder
-- b) Personen, welche keine Sozialhilfe, Ergänzungsleistungen oder Beihilfen beziehen, von Armut betroffen sind.
+- a) \* …
+- b) \* …
 
-<sup>3</sup> Aus den Mitteln des Sozialhilfe- und Gesundheitsfonds können insbesondere Beiträge an die Kosten einer ärztlichen, zahnärztlichen oder pflegerischen Behandlung ausgerichtet werden, sofern die Kosten von der Krankenkasse oder anderen Versicherungen nicht gedeckt werden, dies für die betroffene Person eine besondere Härte darstellt und aus medizinischer Sicht sinnvoll erscheint.
+<sup>3</sup> Weiter können Beiträge an Umzugskosten sowie an die Kosten einer aus medizinischer Sicht sinnvollen ärztlichen, zahnärztlichen oder pflegerischen Behandlung ausgerichtet werden, sofern bei der betroffene Person ein Härtefall vorliegt. \*
 
 <sup>4</sup> Im Weiteren können aus den Mitteln des Sozialhilfe- und Gesundheitsfonds Weihnachtsgeschenke für Kinder von Armut betroffenen Personen finanziert werden.
 
@@ -60,7 +60,7 @@ erlässt gestützt auf die Gemeindeordnung der Einwohnergemeinde Riehen vom 27. 
 
 ###### § 7 Entscheide über Beiträge
 
-<sup>1</sup> Die Kompetenz für den Entscheid von Beiträgen bis zu CHF 500 liegt bei der Leitung Sozialhilfe. Die Kompetenz für den Entscheid von Beiträgen im Einzelfall, die den Betrag von CHF 500 übersteigen, liegt bei der Abteilungsleitung Gesundheit und Soziales.
+<sup>1</sup> Die Kompetenz für den Entscheid über Beiträge gemäss § 3 Abs. 2 liegt bei der Abteilungsleitung Gesundheit und Soziales. Sie kann diese Kompetenz ganz oder teilweise an die Leitung Sozialhilfe delegieren. \*
 
 <sup>2</sup> Im Einzelfall können Beiträge in der Höhe von maximal CHF 2'000 ausgerichtet werden.
 
@@ -79,12 +79,30 @@ KB 10.12.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.11.2011 | 11.12.2011 | Erlass | Erstfassung | KB 10.12.2011 |
+| 01.11.2016 | 01.01.2017 | § 2 Abs. 1 | geändert | KB 12.11.2016 |
+| 01.11.2016 | 01.01.2017 | § 2 Abs. 2 | geändert | KB 12.11.2016 |
+| 01.11.2016 | 01.01.2017 | § 3 | Titel geändert | KB 12.11.2016 |
+| 01.11.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | KB 12.11.2016 |
+| 01.11.2016 | 01.01.2017 | § 3 Abs. 2 | geändert | KB 12.11.2016 |
+| 01.11.2016 | 01.01.2017 | § 3 Abs. 2, lit. a) | aufgehoben | KB 12.11.2016 |
+| 01.11.2016 | 01.01.2017 | § 3 Abs. 2, lit. b) | aufgehoben | KB 12.11.2016 |
+| 01.11.2016 | 01.01.2017 | § 3 Abs. 3 | geändert | KB 12.11.2016 |
+| 01.11.2016 | 01.01.2017 | § 7 Abs. 1 | geändert | KB 12.11.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.11.2011 | 11.12.2011 | Erstfassung | KB 10.12.2011 |
+| § 2 Abs. 1 | 01.11.2016 | 01.01.2017 | geändert | KB 12.11.2016 |
+| § 2 Abs. 2 | 01.11.2016 | 01.01.2017 | geändert | KB 12.11.2016 |
+| § 3 | 01.11.2016 | 01.01.2017 | Titel geändert | KB 12.11.2016 |
+| § 3 Abs. 1 | 01.11.2016 | 01.01.2017 | geändert | KB 12.11.2016 |
+| § 3 Abs. 2 | 01.11.2016 | 01.01.2017 | geändert | KB 12.11.2016 |
+| § 3 Abs. 2, lit. a) | 01.11.2016 | 01.01.2017 | aufgehoben | KB 12.11.2016 |
+| § 3 Abs. 2, lit. b) | 01.11.2016 | 01.01.2017 | aufgehoben | KB 12.11.2016 |
+| § 3 Abs. 3 | 01.11.2016 | 01.01.2017 | geändert | KB 12.11.2016 |
+| § 7 Abs. 1 | 01.11.2016 | 01.01.2017 | geändert | KB 12.11.2016 |
 
 [^1]: RiE 111.100.
 [^2]: Wirksam seit 11. 12. 2011.
