@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "421.100"
 title: "Legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca"
 lang: "it"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/128651/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/128655/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22915"
 format: "pdf"
 ---
@@ -321,12 +321,14 @@ Cpv. introdotto dalla L 24.11.2014; in vigore dal 1.2.2015 - BU 2015, 9.
 21
 
 Elementi costitutivi
-Art. 1329 1L’USI è costituita:
+Art. 1329 1L’Università della Svizzera italiana è costituita:
 a) dall’Accademia di architettura;
 b) dalla Facoltà di scienze economiche;
 c) dalla Facoltà di scienze della comunicazione;
 d) dalla Facoltà di scienze informatiche;
-e) dalla Facoltà di scienze biomediche e dall’affiliato Istituto di ricerca in biomedicina. 30
+e) dalla Facoltà di scienze biomediche e dagli affiliati Istituto di ricerca in biomedicina e Istituto
+30
+oncologico di ricerca.
 2La SUPSI è costituita di dipartimenti con cicli di studio nei settori: 31
 a) della costruzione e del territorio;
 b) dell’informatica, dell’elettronica e delle tecnologie di produzione;
@@ -373,15 +375,14 @@ o estera da esso riconosciuta.
 6Per le scuole che hanno iniziato la procedura di accreditamento può venire concessa
 un’autorizzazione alla denominazione universitaria provvisoria di una durata massima di due anni
 a condizione che l’autorità di accreditamento sia entrata in materia. Ulteriori criteri per
-
 28
 
 Cpv. introdotto dalla L 24.11.2014; in vigore dal 1.2.2015 - BU 2015, 9.
 Art. modificato dalla L 7.10.2003; in vigore dal 5.12.2003 - BU 2003, 400; precedente modifica: BU
 2002, 501.
 30
-Cpv. modificato dalla L 24.11.2014; in vigore dal 1.2.2015 - BU 2015, 9; precedente modifica: BU
-2010, 208.
+Cpv. modificato dalla L 10.10.2016; in vigore dal 1.1.2017 - BU 2016, 484; precedenti modifiche: BU
+2010, 208; BU 2015, 9.
 31
 Cpv. introdotto dalla lett. a) alla lett. e) dalla L 9.11.2005; in vigore dal 10.1.2006 - BU 2006, 14.
 32
