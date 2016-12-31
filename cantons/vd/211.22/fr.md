@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.22"
 title: "LOI sur l'accueil de jour des enfants"
 lang: "fr"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/133948/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/133961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23890"
 format: "pdf"
 ---
 
-Adopté le 20.06.2006, entrée en vigueur le 01.09.2006 - Etat au 01.12.2013 (en vigueur)
+Adopté le 20.06.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2017 (en vigueur)
 
 LOI
 sur l'accueil de jour des enfants
@@ -32,58 +32,88 @@ TITRE I
 
 CHAMP D'APPLICATION, OBJETS ET DEFINITIONS
 Art. 1
-Objets
+Buts
 1
-La présente loi a pour objets :
-a. d'assurer la qualité de l'ensemble des milieux d'accueil de jour des enfants;
-b. de tendre, sur tout le territoire du canton, à une offre suffisante en places d'accueil, accessibles financièrement;
-c. d'organiser le financement de l'accueil de jour des enfants;
+La présente loi a pour buts :
+a. de tendre, sur tout le territoire du canton, à une offre suffisante en places d'accueil, accessibles financièrement,
+permettant aux parents de concilier vie familiale et vie professionnelle ;
+b. d’assurer la qualité de l’ensemble des milieux d’accueil de jour des enfants, préscolaire et parascolaire, familial et
+collectif ;
+c. d'organiser le financement de l'accueil de jour des enfants ;
 d. d'instituer la Fondation pour l'accueil de jour des enfants, ci-après : la Fondation, sous forme d'une fondation de
 droit public.
 Art. 2
 Définitions
 1
 Dans la présente loi, on entend par :
-– enfant : tout être humain jusqu'à la fin de l'année scolaire où il atteint l'âge de 12 ans;
+– enfant : tout être humain de la naissance jusqu’à la fin du degré primaire ;
+– jeune : tout être humain suivant un enseignement du degré secondaire I ;
 – accueil collectif préscolaire : accueil régulier dans la journée, dans une institution, de plusieurs enfants n'ayant pas
-atteint l'âge de la scolarité obligatoire;
-– accueil collectif parascolaire : accueil régulier dans la journée, dans une institution, de plusieurs enfants ayant atteint
-l'âge de la scolarité obligatoire pour deux au moins des trois types d'accueil suivants : accueil du matin avant l'école,
-accueil de midi, accueil de l'après-midi après l'école. Cet accueil peut être étendu à des périodes de vacances
-scolaires;
+atteint l'âge de la scolarité obligatoire ;
+– accueil collectif parascolaire primaire : accueil régulier dans la journée en dehors du temps scolaire dans une
+institution, de plusieurs enfants suivant un enseignement primaire (de la 1ère à la 8ème année primaire). Cet accueil
+peut être étendu à des périodes de vacances scolaires. L'accueil comprend les déplacements entre l’établissement
+scolaire et l’institution d’accueil parascolaire primaire ;
+– accueil collectif parascolaire secondaire : accueil régulier à la pause de midi de plusieurs jeunes suivant un
+enseignement du degré secondaire I (de la 9ème à la 11ème année secondaire). La prestation peut être étendue à
+l’accueil de l’après-midi après l’école et à des périodes de vacances scolaires ;
 – accueil familial de jour : prise en charge d'enfants par toute personne qui accueille dans son foyer, à la journée (à
-temps partiel ou à temps plein) et contre rémunération, régulièrement et de manière durable, des enfants;
+temps partiel ou à temps plein) et contre rémunération, régulièrement et de manière durable, des enfants ;
 – référentiel de compétences : directive relative aux titres et qualifications demandés aux personnes travaillant dans le
-cadre de l'accueil de jour des enfants;
+cadre de l'accueil de jour des enfants ;
 – cadre de référence : directive concernant notamment les taux d'encadrement des enfants, les infrastructures et le
-projet pédagogique;
+projet pédagogique ;
 – structure de coordination d'accueil familial de jour : toute structure chargée de coordonner, de gérer, de développer
-et d'animer des activités dans le cadre de l'accueil familial de jour;
-– réseau d'accueil de jour : toute structure, reconnue par la Fondation, regroupant des collectivités publiques, des
-partenaires privés, des structures d'accueil collectif préscolaire ou parascolaire et des structures de coordination
-d'accueil familial de jour s'occupant de l'accueil de jour;
+et d'animer des activités dans le cadre de l'accueil familial de jour ;
+– réseau d’accueil de jour : toute structure, reconnue par la Fondation, regroupant des collectivités publiques, des
+partenaires privés, des structures d’accueil collectif préscolaire, des structures d’accueil parascolaire primaire et des
+structures de coordination d’accueil familial de jour s’occupant de l’accueil de jour ;
 – accueil d'urgence : prise en charge particulière, notamment sous forme d'accueil de jour collectif ou familial,
-d'enfants malades ou d'enfants en cas d'empêchement imprévisible des parents; cette prise en charge peut aussi se
+d'enfants malades ou d'enfants en cas d'empêchement imprévisible des parents ; cette prise en charge peut aussi se
 faire au domicile de l'enfant par du personnel d'une institution ou d'un organisme reconnus.
-Art. 3
-Champ d'application
-1
-La présente loi s'applique :
-a. à l'accueil collectif préscolaire;
-b. à l'accueil collectif parascolaire;
-c. à l'accueil familial de jour;
-d. aux réseaux d'accueil de jour.
 
 211.22
 
 L.accueil de jour des enfants
 
+Art. 3
+Champ d'application
+1
+La présente loi s'applique :
+a. à l'accueil collectif préscolaire ;
+b. à l'accueil collectif parascolaire primaire et secondaire ;
+c. à l'accueil familial de jour ;
+d. aux réseaux d'accueil de jour.
+Art. 3a
+Missions des structures d'accueil collectif
+1
+Outre la garde des enfants, les structures d'accueil collectif préscolaire et parascolaire poursuivent notamment les missions
+suivantes :
+a. éducative dans le respect de la responsabilité première des parents, par le soutien du développement physique,
+affectif et social des enfants, dans un cadre favorisant un accueil de qualité et selon un projet pédagogique adaptés à
+leur âge et à leurs besoins ;
+b. sociale et préventive, en favorisant l’égalité des chances et l’intégration sociale des enfants.
 Art. 4
 Terminologie
 1
 Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi s'applique
 indifféremment aux femmes et aux hommes.
 
+TITRE IBIS
+
+PRESTATIONS MINIMALES DES COMMUNES
+Art. 4a
+Etendue de la prestation d'accueil parascolaire
+1
+Les communes organisent un accueil collectif parascolaire primaire selon les modalités suivantes :
+a. pour les enfants scolarisés de la 1èreà la 4èmeannée primaire : un accueil doit être organisé le matin, durant la pause de
+midi et l'après-midi ;
+b. pour les enfants scolarisés en 5èmeet 6èmeannée primaire, un accueil doit être organisé le matin, durant la pause de
+midi et l’après-midi, y compris le mercredi après-midi en cas de besoins avérés ;
+c. pour les enfants scolarisés en 7èmeet 8èmeannée primaire : un accueil doit être organisé au moins durant la pause de
+midi et l’après-midi, à l’exception du mercredi après-midi.
+2
+Pour l’accueil parascolaire secondaire, les communes organisent un accueil surveillé durant la pause de midi.
 TITRE II
 
 AUTORISATION ET SURVEILLANCE
@@ -95,31 +125,93 @@ Dispositions générales
 Art. 5
 Régime d'autorisation et de surveillance
 1
-L'accueil familial de jour et l'accueil collectif préscolaire et parascolaire sont soumis au régime d'autorisation et de
-surveillance défini par l'Ordonnance Aet la présente loi.
+L'accueil familial de jour, l'accueil collectif préscolaire et l’accueil collectif parascolaire primaire sont soumis au
+régime d'autorisation et de surveillance défini par l'Ordonnance et la présente loi.
 Art. 6
-Autorités compétentes 3, 5
+Autorité compétente pour l'accueil collectif préscolaire
 1
-Le Département en charge de l'accueil de jour des enfants (ci-après : le Département)A, par l'intermédiaire du Service en
-charge de l'accueil de jour des enfants (ci-après : le Service)B, est l'autorité compétente en la matière.
+Le Département en charge de l'accueil de jour des enfants (ci-après : le Département), est l'autorité compétente pour
+autoriser et surveiller l’accueil collectif préscolaire.
 2
-Le Service est l'autorité cantonale chargée de l'application de l'Ordonnance C.
+Il agit par l'intermédiaire de l’Office en charge de l'accueil de jour des enfants (ci-après : l’Office).
 3
-Les communes ou associations de communes sont compétentes pour autoriser et surveiller l'accueil familial de jour. Une
-commune peut, par contrat de droit administratif au sens de la loi du 28 février 1956 sur les communes D, déléguer à la
-municipalité d'une autre commune ou à l'autorité exécutive d'une association de communes l'exercice de cette compétence.
-Elle fait parvenir au Service une copie du contrat de droit administratif. Les articles 19, alinéa 3 et 20 de la présente loi sont
-réservés.
+L'Office est l'autorité cantonale chargée de l'application de l'Ordonnance.
 4
-Les autorités chargées de l'autorisation et de la surveillance de l'accueil de jour peuvent se transmettre les informations
-nécessaires à l'accomplissement de ces tâches.
-Art. 7
-Titres, attestations et autres conditions
+…
+Art. 6a
+Autorité compétente pour l'accueil collectif parascolaire primaire
 1
-Le Service fixe les titres, attestations et autres conditions pour l'octroi et le maintien de l'autorisation des personnes,
-institutions et structures visées par l'article 3, lettres a) à c) dans des référentiels de compétences et des cadres de référence.
+Il est constitué un établissement intercommunal de droit public autonome, doté de la personnalité juridique, pour l'accueil
+collectif parascolaire primaire (ci-après EIAP).
 2
-Le Service consulte les milieux concernés.
+Le conseil de l'EIAP en est l'organe suprême. Il est composé de représentants désignés par les associations faîtières des
+communes à raison d’un délégué par district. Parmi les dix représentants des districts, deux membres au moins doivent
+provenir de communes dont la population est inférieure à 1'500 habitants et deux autres au moins doivent représenter les
+villes de plus de 10'000 habitants.
+3
+Au surplus, l'EIAP s'organise lui-même.
+Art. 6b
+Compétences et mandat de prestations
+1
+L’EIAP fixe les cadres de référence pour l'accueil collectif parascolaire primaire. L’article 9, alinéa 4, est réservé.
+2
+Il autorise et surveille l'accueil collectif parascolaire primaire. Il peut déléguer cette compétence par un mandat de
+prestations au Département, qui agit par l’Office. Le coût du mandat de prestations est à charge de l’Etat.
+
+211.22
+
+Droit de la famille
+
+3
+
+L’EIAP et l’Office procèdent conjointement à une évaluation périodique du cadre de référence. Cette évaluation fait
+l’objet d’un rapport avec le cas échéant des propositions de modifications pour une mise à jour du ou des cadres de
+référence selon la procédure fixée à l’alinéa 1.
+4
+Au surplus, le mandat de prestations fixe les modalités de collaboration entre l’EIAP et l’Office, ainsi que la périodicité
+de l'évaluation du cadre de référence.
+Art. 6c
+Circonstances exceptionnelles
+1
+Si dans le cadre de la surveillance, l’Office constate qu’une disposition du ou des cadres de référence, par sa mise en
+œuvre, met en péril les enfants, il en informe immédiatement l'EIAP, par le chef de Département. Il soumet au Chef de
+département et à l'EIAP des propositions de mesures afin d’y remédier.
+2
+En cas de désaccord sur les mesures décrites à l'alinéa 1, le chef de Département ou l'EIAP peut dénoncer le mandat de
+prestations.
+Art. 6d
+Autorité compétente pour l’accueil familial de jour
+1
+Les communes ou associations de communes sont compétentes pour autoriser et surveiller l'accueil familial de jour.
+2
+Une commune peut, par contrat de droit administratif au sens de la loi du 28 février 1956 sur les communes déléguer à la
+municipalité d'une autre commune ou à l'autorité exécutive d'une association de communes l'exercice de cette compétence.
+3
+Elle fait parvenir à l’Office une copie du contrat de droit administratif.
+Art. 6e
+Echange d’informations entre autorités compétentes
+1
+Les autorités chargées de l'autorisation et de la surveillance de l'accueil collectif et familial de jour peuvent se transmettre
+les informations nécessaires à l'accomplissement de ces tâches.
+2
+Le Service en charge de la protection des mineurs peut transmettre aux autorités en charge de l’accueil familial les
+informations nécessaires à la protection des enfants accueillis.
+Art. 7
+Référentiels de compétences
+1
+Après consultation des milieux concernés, l’Office fixe les référentiels de compétences pour l’accueil collectif préscolaire
+et parascolaire primaire ainsi que pour l’accueil familial de jour.
+2
+…
+Art. 7a
+Cadres de référence
+1
+Pour l’accueil collectif préscolaire et familial de jour, l’Office fixe des cadres de référence, après consultation des milieux
+concernés.
+2
+Pour l’accueil collectif parascolaire primaire, l’EIAP fixe, après consultation des milieux concernés, un cadre de référence
+pour les enfants scolarisés de la 1èreà la 4èmeannée primaire et un cadre de référence pour les enfants scolarisés de la 5èmeà
+la 8èmeannée primaire.
 Art. 8
 Equivalences aux titres et attestations
 1
@@ -130,74 +222,88 @@ Il peut percevoir des émoluments dont le montant est fixé par le Conseil d'Eta
 
 Chapitre II
 
-Accueil collectif de jour préscolaire et parascolaire
+Accueil collectif de jour préscolaire et parascolaire primaire
 
 Art. 9
 Autorisation
 1
-Le Service octroie les autorisations pour les institutions d'accueil collectif de jour préscolaire et parascolaire (ci-après : les
-institutions).
+Les institutions d’accueil collectif préscolaire et parascolaire primaire font l’objet d’une autorisation.
 2
-Le Service peut percevoir des émoluments pour traiter les demandes d'autorisation, dont le montant est fixé par le Conseil
-d'Etat.
+…
 3
-Le Service peut exempter du régime d'autorisation les institutions ne pratiquant que l'accueil ponctuel, notamment les
-haltes-jeux des centres commerciaux et des fitness, ainsi que les jardins d'enfants touristiques.
+Les institutions ne pratiquant que l’accueil ponctuel, notamment les haltes-jeux des centres commerciaux et des fitness,
+ainsi que les jardins d’enfants touristiques ne sont pas soumises au régime d’autorisation.
+4
+Les lieux offrant uniquement un accueil de midi (restaurants scolaires) pour les enfants suivant un enseignement primaire
+et qui ne sont pas intégrés à un réseau d’accueil de jour sont autorisés et surveillés par les communes. Les communes fixent
+les conditions d’autorisation.
+5
+Elles s'assurent que le personnel n'a pas fait l'objet d'une condamnation à raison d'infractions contre l'intégrité corporelle
+ou sexuelle ou autres infractions pouvant mettre en danger un mineur. A cet effet, elles requièrent de l'intéressé la
+production des extraits ordinaire et spécial du casier judiciaire.
 Art. 10
+1
 
 Conditions
 a) en général
 
-1
-
-L'octroi de l'autorisation d'ouvrir une institution est subordonné au respect des conditions fixées par l'Ordonnance Aet par
-les directives du Service.
+L'octroi de l'autorisation d'ouvrir une institution est subordonné au respect des conditions fixées par l'Ordonnance, par la
+présente loi et par les normes adoptées conformément aux articles 7 et 7a de la présente loi.
 2
-Le règlement Bfixe la procédure d'octroi de l'autorisation.
+Le règlement fixe la procédure d'octroi de l'autorisation.
+
+211.22
 Art. 11
-1
+
+L.accueil de jour des enfants
 
 b) relatives au personnel
 
-L'autorisation ne peut être octroyée et maintenue que si la directrice d'une institution s'engage à vérifier que le personnel
-qu'elle recrute a la formation requise et les compétences personnelles et professionnelles nécessaires, au sens de
-l'Ordonnance Aet de la présente loi.
-2
-Elle s'assure notamment que ce personnel n'a pas fait l'objet d'une condamnation à raison d'infractions contre l'intégrité
-corporelle ou sexuelle ou autres infractions pouvant mettre en danger un mineur. A cet effet, elle requiert de l'intéressé la
-production d'un extrait de son casier judiciaire.
-3
-En cas de doute, elle sollicite l'intervention du Service.
-
-211.22
-
-Droit de la famille
-
-Art. 12
-Surveillance par le Service ou l'entité délégataire
 1
-Le Service surveille l'activité des institutions. Par convention, il peut déléguer tout ou partie de cette tâche à une commune
-ou à une association de communes. L'entité délégataire adresse chaque année un rapport sur ses activités au Service.
+
+L’autorisation ne peut être octroyée et maintenue que si le directeur d’une institution s’engage à vérifier que le personnel
+qu’il recrute, y compris pour une activité de durée déterminée, a la formation requise et les compétences personnelles et
+professionnelles nécessaires au sens de l’Ordonnance et de la présente loi.
 2
-Si l'entité délégataire constate le non-respect des conditions fixées aux articles 10 et 11 de la présente loi, il informe sans
-délai le Service qui prend les mesures énoncées à l'article 13 de la présente loi.
+Il s'assure notamment que ce personnel n'a pas fait l'objet d'une condamnation à raison d'infractions contre l'intégrité
+corporelle ou sexuelle ou autres infractions pouvant mettre en danger un mineur. A cet effet, il requiert de l'intéressé la
+production des extraits ordinaire et spécial du casier judiciaire.
 3
-Si l'entité délégataire ne s'assure pas du respect des conditions fixées aux articles 10 et 11 de la présente loi, le Service
-peut dénoncer la convention.
+En cas de doute, il sollicite l'intervention de l’Office. Ce dernier peut lui transmettre les informations dont il dispose.
+Art. 11a
+Emolument
+1
+L’autorité compétente peut percevoir des émoluments pour traiter les demandes d’autorisation.
+2
+Un émolument pour les demandes d’autorisation n’est perçu qu’auprès des institutions à but lucratif.
+3
+Le montant est fixé par le Conseil d’Etat, pour les autorisations cantonales, et par un règlement communal, pour les
+autorisations communales.
+4
+Le montant de l’émolument est fixé compte tenu du travail nécessaire à la délivrance de l’autorisation.
+Art. 12
+
+…
+
 Art. 13
 Sanctions
 1
-Si les conditions décrites aux articles 10 et 11 de la présente loi ne sont pas respectées, le Service met en demeure la
-directrice de l'institution de prendre sans retard les mesures nécessaires pour remédier aux manquements constatés.
+Si les conditions décrites aux articles 10 et 11 de la présente loi ne sont pas respectées, l'autorité compétente met en
+demeure le directeur de l'institution de prendre sans retard les mesures nécessaires pour remédier aux manquements
+constatés. L’autorité compétente peut soumettre l’institution à une surveillance spéciale et arrêter à cet effet des
+prescriptions ou recommandations particulières.
 2
-Si ces mesures ne sont pas prises, n'ont pas d'effets, ou apparaissent insuffisantes, le Service retire l'autorisation et prend
-les dispositions nécessaires. Lorsqu'il y a péril en la demeure, il ordonne la fermeture immédiate de l'établissement.
+Si ces mesures ne sont pas prises, n'ont pas d'effets, ou apparaissent insuffisantes, l'autorité compétente retire l'autorisation
+et prend les dispositions nécessaires. Lorsqu'il y a péril en la demeure, elle ordonne la fermeture immédiate de l'institution.
+3
+L’autorité compétente informe, dès le début de la procédure, l’exploitant ou l’organisme responsable de l’institution ainsi
+que l’EIAP pour les institutions qui le concernent, des mesures prises.
 Art. 14
 Interdiction
 1
-Indépendamment du régime d'autorisation, le Service peut, en respectant notamment le principe de proportionnalité,
-intervenir si les conditions d'accueil ne sont pas satisfaisantes. Cette intervention peut consister
-– en un avertissement;
+Indépendamment du régime d'autorisation, l'autorité compétente peut, en respectant notamment le principe de
+proportionnalité, intervenir si les conditions d'accueil ne sont pas satisfaisantes. Cette intervention peut consister :
+– en un avertissement ;
 – en une interdiction et en la fermeture de l'institution pour une durée déterminée ou indéterminée.
 
 Chapitre III
@@ -220,21 +326,19 @@ b) compétences 3
 
 1
 
-Les autorités, désignées à l'article 6, alinéa 3, sont compétentes pour autoriser l'accueil familial de jour aux conditions
-fixées par l'Ordonnance Aet la présente loi.
+Les autorités désignées à l'article 6d, alinéa 1, sont compétentes pour autoriser l'accueil familial de jour aux conditions
+fixées par l'Ordonnance et la présente loi.
 2
 Elles assurent la surveillance des personnes pratiquant l'accueil familial de jour par l'intermédiaire d'une coordinatrice.
 3
-Elles font parvenir au Service la copie des autorisations provisoires et définitives au fur et à mesure de leur octroi. Elles
-informent immédiatement le Service de toute décision de mise en demeure, de retrait ou de refus d'autorisation.
+Elles font parvenir au terme de l’année civile à l'Office la liste nominative des autorisations octroyées dans l’année. Elles
+informent immédiatement l'Office de toute décision de mise en demeure, de retrait ou de refus d'autorisation.
 Art. 17
+1
 
 c) procédure
 
-1
-
 Pour être autorisées, les personnes doivent déposer une demande auprès de l'autorité compétente.
-2
 La demande d'autorisation doit être accompagnée d'un extrait de casier judiciaire et d'un certificat médical attestant que la
 personne concernée se trouve dans un état physique et psychique lui permettant d'exercer l'activité d'accueil familial de
 jour.
@@ -244,7 +348,13 @@ L'autorité compétente demande l'extrait de casier judiciaire de toute personne
 La procédure d'autorisation est fixée par le règlement A. Elle prévoit notamment une enquête socio-éducative, menée par
 une coordinatrice, relative aux personnes candidates. Elle prévoit une autorisation provisoire avant l'autorisation définitive.
 Cette dernière peut être limitée dans le temps.
+2
+
+Droit de la famille
+
 Art. 18
+
+211.22
 
 d) conditions
 
@@ -265,11 +375,6 @@ S'il y a péril en la demeure, l'autorité compétente retire l'autorisation et 
 3
 Le Service peut être saisi si l'autorité compétente ne prend pas les mesures adéquates. Dans ce cas, il révoque lui-même
 les autorisations. Sont de plus réservées les dispositions de la loi sur les communes A.
-
-211.22
-
-L.accueil de jour des enfants
-
 Art. 20
 Interdiction
 1
@@ -319,7 +424,6 @@ en matière d'accueil familial de jour, notamment pour l'exercice du régime d'a
 TITRE III
 
 FORMATION
-
 Art. 25
 Responsabilité du Département5
 1
@@ -333,7 +437,11 @@ Responsabilité de l'employeur
 1
 L'employeur crée les conditions nécessaires à la formation de base et à la formation continue de son personnel.
 
+211.22
+
 TITRE IV
+
+L.accueil de jour des enfants
 
 RÉSEAU D'ACCUEIL DE JOUR
 
@@ -342,6 +450,16 @@ Constitution du réseau
 1
 Les collectivités publiques, les partenaires privés, les structures d'accueil collectif et les structures de coordination
 d'accueil familial de jour, satisfaisant aux conditions de la présente loi, peuvent constituer un réseau d'accueil de jour.
+1bis
+Les réseaux doivent comprendre l’accueil collectif parascolaire primaire tel que défini au minimum à l’article 4a.
+1ter
+Les réseaux veillent à implanter les structures d’accueil collectif parascolaire primaire dans un périmètre correspondant
+aux aires de recrutement des établissements scolaires sis dans les réseaux.
+1quater
+Les réseaux organisent les déplacements entre les structures d’accueil collectif primaire et les établissements scolaires.
+Ils peuvent déléguer cette compétence. Dans ce cas ils s’assurent que les délégataires n’ont pas fait l’objet d’une
+condamnation à raisons d’infractions contre l’intégrité corporelle ou sexuelle ou autres infractions pouvant mettre en
+danger un mineur. A cet effet, ils requièrent la production des extraits ordinaire et spécial du casier judiciaire.
 2
 En principe, un réseau d'accueil de jour comprend au moins une commune.
 3
@@ -354,16 +472,13 @@ Accès à l'offre d'accueil
 1
 Les enfants des habitants ou des employés des membres du réseau ont accès, selon les disponibilités, à toute l'offre
 d'accueil collectif et familial proposée par les structures membres du réseau.
-
-211.22
-
-Droit de la famille
-
 Art. 29
 Politique tarifaire 4
 1
 Chaque réseau fixe sa propre politique tarifaire en fonction du revenu des personnes ayant l'obligation d'entretien directe
 ou indirecte de l'enfant accueilli.
+1bis
+Les réseaux peuvent toutefois fixer le prix du repas de midi dans les restaurants scolaires de manière forfaitaire.
 2
 L'accessibilité financière aux prestations d'accueil est garantie.
 3
@@ -381,8 +496,9 @@ Reconnaissance du réseau6
 1
 Pour être reconnu par la Fondation, un réseau d'accueil de jour doit remplir les conditions minimales suivantes :
 a. offrir des places d'accueil pour les enfants, satisfaisant aux conditions du régime d'autorisation et de surveillance au
-sens de l'Ordonnance et de la présente loi, dans deux au moins des trois types d'accueil suivants : accueil collectif
-préscolaire, accueil collectif parascolaire, accueil familial de jour ;
+sens de l'Ordonnance et de la présente loi, dans les trois types d'accueil suivants : accueil collectif préscolaire,
+accueil collectif parascolaire primaire, accueil familial de jour. Cette offre peut être proposée dans le cadre d'un
+accord inter-réseaux ;
 b. présenter un plan de développement de l'offre en places d'accueil tendant à une taille optimale tenant compte des
 objectifs fixés par la Fondation conformément à l'article 41 de la présente loi ; ce plan de développement devra être
 actualisé tous les 5 ans ;
@@ -394,7 +510,8 @@ e. établir une politique tarifaire conformément à l'article 29 de la présent
 f. définir en cas d'insuffisance de places des critères de priorité tenant compte notamment du taux d'activité
 professionnelle des parents, de la situation sociale des familles, des besoins en accueil d'urgence ;
 g. distribuer les subventions de la Fondation aux structures d'accueil et de coordination membres du réseau ;
-h. gérer une liste d'attente centralisée documentant l'offre et la demande.
+h. gérer une liste d'attente centralisée documentant l'offre et la demande ;
+i. comporter au moins une structure d'accueil collectif formatrice d'assistant socio-éducatif (ASE).
 2
 Après mise en demeure, la Fondation retire sa reconnaissance si ces conditions ne sont plus respectées.
 Art. 32
@@ -402,6 +519,37 @@ Conséquences de la reconnaissance
 1
 Les réseaux reconnus au sens de l'article 31 bénéficient des subventions versées par la Fondation. Celle-ci en fixe le
 montant.
+2
+Ils en bénéficient également pour les prestations allant au-delà de celles prévues à l'article 4a.
+
+211.22
+
+Droit de la famille
+
+3
+
+La Fondation fixe le montant des subventions.
+
+TITRE IVBIS
+
+ACCUEIL COLLECTIF PARASCOLAIRE SECONDAIRE
+
+Art. 32a
+Organisation et financement
+1
+Les communes financent et organisent de manière indépendante un accueil collectif parascolaire secondaire surveillé.
+Elles peuvent sous leur responsabilité déléguer cette compétence, notamment à des associations sportives, culturelles ou à
+des organisations de jeunesse. Les communes s'assurent que les personnes en contact avec les jeunes n'aient pas fait l'objet
+d'une condamnation en raison d'infractions contre l'intégrité corporelle ou sexuelle ou autres infractions pouvant mettre en
+danger un mineur. A cet effet, elles requièrent des intéressés la production des extraits ordinaire et spécial du casier
+judiciaire.
+2
+Cet accueil n'est pas subventionné par la Fondation.
+Art. 32b
+Participation financière des personnes ayant l'obligation d'entretien
+1
+Les personnes ayant l’obligation d’entretien directe ou indirecte de l’enfant accueilli contribuent au financement de
+l’accueil collectif parascolaire secondaire. Cette contribution financière est fixée par les communes.
 
 TITRE V
 
@@ -436,11 +584,6 @@ d. trois membres proposés par la Chambre consultative;
 e. une présidente, proposée au Conseil d'Etat par les 9 membres mentionnés aux lettres a), b) et c) du présent article.
 2
 Le Conseil d'Etat nomme les membres et la présidente du Conseil de fondation pour un mandat de 5 ans, renouvelable.
-
-211.22
-
-L.accueil de jour des enfants
-
 Art. 36
 Chambre consultative
 1
@@ -465,6 +608,11 @@ Art. 38
 Organe de révision externe
 1
 L'organe de révision externe est nommé par le Conseil d'Etat sur proposition du Conseil de fondation.
+
+211.22
+
+L.accueil de jour des enfants
+
 Art. 39
 Contrôle
 1
@@ -518,36 +666,68 @@ d. des dons, legs et autres contributions et, le cas échéant, de subventions f
 Art. 45
 Contribution de l'Etat6
 1
-La contribution ordinaire de l'Etat est fixée annuellement par décret dans le cadre de la procédure budgétaire, en référence
-au programme de législature.
+La contribution de l'Etat est annuellement fixée à 25% de la masse salariale du personnel éducatif des structures d'accueil
+collectif et des coordinatrices de l’accueil familial de jour rattachées à un réseau d’accueil de jour reconnu.
+1bis
+…
+2
+La contribution de l’Etat comprend sa contribution ordinaire, sa contribution en sa qualité d'employeur et sa contribution
+pour l'aide au démarrage.
+Art. 45a
+Fixation de la contribution
+1
+Sur la base des informations transmises par les réseaux d’accueil de jour, la Fondation établit le montant provisoire pour
+l’année suivante de la masse salariale du personnel éducatif des structures d’accueil de jour et des coordinatrices de
+l’accueil familial de jour rattachées à un réseau reconnu. Elle le transmet au département.
+2
+Sur cette base, le Département fixe par décision le montant de la contribution ordinaire de l’Etat à la Fondation.
+Art. 45b
+Modalités de versement et adaptation
+1
+Le Département verse à la Fondation le 90% de la contribution ordinaire de l’année en cours en douze tranches .
+2
+Un décompte définitif est établi après le bouclement des comptes de la Fondation sur la base du montant attesté de la
+masse salariale subventionnée et des comptes révisés. Ces documents sont transmis au Département au plus tard le 30 juin
+de l’année suivante.
+3
+Sur cette base, le Département adapte si nécessaire le montant de la contribution et verse le solde dû à la Fondation. Si le
+montant excède la contribution déjà versée, la Fondation restitue le montant au département.
 
 211.22
 
 Droit de la famille
 
-1bis
-
-Les modalités de versement et le suivi de la subvention font l'objet d'une convention entre le Conseil d'Etat et la
-Fondation.
+Art. 45c
+Suivi budgétaire
+1
+La Fondation est responsable du suivi budgétaire du dispositif financier prévu dans la présente loi, tant au niveau de la
+Fondation elle-même qu’à celui des réseaux d’accueil de jour. Les réseaux lui fournissent à cet égard les informations
+nécessaires.
+Art. 45d
+Contrôle et suivi
+1
+Le Département contrôle que la Fondation utilise les ressources allouées conformément à la présente loi.
 2
-Au surplus, l'Etat contribue au financement de la Fondation en sa qualité d'employeur et par sa contribution pour l'aide au
-démarrage.
+La Fondation est tenue de fournir au Département les informations nécessaires concernant son activité, notamment des
+points de vue comptable, financier et statistique.
+3
+La Fondation signale immédiatement au Département tout fait pouvant influencer de manière significative son résultat
+financier.
 Art. 46
 Contribution des communes6
 1
-La contribution des communes est fixée sous la forme d'un montant par habitant, tous les cinq ans, par décret du Grand
-Conseil, après consultation des communes.
+La contribution des communes est fixée à cinq francs par habitant.
 2
 Au surplus, les communes contribuent au financement de la Fondation en leur qualité d'employeur.
 Art. 47
-Contribution des employeurs
+Contribution des employeurs7
 1
 Les organisations économiques représentatives, reconnues à cet effet par le Conseil d'Etat, fixent le taux des contributions
 versées par les employeurs au fonds de surcompensation.
 2
 Elles consultent le Conseil d'Etat.
 3
-Le taux de contribution ne peut être inférieur à 0,08%.
+Le taux de contribution ne peut être inférieur à 0,16%.
 4
 Une fois le taux de contribution fixé, le Conseil d'Etat le déclare obligatoire pour tous les employeurs du canton.
 5
@@ -591,7 +771,10 @@ d'accueil collectif, des salaires des coordinatrices et du personnel des structu
 de l'offre en places d'accueil et du plan de développement des réseaux d'accueil de jour. Cette subvention peut en plus
 prendre la forme d'une aide au démarrage des structures d'accueil collectif.
 4
-La Fondation fixe les taux, les critères et modalités des subventions octroyées.
+Sous réserve de l’alinéa 5, la Fondation fixe les taux, les critères et modalités des subventions octroyées.
+5
+Les charges salariales du personnel éducatif des structures d’accueil collectif préscolaire et des structures d’accueil
+collectif parascolaire font l’objet d’un même taux de subventionnement.
 Art. 51
 Contrôle
 1
@@ -600,24 +783,45 @@ La Fondation est chargée du contrôle de l'utilisation des subventions qu'elle 
 En outre, les dispositions de la loi sur les subventions As'appliquent en matière de restitution des subventions et de
 sanction.
 
+211.22
 Chapitre II
 
-Par le Département
+L.accueil de jour des enfants
+
+Par le Département en charge de la pédagogie spécialisée
 
 Art. 52
 Encadrement particulier5
 1
-Le Département en charge de la pédagogie spécialiséeApeut subventionner l'encadrement nécessaire à l'accueil d'un enfant
-dont l'état exige une prise en charge particulière notamment en raison d'une maladie, d'un handicap mental, psychique,
-physique, sensoriel ou instrumental, ou de troubles du comportement ou retard du développement.
+Le Département en charge de la pédagogie spécialisée peut subventionner l’encadrement nécessaire à l’accueil d’un
+enfant ou d’un jeune dont l’état exige une prise en charge éducative particulière principalement en raison d’un trouble
+invalidant ou d’une déficience.
 2
-Il peut aussi subventionner des structures d'accueil spécialement destinées à l'accueil de tels enfants.
+…
+3
+Le règlement précise les modalités de collaboration entre le Département en charge de l’accueil de jour et le Département
+en charge de la pédagogie spécialisée.
 
-211.22
+TITRE VIBIS
+
+STRUCTURES D’ACCUEIL SPECIALISEES
+
+Art. 52a
+1
+
+Le Département en charge de la pédagogie spécialisée peut reconnaître des structures d’accueil préscolaire ou parascolaire
+spécialement destinées aux enfants ou aux jeunes dont l’état exige une prise en charge particulière en raison d’un trouble
+invalidant ou d’une déficience au sens de la loi sur la pédagogie spécialisée.
+2
+Il alloue des subventions à l'exploitation aux structures reconnues en vertu de l'alinéa précédent.
+3
+Au sein de ces structures, l’accueil collectif parascolaire secondaire peut s’étendre à l’accueil du matin avant l’école et de
+l’après-midi après l’école si le besoin est établi en raison du trouble invalidant ou de la déficience.
+4
+Le Département en charge de la pédagogie spécialisée fixe la contribution financière qui peut être attendue de la part des
+personnes ayant l’obligation d’entretien des enfants ou des jeunes accueillis au sein de ces structures.
 
 TITRE VII
-
-L.accueil de jour des enfants
 
 STRUCTURES D'ACCUEIL EXPLOITÉES PAR L'ETAT
 
@@ -672,6 +876,11 @@ déposer auprès de l'autorité compétente la demande d'autorisation conformém
 Les personnes pratiquant l'accueil familial de jour au bénéfice d'une autorisation selon les usages antérieurs à l'entrée en
 vigueur de la présente loi sont mises au bénéfice d'une autorisation sans procédure d'enquête supplémentaire par l'autorité
 compétente, sous réserve de la présentation d'un extrait du casier judiciaire de toute personne vivant dans le même foyer.
+
+211.22
+
+Droit de la famille
+
 Art. 59
 Rétrocession possible de la contribution-socle (communes) et de la contribution employeurs
 1
@@ -707,11 +916,6 @@ Le règlement Afixe les conditions auxquelles la Fondation reconnaît les résea
 pas la convention collective de travail.
 3
 Les statuts du personnel cantonal et des personnels communaux sont réservés.
-
-211.22
-
-Droit de la famille
-
 Art. 63
 Entrée en vigueur
 1
@@ -721,7 +925,6 @@ lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la dat
 TITRE X
 
 DISPOSITIONS TRANSITOIRES DE LA LOI DU 27 AOÛT 2013
-
 Art. 2
 Disposition transitoire
 1
@@ -731,10 +934,73 @@ de l'accueil de jour des enfants d'en principe 0.8% par an jusqu'en 2017.
 La contribution ordinaire de l'Etat au budget annuel de la FAJE est fixée par un décret soumis en 2013 pour l'année
 scolaire 2013-2014 et l'année scolaire 2014-2015 ; en 2014 pour l'année scolaire 2015-2016 ; en 2015 pour l'année
 scolaire 2016-2017 ; et en 2016 pour l'année scolaire 2017-2018.
+TITRE XI
+
+DISPOSITIONS TRANSITOIRES DE LA LOI DU 29 SEPTEMBRE 2015
+
+Art. 2
+Disposition transitoire
+1
+Le taux de contribution minimum des employeurs selon l’article 47, alinéa 3, est fixé à 0,12% pour les
+années 2017 et 2018.
+2
+La procédure de fixation du taux réglée à l’article 47 n’est pas applicable aux modifications du taux découlant de la
+présente loi. Ces modifications sont déclarées obligatoires pour tous les employeurs du canton.
+
+TITRE XII
+
+DISPOSITIONS TRANSITOIRES DE LA LOI DU 31.01.2017
+
+Art. 2
+Disposition transitoire
+1
+Dès l’entrée en vigueur de la présente loi, les communes disposent d'un délai de 3 ans pour organiser l’accueil du matin
+pour les élèves scolarisés de la 1 ère année primaire à la 6 ème année primaire. Elles disposent également d’un délai de 3 ans
+pour organiser l’accueil de l’après-midi pour les enfants scolarisés de la 5 ème à la 8 ème année primaire.
+Art. 3
+Disposition transitoire pour l’édiction du cadre de référence (article 6b)
+1
+Le cadre de référence pour l’accueil parascolaire en vigueur au moment de l’entrée en vigueur de la présente loi demeure
+applicable tant que l’EIAP n’en a pas édicté.
+
+211.22
+
+L.accueil de jour des enfants
+
+Art. 4
+Disposition transitoire pour l’évaluation du cadre de référence (article 6c)
+1
+Dans les deux ans suivant l’entrée en vigueur du cadre de référence de l'EIAP, l’EIAP et l’Office procèdent à une
+première évaluation de la mise en œuvre du cadre de référence.
+Art. 5
+Disposition transitoire pour la contribution de l’Etat (article 45)
+1
+La contribution de l’Etat à la FAJE est fixée pour 2017 par décret dans le cadre de la procédure budgétaire.
+2
+La contribution de l’Etat prévue à l’article 45, alinéa 1, est fixée dans le budget 2018 à 17% de la masse salariale du
+personnel éducatif des structures d’accueil collectif et des coordinatrices de l’accueil de jour des enfants, rattachées à un
+réseau d’accueil de jour reconnu. Elle augmente de 1.6% par an pour atteindre 25% en 2023.
+3
+De 2017 à 2022, la contribution de l’Etat comprend sa contribution ordinaire, sa contribution en sa qualité d’employeur,
+sa contribution pour l’aide au démarrage et la contribution complémentaire pour l’accueil parascolaire au sens du décret
+fixant la contribution complémentaire de l’Etat pour l’accueil parascolaire pour la période de 2016 à 2022.
+4
+Le Conseil d’Etat présente un projet de décret portant sur le dépassement, si l’augmentation annuelle de la contribution de
+l’Etat calculée conformément à l’alinéa 2 est supérieure par rapport à l’année 2015 à :
+– 16,93 millions en 2018
+– 23,83 millions en 2019
+– 34,63 millions en 2020
+– 41,63 millions en 2021
+– 48,63 millions en 2022 et 2023.
+Art. 6
+Disposition transitoire - terminologie
+1
+Dans toute la loi, les désignations de personnes ou de fonctions sont au masculin, même si elles désignent indifféremment
+un homme ou une femme.
 Entrée en vigueur : 01.09.2006, à l'exception des articles 44 à 52 qui entrent en vigueur le 01.01.2007
 
 en vigueur
-Etat au 01.12.2013
+Etat au 01.01.2017
 
 Tableau des modifications ( LAJE )
 
@@ -1082,12 +1348,415 @@ Art.
 Alinéa(s)
 3
 
+211.22-08
+
 En vigueur le
 
 Etat
 Modification
 
 historique
+
+ev le 01.01.2018
+
+modif. en
+bloc le 31.01.2017
+
+(RA/FAO 14.02.2017)
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+T2, C2
+
+Modification
+
+historique
+
+T4bis
+
+Introduction
+
+historique
+
+T6, C2
+
+Modification
+
+historique
+
+T6bis
+
+Introduction
+
+historique
+
+T12
+
+Introduction
+
+historique
+
+Art.
+T1bis
+
+Alinéa(s)
+
+(RA/FAO 05.05.2017)
+
+1
+
+1 a,b
+
+Modification
+
+historique
+
+2
+
+1
+
+Modification
+
+historique
+
+3
+
+1b
+
+Modification
+
+historique
+
+3a
+
+Introduction
+
+historique
+
+4a
+
+Introduction
+
+historique
+
+5
+
+1
+
+Modification
+
+historique
+
+6
+
+t,1-3
+
+Modification
+
+historique
+
+6
+
+4
+
+Abrogation
+
+historique
+
+6a
+
+Introduction
+
+historique
+
+6b
+
+Introduction
+
+historique
+
+6c
+
+Introduction
+
+historique
+
+6d
+
+Introduction
+
+historique
+
+6e
+
+Introduction
+
+historique
+
+7
+
+t,1
+
+Modification
+
+historique
+
+7
+
+2
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+7a
+9
+
+t,1,2
+
+Modification
+
+historique
+
+9
+
+2
+
+Abrogation
+
+historique
+
+9
+
+4,5
+
+Introduction
+
+historique
+
+10
+
+1
+
+Modification
+
+historique
+
+11
+
+1-3
+
+Modification
+
+historique
+
+11a
+
+Introduction
+
+historique
+
+12
+
+Abrogation
+
+historique
+
+13
+
+1,2
+
+Modification
+
+historique
+
+13
+
+3
+
+Introduction
+
+historique
+
+14
+
+1
+
+Modification
+
+historique
+
+16
+
+1,3
+
+Modification
+
+historique
+
+21
+
+1
+
+Modification
+
+historique
+
+27
+
+1bis,
+1ter,1quater
+
+Introduction
+
+historique
+
+29
+
+1bis
+
+Introduction
+
+historique
+
+31
+
+1a
+
+Modification
+
+historique
+
+31
+
+1i
+
+Introduction
+
+historique
+
+32
+
+2,3
+
+Introduction
+
+historique
+
+32a
+
+Introduction
+
+historique
+
+32b
+
+Introduction
+
+historique
+
+45
+
+1,2
+
+Modification
+
+historique
+
+45
+
+1bis
+
+Introduction
+
+historique
+
+45a
+
+Introduction
+
+historique
+
+45b
+
+Introduction
+
+historique
+
+45c
+
+Introduction
+
+historique
+
+45d
+
+Introduction
+
+historique
+
+46
+
+1
+
+Modification
+
+historique
+
+50
+
+4
+
+Modification
+
+historique
+
+50
+
+5
+
+Introduction
+
+historique
+
+52
+
+1
+
+Modification
+
+historique
+
+52
+
+2
+
+Abrogation
+
+historique
+
+52
+
+3
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+52a
 
 Tableau des commentaires (LAJE)
 
@@ -1103,39 +1772,6 @@ du 20.06.2006
 Préambule
 Comm. A : Constitution du canton de Vaud du 14.03.2003 (RSV 101.01)
 Comm. B : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
-vue d'adoption (RS 211.222.338)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
-vue d'adoption (RS 211.222.338)
-
-Art. 6
-
-lien vers article
-
-Comm. A : Actuellement Département des infrastructures et des ressources humaines
-Comm. B : Office de l'accueil de jour des enfants
-Comm. C : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
-vue d'adoption (RS 211.222.338)
-Comm. D : Loi du 28.02.1956 sur les communes (RSV 175.11)
-
-Art. 10
-
-lien vers article
-
-Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
-vue d'adoption (RS 211.222.338)
-Comm. B : Règlement du 13 décembre 2006 d'application de la loi du 20 juin 2006 sur l'accueil de jour des
-enfants ( RSV 211.22.1)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Ordonnance fédérale du 10.10.2012 réglant le placement d'enfants à des ﬁns d'entretien et en
 vue d'adoption (RS 211.222.338)
 
 Art. 16
