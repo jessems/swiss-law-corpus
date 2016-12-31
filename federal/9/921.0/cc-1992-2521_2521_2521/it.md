@@ -5,1257 +5,726 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521"
 title: "Legge federale del 4 ottobre 1991 sulle foreste (Legge forestale, LFo)"
 short: "LFo"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20130701-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20170101/it/xml/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20170101-it-xml-1.xml"
+format: "akn"
 ---
+
+921.0
 
 Legge federale sulle foreste
 
-921.0
-
 (Legge forestale, LFo)
-del 4 ottobre 1991 (Stato 1° luglio 2013)
+
+del 4 ottobre 1991 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 24, 24sexies , 24septies e 31bis della Costituzione federale1;2
-visto il messaggio del Consiglio federale del 29 giugno 19883,
+
+visti gli articoli 74 capoverso 1, 77 capoversi 2 e 3, 78 capoverso 4 e 95 capoverso 1 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 29 giugno 1988[^3],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Scopo
+###### Art. 1 Scopo
 
-1 La presente legge ha lo scopo di:
+<sup>1</sup>
 
-a.
+La presente legge ha lo scopo di:
 
-garantire la conservazione della foresta nella sua estensione e ripartizione
-geografica;
+- a. garantire la conservazione della foresta nella sua estensione e ripartizione geografica;
+- b. proteggere la foresta come ambiente naturale di vita;
+- c. garantire che la foresta possa svolgere le sue funzioni, in particolare protettive, sociali ed economiche (funzioni della foresta);
+- d. promuovere e tutelare l’economia forestale.
 
-b.
+<sup>2</sup> Deve inoltre contribuire a proteggere la vita umana e beni materiali considerevoli da valanghe, scoscendimenti, erosione e cadute di pietre (catastrofi naturali).
 
-proteggere la foresta come ambiente naturale di vita;
+###### Art. 2 Definizione di foresta
 
-c.
+<sup>1</sup> Si considera foresta ogni superficie coperta da[^4] alberi o arbusti forestali, che possa svolgere funzioni forestali. L’origine, il genere di sfruttamento e la designazione nel registro fondiario non sono elementi rilevanti al riguardo.
 
-garantire che la foresta possa svolgere le sue funzioni, in particolare protettive, sociali ed economiche (funzioni della foresta);
+<sup>2</sup>
 
-d.
+Si considerano inoltre foreste:
 
-promuovere e tutelare l’economia forestale.
+- a. i boschi pascolati, i pascoli alberati e le selve;
+- b. le superfici non alberate o improduttive di un fondo forestale quali radure, strade forestali o altre costruzioni e impianti forestali;
+- c. i fondi gravati dall’obbligo di rimboschimento.
 
-2 Deve inoltre contribuire a proteggere la vita umana e beni materiali considerevoli
+<sup>3</sup> Non si considerano foreste i gruppi isolati di alberi e di arbusti, le siepi, i viali, i giardini, i parchi e gli spazi verdi, le colture d’alberi su terreno aperto e destinate allo sfruttamento a breve scadenza come pure alberi ed arbusti su impianti di sbarramento o su terreni immediatamente antistanti.
 
-da valanghe, scoscendimenti, erosione e cadute di pietre (catastrofi naturali).
-Art. 2
+<sup>4</sup> Entro i limiti fissati dal Consiglio federale, i Cantoni possono stabilire larghezza, superficie ed età che deve avere un’estensione boschiva spontanea come anche larghezza e superficie che devono avere altre aree boschive per essere considerate foreste. I criteri cantonali non sono tuttavia determinanti se un’area svolge funzioni sociali o protettive particolarmente importanti.
 
-Definizione di foresta
-
-1 Si considera foresta ogni superficie coperta da4 alberi o arbusti forestali, che possa
-
-svolgere funzioni forestali. L’origine, il genere di sfruttamento e la designazione nel
-registro fondiario non sono elementi rilevanti al riguardo.
-2 Si considerano inoltre foreste:
-
-a.
-
-i boschi pascolati, i pascoli alberati e le selve;
-
-b.
-
-le superfici non alberate o improduttive di un fondo forestale quali radure,
-strade forestali o altre costruzioni e impianti forestali;
-
-c.
-
-i fondi gravati dall’obbligo di rimboschimento.
-
-RU 1992 2521
-1
-Queste disp. corrispondono agli art. 74, 77, 78, 94 e 95 della Cost. federale del
-18 apr. 1999 (RS 101).
-2
-Nuovo testo giusta in n. 9 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
-in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
-3
-FF 1988 III 137
-4
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-
-1
-
-921.0
-
-Foreste
-
-3 Non si considerano foreste i gruppi isolati di alberi e di arbusti, le siepi, i viali, i
-giardini, i parchi e gli spazi verdi, le colture d’alberi su terreno aperto e destinate
-allo sfruttamento a breve scadenza come pure alberi ed arbusti su impianti di sbarramento o su terreni immediatamente antistanti.
-4 Entro i limiti fissati dal Consiglio federale, i Cantoni possono stabilire larghezza,
-
-superficie ed età che deve avere un’estensione boschiva spontanea come anche larghezza e superficie che devono avere altre aree boschive per essere considerate
-foreste. I criteri cantonali non sono tuttavia determinanti se un’area svolge funzioni
-sociali o protettive particolarmente importanti.
-Art. 3
-
-Conservazione della foresta
+###### Art. 3 Conservazione della foresta
 
 L’area forestale non va diminuita.
 
-Capitolo 2: Protezione della foresta da interventi nocivi
-Sezione 1: Dissodamento e accertamento del carattere forestale
-Art. 4
+# Capitolo 2: Protezione della foresta da interventi nocivi
 
-Definizione del dissodamento
+## Sezione 1: Dissodamento e accertamento del carattere forestale
 
-Si considera dissodamento ogni cambiamento, durevole o temporaneo, delle finalità
-del suolo boschivo.
-Art. 5
+###### Art. 4 Definizione del dissodamento
 
-Divieto di dissodamento e deroghe
+Si considera dissodamento ogni cambiamento, durevole o temporaneo, delle finalità del suolo boschivo.
 
-1 I dissodamenti sono vietati.
-2 Può essere concessa deroga se il richiedente comprova l’esistenza di gravi motivi
+###### Art. 5 Divieto di dissodamento e deroghe
 
-preponderanti rispetto all’interesse alla conservazione della foresta, e sono inoltre
-adempiute le condizioni seguenti:
-a.
+<sup>1</sup> I dissodamenti sono vietati.
 
-l’opera per la quale si richiede il dissodamento è attuabile soltanto nel luogo
-previsto;
+<sup>2</sup>
 
-b.
+Può essere concessa deroga se il richiedente comprova l’esistenza di gravi motivi preponderanti rispetto all’interesse alla conservazione della foresta, e sono inoltre adempiute le condizioni seguenti:
 
-l’opera soddisfa materialmente alle condizioni della pianificazione del territorio;
+- a. l’opera per la quale si richiede il dissodamento è attuabile soltanto nel luogo previsto;
+- b. l’opera soddisfa materialmente alle condizioni della pianificazione del territorio;
+- c. il dissodamento non comporta seri pericoli per l’ambiente.
 
-c.
+<sup>3</sup> Non sono gravi motivi gli interessi finanziari, come un più redditizio sfruttamento del suolo o l’acquisizione di terreno a buon mercato per scopi non forestali.
 
-il dissodamento non comporta seri pericoli per l’ambiente.
+<sup>3bis</sup> Quando un’autorità deve decidere in merito all’autorizzazione per la costruzione di impianti per l’impiego di energie rinnovabili e di impianti di trasporto e distribuzione di energia, nella ponderazione degli interessi l’interesse nazionale alla realizzazione di questi progetti è considerato equivalente ad altri interessi nazionali.[^5]
 
-3 Non sono gravi motivi gli interessi finanziari, come un più redditizio sfruttamento
+<sup>4</sup> Va tenuto conto della protezione della natura e del paesaggio.
 
-del suolo o l’acquisizione di terreno a buon mercato per scopi non forestali.
-4 Va tenuto conto della protezione della natura e del paesaggio.
-5 I permessi di dissodamento hanno validità limitata.
+<sup>5</sup> I permessi di dissodamento hanno validità limitata.
 
-2
+###### Art. 6[^6] Competenza
 
-921.0
+<sup>1</sup>
 
-Legge forestale
+Le deroghe sono accordate:
 
-Art. 65
+- a. dalle autorità federali, quando decidono sulla costruzione o la modifica di un’opera per cui occorre un dissodamento;
+- b. dalle autorità cantonali, quando decidono sulla costruzione o la modifica di un’opera per cui occorre un dissodamento.
 
-Competenza
+<sup>2</sup>
 
-1 Le deroghe sono accordate:
+Prima di accordare una deroga in materia di dissodamento, l’autorità cantonale consulta l’Ufficio federale dell’ambiente[^7] (Ufficio federale) se:
 
-a.
+- a. il dissodamento interessa una superficie superiore a 5000 m<sup>2</sup>; quando per la stessa opera sono presentate più domande di dissodamento, è determinante la superficie totale;
+- b. l’area forestale da dissodare si estende sul territorio di più Cantoni.
 
-dalle autorità federali, quando decidono sulla costruzione o la modifica di
-un’opera per cui occorre un dissodamento;
+###### Art. 7[^8] Rimboschimento compensativo
 
-b.
+<sup>1</sup> Ogni dissodamento va compensato nella medesima regione in natura e con essenze stanziali.
 
-dalle autorità cantonali, quando decidono sulla costruzione o la modifica di
-un’opera per cui occorre un dissodamento.
+<sup>2</sup>
 
-2 Prima di accordare una deroga in materia di dissodamento, l’autorità cantonale
+Invece del compenso in natura è possibile adottare provvedimenti equivalenti a favore della protezione della natura e del paesaggio:
 
-consulta l’Ufficio federale dell’ambiente6 (Ufficio federale) se:
-a.
+- a. nelle zone con superficie forestale[^9] in crescita;
+- b. nelle altre zone, in casi eccezionali, per riguardo a terre coltive e a zone di pregio ecologico o paesistico particolare.
 
-il dissodamento interessa una superficie superiore a 5000 m2; quando per la
-stessa opera sono presentate più domande di dissodamento, è determinante la
-superficie totale;
+<sup>3</sup>
 
-b.
+È possibile rinunciare al rimboschimento compensativo in caso di dissodamento:
 
-l’area forestale da dissodare si estende sul territorio di più Cantoni.
-Rimboschimento compensativo
+- a. di estensioni boschive cresciute spontaneamente negli ultimi 30 anni, al fine di recuperare terreni agricoli;
+- b. volto a garantire la protezione contro le piene e la rivitalizzazione delle acque;
+- c. per conservare e valorizzare i biotopi secondo gli articoli 18*a* e 18*b* capoverso 1 della legge federale del 1° luglio 1966[^10] sulla protezione della natura e del paesaggio.
 
-Art. 77
+<sup>4</sup> Se nel corso dei 30 anni successivi il terreno agricolo recuperato secondo il capoverso 3 lettera a è destinato a un’altra utilizzazione, il rimboschimento compensativo deve essere effettuato a posteriori.
 
-1 Ogni dissodamento va compensato nella medesima regione in natura e con essenze
+###### Art. 8[^11]
 
-stanziali.
-2 Invece del compenso in natura è possibile adottare provvedimenti equivalenti a
+###### Art. 9 Compensazione
 
-favore della protezione della natura e del paesaggio:
-a.
+I Cantoni curano che i vantaggi considerevoli derivanti da permessi di dissodamento, non contemplati dall’articolo 5 della legge federale del 22 giugno 1979[^12] sulla pianificazione del territorio (LPT), siano equamente compensati.
 
-nelle zone con superficie forestale8 in crescita;
+###### Art. 10 Accertamento del carattere forestale
 
-b.
+<sup>1</sup> Chi comprova un interesse degno di protezione può far accertare dal Cantone il carattere forestale di un fondo.
 
-nelle altre zone, in casi eccezionali, per riguardo a terre coltive e a zone di
-pregio ecologico o paesistico particolare.
+<sup>2</sup>
 
-3 È possibile rinunciare al rimboschimento compensativo in caso di dissodamento:
+Al momento dell’emanazione e dell’adattamento dei piani di utilizzazione ai sensi della LPT[^13] sulla pianificazione del territorio è ordinato un accertamento del carattere forestale:
 
-a.
+- a. laddove le zone edificabili confinano o confineranno in futuro con la foresta;
+- b. laddove, al di fuori delle zone edificabili, il Cantone intende impedire l’avanzamento della foresta.[^14]
 
-di estensioni boschive cresciute spontaneamente negli ultimi 30 anni, al fine
-di recuperare terreni agricoli;
+<sup>3</sup> Se la domanda d’accertamento è in relazione con una domanda di dissodamento, la competenza è regolata dall’articolo 6. L’autorità federale competente decide su richiesta dell’autorità cantonale competente.[^15]
 
-b.
+## Sezione 2: Foresta e pianificazione del territorio
 
-volto a garantire la protezione contro le piene e la rivitalizzazione delle
-acque;
+###### Art. 11 Dissodamento e permesso di costruire
 
-c.
+<sup>1</sup> Il permesso di dissodare non dispensa dalla domanda d’autorizzazione edilizia prevista dalla LPT[^16].
 
-per conservare e valorizzare i biotopi secondo gli articoli 18a e 18b capoverso 1 della legge federale del 1° luglio 19669 sulla protezione della natura
-e del paesaggio.
+<sup>2</sup> Se un progetto edilizio richiede sia un permesso di dissodamento sia un’autorizzazione eccezionale per la costruzione fuori della zona edificabile, l’autorizzazione eccezionale può essere rilasciata solo d’intesa con l’autorità competente secondo l’articolo 6 della presente legge.
 
-4 Se nel corso dei 30 anni successivi il terreno agricolo recuperato secondo il capo-
+###### Art. 12 Inclusione della foresta nei piani di utilizzazione
 
-verso 3 lettera a è destinato a un’altra utilizzazione, il rimboschimento compensativo
-deve essere effettuato a posteriori.
-5
+L’inclusione di foreste in una zona d’utilizzazione è subordinata a un permesso di dissodamento.
 
-6
-7
-8
-9
+###### Art. 13 Delimitazione tra foreste e zone d’utilizzazione[^17]
 
-Nuovo testo giusta il n. I 17 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1981; FF 2011 3955 3985).
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-RS 451
+<sup>1</sup> I margini forestali definiti secondo l’articolo 10 capoverso 2 sono integrati nei piani d’utilizzazione.[^18]
 
-3
+<sup>2</sup> I nuovi popolamenti al di fuori di questi margini forestali non sono considerati foreste.
 
-921.0
+<sup>3</sup> I margini forestali possono essere sottoposti a una procedura di accertamento del carattere forestale secondo l’articolo 10 se i piani d’utilizzazione sono adattati e le condizioni reali sono mutate in modo sostanziale.[^19]
 
-Foreste
+## Sezione 3: Accesso alla foresta e circolazione in foresta
 
-Art. 810
-Art. 9
+###### Art. 14 Accessibilità
 
-Compensazione
+<sup>1</sup> I Cantoni provvedono affinché la foresta sia accessibile al pubblico.
 
-I Cantoni curano che i vantaggi considerevoli derivanti da permessi di dissodamento, non contemplati dall’articolo 5 della legge federale del 22 giugno 197911
-sulla pianificazione del territorio (LPT), siano equamente compensati.
-Art. 10
+<sup>2</sup>
 
-Accertamento del carattere forestale
+Se la conservazione della foresta o altri interessi pubblici, quale segnatamente la protezione di piante e di animali selvatici lo esigono, i Cantoni:
 
-1 Chi comprova un interesse degno di protezione può far accertare dal Cantone il
+- a. limitano l’accesso a determinate zone forestali;
+- b. assoggettano ad autorizzazione l’organizzazione di grandi manifestazioni nella foresta.
 
-carattere forestale di un fondo.
-2 Al momento dell’emanazione e dell’adattamento dei piani di utilizzazione ai sensi
+###### Art. 15 Circolazione di veicoli a motore
 
-della LPT12 sulla pianificazione del territorio è ordinato un accertamento del carattere forestale:
-a.
+<sup>1</sup> I veicoli a motore possono circolare in foresta e su strade forestali soltanto a fini forestali. Il Consiglio federale regola le eccezioni per l’esercito e per altri compiti d’interesse pubblico.
 
-laddove le zone edificabili confinano o confineranno in futuro con la foresta;
+<sup>2</sup> I Cantoni possono ammettere sulle strade forestali altre categorie d’utenti, purché la conservazione della foresta o altri pubblici interessi non vi si oppongano.
 
-b.
+<sup>3</sup> I Cantoni provvedono a una segnaletica adeguata e ai controlli necessari. Laddove la segnaletica e i controlli non fossero sufficienti, possono installare barriere.
 
-laddove, al di fuori delle zone edificabili, il Cantone intende impedire
-l’avanzamento della foresta.13
+## Sezione 4: Protezione della foresta da altri interventi nocivi
 
-3 Se la domanda d’accertamento è in relazione con una domanda di dissodamento, la
+###### Art. 16 Utilizzazioni nocive
 
-competenza è regolata dall’articolo 6.
+<sup>1</sup> Sono vietate le utilizzazioni che, pur non essendo dissodamenti secondo l’articolo 4, intralciano o mettono in pericolo le funzioni o la gestione della foresta. I diritti inerenti a tali utilizzazioni vanno riscattati, se necessario mediante esproprio. I Cantoni emanano le disposizioni necessarie.
 
-Sezione 2: Foresta e pianificazione del territorio
-Art. 11
+<sup>2</sup> Per gravi motivi le autorità competenti possono autorizzare tali utilizzazioni, subordinandole a oneri e condizioni.[^20]
 
-Dissodamento e permesso di costruire
+###### Art. 17 Distanza dalla foresta
 
-1 Il permesso di dissodare non dispensa dalla domanda d’autorizzazione edilizia pre-
+<sup>1</sup> Le costruzioni e gli impianti in vicinanza della foresta sono ammissibili soltanto se non ne pregiudicano la conservazione, la cura e l’utilizzazione.
 
-vista dalla LPT14.
-2 Se un progetto edilizio richiede sia un permesso di dissodamento sia un’autorizza-
+<sup>2</sup> I Cantoni prescrivono per costruzioni ed impianti un’adeguata distanza minima dalla foresta, in funzione della situazione di quest’ultima e dell’altezza prevedibile dei suoi alberi.
 
-zione eccezionale per la costruzione fuori della zona edificabile, l’autorizzazione
-eccezionale può essere rilasciata solo d’intesa con l’autorità competente secondo
-l’articolo 6 della presente legge.
-Art. 12
+<sup>3</sup> Per gravi motivi le autorità competenti possono autorizzare la riduzione della distanza minima, subordinandola a oneri e condizioni.[^21]
 
-Inclusione della foresta nei piani di utilizzazione
+###### Art. 18 Sostanze pericolose per l’ambiente
 
-L’inclusione di foreste in una zona d’utilizzazione è subordinata a un permesso di
-dissodamento.
+È vietato l’uso in foresta di sostanze pericolose per l’ambiente. La legislazione sulla protezione dell’ambiente regola le eccezioni.
 
-10
-11
-12
-13
-14
+# Capitolo 3: Protezione dalle catastrofi naturali
 
-4
+###### Art. 19
 
-Abrogato dal n. I della LF del 16 mar. 2012, con effetto dal 1° lug. 2013 (RU 2013 1981;
-FF 2011 3955 3985).
-RS 700
-RS 700
-Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1981; FF 2011 3955 3985).
-RS 700
+Se la protezione della vita umana o di beni materiali considerevoli lo esige, i Cantoni provvedono alla sicurezza delle zone soggette a valanghe, scoscendimento di terreno, erosione o cadute di pietre, come pure alle opere forestali per la correzione dei torrenti.[^22] Per quanto possibile sono utilizzati metodi rispettosi della natura.
 
-921.0
+# Capitolo 4: Cura ed utilizzazione della foresta
 
-Legge forestale
+## Sezione 1: Gestione della foresta
 
-Art. 13
+###### Art. 20 Principi della gestione
 
-Delimitazione tra foreste e zone d’utilizzazione15
+<sup>1</sup> La foresta va gestita in modo che possa adempiere le proprie funzioni durevolmente e senza restrizioni (continuità[^23]).
 
-1 I margini forestali definiti secondo l’articolo 10 capoverso 2 sono integrati nei
+<sup>2</sup> I Cantoni emanano le necessarie prescrizioni di pianificazione e di gestione. Al riguardo tengono conto delle esigenze dell’approvvigionamento di legname, di una selvicoltura naturalistica[^24] e della protezione della natura e del paesaggio.
 
-piani d’utilizzazione.16
-2 I nuovi popolamenti al di fuori di questi margini forestali non sono considerati
+<sup>3</sup> Se lo stato e la conservazione della foresta lo permettono, segnatamente per ragioni di natura ecologica e paesistica si può desistere interamente o in parte dalla manutenzione e dallo sfruttamento.
 
-foreste.
-3 I margini forestali possono essere sottoposti a una procedura di accertamento del
+<sup>4</sup> Per garantire la conservazione della molteplicità delle specie animali e vegetali, i Cantoni possono circoscrivere riserve forestali di ampiezza adeguata.
 
-carattere forestale secondo l’articolo 10 se i piani d’utilizzazione sono adattati e le
-condizioni reali sono mutate in modo sostanziale.17
+<sup>5</sup> Se il mantenimento della funzione protettiva lo esige, i Cantoni devono garantire un minimo di cure.
 
-Sezione 3: Accesso alla foresta e circolazione in foresta
-Art. 14
+###### Art. 21 Sfruttamento del legno
 
-Accessibilità
+Il taglio d’alberi nella foresta è subordinato all’autorizzazione del servizio forestale. I Cantoni possono prevedere eccezioni.
 
-1 I Cantoni provvedono affinché la foresta sia accessibile al pubblico.
-2 Se la conservazione della foresta o altri interessi pubblici, quale segnatamente la
+###### Art. 21a[^25] Sicurezza sul lavoro
 
-protezione di piante e di animali selvatici lo esigono, i Cantoni:
-a.
+Per garantire la sicurezza sul lavoro, i mandatari che svolgono lavori di raccolta del legname nella foresta devono dimostrare che la manodopera impiegata ha seguito un corso riconosciuto dalla Confederazione di sensibilizzazione sui pericoli connessi ai lavori forestali.
 
-limitano l’accesso a determinate zone forestali;
+###### Art. 22 Divieto di taglio raso
 
-b.
+<sup>1</sup> Sono vietati i tagli rasi e le forme di sfruttamento d’effetto equivalente.
 
-assoggettano ad autorizzazione l’organizzazione di grandi manifestazioni
-nella foresta.
+<sup>2</sup> I Cantoni possono accordare eccezioni per particolari misure selvicolturali.
 
-Art. 15
+###### Art. 23 Ripopolamento di radure
 
-Circolazione di veicoli a motore
+<sup>1</sup> Le radure dovute ad interventi umani o a fenomeni naturali, compromettenti la stabilità o la funzione protettiva della foresta, devono essere ripopolate.
 
-1 I veicoli a motore possono circolare in foresta e su strade forestali soltanto a fini
+<sup>2</sup> Se è impossibile il ripopolamento per rigenerazione naturale, si provvede con alberi ed arbusti stanziali.
 
-forestali. Il Consiglio federale regola le eccezioni per l’esercito e per altri compiti
-d’interesse pubblico.
-2 I Cantoni possono ammettere sulle strade forestali altre categorie d’utenti, purché
+###### Art. 24[^26] Materiale di riproduzione forestale
 
-la conservazione della foresta o altri pubblici interessi non vi si oppongano.
-3 I Cantoni provvedono a una segnaletica adeguata e ai controlli necessari. Laddove
+<sup>1</sup> Il materiale di riproduzione destinato alle piantagioni forestali deve essere sano ed appropriato al luogo.
 
-la segnaletica e i controlli non fossero sufficienti, possono installare barriere.
+<sup>2</sup> Il Consiglio federale emana prescrizioni circa la provenienza, l’uso, il commercio e la protezione di tale materiale.
 
-Sezione 4: Protezione della foresta da altri interventi nocivi
-Art. 16
+###### Art. 25 Alienazione e spartizione
 
-Utilizzazioni nocive
+<sup>1</sup> L’alienazione di foresta appartenente a Comuni o a corporazioni e la spartizione di foresta richiedono un’autorizzazione cantonale. Quest’ultima può essere accordata soltanto se le funzioni forestali non ne siano ostacolate.
 
-1 Sono vietate le utilizzazioni che, pur non essendo dissodamenti secondo l’arti-
+<sup>2</sup> Se l’alienazione o la spartizione sono anche subordinate ad autorizzazioni in virtù della legge federale del 4 ottobre 1991[^27] sul diritto fondiario rurale, i Cantoni provvedono a riunire le due procedure e concluderle con decisione unica.
 
-colo 4, intralciano o mettono in pericolo le funzioni o la gestione della foresta. I
-15
-16
-17
+## Sezione 2: Prevenzione e riparazione dei danni alla foresta
 
-Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1981; FF 2011 3955 3985).
-Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1981; FF 2011 3955 3985).
-Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013
-(RU 2013 1981; FF 2011 3955 3985).
+###### Art. 26[^28] Provvedimenti della Confederazione
 
-5
+<sup>1</sup> Il Consiglio federale emana prescrizioni su provvedimenti intesi a prevenire e riparare i danni dovuti a eventi naturali o a organismi nocivi e che possono mettere in grave pericolo la foresta e le sue funzioni.
 
-921.0
+<sup>2</sup> Per la protezione contro gli organismi nocivi può in particolare vietare o limitare l’utilizzazione di determinati organismi, piante e merci e introdurre obblighi di autorizzazione, di notifica, di registrazione e di documentazione.
 
-Foreste
+<sup>3</sup> La Confederazione si adopera affinché siano eseguiti provvedimenti al confine e stabilisce e coordina i provvedimenti intercantonali adottati dai Cantoni all’interno del Paese.
 
-diritti inerenti a tali utilizzazioni vanno riscattati, se necessario mediante esproprio. I
-Cantoni emanano le disposizioni necessarie.
-2 Per gravi motivi i Cantoni possono permettere tali utilizzazioni, subordinandole a
+<sup>4</sup> Gestisce un servizio fitosanitario federale che nel settore della foresta è subordinato all’Ufficio federale.
 
-oneri e condizioni.
-Art. 17
+###### Art. 27 Provvedimenti dei Cantoni
 
-Distanza dalla foresta
+<sup>1</sup> Fatto salvo l’articolo 26, i Cantoni adottano provvedimenti contro le cause e le conseguenze di danni che possono compromettere sostanzialmente la conservazione della foresta e delle sue funzioni. Effettuano in particolare il monitoraggio degli organismi nocivi sul loro territorio.[^29]
 
-1 Le costruzioni e gli impianti in vicinanza della foresta sono ammissibili soltanto se
+<sup>2</sup> Emanano prescrizioni sulla regolamentazione dell’effettivo della selvaggina per assicurare la conservazione della foresta, in particolare la sua rigenerazione naturale mediante essenze stanziali, senza ricorrere a provvedimenti protettivi. Se queste prescrizioni non sono sufficienti, adottano altre misure per prevenire danni da parte della selvaggina.
 
-non ne pregiudicano la conservazione, la cura e l’utilizzazione.
-2 I Cantoni prescrivono per costruzioni ed impianti un’adeguata distanza minima
+###### Art. 27a[^30] Provvedimenti contro gli organismi nocivi
 
-dalla foresta, in funzione della situazione di quest’ultima e dell’altezza prevedibile
-dei suoi alberi.
-Art. 18
+<sup>1</sup> Chi utilizza materiale vegetale deve osservare i principi della protezione dei vegetali.
 
-Sostanze pericolose per l’ambiente
+<sup>2</sup>
 
-È vietato l’uso in foresta di sostanze pericolose per l’ambiente. La legislazione sulla
-protezione dell’ambiente regola le eccezioni.
+In collaborazione con i Cantoni interessati, la Confederazione stabilisce strategie e direttive concernenti provvedimenti contro gli organismi nocivi che possono mettere in grave pericolo la foresta e le sue funzioni. I provvedimenti devono essere eseguiti in modo tale da consentire di:
 
-Capitolo 3: Protezione dalle catastrofi naturali
-Art. 19
-Se la protezione della vita umana o di beni materiali considerevoli lo esige, i Cantoni
-provvedono alla sicurezza delle zone di stacco di valanghe e delle zone soggette a
-scoscendimento di terreno, erosione o cadute di pietre, come pure ad indicare il
-corso dei torrenti in foresta. Per quanto possibile sono utilizzati metodi rispettosi
-della natura.
+- a. eradicare tempestivamente i nuovi organismi nocivi accertati;
+- b. contenere gli organismi nocivi radicati se l’utilità da attendersi prevale sui costi per combatterli;
+- c. sorvegliare, eradicare o contenere gli organismi nocivi anche al di fuori della superficie forestale al fine di proteggere la foresta.
 
-Capitolo 4: Cura ed utilizzazione della foresta
-Sezione 1: Gestione della foresta
-Art. 20
+<sup>3</sup> I detentori di alberi, arbusti, altre piante, colture, materiale vegetale, mezzi di produzione e oggetti che sono o potrebbero essere infestati da organismi nocivi o che sono organismi nocivi devono, in collaborazione con le autorità competenti, eseguirne o accettarne la sorveglianza, l’isolamento, il trattamento o la distruzione.
 
-Principi della gestione
+###### Art. 28 Interventi straordinari nel caso di catastrofi forestali
 
-1 La foresta va gestita in modo che possa adempiere le proprie funzioni durevol-
+Nel caso di catastrofi forestali, l’Assemblea federale può adottare provvedimenti mediante decreto federale di obbligatorietà generale non soggetto a referendum, segnatamente per il mantenimento dell’economia forestale e del legno.
 
-mente e senza restrizioni (continuità18).
-2 I Cantoni emanano le necessarie prescrizioni di pianificazione e di gestione. Al
+###### Art. 28a[^31] Provvedimenti per far fronte ai cambiamenti climatici
 
-riguardo tengono conto delle esigenze dell’approvvigionamento di legname, di una
-selvicoltura naturalistica19 e della protezione della natura e del paesaggio.
-3 Se lo stato e la conservazione della foresta lo permettono, segnatamente per ragioni di natura ecologica e paesistica si può desistere interamente o in parte dalla manutenzione e dallo sfruttamento.
+La Confederazione e i Cantoni adottano provvedimenti che sostengono la foresta nella capacità di adempiere le sue funzioni durevolmente anche in condizioni climatiche mutate.
 
-18
-19
+# Capitolo 5: Provvedimenti promozionali
 
-6
+## Sezione 1: Formazione, consulenza, ricerca e raccolta di dati[^32]
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+###### Art. 29 Compiti formativi della Confederazione
 
-921.0
+<sup>1</sup> La Confederazione coordina e promuove la formazione in campo forestale.[^33]
 
-Legge forestale
+<sup>2</sup> In collaborazione con i Cantoni, provvede alla formazione e alla formazione continua sul piano teorico e pratico in campo forestale a livello di scuola universitaria.[^34]
 
-4 Per garantire la conservazione della molteplicità delle specie animali e vegetali, i
-Cantoni possono circoscrivere riserve forestali di ampiezza adeguata.
-5 Se il mantenimento della funzione protettiva lo esige, i Cantoni devono garantire
+<sup>3</sup> ...[^35]
 
-un minimo di cure.
-Art. 21
+<sup>4</sup> La formazione professionale del personale forestale è regolata dalla legislazione federale sulla formazione professionale. Il Consiglio federale stabilisce i settori di formazione del personale forestale nei quali il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni esegue questa legislazione.[^36]
 
-Sfruttamento del legno
+###### Art. 30 Compiti formativi e consultivi dei Cantoni
 
-Il taglio d’alberi nella foresta è subordinato all’autorizzazione del servizio forestale.
-I Cantoni possono prevedere eccezioni.
-Art. 22
+I Cantoni curano la formazione professionale degli operai forestali e la consulenza ai proprietari di foreste.
 
-Divieto di taglio raso
+###### Art. 31 Ricerca e sviluppo
 
-1 Sono vietati i tagli rasi e le forme di sfruttamento d’effetto equivalente.
-2 I Cantoni possono accordare eccezioni per particolari misure selvicolturali.
+<sup>1</sup>
 
-Art. 23
+La Confederazione può affidare a terzi o sostenere finanziariamente:
 
-Ripopolamento di radure
+- a. la ricerca in materia forestale;
+- b. lo studio e lo sviluppo di provvedimenti per la protezione della foresta da effetti nocivi;
+- c. lo studio e lo sviluppo di provvedimenti volti a proteggere da catastrofi naturali la vita umana e beni materiali considerevoli;
+- d. lo studio e lo sviluppo di provvedimenti volti a migliorare lo smercio e l’utilizzazione del legno.
 
-1 Le radure dovute ad interventi umani o a fenomeni naturali, compromettenti la sta-
+<sup>2</sup> Essa può istituire e mantenere centri di ricerca.
 
-bilità o la funzione protettiva della foresta, devono essere ripopolate.
-2 Se è impossibile il ripopolamento per rigenerazione naturale, si provvede con
+###### Art. 32 Delega di compiti alle associazioni
 
-alberi ed arbusti stanziali.
-Art. 2420
+<sup>1</sup> La Confederazione può affidare ad associazioni d’importanza nazionale compiti interessanti la conservazione della foresta e versar loro, a tale scopo, un aiuto finanziario.
 
-Materiale di riproduzione forestale
+<sup>2</sup> Può affidare compiti d’importanza particolare per determinate regioni, segnatamente nelle regioni di montagna, anche ad associazioni cantonali o regionali.
 
-1 Il materiale di riproduzione destinato alle piantagioni forestali deve essere sano ed
+###### Art. 33 Accertamenti
 
-appropriato al luogo.
-2 Il Consiglio federale emana prescrizioni circa la provenienza, l’uso, il commercio e
+<sup>1</sup> La Confederazione provvede ad accertamenti periodici circa l’ubicazione, le funzioni e lo stato della foresta, circa la produzione e l’utilizzazione del legno, nonché circa le strutture e la situazione economica delle aziende forestali. I proprietari di foreste e gli organi responsabili di aziende dell’economia forestale o del legno devono dare alle autorità le informazioni necessarie e, all’occorrenza, tollerare inchieste.
 
-la protezione di tale materiale.
-Art. 25
+<sup>2</sup> Le persone incaricate di eseguire accertamenti o di valutarne i risultati sono tenute all’osservanza del segreto d’ufficio.
 
-Alienazione e spartizione
+###### Art. 34 Informazione
 
-1 L’alienazione di foresta appartenente a Comuni o a corporazioni e la spartizione di
+Confederazione e Cantoni provvedono ad informare le autorità e l’opinione pubblica sull’importanza e lo stato della foresta, nonché sull’economia forestale e del legno.
 
-foresta richiedono un’autorizzazione cantonale. Quest’ultima può essere accordata
-soltanto se le funzioni forestali non ne siano ostacolate.
-2 Se l’alienazione o la spartizione sono anche subordinate ad autorizzazioni in virtù
+## Sezione 1a:[^37] Promozione del legno
 
-della legge federale del 4 ottobre 199121 sul diritto fondiario rurale, i Cantoni provvedono a riunire le due procedure e concluderle con decisione unica.
+###### Art. 34a Vendita e utilizzazione del legno
 
-20
-21
+La Confederazione promuove la vendita e l’utilizzazione del legno derivante da produzione sostenibile, in particolare mediante il sostegno di progetti innovativi.
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-RS 211.412.11
+###### Art. 34b Costruzioni e impianti della Confederazione
 
-7
+<sup>1</sup> La Confederazione promuove l’utilizzazione del legno derivante da produzione sostenibile, per quanto vi si presti, nella pianificazione, nell’edificazione e nell’esercizio delle costruzioni e degli impianti di sua proprietà.
 
-921.0
+<sup>2</sup> Nell’acquisizione di prodotti in legno la Confederazione tiene conto della gestione forestale sostenibile e rispettosa della natura nonché dell’obiettivo di riduzione delle emissioni di gas serra.
 
-Foreste
+## Sezione 2: Finanziamento
 
-Sezione 2: Prevenzione e riparazione dei danni alla foresta
-Art. 26
+###### Art. 35[^38] Principi
 
-Provvedimenti della Confederazione
+<sup>1</sup>
 
-1 Il Consiglio federale emana prescrizioni su provvedimenti forestali intesi a:
+Nei limiti dei crediti stanziati, i contributi di promozione secondo la presente legge sono accordati a condizione che:
 
-a.
+- a. i provvedimenti siano attuati in modo economico e competente;
+- b. i provvedimenti siano valutati insieme a quelli previsti da altre leggi federali, globalmente e tenendo conto delle loro sinergie;
+- c. il beneficiario fornisca una prestazione propria proporzionata alla sua capacità economica, allo sforzo che si può ragionevolmente pretendere da lui ed alle altre possibilità finanziarie delle quali potrebbe valersi;
+- d. i terzi usufruttuari o responsabili di danni partecipino al finanziamento;
+- e. le controversie siano composte durevolmente e a vantaggio della conservazione della foresta.
 
-prevenire e riparare danni alla foresta;
+<sup>2</sup> Il Consiglio federale può prevedere che i contributi siano versati soltanto a destinatari che partecipano a misure d’autosostegno dell’economia forestale e del legno.
 
-b.
+###### Art. 36 Protezione da catastrofi naturali
 
-riparare le conseguenze di catastrofi forestali.
+<sup>1</sup>
 
-2 Emana prescrizioni sui provvedimenti contro malattie e parassiti di piante fuori
+La Confederazione accorda ai Cantoni sulla base di accordi di programma indennità globali per provvedimenti intesi a proteggere la vita umana e beni materiali considerevoli contro le catastrofi naturali, segnatamente per:[^39]
 
-della foresta, che rischiano di mettere in pericolo quest’ultima su tutto il territorio.
-3 In collaborazione con i Cantoni e con le cerchie interessate, costituisce un servizio
+- a.[^40] la costruzione, il ripristino e la sostituzione di opere e impianti protettivi;
+- b. la realizzazione di foreste con funzione protettiva particolare, nonché la cura di giovani popolamenti;
+- c. l’istituzione di catasti e di carte dei pericoli, l’allestimento e la gestione di stazioni di misurazione nonché l’organizzazione di servizi di preallarme per garantire la sicurezza di insediamenti e di vie di comunicazione.
 
-fitosanitario forestale.
-Art. 27
+<sup>2</sup> In casi eccezionali, la Confederazione può accordare, mediante decisione formale, indennità a singoli progetti che richiedono una sua valutazione.[^41]
 
-Provvedimenti dei Cantoni
+<sup>3</sup> L’ammontare delle indennità è determinato in base al pericolo costituito da catastrofi naturali, nonché ai costi e all’efficacia dei provvedimenti.[^42]
 
-1 I Cantoni adottano provvedimenti forestali contro le cause e le conseguenze di
+###### Art. 37[^43] Foresta di protezione
 
-danni che possono compromettere la conservazione della foresta.
-2 Emanano prescrizioni sulla regolamentazione dell’effettivo della selvaggina per
+<sup>1</sup>
 
-assicurare la conservazione della foresta, in particolare la sua rigenerazione naturale
-mediante essenze stanziali, senza ricorrere a provvedimenti protettivi. Se queste prescrizioni non sono sufficienti, adottano altre misure per prevenire danni da parte
-della selvaggina.
-Art. 28
+La Confederazione accorda ai Cantoni sulla base di accordi di programma indennità globali per provvedimenti necessari per adempiere la funzione protettiva della foresta, segnatamente per:
 
-Interventi straordinari nel caso di catastrofi forestali
+- a. la cura della foresta di protezione, incluse la prevenzione e la riparazione di danni che mettono in pericolo la foresta di protezione;
+- b. la garanzia dell’infrastruttura per la cura della foresta di protezione, per quanto essa tenga conto della foresta come ambiente naturale di vita.
 
-Nel caso di catastrofi forestali, l’Assemblea federale può adottare provvedimenti
-mediante decreto federale di obbligatorietà generale non soggetto a referendum,
-segnatamente per il mantenimento dell’economia forestale e del legno.
+<sup>1bis</sup> In via eccezionale, la Confederazione può accordare, mediante decisione formale, indennità a progetti nati in seguito a eventi naturali eccezionali.[^44]
 
-Capitolo 5: Provvedimenti promozionali
-Sezione 1:
-Formazione professionale, consulenza, ricerca e raccolta di dati
-Art. 29
+<sup>2</sup> L’ammontare delle indennità è determinato in base alla superficie di foresta di protezione da curare, al pericolo da evitare e all’efficacia dei provvedimenti.
 
-Compiti formativi della Confederazione
+###### Art. 37a[^45] Provvedimenti contro i danni alla foresta al di fuori della foresta di protezione
 
-1 La Confederazione sorveglia, coordina e promuove la formazione professionale in
+<sup>1</sup> La Confederazione accorda ai Cantoni, sulla base di accordi di programma, indennità globali per provvedimenti per la prevenzione e la riparazione dei danni alla foresta al di fuori della foresta di protezione dovuti a eventi naturali o a organismi nocivi.
 
-campo forestale.
-2 Provvede alla formazione degli ingegneri forestali presso i Politecnici federali e al
+<sup>2</sup> In via eccezionale, la Confederazione può accordare, mediante decisione formale, indennità a progetti che richiedono una valutazione specifica da parte sua.
 
-loro perfezionamento.
-3 Regola l’eleggibilità a posti superiori nel servizio forestale pubblico.
-4 La formazione professionale del personale forestale è regolata dalla legislazione
+<sup>3</sup> L’ammontare delle indennità è determinato in base al pericolo da prevenire e all’efficacia dei provvedimenti.
 
-federale sulla formazione professionale. Il Consiglio federale stabilisce i settori di
+###### Art. 37b[^46] Indennità per costi
 
-8
+<sup>1</sup> Ai destinatari di provvedimenti contro gli organismi nocivi di cui all’articolo 27*a* capoverso 3 può essere versata un’equa indennità per i costi di prevenzione, lotta e ripristino che non sono assunti secondo l’articolo 48*a*.
 
-921.0
+<sup>2</sup> L’indennità è fissata definitivamente dall’autorità competente secondo una procedura quanto più semplice possibile e gratuita per la persona danneggiata.
 
-Legge forestale
+###### Art. 38[^47] Diversità biologica della foresta
 
-formazione del personale forestale nei quali il Dipartimento federale dell’ambiente,
-dei trasporti, dell’energia e delle comunicazioni esegue questa legislazione.22
-Art. 30
+<sup>1</sup>
 
-Compiti formativi e consultivi dei Cantoni
+La Confederazione accorda ai Cantoni, sulla base di accordi di programma, aiuti finanziari globali per provvedimenti che contribuiscono a conservare e a migliorare la diversità biologica della foresta, segnatamente per:[^48]
 
-I Cantoni curano la formazione professionale degli operai forestali e la consulenza ai
-proprietari di foreste.
-Art. 31
+- a. la protezione e la manutenzione delle riserve forestali e di altri spazi vitali della foresta importanti dal profilo ecologico;
+- b.[^49] la promozione della diversità delle specie e della diversità genetica nella foresta;
+- c. il collegamento di spazi vitali della foresta;
+- d. la conservazione di gestioni forestali tradizionali.
+- e.[^50] ...
 
-Ricerca e sviluppo
+<sup>2</sup> ... [^51]
 
-1 La Confederazione può affidare a terzi o sostenere finanziariamente:
+<sup>3</sup> L’ammontare degli aiuti finanziari è determinato in base all’importanza dei provvedimenti per la diversità biologica e alla loro efficacia.
 
-a.
+###### Art. 38a[^52] Gestione forestale[^53]
 
-la ricerca in materia forestale;
+<sup>1</sup>
 
-b.
+La Confederazione accorda aiuti finanziari per provvedimenti che migliorano la redditività della gestione forestale sostenibile, segnatamente per:[^54]
 
-lo studio e lo sviluppo di provvedimenti per la protezione della foresta da
-effetti nocivi;
+- a. basi di pianificazione sovraziendali;
+- b. provvedimenti intesi a migliorare le condizioni di gestione delle aziende dell’economia forestale;
+- c. provvedimenti temporanei relativi alla pubblicità e alla promozione delle vendite presi in comune dall’economia forestale e del legno in caso di sovraproduzione straordinaria;
+- d. il deposito di legname in caso di sovrapproduzione straordinaria;
+- e.[^55] la promozione della formazione degli operai forestali e la formazione pratica degli operatori forestali a livello di scuola universitaria;
+- f.[^56] provvedimenti che sostengono la foresta nella sua capacità di adempiere le sue funzioni anche in condizioni climatiche mutate, segnatamente per la cura dei giovani popolamenti e per la produzione di materiale di riproduzione forestale;
+- g.[^57] l’adeguamento o il ripristino di infrastrutture di allacciamento, sempre che esse siano necessarie per la gestione della foresta nell’ambito di progetti globali, rispettino la foresta come ambiente naturale di vita e che sia evitata una densità di allacciamento eccessiva.
 
-c.
+<sup>2</sup>
 
-lo studio e lo sviluppo di provvedimenti volti a proteggere da catastrofi naturali la vita umana e beni materiali considerevoli;
+La Confederazione accorda gli aiuti finanziari per:
 
-d.
+- a.[^58] i provvedimenti di cui al capoverso 1 lettere a, b e d−g: come contributi globali in base agli accordi di programma conclusi con i Cantoni;
+- b. i provvedimenti di cui al capoverso 1 lettera c: mediante decisione dell’Ufficio federale.
 
-lo studio e lo sviluppo di provvedimenti volti a migliorare lo smercio e l’utilizzazione del legno.
+<sup>3</sup> L’ammontare degli aiuti finanziari è determinato in base all’efficacia dei provvedimenti.
 
-2 Essa può istituire e mantenere centri di ricerca.
+###### Art. 39 Formazione professionale
 
-Art. 32
+<sup>1</sup> La Confederazione versa contributi per la formazione del personale forestale conformemente agli articoli 52–59 della legge federale del 13 dicembre 2002[^59] sulla formazione professionale.[^60]
 
-Delega di compiti alle associazioni
+<sup>2</sup> In deroga al capoverso 1, versa aiuti finanziari sino al 50 per cento dei costi specifici della professione, segnatamente per la formazione pratica, in loco, del personale forestale e per l’allestimento di materiale didattico.[^61]
 
-1 La Confederazione può affidare ad associazioni d’importanza nazionale compiti
+<sup>3</sup> ...[^62]
 
-interessanti la conservazione della foresta e versar loro, a tale scopo, un aiuto finanziario.
-2 Può affidare compiti d’importanza particolare per determinate regioni, segnata-
+###### Art. 40 Crediti d’investimento
 
-mente nelle regioni di montagna, anche ad associazioni cantonali o regionali.
-Art. 33
+<sup>1</sup>
 
-Accertamenti
+La Confederazione può accordare mutui rimborsabili, senza interesse o a interesse ridotto:
 
-1 La Confederazione provvede ad accertamenti periodici circa l’ubicazione, le fun-
+- a. per crediti di costruzione;
+- b.[^63] per il finanziamento dei costi residui di provvedimenti sussidiabili secondo gli articoli 36, 37 e 38*a* capoverso 1 lettera b;
+- c. per l’acquisto di veicoli, macchine e attrezzature forestali, nonché per la costruzione di impianti per l’esercizio forestale.
 
-zioni e lo stato della foresta, circa la produzione e l’utilizzazione del legno, nonché
-circa le strutture e la situazione economica delle aziende forestali. I proprietari di
-foreste e gli organi responsabili di aziende dell’economia forestale o del legno devono dare alle autorità le informazioni necessarie e, all’occorrenza, tollerare inchieste.
-2 Le persone incaricate di eseguire accertamenti o di valutarne i risultati sono tenute
+<sup>2</sup> I mutui sono limitati nel tempo.
 
-all’osservanza del segreto d’ufficio.
-Art. 34
+<sup>3</sup> I mutui sono accordati soltanto su proposta del Cantone. Se un debitore disattende l’obbligo del rimborso gli subentra il Cantone.
 
-Informazione
+<sup>4</sup> I rimborsi sono impiegati per nuovi investimenti.
 
-Confederazione e Cantoni provvedono ad informare le autorità e l’opinione pubblica
-sull’importanza e lo stato della foresta, nonché sull’economia forestale e del legno.
+###### Art. 41[^64] Assegnazione dei contributi
 
-22
+<sup>1</sup> L’Assemblea federale stanzia di volta in volta mediante decreto federale semplice un credito quadro quadriennale per l’assegnazione dei contributi e dei mutui.
 
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 13 dic. 2002 sulla formazione
-professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
+<sup>2</sup> I contributi destinati agli interventi intesi a far fronte a catastrofi naturali straordinarie sono limitati alla durata del singolo intervento.
 
-9
+## Sezione 3:[^65] Altre misure
 
-921.0
+###### Art. 41a
 
-Foreste
+<sup>1</sup> Per promuovere la qualità e lo smercio, il Consiglio federale può emanare norme sulla designazione facoltativa della provenienza dei prodotti forestali e dei loro prodotti trasformati.
 
-Sezione 2: Finanziamento
-Art. 3523
+<sup>2</sup> La registrazione e la protezione delle designazioni, nonché la procedura sono rette dalla legge del 29 aprile 1998[^66] sull’agricoltura.
 
-Principi
+# Capitolo 6: Disposizioni penali
 
-1 Nei limiti dei crediti stanziati, i contributi di promozione secondo la presente legge
+###### Art. 42 Delitti
 
-sono accordati a condizione che:
-a.
+<sup>1</sup>
 
-i provvedimenti siano attuati in modo economico e competente;
+È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque, intenzionalmente:[^67]
 
-b.
+- a. dissoda senza autorizzazione;
+- b. con indicazioni inveritiere od incomplete, o altrimenti, ottiene per sé o per terzi una prestazione indebita;
+- c. omette o impedisce un rimboschimento prescritto.
 
-i provvedimenti siano valutati insieme a quelli previsti da altre leggi federali,
-globalmente e tenendo conto delle loro sinergie;
+<sup>2</sup> Se agisce per negligenza, l’autore è punito con la multa sino a 40 000 franchi.
 
-c.
+###### Art. 43 Contravvenzioni
 
-il beneficiario fornisca una prestazione propria proporzionata alla sua capacità economica, allo sforzo che si può ragionevolmente pretendere da lui ed
-alle altre possibilità finanziarie delle quali potrebbe valersi;
+<sup>1</sup>
 
-d.
+È punito con una multa sino a 20 000 franchi chiunque intenzionalmente e senza autorizzazione:[^68]
 
-i terzi usufruttuari o responsabili di danni partecipino al finanziamento;
+- a. distoglie dalle loro finalità costruzioni ed impianti forestali;
+- b. limita l’accessibilità alla foresta;
+- c. non rispetta le limitazioni d’accesso di cui all’articolo 14;
+- d. circola con veicoli a motore in foresta o su strade forestali;
+- e. abbatte alberi in foresta;
+- f. ostacola accertamenti, disattende l’obbligo d’informare dando informazioni inveritiere od incomplete oppure si rifiuta d’informare;
+- g. non rispetta, dentro o fuori la foresta, le prescrizioni sui provvedimenti per la prevenzione e la riparazione di danni alla foresta nonché le misure contro malattie e parassiti che possono costituire una minaccia per la foresta. È fatto salvo l’articolo 233 del Codice penale[^69];
+- h. non rispetta le prescrizioni sulla provenienza, l’utilizzazione, il commercio e la preservazione di materiale di riproduzione forestale[^70]. Se tale violazione costituisce contemporaneamente un’infrazione alla legislazione doganale, il perseguimento e il giudizio avvengono giusta la legge federale del 1<sup>°</sup> ottobre 1925[^71] sulle dogane.
 
-e.
+<sup>2</sup> Tentativo e complicità sono punibili.
 
-le controversie siano composte durevolmente e a vantaggio della conservazione della foresta.
+<sup>3</sup> Se agisce per negligenza, l’autore è punito con la multa.
 
-2 Il Consiglio federale può prevedere che i contributi siano versati soltanto a desti-
+<sup>4</sup> I Cantoni possono perseguire come contravvenzioni le infrazioni al diritto cantonale.
 
-natari che partecipano a misure d’autosostegno dell’economia forestale e del legno.
-Art. 36
+###### Art. 44 Delitti e contravvenzioni commessi nell’azienda
 
-Protezione da catastrofi naturali
+Se l’infrazione è commessa nella gestione degli affari di una persona giuridica, di una società di persone, di una ditta individuale o altrimenti nell’esercizio di una corporazione o di un istituto di diritto pubblico, si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^72] sul diritto penale amministrativo.
 
-1 La Confederazione accorda ai Cantoni sulla base di accordi di programma inden-
-
-nità globali per provvedimenti intesi a proteggere la vita umana e beni materiali
-considerevoli contro le catastrofi naturali, segnatamente per:24
-a.25 la costruzione, il ripristino e la sostituzione di opere e impianti protettivi;
-b.
-
-la realizzazione di foreste con funzione protettiva particolare, nonché la cura
-di giovani popolamenti;
-
-c.
-
-l’istituzione di catasti e di carte dei pericoli, l’allestimento e la gestione di
-stazioni di misurazione nonché l’organizzazione di servizi di preallarme per
-garantire la sicurezza di insediamenti e di vie di comunicazione.
-
-2 In casi eccezionali, la Confederazione può accordare, mediante decisione formale,
-
-indennità a singoli progetti che richiedono una sua valutazione.26
-
-23
-
-24
-
-25
-
-26
-
-10
-
-Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Introdotto dal n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-
-921.0
-
-Legge forestale
-
-3 L’ammontare delle indennità è determinato in base al pericolo costituito da cata-
-
-strofi naturali, nonché ai costi e all’efficacia dei provvedimenti.27
-Art. 3728
-
-Foresta di protezione
-
-1 La Confederazione accorda ai Cantoni sulla base di accordi di programma inden-
-
-nità globali per provvedimenti necessari per adempiere la funzione protettiva della
-foresta, segnatamente per:
-a.
-
-la cura della foresta di protezione, incluse la prevenzione e la riparazione di
-danni che mettono in pericolo la foresta di protezione;
-
-b.
-
-la garanzia dell’infrastruttura per la cura della foresta di protezione, per
-quanto essa tenga conto della foresta come ambiente naturale di vita.
-
-2 L’ammontare delle indennità è determinato in base alla superficie di foresta di pro-
-
-tezione da curare, al pericolo da evitare e all’efficacia dei provvedimenti.
-Art. 3829
-
-Diversità biologica della foresta
-
-1 La Confederazione accorda aiuti finanziari per provvedimenti che contribuiscono a
-
-conservare e a migliorare la diversità biologica della foresta, segnatamente per:
-a.
-
-la protezione e la manutenzione delle riserve forestali e di altri spazi vitali
-della foresta importanti dal profilo ecologico;
-
-b.
-
-la cura dei giovani popolamenti;
-
-c.
-
-il collegamento di spazi vitali della foresta;
-
-d.
-
-la conservazione di gestioni forestali tradizionali;
-
-e.
-
-la produzione di materiale di riproduzione forestale.
-
-2 La Confederazione accorda gli aiuti finanziari per:
-
-a.
-
-i provvedimenti di cui al capoverso 1 lettere a–d: come contributi globali in
-base agli accordi di programma conclusi con i Cantoni;
-
-b.
-
-i provvedimenti di cui al capoverso 1 lettera e: mediante decisione dell’Ufficio federale.
-
-3 L’ammontare degli aiuti finanziari è determinato in base all’importanza dei prov-
-
-vedimenti per la diversità biologica e alla loro efficacia.
-
-27
-
-28
-
-29
-
-Introdotto dal n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-
-11
-
-921.0
-
-Foreste
-
-Art. 38a30
-
-Economia forestale
-
-1 La Confederazione accorda aiuti finanziari per provvedimenti che migliorano la
-
-redditività dell’economia forestale, segnatamente per:
-a.
-
-basi di pianificazione sovraziendali;
-
-b.
-
-provvedimenti intesi a migliorare le condizioni di gestione delle aziende
-dell’economia forestale;
-
-c.
-
-provvedimenti temporanei relativi alla pubblicità e alla promozione delle
-vendite presi in comune dall’economia forestale e del legno in caso di sovraproduzione straordinaria;
-
-d.
-
-il deposito di legname in caso di sovrapproduzione straordinaria.
-
-2 La Confederazione accorda gli aiuti finanziari per:
-
-a.
-
-i provvedimenti di cui al capoverso 1 lettere a, b nonché d: come contributi
-globali in base agli accordi di programma conclusi con i Cantoni;
-
-b.
-
-i provvedimenti di cui al capoverso 1 lettera c: mediante decisione dell’Ufficio federale.
-
-3 L’ammontare degli aiuti finanziari è determinato in base all’efficacia dei provve-
-
-dimenti.
-Art. 39
-
-Formazione professionale
-
-1 La
-
-Confederazione versa contributi per la formazione del personale forestale
-conformemente agli articoli 52–59 della legge federale del 13 dicembre 200231 sulla
-formazione professionale.32
-
-2 In deroga al capoverso 1, versa aiuti finanziari sino al 50 per cento dei costi speci-
-
-fici della professione, segnatamente per la formazione pratica, in loco, del personale
-forestale e per l’allestimento di materiale didattico.33
-3 Versa inoltre aiuti finanziari sino al 50 per cento dei costi per:
-
-30
-
-31
-32
-33
-
-12
-
-a.
-
-il promovimento della formazione professionale degli operai forestali
-
-b.
-
-la formazione pratica d’ingegneri forestali che desiderano ottenere il certificato d’eleggibilità.
-
-Introdotto dal n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
-1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-RS 412.10
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 13 dic. 2002 sulla formazione
-professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 13 dic. 2002 sulla formazione
-professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
-
-921.0
-
-Legge forestale
-
-Art. 40
-
-Crediti d’investimento
-
-1 La Confederazione può accordare mutui rimborsabili, senza interesse o a interesse
-
-ridotto:
-a.
-
-per crediti di costruzione;
-
-b.34
-
-per il finanziamento dei costi residui di provvedimenti sussidiabili secondo
-gli articoli 36, 37 e 38a capoverso 1 lettera b;
-
-c.
-
-per l’acquisto di veicoli, macchine e attrezzature forestali, nonché per la
-costruzione di impianti per l’esercizio forestale.
-
-2 I mutui sono limitati nel tempo.
-3 I mutui sono accordati soltanto su proposta del Cantone. Se un debitore disattende
-
-l’obbligo del rimborso gli subentra il Cantone.
-4 I rimborsi sono impiegati per nuovi investimenti.
-
-Art. 4135
-
-Assegnazione dei contributi
-
-1 L’Assemblea federale stanzia di volta in volta mediante decreto federale semplice
-
-un credito quadro quadriennale per l’assegnazione dei contributi e dei mutui.
-2 I contributi destinati agli interventi intesi a far fronte a catastrofi naturali straordi-
-
-narie sono limitati alla durata del singolo intervento.
-
-Capitolo 6: Disposizioni penali
-Art. 42
-
-Delitti
-
-1 È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiun-
-
-que, intenzionalmente:36
-a.
-
-dissoda senza autorizzazione;
-
-b.
-
-con indicazioni inveritiere od incomplete, o altrimenti, ottiene per sé o per
-terzi una prestazione indebita;
-
-c.
-
-omette o impedisce un rimboschimento prescritto.
-
-2 Se agisce per negligenza, l’autore è punito con la multa sino a 40 000 franchi.
-
-34
-
-35
-
-36
-
-Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-
-13
-
-921.0
-Art. 43
-
-Foreste
-
-Contravvenzioni
-
-1 È punito con una multa sino a 20 000 franchi chiunque intenzionalmente e senza
-
-autorizzazione:37
-a.
-
-distoglie dalle loro finalità costruzioni ed impianti forestali;
-
-b.
-
-limita l’accessibilità alla foresta;
-
-c.
-
-non rispetta le limitazioni d’accesso di cui all’articolo 14;
-
-d.
-
-circola con veicoli a motore in foresta o su strade forestali;
-
-e.
-
-abbatte alberi in foresta;
-
-f.
-
-ostacola accertamenti, disattende l’obbligo d’informare dando informazioni
-inveritiere od incomplete oppure si rifiuta d’informare;
-
-g.
-
-non rispetta, dentro o fuori la foresta, le prescrizioni sui provvedimenti per la
-prevenzione e la riparazione di danni alla foresta nonché le misure contro
-malattie e parassiti che possono costituire una minaccia per la foresta. È fatto
-salvo l’articolo 233 del Codice penale38;
-
-h.
-
-non rispetta le prescrizioni sulla provenienza, l’utilizzazione, il commercio e
-la preservazione di materiale di riproduzione forestale39. Se tale violazione
-costituisce contemporaneamente un’infrazione alla legislazione doganale, il
-perseguimento e il giudizio avvengono giusta la legge federale del 1° ottobre
-192540 sulle dogane.
-
-2 Tentativo e complicità sono punibili.
-3 Se agisce per negligenza, l’autore è punito con la multa.
-4 I Cantoni possono perseguire come contravvenzioni le infrazioni al diritto canto-
-
-nale.
-Art. 44
-
-Delitti e contravvenzioni commessi nell’azienda
-
-Se l’infrazione è commessa nella gestione degli affari di una persona giuridica, di
-una società di persone, di una ditta individuale o altrimenti nell’esercizio di una corporazione o di un istituto di diritto pubblico, si applicano gli articoli 6 e 7 della legge
-federale del 22 marzo 197441 sul diritto penale amministrativo.
-Art. 45
-
-Perseguimento penale
+###### Art. 45 Perseguimento penale
 
 Il perseguimento penale compete ai Cantoni.
-37
-38
-39
-40
 
-41
+# Capitolo 7: Procedura ed esecuzione
 
-14
+## Sezione 1: Procedura
 
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-RS 311.0
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
-1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
-2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
-all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar.
-2005 sulle dogane (RS 631.0).
-RS 313.0
+###### Art. 46 Ricorso
 
-921.0
+<sup>1</sup> La procedura di ricorso è retta dalle disposizioni generali sull’amministrazione della giustizia federale.[^73]
 
-Legge forestale
+<sup>1bis</sup> e <sup>1ter</sup> ...[^74]
 
-Capitolo 7: Procedura ed esecuzione
-Sezione 1: Procedura
-Art. 46
+<sup>2</sup> L’Ufficio federale[^75] ha facoltà di avvalersi delle vie di ricorso previste dal diritto federale o dal diritto cantonale contro decisioni delle autorità cantonali riguardanti l’applicazione della presente legge e le sue disposizioni d’esecuzione.
 
-Ricorso
+<sup>3</sup> Il diritto di ricorso dei Cantoni, dei Comuni e delle associazioni per la protezione della natura e del paesaggio è retto dagli articoli 12−12*g* della legge federale del 1° luglio 1966[^76] sulla protezione della natura e del paesaggio.[^77] Esso concerne anche le decisioni prese in virtù degli articoli 5, 7, 8, 10, 12 e 13 della presente legge.
 
-1 La procedura di ricorso è retta dalle disposizioni generali sull’amministrazione del-
+<sup>4</sup> Il Consiglio federale può prevedere nelle disposizioni d’esecuzione una procedura d’opposizione contro le decisioni di prima istanza.[^78]
 
-la giustizia federale.42
-1bis e 1ter ...43
-2 L’Ufficio federale44 ha facoltà di avvalersi delle vie di ricorso previste dal diritto
-federale o dal diritto cantonale contro decisioni delle autorità cantonali riguardanti
-l’applicazione della presente legge e le sue disposizioni d’esecuzione.
-3 Il diritto di ricorso dei Cantoni, dei Comuni e delle associazioni per la protezione
+###### Art. 47 Validità di autorizzazioni e altre disposizioni
 
-della natura e del paesaggio è retto dall’articolo 12 della legge federale del 1° luglio
-196645 sulla protezione della natura e del paesaggio. Esso concerne anche le decisioni prese in virtù degli articoli 5, 7, 8, 10, 12 e 13 della presente legge.
-Art. 47
+Le autorizzazioni e le disposizioni date in virtù della presente legge diventano efficaci solo dopo essere cresciute in giudicato. È fatto salvo l’articolo 12*e* della legge federale del 1° luglio 1966[^79] sulla protezione della natura e del paesaggio.[^80]
 
-Validità di autorizzazioni e altre disposizioni
+###### Art. 48 Espropriazione
 
-Le autorizzazioni e le disposizioni date in virtù della presente legge diventano efficaci solo dopo essere cresciute in giudicato.
-Art. 48
+<sup>1</sup> Se i provvedimenti intesi alla conservazione della foresta o alla costruzione di edifici o d’impianti per la protezione contro catastrofi naturali lo esigono, i Cantoni possono riscattare in via d’espropriazione la proprietà fondiaria occorrente ed eventuali servitù.
 
-Espropriazione
+<sup>2</sup> Nei disposti esecutivi, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^81] sull’espropriazione. Nondimeno, sulle opposizioni ancora in sospeso decide il governo cantonale. La legge federale sull’espropriazione è applicabile in tutti i casi in cui il bene espropriato si estenda sul territorio di parecchi Cantoni.
 
-1 Se i provvedimenti intesi alla conservazione della foresta o alla costruzione di edi-
+###### Art. 48a[^82] Assunzione dei costi da parte di chi li causa
 
-fici o d’impianti per la protezione contro catastrofi naturali lo esigono, i Cantoni
-possono riscattare in via d’espropriazione la proprietà fondiaria occorrente ed eventuali servitù.
-2 Nei disposti esecutivi, i Cantoni possono dichiarare applicabile la legge federale
+I costi derivanti da provvedimenti che le autorità adottano o ordinano per evitare un pericolo o pregiudizio imminente per la foresta, come pure per accertarlo ed eliminarlo, sono a carico di chi li ha causati per colpa propria.
 
-del 20 giugno 193046 sull’espropriazione. Nondimeno, sulle opposizioni ancora in
-sospeso decide il governo cantonale. La legge federale sull’espropriazione è applicabile in tutti i casi in cui il bene espropriato si estenda sul territorio di parecchi
-Cantoni.
+## Sezione 2: Esecuzione
 
-42
-43
+###### Art. 49[^83] Confederazione
 
-44
+<sup>1</sup> La Confederazione vigila sull’esecuzione della presente legge ed esegue i compiti che le sono direttamente affidati dalla legge.
 
-45
-46
+<sup>1bis</sup> Coordina le sue misure esecutive con quelle dei Cantoni.[^84]
 
-Nuovo testo giusta il n. 127 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Introdotti dal n. 9 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica (RU 2003
-4803; FF 2000 2145). Abrogati dal n. 127 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001
-3764).
-Nuova denominazione giusta il n. 17 I della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-RS 451
-RS 711
+<sup>2</sup> L’autorità federale che, in virtù di un’altra legge federale o di un trattato internazionale, emana una decisione in applicazione della presente legge consulta previamente i Cantoni interessati. L’Ufficio federale e gli altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^85] sull’organizzazione del Governo e dell’Amministrazione.
 
-15
+<sup>3</sup> Il Consiglio federale emana le prescrizioni d’esecuzione. Può delegare al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, ai suoi servizi o a uffici federali a esso subordinati, il compito di emanare prescrizioni di natura prevalentemente tecnica o amministrativa.[^86]
 
-921.0
+###### Art. 50 Cantoni
 
-Foreste
+<sup>1</sup> I Cantoni eseguono la presente legge, salvo l’articolo 49. Essi emanano le prescrizioni necessarie.
 
-Sezione 2: Esecuzione
-Art. 4947
+<sup>2</sup> Nel caso di situazioni contrarie al diritto le autorità cantonali competenti adottano immediatamente provvedimenti per il ripristino della legalità. Esse possono riscuotere cauzioni e ordinare l’esecuzione d’ufficio.
 
-Confederazione
+###### Art. 50a[^87] Delega di compiti esecutivi
 
-1 La Confederazione vigila sull’esecuzione della presente legge ed esegue i compiti
+Le autorità esecutive possono incaricare corporazioni di diritto pubblico o privati, contro indennità, di svolgere controlli o di mettere in atto ulteriori misure esecutive
 
-che le sono direttamente affidati dalla legge.
-2 L’autorità federale che, in virtù di un’altra legge federale o di un trattato interna-
+###### Art. 51 Organizzazione forestale
 
-zionale, emana una decisione in applicazione della presente legge consulta previamente i Cantoni interessati. L’Ufficio federale e gli altri servizi federali interessati
-partecipano all’esecuzione conformemente agli articoli 62a e 62b della legge del
-21 marzo 199748 sull’organizzazione del Governo e dell’Amministrazione.
-3 Il Consiglio federale emana le prescrizioni d’esecuzione.
+<sup>1</sup> I Cantoni provvedono all’organizzazione razionale del servizio forestale.
 
-Art. 50
+<sup>2</sup> Essi suddividono il loro territorio in circondari e settori forestali. Questi sono diretti da operatori forestali con formazione superiore ed esperienza pratica.[^88]
 
-Cantoni
-
-1 I Cantoni eseguono la presente legge, salvo l’articolo 49. Essi emanano le prescri-
-
-zioni necessarie.
-2 Nel caso di situazioni contrarie al diritto le autorità cantonali competenti adottano
-
-immediatamente provvedimenti per il ripristino della legalità. Esse possono riscuotere cauzioni e ordinare l’esecuzione d’ufficio.
-Art. 51
-
-Organizzazione forestale
-
-1 I Cantoni provvedono all’organizzazione razionale del servizio forestale.
-2 Essi suddividono il territorio in circondari e settori forestali e ne affidano la cura
-
-rispettivamente ad ingegneri forestali diplomati, titolari del certificato d’eleggibilità,
-e a guardie forestali diplomate.
-Art. 52
-
-Riserva d’approvazione
+###### Art. 52 Riserva d’approvazione
 
 La validità delle disposizioni cantonali d’esecuzione relative agli articoli 16 capoverso 1, 17 capoverso 2 e 20 capoverso 2 sottostanno all’approvazione della Confederazione.
-Art. 53
 
-Obbligo d’informare
+###### Art. 53 Obbligo d’informare
 
-1 Tutte le disposizioni d’esecuzione cantonali vanno comunicate all’Ufficio federale
+<sup>1</sup> Tutte le disposizioni d’esecuzione cantonali vanno comunicate all’Ufficio federale prima della loro entrata in vigore.
 
-prima della loro entrata in vigore.
 2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni decide quali decisioni cantonali vanno comunicate all’Ufficio federale.
 
-47
+# Capitolo 8: Disposizioni finali
 
-48
-
-16
-
-Nuovo testo giusta il n. I 17 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-RS 172.010
-
-921.0
-
-Legge forestale
-
-Capitolo 8: Disposizioni finali
-Art. 54
-
-Diritto previgente: abrogazione
+###### Art. 54 Diritto previgente: abrogazione
 
 Sono abrogati:
-a.
 
-la legge federale dell’11 ottobre 190249 concernente l’alta vigilanza della
-Confederazione sulla polizia delle foreste;
+- a. la legge federale dell’11 ottobre 1902[^89] concernente l’alta vigilanza della Confederazione sulla polizia delle foreste;
+- b. la legge federale del 21 marzo 1969[^90] sui crediti forestali d’investimento nelle regioni di montagna;
+- c. il decreto federale del 21 dicembre 1956[^91] concernente la partecipazione della Confederazione alla ricostituzione delle foreste affette dal cancro della corteccia del castagno;
+- d. il decreto federale del 23 giugno 1988[^92] su provvedimenti straordinari di conservazione della foresta.
 
-b.
+###### Art. 55 Modificazione del diritto vigente
 
-la legge federale del 21 marzo 196950 sui crediti forestali d’investimento nelle regioni di montagna;
+…[^93]
 
-c.
+###### Art. 56 Disposizioni transitorie
 
-il decreto federale del 21 dicembre 195651 concernente la partecipazione della Confederazione alla ricostituzione delle foreste affette dal cancro della
-corteccia del castagno;
+<sup>1</sup> Le procedure in sospeso all’atto dell’entrata in vigore della presente legge sono rette dalla medesima. L’autorità competente secondo la vecchia legislazione regola le procedure pendenti.
 
-d.
+<sup>2</sup> I permessi di dissodamento di durata indeterminata decadono dopo due anni dall’entrata in vigore della presente legge. L’autorità competente può, nei singoli casi, concedere proroghe sempreché siano adempiute le condizioni preliminari al disboscamento. La domanda va presentata prima della scadenza del termine di perenzione. È fatto salvo l’adeguamento delle decisioni al nuovo diritto.
 
-il decreto federale del 23 giugno 198852 su provvedimenti straordinari di
-conservazione della foresta.
+<sup>3</sup> I mandatari che svolgono lavori di raccolta del legname nella foresta sono esonerati per cinque anni dall’entrata in vigore della presente legge dall’obbligo di cui all’articolo 21*a* di dimostrare che la manodopera impiegata ha seguito un corso riconosciuto dalla Confederazione di sensibilizzazione sui pericoli connessi ai lavori forestali.[^94]
 
-Art. 55
+###### Art. 57 Referendum ed entrata in vigore
 
-Modificazione del diritto vigente
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-…53
-Art. 56
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Disposizioni transitorie
+Data dell’entrata in vigore:[^95] 1° gennaio 1993<br>Art. 40 e 54 lett. b: 1° gennaio 1994
 
-1 Le procedure in sospeso all’atto dell’entrata in vigore della presente legge sono
-
-rette dalla medesima. L’autorità competente secondo la vecchia legislazione regola
-le procedure pendenti.
-2I
-
-permessi di dissodamento di durata indeterminata decadono dopo due anni
-dall’entrata in vigore della presente legge. L’autorità competente può, nei singoli
-casi, concedere proroghe sempreché siano adempiute le condizioni preliminari al
-disboscamento. La domanda va presentata prima della scadenza del termine di
-perenzione. È fatto salvo l’adeguamento delle decisioni al nuovo diritto.
-Art. 57
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore:54 1° gennaio 1993
-Art. 40 e 54 lett. b: 1° gennaio 1994
-
-49
-50
-51
-52
-53
-54
-
-[CS 9 529; RU 1954 455 I n. 5, 1956 1311, 1965 321 art. 60, 1969 507, 1971 1191,
-1977 2249 n. I 11.11, 1985 660 n. I 23, 1988 1696 art. 7]
-RU 1970 760
-[RU 1957 331, 1977 2249 ch. I 11.12]
-RU 1988 1696
-Le mod. possono essere consultate alla RU 1992 2521.
-DCF del 30 nov. 1992.
-
-17
-
-921.0
-
-18
-
-Foreste
+[^1]: RU 1992 2521 RS 101
+[^2]: Nuovo testo giusta il n. 8 dell’all. alla LF del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^3]: FF 1988 III 137
+[^4]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 19741051).
+[^5]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^6]: Nuovo testo giusta il n. I 17 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
+[^8]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013 (RU 2013 1981;FF2011 3955 3985).
+[^9]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^10]: RS 451
+[^11]: Abrogato dal n. I della LF del 16 mar. 2012, con effetto dal 1° lug. 2013 (RU 2013 1981;FF2011 3955 3985).
+[^12]: RS 700
+[^13]: RS 700
+[^14]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013 (RU 2013 1981;FF2011 3955 3985).
+[^15]: Per. introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^16]: RS 700
+[^17]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013 (RU 2013 1981;FF2011 3955 3985).
+[^18]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013 (RU 2013 1981;FF2011 3955 3985).
+[^19]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° lug. 2013 (RU 2013 1981;FF2011 3955 3985).
+[^20]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^21]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^22]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^23]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+[^24]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+[^25]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^26]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+[^27]: RS 211.412.11
+[^28]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^29]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^30]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^31]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^32]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^33]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^34]: Nuovo testo giusta il n. III della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^35]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^36]: Nuovo testo giusta il n. II 6 dell’all. alla LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
+[^37]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^38]: Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^39]: Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^40]: Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^41]: Introdotto dal n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^42]: Introdotto dal n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^43]: Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^44]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^45]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^46]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^47]: Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^48]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^49]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^50]: Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^51]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^52]: Introdotto dal n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^53]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^54]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^55]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^56]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^57]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^58]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^59]: RS 412.10
+[^60]: Nuovo testo giusta il n. II 6 dell’all. alla LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
+[^61]: Nuovo testo giusta il n. II 6 dell’all. alla LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
+[^62]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^63]: Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^64]: Nuovo testo giusta il n. II 30 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^65]: Introdotta dal n. 8 dell’all. alla LF del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^66]: RS 910.1
+[^67]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^68]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^69]: RS 311.0
+[^70]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+[^71]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7,1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005 sulle dogane (RS 631.0).
+[^72]: RS 313.0
+[^73]: Nuovo testo giusta il n. 127 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^74]: Introdotti dal n. 9 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica (RU 2003 4803; FF 2000 2145). Abrogati dal n. 127 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^75]: Nuova denominazione giusta il n. 17 I della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^76]: RS 451
+[^77]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^78]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^79]: RS 451
+[^80]: Per. introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^81]: RS 711
+[^82]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^83]: Nuovo testo giusta il n. I 17 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^84]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^85]: RS 172.010
+[^86]: Per. introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^87]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^88]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^89]: [CS 9 529; RU 1954 455 I n. 5, 1956 1311, 1965 321 art. 60, 1969 507, 1971 1191,1977 2249 n. I 11.11, 1985 660 n. I 23, 1988 1696 art. 7]
+[^90]: RU 1970 760
+[^91]: [RU 1957 331, 1977 2249 ch. I 11.12]
+[^92]: RU 1988 1696
+[^93]: Le mod. possono essere consultate alla RU 1992 2521.
+[^94]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
+[^95]: DCF del 30 nov. 1992.
