@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/55915/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/55918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de santé (LS)
 
 Etat au
 er
-1 janvier 2016
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -923,8 +923,9 @@ sécurité du travail
 Art. 47 1L'Etat encourage les mesures d'hygiène, de médecine et de sécurité
 du travail dans tous les secteurs d'activité professionnelle.
 
-2Le Conseil d'Etat définit l'organisation de la santé scolaire qui comprend la
+2Le Conseil d'Etat définit l'organisation de
 
+la santé scolaire qui comprend la
 surveillance médicale et dentaire, la prévention et la promotion de la santé
 dans les écoles enfantines, lors de la scolarité obligatoire et durant
 l'enseignement secondaire supérieur et la formation professionnelle.
@@ -1874,7 +1875,9 @@ sur l'état de la planification.
 4
 
 Ce rapport doit notamment porter sur les options stratégiques ainsi que sur la
-réalisation des objectifs confiés à l'EHM, à NOMAD et au CNP.
+réalisation des objectifs confiés à LEHM, à NOMAD et au CNP, ainsi que sur
+l’organisation de la prise en charge des soins préhospitaliers au sens de
+l’article 116a, alinéa 2.
 b) au sens de la
 LAMal
 
@@ -1922,16 +1925,15 @@ sauvegarder un intérêt public prépondérant, la mise en service d'équipement
 techniques lourds ou d'autres équipements de médecine de pointe, dans le
 domaine hospitalier ou ambulatoire, public ou privé, est soumise à
 l'autorisation du Conseil d'Etat sur préavis du Conseil de santé.
-
 78)
 
 er
 
-Teneur selon A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 janvier 2011, L
+Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012, L du
 er
-du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012 et L du 29 septembre
+29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2015 et L du 6 décembre
 er
-2015 (FO 2015 N° 42) avec effet au 1 décembre 2015
+2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
 79)
 Introduit par L du 2 février 1998 (FO 1998 N° 12), modifié par L du 27 septembre 2011 (FO
 er
@@ -2883,10 +2885,14 @@ Mesures sanitaires d'urgence
 Section 1: Organisation et prise en charge des soins préhospitaliers139)
 Principe
 
-Art. 116a140) Le Conseil d'Etat exerce la haute surveillance sur l'organisation
+Art. 116a140) 1Le Conseil d'Etat exerce la haute surveillance sur l'organisation
 et la coordination de la prise en charge des soins préhospitaliers dans le
 canton.
+2
 
+Il informe le Grand Conseil sur l’organisation de la prise en charge des soins
+préhospitaliers une fois par législature, dans le cadre du rapport, au sens de
+l’article 83, alinéa 4.
 Centrale
 d'alarme et
 d'engagement
@@ -2934,9 +2940,6 @@ Art. 119 1Peuvent être astreints au service de secours en cas de catastrophe
 et au service sanitaire coordonné:
 a) les institutions relevant de la présente loi, avec leur personnel et l'ensemble
 de leurs moyens;
-b) les personnes exerçant une profession médicale ou une autre profession de
-la santé;
-c) les services et organismes dont la collaboration se révèle nécessaire.
 
 139)
 
@@ -2944,7 +2947,9 @@ er
 
 Teneur selon L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
 er
-Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
+Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014 et modifié par
+er
+L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
 141)
 er
 Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 janvier 2014
@@ -2959,6 +2964,9 @@ Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 décembre 2
 34
 
 800.1
+b) les personnes exerçant une profession médicale ou une autre profession de
+la santé;
+c) les services et organismes dont la collaboration se révèle nécessaire.
 2
 
 Selon les besoins, il peut être fait appel à d'autres personnes présentant une
@@ -3023,16 +3031,6 @@ sont pas de la compétence d'une autre autorité.
 
 Les coûts de ces mesures sont à la charge des personnes responsables.
 
-Mesures
-disciplinaires
-a) professionnels
-de la santé
-
-Art. 123a148) 1En cas de violation des dispositions de la LPMéd et de ses
-dispositions d'exécution, de même que de la présente loi et de ses dispositions
-d'exécution par des professionnels de la santé au sens de l'article 53, l'autorité
-de surveillance au sens de l'article 72 peut prononcer les mesures
-disciplinaires suivantes:
 144)
 
 er
@@ -3050,14 +3048,21 @@ er
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009 et L du 2
 er
 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-148)
-er
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
 145)
 
 35
 
 800.1
+Mesures
+disciplinaires
+a) professionnels
+de la santé
+
+Art. 123a148) 1En cas de violation des dispositions de la LPMéd et de ses
+dispositions d'exécution, de même que de la présente loi et de ses dispositions
+d'exécution par des professionnels de la santé au sens de l'article 53, l'autorité
+de surveillance au sens de l'article 72 peut prononcer les mesures
+disciplinaires suivantes:
 a) un avertissement;
 b) un blâme;
 c) une amende de 20.000 francs au plus.
@@ -3121,22 +3126,25 @@ articles 82 et 110c.
 Lorsqu'une procédure disciplinaire est en cours, le département peut, à titre
 de mesure provisionnelle, limiter l'autorisation, l'assortir de charges ou la
 retirer.
-4
 
-Les mesures disciplinaires peuvent en particulier être accompagnées de
-l'injonction de suivre une formation complémentaire ou de procéder aux
-aménagements nécessaires pour se mettre en conformité avec les conditions
-liées à l'autorisation.
-
+148)
 149)
 
 36
 
 er
 
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 avril 2009
+er
 Introduit par L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 avril 2009
 
 800.1
+4
+
+Les mesures disciplinaires peuvent en particulier être accompagnées de
+l'injonction de suivre une formation complémentaire ou de procéder aux
+aménagements nécessaires pour se mettre en conformité avec les conditions
+liées à l'autorisation.
 Prescription
 
 Art. 124150) Les dispositions prévues à l'article 46 de la loi fédérale sur les
@@ -3192,12 +3200,6 @@ Art. 125 Les personnes autorisées à exercer une profession ou à exploiter
 une institution soumise à la présente loi sont assujetties aux dispositions de
 celle-ci dès son entrée en vigueur.
 
-b) autorisations
-
-Art. 126 1Les autorisations délivrées avant l'entrée en vigueur de la présente
-loi restent valables pour autant que leurs titulaires satisfassent aux nouvelles
-exigences.
-
 150)
 
 er
@@ -3224,6 +3226,11 @@ Introduit par L du 29 septembre 2015 (FO 2010 N° 42) avec effet au 1 janvier 20
 37
 
 800.1
+b) autorisations
+
+Art. 126 1Les autorisations délivrées avant l'entrée en vigueur de la présente
+loi restent valables pour autant que leurs titulaires satisfassent aux nouvelles
+exigences.
 2
 
 A défaut, les autorisations pourront être maintenues aux conditions et selon
@@ -3281,8 +3288,6 @@ Sont abrogés dès l'entrée en vigueur de la présente loi:
 
 a) l'article 31 du code pénal neuchâtelois, du 20 novembre 1940164);
 b) abrogée;
-c) la loi sur la police sanitaire, du 17 novembre 1959165);
-d) la loi sur l'exercice des professions médicales, du 21 mai 1952166);
 156)
 
 RSN 832.30
@@ -3302,15 +3307,13 @@ er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 164)
 RSN 312.0
-165)
-RLN II 812
-166)
-RLN II 379
 157)
 
 38
 
 800.1
+c) la loi sur la police sanitaire, du 17 novembre 1959165);
+d) la loi sur l'exercice des professions médicales, du 21 mai 1952166);
 e) la loi sur les vaccinations, du 28 février 1961167);
 f) la loi sur la protection et la surveillance des personnes atteintes d'affections
 mentales, du 17 novembre 1936168);
@@ -3354,12 +3357,13 @@ Article premier En dérogation à l'alinéa 2 des dispositions finales de la
 modification du 10 avril 2013, le Conseil d'Etat rédigera, d'ici fin 2016, un
 rapport rendant compte notamment de la faisabilité et de l'opportunité de
 confier à un organisme du canton la gestion d'une centrale sanitaire d'alarme
-et d'engagement commune aux domaines sanitaire et du feu, éventuellement à
-celui de la police.
+165)
 
+RLN II 812
+RLN II 379
 167)
-
 RLN III 24
+168)
 RLN I 663
 169)
 RLN II 386
@@ -3369,9 +3373,15 @@ FO 2012 N° 23
 FO 2013 N° 18
 172)
 FO 2015 N° 42
-168)
+166)
 
 39
+
+800.1
+et d'engagement commune aux domaines sanitaire et du feu, éventuellement à
+celui de la police.
+
+40
 
 800.1
 TABLE DES MATIERES
@@ -3386,6 +3396,7 @@ Champ d'application ............................................................
 Collaboration ....................................................................................
 Réserves ..........................................................................................
 
+Article
 1
 2
 3
@@ -3462,9 +3473,6 @@ Procréation médicalement assistée ...........................................
 Stérilisation ......................................................................................
 Castration ........................................................................................
 Interruption de grossesse non punissable ........................................
-40
-
-Article
 
 28
 29
@@ -3474,6 +3482,7 @@ Article
 32
 33
 34
+41
 
 800.1
 Accompagnement en fin de vie ........................................................
@@ -3528,6 +3537,7 @@ En particulier
 1. Responsabilité civile ....................................................................
 2. Secret professionnel
 a) principe ........................................................................................
+42
 
 35
 35a
@@ -3570,12 +3580,8 @@ a) principe ....................................................................
 61
 61a
 62
-41
 
 800.1
-
-42
-
 b) levée du secret ............................................................................
 c) autres exceptions ........................................................................
 3. Dossier ........................................................................................
@@ -3679,6 +3685,8 @@ Section 3: Établissements spécialisés
 81
 82
 
+43
+
 800.1
 a) foyers de jour ou de nuit ..............................................................
 b) pensions ......................................................................................
@@ -3718,7 +3726,6 @@ Maisons de naissance ...........................................................
 100
 101
 101a
-102
 
 Section 5: Institutions parahospitalières et autres institutions
 Institutions parahospitalières ............................................................
@@ -3762,6 +3769,13 @@ et aux produits sanguins .......................................................
 Contrôles .........................................................................................
 Fausses ordonnances ......................................................................
 Abus de médicaments psychotropes et stimulants ...........................
+CHAPITRE 9
+Mesures sanitaires d'urgence
+Section 1: Organisation et prise en charge des soins préhospitaliers
+
+44
+
+102
 
 106
 109
@@ -3776,12 +3790,6 @@ Abus de médicaments psychotropes et stimulants ...........................
 114
 115
 116
-
-CHAPITRE 9
-Mesures sanitaires d'urgence
-Section 1: Organisation et prise en charge des soins préhospitaliers
-
-43
 
 800.1
 Principe ............................................................................................
@@ -3819,8 +3827,6 @@ a) professionnels de la santé .................................................
 b) responsables des institutions .......................................................
 Mesures disciplinaires
 Prescription ......................................................................................
-
-44
 
 122
 123
@@ -3861,3 +3867,5 @@ Promulgation ...................................................................
 131
 132
 133
+
+45
