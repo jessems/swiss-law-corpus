@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Gesetz über die Finanzaufsicht"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/43650/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8137"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 710.300
 
 Gesetz über die Finanzaufsicht (GFA)
-Vom 19. Oktober 2011 (Stand 1. November 2016)
+Vom 19. Oktober 2011 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 21. Juni 2011 3),
+nach Einsicht in die Botschaft der Regierung vom 21. Juni 20113),
 beschliesst:
 
 1. Stellung und Organisation der Finanzkontrolle
@@ -26,7 +26,8 @@ Aufgabe und Organisation
 Oberstes Fachorgan der Finanzaufsicht des Kantons ist die Finanzkontrolle. Sie unterstützt:
 a)
 den Grossen Rat und seine Geschäftsprüfungskommission bei der Ausübung
-der verfassungsmässigen Finanzaufsicht über die Verwaltung, das Kantonsund das Verwaltungsgericht und die selbstständigen öffentlich-rechtlichen Anstalten;
+der verfassungsmässigen Finanzaufsicht über die Verwaltung, das Kantonsund das Verwaltungsgericht und die selbstständigen öffentlich-rechtlichen
+Anstalten;
 b)
 die Regierung und die Departemente bei der Ausübung der Finanzaufsicht
 über die Verwaltung;
@@ -63,8 +64,7 @@ a)
 das Rechnungswesen des Grossen Rates;
 b)
 die kantonale Verwaltung;
-c)
-die Verwaltung des Kantons- und Verwaltungsgerichts;
+c) * die Verwaltung der Gerichte und Schlichtungsbehörden;
 d)
 die öffentlich-rechtlichen Anstalten des Kantons;
 e)
@@ -78,13 +78,13 @@ ihre Tätigkeit mit anderen Organen, welche Prüfungsaufgaben wahrnehmen.
 3
 Die Aufsichtstätigkeit gemäss Absatz 1 Literae d und e beschränkt sich grundsätzlich auf den Geschäftsbericht, die Jahresrechnung und den Revisionsbericht. Weitergehende Prüfungen kann die Finanzkontrolle nur im Auftrag der Geschäftsprüfungskommission oder der Regierung durchführen.
 4
-Die Aufsichtstätigkeit gemäss Absatz 1 Litera f erfolgt in Koordination mit dem für
-die Überwachung zuständigen Departement.
+Die Aufsichtstätigkeit gemäss Absatz 1 Litera f erfolgt in Koordination mit dem
+für die Überwachung zuständigen Departement.
 Art. 3
 Paritätisches Gremium
 1
-Das paritätische Gremium besteht aus je zwei Vertreterinnen und Vertretern der Regierung und der Geschäftsprüfungskommission. Es fällt seine Anträge mit einfachem Mehr und ohne Stichentscheid der oder des Vorsitzenden. Der Vorsitz wechselt
-je Kalenderjahr zwischen der Regierung und der Geschäftsprüfungskommission.
+Das paritätische Gremium besteht aus je zwei Vertreterinnen und Vertretern der
+Regierung und der Geschäftsprüfungskommission. Es fällt seine Anträge mit einfachem Mehr und ohne Stichentscheid der oder des Vorsitzenden. Der Vorsitz wechselt je Kalenderjahr zwischen der Regierung und der Geschäftsprüfungskommission.
 Das Ratssekretariat führt das Sekretariat.
 2
 Das paritätische Gremium stellt für die Anstellung, die Kündigung und alle anderen Personalangelegenheiten, welche die Leiterin oder den Leiter der Finanzkontrolle persönlich betreffen, Antrag an die Regierung.
@@ -120,8 +120,8 @@ Art. 7
 Externe Revisionsstelle
 1
 Die Geschäftsprüfungskommission beauftragt eine externe Revisionsstelle mit der
-Prüfung der periodischen Qualitäts- und Leistungsbeurteilung sowie der Rechnung
-der Finanzkontrolle.
+periodischen Beurteilung der Qualität und Leistung sowie der Prüfung der Rechnung
+der Finanzkontrolle. *
 Art. 8
 Geschäftsverkehr
 1
@@ -162,11 +162,11 @@ und nach anerkannten Grundsätzen aus.
 Art. 12
 Allgemeine Aufgaben
 1
-Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes
-insbesondere für:
-a)
-die Prüfung der Jahresrechnung, der separaten Rechnungen der Dienststellen,
-der Anstalten und der Betriebe des Kantons;
+Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes,
+insbesondere für: *
+a) * die Prüfung der Jahresrechnung, der separaten Rechnungen der Dienststellen,
+der öffentlich-rechtlichen Anstalten, der Departemente, der Gerichte und der
+Schlichtungsbehörden;
 b)
 die Prüfung der internen Kontrollsysteme;
 c)
@@ -189,7 +189,6 @@ Die Berichterstattung in diesen Fällen erfolgt nur an das auftraggebende Organ,
 welches nach allgemeinen Grundsätzen über das Informieren weiterer Stellen entscheidet.
 3
 Die Finanzkontrolle kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen Prüfprogramms gefährdet wird. Aufträge von parlamentarischen Untersuchungskommissionen können nicht abgelehnt werden.
-
 4
 
 710.300
@@ -202,12 +201,10 @@ bekannt. Über die Ergebnisse von Dienststellen-Revisionen und übrigen wichtige
 Prüfungen sowie bei Beanstandungen von erheblicher Bedeutung erstattet sie in jedem Fall schriftlichen Bericht.
 2
 Der Bericht, der mit Anträgen verbunden werden kann, geht an die zuständige
-kantonale Dienststelle, das zuständige Departement, die Standeskanzlei, das
-Kantons- oder das Verwaltungsgericht und an das Departement für Finanzen und
-Gemeinden. Bei Revisionsstellenmandaten richtet sich der Bericht an das zuständige
-Organ.
+kantonale Dienststelle, das zuständige Regionalgericht, die zuständige Schlichtungsbehörde, das zuständige Departement, die Standeskanzlei, das Kantons- oder das
+Verwaltungsgericht und an das Departement für Finanzen und Gemeinden. Bei Revisionsstellenmandaten richtet sich der Bericht an das zuständige Organ. *
 3
-Die Berichte der Finanzkontrolle und die dazugehörigen Unterlagen sind nicht öf fentlich zugänglich im Sinne des Gesetzes über das Öffentlichkeitsprinzip. *
+Die Berichte der Finanzkontrolle und die dazugehörigen Unterlagen sind nicht öffentlich zugänglich im Sinne des Gesetzes über das Öffentlichkeitsprinzip. *
 Art. 15
 Beanstandungen
 1
@@ -222,10 +219,9 @@ Departement für Finanzen und Gemeinden davon schriftlich Kenntnis. Sie kann Ver
 Art. 16
 Erledigung und Entscheid
 1
-Die Finanzkontrolle setzt der Dienststelle in der Regel eine Frist, innert welcher die
-Beanstandung zu erledigen oder einem Antrag Folge zu geben ist. Die Dienststelle
-orientiert die Finanzkontrolle innert der festgesetzten Frist über die Erledigung der
-Beanstandungen oder Anträge.
+Die Finanzkontrolle setzt der Dienststelle, dem Regionalgericht oder der Schlichtungsbehörde in der Regel eine Frist, innert welcher die Beanstandung zu erledigen
+oder einem Antrag Folge zu geben ist. Diese orientieren die Finanzkontrolle innert
+der festgesetzten Frist über die Erledigung der Beanstandungen oder Anträge. *
 2
 Lässt sich eine Beanstandung oder ein Antrag nicht innert der festgesetzten Frist
 erledigen, oder sind die Beanstandungen und Anträge bestritten, so unterbreitet die
@@ -235,9 +231,7 @@ der Regierung in Fällen, die nicht die Gerichte betreffen;
 b)
 der zuständigen Aufsichtskommission zuhanden des Grossen Rates in Fällen,
 die das Kantons- oder das Verwaltungsgericht betreffen;
-c)
-dem Kantonsgericht in Fällen, die ein seiner Aufsicht unterstelltes Gericht
-betreffen.
+c) * dem Kantonsgericht in Fällen, die ein Regionalgericht oder eine Schlichtungsbehörde betreffen.
 3
 Bis zur endgültigen Erledigung einer Beanstandung oder eines Antrages der Finanzkontrolle dürfen weder Zahlungen geleistet noch Verpflichtungen eingegangen
 werden, welche Gegenstand des Verfahrens bilden.
@@ -252,7 +246,7 @@ jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die Schwerpu
 ihrer Prüftätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert.
 2
 Der Bericht kann ganz oder teilweise dem Grossen Rat unterbreitet werden, wobei
-das Amtsgeheimnis und die Persönlichkeitsrechte zu wahren sind.
+das Amtsgeheimnis und die Persönlichkeitsrechte zu wahren sind. Mindestens einmal pro Legislatur ist Bericht zu erstatten. *
 
 5. Verfahren
 Art. 18
@@ -270,19 +264,21 @@ Hinweise.
 Art. 19
 Dokumentation
 1
-Beschlüsse und Verfügungen der Regierung, des Kantons- und des Verwaltungsgerichts, der Departemente und der Dienststellen, welche den Finanzhaushalt des
-Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten.
+Beschlüsse und Verfügungen der Regierung, der Gerichte, der Schlichtungsbehörden, der Departemente und der Dienststellen, welche den Finanzhaushalt des
+Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten. *
 Art. 20
 Datenzugriff
 1
-Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Departemente und der Dienststellen sowie des Kantons- und Verwaltungsgerichts abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind,
-erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.
+Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht
+erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der
+Departemente und der Dienststellen sowie der Gerichte und der Schlichtungsbehörden abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. *
 2
 Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur
 bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke
 müssen dokumentiert werden.
 3
-Beim Kantons- und beim Verwaltungsgericht beschränkt sich der Zugriff auf Dokumente und Daten auf Beschlüsse und Verfügungen im Bereich der Justizaufsicht.
+Bei den Gerichten und den Schlichtungsbehörden beschränkt sich der Zugriff auf
+Dokumente und Daten auf Beschlüsse und Verfügungen im Bereich der Justizaufsicht. *
 
 6
 
@@ -303,18 +299,18 @@ Mit dem Inkrafttreten dieses Gesetzes wird der Teil V. Finanzaufsicht (Artikel 3
 bis 57) des Gesetzes über den Finanzhaushalt und die Finanzaufsicht vom 30. August 2007 aufgehoben.
 Art. 23
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts4)
 
 Art. 24
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 2).
+Dieses Gesetz untersteht dem fakultativen Referendum5).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 3).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes6).
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 25. Januar 2012 unbenutzt abgelaufen.
@@ -327,23 +323,78 @@ Mit RB vom 13. Februar 2012 auf den 1. März 2012 in Kraft gesetzt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.10.2011
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 19.04.2016
 
 8
 
 Inkrafttreten
 01.03.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.11.2016
 
 Element
 Erlass
+Art. 2 Abs. 1, c)
+Art. 7 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 14 Abs. 2
+Art. 16 Abs. 1
+Art. 16 Abs. 2, c)
+Art. 17 Abs. 2
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 3
 Art. 14 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 AGS Fundstelle
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2016-019
 
 710.300
@@ -351,21 +402,76 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, c)
+Art. 7 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 14 Abs. 2
 Art. 14 Abs. 3
+Art. 16 Abs. 1
+Art. 16 Abs. 2, c)
+Art. 17 Abs. 2
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 3
 
 Beschluss
 19.10.2011
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 19.04.2016
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 
 Inkrafttreten
 01.03.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.11.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2016-019
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 9

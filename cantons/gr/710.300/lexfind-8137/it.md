@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Gesetz über die Finanzaufsicht"
 lang: "it"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/43650/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245149/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8137"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 710.300
 
 Legge sulla vigilanza finanziaria (LVF)
-del 19 ottobre 2011 (stato 1 novembre 2016)
+del 19 ottobre 2011 (stato 1 gennaio 2017)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2), visto il messaggio del Governo
 del 21 giugno 20113),
 decide:
@@ -66,8 +66,7 @@ a)
 la gestione contabile del Gran Consiglio;
 b)
 l'Amministrazione cantonale;
-c)
-l'amministrazione del Tribunale cantonale e del Tribunale amministrativo;
+c) * l'amministrazione dei tribunali e delle autorità di conciliazione;
 d)
 gli istituti di diritto pubblico del Cantone;
 e)
@@ -76,9 +75,9 @@ Cantone delega compiti pubblici;
 f)
 le organizzazioni e le persone che percepiscono importanti sussidi cantonali.
 2
-Il Controllo delle finanze esercita la vigilanza finanziaria anche laddove per legge
-o statuto è stato istituito un organo di revisione o di controllo proprio. Esso coordina
-le proprie attività con altri organi che svolgono compiti di verifica.
+Il Controllo delle finanze esercita la vigilanza finanziaria anche laddove per legge o
+statuto è stato istituito un organo di revisione o di controllo proprio. Esso coordina le
+proprie attività con altri organi che svolgono compiti di verifica.
 3
 L'attività di vigilanza ai sensi del capoverso 1 lettere d ed e si limita di principio al
 rapporto di gestione, al conto annuale e alla relazione di revisione. Il Controllo delle
@@ -99,7 +98,7 @@ Personale
 Trova applicazione la legislazione sul personale del Cantone, a meno che la presente legge non disponga diversamente o il Gran Consiglio adotti una norma divergente
 nell'ambito dell'approvazione del preventivo.
 2
-Nei limiti del preventivo approvato il capo del Controllo delle finanze è competen te per tutti gli affari del personale del Controllo delle finanze, in particolare anche
+Nei limiti del preventivo approvato il capo del Controllo delle finanze è competente per tutti gli affari del personale del Controllo delle finanze, in particolare anche
 per le assunzioni, le promozioni e i licenziamenti.
 
 2
@@ -123,9 +122,9 @@ senza modifiche nel suo progetto di preventivo. Esso sottopone le domande per cr
 Art. 7
 Organo di revisione esterno
 1
-La Commissione della gestione incarica un organo di revisione esterno di verificare
-la valutazione periodica della qualità e delle prestazioni, nonché il conto annuale del
-Controllo delle finanze.
+La Commissione della gestione incarica un ufficio di revisione esterno di valutare
+periodicamente la qualità e le prestazioni, nonché di verificare il conto annuale del
+Controllo delle finanze. *
 Art. 8
 Rapporti
 1
@@ -162,10 +161,8 @@ Il Controllo delle finanze esercita la sua attività secondo le disposizioni del
 Art. 12
 Compiti generali
 1
-Il Controllo delle finanze è competente per la verifica dell'intera gestione finanziaria, in particolare per:
-a)
-la verifica del conto annuale, dei conti separati dei servizi, degli istituti e delle
-aziende del Cantone;
+Il Controllo delle finanze è competente per la verifica dell'intera gestione finanziaria, in particolare per: *
+a) * la verifica del conto annuale, dei conti separati dei servizi, degli istituti di diritto pubblico, dei Dipartimenti, dei tribunali e delle autorità di conciliazione;
 b)
 la verifica dei sistemi di controllo interni;
 c)
@@ -189,7 +186,7 @@ quale organo consultivo in questioni di vigilanza finanziaria.
 In questi casi il rapporto viene presentato unicamente all'organo committente, che
 decide secondo principi generali se informare o meno altri servizi.
 3
-Il Controllo delle finanze può respingere incarichi se è messo in pericolo lo svolgi mento ordinario del programma di verifica. Gli incarichi di commissioni parlamentari d'inchiesta non possono essere respinti.
+Il Controllo delle finanze può respingere incarichi se è messo in pericolo lo svolgimento ordinario del programma di verifica. Gli incarichi di commissioni parlamentari d'inchiesta non possono essere respinti.
 
 4
 
@@ -203,24 +200,24 @@ ogni caso riferisce con rapporto scritto in merito ai risultati delle revisioni 
 presso i servizi e alle altre verifiche importanti, nonché in caso di contestazioni di
 notevole importanza.
 2
-Il rapporto, che può essere associato a proposte, deve essere inviato al servizio cantonale competente, al Dipartimento competente, alla Cancelleria dello Stato, al Tribunale cantonale o al Tribunale amministrativo, nonché al Dipartimento delle finanze e dei comuni. In caso di mandati di revisione, il rapporto è indirizzato all'organo
-competente.
+Il rapporto, che può essere associato a proposte, deve essere inviato al servizio cantonale competente, al tribunale regionale competente, all'autorità di conciliazione
+competente, al Dipartimento competente, alla Cancelleria dello Stato, al Tribunale
+cantonale o al Tribunale amministrativo, nonché al Dipartimento delle finanze e dei
+comuni. In caso di mandati di revisione, il rapporto è indirizzato all'organo compe tente. *
 3
 I rapporti del Controllo delle finanze e la relativa documentazione non sono accessibili al pubblico ai sensi della legge sul principio di trasparenza. *
 Art. 15
 Contestazioni
 1
-Affari, che non corrispondono ai principi dell'articolo 10, nonché divergenze o inadeguatezze nella gestione contabile devono essere contestati dal Controllo delle fi nanze.
+Affari, che non corrispondono ai principi dell'articolo 10, nonché divergenze o inadeguatezze nella gestione contabile devono essere contestati dal Controllo delle finanze.
 2
 Se nell'esercizio delle sue funzioni di vigilanza il Controllo delle finanze riscontra
-irregolarità nell'organizzazione, nel metodo o nell'impiego del personale che non riguardano direttamente le finanze e la contabilità, ne informa per iscritto il Diparti mento preposto, la Cancelleria dello Stato, il Tribunale cantonale o il Tribunale am ministrativo, nonché il Dipartimento delle finanze e dei comuni. Esso può raccomandare misure di miglioramento.
+irregolarità nell'organizzazione, nel metodo o nell'impiego del personale che non riguardano direttamente le finanze e la contabilità, ne informa per iscritto il Diparti mento preposto, la Cancelleria dello Stato, il Tribunale cantonale o il Tribunale amministrativo, nonché il Dipartimento delle finanze e dei comuni. Esso può raccomandare misure di miglioramento.
 Art. 16
 Disbrigo e decisione
 1
-Di regola, il Controllo delle finanze assegna al servizio un termine per liquidare la
-contestazione o per dare seguito a una proposta. Il servizio informa il Controllo delle
-finanze entro il termine fissato in merito alla liquidazione delle contestazioni o delle
-proposte.
+Di regola, il Controllo delle finanze assegna al servizio, al tribunale regionale o
+all'autorità di conciliazione un termine per liquidare la contestazione o per dare seguito a una proposta. Questi informano il Controllo delle finanze entro il termine fissato in merito alla liquidazione delle contestazioni o delle proposte. *
 2
 Se una contestazione o una proposta non può essere liquidata entro il termine fissato o se le contestazioni e le proposte sono controverse, il Controllo delle finanze sottopone la pratica per la decisione definitiva:
 a)
@@ -228,15 +225,16 @@ al Governo nei casi che non riguardano i tribunali;
 b)
 alla commissione di vigilanza competente a destinazione del Gran Consiglio
 nei casi che riguardano il Tribunale cantonale o il Tribunale amministrativo;
-c)
-al Tribunale cantonale nei casi che riguardano un tribunale sottoposto alla sua
-vigilanza.
-3
-Fintantoché una contestazione o una proposta del Controllo delle finanze non è stata liquidata definitivamente, non può avvenire alcun pagamento, né essere assunto
-alcun impegno che costituisca oggetto della procedura.
+c) * al Tribunale cantonale nei casi che riguardano un tribunale regionale o
+un'autorità di conciliazione.
+
 5
 
 710.300
+3
+
+Fintantoché una contestazione o una proposta del Controllo delle finanze non è stata liquidata definitivamente, non può avvenire alcun pagamento, né essere assunto
+alcun impegno che costituisca oggetto della procedura.
 Art. 17
 Rapporto di attività
 1
@@ -245,7 +243,8 @@ Governo con un rapporto d'attività, nel quale informa in merito all'entità e a
 centrali della sua attività di verifica, nonché alle constatazioni e valutazioni importanti.
 2
 Il rapporto può essere sottoposto integralmente o parzialmente al Gran Consiglio, a
-condizione che non vengano violati il segreto d'ufficio e i diritti della personalità.
+condizione che non vengano violati il segreto d'ufficio e i diritti della personalità. Si
+deve presentare rapporto almeno una volta per legislatura. *
 
 5. Procedure
 Art. 18
@@ -263,25 +262,27 @@ il Governo e la Commissione della gestione sugli indizi scoperti.
 Art. 19
 Documentazione
 1
-I decreti e le decisioni del Governo, del Tribunale cantonale, del Tribunale ammini strativo, dei Dipartimenti e dei servizi che riguardano la gestione finanziaria del
-Cantone, devono in ogni momento essere a disposizione del Controllo delle finanze.
+I decreti e le decisioni del Governo, dei tribunali, delle autorità di conciliazione,
+dei Dipartimenti e dei servizi che riguardano la gestione finanziaria del Cantone devono in ogni momento essere a disposizione del Controllo delle finanze. *
 Art. 20
 Accesso ai dati
 1
 Il Controllo delle finanze ha il diritto di consultare i dati necessari all'adempimento
-della vigilanza finanziaria, inclusi i dati di persone delle collezioni di dati dei Dipartimenti e dei servizi, nonché del Tribunale cantonale e del Tribunale amministrativo.
-Per quanto i dati siano adatti e necessari all'adempimento del compito, il diritto
-d'accesso si estende anche ai dati di persone degni di particolare protezione.
+della vigilanza finanziaria, inclusi i dati di persone delle collezioni di dati dei Dipartimenti e dei servizi, nonché dei tribunali e delle autorità di conciliazione. Per quanto
+i dati siano adatti e necessari all'adempimento del compito, il diritto d'accesso si
+estende anche ai dati di persone degni di particolare protezione. *
 2
 Il Controllo delle finanze è autorizzato a conservare o salvare i dati di persone di
 cui è venuto a conoscenza in questo modo soltanto fino alla conclusione della procedura di revisione. Gli accessi alle diverse collezioni di dati e gli scopi così perseguiti
 devono essere documentati.
-3
-Nel caso del Tribunale cantonale e del Tribunale amministrativo l'accesso a documenti e dati si limita ai decreti e alle decisioni nell'ambito della vigilanza sulla giustizia.
 
 6
 
 710.300
+3
+
+Nel caso dei tribunali e delle autorità di conciliazione l'accesso a documenti e dati
+si limita ai decreti e alle decisioni nell'ambito della vigilanza sulla giustizia. *
 Art. 21
 Cooperazione e obbligo di notifica
 1
@@ -299,18 +300,18 @@ Con l'entrata in vigore della presente legge è abrogata la sezione V. Vigilanza
 30 agosto 2007.
 Art. 23
 
-Modifica del diritto previgente1)
+Modifica del diritto previgente4)
 
 Art. 24
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 2).
+La presente legge è soggetta a referendum facoltativo5).
 2
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 3).
+Il Governo stabilisce la data dell'entrata in vigore della presente legge6).
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 Le modifiche del diritto previgente non vengono indicate.
 Il termine di referendum è scaduto inutilizzato il 25 gennaio 2012
@@ -323,23 +324,78 @@ Posta in vigore il 1° marzo 2012 con DG del 13 febbraio 2012
 Tabella modifiche - Secondo decisione
 Decisione
 19.10.2011
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 19.04.2016
 
 8
 
 Entrata in vigore
 01.03.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.11.2016
 
 Elemento
 atto normativo
+Art. 2 cpv. 1, c)
+Art. 7 cpv. 1
+Art. 12 cpv. 1
+Art. 12 cpv. 1, a)
+Art. 14 cpv. 2
+Art. 16 cpv. 1
+Art. 16 cpv. 2, c)
+Art. 17 cpv. 2
+Art. 19 cpv. 1
+Art. 20 cpv. 1
+Art. 20 cpv. 3
 Art. 14 cpv. 3
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 introduzione
 
 Rimando AGS
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2016-019
 
 710.300
@@ -347,21 +403,76 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2 cpv. 1, c)
+Art. 7 cpv. 1
+Art. 12 cpv. 1
+Art. 12 cpv. 1, a)
+Art. 14 cpv. 2
 Art. 14 cpv. 3
+Art. 16 cpv. 1
+Art. 16 cpv. 2, c)
+Art. 17 cpv. 2
+Art. 19 cpv. 1
+Art. 20 cpv. 1
+Art. 20 cpv. 3
 
 Decisione
 19.10.2011
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 19.04.2016
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 
 Entrata in vigore
 01.03.2012
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.11.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+modifica
+modifica
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2016-019
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 9
