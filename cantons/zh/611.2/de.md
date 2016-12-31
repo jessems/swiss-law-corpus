@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/132220/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/132223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -30,12 +30,10 @@ gemäss Spezialgesetzgebung dem CRG unterstellt sind.
 
 2. Abschnitt: Controlling
 A. Finanzcontrolling
-§ 3. 1 Die Mittelfristigkeit gemäss § 4 Abs. 1 CRG umfasst einen Haushaltsgleichgewicht
+§ 3.14 1 Die Mittelfristigkeit gemäss § 4 Abs. 1 CRG umfasst einen Haushaltsgleichgewicht
 Zeitraum von acht Jahren.
 (§ 4 CRG)
-2 Rückstellungen für Vorsorgeverpflichtungen werden nicht in den
-mittelfristigen Ausgleich der konsolidierten Erfolgsrechnung eingerechnet, wenn die Wahrscheinlichkeit eines Mittelabflusses gering ist.
-3 Die Finanzdirektion unterstützt den Regierungsrat bei der Entwicklung von Entlastungsprogrammen gemäss § 4 Abs. 2 CRG und
+2 Die Finanzdirektion unterstützt den Regierungsrat bei der Entwicklung von Entlastungsprogrammen gemäss § 4 Abs. 2 CRG und
 berichtet über deren Umsetzung.
 § 4. Das Finanzcontrolling erfolgt insbesondere unter den Aspek- Aspekte
 des Finanzten
@@ -45,7 +43,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 1
 
@@ -157,7 +155,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 3
 
@@ -207,9 +205,8 @@ Rechnungsabschlusses Antrag. Sie stellt Abweichungen von den Begehren der Direkt
 b. Begrenzung
 und Auflösung
 
-§ 16. 1 Die Bildung neuer Rücklagen darf jährlich 2% des Lohnaufwands gemäss Rechnung der Leistungsgruppe nach Abzug von
-Rückerstattungen Dritter nicht übersteigen. Rücklagen dürfen bis
-höchstens 5% dieses Lohnaufwands gebildet werden.
+§ 16. 1 Die Bildung neuer Rücklagen darf jährlich 2% des Lohnaufwands gemäss Rechnung der Leistungsgruppe nicht übersteigen.
+Rücklagen dürfen bis höchstens 5% dieses Lohnaufwands gebildet werden.14
 
 4
 
@@ -249,7 +246,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 5
 
@@ -332,7 +329,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 7
 
@@ -344,11 +341,10 @@ H. Verzinsung
 Interne Zinsen
 
 § 27. 1 Die folgenden Bilanzpositionen werden intern verzinst:
-a. das Verwaltungsvermögen, einschliesslich aktivierte und passivierte
-Investitionsbeiträge,
+das Verwaltungsvermögen, einschliesslich aktivierte und passivierte Investitionsbeiträge,
 b. die Sachanlagen des Finanzvermögens, ausgenommen jene der
 Legate und Stiftungen ohne Rechtspersönlichkeit,
-c. Verpflichtungen und Vorschüsse der Fonds.
+c.14 Verpflichtungen und Vorschüsse der Fonds im Eigenkapital.
 2 Darlehen und Beteiligungen des Verwaltungsvermögens, die in
 der Finanzdirektion bilanziert sind, werden intern nicht verzinst.
 3 Der Regierungsrat legt den Zinssatz für die interne Verzinsung
@@ -358,12 +354,14 @@ beruht auf den Kosten des langfristigen Fremdkapitals für Neuaufnahmen und den 
 von der Verzinsung ausnehmen.
 5 Die selbstständigen Anstalten des Gesundheitswesens sind von der
 internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.7
+a.
 
 Andere Zinsen
 
-§ 28. Die Verzinsung von Kontokorrenten für Dritte sowie der
-liquiden Mittel der Bestandeskonten der Legate und Stiftungen ohne
-Rechtspersönlichkeit richtet sich nach der Weisung der Finanzdirektion. Diese bezeichnet die zu verzinsenden Konten.
+§ 28.14 Die Verzinsung von Kontokorrenten für Dritte, Fonds im
+Fremdkapital sowie der liquiden Mittel der Bestandeskonten der Legate und Stiftungen ohne Rechtspersönlichkeit richtet sich nach der
+Weisung der Finanzdirektion. Diese bezeichnet die zu verzinsenden
+Konten.
 
 3. Abschnitt: Ausgaben
 A. Allgemeines
@@ -378,24 +376,21 @@ d. Bürgschaften und Garantieverpflichtungen,
 e. Einnahmenverzichte.
 2 Umschichtungen innerhalb des Finanzvermögens sowie Zahlungen zur Tilgung von Schulden sind keine Ausgaben.
 
-Grundsatz
-der Einheit
-
-§ 30. 1 Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch
-die Investitionsrechnung, ist eine einzige Ausgabenbewilligung einzuholen.
 8
 
 Finanzcontrollingverordnung (FCV)
 
 611.2
 
+§ 30. 1 Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch Grundsatz
+die Investitionsrechnung, ist eine einzige Ausgabenbewilligung einzu- der Einheit
+holen.
 2 Neue und gebundene Ausgaben für das gleiche Vorhaben werden
 getrennt bewilligt.
 3 Ist dasselbe Organ für neue und gebundene Ausgaben zuständig,
 werden die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem Zuständigkeitsbereich unter
 dem Vorbehalt der Zustimmung zu den übrigen Ausgaben und stellt
 gleichzeitig Antrag zur Bewilligung dieser Ausgaben.
-
 § 31. 1 In die Ausgabe werden eingerechnet:
 Bestimmung der
 a. alle nach der Beschlussfassung zum geplanten Vorhaben anfallen- Ausgabenhöhe
@@ -413,18 +408,13 @@ der Rechnungslegungsverordnung aktiviert werden müssen.
 eingerechnet, ausgenommen der aktivierbare Arbeitsaufwand von
 kantonalen Angestellten.
 3 Bei Darlehen ist deren Höhe massgebend.
-4 Die Ausgabenhöhe bei Bürgschaften und Garantieverpflichtungen
-bestimmt sich nach dem Höchstbetrag der Verpflichtung des Kantons.
-Lässt sich der Höchstbetrag nicht zuverlässig ermitteln, beschliesst
-über die Bürgschaft oder die Garantieverpflichtung
-a. der Kantonsrat, wenn diese keine gesetzliche Grundlage hat,
-b. der Regierungsrat in den übrigen Fällen.
-§ 32. 1 Ausgaben für Leasing ohne Kaufabsicht (operatives Lea- Ausgaben
-sing) werden als wiederkehrend, jene für Leasing mit Kaufabsicht für Leasing
-(Finanzierungsleasing) als einmalig behandelt.
+4 Die Ausgabenhöhe bei Bürgschaften und Garantieverpflichtungen bestimmt sich nach dem Höchstbetrag der Verpflichtung des Kantons.14
+§ 32. 1 Ausgaben für operatives Leasing werden als wiederkeh- Ausgaben
+für Leasing
+rend, jene für Finanzierungsleasing als einmalig behandelt.14
 2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 9
 
@@ -486,57 +476,47 @@ Finanzcontrollingverordnung (FCV)
 
 611.2
 
-B. Ausgabenbewilligungen des Kantonsrates (Verpflichtungskredite)
-§ 37. 1 Im Beschluss über die Verwendung eines Verpflichtungs- Verwendung
-von Verpflichkredites legt der Regierungsrat fest:
-tungskrediten
-a. den Ablauf und die Organisation des Projektes,
-(§ 43 Abs. 1
-b. Angaben über den Abschluss von Verträgen zur Verwendung des CRG)
-Kredites,
-c. die Zahlungsmodalitäten.
-2 Ist der Regierungsrat für die Aufteilung eines Rahmenkredites in
-einzelne Objektkredite zuständig, so beschliesst er mit dem ersten
-Objektkredit das Programm der weiteren Objektkredite.
+§ 37.15
 
-C. Ausgabenbewilligungen des Regierungsrates und der Direktionen
-§ 38. 1 Für Ausgabenbewilligungen im Zuständigkeitsbereich des Allgemeines
+B.16 Ausgabenbewilligungen des Regierungsrates und der Direktionen
+§ 38.14 1 Für Ausgabenbewilligungen im Zuständigkeitsbereich des Allgemeines
 Regierungsrates gemäss § 36 lit. b CRG gelten §§ 38–43 CRG sinngemäss, sofern nachfolgend nichts anders geregelt wird.
 2 Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung in einzelne Objektkredite entscheidet.
 3 Über einen Zusatzkredit entscheidet das Organ, das für den
 Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV2, entscheidet der Kantonsrat abschliessend.
-4 Über die Bewilligung und die Verwendung einer Ausgabe kann
-gleichzeitig beschlossen werden.
-5 Das Organ, das die Ausgabe bewilligt hat,
+4 Das Organ, das die Ausgabe bewilligt hat,
 a. entscheidet über ihre Kürzung oder Aufhebung, wenn die Ausgabenbewilligung nicht oder nur teilweise beansprucht wird,
 b. genehmigt die Abrechnung.
+a.
+b.
+c.
+
+d.
+
 § 39. Die Direktionen und die Staatskanzlei beschliessen über:
 Ausgabenkompetenzen
-a. neue oder gebundene einmalige Ausgaben bis 1 Mio. Franken,
-b. neue oder gebundene wiederkehrende Ausgaben bis jährlich
+neue oder gebundene einmalige Ausgaben bis 1 Mio. Franken,
+neue oder gebundene wiederkehrende Ausgaben bis jährlich
 Fr. 200 000,
-c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
+gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
 sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des
 kantonalen Kontenplans zu verbuchen sind,
+gebundene einmalige Ausgaben über 1 Mio. Franken und gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern
+sie aufgrund einer der im Anhang 2 aufgeführten Bestimmungen
+bewilligt werden.
 
-1. 1. 14 - 83
+§ 40. 1 Ausgaben der Direktionen und der Staatskanzlei werden Formen der
+durch Verfügung der zuständigen Stelle oder durch Unterzeichnung Ausgabenbewilligung
+des Rechnungsbelegs durch die berechtigte Person bewilligt.
+2 Die Direktionen und die Staatskanzlei legen fest, wie die Ausgaben zu bewilligen sind, und melden dies der Finanzdirektion.
+
+1. 1. 17 - 95
 
 11
 
 611.2
 
 Finanzcontrollingverordnung (FCV)
-
-d. gebundene einmalige Ausgaben über 1 Mio. Franken und gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern
-sie aufgrund einer der im Anhang 2 aufgeführten Bestimmungen
-bewilligt werden.
-Formen der
-Ausgabenbewilligung
-
-§ 40. 1 Ausgaben der Direktionen und der Staatskanzlei werden
-durch Verfügung der zuständigen Stelle oder durch Unterzeichnung
-des Rechnungsbelegs durch die berechtigte Person bewilligt.
-2 Die Direktionen und die Staatskanzlei legen fest, wie die Ausgaben zu bewilligen sind, und melden dies der Finanzdirektion.
 
 4. Abschnitt: Zuständigkeiten
 Finanzdirektion
@@ -569,24 +549,30 @@ zum Geschäft beigelegt.
 4 In dringenden Fällen kann mit dem Einverständnis der Finanzdirektion auf die Einholung einer Stellungnahme verzichtet werden.
 Diese entfällt, wenn ein Mitberichtsverfahren durchgeführt wurde.
 
+Finanzvermögen
+a. Übertragung
+aus dem Verwaltungsvermögen
+(§ 58 Abs. 1 lit. c
+CRG)
+
+§ 44. 1 Die Direktionen und die Staatskanzlei beschliessen über
+die Übertragung nicht mehr benötigter Vermögenswerte des Verwaltungsvermögens bis 1 Mio. Franken ins Finanzvermögen sowie über
+deren Veräusserung.
+2 Der Vermögenswert wird zum Buchwert des Verwaltungsvermögens ins Finanzvermögen übertragen.
+
+b. Bauliche
+Massnahmen
+
+§ 45. 1 Die Zuständigkeit für die Bewilligung baulicher Massnahmen für Bauten des Finanzvermögens richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
+2 Die Bestimmungen des 3. Abschnitts über die Ausgaben gelten
+sinngemäss.
+
 12
 
 Finanzcontrollingverordnung (FCV)
 
 611.2
 
-§ 44. 1 Die Direktionen und die Staatskanzlei beschliessen über Finanzdie Übertragung nicht mehr benötigter Vermögenswerte des Verwal- vermögen
-tungsvermögens bis 1 Mio. Franken ins Finanzvermögen sowie über a. Übertragung
-aus dem Verwalderen Veräusserung.
-tungsvermögen
-2 Der Vermögenswert wird zum Buchwert des Verwaltungsvermö- (§ 58 Abs. 1 lit. c
-CRG)
-gens ins Finanzvermögen übertragen.
-§ 45. 1 Die Zuständigkeit für die Bewilligung baulicher Massnah- b. Bauliche
-men für Bauten des Finanzvermögens richtet sich nach den Ausgaben- Massnahmen
-kompetenzen für gebundene Ausgaben.
-2 Die Bestimmungen des 3. Abschnitts über die Ausgaben gelten
-sinngemäss.
 § 46. 1 Der Regierungsrat bezeichnet jährlich auf Antrag der Bau- c. Grundstücke
 direktion die Grundstücke des Finanzvermögens, die veräussert werden können. Die Volkswirtschaftsdirektion liefert der Baudirektion
 die erforderlichen Angaben für Grundstücke des Strassenfonds.
@@ -595,11 +581,12 @@ die erforderlichen Angaben für Grundstücke des Strassenfonds.
 1 Mio. Franken sind zuständig:
 a. die Volkswirtschaftsdirektion für den Erwerb und die Veräusserung von Grundstücken des Strassenfonds,
 b. die Baudirektion in den übrigen Fällen.
-§ 47. 1 Der Regierungsrat entscheidet über
+§ 47. 1 Der Regierungsrat entscheidet über14
 Prozesse und
-a. die Führung eines Prozesses, wenn der Streitwert über Fr. 400 000 Vergleiche
-liegt,
-b. den Abschluss eines Vergleichs, wenn die Verpflichtung des Kantons über Fr. 400 000 liegt.
+a. die Anhebung eines Prozesses, wenn der Streitwert mehr als 1 Mio. Vergleiche
+Franken beträgt,
+b. die Anerkennung einer Klage oder den Abschluss eines Vergleichs,
+wenn die Verpflichtung des Kantons mehr als 1 Mio. Franken beträgt.
 2 In den übrigen Fällen entscheiden die Direktionen oder die
 Staatskanzlei.
 § 48. 1 Sofern nicht anders geregelt, richtet sich die Zuständigkeit Verträge über
@@ -611,23 +598,23 @@ jährliche Baurechtszins als wiederkehrende Einnahme betrachtet.
 Zuwendungen
 Erbschaften, wenn der Kanton gesetzlicher Erbe ist.
 Dritter
+2 Über die Annahme anderer Erbschaften und von Zuwendungen
+Dritter entscheidet der Regierungsrat auf Antrag der Finanzdirektion,
+wenn
+a.14 die Erbschaft oder Zuwendung zu Verpflichtungen des Kantons
+führt,
+b. der Verwendungszweck noch zu bestimmen oder zu präzisieren
+ist oder
+c. dem Kanton Liegenschaften zukommen.
+3 In den übrigen Fällen entscheidet die Direktion oder die Staatskanzlei, je nach Zuständigkeit.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 13
 
 611.2
 
 Finanzcontrollingverordnung (FCV)
-
-2 Über die Annahme anderer Erbschaften und von Zuwendungen
-Dritter entscheidet der Regierungsrat auf Antrag der Finanzdirektion,
-wenn
-a. die Zuwendung zu Verpflichtungen des Kantons führt,
-b. der Verwendungszweck noch zu bestimmen oder zu präzisieren ist
-oder
-c. dem Kanton Liegenschaften zukommen.
-3 In den übrigen Fällen entscheidet die Direktion oder die Staatskanzlei, je nach Zuständigkeit.
 
 5. Abschnitt: Andere Behörden und Organisationen
 § 50. 1 Bei Behörden und Organisationen, die gemäss Spezialgesetzgebung dem CRG unterstellt sind, werden die Planung im KEF
@@ -647,15 +634,10 @@ und Organisationen entspricht derjenigen des Regierungsrates. Das
 oberste Organ kann seine Kompetenzen an unterstellte Einheiten delegieren.
 5 Abweichende Regelungen in der Spezialgesetzgebung bleiben vorbehalten.
 
-14
-
-Finanzcontrollingverordnung (FCV)
-
-611.2
-
 6. Abschnitt: Übergangs- und Schlussbestimmungen
-§ 51. Für die Berechnung des mittelfristigen Ausgleichs der Er- Übergangsfolgsrechnung werden für die Jahre vor 2009 die vom Kantonsrat geneh- bestimmung
-migten Rechnungsergebnisse verwendet.
+Übergangsbestimmung
+
+§ 51. Für die Berechnung des mittelfristigen Ausgleichs der Erfolgsrechnung werden für die Jahre vor 2009 die vom Kantonsrat genehmigten Rechnungsergebnisse verwendet.
 § 52. Diese Verordnung tritt am 1. April 2008 in Kraft.
 
 Inkrafttreten
@@ -666,7 +648,17 @@ OS 63, 115; Begründung siehe ABl 2008, 432.
 LS 101.
 3 LS 172.11.
 4 LS 611.
-5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In
+2
+
+14
+
+Finanzcontrollingverordnung (FCV)
+
+611.2
+
+5
+
+Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
 6 Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063).
 In Kraft seit 1. März 2011.
@@ -684,9 +676,13 @@ Kraft seit 1. Januar 2013.
 In Kraft seit 1. Januar 2014.
 13 Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22).
 In Kraft seit 1. Januar 2014.
-2
-
-1. 1. 14 - 83
+14 Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft
+seit 1. Januar 2017.
+15 Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In
+Kraft seit 1. Januar 2017.
+16 Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08).
+In Kraft seit 1. Januar 2017.
+1. 1. 17 - 95
 
 15
 
@@ -695,7 +691,7 @@ In Kraft seit 1. Januar 2014.
 Finanzcontrollingverordnung (FCV)
 
 Anhang 1
-Konten der Staatsbuchhaltung gemäss § 39 lit. c
+Konten des kantonalen Kontenplans gemäss § 39 lit. c14
 Kontonummer
 
 Kontobezeichnung
@@ -779,7 +775,7 @@ LS 410.3
 
 LS 412.100
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 Einführungsgesetz zum Opferhilfegesetz
 – Kostenanteile an Opferhilfeberatungsstellen
@@ -968,7 +964,7 @@ Strassen mit überkommunaler Bedeutung
 
 LS 832.0113
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 29 Abs. 1
 30 Abs. 1
