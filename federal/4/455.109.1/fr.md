@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/609"
 title: "Ordonnance du DFI du 5 septembre 2008 sur les formations à la détention d'animaux et à la manière de les traiter (Ordonnance sur les formations en matière de protection des animaux, OFPAn)"
 short: "OFPAn"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20140101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/609/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-609-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFI
-sur les formations à la détention d’animaux
-et à la manière de les traiter
+sur les formations à la détention d’animaux et
+à la manière de les traiter
 
 455.109.1
 
-(Ordonnance sur les formations en matière de
-protection des animaux, OFPAn)1
-du 5 septembre 2008 (Etat le 1er janvier 2014)
+(Ordonnance sur les formations en matière de protection des animaux,
+OFPAn)1
+du 5 septembre 2008 (Etat le 1er janvier 2017)
 
 Le Département fédéral de l’intérieur (DFI)2,
 vu les art. 190, al. 3 et 4, 197, al. 3, 198, al. 3, 202, al. 2, et 203, al. 1, de
@@ -55,13 +55,14 @@ les formateurs de détenteurs d’animaux.
 2 Elle définit les critères de reconnaissance des formations que doivent suivre les
 
 personnes qui font de l’expérimentation animale.
+
 RO 2008 4303
 1
 Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3781).
 2
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 3
 RS 455.1
 4
@@ -87,17 +88,15 @@ a.
 
 en détention et en garde d’animaux domestiques ou d’animaux sauvages;
 
-b.
-
-en détention de chiens;
-
+b.7 …
 c.
 
 sur la manière de traiter les poissons et les décapodes marcheurs;
 
 d.
 
-en garde d’animaux lors d’expositions, de Bourses aux animaux ou de séances de publicité; et
+en garde d’animaux lors d’expositions, de Bourses aux animaux ou de
+séances de publicité; et
 
 e.
 
@@ -113,7 +112,7 @@ tions de base, qualifiantes et continues.
 5bis Elle fixe le contenu et la forme de la formation exigée à l’art. 76, al. 3, OPAn
 
 pour obtenir l’autorisation cantonale d’utiliser des appareils pour le traitement des
-chiens à des fins thérapeutiques.7
+chiens à des fins thérapeutiques.8
 6 Elle fixe les règles d’examen pour les formations:
 
 a.
@@ -126,28 +125,31 @@ du personnel des abattoirs qui s’occupe d’animaux vivants;
 
 c.
 
-des formateurs de détenteurs d’animaux; et
+des formateurs de détenteurs d’animaux, et
 
-d.8
+d.9
 
 des personnes qui veulent obtenir l’autorisation cantonale d’utiliser des
 appareils pour le traitement des chiens à des fins thérapeutiques conformément à l’art. 76, al. 3, OPAn.
 
 6bis Elle fixe le régime des examens qui sanctionnent la formation qualifiante des
-vendeurs au détail dans les commerces zoologiques.9
+vendeurs au détail dans les commerces zoologiques.10
 7 Elle n’est pas applicable à la formation sanctionnée par une attestation de compé-
 
 tences portant sur la manière de traiter les poissons et les décapodes marcheurs visée
 à l’art. 5a de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la
-pêche10.
+pêche11.
 
 7
 8
 9
 10
+11
 
 2
 
+Abrogée par le ch. I de l’O du DFI du 23 nov. 2013, avec effet au 1er janv. 2017
+(RO 2016 4873).
 Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3781).
 Introduite par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
@@ -161,10 +163,10 @@ O sur les formations en matière de protection des animaux
 455.109.1
 
 Chapitre 2 Formations spécifiques indépendantes d’une formation
-professionnelle11
+professionnelle12
 Section 1
-Prise en charge, soins, élevage et détention des animaux12
-Art. 213
+Prise en charge, soins, élevage et détention des animaux13
+Art. 214
 
 Objectif
 
@@ -191,7 +193,7 @@ stage dans un établissement au sens de l’art. 206 OPAn.
 3 La formation des personnes qui élèvent des animaux de compagnie ou des chiens
 
 utilitaires à titre professionnel doit comporter une partie théorique d’au moins
-10 heures concernant les domaines visés à l’art. 4, al. 2, let. d à g.14
+10 heures concernant les domaines visés à l’art. 4, al. 2, let. d à g.15
 Art. 4
 
 Contenu de la partie théorique
@@ -200,10 +202,10 @@ Contenu de la partie théorique
 
 animaux pris en charge:
 
-11
 12
 13
 14
+15
 
 a.
 
@@ -249,7 +251,7 @@ stress et de souffrance.
 2 La partie théorique des formations visées aux art. 31, al. 5, 85, al. 2, 97, al. 2, ou
 
 102, al. 2, OPAn permet d’acquérir des connaissances approfondies sur les animaux
-pris en charge dans les domaines suivants:15
+pris en charge dans les domaines suivants:16
 a.
 
 garde d’animaux en général et soins à prodiguer aux animaux malades ou
@@ -304,9 +306,9 @@ exécution adéquate des services et manipulations qui ménagent les animaux;
 
 e.
 
-nettoyage et désinfection des locaux, des enclos et des appareils utilisés.16
+nettoyage et désinfection des locaux, des enclos et des appareils utilisés.17
 
-Art. 517
+Art. 518
 
 Contenu de la partie pratique
 
@@ -314,9 +316,9 @@ Contenu de la partie pratique
 
 102, al. 2, OPAn, doit comporter des exercices pratiques sur la manière de traiter les
 animaux ainsi que sur les soins à leur apporter, sur l’observation de leur comportement, la manière d’aménager un enclos et le respect de l’hygiène.
-15
 16
 17
+18
 
 4
 
@@ -368,7 +370,7 @@ c.
 
 dans tous les autres cas : au moins 5 jours ouvrables, dont au moins un jour
 doit être consacré à chaque groupe d’animaux visé à l’art. 9, al. 1, let. a à
-d.18
+d.19
 
 Art. 8
 
@@ -390,19 +392,17 @@ anatomie et physiologie des animaux.
 
 2 Elle permet d’acquérir des connaissances approfondies dans les domaines suivants:
 
-18
+19
 
 a.
 
-manière d’effectuer le chargement, le déchargement et le rabattage d’animaux; de les héberger avec ménagement durant le transport en tenant compte des conditions climatiques et de la composition du groupe d’animaux;
+manière d’effectuer le chargement, le déchargement et le rabattage d’animaux; de les héberger avec ménagement durant le transport en tenant
+compte des conditions climatiques et de la composition du groupe d’animaux;
 
 b.
 
 garde des animaux malades et des animaux blessés;
 
-c.
-
-conduite du véhicule;
 Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3781).
 
@@ -411,6 +411,10 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depui
 455.109.1
 
 Protection de la nature et du paysage
+
+c.
+
+conduite du véhicule;
 
 d.
 
@@ -455,9 +459,12 @@ e.
 
 volaille;
 
-f.19 animaux de compagnie, en particulier chiens et chats;
-g.20 animaux d’expérience; et
-h.21 animaux sauvages.
+f.20
+
+animaux de compagnie, en particulier chiens et chats;
+
+g.21 animaux d’expérience; et
+h.22 animaux sauvages.
 2 Elle doit comporter des exercices sur la manière de traiter les animaux, notamment
 
 sur la façon de les charger, de les décharger, de les rabattre, de conduire le véhicule
@@ -474,14 +481,7 @@ Objectif
 L’objectif de la formation visée à l’art. 177, al. 2, OPAn est que le personnel des
 abattoirs traite les animaux avec ménagement et qu’il les étourdisse et les saigne
 dans les règles de l’art.
-Art. 1122
 
-Forme et ampleur
-
-1 La formation comprend une partie théorique et une partie pratique. Cette dernière
-
-est suivie en emploi et de manière dirigée dans un ou plusieurs abattoirs. Elle est
-19
 20
 21
 22
@@ -494,13 +494,18 @@ Introduite par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1e
 (RO 2013 3781).
 Introduite par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3781).
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3781).
 
 O sur les formations en matière de protection des animaux
 
+Art. 1123
+
 455.109.1
 
+Forme et ampleur
+
+1 La formation comprend une partie théorique et une partie pratique. Cette dernière
+
+est suivie en emploi et de manière dirigée dans un ou plusieurs abattoirs. Elle est
 donnée en fonction des tâches du personnel et porte au minimum sur un groupe
 d’animaux visés à l’art. 9, al. 1. Les personnes qui exercent une activité touchant
 plus d’un groupe d’animaux doivent être formées auprès de deux groupes d’animaux
@@ -547,6 +552,9 @@ de rabattre, d’héberger et de garder les animaux à l’abattoir.
 3 La partie théorique de la formation visée à l’art. 177, al. 2, let. b, OPAn permet
 
 d’acquérir des connaissances approfondies dans les domaines suivants:
+
+23
+
 a.
 
 utilisation des méthodes d’étourdissement et vérification de leur efficacité;
@@ -565,7 +573,15 @@ d.
 responsabilités, devoirs et attributions des personnes chargées d’étourdir et
 de saigner les animaux à l’abattoir.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3781).
+
+7
+
+455.109.1
 Art. 13
+
+Protection de la nature et du paysage
 
 Contenu de la partie pratique
 
@@ -575,12 +591,7 @@ a.
 pour la formation visée à l’art. 177, al. 2, let. a, OPAn, des exercices sur la
 manière de décharger, de rabattre, d’héberger et de garder les animaux;
 
-7
-
-455.109.1
 b.
-
-Protection de la nature et du paysage
 
 pour la formation visée à l’art. 177, al. 2, let. b, OPAn, des exercices sur
 l’utilisation des méthodes d’étourdissement, le nettoyage des appareils
@@ -599,11 +610,7 @@ Objectif
 teurs d’animaux aient des connaissances approfondies des besoins spécifiques à
 l’espèce animale considérée et de la manière de détenir les animaux conformément à
 leurs besoins.
-2 Les formateurs de détenteurs de chiens visés à l’art. 68 OPAn doivent, en outre,
-
-avoir des connaissances approfondies des dispositifs visés à l’art. 35 de la présente
-ordonnance, des théories d’apprentissage et des méthodes d’éducation des chiens
-basées sur ces théories ainsi que de la manière correcte de tenir un chien.
+2 …24
 3 Après avoir suivi la formation, les formateurs doivent pouvoir transmettre leurs
 connaissances de manière compréhensible et réalisable.
 
@@ -641,23 +648,29 @@ administration des cours.
 
 permet d’acquérir des connaissances approfondies dans les domaines sur
 lesquels portent les formations visées aux 197 et 198 OPAn.
+
+24
+
+8
+
+Abrogé par le ch. I de l’O du DFI du 23 nov. 2013, avec effet au 1er janv. 2017
+(RO 2016 4873).
+
+O sur les formations en matière de protection des animaux
+
 Art. 17
+
+455.109.1
 
 Contenu de la partie pratique
 
 La partie pratique permet d’acquérir les aptitudes pratiques dans les domaines énumérés à l’art. 16.
 
-8
-
-O sur les formations en matière de protection des animaux
-
-455.109.1
-
 Chapitre 3
 Formation des professionnels de l’expérimentation animale
 Section 1
-Formation des responsables d’animalerie en science des animaux de
-laboratoire
+Formation des responsables d’animalerie en science des
+animaux de laboratoire
 Art. 18
 
 Objectifs
@@ -703,6 +716,13 @@ traitent les animaux d’expérience de manière responsable et avec ménagement
 2 La formation doit transmettre aux expérimentateurs le principe des 3 «R» (replace-
 
 reduce-refine) qui veut:
+
+9
+
+455.109.1
+
+Protection de la nature et du paysage
+
 a.
 
 que les expériences sur animaux soient remplacées, dans la mesure du possible, par des méthodes de substitution ne recourant pas à des animaux
@@ -716,12 +736,8 @@ c.
 
 que la contrainte subie par les animaux d’expérience soit maintenue à un
 niveau aussi faible que possible («refine»).
-9
 
-455.109.1
 Art. 23
-
-Protection de la nature et du paysage
 
 Ampleur
 
@@ -798,6 +814,10 @@ c.
 
 alimentation, notamment celle des animaux d’expérience malades ou opérés;
 
+O sur les formations en matière de protection des animaux
+
+455.109.1
+
 d.
 
 exigences de détention et aménagement d’un environnement qui permette
@@ -816,10 +836,6 @@ g.
 
 méthodes d’anesthésie qui ménagent les animaux d’expérience et contrôle de
 leur efficacité;
-
-O sur les formations en matière de protection des animaux
-
-455.109.1
 
 h.
 
@@ -883,7 +899,13 @@ Forme et ampleur
 
 La formation qualifiante se compose d’une partie théorique et d’une partie axée sur
 des expériences spécifiques d’une durée d’au moins 20 heures chacune.
+
+11
+
+455.109.1
 Art. 28
+
+Protection de la nature et du paysage
 
 Contenu de la partie théorique
 
@@ -899,12 +921,6 @@ b.
 réglementations nationales régissant l’enregistrement des médicaments, des
 produits biologiques et des produits chimiques ainsi que grandes lignes des
 conventions internationales en la matière;
-
-11
-
-455.109.1
-
-Protection de la nature et du paysage
 
 c.
 
@@ -966,6 +982,12 @@ La partie de la formation axée sur des expériences spécifiques permet d’acq
 manière adéquate des connaissances sur les méthodes et sur les espèces animales
 nécessaires pour garantir une exécution professionnelle des expériences sur animaux.
 
+12
+
+O sur les formations en matière de protection des animaux
+
+455.109.1
+
 Chapitre 4
 Formations sanctionnées par une attestation de compétences
 Section 1
@@ -976,15 +998,8 @@ Art. 30
 Objectifs
 
 L’objectif des formations visées à l’art. 31, al. 4, ou 85, al. 3, OPAn est que les
-détenteurs d’animaux et les personnes responsables de la garde des animaux
-connaissent les principes d’une détention des animaux conforme à leurs besoins.
-12
-
-O sur les formations en matière de protection des animaux
-
+détenteurs d’animaux et les personnes responsables de la garde des animaux connaissent les principes d’une détention des animaux conforme à leurs besoins.
 Art. 31
-
-455.109.1
 
 Forme et ampleur
 
@@ -1002,68 +1017,9 @@ animaux.
 
 Section 2
 
-Formation à la détention de chiens
+…
 
-Art. 33
-
-Objectifs
-
-1 L’objectif de la formation théorique visée à l’art. 68, al. 1, OPAn est que les per-
-
-sonnes qui souhaitent acquérir un chien soient sensibilisées à la manière de détenir
-les chiens conformément aux règles de la protection des animaux et aux règles de
-vie en société ainsi qu’à la manière de les traiter conformément à leurs besoins.
-2 L’objectif de la formation pratique visée à l’art. 68, al. 2, OPAn est que les person-
-
-nes responsables de la garde d’un chien sachent comment éduquer leur animal en
-respectant ses besoins, interpréter ses principales expressions et le promener avec
-tous les égards commandés par la situation.
-Art. 34
-
-Forme et ampleur
-
-1 La formation visée à l’art. 33, al. 1, est donnée sous la forme d’un cours théorique
-
-d’une durée d’au moins 4 heures.
-2 La formation visée à l’art. 33, al. 2, est donnée sous la forme de cours assortis
-
-d’exercices pratiques donnés en règle générale au moins en quatre leçons d’une
-heure au maximum. La personne responsable qui assure la garde du chien doit suivre
-cette formation avec son animal; elle ne peut pas suivre plus d’un cours par jour.23
-Art. 35
-
-Contenu
-
-1 La formation visée à l’art. 33, al. 1, permet d’acquérir des connaissances de base
-
-en matière de bases juridiques, de besoins spécifiques à l’espèce, d’utilisations
-typiques de la race, de comportement social du chien, d’alimentation, d’exigences
-inhérentes à la garde, de temps à lui consacrer, de manière de le traiter correctement
-et d’aménagement d’un environnement de vie conforme à ses besoins.
-2 La formation visée à l’art. 33, al. 2, permet d’acquérir:
-
-23
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3781).
-
-13
-
-455.109.1
-
-Protection de la nature et du paysage
-
-a.
-
-les aptitudes pratiques permettant d’avoir le contrôle de son chien dans les
-situations de la vie quotidienne;
-
-b.
-
-des connaissances sur la manière de traiter et d’éduquer correctement les
-chiens, de reconnaître les signaux corporels qu’ils émettent, tels que les
-menaces, l’attaque, l’insécurité ou la soumission, et de savoir quand il faut
-consulter un spécialiste en cas de problème de comportement du chien.
+Art. 33 à 3525
 
 Section 3
 Formation à la manière de traiter les poissons et
@@ -1075,7 +1031,18 @@ Objectif
 L’objectif de la formation visée à l’art. 97, al. 2, OPAn est que les personnes qui ont
 suivi la formation sachent comment traiter les poissons et les décapodes marcheurs
 avec ménagement et leur éviter une contrainte inutile.
+
+25
+
+Abrogés par le ch. I de l’O du DFI du 23 nov. 2013, avec effet au 1er janv. 2017
+(RO 2016 4873).
+
+13
+
+455.109.1
 Art. 37
+
+Protection de la nature et du paysage
 
 Forme et ampleur
 
@@ -1101,8 +1068,8 @@ c.
 les aptitudes permettant de procéder avec ménagement à la capture, au marquage, au stockage temporaire et à la mise à mort des poissons et des décapodes marcheurs.
 
 Section 4
-Formation à la garde d’animaux lors d’expositions,
-de Bourses aux animaux ou de séances de publicité
+Formation à la garde d’animaux lors d’expositions, de Bourses aux
+animaux ou de séances de publicité
 Art. 39
 
 Objectif
@@ -1110,13 +1077,7 @@ Objectif
 L’objectif de la formation visée à l’art. 103, let. d, OPAn est que les personnes
 responsables de la garde des animaux lors d’expositions, de Bourses aux animaux ou
 de séances de publicité sachent les traiter avec ménagement.
-14
-
-O sur les formations en matière de protection des animaux
-
 Art. 40
-
-455.109.1
 
 Forme et ampleur
 
@@ -1132,9 +1093,15 @@ juridiques, de capture et de préhension des animaux, de transport des animaux a
 ménagement, de garde conforme à leurs besoins, d’aménagement des enclos et de
 tenue du registre des animaux.
 
+14
+
+O sur les formations en matière de protection des animaux
+
+455.109.1
+
 Section 5
-Formation à la castration de porcelets ainsi qu’à l’écornage et
-à la castration d’agneaux, de chevreaux et de veaux
+Formation à la castration de porcelets ainsi qu’à l’écornage et à la
+castration d’agneaux, de chevreaux et de veaux
 Art. 42
 
 Objectif
@@ -1160,15 +1127,9 @@ animaux à l’intervention, de doser et d’administrer correctement des médic
 vétérinaires, d’exécuter l’intervention dans les règles de l’art et de surveiller les
 animaux ayant subi l’intervention.
 
-15
-
-455.109.1
-
-Protection de la nature et du paysage
-
-Chapitre 4a24
-Formation exigée pour être autorisé à utiliser des appareils
-pour le traitement des chiens à des fins thérapeutiques
+Chapitre 4a26
+Formation exigée pour être autorisé à utiliser des appareils pour le
+traitement des chiens à des fins thérapeutiques
 Art. 44a
 
 Objectif
@@ -1190,6 +1151,18 @@ Art. 44b
 Forme et ampleur
 
 1 La formation comprend une partie théorique et un stage.
+
+26
+
+Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3781).
+
+15
+
+455.109.1
+
+Protection de la nature et du paysage
+
 2 La partie théorique comporte au moins 12 heures et le stage au moins 20 jours
 
 ouvrables, dont au moins 5 jours ouvrables auprès de deux thérapeutes différents
@@ -1226,11 +1199,6 @@ Art. 44d
 Contenu du stage
 
 Le stage comprend des exercices concernant:
-
-24
-
-16
-
 a.
 
 l’évaluation du caractère du chien;
@@ -1242,14 +1210,8 @@ l’aptitude du thérapeute à gérer le chien;
 c.
 
 les méthodes thérapeutiques appliquées aux chiens;
-Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3781).
-
-O sur les formations en matière de protection des animaux
 
 d.
-
-455.109.1
 
 le choix et l’exécution des mesures thérapeutiques ayant des chances de succès.
 
@@ -1271,7 +1233,15 @@ Forme et ampleur
 1 La formation qualifiante se compose d’une partie théorique et d’un stage dans un
 
 ou plusieurs établissements au sens de l’art. 206 OPAn. Le stage est effectué dans un
-établissement avec le groupe d’animaux en question mais abritant au moins 4 groupes d’animaux énumérés à l’art. 48, al. 1.
+
+16
+
+O sur les formations en matière de protection des animaux
+
+455.109.1
+
+établissement avec le groupe d’animaux en question mais abritant au moins 4
+groupes d’animaux énumérés à l’art. 48, al. 1.
 2 La partie théorique se compose d’au moins 90 heures d’enseignement, et le stage
 
 dure au moins 40 jours ouvrables, dont au moins 10 jours ouvrables portant sur
@@ -1318,12 +1288,6 @@ b.
 alimentation des animaux, notamment composition des aliments, besoins
 alimentaires et occupation en rapport avec la prise de nourriture;
 
-17
-
-455.109.1
-
-Protection de la nature et du paysage
-
 c.
 
 exigences de détention et aménagement d’un environnement de vie qui permette l’expression des comportements propres à l’espèce;
@@ -1350,7 +1314,10 @@ b.
 
 petits mammifères, notamment rongeurs, lapins et érinacéidés;
 
-c.25 oiseaux, notamment les canaris, les estrildidés et les psittacidés;
+c.27 oiseaux, notamment les canaris, les estrildidés et les psittacidés;
+
+27
+
 d.
 
 poissons d’eau douce et poissons d’eau de mer;
@@ -1359,11 +1326,17 @@ e.
 
 poissons d’étang;
 
-f.26
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3781).
 
-reptiles, notamment les lézards, les serpents, les tortues et les amphibiens, en
+17
+
+455.109.1
+
+Protection de la nature et du paysage
+
+f.28 reptiles, notamment les lézards, les serpents, les tortues et les amphibiens, en
 particulier les grenouilles et les salamandres.
-
 2 Il doit comporter des exercices sur la manière de traiter les animaux, de leur prodiguer des soins, d’observer leur comportement, d’aménager un enclos, ainsi que de
 respecter les règles d’hygiène et de transport.
 
@@ -1382,12 +1355,6 @@ Art. 50
 Formes de la formation continue
 
 La formation continue peut prendre la forme:
-
-25
-26
-
-18
-
 a.
 
 d’un cours;
@@ -1400,19 +1367,10 @@ c.
 
 d’une participation à des congrès ou à des ateliers de travail.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3781).
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3781).
-
-O sur les formations en matière de protection des animaux
-
-455.109.1
-
 Chapitre 7 Procédure
 Section 1
-Principes régissant l’organisation des formations de base et
-des formations qualifiantes
+Principes régissant l’organisation des formations de base et des
+formations qualifiantes
 Art. 51
 
 Documentation du cours
@@ -1430,6 +1388,18 @@ Exercices pratiques dans le cadre des formations
 
 Les exercices pratiques dans le cadre des formations sont effectués sous surveillance
 et en fonction du volume de travail journalier de l’établissement. Aucune intervention sur des animaux ne peut être effectuée uniquement à titre d’exercice, sauf si
+
+28
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3781).
+
+O sur les formations en matière de protection des animaux
+
+455.109.1
+
 l’intervention a été autorisée comme une expérience sur animaux conformément à
 l’art. 141 OPAn.
 
@@ -1439,8 +1409,8 @@ Attestation de participation à une formation
 
 Art. 54
 
-Attestation de participation à une formation qualifiante,
-à une formation de base ou à un cours
+Attestation de participation à une formation qualifiante, à une
+formation de base ou à un cours
 
 L’attestation de participation à une formation qualifiante ou à une formation de base
 visée à l’art 197 OPAn et l’attestation de compétences sanctionnant un cours visé à
@@ -1471,11 +1441,6 @@ contenir au moins les informations suivantes:
 a.
 
 le nom, l’adresse, la formation et l’expérience pratique de la personne responsable du stagiaire;
-19
-
-455.109.1
-
-Protection de la nature et du paysage
 
 b.
 
@@ -1513,8 +1478,12 @@ c.
 
 le lieu, la date, le timbre, le nom et la signature de la personne habilitée par
 l’autorité compétente à délivrer la confirmation.
+19
 
+455.109.1
 Art. 57
+
+Protection de la nature et du paysage
 
 Attestation d’une formation continue
 
@@ -1535,7 +1504,7 @@ le nom du participant.
 Chapitre 8
 Section 1
 
-Régime des examens27
+Régime des examens29
 Organisation des examens
 
 Art. 58
@@ -1549,26 +1518,14 @@ de membre du personnel des abattoirs.
 2 Les instituts de formation visés à l’art. 205 OPAn font passer les examens sanc-
 
 tionnant la formation de formateur de détenteurs d’animaux.
-
-27
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3781).
-
-O sur les formations en matière de protection des animaux
-
-455.109.1
-
 3 Il incombe aux cantons de faire passer les examens visés à l’art. 76, al. 3, OPAn
 
 permettant d’obtenir l’autorisation d’utiliser des appareils à des fins thérapeutiques
-pour le traitement des chiens.28
+pour le traitement des chiens.30
 4 Il incombe à ceux qui offrent la formation qualifiante spécifique destinée aux
 
 vendeurs au détail dans les commerces zoologiques et visée à l’art. 103, let. b,
-OPAn, de faire passer les examens qui sanctionnent cette formation.29
+OPAn, de faire passer les examens qui sanctionnent cette formation.31
 Art. 59
 
 Comité de surveillance des examens
@@ -1588,6 +1545,23 @@ lesquelles porte l’examen.
 2 Ils désignent, en plus des experts, au moins une personne indépendante qui fera
 
 office d’assesseur.
+29
+30
+31
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3781).
+Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3781).
+Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3781).
+
+O sur les formations en matière de protection des animaux
+
+455.109.1
+
 3 Les résultats des examens, les observations particulières au cours des examens et
 
 les objections des candidats doivent être consignés par écrit et signés par la personne
@@ -1612,21 +1586,7 @@ accompagnée d’une attestation de participation aux cours de formation exigés
 2 L’institut de formation qui fait passer les examens décide de l’admission d’une
 
 personne aux examens.
-
-28
-29
-
-Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3781).
-Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3781).
-
-21
-
-455.109.1
 Art. 63
-
-Protection de la nature et du paysage
 
 Notation
 
@@ -1644,12 +1604,12 @@ inférieure à 3.
 4 L’examen permettant d’obtenir l’autorisation cantonale d’utiliser des appareils à
 
 des fins thérapeutiques pour le traitement des chiens visé à l’art. 76, al. 3, OPAn est
-réussi si le candidat obtient une note moyenne de 4 au moins.30
+réussi si le candidat obtient une note moyenne de 4 au moins.32
 5 L’examen sanctionnant la formation qualifiante spécifique destinée aux vendeurs
 
 au détail dans les commerces zoologiques est réussi si le candidat obtient une note
 moyenne de 4 au moins et si aucune note de la partie écrite ou orale n’est inférieure
-à 3.31
+à 3.33
 Art. 64
 
 Répétition de l’examen
@@ -1657,6 +1617,21 @@ Répétition de l’examen
 1 Un examen non réussi peut être répété deux fois au maximum. Une répétition est
 
 possible au plus tôt trois mois après l’échec.
+
+32
+33
+
+Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3781).
+Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3781).
+
+21
+
+455.109.1
+
+Protection de la nature et du paysage
+
 2 Les
 
 formateurs de détenteurs d’animaux ne doivent pas répéter les parties
@@ -1668,12 +1643,6 @@ Attestation d’examen
 Les personnes qui réussissent l’examen reçoivent une attestation d’examen délivrée
 par l’organisation compétente, qui atteste que l’examen est réussi et qui contient au
 moins les informations suivantes:
-
-30
-31
-
-22
-
 a.
 
 le logo, le nom et l’adresse de l’organisateur de l’examen;
@@ -1695,19 +1664,10 @@ e.
 
 le lieu, la date, le nom et la signature de l’organisateur de l’examen.
 
-Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3781).
-Introduit par le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3781).
-
-O sur les formations en matière de protection des animaux
-
-455.109.1
-
 Section 2
-Forme, contenu et durée des examens de transporteur d’animaux et
-de membre du personnel des abattoirs
-Art. 6632
+Forme, contenu et durée des examens de transporteur d’animaux et de
+membre du personnel des abattoirs
+Art. 6634
 
 Forme et durée
 
@@ -1725,12 +1685,23 @@ connaissances doit être mis sur les aspects pratiques.
 
 concernées.
 
+34
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3781).
+
+O sur les formations en matière de protection des animaux
+
+455.109.1
+
 Section 3
 Forme et contenu de l’examen des formateurs de détenteurs
 d’animaux, des personnes qui utilisent des appareils à des fins
 thérapeutiques conformément à l’art. 76, al. 3, OPAn et de l’examen
-sanctionnant la formation qualifiante spécifique des vendeurs
-au détail dans les commerces zoologiques33
+sanctionnant la formation qualifiante spécifique des vendeurs au détail
+dans les commerces zoologiques35
 Art. 68
 
 Forme
@@ -1751,28 +1722,12 @@ Art. 70
 Abrogation du droit en vigueur
 
 L’ordonnance du 22 août 1986 concernant l’obtention du certificat de capacité de
-gardien d’animaux (OGAn)34 est abrogée.
-
-32
-33
-34
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3781).
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3781).
-[RO 1986 1511]
-
-23
-
-455.109.1
+gardien d’animaux (OGAn)36 est abrogée.
 Art. 71
-
-Protection de la nature et du paysage
 
 Dispositions transitoires
 
-1 Les formations pour obtenir le certificat de capacité visé à l’art. 13 OGAn35 qui ont
+1 Les formations pour obtenir le certificat de capacité visé à l’art. 13 OGAn37 qui ont
 
 débuté avant le 1er octobre 2008 sont régies par l’ancien droit.
 2 Les formations pour devenir formateur de détenteurs d’animaux achevées avant le
@@ -1787,7 +1742,18 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
 35
+36
+37
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3781).
+[RO 1986 1511]
+[RO 1986 1511]
+
+23
+
+455.109.1
 
 24
 
-[RO 1986 1511]
+Protection de la nature et du paysage
