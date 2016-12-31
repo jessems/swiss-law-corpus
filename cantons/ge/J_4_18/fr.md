@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 18"
 title: "Loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/180113/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31914"
 format: "pdf"
 ---
@@ -170,9 +170,9 @@ Art. 17 Contrôle des employeurs
 Le contrôle des employeurs est assuré par un service spécial de la caisse, conformément aux prescriptions en la matière.
 Art. 18 Organe de contrôle
 Le contrôle périodique de la caisse s’effectue conformément au droit fédéral et à ses prescriptions d’exécution. Il est confié à un organe de révision externe, nommé par l’OCAS.
-Art. 19 Autorité chargée de préaviser et part incombant à la commune
+Art. 19 Autorité chargée du préavis en cas de remise de cotisations et prise en charge de la cotisation minimale (12)
 1 L’autorité appelée à donner son préavis quant aux remises de cotisations, prévues par l’article 11, alinéa 2, LAVS, est désignée par le Conseil d’Etat.
-2 La commune de domicile de l’assuré en faveur duquel il est pris une décision de remise participe pour moitié au paiement de la cotisation minimum.
+2 Le canton prend en charge la cotisation minimale en cas de remise de cotisation. (12)
 Art. 20(2)
 Art. 21(2) Obligation de renseigner
 1 Conformément à l'article 32 LPGA, les autorités administratives et judiciaires, les établissements publics et les institutions des autres assurances sociales sont tenus de fournir
@@ -310,12 +310,14 @@ Entrée en vigueur
 26.09.2010
 20.04.2012
 01.11.2012
+18.03.2016
 
 01.01.2011
 31.08.2010
 01.01.2011
 16.06.2012
 01.11.2012
+01.01.2017
 
 Modifications et commentaire :
 1. n.t. : 27
@@ -333,3 +335,4 @@ a. : 20
 10. n.t. : 27A, 27D/3
 11. n.t. : 16/1
 a. changement de la référence de la loi (anc. J 7 04)
+12. n.t. : 19 (note), 19/2
