@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.1"
 title: "Verordnung zum EG KVG"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/127175/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/127179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22723"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ b. die Gesundheitsdirektion bei Personen gemäss Art. 6 a Abs. 1
 Bst. b und c KVG (Bezügerinnen und Bezüger von Leistungen der
 Arbeitslosenversicherung oder von Renten).
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 1
 
@@ -87,6 +87,9 @@ die Einkommens- und Vermögensgrenzen nach § 8 Abs. 2 EG KVG,
 b. bis Ende September des dem Auszahlungsjahr vorangehenden Jahres: die Höhe der Prämienverbilligungsbeiträge gemäss § 17 Abs. 2
 EG KVG.
 2 Die Beträge werden im Amtsblatt veröffentlicht.
+3 Zur Vermeidung einer erheblichen Budgetabweichung kann der
+Regierungsrat die Werte gemäss Abs. 1 für die zweite Hälfte des Auszahlungsjahres neu festlegen. Die 30%-Quote nach § 8 EG KVG, der
+80%-Anteil nach § 17 EG KVG und die gesetzlichen Mindestansprüche sind zu beachten.9
 
 Ermittlung der
 Berechtigten
@@ -96,16 +99,6 @@ Personen
 § 9. 1 Das kantonale Steueramt stellt per Jahresende den Kreis
 der quellensteuerpflichtigen Personen des Vorjahres und deren Quellensteuerbeträge fest. Es teilt diese Daten den Gemeinden bis Ende
 Januar mit.
-2 Die Gemeinden ermitteln am darauf folgenden Stichtag gemäss
-§ 9 Abs. 1 EG KVG, ob die Quellensteuerpflichtigen für das anschliessende Auszahlungsjahr einen Anspruch auf Prämienverbilligung haben.
-3 Das weitere Verfahren richtet sich nach § 19 a EG KVG.
-
-b. Personen mit
-Ergänzungsleistungen zur
-AHV/IV
-
-§ 10. Die Gemeinden sorgen dafür, dass Personen, die Ergänzungsleistungen zur AHV/IV beziehen, nicht als Personen mit Recht
-auf Prämienverbilligung an die SVA gemeldet werden.
 
 2
 
@@ -113,6 +106,14 @@ Verordnung zum EG KVG (VEG KVG)
 
 832.1
 
+2 Die Gemeinden ermitteln am darauf folgenden Stichtag gemäss
+§ 9 Abs. 1 EG KVG, ob die Quellensteuerpflichtigen für das anschliessende Auszahlungsjahr einen Anspruch auf Prämienverbilligung haben.
+3 Das weitere Verfahren richtet sich nach § 19 a EG KVG.
+
+§ 10. Die Gemeinden sorgen dafür, dass Personen, die Ergän- b. Personen mit
+zungsleistungen zur AHV/IV beziehen, nicht als Personen mit Recht Ergänzungsleistungen zur
+auf Prämienverbilligung an die SVA gemeldet werden.
+AHV/IV
 § 11. Anstelle der versicherten Person kann die Gemeinde An- Geltendmachung des
 trag auf Prämienverbilligung stellen, wenn
 Anspruchs
@@ -143,19 +144,20 @@ Kinderabzug gemäss § 34 des Steuergesetzes vom 8. Juni 19974 vermindert. Der s
 Wohnsitzstaat der anspruchsberechtigten Person angepasst. Im Ausland erzieltes weiteres Einkommen wird hinzugerechnet.
 2 Das quellensteuerpflichtige Einkommen von Versicherten mit
 Wohnsitz in der EU, in Island oder in Norwegen gilt als quellensteuerpflichtiges Einkommen ihrer nicht erwerbstätigen Familienangehörigen.
-3 Bezieht eine Person mit Wohnsitz in der EU, in Island oder in
-Norwegen eine Leistung der schweizerischen Arbeitslosenversicherung, gilt diese Leistung als quellensteuerpflichtiges Einkommen.
-4 § 16 a Abs. 1–3 EG KVG und § 14 Abs. 1 dieser Verordnung gelten sinngemäss für quellensteuerpflichtige Versicherte mit Wohnsitz in
-einem andern ausländischen Staat.
-5 Über Anträge auf Prämienverbilligung von quellensteuerpflichtigen Versicherten mit Wohnsitz im Ausland entscheidet die SVA.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 3
 
 832.1
 
 Verordnung zum EG KVG (VEG KVG)
+
+3 Bezieht eine Person mit Wohnsitz in der EU, in Island oder in
+Norwegen eine Leistung der schweizerischen Arbeitslosenversicherung, gilt diese Leistung als quellensteuerpflichtiges Einkommen.
+4 § 16 a Abs. 1–3 EG KVG und § 14 Abs. 1 dieser Verordnung gelten sinngemäss für quellensteuerpflichtige Versicherte mit Wohnsitz in
+einem andern ausländischen Staat.
+5 Über Anträge auf Prämienverbilligung von quellensteuerpflichtigen Versicherten mit Wohnsitz im Ausland entscheidet die SVA.
 
 Veränderung
 der Verhältnisse
@@ -194,17 +196,18 @@ Der Antrag ist nur für das betreffende Jahr gültig.
 2 Die Gemeinde entscheidet über den Anspruch und leitet die
 Daten an die SVA weiter. Massgebend sind die wirtschaftlichen Verhältnisse gemäss den Steuerfaktoren des Vorjahres zum Jahr, für das
 der Antrag gestellt worden ist.
-3 Die SVA berechnet die Prämienverbilligung oder deren Anpassung ab 1. Januar des Jahres, für das der Antrag gestellt worden ist. Sie
-richtet den angepassten Betrag innert drei Monaten ab Eingang der
-Mitteilung aus.
-4 Erhöht sich der Betrag gemäss Abs. 3 um weniger als Fr. 200 pro
-Antrag, erfolgt keine Anpassung.
 
 4
 
 Verordnung zum EG KVG (VEG KVG)
 
 832.1
+
+3 Die SVA berechnet die Prämienverbilligung oder deren Anpassung ab 1. Januar des Jahres, für das der Antrag gestellt worden ist. Sie
+richtet den angepassten Betrag innert drei Monaten ab Eingang der
+Mitteilung aus.
+4 Erhöht sich der Betrag gemäss Abs. 3 um weniger als Fr. 200 pro
+Antrag, erfolgt keine Anpassung.
 
 § 17. 1 Verlegt eine Person ihren zivilrechtlichen Wohnsitz von Wohnsitzeinem andern Kanton in den Kanton Zürich, kann sie ab dem Folge- wechsel
 jahr für dieses Jahr bei der Gemeinde eine Prämienverbilligung bean- a. Zuzug aus
@@ -234,23 +237,28 @@ Beginn des Monats, ab dem die Person die Krankenversicherungsprämien der neuen 
 3 Erhöht sich der Prämienverbilligungsbeitrag gemäss Abs. 2 um
 weniger als Fr. 200 pro Antrag, erfolgt keine Anpassung.
 
+1. 1. 17 - 95
+
+5
+
+832.1
+
+Verordnung zum EG KVG (VEG KVG)
+
 D. Nichtbezahlung von Prämien und Kostenbeteiligungen
-§ 20. Gewährt eine Gemeinde einer Person Sozialhilfe, kann sie Übernahme
-Prämienforderungen der obligatorischen Krankenpflegeversicherung, von Prämien vor
-die für die Zeit vor Beginn des Sozialhilfebezuges bestehen und noch Sozialhilfebezug
+Übernahme
+von Prämien vor
+Sozialhilfebezug
+
+§ 20. Gewährt eine Gemeinde einer Person Sozialhilfe, kann sie
+Prämienforderungen der obligatorischen Krankenpflegeversicherung,
+die für die Zeit vor Beginn des Sozialhilfebezuges bestehen und noch
 nicht betrieben worden sind, auch dann zulasten des Gesamtbetrags
 für die Prämienverbilligung begleichen, wenn die Person damals das
 nach dem Sozialhilferecht berechnete soziale Existenzminimum erreicht
 hat. § 18 Abs. 2–4 EG KVG gelten sinngemäss.
 
-1. 1. 14 - 83
-
-5
-
-832.1
 Einem Verlustschein gleichgestellte Rechtstitel
-
-Verordnung zum EG KVG (VEG KVG)
 
 § 21. Die rechtskräftige Verfügung betreffend Einstellung des
 Konkursverfahrens mangels Aktiven nach Art. 230 Abs. 1 SchKG6 ist ein
@@ -286,21 +294,17 @@ Prämienübernahme
 § 18 Abs. 2 EG KVG in der bis 31. Dezember 2013 gültigen Fassung, so
 geht die Forderung auf sie über.
 
-Abrechnung
-über die altrechtliche
-Verlustscheinbewirtschaftung
-
-§ 25. 1 Die Gemeinde erstellt bis Ende Februar eine Abrechnung
-über die Verlustscheinbewirtschaftung gemäss Ziffer III des Kantonsratsbeschlusses vom 14. Januar 2013 betreffend Übergangsbestimmung
-zur Änderung des Einführungsgesetzes zum Krankenversicherungsgesetz.
-2 § 23 Abs. 2 gilt sinngemäss.
-
 6
 
 Verordnung zum EG KVG (VEG KVG)
 
 832.1
 
+§ 25. 1 Die Gemeinde erstellt bis Ende Februar eine Abrechnung Abrechnung
+über die Verlustscheinbewirtschaftung gemäss Ziffer III des Kantons- über die altratsbeschlusses vom 14. Januar 2013 betreffend Übergangsbestimmung rechtliche
+Verlustscheinzur Änderung des Einführungsgesetzes zum Krankenversicherungs- bewirtschaftung
+gesetz.
+2 § 23 Abs. 2 gilt sinngemäss.
 § 26. 1 Die Gemeinde erstellt bis Ende Februar eine Abrechnung Abrechnung
 über die im Vorjahr nach § 14 EG KVG in der bis 31. Dezember 2013 der Gemeinde
 Pauschalgültigen Fassung bezahlten Pauschalbeträge an die Empfängerinnen über
@@ -309,8 +313,9 @@ und Empfänger von Ergänzungsleistungen oder Beihilfen.
 altem Recht
 2 § 23 Abs. 2 gilt sinngemäss.
 § 27. 1 Macht eine Krankenversicherung Entschädigungen für Revision der
-Verlustscheine betreffend Prämienforderungen mit Fälligkeit vor dem Verlustschein1. Januar 2012 gemäss § 18 Abs. 2 EG KVG in der bis 31. Dezember entschädigungen
-nach bisherigem
+Verlustscheine betreffend Prämienforderungen mit Fälligkeit vor dem Verlustscheinentschädigungen
+1. Januar 2012 gemäss § 18 Abs. 2 EG KVG in der bis 31. Dezember nach
+bisherigem
 2013 gültigen Fassung geltend, muss sie diese Forderungen von ihrer Recht
 Revisionsstelle prüfen lassen. Die Revisionsstelle wendet Art. 105 j
 KVV sinngemäss an. Sie prüft zusätzlich den Einbezug der Rückerstattung der Erlöse aus der Verlustscheinbewirtschaftung an den Kanton
@@ -328,8 +333,10 @@ Inkrafttreten: 1. Januar 2014.
 6 SR 281.1.
 7 SR 832.10.
 8 SR 832.102.
+9 Eingefügt durch RRB vom 28. September 2016 (OS 71, 469; ABl 2016-10-07).
+In Kraft seit 1. Januar 2017.
 2
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 7
