@@ -5,53 +5,110 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordinanza dell'UFT del 14 maggio 2012 concernente l'accesso alla rete ferroviaria (OARF-UFT)"
 short: "OARF-UFT"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza dell’UFT
-relativa all’ordinanza concernente l’accesso
-alla rete ferroviaria
+concernente l’accesso alla rete ferroviaria1
 
 742.122.4
 
 (OARF-UFT)
-del 14 maggio 2012 (Stato 1° gennaio 2016)
+del 14 maggio 2012 (Stato 1° gennaio 2017)
 
 L’Ufficio federale dei trasporti (UFT),
-visti gli articoli 10 capoverso 2 e 19 dell’ordinanza del 25 novembre 19981
+visti gli articoli 10 capoverso 2 e 19 dell’ordinanza del 25 novembre 19982
 concernente l’accesso alla rete ferroviaria (OARF),
 ordina:
 
-Art. 1
+Art. 13
 
 Prezzo di base
 (art. 19 OARF)
 
-1 Il prezzo di base comprende:
+1 Il prezzo di base per traccia è di:
 
 a.
 
-il prezzo di base per traccia, calcolato nel modo seguente:
-1. fr. 3.42/treno-chilometro (tkm) per corse effettuate su tratte della categoria A,
-2. fr. 1.42/tkm per corse effettuate su tratte della categoria B,
-3. fr. 1.05/tkm per corse effettuate su tratte della categoria C,
-4. fr. 0.65/tkm per corse effettuate su tratte della categoria D;
+fr. 3.50/treno-chilometro (tkm) per corse effettuate su tratte della categoria A;
 
 b.
 
-il prezzo di base in funzione del peso, calcolato nel modo seguente:
-1. 0,22 ct./tonnellata-chilometro lorda (tkmL) per tratte con sovrastruttura
-leggera,
-2. 0,27 ct./tkmL per le altre tratte.
+fr. 1.50/tkm per corse effettuate su tratte della categoria B;
 
-2 La ripartizione delle tratte nelle categorie A–D di cui al capoverso 1 lettera a è
+c.
 
-riportata nell’allegato 1.
-3 Per le tratte con sovrastruttura leggera di cui al capoverso 1 lettera b si intendono le
+fr. 1.15/tkm per corse effettuate su tratte della categoria C;
 
-tratte la cui sovrastruttura è concepita per un carico massimo per asse di 13 tonnellate.
+d.
+
+fr. 0.70/tkm per corse effettuate su tratte della categoria D.
+
+2 La ripartizione delle tratte nelle categorie A–D è riportata nell’allegato 1.
+3 Il prezzo di base in funzione dell’usura è di:
+
+a.
+
+0,27 ct./tonnellata-chilometro lorda (tkmL) per corse effettuate su tratte la
+cui sovrastruttura è concepita per un carico per asse di 13 tonnellate al massimo;
+
+b.
+
+0,33 ct./tkmL per corse effettuate sulle altre tratte.
+
+4 Per corse effettuate su tratte a scartamento normale il prezzo di base in funzione
+
+dell’usura viene calcolato per veicolo secondo la formula riportata all’allegato 1a. Si
+applicano i seguenti principi:
+a.
+
+le tratte vengono suddivise in intervalli di velocità e in intervalli di raggi
+secondo l’allegato 1b;
+
+b.
+
+i prezzi dei tipi di veicoli per intervallo di velocità e intervallo di raggi sono
+stabiliti nell’allegato 1c;
+
+RU 2012 3233
+1
+Nuovo testo giusta il n. I dell’O dell’UFT 21 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3469).
+2
+RS 742.122
+3
+Nuovo testo giusta il n. I dell’O dell’UFT 21 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3469).
+
+1
+
+742.122.4
+
+Ferrovie
+
+c.
+
+la classificazione dei veicoli d’epoca in tipi di veicoli di cui alla lettera b è
+stabilita nell’allegato 1d. Il prezzo è commisurato al peso effettivo dei
+veicoli;
+
+d.
+
+gli altri veicoli vengono assegnati ad un gruppo di tipi di veicoli affini e
+gravati di un supplemento del 25 per cento rispetto al prezzo massimo del
+gruppo per i singoli intervalli di velocità e intervalli di raggi;
+
+e.
+
+per i veicoli motore rimorchiati viene detratto l’indice della forza di trazione
+secondo la formula riportata all’allegato 1a.
+
+5 Per le corse su tronchi di confine di cui all’allegato 2 OARF nonché su tratte a
+
+cremagliera e su tratte a scartamento ridotto, compresi i binari a rotaie multiple, si
+applicano direttamente i prezzi di cui al capoverso 3.
 Art. 2
 
 Supplemento per le fermate
@@ -63,31 +120,20 @@ di trasporto sulle tratte e nelle stazioni di cui all’allegato 2.
 2 Il supplemento viene riscosso anche per la fermata di fine corsa e per quella di
 
 inizio corsa.
-RU 2012 3233
-1
-RS 742.122
-
-1
-
-742.122.4
-
-Ferrovie
-
 3 Se un treno viene separato o riunito in una stazione come previsto dall’orario
 
 ufficiale, il supplemento per questa fermata è riscosso solo una volta.
 4 Il supplemento non viene riscosso per le fermate nelle stazioni di smistamento di
 
 cui all’allegato 3.
-Art. 3
+Art. 34
 
 Prezzo dell’energia elettrica
 (art. 20a OARF)
 
-1 Il prezzo per la captazione di energia elettrica dalla linea di contatto è di 12,5
-
-ct./kWh. È ridotto del 40 per cento dalle 22.00 alle 6.00 e aumentato del 20 per
-cento da lunedì a venerdì dalle 6.00 alle 9.00 e dalle 16.00 alle 19.00.
+1 Il prezzo per la captazione di energia elettrica dalla linea di contatto è di
+12 ct./kWh. È ridotto del 40 per cento dalle 22.00 alle 6.00 e aumentato del 20 per
+cento dal lunedì al venerdì dalle 6.00 alle 9.00 e dalle 16.00 alle 19.00.
 2 L’UFT approva un prezzo diverso dell’energia elettrica per le ferrovie a corrente
 
 continua qualora esse attestino una differenza di costi.
@@ -96,24 +142,30 @@ continua qualora esse attestino una differenza di costi.
 poter dimostrare la calibrazione e la sorveglianza dei dispositivi di misurazione
 installati sui propri veicoli, la correttezza del rilevamento e della registrazione dei
 valori nonché la ripartizione di questi ultimi tra le fasce orarie a tariffa alta e bassa.
-4 Per i veicoli privi di freni rigenerativi il prezzo dell’energia elettrica è differenziato
+4 Per i veicoli privi di freni rigenerativi le tariffe di cui all’articolo 20a capoverso 3
 
-nel modo seguente:
+OARF sono differenziate nel modo seguente:
+
+4
+
+2
+
 a.
 
-fattore 1,45 per le corse del traffico regionale viaggiatori;
+fattore 1.45 per le corse del traffico regionale viaggiatori;
 
 b.
 
-fattore 1,15 per le altre corse.
+fattore 1.15 per le altre corse.
 
-5 Sulle tratte alimentate con energia elettrica fornita dalle Ferrovie federali svizzere
+Nuovo testo giusta il n. I dell’O dell’UFT 21 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3469).
 
-(FFS), fino al 31 dicembre 2015 è concessa alle imprese di trasporto una riduzione
-del 10 per cento sul prezzo dell’energia elettrica per i treni che danno diritto a indennità, i treni navetta per autoveicoli e i treni merci.2
-6 La durata di validità del capoverso 5 è prorogata sino al 31 dicembre 2016.3
+Accesso alla rete ferroviaria. O dell’UFT
 
 Art. 4
+
+742.122.4
 
 Riduzione ETCS
 (art. 19c OARF)
@@ -134,22 +186,10 @@ Flüelen–Chiasso.
 3 Essa deve comprendere:
 
 a.
-2
-3
-
-2
 
 l’elenco dei veicoli per cui viene richiesta la riduzione ETCS;
-Introdotto dal n. I dell’O dell’UFT del 25 gen. 2013, in vigore dal 1° gen. 2013
-(RU 2013 395).
-Introdotto dal n. I dell’O dell’UFT del 10 dic. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5689).
-
-O concernente l’accesso alla rete ferroviaria. O dell’UFT
 
 b.
-
-742.122.4
 
 la documentazione attestante che questi veicoli sono impiegati regolarmente
 su una delle tratte indicate al capoverso 1.
@@ -198,30 +238,50 @@ a inviarle all’UFT.
 2 Il gestore dell’infrastruttura deve rendere note le basi di calcolo dei prezzi delle
 
 prestazioni supplementari.
+
+3
+
+742.122.4
 Art. 8
+
+Ferrovie
 
 Diritto previgente: abrogazione
 
-Le disposizioni esecutive del 7 giugno 19994 dell’ordinanza sull’accesso alla rete
+Le disposizioni esecutive del 7 giugno 19995 dell’ordinanza sull’accesso alla rete
 ferroviaria sono abrogate.
+Art. 8a6
+
+Disposizione transitoria concernente la modifica del
+21 settembre 2016
+
+Per i treni del traffico regionale viaggiatori beneficiario di indennità secondo
+l’articolo 28 della legge federale del 20 marzo 20097 sul trasporto di viaggiatori, fino
+al 9 dicembre 2017 il prezzo di base in funzione dell’usura viene calcolato secondo
+l’articolo 1 capoverso 3.
 Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
+5
+6
+7
+
 4
 
 [RU 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
-
-3
+Introdotto dal n. I dell’O dell’UFT 21 set. 2016, in vigore dal 1° gen. 2017
+(RU 2016 3469).
+RS 745.1
 
 742.122.4
 
-Ferrovie
+Accesso alla rete ferroviaria. O dell’UFT
 
-Allegato 1
-(art. 1 cpv. 1 lett. a)
+Allegato 18
+(art. 1 cpv. 2)
 
 Categorie delle tratte ai sensi dell’articolo 19a capoverso 1
 OARF
@@ -230,443 +290,891 @@ a. Scartamento normale:
 b. Scartamento ridotto:
 
 1. Categoria A
-300 Wengi-Ey – LBT – St. German
-302 Frutigen – Frutigen Nordportal
-600.2 (Altdorf –) Rynächt – GBT – Giustizia
-(– Bellinzona), dall’entrata in servizio
-
 1. Categoria A
+300
+Wengi-Ey – LBT – St. German
 nessuna
-
+302
+Frutigen – Frutigen Nordportal
+600.2
+(Altdorf –) Rynächt – GBT – Giustizia (– Bellinzona)
+601
+(Giubiasco –) CBT (– Lugano),
+dall’entrata in servizio
 2. Categoria B con fattore domanda 2
-100.1 Lausanne – Montreux
-150 Genève Aéroport – Lausanne
-205 (Lausanne –) L.-Sébeillon (– Renens
+2. Categoria B con fattore domanda 2
+nessuna
+100.1
+Lausanne – Montreux
+100.3
+Sion – Brig
+150
+Genève Aéroport – Lausanne
+205
+(Lausanne –) L.-Sébeillon (– Renens
 VD)
-210.1 Renens VD – Yverdon-les-Bains
-210.2 Neuchâtel – Biel/Bienne
-250.1 Lausanne – Palézieux
-250.2 Flamatt – Bern
-290 (Bern –) Wylerfeld – Thun
-310 (Thun –) Spiez – Interlaken Ost
-410 Biel/Bienne – Solothurn – Olten
-450.1 (Bern –) NBS (– Olten)
-450.2 Rothrist – Olten
-451.1 Bern – Burgdorf
-451.2 Langenthal – Aarburg-Oftringen
-459 Äspli – Mattstetten Abzw. (– Hindelbank)
-460 Gümligen Süd – Konolfingen
-500.1 Basel SBB – Liestal – Olten
-500.2 Olten Nord – Olten RB – Olten
-501 (Muttenz –) Pratteln (– Liestal)
-504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz
-508 Gellert Nord – Basel SBB RB Nordkopf
-510 Olten – Sursee – Luzern
-520 (Basel SBB –) Basel Nord – Basel
-Bad. Bf.
-601.1 Biasca – Bellinzona – Giubiasco
-601.3 Immensee – Arth-Goldau – Erstfeld
-630 Locarno – Giubiasco
-650 Olten – Aarau – Lenzburg – Killwangen-Spreitenbach
-653 (Lenzburg –) Rotkreuz – Immensee
-660 Thalwil – Zug – Fluhmühle (– Luzern)
-670 Pfäffikon SZ – Rapperswil
-700 Pratteln – Stein-Säckingen – Brugg
-AG
-703 Zürich Altstetten – Herdern – Zürich
-HB
+210.1
+Renens VD – Yverdon-les-Bains
+210.3
+Neuchâtel – Biel/Bienne
+250.1
+Lausanne – Palézieux
+250.2
+Palézieux – Fribourg/Freiburg –
+Flamatt
+250.3
+Flamatt – Bern
+(Bern –) Bern Wyler – Thun
+290
+310
+(Thun –) Spiez – Interlaken Ost
+410
+Biel/Bienne – Solothurn – Olten
+450.1
+Bern – Löchligut Abzw. – NBS
+(– Olten)
+450.2
+Rothrist – Olten
+460.1
+Gümligen Süd – Konolfingen
+460.2
+Konolfingen – Langnau i.E.
+500.1
+Basel SBB – Liestal – Olten
+500.2
+Olten Nord – Olten RB – Olten
+501
+(Muttenz –) Pratteln (– Liestal)
+504
+(Basel SBB –) Basel SBB RB Nordkopf – Muttenz
+508.1
+Gellert Nord – Basel SBB RB Nordkopf
+510
+Olten – Sursee – Luzern
+520
+(Basel SBB –) Basel Bad Bf.
+601.1
+Immensee – Arth-Goldau – Erstfeld
+601.3
+Biasca – Bellinzona – Giubiasco
+630
+Locarno – Giubiasco
+634
+Sant’Antonino – Vigana (Bretella),
+dall’entrata in servizio
+650
+Olten – Aarau – Lenzburg – Killwangen-Spreitenbach
+(Lenzburg –) Hendschiken – Rot653
+8
 
-2. Categoria B con fattore domanda 2
-nessuna
-
-4
-
-O concernente l’accesso alla rete ferroviaria. O dell’UFT
-
-a. Scartamento normale:
-
-742.122.4
-
-b. Scartamento ridotto:
-
-704.2 Zürich Altstetten – Hard (– Zürich
-Oerlikon)
-710 Brugg AG – Zürich HB
-711 Zürich Altstetten – Zürich Hardbrücke
-– Zürich HB (Museumstrasse)
-715 Zürich Altstetten – Vorbhf. – Zürich
-HB
-719 Zürich Altstetten (– Zürich Wiedikon)
-720 (Zürich HB –) ZBT (– Thalwil)
-721 Zürich HB – Kilchberg – Thalwil –
-Pfäffikon SZ
-733 Zürich Stadelhofen – Stettbach –
-Chriesbach (– Dübendorf)
-734 (Stettbach –) Neugut – Dietlikon
-735 Zürich HB (Museumstrasse) – Meilen
-740 Wallisellen – Uster – Rapperswil
-750 Zürich Hardbrücke – Zürich Flughafen – Hürlistein
-751 Zürich HB – Zürich Wipkingen –
-Dietlikon – Winterthur
-752 Zürich Altstetten – Zürich HB –
-Zürich Oerlikon (DML), dall’entrata
-in servizio
-755.1 Würenlos – Zürich Oerlikon
-755.2 Zürich Oerlikon – Opfikon Süd –
-Kloten – Dorfnest
-755.3 Zürich Seebach – Opfikon Süd
-760.1 Zürich Oerlikon – Oberglatt
-760.2 Bülach – Eglisau – Schaffhausen
-762 Winterthur – Neuhausen
-850 Gossau SG – St. Gallen St. Fiden
-870 Herisau – St. Gallen
-3. Categoria B con fattore domanda 1
-026 (St-Louis –) frontiera – Basel
-St. Johann – Basel SBB
-070 Basel Bad Bf. – frontiera (– Weil
-(Rhein))
-072 Basel Bad Bf. – frontiera (– Lörrach)
-075 Basel Bad Bf. – frontiera (– Waldshut)
-081 Buchs SG – frontiera (– Schaan)
-083 St. Margrethen – frontiera (– Lustenau)
-100.1 Montreux – Martigny – Sion
-100.2 Sion – Brig
-131 Monthey – Les Paluds (– St-Maurice)
-145 Brig – frontiera (– Iselle di Trasquera)
-151 (Bellegarde –) frontiera – La Plaine –
-Genève
-152 La Praille – Furet (– Châtelaine)
-153 Genève-Stade (– Genève)
-190 Denges/Lonay – Lausanne-Triage –
-Bussigny/Renens VD
-200 Frontiera – Vallorbe – Daillens
-210.1 Yverdon-les-Bains – Neuchâtel
-211 Orbe – Chavornay
-220 (Neuchâtel –) Kerzers – Bern
-226 Delémont – Moutier
-
-3. Categoria B con fattore domanda 1
-101 Lausanne-Flon – Echallens – Bercher
-112 Blonay – Ondallaz (– Les Pleïades)
-121 Montreux – Caux (– Rochers-deNaye)
-125 Aigle – Leysin
-126 Champéry – Monthey – Aigle
-127 Bex – Villars-sur-Ollon (– Col-deBretaye)
-132 Martigny – Le Châtelard-Frontière
-140 Zermatt – Visp – Brig
-295 Worblaufen – Worb
-296 Worblaufen – Unterzollikofen
-311 Interlaken Ost – Lauterbrunnen
-312 Zweilütschinen – Grindelwald
-315 Lauterbrunnen – Wengen
-420 Bern – Worblaufen – Solothurn
-470 Interlaken Ost – Meiringen – Luzern
-480 Hergiswil – Engelberg
-610 Brig – Andermatt
-611 Andermatt – Disentis/Mustér
-612 Andermatt – Göschenen
-615 Oberwald – Gletsch – Realp
-635 Lugano – Ponte Tresa
+Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFT 21 set. 2016, in vigore dal
+1° gen. 2017 (RU 2016 3469).
 
 5
 
 742.122.4
 
-Ferrovie
-
 a. Scartamento normale:
+
+660
+665
+670.3
+672
+700
+703
+704.2
+710
+711.2
+715
+719
+720
+721.1
+721.2
+733
+734
+735.1
+740
+750
+751
+752
+755.2
+755.3
+755.4
+760.1
+760.3
+762
+850.2
+870.3
+
+Ferrovie
 
 b. Scartamento ridotto:
 
-229
-230
-232
-250
-260
-280
-295
-297
-298
+kreuz – Immensee
+(Luzern –) Fluhmühle – Zug –
+Thalwil
+Zug – Arth-Goldau
+Pfäffikon SZ – Rapperswil
+Wädenswil – Samstagern – Biberbrugg – Einsiedeln
+Pratteln – Stein-Säckingen – Brugg
+AG
+Zürich Altstetten – Herdern – Zürich
+HB
+Zürich Altstetten – Hard (– Zürich
+Oerlikon)
+Brugg AG – Zürich HB
+Zürich Altstetten – Zürich Hardbrücke – Zürich HB (Museumstrasse)
+Zürich Altstetten – Vorbhf. – Zürich
+HB
+Zürich Altstetten (– Zürich Wiedikon)
+(Zürich HB –) ZBT (– Thalwil)
+Zürich HB – Kilchberg – Thalwil –
+Pfäffikon SZ
+Pfäffikon SZ – Ziegelbrücke
+Zürich Stadelhofen – Stettbach –
+Chriesbach (– Dübendorf)
+(Stettbach –) Neugut – Dietlikon
+Zürich HB (Museumstrasse) –
+Meilen
+Wallisellen – Uster – Rapperswil
+Zürich Hardbrücke – Zürich Flughafen – Hürlistein
+Zürich HB – Zürich Wipkingen –
+Dietlikon – Winterthur
+Zürich Altstetten – Zürich HB –
+Zürich Oerlikon (DML)
+Würenlos – Zürich Oerlikon
+Zürich Oerlikon – Opfikon Süd –
+Kloten – Dorfnest
+Zürich Seebach – Opfikon Süd
+Zürich Oerlikon – Oberglatt
+Bülach – Eglisau – Schaffhausen
+Winterthur – Neuhausen
+Gossau SG – St. Gallen St. Fiden
+Herisau – St. Gallen
 
-643
-644
-655
-856
-858
-908
-910
-940
-
-Basel SBB GB St. Jakob – Ruchfeld
-Delémont – Basel SBB
-Lengnau – Grenchenberg – Moutier
-Palézieux – Fribourg – Flamatt
-Biel/Bienne – Zollikofen
-Flamatt – Laupen (– Gümmenen)
-Zollikofen – Worblaufen – Deisswil
-Schwarzenburg – Bern Fischermätteli
-(Bern –) Holligen – Belp – Thun
-Abzw.
-299 (Zollikofen –) Löchligut – Wankdorf
-Abzweigung (– Ostermundigen)
-301 Spiez – Kandersteg – Brig
-320 Zweisimmen – Spiez
-409 Biel Mett Abzw. – Madretsch
-412 Oensingen – Balsthal
-430 Solothurn – Wanzwil (– NBS – Olten)
-440 Solothurn – Burgdorf
-441 Burgdorf – Obermatt (– Langnau i.E.)
-442 Hasle-Rüegsau – Konolfingen – Thun
-Abzw.
-444 Ramsei – Sumiswald-Grünen
-451 Burgdorf – Langenthal
-460 Langnau i.E. – Konolfingen
-490 (Rothrist –) Aarburg West – Aarburg
-Süd (– Zofingen)
-508 Basel Kleinhüningen Hafen – Basel
-Bad Bf.
-509 (Basel SBB RB) – Birsfelden Hafen –
-Basel Auhafen
-512 (Olten Tunnel –) Olten Nord – Olten
-Ost (– Dulliken)
-514 Zofingen – Suhr – Lenzburg
-550 Rupperswil – Brugg AG
-601.1 Giubiasco – Lugano – Chiasso
-601.2 Erstfeld – Göschenen – Biasca
-603 Vitznau – Rigi Kulm
-604 Rigi Staffel – Arth-Goldau
-633 Lugano-Vedeggio – TaverneTorricella
-637 Mendrisio – Stabio – frontiera
-(– Varese), dall’entrata in servizio
-638 Balerna bif. – Chiasso SM
-654 Brugg AG – Hendschiken (– Wohlen)
-655 Wohlen – Bremgarten West
-665 Zug – Arth-Goldau
-670.1 Arth-Goldau – Biberbrugg
-670.2 Samstagern – Pfäffikon SZ
-672 Wädenswil – Samstagern – Biberbrugg – Einsiedeln
-699 (Schinznach Dorf –) Brugg Nord –
-Brugg Süd (– Lupfig)
-704.1 Würenlos – Killwangen-Spreitenbach
-705 Bülach – Winterthur
-711 Zürich Altstetten (– Zug Chollermüli)
-712 Zürich HB – Sihlbrugg
-713 (Uetliberg –) Ringlikon – Zürich
+3. Categoria B con fattore domanda 1
+3. Categoria B con fattore domanda 1
+nessuna
+026
+(St-Louis –) frontiera – Basel
+St. Johann – Basel SBB
+070
+Basel Bad Bf. – frontiera (– Weil
+(Rhein))
+072
+Basel Bad Bf. – frontiera (– Lörrach)
+075
+Basel Bad Bf. – frontiera (– Waldshut)
+081
+Buchs SG – frontiera (– Schaan)
+St. Margrethen – frontiera (– Luste083
+nau)
 
 6
 
-955
-959
-960
+742.122.4
 
-Aarau – Schöftland
-Aarau – Menziken
-Wohlen – Bremgarten – Dietikon
-Gais – Altstätten
-Rheineck – Walzenhausen
-Chur – Landquart
-Landquart – Davos Platz
-Chur – Reichenau-Tamins –
-St. Moritz
-Klosters – Sagliains
-Sagliains Abzweigung Sasslatschtunnel – Sasslatsch Abzweigung
-Samedan – Pontresina
-
-O concernente l’accesso alla rete ferroviaria. O dell’UFT
+Accesso alla rete ferroviaria. O dell’UFT
 
 a. Scartamento normale:
 
-742.122.4
+100.2
+131
+145
+151
+152
+153
+153
+190
+200
+210.2
+211
+220
+226.2
+229
+230
+232
+260
+280
+297
+298
+299
+301
+320
+409
+412
+430
+440
+441
+442
+444.1
+451.1
+451.2
+451.3
+459
+490
+508.3
+509
+512
 
 b. Scartamento ridotto:
 
+Montreux – Martigny – Sion
+Monthey – Les Paluds (– StMaurice)
+Brig – frontiera (– Iselle di Trasquera)
+(Bellegarde –) frontiera – La Plaine –
+Châtelaine (– Genève)
+La Praille – Furet (– Châtelaine)
+Genève-Stade (– Genève), fino
+all’entrata in servizio CEVA
+(Genève -) Genève-Stade - EauxVives - frontiera (- Annemasse),
+dall’entrata in servizio
+Denges/Lonay – Lausanne-Triage –
+Bussigny/Renens VD
+Frontiera – Vallorbe – Daillens
+Yverdon-les-Bains – Neuchâtel
+Orbe – Chavornay
+(Neuchâtel –) Kerzers – Bern
+Moutier – Delémont
+Basel SBB GB St. Jakob – Ruchfeld
+Delémont – Basel SBB
+Lengnau – Grenchenberg – Moutier
+Biel/Bienne – Zollikofen
+(Gümmenen) – Laupen – Flamatt
+Schwarzenburg – Bern Fischermätteli
+(Bern –) Holligen – Belp – Thun
+Abzw.
+(Löchligut Abzw. –) Löchligut Süd
+Abzw. – Wankdorf Abzw. (– Ostermundigen)
+Spiez – Kandersteg – Brig
+Zweisimmen – Spiez
+Biel Mett Abzw. – Madretsch
+Oensingen – Balsthal
+Solothurn – Wanzwil (– NBS –
+Olten)
+Solothurn – Burgdorf
+Burgdorf – Obermatt (– Langnau
+i.E.)
+Hasle-Rüegsau – Konolfingen –
+Thun Abzw.
+Ramsei – Sumiswald-Grünen
+(Bern –) Löchligut Abzw. – Burgdorf
+Burgdorf – Langenthal
+Langenthal – Aarburg-Oftringen
+Äspli – Mattstetten Abzw. (– Hindelbank)
+(Rothrist –) Aarburg West – Aarburg
+Süd (– Zofingen)
+Basel Kleinhüningen Hafen – Basel
+Bad Bf.
+(Basel SBB RB) – Birsfelden Hafen
+– Basel Auhafen
+(Olten Tunnel –) Olten Nord – Olten
+
+7
+
+742.122.4
+
+a. Scartamento normale:
+
+514
+550
+601.2
+601.4
+633
+637
+638
+654
+670.1
+670.2
+699
+704.1
+705
+711.1
+712
+713
+735.2
+736.1
+755.1
+757.1
+760.2
+770
+820.2
+820.3
+830.2
+831
+840
+849
+850.1
+850.3
+852
+870.2
+870.4
+871
+880
+900
+905
+
+Ferrovie
+
+b. Scartamento ridotto:
+
+Ost (– Dulliken)
+Zofingen – Suhr – Lenzburg
+Rupperswil – Brugg AG
+Erstfeld – Göschenen – Biasca
+Giubiasco – Lugano – Chiasso
+Lugano-Vedeggio – Taverne-Torricella
+Mendrisio – Stabio – frontiera (–
+Varese), dall’entrata in servizio
+Balerna bif. – Chiasso SM
+Brugg AG – Hendschiken (–
+Wohlen)
+Arth-Goldau – Biberbrugg
+Samstagern – Pfäffikon SZ
+(Schinznach Dorf –) Brugg Nord –
+Brugg Süd (– Lupfig)
+Würenlos – KillwangenSpreitenbach
+Bülach – Winterthur
+(Zug Chollermüli –) Zürich Altstetten
+Zürich HB – Sihlbrugg
+(Uetliberg –) Ringlikon – Zürich
 Giesshübel
-Pfäffikon SZ – Ziegelbrücke
 Meilen – Rapperswil
 Rapperswil – Uznach
 Wettingen – Würenlos
 Effretikon – Wetzikon – Bäretswil
 Oberglatt – Bülach
 (Waldshut –) frontiera – Trasadingen
-– Schaffhausen – Thayngen – frontiera
-(– Singen)
-820 Kreuzlingen – Romanshorn – Rorschach
-830 Kreuzlingen – frontiera (– Konstanz)
-831 (Konstanz –) frontiera – Kreuzlingen
+– Schaffhausen – Thayngen – frontiera (– Singen)
+Kreuzlingen – Romanshorn
+Romanshorn – Rorschach
+Kreuzlingen – frontiera (– Konstanz)
+(Konstanz –) frontiera – Kreuzlingen
 Hafen
-840 Winterthur – Weinfelden – Romanshorn
-849 (Weinfelden –) Romanshorn Süd –
+Winterthur – Weinfelden – Romanshorn
+(Weinfelden –) Romanshorn Süd –
 Romanshorn West (– Rorschach)
-850.1 Winterthur – Wil – Gossau SG
-850.2 St. Gallen St. Fiden – Rorschach
-852 Gossau SG – Sulgen
-857 Rorschach – Heiden
-870.1 Romanshorn – St. Gallen St. Fiden
-870.2 Herisau – Wattwil
-871 Uznach – Wattwil
-880 Rorschach – St. Margrethen – Sargans
-900 Ziegelbrücke – Sargans
-905 Sargans – Chur
-721
-735
-736
-755
-757
-760
-770
+Winterthur – Wil – Gossau SG
+St. Gallen St. Fiden – Rorschach
+Gossau SG – Sulgen
+Wattwil – Herisau
+Romanshorn – St. Gallen St. Fiden
+Uznach – Wattwil
+Rorschach – St. Margrethen –
+Sargans
+Ziegelbrücke – Sargans
+Sargans – Chur
 
 4. Categoria C
-102 Renens VD TL – Lausanne-Flon
-111 Puidoux-Chexbres – Vevey
-131 St. Gingolph – Monthey
-133 Martigny – Sembrancher – Orsières
-134 Sembrancher – Le Châble
-154 Genève Eaux-Vives – frontiera
-201 Le Brassus – Le Pont – Le Day
-218.1 Buttes – Fleurier – Travers
-218.2 St-Sulpice – Fleurier
-221 (Pontarlier –) frontiera – Les Verrières
-– Auvernier (– Neuchâtel)
-223 (Morteau –) frontiera – Le Locle
-(– Neuchâtel)
-225 La Chaux-de-Fonds – Biel/Bienne
-226 Sonceboz-Sombeval – Moutier
-238 Porrentruy – Bonfol
-240 (Delle –) frontiera – Porrentruy –
-Delémont
-251 Palézieux – Payerne – Murten – Lyss
-252 Yverdon-les-Bains – Payerne –
-Fribourg
-254 Romont – Bulle
-255.1 Ins – Muntelier (– Murten)
-255.2 Murten – Givisiez (– Fribourg)
-411 Moutier – Solothurn West
-415 Busswil – Büren an der Aare
-
 4. Categoria C
-112 Vevey – Blonay
-120 Montreux – Zweisimmen – Lenk i.S.
-122 Blonay – Chamby
-124 Aigle – Le Sépey – Les Diablerets
-155 La Cure – St-Cergue – Nyon
-157 Bière – Apples – Morges
-158 L’Isle-Mont-la-Ville – Apples
-212 Ste-Croix – Yverdon-les-Bains
-213 Boudry – Neuchâtel-Place Pury
-222 Les Ponts-de-Martel – La Chaux-deFonds
-224 Les Brenets – Le Locle
-236 La Chaux-de-Fonds – Le Noirmont –
-Tramelan – Tavannes
-237 Le Noirmont – Saignelégier – Glovelier
-253 Bulle-bif. – Broc
-256 Palézieux – Bulle – Montbovon
-261 Ins – Täuffelen – Biel/Bienne
-295 Bern Egghölzli – Worb Dorf
-313 Grütschalp – Mürren
-413 Solothurn – Niederbipp – Oensingen
-414 Niederbipp – Langenthal – St. Urban
-Ziegelei
-474 Meiringen – Innertkirchen
-502 Liestal – Waldenburg
+102
+Renens VD TL – Lausanne-Flon
+101
+Lausanne-Flon – Echallens – Bercher
+111
+Puidoux-Chexbres – Vevey
+112.1
+Vevey – Blonay
+131
+St. Gingolph – Monthey
+112.2
+Blonay – Ondallaz (– Les Pleïades)
+133
+Martigny – Sembrancher – Orsières 120
+Montreux – Zweisimmen – Lenk i.S.
 
-7
+8
 
 742.122.4
 
-Ferrovie
+Accesso alla rete ferroviaria. O dell’UFT
 
 a. Scartamento normale:
 
-b. Scartamento ridotto:
-
+134
+154
+201
+218.1
+218.2
+221
+223
+225
+226.1
+238
+240
+251
+252
+254
+255.1
+255.2
+411
+415
 443
-444
-
-505 Basel Dreispitz– Aesch BL Dorf
-506.1 Rodersdorf – Basel Heuwaage
-506.2 Basel Ruchfeld– Dornach
-620 (Domodossola ‒) Frontiera – Camedo
-– Locarno
-632 Castione-Arbedo – Cama
-731 Zürich Rehalp – Esslingen
-835 Frauenfeld ‒ Wil
-854 Gossau SG – Appenzell – Wasserauen
-855 St. Gallen – Gais – Appenzell
-859 St. Gallen – Trogen
-915 Filisur – Davos Platz
-920 Disentis/Mustér (– ReichenauTamins)
-930 Chur – Arosa
-950 St. Moritz – Campocologno – Tirano
-960 Bever – Scuol-Tarasp
-
+444.2
 445
-460
+460.3
+470
 503
 511
 602
+603
+604
 631
 645
 651
 652
 701
 706
-736
+736.2
 754
-757
+757.2
 761
 818
-820
+820.1
 821
-830
-870
-872
+830.1
+835
+857
 
+b. Scartamento ridotto:
+
+Sembrancher – Le Châble
+121
+Genève Eaux-Vives – frontiera
+Le Brassus – Le Pont – Le Day
+122
+Buttes – Fleurier – Travers
+124
+St-Sulpice – Fleurier
+125
+(Pontarlier –) frontiera – Les Verriè- 126
+res – Auvernier (– Neuchâtel)
+127
+(Morteau –) frontiera – Le Locle (–
+Neuchâtel)
+132
+La Chaux-de-Fonds – Biel/Bienne 140
+Sonceboz-Sombeval – Moutier
+155
+Porrentruy – Bonfol
+157
+158
+(Delle –) frontiera – Porrentruy –
+Delémont
+212
+Palézieux – Payerne – Mur213
+ten/Morat – Lyss
+222
+Yverdon-les-Bains – Payerne –
+Fribourg/Freiburg
+224
+236
+Romont – Bulle
+Ins – Muntelier (– Murten/Morat)
+Murten/Morat – Givisiez (– Fri237
+bourg/Freiburg)
+253
+Moutier – Solothurn West
+256
+Busswil – Büren an der Aare
+261
+295.1
 Sumiswald-Grünen – Wasen i.E.
-Sumiswald-Grünen – Affoltern-Weier
-– Huttwil
-Langenthal – Huttwil – Wolhusen
-Langnau – Fluhmühle (– Luzern)
-Sissach – Läufelfingen – Olten Nord
+Sumiswald-Grünen – Affoltern295.2
+Weier – Huttwil
+296
+Langenthal – Huttwil – Wolhusen 311
+Langnau i.E. – Fluhmühle (– Luzern)312
+Luzern – Horw
+313
+Sissach – Läufelfingen – Olten Nord 315
 Triengen-Winikon – Sursee
+413
+414
 (Luzern –) Gütsch – Immensee
-Cadenazzo Ovest – frontiera (– Luino)
-(Lenzburg –) Gruemet – Wettingen
-Lenzburg – Hübeli LU (– Emmenbrücke)
+Vitznau - Rigi Kulm
+Rigi Staffel - Arth-Goldau
+420
+Cadenazzo Ovest – frontiera
+470
+(– Luino)
+(Lenzburg –) Gruemet – Wettingen 474
+Lenzburg – Hübeli LU (– Emmen- 480
+brücke)
+502
 Villmergen – Wohlen
-(Waldshut –) frontiera – Koblenz –
+505
+(Waldshut –) frontiera – Koblenz – 506.1
 Turgi
-Stein-Säckingen – Koblenz – Eglisau
-Uznach – Ziegelbrücke – Glarus –
+506.2
+Stein-Säckingen – Koblenz –
+610
+Eglisau
+Uznach – Ziegelbrücke – Glarus – 611
 Linthal
-Winterthur Grüze – Bauma – Rüti
+612
+Winterthur Grüze – Bauma – Rüti 615
+620
 Bäretswil – Bauma
 Niederweningen – Oberglatt
-Etzwilen – Ramsen – frontiera
-(– Singen)
+Etzwilen – Ramsen – frontiera (–
+632
+Singen)
+635
 Schaffhausen – Kreuzlingen
+643
 Oberwinterthur – Etzwilen
-Wil – Weinfelden – Kreuzlingen
-Wattwil – Nesslau-Neu St. Johann
+644
+655
+Weinfelden – Kreuzlingen
+Wil – Weinfelden
+731
+Rorschach - Heiden
+835
+
+Montreux – Caux (– Rochers-deNaye)
+Blonay – Chamby
+Aigle – Le Sépey – Les Diablerets
+Aigle – Leysin
+Champéry – Monthey – Aigle
+Bex – Villars-sur-Ollon (– Col-deBretaye)
+Martigny – Le Châtelard-Frontière
+Zermatt – Visp – Brig
+La Cure – St-Cergue – Nyon
+Bière – Apples – Morges
+L’Isle-Mont-la-Ville – Apples
+Ste-Croix – Yverdon-les-Bains
+Boudry – Neuchâtel-Place Pury
+Les Ponts-de-Martel – La Chaux-deFonds
+Les Brenets – Le Locle
+La Chaux-de-Fonds – Le Noirmont –
+Saignelégier – Glovelier
+Le Noirmont – Tramelan – Tavannes
+Bulle-bif. – Broc
+Palézieux – Bulle – Montbovon
+Ins – Täuffelen – Biel/Bienne
+Bern Egghölzli – Worb Dorf
+Worblaufen – Worb
+Worblaufen – Unterzollikofen
+Interlaken Ost – Lauterbrunnen
+Zweilütschinen – Grindelwald
+Grütschalp – Mürren
+Lauterbrunnen – Wengen
+Solothurn – Niederbipp – Oensingen
+Niederbipp – Langenthal – St. Urban
+Ziegelei
+Bern – Worblaufen – Solothurn
+Interlaken Ost – Meiringen – Luzern
+Meiringen – Innertkirchen
+Hergiswil – Engelberg
+Liestal – Waldenburg
+Basel Dreispitz– Aesch BL Dorf
+Rodersdorf – Basel Heuwaage
+Basel Ruchfeld – Dornach
+Brig – Andermatt
+Andermatt – Disentis/Mustér
+Andermatt – Göschenen
+Oberwald – Gletsch – Realp
+(Domodossola –) frontiera – Camedo
+– Locarno
+Grono – Cama
+Lugano – Ponte Tresa
+Aarau – Schöftland
+Aarau – Menziken
+Wohlen – Bremgarten – Dietikon
+Zürich Rehalp – Esslingen
+Frauenfeld – Wil
+
+9
+
+742.122.4
+
+a. Scartamento normale:
+
+Ferrovie
+
+b. Scartamento ridotto:
+
+870.1
+
+Wattwil – Nesslau – Neu St. Johann 854
+
+872
+940
+
 Wil – Lichtensteig (– Wattwil)
+Ems Werk – Chur
+
+855
+856
+858
+859
+908
+910
+915
+920
+930
+940
+950
+955
+959
+960.1
+960.2
 
 5. Categoria D
 nessuna
 
-8
+10
+
+Gossau SG – Appenzell – Wasserauen
+St. Gallen – Gais – Appenzell
+Gais – Altstätten
+Rheineck – Walzenhausen
+St. Gallen – Trogen
+Chur – Landquart
+Landquart – Davos Platz
+Filisur – Davos Platz
+Disentis/Mustér (– ReichenauTamins)
+Chur – Arosa
+Chur – Reichenau-Tamins –
+St. Moritz
+St. Moritz – Campocologno – Tirano
+Klosters – Sagliains
+Sagliains Abzweigung Sasslatschtunnel – Sasslatsch Abzweigung
+Samedan – Pontresina
+Bever – Scuol-Tarasp
 
 5. Categoria D
-Reti tranviarie di Zurigo, Basilea, Berna,
-Ginevra;
+Reti tranviarie di Zurigo, Basilea, Berna, Ginevra;
 Verkehrsbetriebe Glattal;
 Riffelalp – Hotel Riffelalp;
-Basel Bhf SBB – Münchensteinerstrasse e
-Basel Schänzli – Pratteln (BLT)
+Basel Bhf SBB – Münchensteinerstrasse e Basel
+Schänzli – Pratteln (BLT)
+
+Accesso alla rete ferroviaria. O dell’UFT
+
+742.122.4
+Allegato 1a9
+(art. 1 cpv. 4)
+
+Prezzo di base in funzione dell’usura: formula
+Il prezzo di base in funzione dell’usura corrisponde ai costi calcolati secondo la
+seguente formula10:
+C(V,R)i = [k1xFRQxQf3+k2xQf1.2+ α(k3xTpv)+k4xFRWbxWbf+k5x√(f51xQW1852+f52xYW1852)]xS
+
+S’intendono per:
+C(V,R)i
+
+costi dell’usura causata dal veicolo i alla velocità V e nel raggio di
+curvatura R;
+
+k1
+
+fattore di calibratura per la conversione dei costi dei lavori di manutenzione conseguenti al danneggiamento Qf3: rincalzo del binario (rialzo,
+rettifica) nei rettilinei;
+
+FRQ
+
+valore di sopraelevazione dipendente dai raggi relativo al fattore di
+calibratura k1 nell’esposizione dei costi dei rincalzi dei binari nelle
+curve;
+
+Q
+
+danneggiamento derivante dalla forza dinamica di contatto della ruota
+calcolata in modo analitico per ogni asse di veicolo a seconda della velocità di marcia e della percentuale di masse non sospese;
+
+k2
+
+fattore di calibratura per la conversione dei costi dei lavori di manutenzione conseguenti al danneggiamento Qf1.2 ponderato al 64 per cento
+per l’intera rete: smerigliatura delle rotaie (nei rettilinei e nei raggi >
+1200 m);
+
+α
+
+coefficiente di sfruttamento della potenza installata; può variare a
+seconda dell’impiego;
+
+k3
+
+fattore di calibratura per la conversione dei costi dei lavori di manutenzione conseguenti al danneggiamento ponderato al 36 per cento per
+l’intera rete e riconducibile alla trazione effettuata: smerigliatura delle
+rotaie (nei rettilinei e nei raggi > 1200 m);
+
+Tpv
+
+indice della forza di trazione: densità di potenza calcolata in modo
+analitico (potenza motrice/superficie di contatto della ruota);
+
+k4
+
+fattore di calibratura per la conversione dei costi dei lavori di manutenzione conseguenti al danneggiamento Wbf: smerigliatura delle rotaie e
+loro sostituzione nei raggi ≤ 1200 m;
+
+9
+10
+
+Introdotto dal n. II cpv. 1 dell’O dell’UFT 21 set. 2016, in vigore dal
+1° gen. 2017 (RU 2016 3469).
+Le istruzioni per calcolare il prezzo di base in funzione dell’usura, compresi i valori
+parametrici, sono consultabili gratuitamente sul sito dell’UFT: www.bav.admin.ch >
+Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
+
+11
 
 742.122.4
 
-O concernente l’accesso alla rete ferroviaria. O dell’UFT
+Ferrovie
 
-Allegato 2
+FRWb
+
+valore di sopraelevazione dipendente dai raggi relativo al fattore di
+calibratura k4;
+
+Wbf
+
+danneggiamento derivante dalla specifica energia di attrito calcolata
+mediante simulazione per ogni asse di guida di un telaio degli organi di
+rotolamento a seconda del raggio;
+
+k5
+
+fattore di calibratura per la conversione dei costi dei lavori di manutenzione conseguenti al danneggiamento calcolato mediante la combinazione Q W185 e Y W185: sostituzione di parti di scambio;
+
+f51
+
+fattore di ponderazione, del valore di 0,5, applicato alla componente
+verticale della forza nel danneggiamento delle parti di scambio;
+
+QW185
+
+forza dinamica di contatto della ruota calcolata in modo analitico per
+ogni asse di guida di un telaio degli organi di rotolamento in scambi del
+tipo EW185;
+
+f52
+
+fattore di ponderazione, del valore di 0,5, applicato alla componente
+laterale della forza nel danneggiamento delle parti di scambio;
+
+YW185
+
+forza di guida calcolata mediante simulazione per ogni asse di guida di
+un telaio degli organi di rotolamento in scambi del tipo EW185;
+
+S
+
+fattore di scala per raggiungere il livello dei prezzi di cui all’articolo 1
+capoverso 3.
+
+12
+
+742.122.4
+
+Accesso alla rete ferroviaria. O dell’UFT
+
+Allegato 1b11
+(art. 1 cpv. 4 lett. a)
+
+Prezzo di base in funzione dell’usura: intervalli di velocità e
+intervalli di raggi
+1. Intervalli di velocità per i rettilinei (raggi r > 1200 m):
+a.
+
+v80 = 0…80 km/h
+
+b.
+
+v100 = 81…100 km/h
+
+c.
+
+v120 = 101…120 km/h
+
+d.
+
+v140 = 121…140 km/h
+
+e.
+
+v160 = 141…160 km/h
+
+f.
+
+v200 = 161…200 km/h
+
+2. Intervalli di raggi per le curve (raggi r ≤ 1200 m):
+
+11
+
+a.
+
+r1200 = 601…1200 m
+
+b.
+
+r600 = 401…600 m
+
+c.
+
+r400 = 301…400 m
+
+d.
+
+r300 ≤ 300 m
+
+Introdotto dal n. II cpv. 1 dell’O dell’UFT 21 set. 2016, in vigore dal
+1° gen. 2017 (RU 2016 3469).
+
+13
+
+742.122.4
+
+Ferrovie
+
+Allegato 1c12
+(art. 1 cpv. 4 lett. b)
+
+Prezzo di base in funzione dell’usura: prezzi dei tipi di veicoli
+per intervalli di velocità e intervalli di raggi secondo
+l’allegato 1b13
+
+12
+13
+
+14
+
+Introdotto dal n. II cpv. 1 dell’O dell’UFT 21 set. 2016, in vigore dal
+1° gen. 2017 (RU 2016 3469).
+Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT:
+www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del
+DATEC e dell’UFT.
+
+742.122.4
+
+Accesso alla rete ferroviaria. O dell’UFT
+
+Allegato 1d14
+(art. 1 cpv. 4 lett. c)
+
+Prezzo di base in funzione dell’usura: veicoli d’epoca15
+
+14
+15
+
+Introdotto dal n. II cpv. 1 dell’O dell’UFT 21 set. 2016, in vigore dal
+1° gen. 2017 (RU 2016 3469).
+Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT:
+www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del
+DATEC e dell’UFT.
+
+15
+
+742.122.4
+
+Ferrovie
+
+Allegato 216
 (art. 2)
 
 Tratte e stazioni con supplemento per le fermate ai sensi
@@ -677,117 +1185,117 @@ a. Scartamento normale:
 b. Scartamento ridotto:
 
 026 (St-Louis –) frontiera – Basel St. Johann – Basel SBB
+nessuna
 070 Basel Bad Bf. – frontiera (– Weil (Rhein))
 072 Basel Bad Bf. – frontiera (– Lörrach)
 075 Basel Bad Bf. – frontiera (– Waldshut)
 081 Buchs SG – frontiera (– Schaan)
 083 St. Margrethen – frontiera (– Lustenau)
-100.1 Lausanne – Montreux – Martigny – Sion
-100.2 Sion – Brig
+100.1 Lausanne – Montreux
+100.2 Montreux – Martigny – Sion
+100.3 Sion – Brig
 145 Brig – frontiera (– Iselle di Trasquera)
 150 Genève Aéroport – Lausanne
 151 (Bellegarde –) frontiera – La Plaine – Genève
 152 La Praille – Furet (– Châtelaine)
-153 Genève-Stade (– Genève)
-154 Genève Eaux-Vives – frontiera
-200 Frontiera – Vallorbe – Daillens
+153 Genève-Stade (– Genève), fino all’entrata in servizio CEVA
+153 (Genève –) Genève-Stade – Eaux-Vives - frontiera (– Annemasse), dall’entrata in servizio
 205 (Lausanne –) L.-Sébeillon (– Renens VD)
-210.1 Renens VD – Yverdon-les-Bains – Neuchâtel
-210.2 Neuchâtel – Biel/Bienne
-226 Delémont – Moutier
+210.1 Renens VD – Yverdon-les-Bains
+210.2 Yverdon-les-Bains – Neuchâtel
+210.3 Neuchâtel – Biel/Bienne
+225 La Chaux-de-Fonds – Biel/Bienne
+226.2 Moutier – Delémont
 230 Delémont – Basel SBB
 232 Lengnau – Grenchenberg – Moutier
-250 Lausanne – Palézieux – Fribourg – Bern
+250 Lausanne – Palézieux – Fribourg/Freiburg – Bern
 260 Biel/Bienne – Zollikofen
-290 (Bern –) Wylerfeld – Thun
-299 (Zollikofen –) Löchligut – Wankdorf Abzweigung
-(– Ostermundigen)
+290 (Bern –) Bern Wyler – Thun
+299 (Löchligut Abzw. –) Löchligut Süd Abzw. – Wankdorf
+Abzw. (– Ostermundigen)
 300 Wengi-Ey – LBT – St. German
 301 Spiez – Kandersteg – Brig
 302 Frutigen – Frutigen Nordportal
 310 (Thun –) Spiez – Interlaken Ost
 410 Biel/Bienne – Solothurn – Olten
 430 Solothurn – Wanzwil (– NBS – Olten)
-450 (Bern –) NBS – Olten
-451 Bern – Burgdorf – Langenthal – Aarburg-Oftringen
-(– Olten)
+450.1 Bern – Löchligut Abzw. – NBS (– Olten)
+450.2 Rothrist – Olten
+451.1 (Bern-) Löchligut Abzw. – Burgdorf
+451.2 Burgdorf – Langenthal
+451.3 Langenthal – Aarburg-Oftringen
 459 Äspli – Mattstetten Abzw. (– Hindelbank)
 490 (Rothrist –) Aarburg West – Aarburg Süd (– Zofingen)
-500 Basel SBB – Liestal – Olten
-501 (Muttenz–) Pratteln (– Liestal)
-504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz
-508 Gellert Nord – Basel SBB RB Nordkopf
-510 Olten – Sursee – Luzern
-512 (Olten Tunnel –) Olten Nord – Olten Ost (– Dulliken)
-514 Zofingen – Suhr – Lenzburg
-520 (Basel SBB –) Basel Nord – Basel Bad. Bf.
-550 Rupperswil – Brugg AG
-600.2 (Altdorf –) Rynächt – GBT – Giustizia (– Bellinzona),
+500.1 Basel SBB – Liestal – Olten
+16
 
-nessuna
+16
 
-9
+Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFT 21 set. 2016, in vigore dal
+1° gen. 2017 (RU 2016 3469).
 
-742.122.4
+Accesso alla rete ferroviaria. O dell’UFT
 
 a. Scartamento normale:
 
-dall’entrata in servizio
-601.1 Biasca – Bellinzona – Lugano – Chiasso
+742.122.4
+
+b. Scartamento ridotto:
+
+501 (Muttenz–) Pratteln (– Liestal)
+504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz
+508.1 Gellert Nord – Basel SBB RB Nordkopf
+510 Olten – Sursee – Luzern
+512 (Olten Tunnel –) Olten Nord – Olten Ost (– Dulliken)
+520 (Basel SBB –) Basel Bad. Bf.
+550 Rupperswil – Brugg AG
+600.2 (Altdorf –) Rynächt – GBT – Giustizia (– Bellinzona),
+601.1 Immensee – Arth-Goldau – Erstfeld
 601.2 Erstfeld – Göschenen – Biasca
-601.3 Immensee – Arth-Goldau – Erstfeld
+601.3 Biasca – Bellinzona – Giubiasco
+601.4 Giubiasco – Lugano – Chiasso
 630 Locarno – Giubiasco
 631 Cadenazzo Ovest – frontiera (– Luino)
-637 Mendrisio – Stabio – frontiera (– Varese), dall’entrata
-in servizio
+637 Mendrisio – Stabio – frontiera (– Varese), dall’entrata in
+servizio
 650 Olten – Aarau – Lenzburg – Killwangen-Spreitenbach
-653 (Lenzburg –) Rotkreuz – Immensee
+653 (Lenzburg –) Hendschiken – Rotkreuz – Immensee
 654 Brugg AG – Hendschiken (– Wohlen)
-660 Thalwil – Zug – Fluhmühle (– Luzern)
-665 Zug – Arth-Goldau
-699 (Schinznach Dorf –) Brugg Nord – Brugg Süd
-(– Lupfig)
+660 (Luzern –) Fluhmühle – Zug – Thalwil
+665 Zug – Arth-Goldau (dalla ripresa del servizio nel 20xx)
+699 (Schinznach Dorf –) Brugg Nord – Brugg Süd (– Lupfig)
 700 Pratteln – Stein-Säckingen – Brugg AG
 703 Zürich Altstetten – Herdern – Zürich HB
 704.1 Würenlos – Killwangen-Spreitenbach
-704.3 Zürich Altstetten – Hard (– Zürich Oerlikon)
-705 Bülach – Winterthur
+704.2 Zürich Altstetten – Hard (– Zürich Oerlikon)
 710 Brugg AG – Zürich HB
-711 Zürich Altstetten – Zürich Hardbrücke – Zürich HB
-(Museumstrasse)
+711.2 Zürich Altstetten – Zürich Hardbrücke – Zürich HB (Museumstrasse)
 715 Zürich Altstetten – Vorbhf. – Zürich HB
 719 Zürich Altstetten (– Zürich Wiedikon)
 720 (Zürich HB –) ZBT (– Thalwil)
-721 Thalwil – Pfäffikon SZ – Ziegelbrücke
-740 Wallisellen – Uster – Rapperswil
+721.1 Zürich HB – Kilchberg – Thalwil – Pfäffikon SZ
+721.2 Pfäffikon SZ – Ziegelbrücke
 750 Zürich Hardbrücke – Zürich Flughafen – Hürlistein
 751 Zürich HB – Zürich Wipkingen – Dietlikon – Winterthur
-752 Zürich Altstetten – Zürich HB – Zürich Oerlikon
-(DML), dall’entrata in servizio
-755 Wettingen – Würenlos – Zürich Oerlikon – Kloten –
-Dorfnest
+752 Zürich Altstetten – Zürich HB – Zürich Oerlikon (DML)
+755 Wettingen – Würenlos – Zürich Oerlikon – Kloten – Dorfnest
 760 Zürich Oerlikon – Bülach – Schaffhausen
-770 (Waldshut –) frontiera – Trasadingen – Schaffhausen –
-Thayngen – frontiera (– Singen)
-820 Romanshorn – Rorschach
+770 Schaffhausen – Thayngen – frontiera (– Singen)
+820.3 Romanshorn – Rorschach
 830 Weinfelden – Kreuzlingen – frontiera (– Konstanz)
 840 Winterthur – Weinfelden – Romanshorn
-849 (Weinfelden –) Romanshorn Süd – Romanshorn West
-(– Rorschach)
+849 (Weinfelden –) Romanshorn Süd – Romanshorn West (–
+Rorschach)
 850 Winterthur – St. Gallen – Rorschach
 880 Rorschach – St. Margrethen – Sargans
 900 Ziegelbrücke – Sargans
 905 Sargans – Chur
 
-10
-
-Ferrovie
-
-b. Scartamento ridotto:
+17
 
 742.122.4
 
-O concernente l’accesso alla rete ferroviaria. O dell’UFT
+Ferrovie
 
 2. Stazioni
 a. Scartamento normale:
@@ -797,7 +1305,7 @@ b. Scartamento ridotto:
 Arth-Goldau
 Auvernier
 Bern
-Biel/Bienne
+Bülach
 Burgdorf
 Bussigny
 Busswil
@@ -809,11 +1317,12 @@ Eglisau
 Emmenbrücke
 Emmenbrücke-Gersag
 Flamatt
-Fribourg
+Fribourg/Freiburg
 Gossau SG
+Immensee
 Kreuzlingen
+La Chaux-de-Fonds
 Langenthal
-Le Day
 Lenzburg
 Luzern
 Lyss
@@ -826,7 +1335,6 @@ Oberwinterthur
 Palézieux
 Pfäffikon SZ
 Puidoux-Chexbres
-Rapperswil
 Renens VD
 Romanshorn
 Romont
@@ -837,6 +1345,7 @@ Sihlbrugg
 Sissach
 Solothurn
 Solothurn West
+Sonceboz-Sombeval
 Spiez
 Stein-Säckingen
 St. Gallen
@@ -848,17 +1357,21 @@ Thalwil
 Turgi
 Vevey
 Wädenswil
-Weinfelden
 
 nessuna
 
-11
+18
 
-742.122.4
+Accesso alla rete ferroviaria. O dell’UFT
 
 a. Scartamento normale:
 
-Wetzikon
+742.122.4
+
+b. Scartamento ridotto:
+
+Wallisellen
+Weinfelden
 Wil SG
 Winterthur
 Winterthur Grüze
@@ -870,20 +1383,22 @@ Zürich Altstetten
 Zürich Hardbrücke
 Zürich Wiedikon
 
-12
+19
+
+742.122.4
 
 Ferrovie
 
-b. Scartamento ridotto:
-
-O concernente l’accesso alla rete ferroviaria. O dell’UFT
-
-742.122.4
-Allegato 3
+Allegato 317
 (art. 5)
 
-Stazioni di smistamento con prestazioni supplementari di
-smistamento
+Stazioni di smistamento con prestazioni supplementari
+di smistamento
+
+17
+
+20
+
 1.
 
 Stazione di smistamento di frontiera Basel RB
@@ -898,29 +1413,22 @@ Stazione di smistamento di frontiera Chiasso SM
 
 4.
 
-Stazione di smistamento Däniken
+Stazione di smistamento Lausanne Triage
 
 5.
 
-Stazione di smistamento Lausanne Triage
+Stazione di smistamento RB Limmattal
 
-6.
+Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFT 21 set. 2016, in vigore dal
+1° gen. 2017 (RU 2016 3469).
 
-Stazione di smistamento RB Limmattal (compreso l’impianto di smistamento di Zürich Mülligen)
-
-13
+Accesso alla rete ferroviaria. O dell’UFT
 
 742.122.4
-
-Ferrovie
-
 Allegato 4
 (art. 6 cpv. 3)
 
 Tratte in servizio 24 ore su 24
-
-14
-
 1.
 
 La Plaine (frontiera) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen – Heitersberg – RB Limmattal – Winterthur – Frauenfeld – Rorschach –
@@ -946,3 +1454,11 @@ Chiasso (frontiera)
 6.
 
 Giubiasco – Pino-Tronzano (frontiera)
+
+21
+
+742.122.4
+
+22
+
+Ferrovie
