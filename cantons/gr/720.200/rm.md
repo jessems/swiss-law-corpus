@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51169/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51172/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart las taglias communalas e davart las taglias
 da baselgia (LTCTB)
-dals 31-08-2006 (versiun dals 01-01-2016)
+dals 31-08-2006 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 e sin l'art. 94 da la constituziun chantunala 2),
@@ -236,8 +236,8 @@ il chantun e ses instituts dependents;
 c)
 ils instituts chantunals autonoms per bains immobigliars che servan
 directamain ad intents publics;
-d) * il district, la regiun, la vischnanca (cun ses instituts) e la vischnanca burgaisa
-per bains immobigliars sin l'agen territori;
+d) * las regiuns, las vischnancas (cun lur instituts) e las vischnancas burgaisas per
+bains immobigliars sin l'agen territori;
 
 1)
 
@@ -617,6 +617,7 @@ Conclus
 31-08-2012
 31-08-2012
 13-01-2015
+02-02-2016
 
 12
 
@@ -627,6 +628,7 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2016
+01-01-2017
 
 Element
 relasch
@@ -634,6 +636,7 @@ Art. 4 al. 5
 Art. 8 al. 2, b)
 Art. 9 al. 1, b)
 Art. 21 al. 4
+Art. 11 al. 1, d)
 Art. 11 al. 1, d)
 
 Modificaziun
@@ -643,9 +646,11 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2015-005
+2016-001
 
 720.200
 
@@ -656,6 +661,7 @@ Art. 4 al. 5
 Art. 8 al. 2, b)
 Art. 9 al. 1, b)
 Art. 11 al. 1, d)
+Art. 11 al. 1, d)
 Art. 21 al. 4
 
 Conclus
@@ -664,6 +670,7 @@ Conclus
 31-08-2012
 31-08-2012
 13-01-2015
+02-02-2016
 31-08-2012
 
 Entrada en vigur
@@ -672,6 +679,7 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2016
+01-01-2017
 01-01-2013
 
 Modificaziun
@@ -681,9 +689,11 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2015-005
+2016-001
 -
 
 13
