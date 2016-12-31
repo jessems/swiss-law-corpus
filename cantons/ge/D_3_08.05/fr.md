@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179639/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/179640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
@@ -16,63 +16,65 @@ la progression à froid
 D 3 08.05
 
 Tableau historique
-du 28 novembre 2012
-(Entrée en vigueur : 1 er janvier 2013)
+du 9 novembre 2016
+(Entrée en vigueur : 1 er janvier 2017)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 67 et 72, alinéas 4 et 5, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009 (ci-après : LIPP),
+vu les articles 67 et 72, alinéas 4, 5, 7 à 10, 12 et 13, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009 (ci-après : LIPP),
 arrête :
 
 Chapitre I Adaptation au renchérissement
-Art. 1 (3) Indice de renchérissement
-L'indice de renchérissement est, pour la période fiscale 2016 (année t), de 103,2.
+Art. 1 Indice de renchérissement
+L'indice de renchérissement est, pour la période fiscale 2017 (année t), de 102,7.
 Art. 2 Adaptation des montants légaux et des barèmes
-1 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence fixé à l'article 72, alinéa 4, LIPP.
+1 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence. L'indice pour l'année de référence est fixé pour les différentes
+adaptations à l'article 72, alinéas 4, 7 à 10, 12 et 13, LIPP.
 2 Les montants adaptés, de même que les tranches indexées des barèmes, sont arrondis au franc le plus proche.
 
 Chapitre II Adaptation quadriennale des montants légaux
-Art. 3 Adaptation 2013
-Les montants prévus aux articles 29, lettre a, 31, lettre d, 35, 36, 39, 40, 47, lettre h, et 58 LIPP sont adaptés au renchérissement pour l'année fiscale 2013; sont applicables, dès cette
-même année, les montants mentionnés aux articles 4 à 8 du présent règlement.
-Art. 4 Montants relatifs à diverses déductions sur le revenu
-Déductions liées à l'exercice d'une activité lucrative dépendante (art. 29, lettre a, LIPP)
-
-1 Le montant de la déduction forfaitaire pour frais professionnels s'élève à 605 F au minimum et à 1 713 F au maximum.
-Primes d'assurance sur la vie et intérêts échus de capitaux d'épargne (art. 31, lettre d, LIPP)
-
-2 La déduction s'élève au plus à :
-a) 3 326 F pour les époux vivant en ménage commun, respectivement 2 217 F pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
+Art. 3 Adaptation 2017
+Les montants prévus aux articles 14, alinéa 3, lettre a, 27, lettre m, 29, alinéa 1, lettre a, 29, alinéa 2, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58 LIPP sont adaptés au
+renchérissement pour l'année fiscale 2017; sont applicables, dès cette même année, les montants mentionnés aux articles 4 à 15 du présent règlement.
+Art. 4 Imposition d'après la dépense (art. 14 LIPP)
+Le montant minimal de la dépense prévu à l'article 14, alinéa 3, lettre a, LIPP s'élève à 398 062 F.
+Art. 5 Revenus exonérés (art. 27 LIPP)
+Le montant maximal de l'exonération de la solde des sapeurs-pompiers de milice prévu à l'article 27, lettre m, LIPP s'élève à 8 905 F.
+Art. 6 Déductions liées à l'exercice d'une activité lucrative dépendante (art. 29 LIPP)
+1 Le montant maximal de la déduction pour les frais de déplacement prévu à l'article 29, alinéa 1, lettre a, LIPP s'élève à 498 F.
+2 Le montant de la déduction forfaitaire pour les frais professionnels prévu à l'article 29, alinéa 2, LIPP s'élève à 599 F au minimum et à 1 697 F au maximum.
+Art. 7 Déductions de prévoyance (art. 31 LIPP)
+Le montant maximal de la déduction des primes d'assurances sur la vie et des intérêts échus des capitaux d'épargne prévu à l'article 31, lettre d, LIPP s'élève à :
+a) 3 294 F pour les époux vivant en ménage commun, respectivement 2 196 F pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
 Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de
 prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les
 époux est portée à une fois et demie;
-b) 907 F supplémentaires pour chaque charge de famille.
-Cette déduction est doublée lorsque le contribuable célibataire, veuf, divorcé ou séparé et qui tient ménage indépendant avec ses enfants qui constituent des charges de famille
-n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle
+b) 898 F supplémentaires pour chaque charge de famille.
+Cette limite est doublée lorsque le contribuable célibataire, veuf, divorcé ou séparé et qui tient ménage indépendant avec ses enfants qui constituent des charges de famille n'est
+pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle
 institution.
-Elle est portée à 1 360 F lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution.
-Déduction pour frais de garde des enfants (art. 35 LIPP)
-
-3 Le montant maximum de la déduction par enfant concerné s'élève à 4 031 F par année.
-Déduction en cas d'activité lucrative des deux conjoints
-(art. 36 LIPP)
-
-4 La déduction s'élève à 504 F.
-Art. 5 Déduction pour charges de famille (art. 39 LIPP)
-1 La déduction prévue à l'article 39, alinéa 1, LIPP est adaptée comme suit :
-a) 10 078 F pour chaque charge de famille;
-b) 5 039 F pour chaque demi-charge de famille.
-Limites de revenu et de fortune des personnes qui constituent des charges de famille (art. 39, al. 2, LIPP)
-
-2 Les montants limites sont adaptés comme suit :
-a) enfant mineur : gain annuel de 15 452 F (charge entière) ou de 23 179 F (demi-charge);
-b) enfant majeur, jusqu'à 25 ans, apprenti ou étudiant au sens de la LIPP : fortune de 88 180 F et revenu de 15 452 F (charge entière) ou de 23 179 F (demi-charge);
-c) proche incapable de subvenir entièrement à ses besoins : fortune de 88 180 F et revenu de 15 452 F (charge entière) ou de 23 179 F (demi-charge).
-Art. 6 Déduction pour bénéficiaires de rentes de l'assurance- vieillesse et survivants ou de l'assurance-invalidité
-(art. 40 LIPP)
+Elle est portée à 1 347 F lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution.
+Art. 8 Déduction pour frais de garde des enfants (art. 35 LIPP)
+Le montant maximal de la déduction pour frais de garde par enfant concerné prévu à l'article 35 LIPP s'élève à 3 992 F.
+Art. 9 Déduction en cas d'activité lucrative des deux conjoints (art. 36 LIPP)
+La déduction en cas d'activité lucrative des deux conjoint prévue par l'article 36 LIPP s'élève à 499 F.
+Art. 10 Gains de loterie (art. 36A LIPP)
+Le montant maximal de la déduction à titre de mise sur les gains de loterie prévu par l'article 36A LIPP s'élève à 4 947 F.
+Art. 11 Frais de formation et de perfectionnement à des fins professionnelles (art. 36B LIPP)
+Le montant maximal de la déduction pour les frais de formation et de perfectionnement à des fins professionnelles prévu par l'article 36B LIPP s'élève à 11 942 F.
+Art. 12 Déduction pour charges de famille (art. 39 LIPP)
+1 La déduction pour charges de famille prévue à l'article 39, alinéa 1, LIPP est adaptée comme suit :
+a) 9 980 F pour chaque charge de famille;
+b) 4 990 F pour chaque demi-charge de famille.
+2 Les montants maximaux de revenu et de fortune des personnes qui constituent des charges de famille prévus à l'article 39, alinéa 2, LIPP sont adaptés comme suit :
+a) enfant mineur : gain annuel de 15 303 F (charge entière) ou de 22 955 F (demi-charge);
+b) enfant majeur, jusqu'à 25 ans, apprenti ou étudiant au sens de la LIPP : fortune de 87 330 F et revenu de 15 303 F (charge entière) ou de 22 955 F (demi-charge);
+c) proche incapable de subvenir entièrement à ses besoins : fortune de 87 330 F et revenu de 15 303 F (charge entière) ou de 22 955 F (demi-charge).
+Art. 13 Déduction pour bénéficiaires de rentes de l'assurance- vieillesse et survivants ou de l'assurance-invalidité (art. 40 LIPP)
+1 La déduction pour bénéficiaires de rentes de l'assurance-vieillesse et survivants ou de l'assurance-invalidité prévue à l'article 40 LIPP est adaptée selon les alinéas suivants.
 Déduction selon l'article 40, alinéa 1, LIPP
 
-1 Pour les époux vivant en ménage commun visés à l'article 40, alinéa 1, 1 re et 2 e phrases, LIPP, le montant maximal de la déduction s'élève, respectivement, à 10 078 F ou 11 589 F.
-La déduction est octroyée pour autant que le revenu net avant la déduction prévue à l'article 37 LIPP n'excède pas 92 715 F, et décroît comme suit :
+2 Pour les époux vivant en ménage commun visés à l'article 40, alinéa 1, 1 re et 2 e phrases, LIPP, le montant maximal de la déduction s'élève, respectivement, à 9 981 F ou 11 478 F.
+La déduction est octroyée pour autant que le revenu net avant la déduction prévue à l'article 37 LIPP n'excède pas 91 821 F, et décroît comme suit :
 Revenu déterminant
 
 Déduction
@@ -91,99 +93,102 @@ F
 
 0 à
 
-57 947
+57 388
 
-10 078
+9 981
 
-11 589
+11 478
 
-57 948 à
+57 389 à
 
-65 707
+65 073
 
-8 062
+7 984
 
-9 272
+9 182
 
-65 708 à
+65 074 à
 
-74 172
+73 457
 
-6 047
+5 988
 
-6 954
+6 887
 
-74 173 à
+73 458 à
 
-82 839
+82 040
 
-4 031
+3 992
 
-4 636
+4 591
 
-82 840 à
+82 041 à
 
-92 715
+91 821
 
-2 016
+1 996
 
-2 318
+2 296
 
 Déduction selon l'article 40, alinéa 2, LIPP
 
-2 Les contribuables visés à l'article 40, alinéa 2, LIPP peuvent faire valoir la même déduction, d'un montant maximal de 10 078 F, telle que prévue à l'alinéa 1 du présent article.
+3 Les contribuables visés à l'article 40, alinéa 2, LIPP peuvent faire valoir la même déduction, d'un montant maximal de 9 981 F, telle que prévue à l'alinéa 1 du présent article.
+
 Déduction selon l'article 40, alinéa 3, LIPP
 
-3 Pour les autres contribuables, au sens de l'article 40, alinéa 3, LIPP, le montant maximal de la déduction s'élève à 10 078 F. La déduction est octroyée pour autant que le revenu
-déterminant n'excède pas 80 622 F, et décroît comme suit :
+4 Pour les autres contribuables, au sens de l'article 40, alinéa 3, LIPP, le montant maximal de la déduction s'élève à 9 981 F. La déduction est octroyée pour autant que le revenu
+déterminant n'excède pas 79 845 F, et décroît comme suit :
 Revenu déterminant Déduction
 F
+
+F
+
+F
+
 0 à
 
-F
+49 903
 
-F
+9 981
 
-50 389
+49 904 à
 
-10 078
+56 590
 
-50 390 à
+7 984
 
-57 141
+56 591 à
 
-8 062
+63 876
 
-57 142 à
+5 988
 
-64 498
+63 877 à
 
-6 047
+71 361
 
-64 499 à
+3 992
 
-72 056
+71 362 à
 
-4 031
+79 845
 
-72 057 à
+1 996
 
-80 622
-
-2 016
-
-Art. 7 Fortune imposable (art. 47, lettre h, LIPP)
-Le montant prévu à l'article 47, lettre h, LIPP s'élève à 2 016 F.
-Art. 8 Déductions sociales (art. 58 LIPP)
-1 Les montants prévus à l'article 58, alinéa 1, LIPP sont adaptés comme suit :
-a) 82 839 F pour le contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé;
-165 678 F pour les époux vivant en ménage commun et les contribuables célibataires, veufs, séparés de corps ou de fait ou divorcés qui tiennent ménage indépendant avec
+Art. 14 Fortune imposable (art. 47 LIPP)
+Le montant déterminant pour l'imposition des bijoux et de l'argenterie prévu à l'article 47, lettre h, LIPP s'élève à 1 996 F.
+Art. 15 Déductions sociales (art. 58 LIPP)
+1 Les déductions sociales prévues à l'article 58, alinéa 1, LIPP sont adaptées comme suit :
+a) 82 040 F pour le contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé;
+b) 164 080 F pour les époux vivant en ménage commun et les contribuables célibataires, veufs, séparés de corps ou de fait ou divorcés qui tiennent ménage indépendant avec
 leur(s) enfant(s) mineur(s) considéré(s) comme charge(s) de famille;
-b) 41 420 F pour chaque charge de famille, la fortune personnelle de l’apprenti ou de l’étudiant majeur étant cependant soustraite de cette somme de 41 420 F.
-2 Le montant maximum de la déduction prévue à l'article 58, alinéa 2, LIPP s'élève à 503 887 F.
+b) 41 020 F pour chaque charge de famille, la fortune personnelle de l’apprenti ou de l’étudiant majeur étant cependant soustraite de cette somme de 41 020 F.
+2 Le montant maximal de la déduction sur les éléments de fortune investis dans l'exploitation commerciale, artisanale ou industrielle, prévu à l'article 58, alinéa 2, LIPP s'élève à
+499 028 F.
 
-Chapitre III(3) Barèmes indexés pour l'année fiscale 2016
-Art. 9 Taux de l'impôt sur le revenu (art. 41 LIPP)
+Chapitre III Barèmes indexés pour l'année fiscale 2017
+Art. 16 Taux de l'impôt sur le revenu (art. 41 LIPP)
 Le barème de l'article 41, alinéa 1, LIPP est adapté comme suit :
 Revenu déterminant Taux de la tranche
 F
@@ -194,97 +199,97 @@ F
 
 0 à
 
-17 544
+17 459
 
 0,00
 
-17 545 à
+17 460 à
 
-21 137
+21 035
 
 8,00
 
-21 138 à
+21 036 à
 
-23 252
+23 139
 
 9,00
 
-23 253 à
+23 140 à
 
-25 365
+25 242
 
 10,00
 
-25 366 à
+25 243 à
 
-27 479
+27 346
 
 11,00
 
-27 480 à
+27 347 à
 
-32 763
+32 605
 
 12,00
 
-32 764 à
+32 606 à
 
-36 991
+36 811
 
 13,00
 
-36 992 à
+36 812 à
 
-41 219
+41 019
 
 14,00
 
-41 220 à
+41 020 à
 
-45 446
+45 226
 
 14,50
 
-45 447 à
+45 227 à
 
-72 925
+72 572
 
 15,00
 
-72 926 à 119 428
+72 573 à 118 850
 
 15,50
 
-119 429 à 160 646
+118 851 à 159 868
 
 16,00
 
-160 647 à 181 784
+159 869 à 180 904
 
 16,50
 
-181 785 à 259 994
+180 905 à 258 734
 
 17,00
 
-259 995 à 276 904
+258 735 à 275 562
 
 17,50
 
-276 905 à 389 991
+275 563 à 388 101
 
 18,00
 
-389 992 à 610 879
+388 102 à 607 919
 
 18,50
 
-Plus de 610 879
+Plus de 607 919
 
-19,00(3)
+19,00
 
-Art. 10 Taux de l'impôt sur la fortune (art. 59 LIPP)
+Art. 17 Taux de l'impôt sur la fortune (art. 59 LIPP)
 1 Le barème de l'article 59, alinéa 1, LIPP est adapté comme suit :
 Tranches
 F
@@ -300,93 +305,94 @@ F
 
 1 à
 
-111 383
+110 843
 
 1,75
 
-194,90
+194,00
 
-194,90
+194,00
 
-111 384 à
+110 844 à
 
-222 765
+221 685
 
 2,25
 
-250,60
+249,40
 
-445,50
+443,40
 
-222 766 à
+221 686 à
 
-334 147
+332 528
 
 2,75
 
-306,30
+304,80
 
-751,80
+748,20
 
-334 148 à
+332 529 à
 
-445 529
+443 371
 
 3,00
 
-334,15
+332,55
 
-1 085,95
+1 080,75
 
-445 530 à
+443 372 à
 
-668 295
+665 057
 
 3,25
 
-724,00
+720,50
 
-1 809,95
+1 801,25
 
-668 296 à
+665 058 à
 
-891 059
+886 742
 
 3,50
 
-779,65
+775,90
 
-2 589,60
+2 577,15
 
-891 060 à 1 113 824
+886 743 à 1 108 427
 
 3,75
 
-835,35
+831,30
 
-3 424,95
+3 408,45
 
-1 113 825 à 1 336 588
+1 108 428 à 1 330 113
 
 4,00
 
-891,05
+886,75
 
-4 316,00
+4 295,20
 
-1 336 589 à 1 670 736
+1 330 114 à 1 662 641
 
 4,25
 
-1 420,15
+1 413,25
 
-5 736,15
+5 708,45
 
-plus de 1 670 736
+plus de 1 662 641
 
-4,50(3)
+4,50
 
 2 Le barème de l'article 59, alinéa 2, LIPP est adapté comme suit :
+
 Tranches
 F
 
@@ -403,7 +409,7 @@ F
 
 1 à
 
-111 383
+110 843
 
 0,00
 
@@ -413,101 +419,101 @@ F
 
 0,0000
 
-111 384 à
+110 844 à
 
-222 765
+221 685
 
-12,55
+12,45
 
-12,55
+12,45
 
 0,1125
 
-0,0563
+0,0562
 
-222 766 à
+221 686 à
 
-334 147
+332 528
 
-15,30
+15,25
 
-27,85
+27,70
 
 0,1375
 
 0,0833
 
-334 148 à
+332 529 à
 
-445 529
+443 371
 
-33,40
+33,25
 
-61,25
+60,95
 
 0,3000
 
 0,1375
 
-445 530 à
+443 372 à
 
-668 295
+665 057
 
-72,40
+72,05
 
-133,65
+133,00
 
 0,3250
 
 0,2000
 
-668 296 à
+665 058 à
 
-891 059
+886 742
 
-116,95
+116,40
 
-250,60
+249,40
 
 0,5250
 
-0,2812
+0,2813
 
-891 060 à 1 113 824
+886 743 à 1 108 427
 
-125,30
+124,70
 
-375,90
+374,10
 
 0,5625
 
 0,3375
 
-1 113 825 à 1 336 588
+1 108 428 à 1 330 113
 
-178,20
+177,35
 
-554,10
+551,45
 
 0,8000
 
 0,4146
 
-1 336 589 à 1 670 736
+1 330 114 à 1 662 641
 
-284,05
+282,65
 
-838,15
+834,10
 
 0,8500
 
 0,5017
 
-1 670 737 à 3 341 472
+1 662 642 à 3 325 282
 
-1 879,60
+1 870,45
 
-2 717,75
+2 704,55
 
 1,1250
 
@@ -515,15 +521,15 @@ F
 
 1,3500
 
-tendant vers 1,3500 (3)
+tendant vers 1,3500
 
-plus de 3 341 472
+plus de 3 325 282
 
 Chapitre IV Dispositions finales et transitoires
-Art. 11 Clause abrogatoire
-Le règlement relatif à la compensation des effets de la progression à froid, du 30 novembre 2009, est abrogé.
-Art. 12 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 2013.
+Art. 18 Clause abrogatoire
+Le règlement relatif à la compensation des effets de la progression à froid, du 28 novembre 2012, est abrogé.
+Art. 19 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er janvier 2017.
 
 RSG
 
@@ -533,23 +539,10 @@ D 3 08.05
 
 R relatif à la compensation des effets de la progression à froid
 
+Modification : néant
+
 Date d'adoption
+09.11.2016
 
 Entrée en vigueur
-
-28.11.2012
-
-01.01.2013
-
-30.10.2013
-15.10.2014
-14.10.2015
-
-01.01.2014
-01.01.2015
-01.01.2016
-
-Modifications :
-1. n.t. : 1, chap. III, 9 (tableau), 10/1 (tableau), 10/2 (tableau)
-2. n.t. : 1, chap. III, 9 (tableau), 10/1 (tableau), 10/2 (tableau)
-3. n.t. : 1, chap. III, 9 (tableau), 10/1 (tableau), 10/2 (tableau)
+01.01.2017
