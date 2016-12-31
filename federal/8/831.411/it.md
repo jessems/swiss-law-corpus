@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Ordinanza del 3 ottobre 1994 sulla promozione della proprietà d'abitazioni mediante i fondi della previdenza professionale (OPPA)"
 short: "OPPA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20080101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mediante i fondi della previdenza professionale
 831.411
 
 (OPPA)
-del 3 ottobre 1994 (Stato 1° gennaio 2008)
+del 3 ottobre 1994 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30c capoverso 7, 30f e 97 capoverso 1 della legge federale del
@@ -72,22 +72,26 @@ b.
 
 la comproprietà, segnatamente la proprietà per piani;
 
+c.3 la proprietà comune della persona assicurata con il coniuge o con il partner
+registrato;
 RU 1994 2379
-1
 RS 831.40
-2
 RS 220
+Nuovo testo giusta il n. I1 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+
+1
+2
+3
 
 1
 
 831.411
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
-c.3 la proprietà comune della persona assicurata con il coniuge o con il partner
-registrato;
 d.
 Art. 3
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 il diritto di superficie per sé stante e permanente.
 Partecipazioni
@@ -134,8 +138,6 @@ istituti di libero passaggio.
 
 vato fra gli importi seguenti:
 
-3
-
 2
 
 a.
@@ -149,12 +151,8 @@ la metà della differenza tra la prestazione di libero passaggio al momento del
 prelievo anticipato e la prestazione di libero passaggio impiegata già in tale
 momento per la proprietà d’abitazioni.
 
-Nuovo testo giusta il n. I1 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-
 Promozione della proprietà d’abitazioni mediante i fondi
-della previdenza professionale
+della previdenza professionale. O
 
 Art. 6
 
@@ -169,8 +167,7 @@ momento in cui l’assicurato ha fatto valere la sua pretesa.4
 
 dei documenti corrispondenti e d’intesa con l’assicurato, direttamente al venditore, al
 costruttore, al mutuante o agli aventi diritto secondo l’articolo 1 capoverso 1 lettera b.
-3 Il capoverso 2 è applicabile per analogia al pagamento a seguito della realizzazione
-
+63 Il capoverso 2 è applicabile per analogia al pagamento a seguito della realizzazione
 del pegno costituito sulla prestazione di libero passaggio.
 4 Se, per motivi di liquidità, il pagamento non è possibile o non può essere ragione-
 
@@ -217,7 +214,7 @@ Introdotto dal n. 2 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen.
 
 831.411
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Sezione 2: Costituzione in pegno
 Art. 8
@@ -270,6 +267,7 @@ Art. 11
 Informazione dell’assicurato
 
 In caso di prelievo anticipato, di costituzione in pegno o su richiesta scritta dell’assicurato, l’istituto di previdenza informa l’assicurato:
+a.
 
 7
 
@@ -277,19 +275,17 @@ In caso di prelievo anticipato, di costituzione in pegno o su richiesta scritta 
 
 4
 
+sul capitale di previdenza a sua disposizione per la proprietà di un’abitazione;
+
 Nuovo testo giusta il n. I1 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 RS 831.42
 
 Promozione della proprietà d’abitazioni mediante i fondi
-della previdenza professionale
+della previdenza professionale. O
 
 831.411
-
-a.
-
-sul capitale di previdenza a sua disposizione per la proprietà di un’abitazione;
 
 b.
 
@@ -309,13 +305,23 @@ e.
 sul diritto alla restituzione delle imposte pagate, in caso di rimborso del prelievo anticipato o di rimborso dopo una realizzazione anticipata del pegno,
 nonché sul termine da osservare.
 
-Art. 12
+Art. 11a9
 
-Obbligo di comunicazione
+Prestazione di libero passaggio al momento del prelievo anticipato
 
-Il precedente istituto di previdenza deve comunicare spontaneamente al nuovo istituto
-se e in quale misura la prestazione di libero passaggio o di previdenza sia gravata da
-pegno o siano stati effettuati prelievi anticipati.
+L’istituto di previdenza determina il momento del prelievo anticipato e l’importo della
+prestazione di libero passaggio acquisita fino a quel momento.
+Art. 1210
+
+Obbligo di comunicazione del precedente istituto di previdenza
+
+1 Il precedente istituto di previdenza comunica spontaneamente al nuovo istituto in
+
+quale misura la prestazione di libero passaggio o di previdenza è gravata da pegno o
+sono stati effettuati prelievi anticipati.
+2 Comunica inoltre al nuovo istituto di previdenza il momento del prelievo anticipato
+
+e l’importo della prestazione di libero passaggio acquisita fino a quel momento.
 
 Capitolo 3: Disposizioni fiscali
 Art. 13
@@ -333,11 +339,25 @@ prelievi anticipati.
 
 anticipati non ancora restituiti e gli indica l’autorità competente per il rimborso delle
 imposte pagate.
+
+9
+10
+
+Introdotto dal n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+(RU 2016 2347).
+Nuovo testo giusta il n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+(RU 2016 2347).
+
+5
+
+831.411
 Art. 14
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Trattamento fiscale
 
-1 ...9
+1 ...11
 2 In caso di restituzione del prelievo anticipato, le imposte pagate vengono rimborsate
 
 senza interessi. Se vi sono stati diversi prelievi anticipati, in caso di restituzione di
@@ -346,17 +366,6 @@ anticipati. Se più Cantoni sono coinvolti si procede nello stesso modo.
 3 Per la restituzione delle imposte dev’essere inoltrata una richiesta scritta all’autorità
 
 che le ha riscosse. Il richiedente deve inviare un attestato indicante:
-9
-
-Abrogato dal n. 1 dell’all. all’O del 10 giu. 2005, con effetto dal 1° gen. 2006
-(RU 2005 4279).
-
-5
-
-831.411
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 a.
 
 il rimborso;
@@ -402,53 +411,63 @@ Costi dell’assicurazione complementare
 I costi dell’assicurazione complementare secondo l’articolo 30c capoverso 4 LPP e
 l’articolo 331e capoverso 4 CO sono a carico dell’assicurato.
 
-Capitolo 5: Disposizioni finali
-Art. 1810
-Art. 19
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 7 maggio 198611 che promuove la proprietà di abitazioni per mezzo
-della previdenza professionale per la vecchiaia è abrogata.
-10
 11
 
 6
 
-Abrogato dal n. IV 47 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[RU 1986 864]
+Abrogato dal n. 1 dell’all. all’O del 10 giu. 2005, con effetto dal 1° gen. 2006
+(RU 2005 4279).
 
 Promozione della proprietà d’abitazioni mediante i fondi
-della previdenza professionale
-
-Art. 20
+della previdenza professionale. O
 
 831.411
 
+Capitolo 5: Disposizioni finali
+Art. 1812
+Art. 19
+
+Diritto previgente: abrogazione
+
+L’ordinanza del 7 maggio 198613 che promuove la proprietà di abitazioni per mezzo
+della previdenza professionale per la vecchiaia è abrogata.
+Art. 20
+
 Modificazione del diritto vigente
 
-L’ordinanza del 13 novembre 198512 sulla legittimazione alle deduzioni fiscali per i
-contributi a forme di previdenza riconosciute (OPP 3) è modificata come segue:
-Art. 3 cpv. 3, 4 e 5
-...
-Art. 4 cpv. 1 e 2
-...
+...14
+Art. 20a15
+
+Disposizione transitoria della modifica del 10 giugno 2016
+
+Se il prelievo anticipato è stato effettuato prima dell’entrata in vigore della modifica
+del 10 giugno 2016 e non è più possibile accertare la quota dell’avere di vecchiaia
+(art. 15 LPP) rispetto all’importo prelevato, l’importo rimborsato è assegnato
+all’avere di vecchiaia e al rimanente avere di previdenza proporzionalmente al
+rapporto esistente tra questi due averi immediatamente prima del rimborso.
 Art. 21
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modifica del 27 ottobre 200413
+Disposizione finale della modifica del 27 ottobre 200416
 Per quel che riguarda la limitazione o il rifiuto del versamento in caso di copertura
 insufficiente, le richieste di prelievo anticipato inoltrate prima del 1° gennaio 2005
 sottostanno alle disposizioni del diritto vigente.
 
 12
 13
+14
+15
+16
 
-RS 831.461.3. Le modifiche qui appresso sono state inserite nell’O menzionata.
+Abrogato dal n. IV 47 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[RU 1986 864]
+La mod. può essere consultata alla RU 1994 2379.
+Introdotto dal n. 2 dell’all. all’O del 10 giu. 2016, in vigore dal 1° gen. 2017
+(RU 2016 2347).
 RU 2004 4643 all. 2
 
 7
@@ -457,4 +476,4 @@ RU 2004 4643 all. 2
 
 8
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
