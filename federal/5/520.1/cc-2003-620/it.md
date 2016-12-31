@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20150201-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sulla protezione civile
 520.1
 
 (LPPC)
-del 4 ottobre 2002 (Stato 1° febbraio 2015)
+del 4 ottobre 2002 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 61 della Costituzione federale1;
@@ -131,23 +131,36 @@ strumenti della politica di sicurezza e disciplina la collaborazione nel campo
 dell’istruzione.
 5 Disciplina le modalità secondo cui le autorità e la popolazione sono allertate e
 
-allarmate in caso di pericolo imminente.
-6 Adotta misure per rafforzare la protezione della popolazione in vista di conflitti
-
-armati.
+allarmate in caso di pericolo imminente. Può delegare competenze legislative all’Ufficio federale della protezione della popolazione (UFPP) per disciplinare:
 
 3
 
 2
+
+a.
+
+le competenze e le procedure per l’allerta e l’allarme;
+
+b.
+
+la diffusione di istruzioni di comportamento nel quadro della protezione
+della popolazione;
 
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5891; FF 2010 5293).
 
 Protezione della popolazione e protezione civile. LF
 
-Art. 6
+c.
 
 520.1
+
+gli aspetti tecnici in relazione con i sistemi per allertare le autorità e allarmare la popolazione.4
+
+6 Adotta misure per rafforzare la protezione della popolazione in vista di conflitti
+
+armati.
+Art. 6
 
 Compiti dei Cantoni
 
@@ -192,11 +205,25 @@ Art. 10
 Sostegno da parte della Confederazione
 
 La Confederazione:
-a.4 coordina la collaborazione nel campo dell’istruzione tra:
+a.5 coordina la collaborazione nel campo dell’istruzione tra:
 1. le organizzazioni partner della protezione della popolazione,
-2. la protezione della popolazione e l’esercito,
-
 4
+5
+
+Nuovo testo giusta il n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+
+3
+
+520.1
+
+Protezione della popolazione e protezione civile
+
+2.
+
+la protezione della popolazione e l’esercito,
 
 3.
 
@@ -209,15 +236,6 @@ sostiene i Cantoni nell’istruzione degli organi di condotta;
 c.
 
 organizza corsi d’istruzione destinati agli organi di condotta;
-
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-
-3
-
-520.1
-
-Protezione della popolazione e protezione civile
 
 d.
 
@@ -255,26 +273,32 @@ Eccezioni
 all’obbligo di prestare servizio di protezione civile.
 2 Gli uomini congedati dal servizio militare non sono tenuti a prestare servizio di
 
-protezione civile se hanno prestato almeno 50 giorni di servizio militare.5
+protezione civile se hanno prestato almeno 50 giorni di servizio militare.6
 3 Chi è stato congedato dal servizio civile non è tenuto a prestare servizio di prote-
 
-zione civile.6
-Art. 12a7
+zione civile.7
+Art. 12a8
 
 Esenzione di membri di autorità
 
 Finché esercitano la loro funzione, le seguenti persone non sono tenute a prestare
 servizio di protezione civile:
-
-5
+a.
 6
 7
+8
 
 4
 
-a.
-
 i membri del Consiglio federale;
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+
+Protezione della popolazione e protezione civile. LF
 
 b.
 
@@ -291,14 +315,6 @@ i membri dei Tribunali della Confederazione;
 e.
 
 i membri degli esecutivi cantonali;
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-
-Protezione della popolazione e protezione civile. LF
 
 f.
 
@@ -379,9 +395,6 @@ missione.
 3 Le persone che prestano volontariamente servizio nella protezione civile hanno gli
 
 stessi diritti e gli stessi doveri dei militi della protezione civile.
-4 I volontari sono prosciolti dall’obbligo di prestare servizio su domanda. Di regola
-
-devono tuttavia prestare almeno tre anni di servizio di protezione civile.
 
 5
 
@@ -389,9 +402,12 @@ devono tuttavia prestare almeno tre anni di servizio di protezione civile.
 
 Protezione della popolazione e protezione civile
 
+4 I volontari sono prosciolti dall’obbligo di prestare servizio su domanda. Di regola
+
+devono tuttavia prestare almeno tre anni di servizio di protezione civile.
 5 I volontari che hanno compiuto i 65 anni sono prosciolti d’ufficio dall’obbligo di
 
-prestare servizio.8
+prestare servizio.9
 Art. 16
 
 Reclutamento
@@ -402,25 +418,25 @@ Reclutamento
 a.
 
 risultano intollerabili per l’esercito a causa di una sentenza penale secondo
-l’articolo 21 capoverso 1 della legge militare del 3 febbraio 19959;
+l’articolo 21 capoverso 1 della legge militare del 3 febbraio 199510;
 
 b.
 
 non soddisfano le esigenze del servizio militare per motivi psichici, nella
 misura in cui presentano segni esteriori tali da far ritenere ch’esse siano
-potenzialmente violente.10
+potenzialmente violente.11
 
 Art. 17
 
-Incorporazione dei militi11
+Incorporazione dei militi12
 
 1 Di principio i militi della protezione civile sono a disposizione del loro Cantone di
 domicilio.
 2 D’intesa con i Cantoni interessati, i militi possono essere incorporati al di fuori del
-Cantone di domicilio.12
-3 Il Cantone di domicilio decide in merito all’incorporazione dei militi.13
+Cantone di domicilio.13
+3 Il Cantone di domicilio decide in merito all’incorporazione dei militi.14
 
-Art. 1814
+Art. 1815
 
 Personale di riserva
 
@@ -429,13 +445,13 @@ Personale di riserva
 
 diritto di prestare servizio di protezione civile.
 
-8
 9
 10
 11
 12
 13
 14
+15
 
 6
 
@@ -457,7 +473,7 @@ Protezione della popolazione e protezione civile. LF
 
 520.1
 
-Art. 1915
+Art. 1916
 Art. 20
 
 Proscioglimento anticipato
@@ -468,7 +484,7 @@ tamente dal servizio di protezione civile.
 2 Il Consiglio federale disciplina la procedura.
 3 I Cantoni decidono in merito al proscioglimento anticipato.
 
-Art. 2116
+Art. 2117
 
 Esclusione
 
@@ -497,19 +513,19 @@ Art. 23
 Indennità per perdita di guadagno
 
 Chi presta servizio di protezione civile ha diritto ad un’indennità per perdita di
-guadagno secondo le disposizioni della legge federale del 25 settembre 195217 sulle
+guadagno secondo le disposizioni della legge federale del 25 settembre 195218 sulle
 indennità di perdita di guadagno.
 Art. 24
 
 Tassa d’esenzione dall’obbligo militare
 
 Nel calcolo della tassa d’esenzione dall’obbligo militare secondo la legge federale
-del 12 giugno 195918 sulla tassa d’esenzione dall’obbligo militare vengono computati tutti i servizi d’istruzione e gli interventi prestati per i quali è previsto il versamento del soldo e dell’indennità per perdita di guadagno.
+del 12 giugno 195919 sulla tassa d’esenzione dall’obbligo militare vengono computati tutti i servizi d’istruzione e gli interventi prestati per i quali è previsto il versamento del soldo e dell’indennità per perdita di guadagno.
 
-15
 16
 17
 18
+19
 
 Abrogato dal n. I della LF del 17 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 5891;
 FF 2010 5293).
@@ -529,8 +545,8 @@ Art. 25
 Assicurazione
 
 Chi presta servizio di protezione civile è assicurato secondo la legge federale del
-19 giugno 199219 sull’assicurazione militare (LAM).
-Art. 25a20
+19 giugno 199220 sull’assicurazione militare (LAM).
+Art. 25a21
 
 Durata dei servizi di protezione civile
 
@@ -551,28 +567,28 @@ Sezione 3: Chiamata e controlli
 Art. 27
 
 Chiamata per interventi in caso di catastrofi o situazioni
-d’emergenza, in caso di conflitto armato o per lavori di ripristino21
+d’emergenza, in caso di conflitto armato o per lavori di ripristino22
 
 1 Il Consiglio federale può chiamare in servizio i militi di protezione civile:
 
-a.22 in caso di catastrofi e situazioni d’emergenza che colpiscono diversi Cantoni
+a.23 in caso di catastrofi e situazioni d’emergenza che colpiscono diversi Cantoni
 o l’intera Svizzera;
-b. 23 in caso di catastrofi e situazioni d’emergenza che colpiscono le zone limitrofe di Paesi confinanti;
+b. 24 in caso di catastrofi e situazioni d’emergenza che colpiscono le zone limitrofe di Paesi confinanti;
 c.
 
 in caso di conflitto armato;
 
-d.24 ...
+d.25 ...
 2 I Cantoni possono chiamare in servizio i militi di protezione civile:
 
-a.25 in caso di catastrofi e situazioni d’emergenza che colpiscono il territorio cantonale, altri Cantoni o le zone limitrofe di Paesi confinanti;
-19
+a.26 in caso di catastrofi e situazioni d’emergenza che colpiscono il territorio cantonale, altri Cantoni o le zone limitrofe di Paesi confinanti;
 20
 21
 22
 23
 24
 25
+26
 
 8
 
@@ -598,14 +614,14 @@ b.
 
 per svolgere lavori di ripristino;
 
-c.26 ...
+c.27 ...
 2bis Gli interventi per lavori di ripristino devono essere conclusi entro tre anni
 dall’evento. I militi di protezione civile possono essere chiamati in servizio per
 svolgere lavori di ripristino per al massimo 21 giorni all’anno. In casi eccezionali, il
-termine e il limite temporale massimo possono essere prolungati. Il Consiglio federale definisce i criteri.27
-3 I Cantoni disciplinano la procedura di chiamata.28
+termine e il limite temporale massimo possono essere prolungati. Il Consiglio federale definisce i criteri.28
+3 I Cantoni disciplinano la procedura di chiamata.29
 
-Art. 27a29
+Art. 27a30
 
 Chiamata per interventi di pubblica utilità
 
@@ -626,23 +642,51 @@ dai Cantoni, per interventi a livello cantonale, regionale o comunale.
 vento.
 4 Il Consiglio federale disciplina le condizioni e la procedura di autorizzazione per
 
-gli interventi.30
-5 I Cantoni disciplinano la procedura di chiamata.31
+gli interventi.31
+5 I Cantoni disciplinano la procedura di chiamata.32
 
-Art. 2832
+Art. 2833
 
 Controlli
 
-1 I Cantoni svolgono i controlli relativi ai militi di protezione civile.
-2 L’Ufficio federale della protezione della popolazione (UFPP) vigila:
+1 I Cantoni eseguono i controlli relativi ai militi della protezione civile. Detti con-
 
-26
+trolli sono eseguiti nel sistema di gestione del personale dell’esercito e della protezione civile.34
+2 L’UFPP vigila:35
+
 27
 28
 29
 30
 31
 32
+33
+34
+35
+
+Abrogata dal n. I della LF del 17 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
+FF 2013 1801).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
+FF 2013 1801).
+Originario cpv. 4.
+Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
+(RU 2015 187; FF 2013 1801).
+Nuovo testo giusta il n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
+Nuovo testo giusta il n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
+
+9
+
+520.1
+
+Protezione della popolazione e protezione civile
 
 a.
 
@@ -653,29 +697,9 @@ b.
 
 sulla compatibilità dei lavori di ripristino di cui all’articolo 27 capoverso 2
 lettera b che non possono essere conclusi entro tre mesi dall’evento e degli
-
-Abrogata dal n. I della LF del 17 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187; FF
-2013 1801).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
-FF 2013 1801).
-Originario cpv. 4.
-Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
-(RU 2015 187; FF 2013 1801).
-
-9
-
-520.1
-
-Protezione della popolazione e protezione civile
-
 interventi di pubblica utilità di cui all’articolo 27a capoverso 1 lettera b con
 lo scopo e i compiti della protezione civile.
+
 3 I Cantoni informano previamente l’UFPP in merito:
 
 a.
@@ -711,7 +735,7 @@ Singoli
 diramate in caso d’allarme.
 2 Chi presta aiuto nell’ambito di un intervento della protezione civile è assicurato
 
-secondo la LAM33.
+secondo la LAM36.
 Art. 30
 
 Proprietari di edifici abitativi e locatari
@@ -722,14 +746,8 @@ cuzione delle misure loro prescritte.
 2 Se viene ordinata l’occupazione dei rifugi, mettono gratuitamente a disposizione
 
 della protezione civile i posti protetti non utilizzati.
-Art. 31
 
-Uso di proprietà in tempo di pace
-
-I proprietari e i locatari sono tenuti a tollerare sui loro fondi gli impianti tecnici
-necessari alla protezione civile. L’eventuale deprezzamento è equamente risarcito.
-
-33
+36
 
 10
 
@@ -737,9 +755,15 @@ RS 833.1
 
 Protezione della popolazione e protezione civile. LF
 
-Art. 32
+Art. 31
 
 520.1
+
+Uso di proprietà in tempo di pace
+
+I proprietari e i locatari sono tenuti a tollerare sui loro fondi gli impianti tecnici
+necessari alla protezione civile. L’eventuale deprezzamento è equamente risarcito.
+Art. 32
 
 Uso di proprietà in caso di catastrofi e in situazioni d’emergenza
 o in caso di conflitto armato
@@ -748,7 +772,7 @@ In caso di catastrofi e in situazioni d’emergenza o in caso di conflitto armat
 protezione civile ha il diritto di requisire alle stesse condizioni dell’esercito.
 
 Capitolo 3: Istruzione nella protezione civile
-Art. 3334
+Art. 3337
 
 Istruzione di base
 
@@ -768,7 +792,7 @@ cui compiono i 30 anni.
 
 l’istruzione di base entro tre anni dal reclutamento. Qualora una persona disponga
 già di un’istruzione equivalente, il Cantone decide se essa deve assolvere l’istruzione di base.
-Art. 3435
+Art. 3438
 
 Istruzione dei quadri
 
@@ -779,21 +803,10 @@ e dai Cantoni per 5–12 giorni. I Cantoni si assumono i propri costi.
 2 I militi cui si prevede di affidare un’altra funzione di quadro seguono un corso per
 
 quadri di 5–12 giorni.
-Art. 3536
 
-Perfezionamento
+37
+38
 
-1 I militi con funzioni di quadro o di specialista e i militi attribuiti alla funzione di
-
-base di sorvegliante del materiale o di sorvegliante d’impianto possono essere chiamati a seguire corsi di perfezionamento della durata massima complessiva di
-12 giorni su un periodo di quattro anni.
-
-34
-35
-36
-
-Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
-(RU 2015 187; FF 2013 1801).
 Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
 (RU 2015 187; FF 2013 1801).
 Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
@@ -802,14 +815,21 @@ Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 201
 11
 
 520.1
+Art. 3539
 
 Protezione della popolazione e protezione civile
 
+Perfezionamento
+
+1 I militi con funzioni di quadro o di specialista e i militi attribuiti alla funzione di
+
+base di sorvegliante del materiale o di sorvegliante d’impianto possono essere chiamati a seguire corsi di perfezionamento della durata massima complessiva di
+12 giorni su un periodo di quattro anni.
 2 Nell’ambito del loro perfezionamento ai sensi del capoverso 1, i militi secondo
 
 l’articolo 39 capoverso 2 possono essere convocati dai Cantoni per cinque giorni al
 massimo. I Cantoni si assumono i propri costi.
-Art. 3637
+Art. 3640
 
 Corsi di ripetizione
 
@@ -818,12 +838,12 @@ Corsi di ripetizione
 zione di 2–7 giorni.
 2 I comandanti e i loro sostituti possono essere chiamati ogni anno a prestare al
 
-massimo ulteriori 19 giorni di corso.38
+massimo ulteriori 19 giorni di corso.41
 3 I militi che assumono altre funzioni di quadro o funzioni di specialista e i militi
 
 attribuiti alla funzione di base di sorvegliante del materiale o di sorvegliante
 d’impianto possono essere chiamati ogni anno a prestare al massimo ulteriori
-12 giorni di corso.39
+12 giorni di corso.42
 4 I corsi di ripetizione possono essere effettuati anche in zone limitrofe di un Paese
 
 confinante.
@@ -846,20 +866,18 @@ Convocazione al servizio d’istruzione
 articoli 33–37.
 2 L’UFPP disciplina la convocazione ai servizi d’istruzione e di perfezionamento
 
-secondo l’articolo 39 capoverso 2.40
-3 La convocazione al servizio d’istruzione è inviata ai militi almeno sei settimane
-prima dell’inizio del servizio.
-4 Il milite della protezione civile inoltra la richiesta di differimento del servizio
+secondo l’articolo 39 capoverso 2.43
 
-all’organo che lo ha convocato.
-
-37
-38
 39
 40
+41
+42
+43
 
 12
 
+Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
+(RU 2015 187; FF 2013 1801).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5891; FF 2010 5293).
 Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
@@ -871,9 +889,14 @@ Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 201
 
 Protezione della popolazione e protezione civile. LF
 
-Art. 39
-
 520.1
+
+3 La convocazione al servizio d’istruzione è inviata ai militi almeno sei settimane
+prima dell’inizio del servizio.
+4 Il milite della protezione civile inoltra la richiesta di differimento del servizio
+
+all’organo che lo ha convocato.
+Art. 39
 
 Sostegno da parte della Confederazione
 
@@ -882,7 +905,7 @@ Sostegno da parte della Confederazione
 zione unificata.
 2 Essa istruisce i comandanti e i loro sostituti nonché i quadri e determinati speciali-
 
-sti del sostegno alla condotta e della protezione dei beni culturali. 41
+sti del sostegno alla condotta e della protezione dei beni culturali. 44
 3 La Confederazione può convenire con i Cantoni l’organizzazione di corsi d’istru-
 
 zione. I costi dei corsi di competenza dei Cantoni sono a carico di questi ultimi.
@@ -916,18 +939,28 @@ rimborsati. I sussidi federali versati per l’acquisto di terreni devono essere
 per quanto il terreno sia alienato con utile.
 3 I Cantoni comunicano all’UFPP la soppressione di centri d’istruzione della prote-
 
-zione civile.42
+zione civile.45
 
-Capitolo 4: Sistemi telematici e d’allarme, materiale43
+44
+45
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+
+13
+
+520.1
+
+Protezione della popolazione e protezione civile
+
+Capitolo 4: Sistemi telematici e d’allarme, materiale46
 Art. 43
 
 Confederazione
 
 1 La Confederazione è responsabile:
-
-41
-42
-43
 
 a.
 
@@ -937,19 +970,6 @@ b.
 
 dei sistemi telematici della protezione civile;
 
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-
-13
-
-520.1
-
-Protezione della popolazione e protezione civile
-
 c.
 
 dell’equipaggiamento e del materiale degli impianti di protezione;
@@ -958,9 +978,12 @@ d.
 
 del materiale unificato della protezione civile.
 
-2 Il Consiglio federale definisce il genere e l’entità del materiale unificato.44
+1bis Il Consiglio federale definisce i costi assunti dalla Confederazione per garantire
+il funzionamento dei sistemi secondo il capoverso 1 lettera a.47
+2 Il Consiglio federale definisce il genere e l’entità del materiale unificato secondo il
 
-Art. 43a45
+capoverso 1 lettera d.48
+Art. 43a49
 
 Cantoni
 
@@ -970,7 +993,7 @@ dei militi di protezione civile.
 2 D’intesa con i Cantoni, l’UFPP elabora raccomandazioni volte a garantire l’unifor-
 
 mità del materiale d’intervento e dell’equipaggiamento personale.
-Art. 43b46
+Art. 43b50
 
 Sistema d’allarme acqua
 
@@ -982,7 +1005,35 @@ d’allarme acqua.
 2 Il Consiglio federale definisce le esigenze tecniche per i sistemi d’allarme acqua e
 
 per le installazioni edilizie necessarie
-Art. 4447
+Art. 4451
+
+46
+47
+48
+
+49
+50
+51
+
+14
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
+Introdotto dal n. I della LF del 17 giu. 2011 (RU 2011 5891; FF 2010 5293). Nuovo testo
+giusta il n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4277;
+FF 2014 5939).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+Abrogato dal n. I della LF del 17 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+
+Protezione della popolazione e protezione civile. LF
+
+520.1
 
 Capitolo 5: Costruzioni di protezione
 Sezione 1: Rifugi
@@ -992,7 +1043,7 @@ Principio
 
 Ogni abitante deve disporre di un posto protetto raggiungibile in tempo utile dalla
 sua abitazione.
-Art. 4648
+Art. 4652
 
 Obbligo di costruire
 
@@ -1000,30 +1051,6 @@ Obbligo di costruire
 
 costruisce un edificio abitativo deve realizzarvi un rifugio ed equipaggiarlo. Se non è
 tenuto a realizzare un rifugio, il proprietario deve versare un contributo sostitutivo.
-
-44
-45
-46
-47
-48
-
-14
-
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Abrogato dal n. I della LF del 17 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-
-Protezione della popolazione e protezione civile. LF
-
-520.1
-
 2 Il proprietario che costruisce un istituto o un ospedale deve realizzarvi un rifugio
 ed equipaggiarlo. Se ciò non è possibile per motivi tecnici, il proprietario deve
 versare un contributo sostitutivo.
@@ -1034,8 +1061,8 @@ immobili d’importanza nazionale ad adottare o tollerare misure edilizie destin
 proteggere tali beni.
 5 Il Consiglio federale stabilisce i requisiti minimi delle misure edilizie destinate a
 
-proteggere i beni culturali e dei rifugi per beni culturali.49
-Art. 4750
+proteggere i beni culturali e dei rifugi per beni culturali.53
+Art. 4754
 
 Gestione, contributi sostitutivi
 
@@ -1052,6 +1079,26 @@ protezione civile.
 
 zione dei rifugi, stabilisce l’importo minimo e l’importo massimo dei contributi
 sostitutivi e disciplina l’utilizzazione degli stessi.
+
+52
+53
+
+54
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dall’art. 23 della LF drl 20 giu. 2014 sulla protezione dei beni culturali in caso
+di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal 1° gen. 2015
+(RU 2014 3545; FF 2013 7709).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+
+15
+
+520.1
+
+Protezione della popolazione e protezione civile
+
 Art. 48
 
 Permessi di costruzione
@@ -1062,32 +1109,12 @@ tenti hanno deciso in merito all’obbligo di costruire un rifugio.
 2 Per garantire il rispetto delle prescrizioni in materia di costruzione dei rifugi, i
 
 Cantoni possono esigere che il proprietario della costruzione fornisca una garanzia.
-Art. 48a51
+Art. 48a55
 
 Manutenzione
 
 La manutenzione dei rifugi incombe ai proprietari.
-
-49
-
-50
-51
-
-Introdotto dall’art. 23 della LF drl 20 giu. 2014 sulla protezione dei beni culturali in caso
-di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal 1° gen. 2015
-(RU 2014 3545; FF 2013 7709).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-
-15
-
-520.1
-
-Protezione della popolazione e protezione civile
-
-Art. 4952
+Art. 4956
 
 Soppressione
 
@@ -1124,7 +1151,7 @@ Confederazione
 
 Per ottenere un’efficienza operativa uniforme, la Confederazione disciplina la
 realizzazione, l’equipaggiamento, la manutenzione, il rinnovamento e il cambiamento di utilizzazione degli impianti di protezione.
-Art. 5253
+Art. 5257
 
 Cantoni
 
@@ -1133,27 +1160,14 @@ Cantoni
 
 rinnovamento dei posti di comando, degli impianti d’apprestamento e dei centri
 sanitari protetti.
-3 Il Consiglio federale definisce le condizioni quadro per la pianificazione del fabbisogno.
-
-Art. 5354
-
-Enti ospedalieri
-
-1 Gli enti ospedalieri provvedono alla realizzazione, all’equipaggiamento, alla manu-
-
-tenzione e al rinnovamento degli ospedali protetti.
-2 Il Consiglio federale definisce le condizioni quadro per la pianificazione del fabbi-
-
-sogno e le esigenze tecniche.
-
-52
-53
-54
+55
+56
+57
 
 16
 
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5891; FF 2010 5293).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
@@ -1163,14 +1177,26 @@ Protezione della popolazione e protezione civile. LF
 
 520.1
 
-Art. 5455
+3 Il Consiglio federale definisce le condizioni quadro per la pianificazione del fabbisogno.
+
+Art. 5358
+
+Enti ospedalieri
+
+1 Gli enti ospedalieri provvedono alla realizzazione, all’equipaggiamento, alla manu-
+
+tenzione e al rinnovamento degli ospedali protetti.
+2 Il Consiglio federale definisce le condizioni quadro per la pianificazione del fabbi-
+
+sogno e le esigenze tecniche.
+Art. 5459
 Art. 55
 
 Soppressione
 
 1 Gli impianti di protezione possono essere soppressi solo previa autorizzazione
 
-dell’UFPP56.
+dell’UFPP60.
 2 Se vengono soppressi impianti di protezione che soddisfano le esigenze minime
 
 (art. 56), i sussidi federali devono essere rimborsati.
@@ -1179,7 +1205,7 @@ dell’UFPP56.
 zione di nuove strutture organizzative, i sussidi federali non devono essere rimborsati.
 4 Se vengono soppressi centri sanitari protetti od ospedali protetti, dev’essere garan-
 
-tito il numero minimo prescritto di posti letto.57
+tito il numero minimo prescritto di posti letto.61
 
 Sezione 3: Disposizioni comuni
 Art. 56
@@ -1192,24 +1218,14 @@ Art. 57
 Efficienza operativa
 
 I proprietari e i possessori devono provvedere affinché, su ordine della Confederazione, le costruzioni di protezione possano essere rese operative.
-Art. 58
 
-Esecuzione sostitutiva
+58
+59
+60
+61
 
-Se le misure prescritte non vengono adottate, l’autorità federale o cantonale competente vi provvede a spese del proprietario o del possessore.
-
-Capitolo 6:
-Distintivo internazionale e carta d’identità della protezione civile
-Art. 59
-1 Il personale e il materiale della protezione civile come pure le costruzioni di prote-
-
-zione sono contrassegnati con il distintivo internazionale della protezione civile.
-2 Con il distintivo possono inoltre essere contrassegnate:
-
-55
-56
-57
-
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
 Abrogato dal n. I della LF del 17 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 5891;
 FF 2010 5293).
 Nuova espr. giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
@@ -1222,6 +1238,26 @@ Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
 520.1
 
 Protezione della popolazione e protezione civile
+
+Art. 58
+
+Esecuzione sostitutiva
+
+Se le misure prescritte non vengono adottate, l’autorità federale o cantonale competente vi provvede a spese del proprietario o del possessore.
+Art. 58a62
+
+Delega di competenze legislative
+
+Nell’ambito delle costruzioni di protezione, il Consiglio federale può delegare
+all’UFPP competenze legislative per disciplinare pertinenti aspetti tecnici.
+
+Capitolo 6:
+Distintivo internazionale e carta d’identità della protezione civile
+Art. 59
+1 Il personale e il materiale della protezione civile come pure le costruzioni di prote-
+
+zione sono contrassegnati con il distintivo internazionale della protezione civile.
+2 Con il distintivo possono inoltre essere contrassegnate:
 
 a.
 
@@ -1236,7 +1272,7 @@ nello svolgimento della loro attività amministrativa, persone di uffici federal
 protezione civile.
 4 Il distintivo e la carta d’identità sono conformi ai modelli che figurano nel Proto-
 
-collo aggiuntivo dell’8 giugno 197758 alle Convenzioni di Ginevra del 12 agosto
+collo aggiuntivo dell’8 giugno 197763 alle Convenzioni di Ginevra del 12 agosto
 1949 sulla protezione delle vittime di conflitti armati internazionali (Protocollo I).
 
 Capitolo 7: Responsabilità per danni
@@ -1253,6 +1289,19 @@ parte lesa o di terzi.
 2 La Confederazione, i Cantoni e i Comuni rispondono solidalmente dei danni che
 
 devono risarcire. Il Consiglio federale disciplina la ripartizione dei costi tra le autorità tenute al risarcimento.
+62
+63
+
+18
+
+Introdotto dal n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
+RS 0.518.521
+
+Protezione della popolazione e protezione civile. LF
+
+520.1
+
 3 Le persone danneggiate non possono far valere alcun diritto nei confronti del
 
 personale insegnante o dei militi colpevoli.
@@ -1268,31 +1317,17 @@ presente capitolo relative alla responsabilità per danni non sono applicabili.
 queste ultime prevalgono sulla presente legge.
 Art. 61
 
-Regresso e indennizzo59
+Regresso e indennizzo64
 
 1 La Confederazione, i Cantoni e i Comuni che hanno risarcito il danno hanno diritto
-
 di regresso contro il personale insegnante o i militi della protezione civile che hanno
 causato il danno intenzionalmente o per negligenza grave.
 2 Chi chiede un intervento di pubblica utilità a livello nazionale deve indennizzare la
 
 Confederazione, i Cantoni e i Comuni per le prestazioni fornite a terzi in caso di
-58
-59
-
-18
-
-RS 0.518.521
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-
-Protezione della popolazione e protezione civile. LF
-
-520.1
-
 sinistro e non può far valer pretese di risarcimento nei confronti di tali enti per i
 danni che gli sono stati direttamente arrecati. Sono fatte salve le pretese risultanti da
-danni causati intenzionalmente o per negligenza grave.60
+danni causati intenzionalmente o per negligenza grave.65
 Art. 62
 
 Responsabilità per danni nei confronti della Confederazione,
@@ -1318,7 +1353,23 @@ Determinazione del risarcimento
 1 L’ammontare del risarcimento è stabilito, per analogia, in base agli articoli 42, 43
 
 capoverso 1, 44 capoverso 1, 45 a 47, 49, 50 capoverso 1 e 51 a 53 del Codice delle
-obbligazioni61.
+obbligazioni66.
+64
+65
+66
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+RS 220
+
+19
+
+520.1
+
+Protezione della popolazione e protezione civile
+
 2 In caso di responsabilità da parte del personale insegnante o di militi della prote-
 
 zione civile è inoltre tenuto debitamente conto del loro comportamento in servizio,
@@ -1343,19 +1394,6 @@ Prescrizione
 1 Il diritto al risarcimento nei confronti della Confederazione, dei Cantoni e dei
 
 Comuni secondo gli articoli 60 e 64 si prescrive in un anno dal giorno in cui il
-60
-61
-
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-RS 220
-
-19
-
-520.1
-
-Protezione della popolazione e protezione civile
-
 danneggiato ha avuto conoscenza del danno, e in ogni caso in cinque anni dal giorno
 in cui si è verificato il danno.
 2 Il diritto di regresso della Confederazione, dei Cantoni e dei Comuni secondo
@@ -1366,20 +1404,36 @@ dal giorno in cui si è verificato il danno.
 3 Se il diritto al risarcimento o il diritto di regresso risulta da un reato per il quale il
 
 diritto penale prevede un termine di prescrizione più lungo, è applicabile quest’ultimo.
-4 Gli articoli 135 a 142 del Codice delle obbligazioni62 sono applicabili per analogia
+4 Gli articoli 135 a 142 del Codice delle obbligazioni67 sono applicabili per analogia
 
 alla prescrizione e alla sua interruzione. È considerata azione anche la richiesta di
 risarcimento inviata per scritto alla Confederazione, ai Cantoni e ai Comuni.
 
 Capitolo 8: Protezione giuridica e procedimento
-Sezione 1: Pretese non pecuniarie63
-Art. 6664
+Sezione 1: Pretese non pecuniarie68
+Art. 6669
 
 Apprezzamento dell’idoneità al servizio di protezione civile
 
 1 Contro le decisioni della Commissione per la visita sanitaria di reclutamento e
 
 delle altre commissioni per la visita sanitaria in merito all’apprezzamento
+67
+68
+69
+
+20
+
+RS 220
+Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+
+Protezione della popolazione e protezione civile. LF
+
+520.1
+
 dell’idoneità al servizio di protezione civile è ammesso il ricorso presso un’altra
 Commissione per la visita sanitaria. Quest’ultima decide definitivamente.
 2 Hanno il diritto di ricorrere:
@@ -1404,49 +1458,54 @@ i medici del Servizio medico militare.
 
 3 La procedura di ricorso è retta dalle disposizioni della legge federale del 20 dicem-
 
-bre 196865 sulla procedura amministrativa.
-
-62
-63
-64
-65
-
-20
-
-RS 220
-Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6015; FF 2009 5137).
-Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6015; FF 2009 5137).
-RS 172.021
-
-Protezione della popolazione e protezione civile. LF
-
-Art. 66a66
-
-520.1
+bre 196870 sulla procedura amministrativa.
+Art. 66a71
 
 Attribuzione a una funzione
 
 Chi non accetta l’attribuzione a una funzione nella protezione civile può interporre
 ricorso al Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS).
-Art. 66b67
+Art. 66b72
 
 Ricorsi contro le decisioni cantonali di ultima istanza
 
-1 Nelle controversie di natura non pecuniaria, le decisioni cantonali di ultima istanza
+1 Nelle controversie di natura non pecuniaria, eccettuato l’ambito delle chiamate in
 
-sono impugnabili con ricorso al Tribunale amministrativo federale.
+servizio, le decisioni delle autorità cantonali di ultima istanza sono impugnabili con
+ricorso al Tribunale amministrativo federale.73
 2 Il DDPS può impugnare le decisioni cantonali di ultima istanza con ricorso al Tri-
 
 bunale amministrativo federale. Su richiesta, le autorità cantonali di ultima istanza
 notificano senza indugio e gratuitamente al DDPS le loro decisioni.
 
-Sezione 2: Pretese pecuniarie68
+70
+71
+
+72
+
+73
+
+RS 172.021
+Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010 (RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010 (RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
+(RU 2015 187; FF 2013 1801).
+Nuovo testo giusta il n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
+
+21
+
+520.1
+
+Protezione della popolazione e protezione civile
+
+Sezione 2: Pretese pecuniarie74
 Art. 67
 
-Competenze e ricorso69
+Competenze e ricorso75
 
 1 I Cantoni designano le autorità chiamate a decidere, a livello cantonale e comunale, sulle pretese di risarcimento e sulle azioni di regresso per danni occorsi durante i
 servizi di protezione civile cantonali e comunali. Contro la decisione di queste
@@ -1457,36 +1516,9 @@ danni occorsi durante i servizi di protezione civile organizzati o svolti dalla 
 3 L’UFPP decide sulle pretese di natura pecuniaria della Confederazione o nei con-
 
 fronti di essa quando sono fondate sulla presente legge e non concernono la responsabilità per danni.
-4 ...70
+4 ...76
 
-66
-
-67
-
-68
-69
-70
-
-Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010 (RU 2010 6015; FF 2009 5137).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010 (RU 2010 6015; FF 2009 5137).
-Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015
-(RU 2015 187; FF 2013 1801).
-Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6015; FF 2009 5137).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Abrogato dal n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-21
-
-520.1
-
-Protezione della popolazione e protezione civile
-
-Art. 67a71
+Art. 67a77
 
 Opposizione
 
@@ -1500,7 +1532,7 @@ la decisione di cui al capoverso 1 può essere fatta opposizione entro
 30 giorni dalla notificazione.
 
 Capitolo 9: Disposizioni penali
-Art. 6872
+Art. 6878
 
 Infrazioni alla legge
 
@@ -1509,10 +1541,33 @@ Infrazioni alla legge
 intenzionalmente:
 a.
 
+74
+75
+76
+77
+78
+
+22
+
 in qualità di persona tenuta a prestare servizio di protezione civile si rifiuta
 di dar seguito a una convocazione o alla chiamata, si allontana dal servizio
 senza esserne autorizzato, non rientra dopo un’assenza autorizzata, abusa di
 un congedo o si sottrae in altro modo all’obbligo di prestare servizio;
+
+Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Abrogato dal n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+
+Protezione della popolazione e protezione civile. LF
+
+520.1
 
 b.
 
@@ -1553,24 +1608,9 @@ ha agito per negligenza.
 
 può rinunciare a sporgere denuncia penale o ad avviare un procedimento penale; può
 ammonire l’interessato.
-
-71
-72
-
-22
-
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-
-Protezione della popolazione e protezione civile. LF
-
-520.1
-
 6 Sono fatti salvi il perseguimento penale e l’azione civile in virtù di altre leggi.
 
-Art. 6973
+Art. 6979
 
 Infrazioni alle prescrizioni esecutive
 
@@ -1591,7 +1631,21 @@ Perseguimento penale
 1 Il perseguimento e il giudizio degli atti per cui la presente legge commina una pena
 
 spettano ai Cantoni.
-2 ...74
+2 ...80
+
+79
+80
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Abrogato dal n. I della LF del 17 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+
+23
+
+520.1
+
+Protezione della popolazione e protezione civile
 
 Titolo quarto: Disposizioni comuni
 Capitolo 1: Finanziamento
@@ -1631,28 +1685,14 @@ h.
 
 dagli interventi in caso di conflitto armato.
 
-2 Essa si assume i costi supplementari riconosciuti per la realizzazione, l’equipaggiamento, il rinnovamento e il cambiamento di utilizzazione degli impianti di prote-
+2 Essa si assume i costi supplementari riconosciuti per la realizzazione, l’equipag-
 
-73
-74
-
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Abrogato dal n. I della LF del 17 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-
-23
-
-520.1
-
-Protezione della popolazione e protezione civile
-
-zione nonché, in caso di soppressione degli stessi, per lo smantellamento necessario
+giamento, il rinnovamento e il cambiamento di utilizzazione degli impianti di protezione nonché, in caso di soppressione degli stessi, per lo smantellamento necessario
 delle installazioni tecniche di protezione. Se a seguito della soppressione di un centro sanitario protetto o di un ospedale protetto non è più raggiunto il numero minimo
-prescritto di posti letto, la Confederazione non si assume tali costi.75
+prescritto di posti letto, la Confederazione non si assume tali costi.81
 2bis Essa si assume i costi supplementari riconosciuti per la realizzazione e il rinnovamento di rifugi per beni culturali destinati agli archivi cantonali e alle collezioni
 d’importanza nazionale e i costi per l’equipaggiamento dei rifugi per beni culturali
-degli archivi cantonali.76
+degli archivi cantonali.82
 3 Essa versa un contributo forfettario annuale per la manutenzione degli impianti di
 
 protezione al fine di garantirne l’efficienza operativa in caso di conflitto armato.
@@ -1660,6 +1700,11 @@ protezione al fine di garantirne l’efficienza operativa in caso di conflitto a
 
 o private nel campo della protezione civile.
 5 La Confederazione non si assume:
+
+81
+82
+
+24
 
 a.
 
@@ -1674,15 +1719,25 @@ c.
 
 i costi per la manutenzione ordinaria degli impianti di protezione.
 
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+
+Protezione della popolazione e protezione civile. LF
+
+520.1
+
 Capitolo 2: Trattamento di dati personali
-Art. 7277
+Art. 7283
 
 Trattamento di dati
 
-1 Per svolgere i compiti ad esso assegnati dalla presente legge, l’UFPP tratta i dati
+1 Per svolgere i suoi compiti nel quadro del reclutamento (art. 16) e dei controlli
 
-personali riguardanti i militi della protezione civile nel sistema informatico centralizzato della protezione civile.78 Al riguardo può trattare i seguenti dati personali
-degni di particolare protezione e profili della personalità:
+(art. 28), l’UFPP tratta i dati personali riguardanti i militi della protezione civile nel
+Sistema di gestione del personale dell’esercito e della protezione civile.84 Al riguardo può trattare i seguenti dati personali degni di particolare protezione e profili della
+personalità:
 a.
 
 dati concernenti la salute;
@@ -1698,89 +1753,49 @@ ai corsi in un apposito sistema di gestione. Al riguardo può trattare i seguent
 personali degni di particolare protezione e profili della personalità:
 
 a.
-75
-76
-77
-78
-
-24
 
 dati concernenti la salute;
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione
-militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
-
-Protezione della popolazione e protezione civile. LF
 
 b.
 
-520.1
+profili della personalità per la valutazione del potenziale per funzioni di quadro o di specialista.85
 
-profili della personalità per la valutazione del potenziale per funzioni di quadro o di specialista.79
-
-1ter Per vigilare sul rispetto dei limiti temporali massimi di cui agli articoli 25a, 27
-
-capoverso 2bis, 27a capoverso 2 e 33–36, esso tratta i dati concernenti gli interventi
-dei militi della protezione civile nel Sistema di gestione del personale dell’esercito.80
+1ter …86
 2 I Cantoni possono trattare i dati riguardanti i militi della protezione civile se ciò è
 
 necessario per l’adempimento dei loro compiti secondo la presente legge. In particolare essi possono trattare i dati sanitari riguardanti i militi della protezione civile
 necessari per l’apprezzamento dell’idoneità a prestare servizio.
-3 I dati di cui al capoverso 2 devono essere distrutti al più tardi un anno dopo il pro-
+3 I dati di cui al capoverso 2 devono essere distrutti al più tardi cinque anni dopo il
 
-scioglimento dall’obbligo di prestare servizio di protezione civile.81
-4 L’UFPP ha accesso mediante procedura di richiamo ai dati del Sistema di gestione
-
-del personale dell’esercito riguardanti i militi della protezione civile.
+proscioglimento dall’obbligo di prestare servizio di protezione civile.87
+4 …88
 5 L’UFPP e i Cantoni sono autorizzati a utilizzare sistematicamente il numero di
 
-assicurato AVS per eseguire i controlli.82
-Art. 73
-
-Comunicazione di dati
-
-1 Gli organi cantonali addetti ai controlli trasmettono all’UFPP i dati relativi ai militi
-
-della protezione civile, per quanto questi siano necessari all’adempimento dei compiti secondo la presente legge.
-2 Essi comunicano inoltre i dati all’assicurazione militare83, il quale li utilizza nello
-svolgimento dei suoi compiti secondo la LAM84.
-2bis L’UFPP può mettere a disposizione degli organi cantonali responsabili dell’istruzione le valutazioni del potenziale per funzioni di quadro o di specialista dei partecipanti ai servizi d’istruzione della Confederazione.85
-3 L’UFPP può comunicare o rendere accessibili mediante procedura di richiamo i
-
-dati del sistema informatico centralizzato della protezione civile agli organi federali
-competenti nonché agli organi cantonali responsabili della protezione civile.86
-
-79
-80
-81
-82
+assicurato AVS per eseguire i controlli.89
 83
-
 84
 85
 86
 
+87
+88
+89
+
+Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2008 sui sistemi d’informazione
+militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
+Nuovo testo giusta il n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
 FF 2010 5293).
-Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
-FF 2013 1801).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. I della LF del 27 set. 2013 (RU 2015 187; FF 2013 1801). Abrogato dal
+n. 7 dell’all. alla LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4277;
+FF 2014 5939).
+Nuovo testo giusta il n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
+Abrogato dal n. 7 dell’all. alla LF del 18 mar. 2016, con effetto dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
 FF 2010 5293).
-Nuova espr. giusta in n. II cpv. 1 lett. c della LF del 18 mar. 2005 sul trasferimento della
-gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881;
-FF 2004 2493).
-RS 833.1
-Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
-FF 2010 5293).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5891; FF 2010 5293).
 
 25
 
@@ -1788,7 +1803,25 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 201
 
 Protezione della popolazione e protezione civile
 
-Capitolo 3:87 Prestazioni commerciali
+Art. 73
+
+Comunicazione di dati
+
+1 Gli organi cantonali addetti ai controlli trasmettono all’UFPP i dati relativi ai militi
+
+della protezione civile, per quanto questi siano necessari all’adempimento dei compiti secondo la presente legge.
+2 Essi comunicano inoltre i dati all’assicurazione militare90, il quale li utilizza nello
+
+svolgimento dei suoi compiti secondo la LAM91.
+2bis L’UFPP può mettere a disposizione degli organi cantonali responsabili dell’istru-
+
+zione le valutazioni del potenziale per funzioni di quadro o di specialista dei partecipanti ai servizi d’istruzione della Confederazione.92
+3 L’UFPP può comunicare o rendere accessibili mediante procedura di richiamo i
+
+dati del sistema informatico centralizzato della protezione civile agli organi federali
+competenti nonché agli organi cantonali responsabili della protezione civile.93
+
+Capitolo 3:94 Prestazioni commerciali
 Art. 73a
 1 L’UFPP può fornire prestazioni commerciali a terzi se tali prestazioni:
 
@@ -1809,13 +1842,39 @@ non richiedono importanti mezzi materiali e risorse di personale supplementari.
 analitica, a prezzi che coprano almeno i costi. Il Dipartimento federale della difesa,
 della protezione della popolazione e dello sport può prevedere eccezioni per determinate prestazioni, se non ne risulta alcuna concorrenza per l’economia privata.
 
-Capitolo 4:88 Disposizioni finali
+Capitolo 4:95 Disposizioni finali
 Art. 74
 
 Vigilanza
 
 Il Consiglio federale esercita la vigilanza.
+90
+
+91
+92
+93
+94
+95
+
+26
+
+Nuova espr. giusta in n. II cpv. 1 lett. c della LF del 18 mar. 2005 sul trasferimento della
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881;
+FF 2004 2493).
+RS 833.1
+Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 5891;
+FF 2010 5293).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
+Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
+(RU 2010 6015; FF 2009 5137).
+Originario Cap. 3.
+
+Protezione della popolazione e protezione civile. LF
+
 Art. 75
+
+520.1
 
 Disposizioni esecutive
 
@@ -1823,48 +1882,43 @@ Disposizioni esecutive
 2 Esso può delegare competenze legislative all’UFPP.
 3 Per il resto, l’esecuzione spetta ai Cantoni.
 
+Art. 75a96
+
+Delega di compiti d’esecuzione
+
+Per l’esecuzione della presente legge, la Confederazione può, nel quadro delle sue
+competenze, ricorrere a terzi e delegare loro compiti d’esecuzione.
 Art. 76
 
 Diritto previgente: abrogazione
 
 Le seguenti leggi federali sono abrogate:
-
-87
-88
-89
-90
-
-26
-
 1.
 
-Legge federale del 17 giugno 199489 sulla protezione civile;
+Legge federale del 17 giugno 199497 sulla protezione civile;
 
 2.
 
-Legge federale del 4 ottobre 196390 sull’edilizia di protezione civile.
-
-Introdotto dal n. 4 dell’all. alla LF del 19 mar. 2010, in vigore dal 1° gen. 2011
-(RU 2010 6015; FF 2009 5137).
-Originario Cap. 3.
-[RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14]
-[RU 1964 486, 1978 50 n. II, 1980 1786, 1985 1649 n. II, 1994 2667]
-
-Protezione della popolazione e protezione civile. LF
+Legge federale del 4 ottobre 196398 sull’edilizia di protezione civile.
 
 Art. 77
-
-520.1
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200491
+Data dell’entrata in vigore: 1° gennaio 200499
 
-91
+96
+97
+98
+99
 
+Introdotto dal n. 7 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4277; FF 2014 5939).
+[RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14]
+[RU 1964 486, 1978 50 n. II, 1980 1786, 1985 1649 n. II, 1994 2667]
 DCF del 30 ott. 2003.
 
 27
