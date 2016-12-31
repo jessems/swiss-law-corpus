@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51988/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51997/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni
 (LEG)
-del 27 agosto 2009 (stato 1 gennaio 2016)
+del 27 agosto 2009 (stato 1 gennaio 2017)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale 2); visto il messaggio del Governo del
@@ -89,7 +89,9 @@ Il Governo designa gli uffici competenti per l'esecuzione di lavoro di pubblica 
 Art. 5
 Pene pecuniarie e multe
 1
-Le pene pecuniarie e le multe spettano alla cassa delle autorità giudiziarie o ammi nistrative di prima istanza, a cui compete pure la riscossione, a meno che non venga no destinate a un uso particolare.
+Le pene pecuniarie e le multe spettano alla cassa delle autorità giudiziarie o ammi nistrative di prima istanza, a meno che non vengano destinate a un uso particolare.
+Alle autorità amministrative compete la riscossione delle pene pecuniarie e delle
+multe da esse inflitte. *
 
 1)
 2)
@@ -205,7 +207,7 @@ I penitenziari cantonali, nonché le altre istituzioni servono all'esecuzione:
 a)
 di pene e misure privative della libertà;
 b)
-della detenzione preventiva, di sicurezza e in vista d'estradizione;
+della carcerazione preventiva, di sicurezza e in vista d'estradizione;
 c) * di pene detentive in regime di semiprigionia, sotto forma di esecuzione per
 giorni e di lavoro in esternato;
 d)
@@ -215,7 +217,7 @@ di misure protettive applicate e pene inflitte a minori;
 f)
 di pene e misure che per motivi di sicurezza, disciplinari o di spazio non possono temporaneamente essere eseguite altrove;
 g)
-della detenzione di persone che vengono trasferite;
+della carcerazione di persone che vengono trasferite;
 h)
 del fermo di polizia;
 i) * del ricovero a scopo di assistenza.
@@ -254,12 +256,12 @@ Principio
 1
 Non vi è alcun diritto al collocamento in una determinata istituzione d'esecuzione.
 Art. 17
-Idoneità alla detenzione
+Idoneità alla carcerazione
 1
-In caso di inidoneità alla detenzione l'esecuzione viene sospesa.
+In caso di inidoneità alla carcerazione l'esecuzione viene sospesa.
 2
-In merito all'idoneità decide l'Ufficio. L'inidoneità alla detenzione può essere attestata soltanto tramite un certificato medico. Se questo manca rispettivamente se sussistono dubbi sull'idoneità alla detenzione, essa sarà verificata dal medico o dallo
-psichiatra dell'istituzione d'esecuzione. *
+In merito all'idoneità decide l'Ufficio. L'inidoneità alla carcerazione può essere attestata soltanto tramite un certificato medico. Se questo manca rispettivamente se
+sussistono dubbi sull'idoneità alla carcerazione, essa sarà verificata dal medico o dallo psichiatra dell'istituzione d'esecuzione. *
 3
 L'Ufficio può in ogni caso disporre una visita speciale. La stessa competenza spetta
 alla procura pubblica per quanto riguarda le persone in carcere preventivo. *
@@ -592,7 +594,7 @@ Se ciò non è possibile o se gli oggetti sono adatti unicamente a un uso illega
 vengono venduti a favore di un fondo a sostegno di detenuti o ex detenuti oppure
 vengono distrutti, se la vendita non è possibile.
 Art. 40
-Restrizioni per particolari tipi di detenzione
+Restrizioni per particolari tipi di carcerazione
 1
 In caso di esecuzione in regime aperto, di semiprigionia e di lavoro in esternato, le
 sanzioni disciplinari conformemente all'articolo 38 lettere c, d ed e possono essere
@@ -601,7 +603,7 @@ comminate per al massimo un mese.
 In caso di semiprigionia e di lavoro in esternato, la sospensione delle uscite o dei
 congedi può essere comminata per al massimo un mese.
 3
-Per la detenzione amministrativa in materia di diritto degli stranieri valgono le relative disposizioni della legislazione d'applicazione cantonale.
+Per la carcerazione amministrativa in materia di diritto degli stranieri valgono le re lative disposizioni della legislazione d'applicazione cantonale.
 Art. 41
 Trasferimento cautelativo
 1
@@ -628,8 +630,8 @@ Se l'infrazione è indirizzata contro il direttore decide l'Ufficio competente.
 Le sanzioni disciplinari devono di regola essere eseguite nell'istituzione d'esecuzione la cui direzione le ha disposte.
 4
 Le sanzioni disciplinari disposte a carico di un collocato di un'altra istituzione
-d'esecuzione o durante la detenzione preventiva vengono eseguite a seconda delle
-possibilità e su richiesta.
+d'esecuzione o durante la carcerazione vengono eseguite a seconda delle possibilità e
+su richiesta.
 3
 
 Art. 43
@@ -785,6 +787,7 @@ Decisione
 07.12.2011
 18.11.2014
 18.11.2014
+02.02.2016
 
 Entrata in vigore
 01.01.2010
@@ -801,6 +804,7 @@ Entrata in vigore
 01.01.2013
 01.01.2016
 01.01.2016
+01.01.2017
 
 Elemento
 atto normativo
@@ -817,6 +821,7 @@ Art. 13 cpv. 1, i)
 Art. 17 cpv. 4
 Art. 7 cpv. 1
 Art. 7 cpv. 2
+Art. 5 cpv. 1
 
 Cambiamento
 prima versione
@@ -833,6 +838,7 @@ modifica
 modifica
 modifica
 abrogazione
+modifica
 
 Rimando AGS
 2010, 2403
@@ -845,6 +851,7 @@ Rimando AGS
 2010, 2403
 2014-031
 2014-031
+2016-001
 
 17
 
@@ -853,6 +860,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 5 cpv. 1
 Art. 5 cpv. 3
 Art. 5 cpv. 4
 Art. 7
@@ -871,6 +879,7 @@ Art. 20 cpv. 2
 
 Decisione
 27.08.2009
+02.02.2016
 16.06.2010
 16.06.2010
 16.06.2010
@@ -887,6 +896,7 @@ Decisione
 
 Entrata in vigore
 01.01.2010
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
@@ -904,6 +914,7 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+modifica
 introduzione
 revisione totale
 modifica
@@ -918,6 +929,7 @@ revisione totale
 modifica
 
 Rimando AGS
+2016-001
 2010, 2403
 2010, 2403
 2010, 2403

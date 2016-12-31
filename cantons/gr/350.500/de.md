@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51988/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 350.500
 
 Gesetz über den Justizvollzug im Kanton Graubünden
-(Justizvollzugsgesetz; JVG)
-Vom 27. August 2009 (Stand 1. Januar 2016)
+(Justizvollzugsgesetz, JVG)
+Vom 27. August 2009 (Stand 1. Januar 2017)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -24,8 +24,7 @@ beschliesst:
 Art. 1
 Geltungsbereich
 1
-Dieses Gesetz regelt den Vollzug strafrechtlicher Sanktionen sowie die Bewährungshilfe und die soziale Betreuung. Sofern keine besonderen Bestimmungen
-bestehen, ist das Gesetz ferner auf die in Artikel 13 erwähnten Formen des Freiheitsentzugs anwendbar.
+Dieses Gesetz regelt den Vollzug strafrechtlicher Sanktionen sowie die Bewäh rungshilfe und die soziale Betreuung. Sofern keine besonderen Bestimmungen bestehen, ist das Gesetz ferner auf die in Artikel 13 erwähnten Formen des Freiheitsentzugs anwendbar.
 2
 Die von der Ostschweizerischen Strafvollzugskommission beschlossenen und als
 verbindlich erklärten Richtlinien gelten in Ergänzung zum vorliegenden Gesetz als
@@ -34,8 +33,7 @@ Art. 2
 Vollzugsziel
 1
 Ziel des Vollzugs strafrechtlicher Sanktionen ist die Vermeidung von Rückfällen.
-Die Verurteilten werden soweit als möglich darin gefördert, ihre Fähigkeit zur
-Führung eines straffreien Lebens zu verbessern.
+Die Verurteilten werden soweit als möglich darin gefördert, ihre Fähigkeit zur Führung eines straffreien Lebens zu verbessern.
 2
 Der Vollzug freiheitsentziehender Sanktionen ist auf die schrittweise Rückkehr in
 die Lebensumstände in Freiheit ausgerichtet. Die verurteilte Person hat aktiv daran
@@ -62,8 +60,8 @@ Verordnung
 1
 Die Regierung regelt das Nähere insbesondere über:
 a)
-die Verfahren zur Vorbereitung, Durchführung und Beendigung der
-gemeinnützigen Arbeit, der Freiheitsstrafen und Massnahmen sowie des vorzeitigen Straf- und Massnahmenantritts;
+die Verfahren zur Vorbereitung, Durchführung und Beendigung der gemeinnützigen Arbeit, der Freiheitsstrafen und Massnahmen sowie des vorzeitigen
+Straf- und Massnahmenantritts;
 b)
 den Vollzug freiheitsentziehender Sanktionen in staatlichen Einrichtungen,
 insbesondere die Rechte und Pflichten der Verurteilten im Anstaltsalltag sowie
@@ -91,7 +89,8 @@ Art. 5
 Geldstrafen und Bussen
 1
 Geldstrafen und Bussen fallen, unter Vorbehalt besonderer Zweckbestimmungen,
-in die Kasse der in erster Instanz zuständigen Gerichtsbehörden oder Verwaltungsinstanzen, denen auch der Einzug obliegt.
+in die Kasse der in erster Instanz zuständigen Gerichtsbehörden oder Verwaltungsinstanzen. Den Verwaltungsinstanzen obliegt der Einzug der von ihnen ausgefällten
+Geldstrafen und Bussen. *
 
 1)
 2)
@@ -447,7 +446,8 @@ Art. 30
 Es sind alle Vorkehrungen zu treffen, damit Zwangsmedikationen vermieden werden können. Den betroffenen Personen ist so weit Entscheidfreiheit zu belassen, als
 es mit ihrer eigenen und der öffentlichen Sicherheit vereinbar ist.
 3
-Es ist die jeweils mildeste Zwangsmassnahme zu wählen. Sie darf nur so lange andauern, als die sie rechtfertigenden Voraussetzungen gegeben sind.
+Es ist die jeweils mildeste Zwangsmassnahme zu wählen. Sie darf nur so lange
+andauern, als die sie rechtfertigenden Voraussetzungen gegeben sind.
 Art. 31
 4. Aufklärung
 1
@@ -708,7 +708,8 @@ Art. 48
 Berufung
 1
 Gegen Vollzugsverfügungen oder Beschwerdeentscheide des Departements können
-die Betroffenen und die Staatsanwaltschaft beim Kantonsgericht strafrechtliche Berufung einlegen.
+die Betroffenen und die Staatsanwaltschaft beim Kantonsgericht strafrechtliche
+Berufung einlegen.
 
 7. Schlussbestimmungen
 Art. 49
@@ -719,8 +720,7 @@ Art. 50
 Übergangsrecht
 1
 Bis zum Inkrafttreten der Schweizerischen Strafprozessordnung vom 5. Oktober
-2007 verfügt der örtlich zuständige Kreispräsident die Umwandlung von Bussen
-gemäss Artikel 5 Absatz 3 dieses Gesetzes.
+2007 verfügt der örtlich zuständige Kreispräsident die Umwandlung von Bussen gemäss Artikel 5 Absatz 3 dieses Gesetzes.
 2
 Bis zum Inkrafttreten der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Kanton und Gemeinden (Bündner NFA) gehen die Kosten des
 Vollzugs von Massnahmen im Sinn von Artikel 7 dieses Gesetzes zu Lasten der
@@ -783,6 +783,7 @@ Beschluss
 07.12.2011
 18.11.2014
 18.11.2014
+02.02.2016
 
 Inkrafttreten
 01.01.2010
@@ -799,6 +800,7 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 Erlass
@@ -815,6 +817,7 @@ Art. 13 Abs. 1, i)
 Art. 17 Abs. 4
 Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 5 Abs. 1
 
 Änderung
 Erstfassung
@@ -831,6 +834,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 AGS Fundstelle
 2010, 2403
@@ -843,6 +847,7 @@ AGS Fundstelle
 2010, 2403
 2014-031
 2014-031
+2016-001
 
 17
 
@@ -851,6 +856,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 5 Abs. 4
 Art. 7
@@ -869,6 +875,7 @@ Art. 20 Abs. 2
 
 Beschluss
 27.08.2009
+02.02.2016
 16.06.2010
 16.06.2010
 16.06.2010
@@ -885,6 +892,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2010
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
@@ -902,6 +910,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -916,6 +925,7 @@ totalrevidiert
 geändert
 
 AGS Fundstelle
+2016-001
 2010, 2403
 2010, 2403
 2010, 2403
