@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.371"
 title: "Verordnung über die Organisation des Jugendheims Aarburg"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.371/versions/1626/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.371/versions/2321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/345"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation des Jugendheims Aarburg
 
-Vom 21.01.2004 (Stand 01.01.2013)
+Vom 21.01.2004 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -124,7 +124,7 @@ beschliesst:
 - d) \* die Prüfung der Budgets und der Jahresberichte;
 - e) die Behandlung der Beschwerden von Eingewiesenen.
 
-<sup>3</sup> Die fachliche Aufsicht über den Schulunterricht erfolgt durch das Inspektorat gemäss Schulgesetzgebung[^6].
+<sup>3</sup> Die fachliche Aufsicht über den Schulunterricht erfolgt durch die Schulaufsicht gemäss Schulgesetz vom 17. März 1981[^6]. \*
 
 # 4. Kosten
 
@@ -274,6 +274,7 @@ Pfirter
 | 30.05.2012 | 01.01.2013 | § 4 Abs. 1, lit. e) | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 7 Abs. 2 | geändert | 2012/6-07 |
 | 30.05.2012 | 01.01.2013 | § 12 Abs. 2<sup>bis</sup> | geändert | 2012/6-07 |
+| 26.10.2016 | 01.01.2017 | § 10 Abs. 3 | geändert | 2016/7-27 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -311,6 +312,7 @@ Pfirter
 | § 10 Abs. 2, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 10 Abs. 2, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 10 Abs. 2, lit. d) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
+| § 10 Abs. 3 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-27 |
 | § 11 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 353 |
 | § 12 Abs. 2<sup>bis</sup> | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 214 |
 | § 12 Abs. 2<sup>bis</sup> | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
@@ -337,7 +339,7 @@ Pfirter
 [^3]: Personal- und Lohnverordnung (PLV) vom 25. September 2000 (SAR 165.111)
 [^4]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0)
 [^5]: Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 (SAR 165.100)
-[^6]: Schulgesetz vom 17. März 1981 (SAR 401.100)
+[^6]: SAR 401.100
 [^7]: SAR 271.200
 [^8]: AGS Bd. 4 S. 777; 2001 S. 101 (SAR 253.370)
 [^9]: AGS Bd. 4 S. 777; 2001 S. 101 (SAR 253.370)
