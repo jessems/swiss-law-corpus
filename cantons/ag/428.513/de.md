@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2095/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die integrative Schulung von Kindern und Jugendlichen mit Be
 
 (V Sonderschulung)
 
-Vom 08.11.2006 (Stand 01.08.2015)
+Vom 08.11.2006 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -83,7 +83,7 @@ beschliesst:
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat beigezogen werden. \*
+<sup>5</sup> Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. \*
 
 <sup>6</sup> Der Förderunterricht wird von Fachpersonen erteilt, die über eine entsprechende Ausbildung verfügen. \*
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>3<sup>bis</sup></sup> Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat beigezogen werden. \*
+<sup>3<sup>bis</sup></sup> Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. \*
 
 <sup>4</sup> Bezüglich Durchführung des Sprachheilunterrichts und Transportkosten sind die §§ 31 und 36 anwendbar.
 
@@ -366,7 +366,9 @@ beschliesst:
 - d) auf der Oberstufe ein Kind oder eine Gruppe von zwei Kindern mindestens drei Stunden und eine Gruppe von drei Kindern mindestens vier Stunden täglich fünf Mal pro Woche strukturierten Unterricht erhalten,
 - e) \* die unterrichtende Person sich über ausreichende heilpädagogische oder sozialpädagogische Fähigkeiten entsprechend der Art der Behinderung der von ihr unterrichteten Kinder ausweisen kann.
 
-<sup>2</sup> Planung, Umsetzung und Zielerreichung des Unterrichts werden vom Inspektorat mindestens einmal jährlich überprüft. Erweist sich der Unterricht als ungenügend, beantragt die zuständige Inspektorin oder der zuständige Inspektor der Schulpflege die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule.
+<sup>2</sup> Planung, Umsetzung und Zielerreichung des Unterrichts werden von einer durch das Departement Bildung, Kultur und Sport beauftragten Person regelmässig überprüft. Erweist sich der Unterricht als ungenügend, beantragt es der Schulpflege die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule. \*
+
+<sup>3</sup> Das Departement Bildung, Kultur und Sport und die Schulpflege können von den Eltern die Unterzeichnung einer schriftlichen Vereinbarung verlangen, worin die einzelnen Modalitäten der privaten Schulung festgelegt sind. \*
 
 # 6. … \*
 
@@ -498,6 +500,10 @@ Dr. Grünenfelder
 | 27.06.2012 | 01.08.2013 | § 42 | aufgehoben | 2012/7-16 |
 | 27.06.2012 | 01.08.2013 | § 43 | aufgehoben | 2012/7-16 |
 | 21.01.2015 | 01.08.2015 | § 33 Abs. 2 | geändert | 2015/2-03 |
+| 26.10.2016 | 01.01.2017 | § 5 Abs. 5 | geändert | 2016/7-32 |
+| 26.10.2016 | 01.01.2017 | § 6 Abs. 3<sup>bis</sup> | geändert | 2016/7-32 |
+| 26.10.2016 | 01.01.2017 | § 37 Abs. 2 | geändert | 2016/7-32 |
+| 26.10.2016 | 01.01.2017 | § 37 Abs. 3 | eingefügt | 2016/7-32 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -525,6 +531,7 @@ Dr. Grünenfelder
 | § 5 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 5 Abs. 5 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 5 Abs. 5 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 5 Abs. 5 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-32 |
 | § 5 Abs. 6 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 6 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 6 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
@@ -532,6 +539,7 @@ Dr. Grünenfelder
 | § 6 Abs. 3<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 6 Abs. 3<sup>bis</sup> | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 6 Abs. 3<sup>bis</sup> | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 6 Abs. 3<sup>bis</sup> | 26.10.2016 | 01.01.2017 | geändert | 2016/7-32 |
 | § 7 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 7 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 8 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
@@ -579,6 +587,8 @@ Dr. Grünenfelder
 | § 36 Abs. 1<sup>bis</sup> | 27.06.2012 | 01.01.2013 | geändert | 2012/7-16 |
 | § 37 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 37 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 37 Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-32 |
+| § 37 Abs. 3 | 26.10.2016 | 01.01.2017 | eingefügt | 2016/7-32 |
 | Titel 6. | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
 | § 38 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
 | § 38 Abs. 2, lit. c) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
