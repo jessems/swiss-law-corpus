@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/40966/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/40969/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar la lescha federala
 davart il traffic sin via (ORtLItLTV)
-dals 08-12-2008 (versiun dals 01-01-2015)
+dals 08-12-2008 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 8 da december 2008
@@ -239,9 +239,9 @@ Reducziun d'uffizi
 1
 La taglia da traffic vegn reducida:
 a) * per 60 pertschient per vehichels a motor levs cun ina svapur maximala da
-CO2 da 120 g/km;
+CO2 da 110 g/km;
 b) * per 80 pertschient per vehichels a motor levs cun ina svapur maximala da
-CO2 da 105 g/km;
+CO2 da 95 g/km;
 c)
 per 80 pertschient per vehichels a motor grevs da la classa EURO la pli severa
 ch'è mintgamai da survegnir sin il martgà svizzer.
@@ -367,6 +367,8 @@ Conclus
 09-09-2014
 09-09-2014
 09-09-2014
+27-09-2016
+27-09-2016
 
 8
 
@@ -379,6 +381,8 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-10-2014
+01-01-2017
+01-01-2017
 
 Element
 relasch
@@ -389,6 +393,8 @@ Art. 14 al. 1
 Art. 15 al. 1, a)
 Art. 15 al. 1, b)
 Art. 16 al. 1, b)
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
 
 Modificaziun
 emprima versiun
@@ -399,12 +405,15 @@ midada
 midada
 midada
 midada
+midada
+midada
 
 Publicaziun en la CUL
 2010, 4817
 2010, 4817
 2010, 4817
--
+2016-022
+2016-022
 
 870.110
 
@@ -414,6 +423,8 @@ relasch
 Art. 3 al. 1, d)
 Art. 14 al. 1
 Art. 15 al. 1, a)
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
 Art. 15 al. 1, b)
 Art. 16 al. 1, b)
 Art. 19 al. 3
@@ -424,7 +435,9 @@ Conclus
 21-12-2010
 09-09-2014
 09-09-2014
+27-09-2016
 09-09-2014
+27-09-2016
 09-09-2014
 21-12-2010
 21-12-2010
@@ -434,7 +447,9 @@ Entrada en vigur
 01-01-2011
 01-01-2015
 01-01-2015
+01-01-2017
 01-01-2015
+01-01-2017
 01-10-2014
 01-01-2011
 01-01-2011
@@ -447,10 +462,14 @@ midada
 midada
 midada
 midada
+midada
+midada
 revisiun totala
 
 Publicaziun en la CUL
 2010, 4817
+2016-022
+2016-022
 2010, 4817
 2010, 4817
 
