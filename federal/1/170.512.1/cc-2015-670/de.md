@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/670"
 title: "Verordnung vom 7. Oktober 2015 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV)"
 short: "PublV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Bundesblatt
 170.512.1
 
 (Publikationsverordnung, PublV)
-vom 7. Oktober 2015 (Stand am 1. Januar 2016)
+vom 7. Oktober 2015 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Publikationsgesetz vom 18. Juni 20041 (PublG),
@@ -1075,7 +1075,7 @@ Die Änderung kann unter AS 2015 3989 konsultiert werden.
 Publikationsverordnung
 
 170.512.1
-Anhang
+Anhang18
 (Art. 29 Abs. 1, 30 Abs. 1 und 52 Abs. 3)
 
 Technische Anforderungen
@@ -1091,23 +1091,33 @@ Elektronische Signatur
 
 2.1
 
-Die elektronische Signatur gemäss Artikel 30 ist eine fortgeschrittene elektronische Signatur, erstellt unter Verwendung einer sicheren Signaturerstellungseinheit und beruhend auf einem gültigen Zertifikat, das von einer
-nach dem Bundesgesetz vom 19. Dezember 200318 über die elektronische
-Signatur (ZertES) anerkannten Anbieterin von Zertifizierungsdiensten ausgestellt ist.
+Die elektronische Signatur gemäss Artikel 30 ist ein geregeltes elektronisches Siegel nach Artikel 2 Buchstabe d des Bundesgesetzes vom 18. März
+201619 über die elektronische Signatur (ZertES).
 
 2.2
 
-Die Gültigkeit des Zertifikats muss bei der Erstellung der Signatur geprüft
+Die Gültigkeit des Zertifikats muss beim Anbringen des Siegels geprüft
 werden.
 
 2.3
 
-Der Signatur muss ein Zeitstempel einer nach dem ZertES anerkannten
-Anbieterin von Zertifizierungsdiensten beigefügt werden.
+Dem Siegel muss ein qualifizierter elektronischer Zeitstempel nach Artikel 2
+Buchstabe j ZertES beigefügt werden.
+
+2.4
+
+Bis die technischen Voraussetzungen für das Anbringen des Siegels geschaffen sind, werden die Texte nach bisherigem Recht20 signiert.
 
 18
 
+19
+20
+
+Bereinigt gemäss Anhang Ziff. II 1 der V vom 23. Nov. 2016 über die elektronische
+Signatur (AS 2016 4667) und Ziff. I der V der BK vom 8. März 2017, in Kraft seit
+1. Jan. 2017 (AS 2017 709).
 SR 943.03
+AS 2015 3989
 
 17
 

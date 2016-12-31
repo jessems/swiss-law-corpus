@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/670"
 title: "Ordonnance du 7 octobre 2015 sur les recueils du droit fédéral et la Feuille fédérale (Ordonnance sur les publications officielles, OPubl)"
 short: "OPubl"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et la Feuille fédérale
 170.512.1
 
 (Ordonnance sur les publications officielles, OPubl)
-du 7 octobre 2015 (Etat le 1er janvier 2016)
+du 7 octobre 2015 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 18 juin 2004 sur les publications officielles (LPubl)1,
@@ -1152,7 +1152,7 @@ La mod. peut être consultée au RO 2015 3989.
 
 O sur les publications officielles
 
-Annexe
+Annexe18
 (art. 29, al. 1, 30, al. 1, et 52, al. 3)
 
 Exigences techniques
@@ -1168,24 +1168,33 @@ Signature électronique
 
 2.1
 
-La signature électronique selon l’art. 30 est une signature électronique
-avancée créée avec un dispositif sécurisé de création de signature et fondée
-sur un certificat valide, émanant d’un fournisseur de services de certification
-selon l’art. 3 de la loi du 19 décembre 2003 sur la signature électronique
-(SCSE)18.
+La signature électronique selon l’art. 30 est un cachet électronique réglementé au sens de l’art. 2, let. d, de la loi du 18 mars 2016 sur la signature
+électronique (SCSE)19.
 
 2.2
 
-La validité du certificat doit être contrôlée lors de la signature.
+La validité du certificat doit être contrôlée lors de l’apposition du cachet.
 
 2.3
 
-Un timbre horodateur provenant d’un fournisseur reconnu de services de
-certification au sens de la SCSE doit être ajouté à la signature.
+Un horodatage électronique qualifié au sens de l’art. 2, let. j, SCSE doit être
+ajouté au cachet.
+
+2.4
+
+Les textes sont signés conformément à l’ancien droit20 jusqu’à ce que les
+exigences techniques nécessaires à l’apposition du cachet soient réalisées.
 
 18
 
+19
+20
+
+Mise à jour selon le ch. II de l’annexe à l’O du 23 nov. 2016 sur la signature électronique,
+(RO 2016 4667) et le ch. I de l’O de la ChF du 8 mars 2017, en vigueur depuis le
+1er janv. 2017 (RO 2017 709).
 RS 943.03
+RO 2015 3989
 
 17
 
