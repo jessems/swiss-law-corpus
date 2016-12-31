@@ -5,1398 +5,911 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Verordnung vom 23. Dezember 1992 über den Schutz von Marken und Herkunftsangaben (MSchV)"
 short: "MSchV"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20140901-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
-Markenschutzverordnung
-
 232.111
+
+Verordnung<br>über den Schutz von Marken und Herkunftsangaben**<sup>[^1]</sup>**
 
 (MSchV)
-vom 23. Dezember 1992 (Stand am 1. September 2014)
+
+vom 23. Dezember 1992 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 38 Absätze 2 und 3, 39 Absatz 3, 51 und 73
-des Markenschutzgesetzes vom 28. August 19921 (MSchG)
-und auf Artikel 13 des Bundesgesetzes vom 24. März 19952 über Statut und
-Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG),3
+
+gestützt auf die Artikel 35*c*, 38 Absatz 2, 39 Absatz 3, 50 Absätze 1 und 2 sowie 51 des Markenschutzgesetzes vom 28. August 1992[^2] (MSchG)<br>und auf Artikel 13 des Bundesgesetzes vom 24. März 1995[^3] über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum,[^4]
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Zuständigkeit
+###### Art. 1 Zuständigkeit
 
-1 Der Vollzug der Verwaltungsaufgaben, die sich aus dem MSchG ergeben, und der
+<sup>1</sup> Der Vollzug der Verwaltungsaufgaben, die sich aus dem MSchG ergeben, und der Vollzug dieser Verordnung sind Sache des Eidgenössischen Instituts für Geistiges Eigentum (IGE)[^5].[^6]
 
-Vollzug dieser Verordnung sind Sache des Eidgenössischen Instituts für Geistiges
-Eigentum (IGE)4.5
-2 Ausgenommen sind die Artikel 70–72 MSchG und die Artikel 54–57 dieser Ver-
+<sup>2</sup> Ausgenommen sind die Artikel 70–72 MSchG und die Artikel 54–57 dieser Verordnung, deren Vollzug der Eidgenössischen Zollverwaltung obliegt.
 
-ordnung, deren Vollzug der Eidgenössischen Zollverwaltung obliegt.
-Art. 26
-Fristberechnung
-Berechnet sich eine Frist nach Monaten oder Jahren, so endet sie im letzten Monat
-an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem sie zu laufen begann. Fehlt
-ein entsprechender Tag, so endet die Frist am letzten Tag des letzten Monats.
-Art. 3
+###### Art. 2[^7] Fristberechnung
 
-Sprache
+Berechnet sich eine Frist nach Monaten oder Jahren, so endet sie im letzten Monat an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem sie zu laufen begann. Fehlt ein entsprechender Tag, so endet die Frist am letzten Tag des letzten Monats.
 
-1 Eingaben an das IGE7 müssen in einer schweizerischen Amtssprache abgefasst
+###### Art. 3 Sprache
 
-sein. Vorbehalten bleibt Artikel 47 Absatz 3.
+<sup>1</sup> Eingaben an das IGE müssen in einer Amtssprache des Bundes abgefasst sein. Vorbehalten bleibt Artikel 47 Absatz 3.[^8]
 
-AS 1993 296
-1
-SR 232.11
-2
-SR 172.010.31
-3
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158).
-4
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-5
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158).
-6
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-7
-Ausdruck gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158). Diese Änd. ist im ganzen Erlass berücksichtigt.
+<sup>2</sup> Von Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, kann das IGE eine Übersetzung sowie eine Bescheinigung ihrer Richtigkeit verlangen; vorbehalten bleibt Artikel 14 Absatz 3. Wird die Übersetzung oder die Bescheinigung trotz Aufforderung nicht eingereicht, so bleibt die Urkunde unberücksichtigt.
 
-1
+###### Art. 4[^9] Mehrere Hinterleger oder Inhaber einer Marke
 
-232.111
+<sup>1</sup> Sind mehrere Personen Hinterleger einer Marke oder Inhaber eines Markenrechts, so haben sie entweder eine von ihnen zu bezeichnen, der das IGE alle Mitteilungen mit Wirkung für alle zustellen kann, oder einen gemeinsamen Vertreter zu bestimmen.
 
-Gewerblicher Rechtsschutz
+<sup>2</sup> Solange weder das eine noch das andere geschehen ist, wählt das IGE eine Person als Zustellungsempfänger im Sinne von Absatz 1. Widerspricht eine der anderen Personen, so fordert das IGE alle Beteiligten auf, nach Absatz 1 zu handeln.
 
-2 Von Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, kann das IGE
+###### Art. 5[^10] Vertretungsvollmacht
 
-eine Übersetzung sowie eine Bescheinigung ihrer Richtigkeit verlangen; vorbehalten
-bleibt Artikel 14 Absatz 3. Wird die Übersetzung oder die Bescheinigung trotz
-Aufforderung nicht eingereicht, so bleibt die Urkunde unberücksichtigt.
-Art. 48
+<sup>1</sup> Lässt sich ein Hinterleger oder Inhaber vor dem IGE vertreten, so kann das IGE eine schriftliche Vollmacht verlangen.
 
-Vertretung bei mehreren Hinterlegern oder Inhabern einer Marke
+<sup>2</sup> Als Vertreter in das Register nach Artikel 40 eingetragen wird, wer vom Hinterleger oder Inhaber ermächtigt worden ist, in dessen Namen alle im MSchG oder in dieser Verordnung vorgesehenen Erklärungen gegenüber dem IGE abzugeben und Mitteilungen des IGE entgegenzunehmen. Wird dem IGE nicht ausdrücklich eine Einschränkung der Ermächtigung kundgetan, so gilt diese als umfassend.
 
-1 Sind mehrere Personen Hinterleger einer Marke oder Inhaber eines Markenrechts,
+###### Art. 6[^11] Unterschrift
 
-so fordert das IGE sie auf, einen gemeinsamen Vertreter zu bestimmen.
-2 Solange kein Vertreter bestimmt wurde, haben die Markenhinterleger oder Mar-
+<sup>1</sup> Eingaben müssen unterzeichnet sein.
 
-keninhaber gegenüber dem IGE gemeinschaftlich zu handeln.
-Art. 59
+<sup>2</sup> Fehlt auf einer Eingabe die rechtsgültige Unterschrift, so wird das ursprüngliche Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete Eingabe innerhalb eines Monats nach Aufforderung durch das IGE nachgereicht wird.
 
-Vertretungsvollmacht
+<sup>3</sup> Das Eintragungsgesuch muss nicht unterzeichnet sein. Das IGE kann weitere Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.
 
-Lässt sich ein Hinterleger oder Inhaber vor dem IGE vertreten oder muss er sich von
-Gesetzes wegen vertreten lassen, so kann das IGE eine schriftliche Vollmacht verlangen.
-Art. 610
+###### Art. 6a[^12] Nachweise
 
-Unterschrift
+<sup>1</sup> Das IGE kann verlangen, dass ihm Nachweise zu einer Eingabe eingereicht werden, wenn es begründete Zweifel an deren Richtigkeit hat.
 
-1 Eingaben müssen unterzeichnet sein.
-2 Fehlt auf einer Eingabe die rechtsgültige Unterschrift, so wird das ursprüngliche
+<sup>2</sup> Es teilt die Gründe für seine Zweifel mit, gibt Gelegenheit zur Stellungnahme und setzt für die Einreichung der Nachweise eine Frist an.
 
-Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete
-Eingabe innerhalb eines Monats nach Aufforderung durch das IGE nachgereicht
-wird.
-3 Das
+###### Art. 7[^13] Gebühren
 
-Eintragungsgesuch muss nicht unterzeichnet sein. Das IGE kann weitere
-Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.
-Art. 711
+Für die Gebühren, die nach dem MSchG oder nach dieser Verordnung zu bezahlen sind, gilt die Verordnung des IGE vom 14. Juni 2016[^14] über Gebühren.
 
-Gebühren
+###### Art. 7a[^15] Elektronische Kommunikation
 
-Für die Gebühren, die nach dem MSchG oder nach dieser Verordnung zu bezahlen
-sind, gilt die Verordnung vom 25. Oktober 199512 über die Gebühren des Eidgenössischen Instituts für Geistiges Eigentum.
+<sup>1</sup> Das IGE kann die elektronische Kommunikation zulassen.
 
-8
-9
-10
-11
-12
+<sup>2</sup> Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.[^16]
 
-2
+# 2. Kapitel: Eintragung der Marken
 
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158).
-[AS 1995 5174, 1997 773]. Siehe heute die Gebührenordnung des Eidgenössischen
-Instituts für Geistiges Eigentum vom 28. April 1997 (SR 232.148).
+## 1. Abschnitt: Eintragungsverfahren
 
-Markenschutzverordnung
+###### Art. 8 Hinterlegung
 
-Art. 7a13
+<sup>1</sup> Für die Hinterlegung muss das amtliche, ein vom IGE zugelassenes privates oder ein der Ausführungsordnung zum Markenrechtsvertrag von Singapur vom 27. März 2006[^17] entsprechendes Formular verwendet werden.[^18]
 
-232.111
+<sup>2</sup> Enthält eine im Übrigen formgültige Hinterlegung alle verlangten Angaben, so kann das IGE auf die Einreichung des Formulars verzichten.[^19]
 
-Elektronische Kommunikation
+###### Art. 8a[^20] Umwandlung einer internationalen Registrierung <br>in ein Eintragungsgesuch
 
-1 Das IGE kann die elektronische Kommunikation zulassen.
-2 Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.14
+Ein Eintragungsgesuch nach Artikel 46*a* MSchG erhält als Hinterlegungsdatum das Eintragungsdatum der entsprechenden internationalen Registrierung oder der Schutzausdehnung auf die Schweiz.
 
-2. Kapitel: Eintragung der Marken
-1. Abschnitt: Eintragungsverfahren
-Art. 8
+###### Art. 9 Eintragungsgesuch
 
-Hinterlegung
+<sup>1</sup>
 
-1 Für die Hinterlegung muss das amtliche, ein vom IGE zugelassenes privates oder
+Das Eintragungsgesuch umfasst:
 
-ein der Ausführungsordnung zum Markenrechtsvertrag von Singapur vom 27. März
-200615 entsprechendes Formular verwendet werden.16
-2 Das IGE bescheinigt dem Hinterleger die Hinterlegung.
+- a. den Antrag auf Eintragung der Marke;
+- b. den Namen und Vornamen oder die Firma sowie die Adresse des Hinterlegers;
+- c.[^21] …
+- d.[^22] …
 
-Art. 8a17
+<sup>2</sup>
 
-Umwandlung einer internationalen Registrierung
-in ein Eintragungsgesuch
+Es ist gegebenenfalls zu ergänzen mit:
 
-Ein Eintragungsgesuch nach Artikel 46a MSchG erhält als Hinterlegungsdatum das
-Eintragungsdatum der entsprechenden internationalen Registrierung oder der
-Schutzausdehnung auf die Schweiz.
-Art. 9
+- a.[^23] dem Zustellungsdomizil des Hinterlegers in der Schweiz;
+- a<sup>bis</sup>.[^24] bei mehreren Hinterlegern: der Bezeichnung des Zustellungsempfängers nach Artikel 4 Absatz 1 sowie gegebenenfalls seinem Zustellungsdomizil;
+- a<sup>ter</sup>.[^25] dem Namen und der Adresse des Vertreters sowie gegebenenfalls seinem Zustellungsdomizil in der Schweiz;
+- b. der Prioritätserklärung (Art. 12–14);
+- c. der Angabe, dass es sich um eine Garantie- oder eine Kollektivmarke handelt;
+- c<sup>bis</sup>.[^26] der Angabe, dass es sich um eine geografische Marke handelt;
+- d.[^27] einem Nachweis über die Löschung der internationalen Registrierung und der Schutzausdehnung auf die Schweiz. Wird die Priorität der gelöschten internationalen Registrierung beansprucht, so ist kein weiterer Prioritätsbeleg erforderlich.
 
-Eintragungsgesuch
+###### Art. 10[^28] Wiedergabe der Marke
 
-1 Das Eintragungsgesuch umfasst:
+<sup>1</sup> Die Marke muss grafisch darstellbar sein. Das IGE kann für besondere Markentypen weitere Arten der Darstellung zulassen.[^29]
 
-a.
+<sup>2</sup> Wird für die Marke eine farbige Ausführung beansprucht, so ist die entsprechende Farbe oder Farbkombination anzugeben. Das IGE kann zusätzlich verlangen, dass farbige Wiedergaben der Marke eingereicht werden.
 
-den Antrag auf Eintragung der Marke;
+<sup>3</sup> Handelt es sich um einen besonderen Markentyp, beispielsweise ein dreidimensionales Zeichen, so muss dies im Eintragungsgesuch vermerkt werden.
 
-b.
+###### Art. 11[^30] Waren- und Dienstleistungsverzeichnis
 
-den Namen und Vornamen oder die Firma sowie die Adresse des Hinterlegers;
+Die Waren und Dienstleistungen, für welche die Marke beansprucht wird, sind präzise zu bezeichnen und mit der Nummer der Klasse nach dem Abkommen von Nizza vom 15. Juni 1957[^31] über die internationale Klassifikation von Waren und Dienstleistungen (Nizzaer Klassifikationsabkommen) zu versehen.
 
-c.
+###### Art. 12 Priorität nach der Pariser Verbandsübereinkunft
 
-ein Verzeichnis der eingereichten Akten und der bezahlten Gebühren, mit
-Angabe der Zahlungsart;
+<sup>1</sup>
 
-d.18 ….
+Die Erklärung für die Priorität nach der Pariser Verbandsübereinkunft vom 20. März 1883[^32] zum Schutz des gewerblichen Eigentums umfasst folgende Angaben:
 
-13
-14
-15
-16
-17
-18
+- a. das Datum der Ersthinterlegung;
+- b. das Land, in dem oder für das diese Hinterlegung erfolgt ist.
 
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. II der V vom 31. März 1999, in Kraft seit 1. Mai 1999
-(AS 1999 1443).
-SR 0.232.112.11
-Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 16. März 2009
-(AS 2009 859).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juli 2002
-(AS 2002 1119).
+<sup>2</sup> Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Behörde über die Ersthinterlegung, mit der Angabe der Hinterlegungs- oder Eintragungsnummer der Marke.
 
-3
+<sup>3</sup> …[^33]
 
-232.111
+###### Art. 13 Ausstellungspriorität
 
-Gewerblicher Rechtsschutz
+<sup>1</sup>
 
-2 Es ist gegebenenfalls zu ergänzen mit:
+Die Erklärung für die Ausstellungspriorität umfasst:
 
-a.19 dem Zustellungsdomizil des Hinterlegers in der Schweiz;
-abis.20 dem Namen und der Adresse des Vertreters sowie gegebenenfalls seinem
-Zustellungsdomizil in der Schweiz;
-b.
+- a. die genaue Bezeichnung der Ausstellung;
+- b. die Angabe der unter der Marke vorgestellten Ware oder Dienstleistung.
 
-der Prioritätserklärung (Art. 12–14);
+<sup>2</sup> Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Stelle darüber, dass die mit der Marke gekennzeichnete Ware oder Dienstleistung vorgestellt worden ist, mit der Angabe des Eröffnungstages der Ausstellung.
 
-c.
+###### Art. 14 Gemeinsame Bestimmungen zu Prioritätserklärung und <br>Prioritätsbeleg
 
-der Angabe, dass es sich um eine Garantie- oder eine Kollektivmarke handelt;
+<sup>1</sup> Die Prioritätserklärung muss bis spätestens 30 Tage nach der Hinterlegung der Marke abgegeben werden. Verlangt das IGE einen Prioritätsbeleg, so muss der Hinterleger diesen innerhalb von sechs Monaten nach der Hinterlegung einreichen. Reicht der Hinterleger die erforderlichen Dokumente nicht ein, so erlischt der Prioritätsanspruch.[^34]
 
-d.21 einem Nachweis über die Löschung der internationalen Registrierung und
-der Schutzausdehnung auf die Schweiz. Wird die Priorität der gelöschten internationalen Registrierung beansprucht, so ist kein weiterer Prioritätsbeleg
-erforderlich.
-Art. 1022
+<sup>2</sup> Die Prioritätserklärung kann sich auf mehrere Ersthinterlegungen beziehen.
 
-Wiedergabe der Marke
+<sup>3</sup> Prioritätsbelege können auch in englischer Sprache eingereicht werden.
 
-1 Die Marke muss grafisch darstellbar sein. Das IGE kann für besondere Marken-
+###### Art. 14a[^35] Einreichungsdatum bei Postsendungen
 
-typen weitere Arten der Darstellung zulassen.23
-2 Wird für die Marke eine farbige Ausführung beansprucht, so ist die entsprechende
+Als Einreichungsdatum gilt bei Postsendungen der Zeitpunkt, in dem eine Sendung der Schweizerischen Post zuhanden des IGE übergeben wird.
 
-Farbe oder Farbkombination anzugeben. Das IGE kann zusätzlich verlangen, dass
-farbige Wiedergaben der Marke eingereicht werden.
-3 Handelt es sich um einen besonderen Markentyp, beispielsweise ein dreidimensio-
+###### Art. 15 Eingangsprüfung
 
-nales Zeichen, so muss dies im Eintragungsgesuch vermerkt werden.
-Art. 11
+Wenn die Hinterlegung den Erfordernissen nach Artikel 28 Absatz 2 MSchG nicht entspricht, so kann das IGE dem Hinterleger eine Frist zur Vervollständigung der Unterlagen ansetzen.
 
-Waren- und Dienstleistungsverzeichnis
+###### Art. 16 Formalprüfung
 
-1 Die Waren und Dienstleistungen, für welche die Marke beansprucht wird, sind prä-
+<sup>1</sup> Wenn die Hinterlegung den im MSchG oder in dieser Verordnung festgelegten formalen Erfordernissen nicht entspricht, so setzt das IGE dem Hinterleger eine Frist zur Behebung des Mangels an.
 
-zise zu bezeichnen.
-2 Die Waren und Dienstleistungen sind in Gruppen zusammenzufassen, die den
+<sup>2</sup> Wird der Mangel nicht fristgerecht behoben, so wird das Eintragungsgesuch ganz oder teilweise zurückgewiesen. Das IGE kann ausnahmsweise weitere Fristen ansetzen.
 
-internationalen Klassen nach dem Abkommen von Nizza vom 15. Juni 195724 über
-die internationale Klassifikation von Waren und Dienstleistungen entsprechen. Den
-Gruppen ist die Nummer der Klasse dieser Klassifikation voranzustellen, und jede
-Gruppe ist in der Reihenfolge der Klassen dieser Klassifikation anzuordnen.25
+###### Art. 17[^36] Materielle Prüfung
 
-19
-20
-21
-22
-23
-24
-25
+<sup>1</sup> Liegt ein Zurückweisungsgrund nach Artikel 30 Absatz 2 Buchstaben c–e MSchG vor, so setzt das IGE dem Hinterleger eine Frist zur Behebung des Mangels an.
 
-4
+<sup>2</sup> Wird ein Gesuch um Eintragung einer ausländischen Weinbezeichnung als geografische Marke eingereicht, so konsultiert das IGE das Bundesamt für Landwirtschaft. Dieses prüft, ob die in der Weingesetzgebung festgelegten besonderen Bedingungen für die ausländische Weinbezeichnung erfüllt sind.
 
-Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2243).
-Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2243).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5019).
-SR 0.232.112.7/.9
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
+<sup>3</sup> Wird ein Mangel nicht fristgerecht behoben, so wird das Eintragungsgesuch ganz oder teilweise zurückgewiesen. Das IGE kann ausnahmsweise weitere Fristen ansetzen.
 
-Markenschutzverordnung
+###### Art. 17a[^37] Weiterbehandlung bei Fristversäumnis
 
-Art. 12
+Für die Weiterbehandlung eines wegen Fristversäumnis zurückgewiesenen Gesuchs (Art. 41 MSchG) ist eine Weiterbehandlungsgebühr zu bezahlen.
 
-232.111
+###### Art. 18[^38] Hinterlegungsgebühr und Klassenzuschlag
 
-Priorität nach der Pariser Verbandsübereinkunft
+<sup>1</sup> Der Hinterleger hat innerhalb einer vom IGE angesetzten Frist die Hinterlegungsgebühr zu bezahlen.
 
-1 Die
+<sup>2</sup> Umfasst das Waren- oder Dienstleistungsverzeichnis der hinterlegten Marke mehr als drei Klassen, so hat der Hinterleger für jede weitere Klasse einen Zuschlag zu entrichten. Das IGE bestimmt die Anzahl der zuschlagspflichtigen Klassen nach der Klasseneinteilung des Nizzaer Klassifikationsabkommen.
 
-Erklärung für die Priorität nach der Pariser Verbandsübereinkunft vom
-20. März 188326 zum Schutz des gewerblichen Eigentums umfasst folgende Angaben:
-a.
+<sup>3</sup> Der Klassenzuschlag ist innerhalb einer vom IGE angesetzten Frist zu bezahlen.
 
-das Datum der Ersthinterlegung;
+###### Art. 18a[^39] Beschleunigung der Prüfung
 
-b.
+<sup>1</sup> Der Hinterleger kann die beschleunigte Durchführung der Prüfung beantragen.
 
-das Land, in dem oder für das diese Hinterlegung erfolgt ist.
+<sup>2</sup> Der Antrag gilt erst dann als gestellt, wenn zusätzlich zur Hinterlegungsgebühr die Gebühr für die beschleunigte Durchführung der Prüfung bezahlt ist.[^40]
 
-2 Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Behörde über
+###### Art. 19 Eintragung und Veröffentlichung
 
-die Ersthinterlegung, mit der Angabe der Hinterlegungs- oder Eintragungsnummer
-der Marke.
-3 Das IGE führt ein Verzeichnis derjenigen Staaten, die der Schweiz Gegenrecht
+<sup>1</sup> Liegen keine Zurückweisungsgründe vor, so trägt das IGE die Marke im Markenregister ein und veröffentlicht die Eintragung.
 
-nach Artikel 7 Absatz 2 MSchG halten.
-Art. 13
+<sup>2</sup> Es bestätigt dem Markeninhaber die Eintragung. Die Bestätigung enthält die im Register eingetragenen Angaben.[^41]
 
-Ausstellungspriorität
+## 2. Abschnitt: Widerspruchsverfahren
 
-1 Die Erklärung für die Ausstellungspriorität umfasst:
-
-a.
-
-die genaue Bezeichnung der Ausstellung;
-
-b.
-
-die Angabe der unter der Marke vorgestellten Ware oder Dienstleistung.
-
-2 Der Prioritätsbeleg besteht aus einer Bescheinigung der zuständigen Stelle darüber,
-
-dass die mit der Marke gekennzeichnete Ware oder Dienstleistung vorgestellt worden ist, mit der Angabe des Eröffnungstages der Ausstellung.
-Art. 14
-
-Gemeinsame Bestimmungen zu Prioritätserklärung und
-Prioritätsbeleg
-
-1 Die Prioritätserklärung muss bis spätestens 30 Tage nach der Hinterlegung der
-
-Marke abgegeben, der Prioritätsbeleg innerhalb von sechs Monaten nach der Hinterlegung eingereicht werden; andernfalls erlischt der Prioritätsanspruch.
-2 Die Prioritätserklärung kann sich auf mehrere Ersthinterlegungen beziehen.
-3 Prioritätsbelege können auch in englischer Sprache eingereicht werden.
-
-Art. 14a27
-
-Einreichungsdatum bei Postsendungen
-
-Als Einreichungsdatum gilt bei Postsendungen der Zeitpunkt, in dem eine Sendung
-der Schweizerischen Post zuhanden des IGE übergeben wird.
-Art. 15
-
-Eingangsprüfung
-
-Wenn die Hinterlegung den Erfordernissen nach Artikel 28 Absatz 2 MSchG nicht
-entspricht, so kann das IGE dem Hinterleger eine Frist zur Vervollständigung der
-Unterlagen ansetzen.
-26
-27
-
-SR 0.232.01/.04
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4479).
-
-5
-
-232.111
-Art. 16
-
-Gewerblicher Rechtsschutz
-
-Formalprüfung
-
-1 Wenn die Hinterlegung den im MSchG oder in dieser Verordnung festgelegten
-
-formalen Erfordernissen nicht entspricht, so setzt das IGE dem Hinterleger eine Frist
-zur Behebung des Mangels an.
-2 Wird der Mangel nicht fristgerecht behoben, so wird das Eintragungsgesuch ganz
-
-oder teilweise zurückgewiesen. Das IGE kann ausnahmsweise weitere Fristen ansetzen.
-Art. 17
-
-Materielle Prüfung
-
-1 Liegt
-
-ein Zurückweisungsgrund nach Artikel 30 Absatz 2 Buchstabe c oder d
-MSchG vor, so setzt das IGE dem Hinterleger eine Frist zur Behebung des Mangels
-an.
-
-2 Wird der Mangel nicht fristgerecht behoben, so wird das Eintragungsgesuch ganz
-
-oder teilweise zurückgewiesen. Das IGE kann ausnahmsweise weitere Fristen ansetzen.
-Art. 17a28
-
-Weiterbehandlung bei Fristversäumnis
-
-Für die Weiterbehandlung eines wegen Fristversäumnis zurückgewiesenen Gesuchs
-(Art. 41 MSchG) ist eine Weiterbehandlungsgebühr zu bezahlen.
-Art. 18
-
-Hinterlegungs- und Zuschlagsgebühr
-
-1 Der Hinterleger hat innerhalb einer vom IGE angesetzten Frist die Hinterlegungs-
-
-gebühr zu bezahlen.29
-2 Umfasst das Waren- oder Dienstleistungsverzeichnis der hinterlegten Marke mehr
-
-als drei Klassen, so hat der Hinterleger für jede weitere Klasse eine Zuschlagsgebühr
-(Klassengebühr) zu entrichten. Das IGE bestimmt die Anzahl der gebührenpflichtigen Klassen nach der Klasseneinteilung des Abkommens von Nizza vom 15. Juni
-195730 über die internationale Klassifikation von Waren und Dienstleistungen für
-die Eintragung von Fabrik- oder Handelsmarken.31
-3 Die Klassengebühr ist innerhalb einer vom IGE angesetzten Frist zu bezahlen. Sie
-
-wird zurückerstattet, wenn keine Eintragung erfolgt.32
-
-28
-29
-30
-31
-32
-
-6
-
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-SR 0.232.112.7/.9
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4479).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-
-Markenschutzverordnung
-
-Art. 18a33
-
-232.111
-
-Beschleunigung der Prüfung
-
-1 Der Hinterleger kann die beschleunigte Durchführung der Prüfung beantragen.
-2 Der Antrag gilt erst dann als gestellt, wenn zusätzlich zur Hinterlegungsgebühr die
-
-Gebühr für die beschleunigte Durchführung der Prüfung bezahlt ist.34
-Art. 19
-
-Eintragung und Veröffentlichung
-
-1 Liegen keine Zurückweisungsgründe vor, so trägt das IGE die Marke im Marken-
-
-register ein und veröffentlicht die Eintragung.
-2 Es stellt dem Markeninhaber eine Eintragungsurkunde aus, welche die im Register
-
-eingetragenen Angaben enthält.
-
-2. Abschnitt: Widerspruchsverfahren
-Art. 20
-
-Form und Inhalt des Widerspruchs
+###### Art. 20 Form und Inhalt des Widerspruchs
 
 Der Widerspruch ist in zwei Exemplaren einzureichen und muss enthalten:
-a.35 den Namen und Vornamen oder die Firma, die Adresse des Widersprechenden und gegebenenfalls sein Zustellungsdomizil in der Schweiz;
-b.
 
-die Registernummer der Markeneintragung oder die Gesuchsnummer der
-Markenhinterlegung, auf die sich der Widerspruch stützt;
+- a.[^42] den Namen und Vornamen oder die Firma, die Adresse des Widersprechenden und gegebenenfalls sein Zustellungsdomizil in der Schweiz;
+- b. die Registernummer der Markeneintragung oder die Gesuchsnummer der Markenhinterlegung, auf die sich der Widerspruch stützt;
+- c. die Registernummer der angefochtenen Markeneintragung sowie den Namen oder die Firma des Markeninhabers;
+- d. die Erklärung, in welchem Umfang gegen die Eintragung Widerspruch erhoben wird;
+- e. eine kurze Begründung des Widerspruchs.
 
-c.
+###### Art. 21[^43] Zustellungsdomizil in der Schweiz
 
-die Registernummer der angefochtenen Markeneintragung sowie den Namen
-oder die Firma des Markeninhabers;
+<sup>1</sup> Hat der Widersprechende, der nach Artikel 42 MSchG ein Zustellungsdomizil in der Schweiz bezeichnen muss, dieses bei der Einreichung des Widerspruchs nicht angegeben, so setzt das IGE ihm dafür eine Nachfrist. Das IGE verbindet die Nachfrist mit der Androhung, dass auf den Widerspruch bei unbenutztem Fristablauf nicht eingetreten wird.
 
-d.
+<sup>2</sup> Der Widerspruchsgegner, der ein Zustellungsdomizil in der Schweiz bezeichnen muss, hat dieses in der vom IGE angesetzten Frist anzugeben. Das IGE verbindet die Frist mit der Androhung, dass er vom Verfahren ausgeschlossen wird, wenn er dieser Verpflichtung nicht nachkommt.
 
-die Erklärung, in welchem Umfang gegen die Eintragung Widerspruch erhoben wird;
+###### Art. 22 Schriftenwechsel
 
-e.
+<sup>1</sup> Das IGE bringt einen nicht offensichtlich unzulässigen Widerspruch dem Widerspruchsgegner zur Kenntnis und setzt ihm eine Frist zur Stellungnahme an.
 
-eine kurze Begründung des Widerspruchs.
+<sup>2</sup> Die Stellungnahme des Widerspruchsgegners ist in zwei Exemplaren einzureichen.
 
-Art. 2136
+<sup>3</sup> Der Widerspruchsgegner muss in seiner ersten Stellungnahme gegebenenfalls den Nichtgebrauch der Marke des Widersprechenden nach Artikel 12 Absatz 1 MSchG geltend machen.
 
-Zustellungsdomizil in der Schweiz
+<sup>4</sup> Das IGE kann weitere Schriftenwechsel durchführen.
 
-1 Der Widersprechende, der nach Artikel 42 MSchG ein Zustellungsdomizil in der
+###### Art. 23 Mehrere Widersprüche, Aussetzung des Verfahrens[^44]
 
-Schweiz bezeichnen muss, hat dieses innerhalb der Widerspruchsfrist oder einer
-vom IGE angesetzten Nachfrist anzugeben. Das IGE verbindet die Nachfrist mit der
-Androhung, dass auf den Widerspruch bei unbenutztem Fristablauf nicht eingetreten
-wird.
+<sup>1</sup> Sind gegen dieselbe Markeneintragung mehrere Widersprüche eingereicht worden, so bringt das IGE die Widersprüche allen Widersprechenden zur Kenntnis. Es kann die Behandlung der Widersprüche in einem Verfahren vereinigen.
 
-33
-34
-35
-36
+<sup>2</sup> Hält das IGE es für zweckmässig, so kann es zuerst einen von mehreren Widersprüchen behandeln und darüber entscheiden und die übrigen Widerspruchsverfahren aussetzen.[^45]
 
-Eingefügt durch Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2170).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2243).
-Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2243).
+<sup>3</sup> Stützt sich der Widerspruch auf eine Markenhinterlegung, so kann das IGE das Widerspruchsverfahren aussetzen, bis die Marke eingetragen ist.[^46]
 
-7
+<sup>4</sup> Das IGE kann das Widerspruchsverfahren aussetzen, wenn der Entscheid über den Widerspruch vom Ausgang eines Verfahrens zur Löschung wegen Nichtgebrauchs, eines Zivilverfahrens oder eines anderen Verfahrens abhängt.[^47]
 
-232.111
+###### Art. 24[^48] Rückerstattung der Widerspruchsgebühr
 
-Gewerblicher Rechtsschutz
+<sup>1</sup> Wird ein Widerspruch nicht fristgerecht eingereicht oder die Widerspruchsgebühr nicht rechtzeitig bezahlt, so gilt der Widerspruch als nicht eingereicht. Es werden keine Kosten erhoben; eine bereits bezahlte Widerspruchsgebühr wird zurückerstattet.
 
-2 Der Widerspruchsgegner, der ein Zustellungsdomizil in der Schweiz bezeichnen
+<sup>2</sup> Wird ein Verfahren gegenstandslos oder wird es durch Vergleich oder Abstand erledigt, so wird die Hälfte der Widerspruchsgebühr zurückerstattet.
 
-muss, hat dieses in der vom IGE angesetzten Frist anzugeben. Das IGE verbindet die
-Nachfrist mit der Androhung, dass er vom Verfahren ausgeschlossen wird, wenn er
-dieser Verpflichtung nicht nachkommt.
-Art. 22
+## 2a. Abschnitt:[^49] Verfahren zur Löschung einer Markeneintragung wegen Nichtgebrauchs der Marke
 
-Schriftenwechsel
+###### Art. 24a Form und Inhalt des Antrags
 
-1 Das IGE bringt einen nicht offensichtlich unzulässigen Widerspruch dem Wider-
+Der Antrag auf Löschung einer Markeneintragung wegen Nichtgebrauchs der Marke ist in zwei Exemplaren einzureichen und muss enthalten:
 
-spruchsgegner zur Kenntnis und setzt ihm eine Frist zur Stellungnahme an.
-2 Die Stellungnahme des Widerspruchsgegners ist in zwei Exemplaren einzureichen.
-3 Der Widerspruchsgegner muss in seiner ersten Stellungnahme gegebenenfalls den
+- a. den Namen und Vornamen oder die Firma, die Adresse des Antragstellers und gegebenenfalls sein Zustellungsdomizil in der Schweiz;
+- b. die Registernummer der Markeneintragung, deren Löschung beantragt wird, sowie den Namen oder die Firma des Markeninhabers;
+- c. die Erklärung, in welchem Umfang die Löschung beantragt wird;
+- d. eine Begründung des Antrags auf Löschung, die insbesondere den Nichtgebrauch glaubhaft macht;
+- e. Beweismittel.
 
-Nichtgebrauch der Marke des Widersprechenden nach Artikel 12 Absatz 1 MSchG
-geltend machen.
-4 Das IGE kann weitere Schriftenwechsel durchführen.
+###### Art. 24b Zustellungsdomizil in der Schweiz
 
-Art. 23
+<sup>1</sup> Hat der Antragsteller, der nach Artikel 42 MSchG ein Zustellungsdomizil in der Schweiz bezeichnen muss, dieses bei der Einreichung des Antrags nicht angegeben, so setzt das IGE ihm dafür eine Nachfrist. Das IGE verbindet die Nachfrist mit der Androhung, dass auf den Antrag bei unbenutztem Fristablauf nicht eingetreten wird.
 
-Mehrere Widersprüche, Aussetzung des Entscheids
+<sup>2</sup> Der Antragsgegner, der ein Zustellungsdomizil in der Schweiz bezeichnen muss, hat dieses in der vom IGE angesetzten Frist anzugeben. Das IGE verbindet die Frist mit der Androhung, dass er vom Verfahren ausgeschlossen wird, wenn er dieser Verpflichtung nicht nachkommt.
 
-1 Sind gegen dieselbe Markeneintragung mehrere Widersprüche eingereicht worden,
+###### Art. 24c Schriftenwechsel
 
-so bringt das IGE die Widersprüche allen Widersprechenden zur Kenntnis. Es kann
-die Behandlung der Widersprüche in einem Verfahren vereinigen.
-2 Hält das IGE es für zweckmässig, so kann es zuerst einen von mehreren Wider-
+<sup>1</sup> Das IGE bringt einen nicht offensichtlich unzulässigen Antrag auf Löschung dem Antragsgegner zur Kenntnis und setzt ihm eine Frist zur Stellungnahme an.
 
-sprüchen prüfen und darüber entscheiden und die Behandlung der übrigen Widersprüche aussetzen.
-3 Stützt sich der Widerspruch auf eine Markenhinterlegung, so kann das IGE den
+<sup>2</sup> Die Stellungnahme des Antragsgegners ist in zwei Exemplaren einzureichen.
 
-Entscheid über den Widerspruch aussetzen, bis die Marke eingetragen ist.
-Art. 2437
+<sup>3</sup> Der Antragsgegner muss in seiner Stellungnahme insbesondere den Gebrauch der Marke oder wichtige Gründe für den Nichtgebrauch glaubhaft machen.
 
-Rückerstattung der Widerspruchsgebühr
+<sup>4</sup> Das IGE führt weitere Schriftenwechsel durch, wenn es die Umstände rechtfertigen.
 
-1 Wird ein Widerspruch nicht fristgerecht eingereicht oder die Widerspruchsgebühr
+###### Art. 24d Mehrere Anträge, Aussetzung des Verfahrens
 
-nicht rechtzeitig bezahlt, so gilt der Widerspruch als nicht eingereicht. Es werden
-keine Kosten erhoben; eine bereits bezahlte Widerspruchsgebühr wird zurückerstattet.
-2 Wird ein Verfahren gegenstandslos oder wird es durch Vergleich oder Abstand
+<sup>1</sup> Artikel 23 Absätze 1 und 2 gilt sinngemäss für das Verfahren zur Löschung einer Markeneintragung wegen Nichtgebrauchs der Marke.
 
-erledigt, so wird die Hälfte der Widerspruchsgebühr zurückerstattet.
+<sup>2</sup> Das IGE kann das Verfahren aussetzen, wenn der Entscheid über die Löschung vom Ausgang eines Zivilverfahrens oder eines anderen Verfahrens abhängt.
 
-37
+###### Art. 24e Rückerstattung der Gebühr für die Löschung
 
-8
+<sup>1</sup> Wird der Antrag auf Löschung vor Ablauf der Fristen nach Artikel 35*a* Absatz 2 MSchG und Artikel 50*a* dieser Verordnung eingereicht oder wird die Gebühr für die Löschung nicht rechtzeitig bezahlt, so gilt das Gesuch als nicht eingereicht. Es werden keine Kosten erhoben; eine bereits bezahlte Gebühr für die Löschung wird zurückerstattet.
 
-Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008
-(AS 2008 1893).
+<sup>2</sup> Wird ein Verfahren gegenstandslos oder wird es durch Vergleich oder Abstand erledigt, so wird die Hälfte der Gebühr für die Löschung zurückerstattet. Sind die Voraussetzungen nach Artikel 33*b* des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^50] erfüllt, so wird die Gebühr vollständig zurückerstattet.
 
-Markenschutzverordnung
+## 3. Abschnitt: Verlängerung der Markeneintragung
 
-232.111
+###### Art. 25[^51] Mitteilung über den Ablauf der Gültigkeitsdauer
 
-3. Abschnitt: Verlängerung der Markeneintragung
-Art. 2538
+Das IGE kann den im Register eingetragenen Inhaber oder dessen Vertreter vor Ablauf der Gültigkeitsdauer der Eintragung an das Datum des Ablaufs und die Möglichkeit einer Verlängerung erinnern. Das IGE kann auch Mitteilungen ins Ausland versenden.
 
-Mitteilung über den Ablauf der Gültigkeitsdauer
+###### Art. 26 Verfahren[^52]
 
-Das IGE kann den im Register eingetragenen Inhaber oder dessen Vertreter vor
-Ablauf der Gültigkeitsdauer der Eintragung an das Datum des Ablaufs und die
-Möglichkeit einer Verlängerung erinnern. Das IGE kann auch Mitteilungen ins
-Ausland versenden.
-Art. 26
+<sup>1</sup> Der Antrag auf Verlängerung der Markeneintragung kann frühestens zwölf Monate vor Ablauf der Gültigkeitsdauer gestellt werden.[^53]
 
-Verfahren39
+<sup>2</sup> Die Verlängerung wird mit dem Ablauf der vorangegangenen Gültigkeitsdauer wirksam.
 
-1 Der Antrag auf Verlängerung der Markeneintragung kann frühestens zwölf Monate
+<sup>3</sup> Das IGE bestätigt dem Markeninhaber die Verlängerung der Eintragung.[^54]
 
-vor Ablauf der Gültigkeitsdauer gestellt werden.40
-2 Die Verlängerung wird mit dem Ablauf der vorangegangenen Gültigkeitsdauer
+<sup>4</sup> Die Verlängerungsgebühr ist innerhalb der Fristen nach Artikel 10 Absatz 3 MSchG zu bezahlen.[^55]
 
-wirksam.
-3 Das IGE bescheinigt dem Markeninhaber die Verlängerung der Eintragung.
-4 Für die Verlängerung ist die Verlängerungsgebühr zu bezahlen.41
-5 Wird der Verlängerungsantrag nach Ablauf der Gültigkeitsdauer eingereicht, so ist
+<sup>5</sup> Wird die Verlängerungsgebühr nach Ablauf der Gültigkeitsdauer bezahlt, so ist ein Zuschlag zu entrichten.[^56]
 
-eine zusätzliche Gebühr zu entrichten.42
-Art. 2743
+###### Art. 27[^57] Rückerstattung der Verlängerungsgebühr
 
-Rückerstattung der Verlängerungsgebühr
+Wurde ein Verlängerungsantrag gestellt und führt dieser nicht zur Verlängerung der Eintragung, so wird die Verlängerungsgebühr zurückerstattet.
 
-Wurde ein Verlängerungsantrag gestellt und führt dieser nicht zur Verlängerung der
-Eintragung, so wird die Verlängerungsgebühr zurückerstattet.
+## 4. Abschnitt: Änderungen der Markeneintragung
 
-4. Abschnitt: Änderungen der Markeneintragung
-Art. 28
+###### Art. 28 Übertragung
 
-Übertragung
+<sup>1</sup>
 
-1 Der Antrag auf Eintragung der Übertragung ist vom bisherigen Markeninhaber
+Der Antrag auf Eintragung der Übertragung ist vom bisherigen Markeninhaber oder vom Erwerber zu stellen und umfasst:
 
-oder vom Erwerber zu stellen und umfasst:
-a.
+- a. eine ausdrückliche Erklärung des bisherigen Inhabers oder eine andere genügende Urkunde, nach der die Marke auf den Erwerber übergegangen ist;
+- b.[^58] den Namen und Vornamen oder die Firma, die Adresse des Erwerbers und gegebenenfalls sein Zustellungsdomizil in der Schweiz;
+- c. bei teilweiser Übertragung die Angabe der Waren und Dienstleistungen, für welche die Marke übertragen worden ist.
 
-38
-39
-40
-41
-42
-43
+<sup>2</sup> …[^59]
 
-eine ausdrückliche Erklärung des bisherigen Inhabers oder eine andere genügende Urkunde, nach der die Marke auf den Erwerber übergegangen ist;
+###### Art. 29 Lizenz
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4479).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5158). Fassung gemäss Ziff. I
-der V vom 14. März 2008, in Kraft seit 1. Juli 2008 (AS 2008 1891).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5158).
-Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008
-(AS 2008 1891).
+<sup>1</sup>
 
-9
+Der Antrag auf Eintragung der Lizenz ist vom Markeninhaber oder vom Lizenznehmer zu stellen und umfasst:
 
-232.111
+- a. eine ausdrückliche Erklärung des Markeninhabers oder eine andere genügende Urkunde, nach welcher der Inhaber die Marke dem Lizenznehmer zum Gebrauch überlässt;
+- b. den Namen und Vornamen oder die Firma sowie die Adresse des Lizenznehmers;
+- c. gegebenenfalls das Begehren, dass die Lizenz als ausschliessliche Lizenz eingetragen wird;
+- d. bei einer teilweisen Lizenz die Angabe der Waren und Dienstleistungen oder des Gebiets, für welche die Lizenz erteilt wird.
 
-Gewerblicher Rechtsschutz
+<sup>2</sup> Für die Eintragung einer Unterlizenz gilt Absatz 1. Ausserdem muss nachgewiesen werden, dass der Lizenznehmer zur Erteilung von Unterlizenzen berechtigt ist.
 
-b.44 den Namen und Vornamen oder die Firma, die Adresse des Erwerbers und
-gegebenenfalls sein Zustellungsdomizil in der Schweiz;
-c.
+<sup>3</sup> Solange eine ausschliessliche Lizenz im Register eingetragen ist, werden für die gleiche Marke keine weiteren Lizenzen eingetragen, die mit der ausschliesslichen Lizenz nicht vereinbar sind.[^60]
 
-bei teilweiser Übertragung die Angabe der Waren und Dienstleistungen, für
-welche die Marke übertragen worden ist.
+###### Art. 30 Sonstige Änderungen der Markeneintragung
 
-2 Ist eine Marke teilweise übertragen worden, so endet die Gültigkeitsdauer der Ein-
+Aufgrund einer entsprechenden Erklärung des Markeninhabers oder einer anderen genügenden Urkunde werden eingetragen:
 
-tragung des übertragenen Teils gleichzeitig mit derjenigen der Eintragung des dem
-bisherigen Inhaber verbliebenen Teils der Marke.
-Art. 29
+- a. die Nutzniessung an der Marke und die Verpfändung der Marke;
+- b. Verfügungsbeschränkungen von Gerichten und Vollstreckungsbehörden;
+- c. Änderungen, die eingetragene Angaben betreffen.
 
-Lizenz
+###### Art. 31 Löschung von Rechten anderer
 
-1 Der Antrag auf Eintragung der Lizenz ist vom Markeninhaber oder vom Lizenz-
+Das IGE löscht auf Antrag des Markeninhabers das zugunsten einer Drittperson eingetragene Recht, wenn eine ausdrückliche Verzichtserklärung des Inhabers dieses Rechts oder eine andere genügende Urkunde vorgelegt wird.
 
-nehmer zu stellen und umfasst:
-a.
+###### Art. 32 Berichtigungen
 
-eine ausdrückliche Erklärung des Markeninhabers oder eine andere genügende Urkunde, nach welcher der Inhaber die Marke dem Lizenznehmer
-zum Gebrauch überlässt;
+<sup>1</sup> Fehlerhafte Eintragungen werden auf Antrag des Markeninhabers unverzüglich berichtigt.
 
-b.
+<sup>2</sup> Beruht der Fehler auf einem Versehen des IGE, so erfolgt die Berichtigung von Amtes wegen.
 
-den Namen und Vornamen oder die Firma sowie die Adresse des Lizenznehmers;
+###### Art. 33 und 34[^61]
 
-c.
+## 5. Abschnitt: Löschung der Markeneintragung
 
-gegebenenfalls das Begehren, dass die Lizenz als ausschliessliche Lizenz
-eingetragen wird;
+###### Art. 35[^62]
 
-d.
+Die vollständige oder teilweise Löschung der Markeneintragung ist gebührenfrei. Nicht gebührenfrei ist die Löschung wegen Nichtgebrauchs einer Marke.
 
-bei einer teilweisen Lizenz die Angabe der Waren und Dienstleistungen oder
-des Gebiets, für welche die Lizenz erteilt wird.
+# 3. Kapitel: Aktenheft und Markenregister
 
-2 Für die Eintragung einer Unterlizenz gilt Absatz 1. Ausserdem muss nachgewiesen
+## 1. Abschnitt: Das Aktenheft
 
-werden, dass der Lizenznehmer zur Erteilung von Unterlizenzen berechtigt ist.
-Art. 30
+###### Art. 36 Inhalt
 
-Sonstige Änderungen der Markeneintragung
+<sup>1</sup>
 
-Aufgrund einer entsprechenden Erklärung des Markeninhabers oder einer anderen
-genügenden Urkunde werden eingetragen:
-a.
+Das IGE führt für jedes Eintragungsgesuch und jede Markeneintragung ein Aktenheft, aus dem Folgendes ersichtlich ist:
 
-die Nutzniessung an der Marke und die Verpfändung der Marke;
+- a. der Verlauf des Eintragungsverfahrens, eines allfälligen Widerspruchsverfahrens und eines allfälligen Löschungsverfahrens wegen Nichtgebrauchs;
+- b. die Verlängerung und die Löschung der Eintragung, die Tatsache einer allfälligen internationalen Registrierung sowie Änderungen im Markenrecht;
+- c. sonstige Änderungen der Markeneintragung.[^63]
 
-b.
+<sup>2</sup> Das Reglement einer Garantie- oder Kollektivmarke beziehungsweise das Reglement einer geografischen Marke ist ebenfalls Bestandteil des Aktenhefts.[^64]
 
-Verfügungsbeschränkungen von Gerichten und Vollstreckungsbehörden;
+<sup>3</sup> Beweisurkunden, die Fabrikations- oder Geschäftsgeheimnisse offenbaren, werden auf Antrag ausgesondert. Die Aussonderung wird im Aktenheft vermerkt.[^65]
 
-c.
+<sup>4</sup> …[^66]
 
-Änderungen, die eingetragene Angaben betreffen.
+###### Art. 37 Akteneinsicht
 
-Art. 31
+<sup>1</sup>
 
-Löschung von Rechten anderer
+Vor der Eintragung der Marke dürfen in das Aktenheft Einsicht nehmen:
 
-Das IGE löscht auf Antrag des Markeninhabers das zugunsten einer Drittperson
-eingetragene Recht, wenn eine ausdrückliche Verzichtserklärung des Inhabers dieses
-Rechts oder eine andere genügende Urkunde vorgelegt wird.
+- a. der Hinterleger und sein Vertreter;
+- b. Personen, die nachweisen, dass der Hinterleger ihnen die Verletzung seines Rechts an der hinterlegten Marke vorwirft oder dass er sie vor solcher Verletzung warnt;
+- c. andere Personen, mit ausdrücklicher Zustimmung des Hinterlegers oder seines Vertreters.
 
-44
+<sup>2</sup> Die in Absatz 1 genannten Personen dürfen auch in die Akten zurückgezogener oder zurückgewiesener Eintragungsgesuche Einsicht nehmen.
 
-10
+<sup>3</sup> Nach der Eintragung der Marke kann jede Person Einsicht in das Aktenheft nehmen.
 
-Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2243).
+<sup>4</sup> Über die Einsicht in ausgesonderte Beweisurkunden (Art. 36 Abs. 3) entscheidet das IGE nach Anhörung des Hinterlegers oder des Inhabers der Marke.
 
-Markenschutzverordnung
+<sup>5</sup> Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.[^67]
 
-Art. 32
+###### Art. 38 Auskünfte über Eintragungsgesuche
 
-232.111
+<sup>1</sup> Das IGE erteilt Drittpersonen Auskünfte über Eintragungsgesuche, einschliesslich zurückgezogener oder zurückgewiesener Gesuche.[^68]
 
-Berichtigungen
+<sup>2</sup>
 
-1 Fehlerhafte Eintragungen werden auf Antrag des Markeninhabers unverzüglich
+Die Auskünfte beschränken sich auf:
 
-berichtigt.
-2 Beruht der Fehler auf einem Versehen des IGE, so erfolgt die Berichtigung von
+- a. Angaben, die im Falle einer Eintragung der Marke veröffentlicht werden;
+- b. Angaben über die Gründe, die zur Zurückweisung eines Gesuchs geführt haben.[^69]
 
-Amtes wegen.
-Art. 333445
+###### Art. 39 Aktenaufbewahrung
 
-5. Abschnitt: Löschung der Markeneintragung
-Art. 3546
-Die vollständige oder teilweise Löschung der Markeneintragung ist gebührenfrei.
+<sup>1</sup> Das IGE verwahrt die Akten vollständig gelöschter Markeneintragungen im Original oder in Kopie noch während fünf Jahren nach der Löschung.
 
-3. Kapitel: Aktenheft und Markenregister
-1. Abschnitt: Das Aktenheft
-Art. 36
+<sup>2</sup> Es bewahrt die Akten zurückgezogener und zurückgewiesener Eintragungsgesuche sowie vollständig widerrufener Eintragungen (Art. 33 MSchG) im Original oder in Kopie noch während fünf Jahren nach der Zurückziehung, der Zurückweisung oder dem Widerruf auf.[^70]
 
-Inhalt
+<sup>3</sup> …[^71]
 
-1 Das IGE führt für jedes Eintragungsgesuch und jede Markeneintragung ein Akten-
+## 2. Abschnitt: Das Markenregister
 
-heft, aus dem der Verlauf des Eintragungsverfahrens und eines allfälligen Widerspruchsverfahrens, die Verlängerung und die Löschung der Eintragung, die Tatsache
-einer allfälligen internationalen Registrierung, Änderungen im Markenrecht sowie
-sonstige Änderungen der Markeneintragung ersichtlich sind.47
-2 Das Reglement einer Garantie- oder Kollektivmarke ist ebenfalls Bestandteil des
-Aktenhefts.
-3 Beweisurkunden, die Fabrikations- oder Geschäftsgeheimnisse offenbaren, werden
+###### Art. 40 Registerinhalt
 
-auf Antrag ausgesondert. Die Aussonderung wird im Aktenheft vermerkt.48
-4 …49
+<sup>1</sup>
 
-45
-46
-47
-48
-49
+Die Eintragung der Marke im Markenregister enthält:
 
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4479).
-Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008
-(AS 2008 1891).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4479).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
-der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
+- a. die Registernummer;
+- b. das Hinterlegungsdatum;
+- c. den Namen und Vornamen oder die Firma sowie die Adresse des Markeninhabers;
+- d. Namen und Adresse des allfälligen Vertreters;
+- e. die Wiedergabe der Marke;
+- f.[^72] die Waren und Dienstleistungen, für welche die Marke beansprucht wird, mit der Angabe der Klassen nach der Klasseneinteilung des Nizzaer Klassifikationsabkommens[^73];
+- g. das Datum der Veröffentlichung der Eintragung.
+- h.[^74] Angaben über die Ersetzung einer früheren nationalen Eintragung durch eine internationale Registrierung;
+- i.[^75] das Datum der Eintragung;
+- k.[^76] die Nummer des Eintragungsgesuchs.
 
-11
+<sup>2</sup>
 
-232.111
-Art. 37
+Die Eintragung wird gegebenenfalls ergänzt mit:
 
-Gewerblicher Rechtsschutz
+- a. der Angabe der beanspruchten Farbe oder Farbkombination;
+- b.[^77] dem Vermerk «Dreidimensionale Marke» oder einer anderen Angabe, welche den besonderen Typ der Marke präzisiert;
+- c. dem Vermerk «Durchgesetzte Marke»;
+- d. der Angabe, dass es sich um eine Garantie- oder eine Kollektivmarke handelt;
+- d<sup>bis</sup>.[^78] der Angabe, dass es sich um eine geografische Marke handelt;
+- e. Angaben über die Inanspruchnahme einer Priorität nach den Artikeln 7 und 8 MSchG;
+- f.[^79] …
 
-Akteneinsicht
+<sup>3</sup>
 
-1 Vor der Eintragung der Marke dürfen in das Aktenheft Einsicht nehmen:
+Ferner werden im Markenregister, jeweils mit dem Datum der Veröffentlichung, eingetragen:
 
-a.
+- a. die Verlängerung der Markeneintragung, mit der Angabe des Datums, an dem die Verlängerung wirksam wird;
+- b. der vollständige oder teilweise Widerruf der Markeneintragung;
+- c. die vollständige oder teilweise Löschung der Markeneintragung, mit der Angabe des Grundes der Löschung;
+- d. die vollständige oder teilweise Übertragung der Marke;
+- e.[^80] die Erteilung einer Lizenz, gegebenenfalls mit der Angabe, dass es sich um eine ausschliessliche Lizenz beziehungsweise eine Teillizenz handelt;
+- f. die Nutzniessung an der Marke und die Verpfändung der Marke;
+- g. Verfügungsbeschränkungen von Gerichten und Vollstreckungsbehörden;
+- h. Änderungen, die eingetragene Angaben betreffen;
+- i. der Hinweis auf eine Änderung des Markenreglements.
 
-der Hinterleger und sein Vertreter;
+<sup>4</sup> Das IGE kann weitere Angaben von öffentlichem Interesse eintragen.
 
-b.
+###### Art. 40a[^81]
 
-Personen, die nachweisen, dass der Hinterleger ihnen die Verletzung seines
-Rechts an der hinterlegten Marke vorwirft oder dass er sie vor solcher Verletzung warnt;
+###### Art. 41[^82] Einsichtnahme; Registerauszüge
 
-c.
+<sup>1</sup> Das Markenregister steht jeder Person zur Einsichtnahme offen.
 
-andere Personen, mit ausdrücklicher Zustimmung des Hinterlegers oder seines Vertreters.
+<sup>2</sup> Das IGE erstellt Auszüge aus dem Markenregister.[^83]
 
-2 Die in Absatz 1 genannten Personen dürfen auch in die Akten zurückgezogener
-
-oder zurückgewiesener Eintragungsgesuche Einsicht nehmen.
-3 Nach der Eintragung der Marke kann jede Person Einsicht in das Aktenheft neh-
-
-men.
-4 Über die Einsicht in ausgesonderte Beweisurkunden (Art. 36 Abs. 3) entscheidet
-
-das IGE nach Anhörung des Hinterlegers oder des Inhabers der Marke.
-5 Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.50
-
-Art. 38
-
-Auskünfte über Eintragungsgesuche
-
-1 Das IGE erteilt Drittpersonen Auskünfte über Eintragungsgesuche, einschliesslich
-
-zurückgezogener oder zurückgewiesener Gesuche.51
-2 Diese Auskünfte sind beschränkt auf Angaben, die im Falle einer späteren Eintragung der Marke veröffentlicht werden.
-
-Art. 39
-
-Aktenaufbewahrung
-
-1 Das IGE verwahrt die Akten vollständig gelöschter Markeneintragungen im Origi-
-
-nal oder in Kopie noch während fünf Jahren nach der Löschung.
-2 Es verwahrt die Akten zurückgezogener und zurückgewiesener Eintragungsgesu-
-
-che sowie vollständig widerrufener Eintragungen (Art. 33 MSchG) im Original oder
-in Kopie noch während fünf Jahren nach der Zurückziehung, der Zurückweisung
-oder dem Widerruf, mindestens aber während zehn Jahren nach der Hinterlegung.
-3 …52
-
-50
-51
-52
-
-12
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4479).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4479).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
-der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
-
-Markenschutzverordnung
-
-232.111
-
-2. Abschnitt: Das Markenregister
-Art. 40
-
-Registerinhalt
-
-1 Die Eintragung der Marke im Markenregister enthält:
-
-a.
-
-die Registernummer;
-
-b.
-
-das Hinterlegungsdatum;
-
-c.
-
-den Namen und Vornamen oder die Firma sowie die Adresse des Markeninhabers;
-
-d.
-
-Namen und Adresse des allfälligen Vertreters;
-
-e.
-
-die Wiedergabe der Marke;
-
-f.
-
-die Waren und Dienstleistungen, für welche die Marke beansprucht wird, in
-der Reihenfolge und mit der Angabe der Klassen nach der Klasseneinteilung
-des Nizzaer Klassifikationsabkommens53;
-
-g.
-
-das Datum der Veröffentlichung der Eintragung.
-
-h.54
-
-Angaben über die Ersetzung einer früheren nationalen Eintragung durch eine
-internationale Registrierung;
-
-i.55 das Datum der Eintragung;
-k.56 die Nummer des Eintragungsgesuchs.
-2 Die Eintragung wird gegebenenfalls ergänzt mit:
-
-a.
-
-der Angabe der beanspruchten Farbe oder Farbkombination;
-
-b.57
-
-dem Vermerk «Dreidimensionale Marke» oder einer anderen Angabe, welche den besonderen Typ der Marke präzisiert;
-
-c.
-
-dem Vermerk «Durchgesetzte Marke»;
-
-d.
-
-der Angabe, dass es sich um eine Garantie- oder eine Kollektivmarke handelt;
-
-e.
-
-Angaben über die Inanspruchnahme einer Priorität nach den Artikeln 7 und
-8 MSchG;
-
-f.58 …
-
-53
-54
-55
-56
-57
-58
-
-SR 0.232.112.7/.9
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002
-(AS 2002 1119).
-Aufgehoben durch Ziff. I der V vom 22. Jan. 1997, mit Wirkung seit 1. Mai 1997
-(AS 1997 865).
-
-13
-
-232.111
-
-Gewerblicher Rechtsschutz
-
-3 Ferner werden im Markenregister, jeweils mit dem Datum der Veröffentlichung,
-
-eingetragen:
-a.
-
-die Verlängerung der Markeneintragung, mit der Angabe des Datums, an
-dem die Verlängerung wirksam wird;
-
-b.
-
-der vollständige oder teilweise Widerruf der Markeneintragung;
-
-c.
-
-die vollständige oder teilweise Löschung der Markeneintragung, mit der Angabe des Grundes der Löschung;
-
-d.
-
-die vollständige oder teilweise Übertragung der Marke;
-
-e.
-
-die Erteilung einer Lizenz, gegebenenfalls mit der Angabe, dass es sich um
-eine ausschliessliche Lizenz handelt, und im Falle einer Teillizenz mit der
-Angabe der Waren und Dienstleistungen oder des Gebiets, für welche die
-Lizenz erteilt wird;
-
-f.
-
-die Nutzniessung an der Marke und die Verpfändung der Marke;
-
-g.
-
-Verfügungsbeschränkungen von Gerichten und Vollstreckungsbehörden;
-
-h.
-
-Änderungen, die eingetragene Angaben betreffen;
-
-i.
-
-der Hinweis auf eine Änderung des Markenreglements.
-
-4 Das IGE kann weitere Angaben von öffentlichem Interesse eintragen.
-
-Art. 40a59
-Art. 4160
-
-Einsichtnahme; Registerauszüge
-
-1 Das Markenregister steht jeder Person zur Einsichtnahme offen.
-2 Das IGE erteilt Auskünfte über den Inhalt des Markenregisters und erstellt Auszü-
-
-ge aus dem Register.
-Art. 41a61
-
-Prioritätsbeleg für schweizerische Ersthinterlegungen
+###### Art. 41a[^84] Prioritätsbeleg für schweizerische Ersthinterlegungen
 
 Das IGE erstellt auf Antrag einen Prioritätsbeleg für eine schweizerische Ersthinterlegung.
 
-59
-60
-61
+# 4. Kapitel: Veröffentlichungen des IGE[^85]
 
-14
-
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997(AS 1997 865). Aufgehoben durch Ziff. I
-der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4479).
-Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5158). Fassung gemäss Ziff. I
-der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4479).
-
-Markenschutzverordnung
-
-232.111
-
-4. Kapitel: Veröffentlichungen des IGE62
-Art. 42
-
-Gegenstand der Veröffentlichung
+###### Art. 42 Gegenstand der Veröffentlichung
 
 Das IGE veröffentlicht:
-a.
 
-die Eintragung der Marken, mit den Angaben nach Artikel 40 Absatz 1
-Buchstaben a–f und Absatz 2 Buchstaben a–e;
+- a. die Eintragung der Marken, mit den Angaben nach Artikel 40 Absatz 1 Buchstaben a–f und Absatz 2 Buchstaben a–e;
+- b. die Eintragungen nach Artikel 40 Absatz 3;
+- c. die Angaben nach Artikel 40 Absatz 4, soweit deren Veröffentlichung zweckmässig erscheint.
 
-b.
+###### Art. 43[^86] Publikationsorgan
 
-die Eintragungen nach Artikel 40 Absatz 3;
+<sup>1</sup> Das IGE bestimmt das Publikationsorgan.
 
-c.
+<sup>2</sup> Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich elektronisch veröffentlichten Daten.
 
-die Angaben nach Artikel 40 Absatz 4, soweit deren Veröffentlichung
-zweckmässig erscheint.
+###### Art. 44[^87]
 
-Art. 4363
+# 5. Kapitel: …
 
-Publikationsorgan
+###### Art. 45–46[^88]
 
-1 Das IGE bestimmt das Publikationsorgan.
-2 Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich
+# 6. Kapitel: Internationale Markenregistrierung[^89]
 
-elektronisch veröffentlichten Daten.
-Art. 4464
+## 1. Abschnitt: Gesuch um internationale Registrierung
 
-5. Kapitel: …
-Art. 45–4665
+###### Art. 47 Einreichung des Gesuchs
 
-6. Kapitel: Internationale Markenregistrierung66
-1. Abschnitt: Gesuch um internationale Registrierung
-Art. 47
+<sup>1</sup> Das Gesuch um internationale Registrierung einer Marke oder eines Eintragungsgesuchs ist beim IGE einzureichen, wenn die Schweiz Ursprungsland im Sinne von Artikel 1 Absatz 3 des Madrider Abkommens vom 14. Juli 1967[^90] über die internationale Registrierung von Marken (Madrider Markenabkommen) oder im Sinne von Artikel 2 Absatz 1 des Protokolls vom 27. Juni 1989[^91] zum Madrider Abkommen über die internationale Registrierung von Marken (Madrider Protokoll) ist.[^92]
 
-Einreichung des Gesuchs
+<sup>2</sup> Für die Einreichung des Gesuchs muss das amtliche Formular oder ein vom IGE zugelassenes privates Formular verwendet werden.
 
-1 Das Gesuch um internationale Registrierung einer Marke oder eines Eintragungs-
+<sup>2bis</sup> Enthält ein im Übrigen formgültiges Gesuch alle verlangten Angaben, so kann das IGE auf die Einreichung des Formulars verzichten.[^93]
 
-gesuchs ist beim IGE einzureichen, wenn die Schweiz Ursprungsland im Sinne von
-Artikel 1 Absatz 3 des Madrider Abkommens vom 14. Juli 196767 über die internationale Registrierung von Marken (Madrider Markenabkommen) oder im Sinne von
+<sup>3</sup> Das IGE legt die Sprache fest, in welcher die Waren und Dienstleistungen, für welche die Marke oder das Eintragungsgesuch beansprucht wird, anzugeben sind.[^94]
 
-62
-63
-64
-65
-66
-67
+<sup>4</sup> Die nationale Gebühr (Art. 45 Abs. 2 MSchG) ist nach Aufforderung durch das IGE zu bezahlen.[^95]
 
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5019).
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5019).
-Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juli 2002
-(AS 2002 1119).
-Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996
-(AS 1995 5158).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-SR 0.232.112.3
+###### Art. 48 Prüfung durch das IGE
 
-15
+<sup>1</sup> Wenn ein beim IGE eingereichtes Gesuch den formalen Erfordernissen, die es nach MSchG, dieser Verordnung oder der Ausführungsordnung vom 18. Januar 1996[^96] zum Madrider Markenabkommen und zum Madrider Protokoll erfüllen muss, nicht entspricht oder wenn die vorgeschriebenen Gebühren nicht bezahlt sind, setzt das IGE dem Gesuchsteller eine Frist zur Behebung des Mangels an.[^97]
 
-232.111
+<sup>2</sup> Wird der Mangel nicht fristgerecht behoben, so wird das Gesuch zurückgewiesen. Das IGE kann ausnahmsweise weitere Fristen ansetzen.
 
-Gewerblicher Rechtsschutz
+###### Art. 49 Aktenheft
 
-Artikel 2 Absatz 1 des Protokolls vom 27. Juni 198968 zum Madrider Abkommen
-über die internationale Registrierung von Marken (Madrider Protokoll) ist.69
-2 Für die Einreichung des Gesuchs muss das amtliche Formular oder ein vom IGE
+<sup>1</sup> Das IGE führt ein Aktenheft für jede international registrierte Marke, deren Ursprungsland die Schweiz ist.
 
-zugelassenes privates Formular verwendet werden.
-3 Das IGE legt die Sprache fest, in welcher die Waren und Dienstleistungen, für
+<sup>2</sup> …[^98]
 
-welche die Marke oder das Eintragungsgesuch beansprucht wird, anzugeben sind.70
-4 Die nationale Gebühr (Art. 45 Abs. 2 MSchG) ist nach Aufforderung durch das
+## 2. Abschnitt: Wirkung der internationalen Registrierung <br>in der Schweiz
 
-IGE zu bezahlen.71
-Art. 48
+###### Art. 50 Widerspruchsverfahren
 
-Prüfung durch das IGE
+<sup>1</sup> Im Falle eines Widerspruchs gegen eine internationale Registrierung beginnt die Widerspruchsfrist nach Artikel 31 Absatz 2 MSchG am ersten Tag des Monats zu laufen, der dem Monat der Veröffentlichung in dem vom Internationalen Büro herausgegebenen Publikationsorgan folgt.
 
-1 Wenn ein beim IGE eingereichtes Gesuch den formalen Erfordernissen, die es nach
+<sup>2</sup> Das IGE führt ein Aktenheft, aus dem der Verlauf des Widerspruchsverfahrens ersichtlich ist.
 
-MSchG, dieser Verordnung oder der Ausführungsordnung vom 18. Januar 199672
-zum Madrider Markenabkommen und zum Madrider Protokoll erfüllen muss, nicht
-entspricht oder wenn die vorgeschriebenen Gebühren nicht bezahlt sind, setzt das
-IGE dem Gesuchsteller eine Frist zur Behebung des Mangels an.73
-2 Wird der Mangel nicht fristgerecht behoben, so wird das Gesuch zurückgewiesen.
+<sup>3</sup> …[^99]
 
-Das IGE kann ausnahmsweise weitere Fristen ansetzen.
-Art. 49
+###### Art. 50a[^100] Verfahren zur Löschung einer internationalen Registrierung wegen Nichtgebrauchs
 
-Aktenheft
+Der Antrag auf Löschung einer internationalen Registrierung wegen Nichtgebrauchs kann frühestens gestellt werden:
 
-1 Das IGE führt ein Aktenheft für jede international registrierte Marke, deren Ur-
+- a. wenn eine Mitteilung über eine vorläufige Schutzverweigerung erlassen wurde: fünf Jahre nach Abschluss des Verfahrens für die Schutzgewährung in der Schweiz;
+- b. wenn keine Schutzverweigerung erlassen wurde: fünf Jahre nach Ablauf der Frist für die Mitteilung der Schutzverweigerung oder fünf Jahre nach Mitteilung der Erklärung über die Schutzgewährung.
 
-sprungsland die Schweiz ist.
-2 …74
+###### Art. 51 Aussetzung des Entscheides
 
-2. Abschnitt: Wirkung der internationalen Registrierung
-in der Schweiz
-Art. 50
+<sup>1</sup> Stützt sich der Widerspruch auf eine internationale Registrierung, die Gegenstand einer vorläufigen Schutzverweigerung durch das IGE ist, so kann dieses den Entscheid über den Widerspruch aussetzen, bis über die Schutzverweigerung endgültig entschieden ist.
 
-Widerspruchsverfahren
+<sup>2</sup> Fällt die internationale Registrierung dahin und ist nach Artikel 46*a* MSchG eine Umwandlung in ein Eintragungsgesuch möglich, so kann das IGE den Entscheid über den Widerspruch bis zur Umwandlung aussetzen.[^101]
 
-1 Im Falle eines Widerspruchs gegen eine internationale Registrierung beginnt die
+###### Art. 52[^102] Schutzverweigerung und Ungültigerklärung
 
-Widerspruchsfrist nach Artikel 31 Absatz 2 MSchG am ersten Tag des Monats zu
-laufen, der dem Monat der Veröffentlichung in dem vom Internationalen Büro herausgegebenen Publikationsorgan folgt.
-68
-69
-70
-71
-72
-73
-74
+<sup>1</sup>
 
-16
+Gegenüber international registrierten Marken tritt an die Stelle:
 
-SR 0.232.112.4
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-SR 0.232.112.21
-Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997
-(AS 1997 865).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
-der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
+- a. der Zurückweisung des Eintragungsgesuchs nach Artikel 30 Absatz 2 Buchstaben a und c–e MSchG und des Widerrufs der Eintragung nach Artikel 33 MSchG: die Schutzverweigerung;
+- b. der Löschung der Eintragung nach Artikel 35 Buchstaben c–e MSchG: die Ungültigerklärung.
 
-Markenschutzverordnung
+<sup>2</sup> Das IGE veröffentlicht weder die Schutzverweigerungen noch die Ungültigerklärungen.
 
-232.111
+# 6a. Kapitel:[^103] Herkunftsangaben
 
-2 Das IGE führt ein Aktenheft, aus dem der Verlauf des Widerspruchsverfahrens
+## 1. Abschnitt: Gemeinsame Bestimmungen
 
-ersichtlich ist.
-3 …75
+###### Art. 52a Gegenstand und Geltungsbereich
 
-Art. 51
+<sup>1</sup>
 
-Aussetzung des Entscheides
+Dieses Kapitel regelt die Verwendung von Herkunftsangaben für:
 
-1 Stützt sich der Widerspruch auf eine internationale Registrierung, die Gegenstand
+- a. Produkte nach Artikel 48*c* MSchG;
+- b. Dienstleistungen nach Artikel 49 MSchG.
 
-einer vorläufigen Schutzverweigerung durch das IGE ist, so kann dieses den Entscheid über den Widerspruch aussetzen, bis über die Schutzverweigerung endgültig
-entschieden ist.
-2 Fällt die internationale Registrierung dahin und ist nach Artikel 46a MSchG eine
-Umwandlung in ein Eintragungsgesuch möglich, so kann das IGE den Entscheid
-über den Widerspruch bis zur Umwandlung aussetzen.76
+<sup>2</sup> Für Lebensmittel gelten die Verordnung vom 2. September 2015[^104] über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel sowie die Artikel 52*c* und 52*d* der vorliegenden Verordnung.
 
-Art. 52
+###### Art. 52b Begriffe
 
-Schutzverweigerung und Schutzentziehung
+In dieser Verordnung bedeuten:
 
-1 Gegenüber international registrierten Marken tritt an die Stelle:
+- a. *Produkte nach Artikel 48c MSchG:* Produkte, die weder in die Kategorie der Naturprodukte noch in die Kategorie der Lebensmittel fallen, insbesondere industrielle Produkte;
+- b. *Naturprodukte:* Produkte nach Artikel 48*a* MSchG, die direkt aus der Natur stammen und für das Inverkehrbringen nicht verarbeitet werden;
+- c. *Materialien:*Rohstoffe gemäss Artikel 48*c* MSchG; sie umfassen neben den eigentlichen Rohmaterialien auch Hilfsstoffe und Halbfabrikate.
 
-a.
+###### Art. 52c Verwendung von Hinweisen auf eine Region oder einen Ort
 
-der Zurückweisung des Eintragungsgesuchs nach Artikel 30 Absatz 2 Buchstaben c und d MSchG und des Widerrufs der Eintragung nach Artikel 33
-MSchG die Schutzverweigerung;
+Erfüllen Waren und Dienstleistungen die gesetzlichen Herkunftskriterien für die Schweiz als Ganzes, so können sie mit einem Hinweis auf eine Region oder einen Ort in der Schweiz gekennzeichnet werden. Sie müssen zusätzliche Anforderungen erfüllen, wenn:
 
-b.
+- a. eine bestimmte Qualität oder ein anderes Merkmal der Ware oder der Dienstleistung im Wesentlichen der angegebenen geografischen Herkunft zugeschrieben wird; oder
+- b. die Region oder der Ort für die Ware oder Dienstleistung einen besonderen Ruf hat.
 
-der Löschung der Eintragung infolge Nichtigerklärung durch ein rechtskräftiges richterliches Urteil (Art. 35 Bst. c MSchG) die Schutzentziehung.
+###### Art. 52d Missbrauchsverbot
 
-2 Es erfolgt keine Veröffentlichung der Schutzverweigerungen und Schutzentzie-
+<sup>1</sup> Bei der Bestimmung des Herkunftsorts einer Ware oder einer Dienstleistung dürfen Spielräume in der Anwendung der massgebenden Kriterien nicht in missbräuchlicher Weise ausgenützt werden.
 
-hungen durch das IGE.
+<sup>2</sup>
 
-7. Kapitel: Produzentenkennzeichen auf Uhren und Uhrwerken
-Art. 53
-1 Schweizerische Uhren und Uhrwerke im Sinne der Verordnung vom 23. Dezember
+Missbräuchlich ist es insbesondere, wenn:
 
-197177 über die Benützung des Schweizer Namens für Uhren müssen mit dem
-Kennzeichen ihres Herstellers versehen sein. Bei Uhren ist das Kennzeichen auf dem
-Gehäuse oder auf dem Zifferblatt anzubringen.
-2 Das Produzentenkennzeichen muss gut sichtbar und dauerhaft angebracht sein.
+- a. für die Bestimmung des Herkunftsorts einzelner Materialien einer Ware ohne sachlichen Grund unterschiedliche Berechnungsarten zur Berücksichtigung der Materialkosten angewendet werden; oder
+- b. die in der Schweiz anfallende Eigenleistung so gering ist, dass sie in einem offensichtlichen Missverhältnis zu der im Ausland anfallenden Leistung steht, insbesondere wenn die in der Schweiz anfallenden Kosten, namentlich aufgrund ungenügender Verfügbarkeit der verwendeten Materialien in der Schweiz, vernachlässigbar sind im Vergleich zu den Kosten der aus dem Ausland bezogenen Materialen.
 
-Anstatt des Produzentenkennzeichens kann der Firmenname oder eine Marke des
-Herstellers angebracht werden.
-3 Es darf nur für schweizerische Erzeugnisse gebraucht werden.
-4 Der Verband der Schweizerischen Uhrenindustrie FH teilt die Produzentenkenn-
+## 2. Abschnitt: Herkunftsangaben für Produkte nach Artikel 48c MSchG, insbesondere industrielle Produkte
 
-zeichen zu und führt ein entsprechendes Register.
-75
-76
-77
+###### Art. 52e Massgebliche Herstellungskosten
 
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I
-der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
-Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
-SR 232.119
+<sup>1</sup>
 
-17
+Als Herstellungskosten nach Artikel 48*c* Absätze 1 und 2 MSchG gelten die folgenden Kosten:
 
-232.111
+- a. die Forschungs- und Entwicklungskosten;
+- b. die Materialkosten;
+- c. die Fertigungskosten, einschliesslich der Kosten für gesetzlich vorgeschriebene oder branchenweit einheitlich geregelte Qualitätssicherung und Zertifizierung.
 
-Gewerblicher Rechtsschutz
+<sup>2</sup> Kosten, die nach Ende des Produktionsprozesses anfallen, gelten nicht als Herstellungskosten.
 
-5 Die Ausschlussgründe nach Artikel 3 Absatz 1 MSchG gelten auch für Produzen-
+###### Art. 52f Forschungs- und Entwicklungskosten
 
-tenkennzeichen.
+<sup>1</sup> Forschungskosten umfassen die Kosten für produktbezogene und für nichtproduktbezogene Forschung.
 
-8. Kapitel: Hilfeleistung der Zollverwaltung
-Art. 5478
+<sup>2</sup> Als Entwicklungskosten gelten die Kosten, die von der Produktidee bis zur Marktreife des Produkts anfallen.
 
-Bereich
+###### Art. 52g Berücksichtigung der Forschungs- und Entwicklungskosten
 
-Die Hilfeleistung der Zollverwaltung erstreckt sich auf das Verbringen von Waren,
-die widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen sind, ins
-oder aus dem Zollgebiet.
-Art. 55
+<sup>1</sup> Die produktbezogenen Forschungskosten und die Entwicklungskosten werden den Herstellungskosten des Produkts direkt zugerechnet.
 
-Antrag auf Hilfeleistung
+<sup>2</sup> Die nichtproduktbezogenen Forschungskosten werden nach einem geeigneten Schlüssel auf die Herstellungskosten der einzelnen Produkte umgelegt.
 
-1 Der
+<sup>3</sup> Die Forschungs- und Entwicklungskosten können auch nach Ende des branchenüblichen Abschreibungszeitraums den Herstellungskosten zugerechnet werden. Die Höhe der Zurechnung entspricht der Höhe der durchschnittlichen jährlichen Abschreibung der Forschungs- und Entwicklungskosten während des branchenüblichen Abschreibungszeitraums.
 
-Markeninhaber, der an einer Herkunftsangabe Berechtigte oder ein nach
-Artikel 56 MSchG klageberechtigter Berufs- oder Wirtschaftsverband oder der
-klageberechtigte Lizenznehmer (Antragsteller) muss den Antrag auf Hilfeleistung
-bei der Oberzolldirektion stellen.79
+###### Art. 52h Materialkosten
 
-1bis Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.80
-2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
+<sup>1</sup> Materialkosten umfassen Materialeinzelkosten und Materialgemeinkosten.
 
-gestellt wird. Er kann erneuert werden.
-Art. 56
+<sup>2</sup> Als Materialeinzelkosten gelten die einem Produkt direkt zurechenbaren Materialkosten.
 
-Zurückbehalten von Waren
+<sup>3</sup> Als Materialgemeinkosten gelten andere Materialkosten als jene nach Absatz 2, insbesondere die Kosten, die während des Produktionsprozesses für allfällige Zwischenlagerungen oder Transporte anfallen.
 
-1 Behält die Zollstelle Waren zurück, so verwahrt sie sie gegen Gebühr selbst oder
+###### Art. 52i Berücksichtigung der Materialkosten
 
-gibt sie auf Kosten des Antragstellers einer Drittperson in Verwahrung.81
-2 Sie
+<sup>1</sup>
 
-teilt dem Antragsteller Name und Adresse des Anmelders, Besitzers oder
-Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender im In- oder
-Ausland der zurückbehaltenen Ware mit.82
+Die Materialeinzelkosten werden den Herstellungskosten des Produkts nach einer einheitlichen Berechnungsart zugerechnet, insbesondere nach einer der folgenden Berechnungsarten:
 
-3 Steht schon vor Ablauf der Frist nach Artikel 72 Absatz 2 beziehungsweise Ab-
+- a. Die Materialeinzelkosten werden den Herstellungskosten in der Höhe des Prozentsatzes zugerechnet, der dem Anteil der in der Schweiz anfallenden Kosten der betreffenden Materialien entspricht.
+- b.
+  Die Materialeinzelkosten werden den Herstellungskosten zu folgenden Prozentsätzen zugerechnet:
+  - 1. zu 100 Prozent für Materialien, die die Voraussetzungen der Artikel 48–48*c* MSchG erfüllen;
+  - 2. zu 0 Prozent für Materialien, die die Voraussetzungen der Artikel <br> 48–48*c* MSchG nicht erfüllen.
 
-satz 2bis MSchG fest, dass der Antragsteller vorsorgliche Massnahmen nicht erwirken kann, so werden die Waren sogleich freigegeben.83
+<sup>2</sup> Die Materialgemeinkosten werden nach einem geeigneten Schlüssel auf die Herstellungskosten der einzelnen Produkte umgelegt.
 
-78
-79
-80
+###### Art. 52j Berücksichtigung der Kosten für Hilfsstoffe
 
-81
-82
-83
+Die Kosten für Hilfsstoffe brauchen den Herstellungskosten des Produkts nicht zugerechnet zu werden, wenn:
 
-18
+- a. die Hilfsstoffe für die Eigenschaften des Produkts von völlig untergeordneter Bedeutung sind; und
+- b. die Kosten für die Hilfsstoffe in Bezug auf die Herstellungskosten des Produkts vernachlässigbar sind.
 
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2547).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2547).
-Eingefügt durch Ziff. I 3 der V vom 6. Juni 2014 über die Ordnungsfristen im
-Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014
-(AS 2014 2051).
-Fassung gemäss Anhang 4 Ziff. 3 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2547).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1783).
+###### Art. 52k In der Schweiz ungenügend verfügbare Materialien
 
-Markenschutzverordnung
+Ist ein Material gemäss öffentlich zugänglichen Angaben einer Branche in der Schweiz ungenügend verfügbar, so darf der Hersteller vermuten, dass er die Kosten der im Ausland bezogenen Materialien im Ausmass der angegebenen ungenügenden Verfügbarkeit von der Berechnung der Herstellungskosten ausschliessen darf.
 
-Art. 56a84
+###### Art. 52l Fertigungskosten
 
-232.111
+<sup>1</sup> Die Fertigungskosten umfassen Fertigungseinzelkosten und Fertigungsgemeinkosten.
 
-Proben oder Muster
+<sup>2</sup>
 
-1 Der Antragsteller kann die Übergabe oder Zusendung von Proben oder Mustern
+Als Fertigungskosten gelten insbesondere:
 
-zur Prüfung oder die Besichtigung der Ware beantragen. Anstelle von Proben oder
-Mustern kann die Zollverwaltung dem Antragsteller auch Fotografien der zurückbehaltenen Ware übergeben, wenn diese eine Prüfung durch den Antragsteller ermöglichen.
-2 Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzoll-
+- a. die Löhne;
+- b. die lohnabhängigen Fertigungskosten;
+- c. die maschinenabhängigen Fertigungskosten;
+- d. die Kosten für gesetzlich vorgeschriebene oder branchenweit nachweislich einheitlich geregelte Qualitätssicherung und Zertifizierung.
 
-direktion oder während des Zurückbehaltens der Ware direkt bei der Zollstelle
-gestellt werden, welche die Ware zurückbehält.
-Art. 56b85
+###### Art. 52m Berücksichtigung der Fertigungskosten
 
-Wahrung von Fabrikations- und Geschäftsgeheimnissen
+<sup>1</sup> Fertigungseinzelkosten werden den Herstellungskosten des Produkts direkt zugerechnet.
 
-1 Die Zollverwaltung weist den Anmelder, Besitzer oder Eigentümer der Ware auf
+<sup>2</sup> Fertigungsgemeinkosten werden nach einem geeigneten Schlüssel auf die Herstellungskosten der einzelnen Produkte umgelegt.
 
-die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von
-Proben oder Mustern zu stellen. Sie setzt ihm für die Stellung des Antrags eine
-angemessene Frist.
-2 Gestattet die Zollverwaltung dem Antragsteller die Besichtigung der zurückbehaltenen Ware, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen des
-Antragstellers und des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
+###### Art. 52n Berechnung der im Ausland anfallenden Herstellungskosten
 
-Art. 56c86
+Die im Ausland anfallenden Herstellungskosten können wie folgt in Schweizerfranken umgerechnet werden:
 
-Aufbewahrung von Beweismitteln bei Vernichtung der Ware
+- a. mit dem tatsächlich verwendeten Wechselkurs; oder
+- b. mit dem vom Unternehmen im Alltagsgeschäft verwendeten Durchschnittskurs.
 
-1 Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines
+## 3. Abschnitt: Herkunftsangaben für Dienstleistungen
 
-Jahres ab der Benachrichtigung des Anmelders, Besitzers oder Eigentümers nach
-Artikel 72 Absatz 1 MSchG auf. Nach Ablauf dieser Frist fordert sie den Anmelder,
-Besitzer oder Eigentümer auf, die Proben oder Muster in seinen Besitz zu nehmen
-oder die Kosten der weiteren Aufbewahrung zu tragen. Ist der Anmelder, Besitzer
-oder Eigentümer dazu nicht bereit oder lässt er sich innerhalb von 30 Tagen nicht
-vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
-2 Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotogra-
+###### Art. 52o
 
-fien der vernichteten Ware erstellen, soweit damit der Zweck der Sicherung von
-Beweismitteln gewährleistet ist.
-Art. 5787
+Als ein Ort der tatsächlichen Verwaltung nach Artikel 49 MSchG wird der Ort vermutet, an dem:
 
-Gebühren
+- a. für die Erreichung des Geschäftszwecks massgebliche Tätigkeiten ausgeübt werden; und
+- b. für das Erbringen der Dienstleistung massgebliche Entscheide getroffen werden.
 
-Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 200788 über die Gebühren der Zollverwaltung.
-84
-85
-86
-87
-88
+# 7. Kapitel: Produzentenkennzeichen auf Uhren und Uhrwerken
 
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2547).
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2547).
-Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2547).
-Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2547).
-SR 631.035
+###### Art. 53
 
-19
+<sup>1</sup> Schweizerische Uhren und Uhrwerke im Sinne der Verordnung vom 23. Dezember 1971[^105] über die Benützung des Schweizer Namens für Uhren müssen mit dem Kennzeichen ihres Herstellers versehen sein. Bei Uhren ist das Kennzeichen auf dem Gehäuse oder auf dem Zifferblatt anzubringen.
 
-232.111
+<sup>2</sup> Das Produzentenkennzeichen muss gut sichtbar und dauerhaft angebracht sein. Anstatt des Produzentenkennzeichens kann der Firmenname oder eine Marke des Herstellers angebracht werden.
 
-Gewerblicher Rechtsschutz
+<sup>3</sup> Es darf nur für schweizerische Erzeugnisse gebraucht werden.
 
-9. Kapitel: Schlussbestimmungen
-1. Abschnitt: Aufhebung bisherigen Rechts
-Art. 58
+<sup>4</sup> Der Verband der Schweizerischen Uhrenindustrie FH teilt die Produzentenkennzeichen zu und führt ein entsprechendes Register.
+
+<sup>5</sup> Die Ausschlussgründe nach Artikel 3 Absatz 1 MSchG gelten auch für Produzentenkennzeichen.
+
+# 8. Kapitel: Hilfeleistung der Zollverwaltung
+
+###### Art. 54[^106] Bereich
+
+Die Hilfeleistung der Zollverwaltung erstreckt sich auf das Verbringen von Waren, die widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen sind, ins oder aus dem Zollgebiet.
+
+###### Art. 55 Antrag auf Hilfeleistung
+
+<sup>1</sup> Der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 MSchG klageberechtigte Partei (Antragsteller) muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.[^107]
+
+<sup>1bis</sup> Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.[^108]
+
+<sup>2</sup> Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer gestellt wird. Er kann erneuert werden.
+
+###### Art. 56 Zurückbehalten von Waren
+
+<sup>1</sup> Behält die Zollstelle Waren zurück, so verwahrt sie sie gegen Gebühr selbst oder gibt sie auf Kosten des Antragstellers einer Drittperson in Verwahrung.[^109]
+
+<sup>2</sup> Sie teilt dem Antragsteller Name und Adresse des Anmelders, Besitzers oder Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender im In- oder Ausland der zurückbehaltenen Ware mit.[^110]
+
+<sup>3</sup> Steht schon vor Ablauf der Fristen nach Artikel 72 Absätze 2 und 3 MSchG fest, dass der Antragsteller vorsorgliche Massnahmen nicht erwirken kann, so werden die Waren sogleich freigegeben.[^111]
+
+###### Art. 56a[^112] Proben oder Muster
+
+<sup>1</sup> Der Antragsteller kann die Übergabe oder Zusendung von Proben oder Mustern zur Prüfung oder die Besichtigung der Ware beantragen. Anstelle von Proben oder Mustern kann die Zollverwaltung dem Antragsteller auch Fotografien der zurückbehaltenen Ware übergeben, wenn diese eine Prüfung durch den Antragsteller ermöglichen.
+
+<sup>2</sup> Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzolldirektion oder während des Zurückbehaltens der Ware direkt bei der Zollstelle gestellt werden, welche die Ware zurückbehält.
+
+###### Art. 56b[^113] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+
+<sup>1</sup> Die Zollverwaltung weist den Anmelder, Besitzer oder Eigentümer der Ware auf die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von Proben oder Mustern zu stellen. Sie setzt ihm für die Stellung des Antrags eine angemessene Frist.
+
+<sup>2</sup> Gestattet die Zollverwaltung dem Antragsteller die Besichtigung der zurückbehaltenen Ware, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen des Antragstellers und des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
+
+###### Art. 56c[^114] Aufbewahrung von Beweismitteln bei Vernichtung der Ware
+
+<sup>1</sup> Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines Jahres ab der Benachrichtigung des Anmelders, Besitzers oder Eigentümers nach Artikel 72 Absatz 1 MSchG auf. Nach Ablauf dieser Frist fordert sie den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
+
+<sup>2</sup> Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotografien der vernichteten Ware erstellen, soweit damit der Zweck der Sicherung von Beweismitteln gewährleistet ist.
+
+###### Art. 57[^115] Gebühren
+
+Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 2007[^116] über die Gebühren der Zollverwaltung.
+
+# 9. Kapitel: Schlussbestimmungen
+
+## 1. Abschnitt: Aufhebung bisherigen Rechts
+
+###### Art. 58
+
 Es werden aufgehoben:
-a.
 
-die Verordnung vom 24. April 192989 über den Schutz der Fabrik- und Handelsmarken (MSchV);
+- a. die Verordnung vom 24. April 1929[^117] über den Schutz der Fabrik- und Handelsmarken (MSchV);
+- b. der Bundesratsbeschluss vom 4. November 1966[^118] betreffend die Ausführung des Madrider Abkommens über die internationale Registrierung von Fabrik- und Handelsmarken.
 
-b.
+## 2. Abschnitt: Übergangsbestimmungen
 
-der Bundesratsbeschluss vom 4. November 196690 betreffend die Ausführung des Madrider Abkommens über die internationale Registrierung von
-Fabrik- und Handelsmarken.
+###### Art. 59 Fristen
 
-2. Abschnitt: Übergangsbestimmungen
-Art. 59
+Vom IGE angesetzte Fristen, die am Tag des Inkrafttretens dieser Verordnung laufen, bleiben unverändert.
 
-Fristen
+###### Art. 60 Gebrauchspriorität
 
-Vom IGE angesetzte Fristen, die am Tag des Inkrafttretens dieser Verordnung
-laufen, bleiben unverändert.
-Art. 60
+<sup>1</sup> Im Falle der Hinterlegung einer Marke nach Artikel 78 Absatz 1 MSchG wird der Zeitpunkt, in dem die Marke in Gebrauch genommen wurde, im Markenregister eingetragen und veröffentlicht.
 
-Gebrauchspriorität
+<sup>2</sup> Handelt es sich um eine international registrierte Marke, so ist die entsprechende Angabe gegenüber dem IGE bis zum Ende des Monats der Veröffentlichung der internationalen Registrierung zu machen; der Zeitpunkt, in dem die Marke in Gebrauch genommen wurde, wird in einem besonderen Register eingetragen und veröffentlicht.
 
-1 Im Falle der Hinterlegung einer Marke nach Artikel 78 Absatz 1 MSchG wird der
+###### Art. 60a[^119] Übergangsbestimmung zur Änderung vom 2. September 2015
 
-Zeitpunkt, in dem die Marke in Gebrauch genommen wurde, im Markenregister eingetragen und veröffentlicht.
-2 Handelt es sich um eine international registrierte Marke, so ist die entsprechende
+Produkte, die vor Inkrafttreten der Änderung vom 2. September 2015 hergestellt wurden, dürfen erstmals nur noch bis zum 31. Dezember 2018 mit einer Herkunftsangabe, die dem bisherigen Recht entspricht, in Verkehr gebracht werden.
 
-Angabe gegenüber dem IGE bis zum Ende des Monats der Veröffentlichung der
-internationalen Registrierung zu machen; der Zeitpunkt, in dem die Marke in
-Gebrauch genommen wurde, wird in einem besonderen Register eingetragen und
-veröffentlicht.
-Art. 60a91
+## 3. Abschnitt: Inkrafttreten
 
-3. Abschnitt: Inkrafttreten
-Art. 61
+###### Art. 61
+
 Diese Verordnung tritt am 1. April 1993 in Kraft.
 
-89
-90
-91
-
-20
-
-[BS 2 856; AS 1951 905, 1959 2100, 1962 1060, 1968 601, 1972 2444, 1977 1989,
-1983 1478 Ziff. III 2, 1986 526]
-[AS 1966 1413, 1973 1839, 1977 1992]
-Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4479). Aufgehoben durch
-Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 1893).
+[^1]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^2]: SR 232.11
+[^3]: SR 172.010.31
+[^4]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5158).
+[^7]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1119).
+[^8]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^9]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^10]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^11]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1119).
+[^12]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^13]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^14]: SR 232.148
+[^15]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^16]: Eingefügt durch Ziff. II der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^17]: SR 0.232.112.11
+[^18]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 16. März 2009 (AS 2009 859).
+[^19]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^20]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^21]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4829).
+[^22]: Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juli 2002 (AS 2002 1119).
+[^23]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2243).
+[^24]: Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 2243). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^25]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^26]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^27]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^28]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1119).
+[^29]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5019).
+[^30]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^31]: SR 0.232.112.7/.9
+[^32]: SR 0.232.01/.04
+[^33]: Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2017 (AS 2015 3649).
+[^34]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^35]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4479).
+[^36]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^37]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5158).
+[^38]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^39]: Eingefügt durch Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2170).
+[^40]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1119).
+[^41]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^42]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2243).
+[^43]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^44]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^45]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^46]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^47]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^48]: Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008 (AS 2008 1893).
+[^49]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^50]: SR 172.021
+[^51]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4479).
+[^52]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1119).
+[^53]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1119).
+[^54]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^55]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5158). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^56]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5158). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^57]: Fassung gemäss Ziff. I der V vom 14. März 2008, in Kraft seit 1. Juli 2008 (AS 2008 1891).
+[^58]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2243).
+[^59]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4829).
+[^60]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^61]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4479).
+[^62]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^63]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^64]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^65]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4479).
+[^66]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
+[^67]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4479).
+[^68]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4479).
+[^69]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^70]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^71]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
+[^72]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^73]: SR 0.232.112.7/.9
+[^74]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^75]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^76]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^77]: Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1119).
+[^78]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^79]: Aufgehoben durch Ziff. I der V vom 22. Jan. 1997, mit Wirkung seit 1. Mai 1997 (AS 1997 865).
+[^80]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^81]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997(AS 1997 865). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
+[^82]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4479).
+[^83]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^84]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5158). Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4479).
+[^85]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5019).
+[^86]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5019).
+[^87]: Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juli 2002 (AS 2002 1119).
+[^88]: Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 5158).
+[^89]: Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^90]: SR 0.232.112.3
+[^91]: SR 0.232.112.4
+[^92]: Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^93]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4829).
+[^94]: Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^95]: Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^96]: SR 0.232.112.21
+[^97]: Fassung gemäss Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^98]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
+[^99]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997 (AS 1997 865). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5019).
+[^100]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^101]: Eingefügt durch Ziff. I der V vom 22. Jan. 1997, in Kraft seit 1. Mai 1997 (AS 1997 865).
+[^102]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^103]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^104]: SR 232.112.1
+[^105]: SR 232.119
+[^106]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2547).
+[^107]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^108]: Eingefügt durch Ziff. I 3 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^109]: Fassung gemäss Anhang 4 Ziff. 3 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^110]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2547).
+[^111]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
+[^112]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2547).
+[^113]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2547).
+[^114]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2547).
+[^115]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2547).
+[^116]: SR 631.035
+[^117]: [BS 2 856; AS 1951 905, 1959 2100, 1962 1060, 1968 601, 1972 2444, 1977 1989, 1983 1478 Ziff. III 2, 1986 526]
+[^118]: [AS 1966 1413, 1973 1839, 1977 1992]
+[^119]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4479). Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2017 (AS 2015 3649).
