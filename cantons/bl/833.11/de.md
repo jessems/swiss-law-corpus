@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833.11"
 title: "Verordnung zum Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/14620/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/14621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3492"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Ergänzungsleistungsgesetz zur AHV und IV
-Vom 18. Dezember 2007 (Stand 1. Januar 2013)
+Vom 18. Dezember 2007 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 2, 2a Absatz 1, 2c Absatz 1 sowie 16 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 19731) zur AHV und IV,
 beschliesst:
@@ -274,13 +274,13 @@ Kosten für Hilfe, Pflege und Betreuung zu Hause
 1
 Kosten für Hilfe, Pflege und Betreuung, die wegen Alter, Invalidität, Unfall
 oder Krankheit notwendig sind und die von öffentlichen oder gemeinnützigen
-Trägern erbracht werden, werden vergütet.
+Trägern erbracht werden, werden vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. *
 2
 Wenden die Träger gemäss Absatz 1 einen nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif an, wird nur der tiefste Tarif angerechnet.
 3
 Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen
 Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls
-vergütet.
+vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. *
 4
 Kosten für Leistungen privater Träger werden vergütet, sofern sie den Kosten
 öffentlicher oder gemeinnütziger Träger entsprechen.
@@ -290,29 +290,34 @@ werden pro Haushalt bis höchstens CHF 5'500 pro Kalenderjahr vergütet,
 wenn die Hilfe von einer Person erbracht wird, welche: *
 a.
 nicht im gleichen Haushalt lebt, oder
-b.
-nicht durch die Spitex eingesetzt ist.
+b. * nicht durch die Spitex eingesetzt ist, und
+c. * nicht im Rahmen der Behindertenhilfe vergütet werden kann.
 6
 Bei einer Vergütung gemäss Absatz 5 werden Kosten bis CHF 25 pro Stunde
 zuzüglich die Kosten für die obligatorischen Sozialversicherungen
 (AHV/IV/EO/ALV/UVG) angerechnet. Die Kosten für die obligatorischen Sozialversicherungen werden direkt an den entsprechenden Träger der Sozialversicherungen überwiesen. *
 7
-Bei Personen, die Hilfe, Pflege oder Betreuung durch eine gemäss § 30a des
-Sozialhilfegesetzes 21. Juni 20012) anerkannte Einrichtung beziehen, werden
-höchstens die im Leistungsauftrag festgelegten Höchstwerte vergütet. Die
-Höchstwerte dürfen höchstens bei CHF 60'000 pro Jahr festgelegt werden. *
-
+Bei Personen, die Hilfe, Pflege oder Betreuung durch eine gemäss § 27 des
+Gesetzes vom 29. September 20162) über die Behindertenhilfe (BHG) anerkannte Institution beziehen, werden die Kosten für die nicht personalen Leistungen vergütet. Der Höchstbetrag gemäss Artikel 14 Absatz 3 Buchstabe a
+Ziffer 1 ELG wird in diesen Fällen auf CHF 60'000 erhöht. *
 1) SR 831.30
-2) GS 34.143, SGS 850
+2) GS 2016.071, SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
 
-7
-
 833.11
 
+7
+§ 18a *
+
+Kosten für Pflege in einer Institution gemäss Bundesgesetz
+vom 6. Oktober 2006 über die Institutionen zur Förderung der
+Eingliederung von invaliden Personen (IFEG)
+1
+Kosten für Pflege in einer anerkannten Institution gemäss IFEG werden vergütet, wenn die Pflegeleistungen durch einen KVG-anerkannten Leistungserbringer erbracht werden, die Kosten aus der Behindertenhilfe ausgeschieden
+sind und die Leistungen in Folge Alter, Invalidität, Unfall oder Krankheit notwendig sind.
 § 19
 Kosten für direkt angestelltes Pflegepersonal
 1
@@ -331,37 +336,9 @@ b.
 durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 2
 Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
-§ 21
+§ 21 *
 
-Kosten für Hilfe, Pflege und Betreuung von Behinderten in Tagesstrukturen
-1
-Kosten für Hilfe, Pflege und Betreuung von Behinderten in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen werden vergütet, wenn
-a.
-sich die behinderte Person mehr als 5 Stunden pro Tag dort aufhält; und
-b.
-die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten
-Träger betrieben wird.
-2
-Angerechnet werden Kosten bis höchstens CHF 45 pro Tag, an dem sich die
-behinderte Person in der Tagesstruktur aufgehalten hat.
-3
-Bei Personen, die Hilfe, Pflege oder Betreuung durch eine gemäss § 30a des
-Sozialhilfegesetzes vom 21. Juni 2001 anerkannte Einrichtung beziehen, werden höchstens die im Leistungsauftrag festgelegten Höchstwerte vergütet. Die
-Höchstwerte dürfen in Abweichung zu § 9 höher als die in der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vorgesehenen Höchstbeträge für die zusätzlich zur jährlichen
-Ergänzungsleistung vergütungsberechtigten Krankheits- und Behinderungskosten bei zu Hause lebenden Personen festgelegt werden. *
-4
-Bei Heimaufenthalt mit EL-Berechnung gemäss Artikel 10 Absatz 2 ELG1)
-werden keine Kosten vergütet.
-
-1) SR 831.30
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-8
-
-833.11
+…
 
 § 22
 Transportkosten
@@ -372,8 +349,20 @@ sind.
 2
 Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den
 Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg ent sprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+8
+
+833.11
+
 Tagesstrukturen gemäss § 21 sind den medizinischen Behandlungsorten gemäss Absatz 2 gleichgestellt.
+4
+Bei Personen mit Behinderung in anerkannten Heimen, die für den Transport
+zu und von Werkstätten und Tagesstätten auf private Anbieter für Behinderten transporte angewiesen sind, werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den Aufenthalt in der Werkoder Tagesstätte vorliegt. Der Höchstbetrag gemäss Artikel 14 Absatz 3 Buchstabe b ELG wird in diesen Fällen auf CHF 25'000 erhöht. *
+3
 
 3.3 Hilfsmittel und Hilfsgeräte
 § 23
@@ -400,7 +389,12 @@ Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung
 des Hilfsmittels einfach und zweckmässig ist.
 6
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
-
+§ 24
+Abklärung
+1
+Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder
+dessen Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
+die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 1) SR 831.30
 2) SR 831.135.1
 
@@ -412,18 +406,12 @@ GS 36.0471
 
 833.11
 
-§ 24
-Abklärung
-1
-Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder
-dessen Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
-die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-2
 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes
 von einer von der Invalidenversicherung für die Begutachtung von Hörmitteln
 anerkannten Expertenperson bescheinigt sein.
 3
 Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14 Absatz 1 Buchstabe f ELG1).
+2
 
 4 Schlussbestimmungen
 § 25
@@ -563,6 +551,86 @@ geändert
 
 wg. GS 37.1145
 
+06.12.2016
+
+01.01.2017
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2016.072
+
+06.12.2016
+
+01.01.2017
+
+§ 18 Abs. 3
+
+geändert
+
+GS 2016.072
+
+06.12.2016
+
+01.01.2017
+
+§ 18 Abs. 5, lit. b.
+
+geändert
+
+GS 2016.072
+
+06.12.2016
+
+01.01.2017
+
+§ 18 Abs. 5, lit. c.
+
+eingefügt
+
+GS 2016.072
+
+06.12.2016
+
+01.01.2017
+
+§ 18 Abs. 7
+
+geändert
+
+GS 2016.072
+
+06.12.2016
+
+01.01.2017
+
+§ 18a
+
+eingefügt
+
+GS 2016.072
+
+06.12.2016
+
+01.01.2017
+
+§ 21
+
+aufgehoben
+
+GS 2016.072
+
+06.12.2016
+
+01.01.2017
+
+§ 22 Abs. 4
+
+eingefügt
+
+GS 2016.072
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
@@ -642,6 +710,26 @@ totalrevidiert
 
 GS 37.393
 
+§ 18 Abs. 1
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.072
+
+§ 18 Abs. 3
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.072
+
 § 18 Abs. 5
 
 22.02.2011
@@ -651,6 +739,26 @@ GS 37.393
 geändert
 
 GS 37.393
+
+§ 18 Abs. 5, lit. b.
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.072
+
+§ 18 Abs. 5, lit. c.
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.072
 
 § 18 Abs. 6
 
@@ -672,6 +780,36 @@ eingefügt
 
 GS 36.773
 
+§ 18 Abs. 7
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.072
+
+§ 18a
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.072
+
+§ 21
+
+06.12.2016
+
+01.01.2017
+
+aufgehoben
+
+GS 2016.072
+
 § 21 Abs. 3
 
 22.02.2011
@@ -681,6 +819,16 @@ GS 36.773
 geändert
 
 GS 37.393
+
+§ 22 Abs. 4
+
+06.12.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.072
 
 * Änderungstabellen am Schluss des Erlasses
 
