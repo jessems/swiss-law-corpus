@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.111"
 title: "Ausführungsbestimmungen zum Polizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/68122/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/236816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13283"
 format: "pdf"
 ---
@@ -12,15 +12,10 @@ format: "pdf"
 510.111
 Ausführungsbestimmungen
 zum Polizeigesetz
-vom 23. August 2010 (Stand 1. Januar 2011)
+(AB PolG)
+vom 23. August 2010 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 219 Absatz 5 der
-Strafprozessordnung (Strafprozessordnung, StPO)
-20071),
-
-Schweizerischen
-vom 5. Oktober
-
+in Ausführung von Artikel 219 Absatz 5 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 20071),
 gestützt auf Artikel 31 Absatz 3, Artikel 51 Absatz 2, Artikel 52 Absatz 2
 und Artikel 60 des Polizeigesetzes (PolG) vom 11. März 20102),
 beschliesst:
@@ -38,29 +33,24 @@ Regierungsrat
 
 1
 
-Der Regierungsrat stellt die Polizeikommandantin oder den
-Polizeikommandanten sowie einen Polizeioffizier als Stellvertreterin oder
-als
-Stellvertreter
-der
-Polizeikommandantin
-oder
-des
-Polizeikommandanten an.
+Der Regierungsrat stellt die Polizeikommandantin oder den Polizeikommandanten sowie einen Polizeioffizier als Stellvertreterin oder als Stellvertreter der Polizeikommandantin oder des Polizeikommandanten an.
 Art. 3
-1
 
-Sicherheits- und Justizdepartement
-
-Das Sicherheits- und Justizdepartement nimmt auf Antrag der
-Polizeikommandantin oder des Polizeikommandanten die Beförderung
-von Angehörigen des Polizeikorps vor.
+Sicherheits- und Sozialdepartement3)
 
 1
-2
+
+Das Sicherheits- und Sozialdepartement nimmt auf Antrag der Polizeikommandantin oder des Polizeikommandanten die Beförderung von
+Angehörigen des Polizeikorps vor.
+
+1)
+2)
+3)
 
 SR 312.0
 GDB 501.1
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die
+Anpassung wurde im ganzen Erlass vorgenommen.
 
 OGS 2010, 54
 
@@ -71,39 +61,26 @@ Polizeikommandantin oder Polizeikommandant
 
 1
 
-Die
-Polizeikommandantin
-oder
-der
-Polizeikommandant
-hat
-insbesondere folgende Aufgaben. Er oder sie:
+Die Polizeikommandantin oder der Polizeikommandant hat insbesondere folgende Aufgaben. Er oder sie:
 a.
-erlässt die für die Erfüllung der Aufgaben notwendigen
-Dienstanweisungen und Befehle;
+erlässt die für die Erfüllung der Aufgaben notwendigen Dienstanweisungen und Befehle;
 b.
 regelt die Einsatzbereitschaft und erlässt den Einsatzplan für die
 Angehörigen des Polizeikorps;
 c.
-legt die Ausrüstung, Bewaffnung und Bekleidung für die
-Angehörigen des Polizeikorps fest;
+legt die Ausrüstung, Bewaffnung und Bekleidung für die Angehörigen des Polizeikorps fest;
 d.
-legt die Erfüllung des Polizeidienstes in Polizeiuniform oder
-Zivilkleidung fest;
+legt die Erfüllung des Polizeidienstes in Polizeiuniform oder Zivilkleidung fest;
 e.
 plant die Aus- und Weiterbildung auf allen Stufen;
 f.
 stellt durch geeignete technische und organisatorische Massnahmen
-sicher, dass polizeiliche Daten nicht missbräuchlich verwendet
-werden können;
+sicher, dass polizeiliche Daten nicht missbräuchlich verwendet werden können;
 g.
-bestimmt eine verantwortliche Person für die Leitung und
-Überwachung des Polizeieinsatzes (einsatzleitender Offizier), sofern
-dieser nicht von ihr selbst bzw. von ihm selbst geleitet und
-überwacht wird;
+bestimmt eine verantwortliche Person für die Leitung und Überwachung des Polizeieinsatzes (einsatzleitender Offizier), sofern dieser
+nicht von ihr selbst bzw. von ihm selbst geleitet und überwacht wird;
 h.
-regelt die Zuständigkeiten für die Anordnung einer Überwachung
-gemäss Art. 22 Abs. 1 und 5 PolG sowie einer verdeckten Ermittlung
+regelt die Zuständigkeiten für die Anordnung einer Überwachung gemäss Art. 22 Abs. 1 und 5 PolG sowie einer verdeckten Ermittlung
 gemäss Art. 23 PolG.
 Art. 5
 
@@ -111,8 +88,7 @@ Einsatzleitender Offizier
 
 1
 
-Der einsatzleitende Offizier ist insbesondere zuständig für die
-Anordnung:
+Der einsatzleitende Offizier ist insbesondere zuständig für die Anordnung:
 a.
 einer vorläufigen Festnahme gemäss Art. 219 Abs. 5 StPO;
 b.
@@ -126,9 +102,8 @@ e.
 einer Überwachung des Fernmeldeverkehrs gemäss Art. 20 PolG.
 2
 
-Ausserhalb der ordentlichen Arbeitszeiten oder in Abwesenheit des
-einsatzleitenden Offiziers ist der Pikettoffizier zuständig für die
-Anordnungen gemäss Absatz 1.
+Ausserhalb der ordentlichen Arbeitszeiten oder in Abwesenheit des einsatzleitenden Offiziers ist der Pikettoffizier zuständig für die Anordnungen
+gemäss Absatz 1.
 
 2
 
@@ -147,50 +122,38 @@ b.
 ein guter Leumund;
 c.
 eine ausreichende Schulbildung, in der Regel ein Lehrabschluss
-oder eine gleichwertige Ausbildung und die Eignung für den
-Polizeidienst;
+oder eine gleichwertige Ausbildung und die Eignung für den Polizeidienst;
 d.
-der erfolgreiche Abschluss einer anerkannten Polizeischule mit
-Erwerb des eidgenössischen Fachausweises als Polizistin oder
-Polizist oder eine andere der Aufgabe entsprechende Ausbildung;
+der erfolgreiche Abschluss einer anerkannten Polizeischule mit Erwerb des eidgenössischen Fachausweises als Polizistin oder Polizist oder eine andere der Aufgabe entsprechende Ausbildung;
 e.
-die Erfüllung der erforderlichen charakterlichen, geistigen und
-körperlichen Voraussetzungen.
+die Erfüllung der erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen.
 2
 
 Die Polizeikommandantin oder der Polizeikommandant zieht über die
-Bewerberinnen oder Bewerber mit deren Einverständnis die
-erforderlichen Erkundigungen ein.
+Bewerberinnen oder Bewerber mit deren Einverständnis die erforderlichen Erkundigungen ein.
 Art. 7
 
 Legitimation
 
 1
 
-Die Polizeiuniform gilt in der Regel als Ausweis für polizeiliches
-Handeln. Auf Verlangen legitimieren sich Angehörige des Polizeikorps
-zusätzlich mit ihrem Polizeiausweis.
+Die Polizeiuniform gilt in der Regel als Ausweis für polizeiliches Handeln. Auf Verlangen legitimieren sich Angehörige des Polizeikorps zusätzlich mit ihrem Polizeiausweis.
 2
 
-Soweit Angehörige des Polizeikorps polizeiliche Aufgaben in Zivil
-erfüllen, legitimieren sie sich vor jeder Amtshandlung mit ihrem
-Polizeiausweis.
+Soweit Angehörige des Polizeikorps polizeiliche Aufgaben in Zivil erfüllen, legitimieren sie sich vor jeder Amtshandlung mit ihrem Polizeiausweis.
 3
 
-Der Ausweis muss nicht vorgelegt werden, wenn dadurch die
-polizeiliche Aufgabenerfüllung gefährdet oder verunmöglicht wird.
+Der Ausweis muss nicht vorgelegt werden, wenn dadurch die polizeiliche Aufgabenerfüllung gefährdet oder verunmöglicht wird.
 Art. 8
 
 Aufgaben
 
 1
 
-Grundsätzlich haben die Angehörigen des Polizeikorps alle ihnen
-zugewiesenen polizeilichen Aufgaben wahrzunehmen.
+Grundsätzlich haben die Angehörigen des Polizeikorps alle ihnen zugewiesenen polizeilichen Aufgaben wahrzunehmen.
 2
 
-Die Angehörigen des Polizeikorps haben den Dienst gewissenhaft,
-unparteiisch, diszipliniert, höflich und entschlossen zu erfüllen.
+Die Angehörigen des Polizeikorps haben den Dienst gewissenhaft, unparteiisch, diszipliniert, höflich und entschlossen zu erfüllen.
 
 3
 
@@ -203,10 +166,7 @@ a. Grundsätze
 1
 
 Die Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen
-Verwaltung3) betreffend die Öffnungszeiten (Art. 4), die Block- und
-Gleitzeiten (Art. 5), die gleitende Arbeitszeit (Art. 9 bis 12) sowie die
-Jahresarbeitszeit (Art. 15 bis 17) sind für Angehörige der Kantonspolizei
-nicht anwendbar.
+Verwaltung4) betreffend die Öffnungszeiten (Art. 4), die Block- und Gleitzeiten (Art. 5), die gleitende Arbeitszeit (Art. 9 bis 12) sowie die Jahresarbeitszeit (Art. 15 bis 17) sind für Angehörige der Kantonspolizei nicht anwendbar.
 2
 
 Die Polizeikommandantin oder der Polizeikommandant kann für zivile
@@ -217,16 +177,14 @@ b. Dienstzeiten und Einsatzplan
 
 1
 
-Die Arbeitszeiten für die Angehörigen der Kantonspolizei sind auf die
-besonderen Umstände der polizeilichen Aufgabenerfüllung ausgerichtet.
+Die Arbeitszeiten für die Angehörigen der Kantonspolizei sind auf die besonderen Umstände der polizeilichen Aufgabenerfüllung ausgerichtet.
 2
 
 Angehörige der Kantonspolizei haben soweit erforderlich unregelmässig
 Dienst zu leisten.
 3
 
-Die Dienstzeiten für Angehörige der Kantonspolizei werden im
-Einsatzplan festgelegt.
+Die Dienstzeiten für Angehörige der Kantonspolizei werden im Einsatzplan festgelegt.
 Art. 11
 
 c. Zeitguthaben und Zeitschulden
@@ -254,10 +212,9 @@ werden.
 2
 
 Die Polizeikommandantin oder der Polizeikommandant sorgt im Rahmen
-der betrieblichen Möglichkeiten dafür, dass Zeitguthaben oder
-Zeitschulden aus dem Vorjahr so rasch wie möglich abgebaut werden.
+der betrieblichen Möglichkeiten dafür, dass Zeitguthaben oder Zeitschulden aus dem Vorjahr so rasch wie möglich abgebaut werden.
 
-3
+4)
 
 4
 
@@ -266,9 +223,7 @@ GDB 141.113
 510.111
 3
 
-Ein Übertrag von Zeitguthaben oder Zeitschulden von mehr als
-60 Stunden einer Person ist der Departementsvorsteherin oder dem
-Departementsvorsteher und dem Personalamt zu melden.
+Ein Übertrag von Zeitguthaben oder Zeitschulden von mehr als 60 Stunden einer Person ist der Departementsvorsteherin oder dem Departementsvorsteher und dem Personalamt zu melden.
 Art. 13
 
 e. Zeitguthaben und Zeitschulden bei Auflösung des
@@ -276,8 +231,7 @@ Arbeitsverhältnisses
 
 1
 
-Wird das Arbeitsverhältnis beendet, so sind Zeitguthaben oder
-Zeitschulden bis zum Austrittstag auszugleichen.
+Wird das Arbeitsverhältnis beendet, so sind Zeitguthaben oder Zeitschulden bis zum Austrittstag auszugleichen.
 2
 
 Ein Zeitguthaben bei Beendigung des Arbeitsverhältnisses verfällt. Eine
@@ -286,9 +240,7 @@ beträgt 1/2184 des Jahreslohnes je Stunde.
 3
 
 Kann ein Zeitguthaben aus betrieblichen Gründen oder wegen Krankheit
-oder Unfall bis zum Austrittstag nicht abgebaut werden, so kann unter
-Mitbericht des Personalamts eine Entschädigung mit Bewilligung des
-Regierungsrats ausgerichtet werden.
+oder Unfall bis zum Austrittstag nicht abgebaut werden, so kann unter Mitbericht des Personalamts eine Entschädigung mit Bewilligung des Regierungsrats ausgerichtet werden.
 Art. 14
 
 Einsatzbereitschaft
@@ -296,18 +248,14 @@ Einsatzbereitschaft
 1
 
 Angehörige des Polizeikorps im Bereitschaftsdienst müssen innert
-15 Minuten ihren Dienst im Einsatzraum Sarneraatal bzw. Engelberg
-aufnehmen können.
+15 Minuten ihren Dienst im Einsatzraum Sarneraatal bzw. Engelberg aufnehmen können.
 2
 
 Angehörige des Polizeikorps im Kommando-Pikett müssen in der Regel
 innert 30 Minuten ihren Dienst aufnehmen können.
 3
 
-Die Polizeikommandantin oder der Polizeikommandant kann in
-begründeten Fällen und soweit es sich mit den betrieblichen Bedürfnissen
-vereinbaren lässt, längere Zeiten für die Einsatzbereitschaft gemäss
-Absatz 1 und Absatz 2 bewilligen.
+Die Polizeikommandantin oder der Polizeikommandant kann in begründeten Fällen und soweit es sich mit den betrieblichen Bedürfnissen vereinbaren lässt, längere Zeiten für die Einsatzbereitschaft gemäss Absatz 1 und Absatz 2 bewilligen.
 Art. 15
 
 Aus- und Weiterbildung
@@ -315,17 +263,11 @@ Aus- und Weiterbildung
 1
 
 Die Angehörigen des Polizeikorps können zum Erhalt der polizeilichen
-Handlungskompetenzen zum Besuch von Weiterbildungen und zur
-Teilnahme
-an
-Trainings
-verpflichtet
-werden.
-Die
-Ausführungsbestimmungen über die Weiterbildung bei der kantonalen
-Verwaltung4) finden in diesen Fällen grundsätzlich keine Anwendung.
+Handlungskompetenzen zum Besuch von Weiterbildungen und zur Teilnahme an Trainings verpflichtet werden. Die Ausführungsbestimmungen
+über die Weiterbildung bei der kantonalen Verwaltung5) finden in diesen
+Fällen grundsätzlich keine Anwendung.
 
-4
+5)
 
 GDB 141.115
 5
@@ -338,14 +280,12 @@ Art. 16
 1
 
 Überstunden, die durch interkantonale Einsätze oder durch Expertenoder Lehrtätigkeiten an einer Schulinstitution entstehen, sind den direkt
-und den indirekt betroffenen Polizeiangehörigen, ausgenommen die
-Polizeikommandantin oder der Polizeikommandant, zum normalen
-Grundlohn pro Stunde zu entschädigen, soweit sie nicht abgebaut werden
-können und der Einsatz oder die Tätigkeit dem Kanton vergütet wird.
+und den indirekt betroffenen Polizeiangehörigen, ausgenommen die Polizeikommandantin oder der Polizeikommandant, zum normalen Grundlohn
+pro Stunde zu entschädigen, soweit sie nicht abgebaut werden können
+und der Einsatz oder die Tätigkeit dem Kanton vergütet wird.
 2
 
-Direkt betroffen sind die Polizeiangehörigen, die im interkantonalen
-Einsatz eingeteilt sind und dort Dienst leisten und die Polizeiangehörigen,
+Direkt betroffen sind die Polizeiangehörigen, die im interkantonalen Einsatz eingeteilt sind und dort Dienst leisten und die Polizeiangehörigen,
 welche die Experten- oder Lehrtätigkeit ausüben.
 3
 
@@ -358,9 +298,8 @@ Ausrüstungsgegenstände
 
 1
 
-Die von den Angehörigen des Polizeikorps gefassten persönlichen
-Ausrüstungsgegenstände verbleiben im Eigentum des Kantons und
-dürfen nur zu dienstlichen Zwecken verwendet werden.
+Die von den Angehörigen des Polizeikorps gefassten persönlichen Ausrüstungsgegenstände verbleiben im Eigentum des Kantons und dürfen
+nur zu dienstlichen Zwecken verwendet werden.
 2
 
 Die Dienstwaffe kann den Angehörigen des Polizeikorps auf Ersuchen
@@ -374,20 +313,8 @@ Funktionsstufen
 
 1
 
-Die Polizeifunktionen werden
-Staatspersonal bewertet.
-
-nach
-
-den
-
-Vorschriften
-
-für
-
+Die Polizeifunktionen werden nach den Vorschriften für das Staatspersonal bewertet.
 2
-
-das
 
 Besonders ausgebildete und erfahrene Angehörige des Polizeikorps mit
 vertieften Kenntnissen in wichtigen und anspruchsvollen Spezialgebieten
@@ -411,8 +338,7 @@ Polizist/in, Gefreiter, Korporal
 510.111
 
 Funktionen
-Fachverantwortlicher/e, Stv.
-Gruppenleiter/in
+Fachverantwortlicher/e, Stv. Gruppenleiter/in
 Gruppenleiter/in
 Stv. Abteilungsleiter/in
 Abteilungsleiter/in
@@ -441,15 +367,12 @@ Dienstgrade bei Funktionsänderung
 
 1
 
-Werden Angehörige des Polizeikorps infolge Veränderung ihrer
-beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der
-Regel den erworbenen Dienstgrad.
+Werden Angehörige des Polizeikorps infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 2
 
-Werden Angehörige des Polizeikorps wegen Verletzung von
-Dienstpflichten oder wegen Nichterfüllens der Leistungserwartungen in
-eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen
-Funktion angepasst werden.
+Werden Angehörige des Polizeikorps wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartungen in eine
+tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion
+angepasst werden.
 3. Polizeianwärterin und Polizeianwärter
 Art. 21
 
@@ -457,28 +380,17 @@ Anstellung
 
 1
 
-Die Voraussetzungen für die Anstellung als Polizeianwärterin oder
-Polizeianwärter richten sich sinngemäss nach den Bestimmungen für die
-Aufnahme
-ins
-Polizeikorps
-gemäss
-Art. 6
-dieser
-Ausführungsbestimmungen.
+Die Voraussetzungen für die Anstellung als Polizeianwärterin oder Polizeianwärter richten sich sinngemäss nach den Bestimmungen für die Aufnahme ins Polizeikorps gemäss Art. 6 dieser Ausführungsbestimmungen.
 Art. 22
 
 Besoldung
 
 1
 
-Die Polizeianwärterin oder der Polizeianwärter erhält während der
-Ausbildung eine angemessene Besoldung.
+Die Polizeianwärterin oder der Polizeianwärter erhält während der Ausbildung eine angemessene Besoldung.
 2
 
-Der Lohn wird aufgrund der Vorbildung sowie der Berufs- und
-Lebenserfahrung im Einzelfall in Absprache mit dem Personalamt
-festgelegt.
+Der Lohn wird aufgrund der Vorbildung sowie der Berufs- und Lebenserfahrung im Einzelfall in Absprache mit dem Personalamt festgelegt.
 
 7
 
@@ -489,9 +401,7 @@ Einsatz im Polizeikorps
 
 1
 
-In Bezug auf den praktischen Einsatz im Polizeikorps untersteht die
-Polizeianwärterin oder der Polizeianwärter sinngemäss den gleichen
-Vorschriften wie die Angehörigen des Polizeikorps.
+In Bezug auf den praktischen Einsatz im Polizeikorps untersteht die Polizeianwärterin oder der Polizeianwärter sinngemäss den gleichen Vorschriften wie die Angehörigen des Polizeikorps.
 2
 
 Die Polizeianwärterin oder der Polizeianwärter wird entsprechend dem
@@ -504,32 +414,25 @@ Entlassung, Austritt
 
 Bei Widerhandlung gegen die Ausführungsbestimmungen oder die von
 der Polizeikommandantin oder vom Polizeikommandanten erlassenen
-Dienstanweisungen und Befehle kann die Polizeianwärterin oder der
-Polizeianwärter fristlos entlassen werden.
+Dienstanweisungen und Befehle kann die Polizeianwärterin oder der Polizeianwärter fristlos entlassen werden.
 2
 
-Sind Fleiss, Leistung oder das persönliche Verhalten einer
-Polizeianwärterin oder eines Polizeianwärters ungenügend, so kann ihr
-oder ihm unter Einhaltung einer Frist von 14 Tagen gekündigt werden.
+Sind Fleiss, Leistung oder das persönliche Verhalten einer Polizeianwärterin oder eines Polizeianwärters ungenügend, so kann ihr oder ihm unter
+Einhaltung einer Frist von 14 Tagen gekündigt werden.
 3
 
-Die Polizeianwärterin oder der Polizeianwärter kann nach einer
-Kündigungsfrist von 14 Tagen aus dem Dienstverhältnis austreten.
+Die Polizeianwärterin oder der Polizeianwärter kann nach einer Kündigungsfrist von 14 Tagen aus dem Dienstverhältnis austreten.
 4
 
-Die Rückzahlung der
-vertraglichen Regelung.
+Die Rückzahlung der Ausbildungskosten richtet sich nach der vertraglichen Regelung.
+3a. Polizeiliche Massnahmen *
+Art. 24a *
 
-Ausbildungskosten
+Mitteilung nach Überwachung
 
-richtet
+1
 
-sich
-
-nach
-
-der
-
+Nach einer Überwachung gemäss Art. 22 Abs. 5 PolG gilt die Mitteilungspflicht laut Art. 283 StPO sinngemäss.
 4. Polizeilicher Zwang
 Art. 25
 
@@ -537,35 +440,28 @@ Grundsätze
 
 1
 
-Die Anwendung von polizeilichem Zwang ist nur Angehörigen des
-Polizeikorps erlaubt.
+Die Anwendung von polizeilichem Zwang ist nur Angehörigen des Polizeikorps erlaubt.
 2
 
 Angehörige des Polizeikorps, die polizeilichen Zwang ausüben, müssen
 dazu ausgebildet sein und regelmässig Trainings und Weiterbildungen
 absolvieren.
-3
 
-Die Polizeikommandantin oder der Polizeikommandant erlässt
-Dienstanweisungen über die Verwendung von Einsatzmitteln. Sie oder er
-berücksichtigt
-dabei
-den
-Stand
-der
-Technik,
-anerkannte
-Sicherheitsstandards und Empfehlungen von Fachinstitutionen.
-Art. 26
-1
-
-Meldepflicht
-
-Ist bei einem polizeilichen Einsatz eine Person verletzt worden, ist dem
-einsatzleitenden Offizier unverzüglich Bericht zu erstatten.
 8
 
 510.111
+3
+
+Die Polizeikommandantin oder der Polizeikommandant erlässt Dienstanweisungen über die Verwendung von Einsatzmitteln. Sie oder er berücksichtigt dabei den Stand der Technik, anerkannte Sicherheitsstandards
+und Empfehlungen von Fachinstitutionen.
+Art. 26
+
+Meldepflicht
+
+1
+
+Ist bei einem polizeilichen Einsatz eine Person verletzt worden, ist dem
+einsatzleitenden Offizier unverzüglich Bericht zu erstatten.
 Art. 27
 
 Einsatzmittel
@@ -573,9 +469,8 @@ a. Augenbinden
 
 1
 
-Der Einsatz von Augenbinden ist Angehörigen von Sondereinheiten
-vorbehalten und setzt voraus, dass dieser für den Schutz der
-Angehörigen der Sondereinheiten unerlässlich ist.
+Der Einsatz von Augenbinden ist Angehörigen von Sondereinheiten vorbehalten und setzt voraus, dass dieser für den Schutz der Angehörigen
+der Sondereinheiten unerlässlich ist.
 Art. 28
 
 b. Diensthunde
@@ -586,8 +481,7 @@ Die Einsatzfähigkeit der Diensthunde und ihrer Führerinnen und Führer
 ist regelmässig zu prüfen.
 2
 
-Für die Beurteilung der Einsatzfähigkeit sind die Vorgaben des
-„Schweizerischen Polizeihundeführer-Verbands“ zu berücksichtigen.
+Für die Beurteilung der Einsatzfähigkeit sind die Vorgaben des „Schweizerischen Polizeihundeführer-Verbands“ zu berücksichtigen.
 Art. 29
 
 c. Destabilisierungsgeräte
@@ -595,52 +489,33 @@ c. Destabilisierungsgeräte
 1
 
 Der Einsatz von Destabilisierungsgeräten erfolgt nach den Richtlinien
-der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und
-Polizeidirektoren (KKJPD). Die Polizeikommandantin oder der
-Polizeikommandant erlässt die notwendigen Dienstanweisungen.
+der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und Polizeidirektoren (KKJPD). Die Polizeikommandantin oder der Polizeikommandant erlässt die notwendigen Dienstanweisungen.
 Art. 30
 
 d. Schusswaffen
 
 1
 
-Jeder Schusswaffengebrauch ist unverzüglich dem einsatzleitenden
-Offizier zu melden.
+Jeder Schusswaffengebrauch ist unverzüglich dem einsatzleitenden Offizier zu melden.
 2
 
 Im täglichen Dienst wie auch bei Einsätzen der Sondergruppe Luchs
-wird Munition mit leicht deformierbaren Geschossen für Pistolen und
-Maschinenpistolen verwendet. Die Munition muss der Empfehlung der
+wird Munition mit leicht deformierbaren Geschossen für Pistolen und Maschinenpistolen verwendet. Die Munition muss der Empfehlung der
 KKJPD entsprechen.
 3
 
 Zu Übungszwecken kann mit anderen Munitionstypen und Geschossen
 trainiert werden.
-Art. 31
-1
-
-e. weitere Einsatzmittel
-
-Die
-Anwendung
-Polizeikommandantin
-Dienstanweisungen.
-
-von
-weiteren
-oder
-der
-
-Einsatzmitteln
-regelt
-Polizeikommandant
-
-die
-in
-
 9
 
 510.111
+Art. 31
+
+e. weitere Einsatzmittel
+
+1
+
+Die Anwendung von weiteren Einsatzmitteln regelt die Polizeikommandantin oder der Polizeikommandant in Dienstanweisungen.
 5. Private Sicherheitsunternehmen
 Art. 32
 
@@ -649,23 +524,16 @@ Bewilligungsverfahren
 1
 
 Bewilligungsgesuche gemäss Art. 42 ff. PolG sind beim Sicherheits- und
-Justizdepartement einzureichen.
+Sozialdepartement einzureichen.
 2
 
 Das Gesuch hat insbesondere Angaben zu machen über:
 a.
 das private Sicherheitsunternehmen;
 b.
-die Personalien der für das private Sicherheitsunternehmen
-verantwortlich zeichnenden Person, und
+die Personalien der für das private Sicherheitsunternehmen verantwortlich zeichnenden Person, und
 c.
-die
-anzubietenden
-oder
-zu
-leistenden
-privaten
-Sicherheitsdienstleistungen.
+die anzubietenden oder zu leistenden privaten Sicherheitsdienstleistungen.
 3
 
 Mit dem Gesuch sind folgende Unterlagen einzureichen:
@@ -676,22 +544,13 @@ Kopie der abgeschlossenen Betriebshaftpflichtversicherung;
 c.
 Kopien der gültigen Pässe oder gültigen Identitätskarten bzw. Kopie
 der Niederlassungsbewilligungen sowie Wohnsitzbescheinigungen
-für
-die
-verantwortlich
-zeichnende
-Person
-sowie
-die
-Sicherheitsangestellten;
+für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
 d.
 Auszüge aus dem schweizerischen Strafregister im Original, nicht
-älter als drei Monate, für die verantwortlich zeichnende Person
-sowie die Sicherheitsangestellten;
+älter als drei Monate, für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
 e.
 Leumundszeugnisse der Wohngemeinde im Original, nicht älter als
-drei Monate, für die verantwortlich zeichnende Person sowie die
-Sicherheitsangestellten;
+drei Monate, für die verantwortlich zeichnende Person sowie die Sicherheitsangestellten;
 f.
 Ausbildungsnachweise für die Sicherheitsangestellten.
 4
@@ -700,39 +559,19 @@ Für die Beurteilung des Gesuches können bei Bedarf weitere Unterlagen
 eingefordert werden.
 5
 
-Nach
-erteilter
-Bewilligung
-hat
-die
-für
-das
-private
-Sicherheitsunternehmen
-verantwortlich
-zeichnende
-Person
-sicherzustellen, dass die Voraussetzungen gemäss Art. 43 Abs. 1 PolG
-eingehalten bleiben. Die Kantonspolizei kann für die Überprüfung
-jederzeit entsprechende Nachweise einfordern.
-Art. 33
-1
+Nach erteilter Bewilligung hat die für das private Sicherheitsunternehmen verantwortlich zeichnende Person sicherzustellen, dass die Voraussetzungen gemäss Art. 43 Abs. 1 PolG eingehalten bleiben. Die Kantonspolizei kann für die Überprüfung jederzeit entsprechende Nachweise einfordern.
 
-Betriebshaftpflichtversicherung
-
-Die
-Erteilung
-einer
-Bewilligung
-setzt
-voraus,
-dass
-die
-Betriebshaftpflichtversicherung gemäss Art. 43 Abs. 1 Bst. e PolG eine
-Deckungssumme von mindestens drei Millionen Franken umfasst.
 10
 
 510.111
+Art. 33
+
+Betriebshaftpflichtversicherung
+
+1
+
+Die Erteilung einer Bewilligung setzt voraus, dass die Betriebshaftpflichtversicherung gemäss Art. 43 Abs. 1 Bst. e PolG eine Deckungssumme
+von mindestens drei Millionen Franken umfasst.
 6. Schlussbestimmungen
 Art. 34
 1
@@ -740,6 +579,12 @@ Art. 34
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
+
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2010, 54
+Geändert durch:
+- Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGs
+2016, 82)
 
 11
 
@@ -757,14 +602,24 @@ Element
 Fundstelle
 
 23.08.2010
+06.12.2016
+06.12.2016
 
 01.01.2011
+01.01.2017
+01.01.2017
 
 Erlass
+Titel 3a.
+Art. 24a
 
 Erstfassung
+eingefügt
+eingefügt
 
 OGS 2010, 54
+OGS 2016, 82
+OGS 2016, 82
 
 12
 
@@ -782,13 +637,23 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Titel 3a.
+Art. 24a
 
 23.08.2010
+06.12.2016
+06.12.2016
 
 01.01.2011
+01.01.2017
+01.01.2017
 
 Erstfassung
+eingefügt
+eingefügt
 
 OGS 2010, 54
+OGS 2016, 82
+OGS 2016, 82
 
 13
