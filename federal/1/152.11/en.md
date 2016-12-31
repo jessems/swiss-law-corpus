@@ -4,8 +4,8 @@ sr: "152.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20160101-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 to the Federal Act on Archiving
 (Archiving Ordinance)
-of 8 September 1999 (Status as of 1 January 2016)
+of 8 September 1999 (Status as of 1 January 2017)
 
 The Swiss Federal Council,
 based on Article 24 of the Archiving Act of 26 June 19981 (the Act),
@@ -64,7 +64,7 @@ SR 152.1
 
 152.11
 
-Fundamental Rights
+Freedom of Opinions and Informations
 
 4 The Department may amend or supplement Annexes 1 and 2 in consultation with
 
@@ -192,7 +192,7 @@ Federal Legislation, in force since 1 Aug. 2008 (AS 2007 4477, 2008 3452).
 
 152.11
 
-Fundamental Rights
+Freedom of Opinions and Informations
 
 Art. 8
 
@@ -333,7 +333,7 @@ Act or extended in accordance with Article 12 paragraph 2 of the Act.
 
 152.11
 
-Fundamental Rights
+Freedom of Opinions and Informations
 
 2 If there is an overriding and legitimate public or private interest in preventing the
 
@@ -472,7 +472,7 @@ AS 1999 2858
 
 152.11
 
-Fundamental Rights
+Freedom of Opinions and Informations
 
 Section 5
 
@@ -616,7 +616,7 @@ SR 235.11
 152.11
 Art. 27
 
-Fundamental Rights
+Freedom of Opinions and Informations
 
 Amendment of current legislation
 
@@ -713,7 +713,7 @@ Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
 
 152.11
 
-Fundamental Rights
+Freedom of Opinions and Informations
 
 Federal Department of the Environment, Transport, Energy and Communications
 –
@@ -840,7 +840,7 @@ Nuclear Safety Inspectorate (AS 2008 5747) and Annex No 1 of the Ordinance of
 
 152.11
 
-Fundamental Rights
+Freedom of Opinions and Informations
 
 Annex 316
 (Art. 14 para. 5)
@@ -865,5 +865,5 @@ list in the German version of the ArchO.
 
 14
 
-Amended by No I of the FDHA Ordinance of 22 Sept. 2015, in force since 1 Jan. 2016
-(AS 2015 3785).
+Amended by No I of the FDHA Ordinance of 2 Nov. 2016, in force since 1 Jan. 2017
+(AS 2016 3895).
