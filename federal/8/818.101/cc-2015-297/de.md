@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)"
 short: "EpG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-297-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-297-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Menschen
 818.101
 
 (Epidemiengesetz, EpG)
-vom 28. September 2012 (Stand am 1. Januar 2016)
+vom 28. September 2012 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 40 Absatz 2, 118 Absatz 2 Buchstabe b, 119 Absatz 2 und
@@ -641,12 +641,8 @@ verbieten.
 
 Krankheitsbekämpfung
 
-c.
-
-Er kann die Anforderungen an die Ausrüstung des geschlossenen Systems
-und an die Ausbildung der Personen festlegen, die mit Krankheitserregern
-umgehen.
-
+c.5 Er kann die Anforderungen an die Ausrüstung des geschlossenen Systems
+und an die Aus- oder Weiterbildung der Personen festlegen, die mit Krankheitserregern umgehen.
 d.
 
 Er kann die Kennzeichnung von Behältern, die Krankheitserreger enthalten,
@@ -695,19 +691,24 @@ Art. 32
 Durchsetzung der Massnahmen
 
 Die zuständigen kantonalen Behörden können die von ihnen angeordnete medizinische Überwachung, Quarantäne, Absonderung oder ärztliche Untersuchung zwangsweise durchsetzen.
+
+5
+
+10
+
+Fassung gemäss Anhang Ziff. 34 des BG vom 20. Juni 2014 über die Weiterbildung, in
+Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+
+818.101
+
+Epidemiengesetz
+
 Art. 33
 
 Identifizierung und Benachrichtigung
 
 Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann identifiziert und benachrichtigt
 werden.
-
-10
-
-818.101
-
-Epidemiengesetz
-
 Art. 34
 
 Medizinische Überwachung
@@ -760,19 +761,20 @@ Einschränkung bestimmter Tätigkeiten und der Berufsausübung
 
 dächtig ist oder Krankheitserreger ausscheidet, kann die Ausübung bestimmter
 Tätigkeiten oder ihres Berufs ganz oder teilweise untersagt werden. Sie kann verpflichtet werden, einen Wechsel des Wohnkantons, ihrer Tätigkeit oder Berufsausübung der zuständigen kantonalen Behörde unverzüglich zu melden.
+
+11
+
+818.101
+
+Krankheitsbekämpfung
+
 2 Ist einer Person die Ausübung bestimmter Tätigkeiten oder ihres Berufs ganz oder
 
 teilweise untersagt und wurde sie verpflichtet, einen Wechsel des Wohnkantons,
 ihrer Tätigkeit oder ihrer Berufsausübung zu melden, so informiert die zuständige
 kantonale Behörde die zuständige Behörde des betreffenden Kantons über das
 Verbot oder die Einschränkung.
-
-11
-
-818.101
 Art. 39
-
-Krankheitsbekämpfung
 
 Aufgaben der Ärztinnen und Ärzte
 
@@ -819,12 +821,14 @@ verhindern, dass übertragbare Krankheiten sich grenzüberschreitend ausbreiten.
 
 dig ist, kann das BAG Personen, die in die Schweiz einreisen oder aus der Schweiz
 ausreisen, verpflichten:
-
+a.
 12
 
-a.
-
 ihre Identität, Reiseroute und Kontaktdaten bekannt zu geben;
+
+818.101
+
+Epidemiengesetz
 
 b.
 
@@ -841,10 +845,6 @@ einen Nachweis einer ärztlichen Untersuchung vorzulegen;
 e.
 
 sich ärztlich untersuchen zu lassen.
-
-818.101
-
-Epidemiengesetz
 
 3 Das BAG kann Personen, die in die Schweiz einreisen, einer Massnahme nach den
 
@@ -863,7 +863,7 @@ Betriebliche Vorbereitung
 betrieblichen Vorbereitungen zur Umsetzung der Massnahmen nach Artikel 41. Sie
 verfügen über eigene Notfallpläne.
 2 Der Bundesrat bezeichnet die Betreiber von Hafenanlagen und die Flughafenhalter,
-welche die notwendigen Kapazitäten nach Anlage 1 B der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 20055 bereitstellen müssen.
+welche die notwendigen Kapazitäten nach Anlage 1 B der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 20056 bereitstellen müssen.
 
 Art. 43
 
@@ -874,6 +874,9 @@ Mitwirkungspflicht
 tend Personen befördern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen
 und Busstationen und Reiseveranstalter sind verpflichtet, bei der Durchführung der
 Massnahmen nach Artikel 41 mitzuwirken. Sie können im Rahmen ihrer betrieblichen und technischen Möglichkeiten verpflichtet werden:
+
+6
+
 a.
 
 Reisende über die Gefahren übertragbarer Krankheiten und die Möglichkeiten zu deren Verhütung und Bekämpfung zu informieren;
@@ -896,12 +899,6 @@ e.
 
 den Transport einer Person, die krank, krankheitsverdächtig, angesteckt, ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, in ein Spital oder in eine andere geeignete Institution zu ermöglichen.
 
-2 Sie müssen die notwendigen betrieblichen und personellen Kapazitäten zur Durch-
-
-führung der Massnahmen nach Absatz 1 bereitstellen.
-
-5
-
 SR 0.818.103
 
 13
@@ -909,6 +906,10 @@ SR 0.818.103
 818.101
 
 Krankheitsbekämpfung
+
+2 Sie müssen die notwendigen betrieblichen und personellen Kapazitäten zur Durch-
+
+führung der Massnahmen nach Absatz 1 bereitstellen.
 
 4. Abschnitt: Besondere Massnahmen
 Art. 44
@@ -918,7 +919,7 @@ Versorgung mit Heilmitteln
 1 Der Bundesrat stellt die Versorgung der Bevölkerung mit den wichtigsten zur
 
 Bekämpfung übertragbarer Krankheiten geeigneten Heilmitteln sicher, soweit er sie
-nicht durch Massnahmen nach dem Landesversorgungsgesetz vom 8. Oktober 19826
+nicht durch Massnahmen nach dem Landesversorgungsgesetz vom 8. Oktober 19827
 gewährleisten kann.
 2 Er kann Vorschriften erlassen über:
 
@@ -976,13 +977,7 @@ zung von Leichen.
 2 Er regelt den Leichentransport durch die Schweiz, vom Ausland in die Schweiz
 
 und von der Schweiz ins Ausland.
-Art. 47
-
-Bekämpfung von Organismen
-
-1 Treten Organismen auf, die Krankheitserreger auf den Menschen übertragen kön-
-
-nen, so ergreifen die zuständigen Bundesstellen und die kantonalen Stellen in gegen6
+7
 
 14
 
@@ -992,7 +987,13 @@ SR 531
 
 Epidemiengesetz
 
-seitiger Koordination die erforderlichen Massnahmen zur Bekämpfung dieser Organismen oder zur Verhütung ihres Auftretens.
+Art. 47
+
+Bekämpfung von Organismen
+
+1 Treten Organismen auf, die Krankheitserreger auf den Menschen übertragen kön-
+
+nen, so ergreifen die zuständigen Bundesstellen und die kantonalen Stellen in gegenseitiger Koordination die erforderlichen Massnahmen zur Bekämpfung dieser Organismen oder zur Verhütung ihres Auftretens.
 2 Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr Personen beför-
 
 dern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen und Busstationen
@@ -1041,6 +1042,12 @@ a.
 
 nachweislich über das Wissen und die Fähigkeit zur Entwicklung oder Produktion solcher Heilmittel verfügt;
 
+15
+
+818.101
+
+Krankheitsbekämpfung
+
 b.
 
 sich zur Herstellung solcher Heilmittel in der Schweiz verpflichtet; und
@@ -1048,12 +1055,8 @@ sich zur Herstellung solcher Heilmittel in der Schweiz verpflichtet; und
 c.
 
 die vorrangige Belieferung der Behörden mit solchen Heilmitteln in besonderen oder ausserordentlichen Lagen zusichert.
-15
 
-818.101
 Art. 52
-
-Krankheitsbekämpfung
 
 Abgeltungen an Laboratorien
 
@@ -1093,6 +1096,8 @@ terinnen und Vertretern des Bundes und der Kantone. Bei Bedarf können sie mit
 weiteren sachkundigen Personen ergänzt werden.
 3 Sie haben insbesondere folgende Aufgaben:
 
+16
+
 a.
 
 die Koordination der Massnahmen zur Vorbereitung auf Situationen, von
@@ -1110,6 +1115,10 @@ d.
 
 die Koordination der Information und Kommunikation;
 
+818.101
+
+Epidemiengesetz
+
 e.
 
 die Unterstützung des Einsatzorgans des Bundes bei der Bewältigung von
@@ -1118,13 +1127,6 @@ besonderen oder ausserordentlichen Lagen.
 4 Der Bundesrat regelt die Einsetzung und Führung des Koordinationsorgans und
 
 seiner Unterorgane.
-
-16
-
-818.101
-
-Epidemiengesetz
-
 Art. 55
 
 Einsatzorgan
@@ -1185,16 +1187,15 @@ Bearbeitung von Personendaten
 
 sem Gesetz betrauten öffentlichen und privaten Institutionen können Personendaten,
 einschliesslich Daten über die Gesundheit, bearbeiten oder bearbeiten lassen, soweit
-dies zur Identifizierung von kranken, krankheitsverdächtigen, angesteckten, ansteckungsverdächtigen und Krankheitserreger ausscheidenden Personen im Hinblick
-auf Massnahmen zum Schutz der öffentlichen Gesundheit, insbesondere zur Erkennung, Überwachung und Bekämpfung übertragbarer Krankheiten, erforderlich ist.
-2 Sie sind für die Einhaltung der Datenschutzvorschriften verantwortlich.
-
-17
+dies zur Identifizierung von kranken, krankheitsverdächtigen, angesteckten, anste17
 
 818.101
 
 Krankheitsbekämpfung
 
+ckungsverdächtigen und Krankheitserreger ausscheidenden Personen im Hinblick
+auf Massnahmen zum Schutz der öffentlichen Gesundheit, insbesondere zur Erkennung, Überwachung und Bekämpfung übertragbarer Krankheiten, erforderlich ist.
+2 Sie sind für die Einhaltung der Datenschutzvorschriften verantwortlich.
 3 Die Daten dürfen höchstens zehn Jahre aufbewahrt werden, es sei denn, die Be-
 
 sonderheiten der Krankheit erfordere eine längere Aufbewahrung. Sie werden anschliessend vernichtet oder anonymisiert.
@@ -1262,6 +1263,10 @@ men werden, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdäc
 
 18
 
+818.101
+
+Epidemiengesetz
+
 a.
 
 Daten zur Identität, die eine eindeutige Identifizierung und die Kontaktaufnahme ermöglichen;
@@ -1273,10 +1278,6 @@ Angaben über Reisewege, Aufenthaltsorte und Kontakte mit Personen, Tieren und G
 c
 
 Ergebnisse von medizinischen Untersuchungen;
-
-818.101
-
-Epidemiengesetz
 
 d.
 
@@ -1315,7 +1316,7 @@ Daten fest und regelt die Zugriffsrechte.
 9 Das Recht, Auskünfte über die Daten im Informationssystem zu erhalten, und das
 
 Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8 des
-Bundesgesetzes vom 19. Juni 19927 über den Datenschutz. Begehren um Auskunft
+Bundesgesetzes vom 19. Juni 19928 über den Datenschutz. Begehren um Auskunft
 über Personendaten und um Berichtigung sind an das BAG zur richten.
 Art. 61
 
@@ -1323,7 +1324,17 @@ Statistische Angaben
 
 Das Bundesamt für Statistik stellt dem BAG jährlich für statistische Zwecke die
 Daten aus der Todesursachenstatistik und der Medizinischen Statistik der Krankenhäuser zur Verfügung.
+
+8
+
+SR 235.1
+
+19
+
+818.101
 Art. 62
+
+Krankheitsbekämpfung
 
 Bekanntgabe von Personendaten an ausländische Behörden
 
@@ -1334,16 +1345,6 @@ sowie supranationalen und internationalen Organisationen Personendaten, einschli
 und insbesondere seine Gesetzgebung oder die supranationale oder internationale
 Organisation einen angemessenen Schutz der Persönlichkeit der betroffenen Person
 gewährleistet.
-7
-
-SR 235.1
-
-19
-
-818.101
-
-Krankheitsbekämpfung
-
 2 Insbesondere dürfen folgende Daten bekannt gegeben werden:
 
 a.
@@ -1399,6 +1400,12 @@ Die anordnende Behörde kann Personen, die aufgrund behördlicher Massnahmen
 nach den Artikeln 33–38 sowie 41 Absatz 3 Schäden erleiden, unter Berücksichtigung der wirtschaftlichen Verhältnisse dieser Personen entschädigen, soweit die
 Schäden nicht anderweitig gedeckt werden.
 
+20
+
+818.101
+
+Epidemiengesetz
+
 2. Abschnitt:
 Entschädigung und Genugtuung bei Schäden aus Impffolgen
 Art. 64
@@ -1413,13 +1420,6 @@ geschädigt wird, hat Anspruch auf eine Entschädigung.
 2 Eine Entschädigung wird nur gewährt, soweit der Schaden mit zumutbaren Bemü-
 
 hungen nicht anderweitig gedeckt werden kann.
-
-20
-
-818.101
-
-Epidemiengesetz
-
 Art. 65
 
 Genugtuung
@@ -1427,7 +1427,7 @@ Genugtuung
 1 Wer
 
 durch eine behördlich angeordnete oder behördlich empfohlene Impfung
-geschädigt wird, hat Anspruch auf Genugtuung, wenn die Schwere der Beeinträchtigung dies rechtfertigt; die Artikel 47 und 49 des Obligationenrechts8 sind sinngemäss anwendbar.
+geschädigt wird, hat Anspruch auf Genugtuung, wenn die Schwere der Beeinträchtigung dies rechtfertigt; die Artikel 47 und 49 des Obligationenrechts9 sind sinngemäss anwendbar.
 2 Die Genugtuung wird nach der Schwere der Beeinträchtigung bemessen.
 3 Sie beträgt höchstens 70 000 Franken.
 4 Eine Genugtuung wird nur gewährt, soweit Dritte keine oder keine genügende
@@ -1464,6 +1464,16 @@ erfolgt ist, die Kosten der Entschädigung oder Genugtuung je zur Hälfte.
 2 Bei obligatorischen Impfungen trägt die vollen Kosten der Entschädigung oder
 
 Genugtuung:
+9
+
+SR 220
+
+21
+
+818.101
+
+Krankheitsbekämpfung
+
 a.
 
 der Bund, wenn er die Impfung für obligatorisch erklärt hat;
@@ -1480,17 +1490,6 @@ Zuständigkeit und Verfahren
 
 fragen und des betroffenen Kantons, ob eine Entschädigung oder eine Genugtuung
 ausgerichtet wird.
-
-8
-
-SR 220
-
-21
-
-818.101
-
-Krankheitsbekämpfung
-
 2 Wer
 
 eine Entschädigung oder eine Genugtuung beansprucht, muss glaubhaft
@@ -1538,30 +1537,27 @@ Kosten für die Versorgung mit Heilmitteln
 1 Der Bund trägt die Kosten für die Versorgung der Bevölkerung mit Heilmitteln
 
 nach Artikel 44.
-2 Werden Heilmittel abgegeben, so richtet sich die Übernahme der Kosten nach den
-
-Voraussetzungen:
-a.
-
-9
 
 22
-
-des Bundesgesetzes vom 18. März 19949 über die Krankenversicherung;
-
-SR 832.10
 
 818.101
 
 Epidemiengesetz
 
+2 Werden Heilmittel abgegeben, so richtet sich die Übernahme der Kosten nach den
+
+Voraussetzungen:
+a.
+
+des Bundesgesetzes vom 18. März 199410 über die Krankenversicherung;
+
 b.
 
-des Bundesgesetzes vom 20. März 198110 über die Unfallversicherung;
+des Bundesgesetzes vom 20. März 198111 über die Unfallversicherung;
 
 c.
 
-des Bundesgesetzes vom 19. Juni 199211 über die Militärversicherung.
+des Bundesgesetzes vom 19. Juni 199212 über die Militärversicherung.
 
 3 Werden die Kosten nicht oder nicht vollständig nach Absatz 2 übernommen, so
 
@@ -1601,14 +1597,12 @@ Art. 77
 Aufsicht und Koordination
 
 1 Der Bund beaufsichtigt den Vollzug dieses Gesetzes durch die Kantone.
-2 Er
-
-koordiniert die Vollzugsmassnahmen der Kantone, soweit ein Interesse an
-einem einheitlichen Vollzug besteht.
 
 10
 11
+12
 
+SR 832.10
 SR 832.20
 SR 833.1
 
@@ -1617,6 +1611,11 @@ SR 833.1
 818.101
 
 Krankheitsbekämpfung
+
+2 Er
+
+koordiniert die Vollzugsmassnahmen der Kantone, soweit ein Interesse an
+einem einheitlichen Vollzug besteht.
 
 3 Er kann zu diesem Zweck:
 
@@ -1690,10 +1689,8 @@ den Leichentransport über die Landesgrenze hinweg.
 onen sowie mit internationalen Organisationen zusammen.
 3 Das BAG übernimmt die Aufgaben der nationalen Anlaufstelle nach den Interna-
 
-tionalen Gesundheitsvorschriften (2005) vom 23. Mai 200512. Insbesondere meldet
-es der WHO Ereignisse, die zu einer gesundheitlichen Notlage von internationaler
-Tragweite führen können.
-12
+tionalen Gesundheitsvorschriften (2005) vom 23. Mai 200513. Insbesondere meldet
+13
 
 24
 
@@ -1703,6 +1700,8 @@ SR 0.818.103
 
 Epidemiengesetz
 
+es der WHO Ereignisse, die zu einer gesundheitlichen Notlage von internationaler
+Tragweite führen können.
 Art. 81
 
 Evaluation
@@ -1714,7 +1713,7 @@ Art. 82
 
 Vergehen
 
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch13 vorliegt,
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch14 vorliegt,
 
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
 a.
@@ -1744,7 +1743,7 @@ Art. 83
 
 1 Mit Busse wird bestraft, wer vorsätzlich:
 
-13
+14
 
 a.
 
@@ -1777,14 +1776,6 @@ g.
 
 sich einer angeordneten medizinischen Überwachung entzieht (Art. 34);
 
-h.
-
-sich einer angeordneten Quarantäne oder Absonderung entzieht (Art. 35);
-
-i.
-
-sich einer angeordneten ärztlichen Untersuchung entzieht (Art. 36);
-
 SR 311.0
 
 25
@@ -1792,6 +1783,14 @@ SR 311.0
 818.101
 
 Krankheitsbekämpfung
+
+h.
+
+sich einer angeordneten Quarantäne oder Absonderung entzieht (Art. 35);
+
+i.
+
+sich einer angeordneten ärztlichen Untersuchung entzieht (Art. 36);
 
 j.
 
@@ -1818,7 +1817,7 @@ Zuständigkeit und Verwaltungsstrafrecht
 2 Die Artikel 6, 7 (Widerhandlung in Geschäftsbetrieben) und 15 (Urkundenfäl-
 
 schung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom
-22. März 197414 über das Verwaltungsstrafrecht gelten auch für die kantonalen
+22. März 197415 über das Verwaltungsstrafrecht gelten auch für die kantonalen
 Behörden.
 
 12. Kapitel: Schlussbestimmungen
@@ -1829,24 +1828,24 @@ Aufhebung bisherigen Rechts
 Folgende Bundesgesetze werden aufgehoben:
 1.
 
-Bundesgesetz vom 18. Dezember 197015 über die Bekämpfung übertragbarer Krankheiten des Menschen;
+Bundesgesetz vom 18. Dezember 197016 über die Bekämpfung übertragbarer Krankheiten des Menschen;
 
 2.
 
-Bundesgesetz vom 13. Juni 192816 betreffend Massnahmen gegen die Tuberkulose.
+Bundesgesetz vom 13. Juni 192817 betreffend Massnahmen gegen die Tuberkulose.
 
 Art. 86
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…17
+…18
 
-14
 15
-
 16
+
 17
+18
 
 26
 
@@ -1869,7 +1868,7 @@ Art. 87
 
 1 Bewilligungen nach den Artikeln 5 Absatz 1bis, 29a Absatz 1 und 29c Absatz 2 des
 
-Epidemiengesetzes vom 18. Dezember 197018 bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
+Epidemiengesetzes vom 18. Dezember 197019 bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
 2 Anerkennungen nach Artikel 5 Absatz 1 des Epidemiengesetzes vom 18. Dezem-
 
 ber 1970 bleiben bis zum Ablauf der Gültigkeitsdauer, höchstens aber bis fünf Jahre
@@ -1886,10 +1885,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 201619
+Inkrafttreten: 1. Januar 201620
 
-18
 19
+20
 
 AS 1997 1155, 2001 2790
 BRB vom 29. April 2015
