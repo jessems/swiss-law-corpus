@@ -4,23 +4,19 @@ sr: "142.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)"
 lang: "rm"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20161001/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20161001-rm-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20170101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 142.20
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha federala
 davart las persunas estras
 (LEst)1
-dals 16 da december 2005 (versiun dal 1. d’october 2016)
-
-Attenziun: Las midadas per ils 1.1.2017 n’èn betg anc integradas.
-Attenziun: Las midadas per ils 1.1.2018 n’èn betg anc integradas.
-Attenziun: Las midadas per ils 29.9.2019 n’èn betg anc integradas.
+dals 16 da december 2005 (versiun dal 1. da schaner 2017)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 121 alinea 1 da la Constituziun federala2,
@@ -49,19 +45,19 @@ vegnids concludids da la Svizra.
 2 Per persunas ch’èn burgaisas dals stadis commembers da la Communitad europeica
 (CE), per lur confamigliaras e per lur confamigliars sco er per lavurantas e per lavurants che vegnan tramess en Svizra da patrunas e da patruns che han lur domicil u
 lur sedia en in da quels stadis vala questa lescha mo, uschenavant che la Cunvegna
-dals 21 da zercladur 19994 tranter la Confederaziun svizra d’ina vart e la Commu-
+dals 21 da zercladur 19994 tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da
 
-CULF 2007 5437
+AS 2007 5437
 1
-Versiun tenor la cifra I da la LF dals 18 da zercladur 2010 (Admissiun facilitada da
-persunas estras che han in diplom svizzer da scola auta), en vigur dapi il
-1. da schaner 2011 (CULF 2010 5957; Fegl uffizial federal 2010 427 445).
+Versiun tenor la cifra I da la LF dals 18 da zercl. 2010 (Admissiun facilitada da persunas
+estras che han in diplom svizzer da scola auta), en vigur dapi il 1. da schan. 2011
+(AS 2010 5957; BBl 2010 427 445).
 2
-CS 101
+SR 101
 3
-Fegl uffizial federal 2002 3709
+BBl 2002 3709
 4
-CS 0.142.112.681
+SR 0.142.112.681
 
 1
 
@@ -69,7 +65,6 @@ CS 0.142.112.681
 
 Migraziun
 
-nitad europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da
 persunas na cuntegna naginas disposiziuns divergentas u uschenavant che questa
 lescha prevesa disposiziuns pli favuraivlas.
 3 Per persunas ch’èn burgaisas dals stadis commembers da l’Associaziun europeica
@@ -113,6 +108,9 @@ Integraziun
 
 basa da las valurs da la Constituziun federala sco er sin basa dal respect vicendaivel
 e da la toleranza vicendaivla.
+2 L’integraziun duai pussibilitar a persunas estras che han ina dimora durabla e lega-
+
+la en Svizra da prender part da la vita economica, sociala e culturala da la societad.
 
 5
 6
@@ -121,25 +119,20 @@ e da la toleranza vicendaivla.
 
 2
 
-CS 0.632.31; per la relaziun tranter la Svizra ed il Liechtenstein vala il Protocol dals
-21 da zercladur 2001 ch’è ina part integrala da la cunvegna.
-Integrà tras l’art. 127 LEst (CULF 2008 5405 art. 2 lit. a). Versiun tenor la cifra I da la LF
-dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la realisaziun da las cunvegnas
+SR 0.632.31; per la relaziun tranter la Svizra ed il Liechtenstein vala il Protocol dals
+21 da zercl. 2001 ch’è ina part integrala da la cunvegna.
+Integrà tras l’art. 127 LEst (AS 2008 5405 art. 2 lit. a). Versiun tenor la cifra I da la LF
+dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la realisaziun da las cunvegnas
 d’associaziun a la reglamentaziun da Schengen e da Dublin), en vigur dapi ils
-12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-Integrà tras la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
+12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
+Integrà tras la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
 realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
-en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
+en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
 
 Lescha federala davart las persunas estras
 
 142.20
 
-2 L’integraziun duai pussibilitar a persunas estras che han ina dimora durabla e lega-
-
-la en Svizra da prender part da la vita economica, sociala e culturala da la societad.
 3 L’integraziun premetta tant la voluntad correspundenta da las persunas estras sco
 
 er l’avertadad da la populaziun svizra.
@@ -190,6 +183,7 @@ emess da la represchentanza svizra a l’exteriur u d’ina autra autoritad che 
 2 Sch’il visum per ina dimora, per la quala i na sto betg vegnir dumandada ina per-
 
 missiun (art. 10), vegn refusà, decretescha la represchentanza estra – tut tenor il
+
 8
 
 9
@@ -198,14 +192,14 @@ missiun (art. 10), vegn refusà, decretescha la represchentanza estra – tut te
 12
 
 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-CS 311.0
-CS 321.0
-Abolì per ils 12 da december 2008 tras l’art. 127 LEst, en vigur dapi ils
-12 da december 2008 (CULF 2008 5405 art. 2 lit. a).
-Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da december 2008 (CULF 2008 5405
-art. 2 lit. a).
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+SR 311.0
+SR 321.0
+Abolì per ils 12 da dec. 2008 tras l’art. 127 LEst, en vigur dapi ils 12 da dec. 2008
+(AS 2008 5405 art. 2 lit. a).
+Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da dec. 2008 (AS 2008 5405 art. 2
+lit. a).
 
 3
 
@@ -239,7 +233,7 @@ ch’è cumpetenta per la controlla da cunfin ina disposiziun da spedida tenor l
 cunfin tenor Schengen20 vegnan reintroducidas temporarmain e sche l’entrada en
 Svizra vegn refusada, decretescha l’autoritad ch’è cumpetenta per la controlla da
 cunfin ina disposiziun motivada e contestabla sin il formular tenor l’agiunta V part B
-
+dal Codex da cunfin tenor Schengen. La refusa d’entrar en Svizra po vegnir exequida immediatamain. In recurs n’ha betg in effect suspensiv.21
 13
 
 14
@@ -253,40 +247,40 @@ cunfin ina disposiziun motivada e contestabla sin il formular tenor l’agiunta 
 
 20
 
+21
+
 4
 
-La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schaner 2015
-applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da november 2004 davart las
-publicaziuns uffizialas (CULF 2004 4937). Questas adattaziuns èn vegnidas fatgas en tut
-il text.
-Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
+La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schan. 2015
+applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da nov. 2004 davart las publicaziuns
+uffizialas (AS 2004 4937). Questas adattaziuns èn vegnidas fatgas en tut il text.
+Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
 diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-CS 172.021
-Integrà tras l’art. 2 cifra 1 dal COF dals 11 da december 2009 (Approvaziun e realisaziun
-dals barats da notas concernent il sistem d’infurmaziun per ils visums; CULF 2010 2063;
-Fegl uffizial federal 2009 4245). Versiun tenor la cifra I da la LF dals
-20 da zercladur 2014 (Violaziun da l’obligaziun da diligenza e d’annunzia tras las
-interpresas d’aviatica; sistems d’infurmaziun), en vigur dapi il 1. d’october 2015
-(CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da december 2008 (CULF 2008 5405
-art. 2 lit. a).
-Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da december 2008 (CULF 2008 5405
-art. 2 lit. a).
-Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+SR 172.021
+Integrà tras l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 (Approvaziun e realisaziun dals
+barats da notas concernent il sistem d’infurmaziun per ils visums; AS 2010 2063;
+BBl 2009 4245). Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da
+l’obligaziun da diligenza e d’annunzia tras las interpresas d’aviatica; sistems
+d’infurmaziun), en vigur dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da dec. 2008 (AS 2008 5405 art. 2
+lit. a).
+Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da dec. 2008 (AS 2008 5405 art. 2
+lit. a).
+Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la
 surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
+dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
 Ordinaziun (CE) nr. 562/2006 dal Parlament europeic e dal Cussegl dals 15 da mars 2006
 davart in Codex cuminaivel per il surpassament dals cunfins tras persunas (Codex da
 cunfin tenor Schengen), Fegl uffizial L 105 dals 13 d’avrigl 2006, p. 1; midà l’ultima
-giada tras l’Ordinaziun (UE) nr. 1051/2013, Fegl uffizial L 295 dals 6 da november 2013,
-p. 1.
+giada tras l’Ordinaziun (UE) nr. 1051/2013, Fegl uffizial L 295 dals 6 da nov. 2013, p. 1.
+Integrà tras l’art. 2 dal COF dals 13 da zercl. 2008 davart l’approvaziun e la realisaziun
+dal barat da notas tranter la Svizra e la Communitad europeica concernent la surpigliada
 
 Lescha federala davart las persunas estras
 
 142.20
 
-dal Codex da cunfin tenor Schengen. La refusa d’entrar en Svizra po vegnir exequida immediatamain. In recurs n’ha betg in effect suspensiv.21
 Art. 822
 Art. 9
 
@@ -330,28 +324,7 @@ succeda gratuitamain.
 3 En cas d’ina activitad da gudogn dependenta sto la permissiun vegnir dumandada
 
 tras la patruna u tras il patrun.
-
-21
-
-22
-
-Integrà tras l’art. 2 dal COF dals 13 da zercladur 2008 davart l’approvaziun e la
-realisaziun dal barat da notas tranter la Svizra e la Communitad europeica concernent la
-surpigliada dal Codex da cunfin tenor Schengen (CULF 2008 5629 5405 art. 2 lit. b).
-Versiun tenor l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da l’Ordinaziun
-(UE) nr. 1051/2013 davart la midada dal Codex da cunfin tenor Schengen cun l’intent da
-fixar ina regulaziun cuminaivla per reintroducir temporarmain las controllas als cunfins
-interns), en vigur dapi il 1. da mars 2015 (CULF 2015 535;
-Fegl uffizial federal 2014 3373).
-Abolì per ils 12 da december 2008 tras l’art. 127 LEst), en vigur dapi ils
-12 da december 2008 (CULF 2008 5405 art. 2 lit. a).
-
-5
-
-142.20
 Art. 12
-
-Migraziun
 
 Obligaziun d’annunzia
 
@@ -359,6 +332,23 @@ Obligaziun d’annunzia
 
 dimora u ina permissiun da domicil ston s’annunziar tar l’autoritad ch’è cumpetenta
 al lieu da domicil en Svizra, e quai avant che la dimora, che na basegna betg ina permissiun, scada u avant che cumenzar cun in’activitad da gudogn.
+
+22
+
+dal Codex da cunfin tenor Schengen (AS 2008 5629 5405 art. 2 lit. b). Versiun tenor
+l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da l’Ordinaziun (UE)
+nr. 1051/2013 davart la midada dal Codex da cunfin tenor Schengen cun l’intent da fixar
+ina regulaziun cuminaivla per reintroducir temporarmain las controllas als cunfins
+interns), en vigur dapi il 1. da mars 2015 (AS 2015 535; BBl 2014 3373).
+Abolì per ils 12 da dec. 2008 tras l’art. 127 LEst), en vigur dapi ils 12 da dec. 2008
+(AS 2008 5405 art. 2 lit. a).
+
+5
+
+142.20
+
+Migraziun
+
 2 Persunas estras ston s’annunziar tar l’autoritad ch’è cumpetenta al nov lieu da do-
 
 micil, sch’ellas dischlocheschan en in’autra vischnanca u en in auter chantun.
@@ -557,9 +547,9 @@ cunfinarias u sco cunfinaris, sche:
 
 8
 
-Integrà tras la cifra I da la LF dals 18 da zercladur 2010 (Admissiun facilitada da
-persunas estras che han in diplom svizzer da scola auta), en vigur dapi il
-1. da schaner 2011 (CULF 2010 5957; Fegl uffizial federal 2010 427 445).
+Integrà tras la cifra I da la LF dals 18 da zercl. 2010 (Admissiun facilitada da persunas
+estras che han in diplom svizzer da scola auta), en vigur dapi il 1. da schan. 2011 (AS
+2010 5957; BBl 2010 427 445).
 
 Lescha federala davart las persunas estras
 
@@ -632,15 +622,15 @@ a.
 
 han cuntanschì ina vegliadetgna minimala che vegn fixada dal Cussegl federal;
 
-Versiun tenor la cifra I da la LF dals 18 da zercladur 2010 (Admissiun facilitada da
-persunas estras che han in diplom svizzer da scola auta), en vigur dapi il
-1. da schaner 2011 (CULF 2010 5957; Fegl uffizial federal 2010 427 445).
-Versiun tenor la cifra I da la LF dals 18 da zercladur 2010 (Admissiun facilitada da
-persunas estras che han in diplom svizzer da scola auta), en vigur dapi il
-1. da schaner 2011 (CULF 2010 5957; Fegl uffizial federal 2010 427 445).
-Integrà tras la cifra I da la LF dals 18 da zercladur 2010 (Admissiun facilitada da
-persunas estras che han in diplom svizzer da scola auta), en vigur dapi il
-1. da schaner 2011 (CULF 2010 5957; Fegl uffizial federal 2010 427 445).
+Versiun tenor la cifra I da la LF dals 18 da zercl. 2010 (Admissiun facilitada da persunas
+estras che han in diplom svizzer da scola auta), en vigur dapi il 1. da schan. 2011 (AS
+2010 5957; BBl 2010 427 445).
+Versiun tenor la cifra I da la LF dals 18 da zercl. 2010 (Admissiun facilitada da persunas
+estras che han in diplom svizzer da scola auta), en vigur dapi il 1. da schan. 2011 (AS
+2010 5957; BBl 2010 427 445).
+Integrà tras la cifra I da la LF dals 18 da zercl. 2010 (Admissiun facilitada
+da persunas estras che han in diplom svizzer da scola auta), en vigur dapi il
+1. da schan. 2011 (AS 2010 5957; BBl 2010 427 445).
 
 9
 
@@ -693,36 +683,36 @@ f.
 
 pussibilitar dimoras en il rom da projects d’agid e da svilup per la collavuraziun economica e tecnica;
 
-g.
-
-facilitar il barat economic, scientific e cultural internaziunal sco er la furmaziun supplementara professiunala;
-
+g.28 facilitar il barat economic, scientific e cultural internaziunal sco er la scolaziun professiunala e la furmaziun supplementara professiunala;
 h.
 
 simplifitgar – per motivs dal manaschi – il transfer da persunas che appartegnan al cader superiur sco er da spezialistas e da spezialists indispensabels
 en interpresas ch’èn activas sin plaun internaziunal;
 
-i.28 …
-j.
+i.29 …
 
 27
 
 28
+29
 
 10
 
-pussibilitar ina dimora da furmaziun supplementara en Svizra ad emploiadas
-ed ad emploiads au pair che vegnan intermediads d’ina organisaziun renconuschida;
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 23 da december 2011 davart la
-protecziun da perditgas ordaifer las proceduras, en vigur dapi il 1. da schaner 2013
-(CULF 2012 6715; Fegl uffizial federal 2011 1).
-Abolì tras la cifra I da la LF dals 18 da zercladur 2010 (Admissiun facilitada da
-persunas estras che han in diplom svizzer da scola auta), en vigur dapi il
-1. da schaner 2011 (CULF 2010 5957; Fegl uffizial federal 2010 427 445).
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 23 da dec. 2011 davart la protecziun da
+perditgas ordaifer las proceduras, en vigur dapi il 1. da schan. 2013 (AS 2012 6715;
+BBl 2011 1).
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da zercl. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+Abolì tras la cifra I da la LF dals 18 da zercl. 2010 (Admissiun facilitada da persunas estras che han in diplom svizzer da scola auta), en vigur dapi il 1. da schan. 2011 (AS
+2010 5957; BBl 2010 427 445).
 
 Lescha federala davart las persunas estras
 
 142.20
+
+j.
+
+pussibilitar ina dimora da furmaziun supplementara en Svizra ad emploiadas
+ed ad emploiads au pair che vegnan intermediads d’ina organisaziun renconuschida;
 
 k.
 
@@ -733,7 +723,7 @@ l.
 
 reglar l’activitad da gudogn sco er la participaziun a programs d’occupaziun
 da requirentas e da requirents d’asil (art. 43 da la Lescha d’asil dals 26 da
-zercladur 199829, LAsil), da persunas admessas provisoricamain (art. 85) e
+zercladur 199830, LAsil), da persunas admessas provisoricamain (art. 85) e
 da persunas che basegnan protecziun (art. 75 LAsil).
 
 2 Il Cussegl federal fixescha las cundiziuns generalas e regla la procedura.
@@ -775,13 +765,9 @@ Art. 33
 Permissiun da dimora
 
 1 La permissiun da dimora vegn concedida per dimoras d’ina durada da passa 1 onn.
-2 Ella vegn concedida per in tschert intent da dimora e po vegnir colliada cun ulte-
+30
 
-riuras cundiziuns.
-
-29
-
-CS 142.31
+SR 142.31
 
 11
 
@@ -789,6 +775,9 @@ CS 142.31
 
 Migraziun
 
+2 Ella vegn concedida per in tschert intent da dimora e po vegnir colliada cun ulte-
+
+riuras cundiziuns.
 3 Ella ha ina durada limitada e po vegnir prolungada, sch’i n’èn avant maun nagins
 
 motivs da revocaziun tenor l’artitgel 62.
@@ -821,8 +810,8 @@ sin basa d’ina permissiun da dimora, sch’ina integraziun ha gì lieu cun suc
 5 Dimoras temporaras na vegnan betg messas a quint a la dimora nuninterrutta du-
 
 rant ils ultims 5 onns tenor ils alineas 2 litera a e 4. Dimoras per ina scolaziun u per
-ina furmaziun supplementara (art. 27) vegnan messas a quint, sche la persuna pertutgada è – suenter ch’ella ha terminà la scolaziun u la furmaziun supplementara – stada 2
-onns nuninterruttamain en possess d’ina permissiun per ina dimora durabla.30
+ina furmaziun supplementara (art. 27) vegnan messas a quint, sche la persuna pertutgada è – suenter ch’ella ha terminà la scolaziun u la furmaziun supplementara – stada
+2 onns nuninterruttamain en possess d’ina permissiun per ina dimora durabla.31
 Art. 35
 
 Permissiun da cunfinarias e da cunfinaris
@@ -839,26 +828,27 @@ cunfinaris po vegnir colliada cun ulteriuras cundiziuns.
 
 la permissiun da cunfinarias e da cunfinaris, sch’i n’èn avant maun nagins motivs da
 revocaziun tenor l’artitgel 62.
+
+31
+
+12
+
+Versiun tenor la cifra I da la LF dals 18 da zercl. 2010 (Admissiun facilitada da persunas
+estras che han in diplom svizzer da scola auta), en vigur dapi il 1. da schan. 2011 (AS
+2010 5957; BBl 2010 427 445).
+
+Lescha federala davart las persunas estras
+
 Art. 36
+
+142.20
 
 Lieu da domicil
 
 Persunas cun ina permissiun da dimora curta, cun ina permissiun da dimora u cun
 ina permissiun da domicil pon tscherner libramain lur lieu da domicil entaifer quel
 chantun che ha concedì la permissiun.
-30
-
-12
-
-Versiun tenor la cifra I da la LF dals 18 da zercladur 2010 (Admissiun facilitada da
-persunas estras che han in diplom svizzer da scola auta), en vigur dapi il
-1. da schaner 2011 (CULF 2010 5957; Fegl uffizial federal 2010 427 445).
-
-Lescha federala davart las persunas estras
-
 Art. 37
-
-142.20
 
 Midada dal lieu da domicil en in auter chantun
 
@@ -906,17 +896,18 @@ l’emprim ina permissiun dal nov chantun. Suenter in’activitad da gudogn nuni
 
 midar la plazza, sche las premissas tenor ils artitgels 21 e 22 èn ademplidas. Suenter
 in’activitad da gudogn nuninterrutta da 5 onns exista in dretg da midar la plazza.
-3 A persunas cun ina permissiun da cunfinarias e da cunfinaris po vegnir concedì da
-
-midar ad in’activitad da gudogn independenta, sche las premissas tenor l’artitgel 19
-litera a e b èn ademplidas.
 
 13
 
 142.20
-Art. 40
 
 Migraziun
+
+3 A persunas cun ina permissiun da cunfinarias e da cunfinaris po vegnir concedì da
+
+midar ad in’activitad da gudogn independenta, sche las premissas tenor l’artitgel 19
+litera a e b èn ademplidas.
+Art. 40
 
 Autoritad da permissiun e decisiun preliminara areguard
 il martgà da lavur
@@ -950,39 +941,37 @@ ina permissiun da domicil per ina durada da 5 onns.
 4 Il document da legitimaziun po vegnir munì cun in chip da datas. Quel cuntegna il
 
 maletg da la fatscha, las improntas dals dets da la possessura u dal possessur e las
-datas ch’èn cuntegnidas en las lingias legiblas d’ina maschina.31
+datas ch’èn cuntegnidas en las lingias legiblas d’ina maschina.32
 5 Il Cussegl federal fixescha tge persunas che disponan d’in document da legitima-
 
-ziun munì cun in chip e tge datas che ston esser arcunadas sin quel.32
+ziun munì cun in chip e tge datas che ston esser arcunadas sin quel.33
 6 Il SEM fixescha la furma ed il cuntegn dals documents da legitimaziun. El po
 
 surdar la producziun dals documents da legitimaziun per part u dal tuttafatg a terzas
-persunas.33
-
-31
+persunas.34
 
 32
 
 33
 
+34
+
 14
 
-Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 (Ulteriur svilup dal
-possess actual da Schengen ed introducziun da las datas biometricas en ils documents da
-legitimaziun da persunas estras), en vigur dapi ils 24 da schaner 2011 (CULF 2011 175;
-Fegl uffizial federal 2010 51).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 (Ulteriur svilup dal possess
+Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 (Ulteriur svilup dal possess
 actual da Schengen ed introducziun da las datas biometricas en ils documents da
-legitimaziun da persunas estras), en vigur dapi ils 24 da schaner 2011 (CULF 2011 175;
-Fegl uffizial federal 2010 51).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 (Ulteriur svilup dal possess
+legitimaziun da persunas estras), en vigur dapi ils 24 da schan. 2011 (AS 2011 175;
+BBl 2010 51).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 (Ulteriur svilup dal possess
 actual da Schengen ed introducziun da las datas biometricas en ils documents da
-legitimaziun da persunas estras), en vigur dapi ils 24 da schaner 2011 (CULF 2011 175;
-Fegl uffizial federal 2010 51).
+legitimaziun da persunas estras), en vigur dapi ils 24 da schan. 2011 (AS 2011 175;
+BBl 2010 51).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 (Ulteriur svilup dal possess
+actual da Schengen ed introducziun da las datas biometricas en ils documents da
 
 Lescha federala davart las persunas estras
 
-Art. 41a34
+Art. 41a35
 
 142.20
 
@@ -997,7 +986,7 @@ cunvegnas d’associaziun a la reglamentaziun da Schengen sco er cun auters stad
 davart la lectura da las improntas dals dets ch’èn arcunadas sin il chip da datas,
 uschenavant ch’ils stadis correspundents disponan d’ina protecziun da datas ch’è
 equivalenta a quella da la Svizra.
-Art. 41b35
+Art. 41b36
 
 Post per la producziun dals documents da legitimaziun biometrics
 
@@ -1027,7 +1016,7 @@ e commembers dal cussegl d’administraziun, d’in auter organ cumparegliabel u
 direcziun sco er autras persunas che han u che pudessan avair ina influenza decisiva
 sin l’interpresa u sin la producziun dals documents da legitimaziun da persunas
 estras, ston avair ina buna reputaziun. I pon vegnir fatgas controllas da segirezza en
-il senn da l’artitgel 6 da l’Ordinaziun dals 19 da december 200136 davart las controllas da segirezza da persunas.
+il senn da l’artitgel 6 da l’Ordinaziun dals 19 da december 200137 davart las controllas da segirezza da persunas.
 3 Il SEM po dumandar da tut temp ils documents ch’èn necessaris per controllar las
 pretensiuns tenor ils alineas 1 e 2. Sch’il post da producziun fa part d’ina gruppa
 d’interpresas, valan questas pretensiuns per l’entira gruppa.
@@ -1039,21 +1028,23 @@ turs da servetschs e da rauba, sche las prestaziuns furnidas han ina impurtanza 
 las interpresas generalas sco er per las furnituras e per ils furniturs da servetschs e da
 rauba.
 
-34
-
 35
 
 36
 
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 (Ulteriur svilup dal possess
+37
+
+legitimaziun da persunas estras), en vigur dapi ils 24 da schan. 2011 (AS 2011 175;
+BBl 2010 51).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 (Ulteriur svilup dal possess
 actual da Schengen ed introducziun da las datas biometricas en ils documents da
-legitimaziun da persunas estras), en vigur dapi ils 24 da schaner 2011 (CULF 2011 175;
-Fegl uffizial federal 2010 51).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 (Ulteriur svilup dal possess
+legitimaziun da persunas estras), en vigur dapi ils 24 da schan. 2011 (AS 2011 175;
+BBl 2010 51).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 (Ulteriur svilup dal possess
 actual da Schengen ed introducziun da las datas biometricas en ils documents da
-legitimaziun da persunas estras), en vigur dapi ils 24 da schaner 2011 (CULF 2011 175;
-Fegl uffizial federal 2010 51).
-CS 120.4
+legitimaziun da persunas estras), en vigur dapi ils 24 da schan. 2011 (AS 2011 175;
+BBl 2010 51).
+SR 120.4
 
 15
 
@@ -1153,13 +1144,13 @@ c.
 
 ellas ed els n’èn betg dependents da l’agid social.
 
-Art. 45a37
+Art. 45a38
 
 Nunvalaivladad da la lètg
 
 Sche la controlla da l’arriv successiv da la conjugala u dal conjugal tenor ils artitgels
 42–45 porta indizis ch’igl existia in motiv da nunvalaivladad per la lètg tenor
-l’artitgel 105 cifra 5 u 6 dal Cudesch civil svizzer38 (CCS), annunzian las autoritads
+l’artitgel 105 cifra 5 u 6 dal Cudesch civil svizzer39 (CCS), annunzian las autoritads
 cumpetentas quai a l’autoritad cumpetenta tenor l’artitgel 106 CCS. La dumonda per
 l’arriv successiv da la conjugala u dal conjugal vegn sistida, fin che questa autoritad
 ha prendì ina decisiun. Sche l’autoritad porta plant, vegn la dumonda sistida fin
@@ -1198,14 +1189,13 @@ cun la fundaziun da la famiglia.
 
 motivs famigliars impurtants. Sch’igl è necessari, vegnan uffants sur 14 onns tadlads
 en connex cun l’arriv successiv da la famiglia.
-37
 
 38
+39
 
-Integrà tras la cifra I 1 da la LF dals 15 da zercladur 2012 davart mesiras cunter
-maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035;
-Fegl uffizial federal 2011 2185).
-CS 210
+Integrà tras la cifra I 1 da la LF dals 15 da zercl. 2012 davart mesiras cunter maridaglias
+sfurzadas, en vigur dapi il 1. da fanadur 2013 (AS 2013 1035; BBl 2011 2185).
+SR 210
 
 17
 
@@ -1266,7 +1256,7 @@ impurtants.
 
 sche la conjugala u il conjugal è daventà in’unfrenda da violenza en la lètg u sche la
 lètg n’è betg vegnida concludida da libra voluntad u sche la reintegraziun sociala en
-il stadi da derivanza para d’esser fitg periclitada.39
+il stadi da derivanza para d’esser fitg periclitada.40
 3 Il termin per conceder la permissiun da domicil sa drizza tenor l’artitgel 34.
 
 Art. 51
@@ -1285,13 +1275,13 @@ b.
 i èn avant maun motivs da revocaziun tenor l’artitgel 63.
 
 2 Ils dretgs tenor ils artitgels 43, 48 e 50 extinguan, sche:
-39
+40
 
 18
 
-Versiun tenor la cifra I 1 da la LF dals 15 da zercladur 2012 davart mesiras cunter
-maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035;
-Fegl uffizial federal 2011 2185).
+Versiun tenor la cifra I 1 da la LF dals 15 da zercl. 2012 davart mesiras cunter
+maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (AS 2013 1035; BBl 2011
+2185).
 
 Lescha federala davart las persunas estras
 
@@ -1353,7 +1343,7 @@ ver da lur bainappreziar (art. 96), cunzunt tar spedidas e tar expulsiuns sco er
 19
 
 142.20
-Art. 5540
+Art. 5541
 
 Migraziun
 
@@ -1367,7 +1357,7 @@ da l’integraziun.
 
 renconuschids e per persunas cun basegn da protecziun che han ina permissiun da
 dimora, per ils quals la Confederaziun indemnisescha als chantuns ils custs da l’agid
-social tenor l’artitgel 87 da questa lescha e tenor ils artitgels 88 ed 89 LAsil41,
+social tenor l’artitgel 87 da questa lescha e tenor ils artitgels 88 ed 89 LAsil42,
 vegnan concedidas als chantuns tras pauschalas d’integraziun u tras la finanziaziun
 da programs chantunals d’integraziun. Ellas pon vegnir colliadas cun la cundiziun
 ch’i vegnian cuntanschidas finamiras sociopoliticas, ed ellas pon vegnir restrenschidas a tschertas gruppas.
@@ -1409,22 +1399,22 @@ estras, cunzunt en ils secturs da l’assicuranza cunter la dischoccupaziun, da 
 il SEM designeschan ils chantuns in post da consultaziun per dumondas
 d’integraziun.
 
-40
 41
+42
 
 20
 
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da schaner 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-CS 142.31
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il
+1. da schan. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.31
 
 Lescha federala davart las persunas estras
 
-Art. 5842
+Art. 5843
 
 142.20
 
-Cumissiun federala da migraziun43
+Cumissiun federala da migraziun44
 
 1 Il Cussegl federal nominescha ina cumissiun consultativa che sa cumpona da per-
 
@@ -1445,7 +1435,7 @@ finanzialas per realisar projects d’integraziun d’impurtanza naziunala.
 
 Chapitel 9
 
-Documents da viadi44
+Documents da viadi45
 
 Art. 59
 1 Il SEM po emetter documents da viadi per persunas estras senza documents da
@@ -1457,12 +1447,12 @@ ziun che:
 a.
 
 adempleschan la caracteristica da fugitiva u da fugitiv tenor la Cunvegna
-dals 28 da fanadur 195145 davart la posiziun giuridica dals fugitivs;
+dals 28 da fanadur 195146 davart la posiziun giuridica dals fugitivs;
 
 b.
 
 èn renconuschidas da la Svizra sco persunas senza naziunalitad tenor la
-Cunvegna dals 28 da settember 195446 davart la posiziun giuridica da las
+Cunvegna dals 28 da settember 195447 davart la posiziun giuridica da las
 persunas senza naziunalitad;
 
 c.
@@ -1472,25 +1462,25 @@ n’han nagins documents da legitimaziun ed han ina permissiun da domicil.
 3 Nagin dretg da documents da viadi n’han persunas che han cuntrafatg conside-
 
 rablamain u repetidamain a la segirezza publica ed a l’urden public en Svizra u a
-42
 43
-
 44
 
 45
-46
 
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da schaner 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schaner 2016
-applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da november 2004 davart las
-publicaziuns uffizialas (CULF 2004 4937).
-Expressiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun
-da diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561). Questa
-midada è vegnida resguardada en l’entir decret.
-CS 0.142.30
-CS 0.142.40
+46
+47
+
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il
+1. da schan. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schan. 2016
+applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da nov. 2004 davart las publicaziuns
+uffizialas (AS 2004 4937).
+Expressiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561). Questa midada è vegnida
+resguardada en l’entir decret.
+SR 0.142.30
+SR 0.142.40
 
 21
 
@@ -1500,21 +1490,21 @@ Migraziun
 
 l’exteriur u che pericliteschan tals u che pericliteschan la segirezza interna u externa
 da la Svizra u ch’èn vegnidas sentenziadas cun vigur legala ad in’expulsiun tenor
-l’artitgel 66a u 66abis CP47 u tenor l’artitgel 49a u 49abis LPM48.49
+l’artitgel 66a u 66abis CP48 u tenor l’artitgel 49a u 49abis LPM49.50
 4 La registraziun da las datas biometricas e la transmissiun da las datas dal document
 
 al post ch’emetta il document pon vegnir delegadas cumplainamain u parzialmain a
-terzas persunas. L’artitgel 6a da la Lescha federala dals 22 da zercladur 200150 davart ils documents d’identitad vala tenor il senn.51
+terzas persunas. L’artitgel 6a da la Lescha federala dals 22 da zercladur 200151 davart ils documents d’identitad vala tenor il senn.52
 5 Ils documents da viadi per persunas estras pon vegnir munids cun in chip da datas.
 
 Quest chip da datas po cuntegnair in purtret digitalisà da la fatscha e las improntas
 dals dets da la persuna che posseda il document. Er las ulteriuras datas tenor l’artitgel 111 alinea 2 literas a, c ed e pon vegnir arcunadas sin il chip. L’artitgel 2a da la
 Lescha federala dals 22 da zercladur 2011 davart ils documents d’identitad vala
-tenor il senn.52
+tenor il senn.53
 6 Il Cussegl federal fixescha tge tips da documents da viadi per persunas estras che
 
 han da vegnir munids cun in chip da datas e tge datas che duain vegnir arcunadas sin
-il chip.53
+il chip.54
 
 Chapitel 10 Fin da la dimora
 Partiziun 1 Agid per il return e per la reintegraziun
@@ -1527,39 +1517,39 @@ Svizra.
 
 a.
 
-47
 48
 49
-
 50
-51
 
+51
 52
 
 53
+
+54
 
 22
 
 da persunas che han bandunà il stadi d’origin u da derivanza pervia d’ina
 greva periclitaziun generala, cunzunt tras ina guerra u tras ina guerra civila,
-CS 311.0
-CS 321.0
+SR 311.0
+SR 321.0
 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-CS 143.1
-Versiun tenor l’art. 2 cifra 2 dal COF dals 13 da zercladur 2008 davart l’approvaziun e
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+SR 143.1
+Versiun tenor l’art. 2 cifra 2 dal COF dals 13 da zercl. 2008 davart l’approvaziun e
 la realisaziun dal barat da notas tranter la Svizra e la CE concernent ils passaports ed ils
-documents da viadi biometrics, en vigur dapi il 1. d’october 2011 (CULF 2009 5521,
-2011 4033; Fegl uffizial federal 2007 5159).
-Integrà tras l’art. 2 cifra 2 dal COF dals 13 da zercladur 2008 davart l’approvaziun e la
+documents da viadi biometrics, en vigur dapi il 1. d’oct. 2011 (AS 2009 5521, 2011 4033;
+BBl 2007 5159).
+Integrà tras l’art. 2 cifra 2 dal COF dals 13 da zercl. 2008 davart l’approvaziun e la
 realisaziun dal barat da notas tranter la Svizra e la CE concernent ils passaports ed ils
-documents da viadi biometrics, en vigur dapi il 1. d’october 2011 (CULF 2009 5521,
-2011 4033; Fegl uffizial federal 2007 5159).
-Integrà tras l’art. 2 cifra 2 dal COF dals 13 da zercladur 2008 davart l’approvaziun e la
+documents da viadi biometrics, en vigur dapi il 1. d’oct. 2011 (AS 2009 5521, 2011 4033;
+BBl 2007 5159).
+Integrà tras l’art. 2 cifra 2 dal COF dals 13 da zercl. 2008 davart l’approvaziun e la
 realisaziun dal barat da notas tranter la Svizra e la CE concernent ils passaports ed ils
-documents da viadi biometrics, en vigur dapi il 1. d’october 2011 (CULF 2009 5521,
-2011 4033; Fegl uffizial federal 2007 5159).
+documents da viadi biometrics, en vigur dapi il 1. d’oct. 2011 (AS 2009 5521, 2011 4033;
+BBl 2007 5159).
 
 Lescha federala davart las persunas estras
 
@@ -1575,7 +1565,7 @@ da persunas tenor l’artitgel 30 alinea 1 litera d ed e.
 
 3 L’agid per il return e per la reintegraziun cumpiglia:
 
-la cussegliaziun per il return tenor l’artitgel 93 alinea 1 litera a LAsil54;
+la cussegliaziun per il return tenor l’artitgel 93 alinea 1 litera a LAsil55;
 
 a.
 
@@ -1590,7 +1580,7 @@ alinea 1 litera c LAsil;
 c.
 
 in sustegn finanzial en il cas singul per facilitar la reintegraziun u per in’assistenza medicinala en il stadi d’origin, en il stadi da derivanza u en in ulteriur
-stadi tenor l’artitgel 93 alinea 1 litera d LAsil.55
+stadi tenor l’artitgel 93 alinea 1 litera d LAsil.56
 
 4 Il Cussegl federal regla las premissas e la procedura per il pajament e per il renda-
 
@@ -1619,29 +1609,29 @@ d.
 
 cun l’expulsiun tenor l’artitgel 68;
 
-e.56 cun l’expulsiun legalmain valaivla tenor l’artitgel 66a CP57 u tenor l’artitgel
-49a LPM58;
-f.59 cun l’execuziun d’ina expulsiun tenor l’artitgel 66abis CP u tenor l’artitgel
+e.57 cun l’expulsiun legalmain valaivla tenor l’artitgel 66a CP58 u tenor l’artitgel
+49a LPM59;
+f.60 cun l’execuziun d’ina expulsiun tenor l’artitgel 66abis CP u tenor l’artitgel
 49abis LPM.
-54
 55
 56
-
 57
+
 58
 59
+60
 
-CS 142.31
-Versiun tenor la cifra IV 2 da la LF dals 16 da december 2005, en vigur dapi il
-1. da schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 3709).
+SR 142.31
+Versiun tenor la cifra IV 2 da la LF dals 16 da dec. 2005, en vigur dapi il
+1. da schan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 3709).
 Integrà tras la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-CS 311.0
-CS 321.0
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+SR 311.0
+SR 321.0
 Integrà tras la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
 
 23
 
@@ -1665,9 +1655,9 @@ a.
 sche la persuna estra ubain sia represchentanta u ses represchentant ha fatg
 indicaziuns faussas u ha taschentà fatgs relevants en la procedura da permissiun;
 
-b.60 sche la persuna estra è vegnida sentenziada ad in chasti da detenziun d’ina
+b.61 sche la persuna estra è vegnida sentenziada ad in chasti da detenziun d’ina
 durada pli lunga u sch’ina mesira penala en il senn dals artitgels 59–61 u 64
-CP61 è vegnida ordinada cunter ella;
+CP62 è vegnida ordinada cunter ella;
 c.
 
 sche la persuna estra ha cuntrafatg considerablamain u repetidamain a la segirezza publica ed a l’urden public en Svizra u a l’exteriur u ha periclità tals
@@ -1685,23 +1675,25 @@ sche la persuna estra u ina persuna, per la quala ella sto procurar, è dependen
 2 Ina revocaziun è inadmissibla, sch’ella vegn motivada mo cun il fatg ch’igl era
 
 vegnì commess in delict, per il qual ina dretgira penala ha gia pronunzià in chasti u
-ina mesira, ma ha desistì da pronunziar in’expulsiun.62
+ina mesira, ma ha desistì da pronunziar in’expulsiun.63
 Art. 63
 
 Revocaziun da la permissiun da domicil
 
 1 La permissiun da domicil dastga vegnir revocada mo, sche:
 
-60
-
 61
+
 62
+63
+
+64
 
 24
 
 a.
 
-las premissas tenor l’artitgel 62 litera a u b èn ademplidas;
+las premissas tenor l’artitgel 62 litera a u b64 èn ademplidas;
 
 b.
 
@@ -1716,11 +1708,12 @@ moda durabla e considerabla da l’agid social.
 
 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da
 l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
-il 1. d’october 2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-CS 311.0
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+SR 311.0
 Integrà tras la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Oz: tenor l'art. 62 al. 1 lit. a u b.
 
 Lescha federala davart las persunas estras
 
@@ -1729,14 +1722,14 @@ Lescha federala davart las persunas estras
 2 La permissiun da domicil da persunas estras che sa trategnan dapi passa 15 onns
 
 nuninterruttamain e legalmain en Svizra po vegnir revocada mo per ils motivs da
-l’alinea 1 litera b e da l’artitgel 62 litera b.
+l’alinea 1 litera b e da l’artitgel 62 litera b65.
 3 Ina revocaziun è inadmissibla, sch’ella vegn motivada mo cun il fatg ch’igl era
 
 vegnì commess in delict, per il qual ina dretgira penala ha gia pronunzià in chasti u
-ina mesira, ma ha desistì da pronunziar in’expulsiun.63
+ina mesira, ma ha desistì da pronunziar in’expulsiun.66
 
 Partiziun 3 Mesiras d’allontanament
-Art. 6464
+Art. 6467
 1 Las
 
 Disposiziun da spedida
@@ -1761,7 +1754,7 @@ revocada u betg pli prolungada suenter ina dimora permessa.
 2 Sche las persunas estras che sa trategnan illegalmain en Svizra possedan in titel da
 
 dimora valaivel d’in auter stadi ch’è lià tras ina da las cunvegnas d’associaziun a la
-reglamentaziun da Schengen65 (stadi da Schengen), ston ellas vegnir ordinadas senza
+reglamentaziun da Schengen68 (stadi da Schengen), ston ellas vegnir ordinadas senza
 formalitads da sa render immediatamain en quest stadi. Sch’ellas na suondan betg
 questa ordinaziun, sto vegnir decretada ina disposiziun tenor l’alinea 1. Sch’ina partenza immediata da la Svizra è inditgada per motivs da la segirezza publica e da
 l’urden public u per motivs da la segirezza interna u externa, sto vegnir decretada ina
@@ -1776,29 +1769,30 @@ chantunalas cumpetentas immediatamain ina persuna da confidenza che defenda lur
 interess per la durada da la procedura da spedida.
 5 Il Cussegl federal definescha la rolla, las cumpetenzas e las incumbensas da la
 
-persuna da confidenza tenor l’alinea 4.66
-63
-
-64
-
+persuna da confidenza tenor l’alinea 4.69
 65
 66
 
+67
+
+68
+69
+
+Oz: tenor l'art. 62 al. 1 lit. b.
 Integrà tras la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la
 surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
+dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
 Questas cunvegnas èn inditgadas en l’agiunta 1 cifra 1.
 Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
 l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
-determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
 
 25
 
 142.20
-Art. 64a67
+Art. 64a70
 
 Migraziun
 
@@ -1808,9 +1802,9 @@ reglamentaziun da Dublin
 1 Sch’in auter stadi ch’è lià tras ina da las cunvegnas d’associaziun a la reglamen-
 
 taziun da Dublin (al. 4) è cumpetent – sin basa da las disposiziuns da l’Ordinaziun
-(UE) nr. 604/201368 – da realisar ina procedura d’asil e da spedida (stadi da Dublin),
+(UE) nr. 604/201371 – da realisar ina procedura d’asil e da spedida (stadi da Dublin),
 decretescha il SEM ina disposiziun da spedida cunter ina persuna che sa trategna
-illegalmain en Svizra.69
+illegalmain en Svizra.72
 2 In recurs sto vegnir inoltrà entaifer 5 dis da lavur suenter l’avertura da la dispo-
 
 siziun. Il recurs n’ha betg in effect suspensiv. Entaifer il termin da recurs po la persuna estra dumandar da conceder l’effect suspensiv. Il Tribunal administrativ federal
@@ -1820,57 +1814,60 @@ spedida vegnir exequida.
 3 Cumpetent per exequir la spedida e, sche necessari, per garantir il pajament e la
 
 finanziaziun da l’agid social u da l’agid d’urgenza è il chantun da dimora da la persuna pertutgada.
-3bis Per persunas minorennas betg accumpagnadas è applitgabel l’artitgel 64 alinea 4.70
+3bis Per persunas minorennas betg accumpagnadas è applitgabel l’artitgel 64 alinea 4.73
 4 Las cunvegnas d’associaziun a la reglamentaziun da Schengen èn inditgadas en
 
 l’agiunta 1 cifra 2.
-
-67
-
-68
-
-69
-
-70
-
-26
-
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-Integrà tras la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
-realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin)
-(CULF 2008 5407; Fegl uffizial federal 2007 7937). Versiun tenor l’art. 2 cifra I dal COF
-dals 18 da zercladur 2010 concernent la surpigliada da la Directiva da repatriament da la
-CE (Directiva 2008/115/CE), en vigur dapi il 1. da schaner 2011 (CULF 2010 5925;
-Fegl uffizial federal 2009 8881).
-Ordinaziun (UE) nr. 604/2013 dal Parlament europeic e dal Cussegl dals
-26 da zercladur 2013 davart la fixaziun dals criteris e dals mecanissems per determinar il
-stadi commember ch’è cumpetent per examinar ina dumonda da protecziun internaziunala
-inoltrada en in dals stadis commembers tras in burgais d’in terz stadi u tras ina persuna
-senza naziunalitad (nova versiun); versiun tenor Fegl uffizial da l’Uniun europeica L 180
-dals 29 da zercladur 2013, p. 31.
-Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
-l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
-determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
-l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
-determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-
-Lescha federala davart las persunas estras
-
-Art. 64b71
-
-142.20
+Art. 64b74
 
 Disposiziun da spedida cun in formular da standard
 
 Sch’ina persuna è entrada illegalmain en Svizra, la vegn la disposiziun da spedida
 averta cun in formular da standard.
-Art. 64c72
+
+70
+
+71
+
+72
+
+73
+
+74
+
+26
+
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+Integrà tras la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
+realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin)
+(AS 2008 5407; BBl 2007 7937). Versiun tenor l’art. 2 cifra I dal COF dals
+18 da zercl. 2010 concernent la surpigliada da la Directiva da repatriament da la CE
+(Directiva 2008/115/CE), en vigur dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009
+8881).
+Ordinaziun (UE) nr. 604/2013 dal Parlament europeic e dal Cussegl dals
+26 da zercl. 2013 davart la fixaziun dals criteris e dals mecanissems per determinar il
+stadi commember ch’è cumpetent per examinar ina dumonda da protecziun internaziunala
+inoltrada en in dals stadis commembers tras in burgais d’in terz stadi u tras ina persuna
+senza naziunalitad (nova versiun); versiun tenor Fegl uffizial da l’Uniun europeica L 180
+dals 29 da zercl. 2013, p. 31.
+Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+
+Lescha federala davart las persunas estras
+
+Art. 64c75
+
+142.20
 
 Spedida senza formalitads
 
@@ -1884,13 +1881,13 @@ l’Italia, da la Lettonia, da la Lituania, dal Luxemburg, da la Norvegia, dals
 Pajais Bass, da la Pologna, da la Slovachia, da la Slovenia, da la Spagna, da
 la Svezia u da l’Ungaria;
 
-b.73 l’entrada è vegnida refusada precedentamain ad ellas tenor l’artitgel 13 dal
-Codex da cunfin tenor Schengen74.
+b.76 l’entrada è vegnida refusada precedentamain ad ellas tenor l’artitgel 13 dal
+Codex da cunfin tenor Schengen77.
 2 Sche
 
 la persuna pertutgada pretenda quai immediatamain, vegn decretada ina
 disposiziun cun in formular da standard (art. 64b).
-Art. 64d75
+Art. 64d78
 
 Termin da partenza ed execuziun immediata
 
@@ -1903,14 +1900,14 @@ la sanadad u ina durada lunga da la dimora pretendan quai.
 
 partenza da pli pauc che 7 dis, sche:
 
-71
-
-72
-
-73
-
-74
 75
+
+76
+
+77
+78
+
+79
 
 a.
 
@@ -1925,27 +1922,6 @@ l’expulsiun;
 c.
 
 ina dumonda da conceder ina permissiun è vegnida refusada sco evidentamain nunmotivada u sco abusiva;
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Versiun tenor l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da l’Ordinaziun
-(UE) nr. 1051/2013 davart la midada dal Codex da cunfin tenor Schengen cun l’intent da
-fixar ina regulaziun cuminaivla per reintroducir temporarmain las controllas als cunfins
-interns), en vigur dapi il 1. da mars 2015 (CULF 2015 535;
-Fegl uffizial federal 2014 3373).
-Vesair annotaziun tar l’art. 7 al. 3.
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-
-27
-
-142.20
-
-Migraziun
 
 d.
 
@@ -1954,15 +1930,33 @@ puspè recepida d’in stadi tenor l’artitgel 64c alinea 1 litera a;
 
 e.
 
-l’entrada tenor l’artitgel 13 dal Codex da cunfin tenor Schengen76 è vegnida
+l’entrada tenor l’artitgel 13 dal Codex da cunfin tenor Schengen79 è vegnida
 refusada precedentamain a la persuna pertutgada (art. 64c al. 1 lit. b);
 
 f.
 
 la persuna pertutgada vegn spedida or da la Svizra sin basa da las cunvegnas
 d’associaziun a la reglamentaziun da Dublin (art. 64a).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+Versiun tenor l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da l’Ordinaziun
+(UE) nr. 1051/2013 davart la midada dal Codex da cunfin tenor Schengen cun l’intent da
+fixar ina regulaziun cuminaivla per reintroducir temporarmain las controllas als cunfins
+interns), en vigur dapi il 1. da mars 2015 (AS 2015 535; BBl 2014 3373).
+Vesair annotaziun tar l’art. 7 al. 3.
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+Fegl uffizial da l’Uniun europeica L 105 dals 13 d’avrigl 2006, p. 23.
 
-Art. 64e77
+27
+
+142.20
+
+Migraziun
+
+Art. 64e80
 
 Obligaziuns suenter l’avertura d’ina disposiziun da spedida
 
@@ -1979,7 +1973,7 @@ c.
 
 da depositar ils documents da viadi.
 
-Art. 64f78
+Art. 64f81
 
 Translaziun da la disposiziun da spedida
 
@@ -1991,7 +1985,7 @@ pertutgada u ch’ins po far quint ch’ella vegnia chapida da la persuna pertut
 
 l’artitgel 64b, na vegn ella betg translatada. A las persunas pertutgadas sto vegnir
 consegnà in fegl d’infurmaziun cun explicaziuns davart la disposiziun da spedida.
-Art. 6579
+Art. 6582
 
 Refusa d’entrar en Svizra e spedida a la plazza aviatica
 
@@ -2000,47 +1994,50 @@ Refusa d’entrar en Svizra e spedida a la plazza aviatica
 ca, sto la persuna estra bandunar immediatamain la Svizra.
 2 Il SEM decretescha entaifer 48 uras ina disposiziun motivada e contestabla cun il
 
-formular tenor l’agiunta V part B dal Codex da cunfin tenor Schengen80. In recurs
+formular tenor l’agiunta V part B dal Codex da cunfin tenor Schengen83. In recurs
 sto vegnir inoltrà entaifer 48 uras suenter l’avertura da la disposiziun. Il recurs n’ha
 betg in effect suspensiv. L’instanza da recurs decida entaifer 72 uras davart il
-recurs.81
-76
-77
+recurs.84
+3 A persunas spedidas vegni permess da sa trategnair durant maximalmain 15 dis en
 
-78
-
-79
-
+las zonas da transit internaziunalas da las plazzas aviaticas per preparar la cuntinuaziun da lur viadi, sch’i na vegn betg ordinà l’expulsiun (art. 69) u l’arrest d’expulsiun u l’arrest pervia d’insubordinaziun (art. 76–78). Resalvadas restan las disposiziuns davart l’admissiun provisorica (art. 83) e davart l’inoltraziun d’ina dumonda
+d’asil (art. 22 LAsil85).86
 80
+
 81
+
+82
+
+83
+84
+
+85
 
 28
 
-Fegl uffizial da l’Uniun europeica L 105 dals 13 d’avrigl 2006, p. 23.
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Versiun tenor l’art. 2 dal COF dals 13 da zercladur 2008 davart l’approvaziun e la
-realisaziun dal barat da notas tranter la Svizra e la Communitad europeica concernent la
-surpigliada dal Codex da cunfin tenor Schengen, en vigur dapi ils 12 da december 2008
-(CULF 2008 5629 5405 art. 2 lit. b; Fegl uffizial federal 2007 7937).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+Versiun tenor l’art. 2 dal COF dals 13 da zercl. 2008 davart l’approvaziun e la realisaziun
+dal barat da notas tranter la Svizra e la Communitad europeica concernent la surpigliada
+dal Codex da cunfin tenor Schengen, en vigur dapi ils 12 da dec. 2008 (AS 2008 5629
+5405 art. 2 lit. b; BBl 2007 7937).
 Vesair annotaziun tar l’art. 7 al. 3.
 Versiun tenor l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da l’Ordinaziun
 (UE) nr. 1051/2013 davart la midada dal Codex da cunfin tenor Schengen cun l’intent da
+fixar ina regulaziun cuminaivla per reintroducir temporarmain las controllas als cunfins
+interns), en vigur dapi il 1. da mars 2015 (AS 2015 535; BBl 2014 3373).
+SR 142.31
 
 Lescha federala davart las persunas estras
 
 142.20
 
-3 A persunas spedidas vegni permess da sa trategnair durant maximalmain 15 dis en
-
-las zonas da transit internaziunalas da las plazzas aviaticas per preparar la cuntinuaziun da lur viadi, sch’i na vegn betg ordinà l’expulsiun (art. 69) u l’arrest d’expulsiun u l’arrest pervia d’insubordinaziun (art. 76–78). Resalvadas restan las disposiziuns davart l’admissiun provisorica (art. 83) e davart l’inoltraziun d’ina dumonda
-d’asil (art. 22 LAsil82).83
-Art. 6684
-Art. 6785
+Art. 6687
+Art. 6788
 
 Scumond d’entrar en Svizra
 
@@ -2056,7 +2053,7 @@ b.
 
 ellas n’èn betg partidas entaifer il termin fixà.
 
-2 El86 po disponer scumonds d’entrar en Svizra envers persunas estras che:
+2 El89 po disponer scumonds d’entrar en Svizra envers persunas estras che:
 
 a.
 
@@ -2080,52 +2077,51 @@ polizia (fedpol) disponer in scumond d’entrar en Svizra envers persunas estras
 consultescha ordavant il Servetsch d’infurmaziun da la Confederaziun (SIC). Il
 fedpol po disponer scumonds d’entrar en Svizra per ina durada da dapli che 5 onns
 ed en cas gravants per ina durada illimitada.
-
-82
-83
-
-84
-
-85
-
-86
-
-fixar ina regulaziun cuminaivla per reintroducir temporarmain las controllas als cunfins
-interns), en vigur dapi il 1. da mars 2015 (CULF 2015 535;
-Fegl uffizial federal 2014 3373).
-CS 142.31
-Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Abolì tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Expressiun tenor la cifra I 1 al. 1 da la LF dals 15 da zercladur 2012 davart mesiras cunter
-maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035;
-Fegl uffizial federal 2011 2185).
-
-29
-
-142.20
-
-Migraziun
-
 5 Per motivs umanitars u per auters motivs impurtants po l’autoritad disponenta
 
 desister excepziunalmain da decretar in scumond d’entrar en Svizra u abolir definitivamain u temporarmain in scumond d’entrar en Svizra. En quest connex ston
 vegnir considerads en spezial ils motivs che han chaschunà il scumond d’entrar en
 Svizra sco er la protecziun da la segirezza publica e da l’urden public ed il mantegniment da la segirezza interna u externa da la Svizra e vegnir cumparegliads cun ils
-interess privats da la persuna pertutgada.87
+interess privats da la persuna pertutgada.90
+
+86
+
+87
+
+88
+
+89
+
+90
+
+Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Abolì tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la
+surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
+dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+Expressiun tenor la cifra I 1 al. 1 da la LF dals 15 da zercl. 2012 davart mesiras cunter
+maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (AS 2013 1035; BBl 2011
+2185).
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+
+29
+
+142.20
 Art. 68
+
+Migraziun
 
 Expulsiun
 
 1 Per mantegnair la segirezza interna u externa da la Svizra po il fedpol disponer
 
-in’expulsiun visavi persunas estras: el consultescha ordavant il SIC.88
+in’expulsiun visavi persunas estras: el consultescha ordavant il SIC.91
 2 Cun l’expulsiun sto vegnir fixà in termin da partenza adequat.
 3 L’expulsiun vegn colliada cun in scumond d’entrar en Svizra d’ina durada limitada
 
@@ -2163,35 +2159,36 @@ stadis, las po l’autoritad cumpetenta expulsar en il pajais da lur tscherna.
 
 stanzas spezialas sco problems da la sanadad da la persuna pertutgada u la mancanza
 da meds da transport pretendan quai. L’autoritad cumpetenta conferma a la persuna
-pertutgada en scrit la suspensiun da l’expulsiun.89
-87
-
-88
-
-89
-
-30
-
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-Versiun tenor la cifra I 2 da l’Ordinaziun dals 12 da december 2008 davart l’adattaziun da
-disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal servetsch
-d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schaner 2009 (CULF 2008 6261).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-
-Lescha federala davart las persunas estras
-
-142.20
-
+pertutgada en scrit la suspensiun da l’expulsiun.92
 4 Avant ch’expulsar persunas estras minorennas betg accumpagnadas verifitgescha
 
 l’autoritad cumpetenta che quellas vegnian surdadas en il pajais da return ad ina
 commembra u ad in commember da la famiglia, ad in’avugada u ad in avugà ubain
-ad ina instituziun da recepziun che garantescha la protecziun da l’uffant.90
+ad ina instituziun da recepziun che garantescha la protecziun da l’uffant.93
+
+91
+
+92
+
+93
+
+30
+
+Versiun tenor la cifra I 2 da l’Ordinaziun dals 12 da dec. 2008 davart l’adattaziun da
+disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal servetsch
+d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+
+Lescha federala davart las persunas estras
+
 Art. 70
+
+142.20
 
 Perquisiziun
 
@@ -2204,13 +2201,13 @@ dastga vegnir fatga mo d’ina persuna da la medema schlattaina.
 
 nar la perquisiziun d’ina abitaziun u d’auters locals, sch’igl exista in suspect che la
 persuna che sto vegnir spedida u expulsada sa zuppia là ubain ch’i vegnian zuppads
-là documents da viadi e d’identitad ch’èn necessaris per la procedura e per l’execuziun.91
+là documents da viadi e d’identitad ch’èn necessaris per la procedura e per l’execuziun.94
 Art. 71
 
 Sustegn da la Confederaziun per las autoritads executivas
 
 Il Departament federal da giustia e polizia sustegna ils chantuns che han l’incumbensa d’exequir ina spedida, in’expulsiun tenor questa lescha u in’expulsiun tenor
-l’artitgel 66a u 66abis CP92 u tenor l’artitgel 49a u 49abis LPM93, e quai cunzunt:94
+l’artitgel 66a u 66abis CP95 u tenor l’artitgel 49a u 49abis LPM96, e quai cunzunt:97
 a.
 
 cun cooperar tar la procuraziun da documents da viadi;
@@ -2219,8 +2216,8 @@ b.
 
 cun organisar il viadi;
 
-c.95 cun garantir la collavuraziun tranter ils chantuns pertutgads ed il DFAE.
-Art. 71a96
+c.98 cun garantir la collavuraziun tranter ils chantuns pertutgads ed il DFAE.
+Art. 71a99
 
 Surveglianza d’expulsiuns
 
@@ -2228,42 +2225,36 @@ Surveglianza d’expulsiuns
 2 El po confidar incumbensas en il rom da la surveglianza d’expulsiuns a terzas per-
 
 sunas.
+Art. 72100
 
-90
-
-91
-92
-93
 94
 
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 95
-
+SR 311.0
 96
-
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-CS 311.0
-CS 321.0
+SR 321.0
+97
 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+98
+Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
 diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+99
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+100 Abolì per il 1. da schan. 2008 tras la cifra IV 2 da la LF dals 16 da dec. 2005 (AS 2006
+4745, 2007 5573; BBl 2002 3709).
 
 31
 
 142.20
 
 Migraziun
-
-Art. 7297
 
 Partiziun 5 Mesiras repressivas
 Art. 73
@@ -2322,26 +2313,28 @@ ella n’ha nagina permissiun da dimora curta, nagina permissiun da dimora u
 nagina permissiun da domicil ed ella disturba u periclitescha la segirezza publica e l’urden public; questa mesira serva cunzunt a cumbatter il commerzi
 illegal cun narcotics; u
 
-b.98 ina decisiun da spedida u d’expulsiun cun vigur legala è avant maun ed indizis concrets laschan temair che la persuna pertutgada na vegnia betg a partir
-97
+b.101 ina decisiun da spedida u d’expulsiun cun vigur legala è avant maun ed indizis concrets laschan temair che la persuna pertutgada na vegnia betg a partir
+da la Svizra entaifer il termin fixà ubain ella n’ha betg observà il termin ch’è
+vegnì fixà per ella per partir da la Svizra;
+101
 
 32
 
-Abolì per il 1. da schaner 2008 tras la cifra IV 2 da la LF dals 16 da december 2005
-(CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 3709).
+Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la
+surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
+dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
 
 Lescha federala davart las persunas estras
 
 142.20
 
-da la Svizra entaifer il termin fixà ubain ella n’ha betg observà il termin ch’è
-vegnì fixà per ella per partir da la Svizra;
-c.99 l’expulsiun è vegnida suspendida (art. 69 al. 3).
+c.102 l’expulsiun è vegnida suspendida (art. 69 al. 3).
 2 Questas mesiras vegnan ordinadas da l’autoritad da quel chantun ch’è responsabel
 
-per exequir la spedida u l’expulsiun. Per persunas che sa trategnan en centers d’accoglientscha ubain en centers spezials tenor l’artitgel 26 alinea 1bis LAsil100, è responsabel il chantun, nua che quest center sa chatta. Il scumond d’entrar en in tschert
-territori po vegnir decretà er da l’autoritad da quel chantun, en il qual quest territori
-sa chatta.101
+per exequir la spedida u l’expulsiun. Per persunas che sa trategnan en centers d’accoglientscha e da procedura103 ubain en centers spezials tenor l’artitgel 26 alinea 1bis
+LAsil104, è responsabel il chantun, nua che quest center sa chatta. Il scumond
+d’entrar en in tschert territori po vegnir decretà er da l’autoritad da quel chantun, en
+il qual quest territori sa chatta.105
 3 Cunter l’ordinaziun da questas mesiras po vegnir fatg recurs tar in’autoritad chan-
 
 tunala giudiziala. Il recurs n’ha betg in effect suspensiv.
@@ -2351,66 +2344,64 @@ Arrest preparatoric
 
 1 Per garantir l’execuziun d’ina procedura da spedida u ina procedura penala, en la
 
-quala smanatscha in’expulsiun tenor l’artitgel 66a u 66abis CP102 u tenor l’artitgel
-49a u 49abis LPM103, po l’autoritad chantunala cumpetenta arrestar ina persuna estra
+quala smanatscha in’expulsiun tenor l’artitgel 66a u 66abis CP106 u tenor l’artitgel
+49a u 49abis LPM107, po l’autoritad chantunala cumpetenta arrestar ina persuna estra
 che n’ha nagina permissiun da dimora curta, nagina permissiun da dimora u nagina
-permissiun da domicil, e quai durant la preparaziun da la decisiun davart sia permissiun da dimora durant maximalmain 6 mais, sch’ella:104
-a.105 refusa d’inditgar sia identitad en la procedura d’asil, en la procedura da spedida u en la procedura penala, en la quala smanatscha in’expulsiun tenor
+permissiun da domicil, e quai durant la preparaziun da la decisiun davart sia permissiun da dimora durant maximalmain 6 mais, sch’ella:108
+a.109 refusa d’inditgar sia identitad en la procedura d’asil, en la procedura da spedida u en la procedura penala, en la quala smanatscha in’expulsiun tenor
 l’artitgel 66a u 66abis CP u tenor l’artitgel 49a u 49abis LPM, inoltrescha
 pliras dumondas d’asil sut differentas identitads, na dat repetidamain betg
 suatientscha ad ina citaziun, e quai senza motivs suffizients, u n’observa
 betg autras ordinaziuns da las autoritads en la procedura d’asil;
-b.
-
-98
-
-99
-
-100
-101
 
 102
-103
-104
 
+103
+
+104
 105
+
+106
+107
+108
+
+109
+
+b.
 
 banduna in territori ch’è vegnì assegnà ad ella u entra en in territori ch’è
 scumandà per ella tenor l’artitgel 74;
-
-Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-CS 142.31
-Versiun tenor la cifra II da la LF dals 28 da settember 2012 (Midadas urgentas da la
-Lescha d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325) e prolungà fin ils
-28 da settember 2019 tras la cifra II da la LF dals 26 da settember 2014
-(CULF 2015 2047; Fegl uffizial federal 2014 2087).
-CS 311.0
-CS 321.0
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-
-33
-
-142.20
-
-Migraziun
 
 c.
 
 entra en il territori da la Svizra malgrà in scumond d’entrar en Svizra e na po
 betg vegnir spedida immediatamain;
 
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il
+1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+La designaziun da l’unitad administrativa è vegnida adattada per il 1. da favrer 2014
+applitgond l’art. 20 al. 2 da l’Ordinaziun dals 7 d’oct. 2015 davart las publicaziuns uffizialas (AS 2015 3989). Questa adattaziun è vegnida fatga en tut il text.
+SR 142.31
+Versiun tenor la cifra II da la LF dals 28 da settember 2012 (Midadas urgentas da
+la Lescha d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(AS 2012 5359; BBl 2010 4455, 2011 7325) e prolungà fin ils 28 da settember 2019 tras
+la cifra II da la LF dals 26 da settember 2014 (AS 2015 2047; BBl 2014 2087).
+SR 311.0
+SR 321.0
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+
+33
+
+142.20
 d.
+
+Migraziun
 
 inoltrescha ina dumonda d’asil suenter che tala è vegnida refusada pervia
 d’ina revocaziun ch’è entrada en vigur legala (art. 62 e 63) u perquai che la
@@ -2437,7 +2428,7 @@ h.
 
 è vegnida sentenziada pervia d’in crim.
 
-1bis …106
+1bis …110
 2 L’autoritad cumpetenta decida senza retard davart il dretg da dimora da la persuna
 arrestada.
 
@@ -2447,11 +2438,19 @@ Arrest d’expulsiun
 
 1 Sch’ina decisiun da spedida u d’expulsiun d’emprima instanza tenor questa lescha
 
-ubain in’expulsiun d’emprima instanza tenor l’artitgel 66a u 66abis CP107 u tenor
-l’artitgel 49a u 49abis LPM108 è vegnida averta, po l’autoritad cumpetenta prender
-las suandantas mesiras per garantir l’execuziun:109
+ubain in’expulsiun d’emprima instanza tenor l’artitgel 66a u 66abis CP111 u tenor
+l’artitgel 49a u 49abis LPM112 è vegnida averta, po l’autoritad cumpetenta prender
+las suandantas mesiras per garantir l’execuziun:113
 
-106
+110
+
+111
+112
+113
+
+114
+
+34
 
 a.
 
@@ -2461,89 +2460,87 @@ arrest sin basa da l’artitgel 75;
 b.
 
 arrestar la persuna pertutgada, sche:
+1.114 i èn avant maun motivs tenor l’artitgel 75 alinea 1 literas a, b, c, f, g u h,
 
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la surpigliada
-da la Directiva da repatriament da la CE (Directiva 2008/115/CE) (CULF 2010 5925;
-Fegl uffizial federal 2009 8881). Abolì tras la cifra I 1 da l’agiunta dal COF dals
-26 da settember 2014 (Surpigliada da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun
-dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpetent per
-examinar ina dumonda da protecziun internaziunala), en vigur dapi il 1. da fanadur 2015
-(CULF 2015 1841; Fegl uffizial federal 2014 2675).
-107 CS 311.0
-108 CS 321.0
-109 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-
-34
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE) (AS 2010 5925; BBl 2009
+8881). Abolì tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
+da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+SR 311.0
+SR 321.0
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
+da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
 
 Lescha federala davart las persunas estras
 
 142.20
 
-1.110 i èn avant maun motivs tenor l’artitgel 75 alinea 1 literas a, b, c, f, g u h,
-2.111 …
+2.115 …
 3. indizis concrets laschan temair ch’ella veglia mitschar da l’expulsiun,
 cunzunt perquai ch’ella n’ademplescha betg l’obligaziun da cooperar
 tenor l’artitgel 90 da questa lescha sco er tenor l’artitgel 8 alinea 1 litera
 a u alinea 4 LAsil,
 4. ses cumportament da fin ussa lascha concluder ch’ella s’opponia ad
 ordinaziuns uffizialas,
-5.112 la decisiun da spedida è vegnida averta en in center d’accoglientscha u
-en in center spezial tenor l’artitgel 26 alinea 1bis LAsil e l’execuziun da
-la spedida è previsibla.
-6.113 …
-1bis En ils cas da Dublin sa drizza l’ordinaziun da l’arrest tenor l’artitgel 76a.114
-2 L’arrest tenor l’alinea 1 litera b cifra 5 dastga durar maximalmain 30 dis.115
-3 Ils dis d’arrest ston vegnir mess a quint a la durada maximala tenor l’artitgel 79.116
+5.116 la decisiun da spedida è vegnida averta en in center d’accoglientscha e
+da procedura u en in center spezial tenor l’artitgel 26 alinea 1bis LAsil e
+l’execuziun da la spedida è previsibla.
+6.117 …
+1bis En ils cas da Dublin sa drizza l’ordinaziun da l’arrest tenor l’artitgel 76a.118
+2 L’arrest tenor l’alinea 1 litera b cifra 5 dastga durar maximalmain 30 dis.119
+3 Ils dis d’arrest ston vegnir mess a quint a la durada maximala tenor l’artitgel 79.120
+4 Las mesiras ch’èn necessarias per exequir la spedida, l’expulsiun tenor questa
 
-110
-
-111
-112
-
-113
-
-114
+lescha u l’expulsiun tenor l’artitgel 66a u 66abis CP u tenor l’artitgel 49a u 49abis
+LPM ston vegnir prendidas immediatamain.121
 
 115
-
 116
 
-Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
-da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
-determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-Abolì tras la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il 1. da
-favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
+117
+
+118
+
+119
+
+120
+
+121
+
+Abolì tras la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
 l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
 determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la surpigliada
-da la Directiva da repatriament da la CE (Directiva 2008/115/CE) (CULF 2010 5925;
-Fegl uffizial federal 2009 8881). Abolì tras la cifra I 1 da l’agiunta dal COF dals
-26 da settember 2014 (Surpigliada da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun
-dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpetent per
-examinar ina dumonda da protecziun internaziunala), en vigur dapi il 1. da fanadur 2015
-(CULF 2015 1841; Fegl uffizial federal 2014 2675).
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE) (AS 2010 5925; BBl 2009
+8881). Abolì tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
+da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
 Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
 l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
 determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
 Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
 da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
 determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
 Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
 da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
 determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
 
 35
 
@@ -2551,11 +2548,7 @@ Fegl uffizial federal 2014 2675).
 
 Migraziun
 
-4 Las mesiras ch’èn necessarias per exequir la spedida, l’expulsiun tenor questa
-
-lescha u l’expulsiun tenor l’artitgel 66a u 66abis CP u tenor l’artitgel 49a u 49abis
-LPM ston vegnir prendidas immediatamain.117
-Art. 76a118
+Art. 76a122
 
 Arrest en il rom da la procedura da Dublin
 
@@ -2575,20 +2568,17 @@ l’arrest è proporziunal; e
 c.
 
 mesiras main rigurusas na pon betg vegnir applitgadas en moda efficazia
-(art. 28 al. 2 da l’Ordinaziun [UE] nr. 604/2013119).
+(art. 28 al. 2 da l’Ordinaziun [UE] nr. 604/2013123).
 
 2 Ils suandants indizis concrets laschan temair che la persuna pertutgada veglia mi-
 
 tschar da l’execuziun da la spedida:
-
-117
-
 a.
 
 en la procedura d’asil u da spedida n’observa la persuna pertutgada betg las
 ordinaziuns da las autoritads, en spezial tras quai ch’ella refusa da revelar sia
 identitad, ed ella n’ademplescha uschia betg sia obligaziun da cooperar tenor
-l’artitgel 3 alinea 1 litera a LAsil120 u na dat repetidamain e senza motivs
+l’artitgel 3 alinea 1 litera a LAsil124 u na dat repetidamain e senza motivs
 suffizients betg suatientscha ad ina citaziun;
 
 b.
@@ -2620,23 +2610,6 @@ g.
 ella smanatscha seriusamain autras persunas u periclitescha considerablamain lur corp e lur vita e vegn persequitada penalmain pervia da quai u è
 vegnida sentenziada pervia da quai;
 
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-118 Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
-l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
-determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-119 Vesair annotaziun tar l’art. 64a al. 1.
-120 CS 142.31
-
-36
-
-Lescha federala davart las persunas estras
-
-142.20
-
 h.
 
 ella è vegnida sentenziada pervia d’in crim;
@@ -2650,6 +2623,21 @@ inoltrà là ina dumonda d’asil.
 3 A partir da l’ordinaziun da l’arrest po la persuna pertutgada vegnir laschada vina-
 
 vant en arrest u vegnir prendida en arrest per ina durada da maximalmain:
+122
+
+Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+123 Vesair annotaziun tar l’art. 64a al. 1.
+124 SR 142.31
+
+36
+
+Lescha federala davart las persunas estras
+
+142.20
+
 a.
 
 7 emnas durant la preparaziun da la decisiun davart la cumpetenza per la
@@ -2661,7 +2649,7 @@ communicaziun da tala;
 b.
 
 5 emnas durant ina procedura tenor l’artitgel 5 da l’Ordinaziun (CE) nr.
-1560/2003121;
+1560/2003125;
 
 c.
 
@@ -2704,7 +2692,17 @@ c.
 ella ha stuì procurar ils documents da viadi per questa persuna.
 
 2 L’arrest dastga durar maximalmain 60 dis.
-121
+3 Las mesiras ch’èn necessarias per exequir la spedida u l’expulsiun ston vegnir
+
+prendidas immediatamain.
+Art. 78
+
+Arrest pervia d’insubordinaziun
+
+1 Sch’ina persuna estra n’ha betg ademplì sia obligaziun da partir da la Svizra entai-
+
+fer il termin ch’è vegnì fixà per ella e sche la spedida legalmain valaivla, l’expulsiun
+125
 
 Ordinaziun (CE) nr. 1560/2003 da la Cumissiun dals 2 da settember 2003 cun
 disposiziuns executivas tar l’Ordinaziun (CE) nr. 343/2003 dal Cussegl davart la fixaziun
@@ -2718,28 +2716,18 @@ terz stadi, Fegl uffizial da l’Uniun europeica L 222 dals 5 da settember 2003,
 
 Migraziun
 
-3 Las mesiras ch’èn necessarias per exequir la spedida u l’expulsiun ston vegnir
-
-prendidas immediatamain.
-Art. 78
-
-Arrest pervia d’insubordinaziun
-
-1 Sch’ina persuna estra n’ha betg ademplì sia obligaziun da partir da la Svizra entai-
-
-fer il termin ch’è vegnì fixà per ella e sche la spedida legalmain valaivla, l’expulsiun
-legalmain valaivla tenor questa lescha u l’expulsiun legalmain valaivla tenor l’artitgel 66a u 66abis CP122 u tenor l’artitgel 49a u 49abis LPM123 na po betg vegnir exequida pervia da ses cumportament persunal, po ella vegnir arrestada per garantir
+legalmain valaivla tenor questa lescha u l’expulsiun legalmain valaivla tenor l’artitgel 66a u 66abis CP126 u tenor l’artitgel 49a u 49abis LPM127 na po betg vegnir exequida pervia da ses cumportament persunal, po ella vegnir arrestada per garantir
 ch’ella adempleschia l’obligaziun da partir da la Svizra, premess che l’ordinaziun da
 l’arrest d’expulsiun na saja betg admessa e ch’ina autra mesira main severa n’haja
-nagin success.124
+nagin success.128
 2 L’arrest po vegnir ordinà per 1 mais. Cun il consentiment da l’autoritad chantunala
 
 giudiziala po el vegnir prolungà per mintgamai 2 mais, sche la persuna pertutgada
 n’è vinavant betg pronta da midar ses cumportament e da partir da la Svizra.
-L’artitgel 79 resta resalvà.125
+L’artitgel 79 resta resalvà.129
 3 L’arrest e sia prolungaziun vegnan ordinads da l’autoritad da quel chantun ch’è
 
-responsabel per l’execuziun da la spedida u da l’expulsiun. Sch’ina persuna pertutgada è gia en arrest sin basa da l’artitgel 75, 76 u 77, po ella vegnir laschada vinavant en arrest, sche las premissas da l’alinea 1 èn ademplidas.126
+responsabel per l’execuziun da la spedida u da l’expulsiun. Sch’ina persuna pertutgada è gia en arrest sin basa da l’artitgel 75, 76 u 77, po ella vegnir laschada vinavant en arrest, sche las premissas da l’alinea 1 èn ademplidas.130
 4 L’emprima ordinaziun da l’arrest sto vegnir controllada d’ina autoritad giudiziala il
 pli tard suenter 96 uras, e quai sin basa d’ina tractativa a bucca. Sin dumonda da la
 persuna arrestada sto la prolungaziun da l’arrest vegnir controllada da l’autoritad
@@ -2747,9 +2735,9 @@ giudiziala entaifer 8 dis da lavur, e quai sin basa d’ina tractativa a bucca. 
 5 Las cundiziuns d’arrest sa drizzan tenor l’artitgel 81.
 6 L’arrest vegn terminà, sche:
 
-122
-123
-124
+126
+127
+128
 
 a.
 
@@ -2763,31 +2751,30 @@ c.
 
 l’arrest d’expulsiun vegn ordinà;
 
-CS 311.0
-CS 321.0
+d.
+
+ina dumonda da vegnir relaschà da l’arrest vegn ademplida.
+
+SR 311.0
+SR 321.0
 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-125 Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+129 Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la
 surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-126 Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
+dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+130 Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
 da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
 determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
 
 38
 
 Lescha federala davart las persunas estras
 
-d.
+Art. 79131
 
 142.20
-
-ina dumonda da vegnir relaschà da l’arrest vegn ademplida.
-
-Art. 79127
 
 Durada maximala da l’arrest
 
@@ -2817,47 +2804,48 @@ Ordinaziun da l’arrest e controlla da l’arrest
 
 vegn ordinà da las autoritads da quel chantun ch’è responsabel per
 l’execuziun da la spedida u da l’expulsiun. Per persunas che sa trategnan en centers
-d’accoglientscha ubain en centers spezials tenor l’artitgel 26 alinea 1bis LAsil128, è
-responsabel per l’ordinaziun da l’arrest preparatoric (art. 75) il chantun, nua ch’il
-center sa chatta. En ils cas tenor l’artitgel 76 alinea 1 litera b cifra 5 vegn l’arrest
-ordinà dal SEM.129
-
+d’accoglientscha e da procedura ubain en centers spezials tenor l’artitgel 26 alinea
+1bis LAsil132, è responsabel per l’ordinaziun da l’arrest preparatoric (art. 75) il
+chantun, nua ch’il center sa chatta. En ils cas tenor l’artitgel 76 alinea 1 litera b cifra
+5 vegn l’arrest ordinà dal SEM.133
 2 La legitimitad e la commensurabladad da l’arrest ston vegnir controlladas d’ina
 
 autoritad giudiziala il pli tard suenter 96 uras, e quai sin basa d’ina tractativa a
 bucca. Sche l’arrest d’expulsiun è vegnì ordinà tenor l’artitgel 77, vegn la procedura
-per controllar l’arrest fatga en scrit.130
+per controllar l’arrest fatga en scrit.134
 2bis En cas d’in arrest tenor l’artitgel 76 alinea 1 litera b cifra 5 sa drizzan la pro-
 
 cedura per controllar la legitimitad e la commensurabladad da l’arrest sco er la
-cumpetenza respectiva tenor ils artitgels 105, 108, 109 e 111 LAsil.131
+cumpetenza respectiva tenor ils artitgels 105, 108, 109 e 111 LAsil.135
+3 L’autoritad giudiziala po renunziar ad ina tractativa a bucca, sche l’expulsiun vegn
 
-127
+previsiblamain a succeder entaifer 8 dis suenter l’ordinaziun da l’arrest e sche la per131
 
-128
-129
+132
+133
 
-130
+134
 
-131
+135
 
-Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
+Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la
 surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-CS 142.31
-Versiun tenor la cifra II da la LF dals 28 da settember 2012 (Midadas urgentas da la
-Lescha d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325) e prolungà fin ils
-28 da settember 2019 tras la cifra II da la LF dals 26 da settember 2014
-(CULF 2015 2047; Fegl uffizial federal 2014 2087).
-Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
+dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+SR 142.31
+Versiun tenor la cifra II da la LF dals 28 da settember 2012 (Midadas urgentas da
+la Lescha d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(AS 2012 5359; BBl 2010 4455, 2011 7325) e prolungà fin ils 28 da settember 2019 tras
+la cifra II da la LF dals 26 da settember 2014 (AS 2015 2047; BBl 2014 2087).
+Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la
 surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la surpigliada
-da la Directiva da repatriament da la CE (Directiva 2008/115/CE) (CULF 2010 5925;
-Fegl uffizial federal 2009 8881). Versiun tenor la cifra I 1 da l’agiunta dal COF dals
-26 da settember 2014 (Surpigliada da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun
-dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpetent per
+dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la surpigliada da la
+Directiva da repatriament da la CE (Directiva 2008/115/CE) (AS 2010 5925; BBl 2009
+8881). Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014
+(Surpigliada da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals
+mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina
+dumonda da protecziun internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015
+1841; BBl 2014 2675).
 
 39
 
@@ -2865,15 +2853,13 @@ dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpe
 
 Migraziun
 
-3 L’autoritad giudiziala po renunziar ad ina tractativa a bucca, sche l’expulsiun vegn
-
-previsiblamain a succeder entaifer 8 dis suenter l’ordinaziun da l’arrest e sche la persuna pertutgada ha declerà en scrit ch’ella saja d’accord cun quai. Sche l’expulsiun
+suna pertutgada ha declerà en scrit ch’ella saja d’accord cun quai. Sche l’expulsiun
 na po betg vegnir fatga entaifer quest termin, sto ina tractativa a bucca vegnir prendida suenter il pli tard 12 dis suenter l’ordinaziun da l’arrest.
 4 Tar la controlla d’ina decisiun davart l’ordinaziun, davart la cuntinuaziun e davart
 
 l’aboliziun da l’arrest resguarda l’autoritad giudiziala er las relaziuns famigliaras da
 la persuna arrestada e las circumstanzas da l’execuziun da l’arrest. Igl è exclus d’ordinar in arrest preparatoric, in arrest d’expulsiun u in arrest pervia d’insubordinaziun
-envers uffants ed envers giuvenils che n’han betg anc cumplenì 15 onns.132
+envers uffants ed envers giuvenils che n’han betg anc cumplenì 15 onns.136
 5 1 mais suenter che l’arrest è vegnì controllà po la persuna arrestada inoltrar ina du-
 
 monda da vegnir relaschada da l’arrest. Davart la dumonda sto l’autoritad giudiziala
@@ -2895,7 +2881,7 @@ c.
 
 la persuna arrestada cumenza in chasti u ina mesira da detenziun.
 
-Art. 80a133
+Art. 80a137
 
 Ordinaziun da l’arrest e controlla da l’arrest en il rom da la
 procedura da Dublin
@@ -2905,8 +2891,8 @@ procedura da Dublin
 a.
 
 en cas da persunas che sa trategnan durant la procedura da Dublin en in
-center d’accoglientscha u en in center spezial tenor l’artitgel 26 alinea 1bis
-LAsil134: il SEM;
+center d’accoglientscha e da procedura u en in center spezial tenor l’artitgel
+26 alinea 1bis LAsil138: il SEM;
 
 b.
 
@@ -2918,17 +2904,21 @@ correspundent.
 
 gitimitad e la commensurabladad da l’arrest sco er la cumpetenza correspundenta
 tenor ils artitgels 105, 108, 109 e 111 LAsil.
+3 Sche l’arrest è vegnì ordinà dal chantun, vegnan – sin dumonda da la persuna arre-
 
-examinar ina dumonda da protecziun internaziunala), en vigur dapi il 1. da fanadur 2015
-(CULF 2015 1841; Fegl uffizial federal 2014 2675).
-132 Versiun da la segunda frasa tenor la cifra I da la LF dals 26 da settember 2014, en vigur
-dapi il 1. da mars 2015 (CULF 2015 533; Fegl uffizial federal 2014 3373).
-133 Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+stada – la legitimitad e la commensurabladad da l’arrest controlladas d’ina autoritad
+giudiziala en ina procedura en scrit. Questa controlla po vegnir dumandada da tut
+temp.
+
+136
+
+Versiun da la segunda frasa tenor la cifra I da la LF dals 26 da settember 2014, en vigur
+dapi il 1. da mars 2015 (AS 2015 533; BBl 2014 3373).
+137 Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
 l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
 determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-134 CS 142.31
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+138 SR 142.31
 
 40
 
@@ -2936,11 +2926,6 @@ Lescha federala davart las persunas estras
 
 142.20
 
-3 Sche l’arrest è vegnì ordinà dal chantun, vegnan – sin dumonda da la persuna arre-
-
-stada – la legitimitad e la commensurabladad da l’arrest controlladas d’ina autoritad
-giudiziala en ina procedura en scrit. Questa controlla po vegnir dumandada da tut
-temp.
 4 La persuna arrestada po inoltrar da tut temp ina dumonda da vegnir relaschada da
 l’arrest. Davart la dumonda sto l’autoritad giudiziala decider entaifer 8 dis da lavur
 en ina procedura en scrit.
@@ -2967,7 +2952,7 @@ la persuna arrestada cumenza in chasti u ina mesira da detenziun.
 
 l’aboliziun da l’arrest resguarda l’autoritad giudiziala er las relaziuns famigliaras da
 la persuna arrestada e las circumstanzas da l’execuziun da l’arrest.
-Art. 81135
+Art. 81139
 
 Cundiziuns d’arrest
 
@@ -2979,41 +2964,44 @@ confamigliars e cun autoritads consularas.
 
 l’arrest d’inquisiziun u en l’execuziun d’in chasti sto sche pussaivel vegnir evità e
 dastga vegnir ordinà sin il pli transitoricamain e per superar stretgas en il sectur da
-l’arrest administrativ.136
+l’arrest administrativ.140
 3 Concepind l’arrest stoi vegnir tegnì quint dals basegns da persunas che basegnan
 
 protecziun, da persunas minorennas betg accumpagnadas e da famiglias cun uffants
-minorens.137
+minorens.141
 4 Plinavant sa drizzan las cundiziuns d’arrest:
-135
-
-Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercladur 2010 concernent la
-surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
-dapi il 1. da schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881).
-136 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-137 Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
-da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
-determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-
-41
-
-142.20
-
-Migraziun
 
 a.
 
 en cas da repatriaments en in terz stadi: tenor ils artitgels 16 alinea 3 e 17 da
-la Directiva 2008/115/CE138;
+la Directiva 2008/115/CE142;
 
+139
+
+Versiun tenor l’art. 2 cifra I dal COF dals 18 da zercl. 2010 concernent la
+surpigliada da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur
+dapi il 1. da schan. 2011 (AS 2010 5925; BBl 2009 8881).
+140 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+141 Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
+da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+142 Directiva 2008/115/CE dal Parlament europeic e dal Cussegl dals 16 da dec. 2008 davart
+normas e proceduras cuminaivlas applitgablas en ils stadis commembers per repatriar
+burgais da terzs stadis cun ina dimora illegala, versiun tenor Fegl uffizial da l’Uniun
+europeica L 348 dals 24 da dec. 2008, p. 98.
+
+41
+
+142.20
 b.
 
-en cas da transferiments da Dublin: tenor l’artitgel 28 alinea 4 da l’Ordinaziun (UE) nr. 604/2013139.140
+Migraziun
 
-Art. 82141
+en cas da transferiments da Dublin: tenor l’artitgel 28 alinea 4 da l’Ordinaziun (UE) nr. 604/2013143.144
+
+Art. 82145
 
 Finanziaziun tras la Confederaziun
 
@@ -3021,7 +3009,7 @@ Finanziaziun tras la Confederaziun
 
 zament da praschuns chantunalas d’ina tscherta grondezza che servan unicamain a
 l’execuziun da l’arrest preparatoric, da l’arrest d’expulsiun e da l’arrest pervia d’insubordinaziun sco er a la fermanza da curta durada. Per la calculaziun da las contribuziuns e per la procedura valan tenor il senn la 2. e la 6. secziun da la Lescha
-federala dals 5 d’october 1984142 davart las prestaziuns da la Confederaziun per
+federala dals 5 d’october 1984146 davart las prestaziuns da la Confederaziun per
 l’execuziun da chastis e da mesiras.
 2 La Confederaziun sa participescha cun ina pauschala per di vi dals custs da gestiun
 
@@ -3043,7 +3031,7 @@ ina disposiziun da spedida dal SEM;
 
 d.
 
-fugitivas e fugitivs che vegnan expulsads tenor l’artitgel 65 LAsil143.
+fugitivas e fugitivs che vegnan expulsads tenor l’artitgel 65 LAsil147.
 
 Chapitel 11 Admissiun provisorica
 Art. 83
@@ -3056,40 +3044,30 @@ betg raschunaivla, dispona il SEM l’admissiun provisorica.
 2 L’execuziun n’è betg pussaivla, sche la persuna estra na po ni returnar ni vegnir
 
 manada en il stadi d’origin, en il stadi da derivanza u en in ulteriur stadi.
-138
+3 L’execuziun n’è betg admessa, sche la persuna estra na po betg cuntinuar il viadi
 
-139
-140
+en il stadi d’origin, en il stadi da derivanza u en in ulteriur stadi pervia d’obligaziuns
+internaziunalas da la Svizra.
 
-141
-142
 143
+144
 
-42
-
-Directiva 2008/115/CE dal Parlament europeic e dal Cussegl dals 16 da december 2008
-davart normas e proceduras cuminaivlas applitgablas en ils stadis commembers per
-repatriar burgais da terzs stadis cun ina dimora illegala, versiun tenor Fegl uffizial da
-l’Uniun europeica L 348 dals 24 da december 2008, p. 98.
 Vesair annotaziun tar l’art. 64a al. 1.
 Integrà tras la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
 l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
 determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-CS 341
-CS 142.31
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+145 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+146 SR 341
+147 SR 142.31
+
+42
 
 Lescha federala davart las persunas estras
 
 142.20
 
-3 L’execuziun n’è betg admessa, sche la persuna estra na po betg cuntinuar il viadi
-
-en il stadi d’origin, en il stadi da derivanza u en in ulteriur stadi pervia d’obligaziuns
-internaziunalas da la Svizra.
 4 L’execuziun po esser nunraschunaivla per ina persuna estra, sch’ella è periclitada
 
 concretamain tras situaziuns da guerra, da guerra civila, da violenza generala e tras
@@ -3098,14 +3076,14 @@ situaziuns medicinalas d’urgenza en il stadi d’origin u da derivanza.
 
 stadis, en ils quals in return è pussaivel. Sche persunas estras spedidas u expulsadas
 derivan d’in da quests stadis u d’in stadi commember da la UE u da la AECL, èsi per
-regla pussaivel d’exequir la spedida u l’expulsiun.144
-5bis Il Cussegl federal controllescha periodicamain il conclus tenor l’alinea 5.145
+regla pussaivel d’exequir la spedida u l’expulsiun.148
+5bis Il Cussegl federal controllescha periodicamain il conclus tenor l’alinea 5.149
 6 L’admissiun provisorica po vegnir dumandada da las autoritads chantunalas.
 7 L’admissiun provisorica tenor ils alineas 2 e 4 na vegn betg disponida, sche la persuna estra spedida u expulsada:
 
-a.146 è vegnida sentenziada en Svizra u a l’exteriur ad in chasti da detenziun d’ina
+a.150 è vegnida sentenziada en Svizra u a l’exteriur ad in chasti da detenziun d’ina
 durada pli lunga u igl è vegnida ordinada ina mesira penala en il senn dals
-artitgels 59–61 u 64 CP147 cunter ella;
+artitgels 59–61 u 64 CP151 cunter ella;
 b.
 
 ha cuntrafatg considerablamain u repetidamain a la segirezza publica ed a
@@ -3119,44 +3097,11 @@ l’expulsiun n’è betg pussaivla.
 
 8 Fugitivas e fugitivs, tar las qualas e tar ils quals èn avant maun motivs d’exclusiun
 
-d’asil tenor ils artitgels 53 e 54 LAsil148, vegnan admess provisoricamain.
+d’asil tenor ils artitgels 53 e 54 LAsil152, vegnan admess provisoricamain.
 9 L’admissiun provisorica na vegn betg disponida u scada, sch’ina expulsiun tenor
 
-l’artitgel 66a u 66abis CP u tenor l’artitgel 49a u 49abis LPM149 è entrada en vigur.150
-
-144
-
-145
-
-146
-
-147
-148
-149
-150
-
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-Vesair er las disposiziuns transitoricas tar questa midada a la fin dal text.
-Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-Vesair er las disposiziuns transitoricas tar questa midada a la fin dal text.
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-CS 311.0
-CS 142.31
-CS 321.0
-Integrà tras la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
-al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’october
-2016 (CULF 2016 2329; Fegl uffizial federal 2013 5975).
-
-43
-
-142.20
+l’artitgel 66a u 66abis CP u tenor l’artitgel 49a u 49abis LPM153 è entrada en vigur.154
 Art. 84
-
-Migraziun
 
 Finiziun da l’admissiun provisorica
 
@@ -3166,14 +3111,47 @@ Finiziun da l’admissiun provisorica
 2 El abolescha l’admissiun provisorica ed ordinescha l’execuziun da la spedida u da
 
 l’expulsiun, sche las premissas n’èn betg pli dadas.
+148
+
+149
+
+150
+
+151
+152
+153
+154
+
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). Vesair er las disposiziuns
+transitoricas tar questa midada a la fin dal text.
+Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). Vesair er las disposiziuns
+transitoricas tar questa midada a la fin dal text.
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+SR 311.0
+SR 142.31
+SR 321.0
+Integrà tras la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Realisaziun da l’art. 121
+al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi
+il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+
+43
+
+142.20
+
+Migraziun
+
 3 Sin dumonda da las autoritads chantunalas u dal fedpol u dal SIC po il SEM abolir
 
 l’admissiun provisorica, perquai che l’execuziun n’è betg raschunaivla u betg
 pussaivla (art. 83 al. 2 e 4), ed ordinar l’execuziun da la spedida, sche motivs tenor
-l’artitgel 83 alinea 7 èn dads.151
+l’artitgel 83 alinea 7 èn dads.155
 4 L’admissiun provisorica scada, sche la persuna estra parta definitivamain da la
 
-Svizra, sch’ella sa trategna passa 2 mais senza permissiun a l’exteriur u sch’ella survegn ina permissiun da dimora.152
+Svizra, sch’ella sa trategna passa 2 mais senza permissiun a l’exteriur u sch’ella survegn ina permissiun da dimora.156
 5 Dumondas per conceder ina permissiun da dimora che vegnan inoltradas da persu-
 
 nas estras ch’èn admessas provisoricamain e che sa trategnan dapi passa 5 onns en
@@ -3189,7 +3167,7 @@ al. 2) vegn emess dal chantun da dimora per maximalmain 12 mais per la controlla
 vegn prolungà cun resalva da l’artitgel 84.
 2 Per reparter las persunas ch’èn admessas provisoricamain è applitgabel l’artitgel 27
 
-LAsil153 confurm al senn.
+LAsil157 confurm al senn.
 3 Las persunas ch’èn admessas provisoricamain ston inoltrar la dumonda da midar il
 
 chantun tar il SEM. Cun resalva da l’alinea 4 decida quel definitivamain davart la
@@ -3200,26 +3178,7 @@ ziun ch’ella violeschia il princip da l’unitad da la famiglia.
 5 Las persunas ch’èn admessas provisoricamain pon tscherner libramain lur lieu da
 
 domicil en il territori dal chantun d’enfin ussa u dal chantun assegnà. Las autoritads
-chantunalas pon attribuir in lieu da domicil u in alloschi entaifer il chantun a las persunas admessas provisoricamain che n’èn betg vegnidas renconuschidas sco fugitivas e fugitivs e che retiran agid social.154
-
-151
-
-Versiun tenor la cifra I 2 da l’Ordinaziun dals 12 da december 2008 davart l’adattaziun da
-disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal servetsch
-d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schaner 2009 (CULF 2008 6261).
-152 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-153 CS 142.31
-154 Integrà la segunda frasa tras la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en
-vigur dapi il 1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455,
-2011 7325).
-
-44
-
-Lescha federala davart las persunas estras
-
-142.20
-
+chantunalas pon attribuir in lieu da domicil u in alloschi entaifer il chantun a las persunas admessas provisoricamain che n’èn betg vegnidas renconuschidas sco fugitivas e fugitivs e che retiran agid social.158
 6 Independentamain da la situaziun sin il martgà da lavur u da la situaziun economi-
 
 ca pon las autoritads chantunalas conceder a persunas ch’èn admessas provisoricamain ina permissiun per in’activitad da gudogn.
@@ -3227,6 +3186,22 @@ ca pon las autoritads chantunalas conceder a persunas ch’èn admessas provisor
 
 ch’èn admessas provisoricamain e da fugitivas u da fugitivs ch’èn admess provisoricamain dastga l’arriv successiv avair lieu il pli baud 3 onns suenter l’ordinaziun da
 l’admissiun provisorica e vegnir inclus en quella, sche:
+
+155
+
+Versiun tenor la cifra I 2 da l’Ordinaziun dals 12 da dec. 2008 davart l’adattaziun da
+disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal servetsch
+d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
+156 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+157 SR 142.31
+158 Integrà la segunda frasa tras la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur
+dapi il 1. da favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+44
+
+Lescha federala davart las persunas estras
+
 a.
 
 ellas ed els abiteschan ensemen cun talas persunas;
@@ -3239,52 +3214,63 @@ c.
 
 la famiglia n’è betg dependenta da l’agid social.
 
+142.20
+
 8 Sche la controlla da l’arriv successiv tenor l’alinea 7 porta indizis ch’igl existia in
 
-motiv da nunvalaivladad tenor l’artitgel 105 cifra 5 u 6 CCS155, annunzia il SEM
+motiv da nunvalaivladad tenor l’artitgel 105 cifra 5 u 6 CCS159, annunzia il SEM
 quai a l’autoritad cumpetenta tenor l’artitgel 106 CCS. La dumonda per l’arriv successiv vegn sistida, fin che questa autoritad ha prendì ina decisiun. Sche l’autoritad
 porta plant, vegn la dumonda sistida fin ch’ina sentenzia cun vigur legala è avant
-maun.156
+maun.160
 Art. 86
 
 Agid social ed assicuranza da persunas malsaunas
 
 1 Ils chantuns reglan la fixaziun ed il pajament da l’agid social e da l’agid d’urgenza
 
-per persunas ch’èn admessas provisoricamain. Ils artitgels 80a–84 LAsil157 davart
+per persunas ch’èn admessas provisoricamain. Ils artitgels 80a–84 LAsil161 davart
 las requirentas ed ils requirents d’asil èn applitgabels. Spezialmain persunas admessas provisoricamain ston sche pussaivel vegnir sustegnidas cun prestaziuns realas.
-La tariffa per il sustegn è pli bassa che la tariffa per la populaziun indigena. Per fugitivas e fugitivs ch’èn admess provisoricamain e per fugitivas e fugitivs cun in’expulsiun legalmain valaivla tenor l’artitgel 66a u 66abis CP158 u tenor l’artitgel 49a u
-49abis LPM159 valan – areguard il standard da l’agid social – las medemas disposiziuns sco per fugitivas e fugitivs che han survegnì asil da la Svizra.160
+La tariffa per il sustegn è pli bassa che la tariffa per la populaziun indigena. Per fugitivas e fugitivs ch’èn admess provisoricamain e per fugitivas e fugitivs cun in’expulsiun legalmain valaivla tenor l’artitgel 66a u 66abis CP162 u tenor l’artitgel 49a u
+49abis LPM163 valan – areguard il standard da l’agid social – las medemas disposiziuns sco per fugitivas e fugitivs che han survegnì asil da la Svizra.164
 2 Areguard l’assicuranza obligatorica da persunas malsaunas per persunas ch’èn
 
 admessas provisoricamain èn applitgablas las disposiziuns correspundentas davart
 las requirentas ed ils requirents d’asil tenor la LAsil e tenor la Lescha federala dals
-18 da mars 1994161 davart l’assicuranza da malsauns.
+18 da mars 1994165 davart l’assicuranza da malsauns.
 Art. 87
 
 Contribuziuns federalas
 
 1 La Confederaziun indemnisescha ils chantuns per:
 
-155
-156
+a.166 mintga persuna admessa provisoricamain cun ina pauschala tenor l’artitgel
+88 alineas 1 e 2 e tenor l’artitgel 89 LAsil167;
+b.
 
-157
-158
 159
 160
 161
+162
+163
+164
+165
+166
+167
 
-CS 210
-Integrà tras la cifra I 1 da la LF dals 15 da zercladur 2012 davart mesiras cunter
-maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035;
-Fegl uffizial federal 2011 2185).
-CS 142.31
-CS 311.0
-CS 321.0
+mintga fugitiva e mintga fugitiv ch’è admess provisoricamain cun ina pauschala tenor l’artitgel 88 alinea 3 e tenor l’artitgel 89 LAsil;
+
+SR 210
+Integrà tras la cifra I 1 da la LF dals 15 da zercl. 2012 davart mesiras cunter maridaglias
+sfurzadas, en vigur dapi il 1. da fanadur 2013 (AS 2013 1035; BBl 2011 2185).
+SR 142.31
+SR 311.0
+SR 321.0
 Versiun tenor la cifra IV 1 da la LF dals 25 da settember 2015, en vigur dapi il
-1. d’october 2016 (CULF 2016 3101; Fegl uffizial federal 2014 7991).
-CS 832.10
+1. d’oct. 2016 (AS 2016 3101; BBl 2014 7991).
+SR 832.10
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il
+1. da schan. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.31
 
 45
 
@@ -3292,13 +3278,7 @@ CS 832.10
 
 Migraziun
 
-a.162 mintga persuna admessa provisoricamain cun ina pauschala tenor l’artitgel
-88 alineas 1 e 2 e tenor l’artitgel 89 LAsil163;
-b.
-
-mintga fugitiva e mintga fugitiv ch’è admess provisoricamain cun ina pauschala tenor l’artitgel 88 alinea 3 e tenor l’artitgel 89 LAsil;
-
-c.164 persunas, da las qualas l’admissiun provisorica è vegnida abolida cun vigur
+c.168 persunas, da las qualas l’admissiun provisorica è vegnida abolida cun vigur
 legala, cun la pauschala tenor l’artitgel 88 alinea 4 LAsil, sche quella n’è
 betg gia vegnida pajada pli baud.
 2 La surpigliada dals custs da partenza ed il pajament d’in agid per il return sa driz-
@@ -3307,14 +3287,14 @@ zan tenor ils artitgels 92 e 93 LAsil.
 3 Las pauschalas tenor l’alinea 1 vegnan pajadas durant maximalmain 7 onns suenter
 
 l’entrada en Svizra.
-Art. 88165
+Art. 88169
 
 Obligaziun da pajar la taxa speziala
 
 Persunas ch’èn admessas provisoricamain èn suttamessas a l’obligaziun da pajar la
 taxa speziala sco er a la sequestraziun da las valurs da facultad tenor ils artitgels 86
-ed 87 LAsil166. Las disposiziuns da la 2. partiziun dal 5. chapitel sco er dal 10. chapitel da la LAsil èn applitgablas.
-Art. 88a167
+ed 87 LAsil170. Las disposiziuns da la 2. partiziun dal 5. chapitel sco er dal 10. chapitel da la LAsil èn applitgablas.
+Art. 88a171
 
 Partenadi registrà
 
@@ -3331,33 +3311,7 @@ Possess d’in document da legitimaziun valaivel
 
 Durant lur dimora en Svizra ston las persunas estras esser en possess d’in document
 da legitimaziun valaivel ch’è renconuschì tenor l’artitgel 13 alinea 1.
-
-162
-163
-164
-165
-166
-167
-
-46
-
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da schaner 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-CS 142.31
-Integrà tras la cifra IV 2 da la LF dals 16 da december 2005, en vigur dapi il
-1. da schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 3709).
-Versiun tenor la cifra IV 2 da la LF dals 16 da december 2005, en vigur dapi il
-1. da schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 3709).
-CS 142.31
-Integrà tras la cifra I 1 da la LF dals 15 da zercladur 2012 davart mesiras cunter
-maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035;
-Fegl uffizial federal 2011 2185).
-
-Lescha federala davart las persunas estras
-
 Art. 90
-
-142.20
 
 Obligaziun da cooperar
 
@@ -3365,8 +3319,24 @@ Las persunas estras sco er terzas persunas ch’èn participadas a proceduras te
 applitgar questa lescha. Ellas ston cunzunt:
 a.
 
+168
+
 far indicaziuns correctas e cumplettas davart ils fatgs ch’èn relevants per
 reglar la dimora;
+
+Integrà tras la cifra IV 2 da la LF dals 16 da dec. 2005, en vigur dapi il 1. da schan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 3709).
+169 Versiun tenor la cifra IV 2 da la LF dals 16 da dec. 2005, en vigur dapi il
+1. da schan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 3709).
+170 SR 142.31
+171 Integrà tras la cifra I 1 da la LF dals 15 da zercl. 2012 davart mesiras cunter maridaglias
+sfurzadas, en vigur dapi il 1. da fanadur 2013 (AS 2013 1035; BBl 2011 2185).
+
+46
+
+Lescha federala davart las persunas estras
+
+142.20
 
 b.
 
@@ -3393,8 +3363,8 @@ cumpetentas.
 che furnescha il servetsch haja il dretg da pratitgar in’activitad da gudogn en Svizra,
 e quai cun prender invista dal document da legitimaziun u cun dumandar las autoritads cumpetentas.
 
-Partiziun 2 Obligaziuns da las interpresas da transport168
-Art. 92169
+Partiziun 2 Obligaziuns da las interpresas da transport172
+Art. 92173
 
 Obligaziun da diligenza
 
@@ -3404,31 +3374,35 @@ dad ellas, per ch’ellas transportian mo persunas che possedan ils documents da
 ils visums ed ils titels da dimora ch’èn necessaris per entrar en il territori da Schengen u per passar tras las zonas da transit internaziunalas da las plazzas aviaticas.
 2 Il Cussegl federal regla la dimensiun da l’obligaziun da diligenza.
 
-168
-
-Integrà tras la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
-realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
-en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-169 Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-
-47
-
-142.20
-
-Migraziun
-
-Art. 93170
+Art. 93174
 
 Obligaziun d’assistenza e cuvrida dals custs
 
 1 Sin dumonda da las autoritads federalas u chantunalas cumpetentas ston las inter-
 
 presas d’aviaziun assister immediatamain quellas passagieras e quels passagiers, als
-quals l’entrada en il territori da Schengen è vegnida refusada.171
+quals l’entrada en il territori da Schengen è vegnida refusada.175
 2 L’obligaziun d’assistenza cumpiglia:
+
+172
+
+Integrà tras la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
+realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
+en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
+173 Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+174 Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da dec. 2008 (AS 2008 5405 art. 2
+lit. a).
+175 Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+
+47
+
+142.20
+
+Migraziun
 
 a.
 
@@ -3443,7 +3417,7 @@ l’entrada en Svizra.
 
 3 Sch’ina interpresa d’aviaziun na po betg cumprovar ch’ella haja ademplì sia obli-
 
-gaziun da diligenza, sto ella surpigliar supplementarmain:172
+gaziun da diligenza, sto ella surpigliar supplementarmain:176
 a.
 
 ils custs da vita e d’assistenza che n’èn betg cuvrids e ch’èn vegnids purtads
@@ -3460,41 +3434,13 @@ ils custs d’expulsiun.
 
 4 L’alinea 3 na vegn betg applitgà, sch’igl è vegnì permess a la persuna transportada
 
-d’entrar en Svizra tenor l’artitgel 22 LAsil173. Il Cussegl federal po prevair ulteriuras
+d’entrar en Svizra tenor l’artitgel 22 LAsil177. Il Cussegl federal po prevair ulteriuras
 excepziuns, cunzunt per situaziuns excepziunalas sco guerra u catastrofas da la
-natira.174
+natira.178
 5 Il Cussegl federal po fixar ina pauschala sin basa dals custs probabels.
 6 I pon vegnir pretendidas garanzias.
 
-170
-171
-
-172
-
-173
-174
-
-48
-
-Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da december 2008 (CULF 2008 5405
-art. 2 lit. a).
-Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-CS 142.31
-Versiun tenor la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
-realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
-en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-
-Lescha federala davart las persunas estras
-
-Art. 94175
-
-142.20
+Art. 94179
 
 Collavuraziun cun las autoritads
 
@@ -3516,49 +3462,43 @@ l’artitgel 93.
 3 Sch’i vegnan fixadas mesiras spezialas tenor l’alinea 2 litera a, po la permissiun da
 
 manaschi u la cunvegna prevair ch’ina eventuala summa che l’interpresa d’aviaziun
+176
+
+Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+177 SR 142.31
+178 Versiun tenor la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
+realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
+en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
+179 Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+
+48
+
+Lescha federala davart las persunas estras
+
+142.20
+
 stuess pajar tenor l’artitgel 122a alinea 1, vegnia reducida per maximalmain la mesadad.
-Art. 95176
+Art. 95180
 
 Ulteriuras interpresas da transport
 
 Il Cussegl federal po suttametter ulteriuras interpresas da transport commerzialas als
 artitgels 92–94, 122a e 122c, sch’ina part dal cunfin svizzer daventa in cunfin exteriur dal territori da Schengen. En quest connex resguarda el las prescripziuns da
-l’artitgel 26 da la Convenziun dals 19 da zercladur 1990177 davart la realisaziun da la
+l’artitgel 26 da la Convenziun dals 19 da zercladur 1990181 davart la realisaziun da la
 Cunvegna da Schengen.
 
-Partiziun 3178
+Partiziun 3182
 Obligaziuns da las gestiunarias e dals gestiunaris da plazzas aviaticas
 Art. 95a
 
 Alloschis mess a disposiziun tras las gestiunarias ed ils gestiunaris
 da plazzas aviaticas
 
-Las gestiunarias ed ils gestiunaris da plazzas aviaticas èn obligads da metter a disposiziun a persunas estras, a las qualas igl è vegnì refusà d’entrar en Svizra u da cunti-
-
-175
-
-Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-176 Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), e.n vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-177 Convenziun dals 19 da zercladur 1990 davart la realisaziun da la Cunvegna da Schengen
-dals 14 da zercladur 1985 tranter las regenzas dals stadis da l’Uniun economica Benelux,
-da la Republica Federala Tudestga e da la Republica Franzosa concernent l’eliminaziun
-successiva da las controllas als cunfins cuminaivels, Fegl uffizial da l’Uniun europeica
-L 239 dals 22 da settember 2000, p. 19.
-178 Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-Vesair er las disposiziuns transitoricas tar questa midada a la fin dal text.
-
-49
-
-142.20
-
-Migraziun
-
-nuar cun lur viadi, alloschis adequats e favuraivels sin l’areal da la plazza aviatica
+Las gestiunarias ed ils gestiunaris da plazzas aviaticas èn obligads da metter a disposiziun a persunas estras, a las qualas igl è vegnì refusà d’entrar en Svizra u da cuntinuar cun lur viadi, alloschis adequats e favuraivels sin l’areal da la plazza aviatica
 fin a l’execuziun da la spedida u fin a l’entrada en Svizra.
 
 Chapitel 13 Incumbensas e cumpetenzas da las autoritads
@@ -3573,9 +3513,30 @@ estras.
 2 Sch’ina mesira è giustifitgada, ma betg adequata a las circumstanzas, po la persuna
 
 pertutgada vegnir admonida, e quai cun smanatschar questa mesira.
+
+180
+
+Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), e.n vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+181 Convenziun dals 19 da zercl. 1990 davart la realisaziun da la Cunvegna da Schengen dals
+14 da zercl. 1985 tranter las regenzas dals stadis da l’Uniun economica Benelux, da la
+Republica Federala Tudestga e da la Republica Franzosa concernent l’eliminaziun
+successiva da las controllas als cunfins cuminaivels, Fegl uffizial da l’Uniun europeica
+L 239 dals 22 da settember 2000, p. 19.
+182 Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). Vesair er las disposiziuns
+transitoricas tar questa midada a la fin dal text.
+
+49
+
+142.20
+
+Migraziun
+
 Art. 97
 
-Agid uffizial e communicaziun da datas179
+Agid uffizial e communicaziun da datas183
 
 1 Las autoritads ch’èn incaricadas d’exequir questa lescha sa sustegnan ina l’autra tar
 
@@ -3604,7 +3565,7 @@ d.
 
 retrair agid social;
 
-e.180 retrair indemnisaziuns da dischoccupaziun.
+e.184 retrair indemnisaziuns da dischoccupaziun.
 Art. 98
 
 Repartiziun da las incumbensas
@@ -3616,37 +3577,46 @@ SEM è cumpetent per tut las incumbensas che n’èn betg resalvadas expressivam
 2 Il Cussegl federal regla l’entrada en Svizra e la partenza da la Svizra, l’admissiun
 
 sco er la dimora da persunas che – tenor l’artitgel 2 alinea 2 da la Lescha dals 22 da
-zercladur 2007181 davart il stadi ospitant – profitan da privilegis, d’immunitads e da
-facilitaziuns.182
-179
-
-Per datas en connex cun lavur illegala valan ils art. 11 e 12 da la LF dals
-17 da zercladur 2005 davart la lavur illegala (CS 822.41).
-180 Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da schaner 2014 (CULF 2013 4375; Fegl uffizial federal 2010 4455, 2011 7325).
-181 CS 192.12
-182 Versiun tenor l’art. 35 da la LF dals 22 da zercladur 2007 davart il stadi ospitant, en vigur
-dapi il 1. da schaner 2008 (CULF 2007 6637; Fegl uffizial federal 2006 8017).
-
-50
-
-Lescha federala davart las persunas estras
-
-142.20
-
+zercladur 2007185 davart il stadi ospitant – profitan da privilegis, d’immunitads e da
+facilitaziuns.186
 3 Ils chantuns designeschan las autoritads ch’èn cumpetentas per las incumbensas
 
 che als èn vegnidas attribuidas.
-Art. 98a183
+Art. 98a187
 
 Applicaziun da sforzs da la polizia e da mesiras polizialas tras las
 autoritads executivas
 
 Il persunal ch’è incumbensà d’exequir questa lescha dastga applitgar sforzs da la
 polizia e mesiras polizialas per ademplir sia incarica, sch’ils bains giuridics che ston
-vegnir protegids giustifitgeschan quai. La Lescha dals 20 da mars 2008184 davart
+vegnir protegids giustifitgeschan quai. La Lescha dals 20 da mars 2008188 davart
 l’applicaziun da mesiras repressivas è applitgabla.
-Art. 98b185
+
+183
+184
+185
+186
+187
+188
+
+50
+
+Per datas en connex cun lavur illegala valan ils art. 11 e 12 da la LF dals 17 da zercl. 2005
+davart la lavur illegala (SR 822.41).
+Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il
+1. da schan. 2014 (AS 2013 4375; BBl 2010 4455, 2011 7325).
+SR 192.12
+Versiun tenor l’art. 35 da la LF dals 22 da zercl. 2007 davart il stadi ospitant, en vigur
+dapi il 1. da schan. 2008 (AS 2007 6637; BBl 2006 8017).
+Integrà tenor la cifra 2 da l’agiunta tar la LF dals 20 da mars 2008 davart l’applicaziun da
+mesiras repressivas, en vigur dapi il 1. da schan. 2009 (AS 2008 5463; BBl 2006 2489).
+SR 364
+
+Lescha federala davart las persunas estras
+
+Art. 98b189
+
+142.20
 
 Transferiment d’incumbensas a terzas persunas en la procedura
 da visums
@@ -3690,26 +3660,9 @@ Procedura d’approvaziun
 Il Cussegl federal fixescha, en tge cas che permissiuns da dimora curta, permissiuns
 da dimora e permissiuns da domicil sco er decisiuns preliminaras da las autoritads
 chantunalas areguard il martgà da lavur ston vegnir suttamessas al SEM per l’approvaziun. Il SEM po refusar l’approvaziun u restrenscher la decisiun chantunala.
-
-183
-
-Integrà tenor la cifra 2 da l’agiunta tar la LF dals 20 da mars 2008 davart l’applicaziun da
-mesiras repressivas, en vigur dapi il 1. da schaner 2009 (CULF 2008 5463;
-Fegl uffizial federal 2006 2489).
-184 CS 364
-185 Integrà tras l’art. 2 cifra 1 dal COF dals 11 da december 2009 (Approvaziun e realisaziun
-dals barats da notas concernent il sistem d’infurmaziun per ils visums), en vigur dapi il
-1. da schaner 2011 (CULF 2010 2063 5761; Fegl uffizial federal 2009 4245).
-
-51
-
-142.20
-
-Migraziun
-
 Art. 100
 
-Contracts internaziunals186
+Contracts internaziunals190
 
 1 Il Cussegl federal promova partenadis da migraziun bilaterals e multilaterals cun
 
@@ -3717,7 +3670,7 @@ auters stadis. El po far cunvegnas per rinforzar la collavuraziun en il sectur d
 migraziun sco er per reducir la migraziun illegala e sias consequenzas negativas.
 2 Il Cussegl federal po far cunvegnas cun stadis esters u cun organisaziuns interna-
 
-ziunalas davart:187
+ziunalas davart:191
 a.
 
 l’obligaziun da visum e l’execuziun da la controlla da cunfin;
@@ -3726,6 +3679,24 @@ b.
 
 la readmissiun ed il transit da persunas che sa trategnan senza autorisaziun
 en Svizra;
+
+189
+
+Integrà tras l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 (Approvaziun e realisaziun dals
+barats da notas concernent il sistem d’infurmaziun per ils visums), en vigur dapi il
+1. da schan. 2011 (AS 2010 2063 5761; BBl 2009 4245).
+190 Integrà tras la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
+realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
+en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
+191 Versiun tenor la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
+realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
+en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
+
+51
+
+142.20
+
+Migraziun
 
 c.
 
@@ -3757,43 +3728,16 @@ la posiziun giuridica da persunas tenor ils artitgels 98 alinea 2.
 
 tenzas – conceder u refusar prestaziuns ed avantatgs. En quest connex resguarda el
 las obligaziuns internaziunalas sco er la totalitad da las relaziuns da la Svizra cun il
-stadi pertutgà.188
+stadi pertutgà.192
 4 Ils departaments cumpetents pon far cunvegnas cun autoritads estras u cun organi-
 
-saziuns internaziunalas davart l’execuziun tecnica da cunvegnas tenor l’alinea 2.189
+saziuns internaziunalas davart l’execuziun tecnica da cunvegnas tenor l’alinea 2.193
 5 Fin ch’i vegn concludida ina cunvegna da readmissiun en il senn da l’alinea 2 litera
 
 b po il Departament federal da giustia e polizia concluder cunvegnas cun las autoritads estras cumpetentas, e quai en enclegientscha cun il Departament federal dals
-affars exteriurs. En questas cunvegnas vegnan regladas las dumondas organisatori-
-
-186
-
-Integrà tras la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
-realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
-en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-187 Versiun tenor la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
-realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
-en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-188 Versiun tenor la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
-realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
-en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-189 Versiun tenor la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
-realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
-en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-
-52
-
-Lescha federala davart las persunas estras
-
-142.20
-
-cas che stattan en connex cun il return da persunas estras en lur pajais d’origin sco er
-cun l’agid per il return e cun la reintegraziun.190
-Art. 100a191
+affars exteriurs. En questas cunvegnas vegnan regladas las dumondas organisatoricas che stattan en connex cun il return da persunas estras en lur pajais d’origin sco er
+cun l’agid per il return e cun la reintegraziun.194
+Art. 100a195
 
 Engaschament da cussegliadras e da cussegliaders da documents
 
@@ -3809,9 +3753,30 @@ n’han naginas funcziuns suveranas.
 
 segliadras e da cussegliaders da documents.
 
+192
+
+Versiun tenor la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
+realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
+en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
+193 Versiun tenor la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
+realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
+en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
+194 Integrà tras la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
+realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
+en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007 7937).
+195 Integrà tras la cifra I da la LF dals 18 da zercl. 2010 (Controlla da cunfin automatisada,
+cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi il
+1. da schan. 2011 (AS 2010 5755; BBl 2009 8881).
+
+52
+
+Lescha federala davart las persunas estras
+
+142.20
+
 Chapitel 14
-Protecziun da datas, elavuraziun da datas e sistems d’infurmaziun192
-Art. 101193
+Protecziun da datas, elavuraziun da datas e sistems d’infurmaziun196
+Art. 101197
 
 Elavuraziun da datas
 
@@ -3821,36 +3786,10 @@ questas datas per ademplir lur incumbensas legalas, pon els elavurar u laschar
 elavurar datas da persunas estras sco er da terzas persunas participadas a proceduras
 tenor questa lescha, inclusiv datas e profils da la persunalitad ch’èn spezialmain
 degns da vegnir protegids.
-
-190
-
-Integrà tras la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
-realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin),
-en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-191 Integrà tras la cifra I da la LF dals 18 da zercladur 2010 (Controlla da cunfin
-automatisada, cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi
-il 1. da schaner 2011 (CULF 2010 5755; Fegl uffizial federal 2009 8881).
-192 Versiun tenor l’art. 2 cifra 1 dal COF dals 11 da december 2009 davart l’approvaziun e la
-realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da
-l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
-dapi ils 11 d’october 2011 (CULF 2010 2063, 2011 4449; Fegl uffizial federal 2009
-4245).
-193 Versiun tenor la cifra I 1 da l’Ordinaziun da l’Assamblea federala dals
-20 da december 2006 davart l’adattaziun da relaschs a las disposiziuns da la LF davart il
-Tribunal federal e da la LF davart il Tribunal administrativ federal, en vigur dapi il
-1. da schaner 2008 (CULF 2006 5599; Fegl uffizial federal 2006 7759).
-
-53
-
-142.20
-
-Migraziun
-
 Art. 102
 
 Registraziun da datas per l’identificaziun e per la determinaziun da
-la vegliadetgna194
+la vegliadetgna198
 
 1 Per constatar e per segirar l’identitad d’ina persuna estra pon las autoritads cumpeten-
 
@@ -3858,11 +3797,11 @@ tas ordinar da registrar datas biometricas en connex cun la controlla da las pre
 per entrar en Svizra sco er en connex cun proceduras tenor il dretg da persunas estras.
 1bis Sch’i dat indizis ch’ina persuna estra che pretenda dad esser minorenna haja gia
 cuntanschì la maiorennitad, pon las autoritads cumpetentas laschar far in’expertisa
-per determinar la vegliadetgna.195
+per determinar la vegliadetgna.199
 2 Il Cussegl federal fixescha, tge datas biometricas tenor l’alinea 1 che vegnan regi-
 
-stradas, ed el regla l’access.196
-Art. 102a197
+stradas, ed el regla l’access.200
+Art. 102a201
 
 Datas biometricas per documents da legitimaziun
 
@@ -3872,12 +3811,47 @@ necessarias per emetter documents da legitimaziun da persunas estras.
 2 Las datas biometricas ch’èn necessarias per emetter in document da legitimaziun
 
 vegnan eruidas da nov mintga 5 onns. Il Cussegl federal po fixar periodas pli curtas
+
+196
+
+197
+
+198
+199
+200
+201
+
+Versiun tenor l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 davart l’approvaziun e la
+realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da
+l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
+dapi ils 11 d’oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+Versiun tenor la cifra I 1 da l’Ordinaziun da l’Assamblea federala dals 20 da dec. 2006
+davart l’adattaziun da relaschs a las disposiziuns da la LF davart il Tribunal federal e da la
+LF davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2008 (AS 2006
+5599; BBl 2006 7759).
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 (Ulteriur svilup dal possess
+actual da Schengen ed introducziun da las datas biometricas en ils documents da
+legitimaziun da persunas estras), en vigur dapi ils 24 da schan. 2011 (AS 2011 175;
+BBl 2010 51).
+
+53
+
+142.20
+
+Migraziun
+
 per eruir questas datas, sche quai è necessari pervia dal svilup dals tratgs da la
 fatscha da la persuna correspundenta.
 3 Las autoritads chantunalas da migraziun pon duvrar las datas arcunadas e tegnidas
 
 en salv per renovar in document da legitimaziun.
-Art. 102b198
+Art. 102b202
 
 Controlla da l’identitad da la possessura u dal possessur d’in
 document da legitimaziun
@@ -3885,16 +3859,6 @@ document da legitimaziun
 1 Las suandantas autoritads han il dretg da leger las datas ch’èn arcunadas sin il chip
 
 per controllar l’identitad da la possessura u dal possessur d’in document da legitimaziun u per controllar l’autenticitad da quest document:
-
-194
-195
-196
-197
-
-198
-
-54
-
 a.
 
 il corp da guardias da cunfin;
@@ -3907,25 +3871,6 @@ c.
 
 las autoritads da migraziun chantunalas e communalas.
 
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 (Ulteriur svilup dal possess
-actual da Schengen ed introducziun da las datas biometricas en ils documents da
-legitimaziun da persunas estras), en vigur dapi ils 24 da schaner 2011 (CULF 2011 175;
-Fegl uffizial federal 2010 51).
-Integrà tras l’art. 2 cifra I dal COF dals 18 da zercladur 2010 (Ulteriur svilup dal possess
-actual da Schengen ed introducziun da las datas biometricas en ils documents da
-legitimaziun da persunas estras), en vigur dapi ils 24 da schaner 2011 (CULF 2011 175;
-Fegl uffizial federal 2010 51).
-
-Lescha federala davart las persunas estras
-
-142.20
-
 2 Il Cussegl federal po autorisar las interpresas d’aviatica, las gestiunarias ed ils
 
 gestiunaris da plazzas aviaticas sco er auters posts che ston verifitgar l’identitad
@@ -3937,7 +3882,7 @@ Surveglianza da l’arrivada a la plazza aviatica
 1 L’arrivada da passagieras e da passagiers a la plazza aviatica po vegnir survegliada
 
 cun meds tecnics d’identificaziun. Las autoritads ch’èn cumpetentas per la controlla
-da cunfin (art. 7 e 9) utiliseschan las datas che vegnan registradas en quest connex:199
+da cunfin (art. 7 e 9) utiliseschan las datas che vegnan registradas en quest connex:203
 a.
 
 per constatar l’interpresa d’aviaziun ed il lieu da partenza da l’aviun tar
@@ -3951,18 +3896,37 @@ d’investigaziun, e quai tar tut las persunas che entran en Svizra.
 2 Las autoritads cumpetentas communitgeschan al SIC, sch’ellas constateschan tras
 
 questa surveglianza ina periclitaziun concreta da la segirezza interna u externa. Cun
-la communicaziun pon ellas trametter vinavant las datas correspundentas.200
+la communicaziun pon ellas trametter vinavant las datas correspundentas.204
 3 Las datas registradas ston vegnir stgassadas entaifer 30 dis. Sche las datas vegnan
 
 utilisadas per ina procedura penala pendenta, per ina procedura d’asil pendenta u per
 ina procedura pendenta tenor il dretg da persunas estras, po il Cussegl federal prevair che tschertas datas vegnian conservadas pli ditg.
+
+202
+
+Integrà tras l’art. 2 cifra I dal COF dals 18 da zercl. 2010 (Ulteriur svilup dal possess
+actual da Schengen ed introducziun da las datas biometricas en ils documents da
+legitimaziun da persunas estras), en vigur dapi ils 24 da schan. 2011 (AS 2011 175;
+BBl 2010 51).
+203 Versiun tenor da la frasa l’art. 127 LEst, en vigur dapi ils 12 da dec. 2008, en vigur dapi
+ils 12 da dec. 2008 (AS 2008 5405 art. 2 lit. a).
+204 Versiun tenor la cifra I 2 da l’Ordinaziun dals 12 da dec. 2008 davart l’adattaziun
+da disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal servetsch
+d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
+
+54
+
+Lescha federala davart las persunas estras
+
+142.20
+
 4 Als chantuns, en ils quals sa chattan plazzas aviaticas internaziunalas, po la Confe-
 
 deraziun pajar contribuziuns als custs da la surveglianza tenor l’alinea 1.
 5 Il Cussegl federal regla las specificaziuns, a las qualas in sistem per identifitgar la
 
-fatscha sto satisfar, sco er ils detagls da la procedura da surveglianza e la communicaziun d’infurmaziuns al SIC.201
-Art. 103a202
+fatscha sto satisfar, sco er ils detagls da la procedura da surveglianza e la communicaziun d’infurmaziuns al SIC.205
+Art. 103a206
 
 Controlla da cunfin automatisada a la plazza aviatica
 
@@ -3973,35 +3937,15 @@ Schengen e tar lur partenza dal territori da Schengen.
 2 A la procedura da controlla da cunfin automatisada pon sa participar mo persunas
 
 che:
-199
-
-Versiun tenor da la frasa l’art. 127 LEst, en vigur dapi ils 12 da december 2008, en vigur
-dapi ils 12 da december 2008 (CULF 2008 5405 art. 2 lit. a).
-200 Versiun tenor la cifra I 2 da l’Ordinaziun dals 12 da december 2008 davart l’adattaziun
-da disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal servetsch
-d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schaner 2009 (CULF 2008 6261).
-201 Versiun tenor la cifra I 2 da l’Ordinaziun dals 12 da december 2008 davart l’adattaziun
-da disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal servetsch
-d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schaner 2009 (CULF 2008 6261).
-202 Integrà tras la cifra I da la LF dals 18 da zercladur 2010 (Controlla da cunfin
-automatisada, cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi
-il 1. da schaner 2011 (CULF 2010 5755; Fegl uffizial federal 2009 8881).
-
-55
-
-142.20
-
-Migraziun
-
 a.
 
 han la naziunalitad svizra; u
 
 b.
 
-pon sa referir a la Cunvegna dals 21 da zercladur 1999203 tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers
+pon sa referir a la Cunvegna dals 21 da zercladur 1999207 tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers
 da l’autra vart davart la libra circulaziun da persunas ubain a la Convenziun
-dals 4 da schaner 1960204 per la fundaziun da l’Associaziun europeica da
+dals 4 da schaner 1960208 per la fundaziun da l’Associaziun europeica da
 commerzi liber.
 
 3 La participaziun pretenda in passaport biometric u ina carta da participaziun, sin la
@@ -4020,9 +3964,27 @@ davart las categorias da las retschavidras e dals retschaviders da las datas.
 6 Il Cussegl federal regla la procedura da registraziun, las premissas per la participa-
 
 ziun a la procedura da controlla da cunfin automatisada, l’organisaziun e la gestiun
+
+205
+
+Versiun tenor la cifra I 2 da l’Ordinaziun dals 12 da dec. 2008 davart l’adattaziun
+da disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal servetsch
+d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schan. 2009 (AS 2008 6261).
+206 Integrà tras la cifra I da la LF dals 18 da zercl. 2010 (Controlla da cunfin automatisada,
+cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi il
+1. da schan. 2011 (AS 2010 5755; BBl 2009 8881).
+207 SR 0.142.112.681
+208 SR 0.632.31
+
+55
+
+142.20
+
+Migraziun
+
 dal sistem d’infurmaziun sco er il catalog da las datas da persunas che duain vegnir
 elavuradas en il sistem d’infurmaziun.
-Art. 103b205
+Art. 103b209
 
 Sistem d’infurmaziun davart las entradas refusadas
 
@@ -4050,23 +4012,8 @@ d.
 indicaziuns davart la procedura pervia da violaziun da l’obligaziun da diligenza tenor l’artitgel 122a en connex cun la persuna pertutgada.
 
 3 Las datas registradas en il sistem vegnan anonimisadas suenter 2 onns.
-203
-204
-205
 
-56
-
-CS 0.142.112.681
-CS 0.632.31
-Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-
-Lescha federala davart las persunas estras
-
-Art. 104206
-
-142.20
+Art. 104210
 
 Obligaziun d’annunzia da las interpresas d’aviatica
 
@@ -4094,6 +4041,8 @@ ils detagls tecnics davart la transmissiun da las datas.
 
 3 L’obligaziun d’annunzia vala per las suandantas categorias da datas:
 
+209
+
 a.
 
 las persunalias da las passagieras e dals passagiers (num, prenum, schlattaina, data da naschientscha, naziunalitad);
@@ -4102,6 +4051,19 @@ b.
 
 il numer, il stadi emittent, il gener e la data da scadenza dal document da
 viadi che las passagieras ed ils passagiers portan cun sai;
+
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+210 Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+
+56
+
+Lescha federala davart las persunas estras
+
+142.20
 
 c.
 
@@ -4130,7 +4092,7 @@ la data e las uras da la partenza planisada e da l’arrivada planisada da l’a
 
 4 Las interpresas d’aviaziun infurmeschan las persunas pertutgadas tenor l’artitgel
 
-18a da la Lescha federala dals 19 da zercladur 1992207 davart la protecziun da datas.
+18a da la Lescha federala dals 19 da zercladur 1992211 davart la protecziun da datas.
 5 Ordinaziuns u aboliziuns da l’obligaziun d’annunzia vegnan decretadas en furma
 
 d’ina disposiziun generala e vegnan publitgadas en il Fegl uffizial federal. Recurs
@@ -4143,24 +4105,12 @@ a.
 sch’igl è cler ch’il SEM n’avra nagina procedura pervia da violaziun da
 l’obligaziun d’annunzia, il pli tard dentant 2 onns suenter la data dal sgol;
 
-206
-
-Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-207 CS 235.1
-
-57
-
-142.20
 b.
-
-Migraziun
 
 il di suenter che la disposiziun decretada sin basa da l’artitgel 122b è entrada
 en vigur.
 
-Art. 104a208
+Art. 104a212
 
 Sistem d’infurmaziun davart las passagieras ed ils passagiers
 
@@ -4180,6 +4130,20 @@ entradas illegalas en il territori da Schengen e cunter passadis illegals tras l
 da transit internaziunalas da las plazzas aviaticas dastgan las autoritads responsablas
 per las controllas da persunas als cunfins exteriurs dal territori da Schengen consultar las datas tenor l’artitgel 104 alinea 3 sco er ils resultats da las cumparegliaziuns
 tenor l’alinea 4 cun agid d’ina procedura d’invista.
+211
+212
+
+SR 235.1
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+
+57
+
+142.20
+
+Migraziun
+
 4 Las datas tenor l’artitgel 104 alinea 3 literas a e b vegnan cumparegliadas automa-
 
 ticamain e sistematicamain cun las datas dal RIPOL, dal SIS, dal sistem d’infurmaziun central davart la migraziun (SIMIC) sco er da la banca da datas dad Interpol per
@@ -4200,29 +4164,13 @@ il di suenter che la disposiziun en ina tala procedura è entrada en vigur.
 6 En furma anonimisada dastgan las datas vegnir conservadas pli ditg ch’ils termins
 
 da l’alinea 5, sch’ellas servan ad intents statistics.
-Art. 104b209
+Art. 104b213
 
 Access a las datas da las passagieras e dals passagiers en il cas singul
 
 1 Per realisar la controlla da cunfin, per cumbatter cunter la migraziun illegala e per
 
 exequir spedidas ston las interpresas d’aviaziun metter a disposiziun a las autoritads
-
-208
-
-Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-209 Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-
-58
-
-Lescha federala davart las persunas estras
-
-142.20
-
 ch’èn cumpetentas per la controlla da cunfin – sin dumonda – las glistas da passagieras e passagiers.
 2 Las glistas da passagieras e passagiers ston cuntegnair las suandantas datas:
 
@@ -4257,6 +4205,18 @@ persunas estras a las autoritads estras che han incumbensas correspundentas, sch
 questas autoritads garanteschan ina protecziun da datas ch’è equivalenta a la
 protecziun da datas svizra.
 2 Las suandantas datas da persunas pon vegnir communitgadas:
+
+213
+
+58
+
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+
+Lescha federala davart las persunas estras
+
+142.20
 
 a.
 
@@ -4301,13 +4261,6 @@ Per exequir spedidas u expulsiuns en il stadi d’origin u da derivanza po l’a
 ch’è cumpetenta per organisar la partenza da la Svizra communitgar las suandantas
 datas ad autoritads estras, dentant mo, sche la persuna estra u sias confamigliaras e
 ses confamigliars na vegnan betg periclitads tras quai:
-
-59
-
-142.20
-
-Migraziun
-
 a.
 
 las persunalias da la persuna estra (num, prenum, pseudonims, data da naschientscha, lieu da naschientscha, schlattaina, naziunalitad, num e prenum
@@ -4349,6 +4302,13 @@ equivalenta a la protecziun da datas svizra.
 2 Per readmetter sias atgnas burgaisas e ses agens burgais pon vegnir communitga-
 
 das las suandantas datas ad in auter stadi contrahent:
+
+59
+
+142.20
+
+Migraziun
+
 a.
 
 las persunalias da la persuna estra (num, prenum, pseudonims, data da naschientscha, lieu da naschientscha, schlattaina, naziunalitad, ultima adressa
@@ -4380,23 +4340,15 @@ g.
 
 indicaziuns davart proceduras penalas, sche quai è necessari en il cas concret
 per reglar la readmissiun e per mantegnair la segirezza publica e l’urden public en il stadi d’origin e sche la persuna pertutgada na vegn betg periclitada
-tras quai; l’artitgel 2 da la Lescha federala dals 20 da mars 1981210 davart
+tras quai; l’artitgel 2 da la Lescha federala dals 20 da mars 1981214 davart
 l’assistenza giudiziala vala confurm al senn.
 
 3 En vista al transit da persunas d’ulteriurs stadis pon vegnir communitgadas las
 
 suandantas datas a l’auter stadi contrahent:
 a.
-210
-
-60
 
 las datas tenor l’alinea 2;
-CS 351.1
-
-Lescha federala davart las persunas estras
-
-142.20
 
 b.
 
@@ -4409,38 +4361,46 @@ indicaziuns davart la regulaziun da la dimora e davart visums concedids.
 4 La cunvegna da readmissiun u da transit sto menziunar l’intent da l’utilisaziun da
 
 las datas, eventualas mesiras da segirezza sco er las autoritads cumpetentas.
-Art. 108 e 109211
-Art. 109a212
+Art. 108 e 109215
+Art. 109a216
 
 Consultaziun da las datas dal sistem d’infurmaziun central
 per ils visums
 
 1 Il sistem d’infurmaziun central per ils visums (C-VIS) cuntegna las datas davart ils
 
-visums da tut ils stadis, en ils quals è en vigur l’Ordinaziun (CE) nr. 767/2008213.
+visums da tut ils stadis, en ils quals è en vigur l’Ordinaziun (CE) nr. 767/2008217.
 2 Las suandantas autoritads han il dretg da consultar online las datas dal C-VIS:
-
-a.214 il SEM, las represchentanzas svizras a l’exteriur e las missiuns, las
-autoritads chantunalas da migraziun cumpetentas per visums e las autoritads
-communalas, a las qualas ils chantuns han delegà questas cumpetenzas, il
-Secretariat da stadi e la Direcziun politica dal DFAE sco er il Corp da
-guardias da cunfin ed ils posts da cunfin da las autoritads polizialas
-chantunalas: en il rom da la procedura da visums;
-b.215 il SEM: per determinar il stadi ch’è cumpetent per examinar ina dumonda
-d’asil en applicaziun da l’Ordinaziun (UE) nr. 604/2013216, sco er en il rom
-da l’examinaziun d’ina dumonda d’asil en cas che la Svizra è cumpetenta
-per elavurar questa dumonda;
-
-211
-212
-
-213
 
 214
 215
-
 216
 
+SR 351.1
+Abolì tras l’art. 126 alinea 6 LEst.
+Integrà tras l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 davart l’approvaziun e la
+realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
+l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
+dapi ils 11 d’oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+217 Ordinaziun (CE) nr. 767/2008 dal Parlament europeic e dal Cussegl dals 9 da fanadur
+2008 davart il sistem d’infurmaziun per ils visums (VIS) ed il barat da datas tranter ils
+stadis commembers davart ils visums per ina dimora da curta durada (Ordinaziun VIS),
+Fegl uffizial da l’Uniun europeica L 218 dals 13 d’avust 2008, p. 60.
+
+60
+
+Lescha federala davart las persunas estras
+
+142.20
+
+a.218 il SEM, las represchentanzas svizras a l’exteriur e las missiuns, las autoritads
+chantunalas da migraziun cumpetentas per visums e las autoritads communalas, a las qualas ils chantuns han delegà questas cumpetenzas, il Secretariat
+da stadi e la Direcziun politica dal DFAE sco er il Corp da guardias da cunfin ed ils posts da cunfin da las autoritads polizialas chantunalas: en il rom
+da la procedura da visums;
+b.219 il SEM: per determinar il stadi ch’è cumpetent per examinar ina dumonda
+d’asil en applicaziun da l’Ordinaziun (UE) nr. 604/2013220, sco er en il rom
+da l’examinaziun d’ina dumonda d’asil en cas che la Svizra è cumpetenta
+per elavurar questa dumonda;
 c.
 
 il Corp da guardias da cunfin e las autoritads polizialas chantunalas responsablas per la controlla dal cunfin exteriur dal spazi Schengen: per realisar
@@ -4449,37 +4409,12 @@ controllas als posts da passadi als cunfins exteriurs e sin il territori svizzer
 d.
 
 il Corp da guardias da cunfin e las autoritads polizialas chantunalas responsablas per la controlla da persunas: per identifitgar persunas che n’han betg u
-
-Abolì tras l’art. 126 alinea 6 LEst.
-Integrà tras l’art. 2 cifra 1 dal COF dals 11 da december 2009 davart l’approvaziun e la
-realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
-l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
-dapi ils 11 d’october 2011 (CULF 2010 2063, 2011 4449; Fegl uffizial federal 2009
-4245).
-Ordinaziun (CE) nr. 767/2008 dal Parlament europeic e dal Cussegl dals 9 da fanadur
-2008 davart il sistem d’infurmaziun per ils visums (VIS) ed il barat da datas tranter ils
-stadis commembers davart ils visums per ina dimora da curta durada (Ordinaziun VIS),
-Fegl uffizial da l’Uniun europeica L 218 dals 13 d’avust 2008, p. 60.
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da mars
-2015 (CULF 2015 533; Fegl uffizial federal 2014 3373).
-Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
-da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
-determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
-internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841;
-Fegl uffizial federal 2014 2675).
-Vesair annotaziun tar l’art. 64a al. 1.
-
-61
-
-142.20
-
-Migraziun
-
 betg pli las premissas per entrar en il territori svizzer u per ina dimora en
 Svizra.
+
 3 Las
 
-autoritads suandantas han il dretg, tenor la decisiun 2008/633/JI217 per
+autoritads suandantas han il dretg, tenor la decisiun 2008/633/JI221 per
 impedir, scuvrir ed investigar delicts terroristics ed auters grevs delicts, da pretender
 tschertas datas or dal C-VIS tenor l’alinea 4 tar l’autoritad centrala:
 a.
@@ -4502,7 +4437,29 @@ las citads Turitg, Winterthur, Losanna, Chiasso e Lugano.
 4 L’autoritad centrala è en il senn da l’artitgel 3 alinea 3 da la decisiun 2008/633/JI
 
 la centrala dal fedpol.
-Art. 109b218
+
+218
+
+Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da mars
+2015 (AS 2015 533; BBl 2014 3373).
+219 Versiun tenor la cifra I 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
+da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (AS 2015 1841; BBl 2014 2675).
+220 Vesair annotaziun tar l’art. 64a al. 1.
+221 Decisiun 2008/633/JI dal Cussegl dals 23 da zercl. 2008 davart l’access da las autoritads
+numnadas dals stadis commembers e dad Europol al sistem d’infurmaziun per ils visums
+(VIS) per la tschertga da datas cun la finamira dad impedir, scuvrir ed investigar delicts
+terroristics ed auters grevs delicts, Fegl uffizial da l’Uniun europeica L 218 dals 13
+d’avust 2008, p. 129.
+
+61
+
+142.20
+
+Migraziun
+
+Art. 109b222
 
 Sistem naziunal da visums
 
@@ -4524,62 +4481,66 @@ c.
 
 las colliaziuns tranter tschertas dumondas da visums da las persunas che dumondan visums;
 
-d.219 las datas dal RIPOL sco er dal ASF-SLTD, a las qualas las autoritads da
+d.223 las datas dal RIPOL sco er dal ASF-SLTD, a las qualas las autoritads da
 visums han access;
-e.220 las datas dal SIS, a las qualas las autoritads da visums han access, uschenavant ch’ina publicaziun tenor il chapitel 4 da l’Ordinaziun (CE) nr.
-217
-
-Decisiun 2008/633/JI dal Cussegl dals 23 da zercladur 2008 davart l’access da las
-autoritads numnadas dals stadis commembers e dad Europol al sistem d’infurmaziun per
-ils visums (VIS) per la tschertga da datas cun la finamira dad impedir, scuvrir ed
-investigar delicts terroristics ed auters grevs delicts, Fegl uffizial da l’Uniun europeica
-L 218 dals 13 d’avust 2008, p. 129.
-218 Integrà tras l’art. 2 cifra 1 dal COF dals 11 da december 2009 davart l’approvaziun e la
-realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
-l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
-dapi ils 20 da schaner 2014 (CULF 2010 2063, 2014 1; Fegl uffizial federal 2009 4245).
-219 Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-220 Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-
-62
-
-Lescha federala davart las persunas estras
-
-142.20
-
-1987/2006221 ha gì lieu e che las premissas tenor l’artitgel 32 alinea 1 da tala
+e.224 las datas dal SIS, a las qualas las autoritads da visums han access, uschenavant ch’ina publicaziun tenor il chapitel 4 da l’Ordinaziun (CE) nr.
+1987/2006225 ha gì lieu e che las premissas tenor l’artitgel 32 alinea 1 da tala
 ordinaziun da la CE èn ademplidas.
 2bis Il sistem naziunal da visums cuntegna ultra da quai in subsistem electronic cun
-ils dossiers da las persunas che han dumandà visums.222
+ils dossiers da las persunas che han dumandà visums.226
 
 3 Il SEM, las represchentanzas svizras a l’exteriur e las missiuns, las autoritads
 chantunalas da migraziun cumpetentas per visums e las autoritads communalas, a
 las qualas ils chantuns han delegà questas cumpetenzas, il Secretariat da stadi e la
 Direcziun politica dal DFAE sco er il Corp da guardias da cunfin ed ils posts da
 cunfin da las autoritads chantunalas da polizia, che concedan ils visums excepziunals, pon endatar, midar u stizzar datas en il sistem d’infurmaziun per ademplir las
-incumbensas necessarias en il rom da la procedura da visums.223 Las datas che
+incumbensas necessarias en il rom da la procedura da visums.227 Las datas che
+222
+
+223
+
+224
+
+225
+
+226
+
+227
+
+62
+
+Integrà tras l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 davart l’approvaziun e la
+realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
+l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
+dapi ils 20 da schan. 2014 (AS 2010 2063, 2014 1; BBl 2009 4245).
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Ordinaziun (CE) nr. 1987/2006 dal Parlament europeic e dal Cussegl dals 20 da dec. 2006
+davart l’installaziun, il funcziunament e l’utilisaziun dal sistem d’infurmaziun da
+Schengen da la segunda generaziun (SIS II), versiun tenor Fegl uffizial da l’Uniun
+europeica L 381 dals 28 da dec. 2006, p. 4.
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il
+1. da mars 2015 (AS 2015 533; BBl 2014 3373).
+
+Lescha federala davart las persunas estras
+
+142.20
+
 vegnan transmessas al C-VIS ston els endatar ed elavurar a norma da l’Ordinaziun
-(CE) nr. 767/2008224.
-Art. 109c225
+(CE) nr. 767/2008228.
+Art. 109c229
 
 Consultaziun dal sistem naziunal da visums
 
 Il SEM po dar a las suandantas autoritads in dretg d’access online a las datas dal
 sistem naziunal da visums:
-
-221
-
-222
-
-223
-224
-
-225
-
 a.
 
 al Corp da guardias da cunfin ed als posts da cunfin da las autoritads chantunalas da polizia: per far las controllas da persunas e per conceder visums
@@ -4600,31 +4561,6 @@ d.
 a l’Uffizi central da cumpensaziun: per sclerir dumondas da prestaziun sco
 er per attribuir e per controllar ils numers d’assicuranza da la AVS;
 
-Ordinaziun (CE) nr. 1987/2006 dal Parlament europeic e dal Cussegl dals
-20 da december 2006 davart l’installaziun, il funcziunament e l’utilisaziun dal sistem
-d’infurmaziun da Schengen da la segunda generaziun (SIS II), versiun tenor Fegl uffizial
-da l’Uniun europeica L 381 dals 28 da december 2006, p. 4.
-Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Versiun tenor la cifra I da la LF dals 26 da settember 2014, en vigur dapi il
-1. da mars 2015 (CULF 2015 533; Fegl uffizial federal 2014 3373).
-Ordinaziun (CE) nr. 767/2008 dal Parlament europeic e dal Cussegl dals 9 da fanadur
-2008 davart il sistem d’infurmaziun per ils visums (VIS) ed il barat da datas tranter ils
-stadis commembers concernent visums per ina dimora curta (Ordinaziun VIS), Fegl
-uffizial L 218 dals 13 d’avust 2008, p. 60.
-Integrà tras l’art. 2 cifra 1 dal COF dals 11 da december 2009 davart l’approvaziun e
-la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
-l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
-dapi ils 20 da schaner 2014 (CULF 2010 2063, 2011 4449, 2014 1;
-Fegl uffizial federal 2009 4245).
-
-63
-
-142.20
-
-Migraziun
-
 e.
 
 a las autoritads chantunalas e communalas da migraziun ed a las autoritads
@@ -4641,9 +4577,28 @@ delegaziun, dal cumbat cunter la lavada da daners, cunter il commerzi
 cun drogas e cunter la criminalitad organisada, da la controlla da documents d’identitad, da las retschertgas en connex cun la tschertga da
 persunas sparidas sco er da la controlla da las endataziuns en il sistem
 informatisà da retschertga tenor la Lescha federala dals 13 da zercladur
-2008226 davart ils sistems d’infurmaziun da polizia federala,
+2008230 davart ils sistems d’infurmaziun da polizia federala,
 2. per controllar mesiras d’allontanament per mantegnair la segirezza interna ed externa da la Svizra tenor la Lescha federala dals 21 da mars
-1997227 davart mesiras per mantegnair la segirezza interna;
+1997231 davart mesiras per mantegnair la segirezza interna;
+
+228
+
+Ordinaziun (CE) nr. 767/2008 dal Parlament europeic e dal Cussegl dals 9 da fanadur
+2008 davart il sistem d’infurmaziun per ils visums (VIS) ed il barat da datas tranter ils
+stadis commembers concernent visums per ina dimora curta (Ordinaziun VIS), Fegl
+uffizial L 218 dals 13 d’avust 2008, p. 60.
+229 Integrà tras l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 davart l’approvaziun e
+la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
+l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
+dapi ils 20 da schan. 2014 (AS 2010 2063, 2011 4449, 2014 1; BBl 2009 4245).
+230 SR 361
+231 SR 120
+
+63
+
+142.20
+
+Migraziun
 
 g.
 
@@ -4654,49 +4609,27 @@ h.
 
 als uffizis da stadi civil ed a lur autoritads da surveglianza: per identifitgar
 persunas en connex cun eveniments da stadi civil, per preparar ina maridaglia u ina inscripziun d’in partenadi sco er per evitar ina guntgida dal dretg
-da persunas estras tenor l’artitgel 97a alinea 1 dal CCS228 e tenor l’artitgel 6
-alinea 2 da la Lescha da partenadi dals 18 da zercladur 2004229.
+da persunas estras tenor l’artitgel 97a alinea 1 dal CCS232 e tenor l’artitgel 6
+alinea 2 da la Lescha da partenadi dals 18 da zercladur 2004233.
 
-Art. 109d230
+Art. 109d234
 
 Barat d’infurmaziuns cun stadis commembers da la UE per ils quals
 l’Ordinaziun (CE) nr. 767/2008 n’è betg anc en vigur
 
 Ils stadis commembers da l’Uniun europeica, per ils quals l’Ordinaziun (CE)
-nr. 767/2008231 n’è betg anc en vigur, pon pretender infurmaziuns da las autoritads
+nr. 767/2008235 n’è betg anc en vigur, pon pretender infurmaziuns da las autoritads
 tenor l’alinea 3 da l’artitgel 109a.
-
-226
-227
-228
-229
-230
-
-CS 361
-CS 120
-CS 210
-CS 211.231
-Integrà tenor l’art. 2 cifra 1 dal COF dals 11 da december 2009 davart l’approvaziun e la
-realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da
-l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
-dapi ils 11 d’october 2011 (CULF 2010 2063, 2011 4449; Fegl uffizial federal 2009
-4245).
-231 Ordinaziun (CE) nr. 767/2008 dal Parlament europeic e dal Cussegl dals 9 da fanadur
-2008 davart il sistem d’infurmaziun per ils visums (VIS) ed il barat da datas tranter ils
-stadis commembers davart ils visums per ina dimora da curta durada (Ordinaziun VIS),
-Fegl uffizial da l’Uniun europeica L 218 dals 13 d’avust 2008, p. 60.
-
-64
-
-Lescha federala davart las persunas estras
-
-Art. 109e232
-
-142.20
+Art. 109e236
 
 Disposiziuns executivas tar ils sistems d’infurmaziun per ils visums
 
 Il Cussegl federal regla:
+
+232
+233
+234
+
 a.
 
 per tge unitads da las autoritads tenor ils artitgels 109a alineas 2 e 3 e 109b
@@ -4740,7 +4673,28 @@ j.
 
 il catalog dals malfatgs tenor l’artitgel 109a alinea 3.
 
-Art. 110233
+SR 210
+SR 211.231
+Integrà tenor l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 davart l’approvaziun e la
+realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da
+l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
+dapi ils 11 d’oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+235 Ordinaziun (CE) nr. 767/2008 dal Parlament europeic e dal Cussegl dals 9 da fanadur
+2008 davart il sistem d’infurmaziun per ils visums (VIS) ed il barat da datas tranter ils
+stadis commembers davart ils visums per ina dimora da curta durada (Ordinaziun VIS),
+Fegl uffizial da l’Uniun europeica L 218 dals 13 d’avust 2008, p. 60.
+236 Integrà tras l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 davart l’approvaziun e
+la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
+l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
+dapi ils 20 da schan. 2014 (AS 2010 2063, 2014 1; BBl 2009 4245).
+
+64
+
+Lescha federala davart las persunas estras
+
+Art. 110237
+
+142.20
 
 Sistem da dossiers persunals e da documentaziun
 
@@ -4752,36 +4706,11 @@ Sistems d’infurmaziun per documents da viadi
 
 1 Il SEM maina in sistem d’infurmaziun per emetter documents da viadi svizzers e
 
-permissiuns da return per persunas estras (ISR).234
+permissiuns da return per persunas estras (ISR).238
 2 Il ISR cuntegna las suandantas datas:
 
-a.235 il num, il prenum, la schlattaina, la data da naschientscha, il lieu da
+a.239 il num, il prenum, la schlattaina, la data da naschientscha, il lieu da
 naschientscha, la naziunalitad, l’adressa, la grondezza, ina fotografia da la
-232
-
-Integrà tras l’art. 2 cifra 1 dal COF dals 11 da december 2009 davart l’approvaziun e
-la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
-l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
-dapi ils 20 da schaner 2014 (CULF 2010 2063, 2014 1; Fegl uffizial federal 2009 4245).
-233 Versiun tenor la cifra I 1 da l’Ordinaziun da l’Assamblea federala dals
-20 da december 2006 davart l’adattaziun da relaschs a las disposiziuns da la LF davart il
-Tribunal federal e da la LF davart il Tribunal administrativ federal, en vigur dapi il
-1. da schaner 2008 (CULF 2006 5599; Fegl uffizial federal 2006 7759).
-234 Versiun tenor l’art. 2 cifra 2 dal COF dals 13 da zercladur 2008 davart l’approvaziun e la
-realisaziun dal barat da notas tranter la Svizra e la CE concernent ils passaports ed ils
-documents da viadi biometrics, en vigur dapi il 1. d’october 2011 (CULF 2009 5521,
-2011 4033; Fegl uffizial federal 2007 5159).
-235 Versiun tenor l’art. 2 cifra 2 dal COF dals 13 da zercladur 2008 davart l’approvaziun e la
-realisaziun dal barat da notas tranter la Svizra e la UE concernent ils passaports ed ils
-documents da viadi biometrics, en vigur dapi il 1. d’october 2011 (CULF 2009 5521,
-2011 4033; Fegl uffizial federal 2007 5159).
-
-65
-
-142.20
-
-Migraziun
-
 fatscha, las improntas dals dets, il num ed il prenum dals geniturs, il num
 dals geniturs avant che maridar, la suttascripziun, il numer dal dossier ed il
 numer persunal;
@@ -4812,14 +4741,39 @@ indicaziuns davart ils documents da viadi pers.
 3 Per controllar, sche la persuna che fa la dumonda vegn tschertgada pervia d’in crim
 
 u d’in delict, vegn fatga automaticamain ina dumonda en il sistem informatisà da
-retschertga da la polizia RIPOL.236
+retschertga da la polizia RIPOL.240
+
+237
+
+Versiun tenor la cifra I 1 da l’Ordinaziun da l’Assamblea federala dals 20 da dec. 2006
+davart l’adattaziun da relaschs a las disposiziuns da la LF davart il Tribunal federal e da la
+LF davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2008 (AS 2006
+5599; BBl 2006 7759).
+238 Versiun tenor l’art. 2 cifra 2 dal COF dals 13 da zercl. 2008 davart l’approvaziun e la
+realisaziun dal barat da notas tranter la Svizra e la CE concernent ils passaports ed ils
+documents da viadi biometrics, en vigur dapi il 1. d’oct. 2011 (AS 2009 5521, 2011 4033;
+BBl 2007 5159).
+239 Versiun tenor l’art. 2 cifra 2 dal COF dals 13 da zercl. 2008 davart l’approvaziun e la
+realisaziun dal barat da notas tranter la Svizra e la UE concernent ils passaports ed ils
+documents da viadi biometrics, en vigur dapi il 1. d’oct. 2011 (AS 2009 5521, 2011 4033;
+BBl 2007 5159).
+240 Versiun tenor la cifra 2 da l’agiunta 1 tar la LF dals 13 da zercl. 2008 davart ils sistems
+d’infurmaziun da polizia da la Confederaziun, en vigur dapi ils 5 da dec. 2008 (AS 2008
+4989; BBl 2006 5061).
+
+65
+
+142.20
+
+Migraziun
+
 4 Las datas ch’èn vegnidas registradas sin basa da l’alinea 2 vegnan elavuradas da
 
-collavuraturas e da collavuraturs dal SEM che han l’incumbensa d’emetter documents da viadi svizzers e permissiuns da return.237
+collavuraturas e da collavuraturs dal SEM che han l’incumbensa d’emetter documents da viadi svizzers e permissiuns da return.241
 5 Tras ina procedura d’invista po il SEM porscher a las suandantas autoritads u als
 
 suandants posts in access a las datas ch’èn vegnidas registradas sin basa da l’alinea
-2, sche quellas u quels basegnan questas datas per ademplir lur incumbensas:238
+2, sche quellas u quels basegnan questas datas per ademplir lur incumbensas:242
 a.
 
 al post che ha l’incumbensa d’emetter ils documents da viadi;
@@ -4834,35 +4788,13 @@ c.
 als posts da polizia che vegnan designads dals chantuns per sclerir l’identitad
 e per retschaiver annunzias da documents da viadi pers;
 
-d.239 a las autoritads u als posts che vegnan designads dals chantuns per prender
+d.243 a las autoritads u als posts che vegnan designads dals chantuns per prender
 encunter dumondas d’emetter documents da viadi;
-236
-
-Versiun tenor la cifra 2 da l’agiunta 1 tar la LF dals 13 da zercladur 2008 davart ils sistems
-d’infurmaziun da polizia da la Confederaziun, en vigur dapi ils 5 da december 2008
-(CULF 2008 4989; Fegl uffizial federal 2006 5061).
-237 Versiun tenor l’art. 2 cifra 2 dal COF dals 13 da zercladur 2008 davart l’approvaziun e la
-realisaziun dal barat da notas tranter la Svizra e la CE concernent ils passaports ed ils
-documents da viadi biometrics, en vigur dapi il 1. d’october 2011 (CULF 2009 5521,
-2011 4033; Fegl uffizial federal 2007 5159).
-238 Versiun tenor la cifra I 1 da la LF dals 18 da zercladur 2010 davart l’adattaziun da
-disposiziuns concernent la registraziun da datas en il sectur da la migraziun, en vigur dapi
-ils 24 da schaner 2011 (CULF 2011 95; Fegl uffizial federal 2010 51).
-239 Integrà tras la cifra I 1 da la LF dals 18 da zercladur 2010 davart l’adattaziun da
-disposiziuns concernent la registraziun da datas en il sectur da la migraziun, en vigur dapi
-ils 24 da schaner 2011 (CULF 2011 95; Fegl uffizial federal 2010 51).
-
-66
-
-Lescha federala davart las persunas estras
-
-142.20
-
-e.240 a las autoritads u als posts che vegnan designads dals chantuns per registrar
+e.244 a las autoritads u als posts che vegnan designads dals chantuns per registrar
 il maletg da la fatscha e las improntas dals dets.
 6 Il Cussegl federal decretescha las disposiziuns executivas.
 
-Chapitel 14bis 241
+Chapitel 14bis 245
 Protecziun da datas en il rom da la cunvegna d’associaziun a la
 reglamentaziun da Schengen
 Art. 111a
@@ -4874,7 +4806,39 @@ La communicaziun da datas da persunas a las autoritads cumpetentas da stadis ch�
 liads tras ina da las cunvegnas d’associaziun a la reglamentaziun da Schengen ha il
 medem status giuridic sco la communicaziun da datas da persunas tranter organs
 federals.
+
+241
+
+242
+
+243
+
+244
+
+245
+
+66
+
+Versiun tenor l’art. 2 cifra 2 dal COF dals 13 da zercl. 2008 davart l’approvaziun e la
+realisaziun dal barat da notas tranter la Svizra e la CE concernent ils passaports ed ils
+documents da viadi biometrics, en vigur dapi il 1. d’oct. 2011 (AS 2009 5521, 2011 4033;
+BBl 2007 5159).
+Versiun tenor la cifra I 1 da la LF dals 18 da zercl. 2010 davart l’adattaziun da
+disposiziuns concernent la registraziun da datas en il sectur da la migraziun, en vigur dapi
+ils 24 da schan. 2011 (AS 2011 95; BBl 2010 51).
+Integrà tras la cifra I 1 da la LF dals 18 da zercl. 2010 davart l’adattaziun da disposiziuns
+concernent la registraziun da datas en il sectur da la migraziun, en vigur dapi ils
+24 da schan. 2011 (AS 2011 95; BBl 2010 51).
+Integrà tras la cifra I 1 da la LF dals 18 da zercl. 2010 davart l’adattaziun da disposiziuns
+concernent la registraziun da datas en il sectur da la migraziun, en vigur dapi ils
+24 da schan. 2011 (AS 2011 95; BBl 2010 51).
+Integrà tras l’art. 127 LEst, en vigur dapi ils 12 da dec. 2008 (AS 2008 5405 art. 2 lit. a).
+
+Lescha federala davart las persunas estras
+
 Art. 111b
+
+142.20
 
 Elavuraziun da datas
 
@@ -4910,22 +4874,9 @@ la reglamentaziun da Schengen pon las represchentanzas svizras a l’exteriur ba
 las datas ch’èn necessarias per la collavuraziun consulara al lieu, cunzunt infurmaziuns davart l’utilisaziun da documents falsifitgads u sfalsifitgads e davart organisaziuns da cuntrabanda da persunas sco er datas da las categorias menziunadas en l’alinea 2.
 4 Il Cussegl federal po adattar las categorias da datas da persunas ch’èn menziunadas
 en l’alinea 2 als svilups ils pli novs dal possess actual da Schengen. Per quest intent
-240
-
-Integrà tras la cifra I 1 da la LF dals 18 da zercladur 2010 davart l’adattaziun da
-disposiziuns concernent la registraziun da datas en il sectur da la migraziun, en vigur dapi
-ils 24 da schaner 2011 (CULF 2011 95; Fegl uffizial federal 2010 51).
-241 Integrà tras l’art. 127 LEst, en vigur dapi ils 12 da december 2008 (CULF 2008 5405
-art. 2 lit. a).
-
-67
-
-142.20
-
-Migraziun
-
 consultescha el l’incumbensada federala u l’incumbensà federal per la protecziun da
 datas.
+
 Art. 111c
 
 Barat da datas
@@ -4937,7 +4888,7 @@ cunfin e las interpresas da transport barattar las datas da persunas necessarias
 2 Per quest intent pon ellas communitgar e consultar spezialmain las datas da persu-
 
 nas tenor l’artitgel 111b alinea 2 litera b–d.
-3 Ils artitgels 111a, 111d e 111f valan confurm al senn.242
+3 Ils artitgels 111a, 111d e 111f valan confurm al senn.246
 
 Art. 111d
 
@@ -4949,6 +4900,19 @@ quests stadis garanteschan in nivel da protecziun da datas adequat.
 2 Sch’in ulteriur stadi na garantescha betg in nivel da protecziun da datas adequat, al
 
 pon vegnir communitgadas datas da persunas en il cas singul, sche:
+246
+
+Versiun tenor la cifra 1 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
+basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun
+poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387
+3418; BBl 2009 6749).
+
+67
+
+142.20
+
+Migraziun
+
 a.
 
 la persuna pertutgada ha dà ses consentiment senza il minim dubi; sch’i sa
@@ -4975,9 +4939,6 @@ e las modalitads per prestar questas garanzias.
 5 Las datas che derivan da la banca da datas Eurodac na dastgan vegnir transmessas
 
 sut naginas circumstanzas:
-
-242
-
 a.
 
 ad in stadi che n’è betg lià tras ina da las cunvegnas d’associaziun a la reglamentaziun da Dublin;
@@ -4988,14 +4949,35 @@ ad organisaziuns internaziunalas;
 
 c.
 
-a posts privats.243
+a posts privats.247
 
-Versiun tenor la cifra 1 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
-basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun
-poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
-(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749).
-243 Integrà tras la cifra 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+Art. 111e248
+Art. 111f
+
+Dretg da survegnir infurmaziuns
+
+Il dretg da survegnir infurmaziuns sa drizza tenor las disposiziuns davart la protecziun da datas da la Confederaziun u dals chantuns.249 La possessura u il possessur da
+la collecziun da datas dat er las infurmaziuns disponiblas davart la derivanza da las
+datas.
+Art. 111g e 111h250
+247
+
+Integrà tras la cifra 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
 l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT), en vigur
+dapi ils 20 da fanadur 2015 (AS 2015 2323; BBl 2014 2675).
+248 Abolì tras la cifra 1 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
+basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun
+poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387
+3418; BBl 2009 6749).
+249 Versiun tenor la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa
+2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun
+poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387
+3418; BBl 2009 6749).
+250 Abolì tras la cifra 1 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
+basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun
+poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387
+3418; BBl 2009 6749).
 
 68
 
@@ -5003,18 +4985,8 @@ Lescha federala davart las persunas estras
 
 142.20
 
-Art. 111e244
-Art. 111f
-
-Dretg da survegnir infurmaziuns
-
-Il dretg da survegnir infurmaziuns sa drizza tenor las disposiziuns davart la protecziun da datas da la Confederaziun u dals chantuns.245 La possessura u il possessur da
-la collecziun da datas dat er las infurmaziuns disponiblas davart la derivanza da las
-datas.
-Art. 111g e 111h246
-
-Chapitel 14ter 247 Eurodac
-Art. 111i248
+Chapitel 14ter 251 Eurodac
+Art. 111i252
 1 Ils posts da cunfin e las autoritads da polizia dals chantuns e da las vischnancas
 prendan immediatamain las improntas da tut ils dets da persunas estras ch’èn pli
 veglias che 14 onns, sche la persuna pertutgada:
@@ -5030,15 +5002,6 @@ en vista ad in’expulsiun durant tut il temp tranter sia tschiffada e la spedid
 
 2 Ultra da las improntas dals dets vegnan registradas las suandantas datas:
 
-244
-
-245
-
-246
-
-247
-248
-
 a.
 
 il lieu e la data da la tschiffada en Svizra;
@@ -5050,32 +5013,6 @@ la schlattaina da la persuna tschiffada;
 c.
 
 la data, cur che las improntas dals dets èn vegnidas prendidas;
-da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT), en vigur
-dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675).
-Abolì tras la cifra 1 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
-basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun
-poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
-(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749).
-Versiun tenor la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa
-2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun
-poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
-(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749).
-Abolì tras la cifra 1 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
-basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun
-poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
-(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749).
-Integrà tras l’art. 127 LEst, en vigur dapi ils 12 da december 2008 (CULF 2008 5405
-art. 2 lit. a).
-Versiun tenor la cifra 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
-l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
-da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT), en vigur
-dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675).
-
-69
-
-142.20
-
-Migraziun
 
 d.
 
@@ -5104,6 +5041,22 @@ ch’il sistem funcziunia puspè senza problems.
 6 Ils posts da cunfin e las autoritads da persunas estras e da polizia dals chantuns e
 da las vischnancas pon prender las improntas da tut ils dets da persunas estras ch’èn
 pli veglias che 14 onns e che sa trategnan illegalmain en Svizra per controllar,
+
+251
+252
+
+Integrà tras l’art. 127 LEst, en vigur dapi ils 12 da dec. 2008 (AS 2008 5405 art. 2 lit. a).
+Versiun tenor la cifra 1 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT), en vigur
+dapi ils 20 da fanadur 2015 (AS 2015 2323; BBl 2014 2675).
+
+69
+
+142.20
+
+Migraziun
+
 sch’ellas han gia inoltrà ina dumonda d’asil en in auter stadi ch’è lià tras ina da las
 cunvegnas d’associaziun a la reglamentaziun da Dublin.
 7 Las datas ch’èn vegnidas registradas tenor ils alineas 1, 2 e 6 vegnan transmessas
@@ -5127,22 +5080,12 @@ ha survegnì la naziunalitad d’in stadi ch’è lià tras ina da las cunvegnas
 d’associaziun a la reglamentaziun da Dublin.
 
 9 Per las proceduras tenor ils alineas 1–8 èn applitgabels ils artitgels 102b, 102c e
-102e LAsil249.
-
-249
-
-70
-
-CS 142.31
-
-Lescha federala davart las persunas estras
-
-142.20
+102e LAsil253.
 
 Chapitel 15 Protecziun giuridica
 Art. 112
 
-… 250
+… 254
 
 1 La procedura da las autoritads federalas sa drizza tenor las disposiziuns generalas
 
@@ -5150,10 +5093,25 @@ da l’organisaziun giudiziala.
 2 Las disposiziuns davart la sistida dals termins na vegnan betg applitgadas en las
 
 proceduras tenor l’artitgel 65 e tenor l’artitgel 76 alinea 1 litera b cifra 5.
-Art. 113 e 114251
+Art. 113 e 114255
+
+253
+254
+
+SR 142.31
+Abolì per il 1. da schan. 2008 tras la cifra I 1 da l’Ordinaziun da la AF dals
+20 da dec. 2006 (AS 2006 5599; BBl 2006 7759).
+255 Abolì per il 1. da schan. 2008 tras la cifra I 1 da l’Ordinaziun da la AF dals
+20 da dec. 2006 (AS 2006 5599; BBl 2006 7759).
+
+70
+
+Lescha federala davart las persunas estras
+
+142.20
 
 Chapitel 16 Disposiziuns penalas e sancziuns administrativas
-Partiziun 1252 Disposiziuns penalas
+Partiziun 1256 Disposiziuns penalas
 Art. 115
 
 Entrada, partenza u dimora illegala, activitad da gudogn
@@ -5181,32 +5139,12 @@ entra en Svizra u parta da la Svizra senza passar tras in post da cunfin prescri
 2 La persuna estra vegn chastiada cun il medem chasti, sch’ella entra u fa prepa-
 
 raziuns per entrar en il territori naziunal d’in auter stadi suenter la partenza da la
-Svizra u da las zonas da transit internaziunalas da las plazzas aviaticas, e quai violond las disposiziuns d’entrada che valan en l’auter stadi.253
+Svizra u da las zonas da transit internaziunalas da las plazzas aviaticas, e quai violond las disposiziuns d’entrada che valan en l’auter stadi.257
 3 Il chasti è ina multa, sche l’autura u l’autur dal delict ha agì per negligientscha.
 4 Da la persecuziun penala, da la consegna a la dretgira u dal chasti po vegnir renun-
 
 zià en cas da persunas estras ch’èn entradas illegalmain en Svizra u ch’èn partidas
 illegalmain da la Svizra, sch’ellas vegnan expulsadas immediatamain.
-
-250
-
-Abolì per il 1. da schaner 2008 tras la cifra I 1 da l’Ordinaziun da la AF dals
-20 da december 2006 (CULF 2006 5599; Fegl uffizial federal 2006 7759).
-251 Abolì per il 1. da schaner 2008 tras la cifra I 1 da l’Ordinaziun da la AF dals
-20 da december 2006 (CULF 2006 5599; Fegl uffizial federal 2006 7759).
-252 Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-253 Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-
-71
-
-142.20
-
-Migraziun
-
 Art. 116
 
 Promoziun da l’entrada, da la partenza u da la dimora illegala
@@ -5217,15 +5155,34 @@ a.
 
 facilitescha – en Svizra u a l’exteriur – ad ina persuna estra l’entrada, la partenza u la dimora illegala en Svizra u sa participescha a talas preparaziuns;
 
-abis.254 facilitescha – or da la Svizra – ad ina persuna estra l’entrada, il passadi u
-la partenza ubain la dimora illegala en in stadi da Schengen u sa participescha a talas preparaziuns;
+abis.258facilitescha – or da la Svizra – ad ina persuna estra l’entrada, il passadi u la
+partenza ubain la dimora illegala en in stadi da Schengen u sa participescha a
+talas preparaziuns;
 b.
 
 procura per persunas estras in’activitad da gudogn en Svizra, e quai senza
 avair la permissiun necessaria;
 
-c.255 facilitescha ad ina persuna estra l’entrada en il territori naziunal d’in auter
+c.259 facilitescha ad ina persuna estra l’entrada en il territori naziunal d’in auter
 stadi u sa participescha a talas preparaziuns suenter che la persuna estra è
+256
+
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+257 Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+258 Integrà tras la cifra I da la LF dals 18 da zercl. 2010 (Controlla da cunfin automatisada,
+cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi il
+1. da schan. 2011 (AS 2010 5755; BBl 2009 8881).
+
+71
+
+142.20
+
+Migraziun
+
 partida da la Svizra u da las zonas da transit internaziunalas da las plazzas
 aviaticas, e quai violond las disposiziuns d’entrada che valan en l’auter stadi.
 2
@@ -5261,26 +5218,8 @@ acts chastiabels tenor l’alinea 1, vegn chastià cun in chasti da detenziun fi
 cun in chasti pecuniar. Cun il chasti da detenziun sto vegnir collià in chasti pecuniar.
 3 Sch’il malfatg vegn commess per negligientscha, importa la multa fin 20 000
 
-francs.256
-
-254
-
-Integrà tras la cifra I da la LF dals 18 da zercladur 2010 (Controlla da cunfin
-automatisada, cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi
-il 1. da schaner 2011 (CULF 2010 5755; Fegl uffizial federal 2009 8881).
-255 Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-256 Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
-
-72
-
-Lescha federala davart las persunas estras
-
+francs.260
 Art. 118
-
-142.20
 
 Engion da las autoritads
 
@@ -5300,10 +5239,24 @@ detenziun fin 3 onns u cun in chasti pecuniar.
 detenziun sto vegnir collià in chasti pecuniar, sche l’autura u l’autur dal delict:
 a.
 
+259
+
 agescha cun l’intenziun d’enritgir illegalmain sasezza u sasez u in’autra
 persuna; u
 
+Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
+diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+260 Integrà tras la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+72
+
+Lescha federala davart las persunas estras
+
 b.
+
+142.20
 
 agescha per in’associaziun u per ina gruppa ch’è s’unida cun l’intent da
 commetter cuntinuadamain quests acts.
@@ -5366,14 +5319,14 @@ Cussegl federal prevair multas fin 5 000 francs.
 
 Migraziun
 
-Art. 120a–120c257
-Art. 120d258
+Art. 120a–120c261
+Art. 120d262
 
 Elavuraziun inopportuna da datas persunalas en ils sistems
 d’infurmaziun per ils visums
 
 Tgi ch’elavura datas persunalas dal sistem naziunal da visums u dal C-VIS per auters intents che quels definids en ils artitgels 109a–109d vegn chastià cun ina multa.
-Art. 120e259
+Art. 120e263
 
 Persecuziun penala
 
@@ -5381,10 +5334,10 @@ Persecuziun penala
 
 120d èn chaussa dals chantuns. Sch’ina cuntravenziun è vegnida commessa en plirs
 chantuns, è quel chantun cumpetent per la persecuziun che la cumenza sco emprim.
-2 …260
+2 …264
 
-Partiziun 2 Sancziuns administrativas261
-Art. 121262
+Partiziun 2 Sancziuns administrativas265
+Art. 121266
 
 Metter en segirezza e confiscar documents
 
@@ -5394,46 +5347,45 @@ documents da viadi e d’identitad falsifitgads e sfalsifitgads sco er documents
 viadi e d’identitad autentics u metter en segirezza tals per als surdar a las persunas
 autorisadas, sch’i dat indizis concrets che quests documents vegnian duvrads en
 moda abusiva.
-257
-
-258
-
-259
-
-260
 
 261
 
 262
 
+263
+
+264
+
+265
+
+266
+
 74
 
-Integrà tras la cifra I da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom da la
+Integrà tras la cifra I da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da la
 realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin)
-(CULF 2008 5407; Fegl uffizial federal 2007 7937). Abolì tras la cifra I da la LF dals
-20 da zercladur 2014 (Violaziun da l’obligaziun da diligenza e d’annunzia tras las
-interpresas d’aviatica; sistems d’infurmaziun), en vigur dapi il 1. d’october 2015
-(CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Integrà tras la cifra I da la LF dals 13 da zercladur 2008 (cumplettaziuns en il rom da la
+(AS 2008 5407; BBl 2007 7937). Abolì tras la cifra I da la LF dals 20 da zercl. 2014
+(Violaziun da l’obligaziun da diligenza e d’annunzia tras las interpresas d’aviatica;
+sistems d’infurmaziun), en vigur dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Integrà tras la cifra I da la LF dals 13 da zercl. 2008 (cumplettaziuns en il rom da la
 realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin)
-(CULF 2008 5407; Fegl uffizial federal 2007 7937). Versiun tenor l’art. 2 cifra 1 dal COF
-dals 11 da december 2009 davart l’approvaziun e la realisaziun dals barats da notas
-tranter la Svizra e la UE concernent la surpigliada da l’ordinaziun e dal conclus davart il
-sistem d’infurmaziun per ils visums (VIS), en vigur dapi ils 20 da schaner 2014
-(CULF 2010 2063, 2011 4449, 2014 1; Fegl uffizial federal 2009 4245).
-Integrà tras l’art. 2 cifra 1 dal COF dals 11 da december 2009 davart l’approvaziun e la
+(AS 2008 5407; BBl 2007 7937). Versiun tenor l’art. 2 cifra 1 dal COF dals
+11 da dec. 2009 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra
+e la UE concernent la surpigliada da l’ordinaziun e dal conclus davart il sistem
+d’infurmaziun per ils visums (VIS), en vigur dapi ils 20 da schan. 2014 (AS 2010 2063,
+2011 4449, 2014 1; BBl 2009 4245).
+Integrà tras l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 davart l’approvaziun e la
 realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da
 l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
-dapi ils 11 d’october 2011 (CULF 2010 2063, 2011 4449; Fegl uffizial federal 2009
-4245).
-Abolì tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
+dapi ils 11 d’oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+Abolì tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da diligenza
+e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur dapi il
+1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
 diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
-diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325).
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 14 da dec. 2012, en vigur dapi il 1. da
+favrer 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 
 Lescha federala davart las persunas estras
 
@@ -5449,7 +5401,7 @@ ulteriurs documents che furneschan indicaziuns davart l’identitad d’ina pers
 estra.
 Art. 122
 
-Cuntravenziuns tras patrunas e patruns263
+Cuntravenziuns tras patrunas e patruns267
 
 1 Sch’ina patruna u in patrun ha cuntrafatg repetidamain a las prescripziuns da
 
@@ -5461,7 +5413,7 @@ dretg da survegnir ina permissiun.
 
 lavurants esters che n’avevan betg il dretg da pratitgar in’activitad da gudogn surpiglia ils custs betg cuvrids che resultan a la communitad tras il mantegniment, tras
 accidents, tras malsognas e tras il return da las persunas respectivas.
-Art. 122a264
+Art. 122a268
 
 Violaziun da l’obligaziun da diligenza tras interpresas d’aviaziun
 
@@ -5489,14 +5441,14 @@ titel da dimora n’appartegneva betg a la passagiera u al passagier,
 3. i n’era betg senz’auter pussaivel d’eruir ils dis da dimora admissibels u
 las entradas admissiblas sin basa dal bul sin il document da viadi,
 
-263
+267
 
-Versiun tenor la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
+Versiun tenor la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
 diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-264 Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+268 Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
 diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
 
 75
 
@@ -5519,7 +5471,7 @@ transportar ina persuna.
 4 Il Cussegl federal po prevair excepziuns dal pajament da la summa tenor l’alinea 1,
 
 cunzunt en situaziuns da guerra u en cas da catastrofas da la natira.
-Art. 122b265
+Art. 122b269
 
 Violaziun da l’obligaziun d’annunzia tras interpresas d’aviaziun
 
@@ -5544,7 +5496,7 @@ b.
 ella ha prendì tut las mesiras organisatoricas ch’èn necessarias u che pon
 vegnir pretendidas, per impedir ina violaziun da l’obligaziun d’annunzia.
 
-Art. 122c266
+Art. 122c270
 
 Disposiziuns cuminaivlas per sancziunar las interpresas d’aviaziun
 
@@ -5552,11 +5504,11 @@ Disposiziuns cuminaivlas per sancziunar las interpresas d’aviaziun
 
 diligenza u d’annunzia è vegnida violada en Svizra u a l’exteriur.
 2 Cumpetent per sancziunar las cuntravenziuns tenor ils artitgels 122a e 122b è il SEM.
-3 La procedura sa drizza tenor la Lescha federala dals 20 da december 1968267
+3 La procedura sa drizza tenor la Lescha federala dals 20 da december 1968271
 
 davart la procedura administrativa. Ella sto vegnir averta:
 
-265
+269
 
 a.
 
@@ -5568,13 +5520,13 @@ b.
 en cas d’ina violaziun da l’obligaziun d’annunzia: il pli tard 2 onns suenter il
 di che las datas avessan stuì vegnir transmessas.
 
-Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
 diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-266 Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+270 Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
 diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-267 CS 172.021
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+271 SR 172.021
 
 76
 
@@ -5625,28 +5577,28 @@ per l’autura u per l’autur dal delict.
 5 L’artitgel 107 vala mo per las cunvegnas da readmissiun e da transit ch’èn vegni-
 
 das fatgas suenter il 1. da mars 1999.
-6 Cur che la Lescha federala dals 20 da zercladur 2003268 davart il sistem d’infurma-
+6 Cur che la Lescha federala dals 20 da zercladur 2003272 davart il sistem d’infurma-
 
 ziun per il sectur da las persunas estras e da l’asil entra en vigur, vegnan abolids ils
 artitgels 108 e 109.
 
-268
+272
 
-CS 142.51
+SR 142.51
 
 77
 
 142.20
-Art. 126a269
+Art. 126a273
 
 Migraziun
 
 Disposiziuns transitoricas tar la midada dals 16 da december 2005 da
-la LAsil270
+la LAsil274
 
 1 Sch’i resulta in motiv per in rendaquint intermediar u final tenor l’artitgel 87 LAsil
 
-en la versiun dals 26 da zercladur 1998271, e quai avant l’entrada en vigur da la
+en la versiun dals 26 da zercladur 1998275, e quai avant l’entrada en vigur da la
 midada dals 16 da december 2005 da la LAsil, vegnan fatgs il rendaquint intermediar u final e la saldaziun dal conto tenor il dretg vertent.
 2 Il Cussegl federal regla la procedura da rendaquint sco er la dimensiun e la durada da
 la taxa speziala e da la sequestraziun da las valurs da facultad per persunas ch’èn
@@ -5669,7 +5621,7 @@ midada dals 16 da december 2005 da la LAsil paja la Confederaziun als chantuns
 supplementarmain ina contribuziun unica che duai facilitar en spezial l’integraziun
 professiunala. Il Cussegl federal fixescha l’autezza da questa contribuziun.
 6 Per proceduras tenor l’artitgel 20 alinea 1 litera b da la Lescha federala davart la
-dimora ed il domicil dals esters (LDDE) en la versiun dals 19 da december 2003272,
+dimora ed il domicil dals esters (LDDE) en la versiun dals 19 da december 2003276,
 ch’èn pendentas il mument che la midada dals 16 da december 2005 da la LAsil
 entra en vigur, vala il dretg vertent.
 7 Sche l’admissiun provisorica è vegnida abolida cun vigur legala avant che la mida-
@@ -5678,19 +5630,19 @@ da dals 16 da december 2005 da la LAsil è entrada en vigur, paja la Confederazi
 als chantuns ina pauschala unica da 15 000 francs, sche questas persunas n’han anc
 betg bandunà la Svizra.
 
-269
+273
 
-Integrà tras la cifra IV 2 da la LF dals 16 da december 2005, en vigur dapi il
-1. da schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 3709).
-270 CS 142.31
-271 CULF 1999 2262
-272 CULF 2004 1633
+Integrà tras la cifra IV 2 da la LF dals 16 da dec. 2005, en vigur dapi il 1. da schan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 3709).
+274 SR 142.31
+275 AS 1999 2262
+276 AS 2004 1633
 
 78
 
 Lescha federala davart las persunas estras
 
-Art. 126b273
+Art. 126b277
 
 142.20
 
@@ -5698,8 +5650,8 @@ Disposiziuns transitoricas tar la midada dals 11 da december 2009
 
 Fin ch’il sistem naziunal da visums entra en vigur han ils artitgels 109c e 120d il
 suandant text:
-…274
-Art. 126c275
+…278
+Art. 126c279
 
 Disposiziuns transitoricas tar la midada dals 20 da zercladur 2014
 
@@ -5712,7 +5664,7 @@ Coordinaziun cun las cunvegnas d’associaziun a la reglamentaziun
 da Schengen
 
 Cur che las cunvegnas d’associaziun a la reglamentaziun da Schengen entran en vigur, vegn la lescha qua avant maun adattada sco suonda:
-…276
+…280
 Art. 128
 
 Referendum ed entrada en vigur
@@ -5720,37 +5672,29 @@ Referendum ed entrada en vigur
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Entrada en vigur: 1. da schaner 2008277
-art. 92–95 e 127: 12 da december 2008278
+Entrada en vigur: 1. da schaner 2008281
+Art. 92–95 e 127: 12 da december 2008282
 
-Disposiziuns transitoricas tar la midada dals 14 da december 2012279
-1 Per las proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
-
-dals 14 da december 2012 da questa lescha vala il dretg nov cun excepziun da l’alinea 2.
-
-273
-
-274
-275
-
-276
 277
+
 278
 279
 
-Integrà tenor l’art. 2 cifra 1 dal COF dals 11 da december 2009 davart l’approvaziun e la
-realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da
+280
+281
+282
+
+Integrà tenor l’art. 2 cifra 1 dal COF dals 11 da dec. 2009 davart l’approvaziun
+e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da
 l’ordinaziun e dal conclus davart il sistem d’infurmaziun per ils visums (VIS), en vigur
-dapi ils 11 d’october 2011 (CULF 2010 2063, 2011 4449; Fegl uffizial federal
-2009 4245).
-Las midadas pon vegnir consultadas en il CULF 2011 4449.
-Integrà tras la cifra I da la LF dals 20 da zercladur 2014 (Violaziun da l’obligaziun da
+dapi ils 11 d’oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+Las midadas pon vegnir consultadas en il AS 2011 4449.
+Integrà tras la cifra I da la LF dals 20 da zercl. 2014 (Violaziun da l’obligaziun da
 diligenza e d’annunzia tras las interpresas d’aviatica; sistems d’infurmaziun), en vigur
-dapi il 1. d’october 2015 (CULF 2015 3023; Fegl uffizial federal 2013 2561).
-Las midadas pon vegnir consultadas en il CULF 2007 5437.
-COCF dals 24 d’october 2007.
-Art. 2 lit. a da l’Ordinaziun dals 26 da november 2008 (CULF 2008 5405 art. 2 lit. a).
-CULF 2013 4375; Fegl uffizial federal 2010 4455, 2011 7325.
+dapi il 1. d’oct. 2015 (AS 2015 3023; BBl 2013 2561).
+Las midadas pon vegnir consultadas en il AS 2007 5437.
+COCF dals 24 d’oct. 2007.
+Art. 2 lit. a da l’Ordinaziun dals 26 da nov. 2008 (AS 2008 5405 art. 2 lit. a).
 
 79
 
@@ -5758,6 +5702,10 @@ CULF 2013 4375; Fegl uffizial federal 2010 4455, 2011 7325.
 
 Migraziun
 
+Disposiziuns transitoricas tar la midada dals 14 da december 2012283
+1 Per las proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
+
+dals 14 da december 2012 da questa lescha vala il dretg nov cun excepziun da l’alinea 2.
 2 Per las proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
 
 dals 14 da december 2012 da questa lescha n’è l’artitgel 83 alineas 5 e 5bis da questa
@@ -5767,42 +5715,46 @@ lescha betg applitgabel.
 disposiziun ils alloschis sin las plazzas aviaticas tenor l’artitgel 95a entaifer 2 onns
 suenter l’entrada en vigur da la midada dals 14 da december 2012 da questa lescha.
 
+283
+
 80
+
+AS 2013 4375; BBl 2010 4455, 2011 7325.
 
 142.20
 
 Lescha federala davart las persunas estras
 
-Agiunta 1280
+Agiunta 1284
 (art. 2 al. 4 ed art. 64a al. 4)
 
 1. Cunvegnas d’associaziun a la reglamentaziun da Schengen
 Las cunvegnas d’associaziun a la reglamentaziun da Schengen cumpiglian:
 
-280
-
-281
-282
-283
 284
+
 285
+286
+287
+288
+289
 
 a.
 
-Cunvegna dals 26 d’october 2004281 tranter la Confederaziun svizra, l’Uniun
+Cunvegna dals 26 d’october 2004285 tranter la Confederaziun svizra, l’Uniun
 europeica e la Communitad europeica davart l’associaziun da quest stadi tar
 la realisaziun, l’applicaziun ed il svilup dal possess actual da Schengen
 (CAS);
 
 b.
 
-la Cunvegna dals 26 d’october 2004282 en furma d’ina correspundenza
+la Cunvegna dals 26 d’october 2004286 en furma d’ina correspundenza
 tranter il Cussegl da l’Uniun europeica e la Confederaziun svizra davart las
 giuntas che sustegnan la cumissiun europeica tar l’execuziun da sias cumpetenzas da realisaziun;
 
 c.
 
-Convenziun dals 17 da december 2004283 tranter la Confederaziun svizra, la
+Convenziun dals 17 da december 2004287 tranter la Confederaziun svizra, la
 Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun,
 l’applicaziun ed il svilup dal possess actual da Schengen e davart ils criteris
 e las proceduras per determinar il stadi cumpetent per examinar ina dumonda
@@ -5810,27 +5762,27 @@ d’asil inoltrada en Islanda, en Norvegia u en Svizra;
 
 d.
 
-Cunvegna dals 28 d’avrigl 2005284 tranter la Confederaziun svizra ed il
+Cunvegna dals 28 d’avrigl 2005288 tranter la Confederaziun svizra ed il
 Reginavel dal Danemarc davart la realisaziun, l’applicaziun ed il svilup da
 quellas parts da l’acquist da Schengen che sa basan sin disposiziuns dal chapitel IV dal tractat che instituescha la Communitad europeica;
 
 e.
 
-Protocol dals 28 da favrer 2008285 tranter la Confederaziun svizra, l’Uniun
+Protocol dals 28 da favrer 2008289 tranter la Confederaziun svizra, l’Uniun
 europeica e la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun dal Principadi da Liechtenstein a la Cunvegna tranter la
 Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart
 l’associaziun da la Confederaziun svizra a la realisaziun, a l’applicaziun ed
 al svilup da l’acquist da Schengen.
 
-Integrà tras la cifra III al. 1 da la LF dals 13 da zercladur 2008 (Cumplettaziuns en il rom
-da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da
-Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937).
-CS 0.362.31
-CS 0.362.1
-CS 0.362.32
-CS 0.362.33
-CS 0.362.311
+Integrà tras la cifra III al. 1 da la LF dals 13 da zercl. 2008 (Cumplettaziuns en il rom da
+la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da
+Dublin), en vigur dapi ils 12 da dec. 2008 (AS 2008 5407 5405 art. 2 lit. c; BBl 2007
+7937).
+SR 0.362.31
+SR 0.362.1
+SR 0.362.32
+SR 0.362.33
+SR 0.362.311
 
 81
 
@@ -5841,22 +5793,22 @@ Migraziun
 2. Cunvegnas d’associaziun a la reglamentaziun da Dublin
 Las cunvegnas d’associaziun a la reglamentaziun da Dublin cumpiglian:
 
-286
-287
-288
-289
+290
+291
+292
+293
 
 82
 
 a.
 
-Cunvegna dals 26 d’october 2004286 tranter la Confederaziun svizra e la
+Cunvegna dals 26 d’october 2004290 tranter la Confederaziun svizra e la
 Communitad europeica davart ils criteris e las proceduras per determinar il
 stadi cumpetent per examinar ina dumonda d’asil inoltrada en in stadi commember u en Svizra (CAD);
 
 b.
 
-Convenziun dals 17 da december 2004287 tranter la Confederaziun svizra, la
+Convenziun dals 17 da december 2004291 tranter la Confederaziun svizra, la
 Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun,
 l’applicaziun ed il svilup dal possess actual da Schengen e davart ils criteris
 e las proceduras per determinar il stadi cumpetent per examinar ina dumonda
@@ -5864,45 +5816,45 @@ d’asil inoltrada en Svizra, en Islanda u en Norvegia;
 
 c.
 
-Protocol dals 28 da favrer 2008288 tranter la Confederaziun svizra, la Communitad europeica ed il Principadi da Liechtenstein davart la Cunvegna tranter la Confederaziun svizra e la Communitad europeica davart ils criteris e
+Protocol dals 28 da favrer 2008292 tranter la Confederaziun svizra, la Communitad europeica ed il Principadi da Liechtenstein davart la Cunvegna tranter la Confederaziun svizra e la Communitad europeica davart ils criteris e
 las proceduras per determinar il stadi cumpetent per examinar ina dumonda
 d’asil inoltrada en in stadi commember u en Svizra;
 
 d.
 
-Protocol dals 28 da favrer 2008289 tranter la Confederaziun svizra, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun
+Protocol dals 28 da favrer 2008293 tranter la Confederaziun svizra, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun
 dal Principadi da Liechtenstein a la Cunvegna tranter la Confederaziun svizra e la Communitad europeica davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar ina dumonda d’asil inoltrada en in
 stadi commember u en Svizra.
 
-CS 0.142.392.68
-CS 0.362.32
-CS 0.142.393.141
-CS 0.142.395.141
+SR 0.142.392.68
+SR 0.362.32
+SR 0.142.393.141
+SR 0.142.395.141
 
 Lescha federala davart las persunas estras
 
 142.20
-Agiunta 2290
+Agiunta 2294
 (Art. 125)
 
 Aboliziun e midada dal dretg vertent
 I
-La Lescha federala dals 26 da mars 1931291 davart la dimora ed il domicil dals esters
+La Lescha federala dals 26 da mars 1931295 davart la dimora ed il domicil dals esters
 vegn abolida.
 II
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
-…292
+…296
 
-290
-291
+294
+295
 
 Oriundamain: Agiunta
-[CRLF 1 121; CULF 1949 221, 1987 1665, 1988 332, 1990 1587 art. 3 alinea 2, 1991 362
+[CRLF 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 art. 3 alinea 2, 1991 362
 cifra II 11 1034 cifra III, 1995 146, 1999 1111 2262 agiunta cifra 1, 2000 1891 cifra IV 2,
 2002 685 cifra I 1 701 cifra I 1 3988 agiunta cifra 3, 2003 4557 agiunta cifra II 2,
 2004 1633 cifra I 1 4655 cifra I 1, 2005 5685 agiunta cifra 2, 2006 979 art. 2 cifra 1 1931
-art. 18 cifra 1 2197 agiunta cifra 3 3459 agiunta cifra 1 4745, 2007 359 agiunta cifra 1].
-292 Las midadas pon vegnir consultadas en il CULF 2007 5437.
+art. 18 cifra 1 2197 agiunta cifra 3 3459 agiunta cifra 1 4745, 2007 359 agiunta cifra 1]
+296 Las midadas pon vegnir consultadas en la AS 2007 5437.
 
 83
 
