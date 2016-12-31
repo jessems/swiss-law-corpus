@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "fr"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/132420/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/132424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur
 les étrangers (LiLFAE)
-du 20.01.2009 (état au 01.11.2013)
+du 20.01.2009 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 12 de la Constitution fédérale 1) et de l’article 29 de la
@@ -36,14 +36,12 @@ Berne.
 
 2 Compétences relevant du droit des étrangers
 Art. 2
+Compétences *
 1
-Le Conseil-exécutif désigne par voie d’ordonnance les services de la
-Direction de la police et des affaires militaires et de la Direction de l’économie
-publique compétents pour exécuter la LEtr.
+Le Conseil-exécutif désigne par voie d’ordonnance les services de la Direction de la police et des affaires militaires et de la Direction de l’économie publique compétents pour exécuter la LEtr.
 2
 
-Il définit les tâches que doivent exécuter les communes pour appuyer les
-autorités cantonales.
+Il définit les tâches que doivent exécuter les communes pour appuyer les autorités cantonales.
 
 1)
 
@@ -66,18 +64,23 @@ RS 142.31
 3
 
 Il peut déléguer aux communes, totalement ou en partie, la compétence de
-rendre des décisions concernant l’exécution de la LEtr. Les décisions des
-organes communaux peuvent être attaquées par voie de recours auprès de la
-Direction de la police et des affaires militaires. Les dispositions de la loi du 23
+rendre des décisions concernant l’exécution de la LEtr. Les décisions des organes communaux peuvent être attaquées par voie de recours auprès de la Direction de la police et des affaires militaires. Les dispositions de la loi du 23
 mai 1989 sur la procédure et la juridiction administratives (LPJA) 6) s’appliquent
 à la procédure de recours.
+Art. 2a *
+Collaboration interinstitutionelle
+1
+Les services compétents en vertu de la présente loi collaborent avec d’autres
+institutions afin de favoriser l’intégration des personnes et leur indépendance financière. Les institutions susmentionnées comprennent notamment les organes de l’assurance-chômage, de l’assurance-invalidité et de l’orientation professionnelle et personnelle.
+2
+
+Le traitement et la communication de données dans le cadre de la collaboration interinstitutionnelle (CII) sont régis par la législation cantonale sur le marché du travail.
 
 3 Aide sociale en matière d’asile
 Art. 3
 Compétences
 1
-Le service compétent de la Direction de la police et des affaires militaires
-décide de l’octroi de l’aide sociale aux personnes
+Le service compétent de la Direction de la police et des affaires militaires décide de l’octroi de l’aide sociale aux personnes
 a
 
 requérant l’asile, tant qu’elles ne sont pas exclues du système de l’aide
@@ -96,30 +99,11 @@ a
 b
 c
 
+6)
+
 le service compétent pour l’octroi de l’aide sociale selon l’alinéa 1,
 le mode de calcul du délai de sept ans prévu à l’alinéa 1, lettres c et d,
 les conditions d’application de l’alinéa 1, lettre d.
-
-Art. 4
-Délégation
-1
-L’autorité compétente au sens de l’article 3, alinéa 2, lettre a peut déléguer
-l’octroi de l’aide sociale à des organismes responsables publics ou privés par
-le biais de contrats de prestations. Elle attribue à ces organismes les
-personnes désignées à l’article 3, alinéa 1. Ceux-ci peuvent rendre des
-décisions dans le cadre des compétences déléguées. La Direction de la police
-et des affaires militaires statue sur les recours.
-2
-
-Le Conseil-exécutif fixe par voie d’ordonnance les conditions minimales pour
-la conclusion d’un tel contrat de prestations.
-3
-
-Pour les contrats de prestations selon l’alinéa 1, la Direction de la police et
-des affaires militaires institue une commission dont les membres sont des
-représentants et des représentantes des communes concernées. Elle définit
-les secteurs attribués aux organismes responsables.
-6)
 
 RSB 155.21
 
@@ -127,31 +111,40 @@ RSB 155.21
 
 122.20
 
+Art. 4
+Délégation
+1
+L’autorité compétente au sens de l’article 3, alinéa 2, lettre a peut déléguer
+l’octroi de l’aide sociale à des organismes responsables publics ou privés par
+le biais de contrats de prestations. Elle attribue à ces organismes les personnes désignées à l’article 3, alinéa 1. Ceux-ci peuvent rendre des décisions
+dans le cadre des compétences déléguées. La Direction de la police et des affaires militaires statue sur les recours.
+2
+
+Le Conseil-exécutif fixe par voie d’ordonnance les conditions minimales pour
+la conclusion d’un tel contrat de prestations.
+3
+
+Pour les contrats de prestations selon l’alinéa 1, la Direction de la police et
+des affaires militaires institue une commission dont les membres sont des représentants et des représentantes des communes concernées. Elle définit les
+secteurs attribués aux organismes responsables.
 4
 
-La commission exerce une fonction de conseil pour les organismes
-responsables et examine toutes les questions importantes pour les communes
-portant sur l’exécution des contrats de prestations.
+La commission exerce une fonction de conseil pour les organismes responsables et examine toutes les questions importantes pour les communes portant
+sur l’exécution des contrats de prestations.
 5
 
-La commission oblige les communes à mettre à disposition des locaux
-d’hébergement dans le cas où les organismes responsables ne peuvent en
-trouver suffisamment sur le marché. La répartition se fait, dans la mesure du
-possible, en proportion de la population communale. La Direction de la police
-et des affaires militaires statue sur les recours déposés contre les décisions de
-la commission.
+La commission oblige les communes à mettre à disposition des locaux d’hébergement dans le cas où les organismes responsables ne peuvent en trouver
+suffisamment sur le marché. La répartition se fait, dans la mesure du possible,
+en proportion de la population communale. La Direction de la police et des affaires militaires statue sur les recours déposés contre les décisions de la com mission.
 Art. 5
 Calcul de l’aide sociale
 1
 Le tarif appliqué pour l’aide sociale aux personnes selon l’article 3, alinéa 1
 prend en compte le montant des subventions fédérales et le comportement de
-la personne concernée. Il peut différer du tarif appliqué pour la population
-autochtone.
+la personne concernée. Il peut différer du tarif appliqué pour la population autochtone.
 2
 
-Le Conseil-exécutif édicte des prescriptions de détail sur le calcul des
-prestations d’aide sociale. Il peut déléguer cette compétence à la Direction de
-la police et des affaires militaires.
+Le Conseil-exécutif édicte des prescriptions de détail sur le calcul des prestations d’aide sociale. Il peut déléguer cette compétence à la Direction de la police et des affaires militaires.
 Art. 6
 Réduction de l’aide sociale
 1
@@ -160,7 +153,13 @@ a
 
 si la personne concernée ne remplit pas ou pas suffisamment son devoir
 de collaborer avec les autorités compétentes pour la procédure d’asile, ou
+
+122.20
+
+4
+
 b
+
 si elle se rend coupable de l’un des manquements énumérés à l’article 83,
 alinéa 1 LAsi.
 2
@@ -177,20 +176,12 @@ Compensation des charges
 1
 Les frais de l’aide sociale aux personnes selon l’article 3, alinéa 1, lettre d
 sont imputés à la compensation des charges de l’aide sociale.
-
-122.20
-
-4
-
 Art. 8a *
 
-Obligation de garder le secret, communications à des tiers et
-obligation de renseigner
+Obligation de garder le secret, communications à des tiers et obligation de renseigner
 1
-Les dispositions de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 1) sur
-l’obligation de garder le secret, la transmission de renseignements à des
-autorités et des particuliers ainsi que l’obligation de renseigner sont applicables
-par analogie pour l’exécution de l’aide sociale dans le cadre de la présente loi.
+Les dispositions de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 1) sur l’obligation de garder le secret, la transmission de renseignements à des autorités
+et des particuliers ainsi que l’obligation de renseigner sont applicables par analogie pour l’exécution de l’aide sociale dans le cadre de la présente loi.
 
 4 Aide d’urgence
 Art. 9
@@ -208,45 +199,38 @@ L’autorité peut déléguer à un organisme responsable public ou privé, par 
 biais d’un contrat de prestations, le soin d’octroyer l’aide d’urgence.
 4
 
-Le Conseil-exécutif édicte des dispositions sur
-
 a
-
-les conditions d’accès à l’aide d’urgence, notamment en ce qui concerne
-l’établissement de l’identité;
 b
-la responsabilité quant aux coûts des prestations octroyées sans mandat
-aux personnes visées par l’alinéa 1;
 c
-la forme et le contenu des prestations d’aide d’urgence.
-5
-L’autorité mentionnée à l’article 3 peut déroger à l’alinéa 4, lettre c dans le cas
-de mineurs non accompagnés ou d’autres personnes particulièrement
-vulnérables.
-
-5 Décision de renvoi ou d’expulsion et mesures de contrainte *
-Art. 10 *
-Décision
-1
-Il incombe au service compétent de la Direction de la police et des affaires
-militaires selon l’article 2, alinéa 1 d’ordonner le renvoi ou l’expulsion, la
-perquisition ainsi que les mesures de contrainte prévues aux articles 73 à 81
-LEtr.
-
 1)
 
+Le Conseil-exécutif édicte des dispositions sur
+les conditions d’accès à l’aide d’urgence, notamment en ce qui concerne
+l’établissement de l’identité;
+la responsabilité quant aux coûts des prestations octroyées sans mandat
+aux personnes visées par l’alinéa 1;
+la forme et le contenu des prestations d’aide d’urgence.
 RSB 860.1
 
 5
 
 122.20
 
+5
+
+L’autorité mentionnée à l’article 3 peut déroger à l’alinéa 4, lettre c dans le cas
+de mineurs non accompagnés ou d’autres personnes particulièrement vulnérables.
+
+5 Décision de renvoi ou d’expulsion et mesures de contrainte *
+Art. 10 *
+Décision
+1
+Il incombe au service compétent de la Direction de la police et des affaires militaires selon l’article 2, alinéa 1 d’ordonner le renvoi ou l’expulsion, la perquisition ainsi que les mesures de contrainte prévues aux articles 73 à 81 LEtr.
 2
 
 Dans la mesure où le Conseil-exécutif délègue la compétence de décision
 aux communes concernant l’exécution de la LEtr en vertu de l’article 2, alinéa
-3, il peut également déléguer la compétence pour ordonner le renvoi ou
-l’expulsion ainsi que les mesures de contrainte.
+3, il peut également déléguer la compétence pour ordonner le renvoi ou l’expulsion ainsi que les mesures de contrainte.
 Art. 11
 Procédure
 1
@@ -267,8 +251,7 @@ Les décisions sur recours du Tribunal cantonal des mesures de contrainte
 sont susceptibles de recours devant le Tribunal administratif.
 3
 
-La procédure devant le Tribunal administratif est régie par la LPJA sous
-réserve des dispositions suivantes: *
+La procédure devant le Tribunal administratif est régie par la LPJA sous ré serve des dispositions suivantes: *
 a
 b
 c*
@@ -280,20 +263,8 @@ le recours n’a pas d’effet suspensif;
 5a Exécution des mesures de contrainte et privation de liberté
 Art. 12a * Exécution
 1
-Le service compétent de la Direction de la police et des affaires militaires
-exécute dans des locaux adéquats les mesures de contrainte relevant du droit
-des étrangers et requérant une privation de liberté.
-2
-
-Les personnes détenues le sont séparément des personnes qui se trouvent
-en détention avant jugement ou en exécution de peines et de mesures.
-3
-
-La forme de la détention doit tenir compte des besoins des personnes
-vulnérables et des familles accompagnées d’enfants.
-Art. 12b * Droits
-1
-La personne détenue a droit au respect de sa personnalité et de sa dignité.
+Le service compétent de la Direction de la police et des affaires militaires exécute dans des locaux adéquats les mesures de contrainte relevant du droit des
+étrangers et requérant une privation de liberté.
 
 122.20
 
@@ -301,26 +272,32 @@ La personne détenue a droit au respect de sa personnalité et de sa dignité.
 
 2
 
+Les personnes détenues le sont séparément des personnes qui se trouvent
+en détention avant jugement ou en exécution de peines et de mesures.
+3
+
+La forme de la détention doit tenir compte des besoins des personnes vulné rables et des familles accompagnées d’enfants.
+Art. 12b * Droits
+1
+La personne détenue a droit au respect de sa personnalité et de sa dignité.
+2
+
 Ses droits constitutionnels et légaux ne peuvent être restreints que dans la
-mesure où l’exige l’objectif de la détention et le fonctionnement de
-l’établissement de détention.
+mesure où l’exige l’objectif de la détention et le fonctionnement de l’établissement de détention.
 3
 
 L’exécution est conçue de manière à ce qu’elle soit conforme, dans la mesure
 du possible, aux conditions de vie générales, que l’assistance à la personne
-détenue soit garantie et qu’elle pallie les conséquences négatives de la
-privation de liberté.
+détenue soit garantie et qu’elle pallie les conséquences négatives de la priva tion de liberté.
 4
 
 En particulier, la personne détenue a droit, chaque jour, à passer un moment
 en plein air. Elle a droit à l’hébergement en commun et aux contacts sociaux,
-aux contacts extérieurs non contrôlés par courrier ou par téléphone, et aux
-visites non surveillées, pour autant que des motifs dictés par le maintien de
+aux contacts extérieurs non contrôlés par courrier ou par téléphone, et aux vi sites non surveillées, pour autant que des motifs dictés par le maintien de
 l’ordre et de la sécurité ne s’y opposent pas.
 5
 
-Si la privation de liberté excède deux mois, un travail approprié lui est
-proposé.
+Si la privation de liberté excède deux mois, un travail approprié lui est proposé.
 Art. 12c * Obligations
 1
 La personne détenue doit respecter les prescriptions d’exécution et suivre les
@@ -330,9 +307,12 @@ militaires. Elle doit s’abstenir de tout acte qui pourrait compromettre l’ex
 et le maintien de l’ordre et de la sécurité.
 2
 
-La personne entrant en détention doit se soumettre à un examen médical
-effectué par un professionnel ou une professionnelle de la santé, destiné à
-déceler d’éventuels problèmes de santé.
+La personne entrant en détention doit se soumettre à un examen médical ef fectué par un professionnel ou une professionnelle de la santé, destiné à déceler d’éventuels problèmes de santé.
+
+7
+
+122.20
+
 Art. 12d * Ordre et sécurité, contrainte directe
 1
 Les dispositions sur l’ordre, la sécurité et la contrainte directe des articles 55,
@@ -341,45 +321,26 @@ Les dispositions sur l’ordre, la sécurité et la contrainte directe des artic
 des étrangers et requérant la privation de liberté.
 2
 
-Les transferts au sens de l’article 58, alinéa 3 LEPM sont ordonnés par la
-direction de l’établissement de détention.
-
-1)
-
-RSB 341.1
-
-7
-
-122.20
-
+Les transferts au sens de l’article 58, alinéa 3 LEPM sont ordonnés par la direction de l’établissement de détention.
 Art. 12e * Droit disciplinaire
 1
-Les dispositions sur le droit disciplinaire des articles 75 à 79 LEPM
-s’appliquent à l’exécution des mesures de contrainte relevant du droit des
-étrangers et requérant la privation de liberté, dans la mesure où elles sont
-compatibles avec le but de la détention.
+Les dispositions sur le droit disciplinaire des articles 75 à 79 LEPM s’appliquent à l’exécution des mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté, dans la mesure où elles sont compatibles avec le but de la détention.
 Art. 12f * Voies de droit
 1
-Les décisions rendues par la direction de l’établissement peuvent être
-contestées par un recours adressé à la Direction de la police et des affaires
-militaires. Les décisions de celle-ci peuvent être contestées devant le Tribunal
-administratif.
+Les décisions rendues par la direction de l’établissement peuvent être contestées par un recours adressé à la Direction de la police et des affaires militaires.
+Les décisions de celle-ci peuvent être contestées devant le Tribunal administratif.
 2
 
-La procédure devant le Tribunal administratif est régie par la LPJA sous
-réserve des dispositions suivantes:
+La procédure devant le Tribunal administratif est régie par la LPJA sous ré serve des dispositions suivantes:
 a
 b
 
 pour les décisions disciplinaires, le délai de recours est de trois jours;
 le recours disciplinaire n’a pas d’effet suspensif.
 3
-Le recours devant la Direction de la police et des affaires militaires doit
-parvenir au service compétent dans le délai prévu. Celui-ci tente de trouver un
-accord à l’amiable après un simple échange d’écritures. S’il n’y parvient pas
-dans le délai de 30 jours à compter du dépôt du recours, il transmet le dossier
-à la Direction de la police et des affaires militaires pour la suite de la
-procédure.
+Le recours devant la Direction de la police et des affaires militaires doit parvenir au service compétent dans le délai prévu. Celui-ci tente de trouver un accord à l’amiable après un simple échange d’écritures. S’il n’y parvient pas dans
+le délai de 30 jours à compter du dépôt du recours, il transmet le dossier à la
+Direction de la police et des affaires militaires pour la suite de la procédure.
 4
 
 La procédure de conciliation n’est pas engagée si l’octroi de l’effet suspensif
@@ -387,8 +348,15 @@ est demandé.
 Art. 12g * Dispositions d’exécution
 1
 Le Conseil-exécutif règle par voie d’ordonnance les modalités de l’exécution
-des mesures de contrainte relevant du droit des étrangers et requérant la
-privation de liberté.
+des mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté.
+
+1)
+
+RSB 341.1
+
+122.20
+
+8
 
 6 Encaissement des émoluments
 Art. 13
@@ -397,12 +365,7 @@ L’autorité selon l’article 2 perçoit généralement par facture les émolu
 dus pour les procédures menées selon la présente loi.
 2
 
-Elle peut percevoir contre remboursement les émoluments pour les
-procédures relatives à des mesures d’éloignement.
-
-122.20
-
-8
+Elle peut percevoir contre remboursement les émoluments pour les procédures relatives à des mesures d’éloignement.
 
 7 Disposition transitoire et dispositions finales
 Art. 14
@@ -421,11 +384,11 @@ Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
-Berne, le 20 janvier 2009
+Berne, le 19 novembre 2015
 
 Au nom du Grand Conseil,
-la présidente: Loosli-Amstutz
-le vice-chancelier: Krähenbühl
+le président: Jost
+le secrétaire général: Trees
 
 ACE n° 1259 du 1er juillet 2009:
 entrée en vigueur le 1er janvier 2010
@@ -456,9 +419,10 @@ Décision
 20.03.2013
 20.03.2013
 20.03.2013
+19.11.2015
+19.11.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
 01.01.2011
 01.01.2012
@@ -473,6 +437,8 @@ vigueur
 01.11.2013
 01.11.2013
 01.11.2013
+01.01.2017
+01.01.2017
 
 Elément
 
@@ -494,6 +460,8 @@ Art. 12d
 Art. 12e
 Art. 12f
 Art. 12g
+Art. 2
+Art. 2a
 
 première version
 modifié
@@ -508,6 +476,8 @@ introduit
 introduit
 introduit
 introduit
+introduit
+titre modifié
 introduit
 
 09-78
@@ -524,6 +494,8 @@ introduit
 13-65
 13-65
 13-65
+16-068
+16-068
 
 122.20
 
@@ -535,6 +507,8 @@ Elément
 Décision
 
 Texte législatif
+Art. 2
+Art. 2a
 Art. 8a
 Titre 5
 Art. 10
@@ -550,6 +524,8 @@ Art. 12f
 Art. 12g
 
 20.01.2009
+19.11.2015
+19.11.2015
 24.01.2011
 20.03.2013
 20.03.2013
@@ -564,9 +540,10 @@ Art. 12g
 20.03.2013
 20.03.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
+01.01.2017
+01.01.2017
 01.01.2012
 01.11.2013
 01.11.2013
@@ -586,6 +563,8 @@ Modification
 Référence ROB
 
 première version
+titre modifié
+introduit
 introduit
 modifié
 modifié
@@ -601,6 +580,8 @@ introduit
 introduit
 
 09-78
+16-068
+16-068
 11-104
 13-65
 13-65
