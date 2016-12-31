@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.100"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48406/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/48414/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha introductiva tar il cudesch da procedura civila
 svizzer (LItCPC)
-dals 16-06-2010 (versiun dals 01-01-2013)
+dals 16-06-2010 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala 2) suenter avair gì invista da la
@@ -89,9 +89,9 @@ Art. 4
 Dretgira d'emprima instanza
 1. derschadra singula u derschader singul
 1
-Uschenavant ch'il dretg federal u chantunal na fixescha nagut auter, decida la
-presidenta u il president ubain in'autra commembra u in auter commember da la
-dretgira districtuala en cumpetenza da derschadra singula u da derschader singul:
+Uschenavant ch'il dretg federal u chantunal na fixescha nagut auter, decida ina
+commembra u in commember da la dretgira regiunala en cumpetenza da derschadra
+singula u da derschader singul: *
 a)
 en fatschentas, per las qualas vala la procedura summarica;
 b)
@@ -125,8 +125,8 @@ CS 272
 Art. 5
 2. dretgira colleghiala
 1
-La dretgira districtuala è la dretgira civila d'emprima instanza, nun che la
-derschadra singula u il derschader singul saja cumpetent.
+La dretgira regiunala è la dretgira civila d'emprima instanza, nun che la derschadra
+singula u il derschader singul saja cumpetent. *
 2
 Ella decida en in gremi da tschintg:
 a)
@@ -139,7 +139,7 @@ davart dumondas giuridicas d'impurtanza fundamentala;
 d)
 sin ordinaziun da la parsura u dal parsura.
 3
-En ils ulteriurs cas decida la dretgira districtuala en ina cumposiziun da trais.
+En ils ulteriurs cas decida la dretgira regiunala en ina cumposiziun da trais. *
 Art. 6
 3. dretgira chantunala
 1
@@ -266,8 +266,7 @@ da la dretgira ch'è cumpetenta en la chaussa principala;
 b)
 da la dretgira en cas da recusaziuns tar cumpetenzas da derschadra singula u
 da derschader singul;
-c)
-da la dretgira districtuala en cas da recusaziuns tar autoritads da mediaziun.
+c) * da la dretgira regiunala en cas da recusaziuns tar autoritads da mediaziun.
 2
 L'abilitad da decider sa drizza tenor la lescha davart l'organisaziun giudiziala 4).
 Art. 14
@@ -465,21 +464,40 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 16-06-2010
 11-12-2012
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
 
 Entrada en vigur
 01-01-2011
 01-01-2013
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
 Art. 9 al. 2
+Art. 4 al. 1
+Art. 5 al. 1
+Art. 5 al. 3
+Art. 13 al. 1, c)
 
 Modificaziun
 emprima versiun
 midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2016-001
+2016-001
+2016-001
+2016-001
 
 9
 
@@ -488,21 +506,40 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 4 al. 1
+Art. 5 al. 1
+Art. 5 al. 3
 Art. 9 al. 2
+Art. 13 al. 1, c)
 
 10
 
 Conclus
 16-06-2010
+02-02-2016
+02-02-2016
+02-02-2016
 11-12-2012
+02-02-2016
 
 Entrada en vigur
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2013
+01-01-2017
 
 Modificaziun
 emprima versiun
 midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2016-001
+2016-001
+2016-001
+2016-001

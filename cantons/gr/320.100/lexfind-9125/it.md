@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "320.100"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48406/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/48414/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge d'applicazione del Codice di diritto processuale civile
 svizzero (LACPC)
-del 16 giugno 2010 (stato 1 gennaio 2013)
+del 16 giugno 2010 (stato 1 gennaio 2017)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2),
@@ -78,8 +78,8 @@ Art. 4
 Tribunale di prima istanza
 1. Giudice unico
 1
-Per quanto il diritto federale o cantonale non disponga diversamente, il presidente o
-un altro membro del Tribunale distrettuale decide con competenza di giudice unico:
+Per quanto il diritto federale o cantonale non disponga diversamente, un membro
+del tribunale regionale decide con competenza di giudice unico: *
 a)
 in questioni per le quali si applica la procedura sommaria;
 b)
@@ -97,7 +97,7 @@ Tribunale cantonale.
 Art. 5
 2. Tribunale collegiale
 1
-Il tribunale distrettuale funge da tribunale civile di prima istanza, se non è competente il giudice unico.
+Il tribunale regionale funge da tribunale civile di prima istanza, se non è competente il giudice unico. *
 2
 Esso decide nella composizione di cinque giudici:
 a)
@@ -123,7 +123,7 @@ in merito a questioni giuridiche di importanza fondamentale;
 d)
 su ordine del presidente.
 3
-Negli altri casi il tribunale distrettuale decide nella composizione di tre giudici.
+Negli altri casi il tribunale regionale decide nella composizione di tre giudici. *
 Art. 6
 3. Tribunale cantonale
 1
@@ -240,8 +240,7 @@ a)
 il tribunale competente nel merito;
 b)
 il tribunale, in casi di ricusazione di autorità con competenze di giudice unico;
-c)
-il Tribunale distrettuale, in casi di ricusazione di autorità di conciliazione.
+c) * il tribunale regionale, in casi di ricusazione di autorità di conciliazione.
 2
 Il numero legale si conforma alla legge sull'organizzazione giudiziaria 2).
 Art. 14
@@ -410,44 +409,82 @@ Tabella modifiche - Secondo decisione
 Decisione
 16.06.2010
 11.12.2012
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 8
 
 Entrata in vigore
 01.01.2011
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
 Art. 9 cpv. 2
+Art. 4 cpv. 1
+Art. 5 cpv. 1
+Art. 5 cpv. 3
+Art. 13 cpv. 1, c)
 
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
--
+2016-001
+2016-001
+2016-001
+2016-001
 
 320.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 4 cpv. 1
+Art. 5 cpv. 1
+Art. 5 cpv. 3
 Art. 9 cpv. 2
+Art. 13 cpv. 1, c)
 
 Decisione
 16.06.2010
+02.02.2016
+02.02.2016
+02.02.2016
 11.12.2012
+02.02.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
+01.01.2017
 
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
--
+2016-001
+2016-001
+2016-001
+2016-001
 
 9
