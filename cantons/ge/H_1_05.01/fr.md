@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2016-04-27"
-source: "https://www.lexfind.ch/tolv/170930/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/170931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -43,6 +43,19 @@ pour placer ou enlever les signaux ne faisant pas l’objet d’une réglementat
 dépassant pas 8 jours. Il est également habilité, en sus de la police, à dénoncer les chauffeurs de camions qui commettent
 des infractions liées aux chantiers.
 5 Le département de la sécurité et de l'économie est l'autorité d'exécution des articles 9A à 11 de la loi.(26)
+Art. 1A(31) Communes
+1 Sont de la compétence des communes, au sens de l'article 2, alinéa 3, de la loi :
+
+a) la pose de signaux de danger;
+b) la pose des signaux indicateurs de direction prévus à l'annexe 2 de l'ordonnance fédérale sur la signalisation routière,
+du 5 septembre 1979 (4.29, 4.30 et 4.45 à 4.52);
+c) le marquage et la pose de signaux pour les cases de stationnement destinées aux personnes handicapées;
+d) le marquage des emplacements interdits au parcage;
+e) la pose de miroirs à un accès privé ou postérieurement à la pose d’un signal « STOP ».
+
+2 Les communes avisent préalablement le département des mesures qu’elles souhaitent mettre en œuvre en application de
+l’alinéa 1. Elles communiquent sans délai au département les mesures réalisées, sur support numérique permettant
+notamment la mise à jour des données collectées sur le système d’information du territoire à Genève (SITG).
 
 Chapitre II Réglementation locale du trafic
 Art. 2 Enquête publique
@@ -72,6 +85,7 @@ a) 2,80 F à l’intérieur de la zone délimitée par les rues et places de la 
 dans celles-ci : quai du Mont-Blanc, quai Wilson, avenue de France, route de Ferney, chemin Briquet, chemin MoïseDuboule, chemin du Pommier, chemin des Coudriers, avenue Louis-Casaï, avenue Edmond-Vaucher, avenue HenriGolay, avenue de l’Ain sur la rive droite du lac et du Rhône, rue Hans-Wilsdorf, rue François-Dussaud, route des
 Acacias, rue des Epinettes, rue des Mouettes, quai du Cheval-Blanc du numéro 3 à la route des Acacias sur la rive
 gauche du Rhône et de l'Arve, route de Vessy, route du Bout-du-Monde, avenue Louis-Aubert, chemin Rieu, avenue de
+
 l’Amandolier, route de Chêne, avenue Godefroy, avenue de la Gare-des-Eaux-Vives, chemin Frank-Thomas, route de
 Frontenex, avenue William-Favre, rue des Eaux-Vives, quai Gustave-Ador jusqu’à la place de Traînant sur la rive droite
 de l’Arve et la rive gauche du Rhône et du lac;
@@ -145,6 +159,7 @@ contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules cit
 
 entreprises proposant une offre de voitures automobiles en libre-service contre paiement d’une taxe de 480 F. Ces véhicules
 doivent être sérigraphiés.(30)
+
 6 Les articles 7C, alinéa 4, 7D et 7F sont réservés.(30)
 
 Chapitre IIB(23) Gestion de la compensation
@@ -156,8 +171,8 @@ résidentiel, commercial ou mixte).
 
 place de stationnement.
 3 L’adaptation de la typologie désigne toute mutation du régime d’une place de stationnement vers un autre régime (par
-
 exemple : durée, tarification).
+
 Art. 7I(23) Equivalence
 1 La compensation, au sens de l'article 7B, alinéa 1, lettre b, de la loi doit permettre le stationnement d’un nombre
 
@@ -238,7 +253,6 @@ police et de mise en fourrière et les droits de garde sont à la charge de leur
 3 Toutefois, les véhicules parqués avant le placement de la signalisation mentionnée à l’alinéa 1 sont enlevés aux frais du
 
 maître de l’ouvrage ou de l’organisateur de la manifestation. Les émoluments rappelés à l’alinéa 2 sont également dus par
-
 lui.(1)
 Art. 9(8) Caravanes et autres remorques
 1 Le parcage des caravanes, autres véhicules de camping et remorques sur les places de parc et voies publiques des
@@ -298,6 +312,7 @@ Art. 13 Disposition pénale
 2 La complicité est punissable.
 
 Chapitre VII Dispositions finales et transitoires
+
 Art. 14 Clause abrogatoire
 Le règlement sur la circulation publique, du 25 janvier 1963, est abrogé.
 Art. 15 Entrée en vigueur
@@ -307,7 +322,6 @@ Art. 16 Dispositions transitoires
 de nouveaux parcomètres ou de la transformation de ceux déjà en service.
 2 Dans l’intervalle, les taxes de parcage (parcomètres) sont, dans tout le canton, de :
 a) 0,60 F pour 1 heure;
-
 b) 0,30 F pour 30 minutes.
 
 Modification du 18 décembre 2002
@@ -537,3 +551,9 @@ Modifications :
 20.04.2016
 
 27.04.2016
+
+31. n. : 1A
+
+29.06.2016
+
+01.01.2017
