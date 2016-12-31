@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Ordinanza del 14 ottobre 2015 sulle concessioni, sulla pianificazione e sul finanziamento dell'infrastruttura ferroviaria (OCPF)"
 short: "OCPF"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza
 sulle concessioni, sulla pianificazione e sul finanziamento
 dell’infrastruttura ferroviaria
 (OCPF)
-del 14 ottobre 2015 (Stato 1° gennaio 2016)
+del 14 ottobre 2015 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
-visti gli articoli 1 capoverso 3, 6, 8, 57 capoverso 3 e 97 della legge federale del
-20 dicembre 19571 sulle ferrovie (Lferr),
+visti gli articoli 1 capoverso 3, 6, 8, 9b, 57 capoverso 3 e 97 della legge federale
+del 20 dicembre 19571 sulle ferrovie (Lferr),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -56,10 +56,7 @@ g.
 
 la concessione di aiuti finanziari per gravi danni causati da calamità naturali;
 
-h.
-
-il finanziamento di mandati di ricerca.
-
+h.3 il finanziamento della ricerca.
 Art. 2
 
 Separazione tra trasporti e infrastruttura: portata della separazione
@@ -70,10 +67,15 @@ tivo finanziamento devono essere esposti separatamente dagli altri settori.
 2 L’Ufficio federale dei trasporti (UFT) può obbligare il gestore dell’infrastruttura a
 
 separare i fondi di investimento per l’infrastruttura dalle altre liquidità.
-
 RU 2015 4147
 1
 RS 742.101
+2
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4159).
+3
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4159).
 
 1
 
@@ -133,7 +135,7 @@ manutenzione esistenti;
 
 d.
 
-ad assorbire l’evoluzione della domanda senza treni-chilometri supplementari nel traffico viaggiatori e merci;
+ad assorbire l’evoluzione della domanda senza treni-chilometri supplementari nel traffico viaggiatori e nel trasporto di merci4;
 
 e.
 
@@ -141,27 +143,31 @@ ad adeguare l’alimentazione elettrica, i sistemi di informazione e le installa
 
 2 Gli investimenti nell’ampliamento servono:
 
+4
+
+2
+
 a.
 
-ad aumentare la capacità ai fini della produzione di treni-chilometri supplementari nel traffico viaggiatori e merci;
+ad aumentare la capacità ai fini della produzione di treni-chilometri supplementari nel traffico viaggiatori e nel trasporto di merci;
 
 b.
 
 a ridurre i tempi di percorrenza.
+
+Nuova espr. giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4159). Di detta mod. é tenuto conto in tutto il presente testo.
+
+Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
+
+742.120
 
 3 Se
 
 le misure previste per il flusso degli utenti in una delle stazioni indicate
 nell’allegato richiedono investimenti superiori a dieci milioni di franchi, tali misure
 sono considerate un ampliamento.
-
-2
-
-Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
-
 Art. 6
-
-742.120
 
 Gestione
 
@@ -216,18 +222,22 @@ un rapporto di base con le seguenti indicazioni:
 2. descrizione del progetto,
 3. motivazione della domanda (scopo, importanza della ferrovia, attuale
 offerta+, domanda di trasporto prevista, scelta della linea, genere di ferrovia, ubicazione delle stazioni ecc.),
-4. raccordo alle ferrovie esistenti e relativo finanziamento,
-5. scadenzario per la realizzazione del progetto,
-6. organizzazione dell’esercizio e della manutenzione,
-7. coordinamento con altre procedure di autorizzazione,
 3
 
 742.120
+4.
+5.
+6.
+7.
 8.
 9.
 
 Ferrovie
 
+raccordo alle ferrovie esistenti e relativo finanziamento,
+scadenzario per la realizzazione del progetto,
+organizzazione dell’esercizio e della manutenzione,
+coordinamento con altre procedure di autorizzazione,
 strategia di sicurezza,
 considerazione delle esigenze delle persone con mobilità ridotta;
 
@@ -250,7 +260,7 @@ d’utilizzazione comunali nonché, se del caso, i piani di sviluppo regionali;
 d.
 
 un rapporto concernente l’impatto dell’impianto sull’ambiente di cui agli
-articoli 7–11 dell’ordinanza del 19 ottobre 19882 concernente l’esame
+articoli 7–11 dell’ordinanza del 19 ottobre 19885 concernente l’esame
 dell’impatto sull’ambiente (1° grado);
 
 e.
@@ -284,8 +294,7 @@ di viaggiatori e i gestori dell’infrastruttura interessati.
 
 rilascio o la modifica delle concessioni. Informano l’UFT sui pareri di terzi pervenuti.
 3 Nel caso di nuove tratte, il termine è di tre mesi. Negli altri casi è di un mese.
-
-2
+5
 
 4
 
@@ -380,9 +389,9 @@ con l’UFT.
 2 L’UFT informa i gestori dell’infrastruttura con almeno due anni di anticipo sulle
 
 condizioni quadro per la convenzione sulle prestazioni di cui all’articolo 51 Lferr.
-3 I gestori dell’infrastruttura assicurano l’armonizzazione tra i progetti per il man-
+3 I gestori dell’infrastruttura assicurano l’armonizzazione tra i progetti per il mante-
 
-tenimento della qualità e le misure delle fasi di ampliamento di cui all’articolo 48c
+nimento della qualità e le misure delle fasi di ampliamento di cui all’articolo 48c
 Lferr.
 Art. 14
 
@@ -404,7 +413,7 @@ i costi e i ricavi dei trasporti;
 
 c.
 
-i criteri di cui all’articolo 31a capoverso 3 della legge del 20 marzo 20093
+i criteri di cui all’articolo 31a capoverso 3 della legge del 20 marzo 20096
 sul trasporto di viaggiatori (LTV);
 
 d.
@@ -413,8 +422,8 @@ il grado di sfruttamento delle linee negli orari di punta;
 
 e.
 
-le ripercussioni sulla qualità del collegamento nel traffico viaggiatori e
-merci.
+le ripercussioni sulla qualità del collegamento nel traffico viaggiatori e nel
+trasporto di merci.
 
 Sezione 4: Pianificazione dell’ampliamento
 Art. 15
@@ -427,9 +436,9 @@ delle singole fasi di ampliamento di cui all’articolo 48c Lferr. A tal fine si
 sugli ampliamenti già decisi e, in base ai modelli nazionali del traffico, effettua
 un’analisi del fabbisogno per la relativa fase di ampliamento. Considera in particolare le direttive finanziarie e in materia di trasporti, di pianificazione del territorio e
 di protezione dell’ambiente nonché pure le questioni concernenti il materiale rotabile.
-2 Informa i Cantoni, i rappresentanti del settore del traffico merci e le imprese ferro-
+2 Informa i Cantoni, i rappresentanti del settore del trasporto di merci e le imprese
 
-viarie sui principi di pianificazione, sul procedimento e sullo scadenzario.
+ferroviarie sui principi di pianificazione, sul procedimento e sullo scadenzario.
 Art. 16
 
 Svolgimento della pianificazione
@@ -437,7 +446,7 @@ Svolgimento della pianificazione
 1 I Cantoni elaborano i programmi d’offerta per il traffico regionale viaggiatori nelle
 
 regioni di pianificazione di cui all’articolo 48d capoverso 2 Lferr, ne stabiliscono
-3
+6
 
 6
 
@@ -448,10 +457,10 @@ Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
 742.120
 
 l’ordine di priorità e li armonizzano tra loro. Possono esprimersi in merito ai programmi d’offerta di cui ai capoversi 2 e 3.
-2 L’UFT elabora il programma d’offerta per il traffico merci. A tal fine coinvolge i
+2 L’UFT elabora il programma d’offerta per il trasporto di merci. A tal fine coinvol-
 
-rappresentanti del settore del traffico merci e tiene conto delle esigenze dei Cantoni
-interessati.
+ge i rappresentanti del settore del trasporto di merci e tiene conto delle esigenze dei
+Cantoni interessati.
 3 Incarica le imprese di trasporto ferroviario attive nel traffico viaggiatori a lunga
 
 distanza oppure terzi di predisporre il programma d’offerta per il traffico a lunga
@@ -463,8 +472,8 @@ materiale rotabile. Valuta le singole misure, ne stabilisce l’ordine di priori
 classifica in livelli di urgenza.
 5 Sulla base di misure scelte dal primo livello di urgenza, elabora un programma
 
-globale per il traffico viaggiatori e merci. Le necessarie misure infrastrutturali
-rappresentano la relativa fase di ampliamento.
+d’offerta per il traffico viaggiatori e il trasporto di merci. Le necessarie misure
+infrastrutturali rappresentano la relativa fase di ampliamento.7
 Art. 17
 
 Modifica di misure
@@ -478,11 +487,12 @@ Art. 18
 Rapporto sulla successiva fase di ampliamento pianificata
 
 Il rapporto sulla successiva fase di ampliamento pianificata comprende in particolare:
-a.
-
-il programma globale di cui all’articolo 16 capoverso 5, comprese una rappresentazione grafica dell’utilizzazione prevista della rete ferroviaria nelle
+a.8 il programma d’offerta di cui all’articolo 16 capoverso 5, comprese una rappresentazione grafica dell’utilizzazione prevista della rete ferroviaria nelle
 ore con il maggior numero di tracce sull’arco della giornata e della settimana
 e le informazioni supplementari determinanti per ogni tratta;
+
+7
+8
 
 b.
 
@@ -491,27 +501,102 @@ previsioni del traffico, criteri d’idoneità e di valutazione;
 
 c.
 
-dati sull’evoluzione del traffico a lunga distanza, regionale e merci;
+dati sull’evoluzione del traffico a lunga distanza, regionale e del trasporto di
+merci;
 
 d.
 
 un elenco delle misure di ampliamento dell’infrastruttura con dati su costi e
 utilità.
 
-Art. 19
-
-Carattere vincolante dell’utilizzazione stabilita della rete
-
-1 L’utilizzazione della rete stabilita per una fase di ampliamento è vincolante per i
-
-gestori dell’infrastruttura.
-2 L’UFT può autorizzare una deroga temporanea a tale utilizzazione.
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4159).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4159).
 
 7
 
 742.120
 
 Ferrovie
+
+Sezione 4a: Programma di utilizzazione della rete9
+Art. 1910
+
+Base
+
+Il programma di utilizzazione della rete di cui all’articolo 9b Lferr si fonda sulle fasi
+di ampliamento stabilite.
+Art. 19a11
+
+Contenuto
+
+1 Il programma di utilizzazione della rete stabilisce, per una determinata fase di
+
+ampliamento, l’utilizzazione delle tracce prevista per un’ora modello.
+2 Può stabilire che diversi tipi di trasporto si alternino nell’utilizzo di tracce prestabi-
+
+lite.
+3 Mantiene libere capacità per il traffico non pianificabile a lungo termine.
+4 Distingue l’utilizzazione delle tracce da parte dei seguenti tipi di trasporto:
+
+a.
+
+traffico viaggiatori a lunga distanza;
+
+b.
+
+traffico regionale viaggiatori;
+
+c.
+
+trasporto di merci;
+
+d.
+
+altri tipi di trasporto, in particolare il trasporto di autoveicoli accompagnati
+(carico autoveicoli).
+
+5 Può altresì contenere per determinate tratte istruzioni specifiche importanti per
+
+l’utilizzazione di una traccia.
+Art. 19b12
+
+Carattere vincolante
+
+Il programma di utilizzazione della rete è vincolante per i gestori dell’infrastruttura e
+per le autorità.
+Art. 19c13
+
+Adeguamenti di ampiezza limitata
+
+L’UFT può apportare adeguamenti di ampiezza limitata al programma di utilizzazione della rete.
+Art. 19d14
+
+Pubblicazione
+
+L’UFT pubblica il programma di utilizzazione della rete in forma elettronica.
+
+9
+10
+11
+12
+13
+14
+
+8
+
+Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4159).
+Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+
+Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
+
+742.120
 
 Sezione 5: Principi di finanziamento
 Art. 20
@@ -548,7 +633,7 @@ cui all’articolo 48f Lferr. Queste convenzioni sono valide fino alla conclusio
 relativi progetti.
 3 I fondi sono prelevati dal Fondo per l’infrastruttura ferroviaria secondo la legge del
 
-21 giugno 20134 sul Fondo per l’infrastruttura ferroviaria. I progetti i cui lavori di
+21 giugno 201315 sul Fondo per l’infrastruttura ferroviaria. I progetti i cui lavori di
 costruzione sono già iniziati sono prioritari rispetto ai nuovi progetti.
 Art. 22
 
@@ -560,7 +645,7 @@ prestazioni federali secondo l’articolo 49 Lferr, le tratte:
 a.
 
 sulle quali sono effettuati per la maggior parte servizi di trasporto di cui
-all’articolo 3 o 7 capoverso 7 dell’ordinanza dell’11 novembre 20095 sulle
+all’articolo 3 o 7 capoverso 7 dell’ordinanza dell’11 novembre 200916 sulle
 indennità per il traffico regionale;
 
 b.
@@ -572,19 +657,18 @@ e che non servono al collegamento con altre località.
 
 ne o, su domanda di un Cantone, prima della stipula della convenzione sulle prestazioni.
 
-4
-5
-
-8
+15
+16
 
 RS 742.140
 RS 745.16
 
-Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
-
-Art. 23
+9
 
 742.120
+Art. 23
+
+Ferrovie
 
 Cofinanziamento da parte dei Cantoni
 
@@ -597,7 +681,7 @@ nel traffico regionale viaggiatori.
 
 2 L’UFT calcola ogni anno le partecipazioni per l’anno successivo sulla base dei dati
 
-previsionali delle convenzioni sull’offerta di cui all’articolo 31a LTV6 concluse per
+previsionali delle convenzioni sull’offerta di cui all’articolo 31a LTV17 concluse per
 l’anno precedente. Nel calcolo tiene conto delle offerte di trasporto su tratte e tronchi per la cui infrastruttura vengono erogati contributi dal Fondo per l’infrastruttura
 ferroviaria. Comunica ai Cantoni il risultato del calcolo per l’anno seguente alla fine
 di febbraio.
@@ -629,7 +713,7 @@ diretti, viene imputata alle indennità. Il 31 dicembre i fondi restanti sono co
 in mutui senza interessi condizionalmente rimborsabili.
 2 Nei casi previsti dall’articolo 51b capoverso 2 Lferr e dall’articolo 29 della legge
 
-del 5 ottobre 19907 sui sussidi, l’UFT esige il rimborso dei mutui.
+del 5 ottobre 199018 sui sussidi, l’UFT esige il rimborso dei mutui.
 3 L’UFT decide sulla rinuncia al rimborso dei mutui o alla loro conversione in
 
 capitale proprio di cui all’articolo 51b capoverso 3 Lferr. In caso di importi superiori
@@ -642,20 +726,20 @@ Convenzioni sulla collaborazione tra imprese di trasporto
 1 Nelle convenzioni sulla rimunerazione per l’utilizzazione di costruzioni, impianti e
 
 installazioni (art. 34 cpv. 2 e 35 Lferr), in particolare terreni e punti di vendita, le
-6
-7
+17
+18
+
+10
 
 RS 745.1
 RS 616.1
 
-9
+Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
 
 742.120
 
-Ferrovie
-
 imprese di trasporto prendono in considerazione gli interessi dei committenti delle
-offerte di trasporto secondo l’articolo 28 LTV8.
+offerte di trasporto secondo l’articolo 28 LTV19.
 2 In particolare convengono rimunerazioni che, oltre all’imputazione dei costi finan-
 
 ziari, prevedono un interesse calcolato. Questo generalmente non supera cinque
@@ -710,9 +794,7 @@ Contenuto della convenzione sulle prestazioni
 
 La convenzione sulle prestazioni di cui all’articolo 51 Lferr comprende:
 
-8
-
-10
+19
 
 a.
 
@@ -734,9 +816,11 @@ agli investimenti della Confederazione;
 
 RS 745.1
 
-Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
+11
 
 742.120
+
+Ferrovie
 
 e.
 
@@ -791,11 +875,11 @@ rimborso di prestazioni finanziarie.
 
 gere un rendiconto specifico secondo l’articolo 37 capoverso 1.
 
-11
+12
+
+Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
 
 742.120
-
-Ferrovie
 
 Sezione 7: Finanziamento dell’ampliamento
 Art. 32
@@ -870,11 +954,11 @@ Finanziamento di misure supplementari o alternative da parte di terzi
 
 l’UFT esamina se queste misure possono essere integrate nella pianificazione
 
-12
-
-Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
+13
 
 742.120
+
+Ferrovie
 
 dell’ampliamento o, come misure di ampliamento subordinate (art 51 cpv. 2 Lferr),
 nella pianificazione del mantenimento della qualità.
@@ -947,26 +1031,26 @@ Rendiconto e sorveglianza sull’ampliamento
 un rendiconto sugli ampliamenti. In tale rendiconto informa sulle prestazioni, i costi,
 le finanze, le scadenze e i rischi. Il DATEC disciplina i dettagli del rendiconto.
 
-13
+14
+
+Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
 
 742.120
 
-Ferrovie
+2 L’UFT sorveglia la corretta fornitura delle prestazioni nell’ambito delle conven-
 
-2 L’UFT sorveglia la corretta fornitura delle prestazioni nell’ambito delle convenzi-
-
-oni di attuazione.
+zioni di attuazione.
 3 Redige annualmente un rapporto sullo stato dei lavori di ampliamento.
 
 Sezione 8: Investimenti in impianti a fune
 Art. 38
 1 In caso di investimenti in impianti a fune beneficiari di indennità della Confedera-
 
-zione e dei Cantoni secondo gli articoli 28–31c LTV9, si possono concludere convenzioni di finanziamento. Esse sono valide fino alla conclusione del progetto.
+zione e dei Cantoni secondo gli articoli 28–31c LTV20, si possono concludere convenzioni di finanziamento. Esse sono valide fino alla conclusione del progetto.
 2 Sono
 
 considerati investimenti nell’infrastruttura di impianti a fune ai sensi
-dell’articolo 18a lettera b della legge del 23 giugno 200610 sugli impianti a fune il
+dell’articolo 18a lettera b della legge del 23 giugno 200621 sugli impianti a fune il
 50 per cento degli investimenti complessivi. I contributi agli investimenti sono
 concessi a fondo perso.
 
@@ -1000,37 +1084,37 @@ inoltrata e la data di versamento in funzione dei crediti disponibili.
 
 esamina e approva i conteggi. Può concedere anticipi in caso d’urgenza.
 
-9
-10
-
-14
+20
+21
 
 RS 745.1
 RS 743.01
 
-Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
+15
 
 742.120
 
-Sezione 10: Mandati di ricerca
-Art. 42
-1 L’UFT decide in merito a domande di finanziamento per mandati di ricerca. A tal
+Ferrovie
 
-fine tiene conto dei benefici per il mantenimento del valore e l’esercizio efficiente e
-sicuro dell’infrastruttura ferroviaria nonché della delimitazione rispetto ad altri
-strumenti di promozione.
+Sezione 10: Ricerca22
+Art. 42
+1 L’UFT decide in merito a domande di finanziamento di ricerche. A tal fine tiene
+
+conto dei benefici per il mantenimento del valore e per l’efficienza e la sicurezza
+dell’esercizio dell’infrastruttura ferroviaria, nonché della delimitazione rispetto ad
+altri strumenti di promozione.23
 2 I lavori di pianificazione e progettazione di cui agli articoli 48a–48e Lferr non
 sono considerati lavori di ricerca.
 3 Sono applicabili i principi generali di promozione di cui all’articolo 9 della legge
 
-federale del 14 dicembre 201211 sulla promozione della ricerca e dell’innovazione.
+federale del 14 dicembre 201224 sulla promozione della ricerca e dell’innovazione.
 
 Sezione 11: Disposizioni finali
 Art. 43
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 4 novembre 200912 sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria è abrogata.
+L’ordinanza del 4 novembre 200925 sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria è abrogata.
 Art. 44
 
 Disposizioni transitorie
@@ -1049,31 +1133,38 @@ tramite le convenzioni sulle prestazioni fino alla loro conclusione.
 4 In caso di costruzioni, impianti, installazioni e veicoli a utilizzazione mista appartenenti a gestori dell’infrastruttura, rimane in vigore il diritto anteriore
 all’indennizzo delle spese conseguenti del finanziamento con capitale di terzi convenute prima del 1° gennaio 2016.
 
-11
-12
+22
+23
+24
+25
 
+16
+
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4159).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4159).
 RS 420.1
 [RU 2009 5981, 2013 1649]
 
-15
+Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
 
-742.120
 Art. 45
 
-Ferrovie
+742.120
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-16
-
-Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
+17
 
 742.120
+
+Ferrovie
+
 Allegato
 (art. 5 cpv. 3)
-
 Aarau
 Baden
 Basel Bad. Bf.
@@ -1110,6 +1201,8 @@ Solothurn
 St. Gallen
 Stettbach
 
+18
+
 Thalwil
 Thun
 Uster
@@ -1127,11 +1220,3 @@ Zürich Hardbrücke
 Zürich HB (binari 3–44)
 Zürich Oerlikon
 Zürich Stadelhofen
-
-17
-
-742.120
-
-18
-
-Ferrovie

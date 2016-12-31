@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Verordnung vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (KPFV)"
 short: "KPFV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Verordnung
 über die Konzessionierung, Planung und Finanzierung
 der Bahninfrastruktur
 (KPFV)
-vom 14. Oktober 2015 (Stand am 1. Januar 2016)
+vom 14. Oktober 2015 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 1 Absatz 3, 6, 8, 57 Absatz 3 und 97 des Eisenbahngesetzes
-vom 20. Dezember 19571 (EBG),
+gestützt auf die Artikel 1 Absatz 3, 6, 8, 9b, 57 Absatz 3 und 97 des
+Eisenbahngesetzes vom 20. Dezember 19571 (EBG),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -57,10 +57,7 @@ g.
 
 die Gewährung von Finanzhilfen bei grossen Schäden durch Naturereignisse;
 
-h.
-
-die Finanzierung von Forschungsaufträgen.
-
+h.3 die Finanzierung von Forschung.
 Art. 2
 
 Trennung von Verkehr und Infrastruktur: Umfang der Trennung
@@ -71,10 +68,15 @@ Bilanz der Infrastrukturbetreiberin von den anderen Bereichen getrennt auszuweis
 2 Das Bundesamt für Verkehr (BAV) kann die Infrastrukturbetreiberin verpflichten,
 
 die Investitionsmittel der Infrastruktur von den übrigen flüssigen Mitteln zu trennen.
-
 AS 2015 4147
 1
 SR 742.101
+2
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+3
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
 
 1
 
@@ -130,7 +132,7 @@ Unterhaltseffizienz;
 d.
 
 der Bewältigung der Nachfrageentwicklung ohne zusätzliche Zugskilometer
-im Personen- und im Güterverkehr;
+im Personenverkehr und im Gütertransport4;
 
 e.
 
@@ -141,8 +143,7 @@ Kommunikationseinrichtungen an die Erfordernisse des Verkehrs.
 
 a.
 
-der Erhöhung der Kapazität für zusätzliche Zugskilometer im Personen- und
-im Güterverkehr;
+der Erhöhung der Kapazität für zusätzliche Zugskilometer im Personenverkehr und im Gütertransport;
 
 b.
 
@@ -151,8 +152,12 @@ der Verkürzung der Fahrzeit.
 3 Führen Massnahmen für den Personenfluss in einem Bahnhof nach Anhang zu
 
 Investitionen von mehr als 10 Millionen Franken, so gelten sie als Ausbau.
+4
 
 2
+
+Ausdruck gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
 
@@ -249,7 +254,7 @@ des Bundes, den kantonalen Richtplänen und den kommunalen Nutzungsund Richtplä
 d.
 
 einen Bericht über die Auswirkungen der Anlage auf die Umwelt nach den
-Artikeln 7–11 der Verordnung vom 19. Oktober 19882 über die Umweltverträglichkeitsprüfung (1. Stufe);
+Artikeln 7–11 der Verordnung vom 19. Oktober 19885 über die Umweltverträglichkeitsprüfung (1. Stufe);
 
 e.
 
@@ -283,7 +288,7 @@ in geeigneter Weise öffentlich zugänglich. Sie setzen das BAV über die eingeg
 
 Fällen beträgt sie einen Monat.
 
-2
+5
 
 4
 
@@ -408,7 +413,7 @@ die Kosten und Erlöse des Verkehrs;
 c.
 
 die Kriterien nach Artikel 31a Absatz 3 des Personenbeförderungsgesetzes
-vom 20. März 20093 (PBG);
+vom 20. März 20096 (PBG);
 
 d.
 
@@ -416,8 +421,8 @@ die Auslastung der Linien während den Hauptverkehrszeiten;
 
 e.
 
-die Auswirkungen auf die Qualität der Erschliessung im Personen- und im
-Güterverkehr.
+die Auswirkungen auf die Qualität der Erschliessung im Personenverkehr
+und im Gütertransport.
 
 4. Abschnitt: Planung des Ausbaus
 Art. 15
@@ -430,7 +435,7 @@ die einzelnen Ausbauschritte nach Artikel 48c EBG, fest. Es stützt sich dabei a
 beschlossenen Ausbauten und leitet auf der Grundlage der nationalen Verkehrsmodelle eine Bedarfsanalyse für den jeweiligen Ausbauschritt ab. Es berücksichtigt
 insbesondere die raumordnungs- und umweltpolitischen, verkehrlichen und finanziellen Vorgaben sowie die Belange des Rollmaterials.
 
-3
+6
 
 6
 
@@ -440,7 +445,7 @@ Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
 
 742.120
 
-2 Es informiert die Kantone, die Vertreter der Güterverkehrsbranche und die Eisen-
+2 Es informiert die Kantone, die Vertreter der Gütertransportbranche und die Eisen-
 
 bahnunternehmen über die Planungsgrundsätze, die Vorgehensweise und den Terminplan.
 Art. 16
@@ -452,9 +457,9 @@ Ablauf der Planung
 Absatz 2 EBG die Angebotskonzepte für den regionalen Personenverkehr und
 stimmen diese untereinander ab. Sie können sich zu den Angebotskonzepten nach
 den Absätzen 2 und 3 äussern.
-2 Das BAV erarbeitet das Angebotskonzept für den Güterverkehr. Es bezieht dabei
+2 Das BAV erarbeitet das Angebotskonzept für den Gütertransport. Es bezieht dabei
 
-Vertreter der Güterverkehrsbranche mit ein und berücksichtigt die Anliegen der
+Vertreter der Gütertransportbranche mit ein und berücksichtigt die Anliegen der
 betroffenen Kantone.
 3 Es beauftragt die Eisenbahnverkehrsunternehmen des Personenfernverkehrs oder
 
@@ -465,8 +470,7 @@ beauftragt die Eisenbahnunternehmen, die dazu erforderlichen Massnahmen für die
 Infrastruktur und das Rollmaterial zu entwickeln. Es bewertet die einzelnen Massnahmen, priorisiert sie und teilt sie in Dringlichkeitsstufen ein.
 5 Es erarbeitet aus ausgewählten Massnahmen der ersten Dringlichkeitsstufe ein
 
-Gesamtkonzept für den Personen- und den Güterverkehr. Die dafür erforderlichen
-Infrastrukturmassnahmen bilden den jeweiligen Ausbauschritt.
+Angebotskonzept für den Personenverkehr und den Gütertransport. Die dafür erforderlichen Infrastrukturmassnahmen bilden den jeweiligen Ausbauschritt.7
 Art. 17
 
 Änderung von Massnahmen
@@ -478,37 +482,113 @@ Art. 18
 Bericht zum nächsten geplanten Ausbauschritt
 
 Der Bericht zum nächsten geplanten Ausbauschritt enthält insbesondere:
-a.
-
-das Gesamtkonzept nach Artikel 16 Absatz 5, einschliesslich einer grafischen Darstellung der geplanten Nutzung des Eisenbahnnetzes in den Stunden mit der grössten Trassenzahl im Tages- und Wochenverlauf und der
+a.8 das Angebotskonzept nach Artikel 16 Absatz 5, einschliesslich einer grafischen Darstellung der geplanten Nutzung des Eisenbahnnetzes in den
+Stunden mit der grössten Trassenzahl im Tages- und Wochenverlauf und der
 massgebenden Zusatzinformationen pro Strecke;
-
 b.
+
+7
+8
 
 Angaben zu den verkehrlichen Rahmenbedingungen, insbesondere Bevölkerungsszenarien, Verkehrsprognosen, Eignungs- und Bewertungskriterien;
 
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+
+7
+
+742.120
+
+Eisenbahnen
+
 c.
 
-Angaben zur Entwicklung des Fern-, des Regional- und des Güterverkehrs;
+Angaben zur Entwicklung des Fern- und des Regionalverkehrs und des Güter Gütertransports;
 
 d.
 
 eine Liste der Massnahmen für den Ausbau der Infrastruktur mit Angaben zu
 Kosten und Nutzen.
 
-7
+4a. Abschnitt: Netznutzungskonzept9
+Art. 1910
+
+Grundlage
+
+Das Netznutzungskonzept nach Artikel 9b EBG stützt sich auf die beschlossenen
+Ausbauschritte.
+Art. 19a11
+
+Inhalt
+
+1 Das Netznutzungskonzept legt für einen Ausbauschritt die geplante Trassennut-
+
+zung pro Modellstunde fest.
+2 Es kann festlegen, dass ausgewählte Trassen wechselweise durch verschiedene
+
+Verkehrsarten genutzt werden können.
+3 Es hält Kapazitäten für nicht längerfristig planbaren Verkehr frei.
+4 Es unterscheidet die Trassennutzung durch folgende Verkehrsarten:
+
+a.
+
+Personenfernverkehr;
+
+b.
+
+regionaler Personenverkehr;
+
+c.
+
+Gütertransport;
+
+d.
+
+weitere Verkehrsarten, insbesondere den Transport begleiteter Motorfahrzeuge (Autoverlad).
+
+5 Es kann zusätzlich streckenspezifische Angaben enthalten, die für die Nutzung
+
+einer Trasse von Bedeutung sind.
+Art. 19b12
+
+Verbindlichkeit
+
+Das Netznutzungskonzept ist für die Infrastrukturbetreiberinnen und die Behörden
+verbindlich.
+
+9
+10
+11
+12
+
+8
+
+Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+
+Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
+
+Art. 19c13
 
 742.120
-Art. 19
 
-Eisenbahnen
+Anpassungen von beschränkter Tragweite
 
-Verbindlichkeit der festgelegten Netznutzung
+Das BAV kann Anpassungen von beschränkter Tragweite am Netznutzungskonzept
+vornehmen.
+Art. 19d14
 
-1 Die für einen Ausbauschritt festgelegte Netznutzung ist für die Infrastrukturbetrei-
+Publikation
 
-berinnen verbindlich.
-2 Das BAV kann eine vorübergehende Abweichung davon bewilligen.
+Das BAV publiziert das Netznutzungskonzept elektronisch.
 
 5. Abschnitt: Grundsätze der Finanzierung
 Art. 20
@@ -541,7 +621,7 @@ einbarungen nach Artikel 51 EBG geregelt.
 kel 48f EBG geregelt. Diese sind bis zum Abschluss der jeweiligen Projekte gültig.
 3 Die Mittel werden dem Bahninfrastrukturfonds nach dem Bahninfrastrukturfonds-
 
-gesetz vom 21. Juni 20134 entnommen. Bereits begonnene Projekte haben Vorrang
+gesetz vom 21. Juni 201315 entnommen. Bereits begonnene Projekte haben Vorrang
 vor neuen Projekten.
 Art. 22
 
@@ -551,25 +631,29 @@ Strecken für die Feinerschliessung
 
 tungen erhalten, gelten Strecken:
 
-4
-5
+13
+14
+15
 
-8
+Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+Eingefügt durch Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+SR 742.140
+
+9
+
+742.120
+
+Eisenbahnen
 
 a.
 
-mit mehrheitlichen Angeboten nach Artikel 3 oder 7 Absatz 7 der Verordnung vom 11. November 20095 über die Abgeltung des regionalen Personenverkehrs;
+mit mehrheitlichen Angeboten nach Artikel 3 oder 7 Absatz 7 der Verordnung vom 11. November 200916 über die Abgeltung des regionalen Personenverkehrs;
 
 b.
 
 mit mehrheitlichen Haltestellen, die nicht weiter als 1,5 km voneinander entfernt sind und keine zusätzlichen Ortschaften erschliessen.
-
-SR 742.140
-SR 745.16
-
-Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
-
-742.120
 
 2 Ob es sich um eine Strecke für die Feinerschliessung handelt, wird bei der Ertei-
 
@@ -585,7 +669,7 @@ regionalen Personenverkehr bestellten Personen- und Zugskilometer je zur Hälfte
 2 Das BAV berechnet jährlich die Beteiligungen für das nachfolgende Beitragsjahr
 
 anhand der Plandaten der für das Vorjahr abgeschlossenen Angebotsvereinbarungen
-nach Artikel 31a PBG6. Dabei berücksichtigt es die Angebote auf Strecken und
+nach Artikel 31a PBG17. Dabei berücksichtigt es die Angebote auf Strecken und
 Streckenabschnitten, für die Infrastrukturbeiträge aus dem Bahninfrastrukturfonds
 ausgerichtet werden. Es teilt den Kantonen das Ergebnis der Berechnung für das
 nachfolgende Beitragsjahr jeweils Ende Februar mit.
@@ -615,26 +699,28 @@ Formen der Finanzierung
 
 und 58a EBG, der den effektiven Abschreibungen einschliesslich Direktabschreibungen entspricht, als Abgeltung verbucht. Die restlichen Mittel werden per
 31. Dezember in zinslose, bedingt rückzahlbare Darlehen umgewandelt.
+
+16
+17
+
+10
+
+SR 745.16
+SR 745.1
+
+Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
+
+742.120
+
 2 In den nach Artikel 51b Absatz 2 EBG und Artikel 29 des Subventionsgesetzes
-vom 5. Oktober 19907 vorgesehenen Fällen fordert das BAV die Rückzahlung der
+vom 5. Oktober 199018 vorgesehenen Fällen fordert das BAV die Rückzahlung der
 Darlehen.
 3 Das BAV entscheidet über den Verzicht auf die Rückzahlung von Darlehen oder
 deren Umwandlung in Eigenkapital nach Artikel 51b Absatz 3 EBG. Bei Beträgen
 über 10 Millionen Franken handelt es im Einvernehmen mit der Eidgenössischen
 Finanzverwaltung (EFV).
 
-6
-7
-
-SR 745.1
-SR 616.1
-
-9
-
-742.120
 Art. 26
-
-Eisenbahnen
 
 Vereinbarungen über die Zusammenarbeit zwischen
 Transportunternehmen
@@ -643,7 +729,7 @@ Transportunternehmen
 
 tung für die Benützung von Bauten, Anlagen und Einrichtungen (Art. 34 Abs. 2 und
 35 EBG), insbesondere von Landflächen und Verkaufsstellen, die Interessen der
-Besteller von Verkehrsangeboten nach Artikel 28 PBG8.
+Besteller von Verkehrsangeboten nach Artikel 28 PBG19.
 2 Sie vereinbaren insbesondere Vergütungen, die neben der Anlastung der pagatori-
 
 schen Kosten eine kalkulatorische Verzinsung vorsehen. Diese darf in der Regel
@@ -693,16 +779,22 @@ eine Bestätigung, dass die finanziellen und funktionalen Vorgaben eingehalten w
 
 3 Die Unterlagen sind in elektronischer, maschinenlesbarer Form einzureichen.
 
+18
+19
+
+SR 616.1
+SR 745.1
+
+11
+
+742.120
 Art. 28
+
+Eisenbahnen
 
 Inhalt der Leistungsvereinbarung
 
 Die Leistungsvereinbarung nach Artikel 51 EBG enthält:
-
-8
-
-10
-
 a.
 
 die Umschreibung grundlegender Annahmen;
@@ -718,12 +810,6 @@ die Umschreibung der zu erbringenden Leistungen, insbesondere der zu tätigenden
 d.
 
 die Zusicherung der Jahresbetreffnisse der Betriebsabgeltungen und Investitionsbeiträge des Bundes;
-
-SR 745.1
-
-Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
-
-742.120
 
 e.
 
@@ -768,6 +854,13 @@ Sparte Infrastruktur einsehen.
 
 Erreichung der Ziele, den Netzzustand, die Belastung und Auslastung der Infrastruktur sowie den Stand der Investitionen und des Einbezugs der Eisenbahnverkehrsunternehmen vor. Das BAV regelt die Einzelheiten der Berichterstattung.
 3 Das BAV kann die Berichte veröffentlichen.
+
+12
+
+Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
+
+742.120
+
 4 Werden die bestellten Leistungen nicht wie vereinbart erbracht, Zielvorgaben nicht
 
 erreicht oder festgelegte Fristen nicht eingehalten, so kann das BAV entsprechende
@@ -775,12 +868,6 @@ Massnahmen anordnen oder finanzielle Leistungen zurückfordern.
 5 Ist ein Projekt mit erheblichen, insbesondere geologischen Risiken verbunden, so
 
 kann das BAV eine Berichterstattung nach Artikel 37 Absatz 1 verlangen.
-
-11
-
-742.120
-
-Eisenbahnen
 
 7. Abschnitt: Finanzierung des Ausbaus
 Art. 32
@@ -842,6 +929,12 @@ Art. 34
 
 che Abweichungen von den zugrunde gelegten Annahmen oder den Zielvorgaben,
 so nehmen die Vertragsparteien Verhandlungen zur Anpassung der Umsetzungsvereinbarung auf.
+13
+
+742.120
+
+Eisenbahnen
+
 2 Geringfügige Abweichungen vom Vorgehen, von der Organisation oder den tech-
 
 nischen Regelungen der Umsetzungsvereinbarung (Art. 33 Abs. 2 Bst. d–f) können
@@ -849,13 +942,7 @@ durch das BAV mit den Infrastrukturbetreiberinnen oder den Erstellergesellschaft
 vereinbart werden.
 3 Änderungen der Umsetzungsvereinbarung sind schriftlich festzulegen.
 
-12
-
-Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
-
 Art. 35
-
-742.120
 
 Finanzierung zusätzlicher oder alternativer Massnahmen
 durch Dritte
@@ -905,6 +992,9 @@ Vorfinanzierung
 
 über die Vorfinanzierung beschlossener Massnahmen müssen
 folgenden Grundsätzen entsprechen:
+
+14
+
 a.
 
 Der Bund zahlt die vorfinanzierten Kosten zurück. Auf den vorfinanzierten
@@ -920,19 +1010,17 @@ c.
 Die vorfinanzierten Massnahmen dürfen keine anderen Erhaltungs- und
 Ausbaumassnahmen beeinträchtigen.
 
+Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
+
+742.120
+
 2 Für vorfinanzierte Massnahmen schliesst das UVEK mit den beteiligten Infrastruk-
 
 turbetreiberinnen oder Erstellergesellschaften Umsetzungsvereinbarungen ab.
 3 Hat die Bundesversammlung nur die Projektierung einer Massnahme beschlossen,
 
 so beschränkt sich die Vorfinanzierung auf die Projektierungskosten.
-
-13
-
-742.120
 Art. 37
-
-Eisenbahnen
 
 Berichterstattung und Überwachung des Ausbaus
 
@@ -952,11 +1040,10 @@ zungsvereinbarungen.
 Art. 38
 1 Für Investitionen in Seilbahnen, die von Bund und Kantonen Abgeltungen nach
 
-den Artikeln 28–31c PBG9 erhalten, können Finanzierungsvereinbarungen abgeschlossen werden. Diese sind bis zum Abschluss des Projekts gültig.
+den Artikeln 28–31c PBG20 erhalten, können Finanzierungsvereinbarungen abgeschlossen werden. Diese sind bis zum Abschluss des Projekts gültig.
 2 Als Investitionen in die Infrastruktur der Seilbahnen im Sinne von Artikel 18a
 
-Buchstabe b des Seilbahngesetzes vom 23. Juni 200610 gelten 50 Prozent der
-Gesamtinvestition. Die Investitionsbeiträge werden à fonds perdu gewährt.
+Buchstabe b des Seilbahngesetzes vom 23. Juni 200621 gelten 50 Prozent der Gesamtinvestition. Die Investitionsbeiträge werden à fonds perdu gewährt.
 
 9. Abschnitt: Schäden durch Naturereignisse
 Art. 39
@@ -974,26 +1061,24 @@ Anrechnung anderer Leistungen
 Die Beiträge, die der Bund aufgrund anderer Erlasse leistet, und die Leistungen
 öffentlicher und privater Versicherungen werden bei der Bemessung der Finanzhilfe
 berücksichtigt.
+20
+21
+
+SR 745.1
+SR 743.01
+
+15
+
+742.120
 Art. 41
+
+Eisenbahnen
 
 Verfahren
 
 1 Die Infrastrukturbetreiberinnen reichen dem BAV innert Jahresfrist nach Eintritt
 
 der Schäden ein Gesuch mit den nötigen Nachweisen ein.
-
-9
-10
-
-14
-
-SR 745.1
-SR 743.01
-
-Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
-
-742.120
-
 2 Das BAV bestimmt die Höhe der Finanzhilfe aufgrund der eingereichten Unter-
 
 lagen und den Zeitpunkt der Auszahlung aufgrund der verfügbaren Kredite.
@@ -1003,19 +1088,18 @@ wacht über die bestimmungsgemässe Verwendung des Bundesbeitrags und
 prüft und genehmigt die Abrechnungen. Es kann in dringenden Fällen Vorschüsse
 gewähren.
 
-10. Abschnitt: Forschungsaufträge
+10. Abschnitt: Forschung22
 Art. 42
-1 Über Gesuche um Finanzierung von Forschungsaufträgen entscheidet das BAV. Es
+1 Über Gesuche um Finanzierung von Forschung entscheidet das BAV. Es berück-
 
-berücksichtigt dabei den Nutzen für den Werterhalt und den effizienten und sicheren
-Betrieb der Bahninfrastruktur sowie die Abgrenzung zu anderen Förderinstrumenten.
+sichtigt dabei den Nutzen für den Werterhalt und den effizienten und sicheren Betrieb der Bahninfrastruktur sowie die Abgrenzung zu anderen Förderinstrumenten.23
 2 Die Planungs- und Projektierungsarbeiten nach den Artikeln 48a–48e EBG gelten
 
 nicht als Forschung.
 3 Die
 
 allgemeinen Fördergrundsätze nach Artikel 9 des Bundesgesetzes vom
-14. Dezember 201211 über die Förderung der Forschung und der Innovation sind
+14. Dezember 201224 über die Förderung der Forschung und der Innovation sind
 anwendbar.
 
 11. Abschnitt: Schlussbestimmungen
@@ -1023,7 +1107,7 @@ Art. 43
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 4. November 200912 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur wird aufgehoben.
+Die Verordnung vom 4. November 200925 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur wird aufgehoben.
 Art. 44
 
 Übergangsbestimmungen
@@ -1036,23 +1120,27 @@ für Eisenbahngrossprojekte gewährt werden, bleiben in Kraft und werden ab dem
 
 für 2016 vorgesehene Beitrag des Bundes und der beteiligten Kantone aus dem
 Bahninfrastrukturfonds gewährt.
-3 Ausbauprojekte aus den Leistungsvereinbarungen 2013–16, die am 31. Dezember
+22
+23
+24
+25
 
-2016 nicht fertiggestellt sind, werden im vorgesehenen Ausmass bis zu ihrem
-Abschluss weiterhin über Leistungsvereinbarungen finanziert.
+16
 
-11
-12
-
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4159).
 SR 420.1
 [AS 2009 5981, 2013 1649]
 
-15
+Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
 
 742.120
 
-Eisenbahnen
+3 Ausbauprojekte aus den Leistungsvereinbarungen 2013–16, die am 31. Dezember
 
+2016 nicht fertiggestellt sind, werden im vorgesehenen Ausmass bis zu ihrem Abschluss weiterhin über Leistungsvereinbarungen finanziert.
 4 Bei Bauten, Anlagen, Einrichtungen und Fahrzeugen von Infrastrukturbetreiberin-
 
 nen bleiben die Folgekosten von Fremdfinanzierungen, die vor dem 1. Januar 2016
@@ -1063,14 +1151,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-16
-
-Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
+17
 
 742.120
+
+Eisenbahnen
+
 Anhang
 (Art. 5 Abs. 3)
-
 Aarau
 Baden
 Basel Bad. Bf.
@@ -1107,6 +1195,8 @@ Solothurn
 St. Gallen
 Stettbach
 
+18
+
 Thalwil
 Thun
 Uster
@@ -1124,11 +1214,3 @@ Zürich Hardbrücke
 Zürich HB (Gleise 3–44)
 Zürich Oerlikon
 Zürich Stadelhofen
-
-17
-
-742.120
-
-18
-
-Eisenbahnen
