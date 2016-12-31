@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Verordnung vom 29. November 2013 zum Bundesgesetz über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20161101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20161101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 zum Bundesgesetz über die Förderung der Forschung
 und der Innovation
 (Forschungs- und Innovationsförderungsverordnung, V-FIFG)
-vom 29. November 2013 (Stand am 1. November 2016)
+vom 29. November 2013 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 4 zweiter Satz, 15 Absatz 6, 16 Absatz 6 zweiter
@@ -742,11 +742,18 @@ c.
 
 die Beteiligung des Umsetzungspartners zusammen mit einer Drittfinanzierung, die nicht aus Bundesmitteln stammt, mindestens eine hälftige Beteiligung ausmacht.
 
-2 Sie kann zur Förderung von Innovationsprojekten mit Umsetzungspartnern, die als
+2 …7
 
-kleine und mittlere Unternehmen (KMU) entweder selbst vorwiegend exportorientiert oder vorwiegend Zulieferer von exportorientierten Unternehmen sind, eine
-Beteiligung von weniger als 50 Prozent festsetzen; dabei darf eine Beteiligung von
-30 Prozent nicht unterschritten werden. Bei der Festsetzung der Beteiligung berück-
+Art. 31
+
+Beitragsreglement der KTI
+(Art. 23 Abs. 1 Bst. b FIFG)
+
+Im Beitragsreglement der KTI sind namentlich die folgenden Einzelheiten zu regeln:
+7
+
+Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft vom 1. Juli bis 31. Dez. 2016
+(AS 2016 1843).
 
 11
 
@@ -754,13 +761,6 @@ Beteiligung von weniger als 50 Prozent festsetzen; dabei darf eine Beteiligung v
 
 Förderung der Forschung und Innovation
 
-sichtigt sie den Wettbewerbsnachteil, den der betreffende Umsetzungspartner infolge der Frankenstärke erleidet.7
-Art. 31
-
-Beitragsreglement der KTI
-(Art. 23 Abs. 1 Bst. b FIFG)
-
-Im Beitragsreglement der KTI sind namentlich die folgenden Einzelheiten zu regeln:
 a.
 
 die Beteiligung der Umsetzungspartner an Innovationsprojekten;
@@ -819,17 +819,6 @@ Schweizer Beitrags für das Gesamtprojekt.
 Übrigen gelten für grenzüberschreitende Innovationsprojekte die gleichen
 Vorschriften wie für die Projekte ohne ausländische Forschungspartner.
 
-7
-
-12
-
-Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft vom 1. Juli bis 31. Dez. 2016
-(AS 2016 1843).
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
-
 4. Kapitel: Beiträge zur Abgeltung des Overhead
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 33
@@ -840,7 +829,14 @@ Beiträge für indirekte Forschungskosten (Overhead) dienen dazu, den Institutio
 die Kosten teilweise abzugelten, die ihnen durch Forschungsvorhaben entstehen, die
 der SNF, die KTI und die Bundesverwaltung im Rahmen ihrer Forschungs- und
 Innovationsförderung unterstützen.
+
+12
+
+Forschungs- und Innovationsförderungsverordnung
+
 Art. 34
+
+420.11
 
 Berichterstattung und Kontrolle
 
@@ -892,16 +888,46 @@ die Rückzahlung von Overheadbeiträgen in begründeten Fällen wie beispielswei
 
 2 Das Reglement bedarf der Genehmigung durch den Bundesrat.
 
+3. Abschnitt: Overheadbeiträge der KTI
+(Art. 24 Abs. 3 zweiter Satz FIFG)
+
+Art. 378
+
+Bemessung, Ausrichtung und Auszahlung
+
+1 Die
+
+KTI bemisst die Overheadbeiträge aufgrund der von ihr im Kalenderjahr
+bewilligten Projektbeiträge im Rahmen:
+
+8
+
+In Kraft seit 1. Jan. 2017.
+
 13
 
 420.11
 
 Förderung der Forschung und Innovation
 
-3. Abschnitt: Overheadbeiträge der KTI
-(Art. 24 Abs. 3 zweiter Satz FIFG)
+a.
 
-Art. 37 und 388
+der bewilligten Kredite; und
+
+b.
+
+des Beitragshöchstsatzes, den das Parlament im massgeblichen Finanzierungsbeschluss festgelegt hat.
+
+2 Sie legt die Beitragshöhe im Rahmen der Projektgenehmigung fest.
+3 Die Auszahlung der Overheadbeiträge erfolgt im Rahmen der Auszahlung der
+
+Beiträge für die direkten Forschungskosten.
+Art. 389
+
+Reglement
+
+Die KTI legt die Einzelheiten der Gewährung von Overheadbeiträgen in ihrem
+Beitragsreglement fest.
 
 4. Abschnitt: Overheadbeiträge in der Ressortforschung
 (Art. 16 Abs. 6 zweiter Satz FIFG)
@@ -934,15 +960,19 @@ Artikel 27 Absätze 1 und 2 FIFG knüpfen wollen.
 2 Entscheiden die Förderorgane im Sinne von Absatz 1, so gelten die folgenden
 
 Regeln:
+a.
 
-8
+9
 
 14
 
-a.
-
 Forschende, die in Ausübung ihrer mit Bundesmitteln finanzierten Tätigkeiten immaterialgüterrechtlich relevante Forschungsresultate erzeugen, haben
 die arbeitgebende Hochschulforschungsstätte zu informieren.
+In Kraft seit 1. Jan. 2017.
+
+Forschungs- und Innovationsförderungsverordnung
+
+420.11
 
 b.
 
@@ -951,14 +981,9 @@ durch vorzeitige Veröffentlichungen oder in anderer Weise zu beeinträchtigen.
 
 c.
 
-Verwertet die arbeitgebende Hochschulforschungsstätte Immaterialgüterrechte an Forschungsresultaten, so leistet sie den Forschenden eine angeNoch nicht in Kraft. Siehe Art. 64 Abs. 3 hiernach.
+Verwertet die arbeitgebende Hochschulforschungsstätte Immaterialgüterrechte an Forschungsresultaten, so leistet sie den Forschenden eine angemessene Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des
+Obligationenrechts10. Vorbehalten bleiben spezialrechtliche Bestimmungen.
 
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
-
-messene Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des
-Obligationenrechts9. Vorbehalten bleiben spezialrechtliche Bestimmungen.
 d.
 
 Trifft die arbeitgebende Hochschulforschungsstätte nach erfolgter Information durch die Forschenden innerhalb fallweise zu vereinbarender Zeit keine
@@ -988,6 +1013,8 @@ Bedingung knüpfen will, dass die Forschungs- und die Umsetzungspartner eine
 Vereinbarung über das geistige Eigentum und die Nutzungsrechte vorlegen.
 2 Eine Vereinbarung nach Absatz 1 muss Folgendes enthalten:
 
+10
+
 a.
 
 eine Regelung über die Eigentumsrechte an den Ergebnissen des unterstützten Innovationsprojekts;
@@ -1009,17 +1036,6 @@ e.
 
 Geheimhaltungspflichten und Publikationsrechte.
 
-3 Die Umsetzungspartner haben im Bereich ihrer Güter und Dienstleistungen min-
-
-destens das Recht auf die unentgeltliche, nicht-exklusive Nutzung und Verwertung
-der Ergebnisse des unterstützten Innovationsprojekts. Dieses Recht muss in der
-Vereinbarung festgelegt werden.
-4 Das Nutzungs- und Verwertungsrecht der Umsetzungspartner nach Absatz 3 kann
-
-dann exklusiv sein, wenn es sich aufgrund der Situation der Umsetzungspartner auf
-
-9
-
 SR 220
 
 15
@@ -1028,6 +1044,14 @@ SR 220
 
 Förderung der Forschung und Innovation
 
+3 Die Umsetzungspartner haben im Bereich ihrer Güter und Dienstleistungen min-
+
+destens das Recht auf die unentgeltliche, nicht-exklusive Nutzung und Verwertung
+der Ergebnisse des unterstützten Innovationsprojekts. Dieses Recht muss in der
+Vereinbarung festgelegt werden.
+4 Das Nutzungs- und Verwertungsrecht der Umsetzungspartner nach Absatz 3 kann
+
+dann exklusiv sein, wenn es sich aufgrund der Situation der Umsetzungspartner auf
 dem Markt aufdrängt. Die Vereinbarung berücksichtigt die Interessen der Forschungspartner.
 5 Bei der Festlegung einer Entschädigung für eine exklusive Nutzung und Verwer-
 
@@ -1041,7 +1065,7 @@ b.
 
 dass die Entschädigungspflicht die erfolgreiche Verwertung der Projektergebnisse nicht gefährden darf; eine allfällige Gefährdung ist von den Umsetzungspartnern darzulegen.
 
-5a. Kapitel:10
+5a. Kapitel:11
 Datenbekanntgabe durch Forschungsförderungsinstitutionen
 (Art. 9 FIFG)
 
@@ -1070,10 +1094,10 @@ die Evaluation der Verwendung von Drittmitteln.
 
 das Abrufverfahren sind keine besonders schützenswerten Personendaten
 oder Persönlichkeitsprofile im Sinne von Artikel 3 Buchstabe c beziehungsweise d
-des Bundesgesetzes vom 19. Juni 199211 über den Datenschutz zugänglich.
+des Bundesgesetzes vom 19. Juni 199212 über den Datenschutz zugänglich.
 
-10
 11
+12
 
 16
 
@@ -1096,7 +1120,7 @@ Verträge und Absichtserklärungen
 
 1 Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit im Bereich
 
-von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199712 abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
+von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199713 abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
 2 Das WBF ist im Rahmen seiner Kompetenz nach Absatz 1 befugt, Absichtserklä-
 
 rungen zur Förderung der internationalen Zusammenarbeit im Bereich von Forschung und Innovation abzuschliessen, namentlich im Rahmen der Europäischen
@@ -1123,7 +1147,7 @@ Vertretung im Ausschuss der COST
 
 Das SBFI vertritt die Schweiz im Ausschuss Hoher Beamter der COST.
 
-12
+13
 
 SR 172.010
 
@@ -1303,7 +1327,7 @@ nationaler Sicht.
 
 SBFI kann für jedes Schwerpunktland oder jede Schwerpunktregion eine
 Schweizer Hochschulforschungsstätte als Leading House bestimmen, das mit der
-Koordination und der Umsetzung des Zusammenarbeitsprogramms beauftragt werden kann. Dazu konsultiert das SBFI vorgängig die Rektorenkonferenz der schweizerischen Hochschulen.13 Ist für ein Schwerpunktland oder eine Schwerpunktregion
+Koordination und der Umsetzung des Zusammenarbeitsprogramms beauftragt werden kann. Dazu konsultiert das SBFI vorgängig die Rektorenkonferenz der schweizerischen Hochschulen.14 Ist für ein Schwerpunktland oder eine Schwerpunktregion
 kein Leading House eingesetzt, so trifft das SBFI die erforderlichen Massnahmen
 und Entscheide.
 
@@ -1329,11 +1353,11 @@ gramm mit einem Schwerpunktland oder einer Schwerpunktregion den Höchstbetrag
 für die Durchführung des Programms fest, der für die jeweilige Beitragsperiode
 zugesprochen werden kann.
 
-13
+14
 
 20
 
-In Kraft seit 1. Jan. 2015
+In Kraft seit 1. Jan. 2015.
 
 Forschungs- und Innovationsförderungsverordnung
 
@@ -1417,9 +1441,9 @@ den SWIR, und stellt die notwendige wissenschaftliche Expertise sicher.
 3 Es stellt im Weiteren sicher, dass in Fällen, wo sich ein direkter Zusammenhang
 
 mit den besonders kostenintensiven Bereichen nach dem Hochschulförderungs- und
--koordinationsgesetz vom 30. September 201114 (HFKG) ergibt, eine sachliche
+-koordinationsgesetz vom 30. September 201115 (HFKG) ergibt, eine sachliche
 Abstimmung zwischen forschungs- und innovationspolitischer Planung nach FIFG
-und hochschulpolitischer Koordination nach HFKG erfolgt.15
+und hochschulpolitischer Koordination nach HFKG erfolgt.16
 4 Der
 
 Bundesrat nimmt vom Bericht Kenntnis und beschliesst die notwendigen
@@ -1462,8 +1486,8 @@ der KTI und des ETH-Rats mit beratender Stimme teil.
 
 oder er kann eine Vertreterin oder einen Vertreter bestimmen.
 
-14
 15
+16
 
 22
 
@@ -1546,7 +1570,7 @@ Förderung der Forschung und Innovation
 Art. 61
 1 Der Schweizerische Wissenschafts- und Innovationsrat (SWIR) ist eine ständige
 
-Verwaltungskommission nach Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199816. Er ist administrativ dem
+Verwaltungskommission nach Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199817. Er ist administrativ dem
 WBF zugeordnet.
 2 Er führt eine eigene Geschäftsstelle.
 3 Die Mittel für den Betrieb des SWIR werden im Voranschlag des SBFI eingestellt.
@@ -1556,25 +1580,25 @@ Art. 62
 
 Aufhebung und Änderung anderer Erlasse
 
-1 Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 198517 wird
+1 Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 198518 wird
 
 aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…18
+…19
 Art. 63
 
 Übergangsbestimmungen
 
 1 Für die Gewährung der Overheadbeiträge der KTI sowie für die Einzelheiten der
 
-Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG19, längstens jedoch bis zum 31. Dezember 2016, Artikel 10s Absätze 6 und 7 mit Anhang
-sowie die dazugehörige Übergangsbestimmung vom 24. November 201020 der
+Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG20, längstens jedoch bis zum 31. Dezember 2016, Artikel 10s Absätze 6 und 7 mit Anhang
+sowie die dazugehörige Übergangsbestimmung vom 24. November 201021 der
 Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985.
 2 Bis zum Inkrafttreten der Kapitel 1–5 des HFKG hat Artikel 52 Absatz 2, zweiter
 
 Satz folgenden Wortlaut:
-…21
+…22
 Art. 64
 
 Inkrafttreten
@@ -1582,12 +1606,12 @@ Inkrafttreten
 1 Diese Verordnung tritt, unter Vorbehalt der Absätze 2 und 3, am 1. Januar 2014 in
 
 Kraft.
-16
 17
 18
 19
 20
 21
+22
 
 24
 
@@ -1597,25 +1621,21 @@ SR 172.010.1
 Die Änderungen können unter AS 2013 4593 konsultiert werden.
 SR 414.20
 AS 2010 5461
-Eingefügt in der genannten Bestimmung bis 31. Dez. 2014.
+Eingefügt in der genannten Bestimmung bis 31. Dez. 2014
 
 Forschungs- und Innovationsförderungsverordnung
 
 420.11
 
-2 Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG22 in Kraft.
+2 Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG23 in Kraft.
 3 Die Artikel 37 und 38 treten gleichzeitig mit den Bestimmungen über die Finanzie-
 
-rung und die Bundesbeiträge nach dem 7.23 und dem 8.24 Kapitel HFKG, spätestens
+rung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel HFKG, spätestens
 jedoch am 1. Januar 2017 in Kraft.
 
-22
 23
-24
 
-SR 414.20; in Kraft seit 1. Jan. 2015
-In Kraft am 1. Jan. 2017
-Art. 45 und 46 in Kraft seit 1. Jan. 2015, Art. 47 - 61 noch nicht in Kraft
+SR 414.20
 
 25
 
