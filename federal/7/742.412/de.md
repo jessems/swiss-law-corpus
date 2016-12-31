@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Verordnung vom 31. Oktober 2012 über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20160701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Eisenbahnen und Seilbahnen
 742.412
 
 (RSD)
-vom 31. Oktober 2012 (Stand am 1. Juli 2016)
+vom 31. Oktober 2012 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1, 20 Absatz 3 und 24 Absatz 1 des
@@ -248,17 +248,16 @@ Anhang 18
 (Art. 3 Abs. 2)
 
 Gültige Fassung des RID
-Es gelten die Vorschriften des RID9 der Ausgabe 2015.
+Es gelten die Vorschriften des RID9 der Ausgabe 2017.
 
 8
 9
 
-Fassung gemäss Ziff. I Abs. 1 der V des UVEK vom 19. Nov. 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 4349).
-Das RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen
-Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für
-Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern oder direkt bei der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF),
-www.otif.org bezogen werden.
+Fassung gemäss Ziff. I der V des UVEK vom 5. Dez. 2016, in Kraft seit
+1. Jan. 2017 (AS 2016 4915).
+Der Text des RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird in der AS nicht veröffentlicht.
+Der Text kann auf der Internetseite der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF) unter www.otif.org > Gefährliche Güter abgerufen
+werden.
 
 5
 
