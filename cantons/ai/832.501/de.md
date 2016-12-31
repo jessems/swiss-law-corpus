@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/5292/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/5294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 1
 
 832.501
@@ -37,13 +37,14 @@ Der Vollzug der Prämienverbilligung obliegt dem Gesundheits- und Sozialdepartem
 1Mit Revisionen vom 18. Februar 1997, 26. August 1997, 18. November 1997, 15. Dezember 1998,
 28. Mai 2002, 3. Dezember 2002, 16. Dezember 2003, 6. Dezember 2004, 30. August 2005,
 10. Januar 2006, 7. März 2006, 14. August 2006, 12. September 2006, 19. Dezember 2006, 6. November 2007, 18. November 2008, 3. Februar 2009, 20. Oktober 2009, 26. November 2013,
-28. Januar 2014, 16. Dezember 2014, 24. März 2015, 3. November 2015 und 1. Dezember 2015.
+28. Januar 2014, 16. Dezember 2014, 24. März 2015, 3. November 2015, 1. Dezember 2015 und
+6. Dezember 2016.
 2Ingress abgeändert durch StKB vom 30. August 2005.
 3Abgeändert durch StKB vom 30. August 2005.
 
 Organe
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 832.501
 
@@ -93,7 +94,7 @@ vom 30. August 2005. Aufgehoben (Abs. 3 erster Satz) durch StKB vom 7. März 200
 *Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 2Eingefügt durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 3
 
 832.501
@@ -149,7 +150,7 @@ Abs. 6) und abgeändert (Abs. 5) durch StKB vom 1. Dezember 2015 (Inkrafttreten:
 Berechnung im
 Allgemeinen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 832.501
 
@@ -220,7 +221,7 @@ StKB vom 20. Oktober 2009. Eingefügt (Abs. 5) durch StKB vom 28. Januar 2014 (I
 1. Januar 2014). Abgeändert durch StKB vom 16. Dezember 2014 (Inkrafttreten: 1. Januar 2015).
 Abgeändert (Abs. 6) durch StKB vom 3. November 2015 (Inkrafttreten: 1. Januar 2016).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 5
 
 832.501
@@ -274,7 +275,7 @@ vom 3. Dezember 2002. Abgeändert (Abs. 1 und 4, Marginalie) durch StKB vom 30. 
 
 Information
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 832.501
 
@@ -336,7 +337,7 @@ verlangen. Entsprechende Anträge sind schriftlich einzureichen und zu begründe
 2Abgeändert durch StKB vom 30. August 2005.
 3Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 7
 
 832.501
@@ -396,7 +397,7 @@ vom 26. November 2013 (Inkrafttreten: 1. Januar 2014).
 Ergänzendes
 Recht
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 832.501
 
@@ -410,30 +411,32 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
 1Abgeändert durch StKB vom 30. August 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 9
 
 832.501
 
 Anhang1
-Für die Prämienverbilligung im Jahre 2016 gilt:
+Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2017 gilt:
 1.
+
+Die Richtprämien betragen für das Jahr 2017:
+- für Kinder (Jahrgang 1999 und jünger) Fr. 784.–
+- für junge Erwachsene (Jahrgang 1992 bis 1998) Fr. 3‘318.–
+- für Erwachsene (Jahrgang 1991 und älter) Fr. 3‘531.–
 
 2.
 
-Die Richtprämien betragen:
-- für Kinder (Jahrgang 1998 und jünger) Fr. 711.–;
-- für junge Erwachsene (Jahrgang 1991 bis 1997) Fr. 3‘080.–;
-- für Erwachsene (Jahrgang 1990 und älter) Fr. 3‘230.–.
-Der eigene Prämienanteil der Versicherten (Selbstbehalt) beträgt:
-- 8 % bei einem massgebenden Gesamteinkommen bis und mit Fr. 40'000.–;
-- 13 % bei einem massgebenden Gesamteinkommen von Fr 80'000.– und
+Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
+- 9 % bei einem massgebenden Gesamteinkommen unter Fr. 40'000.–;
+- 14 % bei einem massgebenden Gesamteinkommen von Fr. 80'000.– und
 darüber;
 - dazwischen steigt der Selbstbehalt schrittweise um 0.125 % pro Fr. 1'000.–
-von 8 % auf 13 %.
+von 9 % auf 14 %.
 
 1Abgeändert durch StKB vom 18. Februar 1997, 18. November 1997, 15. Dezember 1998, 3. Dezember 1999, 21. November 2000, 4. Dezember 2001, 3. Dezember 2002, 16. Dezember 2003,
 6. Dezember 2004, 30. August 2005 (Einleitungssatz), 7. März 2006 und 19. Dezember 2006,
 6. November 2007, 18. November 2008, 17. November 2009, 16. November 2010, 28. Februar
 2012, 4. Dezember 2012, 26. November 2013, 28. Januar 2014, 16. Dezember 2014, 24. März 2015
-und 3. November 2015.
+und 3. November 2015. Abgeändert durch StKB vom 6. Dezember 2016 (Inkrafttreten: 1. Januar
+2017).
