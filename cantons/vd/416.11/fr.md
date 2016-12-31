@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VD"
 number: "416.11"
-title: "LOI sur l’aide aux études et à la formation professionnelle"
+title: "LOI sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2016-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fdf6e629-bfd1-4fd2-8591-d62e12711197/html"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/624f2f2c-1f48-4202-8edd-80b2c1b17f66/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23727"
 format: "portal-html"
 ---
@@ -59,7 +59,7 @@ décrète
 
 <sup>1</sup> Le département en charge de la formation (ci-après : le département) est l'autorité compétente pour l'application de la présente loi.
 
-<sup>2</sup> Le département exerce ses compétences et tâches par l'intermédiaire du service en charge de l'aide aux études et à la formation professionnelle (ci-après : le service)[^3] .
+<sup>2</sup> Le département exerce ses compétences et tâches par l'intermédiaire du service en charge de l'aide aux études et à la formation professionnelle (ci-après : le service) .
 
 ###### Art. 7 Dispositions spéciales
 
@@ -79,7 +79,7 @@ décrète
 - d. personnes titulaires d'un permis d'établissement ;
 - e. personnes titulaires d'une autorisation de séjour et domiciliées en Suisse depuis au moins 5 ans ;
 - f. personnes reconnues comme réfugiées ou apatrides par la Suisse ;
-- g. personnes admises à titre provisoire qui ne sont pas reconnues comme réfugiées et dont les parents ne bénéficient pas de prestations de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA).
+- g. personnes admises à titre provisoire qui ne sont pas reconnues comme réfugiées et dont les parents ne bénéficient pas de prestations de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^3].
 
 <sup>2</sup> Les personnes séjournant dans le Canton de Vaud à des fins exclusives de formation n'ont pas droit à une aide de l'Etat.
 
@@ -221,7 +221,7 @@ décrète
 
 <sup>1</sup> Dans le cadre de la présente loi, le revenu déterminant comprend le revenu déterminant unifié, au sens de l'article 6 LHPS[^7] , auquel est ajoutée toute prestation financière accordée par un tiers ou une institution publique ou privée.
 
-<sup>2</sup> Exceptionnellement et sur demande motivée du requérant ou de sa famille, la fortune prise en compte au sens de l'article 6, alinéa 2, lettre b, LHPS ne tient pas compte des éléments de la fortune commerciale dont le mode d'investissement ne peut supporter des prélèvements en faveur du requérant sans porter un préjudice sensible à l'activité économique concernée.
+<sup>2</sup> …
 
 <sup>3</sup> L'article 7 LHPS est également applicable à la fortune immobilière des parents de la personne en formation.
 
@@ -481,7 +481,7 @@ décrète
 
 [^1]: Accord intercantonal du 18.06.2009 sur l'harmonisation des régimes de bourses d'études (BLV 416.91)
 [^2]: Historique: Modif. 2 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^3]: Service de l'enseignement spécialisé et de l'appui à la formation
+[^3]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
 [^4]: Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11.1)
 [^5]: Historique: Modif. 3 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 18, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 39, Al. 3; entrée en vigueur au 01.03.2021)
 [^6]: Historique: Modif. 3 du 08.12.2020 (Introduction Art. 17, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 39, Al. 3; entrée en vigueur au 01.03.2021)
@@ -495,5 +495,5 @@ décrète
 [^14]: Historique: Modif. 4 du 31.03.2026 (Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 44, Al. 1, a-d; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Modification Al. 1-4; entrée en vigueur au 01.01.2027; Introduction Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
 [^15]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 [^16]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^17]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
-[^18]: Code civil suisse du 10 décembre 1907, RS 210
+[^17]: Code civil suisse du 10 décembre 1907, RS 210
+[^18]: Service de l'enseignement spécialisé et de l'appui à la formation
