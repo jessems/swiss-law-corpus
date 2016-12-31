@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.11"
 title: "Gesetz über den Spitalverbund Appenzell Ausserrhoden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/6967/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/6969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1928"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über den Spitalverbund Appenzell
 Ausserrhoden
 (Spitalverbundgesetz; SVARG)
-vom 19. September 2011 (Stand 1. Januar 2016)
+vom 19. September 2011 (Stand 1. Januar 2017)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 48 der Verfassung des Kantons Appenzell A.Rh. vom 30.
@@ -146,7 +146,7 @@ f)
 g)
 
 h)
-i)
+i) *
 j)
 k)
 
@@ -160,6 +160,7 @@ o)
 p)
 q)
 r)
+s)
 
 812.11
 
@@ -174,7 +175,7 @@ verabschiedet zuhanden des Regierungsrates Anträge für den Voranschlag und bes
 erlässt ein Finanzreglement, das namentlich die Ausgabenkompetenzen, die Grundzüge des Rechnungswesens und das interne Controlling bestimmt;
 erlässt eine Tarifordnung für ambulante und zusätzliche stationäre
 Leistungen;
-regelt die privatärztlichen Tätigkeiten und die Benützung der Einrichtungen des SVAR für diese Tätigkeiten;
+regelt die Rahmenbedingungen für die Belegärzteschaft;
 beaufsichtigt die Geschäftsleitung;
 beurteilt das Konzept für Errichtung, Erneuerung und Unterhalt der
 Bauten und technischen Einrichtungen unter Kenntnisgabe an den Regierungsrat;
@@ -189,17 +190,21 @@ einen Beauftragten für die Rechte der Patientinnen und Patienten sowie für den
 stellt den Betrieb in ausserordentlichen Lagen sicher;
 behandelt weitere grundlegende Aufgaben des SVAR;
 genehmigt das Personalleitbild sowie das Personalreglement;
+erlässt ein Reglement für die Personalkommission;
 3
 
 812.11
-s)
-
-erlässt ein Reglement für die Personalkommission.
-
-Art. 7
-1
 
 Ausserrhodische Gesetzessammlung
+
+t) *
+
+ernennt eine eigenständige Funktionsbewertungskommission und erlässt deren Reglement;
+u) * informiert die Vertretung der Angestellten frühzeitig und umfassend
+über beabsichtigte Entscheide, hört sie an und gewährt ihr sowie den
+Personalverbänden das Recht, sich vernehmen zu lassen.
+Art. 7
+1
 
 Geschäftsleitung
 a) Aufgaben
@@ -247,23 +252,23 @@ Die Personalkommission vertritt gemäss Art. 7 Abs. 4 des Personalgesetzes1) die
 
 Sie besteht aus mindestens fünf Mitgliedern, die alle zwei Jahre durch die
 Mitarbeitenden des SVAR gewählt werden. Wiederwahl ist möglich.
-Art. 10
-
-Revisionsstelle
-
-1
-
-Der Revisionsstelle obliegt die Rechnungsprüfung.
 
 1)
 
-PG (bGS 142.21)
-
 4
+
+PG (bGS 142.21)
 
 Ausserrhodische Gesetzessammlung
 
+Art. 10
+1
+
 812.11
+
+Revisionsstelle
+
+Der Revisionsstelle obliegt die Rechnungsprüfung.
 
 2
 
@@ -297,9 +302,7 @@ c)
 d)
 
 e)
-f)
-
-g)
+f) *
 
 2)
 
@@ -319,21 +322,23 @@ wählt jährlich die Revisionsstelle;
 schliesst den Rahmenvertrag des Kantons mit dem SVAR ab;
 stellt zuhanden des Kantonsrates Anträge für den Voranschlag und besondere Kredite des Kantons und bringt dem Kantonsrat den Geschäftsbericht sowie die Jahresrechnung zur Kenntnis;
 genehmigt das Finanzreglement und nimmt von der mehrjährigen Aufgaben- und Finanzplanung des SVAR Kenntnis;
-erlässt eine Verordnung über die besondere Honorierung der Ärzteschaft sowie über besondere Besoldungen von spezialisierten Angestellten;
-genehmigt Beschlüsse des Verwaltungsrates über die Verselbständigung oder die Veräusserung einzelner Betriebsbereiche oder über die
-Beteiligung an oder die Übernahme von anderen Unternehmen;
+genehmigt die vom Verwaltungsrat erlassenen Ausführungsvorschriften zum Personalgesetz und zur Besoldungsverordnung;
 
 bGS 612.0
 
 5
 
 812.11
+g)
+
 h)
 
 2
 
 Ausserrhodische Gesetzessammlung
 
+genehmigt Beschlüsse des Verwaltungsrates über die Verselbständigung oder die Veräusserung einzelner Betriebsbereiche oder über die
+Beteiligung an oder die Übernahme von anderen Unternehmen;
 schliesst für den SVAR auf Antrag des Verwaltungsrates Vereinbarungen mit anderen Kantonen über die Übernahme und Abgeltung von
 Spitalleistungen ab.
 
@@ -352,8 +357,7 @@ Es beaufsichtigt zuhanden des Regierungsrates die Aufgabenerfüllung des
 SVAR, insbesondere bezüglich Wirksamkeit, Wirtschaftlichkeit und Rechtmässigkeit der Tätigkeiten des SVAR.
 3
 
-Es genehmigt gemäss Art. 7 Abs. 4 des Personalgesetzes 1) das Reglement
-über die Personalkommission.
+…*
 
 III. Personal
 Art. 14
@@ -364,34 +368,20 @@ Massgebliches Personalrecht
 
 1
 
-Die Arbeitsverhältnisse im SVAR bestimmen sich nach dem kantonalen
-Personalrecht.
+Die Arbeitsverhältnisse im SVAR bestimmen sich nach dem Personalgesetz und der Besoldungsverordnung. Der Verwaltungsrat erlässt die Ausführungsbestimmungen dazu. *
 2
 
-Der Regierungsrat kann, unter Berücksichtigung des Personalgesetzes 2),
-für die Entschädigung von Inkonvenienzen, Überzeit und Spesen sowie für
-den Pikett-, Präsenz-, Nacht- und Wochenenddienst und weitere ausserordentliche Arbeitszeiten auf Antrag des Verwaltungsrates besondere Bestimmungen erlassen, soweit diese aus medizinischen oder betrieblichen Gründen notwendig sind.
-Art. 15
+Für die Besoldung der Ärzteschaft, der Geschäftsleitung und spezialisierter
+Angestellter kann der Verwaltungsrat eine von der Besoldungsverordnung
+abweichende Entlöhnung festlegen. *
+3
 
-Besondere Verträge
-
-1
-
-Der Verwaltungsrat kann mit Ärztinnen und Ärzten und anderen spezialisierten Angestellten besondere Verträge abschliessen, namentlich wenn auf
-dem Arbeitsmarkt zu den Bedingungen des kantonalen Personalrechts keine
-entsprechenden Mitarbeitenden gefunden werden können.
-2
-
-Der Regierungsrat erlässt durch Verordnung nähere Bestimmungen.
-
-1)
-
-PG (bGS 142.21)
-PG (bGS 142.21)
-
-2)
+Der Verwaltungsrat regelt die personalrechtlichen Zuständigkeiten und Aufgaben. *
+Art. 15 *
 
 6
+
+…
 
 Ausserrhodische Gesetzessammlung
 
@@ -403,7 +393,7 @@ Berufliche Vorsorge
 
 1
 
-Die Angestellten des SVAR sind bei der Pensionskasse von Appenzell Ausserrhoden gemäss dem Pensionskassenrecht2) versichert.
+Die Angestellten des SVAR sind bei der Pensionskasse von Appenzell Ausserrhoden gemäss dem Pensionskassenrecht1) versichert.
 
 IV. Patientinnen und Patienten
 Art. 17
@@ -433,7 +423,7 @@ e)
 f)
 g)
 
-2)
+1)
 
 das Leistungsangebot in Medizin und Pflege;
 die Entwicklung von Standards und Qualität der Leistungen in Medizin
@@ -788,24 +778,69 @@ Ausserrhodische Gesetzessammlung
 Beschluss
 11.05.2015
 11.05.2015
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
 
 14
 
 Inkrafttreten
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 13
 Art. 13 Abs. 1
+Art. 6 Abs. 1, i)
+Art. 6 Abs. 1, t)
+Art. 6 Abs. 1, u)
+Art. 12 Abs. 1, f)
+Art. 13 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15
 
 Änderung
 Titel geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
 
 Ausserrhodische Gesetzessammlung
 
@@ -813,23 +848,68 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 6 Abs. 1, i)
+Art. 6 Abs. 1, t)
+Art. 6 Abs. 1, u)
+Art. 12 Abs. 1, f)
 Art. 13
 Art. 13 Abs. 1
+Art. 13 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15
 
 Beschluss
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
 11.05.2015
 11.05.2015
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
 
 Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
+geändert
+eingefügt
+eingefügt
+geändert
 Titel geändert
 geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
 
 Lf. Nr. / Abl.
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
+1317 / 2016, S. 1304
 
 15
