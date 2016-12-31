@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49386/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/49387/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
 
 210.100
 
-Legge d'introduzione al Codice civile svizzero 1)
-del 12 giugno 1994 (stato 1 gennaio 2016)
+Legge d'introduzione al Codice civile svizzero 1) * (LICC)
+del 12 giugno 1994 (stato 1 gennaio 2017)
 
 accettata dal Popolo il 12 giugno 19942)
 
@@ -136,9 +136,8 @@ La sovrastanza comunale o l'ufficio da essa designato riceve le notifiche relati
 decessi di persone nel loro luogo di domicilio e le comunica immediatamente al
 competente ufficio di stato civile. *
 7
-La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo di domicilio di una persona, porta il tribunale distrettuale e l'Amministrazione cantonale delle
-imposte immediatamente a conoscenza dei decessi a essa comunicati. Testamenti e
-contratti successori conservati presso il comune vanno inoltrati al tribunale distrettuale.1) *
+La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo di domicilio di una persona, porta l'Amministrazione cantonale delle imposte immediatamente
+a conoscenza dei decessi ad essa comunicati. Testamenti e contratti successori conservati presso il comune vanno inoltrati al tribunale regionale. 1) *
 Art. 15
 3. Il Governo
 1
@@ -190,7 +189,8 @@ La procedura si conforma alle disposizioni della legge sulla giustizia amministr
 3
 Le decisioni del Governo, dei dipartimenti cantonali e delle altre autorità cantonali
 in materia di diritto civile possono essere impugnate con appello conformemente al
-Codice di procedura civile 3)dinanzi al Tribunale cantonale, se secondo il diritto superiore è necessario un giudizio di ultima istanza da parte di un tribunale cantonale *
+Codice di procedura civile3) dinanzi al Tribunale cantonale, se secondo il diritto superiore è necessario un giudizio di ultima istanza da parte di un tribunale cantonale
+superiore. *
 
 1.2. PUBBLICAZIONI *
 1.2.1. L'atto pubblico
@@ -223,8 +223,6 @@ Art. 558, comunicazione ai beneficiati della disposizione pubblica di ignota
 dimora;
 4.
 Art. 582, grida per inventario pubblico;
-5.
-Art. 595, grida per liquidazione d'ufficio;
 3)
 4)
 
@@ -234,9 +232,11 @@ RS 272
 RS 210
 
 210.100
+5.
 6.
 7.
 
+Art. 595, grida per liquidazione d'ufficio;
 Art. 662, avviso in caso di prescrizione acquisitiva straordinaria;
 Art. 43 Titolo finale, diffida pubblica per la notifica e l'iscrizione di diritti rea li.
 
@@ -1114,26 +1114,25 @@ lo richiedono.
 Art. 72 *
 4. Apertura
 1
-Chi è a conoscenza di un testamento o di un contratto successorio, è tenuto a inol trare lo stesso al competente presidente del tribunale distrettuale per l'apertura, non
-appena è venuto a conoscenza del decesso del testatore.
+Chi è a conoscenza di un testamento o di un contratto successorio, è tenuto a inol trare lo stesso al competente giudice unico presso il tribunale regionale per l'apertu ra, non appena è venuto a conoscenza del decesso del testatore. *
 
 21
 
 210.100
 2
 
-Se il testatore è deceduto, gli eredi conosciuti devono essere convocati dinanzi
-all'ufficio distrettuale per l'apertura del testamento o del contratto successorio.
-L'apertura deve essere annotata nel registro.
+Se il testatore è deceduto, gli eredi conosciuti devono essere convocati dinanzi al
+tribunale regionale per l'apertura del testamento o del contratto successorio. L'aper tura deve essere annotata nel registro. *
 Art. 73
 
 III. Competenza per territorio per la presa in consegna di disposizioni orali
 1
 I testimoni possono deporre o far mettere a verbale le disposizioni testamentarie
-orali dinanzi a ogni presidente di tribunale distrettuale giusta gli articoli 506 e 507. *
+orali dinanzi a ogni giudice unico presso il tribunale regionale giusta gli articoli 506
+e 507. *
 2
 Quest'ultimo deve consegnare alla competente istanza del comune di domicilio del
-testatore l'atto redatto dai testimoni o, in caso di dichiarazione orale, il relativo ver bale per la custodia o l'apertura.
+testatore l'atto redatto dai testimoni o, in caso di dichiarazione orale, il relativo ver bale per la custodia o l'apertura. *
 
 2.3.2. Della devoluzione dell'eredità
 Art. 74
@@ -1153,14 +1152,14 @@ se gli eredi chiedono l'inventario pubblico;
 se un erede chiede esplicitamente l'apposizione dei sigilli all'eredità.
 2
 Nei casi elencati nel capoverso 1 cifre 1 e 2 del presente articolo gli eredi, i coinquilini del testatore e la sovrastanza del suo comune di domicilio sono tenuti a darne
-immediato avviso al presidente del tribunale distrettuale. *
+immediato avviso al giudice unico presso il tribunale regionale. *
 3
-L'apposizione dei sigilli viene eseguita dal presidente del tribunale distrettuale o da
-un altro dipendente del tribunale distrettuale. *
+L'apposizione dei sigilli viene eseguita dal giudice unico presso il del tribunale re gionale o da un altro dipendente del tribunale regionale. *
 Art. 75
 2. Inventario assicurativo
 1
-L'inventario assicurativo (art. 553) viene compilato dal presidente del tribunale distrettuale, da un attuario del tribunale distrettuale o da un notaio designato dal presidente del tribunale distrettuale. *
+L'inventario assicurativo (art. 553) viene compilato dal giudice unico presso il tribunale regionale, da un attuario del tribunale regionale o da un notaio designato dal
+giudice unico presso il tribunale regionale. *
 2
 L'inventario dovrà contenere un elenco possibilmente completo dei beni patrimoniali e dei debiti del testatore nonché i libri e gli atti che possono informare sull'ere dità.
 3
@@ -1177,17 +1176,16 @@ Art. 76
 II Inventario pubblico
 1. Nomina e compito dell'amministratore dell'eredità
 1
-Il presidente del tribunale distrettuale nomina un amministratore dell'eredità con i
-diritti e i doveri di un curatore (art. 408 cpv. 1 e 2). *
+Il giudice unico presso il tribunale regionale nomina un amministratore dell'eredità
+con i diritti e i doveri di un curatore (art. 408 cpv. 1 e 2). *
 2
 L'amministratore dell'eredità deve gestire l'eredità fino al momento della consegna
 della dichiarazione di cui all'art. 588.
 Art. 77
 2. Allestimento dell'inventario
 1
-Il notaio incaricato dal presidente del tribunale distrettuale toglie i sigilli all'eredità
-e compila con la maggior sollecitudine possibile l'inventario, facendosi assistere
-dall'amministratore dell'eredità. *
+Il notaio incaricato dal giudice unico presso il tribunale regionale toglie i sigilli
+all'eredità e compila con la maggior sollecitudine possibile l'inventario, facendosi assistere dall'amministratore dell'eredità. *
 2
 I fondi possono essere stimati dalle commissioni ufficiali di stima, altri beni patrimoniali per quanto necessario da periti.
 3
@@ -1209,14 +1207,14 @@ Art. 79
 L'amministratore dell'eredità deve provvedere affinché l’azienda del testatore venga continuata nell'interesse degli eredi e dei creditori, se l'interruzione dell'esercizio
 dell'azienda potrebbe danneggiare l'eredità.
 2
-Se il presidente del tribunale distrettuale autorizza la continuazione dell'azienda del
-testatore da parte di un coerede, egli prenderà pure una decisione su eventuali istanze di garanzia dei coeredi. *
+Se il giudice unico presso il tribunale regionale autorizza la continuazione
+dell'azienda del testatore da parte di un coerede, egli prenderà pure una decisione su
+eventuali istanze di garanzia dei coeredi. *
 Art. 80
 5. Grida
 1
-La grida (art. 582) deve essere pubblicata dal presidente del tribunale distrettuale
-due volte sul Foglio Ufficiale Cantonale, nell'ultimo domicilio del testatore e, se del
-caso, su altri organi di pubblicazione. *
+La grida (art. 582) deve essere pubblicata dal giudice unico presso il tribunale regionale due volte sul Foglio Ufficiale Cantonale, nell'ultimo domicilio del testatore
+e, se del caso, su altri organi di pubblicazione. *
 2
 Il termine per l'inoltro delle pretese deve essere fissato per lo meno in un mese, a
 contare dal giorno della prima pubblicazione sul Foglio Ufficiale Cantonale. Nella
@@ -1232,10 +1230,11 @@ dell'avvenuta notifica.
 Art. 81 *
 6. Chiusura dell'inventario e termine per la dichiarazione degli eredi
 1
-Il presidente del tribunale distrettuale constata la chiusura dell'inventario notificando il relativo decreto agli eredi per iscritto. Con questa comunicazione inizia il ter mine per la dichiarazione ai sensi dell'articolo 588.
+Il giudice unico presso il tribunale regionale constata la chiusura dell'inventario notificando il relativo decreto agli eredi per iscritto. Con questa comunicazione inizia il
+termine per la dichiarazione ai sensi dell'articolo 588. *
 2
 I creditori morosi non possono beneficiare della proroga dei termini concessa dal
-presidente del tribunale distrettuale ai sensi dell'articolo 587.
+giudice unico presso il tribunale regionale ai sensi dell'articolo 587. *
 Art. 82
 III. Tariffa
 1
@@ -1243,17 +1242,18 @@ Il Governo fissa in un'ordinanza1) le tasse per la collaborazione d'ufficio in q
 Art. 83 *
 IV. Amministratori d'eredità ed esecutori testamentari
 1
-Gli amministratori d'eredità ed esecutori testamentari sottostanno alla vigilanza del
-presidente del tribunale distrettuale.
+Gli amministratori dell'eredità ed esecutori testamentari sottostanno alla vigilanza
+del giudice unico presso il tribunale regionale. *
 2
-L'amministratore dell'eredità è tenuto a comunicare al presidente del tribunale distrettuale la conclusione della sua attività.
+L'amministratore dell'eredità è tenuto a comunicare al giudice unico presso il tribunale regionale la conclusione della sua attività. *
 
 2.3.3. Divisione dell'eredità
 Art. 84
 I. Valore di attribuzione dei fondi
 1
 Se gli eredi non riescono a trovare un'intesa sul valore di attribuzione dei fondi ai
-sensi dell'articolo 618, il presidente del tribunale distrettuale è competente per la nomina dei periti; di regola egli incarica la commissione ufficiale di stima.
+sensi dell'articolo 618, il giudice unico presso il tribunale regionale è competente per
+la nomina dei periti; di regola egli incarica la commissione ufficiale di stima. *
 2
 L'impugnazione si conforma al Codice di procedura civile. *
 Art. 85
@@ -1561,12 +1561,10 @@ II. Procedura di terminazione di diritto privato
 1
 Ogni proprietario di fondi è tenuto a prestarsi, su richiesta del vicino, all'accerta mento dei rispettivi confini o a porre i termini (art. 669).
 2
-Ogni proprietario di fondi può richiedere l'intervento del presidente del tribunale
-distrettuale per l'accertamento di termini e linee di confine esistenti, come pure per
-una nuova demarcazione. Il presidente del tribunale distrettuale deve invitare tutti i
-vicini confinanti interessati e all'occorrenza un geometra alla seduta di sopralluogo.
-Egli deve redigere un verbale e fissarvi in modo particolare il risultato della trattati va. Il verbale deve essere sottoscritto da lui e dai partecipanti alle trattative. L'accer tamento dei confini stabiliti in tal modo è vincolante per tutti gli interessati debita mente citati, riservata la comprova della sua inesattezza anche per coloro che non
-hanno ottemperato alla citazione senza motivo sufficiente. *
+Ogni proprietario di fondi può richiedere l'intervento del giudice unico presso il tribunale regionale per l'accertamento di termini e linee di confine esistenti, come pure
+per una nuova demarcazione. Il giudice unico presso il tribunale regionale deve invi tare tutti i vicini confinanti interessati e all'occorrenza un geometra alla seduta di so pralluogo. Egli deve redigere un verbale e fissarvi in modo particolare il risultato
+della trattativa. Il verbale deve essere sottoscritto da lui e dai partecipanti alle tratta tive. L'accertamento dei confini stabiliti in tal modo è vincolante per tutti gli interessati debitamente citati, riservata la comprova della sua inesattezza anche per coloro
+che non hanno ottemperato alla citazione senza motivo sufficiente. *
 
 30
 
@@ -2154,13 +2152,15 @@ Art. 151
 2. Separazione dei beni su istanza dei creditori
 1
 I nuovi creditori di un coniuge che, dopo l'entrata in vigore il 5 ottobre 1984 del
-nuovo diritto matrimoniale, vive sotto il regime del l'unione dei beni, possono chiedere al presidente del tribunale distrettuale che venga disposta la separazione dei
-beni, se hanno subito perdite causa l'esecuzione per pignoramento nei confronti del
-coniuge (art. 115 e 149 LFEF).
+nuovo diritto matrimoniale, vive sotto il regime dell'unione dei beni, possono chiedere al giudice unico presso il tribunale regionale che venga disposta la separazione
+dei beni, se hanno subito perdite causa l'esecuzione per pignoramento nei confronti
+del coniuge (art. 115 e 149 LFEF). *
 Art. 152
 3. Garanzia dei beni apportati dalla moglie in caso di unione dei beni
 1
-La moglie che dopo l'entrata in vigore il 5 ottobre 1984 del nuovo diritto matrimoniale vive sotto il regime dell'unione dei beni, può chiedere al presidente del tribuna le distrettuale di disporre la garanzia dei beni da essa apportati nel caso in cui il marito rifiuti la stessa.
+La moglie che dopo l'entrata in vigore il 5 ottobre 1984 del nuovo diritto matrimoniale vive sotto il regime dell'unione dei beni, può chiedere al giudice unico presso il
+tribunale regionale di disporre la garanzia dei beni da essa apportati nel caso in cui il
+marito rifiuti la stessa. *
 2
 Fanno stato le disposizioni sulla procedura per la tutela del matrimonio.
 42
@@ -2173,13 +2173,11 @@ Art. 153
 Se un coniuge superstite dopo l'entrata in vigore il 5 ottobre 1984 del nuovo diritto
 matrimoniale vive con figli comuni in regime di comunione continuata dei beni, i
 creditori che hanno subito perdite causa l'esecuzione per pignoramento nei confronti
-del coniuge o di uno dei figli, possono chiedere al presidente del tribunale distrettuale la revoca della comunione dei beni. Se tale revoca viene pretesa dai creditori di un
-figlio, gli altri interessati possono chiedere che detto figlio si ritiri dalla comunione
-dei beni.
+del coniuge o di uno dei figli, possono chiedere al giudice unico presso il tribunale
+regionale la revoca della comunione dei beni. Se tale revoca viene pretesa dai creditori di un figlio, gli altri interessati possono chiedere che detto figlio si ritiri dalla comunione dei beni. *
 Art. 153a * II. Uffici dei curatori professionali
 1
-Gli uffici dei curatori professionali possono continuare a essere gestiti dall'ente responsabile precedente o da una corporazione regionale per al massimo due anni
-dopo l'entrata in vigore della suddivisione del Cantone in regioni.
+Gli uffici dei curatori professionali possono continuare a essere gestiti da una corporazione regionale per al massimo due anni dopo l'entrata in vigore della suddivi sione del Cantone in regioni. *
 
 3.1.3. Dei diritti reali
 Art. 154
@@ -2885,6 +2883,30 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
+20.10.2015
 
 48
 
@@ -2903,6 +2925,30 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 Art. 147d
@@ -2919,12 +2965,60 @@ Art. 38 cpv. 1, c)
 Art. 38 cpv. 1, d)
 Art. 38 cpv. 1, e)
 Art. 51 cpv. 1, b)
+titolo dell'atto normativo
+Art. 14 cpv. 7
+Art. 16 cpv. 3
+Art. 72 cpv. 1
+Art. 72 cpv. 2
+Art. 73 cpv. 1
+Art. 73 cpv. 2
+Art. 74 cpv. 2
+Art. 74 cpv. 3
+Art. 75 cpv. 1
+Art. 76 cpv. 1
+Art. 77 cpv. 1
+Art. 79 cpv. 2
+Art. 80 cpv. 1
+Art. 81 cpv. 1
+Art. 81 cpv. 2
+Art. 83 cpv. 1
+Art. 83 cpv. 2
+Art. 84 cpv. 1
+Art. 109 cpv. 2
+Art. 151 cpv. 1
+Art. 152 cpv. 1
+Art. 153 cpv. 1
+Art. 153a cpv. 1
 
 Cambiamento
 introduzione
 revisione totale
 revisione totale
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -2947,12 +3041,37 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
 210.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+titolo dell'atto normativo
 Titolo 1.1.1.
 Art. 2
 Art. 3
@@ -2975,6 +3094,7 @@ Art. 14 cpv. 5
 Art. 14 cpv. 6
 Art. 14 cpv. 7
 Art. 14 cpv. 7
+Art. 14 cpv. 7
 Art. 15 cpv. 1, 3.
 Art. 15 cpv. 1, 4.
 Art. 15 cpv. 2
@@ -2982,6 +3102,7 @@ Art. 15 cpv. 3
 Art. 15a
 Art. 16 cpv. 1
 Art. 16 cpv. 2
+Art. 16 cpv. 3
 Art. 16 cpv. 3
 Titolo 1.2.
 Art. 17
@@ -3010,12 +3131,10 @@ Art. 23
 Art. 24 cpv. 3
 Art. 25
 Art. 25a
-Art. 25a
-Art. 25a cpv. 1
-Art. 25a cpv. 2
 
 Decisione
 12.06.1994
+20.10.2015
 16.06.2010
 16.06.2010
 16.06.2010
@@ -3038,6 +3157,7 @@ Decisione
 20.10.2004
 20.10.2004
 16.06.2010
+20.10.2015
 06.12.2006
 06.12.2006
 16.06.2010
@@ -3046,6 +3166,7 @@ Decisione
 31.08.2006
 31.08.2006
 16.06.2010
+20.10.2015
 18.10.2004
 18.10.2004
 20.10.2004
@@ -3073,12 +3194,10 @@ Decisione
 22.10.2007
 22.10.2007
 25.06.1995
-31.08.2006
-22.10.2007
-16.06.2010
 
 Entrata in vigore
 01.10.1994
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3101,6 +3220,7 @@ Entrata in vigore
 01.01.2005
 01.01.2005
 01.01.2011
+01.01.2017
 01.04.2007
 01.04.2007
 01.01.2011
@@ -3109,6 +3229,7 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2017
 01.05.2005
 01.05.2005
 01.01.2005
@@ -3136,13 +3257,11 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 25.06.1995
-01.07.2007
-01.01.2008
-01.01.2011
 
 Cambiamento
 prima versione
 modifica
+modifica
 revisione totale
 abrogazione
 abrogazione
@@ -3168,9 +3287,11 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 modifica
 abrogazione
+modifica
 modifica
 modifica
 abrogazione
@@ -3199,11 +3320,9 @@ abrogazione
 modifica
 abrogazione
 introduzione
-modifica titolo
-modifica
-modifica
 
 Rimando AGS
+2016-001
 2010, 2483
 2010, 2483
 2010, 2483
@@ -3220,6 +3339,7 @@ Rimando AGS
 2006, 4885
 2010, 2483
 2010, 2483
+2016-001
 2006, 4885
 2006, 4885
 2010, 2483
@@ -3227,6 +3347,7 @@ Rimando AGS
 2006, 3311
 2006, 3311
 2010, 2483
+2016-001
 2006, 3311
 2015-005
 2006, 3311
@@ -3234,12 +3355,15 @@ Rimando AGS
 2015-005
 2015-005
 01.01.2011
-2010, 2483
+-
 
 49
 
 210.100
 Elemento
+Art. 25a
+Art. 25a cpv. 1
+Art. 25a cpv. 2
 Art. 32 cpv. 3
 Art. 32 cpv. 5
 Titolo 2.2.
@@ -3252,16 +3376,32 @@ Art. 51 cpv. 1, b)
 Art. 69
 Art. 70 cpv. 1
 Art. 72
+Art. 72 cpv. 1
+Art. 72 cpv. 2
 Art. 73 cpv. 1
+Art. 73 cpv. 1
+Art. 73 cpv. 2
+Art. 74 cpv. 2
 Art. 74 cpv. 2
 Art. 74 cpv. 3
+Art. 74 cpv. 3
+Art. 75 cpv. 1
 Art. 75 cpv. 1
 Art. 76 cpv. 1
+Art. 76 cpv. 1
+Art. 77 cpv. 1
 Art. 77 cpv. 1
 Art. 79 cpv. 2
+Art. 79 cpv. 2
+Art. 80 cpv. 1
 Art. 80 cpv. 1
 Art. 81
+Art. 81 cpv. 1
+Art. 81 cpv. 2
 Art. 83
+Art. 83 cpv. 1
+Art. 83 cpv. 2
+Art. 84 cpv. 1
 Art. 84 cpv. 2
 Art. 89
 Art. 90
@@ -3273,6 +3413,7 @@ Art. 95
 Art. 100 cpv. 1
 Art. 101 cpv. 1
 Art. 101 cpv. 2
+Art. 109 cpv. 2
 Art. 109 cpv. 2
 Art. 109 cpv. 3
 Art. 111
@@ -3286,6 +3427,259 @@ Art. 131 cpv. 1, 2.
 Art. 131 cpv. 2, 1.
 Art. 131 cpv. 2, 2.
 Art. 132 cpv. 1
+
+50
+
+Decisione
+31.08.2006
+22.10.2007
+16.06.2010
+31.08.2006
+31.08.2006
+07.12.2011
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+16.06.2010
+16.06.2010
+16.06.2010
+20.10.2015
+20.10.2015
+16.06.2010
+20.10.2015
+20.10.2015
+16.06.2010
+20.10.2015
+16.06.2010
+20.10.2015
+16.06.2010
+20.10.2015
+07.12.2011
+20.10.2015
+16.06.2010
+20.10.2015
+16.06.2010
+20.10.2015
+16.06.2010
+20.10.2015
+16.06.2010
+20.10.2015
+20.10.2015
+16.06.2010
+20.10.2015
+20.10.2015
+20.10.2015
+16.06.2010
+06.12.2004
+06.12.2004
+06.12.2004
+06.12.2004
+06.12.2004
+06.12.2004
+06.12.2004
+06.12.2004
+06.12.2004
+06.12.2004
+16.06.2010
+20.10.2015
+16.06.2010
+19.10.2010
+19.10.2010
+19.10.2010
+19.10.2010
+19.10.2010
+31.08.2006
+10.03.1996
+06.12.2004
+26.11.2000
+06.12.2004
+15.06.2010
+
+Entrata in vigore
+01.07.2007
+01.01.2008
+01.01.2011
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2017
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2013
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2017
+01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2011
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.01.2011
+01.01.2017
+01.01.2011
+01.05.2011
+01.05.2011
+01.05.2011
+01.05.2011
+01.05.2011
+01.01.2007
+01.01.1997
+01.11.2005
+01.01.2001
+01.11.2005
+01.01.2011
+
+Cambiamento
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+revisione totale
+modifica
+revisione totale
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+revisione totale
+modifica
+modifica
+revisione totale
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica titolo
+abrogazione
+abrogazione
+abrogazione
+revisione totale
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+
+Rimando AGS
+2010, 2483
+2006, 3311
+2006, 3311
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2010, 2483
+2010, 2483
+2010, 2483
+2016-001
+2016-001
+2010, 2483
+2016-001
+2016-001
+2010, 2483
+2016-001
+2010, 2483
+2016-001
+2016-001
+2016-001
+2010, 2483
+2016-001
+2010, 2483
+2016-001
+2010, 2483
+2016-001
+2010, 2483
+2016-001
+2016-001
+2010, 2483
+2016-001
+2016-001
+2016-001
+2010, 2483
+2010, 2483
+2016-001
+2010, 2483
+2006, 3311
+-
+
+210.100
+Elemento
 Art. 135
 Art. 137
 Art. 138
@@ -3306,243 +3700,6 @@ Art. 146
 Art. 146a
 Art. 146b
 Art. 146c
-
-50
-
-Decisione
-31.08.2006
-31.08.2006
-07.12.2011
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-07.12.2011
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-06.12.2004
-06.12.2004
-06.12.2004
-06.12.2004
-06.12.2004
-06.12.2004
-06.12.2004
-06.12.2004
-06.12.2004
-06.12.2004
-16.06.2010
-16.06.2010
-19.10.2010
-19.10.2010
-19.10.2010
-19.10.2010
-19.10.2010
-31.08.2006
-10.03.1996
-06.12.2004
-26.11.2000
-06.12.2004
-15.06.2010
-26.11.2000
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-16.06.2010
-16.06.2010
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-
-Entrata in vigore
-01.01.2007
-01.01.2007
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.11.2005
-01.11.2005
-01.11.2005
-01.11.2005
-01.11.2005
-01.11.2005
-01.11.2005
-01.11.2005
-01.11.2005
-01.11.2005
-01.01.2011
-01.01.2011
-01.05.2011
-01.05.2011
-01.05.2011
-01.05.2011
-01.05.2011
-01.01.2007
-01.01.1997
-01.11.2005
-01.01.2001
-01.11.2005
-01.01.2011
-01.01.2001
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Cambiamento
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-revisione totale
-modifica
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-revisione totale
-revisione totale
-modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica
-abrogazione
-abrogazione
-modifica
-modifica
-modifica titolo
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-revisione totale
-revisione totale
-revisione totale
-abrogazione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-abrogazione
-abrogazione
-revisione totale
-revisione totale
-introduzione
-introduzione
-introduzione
-revisione totale
-introduzione
-introduzione
-introduzione
-
-Rimando AGS
-2006, 3311
-2006, 3311
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2010, 2483
-2006, 3311
-2010, 2483
-2010, 2483
--
-
-210.100
-Elemento
 Art. 146d
 Art. 146e
 Art. 147
@@ -3551,7 +3708,11 @@ Art. 147b
 Art. 147c
 Art. 147d
 Art. 148
+Art. 151 cpv. 1
+Art. 152 cpv. 1
+Art. 153 cpv. 1
 Art. 153a
+Art. 153a cpv. 1
 Art. 155
 Art. 156
 Titolo 3.1.5.
@@ -3559,6 +3720,7 @@ Art. 160a
 Art. 163
 
 Decisione
+26.11.2000
 11.06.2014
 11.06.2014
 11.06.2014
@@ -3567,7 +3729,30 @@ Decisione
 11.06.2014
 11.06.2014
 11.06.2014
+16.06.2010
+16.06.2010
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+20.10.2015
+20.10.2015
+20.10.2015
 07.12.2011
+20.10.2015
 11.06.2014
 11.06.2014
 16.06.2010
@@ -3575,6 +3760,7 @@ Decisione
 07.12.2011
 
 Entrata in vigore
+01.01.2001
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3583,7 +3769,30 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2011
+01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2015
 01.01.2015
 01.01.2011
@@ -3591,6 +3800,26 @@ Entrata in vigore
 01.01.2013
 
 Cambiamento
+abrogazione
+revisione totale
+revisione totale
+revisione totale
+abrogazione
+revisione totale
+revisione totale
+revisione totale
+revisione totale
+abrogazione
+abrogazione
+revisione totale
+revisione totale
+introduzione
+introduzione
+introduzione
+revisione totale
+introduzione
+introduzione
+introduzione
 introduzione
 introduzione
 revisione totale
@@ -3599,7 +3828,11 @@ introduzione
 introduzione
 introduzione
 revisione totale
+modifica
+modifica
+modifica
 introduzione
+modifica
 revisione totale
 abrogazione
 introduzione
@@ -3607,6 +3840,12 @@ introduzione
 revisione totale
 
 Rimando AGS
+2010, 2483
+2010, 2483
+2016-001
+2016-001
+2016-001
+2016-001
 2010, 2483
 2010, 2483
 -
