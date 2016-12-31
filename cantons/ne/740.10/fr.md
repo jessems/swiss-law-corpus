@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.10"
 title: "Règlement d'exécution de la loi cantonale sur l'énergie"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59647/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/59648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11290"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution de la loi cantonale sur l'énergie (RELCEn)
 
 Etat au
 er
-1 août 2013
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEn), du 26 juin 1998 1), et son ordonnance
@@ -342,6 +342,7 @@ thermique en hiver 2
 Pour la justification d’une isolation thermique suffisante, deux procédures sont
 définies dans la norme SIA 380/1 «L’énergie thermique dans le bâtiment».
 Elles doivent être appliquées avec les restrictions suivantes:
+
 1. Respect des performances ponctuelles pour l’isolation thermique de chaque
 élément de l’enveloppe du bâtiment:
 a) pour les bâtiments à construire et pour les nouveaux éléments de
@@ -1546,8 +1547,10 @@ Principes
 
 Art. 4356) 1Le département peut exiger de chaque consommateur final,
 localisé sur un site, qui a une consommation annuelle de chaleur supérieure à
-5 GWh ou une consommation annuelle d'électricité supérieure à 0,5 GWh (ciaprès: gros consommateur), qu'il l'analyse et qu'il prenne des mesures
-raisonnables visant à l'optimiser.
+5 GWh ou une consommation annuelle d'électricité supérieure à 0,5 GWh
+(désigné ci-après gros consommateur), qu'il fasse procéder à une analyse de
+la consommation énergétique (ACE) du site et qu'il prenne des mesures
+raisonnables visant à optimiser cette consommation.
 2
 
 Sur demande du service, les entreprises d’approvisionnement en énergie de
@@ -1560,18 +1563,16 @@ d’une analyse de la consommation sont considérées comme raisonnables si
 elles correspondent à l’état de la technique, qu’elles s’avèrent rentables sur la
 durée d’utilisation de l’investissement et qu’elles n’entraînent pas
 d’inconvénients majeurs au niveau de l’exploitation.
-Travail par
-objectifs
+4
 
-Art. 4457) 1L'article précédent ne s'applique pas aux gros consommateurs qui
-s'engagent, de façon individuelle ou au sein d'un groupe, à atteindre un objectif
-d'évolution de leur consommation spécifique fixé par le Conseil d'Etat.
-2
-
-Dans ce cas, le département passe avec les gros consommateurs des
-conventions individuelles ou collectives dans lesquelles sont fixés des objectifs
-de consommation à moyen et long termes. A cet effet, on prendra en compte
-l’efficacité avec laquelle l’énergie est utilisée au moment de la fixation des
+L’analyse de la consommation énergétique (ACE) doit être effectuée
+cumulativement:
+a) par un spécialiste externe à l’entreprise du gros consommateur, issu d’un
+bureau d’ingénieurs actif dans le domaine de l’énergie et indépendant de
+l’entreprise;
+b) en se conformant à l’édition en vigueur du «Guide pour l’analyse de la
+consommation énergétique» édité par la Conférence des directeurs
+cantonaux de l’énergie (EnDK);
 55)
 
 er
@@ -1583,20 +1584,29 @@ er
 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
 56)
 er
-Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-57)
+Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 21
 er
-Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 17
-mars 2010 (FO 2010 N° 11)
+septembre 2016 (FO 2016 N° 38) avec effet au 1 janvier 2017
 
 19
 
 740.10
-objectifs, ainsi que l’évolution technique et économique probable de
-consommateurs.
+c) en utilisant les outils informatiques mis à disposition par l’EnDK.
+Travail par
+objectifs
 
-ces
+Art. 4457) 1Comme alternative à l’analyse de la consommation énergétique
+(ACE), les gros consommateurs ont le choix de s’engager, de façon
+individuelle ou au sein d'un groupe, par une convention d’objectifs conclue
+avec la Confédération et visant l’amélioration de l’efficacité énergétique.
+2
 
+La convention doit convenir d’objectifs énergétiques fondés sur:
+
+a) un plan de mesures, en atteignant le 80% du potentiel des mesures
+rentables, ou
+b) l’efficacité énergétique totale en atteignant le 100% du potentiel des
+mesures rentables.
 3
 
 Sur la durée de la convention, ces consommateurs sont dispensés de se
@@ -1618,68 +1628,72 @@ l) refroidissement, humidification et déshumidification (article 27);
 m) chauffage en plein air, à l'exclusion des espaces fumeurs ouverts au public;
 n) chauffage électrique des locaux (art. 29);
 o) énergie électrique dans les grands bâtiments (art. 30);
-p) piscines chauffées (art. 39-42).
+p) piscines chauffées (art. 39-42);
+q) remplacement de chauffages électriques (art. 29a).
 4
 
-Le département peut résilier la convention si les objectifs de consommation ne
-sont pas atteints.
+Abrogé.
+
 5
 
 Dès le moment où les consommateurs ne sont plus sous le régime d'une
 convention, leurs bâtiments et installations, réalisés pendant la validité de la
 convention, devront satisfaire pleinement à toutes les exigences de la loi sur
 l'énergie et du présent règlement.
-Groupes
 
-Art. 45 Les gros consommateurs peuvent se réunir au sein d’un groupe. Ils
-s’organisent eux-mêmes et règlent les conditions d’admission et d’exclusion de
-leurs membres.
-
-Futurs gros
-consommateurs
-
-Art. 45a58) 1Lorsqu’il apparaît, dans le cadre d’une demande de permis de
-construire pour un bâtiment neuf, que l’occupant du site concerné deviendra
-un futur gros consommateur, le requérant peut être mis au bénéfice de l’article
-44. Dans ce cas, toutes les dispositions projetées allant au-delà du minimum
-légal sont considérées comme mesures d’amélioration et le département peut
-adapter à la baisse l’objectif d’évolution fixé par le Conseil d’Etat.
-2
-
-La convention doit être établie dans un délai de 18 mois après l’octroi du
-permis de construire.
-
-58)
+57)
 
 20
 
 er
 
-Introduit par A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
+Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010, A du 17
+er
+mars 2010 (FO 2010 N° 11) et A du 21 septembre 2016 (FO 2016 N° 38) avec effet au 1
+janvier 2017
 
 740.10
-3
+Futurs gros
+consommateurs
 
-En l’absence de convention, le requérant ne bénéficie pas des dispenses
-mentionnées à l’article 44, alinéa 3, et l’article 43 demeure applicable.
+Art. 4558) 1Lorsqu’il apparaît, dans le cadre d’une demande de permis de
+construire pour un bâtiment neuf, que l’occupant du site concerné deviendra
+un futur gros consommateur, le requérant peut être mis au bénéfice de l’article
+44. Dans ce cas, toutes les dispositions projetées allant au-delà du minimum
+légal sont considérées comme mesures d’amélioration participant aux objectifs
+de la convention.
+2
+
+En l’absence de convention signée avant le début des travaux, le requérant
+ne bénéficie pas des dispenses mentionnées à l’article 44, alinéa 3, et l’article
+43 demeure applicable.
+Art. 45a59)
 Autres
 consommateurs
 
-Art. 46 1Les consommateurs de l'industrie ou des services ayant des
+Art. 4660) 1Les consommateurs de l'industrie ou des services ayant des
 consommations inférieures aux limites fixées à l'article 43 peuvent être mis au
-bénéfice des principes du travail par objectifs de l'article 44 pour autant qu'ils
-s'engagent au sein d'un groupe.
+bénéfice des dispenses de l'article 44 pour autant qu'ils s'engagent au sein
+d'un groupe par une convention d’objectifs conclue avec la Confédération et
+visant l’amélioration de l’efficacité énergétique.
 2
 
-La consommation d'énergie annuelle minimale d'un tel groupe doit être de 5
-GWh thermiques ou 0,5 GWh électriques.
+Abrogé.
+
+Continuité de la
+démarche
+
+Art. 46a61) Au terme d’une convention avec la Confédération, si l’entreprise
+demeure un gros consommateur, elle reste soumise au principe de l’article 43.
+La même exigence s’impose 10 ans après avoir réalisé une analyse de la
+consommation énergétique (ACE).
 
 CHAPITRE 10
 Procédure et surveillance
 Dossier de
 demande
 
-Art. 4759) 1Tout projet énergétiquement significatif doit faire l'objet d'un
+Art. 4762) 1Tout projet énergétiquement significatif doit faire l'objet d'un
 dossier énergétique prouvant qu'il a été élaboré de manière à garantir une
 utilisation économe et rationnelle de l'énergie, dans le respect des exigences
 légales.
@@ -1704,6 +1718,29 @@ constructions, le justificatif énergétique du projet fait partie intégrante d
 de construire
 
 demande de permis de construire.
+
+58)
+
+er
+
+Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet au 1 janvier 2017
+er
+Abrogé par A du 21 septembre 2016 (FO 2016 N° 38) avec effet au 1 janvier 2017
+60)
+er
+Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet au 1 janvier 2017
+61)
+er
+Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet au 1 janvier 2017
+62)
+er
+er
+Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+59)
+
+21
+
+740.10
 2
 
 Le dossier est alors traité conformément aux dispositions du règlement
@@ -1738,20 +1775,9 @@ garantir une utilisation économe et rationnelle de l'énergie sont respectées.
 
 A défaut et s'il ne fait pas l'objet d'une dérogation, le projet est refusé.
 
-59)
-
-er
-
-er
-
-Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-
-21
-
-740.10
 Dérogations
 
-Art. 5160) 1Si des conditions extraordinaires rendent excessif le respect des
+Art. 5163) 1Si des conditions extraordinaires rendent excessif le respect des
 dispositions du présent règlement, le service peut accorder des dérogations
 aux diverses exigences dans la mesure où l’intérêt public ne s'y oppose pas.
 2
@@ -1773,7 +1799,7 @@ rentabilité prenant en compte les coûts externes de l'énergie.
 Attestation
 d’exécution
 
-Art. 51a61) 1Au terme des travaux et avant l'occupation ou respectivement la
+Art. 51a64) 1Au terme des travaux et avant l'occupation ou respectivement la
 mise en service de l’objet, le maître de l'ouvrage doit fournir à l'autorité
 compétente une attestation confirmant que l’exécution est conforme au projet
 accepté.
@@ -1793,6 +1819,22 @@ Si des manquements ou des défauts sont constatés, le service ordonne que
 des mesures correctrices soient mises en œuvre.
 Emoluments
 
+63)
+
+er
+
+Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 1
+er
+octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+64)
+er
+Introduit par A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
+
+22
+
+er
+
+740.10
 Art. 53 1Pour les justificatifs faisant parties intégrantes de dossiers de permis
 de construire, les émoluments et les frais sont régis par les dispositions de la
 législation sur les constructions.
@@ -1820,30 +1862,9 @@ obligatoire à un
 chauffage à
 distance
 
-Art. 54a62) 1Lors de la définition d'une zone d'énergie de réseau, la commune
+Art. 54a65) 1Lors de la définition d'une zone d'énergie de réseau, la commune
 fait approuver par le département le tarif de vente de la chaleur facturé aux
 clients qui auront l'obligation de se raccorder au sens de l'article 20 de la loi.
-
-60)
-
-er
-
-Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 1
-er
-octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-61)
-er
-Introduit par A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-62)
-er
-er
-Introduit par A du 1 octobre 2012(FO 2012 N° 40) avec effet au 1 janvier 2013
-
-22
-
-er
-
-740.10
 2
 
 Le département approuve lors de chaque changement le tarif de vente de la
@@ -1855,7 +1876,7 @@ Fonds cantonal de l'énergie
 Délégation de
 compétences
 
-Art. 5563) La compétence du Conseil d'Etat de décider de l'utilisation du fonds
+Art. 5566) La compétence du Conseil d'Etat de décider de l'utilisation du fonds
 cantonal de l'énergie est déléguée:
 a) au service pour les dépenses inférieures à 100.000 francs;
 b) au département pour les dépenses supérieures.
@@ -1865,25 +1886,50 @@ Dispositions finales
 Abrogation du
 droit antérieur
 
-Art. 5664)
+Art. 5667)
 
 1
 
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) l'arrêté concernant l'utilisation rationnelle de l'énergie dans le bâtiment
-(AURE), du 23 décembre 199665);
+(AURE), du 23 décembre 199668);
 b) l'arrêté concernant le décompte individuel des frais de chauffage (DIFC) et
-d'eau chaude (DIFEC) dans les bâtiments neufs, du 15 mai 199566);
-c) l'arrêté concernant les piscines chauffées (APIC), du 14 décembre 199867);
+d'eau chaude (DIFEC) dans les bâtiments neufs, du 15 mai 199569);
+c) l'arrêté concernant les piscines chauffées (APIC), du 14 décembre 199870);
 d) l'arrêté concernant le chauffage électrique des locaux (ACEL), du 14
-décembre 199868);
+décembre 199871);
+65)
+
+er
+
+er
+
+Introduit par A du 1 octobre 2012(FO 2012 N° 40) avec effet au 1 janvier 2013
+Teneur selon A du 17 mars 2010 (FO 2010 N° 11)
+67)
+er
+er
+Teneur selon A du 1 octobre 2012(FO 2012 N° 40) avec effet au 1 janvier 2013
+68)
+FO 1997 N° 1
+69)
+FO 1995 N° 38
+70)
+FO 1998 N° 97
+71)
+FO 1998 N° 97
+66)
+
+23
+
+740.10
 e) l'arrêté concernant les installations utilisant de l'énergie renouvelable, du 9
-septembre 198169);
+septembre 198172);
 f) l'arrêté concernant l'utilisation des énergies renouvelables dans les
 bâtiments appartenant au canton et aux communes, du 23 décembre
-199670).
-g) l’arrêté concernant les coûts externes de l’énergie ACEE du 11 juin 200371).
+199673).
+g) l’arrêté concernant les coûts externes de l’énergie ACEE du 11 juin 200374).
 Entrée en vigueur
 
 Art. 57 1Le présent règlement entre en vigueur le 1er janvier 2003, sous
@@ -1897,32 +1943,38 @@ Les articles 18 à 21 entrent en vigueur le 1er janvier 2004.
 Le présent règlement fera l'objet d'une publication dans la Feuille officielle et
 sera inséré au Recueil de la législation neuchâteloise.
 
-63)
+Dispositions transitoires à la modification du 21 septembre 201675)
+1
 
-Teneur selon A du 17 mars 2010 (FO 2010 N° 11)
-er
-er
-Teneur selon A du 1 octobre 2012(FO 2012 N° 40) avec effet au 1 janvier 2013
-65)
-FO 1997 N° 1
-66)
-FO 1995 N° 38
-67)
-FO 1998 N° 97
-68)
-FO 1998 N° 97
-69)
+Dès le 1er janvier 2017, toute nouvelle convention énergétique pour un gros
+consommateur est conclue conformément à l’article 44 du règlement
+d'exécution de la loi cantonale sur l'énergie (RELCEn), du 19 novembre 2002.
+2
+
+Les conventions conclues jusqu’au 31 décembre 2016 en vertu de l’arrêté
+concernant l'objectif d'évolution des gros consommateurs d'énergie, du 4 mai
+2005, prennent fin à leur échéance ordinaire, indépendamment de l’entrée en
+vigueur au 1er janvier 2017 des nouveaux articles 43 à 46a RELCEn.
+3
+
+Toutefois, elles peuvent être résiliées de manière anticipée à condition que le
+gros consommateur concerné se soumette sans restriction à l’une des
+mesures prévues aux articles 43 et 44 RELCEn.
+
+72)
+
 RLN VIII 64
-70)
 FO 1997 N° 1
-71)
+74)
 RSN 740.104
-64)
+75)
+FO 2016 N° 38
+73)
 
-23
+24
 
 740.10
-ANNEXES72)
+ANNEXES76)
 Annexe 1 (art. 10, al.2)
 Usage de l'énergie dans les installations productrices d'électricité alimentées
 aux combustibles fossiles (CCF)
@@ -2010,13 +2062,13 @@ caissons de stores
 0,50
 0,50
 
-72)
-
-24
+76)
 
 Teneur selon A du 21 novembre 2007 (FO 2007 N° 89) et A du 16 mars 2009 (FO 2009 N°
 er
 11) avec effet au 1 janvier 2010
+
+25
 
 740.10
 Coefficient linéique de transmission thermique 
@@ -2073,6 +2125,8 @@ en applique
 portes de plus de 6 m2
 caissons de stores
 
+26
+
 0,25
 0,25
 
@@ -2099,8 +2153,6 @@ caissons de stores
 
 0,50
 
-25
-
 740.10
 Annexe 4 (art. 11, al. 2)
 Valeurs limites des besoins de chaleur annuels pour le chauffage des bâtiments à construire,
@@ -2109,8 +2161,6 @@ Valeurs limites pour les besoins de chaleur annuels pour le chauffage (pour une 
 annuelle moyenne de 8.5°C)
 
 Catégories d'ouvrages
-
-26
 
 Valeur
 limite Valeur
@@ -2227,6 +2277,8 @@ Qh,li_transformations/chang. d’affectation
 MJ/m2
 
 1,25 * Qh,li_bâtiments à construire
+
+27
 
 740.10
 Annexe 5 (art. 23b, al. 1)
@@ -2443,6 +2495,8 @@ Annexe 8 (art. 26, al. 5)
 Epaisseurs minimales d’isolation pour des canaux d’aération, des tuyaux et des appareils d’aération
 et de climatisation
 
+28
+
 Différence de température en Kelvin à la
 température de dimensionnement
 
@@ -2460,5 +2514,3 @@ jusqu’à λ < 0,05 W/mK
 60
 
 100
-
-27
