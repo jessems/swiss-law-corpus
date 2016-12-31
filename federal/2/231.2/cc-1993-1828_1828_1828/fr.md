@@ -5,393 +5,215 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Loi fédérale du 9 octobre 1992 sur la protection des topographies de produits semi-conducteurs (Loi sur les topographies, LTo)"
 short: "LTo"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20080701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20170101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la protection des topographies
-de produits semi-conducteurs
-
 231.2
+
+Loi fédérale<br>sur la protection des topographies <br>de produits semi-conducteurs
 
 (Loi sur les topographies, LTo)
-du 9 octobre 1992 (Etat le 1er juillet 2008)
+
+du 9 octobre 1992 (Etat le 1<sup>er</sup> janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 64 et 64bis de la constitution1,
-vu le message du Conseil fédéral du 19 juin 19892,
+
+vu l’art. 122 de la Constitution[^1],[^2] <br>vu le message du Conseil fédéral du 19 juin 1989[^3],
+
 arrête:
 
-Chapitre 1
-Section 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
-Objet et champ d’application
+## Section 1 Objet et champ d’application
 
-Art. 1
+###### Art. 1 Objet
 
-Objet
+<sup>1</sup> La présente loi protège les structures tridimensionnelles de produits semi-conducteurs (topographies) quel que soit leur mode de fixation ou de codage et pour autant qu’elles ne soient pas banales.
 
-1 La présente loi protège les structures tridimensionnelles de produits semi-conduc-
+<sup>2</sup> Les topographies composées de parties banales sont protégées si la manière dont elles sont sélectionnées ou disposées n’est pas banale.
 
-teurs (topographies) quel que soit leur mode de fixation ou de codage et pour autant
-qu’elles ne soient pas banales.
-2 Les topographies composées de parties banales sont protégées si la manière dont
+###### Art. 2 Champ d’application
 
-elles sont sélectionnées ou disposées n’est pas banale.
-Art. 2
+<sup>1</sup>
 
-Champ d’application
+La présente loi s’applique:
 
-1 La présente loi s’applique:
+- a. aux topographies des producteurs suisses et de ceux qui ont leur résidence habituelle ou leur établissement commercial en Suisse;
+- b. aux topographies qui ont été mises en circulation pour la première fois en Suisse;
+- c. aux topographies qui sont protégées en Suisse en vertu de traités internationaux.
 
-a.
+<sup>2</sup> Le Conseil fédéral peut étendre le champ d’application de tout ou partie de la présente loi à des topographies d’autres producteurs étrangers s’il est établi que la réciprocité est ou sera accordée par l’Etat où le producteur a sa résidence habituelle ou son établissement commercial, ou par l’Etat où la topographie a été mise en circulation pour la première fois.
 
-aux topographies des producteurs suisses et de ceux qui ont leur résidence
-habituelle ou leur établissement commercial en Suisse;
+<sup>3</sup> Les accords internationaux sont réservés.
 
-b.
+## Section 2 Titularité des droits,
 
-aux topographies qui ont été mises en circulation pour la première fois en
-Suisse;
+###### Art. 3 Le titulaire
 
-c.
+<sup>1</sup> Le titulaire originaire des droits est le producteur.
 
-aux topographies qui sont protégées en Suisse en vertu de traités internationaux.
+<sup>2</sup> Par producteur, on entend la personne physique ou morale qui a développé la topographie à ses risques et périls.
 
-2 Le Conseil fédéral peut étendre le champ d’application de tout ou partie de la pré-
-
-sente loi à des topographies d’autres producteurs étrangers s’il est établi que la réciprocité est ou sera accordée par l’Etat où le producteur a sa résidence habituelle ou
-son établissement commercial, ou par l’Etat où la topographie a été mise en circulation pour la première fois.
-3 Les accords internationaux sont réservés.
-
-RO 1993 1828
-1
-[RS 1 3]
-2
-FF 1989 III 465
-
-1
-
-231.2
-
-Droit d’auteur
-
-Section 2
-
-Titularité des droits,
-
-Art. 3
-
-Le titulaire
-
-1 Le titulaire originaire des droits est le producteur.
-2 Par producteur, on entend la personne physique ou morale qui a développé la
-
-topographie à ses risques et périls.
-Art. 4
-
-Transfert des droits
+###### Art. 4 Transfert des droits
 
 Les droits sur les topographies sont cessibles et transmissibles par succession.
 
-Section 3
+## Section 3 Etendue de la protection
 
-Etendue de la protection
-
-Art. 5
-
-Droits d’exploitation
+###### Art. 5 Droits d’exploitation
 
 Le producteur a le droit exclusif:
-a.
 
-de copier la topographie par quelque moyen et sous quelque forme que ce
-soit;
+- a. de copier la topographie par quelque moyen et sous quelque forme que ce soit;
+- b.[^4] de proposer au public, d’aliéner, de louer, de prêter ou de mettre de quelque autre manière en circulation, ou d’importer, d’exporter ou de faire transiter à ces fins la topographie ou des copies de celle-ci.
 
-b.3 de proposer au public, d’aliéner, de louer, de prêter ou de mettre de quelque
-autre manière en circulation, ou d’importer, d’exporter ou de faire transiter à
-ces fins la topographie ou des copies de celle-ci.
-Art. 6
+###### Art. 6 Epuisement de droits
 
-Epuisement de droits
+Les exemplaires de la topographie qui ont été aliénés par le producteur ou avec son consentement peuvent l’être à nouveau ou, de quelque autre manière, être mis en circulation.
 
-Les exemplaires de la topographie qui ont été aliénés par le producteur ou avec son
-consentement peuvent l’être à nouveau ou, de quelque autre manière, être mis en
-circulation.
-Art. 7
+###### Art. 7 Reproduction et développement licites
 
-Reproduction et développement licites
+<sup>1</sup> Il est licite de copier des topographies à des fins de recherche et d’enseignement.
 
-1 Il est licite de copier des topographies à des fins de recherche et d’enseignement.
-2 Si les topographies font l’objet d’un nouveau développement, celui-ci peut être
+<sup>2</sup> Si les topographies font l’objet d’un nouveau développement, celui-ci peut être exploité de manière indépendante à condition qu’il ne soit pas banal.
 
-exploité de manière indépendante à condition qu’il ne soit pas banal.
-Art. 8
+###### Art. 8 Acquisition de bonne foi
 
-Acquisition de bonne foi
+<sup>1</sup> Il est licite de remettre en circulation les produits semi-conducteurs acquis de bonne foi, mais qui contiennent des copies illicites de topographies.
 
-1 Il est licite de remettre en circulation les produits semi-conducteurs acquis de
+<sup>2</sup> Le producteur a droit à une rémunération équitable. En cas de litige, le juge détermine si le droit à rémunération est fondé et, dans l’affirmative, fixe le montant de celle-ci.
 
-bonne foi, mais qui contiennent des copies illicites de topographies.
-2 Le producteur a droit à une rémunération équitable. En cas de litige, le juge déter-
+## Section 4 Durée de la protection
 
-mine si le droit à rémunération est fondé et, dans l’affirmative, fixe le montant de
-celle-ci.
-3
+###### Art. 9
 
-2
+<sup>1</sup> La protection des topographies prend fin dix ans après que la demande d’enregistrement a été reconnue valable (art. 14) ou que les topographies ont été mises en circulation pour la première fois, si cette dernière date est antérieure à la première. L’al. 2 est réservé.
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+<sup>2</sup> La protection des topographies dont l’enregistrement n’a pas été demandé prend fin deux ans après que les topographies ont été mises en circulation pour la première fois.
 
-Topographie – LF
+<sup>3</sup> Dans tous les cas, la protection prend fin quinze ans après le développement de la topographie.
 
-Section 4
+<sup>4</sup> Le délai de protection commence à courir le 31 décembre de l’année dans laquelle s’est produit l’événement déterminant.
 
-231.2
+## Section 5 Voies de droit
 
-Durée de la protection
+###### Art. 10 Actions civiles
 
-Art. 9
-1 La protection des topographies prend fin dix ans après que la demande d’enregis-
+<sup>1</sup> Les actions civiles en matière de protection des topographies sont régies par les art. 61 à 66 de la loi du 9 octobre 1992 sur le droit d’auteur[^5].
 
-trement a été reconnue valable (art. 14) ou que les topographies ont été mises en circulation pour la première fois, si cette dernière date est antérieure à la première.
-L’al. 2 est réservé.
-2 La protection des topographies dont l’enregistrement n’a pas été demandé prend
-fin deux ans après que les topographies ont été mises en circulation pour la première
-fois.
-3 Dans tous les cas, la protection prend fin quinze ans après le développement de la
+<sup>2</sup> Les produits semi-conducteurs acquis de bonne foi (art. 8) ne tombent pas sous le coup de la confiscation d’exemplaires au sens de l’art. 63 de la loi susmentionnée.
 
-topographie.
-4 Le délai de protection commence à courir le 31 décembre de l’année dans laquelle
+###### Art. 11[^6] Dispositions pénales
 
-s’est produit l’événement déterminant.
+<sup>1</sup>
 
-Section 5
+Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque, intentionnellement et sans droit:
 
-Voies de droit
+- a. copie une topographie, par n’importe quel moyen et sous quelque forme que ce soit;
+- b. propose au public, aliène, loue, prête ou, de quelque autre manière, met en circulation une topographie ou l’importe à ces fins;
+- c. refuse de déclarer aux autorités compétentes la provenance des objets qui ont été produits ou mis en circulation de manière illicite et qui se trouvent en sa possession.
 
-Art. 10
+<sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
-Actions civiles
+###### Art. 12[^7] Intervention de l’Administration des douanes
 
-1 Les actions civiles en matière de protection des topographies sont régies par les
+L’intervention de l’Administration des douanes est régie par les art. 75 à 77*h*de la loi du 9 octobre 1992 sur le droit d’auteur[^8].
 
-art. 61 à 66 de la loi du 9 octobre 1992 sur le droit d’auteur4.
-2 Les produits semi-conducteurs acquis de bonne foi (art. 8) ne tombent pas sous le
+# Chapitre 2 Registre des topographies
 
-coup de la confiscation d’exemplaires au sens de l’art. 63 de la loi susmentionnée.
-Art. 115
+###### Art. 13 Compétence
 
-Dispositions pénales
+L’Institut fédéral de la propriété intellectuelle[^9] (IPI)[^10] tient le registre des topographies.
 
-1 Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou
+###### Art. 14 Dépôt de la demande d’inscription
 
-d’une peine pécuniaire quiconque, intentionnellement et sans droit:
-a.
+<sup>1</sup>
 
-copie une topographie, par n’importe quel moyen et sous quelque forme que
-ce soit;
+La demande d’inscription au registre doit comprendre pour chaque topographie:
 
-b.
+- a. la demande d’enregistrement ainsi qu’une description précise de la topographie et de son usage;
+- b. les documents nécessaires à l’identification de la topographie;
+- c. le cas échéant, la date de la première mise en circulation de la topographie;
+- d. les indications permettant d’établir qu’il s’agit d’une topographie protégée au sens de l’art. 2.
 
-propose au public, aliène, loue, prête ou, de quelque autre manière, met en
-circulation une topographie ou l’importe à ces fins;
+<sup>2</sup> Un émolument doit être versé pour chaque demande.
 
-c.
+<sup>3</sup> La demande est valable dès que l’émolument a été payé et que les pièces mentionnées à l’al. 1 ont été déposées.
 
-refuse de déclarer aux autorités compétentes la provenance des objets qui ont
-été produits ou mis en circulation de manière illicite et qui se trouvent en sa
-possession.
+###### Art. 15 Enregistrement et radiation
 
-2 Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi
+<sup>1</sup> L’IPI inscrit la topographie dans le registre dès que la procédure afférente à l’inscription de la demande est achevée.
 
-d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine
-pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également
-prononcée.
-4
-5
+<sup>2</sup>
 
-RS 231.1
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
+Il procède à la radiation totale ou partielle de la topographie lorsque:
 
-3
+- a. le producteur le demande;
+- b. la protection est révoquée par un jugement passé en force.
 
-231.2
+###### Art. 16 Publicité du registre
 
-Droit d’auteur
+Contre émolument, chacun peut consulter le registre et les dossiers de demande et obtenir des renseignements sur le contenu de ces documents.
 
-Art. 126
+###### Art. 16a[^11] Communication électronique avec les autorités
 
-Intervention de l’Administration des douanes
+<sup>1</sup> Le Conseil fédéral peut autoriser l’IPI à réglementer les communications par voie électronique dans le cadre des dispositions générales de la procédure fédérale.
 
-L’intervention de l’Administration des douanes est régie par les art. 75 à 77h de la
-loi du 9 octobre 1992 sur le droit d’auteur7.
+<sup>2</sup> Les dossiers peuvent être tenus et conservés sous forme électronique.
 
-Chapitre 2
+<sup>3</sup> Le registre des topographies peut être tenu sous forme électronique.
 
-Registre des topographies
+<sup>4</sup> L’IPI peut rendre ses données accessibles aux tiers, notamment en ligne; il peut exiger une rémunération pour ce service.
 
-Art. 13
+<sup>5</sup> Les publications de l’IPI peuvent être présentées sous forme électronique; la version électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
 
-Compétence
+###### Art. 17[^12]
 
-L’Institut fédéral de la propriété intellectuelle (Institut)8 tient le registre des topographies.
-Art. 14
+# Chapitre 3 Dispositions finales
 
-Dépôt de la demande d’inscription
+## Section 1 Exécution
 
-1 La demande d’inscription au registre doit comprendre pour chaque topographie:
+###### Art. 18
 
-a.
-
-la demande d’enregistrement ainsi qu’une description précise de la topographie et de son usage;
-
-b.
-
-les documents nécessaires à l’identification de la topographie;
-
-c.
-
-le cas échéant, la date de la première mise en circulation de la topographie;
-
-d.
-
-les indications permettant d’établir qu’il s’agit d’une topographie protégée
-au sens de l’art. 2.
-
-2 Un émolument doit être versé pour chaque demande.
-3 La demande est valable dès que l’émolument a été payé et que les pièces mention-
-
-nées à l’al. 1 ont été déposées.
-Art. 15
-
-Enregistrement et radiation
-
-1 L’Institut inscrit la topographie dans le registre dès que la procédure afférente à
-
-l’inscription de la demande est achevée.
-2 Il procède à la radiation totale ou partielle de la topographie lorsque:
-
-a.
-
-le producteur le demande;
-
-b.
-
-la protection est révoquée par un jugement passé en force.
-
-Art. 16
-
-Publicité du registre
-
-Contre émolument, chacun peut consulter le registre et les dossiers de demande et
-obtenir des renseignements sur le contenu de ces documents.
-
-6
-7
-8
-
-4
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2551 2567; FF 2006 1).
-RS 231.1
-Nouvelle expression selon le ch. 3 de l’annexe à la loi du 19 déc. 2003 sur la signature
-électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03). Il a été tenu compte de
-cette modification dans tout le présent texte.
-
-Topographie – LF
-
-Art. 16a9
-
-231.2
-
-Communication électronique avec les autorités
-
-1 Le Conseil fédéral peut autoriser l’institut à réglementer les communications par
-
-voie électronique dans le cadre des dispositions générales de la procédure fédérale.
-2 Les dossiers peuvent être tenus et conservés sous forme électronique.
-3 Le registre des topographies peut être tenu sous forme électronique.
-4 L’institut peut rendre ses données accessibles aux tiers, notamment en ligne; il peut
-
-exiger une rémunération pour ce service.
-5 Les publications de l’institut peuvent être présentées sous forme électronique; la
-
-version électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
-Art. 1710
-
-Chapitre 3
-Section 1
-
-Dispositions finales
-Exécution
-
-Art. 18
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-Section 2
+## Section 2 Dispositions transitoires
 
-Dispositions transitoires
+###### Art. 19 Topographies existantes
 
-Art. 19
+<sup>1</sup> La présente loi s’applique également aux topographies qui ont été développées avant son entrée en vigueur.
 
-Topographies existantes
+<sup>2</sup> La protection des topographies qui ont été mises en circulation avant l’entrée en vigueur de la présente loi prend fin deux ans après l’entrée en vigueur de celle-ci, à moins que les topographies en question n’aient fait l’objet d’une demande d’inscription au registre dans ce délai.
 
-1 La présente loi s’applique également aux topographies qui ont été développées
+###### Art. 20 Contrats existants
 
-avant son entrée en vigueur.
-2 La protection des topographies qui ont été mises en circulation avant l’entrée en
+<sup>1</sup> Les contrats relatifs aux droits sur les topographies conclus avant l’entrée en vigueur de la présente loi continuent de produire effet selon les règles du droit antérieur; il en va de même des actes de disposition passés sur la base de ces contrats.
 
-vigueur de la présente loi prend fin deux ans après l’entrée en vigueur de celle-ci, à
-moins que les topographies en question n’aient fait l’objet d’une demande d’inscription au registre dans ce délai.
-Art. 20
+<sup>2</sup> Sauf stipulation contraire, ces contrats ne s’appliquent pas aux droits instaurés par la présente loi.
 
-Contrats existants
+## Section 3 Référendum et entrée en vigueur
 
-1 Les
+###### Art. 21
 
-contrats relatifs aux droits sur les topographies conclus avant l’entrée en
-vigueur de la présente loi continuent de produire effet selon les règles du droit antérieur; il en va de même des actes de disposition passés sur la base de ces contrats.
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-2 Sauf stipulation contraire, ces contrats ne s’appliquent pas aux droits instaurés par
+<sup>2</sup> Elle entre en vigueur à la même date que la loi du 9 octobre 1992 sur le droit d’auteur[^13].
 
-la présente loi.
-9
-10
+Date de l’entrée en vigueur:[^14] 1<sup>er</sup> juillet 1993 <br>Art. 17: 1<sup>er</sup> janvier 1994
 
-Introduit par le ch. 3 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
-en vigueur depuis le 1er janv. 2005 (RS 943.03).
-Abrogé par le ch. 20 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-5
-
-231.2
-
-Section 3
-
-Droit d’auteur
-
-Référendum et entrée en vigueur
-
-Art. 21
-1 La présente loi est sujette au référendum facultatif.
-2 Elle entre en vigueur à la même date que la loi du 9 octobre 1992 sur le droit
-
-d’auteur11.
-Date de l’entrée en vigueur:12 1er juillet 1993
-Art. 17: 1er janvier 1994
-
-11
-12
-
-6
-
-RS 231.1
-ACF du 26 avril 1993 (RO 1993 1833)
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^3]: FF 1989 III 465
+[^4]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^5]: RS 231.1
+[^6]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^7]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^8]: RS 231.1
+[^9]: Nouvelle expression selon le ch. 3 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^10]: Nouvelle expression selon le ch. 4 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: Introduit par le ch. 3 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^12]: Abrogé par le ch. 20 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^13]: RS 231.1
+[^14]: ACF du 26 avr. 1993
