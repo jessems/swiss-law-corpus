@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "643.111"
 title: "Ausführungsbestimmungen zum Allgemeinen Gebührengesetz"
 lang: "de"
-version: "2005-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/643.111/versions/652/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/643.111/versions/1138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12917"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Allgemeinen Gebührengesetz
 
-vom 07.06.2005 (Stand 01.07.2005)
+vom 07.06.2005 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -33,9 +33,13 @@ beschliesst:
 
 ###### Art. 2 Inkassogebühren, Verzugszins
 
-<sup>1</sup> Ab zweiter Mahnung werden als Mahnspesen pro Mahnung Fr. 30.– erhoben.
+<sup>1</sup> Ab zweiter Mahnung werden als Mahnspesen pro Mahnung Fr. 40.– erhoben. \*
 
 <sup>2</sup> Der Verzugszins beträgt fünf Prozent. Auf die Erhebung eines Verzugszinses wird verzichtet, wenn dessen Betrag Fr. 20.– nicht übersteigt.
+
+<sup>3</sup> Für die Einleitung eines Betreibungsverfahrens ist eine Gebühr von Fr. 80.– zu bezahlen. \*
+
+<sup>4</sup> Für besonders umfangreiche oder aufwändige Verfahren kann die Betreibungsgebühr bis Fr. 150.– erhöht werden. \*
 
 # 2. Allgemeine Gebühren
 
@@ -110,6 +114,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juli 2005 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2005, 39
+
+Ursprüngliches Inkrafttreten: 1. Juli 2005
+
+Geändert durch
+
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+
 OGS 2005, 39
 
 # Änderungstabelle - Nach Beschluss
@@ -117,12 +131,18 @@ OGS 2005, 39
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 07.06.2005 | 01.07.2005 | Erlass | Erstfassung | OGS 2005, 39 |
+| 08.11.2016 | 01.01.2017 | Art. 2 Abs. 1 | geändert | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 2 Abs. 3 | eingefügt | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 2 Abs. 4 | eingefügt | OGS 2016, 64 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.06.2005 | 01.07.2005 | Erstfassung | OGS 2005, 39 |
+| Art. 2 Abs. 1 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
+| Art. 2 Abs. 3 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
+| Art. 2 Abs. 4 | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
 
 [^1]: GDB 643.1
 [^2]: GDB 133.21
