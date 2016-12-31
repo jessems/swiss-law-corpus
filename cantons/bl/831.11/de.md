@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "831.11"
 title: "Verordnung zum Einführungsgesetz über die Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/14680/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/14682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3499"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Einführungsgesetz über die Alters-, Hinterlassenenund Invalidenversicherung (EG AHVG/IVG- BL)
-Vom 20. Dezember 1994 (Stand 1. Januar 2011)
+Vom 20. Dezember 1994 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf das kantonale Einführungsgesetz vom 22. September 19941) zum
@@ -143,55 +143,47 @@ Bezüglich Haftung ist das Gesetz für Verantwortlichkeit der Behörden und Beam
 Verwaltungskostenbeitrag der Arbeitgebenden
 1
 Der Verwaltungskostenbeitrag der Arbeitgebenden richtet sich nach den
-AHV/IV/EO-Bei-trägen und beträgt bei einer Lohnsumme:
-a.
-bis CHF 150'000
-5,0% der Beiträge;
-b.
-von CHF 150'001 bis 200'000
-4,3% der Beiträge;
-c.
-von CHF 200'001 bis 250'000
-3,6% der Beiträge;
+AHV/IV/EO-Beiträgen und beträgt bei einer Lohnsumme: *
+a. * bis CHF 99'999
+4,30% der Beiträge;
+b. * von CHF 100'000 bis 199'999
+4,00% der Beiträge;
+c. * von CHF 200'000 bis 299'999
+2,70% der Beiträge;
+*
 d.
-von CHF 250'001 bis 300'000
-3,0% der Beiträge;
-e.
-von CHF 300'001 bis 700'000
-2,5% der Beiträge;
-f.
-über CHF 700'000
-2,0% der Beiträge.
+von CHF 300'000 bis 399'999
+2,25% der Beiträge;
+e. * von CHF 400'000 bis 499'999
+2,10% der Beiträge;
+f. * von CHF 500'000 bis 749'999
+1,95% der Beiträge;
+g. * von CHF 750'000 bis 999'999
+1,65% der Beiträge;
+*
+h.
+von CHF 1'000'000 bis 4'999'999
+1,50% der Beiträge;
+i. * von CHF 5'000'000 bis 9'999'999
+1,40% der Beiträge;
+j. * von CHF 10'000'000 bis 49'999'999
+1,30% der Beiträge;
+k. * ab CHF 50'000'000
+1,20% der Beiträge.
 2
-Sofern die abgerechnete Lohnsumme mehr als CHF 50'000 beträgt, werden
-anlässlich der Schlussabrechnung auf dem Verwaltungskostenbeitrag gemäss
-Absatz 1 folgende Rabatte gewährt:
-a.
-bei 2 bis 4 Arbeitnehmenden
-10%;
-b.
-bei 5 bis 9 Arbeitnehmenden
-15%;
-c.
-bei 10 bis 14 Arbeitnehmenden
-20%;
-d.
-bei 15 bis 19 Arbeitnehmenden
-25%;
+*
+…
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.888
 
-4
-
 831.11
 
-e.
-bei mehr als 19 Arbeitnehmenden
-30%.
+4
 3
-Der Rabatt gemäss Absatz 2 wird nur gewährt, wenn der Arbeitgebende die
-Löhne elektronisch in der von der Ausgleichskasse vorgeschriebenen Form gemeldet und er seine Beiträge fristgerecht entrichtet hat.
+
+…*
+
 § 7a *
 Verwaltungskostenbeitrag der Selbständigerwerbenden
 1
@@ -244,7 +236,7 @@ d.
 Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender
 1
 Der Verwaltungskostenbeitrag der Arbeitnehmenden nicht beitragspflichtiger
-Arbeitgebender richtet sich nach § 7a.
+Arbeitgebender richtet sich nach § 7. *
 § 8
 Gemeindezweigstellen
 1
@@ -253,7 +245,11 @@ Die Gemeindezweigstellen arbeiten nach den Weisungen der Sozialversicherungsanst
 a.
 Sie erteilen Auskunft über Fragen, die mit der Durchführung der AHV/IV
 und anderer übertragener Aufgaben zusammenhängen;
-
+b.
+sie nehmen Korrespondenzen entgegen und leiten sie nötigenfalls mit ihrer Stellungnahme an die Sozialversicherungsanstalt weiter;
+c.
+sie geben die Formulare und die einschlägigen Merkblätter ab und helfen
+dem Versicherten beim Ausfüllen der Formulare;
 1) SR 831.101
 
 * Änderungstabellen am Schluss des Erlasses
@@ -264,11 +260,8 @@ GS 31.888
 
 831.11
 
-b.
+d.
 
-sie nehmen Korrespondenzen entgegen und leiten sie nötigenfalls mit ihrer Stellungnahme an die Sozialversicherungsanstalt weiter;
-sie geben die Formulare und die einschlägigen Merkblätter ab und helfen
-dem Versicherten beim Ausfüllen der Formulare;
 sie beschaffen im Auftrag der Sozialversicherungsanstalt Unterlagen und
 wirken bei der Abklärung von Sachverhalten mit;
 sie wirken bei der Ermittlung von Einkommens- und Vermögensverhältnissen bei nichterwerbstätigen Versicherten und Ergänzungsleistungsbezügern gemäss separaten Weisungen mit;
@@ -281,8 +274,6 @@ an Tagungen und Ausbildungskursen der Sozialversicherungsanstalt teilzunehmen;
 sie unterstützen die öffentliche Information für die Versicherten im
 Gemeindegebiet gemäss den Instruktionen der Sozialversicherungsanstalt.
 
-c.
-d.
 e.
 
 f.
@@ -309,6 +300,11 @@ Die Kontrolle bei den Arbeitgebern werden von der Finanzkontrolle Basel-Landscha
 SUVA oder von einer anderen vom Bund zugelassenen Revisionsstelle durchgeführt.
 2
 Die Ausgleichskasse kann auch eine eigene Revisionsstelle einsetzen.
+§ 11
+Zuständige Direktion
+1
+Als zuständige Direktion wird die Finanz- und Kirchendirektion bezeichnet.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.888
@@ -317,10 +313,6 @@ GS 31.888
 
 6
 
-§ 11
-Zuständige Direktion
-1
-Als zuständige Direktion wird die Finanz- und Kirchendirektion bezeichnet.
 § 12
 Aufhebung bisherigen Rechts
 1
@@ -537,6 +529,156 @@ eingefügt
 
 GS 37.187
 
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. f.
+
+geändert
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. g.
+
+eingefügt
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. i.
+
+eingefügt
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. j.
+
+eingefügt
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 1, lit. k.
+
+eingefügt
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 2
+
+aufgehoben
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7 Abs. 3
+
+aufgehoben
+
+GS 2016.055
+
+25.10.2016
+
+01.01.2017
+
+§ 7c Abs. 1
+
+geändert
+
+GS 2016.055
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.888
@@ -676,6 +818,146 @@ totalrevidiert
 
 GS 37.187
 
+§ 7 Abs. 1
+
+25.10.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. a.
+
+25.10.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. b.
+
+25.10.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. c.
+
+25.10.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. d.
+
+25.10.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. e.
+
+25.10.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. f.
+
+25.10.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. g.
+
+25.10.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. h.
+
+25.10.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. i.
+
+25.10.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. j.
+
+25.10.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.055
+
+§ 7 Abs. 1, lit. k.
+
+25.10.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.055
+
+§ 7 Abs. 2
+
+25.10.2016
+
+01.01.2017
+
+aufgehoben
+
+GS 2016.055
+
+§ 7 Abs. 3
+
+25.10.2016
+
+01.01.2017
+
+aufgehoben
+
+GS 2016.055
+
 § 7a
 
 17.08.2010
@@ -705,6 +987,16 @@ GS 37.187
 eingefügt
 
 GS 37.187
+
+§ 7c Abs. 1
+
+25.10.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.055
 
 § 8 Abs. 1
 
