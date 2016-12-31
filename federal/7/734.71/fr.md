@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 1er janvier 2016)
+du 14 mars 2008 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -287,8 +287,8 @@ Approvisionnement en électricité. O
 
 Chapitre 3 Utilisation du réseau
 Section 1
-Comptes annuels, comptabilité analytique, système de mesure et
-information
+Comptes annuels, comptabilité analytique,
+système de mesure et information
 Art. 7
 
 Comptes annuels et comptabilité analytique
@@ -743,11 +743,11 @@ réseau imputables
 
 des règles transparentes et non discriminatoires pour l’octroi d’exceptions au sens de
 l’art. 17, al. 6, LApEl.
+
 20
 
-Introduit par le ch. III 2 de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
-(RO 2014 611). Erratum du 3 juin 2014, ne concerne que les textes allemand et italien
-(RO 2014 1323).
+Introduit par le ch. III 2 de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014
+(RO 2014 611).
 
 11
 
@@ -804,94 +804,104 @@ discriminatoires. Elle le fait en tenant compte des besoins des petits groupes-b
 
 le représente vis-à-vis de la société nationale du réseau de transport et vis-à-vis des
 tiers.
-5 Pour
-
-l’électricité reprise au sens de l’art. 7a de la loi du 26 juin 1998 sur
-l’énergie22 les groupes-bilan sont tenus de payer le prix du marché selon l’art. 3bbis,
-al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie23 au groupe-bilan pour les
-énergies renouvelables.24
-21
-22
-23
-24
-
-12
-
-RS 730.0
-RS 730.0
-RS 730.01
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4789).
-
-Approvisionnement en électricité. O
+5 …22
 
 Art. 24
-
-734.71
 
 Groupe-bilan pour les énergies renouvelables
 
 1 L’OFEN désigne le responsable du groupe-bilan pour les énergies renouvelables
 
 après consultation de la société nationale du réseau de transport.
+21
+22
+
+12
+
+RS 730.0
+Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4629).
+
+Approvisionnement en électricité. O
+
+734.71
+
 2 Le responsable du groupe-bilan pour les énergies renouvelables édicte des direc-
 
 tives transparentes et non discriminatoires régissant l’injection d’électricité au sens
-de l’art. 7a de la loi du 26 juin 1998 sur l’énergie25. Ces directives sont soumises à
-l’approbation de l’OFEN. Pour les systèmes dont la production peut être contrôlée,
-le responsable du groupe-bilan pour les énergies renouvelables peut prévoir des
-rémunérations axées sur le programme prévisionnel. Cependant, le prix moyen sur
-l’année doit correspondre au moins aux rémunérations fixées dans les appendices 1.1 à 1.5 de l’ordonnance du 7 décembre 1998 sur l’énergie26.
-3 Le responsable du groupe-bilan pour les énergies renouvelables peut refuser de
-
-rétribuer l’électricité reprise en vertu de l’art. 7a de la loi du 26 juin 1998 sur
-l’énergie tant que le producteur ne fournit pas dans les délais les informations nécessaires ou qu’il viole les règles.
+de l’art. 7a de la loi du 26 juin 1998 sur l’énergie (LEne)23. Ces directives sont
+soumises à l’approbation de l’OFEN.24
+3 …25
 4 Il établit des programmes prévisionnels et les communique aux autres groupes-
 
 bilan et à la société nationale du réseau de transport.
 5 Les groupes-bilan sont tenus de reprendre l’électricité du groupe-bilan pour les
 
 énergies renouvelables conformément au programme prévisionnel et au prorata de
-l’énergie électrique soutirée par les consommateurs finaux qui leur sont attribués, et
-de payer au groupe-bilan pour les énergies renouvelables le prix du marché visé à
-l’art. 3bbis, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie. Pour un groupebilan nouvellement créé, l’énergie électrique soutirée par les consommateurs finaux
-fait l’objet d’une évaluation.27
+l’électricité soutirée par les consommateurs finaux qui leur sont attribués. Pour un
+groupe-bilan nouvellement créé, l’électricité soutirée par les consommateurs finaux
+fait l’objet d’une évaluation.26
 6 Le responsable du groupe-bilan pour les énergies renouvelables demande à la
 
-société nationale du réseau de transport de prendre en charge la différence entre les
-rétributions pour l’injection au sens de l’art. 7a de la loi du 26 juin 1998 sur
-l’énergie et le prix du marché visé à l’art. 3bbis, al. 2, de l’ordonnance du 7 décembre
-1998 sur l’énergie, ainsi que les coûts de l’énergie d’ajustement de son groupe-bilan
-et ses coûts d’exécution.28
+société nationale du réseau de transport d’indemniser les coûts de l’énergie d’ajustement de son groupe-bilan et ses coûts d’exécution.27
+Art. 24a28
+
+Rétribution versée à la société nationale du réseau de transport
+
+1 Pour l’électricité reprise du groupe-bilan pour les énergies renouvelables au sens
+
+de l’art. 24, al. 5, les groupes-bilan sont tenus de verser à la société nationale du
+réseau de transport, à destination du Fonds visé à l’art. 15b, al. 5, LEne29, le prix du
+marché selon l’art. 3bbis, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie
+(OEne)30.
+2 Pour l’électricité injectée au sens de l’art. 7a LEne par des points d’injection sans
+
+mesure de la courbe de charges, les gestionnaires des réseaux auxquels sont raccordés les producteurs d’électricité sont tenus de verser à la société nationale du réseau,
+à destination du Fonds visé à l’art. 15b, al. 5, LEne, le prix du marché selon
+l’art. 3bbis, al. 2, OEne.
+
+23
+24
+25
+26
+27
+28
+29
+30
+
+RS 730.0
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4629).
+Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4629).
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4629).
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4629).
+Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4629).
+RS 730.0
+RS 730.01
+
+13
+
+734.71
+Art. 24b31
+
+Installations électriques
+
+Refus de rétribuer
+
+La société nationale du réseau peut refuser de rétribuer l’électricité reprise selon
+l’art. 7a LEne32 tant que le producteur ne fournit pas les informations nécessaires ou
+qu’il enfreint les règles.
 Art. 25
 
 Attribution des points d’injection
 
 1 Les points d’injection dont la puissance de raccordement ne dépasse pas 30 kVA,
 
-où le courant est repris au sens de l’art. 7a de la loi du 26 juin 1998 sur l’énergie29 et
+où le courant est repris au sens de l’art. 7a de la loi du 26 juin 1998 sur l’énergie33 et
 qui ne sont pas équipés d’un dispositif de mesure de la courbe de charge avec transmission automatique des données ainsi que les points d’injection où le courant est
 repris au sens de l’art. 28a de ladite loi sont attribués dans une mesure équivalente
-25
-26
-27
-28
-29
-
-RS 730.0
-RS 730.01
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4789).
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4789).
-RS 730.0
-
-13
-
-734.71
-
-Installations électriques
-
 au groupe-bilan qui alimente les consommateurs finaux de l’aire de réseau correspondante.
 2 Les points d’injection où le courant est repris au sens de l’art. 7a de la loi du
 26 juin 1998 sur l’énergie et qui sont équipés d’un dispositif de mesure de la courbe
@@ -911,9 +921,9 @@ des frontières nationales.
 3 Les producteurs dont les installations injectent de l’électricité selon les art. 7 ou 7a
 
 de la loi du 26 juin 1998 sur l’énergie et qui vendent l’électricité livrée physiquement ou une part de celle-ci à la société nationale du réseau de transport en tant
-qu’énergie de réglage n’obtiennent pour cette électricité aucune rétribution supplémentaire sur la base des art. 7 et 7a de la loi sur l’énergie.30
+qu’énergie de réglage n’obtiennent pour cette électricité aucune rétribution supplémentaire sur la base des art. 7 et 7a de la loi sur l’énergie.34
 
-Chapitre 4a31
+Chapitre 4a35
 Informations relatives au marché de gros de l’électricité
 Art. 26a
 
@@ -921,7 +931,28 @@ Devoir d’information
 
 1 Quiconque a son siège ou son domicile en Suisse, participe à un marché de gros de
 
-l’électricité dans l’UE et est tenu, en vertu du règlement (UE) no 1227/201132, de
+l’électricité dans l’UE et est tenu, en vertu du règlement (UE) no 1227/201136, de
+31
+32
+33
+34
+35
+
+14
+
+Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4629).
+RS 730.0
+RS 730.0
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4789).
+Introduit par le ch. I de l’O du 30 janv. 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 559).
+
+Approvisionnement en électricité. O
+
+734.71
+
 fournir des informations aux autorités de l’UE ou des Etats membres, doit communiquer, simultanément et sous la même forme, les mêmes informations à l’ElCom.
 2 Doivent notamment être fournies à l’ElCom les indications concernant:
 
@@ -941,24 +972,6 @@ moment auquel ces données doivent lui être fournies.
 4 La raison sociale ou le nom, la forme juridique ainsi que le siège ou le domicile
 
 doivent également être communiqués à l’ElCom. Il est possible de communiquer, en
-30
-31
-32
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4789).
-Introduit par le ch. I de l’O du 30 janv. 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 559).
-R (UE) no 1227/2011 du Parlement européen et du Conseil du 25 oct. 2011 concernant
-l’intégrité et la transparence du marché de gros de l’énergie (REMIT), version du JO L
-326 du 8.12.2011, p. 1.
-
-Approvisionnement en électricité. O
-
-734.71
-
 lieu et place de ces indications, les données requises dans l’UE pour l’enregistrement
 en vertu du règlement (UE) no 1227/2011.
 5 L’ElCom peut autoriser des exceptions au devoir d’information, notamment lors-
@@ -1002,9 +1015,20 @@ l’art. 26a, al. 2, let. a et b, al. 3 et 4.
 ans au maximum à compter de la date où elles ont été fournies. Elle les propose
 ensuite aux Archives fédérales. Les données que les Archives fédérales considèrent
 comme dépourvues de valeur archivistique sont effacées.
+36
+
+R (UE) no 1227/2011 du Parlement européen et du Conseil du 25 oct. 2011 concernant
+l’intégrité et la transparence du marché de gros de l’énergie (REMIT), version du JO L
+326 du 8.12.2011, p. 1.
+
+15
+
+734.71
 
 Chapitre 5
 Section 1
+
+Installations électriques
 
 Dispositions finales
 Exécution
@@ -1019,16 +1043,10 @@ après l’entrée en vigueur de l’ordonnance, sur l’opportunité, l’effic
 4 Avant d’édicter des directives au sens des art. 3, al. 1 et 2, 7, al. 2, 8, al. 2, 12, al. 2,
 
 13, al. 1, 17 et 23, al. 2, les gestionnaires de réseau consultent en particulier les
-15
-
-734.71
-
-Installations électriques
-
 représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
 en temps utile sur les directives à adopter ou si celles-ci ne sont pas appropriées,
 l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.
-5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie33 sont applicables par analogie à la collaboration d’organisations privées.
+5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie37 sont applicables par analogie à la collaboration d’organisations privées.
 3F
 
 Section 2
@@ -1048,10 +1066,23 @@ Mesure de la courbe de charge avec transmission automatique des
 données
 
 Les producteurs ayant des conditions de raccordement selon l’art. 28a de la loi du
-26 juin 1998 sur l’énergie34 sont libérés de l’obligation d’installer un système de
+26 juin 1998 sur l’énergie38 sont libérés de l’obligation d’installer un système de
 mesure de la courbe de charge avec transmission automatique des données au sens
 de l’art. 8, al. 5, quelle que soit leur puissance de raccordement.
+
+37
+38
+
+16
+
+RS 730.01
+RS 730.0
+
+Approvisionnement en électricité. O
+
 Art. 30
+
+734.71
 
 Adaptation des contrats existants
 
@@ -1074,19 +1105,7 @@ proposition visée à l’art. 20, al. 1, doit faire état des autres coûts à 
 réseau de transport et expliquer dans quelle mesure ils ne sont pas couverts par la
 rémunération perçue pour l’utilisation du réseau.
 
-33
-34
-
-16
-
-RS 730.01
-RS 730.0
-
-Approvisionnement en électricité. O
-
-734.71
-
-Section 435
+Section 439
 Dispositions transitoires relatives à la modification 12 décembre 2008
 Art. 31a
 
@@ -1108,7 +1127,18 @@ rémunération perçue pour l’utilisation du réseau en 2008, l’ElCom peut a
 l’application à l’année 2009 de la rémunération perçue pour l’utilisation du réseau
 en 2008.
 
-Art. 31b36
+39
+
+Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6467).
+
+17
+
+734.71
+
+Installations électriques
+
+Art. 31b40
 Art. 31c
 
 Application des nouveaux tarifs, publication et remboursement
@@ -1135,26 +1165,13 @@ n’a été interjeté, peuvent être adaptées sur demande ou d’office aux ar
 al. 2, let. a, et 31a à 31c si l’intérêt public à l’applicabilité de la présente disposition
 prime l’intérêt privé au maintien de la décision.
 
-35
-36
-
-Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6467).
-Abrogé par le ch. I de l’O du 30 janv. 2013, avec effet au 1er mars 2013 (RO 2013 559).
-
-17
-
-734.71
-
-Installations électriques
-
 Section 5
 
-Entrée en vigueur37
+Entrée en vigueur41
 
 Art. 32
 
-...38
+...42
 
 1 La présente ordonnance entre en vigueur le 1er avril 2008, sous réserve des al. 2 à 4
 ci-après.
@@ -1162,8 +1179,9 @@ ci-après.
 3 L’art. 2, al. 2, let. d, entre en vigueur le 1er janvier 2010.
 4 Le ch. 2 de l’annexe (ordonnance sur l’énergie) entre en vigueur comme suit:
 
-37
-38
+40
+41
+42
 
 18
 
@@ -1181,6 +1199,7 @@ c.
 les autres dispositions du ch. 2 de l’annexe entrent en vigueur le 1er janvier
 2009.
 
+Abrogé par le ch. I de l’O du 30 janv. 2013, avec effet au 1er mars 2013 (RO 2013 559).
 Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6467).
@@ -1188,7 +1207,7 @@ Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO
 Approvisionnement en électricité. O
 
 734.71
-Annexe 139
+Annexe 143
 (art. 13, al. 3bis)
 
 Détermination du coût moyen pondéré du capital
@@ -1254,7 +1273,7 @@ fonction du taux d’intérêt sans risque pour les fonds étrangers. Si ce dern
 est inférieur ou égal à 0,5 %, la prime de risque d’insolvabilité est calculée
 sur la moyenne des cinq années précédentes. S’il est supérieur à 0,5 %, la
 
-39
+43
 
 Introduite par le ch. II de l’O du 30 janv. 2013 (RO 2013 559). Mise à jour selon le ch. I
 de l’O du 4 déc. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5685).
@@ -1472,14 +1491,14 @@ en fonction de l’ancien droit.
 Approvisionnement en électricité. O
 
 734.71
-Annexe 240
+Annexe 244
 (art. 28)
 
 Modification du droit actuel
-…41
+…45
 
-40
-41
+44
+45
 
 Anciennement annexe unique.
 Les mod. peuvent être consultées au RO 2008 1223.
