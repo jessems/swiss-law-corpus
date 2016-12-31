@@ -4,15 +4,15 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Ordonnance du 5 décembre 2014 sur les finances et la comptabilité du domaine des EPF"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20150101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.123
 Ordonnance
 sur les finances et la comptabilité du domaine des EPF
-du 5 décembre 2014 (Etat le 1er janvier 2015)
+du 5 décembre 2014 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 35a, al. 5, et 39, al. 2, de la loi fédérale du 4 octobre 1991 sur les écoles
@@ -69,8 +69,15 @@ RS 414.110
 1
 
 414.123
+Art. 2a2
 
 Haute école
+
+Libéralités assorties de charges
+
+Lorsque l’affectation prévue d’une libéralité (succession, leg ou donation) assortie
+de charges ne peut plus être réalisée, l’organe compétent pour administrer les fonds
+statue sur l’utilisation qui en sera faite.
 
 Chapitre 2
 Section 1
@@ -117,10 +124,21 @@ Normes de présentation des comptes
 
 1 La présentation des comptes se fonde sur les normes IPSAS (International Public
 
-Sector Accounting Standards)2.
+Sector Accounting Standards)3.
 2 Les différences par rapport aux normes IPSAS sont réglées dans l’annexe 1. Les
 
 concrétisations des normes IPSAS figurent dans l’annexe 2.
+
+2
+3
+
+2
+
+Introduit par le ch. I de l’O du 7 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3227).
+www.ifac.org/fr/public-sector
+
+Finances et comptabilité du domaine des EPF. O
 
 Section 2
 
@@ -129,6 +147,8 @@ Comptes annuels
 Art. 5
 
 Structure
+
+414.123
 
 Les comptes annuels du Conseil des EPF, des EPF et des établissements de
 recherche reprennent la structure des comptes annuels du domaine des EPF en
@@ -140,17 +160,7 @@ Plan comptable général
 Le Conseil des EPF définit dans des directives le plan comptable général des
 comptes annuels de manière à ce qu’il soit conforme à celui du compte consolidé de
 la Confédération.
-2
-
-2
-
-www.ifac.org/fr/public-sector
-
-Finances et comptabilité du domaine des EPF. O
-
 Art. 7
-
-414.123
 
 Bilan
 
@@ -200,6 +210,13 @@ Art. 9
 Principes d’évaluation et amortissements
 
 1 Les principes d’évaluation reposent sur les dispositions des normes IPSAS.
+
+3
+
+414.123
+
+Haute école
+
 2 Les biens culturels, tels que les collections artistiques, didactiques et historiques
 
 ainsi que les bibliothèques, ne doivent pas être inscrits à l’actif.
@@ -226,12 +243,8 @@ suivants:
 a.
 
 immeubles: à partir de 100 000 francs;
-3
 
-414.123
 b.
-
-Haute école
 
 aménagements à usage spécifique dans des immeubles loués et appartenant à
 la Confédération: à partir de 100 000 francs;
@@ -282,7 +295,14 @@ Compte de résultat
 
 Le compte de résultat comprend les charges et les revenus ainsi que le solde annuel
 de la période comptable sous revue.
+
+4
+
+Finances et comptabilité du domaine des EPF. O
+
 Art. 13
+
+414.123
 
 Compte de financement
 
@@ -310,14 +330,7 @@ Art. 14
 Etat du capital propre
 
 L’état du capital propre indique les causes des fluctuations de celui-ci.
-
-4
-
-Finances et comptabilité du domaine des EPF. O
-
 Art. 15
-
-414.123
 
 Annexe
 
@@ -363,7 +376,13 @@ consolidation des comptes annuels du domaine des EPF.
 5 Le Conseil des EPF règle les modalités de la consolidation dans des directives; il
 
 tient compte des concrétisations des normes IPSAS figurant dans l’annexe 2.
+
+5
+
+414.123
 Art. 17
+
+Haute école
 
 Signature et confirmation des comptes annuels
 
@@ -376,12 +395,6 @@ avec leur responsable des finances les comptes annuels consolidés de leur insti
 3 En apposant leur signature, les signataires confirment que les comptes annuels ont
 
 été établis conformément aux dispositions légales et qu’ils fournissent une présentation conforme à la réalité de l’état de la fortune, des finances et des revenus.
-
-5
-
-414.123
-
-Haute école
 
 Section 3
 
@@ -427,6 +440,12 @@ Révision
 Art. 21
 1 Les documents suivants sont soumis à la révision:
 
+6
+
+Finances et comptabilité du domaine des EPF. O
+
+414.123
+
 a.
 
 au niveau du domaine des EPF, des EPF et des établissements de recherche:
@@ -437,8 +456,6 @@ b.
 au niveau du Conseil des EPF: les comptes annuels.
 
 2 Les rapports sur l’état de la situation doivent faire l’objet d’un contrôle portant sur:
-
-6
 
 a.
 
@@ -451,10 +468,6 @@ l’application d’une gestion adéquate des risques;
 c.
 
 d’éventuelles contradictions en matière de reporting sur le personnel.
-
-Finances et comptabilité du domaine des EPF. O
-
-414.123
 
 Chapitre 3
 Tenue de la comptabilité, contrôle interne et gestion des risques
@@ -516,7 +529,12 @@ d.
 garantir la transparence des coûts dans l’intérêt d’une activité efficace de
 l’administration.
 
+7
+
+414.123
 Art. 24
+
+Haute école
 
 Conservation des pièces justificatives
 
@@ -535,13 +553,6 @@ Inventaires
 1 Le Conseil des EPF, les EPF et les établissements de recherche dressent un inven-
 
 taire des immobilisations corporelles et des stocks qui doivent être inscrits à l’actif.
-
-7
-
-414.123
-
-Haute école
-
 2 Ils mettent à jour l’inventaire chaque année. Pour les immobilisations corporelles
 qui doivent être inscrites à l’actif et dont la valeur comptable résiduelle est inférieure
 à 100 000 francs au moment du contrôle annuel, la mise à jour a lieu tous les trois
@@ -593,6 +604,13 @@ Art. 27
 Teneur du SCI
 
 1 Le SCI comprend des mesures d’ordre réglementaire, organisationnel et technique.
+
+8
+
+Finances et comptabilité du domaine des EPF. O
+
+414.123
+
 2 Il doit être documenté de manière exhaustive et claire. Les points concernés sont
 
 en particulier l’analyse des risques, les contrôles correspondants et les preuves que
@@ -603,10 +621,6 @@ Réglementation concernant les signatures
 
 Le Conseil des EPF, les EPF et les établissements de recherche adoptent une réglementation concernant les signatures pour leur institution.
 
-8
-
-Finances et comptabilité du domaine des EPF. O
-
 Section 3
 
 Gestion des risques
@@ -614,8 +628,6 @@ Gestion des risques
 Art. 29
 
 Compétences
-
-414.123
 
 1 Le Conseil des EPF, les EPF et les établissements de recherche procèdent à une
 
@@ -667,7 +679,12 @@ b.
 
 une augmentation de la contribution financière de la Confédération et, si nécessaire, du plafond des dépenses.
 
+9
+
+414.123
 Art. 31
+
+Haute école
 
 Obligation d’informer
 
@@ -686,13 +703,6 @@ Plan financier
 1 Le Conseil des EPF met à jour annuellement le plan financier du domaine des EPF
 
 pour les trois années suivant l’exercice budgétaire.
-
-9
-
-414.123
-
-Haute école
-
 2 Les EPF et les établissements de recherche fournissent les données nécessaires au
 
 Conseil des EPF.
@@ -735,7 +745,14 @@ de recherche et les services fédéraux
 Les prestations des services fédéraux en faveur du domaine des EPF ainsi que les
 prestations des EPF ou des établissements de recherche en faveur d’autres unités de
 l’administration fédérale sont facturées réciproquement.
+
+10
+
+Finances et comptabilité du domaine des EPF. O
+
 Art. 36
+
+414.123
 
 Trésorerie
 
@@ -754,8 +771,6 @@ l’opération.
 
 3 Les sûretés sont fournies sous forme:
 
-10
-
 a.
 
 de dépôts en espèces;
@@ -764,8 +779,6 @@ b.
 
 de cautionnements solidaires;
 
-Finances et comptabilité du domaine des EPF. O
-
 c.
 
 de garanties bancaires;
@@ -773,8 +786,6 @@ de garanties bancaires;
 d.
 
 de cédules hypothécaires et d’hypothèques;
-
-414.123
 
 e.
 
@@ -793,12 +804,12 @@ Art. 38
 Abrogation d’un autre acte
 
 L’ordonnance du Conseil des EPF du 5 février 2004 sur la comptabilité du domaine
-des EPF3 est abrogée.
+des EPF4 est abrogée.
 Art. 39
 
 Modification d’autres actes
 
-…4
+…5
 Art. 40
 
 Disposition transitoire
@@ -811,8 +822,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2015.
 
-3
 4
+5
 
 [RO 2004 3309]
 Les mod. peuvent être consultées au RO 2014 4579.
@@ -828,76 +839,73 @@ Annexe 1
 
 Différences par rapport aux normes IPSAS dans les comptes
 annuels des EPF et des établissements de recherche
-No de la norme IPSAS Différences
+No de la norme IPSAS
+
+Différences
 
 IPSAS 18
 
-12
+Les EPF et les établissements de recherche ne doivent pas
+établir de rapport sectoriel. Le Conseil des EPF peut en décider
+autrement dans ses directives.
 
-Les EPF et les établissements de recherche ne doivent pas établir
-de rapport sectoriel. Le Conseil des EPF peut en décider autrement
-dans ses directives.
+12
 
 Finances et comptabilité du domaine des EPF. O
 
 414.123
-Annexe 2
+Annexe 26
 (art. 4, al. 2, et 16, al. 5)
 
 Concrétisations des normes IPSAS concernant la consolidation
 des comptes annuels du domaine des EPF, du Conseil des EPF,
 des EPF et des établissements de recherche
-No de la norme IPSAS Concrétisations
+No de la norme IPSAS
 
-IPSAS 6, 7, 8
+Concrétisations
 
-1. Les participations dans des personnes morales sont intégrées et
-publiées dans les comptes annuels consolidés du domaine des
-EPF, du Conseil des EPF, des EPF et des établissements de
-recherche à partir d’un total du bilan de 5 millions de francs
-(pour les unités contrôlées: IPSAS 6) ou d’une part de capital
-propre de 2 millions de francs (pour les unités exposées à une
-influence notable: IPSAS 7, 8). Lorsque les personnes morales
-ne remplissent pas les critères mentionnés, leur nombre et le
-total de leurs bilans doivent être indiqués dans l’annexe.
+35, 36, 37, 38
+
+1. Les participations dans des personnes morales sont intégrées
+et publiées dans les comptes annuels consolidés du domaine
+des EPF, du Conseil des EPF, des EPF et des établissements
+de recherche à partir d’un total du bilan de 5 millions de
+francs (pour les unités contrôlées: IPSAS 35) ou d’une part de
+capital propre de 2 millions de francs (pour les unités
+exposées à une influence notable: IPSAS 36; pour les unités
+contrôlées conjointement: IPSAS 37). Lorsque les personnes
+morales ne remplissent pas les critères mentionnés, leur
+nombre et le total de leurs bilans doivent être publiés dans
+l’annexe.
 2. Les participations dans des sociétés simples sont intégrées et
 publiées dans les comptes annuels consolidés du domaine des
 EPF, du Conseil des EPF, des EPF et des établissements de
 recherche à partir d’un chiffre d’affaires annuel de 0,5 million
-de francs ou d’un total du bilan de 5 millions de francs. Concernant les autres sociétés simples, à l’exception de celles destinées
-à réaliser des tâches de recherche communes (coopérations en
-matière de recherche), leur nombre et le total de leurs bilans
-doivent être indiqués dans l’annexe.
-3. Concernant les participations dans des fondations, des associations et des coopératives qui recèlent des avantages directs ou
-indirects ainsi que des risques revenant au Conseil des EPF, à
-l’EPF ou à l’établissement de recherche, les cas de figure suivants sont assimilés à une situation de contrôle voire
-d’influence notable:
-a. un contrôle est exercé lorsque le Conseil des EPF, l’EPF ou
-l’établissement de recherche peut approuver des décisions de
-fond ou s’y opposer ou qu’il détient plus de 50 % des droits
-de vote;
-b. une influence notable est exercée lorsque le Conseil des EPF,
-l’EPF ou l’établissement de recherche détient entre 20 et
-50 % des droits de vote.
-4. Si le pourcentage de participation au sens du ch. 3 ne peut pas
-être déterminé sur la base des statuts ou d’autres documents officiels ou contrats, il est défini en fonction de la proportion des
-droits de vote au sein de l’organe de direction.
+de francs ou d’un total du bilan de 5 millions de francs.
+Concernant les autres sociétés simples, à l’exception de celles
+destinées à réaliser des tâches de recherche communes
+(coopérations en matière de recherche), leur nombre et le total
+de leurs bilans doivent être indiqués dans l’annexe.
+3. Les participations qui dépassent les seuils indiqués aux ch. 1
+et 2 pendant deux années consécutives doivent être intégrées
+et publiées l’année suivante dans les comptes annuels
+consolidés du domaine des EPF, du Conseil des EPF, des
+EPF et des établissements de recherche.
+4. Les participations qui ont déjà été intégrées et publiées au
+moins une fois dans les comptes annuels consolidés du
+domaine des EPF, du Conseil des EPF, des EPF et des
+établissements de recherche doivent continuer à l’être même
+si elles sont inférieures aux seuils susmentionnés.
+
+6
+
+Nouvelle teneur selon le ch. II de l’O du 7 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3227).
 
 13
 
 414.123
 
-Haute école
-
-No de la norme IPSAS Concrétisations
-
-5. Les participations qui dépassent les seuils indiqués aux ch. 1 et
-2 pendant deux années consécutives doivent être intégrées et
-publiées l’année suivante dans les comptes annuels consolidés
-du domaine des EPF, du Conseil des EPF, des EPF et des établissements de recherche.
-6. Les participations qui ont déjà été intégrées et publiées au moins
-une fois dans les comptes annuels consolidés du domaine des
-EPF, du Conseil des EPF, des EPF et des établissements de recherche doivent continuer à l’être même si elles sont inférieures
-aux seuils susmentionnés.
-
 14
+
+Haute école
