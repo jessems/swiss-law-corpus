@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/88129/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/88132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Beitragsleistungen an die Schulgemeinden
 (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2015)
+vom 28. September 2010 (Stand 1. Januar 2017)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -40,9 +40,8 @@ Primarschule:
 1.
 Kindergarten:
 1.67;
-2.
-Primarschule:
-1.70;
+2. * Primarschule:
+1.71;
 3. * Sekundarschule:
 2.10.
 § 3
@@ -116,9 +115,9 @@ Betriebspauschale
 2. * Primarschule:
 3. * Sekundarschule:
 
-3 950.–;
-5 650.–;
-7 450.–.
+Fr. 4 500.–;
+Fr. 6 400.–;
+Fr. 8 600.–.
 
 3. Weitere Leistungen
 § 11
@@ -142,23 +141,26 @@ Fr. 500.– pro anerkannte Schülerin oder anerkannten Schüler aus. *
 
 RRV Beitragsverordnung
 
+§ 13a * Integrationsklassen
+1 Der Kanton leistet für Mehrkosten, die mit der Führung der Integrationskurse im
+Rahmen des kantonalen Integrationsprogramms anfallen, eine jährliche Pauschale
+von Fr. 70 000.– pro Integrationsklasse. Das Departement schliesst mit den verantwortlichen Schulgemeinden Leistungsvereinbarungen ab.
 § 14
 Abgangsentschädigung
 1 Abgangsentschädigungen nach § 22 der Verordnung des Regierungsrates über die
 Rechtsstellung der Lehrpersonen an den Volksschulen 1) werden zu 80 % vom
 Kanton übernommen.
-§ 15
-Primarschulgemeinde ohne Sekundarschule
-1 Bei Schulgemeinden, die keiner Sekundarschulgemeinde angehören, wird der anzurechnende Ertrag auf 68 Steuerprozente angehoben.
+§ 15 *
+
+…
 
 4. Verfahrensvorschriften
 § 16
 Anzahl Schülerinnen und Schüler
 1 Die Anzahl Schülerinnen und Schüler pro Kalenderjahr und der Anteil ausländischer Schülerinnen und Schüler aus fremdsprachigen Ländern ergibt sich aus dem
 Durchschnitt der Schülerbestände am 15. Februar und 15. September.
-2 Schülerinnen und Schüler, deren Schulort sich nach § 36 Absatz 1 des Gesetzes
-über die Volksschule 2) ausserhalb des Kantons befindet, werden bei der Ermittlung
-der massgebenden Schülerzahl nicht angerechnet. Das Departement regelt die Anrechnung weiterer Sonderfälle.
+2 Schülerinnen und Schüler, deren Wohn- oder tatsächlicher Aufenthaltsort sich ausserhalb des Kantons befindet, werden bei der Ermittlung der massgebenden Schülerzahl nicht angerechnet. Vorbehalten bleiben anderslautende Vereinbarungen in
+Staatsverträgen. Das Departement regelt die Anrechnung weiterer Sonderfälle. *
 3 Erfolgt durch die Schulaufsicht eine Umteilung im Rahmen von § 36 Absatz 2 des
 Gesetzes über die Volksschule oder besucht eine Schülerin oder ein Schüler im Rahmen der Begabtenförderung eine andere Schule, werden die Schülerinnen und Schüler dieser Schulgemeinde angerechnet.
 § 17
@@ -169,20 +171,21 @@ Jahr.
 Bekanntgabe der Daten und Säumnisfolgen
 1 Das Amt legt die zu erhebenden Daten, die Fristen und die Form der Bekanntgabe
 fest, welche zur Festlegung der Berechnungselemente notwendig sind. *
-2 Säumigen Schulgemeinden ist eine Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumnisfolgen. *
-3 Nach unbenütztem Ablauf der Nachfrist verfällt bei beitragsberechtigten Schulgemeinden der Beitragsanspruch. Bei ausgleichszahlungspflichtigen Schulgemeinden
-legt das Amt die Ausgleichszahlung nach Ermessen fest.
+
 1)
-2)
 
 4
 
 411.114
-411.11
 
 RRV Beitragsverordnung
 
 411.611
+
+Säumigen Schulgemeinden ist eine Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumnisfolgen. *
+3 Nach unbenütztem Ablauf der Nachfrist verfällt bei beitragsberechtigten Schulgemeinden der Beitragsanspruch. Bei ausgleichszahlungspflichtigen Schulgemeinden
+legt das Amt die Ausgleichszahlung nach Ermessen fest.
+2
 
 § 19
 Festlegung der Beiträge
@@ -233,6 +236,7 @@ Erlass
 § 1 Abs. 3
 § 2 Abs. 1, 3.
 § 2 Abs. 2
+§ 2 Abs. 2, 2.
 § 2 Abs. 2, 3.
 § 3 Abs. 3
 §5
@@ -242,12 +246,18 @@ Erlass
 § 9 Abs. 3
 § 10 Abs. 1, 1.
 § 10 Abs. 1, 1.
+§ 10 Abs. 1, 1.
 § 10 Abs. 1, 2.
 § 10 Abs. 1, 2.
+§ 10 Abs. 1, 2.
+§ 10 Abs. 1, 3.
 § 10 Abs. 1, 3.
 § 10 Abs. 1, 3.
 § 12 Abs. 1
 § 13
+§ 13a
+§ 15
+§ 16 Abs. 2
 § 18 Abs. 1
 § 18 Abs. 2
 § 21
@@ -264,6 +274,7 @@ Beschluss
 17.12.2013
 12.08.2014
 20.12.2011
+06.12.2016
 12.08.2014
 18.12.2012
 28.05.2013
@@ -273,12 +284,18 @@ Beschluss
 17.12.2013
 17.12.2013
 12.08.2014
+06.12.2016
 17.12.2013
 12.08.2014
+06.12.2016
 17.12.2013
 12.08.2014
+06.12.2016
 12.08.2014
 12.08.2014
+06.12.2016
+06.12.2016
+06.12.2016
 17.12.2013
 17.12.2013
 17.12.2013
@@ -293,6 +310,7 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2012
+01.01.2017
 01.01.2015
 01.01.2013
 01.01.2014
@@ -302,12 +320,18 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2017
 01.01.2014
 01.01.2015
+01.01.2017
 01.01.2014
 01.01.2015
+01.01.2017
 01.01.2015
 01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -318,6 +342,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -336,7 +361,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
+eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -351,6 +382,7 @@ ABl. 39/2010
 51/2013
 33/2014
 51/2011
+49/2016
 33/2014
 51/2012
 22/2013
@@ -360,12 +392,18 @@ ABl. 39/2010
 51/2013
 51/2013
 33/2014
+49/2016
 51/2013
 33/2014
+49/2016
 51/2013
 33/2014
+49/2016
 33/2014
 33/2014
+49/2016
+49/2016
+49/2016
 51/2013
 51/2013
 51/2013
