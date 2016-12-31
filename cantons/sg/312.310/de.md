@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.310"
 title: "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren"
 lang: "de"
-version: "2013-03-07"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.310/versions/1438/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.310/versions/2265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16907"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
 
-vom 06.07.2006 (Stand 07.03.2013)
+vom 06.07.2006 (Stand 01.01.2017)
 
 Gestützt auf Art. 12 und 12<sup>ter</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^1] (IKV) und Art. 13 der Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie (Verordnung Ausland) vom 22. November 2012
 
@@ -39,8 +39,8 @@ der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinn
   -  Gebühr für die Anerkennung einer ausländischen Berufsqualifikation sowie für die Nachprüfung der Qualifikation von Dienstleistungserbringenden gemäss Art. 8 VO Ausland je: Fr. 400.–
   -  Ist die Prüfung des Anerkennungsgesuchs bzw. die Nachprüfung der Qualifikation sehr aufwendig, kann die Gebühr angemessen erhöht werden, jedoch höchstens auf je: Fr. 1000.–
 - 4.
-  -  Entscheide der Rekurskommission betreffend ausländische Berufsqualifikationen und nach Art. 24 des Reglementes für die interkantonale Prüfung in Osteopathie: Fr. 1000.–
-  -  Ist das Beschwerdeverfahren sehr aufwendig, kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 2000.–
+  -  Entscheide der Rekurskommission betreffend ausländische Berufsqualifikationen und gemäss Art. 24 des Reglements für die interkantonale Prüfung in Osteopathie: Fr. 1500.–
+  -  Ist das Beschwerdeverfahren sehr aufwändig, kann die Spruchgebühr angemessen erhöht werden, jedoch höchstens auf Fr. 3000.–
 - 5. Gebühr für das Ausstellen von Bescheinigungen an Personen mit einer schweizerischen Berufsqualifikation, die ihren Beruf im Ausland ausüben wollen: Fr. 100.–
 - 6. Schriftliche Auskunftserteilung mit erheblichem Aufwand: Fr. 100.– bis 300.–
 
@@ -54,7 +54,7 @@ der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinn
 
 ###### Art. 4\* In-Kraft-Treten
 
-<sup>1</sup> Diese Verordnung ist gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen in Kraft getreten. Die Änderung tritt mit der Annahme durch den Vorstand in Kraft. Die Änderung vom 7. März 2013 tritt gleichzeitig mit dem Beschluss des Gemischten Ausschusses zur Übernahme der Richtlinie 2005/36/EG in Kraft.
+<sup>1</sup> Die Änderung vom 2. Juni 2016 tritt gleichzeitig mit der revidierten interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (IKV) in Kraft.\*
 
 nGS 44–80
 
@@ -68,8 +68,11 @@ nGS 44–80
 | Art. 1 | geändert | 48–81 | 07.03.2013 | 07.03.2013 |
 | Art. 2 | geändert | 45–67 | 01.07.2010 | *keine Angabe* |
 | Art. 2 | geändert | 48–81 | 07.03.2013 | 07.03.2013 |
+| Art. 2, Abs. 1, 4., a) | geändert | - | 02.06.2016 | 01.01.2017 |
+| Art. 2, Abs. 1, 4., b) | geändert | - | 02.06.2016 | 01.01.2017 |
 | Art. 3 | geändert | 45–67 | 01.07.2010 | *keine Angabe* |
 | Art. 4 | geändert | 48–81 | 07.03.2013 | 07.03.2013 |
+| Art. 4, Abs. 1 | geändert | - | 02.06.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -83,6 +86,9 @@ nGS 44–80
 | 07.03.2013 | 07.03.2013 | Art. 1 | geändert | 48–81 |
 | 07.03.2013 | 07.03.2013 | Art. 2 | geändert | 48–81 |
 | 07.03.2013 | 07.03.2013 | Art. 4 | geändert | 48–81 |
+| 02.06.2016 | 01.01.2017 | Art. 2, Abs. 1, 4., a) | geändert | - |
+| 02.06.2016 | 01.01.2017 | Art. 2, Abs. 1, 4., b) | geändert | - |
+| 02.06.2016 | 01.01.2017 | Art. 4, Abs. 1 | geändert | - |
 
 [^1]: sGS 230.31.
 [^2]: Im Amtsblatt veröffentlicht am 20. Juli 2009, ABl 2009, 2154 f.; in Vollzug ab 14. Mai 2009.
