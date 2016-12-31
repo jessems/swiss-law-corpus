@@ -1,150 +1,165 @@
 ---
 jurisdiction: "TI"
 number: "835.130"
-title: "Regolamento concernente la pulizia periodica degli impianti calorici a combustione"
+title: "Regolamento sugli impianti calorici a combustione"
 lang: "it"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/110407/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/110409/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20635"
 format: "pdf"
 ---
 
-9.2.2.2
+835.130
+
 Regolamento
-concernente la pulizia periodica degli impianti calorici
-a combustione
-(dell’11 settembre 2013)
+sugli impianti calorici a combustione
+(RICC)
+(del 26 ottobre 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli articoli 41f e 41g della legge edilizia cantonale del 13 marzo 1991 (LE),
+visto l’art. 41f della legge edilizia cantonale del 13 marzo 1991;
 decreta:
-Scopo e campo di applicazione
-1Gli impianti a combustione, costituiti da aggregato di combustione e impianto di
+Principio e campo di applicazione
+1Gli impianti calorici a combustione, costituiti da aggregato di combustione e impianto
 Art. 1
-evacuazione dei gas combusti, devono essere controllati periodicamente e, se necessario, puliti
-allo scopo di prevenire pericolosi malfunzionamenti e/o l’innesco di incendi.
+di evacuazione dei gas combusti (in seguito: impianti), devono essere oggetto di un regolare
+controllo visivo e, se necessario, di un’adeguata pulizia allo scopo di prevenire pericolosi
+malfunzionamenti e/o l’innesco di incendi.
 2Il presente regolamento non si applica agli impianti d’incenerimento di rifiuti solidi urbani e di rifiuti
 speciali.
-Frequenza minima dei controlli
-1I controlli e le pulizie devono avvenire con intervalli adeguati. In caso di due pulizie
+Obblighi del proprietario
+1Il proprietario dell’impianto è responsabile del suo buon funzionamento.
 Art. 2
-all’anno, almeno una deve essere eseguita nel periodo in cui l’impianto è in funzione.
-2La frequenza minima dei controlli e delle pulizie è indicata nell’allegato 1. Essa si riferisce ad un
-funzionamento non perturbato dell’impianto a combustione, per un tempo di utilizzo ordinario ed in
-condizioni di insudiciamento normalmente prevedibili.
-Vigilanza
-1La vigilanza sulla frequenza dei controlli e della pulizia degli impianti spetta ai
+2In particolare egli è tenuto a:
+a) predisporre delle corrette condizioni di esercizio;
+b) assicurare l’esecuzione dei controlli visivi, della pulizia e della manutenzione conformemente
+ai disposti di questo regolamento e allo stato della tecnica;
+c) consentire alle persone abilitate di accedere all’impianto per l’esecuzione degli interventi
+richiesti.
+3La regolazione e la manutenzione della fiamma devono essere eseguite da tecnici specializzati.
+Controlli visivi e pulizia
+a) frequenza
+1I controlli visivi e la pulizia devono essere eseguiti con la frequenza minima stabilita
 Art. 3
-municipi.
-2Essi aggiornano il catasto degli impianti secondo le disposizioni cantonali e provvedono a
-registrare l’avvenuto controllo o pulizia sulla scorta della certificazione rilasciata dallo
-spazzacamino o tramite copie delle fatture.
-3Lo spazzacamino, ad ogni intervento, ha l’obbligo di trasmettere al municipio la certificazione
-dell’avvenuto controllo o pulizia o la copia delle fatture.
-4I municipi possono ordinare controlli e pulizie supplementari.
-Persone autorizzate
+nell’allegato 1.
+2Tale frequenza si riferisce ad un funzionamento non perturbato dell’impianto a combustione, per
+un tempo di utilizzo ordinario ed in condizioni di insudiciamento normalmente prevedibili.
+3Qualora siano richieste due pulizie all’anno, almeno una deve essere eseguita nel periodo in cui
+l’impianto è in funzione.
+b) spazzacamini abilitati
+1I controlli visivi e la pulizia degli impianti possono essere eseguiti soltanto da imprese
 Art. 4
-Il controllo e la pulizia devono essere svolti:
-a) per gli aggregati di combustione e gli impianti di evacuazione dei gas combusti, da
-spazzacamini autorizzati ai sensi dell’art. 5;
-b) per gli aggregati di combustione alimentati automaticamente con combustibili solidi (stufe a
-pellet, impianti a pellet o a cippato, ecc.), da spazzacamini autorizzati che abbiano
-frequentato i corsi specifici sui relativi tipi di impianto, organizzati dalle associazioni specifiche
-e riconosciute dal Dipartimento del territorio (in seguito Dipartimento);
-c) per gli aggregati di combustione alimentati a gas, da spazzacamini abilitati in possesso della
-certificazione rilasciata dalla SSIGA per il controllo e i lavori di pulizia sugli impianti di
-riscaldamento a gas.
-Rilascio dell’autorizzazione
-1L’autorizzazione ad esercitare le attività di controllo e pulizia degli impianti a
+di spazzacamino iscritte nell’apposito albo ai sensi della legge sulle imprese artigianali del 24
+marzo 2015 (LIA). In tale contesto i lavori devono essere svolti da persone in possesso di un
+attestato federale di capacità (AFC) di spazzacamino.
+2Per le persone che eseguono materialmente i controlli visivi e la pulizia degli impianti alimentati
+automaticamente con combustibili solidi, quali ad esempio pellets, trucioli e cippato, è inoltre
+richiesto il relativo certificato rilasciato dalla Società Cantonale Spazzacamini Ticino (SCST).
+3I controlli visivi e la pulizia degli impianti alimentati a gas sono subordinati, oltre che alle
+condizioni di cui al capoverso 1, pure al possesso dell’apposito certificato rilasciato dalla Società
+Svizzera dell’industria del Gas e delle Acque (SSIGA).
+4L’elenco degli spazzacamini in possesso di AFC come pure di quelli abilitati ai sensi dei
+capoversi 2 e 3, con l’indicazione degli impianti sui quali essi possono operare, è allestito e tenuto
+a giorno dai Servizi generali del Dipartimento del territorio ed è pubblicato su internet.
+L’inserimento di un nominativo nell’elenco ha luogo su richiesta dell’interessato e previa
+presentazione degli attestati e dei certificati richiesti. Ogni cambiamento dev’essere notificato
+entro il termine di un mese.
+c) modalità di esecuzione dei controlli
+1Lo spazzacamino abilitato controlla visivamente il mantenimento del buono stato di
 Art. 5
-combustione sul territorio cantonale è rilasciata dal Dipartimento.
-2Il rilascio dell’autorizzazione è subordinato al possesso dell’attestato federale di capacità nella
-professione di spazzacamino o di un attestato almeno equipollente e, per il controllo e pulizia di
-aggregati di combustione alimentati a gas, dell’ulteriore certificazione SSIGA.
-3L’elenco delle persone autorizzate ad esercitare la professione è tenuto dal Dipartimento ed
-aggiornato una volta all’anno. Tutti i cambiamenti che intervengono rispetto alla lista ufficiale
-devono essere segnalati dagli interessati al Dipartimento.
-4L’elenco viene pubblicato una volta all’anno sul Foglio ufficiale cantonale.
-Obblighi
+pulizia dell’impianto e se del caso procede con la sua pulizia.
+1
 
-1Il proprietario dell’impianto è tenuto ad adottare tutte le misure atte a garantire un
+835.130
+2Qualora riscontrasse delle inosservanze dal profilo della protezione antincendio egli le segnala al
+
+proprietario e al municipio.
+3Le acque risultanti dalla pulizia delle caldaie devono essere smaltite come rifiuti speciali
+conformemente all’ordinanza sul traffico dei rifiuti del 22 giugno 2005 (OTRif) oppure devono
+essere pretrattate; in tal caso il loro scarico nella canalizzazione pubblica può avvenire solo previa
+autorizzazione della Sezione protezione aria, acqua e suolo (SPAAS).
+4Per lo smaltimento dei rifiuti speciali o altri rifiuti soggetti a controllo conformemente ai disposti
+dell’OTRif deve essere richiesta l’assegnazione di un numero di esercizio VEVA alla SPAAS.
+5Al termine di ogni intervento lo spazzacamino è tenuto ad inserire la relativa attestazione
+nell’apposito registro di controllo accessibile su internet e gestito dalla SCST.
+d) tariffa
 Art. 6
-corretto funzionamento ed un’adeguata manutenzione, in conformità con l’allegato 1.
-2Lo spazzacamino chiamato ad eseguire la pulizia di un impianto segnala, nell’ambito specifico, al
-proprietario ed al municipio eventuali inosservanze riscontrate rispetto alla corretta applicazione
-delle direttive dell’Associazione svizzera degli istituti cantonali di assicurazione contro gli incendi.
-3Il municipio ordina l’esecuzione degli interventi di pulizia omessi e/o il ripristino dello stato di
-sicurezza degli impianti calorici a combustione e dei locali che li ospitano. In caso di inadempienza
-del proprietario le spese dell’intervento sostitutivo sono a carico di quest’ultimo.
-4Le acque risultanti dalla pulizia delle caldaie devono essere smaltite come rifiuti speciali
-conformemente ai disposti dell'Ordinanza sul traffico dei rifiuti del 22 giugno 2005 (OTRif) oppure
-devono essere pretrattate; in tal caso il loro scarico nella canalizzazione pubblica può avvenire
-solo previa autorizzazione della Sezione protezione aria, acqua e suolo.
-5Per lo smaltimento dei rifiuti speciali o altri rifiuti soggetti a controllo conformemente ai disposti
-dell’OTRif deve essere richiesta l’assegnazione di un numero di esercizio VEVA alla Sezione
-protezione aria, acqua e suolo.
-
-Tariffa
+Per le prestazioni dello spazzacamino la tariffa massima applicabile è stabilita
+nell’allegato 2.
+Compiti dei municipi
+1Il municipio vigila sulla corretta esecuzione dei controlli visivi e della pulizia degli
 Art. 7
-La tariffa massima applicabile per le prestazioni dello spazzacamino è stabilita
-all’allegato 2.
+impianti accedendo al registro di controllo di cui all’art. 5 cpv. 5.
+2Qualora, malgrado richiamo, il proprietario di un impianto non si attenesse agli obblighi di cui
+all’art. 2, il municipio gli ordina l’esecuzione dei necessari provvedimenti di controllo e pulizia.
+3Restano riservate le ulteriori competenze del municipio stabilite dalla legislazione edilizia.
 Norma transitoria
 Art. 8
-Per gli spazzacamini non ancora in possesso dei requisiti previsti dall’art. 4 lett. b) e c),
-è concesso un termine di due anni dall’entrata in vigore del presente regolamento per ottenere le
-rispettive certificazioni.
+Gli spazzacamini già attivi al momento dell’entrata in vigore di questo regolamento
+devono inoltrare la richiesta di cui all’art. 4 cpv. 4, corredata dei certificati, entro un anno
+dall’entrata in vigore del presente regolamento.
 Disposizioni finali
-1Il Decreto esecutivo concernente la pulizia periodica degli impianti calorici a
+1Il regolamento concernente la pulizia periodica degli impianti calorici a combustione
 Art. 9
-combustione del 19 settembre 1979 è abrogato.
-2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
-entra in vigore il 1 ottobre 2013.
+dell’11 settembre 2013 è abrogato.
+2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il 1°
+gennaio 2017.
 
-Pubblicato nel BU 2013, 387.
-
+Pubblicato nel BU 2016, 433.
 Allegato 1
 Numero minimo di controlli o pulizie
-I
+I Impianti a combustione destinati al riscaldamento di locali o di acqua sanitaria oppure alla
+cottura di cibi (esclusi i fornelli a gas)
+1
+1.1
+1.2
+2
+2.1
+2.2
+2.3
+3
+3.1
+3.2
+3.3
+4
 
-Impianti a combustione destinati al riscaldamento di locali o di acqua sanitaria oppure
-alla cottura di cibi (esclusi i fornelli a gas)
+2
 
-1 Impianti alimentati con combustibili solidi
-1.1 Installazioni di riscaldamento primario
-1.2 Installazioni di riscaldamento secondario
-2 Impianti alimentati con combustibili liquidi
-2.1 Impianti ad evaporazione d’olio (stufe a nafta)
-2.2 Impianti ad aria soffiata con potenza termica
+Impianti alimentati con combustibili solidi
+Installazioni di riscaldamento primario
+Installazioni di riscaldamento secondario
+Impianti alimentati con combustibili liquidi
+Impianti ad evaporazione d’olio (stufe a nafta)
+Impianti ad aria soffiata con potenza termica
 nominale ≤ 70 kW
-2.3 Impianti ad aria soffiata con potenza termica
+Impianti ad aria soffiata con potenza termica
 nominale > 70 kW
-3 Impianti alimentati con combustibili gassosi
-3.1 Impianti ad aria soffiata con potenza termica
+Impianti alimentati con combustibili gassosi
+Impianti ad aria soffiata con potenza termica
 nominale ≤ 70 kW
-3.2 Impianti ad aria soffiata con potenza termica
+Impianti ad aria soffiata con potenza termica
 nominale > 70 kW
-3.3 Impianti con bruciatore atmosferico
-4 Impianti funzionanti con 2 combustibili
+Impianti con bruciatore atmosferico
+Impianti funzionanti con due combustibili
 
-2 volte all’anno
-1 volta all’anno*
-2 volte all’anno
-1 volta all’anno
-2 volte all’anno
-
-1 volta ogni 2 anni
-1 volta all’anno
-1 volta ogni 2 anni
+due volte all’anno
+una volta all’anno*
+due volte all’anno
+una volta all’anno
+due volte all’anno
+una volta ogni due anni
+una volta all’anno
+una volta ogni due anni
 I termini d’intervento indicati alle
 cifre I.1, I.2 e I.3 sono applicabili
 per analogia, in funzione della
 durata di esercizio per ciascun
 combustibile.
 
-* In caso di accensioni sporadiche la necessità di intervento è da concordare col proprietario, il
-suo rappresentante o l’usufruttuario dell’impianto.
+835.130
+*In caso di accensioni sporadiche la necessità di intervento è da concordare col proprietario, il suo
+rappresentante o l’usufruttuario dell’impianto.
 II Impianti a combustione professionali ed industriali
-
 Si fa riferimento a impianti che non ricadono sotto la precedente classificazione, come gli
 affumicatoi, le caldaie per la produzione di formaggi, i forni di pasticceria o di pizzeria, le caldaie a
 vapore, i forni per la smaltatura, gli essiccatoi, ecc.
@@ -166,7 +181,6 @@ Tariffa massima applicabile per singolo intervento per le prestazioni dello spaz
 2.8
 3
 3.1
-3.2
 4
 4.1
 4.2
@@ -174,78 +188,83 @@ Tariffa massima applicabile per singolo intervento per le prestazioni dello spaz
 4.4
 4.5
 4.6
+4.7
 5
 6
 6.1
 6.2
 6.3
 6.4
+6.5
 7
 7.1
 7.2
 7.3
 8
-
 9
+10
 
-Canna fumaria
-Canna fumaria fino a tre piani
-fr. 23.15
+Condotto di evacuazione dei gas combusti
+Condotto di evacuazione dei gas combusti fino a tre piani fr. 25.00
+fr. 3.00
 Supplemento per ogni piano
-fr. 1.90
-Canne fumarie industriali
+Condotto di evacuazione dei gas combusti industriali
 a regia oraria
 Stufe
 Stufa a legna utilizzata per il riscaldamento di locali
-fr. 48.45
+fr. 65.00
 Stufa economica
-fr. 30.55
-Stufa alberghiera
-a regia oraria
-Stufa ad aria calda
-fr. 70.55
-Stufa a nafta compreso filtro
-fr. 61.05
-Caminetto compreso canna fumaria (lavoro eseguito
-a regia oraria
-assieme ad altri lavori di pulizia)
-Caminetto compreso canna fumaria (considerato quale fr. 79.65
-unico lavoro di pulizia)
+fr. 45.00
+Stufa a pellet esclusi parti amovibili e motori
+fr. 85.00
+Stufa a olio combustibile
+fr. 85.00
+Stufa a olio combustibile automatica
+fr. 105.00
+Caminetto compreso condotto d’evacuazione dei gas
+fr. 80.00
+combusti (lavoro eseguito assieme ad altri lavori di pulizia)
+Caminetto compreso condotto d’evacuazione dei gas
+fr. 100.00
+combusti (considerato qual unico lavoro di pulizia)
 Supplemento per smontaggio, pulizia e rimontaggio
 a regia oraria
-inserti
-Tubi e canali
-Tubi smontabili, al metro
-fr. 3.50
-Canali laterali (non accessibili)
-fr. 3.50
+elementi; pulizia parti meccaniche; prova di funzionamento
+Tubi di raccordo
+Tubi di raccordo, al metro
+fr. 5.00
 Riscaldamenti
 Tariffa di base
-fr. 60.00
+fr. 75.00
 Fino a 150 kW, ogni kW
-fr. 0.70
+fr. 1.00
 Da 151 kW fino a 250 kW, ogni kW
-fr. 0.50
+fr. 0.80
 Oltre 250 kW, ogni kW
-fr. 0.15
+fr. 0.45
 Trattamento chimico
 a regia oraria
 Lavaggio chimico
 a regia oraria
+Supplemento per smontaggio, pulizia e rimontaggio
+a regia oraria
+elementi; pulizia parti meccaniche; prova di funzionamento
 Impianti artigianali
 a regia oraria
 Lavori
 a regia oraria
 Maestro spazzacamino
-fr. 80.55
-Spazzacamino
-fr. 66.70
+fr. 110.00
+Capo squadra
+fr. 100.00
+Spazzacamino AFC
+fr. 85.00
 Aiuto spazzacamino
-fr. 47.50
+fr. 60.00
 Apprendista
-1° anno fr. 25.85
-2° anno fr. 35.20
-3° anno fr. 42.15
+1° anno fr. 25.00
+2° anno fr. 35.00
+3° anno fr. 45.00
 Lavori festivi e fuori orario
 Sabato secondo contratto lavorativo
 aumento del 50%
@@ -256,13 +275,12 @@ aumento del 50%
 Fatturazione minima
 Il totale della fattura
 per un intervento è al
-minimo di fr. 66.15
+minimo di fr. 85.00
 Spostamento
 Nessun costo deve
 essere fatturato al
 cliente
-La fatturazione a regia può essere applicata solo per il
-controllo e la pulizia degli impianti a gas atmosferici,
-per gli impianti a combustibili solidi alimentati
-automaticamente e per i lavori la cui durata non è
-prevedibile.
+Aggiornamento registro di controllo
+fr. 2.00
+
+3
