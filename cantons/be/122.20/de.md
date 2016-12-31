@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/132420/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/132424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Ausländer- und zum Asylgesetz (EG AuG und
 AsylG)
-vom 20.01.2009 (Stand 01.11.2013)
+vom 20.01.2009 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 12 der Bundesverfassung 1) und Artikel 29 der
@@ -33,6 +33,7 @@ Ebene.
 
 2 Zuständigkeiten im ausländerrechtlichen Bereich
 Art. 2
+Zuständigkeiten *
 1
 Der Regierungsrat bestimmt durch Verordnung die für den Vollzug des AuG
 zuständigen Stellen der Polizei- und Militärdirektion und der Volkswirtschaftsdirektion.
@@ -64,6 +65,15 @@ Er kann die Verfügungskompetenz beim Vollzug des AuG ganz oder teilweise
 den Gemeinden übertragen. Gegen Verfügungen der Gemeindeorgane kann
 bei der Polizei- und Militärdirektion Beschwerde geführt werden. Für das Beschwerdeverfahren gelten die Bestimmungen des Gesetzes vom 23. Mai 1989
 über die Verwaltungsrechtspflege (VRPG6)).
+Art. 2a *
+Interinstitutionelle Zusammenarbeit
+1
+Die zuständigen Stellen gemäss diesem Gesetz arbeiten mit anderen Institutionen zusammen, um die Eingliederung von Personen und deren finanzielle
+Unabhängigkeit zu fördern. Dazu gehören insbesondere die Organe der
+Arbeitslosenversicherung, der Invalidenversicherung und der Berufs-, Studienund Laufbahnberatung.
+2
+
+Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung.
 
 3 Sozialhilfe für Personen des Asylbereichs
 Art. 3
@@ -88,10 +98,18 @@ a
 b
 c
 
+6)
+
 die für die Gewährung der Sozialhilfe nach Absatz 1 zuständige Stelle,
 die Berechnung der Frist von sieben Jahren nach Absatz 1 Buchstaben c
 und d,
 die Voraussetzungen für die Anwendung von Absatz 1 Buchstabe d.
+
+BSG 155.21
+
+3
+
+122.20
 
 Art. 4
 Übertragung des Vollzugs
@@ -111,14 +129,6 @@ Die Polizei- und Militärdirektion setzt bei Leistungsverträgen nach Absatz 1
 eine Kommission ein und bestimmt als Kommissionsmitglieder Vertreterinnen
 und Vertreter der betroffenen Gemeinden. Sie bezeichnet die den Trägerinnen
 und Trägern zugewiesenen Gebiete.
-6)
-
-BSG 155.21
-
-3
-
-122.20
-
 4
 
 Die Kommission steht den Trägerinnen und Trägern beratend zur Seite und
@@ -143,12 +153,18 @@ Kürzung der Sozialhilfeleistungen
 1
 Die Sozialhilfeleistungen können gekürzt werden, wenn
 a
+b
 
 die bedürftige Person ihrer Mitwirkungspflicht gegenüber den für das Asylverfahren zuständigen Behörden nicht oder nur ungenügend nachkommt
 oder
-b
 ein Tatbestand nach Artikel 83 Absatz 1 AsylG erfüllt ist.
+
+122.20
+
+4
+
 2
+
 Die Leistungskürzung darf den absolut nötigen Existenzbedarf nicht berühren.
 Sie darf nur die fehlbare Person selbst treffen.
 Art. 7
@@ -159,11 +175,6 @@ Art. 8
 Anrechnung Lastenausgleich
 1
 Die Sozialhilfekosten für Personen nach Artikel 3 Absatz 1 Buchstabe d werden dem Lastenausgleich Sozialhilfe zugeführt.
-
-122.20
-
-4
-
 Art. 8a *
 Schweigepflicht, Mitteilungen an Dritte und Auskunftspflichten
 1
@@ -199,6 +210,13 @@ die Art und den Inhalt der Nothilfeleistungen.
 Die Behörde nach Artikel 3 kann zugunsten von unbegleiteten Minderjährigen
 oder anderen besonders Verletzlichen von den Bestimmungen nach Absatz 4
 Buchstabe c abweichen.
+1)
+
+BSG 860.1
+
+5
+
+122.20
 
 5 Anordnung der Ausschaffung und Zwangsmassnahmen *
 Art. 10 *
@@ -212,14 +230,6 @@ Polizei- und Militärdirektion (Art. 2 Abs. 1).
 Soweit der Regierungsrat nach Artikel 2 Absatz 3 die Verfügungskompetenz
 in ausländerrechtlichen Angelegenheiten an Gemeinden überträgt, kann auch
 die Zuständigkeit für die Anordnung der Ausschaffung und von Zwangsmassnahmen übertragen werden.
-1)
-
-BSG 860.1
-
-5
-
-122.20
-
 Art. 11
 Verfahren
 1
@@ -257,6 +267,11 @@ Die zuständige Stelle der Polizei- und Militärdirektion vollzieht die freiheit
 2
 
 Die inhaftierten Personen sind getrennt von Personen, die sich in Untersuchungshaft oder im Vollzug von Strafen und Massnahmen befinden, unterzubringen.
+
+122.20
+
+6
+
 3
 
 Den Bedürfnissen von Schutzbedürftigen und Familien mit Kindern ist bei der
@@ -269,11 +284,6 @@ und ihrer Menschenwürde.
 
 Ihre verfassungsmässigen und gesetzlichen Rechte dürfen nur soweit beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des
 Betriebs der Institution erfordern.
-
-122.20
-
-6
-
 3
 
 Der Vollzug wird so ausgestaltet, dass er den allgemeinen Lebensverhältnissen so weit als möglich entspricht, die Betreuung der inhaftierten Personen
@@ -298,15 +308,6 @@ Die Bestimmungen über Sicherheit, Ordnung und unmittelbaren Zwang der
 Artikel 55, 57, 58 und 60 des Gesetzes vom 25. Juni 2003 über den Straf- und
 Massnahmenvollzug (SMVG1)) sind für den Vollzug freiheitsentziehender
 Zwangsmassnahmen des Ausländerrechts anwendbar.
-2
-
-Verlegungen gemäss Artikel 58 Absatz 3 SMVG werden durch die Leitung der
-Institution angeordnet.
-Art. 12e * Disziplinarrecht
-1
-Die Bestimmungen über das Disziplinarrecht nach den Artikeln 75 bis 79
-SMVG sind für den Vollzug freiheitsentziehender Zwangsmassnahmen des
-Ausländerrechts anwendbar, soweit sie mit dem Haftzweck vereinbar sind.
 
 1)
 
@@ -316,6 +317,15 @@ BSG 341.1
 
 122.20
 
+2
+
+Verlegungen gemäss Artikel 58 Absatz 3 SMVG werden durch die Leitung der
+Institution angeordnet.
+Art. 12e * Disziplinarrecht
+1
+Die Bestimmungen über das Disziplinarrecht nach den Artikeln 75 bis 79
+SMVG sind für den Vollzug freiheitsentziehender Zwangsmassnahmen des
+Ausländerrechts anwendbar, soweit sie mit dem Haftzweck vereinbar sind.
 Art. 12f * Rechtsschutz
 1
 Verfügungen der Leitung der Vollzugsinstitution können mit Beschwerde bei
@@ -408,6 +418,8 @@ Beschluss
 20.03.2013
 20.03.2013
 20.03.2013
+19.11.2015
+19.11.2015
 
 Inkrafttreten
 01.01.2010
@@ -424,6 +436,8 @@ Inkrafttreten
 01.11.2013
 01.11.2013
 01.11.2013
+01.01.2017
+01.01.2017
 
 Element
 Erlass
@@ -440,6 +454,8 @@ Art. 12d
 Art. 12e
 Art. 12f
 Art. 12g
+Art. 2
+Art. 2a
 
 Änderung
 Erstfassung
@@ -455,6 +471,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+Titel geändert
 eingefügt
 
 BAG-Fundstelle
@@ -472,6 +490,8 @@ BAG-Fundstelle
 13-65
 13-65
 13-65
+16-068
+16-068
 
 122.20
 
@@ -480,6 +500,8 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2
+Art. 2a
 Art. 8a
 Titel 5
 Art. 10
@@ -496,6 +518,8 @@ Art. 12g
 
 Beschluss
 20.01.2009
+19.11.2015
+19.11.2015
 24.01.2011
 20.03.2013
 20.03.2013
@@ -512,6 +536,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2010
+01.01.2017
+01.01.2017
 01.01.2012
 01.11.2013
 01.11.2013
@@ -528,6 +554,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+Titel geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -544,6 +572,8 @@ eingefügt
 
 BAG-Fundstelle
 09-78
+16-068
+16-068
 11-104
 13-65
 13-65
