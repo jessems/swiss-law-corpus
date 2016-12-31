@@ -3,27 +3,26 @@ jurisdiction: "GL"
 number: "I F/2"
 title: "Datenschutzverordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/36917/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/213252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7334"
 format: "pdf"
 ---
 
 I F/2
-Datenschutzverordnung
-Vom 20. Mai 2003 (Stand 1. September 2014)
+Datenschutzverordnung *
+(DSV)
+Vom 20. Mai 2003 (Stand 1. Januar 2017)
 
 Der Regierungsrat,
 gestützt auf die Artikel 8, 22 und 24 des Gesetzes vom 5. Mai 2002 über den
-Schutz von Personendaten (Datenschutzgesetz)1),
+Schutz von Personendaten (Datenschutzgesetz) 1),
 beschliesst:
 
 1. Datensicherheit
 Art. 1
 
 Grundsätze
-
-1
 
 Die organisatorischen und technischen Massnahmen zur Gewährung der
 Datensicherheit richten sich nach dem Zweck, der Art sowie dem Umfang
@@ -36,11 +35,11 @@ ersetzen. Der Regierungsrat kann Richtlinien für verbindlich erklären.
 3
 Die Wirksamkeit von Massnahmen der Datensicherheit muss jederzeit
 gewährleistet sein.
+1
+
 Art. 2
 
 Verantwortlichkeiten
-
-1
 
 Die öffentlichen Organe sind für die Einhaltung der Vorschriften über die
 Datensicherheit selber verantwortlich.
@@ -53,6 +52,7 @@ Wird eine Datensammlung von mehreren öffentlichen Organen gemeinsam
 angelegt oder genutzt, haben sie vorgängig die Verantwortlichkeiten mittels
 Vereinbarung zu regeln; vorbehalten bleibt Artikel 6 Absatz 1 des Datenschutzgesetzes. Können sie sich nicht einigen, unterbreiten die kantonalen
 öffentlichen Organe die Angelegenheit dem Regierungsrat oder der Verwaltungskommission der Gerichte zum Entscheid.
+1
 
 1)
 
@@ -67,8 +67,6 @@ Art. 3
 
 Risikobeurteilung
 
-1
-
 Die öffentlichen Organe prüfen für ihre Informatiksysteme und sonstigen
 Sammlungen von Personen- und anderen Daten jeweils Art und Umfang der
 Gefährdung, insbesondere durch zufällige oder unbefugte Zerstörung, durch
@@ -77,15 +75,16 @@ Gebäuden sowie infolge von Feuer und Elementarereignissen) sowie durch
 unbefugten Zugang, unbefugte Veränderung oder unbefugtes Bekanntgeben.
 2
 Sie berücksichtigen die Eintretenswahrscheinlichkeit des Risikos und beurteilen die drohenden Schadenfolgen.
+1
+
 Art. 4
 
 Schutzziele
 
+Entsprechend den Ergebnissen der Risikobeurteilung legen die öffentlichen Organe die Schutzziele fest, namentlich im Hinblick auf die Vertraulichkeit, Integrität und Verfügbarkeit.
 1
 
-Entsprechend den Ergebnissen der Risikobeurteilung legen die öffentlichen Organe die Schutzziele fest, namentlich im Hinblick auf die Vertraulichkeit, Integrität und Verfügbarkeit.
 Art. 5
-1
 
 Massnahmen
 
@@ -94,43 +93,46 @@ Milderung der Schadenfolgen dienen.
 2
 Zur Gewährleistung der Datensicherheit können insbesondere die folgenden Massnahmen in Erwägung gezogen werden:
 a.
-Zugangskontrollen, indem nur berechtigte Personen freien Zugang zu
-Räumlichkeiten haben, in denen sich Datensammlungen oder Informatik-Geräte befinden;
+Zugangskontrollen, indem nur berechtigte Personen freien Zugang
+zu Räumlichkeiten haben, in denen sich Datensammlungen oder
+Informatik-Geräte befinden;
 b.
-Benutzerkontrollen, indem unbefugten Personen die Benutzung von
-Informatik-Geräten, mit denen Daten bearbeitet werden, verwehrt wird;
+Benutzerkontrollen, indem unbefugten Personen die Benutzung
+von Informatik-Geräten, mit denen Daten bearbeitet werden, verwehrt wird;
 c.
-Datenträgerkontrollen, indem unbefugten Personen das Lesen, Kopieren, Verändern, Zerstören oder Entfernen von Datenträgern verwehrt
-wird;
+Datenträgerkontrollen, indem unbefugten Personen das Lesen,
+Kopieren, Verändern, Zerstören oder Entfernen von Datenträgern
+verwehrt wird;
 d.
 Zugriffskontrollen gemäss Artikel 6;
 e.
-Bearbeitungskontrollen, indem das unbefugte Bearbeiten (Lesen, Kopieren, Verändern, Löschen usw.) von Daten verhindert wird;
+Bearbeitungskontrollen, indem das unbefugte Bearbeiten (Lesen,
+Kopieren, Verändern, Löschen usw.) von Daten verhindert wird;
 f.
-Eingabekontrollen, indem bei der Eingabe, Veränderung und Löschung
-von Daten die Identität der eingebenden Person und der Zeitpunkt
-festgehalten wird;
+Eingabekontrollen, indem bei der Eingabe, Veränderung und Löschung von Daten die Identität der eingebenden Person und der
+Zeitpunkt festgehalten wird;
 g.
-Transportkontrollen, indem beim Transport von Datenträgern oder bei
-der Bekanntgabe von Daten das unbefugte Lesen, Kopieren, Verändern oder Löschen verhindert wird;
+Transportkontrollen, indem beim Transport von Datenträgern oder
+bei der Bekanntgabe von Daten das unbefugte Lesen, Kopieren,
+Verändern oder Löschen verhindert wird;
 h.
 Empfängeridentifikation, damit der Empfänger von Personendaten
 identifiziert werden kann;
-i.
-Kontinuitätskontrollen, indem Vorkehrungen getroffen werden, damit
-bei einem Ausfall von Informatik-Systemen wichtige Funktionen möglichst rasch weiter erfüllt werden können;
+1
+
 2
 
 I F/2
+i.
 k.
-
-Generationenfolgekontrollen, indem verhindert wird, dass Daten infolge technologischen Wandels bei den Betriebssystemen oder Programmen nicht mehr dauerhaft erschlossen und erhalten werden können.
 
 Art. 6
 
+Kontinuitätskontrollen, indem Vorkehrungen getroffen werden, damit bei einem Ausfall von Informatik-Systemen wichtige Funktionen möglichst rasch weiter erfüllt werden können;
+Generationenfolgekontrollen, indem verhindert wird, dass Daten
+infolge technologischen Wandels bei den Betriebssystemen oder
+Programmen nicht mehr dauerhaft erschlossen und erhalten werden können.
 Zugriffskontrollen
-
-1
 
 Es dürfen nur berechtigte Personen Zugriff auf die Informatik-Systeme und
 die Datensammlungen haben.
@@ -142,29 +144,29 @@ bei elektronisch geführten Datensammlungen protokolliert werden.
 Der Zugang zu Informatik-Systemen und Datensammlungen ist mindestens
 von der Benützung von Passwörtern abhängig zu machen, die periodisch zu
 wechseln und geheim zu halten sind. Bei Personalabgängen sind die entsprechenden Passwörter unverzüglich zu sperren.
+1
+
 Art. 7
 
 Sicherung
 
-1
-
 Programme und Daten sind periodisch auf Datenträgern zu sichern sowie
 dezentralisiert und sicher aufzubewahren.
+1
+
 Art. 8
 
 Öffentliche Netze
-
-1
 
 Der Datenaustausch über öffentliche Netze soll wenn immer möglich verschlüsselt und über gesicherte Zugangspunkte erfolgen.
 2
 Zugriffe von aussen auf das kantonsinterne Netz müssen grundsätzlich
 über die bereitgestellten gesicherten Netzwerkübergänge erfolgen.
+1
+
 Art. 9
 
 Informatikarbeitsplätze ausserhalb der ordentlichen Amtsräumlichkeiten
-
-1
 
 Die Zulässigkeit der Bearbeitung von Personendaten ausserhalb der Amtsräume, der Verwendung von Programmen des Arbeitgebers auf privaten Geräten sowie von privaten Programmen und privater Peripherie auf Geräten
 des Arbeitgebers ist in den Benützungsreglementen zu regeln.
@@ -172,6 +174,7 @@ des Arbeitgebers ist in den Benützungsreglementen zu regeln.
 Die öffentlichen Organe treffen geeignete Massnahmen, damit es bei Wartungsarbeiten durch Dritte nicht zu Verletzungen der Vertraulichkeit oder zu
 unerlaubten Bearbeitungen von Daten kommt. Wenn möglich sollen dabei
 speziell überwachte Accounts eingerichtet sowie anonymisierte oder pseudonymisierte Testdaten verwendet werden.
+1
 
 3
 
@@ -180,18 +183,16 @@ Art. 10
 
 Instruktion des Personals
 
-1
-
 Die Abteilung Informatik instruiert das Personal über die Regeln betreffend
 die Datensicherheit und über die möglichen Konsequenzen bei deren Missachtung. *
 2
 Das Personal hat der Abteilung Informatik unterschriftlich zu bestätigen,
 dass es von den Benützungsregeln Kenntnis genommen hat. *
+1
+
 Art. 11
 
 Kontrollaufgaben
-
-1
 
 Die öffentlichen Organe überprüfen periodisch die Einhaltung der Schutzmassnahmen.
 2
@@ -203,43 +204,51 @@ Die Abteilung Informatik ist verpflichtet, die technischen Veränderungen im
 Bereich der Datensicherheit zu verfolgen sowie die kantonalen öffentlichen
 Organe über Neuerungen zu orientieren und Verbesserungen der Schutzmassnahmen vorzuschlagen. Sie kann dem Regierungsrat oder der Verwaltungskommission der Gerichte den Erlass von Richtlinien oder Weisungen
 beantragen. *
+1
+
 Art. 12
 
 Gemeinden
 
-1
-
 Ist eine Gemeinde an das Informatiknetz der kantonalen Verwaltung angeschlossen, sind die für die kantonalen öffentlichen Organe geltenden Vorschriften und Richtlinien über die Datensicherheit auch für sie verbindlich.
+1
 
 2. Ausführende Bestimmungen zur Bearbeitung von
 Personendaten
 Art. 12a * Register
-1
-
 Die Aufsichtsstelle holt mindestens ein Mal pro Jahr Angaben über wesentliche Änderungen bei den von den öffentlichen Organen geführten Registern
 ein und führt das zentrale öffentliche Register nach.
-Art. 13
 1
+
+Art. 13
 
 Videoüberwachung
 
-Die durch öffentliche Organe veranlasste präventiv-beobachtende Videoüberwachung ist zulässig zur Erreichung eines in einem erheblichen öffentlichen Interesse begründeten Zweckes, namentlich zum Schutz von Polizeigütern, sowie unter Beachtung der allgemein für die Bearbeitung von Personendaten geltenden Grundsätze.
+Die Videoüberwachung ist sachlich, räumlich und zeitlich auf das zum Erreichen des konkreten Zwecks Erforderliche zu beschränken. *
+2
+Die Aufsichtsstelle führt ein öffentlich zugängliches Verzeichnis von Videoüberwachungen. *
+3
+Das Verzeichnis gibt insbesondere Auskunft über: *
+a. *
+den überwachten Ort;
+b. *
+den Überwachungszweck;
+1
+
 4
 
 I F/2
-2
-
-Die aufgenommenen Bilder sind innert Wochenfrist zu vernichten, soweit
-sie nicht für den Überwachungszweck ausgewertet und aufbewahrt werden
-müssen.
-3
-Die polizeiliche Videoüberwachung zur Beschattung einer tatverdächtigen
-Person richtet sich nach den strafprozessualen Vorschriften.
+c. *
+d. *
+e. *
+f. *
 Art. 14
 
+die Art der Überwachung;
+den Überwachungsperimeter;
+die Anzahl eingesetzter Kameras;
+das für die Überwachung verantwortliche Organ.
 Aufbewahrungsfristen
-
-1
 
 Die öffentlichen Organe legen in Absprache mit den verantwortlichen Personen des zuständigen Archivs die Aufbewahrungsfristen fest, soweit sie
 nicht spezialrechtlich geregelt sind. Die Aufbewahrungsfrist begrenzt die
@@ -247,32 +256,31 @@ Dauer, während der die Personendaten zu Beweis- und Sicherungszwecken
 im Archiv aufzubewahren sind.
 2
 Nach Ablauf der Aufbewahrungsfrist entscheiden die verantwortlichen Personen des Archivs, ob die Personendaten vernichtet oder für die wissenschaftliche Forschung oder archivische Weiterverwendung weiterhin erhalten werden sollen.
+1
 
 3. Kantonale Aufsichtsstelle, Gebühren, Inkrafttreten
 Art. 15
 
 Aufsichtsstelle
 
-1
-
 Die kantonale Aufsichtsstelle (Datenschutzbeauftragte oder Datenschutzbeauftragter) ist administrativ der Staatskanzlei angegliedert; in fachlicher
 Hinsicht erfüllt sie ihre Aufgaben unabhängig und selbstständig.
 2
 Der Regierungsrat bezeichnet nach Rücksprache mit der Aufsichtsstelle deren Stellvertretung für Ausstandsfälle und längere Abwesenheiten. Vorbehalten bleibt eine anderweitige Stellvertetungs-Regelung für eine
 kantonsübergreifende Aufsichtsstelle. *
+1
+
 Art. 16
 
 Gebühren
 
-1
-
 Soweit die Behandlung eines Gesuches unter die Gebührenpflicht im Sinne
 von Artikel 22 Absatz 2 des Datenschutzgesetzes fällt, erheben die kantonalen öffentlichen Organe 60 bis 80 Franken pro Stunde Aufwand.
+1
+
 Art. 17
 
 Schlussbestimmungen und Inkrafttreten
-
-1
 
 Die öffentlichen Organe realisieren die Sicherheitsmassnahmen innert drei
 Jahren ab Inkrafttreten des Gesetzes.
@@ -281,6 +289,7 @@ Einfach umzusetzende und kostengünstige Sicherheitsmassnahmen, vor
 allem solche organisatorischer Natur, sind möglichst schon vorher zu realisieren.
 3
 Diese Verordnung tritt auf den 1. Juli 2003 in Kraft.
+1
 
 5
 
@@ -357,6 +366,106 @@ geändert
 
 SBE 2014 54
 
+30.08.2016
+
+01.01.2017
+
+Erlasstitel
+
+geändert
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 1
+
+geändert
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 2
+
+geändert
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 3
+
+geändert
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 3, a.
+
+eingefügt
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 3, b.
+
+eingefügt
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 3, c.
+
+eingefügt
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 3, d.
+
+eingefügt
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 3, e.
+
+eingefügt
+
+SBE 2016 23
+
+30.08.2016
+
+01.01.2017
+
+Art. 13 Abs. 3, f.
+
+eingefügt
+
+SBE 2016 23
+
 6
 
 I F/2
@@ -371,6 +480,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Erlasstitel
+
+30.08.2016
+
+01.01.2017
+
+geändert
+
+SBE 2016 23
 
 Art. 2 Abs. 2
 
@@ -421,6 +540,96 @@ Art. 12a
 eingefügt
 
 SBE 2014 54
+
+Art. 13 Abs. 1
+
+30.08.2016
+
+01.01.2017
+
+geändert
+
+SBE 2016 23
+
+Art. 13 Abs. 2
+
+30.08.2016
+
+01.01.2017
+
+geändert
+
+SBE 2016 23
+
+Art. 13 Abs. 3
+
+30.08.2016
+
+01.01.2017
+
+geändert
+
+SBE 2016 23
+
+Art. 13 Abs. 3, a.
+
+30.08.2016
+
+01.01.2017
+
+eingefügt
+
+SBE 2016 23
+
+Art. 13 Abs. 3, b.
+
+30.08.2016
+
+01.01.2017
+
+eingefügt
+
+SBE 2016 23
+
+Art. 13 Abs. 3, c.
+
+30.08.2016
+
+01.01.2017
+
+eingefügt
+
+SBE 2016 23
+
+Art. 13 Abs. 3, d.
+
+30.08.2016
+
+01.01.2017
+
+eingefügt
+
+SBE 2016 23
+
+Art. 13 Abs. 3, e.
+
+30.08.2016
+
+01.01.2017
+
+eingefügt
+
+SBE 2016 23
+
+Art. 13 Abs. 3, f.
+
+30.08.2016
+
+01.01.2017
+
+eingefügt
+
+SBE 2016 23
 
 Art. 15 Abs. 2
 
