@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "742.144"
-title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2016 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
+title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2017 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/69250/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/69252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13543"
 format: "pdf"
 ---
@@ -12,90 +12,77 @@ format: "pdf"
 742.144
 Regierungsratsbeschluss
 über die Festlegung der Referenztarife für das Jahr
-2016 für stationäre Behandlungen im Rahmen der
+2017 für stationäre Behandlungen im Rahmen der
 obligatorischen Krankenpflegeversicherung
-vom 16. Februar 20161
+vom 31. Januar 20171
 
-De r Regieru ngsr a t von Nidwal den,
+De r Reg ieru ngsr a t von N idw alden ,
 gestützt auf Art. 41 des Bundesgesetzes vom 18. März 1994 über die
 Krankenversicherung (KVG)2, in Ausführung von Art. 5 Ziff. 4 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die
 Krankenversicherung (Krankenversicherungsgesetz, kKVG)3,
-b e sch li e s st:
+beschliess t:
 1.
 Dieser Beschluss regelt die Referenztarife für stationäre, nicht medizinisch indizierte ausserkantonale Behandlungen nach Art. 41 Abs. 1bis
 KVG2 von Personen mit zivilrechtlichem Wohnsitz im Kanton Nidwalden
 in Spitälern ohne Leistungsauftrag des Kantons Nidwalden, jedoch mit
 Leistungsauftrag des Standortkantons.
 2.
-Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt
-eine Referenzbaserate in der Höhe von 9‘590 Franken (SwissDRG, CW
-1.0).
-1
-
-Für den Bereich der spezialisierten Zentrumsleistungen Akutsomatik
-gilt eine Referenzbaserate in der Höhe von 9‘950 Franken (SwissDRG,
+1 Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt
+eine Referenzbaserate in der Höhe von 9‘590 Franken (SwissDRG,
 CW 1.0).
-2
-
-Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von 10‘350 Franken
+2 Für den Bereich der spezialisierten Zentrumsleistungen Akutsomatik
+gilt eine Referenzbaserate in der Höhe von 9‘800 Franken (SwissDRG,
+CW 1.0).
+3 Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von 10‘650 Franken
 (SwissDRG, CW 1.0).
-3
+4 Für den Bereich der Erwachsenenpsychiatrie gilt ein Referenztarif in
+der Höhe von 625 Franken pro Aufenthaltstag.
+5 Für den Bereich der Kinder- und Jugendpsychiatrie gilt ein Referenztarif in der Höhe von 780 Franken pro Aufenthaltstag.
 
-Für den Bereich der Erwachsenenpsychiatrie gilt ein Referenztarif in
-der Höhe von 610 Franken pro Aufenthaltstag.
-4
-
-Stand: 1. Mai 2016
+Stand: 1. April 2017
 
 1
 
 742.144
-Für den Bereich der Kinder- und Jugendpsychiatrie gilt ein Referenztarif in der Höhe von 780 Franken pro Aufenthaltstag.
-5
-
-Für die Bereiche der Rehabilitation gelten folgende pauschalen Referenztarife je Tag:
+6 Für die Bereiche der Rehabilitation gelten folgende pauschalen Referenztarife je Tag:
 1. Kardiovaskuläre Rehabilitation
-Fr. 405
+620 Franken
 2. Muskuloskelettale Rehabilitation
-Fr. 440
+495 Franken
 3. Neurologische Rehabilitation
-Fr. 970
+970 Franken
 4. Pulmonale Rehabilitation
-Fr. 630
+630 Franken
 5. Onkologische Rehabilitation
-Fr. 630
-6. Psychosomatisch-sozialmedizinische Rehabilitation
-Fr. 616
-6
+630 Franken
+6. Psychosomatisch-sozialmedizinische Rehabilitation 565 Franken
 
 3.
-Die Referenztarife gelten rückwirkend ab 1. Januar 2016.
+Die Referenztarife gelten rückwirkend ab 1. Januar 2017.
 4.
-Der Regierungsrat behält sich vor, bei wesentlichen Änderungen,
+1 Der Regierungsrat behält sich vor, bei wesentlichen Änderungen,
 insbesondere bei endgültig genehmigten oder festgesetzten Tarifen, die
 Referenztarife anzupassen.
-1
-
-Die rückwirkende Geltendmachung allfälliger Tarifdifferenzen durch
+2 Die rückwirkende Geltendmachung allfälliger Tarifdifferenzen durch
 die Spitäler oder die Krankenversicherer und den Kanton bleibt vorbehalten.
-2
 
 5.
-Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Veröffentlichung beim Regierungsrat Einsprache erhoben werden (Art. 29
+Der Regierungsratsbeschluss vom 16. Februar 2016 über die Festlegung der Höhe der Referenztarife für das Jahr 2016 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung4 wird aufgehoben.
+6.
+1 Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Veröffentlichung beim Regierungsrat Einsprache erhoben werden (Art. 29
 Abs. 1 kKVG3).
-1
-
-Den Einsprachen gegen diesen Beschluss wird die aufschiebende
+2 Den Einsprachen gegen diesen Beschluss wird die aufschiebende
 Wirkung entzogen.
-2
 
 _____________________
 1
 
-A 2016, 326
+A 2017, 202
 SR 832.10
 3
 NG 742.1
+4
+A 2016, 326
 2
 
 2
