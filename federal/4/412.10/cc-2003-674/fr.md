@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.10
 
 (LFPr)
-du 13 décembre 2002 (Etat le 1er janvier 2016)
+du 13 décembre 2002 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 63 de la Constitution1,
@@ -575,9 +575,10 @@ qu’elle suive de tels cours. En cas de désaccord, le canton tranche. La fréq
 de ces cours n’entraîne aucune retenue sur le salaire.
 5 Le
 
-SEFRI approuve, sur proposition des associations professionnelles,
-l’organisation de cours spécialisés intercantonaux lorsqu’une telle mesure est adaptée à l’objectif visé, qu’elle favorise la disponibilité des entreprises formatrices,
-qu’elle n’engendre pas de surcoûts excessifs et qu’elle n’occasionne pas de préjudices majeurs pour les participants.
+SEFRI approuve, sur proposition des associations professionnelles, l’organisation de cours spécialisés intercantonaux lorsqu’une telle mesure est adaptée à
+l’objectif visé, qu’elle favorise la disponibilité des entreprises formatrices, qu’elle
+n’engendre pas de surcoûts excessifs et qu’elle n’occasionne pas de préjudices
+majeurs pour les participants.
 
 8
 
@@ -779,9 +780,8 @@ filières de formation reconnues par la Confédération.
 RS 170.512
 Phrase introduite par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications
 officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
-Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des
-départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
-de cette mod. dans tout le texte.
+Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette
+mod. dans tout le texte.
 
 11
 
@@ -1121,13 +1121,13 @@ nes et les adultes à choisir une voie professionnelle ou une formation supérie
 
 16
 
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
-ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
-2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
-ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi
-du 7 oct. 2005 (RS 611.0).
-Introduit par le ch. 1 de l’annexe à la LF du 18 juin 2010, en vigueur depuis le 1er janv.
-2011 (RO 2010 5003; FF 2009 6525).
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 app. ch. 11,
+1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707
+art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6
+1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la L du 7 oct. 2005
+(RS 611.0).
+Introduit par le ch. 1 de l’annexe à la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5003; FF 2009 6525).
 
 Formation professionnelle. LF
 
@@ -1389,27 +1389,31 @@ créer et alimenter leurs propres fonds pour encourager la formation professionn
 2 Elles définissent les buts de leur fonds en faveur de la formation professionnelle.
 
 Elles doivent notamment soutenir les entreprises de leur branche pour développer la
-formation continue spécifique à leur domaine.
+formation spécifique à leur domaine.19
 3 Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la par-
 
 ticipation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contributions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le
-champ d’application de la convention collective de travail19 est applicable par analogie.
+champ d’application de la convention collective de travail20 est applicable par analogie.
 4 Le Conseil fédéral peut prendre la mesure prévue à l’al. 3 à condition:
 
-a.
-
 19
+20
 
 20
 
-que 30 % au moins des entreprises totalisant 30 % au moins des employés et
-des personnes en formation de la branche participent déjà financièrement au
-fonds;
+Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 20 juin 2014 sur la
+formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 RS 221.215.311
 
 Formation professionnelle. LF
 
 412.10
+
+a.
+
+que 30 % au moins des entreprises totalisant 30 % au moins des employés et
+des personnes en formation de la branche participent déjà financièrement au
+fonds;
 
 b.
 
@@ -1451,12 +1455,25 @@ a.
 une autorité cantonale désignée par le canton, pour les décisions prises par
 les autorités cantonales ou par les prestataires de la formation professionnelle ayant un mandat du canton;
 
-b.20 le SEFRI, pour les autres décisions prises par des organisations extérieures à
+b.21 le SEFRI, pour les autres décisions prises par des organisations extérieures à
 l’administration fédérale.
-c. et d. ...21
+c. et d. …22
 2 Au surplus la procédure est régie par les dispositions générales du droit de la pro-
 
 cédure administrative fédérale.
+
+21
+22
+
+Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+21
+
+412.10
+
+Formation professionnelle
 
 Section 2
 
@@ -1467,19 +1484,6 @@ Art. 62
 Infractions à la loi
 
 1 Sera puni de l’amende quiconque forme des personnes:
-20
-21
-
-Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-
-21
-
-412.10
-
-Formation professionnelle
 
 a.
 
@@ -1509,7 +1513,7 @@ suivi avec succès une procédure de qualification équivalente.
 
 2 Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concur-
 
-rence déloyale22 sont réservées.
+rence déloyale23 sont réservées.
 Art. 64
 
 Poursuite pénale
@@ -1547,8 +1551,7 @@ Art. 66
 Cantons
 
 Dans la mesure où elle n’appartient pas à la Confédération, l’exécution de la présente loi incombe aux cantons.
-
-22
+23
 
 22
 
@@ -1563,7 +1566,7 @@ Art. 67
 Tâches confiées à des tiers
 
 La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des
-émoluments pour les décisions et services rendus.23
+émoluments pour les décisions et services rendus.24
 Art. 68
 
 Reconnaissance des diplômes et des certificats étrangers;
@@ -1588,7 +1591,7 @@ tion, les cantons, les organisations du monde du travail et les milieux scientif
 Les cantons peuvent proposer trois membres.
 3 La commission est dirigée par le secrétaire d’Etat à la formation, à la recherche et à
 
-l’innovation24.
+l’innovation25.
 4 Le SEFRI assure le secrétariat de la commission.
 
 Art. 70
@@ -1599,8 +1602,8 @@ Tâches de la Commission fédérale de la formation professionnelle
 
 suivantes:
 
-23
 24
+25
 
 a.
 
@@ -1618,8 +1621,7 @@ dans le domaine de la formation professionnelle et de la formation continue
 
 Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
 (RO 2005 4635; FF 2004 117).
-Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des
-départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 
 23
 
@@ -1635,7 +1637,7 @@ Art. 71
 
 Commission fédérale de la maturité professionnelle
 
-Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.25 Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
+Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.26 Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
 
 Chapitre 10 Dispositions finales
 Art. 72
@@ -1665,10 +1667,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200426
+Date de l’entrée en vigueur: 1er janvier 200427
 
-25
 26
+27
 
 24
 
@@ -1687,24 +1689,24 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 19 avril 1978 sur la formation professionnelle27
+la loi fédérale du 19 avril 1978 sur la formation professionnelle28
 
 2.
 
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social28
+la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social29
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-...29
-
-27
+...30
 
 28
-29
 
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
-1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1,
-1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
+29
+30
+
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 app. ch. 4, 1992 288
+annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 1822 art. 2,
+1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
 [RO 1992 1973]
 Les mod. peuvent être consultées au RO 2003 4557.
 
