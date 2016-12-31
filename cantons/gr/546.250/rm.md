@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/44544/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/245008/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart il sustegn da persunas basegnusas (lescha
 chantunala da sustegn)
-dals 03-12-1978 (versiun dals 01-01-2016)
+dals 03-12-1978 (versiun dals 01-01-2017)
 
 acceptada dal pievel ils 3 da december 19781)
 
@@ -129,17 +129,32 @@ En cas ch'i sa tracta mo d'ina dimora, è l'agid da sustegn per burgaisas e per 
 dal chantun sco er per burgaisas e per burgais d'auters chantuns chaussa da la
 vischnanca, en la quala la persuna basegnusa stat, e quai uschenavant ch'igl exista en
 il chantun in'obligaziun da sustegn tenor la lescha federala davart la cumpetenza per
-il sustegn da persunas basegnusas1).
+il sustegn da persunas basegnusas3).
 4
 Per il sustegn da persunas estras cun domicil u cun dimora en il chantun valan las
-disposiziuns da la lescha federala 2) confurm al senn.
+disposiziuns da la lescha federala4) confurm al senn.
 5
 …*
+Art. 5a *
+Persunas minorennas betg accumpagnadas
+1
+Il chantun assista e sustegna persunas minorennas betg accumpagnadas fin ch'ellas
+han terminà in'emprima scolaziun adequata, maximalmain fin ch'ellas han cumplenì
+il 25. onn da vita.
+2
+Per questas persunas surpiglia el er ils custs da mesiras da l'autoritad per la
+protecziun d'uffants e da creschids che resultan a las vischnancas da domicil sco er
+ils custs da mesiras che vegnan chaschunads d'ina curatella.
+3
+Ils custs tenor ils alineas 1 e 2 che n'èn betg cuvrids da contribuziuns federalas
+vegnan repartids sin las vischnancas en relaziun cun il dumber da la populaziun
+permanenta. La basa per scuntrar annualmain las expensas nettas è la contabilitad
+dals custs e da las prestaziuns, manada dal chantun, da l'onn precedent.
 Art. 6 *
 Domicil
 1
 Prender e bandunar il domicil sa drizza tenor ils princips che valan tenor la lescha
-federala3) en las relaziuns interchantunalas.
+federala5) en las relaziuns interchantunalas.
 2
 Sch'ina burgaisa u sch'in burgais d'in auter chantun mida ses domicil entaifer il
 chantun, passa l'obligaziun da sustegn cun effect immediat a la nova vischnanca da
@@ -148,6 +163,17 @@ domicil.
 Tras la dimora en ina chasa, en in ospital u en in'autra instituziun sco er tras la
 collocaziun en ina famiglia da tgira che vegn ordinada d'in uffizi u da l'autoritad da
 protecziun da l'uffant e da creschids na vegn stabilì nagin domicil da sustegn. *
+3)
+4)
+5)
+
+CS 851.1
+CS 851.1
+CS 851.1
+
+3
+
+546.250
 Art. 7 *
 
 …
@@ -164,17 +190,6 @@ Art. 10 *
 
 …
 
-1)
-2)
-3)
-
-CS 851.1
-CS 851.1
-CS 851.1
-
-3
-
-546.250
 Art. 11
 Restituziuns
 1
@@ -207,7 +222,7 @@ Art. 12
 Annunzia
 1
 L'obligaziun d'annunzia da la vischnanca da domicil vegn reglada pli
-detagliadamain en l'ordinaziun executiva 1).
+detagliadamain en l'ordinaziun executiva6).
 2
 Il surpassament da l'obligaziun d'annunzia ha per consequenza ch'il dretg da
 survegnir ina cumpensaziun va a perder.
@@ -218,20 +233,18 @@ Dispitas
 2
 Davart dispitas che resultan da l'applicaziun da la lescha da sustegn decida la
 dretgira administrativa.
-3
-Applitgond la lescha valan confurm al senn ils princips da la lescha federala 2),
-uschenavant che questa lescha na cuntegna betg sezza prescripziuns.
-
-1)
-2)
+6)
 
 4
 
 DG 546.260
-LF dals 24 da zercladur 1977 davart la cumpetenza per il sustegn da persunas basegnusas,
-CS 851.1
 
 546.250
+3
+
+Applitgond la lescha valan confurm al senn ils princips da la lescha federala 7),
+uschenavant che questa lescha na cuntegna betg sezza prescripziuns.
+
 3. Prestaziuns dal chantun
 Art. 14 *
 Incumbensas dal chantun *
@@ -260,7 +273,7 @@ vischnanca burgaisa respectiva, premess ch'il departament da giustia, segirezza 
 sanadad ha – sin dumonda – permess a questa vischnanca burgaisa d'ademplir
 questas incumbensas per sias burgaisas e per ses burgais empè da la vischnanca
 politica. La dumonda sto vegnir inoltrada entaifer 1 onn suenter l'entrada en vigur da
-la lescha davart la gulivaziun da grevezzas per prestaziuns socialas determinadas 1).
+la lescha davart la gulivaziun da grevezzas per prestaziuns socialas determinadas8).
 Art. 16
 Publicaziuns uffizialas
 1
@@ -272,24 +285,26 @@ Autoritads chantunalas
 Il traffic cun posts extrachantunals sco er cun las vischnancas è chaussa dal
 servetsch social chantunal. Quel ha er da controllar ils rendaquints da las
 vischnancas. *
-2
-Il departament cumpetent2) dat a las autoritads socialas communalas las directivas
-ch'èn necessarias per exequir questa lescha.
-Art. 18
-Surveglianza da la regenza
-1
-La regenza surveglia l'applicaziun da questa lescha.
-1)
-2)
+7)
 
+8)
+
+LF dals 24 da zercladur 1977 davart la cumpetenza per il sustegn da persunas basegnusas,
+CS 851.1
 DG 546.300
-DES
 
 5
 
 546.250
 2
 
+Il departament cumpetent9) dat a las autoritads socialas communalas las directivas
+ch'èn necessarias per exequir questa lescha.
+Art. 18
+Surveglianza da la regenza
+1
+La regenza surveglia l'applicaziun da questa lescha.
+2
 Da vischnancas che n'observan betg las directivas relaschadas po ella – suenter
 ch'ella ha smanatschà quellas – retrair per in tschert temp dal tuttafatg u per part las
 contribuziuns chantunalas ch'èn previsas en questa lescha.
@@ -315,18 +330,32 @@ Cuntravenziuns cunter questas disposiziuns vegnan giuditgadas da las autoritads
 penalas ordinarias.
 3
 Il dretg da far ina denunzia penala sa drizza tenor il cudesch da procedura
-penala1) e tenor la lescha introductiva chantunala2).
+penala10) e tenor la lescha introductiva chantunala11).
 
 6. Disposiziuns finalas *
 Art. 20
 Execuziun
 1
-Il cussegl grond relascha l'ordinaziun executiva necessaria 3).
+Il cussegl grond relascha l'ordinaziun executiva necessaria12).
 Art. 20a *
 Disposiziun transitorica
 1
 La surannaziun dal dretg da restituziun tenor l'artitgel 11 vala er retroactivamain
 per las prestaziuns da sustegn ch'èn gia vegnidas retratgas.
+
+9)
+
+DES
+CS 312.0
+11)
+DG 350.100
+12)
+DG 546.260
+10)
+
+6
+
+546.250
 Art. 21
 Entrada en vigur, aboliziun e midada dal dretg vertent
 1
@@ -335,30 +364,18 @@ Questa lescha entra en vigur il 1. da schaner 1979.
 Il fond poveril sto vegnir schlià sur il quint administrativ.
 3
 Il mument da l'entrada en vigur da questa lescha vegn abolida la lescha davart il
-provediment public dals povers dals 24 d'avrigl 19554).
-1)
-2)
-3)
-4)
-
-6
-
-CS 312.0
-DG 350.100
-DG 546.260
-vDG 1431 e revisiun dal CUL 1967, 356
-
-546.250
+provediment public dals povers dals 24 d'avrigl 195513).
 4
-
 Il medem mument vegn midà l'artitgel 31bis alinea 1 da la lescha davart il commerzi
-ambulant e la polizia da gieus e da films dals 16 d'october 1966 1) sco suonda2):
+ambulant e la polizia da gieus e da films dals 16 d'october 196614) sco suonda15):
 
-1)
-2)
+13)
 
+vDG 1431 e revisiun dal CUL 1967, 356
 DG 935.100
+15)
 Las midadas dal dretg vertent na vegnan betg inditgadas.
+14)
 
 7
 
@@ -404,6 +421,7 @@ Conclus
 18-11-2014
 18-11-2014
 18-11-2014
+01-09-2016
 
 8
 
@@ -446,6 +464,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
 
 Element
 relasch
@@ -486,6 +505,7 @@ Art. 14 al. 1, d)
 Art. 14 al. 2
 Art. 14 al. 3
 Art. 20a
+Art. 5a
 
 Modificaziun
 emprima versiun
@@ -526,6 +546,7 @@ integraziun
 midada
 integraziun
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2010, 2406
@@ -550,6 +571,7 @@ Publicaziun en la CUL
 2014-031
 2014-031
 2014-031
+2016-030
 
 546.250
 
@@ -564,6 +586,7 @@ Art. 3
 Art. 4a
 Art. 5
 Art. 5 al. 5
+Art. 5a
 Art. 6
 Art. 6 al. 3
 Art. 7
@@ -604,6 +627,7 @@ Conclus
 18-11-2014
 12-06-1994
 18-11-2014
+01-09-2016
 12-06-1994
 07-12-2011
 12-06-1994
@@ -644,6 +668,7 @@ Entrada en vigur
 01-01-2016
 01-10-1994
 01-01-2016
+01-01-2017
 01-10-1994
 01-01-2013
 01-10-1994
@@ -684,6 +709,7 @@ revisiun totala
 integraziun
 revisiun totala
 aboliziun
+integraziun
 revisiun totala
 midada
 aboliziun
@@ -717,6 +743,7 @@ integraziun
 Publicaziun en la CUL
 2014-031
 2014-031
+2016-030
 2014-031
 2014-031
 2014-031
