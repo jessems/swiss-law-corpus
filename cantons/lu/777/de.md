@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/2510/show_as_json"
+version: "2017-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/3067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenös
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.01.2014)
+vom 09.12.1986 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -56,11 +56,11 @@ beschliesst:
 
 <sup>2</sup> Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer Fr. 120.–; jede weitere PS beträgt Fr. 24.–. \*
 
-<sup>3</sup> Für Fahrräder und Motorfahrräder mit elektrischem Antrieb wird keine Steuer erhoben. \*
+<sup>3</sup> Für Fahrräder wird keine Steuer erhoben. \*
 
 ###### § 4a \* Reduzierte Steuer
 
-<sup>1</sup> Die Verkehrssteuer nach § 13 des Gesetzes beträgt für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb 20 Prozent des tiefsten Steueransatzes der entsprechenden Fahrzeugart.
+<sup>1</sup> Die Verkehrssteuer für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb der Fahrzeugarten gemäss § 13 Absatz 1d und 1h des Gesetzes beträgt 80 Prozent des entsprechenden Steueransatzes. \*
 
 <sup>2</sup> Fahrzeughalter, welche die Steuervergünstigung beanspruchen, haben nachzuweisen, dass die Voraussetzungen erfüllt sind.
 
@@ -128,7 +128,15 @@ beschliesst:
 
 <sup>1</sup> Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben berechnet.
 
-<sup>2</sup> 1000 cm³ Hubraum entsprechen 5,093 Steuer-PS. Bei Fahrzeugen mit Elektro- oder Solarantrieb entspricht die angegebene Dauerleistung des Motors in Kilowatt der Anzahl Steuer-PS.
+<sup>2</sup> 1000 cm³ Hubraum entsprechen 5,093 Steuer-PS. \*
+
+<sup>3</sup> Bei Personenwagen, Motorrädern, Kleinmotorfahrzeugen und dreirädrigen Motorfahrzeugen mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb entspricht die Motorleistung in Kilowatt multipliziert mit einem Faktor der Anzahl Steuer-PS. Der Faktor beträgt: \*
+
+- a. für die ersten 75 kW
+- b. für die nächsten 75 kW
+- c. für die weiteren kW
+
+Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert, gilt Letzterer für die Steuerberechnung.
 
 ###### § 8 \* Bezug
 
@@ -168,35 +176,19 @@ beschliesst:
 
 <sup>2</sup> Irrtümlich bezahlte Verkehrssteuern, Abgaben und Gebühren kann der Pflichtige innert fünf Jahren zurückfordern.
 
-# 4 Medizinische und psychologische Untersuchungen \*
+# 4 Verkehrsmedizinische und verkehrspsychologische Untersuchungen \*
 
-###### § 13 \* Zuständige Personen und Stellen
+###### § 13 \* \*
 
-<sup>1</sup> Das Strassenverkehrsamt ernennt die Ärztinnen und Ärzte, die vertrauensärztliche Untersuchungen von Fahrzeugführerinnen und -führern vornehmen dürfen.
+<sup>1</sup> Die Liste der vom Strassenverkehrsamt anerkannten Stufenärztinnen und -ärzte sowie Verkehrspsychologinnen und -psychologen wird im Internet veröffentlicht. \*
 
-<sup>2</sup> Es bezeichnet die Stellen, die verkehrsmedizinische und verkehrspsychologische Eignungsuntersuchungen vornehmen dürfen.
+<sup>2</sup> Das Strassenverkehrsamt kann die anerkannten Stufenärztinnen und -ärzte sowie die anerkannten Verkehrspsychologinnen und -psychologen verpflichten, alle Informationen im Zusammenhang mit verkehrsmedizinischen Untersuchungsergebnissen und Abklärungen auf einer elektronischen Plattform mit dem Amt auszutauschen. Das Strassenverkehrsamt kann dafür eine angemessene Übergangsfrist festlegen. \*
 
-###### § 14 \* Voraussetzungen
+###### § 14 \* …
 
-<sup>1</sup> Zu Vertrauensärztinnen oder -ärzten können Personen ernannt werden, die mindestens folgende Voraussetzungen erfüllen:
+###### § 14a \* …
 
-- a. Facharzttitel für Allgemeinmedizin oder Innere Medizin,
-- b. mehrjährige Berufserfahrung als Facharzt oder Fachärztin in der Allgemeinmedizin oder der Inneren Medizin,
-- c. Berufsausübungsbewilligung für den Kanton Luzern als Arzt oder Ärztin.
-
-###### § 14a \* Bewerbungsverfahren
-
-<sup>1</sup> Wer sich als Vertrauensarzt oder -ärztin bewirbt, hat dem Strassenverkehrsamt ein schriftliches Gesuch mit Nachweisen über die Ausbildung, die bisherigen medizinischen Tätigkeiten und die Berufsausübungsbewilligung einzureichen.
-
-###### § 14b \* Ernennung
-
-<sup>1</sup> Die Ernennung zum Vertrauensarzt oder zur Vertrauensärztin erfolgt durch Verfügung.
-
-<sup>2</sup> Das Amt ist auf fünf Jahre befristet. Es erneuert sich automatisch um jeweils fünf Jahre, sofern das Strassenverkehrsamt die Ernennung nicht widerruft.
-
-<sup>3</sup> Fällt eine Voraussetzung für die Ernennung nachträglich dahin, ist das Strassenverkehrsamt umgehend zu benachrichtigen.
-
-<sup>4</sup> Die Liste der Vertrauensärztinnen und -ärzte wird im Internet veröffentlicht.
+###### § 14b \* …
 
 # 5 Verkehrsunterricht
 
@@ -345,7 +337,9 @@ G 1986 262
 | § 4 Abs. 1, d. | 10.12.1996 | 01.01.1997 | geändert | G 1996 355 |
 | § 4 Abs. 2 | 19.12.1995 | 01.01.1996 | eingefügt | G 1995 544 |
 | § 4 Abs. 3 | 21.06.2002 | 01.01.2003 | eingefügt | G 2002 177 |
+| § 4 Abs. 3 | 22.03.2016 | 01.01.2017 | geändert | G 2016-49 |
 | § 4a | 21.06.2002 | 01.01.2003 | geändert | G 2002 177 |
+| § 4a Abs. 1 | 22.03.2016 | 01.01.2017 | geändert | G 2016-49 |
 | § 4b | 09.08.1994 | 01.10.1994 | eingefügt | G 1994 175 |
 | § 4c | 09.08.1994 | 01.10.1994 | eingefügt | G 1994 175 |
 | § 4d | 21.02.2003 | 01.04.2003 | aufgehoben | G 2003 25 |
@@ -355,6 +349,9 @@ G 1986 262
 | Titel 3 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
 | § 6 | 21.02.2003 | 01.04.2003 | geändert | G 2003 25 |
 | § 7 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
+| § 7 Abs. 2 | 22.03.2016 | 01.01.2017 | geändert | G 2016-49 |
+| § 7 Abs. 3 | 22.03.2016 | 01.01.2017 | eingefügt | G 2016-49 |
+| § 7 Abs. 3 | 23.05.2017 | 01.01.2017 | geändert | G 2017-059 |
 | § 8 | 12.12.2000 | 01.01.2001 | geändert | G 2000 408 |
 | § 8 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 539 |
 | § 8 Abs. 3 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 442 |
@@ -365,10 +362,17 @@ G 1986 262
 | § 11 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
 | § 12 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
 | Titel 4 | 11.12.2007 | 01.01.2008 | geändert | G 2007 539 |
+| Titel 4 | 06.12.2016 | 01.01.2017 | geändert | G 2016-62 |
 | § 13 | 11.12.2007 | 01.01.2008 | geändert | G 2007 539 |
+| § 13 | 06.12.2016 | 01.01.2017 | Titel geändert | G 2016-62 |
+| § 13 Abs. 1 | 06.12.2016 | 01.01.2017 | geändert | G 2016-62 |
+| § 13 Abs. 2 | 06.12.2016 | 01.01.2017 | geändert | G 2016-62 |
 | § 14 | 11.12.2007 | 01.01.2008 | geändert | G 2007 539 |
+| § 14 | 06.12.2016 | 01.01.2017 | aufgehoben | G 2016-62 |
 | § 14a | 11.12.2007 | 01.01.2008 | eingefügt | G 2007 539 |
+| § 14a | 06.12.2016 | 01.01.2017 | aufgehoben | G 2016-62 |
 | § 14b | 11.12.2007 | 01.01.2008 | eingefügt | G 2007 539 |
+| § 14b | 06.12.2016 | 01.01.2017 | aufgehoben | G 2016-62 |
 | Titel 6 | 12.12.2000 | 01.01.2001 | eingefügt | G 2000 408 |
 | § 16a | 12.12.2000 | 01.01.2001 | eingefügt | G 2000 408 |
 | § 16b | 04.12.2012 | 01.01.2013 | geändert | G 2012 373 |
@@ -476,6 +480,18 @@ G 1986 262
 | 11.12.2007 | 01.01.2008 | § 14b | eingefügt | G 2007 539 |
 | 04.12.2012 | 01.01.2013 | § 16b | geändert | G 2012 373 |
 | 26.11.2013 | 01.01.2014 | § 9 Abs. 1 | geändert | G 2013 618 |
+| 22.03.2016 | 01.01.2017 | § 4 Abs. 3 | geändert | G 2016-49 |
+| 22.03.2016 | 01.01.2017 | § 4a Abs. 1 | geändert | G 2016-49 |
+| 22.03.2016 | 01.01.2017 | § 7 Abs. 2 | geändert | G 2016-49 |
+| 22.03.2016 | 01.01.2017 | § 7 Abs. 3 | eingefügt | G 2016-49 |
+| 06.12.2016 | 01.01.2017 | Titel 4 | geändert | G 2016-62 |
+| 06.12.2016 | 01.01.2017 | § 13 | Titel geändert | G 2016-62 |
+| 06.12.2016 | 01.01.2017 | § 13 Abs. 1 | geändert | G 2016-62 |
+| 06.12.2016 | 01.01.2017 | § 13 Abs. 2 | geändert | G 2016-62 |
+| 06.12.2016 | 01.01.2017 | § 14 | aufgehoben | G 2016-62 |
+| 06.12.2016 | 01.01.2017 | § 14a | aufgehoben | G 2016-62 |
+| 06.12.2016 | 01.01.2017 | § 14b | aufgehoben | G 2016-62 |
+| 23.05.2017 | 01.01.2017 | § 7 Abs. 3 | geändert | G 2017-059 |
 
 [^1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
