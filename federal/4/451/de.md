@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 lang: "de"
-version: "2014-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20141012/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20141012-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 451
 
 (NHG)1
-vom 1. Juli 1966 (Stand am 12. Oktober 2014)
+vom 1. Juli 1966 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 78 Absatz 4 der Bundesverfassung2,
@@ -49,8 +49,6 @@ c.
 die Bestrebungen von Organisationen, die im Bereich des Naturschutzes, des Heimatschutzes oder der Denkmalpflege tätig
 sind, zu unterstützen;
 
-d.8 die einheimische Tier- und Pflanzenwelt sowie ihre biologische
-Vielfalt und ihren natürlichen Lebensraum zu schützen;
 AS 1966 1637
 1
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
@@ -58,7 +56,7 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 2
 SR 101
 3
-SR 0.451.432; BBl 2013 3063
+SR 0.451.432
 4
 BBl 1965 III 89
 5
@@ -77,28 +75,39 @@ Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft se
 
 Natur- und Heimatschutz
 
+d.8 die einheimische Tier- und Pflanzenwelt sowie ihre biologische
+Vielfalt und ihren natürlichen Lebensraum zu schützen;
 dbis.9die Erhaltung der biologischen Vielfalt und die nachhaltige
 Nutzung ihrer Bestandteile durch die ausgewogene und gerechte Aufteilung der sich aus der Nutzung der genetischen
 Ressourcen ergebenden Vorteile zu fördern;
-e.
-
-die Lehre und Forschung sowie die Aus- und Weiterbildung
+e.10 die Lehre und Forschung sowie die Aus- und Weiterbildung
 von Fachleuten im Bereich des Naturschutzes, des Heimatschutzes und der Denkmalpflege zu fördern.
 
 1. Abschnitt:
 Naturschutz, Heimatschutz und Denkmalpflege
-bei Erfüllung von Bundesaufgaben10
+bei Erfüllung von Bundesaufgaben11
 Art. 2
 Erfüllung von
 Bundesaufgaben
 
 1 Unter Erfüllung einer Bundesaufgabe im Sinne von Artikel 24sexies
-Absatz 2 der Bundesverfassung11 ist insbesondere zu verstehen:12
+Absatz 2 der Bundesverfassung12 ist insbesondere zu verstehen:13
 
-a.13 die Planung, Errichtung und Veränderung von Werken und
+a.14 die Planung, Errichtung und Veränderung von Werken und
 Anlagen durch den Bund, seine Anstalten und Betriebe, wie
 Bauten und Anlagen der Bundesverwaltung, Nationalstrassen,
 Bauten und Anlagen der Schweizerischen Bundesbahnen;
+
+8
+9
+10
+11
+12
+13
+14
+
+2
+
 b.
 
 die Erteilung von Konzessionen und Bewilligungen, wie zum
@@ -112,24 +121,12 @@ c.
 die Gewährung von Beiträgen an Planungen, Werke und Anlagen, wie Meliorationen, Sanierungen landwirtschaftlicher Bauten, Gewässerkorrektionen, Anlagen des Gewässerschutzes
 und Verkehrsanlagen.
 
-2 Entscheide kantonaler Behörden über Vorhaben, die voraussichtlich
-
-nur mit Beiträgen nach Absatz 1 Buchstabe c verwirklicht werden,
-sind der Erfüllung von Bundesaufgaben gleichgestellt.14
-8
-9
-10
-11
-12
-13
-14
-
-2
-
 Fassung gemäss Anhang Ziff. 2 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009).
+Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017,
+betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 214; BBl 1991 III 1121).
 [AS 1962 749]. Heute: Art. 78 Abs. 2 der BV vom 18. April 1999 (SR 101).
@@ -137,24 +134,27 @@ Fassung gemäss Anhang Ziff. 2 des Gentechnikgesetzes vom 21. März 2003, in Kra
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Fassung gemäss Anhang Ziff. 7 des Telekommunikationsunternehmungsgesetzes vom
 30. April 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2480; BBl 1996 III 1306).
-Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 
 Natur- und Heimatschutz. BG
 
 451
 
+2 Entscheide kantonaler Behörden über Vorhaben, die voraussichtlich
+
+nur mit Beiträgen nach Absatz 1 Buchstabe c verwirklicht werden,
+sind der Erfüllung von Bundesaufgaben gleichgestellt.15
 Art. 3
 Pflichten
 von Bund und
-Kantonen15
+Kantonen16
 
 1 Der Bund, seine Anstalten und Betriebe sowie die Kantone sorgen
 
 bei der Erfüllung der Bundesaufgaben dafür, dass das heimatliche
 Landschafts- und Ortsbild, geschichtliche Stätten sowie Natur- und
 Kulturdenkmäler geschont werden und, wo das allgemeine Interesse
-an ihnen überwiegt, ungeschmälert erhalten bleiben.16
-2 Sie erfüllen diese Pflicht, indem sie
+an ihnen überwiegt, ungeschmälert erhalten bleiben.17
+2 Sie erfüllen diese Pflicht, indem sie:
 
 a.
 
@@ -174,14 +174,21 @@ Beiträge nur bedingt gewähren oder ablehnen (Art. 2 Bst. c).
 
 Sinne von Artikel 4. Eine Massnahme darf nicht weitergehen, als es
 der Schutz des Objektes und seiner Umgebung erfordert.
-4 …17
+4 …18
 
 Art. 4
 Einreihung der
 Objekte
 
+15
+16
+17
+18
+
+19
+
 Beim heimatlichen Landschafts- und Ortsbild, den geschichtlichen
-Stätten sowie den Natur- und Kulturdenkmälern gemäss Artikel 24sexies Absatz 2 der Bundesverfassung18, sind zu unterscheiden:
+Stätten sowie den Natur- und Kulturdenkmälern gemäss Artikel 24sexies Absatz 2 der Bundesverfassung19, sind zu unterscheiden:
 a.
 
 Objekte von nationaler Bedeutung;
@@ -190,40 +197,13 @@ b.
 
 Objekte von regionaler und lokaler Bedeutung.
 
-Art. 5
-Inventare des
-Bundes von
-Objekten mit
-nationaler
-Bedeutung
-
-15
-
-16
-17
-
-18
-19
-
-1 Der
-
-Bundesrat erstellt nach Anhören der Kantone Inventare von
-Objekten von nationaler Bedeutung; er kann sich auf bestehende
-Inventare von staatlichen Institutionen und von Organisationen stützen, die im Bereich des Naturschutzes, des Heimatschutzes oder der
-Denkmalpflege tätig sind.19 Die für die Auswahl der Objekte mass-
-
-Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
+Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 214; BBl 1991 III 1121).
-Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Aufgehoben
-durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), mit Wirkung seit
-1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
+Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Aufgehoben durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), mit Wirkung seit 1. Sept. 2014
+(AS 2014 2629; BBl 2013 3009).
 [AS 1962 749]. Heute: Art. 78 Abs. 2 der BV vom 18. April 1999 (SR 101).
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
 
 3
 
@@ -231,7 +211,19 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 
 Natur- und Heimatschutz
 
-gebenden Grundsätze sind in den Inventaren darzulegen. Ausserdem
+Art. 5
+Inventare des
+Bundes von
+Objekten mit
+nationaler
+Bedeutung
+
+1 Der
+
+Bundesrat erstellt nach Anhören der Kantone Inventare von
+Objekten von nationaler Bedeutung; er kann sich auf bestehende
+Inventare von staatlichen Institutionen und von Organisationen stützen, die im Bereich des Naturschutzes, des Heimatschutzes oder der
+Denkmalpflege tätig sind.20 Die für die Auswahl der Objekte massgebenden Grundsätze sind in den Inventaren darzulegen. Ausserdem
 haben diese mindestens zu enthalten:
 a.
 
@@ -270,20 +262,18 @@ des Inventars
 1 Durch die Aufnahme eines Objektes von nationaler Bedeutung in ein
 
 Inventar des Bundes wird dargetan, dass es in besonderem Masse die
-ungeschmälerte Erhaltung, jedenfalls aber unter Einbezug von Wiederherstellungs- oder angemessenen Ersatzmassnahmen die grösstmögliche Schonung verdient.20
+ungeschmälerte Erhaltung, jedenfalls aber unter Einbezug von Wiederherstellungs- oder angemessenen Ersatzmassnahmen die grösstmögliche Schonung verdient.21
 2 Ein Abweichen von der ungeschmälerten Erhaltung im Sinne der
 
 Inventare darf bei Erfüllung einer Bundesaufgabe nur in Erwägung
 gezogen werden, wenn ihr bestimmte gleich- oder höherwertige Interessen von ebenfalls nationaler Bedeutung entgegenstehen.
-Art. 721
+Art. 722
 Begutachtung
 durch die
 Kommission
 
 20
-
 21
-
 22
 
 4
@@ -292,33 +282,30 @@ Kommission
 
 beurteilt je nach Zuständigkeit das Bundesamt für Umwelt (BAFU),
 das Bundesamt für Kultur oder das Bundesamt für Strassen, ob ein
-Gutachten durch eine Kommission nach Artikel 25 Absatz 1 erforderlich ist. Ist der Kanton zuständig, so obliegt diese Beurteilung der
-kantonalen Fachstelle nach Artikel 25 Absatz 2.22
+Gutachten durch eine Kommission nach Artikel 25 Absatz 1 erforder-
 
-Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
-Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
-Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
-1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 
 Natur- und Heimatschutz. BG
 
 451
 
+lich ist. Ist der Kanton zuständig, so obliegt diese Beurteilung der
+kantonalen Fachstelle nach Artikel 25 Absatz 2.23
 2 Kann bei der Erfüllung der Bundesaufgabe ein Objekt, das in einem
 
 Inventar des Bundes nach Artikel 5 aufgeführt ist, erheblich beeinträchtigt werden oder stellen sich in diesem Zusammenhang grundsätzliche Fragen, so verfasst die Kommission zuhanden der Entscheidbehörde ein Gutachten. Die Kommission gibt darin an, ob das Objekt
 ungeschmälert zu erhalten oder wie es zu schonen ist.
-Art. 823
+Art. 824
 Fakultative
 Begutachtung
 
 Eine Kommission kann in wichtigen Fällen von sich aus in jedem Stadium des Verfahrens ihr Gutachten über die Schonung oder ungeschmälerte Erhaltung von Objekten abgeben. Sie tut dies jedoch so
 früh wie möglich. Auf Verlangen sind ihr alle erforderlichen Unterlagen zur Verfügung zu stellen.
-Art. 924
+Art. 925
 
 Anderweitige
 Begutachtung
@@ -327,7 +314,7 @@ Die zuständige Bundesstelle kann auch die kantonale Fachstelle
 (Art. 25 Abs. 2), die für Naturschutz, Heimatschutz oder Denkmalpflege zuständige kantonale Kommission oder ein anderes vom Kanton zu bezeichnendes Organ um ein Gutachten ersuchen; ausserdem
 kann sie Organisationen, die im Bereich des Naturschutzes, des Heimatschutzes oder der Denkmalpflege tätig sind, zur Vernehmlassung
 auffordern.
-Art. 1025
+Art. 1026
 
 Stellungnahme
 der Kantone
@@ -348,10 +335,10 @@ Anlagen
 27
 
 Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4
-des Militärgesetzes vom 3. Februar 199526 von der Bewilligungspflicht ausgenommen sind, ist die zuständige Bundesbehörde von der
-obligatorischen Begutachtung befreit.27 Sie ist auch nicht verpflichtet,
-Unterlagen für die fakultative Begutachtung zu liefern.
+des Militärgesetzes vom 3. Februar 199527 von der Bewilligungspflicht ausgenommen sind, ist die zuständige Bundesbehörde von der
 
+Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
+1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 214; BBl 1991 III 1121).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
@@ -359,8 +346,6 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 214; BBl 1991 III 1121).
 SR 510.10
-Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
 
 5
 
@@ -368,7 +353,9 @@ Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft 
 
 Natur- und Heimatschutz
 
-Art. 1228
+obligatorischen Begutachtung befreit.28 Sie ist auch nicht verpflichtet,
+Unterlagen für die fakultative Begutachtung zu liefern.
+Art. 1229
 Beschwerderecht 1 Gegen Verfügungen der kantonalen Behörden
 der Gemeinden
 behörden steht das Beschwerderecht zu:
@@ -404,41 +391,30 @@ der Organisation.
 
 und überkantonalen Unterorganisationen für deren örtliches Tätigkeitsgebiet generell zur Erhebung von Einsprachen und im Einzelfall
 zur Erhebung von Beschwerden ermächtigen.
-Art. 12a29
+Art. 12a30
 2. Unzulässige
 Beschwerden
 gegen den Entscheid über die
 Gewährung eines
 Bundesbeitrages
 
-Die Beschwerde gegen den Entscheid über die Gewährung eines
-Bundesbeitrages ist unzulässig, wenn über die Planung, das Werk oder
-die Anlage bereits anderweitig in Erfüllung einer Bundesaufgabe mit
-einer Verfügung nach Artikel 12 Absatz 1 entschieden worden ist.
-Art. 12b30
-
-3. Eröffnung
-der Verfügung
-
 28
-
 29
 
 30
 
 6
 
-1 Die Behörde eröffnet den Gemeinden und Organisationen ihre Ver-
+Die Beschwerde gegen den Entscheid über die Gewährung eines
+Bundesbeitrages ist unzulässig, wenn über die Planung, das Werk oder
+die Anlage bereits anderweitig in Erfüllung einer Bundesaufgabe mit
+einer Verfügung nach Artikel 12 Absatz 1 entschieden worden ist.
 
-fügungen nach Artikel 12 Absatz 1 durch schriftliche Mitteilung oder
-durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan. Die öffentliche Auflage dauert in der Regel 30 Tage.
-
+Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
+1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
 Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit
 in Abs. 1 Bst. b Ziff. 2 tritt am 1. Juli 2010 in Kraft.
-Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121).
-Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
-(AS 2007 2701; BBl 2005 5351 5391).
 Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121).
 Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
@@ -447,10 +423,18 @@ Natur- und Heimatschutz. BG
 
 451
 
+Art. 12b31
+3. Eröffnung
+der Verfügung
+
+1 Die Behörde eröffnet den Gemeinden und Organisationen ihre Ver-
+
+fügungen nach Artikel 12 Absatz 1 durch schriftliche Mitteilung oder
+durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan. Die öffentliche Auflage dauert in der Regel 30 Tage.
 2 Sieht das Bundesrecht oder das kantonale Recht ein Einsprachever-
 
 fahren vor, so sind auch die Gesuche nach Absatz 1 zu veröffentlichen.
-Art. 12c31
+Art. 12c32
 4. Verlust der
 Beschwerdelegitimation
 
@@ -458,12 +442,13 @@ Beschwerdelegitimation
 
 und Organisationen, die kein Rechtsmittel ergriffen
 haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn sie durch eine Änderung der Verfügung beschwert sind. Für
-Enteignungen gilt das Bundesgesetz vom 20. Juni 193032 über die
-Enteignung.
-2 Hat sich eine Gemeinde oder eine Organisation an einem Einspra-
+Enteignungen gilt das Bundesgesetz vom 20. Juni 193033 über die
+Enteignung (EntG).
+2 Hat
 
-cheverfahren nach Bundesrecht oder kantonalem Recht nicht beteiligt,
-so kann sie keine Beschwerde mehr erheben.
+sich eine Gemeinde oder eine Organisation an einem Einspracheverfahren nach Bundesrecht oder kantonalem Recht nicht
+beteiligt, so kann sie keine Beschwerde mehr erheben.
+
 3 Hat eine Organisation gegen einen Nutzungsplan mit Verfügungs-
 
 charakter zulässige Rügen nicht erhoben oder sind die Rügen rechtskräftig abgelehnt worden, so darf die Organisation diese Rügen in
@@ -471,7 +456,7 @@ einem nachfolgenden Verfahren nicht mehr vorbringen.
 4 Die Absätze 2 und 3 gelten auch für Einsprachen und Beschwerden
 
 nach kantonalem Recht gegen Nutzungspläne.
-Art. 12d33
+Art. 12d34
 5. Vereinbarungen zwischen
 Gesuchstellern
 und Organisationen
@@ -481,16 +466,33 @@ und Organisationen
 pflichtungen, die Belange des öffentlichen Rechts betreffen, so gelten
 diese ausschliesslich als gemeinsame Anträge an die Behörde. Diese
 berücksichtigt das Ergebnis in ihrer Verfügung oder ihrem Entscheid.
-Sie verzichtet darauf, wenn es Mängel nach Artikel 49 des Bundesgesetzes vom 20. Dezember 196834 über das Verwaltungsverfahren aufweist.
+Sie verzichtet darauf, wenn es Mängel nach Artikel 49 des Bundesgesetzes vom 20. Dezember 196835 über das Verwaltungsverfahren aufweist.
 2 Vereinbarungen zwischen Gesuchstellern und Organisationen über
 
 finanzielle oder andere Leistungen sind nicht zulässig, soweit diese
 bestimmt sind für:
-
 31
+
 32
 33
 34
+35
+
+Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121).
+Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+(AS 2007 2701; BBl 2005 5351 5391).
+Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+(AS 2007 2701; BBl 2005 5351 5391).
+SR 711
+Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+(AS 2007 2701; BBl 2005 5351 5391).
+SR 172.021
+
+7
+
+451
+
+Natur- und Heimatschutz
 
 a.
 
@@ -507,34 +509,21 @@ c.
 die Abgeltung eines Rechtsmittelverzichts oder eines anderen
 prozessualen Verhaltens.
 
-Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
-(AS 2007 2701; BBl 2005 5351 5391).
-SR 711
-Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
-(AS 2007 2701; BBl 2005 5351 5391).
-SR 172.021
-
-7
-
-451
-
-Natur- und Heimatschutz
-
 3 Die Rechtsmittelbehörde tritt auf eine Beschwerde nicht ein, wenn
 
 diese rechtsmissbräuchlich ist oder die Organisation unzulässige
 Leistungen im Sinne von Absatz 2 gefordert hat.
-Art. 12e35
+Art. 12e36
 6. Vorzeitiger
 Baubeginn
 
 Mit Bauarbeiten kann vor Abschluss des Verfahrens begonnen werden, soweit der Ausgang des Verfahrens die Arbeiten nicht beeinflussen kann.
-Art. 12f 36
+Art. 12f 37
 
 7. Verfahrenskosten
 
 Unterliegt die Organisation im Verfahren, so werden ihr für die Beschwerdeführung vor Bundesbehörden die Kosten auferlegt.
-Art. 12g37
+Art. 12g38
 
 Beschwerderecht 1 Die Kantone sind zur Beschwerde gegen Verfügungen von Bundesder Kantone und
 des zuständigen behörden nach Artikel 12 Absatz 1 berechtigt.
@@ -543,23 +532,32 @@ Bundesamtes
 
 Verfügungen nach Artikel 12 Absatz 1 berechtigt; es kann die Rechtsmittel des eidgenössischen und kantonalen Rechts ergreifen.
 
+36
+37
+38
+
+8
+
+Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+(AS 2007 2701; BBl 2005 5351 5391).
+Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+(AS 2007 2701; BBl 2005 5351 5391).
+Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
+(AS 2007 2701; BBl 2005 5351 5391).
+
+Natur- und Heimatschutz. BG
+
+451
+
 2. Abschnitt:
 Unterstützung von Naturschutz, Heimatschutz und
 Denkmalpflege durch den Bund und eigene Massnahmen
-des Bundes38
-Art. 1339
+des Bundes39
+Art. 1340
 Finanzhilfen zur
 Erhaltung von
 schützenswerten
 Objekten
-
-35
-36
-37
-38
-39
-
-8
 
 1 Der
 
@@ -568,21 +566,6 @@ unterstützen, indem er den Kantonen im Rahmen der bewilligten
 Kredite und auf der Grundlage von Programmvereinbarungen globale
 Finanzhilfen für die Erhaltung, den Erwerb, die Pflege, die Erforschung und die Dokumentation von schützenswerten Landschaften,
 Ortsbildern, geschichtlichen Stätten sowie Natur- und Kulturdenkmälern gewährt.
-
-Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
-(AS 2007 2701; BBl 2005 5351 5391).
-Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
-(AS 2007 2701; BBl 2005 5351 5391).
-Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
-(AS 2007 2701; BBl 2005 5351 5391).
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-
-Natur- und Heimatschutz. BG
-
-451
 
 2 Ausnahmsweise kann er für Projekte, die eine Beurteilung durch den
 
@@ -595,19 +578,39 @@ schützenden Objekte und der Wirksamkeit der Massnahmen.
 lich sind und fachkundig durchgeführt werden.
 5 Die angeordneten Schutz- und Unterhaltsmassnahmen bilden öffent-
 
-lich-rechtliche Eigentumsbeschränkungen (Art. 702 ZGB40). Sie verpflichten den jeweiligen Grundeigentümer und sind auf Anmeldung
-des Kantons im Grundbuch anzumerken. Der Bundesrat regelt die
-Ausnahmen von der Anmerkungspflicht.
-Art. 1441
+lich-rechtliche Eigentumsbeschränkungen (Art. 702 des Zivilgesetzbuches; ZGB41). Sie verpflichten den jeweiligen Grundeigentümer und
+sind auf Anmeldung des Kantons im Grundbuch anzumerken. Der
+Bundesrat regelt die Ausnahmen von der Anmerkungspflicht.
+Art. 1442
 Beiträge an
 Organisationen
+
+39
+40
+
+41
+42
 
 Der Bund kann Organisationen des Naturschutzes, des Heimatschutzes
 und der Denkmalpflege von gesamtschweizerischer Bedeutung an die
 Kosten ihrer im öffentlichen Interesse liegenden Tätigkeit Beiträge
 ausrichten.
-Art. 14a42
 
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+SR 210
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+
+9
+
+451
+
+Natur- und Heimatschutz
+
+Art. 14a43
 Forschung,
 Ausbildung,
 Öffentlichkeitsarbeit
@@ -640,29 +643,8 @@ Objekte
 und Kulturdenkmäler von nationaler Bedeutung vertraglich oder,
 wenn dies nicht möglich ist, auf dem Weg der Enteignung erwerben
 oder sichern. Er kann Kantone, Gemeinden oder Organisationen mit
-der Verwaltung betrauen.43
-2 Das EntG44 ist anwendbar.
-
-40
-41
-42
-43
-44
-
-SR 210
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-SR 711
-
-9
-
-451
-
-Natur- und Heimatschutz
+der Verwaltung betrauen.44
+2 Das EntG45 ist anwendbar.
 
 Art. 16
 Vorsorgliche
@@ -670,61 +652,59 @@ Massnahmen
 
 Droht einer Naturlandschaft im Sinne von Artikel 15, einer geschichtlichen Stätte oder einem Kulturdenkmal von nationaler Bedeutung
 unmittelbare Gefahr, kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation oder das Eidgenössische
-Departement des Innern45 ein solches Objekt durch befristete Massnahmen unter den Schutz des Bundes stellen und die nötigen Sicherungen zu seiner Erhaltung anordnen.46
+Departement des Innern46 ein solches Objekt durch befristete Massnahmen unter den Schutz des Bundes stellen und die nötigen Sicherungen zu seiner Erhaltung anordnen.47
 
 Bereitstellung
 der Beiträge
 
 1 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss
 
-Art. 16a47
-befristete Rahmenkredite für die Zusicherung von Beiträgen.
-2 Die Finanzierung der Bereiche Heimatschutz und Denkmalpflege
+Art. 16a48
 
-richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 200948.49
-Art. 1750
+43
+44
+45
+46
+47
+48
+
+10
+
+befristete Rahmenkredite für die Zusicherung von Beiträgen.
+
+Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+SR 711
+Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
+(AS 1988 254; BBl 1985 II 1445).
+Der Kreis der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3
+der Publikationsverordnung vom 17. November 2004 (AS 2004 4937) angepasst.
+Eingefügt durch Anhang Ziff. 9 des Subventionsgesetzes vom 5. Okt. 1990 (AS 1991 857;
+BBl 1987 I 369). Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA),
+in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+Natur- und Heimatschutz. BG
+
+451
+
+2 Die Finanzierung der Bereiche Heimatschutz und Denkmalpflege
+richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 200949.50
+
+Art. 1751
 Rückerstattung
 von Beiträgen
 
 Ist die Schutzwürdigkeit eines Objektes dahingefallen, so kann der
 geleistete Beitrag ganz oder teilweise zurückgefordert werden.
-Art. 17a51
+Art. 17a52
 
 Besondere
 Gutachten
 
-45
-46
-47
-
-48
-49
-50
-51
-
-10
-
 Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit
 Zustimmung des Kantons von sich aus oder auf Ersuchen Dritter Gutachten erstellen kann.
-
-Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
-(AS 1988 254, BBl 1985 II 1445).
-Der Kreis der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3
-der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Anhang Ziff. 9 des Subventionsgesetzes vom 5. Okt. 1990 (AS 1991 857;
-BBl 1987 I 369). Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA),
-in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-SR 442.1
-Eingefügt durch Anhang Ziff. II 5 des Kulturförderungsgesetzes vom 11. Dez. 2009, in
-Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-Fassung gemäss Anhang Ziff. 9 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
-1. April 1991 (AS 1991 857; BBl 1987 I 369).
-Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-
-Natur- und Heimatschutz. BG
-
-451
 
 3. Abschnitt:
 Schutz der einheimischen Tier- und Pflanzenwelt
@@ -739,12 +719,37 @@ zu tragen.
 1bis Besonders zu schützen sind Uferbereiche, Riedgebiete und Moore,
 seltene Waldgesellschaften, Hecken, Feldgehölze, Trockenrasen und
 weitere Standorte, die eine ausgleichende Funktion im Naturhaushalt
-erfüllen oder besonders günstige Voraussetzungen für Lebensgemeinschaften aufweisen.52
+erfüllen oder besonders günstige Voraussetzungen für Lebensgemeinschaften aufweisen.53
 1ter Lässt
 
 sich eine Beeinträchtigung schutzwürdiger Lebensräume
 durch technische Eingriffe unter Abwägung aller Interessen nicht vermeiden, so hat der Verursacher für besondere Massnahmen zu deren
-bestmöglichem Schutz, für Wiederherstellung oder ansonst für angemessenen Ersatz zu sorgen.53
+bestmöglichem Schutz, für Wiederherstellung oder ansonst für angemessenen Ersatz zu sorgen.54
+
+49
+50
+51
+52
+53
+54
+
+SR 442.1
+Eingefügt durch Anhang Ziff. II 5 des Kulturförderungsgesetzes vom 11. Dez. 2009, in
+Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+Fassung gemäss Anhang Ziff. 9 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit
+1. April 1991 (AS 1991 857; BBl 1987 I 369).
+Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+Eingefügt durch Art. 66 Ziff. 1 des BG vom 7. Okt. 1983 über den Umweltschutz, in Kraft
+seit 1. Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
+Eingefügt durch Art. 66 Ziff. 1 des Umweltschutzgesetzes vom 7. Okt. 1983, in Kraft seit
+1. Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
+
+11
+
+451
+
+Natur- und Heimatschutz
 
 2 Bei
 
@@ -759,7 +764,7 @@ an geeigneten Standorten fördern.
 4 Die Bundesgesetzgebung über Jagd und Vogelschutz sowie über die
 
 Fischerei bleibt vorbehalten.
-Art. 18a54
+Art. 18a55
 Biotope von
 nationaler
 Bedeutung
@@ -775,28 +780,11 @@ Massnahmen und sorgen für ihre Durchführung.
 3 Der Bundesrat kann nach Anhören der Kantone Fristen für die An-
 
 ordnung der Schutzmassnahmen bestimmen. Ordnet ein Kanton die
-52
-53
-54
-
-Eingefügt durch Art. 66 Ziff. 1 des BG vom 7. Okt. 1983 über den Umweltschutz
-(Umweltschutzgesetz), in Kraft seit 1. Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
-Eingefügt durch Art. 66 Ziff. 1 des Umweltschutzgesetzes vom 7. Okt. 1983, in Kraft seit
-1. Jan. 1985 (AS 1984 1122; BBl 1979 III 749).
-Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
-(AS 1988 254; BBl 1985 II 1445).
-
-11
-
-451
-
-Natur- und Heimatschutz
-
 Schutzmassnahmen trotz Mahnung nicht rechtzeitig an, so kann das
 Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation55 die nötigen Massnahmen treffen und dem Kanton
+Kommunikation56 die nötigen Massnahmen treffen und dem Kanton
 einen angemessenen Teil der Kosten auferlegen.
-Art. 18b56
+Art. 18b57
 Biotope von
 regionaler und
 lokaler
@@ -811,15 +799,35 @@ naler und lokaler Bedeutung.
 
 sorgen die Kantone für ökologischen Ausgleich mit Feldgehölzen,
 Hecken, Uferbestockungen oder mit anderer naturnaher und standortgemässer Vegetation. Dabei sind die Interessen der landwirtschaftlichen Nutzung zu berücksichtigen.
-Art. 18c57
+Art. 18c58
 
 Stellung der
 Grundeigentümer und
 Bewirtschafter
+55
+56
+57
+58
+
+12
 
 1 Schutz und Unterhalt der Biotope sollen wenn möglich aufgrund von
 
 Vereinbarungen mit den Grundeigentümern und Bewirtschaftern sowie
+
+Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
+(AS 1988 254; BBl 1985 II 1445).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. November 2004 (AS 2004 4937) angepasst.
+Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
+(AS 1988 254; BBl 1985 II 1445).
+Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
+(AS 1988 254; BBl 1985 II 1445).
+
+Natur- und Heimatschutz. BG
+
+451
+
 durch angepasste land- und forstwirtschaftliche Nutzung erreicht werden.
 2 Grundeigentümer oder Bewirtschafter haben Anspruch auf angemes-
 
@@ -830,29 +838,9 @@ Nutzung einschränken oder eine Leistung ohne entsprechenden wirtschaftlichen Er
 les notwendige Nutzung, so muss er die behördlich angeordnete Nutzung durch Dritte dulden.
 4 Soweit zur Erreichung des Schutzzieles der Landerwerb nötig ist,
 
-steht den Kantonen das Enteignungsrecht zu. Sie können in ihren Ausführungsvorschriften das EntG58 anwendbar erklären, wobei die Kantonsregierung über streitig gebliebene Einsprachen entscheidet. Erstreckt sich das Schutzobjekt auf das Gebiet mehrerer Kantone, ist das
+steht den Kantonen das Enteignungsrecht zu. Sie können in ihren Ausführungsvorschriften das EntG59 anwendbar erklären, wobei die Kantonsregierung über streitig gebliebene Einsprachen entscheidet. Erstreckt sich das Schutzobjekt auf das Gebiet mehrerer Kantone, ist das
 EntG anwendbar.
-
-55
-56
-57
-58
-
-12
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
-(AS 1988 254; BBl 1985 II 1445).
-Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
-(AS 1988 254; BBl 1985 II 1445).
-SR 711
-
-Natur- und Heimatschutz. BG
-
-451
-
-Art. 18d59
+Art. 18d60
 Finanzierung
 
 1 Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite
@@ -878,38 +866,18 @@ Fangen von
 Tieren;
 Bewilligungspflicht
 
+59
+60
+
 Das Sammeln wildwachsender Pflanzen und das Fangen frei lebender
 Tiere zu Erwerbszwecken bedürfen der Bewilligung der zuständigen
 kantonalen Behörde. Diese kann die Bewilligung auf bestimmte Arten,
 Gegenden, Jahreszeiten, Mengen oder in anderer Richtung beschränken und das organisierte Sammeln oder Fangen sowie die Werbung
-dafür verbieten. Die ordentliche land- und forstwirtschaftliche Nutzung sowie das Sammeln von Pilzen, Beeren, Tee- und Heilkräutern
-im ortsüblichen Umfange sind ausgenommen, soweit es sich nicht um
-geschützte Arten handelt.
 
-Schutz seltener
-Pflanzen und
-Tiere
-
-1 Der Bundesrat kann das Pflücken, Ausgraben, Ausreissen, Wegfüh-
-
-Art. 20
-ren, Feilbieten, Verkaufen, Kaufen oder Vernichten seltener Pflanzen
-ganz oder teilweise untersagen. Ebenso kann er entsprechende Massnahmen zum Schutze bedrohter oder sonst schützenswerter Tierarten
-treffen.60
-2 Die Kantone können solche Verbote für weitere Arten erlassen.
-3 Der Bundesrat kann zudem aus Gründen des Artenschutzes die Pro-
-
-duktion, das Inverkehrbringen sowie die Ein-, Aus- und Durchfuhr von
-
-59
-
-60
-
+SR 711
 Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445).
 Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des Gentechnikgesetzes vom
-21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 
 13
 
@@ -917,9 +885,26 @@ Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des Gentechnikgesetzes vom
 
 Natur- und Heimatschutz
 
+dafür verbieten. Die ordentliche land- und forstwirtschaftliche Nutzung sowie das Sammeln von Pilzen, Beeren, Tee- und Heilkräutern
+im ortsüblichen Umfange sind ausgenommen, soweit es sich nicht um
+geschützte Arten handelt.
+Art. 20
+Schutz seltener
+Pflanzen und
+Tiere
+
+1 Der Bundesrat kann das Pflücken, Ausgraben, Ausreissen, Wegfüh-
+
+ren, Feilbieten, Verkaufen, Kaufen oder Vernichten seltener Pflanzen
+ganz oder teilweise untersagen. Ebenso kann er entsprechende Massnahmen zum Schutze bedrohter oder sonst schützenswerter Tierarten
+treffen.61
+2 Die Kantone können solche Verbote für weitere Arten erlassen.
+3 Der Bundesrat kann zudem aus Gründen des Artenschutzes die Pro-
+
+duktion, das Inverkehrbringen sowie die Ein-, Aus- und Durchfuhr von
 Pflanzen oder pflanzlichen Erzeugnissen an Bedingungen knüpfen,
-einschränken oder verbieten.61
-Art. 2162
+einschränken oder verbieten.62
+Art. 2163
 Ufervegetation
 
 1 Die Ufervegetation (Schilf- und Binsenbestände, Auenvegetationen
@@ -929,41 +914,24 @@ weder gerodet noch überschüttet noch auf andere Weise zum Absterben gebracht w
 2 Soweit es die Verhältnisse erlauben, sorgen die Kantone dafür, dass
 
 dort, wo sie fehlt, Ufervegetation angelegt wird oder zumindest die
-Voraussetzungen für deren Gedeihen geschaffen werden.63
+Voraussetzungen für deren Gedeihen geschaffen werden.64
 Art. 22
 Ausnahmebewilligungen
+
+61
+62
+63
+64
+
+14
 
 1 Die zuständige kantonale Behörde kann für das Sammeln und Aus-
 
 graben geschützter Pflanzen und das Fangen von Tieren zu wissenschaftlichen sowie zu Lehr- und Heilzwecken in bestimmten Gebieten
 Ausnahmen gestatten.
-2 Sie kann die Beseitigung der Ufervegetation in den durch die Was-
 
-serbaupolizei- oder Gewässerschutzgesetzgebung erlaubten Fällen für
-standortgebundene Vorhaben bewilligen.64
-3 Begründet ein anderer Erlass die Zuständigkeit einer Bundesbehörde
-
-zum Entscheid über ein Vorhaben, so erteilt diese Behörde die Ausnahmebewilligung. …65.66
-Art. 2367
-Fremde Tierund Pflanzenarten:
-Bewilligungspflicht
-
-61
-62
-63
-
-64
-65
-
-66
-67
-
-14
-
-Das Ansiedeln von Tieren und Pflanzen landes- oder standortfremder
-Arten, Unterarten und Rassen bedarf der Bewilligung des Bundesrates.
-Gehege, Gärten und Parkanlagen sowie Betriebe der Land- und Forstwirtschaft sind ausgenommen.
-
+Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des Gentechnikgesetzes vom
+21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997
 (AS 1997 1152; BBl 1995 IV 629).
 Fassung gemäss Art. 66 Ziff. 1 des Umweltschutzgesetzes vom 7. Okt. 1983, in Kraft seit
@@ -971,21 +939,27 @@ Fassung gemäss Art. 66 Ziff. 1 des Umweltschutzgesetzes vom 7. Okt. 1983, in Kr
 Eingefügt durch Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991
 (AS 1992 1860; BBl 1987 II 1061). Fassung gemäss Ziff. I des BG vom 24. März 1995, in
 Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121).
-Fassung gemäss Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft
-seit 1. Nov. 1992 (AS 1992 1860; BBl 1987 II 1061).
-Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination
-und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000
-(AS 1999 3071; BBl 1998 2591).
-Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
-1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
-Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit
-1. April 1988 (AS 1988 506; BBl 1983 II 1197).
 
 Natur- und Heimatschutz. BG
 
 451
 
-Abschnitt 3a:68
+2 Sie kann die Beseitigung der Ufervegetation in den durch die Was-
+
+serbaupolizei- oder Gewässerschutzgesetzgebung erlaubten Fällen für
+standortgebundene Vorhaben bewilligen.65
+3 Begründet ein anderer Erlass die Zuständigkeit einer Bundesbehörde
+
+zum Entscheid über ein Vorhaben, so erteilt diese Behörde die Ausnahmebewilligung. …66.67
+Art. 2368
+Fremde Tierund Pflanzenarten:
+Bewilligungspflicht
+
+Das Ansiedeln von Tieren und Pflanzen landes- oder standortfremder
+Arten, Unterarten und Rassen bedarf der Bewilligung des Bundesrates.
+Gehege, Gärten und Parkanlagen sowie Betriebe der Land- und Forstwirtschaft sind ausgenommen.
+
+Abschnitt 3a:69
 Moore und Moorlandschaften von besonderer Schönheit
 und von nationaler Bedeutung
 Art. 23a
@@ -1006,6 +980,14 @@ Beziehung.
 2 Eine Moorlandschaft ist von besonderer Schönheit und von nationa-
 
 ler Bedeutung, wenn sie:
+
+65
+66
+
+67
+68
+69
+
 a.
 
 in ihrer Art einmalig ist; oder
@@ -1014,6 +996,24 @@ b.
 
 in einer Gruppe von vergleichbaren Moorlandschaften zu den
 wertvollsten gehört.
+
+Fassung gemäss Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft
+seit 1. Nov. 1992 (AS 1992 1860; BBl 1987 II 1061).
+Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination
+und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000
+(AS 1999 3071; BBl 1998 2591).
+Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
+1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
+Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit
+1. April 1988 (AS 1988 506; BBl 1983 II 1197).
+Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+
+15
+
+451
+
+Natur- und Heimatschutz
 
 3 Der Bundesrat bezeichnet unter Berücksichtigung der bestehenden
 
@@ -1040,42 +1040,53 @@ sind.
 
 Schutzziele. Sie treffen rechtzeitig die zweckmässigen Schutz- und
 Unterhaltsmassnahmen. Die Artikel 18a Absatz 3 und 18c sind sinngemäss anwendbar.
-
-68
-
-Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-
-15
-
-451
-
-Natur- und Heimatschutz
-
 3 Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite
 
-und auf der Grundlage von Programmvereinbarungen globale Abgeltungen für die Schutz- und Unterhaltsmassnahmen.69
+und auf der Grundlage von Programmvereinbarungen globale Abgeltungen für die Schutz- und Unterhaltsmassnahmen.70
 4 Ausnahmsweise
 
 kann er für Projekte, die eine Beurteilung durch
 den Bund im Einzelfall erfordern, Abgeltungen durch Verfügung
-gewähren.70
+gewähren.71
 
 5 Die Höhe der Abgeltungen richtet sich nach der Wirksamkeit der
 
-Massnahmen.71
+Massnahmen.72
 6 Abgeltungen werden nur gewährt, wenn die Massnahmen wirtschaft-
 
-lich sind und fachkundig durchgeführt werden.72
+lich sind und fachkundig durchgeführt werden.73
 Art. 23d
 Gestaltung und
 Nutzung der
 Moorlandschaften
+70
+
+71
+
+72
+
+73
+
+16
 
 1 Die Gestaltung und die Nutzung der Moorlandschaften sind zulässig,
 
 soweit sie der Erhaltung der für die Moorlandschaften typischen
 Eigenheiten nicht widersprechen.
+
+Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+Natur- und Heimatschutz. BG
+
+451
+
 2 Unter der Voraussetzung von Absatz 1 sind insbesondere zulässig:
 
 a.
@@ -1095,42 +1106,14 @@ d.
 
 die für die Anwendung der Buchstaben a–c notwendigen Infrastrukturanlagen.
 
-Abschnitt 3b:73 Pärke von nationaler Bedeutung
+Abschnitt 3b:74 Pärke von nationaler Bedeutung
 Art. 23e
 Begriff und
 Kategorien
 
-69
-
-70
-
-71
-
-72
-
-73
-
-16
-
 1 Pärke von nationaler Bedeutung sind Gebiete mit hohen Natur- und
 
 Landschaftswerten.
-
-Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007
-(AS 2007 5237; BBl 2005 2151).
-
-Natur- und Heimatschutz. BG
-
-451
-
 2 Sie gliedern sich in die Kategorien:
 
 a.
@@ -1170,6 +1153,8 @@ Entwicklung der Landschaft.
 
 3 Er besteht aus:
 
+74
+
 a.
 
 einer Kernzone, in der die Natur sich selbst überlassen wird
@@ -1179,6 +1164,15 @@ b.
 
 einer Umgebungszone, in der die Kulturlandschaft naturnah
 bewirtschaftet und vor nachteiligen Eingriffen geschützt wird.
+
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007
+(AS 2007 5237; BBl 2005 2151).
+
+17
+
+451
+
+Natur- und Heimatschutz
 
 Art. 23g
 Regionaler
@@ -1209,13 +1203,6 @@ besiedelten Raumes liegt, der einheimischen Tier- und Pflanzenwelt
 unberührte Lebensräume bietet und der Allgemeinheit Naturerlebnisse
 ermöglicht.
 2 In diesem Rahmen dient er auch der Umweltbildung.
-
-17
-
-451
-
-Natur- und Heimatschutz
-
 3 Er besteht aus:
 
 a.
@@ -1258,6 +1245,13 @@ den Artikeln 23e, 23i Absatz 2 und 23l Buchstaben a und b erfüllt.
 2 Die Trägerschaft eines Parks mit Parklabel verleiht den Personen und
 
 Betrieben, die im Park auf nachhaltige Weise Waren herstellen oder
+
+18
+
+Natur- und Heimatschutz. BG
+
+451
+
 Dienstleistungen erbringen, auf Antrag ein Produktelabel zur Kennzeichnung dieser Waren und Dienstleistungen.
 3 Die Park- und Produktelabel werden befristet verliehen.
 
@@ -1283,13 +1277,6 @@ die Massnahmen wirtschaftlich sind und fachkundig durchgeführt werden.
 2 Die Höhe der Finanzhilfen richtet sich nach der Wirksamkeit der
 
 Massnahmen.
-
-18
-
-Natur- und Heimatschutz. BG
-
-451
-
 Art. 23l
 Vorschriften des
 Bundesrates
@@ -1321,7 +1308,7 @@ Graubünden
 
 1 Für den bestehenden Nationalpark im Kanton Graubünden gilt das
 
-Nationalparkgesetz vom 19. Dezember 198074.
+Nationalparkgesetz vom 19. Dezember 198075.
 2 Der
 
 Bund kann der Stiftung «Schweizerischer Nationalpark» das
@@ -1330,9 +1317,18 @@ Parklabel bereits vor einer allfälligen Erweiterung durch eine Umgebungszone na
 3 Seine allfällige Erweiterung durch eine Umgebungszone wird nach
 
 Artikel 23k gefördert.
+75
 
-Abschnitt 3c:75 Genetische Ressourcen
-Art. 23n76
+SR 454
+
+19
+
+451
+
+Natur- und Heimatschutz
+
+Abschnitt 3c:76 Genetische Ressourcen
+Art. 23n77
 Sorgfaltspflicht
 
 1 Wer gemäss dem Protokoll von Nagoya genetische Ressourcen nutzt
@@ -1354,22 +1350,7 @@ worden sind.
 
 a.
 
-74
-75
-76
-
 aus einem Land stammen, das nicht Vertragspartei des Protokolls von Nagoya ist;
-
-SR 454
-Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
-12. Okt. 2014 (AS 2014 2629; BBl 2013 3009).
-Siehe auch: Art. 25d.
-
-19
-
-451
-
-Natur- und Heimatschutz
 
 b.
 
@@ -1407,7 +1388,20 @@ welche die Ressource zur Verfügung stellt.
 5 Sind die Anforderungen nach Absatz 1 Buchstabe a und b nicht
 
 erfüllt, so hat der Nutzende für deren nachträgliche Erfüllung zu
-sorgen oder darauf zu verzichten, die betroffenen genetischen Ressourcen zu nutzen oder unmittelbar Vorteile aus deren Nutzung zu
+sorgen oder darauf zu verzichten, die betroffenen genetischen Res76
+77
+
+20
+
+Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
+12. Okt. 2014 (AS 2014 2629; BBl 2013 3009).
+Siehe auch: Art. 25d.
+
+Natur- und Heimatschutz. BG
+
+451
+
+sourcen zu nutzen oder unmittelbar Vorteile aus deren Nutzung zu
 erzielen. Für Notstandssituationen kann der Bundesrat vorsehen, dass
 die Anforderungen für genetische Ressourcen, die pathogene Organismen oder Schadorganismen sind, verzögert erfüllt werden können.
 6 Der
@@ -1415,7 +1409,7 @@ die Anforderungen für genetische Ressourcen, die pathogene Organismen oder Scha
 Bundesrat regelt, welche Informationen über die genutzten
 genetischen Ressourcen aufgezeichnet und an nachfolgende Nutzende
 weitergegeben werden müssen.
-Art. 23o77
+Art. 23o78
 
 Meldepflicht
 
@@ -1430,16 +1424,6 @@ pflicht können an die internationale Informationsstelle nach Artikel 14
 des Protokolls von Nagoya und an zuständige nationale Behörden von
 Vertragsparteien des Protokolls von Nagoya weitergeleitet werden.
 Der Name der meldenden Person, das zu vermarktende Produkt, die
-77
-
-20
-
-Siehe auch: Art. 25d.
-
-Natur- und Heimatschutz. BG
-
-451
-
 genutzte genetische Ressource, der Zeitpunkt des Zugangs zu derselben sowie deren Quelle werden öffentlich zugänglich gemacht.
 3 Der Bundesrat bezeichnet die zuständigen Stellen, welche die Ein-
 
@@ -1470,31 +1454,9 @@ machen.
 
 tischen Ressourcen unterstützen.
 
-4. Abschnitt: Strafbestimmungen
-Art. 2478
-Vergehen
-
-1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft,
-wer vorsätzlich und ohne Berechtigung:79
-
-a.80 ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte
-Naturlandschaft oder ein geschütztes Biotop zerstört oder
-schwer beschädigt;
-b.
-
 78
-79
-80
 
-Ufervegetation im Sinne von Artikel 21 rodet, überschüttet
-oder auf andere Weise zum Absterben bringt;
-
-Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
-(AS 1988 254; BBl 1985 II 1445).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
+Siehe auch: Art. 25d.
 
 21
 
@@ -1502,56 +1464,55 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 
 Natur- und Heimatschutz
 
-c.81 im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert82 (Art. 724 Abs. 1 ZGB83) zerstört oder
+4. Abschnitt: Strafbestimmungen
+Art. 2479
+Vergehen
+
+1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft,
+wer vorsätzlich und ohne Berechtigung:80
+
+a.81 ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte
+Naturlandschaft oder ein geschütztes Biotop zerstört oder
 schwer beschädigt;
-d.84 …
+b.
+
+Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
+
+c.82 im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert83 (Art. 724 Abs. 1 ZGB84) zerstört oder
+schwer beschädigt;
+d.85 …
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 40 000
 
-Franken.85
-Art. 24a86
+Franken.86
+Art. 24a87
 Übertretungen
 
 1 Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 
 a.
 
-eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde;
-
-b.87 gegen eine Ausführungsvorschrift verstösst, die aufgrund der
-Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
-c.
-
-unbefugt eine Handlung vornimmt, für die nach den Artikeln
-19, 22 Absatz 1 oder 23 eine Bewilligung erforderlich ist.
-
-2 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich
-
-keine oder falsche Angaben nach Artikel 23o macht; handelt der Täter
-fahrlässig, so ist die Strafe Busse bis zu 40 000 Franken. Der Richter
-kann die Veröffentlichung des Urteils anordnen.88
-Art. 24b89
-Anwendung
-auf juristische
-Personen und
-Handelsgesellschaften
+79
+80
 81
-
 82
+
 83
 84
-
 85
+
 86
 87
-88
-89
-90
 
 22
 
-Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197490 über das
-Verwaltungsstrafrecht sind anwendbar.
+eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde;
 
+Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
+(AS 1988 254; BBl 1985 II 1445).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
 Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121).
 Fassung gemäss Art. 32 Ziff. 4 des Kulturgütertransfergesetzes vom 20. Juni 2003,
 in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
@@ -1565,6 +1526,54 @@ Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG 
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
 (AS 1988 254; BBl 1985 II 1445).
+
+Natur- und Heimatschutz. BG
+
+451
+
+b.88 gegen eine Ausführungsvorschrift verstösst, die aufgrund der
+Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
+c.
+
+unbefugt eine Handlung vornimmt, für die nach den Artikeln
+19, 22 Absatz 1 oder 23 eine Bewilligung erforderlich ist.
+
+2 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich
+
+keine oder falsche Angaben nach Artikel 23o macht; handelt der Täter
+fahrlässig, so ist die Strafe Busse bis zu 40 000 Franken. Der Richter
+kann die Veröffentlichung des Urteils anordnen.89
+Art. 24b90
+Anwendung
+auf juristische
+Personen und
+Handelsgesellschaften
+
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197491 über das
+Verwaltungsstrafrecht sind anwendbar.
+
+Art. 24c92
+Einziehung
+
+Artikel 69 des Strafgesetzbuches93 über die Einziehung unrechtmässig
+erlangter Gegenstände und Vermögensvorteile ist anwendbar.
+Art. 24d94
+
+Strafverfolgung
+
+1 Die Strafverfolgung ist Sache der Kantone.
+2 …95
+
+88
+89
+90
+91
+92
+
+93
+94
+95
+
 Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997
 (AS 1997 1152; BBl 1995 IV 629).
 Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
@@ -1572,24 +1581,24 @@ Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft s
 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
 (AS 1988 254; BBl 1985 II 1445).
 SR 313.0
+Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445).
+Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+SR 311.0
+Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
+(AS 1988 254; BBl 1985 II 1445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 1152; BBl 1995 IV 629).
+Aufgehoben durch Anhang 1 Ziff. 1 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, mit Wirkung seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
 
-Natur- und Heimatschutz. BG
+23
 
 451
 
-Art. 24c91
-Einziehung
+Natur- und Heimatschutz
 
-Artikel 69 des Strafgesetzbuches92 über die Einziehung unrechtmässig
-erlangter Gegenstände und Vermögensvorteile ist anwendbar.
-Art. 24d93
-
-Strafverfolgung
-
-1 Die Strafverfolgung ist Sache der Kantone.
-2 …94
-
-Art. 24e95
+Art. 24e96
 Wiederherstellung des
 rechtmässigen
 Zustandes
@@ -1611,61 +1620,29 @@ c.
 angemessenen Ersatz zu leisten, wenn die Wiederherstellung
 nicht möglich ist.
 
-5. Abschnitt: Vollzug, Organisation und Information96
-Art. 24f97
+5. Abschnitt: Vollzug, Organisation und Information97
+Art. 24f98
 Vollzugskompetenzen
 der Kantone
-
-91
-
-92
-93
-94
-
-95
-
-96
-97
 
 Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht
 dem Bund überträgt. Sie erlassen die erforderlichen Vorschriften.
 
-Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445).
-Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-SR 311.0
-Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
-(AS 1988 254; BBl 1985 II 1445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 1152; BBl 1995 IV 629).
-Aufgehoben durch Anhang 1 Ziff. 1 des BG vom 16. März 2012 über den Verkehr mit
-Tieren und Pflanzen geschützter Arten, mit Wirkung seit 1. Okt. 2013 (AS 2013 3095;
-BBl 2011 6985).
-Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445).
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
-1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
-Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
-1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
-
-23
-
-451
-
-Natur- und Heimatschutz
-
-Art. 24g98
 Aufsicht und
 Koordination
 durch den Bund
 
 1 Der Bund beaufsichtigt den Vollzug dieses Gesetzes.
+
+Art. 24g99
 2 Er koordiniert die Vollzugsmassnahmen der Kantone und der betrof-
 
 fenen Bundesstellen.
-Art. 24h99
+Art. 24h100
 Vollzugskompetenzen
 des Bundes
+
+96
 
 1 Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staats-
 
@@ -1673,7 +1650,29 @@ vertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den
 Vollzug des vorliegenden Gesetzes zuständig. Sie hört vor ihrem
 Entscheid die betroffenen Kantone an. Das BAFU, das Bundesamt für
 Kultur, das Bundesamt für Strassen und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62a und 62b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 1997100 beim Vollzug mit.
+
+Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445).
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+97
+Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
+1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
+98
+Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
+1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
+99
+Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
+1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
+100 Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
+1. Sept. 2014, Abs. 3 in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009).
+
+24
+
+Natur- und Heimatschutz. BG
+
+451
+
+Verwaltungsorganisationsgesetzes vom 21. März 1997101 beim Vollzug mit.
 2 Eignet sich das Verfahren nach Absatz 1 für bestimmte Aufgaben
 
 nicht, so regelt der Bundesrat den Vollzug durch die betroffenen
@@ -1685,8 +1684,8 @@ Bund vollzieht die Vorschriften über genetische Ressourcen
 4 Die Vollzugsbehörden des Bundes berücksichtigen die Natur- und
 
 Heimatschutzmassnahmen der Kantone.
-Art. 25101
-Organisation102
+Art. 25102
+Organisation103
 
 1 Der Bundesrat bestellt eine oder mehrere beratende Kommissionen
 
@@ -1694,27 +1693,7 @@ für den Naturschutz, den Heimatschutz und die Denkmalpflege.
 2 Die Kantone bezeichnen Fachstellen für den Naturschutz, den Hei-
 
 matschutz und die Denkmalpflege.
-
-98
-
-Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
-1. Sept. 2014, Abs. 3 in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009).
-99
-Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
-1. Sept. 2014 (AS 2014 2629; BBl 2013 3009).
-100 SR 172.010
-101 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-102 Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155; BBl 1993 II 1445).
-
-24
-
-Natur- und Heimatschutz. BG
-
-451
-
-Art. 25a103
+Art. 25a104
 Information
 und Beratung
 
@@ -1726,47 +1705,32 @@ von Natur und Landschaft.
 
 2 Sie empfehlen geeignete Schutz- und Unterhaltsmassnahmen.
 
-6. Abschnitt: Schlussbestimmungen104
-Art. 25b105
+6. Abschnitt: Schlussbestimmungen105
+Art. 25b106
 1 Die Kantone bezeichnen die Anlagen, Bauten und BodenverändeWiederherstellung von Mooren
 rungen, die nach dem 1. Juni 1983 innerhalb von Mooren und Moorund Moorlandschaften
 landschaften von besonderer Schönheit und von nationaler Bedeutung
 
 erstellt wurden, den Schutzzielen widersprechen und nicht gestützt auf
-Nutzungszonen, welche dem Raumplanungsgesetz106 entsprechen,
-rechtskräftig bewilligt worden sind.
-2 In
 
-der Moorlandschaft von Rothenthurm bezeichnen die Kantone
-Schwyz und Zug die Anlagen, Bauten und Bodenveränderungen, welche nach dem 1. Juni 1983 erstellt wurden und unter die Übergangsbestimmung von Artikel 24sexies Absatz 5 der Bundesverfassung107 fallen.
-
-3 Die Wiederherstellung des ursprünglichen Zustandes wird von der-
-
-jenigen kantonalen oder eidgenössischen Behörde verfügt, die für den
-Entscheid über die Bewilligung oder die Ausführung entsprechender
-Vorhaben zuständig wäre. Bei der Wiederherstellung des ursprünglichen Zustandes ist das Prinzip der Verhältnismässigkeit zu beachten.
-Art. 25c108
-
+101
+102
 103
 104
 105
 106
-107
-108
 
+SR 172.010
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 214; BBl 1991 III 1121).
 Ursprünglich Art. 25a. Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1.
 Febr. 1996 (AS 1996 214; BBl 1991 III 1121).
-SR 700
-[AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 78 Abs. 5 der BV vom
-18. April 1999 (SR 101).
-Eingefügt durch Anhang Ziff. I des Gentechnikgesetzes vom 21. März 2003
-(AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 43 des
-Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007
-(AS 2006 2197 1069; BBl 2001 4202).
 
 25
 
@@ -1774,7 +1738,19 @@ Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007
 
 Natur- und Heimatschutz
 
-Art. 25d109
+Nutzungszonen, welche dem Raumplanungsgesetz vom 22. Juni
+1979107 entsprechen, rechtskräftig bewilligt worden sind.
+2 In
+
+der Moorlandschaft von Rothenthurm bezeichnen die Kantone
+Schwyz und Zug die Anlagen, Bauten und Bodenveränderungen, welche nach dem 1. Juni 1983 erstellt wurden und unter die Übergangsbestimmung von Artikel 24sexies Absatz 5 der Bundesverfassung108 fallen.
+3 Die Wiederherstellung des ursprünglichen Zustandes wird von der-
+
+jenigen kantonalen oder eidgenössischen Behörde verfügt, die für den
+Entscheid über die Bewilligung oder die Ausführung entsprechender
+Vorhaben zuständig wäre. Bei der Wiederherstellung des ursprünglichen Zustandes ist das Prinzip der Verhältnismässigkeit zu beachten.
+Art. 25c109
+Art. 25d110
 Übergangsbestimmung
 zur Änderung
 vom 21. März
@@ -1784,17 +1760,30 @@ Die Artikel 23n und 23o sind auf Tatbestände anwendbar, die sich auf
 einen Zugang zu genetischen Ressourcen beziehen, der nach Inkrafttreten der genannten Bestimmungen erfolgt ist.
 Art. 26
 
-Inkrafttreten110
+Inkrafttreten111
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die erforderlichen Ausführungsvorschriften.
-Datum des Inkrafttretens: 1. Januar 1967111
+Datum des Inkrafttretens: 1. Januar 1967112
 
+107
+108
 109
 
-Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
-12. Okt. 2014 (AS 2014 2629; BBl 2013 3009).
-110 Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
-111 BRB vom 27. Dez. 1966
+110
+111
+112
 
 26
+
+SR 700
+[AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 78 Abs. 5 der BV vom
+18. April 1999 (SR 101).
+Eingefügt durch Anhang Ziff. I des Gentechnikgesetzes vom 21. März 2003
+(AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 43 des
+Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007
+(AS 2006 2197 1069; BBl 2001 4202).
+Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit
+12. Okt. 2014 (AS 2014 2629; BBl 2013 3009).
+Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+(AS 1996 214; BBl 1991 III 1121).
+BRB vom 27. Dez. 1966
