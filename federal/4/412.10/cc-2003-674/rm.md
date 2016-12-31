@@ -4,23 +4,21 @@ sr: "412.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 lang: "rm"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20160101-rm-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.10
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
 Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha
+rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha
 dentant nagina validitad legala.
 
 Lescha federala
 davart la furmaziun professiunala
 (LFPr)
-dals 13 da december 2002 (versiun dal 1. da schaner 2016)
-
-Attenziun: Las midadas per ils 1.1.2017 n’èn betg anc integradas.
+dals 13 da december 2002 (versiun dal 1. da schaner 2017)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 63 da la Constituziun federala1,
@@ -59,11 +57,11 @@ b.
 ils chantuns er tranter els e las organisaziuns dal mund da lavur er tranter
 ellas.
 
-CULF 2003 4557
+AS 2003 4557
 1
-CS 101
+SR 101
 2
-Fegl uffizial federal 2000 5686.
+BBl 2000 5686
 
 1
 
@@ -153,7 +151,7 @@ e.
 
 la transparenza dal sistem da furmaziun professiunala.
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 Art. 4
 
@@ -299,9 +297,9 @@ uschenavant che questa lescha na cuntegna naginas regulaziuns divergentas.
 
 4
 
-CS 220
+SR 220
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 412.10
 
@@ -437,17 +435,17 @@ Tips da furmaziun e durada
 2 La furmaziun fundamentala da dus onns terminescha per regla cun in examen
 
 che autorisescha per l’attestat federal da furmaziun professiunala. Ella è
+
 4
 5
 
 6
 
-CS 415.0
-Versiun tenor la cifra 3 da l’artitgel 34 da la Lescha federala davart la promoziun dal
-sport dals 17 da zercladur 2012, en vigur dapi il 1. d’october 2012 (CULF 2012 3953;
-Fegl uffizial federal 2009 8189).
+SR 415.0
+Versiun tenor la cifra 3 da l’artitgel 34 da la LF davart la promoziun dal sport dals
+17 da zer. 2012, en vigur dapi il 1. d’oct. 2012 (AS 2012 3953; BBl 2009 8189).
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 412.10
 
@@ -516,8 +514,9 @@ las ordinaziuns da furmaziun correspundentas.
 
 6
 
-Designaziun tenor la cifra I 8 da l’Ordinaziun dals 15 da zercladur 2012 (reorganisaziun dals departaments), en vigur dapi il 1. da schaner 2013 (CULF 2012 3655).
-Questa midada è vegnida resguardada en l’entira lescha.
+Designaziun tenor la cifra I 8 da l’O dals 15 da zer. 2012 (reorganisaziun dals
+departaments), en vigur dapi il 1. da schan. 2013 (AS 2012 3655). Questa midada
+è vegnida resguardada en l’entira lescha.
 
 7
 
@@ -585,12 +584,12 @@ da dals acturs participads a la furmaziun professiunala.
 
 8
 
-Integrà tras l’art. 21 cifra 2 da la LF dals 18 da zercladur 2004 davart las publicaziuns
-uffizialas (CULF 2004 4929; Fegl uffizial federal 2003 7711). Abolì tras la cifra 4
-da l’agiunta tar la LF dals 26 da settember 2014, en vigur dapi il 1. da schaner 2016
-(CULF 2015 3977; Fegl uffizial federal 2013 7057).
+Integrà tras l’art. 21 cifra 2 da la LF dals 18 da zer. 2004 davart las publicaziuns
+uffizialas (AS 2004 4929; BBl 2003 7711). Abolì tras la cifra 4 da l’agiunta da
+la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977;
+BBl 2013 7057).
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 Art. 22
 
@@ -733,7 +732,7 @@ gratuita. La Confederaziun ed ils chantuns pon sustegnair ils purschiders privat
 
 10
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 3. chapitel
 
@@ -799,10 +798,10 @@ furmaziun cumplementara a la professiun almain trais onns.
 8
 9
 
-CS 170.512
-Integrà la quarta frasa tras l’art. 21 cifra 2 da la Lescha dals 18 da zercladur 2004
-davart las publicaziuns uffizialas, en vigur dapi il 1. da schaner 2005
-(CULF 2009 4929; Fegl uffizial federal 2003 7711).
+SR 170.512
+Integrà la quarta frasa tras l’art. 21 cifra 2 da la L dals 18 da zer. 2004 davart las
+publicaziuns uffizialas, en vigur dapi il 1. da schan. 2005 (AS 2009 4929;
+BBl 2003 7711).
 
 11
 
@@ -877,10 +876,11 @@ vegnan sustegnidas da la Confederaziun ston vegnir coordinadas cun las mesiras
 
 12
 
-Designaziun tenor la cifra I 8 da l’Ordinaziun dals 15 da zercladur 2012 (reorganisaziun dals departaments), en vigur dapi il 1. da schaner 2013 (CULF 2012 3655).
-Questa midada è vegnida resguardada en l’entira lescha.
+Designaziun tenor la cifra I 8 da l’O dals 15 da zer. 2012 (reorganisaziun dals
+departaments), en vigur dapi il 1. da schan. 2013 (AS 2012 3655). Questa midada
+è vegnida resguardada en l’entira lescha.
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 412.10
 
@@ -943,7 +943,7 @@ federal da furmaziun professiunala vegn emess da l’autoritad
 chantunala.
 11
 
-CS 837.0
+SR 837.0
 
 13
 
@@ -1016,11 +1016,11 @@ tenor las prescripziuns respectivas (art. 28 al. 2).
 
 14
 
-Abolì tras la cifra II 2 da l’agiunta da la LF dals 30 da settember 2011 davart l’agid
-a las scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en
-vigur dapi il 1. da schaner 2015 (CULF 2014 4103; Fegl uffizial federal 2009 4561).
+Abolì tras la cifra II 2 da l’agiunta da la LF dals 30 da sett. 2011 davart l’agid a las
+scolas autas e davart la coordinaziun en il sectur da las scolas autas svizras, en vigur
+dapi il 1. da schan. 2015 (AS 2014 4103; BBl 2009 4561).
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 Art. 43
 
@@ -1047,7 +1047,7 @@ scola.
 
 tenor las prescripziuns minimalas (art. 29 al. 3).
 
-6. chapitel:
+6. chapitel
 Furmaziun da las persunas responsablas per la
 furmaziun professiunala
 Art. 45
@@ -1139,16 +1139,15 @@ remplazza u che cumplettescha l’institut u renconuscher instituziuns existenta
 
 16
 
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da zercladur 2010, en vigur dapi
-il 1. da schaner 2011 (CULF 2010 5003; Fegl uffizial federal 2009 7207).
-[CULF 1990 985, 1995 836 cifra II, 1996 3042, 1997 2022 agiunta cifra 2 2465
-agiunta cifra 11, 1998 1202 art. 7 cifra 3, 2847 agiunta cifra 5, 1999 3131, 2000 273
-agiunta cifra 7, 2001 707 art. 31 cifra 2, 2002 2471, 2003 535, 3543 agiunta cifra II 7
-4265 5191, 2004 1633 cifra I 6 1985 agiunta cifra II 3 2143. CULF 2006 1275
-art. 64]. Vesair ussa la Lescha federala dals 7 d’october 2005 davart las finanzas da la
-Confederaziun (CS 611.0).
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il
+1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
+[AS 1990 985, 1995 836 cifra II, 1996 3042, 1997 2022 agiunta cifra 2 2465 agiunta
+cifra 11, 1998 1202 art. 7 cifra 3, 2847 agiunta cifra 5, 1999 3131, 2000 273 agiunta
+cifra 7, 2001 707 art. 31 cifra 2, 2002 2471, 2003 535, 3543 agiunta cifra II 7 4265
+5191, 2004 1633 cifra I 6 1985 agiunta cifra II 3 2143. AS 2006 1275 art. 64]. Vesair
+ussa la LF dals 7 d’oct. 2005 davart las finanzas da la Confederaziun (SR 611.0).
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 Art. 48a15
 
@@ -1212,9 +1211,9 @@ zercladur 198216 davart l’assicuranza cunter la dischoccupaziun.
 15
 16
 
-Agiuntà tras la cifra 1 da l’agiunta da la LF dals 18 da zercladur 2010, en vigur dapi il
-1. da schaner 2011 (CULF 2010 5003; Fegl uffizial federal 2009 7207).
-CS 837.0
+Agiuntà tras la cifra 1 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il
+1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
+SR 837.0
 
 17
 
@@ -1223,11 +1222,11 @@ CS 837.0
 Furmaziun professiunala
 
 8. chapitel
-Participaziun da la Confederaziun als custs da la furmaziun
-professiunala; fond per la furmaziun professiunala
+Participaziun da la Confederaziun als custs da la
+furmaziun professiunala; fond per la furmaziun professiunala
 1. part
-Participaziun da la Confederaziun als custs da la furmaziun
-professiunala
+Participaziun da la Confederaziun als custs da la
+furmaziun professiunala
 Art. 52
 
 Princip
@@ -1285,12 +1284,10 @@ onns (art. 18 al. 2),
 (art. 12),
 3. scolas professiunalas spezialisadas (art. 21),
 
-Versiun tenor la cifra II 4 da la Lescha federala dals 6 d’october 2006 davart la
-refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter
-la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schaner 2008
-(CULF 2007 5779; Fegl uffizial federal 2005 6029).
+Versiun tenor la cifra II 4 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils
+chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 412.10
 
@@ -1450,7 +1447,7 @@ b.
 il credit d’impegn per las contribuziuns a projects tenor l’artitgel 54, a
 prestaziuns spezialas ch’èn d’in interess public tenor l’artitgel 55, a la
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 412.10
 
@@ -1471,18 +1468,16 @@ Art. 60
 
 lavur ch’èn cumpetentas per la furmaziun e per la furmaziun supplementara sco
 er per ils examens crear ed accumular agens fonds per la furmaziun professiunala.
-2 Las
+2 Las organisaziuns defineschan l’intent da promoziun da lur fond per la furma-
 
-organisaziuns defineschan l’intent da promoziun da lur fond per la
-furmaziun professiunala. Cunzunt duain ellas sustegnair ils manaschis da lur
-branscha a sviluppar la furmaziun supplementara specifica per la professiun.
-
+ziun professiunala. Cunzunt duain ellas sustegnair ils manaschis da lur branscha
+a sviluppar la furmaziun specifica per la professiun.18
 3 Sin dumonda da l’organisaziun cumpetenta po il Cussegl federal declerar il
 
 fond per la furmaziun professiunala da questa organisaziun sco liant per tut ils
 manaschis da la branscha ed obligar quests ultims da pajar contribuziuns da
 furmaziun. Qua valan confurm al senn las disposiziuns da la Lescha federala dals
-28 da settember 195618 davart la decleranza impegnativa da contracts collectivs
+28 da settember 195619 davart la decleranza impegnativa da contracts collectivs
 da lavur.
 4 La premissa per declerar las disposiziuns sco liantas è, che:
 
@@ -1510,11 +1505,14 @@ las contribuziuns vegnian investidas en mesiras da la furmaziun professiunala ch
 
 buziun da las commembras e dals commembers da l’organisaziun respectiva;
 questas contribuziuns èn destinadas als custs da la furmaziun professiunala. Il
-Cussegl federal fixescha l’import maximal; el po differenziar ils imports maximals tenor branschas.
-
 18
 
-CS 221.215.311
+19
+
+Versiun da la segunda frasa tenor la cifra 13 da l’agiunta da la LF dals 20 da zer. 2014
+davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689;
+BBl 2013 3729).
+SR 221.215.311
 
 21
 
@@ -1522,6 +1520,7 @@ CS 221.215.311
 
 Furmaziun professiunala
 
+Cussegl federal fixescha l’import maximal; el po differenziar ils imports maximals tenor branschas.
 6 Manaschis che pajan la contribuziun a la furmaziun professiunala tras la federaziun, che la pajan en in fond da furmaziun professiunala u che pon cumprovar
 ch’els furneschan autras prestaziuns adequatas da furmaziun u da furmaziun
 supplementara, na dastgan betg vegnir obligads da far ulteriurs pajaments en
@@ -1543,8 +1542,8 @@ a.
 
 in’autoritad chantunala designada dal chantun per disposiziuns d’autoritads chantunalas e da purschiders che han ina incumbensa chantunala;
 
-b.19 il SEFRI per autras disposiziuns d’organisaziuns ordaifer l’administraziun federala;
-c. e d.20 …
+b.20 il SEFRI per autras disposiziuns d’organisaziuns ordaifer l’administraziun federala;
+c. e d.21 …
 2 Dal rest sa drizza la procedura tenor las disposiziuns generalas da la giuris-
 
 dicziun administrativa federala.
@@ -1575,31 +1574,30 @@ Art. 63
 Abus da titels
 
 Cun ina multa vegn chastià, tgi che:
-a.
-
-19
 
 20
+21
 
 22
 
-porta in titel protegì senza avair reussì cun success ils examens necessaris u passà ina procedura da qualificaziun equivalenta;
-Versiun tenor la cifra 35 da l’agiunta tar la Lescha dals 17 da zercladur 2005
-davart il Tribunal administrativ federal, en vigur dapi il 1. da schaner 2007
-(CULF 2006 2197 1069; Fegl uffizial federal 2001 4202).
-Abolì tras la cifra 35 da l’agiunta tar la Lescha dals 17 da zercladur 2005
-davart il Tribunal administrativ federal, en vigur dapi il 1. da schaner 2007
-(CULF 2006 2197 1069; Fegl uffizial federal 2001 4202).
+Versiun tenor la cifra 35 da l’agiuntada la L dals 17 da zer. 2005 davart il TAF, en
+vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Abolì tras la cifra 35 da l’agiunta da la L dals 17 da zer. 2005 davart il TAF, en vigur
+dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
-Lescha davart la furmaziun professiunala
-
-b.
+Furmaziun professiunala. LF
 
 412.10
 
+a.
+
+porta in titel protegì senza avair reussì cun success ils examens necessaris u passà ina procedura da qualificaziun equivalenta;
+
+b.
+
 utilisescha in titel che dat l’impressiun ch’el haja reussì l’examen correspundent u haja passà ina procedura da qualificaziun equivalenta.
 
-2 Las disposiziuns penalas da la Lescha federala dals 19 da december 198621
+2 Las disposiziuns penalas da la Lescha federala dals 19 da december 198622
 davart la concurrenza illoiala restan resalvadas.
 
 Art. 64
@@ -1643,7 +1641,7 @@ Art. 67
 
 Transferiment d’incumbensas a terzas persunas
 
-La Confederaziun ed ils chantuns pon surdar incumbensas executivas ad organisaziuns dal mund da lavur. Questas organisaziuns pon incassar taxas per disposiziuns e per servetschs.22
+La Confederaziun ed ils chantuns pon surdar incumbensas executivas ad organisaziuns dal mund da lavur. Questas organisaziuns pon incassar taxas per disposiziuns e per servetschs.23
 Art. 68
 
 Renconuschientscha da diploms e d’attestats esters;
@@ -1652,23 +1650,25 @@ collavuraziun e mobilitad internaziunala
 1 Il Cussegl federal regla la renconuschientscha da diploms e d’attestats esters da
 
 la furmaziun professiunala en il champ d’applicaziun da questa lescha.
-2 Il Cussegl federal po concluder en atgna cumpetenza cunvegnas internaziunalas
 
-per promover la collavuraziun e la mobilitad internaziunala en il champ da la
-furmaziun professiunala.
-21
 22
+23
 
-CS 241
-Frasa integrada tras la cifra II da la LF dals 17 da december 2004, en vigur dapi ils
-5 d’october 2005 (CULF 2005 4635; Fegl uffizial federal 2004 145).
+SR 241
+Frasa integrada tras la cifra II da la LF dals 17 da dec. 2004, en vigur dapi ils
+5 d’oct. 2005 (AS 2005 4635; BBl 2004 145).
 
 23
 
 412.10
-Art. 69
 
 Furmaziun professiunala
+
+2 Il Cussegl federal po concluder en atgna cumpetenza cunvegnas internaziunalas
+
+per promover la collavuraziun e la mobilitad internaziunala en il champ da la
+furmaziun professiunala.
+Art. 69
 
 Cumissiun federala per la furmaziun professiunala
 
@@ -1679,7 +1679,7 @@ siunala.
 
 Confederaziun, dals chantuns, da las organisaziuns dal mund da lavur sco er da
 la scienza. Ils chantuns han il dretg da proponer trais commembras u commembers.
-3 La cumissiun vegn presidiada dal secretari da stadi dal SEFRI23.
+3 La cumissiun vegn presidiada dal secretari da stadi dal SEFRI.
 4 Il SEFRI maina il secretariat.
 
 Art. 70
@@ -1713,18 +1713,14 @@ Cumissiun federala per la maturitad professiunala
 Il Cussegl federal nominescha ina cumissiun federala per la maturitad professiunala.24 La cumissiun è l’organ consultativ per dumondas da la maturitad professiunala, en spezial per dumondas davart la renconuschientscha da proceduras da
 qualificaziun.
 
-23
-
 24
 
 24
 
-Designaziun tenor la cifra I 8 da l’Ordinaziun dals 15 da zercladur 2012 (reorganisaziun dals departaments), en vigur dapi il 1. da schaner 2013 (CULF 2012 3655).
-Questa midada è vegnida resguardada en l’entira lescha.
-Versiun tenor la cifra I 6.2 da l’Ordinaziun dals 9 da november 2011 (examinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schaner 2012
-(CULF 2011 5227).
+Versiun tenor la cifra I 6.2 da l’O dals 9 da nov. 2011 (examinaziun da las cumissiuns
+extraparlamentaras), en vigur dapi il 1. da schan. 2012 (AS 2011 5227).
 
-Lescha davart la furmaziun professiunala
+Furmaziun professiunala. LF
 
 412.10
 
@@ -1761,7 +1757,7 @@ Data da l’entrada en vigur: 1. da schaner 2004 25
 
 25
 
-COCF dals 19 da november 2003.
+COCF dals 19 da nov. 2003.
 
 25
 
@@ -1795,8 +1791,8 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 
 26
 
-[CULF 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta
-cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed
-agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2].
-[CULF 1992 1973]
-Las midadas pon vegnir consultadas en il CULF 2003 4557.
+[AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra
+4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta
+cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2].
+[AS 1992 1973]
+Las midadas pon vegnir consultadas en il AS 2003 4557.

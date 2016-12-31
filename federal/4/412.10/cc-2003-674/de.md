@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 412.10
 
 (Berufsbildungsgesetz, BBG)
-vom 13. Dezember 2002 (Stand am 1. Januar 2016)
+vom 13. Dezember 2002 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63 der Bundesverfassung1,
@@ -481,7 +481,7 @@ Berufsfachschule
 1 Die Berufsfachschule vermittelt die schulische Bildung. Diese besteht aus beruf-
 
 lichem und allgemein bildendem Unterricht.
-2 Die Berufsfachschule hat einen eigenständigen Bildungsauftrag; sie
+2 Die Berufsfachschule hat einen eigenständigen Bildungsauftrag; sie:
 
 a.
 
@@ -1145,7 +1145,7 @@ die eidgenössischen höheren Fachprüfungen (Art. 28),
 9. Veranstaltungen der Bildung für Berufsbildnerinnen und Berufsbildner
 (Art. 45),
 10. Qualifizierung der Berufs-, Studien- und Laufbahnberaterinnen und
--berater (Art. 50).
+-berater (Art. 50);
 
 b.
 
@@ -1303,14 +1303,16 @@ Bildung und Weiterbildung sowie Prüfungen zuständig sind, eigene Berufsbildung
 2 Die Organisationen umschreiben den Förderungszweck ihres Berufsbildungsfonds.
 
 Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen
-Weiterbildung unterstützen.
+Bildung unterstützen.18
 3 Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbil-
 
-dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195618 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
-4 Voraussetzung für die Verbindlicherklärung ist, dass:
+dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195619 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
 
 18
+19
 
+Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 20. Juni 2014 über die
+Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
 SR 221.215.311
 
 19
@@ -1318,6 +1320,8 @@ SR 221.215.311
 412.10
 
 Berufsbildung
+
+4 Voraussetzung für die Verbindlicherklärung ist, dass:
 
 a.
 
@@ -1358,14 +1362,14 @@ a.
 
 eine vom Kanton bezeichnete kantonale Behörde für Verfügungen kantonaler Behörden und von Anbietern mit kantonalem Auftrag;
 
-b.19 das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung.
-c. und d.20 …
+b.20 das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung;
+c. und d.21 …
 2 Im Übrigen richtet sich das Verfahren nach den allgemeinen Bestimmungen über
 
 die Bundesverwaltungsrechtspflege.
 
-19
 20
+21
 
 20
 
@@ -1412,7 +1416,7 @@ b.
 
 einen Titel verwendet, der den Eindruck erweckt, er oder sie habe die entsprechende Prüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen.
 
-2 Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 198621 gegen den
+2 Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 198622 gegen den
 unlauteren Wettbewerb bleiben vorbehalten.
 
 Art. 64
@@ -1445,7 +1449,7 @@ Bildungsverordnungen.
 
 4 Der Bund hat die Oberaufsicht über den Vollzug dieses Gesetzes durch die Kantone.
 
-21
+22
 
 SR 241
 
@@ -1463,7 +1467,7 @@ Art. 67
 
 Übertragung von Aufgaben an Dritte
 
-Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.22
+Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.23
 Art. 68
 
 Anerkennung ausländischer Diplome und Ausweise; internationale
@@ -1484,7 +1488,7 @@ Eidgenössische Berufsbildungskommission
 
 Organisationen der Arbeitswelt sowie der Wissenschaft zusammen. Die Kantone
 haben für drei Mitglieder das Vorschlagsrecht.
-3 Sie wird von der Staatssekretärin oder dem Staatssekretär des SBFI23 geleitet.
+3 Sie wird von der Staatssekretärin oder dem Staatssekretär des SBFI24 geleitet.
 4 Das SBFI führt das Sekretariat.
 
 Art. 70
@@ -1511,8 +1515,8 @@ Artikel 48 Absatz 2 Buchstabe b.
 2 Sie kann von sich Anträge stellen und gibt zu den zu beurteilenden Projekten
 
 zuhanden der Subventionsbehörde Empfehlungen ab.
-22
 23
+24
 
 22
 
@@ -1529,7 +1533,7 @@ Art. 71
 
 Eidgenössische Berufsmaturitätskommission
 
-Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.24 Die
+Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.25 Die
 Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in
 Fragen der Anerkennung von Qualifikationsverfahren.
 
@@ -1561,10 +1565,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200425
+Datum des Inkrafttretens: 1. Januar 200426
 
-24
 25
+26
 
 Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 BRB vom 19. Nov. 2003
@@ -1583,20 +1587,20 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 19. April 197826 über die Berufsbildung
+Bundesgesetz vom 19. April 197827 über die Berufsbildung;
 
 2.
 
-Bundesgesetz vom 19. Juni 199227 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
+Bundesgesetz vom 19. Juni 199228 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…28
-
-26
+…29
 
 27
+
 28
+29
 
 24
 
