@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.6"
 title: "Musikschulverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/122371/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/122375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22079"
 format: "pdf"
 ---
@@ -39,20 +39,17 @@ c. Fr. 50 im Gruppenunterricht.
 3 Die Ansätze gelten für Lektionen von 40 und mehr Minuten im
 Einzelunterricht und im Unterricht zu zweit und von 45 und mehr
 Minuten im Gruppenunterricht. Bei kürzeren Lektionen wird ein entsprechend verminderter Beitrag ausgerichtet.
-
-1. 10. 12 - 78
+§ 4. 1 Im gleichen Fach ist pro Woche eine Lektion beitragsberech- Lektionen
+tigt.
+2 Finden die Lektionen im 14-tägigen Rhythmus statt, halbiert sich
+die für die Beitragshöhe massgebende Lektionendauer.
+1. 7. 17 - 97
 
 1
 
 410.6
 
 Musikschulverordnung
-
-Lektionen
-
-§ 4. 1 Im gleichen Fach ist pro Woche eine Lektion beitragsberechtigt.
-2 Finden die Lektionen im 14-tägigen Rhythmus statt, halbiert sich
-die für die Beitragshöhe massgebende Lektionendauer.
 
 Weitere
 Beiträge
@@ -61,7 +58,7 @@ Beiträge
 Musikschulen des Kantons Zürich erbrachten Dienstleistungen den
 gemäss § 2 staatsbeitragsberechtigten Mitgliedern der Vereinigung eine
 zusätzliche Pauschale aus. Diese beträgt pro Schülerin oder Schüler
-und Schuljahr Fr. 1.
+und Schuljahr Fr. 1.50.3
 2 § 3 Abs. 2 und 3 sind sinngemäss anwendbar.
 3 Die von der Vereinigung zu erbringenden Dienstleistungen werden in einer Vereinbarung zwischen dem Volksschulamt und der Vereinigung geregelt.2
 
@@ -98,10 +95,12 @@ Inkrafttreten
 § 10. Diese Verordnung tritt rückwirkend auf Beginn des Schuljahres 1998/99 in Kraft.
 
 1
-2
-
-2
 
 OS 54, 711.
 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 208; ABl 2012, 1053). In Kraft
 seit 1. August 2012.
+3 Fassung gemäss RRB vom 15. Februar 2017 (OS 72, 177; ABl 2017-02-24). In
+Kraft seit 1. Januar 2017.
+2
+
+2
