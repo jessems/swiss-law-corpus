@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/78573/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/78575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "pdf"
 ---
 
 131.1
 Gemeindegesetz (GG)
-Vom 16. Februar 1992 (Stand 1. Januar 2016)
+Vom 16. Februar 1992 (Stand 1. Januar 2017)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 24, 25, 27 Ziffer 4, 45-57 und 145 der Verfassung
@@ -21,7 +21,6 @@ beschliesst:
 1. Einleitung
 § 1
 I. Geltungsbereich und Zweck
-1
 Dieses Gesetz regelt in Einwohner-, Bürger- und Kirchgemeinden:
 a)
 die Rechtsstellung der Gemeindeangehörigen;
@@ -30,19 +29,21 @@ die Grundzüge der Organisation;
 c)
 den Finanzhaushalt;
 d)
-die Zusammenarbeit der Gemeinden und die Veränderung im
-Gemeindebestand;
+die Zusammenarbeit der Gemeinden und die Veränderung im Gemeindebestand;
 e)
 das Beschwerderecht und die Staatsaufsicht.
+
+1
+
 § 2
 II. Organisation
-1
 Jede Gemeinde erlässt eine Gemeindeordnung.
 2
 Die Gemeinde kann die ordentliche oder die ausserordentliche Gemeindeorganisation wählen.
 3
 Jede Gemeinde kann auf Beginn einer Amtsperiode die ausserordentliche
 Gemeindeorganisation einführen oder wieder zur ordentlichen Gemeindeorganisation zurückkehren, indem sie die Gemeindeordnung ändert.
+1
 
 2. Gemeindeangehörige
 2.1. Einwohner und Einwohnerinnen
@@ -63,9 +64,10 @@ GS 92, 325
 131.1
 § 4*
 II. Strafbestimmung
-1
 Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wer die Ausweispapiere nicht hinterlegt oder bei der An- oder Abmeldung die Auskunft verweigert oder unwahre Angaben macht, wird vom Friedensrichter
 mit Busse bestraft.
+1
+
 § 5
 III. Wohnsitz und Aufenthalt, besondere Domizile
 1
@@ -116,10 +118,8 @@ Erwerb und Verlust des Gemeindebürgerrechts richten sich nach der eidgenössisc
 
 2
 
-3. Organisation der Gemeinden
-
 131.1
-
+3. Organisation der Gemeinden
 3.1. Allgemeine Organisation
 3.1.1. Organe, Einberufung, Sitzungsleitung, Protokoll,
 Öffentlichkeit der Verhandlungen
@@ -144,11 +144,14 @@ c)
 die Kommissionen.
 2
 Die Mitgliederzahl der an der Urne gewählten Behörden darf während
-der Amtsperiode nicht verändert werden, ausser wenn vakante Stellen bestehen.*
+der Amtsperiode nicht verändert werden, ausser wenn vakante Stellen
+bestehen.*
 § 18
 3. Geschäftsverkehr
-1
 In der Gemeindeordnung ist der Geschäftsverkehr zwischen den einzelnen Gemeindebehörden zu regeln.
+
+1
+
 § 19
 
 II. Einberufung der Organe
@@ -158,10 +161,10 @@ A. Einberufungsgründe
 Die Gemeindeversammlung ist einzuberufen, so oft es die Geschäfte erfordern, mindestens jedoch zweimal im Jahr:
 a)*
 um das Budget für das folgende Jahr zu beschliessen;
-b)* um die Jahresrechnung des vergangenen Jahres zu beschliessen.
+b)*
+um die Jahresrechnung des vergangenen Jahres zu beschliessen.
 § 20
 B. Anordnung der Einberufung
-1
 Die Gemeindeversammlung wird vom Gemeindepräsidenten oder von der
 Gemeindepräsidentin einberufen, wenn es:
 a)
@@ -170,6 +173,8 @@ b)
 die Stimmberechtigten nach § 49 begehren;
 c)
 der Regierungsrat anordnet.
+1
+
 § 21
 C. Einladung
 1
@@ -180,9 +185,9 @@ Ort, Datum, Zeit und Traktanden sind anzugeben.
 
 131.1
 3
-
 Die Einladung ist im Publikationsorgan der Gemeinde zu veröffentlichen
 oder den Stimmberechtigten zuzustellen.
+
 § 22
 D. Auflage
 1
@@ -223,7 +228,6 @@ Die Behörden sind beschlussfähig, wenn mehr als die Hälfte der Mitglieder ode
 In der Gemeindeordnung kann der Bruchteil heraufgesetzt werden.
 § 27
 III. Sitzungsleitung
-1
 Der Gemeindepräsident oder die Gemeindepräsidentin leitet:
 a)
 die Gemeindeversammlung;
@@ -233,14 +237,15 @@ c)
 die Gemeinderatskommission.
 2
 Die Sitzungen der übrigen Behörden leiten deren Vorsitzende.
+1
+
 § 28
 
 IV. Protokoll
 1. Gemeindeversammlung
 1
 Das Protokoll der Gemeindeversammlung hat alle wesentlichen Vorgänge
-(insbesondere Anträge des Gemeinderates und aus der Mitte der Versammlung, Inhalt der Wortmeldungen, Beschlüsse und Abstimmungsresultate)
-zu enthalten.
+(insbesondere Anträge des Gemeinderates und aus der Mitte der Versammlung, Inhalt der Wortmeldungen, Beschlüsse und Abstimmungsresultate) zu enthalten.
 2
 Das Protokoll ist spätestens auf die nächste Gemeindeversammlung hin
 aufzulegen.
@@ -256,7 +261,6 @@ Die Vorschriften des § 28 sind sinngemäss im Gemeindeparlament und im
 Gemeinderat anzuwenden.
 § 30
 3. Übrige Behörden
-1
 In den übrigen Behörden wird über die Verhandlungen ein Beschlussprotokoll geführt.
 2
 Die Beschlüsse, welche eine Behörde mit selbständiger Entscheidbefugnis
@@ -266,6 +270,8 @@ Jedes Mitglied kann verlangen, dass sein Antrag mit kurzer Begründung
 oder seine Stimmabgabe protokolliert werden.
 4
 In der Gemeindeordnung kann eine eingehendere Protokollführung vorgeschrieben werden.
+1
+
 § 31
 V. Öffentlichkeit der Verhandlungen
 1
@@ -274,11 +280,14 @@ Die Verhandlungen der Gemeindeversammlung, des Gemeindeparlaments und des Gemein
 Die Stimmberechtigten können die entsprechenden Unterlagen und Protokolle einsehen.
 3
 Aus wichtigen Gründen kann das jeweilige Organ beschliessen, die Öffentlichkeit auszuschliessen.
+§ 31bis* VI. Regelungsdichte und administrative Belastung
+1
+Die Organe der Gemeinde sorgen, soweit möglich, für eine geringe Regelungsdichte der Erlasse und eine geringe administrative Belastung von Privatpersonen und Organisationen.
 3.1.2. Wahlen und Abstimmungen
 § 32
 I. Stimmberechtigung und Wählbarkeit
 1
-Das Gesetz über die politischen Rechte 1) bestimmt, wer in der Gemeinde
+Das Gesetz über die politischen Rechte1) bestimmt, wer in der Gemeinde
 stimmberechtigt und wählbar ist.
 2
 Wählbar ist auch, wer sich verpflichtet, vor Amtsantritt die Stimmberechtigung in der Gemeinde und die Wählbarkeitsvoraussetzungen zu erwerben.
@@ -291,16 +300,10 @@ II. Urne
 Das Verfahren der Urnenwahlen und -abstimmungen richtet sich nach
 dem Gesetz über die politischen Rechte2).
 2
-Urnenwahlen von Gemeindebehörden sind, unter Vorbehalt von § 69 Absatz 3 und § 96 Absatz 2, nach dem Proporzwahlsystem vorzunehmen.
+Urnenwahlen von Gemeindebehörden sind, unter Vorbehalt von § 69
+Absatz 3 und § 96 Absatz 2, nach dem Proporzwahlsystem vorzunehmen.
 3
 Bei der Wahl des Gemeinderates bleiben die §§ 126-128 vorbehalten.
-§ 34
-
-III. Organe
-1. Form der Wahlen und Abstimmungen
-1
-In der Gemeindeversammlung und in den Gemeindebehörden erfolgen
-die Wahlen und Sachabstimmungen in der Regel offen.
 
 1)
 2)
@@ -311,8 +314,14 @@ BGS 113.111.
 5
 
 131.1
-2
+§ 34
 
+III. Organe
+1. Form der Wahlen und Abstimmungen
+1
+In der Gemeindeversammlung und in den Gemeindebehörden erfolgen
+die Wahlen und Sachabstimmungen in der Regel offen.
+2
 Wenn mindestens 1/5 der anwesenden Stimmberechtigten es verlangt,
 muss geheim gewählt oder abgestimmt werden. In der Gemeindeordnung
 kann ein kleinerer Bruchteil festgelegt werden.
@@ -329,19 +338,22 @@ Im ersten Wahlgang gilt das absolute Mehr.
 Bei offener Wahl ist gewählt, wer mehr als die Hälfte der Stimmen der
 anwesenden Stimmberechtigten auf sich vereinigt.
 3
-Bei geheimen Wahlen wird die Gesamtzahl der gültigen und leeren Stim men durch 2 geteilt; die nächsthöhere ganze Zahl stellt das absolute Mehr
-dar.
+Bei geheimen Wahlen wird die Gesamtzahl der gültigen und leeren
+Stimmen durch 2 geteilt; die nächsthöhere ganze Zahl stellt das absolute
+Mehr dar.
 4
 Haben mehr Kandidaten und Kandidatinnen das absolute Mehr erreicht,
 als Stellen zu besetzen sind, so sind diejenigen mit den höchsten Stimmenzahlen gewählt.
 § 36
 B. Zweiter Wahlgang
-1
-Erreicht im ersten Wahlgang kein Kandidat und keine Kandidatin das ab solute Mehr, so findet ein zweiter Wahlgang statt, bei dem das relative
+Erreicht im ersten Wahlgang kein Kandidat und keine Kandidatin das
+absolute Mehr, so findet ein zweiter Wahlgang statt, bei dem das relative
 Mehr entscheidet. Gewählt ist, wer die meisten Stimmen erhält.
 2
 Steht nur ein Kandidat oder eine Kandidatin zur Wahl, findet der zweite
 Wahlgang an einer nächsten Versammlung oder Sitzung statt.
+1
+
 § 37
 3. Abstimmungen
 1
@@ -356,16 +368,19 @@ nicht in Betracht.
 Die Vorsitzenden können wählen und mitstimmen.
 § 39
 5. Stimmengleichheit
-1
 Bei Wahlen entscheidet im Falle der Stimmengleichheit das Los.
 2
 Bei offenen und geheimen Abstimmungen steht den Vorsitzenden der
 Stichentscheid zu.
+
+1
+
 § 40
 IV. Ergänzendes Recht
-1
-Das Gesetz über die politischen Rechte 1) findet auf Wahlen und Abstimmungen in der Gemeindeversammlung und in den Gemeindebehörden
+Das Gesetz über die politischen Rechte1) findet auf Wahlen und Abstimmungen in der Gemeindeversammlung und in den Gemeindebehörden
 sinngemäss ergänzende Anwendung.
+
+1
 
 1)
 
@@ -376,13 +391,12 @@ BGS 113.111.
 131.1
 3.1.3. Archiv
 § 41
-1
 Jede Gemeinde richtet ein vor Schäden und Einbruch sicheres Archiv ein.
 2
-Alle wichtigen manuell geführten oder elektronisch gespeicherten Datenbestände einer Gemeinde, die für die laufende Verwaltung nicht benützt
-werden, sind zu archivieren.
+Alle wichtigen manuell geführten oder elektronisch gespeicherten Datenbestände einer Gemeinde, die für die laufende Verwaltung nicht benützt werden, sind zu archivieren.
 3
 Das Departement erlässt Richtlinien.
+1
 
 3.2. Ordentliche Gemeindeorganisation
 3.2.1. Politische Rechte in der ordentlichen Gemeindeorganisation
@@ -410,12 +424,13 @@ Die Motion verlangt vom Gemeinderat, der Gemeindeversammlung einen
 Reglements- oder Beschlussesentwurf vorzulegen.
 § 44
 2. Postulat
-1
 Das Postulat verlangt vom Gemeinderat zu prüfen, ob ein Reglementsoder Beschlussesentwurf zu erarbeiten oder ob eine Massnahme zu treffen
 oder zu unterlassen sei.
+
+1
+
 § 45
 3. Verfahren
-1
 Die Motion oder das Postulat sind schriftlich einzureichen und haben ein
 bestimmtes Begehren und eine Begründung zu enthalten.
 2
@@ -423,20 +438,24 @@ Der Gemeindepräsident oder die Gemeindepräsidentin nimmt den Vorstoss entgegen
 3
 Der Vorstoss ist auf die nächste Gemeindeversammlung hin zu traktandieren und mündlich begründen zu lassen.
 4
-Der Gemeinderat hat zu beantragen, ob die Motion oder das Postulat erheblich oder nicht erheblich erklärt werden soll.
+Der Gemeinderat hat zu beantragen, ob die Motion oder das Postulat
+erheblich oder nicht erheblich erklärt werden soll.
 5
 Nach durchgeführter Diskussion ist darüber abzustimmen.
+1
 
 7
 
 131.1
 6
 
-Der Gegenstand einer erheblich erklärten Motion oder eines erheblich erklärten Postulats ist auf eine der nächsten Gemeindeversammlungen hin
-zu traktandieren. Vorbehalten bleibt der Fall, in dem der Gemeinderat beauftragt worden ist, Massnahmen in seinem Bereich zu prüfen.
+Der Gegenstand einer erheblich erklärten Motion oder eines erheblich
+erklärten Postulats ist auf eine der nächsten Gemeindeversammlungen hin
+zu traktandieren. Vorbehalten bleibt der Fall, in dem der Gemeinderat
+beauftragt worden ist, Massnahmen in seinem Bereich zu prüfen.
+
 § 46
 4. Dringlichkeit
-1
 Ist die Angelegenheit dringlich, kann die Mehrheit der an der Gemeindeversammlung anwesenden Stimmberechtigten beschliessen, dass die Motion oder das Postulat sofort begründet wird.
 2
 Nach der Diskussion wird ohne Antrag des Gemeinderates abgestimmt,
@@ -444,6 +463,8 @@ ob die Motion oder das Postulat erheblich erklärt werden soll.
 3
 Wird die Motion oder das Postulat erheblich erklärt, ist nach § 45 Absatz
 6 zu verfahren.
+1
+
 § 47
 5. Stand hängiger Vorstösse
 1
@@ -451,7 +472,6 @@ Der Gemeinderat hat der Gemeindeversammlung jährlich über den Stand
 der hängigen erheblich erklärten Motionen und Postulate zu berichten.
 § 48
 III. Interpellation
-1
 Die Interpellation wird beantwortet von:
 a)
 dem Gemeindepräsidenten oder der Gemeindepräsidentin;
@@ -460,10 +480,11 @@ einem Behördemitglied;
 c)
 einem Mitglied der Verwaltung.
 2
-Ist eine sofortige Antwort nicht möglich, wird sie an der nächsten
-Gemeindeversammlung gegeben; stimmt die fragestellende Person zu,
-kann ihr die Antwort vor der nächsten Gemeindeversammlung schriftlich
-erteilt werden.
+Ist eine sofortige Antwort nicht möglich, wird sie an der nächsten Gemeindeversammlung gegeben; stimmt die fragestellende Person zu, kann
+ihr die Antwort vor der nächsten Gemeindeversammlung schriftlich erteilt
+werden.
+1
+
 § 49
 
 IV. Einberufung der Gemeindeversammlung und Behandlung der
@@ -475,7 +496,8 @@ Frist eine Gemeindeversammlung einberufen wird. Der in der Gemeindeordnung zu be
 Das Einberufungsbegehren ist vor der Unterschriftensammlung mit den
 zu behandelnden Traktanden und den entsprechenden Anträgen schriftlich beim Gemeindeschreiber oder bei der Gemeindeschreiberin anzumelden.
 3
-Die Listen mit den notwendigen Unterschriften sind dem Gemeindeschreiber oder der Gemeindeschreiberin innert 60 Tagen, nachdem das Begehren angemeldet wurde, abzugeben.
+Die Listen mit den notwendigen Unterschriften sind dem Gemeindeschreiber oder der Gemeindeschreiberin innert 60 Tagen, nachdem das
+Begehren angemeldet wurde, abzugeben.
 4
 Die Traktanden sind nach § 45 zu behandeln.
 § 50
@@ -519,15 +541,17 @@ b)
 die Mitglieder der Rechnungsprüfungskommission;
 c)*
 den Gemeindepräsidenten oder die Gemeindepräsidentin;
-d)* Behördemitglieder sowie Beamte und Beamtinnen, für welche die
+d)*
+Behördemitglieder sowie Beamte und Beamtinnen, für welche die
 Gemeindeordnung Urnenwahl vorsieht.
 e)*
 …
 3.2.2. Gemeindeversammlung
 § 55
 I. Zusammensetzung
-1
 Die Gemeindeversammlung besteht aus den jeweils anwesenden Stimmberechtigten.
+1
+
 § 56
 
 II. Befugnisse
@@ -579,9 +603,12 @@ Im Rahmen der wirkungsorientierten Verwaltungsführung beschliesst sie Globalbud
 
 § 57
 2. Weitere Befugnisse
-1
-In der Gemeindeordnung können der Gemeindeversammlung weitere Befugnisse zugewiesen werden. Dabei ist festzulegen, ob sie übertragbar
+In der Gemeindeordnung können der Gemeindeversammlung weitere
+Befugnisse zugewiesen werden. Dabei ist festzulegen, ob sie übertragbar
 sind oder nicht.
+
+1
+
 § 58
 III. Vorberatung der Traktanden
 1
@@ -598,16 +625,19 @@ lange oder kostspielige Vorbereitungen erforderlich sind, oder
 b)
 sich die Stimmberechtigten aus anderen wichtigen Gründen vorfrageweise äussern sollen.
 4
-Vorbehalten bleibt die Behandlung dringlich erklärter Motionen und Postulate.*
+Vorbehalten bleibt die Behandlung dringlich erklärter Motionen und
+Postulate.*
 § 59
 IV. Versammlungsleitung
-1
 Der Gemeindepräsident oder die Gemeindepräsidentin sorgt für Ruhe
 und Ordnung und ist berechtigt, Personen, welche die Verhandlungen
 stören, wegzuweisen.
 2
 Wer mit einer verhandlungsleitenden Verfügung nicht einverstanden ist,
 hat sich sogleich bei der Gemeindeversammlung zu beschweren, die unverzüglich entscheidet.
+
+1
+
 § 60
 
 V. Vorbereitungshandlungen
@@ -626,13 +656,15 @@ das Büro.
 1
 Der Gemeindepräsident oder die Gemeindepräsidentin
 a)
-lässt feststellen, wieviele Stimmberechtigte an der Versammlung teilnehmen; vor Abstimmungen kann nachgezählt werden;
+lässt feststellen, wieviele Stimmberechtigte an der Versammlung
+teilnehmen; vor Abstimmungen kann nachgezählt werden;
 b)
 kann Nichtstimmberechtigte auf besondere Zuhörerplätze verweisen.
 § 62
 3. Genehmigung der Traktandenliste
-1
 Der Gemeindepräsident oder die Gemeindepräsidentin lässt die Traktandenliste bereinigen und genehmigen.
+1
+
 § 63
 
 VI. Verhandlungsablauf
@@ -643,6 +675,7 @@ Zu jedem Traktandum wird vorerst der Antrag des Gemeinderates erläutert.
 Danach wird die Diskussion zur Eintretensfrage eröffnet.
 3
 Vorbehalten bleibt die Behandlung der Geschäfte nach § 45.
+
 § 64
 2. Detailberatung, -abstimmungen
 1
@@ -653,17 +686,19 @@ Der Gemeindepräsident oder die Gemeindepräsidentin legt fest, wie über
 die eingereichten Anträge und den Antrag des Gemeinderates abzustimmen ist.
 § 65
 3. Schlussabstimmung
-1
 Ist der Verhandlungsgegenstand bereinigt, muss darüber abgestimmt
 werden.
 2
 Ausgenommen sind die Fälle, in welchen an der Urne abzustimmen ist.
+1
+
 § 66
 4. Rückkommen
-1
 Auf einen bereits gefassten Beschluss kann an der gleichen Gemeindeversammlung zurückgekommen werden.
 2
 Wird ein Rückkommensantrag gestellt und angenommen, ist der Beschluss aufgehoben; das Geschäft ist erneut zu beraten und zu beschliessen.
+1
+
 3.2.3. Gemeinderat
 § 67
 
@@ -678,7 +713,6 @@ Er zählt mindestens 3 Mitglieder.
 131.1
 § 68
 2. Ersatzmitglieder
-1
 Die nicht gewählten Kandidaten und Kandidatinnen einer Liste sind in
 der Reihenfolge ihrer Stimmenzahl Ersatzmitglieder.
 2
@@ -690,11 +724,11 @@ sind oder wenn Ausstandsgründe vorliegen.
 4
 Sie rücken nach, wenn während der Amtsperiode ein Gemeinderatssitz
 frei wird.
+1
+
 § 69
 3. Mitgliedschaft im Kirchgemeinderat
-1
-Umfasst eine Kirchgemeinde die Konfessionsangehörigen mehrerer
-Einwohnergemeinden, so kann in der Gemeindeordnung das Kirchgemeindegebiet in mehrere Wahlkreise aufgeteilt werden.
+Umfasst eine Kirchgemeinde die Konfessionsangehörigen mehrerer Einwohnergemeinden, so kann in der Gemeindeordnung das Kirchgemeindegebiet in mehrere Wahlkreise aufgeteilt werden.
 2
 In jedem Wahlkreis sind mindestens 1 Mitglied und 1 Ersatzmitglied zu
 wählen.
@@ -702,11 +736,12 @@ wählen.
 In Wahlkreisen, in denen weniger als 3 Mitglieder zu wählen sind, wird
 nach dem Majorzverfahren gewählt. Stille Wahlen nach dem Gesetz über
 die politischen Rechte1) sind zulässig.
+
+1
+
 § 70
 II. Befugnisse
-1
-Der Gemeinderat ist das vollziehende und verwaltende Organ der
-Gemeinde.
+Der Gemeinderat ist das vollziehende und verwaltende Organ der Gemeinde.
 2
 Er beschliesst und wählt in allen Angelegenheiten, die nicht in der Gesetzgebung, in der Gemeindeordnung oder in anderen rechtsetzenden
 Gemeindereglementen ausdrücklich einem anderen Organ übertragen
@@ -732,10 +767,13 @@ die Aufgaben der Ortspolizei im Rahmen der Gesetzgebung und der
 Gemeindereglemente wahrzunehmen;
 h)
 die Gemeinde nach aussen zu vertreten.
+1
+
 § 71
 III. Referentensystem und Geschäftsvorbereitung*
 1
-Der Gemeinderat kann einzelne seiner Mitglieder oder Kommissionen beauftragen, Geschäfte vorzubereiten und ihm Anträge zu stellen.*
+Der Gemeinderat kann einzelne seiner Mitglieder oder Kommissionen
+beauftragen, Geschäfte vorzubereiten und ihm Anträge zu stellen.*
 2
 Jedes Gemeinderatsmitglied kann die entsprechenden Unterlagen und
 Protokolle der vorberatenden Kommissionen einsehen.
@@ -767,14 +805,18 @@ weiteren vom Gemeinderat aus seiner Mitte zu wählenden Mitgliedern, deren Zahl 
 Der Gemeinderat kann Ersatzmitglieder wählen.
 § 74
 II. Befugnisse
-1
 Die Aufgaben und Befugnisse der Gemeinderatskommission sind in der
 Gemeindeordnung zu umschreiben.
+
+1
+
 § 75
 III. Referentensystem
-1
 Die Gemeinderatskommission kann ihre Mitglieder beauftragen, Geschäfte vorzubereiten und ihr Anträge zu stellen, sowie Anträge der Gemeinderatskommission im Gemeinderat und Anträge des Gemeinderates an der
 Gemeindeversammlung zu vertreten.
+
+1
+
 § 76
 
 IV. Ressortsystem
@@ -787,7 +829,8 @@ Die Ressortleiter oder Ressortleiterinnen bereiten ihre Geschäfte vor, stellen 
 Anträge der Gemeinderatskommission, in der Gemeindeversammlung die
 Anträge des Gemeinderates und vollziehen die Beschlüsse.
 3
-Die Beschlüsse werden von der Gemeinderatskommission als Behörde gefasst.
+Die Beschlüsse werden von der Gemeinderatskommission als Behörde
+gefasst.
 4
 Die Ressortleiter oder Ressortleiterinnen können haupt- oder nebenamtlich eingesetzt werden.
 
@@ -802,17 +845,17 @@ Gemeindeorganisation
 I. Initiative
 1. Voraussetzungen und Inhalt
 1
-Ein Teil der Stimmberechtigten kann dem Gemeindeparlament Vorschläge
-über Angelegenheiten unterbreiten, die dem obligatorischen oder fakultativen Referendum unterstehen. Der in der Gemeindeordnung zu bestimmende Teil darf 1/5 nicht übersteigen.
+Ein Teil der Stimmberechtigten kann dem Gemeindeparlament Vorschläge über Angelegenheiten unterbreiten, die dem obligatorischen oder fakultativen Referendum unterstehen. Der in der Gemeindeordnung zu bestimmende Teil darf 1/5 nicht übersteigen.
 § 78
 2. Form
 1
 Die Initiative ist schriftlich abzufassen und kann als ausgearbeitete Vorlage oder als Anregung eingereicht werden.
 § 79
 3. Vorprüfung
-1
 Die geplante Initiative ist beim Gemeindeschreiber oder bei der Gemeindeschreiberin vor der Unterschriftensammlung schriftlich anzumelden. Es
 ist festzustellen, ob die Unterschriftenliste der vorgeschriebenen Form entspricht.
+1
+
 § 80
 4. Zustandekommen
 1
@@ -829,27 +872,30 @@ Der Gemeinderat hat die Initiative zu beraten und dem Gemeindeparlament Antrag z
 Das Gemeindeparlament erklärt eine Initiative für ungültig, wenn sie den
 Formvorschriften widerspricht, offensichtlich rechtswidrig oder undurchführbar ist.
 3
-Das Gemeindeparlament kann der Initiative zustimmen. Der Beschluss unterliegt nach § 84 oder § 86 dem Referendum.
+Das Gemeindeparlament kann der Initiative zustimmen. Der Beschluss
+unterliegt nach § 84 oder § 86 dem Referendum.
 4
 Stimmt das Gemeindeparlament der Initiative nicht zu, ist darüber innert
 einer in der Gemeindeordnung bestimmten Frist an der Urne abzustimmen.
 5
 Die Frist darf ein Jahr nicht übersteigen.
+
 § 82
 B. Initiative und Gegenvorschlag, doppeltes Ja
-1
 Das Gemeindeparlament kann der Initiative einen Gegenvorschlag gegenüberstellen.
 2
 Über Initiative und Gegenvorschlag ist gleichzeitig abzustimmen.
 3
 Die Stimmberechtigten können beide Vorlagen annehmen oder ablehnen.
+1
 
 14
 
 131.1
 4
 
-Gleichzeitig haben die Stimmberechtigten in einer besonderen Abstimmungsfrage darüber zu befinden, welche Vorlage sie für den Fall, dass beide Vorlagen angenommen werden, bevorzugen.
+Gleichzeitig haben die Stimmberechtigten in einer besonderen Abstimmungsfrage darüber zu befinden, welche Vorlage sie für den Fall, dass
+beide Vorlagen angenommen werden, bevorzugen.
 § 83
 C. Initiative in der Form der Anregung
 1
@@ -929,7 +975,6 @@ In der Gemeindeordnung kann das jährliche Budget, mit Ausnahme des
 Teilbeschlusses über den Steuerfuss, dem fakultativen Referendum entzogen werden.*
 § 88
 III. Grundsatzabstimmung und Konsultativabstimmung
-1
 Das Gemeindeparlament kann Grundsatzabstimmungen oder Konsultativabstimmungen über Geschäfte anordnen, die dem obligatorischen oder
 fakultativen Referendum unterstehen.
 2
@@ -939,9 +984,10 @@ Teil darf 1/5 nicht übersteigen.
 3
 Die Begriffe und das Verfahren richten sich sinngemäss nach den §§ 52
 und 79.
+1
+
 § 89
 IV. Wahlen
-1
 In den Gemeinden wählen die Stimmberechtigten an der Urne:
 a)
 die Mitglieder des Gemeindeparlamentes;
@@ -956,11 +1002,12 @@ Behördemitglieder sowie Beamte und Beamtinnen, für welche die
 Gemeindeordnung Urnenwahl vorsieht.
 f)*
 …
+
+1
+
 § 90
 V. Vorschlagsrecht
-1
-In der Gemeindeordnung kann ein Teil der Stimmberechtigten ermächtigt
-werden, dem Gemeindeparlament schriftlich Vorschläge zu unterbreiten.
+In der Gemeindeordnung kann ein Teil der Stimmberechtigten ermächtigt werden, dem Gemeindeparlament schriftlich Vorschläge zu unterbreiten.
 2
 Die Vorschläge sind wie Motionen oder Postulate eines Mitgliedes des
 Gemeindeparlamentes zu behandeln.
@@ -969,6 +1016,7 @@ In der Gemeindeordnung kann vorgesehen werden, dass der Vorschlag
 auch mündlich begründet werden kann.
 4
 Der Vorschlag ist innert 6 Monaten zu behandeln.
+1
 
 16
 
@@ -1012,9 +1060,10 @@ es übt das Disziplinarrecht gegenüber seinen Mitgliedern, den an
 der Urne und den von ihm gewählten Behördemitgliedern, Beamten, Beamtinnen und Angestellten aus, sofern in der Gemeindeordnung nicht eine andere Behörde bestimmt wird.
 § 93
 2. Weitere Befugnisse
-1
 In der Gemeindeordnung können dem Gemeindeparlament weitere Befugnisse zugewiesen werden. Dabei ist festzulegen, ob sie übertragbar
 sind oder nicht.
+1
+
 § 94
 III. Geschäftsvorbereitung
 1
@@ -1022,10 +1071,10 @@ Das Gemeindeparlament kann die Geschäfte von einzelnen Mitgliedern
 oder Kommissionen vorbereiten lassen.
 § 95
 IV. Publikation der Beschlüsse
-1
 Die Beschlüsse des Gemeindeparlamentes, die dem obligatorischen oder
-fakultativen Referendum unterstehen, sind im Publikationsorgan der
-Gemeinde zu veröffentlichen.
+fakultativen Referendum unterstehen, sind im Publikationsorgan der Gemeinde zu veröffentlichen.
+
+1
 
 17
 
@@ -1033,18 +1082,17 @@ Gemeinde zu veröffentlichen.
 3.3.3. Gemeinderat
 § 96
 I. Zusammensetzung
-1
 In der Gemeindeordnung ist die Mitgliederzahl des Gemeinderates festzulegen. Er zählt mindestens 3 Mitglieder.
 2
-In der Gemeindeordnung kann festgelegt werden, dass die Wahl des
-Gemeinderates nach dem Majorzsystem vorzunehmen ist.
+In der Gemeindeordnung kann festgelegt werden, dass die Wahl des Gemeinderates nach dem Majorzsystem vorzunehmen ist.
 3
 Gilt das Majorzsystem, kann in der Gemeindeordnung vorgesehen werden, dass die Wahl für jedes Ressort gesondert stattzufinden hat.
+1
+
 § 97
 II. Befugnisse
 1
-Der Gemeinderat ist das vollziehende und verwaltende Organ der
-Gemeinde.
+Der Gemeinderat ist das vollziehende und verwaltende Organ der Gemeinde.
 2
 Er beschliesst und wählt in allen Angelegenheiten, die nicht in der Gesetzgebung, in der Gemeindeordnung oder in anderen rechtsetzenden
 Gemeindereglementen ausdrücklich einem anderen Organ übertragen
@@ -1072,7 +1120,6 @@ f)
 die Gemeinde nach aussen zu vertreten.
 § 98
 III. Organisation
-1
 In der Gemeindeordnung werden die Aufgaben in einzelne Sachgebiete
 (Ressorts) aufgeteilt.
 2
@@ -1085,13 +1132,12 @@ Die Ressortleiter oder Ressortleiterinnen können haupt- oder nebenamtlich einge
 5
 In der Gemeindeordnung ist zu regeln, ob das Gemeindeparlament oder
 der Gemeinderat die Ressorts den einzelnen Mitgliedern des Gemeinderates zuweist.
+1
 
 18
 
-4. Kommissionen
-
 131.1
-
+4. Kommissionen
 4.1. Allgemeines
 § 99
 I. Zusammensetzung
@@ -1102,14 +1148,14 @@ Jede Kommission besteht aus mindestens 3 Mitgliedern.
 3
 In der Gemeindeordnung kann die Wahl von Ersatzmitgliedern vorgesehen werden.
 § 100 II. Konstituierung
-1
 Die Kommissionen konstituieren sich selbst.
 2
-Der Gemeindepräsident oder die Gemeindepräsidentin lädt zur ersten Sitzung ein.
-§ 101 III. Befugnisse
+Der Gemeindepräsident oder die Gemeindepräsidentin lädt zur ersten
+Sitzung ein.
 1
-Die Kommissionen erfüllen ihre Aufgaben nach der eidgenössischen,
-kantonalen und kommunalen Gesetzgebung.
+
+§ 101 III. Befugnisse
+Die Kommissionen erfüllen ihre Aufgaben nach der eidgenössischen, kantonalen und kommunalen Gesetzgebung.
 2
 Sie besitzen selbständige Entscheidbefugnis, insoweit ihnen diese in der
 Gesetzgebung, in der Gemeindeordnung oder in anderen rechtsetzenden
@@ -1117,6 +1163,8 @@ Gemeindereglementen eingeräumt ist.
 3
 Im übrigen üben sie beratende Funktionen aus und stellen Anträge an
 den Gemeinderat oder an das Gemeindeparlament.
+1
+
 § 102
 
 IV. Teilnahmerecht von Gemeindepräsident oder Gemeindepräsidentin und Ressortleitern oder Ressortleiterinnen
@@ -1137,8 +1185,7 @@ Wenn der Aufwand der Erfolgsrechnung 2 Millionen Franken übersteigt,
 muss die Rechnungsprüfungskommission mit Personen mit besonderer
 fachlicher Qualifikation besetzt werden.*
 3
-In der Gemeindeordnung kann festgelegt werden, dass eine von der
-Gemeindeversammlung oder vom Gemeindeparlament bestimmte aussenstehende Revisionsstelle mitwirkt oder anstelle der Rechnungsprüfungskommission eingesetzt wird.*
+In der Gemeindeordnung kann festgelegt werden, dass eine von der Gemeindeversammlung oder vom Gemeindeparlament bestimmte aussenstehende Revisionsstelle mitwirkt oder anstelle der Rechnungsprüfungskommission eingesetzt wird.*
 19
 
 131.1
@@ -1146,12 +1193,14 @@ Gemeindeversammlung oder vom Gemeindeparlament bestimmte aussenstehende Revision
 
 Das Departement regelt die Einzelheiten und umschreibt die Kriterien der
 Befähigung.
+
 § 104* 2. Weitere erforderliche Kommissionen
-1
 Jede Gemeinde wählt die weiteren in der Spezialgesetzgebung vorgeschriebenen Kommissionen und Behörden.
 2
 In der Gemeindeordnung können die Gemeinden auf die Wahl der jeweiligen Kommission verzichten, wenn sie in diesen Bereichen Fachpersonal
 beschäftigen oder die Aufgaben einer aussenstehenden anerkannten Fachstelle übertragen. Vorbehalten bleibt die Spezialgesetzgebung.
+1
+
 § 105* …
 § 106* …
 § 107* …
@@ -1162,15 +1211,16 @@ II. Fakultative Kommissionen
 1
 In der Gemeindeordnung können weitere ständige Kommissionen eingesetzt werden.
 § 109 2. Nichtständige Kommissionen
-1
 Die Gemeindeversammlung und die Behörden können für ausserordentliche Aufgaben nichtständige Kommissionen einsetzen.
+
+1
 
 4.3. Zusammenlegung einzelner Kommissionen und
 Übertragen neuer Aufgaben
 § 110
-1
 In der Gemeindeordnung können Kommissionen zusammengelegt oder
 bestehenden Kommissionen neue Aufgaben übertragen werden.
+1
 
 5. Behördemitglieder, Beamte, Beamtinnen und
 Angestellte
@@ -1180,7 +1230,9 @@ Angestellte
 I. Unvereinbarkeit
 1. Kantonale Ämter
 1
-Die Mitglieder des Regierungsrates, der Vorsteher oder die Vorsteherin eines Oberamtes und des Gemeindeamtes dürfen kein kommunales Amt ausüben.
+Die Mitglieder des Regierungsrates, der Vorsteher oder die Vorsteherin
+eines Oberamtes und des Gemeindeamtes dürfen kein kommunales Amt
+ausüben.
 
 20
 
@@ -1191,7 +1243,8 @@ Gemeindeschreiber oder Gemeindeschreiberin sowie Finanzverwalter
 oder Finanzverwalterin dürfen nicht sein:
 a)
 Mitglieder des Gemeinderates und des Gemeindeparlamentes;
-b)* Ehegatten, eingetragene Partner oder Partnerinnen, Eltern, Kinder
+b)*
+Ehegatten, eingetragene Partner oder Partnerinnen, Eltern, Kinder
 und Geschwister des Gemeindepräsidenten oder der Gemeindepräsidentin und der Ressortleiter oder Ressortleiterinnen.
 2
 Der Rechnungsprüfungskommission dürfen nicht angehören:
@@ -1201,7 +1254,6 @@ b)
 Beamte und Beamtinnen, Angestellte, Lehrer und Lehrerinnen der
 Gemeinde.
 § 113 3. Verwandtschaft
-1
 Mitglieder und Ersatzmitglieder derselben Behörde dürfen nicht sein:
 a)*
 Ehegatten sowie durch eingetragene Partnerschaft verbundene Personen;
@@ -1209,57 +1261,66 @@ b)
 Eltern und Kinder;
 c)
 Geschwister.
+1
+
 § 114* 4. Gemeindeparlament
 1
 Mitglieder des Gemeinderates, ihre Ehegatten, eingetragenen Partner
 oder Partnerinnen, Eltern, Kinder und Geschwister dürfen dem Gemeindeparlament nicht angehören.
 § 115 II. Amtszwang, Berufung
-1
 Wer stimmberechtigt und wählbar ist, muss die Wahl als nebenamtliches
 Mitglied oder Ersatzmitglied einer Behörde sowie als Beamter oder Beamtin im Nebenamt für die Dauer einer Amtsperiode annehmen.
 2
-Falls sich trotz angesetzten Wahlgangs keine Kandidaten oder Kandidatinnen zur Wahl stellen, ist der Gemeinderat befugt, die freie Stelle auf Berufung hin zu besetzen.
+Falls sich trotz angesetzten Wahlgangs keine Kandidaten oder Kandidatinnen zur Wahl stellen, ist der Gemeinderat befugt, die freie Stelle auf
+Berufung hin zu besetzen.
 3
 Der Gemeinderat kann aus wichtigen Gründen vom Amtszwang befreien.
-§ 116 III. Amtsgelöbnis
+
 1
-Der Vorsteher oder die Vorsteherin des Oberamtes nimmt den Gemeindepräsidenten und Gemeindepräsidentinnen, diese danach den Mitgliedern
-und Ersatzmitgliedern der Behörden sowie den Beamten und Beamtinnen
-das Amtsgelöbnis ab.
+
+§ 116 III. Amtsgelöbnis
+Der Vorsteher oder die Vorsteherin des Oberamtes nimmt den Gemeindepräsidenten und Gemeindepräsidentinnen, diese danach den Mitgliedern und Ersatzmitgliedern der Behörden sowie den Beamten und Beamtinnen das Amtsgelöbnis ab.
 2
 Die Amtstätigkeit darf erst aufgenommen werden, wenn das Amtsgelöbnis abgelegt worden ist.
-§ 117 IV. Abtretungspflicht
+
 1
+
+§ 117 IV. Abtretungspflicht
 Behördemitglieder und Ersatzmitglieder, Beamte, Beamtinnen und Angestellte haben in Ausstand zu treten:
 a)*
 wenn sie selbst, ihre Ehegatten, eingetragenen Partner oder Partnerinnen, durch faktische Lebensgemeinschaft verbundenen Personen,
 Eltern, Kinder und Geschwister oder ihre unmittelbaren Vorgesetzten an der zu behandelnden Angelegenheit ein persönliches oder
 materielles Interesse besitzen;
 
+1
+
 21
 
 131.1
 b)
 
-wenn sie sich schon in anderer amtlicher Stellung oder aufgrund eines privatrechtlichen Mandats mit der Sache befasst haben.
+wenn sie sich schon in anderer amtlicher Stellung oder aufgrund
+eines privatrechtlichen Mandats mit der Sache befasst haben.
 2
 Bei Wahlen auf Ausschreibung hin haben der Bewerber oder die Bewerberin und die in Absatz 1 genannten Verwandten in den Ausstand zu treten.
 3
-Bei Geschäften, welche die ganze Gemeinde oder Teile davon, andere öf fentlich-rechtliche Organisationen oder eine allgemein umschriebene
+Bei Geschäften, welche die ganze Gemeinde oder Teile davon, andere
+öffentlich-rechtliche Organisationen oder eine allgemein umschriebene
 Mehrheit von Personen betreffen, namentlich bei rechtsetzenden Erlassen,
 besteht keine Abtretungspflicht.*
 4
 An der Gemeindeversammlung besteht keine Abtretungspflicht.*
 § 118 V. Disziplinarrecht
 1
-Das Disziplinarrecht richtet sich nach dem Verantwortlichkeitsgesetz 1).
+Das Disziplinarrecht richtet sich nach dem Verantwortlichkeitsgesetz1).
 
 5.2. Behördemitglieder, Mandatsentzug
 § 119*
-1
 Der Gemeinderat, bei der ausserordentlichen Gemeindeorganisation das
 Gemeindeparlament, kann Behördemitgliedern, die während eines Kalenderjahres 1/3 der Sitzungen unentschuldigt ferngeblieben sind, ihr Mandat
 entziehen.
+
+1
 
 5.3. Beamte, Beamtinnen und Angestellte
 § 120* I. Allgemeines
@@ -1302,7 +1363,6 @@ Inhabern und Inhaberinnen von Gemeindeämtern auch vom Bund
 oder Kanton delegierte Funktionen übertragen werden.
 
 § 123 4. Besondere Wählbarkeitsvoraussetzungen
-1
 Die Gemeinden können in der Dienst- und Gehaltsordnung für bestimmte
 Stellen besondere Wählbarkeitsvoraussetzungen (Diplome usw.) festlegen.
 2
@@ -1312,13 +1372,17 @@ die mit einer Behördemitgliedschaft verbunden sind;
 b)
 für welche die Gesetzgebung die Wählbarkeitsvoraussetzungen abschliessend regelt.
 3
-Die §§ 47 ff. des Gesetzes über Wahlen und Abstimmungen 1) sind anzuwenden.
+Die §§ 47 ff. des Gesetzes über Wahlen und Abstimmungen1) sind anzuwenden.
+1
+
 § 124 5. Wohnsitzpflicht
 1
 In der Dienst- und Gehaltsordnung kann für bestimmte Beamte, Beamtinnen und Angestellte die Wohnsitzpflicht vorgeschrieben werden.
 § 125 6. Vertrauensschadenversicherung
-1
 Die Gemeinde kann eine Vertrauensschadenversicherung abschliessen.
+
+1
+
 § 126
 
 II. Einzelne Beamte und Beamtinnen
@@ -1331,9 +1395,8 @@ A. Besonderheiten der Gemeindepräsidentenwahl
 a) Ordentliche Gemeindeorganisation
 1
 Ist der Gemeindepräsident oder die Gemeindepräsidentin nicht bereits als
-Mitglied des Gemeinderates gewählt, wird das Mandat derjenigen
-Gemeinderatsliste angerechnet, zu der sich die gewählte Person bekennt
-und die sie anerkennt.
+Mitglied des Gemeinderates gewählt, wird das Mandat derjenigen Gemeinderatsliste angerechnet, zu der sich die gewählte Person bekennt und
+die sie anerkennt.
 2
 Wenn sich die gewählte Person nicht zu einer im Gemeinderat vertretenen Liste bekennt oder sich zwar zu einer solchen Liste bekennt, von ihr
 aber nicht anerkannt wird, so verliert diejenige Liste ein Gemeinderatsmandat:
@@ -1357,14 +1420,12 @@ BGS 113.111.
 
 131.1
 § 128 b) Ausserordentliche Gemeindeorganisation mit Majorzsystem
+In Gemeinden mit ausserordentlicher Gemeindeorganisation ist der Gemeindepräsident oder die Gemeindepräsidentin aus der Mitte des Gemeinderates zu wählen.
 1
-In Gemeinden mit ausserordentlicher Gemeindeorganisation ist der
-Gemeindepräsident oder die Gemeindepräsidentin aus der Mitte des
-Gemeinderates zu wählen.
+
 § 129 B. Aufgaben
 1
-Der Gemeindepräsident oder die Gemeindepräsidentin leitet die Gemeindegeschäfte und koordiniert im Ressortsystem die Tätigkeit der einzelnen
-Ressorts.
+Der Gemeindepräsident oder die Gemeindepräsidentin leitet die Gemeindegeschäfte und koordiniert im Ressortsystem die Tätigkeit der einzelnen Ressorts.
 § 130 2. Vizepräsident oder Vizepräsidentin
 1
 Jede Gemeinde wählt aus der Mitte des Gemeinderates einen Vizepräsidenten oder eine Vizepräsidentin.
@@ -1374,8 +1435,7 @@ Jede Gemeinde wählt einen Gemeindeschreiber oder eine Gemeindeschreiberin.
 2
 Der Gemeindeschreiber oder die Gemeindeschreiberin
 a)
-führt vor allem den Schriftverkehr und die Administration der
-Gemeinde;
+führt vor allem den Schriftverkehr und die Administration der Gemeinde;
 b)
 ist insbesondere verantwortlich, dass:
 1.
@@ -1394,7 +1454,6 @@ In der Gemeindeordnung kann festgelegt werden, dass aussenstehende
 Fachleute anstelle des Gemeindeschreibers oder der Gemeindeschreiberin
 Schriftverkehr und Administration führen.
 § 132 4. Finanzverwalter oder Finanzverwalterin
-1
 Jede Gemeinde wählt einen Finanzverwalter oder eine Finanzverwalterin.
 2
 Der Finanzverwalter oder die Finanzverwalterin
@@ -1410,7 +1469,9 @@ das Budget entworfen und die Jahresrechnung geführt werden.
 Der Gemeinderat regelt die Unterschriftsberechtigung.
 4
 In der Gemeindeordnung kann festgelegt werden, dass aussenstehende
-Fachleute anstelle des Finanzverwalters oder der Finanzverwalterin den Finanzhaushalt führen.
+Fachleute anstelle des Finanzverwalters oder der Finanzverwalterin den
+Finanzhaushalt führen.
+1
 
 24
 
@@ -1441,7 +1502,8 @@ Das Gemeindevermögen besteht aus dem Finanz- und Verwaltungsvermögen:*
 a)*
 Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden
 können.
-b)* Das Verwaltungsvermögen umfasst jene Vermögenswerte, die der
+b)*
+Das Verwaltungsvermögen umfasst jene Vermögenswerte, die der
 öffentlichen Aufgabenerfüllung dienen.
 c)*
 Das Departement legt die Kriterien über die Zuordnung der Vermögenswerte zum Finanz- und Verwaltungsvermögen fest.
@@ -1450,12 +1512,13 @@ Es ist für öffentliche Aufgaben zu verwenden.*
 3
 Es ist so zu verwalten, dass sein Bestand nicht gefährdet ist.*
 4
-In Bürgergemeinden sind das Eigenkapital, das Vermögen und die Erträge
-für die verfassungsmässigen Aufgaben, hauptsächlich aber für forstliche
+In Bürgergemeinden sind das Eigenkapital, das Vermögen und die Erträge für die verfassungsmässigen Aufgaben, hauptsächlich aber für forstliche
 Zwecke zu verwenden.*
 § 135 2. Vermögensanlage
 1
-Das Gemeindevermögen, sowie das Vermögen der Unternehmen und Anstalten der Gemeinde ist, soweit es nicht für den laufenden Betrieb verwendet wird, ertragbringend anzulegen.
+Das Gemeindevermögen, sowie das Vermögen der Unternehmen und
+Anstalten der Gemeinde ist, soweit es nicht für den laufenden Betrieb
+verwendet wird, ertragbringend anzulegen.
 2
 Das Anlagerisiko ist angemessen und zweckmässig zu verteilen.
 § 135bis* 3. Internes Kontrollsystem
@@ -1476,7 +1539,6 @@ die Ordnungsmässigkeit der Rechnungslegung und die verlässliche Berichterstatt
 Er berücksichtigt dabei die Risikolage, das Kosten-/Nutzenverhältnis und
 die Gemeindegrösse.
 § 136 II. Führung des Finanzhaushaltes
-1
 Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit,
 der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung und
 des Verbots der Zweckbindung von Steuern.*
@@ -1487,6 +1549,9 @@ Die Zunahme des Fremdkapitals ist zu begrenzen. Der Selbstfinanzierungsgrad der 
 betragen, wenn der Nettoverschuldungsquotient der letzten Jahresrechnung einen bestimmten vom Departement festgelegten Prozentsatz übersteigt.*
 4
 Das Departement kann in besonderen Fällen Ausnahmen bewilligen.*
+
+1
+
 § 137 III. Rechnungslegung, Rechnungsprüfung und Finanzkontrolle*
 1
 Die Rechnungslegung vermittelt eine klare, vollständige und wahrheitsgetreue Übersicht über den Finanzhaushalt.*
@@ -1502,16 +1567,16 @@ Sie gewährleisten die Rechnungsprüfung und Finanzkontrolle.
 
 6.2. Finanzplan
 § 138
-1
 Der Gemeinderat beschliesst jährlich den Finanzplan.*
 2
 Der Finanzplan zeigt mindestens die Erfolgsrechnung, die Investitionsrechnung, die Bilanz sowie die Entwicklung der Finanzkennzahlen auf.*
+1
 
 6.3. Budget*
 § 139 I. Erstellung
-1
 Der Gemeinderat legt das Budget für das nächste Rechnungsjahr im laufenden Jahr der Gemeindeversammlung oder dem Gemeindeparlament
 vor.*
+1
 
 26
 
@@ -1525,11 +1590,13 @@ Das Budget enthält:*
 a)*
 die bewilligten Aufwände (Budgetkredite) und geschätzten Erträge
 in der Erfolgsrechnung;
-b)* die bewilligten Ausgaben (Investitionskredite) und geschätzten Einnahmen in der Investitionsrechnung;
+b)*
+die bewilligten Ausgaben (Investitionskredite) und geschätzten Einnahmen in der Investitionsrechnung;
 c)*
 Jahrestranchen der bewilligten Verpflichtungskredite.
 2
 Für Gemeindeunternehmen werden eigene Budgets erstellt.*
+
 § 141 2. Gebundene Ausgaben
 1
 Mit Gesetz, Verordnung, Gemeindereglement, Gemeindebeschluss oder
@@ -1539,21 +1606,26 @@ Sollen gebundene Ausgaben oder Einnahmen aufgehoben werden, sind
 die entsprechenden Gemeindereglemente oder Gemeindebeschlüsse unter
 einem besonderen Traktandum aufzuheben oder zu ändern.
 § 142 3. Neue Ausgaben
-1
 Bevor über das Budget beschlossen wird, sind nicht gebundene einmalige
 und jährlich wiederkehrende Ausgaben, die einen in der Gemeindeordnung zu bestimmenden Betrag übersteigen, vom zuständigen Organ unter
 einem besonderen Traktandum zu beschliessen.*
 2
-Die übrigen nicht gebundenen Ausgaben können in das Budget aufgenommen und gleichzeitig mit der Schlussabstimmung über das Budget beschlossen werden.*
-§ 143 4. Ausgabenfinanzierung
+Die übrigen nicht gebundenen Ausgaben können in das
+Budget aufgenommen und gleichzeitig mit der Schlussabstimmung über
+das Budget beschlossen werden.*
 1
+
+§ 143 4. Ausgabenfinanzierung
 Mit dem Budget ist festzulegen, wie die Ausgaben finanziert werden.*
+
+1
+
 § 144 5. Steuerfuss
 1
 Im Budget ist der Steuerfuss für das nächste Jahr festzusetzen.*
 2
 Der Steuerfuss ist so zu bemessen, dass der voraussichtliche Steuerertrag
-mit dem übrigen Ertrag mittelfristig den Aufwand der laufenden Jahres rechnung einschliesslich der notwendigen Abschreibungen finanziert.*
+mit dem übrigen Ertrag mittelfristig den Aufwand der laufenden Jahresrechnung einschliesslich der notwendigen Abschreibungen finanziert.*
 § 145 III. Budgetkredit: Verbindlichkeit*
 1
 Die im Budget festgesetzten Ausgabenkredite sind in ihrer Höhe und in
@@ -1564,9 +1636,11 @@ Verpflichtungen einzugehen.
 3
 Die mit dem Budget bewilligten Projekte sind in der Regel im vorgesehenen Rechnungsjahr auszuführen oder auszulösen.*
 § 146 IV. Nachtragskredit
+Reicht der Budgetkredit nicht aus, um die vorgesehenen Aufgaben zu
+erfüllen, oder enthält das Budget keinen entsprechenden Kredit, ist vor
+der Mehrausgabe ein Nachtragskredit einzuholen.*
+
 1
-Reicht der Budgetkredit nicht aus, um die vorgesehenen Aufgaben zu erfüllen, oder enthält das Budget keinen entsprechenden Kredit, ist vor der
-Mehrausgabe ein Nachtragskredit einzuholen.*
 
 27
 
@@ -1576,8 +1650,8 @@ Mehrausgabe ein Nachtragskredit einzuholen.*
 Der Gemeinderat kann einen dringlichen Nachtragskredit bewilligen,
 wenn die Mehrausgabe nicht voraussehbar war, notwendig und unaufschiebbar ist, selbst wenn die Nachtragskreditkompetenz bei der Gemeindeversammlung oder dem Gemeindeparlament liegt. Der dringliche Nachtragskredit ist der Gemeindeversammlung oder dem Gemeindeparlament
 zur Kenntnis zu bringen.
-§ 146bis*V. Wirkungsorientierte Verwaltungsführung
-1
+
+§ 146bis* V. Wirkungsorientierte Verwaltungsführung
 Gemeinden können in der Gemeindeordnung ihre Verwaltung oder Teilbereiche davon auf die Grundsätze der wirkungsorientierten Verwaltungsführung ausrichten.
 2
 Die Einführung von Globalbudgets ist vom Departement zu genehmigen.*
@@ -1601,6 +1675,7 @@ Mehrjährige Globalbudgets können als befristete, mit Leistungsaufträgen
 verknüpfte Verpflichtungskredite oder Ertragsüberschussvorgaben beschlossen werden.
 7
 Die übrigen kantonalen Vorschriften, insbesondere jene des Finanzhaushaltsrechts über die Gemeinden, bleiben vorbehalten.
+1
 
 6.4. Jahresrechnung
 § 147 I. Pflicht zur Rechnungsführung
@@ -1646,40 +1721,51 @@ II. Gliederung
 Die Jahresrechnung enthält die folgenden Elemente:*
 a)*
 Bilanz;
-b)* Erfolgsrechnung;
+b)*
+Erfolgsrechnung;
 c)*
 Investitionsrechnung;
-d)* Geldflussrechnung;
+d)*
+Geldflussrechnung;
 e)*
 Anhang.
 2
 Für selbständige Gemeindeunternehmen sind eigene Jahresrechnungen
 zu führen.*
+
 § 149 2. Bilanz, Erfolgs-, Investitions- und Geldflussrechnung*
-1
 In der Bilanz werden die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände einander gegenübergestellt.*
 2
-Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und Aufwände aus. Sie zeigt das betriebliche, finanzielle und ausserordentliche Ergebnis auf.*
+Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und
+Aufwände aus. Sie zeigt das betriebliche, finanzielle und ausserordentliche
+Ergebnis auf.*
 3
 Die Investitionsrechnung umfasst Ausgaben mit einer mehrjährigen Nutzungsdauer, die als Verwaltungsvermögen aktiviert werden sowie die damit zusammenhängenden Einnahmen, die passiviert werden.*
 4
-Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwendung der Geldmittel. Sie stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), aus Investitionstätigkeit (Investitionsrechnung) und aus Finanzierungstätigkeit gestuft dar.*
-§ 150 3. Anhang*
+Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwendung der Geldmittel. Sie stellt den Geldfluss aus betrieblicher Tätigkeit
+(Erfolgsrechnung), aus Investitionstätigkeit (Investitionsrechnung) und aus
+Finanzierungstätigkeit gestuft dar.*
 1
+
+§ 150 3. Anhang*
 Der Anhang zur Jahresrechnung enthält:*
 a)*
 das angewendete Rechnungslegungswerk und begründete Abweichungen;
-b)* die Rechnungslegungsgrundsätze und die wesentlichen Grundsätze
+b)*
+die Rechnungslegungsgrundsätze und die wesentlichen Grundsätze
 zur Bilanzierung und Bewertung;
 c)*
 das Verzeichnis der Kapitalanlagen und Wertschriften;
-d)* den Anlagespiegel und das Liegenschaftsverzeichnis zum Finanzvermögen;
+d)*
+den Anlagespiegel und das Liegenschaftsverzeichnis zum Finanzvermögen;
 e)*
 den Beteiligungsspiegel;
 f)*
 die Brandversicherungswerte der Sachanlagen;
-g)* Angaben über ausgegebene Anleihensobligationen;
-h)* den Rückstellungsspiegel;
+g)*
+Angaben über ausgegebene Anleihensobligationen;
+h)*
+den Rückstellungsspiegel;
 i)*
 den Eigenkapitalnachweis;
 j)*
@@ -1689,7 +1775,10 @@ die Verpflichtungen für Rückzahlungen von Bevorschussungen;
 l)*
 die nicht bilanzierten Leasingverpflichtungen;
 m)* die Sonderrechnungen;
-n)* die ergänzende Sachgruppengliederung bei Leitgemeinden;
+n)*
+die ergänzende Sachgruppengliederung bei Leitgemeinden;
+1
+
 29
 
 131.1
@@ -1708,7 +1797,8 @@ III. Zweckgebundene Mittel
 1
 Spezialfinanzierungen sind durch Gesetz oder Gemeindebeschluss zweckgebundene Mittel, die dazu dienen, eine öffentliche Aufgabe zu erfüllen.*
 2
-Zuwendungen Dritter, wie Stiftungen, Schenkungen, Erbschaften oder Legate, und ihre Erträge sind bestimmungsgemäss zu verwenden.
+Zuwendungen Dritter, wie Stiftungen, Schenkungen, Erbschaften oder
+Legate, und ihre Erträge sind bestimmungsgemäss zu verwenden.
 3
 Die Rechnungen von unselbständigen Gemeindeanstalten sind in den
 Jahresrechnungen der Gemeinden als Spezialfinanzierungen zu führen.*
@@ -1724,17 +1814,17 @@ c)
 den Zweck zu ändern.
 2
 Zuwendungen in zivilrechtlicher Form dürfen zudem nur nach den zivilrechtlichen Vorschriften zu anderen Zwecken verwendet werden.
-§ 152bis*3. Vorfinanzierungen
+§ 152bis* 3. Vorfinanzierungen
 1
 Vorfinanzierungen können zur Finanzierung bevorstehender Investitionen gebildet werden. Der Zweck einer Vorfinanzierung muss genau bestimmt sein. Die Laufzeit von Vorfinanzierungen ist befristet. Sie sind für
-die linearen Abschreibungen des Vorhabens zu verwenden. Sie stellen
-Eigenkapital dar.
+die linearen Abschreibungen des Vorhabens zu verwenden. Sie stellen Eigenkapital dar.
 § 153
 
 IV. Bewertungsgrundsätze und Abschreibungen
 1. Bewertung des Finanzvermögens*
 1
-Das Finanzvermögen wird bei seiner erstmaligen Bilanzierung zum Anschaffungs- oder Herstellungswert bilanziert. Entstehen der Gemeinde keine Kosten, wird es zum Verkehrswert im Zeitpunkt des Zugangs bilanziert.*
+Das Finanzvermögen wird bei seiner erstmaligen Bilanzierung zum Anschaffungs- oder Herstellungswert bilanziert. Entstehen der Gemeinde
+keine Kosten, wird es zum Verkehrswert im Zeitpunkt des Zugangs bilanziert.*
 2
 Das Finanzvermögen wird periodisch neu bewertet und zum Verkehrswert am Bilanzierungsstichtag in der Bilanz geführt.*
 3
@@ -1751,17 +1841,14 @@ Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlu
 131.1
 § 153bis* 2. Neubewertungsreserve
 1
-Die Neubewertungsreserve bezweckt, Wertverminderungen aus der periodischen Neubewertung von Finanzvermögen oder dauerhaft eingetretenen Wertverminderungen und Verluste des Finanzvermögens aufzufangen,
-damit diese nicht zu übermässigen Schwankungen in der Erfolgsrechnung
-führen.
+Die Neubewertungsreserve bezweckt, Wertverminderungen aus der periodischen Neubewertung von Finanzvermögen oder dauerhaft eingetretenen Wertverminderungen und Verluste des Finanzvermögens aufzufangen, damit diese nicht zu übermässigen Schwankungen in der Erfolgsrechnung führen.
 2
-Entnahmen aus der Neubewertungsreserve sind nur im Umfang eines Verlustes bei der Neubewertung des Finanzvermögens gemäss § 153 Absatz 3
-oder der Berichtigung gemäss § 153 Absatz 4 zulässig.
+Entnahmen aus der Neubewertungsreserve sind nur im Umfang eines
+Verlustes bei der Neubewertung des Finanzvermögens gemäss § 153 Absatz 3 oder der Berichtigung gemäss § 153 Absatz 4 zulässig.
 § 154 3. Bewertung und Abschreibung des Verwaltungsvermögens*
 1
-Verwaltungsvermögen wird zum Anschaffungs- oder Herstellungswert bilanziert. Entstehen der Gemeinde keine Kosten, wird es zum Verkehrswert
-im Zeitpunkt des Zugangs bilanziert. Es wird je Anlagekategorie linear
-nach der Nutzungsdauer abgeschrieben. Die Anlagekategorien und die
+Verwaltungsvermögen wird zum Anschaffungs- oder Herstellungswert
+bilanziert. Entstehen der Gemeinde keine Kosten, wird es zum Verkehrswert im Zeitpunkt des Zugangs bilanziert. Es wird je Anlagekategorie linear nach der Nutzungsdauer abgeschrieben. Die Anlagekategorien und die
 Nutzungsdauer werden vom Departement vorgegeben.*
 2
 Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlusten sofort zu berichtigen.*
@@ -1770,7 +1857,6 @@ Darlehen und Beteiligungen werden nur abgeschrieben, wenn dauerhafte Wertvermind
 4
 …*
 § 154bis* 4. Zusätzliche Abschreibungen
-1
 Zusätzliche Abschreibungen können vorgenommen werden, wenn im
 entsprechenden Rechnungsjahr:
 a)
@@ -1783,28 +1869,31 @@ Bei gebührenfinanzierten Spezialfinanzierungen sind keine zusätzlichen
 Abschreibungen zulässig.
 3
 Die zusätzlichen Abschreibungen entsprechen der Differenz Nettoinvestitionen zu planmässigen Abschreibungen, höchstens aber dem Ertragsüberschuss.
+1
 
 6.5. Rechnungsprüfung und Finanzkontrolle
 § 155 I. Rechnungsjahr
-1
 Während des Rechnungsjahres überwacht die Rechnungsprüfungskommission den Finanzhaushalt.
 2
 Sie erstattet dem Gemeinderat Bericht und unterbreitet ihm Anträge, wie
 allfällige Mängel zu beheben sind.
-§ 156* II. Jahresabschluss
 1
+
+§ 156* II. Jahresabschluss
 Die Rechnungsprüfungskommission prüft nach dem vom Departement
 festgelegten Revisionsmodell, ob die Rechnung richtig und vollständig ist
 und ob den Vorschriften über den Finanzhaushalt nachgelebt wurde.
+
+1
 
 31
 
 131.1
 2
-
 Die Rechnungsprüfungskommission erstattet der Gemeindeversammlung
 oder dem Gemeindeparlament schriftlich Bericht und beantragt, ob die
 Jahresrechnung mit oder ohne Einschränkung zu beschliessen oder zurückzuweisen sei.
+
 § 157 III. Rechnungsabnahme
 1
 Der Gemeinderat nimmt zum Bericht und Antrag der Rechnungsprüfungskommission Stellung und stellt das Rechnungsergebnis fest.
@@ -1814,15 +1903,14 @@ Bei der ordentlichen Gemeindeorganisation beschliesst die Gemeindeversammlung, b
 Die Rechnung ist bis zum 30. Juni des auf das Rechnungsjahr folgenden
 Kalenderjahres zu beschliessen.
 4
-Die von der Gemeindeversammlung beschlossene Jahresrechnung und der
-Revisionsbericht sind dem Gemeindeamt bis zum 31. Juli einzureichen.
+Die von der Gemeindeversammlung beschlossene Jahresrechnung und
+der Revisionsbericht sind dem Gemeindeamt bis zum 31. Juli einzureichen.
 5
 Mangelhafte oder nicht ordnungsgemäss erstellte Jahresrechnungen genehmigt das Gemeindeamt nicht. Sie sind von der Gemeinde zu korrigieren.
 
 7. Unternehmen
 7.1. …*
 § 158* I. Ausgestaltung
-1
 Die Gemeinden erfüllen ihre öffentlichen Aufgaben in der Regel selbst.
 2
 Sie können unter Vorbehalt besonderer Bestimmungen der Spezialgesetzgebung öffentliche Aufgaben
@@ -1845,13 +1933,17 @@ Sie haben dabei die öffentlichen Interessen zu wahren und ihre Vertreter
 und Vertreterinnen zu instruieren und zu kontrollieren; diese haben Bericht zu erstatten.
 4
 Die Kapitalbeteiligung der Gemeinde bleibt Verwaltungsvermögen.
-§ 159* II. Reglement
 1
-Die Ausgliederung und die Auslagerung öffentlicher Aufgaben sind in einem rechtsetzenden Reglement zu beschliessen.
+
+§ 159* II. Reglement
+Die Ausgliederung und die Auslagerung öffentlicher Aufgaben sind in
+einem rechtsetzenden Reglement zu beschliessen.
 2
 Das Reglement
 a)
 legt die Form des Unternehmens und die Kapitalbeteiligung fest;
+1
+
 32
 
 131.1
@@ -1864,7 +1956,8 @@ bestimmt die Grundsätze der Organisation;
 sichert die Mitwirkungsrechte der Stimmberechtigten;
 kann zur Erhebung von Beiträgen oder Gebühren ermächtigen; in
 diesem Fall sind die Grundsätze der Tarifgestaltung zu regeln;
-bestimmt, inwieweit die Unternehmen den Vorschriften über den Finanzhaushalt der Gemeinden unterstehen.
+bestimmt, inwieweit die Unternehmen den Vorschriften über den
+Finanzhaushalt der Gemeinden unterstehen.
 
 § 160 III. Ertragsüberschüsse
 1
@@ -1876,15 +1969,14 @@ Aufwandüberschüsse werden vom Unternehmen getragen.
 Zuschüsse aus dem allgemeinen Gemeindehaushalt sind zulässig, wenn
 sie dazu dienen, unzumutbare Beiträge oder Gebühren zu vermeiden.
 § 162* V. Verantwortung und Aufsicht
-1
 Die Gemeinden gewährleisten in jedem Fall, dass ihre öffentlichen Aufgaben erfüllt werden.
 2
 Der Gemeinderat oder eine ständige Kommission beaufsichtigen die Unternehmen.
 3
-Bei Ausgliederung beschliesst die Gemeindeversammlung oder das
-Gemeindeparlament die Rechnung und den Jahresbericht.
+Bei Ausgliederung beschliesst die Gemeindeversammlung oder das Gemeindeparlament die Rechnung und den Jahresbericht.
 4
 Bei der Auslagerung ist der Gemeindeversammlung oder dem Gemeindeparlament die Rechnung und der Jahresbericht zur Kenntnis zu bringen.
+1
 
 7.2. …*
 § 163* VI. Leistungsvereinbarungen und Controlling
@@ -1912,7 +2004,6 @@ Werden die Vorgaben nicht erreicht, ist die Leistungsvereinbarung anzupassen ode
 8. Zusammenarbeit der Gemeinden
 8.1. Allgemeines
 § 164 I. Formen der Zusammenarbeit
-1
 Gemeinden können Aufgaben erfüllen, indem sie:
 a)*
 Zweckverbände, gemeinsame Unternehmen oder Anstalten errichten;
@@ -1927,18 +2018,20 @@ c)
 sich gemeinsam an öffentlichen, gemischtwirtschaftlichen oder privaten Unternehmungen und Körperschaften beteiligen.
 2
 Beteiligen sich nur solothurnische Gemeinden und andere solothurnische
-öffentlich-rechtliche Körperschaften an Unternehmen, sind diese in der Regel öffentlich-rechtlich zu organisieren.*
-§ 165 II. Zusammenarbeit kantonaler und ausserkantonaler Gemeinden
+öffentlich-rechtliche Körperschaften an Unternehmen, sind diese in der
+Regel öffentlich-rechtlich zu organisieren.*
 1
+
+§ 165 II. Zusammenarbeit kantonaler und ausserkantonaler Gemeinden
 Gemeinden können Aufgaben gemeinsam mit ausserkantonalen Gemeinden erfüllen.
 2
 Die Zusammenarbeit ist vom Regierungsrat auf Rechtmässigkeit zu prüfen und zu genehmigen.*
 3
 Der Regierungsrat kann interkantonale Vereinbarungen über die Zusammenarbeit der Gemeinden abschliessen.
+1
 
 8.2. Zweckverband
 § 166 I. Rechtsnatur und Entstehung
-1
 Der Zweckverband ist eine öffentlich-rechtliche Körperschaft mit eigener
 Rechtspersönlichkeit.
 2
@@ -1946,9 +2039,12 @@ Sein Recht geht demjenigen der Verbandsgemeinden vor.
 3
 Der Zweckverband erhält Rechtspersönlichkeit, wenn die von den beteiligten Gemeinden angenommenen Verbandsstatuten vom Regierungsrat
 genehmigt sind.
-§ 167 II. Organisationsform
 1
+
+§ 167 II. Organisationsform
 Der Zweckverband kann die ordentliche Organisationsform mit Zweckverbandsversammlung oder die ausserordentliche mit Delegiertenversammlung wählen.
+1
+
 § 168
 1
 Die Zweckverbandsstatuten haben:
@@ -1973,9 +2069,8 @@ Austrittsbedingungen zu bestimmen;
 die Liquidation zu regeln.
 
 § 169 IV. Politische Rechte der Stimmberechtigten
-1
-Den Stimmberechtigten stehen mit Ausnahme der obligatorischen Urnenwahlen und -abstimmungen die gleichen politischen Rechte zu wie in den
-Gemeinden:
+Den Stimmberechtigten stehen mit Ausnahme der obligatorischen Urnenwahlen und -abstimmungen die gleichen politischen Rechte zu wie in
+den Gemeinden:
 a)
 im Zweckverband mit Zweckverbandsversammlung wie in der ordentlichen Gemeindeorganisation;
 b)
@@ -1986,15 +2081,17 @@ Beschlüsse und Wahlen an der Urne zu befinden ist.
 3
 Die Stimmberechtigten sind jährlich über die Geschäftsführung und den
 Finanzhaushalt des Zweckverbandes zu orientieren.
-§ 170 V. Mitwirkungsrechte der Verbandsgemeinden
 1
+
+§ 170 V. Mitwirkungsrechte der Verbandsgemeinden
 Die beteiligten Gemeinden beschliessen die Zweckverbandsstatuten.*
 2
 Statutenänderungen, die den Aufgabenkreis des Verbandes betreffen,
 die Verbandsgemeinden finanziell erheblich mehr belasten, die Delegiertenzahlen verändern oder die Austrittsbedingungen erschweren, sind von
 allen Verbandsgemeinden zu beschliessen.
 3
-Im Zweckverband mit Delegiertenversammlung kann in den Statuten vorgesehen werden, dass:
+Im Zweckverband mit Delegiertenversammlung kann in den Statuten
+vorgesehen werden, dass:
 a)
 bestimmte Sachgeschäfte der Delegiertenversammlung mit qualifiziertem Mehr zu beschliessen sind;
 b)
@@ -2006,6 +2103,8 @@ bei Urnenabstimmungen zusätzlich zum einfachen Mehr der Stimmenden die Mehrheit
 4
 Die Verbandsgemeinden sind über die Tätigkeit des Zweckverbandes zu
 informieren.
+1
+
 § 171
 
 VI. Organisation
@@ -2045,37 +2144,43 @@ b)
 sie wählt den Vorstand, die Rechnungsprüfungskommission oder die
 Kontrollstelle und den Präsidenten oder die Präsidentin.
 § 173 b) Konstituierung
-1
 Die Zweckverbandsversammlung oder die Delegiertenversammlung konstituiert sich selbst.
+1
+
 § 174 B. Zweckverbandsversammlung im besonderen
 1
 Die Zweckverbandsversammlung besteht aus den jeweils anwesenden
 Stimmberechtigten der Zweckverbandsgemeinden.
 § 175 C. Delegiertenversammlung im besonderen
-1
 Ist die Wahlart der Delegierten nicht in den Statuten vorgesehen, wird sie
 von den einzelnen Verbandsgemeinden in ihren Gemeindeordnungen bestimmt.
 2
 In den Statuten kann die Wahl von Ersatzdelegierten vorgesehen werden.
 3
 Die Delegierten haben Instruktionen der Verbandsgemeinden zu befolgen und ihnen Bericht zu erstatten.*
-§ 176* 3. Vorstand
 1
-Der Vorstand hat sinngemäss die Stellung und die Befugnisse des Gemeinderates bei der ausserordentlichen Gemeindeorganisation. Seine Mitglieder, mit Ausnahme des Präsidenten oder der Präsidentin, dürfen nicht der
-Delegiertenversammlung angehören.
+
+§ 176* 3. Vorstand
+Der Vorstand hat sinngemäss die Stellung und die Befugnisse des Gemeinderates bei der ausserordentlichen Gemeindeorganisation. Seine Mitglieder, mit Ausnahme des Präsidenten oder der Präsidentin, dürfen nicht
+der Delegiertenversammlung angehören.
+
+1
+
 § 177 4. Rechnungsprüfung
 1
 Die Mitglieder der Rechnungsprüfungskommission oder der Kontrollstelle
 dürfen keine andere Funktion im Zweckverband ausüben.
 § 178 5. Kommissionen
-1
 In den Statuten oder in rechtsetzenden Zweckverbandsreglementen können ständige Kommissionen vorgesehen werden.
 2
 Die Organe können nichtständige Kommissionen einsetzen.
-§ 179 6. Behördemitglieder, Beamte, Beamtinnen und Angestellte
 1
+
+§ 179 6. Behördemitglieder, Beamte, Beamtinnen und Angestellte
 Auf die Behördemitglieder, Beamten, Beamtinnen und Angestellten der
 Zweckverbände sind die Bestimmungen des fünften Titels sinngemäss anzuwenden.
+1
+
 36
 
 131.1
@@ -2091,10 +2196,12 @@ Das Budget des Zweckverbandes ist den Verbandsgemeinden bis zum
 31. Oktober einzureichen.*
 § 181* …
 § 182 IX. Haftung für die Schulden des Verbandes
-1
 Für die Schulden haftet das Verbandsvermögen.
 2
-In den Statuten kann eine Nachschusspflicht der Verbandsgemeinden vorgesehen werden.
+In den Statuten kann eine Nachschusspflicht der Verbandsgemeinden
+vorgesehen werden.
+1
+
 § 183 X. Auflösung des Verbandes
 1
 Der Zweckverband kann aufgelöst werden, wenn es:
@@ -2108,9 +2215,10 @@ Bekannte Gläubiger sind durch besondere Mitteilung, unbekannte Gläubiger durch
 Handelsamtsblatt und im Amtsblatt zur Anmeldung allfälliger Ansprüche
 aufzufordern.*
 § 184 XI. Verbandsinternes Beschwerdewesen
-1
 Verfügungen, Entscheide und Beschwerdeentscheide der Kommissionen,
 Beamten und Beamtinnen können beim Vorstand angefochten werden.
+1
+
 § 185* XII. Übrige Gesetzesbestimmungen
 1
 Im übrigen ist der Zweckverband sinngemäss nach den Vorschriften über
@@ -2134,10 +2242,10 @@ alle oder einzelne Behörden der Einwohnergemeinde desselben Gemeindegebietes al
 
 131.1
 2
-
 Sie kann allen oder einzelnen Beamten, Beamtinnen und Angestellten
 der Einwohnergemeinde die ihren Funktionen entsprechenden Aufgaben
 der Bürgergemeinde übertragen.
+
 § 187 2. Kirchgemeinden
 1
 Die Kirchgemeindeversammlung kann auf Beginn einer Amtsperiode die
@@ -2150,18 +2258,20 @@ Die Anerkennung gilt, wenn die Einwohnergemeindeversammlung zustimmt.
 Sie bleibt solange in Kraft, bis eine der Gemeindeversammlungen ihren
 Beschluss auf Ende einer Amtsperiode wieder aufhebt.
 § 189 II. Ausserordentliche Gemeindeorganisation
-1
 In Gemeinden mit ausserordentlicher Gemeindeorganisation entscheidet
 anstelle der Gemeindeversammlung das Gemeindeparlament.
+
+1
 
 9. Veränderungen im Gemeindebestand und im
 Gemeindegebiet
 9.1. Gleichartige Gemeinden
 § 190 I. Zusammenschluss
-1
 Die Mehrheit der Stimmenden in jeder beteiligten Gemeinde kann beschliessen, dass sich ihre Gemeinden zu einer einzigen Gemeinde zusammenschliessen.
-§ 190bis*Ibis Staatsbeitrag
+
 1
+
+§ 190bis* Ibis Staatsbeitrag
 An Gemeindezusammenschlüsse unter Einwohnergemeinden können
 vom Kanton Beiträge von 100 Franken pro Einwohner und Einwohnerin,
 jedoch mindestens 50'000 Franken und höchstens 500'000 Franken ausgerichtet werden.*
@@ -2170,9 +2280,10 @@ Auf dem gleichen Gemeindegebiet ist die Ausrichtung des Beitrags nur
 einmalig möglich.
 3
 Strukturell schwache Einwohnergemeinden, im Sinne der Gesetzgebung
-über den Finanz- und Lastenausgleich der Einwohnergemeinden 1), erhalten
+über den Finanz- und Lastenausgleich der Einwohnergemeinden1), erhalten
 bei Gemeindezusammenschlüssen mit Einwohnergemeinden einen zusätzlichen Förderbeitrag. Der Förderbeitrag setzt sich aus zusätzlichen 100
 Franken pro Einwohner multipliziert mit dem Betrag des negativen Strukturstärkeindexes zusammen.*
+1
 
 1)
 
@@ -2198,9 +2309,10 @@ Die Abtrennung kommt zustande, wenn die Mehrheit der auf dem abzutrennenden Gebi
 Mehrheit der Stimmenden dieser Gemeinde in einer weiteren Abstimmung
 zustimmen.
 § 192 2. Kirchgemeinde
-1
 Besteht auf einem bestimmten Teil des Kantonsgebietes keine Kirchgemeinde, kann die Mehrheit der in diesem Gebiet wohnenden stimmberechtigten Konfessionsangehörigen beschliessen, eine neue Kirchgemeinde
 zu bilden.
+
+1
 
 9.2. Vereinigung der Bürgergemeinde mit der
 Einwohnergemeinde
@@ -2215,11 +2327,12 @@ Sind die Gemeinden vereinigt, übernimmt die Einheitsgemeinde sämtliche Rechte 
 2
 Die Aktiven und Passiven der Gemeinden gehen in das Eigentum der Einheitsgemeinde über.
 § 195 3. Mitwirkung des Regierungsrates
-1
 Können sich die beiden Gemeinden über die Ausführungsbestimmungen
 nicht einigen, trifft der Regierungsrat die notwendigen Anordnungen.
-§ 196 II. Aufhebung der Vereinigung
+
 1
+
+§ 196 II. Aufhebung der Vereinigung
 Nach einer Sperrfrist von 12 Jahren können sich die beiden Gemeinden
 wieder trennen, wenn es die Stimmberechtigten der Einwohnergemeinde
 und der Bürgergemeinde in getrennten Urnenabstimmungen beschliessen.
@@ -2227,32 +2340,34 @@ und der Bürgergemeinde in getrennten Urnenabstimmungen beschliessen.
 Das Trennungsverfahren ist vom Regierungsrat anzuordnen, wenn die
 Stimmberechtigten der Einwohnergemeinde oder der Bürgergemeinde es
 in einer Urnenabstimmung verlangen und dafür wichtige Gründe vorliegen.
+
+1
+
 39
 
 131.1
 10. Beschwerderecht
 10.1. Gemeindeinternes Beschwerderecht
 § 197* I. Beschwerdeorgan
-1
-Gegen Verfügungen und Beschlüsse von Angestellten, Beamten oder Beamtinnen, Kommissionen, gemeindeeigenen Unternehmung oder Anstalt
-kann beim Gemeinderat Beschwerde erhoben werden.
+Gegen Verfügungen und Beschlüsse von Angestellten, Beamten oder
+Beamtinnen, Kommissionen, gemeindeeigenen Unternehmung oder Anstalt kann beim Gemeinderat Beschwerde erhoben werden.
 2
 In der Gemeindeordnung kann anstelle des Gemeinderates die Gemeinderatskommission oder eine besondere Kommission als letzte Beschwerdeinstanz der Gemeinde eingesetzt werden.
 3
 Wo es das übergeordnete Recht nicht verlangt, kann in der Gemeindeordnung oder in einem anderen rechtsetzenden Reglement auf ein gemeindeinternes Verfahren ganz verzichtet werden.
-§ 198* II. Legitimation
 1
+
+§ 198* II. Legitimation
 Zur Beschwerde berechtigt ist, wer von einer Verfügung oder einem Beschluss berührt wird und ein schutzwürdiges eigenes Interesse nachweist.
 2
 Die Beschwerde ist auch zulässig wegen Rechtsverzögerung und Rechtsverweigerung.
+1
 
 10.2. Beschwerden an den Regierungsrat und an das
 Departement
 § 199* I. Beschwerden gegen Beschlüsse
-1
-Wer stimmberechtigt ist, oder wer von einem Beschluss besonders berührt
-wird und ein schutzwürdiges eigenes Interesse hat, kann beim Regierungsrat Beschwerde erheben gegen die von den Stimmberechtigten an der
-Gemeindeversammlung oder an der Urne gefassten Beschlüsse.*
+Wer stimmberechtigt ist, oder wer von einem Beschluss besonders berührt wird und ein schutzwürdiges eigenes Interesse hat, kann beim Regierungsrat Beschwerde erheben gegen die von den Stimmberechtigten an
+der Gemeindeversammlung oder an der Urne gefassten Beschlüsse.*
 2
 Gegen letztinstanzliche Beschlüsse der Gemeindebehörden kann nur Beschwerde erheben, wer von einem Beschluss besonders berührt wird und
 ein schutzwürdiges eigenes Interesse hat.*
@@ -2261,14 +2376,17 @@ Die Beschwerde ist auch zulässig wegen Rechtsverzögerung und Rechtsverweigerun
 4
 Der Gemeinderat kann Beschlüsse der Gesamtheit der Stimmberechtigten
 anfechten. In diesem Falle vertritt ein Stimmberechtigter oder eine Stimmberechtigte die Gemeinde.
-§ 200 II. Beschwerden in besonderen Fällen*
 1
+
+§ 200 II. Beschwerden in besonderen Fällen*
 Beim Departement kann Beschwerde geführt werden gegen*
 a)
 Beschlüsse über Nichtwiederwahlen, die nicht von der Gemeindeversammlung, vom Gemeindeparlament oder an der Urne gefasst werden;
 b)
 gegen die Kündigung definitiver Anstellungsverhältnisse und die
 Entlassung aus wichtigen Gründen;
+
+1
 
 40
 
@@ -2282,9 +2400,10 @@ gegen Beschlüsse über Einreihung und Beförderung in Besoldungsklassen und -st
 e)
 gegen Disziplinarmassnahmen;
 f)*
-Beschlüsse, welche im Einzelfall gestützt auf öffentliches Recht Rechte oder Pflichten einer Person hoheitlich, einseitig und verbindlich
-festlegen;
-g)* Beschlüsse, welche die politischen Rechte der Stimmberechtigten
+Beschlüsse, welche im Einzelfall gestützt auf öffentliches Recht
+Rechte oder Pflichten einer Person hoheitlich, einseitig und verbindlich festlegen;
+g)*
+Beschlüsse, welche die politischen Rechte der Stimmberechtigten
 verletzen können.
 2
 Gegen die Verfügung des Departementes ist die Verwaltungsgerichtsbeschwerde zulässig.
@@ -2303,8 +2422,7 @@ den Vorschriften dieses Abschnittes anfechtbar und überprüfbar.
 Beschwerden sind innert 10 Tagen, seit der anzufechtende Beschluss öffentlich bekanntgemacht oder schriftlich mitgeteilt wurde, einzureichen.
 2
 Will ein Stimmberechtigter oder eine Stimmberechtigte, der Gemeinderat
-oder der Vorstand des Zweckverbandes gegen einen Beschluss der Gesamtheit der Stimmberechtigten Beschwerde erheben, beginnt die Beschwerdefrist an dem der Gemeindeversammlung, Zweckverbandsversammlung
-oder Urnenabstimmung folgenden Tag.
+oder der Vorstand des Zweckverbandes gegen einen Beschluss der Gesamtheit der Stimmberechtigten Beschwerde erheben, beginnt die Beschwerdefrist an dem der Gemeindeversammlung, Zweckverbandsversammlung oder Urnenabstimmung folgenden Tag.
 3
 Absatz 2 ist sinngemäss anzuwenden, wenn ein Behördemitglied gegen
 den Beschluss der eigenen Behörde Beschwerde erhebt.
@@ -2320,9 +2438,7 @@ Wurden nur Vorschriften formeller Art verletzt, wird der angefochtene
 Beschluss nur aufgehoben, wenn:
 a)
 die verletzten Vorschriften eingehalten werden müssen, damit gesetzlich gültig beschlossen werden kann;
-b)
-mit der Verletzung der Vorschriften die Beschlussfassung wesentlich
-beeinflusst wurde oder im betreffenden Fall wesentlich hätte beeinflusst werden können.
+
 1)
 
 BGS 124.11.
@@ -2330,13 +2446,18 @@ BGS 124.11.
 41
 
 131.1
+b)
+
+mit der Verletzung der Vorschriften die Beschlussfassung wesentlich
+beeinflusst wurde oder im betreffenden Fall wesentlich hätte beeinflusst werden können.
+
 § 205 IV. Vorbehaltenes Recht
-1
 Die Vorschriften der Spezialgesetzgebung bleiben vorbehalten.
+
+1
 
 11. Staatsaufsicht
 § 206 I. Aufsichtsorgane
-1
 Die Gemeinden unterstehen der kantonalen Aufsicht.
 2
 Aufsichtsorgane sind:
@@ -2346,15 +2467,15 @@ b)
 der Kantonsrat;
 c)
 weitere in der Gesetzgebung vorgesehene Organe.
+1
+
 § 207
 
 II. Aufsicht und Beratung
 1. Regierungsrat
 1
-Der Regierungsrat beaufsichtigt das Gemeindewesen und stellt den
-Vollzug des Gemeindegesetzes sicher.
+Der Regierungsrat beaufsichtigt das Gemeindewesen und stellt den Vollzug des Gemeindegesetzes sicher.
 § 208 2. Departement, Gemeindeamt, Oberamt
-1
 Der Regierungsrat setzt das Departement, das Gemeindeamt oder das
 Oberamt insbesondere ein, um
 a)
@@ -2363,7 +2484,9 @@ b)
 bei der Ausbildung der Behörden, Beamten, Beamtinnen und Angestellten der Gemeinde mitzuwirken;
 c)
 bei Missständen die Untersuchung zu führen.
-§ 208bis*Leistungsvereinbarungen und Controlling
+1
+
+§ 208bis* Leistungsvereinbarungen und Controlling
 1
 Der Regierungsrat kann Leistungsvereinbarungen mit Dritten abschliessen, wenn sie die geforderten Leistungen nach diesem Gesetz besser erfüllen können als die Verwaltung.
 § 209* III. Reglementsgenehmigung
@@ -2376,22 +2499,26 @@ Vorbehalten bleiben abweichende gesetzliche Regelungen.
 3
 Der Genehmigungsentscheid des Departements unterliegt der Beschwerde an den Regierungsrat.*
 § 210 2. Überprüfungsbefugnis
-1
 Rechtswidrige, willkürliche und widersprüchliche Bestimmungen werden
 nicht genehmigt.
-2
-Offensichtliche Rechtswidrigkeiten sind vom Amtes wegen zu beheben,
-falls der rechtlich erlaubte Wille des rechtsetzenden Gemeindeorgans dadurch nicht verändert wird.
+1
 
 42
 
 131.1
+2
+
+Offensichtliche Rechtswidrigkeiten sind vom Amtes wegen zu beheben,
+falls der rechtlich erlaubte Wille des rechtsetzenden Gemeindeorgans
+dadurch nicht verändert wird.
 § 211
 
 IV. Aufsichtsrechtliches Verfahren
 1. Einleitung
 1
-Wenn die Gemeindeverwaltung oder der Finanzhaushalt mangelhaft geführt werden, kann jede Person und jede staatliche Amtsstelle beim Regierungsrat Aufsichtsbeschwerde erheben.
+Wenn die Gemeindeverwaltung oder der Finanzhaushalt mangelhaft
+geführt werden, kann jede Person und jede staatliche Amtsstelle beim
+Regierungsrat Aufsichtsbeschwerde erheben.
 2
 Der Regierungsrat schreitet bei solchen Missständen sowie bei Verfügungen, Entscheiden oder Versäumnissen eines Gemeindeorgans, welche das
 Recht schwerwiegend verletzen oder willkürlich sind, von Amtes wegen
@@ -2399,17 +2526,16 @@ ein.
 3
 Die Kosten der Untersuchung können dem Beschwerdeführer, der Beschwerdeführerin oder der Gemeinde auferlegt werden.
 § 212 2. Massnahmen
-1
 Bestätigt die Untersuchung Missstände, fordert der Regierungsrat die
 Gemeinde auf, die Mängel zu beheben.
 2
 Behebt die Gemeinde die Mängel nicht, so kann der Regierungsrat selbst
 die erforderlichen Anordnungen treffen oder die entsprechenden Massnahmen durchführen.
 3
-Wenn es eine Gemeinde pflichtwidrig unterlässt, gegen Behördemitglieder, Beamte, Beamtinnen oder Angestellte, die ihre Amtspflichten verletzen oder sich als unfähig erweisen, das Disziplinar- oder Administrativverfahren durchzuführen, so führt es der Regierungsrat anstelle und auf
-Kosten der Gemeinde durch.*
-§ 212bis* 2a. Sanierungsbeitrag
+Wenn es eine Gemeinde pflichtwidrig unterlässt, gegen Behördemitglieder, Beamte, Beamtinnen oder Angestellte, die ihre Amtspflichten verletzen oder sich als unfähig erweisen, das Disziplinar- oder Administrativverfahren durchzuführen, so führt es der Regierungsrat anstelle und auf Kosten der Gemeinde durch.*
 1
+
+§ 212bis* 2a. Sanierungsbeitrag
 An sanierungsbedürftige Gemeinden kann ein einmaliger Unterstützungsbeitrag zum Abbau des Bilanzfehlbetrages ausgerichtet werden.
 2
 Anspruchsberechtigt sind Einwohnergemeinden mit struktureller Verschuldungslage, unter der Voraussetzung, dass
@@ -2418,6 +2544,8 @@ ein Bilanzfehlbetrag im steuerfinanzierten Haushalt vorliegt;
 b)
 sie bereit sind, eigene Anstrengungen zur Gesundung ihrer Finanzen
 einzuleiten und einen Sanierungsvertrag mit dem Kanton zu unterzeichnen, welcher die Auflagen an die Gemeinde regelt.
+1
+
 § 213
 
 3. Entzug der Selbstverwaltung
@@ -2425,57 +2553,61 @@ A. Gründe
 1
 Der Regierungsrat entzieht einer Gemeinde das Recht auf Selbstverwaltung ganz oder teilweise, wenn eine gesetzmässige und geordnete Verwaltung auf längere Zeit nicht gewährleistet ist.*
 2
-Das Recht der Selbstverwaltung ist für so lange zu entziehen, als es die Interessen des Kantons und der Gemeinde für angezeigt erscheinen lassen.
+Das Recht der Selbstverwaltung ist für so lange zu entziehen, als es die
+Interessen des Kantons und der Gemeinde für angezeigt erscheinen lassen.
 § 214 B. Sachwalterschaft
-1
 Der Regierungsrat bestellt für eine solche Gemeinde eine Sachwalterschaft, welche anstelle der Gemeindebehörden die Gemeindeverwaltung
 besorgt.
-2
-Der Regierungsrat kann solche Gemeinden einer anderen Gemeindeart
-desselben Gemeindegebietes oder einer Nachbargemeinde mit deren Zustimmung unterstellen. Dabei üben die Behörden, Beamten, Beamtinnen
-und Angestellten der verwaltenden Gemeinde die entsprechenden Funktionen für die unterstellte Gemeinde aus.
+
+1
+
 43
 
 131.1
+2
+
+Der Regierungsrat kann solche Gemeinden einer anderen Gemeindeart
+desselben Gemeindegebietes oder einer Nachbargemeinde mit deren Zustimmung unterstellen. Dabei üben die Behörden, Beamten, Beamtinnen
+und Angestellten der verwaltenden Gemeinde die entsprechenden Funktionen für die unterstellte Gemeinde aus.
+
 § 215 V. Staatsaufsicht über interkommunale Organisationen
-1
 Die Zweckverbände und die übrigen der Zusammenarbeit der Gemeinden
-dienenden öffentlich-rechtlichen Organisationen unterstehen wie die
-Gemeinden der Staatsaufsicht.
+dienenden öffentlich-rechtlichen Organisationen unterstehen wie die Gemeinden der Staatsaufsicht.
+
+1
 
 12. Schlussbestimmungen
 12.1. Änderung und Aufhebung bisherigen Rechts*
 § 216 I. Änderung bisherigen Rechts
-1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-§ 217 II. Aufhebung bisherigen Rechts
+
 1
+
+§ 217 II. Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes ist das Gemeindegesetz vom 27.
 März 19491) aufgehoben.
-
-12.2. Übergangsbestimmung zur Teilrevision vom 28. Juni
-2006*
-§ 217bis*Übergangsbestimmung zur Teilrevision vom 28. Juni 2006*
 1
+
+12.2. Übergangsbestimmung zur Teilrevision vom 28.
+Juni 2006*
+§ 217bis* Übergangsbestimmung zur Teilrevision vom 28. Juni 2006*
 Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der Teilrevision vom 28. Juni 2006 an.
+1
 
 12.3. Übergangsbestimmungen zur Teilrevision vom 5.
 November 2014*
-§ 217ter*I. Neubewertung Finanzvermögen
+§ 217ter* I. Neubewertung Finanzvermögen
 1. Grundsätze
 1
 Das Finanzvermögen und das Fremdkapital werden bei der Einführung
 von HRM2 neu bewertet.
 2
 Die Neubewertung richtet sich nach den Richtlinien des Departements.
-§ 217quater* 2. Neubewertungsreserve und Auflösung
+§ 217quater*
+2. Neubewertungsreserve und Auflösung
 1
 Der Neubewertungssaldo wird in die Neubewertungsreserve eingelegt.
-2
-Entnahmen aus der Neubewertungsreserve sind im Umfang eines Verlustes bei der Neubewertung des Finanzvermögens gemäss § 153 Absatz 3
-und 4 in den ersten fünf Jahren nach Einführung von HRM2 in der Gemeinde zulässig.
-3
-Entnahmen aus der Neubewertungsreserve sind vorzunehmen, wenn Finanzvermögen, das bei Einführung von HRM2 aufgewertet wurde, veräussert wird.
+
 1)
 
 44
@@ -2483,26 +2615,34 @@ Entnahmen aus der Neubewertungsreserve sind vorzunehmen, wenn Finanzvermögen, d
 GS 78 Beilage nach 67; GS 85, 1090.
 
 131.1
-4
+2
 
+Entnahmen aus der Neubewertungsreserve sind im Umfang eines Verlustes bei der Neubewertung des Finanzvermögens gemäss § 153 Absatz 3
+und 4 in den ersten fünf Jahren nach Einführung von HRM2 in der Gemeinde zulässig.
+3
+Entnahmen aus der Neubewertungsreserve sind vorzunehmen, wenn
+Finanzvermögen, das bei Einführung von HRM2 aufgewertet wurde, veräussert wird.
+4
 Die Neubewertungsreserve wird ab dem sechsten Jahr nach Einführung
 von HRM2 in der Gemeinde linear innerhalb von fünf Jahren zu Gunsten
 des Bilanzüberschusses aufgelöst.
-§ 217quinquies*
 II. Abschreibung des bisherigen Verwaltungsvermögens
+§ 217quinquies*
 1
-Das bei den Gemeinden im Zeitpunkt der Einführung von HRM2 vorhandene bisherige Verwaltungsvermögen ist während 10 Jahren linear
-abzuschreiben.
+Das bei den Gemeinden im Zeitpunkt der Einführung von HRM2 vorhandene bisherige Verwaltungsvermögen ist während 10 Jahren linear abzuschreiben.
 2
 Gemeinden, für welche ein hoher Restbestand des Verwaltungsvermögens (Steuerhaushalt oder Spezialfinanzierungen) eine besondere Härte
 bedeutet, können beim Departement um eine Erstreckung der 10-jährigen
 Abschreibungsdauer ersuchen.
 3
-Der Entscheid des Departements kann analog der §§ 199 ff. innert 10 Tagen seit der schriftlichen Mitteilung beim Verwaltungsgericht mit Beschwerde angefochten werden.
+Der Entscheid des Departements kann analog der §§ 199 ff. innert 10
+Tagen seit der schriftlichen Mitteilung beim Verwaltungsgericht mit Beschwerde angefochten werden.
 § 217sexies* III. Anpassung der Gemeindevorschriften
 1
 Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der Teilrevision vom 5. November 2014 an.
-§ 217septies* IV. Weitergeltung des bisherigen Rechts für Bürger- und Kirchgemeinden
+IV. Weitergeltung des bisherigen Rechts für Bürger- und
+§ 217septies*
+Kirchgemeinden
 1
 Für die Bürger- und Kirchgemeinden gelten die bisherigen Bestimmungen
 (Stand 1. Januar 2010) des sechsten Titels dieses Gesetzes weiterhin.
@@ -2518,15 +2658,20 @@ Der Regierungsrat kann eine Vollzugsverordnung und eine Verordnung
 
 12.5. Inkrafttreten*
 § 219 Inkrafttreten*
-1
 Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Regierungsrat bestimmt das Inkrafttreten.
+1
+
+45
+
+131.1
 2
+
 Die Behördemitglieder, Beamten, Beamtinnen und Angestellten bleiben
 in ihrem Amt, bis die verfassungsmässige Amtsdauer abgelaufen ist. Neuwahlen und Ersatzwahlen erfolgen nach diesem Gesetz.
 Inkrafttreten am 1. Juli 1992.
 Publiziert als Beilage zum Amtsblatt vom 10. April 1992.
 
-45
+46
 
 131.1
 * Änderungstabelle - Nach Beschluss
@@ -2683,8 +2828,6 @@ Element
 § 150 Abs. 2
 § 156
 
-46
-
 Änderung
 totalrevidiert
 aufgehoben
@@ -2738,6 +2881,8 @@ totalrevidiert
 
 GS Fundstelle
 -
+
+47
 
 131.1
 Beschluss
@@ -2845,12 +2990,12 @@ Inkrafttreten
 05.11.2014
 05.11.2014
 05.11.2014
-05.11.2014
 
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
+
+48
 
 Element
 Titel 7.1.
@@ -2970,18 +3115,15 @@ geändert
 geändert
 § 134 Abs. 1, a) eingefügt
 § 134 Abs. 1, b) eingefügt
-§ 134 Abs. 1, c) eingefügt
 
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
-GS 2014, 61
-
-47
 
 131.1
 Beschluss
+05.11.2014
 05.11.2014
 05.11.2014
 05.11.2014
@@ -3002,8 +3144,10 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
 
 Element
+§ 134 Abs. 1, c)
 § 134 Abs. 2
 § 134 Abs. 3
 § 134 Abs. 4
@@ -3146,9 +3290,8 @@ Titel 6.3.
 § 150 Abs. 1
 § 150 Abs. 1, a)
 
-48
-
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -3253,6 +3396,9 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
+GS 2014, 61
+
+49
 
 131.1
 Beschluss
@@ -3417,11 +3563,7 @@ Titel 12.3.
 Titel 12.4.
 § 218
 
-05.11.2014
-
-01.01.2016
-
-Titel 12.5.
+50
 
 Änderung
 geändert
@@ -3501,15 +3643,25 @@ eingefügt
 eingefügt
 Sachüberschrift
 geändert
-eingefügt
 
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
 GS 2014, 61
 GS 2014, 62
 GS 2014, 62
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
-
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
@@ -3518,47 +3670,43 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-GS 2014, 61
-
-49
 
 131.1
 Beschluss
 05.11.2014
+05.11.2014
 
 Inkrafttreten
 01.01.2016
+01.01.2016
 
 Element
+Titel 12.5.
 § 219
 
 30.11.2014
+11.05.2016
 
 01.01.2016
+01.01.2017
 
 § 190bis Abs. 3
-
-50
+§ 31bis
 
 Änderung
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+
 GS Fundstelle
-Sachüberschrift GS 2014, 61
-geändert
-geändert
+GS 2014, 61
+GS 2014, 61
 GS 2014, 67
+GS 2016, 17
+
+51
 
 131.1
 * Änderungstabelle - Nach Artikel
@@ -3578,6 +3726,7 @@ Element
 § 19 Abs. 1, a)
 § 19 Abs. 1, b)
 § 23 Abs. 1, b)
+§ 31bis
 § 32 Abs. 3
 § 35
 § 52
@@ -3610,6 +3759,7 @@ Beschluss
 05.11.2014
 05.11.2014
 26.01.2005
+11.05.2016
 26.01.2005
 26.01.2005
 26.01.2005
@@ -3635,6 +3785,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.06.2005
+01.01.2017
 01.06.2005
 01.06.2005
 01.06.2005
@@ -3661,6 +3812,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 totalrevidiert
 aufgehoben
 aufgehoben
@@ -3672,6 +3824,7 @@ geändert
 GS Fundstelle
 GS 2014, 61
 GS 2014, 61
+GS 2016, 17
 GS 2014, 61
 
 05.11.2014
@@ -3711,8 +3864,6 @@ GS 2014, 61
 § 112 Abs. 1, b)
 § 113 Abs. 1, a)
 § 114
-§ 117 Abs. 1, a)
-§ 117 Abs. 3
 
 26.01.2005
 26.01.2005
@@ -3731,8 +3882,6 @@ GS 2014, 61
 28.06.2006
 28.06.2006
 28.06.2006
-28.06.2006
-26.01.2005
 
 01.06.2005
 01.06.2005
@@ -3751,8 +3900,6 @@ GS 2014, 61
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
-01.06.2005
 
 eingefügt
 geändert
@@ -3776,18 +3923,18 @@ aufgehoben
 geändert
 geändert
 totalrevidiert
-geändert
-eingefügt
+
+52
 
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 -
 
-51
-
 131.1
 Element
+§ 117 Abs. 1, a)
+§ 117 Abs. 3
 § 117 Abs. 4
 § 119
 § 120
@@ -3797,18 +3944,24 @@ b), 2.
 § 134
 
 Beschluss
+28.06.2006
+26.01.2005
 26.01.2005
 26.01.2005
 26.01.2005
 05.11.2014
 
 Inkrafttreten
+01.01.2007
+01.06.2005
 01.06.2005
 01.06.2005
 01.06.2005
 01.01.2016
 
 Änderung
+geändert
+eingefügt
 eingefügt
 totalrevidiert
 totalrevidiert
@@ -3937,7 +4090,6 @@ Titel 6.3.
 § 147 Abs. 4
 § 148 Abs. 1
 § 148 Abs. 1, a)
-§ 148 Abs. 1, b)
 
 05.11.2014
 05.11.2014
@@ -3949,13 +4101,11 @@ Titel 6.3.
 05.11.2014
 05.11.2014
 05.11.2014
-05.11.2014
 
 01.01.2016
 01.01.2016
 01.01.2016
 01.06.2005
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4010,9 +4160,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
-
-52
 
 GS 2014, 61
 GS 2014, 61
@@ -4054,10 +4201,12 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
-GS 2014, 61
+
+53
 
 131.1
 Element
+§ 148 Abs. 1, b)
 § 148 Abs. 1, c)
 § 148 Abs. 1, d)
 § 148 Abs. 1, e)
@@ -4070,8 +4219,10 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+05.11.2014
 
 Inkrafttreten
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4202,16 +4353,12 @@ m)
 § 154bis
 § 156
 Titel 7.1.
-§ 158
-§ 159
 
 05.11.2014
 05.11.2014
 05.11.2014
 05.11.2014
 05.11.2014
-26.01.2005
-26.01.2005
 26.01.2005
 26.01.2005
 
@@ -4222,10 +4369,11 @@ Titel 7.1.
 01.01.2016
 01.06.2005
 01.06.2005
-01.06.2005
-01.06.2005
+
+54
 
 Änderung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4259,6 +4407,7 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
+GS 2014, 61
 
 eingefügt
 eingefügt
@@ -4285,8 +4434,6 @@ aufgehoben
 eingefügt
 totalrevidiert
 aufgehoben
-totalrevidiert
-totalrevidiert
 
 GS 2014, 61
 GS 2014, 61
@@ -4331,10 +4478,10 @@ GS 2014, 61
 GS 2014, 61
 -
 
-53
-
 131.1
 Element
+§ 158
+§ 159
 § 162
 Titel 7.2.
 § 163
@@ -4372,6 +4519,8 @@ Beschluss
 26.01.2005
 26.01.2005
 26.01.2005
+26.01.2005
+26.01.2005
 05.11.2014
 
 Inkrafttreten
@@ -4382,9 +4531,13 @@ Inkrafttreten
 01.06.2005
 01.06.2005
 01.06.2005
+01.06.2005
+01.06.2005
 01.01.2016
 
 Änderung
+totalrevidiert
+totalrevidiert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -4495,7 +4648,6 @@ Titel 12.3.
 § 217sexies
 § 217septies
 Titel 12.4.
-§ 218
 
 05.11.2014
 05.11.2014
@@ -4504,9 +4656,7 @@ Titel 12.4.
 05.11.2014
 05.11.2014
 05.11.2014
-05.11.2014
 
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4557,10 +4707,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Sachüberschrift
-geändert
-
-54
 
 GS 2014, 61
 GS 2014, 61
@@ -4572,26 +4718,38 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
-GS 2014, 61
+
+55
 
 131.1
 Element
-Titel 12.5.
-§ 219
+§ 218
 
 Beschluss
-05.11.2014
 05.11.2014
 
 Inkrafttreten
 01.01.2016
+
+Titel 12.5.
+§ 219
+
+05.11.2014
+05.11.2014
+
+01.01.2016
 01.01.2016
 
+56
+
 Änderung
-GS Fundstelle
+Sachüberschrift
+geändert
 eingefügt
-GS 2014, 61
-Sachüberschrift GS 2014, 61
+Sachüberschrift
 geändert
 
-55
+GS Fundstelle
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
