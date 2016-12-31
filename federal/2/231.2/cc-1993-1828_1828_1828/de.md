@@ -5,378 +5,217 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Bundesgesetz vom 9. Oktober 1992 über den Schutz von Topographien von Halbleitererzeugnissen (Topographiengesetz, ToG)"
 short: "ToG"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20080701-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20170101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über den Schutz von Topographien
-von Halbleitererzeugnissen
-
 231.2
+
+Bundesgesetz<br>über den Schutz von Topographien <br>von Halbleitererzeugnissen
 
 (Topographiengesetz, ToG)
-vom 9. Oktober 1992 (Stand am 1. Juli 2008)
+
+vom 9. Oktober 1992 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 64 und 64bis der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 19. Juni 19892,
+
+gestützt auf Artikel 122 der Bundesverfassung[^1],[^2] <br>nach Einsicht in die Botschaft des Bundesrates vom 19. Juni 1989[^3],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-1. Abschnitt: Gegenstand und Geltungsbereich
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand
+## 1. Abschnitt: Gegenstand und Geltungsbereich
 
-1 Dieses Gesetz schützt, unabhängig von der Art ihrer Festlegung oder Kodierung,
+###### Art. 1 Gegenstand
 
-dreidimensionale Strukturen von Halbleitererzeugnissen (Topographien), soweit sie
-nicht alltäglich sind.
-2 Auch Topographien aus alltäglichen Bestandteilen sind geschützt, sofern deren
+<sup>1</sup> Dieses Gesetz schützt, unabhängig von der Art ihrer Festlegung oder Kodierung, dreidimensionale Strukturen von Halbleitererzeugnissen (Topographien), soweit sie nicht alltäglich sind.
 
-Auswahl oder Anordnung nicht alltäglich ist.
-Art. 2
+<sup>2</sup> Auch Topographien aus alltäglichen Bestandteilen sind geschützt, sofern deren Auswahl oder Anordnung nicht alltäglich ist.
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-1 Der Schutz dieses Gesetzes gilt für:
+<sup>1</sup>
 
-a.
+Der Schutz dieses Gesetzes gilt für:
 
-Topographien von schweizerischen Herstellern und Herstellerinnen und solchen, die ihren gewöhnlichen Aufenthalt oder ihre geschäftliche Niederlassung in der Schweiz haben;
+- a. Topographien von schweizerischen Herstellern und Herstellerinnen und solchen, die ihren gewöhnlichen Aufenthalt oder ihre geschäftliche Niederlassung in der Schweiz haben;
+- b. Topographien, deren erste Verbreitung in der Schweiz erfolgte;
+- c. Topographien, die aufgrund von völkerrechtlichen Verträgen in der Schweiz geschützt sind.
 
-b.
+<sup>2</sup> Der Bundesrat kann den Schutz dieses Gesetzes ganz oder teilweise auf Topographien von anderen ausländischen Herstellern und Herstellerinnen ausdehnen, wenn der Staat, in dem diese ihren gewöhnlichen Aufenthalt oder ihre geschäftliche Niederlassung haben oder in dem die Topographie ihre erste Verbreitung fand, in ähnlichem Umfang Gegenrecht gewährt oder gewähren wird.
 
-Topographien, deren erste Verbreitung in der Schweiz erfolgte;
+<sup>3</sup> Völkerrechtliche Verträge bleiben vorbehalten.
 
-c.
+## 2. Abschnitt: Rechtszuordnung
 
-Topographien, die aufgrund von völkerrechtlichen Verträgen in der Schweiz
-geschützt sind.
+###### Art. 3 Rechtsinhaber
 
-2 Der Bundesrat kann den Schutz dieses Gesetzes ganz oder teilweise auf Topogra-
+<sup>1</sup> Originäre Rechtsinhaber sind die Hersteller und Herstellerinnen.
 
-phien von anderen ausländischen Herstellern und Herstellerinnen ausdehnen, wenn
-der Staat, in dem diese ihren gewöhnlichen Aufenthalt oder ihre geschäftliche Niederlassung haben oder in dem die Topographie ihre erste Verbreitung fand, in ähnlichem Umfang Gegenrecht gewährt oder gewähren wird.
-3 Völkerrechtliche Verträge bleiben vorbehalten.
+<sup>2</sup> Hersteller oder Herstellerin ist die natürliche oder juristische Person, welche die Topographie auf eigene Kosten und Gefahr entwickelt hat.
 
-AS 1993 1828
-1
-SR 101
-2
-BBl 1989 III 477
-
-1
-
-231.2
-
-Urheberrecht
-
-2. Abschnitt: Rechtszuordnung
-Art. 3
-
-Rechtsinhaber
-
-1 Originäre Rechtsinhaber sind die Hersteller und Herstellerinnen.
-2 Hersteller oder Herstellerin ist die natürliche oder juristische Person, welche die
-
-Topographie auf eigene Kosten und Gefahr entwickelt hat.
-Art. 4
-
-Rechtsübergang
+###### Art. 4 Rechtsübergang
 
 Die Rechte an der Topographie sind übertragbar und vererblich.
 
-3. Abschnitt: Schutzumfang
-Art. 5
+## 3. Abschnitt: Schutzumfang
 
-Nutzungsrechte
+###### Art. 5 Nutzungsrechte
 
 Der Hersteller oder die Herstellerin hat das ausschliessliche Recht:
-a.
 
-die Topographie nachzubilden, gleichviel mit welchen Mitteln oder in welcher Form;
+- a. die Topographie nachzubilden, gleichviel mit welchen Mitteln oder in welcher Form;
+- b. die Topographie oder nachgebildete Ausführungen der Topographie in Verkehr zu bringen, anzubieten, zu veräussern, zu vermieten, zu verleihen oder sonstwie zu verbreiten oder zu diesen Zwecken ein-, aus- oder durchzuführen.[^4]
 
-b.
+###### Art. 6 Erschöpfungsgrundsatz
 
-die Topographie oder nachgebildete Ausführungen der Topographie in Verkehr zu bringen, anzubieten, zu veräussern, zu vermieten, zu verleihen oder
-sonstwie zu verbreiten oder zu diesen Zwecken ein-, aus- oder durchzuführen.3
+Hat ein Hersteller oder eine Herstellerin eine Ausführung einer Topographie veräussert oder der Veräusserung zugestimmt, so darf diese weiterveräussert oder sonst wie verbreitet werden.
 
-Art. 6
+###### Art. 7 Rechtsmässige Nachbildung und Weiterentwicklung
 
-Erschöpfungsgrundsatz
+<sup>1</sup> Es ist erlaubt, die Topographie für Forschungs- und Unterrichtszwecke nachzubilden.
 
-Hat ein Hersteller oder eine Herstellerin eine Ausführung einer Topographie veräussert oder der Veräusserung zugestimmt, so darf diese weiterveräussert oder sonst wie
-verbreitet werden.
-Art. 7
+<sup>2</sup> Wird die Topographie weiterentwickelt, so darf die Weiterentwicklung selbständig genutzt werden, sofern sie nicht alltäglich ist.
 
-Rechtsmässige Nachbildung und Weiterentwicklung
+###### Art. 8 Gutgläubiger Erwerb
 
-1 Es ist erlaubt, die Topographie für Forschungs- und Unterrichtszwecke nachzubil-
+<sup>1</sup> In gutem Glauben erworbene Halbleitererzeugnisse, die eine unrechtmässig nachgebildete Topographie enthalten, dürfen weiterverbreitet werden.
 
-den.
-2 Wird die Topographie weiterentwickelt, so darf die Weiterentwicklung selbständig
+<sup>2</sup> Der Hersteller oder die Herstellerin hat Anspruch auf eine angemessene Vergütung. Im Streitfall entscheidet das Gericht über das Bestehen des Anspruchs und die Höhe der Vergütung.
 
-genutzt werden, sofern sie nicht alltäglich ist.
-Art. 8
+## 4. Abschnitt: Schutzdauer
 
-Gutgläubiger Erwerb
+###### Art. 9
 
-1 In gutem Glauben erworbene Halbleitererzeugnisse, die eine unrechtmässig nach-
+<sup>1</sup> Der Schutz der Topographie erlischt zehn Jahre nach der gültigen Anmeldung zum Registereintrag (Art. 14) oder dem Tag, an dem die Topographie erstmals verbreitet wurde, falls dieser Zeitpunkt der frühere ist. Absatz 2 bleibt vorbehalten.
 
-gebildete Topographie enthalten, dürfen weiterverbreitet werden.
+<sup>2</sup> Der Schutz von Topographien, die nicht zum Registereintrag angemeldet worden sind, erlischt zwei Jahre nach dem Tag, an dem die Topographie erstmals verbreitet wurde.
 
-3
+<sup>3</sup> Der Schutz endet auf jeden Fall 15 Jahre nach der Entwicklung der Topographie.
 
-2
+<sup>4</sup> Die Schutzdauer wird vom 31. Dezember desjenigen Jahres an berechnet, in dem das für die Berechnung massgebende Ereignis eingetreten ist.
 
-Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+## 5. Abschnitt: Rechtsschutz
 
-Topographiengesetz
+###### Art. 10 Zivilrechtlicher Schutz
 
-231.2
+<sup>1</sup> Der zivilrechtliche Schutz der Topographie richtet sich nach den Artikeln 61–66 des Urheberrechtsgesetzes vom 9. Oktober 1992[^5].
 
-2 Der Hersteller oder die Herstellerin hat Anspruch auf eine angemessene Vergü-
+<sup>2</sup> Die Einziehung nach Artikel 63 des vorgenannten Gesetzes gilt nicht für gutgläubig erworbene Halbleitererzeugnisse (Art. 8).
 
-tung. Im Streitfall entscheidet das Gericht über das Bestehen des Anspruchs und die
-Höhe der Vergütung.
+###### Art. 11 Strafbestimmungen
 
-4. Abschnitt: Schutzdauer
-Art. 9
-1 Der Schutz der Topographie erlischt zehn Jahre nach der gültigen Anmeldung zum
+<sup>1</sup>
 
-Registereintrag (Art. 14) oder dem Tag, an dem die Topographie erstmals verbreitet
-wurde, falls dieser Zeitpunkt der frühere ist. Absatz 2 bleibt vorbehalten.
-2 Der Schutz von Topographien, die nicht zum Registereintrag angemeldet worden
+Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:[^6]
 
-sind, erlischt zwei Jahre nach dem Tag, an dem die Topographie erstmals verbreitet
-wurde.
-3 Der Schutz endet auf jeden Fall 15 Jahre nach der Entwicklung der Topographie.
-4 Die Schutzdauer wird vom 31. Dezember desjenigen Jahres an berechnet, in dem
+- a. mit irgendwelchen Mitteln oder in irgendwelcher Form eine Topographie nachbildet;
+- b. eine Topographie oder nachgebildete Ausführungen einer Topographie in Verkehr bringt, anbietet, veräussert, vermietet, verleiht oder sonst wie verbreitet oder zu diesen Zwecken einführt;
+- c. sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben.[^7]
 
-das für die Berechnung massgebende Ereignis eingetreten ist.
+<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^8]
 
-5. Abschnitt: Rechtsschutz
-Art. 10
+###### Art. 12[^9] Hilfeleistung durch die Zollverwaltung
 
-Zivilrechtlicher Schutz
+Die Hilfeleistung durch die Zollverwaltung richtet sich nach den Artikeln 75–77*h* des Urheberrechtsgesetzes vom 9. Oktober 1992[^10].
 
-1 Der zivilrechtliche Schutz der Topographie richtet sich nach den Artikeln 61–66
+# 2. Kapitel: Das Register
 
-des Urheberrechtsgesetzes vom 9. Oktober 19924.
-2 Die Einziehung nach Artikel 63 des vorgenannten Gesetzes gilt nicht für gutgläu-
+###### Art. 13 Zuständigkeit
 
-big erworbene Halbleitererzeugnisse (Art. 8).
-Art. 11
+Das Eidgenössische Institut für Geistiges Eigentum[^11] (IGE)[^12] führt das Register über die Topographien.
 
-Strafbestimmungen
+###### Art. 14 Anmeldung
 
-1 Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu
+<sup>1</sup>
 
-einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:5
+Die Anmeldung zum Registereintrag umfasst für jede Topographie:
 
-4
-5
+- a. das Eintragungsgesuch mit einer genauen Bezeichnung der Topographie und ihres Verwendungszweckes;
+- b. Unterlagen zur Identifizierung der Topographie;
+- c. das Datum der ersten Verbreitung der Topographie, wenn diese bereits verbreitet wurde;
+- d. Angaben, aus denen sich die formelle Schutzberechtigung nach Artikel 2 ergibt.
 
-a.
+<sup>2</sup> Für jede Anmeldung ist eine Gebühr zu bezahlen.
 
-mit irgendwelchen Mitteln oder in irgendwelcher Form eine Topographie
-nachbildet;
+<sup>3</sup> Eine Topographie gilt als angemeldet, sobald die Anmeldegebühr bezahlt ist und alle Unterlagen nach Absatz 1 eingereicht worden sind.
 
-b.
+###### Art. 15 Eintragung und Löschung
 
-eine Topographie oder nachgebildete Ausführungen einer Topographie in
-Verkehr bringt, anbietet, veräussert, vermietet, verleiht oder sonst wie verbreitet oder zu diesen Zwecken einführt;
+<sup>1</sup> Das IGE trägt die Topographie in das Register ein, sobald die Anmeldung vollständig erfolgt ist.
 
-SR 231.1
-Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
+<sup>2</sup>
 
-3
+Es löscht die Eintragung der Topographie ganz oder teilweise, wenn:
 
-231.2
+- a. der Hersteller oder die Herstellerin die Löschung beantragt;
+- b. der Schutz durch ein rechtskräftiges Gerichtsurteil aberkannt wird.
 
-Urheberrecht
+###### Art. 16 Öffentlichkeit des Registers
 
-c.
+Jede Person kann gegen Gebühr in das Register und die Anmeldungsunterlagen Einsicht nehmen und über den Inhalt der Dokumente Auskünfte einholen.
 
-sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz
-befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr
-gebracht worden sind, anzugeben.6
+###### Art. 16a[^13] Elektronischer Behördenverkehr
 
-2 Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen
+<sup>1</sup> Der Bundesrat kann das IGE ermächtigen, die elektronische Kommunikation im Rahmen der allgemeinen Bestimmungen der Bundesrechtspflege zu regeln.
 
-verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der
-Freiheitsstrafe ist eine Geldstrafe zu verbinden.7
-Art. 128
+<sup>2</sup> Das Aktenheft und die Akten können in elektronischer Form geführt und aufbewahrt werden.
 
-Hilfeleistung durch die Zollverwaltung
+<sup>3</sup> Das Topographienregister kann in elektronischer Form geführt werden.
 
-Die Hilfeleistung durch die Zollverwaltung richtet sich nach den Artikeln 75–77h
-des Urheberrechtsgesetzes vom 9. Oktober 19929.
+<sup>4</sup> Das IGE kann seine Datenbestände insbesondere im elektronischen Abrufverfahren Dritten zugänglich machen; es kann dafür ein Entgelt verlangen.
 
-2. Kapitel: Das Register
-Art. 13
+<sup>5</sup> Die Veröffentlichungen des IGE können in elektronischer Form erfolgen; die elektronische Fassung ist jedoch nur massgebend, wenn die Daten ausschliesslich elektronisch veröffentlicht werden.
 
-Zuständigkeit
+###### Art. 17[^14]
 
-Das Eidgenössische Institut für Geistiges Eigentum (Institut)10 führt das Register
-über die Topographien.
-Art. 14
+# 3. Kapitel: Schlussbestimmungen
 
-Anmeldung
+## 1. Abschnitt: Vollzug
 
-1 Die Anmeldung zum Registereintrag umfasst für jede Topographie:
+###### Art. 18
 
-a.
-
-das Eintragungsgesuch mit einer genauen Bezeichnung der Topographie und
-ihres Verwendungszweckes;
-
-b.
-
-Unterlagen zur Identifizierung der Topographie;
-
-c.
-
-das Datum der ersten Verbreitung der Topographie, wenn diese bereits verbreitet wurde;
-
-d.
-
-Angaben, aus denen sich die formelle Schutzberechtigung nach Artikel 2
-ergibt.
-
-2 Für jede Anmeldung ist eine Gebühr zu bezahlen.
-3 Eine Topographie gilt als angemeldet, sobald die Anmeldegebühr bezahlt ist und
-
-alle Unterlagen nach Absatz 1 eingereicht worden sind.
-
-6
-7
-8
-9
-10
-
-4
-
-Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
-Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
-Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551 2567; BBl 2006 1).
-SR 231.1
-Bezeichnung gemäss Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03). Diese Änd. ist im ganzen Erlass
-berücksichtigt.
-
-Topographiengesetz
-
-Art. 15
-
-231.2
-
-Eintragung und Löschung
-
-1 Das Institut trägt die Topographie in das Register ein, sobald die Anmeldung
-
-vollständig erfolgt ist.
-2 Es löscht die Eintragung der Topographie ganz oder teilweise, wenn:
-
-a.
-
-der Hersteller oder die Herstellerin die Löschung beantragt;
-
-b.
-
-der Schutz durch ein rechtskräftiges Gerichtsurteil aberkannt wird.
-
-Art. 16
-
-Öffentlichkeit des Registers
-
-Jede Person kann gegen Gebühr in das Register und die Anmeldungsunterlagen
-Einsicht nehmen und über den Inhalt der Dokumente Auskünfte einholen.
-Art. 16a11
-
-Elektronischer Behördenverkehr
-
-1 Der Bundesrat kann das Institut ermächtigen, die elektronische Kommunikation im
-
-Rahmen der allgemeinen Bestimmungen der Bundesrechtspflege zu regeln.
-2 Das Aktenheft und die Akten können in elektronischer Form geführt und aufbe-
-
-wahrt werden.
-3 Das Topographienregister kann in elektronischer Form geführt werden.
-4 Das
-
-Institut kann seine Datenbestände insbesondere im elektronischen Abrufverfahren Dritten zugänglich machen; es kann dafür ein Entgelt verlangen.
-
-5 Die Veröffentlichungen des Instituts können in elektronischer Form erfolgen; die
-
-elektronische Fassung ist jedoch nur massgebend, wenn die Daten ausschliesslich
-elektronisch veröffentlicht werden.
-Art. 1712
-
-3. Kapitel: Schlussbestimmungen
-1. Abschnitt: Vollzug
-Art. 18
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-11
-12
+## 2. Abschnitt: Übergangsbestimmungen
 
-Eingefügt durch Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische
-Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
-Aufgehoben durch Anhang Ziff. 20 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+###### Art. 19 Bestehende Topographien
 
-5
+<sup>1</sup> Dieses Gesetz gilt auch für Topographien, die vor seinem Inkrafttreten entwickelt worden sind.
 
-231.2
+<sup>2</sup> Der Schutz von Topographien, die vor dem Inkrafttreten dieses Gesetzes verbreitet worden sind, erlischt zwei Jahre nach Inkrafttreten dieses Gesetzes, falls sie bis zu diesem Zeitpunkt nicht zum Registereintrag angemeldet wurden.
 
-Urheberrecht
+###### Art. 20 Bestehende Verträge
 
-2. Abschnitt: Übergangsbestimmungen
-Art. 19
+<sup>1</sup> Vor Inkrafttreten dieses Gesetzes abgeschlossene Verträge über Rechte an Topographien und aufgrund solcher Verträge getroffene Verfügungen bleiben nach dem bisherigen Recht wirksam.
 
-Bestehende Topographien
+<sup>2</sup> Soweit nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf Rechte, die durch dieses Gesetz geschaffen werden.
 
-1 Dieses Gesetz gilt auch für Topographien, die vor seinem Inkrafttreten entwickelt
+## 3. Abschnitt: Referendum und Inkrafttreten
 
-worden sind.
-2 Der Schutz von Topographien, die vor dem Inkrafttreten dieses Gesetzes verbreitet
+###### Art. 21
 
-worden sind, erlischt zwei Jahre nach Inkrafttreten dieses Gesetzes, falls sie bis zu
-diesem Zeitpunkt nicht zum Registereintrag angemeldet wurden.
-Art. 20
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Bestehende Verträge
+<sup>2</sup> Es tritt gleichzeitig mit dem Urheberrechtsgesetz vom 9. Oktober 1992[^15] in Kraft.
 
-1 Vor Inkrafttreten dieses Gesetzes abgeschlossene Verträge über Rechte an Topo-
+Datum des Inkrafttretens:[^16] 1. Juli 1993 <br>Art. 17: 1. Januar 1994
 
-graphien und aufgrund solcher Verträge getroffene Verfügungen bleiben nach dem
-bisherigen Recht wirksam.
-2 Soweit
-
-nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf
-Rechte, die durch dieses Gesetz geschaffen werden.
-
-3. Abschnitt: Referendum und Inkrafttreten
-Art. 21
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt gleichzeitig mit dem Urheberrechtsgesetz vom 9. Oktober 199213 in Kraft.
-
-Datum des Inkrafttretens:14 1. Juli 1993
-Art. 17: 1. Januar 1994
-
-13
-14
-
-6
-
-SR 231.1
-BRB vom 26. April 1993 (AS 1993 1833)
+[^1]: SR 101
+[^2]: Fassung gemäss Anhang Ziff. 4 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^3]: BBl 1989 III 477
+[^4]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^5]: SR 231.1
+[^6]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^7]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^8]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^9]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^10]: SR 231.1
+[^11]: Bezeichnung gemäss Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^12]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533). Die Änd. wurde im ganzen Text berücksichtigt.
+[^13]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^14]: Aufgehoben durch Anhang Ziff. 20 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^15]: SR 231.1
+[^16]: BRB vom 26. April 1993
