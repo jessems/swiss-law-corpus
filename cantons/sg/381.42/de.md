@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.42"
 title: "Regierungsbeschluss über die Höchstansätze für Leistungen in anerkannten Einrichtungen für erwachsene Menschen mit Behinderung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.42/versions/1970/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.42/versions/2160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17251"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsbeschluss<br>über die Höchstansätze für Leistungen in anerkannten Einrichtungen für erwachsene Menschen mit Behinderung
 
-vom 30.06.2015 (Stand 01.01.2016)
+vom 30.06.2015 (Stand 01.01.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -29,13 +29,16 @@ als Beschluss:[^3]
 
 <sup>2</sup> Die Einstufung richtet sich nach dem vom Departement des Innern anerkannten System zur Erhebung des individuellen Betreuungsbedarfs (IBB).
 
-<sup>3</sup> Von der Festlegung nach Betreuungsbedarfsstufen ausgenommen sind die Höchstansätze in Werkstätten und anderen betreuten Arbeitsformen.
+<sup>3</sup> Von der Festlegung nach Betreuungsbedarfsstufen ausgenommen sind die Höchstansätze:\*
+
+- a)\* in Werkstätten und anderen betreuten Arbeitsformen;
+- b)\* für den Objektaufwand.
 
 ###### Art. 2 b) Stationäre Wohnangebote
 
 <sup>1</sup> Die Höchstansätze für den Betreuungsaufwand je Betreuungsbedarfsstufe in stationären Wohnangeboten betragen:
 
-| Einstufung IBB | Franken je Tag[^4] | Franken je Monat[^5] |
+| Einstufung IBB | Franken je Person/Tag[^4]\* | Franken je Person/Monat[^5]\* |
 |---|---|---|
 | 0 | 54.00 | 1620.00 |
 | 1 | 108.00 | 3240.00 |
@@ -43,11 +46,13 @@ als Beschluss:[^3]
 | 3 | 252.00 | 7560.00 |
 | 4 | 306.00 | 9180.00 |
 
+<sup>2</sup> Der Höchstansatz für den Objektaufwand beträgt Fr. 135.– je Person und Tag.\*
+
 ###### Art. 3 c) Beschäftigungs- und Tagesstätten
 
 <sup>1</sup> Die Höchstansätze für den Betreuungsaufwand je Betreuungsbedarfsstufe in Beschäftigungs- und Tagesstätten betragen:
 
-| Einstufung IBB | Franken je Tag[^6] | Franken je Monat[^7] |
+| Einstufung IBB | Franken je Person/Tag[^6]\* | Franken je Person/Monat[^7]\* |
 |---|---|---|
 | 0 | 21.00 | 455.00 |
 | 1 | 63.00 | 1365.00 |
@@ -55,11 +60,13 @@ als Beschluss:[^3]
 | 3 | 147.00 | 3185.00 |
 | 4 | 189.00 | 4095.00 |
 
+<sup>2</sup> Der Höchstansatz für den Objektaufwand beträgt Fr. 82.– je Person und Tag.\*
+
 ###### Art. 4 d) Werkstätten und andere betreute Arbeitsformen
 
-<sup>1</sup> Die Höchstansätze für den anrechenbaren Nettoaufwand in Werkstätten und anderen betreuten Arbeitsformen betragen:
+<sup>1</sup> Die Höchstansätze für den Betreuungs- und Objektaufwand abzüglich anrechenbarer Erträge (anrechenbarer Nettoaufwand) in Werkstätten und anderen betreuten Arbeitsformen betragen:\*
 
-| Franken je Tag | Franken je Monat |
+| Franken je Person/Tag | Franken je Person/Monat\* |
 |---|---|
 | 114.00 | 2470.00 |
 
@@ -84,12 +91,34 @@ nGS 2015-088
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-088 | 30.06.2015 | 01.01.2016 |
+| Art. 1, Abs. 3 | geändert | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 1, Abs. 3, a) | eingefügt | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 1, Abs. 3, b) | eingefügt | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 2, Abs. 1, Tabelle, "Franken je Person/Tag" | umbenannt | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 2, Abs. 1, Tabelle, "Franken je Person/Monat" | umbenannt | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 2, Abs. 2 | eingefügt | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 3, Abs. 1, Tabelle, "Franken je Person/Tag" | umbenannt | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 3, Abs. 1, Tabelle, "Franken je Person/Monat" | umbenannt | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 3, Abs. 2 | eingefügt | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 4, Abs. 1 | geändert | 2016-093 | 11.10.2016 | 01.01.2017 |
+| Art. 4, Abs. 1, Tabelle, "Franken je Person/Monat" | umbenannt | 2016-093 | 11.10.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 30.06.2015 | 01.01.2016 | Erlass | Grunderlass | 2015-088 |
+| 11.10.2016 | 01.01.2017 | Art. 1, Abs. 3 | geändert | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 1, Abs. 3, a) | eingefügt | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 1, Abs. 3, b) | eingefügt | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 2, Abs. 1, Tabelle, "Franken je Person/Tag" | umbenannt | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 2, Abs. 1, Tabelle, "Franken je Person/Monat" | umbenannt | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 2, Abs. 2 | eingefügt | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 3, Abs. 1, Tabelle, "Franken je Person/Tag" | umbenannt | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 3, Abs. 1, Tabelle, "Franken je Person/Monat" | umbenannt | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 3, Abs. 2 | eingefügt | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 4, Abs. 1 | geändert | 2016-093 |
+| 11.10.2016 | 01.01.2017 | Art. 4, Abs. 1, Tabelle, "Franken je Person/Monat" | umbenannt | 2016-093 |
 
 [^1]: sGS 381.4.
 [^2]: sGS 381.41.
