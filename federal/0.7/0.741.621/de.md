@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20150101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 1. Januar 2015)
+(Stand am 1. Januar 2017)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
@@ -36,7 +36,7 @@ Art. 1
 Im Sinne dieses Übereinkommens sind zu verstehen
 a)
 
-unter «Fahrzeugen» die Kraftfahrzeuge (Motorfahrzeuge), Sattelkraftfahrzeuge (Sattelmotorfahrzeuge, Anhänger und Sattelanhänger im Sinne des
+unter «Fahrzeugen» die Kraftfahrzeuge (Motorfahrzeuge), Sattelkraftfahrzeuge (Sattelmotorfahrzeuge), Anhänger und Sattelanhänger im Sinne des
 Artikels 4 des Abkommens über den Strassenverkehr vom 19. September
 1949 mit Ausnahme der Fahrzeuge, die den Streitkräften einer Vertragspartei gehören oder für die diese Streitkräfte verantwortlich sind;
 
@@ -51,13 +51,13 @@ unter «internationaler Beförderung» jede Beförderung auf dem Gebiet mindeste
 
 AS 1972 1073; BBl 1969 II 1
 1
-Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung.
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung des
+französische Originaltexts.
 2
 AS 1972 1069
 3
-Diese Anlagen sind in der AS nicht veröffentlicht.
+Diese Anlagen sind in der AS nicht veröffentlicht. Sie können beim BBL,
+Verkauf Bundespublikationen, 3003 Bern, bezogen werden.
 
 1
 
@@ -371,12 +371,11 @@ Anlagen A und B5
 
 5
 
-Die Anlagen und ihre Änderungen werden in der AS nicht mehr veröffentlicht und finden
-sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
-3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
-1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
-1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201, 2007 69, 2008 5123,
-2011 3553, 2012 6657 und 2014 4707).
+Die Anlagen werden in der AS nicht veröffentlicht (AS 1972 1081 1361, 1973 1339,
+1974 843 1395, 1975 1609, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494,
+1987 1625, 1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363,
+2004 5201, 2007 69, 2008 5123, 2011 3553, 2012 6657 und 2014 4707, 2016 3805).
+Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
 
 9
 
@@ -431,6 +430,7 @@ Schweden
 Schweiz
 Serbien
 Slowakei*
+Slowenien
 
 26. Januar
 2005 B
@@ -499,6 +499,8 @@ Slowakei*
 2001 N
 28. Mai
 1993 N
+6. Juli
+1992 N
 
 26. Februar
 2005
@@ -574,6 +576,8 @@ Slowakei*
 1992
 1. Januar
 1993
+25. Juni
+1991
 
 6
 
@@ -595,7 +599,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Slowenien
 Spanien
 Tadschikistan
 Tschechische Republik*
@@ -606,8 +609,6 @@ Ungarn*
 Vereinigtes Königreich
 Zypern
 
-6. Juli
-1992 N
 22. November 1972 B
 28. Dezember 2011 B
 2. Juni
@@ -624,8 +625,6 @@ Zypern
 19. April
 2004 B
 
-25. Juni
-1991
 22. Dezember 1972
 28. Januar
 2012
@@ -644,15 +643,11 @@ Zypern
 19. Mai
 2004
 
-*
-
-a
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Für das Königreich in Europa.
+a Für das Königreich in Europa.
 
 11
 
