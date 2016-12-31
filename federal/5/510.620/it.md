@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° gennaio 2016)
+del 21 maggio 2008 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2,
@@ -1502,8 +1502,9 @@ dal n. II 2 dell’O del 27 giu. 2012 (RU 2012 3683 4169), dal n. 2 dell’art. 
 del 23 ott. 2013 sui sistemi d’informazione nel campo dell’agricoltura (RU 2013 4009) e
 dal n. II 2 dell’all. all’O del 29 ott. 2014 sulla protezione dei beni culturali in caso di
 conflitti armati, catastrofi e situazioni d’emergenza (RU 2014 3555), dal n. III dell’O del
-28 ott. 2015 (RU 2015 4581) e dal n. 1 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore
-dal 1° gen. 2016 (RU 2015 5699).
+28 ott. 2015 (RU 2015 4581), dal n. 1 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti (RU 2015
+5699) e dal n. II 1 dell’all. all’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016
+3215).
 
 19
 
@@ -4169,28 +4170,13 @@ USAV27
 
 A
 
-155
+Margine statico delle
+foreste
 
-Accertamenti del carattere
-forestale
-
-RS 921.0
-art. 10
-RS 921.01
-art. 12
-
-Cantoni
-[UFAM]
-
-A
-
-156
-
-Margini delle foreste
-(in zone edificabili)
-
-RS 921.0
-art. 13
+RS 921.0 art. 10
+cpv. 2, 13
+RS 921.01 art.
+12a
 
 Cantoni
 [UFAM]
@@ -4236,6 +4222,22 @@ X
 
 160
 
+Pianificazione forestale
+(condizioni delle ubicazioni, funzioni forestali)
+
+RS 921.0 art. 20
+RS 921.01
+art. 18 cpv. 2
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+161
+
 27
 
 34
@@ -4254,47 +4256,15 @@ all'accesso
 
 Organizzazione e amministrazione militare
 
+155
+
 La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
 1° gen. 2014.
 
 510.620
 
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
-
-Pianificazione forestale
-(condizioni delle ubicazioni, funzioni forestali)
-
-RS 921.0 art. 20
-RS 921.01
-art. 18 cpv. 2
-
-Cantoni
-[UFAM]
-
-A
-
-X
-
-161
-
-Inventario forestale
-nazionale svizzero (basi)
-
-RS 921.0
-art. 33, 34
-RS 921.01
-art. 37a
+Geoinformazione. O
 
 FNP
 [UFAM]
@@ -4402,6 +4372,29 @@ X
 
 169
 
+Identificatore
+
+RS 921.0
+art. 33, 34
+RS 921.01
+art. 37a
+
+Servizio di telecaricamento
+
+Inventario forestale
+nazionale svizzero (basi)
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
 Catasto delle restrizioni di
 diritto pubblico della proprietà
 
@@ -4410,11 +4403,6 @@ Base giuridica
 Geodati di riferimento
 
 Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Geoinformazione. O
 
 35
 
