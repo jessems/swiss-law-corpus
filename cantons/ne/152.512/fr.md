@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512"
 title: "Règlement des fonctionnaires"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/58176/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/58178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11005"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des fonctionnaires (RDF)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -51,8 +51,9 @@ CHAPITRE 2
 Horaire de travail
 Durée
 
-Art. 22) 1L'horaire de travail de référence usuel correspond à une durée
-hebdomadaire de 40 heures, soit à une durée journalière de 8 heures.
+Art. 22) 1L’horaire de travail de référence usuel correspond à une durée
+hebdomadaire de 41 heures, soit à une durée journalière de 8 heures et 12
+minutes.
 2
 
 En cas d'activité exercée à temps partiel, l'horaire de référence est déterminé
@@ -79,7 +80,9 @@ FO 2005 N 20
 1)
 RSN 152.510
 2)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 novembre 2016 (FO 2016
+er
+N° 48) avec effet au 1 janvier 2017
 
 1
 
@@ -90,7 +93,7 @@ Art. 33) 1La présence est obligatoire en principe de 9h00 à 11h00 et de 14h30
 à 16h00 (horaire bloqué).
 2
 
-Une pause d'une durée minimale de 45 minutes doit être observée entre
+Une pause d’une durée minimale de 30 minutes doit être observée entre
 11h00 et 14h30.
 3
 
@@ -154,19 +157,22 @@ effectué donne droit à des congés compensatoires.
 
 Les congés compensatoires sont pris par journées ou demi-journées.
 
-3
-
-Le nombre de congés compensatoires ne doit pas excéder 10 journées ou 20
-demi-journées par année civile, non reportables d'une année à l'autre.
 3)
+
 4)
 
 2
 
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 novembre 2016 (FO 2016
+er
+N° 48) avec effet au 1 janvier 2017
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 
 152.512
+3
+
+Le nombre de congés compensatoires ne doit pas excéder 10 journées ou 20
+demi-journées par année civile, non reportables d'une année à l'autre.
 4
 
 Leur nombre est réduit proportionnellement au taux d'activité des titulaires
@@ -206,8 +212,7 @@ ne peuvent donner lieu à une rétribution en espèces qu'à la demande motivée
 du ou de la chef/fe de service au ou à la chef/fe du département concerné.
 Règles
 Art. 10 1Les secrétaires généraux, les chef/fes de service ainsi que les
-particulières pour
-titulaires des autres fonctions énumérées dans la liste annexée faisant partie
+particulières pour titulaires des autres fonctions énumérées dans la liste annexée faisant partie
 certaines fonctions
 
 intégrante du présent règlement gèrent librement leur temps de travail.
@@ -239,8 +244,6 @@ sont fermés toute la journée:
 –
 –
 –
-–
-–
 
 le samedi
 le dimanche
@@ -252,11 +255,11 @@ le 1er mai
 le jeudi et le vendredi de l'Ascension
 le lundi de Pentecôte
 le 1er août
-le lundi du Jeûne fédéral
-le 24 décembre, le jour de Noël et le 26 décembre.
 3
 
 152.512
+– le lundi du Jeûne fédéral
+– le 24 décembre, le jour de Noël et le 26 décembre.
 2
 
 Lorsque certains jours de congé tombent sur un samedi ou sur un dimanche,
@@ -274,19 +277,19 @@ CHAPITRE 4
 Vacances
 Droit
 
-Art. 13 1Les fonctionnaires ont droit aux vacances payées suivantes par
+Art. 135) 1Les fonctionnaires ont droit aux vacances payées suivantes par
 année civile:
-a) jusqu'à l'âge de 20 ans, 29 jours ouvrables;
-b) de 20 à 50 ans, 24 jours ouvrables;
-c) de 50 à 60 ans, 29 jours ouvrables;
-d) dès 60 ans, 34 jours ouvrables.
+a) jusqu’à l’âge de 20 ans, 30 jours ouvrables;
+b) de 20 à 50 ans, 25 jours ouvrables;
+c) de 50 à 60 ans, 30 jours ouvrables;
+d) dès 60 ans, 35 jours ouvrables.
 2
 
-Les fonctionnaires ont droit à 29 jours ouvrables de vacances si, avant d'avoir
-atteint l'âge de 50 ans, ils comptent 25 années complètes d'activité passée de
-manière ininterrompue au service de l'Etat, d'un établissement de l'Etat ou d'un
-établissement d'enseignement public en qualité autre que celle de stagiaire ou
-d'apprenti.
+Les fonctionnaires ont droit à 30 jours ouvrables de vacances si, avant d’avoir
+atteint l’âge de 50 ans, ils comptent 25 années complètes d’activité passée de
+manière ininterrompue au service de l’Etat, d’un établissement de l’Etat ou
+d’un établissement d’enseignement public en qualité autre que celle de
+stagiaire ou d’apprenti.
 Calcul du droit aux Art. 14 1Le droit aux vacances se calcule en fonction du temps d'activité
 vacances
 accompli.
@@ -324,6 +327,15 @@ d'absence
 
 Art. 16 1La durée des vacances des fonctionnaires est réduite en cas
 d'absence.
+5)
+
+4
+
+er
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+
+152.512
 2
 
 Ne sont pas considérés comme absences au sens de la présente disposition
@@ -331,9 +343,6 @@ les jours résultant de l'octroi de congés de courte durée, de maternité et
 d'adoption, les jours destinés à l'accomplissement d'un service militaire ou de
 protection civile obligatoire, ainsi que les jours consacrés à l'exercice d'une
 charge publique dans les limites fixées à l'article 31 LSt.
-4
-
-152.512
 3
 
 Lorsque, pour d'autres raisons que celles mentionnées à l'alinéa précédent,
@@ -343,7 +352,7 @@ droit aux vacances.
 Planification des
 vacances
 
-Art. 17 1Compte tenu des propositions des intéressés et des besoins du
+Art. 176) 1Compte tenu des propositions des intéressés et des besoins du
 service, le ou la chef/fe de service fixe la période des vacances.
 2
 
@@ -351,8 +360,8 @@ En cas de fractionnement des vacances, l'une des périodes doit être égale au
 moins à 2 semaines consécutives.
 3
 
-Lorsque les vacances sont de 29 jours ouvrables ou plus et que les besoins
-du service le requièrent, le ou la chef/fe du service peut exiger qu'elles soient
+Lorsque les vacances sont de 30 jours ouvrables ou plus et que les besoins
+du service le requièrent, le ou la chef/fe du service peut exiger qu’elles soient
 fractionnées au minimum en deux périodes.
 4
 
@@ -406,7 +415,11 @@ L'article 10, alinéa 3, LSt est réservé.
 
 Rôle du ou de la
 chef/fe de service
+6)
 
+5
+
+152.512
 Art. 21 1Le ou la chef/fe de service informe ses collaborateurs de l'offre en
 matière de formation, quel que soit leur degré d'activité. Il les encourage à en
 profiter.
@@ -415,9 +428,6 @@ profiter.
 Il ou elle peut leur imposer de participer à d'autres cours ou à des séminaires.
 Le service des ressources humaines en est informé.
 
-5
-
-152.512
 CHAPITRE 6
 Autres dispositions
 Traitement des
@@ -441,7 +451,6 @@ Les demandes de nomination sont transmises au Conseil d'Etat par le
 département concerné, accompagnées du préavis du service des ressources
 humaines.
 5
-
 Sont réservés les cas où l'engagement provisoire et la nomination sont réglés
 par des dispositions spéciales.
 Retraite anticipée
@@ -470,6 +479,7 @@ Art. 24 1En cas de déplacement dans un autre poste ou une autre fonction
 ordonné en vertu de l'article 48, alinéa 4, LSt, le nouveau traitement initial est
 fixé dans les limites de classement de cette fonction.
 2
+
 Dans la règle, le déplacement implique un nouvel engagement provisoire.
 
 Ergonomie
@@ -483,6 +493,9 @@ Les difficultés liées à un aménagement inadéquat de la place de travail
 doivent être annoncées au ou à la chef/fe de service, qui prend toutes mesures
 utiles pour remédier aux défauts reconnus.
 
+6
+
+152.512
 CHAPITRE 7
 Dispositions transitoires et finales
 Report des
@@ -500,12 +513,9 @@ cours sur l'année suivante.
 
 Le solde non reporté ne donne droit à aucune compensation.
 
-6
-
-152.512
 Abrogation
 
-Art. 27 Le règlement des fonctionnaires, du 15 janvier 19965), est abrogé.
+Art. 27 Le règlement des fonctionnaires, du 15 janvier 19967), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -517,7 +527,7 @@ Art. 28 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+7)
 
 FO 1996 N° 5
 
@@ -526,7 +536,7 @@ FO 1996 N° 5
 152.512
 ANNEXE
 Liste des autres fonctions dont les titulaires sont soumis à des règles
-particulières (art. 10)6)
+particulières (art. 10)8)
 Département des finances et de la santé (DFS)
 Secrétariat général:
 – Chef de l'office d'organisation.
@@ -569,7 +579,7 @@ Secrétariat général:
 Service des formations postobligatoires et de l'orientation:
 – Chef de l'office cantonal de l'orientation scolaire et professionnelle.
 
-6)
+8)
 
 8
 
