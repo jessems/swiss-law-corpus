@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 lang: "it"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20140501-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455
 
 (LPAn)
-del 16 dicembre 2005 (Stato 1° maggio 2014)
+del 16 dicembre 2005 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 80 capoversi 1 e 2 nonché 120 capoverso 2 della Costituzione
@@ -97,7 +97,8 @@ fine di:
 3. sperimentare una sostanza,
 4. prelevare o analizzare cellule, organi o liquidi organici, salvo nell’ambito della produzione agricola, dell’attività diagnostica o curativa sull’animale o per verificare lo stato di salute di popolazioni di animali,
 5. ottenere o riprodurre organismi estranei alla specie,
-6. fornire un supporto all’insegnamento, alla formazione e al perfezionamento professionali.
+6. fornire un supporto all’insegnamento, alla formazione e alla formazione
+continua8.
 
 Art. 4
 
@@ -124,24 +125,25 @@ Art. 5
 
 Formazione e informazione
 
-1 La Confederazione può promuovere la formazione e il perfezionamento profes-
+1 La Confederazione può promuovere la formazione e la formazione continua delle
 
-sionali delle persone che si occupano degli animali.
-1bis Il Consiglio federale può prevedere che determinati corsi di formazione e perfe-
+persone che si occupano degli animali.
 
-zionamento siano subordinati al riconoscimento da parte della Confederazione o dei
-Cantoni.8
 8
 
 2
 
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
+Nuova espr. giusta il n. 20 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085). Di detta mod. é tenuto conto in
+tutto il presente testo.
 
 Protezione degli animali. LF
 
 455
 
+1bis Il Consiglio federale può prevedere che determinati corsi di e di formazione
+continua siano subordinati al riconoscimento da parte della Confederazione o dei
+Cantoni.9
 2 La Confederazione provvede a informare il pubblico in materia di protezione degli
 
 animali.
@@ -161,41 +163,36 @@ quanto necessario, offrirgli un ricovero.
 zioni sulla detenzione di animali, segnatamente sotto forma di requisiti minimi,
 tenendo conto delle conoscenze scientifiche, delle esperienze pratiche e dell’evoluzione delle tecniche. Esso vieta i metodi di detenzione contrari ai principi della
 protezione degli animali.
-3 Il Consiglio federale può stabilire i requisiti in materia di formazione e perfezio-
+3 Il Consiglio federale può stabilire i requisiti in materia di formazione e di forma-
 
-namento professionali dei detentori di animali e delle persone che addestrano o
-curano animali.9
+zione continua dei detentori di animali e delle persone che addestrano o curano animali.10
 Art. 7
 
-Obbligo di annuncio e di autorizzazione, divieti10
+Obbligo di annuncio e di autorizzazione, divieti11
 
 1 Il Consiglio federale può assoggettare determinati metodi di detenzione, la deten-
 
 zione di determinate specie di animali e determinate cure all’obbligo di annuncio o
-di autorizzazione.11
+di autorizzazione.12
 2 L’immissione in commercio di sistemi e impianti di stabulazione fabbricati in serie
 
 destinati ad animali da reddito necessita di un’autorizzazione della Confederazione.
 L’autorizzazione è rilasciata soltanto se i sistemi e gli impianti soddisfano le esigenze per una corretta detenzione degli animali. Il Consiglio federale disciplina la
 procedura di autorizzazione e stabilisce a quali animali da reddito la stessa è applicabile. Per determinati metodi di detenzione può prevedere deroghe all’obbligo di
 autorizzazione.
-3 La detenzione professionale e privata di animali selvatici che richiedono cure o
-
-condizioni di detenzione speciali necessita di un’autorizzazione. È vietata
-l’importazione di delfini e altri cetacei.12
 
 9
 10
 11
 12
 
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Per. introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 
 3
@@ -204,10 +201,14 @@ Per. introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 
 Protezione della natura e del paesaggio
 
+3 La detenzione professionale e privata di animali selvatici che richiedono cure o
+
+condizioni di detenzione speciali necessita di un’autorizzazione. È vietata
+l’importazione di delfini e altri cetacei.13
 4 Il Consiglio federale può assoggettare all’obbligo di annuncio o di autorizzazione
 
 oppure vietare l’immissione in commercio e l’utilizzo di mezzi ausiliari e apparecchi
-destinati all’addestramento e al controllo degli animali che provochino loro dolore.13
+destinati all’addestramento e al controllo degli animali che provochino loro dolore.14
 Art. 8
 
 Protezione degli investimenti
@@ -238,7 +239,7 @@ mali e determina i criteri per valutare la liceità degli obiettivi di allevamen
 metodi di riproduzione; a tal proposito tiene conto della dignità dell’animale. Esso
 può vietare l’allevamento, la produzione, la detenzione, l’importazione, il transito e
 l’esportazione, nonché l’immissione in commercio di animali con determinate
-caratteristiche, in particolare anormalità fisiche e comportamentali.14
+caratteristiche, in particolare anormalità fisiche e comportamentali.15
 Art. 11
 
 Obbligo di autorizzazione per animali geneticamente modificati
@@ -248,9 +249,7 @@ Obbligo di autorizzazione per animali geneticamente modificati
 produce, alleva, detiene, commercializza o utilizza animali geneticamente
 modificati necessita di un’autorizzazione cantonale. Se la produzione, l’allevamento,
 la detenzione, la commercializzazione o l’utilizzazione di animali geneticamente
-modificati si svolge a fini di ricerca, terapia e diagnosi, l’autorizzazione è data nell’ambito dell’articolo 19 capoverso 1. Negli altri casi la procedura d’autorizzazione
-è retta dalle disposizioni concernenti gli esperimenti sugli animali e dalla legge del
-21 marzo 200315 sull’ingegneria genetica.
+modificati si svolge a fini di ricerca, terapia e diagnosi, l’autorizzazione è data nel-
 
 13
 14
@@ -258,16 +257,20 @@ modificati si svolge a fini di ricerca, terapia e diagnosi, l’autorizzazione �
 
 4
 
+Per. introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
 FF 2011 6287).
 Nuovo testo del per. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
-RS 814.91
 
 Protezione degli animali. LF
 
 455
 
+l’ambito dell’articolo 19 capoverso 1. Negli altri casi la procedura d’autorizzazione
+è retta dalle disposizioni concernenti gli esperimenti sugli animali e dalla legge del
+21 marzo 200316 sull’ingegneria genetica.
 2 Dopo aver consultato le cerchie interessate, la Commissione federale d’etica per la
 
 biotecnologia nel settore non umano, la Commissione federale per la sicurezza
@@ -292,8 +295,8 @@ comunque lesa devono essere annunciati all’autorità cantonale.
 può continuare.
 3 Il Consiglio federale disciplina le modalità dell’annuncio.
 
-Sezione 3: Circolazione di animali e prodotti animali16
-Art. 1317
+Sezione 3: Circolazione di animali e prodotti animali17
+Art. 1318
 
 Obbligo di autorizzazione e annuncio
 
@@ -303,20 +306,12 @@ blicità necessitano di un’autorizzazione.
 2 Il Consiglio federale può assoggettare le manifestazioni interregionali con animali
 
 all’obbligo di annuncio o di autorizzazione.
-Art. 14
-
-Condizioni, restrizioni e divieti18
-
-1 Il Consiglio federale può, per motivi inerenti alla protezione degli animali, vinco-
-
-lare a condizioni, limitare o vietare l’importazione, il transito e l’esportazione di
 
 16
 17
 18
 
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
+RS 814.91
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
@@ -328,19 +323,26 @@ Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 201
 
 Protezione della natura e del paesaggio
 
-animali e di prodotti animali.19 È fatta salva l’importazione di carne koscher e di
+Art. 14
+
+Condizioni, restrizioni e divieti19
+
+1 Il Consiglio federale può, per motivi inerenti alla protezione degli animali, vinco-
+
+lare a condizioni, limitare o vietare l’importazione, il transito e l’esportazione di
+animali e di prodotti animali.20 È fatta salva l’importazione di carne koscher e di
 carne halal, al fine di assicurare un approvvigionamento sufficiente di tale carne alle
 comunità ebraica e musulmana. Unicamente i membri di queste comunità nonché le
 persone giuridiche e le società di persone loro appartenenti hanno diritto d’importare
 e acquistare carne koscher e carne halal.
 2 L’importazione, il transito, l’esportazione e il commercio di pelli di cane e di gatto
 
-nonché di loro derivati sono vietati.20
+nonché di loro derivati sono vietati.21
 
 Sezione 4: Trasporti di animali
 Art. 15
 
-Principi21
+Principi22
 
 1 I trasporti di animali devono svolgersi con le debite cure e senza inutili ritardi. Il
 
@@ -348,9 +350,9 @@ trasporto non deve durare più di sei ore a partire dal punto di carico. Il Cons
 federale disciplina le eccezioni.
 2 Sentite le organizzazioni del settore, il Consiglio federale disciplina i requisiti in
 
-materia di formazione e perfezionamento del personale a cui è affidato il trasporto
-professionale di animali.
-Art. 15a22
+materia di formazione e di formazione continua del personale a cui è affidato il
+trasporto professionale di animali.
+Art. 15a23
 
 Trasporti internazionali di animali
 
@@ -364,19 +366,17 @@ tate nell’esercizio di tale attività.
 
 in Svizzera è limitato al traffico ferroviario o aereo.
 
-Sezione 5: Interventi su animali
-Art. 16
-Gli interventi dolorosi possono essere eseguiti soltanto sotto anestesia totale o locale
-e da persone esperte. Il Consiglio federale stabilisce le eccezioni. Determina altresì
-quali persone sono considerate esperte. Sono fatte salve le disposizioni della presente legge concernenti gli esperimenti sugli animali.
 19
-
 20
+
 21
 22
+23
 
 6
 
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
 Nuovo testo giusta il n. 2 dell’all 1 alla LF del 16 mar. 2012 sulla circolazione
 delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095;
 FF 2011 6219).
@@ -390,6 +390,12 @@ FF 2011 6287).
 Protezione degli animali. LF
 
 455
+
+Sezione 5: Interventi su animali
+Art. 16
+Gli interventi dolorosi possono essere eseguiti soltanto sotto anestesia totale o locale
+e da persone esperte. Il Consiglio federale stabilisce le eccezioni. Determina altresì
+quali persone sono considerate esperte. Sono fatte salve le disposizioni della presente legge concernenti gli esperimenti sugli animali.
 
 Sezione 6: Esperimenti sugli animali
 Art. 17
@@ -428,12 +434,19 @@ Requisiti
 1 Il Consiglio federale stabilisce le condizioni che devono soddisfare gli istituti e i
 
 laboratori autorizzati a effettuare esperimenti sugli animali, come pure in materia di
-formazione e perfezionamento professionali del personale e di autorizzazione dei
-centri di custodia, allevamento e commercio di animali da laboratorio.
+formazione e di formazione continua del personale e di autorizzazione dei centri di
+custodia, allevamento e commercio di animali da laboratorio.
 2 Il Consiglio federale determina i criteri per valutare quali esperimenti sono indispensabili ai sensi dell’articolo 17.
 3 Il Consiglio federale può dichiarare inammissibili determinati scopi perseguiti con
 
 gli esperimenti.
+
+7
+
+455
+
+Protezione della natura e del paesaggio
+
 4 Un esperimento sugli animali è inammissibile in particolare se, commisurato al
 
 risultato atteso in materia di conoscenze, arreca all’animale dolori, sofferenze o
@@ -448,23 +461,16 @@ soltanto se inevitabile per lo scopo dell’esperimento.
 2 Esperimenti su animali più evoluti si possono eseguire soltanto se lo scopo perse-
 
 guito non può essere raggiunto con animali meno evoluti e non sono disponibili adeguati metodi alternativi.
-
-7
-
-455
-
-Protezione della natura e del paesaggio
-
 3 Il Consiglio federale definisce le altre esigenze in materia di svolgimento degli
 
 esperimenti.
-Art. 20a23
+Art. 20a24
 
 Informazione del pubblico
 
 1 A conclusione di un esperimento sugli animali, dell’Ufficio federale della sicurez-
 
-za alimentare e di veterinaria (USAV) 24 pubblica i dati seguenti:
+za alimentare e di veterinaria (USAV) 25 pubblica i dati seguenti:
 a.
 
 il titolo dell’esperimento e il settore in cui è stato svolto;
@@ -487,7 +493,7 @@ non vi si oppongano interessi pubblici o privati preponderanti degni di protezio
 dati che le persone responsabili di un esperimento sono tenute a fornire. Tiene conto
 di interessi pubblici o privati preponderanti degni di protezione.
 
-Sezione 6a:25
+Sezione 6a:26
 Sistema d’informazione nell’ambito della sperimentazione animale
 Art. 20b
 
@@ -496,14 +502,27 @@ Scopo e contenuto
 1 La Confederazione gestisce un sistema d’informazione volto a sostenere l’adem-
 
 pimento dei compiti legali federali e cantonali in materia di sperimentazione animale.
-2 Il sistema d’informazione comprende i seguenti dati personali:
 
-23
 24
-
 25
 
+26
+
 8
+
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2012 6279,
+2013 3707; FF 2011 6287).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
+con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
+
+Protezione degli animali. LF
+
+455
+
+2 Il sistema d’informazione comprende i seguenti dati personali:
 
 a.
 
@@ -522,22 +541,7 @@ d.
 
 dati concernenti le notifiche di linee o ceppi animali con mutazioni patologiche;
 
-e.
-
-dati concernenti la formazione, il perfezionamento e l’aggiornamento;
-
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2012 6279,
-2013 3707; FF 2011 6287).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
-
-Protezione degli animali. LF
-
-455
-
+e.27 dati concernenti la formazione e la formazione continua;
 f.
 
 dati necessari per la pubblicazione della statistica degli esperimenti sugli
@@ -587,6 +591,9 @@ Art. 20e
 Disposizioni supplementari
 
 Il Consiglio federale disciplina:
+
+27
+
 a.
 
 la collaborazione con i Cantoni;
@@ -594,6 +601,15 @@ la collaborazione con i Cantoni;
 b.
 
 il catalogo dei dati;
+
+Nuovo testo giusta il n. 20 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+
+9
+
+455
+
+Protezione della natura e del paesaggio
 
 c.
 
@@ -617,12 +633,6 @@ g.
 
 i termini di conservazione e di cancellazione dei dati.
 
-9
-
-455
-
-Protezione della natura e del paesaggio
-
 Sezione 7: Macellazione di animali
 Art. 21
 1 I mammiferi possono essere macellati soltanto se sono stati storditi prima del dis-
@@ -636,7 +646,7 @@ macellazione di altri animali.
 3 Il Consiglio federale determina i metodi di stordimento ammessi.
 4 Sentite le organizzazioni del settore, il Consiglio federale stabilisce i requisiti in
 
-merito alla formazione e al perfezionamento professionali del personale dei macelli.
+merito alla formazione e alla formazione continua del personale dei macelli.
 
 Capitolo 3: Ricerca
 Art. 22
@@ -658,6 +668,12 @@ Divieto di tenere animali
 
 zione, l’allevamento, la commercializzazione o l’impiego a titolo professionale di
 animali a chi:
+10
+
+Protezione degli animali. LF
+
+455
+
 a.
 
 è stato punito per ripetute o gravi infrazioni alle prescrizioni della presente
@@ -672,21 +688,10 @@ per altri motivi è incapace di tenere o allevare animali.
 3 L’USAV tiene un registro dei divieti pronunciati. Il registro può essere consultato
 
 dai servizi specializzati cantonali di cui all’articolo 33 per l’adempimento dei loro
-compiti legali.26
-26
-
-10
-
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-
-Protezione degli animali. LF
-
-455
-
+compiti legali.28
 4 Il Consiglio federale può concludere trattati internazionali relativi allo scambio
 reciproco di informazioni sui divieti pronunciati. Può inoltre rendere applicabili in
-Svizzera divieti emanati all’estero.27
+Svizzera divieti emanati all’estero.29
 
 Art. 24
 
@@ -700,11 +705,11 @@ trascurati o tenuti in condizioni del tutto inadeguate. Essa può sequestrare ca
 animali.
 3 Se sono accertate violazioni delle prescrizioni della presente legge, le autorità
 
-competenti per l’esecuzione sporgono denuncia penale.28
+competenti per l’esecuzione sporgono denuncia penale.30
 4 Nei casi poco gravi, le autorità competenti per l’esecuzione possono rinunciare a
 
-sporgere denuncia.29
-Art. 2530
+sporgere denuncia.31
+Art. 2532
 
 Ricorso delle autorità
 
@@ -713,6 +718,29 @@ Ricorso delle autorità
 sono essere impugnate dall’USAV con i rimedi giuridici previsti dal diritto cantonale e federale.
 2 Le autorità cantonali notificano immediatamente le loro decisioni all’USAV.
 
+28
+29
+30
+31
+32
+
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+
+11
+
+455
+
+Protezione della natura e del paesaggio
+
 Capitolo 5: Disposizioni penali
 Art. 26
 
@@ -720,14 +748,7 @@ Maltrattamento di animali
 
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
-que, intenzionalmente:31
-
-27
-28
-29
-30
-31
-
+que, intenzionalmente:33
 a.
 
 maltratta un animale, lo trascura, lo sottopone inutilmente a sforzi eccessivi
@@ -740,22 +761,6 @@ uccide animali con crudeltà o per celia;
 c.
 
 organizza combattimenti fra o con animali, nei quali gli stessi vengono maltrattati o uccisi;
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-
-11
-
-455
-
-Protezione della natura e del paesaggio
 
 d.
 
@@ -770,12 +775,12 @@ nell’intento di disfarsene.
 
 2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
 
-quote giornaliere.32
-Art. 2733
+quote giornaliere.34
+Art. 2735
 
 Infrazioni in materia di circolazione di animali e prodotti animali
 
-1 ... 34
+1 ... 36
 2 È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente, viola le
 
 condizioni, le restrizioni o i divieti in materia di circolazione di animali e di prodotti
@@ -788,7 +793,16 @@ Altre infrazioni
 1È
 
 punito con la multa sino a 20 000 franchi, sempre che non sia applicabile
-l’articolo 26, chiunque intenzionalmente:35
+l’articolo 26, chiunque intenzionalmente:37
+
+33
+34
+35
+36
+37
+
+12
+
 a.
 
 viola le prescrizioni sulla detenzione di animali;
@@ -800,6 +814,20 @@ viola le prescrizioni sull’allevamento o la produzione di animali;
 c.
 
 viola le prescrizioni sulla produzione, l’allevamento, la detenzione, il commercio o l’utilizzazione di animali geneticamente modificati;
+
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+Vedi art. 45a qui appresso.
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+
+Protezione degli animali. LF
+
+455
 
 d.
 
@@ -819,42 +847,16 @@ g.
 intraprende con gli animali altre pratiche vietate dalla legge o
 dall’ordinanza;
 
-h.36 viola le prescrizioni sul commercio professionale di animali;
-i.37 viola le prescrizioni sull’utilizzazione di animali vivi per la pubblicità.
-
-32
-33
-34
-35
-36
-37
-
-12
-
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Vedi art. 45a qui appresso.
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
-Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
-
-Protezione degli animali. LF
-
-455
-
+h.38 viola le prescrizioni sul commercio professionale di animali;
+i.39 viola le prescrizioni sull’utilizzazione di animali vivi per la pubblicità.
 2 Il tentativo, la complicità e l’istigazione sono punibili. Se l’autore ha agito per
 
-negligenza, la pena è della multa.38
+negligenza, la pena è della multa.40
 3 È punito con la multa chiunque, intenzionalmente o per negligenza, contravviene a
 
 una prescrizione d’esecuzione la cui inosservanza è stata dichiarata punibile oppure
 a una decisione notificatagli sotto comminatoria della pena prevista nel presente
-articolo.39
+articolo.41
 Art. 29
 
 Prescrizione
@@ -865,8 +867,8 @@ Art. 30
 
 Persone giuridiche e società commerciali
 
-L’articolo 6 della legge federale del 22 marzo 197440 sul diritto penale amministrativo è applicabile.
-Art. 3141
+L’articolo 6 della legge federale del 22 marzo 197442 sul diritto penale amministrativo è applicabile.
+Art. 3143
 
 Perseguimento penale
 
@@ -875,19 +877,8 @@ Perseguimento penale
 
 messe all’atto dell’importazione, del transito e dell’esportazione di animali e di
 prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è
-simultaneamente un’infrazione alla legge del 18 marzo 200542 sulle dogane o alla
-legge del 12 giugno 200943 sull’IVA, le infrazioni sono perseguite e giudicate
-dall’Amministrazione federale delle dogane.
-3 Se in caso di importazione, transito ed esportazione di animali e di prodotti animali
+simultaneamente un’infrazione alla legge del 18 marzo 200544 sulle dogane o alla
 
-al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente
-un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno
-2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
-4 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1,
-2 o 3 e un’infrazione alla legge federale del 16 marzo 201244 sulla circolazione delle
-specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla
-legge del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 199245 sulle derrate
-alimentari, alla legge del 1° luglio 196646 sulle epizoozie, alla legge del 20 giugno
 38
 39
 40
@@ -895,9 +886,11 @@ alimentari, alla legge del 1° luglio 196646 sulle epizoozie, alla legge del 20 
 42
 43
 44
-45
-46
 
+Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
+Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
@@ -906,10 +899,6 @@ RS 313.0
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
 RS 631.0
-RS 641.20
-FF 2012 3081
-RS 817.0
-RS 916.40
 
 13
 
@@ -917,7 +906,19 @@ RS 916.40
 
 Protezione della natura e del paesaggio
 
-198647 sulla caccia o alla legge federale del 21 giugno 199148 sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più
+legge del 12 giugno 200945 sull’IVA, le infrazioni sono perseguite e giudicate
+dall’Amministrazione federale delle dogane.
+3 Se in caso di importazione, transito ed esportazione di animali e di prodotti animali
+
+al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente
+un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno
+2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
+4 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1,
+2 o 3 e un’infrazione alla legge federale del 16 marzo 201246 sulla circolazione delle
+specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla
+legge del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 199247 sulle derrate
+alimentari, alla legge del 1° luglio 196648 sulle epizoozie, alla legge del 20 giugno
+198649 sulla caccia o alla legge federale del 21 giugno 199150 sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più
 grave; la pena può essere adeguatamente aumentata.
 
 Capitolo 6: Disposizioni finali
@@ -928,60 +929,59 @@ Esecuzione da parte di Confederazione e Cantoni
 
 1 Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’USAV
 
-a emanare prescrizioni esecutive di natura tecnica.49
+a emanare prescrizioni esecutive di natura tecnica.51
 2 L’esecuzione spetta ai Cantoni, se la presente legge non prevede altrimenti. I
 
 Cantoni possono prevedere un’esecuzione a livello regionale.
 2bis Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle
 
-misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.50
+misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.52
 3 Il Consiglio federale determina in qual misura i centri di detenzione di animali
 
 devono essere controllati e secondo quali modalità dev’essere sorvegliato lo svolgimento degli esperimenti sugli animali. Il controllo delle aziende di detenzione degli
 animali e i relativi rilevamenti di dati devono essere coordinati con i controlli richiesti dalla legislazione sull’agricoltura, sulle epizoozie e sulle derrate alimentari.
-4 Il Consiglio federale disciplina la formazione e il perfezionamento delle persone
 
-che svolgono funzioni nell’ambito dell’esecuzione della presente legge.51
-5 L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e
-
-la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di
-prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.52
-Art. 32a53
-
-Cooperazione internazionale
-
-Il Consiglio federale può concludere trattati internazionali sulla formazione, lo
-svolgimento di controlli e lo scambio di informazioni nell’ambito della protezione
-degli animali.
-
+45
+46
 47
 48
 49
 50
 51
 52
-53
 
 14
 
+RS 641.20
+FF 2012 3081
+RS 817.0
+RS 916.40
 RS 922.0
 RS 923.0
 Nuovo testo del per. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
 FF 2011 6287).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
 
 Protezione degli animali. LF
 
-Art. 32b54
-
 455
+
+4 Il Consiglio federale disciplina la formazione e la formazione continua delle perso-
+
+ne che svolgono funzioni nell’ambito dell’esecuzione della presente legge.53
+5 L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e
+
+la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di
+prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.54
+Art. 32a55
+
+Cooperazione internazionale
+
+Il Consiglio federale può concludere trattati internazionali sulla formazione, lo
+svolgimento di controlli e lo scambio di informazioni nell’ambito della protezione
+degli animali.
+Art. 32b56
 
 Opposizione
 
@@ -1008,17 +1008,38 @@ possono istituire una commissione in comune.
 al rilascio delle autorizzazioni. Essa partecipa al controllo dei centri di custodia di
 animali da laboratorio e al controllo dello svolgimento degli esperimenti. I Cantoni
 possono affidarle ulteriori compiti.
+
+53
+54
+55
+56
+
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
+
+15
+
+455
+
+Protezione della natura e del paesaggio
+
 Art. 35
 
 Commissione federale per gli esperimenti sugli animali
 
 1 Il Consiglio federale istituisce una commissione per gli esperimenti sugli animali
 
-composta di specialisti. La commissione presta consulenza all’USAV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.55
+composta di specialisti. La commissione presta consulenza all’USAV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.57
 2 La Commissione federale per gli esperimenti sugli animali collabora con la Com-
 
 missione federale d’etica per la biotecnologia nel settore non umano.
-Art. 35a56
+Art. 35a58
 
 Commissioni d’esame
 
@@ -1034,29 +1055,12 @@ formale.
 3 Il Consiglio federale può delegare ai Cantoni la competenza di organizzare tali
 
 esami.
-54
-55
-56
-
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
-
-15
-
-455
-
-Protezione della natura e del paesaggio
-
 Art. 36
 
 Statistica degli esperimenti sugli animali
 
 L’USAV pubblica annualmente una statistica su tutti gli esperimenti sugli animali
-eseguiti in Svizzera.57 Informa il pubblico in merito alle questioni concernenti gli
+eseguiti in Svizzera.59 Informa il pubblico in merito alle questioni concernenti gli
 esperimenti sugli animali e alle modificazioni genetiche sugli animali.
 Art. 37
 
@@ -1081,7 +1085,24 @@ nella Confederazione e nei Cantoni.
 3 Il Consiglio federale e i Cantoni possono autorizzare le organizzazioni e le ditte
 
 incaricate a fatturare emolumenti per la loro attività.
+57
+58
+59
+
+16
+
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
+
+Protezione degli animali. LF
+
 Art. 39
+
+455
 
 Diritto di accesso
 
@@ -1093,7 +1114,7 @@ Art. 40
 Alta vigilanza della Confederazione
 
 L’alta vigilanza della Confederazione sull’esecuzione della presente legge da parte
-dei Cantoni è esercitata dal Dipartimento federale dell’interno58.
+dei Cantoni è esercitata dal Dipartimento federale dell’interno60.
 Art. 41
 
 Emolumenti
@@ -1103,11 +1124,6 @@ Emolumenti
 emolumenti.
 2 I Cantoni sono autorizzati a riscuotere emolumenti per:
 
-57
-58
-
-16
-
 a.
 
 le autorizzazioni e le decisioni;
@@ -1116,17 +1132,7 @@ b.
 
 i controlli che hanno dato luogo a contestazioni;
 
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Nuova espr. giusta il n. I 14 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
-in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il
-presente testo.
-
-Protezione degli animali. LF
-
 c.
-
-455
 
 le prestazioni speciali che hanno causato un onere superiore all’ordinaria
 attività ufficiale.
@@ -1150,44 +1156,23 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-La legge del 9 marzo 197859 sulla protezione degli animali è abrogata.
+La legge del 9 marzo 197861 sulla protezione degli animali è abrogata.
 Art. 44
 
 Disposizione transitoria dell’articolo 16
 
 A partire dal 1° gennaio 2009 la castrazione chirurgica di porcellini è vietata se
-effettuata senza anestesia. Se fino a tale data non fosse disponibile un metodo alternativo praticabile, il Consiglio federale può differire di due anni al massimo l’entrata
-in vigore del divieto.
-Art. 45
+effettuata senza anestesia. Se fino a tale data non fosse disponibile un metodo alter-
 
-Disposizione transitoria concernente la protezione giuridica
-
-Fino all’entrata in vigore della legge del 17 giugno 200560 sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle
-disposizioni generali della procedura federale: la Commissione di ricorso DFE
-giudica i ricorsi contro le decisioni dell’USAV.
-Art. 45a61
-
-Disposizione di coordinamento
-
-Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo
-201262 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la
-modifica del 15 giugno 2012 della LPAn, alla seconda di queste entrate in vigore o
-in caso di entrata in vigore simultanea delle due leggi, gli articoli 27 capoverso 1, 31
-e 32 capoverso 5 LPAn saranno modificati come segue:
-...63
-59
 60
-61
-62
-63
 
+61
+
+Nuova espr. giusta il n. I 14 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il
+presente testo.
 [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3,
 2006 2197 all. n. 45]
-RS 173.32. La L è entrata in vigore il 1° gen. 2007.
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
-FF 2012 3081
-Le mod. possono essere consultate alla RU 2012 6279.
 
 17
 
@@ -1195,21 +1180,50 @@ Le mod. possono essere consultate alla RU 2012 6279.
 
 Protezione della natura e del paesaggio
 
+nativo praticabile, il Consiglio federale può differire di due anni al massimo l’entrata
+in vigore del divieto.
+Art. 45
+
+Disposizione transitoria concernente la protezione giuridica
+
+Fino all’entrata in vigore della legge del 17 giugno 200562 sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle
+disposizioni generali della procedura federale: la Commissione di ricorso DFE
+giudica i ricorsi contro le decisioni dell’USAV.
+Art. 45a63
+
+Disposizione di coordinamento
+
+Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo
+201264 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la
+modifica del 15 giugno 2012 della LPAn, alla seconda di queste entrate in vigore o
+in caso di entrata in vigore simultanea delle due leggi, gli articoli 27 capoverso 1, 31
+e 32 capoverso 5 LPAn saranno modificati come segue:
+...65
+
 Sezione 3: Referendum ed entrata in vigore
 Art. 46
 1 La presente legge sottostà a referendum facoltativo.
 2 Questa verrà pubblica nel Foglio federale qualora l’iniziativa popolare «Per una
 
 protezione degli animali al passo con i tempi (Sì alla protezione degli animali!)» sarà
-stata ritirata, oppure respinta in votazione popolare64.
+stata ritirata, oppure respinta in votazione popolare66.
 3 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° settembre 200865
+Data dell’entrata in vigore: 1° settembre 200867
 
+62
+63
 64
 65
+66
+67
 
 18
 
+RS 173.32. La L è entrata in vigore il 1° gen. 2007.
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
+FF 2012 3081
+Le mod. possono essere consultate alla RU 2012 6279.
 L’iniziativa popolare è stata ritirata (vedi FF 2006 341).
 DCF del 23 apr. 2008
