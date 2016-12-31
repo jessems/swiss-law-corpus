@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/173396/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/173397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -122,7 +122,8 @@ Art. 12 Procédure ouverte
 Art. 13 Procédure sélective
 La procédure sélective est une procédure publique en 2 tours :
 a) à l'issue du premier tour, l'autorité adjudicatrice détermine, en fonction de critères d'aptitude, les candidats admis à présenter une offre. Elle rend une décision de sélection,
-sommairement motivée, notifiée soit par publication, soit par courrier aux candidats, avec mention des voies de recours;
+sommairement motivée, notifiée soit par publication sur la plateforme électronique sur les marchés publics gérée par l’association simap.ch (www.simap.ch), soit par courrier aux
+candidats, avec mention des voies de recours;(12)
 b) au deuxième tour, les offres sont évaluées en fonction des critères d'adjudication.
 Art. 14 Procédure sur invitation
 La procédure sur invitation consiste à inviter directement et sans publication les candidats à présenter une offre. L'autorité adjudicatrice doit demander, dans la mesure du possible, au
@@ -198,9 +199,9 @@ L'autorité adjudicatrice choisit des critères objectifs, vérifiables et perti
 d'offres.
 
 Chapitre II Appel d'offres
-Art. 25 Publication
-L'avis d'appel d'offres est publié dans la Feuille d'avis officielle pour les procédures ouvertes et sélectives. L'article 51 s'applique au surplus pour la publication de l'avis d'appel d'offres
-des marchés soumis aux traités internationaux.
+Art. 25(12) Publication
+1 L'avis d'appel d'offres est publié sur la plateforme électronique sur les marchés publics gérée par l’association simap.ch (www.simap.ch) pour les procédures ouvertes et sélectives.
+2 Un lien électronique vers cette plateforme électronique figure sur la plateforme en ligne de la Feuille d'avis officielle.
 Art. 26 Contenu de l'avis d'appel d'offres
 L'avis d'appel d'offres indique, notamment :
 a) le nom de l'autorité adjudicatrice;
@@ -242,8 +243,8 @@ Art. 29 Renseignements
 Art. 30 Délais
 1 Tout délai est uniforme et défini de manière à ce que personne ne soit discriminé. Il est fixé notamment en fonction de la complexité du marché, de la nécessité de solliciter des offres
 auprès de sous-traitants, ainsi que du temps nécessaire pour transmettre les demandes ou les offres.
-2 Les délais courent, soit à partir de la date de publication de l'avis d'appel d'offres dans la Feuille d'avis officielle, soit à partir de la date à laquelle les documents d'appel d'offres sont
-disponibles.
+2 Les délais courent, soit à partir de la date de publication de l'avis d'appel d'offres sur la plateforme électronique sur les marchés publics gérée par l’association simap.ch
+(www.simap.ch), soit à partir de la date à laquelle les documents d'appel d'offres sont disponibles.(12)
 3 Le délai pour la remise des offres est fixé au minimum à 25 jours. Pour les marchés publics soumis aux traités internationaux, l'article 49 est réservé.
 4 Ce délai peut être réduit pour de justes motifs, mais en aucun cas être inférieur à 10 jours, quelle que soit la procédure.
 
@@ -271,8 +272,8 @@ b) signer un engagement officiel à respecter ces usages à l'égard de son pers
 c) remettre à l’office cantonal lors de la signature dudit engagement les attestations de l’alinéa 1, lettre a.
 3 Pour être valables, les attestations visées à l'alinéa 1 ne doivent pas être antérieures de plus de 3 mois à la date fixée pour leur production, sauf dans les cas où elles ont, par leur
 contenu, une durée de validité supérieure.
-4 Si le soumissionnaire prouve que les documents exigés par l'autorité adjudicatrice n'existent pas à son siège, des moyens de preuve équivalents peuvent être acceptés.
 
+4 Si le soumissionnaire prouve que les documents exigés par l'autorité adjudicatrice n'existent pas à son siège, des moyens de preuve équivalents peuvent être acceptés.
 5 Si le soumissionnaire n'emploie pas de personnel, il doit prouver son statut d'indépendant. Dans ce cas, il est délivré de l'obligation de fournir les attestations concernant le personnel.
 Art. 33 Critères d'aptitude
 L'autorité adjudicatrice définit des critères d'aptitude conformément à l'article 24. Elle peut exiger des soumissionnaires des justificatifs attestant leur capacité sur les plans financier,
@@ -361,9 +362,11 @@ l'environnement.
 Art. 44 Partage du marché
 L'autorité adjudicatrice peut partager le marché entre plusieurs soumissionnaires. Si cette dernière possibilité n'a pas été prévue dans les documents d'appel d'offres, le
 soumissionnaire peut refuser l'adjudication de sa part du marché.
-Art. 45 Décision d'adjudication
-L'autorité adjudicatrice rend une décision d'adjudication sommairement motivée, notifiée soit par publication, soit par courrier aux soumissionnaires, avec mention des voies de recours.
-L'article 52 s'applique au surplus pour la publication de la décision d'adjudication des marchés soumis aux traités internationaux.
+Art. 45(12) Décision d'adjudication
+1 L'autorité adjudicatrice rend une décision d'adjudication sommairement motivée, notifiée soit par publication sur la plateforme électronique sur les marchés publics gérée par
+l’association simap.ch (www.simap.ch), soit par courrier à chacun des soumissionnaires, avec mention des voies de recours.
+2 Pour les procédures ouvertes et sélectives, si la décision est notifiée par courrier, elle doit également être publiée selon les exigences figurant à l'article 52, alinéa 2.
+3 L'article 52 s'applique au surplus pour la publication de la décision d'adjudication des marchés soumis aux traités internationaux.
 Art. 46 Conclusion du contrat
 Le contrat ne peut être conclu avec l'adjudicataire qu'au terme du délai de recours et, en cas de recours, que si la chambre administrative de la Cour de justice (4) n'a pas accordé au
 recours l'effet suspensif.
@@ -375,8 +378,9 @@ a) l'autorité adjudicatrice a reçu un nombre insuffisant d'offres pour adjuger
 b) les offres ont été concertées;
 c) un abandon ou une modification importante du projet est nécessaire;
 d) toutes les offres dépassent le montant du budget prévu ou octroyé pour le marché.
-2 L'autorité adjudicatrice rend une décision d'interruption sommairement motivée, notifiée soit par publication, soit par courrier aux intéressés, avec mention des voies de recours. Cette
-décision indique, le cas échéant, s'il est prévu de renouveler la procédure.
+2 L'autorité adjudicatrice rend une décision d'interruption sommairement motivée, notifiée soit par publication sur la plateforme électronique sur les marchés publics gérée par
+l’association simap.ch (www.simap.ch), soit par courrier aux intéressés, avec mention des voies de recours. Cette décision indique, le cas échéant, s'il est prévu de renouveler la
+procédure. (12)
 Art. 48 Révocation de l'adjudication
 L'adjudication peut être révoquée, sans indemnisation, pour l'un des motifs énoncés à l'article 42. L'autorité adjudicatrice rend une décision de révocation motivée, notifiée par courrier à
 l'intéressé, avec mention des voies de recours.
@@ -390,20 +394,12 @@ Art. 50 Prestataires admis à soumissionner
 Sont admis à soumissionner les prestataires qui remplissent les conditions des articles 31 à 33 et qui ont leur domicile ou leur siège :
 a) sur le territoire suisse;
 b) dans un Etat signataire d'un traité international sur les marchés publics et accordant la pleine réciprocité aux prestataires genevois exerçant la même activité.
-Art. 51(7) Publication de l'avis d'appel d'offres
-Pour les marchés soumis aux traités internationaux, l'avis d'appel d'offres est publié sur la plate-forme électronique commune à la Suisse (simap.ch). Les données sont publiées
-simultanément dans la Feuille d'avis officielle. Cette publication contient au minimum les indications suivantes :
-a) le nom de l'autorité adjudicatrice;
-b) le type de procédure;
-c) l'objet et l'importance du marché;
-d) l'adresse pour l'obtention des documents et renseignements supplémentaires;
-e) le lieu et l'échéance du délai pour la remise des offres;
-f) la date de la publication dans la Feuille d'avis officielle.
+Art. 51(12)
 Art. 52 Publication des décisions
-1 Si les décisions de l'autorité adjudicatrice sont notifiées par publication, la parution a lieu sur la plate-forme électronique commune à la Suisse (simap.ch). Les données sont publiées
-simultanément dans la Feuille d'avis officielle. (7)
-2 Si la décision d'adjudication a été notifiée par courrier, l'autorité adjudicatrice fait paraître sur la plate-forme électronique commune à la Suisse (simap.ch), 72 jours au plus tard après
-la notification de l'adjudication, un avis d'adjudication indiquant :
+1 Si les décisions de l'autorité adjudicatrice sont notifiées par publication, la parution a lieu sur la plateforme électronique sur les marchés publics gérée par l’association simap.ch
+(www.simap.ch).(12)
+2 Si la décision d'adjudication a été notifiée par courrier, l'autorité adjudicatrice fait paraître sur la plateforme électronique sur les marchés publics gérée par l’association simap.ch
+(www.simap.ch), 72 jours au plus tard après la notification de l'adjudication, un avis d'adjudication indiquant :(12)
 a) le nom et l'adresse de l'autorité adjudicatrice;
 b) le type de procédure;
 c) l'objet et l'importance du marché;
@@ -444,9 +440,9 @@ b) pour constatation inexacte ou incomplète de faits pertinents.
 2 Le grief d'inopportunité ne peut pas être invoqué.
 Art. 58 Effet suspensif
 1 Le recours n'a pas d'effet suspensif, sauf le recours contre une sanction prévue à l'article 2, alinéa 1, lettres c et d, de la loi autorisant le Conseil d'Etat à adhérer à l'accord
-
 intercantonal sur les marchés publics, du 12 juin 1997.
 2 L'effet suspensif peut être accordé par la chambre administrative de la Cour de justice (4) pour autant que le recours paraisse suffisamment fondé et qu'aucun intérêt public ou privé
+
 prépondérant ne s'y oppose.
 
 Titre VI Dispositions finales et transitoires
@@ -522,26 +518,6 @@ Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Commu
 Marchés de
 Autorités adjudicatrices
 
-Marchés
-de
-
-Marchés
-de
-
-fournitures
-
-services
-
-8 700 000 F
-
-350 000 F
-
-350 000 F
-
-(6 000 000 €)
-
-(240 000 €) (240 000 €)
-
 construction
 (valeur totale de
 l'ouvrage)
@@ -577,6 +553,26 @@ et génie civil
 
 services
 
+Marchés
+de
+
+Marchés
+de
+
+fournitures
+
+services
+
+350 000 F
+
+8 700 000 F
+
+350 000 F
+
+(6 000 000 €)
+
+(240 000 €) (240 000 €)
+
 8 700 000 F
 
 700 000 F
@@ -584,8 +580,6 @@ services
 (6 000 000 €)
 
 (480 000 €) (480 000 €)
-
-700 000 F
 
 8 000 000 F
 
@@ -603,23 +597,17 @@ services
 
 (600 000 €) (600 000 €)
 
+700 000 F
+
 640 000 F
 
 960 000 F
 
-Procédure de gré à gré
-
-Procédure sur invitation
-
 jusqu’à
 
 jusqu’à
 
 jusqu’à
-
-jusqu’à
-
-100 000 F
 
 150 000 F 150 000 F
 
@@ -638,6 +626,12 @@ jusqu’à
 250 000 F 250 000 F
 
 500 000 F
+
+Procédure de gré à gré 100 000 F
+
+Procédure sur invitation
+
+jusqu’à
 
 dès
 Procédure ouverte /
@@ -720,7 +714,6 @@ satellite)
 titres ou d'autres instruments financiers, ainsi que des services fournis par des banques centrales
 811, 812, 814
 7.
-
 8.
 9.
 10.
@@ -753,6 +746,7 @@ Services d'enlèvement des ordures et d'élimination des eaux usées; services d
 *à l'exclusion des services d'arbitrage et de conciliation
 
 84
+
 862
 864
 865, 866*
@@ -806,9 +800,11 @@ Entrée en vigueur
 
 17.06.2015
 24.06.2015
+07.12.2016
 
 24.06.2015
 01.07.2015
+01.01.2017
 
 Modifications :
 1. n. : 42/1f
@@ -824,3 +820,5 @@ n.t. : 20/1, 20/3, 35/1
 (42/1f 2°, 59/2)
 10. n.t. : 59
 11. n.t. : 42/1f 3°
+12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2 phr. 1;
+a. : 51
