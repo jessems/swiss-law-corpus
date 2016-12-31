@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG)"
 short: "VKKG"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20160701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Konsumkreditgesetz
 221.214.11
 
 (VKKG)
-vom 6. November 2002 (Stand am 1. Juli 2016)
+vom 6. November 2002 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14, 23 Absatz 3 und 40 Absatz 3 des Bundesgesetzes vom
@@ -25,12 +25,14 @@ verordnet:
 
 1. Abschnitt: Höchstzinssatz
 Art. 12
-1 Der Höchstwert für den Zinssatz nach Artikel 9 Absatz 2 Buchstabe b KKG
+1 Der
 
+Höchstwert für den Zinssatz nach Artikel 9 Absatz 2 Buchstabe b KKG
 (Höchstzinssatz) setzt sich zusammen aus dem von der Nationalbank ermittelten
 Dreimonatslibor und einem Zuschlag von 10 Prozentpunkten; dabei wird der so
 ermittelte Wert gemäss den kaufmännischen Rundungsregeln auf die nächstliegende
 ganze Zahl auf- oder abgerundet. Der Höchstzinssatz beträgt mindestens 10 Prozent.
+
 2 Für Überziehungskredite auf laufendem Konto und Kredit- und Kundenkarten mit
 
 Kreditoption beträgt der Zuschlag auf den Dreimonatslibor 12 Prozentpunkte. Der
@@ -48,7 +50,6 @@ Organisation
 
 tionsstelle) darf Dritte zur Erfüllung ihrer Aufgaben beiziehen, soweit es sich dabei
 um technische Unterstützung, namentlich um die Bereitstellung der nötigen Infrastruktur, handelt.4
-2 Sie bleibt für das Verhalten der beigezogenen Dritten verantwortlich.
 
 AS 2002 3864
 1
@@ -57,8 +58,9 @@ SR 221.214.1
 Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016
 (AS 2016 273).
 3
-Der Höchstzinssatz beträgt bis Ende 2016 10 Prozent und für Überziehungskredite 12
-Prozent (Art. 1 der V des EJPD vom 17. Juni 2016, AS 2016 2083).
+Der Höchstzinssatz beträgt vom 1. Jan. 2017 bis zum 31. Dez. 2017 10 Prozent und für
+Überziehungskredite 12 Prozent (Art. 1 der V des EJPD über den Höchstzinssatz für
+Konsumkredite vom 22. Dez. 2016, AS 2017 477).
 4
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
 (AS 2006 95).
@@ -66,9 +68,12 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
 1
 
 221.214.11
-Art. 3
 
 Ergänzungs- und Ausführungserlasse zum OR
+
+2 Sie bleibt für das Verhalten der beigezogenen Dritten verantwortlich.
+
+Art. 3
 
 Informationssystem über Konsumkredite
 
@@ -203,11 +208,14 @@ Auflösung des Sperrkontos
 
 1 Die Bank gibt das Sperrkonto frei, wenn:
 
+a.
+
 7
 8
 9
 10
 
+die Bewilligungsbehörde bestätigt, dass die Bewilligung seit fünf Jahren abgelaufen ist; und
 SR 412.10
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
 (AS 2006 95).
@@ -219,14 +227,9 @@ Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
 3
 
 221.214.11
+b.
 
 Ergänzungs- und Ausführungserlasse zum OR
-
-a.
-
-die Bewilligungsbehörde bestätigt, dass die Bewilligung seit fünf Jahren abgelaufen ist; und
-
-b.
 
 kein richterlicher Entscheid vorliegt, der der Bank die Freigabe des Sperrkontos verbietet.
 
@@ -272,7 +275,11 @@ Art. 10
 Aufhebung bisherigen Rechts
 
 Die Verordnung vom 23. April 197513 über die Mindestanzahlung und die Höchstdauer beim Abzahlungsvertrag wird aufgehoben.
+Art. 11
 
+Inkrafttreten
+
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2003 in Kraft.
 11
 12
 13
@@ -287,13 +294,8 @@ Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016
 
 Konsumkreditgesetz. V
 
-Art. 11
-
 221.214.11
 
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2003 in Kraft.
 2 Die Artikel 4–9 treten am 1. Januar 2004 in Kraft.
 
 5
@@ -332,11 +334,9 @@ Kreditgeberin, die einen Konsumkredit gewährt bzw. gewährt hat
 K2
 
 Kreditgeberin, die zur Prüfung der Kreditfähigkeit Informationen über
-bestehende Konsumkredite einer Konsumentin oder eines Konsumenten
-abfragt
+bestehende Konsumkredite einer Konsumentin oder eines Konsumenten abfragt
 
-Zugriffsberechtigte
-Personendaten
+Zugriffsberechtigte Personendaten
 
 I.
 
@@ -355,17 +355,17 @@ b
 a
 a
 
-Bei Barkrediten, Teilzahlungsverträgen und ähnlichen
-Finanzierungshilfen
+Bei Barkrediten, Teilzahlungsverträgen
+und ähnlichen Finanzierungshilfen
 
 1. nach Vertragsabschluss:
 – Grunddaten der Konsumentin oder des Konsumenten
-– Kreditart: Barkredit, Teilzahlungsvertrag, ähnliche
-Finanzierungshilfe
+– Kreditart: Barkredit, Teilzahlungsvertrag,
+ähnliche Finanzierungshilfe
 – Vertragsbeginn
 – Anzahl Raten
-– Bruttobetrag des Kredits inklusive vertraglich vereinbarte
-Zinsen und Kosten
+– Bruttobetrag des Kredits inklusive vertraglich
+vereinbarte Zinsen und Kosten
 – Vertragsende (soweit vertraglich vereinbart)
 – Höhe der Tilgungsraten (soweit vertraglich vereinbart)
 
@@ -421,14 +421,16 @@ a
 
 Konsumkreditgesetz. V
 
-Zugriffsberechtigte
-Personendaten
+Zugriffsberechtigte Personendaten
 
 II
 
-IKO
-
-K1
+2. bei Verzug:
+– Grunddaten der Konsumentin oder des Konsumenten
+– Vertragsbeginn
+– Kreditbetrag
+– Verzugsmeldung
+– Datum der Verzugsmeldung
 
 K2
 
@@ -438,11 +440,20 @@ b
 b
 b
 
+b
+b
+b
+b
+b
+
 a
 a
 a
 a
 a
+
+b
+b
 
 b
 b
@@ -527,48 +538,49 @@ b
 
 a
 a
+
+Bei Kredit- und Kundenkartenkonti, die
+mit einer Kreditoption verbunden sind
+
+1. Erstmeldung:
+– Grunddaten der Konsumentin oder des Konsumenten
+– Kreditart: Kartenengagement
+– Vertragsbeginn
+– Datum Meldepflicht für ausstehenden Kreditbetrag
+(Stichtag Saldo)
+– Ausstehender Kreditbetrag (Saldo)
+2. Nachmeldung:
+– Ausstehender Kreditbetrag (Saldo)
+– Datum (Stichtag) Nachmeldung
+IV.
+
+K1
 
 Bei Leasingverträgen
 
 1. nach Vertragsabschluss:
 – Grunddaten der Konsumentin oder des Konsumenten
-b
 – Kreditart: Leasing
-b
 – Vertragsbeginn
-b
 – Anzahl Raten
-b
 – Höhe der Leasingverpflichtung (berechnet auf die
-b
 vereinbarte Vertragsdauer, ohne Restwert)
 – Vertragsende
-b
-– Höhe der monatlichen Leasingraten (ohne allfällige bei Ver- b
-tragsabschluss geleistete Beträge)
-2. bei Verzug:
-– Grunddaten der Konsumentin oder des Konsumenten
-– Vertragsbeginn
-– Kreditbetrag
-– Verzugsmeldung
-– Datum der Verzugsmeldung
-III. Bei Kredit- und Kundenkartenkonti, die mit einer
-Kreditoption verbunden sind
-1. Erstmeldung:
-– Grunddaten der Konsumentin oder des Konsumenten
-– Kreditart: Kartenengagement
-– Vertragsbeginn
-– Datum Meldepflicht für ausstehenden Kreditbetrag (Stichtag Saldo)
-– Ausstehender Kreditbetrag (Saldo)
-2. Nachmeldung:
-– Ausstehender Kreditbetrag (Saldo)
-– Datum (Stichtag) Nachmeldung
-IV. Bei Überziehungskrediten auf laufendem Konto
+– Höhe der monatlichen Leasingraten (ohne allfällige
+bei Vertragsabschluss geleistete Beträge)
+
+III.
+
+IKO
+
+Bei Überziehungskrediten auf laufendem Konto
+
 1. Erstmeldung:
 – Grunddaten der Konsumentin oder des Konsumenten
 – Kreditart: Überziehungskredit
 – Referenzdatum des Kredits
-– Datum Meldepflicht für ausstehenden Kreditbetrag (Stichtag Saldo)
+– Datum Meldepflicht für ausstehenden Kreditbetrag
+(Stichtag Saldo)
 – Ausstehender Kreditbetrag (Saldo)
 2. Nachmeldung:
 – Ausstehender Kreditbetrag (Saldo)

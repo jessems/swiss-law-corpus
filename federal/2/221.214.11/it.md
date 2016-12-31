@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordinanza del 6 novembre 2002 concernente la legge sul credito al consumo (OLCC)"
 short: "OLCC"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20160701-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul credito al consumo
 221.214.11
 
 (OLCC)
-del 6 novembre (Stato 1° luglio 2016)
+del 6 novembre (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14, 23 capoverso 3 e 40 capoverso 3 della legge federale del
@@ -50,7 +50,6 @@ Organizzazione
 capoverso 1 LCC (Centrale d’informazione) può avvalersi di terzi per adempiere i
 propri compiti, purché si tratti di un’assistenza di natura tecnica, in particolare
 dell’approntamento delle infrastrutture necessarie.4
-2 Essa è responsabile del comportamento dei terzi di cui si è avvalsa.
 
 RU 2002 3864
 1
@@ -59,8 +58,9 @@ RS 221.214.1
 Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016
 (RU 2016 273).
 3
-Il tasso d’interesse massimo ammonta alla fine del 2016 al 10 per cento e 12 per cento per
-i crediti sotto forma di anticipo (art. 1 dell’O del DFGP del 17 giu. 2016, RU 2016 2083).
+Il tasso d’interesse massimo ammonta dal 1° gen. 2017 al 31 dic. 2017 al 10 per cento e
+12 per cento per i crediti sotto forma di anticipo (art. 1 dell’O del DFGP sul tasso
+d’interesse massimo per i crediti al consumo del 22 dic. 2016, RU 2017 477).
 4
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
 (RU 2006 95).
@@ -68,9 +68,12 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 200
 1
 
 221.214.11
-Art. 3
 
 Disposizioni di complemento e di applicazione del CO
+
+2 Essa è responsabile del comportamento dei terzi di cui si è avvalsa.
+
+Art. 3
 
 Sistema d’informazione sui crediti al consumo
 
@@ -118,23 +121,25 @@ almeno 250 000 franchi.
 2 Se il richiedente è una persona fisica, il suo patrimonio netto sostituisce il capitale
 
 proprio.
+Art. 66
+
+Requisiti professionali
+
+1 Chi intende esercitare l’attività di creditore deve disporre:
 
 5
+6
 
 2
 
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
 (RU 2006 95).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
 
 L sul credito al consumo. O
 
-Art. 66
-
 221.214.11
-
-Requisiti professionali
-
-1 Chi intende esercitare l’attività di creditore deve disporre:
 
 a.
 
@@ -190,11 +195,6 @@ b.
 2 Nella stessa misura deve impegnarsi anche il fideiussore o il garante.
 3 L’importo depositato sul conto bancario bloccato deve ammontare a:
 
-6
-7
-8
-9
-
 a.
 
 500 000 franchi per la concessione di credito al consumo;
@@ -203,23 +203,28 @@ b.
 
 10 000 franchi per la mediazione di crediti al consumo.
 
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
-(RU 2006 95).
+Art. 7b10
+
+Chiusura del conto bloccato
+
+1 La banca concede l’accesso al conto bloccato soltanto se:
+
+7
+8
+9
+10
+
 RS 412.10
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
 (RU 2006 95).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
 Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
 
 3
 
 221.214.11
-Art. 7b10
 
 Disposizioni di complemento e di applicazione del CO
-
-Chiusura del conto bloccato
-
-1 La banca concede l’accesso al conto bloccato soltanto se:
 
 a.
 
@@ -271,37 +276,33 @@ Disposizione transitoria
 
 In caso di modifica del tasso d’interesse massimo, per i contratti stipulati prima
 dell’entrata in vigore della modifica vale il tasso d’interesse massimo precedente.
-
-10
-11
-12
-
-4
-
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
-Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016 (RU 2016 273).
-
-L sul credito al consumo. O
-
 Art. 10
-
-221.214.11
 
 Diritto previgente: abrogazione
 
 L’ordinanza del 23 aprile 197513 concernente il pagamento iniziale e la durata del
 contratto nella vendita a pagamento rateale è abrogata.
+
+11
+12
+13
+
+4
+
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° lug. 2016 (RU 2016 273).
+[RU 1975 711]
+
+L sul credito al consumo. O
+
 Art. 11
+
+221.214.11
 
 Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2003.
 2 Gli articoli 4–9 entrano in vigore il 1° gennaio 2004.
-
-13
-
-[RU 1975 711]
 
 5
 
@@ -328,9 +329,19 @@ b:
 
 trattare (consultare, introdurre, correggere, cancellare)
 
-IKO Centrale d’informazione per il credito al consumo
-C1 Creditore che concede o ha concesso un credito
-C2 Creditore che chiede informazioni su crediti al consumo contratti da un consumatore, per esaminare la capacità creditizia
+IKO
+
+Centrale d’informazione per il credito al consumo
+
+C1
+
+Creditore che concede o ha concesso un credito
+
+C2
+
+Creditore che chiede informazioni su crediti al consumo contratti da un
+consumatore, per esaminare la capacità creditizia
+
 Persone autorizzate ad accedere
 Dati personali
 
