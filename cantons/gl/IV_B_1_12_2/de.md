@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2015-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/12/2/versions/1759/show_as_json"
+version: "2017-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/12/2/versions/2051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7212"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/1/12/2
 
 Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
-Vom 18.02.1993 (Stand 01.05.2015)
+Vom 18.02.1993 (Stand 01.01.2017)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 
@@ -21,7 +21,7 @@ Vom 18.02.1993 (Stand 01.05.2015)
 
 <sup>1</sup> Die Vereinbarung regelt die Anerkennung kantonaler Ausbildungsabschlüsse, die Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie eines Registers über Gesundheitsfachpersonen. \*
 
-<sup>2</sup> Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung ausländischer Ausbildungsabschlüsse. \*
+<sup>2</sup> Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung ausländischer Ausbildungsabschlüsse sowie die Umsetzung der Meldepflicht von Dienstleistungserbringerinnen und -erbringern. \*
 
 <sup>3</sup> Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsausübung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte Schweiz sicherzustellen.
 
@@ -67,7 +67,8 @@ Vom 18.02.1993 (Stand 01.05.2015)
 
 - a. die Voraussetzungen der Anerkennung (Art. 7);
 - b. das Anerkennungsverfahren;
-- c. die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
+- c. \* die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse und
+- d. \* das Verfahren betreffend die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern.
 
 <sup>2</sup> Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Artikel 5 Absatz 3 obliegt ihr die Genehmigung des Anerkennungsreglements.
 
@@ -109,7 +110,7 @@ Vom 18.02.1993 (Stand 01.05.2015)
 
 <sup>1</sup> Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage hin das Bundesgericht gemäss Artikel 120 des Bundesgerichtsgesetzes.
 
-<sup>2</sup> Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die Vorschriften des Verwaltungsgerichtsgesetzes des Bundes finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können gemäss Artikel 82 des Bundesgerichtsgesetzes beim Bundesgericht mit Beschwerde angefochten werden.
+<sup>2</sup> Gegen Entscheide der Anerkennungsbehörden sowie gegen Entscheide betreffend die Gebühren gemäss Artikel 12b Absatz 8 kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die Vorschriften des Verwaltungsgerichtsgesetzes finden sinngemäss Anwendung. Entscheide der Rekurskommission können von den Anerkennungsbehörden wie auch von den betroffenen Privaten gestützt auf die Artikel 82ff des Bundesgerichtsgesetzes beim Bundesgericht mit Beschwerde angefochten werden. \*
 
 <sup>3</sup> Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement.
 
@@ -117,13 +118,22 @@ Vom 18.02.1993 (Stand 01.05.2015)
 
 <sup>1</sup> Wer einen im Sinne von Artikel 8 Absatz 4 geschützten Titel führt, ohne über einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
 
-###### Art. 12 \* Kosten
+###### Art. 12 \* Kosten und Gebühren \*
 
-<sup>1</sup> Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt der Absätze 2 und 3 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen.
+<sup>1</sup> Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt von Absätzen 2, 3 und 4 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen. \*
 
-<sup>2</sup> Für Entscheide und Beschwerdeentscheide betreffend die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms oder die Anerkennung ausländischer Berufsdiplome können Entscheidgebühren in der Höhe von mindestens 100 bis höchstens 2000 Franken erhoben werden. Die Entscheidgebühr bemisst sich nach dem Zeit- und Arbeitsaufwand für die Bearbeitung des Anerkennungsgesuchs.
+<sup>2</sup> Für das Ausstellen von Bescheinigungen über die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms und von Bescheinigungen im Zusammenhang mit der Meldepflicht der Dienstleistungserbringerinnen und -erbringer sowie für die Erfassung der gemäss Artikel 12b Absatz 5 notwendigen Daten und für die Erteilung von Auskünften aus dem Register der Gesundheitsfachpersonen gemäss Artikel 12b Absatz 8 können Gebühren in der Höhe von mindestens 100 Franken bis höchstens 1000 Franken erhoben werden. \*
 
-<sup>3</sup> Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement fest.
+<sup>3</sup> Für Entscheide und Beschwerdeentscheide betreffend \*
+
+- a. \* die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms,
+- b. \* die Anerkennung ausländischer Ausbildungsabschlüsse,
+- c. \* die Meldepflicht für Dienstleistungserbringerinnen und -erbringer und
+- d. \* die Nachprüfung der beruflichen Qualifikationen der Dienstleistungserbringerinnen und -erbringer
+
+können Gebühren in der Höhe von mindestens 100 Franken bis höchstens 3000 Franken erhoben werden.
+
+<sup>4</sup> Der Vorstand der jeweiligen Konferenz legt die einzelnen Gebühren in einem Gebührenreglement fest. Sie bemisst sich nach dem jeweiligen Zeit- und Arbeitsaufwand sowie nach dem öffentlichen Interesse an der jeweiligen Tätigkeit. \*
 
 ###### Art. 12a \* Liste über Lehrpersonen ohne Unterrichtsberechtigung
 
@@ -141,25 +151,27 @@ Vom 18.02.1993 (Stand 01.05.2015)
 
 ###### Art. 12b \* Register über Gesundheitsfachpersonen
 
-<sup>1</sup> Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an Dritte delegieren.
+<sup>1</sup> Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen, im Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie die Inhaberinnen und Inhaber entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD gemeldet haben und über den Abschluss in einem Beruf gemäss Anhang verfügen. \*
 
-<sup>2</sup> Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten Stand an.
+<sup>2</sup> Die GDK kann die Führung des Registers an Dritte delegieren. \*
 
-<sup>3</sup> Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung sowie zu statistischen Zwecken.
+<sup>3</sup> Der Vorstand der GDK passt den Anhang jeweils dem neuesten Stand an. \*
 
-<sup>4</sup> Das Register enthält die Personendaten (Name, Mädchenname, Geburtsdatum und Geburtsort, Nationalität) der Diplominhaberinnen und -inhaber. Es enthält ausserdem die Diplomart, das Datum und den Ort der Diplomausstellung sowie Angaben zu allfälligen von den zuständigen Behörden erteilten Berufsausübungsbewilligungen einschliesslich deren Erlöschen. Entzug, Verweigerung und Änderungen der Bewilligungen sowie andere rechtskräftige aufsichtsrechtliche Massnahmen werden unter Nennung der verfügenden Behörde und Angabe des Verfügungsdatums im Register eingetragen.
+<sup>4</sup> Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung sowie zu statistischen Zwecken. Es dient ausserdem der Vereinfachung der für die Erteilung der Berufsausübungsbewilligungen notwendigen Abläufe. \*
 
-<sup>5</sup> Die für die Diplomerteilung zuständigen und die in den Kantonen mit der Aufsicht über die Berufe des Gesundheitswesens betrauten Stellen sorgen für die unverzügliche Übermittlung der Daten.
+<sup>5</sup> Das Register enthält die Daten, die zur Erreichung des Zwecks nach Absatz 4 benötigt werden. Dazu gehören auch die in Absatz 7 Satz 2 genannten besonders schützenswerte Personendaten. Im Register wird ebenfalls die Versichertennummer gemäss Artikel 50e Absatz 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie der Aktualisierung der Personendaten systematisch verwendet. Der Vorstand der GDK erlässt nähere Bestimmungen. \*
 
-<sup>6</sup> Bei Nachweis eines berechtigten Interesses werden auf schriftliche Anfrage Auskünfte über konkrete Einträge gemäss Absatz 4 Sätze 1 und 2, insbesondere an kantonale und ausländische Behörden, Krankenversicherer und Arbeitgeber erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche Massnahmen werden nur den für die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden erteilt.
+<sup>6</sup> Die für die Erteilung von inländischen und die für die Anerkennung von ausländischen Ausbildungsabschlüssen zuständigen Stellen teilen der registerführenden Stelle unverzüglich jeden erteilten bzw. anerkannten Ausbildungsabschluss mit. Die zuständigen kantonalen Behörden teilen der registerführenden Stelle unverzüglich die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur Berufsausübung, namentlich jede Einschränkung der Berufsausübung, jede andere aufsichtsrechtliche Massnahme sowie die Personen mit, die sich nach dem BGMD gemeldet haben und ihre Tätigkeit ausüben dürfen. Die in Absatz 1 genannten Personen liefern der registerführenden Stelle alle im Sinne des Absatzes 5 erforderlichen Daten, soweit sie über diese verfügen und nicht andere Stellen zur Datenlieferung verpflichtet sind. \*
 
-<sup>7</sup> Für die Erteilung von Auskünften an Private und ausserkantonale Stellen wird eine Kanzleigebühr erhoben.
+<sup>7</sup> Die im Register enthaltenen Daten werden durch ein Abrufverfahren bekannt gegeben. Gründe für den Entzug beziehungsweise die Verweigerung der Berufsausübungsbewilligungen sowie Daten zu aufgehobenen Einschränkungen und zu anderen aufsichtsrechtlichen Massnahmen stehen nur den für die Erteilung von Berufsausübungsbewilligungen sowie den für die Aufsicht zuständigen Behörden zur Verfügung. Die Versichertennummer steht nur der registerführenden Stelle sowie den für die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden zur Verfügung. Alle anderen Daten sind öffentlich zugänglich. \*
 
-<sup>8</sup> Alle Eintragungen zu einer Person werden mit Vollendung des 70. Lebensjahres oder wenn eine Behörde deren Ableben meldet aus dem Register entfernt. Verwarnungen, Verweise und Bussen werden fünf Jahre nach deren Anordnung, der Eintrag von Einschränkungen der Berufsausübung fünf Jahre nach deren Aufhebung im Register mit dem Vermerk «gelöscht» versehen. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach dessen Aufhebung der Vermerk «gelöscht» angebracht.
+<sup>8</sup> Für die Erfassung der nach Absatz 5 notwendigen Daten werden bei den in Absatz 1 genannten Personen, für die Erteilung von Auskünften an Private und ausserkantonale Stellen von den Auskunftsersuchenden Gebühren gemäss Artikel 12 erhoben. \*
 
-<sup>9</sup> Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet.
+<sup>9</sup> Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung, der Eintrag von Einschränkungen der Bewilligung fünf Jahre nach deren Aufhebung entfernt. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach seiner Aufhebung im Register der Vermerk „gelöscht“ angebracht. \*
 
-<sup>10</sup> Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
+<sup>10</sup> Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet \*
+
+<sup>11</sup> Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung. \*
 
 ###### Art. 13 Beitritt, Kündigung
 
@@ -233,6 +245,30 @@ SBE V/7 408
 | 19.05.2005 | 01.01.2008 | Art. 12 | totalrevidiert | SBE X/4 232 |
 | 19.05.2005 | 01.01.2008 | Art. 12a | eingefügt | SBE X/4 232 |
 | 19.05.2005 | 01.01.2008 | Art. 12b | eingefügt | SBE X/4 232 |
+| 05.03.2014 | 01.01.2017 | Art. 1 Abs. 2 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 6 Abs. 1, c. | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 6 Abs. 1, d. | eingefügt | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 10 Abs. 2 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 | Sachüberschrift geänd. | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 Abs. 1 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 Abs. 2 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 Abs. 3 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 Abs. 3, a. | eingefügt | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 Abs. 3, b. | eingefügt | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 Abs. 3, c. | eingefügt | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 Abs. 3, d. | eingefügt | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12 Abs. 4 | eingefügt | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 1 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 2 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 3 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 4 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 5 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 6 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 7 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 8 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 9 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 10 | geändert | SBE 2018 33 |
+| 05.03.2014 | 01.01.2017 | Art. 12b Abs. 11 | eingefügt | SBE 2018 33 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -241,6 +277,7 @@ SBE V/7 408
 | Erlass | 18.02.1993 | 01.01.1995 | Erstfassung | SBE V/7 408 |
 | Art. 1 Abs. 1 | 19.05.2005 | 01.01.2008 | geändert | SBE X/4 232 |
 | Art. 1 Abs. 2 | 19.05.2005 | 01.01.2008 | geändert | SBE X/4 232 |
+| Art. 1 Abs. 2 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
 | Art. 1 Abs. 4 | 19.05.2005 | 01.01.2008 | eingefügt | SBE X/4 232 |
 | Art. 2 Abs. 2 | 19.05.2005 | 01.01.2008 | aufgehoben | SBE X/4 232 |
 | Art. 3 Abs. 2 | 19.05.2005 | 01.01.2008 | geändert | SBE X/4 232 |
@@ -248,10 +285,33 @@ SBE V/7 408
 | Art. 4 | 19.05.2005 | 01.01.2008 | totalrevidiert | SBE X/4 232 |
 | Art. 5 Abs. 2 | 19.05.2005 | 01.01.2008 | geändert | SBE X/4 232 |
 | Art. 5 Abs. 3 | 19.05.2005 | 01.01.2008 | geändert | SBE X/4 232 |
+| Art. 6 Abs. 1, c. | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 6 Abs. 1, d. | 05.03.2014 | 01.01.2017 | eingefügt | SBE 2018 33 |
 | Art. 10 | 19.05.2005 | 01.01.2008 | totalrevidiert | SBE X/4 232 |
+| Art. 10 Abs. 2 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
 | Art. 12 | 19.05.2005 | 01.01.2008 | totalrevidiert | SBE X/4 232 |
+| Art. 12 | 05.03.2014 | 01.01.2017 | Sachüberschrift geänd. | SBE 2018 33 |
+| Art. 12 Abs. 1 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12 Abs. 2 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12 Abs. 3 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12 Abs. 3, a. | 05.03.2014 | 01.01.2017 | eingefügt | SBE 2018 33 |
+| Art. 12 Abs. 3, b. | 05.03.2014 | 01.01.2017 | eingefügt | SBE 2018 33 |
+| Art. 12 Abs. 3, c. | 05.03.2014 | 01.01.2017 | eingefügt | SBE 2018 33 |
+| Art. 12 Abs. 3, d. | 05.03.2014 | 01.01.2017 | eingefügt | SBE 2018 33 |
+| Art. 12 Abs. 4 | 05.03.2014 | 01.01.2017 | eingefügt | SBE 2018 33 |
 | Art. 12a | 19.05.2005 | 01.01.2008 | eingefügt | SBE X/4 232 |
 | Art. 12b | 19.05.2005 | 01.01.2008 | eingefügt | SBE X/4 232 |
+| Art. 12b Abs. 1 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 2 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 3 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 4 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 5 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 6 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 7 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 8 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 9 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 10 | 05.03.2014 | 01.01.2017 | geändert | SBE 2018 33 |
+| Art. 12b Abs. 11 | 05.03.2014 | 01.01.2017 | eingefügt | SBE 2018 33 |
 | Art. A1-1 Abs. 1 | 19.05.2005 | 01.01.2013 | aufgehoben | SBE 2013 47 |
 | Art. A1-1a | 19.05.2005 | 01.01.2013 | eingefügt | SBE 2013 47 |
 | Art. A1-1a Abs. 1, c. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
