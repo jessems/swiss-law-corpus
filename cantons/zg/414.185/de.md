@@ -3,231 +3,408 @@ jurisdiction: "ZG"
 number: "414.185"
 title: "Reglement über die Brückenangebote"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.185/versions/1013/show_as_json"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/116599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21265"
-format: "lexwork"
+format: "pdf"
 ---
+
+Kanton Zug
 
 414.185
 
-Reglement<br>über die Brückenangebote
-
-Vom 13. Juli 2012 (Stand 1. August 2012)
+Reglement
+über die Brückenangebote
+Vom 15. März 2017 (Stand 1. Januar 2017)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
-
-gestützt auf §§ 2 Bst. d, 28 und 29 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^1] und § 6 Bst. zp der Delegationsverordnung vom 23. November 1999[^2],
-
+gestützt auf Art. 12 des Bundesgesetzes über die Berufsbildung vom 13.
+Dezember 20021), Art. 7 der Verordnung über die Berufsbildung vom 19.
+November 20032), § 3a des Einführungsgesetzes zu den Bundesgesetzen
+über die Berufsbildung und die Fachhochschulen vom 30. August 20013)
+und § 6 Abs. 1 Bst. c der Delegationsverordnung vom 23. November 19994),
 verfügt:
 
-# 1. Allgemeines
+1. Allgemeines
+§ 1
+Angebote
+1
+Das Amt für Brückenangebote führt ein Schulisches Brückenangebot (S­
+B­A), ein Kombiniertes Brückenangebot (K­B­A) und ein Integrations­
+Brückenangebot (I­B­A).
+§ 2
+Auftrag
+1
+Brückenangebote bereiten Jugendliche nach der obligatorischen Schulzeit
+auf die berufliche Grundbildung oder eine allgemeinbildende Schule vor.
+Sie fördern die Lernenden in ihren Fach­, Methoden­, Selbst­ und Sozial­
+kompetenzen und unterstützen die gesellschaftliche Integration.
+2
+Eine Angebotserweiterung für Erwachsene zur Förderung der Arbeits­
+marktfähigkeit kann durch die Volkswirtschaftsdirektion in Auftrag gege­
+ben werden.
+1)
+2)
+3)
+4)
+
+SR 412.10
+SR 412.101
+BGS 413.11
+BGS 153.3
+
+GS 2017/016
+
+1
+
+414.185
+§ 3
+Dauer
+1
+Die Brückenangebote dauern in der Regel ein Jahr. Sie sind Vollzeitange­
+bote.
+2
+Vor dem Brückenjahr bietet das I­B­A für Lernende ohne Deutschkennt­
+nisse ein Einstiegsjahr an.
+§ 4
+Umsetzung
+1
+Mit Angebots­ und Qualitätsentwicklung sorgen die Brückenangebote da­
+für, dass sie entwicklungsfähig bleiben und gesellschaftliche Veränderun­
+gen und Bedürfnisse berücksichtigen können.
+2
+Die Angebote bieten bei Bedarf zur erfolgreichen Integration in die
+Arbeitswelt oder in allgemeinbildende Schulen ein Übergangscoaching an.
+§ 5
+Lehrplan
+1
+Die Lerninhalte richten sich nach dem Rahmenlehrplan Brückenangebote
+Zentralschweiz.
+2
+Der Lehrplan ist so ausgestaltet, dass er der Heterogenität der Lernenden
+gerecht wird.
+§ 6
+Finanzierung
+1
+Die Grundleistungen sind für die Lernenden unentgeltlich.
+2
+Lernende mit Wohnsitz in einem anderen Kanton können aufgenommen
+werden, sofern sie für den Beitrag aufkommen, der von der interkantonalen
+Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen
+Grundbildung (Berufsfachschulvereinbarung, BFSV) festgelegt wird.
+3
+Für Lernende des I­B­A auf der Sekundarstufe I leisten die Gemeinden
+einen vom Regierungsrat festzusetzenden Beitrag.
+
+2. Aufnahme in die Brückenangebote
+§ 7
+Anmeldung
+1
+Die Anmeldeunterlagen für das S­B­A und das K­B­A sind dem Amt für
+Brückenangebote spätestens acht Tage vor Beginn der Frühlingsferien voll­
+ständig ausgefüllt einzureichen.
+2
+Anmeldungen für das I­B­A können jederzeit erfolgen. Sie sind an das
+Amt für Brückenangebote zu richten.
+
+2
+
+414.185
+§ 8
+Bewerbungsgespräch
+1
+Die Brückenangebote führen mit den Kandidatinnen bzw. Kandidaten ein
+Bewerbungsgespräch durch. Dabei werden die Leistungsbereitschaft und
+die Motivation der Kandidatinnen und Kandidaten geprüft.
+§ 9
+Aufnahme in das S­B­A und in das K­B­A
+1
+Das zuständige Mitglied der Angebotsleitung entscheidet über die Aufnah­
+me gemäss den in § 11 aufgeführten Kriterien. Basis für den Entscheid bil­
+den das Anmeldedossier und das Bewerbungsgespräch.
+2
+Ein Eintritt während des Jahrs ist in Ausnahmefällen möglich. Der Auf­
+nahmeentscheid wird nach einer Probezeit von in der Regel zwei Monaten
+gefällt.
+§ 10
+Aufnahme in das I­B­A
+1
+Lernende der Sekundarstufe II können bis Ende März des laufenden Ange­
+botsjahres aufgenommen werden. Nach Ablauf einer zweimonatigen Probe­
+zeit entscheidet das zuständige Mitglied der Angebotsleitung über die defi­
+nitive Aufnahme gemäss den in § 11 genannten Kriterien.
+2
+Jugendliche der Sekundarstufe I können auf Antrag der betreffenden
+Gemeinde aufgenommen werden, sofern es die Platzverhältnisse zulassen.
+Der Eintritt kann jederzeit erfolgen.
+3
+Jugendliche aus dem Asyl­ und Flüchtlingsbereich auf der Sekundarstufe I
+werden, nachdem die Gemeinde die Zuteilungsabklärung vorgenommen
+hat, auf deren Antrag ohne Erfüllen von Kriterien aufgenommen. Der Ein­
+tritt kann jederzeit erfolgen.
+§ 11
 
-###### § 1 Angebote
+Aufnahmekriterien
 
-<sup>1</sup> Das Amt für Brückenangebote führt ein Schulisches Brückenangebot (S-B-A), ein Kombiniertes Brückenangebot (K-B-A) und ein Integrations-Brückenangebot (I-B-A).
+1
 
-###### § 2 Auftrag
+Kriterien
 
-<sup>1</sup> Brückenangebote bereiten Jugendliche nach der obligatorischen Schulzeit auf die berufliche Grundbildung oder eine allgemeinbildende Schule vor. Sie fördern die Lernenden in ihren Fach-, Methoden-, Selbst- und Sozialkompetenzen und unterstützen die gesellschaftliche Integration.
+S­B­A K­B­A I­B­A
 
-<sup>2</sup> Jugendliche auf der Sekundarstufe I können auf Antrag der Gemeinden das I-B-A besuchen.
+3. Klasse der Sekundarstufe I resp. I­B­A abgeschlossen
 
-###### § 3 Dauer
-
-<sup>1</sup> Die Brückenangebote dauern in der Regel ein Jahr.
-
-<sup>2</sup> Das S-B-A und das I-B-A sind Vollzeitangebote; Lernende des K-B-A besuchen das Angebot und arbeiten in einem Betrieb.
-
-<sup>3</sup> Vor dem Brückenjahr bietet das I-B-A für Lernende ohne Deutschkenntnisse ein Grundjahr an.
-
-###### § 4 Umsetzung
-
-<sup>1</sup> Mit Angebots- und Qualitätsentwicklung sorgen die Brückenangebote dafür, dass sie lernfähig bleiben und gesellschaftliche Veränderungen und Bedürfnisse flexibel umsetzen.
-
-<sup>2</sup> Das K-B-A und das I-B-A bieten zur erfolgreichen Integration in die Arbeitswelt oder in allgemeinbildende Schulen ein Übergangscoaching an.
-
-###### § 5 Lehrplan
-
-<sup>1</sup> Die Lerninhalte richten sich nach dem Rahmenlehrplan Brückenangebote Zentralschweiz.
-
-<sup>2</sup> Der Lehrplan ist so auszugestalten, dass er der Heterogenität der Lernenden gerecht wird.
-
-###### § 6 Finanzierung
-
-<sup>1</sup> Die Grundleistungen sind für die Lernenden unentgeltlich.
-
-<sup>2</sup> Lernende mit Wohnsitz in einem anderen Kanton können aufgenommen werden, sofern sie für den Beitrag aufkommen, der von der interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) festgelegt wird.
-
-<sup>3</sup> Für Lernende des I-B-A auf der Sekundarstufe I leisten die Gemeinden einen vom Regierungsrat festzusetzenden Beitrag.
-
-# 2. Aufnahme in die Brückenangebote
-
-###### § 7 Anmeldung
-
-<sup>1</sup> Die Anmeldeunterlagen für das S-B-A und das K-B-A sind dem Amt für Brückenangebote spätestens acht Tage vor Beginn der Frühlingsferien vollständig ausgefüllt einzureichen.
-
-<sup>2</sup> Anmeldungen für das I-B-A können jederzeit erfolgen.
-
-###### § 8 Aufnahmegespräch
-
-<sup>1</sup> Die Brückenangebote führen mit den Kandidatinnen bzw. Kandidaten ein Aufnahmegespräch durch. Dabei werden die Leistungsbereitschaft und die Motivation der Kandidatinnen und Kandidaten geprüft.
-
-###### § 9 Aufnahme in das S-B-A und in das K-B-A
-
-<sup>1</sup> Die jeweilige Leiterin bzw. der jeweilige Leiter entscheidet über die Aufnahme gemäss den in § 11 aufgeführten Kriterien. Basis für den Entscheid bilden das Anmeldedossier und das Aufnahmegespräch.
-
-<sup>2</sup> Ein Eintritt während des Jahres ist in Ausnahmefällen möglich. Den Aufnahmeentscheid fällt die jeweilige Leiterin bzw. der jeweilige Leiter nach einer Probezeit von in der Regel zwei Monaten.
-
-###### § 10 Aufnahme in das I-B-A
-
-<sup>1</sup> Lernende der Sekundarstufe II können bis Ende März des laufenden Angebotsjahres aufgenommen werden. Nach Ablauf einer zweimonatigen Probezeit entscheidet die Leiterin bzw. der Leiter des I-B-A über die definitive Aufnahme gemäss den in § 11 genannten Kriterien.
-
-<sup>2</sup> Lernende der Sekundarstufe I können jederzeit aufgenommen werden.
-
-###### § 11 Aufnahmekriterien
-
-<sup>1</sup>
-
-| Kriterien | SBA | KBA | IBA |
-|---|---|---|---|
-| 3. Klasse der Sekundarstufe I abgeschlossen | • | • |  |
-| 21. Altersjahr beim Eintritt noch nicht vollendet | • | • | • |
-| Fähigkeit, Unterrichtssprache Deutsch folgen zu können (Sprach-Referenzniveau B1[^3] | • | • |  |
-| Leistungsbereitschaft | • | • | • |
-| Schulmotivation | • |  | • |
-| Motivation zur Arbeit in Betrieben und in der Schule |  | • |  |
-| Bereitschaft, sich zu integrieren (Beruf, Schule, Gesellschaft) |  |  | • |
-
-# 3. Lernende
-
-###### § 12 Rechte und Pflichten
-
-<sup>1</sup> Die Rechte und Pflichten der Lernenden werden in einem Lernvertrag geregelt.
-
-<sup>2</sup> Die Lernenden nehmen die Verantwortung für ihr Lernen wahr, sind bestrebt, ihre individuellen Ziele zu erreichen und setzen sich mit sich und der unmittelbaren Zukunft (Berufswahlprozess) auseinander.
-
-<sup>3</sup> Sie haben Anspruch auf eine individuelle Beratung, die den Lern- und Berufswahlprozess fördert.
-
-###### § 13 Zeugnis
-
-<sup>1</sup> Die Lernenden erhalten in der Regel jeweils am Ende des Trimesters ein Zeugnis.
-
-<sup>2</sup> Das Zeugnis bestätigt die Absolvierung des Brückenangebots, führt die Absenzen auf und gibt Auskunft über die Leistungen in Fach- und Methodenkompetenzen.
-
-# 4. Disziplinarordnung
-
-###### § 14 Verstösse
-
-<sup>1</sup> Als Verstösse, die nach den Richtlinien dieser Disziplinarordnung zu behandeln sind, gelten insbesondere:
-
-- a) Nichteinhalten des Lern- bzw. Praktikumsvertrages und der dazugehörenden Reglemente;
-- b) ungenügende Bereitschaft, an den individuellen Zielen zu arbeiten;
-- c) fehlende Leistungsbereitschaft;
-- d) fehlende Achtung gegenüber allen am Brückenangebot tätigen Personen, insbesondere Mobbing, jegliche Form von Gewalt, Verunglimpfung von Personen und Organen der Schule;
-- e) Verstösse gegen die Bestimmungen über das Absenzenwesen;
-- f) Verstösse gegen die Hausordnung, Eindringen in unerlaubte Datenbereiche;
-- g) Verstösse gegen Vereinbarungen und Bestimmungen, welche Angebotsanlässe betreffen, die ausserhalb des regulären Betriebs stattfinden (Schulverlegungen, auswärtige Projekttage usw.);
-- h) Konsum von illegalen Suchtmitteln und Alkohol;
-- i) vorsätzliche Sachbeschädigung, Diebstahl;
-- k) Verwendung der Infrastruktur der Brückenangebote zur Aufbewahrung und Verbreitung von Material und Daten, die den Regeln der Angebote zuwiderlaufen, insbesondere Druckerzeugnisse, Filme und Daten mit Gewalt verherrlichendem, rassistischem oder pornografischem Inhalt.
-
-###### § 15 Leichte Fälle von Verstössen
-
-<sup>1</sup> Bei leichten Fällen steht allen Lernbegleiterinnen und Lernbegleitern in eigener Verantwortung folgende Massnahme zu: Mündliche Verwarnung mit Meldung ans Kollegium (Teamkonferenz); sie wird schriftlich festgehalten.
-
-<sup>2</sup> Bei einer Wiederholung von leichten Fällen steht Coaches und Lernberaterinnen/Lernberatern folgende Massnahme zu: Schriftlicher Verweis mit Meldung ans Kollegium (Teamkonferenz), an Erziehungsberechtigte und Angebotsleitung.
-
-###### § 16 Schwere Fälle von Verstössen
-
-<sup>1</sup> Stellt ein Coach bzw. eine Lernberaterin/ein Lernberater einen schweren Fall oder eine weitere Wiederholung von leichten Fällen nach erfolgtem schriftlichem Verweis fest, so hat sie bzw. er dies der Leiterin/dem Leiter des Angebots zu melden. Der Leiterin/dem Leiter des Angebots stehen unter gleichzeitiger Mitteilung an die Erziehungsberechtigten folgende Massnahmen zu:
-
-- a) Androhung der Wegweisung vom Angebot (Ultimatum) mit einer Bewährungsfrist bis zum Ende des Schuljahres;
-- b) Wegweisung vom Angebot.
-
-<sup>2</sup> Ordnet die Leiterin/der Leiter des Angebots eine Massnahme nach Abs. 1 an, ist vorgängig die betroffene Lernende bzw. der betroffene Lernende anzuhören. Dabei ist ein Protokoll zu erstellen, das von allen Beteiligten zu unterzeichnen ist. Zudem wird beim Coach bzw. bei der Lernberaterin/beim Lernberater ein Bericht über das bisherige Verhalten der Lernenden bzw. des Lernenden sowie über allfällige weitere Umstände, die zur Beurteilung beitragen können, eingeholt.
-
-<sup>3</sup> Ein Entscheid nach Abs. 1 muss eine Rechtsmittelbelehrung enthalten. Das Kollegium sowie Lernende sind angemessen zu informieren.
-
-<sup>4</sup> Bei Verstössen gemäss § 14 Bst. g kann die verantwortliche Lernbegleiterin bzw. der verantwortliche Lernbegleiter die Wegweisung aus dem Anlass (Schulverlegung, Projekttag usw.) anordnen. Die Leiterin/der Leiter des Angebots ist umgehend zu informieren. Zudem werden Massnahmen gemäss Abs. 1–3 ergriffen.
-
-# 5. Erziehungsberechtigte
-
-###### § 17 Zusammenarbeit
-
-<sup>1</sup> Die Brückenangebote arbeiten mit den Erziehungsberechtigten zusammen.
-
-<sup>2</sup> Die Rechte und Pflichten der Erziehungsberechtigten richten sich nach § 13 des Gesetzes über die kantonalen Schulen[^4].
-
-###### § 18 Beiträge
-
-<sup>1</sup> Die Angebotsleitung ist berechtigt, für folgende Bereiche Beiträge zu verlangen:
-
-- a) Schulverlegung, Arbeits- und Projektwochen, Schulreisen, Studienreisen und Exkursionen;
-- b) Lernplaner, Fotokopien sowie Materialien und Unterlagen für einzelne Fächer;
-- c) Veranstaltungsbesuche;
-- d) Kosten für zusätzliche Schulangebote.
-
-<sup>2</sup> Die Angebotsleitung kann die Beiträge gemäss Abs. 1 in Härtefällen auf Gesuch hin reduzieren oder erlassen.
-
-# 6. Lernbegleitung
-
-###### § 19 Berufsauftrag
-
-<sup>1</sup> Die Lernbegleiterinnen und Lernbegleiter (Coaches, Lernberaterinnen / Lernberater sowie Fachlehrpersonen) erfüllen einen vierteiligen Berufsauftrag:
-
-- a) Förderung von Kompetenzen und Beratung/Coaching einzelner Lernender oder Lerngruppen;
-- b) Zusammenarbeit und Kooperation im Team, mit Erziehungsberechtigten und Fachstellen;
-- c) Mitarbeit bei der Qualitäts- und Angebotsentwicklung und bei der Erfüllung organisatorischer Aufgaben sowie Verantwortung für die Einhaltung der Reglemente;
-- d) Erhaltung und Förderung der eigenen, berufsbezogenen Kompetenzen, insbesondere durch fachliche, methodisch-didaktische und pädagogische Weiterbildung.
-
-<sup>2</sup> Die Angebotsleitung setzt den Umfang und somit die Schwerpunkte der vier Teile des Berufsauftrags individuell fest.
-
-<sup>3</sup> Sind Lernbegleiterinnen bzw. Lernbegleiter an mehreren Brückenangeboten tätig, regelt die Amtsleitung, an welchem Brückenangebot der Hauptteil der Mitarbeit gemäss Abs. 1 Bst. b zu erbringen ist.
-
-###### § 20 Arbeitszeit
-
-<sup>1</sup> Die Mitarbeitenden der Brückenangebote arbeiten nach dem Modell der Netto-Jahresarbeitszeit (Jahresarbeitszeit nach § 30 des Personalgesetzes[^5] minus Ferien, Feiertage und arbeitsfreie Tage).
-
-<sup>2</sup> Zu Beginn des Schuljahres legt die Angebotsleitung die Präsenzzeiten fest.
-
-###### § 21 Anstellung
-
-<sup>1</sup> Die unbefristete Anstellung setzt einen erfolgreich abgeschlossenen Master-Studiengang pädagogischer Richtung oder eine pädagogische Grundausbildung mit einem adäquaten, zusätzlichen Abschluss im Bildungsbereich voraus.
-
-<sup>2</sup> Eine Zusatzqualifikation im Rahmen eines CAS ist in der Regel innerhalb von fünf Dienstjahren zu beginnen.
-
-# 7. Schlussbestimmungen
-
-###### § 22 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Mit dem Inkrafttreten dieses Reglements werden folgende Erlasse aufgehoben:
-
-- a) die Disziplinarordnung für das Schulische Brückenangebot des Kantons Zug vom 12. September 2007[^6];
-- b) das Reglement über die Aufnahme in die Brückenangebote vom 23. April 2010[^7].
-
-###### § 23 Inkrafttreten
-
-<sup>1</sup> Das Reglement tritt am 1. August 2012 in Kraft.
-
-GS 31, 595
-
-# Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| 13.07.2012 | 01.08.2012 | Erlass | Erstfassung | GS 31, 595 |
-
-# Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 13.07.2012 | 01.08.2012 | Erstfassung | GS 31, 595 |
-
-[^1]: BGS 414.11
-[^2]: BGS 153.3
-[^3]: Für KBA auch Sprach-Referenzniveau A2 möglich.
-[^4]: BGS 414.11
-[^5]: BGS 154.21
-[^6]: GS 29, 665
-[^7]: GS 30, 473
+•
+
+•
+
+21. Altersjahr beim Eintritt noch nicht vollendet
+
+•
+
+•
+
+•
+
+Fähigkeit der Unterrichtssprache Deutsch folgen zu kön­
+nen, Sprachreferenzniveau
+
+• B1
+
+• B1
+
+• A2
+
+Leistungsbereitschaft
+
+•
+
+•
+
+•
+
+3
+
+414.185
+Kriterien
+
+S­B­A K­B­A I­B­A
+
+Schulmotivation
+
+•
+
+Motivation zur Arbeit in Betrieben und in der Schule
+Bereitschaft sich zu integrieren (Beruf, Schule, Gesell­
+schaft)
+
+•
+•
+
+•
+
+•
+
+•
+
+3. Lernende
+§ 12
+Rechte und Pflichten
+1
+Die Rechte und Pflichten der Lernenden werden in einem Lernvertrag ge­
+regelt.
+2
+Die Lernenden nehmen die Verantwortung für ihr Lernen wahr, sind be­
+strebt, ihre individuellen Ziele zu erreichen und setzen sich mit sich und der
+unmittelbaren Zukunft (Berufswahlprozess) auseinander.
+3
+Sie haben Anspruch auf eine individuelle Begleitung, die den Lern­ und
+Berufswahlprozess fördert.
+§ 13
+Zeugnis
+1
+Die Lernenden erhalten jeweils am Ende des Trimesters eine Beurteilung.
+2
+Nach Abschluss des Brückenangebots erhalten die Lernenden ein Zeugnis.
+3
+Das Zeugnis bestätigt die Absolvierung des Brückenangebots, führt die
+Absenzen auf und gibt Auskunft über die erbrachten Leistungen in fachli­
+chen und überfachlichen Kompetenzen.
+
+4. Disziplinarordnung
+§ 14
+Verstösse
+1
+Als Verstösse, die nach den Richtlinien dieser Disziplinarordnung zu be­
+handeln sind, gelten insbesondere:
+a) Nichteinhalten des Lern­ bzw. Praktikumsvertrags und der dazugehö­
+renden Reglemente und Hausordnungen;
+b) Verstösse gegen Vereinbarungen und Bestimmungen, welche Ange­
+botsanlässe betreffen, die ausserhalb des regulären Betriebs stattfinden
+(Schulverlegungen, auswärtige Projekttage und dgl.);
+4
+
+414.185
+§ 15
+Leichte Verstösse
+1
+Bei leichten Verstössen steht allen Lernbegleiterinnen und Lernbegleitern
+in eigener Verantwortung folgende Massnahme zu: Mündliche Verwarnung
+mit Meldung ans Kollegium (Teamkonferenz); sie wird schriftlich festge­
+halten.
+2
+Bei einer Wiederholung von leichten Verstössen steht der zuständigen
+Lernbegleiterin/dem zuständigen Lernbegleiter folgende Massnahme zu:
+Schriftlicher Verweis mit Meldung an Erziehungsberechtigte und an das zu­
+ständige Mitglied der Angebotsleitung.
+§ 16
+Schwere Verstösse
+1
+Stellt die zuständige Lernbegleiterin/der zuständige Lernbegleiter einen
+schweren Verstoss oder eine weitere Wiederholung von leichten Verstössen
+nach erfolgtem schriftlichem Verweis fest, so hat sie bzw. er dies dem zu­
+ständigen Mitglied der Angebotsleitung zu melden. Diesem stehen unter
+gleichzeitiger Mitteilung an die Erziehungsberechtigten folgende Massnah­
+men zu:
+a) Androhung der Wegweisung vom Angebot (Ultimatum) mit einer Be­
+währungsfrist bis zum Ende des Schuljahrs;
+b) Wegweisung vom Angebot.
+2
+Ordnet das zuständige Mitglied der Angebotsleitung eine Massnahme nach
+Abs. 1 an, ist vorgängig die betroffene Lernende bzw. der betroffene Ler­
+nende anzuhören. Dabei ist ein Protokoll zu erstellen, das von allen Betei­
+ligten zu unterzeichnen ist. Zudem wird beim Coach bzw. bei der Lernbera­
+terin/beim Lernberater ein Bericht über das bisherige Verhalten der Lernen­
+den bzw. des Lernenden sowie über allfällige weitere Umstände, die zur Be­
+urteilung beitragen können, eingeholt.
+3
+Ein Entscheid nach Abs. 1 muss eine Rechtsmittelbelehrung enthalten.
+Das Kollegium sowie Lernende sind angemessen zu informieren.
+4
+Bei Verstössen gemäss § 14 Bst. b kann die zuständige Lernbegleiterin
+bzw. der zuständige Lernbegleiter die Wegweisung aus dem Anlass (Schul­
+verlegung, Projekttag und dgl.) anordnen. Das zuständige Mitglied der An­
+gebotsleitung ist umgehend zu informieren. Zudem werden Massnahmen
+gemäss Abs. 1–3 ergriffen.
+
+5
+
+414.185
+5. Erziehungsberechtigte
+§ 17
+Zusammenarbeit
+1
+Die Brückenangebote arbeiten mit den Erziehungsberechtigten zusammen.
+2
+Die Rechte und Pflichten der Erziehungsberechtigten richten sich nach
+§ 13 des Gesetzes über die kantonalen Schulen1).
+§ 18
+Beiträge
+1
+Die Angebotsleitung ist berechtigt, für folgende Bereiche Beiträge zu ver­
+langen:
+a) Schulverlegung, Arbeits­ und Projektwochen, Schulreisen, Studienrei­
+sen und Exkursionen;
+b) Lernplaner, Fotokopien sowie Materialien und Unterlagen für einzelne
+Fächer;
+c) Veranstaltungsbesuche;
+d) Kosten für zusätzliche Schulangebote.
+2
+Die Amtsleitung kann die Beiträge gemäss Abs. 1 in Härtefällen auf Ge­
+such hin reduzieren oder erlassen.
+
+6. Lernbegleitung
+§ 19
+Berufsauftrag
+1
+Die Lernbegleiterinnen und Lernbegleiter erfüllen einen vierteiligen
+Berufsauftrag:
+a) Förderung von fachlichen und überfachlichen Kompetenzen durch Be­
+gleitung von Lernprozessen;
+b) Zusammenarbeit und Kooperation im Team, mit Erziehungsberechtig­
+ten und Fachstellen;
+c) Mitarbeit bei der Qualitäts­ und Angebotsentwicklung und bei der Er­
+füllung organisatorischer Aufgaben sowie Verantwortung für die Ein­
+haltung der Reglemente;
+d) Erhaltung und Förderung der eigenen, berufsbezogenen Kompetenzen,
+insbesondere durch Weiterbildung. Der Erwerb von funktionsbezoge­
+nen als notwendig betrachteten Zusatzqualifikationen wird unterstützt.
+2
+Die Angebotsleitung setzt den Umfang und somit die Schwerpunkte der
+vier Teile des Berufsauftrags individuell fest.
+1)
+
+6
+
+BGS 414.11
+
+414.185
+3
+
+Sind Lernbegleiterinnen bzw. Lernbegleiter an mehreren Brückenangebo­
+ten tätig, regelt die Angebotsleitung, an welchem Brückenangebot der
+Hauptteil der Mitarbeit gemäss Abs. 1 Bst. b zu erbringen ist.
+§ 20
+Arbeitszeit
+1
+Die Mitarbeitenden der Brückenangebote arbeiten nach dem Modell der
+Netto­Jahresarbeitszeit (Jahresarbeitszeit nach § 30 des Personalgesetzes1)
+minus Ferien, Feiertage und arbeitsfreie Tage).
+2
+Zu Beginn des Schuljahrs legt die Angebotsleitung die Präsenzzeiten fest.
+§ 21
+Anstellung
+1
+Die unbefristete Anstellung setzt einen erfolgreich abgeschlossenen Mas­
+ter­Studiengang pädagogischer Richtung oder eine pädagogische Grundaus­
+bildung mit einem adäquaten, zusätzlichen Abschluss im Bildungsbereich
+voraus.
+2
+Eine für eine unbefristete Anstellung fehlende Qualifikation ist in der Re­
+gel innerhalb von fünf Dienstjahren zu erwerben.
+
+1)
+
+BGS 154.21
+
+7
+
+414.185
+
+Änderungstabelle ­ Nach Beschluss
+Beschluss
+15.03.2017
+
+8
+
+Inkrafttreten
+01.01.2017
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 2017/016
+
+414.185
+
+Änderungstabelle ­ Nach Artikel
+Element
+Erlass
+
+Beschluss
+15.03.2017
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 2017/016
+
+9
