@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/110230/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/110241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 661.11
 
 Steuergesetz (StG)
-vom 21.05.2000 (Stand 01.01.2016)
+vom 21.05.2000 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 103 Absatz 1 und Artikel 113 Absätze 1 und 2 der
@@ -5399,34 +5399,35 @@ Art. 229
 Verjährung
 1
 Die Strafverfolgung verjährt
-a
+a*
+b*
+c*
 
-b
-
-bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter
-Steuerhinterziehung vier Jahre nach dem rechtskräftigen Abschluss des
-Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte
-Steuerhinterziehung begangen worden sind,
-bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf der
-Steuerperiode, für welche die steuerpflichtige Person nicht oder unvollständig veranlagt worden ist oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgt ist, oder zehn Jahre nach Ablauf des Kalenderjahres, in
-dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt worden ist oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseite geschafft worden sind,
+bei Verletzung von Verfahrenspflichten drei Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt
+worden sind,
+bbei versuchter Steuerhinterziehung sechs Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem versucht worden ist, die Steuern
+zu hinterziehen,
+bei vollendeter Steuerhinterziehung
+1. * zehn Jahre nach Ablauf der Steuerperiode, für welche die steuerpflichtige Person nicht oder unvollständig veranlagt worden ist oder
+der Steuerabzug an der Quelle nicht gesetzmässig erfolgt ist, bzw.
 
 107
 
 661.11
 
-c
-
-bei Steuervergehen nach Ablauf von zehn Jahren, seitdem die Täterin
-oder der Täter die letzte strafbare Tätigkeit ausgeführt hat.
+2. * zehn Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt
+worden ist oder Nachlasswerte im Inventarverfahren verheimlicht
+oder beiseite geschafft worden sind,
+d * bei Steuervergehen nach Ablauf von 15 Jahren, seitdem die Täterin oder
+der Täter die letzte strafbare Tätigkeit ausgeführt hat.
 2
-Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der
-steuerpflichtigen Person oder gegenüber einer der in Artikel 219 genannten
-Personen unterbrochen. Die Unterbrechung wirkt gegenüber allen diesen Personen.
+Die Verjährung tritt nicht mehr ein, wenn die zuständige kantonale Behörde
+vor Ablauf der Verjährungsfrist eine Verfügung oder ein erstinstanzliches Urteil
+erlassen hat. *
 3
 
-Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen. Sie kann
-aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.
+…*
+
 4
 
 Bussen und Kosten verjähren nach zehn Jahren seit Rechtskraft der Verfügung oder des Urteils.
@@ -5460,13 +5461,12 @@ Rechtsmittelentscheides wird der ganze Steuerbetrag fällig, soweit er nicht ber
 
 Die Fälligkeit beschränkt sich auf die in Rechnung gestellten Beträge.
 
+661.11
 6
 
-Die Bestreitung des Steueranspruchs schiebt die Fälligkeiten nicht auf.
-
-661.11
-
 108
+
+Die Bestreitung des Steueranspruchs schiebt die Fälligkeiten nicht auf.
 
 Art. 232
 Besondere Fälligkeiten
@@ -6105,7 +6105,7 @@ b*
 
 auf Amts- und Verwaltungsgebäuden, Kirchen, Synagogen und Pfarrhäusern (einschliesslich Hausplätzen, Weg- und Hofanlagen) des Kantons,
 der Gemeinden, ihrer Unterabteilungen, der Regionalkonferenzen und
-Gemeindeverbände,, der Burgergemeinden, der Kirchgemeinden, der Gesamtkirchgemeinden und der nach dem Gesetz über die jüdischen
+Gemeindeverbände, der Burgergemeinden, der Kirchgemeinden, der Gesamtkirchgemeinden und der nach dem Gesetz über die jüdischen
 Gemeinden anerkannten Körperschaften.
 c* …
 5
@@ -8090,6 +8090,34 @@ Beschluss
 26.03.2013
 26.03.2013
 26.03.2013
+26.03.2013
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+26.03.2013
+
+01.01.2017
+
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
 13.06.2013
 09.09.2015
 09.09.2015
@@ -8103,17 +8131,9 @@ Beschluss
 09.09.2015
 09.09.2015
 
-Inkrafttreten
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -8141,19 +8161,7 @@ Inkrafttreten
 09.09.2015
 09.09.2015
 09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
-09.09.2015
 
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -8173,6 +8181,16 @@ Art. 159 Abs. 2
 Art. 172 Abs. 1, d
 Art. 172 Abs. 2
 Art. 186 Abs. 1, e
+Art. 229 Abs. 1, a
+Art. 229 Abs. 1, b
+Art. 229 Abs. 1, c
+Art. 229 Abs. 1, c,
+1.
+Art. 229 Abs. 1, c,
+2.
+Art. 229 Abs. 1, d
+Art. 229 Abs. 2
+Art. 229 Abs. 3
 Art. 259 Abs. 4, b
 Titel T5
 Art. T5-1
@@ -8198,12 +8216,6 @@ Art. 90 Abs. 1
 Art. 90 Abs. 1, e
 Art. 100 Abs. 2
 Art. 124 Abs. 1
-Art. 164 Abs. 2
-Art. 164 Abs. 3
-Art. 164 Abs. 4
-Art. 164 Abs. 5
-Art. 164 Abs. 6
-Art. 241 Abs. 1, b
 
 Änderung
 geändert
@@ -8217,6 +8229,34 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+13-77
+
+eingefügt
+
+13-77
+
+eingefügt
+geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -8232,14 +8272,6 @@ geändert
 eingefügt
 eingefügt
 
-BAG-Fundstelle
-13-77
-13-77
-13-77
-13-77
-13-77
-13-77
-13-77
 13-77
 13-77
 13-77
@@ -8270,19 +8302,7 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 
-16-012
-16-012
-16-012
-16-012
-16-012
-16-012
 16-012
 16-012
 16-012
@@ -8294,6 +8314,70 @@ geändert
 141
 
 661.11
+
+Beschluss
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2017
+
+09.09.2015
+
+01.01.2017
+
+09.09.2015
+
+01.01.2016
+
+Element
+Art. 164 Abs. 2
+Art. 164 Abs. 3
+Art. 164 Abs. 4
+Art. 164 Abs. 5
+Art. 164 Abs. 6
+Art. 229 Abs. 1, c,
+1.
+Art. 229 Abs. 1, c,
+2.
+Art. 241 Abs. 1, b
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+16-012
+16-012
+16-012
+16-012
+16-012
+16-012
+
+geändert
+
+16-012
+
+geändert
+
+16-012
+
+661.11
+
+142
 
 Änderungstabelle - nach Artikel
 Element
@@ -8516,7 +8600,7 @@ BAG-Fundstelle
 16-012
 16-012
 
-661.11
+143
 Element
 Art. 31 Abs. 3
 Art. 32 Abs. 2, e
@@ -8563,7 +8647,7 @@ Art. 40 Abs. 9
 Art. 41 Abs. 2
 Art. 42 Abs. 1
 
-142
+661.11
 Beschluss
 09.09.2015
 09.09.2015
@@ -8748,7 +8832,7 @@ geändert
 13-77
 11-99
 
-143
+661.11
 Element
 Art. 42 Abs. 1, Tabelle, "5,70 für die
 weiteren" / "zu
@@ -8793,7 +8877,7 @@ Art. 46 Abs. 3
 Art. 49 Abs. 1
 Art. 49 Abs. 2
 
-661.11
+144
 Beschluss
 11.05.2012
 
@@ -8910,7 +8994,7 @@ geändert
 08-28
 10-113
 
-661.11
+145
 Element
 Art. 49 Abs. 4
 Art. 49 Abs. 5
@@ -8958,7 +9042,7 @@ Art. 98 Abs. 3
 Art. 98 Abs. 5
 Art. 99 Abs. 3
 
-144
+661.11
 Beschluss
 26.03.2013
 26.03.2013
@@ -9147,7 +9231,7 @@ BAG-Fundstelle
 08-28
 08-28
 
-145
+661.11
 Element
 Art. 100 Abs. 2
 Art. 100 Abs. 2
@@ -9195,7 +9279,7 @@ Art. 164 Abs. 5
 Art. 164 Abs. 6
 Art. 165 Abs. 1
 
-661.11
+146
 Beschluss
 23.03.2010
 09.09.2015
@@ -9384,7 +9468,7 @@ BAG-Fundstelle
 16-012
 06-39
 
-661.11
+147
 Element
 Art. 165 Abs. 5
 Art. 168 Abs. 1, c
@@ -9424,15 +9508,15 @@ Art. 227
 Art. 227 Abs. 3
 Art. 227 Abs. 4
 Art. 228
-Art. 233 Abs. 3
-Art. 233 Abs. 4
-Art. 233 Abs. 5
-Art. 233 Abs. 6
-Art. 235
-Art. 237 Abs. 1
-Art. 237 Abs. 3
+Art. 229 Abs. 1, a
+Art. 229 Abs. 1, b
+Art. 229 Abs. 1, c
+Art. 229 Abs. 1, c,
+1.
+Art. 229 Abs. 1, c,
+1.
 
-146
+661.11
 Beschluss
 10.04.2008
 24.02.2008
@@ -9472,13 +9556,10 @@ Beschluss
 23.03.2010
 23.03.2010
 24.02.2008
-24.02.2008
-24.02.2008
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-24.02.2008
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
 
 Inkrafttreten
 01.01.2009
@@ -9519,13 +9600,10 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 geändert
@@ -9566,10 +9644,7 @@ Titel geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
 geändert
-eingefügt
 geändert
 geändert
 eingefügt
@@ -9613,16 +9688,35 @@ BAG-Fundstelle
 10-113
 10-113
 08-28
-08-28
-08-28
-10-113
-10-113
-10-113
-10-113
-08-28
+13-77
+13-77
+13-77
+13-77
 
-147
+09.09.2015
+
+01.01.2017
+
+geändert
+
+16-012
+
+661.11
 Element
+Art. 229 Abs. 1, c,
+2.
+Art. 229 Abs. 1, c,
+2.
+Art. 229 Abs. 1, d
+Art. 229 Abs. 2
+Art. 229 Abs. 3
+Art. 233 Abs. 3
+Art. 233 Abs. 4
+Art. 233 Abs. 5
+Art. 233 Abs. 6
+Art. 235
+Art. 237 Abs. 1
+Art. 237 Abs. 3
 Art. 239 Abs. 5
 Art. 240 Abs. 3, a
 Art. 240 Abs. 5
@@ -9654,20 +9748,38 @@ Art. 264 Abs. 2, c
 Art. 265
 Art. 270
 Art. 288
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
-Titel T4
-Art. T4-1
-Art. T4-2
-Titel T5
-Art. T5-1
 
-661.11
+148
 Beschluss
+26.03.2013
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+13-77
+
+09.09.2015
+
+01.01.2017
+
+geändert
+
+16-012
+
+26.03.2013
+26.03.2013
+26.03.2013
+24.02.2008
+24.02.2008
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+24.02.2008
 24.02.2008
 24.02.2008
 24.02.2008
@@ -9699,19 +9811,17 @@ Beschluss
 22.01.2002
 16.06.2011
 23.03.2010
-23.11.2004
-23.11.2004
-24.02.2008
-24.02.2008
-23.03.2010
-23.03.2010
-23.09.2012
-23.09.2012
-23.09.2012
-26.03.2013
-26.03.2013
 
-Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
@@ -9743,19 +9853,17 @@ Inkrafttreten
 01.01.2004
 01.01.2012
 01.01.2011
-01.01.2005
-01.01.2005
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2014
 
-Änderung
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -9787,19 +9895,17 @@ eingefügt
 aufgehoben
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
-BAG-Fundstelle
+13-77
+13-77
+13-77
+08-28
+08-28
+10-113
+10-113
+10-113
+10-113
+08-28
 08-28
 08-28
 08-28
@@ -9831,6 +9937,62 @@ BAG-Fundstelle
 03-8
 11-116
 10-113
+
+149
+Element
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+Titel T4
+Art. T4-1
+Art. T4-2
+Titel T5
+Art. T5-1
+
+661.11
+Beschluss
+23.11.2004
+23.11.2004
+24.02.2008
+24.02.2008
+23.03.2010
+23.03.2010
+23.09.2012
+23.09.2012
+23.09.2012
+26.03.2013
+26.03.2013
+
+Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 05-27
 05-27
 08-28
