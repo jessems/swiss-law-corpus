@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/123307/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/123335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "pdf"
 ---
 
-Adopté le 09.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.09.2016 (en vigueur)
+Adopté le 09.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.01.2017 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud
@@ -442,6 +442,19 @@ Temps d'essai (Lpers, art. 20)
 Avant l'expiration du temps d'essai, l'autorité d'engagement notifie par écrit la décision de le prolonger.
 2
 Dans ce cas, un nouvel entretien d'appréciation a lieu.
+Art. 35a
+Réengagement de retraités9
+1
+Le réengagement de personnel au bénéfice d'une pension de retraite s'effectue aux conditions cumulatives suivantes :
+a. le salaire du retraité est fixé selon les règles ordinaires, conformément aux exigences et responsabilités liées au
+poste ;
+b. les prestations de retraite de la Caisse de pensions de l'Etat de Vaud sont versées en sus, à l'exception de la
+rente-pont AVS à laquelle le retraité s'engage à renoncer durant toute la durée du contrat :
+– totalement lorsque le montant de la rente pont est inférieur à la rétribution ;
+– partiellement lorsque le montant de la rente pont est supérieur à la rétribution, soit à hauteur de la rétribution ;
+c. le retraité est engagé par un contrat de durée déterminée dont la durée n'excède en principe pas une année ;
+d. en dérogation à l'article 34, alinéa 2, le contrat peut être renouvelé sans limite, sous réserve de la lettre e ci-dessous ;
+e. l'âge du retraité réengagé et en activité n'excède pas 70 ans révolus.
 Art. 36
 
 Transfert
@@ -484,13 +497,15 @@ SECTION II
 
 SALAIRE
 
-Art. 40 6
+6
 
 …
 
 Art. 41 6
 
 …
+
+Art. 40
 
 Art. 42
 Modification du cahier des charges avec changement de fonction (Lpers, art. 23) 7
@@ -512,13 +527,15 @@ augmentations annuelles supplémentaires, sans dépasser le salaire maximum de l
 La justification des prestations particulièrement élevées est consignée dans un document ad hoc.
 3
 Les augmentations prennent effet au début de l'année civile.
-4
-Pour décider du blocage du salaire en cas de prestation insuffisante, l'autorité d'engagement procède conformément à
-l'alinéa 2.
 
 172.31.1
 
 R. d'applic. LPers-VD
+
+4
+
+Pour décider du blocage du salaire en cas de prestation insuffisante, l'autorité d'engagement procède conformément à
+l'alinéa 2.
 
 SECTION III
 
@@ -528,19 +545,15 @@ Art. 44 2
 
 …
 
-Art. 45
-
-2
+Art. 45 2
 
 …
 
-Art. 46
-
-2
+Art. 46 2
 
 …
 
-Art. 47 2
+2
 
 …
 
@@ -548,19 +561,23 @@ Art. 48 2
 
 …
 
+Art. 49 2
+
+…
+
+Art. 50
+
 2
 
 …
 
-Art. 50 2
+Art. 51
+
+2
 
 …
 
-Art. 51 2
-
-…
-
-Art. 49
+Art. 47
 
 SECTION IV
 
@@ -620,13 +637,21 @@ allocations familiales A.
 2
 Le Conseil d'Etat fixe par voie de directive le montant des allocations. Sont réservées les dispositions du droit fédéral
 relatives au calcul des allocations différentielles.
-3
-…
-Art. 58
-1
 
-Paiement du salaire en cas d'incapacité de travail
+Engagement, statut, rapports de service personnel de l'État
+
+172.31.1
+
+3
+
+…
+
+Art. 58
+
+Paiement du salaire en cas d'incapacité de travail9
 a) Durée (Lpers, art. 33 al. 1)
+
+1
 
 En cas d'absence pour cause de maladie ou d'accident constaté par certificat médical, le salaire est payé, sous réserve de
 l'alinéa 3,
@@ -637,15 +662,9 @@ c. pour les collaborateurs engagés par un contrat de durée déterminée et les
 – la 1ère année pendant un mois;
 – la 2e année pendant deux mois;
 – dès la 3e année pendant quatre mois.
-
-Engagement, statut, rapports de service personnel de l'État
-
-172.31.1
-
 2
-
 Dans tous les cas, le droit au salaire cesse dès la date à laquelle le collaborateur est reconnu définitivement invalide
-conformément aux dispositions de la loi sur la Caisse de pensions.
+conformément aux dispositions régissant la Caisse de pensions de l'Etat de Vaud.
 3
 Dans les cas particulièrement dignes d'intérêt, l'autorité d'engagement, sur préavis du SPEV, peut aller au-delà de ces
 normes. Inversement, elle peut réduire les prestations de l'Etat ou les supprimer, lorsque l'accident ou la maladie est dû à
@@ -709,17 +728,22 @@ vacances.
 Lorsque les vacances ont subi une réduction par suite de service militaire prolongé, il n'est pas procédé à une réduction de
 salaire pour le nombre de jours correspondant à cette diminution.
 Art. 62
+1
 
 c) Caisse de compensation
-
-1
 
 Les prestations de caisses de compensation allouées aux collaborateurs en raison de son activité au service de
 l'administration sont acquises à l'Etat jusqu'à concurrence du salaire versé.
 2
 Le collaborateur est tenu de prendre toutes dispositions pour que sa carte de compensation parvienne à son service
 employeur qui est chargé de la faire suivre immédiatemet au SPEV.
+
+172.31.1
+
+R. d'applic. LPers-VD
+
 3
+
 L'Etat rembourse au collaborateur exempté obligatoirement du service en vertu de la législation fédérale, la part de la taxe
 militaire afférente à son salaire.
 Art. 63
@@ -730,10 +754,6 @@ vacances, congé, etc.) qui peut être contrôlé par le SPEV.
 2
 Les services, le Tribunal cantonal et le Tribunal administratif communiquent sans délai au SPEV les absences entraînant
 une réduction du salaire.
-
-172.31.1
-
-R. d'applic. LPers-VD
 
 SECTION VII
 
@@ -775,18 +795,16 @@ CONGÉS
 Sous-section I
 congé de maternité
 Art. 66
-Principe (Lpers, art. 35 litt. a) 3
+Principe (Lpers, art. 35 litt. a) 3, 10
 1
-Le Service accorde à la collaboratrice, sur la base d'un certificat médical, un congé de maternité, pendant la période
-comprise entre 2 semaines avant et 4 mois après l'accouchement.
+Le service accorde à la collaboratrice, sur la base d'un certificat médical, un congé de maternité qui débute le jour de
+l'accouchement.
 2
 Ce congé ne peut être fractionné.
-Art. 67
-Cas spéciaux : absence partielle 3
-1
-Toute absence, même partielle, pendant la période prévue à l'article 66 à l'exception des maladies et accidents
-professionnels, est imputée sur le congé de maternité et entraîne, le cas échéant, une modification correspondante des dates
-de début et de fin de congé.
+Art. 67 3, 10
+
+…
+
 Art. 68
 Ayants droit 3
 1
@@ -799,15 +817,13 @@ Art. 69 3
 
 …
 
-Art. 70
-Modification des dates du congé (Lpers, art. 35 litt. a) 3
-1
-Les dates du congé ne sont pas modifiées en fonction de la date effective de l'accouchement, sauf si celui-ci intervient
-avant le début du congé accordé ou si une absence intervient dans les deux semaines précédant l'accouchement (art. 67).
-2
-Dans ces cas, un congé de maternité de quatre mois est accordé, dès la cessation de l'activité professionnelle, mais au plus
-tard le jour de l'accouchement.
-Art. 71 3
+Art. 70 3, 10
+
+…
+
+Art. 71
+
+3
 
 …
 
@@ -1682,7 +1698,7 @@ Le Département des financesAest chargé de l'exécution du présent règlement 
 l'exception des articles 39, alinéa 1 et 52, alinéa 1, dont l'entrée en vigueur sera fixée par le Conseil d'Etat ultérieurement.
 
 en vigueur
-Etat au 01.09.2016
+Etat au 01.01.2017
 
 Tableau des modifications ( RLPers-VD )
 
@@ -2101,7 +2117,12 @@ Alinéa(s)
 
 2
 
+172.31.1-10
+
 En vigueur le
+
+modif. en
+bloc le 18.04.2018
 
 Etat
 Introduction
@@ -2109,6 +2130,91 @@ Introduction
 historique
 
 Modification
+
+historique
+
+(RA/FAO 27.04.2018)
+
+ev le 01.05.2018
+
+(RA/FAO 27.04.2018)
+Actes liés
+
+Art.
+66
+
+Alinéa(s)
+1
+
+Etat
+Modification
+
+historique
+
+67
+
+Abrogation
+
+historique
+
+70
+
+Abrogation
+
+historique
+
+172.31.1-11
+
+En vigueur le
+
+modif. en
+bloc le 04.07.2018
+
+(RA/FAO 17.07.2018)
+
+ev le 01.08.2018
+
+(RA/FAO 17.07.2018)
+Actes liés
+
+Art.
+Alinéa(s)
+C5bis, S2bis
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+118a
+
+Introduction
+
+historique
+
+118b
+
+Introduction
+
+historique
+
+118c
+
+Introduction
+
+historique
+
+118d
+
+Introduction
+
+historique
+
+118e
+
+Introduction
 
 historique
 
