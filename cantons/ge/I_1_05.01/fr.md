@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05.01"
 title: "Règlement d’exécution de la loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2014-08-27"
-source: "https://www.lexfind.ch/tolv/169939/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/169941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30893"
 format: "pdf"
 ---
@@ -24,8 +24,9 @@ arrête :
 
 Chapitre I Exceptions générales
 Art. 1 (14) Fonction dirigeante élevée
-1 Les travailleurs exerçant une fonction dirigeante élevée sont tenus, en application de l'article 30, alinéa 2, de la loi sur les heures d'ouverture des magasins, du 15 novembre 1968 (ciaprès : la loi), de s'annoncer au département compétent, et remplissent à cet effet une déclaration ad hoc sur le formulaire édicté par le service du commerce (ci-après : service). Tout
-changement de situation susceptible de modifier l'une ou l'autre des informations ainsi transmises au service doit lui être immédiatement communiqué.
+1 Les travailleurs exerçant une fonction dirigeante élevée sont tenus, en application de l'article 30, alinéa 2, de la loi sur les heures d'ouverture des magasins, du 15 novembre 1968 (ciaprès : la loi), de s'annoncer au département compétent, et remplissent à cet effet une déclaration ad hoc sur le formulaire édicté par le service de police du commerce et de lutte contre
+le travail au noir(20) (ci-après : service). Tout changement de situation susceptible de modifier l'une ou l'autre des informations ainsi transmises au service doit lui être immédiatement
+communiqué.
 2 Le service peut en tout temps exiger la production d'autres documents justifiant la fonction dirigeante élevée.
 3 A la demande du service, et en cas de doute de ce dernier concernant l'exercice réel d'une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l'industrie, l'artisanat
 et le commerce, du 13 mars 1964, l'office cantonal de l'inspection et des relations du travail donne son avis.
@@ -90,13 +91,13 @@ Art. 9A (13) Autorité compétente
 Le service est l'autorité compétente pour accorder les dérogations prévues à l'article 7 de la loi et les autorisations spéciales prévues à l'article 8 de la loi.
 Art. 9B (9) Intérêt commercial ou touristique évident
 1 L’intérêt commercial ou touristique est évident notamment lors des manifestations spéciales suivantes :
-a) Fêtes de Genève;
 
+a) Fêtes de Genève;
 b) Salon international de l’automobile;
 c) TELECOM;
 d) fêtes de commerçants ou artisans d’un quartier ou d’une commune;
 e) animations d’associations ou de groupes de magasins d’un ou plusieurs secteurs du commerce de détail.
-2 Lorsqu'un intérêt touristique est invoqué, le service peut également prendre l'avis de Genève Tourisme & Congrès (17).(13)
+2 Lorsqu'un intérêt touristique est invoqué, le service peut également prendre l'avis de Genève Tourisme & Congrès (17).
 Art. 9C (9) Périodicité
 1 Les dérogations se rapportant aux manifestations spéciales prévues à l’article 9B, alinéa 1, lettres d et e, ne sont accordées, dans la règle, qu’une fois par année pour chaque type
 d’événement.
@@ -124,7 +125,7 @@ Le présent règlement entre en vigueur le 1 er février 1969.
 Art. 13(12) Dispositions transitoires
 Modifications du 23 octobre 2002
 
-1 Les magasins accessoires aux stations-service qui ne remplissent pas, au 1 er décembre 2002, la condition de surface stipulée à l’article 2, alinéa 3, disposent d’un délai de deux ans
+Les magasins accessoires aux stations-service qui ne remplissent pas, au 1 er décembre 2002, la condition de surface stipulée à l’article 2, alinéa 3, disposent d’un délai de deux ans
 pour s’y conformer. Les autres conditions mentionnées à l’article 2 sont applicables dès leur entrée en vigueur.
 
 RSG
@@ -179,6 +180,7 @@ Entrée en vigueur
 12.11.2012
 15.05.2014
 20.08.2014
+01.01.2017
 
 24.12.2009
 18.05.2010
@@ -186,6 +188,7 @@ Entrée en vigueur
 12.11.2012
 15.05.2014
 27.08.2014
+01.01.2017
 
 Modifications :
 1. n.t. : 8/2
@@ -209,3 +212,4 @@ a. : 2/5
 17. n.t. : rectification selon 7C/1, B 2 05 (9B/2)
 18. n.t. : rectification selon 7C/1, B 2 05 (6/5)
 19. a. : 6, 7
+20. n.t. : rectification selon 7C/1, B 2 05 (1/1)
