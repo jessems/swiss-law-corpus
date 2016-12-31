@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "I F/1"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/1/versions/1721/show_as_json"
+version: "2017-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20F/1/versions/1881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6770"
 format: "lexwork"
 ---
 
 I F/1
 
-Gesetz über den Schutz von Personendaten
+Gesetz über den Schutz von Personendaten \*
 
-(Datenschutzgesetz)
+(Datenschutzgesetz, DSG)
 
-Vom 05.05.2002 (Stand 01.09.2014)
+Vom 05.05.2002 (Stand 01.01.2017)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -98,6 +98,16 @@ Vom 05.05.2002 (Stand 01.09.2014)
 <sup>2</sup> Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt das öffentliche Organ den Zweck, die Rechtsgrundlage der Datenbeschaffung und allfällige weitere Empfänger der Daten an. Es weist darauf hin, ob eine Auskunftspflicht besteht und welche Folgen eine Verweigerung der Auskunft haben kann.
 
 <sup>3</sup> Im Übrigen können Personendaten bei Dritten beschafft werden, wenn eine direkte Erhebung bei der betroffenen Person unverhältnismässig oder nicht möglich ist und die Grundsätze der Bearbeitung von Personendaten gemäss Artikel 4 beachtet werden. \*
+
+###### Art. 7a \* Videoüberwachung
+
+<sup>1</sup> Zur Wahrung des Hausrechts, insbesondere zum Schutz von Personen und Sachen vor Übergriffen sowie zur Verfolgung und Ahndung von solchen, dürfen öffentliche, allgemein zugängliche Orte mit Bildaufzeichnungs- und Bildübermittlungsgeräten überwacht werden.
+
+<sup>2</sup> Die Überwachung ist von jenem öffentlichen Organ anzuordnen, welchem das Benützungsrecht oder die Hoheit über den zu überwachenden Ort zusteht.
+
+<sup>3</sup> Es hat die Aufsichtsstelle (Art. 20) über die Überwachung vorgängig zu informieren und stellt sicher, dass am überwachten Ort in geeigneter Weise auf die Überwachung und das verantwortliche öffentliche Organ hingewiesen wird.
+
+<sup>4</sup> Aufnahmen sind umgehend nach deren Auswertung, spätestens jedoch nach Ablauf einer Woche seit der Aufzeichnung zu vernichten, sofern sie nicht zu Beweiszwecken in einem straf-, zivil- oder verwaltungsrechtlichen Verfahren benötigt werden.
 
 ###### Art. 8 Datensicherheit
 
@@ -329,18 +339,22 @@ SBE VIII/4 203
 | 04.05.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1b | geändert | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 21 Abs. 1, c. | geändert | SBE 2014 36 |
+| 01.05.2016 | 01.01.2017 | Erlasstitel | geändert | SBE 2016 15 |
+| 01.05.2016 | 01.01.2017 | Art. 7a | eingefügt | SBE 2016 15 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.2002 | 01.01.2003 | Erstfassung | SBE VIII/4 203 |
+| Erlasstitel | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 15 |
 | Art. 2 Abs. 2, d. | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
 | Art. 2 Abs. 2, g. | 04.05.2008 | 04.05.2008 | aufgehoben | SBE X/7 471 |
 | Art. 6 | 04.05.2008 | 04.05.2008 | Sachüberschrift geänd. | SBE X/7 471 |
 | Art. 6 Abs. 2, a. | 01.05.2005 | 01.05.2005 | aufgehoben | SBE IX/4 211 |
 | Art. 6 Abs. 4 | 04.05.2008 | 04.05.2008 | eingefügt | SBE X/7 471 |
 | Art. 7 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
+| Art. 7a | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 15 |
 | Art. 8 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 9 Abs. 3 | 04.05.2008 | 04.05.2008 | aufgehoben | SBE X/7 471 |
 | Art. 10 Abs. 1, b. | 04.05.2008 | 04.05.2008 | geändert | SBE X/7 471 |
