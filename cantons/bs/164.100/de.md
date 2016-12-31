@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/180625/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Juli 2016)
+Vom 18. Januar 1995 (Stand 1. Januar 2017)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -414,12 +414,14 @@ Die Anpassung der Ansätze gemäss Abs. 1 erfolgt degressiv ausgehend von 100% i
 
 Dienstaltersgeschenke
 
-Jeder Mitarbeiterin und jedem Mitarbeiter wird nach 10 und jeweils
-5 weiteren Dienstjahren ein Dienstaltersgeschenk ausgerichtet. Dieses
-entspricht beim 10. und 15. Dienstjahr einem Viertel des Monatslohnes, beim 20. Dienstjahr einem halben Monatslohn, beim 25., 30. und
-35. Dienstjahr einem ganzen Monatslohn. Beim 40. Dienstjahr entspricht das Dienstaltersgeschenk zwei Monatslöhnen. Das Dienstaltersgeschenk kann, soweit der Betrieb es erlaubt, in bezahlten Urlaub
-umgewandelt werden. Der Urlaub kann auf 5 Jahre verteilt bezogen
-werden.
+Jede Mitarbeiterin und jeder Mitarbeiter erhält nach 5 Dienstjahren
+2,5 Tage, nach 10 und 15 Dienstjahren 5 Tage, nach 20 Dienstjahren 10
+Tage, nach 25, 30 und 35 Dienstjahren 15 Tage sowie letztmals nach 40
+Dienstjahren 20 Tage bezahlten Urlaub. 18)
+2
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung, namentlich die Anrechnung von Dienstjahren, den Anspruch bei Teilzeit
+und die Einschränkung des Anspruchs in besonderen Fällen. Er kann
+die Ausrichtung des Dienstaltersgeschenks in Form von Geld vorsehen. 19)
 1
 
 § 24.
@@ -427,20 +429,23 @@ werden.
 Weiterzahlung des Lohnes im Todesfall
 
 Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats
-der Lohn im Umfang der Differenz der Rentenleistung gemäss Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt 18) diese Frist um höchstens 3 Monate verlängern.
+der Lohn im Umfang der Differenz der Rentenleistung gemäss Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt 20) diese Frist um höchstens 3 Monate verlängern.
 2
 Um Härtefälle zu vermeiden, kann es für eine Frist im Rahmen der
 Zeitdauer gemäss Abs. 1 die weitere Auszahlung des Lohnes an Angehörige auch beschliessen, wenn die Verstorbene bzw. der Verstorbene
 an deren Lebensunterhalt nicht beigetragen hat.
 1
 
+§ 21a eingefügt durch GRB vom 8. 12. 2010 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.1162).
+Fassung vom 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
+19)
+Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
+20)
+§ 24 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
+«Zentraler Personaldienst».
 17)
 
 18)
-
-§ 21a eingefügt durch GRB vom 8. 12. 2010 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.1162).
-§ 24 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
-«Zentraler Personaldienst».
 
 7
 
@@ -448,27 +453,27 @@ an deren Lebensunterhalt nicht beigetragen hat.
 
 Staatspersonal: Lohn und Entschädigungen
 
-4a. Abschnitt: Personalvorsorge 19)
-§ 24a. 20)
+4a. Abschnitt: Personalvorsorge 21)
+§ 24a. 22)
 
-Versicherter Jahreslohn 21)
+Versicherter Jahreslohn 23)
 
-Der versicherte Jahreslohn entspricht dem um einen Koordinationsabzug verminderten massgebenden Jahreslohn. 22)
+Der versicherte Jahreslohn entspricht dem um einen Koordinationsabzug verminderten massgebenden Jahreslohn. 24)
 2
-Als massgebender Jahreslohn gilt der gesetzlich oder vertraglich festgelegte Lohn, zuzüglich allfälliger Schichtzulagen. 23)
+Als massgebender Jahreslohn gilt der gesetzlich oder vertraglich festgelegte Lohn, zuzüglich allfälliger Schichtzulagen. 25)
 3
 Der Koordinationsabzug beträgt 3/8 des massgebenden Jahreslohns,
-höchstens aber den Betrag der jährlichen maximalen AHV-Altersrente. 24)
+höchstens aber den Betrag der jährlichen maximalen AHV-Altersrente. 26)
 4
-Bei Teilzeitbeschäftigten wird der Beschäftigungsgrad für die Ermittlung des versicherten Lohnes berücksichtigt. 25)
+Bei Teilzeitbeschäftigten wird der Beschäftigungsgrad für die Ermittlung des versicherten Lohnes berücksichtigt. 27)
 5
 Der gemäss Anhang 1 dieses Gesetzes das Maximum von Lohnklasse 22 übersteigende Betrag wird nur zu 50% versichert und der das
-Maximum der Lohnklasse 28 übersteigende Betrag wird nicht berücksichtigt. 26)
+Maximum der Lohnklasse 28 übersteigende Betrag wird nicht berücksichtigt. 28)
 6
-… 27)
+… 29)
 1
 
-§ 24b. 28)
+§ 24b. 30)
 
 Primat, Leistungsplan und Beiträge
 
@@ -508,10 +513,6 @@ j)
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 § 24a eingefügt durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-21)
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-22)
-Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 23)
 Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 24)
@@ -521,12 +522,15 @@ Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 26)
 Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 27)
-Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 28)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+29)
+Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+30)
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-19)
-
-20)
+21)
+22)
 
 8
 
@@ -565,7 +569,7 @@ von 0% auf 100% ansteigend abgefedert. Liegt der Deckungsgrad
 über dem massgebenden Deckungsgrad gemäss § 8 PKG, leistet der
 Arbeitgeber eine entsprechende Einmaleinlage, um diese Abfederung
 zu finanzieren.
-§ 24c. 29)
+§ 24c. 31)
 
 Magistratspersonen
 
@@ -573,7 +577,7 @@ Magistratspersonen sind die vom Volk gewählten Mitglieder des Regierungsrates s
 Gerichtspräsidenten.
 1
 
-§ 24d. 30)
+§ 24d. 32)
 
 Ruhegehalt für Magistratspersonen
 
@@ -582,8 +586,8 @@ auf ein Ruhegehalt. Das Ruhegehalt erlischt spätestens mit Erreichen
 des ordentlichen Rücktrittsalters oder im Todesfall.
 1
 
-29)
-30)
+31)
+32)
 
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
@@ -615,7 +619,7 @@ Magistratspersonen mit einem Ruhegehalt auf der Basis eines Beschäftigungsgrade
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 2
 
-§ 24e. 31)
+§ 24e. 33)
 
 Versicherung der Magistratspersonen bei der Pensionskasse des Kantons Basel-Stadt
 
@@ -635,7 +639,7 @@ für das Risiko Tod und Invalidität dem gemäss § 24a zum
 Zeitpunkt des Ausscheidens aus dem Amt berechneten versicherten Lohnes.
 1
 
-31)
+33)
 
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 
@@ -654,7 +658,7 @@ Basis der Abrechnung gemäss § 24d Abs. 6 in einem Betrag vom
 Kanton geleistet und als Einmaleinlage gutgeschrieben.
 4
 
-§ 24f. 32)
+§ 24f. 34)
 
 Übergangsbestimmung für ehemalige Magistratspersonen
 
@@ -673,41 +677,41 @@ Ausführungsbestimmungen
 Nach Anhören der Paritätischen Kommission für Personalangelegenheiten erlässt der Regierungsrat die zur Handhabung dieses Gesetzes
 erforderlichen Ausführungsbestimmungen.
 2
-Er ist befugt, das Personalamt 33) zum Erlass von Richtlinien für die
+Er ist befugt, das Personalamt 35) zum Erlass von Richtlinien für die
 Behandlung von Einzelfragen zu ermächtigen.
 1
 
 5. Abschnitt : Übergangsordnung, Abänderung anderer Gesetze,
 Schlussbestimmungen
-§ 26. 34)
+§ 26. 36)
 
 Beamtenstellung
 
-§ 27. 35)
+§ 27. 37)
 
-Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung 36)
+Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung 38)
 
 Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter wird wie
 folgt geändert:
 In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mitarbeiterinnen und Mitarbeiter im Jahr
-2025 im Umfang von einem Prozentpunkt erhöht. 37)
+2025 im Umfang von einem Prozentpunkt erhöht. 39)
 1
 
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 § 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
 «Zentraler Personaldienst».
-34)
+36)
 § 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirk sam seit 1. 7. 2000, SG 162.100).
-35)
+37)
 § 27 in der Fassung von § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-36)
+38)
 § 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005;
 Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-37)
+39)
 Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
-32)
-33)
+34)
+35)
 
 11
 
@@ -716,23 +720,23 @@ Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 
 Staatspersonal: Lohn und Entschädigungen
 
-… 38)
+… 40)
 
-§ 27a. 39)
+§ 27a. 41)
 
 Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung und einmaliger Verzicht auf den
 Stufenaufstieg
 
-§ 27b. 40)
-§ 27c. 41)
+§ 27b. 42)
+§ 27c. 43)
 
 Aufhebung der Sistierung der Teuerungsausgleichsregelung
 
-§ 28. 42)
+§ 28. 44)
 
 Versicherung der Lohnerhöhung
 
-§ 29. 43)
+§ 29. 45)
 § 30.
 
 Zulagen
@@ -758,17 +762,17 @@ für den das neue Recht übersteigenden Anspruch gemäss Abs. 1 Umgang genommen 
 
 Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 § 27a aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-40)
-§ 27b aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-41)
-§ 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
 42)
+§ 27b aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+43)
+§ 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+44)
 § 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-43)
+45)
 § 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
-38)
-39)
+40)
+41)
 
 12
 
@@ -776,9 +780,17 @@ Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 
 Lohngesetz
 
+Bei Mitarbeitenden, welche vor dem 1. Januar 2017 angestellt waren,
+wird das nächstfolgende Dienstjubiläum nach alter Regelung gewährt,
+sofern diese für sie vorteilhafter ist. 46)
+4
+Alle Ansprüche aus dieser Bestimmung enden am 31. Dezember
+2021. 47)
+3
+
 § 32.
 
-Änderung anderer Gesetze 44)
+Änderung anderer Gesetze 48)
 
 § 33.
 
@@ -802,9 +814,12 @@ wird nach Eintritt der Rechtskraft vom Regierungsrat auf den 1. Juli
 1995 in Wirksamkeit gesetzt.
 1
 
-44)
-
+Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
+Eingefügt am 9. März 2016, wirksam seit 1. Januar 2017 (KB 12.03.2016)
+48)
 § 32: Diese Änderungen werden hier nicht abgedruckt.
+46)
+47)
 
 13
 
@@ -815,7 +830,7 @@ Anhang 1
 164.100
 
 Anhang 11)
-Lohntabelle gültig ab 1. Januar 2016
+Lohntabelle gültig ab 1. Januar 2017
 (Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. –.25)
 Lohnklasse
 
@@ -1058,7 +1073,7 @@ Fr.
 327’255.50
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 15. 12. 2015.
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 13. 12. 2016.
 1
 
 Lohngesetz
