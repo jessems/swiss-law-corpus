@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Loi du 9 octobre 1986 sur le tarif des douanes (LTaD)"
 short: "LTaD"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20160801-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le tarif des douanes
 632.10
 
 (LTaD)
-du 9 octobre 1986 (Etat le 1er août 2016)
+du 9 octobre 1986 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 101 et 133 de la Constitution1,2
@@ -29,7 +29,7 @@ Principes
 
 Art. 1
 
-Etendue de l’assujettissement aux droits
+Étendue de l’assujettissement aux droits
 
 1 Toutes les marchandises introduites dans le territoire douanier ou sorties de celui-ci
 
@@ -57,15 +57,15 @@ RO 1987 1871
 1
 RS 101
 2
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2016, en vigueur depuis le
 1er août 2016 (RO 2016 2429; FF 2015 2657).
 3
 FF 1985 III 341
 4
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2016, en vigueur depuis le
 1er août 2016 (RO 2016 2429; FF 2015 2657).
 5
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2016, en vigueur depuis le
 1er août 2016 (RO 2016 2429; FF 2015 2657).
 
 1
@@ -134,8 +134,8 @@ tation en franchise des marchandises qui figurent dans le tarif d’exportation
 2
 
 RS 946.201
-Introduite par le ch. 3 de l’annexe à la LF du 29 avr. 1998 sur l’agriculture, en vigueur
-depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
+Introduite par l’annexe ch. 3 de la LF du 29 avr. 1998 sur l’agriculture, en vigueur depuis
+le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er fév. 1992
 (RO 1992 217; FF 1991 I 1092).
 
@@ -157,11 +157,10 @@ Art. 7
 
 Conditions extraordinaires dans les relations avec l’étranger
 
-Lorsque les mesures prises à l’étranger ou les conditions extraordinaires qui y
-règnent influent sur le commerce extérieur de la Suisse au point que des intérêts
-majeurs de l’économie suisse sont compromis, le Conseil fédéral peut, aussi longtemps que les circonstances l’exigent, modifier les taux entrant en ligne de compte,
-frapper de droits les marchandises qui en sont exemptes ou prendre toute autre
-mesure qui lui paraît opportune.
+Lorsque les mesures prises à l’étranger ou les conditions extraordinaires qui y règnent influent sur le commerce extérieur de la Suisse au point que des intérêts majeurs de l’économie suisse sont compromis, le Conseil fédéral peut, aussi longtemps
+que les circonstances l’exigent, modifier les taux entrant en ligne de compte, frapper
+de droits les marchandises qui en sont exemptes ou prendre toute autre mesure qui
+lui paraît opportune.
 
 Section 49 10 Statistique du commerce extérieur
 Art. 811
@@ -169,8 +168,8 @@ L’importation, l’exportation et le transit des marchandises à travers la li
 des douanes font l’objet d’une statistique (statistique du commerce extérieur).
 
 Section 512
-Modifications du tarif général des douanes décidées
-par le Conseil fédéral sur la base de conventions internationales13
+Modifications du tarif général des douanes décidées par le
+Conseil fédéral sur la base de conventions internationales13
 Art. 914
 
 Modifications dans le contexte du Système harmonisé15
@@ -207,9 +206,9 @@ RS 0.632.11
 Tarifs douaniers
 
 2 Le Conseil fédéral peut, conformément à l’art. 3, al. 1, let. c, de ladite Convention,
-
 désigner des lignes tarifaires du tarif général comme lignes statistiques dans le tarif
 d’usage, dans la mesure où cela n’entraîne aucune modification de la charge douanière.
+
 Art. 9a17
 
 Modifications convenues dans le cadre de l’OMC
@@ -225,12 +224,9 @@ Fixation des taux du droit
 1 Pour atteindre les objectifs de la législation sur l’agriculture, le Conseil fédéral
 
 peut, dans le cadre du tarif général, fixer les taux du droit grevant les produits agricoles en tenant compte des autres branches économiques.
-2 Les autorités chargées de l’exécution relèvent aussi souvent que nécessaire les don-
-
-nées qui concernent les quantités importées et les prix des produits agricoles qui sont
+2 Les autorités chargées de l’exécution relèvent aussi souvent que nécessaire les données qui concernent les quantités importées et les prix des produits agricoles qui sont
 indispensables pour fixer le taux du droit.
 3 Si la situation sur les marchés exige de fréquentes adaptations, le Conseil fédéral
-
 peut déléguer la compétence visée à l’al. 1 au Département fédéral de l’économie, de
 la formation et de la recherche (DEFR) ou à l’Office fédéral de l’agriculture. Il ne
 peut déléguer cette compétence à l’Office fédéral de l’agriculture qu’à la condition
@@ -258,26 +254,26 @@ b.
 fixation, modification et répartition des contingents tarifaires énumérés dans
 l’annexe 2;
 
-c.
-
-fixation, modification et répartition des contingents tarifaires de produits
-agricoles prévus à l’art. 4, al. 3, let. c.22
 Introduit par le ch. I de la LF du 30 avr. 1997, en vigueur depuis le 1er oct. 1997
 (RO 1997 2236; FF 1997 II 1).
-La liste LIX-Suisse-Liechtenstein n’est publiée ni au RO ni au RS. Commande:
-Administration fédérale des douanes, Direction générale des douanes, Division principale
-Tarif douanier, 3003 Berne.
+La liste LIX-Suisse-Liechtenstein n’est publiée ni au RO ni au RS. Commande: Administration fédérale des douanes, Direction générale des douanes, Division principale Tarif
+douanier, 3003 Berne.
 Introduite par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995
 (RO 1995 1826; FF 1994 IV 995).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 mars 2013, en vigueur depuis le 1er
+janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 RS 910.1
 
 Tarif des douanes. L
 
-Art. 11
+c.
 
 632.10
+
+fixation, modification et répartition des contingents tarifaires de produits
+agricoles prévus à l’art. 4, al. 3, let. c.22
+
+Art. 11
 
 Clauses de sauvegarde
 
@@ -309,12 +305,6 @@ Application temporaire d’accords et d’autres mesures
 
 1 Le Conseil fédéral présente à l’Assemblée fédérale un rapport annuel lorsque:29
 
-a.
-
-il applique temporairement des accords (art. 4, al. 1);
-
-b.30 des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
-
 22
 23
 
@@ -327,20 +317,20 @@ b.30 des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la se
 
 30
 
+a.
+
+il applique temporairement des accords (art. 4, al. 1);
+
+b.30
+
+des mesures sont prises en vertu des art. 4 à 7 et 9a ou en vertu de la section 6;
+
 c.
 
 des prix-seuils sont nouvellement fixés;
-
-d.
-
-des quantités soumises à des contingents tarifaires ou les répartitions dans le
-temps sont nouvellement fixées.
-
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 29 avr. 1998 sur l’agriculture,
-en vigueur depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
-Nouvelle expression selon le ch. I 16 de l’O du 15 juin 2012 (Réorganisation des
-départements), en vigueur depuis le 1er janv. 2013 (RO 2013 3655). Il a été tenu compte
-de cette mod. dans tout le texte.
+Nouvelle teneur selon l’annexe ch. 3 de la LF du 29 avr. 1998 sur l’agriculture, en vigueur depuis le 1er janv. 1999 (RO 1998 3033; FF 1996 IV 1).
+Nouvelle expression selon le ch. I 16 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de
+cette mod. dans tout le texte.
 Anciennement section 4.
 Anciennement art. 8.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995
@@ -348,9 +338,8 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1
 Anciennement art. 9.
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juil. 1995
 (RO 1995 1826; FF 1994 IV 995).
-Nouvelle teneur selon le ch. I 1 de la LF du 24 mars 2006 relative à la nouvelle
-réglementation concernant le rapport sur la politique économique extérieure, en vigueur
-depuis le 1er janv. 2007 (RO 2006 4097; FF 2006 1797).
+Nouvelle teneur selon le ch. I 1 de la LF du 24 mars 2006 relative à la nouvelle réglementation concernant le rapport sur la politique économique extérieure, en vigueur depuis le
+1er janv. 2007 (RO 2006 4097; FF 2006 1797).
 Nouvelle teneur selon le ch. I de la LF du 30 avr. 1997, en vigueur depuis le 1er oct. 1997
 (RO 1997 2236; FF 1997 II 1).
 
@@ -358,7 +347,12 @@ Nouvelle teneur selon le ch. I de la LF du 30 avr. 1997, en vigueur depuis le 1e
 
 632.10
 
+d.
+
 Tarifs douaniers
+
+des quantités soumises à des contingents tarifaires ou les répartitions dans le
+temps sont nouvellement fixées.
 
 2 L’Assemblée fédérale approuve les accords et décide si les mesures, pour autant
 
@@ -430,18 +424,19 @@ Tarif des douanes suisses35
 35
 
 Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles
-(RS 170.512), le tarif général n’est pas publié au RO. Les mod. peuvent être consultées
-auprès de la Direction générale des douanes, 3003 Berne et elles sont reprises dans le tarif
-général qui est publié sur Internet à l’adresse www.ezv.admin.ch. Elles sont également insérées dans le tarif des douanes, publié en vertu de l’art. 15, al. 2, de la L du 9 oct. 1986
-sur le tarif des douanes et qui peut être consulté sur Internet à l’adresse www.tares.ch.
+(RS 170.512), le tarif général n’est pas publié au RO. Il peut être consulté auprès de la Direction générale des douanes, 3003 Berne. En outre, les mod. sont reprises dans le tarif
+général qui est publié sur Internet à l’adresse www.ezv.admin.ch. Elles seront également
+insérées dans le tarif des douanes, édité en vertu de l’art. 15, al. 2, de la loi du 9 oct. 1986
+sur le tarif des douanes (LTaD), qui peut être consulté sur Internet à l’adresse
+www.tares.ch.
 (RO 1987 1876 2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599
 art. 1, 1992 1232 art. 1, 1993 955 annexe 2004 art. 1, 1994 1430 art. 1 1634 ch. I 9 2785
 art. 1, 1995 1829 art. 1 4932 art. 1 et 2 5366 art. 1, 1996 3045 annexe ch. 1 3310 art. 1
 3371 annexe 2 ch. 3, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1, 1998 1592 art. 1,
 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409 art. 1 al. 2,
 2002 3643, 2003 529 art. 1, 2005 503 art. 1 et 2 5447 art. 1, 2006 867 2995 art. 1 à 3,
-2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 ch. I al. 1, 2011 3331 art. 1 et 2, 5249
-ch. I al. 1 et 5923 art. 1, 2016 1401 ch. II).
+2007 2271 art. 1 2885 art. 1 2887 art. 1, 2010 5057 ch. I al. 1, 2011 3331 art. 1 et 2,
+5249 ch. I al. 1 et 5923 art. 1, 2016 1401 ch. II 2445 art. 1 et 2 2647 art. 1).
 
 7
 
