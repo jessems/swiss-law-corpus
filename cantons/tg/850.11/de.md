@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/91573/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/91576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18387"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 öffentliche Sozialhilfe (Sozialhilfeverordnung)
-vom 15. Oktober 1985 (Stand 1. April 2016)
+vom 15. Oktober 1985 (Stand 1. Januar 2017)
 
 1. Massnahmen
 1.1. Allgemeine Hilfeleistungen
@@ -72,23 +72,23 @@ aus Integrationszulagen und/oder aus Einkommens-Freibeträgen zusammen.
 § 2b *
 Materielle Grundsicherung
 1 Die Höhe der materiellen Grundsicherung (Grundbedarf für den Lebensunterhalt,
-Wohnungskosten und Kosten für die medizinische Grundversorgung) bemisst sich in
-der Regel nach den SKOS-Richtlinien. Für junge Erwachsene gilt § 2k. *
+Wohnungskosten und Kosten für medizinische Grundversorgung) bemisst sich in der
+Regel nach den SKOS-Richtlinien. Ergänzend und insoweit abweichend davon gilt
+für Wohnungskosten Absatz 4 und für junge Erwachsene § 2k. *
 2 Abweichungen sind zu begründen.
 3 Der Anspruch auf Unterstützung entfällt, wenn die eigenen Mittel zur Deckung der
 materiellen Grundsicherung ausreichen (Austrittsschwelle). Eigenes Vermögen wird
 voll angerechnet. Bei Personen, die sich durch Erwerbseinkommen von der Sozialhilfe ablösen können, hat die Unterstützungseinheit Anspruch auf Übernahme der
 Krankenkassenprämie für den Folgemonat. *
+4 Sozialhilfebeziehende sind verpflichtet, die Wohnungskosten so tief wie möglich
+zu halten. Die Gemeinden legen auf ihrem Gemeindegebiet nach Haushaltsgrösse
+abgestufte maximale ortsübliche Wohnungskosten fest. Ist günstigerer Wohnraum
+vorhanden, besteht kein Rechtsanspruch auf Geltendmachung der maximalen Wohnungskosten. *
 § 2c *
 Situationsbedingte Leistungen
-1 Situationsbedingte Leistungen stehen in direktem Zusammenhang zu den besonderen gesundheitlichen, wirtschaftlichen oder familiären Verhältnissen der unterstützungsbedürftigen Person.
-2 Sie werden soweit ausgerichtet, als sie ausgewiesen und zwingend notwendig sind.
-§ 2d *
-Integrationszulagen für Nichterwerbstätige
-1 Personen, die sich nachweislich besonders um ihre soziale oder berufliche Integra tion bemühen, kann eine finanzielle Anerkennung von Fr. 30.– bis Fr. 300.– pro Monat ausgerichtet werden. Jugendliche und junge Erwachsene bis zum vollendeten
-30. Altersjahr erhalten die Hälfte der Integrationszulagen gemäss § 2e Absatz 1. *
-2 Die Gemeinden regeln die Voraussetzungen und Bedingungen für die Ausrichtung
-von Integrationszulagen. *
+1 Situationsbedingte Leistungen stehen in direktem Zusammenhang zu den besonderen gesundheitlichen, wirtschaftlichen oder familiären Verhältnissen der unterstützungsbedürftigen Person. Zahnarztkosten, welche nicht der Erhaltung der Kaufähigkeit dienen oder schmerzstillend sind, werden nicht übernommen. *
+2 Situationsbedingte Leistungen werden soweit ausgerichtet, als sie ausgewiesen und
+zwingend notwendig sind. Für die Mehrkosten auswärts eingenommener Hauptmahlzeiten gilt ein Ansatz zwischen sechs und zehn Franken. *
 
 2
 
@@ -96,6 +96,12 @@ RRV Sozialhilfe (SHV)
 
 850.11
 
+§ 2d *
+Integrationszulagen für Nichterwerbstätige
+1 Personen, die sich nachweislich besonders um ihre soziale oder berufliche Integra tion bemühen, kann eine finanzielle Anerkennung von Fr. 30.– bis Fr. 300.– pro Monat ausgerichtet werden. Jugendliche und junge Erwachsene bis zum vollendeten
+30. Altersjahr erhalten die Hälfte der Integrationszulagen gemäss § 2e Absatz 1. *
+2 Die Gemeinden regeln die Voraussetzungen und Bedingungen für die Ausrichtung
+von Integrationszulagen. *
 § 2e *
 Anerkannte Integrationsbemühungen
 1 Als Integrationsbemühungen gelten bei Nachweis durch die ansprechende Person
@@ -134,14 +140,8 @@ Integrationszulage.
 § 2f *
 Einkommens-Freibetrag
 1 Auf Einkommen von unterstützten Personen aus dem ersten Arbeitsmarkt wird ein
-Einkommens-Freibetrag gewährt. Jugendliche und junge Erwachsene bis zum
-vollendeten 30. Altersjahr, welche einer Erwerbstätigkeit nachgehen, haben Anspruch auf die Hälfte des Einkommens-Freibetrages gemäss Absatz 2. *
+Einkommens-Freibetrag gewährt. *
 2 Bei einem Beschäftigungsgrad von 100 % (180 oder mehr Stunden pro Monat) beträgt der monatliche Einkommens-Freibetrag Fr. 400.–. Bei tieferen Beschäftigungsgraden erfolgt eine proportionale Kürzung.
-3 Die Teilnahme an Arbeits- und Beschäftigungsprogrammen berechtigt nicht zur
-Geltendmachung von Einkommens-Freibeträgen.
-§ 2g *
-Obergrenze für Einkommens-Freibeträge und Integrationszulagen
-1 Die Obergrenze der kumulierten Integrationszulagen und der Einkommens-Freibeträge beträgt pro Haushalt und Monat Fr. 850.–. *
 
 3
 
@@ -149,6 +149,13 @@ Obergrenze für Einkommens-Freibeträge und Integrationszulagen
 
 RRV Sozialhilfe (SHV)
 
+Die Teilnahme an Arbeits- und Beschäftigungsprogrammen berechtigt nicht zur
+Geltendmachung von Einkommens-Freibeträgen.
+3
+
+§ 2g *
+Obergrenze für Einkommens-Freibeträge und Integrationszulagen
+1 Die Obergrenze der kumulierten Integrationszulagen und der Einkommens-Freibeträge beträgt pro Haushalt und Monat Fr. 850.–. *
 § 2h *
 Unterstützungskürzungen
 1 Liegen qualifizierte Kürzungsgründe vor, kann der Grundbedarf für den Lebensunterhalt um maximal 40 % für begrenzte Zeit beziehungsweise bis zur Erfüllung der
@@ -171,15 +178,6 @@ Junge Erwachsene
 1 Jungen alleinstehenden Erwachsenen zwischen 18 und 30 Jahren ist zuzumuten, in
 einer günstigen Unterkunft (Wohngemeinschaft, Zimmer) zu wohnen. *
 2 Junge Erwachsene erhalten zur Deckung ihres Lebensunterhaltes den auf sie anteilmässig anfallenden Grundbedarf, höchstens jedoch den Pro-Kopfbetrag eines Dreipersonenhaushaltes. In begründeten Einzelfällen kann diese Regelung auch für Personen über 30 Jahren angeordnet werden. *
-3 Diese Regelung gilt nicht für junge Erwachsene, welche infolge unverschuldeten
-Verlusts ihrer Arbeitsstelle ihre wirtschaftliche Selbständigkeit verloren haben.
-§ 2l *
-
-Touristen, Personen mit Kurzaufenthaltsbewilligung, ausländische
-Arbeitssuchende
-1 Unter Vorbehalt abweichender Bestimmungen des Bundesrechts sind folgende Personen von der ordentlichen Sozialhilfe ausgeschlossen:
-1.
-Touristen mit Wohnsitz oder Aufenthalt im Ausland;
 1)
 
 4
@@ -190,10 +188,20 @@ RRV Sozialhilfe (SHV)
 
 850.11
 
-2.
-3.
+Diese Regelung gilt nicht für junge Erwachsene, welche infolge unverschuldeten
+Verlusts ihrer Arbeitsstelle ihre wirtschaftliche Selbständigkeit verloren haben.
+3
 
+§ 2l *
+
+Touristen, Personen mit Kurzaufenthaltsbewilligung, ausländische
+Arbeitssuchende
+1 Unter Vorbehalt abweichender Bestimmungen des Bundesrechts sind folgende Personen von der ordentlichen Sozialhilfe ausgeschlossen:
+1.
+Touristen mit Wohnsitz oder Aufenthalt im Ausland;
+2.
 Personen mit Kurzaufenthaltsbewilligung;
+3.
 Arbeitssuchende nach Artikel 2 Absatz 1 Anhang I zum Abkommen
 vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedsstaaten andererseits über die Freizügigkeit (FZA) 1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) 2).
 2 Die Fürsorgebehörde leistet Nothilfe im Sinne von Artikel 12 BV 3). Sofern die
@@ -209,11 +217,6 @@ Arten der Unterstützung
 § 4
 Kostengutsprache
 1 Bedarf der Hilfsbedürftige einer Behandlung durch einen Arzt oder Zahnarzt, benötigt er Medikamente oder ist ein Eintritt in ein Spital, eine Klinik oder ein Heim erforderlich, so kann die Unterstützung durch eine Kostengutsprache geleistet werden.
-§ 5
-Subsidiäre Kostengutsprache
-1 Für Personen in unsicheren oder schlechten finanziellen Verhältnissen kann die
-Fürsorgebehörde eine subsidiäre Kostengutsprache erteilen.
-2 Bezahlt der Schuldner die Rechnung nicht innert 30 Tagen, so hat dies der Gläubiger der Fürsorgebehörde umgehend zu melden.
 
 1)
 2)
@@ -229,16 +232,21 @@ SR 101
 
 RRV Sozialhilfe (SHV)
 
-Die Fürsorgebehörde ist zur Übernahme der ausstehenden Kosten verpflichtet, sobald der Gläubiger die Zahlungsunfähigkeit des Schuldners glaubhaft gemacht hat.
+§ 5
+Subsidiäre Kostengutsprache
+1 Für Personen in unsicheren oder schlechten finanziellen Verhältnissen kann die
+Fürsorgebehörde eine subsidiäre Kostengutsprache erteilen.
+2 Bezahlt der Schuldner die Rechnung nicht innert 30 Tagen, so hat dies der Gläubiger der Fürsorgebehörde umgehend zu melden.
+3 Die Fürsorgebehörde ist zur Übernahme der ausstehenden Kosten verpflichtet, sobald der Gläubiger die Zahlungsunfähigkeit des Schuldners glaubhaft gemacht hat.
 Ist die Meldung über die Säumigkeit des Schuldners verspätet eingegangen, so be zahlt die Fürsorgebehörde lediglich die seither entstandenen Kosten.
-3
-
 § 6
 Auflagen, Weisungen
 1 Die Unterstützung kann mit Auflagen und Weisungen verbunden werden.
 § 6a *
 Kürzung von Leistungen
-1 Die Leistungen sind zu kürzen, wenn jemand durch eigenes Verschulden in der Anspruchsberechtigung für Taggelder gemäss Arbeitslosenversicherungsgesetz 1) eingestellt worden ist. Der Entscheid der kantonalen Arbeitslosenkasse über die Einstellung gilt als Verwarnung gemäss § 25 Absatz 3 des Sozialhilfegesetzes.
+1 Die Leistungen sind zu kürzen, wenn jemand durch eigenes Verschulden in der
+Anspruchsberechtigung für Taggelder gemäss Arbeitslosenversicherungsgesetz 1) eingestellt worden ist. Der Entscheid einer Arbeitslosenkasse oder der kantonalen
+Amtsstelle über die Einstellung gilt als Verwarnung gemäss § 25 Absatz 3 des Sozialhilfegesetzes. *
 § 6b *
 Beschäftigungsprogramme
 1 Erhalten Teilnehmer von Beschäftigungsprogrammen als Gegenleistung wirtschaftliche Sozialhilfe gemäss ihrem Unterstützungsbedarf, sind sowohl die Programmkosten wie auch die Unterstützungsleistungen im Sinne des Bundesgesetzes über die
@@ -248,10 +256,6 @@ Zuständigkeit für die Unterstützung Bedürftiger (ZUG) weiterverrechenbar. Au
 Personen, die der Asylgesetzgebung unterstehen
 1 Personen, die der Asylgesetzgebung 2) unterstehen, haben Anspruch auf die Sicherung ihrer Existenz. Dazu gehören Geld- oder Naturalleistungen, die für ein men schenwürdiges Leben unabdingbar sind.
 2 Das Departement bezeichnet Art und Höhe dieser Leistungen.
-§ 6d *
-Zuständigkeiten
-1 Der Kanton unterstützt und betreut Personen, die der Asylgesetzgebung unterstehen, in der Regel vorerst in kantonalen Unterkünften. Er kann die Führung dieser
-Unterkünfte Dritten übertragen.
 1)
 2)
 
@@ -264,10 +268,13 @@ RRV Sozialhilfe (SHV)
 
 850.11
 
-Die Betreuten können in der Folge den Gemeinden zugewiesen werden. Damit geht
+§ 6d *
+Zuständigkeiten
+1 Der Kanton unterstützt und betreut Personen, die der Asylgesetzgebung unterstehen, in der Regel vorerst in kantonalen Unterkünften. Er kann die Führung dieser
+Unterkünfte Dritten übertragen.
+2 Die Betreuten können in der Folge den Gemeinden zugewiesen werden. Damit geht
 die Pflicht zur Betreuung an die Gemeinden über.
 3 Der Regierungsrat legt den Verteilschlüssel fest.
-2
 
 1.2. Besondere Massnahmen
 1.2.1. … *
@@ -316,16 +323,17 @@ die Pflicht zur Betreuung an die Gemeinden über.
 
 …
 
+7
+
+850.11
+
+RRV Sozialhilfe (SHV)
+
 § 18 *
 
 …
 
-7
-
-850.11
 § 19 *
-
-RRV Sozialhilfe (SHV)
 
 …
 
@@ -361,7 +369,6 @@ Fristansetzung zur Verbesserung zurückweisen.
 1 Zur Berechnung des Lastenausgleichs gemäss § 20a des Gesetzes bestimmt das
 kantonale Fürsorgeamt den Zeitpunkt für die Meldung der jährlichen, anrechenbaren
 Ausgaben für anerkannte Flüchtlinge während fünf Jahren nach Erlangung der Niederlassungsbewilligung.
-
 1)
 
 8
@@ -562,7 +569,8 @@ RRV Sozialhilfe (SHV)
 
 850.11
 
-Angebot und Konzept der Einrichtung entsprechen einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons und stimmen mit seiner Angebotsplanung überein;
+Angebot und Konzept der Einrichtung entsprechen einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons und stimmen mit seiner
+Angebotsplanung überein;
 die Einrichtung erfüllt die Voraussetzungen der Gemeinnützigkeit und bietet
 Gewähr für die zweckentsprechende und effiziente Verwendung der finanziellen Beiträge;
 die Einrichtung führt eine Kostenrechnung gemäss den Vorgaben des kantonalen Fürsorgeamtes.
@@ -818,8 +826,12 @@ Erlass
 § 2a Abs. 3
 § 2b
 § 2b Abs. 1
+§ 2b Abs. 1
 § 2b Abs. 3
+§ 2b Abs. 4
 § 2c
+§ 2c Abs. 1
+§ 2c Abs. 2
 § 2d
 § 2d Abs. 1
 § 2d Abs. 2
@@ -850,8 +862,12 @@ Beschluss
 26.01.2016
 06.09.2005
 26.01.2016
+01.11.2016
 26.01.2016
+01.11.2016
 06.09.2005
+01.11.2016
+01.11.2016
 06.09.2005
 26.01.2016
 26.01.2016
@@ -869,8 +885,12 @@ Inkrafttreten
 01.04.2016
 01.01.2006
 01.04.2016
+01.01.2017
 01.04.2016
+01.01.2017
 01.01.2006
+01.01.2017
+01.01.2017
 01.01.2006
 01.04.2016
 01.04.2016
@@ -889,7 +909,11 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -907,8 +931,12 @@ ABl. 4/2016
 ABl. 4/2016
 ABl. 36/2005
 ABl. 4/2016
+ABl. 44/2016
 ABl. 4/2016
+ABl. 44/2016
 ABl. 36/2005
+ABl. 44/2016
+ABl. 44/2016
 ABl. 36/2005
 ABl. 4/2016
 ABl. 4/2016
@@ -968,12 +996,12 @@ und Person"
 § 2e Abs. 4
 § 2f
 § 2f Abs. 1
+§ 2f Abs. 1
 § 2g
 § 2g Abs. 1
 § 2h
 § 2h Abs. 1
 § 2h Abs. 2
-§ 2h Abs. 3
 
 Beschluss
 26.01.2016
@@ -1039,10 +1067,10 @@ ABl. 4/2016
 26.01.2016
 06.09.2005
 26.01.2016
+01.11.2016
 06.09.2005
 26.01.2016
 06.09.2005
-26.01.2016
 26.01.2016
 26.01.2016
 
@@ -1050,10 +1078,10 @@ ABl. 4/2016
 01.04.2016
 01.01.2006
 01.04.2016
+01.01.2017
 01.01.2006
 01.04.2016
 01.01.2006
-01.04.2016
 01.04.2016
 01.04.2016
 
@@ -1061,21 +1089,21 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
-geändert
 eingefügt
+geändert
+geändert
 
 ABl. 4/2016
 ABl. 4/2016
 ABl. 36/2005
 ABl. 4/2016
+ABl. 44/2016
 ABl. 36/2005
 ABl. 4/2016
 ABl. 36/2005
-ABl. 4/2016
 ABl. 4/2016
 ABl. 4/2016
 
@@ -1083,6 +1111,7 @@ ABl. 4/2016
 
 850.11
 Element
+§ 2h Abs. 3
 § 2h Abs. 4
 § 2i
 § 2i Abs. 1
@@ -1092,6 +1121,7 @@ Element
 § 2l
 § 3 Abs. 3
 § 6a
+§ 6a Abs. 1
 § 6b
 § 6b Abs. 2
 § 6c
@@ -1126,14 +1156,13 @@ Titel 1.2.1.
 § 28c
 § 28d
 § 28d
-§ 28e
-§ 28e Abs. 2
 
 22
 
 RRV Sozialhilfe (SHV)
 
 Beschluss
+26.01.2016
 26.01.2016
 06.09.2005
 10.12.2013
@@ -1143,6 +1172,7 @@ Beschluss
 10.12.2013
 02.11.1999
 17.12.1996
+01.11.2016
 21.12.2010
 06.09.2005
 02.11.1999
@@ -1177,10 +1207,9 @@ Beschluss
 29.08.1995
 29.08.1995
 04.12.2012
-29.08.1995
-02.11.1999
 
 Inkrafttreten
+01.04.2016
 01.04.2016
 01.01.2006
 01.01.2014
@@ -1190,6 +1219,7 @@ Inkrafttreten
 01.01.2014
 01.01.2000
 01.01.1997
+01.01.2017
 01.01.2011
 01.01.2006
 01.01.2000
@@ -1224,23 +1254,23 @@ Inkrafttreten
 01.10.1995
 01.10.1995
 01.01.2013
-01.10.1995
-01.01.2000
 
 Änderung
 eingefügt
 eingefügt
-geändert
 eingefügt
 geändert
-geändert
-eingefügt
-eingefügt
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1271,10 +1301,9 @@ geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
 
 Amtsblatt
+ABl. 4/2016
 ABl. 4/2016
 ABl. 36/2005
 ABl. 50/2013
@@ -1284,6 +1313,7 @@ ABl. 4/2016
 ABl. 50/2013
 ABl. 44/1999
 ABl. 1/1997
+ABl. 44/2016
 ABl. 52/2010
 ABl. 36/2005
 ABl. 44/1999
@@ -1318,14 +1348,14 @@ ABl. 36/2011
 ABl. 35/1995
 ABl. 35/1995
 ABl. 49/2012
-ABl. 35/1995
-ABl. 44/1999
 
 850.11
 
 RRV Sozialhilfe (SHV)
 
 Element
+§ 28e
+§ 28e Abs. 2
 § 28f
 § 28g
 § 28h
@@ -1369,10 +1399,10 @@ Element
 § 35b
 § 37a
 § 37b
-§ 41
-§ 43a
 
 Beschluss
+29.08.1995
+02.11.1999
 29.08.1995
 29.08.1995
 29.08.1995
@@ -1416,10 +1446,10 @@ Beschluss
 06.09.2011
 02.11.1999
 02.11.1999
-02.11.1999
-06.09.2005
 
 Inkrafttreten
+01.10.1995
+01.01.2000
 01.10.1995
 01.10.1995
 01.10.1995
@@ -1463,13 +1493,13 @@ Inkrafttreten
 01.01.2012
 01.01.2000
 01.01.2000
-01.01.2000
-01.01.2006
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1510,10 +1540,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
-geändert
 
 Amtsblatt
+ABl. 35/1995
+ABl. 44/1999
 ABl. 35/1995
 ABl. 35/1995
 ABl. 35/1995
@@ -1557,13 +1587,13 @@ ABl. 36/2011
 ABl. 36/2011
 ABl. 44/1999
 ABl. 44/1999
-ABl. 44/1999
-ABl. 36/2005
 
 23
 
 850.11
 Element
+§ 41
+§ 43a
 § 43b
 § 43c
 § 43c
@@ -1577,6 +1607,8 @@ Element
 RRV Sozialhilfe (SHV)
 
 Beschluss
+02.11.1999
+06.09.2005
 06.08.2007
 06.09.2011
 10.12.2013
@@ -1586,6 +1618,8 @@ Beschluss
 10.12.2013
 
 Inkrafttreten
+01.01.2000
+01.01.2006
 11.08.2007
 01.01.2012
 01.01.2014
@@ -1595,6 +1629,8 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+aufgehoben
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -1604,6 +1640,8 @@ Titel geändert
 geändert
 
 Amtsblatt
+ABl. 44/1999
+ABl. 36/2005
 ABl. 32/2007
 ABl. 36/2011
 ABl. 50/2013
