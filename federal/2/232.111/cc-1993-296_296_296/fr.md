@@ -5,1417 +5,909 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordonnance du 23 décembre 1992 sur la protection des marques et des indications de provenance (OPM)"
 short: "OPM"
 lang: "fr"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20140901-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20170101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la protection des marques
-
 232.111
+
+Ordonnance<br>sur la protection des marques et des indications de provenance**[^1]**
 
 (OPM)
-du 23 décembre 1992 (Etat le 1er septembre 2014)
+
+du 23 décembre 1992 (Etat le 1<sup>er</sup> janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 38, al. 2 et 3, 39, al. 3, 51 et 73 de la loi fédérale
-du 28 août 1992 sur la protection des marques et des indications de provenance
-(loi sur la protection des marques, LPM)1,
-vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches
-de l’Institut fédéral de la Propriété intellectuelle (LIPI)2,3
+
+vu les art. 35*c*, 38, al. 2, 39, al. 3, 50, al. 1 et 2, et 51 de la loi du 28 août 1992 sur la protection des marques (LPM)[^2], <br>vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut Fédéral de la Propriété Intellectuelle[^3],[^4]
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Compétence
 
-Art. 1
+<sup>1</sup> L’Institut fédéral de la Propriété intellectuelle (IPI)[^5] exécute les travaux administratifs découlant de la LPM et de la présente ordonnance.[^6]
 
-Compétence
+<sup>2</sup> Les art. 70 à 72 LPM et les art. 54 à 57 de la présente ordonnance sont du ressort de l’Administration fédérale des douanes.
 
-1 L’Institut fédéral de la Propriété intellectuelle (IPI)4 exécute les travaux admi-
+###### Art. 2[^7] Calcul des délais
 
-nistratifs découlant de la LPM et de la présente ordonnance.5
-2 Les art. 70 à 72 LPM et les art. 54 à 57 de la présente ordonnance sont du ressort
+Lorsqu’un délai se calcule en mois ou en années, il prend fin le jour du dernier mois dont la date correspond au jour à partir duquel il a commencé à courir. S’il n’y a pas, dans le dernier mois, de jour correspondant, le délai prend fin le dernier jour dudit mois.
 
-de l’Administration fédérale des douanes.
-Art. 26
+###### Art. 3 Langue
 
-Calcul des délais
+<sup>1</sup> Les écrits adressés à l’IPI doivent être rédigés dans une langue officielle de la Confédération. L’art. 47, al. 3, est réservé.[^8]
 
-Lorsqu’un délai se calcule en mois ou en années, il prend fin le jour du dernier mois
-dont la date correspond au jour à partir duquel il a commencé à courir. S’il n’y a pas,
-dans le dernier mois, de jour correspondant, le délai prend fin le dernier jour dudit
-mois.
+<sup>2</sup> L’IPI peut exiger que les documents remis à titre de preuve qui ne sont pas rédigés dans une langue officielle soient traduits et que l’exactitude de la traduction soit attestée; l’art. 14, al. 3, est réservé. Lorsque, malgré l’injonction, la traduction ou l’attestation n’est pas produite, le document n’est pas pris en considération.
 
-RO 1993 296
-1
-RS 232.11
-2
-RS 172.010.31
-3
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5158).
-4
-La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette mod. dans tout le texte.
-5
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5158).
-6
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
+###### Art. 4[^9] Pluralité de déposants ou de titulaires d’une marque
 
-1
+<sup>1</sup> Lorsque plusieurs personnes déposent une marque ou sont titulaires d’un droit sur une marque, elles doivent soit désigner celle d’entre elles à qui l’IPI peut envoyer toutes les communications, qui ont effet pour chacune des personnes, soit désigner un mandataire commun.
 
-232.111
-Art. 3
+<sup>2</sup> Tant que l’une ou l’autre de ces options n’a pas été choisie, l’IPI désigne une personne comme destinataire des communications au sens de l’al. 1. Si l’une des autres personnes s’y oppose, l’IPI invite tous les intéressés à agir conformément à l’al. 1.
 
-Propriété industrielle
+###### Art. 5[^10] Procuration
 
-Langue
+<sup>1</sup> Si un déposant ou un titulaire se fait représenter devant l’IPI, ce dernier peut exiger une procuration écrite.
 
-1 Les écrits adressés à l’IPI7 doivent être rédigés dans une langue officielle suisse.
+<sup>2</sup> Est inscrite en tant que mandataire au registre visé à l’art. 40 la personne qui a été autorisée par le déposant ou par le titulaire de la marque à présenter en son nom toutes les déclarations à l’IPI et à recevoir toutes les communications de l’IPI, déclarations et communications prévues dans la LPM ou la présente ordonnance. Si aucune restriction n’est expressément communiquée à l’IPI, l’autorisation est réputée de portée générale.
 
-L’art. 47, al. 3, est réservé.
-2 L’IPI peut exiger que les documents remis à titre de preuve qui ne sont pas rédigés
+###### Art. 6[^11] Signature
 
-dans une langue officielle soient traduits et que l’exactitude de la traduction soit
-attestée; l’art. 14, al. 3, est réservé. Lorsque, malgré l’injonction, la traduction ou
-l’attestation n’est pas produite, le document n’est pas pris en considération.
-Art. 48
+<sup>1</sup> Les documents doivent être signés.
 
-Représentation d’une pluralité de déposants ou de titulaires
+<sup>2</sup> Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été présenté est reconnue à condition qu’un document au contenu identique et signé soit fourni dans le délai d’un mois suivant l’injonction de l’IPI.
 
-1 Lorsque plusieurs personnes sont déposantes d’une marque ou titulaires d’un droit
+<sup>3</sup> Il n’est pas obligatoire de signer la demande d’enregistrement. L’IPI peut désigner d’autres documents qui ne doivent pas obligatoirement être signés.
 
-sur une marque, l’IPI les invite à désigner un mandataire commun pour les représenter devant lui.
-2 Aussi longtemps qu’ils n’ont pas désigné de mandataire, les codéposants ou cotitu-
+###### Art. 6a[^12] Preuves
 
-laires doivent agir en commun devant l’IPI.
-Art. 59
+<sup>1</sup> L’IPI peut exiger la production de preuves en cas de doutes fondés quant à l’exactitude d’un document.
 
-Procuration
+<sup>2</sup> Il communique le motif de ses doutes, donne l’occasion d’y répondre et impartit un délai en vue de la production des preuves exigées.
 
-Si un déposant ou un titulaire se fait représenter devant l’IPI ou s’il doit se faire
-représenter aux termes de la loi, l’IPI peut exiger une procuration écrite.
-Art. 610
+###### Art. 7[^13] Taxes
 
-Signature
+L’ordonnance de l’IPI du 14 juin 2016 sur les taxes[^14] s’applique aux taxes prévues par la LPM ou par la présente ordonnance.
 
-1 Les documents doivent être signés.
-2 Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été
-présenté est reconnue à condition qu’un document au contenu identique et signé soit
-fourni dans le délai d’un mois suivant l’injonction de l’IPI.
-3 Il n’est pas obligatoire de signer la demande d’enregistrement. L’IPI peut désigner
+###### Art. 7a[^15] Communication électronique
 
-d’autres documents qui ne doivent pas obligatoirement être signés.
-Art. 711
+<sup>1</sup> L’IPI peut autoriser la communication électronique.
 
-Taxes
+<sup>2</sup> Il détermine les modalités techniques et les publie de façon appropriée.[^16]
 
-L’ordonnance du 25 octobre 1995 sur les taxes de l’Institut fédéral de la Propriété
-intellectuelle12 s’applique aux taxes prévues par la loi ou par la présente ordonnance.
+# Chapitre 2 Enregistrement des marques
 
-7
-8
-9
-10
-11
-12
+## Section 1 Procédure d’enregistrement
 
-2
+###### Art. 8 Dépôt
 
-Nouvelle expression selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5158). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5158).
-[RO 1995 5174, 1997 773]. Voir actuellement le R du 28 avril 1997 (RS 232.148).
+<sup>1</sup> Le dépôt doit être présenté au moyen du formulaire officiel, d’un formulaire agréé par l’IPI ou d’un formulaire conforme au règlement d’exécution relatif au Traité de Singapour du 27 mars 2006 sur le droit des marques[^17].[^18]
 
-Protection des marques. O
+<sup>2</sup> Si un dépôt valable quant à sa forme contient toutes les indications requises, l’IPI peut renoncer à exiger la présentation du formulaire.[^19]
 
-Art. 7a13
+###### Art. 8a[^20] Transformation d’un enregistrement international en demande d’enregistrement national
 
-232.111
+Une demande d’enregistrement au sens de l’art. 46*a* LPM porte comme date de dépôt celle de l’enregistrement international ou celle de l’extension de la protection au territoire suisse.
 
-Communication électronique
+###### Art. 9 Demande d’enregistrement
 
-1 L’IPI peut autoriser la communication électronique.
-2 Il détermine les modalités techniques et les publie de façon appropriée.14
+<sup>1</sup>
 
-Chapitre 2
-Section 1
+La demande d’enregistrement doit contenir:[^21]
 
-Enregistrement des marques
-Procédure d’enregistrement
+- a. la requête en enregistrement de la marque;
+- b. le nom et le prénom ou la raison de commerce ainsi que l’adresse du déposant;
+- c.[^22] …
+- d.[^23] …
 
-Art. 8
+<sup>2</sup>
 
-Dépôt
+Le cas échéant, elle doit être complétée par:
 
-1 Le dépôt doit être présenté au moyen du formulaire officiel, d’un formulaire agréé
+- a.[^24] le domicile de notification en Suisse du déposant;
+- a<sup>bis</sup>.[^25] en cas de pluralité de déposants: la désignation du destinataire des communications selon l’art. 4, al. 1, et, le cas échéant, son domicile de notification;
+- a<sup>ter</sup>.[^26] le nom et l’adresse du mandataire et, le cas échéant, son domicile de notification en Suisse;
+- b. la déclaration de priorité (art. 12 à 14);
+- c. l’indication qu’il s’agit d’une marque de garantie ou d’une marque collective;
+- c<sup>bis</sup>.[^27] l’indication qu’il s’agit d’une marque géographique;
+- d.[^28] la preuve de la radiation de l’enregistrement international et de l’extension de la protection en Suisse. Lorsque la priorité de l’enregistrement international est revendiquée, aucun autre document de priorité n’est requis.
 
-par l’IPI ou d’un formulaire conforme au règlement d’exécution relatif au Traité de
-Singapour du 27 mars 2006 sur le droit des marques15.16
-2 L’IPI délivre un certificat de dépôt au déposant.
+###### Art. 10[^29] Reproduction de la marque
 
-Art. 8a17
+<sup>1</sup> La marque doit pouvoir être représentée graphiquement. L’IPI peut autoriser d’autres modes de représentation pour des formes de marques particulières.[^30]
 
-Transformation d’un enregistrement international en demande
-d’enregistrement national
+<sup>2</sup> Lorsqu’une représentation en couleur de la marque est revendiquée, la couleur ou la combinaison de couleurs doit être indiquée. L’IPI peut en outre exiger la remise de reproductions en couleur de la marque.
 
-Une demande d’enregistrement au sens de l’art. 46a LPM porte comme date de
-dépôt celle de l’enregistrement international ou celle de l’extension de la protection
-au territoire suisse.
-Art. 9
+<sup>3</sup> Lorsque la marque est d’un type particulier, par exemple s’il s’agit d’un signe en trois dimensions, il faut l’indiquer dans la demande d’enregistrement.
 
-Demande d’enregistrement
+###### Art. 11[^31] Liste des produits et des services
 
-1 La demande d’enregistrement contient:
+Les produits et les services pour lesquels la protection de la marque est revendiquée doivent être désignés en termes précis et munis du numéro de la classe selon l’Arrangement de Nice du 15 juin 1957 concernant la classification internationale des produits et des services[^32] (Arrangement de Nice).
 
-a.
+###### Art. 12 Priorité au sens de la Convention de Paris
 
-la requête en enregistrement de la marque;
+<sup>1</sup>
 
-b.
+La déclaration de priorité au sens de la Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle[^33] comprend les indications suivantes:
 
-le nom et le prénom ou la raison de commerce ainsi que l’adresse du déposant;
+- a. la date du premier dépôt;
+- b. le pays dans lequel ou pour lequel ce dépôt a été effectué.
 
-c.
+<sup>2</sup> Le document de priorité, délivré par les autorités compétentes, atteste le premier dépôt et indique le numéro de dépôt ou le numéro d’enregistrement.
 
-une liste des documents remis et des taxes payées avec l’indication des modalités de paiement;
+<sup>3</sup> …[^34]
 
-d.18 …
+###### Art. 13 Priorité découlant d’une exposition
 
-13
-14
-15
-16
-17
-18
+<sup>1</sup>
 
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Introduit par le ch. II de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
-(RO 1999 1443).
-RS 0.232.112.11
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 16 mars 2009
-(RO 2009 859).
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Abrogée par le ch. I de l’O du 8 mars 2002, avec effet au 1er juil. 2002 (RO 2002 1119).
+La déclaration de priorité découlant d’une exposition comprend:
 
-3
+- a. la désignation exacte de l’exposition;
+- b. l’indication des produits ou des services présentés sous la marque.
 
-232.111
+<sup>2</sup> Le document de priorité, délivré par les autorités compétentes, atteste que les produits ou services désignés par la marque ont été exposés et indique le jour de l’ouverture de l’exposition.
 
-Propriété industrielle
+###### Art. 14 Dispositions communes à la déclaration de priorité et au document de priorité
 
-2 Le cas échéant, elle doit être complétée par:
+<sup>1</sup> La déclaration de priorité doit être présentée dans les 30 jours suivant le dépôt de la marque. Si l’IPI demande un document de priorité, le déposant doit le produire dans un délai de six mois à compter de la date de dépôt. S’il ne produit pas les documents requis, le droit de priorité s’éteint.[^35]
 
-a.19 le domicile de notification en Suisse du déposant;
-abis.20 le nom et l’adresse du mandataire, éventuellement son domicile de notification en Suisse;
-b.
+<sup>2</sup> La déclaration de priorité peut se référer à plusieurs premiers dépôts.
 
-la déclaration de priorité (art. 12 à 14);
+<sup>3</sup> Les documents de priorité rédigés en anglais peuvent aussi être remis.
 
-c.
+###### Art. 14a[^36] Date de remise des envois postaux
 
-l’indication qu’il s’agit d’une marque de garantie ou d’une marque collective;
+Pour les envois postaux, est réputé date de la remise le jour auquel l’envoi a été remis à La Poste Suisse à l’attention de l’IPI.
 
-d.21 la preuve de la radiation de l’enregistrement international et de l’extension
-de la protection en Suisse. Lorsque la priorité de l’enregistrement international est revendiquée, aucun autre document de priorité n’est requis.
-Art. 1022
+###### Art. 15 Examen préliminaire
 
-Reproduction de la marque
+Lorsque le dépôt ne remplit pas les conditions prévues à l’art. 28, al. 2, LPM, l’IPI peut impartir un délai au déposant pour compléter les documents.
 
-1 La
+###### Art. 16 Examen formel
 
-marque doit pouvoir être représentée graphiquement. L’IPI peut autoriser
-d’autres modes de représentation pour des formes de marques particulières.23
+<sup>1</sup> Lorsque le dépôt ne satisfait pas aux conditions formelles prévues par la LPM et la présente ordonnance, l’IPI impartit un délai au déposant pour corriger le défaut.
 
-2 Lorsqu’une représentation en couleur de la marque est revendiquée, la couleur ou
+<sup>2</sup> Lorsque le défaut n’est pas corrigé dans le délai fixé par l’IPI, la demande d’enregistrement est rejetée totalement ou partiellement. L’IPI peut exceptionnellement impartir des délais supplémentaires.
 
-la combinaison de couleurs doit être indiquée. L’IPI peut en outre exiger la remise
-de reproductions en couleur de la marque.
-3 Lorsque la marque est d’un type particulier, par exemple s’il s’agit d’un signe en
+###### Art. 17[^37] Examen matériel
 
-trois dimensions, il faut l’indiquer dans la demande d’enregistrement.
-Art. 11
+<sup>1</sup> Lorsqu’il existe un motif de refus prévu à l’art. 30, al. 2, let. c à e, LPM, l’IPI impartit un délai au déposant pour corriger le défaut.
 
-Liste des produits et des services
+<sup>2</sup> Lorsqu’une demande d’enregistrement d’une appellation viticole étrangère à titre de marque géographique est déposée, l’IPI consulte l’Office fédéral de l’agriculture. Celui-ci vérifie que les conditions spécifiques prévues dans la législation viticole pour l’appellation viticole étrangère sont remplies.
 
-1 Les produits et les services pour lesquels la protection de la marque est revendi-
+<sup>3</sup> Lorsqu’un défaut n’est pas corrigé dans le délai imparti, la demande d’enregistrement est rejetée totalement ou partiellement. L’IPI peut exceptionnellement impartir des délais supplémentaires.
 
-quée doivent être désignés en termes précis.
-2 Les produits et les services doivent être répartis dans des groupes qui correspon-
-
-dent aux classes internationales selon l’Arrangement de Nice du 15 juin 1957 concernant la classification internationale des produits et des services auxquels s’appliquent les marques de fabrique ou de commerce24. Le numéro de la classe doit précéder les groupes et chaque groupe doit être rangé dans l’ordre des classes de cette
-classification.25
-
-19
-20
-21
-22
-23
-24
-25
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2243).
-Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2243).
-Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5019).
-RS 0.232.112.7/.9
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-
-Protection des marques. O
-
-Art. 12
-
-232.111
-
-Priorité au sens de la Convention de Paris
-
-1 La déclaration de priorité au sens de la Convention de Paris du 20 mars 1883 pour
-
-la protection de la propriété industrielle26 comprend les indications suivantes:
-a.
-
-la date du premier dépôt;
-
-b.
-
-le pays dans lequel ou pour lequel ce dépôt a été effectué.
-
-2 Le document de priorité, délivré par les autorités compétentes, atteste le premier
-
-dépôt et indique le numéro de dépôt ou le numéro d’enregistrement.
-3 L’IPI tient une liste des Etats qui accordent la réciprocité à la Suisse au sens de
-
-l’art. 7, al. 2, LPM.
-Art. 13
-
-Priorité découlant d’une exposition
-
-1 La déclaration de priorité découlant d’une exposition comprend:
-
-a.
-
-la désignation exacte de l’exposition;
-
-b.
-
-l’indication des produits ou des services présentés sous la marque.
-
-2 Le document de priorité, délivré par les autorités compétentes, atteste que les pro-
-
-duits ou services désignés par la marque ont été exposés et indique le jour de l’ouverture de l’exposition.
-Art. 14
-
-Dispositions communes à la déclaration de priorité
-et au document de priorité
-
-1 La déclaration de priorité doit être présentée dans les trente jours suivant le dépôt
-
-de la marque et le document de priorité doit être produit dans un délai de six mois à
-compter de la date de dépôt, faute de quoi le droit de priorité s’éteint.
-2 La déclaration de priorité peut se référer à plusieurs premiers dépôts.
-3 Les documents de priorité rédigés en anglais peuvent aussi être remis.
-
-Art. 14a27
-
-Date de la remise des envois postaux
-
-Pour les envois postaux, est réputée date de la remise le jour auquel l’envoi a été
-remis à la Poste Suisse à l’adresse de l’IPI.
-Art. 15
-
-Examen préliminaire
-
-Lorsque le dépôt ne remplit pas les conditions prévues à l’art. 28, al. 2, LPM, l’IPI
-peut impartir un délai au déposant pour compléter les documents.
-
-26
-27
-
-RS 0.232.01/.04
-Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4479).
-
-5
-
-232.111
-Art. 16
-
-Propriété industrielle
-
-Examen formel
-
-1 Lorsque le dépôt ne satisfait pas aux conditions formelles prévues par la LPM et la
-
-présente ordonnance, l’IPI impartit un délai au déposant pour corriger le défaut.
-2 Lorsque le défaut n’est pas corrigé dans le délai fixé par l’IPI, la demande d’en-
-
-registrement est rejetée totalement ou partiellement. L’IPI peut exceptionnellement
-impartir des délais supplémentaires.
-Art. 17
-
-Examen matériel
-
-1 Lorsqu’il existe un motif de refus prévu à l’art. 30, al. 2, let. c ou d, LPM, l’IPI
-
-impartit un délai au déposant pour corriger le défaut.
-2 Lorsque le défaut n’est pas corrigé dans le délai fixé par l’IPI, la demande d’en-
-
-registrement est rejetée totalement ou partiellement. L’IPI peut exceptionnellement
-impartir des délais supplémentaires.
-Art. 17a28
-
-Poursuite de la procédure
+###### Art. 17a[^38] Poursuite de la procédure
 
 En cas de requête en poursuite de la procédure d’une demande rejetée pour inobservation d’un délai (art. 41 LPM), une taxe de poursuite de la procédure est due.
-Art. 18
 
-Taxe de dépôt et taxe supplémentaire
+###### Art. 18[^39] Taxe de dépôt et surtaxe pour classe supplémentaire
 
-1 Le déposant doit payer la taxe de dépôt dans un délai fixé par l’IPI.29
-2 Lorsque la liste des produits et services concernant la marque déposée contient
+<sup>1</sup> Le déposant doit payer la taxe de dépôt dans un délai fixé par l’IPI.
 
-plus de trois classes, le déposant doit s’acquitter d’une taxe supplémentaire (taxe de
-classe) pour chaque classe en plus. L’IPI détermine le nombre de classes sujettes à
-taxation selon l’Arrangement de Nice du 15 juin 1957 concernant la classification
-internationale des produits et des services auxquels s’appliquent les marques de
-fabrique ou de commerce30.31
-3 Le déposant doit payer la taxe de classe dans un délai fixé par l’IPI. Cette somme
+<sup>2</sup> Lorsque la liste des produits ou des services concernant la marque déposée contient plus de trois classes, le déposant doit payer une surtaxe pour chaque classe supplémentaire. L’IPI détermine le nombre des classes sujettes à une surtaxe selon l’Arrangement de Nice.
 
-lui est restituée lorsque la demande n’aboutit pas à un enregistrement.32
-Art. 18a33
+<sup>3</sup> Le déposant doit payer la surtaxe pour les classes supplémentaires dans un délai fixé par l’IPI.
 
-Procédure accélérée
+###### Art. 18a[^40] Procédure accélérée
 
-1 Le déposant peut demander que l’examen soit entrepris selon une procédure accé-
+<sup>1</sup> Le déposant peut demander que l’examen soit entrepris selon une procédure accélérée.
 
-lérée.
-28
-29
-30
-31
-32
-33
+<sup>2</sup> La demande n’est réputée présentée que lorsque la taxe pour procédure d’examen accélérée et la taxe de dépôt ont été payées.[^41]
 
-6
+###### Art. 19 Enregistrement et publication
 
-Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5158).
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-RS 0.232.112.7/.9
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4479).
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Introduit par le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 2170).
+<sup>1</sup> Lorsqu’il n’y a aucun motif de refus, l’IPI enregistre la marque et publie l’enregistrement.
 
-Protection des marques. O
+<sup>2</sup> Il confirme l’enregistrement au titulaire de la marque. La confirmation contient les indications portées au registre.[^42]
 
-232.111
+## Section 2 Procédure d’opposition
 
-2 La demande n’est réputée présentée que lorsque la taxe pour procédure d’examen
-
-accélérée et la taxe de dépôt ont été payées.34
-Art. 19
-
-Enregistrement et publication
-
-1 Lorsqu’il n’y a aucun motif de refus, l’IPI enregistre la marque et publie l’enre-
-
-gistrement.
-2 Il délivre au titulaire de la marque une attestation d’enregistrement reproduisant les
-
-indications portées au registre.
-
-Section 2
-
-Procédure d’opposition
-
-Art. 20
-
-Forme et contenu
+###### Art. 20 Forme et contenu
 
 L’opposition doit être présentée en deux exemplaires et contenir:
-a. 35 le nom et le prénom ou la raison de commerce, l’adresse de l’opposant et, le
-cas échéant, son domicile de notification en Suisse;
-b.
 
-le numéro de l’enregistrement ou le numéro du dépôt sur lequel se fonde
-l’opposition;
+- a.[^43] le nom et le prénom ou la raison de commerce, l’adresse de l’opposant et, le cas échéant, son domicile de notification en Suisse;
+- b. le numéro de l’enregistrement ou le numéro du dépôt sur lequel se fonde l’opposition;
+- c. le numéro de l’enregistrement attaqué ainsi que le nom ou la raison de commerce du titulaire de cet enregistrement;
+- d. une déclaration précisant dans quelle mesure il est fait opposition à l’enregistrement;
+- e. une courte motivation de l’opposition.
 
-c.
+###### Art. 21[^44] Domicile de notification en Suisse
 
-le numéro de l’enregistrement attaqué ainsi que le nom ou la raison de commerce du titulaire de cet enregistrement;
+<sup>1</sup> Si l’opposant doit indiquer un domicile de notification en Suisse en vertu de l’art. 42 LPM et qu’il ne l’a pas communiqué lors du dépôt de l’opposition, l’IPI lui impartit un délai supplémentaire. Il l’avise en même temps qu’il déclarera l’opposition irrecevable s’il ne satisfait pas à cette obligation dans le délai supplémentaire imparti.
 
-d.
+<sup>2</sup> Si le défendeur doit indiquer un domicile de notification en Suisse, l’IPI lui impartit un délai pour le communiquer. Il l’avise en même temps qu’il sera exclu de la procédure s’il ne satisfait pas à cette obligation.
 
-une déclaration précisant dans quelle mesure il est fait opposition à l’enregistrement;
+###### Art. 22 Echange d’écritures[^45]
 
-e.
+<sup>1</sup> Lorsqu’une opposition n’est pas manifestement irrecevable, l’IPI en donne connaissance au défendeur en lui impartissant un délai pour présenter sa réponse.
 
-une courte motivation de l’opposition.
+<sup>2</sup> Le défendeur doit remettre sa réponse en deux exemplaires.
 
-Art. 2136
+<sup>3</sup> Dans sa première réponse, le défendeur doit, le cas échéant, faire valoir le défaut d’usage de la marque de l’opposant au sens de l’art. 12, al. 1, LPM.
 
-Domicile de notification en Suisse
+<sup>4</sup> L’IPI peut procéder à d’autres échanges d’écritures.[^46]
 
-1 L’opposant qui doit indiquer un domicile de notification en Suisse en vertu de
+###### Art. 23 Pluralité d’oppositions; suspension de la procédure
 
-l’art. 42 LPM est tenu de communiquer celui-ci dans le délai d’opposition ou dans le
-délai supplémentaire imparti par l’IPI. L’IPI avise en même temps l’opposant qu’il
-déclarera l’opposition irrecevable si le délai supplémentaire reste inutilisé.
-2 Le défendeur qui doit indiquer un domicile de notification en Suisse est tenu de
+<sup>1</sup> Lorsque plusieurs oppositions sont introduites contre le même enregistrement, l’IPI donne connaissance des oppositions à tous les opposants. Il peut réunir les oppositions dans une seule procédure.
 
-communiquer celui-ci dans le délai imparti par l’IPI. L’IPI avise en même temps le
-défendeur qu’il sera exclu de la procédure s’il ne satisfait pas à cette obligation.
+<sup>2</sup> Si l’IPI l’estime opportun, il peut tout d’abord traiter l’une des oppositions, statuer sur celle-ci et suspendre la procédure concernant les autres oppositions.
 
-34
-35
-36
+<sup>3</sup> Lorsque l’opposition repose sur un dépôt de marque, l’IPI peut suspendre la procédure d’opposition jusqu’à ce que la marque ait été enregistrée.
 
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2243).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2243).
+<sup>4</sup> L’IPI peut suspendre la procédure d’opposition lorsque la décision concernant l’opposition dépend de l’issue d’une procédure de radiation pour défaut d’usage, d’une procédure civile ou de toute autre procédure.[^47]
 
-7
+###### Art. 24[^48] Restitution de la taxe d’opposition
 
-232.111
-Art. 22
+<sup>1</sup> Lorsque l’opposition n’est pas introduite dans les délais ou que la taxe d’opposition n’est pas payée à temps, l’opposition est réputée ne pas avoir été introduite. L’IPI ne perçoit pas de frais et il restitue la taxe d’opposition déjà payée.
 
-Propriété industrielle
+<sup>2</sup> Si la procédure d’opposition devient sans objet ou qu’elle est close à la suite d’une transaction ou d’un désistement, l’IPI restitue la moitié de la taxe d’opposition.
 
-Echanges de mémoires
+## Section 2a[^49] Procédure de radiation d’un enregistrement pour défaut d’usage de la marque
 
-1 Lorsqu’une opposition n’est pas manifestement irrecevable, l’IPI en donne con-
+###### Art. 24a Forme et contenu de la demande
 
-naissance au défendeur en lui impartissant un délai pour présenter sa réponse.
-2 Le défendeur doit remettre sa réponse en deux exemplaires.
-3 Dans sa première réponse, le défendeur doit, le cas échéant, faire valoir le défaut
+La demande de radiation d’un enregistrement pour défaut d’usage de la marque doit être présentée en deux exemplaires et contenir:
 
-d’usage de la marque de l’opposant au sens de l’art. 12, al. 1, LPM.
-4 L’IPI peut procéder à d’autres échanges de mémoires.
+- a. le nom et le prénom ou la raison de commerce, l’adresse du requérant et, le cas échéant, son domicile de notification en Suisse;
+- b. le numéro de l’enregistrement de la marque qui fait l’objet de la demande de radiation ainsi que le nom ou la raison de commerce du titulaire de cet enregistrement;
+- c. une déclaration précisant dans quelle mesure la radiation est demandée;
+- d. une motivation de la demande de radiation qui rend vraisemblable en particulier le défaut d’usage;
+- e. les moyens de preuve.
 
-Art. 23
+###### Art. 24b Domicile de notification en Suisse
 
-Pluralité d’oppositions; suspension de la procédure
+<sup>1</sup> Si le requérant doit indiquer un domicile de notification en Suisse en vertu de l’art. 42 LPM et qu’il ne l’a pas communiqué lors du dépôt de la demande, l’IPI lui impartit un délai supplémentaire. Il l’avise en même temps qu’il déclarera sa demande de radiation irrecevable s’il ne satisfait pas à cette obligation dans le délai supplémentaire imparti.
 
-1 Lorsque plusieurs oppositions sont introduites contre le même enregistrement, l’IPI
+<sup>2</sup> Si la partie adverse doit indiquer un domicile de notification en Suisse, l’IPI lui impartit un délai pour le communiquer. Il l’avise en même temps qu’elle sera exclue de la procédure si elle ne satisfait pas à cette obligation.
 
-donne connaissance des oppositions à tous les opposants. Il peut réunir les oppositions dans une seule procédure.
-2 Si l’IPI l’estime opportun, il peut tout d’abord traiter l’une des oppositions, statuer
-sur celle-ci et suspendre la procédure concernant les autres oppositions.
-3 Lorsque l’opposition repose sur un dépôt de marque, l’IPI peut suspendre la pro-
+###### Art. 24c Echanges d’écritures
 
-cédure d’opposition jusqu’à ce que la marque ait été enregistrée.
-Art. 2437
+<sup>1</sup> Lorsqu’une demande de radiation n’est pas manifestement irrecevable, l’IPI en donne connaissance à la partie adverse en lui impartissant un délai pour présenter sa réponse.
 
-Restitution de la taxe d’opposition
+<sup>2</sup> La partie adverse doit remettre sa réponse en deux exemplaires.
 
-1 Lorsque l’opposition n’est pas introduite dans les délais ou que la taxe d’oppo-
+<sup>3</sup> Dans sa réponse, la partie adverse doit en particulier rendre vraisemblable l’usage de la marque ou l’existence de justes motifs pour le défaut d’usage.
 
-sition n’est pas payée à temps, l’opposition est réputée ne pas avoir été introduite.
-L’IPI ne perçoit pas de frais et il restitue la taxe d’opposition déjà payée.
-2 Si la procédure d’opposition devient sans objet ou qu’elle est close à la suite d’une
+<sup>4</sup> L’IPI procède à d’autres échanges d’écritures lorsque les circonstances le justifient.
 
-transaction ou d’un désistement, l’IPI restitue la moitié de la taxe d’opposition.
+###### Art. 24d Pluralité de demandes; suspension de la procédure
 
-Section 3
+<sup>1</sup> L’art. 23, al. 1 et 2, s’applique par analogie à la procédure de radiation de l’enregistrement pour défaut d’usage de la marque.
 
-Prolongation de l’enregistrement
+<sup>2</sup> L’IPI peut suspendre la procédure, lorsque la décision concernant la radiation dépend de l’issue d’une procédure civile ou d’une autre procédure.
 
-Art. 2538
+###### Art. 24e Restitution de la taxe de radiation
 
-Communication de l’échéance de l’enregistrement
+<sup>1</sup> Lorsque la demande de radiation est introduite avant l’expiration des délais prévus aux art. 35*a*, al. 2, LPM et 50*a* de la présente ordonnance ou que la taxe de radiation n’est pas payée à temps, la demande est réputée ne pas avoir été introduite. L’IPI ne perçoit pas de frais et il restitue la taxe de radiation déjà payée.
 
-L’IPI peut rappeler au titulaire inscrit au registre ou à son mandataire la date de
-l’échéance de l’enregistrement et lui signaler la possibilité de prolonger la protection
-avant cette échéance. Il peut également envoyer des avis à l’étranger.
+<sup>2</sup> Si la procédure devient sans objet ou qu’elle est close à la suite d’une transaction ou d’un désistement, l’IPI restitue la moitié de la taxe de radiation. Si les conditions prévues à l’art. 33*b* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^50] sont remplies, la taxe est entièrement restituée.
 
-37
-38
+## Section 3 Prolongation de l’enregistrement
 
-8
+###### Art. 25[^51] Communication de l’échéance de l’enregistrement
 
-Nouvelle teneur selon le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 1893).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4479).
+L’IPI peut rappeler au titulaire inscrit au registre ou à son mandataire la date de l’échéance de l’enregistrement et lui signaler la possibilité de prolonger la protection avant cette échéance. Il peut également envoyer des avis à l’étranger.
 
-Protection des marques. O
+###### Art. 26 Procédure[^52]
 
-Art. 26
+<sup>1</sup> La demande de prolongation peut être déposée au plus tôt douze mois avant l’échéance de l’enregistrement.[^53]
 
-232.111
+<sup>2</sup> La prolongation déploie ses effets à l’échéance de la période de protection précédente.
 
-Procédure39
+<sup>3</sup> L’IPI confirme la prolongation de l’enregistrement au titulaire de la marque.[^54]
 
-1 La demande de prolongation peut être déposée au plus tôt douze mois avant
-l’échéance de l’enregistrement.40
-2 La prolongation déploie ses effets à l’échéance de la période de protection précé-
+<sup>4</sup> La taxe de prolongation doit être payée dans les délais fixés à l’art. 10, al. 3, LPM.[^55]
 
-dente.
-3 L’IPI délivre une attestation de prolongation au titulaire.
-4 Pour la prolongation de l’enregistrement, la taxe de prolongation est due.41
-5 Si la demande de prolongation est présentée après l’échéance de l’enregistrement,
+<sup>5</sup> Si la taxe de prolongation est payée après l’échéance de l’enregistrement, une surtaxe est perçue.[^56]
 
-une surtaxe est due.42
-Art. 2743
+###### Art. 27[^57] Restitution de la taxe de prolongation
 
-Restitution de la taxe de prolongation
+Lorsqu’une demande de prolongation est déposée, mais que l’enregistrement n’est pas prolongé, l’IPI restitue la taxe de prolongation.
 
-Lorsqu’une demande de prolongation est déposée, mais que l’enregistrement n’est
-pas prolongé, l’IPI restitue la taxe de prolongation.
+## Section 4 Modifications de l’enregistrement
 
-Section 4
+###### Art. 28 Transfert
 
-Modifications de l’enregistrement
+<sup>1</sup>
 
-Art. 28
+La demande d’enregistrement du transfert doit être déposée par l’ancien titulaire ou par l’acquéreur et comprendre:
 
-Transfert
+- a. la déclaration expresse de l’ancien titulaire ou un autre document attestant que la marque a été transmise à l’acquéreur;
+- b*.*[^58] le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le cas échéant, son domicile de notification en Suisse;
+- c. en cas de cession partielle, l’indication des produits ou des services pour lesquels la marque a été transmise.
 
-1 La demande d’enregistrement du transfert doit être déposée par l’ancien titulaire ou
+<sup>2</sup> …[^59]
 
-par l’acquéreur et comprendre:
-a.
+###### Art. 29 Licence
 
-la déclaration expresse de l’ancien titulaire ou un autre document attestant
-que la marque a été transmise à l’acquéreur;
+<sup>1</sup>
 
-b. 44 le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le
-cas échéant, son domicile de notification en Suisse;
-c.
+La demande d’enregistrement d’une licence doit être déposée par le titulaire de la marque ou par le licencié et comprendre:
 
-en cas de cession partielle, l’indication des produits ou des services pour lesquels la marque a été transmise.
+- a. une déclaration expresse du titulaire de la marque ou un autre document suffisant selon lequel le titulaire autorise le licencié à utiliser la marque;
+- b.[^60] le nom et le prénom ou la raison de commerce ainsi que l’adresse du licencié;
+- c. le cas échéant, l’indication selon laquelle il s’agit d’une licence exclusive;
+- d. en cas de licence partielle, l’indication des produits ou des services, ou du territoire pour lesquels la licence a été octroyée.
 
-2 En cas de cession partielle, la période de protection concernant la partie de l’enre-
+<sup>2</sup> L’al. 1 s’applique également à l’enregistrement de sous-licences. Au surplus, le droit du licencié de concéder des sous-licences doit être établi.
 
-gistrement qui a été transmise prend fin en même temps que celle concernant la partie qui est restée enregistrée au nom de l’ancien titulaire.
+<sup>3</sup> Tant qu’une licence exclusive est inscrite au registre, aucune autre licence incompatible avec elle n’y est inscrite pour la même marque.[^61]
 
-39
-40
-41
-42
-43
-44
+###### Art. 30 Autres modifications de l’enregistrement
 
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5158). Nouvelle teneur selon le
-ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 1893).
-Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5158).
-Nouvelle teneur selon le ch. I de l’O du 14 mars 2008, en vigueur depuis le
-1er juil. 2008 (RO 2008 1893).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2243).
+Sur présentation d’une déclaration du titulaire ou d’un autre document valable, l’IPI enregistre:
 
-9
+- a. l’usufruit et le droit de gage grevant la marque;
+- b. les restrictions au pouvoir de disposition ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée;
+- c. les modifications concernant des indications enregistrées.
 
-232.111
-Art. 29
+###### Art. 31 Radiation de droits appartenant à des tiers
 
-Propriété industrielle
+Sur demande du titulaire de la marque, l’IPI radie le droit enregistré au profit d’un tiers lorsqu’une déclaration de renonciation expresse émanant du titulaire de ce droit ou un autre document valable est présenté.
 
-Licence
+###### Art. 32 Rectifications
 
-1 La demande d’enregistrement d’une licence doit être déposée par le titulaire de la
+<sup>1</sup> A la demande du titulaire, les erreurs affectant l’enregistrement sont rectifiées sans retard.
 
-marque ou par le licencié et comprendre:
-a.
+<sup>2</sup> Lorsque l’erreur est imputable à l’IPI, elle est rectifiée d’office.
 
-une déclaration expresse du titulaire de la marque ou un autre document suffisant selon lequel le titulaire autorise le licencié à utiliser la marque;
+###### Art. 33 et 34[^62]
 
-b. 45 le nom et le prénom ou la raison de commerce ainsi que l’adresse du licencié;
-c.
+## Section 5 Radiation de l’enregistrement
 
-le cas échéant, l’indication selon laquelle il s’agit d’une licence exclusive;
+###### Art. 35[^63]
 
-d.
+La radiation totale ou partielle de l’enregistrement n’est soumise à aucune taxe. Une taxe est perçue en cas de radiation pour défaut d’usage de la marque.
 
-en cas de licence partielle, l’indication des produits ou des services, ou du
-territoire pour lesquels la licence a été octroyée.
+# Chapitre 3 Dossier et registre des marques
 
-2 L’al. 1 s’applique également à l’enregistrement de sous-licences. Au surplus, le
-droit du licencié de concéder des sous-licences doit être établi.
+## Section 1 Dossier
 
-Art. 30
+###### Art. 36 Contenu
 
-Autres modifications de l’enregistrement
+<sup>1</sup>
 
-Sur présentation d’une déclaration du titulaire ou d’un autre document valable, l’IPI
-enregistre:
-a.
+L’IPI tient pour chaque marque déposée ou enregistrée un dossier qui rend compte:
 
-l’usufruit et le droit de gage grevant la marque;
+- a. du déroulement de la procédure d’enregistrement et d’une éventuelle procédure d’opposition ou de radiation pour défaut d’usage;
+- b. de la prolongation et de la radiation de l’enregistrement, d’un éventuel enregistrement international et des modifications au droit à la marque;
+- c. de toute autre modification de l’enregistrement.[^64]
 
-b.
+<sup>2</sup> Le règlement d’une marque de garantie, d’une marque collective ou d’une marque géographique fait également partie du dossier.[^65]
 
-les restrictions au pouvoir de disposition ordonnées par des tribunaux ou des
-autorités chargées de l’exécution forcée;
+<sup>3</sup> Lorsqu’un document justificatif contient des secrets de fabrication ou d’affaires, il est, sur demande, classé à part. Ce fait est mentionné dans le dossier.[^66]
 
-c.
+<sup>4</sup> …[^67]
 
-les modifications concernant des indications enregistrées.
+###### Art. 37 Consultation des pièces
 
-Art. 31
+<sup>1</sup>
 
-Radiation de droits appartenant à des tiers
+Avant l’enregistrement de la marque, sont autorisés à consulter le dossier:
 
-Sur demande du titulaire de la marque, l’IPI radie le droit enregistré au profit d’un
-tiers lorsqu’une déclaration de renonciation expresse émanant du titulaire de ce droit
-ou un autre document valable est présenté.
-Art. 32
+- a. le déposant et son mandataire;
+- b. les personnes en mesure de prouver que le déposant leur fait grief de violer son droit à la marque ou qu’il les met en garde contre une telle violation;
+- c. les autres personnes au bénéfice d’une autorisation expresse du déposant ou de son mandataire.
 
-Rectifications
+<sup>2</sup> Les personnes mentionnées à l’al. 1 sont aussi autorisées à consulter les actes relatifs aux demandes retirées ou rejetées.
 
-1 A la demande du titulaire, les erreurs affectant l’enregistrement sont rectifiées sans
+<sup>3</sup> Après l’enregistrement, le dossier peut être consulté par chacun.
 
-retard.
-2 Lorsque l’erreur est imputable à l’IPI, elle est rectifiée d’office.
+<sup>4</sup> Lorsque la consultation de documents justificatifs classés à part est requise (art. 36, al. 3), l’IPI se prononce après avoir entendu le déposant ou le titulaire de la marque.
 
-Art. 33 et 3446
+<sup>5</sup> Sur demande, les pièces à consulter sont délivrées sous forme de copies.[^68]
 
-45
-46
+###### Art. 38 Renseignements sur des demandes d’enregistrement
 
-10
+<sup>1</sup> L’IPI donne aux tiers des renseignements sur les demandes d’enregistrement, y compris sur les demandes retirées ou rejetées.[^69]
 
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2243).
-Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4479).
+<sup>2</sup>
 
-Protection des marques. O
+Les renseignements sont limités:
 
-Section 5
+- a. aux indications qui sont publiées en cas d’enregistrement de la marque;
+- b. aux indications sur les motifs qui ont conduit au rejet d’une demande.[^70]
 
-232.111
+###### Art. 39 Conservation des documents
 
-Radiation de l’enregistrement
+<sup>1</sup> Pour les documents relatifs à des enregistrements radiés totalement, l’IPI conserve l’original ou la copie pendant cinq ans à compter de la radiation.
 
-Art. 3547
-La radiation totale ou partielle de l’enregistrement n’est soumise à aucune taxe.
+<sup>2</sup> Pour les documents relatifs à des demandes d’enregistrement retirées ou rejetées ou à des enregistrements totalement révoqués (art. 33 LPM), il conserve l’original ou la copie pendant cinq ans à compter du retrait, du rejet ou de la révocation.[^71]
 
-Chapitre 3
-Section 1
+<sup>3</sup> …[^72]
 
-Dossier et registre des marques
-Dossier
+## Section 2 Registre des marques
 
-Art. 36
+###### Art. 40 Contenu du registre
 
-Contenu
+<sup>1</sup>
 
-1 L’IPI tient pour chaque marque déposée ou enregistrée un dossier qui rend compte
+L’enregistrement de la marque comprend:
 
-du déroulement de la procédure de dépôt et d’une éventuelle procédure d’opposition,
-de la prolongation et de la radiation de l’enregistrement, d’un éventuel enregistrement international, des modifications au droit à la marque ainsi que de toute autre
-modification de l’enregistrement.48
-2 Le règlement d’une marque collective ou d’une marque de garantie fait également
+- a. le numéro de la marque;
+- b. la date de dépôt;
+- c. le nom et le prénom ou la raison de commerce ainsi que l’adresse du titulaire;
+- d. le cas échéant, le nom et l’adresse du mandataire;
+- e. la reproduction de la marque;
+- f.[^73] les produits et les services auxquels la marque est destinée, avec l’indication des classes selon la classification de l’Arrangement de Nice;
+- g. la date de publication de l’enregistrement;
+- h.[^74] des indications concernant le remplacement d’un ancien enregistrement national par un enregistrement international;
+- i.[^75] la date de l’enregistrement;
+- k.[^76] le numéro de la demande d’enregistrement.
 
-partie du dossier.
-3 Lorsqu’un document justificatif contient des secrets de fabrication ou d’affaires, il
+<sup>2</sup>
 
-est, sur demande, classé à part. Ce fait est mentionné dans le dossier.49
-4 …50
+L’enregistrement est, le cas échéant, complété par:[^77]
 
-Art. 37
+- a. l’indication de la couleur ou de la combinaison de couleurs revendiquées;
+- b.[^78] l’indication «marque tridimensionnelle» ou tout autre indication précisant le type particulier de la marque;
+- c. l’indication «marque imposée»;
+- d. l’indication qu’il s’agit d’une marque de garantie ou d’une marque collective;
+- d<sup>bis</sup>.[^79] l’indication qu’il s’agit d’une marque géographique;
+- e. des indications relatives à la revendication de priorité en vertu des art. 7 et 8 LPM;
+- f.[^80] …
 
-Consultation des pièces
+<sup>3</sup>
 
-1 Avant l’enregistrement de la marque, sont autorisés à consulter le dossier:
+Sont en outre inscrits au registre avec la date de publication:
 
-a.
+- a. la prolongation de l’enregistrement et l’indication et la date à laquelle la prolongation prend effet;
+- b. la révocation totale ou partielle de l’enregistrement;
+- c. la radiation totale ou partielle de l’enregistrement et l’indication du motif de radiation;
+- d. le transfert total ou partiel de la marque;
+- e.[^81] l’octroi d’une licence et, le cas échéant, l’indication qu’il s’agit d’une licence exclusive ou d’une licence partielle;
+- f. l’usufruit et le droit de gage grevant la marque;
+- g. les restrictions au pouvoir de disposition ordonnées par des tribunaux et des autorités chargées de l’exécution forcée;
+- h. les modifications des indications enregistrées;
+- i. le renvoi à une modification du règlement de la marque.
 
-le déposant et son mandataire;
+<sup>4</sup> L’IPI peut enregistrer d’autres indications d’intérêt public.
 
-b.
+###### Art. 40a[^82]
 
-les personnes en mesure de prouver que le déposant leur fait grief de violer
-son droit à la marque ou qu’il les met en garde contre une telle violation;
+###### Art. 41[^83] Consultation du registre et remise d’extraits
 
-c.
+<sup>1</sup> Toute personne est admise à consulter le registre des marques.
 
-les autres personnes au bénéfice d’une autorisation expresse du déposant ou
-de son mandataire.
+<sup>2</sup> L’IPI établit des extraits du registre.[^84]
 
-2 Les personnes mentionnées à l’al. 1 sont aussi autorisées à consulter les actes rela-
-
-tifs aux demandes retirées ou rejetées.
-3 Après l’enregistrement, le dossier peut être consulté par chacun.
-4 Lorsque la consultation de documents justificatifs classés à part est requise (art. 36,
-
-al. 3), l’IPI se prononce après avoir entendu le déposant ou le titulaire de la marque.
-47
-48
-49
-50
-
-Nouvelle teneur selon le ch. I de l’O du 14 mars 2008, en vigueur depuis le
-1er juil. 2008 (RO 2008 1893).
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4479).
-Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
-3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
-
-11
-
-232.111
-
-Propriété industrielle
-
-5 Sur demande, les pièces à consulter sont délivrées sous forme de copies.51
-
-Art. 38
-
-Renseignements sur des demandes d’enregistrement
-
-1 L’IPI donne aux tiers des renseignements sur les demandes d’enregistrement, y
-
-compris sur les demandes retirées ou rejetées.52
-2 Ces renseignements sont limités aux indications qui sont publiées en cas d’enre-
-
-gistrement.53
-Art. 39
-
-Conservation des documents
-
-1 Pour les documents relatifs à des enregistrements radiés totalement, l’IPI conserve
-
-l’original ou la copie pendant cinq ans à compter de la radiation.
-2 Pour les documents relatifs à des demandes retirées ou rejetées ainsi qu’à des enre-
-
-gistrements révoqués totalement (art. 33 LPM), il conserve l’original ou la copie
-pendant cinq ans à compter du retrait, du rejet ou de la révocation, mais pendant au
-moins dix ans à compter du dépôt.
-3 …54
-
-Section 2
-
-Registre des marques
-
-Art. 40
-
-Contenu du registre
-
-1 L’enregistrement de la marque comprend:
-
-51
-52
-53
-54
-55
-
-12
-
-a.
-
-le numéro de la marque;
-
-b.
-
-la date de dépôt;
-
-c.
-
-le nom et le prénom ou la raison de commerce ainsi que l’adresse du titulaire;
-
-d.
-
-le cas échéant, le nom et l’adresse du mandataire;
-
-e.
-
-la reproduction de la marque;
-
-f.
-
-les produits ou les services auxquels la marque est destinée, dans l’ordre et
-avec l’indication des classes selon la classification de Nice55;
-
-g.
-
-la date de publication de l’enregistrement;
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4479).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4479).
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 24 mai 2006 sur la transparence,
-en vigueur depuis le 1er juil. 2006 (RO 2006 2331).
-Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
-3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
-RS 0.232.112.7/.9
-
-Protection des marques. O
-
-232.111
-
-h.56 des indications concernant le remplacement d’un ancien enregistrement
-national par un enregistrement international;
-i.57 la date de l’enregistrement;
-k.58 le numéro de la demande d’enregistrement.
-2 L’enregistrement est, le cas échéant, complété par:59
-
-a.
-
-l’indication de la couleur ou de la combinaison de couleurs revendiquées;
-
-b.60
-
-l’indication «marque tridimensionnelle» ou tout autre indication précisant le
-type particulier de la marque;
-
-c.
-
-l’indication «marque imposée»;
-
-d.
-
-l’indication qu’il s’agit d’une marque de garantie ou d’une marque collective;
-
-e.
-
-des indications relatives à la revendication de priorité en vertu des art. 7 et 8
-LPM;
-
-f.61 …
-3 Sont en outre inscrits au registre avec la date de publication:
-
-56
-57
-58
-59
-60
-61
-
-a.
-
-la prolongation de l’enregistrement et l’indication et la date à laquelle la prolongation prend effet;
-
-b.
-
-la révocation totale ou partielle de l’enregistrement;
-
-c.
-
-la radiation totale ou partielle de l’enregistrement et l’indication du motif de
-radiation;
-
-d.
-
-le transfert total ou partiel de la marque;
-
-e.
-
-l’octroi d’une licence, le cas échéant, l’indication qu’il s’agit d’une licence
-exclusive, et en cas de licence partielle, l’indication de la liste des produits
-ou des services, ou le territoire pour lesquels la licence est octroyée;
-
-f.
-
-l’usufruit et le droit de gage grevant la marque;
-
-g.
-
-les restrictions au pouvoir de disposition ordonnées par des tribunaux et des
-autorités chargées de l’exécution forcée;
-
-h.
-
-les modifications des indications enregistrées;
-
-i.
-
-le renvoi à une modification du règlement de la marque.
-
-Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002
-(RO 2002 1119).
-Abrogée par le ch. I de l’O du 22 janv. 1997, avec effet au 1er mai 1997 (RO 1997 865).
-
-13
-
-232.111
-
-Propriété industrielle
-
-4 L’IPI peut enregistrer d’autres indications d’intérêt public.
-
-Art. 40a62
-Art. 4163
-
-Consultation du registre et remise d’extraits
-
-1 Toute personne est admise à consulter le registre des marques.
-2 L’IPI communique des renseignements sur le contenu du registre des marques et
-
-en établit des extraits.
-Art. 41a64
-
-Document de priorité pour le premier dépôt suisse
+###### Art. 41a[^85] Document de priorité pour le premier dépôt suisse
 
 Sur demande, l’IPI délivre un document de priorité pour le premier dépôt suisse.
 
-Chapitre 4
+# Chapitre 4 Publications de l’IPI
 
-Publications de l’IPI
-
-Art. 42
-
-Objet de la publication
+###### Art. 42 Objet de la publication
 
 L’IPI publie:
-a.
 
-l’enregistrement de la marque et les indications prévues à l’art. 40, al. 1,
-let. a à f, et al. 2, let. a à e;
+- a. l’enregistrement de la marque et les indications prévues à l’art. 40, al. 1, let. a à f, et al. 2, let. a à e;
+- b. les modifications enregistrées selon l’art. 40, al. 3;
+- c. les indications selon l’art. 40, al. 4, pour autant que la publication de ces indications semblent utiles.
 
-b.
+###### Art. 43[^86] Organe de publication
 
-les modifications enregistrées selon l’art. 40, al. 3;
+<sup>1</sup> L’IPI détermine l’organe de publication.
 
-c.
+<sup>2</sup> Sur demande et contre indemnisation des frais, l’IPI établit des copies sur papier de données publiées exclusivement sous forme électronique.
 
-les indications selon l’art. 40, al. 4, pour autant que la publication de ces
-indications semblent utiles.
+###### Art. 44[^87]
 
-Art. 4365
+# Chapitre 5 …
 
-Organe de publication
+###### Art. 45 et 46[^88]
 
-1 L’IPI détermine l’organe de publication.
-2 Sur demande et contre indemnisation des frais, l’IPI établit des copies sur papier de
+# Chapitre 6 Enregistrements internationaux
 
-données publiées exclusivement sous forme électronique.
-Art. 4466
+## Section 1 Demande d’enregistrement international
 
-62
-63
-64
-65
-66
+###### Art. 47 Dépôt de la demande
 
-14
+<sup>1</sup> La demande d’enregistrement international d’une marque ou d’une demande d’enregistrement doit être déposée auprès de l’IPI lorsque la Suisse est le pays d’origine au sens de l’art. 1, al. 3, de l’Arrangement de Madrid du 14 juillet 1967 concernant l’enregistrement international des marques (Arrangement de Madrid)[^89] ou au sens de l’art. 2, al. 1 du Protocole du 27 juin 1989 relatif à l’Arrangement de Madrid concernant l’enregistrement international des marques (Protocole de Madrid)[^90].[^91]
 
-Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
-3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4479).
-Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5158). Nouvelle teneur selon le
-ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4479).
-Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5019).
-Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juil. 2002 (RO 2002 1119).
+<sup>2</sup> La demande doit être présentée au moyen du formulaire officiel ou au moyen d’un formulaire agréé par l’IPI.
 
-Protection des marques. O
+<sup>2bis</sup> Si une demande valable quant à sa forme contient toutes les indications requises, l’IPI peut renoncer à exiger la présentation du formulaire.[^92]
 
-232.111
+<sup>3</sup> L’IPI détermine la langue dans laquelle les produits et les services revendiqués par la marque ou la demande de dépôt doivent être indiqués.[^93]
 
-Chapitre 5 …
-Art. 45 et 4667
+<sup>4</sup> La taxe nationale (art. 45, al. 2, LPM) doit être payée sur injonction de l’IPI.[^94]
 
-Chapitre 6
-Section 1
+###### Art. 48 Examen par l’IPI
 
-Enregistrements internationaux
-Demande d’enregistrement international
+<sup>1</sup> Lorsqu’une demande déposée auprès de l’IPI ne satisfait pas aux exigences formelles prévues par la LPM, par la présente ordonnance ou par le règlement d’exécution du 18 janvier 1996 de l’Arrangement et du Protocole de Madrid[^95], ou lorsque les taxes prescrites n’ont pas été payées, l’IPI impartit un délai au requérant pour corriger le défaut.[^96]
 
-Art. 47
+<sup>2</sup> Lorsque le défaut n’est pas corrigé dans le délai fixé par l’IPI, la demande est rejetée. L’IPI peut exceptionnellement impartir des délais supplémentaires.
 
-Dépôt de la demande
+###### Art. 49 Le dossier
 
-1 La demande d’enregistrement international d’une marque ou d’une demande d’en-
+<sup>1</sup> L’IPI tient un dossier pour chaque marque inscrite au registre international et dont la Suisse est le pays d’origine.
 
-registrement doit être déposée auprès de l’IPI lorsque la Suisse est le pays d’origine
-au sens de l’art. 1, al. 3, de l’Arrangement de Madrid du 14 juillet 1967 concernant
-l’enregistrement international des marques (Arrangement de Madrid)68 ou au sens de
-l’art. 2, al. 1 du Protocole du 27 juin 1989 relatif à l’Arrangement de Madrid
-concernant l’enregistrement international des marques (Protocole de Madrid)69.70
-2 La demande doit être présentée au moyen du formulaire officiel ou au moyen d’un
+<sup>2</sup> …[^97]
 
-formulaire agréé par l’IPI.
-3 L’IPI détermine la langue dans laquelle les produits et les services revendiqués par
+## Section 2 Effets de l’enregistrement international en Suisse
 
-la marque ou la demande de dépôt doivent être indiqués.71
-4 La taxe nationale (art. 45, al. 2, LPM) doit être payée sur injonction de l’IPI.72
+###### Art. 50 Procédure d’opposition
 
-Art. 48
+<sup>1</sup> Dans le cas d’une opposition contre un enregistrement international, le délai prévu à l’art. 31, al. 2, LPM commence à courir dès le premier jour du mois suivant celui pendant lequel le bureau international a fait paraître la marque dans son organe de publication.
 
-Examen par l’IPI
+<sup>2</sup> L’IPI tient un dossier qui rend compte du déroulement de la procédure d’opposition.
 
-1 Lorsqu’une demande déposée auprès de l’IPI ne satisfait pas aux exigences formel-
+<sup>3</sup> …[^98]
 
-les prévues par la LPM, par la présente ordonnance ou par le règlement d’exécution
-du 18 janvier 1996 de l’Arrangement et du Protocole de Madrid73, ou lorsque les
-taxes prescrites n’ont pas été payées, l’IPI impartit un délai au requérant pour corriger le défaut.74
-2 Lorsque le défaut n’est pas corrigé dans le délai fixé par l’IPI, la demande est
-rejetée. L’IPI peut exceptionnellement impartir des délais supplémentaires.
+###### Art. 50a[^99] Procédure de radiation d’un enregistrement international pour défaut d’usage
 
-67
-68
-69
-70
-71
-72
-73
-74
+La demande de radiation d’un enregistrement international pour défaut d’usage peut être déposée au plus tôt:
 
-Abrogés par le ch. I de l’O du 25 oct. 1995, avec effet au 1er janv. 1996 (RO 1995 5158).
-RS 0.232.112.3
-RS 0.232.112.4
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
-RS 0.232.112.21
-Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
+- a. lorsqu’un refus de protection provisoire a été notifié: cinq ans à compter de la fin de la procédure d’octroi de la protection en Suisse;
+- b. lorsqu’aucun refus de protection n’a été notifié: cinq ans à compter de la fin du délai pour notifier un refus de protection ou cinq ans à compter de la notification de la déclaration d’octroi de la protection.
 
-15
+###### Art. 51 Suspension de la procédure
 
-232.111
-Art. 49
+<sup>1</sup> Lorsque l’opposition repose sur un enregistrement international qui fait l’objet d’un refus de protection provisoire par l’IPI, ce dernier peut suspendre la procédure d’opposition jusqu’à ce qu’il ait été définitivement statué sur le refus de protection.
 
-Propriété industrielle
+<sup>2</sup> Si l’enregistrement international devient caduc et qu’une transformation en une demande d’enregistrement national selon l’art. 46*a* LPM est possible, l’IPI peut suspendre la procédure d’opposition jusqu’à la date de la transformation.[^100]
 
-Le dossier
+###### Art. 52[^101] Refus de protection et invalidation
 
-1 L’IPI tient un dossier pour chaque marque inscrite au registre international et dont
+<sup>1</sup>
 
-la Suisse est le pays d’origine.
-2 …75
+Les règles suivantes s’appliquent aux marques inscrites au registre international:
 
-Section 2
+- a. le refus de protection remplace le rejet de la demande d’enregistrement au sens de l’art. 30, al. 2, let. a et c à e, LPM et la révocation de l’enregistrement au sens de l’art. 33 LPM;
+- b. l’invalidation remplace la radiation de l’enregistrement au sens de l’art. 35, let. c à e, LPM.
 
-Effets de l’enregistrement international en Suisse
+<sup>2</sup> L’IPI ne publie ni les refus de protection ni les invalidations.
 
-Art. 50
+# Chapitre 6a[^102] Indications de provenance
 
-Procédure d’opposition
+## Section 1 Dispositions communes
 
-1 Dans le cas d’une opposition contre un enregistrement international, le délai prévu
+###### Art. 52a Objet et champ d’application
 
-à l’art. 31, al. 2, LPM commence à courir dès le premier jour du mois suivant celui
-pendant lequel le bureau international a fait paraître la marque dans son organe de
-publication.
-2 L’IPI tient un dossier qui rend compte du déroulement de la procédure d’oppo-
+<sup>1</sup>
 
-sition.
-3 …76
+Le présent chapitre régit l’usage d’une indication de provenance:
 
-Art. 51
+- a. pour les produits au sens de l’art. 48*c* LPM;
+- b. pour les services au sens de l’art. 49 LPM.
 
-Suspension de la procédure
+<sup>2</sup> Pour les denrées alimentaires, seuls l’ordonnance du 2 septembre 2015 sur l’utilisation des indications de provenance suisses pour les denrées alimentaires<sup>[^103]</sup> et les art. 52*c* et 52*d* de la présente ordonnance sont applicables.
 
-1 Lorsque l’opposition repose sur un enregistrement international qui fait l’objet
+###### Art. 52b Définitions
 
-d’un refus de protection provisoire par l’IPI, ce dernier peut suspendre la procédure
-d’opposition jusqu’à ce qu’il ait été définitivement statué sur le refus de protection.
-2 Si l’enregistrement international devient caduc et qu’une transformation en une
+On entend par:
 
-demande d’enregistrement national selon l’art. 46a LPM est possible, l’IPI peut
-suspendre la procédure d’opposition jusqu’à la date de la transformation.77
-Art. 52
+- a. *produits au sens de l’art. 48c LPM:*tous les produits qui n’appartiennent ni à la catégorie des produits naturels ni à celle des denrées alimentaires, en particulier les produits industriels;
+- b. *produits naturels:* les produits au sens de l’art. 48*a* LPM qui sont directement issus de la nature et qui ne sont pas transformés avant d’être mis en circulation;
+- c. *matières:* les matières premières au sens de l’art. 48*c* LPM, à savoir tant les matières premières à proprement parler que les matières auxiliaires et les produits semi-finis.
 
-Refus de protection et invalidation
+###### Art. 52c Usage d’indications faisant référence à une région ou à un lieu
 
-1 Les règles suivantes s’appliquent aux marques inscrites au registre international:
+Lorsqu’un produit ou un service remplit les critères légaux de provenance propres à l’ensemble de la Suisse, il peut être désigné par une indication faisant référence à une région ou un à lieu en Suisse. Il doit remplir des exigences supplémentaires dans les cas suivants:
 
-a.
+- a. une de ses qualités particulières ou une autre caractéristique est essentiellement attribuable à sa provenance géographique;
+- b. la région ou le lieu de sa provenance lui confère une réputation particulière.
 
-le refus de protection remplace le rejet de la demande d’enregistrement au
-sens de l’art. 30, al. 2, let. c et d, LPM et la révocation de l’enregistrement
-au sens de l’art. 33 LPM;
+###### Art. 52d Interdiction des abus
 
-b.
+<sup>1</sup> Il est interdit d’exploiter de manière abusive la marge de manœuvre que laisse l’application des critères déterminants pour déterminer le lieu de provenance d’un produit ou d’un service.
 
-l’invalidation remplace la radiation de l’enregistrement pour cause de nullité
-à la suite d’un jugement entré en force (art. 35, let. c, LPM).
+<sup>2</sup>
 
-2 L’IPI ne publie ni les refus de protection ni les invalidations.
+Est notamment interdit:
 
-75
-76
-77
+- a. d’appliquer, sans raison objective, plusieurs méthodes de calcul du coût des matières constituant un produit pour déterminer leur lieu de provenance;
+- b. d’avoir une prestation propre fournie en Suisse si faible qu’elle est en disproportion évidente avec la prestation fournie à l’étranger, en particulier lorsque les coûts générés en Suisse sont négligeables par rapport au coût des matières qu’il a fallu se procurer à l’étranger en raison de leur disponibilité en quantité insuffisante en Suisse.
 
-16
+## Section 2 Indications de provenance pour les produits au sens de l’art. 48c LPM, notamment les produits industriels
 
-Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
-3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
-Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du
-3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
-Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997
-(RO 1997 865).
+###### Art. 52e Coût de revient déterminant
 
-Protection des marques. O
+<sup>1</sup>
 
-232.111
+Les coûts suivants sont considérés comme coût de revient au sens de l’art. 48*c*, al. 1 et 2, LPM:
 
-Chapitre 7
-Signe d’identification du producteur sur les montres
-et mouvements de montres
-Art. 53
-1 Les
+- a. les coûts de recherche et de développement;
+- b. le coût des matières;
+- c. les coûts de fabrication, y compris les coûts liés à l’assurance de la qualité et à la certification prescrites par la loi ou réglementées de façon homogène à l’échelle d’une branche.
 
-montres suisses et les mouvements suisses au sens de l’ordonnance du
-23 décembre 1971 réglant l’utilisation du nom «Suisse» pour les montres78 doivent
-être munis du signe d’identification de leur producteur. Pour les montres, le signe
-d’identification doit figurer sur la boîte ou le cadran.
-2 Le signe d’identification du producteur doit être apposé de manière indélébile et
+<sup>2</sup> Les coûts générés après le processus de production ne sont pas considérés comme coût de revient.
 
-bien visible. Il peut être remplacé par la raison de commerce ou la marque du producteur.
-3 Il ne peut être utilisé que pour des produits suisses.
-4 La Fédération de l’industrie horlogère suisse attribue les signes d’identification du
+###### Art. 52f Coûts de recherche et de développement
 
-producteur et en tient le registre.
-5 Les motifs d’exclusion prévus à l’art. 3, al. 1, LPM s’appliquent également aux
+<sup>1</sup> Les coûts de recherche couvrent les coûts générés tant par la recherche axée sur les produits que par celle non axée sur les produits.
 
-signes d’identification du producteur.
+<sup>2</sup> Par coûts de développement, on entend les coûts générés de l’idée du produit à sa maturité pour le marché.
 
-Chapitre 8
+###### Art. 52g Prise en considération des coûts de recherche et de développement
 
-Intervention de l’administration des douanes
+<sup>1</sup> Les coûts générés par la recherche axée sur les produits et les coûts de développement sont directement imputés au coût de revient du produit.
 
-Art. 5479
+<sup>2</sup> Les coûts générés par la recherche non axée sur les produits sont reportés sur le coût de revient de chaque produit selon une clé de répartition appropriée.
 
-Domaine d’application
+<sup>3</sup> Il est possible d’imputer les coûts de recherche et de développement au coût de revient même après la période d’amortissement usuelle de la branche. Le montant de l’imputation équivaut à l’amortissement annuel moyen des coûts de recherche et de développement pendant la période d’amortissement usuelle de la branche.
 
-L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le
-territoire douanier et de sortie dudit territoire de produits munis d’une marque ou
-d’une indication de provenance illicites.
-Art. 55
+###### Art. 52h Coût des matières
 
-Demande d’intervention
+<sup>1</sup> Le coût des matières comprend le coût direct des matières et le coût indirect des matières.
 
-1 Le titulaire d’une marque, l’ayant droit à une indication de provenance, une asso-
+<sup>2</sup> Par coût direct des matières, on entend le coût des matières qui est directement imputable à un produit.
 
-ciation professionnelle ou économique ayant qualité pour intenter une action en
-vertu de l’art. 56 LPM ou le preneur de licence ayant qualité pour agir (requérant)
-doit présenter la demande d’intervention à la Direction générale des douanes.80
-1bis La Direction générale des douanes rend sa décision sur la demande au plus tard
-40 jours après réception de l’intégralité des pièces justificatives.81
-2 La demande est valable deux ans à moins qu’elle ait été déposée pour une période
+<sup>3</sup> Par coût indirect des matières, on entend le coût des matières qui n'est pas couvert par l’al. 2, notamment les coûts générés par les éventuels entreposages provisoires ou les éventuels transports lors du processus de production.
 
-plus courte. Elle peut être renouvelée.
-78
-79
-80
-81
+###### Art. 52i Prise en considération du coût des matières
 
-RS 232.119
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2547).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2547).
-Introduit par le ch. I 3 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le
-domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014
-(RO 2014 2051).
+<sup>1</sup>
 
-17
+Le coût direct des matières est imputé au coût de revient selon une méthode de calcul homogène, notamment selon l’une des méthodes de calcul suivantes:
 
-232.111
-Art. 56
+- a. imputation au coût de revient à hauteur du pourcentage qui correspond à la part du coût des matières en question généré en Suisse;
+- b.
+  imputation au coût de revient aux taux suivants:
+  - 1. 100 % pour les matières qui remplissent les exigences prévues aux art. 48 à 48*c* LPM,
+  - 2. 0 % pour les matières qui ne remplissent pas les exigences prévues aux art. 48 à 48*c* LPM.
 
-Propriété industrielle
+<sup>2</sup> Le coût indirect des matières est reporté sur le coût de revient de chaque produit selon une clé de répartition appropriée.
 
-Rétention
+###### Art. 52j Prise en considération du coût des matières auxiliaires
 
-1 Lorsque le bureau de douane retient des produits, il en assume la garde moyennant
+Il n’est pas nécessaire de prendre en considération le coût des matières auxiliaires dans le coût de revient du produit si les conditions suivantes sont réunies:
 
-le paiement d’une taxe ou confie cette tâche à un tiers au frais du requérant.
-2 Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du
+- a. les matières auxiliaires revêtent une importance totalement secondaire par rapport aux caractéristiques du produit;
+- b. le coût de ces matières sont négligeables par rapport au coût de revient du produit.
 
-propriétaire, une description précise et la quantité des produits retenus ainsi que le
-nom de l’expéditeur en Suisse ou à l’étranger desdits produits.82
-3 Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 72, al. 2 et 2bis,
+###### Art. 52k Matière disponible en quantité insuffisante en Suisse
 
-LPM, que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les
-produits sont alors libérés.83
-Art. 56a84
+Lorsqu’une matière est disponible en quantité insuffisante en Suisse selon les informations rendues publiques par une branche, le fabricant est en droit de présumer qu’il peut exclure du calcul du coût de revient le coût des matières qu’il s’est procurées à l’étranger à hauteur de leur indisponibilité.
 
-Echantillons
+###### Art. 52l Coûts de fabrication
 
-1 Le
+<sup>1</sup> Les coûts de fabrication comprennent les coûts directs de fabrication et les coûts indirects de fabrication.
 
-requérant peut présenter une demande pour solliciter la remise ou l’envoi
-d’échantillons à des fins d’examen ou l’inspection des produits retenus. Au lieu
-d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits produits si elles lui permettent d’effectuer cet examen.
+<sup>2</sup>
 
-2 Le requérant peut adresser cette demande à la Direction générale des douanes en
+Par coûts de fabrication, on entend notamment:
 
-même temps que la demande d’intervention ou, pendant la rétention des produits,
-directement au bureau de douane qui retient les produits.
-Art. 56b85
+- a. les salaires;
+- b. les coûts de fabrication liés aux salaires;
+- c. les coûts de fabrication liés aux machines;
+- d. les coûts liés à l’assurance de la qualité et à la certification prescrites par la loi ou réglementées de façon homogène à l’échelle d’une branche.
 
-Protection des secrets de fabrication et d’affaires
+###### Art. 52m Prise en considération des coûts de fabrication
 
-1 L’Administration des douanes informe le déclarant, le possesseur ou le propriétaire
+<sup>1</sup> Les coûts directs de fabrication sont directement imputés au coût de revient du produit.
 
-des produits de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Elle lui impartit un délai raisonnable pour présenter
-cette demande.
-2 Si
+<sup>2</sup> Les coûts indirects de fabrication sont reportés sur le coût de revient de chaque produit selon une clé de répartition appropriée.
 
-l’Administration des douanes autorise le requérant à inspecter les produits
-retenus, elle tient compte, pour fixer le moment de l’inspection, de manière
-appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
-Art. 56c86
+###### Art. 52n Calcul du coût de revient généré à l’étranger
 
-Conservation des moyens de preuve en cas de destruction
-des produits
+Le coût de revient généré à l’étranger peut être converti en francs suisses comme suit:
 
-1 L’Administration des douanes conserve les échantillons prélevés durant un an à
+- a. au taux de change effectivement appliqué, ou
+- b. au taux de change moyen appliqué par l’entreprise dans ses affaires courantes.
 
-compter de la communication adressée au déclarant, au possesseur ou au propriétaire
-conformément à l’art. 72, al. 1 LPM. Après expiration de ce délai, elle invite le
-82
-83
-84
-85
-86
+## Section 3 Indications de provenance pour les services
 
-18
+###### Art. 52o
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2547).
-Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juil. 1995
-(RO 1995 1783).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2547).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2547).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2547).
+Un réel site administratif au sens de l’art. 49 LPM est présumé être le lieu:
 
-Protection des marques. O
+- a. où sont exercées les activités déterminantes permettant d’atteindre le but commercial, et
+- b. où sont prises les décisions déterminantes concernant les services proposés.
 
-232.111
+# Chapitre 7 Signe d’identification du producteur sur les montres et mouvements de montres
 
-déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou
-à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’Administration des douanes détruit les échantillons.
-2 Au lieu de prélever des échantillons, l’Administration des douanes peut faire des
+###### Art. 53
 
-photographies des produits détruits pour autant que cette mesure permette de
-garantir la conservation des moyens de preuve.
-Art. 5787
+<sup>1</sup> Les montres suisses et les mouvements suisses au sens de l’ordonnance du 23 décembre 1971 réglant l’utilisation du nom «Suisse» pour les montres[^104] doivent être munis du signe d’identification de leur producteur. Pour les montres, le signe d’identification doit figurer sur la boîte ou le cadran.
 
-Emoluments
+<sup>2</sup> Le signe d’identification du producteur doit être apposé de manière indélébile et bien visible. Il peut être remplacé par la raison de commerce ou la marque du producteur.
 
-Les émoluments perçus pour l’intervention de l’Administration des douanes sont
-fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
-fédérale des douanes88.
+<sup>3</sup> Il ne peut être utilisé que pour des produits suisses.
 
-Chapitre 9
-Section 1
+<sup>4</sup> La Fédération de l’industrie horlogère suisse attribue les signes d’identification du producteur et en tient le registre.
 
-Dispositions finales
-Abrogation du droit en vigueur
+<sup>5</sup> Les motifs d’exclusion prévus à l’art. 3, al. 1, LPM s’appliquent également aux signes d’identification du producteur.
 
-Art. 58
+# Chapitre 8 Intervention de l’administration des douanes
+
+###### Art. 54[^105] Domaine d’application
+
+L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le territoire douanier et de sortie dudit territoire de produits munis d’une marque ou d’une indication de provenance illicites.
+
+###### Art. 55 Demande d’intervention
+
+<sup>1</sup> La demande d’intervention doit être présentée à la Direction générale des douanes par le titulaire d’une marque, le preneur de licence ayant qualité pour agir, l’ayant droit à une indication de provenance ou une partie ayant qualité pour intenter une action en vertu de l’art. 56 LPM (requérant).[^106]
+
+<sup>1bis</sup> La Direction générale des douanes rend sa décision sur la demande au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^107]
+
+<sup>2</sup> La demande est valable deux ans à moins qu’elle ait été déposée pour une période plus courte. Elle peut être renouvelée.
+
+###### Art. 56 Rétention
+
+<sup>1</sup> Lorsque le bureau de douane retient des produits, il en assume la garde moyennant le paiement d’une taxe ou confie cette tâche à un tiers au frais du requérant.
+
+<sup>2</sup> Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du propriétaire, une description précise et la quantité des produits retenus ainsi que le nom de l’expéditeur en Suisse ou à l’étranger desdits produits.[^108]
+
+<sup>3</sup> Lorsqu’il est établi avant l’échéance des délais prévus à l’art. 72, al. 2 et 3, LPM que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les produits sont libérés.[^109]
+
+###### Art. 56a[^110] Echantillons
+
+<sup>1</sup> Le requérant peut présenter une demande pour solliciter la remise ou l’envoi d’échantillons à des fins d’examen ou l’inspection des produits retenus. Au lieu d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits produits si elles lui permettent d’effectuer cet examen.
+
+<sup>2</sup> Le requérant peut adresser cette demande à la Direction générale des douanes en même temps que la demande d’intervention ou, pendant la rétention des produits, directement au bureau de douane qui retient les produits.
+
+###### Art. 56b[^111] Protection des secrets de fabrication et d’affaires
+
+<sup>1</sup> L’Administration des douanes informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Elle lui impartit un délai raisonnable pour présenter cette demande.
+
+<sup>2</sup> Si l’Administration des douanes autorise le requérant à inspecter les produits retenus, elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
+
+###### Art. 56c[^112] Conservation des moyens de preuve en cas de destruction des produits
+
+<sup>1</sup> L’Administration des douanes conserve les échantillons prélevés durant un an à compter de la communication adressée au déclarant, au possesseur ou au propriétaire conformément à l’art. 72, al. 1 LPM. Après expiration de ce délai, elle invite le déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’Administration des douanes détruit les échantillons.
+
+<sup>2</sup> Au lieu de prélever des échantillons, l’Administration des douanes peut faire des photographies des produits détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
+
+###### Art. 57[^113] Emoluments
+
+Les émoluments perçus pour l’intervention de l’Administration des douanes sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^114].
+
+# Chapitre 9 Dispositions finales
+
+## Section 1 Abrogation du droit en vigueur
+
+###### Art. 58
+
 Sont abrogés:
-a.
 
-l’ordonnance du 24 avril 1929 sur la protection des marques de fabrique et
-de commerce (OMF)89;
+- a. l’ordonnance du 24 avril 1929 sur la protection des marques de fabrique et de commerce (OMF)[^115];
+- b. l’arrêté du Conseil fédéral du 4 novembre 1966 relatif à l’exécution de l’Arrangement de Madrid concernant l’enregistrement international des marques de fabrique ou de commerce[^116].
 
-b.
+## Section 2 Dispositions transitoires
 
-l’arrêté du Conseil fédéral du 4 novembre 1966 relatif à l’exécution de l’Arrangement de Madrid concernant l’enregistrement international des marques
-de fabrique ou de commerce90.
+###### Art. 59 Délais
 
-Section 2
+Les délais fixés par l’IPI qui ne sont pas échus au jour de l’entrée en vigueur de la présente ordonnance restent valables.
 
-Dispositions transitoires
+###### Art. 60 Priorité découlant de l’usage
 
-Art. 59
+<sup>1</sup> Lorsque la marque est déposée conformément à l’art. 78, al. 1, LPM, la date du premier usage est enregistrée et publiée.
 
-Délais
+<sup>2</sup> Lorsqu’il s’agit d’une marque figurant au registre international, les indications requises doivent être remises à l’Institut avant la fin du mois pendant lequel l’enregistrement international a été publié; la date du premier usage de la marque est inscrite dans un registre spécial et est publiée.
 
-Les délais fixés par l’IPI qui ne sont pas échus au jour de l’entrée en vigueur de la
-présente ordonnance restent valables.
-Art. 60
+###### Art. 60a[^117] Disposition transitoire relative à la modification du 2 septembre 2015
 
-Priorité découlant de l’usage
+Les produits qui ont été fabriqués avant l’entrée en vigueur de la modification du 2 septembre 2015 peuvent être mis en circulation pour la première fois uniquement jusqu’au 31 décembre 2018 avec une indication de provenance conforme à l’ancien droit.
 
-1 Lorsque la marque est déposée conformément à l’art. 78, al. 1, LPM, la date du
+## Section 3 Entrée en vigueur
 
-premier usage est enregistrée et publiée.
-87
-88
-89
-90
+###### Art. 61
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
-(RO 2008 2547).
-RS 631.035
-[RS 2 849; RO 1951 908, 1959 2164, 1962 1095, 1968 625, 1972 2498, 1977 1989,
-1983 1478 ch. III 2, 1986 526]
-[RO 1966 1463, 1973 1839, 1977 1992]
+La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 1993
 
-19
-
-232.111
-
-Propriété industrielle
-
-2 Lorsqu’il s’agit d’une marque figurant au registre international, les indications
-
-requises doivent être remises à l’Institut avant la fin du mois pendant lequel
-l’enregistrement international a été publié; la date du premier usage de la marque est
-inscrite dans un registre spécial et est publiée.
-Art. 60a91
-
-Section 3
-
-Entrée en vigueur
-
-Art. 61
-La présente ordonnance entre en vigueur le 1er avril 1993
-
-91
-
-20
-
-Introduit par le ch. I de l’O du 18 oct. 2006 (RO 2006 4479). Abrogé par le ch. I de l’O du
-14 mars 2008, avec effet au 1er juil. 2008 (RO 2008 1893).
+[^1]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^2]: RS 232.11
+[^3]: RS 172.010.31
+[^4]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5158).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 1119).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 1119).
+[^12]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^14]: RS 232.148
+[^15]: Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^16]: Introduit par le ch. II de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
+[^17]: RS 0.232.112.11
+[^18]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 16 mars 2009 (RO 2009 859).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^20]: Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^22]: Abrogée par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4829).
+[^23]: Abrogée par le ch. I de l’O du 8 mars 2002, avec effet au 1er juil. 2002 (RO 2002 1119).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2243).
+[^25]: Introduite par le ch. I de l’O du 11 mai 2011 (RO 2011 2243). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^26]: Introduite par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^27]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^28]: Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 1119).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5019).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^32]: RS 0.232.112.7/.9
+[^33]: RS 0.232.01/.04
+[^34]: Abrogé par le ch. I de l’O du 2 sept. 2015, avec effet au 1er janv. 2017 (RO 2015 3649).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^36]: Introduit par le ch. I de l’O du 18 oct. 2006 (RO 2006 4479). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^38]: Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 5158).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^40]: Introduit par le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2170).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 1119).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2243).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^47]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 1893).
+[^49]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^50]: RS 172.021
+[^51]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4479).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 1119).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 1119).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^55]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5158). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^56]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5158). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 1893).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2243).
+[^59]: Abrogé par le ch. I de l’O du 2 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 4829).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2243).
+[^61]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^62]: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4479).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4479).
+[^67]: Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4479).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4479).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^72]: Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^74]: Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^75]: Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^76]: Introduite par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 1119).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 1119).
+[^79]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^80]: Abrogée par le ch. I de l’O du 22 janv. 1997, avec effet au 1er mai 1997 (RO 1997 865).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^82]: Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4479).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^85]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5158). Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4479).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5019).
+[^87]: Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juil. 2002 (RO 2002 1119).
+[^88]: Abrogés par le ch. I de l’O du 25 oct. 1995, avec effet au 1er janv. 1996 (RO 1995 5158).
+[^89]: RS 0.232.112.3
+[^90]: RS 0.232.112.4
+[^91]: Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^92]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4829).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^95]: RS 0.232.112.21
+[^96]: Nouvelle teneur selon le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^97]: Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
+[^98]: Introduit par le ch. I de l’O du 22 janv. 1997 (RO 1997 865). Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5019).
+[^99]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^100]: Introduit par le ch. I de l’O du 22 janv. 1997, en vigueur depuis le 1er mai 1997 (RO 1997 865).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^102]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^103]: RS 232.112.1
+[^104]: RS 232.119
+[^105]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2547).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^107]: Introduit par le ch. I 3 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^108]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2547).
+[^109]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
+[^110]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2547).
+[^111]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2547).
+[^112]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2547).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2547).
+[^114]: RS 631.035
+[^115]: [RS 2 849; RO 1951 908, 1959 2164, 1962 1095, 1968 625, 1972 2498, 1977 1989, 1983 1478 ch. III 2, 1986 526]
+[^116]: [RO 1966 1463, 1973 1839, 1977 1992]
+[^117]: Introduit par le ch. I de l’O du 18 oct. 2006 (RO 2006 4479). Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 3649).
