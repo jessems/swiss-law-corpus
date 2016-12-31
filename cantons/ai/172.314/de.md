@@ -1,261 +1,514 @@
 ---
 jurisdiction: "AI"
 number: "172.314"
-title: "Spezielle Personalbestimmungen für das Spital und Pflegeheim Appenzell"
+title: "Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell"
 lang: "de"
-version: "2010-01-26"
-source: "https://www.lexfind.ch/tolv/5800/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/5807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1526"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2010
-1
+Kanton Appenzell Innerrhoden
 
 172.314
 
-Spezielle Personalbestimmungen für das
-Spital und Pflegeheim Appenzell
-vom 26. Januar 2010
-
+Personalregelungen für das Kantonale Spital
+und das Pflegeheim Appenzell *
+vom 26. Januar 2010 (Stand 1. Januar 2017)
 Der Spitalrat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 3 Abs. 2 der Personalverordnung vom 30. November 1998 (PeV)
-und den Beschluss der Standeskommission vom 10. August 2009,
+gestützt auf Art. 3 Abs. 2 der Personalverordnung vom 30. November 1998
+(PeV) und den Beschluss der Standeskommission vom 10. August 2009,
 beschliesst:
-Art. 1
-Dieses Reglement gilt für die Mitarbeiter* des Spital und Pflegeheims Appenzell
-(nachfolgend Spital).
-
-1
+Art. 1 *
 
 Geltungsbereich
 
-2
-
-Soweit dieses Reglement keine Vorschriften enthält, gilt das übrige kantonale Personalrecht.
-Art. 2
+Diese Personalregelungen gelten für die Mitarbeitenden 1) des Kantonalen
+Spitals und des Pflegeheims.
 1
 
-Der Spitalrat übt die ihm gemäss Spitalgesetzgebung zugewiesenen Kompetenzen
-im Personalbereich aus. Im Übrigen ist für das Personalwesen der Spitaldirektor zuständig, namentlich für:
--
-
-Personalrechtliche Entscheide;
-
--
-
-Personalverträge;
-
--
-
-Bewilligung von Aus- oder Weiterbildungen, welche während der Arbeitszeit
-oder auf Kosten des Spitals erfolgen;
-
--
-
-Regelung betreffend Übernahme und Rückerstattungspflicht der Aus- und Weiterbildungskosten und der zur Verfügung gestellten Zeit;
-
--
-
-Gewährung von bezahltem oder unbezahltem Urlaub;
-
--
-
-Sanktionen bei fehlbarer Annahme von Geschenken;
-
--
-
-Anordnung vertrauensärztlicher Besuch;
-
--
-
-Allfällige Ausnahmebewilligungen.
-
+Die Bestimmungen des kantonalen Personalrechts gelten für die Mitarbeitenden des kantonalen Spitals und des Pflegeheims, sofern die Personalregelungen für diese keine abweichenden Bestimmungen festlegen oder
+anderweitige kantonale Vorschriften bestehen.
 2
 
-Kündigungsschreiben sind an den Spitaldirektor zu richten.
-
-3
-
-Die Funktionen des Personalamtes gemäss Personalrecht des Staatspersonals
-werden vom Spitaldirektor und den von ihm hierfür bezeichneten Personen wahrgenommen.
-*Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+Art. 2 *
 
 Kompetenzen
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2010
+Soweit die Spitalgesetzgebung und die Personalregelungen für das Kantonale Spital und Pflegeheim sowie darauf beruhende Ausführungserlasse
+nichts anderes regeln, liegen die Aufgaben und Kompetenzen zum Erlass
+von Personalregelungen im Personalbereich beim Spitalrat.
+1
+
+Der Spitaldirektor ist namentlich für folgende Aufgaben und Kompetenzen
+im Personalbereich zuständig:
+2
+
+a)
+b)
+c)
+
+1)
+
+Abschluss, Änderung und Auflösung der Anstellungsverhältnisse der
+Mitarbeitenden, Aushilfskräfte und Praktikanten;
+Überprüfung der Anstellungsbedingungen der Mitarbeitenden, Aushilfskräfte und Praktikanten;
+Führen von Mitarbeitergesprächen im Rahmen der Mitarbeiterbeurteilung, nach Abschluss der Probezeit, bei der Beendigung des Arbeitsverhältnisses und in besonderen Situationen;
+
+Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
 172.314
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
 
-2
+Kanton Appenzell Innerrhoden
 
-Art. 3
-Arbeitszeit
+Unterzeichnung der Arbeitszeugnisse;
+Bewilligung von Aus- und Weiterbildungen, die während der Arbeitszeit oder auf Kosten des Kantonalen Spitals und Pflegeheims Appenzell erfolgen;
+Regelung betreffend die Übernahme der Ausbildungskosten, der
+Rückzahlungspflicht und der Eigenleistungen der Mitarbeitenden;
+Gewährung von bezahltem und unbezahltem Urlaub;
+Anordnung einer Gesundheitsprüfung vor der Anstellung und einer
+vertrauensärztlichen Untersuchung;
+Festlegung und Kontrolle der Arbeitszeit, der Schichtarbeit, Nachtarbeit und des Pikettdienstes der Mitarbeitenden;
+Bewilligung des Ferienbezugs anstelle des Geldbezugs bei der Entrichtung der Treueprämien;
+Bewilligung des Ausgleichs der angeordneten und geleisteten Überstunden;
+Bewilligung der Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes;
+Bewilligung eines Altersrücktritts ab vollendetem 60. Altersjahr, gegebenenfalls mit einem gestaffelt abnehmenden Anstellungsumfang.
 
-1
-
-Die ordentliche Arbeitszeit beträgt 42 Stunden pro Woche. Es bestehen keine
-Kompensationstage im Sinne von Art. 52 des Standeskommissionsbeschlusses zur
-Personalverordnung vom 13. April 1999.
-2
-
-In Abteilungen mit ununterbrochenem Betrieb soll dem Mitarbeiter wöchentlich mindestens ein freier Halbtag gewährt werden. Im Kalenderjahr sollen mindestens zwölf
-arbeitsfreie Tage auf Sonn- und Feiertage fallen.
+Die Aufgaben und Kompetenzen des Personalamtes gemäss kantonalem
+Personalrecht werden vom Spitaldirektor und den von ihm hierfür bezeichneten Personen, insbesondere dem Leiter Personaldienst, wahrgenommen.
 3
 
-Der Mitarbeiter darf bis zu sieben aufeinanderfolgende Tage beschäftigt werden,
-sofern unmittelbar im Anschluss daran mindestens zwei aufeinanderfolgende Tage
-frei gewährt werden.
+Art. 3 *
+1
+
+Arbeitszeit
+
+Die ordentliche Arbeitszeit beträgt 42.5 Stunden pro Woche.
+
+Der Spitalrat erlässt ein Reglement über die Nachtarbeit, Schichtarbeit und
+den Pikettdienst.
+2
+
+Der Spitaldirektor erteilt Weisungen gegenüber den Mitarbeitenden betreffend die Nachtarbeit, Schichtarbeit und den Pikettdienst.
+3
+
+Die Bestimmungen über die Arbeitszeitmodelle, die Geschäftszeiten,
+Blockzeiten und Schalteröffnungszeiten sowie über Regelungen der Überstunden und Zeitguthaben gemäss kantonalem Personalrecht finden für die
+Mitarbeitenden des Kantonalen Spitals und Pflegeheims keine Anwendung.
 4
 
-Die Tages- und Nachtarbeit inklusive Pausen und Überzeit muss innerhalb von
-14 Stunden abgeschlossen sein.
 Art. 4
-Nachtarbeit
-
 1
+
+2
+
+Nachtarbeit
 
 Nachtarbeit ist Arbeit zwischen 19.00 und 7.00 Uhr.
 
-2
-
-Nachtarbeit darf in einem Zeitraum von zwölf Stunden geleistet werden, wenn darauf mindestens zwölf Stunden Ruhezeit folgen, eine Gelegenheit besteht, sich hinzulegen und wenn:
-a) die tatsächlich geleistete Arbeitszeit höchstens zehn Stunden beträgt und ein
-grosser Teil davon reine Präsenzzeit darstellt, oder
-b) die Ruhezeit, die an die Arbeitszeit anzurechnen ist, mindestens vier Stunden beträgt.
-3
-
-Für Nachtarbeit und Arbeit an Samstagen oder öffentlichen Ruhetagen wird ein
-Lohnzuschlag pro Arbeitsstunde gewährt. Der Spitalrat legt die Zuschläge fest.
-Art. 5
-Ruhezeit
-
-Die tägliche Ruhezeit zwischen zwei Arbeitseinsätzen beträgt in der Regel mindestens elf Stunden. Sie darf für Erwachsene einmal pro Woche auf acht Stunden herabgesetzt werden, sofern eine Ruhezeit von elf Stunden im Durchschnitt zweier
-Wochen eingehalten ist.
-
-Pausen
-
-1
-
-Art. 6
-Bei einem Tagespensum von über sieben Stunden ist eine Verpflegungspause von
-mindestens 30 Minuten einzuhalten. Sie gilt nicht als Arbeitszeit, ausser wenn der
-Mitarbeiter den Arbeitsplatz nicht verlassen darf.
-2
-
-Pro Halbtag kann eine Pause von 15 Minuten eingelegt werden, die sich nach den
-täglichen dienstlichen Bedürfnissen und dem Arbeitsanfall richtet und damit verschiebbar oder ganz aufhebbar ist. Eine Anrechnung an die tägliche Arbeitszeit ist
-
-Gesetzessammlung Appenzell I. Rh. – Oktober 2010
-3
+Kanton Appenzell Innerrhoden
 
 172.314
 
-nicht zulässig, und es besteht kein Anspruch auf einen zeitlichen oder finanziellen
-Ausgleich.
-Art. 7
+Nachtarbeit darf in einem Zeitraum von zwölf Stunden geleistet werden,
+wenn darauf mindestens zwölf Stunden Ruhezeit folgen, eine Gelegenheit
+besteht, sich hinzulegen und wenn:
+2
+
+a)
+b)
+
+die tatsächlich geleistete Arbeitszeit höchstens zehn Stunden beträgt
+und ein grosser Teil davon reine Präsenzzeit darstellt, oder
+die Ruhezeit, die an die Arbeitszeit anzurechnen ist, mindestens vier
+Stunden beträgt.
+
+Für Nachtarbeit und Arbeit an Samstagen oder öffentlichen Ruhetagen
+wird ein Lohnzuschlag pro Arbeitsstunde gewährt. Der Spitalrat legt die
+Zuschläge fest.
+3
+
+Art. 5
+
+Ruhezeit
+
+Die tägliche Ruhezeit zwischen zwei Arbeitseinsätzen beträgt in der Regel
+mindestens elf Stunden. Sie darf für Erwachsene einmal pro Woche auf acht
+Stunden herabgesetzt werden, sofern eine Ruhezeit von elf Stunden im
+Durchschnitt zweier Wochen eingehalten ist.
 1
 
-Der Mitarbeiter darf im Zeitraum von vier Wochen an höchstens 14 Tagen auf Pikett gestellt sein.
+Art. 6 *
+
+…
+
+Art. 7
 
 Pikett
 
+Der Mitarbeiter darf im Zeitraum von vier Wochen an höchstens 14 Tagen
+auf Pikett gestellt sein.
+1
+
+Pro Monat dürfen in der Regel höchstens zehn Piketteinsätze tatsächlich
+geleistet werden.
 2
 
-Pro Monat dürfen in der Regel höchstens zehn Piketteinsätze tatsächlich geleistet
-werden.
 3
 
 Der Spitalrat legt die Pikettentschädigungen fest.
+
 Art. 8
-
-1
-
-Impfungen zur Verhinderung von durch Blut und potenziell infektiöse Körperflüssigkeiten übertragenen Krankheiten wie Hepatitis B werden für das Pflege- und Arztpersonal vorausgesetzt. Ungeimpfte Personen müssen sich den zur Verhinderung
-der Übertragung angeordneten Ersatzmassnahmen unterziehen.
 
 Impfungen
 
-2
-
-Durchgeführte Impfungen müssen mittels Arztzeugnis oder Impfausweis belegt
-werden.
-Art. 9
+Impfungen zur Verhinderung von durch Blut und potenziell infektiöse Körperflüssigkeiten übertragenen Krankheiten wie Hepatitis B werden für das
+Pflege- und Arztpersonal vorausgesetzt. Ungeimpfte Personen müssen sich
+den zur Verhinderung der Übertragung angeordneten Ersatzmassnahmen
+unterziehen.
 1
 
-Unter Vorbehalt der Fälle nach Abs. 2 bis 4 ist es den Mitarbeitern untersagt, von
-Dritten Geschenke, geldwerte Leistungen oder andere Vorteile wie Vermächtnisse
-anzunehmen.
+Durchgeführte Impfungen müssen mittels Arztzeugnis oder Impfausweis
+belegt werden.
+2
 
+3
+
+172.314
+Art. 9 *
+
+Kanton Appenzell Innerrhoden
 Geschenke
 
-2
-
-Geschenke oder geldwerte Leistungen mit einem Wert bis zu Fr. 20.-- dürfen vom
-Mitarbeiter angenommen werden.
-3
-
-Überschreitet der Wert die Schwelle von Fr. 20.--, geht das Geschenk nach Abzug
-von Fr. 20.-- bis zu einem Wert von Fr. 2'000.-- in den Personalfonds und darüber
-hinaus in die laufende Spitalrechnung.
-4
-
-Der Spitaldirektor ist für den Vollzug verantwortlich. Er befindet über die Verwendung unteilbarer und unverkäuflicher Sachwerte.
-Art. 10
+Die Mitarbeitenden dürfen weder für sich noch für andere Geschenke oder
+sonstige Vorteile beanspruchen oder annehmen, wenn dies im Rahmen des
+Anstellungsverhältnisses geschieht.
 1
 
-Mitarbeiter, die zum Tragen von Berufskleidern verpflichtet sind, erhalten diese mit
-Ausnahme von Schuhen leihweise und unentgeltlich. Sie sind bei Beendigung des
-Arbeitsverhältnisses zurückzugeben.
+Wenn Mitarbeitende Höflichkeitsgeschenke nicht ablehnen können, so melden sie dies dem Vorgesetzten. Dieser entscheidet über die Verwendung
+der Geschenke.
 2
 
-Reinigung und Instandhaltung der abgegebenen Gegenstände erfolgen durch das
-Spital.
+Geschenke bis zu einem Wert von Fr. 2'000.– werden dem Personalfonds
+des Kantonalen Spitals und Pflegeheims, Geschenke mit einem Wert über
+Fr. 2'000.– der laufenden Rechnung der betreffenden Institution zugewiesen.
 3
 
-Fehlende oder durch eigenes Verschulden beschädigte Kleidungsstücke werden
-dem Mitarbeiter mit der Lohnzahlung verrechnet.
+Verstösse gegen das Geschenkannahmeverbot werden vom Spitaldirektor
+geahndet. Widerrechtlich angenommene Geschenke oder Gelder verfallen
+an das Kantonale Spital und Pflegeheim.
+4
+
+Art. 10
 
 Berufskleider
 
-Gesetzessammlung Appenzell I. Rh. – Oktober 2010
+Mitarbeiter, die zum Tragen von Berufskleidern verpflichtet sind, erhalten
+diese mit Ausnahme von Schuhen leihweise und unentgeltlich. Sie sind bei
+Beendigung des Arbeitsverhältnisses zurückzugeben.
+1
 
-172.314
+Reinigung und Instandhaltung der abgegebenen Gegenstände erfolgen
+durch das Spital.
+2
+
+Fehlende oder durch eigenes Verschulden beschädigte Kleidungsstücke
+werden dem Mitarbeiter mit der Lohnzahlung verrechnet.
+3
+
+Art. 11 *
+
+Zulage
+
+Zulagen im Sinne von Erschwerniszulagen (Inkonvenienzentschädigungen)
+werden nur ausbezahlt, wenn die entsprechende Leistung tatsächlich erbracht wurde.
+1
+
+2
+
+Der Spitaldirektor entscheidet über die Auszahlung und Höhe der Zulage.
+
+Art. 12 *
 
 4
 
-Art. 11
-Inkonvenienzentschädigung
+…
 
-Inkonvenienzentschädigungen sind Erschwerniszulagen. Sie werden nur ausbezahlt, wenn die entsprechende Leistung tatsächlich erbracht wurde.
-Art. 12
+Kanton Appenzell Innerrhoden
+Art. 13
 
-Dienstaltersgeschenk
-
-Es wird das Dienstaltersgeschenk des Staatspersonals ausgerichtet, wobei ein vollständiger oder teilweiser Bezug des Dienstaltersgeschenks in Form von Ferien oder
-freien Tagen nicht möglich ist.
+172.314
 
 Weiterbildung
 
+Gesuche um Aus-, Fort- und Weiterbildungen sind dem direkten Vorgesetzten und dem Spitaldirektor mindestens einen Monat vor Kursbeginn einzureichen.
 1
 
-Art. 13
-Gesuche um Aus-, Fort- und Weiterbildungen sind dem direkten Vorgesetzten und
-dem Spitaldirektor mindestens einen Monat vor Kursbeginn einzureichen.
+20% der für den Kurs aufgewendeten Kosten und Arbeitszeit gelten in der
+Regel als Selbstbehalt.
 2
 
-20 % der für den Kurs aufgewendeten Kosten und Arbeitszeit gelten in der Regel
-als Selbstbehalt.
+Die im Rahmen einer bezahlten Ausbildung erstellten Schlussarbeiten (Diplomarbeit) sind dem Spital für internen Gebrauch unentgeltlich zu überlassen.
 3
 
-Die im Rahmen einer bezahlten Ausbildung erstellten Schlussarbeiten (Diplomarbeit) sind dem Spital für internen Gebrauch unentgeltlich zu überlassen.
-Art. 14
-Ferienmeldung
+Art. 14 *
 
-Ferienwünsche für ein Kalenderjahr sind dem Vorgesetzten bis spätestens Ende
-März des betreffenden Jahres zur Kenntnis zu bringen.
+…
+
 Art. 15
 
 Inkrafttreten
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+Dieser Beschluss tritt nach Annahme durch die Standeskommission in
+Kraft.
+1
+
+5
+
+172.314
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+26.01.2010
+
+26.01.2010
+
+Erlass
+
+Erstfassung
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Erlasstitel
+
+geändert
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Art. 1
+
+geändert
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Art. 2
+
+geändert
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Art. 3
+
+geändert
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Art. 6
+
+aufgehoben
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Art. 9
+
+geändert
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Art. 11
+
+geändert
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Art. 12
+
+aufgehoben
+
+-
+
+05.12.2016
+
+01.01.2017
+
+Art. 14
+
+aufgehoben
+
+-
+
+6
+
+172.314
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+26.01.2010
+
+26.01.2010
+
+Erstfassung
+
+-
+
+Erlasstitel
+
+05.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 1
+
+05.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 2
+
+05.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 3
+
+05.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 6
+
+05.12.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 9
+
+05.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 11
+
+05.12.2016
+
+01.01.2017
+
+geändert
+
+-
+
+Art. 12
+
+05.12.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+Art. 14
+
+05.12.2016
+
+01.01.2017
+
+aufgehoben
+
+-
+
+7
