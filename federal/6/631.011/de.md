@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. Januar 2016)
+vom 4. April 2007 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -238,41 +238,52 @@ geschlachteten inländischen Tieren sind zollfrei.
 
 ausgeführt werden, wenn sie im Zollgebiet vernichtet werden. Der Zollstelle ist eine
 amtliche Bescheinigung über die Vernichtung vorzuweisen.
-Art. 14
+Art. 146
 
 Kontrollen
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-Die Zollverwaltung ist berechtigt, während der Dauer des Grenzweideganges das
-Viehregister zu überprüfen.
+Die Eidgenössische Zollverwaltung (EZV) ist berechtigt, während der Dauer des
+Grenzweideganges das Viehregister zu überprüfen.
 
 4. Abschnitt: Zollschuld
-Art. 15
+Art. 157
 
 Zahlungsweise
 (Art. 73 Abs. 2 ZG)
 
-1 Die Zollschuld kann wie folgt bezahlt werden:
+Die Zollschuld kann wie folgt bezahlt werden:
+
+6
+7
+
+4
 
 a.
 
-im Rahmen des zentralisierten Abrechnungsverfahrens der Zollverwaltung
-(ZAZ): bargeldlos gegen Rechnung;
+im Rahmen des zentralisierten Abrechnungsverfahrens der EZV (ZAZ): bargeldlos gegen Rechnung;
 
 b.
 
-im Rahmen des Reiseverkehrs: in bar in Schweizerfranken oder mittels von
-der Zollverwaltung anerkannter Kredit- oder Debitkarte;
+bar in Schweizerfranken;
 
 c.
 
-in den übrigen Fällen: in bar in Schweizerfranken oder mittels von der Zollverwaltung anerkannter Schecks.
+bar in von der EZV anerkannten ausländischen Währungen zu von dieser
+festgelegten Wechselkursen;
 
-2 Die Zollverwaltung kann in Ausnahmefällen auch ausländische Währungen ent-
+d.
 
-gegennehmen.
+mittels von der EZV anerkannter Kredit- oder Debitkarten;
 
-4
+e.
+
+mittels von der EZV anerkannter Schecks.
+
+Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3681).
+Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3681).
 
 Zollverordnung des EFD
 
@@ -286,37 +297,38 @@ Zahlungserleichterungen
 1 Im Rahmen des ZAZ beträgt die Zahlungsfrist höchstens 60 Tage, sofern eine
 
 entsprechende Barhinterlage geleistet wird.
-2 Die Zollverwaltung kann auf Gesuch hin Ratenzahlungen bewilligen, wenn die
+2 Die EZV8 kann auf Gesuch hin Ratenzahlungen bewilligen, wenn die Zahlung der
 
-Zahlung der gesamten Zollschuld aufgrund der Verhältnisse der Zollschuldnerin
-oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen würde.
-Art. 176
+gesamten Zollschuld aufgrund der Verhältnisse der Zollschuldnerin oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen
+würde.
+Art. 179
 
 Verzugs- und Vergütungszins
 (Art. 74 Abs. 2 und 4 ZG; Art. 187 Abs. 1 und 188 Abs. 2 ZV)
 
 Für die Höhe des Verzugs- und des Vergütungszinses sowie für die Ausnahme von
-der Zinspflicht gilt die Verordnung des EFD vom 11. Dezember 20097 über die
+der Zinspflicht gilt die Verordnung des EFD vom 11. Dezember 200910 über die
 Verzugs- und die Vergütungszinssätze.
 
 5. Abschnitt: Zollpfandverwertung und Verwertung von Wertpapieren
-Art. 188
+Art. 1811
 Art. 19
 
 Bekanntmachung der Versteigerung
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)9
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)12
 
-1 Die Zollverwaltung macht die Versteigerung eines Zollpfands öffentlich bekannt.
+1 Die EZV macht die Versteigerung eines Zollpfands öffentlich bekannt.
 2 Sie informiert mit eingeschriebenem Brief folgende Personen über die Verwertung,
 
-sofern diese der Zollverwaltung bekannt sind und Wohnsitz oder ein Zustelldomizil
-in der Schweiz haben:10
+sofern diese der EZV bekannt sind und Wohnsitz oder ein Zustelldomizil in der
+Schweiz haben:13
 
-6
-7
 8
 9
 10
+11
+12
+13
 
 a.
 
@@ -330,6 +342,8 @@ c.
 
 die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache befindet.
 
+Ausdruck gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3681). Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
 SR 641.207.1
@@ -348,11 +362,12 @@ Art. 20
 Zollordnung im Allgemeinen
 
 Steigerungsbedingungen
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)11
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)14
 
-1 Die Zollverwaltung stellt vor der Versteigerung die Steigerungsbedingungen auf.
+1 Die
 
-Diese enthalten:
+EZV stellt vor der Versteigerung die Steigerungsbedingungen auf. Diese
+enthalten:
 a.
 
 die Art des Ausrufs der zu versteigernden Waren (einzeln oder partienweise);
@@ -368,15 +383,15 @@ die Zahlungsweise; und
 d.
 
 den Hinweis, dass keine Gewährleistung für die versteigerten Waren erfolgt
-(Art. 234 Abs. 3 des Obligationenrechts, OR12).
+(Art. 234 Abs. 3 des Obligationenrechts, OR15).
 
-2 Die Zollverwaltung legt den Mindestzuschlagspreis so fest, dass er dem Betrag der
+2 Die EZV legt den Mindestzuschlagspreis so fest, dass er dem Betrag der Forderung
 
-Forderung entspricht, für die das Zollpfand haftet.
+entspricht, für die das Zollpfand haftet.
 Art. 21
 
 Verfahren
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)13
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)16
 
 1 Die
 
@@ -387,29 +402,29 @@ Amtsstellen oder Organisationen sind zuständig für die Durchführung der Verst
 3 Die für die Versteigerung zuständige Stelle erteilt den Zuschlag an die meistbie-
 
 tende Person, sofern deren Angebot den Mindestzuschlagspreis erreicht. Sie kann
-nach Rücksprache mit der Zollverwaltung den Zuschlag auch zu einem niedrigeren
-Preis gestatten, sofern nach den Umständen in einer zweiten Versteigerung kein
-höheres Angebot zu erwarten ist.
+nach Rücksprache mit der EZV den Zuschlag auch zu einem niedrigeren Preis
+gestatten, sofern nach den Umständen in einer zweiten Versteigerung kein höheres
+Angebot zu erwarten ist.
 4 Sie muss über die Versteigerung ein Protokoll führen und eine Kopie davon der
 
-Zollverwaltung zustellen.
-5 Eine Anfechtung der Versteigerung nach Artikel 230 OR14 ist zulässig.
+EZV zustellen.
+5 Eine Anfechtung der Versteigerung nach Artikel 230 OR17 ist zulässig.
 
 Art. 22
 
 Bezahlung des Steigerungspreises
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)15
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)18
 
 1 Die Person, die den Zuschlag erhalten hat, ist an ihr Angebot gebunden (Art. 231
 
-OR16).
+OR19).
 
-11
-12
-13
 14
 15
 16
+17
+18
+19
 
 6
 
@@ -433,12 +448,12 @@ cherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
 Steigerin oder des Steigerers.
 3 Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann
 
-die Zollverwaltung entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit
-einleiten.
+die EZV entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung
+der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit einleiten.
 Art. 23
 
 Zweite Versteigerung
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)17
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)20
 
 1 Wurde kein Zuschlag erteilt oder der Rücktritt vom Kaufvertrag erklärt, so wird
 
@@ -448,33 +463,33 @@ eine zweite Versteigerung angeordnet.
 4 Wird das Zollpfand auch nach der zweiten Versteigerung nicht verkauft, so erfolgt
 
 ein Freihandverkauf.
-Art. 24 und 2518
+Art. 24 und 2521
 Art. 26
 
 Verkauf von Wertpapieren
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)19
+(Art. 87 Abs. 3 ZG; Art. 221d ZV)22
 
-1 Die Zollverwaltung setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur
+1 Die EZV setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur Bezahlung
 
-Bezahlung der Zollschuld.
+der Zollschuld.
 2 Der Verkauf von Wertpapieren ist nur zulässig, wenn:
 
 a.
 
-ein rechtskräftiger Entscheid der Zollverwaltung vorliegt; und
+ein rechtskräftiger Entscheid der EZV vorliegt; und
 
 b.
 
 die gesetzte Frist zur Bezahlung der Zollschuld nach Artikel 196 ZV unbenützt verstrichen ist.
 
-3 Der Verkauf der Wertpapiere erfolgt auf Anordnung der Zollverwaltung durch die
+3 Der Verkauf der Wertpapiere erfolgt auf Anordnung der EZV durch die Schweize-
 
-Schweizerische Nationalbank.
+rische Nationalbank.
 4 Im Übrigen gilt Artikel 25 sinngemäss.
 
-17
-18
-19
+20
+21
+22
 
 Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
 1. Aug. 2012 (AS 2012 3845).
@@ -489,11 +504,11 @@ Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft 
 
 Zollordnung im Allgemeinen
 
-6. Abschnitt: Zollverwaltung
+6. Abschnitt: Eidgenössische Zollverwaltung23
 Art. 27
 
 Funktionen und Grade im Grenzwachtkorps
-(Art. 91 Abs. 1 ZG; Art. 221a Abs. 3 ZV)20
+(Art. 91 Abs. 1 ZG; Art. 221a Abs. 3 ZV)24
 
 1 Die Funktionen der Angehörigen des Grenzwachtkorps und die den Funktionen
 
@@ -507,25 +522,20 @@ det die Chefin oder der Chef des Grenzwachtkorps, ob der bisherige Grad beibehal
 4 Die Chefin oder der Chef des Grenzwachtkorps kann Angehörigen des Grenz-
 
 wachtkorps, die in Ausübung ihrer Funktion eine Aufgabe erfüllen, die besondere
-Ansprüche stellt, vorübergehend einen höheren Grad verleihen.21
-Art. 28
-
-Vereinbarungen über die Erfüllung polizeilicher Aufgaben
-im Grenzraum
-(Art. 97 Abs. 3 ZG)
-
-Die Oberzolldirektion ist ermächtigt, Vereinbarungen mit den Grenzkantonen über
-die Erfüllung polizeilicher Aufgaben im Grenzraum abzuschliessen.
+Ansprüche stellt, vorübergehend einen höheren Grad verleihen.25
+Art. 2826
 Art. 29
 
 Zollkreise
-(Art. 91 Abs. 1 ZG; Art. 221a Abs. 2 ZV)22
+(Art. 91 Abs. 1 ZG; Art. 221a Abs. 2 ZV)27
 
 Das Gebiet der Eidgenossenschaft besteht aus den folgenden vier Zollkreisen:
 
-20
-21
-22
+23
+24
+25
+26
+27
 
 8
 
@@ -549,16 +559,20 @@ d.
 
 vierter Zollkreis, mit Direktionssitz in Lugano: er umfasst den Kanton Tessin sowie den bündnerischen Bezirk Moësa.
 
+Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 3681).
 Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit
 1. April 2011 (AS 2011 1073).
 Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
+Aufgehoben durch Ziff. I der V des EFD vom 19. Okt. 2016, mit Wirkung seit
+1. Jan. 2017 (AS 2016 3681).
 Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit
 1. April 2011 (AS 2011 1073).
 
 Zollverordnung des EFD
 
-Art. 29a23
+Art. 29a28
 
 631.011
 
@@ -612,7 +626,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-23
+28
 
 Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
@@ -623,7 +637,7 @@ Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. Apri
 
 Zollordnung im Allgemeinen
 
-Anhang 124
+Anhang 129
 (Art. 3)
 
 Zolltarif für den Reiseverkehr
@@ -683,7 +697,7 @@ zollfrei
 
 5
 
-24
+29
 
 10
 
@@ -696,7 +710,7 @@ Fassung gemäss Ziff. I der V des EFD vom 2. April 2014 (AS 2014 983). Bereinigt
 
 Zollverordnung des EFD
 
-Anhang 225
+Anhang 230
 (Art. 27 Abs. 1)
 
 Funktionen und Grade im Grenzwachtkorps
@@ -773,7 +787,7 @@ Sachbearbeiter/in
 Korporal oder Gefreiter im GWK
 oder Grenzwächter
 
-25
+30
 
 Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4039).
@@ -790,51 +804,51 @@ Anhang 3
 Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 
-26
-27
-28
-29
-30
 31
 32
 33
+34
+35
+36
+37
+38
 
 12
 
 1.
 
-Verfügung des EFZD vom 5. Oktober 195926 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
+Verfügung des EFZD vom 5. Oktober 195931 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
 
 2.
 
-Verordnung vom 24. August 197327 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
+Verordnung vom 24. August 197332 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
 
 3.
 
-Verfügung des EFZD vom 1. März 196828 über die Transitlagerung in den
+Verfügung des EFZD vom 1. März 196833 über die Transitlagerung in den
 Rheinhäfen
 
 4.
 
-Verfügung des EFZD vom 31. Dezember 196429 über die Transitlagerung
+Verfügung des EFZD vom 31. Dezember 196434 über die Transitlagerung
 von Getreide und ähnlichen Massengütern in den Rheinhäfen
 
 5.
 
-Verordnung vom 4. April 197230 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
+Verordnung vom 4. April 197235 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
 
 6.
 
-Verordnung des EFD vom 1. Februar 200231 über den Zolltarif für den Reisendenverkehr
+Verordnung des EFD vom 1. Februar 200236 über den Zolltarif für den Reisendenverkehr
 
 7.
 
-Verordnung des EFD vom 10. Dezember 200232 über die Strafkompetenzen
+Verordnung des EFD vom 10. Dezember 200237 über die Strafkompetenzen
 der Zollverwaltung
 
 8.
 
-Reglement vom 2. Dezember 197133 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
+Reglement vom 2. Dezember 197138 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
 
 [AS 1959 877]
 [AS 1973 1389]

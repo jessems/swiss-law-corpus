@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ sur les douanes
 631.011
 
 (OD-DFF)
-du 4 avril 2007 (Etat le 1er janvier 2016)
+du 4 avril 2007 (Etat le 1er janvier 2017)
 
 Le Département fédéral des finances (DFF),
-vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi
-du 18 mars 2005 sur les douanes (LD)1,
-vu les art. 66, al. 3, 68, al. 3, 119, al. 2, 187, 188, al. 2, 218, 221, al. 3,
-de l’ordonnance du 1er novembre 2006 sur les douanes (OD)2,
+vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi du
+18 mars 2005 sur les douanes (LD)1,
+vu les art. 66, al. 3, 68, al. 3, 119, al. 2, 187, 188, al. 2, 218, 221, al. 3, de
+l’ordonnance du 1er novembre 2006 sur les douanes (OD)2,
 vu les art. 20, al. 2, et 20a de l’ordonnance du 11 décembre 2000 sur l’organisation
 du Département fédéral des finances (Org DFF)3,
 arrête:
@@ -262,48 +262,54 @@ abattus d’urgence sur le territoire douanier étranger sont admis en franchise
 
 sur le territoire douanier n’est pas exigée si les dépouilles sont détruites sur le territoire douanier. Une attestation de destruction doit être présentée au bureau de
 douane.
-Art. 14
+Art. 147
 
 Contrôles
 (art. 43, al. 1, let. a, LD; art. 119, al. 2, OD)
 
-L’administration des douanes est habilitée à contrôler le registre du bétail pendant la
-durée du pacage frontalier.
+L’Administration fédérale des douanes (AFD) est habilitée à contrôler le registre du
+bétail pendant la durée du pacage frontalier.
+
+7
 
 4
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 3681).
 
 Douanes. O du DFF
 
 Section 4
-
-Dette douanière
-
-Art. 15
-
-Modalités de paiement
+Art. 158
 
 631.011
 
+Dette douanière
+Modalités de paiement
 (art. 73, al. 2, LD)
-1 La dette douanière peut être payée comme suit:
 
+La dette douanière peut être payée comme suit:
 a.
 
-dans le cadre de la procédure centralisée de décompte de l’administration
-des douanes (PCD): sans numéraire, contre facture;
+dans le cadre de la procédure centralisée de décompte de l’AFD (PCD): sans
+numéraire, contre facture;
 
 b.
 
-dans le cadre du trafic touristique: en espèces en francs suisses ou au moyen
-d’une carte de crédit ou de débit reconnue par l’administration des douanes;
+en espèces, en francs suisses;
 
 c.
 
-dans les autres cas: en espèces en francs suisses ou au moyen de chèques
-reconnus par l’administration des douanes.
+en espèces, en monnaies étrangères reconnues par l’AFD, aux taux de
+change fixés par celle-ci;
 
-2 Dans des cas exceptionnels, l’administration des douanes peut également accepter
-des monnaies étrangères à des conditions qu’elle définit elle-même.
+d.
+
+au moyen de cartes de crédit ou de débit reconnues par l’AFD;
+
+e.
+
+au moyen de chèques reconnus par l’AFD.
 
 Art. 16
 
@@ -313,22 +319,27 @@ Facilités de paiement
 1 Dans le cadre de la PCD, le délai de paiement est de 60 jours au maximum pour
 
 autant qu’un dépôt d’espèces adéquat ait été effectué.
-2 Sur demande, l’administration des douanes peut autoriser le paiement par acomptes
+2 Sur demande, l’AFD9 peut autoriser le paiement par acomptes lorsque le paiement
 
-lorsque le paiement de la totalité de la dette douanière conduirait, compte tenu de la
-situation du débiteur, à des difficultés économiques ou sociales notables.
-Art. 177
+de la totalité de la dette douanière conduirait, compte tenu de la situation du débiteur, à des difficultés économiques ou sociales notables.
+Art. 1710
 
 Intérêt moratoire et intérêt rémunératoire
 (art. 74, al. 2 et 4, LD; art. 187, al. 1, et 188, al. 2, OD)
 
 Le taux de l’intérêt moratoire et de l’intérêt rémunératoire et les exceptions à
 l’assujettissement à l’intérêt sont régis l’ordonnance du DFF du 11 décembre 2009
-sur les taux de l’intérêt moratoire et de l’intérêt rémunératoire8.
+sur les taux de l’intérêt moratoire et de l’intérêt rémunératoire11.
 
-7
 8
+9
+10
+11
 
+Nouvelle teneur selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 3681).
+Nouvelle expression selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 3681). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le
 1er avr. 2011 (RO 2011 1073).
 RS 641.207.1
@@ -343,20 +354,17 @@ Régime général douanier
 
 Réalisation du gage douanier et vente des titres
 
-Art. 189
+Art. 1812
 Art. 19
 
 Annonce de la vente aux enchères
+(art. 87, al. 3, LD; art. 221d OD)13
 
-(art. 87, al. 3, LD; art. 221d OD)10
-
-1 L’administration des douanes annonce publiquement la vente aux enchères d’un
-
-gage douanier.
+1 L’AFD annonce publiquement la vente aux enchères d’un gage douanier.
 2 Elle communique cette information par lettre recommandée, s’ils sont connus de
 
 l’administration des douanes et s’ils sont domiciliés en Suisse ou y ont un domicile
-de notification:11
+de notification:14
 a.
 
 au débiteur de la dette douanière ou à la caution;
@@ -372,11 +380,11 @@ aux personnes chez lesquelles se trouve, en possession ou en garde, la marchandi
 Art. 20
 
 Conditions de la vente aux enchères
-(art. 87, al. 3, LD; art. 221d OD)12
+(art. 87, al. 3, LD; art. 221d OD)15
 
-1 L’administration des douanes établit les conditions de la vente aux enchères avant
+1 L’AFD établit les conditions de la vente aux enchères avant le début de la vente.
 
-le début de la vente. Ces conditions contiennent:
+Ces conditions contiennent:
 a.
 
 le mode d’enchères des marchandises à vendre aux enchères (isolément ou
@@ -392,17 +400,25 @@ le mode de paiement; et
 
 d.
 
-l’indication selon laquelle aucune garantie n’est donnée pour les marchandises misées (art. 234, al. 3, du code des obligations, CO13).
+l’indication selon laquelle aucune garantie n’est donnée pour les marchandises misées (art. 234, al. 3, du code des obligations, CO16).
 
-2 L’administration des douanes fixe le prix minimal d’adjudication de manière qu’il
+2 L’AFD fixe le prix minimal d’adjudication de manière qu’il atteigne le montant de
 
-atteigne le montant de la créance garantie par le gage douanier.
+la créance garantie par le gage douanier.
+Art. 21
 
-9
-10
-11
+Procédure
+
+(art. 87, al. 3, LD; art. 221d OD)17
+
+1 Les offices des poursuites ou les offices ou organisations compétents au sens du
+droit cantonal ont compétence pour l’exécution des ventes aux enchères.
 12
 13
+14
+15
+16
+17
 
 6
 
@@ -415,55 +431,47 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depui
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
 le 1er août 2012 (RO 2012 3845).
 RS 220
+Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
+le 1er août 2012 (RO 2012 3845).
 
 Douanes. O du DFF
 
-Art. 21
-
 631.011
 
-Procédure
-
-(art. 87, al. 3, LD; art. 221d OD)14
-
-1 Les offices des poursuites ou les offices ou organisations compétents au sens du
-droit cantonal ont compétence pour l’exécution des ventes aux enchères.
 2 La vente aux enchères peut se dérouler au plus tôt dix jours après la date de
 
 l’annonce.
 3 Le service compétent pour organiser la vente aux enchères adjuge les marchandises
 
 au plus offrant si son offre atteint le prix minimal d’adjudication. Après concertation
-avec l’administration des douanes, il peut autoriser l’enchère à un prix inférieur si,
-compte tenu des circonstances, il ne faut pas s’attendre à une offre plus élevée dans
-une seconde vente aux enchères.
+avec l’AFD, il peut autoriser l’enchère à un prix inférieur si, compte tenu des circonstances, il ne faut pas s’attendre à une offre plus élevée dans une seconde vente
+aux enchères.
 4 Le service compétent dresse un procès-verbal de la vente aux enchères et en remet
 
-une copie à l’administration des douanes.
+une copie à l’AFD.
 5 La vente aux enchères peut faire l’objet d’une action en nullité au sens de l’art. 230
 
-CO15.
+CO18.
 Art. 22
 
 Paiement du prix d’adjudication
-(art. 87, al. 3, LD; art. 221d OD)16
+(art. 87, al. 3, LD; art. 221d OD)19
 
 1 La personne à qui la marchandise ou les marchandises ont été adjugées est liée par
 
-son offre (art. 231 CO17).
+son offre (art. 231 CO20).
 2 La marchandise ou la chose vendue aux enchères n’est délivrée qu’après paiement
 
 ou fourniture de sûretés. La conservation a lieu aux frais et aux risques de
 l’enchérisseur.
-3 Si l’enchérisseur ne tient pas ses engagements, l’administration des douanes peut
+3 Si l’enchérisseur ne tient pas ses engagements, l’AFD peut résilier le contrat de
 
-résilier le contrat de vente ou recouvrer le montant dû en mettant à contribution les
-sûretés.
+vente ou recouvrer le montant dû en mettant à contribution les sûretés.
 Art. 23
 
 Seconde vente aux enchères
 
-(art. 87, al. 3, LD; art. 221d OD)18
+(art. 87, al. 3, LD; art. 221d OD)21
 
 1 A défaut d’adjudication ou en cas de résiliation du contrat de vente, une seconde
 
@@ -472,67 +480,62 @@ vente aux enchères est ordonnée.
 
 fixé.
 3 Les dispositions des art. 19 à 22 sont applicables par analogie.
+4 Si la seconde vente aux enchères ne permet pas non plus la vente du gage douanier,
+on procède à une vente de gré à gré.
 
-14
-15
-16
-17
+Art. 24 et 2522
+
 18
+19
+20
+21
+22
 
-Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
-le 1er août 2012 (RO 2012 3845).
 RS 220
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
 le 1er août 2012 (RO 2012 3845).
 RS 220
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
 le 1er août 2012 (RO 2012 3845).
+Abrogés par le ch. I de l’O du DFF du 27 juin 2012, avec effet au 1er août 2012
+(RO 2012 3845).
 
 7
 
 631.011
+Art. 26
 
 Régime général douanier
 
-4 Si la seconde vente aux enchères ne permet pas non plus la vente du gage douanier,
-on procède à une vente de gré à gré.
-
-Art. 24 et 2519
-Art. 26
-
 Vente de titres
 
-(art. 87, al. 3, LD; art. 221d OD)20
+(art. 87, al. 3, LD; art. 221d OD)23
 
-1 Avant de procéder à la vente de titres déposés, l’administration des douanes fixe un
+1 Avant de procéder à la vente de titres déposés, l’AFD fixe un délai pour le paie-
 
-délai pour le paiement de la dette douanière.
+ment de la dette douanière.
 2 Le vente de titres n’est admissible que:
 
 a.
 
-s’il existe une décision entrée en force de l’administration des douanes; et
+s’il existe une décision entrée en force de l’AFD, et
 
 b.
 
 si le délai imparti pour le paiement de la dette douanière conformément à
 l’art. 196 OD a expiré sans avoir été mis à profit.
 
-3 La
-
-vente de titres est effectuée par la Banque nationale suisse sur ordre de
-l’administration des douanes.
-
+3 La vente de titres est effectuée par la Banque nationale suisse sur ordre de l’AFD.
 4 Au surplus, l’art. 25 est applicable par analogie.
 
 Section 6
 
-Administration des douanes
+Administration fédérale des douanes24
 
 Art. 27
 
 Fonctions et grades du Corps des gardes-frontière
-(art. 91, al. 1, LD; art. 221a, al. 3, OD)21
+(art. 91, al. 1, LD; art. 221a, al. 3, OD)25
 
 1 Les fonctions des membres du Corps des gardes-frontière et les grades attribués
 
@@ -545,39 +548,36 @@ frontière qu’il incombe de fixer le grade au cas par cas.
 chef du Corps des gardes-frontière décide du maintien éventuel de l’ancien grade.
 4 Le chef du Corps des gardes-frontière peut conférer temporairement un grade plus
 
-élevé aux membres du Corps des gardes-frontière qui remplissent une tâche particulièrement exigeante dans l’exercice de leur fonction.22
+élevé aux membres du Corps des gardes-frontière qui remplissent une tâche particulièrement exigeante dans l’exercice de leur fonction.26
+Art. 2827
 
-19
-20
-21
-22
+23
+24
+25
+26
+27
 
 8
 
-Abrogés par le ch. I de l’O du DFF du 27 juin 2012, avec effet au 1er août 2012
-(RO 2012 3845).
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vigueur depuis
 le 1er août 2012 (RO 2012 3845).
+Nouvelle teneur selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 3681).
 Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis
 le 1er avr. 2011 (RO 2011 1073).
 Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1073).
+Abrogé par le ch. I de l’O du DFF du 19 oct. 2016, avec effet au 1er janv. 2017
+(RO 2016 3681).
 
 Douanes. O du DFF
 
-Art. 28
+Art. 29
 
 631.011
 
-Accords concernant l’exécution de tâches de police dans l’espace
-frontalier
-(art. 97, al. 3 LD)
-
-La Direction générale des douanes est habilitée à conclure avec les cantons frontaliers des accords concernant l’exécution de tâches de police dans l’espace frontalier.
-Art. 29
-
 Arrondissements de douane
-(art. 91, al. 1, LD; art. 221a, al. 2, OD)23
+(art. 91, al. 1, LD; art. 221a, al. 2, OD)28
 
 Le territoire de la Confédération est divisé en quatre arrondissements de douane,
 soit:
@@ -602,7 +602,7 @@ d.
 quatrième arrondissement, avec siège de la direction à Lugano, comprenant
 le canton du Tessin et le district grison de la Moësa.
 
-Art. 29a24
+Art. 29a29
 
 Régions gardes-frontière
 (art. 91, al. 2, LD; art. 221a, al. 2, OD)
@@ -610,8 +610,8 @@ Régions gardes-frontière
 Le territoire de la Confédération est constitué des sept régions gardes-frontière
 suivantes:
 
-23
-24
+28
+29
 
 a.
 
@@ -633,17 +633,6 @@ d.
 Région gardes-frontière IV avec commandement à Lugano-Paradiso: elle
 comprend le canton du Tessin;
 
-Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis
-le 1er avr. 2011 (RO 2011 1073).
-Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011
-(RO 2011 1073).
-
-9
-
-631.011
-
-Régime général douanier
-
 e.
 
 Région gardes-frontière V avec commandement à Lausanne: elle comprend
@@ -657,6 +646,17 @@ comprend le canton de Genève;
 g.
 
 Région gardes-frontière VIII avec commandement à Porrentruy: elle comprend les cantons de Neuchâtel et du Jura.
+
+Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis
+le 1er avr. 2011 (RO 2011 1073).
+Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1073).
+
+9
+
+631.011
+
+Régime général douanier
 
 Section 7
 
@@ -678,7 +678,7 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 Douanes. O du DFF
 
 631.011
-Annexe 125
+Annexe 130
 (art. 3)
 
 Tarif des douanes pour le trafic touristique
@@ -740,7 +740,7 @@ droits
 
 5
 
-25
+30
 
 Taux forfaitaire
 en francs
@@ -755,7 +755,7 @@ selon le ch. I de l’O du DFF du 5 déc. 2015, en vigueur depuis le 1er janv. 2
 
 Régime général douanier
 
-Annexe 226
+Annexe 231
 (art. 27, al. 1)
 
 Fonctions et grades du Corps des gardes-frontière
@@ -817,7 +817,7 @@ Chef d’équipe
 
 Sergent-major du Cgfr
 
-26
+31
 
 12
 
@@ -862,55 +862,55 @@ Annexe 3
 Abrogation du droit en vigueur
 Sont abrogés:
 
-27
-28
-29
-30
-31
 32
 33
 34
+35
+36
+37
+38
+39
 
 14
 
 1.
 
 l’ordonnance du DFF du 5 octobre 1959 concernant la région de Samnaun et
-de Sampuoir exclue du territoire douanier suisse27;
+de Sampuoir exclue du territoire douanier suisse32;
 
 2.
 
-l’ordonnance du 24 août 1973 réglant les réductions douanières sur les véhicules à moteur faisant partie d’effets de déménagement28;
+l’ordonnance du 24 août 1973 réglant les réductions douanières sur les véhicules à moteur faisant partie d’effets de déménagement33;
 
 3.
 
 l’ordonnance du DFF du 1er mars 1968 concernant l’entreposage en transit
-dans les ports rhénans29;
+dans les ports rhénans34;
 
 4.
 
 l’ordonnance du DFF du 31 décembre 1964 concernant l’entreposage en
 transit, dans les ports rhénans, de céréales et de marchandises similaires de
-grande consommation30;
+grande consommation35;
 
 5.
 
 l’ordonnance du 4 avril 1972 concernant le traitement douanier du bétail
-d’estivage et d’hivernage31;
+d’estivage et d’hivernage36;
 
 6.
 
-l’ordonnance du DFF du 1er février 2002 sur le tarif pour le trafic des voyageurs32;
+l’ordonnance du DFF du 1er février 2002 sur le tarif pour le trafic des voyageurs37;
 
 7.
 
 l’ordonnance du DFF du 10 décembre 2002 réglant les compétences de
-l’administration des douanes en matière pénale33;
+l’administration des douanes en matière pénale38;
 
 8.
 
 le règlement du 2 décembre 1971 concernant l’importation en franchise de
-matériel de guerre destiné à la Confédération34.
+matériel de guerre destiné à la Confédération39.
 
 [RO 1959 908]
 [RO 1973 1389, 1988 1774]
