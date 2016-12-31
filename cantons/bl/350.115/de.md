@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Brandschutzabgaben"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9672/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/9675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Reglement über die Versicherungsprämien und die
 Brandschutzabgaben
-Vom 18. Februar 2015 (Stand 1. Januar 2016)
+Vom 18. Februar 2015 (Stand 1. Januar 2017)
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 gestützt auf § 6 Absatz 3 des Sachversicherungsgesetzes vom 12. Januar
 19811),
@@ -25,6 +25,8 @@ beschliesst:
 Der Index der Versicherungswerte für das Jahr 2015 beträgt 137 Punkte.
 2
 Der Index der Versicherungswerte für das Jahr 2016 beträgt 137 Punkte. *
+3
+Der Index der Versicherungswerte für das Jahr 2017 beträgt 137 Punkte. *
 
 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung,
 Tarifsätze (Versicherungsprämie, Brandschutzabgabe) je CHF 1'000
@@ -186,6 +188,11 @@ h.
 Jahres-Minimal-Prämie pro Objekt
 CHF 12.-Zusatzdeckung Wasser plus: Ab 1. Januar 2005 beträgt der Zuschlag dafür
 15% der Jahresprämie der Basisdeckung.
+§ 8
+Mahngebühren
+1
+Für ausstehende Versicherungsprämien und Brandschutzabgaben kann pro
+Mahnung eine Bearbeitungsgebühr von CHF 30 in Rechnung gestellt werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -226,6 +233,16 @@ eingefügt
 
 GS 2016.087
 
+14.09.2016
+
+01.01.2017
+
+§ 1 Abs. 3
+
+eingefügt
+
+GS 2016.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
@@ -264,6 +281,16 @@ GS 2015.020
 eingefügt
 
 GS 2016.087
+
+§ 1 Abs. 3
+
+14.09.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.088
 
 * Änderungstabellen am Schluss des Erlasses
 
