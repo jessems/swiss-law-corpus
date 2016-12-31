@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.2"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/212.2/versions/888/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/212.2/versions/1591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20021"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Aufsicht über die Stiftungen
 
-Vom 12. März 2002 (Stand 1. Januar 2006)
+Vom 12. März 2002 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -47,9 +47,9 @@ beschliesst:
 
 ###### § 5 Anzeigepflicht und Übernahme der Aufsicht
 
-<sup>1</sup> Bei der Eintragung einer Stiftung sorgt das Handelsregisteramt dafür, dass jede Stiftung, mit Ausnahme der Familienstiftungen und der kirchlichen Stiftungen, der Aufsicht desjenigen Gemeinwesens unterstellt wird, dem sie nach ihrer Bestimmung angehört.
+<sup>1</sup> Bei der Eintragung einer Stiftung sorgt das Handelsregister- und Konkursamt dafür, dass jede Stiftung, mit Ausnahme der Familienstiftungen und der kirchlichen Stiftungen, der Aufsicht desjenigen Gemeinwesens unterstellt wird, dem sie nach ihrer Bestimmung angehört. \*
 
-<sup>2</sup> Das Handelsregisteramt macht der zuständigen Aufsichtsbehörde von der Errichtung der Stiftung unter Zustellung eines Handelsregisterauszuges sowie eines Doppels oder einer beglaubigten Abschrift der Stiftungsurkunde Mitteilung. Nach Vorliegen der Verfügung der Aufsichtsbehörde über die Übernahme der Stiftungsaufsicht wird die Aufsichtsbehörde im Handelsregister eingetragen.
+<sup>2</sup> Das Handelsregister- und Konkursamt macht der zuständigen Aufsichtsbehörde von der Errichtung der Stiftung unter Zustellung eines Handelsregisterauszuges sowie eines Doppels oder einer beglaubigten Abschrift der Stiftungsurkunde Mitteilung. Nach Vorliegen der Verfügung der Aufsichtsbehörde über die Übernahme der Stiftungsaufsicht wird die Aufsichtsbehörde im Handelsregister eingetragen. \*
 
 <sup>3</sup> Wird eine Stiftung durch letztwillige Verfügung errichtet, hat die Behörde, welche das Testament eröffnete, dies der zuständigen Aufsichtsbehörde anzuzeigen.
 
@@ -111,6 +111,8 @@ GS 27, 355
 | 14.11.2005 | 01.01.2006 | § 2 Abs. 1 | geändert | GS 28, 519 |
 | 14.11.2005 | 01.01.2006 | § 3 | totalrevidiert | GS 28, 519 |
 | 14.11.2005 | 01.01.2006 | § 8 Abs. 2 | geändert | GS 28, 519 |
+| 10.05.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | GS 2016/053 |
+| 10.05.2016 | 01.01.2017 | § 5 Abs. 2 | geändert | GS 2016/053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -120,6 +122,8 @@ GS 27, 355
 | § 1 | 14.11.2005 | 01.01.2006 | totalrevidiert | GS 28, 519 |
 | § 2 Abs. 1 | 14.11.2005 | 01.01.2006 | geändert | GS 28, 519 |
 | § 3 | 14.11.2005 | 01.01.2006 | totalrevidiert | GS 28, 519 |
+| § 5 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | GS 2016/053 |
+| § 5 Abs. 2 | 10.05.2016 | 01.01.2017 | geändert | GS 2016/053 |
 | § 8 Abs. 2 | 14.11.2005 | 01.01.2006 | geändert | GS 28, 519 |
 
 [^1]: SR 210
