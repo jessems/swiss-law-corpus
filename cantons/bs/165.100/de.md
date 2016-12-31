@@ -3,265 +3,202 @@ jurisdiction: "BS"
 number: "165.100"
 title: "Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/17728/de"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/165.100/versions/3993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4106"
-format: "pdf"
+format: "lexwork"
 ---
 
-Versicherung der Mitarbeiter: Gesetz
-
 165.100
 
-Gesetz betreffend die Versicherung der Mitarbeiterinnen und
-Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit
-Vom 29. April 1992 (Stand 1. Januar 2013)
+Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit
+
+Vom 29. April 1992 (Stand 1. Januar 2017)
+
 Der Grosse Rat des Kantons Basel-Stadt,
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
 
-I. Zweck
-§ 1. 1)
-Der Kanton Basel-Stadt gewährt seinen Mitarbeitenden Schutz bei
-Unfall und Krankheit in Ergänzung zu den bundesrechtlichen Bestimmungen nach Massgabe dieses Gesetzes.
-1
+# I. Zweck
 
-II. Taggeld 2)
-§ 2. 3)
-Die Taggeldzahlungen im Bereich der Unfallversicherung richten
-sich nach den Bestimmungen des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981.
-2
-Der Kanton kann zugunsten der Mitarbeitenden eine zusätzliche
-Unfalltaggeldversicherung abschliessen, welche den über das UVGMaximum hinausgehenden Lohn versichert.
-3
-Bei Arbeitsunfähigkeit aufgrund von Krankheit wird zugunsten der
-Mitarbeitenden eine Taggeldversicherung abgeschlossen, welche ein
-Taggeld in der Höhe von 80% des Lohnes während maximal 730 Tagen abzüglich der Wartefrist ausrichtet.
-1
+###### § 1 \*
 
-§ 1 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Ge schäftsnr. 11.0667).
-Abschnittstitel II in der Fassung von § 44 lit. g des Personalgesetzes vom 17.
-11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-3)
-§ 2 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Ge schäftsnr. 11.0667).
-1)
+<sup>1</sup> Der Kanton Basel-Stadt gewährt seinen Mitarbeitenden Schutz bei Unfall und Krankheit in Ergänzung zu den bundesrechtlichen Bestimmungen nach Massgabe dieses Gesetzes.
 
-2)
+# II. Taggeld \*
 
-1
+###### § 2 \*
 
-165.100
+<sup>1</sup> Die Taggeldzahlungen im Bereich der Unfallversicherung richten sich nach den Bestimmungen des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981.
 
-Staatspersonal: Fürsorge des Staates
+<sup>2</sup> Der Kanton kann zugunsten der Mitarbeitenden eine zusätzliche Unfalltaggeldversicherung abschliessen, welche den über das UVG-Maximum hinausgehenden Lohn versichert.
 
-III. Versicherungen
-III.1. Grundversicherung 4)
-§ 3.
-Die Mitarbeiterinnen und Mitarbeiter sind gegen die Folgen von Berufsunfällen, Nichtberufsunfällen und Berufskrankheiten gemäss den
-Bestimmungen des Bundesgesetzes über die Unfallversicherung
-(UVG) vom 20. März 1981 bei der Schweizerischen Unfallversicherungsanstalt (SUVA) versichert.
-2
-Die Prämien für die Versicherung der Berufsunfälle und Berufskrankheiten trägt der Kanton. 5)
-3
-Alle Mitarbeitenden haben von ihrem Bruttolohn und den bei der
-SUVA versicherten Zulagen an die Prämie für die Nichtberufsunfallversicherung einen Beitrag zu leisten. Dieser beträgt einen Drittel
-desjenigen Prozentsatzes, der von der SUVA jährlich als Prämie für
-die Nichtberufsunfallversicherung festgelegt wird. 6)
-1
+<sup>3</sup> Bei Arbeitsunfähigkeit aufgrund von Krankheit wird zugunsten der Mitarbeitenden eine Taggeldversicherung abgeschlossen, welche ein Taggeld in der Höhe von 80% des Lohnes während maximal 730 Tagen abzüglich der Wartefrist ausrichtet.
 
-§ 4. 7)
-Die Krankenversicherung ist Sache der Mitarbeitenden.
-Der Kanton kann im Bereich der Krankenzusatzversicherung zugunsten der Mitarbeitenden Kollektivversicherungen abschliessen.
-1
-2
+# III. Versicherungen
 
-III.2. Die Ergänzungs- und Zusatzversicherungen der
-Unfallversicherungskasse des Basler Staatspersonals (UVK)
-§ 5. 8)
-Als Ergänzung der Grundversicherung gemäss den Bestimmungen
-des Bundesgesetzes über die Unfallversicherung (UVG) vom 20.
-März 1981 unterhält der Kanton Basel-Stadt eine von den Mitarbeitenden getragene Unfallversicherungskasse in Form einer öffentlichen-rechtlichen Anstalt mit eigener Rechtspersönlichkeit und eigenen Statuten, welche von der Delegiertenversammlung genehmigt
-werden.
-1
+## III.1. Grundversicherung[^1]
 
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
-5)
-§ 3 Abs. 2 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013;
-Geschäftsnr. 11.0667).
-6)
-§ 3 Abs. 3 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013;
-Geschäftsnr. 11.0667).
-7)
-§ 4 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Ge schäftsnr. 11.0667).
-8)
-§ 5 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Ge schäftsnr. 11.0667).
-4)
+###### § 3
 
-2
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind gegen die Folgen von Berufsunfällen, Nichtberufsunfällen und Berufskrankheiten gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981 bei der Schweizerischen Unfallversicherungsanstalt (SUVA) versichert.
 
-Versicherung der Mitarbeiter: Gesetz
+<sup>2</sup> Die Prämien für die Versicherung der Berufsunfälle und Berufskrankheiten trägt der Kanton. \*
 
-165.100
+<sup>3</sup> Die Prämien für die obligatorische Versicherung der Nichtberufsunfälle gehen zu zwei Dritteln zu Lasten der Arbeitnehmenden und zu einem Drittel zu Lasten des Kantons. \*
 
-§ 6. 9)
-Bei der UVK haben sich sämtliche Mitarbeitenden, welche gemäss
-den Bestimmungen des UVG gegen Berufs- und Nichtberufsunfälle
-versichert sind, obligatorisch für Ergänzungsleistungen bei Spitalaufenthalt (2. Klasse) bei Berufsunfällen, Nichtberufsunfällen und Berufskrankheiten zu versichern.
-2
-Die UVK kann mit öffentlichen Institutionen oder solchen privater
-Natur, an denen der Kanton massgebend beteiligt oder interessiert ist,
-Verträge über den Anschluss ihrer Mitarbeitenden an die UVK abschliessen, sofern diese bei der Schweizerischen Unfallversicherungsanstalt (SUVA) versichert und Mitglied der Pensionskasse BaselStadt sind.
-1
+###### § 4 \*
 
-§ 7. 10)
-Die UVK kann weitere, selbsttragende Zusatzversicherungen für
-Leistungen bei Unfall und Krankheit anbieten.
-2
-Diese Zusatzversicherungen können auch von pensionierten Mitarbeitenden freiwillig weitergeführt werden.
-1
+<sup>1</sup> Die Krankenversicherung ist Sache der Mitarbeitenden.
 
-§ 8. 11)
-Die Organe der UVK sind verpflichtet, für die angebotenen Leistungen insgesamt kostendeckende Prämien zu erheben.
-2
-Für die Verbindlichkeiten der UVK haftet ihr Vermögen. Der
-Kanton haftet subsidiär in dem Sinne, dass seine Haftbarkeit nur im
-Falle der Liquidation der UVK geltend gemacht werden kann. Eine
-persönliche Haftbarkeit der Versicherten ist ausgeschlossen.
-1
+<sup>2</sup> Der Kanton kann im Bereich der Krankenzusatzversicherung zugunsten der Mitarbeitenden Kollektivversicherungen abschliessen.
 
-§ 9. 12)
-1
+## III.2. Die Ergänzungs- und Zusatzversicherungen der Unfallversicherungskasse des Basler Staatspersonals (UVK)
 
-Die Organe der UVK sind:
-a)
-die Delegiertenversammlung,
-b)
-die Kassenkommission,
-c)
-die Verwaltung,
-d)
-die Kontrollstelle.
+###### § 5 \*
 
-§ 10.
-Die Delegiertenversammlung besteht aus Mitgliedern der Unfallversicherungskasse. 13)
-1
+<sup>1</sup> Als Ergänzung der Grundversicherung gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981 unterhält der Kanton Basel-Stadt eine von den Mitarbeitenden getragene Unfallversicherungskasse in Form einer öffentlichen-rechtlichen Anstalt mit eigener Rechtspersönlichkeit und eigenen Statuten, welche von der Delegiertenversammlung genehmigt werden.
 
-§ 6 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Ge schäftsnr. 11.0667).
-10)
-§ 7 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Ge schäftsnr. 11.0667).
-11)
-§ 8 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Ge schäftsnr. 11.0667).
-12)
-§ 9 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Ge schäftsnr. 11.0667).
-13)
-§ 10 Abs. 1 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013;
-Geschäftsnr. 11.0667).
-9)
+###### § 6 \*
 
-3
+<sup>1</sup> Bei der UVK haben sich sämtliche Mitarbeitenden, welche gemäss den Bestimmungen des UVG gegen Berufs- und Nichtberufsunfälle versichert sind, obligatorisch für Ergänzungsleistungen bei Spitalaufenthalt (2. Klasse) bei Berufsunfällen, Nichtberufsunfällen und Berufskrankheiten zu versichern.
 
-165.100
+<sup>2</sup> Die UVK kann mit öffentlichen Institutionen oder solchen privater Natur, an denen der Kanton massgebend beteiligt oder interessiert ist, Verträge über den Anschluss ihrer Mitarbeitenden an die UVK abschliessen, sofern diese bei der Schweizerischen Unfallversicherungsanstalt (SUVA) versichert und Mitglied der Pensionskasse Basel-Stadt sind.
 
-Staatspersonal: Fürsorge des Staates
+###### § 7 \*
 
-Die Delegierten werden von der Arbeitsgemeinschaft der baselstädtischen Staatspersonalverbände auf eine Amtsdauer von vier Jahren
-bestimmt, wobei auch in der Arbeitsgemeinschaft nicht vertretene
-Organisationen Anspruch auf angemessene Berücksichtigung, mindestens aber auf eine Delegierte bzw. einen Delegierten haben. Nicht
-organisierte Mitglieder sind ebenfalls als Delegierte wählbar.
-2
+<sup>1</sup> Die UVK kann weitere, selbsttragende Zusatzversicherungen für Leistungen bei Unfall und Krankheit anbieten.
 
-§ 11. 14)
-§ 12. 15)
-§ 13. 16)
-Die Aufsicht über die UVK obliegt dem Kanton Basel-Stadt und die
-Prüfung der Rechnung erfolgt durch die Finanzkontrolle des Kantons
-Basel-Stadt.
-2
-Aus wichtigen Gründen können sowohl die Finanzkontrolle als Revisionsstelle als auch die Organe der UVK das Mandat zur jährlichen
-Rechnungsprüfung kündigen.
-1
+<sup>2</sup> Diese Zusatzversicherungen können auch von pensionierten Mitarbeitenden freiwillig weitergeführt werden.
 
-§ 14. 17)
-Die Statuten werden von der Delegiertenversammlung erlassen. Sie
-enthalten insbesondere die Bestimmungen über die einzelnen Versicherungszweige und regeln die Aufgaben sowie die Zusammensetzung der Organe.
-1
+###### § 8 \*
 
-§ 15. 18)
-Die Unfallversicherungskasse sieht ein internes Beschwerdeverfahren vor.
-2
-Gegen das interne Beschwerdeverfahren abschliessende Entscheide
-der Unfallversicherungskasse können die Betroffenen innert 30 Tagen nach der Eröffnung des Entscheides beim Sozialversicherungsgericht Beschwerde erheben.
-1
+<sup>1</sup> Die Organe der UVK sind verpflichtet, für die angebotenen Leistungen insgesamt kostendeckende Prämien zu erheben.
 
-§ 16. 19)
-§ 11 aufgehoben durch GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Geschäftsnr. 11.0667).
-§ 12 aufgehoben durch GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Geschäftsnr. 11.0667).
-16)
-§ 13 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Geschäftsnr. 11.0667).
-17)
-§ 14 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Geschäftsnr. 11.0667).
-18)
-§ 15 in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Geschäftsnr. 11.0667).
-19)
-§ 16 aufgehoben durch GRB vom 11. 1. 2012 (wirksam seit 1. 1. 2013; Geschäftsnr. 11.0667).
-14)
+<sup>2</sup> Für die Verbindlichkeiten der UVK haftet ihr Vermögen. Der Kanton haftet subsidiär in dem Sinne, dass seine Haftbarkeit nur im Falle der Liquidation der UVK geltend gemacht werden kann. Eine persönliche Haftbarkeit der Versicherten ist ausgeschlossen.
 
-15)
+###### § 9 \*
 
-4
+<sup>1</sup> Die Organe der UVK sind:
 
-Versicherung der Mitarbeiter: Gesetz
+- a) die Delegiertenversammlung,
+- b) die Kassenkommission,
+- c) die Verwaltung,
+- d) die Kontrollstelle.
 
-165.100
+###### § 10
 
-IV. Schluss- und Übergangsbestimmungen
-IV.1. Aufhebung des bisherigen Rechts
-§ 17.
-Das Gesetz betreffend die Fürsorge des Staates bei Unfällen und Erkrankungen seiner Bediensteten vom 28. April 1938 wird aufgehoben
-1
+<sup>1</sup> Die Delegiertenversammlung besteht aus Mitgliedern der Unfallversicherungskasse. \*
 
-IV.2. Änderung des bisherigen Rechts
-§ 18.
-1
+<sup>2</sup> Die Delegierten werden von der Arbeitsgemeinschaft der baselstädtischen Staatspersonalverbände auf eine Amtsdauer von vier Jahren bestimmt, wobei auch in der Arbeitsgemeinschaft nicht vertretene Organisationen Anspruch auf angemessene Berücksichtigung, mindestens aber auf eine Delegierte bzw. einen Delegierten haben. Nicht organisierte Mitglieder sind ebenfalls als Delegierte wählbar.
 
-Änderung anderer Gesetze: 20)
-a)
-Übergangsordnung zum Pensionskassengesetz des Basler
-Staatspersonals vom 20. November 1984 21).
-b)
-Schulgesetz vom 4. April 1929. 22)
-c)
-Universitätsgesetz vom 14. Januar 1937. 23)
+###### § 11 \* …
 
-IV.3. Rechtskraft und Wirksamkeit
-§ 19.
-Im Zeitpunkt des Wirksamwerdens dieses Gesetzes gehen die Aktiven und Passiven der Unfall- und Fürsorgekasse des Basler Staatspersonals auf die Unfallversicherungskasse des Basler Staatspersonals
-über.
-2
-Versicherungsleistungen für Unfälle, die sich vor der Wirksamkeit
-dieses Gesetzes ereignet haben, und für Berufskrankheiten, die vor
-diesem Zeitpunkt ausgebrochen sind, werden nach altem Recht
-gewährt.
-1
+###### § 12 \* …
 
-§ 20.
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird nach Eintritt der Rechtskraft vom Regierungsrat in Wirksamkeit
-gesetzt. 24)
-1
+###### § 13 \*
 
-§ 18: Die Änderungen der nachfolgend genannten Gesetze werden hier nicht
-abgedruckt.
-Diese Ordnung ist aufgehoben.
-22)
-SG 410.100.
-23)
-SG 440.100. Dieses Gesetz ist aufgehoben.
-24)
-Wirksam seit 1. 1. 1993.
-20)
+<sup>1</sup> Die Aufsicht über die UVK obliegt dem Kanton Basel-Stadt und die Prüfung der Rechnung erfolgt durch die Finanzkontrolle des Kantons Basel-Stadt.
 
-21)
+<sup>2</sup> Aus wichtigen Gründen können sowohl die Finanzkontrolle als Revisionsstelle als auch die Organe der UVK das Mandat zur jährlichen Rechnungsprüfung kündigen.
 
-5
+###### § 14 \*
+
+<sup>1</sup> Die Statuten werden von der Delegiertenversammlung erlassen. Sie enthalten insbesondere die Bestimmungen über die einzelnen Versicherungszweige und regeln die Aufgaben sowie die Zusammensetzung der Organe.
+
+###### § 15 \*
+
+<sup>1</sup> Die Unfallversicherungskasse sieht ein internes Beschwerdeverfahren vor.
+
+<sup>2</sup> Gegen das interne Beschwerdeverfahren abschliessende Entscheide der Unfallversicherungskasse können die Betroffenen innert 30 Tagen nach der Eröffnung des Entscheides beim Sozialversicherungsgericht Beschwerde erheben.
+
+###### § 16 \* …
+
+# IV. Schluss- und Übergangsbestimmungen
+
+## IV.1. Aufhebung des bisherigen Rechts
+
+###### § 17
+
+<sup>1</sup> Das Gesetz betreffend die Fürsorge des Staates bei Unfällen und Erkrankungen seiner Bediensteten vom 28. April 1938 wird aufgehoben
+
+## IV.2. Änderung des bisherigen Rechts
+
+###### § 18
+
+<sup>1</sup> Änderung anderer Gesetze:[^2]
+
+- a) Übergangsordnung zum Pensionskassengesetz des Basler Staatspersonals vom 20. November 1984[^3].
+- b) Schulgesetz vom 4. April 1929.[^4]
+- c) Universitätsgesetz vom 14. Januar 1937.[^5]
+
+## IV.3. Rechtskraft und Wirksamkeit
+
+###### § 19
+
+<sup>1</sup> Im Zeitpunkt des Wirksamwerdens dieses Gesetzes gehen die Aktiven und Passiven der Unfall- und Fürsorgekasse des Basler Staatspersonals auf die Unfallversicherungskasse des Basler Staatspersonals über.
+
+<sup>2</sup> Versicherungsleistungen für Unfälle, die sich vor der Wirksamkeit dieses Gesetzes ereignet haben, und für Berufskrankheiten, die vor diesem Zeitpunkt ausgebrochen sind, werden nach altem Recht gewährt.
+
+###### § 20
+
+<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft vom Regierungsrat in Wirksamkeit gesetzt.[^6]
+
+KB 06.05.1992
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.04.1992 | 01.01.1993 | Erlass | Erstfassung | KB 06.05.1992 |
+| 17.11.1999 | 01.07.2000 | Titel II. | eingefügt | - |
+| 11.01.2012 | 01.01.2013 | § 1 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 2 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | - |
+| 11.01.2012 | 01.01.2013 | § 4 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 5 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 6 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 7 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 8 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 9 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 10 Abs. 1 | geändert | - |
+| 11.01.2012 | 01.01.2013 | § 11 | aufgehoben | - |
+| 11.01.2012 | 01.01.2013 | § 12 | aufgehoben | - |
+| 11.01.2012 | 01.01.2013 | § 13 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 14 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 15 | totalrevidiert | - |
+| 11.01.2012 | 01.01.2013 | § 16 | aufgehoben | - |
+| 09.03.2016 | 01.01.2017 | § 3 Abs. 3 | geändert | KB 12.03.2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.04.1992 | 01.01.1993 | Erstfassung | KB 06.05.1992 |
+| § 1 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| Titel II. | 17.11.1999 | 01.07.2000 | eingefügt | - |
+| § 2 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 3 Abs. 2 | 11.01.2012 | 01.01.2013 | geändert | - |
+| § 3 Abs. 3 | 09.03.2016 | 01.01.2017 | geändert | KB 12.03.2016 |
+| § 4 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 5 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 6 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 7 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 8 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 9 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 10 Abs. 1 | 11.01.2012 | 01.01.2013 | geändert | - |
+| § 11 | 11.01.2012 | 01.01.2013 | aufgehoben | - |
+| § 12 | 11.01.2012 | 01.01.2013 | aufgehoben | - |
+| § 13 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 14 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 15 | 11.01.2012 | 01.01.2013 | totalrevidiert | - |
+| § 16 | 11.01.2012 | 01.01.2013 | aufgehoben | - |
+
+[^1]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^2]: § 18: Die Änderungen der nachfolgend genannten Gesetze werden hier nicht abgedruckt.
+[^3]: Diese Ordnung ist aufgehoben.
+[^4]: SG 410.100.
+[^5]: SG 440.100. Dieses Gesetz ist aufgehoben.
+[^6]: Wirksam seit 1. 1. 1993.
