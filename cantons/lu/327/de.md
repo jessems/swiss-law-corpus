@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "327"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/54596/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/54600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 327
 Verordnung
 über den Justizvollzug
 (JVV)
-vom 24. März 2016 (Stand 1. Juli 2016)
+vom 24. März 2016 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 53 des Gesetzes über den Justizvollzug vom 14. September 2015 1,
@@ -86,16 +86,20 @@ lebenslänglichen Freiheitsstrafen.
 Sie entscheidet auf Antrag des Arztes oder der Ärztin über die Anordnung der Zwangsmedikation nach § 36 JVG oder der Zwangsernährung nach § 39 JVG.
 5
 
-5 Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug
+Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug
 von Strafen und Massnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von
 § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September
 2010 (FLG)5 ab.
+6
+
+Sie ist die kantonale Koordinationsstelle nach dem Bundesgesetz zum Internationalen
+Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 20156. *
 
 § 4
 
 Aufgabenbereich des Vollzugs- und Bewährungsdienstes
 Der Vollzugs- und Bewährungsdienst vollzieht die Strafbefehle und -urteile der Staatsanwaltschaft und der kantonalen Gerichte, soweit das Gesetz über die Organisation der
-Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 20106 und diese Verordnung die Zuständigkeit nicht einer anderen
+Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 20107 und diese Verordnung die Zuständigkeit nicht einer anderen
 Dienststelle beziehungsweise das Bundesrecht einer richterlichen Behörde überträgt.
 1
 
@@ -106,34 +110,36 @@ a.
 Freiheitsstrafen und Ersatzfreiheitsstrafen,
 b.
 Verwahrungen,
-c.
-stationäre Massnahmen,
-d.
-ambulante Massnahmen,
-e.
-gemeinnützige Arbeit,
-f.
-Bewährungshilfe und Weisungen,
 4
 5
 6
+7
 
 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 600. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 150.2
 SRL Nr. 260
 
 Nr. 327
 
 3
 
+c.
+d.
+e.
+f.
 g.
 h.
 
+stationäre Massnahmen,
+ambulante Massnahmen,
+gemeinnützige Arbeit,
+Bewährungshilfe und Weisungen,
 vorzeitig angeordnete Freiheitsstrafen und Massnahmen,
 andere Massnahmen, soweit diese in dieser Verordnung oder einem anderen Erlass
 nicht einer anderen Behörde übertragen sind.
 3
-Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetzbuch und zum Militärstrafgesetz vom 19. September 20067 Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des
+Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetzbuch und zum Militärstrafgesetz vom 19. September 20068 Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des
 Bundes sowie Strafverfügungen des Auditors und Urteile der Militärgerichte.
 4
 
@@ -144,7 +150,7 @@ Er prüft die gesetzlichen Voraussetzungen zum Vollzug von Amtes wegen.
 Er informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende
 einer Freiheitsstrafe oder einer stationären Massnahme im Sinn von § 13 Absatz 3 der
 Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone
-bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009 8.
+bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009 9.
 
 § 5
 
@@ -152,7 +158,7 @@ Oberstaatsanwaltschaft
 Die Oberstaatsanwaltschaft
 a.
 ist gemäss Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG)
-vom 19. März 20049 zuständige Behörde für Stellungnahmen und Informationen
+vom 19. März 200410 zuständige Behörde für Stellungnahmen und Informationen
 zuhanden der Bundesbehörden, für die Geltendmachung von Rückerstattungsansprüchen und für das Einlegen von Rechtsmitteln,
 b.
 schliesst mit privaten Einrichtungen im Jugendstrafbereich, denen die Bewilligung
@@ -169,19 +175,14 @@ Strafbefehle des Jugendanwalts oder der Jugendanwältin sowie Urteile des Jugend
 § 7
 
 Vollzugseinrichtungen
-Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwestund Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006 10
+Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwestund Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006 11
 (Strafvollzugskonkordat) vollzogen.
 1
 
-2
-
-Sie können auch in anderen Vollzugseinrichtungen vollzogen werden, wenn die Art der
-Sanktion und das Bundesrecht dies zulassen.
-
-7
 8
 9
 10
+11
 
 SR 311.01
 SRL Nr. 354
@@ -192,6 +193,10 @@ SRL Nr. 325
 
 Nr. 327
 
+2
+
+Sie können auch in anderen Vollzugseinrichtungen vollzogen werden, wenn die Art der
+Sanktion und das Bundesrecht dies zulassen.
 3
 
 Aus wichtigen Gründen kann der Vollzug auch in Vollzugseinrichtungen anderer Strafvollzugskonkordate durchgeführt werden.
@@ -210,11 +215,11 @@ Freiheits- und Ersatzfreiheitsstrafen in der Form des tageweisen Vollzuges gemä
 Artikel 79 StGB,
 d.
 Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom
-20. Juni 200311,
+20. Juni 200312,
 e.
 Untersuchungs- und Sicherheitshaft,
 f.
-fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190712,
+fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190713,
 g.
 vorläufigen Festnahme,
 h.
@@ -250,8 +255,8 @@ sowie verurteilte Personen dürfen in Haftzellen der Luzerner Polizei bis maxima
 Stunden untergebracht werden, wobei nach 48 Stunden mindestens ein täglicher Spaziergang von einer Stunde ermöglicht werden muss.
 1
 
-11
 12
+13
 
 SR 311.1
 SR 210
@@ -842,7 +847,7 @@ Vollzugsmöglichkeiten. Andernfalls hebt er die Massnahme oder die Weisung auf.
 
 Landesverweisung
 Das Amt für Migration vollzieht Landesverweisungen nach den Artikeln 66a und 66a bis
-StGB und den Artikeln 49a und 49abis des Militärstrafgesetzes vom 13. Juni 192713.
+StGB und den Artikeln 49a und 49abis des Militärstrafgesetzes vom 13. Juni 192714.
 1
 
 2
@@ -866,7 +871,7 @@ Fahrverbot
 Das Strassenverkehrsamt vollzieht die gerichtlich verfügten Fahrverbote gemäss Artikel 67e StGB.
 1
 
-13
+14
 
 SR 321.0
 
@@ -1370,7 +1375,7 @@ Nr. 327
 § 90
 
 Aufsichtsbeschwerden
-Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197214.
+Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197215.
 1
 
 11 Aufsichtskommissionen
@@ -1409,7 +1414,7 @@ Die Leitung der Justizvollzugsanstalt Grosshof beziehungsweise der Justizvollzug
 Im Übrigen konstituieren sich die Aufsichtskommissionen selbst und sie regeln ihre
 Belange in einem Organisationsreglement.
 
-14
+15
 
 SRL Nr. 40
 
@@ -1430,7 +1435,7 @@ Aus- und Weiterbildung der im Sanktionenvollzug tätigen Mitarbeiterinnen und Mi
 
 Aufhebung eines Erlasses
 
-Die Verordnung über den Justizvollzug vom 12. Dezember 200615 wird aufgehoben.
+Die Verordnung über den Justizvollzug vom 12. Dezember 200616 wird aufgehoben.
 
 § 95
 
@@ -1439,7 +1444,7 @@ Die Verordnung tritt, mit Ausnahme von § 52, am 1. Juli 2016 in Kraft. § 52 tr
 am 1. Oktober 2016 in Kraft. Die Verordnung ist zu veröffentlichen.
 1
 
-15
+16
 
 G 2006 422 (SRL Nr. 327)
 
@@ -1450,18 +1455,23 @@ Nr. 327
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 6
 
 Beschlussdatum
 24.03.2016
+02.11.2016
 
 Inkrafttreten
 01.07.2016
+01.01.2017
 
 Änderung
 Erstfassung
+eingefügt
 
 Fundstelle G
 G 2016 42
+G 2016-57
 
 26
 
@@ -1470,15 +1480,20 @@ Nr. 327
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 24.03.2016
+02.11.2016
 
 Inkrafttreten
 01.07.2016
+01.01.2017
 
 Element
 Erlass
+§ 3 Abs. 6
 
 Änderung
 Erstfassung
+eingefügt
 
 Fundstelle G
 G 2016 42
+G 2016-57
