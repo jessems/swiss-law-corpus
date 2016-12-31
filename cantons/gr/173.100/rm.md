@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.100"
 title: "Verordnung über die Organisation des Kantonsgerichts"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51800/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/242135/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9795"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la dretgira chantunala
 (ordinaziun davart la dretgira chantunala, ODC)
-dals 14-12-2010 (versiun dals 01-01-2011)
+dals 14-12-2010 (versiun dals 01-01-2017)
 
 sa basond sin l'art. 51a al. 3 da la constituziun chantunala1) e sin l'art. 20 da la lescha
 davart l'organisaziun giudiziala2),
@@ -23,16 +23,14 @@ relaschada da la dretgira chantunala ils 14 da december 2010
 Art. 1
 Incumbensas, presidi
 1
-La dretgira cumplessiva vegn presidiada da la presidenta u dal president. Ella:
+La dretgira cumplessiva vegn presidiada da la presidenta u dal president. Ella: *
 a)
 ademplescha las incumbensas tenor l'artitgel 20 LOG3);
-b)
-decida sco organ da giurisdicziun u da surveglianza, cur ch'igl è previs u cur
-ch'i vegn ordinà in gremi da tschintg (art. 18 al. 2, art. 67 al. 1 LOG);
-c)
-approvescha il preventiv ed il quint da la dretgira chantunala per mauns dal
-cussegl grond e suttametta a la cumissiun da gestiun dal cussegl grond las
-dumondas per ils credits posteriurs necessaris tenor l'artitgel 23 LFSF4);
+b) * …
+c) * approvescha il preventiv ed il quint annual da la dretgira chantunala per
+mauns dal cussegl grond e suttametta a la cumissiun da gestiun dal cussegl
+grond las dumondas per ils credits posteriurs necessaris tenor ils artitgels 20 s.
+LFC4) (art. 36 al. 3 LFC);
 d)
 deliberescha il rapport annual davart la gestiun da la dretgira chantunala per il
 cussegl grond (art. 68 al. 2 e 3 LOG);
@@ -81,6 +79,11 @@ Cumposiziun
 1
 Mintga chombra sa cumpona da la parsura respectiva u dal parsura respectiv, da la
 substituta u dal substitut sco er d'ina ulteriura derschadra u d'in ulteriur derschader.
+2
+Sch'igl è previs in gremi da tschintg u sch'i vegn ordinà in gremi da tschintg
+(art. 18 al. 2 e 4 LOG5)), nominescha la parsura u il parsura las duas ulteriuras
+derschadras u ils dus ulteriurs derschaders che fan part dal gremi sper las
+commembras ed ils commembers da la chombra. *
 Art. 4
 Liquidaziun da las fatschentas
 1
@@ -99,31 +102,27 @@ Cun il scleriment da tschertas dumondas giuridicas e cun la redacziun da sbozs d
 sentenzias e da referats tenor l'instrucziun da la parsura u dal parsura pon vegnir
 incumbensads er las actuaras ed ils actuars. La cooperaziun sto vegnir rendida
 enconuschenta.
-Art. 5
-Chombra da surveglianza da la giustia
-1
-La chombra da surveglianza da la giustia è responsabla per decider davart:
-a)
-recurs da surveglianza cunter ina dretgira districtuala, cunter in'autoritad da
-mediaziun u cunter la dretgira chantunala da mesiras repressivas sco er cunter
-lur commembras e cunter lur commembers (art. 66 LOG1));
 
-1)
+5)
 
 2
 
 DG 173.000
 
 173.100
-b)
-
-tut las fatschentas da la surveglianza da la giustia che n'èn betg resalvadas
+Art. 5
+Chombra da surveglianza da la giustia
+1
+La chombra da surveglianza da la giustia è responsabla per decider davart:
+a) * recurs da surveglianza cunter ina dretgira regiunala, cunter in'autoritad da
+mediaziun u cunter la dretgira chantunala da mesiras repressivas sco er cunter
+lur commembras e cunter lur commembers (art. 66 LOG6));
+b) * tut las fatschentas da la surveglianza da la giustia che n'èn betg resalvadas
 expressivamain a la dretgira cumplessiva (art. 20, art. 67 LOG) sco er tut las
 fatschentas da l'administraziun giudiziala en connex cun las dretgiras
-districtualas tenor l'ordinaziun davart las dretgiras districtualas 1) ed en connex
-cun las autoritads da mediaziun tenor l'ordinaziun davart las autoritads da
-mediaziun2).
-
+regiunalas tenor l'ordinaziun davart las dretgiras regiunalas 7) ed en connex cun
+las autoritads da mediaziun tenor l'ordinaziun davart las autoritads da
+mediaziun8).
 Art. 6
 I. chombra civila
 1
@@ -160,25 +159,24 @@ c)
 dretg da concurrenza privata, dretg da cartels, proprietad intellectuala;
 d)
 giurisdicziun da cumpromiss.
+6)
+7)
+8)
+
+DG 173.000
+DG 173.500
+DG 173.600
+
+3
+
+173.100
 Art. 8
 Chombra da scussiun e da concurs
 1
 La chombra da scussiun e da concurs ademplescha d'ina vart las incumbensas che
 vegnan delegadas a la dretgira chantunala sco autoritad da surveglianza da la
-scussiun e dal concurs (art. 11 ss. OECGtLSC3)).
-1)
-2)
-3)
-
-DG 173.500
-DG 173.600
-DG 220.100
-
-3
-
-173.100
+scussiun e dal concurs (art. 14 ss. LItLSC9)). *
 2
-
 Plinavant giuditgescha ella ils recurs che resultan dal dretg da scussiun e da
 concurs en la procedura summarica (art. 251 CPC).
 Art. 9
@@ -206,7 +204,7 @@ davart la giurisdicziun gratuita.
 2
 La parsura u il parsura da la chombra respectiva ubain la derschadra u il derschader
 d'instrucziun è responsabel per relaschar las disposiziuns che mainan a fin il process
-tenor l'artitgel 9 alinea 2 e tenor l'artitgel 18 alinea 3 LOG2).
+tenor l'artitgel 9 alinea 2 e tenor l'artitgel 18 alinea 3 LOG10).
 Art. 12
 2. cunfinaziun da las cumpetenzas
 1
@@ -223,11 +221,12 @@ fatschenta, poi vegnir divergià da la repartiziun prescritta da las fatschentas
 quests cas sa cunvegnan las parsuras ed ils parsuras da las chombras respectivas. En
 cas che las opiniuns divergeschan, decida la presidenta u il president da la dretgira
 chantunala.
-
-2)
+9)
+10)
 
 4
 
+DG 220.000
 DG 173.000
 
 173.100
@@ -243,7 +242,7 @@ persunal en collavuraziun cun la chanzlia da la dretgira, cun resalva da las
 cumpetenzas da la dretgira cumplessiva;
 b)
 preparar las fatschentas ch'èn resalvadas a la dretgira cumplessiva tenor
-l'artitgel 20 LOG1);
+l'artitgel 20 LOG11);
 c)
 elavurar il preventiv, il quint annual ed il rapport da gestiun per mauns da la
 dretgira cumplessiva e dal cussegl grond;
@@ -253,9 +252,9 @@ finanzas;
 e)
 contactar las cumissiuns dal cussegl grond ch'èn responsablas per la dretgira
 chantunala sco er ils uffizis da l'administraziun chantunala;
-f)
-contactar las autoritads districtualas e cirquitalas ch'èn suttamessas a la
-surveglianza da la dretgira chantunala;
+f) * contactar las dretgiras regiunalas, las autoritads da mediaziun sco er ils uffizis
+da scussiun e da concurs ch'èn suttamess a la surveglianza da la dretgira
+chantunala;
 g)
 rediger consultaziuns per projects da leschas e cooperar a projects giudizials
 che concernan la dretgira chantunala e ses secturs da giurisdicziun;
@@ -277,7 +276,7 @@ l'adempliment da sias incumbensas e surpiglia sia substituziun.
 Per activitads spezialas che pertutgan sia cumpetenza è la presidenta u il president
 autorisà d'engaschar er las ulteriuras derschadras ed ils ulteriurs derschaders.
 
-1)
+11)
 
 DG 173.000
 
@@ -323,21 +322,24 @@ communitgadas immediatamain a la parsura u al parsura.
 Art. 17
 Polizia chantunala
 1
-Sche la persuna accusada sto cumparair davant la dretgira chantunala en chaussas
-penalas, è ina polizista chantunala u in polizist chantunal preschent durant la sesida.
+Sche la persuna inculpada sto cumparair davant la dretgira chantunala en chaussas
+penalas, è ina polizista chantunala u in polizist chantunal preschent durant la
+tractativa, uschenavant che la parsura u il parsura è da l'avis che quai saja
+necessari. *
 Art. 18
 Vestgadira
 1
 A las tractativas cun preschientscha da las partidas portan las derschadras ed ils
 derschaders sco er las actuaras ed ils actuars vestgadira stgira.
-2
-Las partidas sco er las represchentantas legalas ed ils represchentants legals ston
-cumparair a las tractativas en vestgadira correcta che respecta la dignitad da la
-dretgira.
 
 6
 
 173.100
+2
+
+Las partidas sco er las represchentantas legalas ed ils represchentants legals ston
+cumparair a las tractativas en vestgadira correcta che respecta la dignitad da la
+dretgira.
 Art. 19
 Tractativa da la sentenzia
 1
@@ -382,18 +384,17 @@ Engaschament d'ina actuara u d'in actuar
 1
 Per sclerir singulas dumondas u per rediger il referat, il sboz da la sentenzia u
 singulas parts da tala po la parsura u il parsura engaschar in'actuara u in actuar.
+
+7
+
+173.100
 Art. 25
 Trair la sentenzia senza tractativa
 1
 Cur ch'il sboz da la sentenzia è avant maun, vegn quel – en cas che la dretgira
 chantunala è cumpetenta – laschà circular ensemen cun las actas tar las ulteriuras
 commembras e tar ils ulteriurs commembers da la chombra.
-
-7
-
-173.100
 2
-
 Sche quellas e quels èn d'accord cun il sboz da la sentenzia e cun las ponderaziuns,
 poi vegnir desistì d'ina cussegliaziun communabla, e cun il consentiment da tut las
 derschadras e da tut ils derschaders survegn il sboz la vigur d'ina sentenzia.
@@ -403,7 +404,7 @@ Trair la sentenzia cun tractativa
 Ina tractativa communabla da la sentenzia ha lieu, sche la parsura u il parsura
 ordinescha quai dal bel cumenzament ubain sch'ina commembra u in commember da
 la chombra giavischa quai. En quels cas che la dretgira cumplessiva è cumpetenta
-sco collegi giuditgant tenor l'artitgel 18 alinea 2 LOG1), ha adina lieu ina tractativa
+sco collegi giuditgant tenor l'artitgel 18 alinea 2 LOG12), ha adina lieu ina tractativa
 da la sentenzia.
 2
 A la tractativa sa participescha in'actuara u in actuar che maina il protocol.
@@ -427,8 +428,7 @@ cooperar tar l'instrucziun dals process, sclerir dumondas giuridicas e rediger
 parzialmain ils sbozs da sentenzias ed ils referats;
 c)
 avair quità da la biblioteca da la dretgira;
-d)
-avair quità da la EED en collavuraziun cun l'uffizi d'informatica;
+d) * …
 e)
 surpigliar ulteriuras incumbensas che vegnan attribuidas dal presidi.
 Art. 29
@@ -437,6 +437,14 @@ Actuaras ed actuars ad hoc
 La presidenta u il president sco er las parsuras ed ils parsuras da las chombras pon
 engaschar actuaras ed actuars ad hoc, sche quai para dad esser necessari per liquidar
 la chargia da lavur.
+
+12)
+
+8
+
+DG 173.000
+
+173.100
 Art. 30
 Substitutas e substituts
 1
@@ -446,18 +454,11 @@ u d'advocat.
 2
 En enclegientscha cun l'uffizi chantunal da persunal fixescha la presidenta u il
 president la salarisaziun e las cundiziuns d'engaschament.
-1)
-
-8
-
-DG 173.000
-
-173.100
 Art. 31
 Salarisaziun da las actuaras e dals actuars
 1
 Las actuaras ed ils actuars en plazza fixa vegnan classifitgads en la classa da salari
-24 tenor il dretg chantunal da persunal2).
+24 tenor il dretg chantunal da persunal13).
 2
 Al cumenzament da la relaziun da lavur fixescha la dretgira cumplessiva il salari
 inizial tenor las disposiziuns dal dretg chantunal da persunal.
@@ -487,6 +488,34 @@ La dretgira chantunala adatta periodicamain questas tariffas a la chareschia.
 Cun actuaras e cun actuars che vegnan engaschads repetidamain ad hoc ston vegnir
 fatgs contracts corrects areguard il dretg d'assicuranza sociala.
 
+5a. Persuna responsabla per la IT da las dretgiras chantunalas *
+Art. 32a *
+Incumbensa, posiziun
+1
+En collavuraziun cun l'uffizi chantunal d'informatica garantescha la persuna
+responsabla per la tecnologia d'infurmaziun (IT) da las dretgiras chantunalas che
+l'informatica funcziunia tar tut las autoritads giudizialas chantunalas.
+2
+La persuna responsabla per la IT appartegna administrativamain a la dretgira
+chantunala e suttastat a la presidenta u al president da la dretgira chantunala.
+
+13)
+
+art. 18 LP (DG 170.400), art. 12 ss. OP (DG 170.410)
+
+9
+
+173.100
+Art. 32b *
+Salarisaziun
+1
+La persuna responsabla per la IT vegn classifitgada en la classa da funcziun 18
+tenor il dretg chantunal da persunal14).
+2
+Per fixar il salari al cumenzament da la relaziun da lavur e per determinar pli tard
+l'augment dal salari vala l'artitgel 31 alineas 2 e 3 da questa ordinaziun confurm al
+senn.
+
 6. Chanzlia da la dretgira
 Art. 33
 Incumbensas
@@ -497,6 +526,7 @@ registrar tut ils cas che entran ed instruir ils process tenor las ordinaziuns d
 las parsuras e dals parsuras;
 b)
 communitgar e quintar giu las decisiuns;
+bbis) * manar la contabilitad;
 c)
 liquidar la correspundenza ed il traffic da telefon;
 d)
@@ -505,14 +535,6 @@ e)
 liquidar ulteriuras lavurs administrativas en connex cun il manaschi giudizial e
 cun ils fatgs dal persunal tenor las instrucziuns da la presidenta u dal
 president.
-
-2)
-
-art. 18 LP (DG 170.400), art. 12 ss. OP (DG 170.410)
-
-9
-
-173.100
 Art. 34
 Direcziun
 1
@@ -528,8 +550,27 @@ Art. 36
 Salarisaziun
 1
 La scheffa u il schef da la chanzlia vegn classifitgà en la classa da funcziun 17
-tenor la lescha chantunala dal persunal 1). Per l'ulteriur persunal da chanzlia stattan a
-disposiziun las classas da funcziun 11 fin 13.
+tenor la lescha chantunala dal persunal15). Per l'ulteriur persunal da chanzlia senza
+incumbensas spezialas stattan a disposiziun las classas da funcziun 11 fin 13. *
+1bis
+Sche la substituta u il substitut da la scheffa u dal schef da la chanzlia surpiglia
+tut las funcziuns da substituziun, po ella u el vegnir classifitgà maximalmain en la
+classa da funcziun 15. *
+
+14)
+15)
+
+10
+
+art. 18 LP (DG 170.400), art. 12 ss. OP (DG 170.410)
+DG 170.400
+
+173.100
+1ter
+
+Sche la persuna spezialisada cumpetenta per la contabilitad surpiglia tut las
+funcziuns tenor ils artitgels 38 ss. da questa ordinaziun, po ella vegnir classifitgada
+en la classa da funcziun 15. *
 2
 Per fixar il salari al cumenzament da la relaziun da lavur e per determinar pli tard
 l'augment dal salari vala l'artitgel 31 alineas 2 e 3 da questa ordinaziun.
@@ -540,14 +581,14 @@ Excorporaziun d'activitads spezialas
 1
 En enclegientscha cun la scheffa u cun il schef dal departament cumpetent po la
 dretgira chantunala incumbensar tscherts posts da servetsch da l'administraziun
-chantunala cun activitads che na tutgan betg a ses sectur central, sco:
+chantunala cun activitads che na tutgan betg a ses sectur central, sco: *
 a)
 l'incasso da las taxas da dretgira tras l'administraziun da finanzas;
 b)
 la consultaziun da l'uffizi da persunal per dumondas dal dretg da persunal e
 per ils fatgs da salari;
-c)
-la delegaziun da la responsabladad per la EED a l'uffizi d'informatica;
+c) * la gestiun da l'infrastructura d'informatica sco er da las applicaziuns spezialas
+tras l'uffizi d'informatica;
 d)
 il quità da las localitads da dretgira (mantegniment, nettegiament) tras l'uffizi
 da construcziun auta.
@@ -559,23 +600,15 @@ lur custs.
 Art. 38
 Preventiv e quint annual
 1
-Ensemen cun la scheffa u cun il schef da la chanzlia e cun l'administraziun da
-finanzas elavura la presidenta u il president il preventiv ed il quint annual per mauns
-da la dretgira cumplessiva e dal cussegl grond.
-
-1)
-
-10
-
-DG 170.400
-
-173.100
+Ensemen cun la persuna spezialisada cumpetenta per la contabilitad e cun
+l'administraziun da finanzas elavura la presidenta u il president il preventiv ed il
+quint annual per mauns da la dretgira cumplessiva e dal cussegl grond. *
 Art. 39
 Surveglianza dals credits
 1
-Ensemen cun la scheffa u cun il schef da la chanzlia surveglia la presidenta u il
-president ils credits tenor il preventiv, ed en cas da basegn prepara ella u el a temp
-las dumondas per ils credits posteriurs necessaris.
+Ensemen cun la persuna spezialisada cumpetenta per la contabilitad surveglia la
+presidenta u il president ils credits tenor il preventiv, ed en cas da basegn prepara
+ella u el a temp las dumondas per ils credits posteriurs necessaris. *
 Art. 40
 Regulaziun da las suttascripziuns
 1
@@ -585,13 +618,32 @@ derschader ensemen cun ina collavuratura u cun in collavuratur da la chanzlia.
 Per secturs spezials po la presidenta u il president er surdar ad in'actuara u ad in
 actuar l'autorisaziun da suttascriver ensemen cun ina collavuratura u cun in
 collavuratur da la chanzlia.
+11
+
+173.100
+Art. 40a *
+Contabilitad da las dretgiras regiunalas
+1
+La persuna spezialisada cumpetenta per la contabilitad cusseglia las dretgiras
+regiunalas en connex cun la contabilitad, prepara las directivas necessarias e
+controllescha las inoltraziuns da las dretgiras regiunalas en connex cun il preventiv
+ed il quint annual.
+2
+Ella prepara las constataziuns e las propostas per mauns da la presidenta u dal
+president e per l'approvaziun tras la chombra da surveglianza da la giustia.
+Art. 40b *
+Amortisaziuns administrativas da pretensiuns betg incassablas
+1
+L'administraziun da finanzas è cumpetenta per amortisaziuns administrativas da
+pretensiuns da la dretgira chantunala che n'èn betg incassablas. En cas da summas da
+passa 10 000 francs pro cas dovra quai il consentiment da la dretgira chantunala.
 
 9. Publicitad
 Art. 41
 Tractativas giudizialas, orientaziun a las medias
 1
-Davart tractativas giudizialas publicas orientescha la dretgira chantunala sin sia
-pagina d'internet (www.kg.gr.ch).
+Davart tractativas giudizialas publicas orientescha la dretgira chantunala sin sias
+paginas d'internet16). *
 2
 A collavuraturas ed a collavuraturs da las medias ch'èn accreditads pon vegnir
 surdads documents spezials en chaussas penalas; plinavant pon ellas ed els vegnir
@@ -617,44 +669,286 @@ Questa ordinaziun entra en vigur il 1. da schaner 2011.
 Per quest termin vegn abolida l'ordinaziun davart l'organisaziun da la dretgira
 chantunala (ODC) dals 16 da december 2008.
 
-11
+16)
+
+12
+
+portal da las dretgiras www.justiz-gr.ch
 
 173.100
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 14-12-2010
-
-12
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
 
 Entrada en vigur
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 relasch
+Art. 1 al. 1
+Art. 1 al. 1, b)
+Art. 1 al. 1, c)
+Art. 3 al. 2
+Art. 5 al. 1, a)
+Art. 5 al. 1, b)
+Art. 8 al. 1
+Art. 13 al. 1, f)
+Art. 17 al. 1
+Art. 28 al. 1, d)
+Titel 5a.
+Art. 32a
+Art. 32b
+Art. 33 al. 1, bbis)
+Art. 36 al. 1
+Art. 36 al. 1bis
+Art. 36 al. 1ter
+Art. 37 al. 1
+Art. 37 al. 1, c)
+Art. 38 al. 1
+Art. 39 al. 1
+Art. 40a
+Art. 40b
+Art. 41 al. 1
 
 Modificaziun
 emprima versiun
+midada
+aboliziun
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
 
 Publicaziun en la CUL
--
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+
+13
 
 173.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1
+Art. 1 al. 1, b)
+Art. 1 al. 1, c)
+Art. 3 al. 2
+Art. 5 al. 1, a)
+Art. 5 al. 1, b)
+Art. 8 al. 1
+Art. 13 al. 1, f)
+Art. 17 al. 1
+Art. 28 al. 1, d)
+Titel 5a.
+Art. 32a
+Art. 32b
+Art. 33 al. 1, bbis)
+Art. 36 al. 1
+Art. 36 al. 1bis
+Art. 36 al. 1ter
+Art. 37 al. 1
+Art. 37 al. 1, c)
+Art. 38 al. 1
+Art. 39 al. 1
+Art. 40a
+Art. 40b
+Art. 41 al. 1
+
+14
 
 Conclus
 14-12-2010
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
+01-12-2016
 
 Entrada en vigur
 01-01-2011
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Modificaziun
 emprima versiun
+midada
+aboliziun
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
 
 Publicaziun en la CUL
--
-
-13
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
+2016-034
