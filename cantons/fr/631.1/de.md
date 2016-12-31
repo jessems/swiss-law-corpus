@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180787/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/180789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "pdf"
 ---
@@ -5073,8 +5073,8 @@ Verjährung der Strafverfolgung
 Art. 229
 1 Die Strafverfolgung verjährt:
 
-a) bei Verletzung von Verfahrenspflichten 2 Jahre und bei versuchter
-Steuerhinterziehung 4 Jahre nach dem rechtskräftigen Abschluss des
+a) bei Verletzung von Verfahrenspflichten 3 Jahre und bei versuchter
+Steuerhinterziehung 6 Jahre nach dem rechtskräftigen Abschluss des
 Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte
 Steuerhinterziehung begangen wurden;
 b) bei vollendeter Steuerhinterziehung 10 Jahre nach dem Ablauf der
@@ -5086,20 +5086,20 @@ erhobenen Steuer oder 10 Jahre nach Ablauf des Kalenderjahres, in dem
 eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass
 erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht
 oder beiseite geschafft wurden.
-2 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der
-steuerpflichtigen Person oder gegenüber einer der in Artikel 222 genannten
-Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber der
-steuerpflichtigen Person wie gegenüber diesen andern Personen. Mit jeder
-Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber
-insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer
-hinausgeschoben werden.
+2 Die Verjährung tritt nicht mehr ein, wenn die zuständige kantonale
+Behörde vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat.
 6. ABSCHNITT
 Bezug und Verjährung der Bussen und Kosten
 Art. 230
 1 Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden nach
 
 den Artikeln 207 und 210–217 bezogen.
-2 Für die Verjährung gilt Artikel 152 sinngemäss.
+2 Bussen- und Kostenforderungen verjähren 5 Jahre, nachdem die
+Veranlagung rechtskräftig geworden ist.
+3 Stillstand und Unterbrechung der Verjährung richten sich nach Artikel
+151 Abs. 2 und 3.
+4 Die Verjährung tritt in jedem Fall 10 Jahre nach Ablauf des Jahres ein, in
+dem die Steuern rechtskräftig festgesetzt worden sind.
 
 96
 
@@ -5120,7 +5120,8 @@ Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und
 andere Bescheinigungen Dritter zur Täuschung der Steuerbehörden
 gebraucht,
 wird mit einer Freiheitsstrafe von bis zu drei Jahren oder einer Geldstrafe
-bestraft.
+bestraft. Eine bedingte Strafe kann mit Busse bis zu 10 000 Franken
+verbunden werden.
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 3 Liegt eine Selbstanzeige nach den Artikeln 220 Abs. 3 oder 226a Abs. 1
 vor, so wird von einer Strafverfolgung wegen allen anderen Straftaten
@@ -5135,26 +5136,26 @@ Veruntreuung von Quellensteuern
 
 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene
 Steuern zu seinem oder eines andern Nutzen verwendet, wird mit einer
-Freiheitsstrafe von bis zu drei Jahren oder einer Geldstrafe bestraft.
+Freiheitsstrafe von bis zu drei Jahren oder einer Geldstrafe bestraft. Eine
+bedingte Strafe kann mit Busse bis zu 10 000 Franken verbunden werden.
 2 Liegt eine Selbstanzeige nach den Artikeln 220 Abs. 3 oder 226a Abs. 1
 vor, so wird von einer Strafverfolgung wegen Veruntreuung von
 Quellensteuern und anderen Straftaten, die zum Zweck der Veruntreuung
 von Quellensteuern begangen wurden, abgesehen. Diese Bestimmung ist
 auch in den Fällen nach den Artikeln 222 Abs. 3 und 226a Abs. 3 und 4
 anwendbar.
-Art. 233
-
-Verfahren
-
+Art. 233 Verfahren
 Steuervergehen werden nach dem Justizgesetz verfolgt und beurteilt.
-Art. 234 Verjährung der Strafverfolgung
-1 Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10
-Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.
-2 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem
-Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung
-wirkt gegenüber jeder dieser Personen. Mit jeder Unterbrechung beginnt
-die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr
-als 5 Jahre hinausgeschoben werden.
+Art. 234
+
+Verjährung der Strafverfolgung
+
+1 Die Strafverfolgung der Steuervergehen verjährt 15 Jahre, nachdem der
+
+Täter die letzte strafbare Tätigkeit ausgeführt hat.
+2 Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist
+ein erstinstanzliches Urteil ergangen ist.
+
 97
 
 Direkte Kantonssteuern – G
@@ -5451,9 +5452,17 @@ Inkrafttretens der Änderung vom 20. Juni 2014 des Bundesgesetzes vom
 Erlasskommission für die direkte Bundessteuer oder bei der zuständigen
 kantonalen Behörde zur Antragstellung an die Eidgenössische
 Erlasskommission hängig sind, entscheidet die Direktion.
+Art. 248d Übergangsbestimmung zur Änderung vom 9. September 2016
+Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten
+der Änderung vom 9. September 2016 begangen wurden, ist das neue Recht
+anwendbar, sofern dieses milder ist als das in jenen Steuerperioden
+geltende Recht.
 2. KAPITEL
 Schlussbestimmungen
-Art. 249 Aufhebung bisherigen Rechts
+Art. 249
+
+Aufhebung bisherigen Rechts
+
 Das Gesetz vom 7. Juli 1972 über die Kantonssteuern (SGF 631.1) wird
 aufgehoben.
 Art. 250
@@ -5470,14 +5479,18 @@ Staat
 Das Gesetz vom 26. September 1990 über die Beziehungen zwischen den
 Kirchen und dem Staat (SGF 190.1) wird wie folgt geändert:
 ...
-Art. 252
-
-c) Gesetz über das Grundbuch
-
+Art. 252 c) Gesetz über das Grundbuch
 Das Gesetz vom 28. Februar 1986 über das Grundbuch (SGF 214.5.1) wird
 wie folgt geändert:
 ...
+
+103
+
+Direkte Kantonssteuern – G
+
 Art. 253
+
+631.1
 
 d) Gesetz über die Katastervermessung
 
@@ -5490,12 +5503,6 @@ e) Gesetz über die Gemeindesteuern
 
 Das Gesetz vom 10. Mai 1963 über die Gemeindesteuern (SGF 632.1) wird
 wie folgt geändert:
-103
-
-Direkte Kantonssteuern – G
-
-631.1
-
 ...
 Art. 255
 
@@ -5520,7 +5527,10 @@ Das Gesetz vom 23. Mai 1957 betreffend besondere Besteuerung der
 Immobilien von Gesellschaften, Vereinen und Stiftungen (SGF 635.3.1)
 wird wie folgt geändert:
 ...
-Art. 258 i) Gesetz betreffend die Besteuerung der Schiffe
+Art. 258
+
+i) Gesetz betreffend die Besteuerung der Schiffe
+
 Das Gesetz vom 25. September 1974 betreffend die Besteuerung der
 Schiffe (SGF 635.4.2) wird wie folgt geändert:
 ...
@@ -5531,7 +5541,14 @@ Kulturlandes
 Das Gesetz vom 28. September 1993 über die Steuer zum Ausgleich der
 Verminderung des Kulturlandes (SGF 635.6.1) wird wie folgt geändert:
 ...
+
+104
+
+Direkte Kantonssteuern – G
+
 Art. 260
+
+631.1
 
 k) Gesetz über die Familienzulagen
 
@@ -5544,14 +5561,11 @@ l) Gesetz über die Bildung steuerbegünstigter
 Arbeitsbeschaffungsreserven
 Das Gesetz vom 20. September 1988 über die Bildung steuerbegünstigter
 Arbeitsbeschaffungsreserven (SGF 866.3.3) wird wie folgt geändert:
-104
-
-Direkte Kantonssteuern – G
-
-631.1
-
 ...
-Art. 262 Inkrafttreten
+Art. 262
+
+Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt, das am
 1. Januar 2001 in Kraft tritt.
 
