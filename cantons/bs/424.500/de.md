@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "424.500"
 title: "Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2014-01-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.500/versions/2807/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.500/versions/3958/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3381"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für
 
 (Passerelleverordnung)
 
-Vom 21. Juni 2011 (Stand 12. Januar 2014)
+Vom 21. Juni 2011 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>2</sup> Die Fachlehrpersonen sind Lehrkräfte, die an baselstädtischen oder basellandschaftlichen Gymnasien unterrichten.
 
-<sup>3</sup> Expertinnen und Experten sind die von der Kantonalen Maturitätskommission Basel-Stadt (KMK) zugelassenen Personen.
+<sup>3</sup> Die Expertinnen und Experten werden durch die Prüfungsleitung bestimmt. \*
 
 <sup>4</sup> Die Expertinnen und Experten begutachten die im Rahmen der schriftlichen Prüfungen abgelegten Prüfungsarbeiten und überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen.
 
@@ -69,9 +69,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulleiterin oder der Schulleiter und eine Vertretung der Lehrerschaft des Passerelle-Lehrgangs nehmen an der Sitzung der Schulkommission des GKG mit beratender Stimme teil, wenn Geschäfte des Passerelle-Lehrgangs behandelt werden.
 
-###### § 7 Maturitätskommission
-
-<sup>1</sup> Die KMK koordiniert und beaufsichtigt die Ergänzungsprüfungen.
+###### § 7 \* …
 
 # III. Passerelle-Lehrgang und Ergänzungsprüfungen
 
@@ -132,12 +130,16 @@ KB 25.06.2011
 |---|---|---|---|---|
 | 21.06.2011 | 01.08.2011 | Erlass | Erstfassung | KB 25.06.2011 |
 | 07.01.2014 | 12.01.2014 | § 14 | totalrevidiert | - |
+| 18.10.2016 | 01.01.2017 | § 4 Abs. 3 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 7 | aufgehoben | KB 22.10.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.06.2011 | 01.08.2011 | Erstfassung | KB 25.06.2011 |
+| § 4 Abs. 3 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 7 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
 | § 14 | 07.01.2014 | 12.01.2014 | totalrevidiert | - |
 
 [^1]: EDK Sammlung der Rechtsgrundlagen 4.2.1.3. (http://www.edk.ch).
