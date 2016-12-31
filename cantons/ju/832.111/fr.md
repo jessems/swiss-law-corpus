@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.111"
 title: "Ordonnance sur le financement des soins"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50938/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9631"
 format: "pdf"
 ---
@@ -35,12 +35,13 @@ personnes s'appliquent indifféremment aux femmes et aux hommes.
 Allègements,
 exonération
 
-Art. 3 1 Les bénéficiaires de prestations de soins ambulatoires sont exonérés
+Art. 32) 1 Les bénéficiaires de prestations de soins ambulatoires dispensés au
+sein d’appartements protégés ou de structures d’accueil de jour ou de nuit
+(centres de jour, lit d’accueil de nuit et lits d’accueil temporaire) sont exonérés
 de la participation personnelle des usagers.
-2
+2 Sont également exonérés de la participation personnelle les bénéficiaires de
 
-Les modifications du régime d'exonération sont arrêtées par le
-Gouvernement au plus tard le 30 juin pour l'année suivante.
+prestations de soins ambulatoires de moins de 18 ans révolus.
 Montants
 reconnus
 
@@ -51,8 +52,8 @@ participation personnelle des usagers.
 Financement
 résiduel
 
-Art. 5 Le Service de la santé règle les modalités du financement résiduel de
-l'Etat, qui s'effectue sur la base d'un décompte.
+Art. 5 Le Service de la santé publique3) règle les modalités du financement
+résiduel de l'Etat, qui s'effectue sur la base d'un décompte.
 
 Contrat de
 prestations
@@ -69,7 +70,6 @@ Art. 6 1 Le contrat de prestations règle les relations entre l'Etat et l'instit
 de prestations conclus avec les fournisseurs de soins ambulatoires reconnus
 d'utilité publique. Il peut accorder une subvention spécifique pour ces
 prestations.
-
 1
 
 832.111
@@ -87,7 +87,7 @@ modifiée au plus tard le 30 juin pour l'année suivante.
 Entrée en
 vigueur
 
-Art. 8 La présente ordonnance entre en vigueur le 1er janvier 2011.
+Art. 8 La présente ordonnance entre en vigueur le 1 er janvier 2011.
 Delémont, le 7 décembre 2010
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -96,7 +96,15 @@ Le président : Charles Juillard
 Le chancelier : Sigismond Jacquod
 
 1)
+2)
+
+3)
 
 RSJU 832.11
+Nouvelle teneur selon le ch. I de l’ordonnance du 21 juin 2016, en vigueur depuis le
+1er janvier 2017
+Nouvelle dénomination selon l’article 19, lettre a, du décret d’organisation du
+Gouvernement et de l’administration cantonale du 25 octobre 1990, en vigueur depuis le
+1er août 2011
 
 2
