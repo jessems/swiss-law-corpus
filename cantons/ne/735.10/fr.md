@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/53575/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/53576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les routes et voies publiques (LRVP)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 décrète:
@@ -578,17 +578,16 @@ l'approbation du département.
 
 Elle peut faire l'objet d'un recours selon la loi sur la procédure et la juridiction
 administratives (LPJA), du 27 juin 197939).
+4
+
+Le Conseil d'Etat peut prévoir que les communes disposant des moyens de
+contrôle suffisants accordent la présente dérogation pour les routes
+communales.
 Art. 56b40) Les articles 22, alinéa 3 (plans d'alignement cantonaux), et 77,
 alinéa 2 (plans d'alignement communaux), de la loi cantonale sur
 l'aménagement du territoire sont applicables par analogie.
 Art. 5741) 1Les propriétaires riverains pourront établir des haies vives ou
 sèches, mais à 0 m 30 en arrière des bornes ou limites; leur hauteur ne pourra
-dépasser de plus de 1 m 20 le sol de la route. Le renouvellement de ces haies
-s'effectue conformément aux prescriptions de l'article 55.
-2
-
-Les propriétaires riverains sont tenus de tailler les haies vives tous les ans, du
-côté de la route.
 37)
 
 er
@@ -596,8 +595,10 @@ er
 Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992 et L du 25 janvier
 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 38)
-Teneur selon L du 25 mars 1996 (RSN 720.0) et L du 25 janvier 2005 (FO 2005 N° 10) avec
-effet au 31 mai 2005
+Teneur selon L du 25 mars 1996 (RSN 720.0), L du 25 janvier 2005 (FO 2005 N° 10) avec
+er
+effet au 31 mai 2005 et L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier
+2017
 39)
 RSN 152.130
 40)
@@ -609,6 +610,12 @@ Teneur selon L du 20 mars 1972
 10
 
 735.10
+dépasser de plus de 1 m 20 le sol de la route. Le renouvellement de ces haies
+s'effectue conformément aux prescriptions de l'article 55.
+2
+
+Les propriétaires riverains sont tenus de tailler les haies vives tous les ans, du
+côté de la route.
 Art. 5842) 1Les propriétaires riverains ne pourront désormais faire des
 plantations d'arbres fruitiers ou de haute futaie qu'à 1 m 80 des limites.
 2
@@ -641,8 +648,6 @@ Art. 6448) Les places de tir ne pourront désormais être établies dans le
 voisinage des routes et des chemins qu'avec l'autorisation du département.
 Art. 65 Toutes portes ou clédars aboutissant aux routes cantonales ne
 pourront s'ouvrir sur ces routes, et les clédars qui les barrent sont supprimés.
-Art. 6649) 1Il ne peut être établi sur un sol jouxtant une route ou un chemin
-aucun tas de bois, sauf ceux adossés aux habitations, aucun étang, creux ou
 42)
 
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
@@ -661,12 +666,12 @@ er
 Abrogé par L du 2 octobre 1991 (RSN 731.0) avec effet au 1 avril 1992
 48)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-49)
-Teneur selon L du 20 mars 1972
 
 11
 
 735.10
+Art. 6649) 1Il ne peut être établi sur un sol jouxtant une route ou un chemin
+aucun tas de bois, sauf ceux adossés aux habitations, aucun étang, creux ou
 fumier, mare ou canal, qu'à une distance de 1 m 50 du bord de la route pour
 les routes de 1re et 2e classe, et de 0 m 60 pour les autres routes et chemins.
 2
@@ -711,9 +716,11 @@ sera pourvu aux frais des délinquants.
 Il est pareillement défendu de jeter quoi que ce soit sur la route, comme terre,
 pierres, détritus et autre matériaux.
 
-50)
+49)
 
 Teneur selon L du 20 mars 1972
+Teneur selon L du 20 mars 1972
+51)
 Teneur selon L du 31 janvier 1991 (RLN XVI 3) et L du 25 janvier 2005 (FO 2005 N° 10)
 avec effet au 31 mai 2005
 52)
@@ -722,7 +729,7 @@ Abrogé par L du 20 mars 1972
 Teneur selon L du 20 mars 1972
 54)
 Teneur selon L du 20 mars 1972
-51)
+50)
 
 12
 
