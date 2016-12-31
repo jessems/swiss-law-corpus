@@ -3,150 +3,106 @@ jurisdiction: "NW"
 number: "742.2"
 title: "Einführungsverordnung zum Bundesgesetz über die Unfallversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/64117/de"
+version: "2017-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.2/versions/779/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12261"
-format: "pdf"
+format: "lexwork"
 ---
 
 742.2
-Einführungsverordnung
-zum Bundesgesetz über die Unfallversicherung
-(EV UVG7)
-vom 26. März 20021
 
-De r Regieru ngsr a t von Nidwal den,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 57,
-80, 85, 86 und 108 des Bundesgesetzes vom 20. März 1981 über die
-Unfallversicherung (UVG)2,
-b e sch li e s st:
-I.
-
-OBLIGATORISCHE UNFALLVERSICHERUNG
-
-§1
-
-Gesundheits- und Sozialdirektion
-
-Die Gesundheits- und Sozialdirektion ist zuständig für den Vollzug
-der Bundesgesetzgebung über die Unfallversicherung.
-1
-
-Sie trifft alle Massnahmen und Entscheide, die nicht ausdrücklich einer andern Instanz zugewiesen sind.
-2
-
-§2
-
-Ausgleichskasse Nidwalden
-
-Die Ausgleichskasse Nidwalden:
-1. orientiert die Arbeitgeberinnen und Arbeitgeber über die Versicherungspflicht (Art. 80 UVG und Art. 106 Verordnung über die Unfallversicherung, UVV3);
-2. überwacht die Einhaltung der Versicherungspflicht (Art. 80 UVG
-und Art. 107 UVV).
-1
-
-Die der Ausgleichskasse entstehenden ausgewiesenen Aufwendungen sind vom Kanton zu vergüten.
-2
-
-Stand: 1. Januar 2016
-
-1
-
-742.2
-II.
+Einführungsverordnung<br>zum Bundesgesetz über die Unfallversicherung
 
 (EV UVG)
 
-ARBEITSSICHERHEIT
+vom 26.03.2002 (Stand 01.01.2017)
 
-§3
+Der Regierungsrat von Nidwalden,
 
-Volkswirtschaftsdirektion
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 57, 80, 85, 86 und 108 des Bundesgesetzes vom 20. März 1981 über die Unfallversicherung (UVG)[^1],
 
-Die Volkswirtschaftsdirektion beaufsichtigt den Vollzug der Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten.
-1
+beschliesst:
 
-2
+# 1 Obligatorische Unfallversicherung
 
-Sie ist zuständig für Betriebsschliessungen nach Art. 86 Abs. 2 UVG.
+###### § 1 Gesundheits- und Sozialdirektion
 
-Das Vollstreckungsverfahren richtet sich nach Art. 125 ff. des Verwaltungsrechtspflegegesetzes4.7
-3
+<sup>1</sup> Die Gesundheits- und Sozialdirektion ist zuständig für den Vollzug der Bundesgesetzgebung über die Unfallversicherung.
 
-§4
+<sup>2</sup> Sie trifft alle Massnahmen und Entscheide, die nicht ausdrücklich einer andern Instanz zugewiesen sind.
 
-Arbeitsamt
+###### § 2 Ausgleichskasse Nidwalden
 
-Das Arbeitsamt ist zuständig für den Vollzug der Vorschriften über
-die Verhütung von Berufsunfällen und Berufskrankheiten, soweit dieser
-nicht ausdrücklich einer andern Instanz zugewiesen ist.
-1
+<sup>1</sup> Die Ausgleichskasse Nidwalden:
 
-2
+- 1. orientiert die Arbeitgeberinnen und Arbeitgeber über die Versicherungspflicht (Art. 80 UVG[^2] und Art. 106 der Verordnung über die Unfallversicherung, UVV[^3]);
+- 2. überwacht die Einhaltung der Versicherungspflicht (Art. 80 UVG und Art. 107 UVV).
 
-Es kann zur Erfüllung seiner Aufgaben Fachstellen beiziehen.
+<sup>2</sup> Die der Ausgleichskasse entstehenden ausgewiesenen Aufwendungen sind vom Kanton zu vergüten.
 
-III.
+# 2 Arbeitssicherheit
 
-RECHTSSCHUTZ
+###### § 3 Volkswirtschaftsdirektion
 
-§5
+<sup>1</sup> Die Volkswirtschaftsdirektion beaufsichtigt den Vollzug der Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten.
 
-Schiedsgericht
+<sup>2</sup> Sie ist zuständig für Betriebsschliessungen nach Art. 86 Abs. 2 UVG.
 
-Die Zusammensetzung des Schiedsgerichts gemäss Art. 57 UVG sowie
-das Verfahren richten sich nach der Verordnung über die Sozialversicherungsrechtspflege5.
-§6
-1
+<sup>3</sup> Das Vollstreckungsverfahren richtet sich nach Art. 125 ff. des Verwaltungsrechtspflegegesetzes[^4]. \*
 
-Verwaltungsgericht
+###### § 4 Arbeitsamt
 
-Die Rechtsmittel bestimmen sich nach Art. 105-111 UVG.
+<sup>1</sup> Das Arbeitsamt ist zuständig für den Vollzug der Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten, soweit dieser nicht ausdrücklich einer andern Instanz zugewiesen ist.
 
-Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht
-Verwaltungsgerichtsbeschwerden aus dem Gebiete der Unfallversicherung.
-2
+<sup>2</sup> Es kann zur Erfüllung seiner Aufgaben Fachstellen beiziehen.
 
-Das Beschwerdeverfahren richtet sich nach der Verordnung über die
-Sozialversicherungsrechtspflege5.
-3
+# 3 Rechtsschutz
 
-IV.
-§7
+###### § 5 \* Schiedsgericht
 
-SCHLUSSBESTIMMUNGEN
-Aufhebung bisherigen Rechts
+<sup>1</sup> Die Zusammensetzung des Schiedsgerichts gemäss Art. 57 UVG sowie das Verfahren richten sich nach dem Gesetz über die Sozialversicherungsrechtspflege (Sozialversicherungsrechtspflegegesetz, SRG)[^5].
 
-Die Einführungsverordnung vom 16. Dezember 1983 zur Bundesgesetzgebung über die Unfallversicherung6 wird aufgehoben.
-2
+###### § 6 \* Versicherungsgericht
 
-742.2
+<sup>1</sup> Die Zuständigkeit des Versicherungsgerichts richtet sich nach dem Gesetz über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^6].
 
-(EV UVG)
+<sup>2</sup> Das Verfahren richtet sich nach dem Sozialversicherungsrechtspflegegesetz[^7].
 
-§8
+# 4 Schlussbestimmungen
 
-Inkrafttreten
+###### § 7 Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt am 1. April 2002 in Kraft.
-___________________
-1
+<sup>1</sup> Die Einführungsverordnung vom 16. Dezember 1983 zur Bundesgesetzgebung über die Unfallversicherung[^8] wird aufgehoben.
+
+###### § 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. April 2002 in Kraft.
 
 A 2002, 438
-SR 832.20
-3
-SR 832.202
-4
-NG 265.1
-5
-NG 264.1
-6
-A 1983, 1196; A 1984, 260
-7
-Fassung gemäss Regierungsratsbeschluss vom 3. November 2015; A 2015, 1771, in
-Kraft seit 1. Januar 2016
-2
 
-Stand: 1. Januar 2016
+# Änderungstabelle - Nach Beschluss
 
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.03.2002 | 01.04.2002 | Erlass | Erstfassung | A 2002, 438 |
+| 03.11.2015 | 01.01.2016 | § 3 Abs. 3 | geändert | A 2015, 1771 |
+| 20.12.2016 | 01.01.2017 | § 5 | totalrevidiert | A 2016, 12 |
+| 20.12.2016 | 01.01.2017 | § 6 | totalrevidiert | A 2016, 12 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.03.2002 | 01.04.2002 | Erstfassung | A 2002, 438 |
+| § 3 Abs. 3 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 5 | 20.12.2016 | 01.01.2017 | totalrevidiert | A 2016, 12 |
+| § 6 | 20.12.2016 | 01.01.2017 | totalrevidiert | A 2016, 12 |
+
+[^1]: SR 832.20
+[^2]: SR 832.20
+[^3]: SR 832.202
+[^4]: NG 265.1
+[^5]: NG 264.1
+[^6]: NG 261.1
+[^7]: NG 264.1
+[^8]: A 1983, 1196; A 1984, 260
