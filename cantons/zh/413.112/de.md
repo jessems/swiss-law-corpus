@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/121995/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/122000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "pdf"
 ---
@@ -22,8 +22,7 @@ I. Allgemeine Bestimmungen
 § 1.13 Diese Verordnung regelt den Vollzug des Personalgesetzes Geltungsbereich
 vom 27. September 19982 sowie der Mittelschul- und Berufsschullehrerverordnung (MBVO) vom 7. April 19995 für die Lehrpersonen der kantonalen Mittel- und Berufsschulen sowie der Lehrwerkstätten.
 § 2.13 Soweit diese Verordnung nichts anderes bestimmt, gilt die Anwendbarkeit
-des allgemeinen
-Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)4.
+Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)4. des allgemeinen
 Personalrechts
 
 § 3.14
@@ -43,7 +42,7 @@ lich.
 nehmen mit dem Personalamt die Abfindung gemäss § 26 des Personalgesetzes2 fest.
 § 8. Der Altersrücktritt erfolgt auf Ende eines Semesters.
 
-1. 10. 12 - 78
+1. 1. 17 - 95
 
 Altersrücktritt
 
@@ -66,12 +65,12 @@ Schulpraktika
 § 10. Praktika an den Schulen zur Erlangung des Diploms für das
 Höhere Lehramt werden nicht vergütet.
 
-Lohnerhöhung
+Lohnerhöhungen
 
-§ 11.9 1 In den Lohnstufen 3, 5, 7, 9, 11 und 12 wird der Lohn auf
-Beginn des folgenden Kalenderjahres um eine Stufe erhöht, sofern die
-Lehrperson in der Mitarbeiterbeurteilung mit «Gut» qualifiziert worden ist. Mit der Qualifikation «Sehr gut» kann zudem eine Individuelle
-Lohnerhöhung um eine weitere Stufe gewährt werden.
+§ 11. 1 In den Lohnstufen 3, 5, 7, 9, 11 und 12 wird der Lohn auf
+den 1. April des folgenden Kalenderjahres um eine Stufe erhöht, sofern
+die Lehrperson in der Mitarbeiterbeurteilung mit «Gut» qualifiziert
+worden ist. Mit der Qualifikation «Sehr gut» kann zudem eine Individuelle Lohnerhöhung um eine weitere Stufe gewährt werden.15
 2 In den Lohnstufen 4, 6, 8, 10 und 13–22 kann das Mittelschul- und
 Berufsbildungsamt Lehrpersonen mit der Qualifikation «Gut» eine
 Individuelle Lohnerhöhung um eine Stufe, mit der Qualifikation «Sehr
@@ -144,7 +143,7 @@ Reduktion der Pflichtlektionenzahl um zwei Lektionen pro Woche
 ohne Besoldungskürzung. Bei einem Teilpensum erfolgt die Reduktion
 anteilmässig.
 
-1. 10. 12 - 78
+1. 1. 17 - 95
 
 3
 
@@ -231,7 +230,7 @@ dem Umfang ihres Pensums und beträgt bei einem Vollpensum Fr. 100.
 § 26. Die Schulleitungen bewilligen die dienstlichen Reisen von Auslandreisen
 Lehrpersonen ins Ausland.
 
-1. 10. 12 - 78
+1. 1. 17 - 95
 
 5
 
@@ -312,8 +311,10 @@ seit 1. August 2012.
 seit 1. August 2012.
 14 Aufgehoben durch RRB vom 9. Mai 2012 (OS 67, 225; ABl 2012, 1053). In
 Kraft seit 1. August 2012.
+15 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 479; ABl 2016-11-04). In
+Kraft seit 1. Januar 2017.
 2
 
-1. 10. 12 - 78
+1. 1. 17 - 95
 
 7
