@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "453.11"
 title: "Verordnung über die kantonale Einwohnerdatenplattform"
 lang: "de"
-version: "2014-04-29"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.11/versions/1585/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.11/versions/2184/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die kantonale Einwohnerdatenplattform
 
 (EPV)
 
-vom 08.10.2013 (Stand 29.04.2014)
+vom 08.10.2013 (Stand 01.01.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -34,6 +34,7 @@ als Verordnung:[^2]
 <sup>1</sup> Ermächtigte öffentliche Organe nach Art. 16 Abs. 1 Bst. b des Gesetzes über Niederlassung und Aufenthalt vom 29. Januar 2013[^4] sind:
 
 - 1. Regionale Arbeitsvermittlungszentren (RAV);
+- 1<sup>bis</sup>.\* Abteilung Arbeitsmarkt im Amt für Wirtschaft und Arbeit;
 - 2. Kantonsforstamt;
 - 3. Landwirtschaftsamt;
 - 4. Fachstelle für Statistik;
@@ -51,17 +52,23 @@ als Verordnung:[^2]
 - 15. Schulpsychologischer Dienst;
 - 16. Dienst für Informatikplanung;
 - 17. Amt für Raumentwicklung und Geoinformation;
+- 17<sup>bis</sup>.\* Amt für Umwelt und Energie;
+- 17<sup>ter</sup>.\* Abteilung Wohnbauförderung im Generalsekretariat des Baudepartementes;
 - 18. Ausweisstelle im Migrationsamt;
 - 19. Strassenverkehrs- und Schifffahrtsamt;
 - 20. Amt für Militär und Zivilschutz;
+- 20<sup>bis</sup>.\* Amt für Justizvollzug;
 - 21. Staatsanwaltschaft;
 - 22. Kantonspolizei;
+- 22<sup>bis</sup>.\* Stadtpolizei St.Gallen;
 - 23. Kantonsgericht;
 - 24. Kreisgerichte;
+- 24<sup>bis</sup>.\* Rechtsdienst im Generalsekretariat des Gesundheitsdepartementes;
 - 25. Dienststelle e-Health im Generalsekretariat des Gesundheitsdepartementes;
 - 26. Kantonsärztlicher Dienst im Generalsekretariat des Gesundheitsdepartementes;
 - 27. Amt für Gesundheitsvorsorge
 - 28. Amt für Gesundheitsversorgung;
+- 28<sup>bis</sup>.\* Amt für Verbraucherschutz und Veterinärwesen;
 - 29. regionale Zivilstandsämter;
 - 30. Schlichtungsstellen für Miet- und Pachtverhältnisse;
 - 31. regionale Kindes- und Erwachsenenschutzbehörden;
@@ -70,9 +77,9 @@ als Verordnung:[^2]
 
 ###### Art. 3 b) Festlegung des Umfangs der Zugriffsberechtigung
 
-<sup>1</sup> Der Dienst für Informatikplanung legt nach Anhörung der kantonalen Fachstelle für Datenschutz fest, auf welche Daten die einzelnen öffentlichen Organe Zugriff haben.
+<sup>1</sup> Das Sicherheits- und Justizdepartement legt nach Anhörung der kantonalen Fachstelle für Datenschutz den Umfang der Zugriffsberechtigung der nach Art. 2 Abs. 1 dieses Erlasses ermächtigten öffentlichen Organe fest.\*
 
-<sup>2</sup> Bei Uneinigkeit zwischen dem Dienst für Informatikplanung und dem öffentlichen Organ entscheidet das Sicherheits- und Justizdepartement nach Anhörung der kantonalen Fachstelle für Datenschutz.
+<sup>2</sup> Das Sicherheits- und Justizdepartement überprüft die Zugriffsberechtigung periodisch und legt sie nach Abs. 1 dieser Bestimmung bei Bedarf neu fest.\*
 
 ###### Art. 4 c) Liste über den Umfang der Zugriffsberechtigung
 
@@ -95,8 +102,17 @@ nGS 2013-016
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2013-016 | 08.10.2013 | 08.10.2013 |
+| Art. 2, Abs. 1, 1<sup>bis</sup>. | eingefügt | 2017-008 | 22.11.2016 | 01.01.2017 |
 | Art. 2, Abs. 1, 6<sup>bis</sup>. | eingefügt | 2014-045 | 29.04.2014 | 29.04.2014 |
+| Art. 2, Abs. 1, 17<sup>bis</sup>. | eingefügt | 2017-008 | 22.11.2016 | 01.01.2017 |
+| Art. 2, Abs. 1, 17<sup>ter</sup>. | eingefügt | 2017-008 | 22.11.2016 | 01.01.2017 |
+| Art. 2, Abs. 1, 20<sup>bis</sup>. | eingefügt | 2017-008 | 22.11.2016 | 01.01.2017 |
+| Art. 2, Abs. 1, 22<sup>bis</sup>. | eingefügt | 2017-008 | 22.11.2016 | 01.01.2017 |
+| Art. 2, Abs. 1, 24<sup>bis</sup>. | eingefügt | 2017-008 | 22.11.2016 | 01.01.2017 |
+| Art. 2, Abs. 1, 28<sup>bis</sup>. | eingefügt | 2017-008 | 22.11.2016 | 01.01.2017 |
 | Art. 2, Abs. 1, 33. | eingefügt | 2014-045 | 29.04.2014 | 29.04.2014 |
+| Art. 3, Abs. 1 | geändert | 2017-008 | 22.11.2016 | 01.01.2017 |
+| Art. 3, Abs. 2 | geändert | 2017-008 | 22.11.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -105,6 +121,15 @@ nGS 2013-016
 | 08.10.2013 | 08.10.2013 | Erlass | Grunderlass | 2013-016 |
 | 29.04.2014 | 29.04.2014 | Art. 2, Abs. 1, 6<sup>bis</sup>. | eingefügt | 2014-045 |
 | 29.04.2014 | 29.04.2014 | Art. 2, Abs. 1, 33. | eingefügt | 2014-045 |
+| 22.11.2016 | 01.01.2017 | Art. 2, Abs. 1, 1<sup>bis</sup>. | eingefügt | 2017-008 |
+| 22.11.2016 | 01.01.2017 | Art. 2, Abs. 1, 17<sup>bis</sup>. | eingefügt | 2017-008 |
+| 22.11.2016 | 01.01.2017 | Art. 2, Abs. 1, 17<sup>ter</sup>. | eingefügt | 2017-008 |
+| 22.11.2016 | 01.01.2017 | Art. 2, Abs. 1, 20<sup>bis</sup>. | eingefügt | 2017-008 |
+| 22.11.2016 | 01.01.2017 | Art. 2, Abs. 1, 22<sup>bis</sup>. | eingefügt | 2017-008 |
+| 22.11.2016 | 01.01.2017 | Art. 2, Abs. 1, 24<sup>bis</sup>. | eingefügt | 2017-008 |
+| 22.11.2016 | 01.01.2017 | Art. 2, Abs. 1, 28<sup>bis</sup>. | eingefügt | 2017-008 |
+| 22.11.2016 | 01.01.2017 | Art. 3, Abs. 1 | geändert | 2017-008 |
+| 22.11.2016 | 01.01.2017 | Art. 3, Abs. 2 | geändert | 2017-008 |
 
 [^1]: sGS 453.1; abgekürzt NAG.
 [^2]: Abgekürzt EPV. In Vollzug ab 1. November 2013.
