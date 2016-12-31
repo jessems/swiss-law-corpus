@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20161201-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Dezember 2016)
+vom 18. Mai 2005 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2, 44
@@ -51,6 +51,10 @@ b.
 regelt die persönlichen und fachlichen Voraussetzungen für den Umgang mit
 bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen.
 
+2 Für Stoffe, Zubereitungen und Gegenstände, die nach Artikel 7 Absatz 6 USG
+
+Abfälle sind, gelten unter Vorbehalt spezifischer Entsorgungsvorschriften dieser
+Verordnung:
 AS 2005 2917
 1
 SR 813.1
@@ -72,16 +76,12 @@ Fassung gemäss Ziff. I 1 der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 
 Schutz des ökologischen Gleichgewichts
 
-2 Für Stoffe, Zubereitungen und Gegenstände, die nach Artikel 7 Absatz 6 USG
-
-Abfälle sind, gelten unter Vorbehalt spezifischer Entsorgungsvorschriften dieser
-Verordnung:
 a.7 die Abfallverordnung vom 4. Dezember 20158;
 b.9 die Verordnung vom 22. Juni 200510 über den Verkehr mit Abfällen; und
+c.
+
 die Verordnung vom 14. Januar 199811 über die Rückgabe, die Rücknahme
 und die Entsorgung elektrischer und elektronischer Geräte.
-
-c.
 
 3 Diese Verordnung gilt nicht für:
 
@@ -171,9 +171,9 @@ b.15 das Versprühen und Ausstreuen
 von Pflanzenschutzmitteln, Biozidprodukten und Düngern aus der
 Luft
 
-Bundesamt für Zivilluftfahrt im Einvernehmen mit dem Bundesamt für
-Gesundheit (BAG), dem BLV, dem
-BLW, dem Staatssekretariat für Wirtschaft (SECO) und dem BAFU
+Bundesamt für Zivilluftfahrt im Einvernehmen mit dem Bundesamt für Gesundheit (BAG), dem BLV, dem BLW,
+dem Staatssekretariat für Wirtschaft
+(SECO) und dem BAFU
 
 a.
 
@@ -1069,19 +1069,19 @@ Liste der verbotenen halogenierten organischen Stoffe
 a.
 
 Alizyklische Mehrringsysteme
-– Isodrin (CAS-Nr. 465-73-6);
-– Kelevan (CAS-Nr. 4234-79-1);
-– Strobane (CAS-Nr. 8001-50-1);
-– Telodrin (CAS-Nr. 297-78-9).
+– Isodrin (CAS-Nr. 465-73-6),
+– Kelevan (CAS-Nr. 4234-79-1),
+– Strobane (CAS-Nr. 8001-50-1),
+– Telodrin (CAS-Nr. 297-78-9);
 
 b.
 
 DDT-ähnliche Verbindungen
-– Dichlordiphenyldichlorethylen (DDE);
-– Dichlordiphenyldichlorethan (DDD);
-– Methoxychlor (CAS-Nr. 72-43-5);
-– Perthane (CAS-Nr. 72-56-0);
-– Dicofol (CAS-Nr. 115-32-2).
+– Dichlordiphenyldichlorethylen (DDE),
+– Dichlordiphenyldichlorethan (DDD),
+– Methoxychlor (CAS-Nr. 72-43-5),
+– Perthane (CAS-Nr. 72-56-0),
+– Dicofol (CAS-Nr. 115-32-2);
 
 c.
 
@@ -1090,18 +1090,18 @@ Quintozen (CAS-Nr. 82-68-8).
 d.
 
 Polychlorierte Phenole und Derivate
-– Pentachlorphenol (PCP, CAS-Nr. 87-86-5) und seine Salze sowie Pentachlorphenoxyverbindungen;
-– Tetrachlorphenole (TeCP) und ihre Salze sowie Tetrachlorphenoxyverbindungen.
+– Pentachlorphenol (PCP, CAS-Nr. 87-86-5) und seine Salze sowie Pentachlorphenoxyverbindungen,
+– Tetrachlorphenole (TeCP) und ihre Salze sowie Tetrachlorphenoxyverbindungen;
 
 e.
 
 Halogenierte Biphenyle, Terphenyle und Naphthaline
 – halogenierte Biphenyle der Formel C12HnX10-n;
-X = Halogen, 0  n  9;
+X = Halogen, 0  n  9,
 – halogenierte Terphenyle der Formel C18HnX14–n;
-X = Halogen, 0  n  13;
+X = Halogen, 0  n  13,
 – halogenierte Naphthaline der Formel C10HnX8–n;
-X = Halogen, 0  n  7.
+X = Halogen, 0  n  7;
 
 f.
 
@@ -1115,21 +1115,21 @@ Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-Monomethyltetrachlordiphenylmethan (CAS-Nr. 76253-60-6);
-Monomethyldichlordiphenylmethan;
-Monomethyldibromdiphenylmethan (CAS-Nr. 99688-47-8).
+Monomethyltetrachlordiphenylmethan (CAS-Nr. 76253-60-6),
+Monomethyldichlordiphenylmethan,
+Monomethyldibromdiphenylmethan (CAS-Nr. 99688-47-8);
 
 g.
 
-Octabromdiphenylether mit der Summenformel C12H2Br8O.
+Octabromdiphenylether mit der Summenformel C12H2Br8O;
 
 h.
 
 Trichlorphenoxyfettsäuren und Derivate
 – 2,4,5-Trichlorphenoxyessigsäure (CAS-Nr. 93-76-5) und ihre Salze
-sowie 2,4,5-Trichlorphenoxyacetylverbindungen;
+sowie 2,4,5-Trichlorphenoxyacetylverbindungen,
 – 2-(2,4,5-Trichlorphenoxy)-propionsäure (CAS-Nr. 93-72-1) und ihre
-Salze sowie 2-(2,4,5-Trichlorphenoxy)-propionylverbindungen.
+Salze sowie 2-(2,4,5-Trichlorphenoxy)-propionylverbindungen;
 
 i.
 
@@ -1744,8 +1744,8 @@ b.
 
 die nach den Bestimmungen der Anhänge 2.3, 2.9, 2.10, 2.11 und 2.12 eingeführt werden dürfen.
 
-Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113) und Ziff. II Abs. 3 der
-V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6161).
+Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der
+V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2017 (AS 2012 6161).
 
 27
 
@@ -1841,7 +1841,7 @@ mehr als 1 kV, deren Gasräume dauernd überwacht oder gemäss IEC-Norm
 
 d.
 
-als Inertgas in Aluminium- und Magnesiumgiessereien;
+…
 
 e.
 
@@ -1893,19 +1893,17 @@ Meldepflicht für Schwefelhexafluorid
 1 Wer ein Gerät oder eine Anlage mit mehr als 1 kg Schwefelhexafluorid in Betrieb
 
 oder ausser Betrieb nimmt, muss dies dem BAFU melden.
-
+2 Die Meldung muss folgende Angaben enthalten:
 48
 
-Der Text dieser Norm kann bezogen werden beim Schweiz. Informationszentrum für
-technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Diese Normen können bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch) bezogen oder beim BAFU, Worblentalstr. 68, 3063
+Ittigen eingesehen werden.
 
 29
 
 814.81
 
 Schutz des ökologischen Gleichgewichts
-
-2 Die Meldung muss folgende Angaben enthalten:
 
 a.
 
@@ -2060,18 +2058,15 @@ auf Grund besonderer Konstruktionsverhältnisse nur asbesthaltige Ersatzteile ve
 
 nahmen vom Verbot nach Ziffer 2 Buchstabe b für Geräte und Einrichtungen, die
 asbesthaltige Bestandteile aufweisen, zulassen, wenn sie:
-
-31
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 vor dem 1. März 1990 in Betrieb waren; und
+31
 
+814.81
 b.
+
+Schutz des ökologischen Gleichgewichts
 
 Asbest nur in kleinen Mengen und nur in gebundener Form enthalten.
 
@@ -2129,17 +2124,17 @@ Einvernehmen mit dem BAG auf begründeten Antrag eine befristete Ausnahme. Es
 verlangt, dass der Abnehmerin die erforderlichen Angaben in einer gleichwertigen
 Form vermittelt werden.
 
-32
-
-Chemikalien-Risikoreduktions-Verordnung
-
 5
-
-814.81
 
 Gebrauchsanweisung
 
 Werden asbesthaltige Zubereitungen oder Gegenstände im Rahmen ihrer bestimmungsgemässen Verwendung so bearbeitet, dass dabei Feinstaub entstehen kann, so
+32
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
+
 darf die Herstellerin sie nur abgeben, wenn die Gebrauchsanweisung in mindestens
 zwei Amtssprachen enthält:
 a.
@@ -2387,15 +2382,14 @@ um auf die Verwendung des quecksilberhaltigen Hilfsstoffs zu verzichten.
 
 Quecksilberverbindungen und quecksilberhaltigen Zubereitungen bei der Herstellung von Acetaldehyd und Vinylchlorid.
 
+3
 36
+
+Übergangsbestimmungen
 
 Chemikalien-Risikoreduktions-Verordnung
 
-3
-
 814.81
-
-Übergangsbestimmungen
 
 1 Das Verbot nach Ziffer 1.1 Absatz 1 Buchstabe a gilt nicht für Quecksilber enthal-
 
@@ -2579,10 +2573,11 @@ durch die Herstellerin nicht in Verkehr gebracht werden.
 
 40
 
-…
+...
 
-Bereinigt gemäss Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II
-Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
+Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V
+vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft
+seit 1. Sept. 2015 (AS 2015 2367).
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -3762,11 +3757,11 @@ Krebserzeugend
 
 3.
 
-…
+...
 
-…
+...
 
-…
+...
 
 –
 
@@ -5076,9 +5071,7 @@ Besondere Kennzeichnung
 
 1 Farbabbeizer mit einem Massengehalt von 0,1 Prozent oder mehr Dichlormethan
 
-müssen mit folgender Aufschrift versehen sein: «Nur für die industrielle Verwendung und für gewerbliche Verwender, die über eine Zulassung in bestimmten
-EU-Mitgliedsstaaten verfügen. Überprüfen Sie, in welchem Mitgliedsstaat die
-Verwendung genehmigt ist».
+müssen mit folgender Aufschrift versehen sein: «Nur für die industrielle Verwendung und für gewerbliche Verwender, die über eine Zulassung in bestimmten EUMitgliedsstaaten verfügen. Überprüfen Sie, in welchem Mitgliedsstaat die Verwendung genehmigt ist».
 2 Für die Verwendung in der Schweiz bestimmte Farbabbeizer dürfen in Abwei-
 
 chung von Absatz 1 mit folgender Aufschrift versehen sein: «Nur für die industrielle
@@ -6443,7 +6436,7 @@ e.
 das Inverkehrbringen von Reifen und Laufflächen für die Runderneuerung,
 wenn sie Weichmacheröle enthalten, welche die Grenzwerte nach Buchstabe d überschreiten;
 
-ebis. das Inverkehrbringen von Gegenständen, die ganz oder teilweise aus Kunststoffen bestehen, die mehr als 1 mg eines polyzyklischen aromatischen Kohlenwasserstoffs nach Buchstabe d Nummer 2 je Kilogramm Kunststoff enthalten, wenn:
+ebis. das Inverkehrbringen von Gegenständen, die ganz oder teilweise aus Kunstoffen bestehen, die mehr als 1 mg eines polyzyklischen aromatischen Kohlenwasserstoffs nach Buchstabe d Nummer 2 je Kilogramm Kunststoff enthalten, wenn:
 1. die Gegenstände für die breite Öffentlichkeit bestimmt sind, und
 2. ein polyzyklischer aromatischer Kohlenwasserstoff enthaltender Bestandteil bei normaler oder vernünftigerweise vorhersehbarer Verwendung des Gegenstands unmittelbar, länger oder wiederholt für kurze
 Zeit mit der menschlichen Haut oder der Mundhöhle in Berührung
@@ -6567,8 +6560,10 @@ sein:
 3 Zubereitungen, deren Massengehalt an Methylendiphenyl-Diisocyanat 0,1 Prozent
 
 oder mehr beträgt, und die für die Abgabe an die breite Öffentlichkeit bestimmt sind,
-müssen mit folgender Aufschrift versehen sein: «Bei Personen, die bereits für Diisocyanate sensibilisiert sind, kann der Umgang mit diesem Produkt allergische Reaktionen auslösen. – Bei Asthma, ekzematösen Hauterkrankungen oder Hautproblemen Kontakt, einschließlich Hautkontakt, mit dem Produkt vermeiden. – Das
-Produkt nicht bei ungenügender Lüftung verwenden oder Schutzmaske mit entsprechendem Gasfilter (Typ A1 nach EN 14387) tragen.»
+müssen mit folgender Aufschrift versehen sein: «Bei Personen, die bereits für Diisocyanate sensibilisiert sind, kann der Umgang mit diesem Produkt allergische Reaktionen auslösen. – Bei Asthma, ekzematösen Hauterkrankungen oder Hautproblemen
+Kontakt, einschließlich Hautkontakt, mit dem Produkt vermeiden. – Das Produkt
+nicht bei ungenügender Lüftung verwenden oder Schutzmaske mit entsprechendem
+Gasfilter (Typ A1 nach EN 14387) tragen.»
 4 Die Information nach Absatz 1 und die Aufschriften nach den Absätzen 2–3 müs-
 
 sen in mindestens zwei Amtssprachen abgefasst, gut sichtbar, leserlich und unverwischbar sein.
@@ -7235,8 +7230,8 @@ Armee oder in Atomanlagen nach dem Stand der Technik der Brandverhütung ohne de
 Löschmittel nicht ausreichend gewährleistet ist; das BAFU kann in weiteren,
 vergleichbaren Fällen den Inhaberinnen von Einzelobjekten befristete Ausnahmen gewähren.
 
-Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113) und Ziff. II Abs. 2
-der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2367).
+Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113) und Ziff. II Abs. 2 der
+V vom 1. Juli 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2367).
 
 109
 
@@ -7877,9 +7872,9 @@ Verkehr gebracht werden, wenn sie mehr als 5 mg Quecksilber pro kg enthalten.
 
 147
 
-Fassung gemäss Ziff. I 5 der V vom 10. Dez. 2010 (AS 2011 113). Bereinigt gemäss
-Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V
-vom 1. Juli 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
+Fassung gemäss Ziff. I 5 der V vom 10. Dez. 2010 (AS 2011 113). Bereinigt gemäss Ziff.
+II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli
+2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
 148 Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003
 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
@@ -7898,7 +7893,7 @@ nicht in Verkehr gebracht werden, wenn sie mehr als 20 mg Cadmium pro kg enthalt
 
 Ausnahmen
 
-1…
+1 ...
 2 Das Verbot nach Ziffer 2 Absatz 2 gilt nicht für Gerätebatterien, die zur Verwen-
 
 dung bestimmt sind in:
@@ -8014,22 +8009,18 @@ Gebührenpflicht
 
 tion) müssen eine vorgezogene Entsorgungsgebühr (Gebühr) für die in Verkehr
 gebrachten Batterien (gebührenbelastete Batterien) entrichten:
-
+a.
 151
 
+Herstellerinnen von Batterien;
 SR 814.610
 
 121
 
 814.81
+b.
 
 Schutz des ökologischen Gleichgewichts
-
-a.
-
-Herstellerinnen von Batterien;
-
-b.
 
 Herstellerinnen von Fahrzeugen oder Geräten, die Batterien enthalten, wenn
 diese Batterien nicht bereits mit der Gebühr belastet sind.
@@ -8346,8 +8337,8 @@ S. 1; zuletzt geändert durch Verordnung (EU) Nr. 618/2012, ABl. L 179 vom 11.7.
 S. 3.
 154 Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur
 Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom
-30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353
-vom 31.12.2008, S. 1.
+30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom
+31.12.2008, S. 1.
 
 126
 
@@ -8573,7 +8564,8 @@ während des Recyclings Schwermetalle nicht bewusst zugegeben worden sind.
 
 2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
 
-nahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates
+nahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel
+11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates
 vom 20. Dezember 1994156 über Verpackungen und Verpackungsabfälle gestützten
 Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 

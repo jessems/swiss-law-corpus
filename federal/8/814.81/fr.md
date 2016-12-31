@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20161201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20161201-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er décembre 2016)
+du 18 mai 2005 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -1774,8 +1774,8 @@ b.
 dont l’importation est autorisée en vertu des dispositions des annexes 2.3,
 2.9, 2.10, 2.11 et 2.12.
 
-Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113) et le ch. II al. 3 de l’O
-du 7 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6161).
+Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113) et le ch. II al. 3 de
+l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2017 (RO 2012 6161).
 
 27
 
@@ -1874,7 +1874,7 @@ est constamment surveillé ou scellé selon la norme CEI 60694 édition
 
 d.
 
-comme gaz inerte dans les fonderies d’aluminium et de magnésium;
+…
 
 e.
 
