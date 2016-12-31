@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "648.11"
 title: "LOI concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/106907/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/106923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20265"
 format: "pdf"
 ---
 
-Adopté le 27.02.1963, entrée en vigueur le 01.07.1963 - Etat au 01.01.2012 (en vigueur)
+Adopté le 27.02.1963, entrée en vigueur le 01.07.1963 - Etat au 01.01.2017 (en vigueur)
 
 LOI
 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
@@ -170,7 +170,7 @@ ses coassociés en proportion de leur part aux actifs sociaux. Pour le calcul du
 avoir des parts égales, sauf preuve du contraire.
 Art. 6
 
-Bases de calcul 17
+Bases de calcul 17, 24
 a) en général
 
 1
@@ -193,6 +193,10 @@ doit porter à la fois sur l'immeuble, le mobilier de l'entreprise et les valeur
 5
 Si la valeur de l'immeuble ou du droit n'est pas déterminée, ou si le prix convenu paraît inférieur à la valeur réelle,
 l'autorité de taxation l'apprécie sur la base des données qu'elle peut réunir.
+5bis
+Lorsqu'un immeuble est vendu grevé d'une charge (usufruit, rente, droit d'habitation, etc.), l'estimation en est faite sans
+déduction de la valeur de cette charge, sauf si la constitution de celle-ci donne ou a donné lieu, directement ou
+indirectement, à perception d'un droit de mutation ou d'un impôt sur les successions et les donations.
 6
 Les dispositions qui précèdent s'appliquent, par analogie, en cas d'acquisition d'un immeuble ou d'une part d'immeuble
 aux enchères publiques.
@@ -709,7 +713,7 @@ La forme de l'inventaire est régie par les règles du code de droit privé judi
 9
 Un émolument est perçu auprès des héritiers pour couvrir les frais de l'inventaire.
 Art. 42
-Objet de l'inventaire{6}{7} 8
+Objet de l'inventaire6, 7, 8
 1
 L'inventaire comprend l'ensemble des biens du défunt et de son conjoint.
 2
@@ -740,7 +744,7 @@ leurs représentants légaux et l'exécuteur testamentaire ne s'acquittent pas d
 Le notaire qui est définitivement empêché d'établir l'inventaire doit communiquer à l'Administration cantonale des impôts
 les informations qu'il a obtenues dans le cadre de son mandat, sauf refus des héritiers.
 Art. 44
-Successions ouvertes hors du canton 6, 8
+Successions ouvertes hors du canton6, 8, 24
 1
 L'héritier ou le légataire d'une succession ouverte hors du canton, auquel sont attribués des immeubles situés dans le
 canton, ou des biens mobiliers dans les cas prévus à l'article 11, alinéa 1, lettre c doit produire à l'Administration cantonale
@@ -749,9 +753,8 @@ des impôts les titres et pièces justificatives de sa qualité.
 Les biens sont inventoriés conformément aux dispositions de la présente loi.
 3
 Si les biens de la succession, imposables dans le canton, sont exclusivement des immeubles, l'héritier ou le légataire a la
-faculté, au lieu d'avoir recours à la procédure des alinéas 1 et 2, de demander à un notaire du district de situation des
-immeubles d'en requérir directement le transfert au registre foncier. Dans ce cas, le notaire désigne le transfert à l'autorité
-fiscale.
+faculté, au lieu d'avoir recours à la procédure des alinéas 1 et 2, de demander à un notaire vaudois d'en requérir directement
+le transfert au registre foncier. Dans ce cas, le notaire désigne le transfert à l'autorité fiscale.
 
 648.11
 
@@ -772,6 +775,12 @@ Clôture de l'inventaire 2, 5, 6, 8, 11
 1
 La justice de paix avise sous pli recommandé les héritiers et l'Administration cantonale des impôts de la clôture de
 l'inventaire et joint à son avis un résumé récapitulatif de l'inventaire.
+2
+…
+3
+…
+4
+…
 Art. 47 2, 6, 8 …
 Art. 48
 Transfert de valeurs mobilières 11
@@ -9132,7 +9141,7 @@ au-dessus
 25,000
 
 en vigueur
-Etat au 01.01.2012
+Etat au 01.01.2017
 
 Tableau des modifications ( LMSD )
 
@@ -10694,9 +10703,9 @@ bloc le 17.12.2008
 
 ev le 01.07.2009
 
-(RA/FAO 27.02.2009)
-Actes liés
-
+EMPL :
+Législature 2007-2012,
+TOME 7 Conseil d'Etat 4
 Art.
 3
 
@@ -10704,6 +10713,9 @@ Alinéa(s)
 1i
 
 648.11-20
+
+(RA/FAO 27.02.2009)
+Actes liés
 
 En vigueur le
 
@@ -10728,16 +10740,16 @@ Art.
 Alinéa(s)
 1 f,fbis,i
 
-3
-
-1 fter
-
 En vigueur le
 
 Etat
 Modification
 
 historique
+
+3
+
+1 fter
 
 Introduction
 
@@ -10747,20 +10759,20 @@ historique
 
 2
 
+Modification
+
+historique
+
+Modification
+
+historique
+
 64
 
 648.11-21
 
 modif. en
 bloc le 16.12.2009
-
-Modification
-
-historique
-
-Modification
-
-historique
 
 (RA/FAO 16.12.2009)
 
@@ -10851,10 +10863,43 @@ Art.
 Alinéa(s)
 1 bbis
 
+648.11-24
+
+En vigueur le
+
+modif. en
+bloc le 14.12.2016
+
+Etat
+Introduction
+
+(RA/FAO 23.12.2016)
+
+historique
+
+ev le 01.01.2017
+
+(RA/FAO 14.03.2017)
+Actes liés
+
+Art.
+6
+
+Alinéa(s)
+5bis
+
+44
+
+3
+
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
+Modification
 
 historique
 
