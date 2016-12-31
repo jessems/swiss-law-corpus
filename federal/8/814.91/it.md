@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)"
 short: "LIG"
 lang: "it"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20140601-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ingegneria genetica nel settore non umano
 814.91
 
 (Legge sull’ingegneria genetica, LIG)
-del 21 marzo 2003 (Stato 1° giugno 2014)
+del 21 marzo 2003 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 74 capoverso 1, 118 capoverso 2 lettera a e 120 capoverso 2
@@ -66,6 +66,10 @@ e.
 
 impedire inganni in relazione ai prodotti;
 
+f.
+
+promuovere l’informazione del pubblico;
+
 RU 2003 4803
 1
 RS 101
@@ -84,19 +88,13 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 201
 1
 
 814.91
-
-Protezione dell'equilibrio ecologico
-
-f.
-
-promuovere l’informazione del pubblico;
-
 g.
-
-tenere conto dell’importanza che la ricerca scientifica nel settore dell’ingegneria genetica riveste per l’uomo, la fauna e l’ambiente.
 
 Art. 2
 
+Protezione dell'equilibrio ecologico
+
+tenere conto dell’importanza che la ricerca scientifica nel settore dell’ingegneria genetica riveste per l’uomo, la fauna e l’ambiente.
 Principio di prevenzione e di causalità
 
 1 A scopo di prevenzione, i pericoli e pregiudizi legati agli organismi geneticamente
@@ -151,7 +149,7 @@ veicoli, i battelli e gli aeromobili.
 
 2
 
-Ingegneria genetica. L
+L sull’ingegneria genetica
 
 814.91
 
@@ -159,8 +157,8 @@ Capitolo 2: Utilizzazione di organismi geneticamente modificati
 Sezione 1: Principi generali
 Art. 6
 
-Protezione dell’uomo, della fauna, dell’ambiente
-e della diversità biologica
+Protezione dell’uomo, della fauna, dell’ambiente e della diversità
+biologica
 
 1 Gli organismi geneticamente modificati possono essere utilizzati soltanto in modo
 
@@ -307,7 +305,7 @@ chiusi.
 
 4
 
-Ingegneria genetica. L
+L sull’ingegneria genetica
 
 Art. 11
 
@@ -452,7 +450,7 @@ particolari.
 Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
 
-Ingegneria genetica. L
+L sull’ingegneria genetica
 
 814.91
 
@@ -587,7 +585,7 @@ federale per l’emanazione di prescrizioni e alle autorità per l’esecuzione.
 sentita in merito alle domande d’autorizzazione. Può emanare raccomandazioni
 8
 
-Ingegneria genetica. L
+L sull’ingegneria genetica
 
 814.91
 
@@ -601,8 +599,8 @@ pano di questioni legate alla biotecnologia.
 federale sulla propria attività.
 Art. 23
 
-Commissione federale d’etica per la biotecnologia nel settore
-non umano
+Commissione federale d’etica per la biotecnologia nel settore non
+umano
 
 1 Il Consiglio federale istituisce una Commissione federale d’etica per la biotecnolo-
 
@@ -674,12 +672,12 @@ dell’impatto tecnologico.
 2 Essa promuove le conoscenze della popolazione e il dibattito pubblico sull’im-
 
 piego nonché sulle opportunità e i rischi della biotecnologia.
-3 Può promuovere la formazione e il perfezionamento professionale delle persone
+3 Può promuovere la formazione e la formazione continua delle persone incaricate
 
-incaricate dell’adempimento dei compiti previsti nella presente legge.
+dell’adempimento dei compiti previsti nella presente legge.12
 
 Capitolo 4: Rimedi giuridici
-Art. 2712
+Art. 2713
 
 Procedura di ricorso
 
@@ -699,25 +697,30 @@ Art. 29
 
 Ricorso delle autorità
 
-1 L’Ufficio federale dell’ambiente13 può impugnare con i rimedi giuridici del diritto
+1 L’Ufficio federale dell’ambiente14 può impugnare con i rimedi giuridici del diritto
 
 cantonale e del diritto federale le decisioni delle autorità cantonali prese in applicazione della presente legge e delle sue disposizioni d’esecuzione.
-2 Lo stesso diritto spetta anche ai Cantoni per controversie riguardanti gli effetti
 
-provenienti da Cantoni vicini.
 12
 13
+14
 
 10
 
+Nuovo testo giusta il n. 33 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
+vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 Nuovo testo giusta il n. 93 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
 
-Ingegneria genetica. L
+L sull’ingegneria genetica
 
 814.91
+
+2 Lo stesso diritto spetta anche ai Cantoni per controversie riguardanti gli effetti
+
+provenienti da Cantoni vicini.
 
 Capitolo 5: Responsabilità civile
 Art. 30
@@ -734,8 +737,8 @@ messa in commercio autorizzata di organismi geneticamente modificati, incombe
 esclusivamente alla persona soggetta all’obbligo di autorizzazione se gli organismi:
 a.
 
-sono contenuti in mezzi di produzione14 dell’agricoltura o della economia
-forestale15; o
+sono contenuti in mezzi di produzione15 dell’agricoltura o della economia
+forestale16; o
 
 b.
 
@@ -767,12 +770,23 @@ c.
 del momento in cui sono stati messi in commercio.
 
 6 Un prodotto ottenuto con organismi geneticamente modificati non è da ritenersi
+
 difettoso per il solo fatto che successivamente sia stato messo in commercio un
 prodotto migliorato.
 7 Il danno deve essersi verificato a causa:
-
-14
 15
+16
+
+Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
+
+11
+
+814.91
+
+Protezione dell'equilibrio ecologico
 
 a.
 
@@ -785,21 +799,11 @@ della moltiplicazione o modificazione degli organismi; o
 c.
 
 della trasmissione del materiale genetico modificato degli organismi.
-Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3233; FF 2009 4721).
-
-11
-
-814.91
-
-Protezione dell'equilibrio ecologico
 
 8 È liberato dalla responsabilità civile colui che prova che il danno è stato causato da
 
 forza maggiore o da colpa grave del danneggiato o di terzi.
-9 Sono applicabili gli articoli 42–47e 49–53 del Codice delle obbligazioni16.
+9 Sono applicabili gli articoli 42–47e 49–53 del Codice delle obbligazioni17.
 10 La Confederazione, i Cantoni e i Comuni rispondono anch’essi secondo i capoversi 1–9.
 
 Art. 31
@@ -848,25 +852,27 @@ danno.
 ragionevolmente pretendere che la persona a cui le incombe la fornisca, il giudice
 può accontentarsi di un alto grado di verosimiglianza. Il giudice può inoltre ordinare
 d’ufficio l’accertamento dei fatti.
+
+17
+
+12
+
+RS 220
+
+L sull’ingegneria genetica
+
 Art. 34
+
+814.91
 
 Garanzia
 
 Allo scopo di proteggere il danneggiato, il Consiglio federale può:
 a.
 
-16
-
-12
-
 prescrivere che le persone soggette all’obbligo d’autorizzazione o di notifica
 forniscano garanzie, sotto forma di assicurazione o in altro modo, per coprire
 la loro responsabilità civile;
-RS 220
-
-Ingegneria genetica. L
-
-814.91
 
 b.
 
@@ -881,7 +887,7 @@ d.
 
 prevedere che la garanzia sia sospesa o cessi soltanto 60 giorni dopo il ricevimento della notifica.
 
-Capitolo 6: Disposizioni penali17
+Capitolo 6: Disposizioni penali
 Art. 35
 1 Chiunque intenzionalmente:
 
@@ -931,24 +937,13 @@ j.
 
 viola prescrizioni particolari concernenti l’utilizzazione di organismi geneticamente modificati (art. 19),
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.18
-
-17
-
-18
-
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459; FF 19991669).
-Nuovo testo della comminatoria giusta il n. I della LF del 19 mar. 2010, in vigore dal
-1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-
 13
 
 814.91
 
 Protezione dell'equilibrio ecologico
 
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.18
 2 …19
 3 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 ali-
 
@@ -983,21 +978,15 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200422
-All. n. 4, art. 54 cpv. 2 II° per.: 1° agosto 200523
-All. n. 3, art. 7a, 7c e 29 n. 1 lett. abis e aquater: 2 maggio 200624
-All. n. 3, rimanenti modifiche: ulteriormente
-
+18
 19
 20
 21
 
-22
-23
-24
-
 14
 
+Nuovo testo della comminatoria giusta il n. I della LF del 19 mar. 2010, in vigore dal
+1° ago. 2010 (RU 2010 3233; FF 2009 4721).
 Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° ago. 2010 (RU 2010 3233;
 FF 2009 4721).
 Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
@@ -1005,13 +994,30 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 201
 Introdotto dal n. I della LF del 19 mar. 2010 (RU 2010 3233; FF 2009 4721). Nuovo testo
 giusta il n. 7 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° nov. 2013 (RU 2013 3463;
 FF 2012 1757).
+
+L sull’ingegneria genetica
+
+814.91
+
+Data dell’entrata in vigore: 1° gennaio 200422
+All. n. 4, art. 54 cpv. 2 II° per.: 1° agosto 200523
+All. n. 3, art. 7a, 7c e 29 n. 1 lett. abis e aquater: 2 maggio 200624
+All. n. 3, rimanenti modifiche: ulteriormente
+
+22
+23
+24
+
 DCF del 19 nov. 2003.
 RU 2005 2601 2293
 RU 2006 1425
 
-Ingegneria genetica. L
+15
 
 814.91
+
+Protezione dell'equilibrio ecologico
+
 Allegato
 (art. 36)
 
@@ -1021,12 +1027,6 @@ Le seguenti leggi sono modificate come segue:
 
 25
 
-Le mod. possono essere consultate alla RU 2003 4803.
-
-15
-
-814.91
-
 16
 
-Protezione dell'equilibrio ecologico
+Le mod. possono essere consultate alla RU 2003 4803.

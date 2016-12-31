@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Loi fédérale du 21 mars 2003 sur l'application du génie génétique au domaine non humain (Loi sur le génie génétique, LGG)"
 short: "LGG"
 lang: "fr"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20140601-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ au domaine non humain
 814.91
 
 (Loi sur le génie génétique, LGG)
-du 21 mars 2003 (Etat le 1er juin 2014)
+du 21 mars 2003 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 74, al. 1, 118, al. 2, let. a, et 120, al. 2, de la Constitution1,
@@ -72,6 +72,10 @@ e.
 
 à empêcher la fraude sur les produits;
 
+f.
+
+à encourager l’information du public;
+
 RO 2003 4803
 1
 RS 101
@@ -90,14 +94,9 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 1
 
 814.91
+g.
 
 Protection de l’équilibre écologique
-
-f.
-
-à encourager l’information du public;
-
-g.
 
 à tenir compte de l’importance de la recherche scientifique dans le domaine
 du génie génétique pour l’être humain, les animaux et l’environnement.
@@ -155,7 +154,7 @@ pour examen ainsi que l’importation; n’est pas considérée comme une mise e
 
 2
 
-Génie génétique. LF
+L sur le génie génétique
 
 814.91
 
@@ -311,11 +310,11 @@ vétérinaire.
 
 4
 
-814.91
-
-Génie génétique. LF
+L sur le génie génétique
 
 Art. 10
+
+814.91
 
 Activités en milieu confiné
 
@@ -449,7 +448,7 @@ Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis l
 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette modification
 dans tout le présent texte.
 
-Génie génétique. LF
+L sur le génie génétique
 
 Art. 16
 
@@ -592,7 +591,7 @@ quement modifiés en vertu d’une autre loi fédérale ou d’une convention in
 Les autorités fédérales prennent leurs décisions avec l’accord des autres services
 8
 
-Génie génétique. LF
+L sur le génie génétique
 
 814.91
 
@@ -623,8 +622,8 @@ questions relevant de la biotechnologie.
 port au Conseil fédéral sur ses activités.
 Art. 23
 
-Commission fédérale d’éthique pour la biotechnologie
-dans le domaine non humain
+Commission fédérale d’éthique pour la biotechnologie dans le
+domaine non humain
 
 1 Le Conseil fédéral nomme une Commission fédérale d’éthique pour la biotechno-
 
@@ -695,30 +694,32 @@ Encouragement de la recherche, du débat public et de la formation
 
 public sur le recours à la biotechnologie, ainsi que sur les chances et les risques qui y
 sont liés.
-3 Elle peut encourager la formation et le perfectionnement professionnels des per-
+3 Elle peut encourager la formation et la formation continue des personnes chargées
 
-sonnes chargées d’assumer des tâches relevant de la présente loi.
+d’assumer des tâches relevant de la présente loi.12
 
 Chapitre 4
 
 Voies de droit
 
-Art. 2712
+Art. 2713
 
 Procédure de recours
 
-1 La procédure de recours est régie par les dispositions générales de la procédure
-
+La procédure de recours est régie par les dispositions générales de la procédure
 fédérale.
 
 12
+13
 
 10
 
+Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 20 juin 2014 sur la formation
+continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
 Nouvelle teneur selon le ch. 93 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
-Génie génétique. LF
+L sur le génie génétique
 
 Art. 28
 
@@ -737,7 +738,7 @@ Art. 29
 
 Droit de recours des autorités
 
-1 L’Office fédéral de l’environnement13 est habilité à user des moyens de recours
+1 L’Office fédéral de l’environnement14 est habilité à user des moyens de recours
 
 prévus par le droit cantonal et le droit fédéral contre les décisions prises par les
 autorités cantonales en application de la présente loi et de ses actes d’exécution.
@@ -764,8 +765,8 @@ exploitants agricoles ou forestiers ou aux consommateurs des produits de ces
 exploitants un dommage dû à la modification du matériel génétique de ces organismes, le titulaire de l’autorisation est seul à répondre du dommage si ces organismes:
 a.
 
-sont contenus dans des moyens de production14 de l’agriculture ou de
-l’économie forestière15;
+sont contenus dans des moyens de production15 de l’agriculture ou de
+l’économie forestière16;
 
 b.
 
@@ -776,13 +777,13 @@ sont issus de ces moyens de production.
 organismes de manière inadéquate ou ayant contribué de toute autre manière à la
 réalisation ou à l’aggravation du dommage est réservée.
 
-13
 14
-
 15
 
+16
+
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette modification
 dans tout le présent texte.
@@ -837,7 +838,7 @@ au transfert du matériel génétique modifié de ces organismes.
 8 Celui qui apporte la preuve que le dommage est dû à la force majeure ou à une
 
 faute grave du lésé ou d’un tiers est déchargé de sa responsabilité.
-9 Les art. 42 à 47 et 49 à 53 du code des obligations16 sont applicables.
+9 Les art. 42 à 47 et 49 à 53 du code des obligations17 sont applicables.
 10 La Confédération, les cantons et les communes sont également responsables aux
 termes des al. 1 à 9.
 
@@ -862,13 +863,13 @@ Prescription
 
 jour où le lésé a eu connaissance du dommage et de l’identité de la personne légalement responsable, mais au plus par 30 ans à compter du jour où:
 
-16
+17
 
 12
 
 RS 220
 
-Génie génétique. LF
+L sur le génie génétique
 
 814.91
 
@@ -920,14 +921,12 @@ réception de la notification.
 
 Chapitre 6
 
-Dispositions pénales17
+Dispositions pénales
 
 Art. 35
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-niaire celui qui, intentionnellement: 18
-
-17
+niaire celui qui, intentionnellement:18
 
 18
 
@@ -940,9 +939,9 @@ b.
 utilise des organismes génétiquement modifiés sans prendre toutes les mesures de confinement nécessaires ou exerce une activité en milieu confiné sans
 l’avoir notifiée ou sans être titulaire d’une autorisation (art. 10);
 
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+c.
+
+sans autorisation, dissémine à titre expérimental des organismes génétiquement modifiés dans l’environnement ou met de tels organismes en circulation (art. 11, al. 1, et 12, al. 1);
 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
 
@@ -951,10 +950,6 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 814.91
 
 Protection de l’équilibre écologique
-
-c.
-
-sans autorisation, dissémine à titre expérimental des organismes génétiquement modifiés dans l’environnement ou met de tels organismes en circulation (art. 11, al. 1, et 12, al. 1);
 
 d.
 
@@ -1013,9 +1008,14 @@ aux antibiotiques
 L’utilisation, dans le cadre de disséminations expérimentales, de gènes qui induisent
 une résistance aux antibiotiques utilisés en médecine humaine ou vétérinaire est
 autorisée jusqu’au 31 décembre 2008.
+Art. 37a21
 
-19
+Délai de transition pour la mise en circulation d’organismes
+génétiquement modifiés
+
+Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2017 pour la mise en circulation, à des fins agricoles, horticoles ou fores19
 20
+21
 
 14
 
@@ -1023,19 +1023,17 @@ Abrogé par le ch. I de la LF du 19 mars 2010, avec effet au 1er août 2010 (RO 
 FF 2009 4887).
 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
+Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle
+teneur selon le ch. 7 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le
+1er nov. 2013 (RO 2013 3463; FF 2012 1857).
 
-Génie génétique. LF
-
-Art. 37a21
+L sur le génie génétique
 
 814.91
 
-Délai de transition pour la mise en circulation d’organismes
-génétiquement modifiés
-
-Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2017 pour la mise en circulation, à des fins agricoles, horticoles ou forestières,
-de plantes et de parties de plantes génétiquement modifiées, de semences et d’autre
-matériel végétal de multiplication génétiquement modifiés ou d’animaux génétiquement modifiés. D’ici à cette date, le Conseil fédéral édicte les dispositions
+tières, de plantes et de parties de plantes génétiquement modifiées, de semences et
+d’autre matériel végétal de multiplication génétiquement modifiés ou d’animaux
+génétiquement modifiés. D’ici à cette date, le Conseil fédéral édicte les dispositions
 d’exécution nécessaires.
 Art. 38
 
@@ -1047,17 +1045,12 @@ Référendum et entrée en vigueur
 Date de l’entrée en vigueur: 1er janvier 200422
 Annexe ch. 4, art. 54 al. 2, 2e phrase: 1er août 200523
 Annexe ch. 3, art. 7a, 7c et 29, ch. 1, let. abis et aquater: 2 mai 200624
-les autres art.: ultérieurement
-
-21
+Les autres art.: ultérieurement
 
 22
 23
 24
 
-Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle
-teneur selon le ch. 7 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le
-1er nov. 2013 (RO 2013 3463; FF 2012 1857).
 ACF du 19 nov. 2003
 RO 2005 2601 2293
 RO 2006 1425
