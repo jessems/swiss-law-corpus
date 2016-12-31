@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51988/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51997/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 350.500
 
 Lescha davart l'execuziun giudiziala en il chantun
-Grischun (lescha davart l'execuziun giudiziala; LExeG)
-dals 27-08-2009 (versiun dals 01-01-2016)
+Grischun (lescha davart l'execuziun giudiziala, LExeG)
+dals 27-08-2009 (versiun dals 01-01-2017)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -100,12 +100,7 @@ La regenza designescha ils uffizis ch'èn cumpetents per exequir la lavur d'util
 publica, ils chastis che priveschan da la libertad e las mesiras, uschenavant ch'il
 cudesch penal, ch'il dretg penal per giuvenils 3) u che auters relaschs na disponan
 nagut auter.
-Art. 5
-Chastis pecuniars e multas
-1
-Chastis pecuniars e multas crodan – cun resalva d'intents spezials – a la cassa da las
-autoritads giudizialas u da las instanzas administrativas ch'èn stadas cumpetentas en
-l'emprima instanza. Quellas han er da procurar per l'incassament.
+
 1)
 2)
 3)
@@ -117,8 +112,14 @@ CS 311.0
 CS 311.1
 
 350.500
+Art. 5
+Chastis pecuniars e multas
+1
+Chastis pecuniars e multas crodan – cun resalva d'intents spezials – a la cassa da las
+autoritads giudizialas u da las instanzas administrativas ch'èn stadas cumpetentas en
+l'emprima instanza. Las instanzas administrativas han da procurar per l'incassament
+dals chastis pecuniars e da las multas ch'ellas han pronunzià. *
 2
-
 Sch'il chasti pecuniar u sche la multa è vegnida remplazzada dal chasti subsidiar
 che privescha da la libertad u da la lavur d'utilitad publica, tutga il chasti pecuniar u
 la multa – en cas ch'el u ch'ella vegn pajà posteriuramain – a l'uffizi per l'execuziun
@@ -163,20 +164,21 @@ paja las acquisiziuns persunalas – cunzunt products da tubac, products da
 giudiment, artitgels da tualetta ed abunaments da gasettas –, ils custs dals
 congedis sco er las taxas per duvrar apparats da radio, da televisiun e da
 telefon;
-b)
-sto sa participar adequatamain als custs da la mesa-praschunia, da la lavur en
-l'externat sco er da l'alloschi e da la lavur en l'externat;
-c)
-surpiglia ils custs da las contribuziuns per assicuranzas socialas e per
-assicuranzas da malsauns sco er las franschisas e las resalvas persunalas;
-d)
-surpiglia ils custs per mesiras spezialas da la furmaziun supplementara e per il
-repatriament, uschenavant che quai è pussaivel e raschunaivel per ella;
+
 3
 
 350.500
+b)
+c)
+d)
 e)
 
+sto sa participar adequatamain als custs da la mesa-praschunia, da la lavur en
+l'externat sco er da l'alloschi e da la lavur en l'externat;
+surpiglia ils custs da las contribuziuns per assicuranzas socialas e per
+assicuranzas da malsauns sco er las franschisas e las resalvas persunalas;
+surpiglia ils custs per mesiras spezialas da la furmaziun supplementara e per il
+repatriament, uschenavant che quai è pussaivel e raschunaivel per ella;
 surpiglia ils custs da tractaments ambulants ch'èn vegnids ordinads
 giudizialmain u uffizialmain, nun che quests custs vegnian surpigliads da
 terzas persunas u da la vischnanca, en la quala la persuna pertutgada aveva ses
@@ -229,7 +231,7 @@ Instituziuns da l'execuziun da chastis e da mesiras
 Il chantun maina las instituziuns ch'èn necessarias per exequir ils chastis che
 priveschan da la libertad e las mesiras. Il cussegl grond procura en atgna cumpetenza
 per la construcziun e per il mantegniment da questas instituziuns tenor las
-prescripziuns dal cudesch penal3) e da las cunvegnas interchantunalas.
+prescripziuns dal cudesch penal2) e da las cunvegnas interchantunalas.
 2
 La regenza fa las cunvegnas necessarias cun auters chantuns en il rom da la
 planisaziun interchantunala d'instituziuns per il cundiever da las atgnas instituziuns e
@@ -271,7 +273,7 @@ Lur dretgs constituziunals e legals dastgan vegnir restrenschids mo uschenavant,
 che la privaziun da la libertad e che la vita cuminaivla en l'instituziun d'execuziun
 pretendan quai.
 
-3)
+2)
 
 CS 311.0
 
@@ -943,6 +945,7 @@ Conclus
 07-12-2011
 18-11-2014
 18-11-2014
+02-02-2016
 
 18
 
@@ -961,6 +964,7 @@ Entrada en vigur
 01-01-2013
 01-01-2016
 01-01-2016
+01-01-2017
 
 Element
 relasch
@@ -977,6 +981,7 @@ Art. 13 al. 1, i)
 Art. 17 al. 4
 Art. 7 al. 1
 Art. 7 al. 2
+Art. 5 al. 1
 
 Modificaziun
 emprima versiun
@@ -993,6 +998,7 @@ midada
 midada
 midada
 aboliziun
+midada
 
 Publicaziun en la CUL
 2010, 2403
@@ -1005,12 +1011,14 @@ Publicaziun en la CUL
 2010, 2403
 2014-031
 2014-031
+2016-001
 
 350.500
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 5 al. 1
 Art. 5 al. 3
 Art. 5 al. 4
 Art. 7
@@ -1027,6 +1035,7 @@ Art. 20 al. 2
 
 Conclus
 27-08-2009
+02-02-2016
 16-06-2010
 16-06-2010
 16-06-2010
@@ -1043,6 +1052,7 @@ Conclus
 
 Entrada en vigur
 01-01-2010
+01-01-2017
 01-01-2011
 01-01-2011
 01-01-2011
@@ -1060,6 +1070,7 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada
 integraziun
 revisiun totala
 midada
@@ -1074,6 +1085,7 @@ revisiun totala
 midada
 
 Publicaziun en la CUL
+2016-001
 2010, 2403
 2010, 2403
 2010, 2403
