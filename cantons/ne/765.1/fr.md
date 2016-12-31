@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "765.1"
 title: "Loi sur les transports publics"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/58977/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/225874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11166"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les transports publics (LTP)
 
 Etat au
-er
-1 janvier 2016
+1er janvier 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 14 août 1996,
@@ -72,9 +71,7 @@ cantonale par le droit fédéral, est régi par la présente loi.
 
 Il ne donne pas lieu à participation financière, sous réserve de celle qui est
 octroyée en vertu d'autres dispositions légales.
-o
-
-FO 1996 N 75
+FO 1996 No 75
 
 1
 
@@ -261,9 +258,7 @@ intéressant la région.
 
 CHAPITRE 3
 Offres et commande des prestations
-5)
-
-Trafic régional
+Trafic régional5)
 
 Art. 16 L'offre des prestations du trafic régional et la procédure de
 commande, ainsi que la procédure d'établissement de l'horaire, sont régies par
@@ -286,19 +281,12 @@ Les prestations sont commandées par l'Etat.
 
 4
 
-er
-
-Teneur selon L du 4 décembre 2001 (FO 2001 N° 94) avec effet au 1 mars 2002
-er
-Teneur selon L du 4 décembre 2001 (FO 2001 N° 94) avec effet au 1 mars 2002
-er
-Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+Teneur selon L du 4 décembre 2001 (FO 2001 N° 94) avec effet au 1 er mars 2002
+Teneur selon L du 4 décembre 2001 (FO 2001 N° 94) avec effet au 1 er mars 2002
+Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 
 765.1
 Prestations
@@ -378,15 +366,9 @@ transport.
 8)
 9)
 
-er
-
-Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-er
-er
-Teneur selon L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-er
-er
-Introduit par L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+Introduit par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Teneur selon L du 1er décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016
+Introduit par L du 1er décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016
 
 5
 
@@ -458,9 +440,7 @@ présente loi.
 
 Introduit par L du 22 novembre 2000 (FO 2000 N° 92) et modifié par L du 2 décembre 2008
 (FO 2008 N° 56)
-11)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+11) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 
 6
 
@@ -486,8 +466,8 @@ suit:
 
 La part communale est répartie entre toutes les communes comme
 
-a) 25% en fonction de la population;
-b) 75% en fonction de la qualité de leur desserte.
+a) 40% en fonction de la population;
+b) 60% en fonction de la qualité de leur desserte.
 2
 
 La qualité de la desserte est notée en fonction des critères objectifs suivants:
@@ -538,25 +518,14 @@ frontalière française.
 
 12)
 
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005, L du
-er
-6 novembre 2007 (FO 2007 N° 86) et L du 1 décembre 2015 (FO 2015 N° 50) avec effet au
-er
-1 janvier 2016
-13)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-14)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-15)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-16)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005, L du
+6 novembre 2007 (FO 2007 N° 86) et L du 1 er décembre 2015 (FO 2015 N° 50) avec effet au
+1er janvier 2016
+13) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005 et L du 6
+décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+14) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+15) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+16) Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
 
 7
 
@@ -590,7 +559,7 @@ non couverts de cette ligne. Il pourra, s'il le juge nécessaire, exiger au
 préalable l'établissement d'une étude d'opportunité.
 2
 
-L'indemnité est accordée pour une période d'essai de trois ans au plus.
+L'indemnité est accordée pour une période d'essai de cinq ans au plus.
 
 3
 
@@ -623,6 +592,20 @@ des indemnités ou des aides financières à des entreprises, à condition que l
 prestations offertes revêtent, sur le plan touristique, une grande importance
 pour une région.
 
+17)
+
+Teneur selon L du 26 mars 2001 (FO 2001 N° 26), du 31 août 2004 (FO 2004 N° 70) avec
+effet au 1er janvier 2005 et L du 2 décembre 2008 (FO 2008 N° 56)
+18) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005, L du 1er
+décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016 et L du 6 décembre 2016 (FO
+2016 N° 51) avec effet au 1er janvier 2017
+19) Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005, L du 1er
+décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016 et L du 6 décembre 2016 (FO
+2016 N° 51) avec effet au 1er janvier 2017
+
+8
+
+765.1
 Projets de tiers,
 information au
 public
@@ -630,28 +613,6 @@ public
 Art. 41 1Dans le domaine des transports publics et de leur coordination, l'Etat
 peut apporter son soutien à des projets de tiers, en particulier à ceux d'une
 commune ou d'un ensemble de communes.
-
-17)
-
-Teneur selon L du 26 mars 2001 (FO 2001 N° 26), du 31 août 2004 (FO 2004 N° 70) avec
-er
-effet au 1 janvier 2005 et L du 2 décembre 2008 (FO 2008 N° 56)
-18)
-er
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 1
-er
-décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-19)
-er
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 1
-er
-décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-
-8
-
-765.1
 2
 
 A titre exceptionnel, il peut mener ou soutenir des campagnes d'information
@@ -692,16 +653,39 @@ du 27 juin 197922).
 
 CHAPITRE 7
 Dispositions transitoires et finales
-Art. 45 à 4823)
+Disposition
+transitoire et
+temporaire
+
+Art. 4523) Pour l'année 2017, la part communale est répartie entre toutes les
+communes comme suit (art. 30, al. 1, let. a et b): 30% en fonction de la
+population et 70% en fonction de la qualité de la desserte.
+Art. 46 à 4824)
+
 Abrogation
 
 Art. 49 1La loi concernant la participation financière de l'Etat et des
 communes à la couverture des déficits des entreprises de transports, du 11
-février 199224), est abrogée dès le 1er janvier 1997.
+février 199225), est abrogée dès le 1er janvier 1997.
 2
 
 Le décret concernant l'introduction d'une communauté tarifaire dans le canton,
-du 27 juin 199025), est abrogé.
+du 27 juin 199026), est abrogé.
+
+20)
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 er janvier 2005
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+22) RSN 152.130
+23) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+24) Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+25) RLN XVI 426
+26) RLN XV 226
+21)
+
+9
+
+765.1
 Promulgation
 
 Art. 50
@@ -720,23 +704,8 @@ Elle entre en vigueur le 1er janvier 1997.
 
 Loi promulguée par le Conseil d'Etat, le 27 novembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
-20)
 
-er
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-22)
-RSN 152.130
-23)
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-24)
-RLN XVI 426
-25)
-RLN XV 226
-21)
-
-9
+10
 
 765.1
 TABLE DES MATIERES
@@ -754,6 +723,7 @@ Plan directeur .................................................................
 Réseau cantonal ............................................................................
 Coordination ..................................................................................
 
+Article
 1
 2
 3
@@ -810,10 +780,6 @@ Contributions d'investissement:
 Publicité .........................................................................................
 
 10
-
-Article
-
-10
 11
 12
 13
@@ -832,6 +798,8 @@ Article
 26
 27
 27a
+
+11
 
 765.1
 CHAPITRE 5
@@ -856,6 +824,8 @@ Liaisons internationales .......................................................
 Trafic d'excursion ...........................................................................
 Projets de tiers, information au public ............................................
 Participation des communes ..........................................................
+
+12
 
 28
 29
@@ -884,12 +854,12 @@ Recours ........................................................................
 
 CHAPITRE 7
 Dispositions transitoires et finales
+Disposition transitoire et temporaire ................................................
 Abrogés ..........................................................................................
 Abrogation .....................................................................................
 Promulgation ..................................................................................
 
-45-48
+45
+46-48
 49
 50
-
-11
