@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.112"
 title: "Ausführungsbestimmungen über Kosten für Polizeidienste"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/67611/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/67613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13178"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 510.112
 Ausführungsbestimmungen
 über Kosten für Polizeidienste
-vom 11. Januar 2005 (Stand 1. April 2014)
+vom 11. Januar 2005 (Stand 1. Januar 2017)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung des Allgemeinen Gebührengesetzes vom 21. April 2005 1)
-und von Artikel 16 Absatz 3 Buchstabe a der Gebührenordnung für die
-Rechtspflege vom 28. September 19732),
+und von Artikel 16 Absatz 3 der Gebührenordnung für die Rechtspflege
+vom 28. September 19732),
 gestützt auf Artikel 53 Absatz 3 des Polizeigesetzes vom 11. März
 20103), *
 beschliesst:
@@ -68,6 +68,10 @@ Die Kosten werden durch das Polizeikommando in Rechnung gestellt.
 
 Gebühren und Kosten für Material und Fahrzeugeinsatz fallen in die
 Staatskasse.
+3
+
+Die Gebühren- und Kostenabrechnung im Rahmen eines
+Strafuntersuchungs-, Gerichts- und Verwaltungsverfahren sind ausschliesslich bei der für das Verfahren zuständigen Behörde einzureichen. *
 2. Allgemeine Gebühren
 Art. 4
 
@@ -75,42 +79,37 @@ Mannschaftseinsatz
 
 1
 
-Ausserordentliche Mannschaftseinsätze im Dienstleistungs-, Bergungsund Rettungsbereich sowie zu Gunsten von Drittpersonen, Organisationen, Vereinen und Anlässen werden je Polizeiangestellte/Polizeiangestellten und Stunde wie folgt in Rechnung gestellt (Beträge in Fr.):
-a.
-Polizeibegleitung von Ausnahmetransporten
-110.–
-b.
-Verkehrs- und Absperrdienst
-110.–
-c.
-Einsätze Seepolizei
-110.–
-d.
-Einsätze Polizeitaucher
-nach Aufwand
-e.
-Such-, Rettungs- und Bergungseinsätze
+Ausserordentliche Mannschaftseinsätze im Dienstleistungs-, Bergungsund Rettungsbereich sowie zu Gunsten von Drittpersonen, Organisationen, Vereinen und Anlässen werden je Polizeiangestellte/Polizeiangestellten und Stunde wie folgt in Rechnung gestellt (Beträge in Fr.): *
+a. * Pauschale Grundgebühr
 120.–
-f.
-Einsätze Polizeihundeführer (Such-, Rettungs- und Drogenhund)
-120.–
-g.
-Einsätze Lawinenhundeführer
-gemäss Tarif SAC
-h.
-Abfallbeseitigung (nach Unfall usw.)
-15.– bis 110.–
-i.
-Kadaverbeseitigung Kleintier
-25.– bis 90.–
-k.
-andere verrechenbare Einsätze
-100.– bis 150.–
+b. * Kriminaltechniker
+130.–
+c. * Einsätze Seepolizei
+130.–
+d. * …
+e. * Such-, Rettungs- und Bergungseinsätze
+130.–
+f. * Einsätze Polizeihundeführer (Such-, Rettungs- und Drogenhund)
+130.–
+g. * …
+h. * …
+i. * …
+k. * …
+Für angebrochene Stunden wird ab 15 Minuten bis 30 Minuten die halbe,
+darüber hinaus die volle Gebühr erhoben.
 2
 
 Die Gebühren für die Polizeibegleitung von kantonsüberschreitenden
 Ausnahmetransporten in der Zentralschweiz richten sich nach der Tarifordnung über die Gebühren zur Interkantonalen Vereinbarung über die
 Zusammenarbeit im Bereich der polizeilichen Begleitung von Ausnahmetransporten vom 31. Oktober 20135). *
+
+5)
+
+2
+
+GDB 510.211
+
+510.112
 Art. 5
 
 Fahrzeugeinsätze
@@ -122,14 +121,6 @@ Kostenansatz pro Einsatzstunde.
 2
 
 Pro Einsatzfahrzeug wird folgende Grund- und Kilometergebühr in Rechnung gestellt (Beträge in Fr.):
-5)
-
-2
-
-GDB 510.211
-
-510.112
-
 a.
 b.
 
@@ -141,6 +132,8 @@ f.
 
 g.
 
+h. *
+
 Art. 6
 
 Einsatzfahrzeug
@@ -149,13 +142,14 @@ allgemeine Einsatzfahrzeuge
 (Zivilfahrzeuge)
 Patrouillenfahrzeug VSP, Spezialfahrzeug KTD
 Geländefahrzeug
-samt Anhänger
+*
 Unfallpikettfahrzeug
 Motorboot (je Einsatzstunde, exkl.
 Zugfahrzeug)
 Schlauchboot (je
 Einsatzstunde,
 exkl. Zugfahrzeug)
+Sachtransportanhänger
 
 Grundgebühr
 15.–
@@ -185,6 +179,10 @@ Kilometergebühr
 
 –.–
 
+50.–
+
+–.–
+
 Signalisations-, Absperr- und Beleuchtungsmaterial
 
 1
@@ -207,139 +205,101 @@ ab zehntem Tag
 b.
 Signalwand mit Einschiebetafeln
 11.–
-c.
-Absperrgitter (Vauban)
-7.–
-1.
-ab fünftem Tag
-5.–
-d.
-Scherengitter
-11.–
-e.
-Blinklampen
-11.–
-f.
-Stablampen
-6.–
-g.
-anderes Material oder andere Gegenstände
-6.–
-h.
-Tachoscheibenauswertungen
-nach Aufwand
-
 3
 
 510.112
+c.
+
+Absperrgitter (Vauban)
+1.
+ab fünftem Tag
+d.
+Scherengitter
+e.
+Blinklampen
+f.
+Stablampen
+g.
+anderes Material oder andere Gegenstände
+h. * …
+
+7.–
+5.–
+11.–
+11.–
+6.–
+6.–
+
 3
 
 Für verlorenes oder beschädigtes Material werden der Ersatzwert oder
 die Reparaturkosten in Rechnung gestellt.
 Art. 7
 
-Verbrauchsmaterial
+Verbrauchsmaterial und Benutzungsgebühren *
 
 1
 
-Verbrauchsmaterial wird grundsätzlich nach Aufwand (Ersatz) in Rechnung gestellt. Die damit verbundenen Umtriebe sind in den Gebühren enthalten.
+Verbrauchsmaterial wird grundsätzlich nach Aufwand, basierend auf den
+Anschaffungs- bzw. Ersatzkosten zuzüglich 20 Prozent für Neubeschaffung, Lagerhaltung usw., in Rechnung gestellt. *
 2
 
-Es werden folgende Gebühren in Rechnung gestellt (Beträge in Fr.):
-a.
-Alcometer (Mobilgerät)
+Für die Gerätebenützung werden folgende Gebühren in Rechnung gestellt (Beträge in Fr.): *
+a. * Atemalkoholtestgerät (Mobilgerät, Vortest)
 15.–
-a1. Alcotestgerät (stationär)
-25.–
-b.
-Rettungsmaterial (Seile, Haken, Schlingen usw.)
-nach Aufwand
-c.
-Leichensack
-80.–
-d.
-Sanitätsmaterial
-nach Aufwand bzw. Reinigungskosten
-e.
-Ölbinder (pro Kilo)
-4.–
-f.
-Feuerlöscher
-Tarif Füllkosten plus 20 Prozent
+a1. * Atemalkoholtestgerät (beweissicher)
+100.–
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
 Art. 8
 
-Foto, Pläne und Skizzen
+Datenträger, Fotos, Pläne und Skizzen *
 
 1
 
-Foto, Pläne und Skizzen werden grundsätzlich nach Aufwand in Rechnung gestellt.
+Datenträger, Fotos, Pläne und Skizzen werden grundsätzlich nach Aufwand in Rechnung gestellt. *
 2
 
 Es gelten folgende Grundgebühren (Beträge in Fr.):
 a.
 Fotokonfrontationsbogen (nach Aufwand)
-60.– bis 200.–
 b.
 Foto
-1.
-schwarz-weiss 10 x 15 (oder Ausdruck)
-12.–
-2.
-schwarz-weiss 13 x 18 (oder Ausdruck)
-15.–
-3.
-Farbfoto 10 x 15, Videoprint (Ausdruck Digitalfoto)
-20.–
-4.
-Farbfoto 13 x 18, Videoprint (Ausdruck Digitalfoto)
-25.–
-c.
-Polaroidaufnahmen
-17.–
-d.
-Reproduktionen
-10.– bis 40.–
-e.
-Vergrösserungen (nach Aufwand)
-20.– bis 210.–
-f.
-Pläne und Skizzen (nach Aufwand)
-55.– bis 530.–
-g.
-Farbkopie, Farbausdruck
-17.–
-
+1. * Format 10 x 13
+2. * Format 13 x 17
+3. * Format 20 x 27
+4. * …
+c. * …
 4
 
+60.– bis 200.–
+20.–
+25.–
+30.–
+
 510.112
-Art. 9
-
-Erkennungsdienst und Kriminaltechnik
-
-1
-
-Erkennungsdienstliche und kriminaltechnische Arbeiten werden grundsätzlich nach Aufwand in Rechnung gestellt.
-2
-
-Es gelten folgende Gebühren (Beträge in Fr.):
-a.
-Drogentest
-35.– bis 220.–
-b.
-Mikrospurenuntersuch
-35.– bis 220.–
-c.
-übrige spezielle Tätigkeiten
-35.– bis 220.–
-d.
-Identitätskontrolle bei Einsargung
-110.–
-e.
-Ausweisprüfung; Dakty; Forens. Datensicherungen (exkl. Materialkosten)
-nach Aufwand
+d. *
+e. *
 f.
-Materialkosten Spurensicherung (Folien, Kontrastmittel usw.) nach
-Aufwand
+g. *
+h. *
+
+…
+…
+Pläne und Skizzen (nach Aufwand)
+…
+Brennen von CD / DVD und Blue Ray (je Medium)
+
+Art. 9 *
+
+55.– bis 530.–
+50.–
+
+…
+
 3. Verwaltungsgebühren
 Art. 10
 
@@ -368,27 +328,20 @@ Fehlalarme mit Ausrücken der Polizei je
 160.– bis 530.–
 d1. Fehlalarme für Anlagen, die nicht direkt auf die Polizeizentrale aufgeschaltet sind, je
 320.– bis 530.–
-e.
-Diebesfallen samt Überwachung (nach Aufwand)
-55.– bis 260.–
-f.
-chemische Fangmittel (nach Aufwand)
-35.– bis 160.–
+e. * Diebesfallen, mobile Alarmanlagen samt Überwachung (nach Aufwand)
+120.– bis 400.–
+f. * chemische Fangmittel (nach Aufwand)
+35.– bis 200.–
 g.
 Überwachungssysteme (exkl. Arbeitsaufwand)
 150.– bis 1 200.–
-
-5
-
-510.112
 Art. 11
 
 Verwaltungstätigkeit und -vollzug
 
 1
 
-Für folgende Verwaltungstätigkeiten und -vollzüge sowie für die Lagerung nicht fristgerecht abgeholter Fahrzeuge werden in Rechnung gestellt
-(Beträge in Fr.):
+Für folgende Verwaltungstätigkeiten und -vollzüge sowie für die Lagerung von Fahrzeugen werden in Rechnung gestellt (Beträge in Fr.): *
 a.
 Einholen Strafregisterauszug
 Bundestarif plus 20 Prozent
@@ -397,30 +350,41 @@ a1. Zuverlässigkeitsbescheinigung
 b.
 Übersetzerkosten, pro Stunde
 50.– bis 110.–
-c.
-Lagerung von Fahrzeugen, je Tag
+
+5
+
+510.112
+c. * Lagerung von Fahrzeugen, für die ersten zehn Tage je Tag, danach
+je Monat
 in Halle / im Freien
-1.
-Lastwagen/Car
+1. * Lastwagen/Car je Tag
 35.– / 25.–
-2.
-Personenwagen
+1.1. *Lastwagen/Car je Monat
+350.– / 250.–
+2. * Personenwagen je Tag
 20.– / 15.–
-3.
-andere Vierradfahrzeuge
+2.1. *Personenwagen je Monat
+200.– / 150.–
+3. * andere Vierradfahrzeuge je Tag
 20.– / 15.–
-4.
-Motorrad/Motorroller
+3.1. *andere Vierradfahrzeuge je Monat
+200.– / 150.–
+4. * Motorrad/Motorroller je Tag
 10.– / 8.–
-5.
-Motorfahrrad/Fahrrad
+4.1. *Motorrad/Motorroller je Monat
+100.– / 80.–
+5. * Motorfahrrad/Fahrrad je Tag
 8.– / 5.–
-6.
-Motorboot
+5.1. *Motorfahrrad/Fahrrad je Monat
+80.– / 50.–
+6. * Motorboot je Tag
 25.– / 20.–
-7.
-Boot
+6.1. *Motorboot je Monat
+250.– / 200.–
+7. * Boot je Tag
 15.– / 10.–
+7.1. *Boot je Monat
+150.– / 100.–
 d.
 Stückgut, je Tag
 1.
@@ -441,31 +405,19 @@ Fahrzeug-Blockierung mit Hemmschuh, ohne Zeit und Fahrzeugeinsatz
 h.
 Vermittlungen durch Fundbüro
 15.– bis 55.–
-i.
-Hundesteuer, Einzug
-55.– bis 110.–
+i. * …
 Art. 12
-
-Übermittlungskosten
-
 1
 
-Die Aufwendungen für Telefon, Fax, Telex und Funk sind nach Tarif
-bzw. Grundgebühr in Rechnung zu stellen. Die Kosten sind in der Rechnung detailliert aufzuführen.
+Versand- und Übermittlungskosten *
+
+Die Aufwendungen für Versandkosten, Telefon, Fax, elektronische Datenübermittlung und Funk sind nach Tarif bzw. Grundgebühr zuzüglich 20
+Prozent in Rechnung zu stellen. Die Kosten sind in der Rechnung detailliert aufzuführen. *
 2
 
-Es werden folgende Gebühren belastet (Beträge in Fr.):
-a.
-Telefon
-Tarif plus 20 Prozent
-b.
-Fax
-Tarif plus 20 Prozent
-c.
-Funk, Pauschale
-15.– bis 210.–
-
 6
+
+…*
 
 510.112
 Art. 13
@@ -506,10 +458,16 @@ Juni 19936) werden aufgehoben.
 Art. 15
 1
 
+6)
+
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
+OGS 1993, 112, OGS 2000, 19
+7
+
+510.112
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2005, 6
 geändert durch
@@ -520,12 +478,11 @@ geändert durch
 - Nachtrag vom 23. August 2010, in Kraft seit 1. Januar 2011 (OGS 2010,
 55),
 - die Ausführungsbestimmungen zur Bürgerrechtsverordnung vom 8. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 63)
-- Nachtrag vom 4. Februar 2014, in Kraft seit 1. April 2014 (OGS 2014, 8)
+- Nachtrag vom 4. Februar 2014, in Kraft seit 1. April 2014 (OGS 2014, 8),
+- Nachtrag vom 29. November 2016, in Kraft seit 1. Januar 2017 (OGS
+2016, 81)
 
-6)
-
-OGS 1993, 112, OGS 2000, 19
-7
+8
 
 510.112
 
@@ -556,11 +513,125 @@ OGS 2006, 1
 23.08.2010
 08.11.2011
 04.02.2014
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
 
 01.08.2007
 01.01.2011
 01.01.2012
 01.04.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+OGS 2007, 26
+OGS 2010, 55
+OGS 2011, 63
+OGS 2014, 8
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Erlass
 Art. 10 Abs. 2,
@@ -569,18 +640,358 @@ Art. 1 Abs. 2
 Ingress
 Art. 13 Abs. 2
 Art. 4 Abs. 2
+Ingress
+Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a.
+Art. 4 Abs. 1, b.
+Art. 4 Abs. 1, c.
+Art. 4 Abs. 1, d.
+Art. 4 Abs. 1, e.
+Art. 4 Abs. 1, f.
+Art. 4 Abs. 1, g.
+Art. 4 Abs. 1, h.
+Art. 4 Abs. 1, i.
+Art. 4 Abs. 1, k.
+Art. 5 Abs. 2,
+Tabelle, "d." /
+"Einsatzfahrzeug"
+Art. 5 Abs. 2,
+Tabelle, "h."
+Art. 6 Abs. 2, h.
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 2, a.
+Art. 7 Abs. 2,
+a1.
+Art. 7 Abs. 2, b.
+Art. 7 Abs. 2, c.
+Art. 7 Abs. 2, d.
+Art. 7 Abs. 2, e.
+Art. 7 Abs. 2, f.
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+9
+
+510.112
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+29.11.2016
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+
+Titel geändert
+geändert
+geändert
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+aufgehoben
+
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
 
 geändert
 geändert
+
+OGS 2016, 81
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
 geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
 eingefügt
 
-OGS 2007, 26
-OGS 2010, 55
-OGS 2011, 63
-OGS 2014, 8
+OGS 2016, 81
 
-8
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2,
+b., 1.
+Art. 8 Abs. 2,
+b., 2.
+Art. 8 Abs. 2,
+b., 3.
+Art. 8 Abs. 2,
+b., 4.
+Art. 8 Abs. 2, c.
+Art. 8 Abs. 2, d.
+Art. 8 Abs. 2, e.
+Art. 8 Abs. 2, g.
+Art. 8 Abs. 2, h.
+Art. 9
+Art. 10 Abs. 2,
+e.
+Art. 10 Abs. 2,
+f.
+Art. 11 Abs. 1
+Art. 11 Abs. 1,
+c.
+Art. 11 Abs. 1,
+c., 1.
+Art. 11 Abs. 1,
+c., 1.1.
+Art. 11 Abs. 1,
+c., 2.
+Art. 11 Abs. 1,
+c., 2.1.
+Art. 11 Abs. 1,
+c., 3.
+Art. 11 Abs. 1,
+c., 3.1.
+Art. 11 Abs. 1,
+c., 4.
+Art. 11 Abs. 1,
+c., 4.1.
+Art. 11 Abs. 1,
+c., 5.
+
+geändert
+
+OGS 2016, 81
+
+10
+
+510.112
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Art. 11 Abs. 1,
+c., 5.1.
+Art. 11 Abs. 1,
+c., 6.
+Art. 11 Abs. 1,
+c., 6.1.
+Art. 11 Abs. 1,
+c., 7.
+Art. 11 Abs. 1,
+c., 7.1.
+Art. 11 Abs. 1, i.
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+
+11
 
 510.112
 
@@ -597,42 +1008,497 @@ Fundstelle
 
 Erlass
 Ingress
+Ingress
 Art. 1 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a.
+Art. 4 Abs. 1, b.
+Art. 4 Abs. 1, c.
+Art. 4 Abs. 1, d.
+Art. 4 Abs. 1, e.
+Art. 4 Abs. 1, f.
+Art. 4 Abs. 1, g.
+Art. 4 Abs. 1, h.
+Art. 4 Abs. 1, i.
+Art. 4 Abs. 1, k.
 Art. 4 Abs. 2
-Art. 10 Abs. 2,
-b.
-Art. 13 Abs. 2
+Art. 5 Abs. 2,
+Tabelle, "d." /
+"Einsatzfahrzeug"
+Art. 5 Abs. 2,
+Tabelle, "h."
+Art. 6 Abs. 2, h.
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 2, a.
+Art. 7 Abs. 2,
+a1.
+Art. 7 Abs. 2, b.
+Art. 7 Abs. 2, c.
+Art. 7 Abs. 2, d.
+Art. 7 Abs. 2, e.
+Art. 7 Abs. 2, f.
+Art. 8
+Art. 8 Abs. 1
 
 11.01.2005
 23.08.2010
+29.11.2016
 01.05.2007
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
 04.02.2014
-20.12.2005
+29.11.2016
 
 01.01.2005
 01.01.2011
+01.01.2017
 01.08.2007
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.04.2014
-01.01.2006
+01.01.2017
 
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 geändert
 
 OGS 2005, 6
 OGS 2010, 55
+OGS 2016, 81
 OGS 2007, 26
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
 OGS 2014, 8
-OGS 2006, 1
+OGS 2016, 81
 
-08.11.2011
+29.11.2016
 
-01.01.2012
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+
+12
+
+510.112
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 8 Abs. 2,
+b., 1.
+Art. 8 Abs. 2,
+b., 2.
+Art. 8 Abs. 2,
+b., 3.
+Art. 8 Abs. 2,
+b., 4.
+Art. 8 Abs. 2, c.
+Art. 8 Abs. 2, d.
+Art. 8 Abs. 2, e.
+Art. 8 Abs. 2, g.
+Art. 8 Abs. 2, h.
+Art. 9
+Art. 10 Abs. 2,
+b.
+Art. 10 Abs. 2,
+e.
+Art. 10 Abs. 2,
+f.
+Art. 11 Abs. 1
+Art. 11 Abs. 1,
+c.
+Art. 11 Abs. 1,
+c., 1.
+Art. 11 Abs. 1,
+c., 1.1.
+Art. 11 Abs. 1,
+c., 2.
+Art. 11 Abs. 1,
+c., 2.1.
+Art. 11 Abs. 1,
+c., 3.
+Art. 11 Abs. 1,
+c., 3.1.
+Art. 11 Abs. 1,
+c., 4.
+Art. 11 Abs. 1,
+c., 4.1.
+Art. 11 Abs. 1,
+c., 5.
+
+29.11.2016
+
+01.01.2017
 
 geändert
 
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+aufgehoben
+
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+20.12.2005
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2006
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2006, 1
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+
+01.01.2017
+01.01.2017
+
+geändert
+geändert
+
+OGS 2016, 81
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+13
+
+510.112
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 11 Abs. 1,
+c., 5.1.
+Art. 11 Abs. 1,
+c., 6.
+Art. 11 Abs. 1,
+c., 6.1.
+Art. 11 Abs. 1,
+c., 7.
+Art. 11 Abs. 1,
+c., 7.1.
+Art. 11 Abs. 1, i.
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 2
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+geändert
+
+OGS 2016, 81
+
+29.11.2016
+
+01.01.2017
+
+eingefügt
+
+OGS 2016, 81
+
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+08.11.2011
+
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2012
+
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+geändert
+
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
+OGS 2016, 81
 OGS 2011, 63
 
-9
+14
