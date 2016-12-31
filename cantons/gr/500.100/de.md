@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/45770/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.100
 
 Verordnung über die Gebühren im Gesundheitsbereich
-Vom 12. April 2011 (Stand 1. August 2014)
+Vom 12. April 2011 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) und Art. 75 Abs. 3 des Verwaltungsrechtspflegegesetzes 2)
 von der Regierung erlassen am 12. April 2011
@@ -31,8 +31,7 @@ Die Gebühr für die Prüfung des bezirksärztlichen Zeugnisses betreffend die w
 Ausübung des Berufes nach Vollendung des 70. Altersjahres und die Mitteilung des
 Nichterlöschens der Bewilligung zur Berufsausübung beträgt 100 Franken. *
 3
-Muss ein Gesuchsteller beziehungsweise eine Gesuchstellerin wiederholt zum Einreichen von Unterlagen aufgefordert werden, wird mit der zweiten Aufforderung
-zusätzlich zur Bewilligungsgebühr eine Gebühr von 50 Franken erhoben. *
+Muss ein Gesuchsteller beziehungsweise eine Gesuchstellerin wiederholt zum Einreichen von Unterlagen aufgefordert werden, wird mit der zweiten Aufforderung zusätzlich zur Bewilligungsgebühr eine Gebühr von 50 Franken erhoben. *
 4
 Wird ein Gesuch zurückgezogen, wird eine Gebühr von 200 Franken erhoben. *
 5
@@ -84,6 +83,11 @@ In der Gebühr nach Absatz 1 ist pro Bewilligungsdauer eine Inspektion des
 Betriebs enthalten. Für jede weitere Inspektion sowie deren Vor- und Nachbereitung
 wird eine Gebühr nach Zeitaufwand von 220 Franken pro Stunde erhoben. Müssen
 dafür Dritte beigezogen werden, wird deren Aufwand in Rechnung gestellt. *
+Art. 3a *
+Anerkennung von Einrichtungen des betreuten Wohnens
+1
+Die Gebühr für die Erteilung der kantonalen Anerkennung an Einrichtungen des
+betreuten Wohnens beträgt je nach Aufwand 500 bis 2000 Franken.
 Art. 4
 Heilmittelgesetzgebung
 1
@@ -103,15 +107,15 @@ f)
 Versandhandel mit Arzneimitteln: Fr. 500.–
 g)
 Abgabe von Arzneimitteln in Ausstellungen: Fr. 300.–
-2
-Zusätzlich zur Gebühr nach Absatz 1 wird für Inspektionen sowie für deren Vorund Nachbereitung eine Gebühr nach Zeitaufwand von 220 Franken pro Stunde erhoben. Müssen dafür Dritte beigezogen werden, wird deren Arbeitsaufwand in
-Rechnung gestellt. *
 
 2
 
 500.100
-3
+2
 
+Zusätzlich zur Gebühr nach Absatz 1 wird für Inspektionen sowie für deren Vorund Nachbereitung eine Gebühr nach Zeitaufwand von 220 Franken pro Stunde erhoben. Müssen dafür Dritte beigezogen werden, wird deren Arbeitsaufwand in
+Rechnung gestellt. *
+3
 Zusätzlich zu den Gebühren nach Absatz 2 werden folgende Spesen in Rechnung
 gestellt: *
 a)
@@ -121,8 +125,8 @@ für ausserordentliche Inspektionen die effektiven Kosten.
 Art. 5
 Betäubungsmittelgesetzgebung
 1
-Für das Prüfen eines Gesuches um Erteilung beziehungsweise Erneuerung der Bewilligung zum Bezug, zur Lagerung und Verwendung von Betäubungsmitteln in
-Spitälern, Kliniken, Pflegeheimen und wissenschaftlichen Instituten wird eine Gebühr von 200 Franken erhoben. *
+Für das Prüfen eines Gesuches um Erteilung beziehungsweise Erneuerung der Bewilligung zum Bezug, zur Lagerung und Verwendung von Betäubungsmitteln in Spitälern, Kliniken, Pflegeheimen und wissenschaftlichen Instituten wird eine Gebühr
+von 200 Franken erhoben. *
 2
 Zusätzlich zur Gebühr nach Absatz 1 wird für Inspektionen sowie für deren Vorund Nachbereitung eine Gebühr nach Zeitaufwand von 220 Franken pro Stunde erhoben. Müssen dafür Dritte beigezogen werden, wird deren Aufwand in Rechnung
 gestellt. *
@@ -152,14 +156,14 @@ Art. 8
 Mutationen von Bewilligungen
 1
 Für die Vornahme von Mutationen bei bestehenden Bewilligungen wird eine Gebühr von 80 bis 200 Franken erhoben.
-Art. 9
-Beglaubigungen
-1
-Für die Beglaubigung von Dokumenten wird eine Gebühr von 50 Franken erhoben.
 
 3
 
 500.100
+Art. 9
+Beglaubigungen
+1
+Für die Beglaubigung von Dokumenten wird eine Gebühr von 50 Franken erhoben.
 Art. 10
 Generalklausel
 1
@@ -211,6 +215,7 @@ Beschluss
 01.07.2014
 01.07.2014
 01.07.2014
+13.06.2016
 
 Inkrafttreten
 01.05.2011
@@ -232,6 +237,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2017
 
 Element
 Erlass
@@ -253,6 +259,7 @@ Art. 4 Abs. 3
 Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 3a
 
 Änderung
 Erstfassung
@@ -274,9 +281,10 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2016-012
 
 5
 
@@ -296,6 +304,7 @@ Art. 3 Abs. 1, f)
 Art. 3 Abs. 1, g)
 Art. 3 Abs. 1, h)
 Art. 3 Abs. 2
+Art. 3a
 Art. 4 Abs. 1, d)
 Art. 4 Abs. 2
 Art. 4 Abs. 3
@@ -319,6 +328,7 @@ Beschluss
 01.07.2014
 01.07.2014
 01.07.2014
+13.06.2016
 01.07.2014
 01.07.2014
 01.07.2014
@@ -340,6 +350,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -361,6 +372,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -370,4 +382,5 @@ eingefügt
 totalrevidiert
 
 AGS Fundstelle
+2016-012
 -

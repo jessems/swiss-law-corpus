@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/45770/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45773/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.100
 
 Ordinanza sulle tasse in campo sanitario
-del 12 aprile 2011 (stato 1 agosto 2014)
+del 12 aprile 2011 (stato 1 gennaio 2017)
 
 emanata dal Governo il 12 aprile 2011
 visti l'art. 45 della Costituzione cantonale1) e l'art. 75 cpv. 3 della legge sulla giustizia
@@ -82,6 +82,11 @@ da fr. 600.– a fr. 3000.–
 2
 Nella tassa secondo il capoverso 1 è inclusa un'ispezione dell'esercizio per ogni durata di validità dell'autorizzazione. Per ogni ulteriore ispezione, nonché per la relativa preparazione e post-elaborazione, viene riscossa una tassa di 220 franchi all'ora,
 secondo il tempo impiegato. Se per questo è necessario ricorrere a terzi, viene fatturato il loro onere. *
+Art. 3a *
+Riconoscimento di strutture con appartamenti protetti
+1
+La tassa per il rilascio del riconoscimento cantonale a strutture con appartamenti
+protetti ammonta a un importo compreso tra 500 e 2000 franchi, a seconda dell'onere.
 Art. 4
 Legislazione sugli agenti terapeutici
 1
@@ -100,7 +105,12 @@ f)
 vendita per corrispondenza di medicamenti: fr. 500.–
 g)
 dispensazione di medicamenti durante delle esposizioni: fr. 300.–
+
 2
+
+500.100
+2
+
 In aggiunta alla tassa secondo il capoverso 1, per ispezioni, nonché per la relativa
 preparazione e post-elaborazione, viene riscossa una tassa di 220 franchi all'ora, secondo il tempo impiegato. Se per questo è necessario ricorrere a terzi, viene fatturato
 il loro onere. *
@@ -110,9 +120,6 @@ a)
 per ispezioni ordinarie una forfetaria di 150 franchi;
 b)
 per ispezioni straordinarie le spese effettive.
-2
-
-500.100
 Art. 5
 Legislazione sugli stupefacenti
 1
@@ -153,19 +160,15 @@ Art. 9
 Autenticazioni
 1
 Per l'autenticazione di documenti viene riscossa una tassa di 50 franchi.
+
+3
+
+500.100
 Art. 10
 Clausola generale
 1
 Per le autorizzazioni non elencate nominalmente negli articoli da 1 a 9 della presente ordinanza, per decisioni, controlli, come pure per altre attività e accertamenti,
 le spese procedurali si conformano alla legge sulla giustizia amministrativa 1).
-
-1)
-
-CSC 370.100
-
-3
-
-500.100
 Art. 11 *
 
 Modifica di atti normativi2)
@@ -177,11 +180,13 @@ La presente ordinanza entra in vigore il 1° maggio 2011.
 2
 L'ordinanza sulle tasse in campo sanitario del 1° dicembre 1998 3) è abrogata.
 
+1)
 2)
 3)
 
 4
 
+CSC 370.100
 Le modifiche del diritto previgente non vengono indicate.
 AGS 1998, 4405
 
@@ -208,6 +213,7 @@ Decisione
 01.07.2014
 01.07.2014
 01.07.2014
+13.06.2016
 
 Entrata in vigore
 01.05.2011
@@ -229,6 +235,7 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2017
 
 Elemento
 atto normativo
@@ -250,6 +257,7 @@ Art. 4 cpv. 3
 Art. 5 cpv. 1
 Art. 5 cpv. 2
 Art. 5 cpv. 3
+Art. 3a
 
 Cambiamento
 prima versione
@@ -271,9 +279,10 @@ introduzione
 modifica
 modifica
 introduzione
+introduzione
 
 Rimando AGS
--
+2016-012
 
 5
 
@@ -293,6 +302,7 @@ Art. 3 cpv. 1, f)
 Art. 3 cpv. 1, g)
 Art. 3 cpv. 1, h)
 Art. 3 cpv. 2
+Art. 3a
 Art. 4 cpv. 1, d)
 Art. 4 cpv. 2
 Art. 4 cpv. 3
@@ -316,6 +326,7 @@ Decisione
 01.07.2014
 01.07.2014
 01.07.2014
+13.06.2016
 01.07.2014
 01.07.2014
 01.07.2014
@@ -337,6 +348,7 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -358,6 +370,7 @@ modifica
 modifica
 introduzione
 modifica
+introduzione
 modifica
 modifica
 introduzione
@@ -367,4 +380,5 @@ introduzione
 revisione totale
 
 Rimando AGS
+2016-012
 -
