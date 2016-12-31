@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "339.220"
 title: "Verordnung über die von der Sanität Basel zu erhebenden Gebühren"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/339.220/versions/2945/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/339.220/versions/4278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die von der Sanität Basel zu erhebenden Gebühren
 
 (Gebührenverordnung Sanität)
 
-Vom 18. Dezember 2007 (Stand 1. Januar 2014)
+Vom 18. Dezember 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -25,14 +25,11 @@ beschliesst:
 
 ###### § 1 Allgemeine Bestimmungen
 
-<sup>1</sup> Die Leistungen der Sanität Basel werden gemäss den nachfolgenden Gebühren abgerechnet, wenn die Abgeltung nicht in Verträgen mit Kranken- und Unfallversicherern oder anderen Sozialversicherern festgelegt ist.
+<sup>1</sup> Die Leistungen der Sanität Basel werden unter Vorbehalt der Tarife des Sozialversicherungsrechts des Bundes gemäss den nachfolgenden Gebühren abgerechnet. \*
 
-<sup>2</sup> Insbesondere gehen dieser Gebührenverordnung vor: \*
+<sup>2</sup> … \*
 
-- a) \* Für die Versicherten nach dem Bundesgesetz über die Krankenversicherung (KVG): Der jeweils gültige Tarifvertrag mit Tarifsuisse und HSK.
-- b) \* Für die Versicherten gemäss dem Bundesgesetz über die Unfallversicherung (UVG), der Militärversicherung (MV) und der Invalidenversicherung (IV): Der jeweils gültige Tarifvertrag mit der Medizinaltarifkommission (MTK).
-
-Diese Verträge können beim Justiz- und Sicherheitsdepartement eingesehen werden.
+<sup>2<sup>bis</sup></sup> Soweit in dieser Verordnung nicht anders geregelt, werden die zwischen der Sanität Basel und der Gemeinsamen Einrichtung KVG gültigen Tarife angewendet. Die jeweils gültigen Tarife werden gemäss § 2 Abs. 1 des Gesetzes über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt (Publikationsgesetz) vom 19.Oktober 2016 publiziert und sind zudem beim Justiz- und Sicherheitsdepartement einsehbar. \*
 
 <sup>3</sup> Besondere Bestimmungen des Regierungsrates betreffend die Pauschalabgeltung der Leistungen der Sanität bei Grossanlässen gehen dieser Verordnung vor.
 
@@ -42,9 +39,9 @@ Diese Verträge können beim Justiz- und Sicherheitsdepartement eingesehen werde
 
 <sup>1</sup> Wo nicht anders vermerkt, sind mit den nachstehenden Grundtaxen folgende Leistungen abgegolten:
 
-- a) \* Besatzung (ohne Notärztin oder Notarzt) für einen einstündigen Einsatz auf dem Kantonsgebiet an Werktagen zwischen 07.00 und 19.00 Uhr, bei Sekundärtransporten und notärztlichem Zubringer ohne Zeitbefristung,
-- b) \* Fahrleistung bei Sekundärtransporten (Tarifposition 2.1) bis maximal 25 Kilometer und Notarztzubringer (Tarifposition 3.1) bis maximal 10 Kilometer,
-- c) \* Material, Medikamente, Reinigung, Desinfektion, Wartung und Abschreibung des Fahrzeugs.
+- a) \* Primäreinsätze P1-P3 (ohne Notärztin oder Notarzt) auf dem Kantonsgebiet an Werktagen zwischen 07.00 und 19.00 Uhr und bei Sekundärtransporten ohne Zeitbefristung. Notärztlicher Zubringer für einen einstündigen Einsatz auf dem Kantonsgebiet an Werktagen zwischen 07.00 und 19.00 Uhr.
+- b) \* Fahrleistung bei Primäreinsätzen P1-P3, Notärztlicher Zubringer, Einsatzleitung Sanität und Spezialtransporte bis maximal 80 Kilometer.
+- c) \* …
 
 <sup>2</sup> Kumulativ können zu den Grundtaxen Zuschläge erhoben werden.
 
@@ -60,20 +57,27 @@ Diese Verträge können beim Justiz- und Sicherheitsdepartement eingesehen werde
 
 | Pos. | Bezeichnung | Gebühr CHF |
 |---|---|---|
-| 1 | Rettungs- und Notfalltransporte, Dringlichkeitsstufe 1 + 2 |  |
-| 1.1.a) | Grundtaxe 2014 | 700 |
-| 1.1.b) | Grundtaxe 2015 | 710 |
-| 1.1.c) | Grundtaxe ab 2016 | 720 |
-| 1.2 | Zuschlag zusätzliche Einsatzzeit (pro angebrochene Viertelstunde) | 55 |
-| 2 | Kranken- und Sekundärtransporte, Dringlichkeitsstufe 3 |  |
-| 2.1 | Grundtaxe | 350 |
-| 2.2 | Zuschlag je km (ab Kilometer 26) | 5 |
-| 3 | Notärztin oder Notarzt, notärztlicher Zubringer |  |
-| 3.1 | Grundtaxe | 170 |
-| 3.2 | Zuschlag je km (ab Kilometer 11) | 3.50 |
-| 3.3 | Notärztin oder Notarzt, je angebrochene Viertelstunde | 50 |
-| 4 | Zuschläge zu den Tarifpositionen 1.1, 2.1 und 3.1 |  |
-| 4.1 | Nachtzuschlag (19.00–07.00 Uhr), Sonn- und Feiertagszuschlag | 85 |
+| 1 \* | … | … |
+| 1.1.a) \* | … | … |
+| 1.1.b) \* | … | … |
+| 1.1.c) \* | … | … |
+| 1.2 \* | … | … |
+| 2 | Kranken- und Sekundärtransporte, Dringlichkeitsstufe S1-S3 \* |  |
+| 2.1.a) \* | Grundtaxe 2017 S1 & S2 \* | 700 \* |
+| 2.1.b) \* | Grundtaxe ab 2018 S1 & S2 | 720 |
+| 2.1.c) \* | Grundtaxe S3 | 350 |
+| 2.1.d) \* | Medizinische Leistungen |  |
+| 2.1.e) \* | Kleine medizinische Leistung und Sachaufwand (Monitoring, einfache Überwachung, Immobilisation, Sauerstoff) | 80 |
+| 2.1.f) \* | Mittlere medizinische Leistung und Sachaufwand (zusätzliche Medikamente, Infusion) | 150 |
+| 2.1.g) \* | Grosse medizinische Leistung und Sachaufwand (zusätzliche Massnahmen wie 12-er EKG, aufwändige Rettungsaktion) | 240 |
+| 2.1.h) \* | Komplexe medizinische Leistung und Sachaufwand (zusätzliche Massnahmen wie Reanimation, Einsatz Autopulse, i.o Bohrer, aufwändige IPS-Verlegung) | 350 |
+| 2.2 | Zuschlag je km (ab Kilometer 26) | 6 \* |
+| 3 \* | … | … |
+| 3.1 \* | … | … |
+| 3.2 \* | … | … |
+| 3.3 \* | … | … |
+| 4 \* | … | … |
+| 4.1 \* | … | … |
 
 ###### § 4 \* Gebühren für Leichentransporte
 
@@ -84,23 +88,23 @@ Diese Verträge können beim Justiz- und Sicherheitsdepartement eingesehen werde
 | Pos. | Bezeichnung | Gebühr CHF |
 |---|---|---|
 | 6 | Fehlfahrten |  |
-| 6.1 | Bei missbräuchlicher Alarmierung der Sanität werden die effektiven Kosten verrechnet | nach Aufwand |
-| 6.2 | Die Minimaltaxe beträgt | 600 |
+| 6.1 | Bei missbräuchlicher Alarmierung der Sanität wird pro Fall die Grundtaxe für Notfalltransporte verrechnet. \* | \* |
+| 6.2 \* | … | … |
 | 7 | Einsatz Katastrophenzelt |  |
 | 7.1 | Pauschal pro Tag, betriebsbereit ausgestattet | 1500 |
 | 8 | Besondere Dienstleistungen |  |
-| 8.1 | Kurzeinsatz ohne Transport mit Hilfe für gestürzte Person, ohne medizinische Betreuung (Pauschale ohne Zuschläge) | 270 |
-| 8.2 | Kontrollbesuch am Wohnort im Kanton Basel- Stadt bei Alarmierung über das Notrufsystem des Schweizerischen Roten Kreuzes Basel | 210 |
-| 8.3 | Pikettstellung bei Einsätzen der Feuerwehr im Kanton Basel-Landschaft (ohne Transport) gemäss Tarifposition 1.1 und 1.2 |  |
+| 8.1 | Kurzeinsatz ohne Transport mit Hilfe für gestürzte Person, ohne medizinische Betreuung (Pauschale ohne Zuschläge) | 300 \* |
+| 8.2 \* | … | … |
+| 8.3 | Pikettstellung bei Einsätzen der Feuerwehr im Kanton Basel-Landschaft (ohne Transport) gemäss massgeblichem Tarifvertrag \* |  |
 | 8.4 | Pikettstellung eines Ambulanzfahrzeuges (ohne Transport) je angebrochene Stunde | 100 |
 | 8.5 | Pikettstellung eines Personenfahrzeuges (ohne Transport) je angebrochene Stunde | 80 |
 | 9 | Tarife für alle übrigen Dienstleistungen |  |
 | 9.1 | Stundenpauschale pro Rettungssanitäterin oder Rettungssanitäter, je angebrochene Stunde (ohne Fahrzeug) | 110 |
-| 9.2 | Kilometerpauschale für Ambulanzfahrzeug | 5 |
+| 9.2 | Kilometerpauschale für Ambulanzfahrzeug | 6 \* |
 | 9.3 | Kilometerpauschale für Personenfahrzeug | 3.50 |
 | 9.4 | Zuschlag in der Nacht (19.00–07.00 Uhr), pro Stunde | 7 |
 | 9.5 | Zuschlag an Sonntagen, pro Stunde | 11 |
-| 9.6 | Zuschlag an Feiertagen,pro Stunde | 18 |
+| 9.6 | Zuschlag an Feiertagen, pro Stunde \* | 18 |
 
 <sup>2</sup> Für regelmässig wiederkehrende Einsätze für Private von insgesamt mehr als 50 Stunden Dauer kann auf die Stundentarife gemäss Tarifposition 9 hievor eine Ermässigung von maximal bis zu 10% gewährt werden. Zuständig für die Übernahme entsprechender Aufträge bzw. den Abschluss entsprechender Verträge und die Gewährung der Ermässigung ist der Leiter bzw. die Leiterin der Sanität Basel. Die Verträge unterliegen der Genehmigung des Vorstehers bzw. der Vorsteherin des Justiz- und Sicherheitsdepartements. \*
 
@@ -139,25 +143,99 @@ KB 22.12.2007
 | 20.05.2014 | 01.01.2014 | § 1 Abs. 2, lit. a) | geändert | - |
 | 20.05.2014 | 01.01.2014 | § 3 | totalrevidiert | - |
 | 20.05.2014 | 01.01.2014 | § 5 Abs. 1 | geändert | - |
+| 17.10.2017 | 01.01.2017 | § 1 Abs. 1 | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 1 Abs. 2 | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 1 Abs. 2<sup>bis</sup> | eingefügt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 2 Abs. 1, lit. a) | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 2 Abs. 1, lit. b) | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 2 Abs. 1, lit. c) | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "1" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "1.1.a)" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "1.1.b)" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "1.1.c)" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "1.2" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2" / "Bezeichnung" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.a)" | umbenannt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.a)" / "Bezeichnung" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.a)" / "Gebühr CHF" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.b)" | eingefügt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.c)" | eingefügt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.d)" | eingefügt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.e)" | eingefügt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.f)" | eingefügt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.g)" | eingefügt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.1.h)" | eingefügt | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "2.2" / "Gebühr CHF" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "3" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "3.1" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "3.2" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "3.3" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "4" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 3 Abs. 1, Tabelle, "4.1" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 5 Abs. 1, Tabelle, "6.1" / "Bezeichnung" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 5 Abs. 1, Tabelle, "6.1" / "Gebühr CHF" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 5 Abs. 1, Tabelle, "6.2" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 5 Abs. 1, Tabelle, "8.1" / "Gebühr CHF" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 5 Abs. 1, Tabelle, "8.2" | aufgehoben | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 5 Abs. 1, Tabelle, "8.3" / "Bezeichnung" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 5 Abs. 1, Tabelle, "9.2" / "Gebühr CHF" | geändert | KB 25.10.2017 |
+| 17.10.2017 | 01.01.2017 | § 5 Abs. 1, Tabelle, "9.6" / "Bezeichnung" | geändert | KB 25.10.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2007 | 01.01.2008 | Erstfassung | KB 22.12.2007 |
+| § 1 Abs. 1 | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
 | § 1 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 1 Abs. 2 | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
 | § 1 Abs. 2, lit. a) | 20.05.2014 | 01.01.2014 | geändert | - |
 | § 1 Abs. 2, lit. b) | 16.08.2011 | 01.01.2011 | geändert | - |
+| § 1 Abs. 2<sup>bis</sup> | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
 | § 1 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 2 Abs. 1, lit. a) | 16.08.2011 | 01.01.2011 | geändert | - |
+| § 2 Abs. 1, lit. a) | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
 | § 2 Abs. 1, lit. b) | 16.08.2011 | 01.01.2011 | geändert | - |
+| § 2 Abs. 1, lit. b) | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
 | § 2 Abs. 1, lit. c) | 16.08.2011 | 01.01.2011 | geändert | - |
+| § 2 Abs. 1, lit. c) | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
 | § 2 Abs. 3, lit. a) | 16.08.2011 | 01.01.2011 | geändert | - |
 | § 2 Abs. 3, lit. b) | 16.08.2011 | 01.01.2011 | geändert | - |
 | § 2 Abs. 3, lit. c) | 16.08.2011 | 01.01.2011 | geändert | - |
 | § 3 | 20.05.2014 | 01.01.2014 | totalrevidiert | - |
+| § 3 Abs. 1, Tabelle, "1" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "1.1.a)" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "1.1.b)" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "1.1.c)" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "1.2" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2" / "Bezeichnung" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.a)" | 17.10.2017 | 01.01.2017 | umbenannt | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.a)" / "Bezeichnung" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.a)" / "Gebühr CHF" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.b)" | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.c)" | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.d)" | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.e)" | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.f)" | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.g)" | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.1.h)" | 17.10.2017 | 01.01.2017 | eingefügt | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "2.2" / "Gebühr CHF" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "3" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "3.1" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "3.2" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "3.3" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "4" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 3 Abs. 1, Tabelle, "4.1" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
 | § 4 | 16.08.2011 | 01.01.2011 | aufgehoben | - |
 | § 5 Abs. 1 | 20.05.2014 | 01.01.2014 | geändert | - |
+| § 5 Abs. 1, Tabelle, "6.1" / "Bezeichnung" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 5 Abs. 1, Tabelle, "6.1" / "Gebühr CHF" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 5 Abs. 1, Tabelle, "6.2" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 5 Abs. 1, Tabelle, "8.1" / "Gebühr CHF" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 5 Abs. 1, Tabelle, "8.2" | 17.10.2017 | 01.01.2017 | aufgehoben | KB 25.10.2017 |
+| § 5 Abs. 1, Tabelle, "8.3" / "Bezeichnung" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 5 Abs. 1, Tabelle, "9.2" / "Gebühr CHF" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
+| § 5 Abs. 1, Tabelle, "9.6" / "Bezeichnung" | 17.10.2017 | 01.01.2017 | geändert | KB 25.10.2017 |
 | § 5 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
 
 [^1]: SG 153.800.
