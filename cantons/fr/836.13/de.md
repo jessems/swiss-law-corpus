@@ -1,40 +1,69 @@
 ---
 jurisdiction: "FR"
 number: "836.13"
-title: "Verordnung über den Beitragsansatz 2016 der Kantonalen Ausgleichskasse für Familienzulagen"
+title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/19025/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/19028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "pdf"
 ---
 
 836.13
-Verordnung
-vom 29. September 2015
-
-über den Beitragsansatz 2016 der Kantonalen
+Verordnung über den Beitragsansatz der Kantonalen
 Ausgleichskasse für Familienzulagen
+vom 05.12.2016 (Fassung in Kraft getreten am 01.01.2017)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 26. September 1990 über die Familienzulagen;
-gestützt auf das Ausführungsreglement vom 18. Februar 1991 zu diesem
-Gesetz;
+gestützt auf das dazugehörige Ausführungsreglement vom 18. Februar 1991;
 in Erwägung:
 Nach Artikel 14a des Ausführungsreglements vom 18. Februar 1991 zum
-Gesetz über die Familienzulagen setzt der Staatsrat jährlich auf Antrag der
-Verwaltungskommission der Kantonalen Sozialversicherungsanstalt den
-Beitrag für natürliche und für juristische Personen, die an die kantonale
-Kasse angeschlossen sind, fest.
+Gesetz über die Familienzulagen setzt der Staatsrat auf Antrag der Verwaltungskommission der Kantonalen Sozialversicherungsanstalt den Beitrag für
+natürliche oder juristische Personen, die der kantonalen Ausgleichskasse für
+Familienzulagen angeschlossen sind, fest.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-Der Ansatz für den Beitrag der natürlichen und der juristischen Personen,
-die der Kantonalen Ausgleichskasse für Familienzulagen angeschlossen
-sind, beträgt für das Jahr 2016 0,70 % der Löhne in der Landwirtschaft und
-2,50 % der Löhne in den übrigen Wirtschaftszweigen.
+1
+Der Ansatz für den Beitrag der natürlichen oder juristischen Personen, die
+der kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind,
+beträgt 0,70 % der Löhne in der Landwirtschaft und 2,50 % der Löhne in
+den übrigen Wirtschaftszweigen.
 Art. 2
-Diese Verordnung tritt am 1. Januar 2016 in Kraft.
+1
+Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 1
+
+836.13
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+05.12.2016
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2017
+2016_158
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+05.12.2016
+
+2
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2017
+2016_158
