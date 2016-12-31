@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2016"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2017"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50672/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/50674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2016
-du 10 novembre 2015
+financière pour l'année 2017
+du 15 novembre 2016
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière 1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-2'797.90 CHF/habitant
+2'841.71 CHF/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.28 (arrondi)
-2.28 (arrondi)
+1.30 (arrondi)
+2.30 (arrondi)
 1
 0.75
-2.28 (arrondi)
+2.30 (arrondi)
 1
 
 651.111
@@ -167,7 +167,7 @@ structurelles
 
 Surface moyenne par habitant S com hab :
 
-1,16 ha/hab
+1,15 ha/hab
 
 Coefficient de compensation ks
 
@@ -331,8 +331,8 @@ e) Répartition
 pour le district
 de Porrentruy
 
-CHF 903'581
-CHF 239'183
+CHF 863'302
+CHF 228'078
 
 District de Porrentruy
  Communes de la couronne
@@ -382,19 +382,19 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 11 novembre 2014 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2015 est
+Art. 7 L'arrêté du Gouvernement du 10 novembre 2015 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2016 est
 abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2016.
-Delémont, le 10 novembre 2015
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2017.
+Delémont, le 15 novembre 2016
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Michel Thentz
+Le président : Charles Juillard
 Le chancelier : Jean-Christophe Kübler
 
 1)
@@ -404,6 +404,6 @@ Le chancelier : Jean-Christophe Kübler
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2015, n° 41, p. 848-850
+se trouve dans le Journal officiel 2016, n° 42, p. 839-840
 
 4
