@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51227/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/51233/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.000
 
 Legge sull'organizzazione giudiziaria (LOG)
-del 16 giugno 2010 (stato 1 gennaio 2016)
+del 16 giugno 2010 (stato 1 gennaio 2017)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2), visto il messaggio del Governo del
@@ -63,7 +63,9 @@ Il Tribunale cantonale, il Tribunale amministrativo, il giudice dei provvediment
 coercitivi e l'autorità di conciliazione in materia di parità dei sessi hanno la propria
 sede a Coira.
 2
-I Tribunali distrettuali, le giudicature di pace e le autorità di conciliazione in mate ria di locazione hanno la propria sede nel capoluogo di distretto.
+I tribunali regionali, le giudicature di pace e le autorità di conciliazione in materia
+di locazione hanno la propria sede di regola nel capoluogo di regione o nel luogo
+stabilito dalla commissione amministrativa del tribunale regionale. *
 Art. 4
 Esclusione
 1
@@ -94,13 +96,10 @@ Gran Consiglio;
 b)
 i membri del Tribunale cantonale e del Tribunale amministrativo dinanzi al
 presidente del rispettivo Tribunale;
-c)
-i presidenti dei tribunali distrettuali dinanzi al Tribunale cantonale (Corte plenaria);
-d)
-i membri del tribunale distrettuale dinanzi al presidente del tribunale distrettuale;
-e)
-i membri delle autorità di conciliazione e i loro supplenti dinanzi al presidente
-del tribunale distrettuale;
+c) * i presidenti dei tribunali regionali dinanzi al Tribunale cantonale (Corte plenaria);
+d) * i membri del tribunale regionale dinanzi al presidente del tribunale regionale;
+e) * i membri delle autorità di conciliazione e i loro supplenti dinanzi al presidente
+del tribunale regionale;
 f)
 gli attuari dinanzi al presidente del tribunale.
 2
@@ -108,8 +107,9 @@ gli attuari dinanzi al presidente del tribunale.
 173.000
 3
 
-Il giuramento e la promessa solenne hanno la seguente formula: "Lei, eletta/-o quale Presidente (giudice, membro, attuaria/o) del (Tribunale cantonale, Tribunale amministrativo, tribunale distrettuale o dell'autorità di conciliazione), giura innanzi a
-Dio (promette) di adempiere a tutti i doveri del suo ufficio secondo scienza e co scienza." "Lo giuro (prometto)."
+Il giuramento e la promessa solenne hanno la seguente formula: "Lei, eletta/-o quale Presidente (giudice, membro, attuaria/o) del (Tribunale cantonale, Tribunale amministrativo, tribunale regionale o dell'autorità di conciliazione), giura innanzi a Dio
+(promette) di adempiere a tutti i doveri del suo ufficio secondo scienza e coscienza."
+"Lo giuro (prometto)." *
 Art. 7
 Destituzione
 1
@@ -134,6 +134,54 @@ Il presidente dirige il tribunale, sorveglia l'intera attività del tribunale e 
 il tribunale verso l'esterno.
 2
 La cancelleria controlla gli affari ed esegue i lavori generali di cancelleria.
+Art. 8a *
+Creazione e classificazione di posti
+1
+Il Tribunale cantonale e il Tribunale amministrativo presentano al Gran Consiglio
+proposte per la creazione di posti.
+2
+Il Tribunale cantonale determina per ogni tribunale regionale il volume d'impiego
+per l'attuariato e il personale di cancelleria sulla base del rispettivo carico di lavoro e
+dopo aver sentito i tribunali regionali.
+3
+Il Tribunale cantonale classifica i posti dei membri e dei collaboratori dei tribunali
+regionali, nonché dei giudici di pace nelle classi di stipendio secondo il diritto cantonale sul personale, sulla base di corrispondenti proposte dell'Ufficio cantonale del
+personale e dopo aver sentito i tribunali regionali, oppure prevede per i giudici di
+pace una retribuzione sulla base di indennità giornaliere. Esso disciplina le competenze, la procedura e altri dettagli in un'ordinanza.
+Art. 8b *
+Posizione, retribuzione e previdenza professionale
+1
+La retribuzione, i costi accessori per il personale e la previdenza professionale dei
+giudici del Tribunale cantonale e del Tribunale amministrativo si conformano alla legislazione speciale.
+
+3
+
+173.000
+2
+
+La retribuzione, i costi accessori per il personale e la previdenza professionale dei
+membri a tempo pieno e a titolo principale dei tribunali regionali si conformano al
+diritto cantonale sul personale e al diritto cantonale sulla Cassa pensioni. Per quanto
+riguarda il rapporto di servizio fanno stato le medesime disposizioni valide per i giudici del Tribunale cantonale e del Tribunale amministrativo.
+3
+Gli indennizzi dei membri a titolo accessorio dei tribunali regionali e degli attuari a
+titolo accessorio vengono stabiliti dai tribunali regionali nei limiti fissati dal diritto
+cantonale. La posizione e la retribuzione dei membri delle autorità di conciliazione
+in materia di locazione e in materia di parità dei sessi si conformano alle disposizioni per i membri a titolo accessorio dei tribunali regionali. Il Tribunale cantonale disciplina in un'ordinanza i dettagli relativi alle autorità di conciliazione.
+4
+Le condizioni d'impiego, la retribuzione e la previdenza professionale dei giudici di
+pace e dei collaboratori dei tribunali e delle autorità di conciliazione si conformano
+alle disposizioni del diritto cantonale sul personale e del diritto cantonale sulla Cassa
+pensioni. Sono fatte salve disposizioni derogatorie contenute nella presente legge.
+Art. 8c *
+Accesso al registro centrale delle persone e degli oggetti
+1
+I tribunali, le giudicature di pace e le autorità di conciliazione possono accedere ai
+dati di cui necessitano per adempiere i compiti loro attribuiti dalla legge.
+2
+L'accesso ai dati può avvenire tramite una procedura di richiamo.
+3
+Per il resto si applicano le disposizioni della legge sui registri degli abitanti e su al tri registri delle persone e degli oggetti 1).
 
 2.2. UDIENZA
 Art. 9
@@ -153,7 +201,11 @@ Numero legale
 I tribunali e le autorità di conciliazione possono dibattere e deliberare validamente
 solo se siedono al completo.
 
-3
+1)
+
+4
+
+CSC 171.200
 
 173.000
 2
@@ -183,8 +235,8 @@ Il segreto d'ufficio vale anche per esperti, interpreti e altre persone coinvolt
 devono essere resi attenti dal presidente della camera competente all'obbligo di ser bare il segreto e alle conseguenze di diritto penale in caso di violazione dello stesso.
 3
 Il Tribunale cantonale rispettivamente il Tribunale amministrativo decide sullo
-scioglimento dal segreto d'ufficio per la testimonianza dinanzi a un tribunale o nella
-procedura penale, nonché per l'edizione di atti.
+scioglimento dal segreto d'ufficio per la deposizione dinanzi a un tribunale o nella
+procedura penale, nonché per l'edizione di atti. *
 Art. 14
 Attuariato
 1
@@ -205,9 +257,9 @@ apposizione di sigilli su eredità e inventari.
 
 1)
 
-4
-
 CSC 492.100
+
+5
 
 173.000
 2.3. PUBBLICITÀ
@@ -226,6 +278,9 @@ b)
 ciò è necessario per motivi importanti, segnatamente a tutela dell'ordine e della morale pubblici oppure di un interesse degno di essere tutelato di una persona coinvolta.
 4
 Sono vietate riprese e registrazioni delle udienze.
+5
+Le parti e i rappresentanti legali devono presentarsi alle udienze in abbigliamento
+corretto, che rispetti la dignità del Tribunale. *
 Art. 16
 Decisioni giudiziarie
 1
@@ -251,13 +306,13 @@ Art. 18
 Composizione
 1
 Le camere giudicano di regola nella composizione di tre giudici.
-2
-In merito a questioni giuridiche di importanza fondamentale o su ordine del presidente della camera competente esse giudicano nella composizione di cinque giudici.
-5
+6
 
 173.000
-3
+2
 
+In merito a questioni giuridiche di importanza fondamentale o su ordine del presidente della camera competente esse giudicano nella composizione di cinque giudici.
+3
 Qualora un rimedio giuridico sia evidentemente inammissibile o evidentemente
 fondato o infondato, il presidente della camera competente decide in qualità di giudice unico.
 4
@@ -271,7 +326,7 @@ I giudici sono obbligati a sostituire i giudici in altre camere.
 Se il Tribunale cantonale o il Tribunale amministrativo non possono sedere al completo per motivi d'impedimento o di ricusazione, subentrano i membri dell'altro tribunale.
 3
 Su decisione della commissione del Gran Consiglio competente per la giustizia
-possono, se necessario, subentrare quali giudici supplenti anche i presidenti dei tribunali distrettuali.
+possono, se necessario, subentrare quali giudici supplenti anche i presidenti dei tribunali regionali. *
 Art. 20
 Corte plenaria
 1
@@ -310,7 +365,7 @@ Il Tribunale amministrativo si compone di cinque giudici a tempo pieno. *
 D'intesa con i titolari del posto, il Tribunale può modificare durante il periodo di
 carica il volume d'impiego.
 
-6
+7
 
 173.000
 Art. 22
@@ -324,8 +379,8 @@ fare ciò può coinvolgere il rispettivo Tribunale o altri organi. Essa fornisce
 3
 Il Gran Consiglio elegge in scrutini separati il presidente, il vicepresidente e gli altri membri del rispettivo Tribunale.
 4
-Nell'elezione dei giudici cantonali si deve tenere debitamente conto delle tre lingue
-ufficiali del Cantone.
+Nell'elezione dei giudici del Tribunale cantonale e del Tribunale amministrativo si
+deve tenere debitamente conto delle tre lingue ufficiali del Cantone. *
 Art. 23
 Requisiti di eleggibilità
 1
@@ -333,10 +388,10 @@ I giudici dispongono della necessaria idoneità personale e delle necessarie com
 2
 Essi prendono domicilio nel Cantone al più tardi al momento dell'assunzione della
 funzione.
-Art. 24
-Retribuzione e previdenza professionale
-1
-La retribuzione e la previdenza professionale si conformano alla legislazione speciale1).
+Art. 24 *
+
+…
+
 Art. 25
 Attività accessorie
 1
@@ -360,11 +415,7 @@ posizione.
 2
 La commissione trasmette le prese di posizione al Gran Consiglio per conoscenza.
 
-1)
-
-CSC 173.050
-
-7
+8
 
 173.000
 3.1.3. Attuariato
@@ -375,12 +426,10 @@ Il Tribunale assume il numero necessario di attuari secondo le disposizioni cant
 2
 Può essere assunto come attuario chi dispone di una formazione conclusa in diritto
 e di regola di una patente d'avvocato.
-Art. 29
-Assunzione e previdenza professionale
-1
-Le condizioni di assunzione e la previdenza professionale si conformano al diritto
-cantonale del personale rispettivamente al diritto cantonale sulla Cassa pensioni.
-Sono fatte salve disposizioni derogatorie contenute nella presente legge.
+Art. 29 *
+
+…
+
 Art. 30
 Attività accessorie
 1
@@ -413,19 +462,15 @@ valide per gli attuari a tempo pieno e a titolo principale.
 
 3.1.4. Cancelleria del Tribunale
 Art. 32
-Effettivo e funzione
+Effettivo *
 1
 La cancelleria si compone di un capo cancelleria e dell'altro personale necessario.
+2
+…*
 
-8
+9
 
 173.000
-2
-
-Le condizioni di assunzione e la previdenza professionale si conformano al diritto
-cantonale sul personale rispettivamente al diritto cantonale sulla Cassa pensioni.
-Sono fatte salve disposizioni derogatorie contenute nella presente legge.
-
 3.2. GIUDICE CANTONALE DEI PROVVEDIMENTI
 COERCITIVI
 Art. 33
@@ -439,42 +484,37 @@ designa un supplente straordinario.
 3
 Il giudice cantonale dei provvedimenti coercitivi è indipendente nella sua attività
 professionale. Dal profilo amministrativo e per quanto riguarda l'attuariato è annesso
-al tribunale distrettuale.
+al tribunale regionale. *
 Art. 34
 Nomina
 1
 Il Gran Consiglio nomina, per la durata di quattro anni, chi funge da giudice cantonale dei provvedimenti coercitivi su proposta del Tribunale cantonale scegliendo tra
-i membri a tempo pieno e a titolo principale dei tribunali distrettuali.
+i membri a tempo pieno e a titolo principale dei tribunali regionali. *
 2
 Il nome di chi funge da giudice cantonale dei provvedimenti coercitivi va notificato
 all'autorità di vigilanza e reso pubblico.
 3
-Nella determinazione delle risorse di personale per il rispettivo tribunale distrettuale viene considerato l'onere per il giudice dei provvedimenti coercitivi.
+Nella determinazione delle risorse di personale per il rispettivo tribunale regionale
+viene considerato l'onere per il giudice dei provvedimenti coercitivi. *
 
-3.3. TRIBUNALI DISTRETTUALI
-Art. 35
-Distretto
-1
-Nell'ambito del suo potere giurisdizionale e dei compiti conferitigli dalla legge, il
-distretto ha capacità giuridica e di agire.
+3.3. TRIBUNALI REGIONALI *
+Art. 35 *
+
+…
+
 Art. 36
 Effettivo
 1
-I tribunali distrettuali si compongono di un presidente a tempo pieno, di un vicepresidente a titolo principale, nonché di otto giudici a titolo accessorio.
+I tribunali regionali si compongono di un presidente a tempo pieno, di un vicepresidente a titolo principale, nonché di otto giudici a titolo accessorio. *
 2
-I tribunali distrettuali Albula, Inn e Moesa si compongono ognuno di un presidente
-a tempo pieno e di otto giudici a titolo accessorio. *
+I tribunali regionali Albula, Engiadina Bassa/Val Müstair e Moesa si compongono
+ognuno di un presidente a tempo pieno e di otto giudici a titolo accessorio. *
 3
-Il tribunale distrettuale Bernina si compone di un presidente a titolo principale e di
+Il tribunale regionale Bernina si compone di un presidente a titolo principale e di
 otto giudici a titolo accessorio. *
-
-9
-
-173.000
 4
-
-Il tribunale distrettuale Plessur si compone di un presidente e di un vicepresidente a
-tempo pieno, di un giudice a titolo principale, nonché di otto giudici a titolo accessorio.
+Il tribunale regionale Plessur si compone di un presidente e di un vicepresidente a
+tempo pieno, di un giudice a titolo principale, nonché di otto giudici a titolo accessorio. *
 5
 Il Tribunale cantonale stabilisce per ogni tribunale il volume d'impiego:
 a)
@@ -482,7 +522,12 @@ del presidente e del vicepresidente, per quanto essi non siano attivi a tempo
 pieno;
 b)
 dei giudici a titolo principale.
+
+10
+
+173.000
 6
+
 Se l'onere per il giudice cantonale dei provvedimenti coercitivi lo richiede, il Tribunale cantonale può convertire una carica a titolo principale in una carica a tempo
 pieno.
 Art. 37
@@ -498,20 +543,22 @@ i giudici a titolo principale;
 d)
 gli altri giudici.
 2
-I tribunali distrettuali eleggono i vicepresidenti a titolo accessorio dalla cerchia dei
-giudici a titolo accessorio.
+I tribunali regionali eleggono i vicepresidenti a titolo accessorio dalla cerchia dei
+giudici a titolo accessorio. *
 Art. 38
 Attività accessorie
 1
-Ai membri a tempo pieno dei tribunali distrettuali si applicano le disposizioni sulle
-attività accessorie per i giudici del Tribunale cantonale e del Tribunale amministrati vo.
+Ai membri a tempo pieno dei tribunali regionali si applicano le disposizioni sulle
+attività accessorie per i giudici del Tribunale cantonale e del Tribunale amministrati vo. *
 2
-I membri a titolo principale dei tribunali distrettuali non possono esercitare un'attività accessoria che potrebbe pregiudicare l'esercizio della funzione o l'indipendenza,
-nonché la reputazione del Tribunale. Attività lucrative indipendenti e dipendenti vanno notificate all'autorità di vigilanza.
+I membri a titolo principale dei tribunali regionali non possono esercitare un'attività
+accessoria che potrebbe pregiudicare l'esercizio della funzione o l'indipendenza,
+nonché la reputazione del Tribunale. Attività lucrative indipendenti e dipendenti vanno notificate all'autorità di vigilanza. *
 Art. 39
 Camere e composizione
 1
-Ogni tribunale distrettuale costituisce una camera civile e una camera penale e rende pubblica la sua composizione.
+Ogni tribunale regionale costituisce una camera civile e una camera penale e rende
+pubblica la sua composizione. *
 2
 Le camere giudicano di regola nella composizione di tre giudici.
 3
@@ -524,25 +571,24 @@ Supplenza
 1
 I giudici sono obbligati a sostituire i giudici nell'altra camera. Il tribunale disciplina
 la supplenza.
-10
-
-173.000
 2
-
-Qualora un tribunale distrettuale non possa sedere al completo con i propri giudici,
-il Tribunale cantonale lo può completare con giudici del tribunale di un distretto confinante o può dichiarare competente un altro tribunale.
+Qualora un tribunale regionale non possa sedere al completo con i propri giudici, il
+Tribunale cantonale lo può completare con giudici del tribunale di una regione confinante o può dichiarare competente un altro tribunale. *
 Art. 41
 Compiti presidenziali
 1
 Il presidente dirige tutte le sedute, per quanto la presidenza di una camera non venga delegata a un vicepresidente o a un altro giudice.
+11
+
+173.000
 Art. 42
 Amministrazione della giustizia
 1
-Ogni tribunale distrettuale costituisce una commissione amministrativa composta
-da cinque membri che, fatte salve disposizioni derogatorie, è competente per elezioni, per questioni in materia di personale e per altri affari dell'amministrazione della
-giustizia.
+Ogni tribunale regionale costituisce una commissione amministrativa composta da
+cinque membri che, fatte salve disposizioni derogatorie, è competente per elezioni,
+per questioni in materia di personale e per altri affari dell'amministrazione della giu stizia. *
 2
-Le decisioni concernenti il diritto del personale possono essere impugnate al Tribunale cantonale.
+Per questioni di importanza secondaria, dopo aver sentito i tribunali regionali il Tribunale cantonale può prevedere in un'ordinanza competenze individuali del presidente del tribunale regionale. *
 Art. 43
 Attuariato
 1
@@ -554,104 +600,72 @@ valide per gli attuari a tempo pieno e a titolo principale del Tribunale cantona
 Tribunale amministrativo.
 3
 Il presidente decide se fare capo ad attuari ad hoc.
-Art. 44
-Posizione e retribuzione
-1
-La retribuzione dei presidenti, dei vicepresidenti a tempo pieno e a titolo principale, nonché dei giudici a titolo principale si conforma al diritto cantonale sul personale. Per quanto riguarda il rapporto di impiego fanno stato le medesime disposizioni
-valide per i giudici del Tribunale cantonale e del Tribunale amministrativo.
-2
-I tribunali distrettuali stabiliscono nei limiti fissati dal diritto cantonale le retribu zioni dei vicepresidenti a titolo accessorio, degli altri giudici e degli attuari a titolo
-accessorio.
-3
-Le condizioni di retribuzione e di assunzione degli attuari a tempo pieno e a titolo
-principale, nonché del personale di cancelleria si conformano al diritto cantonale sul
-personale.
-4
-Il Tribunale cantonale classifica i posti nelle classi di stipendio secondo il diritto
-cantonale sul personale, sulla base di rispettive proposte dell'Ufficio cantonale del
-personale e dopo aver sentito i tribunali distrettuali. Esso disciplina le competenze,
-la procedura e altri dettagli in un'ordinanza.
+Art. 44 *
 
-11
-
-173.000
-5
-
-La previdenza professionale dei membri a tempo pieno e a titolo principale, nonché
-di tutti i collaboratori si conforma al diritto cantonale sulla Cassa pensioni.
+…
 
 4. Autorità di conciliazione
 4.1. GIUDICATURA DI PACE
 Art. 45
 Numero e posizione
 1
-Ogni distretto dispone di una giudicatura di pace quale autorità di conciliazione.
+Ogni regione dispone di una giudicatura di pace quale autorità di conciliazione. *
 2
 La giudicatura di pace è indipendente nella sua attività professionale. Dal profilo
-amministrativo essa è annessa al tribunale distrettuale. La giudicatura di pace e il tribunale distrettuale disciplinano i dettagli in una convenzione.
+amministrativo essa è annessa al tribunale regionale. La giudicatura di pace e il tribunale regionale disciplinano i dettagli in una convenzione. *
 Art. 46
 Composizione ed elezione
 1
-Il tribunale distrettuale nomina un giudice di pace e un suo supplente per la durata
-di quattro anni.
+Il tribunale regionale nomina un giudice di pace e un suo supplente per la durata di
+quattro anni. *
 2
 Durante il periodo di carica sono possibili nomine sostitutive.
 3
-Il Tribunale distrettuale pubblica i posti che divengono vacanti.
+Il tribunale regionale pubblica i posti vacanti. *
 4
 La composizione della giudicatura di pace va notificata all'autorità di vigilanza e
 resa pubblica.
+
+12
+
+173.000
 Art. 47
 Requisiti di eleggibilità e attività accessorie
 1
 I giudici di pace dispongono della necessaria idoneità personale.
 2
-In distretti plurilingui si deve prestare attenzione a un'adeguata conoscenza o rappresentanza delle lingue ufficiali.
+In regioni plurilingui si deve prestare attenzione a un'adeguata conoscenza o rappresentanza delle lingue ufficiali. *
 3
 I giudici di pace non possono esercitare attività che potrebbero compromettere
 l'indipendenza dell'autorità di conciliazione.
 Art. 48
 Supplenza
 1
-Quando il giudice di pace non può essere sostituito dal supplente, il Tribunale distrettuale designa un supplente straordinario.
-Art. 49
-Posizione e retribuzione
-1
-Le condizioni di retribuzione e di impiego, nonché la previdenza professionale si
-conformano al diritto cantonale sul personale, rispettivamente al diritto cantonale
-sulla Cassa pensioni. Sono fatte salve disposizioni derogatorie contenute nella presente legge.
+Quando il giudice di pace non può essere sostituito dal supplente, il tribunale regionale designa un supplente straordinario. *
+Art. 49 *
 
-12
+…
 
-173.000
-2
-
-Il Tribunale cantonale classifica i posti nelle classi di stipendio secondo il diritto
-cantonale sul personale, sulla base di rispettive proposte dell'Ufficio del personale e
-dopo aver sentito i tribunali distrettuali oppure prevede una retribuzione sulla base di
-indennità giornaliere. Esso disciplina le competenze, la procedura e altri dettagli in
-un'ordinanza.
 Art. 50
 Attuariato e cancelleria
 1
-Il tribunale distrettuale decide in merito alla struttura organizzativa fondamentale
-dell'attuariato e della cancelleria dopo aver sentito la giudicatura di pace.
+Il tribunale regionale decide in merito alla struttura organizzativa fondamentale
+dell'attuariato e della cancelleria dopo aver sentito la giudicatura di pace. *
 2
 Per quanto i lavori di attuariato e di cancelleria non competano agli impiegati del
-tribunale distrettuale, la competenza per la nomina spetta alla giudicatura di pace.
+tribunale regionale, la competenza per la nomina spetta alla giudicatura di pace. *
 3
-Le condizioni di retribuzione e di impiego si conformano alle disposizioni relative
-ai tribunali distrettuali.
+…*
 
 4.2. AUTORITÀ DI CONCILIAZIONE IN MATERIA DI
 LOCAZIONE
 Art. 51
 Numero e posizione
 1
-Per controversie dal diritto di locazione e di affitto di locali d'abitazione e commer ciali esiste in ogni distretto un'autorità di conciliazione.
+Per controversie dal diritto di locazione e di affitto di locali d'abitazione e commer ciali esiste in ogni regione un'autorità di conciliazione. *
 2
 L'autorità di conciliazione in materia di locazione è indipendente nella sua attività
-professionale. Dal profilo amministrativo essa è annessa al tribunale distrettuale.
+professionale. Dal profilo amministrativo essa è annessa al tribunale regionale. *
 Art. 52
 Composizione
 1
@@ -665,44 +679,40 @@ da un supplente ciascuno.
 Art. 53
 Nomina
 1
-Il tribunale distrettuale nomina il rappresentante dei conduttori e quello dei locatori, nonché i loro supplenti per la durata di quattro anni.
+Il tribunale regionale nomina il rappresentante dei conduttori e quello dei locatori,
+nonché i loro supplenti per la durata di quattro anni. *
 2
 Durante il periodo di carica sono possibili nomine sostitutive.
+13
+
+173.000
 3
+
 Le organizzazioni di locatari e di locatori presentano proposte per la nomina del
 proprio rappresentante.
 4
 La composizione dell'autorità di conciliazione va notificata all'autorità di vigilanza
 e resa pubblica.
-
-13
-
-173.000
 Art. 54
 Supplenza
 1
-Qualora l'autorità di conciliazione in materia di locazione non possa essere completata da un supplente eletto, il tribunale distrettuale designa un supplente straordinario.
-Art. 55
-Posizione e retribuzione
-1
-La posizione e la retribuzione dei membri dell'autorità di conciliazione in materia
-di locazione si conformano alle disposizioni per i giudici a titolo accessorio dei tribunali distrettuali. Sono fatte salve disposizioni derogatorie contenute nella presente
-legge.
-2
-Il Tribunale cantonale disciplina i dettagli in un'ordinanza.
+Qualora l'autorità di conciliazione in materia di locazione non possa essere completata da un supplente eletto, il tribunale regionale designa un supplente straordinario. *
+Art. 55 *
+
+…
+
 Art. 56
 Attuariato e cancelleria
 1
-Il tribunale distrettuale decide in merito alla struttura organizzativa fondamentale
-dell'attuariato e della cancelleria.
+Il tribunale regionale decide in merito alla struttura organizzativa fondamentale
+dell'attuariato e della cancelleria. *
 2
 Per quanto i lavori di attuariato e di cancelleria non competano agli impiegati del
-tribunale distrettuale, la competenza per l'elezione spetta all'autorità di conciliazione
+tribunale regionale, la competenza per l'elezione spetta all'autorità di conciliazione
 in materia di locazione. Essa disciplina l'organizzazione della consulenza giuridica
-conformemente al diritto federale.
+conformemente al diritto federale. *
 3
-Le condizioni di retribuzione e di impiego si conformano alle disposizioni relative
-ai tribunali distrettuali.
+…*
 
 4.3. AUTORITÀ DI CONCILIAZIONE IN MATERIA DI PARITÀ
 DEI SESSI
@@ -712,7 +722,8 @@ Numero e posizione
 Per controversie secondo la legge sulla parità dei sessi esiste un'autorità cantonale
 di conciliazione.
 2
-L'autorità di conciliazione in materia di parità dei sessi è indipendente nella sua attività professionale. Dal profilo amministrativo essa è annessa al Tribunale distrettuale Plessur.
+L'autorità di conciliazione in materia di parità dei sessi è indipendente nella sua attività professionale. Dal profilo amministrativo essa è annessa al tribunale regionale
+Plessur. *
 Art. 58
 Composizione
 1
@@ -746,14 +757,9 @@ Supplenza
 Qualora l'autorità di conciliazione in materia di parità dei sessi non possa essere
 completata da un supplente eletto, il Tribunale cantonale designa un supplente
 straordinario.
-Art. 61
-Posizione e retribuzione
-1
-La posizione e la retribuzione dei membri dell'autorità di conciliazione in materia
-di parità dei sessi si conformano alle disposizioni per i giudici a titolo accessorio dei
-tribunali distrettuali.
-2
-Il Tribunale cantonale disciplina i dettagli in un'ordinanza 1).
+Art. 61 *
+
+…
 
 5. Vigilanza e alta vigilanza
 5.1. DISPOSIZIONI GENERALI
@@ -772,23 +778,16 @@ L'autorità di vigilanza procede d'ufficio o su ricorso contro irregolarità.
 Essa può segnatamente:
 a)
 intimare alle autorità inadempienti di fare il loro dovere, se necessario fissando un termine;
-
-1)
-
-CSC 173.600
+b)
+in caso di ripetuta trasgressione dei doveri o di insubordinazione, incaricare un
+altro membro del tribunale o dell'autorità di conciliazione oppure un'altra autorità giudiziaria o un'altra autorità di conciliazione dell'adempimento del loro
+dovere;
+c)
+ordinare sanzioni disciplinari contro gli organi responsabili in caso di violazione colposa dei loro doveri.
 
 15
 
 173.000
-b)
-
-c)
-
-in caso di ripetuta trasgressione dei doveri o di insubordinazione, incaricare un
-altro membro del tribunale o dell'autorità di conciliazione oppure un'altra autorità giudiziaria o un'altra autorità di conciliazione dell'adempimento del loro
-dovere;
-ordinare sanzioni disciplinari contro gli organi responsabili in caso di violazione colposa dei loro doveri.
-
 Art. 64
 Sanzioni disciplinari
 1
@@ -815,28 +814,21 @@ Esso esercita in maniera opportuna la vigilanza sul loro funzionamento e può im
 Art. 66
 Ricorso di vigilanza
 1
-I ricorsi di vigilanza contro un tribunale distrettuale, un'autorità di conciliazione, i
+I ricorsi di vigilanza contro un tribunale regionale, un'autorità di conciliazione, i
 loro membri, nonché contro il giudice cantonale dei provvedimenti coercitivi devono
-essere inoltrati al Tribunale cantonale.
+essere inoltrati al Tribunale cantonale. *
 2
 Per il resto, per la procedura di ricorso fanno stato le disposizioni della legge sulla
 giustizia amministrativa 1).
 Art. 67
 Competenza
 1
-La Corte plenaria è competente per decisioni con le quali i giudici dei distretti,
-nonché i membri delle autorità di conciliazione possono venire sospesi temporaneamente dalle loro funzioni o destituiti.
+La Corte plenaria è competente per decisioni con le quali i membri dei tribunali regionali e delle autorità di conciliazione possono venire sospesi temporaneamente
+dalle loro funzioni o destituiti. *
 2
 Mediante ordinanza il Tribunale può affidare gli altri affari della vigilanza sulla
 giustizia ad un altro organo interno al Tribunale.
 
-1)
-
-16
-
-CSC 370.100
-
-173.000
 5.3. VIGILANZA E ALTA VIGILANZA DEL GRAN CONSIGLIO
 Art. 68
 Principio
@@ -844,14 +836,23 @@ Principio
 Il Gran Consiglio esercita la vigilanza sul Tribunale cantonale e sul Tribunale am ministrativo, come pure l'alta vigilanza sugli altri settori della giustizia.
 2
 Il Tribunale cantonale e il Tribunale amministrativo gli presentano ogni anno rapporto sulla loro attività.
+1)
+
+16
+
+CSC 370.100
+
+173.000
 3
+
 Il rapporto del Tribunale cantonale tratta anche dell'attività degli altri organi giudi ziari soggetti alla sua vigilanza.
 4
 I diritti d'informazione speciali si conformano alla legislazione sul Gran Consiglio.
 Art. 69
 Competenza
 1
-Il Gran Consiglio è competente per sanzioni disciplinari con le quali i giudici can tonali possono venire sospesi temporaneamente nelle loro funzioni o destituiti.
+Il Gran Consiglio è competente per sanzioni disciplinari con le quali i giudici del
+Tribunale cantonale e del Tribunale amministrativo possono venire sospesi temporaneamente nelle loro funzioni o destituiti. *
 2
 Le ulteriori sanzioni disciplinari possono essere pronunciate dalla commissione del
 Gran Consiglio competente per la giustizia.
@@ -866,11 +867,17 @@ Finanze e contabilità
 1
 Ogni tribunale gestisce le finanze e la contabilità secondo i principi del diritto can tonale sulla gestione finanziaria.
 2
-Il Tribunale cantonale approva il preventivo e il conto annuale dei tribunali distret tuali dopo l'esame da parte del Controllo cantonale delle finanze e su proposta di
-quest'ultimo.
+Il Tribunale cantonale esamina e approva il preventivo e il conto annuale dei tribu nali regionali. *
+2bis
+In seguito, il Controllo cantonale delle finanze esamina i preventivi e i conti annuali dei tribunali regionali, del Tribunale cantonale e del Tribunale amministrativo
+a destinazione della Commissione della gestione del Gran Consiglio. *
 3
-Esso disciplina in un'ordinanza i dettagli relativi alle finanze e alla contabilità dei
-tribunali distrettuali. Il Dipartimento competente per le finanze, il Controllo delle fi nanze e i tribunali distrettuali devono essere sentiti preventivamente.
+Il Tribunale cantonale disciplina in un'ordinanza i dettagli relativi alle finanze e alla
+contabilità dei tribunali regionali e delle autorità di conciliazione. Il Dipartimento
+competente per le finanze, il Controllo delle finanze e i tribunali regionali e le autorità di conciliazione devono essere sentiti preventivamente. *
+4
+In accordo con il Dipartimento competente per le finanze, il Tribunale cantonale e
+il Tribunale amministrativo possono, dietro indennizzo, delegare all'Amministrazione delle finanze compiti del settore finanze e contabilità. *
 Art. 72
 Spese giudiziarie
 1
@@ -884,12 +891,9 @@ spettano alla cassa del tribunale competente di prima istanza.
 17
 
 173.000
-Art. 73
-Assunzione delle spese
-1
-Per quanto le spese dell'amministrazione della giustizia non siano coperte da spese
-giudiziarie, pene pecuniarie, multe ed eventuali ulteriori introiti, esse sono a carico
-del Cantone.
+Art. 73 *
+
+…
 
 7. Disposizioni finali
 Art. 74
@@ -902,30 +906,36 @@ Art. 75
 Modifica di atti normativi
 1
 La modifica di leggi è disciplinata nell'appendice 2).
-Art. 76
+Art. 76 *
+
+…
+
+Art. 76a *
 Disposizioni transitorie
 1
-I membri dei tribunali distrettuali rimangono in carica nella loro funzione precedente fino allo scadere del loro mandato anche in caso di cambiamento del volume
-d'impiego, fatte salve le seguenti eccezioni:
-a)
-Con il consenso del Tribunale cantonale, il tribunale distrettuale può distribuire su più membri del tribunale distrettuale gli aumenti del volume d'impiego
-della vicepresidenza, fino al termine del periodo di carica.
-b)
-Il tribunale distrettuale Plessur nomina il giudice a titolo principale per il periodo di carica rimanente scegliendolo tra i giudici a titolo accessorio. Con il
-consenso del Tribunale cantonale, esso può distribuire su più membri del tribunale distrettuale l'aumento del volume d'impiego, fino al termine del periodo di carica.
-c)
-Le disposizioni relative alle attività accessorie fanno stato per il nuovo volume
-d'impiego dal momento dell'entrata in vigore 3) della presente legge.
-d)
-Per le nomine sostitutive fanno stato le disposizioni della presente legge.
-e)
-I cambiamenti relativi al numero di giudici diventano effettivi solo a partire
-dal prossimo periodo di carica.
+Fatto salvo il capoverso 2, i valori patrimoniali e gli impegni esistenti al momento
+dello scioglimento dei tribunali distrettuali passano senza indennizzo al Cantone.
 2
-I membri delle autorità di conciliazione in materia di locazione rimangono in carica
-fino allo scadere del loro mandato secondo il diritto previgente, fatte salve le se guenti eccezioni:
-a)
-il periodo di carica del presidente viene ridotto e scade al 31 dicembre 2010;
+Con l'entrata in vigore della presente legge, i fondi di proprietà dei distretti e delle
+corporazioni regionali, nonché i diritti reali limitati che servono ai tribunali regionali
+per l'adempimento dei loro compiti passano al Cantone dietro l'assunzione degli im pegni e dietro adeguato indennizzo. L'iscrizione nel registro fondiario avviene senza
+la riscossione di tasse su notificazione da parte del Cantone.
+3
+I contratti di lavoro tra i tribunali distrettuali o le autorità di conciliazione e i loro
+collaboratori esistenti al momento dell'entrata in vigore della presente legge vanno
+riformulati entro tre mesi con l'indicazione del nuovo datore di lavoro.
+4
+Con l'entrata in vigore della presente legge, tutte le competenze dei tribunali distrettuali passano ai tribunali regionali.
+5
+Per procedure pendenti dinanzi a un'autorità di conciliazione al momento
+dell'entrata in vigore della presente legge, dopo la chiusura della procedura di conciliazione la competenza risulta dal nuovo diritto.
+6
+Per procedure pendenti dinanzi a un tribunale al momento dell'entrata in vigore
+della presente legge, la competenza rimane invariata fino all'evasione definitiva.
+Art. 77
+Referendum ed entrata in vigore
+1
+La presente legge è soggetta a referendum facoltativo 3).
 1)
 2)
 3)
@@ -934,29 +944,15 @@ il periodo di carica del presidente viene ridotto e scade al 31 dicembre 2010;
 
 AGS 2006, FUC 2006, 4618 e AGS 2007, FUC 2007, 1040; CSC 173.000
 L'appendice non è contenuta nella CSC, vedi FUC 2010, 2598 segg.
-1° gennaio 2011
+l termine di referendum è scaduto inutilizzato il 29 settembre 2009
 
 173.000
-b)
-
-per le nuove nomine e le nomine sostitutive fanno stato le disposizioni della
-presente legge.
-3
-L'elezione dei membri delle giudicature di pace e dell'autorità di conciliazione in
-materia di parità dei sessi, nonché del giudice cantonale dei provvedimenti coercitivi
-si conforma alla presente legge. Il primo periodo di carica di queste autorità va dal
-1° gennaio 2011 al 31 dicembre 2012.
-Art. 77
-Referendum ed entrata in vigore
-1
-La presente legge è soggetta a referendum facoltativo 3).
 2
-Il Governo stabilisce la data dell'entrata in vigore 4).
 
-3)
-4)
+2)
 
-l termine di referendum è scaduto inutilizzato il 29 settembre 2009
+Il Governo stabilisce la data dell'entrata in vigore 2).
+
 Posta in vigore il 1° gennaio 2011 con DG del 21 dicembre 2010
 
 19
@@ -971,6 +967,61 @@ Decisione
 15.12.2015
 15.12.2015
 15.12.2015
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 20
 
@@ -981,6 +1032,61 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 atto normativo
@@ -989,6 +1095,61 @@ Art. 36 cpv. 3
 Art. 20 cpv. 3
 Art. 21 cpv. 1
 Art. 21 cpv. 1bis
+Art. 3 cpv. 2
+Art. 6 cpv. 2, c)
+Art. 6 cpv. 2, d)
+Art. 6 cpv. 2, e)
+Art. 6 cpv. 3
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 13 cpv. 3
+Art. 15 cpv. 5
+Art. 19 cpv. 3
+Art. 22 cpv. 4
+Art. 24
+Art. 29
+Art. 32
+Art. 32 cpv. 2
+Art. 33 cpv. 3
+Art. 34 cpv. 1
+Art. 34 cpv. 3
+Titolo 3.3.
+Art. 35
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 36 cpv. 3
+Art. 36 cpv. 4
+Art. 37 cpv. 2
+Art. 38 cpv. 1
+Art. 38 cpv. 2
+Art. 39 cpv. 1
+Art. 40 cpv. 2
+Art. 42 cpv. 1
+Art. 42 cpv. 2
+Art. 44
+Art. 45 cpv. 1
+Art. 45 cpv. 2
+Art. 46 cpv. 1
+Art. 46 cpv. 3
+Art. 47 cpv. 2
+Art. 48 cpv. 1
+Art. 49
+Art. 50 cpv. 1
+Art. 50 cpv. 2
+Art. 50 cpv. 3
+Art. 51 cpv. 1
+Art. 51 cpv. 2
+Art. 53 cpv. 1
+Art. 54 cpv. 1
+Art. 55
+Art. 56 cpv. 1
+Art. 56 cpv. 2
+Art. 56 cpv. 3
+Art. 57 cpv. 2
+Art. 61
+Art. 66 cpv. 1
+Art. 67 cpv. 1
 
 Cambiamento
 prima versione
@@ -997,51 +1158,541 @@ modifica
 modifica
 modifica
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+modifica
+modifica
+abrogazione
+abrogazione
+modifica titolo
+abrogazione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
 
 Rimando AGS
 2015-051
 2015-051
 2015-051
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+
+173.000
+Decisione
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+
+Entrata in vigore
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Elemento
+Art. 69 cpv. 1
+Art. 71 cpv. 2
+Art. 71 cpv. 2bis
+Art. 71 cpv. 3
+Art. 71 cpv. 4
+Art. 73
+Art. 76
+Art. 76a
+
+Cambiamento
+modifica
+modifica
+introduzione
+modifica
+introduzione
+abrogazione
+abrogazione
+introduzione
+
+Rimando AGS
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+
+21
 
 173.000
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 2
+Art. 6 cpv. 2, c)
+Art. 6 cpv. 2, d)
+Art. 6 cpv. 2, e)
+Art. 6 cpv. 3
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 13 cpv. 3
+Art. 15 cpv. 5
+Art. 19 cpv. 3
 Art. 20 cpv. 3
 Art. 21 cpv. 1
 Art. 21 cpv. 1bis
+Art. 22 cpv. 4
+Art. 24
+Art. 29
+Art. 32
+Art. 32 cpv. 2
+Art. 33 cpv. 3
+Art. 34 cpv. 1
+Art. 34 cpv. 3
+Titolo 3.3.
+Art. 35
+Art. 36 cpv. 1
+Art. 36 cpv. 2
 Art. 36 cpv. 2
 Art. 36 cpv. 3
+Art. 36 cpv. 3
+Art. 36 cpv. 4
+Art. 37 cpv. 2
+Art. 38 cpv. 1
+Art. 38 cpv. 2
+Art. 39 cpv. 1
+Art. 40 cpv. 2
+Art. 42 cpv. 1
+Art. 42 cpv. 2
+Art. 44
+Art. 45 cpv. 1
+Art. 45 cpv. 2
+Art. 46 cpv. 1
+Art. 46 cpv. 3
+Art. 47 cpv. 2
+Art. 48 cpv. 1
+Art. 49
+Art. 50 cpv. 1
+Art. 50 cpv. 2
+Art. 50 cpv. 3
+Art. 51 cpv. 1
+Art. 51 cpv. 2
+Art. 53 cpv. 1
+Art. 54 cpv. 1
+Art. 55
+Art. 56 cpv. 1
+Art. 56 cpv. 2
+Art. 56 cpv. 3
+Art. 57 cpv. 2
+Art. 61
+Art. 66 cpv. 1
+Art. 67 cpv. 1
+
+22
 
 Decisione
 16.06.2010
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 15.12.2015
 15.12.2015
 15.12.2015
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 04.12.2012
+02.02.2016
 04.12.2012
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 Entrata in vigore
 01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Cambiamento
 prima versione
 modifica
 modifica
+modifica
+modifica
+modifica
 introduzione
+introduzione
+introduzione
+modifica
+introduzione
+modifica
+modifica
+modifica
+introduzione
+modifica
+abrogazione
+abrogazione
+modifica titolo
+abrogazione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
 modifica
 modifica
 
 Rimando AGS
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 2015-051
 2015-051
 2015-051
--
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
 
-21
+173.000
+Elemento
+Art. 69 cpv. 1
+Art. 71 cpv. 2
+Art. 71 cpv. 2bis
+Art. 71 cpv. 3
+Art. 71 cpv. 4
+Art. 73
+Art. 76
+Art. 76a
+
+Decisione
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+
+Entrata in vigore
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Cambiamento
+modifica
+modifica
+introduzione
+modifica
+introduzione
+abrogazione
+abrogazione
+introduzione
+
+Rimando AGS
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+
+23
