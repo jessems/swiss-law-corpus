@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/78785/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/78786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 115.1
 Gesetz über die wirkungsorientierte
 Verwaltungsführung (WoV-G)
-Vom 3. September 2003 (Stand 1. Januar 2015)
+Vom 3. September 2003 (Stand 1. Januar 2017)
 
 Der Kantonsrat von Solothurn
-gestützt auf die Artikel 73, 74, 78 und 81 Absatz 1 der Kantonsverfassung 1)
+gestützt auf die Artikel 73, 74, 78 und 81 Absatz 1 der Kantonsverfassung1)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 4. März 2003 (RRB Nr. 2003/396)
 beschliesst:
@@ -23,7 +23,6 @@ beschliesst:
 1. Zweck, Gegenstand und Geltungsbereich
 § 1
 Zweck
-1
 Die wirkungsorientierte Verwaltungsführung verfolgt folgende Ziele:
 a)
 Ausrichtung des staatlichen Handelns auf seine Wirkungen;
@@ -43,9 +42,10 @@ b)
 Globalisierung der Budgetierung;
 c)
 Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
+1
+
 § 2
 Gegenstand
-1
 Dieses Gesetz regelt
 a)
 die Führung der Verwaltung,
@@ -53,13 +53,17 @@ b)
 die Haushaltführung sowie
 c)
 die Stellung und Aufgaben der Finanzkontrolle.
+
+1
+
 § 3
 Geltungsbereich
-1
 Dieses Gesetz gilt für die kantonale Verwaltung und die Gerichtsverwaltung.
 2
 Die Anwendung dieses Gesetzes auf die rechtlich selbständigen kantonalen Anstalten und auf die im Kanton Solothurn gelegenen und von ihm
 massgeblich subventionierten Spitäler richtet sich nach der Spezialgesetzgebung.
+
+1
 
 1)
 
@@ -73,7 +77,6 @@ GS 98, 185
 2. Wirkungsorientierte Führung
 § 4
 Grundsatz
-1
 Kantonsrat und Regierungsrat steuern die Verwaltung im Rahmen ihrer
 Kompetenzen über Wirkungsziele und Leistungsvorgaben sowie über Saldovorgaben. Sie kontrollieren die zielkonforme Verwendung der verfügbaren Mittel.
 2
@@ -88,14 +91,18 @@ die kurzfristigen Ziele im Voranschlag.
 3
 Die Saldovorgabe wird als Verpflichtungskredit, als Voranschlagskredit
 oder als Ertragsüberschussvorgabe beschlossen. Die Ertragsüberschussvorgabe verlangt einen positiven Saldo von Aufwand und Ertrag der Erfolgsrechnung in einem Globalbudget.*
+1
+
 § 5
 Verhältnis zur Rechtsetzung
-1
 Gesetz und Verordnung binden die Behörden bei der Steuerung von Leistungen und Finanzen.
+
+1
+
 § 6
 Wirkungszusammenhang
-1
-Die politische Planung und die Globalbudgets sind auf Wirkungsziele ausgerichtet, für welche nach Möglichkeit Wirkungsindikatoren festgelegt
+Die politische Planung und die Globalbudgets sind auf Wirkungsziele
+ausgerichtet, für welche nach Möglichkeit Wirkungsindikatoren festgelegt
 werden.
 2
 Beschränkt sich die Wirkungskontrolle auf Leistungsindikatoren, so ist der
@@ -103,13 +110,16 @@ Wirkungszusammenhang, der zwischen Leistung und Wirkung angenommen wird, zu begr
 3
 Mit dem Auftrag und dem Planungsbeschluss kann der Kantonsrat den
 Regierungsrat verpflichten, den Zusammenhang zwischen Zielen, Leistungen und Wirkungen in einem bestimmten Bereich zu ermitteln.
+1
+
 § 7
 Koppelung von Leistungen und Finanzen
-1
 Planung und Budgetierung gewährleisten den Zusammenhang von Leistungen und Finanzen.
+
+1
+
 § 8
 Controlling
-1
 Der Regierungsrat sorgt für ein systematisches Controlling auf allen Stufen der Verwaltung. Dieses bildet einen allseitig abgestimmten Steuerungsprozess von Zielfestlegung, Planung, Umsetzung und Kontrolle auf
 den Ebenen Regierung, Departemente und Dienststellen. Das Controlling
 bezieht sich auf Prozesse, Leistungen und Wirkungen sowie Finanzen; es
@@ -118,6 +128,9 @@ stützt sich auf ein System des Qualitätsmanagements.
 Ein stufengerechtes Berichtswesen unterstützt die Führung der Verwaltung durch Vorgesetzte und Regierungsrat sowie die Oberaufsicht durch
 den Kantonsrat. Es erfasst auch die gewerbliche Tätigkeit und die Aufträge
 an Dritte.
+
+1
+
 2
 
 115.1
@@ -126,9 +139,9 @@ an Dritte.
 Besondere Formen des Controllings betreffen die Substanzerhaltung des
 eingesetzten Finanz- und Verwaltungsvermögens bei Beteiligungen des
 Kantons und die Gewährleistung der Beitragsziele bei Staatsbeiträgen.
+
 § 9
 Wirkungsorientierung
-1
 Die Behörden des Kantons richten ihr Handeln auf die von Verfassung,
 Gesetz, Legislaturplan, integriertem Aufgaben- und Finanzplan und Voranschlag gesteckten Ziele aus.
 2
@@ -143,17 +156,20 @@ c)
 vorgängige Wirkungsabschätzungen;
 d)
 nachträgliche Wirkungsprüfungen.
+
+1
+
 § 10
 Leistungsorientierung
-1
 Die Verwaltung richtet ihre Tätigkeit auf Leistungen aus, die sie für die
 Öffentlichkeit erbringt.
 2
 Verwaltungsleistungen werden in der Regel als Produkte umschrieben,
 deren Umfang und Qualität im Rahmen der Produktegruppenziele vereinbart werden.
+1
+
 § 11
 Produkt
-1
 Das Produkt ist die selbständige Leistungseinheit, welche von ihrem Empfänger innerhalb oder ausserhalb der Verwaltung genutzt werden kann
 und sich als Kostenträger eignet.
 2
@@ -161,6 +177,8 @@ Das Produkt wird mit einer Aufgabe und mit Zielen umschrieben, welche
 Leistungsvorgaben enthalten. Die Erfüllung der Vorgaben wird mit Leistungsindikatoren überprüft.
 3
 Dem Produkt werden Kosten und Erlöse zugerechnet.
+1
+
 § 12
 Produktegruppe
 1
@@ -180,7 +198,6 @@ sie nicht bereits im Globalbudget enthalten sind.
 115.1
 § 13
 Globalbudget
-1
 Ein Globalbudget kann im Rahmen der Erfolgsrechnung erstellt werden.
 Es umfasst mindestens eine Produktegruppe und enthält einen Saldo von
 Aufwand und Ertrag sowie für jede Produktegruppe einen Leistungsauftrag. Der Leistungsauftrag legt die Ziele sowie die Indikatoren und Standards fest.*
@@ -196,26 +213,28 @@ erheblichen Einfluss nehmen kann, Globalbudgets ohne Leistungsauftrag
 bewilligt werden.
 5
 Globalbudgets werden mehrere Jahre umfassend mit Verpflichtungscharakter und auf ein Jahr als Bestandteil des Voranschlags beschlossen.
+1
+
 § 14
 Aufgabenbereich
-1
 Der Regierungsrat gliedert die Aufgaben des Kantons in Bereiche, die
 sachlich und politisch zusammenhängen. Die Aufgabenbereiche bilden die
 oberste Ebene der politischen Planung. Sie gliedern sich in Produktegruppen.
+1
 
 3. Steuerung durch den Kantonsrat
 3.1. Politische Planung
 § 15
 Legislaturplan
-1
 Der Legislaturplan umschreibt die politischen Schwerpunkte der Amtsperiode. Er gibt insbesondere Auskunft darüber, welche politischen Ziele mit
-welchen Verwaltungsleistungen und Ressourcen innerhalb welcher Frist erreicht werden sollen. Er enthält eine Prioritätenordnung für die geplanten
-Massnahmen und die Planung der Gesetzgebung.
+welchen Verwaltungsleistungen und Ressourcen innerhalb welcher Frist
+erreicht werden sollen. Er enthält eine Prioritätenordnung für die geplanten Massnahmen und die Planung der Gesetzgebung.
 2
 Der Regierungsrat erstellt den Legislaturplan und legt ihn dem Kantonsrat bis Ende Oktober des Wahljahres zur Kenntnisnahme vor.*
+1
+
 § 16
 Integrierter Aufgaben- und Finanzplan
-1
 Der integrierte Aufgaben- und Finanzplan ist eine rollende Planung; er
 wird vom Regierungsrat jährlich für das kommende Budgetjahr und die
 drei darauffolgenden Jahre erstellt. Er gewährleistet eine Gesamtschau der
@@ -227,15 +246,17 @@ Finanzplan des Vorjahres sowie innerhalb der Planperiode werden ausgewiesen und 
 3
 Zu Beginn der Legislatur ist der integrierte Aufgaben- und Finanzplan mit
 dem Legislaturplan inhaltlich abgestimmt.
+1
+
 4
 
 115.1
 4
 
 Der Regierungsrat legt den integrierten Aufgaben- und Finanzplan jährlich dem Kantonsrat zur Kenntnisnahme vor.
+
 § 17
 Planungsbeschluss
-1
 Mit dem Planungsbeschluss beauftragt der Kantonsrat den Regierungsrat,
 eine Staatsaufgabe in bestimmter Richtung zu entwickeln. Der Planungsbeschluss verpflichtet den Regierungsrat, den Legislaturplan, den integrierten Aufgaben- und Finanzplan oder die Planung in einzelnen Aufgabenbereichen im Sinne der Vorgabe zu erstellen oder anzupassen.
 2
@@ -245,35 +266,42 @@ Frist gesetzt, ist er innerhalb eines Jahres zu erfüllen.
 Der Planungsbeschluss geht der Planung des Regierungsrates vor. In begründeten Fällen kann der Regierungsrat davon abweichen.
 4
 Das Verfahren richtet sich nach dem Geschäftsreglement des Kantonsrates1).
+1
 
 3.2. Voranschlag und Geschäftsbericht
 § 18
 Budgetstruktur
-1
 Auf Antrag des Regierungsrates bestimmt der Kantonsrat die Aufgaben,
 zu welchen Globalbudgets erstellt werden, und umschreibt die Produktegruppen.*
 2
 Der Regierungsrat erstellt die Budgetstruktur aufgrund der Beschlüsse
 des Kantonsrates.*
+1
+
 § 19
 Kompetenzaufteilung
-1
 Der Kantonsrat bestimmt für jedes Globalbudget die Ziele der Produktegruppen und legt einen Saldo von Aufwand und Ertrag fest.*
 2
 Der Regierungsrat bestimmt die Produkte sowie die Indikatoren und
 Standards für die Produktegruppen. Er informiert den Kantonsrat darüber
 in seiner Botschaft.
+1
+
 § 20
 Mehrjährige Globalbudgets
-1
 Der Kantonsrat beschliesst für jedes Globalbudget die mehrjährigen Ziele
 der Produktegruppen und den Verpflichtungskredit oder die Ertragsüberschussvorgabe.*
+
+1
+
 § 21
 Rahmenglobalbudget
-1
-Der Kantonsrat kann mit einem Rahmenglobalbudget seine Voranschlagskompetenz für bestimmte Aufgaben für höchstens vier Jahre an den Regierungsrat delegieren.
+Der Kantonsrat kann mit einem Rahmenglobalbudget seine Voranschlagskompetenz für bestimmte Aufgaben für höchstens vier Jahre an
+den Regierungsrat delegieren.
 2
 Der Regierungsrat bestimmt jährlich den Leistungsauftrag und die Saldovorgabe.
+
+1
 
 1)
 
@@ -284,13 +312,14 @@ BGS 121.2.
 115.1
 § 22
 Budgetvorgaben
-1
 Zu Beginn des Budgetierungsprozesses erlässt der Regierungsrat auf der
 Grundlage des integrierten Aufgaben- und Finanzplans Budgetvorgaben
 zuhanden der Departemente. Er konsultiert dazu vorgängig die Finanzkommission des Kantonsrates.
+
+1
+
 § 23
 Voranschlag
-1
 Der Regierungsrat beantragt dem Kantonsrat jährlich den Voranschlag.
 2
 Der Voranschlag enthält Planwerte, insbesondere
@@ -316,6 +345,8 @@ die Spezialfinanzierungen.
 Beschliesst der Kantonsrat den Voranschlag bis Ende eines Jahres nicht, so
 unterbreitet der Regierungsrat in der nächsten Session einen neuen Voranschlag. Bis zum Beschluss über den Voranschlag durch den Kantonsrat ist
 der Regierungsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
+1
+
 § 23bis* Defizitbremse
 1
 Die Mehrheit der Mitglieder des Kantonsrates kann ausnahmsweise im
@@ -331,8 +362,7 @@ Geschäftsbericht
 1
 Der Regierungsrat unterbreitet dem Kantonsrat im jährlichen Geschäftsbericht die Leistungen und Finanzen des vergangenen Jahres zur Genehmigung.
 2
-Der Geschäftsbericht liefert in knapper Form einen Vergleich der Vorgaben mit den Leistungen der Departemente und Dienststellen. Als Vorgaben
-dienen die Ziele und Massnahmen aus dem Legislaturplan, dem integrierten Aufgaben- und Finanzplan sowie dem Voranschlag.
+Der Geschäftsbericht liefert in knapper Form einen Vergleich der Vorgaben mit den Leistungen der Departemente und Dienststellen. Als Vorgaben dienen die Ziele und Massnahmen aus dem Legislaturplan, dem integrierten Aufgaben- und Finanzplan sowie dem Voranschlag.
 3
 Der Geschäftsbericht weist für sämtliche Produktegruppen die Leistungen
 und Finanzen aus, kommentiert die vergangenen und künftigen Entwicklungen und weist auf besondere Ereignisse und neue oder veränderte
@@ -380,8 +410,8 @@ Das Verfahren richtet sich nach dem Geschäftsreglement des Kantonsrates1).
 Departemente
 § 25
 Führungsgrundsätze, Führungsinstrumente
-1
-Der Regierungsrat führt die Verwaltung nach den Grundsätzen der Rechtmässigkeit, Bürgernähe, Effizienz und Wirkungsorientierung.
+Der Regierungsrat führt die Verwaltung nach den Grundsätzen der
+Rechtmässigkeit, Bürgernähe, Effizienz und Wirkungsorientierung.
 2
 Der Regierungsrat, seine Mitglieder und der Staatsschreiber oder die
 Staatsschreiberin
@@ -394,9 +424,16 @@ schaffen und unterhalten zeitgemässe Führungs- und Organisationsinstrumente;
 c)
 bestimmen die Leitlinien ihrer Führung, geben der Verwaltung Ziele
 vor und setzen Prioritäten;
-d)
+d)*
 beurteilen die Verwaltungstätigkeit und überprüfen periodisch die
-Erreichung der vorgegebenen Ziele.
+Erreichung der vorgegebenen Ziele;
+e)*
+sorgen, soweit möglich, für eine geringe Regelungsdichte der Erlasse
+und eine geringe administrative Belastung von Privatpersonen und
+Organisationen.
+
+1
+
 § 26
 Koordination
 1
@@ -405,8 +442,6 @@ der Tätigkeiten zwischen den Departementen und der Staatskanzlei.
 2
 Die Staatskanzlei plant und koordiniert die departementsübergreifenden
 Geschäfte, sofern nicht ein Departement dafür zuständig oder damit beauftragt ist.
-3
-Im Übrigen sorgen alle Beteiligten von sich aus für eine rechtzeitige gegenseitige Information und geeignete Koordination der Verwaltungstätigkeit.
 
 1)
 
@@ -415,6 +450,9 @@ BGS 121.1.
 7
 
 115.1
+3
+Im Übrigen sorgen alle Beteiligten von sich aus für eine rechtzeitige gegenseitige Information und geeignete Koordination der Verwaltungstätigkeit.
+
 § 27
 Jahresplan
 1
@@ -429,18 +467,20 @@ weist ihnen die Saldovorgaben zu. Er kann Globalbudgets auf mehrere
 Dienststellen aufteilen.
 § 29
 Jahreskontrakte
-1
 Aufgrund von Legislaturplan, integriertem Aufgaben- und Finanzplan,
 Jahresplan, Globalbudget sowie der Leistungs- und Saldozuweisung durch
 den Regierungsrat vereinbaren der Departementsvorsteher oder die Departementsvorsteherin mit den eigenen Dienststellen sowie mit den öffentlichen und privaten Leistungserbringern deren Aufgaben, Kompetenzen und Verantwortung.
+
+1
+
 § 30
 Reserveverwendung für Anreizsystem
-1
 Der Regierungsrat kann durch Verordnung festlegen, dass bei effizienter
 Leistungserbringung angemessene Anteile der gegenüber dem Voranschlag erzielten Minderaufwendungen oder Mehrerträge den Dienststellen, die mit Globalbudgets geführt werden, für die Verwendung in den
 Folgejahren zur Verfügung gestellt werden.
 2
-Er folgt bei der Schaffung von kollektiven Anreizsystemen folgenden Leitlinien:
+Er folgt bei der Schaffung von kollektiven Anreizsystemen folgenden
+Leitlinien:
 a)
 Die Verwendung erfolgt für betriebliche Zwecke;
 b)
@@ -460,29 +500,35 @@ Mitarbeiter ausgeschüttet werden;
 g)
 Leistungsbereinigte Mehraufwendungen oder Mindererträge der
 Vorjahre sind auszugleichen.
+1
+
+8
+
+115.1
 § 31
 Gewerbliche Tätigkeit
 1
 Dienststellen können mit Bewilligung des Regierungsrates gewerbliche
-Leistungen an Dritte erbringen, soweit diese mit den Hauptaufgaben in einem sachlichen Zusammenhang stehen und im Vergleich zu den Hauptaufgaben lediglich von geringem Umfang sind. Sie stellen dafür auf der
+Leistungen an Dritte erbringen, soweit diese mit den Hauptaufgaben in
+einem sachlichen Zusammenhang stehen und im Vergleich zu den Hauptaufgaben lediglich von geringem Umfang sind. Sie stellen dafür auf der
 Grundlage sämtlicher anrechenbarer Kosten zu marktgerechten Preisen
 Rechnung.
 2
-Die gewerbliche Tätigkeit darf die Erfüllung der Hauptaufgaben nicht beeinträchtigen.
-8
-
-115.1
+Die gewerbliche Tätigkeit darf die Erfüllung der Hauptaufgaben nicht
+beeinträchtigen.
 § 32
 Aufträge an Dritte
 1
-Der Regierungsrat regelt in einer Verordnung die Vergabe von Teilleistungen nach aussen, welche für die Erfüllung von Leistungsaufträgen der Verwaltung erforderlich sind und von Dritten besser erfüllt werden können.
+Der Regierungsrat regelt in einer Verordnung die Vergabe von Teilleistungen nach aussen, welche für die Erfüllung von Leistungsaufträgen der
+Verwaltung erforderlich sind und von Dritten besser erfüllt werden können.
 2
 Soll die Erstellung einer selbständigen Leistung, insbesondere eines ganzen Produkts, an Dritte übertragen werden, ist dafür eine gesetzliche
 Grundlage erforderlich.
 § 33
 Interne Leistungsbezüge und -verrechnungen
 1
-Der Regierungsrat bestimmt, welche Leistungen verwaltungsintern zu beziehen sind.
+Der Regierungsrat bestimmt, welche Leistungen verwaltungsintern zu
+beziehen sind.
 2
 Verwaltungsinterne Leistungen werden verrechnet, wenn dies für die
 Kostentransparenz, für die Rechnungsstellung gegenüber Dritten, für die
@@ -495,11 +541,10 @@ Erbringt eine Dienststelle verwaltungsinterne Leistungen in Konkurrenz
 zu privaten Anbietern, so berechnet sie die Preise marktgerecht und auf
 der Grundlage sämtlicher anrechenbarer Kosten.
 § 33bis* Abschluss von Programmvereinbarungen
-1
-Der Regierungsrat kann in den vom Bundesrecht bezeichneten Sachgebieten Programmvereinbarungen mit dem Bund abschliessen unter Vorbehalt
-der Genehmigung des Kredites durch den Kantonsrat.
+Der Regierungsrat kann in den vom Bundesrecht bezeichneten Sachgebieten Programmvereinbarungen mit dem Bund abschliessen unter Vorbehalt der Genehmigung des Kredites durch den Kantonsrat.
 2
 Der Kantonsrat bewilligt Ausgaben im Zusammenhang mit Programmvereinbarungen abschliessend.
+1
 
 5. Haushaltführung
 5.1. Rechnungslegung
@@ -507,7 +552,11 @@ Der Kantonsrat bewilligt Ausgaben im Zusammenhang mit Programmvereinbarungen abs
 Zweck und Grundsätze
 1
 Die Rechnungslegung vermittelt ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage.
+9
+
+115.1
 2
+
 Die Grundsätze der ordnungsgemässen Rechnungslegung und Buchführung sind:
 a)
 Die Rechnungslegung beruht auf der Annahme, dass der Kanton mit
@@ -516,36 +565,34 @@ bestehen bleibt. Die Bilanzierung erfolgt deshalb zu Fortführungswerten.
 b)
 Die Rechnungslegung folgt insbesondere den Grundsätzen der Verständlichkeit, Wesentlichkeit, der Zuverlässigkeit, der Stetigkeit in
 der Darstellung und Bewertung, der Bruttoverbuchung und der periodengerechten Zuordnung von Aufwand und Ertrag.
-
-9
-
-115.1
 c)
-d)
-
-e)
-
 Die Grundsätze ordnungsgemässer Buchführung sind insbesondere:
 Die Vollständigkeit, die Richtigkeit, das Dokumentationsprinzip und
 die Klarheit der Buchführung.
+d)
 Für den Voranschlag und die Rechnung gelten insbesondere die
 Grundsätze der Gesetzmässigkeit, der Jährlichkeit, der Vorherigkeit,
-der Genauigkeit und der qualitativen und quantitativen Bindung sowie Spezifikation der Kredite.
+der Genauigkeit und der qualitativen und quantitativen Bindung
+sowie Spezifikation der Kredite.
+e)
 Das Finanz- und Rechnungswesen entspricht anerkannten Normen
 der Rechnungslegung. Der Regierungsrat bezeichnet das zugrunde
 liegende Regelwerk.
 
 § 35
 Rechnungsarten
-1
 Die finanzpolitische Steuerung des Finanzhaushaltes erfolgt hauptsächlich über die Erfolgs- und die Investitionsrechnung.
 2
-Leistungen und Finanzen der Verwaltung werden über die geplanten Produktegruppenergebnisse gesteuert.
+Leistungen und Finanzen der Verwaltung werden über die geplanten
+Produktegruppenergebnisse gesteuert.
+1
+
 § 36
 Revisionstauglichkeit
 1
 Der Regierungsrat und die Verwaltung stellen die Revisionstauglichkeit
-des Finanz- und Rechnungswesens und der Finanzinformationssysteme sicher.
+des Finanz- und Rechnungswesens und der Finanzinformationssysteme
+sicher.
 2
 Der Regierungsrat regelt die Aufbewahrung der Belege.
 
@@ -566,30 +613,35 @@ e)*
 den Anhang.
 § 38
 Erfolgsrechnung
-1
 Die Erfolgsrechnung enthält den Aufwand und Ertrag eines Kalenderjahres. Sie weist das Betriebsergebnis, das nichtbetriebliche Ergebnis, die aussergewöhnlichen Positionen sowie das Gesamtergebnis aus.
+
+1
+
+10
+
+115.1
 2
+
 Der Saldo der Erfolgsrechnung verändert das Eigenkapital oder den Verlustvortrag.
+
 § 39
 Investitionsrechnung
-1
 Die Investitionsrechnung enthält Finanzvorfälle, die bedeutende eigene
 oder subventionierte Vermögenswerte mit mehrjähriger Nutzungsdauer
 schaffen.
 2
-Der Saldo der Investitionsrechnung (Nettoinvestitionen) verändert die Aktiven im Verwaltungsvermögen der Bilanz.
+Der Saldo der Investitionsrechnung (Nettoinvestitionen) verändert die
+Aktiven im Verwaltungsvermögen der Bilanz.
 3
 Der Regierungsrat bestimmt durch Verordnung, ab welchem Mindestbetrag die Investitionsrechnung zu belasten ist.
-10
+1
 
-115.1
 § 40
 Bilanz
 1
 Die Bilanz umfasst die Aktiven und Passiven.
 § 41
 Aktiven
-1
 Die Aktiven setzen sich zusammen aus dem Finanzvermögen, dem Verwaltungsvermögen sowie allfälligen Verlustvorträgen aus den Spezialfinanzierungen und dem allgemeinen Finanzhaushalt.
 2
 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der Erfüllung der öffentlichen Aufgaben dienen.
@@ -602,15 +654,18 @@ des Fremdkapitals und der Verpflichtungen für Spezialfinanzierungen.
 Der Regierungsrat entscheidet über das Finanzvermögen und veranlasst
 die Überführung von nicht mehr benötigtem Verwaltungsvermögen in das
 Finanzvermögen.
+1
+
 § 42
 Passiven
-1
 Die Passiven setzen sich zusammen aus dem Fremdkapital, den Verpflichtungen für Spezialfinanzierungen sowie dem allfälligen Eigenkapital.
 2
 Das Eigenkapital entspricht dem Vermögen, das die Verpflichtungen
 übersteigt.
-§ 42bis* Bilanzierung
+
 1
+
+§ 42bis* Bilanzierung
 Vermögenswerte im Finanzvermögen werden bilanziert, wenn sie einen
 künftigen wirtschaftlichen Nutzen bringen und ihr Wert verlässlich ermittelt werden kann.
 2
@@ -621,10 +676,15 @@ Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu
 einem Mittelabfluss führen wird und ihr Wert verlässlich ermittelt werden
 kann.
 4
-Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
+Rückstellungen werden gebildet für bestehende Verpflichtungen, bei
+denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
+1
+
+11
+
+115.1
 § 43
 Spezialfinanzierungen
-1
 Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie sind zeitlich zu befristen und periodisch auf ihre Notwendigkeit zu überprüfen.
 2
 Sämtliche durch die Verwaltung der Spezialfinanzierung verursachten
@@ -637,24 +697,19 @@ Er ist zu verzinsen.
 Das Eigenkapital von Spezialfinanzierungen ist zu verzinsen, falls
 a)
 das Gesetz eine Verzinsung ausdrücklich vorsieht;
-
-11
-
-115.1
 b)
-
 die Spezialfinanzierung nicht ausschliesslich durch staatliche Mittel
 geäufnet wird.
-Der Kantonsrat kann mit Wirkung auf ein Jahr auf die Verzinsung des
-Eigenkapitals der Spezialfinanzierungen gemäss Buchstabe b) verzichten.
+Der Kantonsrat kann mit Wirkung auf ein Jahr auf die Verzinsung des Eigenkapitals der Spezialfinanzierungen gemäss Buchstabe b) verzichten.
 5
 Spezialfinanzierungen können Bestandteil von Globalbudgets sein.
 6
 Der Kantonsrat bewilligt Bruttoentnahmen aus der Spezialfinanzierung
 und erteilt dafür in der Regel einen Leistungsauftrag.
+1
+
 § 44
 Legate und unselbständige Stiftungen
-1
 Legate und unselbständige Stiftungen sind Vermögen des Kantons ohne
 eigene Rechtspersönlichkeit, das ihm Private freiwillig für einen bestimmten Verwendungszweck übertragen.
 2
@@ -663,11 +718,13 @@ der Zweckbestimmung zur Erfüllung gesetzlicher Aufgaben des Kantons
 ergänzend verwendet werden.
 3
 Legate und unselbständige Stiftungen, deren Zweckbestimmung entfällt
-oder nicht mehr sachgerecht verfolgt werden kann, werden durch den Regierungsrat mit anderen Legaten oder unselbständigen Stiftungen mit
+oder nicht mehr sachgerecht verfolgt werden kann, werden durch den
+Regierungsrat mit anderen Legaten oder unselbständigen Stiftungen mit
 ähnlicher Zweckbestimmung zusammengelegt.
+1
+
 § 45
 Anhang
-1
 Der Anhang der Jahresrechnung*
 a)*
 nennt das auf die Rechnungslegung anzuwendende Regelwerk und
@@ -684,11 +741,21 @@ f)*
 zeigt Einzelheiten über Kapitalanlagen in einem Anlagespiegel auf;
 g)*
 enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind.
+
+1
+
 § 46
 Bewertung des Fremdkapitals und des Finanzvermögens*
+Das Fremdkapital und das Finanzvermögen werden zum Nominalwert
+bewertet.*
+
 1
-Das Fremdkapital und das Finanzvermögen werden zum Nominalwert bewertet.*
+
+12
+
+115.1
 2
+
 Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird zu Verkehrswerten zum Zeitpunkt des Zugangs bilanziert. Folgebewertungen erfolgen
 zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische
 Neubewertung der Finanzanlagen jährlich, der übrigen Anlagen periodisch
@@ -697,24 +764,21 @@ stattfindet.*
 Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.*
 4
 …*
-
-12
-
-115.1
 § 47
 Bewertung und Abschreibungen des Verwaltungsvermögens*
-1
 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- oder Herstellkosten bilanziert. Entstehen keine Kosten oder wurde kein Preis bezahlt, wird der Verkehrswert als Anschaffungskosten bilanziert.*
 2
 Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer linear abgeschrieben. Es ist eine Anlagenbuchhaltung zu führen. Der Regierungsrat regelt die Einzelheiten.*
 3
 Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.*
+1
+
 § 48
 Geldflussrechnung
 1
 Die Geldflussrechnung gibt Auskunft über die Liquiditätsentwicklung und
 deren Ursachen. Sie zeigt dabei die Herkunft und die Verwendung der
-Geld- und geldnahen Mittel auf, unterteilt nach Betriebs-, Investitions- sowie Finanzierungstätigkeit.
+Geld- und geldnahen Mittel auf, unterteilt nach Betriebs-, Investitionssowie Finanzierungstätigkeit.
 § 49
 Besondere Rechnungsmodelle
 1
@@ -723,36 +787,39 @@ Der Regierungsrat kann die Anwendung von besonderen Rechnungsmodellen in einer V
 5.3. Produktegruppenergebnisse
 § 50
 Inhalt
-1
 Die Produktegruppenergebnisse stellen alle Leistungen des Kantons systematisch dar und verknüpfen sie mit Kosten und Erlösen. Sie beruhen auf
 der Definition von Produkten und Produktegruppen und umschreiben dafür die Leistungsaufträge in Form von Wirkungs- und Leistungszielen sowie
 die Indikatoren und Standards.
 
+1
+
 5.4. Ausgaben
 § 51
 Begriff der Ausgabe
-1
 Als Ausgabe gilt die dauernde Bindung staatlicher Mittel des Finanzvermögens für die Erfüllung öffentlicher Aufgaben.
 2
 Eine Ausgabe führt in der Erfolgsrechnung zum Verzehr von Mitteln, in
 der Investitionsrechnung zur Vermehrung des Verwaltungsvermögens.
+
+1
+
+13
+
+115.1
 § 52
 Voraussetzung für Ausgabenbewilligung
-1
 Jede Ausgabe setzt eine Rechtsgrundlage, einen Voranschlagskredit sowie eine Ausgabenbewilligung des zuständigen Organs voraus.
 2
 Neue Ausgaben, welche der Kantonsrat im Rahmen seiner Kompetenz
 bewilligt, ersetzen die Rechtsgrundlage.
+1
+
 § 53
 Einmalige Ausgaben
 1
 Bei einmaligen Ausgaben bestimmt sich die Ausgabenbefugnis nach der
 Gesamtausgabe für den gleichen Gegenstand.
-13
-
-115.1
 2
-
 Ausgaben, die sich gegenseitig bedingen, müssen zusammengerechnet
 werden. In die Ausgabenbewilligung sind diejenigen Ausgaben aufzunehmen, die in einem sachlichen und zeitlichen Zusammenhang stehen.
 3
@@ -762,14 +829,15 @@ Für die Bestimmung der Ausgabenbefugnis wird auf die Nettoausgabe
 abgestellt.
 § 54
 Wiederkehrende Ausgaben
-1
 Ausgaben, die einer fortgesetzten Aufgabe dienen, sind wiederkehrende
 Ausgaben.
 2
 Für die Bestimmung der Ausgabenbefugnis bei wiederkehrenden Ausgaben wird auf die Nettoausgabe abgestellt, die in einem Jahr anfällt.
+
+1
+
 § 55
 Neue und gebundene Ausgaben
-1
 Eine Ausgabe gilt als gebunden, wenn sie
 a)
 durch einen Rechtssatz oder ein Gerichtsurteil grundsätzlich und
@@ -787,11 +855,15 @@ Mietobjekten untergebrachte Verwaltungseinheiten anfallen oder
 f)
 zum Ersatz bestehender, technisch überalterter oder defekter Einrichtungen und Anlagen erforderlich ist.
 2
-Eine Ausgabe gilt im Übrigen als neu, wenn dem für die Ausgabenbewilligung zuständigen Organ bezüglich der Höhe, dem Zeitpunkt der Vornahme oder anderer wesentlicher Modalitäten eine verhältnismässig gros-se
-Handlungsfreiheit zusteht.
+Eine Ausgabe gilt im Übrigen als neu, wenn dem für die Ausgabenbewilligung zuständigen Organ bezüglich der Höhe, dem Zeitpunkt der Vornahme oder anderer wesentlicher Modalitäten eine verhältnismässig grosse Handlungsfreiheit zusteht.
 3
 Bewilligungen von Ausgaben sind ab einer vom Regierungsrat zu bestimmenden Höhe mit einer Wirtschaftlichkeitsrechnung zu versehen.
 
+1
+
+14
+
+115.1
 5.5. Kreditarten
 § 56
 Verpflichtungskredit
@@ -803,16 +875,12 @@ einen bestimmten Zweck oder
 b)
 die Erfüllung eines Leistungsauftrages
 finanzielle Verpflichtungen einzugehen, deren Abwicklung sich über mehrere Jahre erstreckt.
-
-14
-
-115.1
 2
-
 Der Verpflichtungskredit nach Absatz 1 Buchstabe a) ist insbesondere für
 Investitionen, Investitionsbeiträge, nicht wiederkehrende Betriebsbeiträge
 sowie Eventualverpflichtungen einzuholen. Die jährlichen Fälligkeiten sind
-brutto als Voranschlagskredite zu bewilligen, sofern sie nicht Teil eines Verpflichtungskredites nach Absatz 1 Buchstabe b) sind.
+brutto als Voranschlagskredite zu bewilligen, sofern sie nicht Teil eines
+Verpflichtungskredites nach Absatz 1 Buchstabe b) sind.
 3
 Der im Zusammenhang mit einem Globalbudget bewilligte Verpflichtungskredit nach Absatz 1 Buchstabe b entspricht dem Saldo von Aufwand
 und Ertrag der Erfolgsrechnung. Die jährlichen Fälligkeiten sind netto als
@@ -827,25 +895,27 @@ Ein Verpflichtungskredit nach Absatz 1 Buchstabe b) verfällt am Ende der
 Globalbudgetperiode.
 § 57
 Zusatzkredit
-1
 Ein Zusatzkredit ist einzuholen, wenn sich vor oder während der Ausführung eines Vorhabens oder während der Globalbudgetperiode zeigt, dass
 der bewilligte Verpflichtungskredit nicht ausreicht.
 2
-Mit dem gleichen Verfahren ist die Zustimmung einzuholen, wenn ein Ertragsüberschuss nicht erreicht wird.
+Mit dem gleichen Verfahren ist die Zustimmung einzuholen, wenn ein
+Ertragsüberschuss nicht erreicht wird.
 3
 Für teuerungs- oder währungsbedingte Mehrausgaben muss kein Zusatzkredit eingeholt werden, falls die Ausgabenbewilligung eine Preisstandsoder Wechselkursklausel enthält.
 4
 Der Zusatzkredit kann im Verfahren nach § 60 dringlich bewilligt werden,
 wenn eine nicht voraussehbare, unaufschiebbare und notwendige Aufgabe erfüllt werden muss.
+1
+
 § 58
 Voranschlagskredit
-1
 Mit dem Voranschlagskredit wird der Regierungsrat ermächtigt, bis zum
 festgelegten Betrag Ausgaben zu tätigen
 a)
 für den bezeichneten Zweck oder
 b)
-im Rahmen eines Globalbudgets per Saldo unter Einhaltung der festgelegten Leistungen.
+im Rahmen eines Globalbudgets per Saldo unter Einhaltung der
+festgelegten Leistungen.
 Er kann diese Befugnis übertragen.
 2
 Nicht beanspruchte Voranschlagskredite verfallen unter Vorbehalt von
@@ -854,21 +924,23 @@ Absatz 3 am Ende des Rechnungsjahres.
 Der Regierungsrat kann nicht beanspruchte Voranschlagskredite den Reserven zuweisen, wenn
 a)
 eine projektbedingte Verzögerung eintritt;
+1
+
+15
+
+115.1
 b)
+
 im Rahmen eines Globalbudgets Leistungen erst im Folgejahr erbracht werden können oder
 c)
 bei Einhaltung der Leistungsziele ein Minderaufwand oder Mehrertrag gegenüber dem Voranschlag erzielt wurde.
 4
 Der Regierungsrat regelt die Zuweisung nicht beanspruchter Voranschlagskredite in die Reserven in einer Verordnung.
 5
-Veränderungen der Reserve werden dem Kantonsrat im Anhang zum Geschäftsbericht zur Kenntnis gebracht.
-
-15
-
-115.1
+Veränderungen der Reserve werden dem Kantonsrat im Anhang zum
+Geschäftsbericht zur Kenntnis gebracht.
 § 59
 Nachtragskredit
-1
 Ein Nachtragskredit ist zu beantragen, wenn
 a)
 der Voranschlag keinen Kredit enthält oder wenn ein Voranschlagskredit nicht ausreicht, um eine nicht voraussehbare, unaufschiebbare und notwendige Aufgabe zu erfüllen;
@@ -891,8 +963,7 @@ b)
 wenn die Mehrausgabe durch vermehrte, den gleichen Gegenstand
 betreffende Einnahmen oder durch erhöhte Beiträge gedeckt ist;
 c)
-wenn ein Aufwandüberschuss höher oder ein Ertragsüberschuss
-tiefer ausfällt, als in der Vorgabe beschlossen wurde, die Differenz
+wenn ein Aufwandüberschuss höher oder ein Ertragsüberschuss tiefer ausfällt, als in der Vorgabe beschlossen wurde, die Differenz
 aber durch Reserven gedeckt werden kann;
 d)*
 …
@@ -901,40 +972,44 @@ wenn die jährliche Saldovorgabe innerhalb eines Rahmenglobalbudgets nicht einge
 5
 Nachtragskredite nach Absatz 4 Buchstabe c sind dem Kantonsrat zur
 Kenntnis zu bringen.*
+1
+
 § 60
 Dringlicher Nachtragskredit
-1
 Nachtragskredite in der Kompetenz des Kantonsrates, deren Bewilligung
 keinen Aufschub erlaubt, dürfen vor der Bewilligung durch den Kantonsrat
 beansprucht werden, wenn die Finanzkommission zustimmt.
 2
-Die Zustimmung liegt vor, wenn kein Mitglied der Finanzkommission innert 10 Tagen seit der Zustellung des Regierungsratsbeschlusses dagegen
+Die Zustimmung liegt vor, wenn kein Mitglied der Finanzkommission
+innert 10 Tagen seit der Zustellung des Regierungsratsbeschlusses dagegen
 Einspruch erhebt.
 3
-Über Einsprachen entscheidet die Finanzkommission. Lehnt sie die vorzeitige Beanspruchung des Nachtragskredites ab, kann der Regierungsrat diesen im Verfahren nach § 59 dem Kantonsrat beantragen.
+Über Einsprachen entscheidet die Finanzkommission. Lehnt sie die vorzeitige Beanspruchung des Nachtragskredites ab, kann der Regierungsrat
+diesen im Verfahren nach § 59 dem Kantonsrat beantragen.
 
+1
+
+16
+
+115.1
 6. Finanzkontrolle
 6.1. Stellung und Organisation
 § 61
 Stellung
 1
 Die Finanzkontrolle ist das oberste Fachorgan der Finanzaufsicht.
-
-16
-
-115.1
 2
-
 Sie unterstützt
 a)
 den Kantonsrat, insbesondere seine Finanzkommission, bei der Ausübung der Oberaufsicht über die Verwaltung und
 b)
-den Regierungsrat, die Departemente, die Gerichtsverwaltungskommission und die selbständigen öffentlich-rechtlichen Anstalten bei
-der Ausübung der Dienstaufsicht über die Verwaltungen.
+den Regierungsrat, die Departemente, die Gerichtsverwaltungskommission und die selbständigen öffentlich-rechtlichen Anstalten
+bei der Ausübung der Dienstaufsicht über die Verwaltungen.
 3
-Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ihrer Revisionstätigkeit nur Verfassung und Gesetz verpflichtet.
+Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in
+ihrer Revisionstätigkeit nur Verfassung und Gesetz verpflichtet.
 4
-Sie legt jährlich ein Revisionsprogramm fest und bringt dieses der Finanzkommission, dem Regierungsrat sowie auszugsweise der Gerichtsverwaltungskommission und den obersten Organen der selbständigen öffentlich-rechtlichen Anstalten zur Kenntnis. Sie kann darüber hinaus unangemeldete Revisionen durchführen.
+Sie legt jährlich ein Revisionsprogramm fest und bringt dieses der Finanzkommission, dem Regierungsrat sowie auszugsweise der Gerichtsverwaltungskommission und den obersten Organen der selbständigen öffentlichrechtlichen Anstalten zur Kenntnis. Sie kann darüber hinaus unangemeldete Revisionen durchführen.
 5
 Der Regierungsrat regelt die administrative Zuordnung der Finanzkontrolle in einer Verordnung.
 § 62
@@ -964,13 +1039,6 @@ Revisionsaufgaben wahrnehmen.
 5
 Die Revisionstätigkeit bei Organisationen und Personen, die kantonale
 Leistungen empfangen, erfolgt in Koordination mit dem für die Überwachung dieser Leistungen zuständigen Departement.
-§ 63
-Leitung
-1
-Die Finanzkontrolle wird von einer Fachperson geleitet, welche über ausgewiesene Revisionskenntnisse verfügt.
-2
-Der Kantonsrat wählt den Chef oder die Chefin der Finanzkontrolle auf
-Antrag des Regierungsrates.
 
 1)
 
@@ -979,12 +1047,20 @@ BGS 131.1.
 17
 
 115.1
+§ 63
+Leitung
+Die Finanzkontrolle wird von einer Fachperson geleitet, welche über ausgewiesene Revisionskenntnisse verfügt.
+2
+Der Kantonsrat wählt den Chef oder die Chefin der Finanzkontrolle auf
+Antrag des Regierungsrates.
 3
-
-Der Regierungsrat kann das Dienstverhältnis des Chefs oder der Chefin Finanzkontrolle aus wichtigen Gründen nach § 28 Gesetz über das Staatspersonal1) auflösen. Die Auflösung des Dienstverhältnisses bedarf der Genehmigung durch den Kantonsrat. Der Rechtsschutz richtet sich im übrigen
-nach dem Gesetz über das Staatspersonal 2) und dem Gesetz über die Gerichtsorganisation3).
+Der Regierungsrat kann das Dienstverhältnis des Chefs oder der Chefin
+Finanzkontrolle aus wichtigen Gründen nach § 28 Gesetz über das Staatspersonal1) auflösen. Die Auflösung des Dienstverhältnisses bedarf der Genehmigung durch den Kantonsrat. Der Rechtsschutz richtet sich im übrigen
+nach dem Gesetz über das Staatspersonal2) und dem Gesetz über die Gerichtsorganisation3).
 4
 Der Regierungsrat legt die Besoldung des Chefs oder der Chefin der Finanzkontrolle fest.
+1
+
 § 64
 Personal
 1
@@ -995,41 +1071,42 @@ Der Chef oder die Chefin der Finanzkontrolle ist mit der Anstellung des
 Personals beauftragt.
 § 65
 Zusammenarbeit mit Dritten
-1
 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen Personal nicht gewährleistet werden kann.
 2
 Die Finanzkontrolle kann zur gemeinsamen Lösung von Aufgaben mit
 privaten oder öffentlichen Institutionen zusammenarbeiten.
+1
+
 § 66
 Haushaltsführung
-1
 Der Regierungsrat übernimmt den Voranschlag der Finanzkontrolle unverändert.
 2
 Die Finanzkontrolle vollzieht ihren Voranschlag selbständig.
+1
+
 § 67
 Verrechnung der Leistungen
-1
 Die Verrechnung der Leistungen der Finanzkontrolle richtet sich nach
 § 33.
+
+1
+
 § 68
 Revisionsstelle
-1
 Die Finanzkommission beauftragt eine externe Revisionsstelle mit der
 Prüfung des Geschäftsberichtes. Die periodische Qualitäts- und Leistungsbeurteilung der Finanzkontrolle erfolgt durch die Finanzkommission. Diese
 kann eine aussenstehende Stelle damit beauftragen.
+
+1
+
 § 69
 Geschäftsverkehr
-1
 Die Finanzkontrolle verkehrt direkt
 a)
 mit denjenigen Stellen, die ihrer Aufsicht unterstehen;
-b)
-mit der Finanzkommission;
-c)
-mit dem Vorsteher oder der Vorsteherin der Departemente.
-2
-Die Finanzkommission und der Vorsteher oder die Vorsteherin der Departemente laden den Chef oder die Chefin der Finanzkontrolle periodisch zu
-einer Aussprache ein.
+
+1
+
 1)
 2)
 3)
@@ -1040,23 +1117,31 @@ BGS 126.1.
 BGS 126.1.
 BGS 125.12.
 
-6.2. Grundsätze
-
 115.1
+b)
+mit der Finanzkommission;
+c)
+mit dem Vorsteher oder der Vorsteherin der Departemente.
+2
+Die Finanzkommission und der Vorsteher oder die Vorsteherin der Departemente laden den Chef oder die Chefin der Finanzkontrolle periodisch zu
+einer Aussprache ein.
 
+6.2. Grundsätze
 § 70
 Inhalt der Finanzaufsicht
-1
 Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Ordnungsmässigkeit, der Rechtmässigkeit, der Wirtschaftlichkeit, der Zweckmässigkeit, der Sparsamkeit sowie der Wirkungsorientierung der Haushaltführung.
+
+1
+
 § 71
 Revisionsgrundsätze
-1
 Die Finanzkontrolle übt ihre Tätigkeit risikoorientiert nach den Bestimmungen dieses Gesetzes und nach anerkannten Revisionsgrundsätzen aus.
+
+1
 
 6.3. Aufgaben
 § 72
 Allgemeine Aufgaben
-1
 Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes, insbesondere für
 a)
 die Prüfung des Geschäftsberichtes und der separaten Rechnungen
@@ -1074,6 +1159,8 @@ Prüfungen als Revisionsstelle bei Institutionen im Auftrag des Regierungsrates.
 2
 Sie wird bei der Erarbeitung von Vorschriften über die Haushaltführung
 und das Rechnungswesen und bei der Entwicklung und Abnahme von Systemen des Rechnungswesens beratend beigezogen.
+1
+
 § 73
 Besondere Aufträge und Beratung
 1
@@ -1082,14 +1169,16 @@ selbständigen öffentlich-rechtlichen Anstalten können der Finanzkontrolle
 besondere Prüfungsaufträge erteilen und sie für die Beratung in allgemeinen Fragen der Finanzaufsicht beiziehen.
 2
 Der Regierungsrat kann die Finanzkontrolle ausnahmsweise mit Vollzugsaufgaben betrauen.
-3
-Die Finanzkontrolle kann Aufträge nach Absatz 1 und 2 ablehnen, wenn
-die Abwicklung des ordentlichen Revisionsprogramms gefährdet wird. Dieses Recht gilt nicht gegenüber Prüfungsaufträgen des Regierungsrates, der
-Finanzkommission oder parlamentarischer Untersuchungskommissionen.
 
 19
 
 115.1
+3
+Die Finanzkontrolle kann Aufträge nach Absatz 1 und 2 ablehnen, wenn
+die Abwicklung des ordentlichen Revisionsprogramms gefährdet wird.
+Dieses Recht gilt nicht gegenüber Prüfungsaufträgen des Regierungsrates,
+der Finanzkommission oder parlamentarischer Untersuchungskommissionen.
+
 6.4. Berichterstattung und Beanstandungen
 § 74
 Berichterstattung
@@ -1124,30 +1213,35 @@ Die revidierte Stelle kann gegen die Weisung der Finanzkontrolle innert
 Beschwerde erheben.
 § 76
 Jahresbericht
-1
 Die Finanzkontrolle erstattet dem Kantonsrat, dem Regierungsrat und
 der Gerichtsverwaltungskommission jährlich einen Jahresbericht, in dem
 sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit sowie
 über Feststellungen und Beurteilungen informiert. Der Bericht wird veröffentlicht.
 
-6.5. Verfahren
-§ 77
-Strafbare Handlungen
 1
-Die Finanzkontrolle meldet dem Finanzdepartement, dem Regierungsrat
-oder der Gerichtsverwaltungskommission sowie der Leitung der betroffenen öffentlich-rechtlichen Anstalt Hinweise auf strafbare Handlungen. Der
-Regierungsrat und die Gerichtsverwaltungskommission sorgen unverzüglich für die gebotenen Massnahmen.
+
 20
 
 115.1
+6.5. Verfahren
+§ 77
+Strafbare Handlungen
+Die Finanzkontrolle meldet dem Finanzdepartement, dem Regierungsrat
+oder der Gerichtsverwaltungskommission sowie der Leitung der betroffenen öffentlich-rechtlichen Anstalt Hinweise auf strafbare Handlungen. Der
+Regierungsrat und die Gerichtsverwaltungskommission sorgen unverzüglich für die gebotenen Massnahmen.
 2
-
 Werden keine ausreichenden Massnahmen ergriffen, informiert die Finanzkontrolle die Finanzkommission über die von ihr festgestellten Hinweise.
+
+1
+
 § 78
 Laufende Verfahren
+Bis zur endgültigen Erledigung einer Beanstandung und solange eine
+Untersuchung der Finanzkontrolle nicht abgeschlossen ist, dürfen ohne
+Zustimmung der Finanzkontrolle weder neue Verpflichtungen eingegangen noch Zahlungen geleistet werden, die Gegenstand des Verfahrens
+bilden.
 1
-Bis zur endgültigen Erledigung einer Beanstandung und solange eine Untersuchung der Finanzkontrolle nicht abgeschlossen ist, dürfen ohne Zustimmung der Finanzkontrolle weder neue Verpflichtungen eingegangen
-noch Zahlungen geleistet werden, die Gegenstand des Verfahrens bilden.
+
 § 79
 Dokumentation und Datenzugriff
 1
@@ -1155,11 +1249,11 @@ Beschlüsse des Kantonsrates und des Regierungsrates sowie der Organe
 der selbständigen öffentlich-rechtlichen Anstalten im Revisionsbereich der
 Finanzkontrolle sind der Finanzkontrolle zuzustellen.
 2
-Beschlüsse des Regierungsrates und der selbständigen öffentlich-rechtlichen Anstalten mit finanziellen Auswirkungen sind an der nächsten Sitzung der Finanzkommission aufzulegen und können jederzeit von deren
+Beschlüsse des Regierungsrates und der selbständigen öffentlichrechtlichen Anstalten mit finanziellen Auswirkungen sind an der nächsten
+Sitzung der Finanzkommission aufzulegen und können jederzeit von deren
 Mitgliedern bei der Finanzkontrolle eingesehen werden.
 3
-Im übrigen richtet sich das Auskunfts- und Einsichtsrecht nach dem
-Kantonsratsgesetz1).
+Im übrigen richtet sich das Auskunfts- und Einsichtsrecht nach dem Kantonsratsgesetz1).
 4
 Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Departemente und Dienststellen, der Gerichte sowie der
 selbständigen öffentlich-rechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt
@@ -1178,14 +1272,6 @@ Anzeigepflicht
 1
 Mängel von erheblicher finanzieller oder grundsätzlicher Bedeutung sind
 auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
-
-7. Übergangs- und Schlussbestimmungen
-§ 82
-Vollzug
-1
-Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt, soweit
-nicht andere Behörden zuständig sind.
-
 1)
 
 BGS 121.1.
@@ -1193,13 +1279,20 @@ BGS 121.1.
 21
 
 115.1
+7. Übergangs- und Schlussbestimmungen
+§ 82
+Vollzug
+Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt, soweit
+nicht andere Behörden zuständig sind.
+1
+
 § 83
 Versuchsverordnung
 1
 Der Regierungsrat kann eine Versuchsverordnung erlassen, wenn
 a)
-die Regelung zur Erprobung neuer Abläufe oder Strukturen der Verwaltung sowie neuer Formen des Verwaltungshandelns erforderlich
-ist;
+die Regelung zur Erprobung neuer Abläufe oder Strukturen der
+Verwaltung sowie neuer Formen des Verwaltungshandelns erforderlich ist;
 b)
 der Versuch einem Controlling und einer Evaluation unterliegt und
 c)
@@ -1229,18 +1322,20 @@ Versuchs unerlässlich ist. Ausgenommen sind Gesetzesbestimmungen, welche Privat
 Der Regierungsrat informiert den Kantonsrat umgehend über den Erlass
 von Versuchsverordnungen.
 5
-Der Kantonsrat kann den Regierungsrat ermächtigen, eine Versuchsverordnung einmal um höchstens drei Jahre zu verlängern. Eine zweite Verlängerung um höchstens zwei Jahre kann bewilligt werden, wenn dies notwendig ist, um den Versuch in ordentliches Recht zu überführen.
+Der Kantonsrat kann den Regierungsrat ermächtigen, eine Versuchsverordnung einmal um höchstens drei Jahre zu verlängern. Eine zweite Verlängerung um höchstens zwei Jahre kann bewilligt werden, wenn dies
+notwendig ist, um den Versuch in ordentliches Recht zu überführen.
 § 84
 Änderung von Gesetzen
-1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+1
 
 22
 
 115.1
 Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Inkraftsetzung
 einzelner Bestimmungen für bestimmte Bereiche aufschieben. Er beschliesst über die Ausserkraftsetzung der Finanzhaushaltsverordnung. Er
-hebt die Verordnung über den Versuch mit der wirkungsorientierten Verwaltungsführung im Kanton Solothurn (WoV-Versuchsverordnung) auf 1).
+hebt die Verordnung über den Versuch mit der wirkungsorientierten Verwaltungsführung im Kanton Solothurn (WoV-Versuchsverordnung) auf1).
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 27. Dezember 2003 unbenutzt abgelaufen.
 Inkfrafttreten am 1. Januar 2005.
@@ -1367,6 +1462,8 @@ Element
 12.12.2012
 12.12.2012
 28.09.2014
+11.05.2016
+11.05.2016
 
 01.01.2012
 01.01.2012
@@ -1381,6 +1478,8 @@ Element
 07.05.2013
 07.05.2013
 01.01.2015
+01.01.2017
+01.01.2017
 
 § 47 Abs. 1
 § 47 Abs. 2
@@ -1395,6 +1494,8 @@ Element
 § 18 Abs. 2
 § 20 Abs. 1
 § 23bis Abs. 3
+§ 25 Abs. 2, d)
+§ 25 Abs. 2, e)
 
 24
 
@@ -1442,6 +1543,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2011, 10
@@ -1483,6 +1586,8 @@ GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2014, 47
+GS 2016, 17
+GS 2016, 17
 
 115.1
 * Änderungstabelle - Nach Artikel
@@ -1498,6 +1603,8 @@ Element
 § 20 Abs. 1
 § 23bis
 § 23bis Abs. 3
+§ 25 Abs. 2, d)
+§ 25 Abs. 2, e)
 § 33bis
 § 37 Abs. 1
 § 37 Abs. 1, a)
@@ -1528,6 +1635,8 @@ Beschluss
 12.12.2012
 29.08.2007
 28.09.2014
+11.05.2016
+11.05.2016
 30.10.2007
 22.03.2011
 22.03.2011
@@ -1558,6 +1667,8 @@ Inkrafttreten
 07.05.2013
 01.01.2008
 01.01.2015
+01.01.2017
+01.01.2017
 01.01.2008
 01.01.2012
 01.01.2012
@@ -1633,6 +1744,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1677,6 +1790,8 @@ GS 2012, 83
 GS 2011, 10
 GS 2012, 83
 GS 2014, 47
+GS 2016, 17
+GS 2016, 17
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
