@@ -1,27 +1,27 @@
 ---
 jurisdiction: "GL"
 number: "VIII D/21/2"
-title: "Verordnung über die Prämienverbilligung"
+title: "Verordnung über den Vollzug der Prämienverbilligung"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/2/versions/1311/show_as_json"
+version: "2017-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/2/versions/1918/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7114"
 format: "lexwork"
 ---
 
 VIII D/21/2
 
-Verordnung über die Prämienverbilligung
+Verordnung über den Vollzug der Prämienverbilligung \*
 
-(V IPV)
+(Prämienverbilligungsvollzugsverordnung; VV PV)
 
-Vom 23.12.2013 (Stand 01.01.2014)
+Vom 23.12.2013 (Stand 01.01.2017)
 
-Der Regierungsrat
+Der Regierungsrat,
 
-gestützt auf die Artikel 2 Absatz 3, 4 Buchstaben d und g, 10–33 sowie 34 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG)[^1],
+gestützt auf Artikel 4, 13, 14 Absatz 2 und 17 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG)[^1], \*
 
-erlässt folgende Verordnung:
+erlässt:
 
 # 1. Allgemeines; Zuständigkeiten
 
@@ -64,6 +64,8 @@ erlässt folgende Verordnung:
 
 <sup>3</sup> Die für die Ausrichtung der wirtschaftlichen Sozialhilfe für Personen aus dem Asylwesen beauftragte Organisation meldet der Durchführungsstelle die erwerbstätigen, nicht unterstützten Asylsuchenden und vorläufig aufgenommenen Personen ohne Flüchtlingseigenschaften bis zum 31. Dezember des dem Anspruchsjahr vorangehenden Jahres zur Berechnung der Prämienverbilligung.
 
+<sup>4</sup> Im Härtefall kann bei den Sozialen Diensten jederzeit ein Antrag auf Prämienverbilligung eingereicht werden. Die Sozialen Dienste leiten diesfalls den Antrag an die Durchführungsstelle weiter. Heisst die Durchführungsstelle den Antrag gut, wird die Prämienverbilligung ab dem Monat der Antragsstellung bei den Sozialen Diensten ausbezahlt. \*
+
 ###### Art. 7 Veränderung der wirtschaftlichen Verhältnisse
 
 <sup>1</sup> Hat sich die wirtschaftliche Leistungsfähigkeit der Antrag stellenden Person im Vergleich zum ordentlicherweise anrechenbaren Einkommen erheblich verschlechtert, kann auf deren Antrag auf die definitive Steuerveranlagung des dem Auszahlungsjahr vorangehenden Jahres abgestellt werden. Der Antrag muss innert 30 Tagen seit Zustellung dieser Steuerveranlagung gestellt werden und ist zu begründen. Das Meldeverfahren richtet sich nach Artikel 12.
@@ -86,7 +88,13 @@ erlässt folgende Verordnung:
 
 ###### Art. 10 Richtprämie
 
-<sup>1</sup> Die Richtprämien der Personenkategorien junge Erwachsene (18–25 Jahre) und Erwachsene (über 25 Jahre) entsprechen 85 Prozent der jährlichen Durchschnittsprämien der obligatorischen Krankenpflegeversicherung.
+<sup>1</sup> Die Richtprämien je Personenkategorie entsprechen den folgenden Anteilen an den vom Bund jährlich festgelegten Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen: \*
+
+- a. \* für Erwachsene (über 25 Jahre):
+- b. \* für junge Erwachsene (18–25 Jahre):
+- c. \* für Kinder:
+
+<sup>2</sup> Für Personen mit einem Anspruch auf Ergänzungsleistungen oder auf wirtschaftliche Sozialhilfe entspricht die Richtprämie den vom Bund jährlich festgelegten Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen. \*
 
 ###### Art. 11 Entscheid
 
@@ -146,12 +154,7 @@ erlässt folgende Verordnung:
 
 <sup>2</sup> Junge Erwachsene bestreiten den Unterhalt dann zur Hauptsache, wenn sie mehr als die Hälfte der Kosten des Lebensunterhaltes selber finanzieren. Es sind sämtliche Einkünfte auszuweisen, welche im Vorjahr des Auszahlungsjahres erzielt worden sind.
 
-###### Art. 19 Garantierter Anspruch für Kinder und junge Erwachsene in Ausbildung
-
-<sup>1</sup> Die Grenzbeiträge im Sinne von Artikel 20 EG KVG betragen:
-
-- a. für Alleinstehende
-- b. für Ehepaare
+###### Art. 19 \* …
 
 ###### Art. 20 Personen mit einem Anspruch auf Ergänzungsleistungen oder auf wirtschaftliche Sozialhilfe
 
@@ -165,11 +168,7 @@ erlässt folgende Verordnung:
 
 <sup>5</sup> Die Sozialversicherungen Glarus respektive die Sozialen Dienste stellen der Durchführungsstelle ohne Anfrage die für den Vollzug erforderlichen Daten zur Verfügung.
 
-###### Art. 21 Anrechenbares Einkommen
-
-<sup>1</sup> Das anrechenbare Einkommen berechnet sich aus dem Bruttoeinkommen (Total der Einkünfte zuzüglich Liegenschaftsunterhalt) gemäss definitiver Steuerveranlagung des Vorvorjahres, zuzüglich eines vom Landrat festgelegten Anteils des steuerbaren Vermögens, abzüglich Eigenmietwert des selbstbewohnten Wohneigentums, Freibeträge für die im gleichen Haushalt lebenden, minderjährigen Kinder (einschliesslich für junge Erwachsene gemäss Art. 18 Abs. 1), Alimente für den geschiedenen oder getrennt lebenden Ehepartner und Alimente für minderjährige Kinder.
-
-<sup>2</sup> Der Freibetrag beträgt je minderjähriges Kind 5000 Franken.
+###### Art. 21 \* …
 
 ###### Art. 22 Massgebende Einkommensverhältnisse bei Personen ohne Wohnsitz in der Schweiz
 
@@ -183,7 +182,7 @@ erlässt folgende Verordnung:
 
 ###### Art. 23 Revisionsstelle
 
-<sup>1</sup> Als Revisionsstellen im Sinne von Artikel 64a Absatz 3 KVG gelten die gemäss Artikel 86 KVV von den Krankenversicherern bezeichneten.
+<sup>1</sup> Als Revisionsstellen im Sinne von Artikel 64a Absatz 3 KVG gelten die gemäss Artikel 25 des Krankenversicherungsaufsichtsgesetzes von den Krankenversicherern bezeichneten. \*
 
 ###### Art. 24 Gleichwertige Verfügungen und Rechtstitel
 
@@ -231,11 +230,33 @@ SBE 2014 01
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 23.12.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2014 01 |
+| 20.12.2016 | 01.01.2017 | Erlasstitel | geändert | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Ingress | geändert | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 6 Abs. 4 | eingefügt | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 10 Abs. 1 | geändert | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 10 Abs. 1, a. | eingefügt | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 10 Abs. 1, b. | eingefügt | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 10 Abs. 1, c. | eingefügt | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 10 Abs. 2 | eingefügt | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 19 | aufgehoben | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 21 | aufgehoben | SBE 2016 32 |
+| 20.12.2016 | 01.01.2017 | Art. 23 Abs. 1 | geändert | SBE 2016 32 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.12.2013 | 01.01.2014 | Erstfassung | SBE 2014 01 |
+| Erlasstitel | 20.12.2016 | 01.01.2017 | geändert | SBE 2016 32 |
+| Ingress | 20.12.2016 | 01.01.2017 | geändert | SBE 2016 32 |
+| Art. 6 Abs. 4 | 20.12.2016 | 01.01.2017 | eingefügt | SBE 2016 32 |
+| Art. 10 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | SBE 2016 32 |
+| Art. 10 Abs. 1, a. | 20.12.2016 | 01.01.2017 | eingefügt | SBE 2016 32 |
+| Art. 10 Abs. 1, b. | 20.12.2016 | 01.01.2017 | eingefügt | SBE 2016 32 |
+| Art. 10 Abs. 1, c. | 20.12.2016 | 01.01.2017 | eingefügt | SBE 2016 32 |
+| Art. 10 Abs. 2 | 20.12.2016 | 01.01.2017 | eingefügt | SBE 2016 32 |
+| Art. 19 | 20.12.2016 | 01.01.2017 | aufgehoben | SBE 2016 32 |
+| Art. 21 | 20.12.2016 | 01.01.2017 | aufgehoben | SBE 2016 32 |
+| Art. 23 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | SBE 2016 32 |
 
 [^1]: VIII D/21/1
