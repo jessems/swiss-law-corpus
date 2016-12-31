@@ -3,755 +3,441 @@ jurisdiction: "AR"
 number: "833.14"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/6658/de"
+version: "2017-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.14/versions/1156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1819"
-format: "pdf"
+format: "lexwork"
 ---
 
 833.14
 
-Gesetz
-über die Einführung des Bundesgesetzes
-über die Krankenversicherung
+Gesetz<br>über die Einführung des Bundesgesetzes über die Krankenversicherung
+
 (EG zum KVG)
-vom 14. September 2009 (Stand 1. Januar 2016)
+
+vom 14.09.2009 (Stand 01.01.2017)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
-gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung1),
+
+gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# (1.) I. Allgemeine Bestimmungen
 
-(1.)
+###### Art. 1 Gegenstand \*
 
-Geltungsbereich
+<sup>1</sup> Dieser Erlass regelt die Umsetzung der bundesrechtlichen Bestimmungen über die obligatorische Krankenpflegeversicherung und die individuelle Prämienverbilligung. \*
 
-1
+###### Art. 2 Begriffe
 
-Dieser Erlass regelt die obligatorische Krankenversicherung und die individuelle Prämienverbilligung nach Massgabe der Bundesgesetzgebung.
-Art. 2
-1
+<sup>1</sup> In diesem Gesetz bedeuten:
 
-Begriffe
+- a) \* Richtprämie: Prämie, die für die Berechnung der Prämienverbilligung ausschlaggebend ist. Es ist dies die Jahresprämie, die sich aus dem Durchschnitt der Jahresprämien für die obligatorische Krankenpflegeversicherung der vier günstigsten Versicherer mit mindestens 100 Versicherten in Appenzell Ausserrhoden ergibt. Basis der Richtprämienberechnung der jeweiligen Versicherer bildet die Jahresprämie mit der ordentlichen Franchise und mit Unfalldeckung. Es werden Richtprämien festgelegt für Erwachsene, für Kinder und für junge Erwachsene in Ausbildung.
+- b) Durchschnittsprämie: Prämie, die jährlich vom Eidgenössischen Departement des Innern festgelegt wird. Es wird unterschieden zwischen der Durchschnittsprämie, die Bezügerinnen und Bezüger von Ergänzungsleistungen als Prämienverbilligung ausgerichtet wird, und jener für Rentnerinnen und Rentner mit Wohnsitz in der Europäischen Union, in Island und Norwegen, die als Richtprämie zur Ausrichtung von Prämienverbilligungen gilt.
+- c) Steuerbares Einkommen: Gesamte steuerbare Einkünfte abzüglich der zu ihrer Erzielung notwendigen Kosten (= Reineinkommen) und abzüglich der Sozialabzüge[^2].
+- d) Massgebendes Einkommen: Grundlage für die Berechnung der Prämienverbilligung. Es entspricht dem steuerbaren Einkommen nach der letzten rechtskräftigen Steuerveranlagung, korrigiert um die Faktoren nach Art. 19.
+- e) Allgemeiner Lebensbedarf: Bestimmt sich nach Art. 10 Abs. 1 lit. a Ziff. 1 oder 2 des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^3] und der darauf abgestützten Verordnung. Verwitwete, getrennt lebende, geschiedene oder ledige Personen, die mit unterhaltsberechtigten Personen zusammenleben, für deren Unterhalt sie zur Hauptsache aufkommen, sind Ehepaaren gleichgestellt.
+- f) \* Anrechenbares Einkommen: Grundlage für die Berechnung des Selbstbehalts. Es bemisst sich aus dem massgebenden Einkommen abzüglich des allgemeinen Lebensbedarfs und abzüglich eines vom Regierungsrat festzulegenden Betrags je Kind und junger Erwachsener in Ausbildung, für deren Unterhalt die versicherte Person zur Hauptsache aufkommt.
+- g) Selbstbehalt: Bestimmter Prozentsatz des anrechenbaren Einkommens; wird auch als Eigenleistung bezeichnet.
+- h) \* …
+- i) \* Junge Erwachsene in Ausbildung: Versicherte Personen, die zwischen dem vollendeten 18. und 25. Altersjahr einer Ausbildung nach Massgabe der Gesetzgebung über die Alters- und Hinterlassenenversicherung[^4] nachgehen. Das Vorliegen einer Ausbildung wird vermutet, wenn für den jungen Erwachsenen eine Ausbildungszulage gemäss der Gesetzgebung über die Familienzulagen[^5] ausbezahlt wird.
 
-In diesem Gesetz bedeuten:
+###### Art. 3 Zuständigkeiten a) Kantonsrat
 
-a)
+<sup>1</sup> Der Kantonsrat legt im Rahmen des Voranschlages jährlich die Höhe des Kantonsbeitrages an die Prämienverbilligung fest. \*
 
-Richtprämie: Prämie, die für die Berechnung der Prämienverbilligung
-ausschlaggebend ist. Es ist dies die Jahresprämie, die sich aus dem
-Durchschnitt der Jahresprämien für die obligatorische Krankenversicherung der zwei grössten und der vier günstigsten Krankenkassen in
-Appenzell Ausserrhoden ergibt. Basis der Richtprämienberechnung
-der jeweiligen Krankenkasse bildet die Jahresprämie mit der ordentlichen Franchise und mit Unfalldeckung. Es werden Richtprämien festgelegt für Erwachsene, für Kinder und für junge Erwachsene in Ausbildung.
+<sup>2</sup> … \*
 
-1)
+###### Art. 4 b) Regierungsrat
 
-KVG (SR 832.1)
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Der Regierungsrat legt jährlich im Rahmen der Prämienverbilligung fest:
+
+- a) die Richtprämien;
+- b) \* den Selbstbehalt für die obligatorische Krankenpflegeversicherung;
+- c) \* den Abzug für Kinder und junge Erwachsene in Ausbildung im Rahmen von Fr. 2 000.- bis Fr. 5 500.-;
+- d) \* den Prozentsatz der Prämienverbilligung für Kinder und junge Erwachsene in Ausbildung nach Massgabe der Bundesgesetzgebung.
+
+###### Art. 5 c) zuständiges Departement
+
+<sup>1</sup> Das zuständige Departement entscheidet über: \*
+
+- a) \* Gesuche um Ausnahme von der Versicherungspflicht;
+- b) \* Gesuche um Feststellung, dass eine Person der Versicherungspflicht nicht untersteht.
+
+<sup>2</sup> Es übt die Aufsicht über den Vollzug dieses Gesetzes aus. \*
+
+###### Art. 6 d) Ausgleichskasse Appenzell Ausserrhoden \*
+
+<sup>1</sup> Die Ausgleichskasse Appenzell Ausserrhoden vollzieht die Bestimmungen über: \*
+
+- a) \* die Nichtbezahlung von Prämien und Kostenbeteiligungen;
+- b) \* die Prämienverbilligung.
+
+<sup>2</sup> … \*
+
+###### Art. 7 e) Gemeinde
+
+<sup>1</sup> Die Gemeinde:
+
+- a) vollzieht die Bestimmungen über die Versicherungspflicht;
+- b) wirkt beim Vollzug der Bestimmungen über die Prämienverbilligung mit.
+
+# (2.) II. Obligatorische Krankenpflegeversicherung \*
+
+###### Art. 8 Versicherungspflicht
+
+<sup>1</sup> Die Gemeinde:
+
+- a) sorgt dafür, dass jede Person für Krankenpflege versichert ist;
+- b) kann von jeder versicherungspflichtigen Person den Versicherungsnachweis verlangen;
+- c) weist Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen, einem Versicherer zu.
+
+<sup>2</sup> Die gesetzliche Vertreterin oder der gesetzliche Vertreter eines Neugeborenen sowie eine Person, die neu in Appenzell Ausserrhoden Wohnsitz nimmt, reichen der Gemeinde ihres Wohnsitzes innert drei Monaten einen Versicherungsnachweis ein.
+
+<sup>3</sup> Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union reichen der Gemeinde, in der sich der Arbeitsplatz befindet, innert drei Monaten ein Gesuch um Ausnahme von der Versicherungspflicht ein. \*
+
+###### Art. 9 \* …
+
+###### Art. 10 Nichtbezahlung von Prämien und Kostenbeteiligungen \*
+
+<sup>1</sup> Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen über die Nichtbezahlung von Prämien und Kostenbeteiligungen. \*
+
+<sup>2–4</sup> … \*
+
+# (3.) III. Prämienverbilligung
+
+###### Art. 11 Zweck und Ziel
+
+<sup>1</sup> Die Prämienverbilligung soll Versicherte in bescheidenen wirtschaftlichen Verhältnissen, insbesondere Familien, Alleinerziehende, junge Erwachsene in Ausbildung sowie AHV-Bezügerinnen und -Bezüger, finanziell entlasten.
+
+<sup>2</sup> Bis zur Obergrenze der Bezugsberechtigung werden die Richtprämien für Kinder und junge Erwachsene in Ausbildung im Umfang des vom Regierungsrat festgelegten Prozentsatzes verbilligt. \*
+
+###### Art. 12 Obergrenzen der Bezugsberechtigung
+
+<sup>1</sup> Es gelten folgende Obergrenzen für einen Anspruch auf Prämienverbilligung:
+
+- a) \* massgebendes Einkommen
+  -  Alleinstehende ohne Kinder
+  -  Alleinerziehende mit 1 Kind
+  -  Alleinerziehende mit 2 Kindern
+  -  Alleinerziehende mit 3 Kindern
+  -  Alleinerziehende mit 4 Kindern
+  -  Alleinerziehende mit 5 und mehr Kindern
+  -  Verheiratete ohne Kinder
+  -  Verheiratete mit 1 Kind
+  -  Verheiratete mit 2 Kindern
+  -  Verheiratete mit 3 Kindern
+  -  Verheiratete mit 4 Kindern
+  -  Verheiratete mit 5 und mehr Kindern
+- b) steuerbares Vermögen
+  -  Alleinstehende und Alleinerziehende
+  -  Verheiratete
+
+<sup>2</sup> Erfordern es die Verhältnisse, kann der Regierungsrat die Obergrenzen der Bezugsberechtigung neu festlegen. Er darf dabei von den Beträgen in Abs. 1 lit. a um maximal 10 % und von jenen in Abs. 1 lit. b um maximal 20 % abweichen. \*
+
+###### Art. 13 Höhe der Prämienverbilligung a) Grundsatz
+
+<sup>1</sup> Die Höhe der Prämienverbilligung entspricht der Differenz zwischen Richtprämie und Selbstbehalt.
+
+<sup>2</sup> Der Regierungsrat kann die Auszahlung von minimalen Prämienverbilligungsbeiträgen ausschliessen. \*
+
+###### Art. 14 \* …
+
+###### Art. 15 c) Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe
+
+<sup>1</sup> Wer wirtschaftliche Sozialhilfe bezieht, hat Anspruch auf vollständige Prämienverbilligung in der Höhe seiner Grundversicherung, jedoch höchstens auf die ganze Richtprämie.
+
+<sup>2</sup> Die Gemeinde kann den Anspruch im Namen der Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe geltend machen. \*
+
+###### Art. 16 Berechtigte Personen
+
+<sup>1</sup> Anspruch auf Prämienverbilligung hat, wer:
+
+- a) zivilrechtlichen Wohnsitz in Appenzell Ausserrhoden hat;
+- b) \* einem vom Bund anerkannten Versicherer angeschlossen ist;
+- c) einen Selbstbehalt aufweist, der die Richtprämie nicht übersteigt; und
+- d) \* die Obergrenzen der Bezugsberechtigung nicht überschreitet.
+
+<sup>2</sup> Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Jahres, für welches die Prämienverbilligung beansprucht wird.
+
+<sup>3</sup> Der Regierungsrat legt den Beginn der Anspruchsberechtigung für Neugeborene und für Personen, die neu in Appenzell Ausserrhoden Wohnsitznehmen, fest.
+
+###### Art. 17 Gemeinsamer Anspruch
+
+<sup>1</sup> Personen, die gemeinsam besteuert werden, haben einen gemeinsamen Anspruch auf Prämienverbilligung, der bei getrennter Auszahlung anteilmässig aufgeteilt wird.
+
+<sup>2</sup> Kinder und junge Erwachsene in Ausbildung haben gemeinsam mit den unterhaltspflichtigen Eltern Anspruch auf Prämienverbilligung. \*
+
+###### Art. 18 Versicherte mit Wohnsitz in der Europäischen Union, Island oder Norwegen \*
+
+<sup>1</sup> Die Berechtigung auf Prämienverbilligung richtet sich sinngemäss nach Art. 16.
+
+<sup>2</sup> Für diese Versicherten gilt: \*
+
+- a) Die Richtprämie entspricht der vom Eidgenössischen Departement des Innern jährlich festgelegten Durchschnittsprämie;[^6]
+- b) Das massgebende Einkommen entspricht dem quellensteuerpflichtigen Einkommen.
+
+<sup>3</sup> Das quellensteuerpflichtige Einkommen wird in die Kaufkraft des Wohnsitzstaates umgerechnet. Massgebend ist der vom Bund jährlich bestimmte Umrechnungsfaktor je Mitgliedstaat der Europäischen Union, für Island oder Norwegen.[^7] \*
+
+###### Art. 19 Massgebendes Einkommen
+
+<sup>1</sup> Das massgebende Einkommen entspricht dem steuerbaren Einkommen nach der letzten rechtskräftigen ausserrhodischen Steuerveranlagung zuzüglich: \*
+
+- 1.–2. \* …
+- a) \* der Beiträge an die Säule 3a von Personen, die einer Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^8] angehören;
+- b) \* des vom Regierungsrat festgelegten Betrages an die Säule 3a von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 BVG angehören;
+- c) \* die Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
+- d) \* des Liegenschaftsaufwandes;
+- e) \* der Einkünfte gemäss Bundesgesetz gegen die Schwarzarbeit[^9];
+- f) \* der Vorjahresverluste nach Art. 33 Abs. 1 des Steuergesetzes[^10];
+- g) \* des vom Regierungsrat festgelegten Prozentsatzes des steuerbaren Vermögens;
+- h) \* der Mitgliederbeiträge und Zuwendungen an politische Parteien nach Art. 35 lit. j des Steuergesetzes;
+- i) \* der freiwilligen Leistungen an juristische Personen in der Schweiz nach Art. 36 lit. b des Steuergesetzes.
+
+<sup>2</sup> Liegt keine rechtskräftige ausserrhodische Steuerveranlagung vor, ist auf das steuerbare Einkommen in der neusten provisorischen ausserrhodischen Steuerveranlagung gemäss Selbstdeklaration abzustellen.
+
+<sup>3</sup> … \*
+
+###### Art. 20 Änderung der Verhältnisse
+
+<sup>1</sup> Weicht das massgebende Einkommen mehr als 20 Prozent von dem der Berechnung der Prämienverbilligung zugrundeliegenden Einkommen ab, kann innert sechs Monaten nach Rechtskraft der ausserrhodischen Steuerveranlagung ein Antrag auf Nachvergütung gestellt oder von Amtes wegen eine Rückvergütung eingeleitet werden. \*
+
+<sup>2</sup> Die Ausgleichskasse Appenzell Ausserrhoden berechnet das massgebende Einkommen auf Antrag der gesuchstellenden Person bei Änderung des Personenstandes neu. \*
+
+###### Art. 21 Rückerstattung
+
+<sup>1</sup> Eine zu Unrecht bezogene Prämienverbilligung ist der Ausgleichskasse Appenzell Ausserrhoden zurückzuerstatten. \*
+
+<sup>2</sup> Der Rückerstattungsanspruch erlischt mit dem Ablauf von fünf Jahren nach der Auszahlung. \*
+
+###### Art. 22 Verwirkung des Anspruchs
+
+<sup>1</sup> Gesuche um Prämienverbilligung sind innert der vom Regierungsrat festgelegten Frist einzureichen.
+
+<sup>2</sup> Der Anspruch auf Prämienverbilligung verwirkt für das Bezugsjahr, wenn:
+
+- a) das Gesuch nach Ablauf der Frist oder der Nachfrist gestellt wird;
+- b) die für die Beurteilung des Anspruchs erforderlichen Angaben nicht fristgerecht eingereicht wurden.
+
+###### Art. 23 Finanzierung
+
+<sup>1</sup> Die nach Abzug der Bundesbeiträge[^11] verbleibenden jährlichen Aufwendungen werden vom Kanton getragen.
+
+###### Art. 24 \* …
+
+# (4.) IV. Rechtspflege
+
+###### Art. 25 Einsprache
+
+<sup>1</sup> Gegen Verfügungen über die Versicherungspflicht und über Prämienverbilligungen kann innerhalb von 30 Tagen bei der verfügenden Stelle Einsprache erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen. Einer Einsprache gegen eine Verfügung betreffend die Versicherungspflicht kommt keine aufschiebende Wirkung zu.
+
+<sup>2</sup> Das Einspracheverfahren ist kostenlos.
+
+###### Art. 26 Rekurs und Beschwerde \*
+
+<sup>1</sup> Gegen Einspracheentscheide über Prämienverbilligungen kann innerhalb von 20 Tagen Rekurs beim zuständigen Departement erhoben werden. \*
+
+<sup>2</sup> Der Rechtsschutz in den übrigen Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^12]. Einer Beschwerde betreffend die Versicherungspflicht kommt keine aufschiebende Wirkung zu. \*
+
+###### Art. 27 Schiedsgericht
+
+<sup>1</sup> Das Schiedsgericht beurteilt Streitigkeiten:
+
+- a) zwischen Versicherern und Leistungserbringern;
+- b) über die Ablehnung von Vertrauensärztinnen und -ärzten.
+
+<sup>2</sup> Das Schiedsgericht setzt sich aus der Präsidentin oder dem Präsidenten des Obergerichtes, die oder der den Vorsitz ausübt, und je einer von jeder Partei aus ihrer Berufsgruppe zu bezeichnenden, fachkundigen Schiedsperson zusammen. \*
+
+<sup>3</sup> Unterlässt es eine Partei, fristgerecht eine Schiedsperson zu bezeichnen, welche diesen Anforderungen entspricht, so wird eine solche von der Vorsteherin oder dem Vorsteher des zuständigen Departements ernannt. \*
+
+###### Art. 28 Verfahren
+
+<sup>1</sup> Das Verfahren richtet sich nach den Vorschriften des Konkordats über die Schiedsgerichtsbarkeit[^13].
+
+# (5.) V. Schlussbestimmungen
+
+###### Art. 29 Übergangsbestimmungen
+
+<sup>1</sup> Bei Inkrafttreten dieses Gesetzes hängige Gesuche um Prämienverbilligung und hängige Beschwerden gegen Einspracheentscheide werden nach neuem Recht beurteilt.
+
+###### Art. 30 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
+
+- a) Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 28. April 1996[^14];
+- b) Vorläufige Verordnung über die Prämienverbilligung in der Krankenversicherung vom 11. Dezember 2007[^15].
+
+###### Art. 31 Referendum und Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^16].
+
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^17].
+
 Lf. Nr. / Abl. 1126
 
-1
-
-833.14
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-h)
-
-Ausserrhodische Gesetzessammlung
-
-Durchschnittsprämie: Prämie, die jährlich vom Eidgenössischen Departement des Innern festgelegt wird. Es wird unterschieden zwischen
-der Durchschnittsprämie, die Bezügerinnen und Bezüger von Ergänzungsleistungen als Prämienverbilligung ausgerichtet wird, und jener
-für Rentnerinnen und Rentner mit Wohnsitz in der Europäischen Union, in Island und Norwegen, die als Richtprämie zur Ausrichtung von
-Prämienverbilligungen gilt.
-Steuerbares Einkommen: Gesamte steuerbare Einkünfte abzüglich der
-zu ihrer Erzielung notwendigen Kosten (= Reineinkommen) und abzüglich der Sozialabzüge1).
-Massgebendes Einkommen: Grundlage für die Berechnung der Prämienverbilligung. Es entspricht dem steuerbaren Einkommen nach der
-letzten rechtskräftigen Steuerveranlagung, korrigiert um die Faktoren
-nach Art. 19.
-Allgemeiner Lebensbedarf: Bestimmt sich nach
-Art. 10 Abs. 1 lit. a Ziff. 1 oder 2 des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung2) und der darauf abgestützten Verordnung. Verwitwete, getrennt
-lebende, geschiedene oder ledige Personen, die mit unterhaltsberechtigten Personen zusammenleben, für deren Unterhalt sie zur Hauptsache aufkommen, sind Ehepaaren gleichgestellt.
-Anrechenbares Einkommen: Grundlage für die Berechnung des
-Selbstbehalts. Es bemisst sich aus dem massgebenden Einkommen
-abzüglich des allgemeinen Lebensbedarfs.
-Selbstbehalt: Bestimmter Prozentsatz des anrechenbaren Einkommens; wird auch als Eigenleistung bezeichnet.
-Obergrenze: Steuerbares Einkommen und Vermögen, bei dessen
-Überschreiten kein Anspruch auf Prämienverbilligung besteht.
-
-Art. 3
-
-Zuständigkeiten
-a) Kantonsrat
-
-1
-
-Der Kantonsrat legt im Rahmen des Budgets jährlich die Höhe des
-Kantonsbeitrages an die Prämienverbilligung fest.
-2
-
-Er kann zudem bei veränderten Verhältnissen festlegen:
-
-a)
-
-1)
-2)
-
-2
-
-die Obergrenzen für die Bezugsberechtigung nach Art. 12;
-
-Art. 28 und 38 Steuergesetz (StG; bGS 621.11)
-ELG (SR 831.30)
-
-Ausserrhodische Gesetzessammlung
-
-b)
-
-den Abzug für Kinder oder in Ausbildung stehender Personen nach
-Art. 19 Abs. 1 Ziff. 2.
-
-Art. 4
-1
-
-833.14
-
-b) Regierungsrat
-
-Der Regierungsrat legt jährlich im Rahmen der Prämienverbilligung fest:
-
-a)
-b)
-
-die Richtprämien;
-den Selbstbehalt für die Krankenpflege-Grundversicherung.
-
-Art. 5
-
-c) zuständiges Departement
-
-1
-
-Das zuständige Departement vollzieht die Bundesgesetzgebung über die
-Krankenversicherung, soweit nicht andere Stellen zuständig sind.
-2
-
-Das Departement Gesundheit und Soziales übt die Aufsicht über den
-Vollzug dieses Gesetzes aus. *
-Art. 6
-
-d) Ausgleichskasse
-
-1
-
-Die Ausgleichskasse vollzieht die Bestimmungen über die Prämienverbilligung.
-2
-
-Sie verfügt die Prämienverbilligung.
-
-Art. 7
-1
-
-e) Gemeinde
-
-Die Gemeinde:
-
-a)
-b)
-
-vollzieht die Bestimmungen über die Versicherungspflicht;
-wirkt beim Vollzug der Bestimmungen über die Prämienverbilligung
-mit.
-
-II. Obligatorische Krankenversicherung
-Art. 8
-1
-
-(2.)
-
-Versicherungspflicht
-
-Die Gemeinde:
-
-a)
-b)
-
-sorgt dafür, dass jede Person für Krankenpflege versichert ist;
-kann von jeder versicherungspflichtigen Person den Versicherungsnachweis verlangen;
-3
-
-833.14
-c)
-
-Ausserrhodische Gesetzessammlung
-
-weist Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen, einem Versicherer zu.
-
-2
-
-Die gesetzliche Vertreterin oder der gesetzliche Vertreter eines Neugeborenen sowie eine Person, die neu in Appenzell Ausserrhoden Wohnsitz nimmt,
-reichen der Gemeinde ihres Wohnsitzes innert drei Monaten einen Versicherungsnachweis ein.
-3
-
-Grenzgängerinnen und Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union können der Gemeinde in Appenzell Ausserrhoden, in der sich der Arbeitsplatz befindet, ein Gesuch um Befreiung von der Versicherungspflicht einreichen.
-Art. 9
-
-Prämien und Kostenbeteiligungen beim Bezug von wirtschaftlicher Sozialhilfe
-
-1
-
-Die Gemeinde bezahlt die Prämien und Kostenbeteiligungen von Personen, die wirtschaftliche Sozialhilfe beziehen.
-Art. 10
-
-Aufschub und Ersatzleistungen
-
-1
-
-Bezahlt die versicherungspflichtige Person fällige Prämien oder Kostenbeteiligungen nicht und schiebt der Versicherer die Übernahme der Kosten für
-Leistungen auf, übernimmt die Gemeinde die Ersatzleistungen, wenn
-a)
-
-b)
-2
-
-die Mittel der versicherungspflichtigen Person für den eigenen Lebensunterhalt und denjenigen ihrer Familienangehörigen nicht ausreichen,
-und
-die Zahlungsunfähigkeit der versicherungspflichtigen Person nachgewiesen ist.
-
-Ersatzleistungen sind:
-
-a)
-b)
-c)
-d)
-
-Prämien;
-Kostenbeteiligungen;
-Betreibungskosten;
-Verzugszinsen.
-
-3
-
-Der Kanton vergütet der Gemeinde die Kosten für die Prämien nach
-Abs. 2.
-4
-
-Die Ansprüche des Versicherers gegenüber der versicherten Person gehen
-auf den Kanton über, wenn dieser Ersatzleistungen erbringt. Der Versicherer
-händigt der zuständigen Stelle des Kantons den Verlustschein aus.
-4
-
-Ausserrhodische Gesetzessammlung
-
-III. Prämienverbilligung
-Art. 11
-
-833.14
-(3.)
-
-Zweck und Ziel
-
-1
-
-Die Prämienverbilligung soll Versicherte in bescheidenen wirtschaftlichen
-Verhältnissen, insbesondere Familien, Alleinerziehende, junge Erwachsene
-in Ausbildung sowie AHV-Bezügerinnen und -Bezüger, finanziell entlasten.
-2
-
-Bis zur Obergrenze von steuerbarem Einkommen oder Vermögen besteht
-der Anspruch auf eine Prämienverbilligung von 75 % für Kinder und junge
-Erwachsene in Ausbildung, für deren Unterhalt die steuerpflichtige Person
-zur Hauptsache aufkommt. *
-Art. 12
-
-Obergrenzen der Bezugsberechtigung
-
-1
-
-Es gelten folgende Obergrenzen für einen Anspruch auf Prämienverbilligung:
-a)
-
-b)
-
-steuerbares Einkommen
-1.
-Alleinstehende ohne Kinder
-2.
-Alleinerziehende mit 1 Kind
-3.
-Alleinerziehende mit 2 Kindern
-4.
-Alleinerziehende mit 3 Kindern
-5.
-Alleinerziehende mit 4 Kindern
-6.
-Alleinerziehende mit 5 und mehr Kindern
-7.
-Verheiratete ohne Kinder
-8.
-Verheiratete mit 1 Kind
-9.
-Verheiratete mit 2 Kindern
-10. Verheiratete mit 3 Kindern
-11. Verheiratete mit 4 Kindern
-12. Verheiratete mit 5 und mehr Kindern
-steuerbares Vermögen
-1.
-Alleinstehende und Alleinerziehende
-2.
-Verheiratete
-
-Fr. 35 000.Fr. 42 000.Fr. 49 000.Fr. 56 000.Fr. 63 000.Fr. 70 000.Fr. 55 000.Fr. 62 000.Fr. 69 000.Fr. 76 000.Fr. 83 000.Fr. 90 000.Fr. 150 000.Fr. 250 000.-
-
-5
-
-833.14
-Art. 13
-
-Ausserrhodische Gesetzessammlung
-
-Höhe der Prämienverbilligung
-a) Grundsatz
-
-1
-
-Die Höhe der Prämienverbilligung entspricht der Differenz zwischen Richtprämie und Selbstbehalt.
-Art. 14
-
-b) Bezügerinnen und Bezüger von Ergänzungsleistungen
-
-1
-
-Bezügerinnen und Bezüger von Ergänzungsleistungen erhalten Prämienverbilligung in der Höhe der vom Eidgenössischen Departement des Innern
-festgelegten Durchschnittsprämie.1) Diese ist Bestandteil der Ergänzungsleistung.
-Art. 15
-
-c) Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe
-
-1
-
-Wer wirtschaftliche Sozialhilfe bezieht, hat Anspruch auf vollständige Prämienverbilligung in der Höhe seiner Grundversicherung, jedoch höchstens
-auf die ganze Richtprämie.
-2
-
-Der Anspruch geht auf die Sozialhilfe leistende Gemeinde über.
-
-Art. 16
-1
-
-Berechtigte Personen
-
-Anspruch auf Prämienverbilligung hat, wer:
-
-a)
-b)
-c)
-d)
-
-zivilrechtlichen Wohnsitz in Appenzell Ausserrhoden hat;
-einem vom Bund anerkannten Krankenversicherer angeschlossen ist;
-einen Selbstbehalt aufweist, der die Richtprämie nicht übersteigt; und
-weder die Obergrenze des steuerbaren Einkommens noch jene des
-steuerbaren Vermögens nach Art. 12 überschreitet.
-
-2
-
-Massgebend sind die persönlichen und familiären Verhältnisse am 1. Januar des Jahres, für welches die Prämienverbilligung beansprucht wird.
-3
-
-Der Regierungsrat legt den Beginn der Anspruchsberechtigung für Neugeborene und für Personen, die neu in Appenzell Ausserrhoden Wohnsitznehmen, fest.
-
-1)
-
-6
-
-V des EDI über die Durchschnittsprämie in der Krankenversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
-
-Ausserrhodische Gesetzessammlung
-
-Art. 17
-
-833.14
-
-Gemeinsamer Anspruch
-
-1
-
-Personen, die gemeinsam besteuert werden, haben einen gemeinsamen
-Anspruch auf Prämienverbilligung, der bei getrennter Auszahlung anteilmässig aufgeteilt wird.
-2
-
-Selbständig besteuerte Lernende und nichterwerbstätige Studierende haben gemeinsam mit den unterhaltspflichtigen Eltern Anspruch auf Prämienverbilligung.
-Art. 18
-
-Versicherte mit Wohnsitz in der Europäischen Union, Island und
-Norwegen
-
-1
-
-Die Berechtigung auf Prämienverbilligung richtet sich sinngemäss nach
-Art. 16.
-2
-
-Für Versicherte mit Wohnsitz in der Europäischen Union, in Island und Norwegen gilt:
-a)
-b)
-
-Die Richtprämie entspricht der vom Eidgenössischen Departement des
-Innern jährlich festgelegten Durchschnittsprämie;1)
-Das massgebende Einkommen entspricht dem quellensteuerpflichtigen Einkommen.
-
-3
-
-Das quellensteuerpflichtige Einkommen wird in die Kaufkraft des Wohnsitzstaates umgerechnet. Massgebend ist der vom Bund jährlich bestimmte Umrechnungsfaktor je Mitgliedstaat der Europäischen Union, für Island und Norwegen.2)
-
-1)
-
-V des EDI über die Durchschnittsprämie in der Krankenversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
-2)
-V des EDI über die Preisniveauindizes und die Minimalprämien für den Anspruch der
-Prämienverbilligung in der Europäischen Gemeinschaft, in Island oder Norwegen
-(SR 832.112.51)
-
-7
-
-833.14
-Art. 19
-
-Ausserrhodische Gesetzessammlung
-
-Massgebendes Einkommen
-
-1
-
-Das massgebende Einkommen entspricht dem steuerbaren Einkommen
-nach der letzten rechtskräftigen ausserrhodischen Steuerveranlagung,
-1.
-
-2.
-
-zuzüglich:
-a)
-der Beiträge an die Säule 3a von Personen, die einer Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge1) angehören;
-b)
-des vom Regierungsrat festgelegten Betrages an die Säule 3a
-von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 BVG
-angehören;
-c)
-der vom Regierungsrat festgelegten Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
-d)
-des vom Regierungsrat festgelegten Liegenschaftsaufwandes;
-e)
-der Einkünfte gemäss Bundesgesetz gegen die Schwarzarbeit2);
-f)
-der Vorjahresverluste nach Art. 33 Abs. 1 des Steuergesetzes3);
-g)
-des vom Regierungsrat festgelegten Prozentsatzes des steuerbaren Vermögens.
-abzüglich Fr. 5 500.- je Kind oder in Ausbildung stehender Person bis
-zum vollendeten 25. Altersjahr, für deren Unterhalt die steuerpflichtige
-Person zur Hauptsache aufkommt.
-
-2
-
-Liegt keine rechtskräftige ausserrhodische Steuerveranlagung vor, ist auf
-das steuerbare Einkommen in der neusten provisorischen ausserrhodischen
-Steuerveranlagung gemäss Selbstdeklaration abzustellen.
-3
-
-Der Regierungsrat kann die Auszahlung von minimalen Prämienverbilligungsbeiträgen ausschliessen.
-Art. 20
-
-Änderung der Verhältnisse
-
-1
-
-Weicht das massgebende Einkommen wesentlich von dem der Berechnung der Prämienverbilligung zugrundeliegenden Einkommen ab, kann innert sechs Monaten nach Rechtskraft der ausserrhodischen Steuerveranlagung ein Antrag auf Nachvergütung gestellt oder von Amtes wegen eine
-Rückerstattung eingeleitet werden.
-
-1)
-2)
-3)
-
-8
-
-BVG (SR 831.40)
-BGSA (SR 822.41)
-StG (bGS 621.11)
-
-Ausserrhodische Gesetzessammlung
-
-833.14
-
-2
-
-Die Ausgleichskasse berechnet das massgebende Einkommen auf Antrag
-der gesuchstellenden Person bei Änderung des Personenstandes neu.
-Art. 21
-
-Rückerstattung
-
-1
-
-Eine zu Unrecht bezogene Prämienverbilligung wird der Ausgleichskasse
-zurückerstattet.
-2
-
-Die Ausgleichskasse fordert Prämienverbilligungen, die zu Unrecht ausgerichtet worden sind, spätestens nach fünf Jahren seit der Auszahlung zurück.
-Art. 22
-
-Verwirkung des Anspruchs
-
-1
-
-Gesuche um Prämienverbilligung sind innert der vom Regierungsrat festgelegten Frist einzureichen.
-2
-
-Der Anspruch auf Prämienverbilligung verwirkt für das Bezugsjahr, wenn:
-
-a)
-b)
-
-das Gesuch nach Ablauf der Frist oder der Nachfrist gestellt wird;
-die für die Beurteilung des Anspruchs erforderlichen Angaben nicht
-fristgerecht eingereicht wurden.
-
-Art. 23
-
-Finanzierung
-
-1
-
-Die nach Abzug der Bundesbeiträge1) verbleibenden jährlichen Aufwendungen werden vom Kanton getragen.
-Art. 24
-1
-
-Auszahlung
-
-Die Ausgleichskasse zahlt die Prämienverbilligung aus:
-
-a)
-b)
-
-bargeldlos an die Versicherer; oder
-an die Stelle, welche die Prämie bezahlt oder bevorschusst hat.
-
-2
-
-Das zuständige Departement, die Ausgleichskasse und die Versicherer
-vereinbaren das Verfahren der Auszahlung durch Verträge. Kommt ein Vertrag nicht zustande, legt der Regierungsrat nach Anhören der Beteiligten das
-Verfahren der Auszahlung fest.
-
-1)
-
-Art. 66 KVG
-
-9
-
-833.14
-
-Ausserrhodische Gesetzessammlung
-
-IV. Rechtspflege
-Art. 25
-
-(4.)
-
-Einsprache
-
-1
-
-Gegen Verfügungen über die Versicherungspflicht und über Prämienverbilligungen kann innerhalb von 30 Tagen bei der verfügenden Stelle Einsprache erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen. Einer Einsprache gegen eine Verfügung betreffend die
-Versicherungspflicht kommt keine aufschiebende Wirkung zu.
-2
-
-Das Einspracheverfahren ist kostenlos.
-
-Art. 26
-
-Rekurs
-
-1
-
-Gegen Einspracheentscheide von Versicherern und gegen andere Einspracheentscheide oder Verfügungen, gegen welche eine Einsprache ausgeschlossen ist, kann innerhalb von 20 Tagen Rekurs beim zuständigen Departement erhoben werden. Einem Rekurs gegen eine Verfügung betreffend
-die Versicherungspflicht kommt keine aufschiebende Wirkung zu.
-2
-
-Das Gesetz über die Verwaltungsrechtspflege1) wird sinngemäss angewendet.
-Art. 27
-1
-
-Schiedsgericht
-
-Das Schiedsgericht beurteilt Streitigkeiten:
-
-a)
-b)
-
-zwischen Versicherern und Leistungserbringern;
-über die Ablehnung von Vertrauensärztinnen und -ärzten.
-
-2
-
-Das Schiedsgericht setzt sich aus der Präsidentin oder dem Präsidenten
-des Obergerichtes, die oder der den Vorsitz ausübt, und je einer von jeder
-Partei aus ihrer Berufsgruppe zu bezeichnenden, fachkundigen Schiedsperson zusammen. *
-3
-
-Unterlässt es eine Partei, fristgerecht eine Schiedsperson zu bezeichnen,
-welche diesen Anforderungen entspricht, so wird eine solche vom Direktor
-des Departements Gesundheit ernannt. *
-
-1)
-
-10
-
-VRPG (bGS 143.1)
-
-Ausserrhodische Gesetzessammlung
-
-Art. 28
-
-833.14
-
-Verfahren
-
-1
-
-Das Verfahren richtet sich nach den Vorschriften des Konkordats über die
-Schiedsgerichtsbarkeit2).
-
-V. Schlussbestimmungen
-Art. 29
-
-(5.)
-
-Übergangsbestimmungen
-
-1
-
-Bei Inkrafttreten dieses Gesetzes hängige Gesuche um Prämienverbilligung und hängige Beschwerden gegen Einspracheentscheide werden nach
-neuem Recht beurteilt.
-Art. 30
-1
-
-Aufhebung bisherigen Rechts
-
-Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
-
-a)
-b)
-
-Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 28. April 19961);
-Vorläufige Verordnung über die Prämienverbilligung in der Krankenversicherung vom 11. Dezember 20072).
-
-Art. 31
-
-Referendum und Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.3).
-
-2
-
-Der Regierungsrat bestimmt das Inkrafttreten.4).
-
-2)
-
-bGS 234.3
-bGS 833.14 (lf. Nr. 591)
-bGS 833.112 (lf. Nr. 1066)
-3)
-Die Referendumsfrist ist am 17. November 2009 unbenützt abgelaufen (Abl. 2009,
-S. 1667)
-4)
-1. Januar 2010 (RRB vom 15. Dezember 2009, Abl. 2009; S. 1667)
-1)
-2)
-
-11
-
-833.14
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-13.09.2010
-13.09.2010
-16.06.2014
-11.05.2015
-
-12
-
-Inkrafttreten
-01.01.2011
-01.01.2011
-01.01.2015
-01.01.2016
-
-Element
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 11 Abs. 2
-Art. 5 Abs. 2
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1173 / 2010, S. 1124
-1173 / 2010, S. 1124
-1266 / 2014, S. 688
-1287 / 2015, S. 588
-
-Ausserrhodische Gesetzessammlung
-
-833.14
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 5 Abs. 2
-Art. 11 Abs. 2
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-
-Beschluss
-11.05.2015
-16.06.2014
-13.09.2010
-13.09.2010
-
-Inkrafttreten
-01.01.2016
-01.01.2015
-01.01.2011
-01.01.2011
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1287 / 2015, S. 588
-1266 / 2014, S. 688
-1173 / 2010, S. 1124
-1173 / 2010, S. 1124
-
-13
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 14.09.2009 | 01.01.2010 | Erlass | Erstfassung | 1126 |
+| 13.09.2010 | 01.01.2011 | Art. 27 Abs. 2 | geändert | 1173 / 2010, S. 1124 |
+| 13.09.2010 | 01.01.2011 | Art. 27 Abs. 3 | geändert | 1173 / 2010, S. 1124 |
+| 16.06.2014 | 01.01.2015 | Art. 11 Abs. 2 | geändert | 1266 / 2014, S. 688 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 13.06.2016 | 01.01.2017 | Art. 1 | Titel geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 1 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 2 Abs. 1, a) | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 2 Abs. 1, f) | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 2 Abs. 1, h) | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 2 Abs. 1, i) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 3 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 3 Abs. 2 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 4 Abs. 1, b) | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 4 Abs. 1, c) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 4 Abs. 1, d) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 5 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 5 Abs. 1, a) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 5 Abs. 1, b) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 5 Abs. 2 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 6 | Titel geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 6 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 6 Abs. 1, a) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 6 Abs. 1, b) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 6 Abs. 2 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Titel 2. | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 8 Abs. 3 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 9 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 10 | Titel geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 10 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 10 Abs. 1, a) | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 10 Abs. 1, b) | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 10 Abs. 2 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 10 Abs. 3 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 10 Abs. 4 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 11 Abs. 2 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 12 Abs. 1, a) | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 12 Abs. 2 | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 13 Abs. 2 | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 14 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 15 Abs. 2 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 16 Abs. 1, b) | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 16 Abs. 1, d) | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 17 Abs. 2 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 18 | Titel geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 18 Abs. 2 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 18 Abs. 3 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, 1. | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, 2. | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, a) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, b) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, c) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, d) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, e) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, f) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, g) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, h) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 1, i) | eingefügt | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 19 Abs. 3 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 20 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 20 Abs. 2 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 21 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 21 Abs. 2 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 24 | aufgehoben | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 26 | Titel geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 26 Abs. 1 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 26 Abs. 2 | geändert | 1309 / 2016, S. 826 |
+| 13.06.2016 | 01.01.2017 | Art. 27 Abs. 3 | geändert | 1309 / 2016, S. 826 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 14.09.2009 | 01.01.2010 | Erstfassung | 1126 |
+| Art. 1 | 13.06.2016 | 01.01.2017 | Titel geändert | 1309 / 2016, S. 826 |
+| Art. 1 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 2 Abs. 1, a) | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 2 Abs. 1, f) | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 2 Abs. 1, h) | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 2 Abs. 1, i) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 3 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 3 Abs. 2 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 4 Abs. 1, b) | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 4 Abs. 1, c) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 4 Abs. 1, d) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 5 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 5 Abs. 1, a) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 5 Abs. 1, b) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 5 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 2 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 6 | 13.06.2016 | 01.01.2017 | Titel geändert | 1309 / 2016, S. 826 |
+| Art. 6 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 6 Abs. 1, a) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 6 Abs. 1, b) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 6 Abs. 2 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Titel 2. | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 8 Abs. 3 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 9 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 10 | 13.06.2016 | 01.01.2017 | Titel geändert | 1309 / 2016, S. 826 |
+| Art. 10 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 10 Abs. 1, a) | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 10 Abs. 1, b) | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 10 Abs. 2 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 10 Abs. 3 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 10 Abs. 4 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 11 Abs. 2 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
+| Art. 11 Abs. 2 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 12 Abs. 1, a) | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 12 Abs. 2 | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 13 Abs. 2 | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 14 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 15 Abs. 2 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 16 Abs. 1, b) | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 16 Abs. 1, d) | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 17 Abs. 2 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 18 | 13.06.2016 | 01.01.2017 | Titel geändert | 1309 / 2016, S. 826 |
+| Art. 18 Abs. 2 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 18 Abs. 3 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, 1. | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, 2. | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, a) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, b) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, c) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, d) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, e) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, f) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, g) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, h) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 1, i) | 13.06.2016 | 01.01.2017 | eingefügt | 1309 / 2016, S. 826 |
+| Art. 19 Abs. 3 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 20 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 20 Abs. 2 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 21 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 21 Abs. 2 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 24 | 13.06.2016 | 01.01.2017 | aufgehoben | 1309 / 2016, S. 826 |
+| Art. 26 | 13.06.2016 | 01.01.2017 | Titel geändert | 1309 / 2016, S. 826 |
+| Art. 26 Abs. 1 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 26 Abs. 2 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+| Art. 27 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 27 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 27 Abs. 3 | 13.06.2016 | 01.01.2017 | geändert | 1309 / 2016, S. 826 |
+
+[^1]: KVG (SR 832.10)
+[^2]: Art. 28 und 38 des Steuergesetzes (bGS 621.11)
+[^3]: ELG (SR 831.30)
+[^4]: Art. 49<sup>bis</sup> AHVV (SR 831.101)
+[^5]: Art. 3 Abs. 1 lit. b FamZG (SR 836.2)
+[^6]: V des EDI über die Durchschnittsprämie der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
+[^7]: V des EDI über die Preisniveauindizes und die Durchschnittsprämien für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen (SR 832.112.51)
+[^8]: BVG (SR 831.40)
+[^9]: BGSA (SR 822.41)
+[^10]: bGS 621.11
+[^11]: Art. 66 KVG
+[^12]: ATSG (SR 830.1)
+[^13]: bGS 234.3
+[^14]: bGS 833.14 (lf. Nr. 591)
+[^15]: bGS 833.112 (lf. Nr. 1066)
+[^16]: Die Referendumsfrist ist am 17. November 2009 unbenützt abgelaufen (Abl. 2009, S. 1667)
+[^17]: 1. Januar 2010 (RRB vom 15. Dezember 2009, Abl. 2009; S. 1667)
