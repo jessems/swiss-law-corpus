@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "184.310"
 title: "Regolamento sulla perequazione finanziaria intercomunale"
 lang: "it"
-version: "2016-10-28"
-source: "https://www.lexfind.ch/tolv/120359/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/120362/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21777"
 format: "pdf"
 ---
@@ -209,8 +209,9 @@ enti locali in collaborazione con i comuni, analizza e se del caso corregge il r
 prendendo in considerazione i seguenti elementi:
 a) la valutazione del gettito d’imposta;
 b) l’entità degli ammortamenti contabilizzati, che non possono superare il 9% della sostanza
-ammortizzabile di inizio anno; a partire dai consuntivi 2019 il limite è dell’11%. Nel calcolo non
-
+ammortizzabile di inizio anno. Nel calcolo non si tiene conto del valore delle opere di
+17
+approvvigionamento idrico e dei relativi ammortamenti;
 13
 
 Art. modificato dal R 15.5.2012; in vigore dal 18.5.2012 - BU 2012, 191; precedenti modifiche: BU
@@ -223,35 +224,44 @@ Nota marginale modificata dal R 10.12.2014; in vigore dal 12.12.2014 - BU 2014, 
 Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119; precedente modifica: BU 2005,
 450.
 
-si tiene conto del valore delle opere di approvvigionamento idrico e dei relativi
-17
-ammortamenti;
-c) l’applicazione di adeguate tasse causali e il prelievo dei contributi di miglioria;
-d) le eventuali uscite per investimenti contabilizzate come spese di gestione corrente;
-e) l’ammontare del capitale proprio, riprendendo il 25% dell’eccedenza rispetto al massimo
-stabilito dall’art. 169 cpv. 2 LOC;
+l’applicazione di adeguate tasse causali e il prelievo dei contributi di miglioria;
+le eventuali uscite per investimenti contabilizzate come spese di gestione corrente;
+l’ammontare del capitale proprio, riprendendo il 25% dell’eccedenza rispetto al gettito di
+18
+imposta cantonale base del comune;
 f) altre contabilizzazioni o spese inusuali volte in modo evidente a peggiorare il risultato di
 gestione corrente.
 2La ripresa è effettuata solo se il capitale proprio, alla fine dell’anno per il quale è calcolata, tenuto
 conto delle eventuali correzioni, è superiore al 50% del gettito di imposta cantonale.
+c)
+d)
+e)
+
 Utilizzo delle riprese (art. 5 cpv. 3 L)
-18
+19
 Art. 14a 1Almeno il 50% delle riprese effettuate devono essere computate in deduzione del
 fabbisogno di prelievo del prossimo contributo.
 2Il fondo di riserva del contributo di livellamento non può superare i 5 mio di franchi.
 Riduzione del moltiplicatore d’imposta
 (art. 5 cpv. 3 e 6 cpv. 2 L)
-19
+20
 1Il Consiglio di Stato stabilisce l’eventuale presenza di un moltiplicatore d’imposta
 Art. 15
 tenuto artificialmente elevato, sulla base dei seguenti elementi:
-il capitale proprio, quando supera il massimo stabilito dall’art. 169 cpv. 2 LOC in conseguenza
-di ripetuti avanzi d’esercizio;
+–
+il capitale proprio, quando supera il gettito di imposta cantonale base del comune in
+conseguenza di ripetuti avanzi d’esercizio;
+–
 la presenza a bilancio di un debito pubblico negativo in conseguenza di ripetuti ammortamenti
 supplementari;
+–
 il mancato prelievo o un prelievo insufficiente di tasse causali;
+–
 la formazione di accantonamenti non giustificati a carico del risultato annuale;
+–
 la registrazione di spese di investimento a carico della gestione corrente;
+21
+–
 ogni altra fattispecie tendente a peggiorare artificialmente i risultati d’esercizio.
 2Il Consiglio di Stato effettua le verifiche ed i calcoli sulla base degli ultimi conti comunali
 disponibili e, se del caso, intima ai comuni interessati la propria decisione che sarà applicata al
@@ -266,7 +276,7 @@ Capitolo terzo
 Compensazione verticale
 Determinazione dell’indice di capacità finanziaria
 (art. 9 L)
-20
+22
 Art. 16
 Ogni anno pari, con validità per i due anni successivi, è calcolato l’indice di capacità
 finanziaria composto da cinque sottoindici parziali definiti come segue:
@@ -274,33 +284,38 @@ a) gettito delle risorse fiscali pro capite (valore triplo):
 risorse fiscali di tre anni prima (rispetto all’anno di calcolo) (art. 4 e 5);
 diviso
 la popolazione residente permanente al 31 dicembre di tre anni prima (rispetto all’anno di
-21
+23
 calcolo) (art. 7);
 b) gettito dell’imposta federale diretta (IFD) pro capite (valore semplice):
 - l’IFD è definita dalla Legge federale sull’imposta federale diretta del 14 dicembre 1990;
 - l’accertamento dell’IFD e il calcolo del gettito pro capite è effettuato dall’Amministrazione
 federale delle contribuzioni;
-- l’IFD pro capite è quello dell’ultimo periodo di tassazione disponibile;
 17
 
-Lett. modificata dal R 10.12.2014; in vigore dal 12.12.2014 - BU 2014, 527.
-Art. introdotto dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+Lett. modificata dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 498; precedente modifica: BU
+2014, 527.
+18
+Lett. modificata dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 498.
 19
-Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+Art. introdotto dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 20
+Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+21
+Cpv. modificato dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 498.
+22
 Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119; precedente modifica: BU 2009,
 134.
-21
+23
 Lett. modificata dal R 21.11.2012; in vigore dal 23.11.2012 - BU 2012, 542.
-18
 
+- l’IFD pro capite è quello dell’ultimo periodo di tassazione disponibile;
 percentuale dei contribuenti soggetti all’IFD (valore semplice):
 - numero di assoggettati all’IFD dell’ultimo periodo disponibile;
 diviso
 - numero di assoggettati all’imposta cantonale per lo stesso periodo;
 d) il moltiplicatore politico dell’anno di calcolo. Nei casi di recente aggregazione: il moltiplicatore
 medio dei comuni aggregati ponderato con l’ultimo gettito di imposta cantonale base
-22
+24
 accertato;
 e) evoluzione della popolazione (valore semplice).
 Sono considerati i seguenti 3 fattori:
@@ -322,16 +337,16 @@ d) categoria comuni finanziariamente medi zona inferiore: indice da 60.01 a 75.0
 e) categoria comuni finanziariamente deboli zona superiore: indice da 45.01 a 60.00;
 f) categoria comuni finanziariamente deboli zona inferiore: indice fino a 45.00.
 2L’indice di forza finanziaria e il suo aggruppamento in categorie e zone, calcolati ogni anno pari,
-23
+25
 esplicano effetti con il 1° gennaio dell’anno successivo.
 3L’indice di capacità finanziaria è calcolato dalla Sezione degli enti locali e pubblicato sul FU.
 Capitolo quarto
 Aiuto agli investimenti dei comuni
-24
+26
 
 Anni di riferimento dei parametri
 (art. 14 cpv. 3 L)
-25
+27
 Art. 18
 Il moltiplicatore di riferimento è quello dell’anno precedente la richiesta di aiuto, le
 risorse fiscali pro capite quelle dell’ultimo accertamento. Il moltiplicatore politico deve essere
@@ -346,31 +361,31 @@ legislativo comunale e l’estratto del verbale del legislativo comunale relativ
 credito. Nel caso di richiesta preventiva il municipio allega all’istanza la documentazione in suo
 possesso.
 2Ogni oggetto necessita di una richiesta separata.
-26
+28
 
 Investimenti di poca entità
 (art. 14 cpv. 5 L)
-27
+29
 Art. 20
 Di regola sono prese in considerazione le richieste di aiuto per investimenti che, al
 netto di sussidi e contributi, comportano un’uscita residua superiore all’autofinanziamento
 potenziale annuo e superiore a fr. 200’000.–.
 
-22
+24
 
 Lett. modificata dal R 15.5.2012; in vigore dal 18.5.2012 - BU 2012, 191.
 Cpv. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
-24
-Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
-25
-Art. modificato dal R 15.5.2012; in vigore dal 18.5.2012 - BU 2012, 191.
 26
 Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 27
-Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
-23
-
+Art. modificato dal R 15.5.2012; in vigore dal 18.5.2012 - BU 2012, 191.
 28
+Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+29
+Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+25
+
+30
 
 Investimenti finanziati tramite tasse causali
 (art. 14a cpv. 4 L)
@@ -384,13 +399,13 @@ tasse d’uso socialmente sopportabili.
 previsti dalle leggi vigenti che saranno computati nella determinazione dell’aiuto agli investimenti.
 3La Sezione enti locali determina l’aiuto computando adeguate tasse causali, previa verifica
 dell’entità della spesa di investimento, dei sussidi e dei contributi, in collaborazione con i
-29
+31
 competenti uffici cantonali.
-30
+32
 
 Altri investimenti
 (art. 14 e 14a L)
-31
+33
 1Nel decidere l’aiuto il Consiglio di Stato tiene conto dell’obbligatorietà, dell’urgenza e
 Art. 22
 dell’interesse pubblico dell’investimento.
@@ -415,33 +430,29 @@ investimenti anche dal profilo della parsimonia e dell’economicità.
 2Il dipartimento pianifica, in collaborazione con il comune e con i competenti uffici cantonali, una
 suddivisione temporale delle uscite di investimento sostenibile per le finanze comunali e
 compatibile con le disponibilità del fondo di perequazione.
-32
+34
 
 Inizio anticipato dei lavori
 (art. 14 cpv. 2 L)
-33
+35
 Art. 24
 L’aiuto non può essere concesso a lavori iniziati salvo in casi di assoluta urgenza; in
 questi casi al comune viene rilasciata un’autorizzazione ad iniziare i lavori anticipatamente, che
 non conferisce diritto alla concessione dell’aiuto.
 Capitolo quinto
 Contributi ricorrenti per gli oneri legati alla localizzazione geografica
-34
+36
 
 Comuni beneficiari
 (art. 15 cpv. 4 L)
-35
+37
 Art. 25
 I seguenti comuni beneficiano del contributo per gli oneri legati alla localizzazione
 geografica:
-28
+30
 
 Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 Cpv. modificato dal R 20.12.2005; in vigore dal 23.12.2005 - BU 2005, 450.
-30
-Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
-31
-Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 32
 Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 33
@@ -449,9 +460,10 @@ Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 34
 Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 35
-Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119; precedente modifica: BU 2005,
-450.
-29
+Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+36
+Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+31
 
 Distretto di Mendrisio: Breggia e Castel San Pietro (limitatamente alle frazioni di Monte, Casima e
 Campora).
@@ -469,39 +481,18 @@ Distretto di Blenio: Acquarossa, Blenio, Ludiano, Malvaglia e Semione.
 Distretto di Leventina: Airolo, Anzonico, Bedretto, Bodio, Calpiogna, Campello, Cavagnago,
 Chironico, Dalpe, Faido, Giornico, Mairengo, Osco, Personico, Pollegio, Prato Leventina, Quinto e
 Sobrio.
-36
+38
 
 Art. 26-28 ...
 
 Determinazione del contributo
-37
+39
 1I comuni elencati all’art. 25 ricevono una quota parte sul montante totale del contributo
 Art. 29
 secondo l’art. 15 cpv. 1 della legge, calcolata moltiplicando il percento relativo alla superficie per il
 fattore relativo alla sua altitudine.
 Calcolo del percento relativo alla superficie del comune beneficiario o del comprensorio comunale
 beneficiario secondo l’art. 25 (in seguito CB):
-
-
- sen
-
-k  0.7  sbak  0.2  sik  0.1  100
-pk  
-sen
-sba
-si
-
-
-
-
-
-i
-i
-i
-iCB
-iCB
- iCB
-
 
 dove:
 pk
@@ -514,70 +505,50 @@ sbak
 sik
 = superfici improduttive del CB in ha (10%)
 = superficie edificabile netta di tutti i CB in ha, comprensiva delle zone per attrezzature
- seni
-iCB
-
 e edifici pubblici
 = superfici boscate e superfici agricole utili di tutti i CB in ha
- sbai
-iCB
 
 = superfici improduttive di tutti i CB in ha
-
- sii
-
-iCB
-
-inoltre:
-
 il pedice «k» indica il CB per il quale è effettuato il calcolo
 il pedice «i» indica un comune dell’insieme dei CB
 Calcolo dell’altitudine del CB:
-ak 
-
-H k  hk
-2
+inoltre:
 
 dove:
 ak
-= altitudine del CB
 Hk
+37
+
+= altitudine del CB
 = altitudine del nucleo abitato sito alla quota maggiore
+
+Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119; precedente modifica: BU 2005,
+450.
+38
+Art. abrogati dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+39
+Art. modificato dal R 26.10.2016; in vigore dal 28.10.2016 - BU 2016, 430; precedenti modifiche: BU
+2005, 450; BU 2011, 119.
+
 hk
 = altitudine del nucleo abitato sito alla quota minore
 Calcolo del fattore relativo all’altitudine del CB:
-fk  1
 
 dove:
 fk
-Amax
-
-36
-
-ak  Amin
-Amax  Amin
 
 = fattore relativo all’altitudine del CB
-= max(ai ) = altitudine del CB più alto
-iCB
 
-Art. abrogati dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
-Art. modificato dal R 26.10.2016; in vigore dal 28.10.2016 - BU 2016, 430; precedenti modifiche: BU
-2005, 450; BU 2011, 119.
-37
+Amax
+
+=
+
+= altitudine del CB più alto
 
 Amin
-
-= min (ai ) = altitudine del CB più basso
-iCB
-
+=
+= altitudine del CB più basso
 Calcolo del contributo ricorrente per la localizzazione geografica del CB:
-LocGeok  M 
-
-pk  f k
- ( pi  fi )
-
-iCB
 
 dove:
 LocGeok = contributo ricorrente per la localizzazione geografica
@@ -594,10 +565,10 @@ Le altitudini sono definite dalla Sezione degli enti locali con la collaborazion
 ogni 4 anni, negli anni delle elezioni comunali generali, la prima volta nel 2012. Gli stessi sono
 intimati ai comuni beneficiari per eventuali osservazioni.
 Regole in caso di aggregazione
-38
+40
 di comuni
 (art. 15 cpv. 1 L)
-39
+41
 1In caso di aggregazione tra comuni beneficiari, e fino alla revisione del calcolo prevista
 Art. 30
 dall’art. 29 cpv. 3, ai nuovi comuni viene versato il contributo precedentemente calcolato per i
@@ -620,7 +591,15 @@ segretario.
 La commissione è composta di:
 a) 5 rappresentanti dei comuni;
 b) 4 rappresentanti dello Stato.
+40
+
+Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119; precedenti modifiche: BU 2005,
+450; BU 2008, 527.
+41
+
 2Nella designazione dei rappresentanti dei comuni si tiene conto di un’equa distribuzione fra i
+
 comuni che finanziano i fondi di perequazione e i comuni che ne beneficiano.
 Facoltà del presidente
 Art. 33
@@ -629,15 +608,8 @@ a) di chiamare ai lavori commissionali, quando se ne presenti l’opportunità e
 anche altre persone;
 b) di indire sopralluoghi o sedute fuori sede, quando le singole pratiche lo esigono.
 
-38
-
-Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
-Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119; precedenti modifiche: BU 2005,
-450; BU 2008, 527.
-39
-
 Compiti
-40
+42
 1La commissione dà il proprio preavviso al Consiglio di Stato:
 Art. 34
 a) per gli aiuti agli investimenti dei comuni secondo l’art. 14 della legge;
@@ -648,7 +620,7 @@ graduatoria degli indici di capacità finanziaria, sulle calcolazioni relative a
 gli oneri legati alla localizzazione geografica, sui contributi supplementari e sull’evoluzione del
 gettito fiscale cantonale.
 Fondo di perequazione
-41
+43
 1Nel corso dell’anno il Cantone e i comuni secondo l’art. 16 cpv. 2 della legge mettono
 Art. 35
 a disposizione del fondo di perequazione gli ammontari necessari al finanziamento degli esborsi
@@ -662,7 +634,7 @@ Capitolo settimo
 Norme transitorie
 Art. 36
 
-42
+44
 
 ...
 
@@ -679,10 +651,10 @@ esecutivi ed entra in vigore il 1° gennaio 2003.
 
 Pubblicato nel BU 2002, 445.
 
-40
+42
 
 Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 Art. modificato dal R 15.5.2012; in vigore dal 18.5.2012 - BU 2012, 191.
-42
+44
 Art. abrogato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
-41
+43
