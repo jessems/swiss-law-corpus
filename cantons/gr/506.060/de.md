@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45368/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und
 pflegebedürftigen Personen (Verordnung zum
 Krankenpflegegesetz)
-Vom 11. Dezember 2007 (Stand 1. Januar 2016)
+Vom 11. Dezember 2007 (Stand 1. Januar 2017)
 
 Gestützt auf Art. 52 des Gesetzes vom 2. Dezember 19791)
 von der Regierung erlassen am 11. Dezember 2007
@@ -41,10 +41,9 @@ Art. 2a *
 …
 
 Art. 3 *
-Tarifgenehmigung
-1
-In der Regel werden Tarifverträge für ein Jahr genehmigt. Sofern der Vertrag eine
-Teuerungsklausel enthält, kann er für zwei Jahre genehmigt werden.
+
+…
+
 1)
 
 BR 506.000
@@ -225,7 +224,7 @@ Die definitive Festsetzung der Leistungsbeiträge durch das Gesundheitsamt erfol
 nach Prüfung der massgebenden Daten.
 3
 Überschreiten die gemeldeten Pflegetage das Maximum an möglichen Pflegetagen
-gemäss den auf der Pflegeheimliste zugewiesenen Betten, werden die nicht beitragsberechtigten Pflegetage anteilsmässig über alle Pflegestufen in Abzug gebracht. *
+gemäss den auf der Pflegeheimliste zugewiesenen Betten, werden die nicht beitragsberechtigten Pflegetage beginnend mit der tiefsten Pflegestufe in Abzug gebracht. *
 4
 Artikel 2 gilt sinngemäss. *
 Art. 11c *
@@ -286,9 +285,50 @@ Art. 16 *
 
 …
 
+4a. Einrichtungen des betreuten Wohnens *
+Art. 16a *
+
+Anerkennungsvoraussetzungen für Einrichtungen des betreuten
+Wohnens
+1
+Die Bauten entsprechen den anerkannten Fachnormen für hindernisfreies Bauen,
+wenn sie:
+a)
+der Norm SIA 500 Hindernisfreie Bauten entsprechen;
 6
 
 506.060
+b)
+
+dem Merkblatt des Gesundheitsamtes "Bauliche Anforderungen an Einrichtungen des betreuten Wohnens" entsprechen.
+2
+Die Grundbetreuung gemäss Artikel 29c Absatz 2 Litera c des Gesetzes umfasst
+mindestens folgende Leistungen:
+a)
+die Betreuungsperson muss an Werktagen während mindestens einer Stunde
+vor Ort in der Einrichtung anwesend sein;
+b)
+die Betreuungsperson muss an Werktagen während mindestens fünf Stunden
+telefonisch erreichbar sein.
+Art. 16b *
+Einzureichende Unterlagen
+1
+Dem Anerkennungsgesuch sind folgende Unterlagen beizulegen:
+a)
+eine Bestätigung der Fachstelle "Hindernisfreies Bauen" der Pro Infirmis
+Graubünden, wonach die Bauten die Vorgaben Norm SIA 500 Hindernisfreie
+Bauten sowie das Merkblatt "Bauliche Anforderungen an Einrichtungen des
+betreuten Wohnens" des Gesundheitsamtes erfüllen;
+b)
+ein Betriebskonzept, das sich zum Angebot im Allgemeinen und insbesondere
+zur Ausgestaltung und zu den Leistungen der Grundbetreuung sowie zum weiteren Dienstleistungsangebot äussert.
+2
+Einrichtungen, welche bereits vor dem 1. Januar 2017 bestanden, haben anstelle einer Bestätigung gemäss Artikel 16b Absatz 1 Litera a dem Anerkennungsgesuch
+einen Bericht der Fachstelle "Hindernisfreies Bauen" der Pro Infirmis Graubünden
+zur Einhaltung der Norm SIA 500 Hindernisfreie Bauten und der Vorgaben gemäss
+dem Merkblatt des Gesundheitsamtes "Bauliche Anforderungen an Einrichtungen
+des betreuten Wohnens" beizulegen.
+
 5. Beiträge an die Dienste der häuslichen Pflege und Betreuung
 und an die anerkannten Pflegefachpersonen *
 Art. 17 *
@@ -308,13 +348,14 @@ für Klientinnen und Klienten, bei denen mit dem Eintreten einer Krisensituation
 f) * …
 g) * eine Schulung zur Abklärung des Pflegebedarfs nachweisen.
 h) * …
+7
+
+506.060
 i) * …
 2
-Die Anerkennung ist auf maximal vier Jahre zu befristen. *
+…*
 3
-Selbständig erwerbende Pflegefachpersonen haben jeweils bis am 30. April des
-Folgejahres einen Bericht gemäss dem Qualitätskonzept des Schweizer Berufsverbandes der Pflegefachfrauen und Pflegefachmänner für die freiberufliche Pflege in
-der Schweiz einzureichen. Unterbleibt die Einreichung, entfällt die Anerkennung. *
+…*
 Art. 18
 Anspruch auf Leistungen
 1
@@ -332,10 +373,6 @@ bei aufwändigen Therapien, welche den Einsatz von ständig zu überwachenden me
 b) * bei ausgewiesener physischer und psychischer Gefährdung der Mitarbeitenden
 oder anderweitiger Unzumutbarkeit der Leistungserbringung;
 c) * bei wiederholter Nichtbezahlung der Rechnungen.
-
-7
-
-506.060
 Art. 19 *
 Beitragsberechtigte Leistungen
 1
@@ -366,7 +403,12 @@ bei den hauswirtschaftlichen und betreuerischen Leistungen 20 Stunden pro
 Woche;
 c)
 beim Mahlzeitendienst eine Mahlzeit pro Tag.
+
+8
+
+506.060
 2
+
 Der Umfang der beitragsberechtigten Leistungen gemäss Absatz 1 Litera b kann
 durch die Einsatzleitung während maximal 60 Tagen ausgedehnt werden:
 a)
@@ -390,10 +432,6 @@ Die Bedarfsabklärung ist spätestens fünf Tage nach dem ersten Einsatz bei den
 …*
 3
 Bei relevanten Veränderungen sind die zu erbringenden Leistungen dem Bedarf anzupassen. Die Bedarfsklärung ist mindestens jährlich vor Ort zu überprüfen. *
-
-8
-
-506.060
 Art. 22 *
 
 Festlegung der anerkannten Kosten
@@ -415,12 +453,18 @@ das gewichtete arithmetische Mittel der durchschnittlichen Kosten der wirtschaft
 Die anerkannten Kosten und die maximale Kostenbeteiligung der Klientinnen und
 Klienten werden im Anhang 2 zur Verordnung festgelegt. *
 Art. 22a *
-
-2. Dienste ohne kommunalen Leistungsauftrag und Pflegefachpersonen
+2. Dienste ohne kommunalen Leistungsauftrag *
 1
-Die anerkannten Kosten der Dienste ohne kommunalen Leistungsauftrag und der
-anerkannten Pflegefachpersonen betragen 85 Prozent der anerkannten Kosten der
-Dienste mit kommunalem Leistungsauftrag.
+Die anerkannten Kosten der Dienste ohne kommunalen Leistungsauftrag betragen
+85 Prozent der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag. *
+9
+
+506.060
+Art. 22b *
+3. Pflegefachpersonen
+1
+Die anerkannten Kosten der anerkannten Pflegefachpersonen betragen 90 Prozent
+der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag.
 Art. 23
 
 Leistungsbeiträge
@@ -439,11 +483,7 @@ Art. 24
 1
 Das Gesundheitsamt richtet auf der Basis der pro beitragsberechtigte Leistungskategorie gemeldeten Leistungseinheiten jeweils bis Ende des Quartalsfolgemonats
 provisorische Leistungsbeiträge aus. *
-9
-
-506.060
 2
-
 Die definitive Festsetzung der Leistungsbeiträge durch das Gesundheitsamt erfolgt
 nach Prüfung der massgebenden Daten. *
 3
@@ -466,6 +506,10 @@ Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
 6
 Das Gesundheitsamt kann bei den Diensten ohne kommunalen Leistungsauftrag
 sowie den anerkannten Pflegefachpersonen die Anforderungen an die Rechnungslegung reduzieren oder diese von der Pflicht zur Führung einer Kostenrechnung befreien. *
+
+10
+
+506.060
 Art. 25a *
 4. Beitragskürzung
 1
@@ -488,12 +532,7 @@ b)
 der Einsatz einer Langzeitsituation entspricht und die Anstellung auf mindes tens zwei Monate angelegt ist;
 c)
 sie noch nicht das AHV-Alter erreicht haben.
-
-10
-
-506.060
 2
-
 Auf begründetes Gesuch können die Dienste im Einzelfall vom Gesundheitsamt
 von der Anstellungspflicht befreit werden. *
 Art. 27 *
@@ -519,6 +558,9 @@ Art. 31 *
 
 …
 
+11
+
+506.060
 Art. 31a *
 
 …
@@ -537,17 +579,18 @@ entschädigungsberechtigten Ärzte und Ärztinnen pro Spitalregion limitieren.
 Art. 31c *
 Zentrale Koordinationsstelle
 1
-Für alle durch die Sanitätsnotrufzentrale 144 disponierten Primär- und Sekundäre insätze aller Dringlichkeitsstufen (Dringlichkeit 1–3) ist eine Pauschale von 27 Franken in Rechnung zu stellen.
+Für alle durch die Sanitätsnotrufzentrale 144 disponierten Einsätze sind folgende
+Pauschalen in Rechnung zu stellen: *
+a) * Primäreinsätze der Dringlichkeitsstufe 1 und 2
+Fr. 50.–
+b) * alle übrigen Einsätze
+Fr. 30.–
 2
 Bei Primäreinsätzen und bei nicht medizinisch indizierten Sekundärtransporten hat
 das für den Rettungsdienst beziehungsweise Ambulanzstützpunkt zuständige Spital
 die Dispositionspauschale separat ausgewiesen den Patientinnen und Patienten in
 Rechnung zu stellen.
-11
-
-506.060
 3
-
 Bei medizinisch indizierten Sekundäreinsätzen hat das Spital, welches die Transportkosten zu übernehmen hat, die Pauschale den Patientinnen und Patienten in
 Rechnung zu stellen.
 4
@@ -556,9 +599,7 @@ der Sanitätsnotrufzentrale 144 zu überweisen.
 5
 Für Spitalregionen, welchen die Regierung gestützt auf Artikel 38 Absatz 2 des
 Krankenpflegegesetzes den Anschluss an eine ausserkantonale Koordinationsstelle
-genehmigt hat, gelten die Absätze 1 bis 4 sinngemäss. Die mit dem Notfall- und
-Krankentransportdienst auf der Strasse in der Region beauftragte Organisation hat
-die entsprechenden Einnahmen bis Ende Januar des Folgejahres dem Gesundheitsamt zu überweisen.
+genehmigt hat, gelten die Absätze 1 bis 4 sinngemäss. *
 
 8. Ausbildungsplätze für Schulen des Gesundheits- und
 Sozialwesens *
@@ -570,7 +611,11 @@ festgelegten Anzahl Praktikumsplätzte abzugelten.
 2
 Wenn die Arbeitsleistungen durch Lohnzahlungen der Schule abgegolten werden,
 wird die Abgeltung mit dem Leistungsbeitrag des vierten Quartals an die Leistungserbringer des Gesundheits- und Sozialwesens verrechnet.
+12
+
+506.060
 3
+
 Die Höhe der Abgeltung wird im Anhang 3 zur Verordnung festgelegt.
 
 9. Schlussbestimmungen *
@@ -593,15 +638,7 @@ Art. 35
 1
 Teilabrechnungen von Bauprojekten werden als Abrechnungen gemäss Artikel 49c
 des Gesetzes1) anerkannt.
-1)
-
-12
-
-BR 506.000
-
-506.060
 2
-
 Die Jahresrechnung gemäss der Vorgabe von Artikel 11c Absatz 1 ist spätestens für
 das Rechnungsjahr 2014 zu erstellen. *
 Art. 35a *
@@ -616,26 +653,27 @@ Art. 36
 Inkrafttreten, Aufhebung bisherigen Rechts
 1
 Diese Verordnung tritt zusammen mit der Teilrevision des Krankenpflegegesetzes
-vom 13. Juni 2007 in Kraft1).
+vom 13. Juni 2007 in Kraft2).
 2
 Auf diesen Zeitpunkt werden aufgehoben:
 a)
-Verordnung zum Krankenpflegegesetz vom 14. Dezember 20042);
+Verordnung zum Krankenpflegegesetz vom 14. Dezember 20043);
 b)
 Tarifordnung für Organisationen der häuslichen Pflege und Betreuung vom
-26. September 19943);
+26. September 19944);
 c)
-Reglement für den Austausch von Pflege- und Betreuungskräften und den Einsatz von überregionalen Organisationen vom 7. Juli 19984);
+Reglement für den Austausch von Pflege- und Betreuungskräften und den Einsatz von überregionalen Organisationen vom 7. Juli 19985);
 d)
 Reglement zur Entlastung und Anstellung von pflegenden Angehörigen vom
-7. Juli 19985).
-
+7. Juli 19986).
 1)
 2)
 3)
 4)
 5)
+6)
 
+BR 506.000
 1. Januar 2008
 AGS 2004, KA 2004_4396, BR 506.060
 AGS 1994, 3109 und Änderungen gemäss Register zur AGS; BR 506.095
@@ -968,6 +1006,10 @@ Beschluss
 01.12.2015
 01.12.2015
 01.12.2015
+13.06.2016
+13.06.2016
+13.06.2016
+05.12.2016
 
 Inkrafttreten
 01.01.2012
@@ -1032,6 +1074,10 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 34
@@ -1096,6 +1142,10 @@ Art. 11c Abs. 2
 Art. 11c Abs. 3
 Anhang 1
 Anhang 2
+Titel 4a.
+Art. 16a
+Art. 16b
+Art. 3
 
 Änderung
 aufgehoben
@@ -1160,6 +1210,10 @@ geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 2015-021
@@ -1172,8 +1226,85 @@ AGS Fundstelle
 2015-042
 2015-042
 2015-042
+2016-012
+2016-012
+2016-012
+2016-028
 
 15
+
+506.060
+Beschluss
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+
+16
+
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 11b Abs. 3
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 22a
+Art. 22a Abs. 1
+Art. 22b
+Art. 31c Abs. 1
+Art. 31c Abs. 1, a)
+Art. 31c Abs. 1, b)
+Art. 31c Abs. 5
+Anhang 1
+Anhang 2
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
+
+AGS Fundstelle
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
 
 506.060
 
@@ -1185,6 +1316,7 @@ Art. 1 Abs. 2
 Art. 1 Abs. 3
 Art. 2
 Art. 2a
+Art. 3
 Art. 3
 Art. 4
 Art. 4 Abs. 1
@@ -1219,6 +1351,7 @@ Art. 11a Abs. 1, b)
 Art. 11a Abs. 1, c)
 Art. 11b
 Art. 11b Abs. 3
+Art. 11b Abs. 3
 Art. 11b Abs. 4
 Art. 11c
 Art. 11c Abs. 2
@@ -1231,17 +1364,13 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Titel 4a.
+Art. 16a
+Art. 16b
 Titel 5.
 Art. 17
 Art. 17 Abs. 1, f)
 Art. 17 Abs. 1, g)
-Art. 17 Abs. 1, h)
-Art. 17 Abs. 1, i)
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 18 Abs. 1
-
-16
 
 Beschluss
 11.12.2007
@@ -1251,6 +1380,7 @@ Beschluss
 01.11.2011
 01.11.2011
 18.12.2012
+05.12.2016
 01.11.2011
 13.05.2014
 01.11.2011
@@ -1284,6 +1414,7 @@ Beschluss
 17.12.2013
 21.12.2010
 18.11.2014
+05.12.2016
 18.11.2014
 21.12.2010
 01.12.2015
@@ -1296,15 +1427,13 @@ Beschluss
 01.11.2011
 01.11.2011
 01.11.2011
+13.06.2016
+13.06.2016
+13.06.2016
 21.12.2010
 21.12.2010
 18.12.2012
 17.12.2013
-18.12.2012
-17.12.2013
-17.12.2013
-17.12.2013
-18.12.2012
 
 Inkrafttreten
 01.01.2008
@@ -1314,6 +1443,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2017
 01.01.2012
 01.06.2014
 01.01.2012
@@ -1347,6 +1477,7 @@ Inkrafttreten
 01.01.2014
 01.01.2011
 01.01.2015
+01.01.2017
 01.01.2015
 01.01.2011
 01.01.2016
@@ -1359,15 +1490,13 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2011
 01.01.2011
 01.01.2013
 01.01.2014
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
 
 Änderung
 Erstfassung
@@ -1377,18 +1506,19 @@ aufgehoben
 totalrevidiert
 aufgehoben
 totalrevidiert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1410,6 +1540,7 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1422,23 +1553,35 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
 geändert
 totalrevidiert
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
 geändert
 
 AGS Fundstelle
+2016-028
+2016-028
 2015-042
 2015-042
+2016-012
+2016-012
+2016-012
 -
+
+17
 
 506.060
 Element
+Art. 17 Abs. 1, h)
+Art. 17 Abs. 1, i)
+Art. 17 Abs. 2
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 3
+Art. 18 Abs. 1
 Art. 18 Abs. 2
 Art. 18 Abs. 2, b)
 Art. 18 Abs. 2, c)
@@ -1456,6 +1599,9 @@ Art. 22 Abs. 2
 Art. 22 Abs. 3
 Art. 22 Abs. 4
 Art. 22a
+Art. 22a
+Art. 22a Abs. 1
+Art. 22b
 Art. 23 Abs. 1
 Art. 23 Abs. 1, a)
 Art. 23 Abs. 1, a)
@@ -1488,9 +1634,240 @@ Titel 7.
 Art. 31b
 Art. 31c
 Art. 31c
+Art. 31c Abs. 1
+Art. 31c Abs. 1, a)
+Art. 31c Abs. 1, b)
+Art. 31c Abs. 5
 Titel 8.
 Art. 31d
 Titel 9.
+
+18
+
+Beschluss
+18.12.2012
+17.12.2013
+17.12.2013
+05.12.2016
+17.12.2013
+05.12.2016
+18.12.2012
+21.12.2010
+18.12.2012
+18.12.2012
+21.12.2010
+21.12.2010
+21.12.2010
+18.12.2012
+18.12.2012
+18.12.2012
+21.12.2010
+17.12.2013
+18.11.2014
+18.12.2012
+21.12.2010
+18.12.2012
+18.12.2012
+21.12.2010
+05.12.2016
+05.12.2016
+05.12.2016
+21.12.2010
+17.12.2013
+18.11.2014
+17.12.2013
+18.11.2014
+17.12.2013
+18.11.2014
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+17.12.2013
+13.05.2014
+13.05.2014
+18.12.2012
+21.12.2010
+01.11.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+21.12.2010
+30.06.2015
+21.12.2010
+30.06.2015
+01.11.2011
+01.11.2011
+18.12.2012
+18.11.2014
+05.12.2016
+05.12.2016
+05.12.2016
+05.12.2016
+18.12.2012
+18.11.2014
+18.12.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2014
+01.01.2015
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2011
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2014
+01.06.2014
+01.06.2014
+01.01.2013
+01.01.2011
+01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2011
+01.01.2016
+01.01.2011
+01.01.2016
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2013
+01.01.2015
+01.01.2013
+
+Änderung
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2016-028
+2016-028
+2016-028
+2016-028
+2016-028
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2016-028
+2016-028
+2016-028
+2016-028
+-
+
+506.060
+Element
 Art. 32
 Art. 33
 Art. 34
@@ -1500,61 +1877,11 @@ Art. 35a
 Art. 35b
 Art. 35b
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 
 Beschluss
-21.12.2010
-18.12.2012
-18.12.2012
-21.12.2010
-21.12.2010
-21.12.2010
-18.12.2012
-18.12.2012
-18.12.2012
-21.12.2010
-17.12.2013
-18.11.2014
-18.12.2012
-21.12.2010
-18.12.2012
-18.12.2012
-21.12.2010
-21.12.2010
-17.12.2013
-18.11.2014
-17.12.2013
-18.11.2014
-17.12.2013
-18.11.2014
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-17.12.2013
-13.05.2014
-13.05.2014
-18.12.2012
-21.12.2010
-01.11.2011
-30.06.2015
-30.06.2015
-30.06.2015
-30.06.2015
-21.12.2010
-30.06.2015
-21.12.2010
-30.06.2015
-01.11.2011
-01.11.2011
-18.12.2012
-18.11.2014
-18.12.2012
-18.11.2014
-18.12.2012
 01.11.2011
 01.11.2011
 01.11.2011
@@ -1564,61 +1891,11 @@ Beschluss
 17.12.2013
 18.11.2014
 01.12.2015
+05.12.2016
 01.12.2015
+05.12.2016
 
 Inkrafttreten
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2014
-01.01.2015
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2014
-01.06.2014
-01.06.2014
-01.01.2013
-01.01.2011
-01.01.2012
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2011
-01.01.2016
-01.01.2011
-01.01.2016
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2015
-01.01.2013
-01.01.2015
-01.01.2013
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1628,61 +1905,11 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2016
+01.01.2017
 01.01.2016
+01.01.2017
 
 Änderung
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
 totalrevidiert
 aufgehoben
 aufgehoben
@@ -1691,26 +1918,24 @@ eingefügt
 aufgehoben
 totalrevidiert
 aufgehoben
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
-2015-021
 2015-042
+2016-028
 2015-042
+2016-028
 
-17
+19
 
 506.060-A1
 
 Anhang 1: Alters- und Pflegeheime und Pflegegruppen
 (Art. 11 Abs. 4)
-(Stand 1. Januar 2016)
+(Stand 1. Januar 2017)
 
 Pension
 
@@ -1767,23 +1992,23 @@ keine
 > 420
 
 Fr./Tag
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
 
 Fr./Tag
 25.–
@@ -1805,61 +2030,61 @@ Fr./Tag
 25.–
 
 Fr./Tag
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
 
 Fr./Tag
 0.–
-11.20
-33.60
-56.–
-78.40
-100.80
-123.20
-145.60
-168.–
-190.40
-212.80
-235.20
-257.60
-302.40
-369.60
-436.80
-504.–
+11.50
+34.50
+57.50
+80.50
+103.50
+126.50
+149.50
+172.50
+195.50
+218.50
+241.50
+264.50
+310.50
+379.50
+448.50
+517.50
 
 Fr./Tag
-162.–
-173.20
-195.60
-218.–
-240.40
-262.80
-285.20
-307.60
-330.–
-352.40
-374.80
-397.20
-419.60
-464.40
-531.60
-598.80
-666.–
+161.–
+172.50
+195.50
+218.50
+241.50
+264.50
+287.50
+310.50
+333.50
+356.50
+379.50
+402.50
+425.50
+471.50
+540.50
+609.50
+678.50
 1
 
 506.060-A1
@@ -1899,7 +2124,7 @@ Pflegebedarfsstufe
 2. Maximale Kostenbeteiligung der Bewohnerinnen und
 Bewohner der Alters- und Pflegeheime und Pflegegruppen
 
-min./Tag
+min./Pflegetag
 keine
 0 - 20
 21 - 40
@@ -1919,23 +2144,23 @@ keine
 > 420
 
 Fr./Tag
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
+98.–
 
 Fr./Tag
 25.–
@@ -1957,28 +2182,28 @@ Fr./Tag
 25.–
 
 Fr./Tag
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
-37.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
+38.–
 
 Fr./Tag
 0.–
-2.20
-15.60
+2.50
+16.50
 21.60
 21.60
 21.60
@@ -1995,23 +2220,23 @@ Fr./Tag
 21.60
 
 Fr./Tag
-162.–
-164.20
-177.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
+161.–
+163.50
+177.50
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
+182.60
 
 3. Zu- und Abschläge auf den anerkannten Kosten
 Auf den anerkannten Kosten können maximal folgende Zuschläge erhoben werden:
@@ -2037,22 +2262,28 @@ Auf den anerkannten Kosten müssen mindestens folgende Abschläge vorgenommen
 werden:
 a) für Zweier- und Dreierzimmer: 10 Franken pro Pflegetag;
 b) keine eigene Nasszelle: 10 Franken pro Pflegetag;
-c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 85.– pro Pflegetag) sowie die
+c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 83.– pro Pflegetag) sowie die
 Instandsetzungs- und Erneuerungskosten (maximal Fr. 25.– pro Pflegetag) in
 Rechnung gestellt werden.
 
-4. Tages- und Nachtstrukturen
-Für den Aufenthalt in den Tages- oder Nachtstrukturen der auf der Pflegeheimliste
-aufgeführten Pflegeheime werden für die Pensionskosten, die Instandsetzungs- und
-Erneuerungskosten und die Betreuung 50% der Kosten gemäss der Tabelle "Anerkannte Kosten der Alters- und Pflegeheime und Pflegegruppen" anerkannt.
+4. Tages- und Nachtstrukturen der Alters- und Pflegeheime und
+Pflegegruppen
+Für den Aufenthalt in den Tages- oder Nachtstrukturen werden die Kosten gemäss
+der Tabelle "Anerkannte Kosten der Alters- und Pflegeheime und Pflegegruppen"
+wie folgt anerkannt:
+a) Pensionskosten 50%;
+b) Instandsetzungs- und Erneuerungskosten 50%;
+c) Betreuungskosten 100%.
 
 3
 
 506.060-A1
-Die maximale Beteiligung der Leistungsbezügerinnen und Leistungsbezüger beim
-Aufenthalt in den Tages- oder Nachtstrukturen der auf der Pflegeheimliste aufgeführten Pflegeheime beträgt für die Pensionskosten, die Instandsetzungs- und Erneuerungskosten und die Betreuung 50% der Kosten gemäss der Tabelle "Maximale
-Kostenbeteiligung der Bewohnerinnen und Bewohner der Alters- und Pflegeheime
-und Pflegegruppen".
+Die Leistungsbezügerinnen und Leistungsbezüger haben sich beim Aufenthalt in
+den Tages- oder Nachtstrukturen wie folgt an den in der Tabelle "Maximale Kostenbeteiligung der Bewohnerinnen und Bewohner der Alters- und Pflegeheime und
+Pflegegruppen" aufgeführten Beiträgen zu beteiligen:
+a) Pensionskosten 50%;
+b) Instandsetzungs- und Erneuerungskosten 50%;
+c) Betreuungskosten 100%.
 
 4
 
@@ -2060,7 +2291,7 @@ und Pflegegruppen".
 
 Anhang 2: Dienste der häuslichen Pflege und Betreuung
 (Art. 22 Abs. 4)
-(Stand 1. Januar 2016)
+(Stand 1. Januar 2017)
 
 Leistungen der Akut- und
 Übergangspflege
@@ -2076,8 +2307,8 @@ Mahlzeitendienst
 Dienste der häuslichen Pflege
 und Betreuung mit kommunalem Leistungsauftrag
 Dienste der häuslichen Pflege
-und Betreuung ohne kommunalen Leistungsauftrag und
-anerkannte Pflegefachpersonen
+und Betreuung ohne kommunalen Leistungsauftrag
+Anerkannte Pflegefachpersonen
 
 Pflegeleistungen
 (Fr. pro Stunde)
@@ -2085,17 +2316,21 @@ Pflegeleistungen
 1. Anerkannte Kosten der Dienste der häuslichen Pflege und
 Betreuung
 
-96.40
+95.10
 
 100.–
 
-74.80
+73.50
 
-21.90
+21.30
 
-81.90
+80.80
 
 85.–
+
+85.60
+
+90.–
 
 1
 
