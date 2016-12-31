@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.07.3"
 title: "RÈGLEMENT sur le statut des personnes détenues placées dans un établissement de détention pour mineurs"
 lang: "fr"
-version: "2014-05-19"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7951d3ba-02e6-4053-b377-5c8727b58b2d/html"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ad3e84a6-2c42-41c8-86d1-21de7332b1cb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24321"
 format: "portal-html"
 ---
@@ -37,11 +37,16 @@ arrête
 
 ###### Art. 2 Champ d'application[^1]
 
-<sup>1</sup> Le présent règlement est applicable aux personnes détenues au sein de l'établissement.
+<sup>1</sup> Le présent règlement est applicable aux mineurs et jeunes adultes, au sens de l'article 3, alinéa 1, lettre a) ci-après, détenus au sein de l'établissement.
+
+<sup>2</sup> Les jeunes adultes, définis à l'article 3, alinéa 1, lettre b) ci-après, détenus au sein de l'établissement, sont soumis aux dispositions concernant les adultes sous réserve des articles 12, 21, 22 et 23 du présent règlement qui leur sont également applicables.
 
 ###### Art. 3 Définition[^2]
 
-<sup>1</sup> Sont des personnes détenues, au sens du présent règlement, toutes les personnes mineures ou jeunes adultes placées au sein de l'établissement de détention pour mineurs.
+<sup>1</sup> Sont des personnes détenues au sein de l'établissement :
+
+- a. des mineurs ou jeunes adultes, placés ou condamnés par un Tribunal des mineurs, pour des actes qu'ils sont suspectés avoir commis ou ont commis avant l'âge de 18 ans ;
+- b. des jeunes adultes placés par l'autorité compétente dans le cadre d'une détention provisoire ou à titre de sûreté, d'une exécution anticipée de peine ou d'une condamnation à une peine privative de liberté ou peine privative de liberté de substitution pour des actes qu'ils sont suspectés avoir commis ou ont commis après 18 ans.
 
 ###### Art. 4 Titre à la détention
 
@@ -61,7 +66,11 @@ arrête
 
 ###### Art. 6 Autorité dont la personne détenue dépend[^3]
 
-<sup>1</sup> L'autorité dont la personne détenue dépend au sens du présent règlement est le Tribunal des mineurs du canton qui a procédé au placement.
+<sup>1</sup> L'autorité dont la personne détenue dépend au sens du présent règlement est :
+
+- a. le Tribunal des mineurs du canton qui a procédé au placement de la personne pour un acte qu'il est suspecté avoir accompli ou a accompli avant l'âge de 18 ans ;
+- b. la direction de la procédure pour un jeune adulte détenu avant jugement, pour un acte qu'il est suspecté avoir accompli après l'âge de 18 ans ;
+- c. l'autorité d'exécution du canton qui a procédé au placement du jeune adulte condamné pour un acte accompli après l'âge de 18 ans.
 
 ###### Art. 7 Compétences de la direction de l'établissement
 
@@ -376,7 +385,7 @@ arrête
 
 ###### Art. 47 Principes[^8]
 
-<sup>1</sup> Les personnes détenues ont accès aux soins médicaux en tout temps, dans la mesure où le service médical estime ces derniers nécessaires et urgents.
+<sup>1</sup> Les personnes détenues ont accès aux soins médicaux en tout temps, dans la mesure où le service médical estime ces derniers nécessaires et dans le cadre de la convention passée avec le Service pénitentiaire.
 
 <sup>2</sup> La demande de consultation peut être présentée par le détenu lui-même ou relayée par un membre du personnel pénitentiaire, une personne en mission dans l'établissement ou le représentant légal.
 
@@ -888,10 +897,10 @@ arrête
 <sup>1</sup> Le Département des institutions et de la sécurité est chargé de l'exécution du présent règlement qui entre en vigueur le 19 mai 2014.
 
 [^1]: Historique: Modif. 1 du 18.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Al. 2; entrée en vigueur au 01.01.2017)
-[^2]: Historique: Modif. 1 du 18.01.2017 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017)
-[^3]: Historique: Modif. 1 du 18.01.2017 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^2]: Historique: Modif. 1 du 18.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^3]: Historique: Modif. 1 du 18.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017)
 [^4]: Historique: Modif. 2 du 28.11.2018 (Modification Al. 2; entrée en vigueur au 01.01.2019)
 [^5]: Historique: Modif. 2 du 28.11.2018 (Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019)
 [^6]: Historique: Modif. 2 du 28.11.2018 (Modification tArt; entrée en vigueur au 01.01.2019; Abrogation Al. 1; entrée en vigueur au 01.01.2019; Modification Al. 2; entrée en vigueur au 01.01.2019)
 [^7]: Historique: Modif. 2 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.01.2019; Abrogation Al. 1-2; entrée en vigueur au 01.01.2019)
-[^8]: Historique: Modif. 1 du 18.01.2017 (Introduction Art. 2, Al. 2; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^8]: Historique: Modif. 1 du 18.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017)
