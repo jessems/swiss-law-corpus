@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/63334/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/63339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-1er septembre 2015
+1er janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -320,10 +320,17 @@ L’office prend en charge les frais d’établissement des avis qui ne sont pas
 remboursés par les caisses-maladie.
 Décision
 
-Art. 13 L’office rend sa décision dans un délai maximal de trois mois dès
-réception du premier bilan, ou de l’avis complémentaire dans les cas prévus à
-l’article 12.
+Art. 1312) 1L'office décide en principe de l'octroi de mesures en vue de leur
+mise en œuvre durant l'année scolaire suivante.
+2
 
+Les mesures peuvent être déployées en cours d'année ou à l'échéance d'un
+semestre lorsque l'office conclut à des besoins urgents ou hautement
+prioritaires.
+3
+
+L'office précise les modalités d'application et fixe les délais applicables au
+dépôt des demandes.
 Prise en charge
 
 Art. 14 Seuls les traitements entrepris après réception de la décision positive
@@ -336,7 +343,7 @@ un délai de trente jours.
 2
 
 Pour le reste, la procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197912).
+administratives (LPJA), du 27 juin 197913).
 
 Section 3: Soutien pédagogique spécialisé pour les enfants sourds,
 malentendants, malvoyants ou atteints de graves troubles de l’élocution
@@ -361,6 +368,17 @@ L’office procède aux investigations nécessaires.
 
 Il requiert en cas de besoin une expertise médicale ou autre.
 
+12)
+13)
+
+er
+
+Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 janvier 2017
+RSN 152.130
+
+5
+
+410.131.6
 TITRE IV
 Ecoles spécialisées
 CHAPITRE PREMIER
@@ -371,13 +389,6 @@ concernés
 Art. 18 Sont considérés comme écoles spécialisées au sens du présent
 règlement les établissements spécialisés reconnus suivants:
 a) le Centre pédagogique de Malvilliers (CPM);
-12)
-
-RSN 152.130
-
-5
-
-410.131.6
 b) le secteur "enfance et adolescence" du Centre régional d’apprentissages
 spécialisés Berne, Jura, Neuchâtel (CERAS); et
 c) le secteur "enfance et adolescence" de la fondation Les Perce-Neige.
@@ -435,6 +446,9 @@ Art. 24 A la suite du préavis positif de l’office, les représentants légaux
 l’intéressé prennent contact avec l’école spécialisée concernée, qui accueille
 l’enfant en stage.
 
+6
+
+410.131.6
 Projet de prise en
 charge
 
@@ -450,14 +464,11 @@ le dossier est complet.
 
 Les modalités de recours sont régies par l’article 15 du présent règlement.
 
-6
-
-410.131.6
 Section 3: Communication de données
 Communication de Art. 27 Lors du dépôt d’une demande de prise en charge pour une formation
 données
-
 professionnelle initiale auprès de l’office de l’assurance-invalidité compétent, le
+
 dossier de l’intéressé est transmis à cet office, ainsi que toutes les données
 nécessaires au traitement de la demande.
 
@@ -466,7 +477,7 @@ Commission de conseil et d’expertise
 Nomination et
 composition
 
-Art. 2813) La commission de conseil et d’expertise en matière de pédagogie
+Art. 2814) La commission de conseil et d’expertise en matière de pédagogie
 spécialisée (ci-après: la commission), est une commission consultative
 nommée au début de chaque législature par le département, et composée des
 personnes suivantes:
@@ -488,6 +499,15 @@ n) deux représentants des associations de parents siégeant au sein de la
 commission cantonale d’intégration scolaire;
 o) le-la chef-fe de l’office, qui en assure la présidence.
 
+14)
+
+er
+
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
+
+7
+
+410.131.6
 Tâches
 
 Art. 29 La commission a pour tâches de prendre connaissance et d’examiner
@@ -501,16 +521,6 @@ Convocation
 
 Art. 30 1La commission se réunit au moins deux fois par année, sur
 convocation de la présidence.
-
-13)
-
-er
-
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
-
-7
-
-410.131.6
 2
 
 Pour le reste, elle détermine elle-même son organisation
@@ -566,10 +576,14 @@ CHAPITRE 2
 Mesures pédago-thérapeutiques ambulatoires
 Modalités
 
+8
+
 Art. 35 1Les tarifs applicables aux prestations allouées au titre de mesures
 pédago-thérapeutiques ambulatoires sont fixés dans le cadre des conventions
 tarifaires négociées entre les associations professionnelles concernées et le
 département.
+
+410.131.6
 2
 
 Si aucun accord ne peut être trouvé, les tarifs sont fixés par le Conseil d’Etat.
@@ -578,16 +592,13 @@ CHAPITRE 3
 Ecoles spécialisées
 Surveillance
 
-8
-
 Art. 36 Les écoles spécialisées au sens de l’article 18 sont soumises à la
 surveillance financière et pédagogique de l’office.
 
-410.131.6
 Participation des
 parents
 
-Art. 3714) 1Le montant de la participation équitable des parents aux frais de
+Art. 3715) 1Le montant de la participation équitable des parents aux frais de
 pension d’un interne s’élève à 22 francs par jour, et à 11.50 francs par repas
 principal pour un externe.
 2
@@ -616,7 +627,7 @@ l’office.
 Disposition
 transitoire
 
-Art. 39bis15) 1Outre les critères médicaux définis à l'article 3 du présent
+Art. 39bis16) 1Outre les critères médicaux définis à l'article 3 du présent
 règlement, sont pris en charge par des mesures pédago-thérapeutiques les
 troubles psychomoteurs graves diagnostiqués sur la base des tests M-ABC,
 NP-MOT.
@@ -629,65 +640,58 @@ Modification du
 droit antérieur
 
 Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
-culture et des sports, du 18 octobre 200616), est modifié comme suit:
-Art. 4, al. 4 et 5, let. c17)
-Art. 5, al. 4, let. c (nouvelle)18)
-Art. 7a (nouveau)19)
-2
-
-Le règlement d’exécution de la loi sur l’aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 198920), est
-modifié comme suit:
-Article 3a (nouveau)21)
-
-14)
+culture et des sports, du 18 octobre 200617), est modifié comme suit:
+Art. 4, al. 4 et 5, let. c18)
+Art. 5, al. 4, let. c (nouvelle)19)
+Art. 7a (nouveau)20)
+15)
 
 er
 
 Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1 avril 2008 et A du
 er
 16 novembre 2011 (FO 2011 N° 46) avec effet au 1 janvier 2012
-15)
+16)
 er
 Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
-16)
-RSN 152.100.05
 17)
-Abrogés dans ledit R
+RSN 152.100.05
 18)
-Texte inséré dans ledit R
+Abrogés dans ledit R
 19)
-Texte inséré dans ledit R
-20)
-RSN 832.101
-21)
 Texte inséré dans ledit R
 
 9
 
 410.131.6
+2
+
+Le règlement d’exécution de la loi sur l’aide financière aux établissements
+spécialisés pour enfants et adolescents du canton, du 29 mars 198921), est
+modifié comme suit:
+Article 3a (nouveau)22)
 3
 
 Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
-29 mars 198922), est modifié comme suit:
-Article 4a (nouveau)23)
+29 mars 198923), est modifié comme suit:
+Article 4a (nouveau)24)
 4
 
-L’arrêté concernant l’orthophonie, du 2 février 200524), est modifié comme suit:
-Article premier25)
-Art. 226)
-Art. 3, note marginale (nouvelle)27)
-Art. 428)
+L’arrêté concernant l’orthophonie, du 2 février 200525), est modifié comme suit:
+Article premier26)
+Art. 227)
+Art. 3, note marginale (nouvelle)28)
+Art. 429)
 
 5
 
 Le règlement concernant l’exercice des professions médicales et des autres
-professions de la santé, du 2 mars 199829), est modifié comme suit:
-Art. 41, al. 230)
+professions de la santé, du 2 mars 199830), est modifié comme suit:
+Art. 41, al. 231)
 Abrogation
 
 Art. 41 L’article 6 de l’arrêté fixant les modalités de subventionnement des
-dépenses scolaires (scolarité obligatoire), du 20 décembre 200031), est abrogé.
+dépenses scolaires (scolarité obligatoire), du 20 décembre 200032), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -703,14 +707,18 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-22)
+20)
 
-RSN 820.221
 Texte inséré dans ledit R
+RSN 832.101
+22)
+Texte inséré dans ledit R
+23)
+RSN 820.221
 24)
-RSN 410.840
+Texte inséré dans ledit R
 25)
-Texte inséré dans ledit A
+RSN 410.840
 26)
 Texte inséré dans ledit A
 27)
@@ -718,11 +726,13 @@ Texte inséré dans ledit A
 28)
 Texte inséré dans ledit A
 29)
-RSN 801.100
+Texte inséré dans ledit A
 30)
-Texte inséré dans ledit R
+RSN 801.100
 31)
+Texte inséré dans ledit R
+32)
 RSN 410.106
-23)
+21)
 
 10
