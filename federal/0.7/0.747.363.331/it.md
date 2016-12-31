@@ -4,20 +4,20 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocollo del 1978 del 17 febbraio 1978 relativo alla Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2016-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20160811/it/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20160811-it-xml-1.xml"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20170101/it/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20170101-it-xml-3.xml"
 format: "akn"
 ---
 
 0.747.363.331
 
-Traduzione*[^1]*
+Traduzione[^1]
 
 Protocollo del 1978<br>relativo alla Convenzione internazionale del 1974<br>per la salvaguardia della vita umana in mare
 
 Conchiuso a Londra il 17 febbraio 1978<br>Strumento d’adesione depositato dalla Svizzera il 1° aprile 1982<br>Entrato in vigore per la Svizzera il 1° luglio 1982
 
-(Stato 11 agosto 2016)
+(Stato 1° gennaio 2017)
 
 Le Parti contraenti del presente Protocollo,
 
@@ -33,11 +33,11 @@ hanno convenuto quanto segue:
 
 ###### Art. I Obblighi generali
 
-Le Parti contraenti del presente Protocollo si impegnano a dar effetto alle disposizioni del presente Protocollo e del suo Annesso che ne costituisce parte integrante. Qualsiasi riferimento al presente Protocollo deve considerarsi riferimento anche al suo Annesso.
+Le Parti contraenti del presente Protocollo si impegnano a dar effetto alle disposizioni del presente Protocollo e del suo Annesso[^3] che ne costituisce parte integrante. Qualsiasi riferimento al presente Protocollo deve considerarsi riferimento anche al suo Annesso.
 
 ###### Art. II Applicazione
 
-<sup>1.</sup> Le disposizioni degli Articoli II, III (eccetto il comma (a)), IV, VI (b), (c) e (d), VII ed VIII della Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare[^3] (di qua in avanti indicata come «la Convenzione») sono incorporate nel presente Protocollo, con la intesa che i riferimenti, che si trovano nei suddetti Articoli, alla Convenzione ed ai Governi contraenti siano considerati riferimenti al presente Protocollo ed alle Parti contraenti del presente protocollo, rispettivamente.
+<sup>1.</sup> Le disposizioni degli Articoli II, III (eccetto il comma (a)), IV, VI (b), (c) e (d), VII ed VIII della Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare (di qua in avanti indicata come «la Convenzione») sono incorporate nel presente Protocollo, con la intesa che i riferimenti, che si trovano nei suddetti Articoli, alla Convenzione ed ai Governi contraenti siano considerati riferimenti al presente Protocollo ed alle Parti contraenti del presente protocollo, rispettivamente.
 
 <sup>2.</sup> Ogni nave cui si applica il presente Protocollo deve soddisfare alle disposizioni della Convenzione, con le modifiche e aggiunte stabilite nel presente Protocollo.
 
@@ -248,5 +248,5 @@ Campo d’applicazione l’11 agosto 2016
 
 [^1]: RU 1982 1321 Dal testo originale francese.
 [^2]: RS 0.747.363.33
-[^3]: Il testo di questo all. non è pubblicato nella RU. Si possono ottenere degli esemplari presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
+[^3]: Questo all. ed i suoi emendamenti, non sono pubblicati nella RU (RU 1987 930; 1993 2514; 2024 618). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
 [^4]: RS 0.120

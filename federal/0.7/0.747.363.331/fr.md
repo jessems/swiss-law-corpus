@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocole de 1978 du 17 février 1978 relatif à la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2016-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20160811/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20160811-fr-xml-1.xml"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20170101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Protocole de 1978<br>relatif à la Convention internationale de 1974<br>pour la 
 
 Conclu à Londres le 17 février 1978<br>Instrument d’adhésion déposé par la Suisse le 1<sup>er</sup> avril 1982<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 1982
 
-(Etat le 11 août 2016)
+(État le 1<sup>er</sup> janvier 2017)
 
 Les Parties au présent Protocole,
 
@@ -41,7 +41,7 @@ Les Parties au présent Protocole s’engagent à donner effet aux dispositions 
 
 <sup>2.</sup> Tout navire visé par le présent Protocole doit satisfaire aux dispositions de la Convention, sous réserve des modifications et adjonctions énoncées dans le présent Protocole.
 
-<sup>3.</sup> Les Parties au présent Protocole appliquent aux navires des Etats qui ne sont Parties ni à la Convention ni au présent Protocole les prescriptions de la Convention et du présent Protocole dans la mesure où cela est nécessaire pour ne pas faire bénéficier ces navires de conditions plus favorables.
+<sup>3.</sup> Les Parties au présent Protocole appliquent aux navires des États qui ne sont Parties ni à la Convention ni au présent Protocole les prescriptions de la Convention et du présent Protocole dans la mesure où cela est nécessaire pour ne pas faire bénéficier ces navires de conditions plus favorables.
 
 ###### Art. III Communication de renseignements
 
@@ -51,7 +51,7 @@ Chaque Partie au présent Protocole s’engage à communiquer et à déposer aup
 
 <sup>1.</sup>
 
-Le présent Protocole est ouvert à la signature, au siège de l’Organisation, du 1<sup>er</sup> juin 1978 au 1<sup>er</sup> mars 1979 et reste ensuite ouvert à l’adhésion. Sous réserve des dispositions du par. 3 du présent article, les Etats peuvent devenir Parties au présent Protocole par:
+Le présent Protocole est ouvert à la signature, au siège de l’Organisation, du 1<sup>er</sup> juin 1978 au 1<sup>er</sup> mars 1979 et reste ensuite ouvert à l’adhésion. Sous réserve des dispositions du par. 3 du présent article, les États peuvent devenir Parties au présent Protocole par:
 
 - a) signature sans réserve quant à la ratification, l’acceptation ou l’approbation; ou
 - b) signature sous réserve de ratification, d’acceptation ou d’approbation, suivie de ratification, d’acceptation ou d’approbation; ou
@@ -59,11 +59,11 @@ Le présent Protocole est ouvert à la signature, au siège de l’Organisation,
 
 <sup>2.</sup> La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt d’un instrument à cet effet auprès du Secrétaire général de l’Organisation.
 
-<sup>3.</sup> Le présent Protocole ne peut faire l’objet d’une signature sans réserve, d’une ratification, d’une acceptation, d’une approbation ou d’une adhésion que de la part des Etats qui ont signé sans réserve, ratifié, accepté ou approuvé la Convention ou qui y ont adhéré.
+<sup>3.</sup> Le présent Protocole ne peut faire l’objet d’une signature sans réserve, d’une ratification, d’une acceptation, d’une approbation ou d’une adhésion que de la part des États qui ont signé sans réserve, ratifié, accepté ou approuvé la Convention ou qui y ont adhéré.
 
 ###### Art. V Entrée en vigueur
 
-<sup>1.</sup> Le présent Protocole entre en vigueur six mois après la date à laquelle au moins quinze Etats dont les flottes marchandes représentent au total au moins cinquante pour cent du tonnage brut de la flotte mondiale des navires de commerce sont devenus Parties à ce protocole conformément aux dispositions de son art. IV, à condition toutefois que le présent Protocole n’entre pas en vigueur avant que la Convention soit entrée en vigueur.
+<sup>1.</sup> Le présent Protocole entre en vigueur six mois après la date à laquelle au moins quinze États dont les flottes marchandes représentent au total au moins cinquante pour cent du tonnage brut de la flotte mondiale des navires de commerce sont devenus Parties à ce protocole conformément aux dispositions de son art. IV, à condition toutefois que le présent Protocole n’entre pas en vigueur avant que la Convention soit entrée en vigueur.
 
 <sup>2.</sup> Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé après la date d’entrée en vigueur du présent Protocole prend effet trois mois après la date du dépôt.
 
@@ -88,11 +88,11 @@ Le présent Protocole est ouvert à la signature, au siège de l’Organisation,
 Le Dépositaire:
 
 - a)
-  informe tous les Etats qui ont signé le présent Protocole ou qui y adhèrent:
+  informe tous les États qui ont signé le présent Protocole ou qui y adhèrent:
   - i) de toute signature nouvelle ou de tout dépôt d’instrument nouveau de ratification, d’acceptation, d’approbation ou d’adhésion et de la date de cette signature ou de ce dépôt;
   - ii) de la date d’entrée en vigueur du présent Protocole;
   - iii) de tout dépôt d’instrument dénonçant le présent Protocole, de la date à laquelle cet instrument a été reçu et de la date à laquelle la dénonciation prend effet;
-- b) transmet des copies certifiées conformes du présent Protocole à tous les Etats signataires de ce Protocole et à tous les Etats qui y adhèrent.
+- b) transmet des copies certifiées conformes du présent Protocole à tous les États signataires de ce Protocole et à tous les États qui y adhèrent.
 
 <sup>3.</sup> Dès l’entrée en vigueur du présent Protocole, le Dépositaire en transmet une copie certifiée conforme au Secrétariat de l’Organisation des Nations Unies en vue de son enregistrement et de sa publication conformément à l’Article 102 de la Charte des Nations Unies[^3].
 
@@ -108,7 +108,7 @@ Fait à Londres ce dix-sept février mil neuf cent soixante-dix-huit.
 
 Champ d’application le 11 août 2016
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 11 janvier | 1982 A | 11 avril | 1982 |
 | Albanie | 7 juin | 2004 A | 7 septembre | 2004 |
@@ -146,13 +146,13 @@ Champ d’application le 11 août 2016
 | Cuba | 19 juin | 1992 A | 19 septembre | 1992 |
 | Danemark | 27 novembre | 1980 A | 1<sup>er</sup> mai | 1981 |
 | Dominique | 21 juin | 2000 A | 21 juin | 2000 |
-| Egypte | 7 août | 1986 A | 7 novembre | 1986 |
-| Emirats arabes unis | 15 décembre | 1983 A | 15 mars | 1984 |
-| Equateur | 21 mai | 2008 A | 21 août | 2008 |
+| Égypte | 7 août | 1986 A | 7 novembre | 1986 |
+| Émirats arabes unis | 15 décembre | 1983 A | 15 mars | 1984 |
+| Équateur | 21 mai | 2008 A | 21 août | 2008 |
 | Espagne | 30 avril | 1980 A | 1<sup>er</sup> mai | 1981 |
 | Estonie | 16 décembre | 1991 A | 16 mars | 1992 |
-| Etats-Unis | 12 août | 1980 | 1<sup>er</sup> mai | 1981 |
-| Ethiopie | 3 janvier | 1986 A | 3 avril | 1986 |
+| États-Unis | 12 août | 1980 | 1<sup>er</sup> mai | 1981 |
+| Éthiopie | 3 janvier | 1986 A | 3 avril | 1986 |
 | Fidji | 28 juillet | 2004 A | 28 octobre | 2004 |
 | Finlande | 30 avril | 1981 A | 1<sup>er</sup> mai | 1981 |
 | France | 21 décembre | 1979 | 1<sup>er</sup> mai | 1981 |
@@ -164,7 +164,7 @@ Champ d’application le 11 août 2016
 | Guyana | 10 décembre | 1997 A | 10 mars | 1998 |
 | Honduras | 24 septembre | 1985 A | 24 décembre | 1985 |
 | Hongrie | 3 février | 1982 A | 3 mai | 1982 |
-| Iles Marshall | 26 avril | 1988 A | 26 juillet | 1988 |
+| Îles Marshall | 26 avril | 1988 A | 26 juillet | 1988 |
 | Inde | 3 avril | 1986 A | 3 juillet | 1986 |
 | Indonésie | 23 août | 1988 A | 23 novembre | 1988 |
 | Iran | 31 août | 2000 A | 30 novembre | 2000 |
@@ -212,8 +212,8 @@ Champ d’application le 11 août 2016
 | Royaume-Uni | 5 novembre | 1979 | 1<sup>er</sup> mai | 1981 |
 | [tab] Bermudes | 8 juin | 1988 | 23 juin | 1988 |
 | [tab] Gibraltar | 1<sup>er</sup> novembre | 1988 | 1<sup>er</sup> décembre | 1988 |
-| [tab] Ile de Man | 9 avril | 1985 | 1<sup>er</sup> juillet | 1985 |
-| [tab] Iles Cayman | 9 mai | 1988 | 23 juin | 1988 |
+| [tab] Île de Man | 9 avril | 1985 | 1<sup>er</sup> juillet | 1985 |
+| [tab] Îles Cayman | 9 mai | 1988 | 23 juin | 1988 |
 | Russie | 12 mai | 1981 A | 12 août | 1981 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 septembre | 2004 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 août | 2004 |
@@ -240,10 +240,8 @@ Champ d’application le 11 août 2016
 | Uruguay | 30 avril | 1979 A | 1<sup>er</sup> mai | 1981 |
 | Vanuatu | 28 juillet | 1982 A | 28 octobre | 1982 |
 | Vietnam | 12 octobre | 1992 A | 12 janvier | 1993 |
-| <sup>*</sup> | Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org (voir 'Legal') ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Du 25 nov. 1981 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |
-| <sup>b</sup> | Du 24 août 1999 au 19 déc. 1999, le protocole était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 déc. 1999, le protocole est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de code, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 25 nov. 1981 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 24 août 1999 au 19 déc. 1999, le protocole était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 déc. 1999, le protocole est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: RO 1982 1321 RS 0.747.363.33
-[^2]: Le texte de cette annexe n’est pas publié dans le Recueil des lois fédérales. On peut en obtenir des exemplaires tirés à part auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
+[^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1987 930; 1993 2514; 2024 618). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 31, 4010 Bâle.
 [^3]: RS 0.120

@@ -4,24 +4,24 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protokoll von 1978 vom 17. Februar 1978 zu dem Internationalen Übereinkommen vom 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2016-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20160811/de/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20160811-de-xml-1.xml"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20170101-de-xml-3.xml"
 format: "akn"
 ---
 
 0.747.363.331
 
-Übersetzung*[^1]*
+Übersetzung
 
 Protokoll von 1978 <br>zu dem Internationalen Übereinkommen von 1974 <br>zum Schutz des menschlichen Lebens auf See
 
 Abgeschlossen in London am 17. Februar 1978 <br>Schweizerische Beitrittsurkunde hinterlegt am 1. April 1982 <br>In Kraft getreten für die Schweiz am 1. Juli 1982
 
-(Stand am 11. August 2016)
+(Stand am 1. Januar 2017)
 
 Die Vertragsparteien dieses Protokolls
 
-Als Vertragsparteien des am 1. November 1974 in London beschlossenen Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See[^2],
+Als Vertragsparteien des am 1. November 1974 in London beschlossenen Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See[^1],
 
 in Erkenntnis des wichtigen Beitrags, den das genannte Übereinkommen zur grösseren Sicherheit von Schiffen und Sachwerten auf See und des Lebens der an Bord befindlichen Personen leisten kann,
 
@@ -33,7 +33,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. I Allgemeine Verpflichtungen
 
-Die Vertragsparteien dieses Protokolls verpflichten sich, diesem Protokoll und seiner Anlage,[^3] die Bestandteil des Protokolls ist, Wirksamkeit zu verleihen. Jede Bezugnahme auf das Protokoll ist gleichzeitig eine Bezugnahme auf seine Anlage.
+Die Vertragsparteien dieses Protokolls verpflichten sich, diesem Protokoll und seiner Anlage,[^2] die Bestandteil des Protokolls ist, Wirksamkeit zu verleihen. Jede Bezugnahme auf das Protokoll ist gleichzeitig eine Bezugnahme auf seine Anlage.
 
 ###### Art. II Anwendung
 
@@ -89,7 +89,7 @@ Die Vertragsparteien dieses Protokolls verpflichten sich, dem Generalsekretär d
   - iii) von der Hinterlegung jeder Kündigungsurkunde zu dem Protokoll unter Angabe des Zeitpunkts, in dem sie einging, und des Zeitpunkts, in dem die Kündigung wirksam wird;
 - b) übermittelt allen Staaten, die das Protokoll unterzeichnet haben oder ihm beigetreten sind, beglaubigte Abschriften.
 
-<sup>(3)</sup> Sobald dieses Protokoll in Kraft tritt, übermittelt der Depositar dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^4].
+<sup>(3)</sup> Sobald dieses Protokoll in Kraft tritt, übermittelt der Depositar dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^3].
 
 ###### Art. VIII Sprachen
 
@@ -235,11 +235,10 @@ Geltungsbereich am 11. August 2016
 | Kaimaninseln | 9. Mai | 1988 | 23. Juni | 1988 |
 | Vietnam | 12. Oktober | 1992 B | 12. Januar | 1993 |
 | Zypern | 11. Oktober | 1985 B | 11. Januar | 1986 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ (s. Legal) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 25. Nov. 1981 bis zum 30. Juni 1997 war das Protokoll auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Protokoll seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Vom 24. Aug. 1999 bis zum 19. Dez. 1999 war das Protokoll auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der <br>chinesischen Erklärung vom 10. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-[^1]: AS 1982 1321 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: SR 0.747.363.33
-[^3]: Der Text dieser Anlage und seiner Änderungen wird in der AS nicht veröffentlicht. Er kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, bezogen werden (siehe AS 1987 930, 1993 2514).
-[^4]: SR 0.120
+[^1]: SR 0.747.363.33
+[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1987 930; 1993 2514; 2024 618). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 31, 4010 Basel eingesehen werden
+[^3]: SR 0.120
