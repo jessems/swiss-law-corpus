@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procédure pénale militaire du 23 mars 1979 (PPM)"
 short: "PPM"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20161001-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Procédure pénale militaire
 322.1
 
 (PPM)
-du 23 mars 1979 (Etat le 1er octobre 2016)
+du 23 mars 1979 (Etat le 1er janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 20 de la constitution12,
@@ -1354,10 +1354,10 @@ succès ou les recherches n’auraient aucune chance d’aboutir ou seraient exc
 
 2 Une surveillance peut être ordonnée aux fins de poursuivre les infractions visées
 
-aux articles du code pénal militaire du 13 juin 192747 énumérés ci-après: art. 86,
-86a, 103, ch. 1, 106, al. 1 et 2, 108 à 114a, 115, 116, 121, 130 à 132, 134, al. 3, 135,
-al. 1, 2 et 4, 137a, 137b, 141, 142, 151a à 151c, 155, 156, 160, al. 1 et 2, 161, ch. 1,
-162, 164 à 169, 169a, ch. 1, 170, al. 1, 171b, 172 et 177.48
+aux articles du CPM47 énumérés ci-après: art. 86, 86a, 103, ch. 1, 106, al. 1 et 2, 108
+à 114a, 115, 116, 121, 130 à 132, 134, al. 3, 135, al. 1, 2 et 4, 137a, 137b, 141, 142,
+151a à 151d, 155, 156, 160, al. 1 et 2, 161, ch. 1, 162, 164 à 169, 169a, ch. 1, 170,
+al. 1, 171b, 172 et 177.48
 3 Lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à
 
 une juridiction militaire, la surveillance de la correspondance par poste et télécommunication peut également être ordonnée aux fins de poursuivre les infractions
@@ -1396,9 +1396,10 @@ Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie p
 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881;
 FF 2006 1057).
 RS 321.0
-Nouvelle teneur selon le ch. I 5 de la LF du 18 juin 2010 portant mod. de LF en vue de la
-mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le
-1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’AF du 18 déc. 2015 portant approbation et
+mise en œuvre de la Conv. internationale pour la protection de toutes les personnes contre
+les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687;
+FF 2014 437).
 RS 312.0
 
 Procédure pénale militaire
