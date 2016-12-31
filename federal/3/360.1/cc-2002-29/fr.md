@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordonnance du 30 novembre 2001 concernant l'exécution de tâches de police judiciaire au sein de l'Office fédéral de la police"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ au sein de l’Office fédéral de la police
 
 360.1
 
-du 30 novembre 2001 (Etat le 1er janvier 2016)
+du 30 novembre 2001 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 1, 6, al. 2, et 13, al. 1, de la loi fédérale du 7 octobre 1994 sur les
@@ -57,15 +57,16 @@ RS 360
 RS 361
 3
 [RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4,
-1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice
-ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe
-ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19,
-2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463
-annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
+1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7,
+2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2
+3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205
+annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe
+ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le
+code de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
 4
 Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de
-la LF sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
+la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
+5 déc. 2008 (RO 2008 4943).
 5
 Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de
 la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
@@ -153,7 +154,7 @@ RS 351.1
 Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
 
-Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police. O
+Exécution de tâches de police judiciaire au sein de l’Office fédéral de la police. O
 
 360.1
 
@@ -295,7 +296,7 @@ communiquer des données personnelles à d’autres destinataires, à savoir:
 
 RS 120
 
-Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police. O
+Exécution de tâches de police judiciaire au sein de l’Office fédéral de la police. O
 
 360.1
 
@@ -384,12 +385,11 @@ les autorités d’autres Etats exerçant des fonctions de poursuite pénale, po
 leurs enquêtes de police judiciaire, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette mod. dans tout le texte. Précédemment: la Commission fédérale des banques.
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
+de cette mod. dans tout le texte.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette mod. dans tout le texte. Précédemment: l’autorité de contrôle en matière de lutte
-contre le blanchiment d’argent.
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
+de cette mod. dans tout le texte.
 RS 120
 
 5
@@ -463,10 +463,10 @@ RS 956.1
 Abrogée par le ch. 4 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
 financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 RS 152.1
 
-Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police. O
+Exécution de tâches de police judiciaire au sein de l’Office fédéral de la police. O
 
 360.1
 
@@ -488,13 +488,12 @@ Art. 8
 
 Agents de liaison
 
-1 Les
+1 Les agents de liaison sont déclarés comme attachés diplomatiques de l’Ambassade
 
-agents de liaison suisses sont déclarés comme attachés diplomatiques de
-l’Ambassade de Suisse dans l’Etat d’accueil. Ils sont placés sous la conduite de la
-division principale Coopération policière internationale.23
-
+de Suisse dans l’Etat d’accueil. Ils sont placés sous la conduite de la division principale Coopération policière internationale.23
 2 Ils sont chargés en particulier des tâches suivantes:
+
+23
 
 a.
 
@@ -527,15 +526,10 @@ f.
 coopérer avec les autorités suisses sur toutes les questions relatives à
 l’entraide judiciaire et à l’extradition.
 
-3 Pour remplir leurs tâches, ils coopèrent avec les autorités étrangères, dans le cadre
-
-de l’art. 13, al. 2, LOC et de l’art. 6, al. 2, let. a et b, de la présente ordonnance. La
-coopération avec les autorités nationales est régie par les art. 4 à 7.
-
-23
-
-Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle
+de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des
+agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis
+le 1er janv. 2017 (RO 2016 4525).
 
 7
 
@@ -543,9 +537,15 @@ Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 déc. 2008, en vigu
 
 Coordination et prestation de service de la police
 
+3 Pour remplir leurs tâches, ils coopèrent avec les autorités étrangères, dans le cadre
+
+de l’art. 13, al. 2, LOC et de l’art. 6, al. 2, let. a et b, de la présente ordonnance. La
+coopération avec les autorités nationales est régie par les art. 4 à 7.
+3bis D’entente avec l’Administration fédérale des douanes (AFD), fedpol peut déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’AFD.
+Dans le cadre des tâches confiées par fedpol, les agents de liaison de l’AFD possèdent les mêmes droits que les agents de liaison de fedpol quant à l’accès aux systèmes d’information et au traitement des données, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches.24
 4 Le Département fédéral de justice et police est habilité à conclure avec les Etats
 
-étrangers des accords portant sur le stationnement d’agents de liaison.
+étrangers des accords portant sur le stationnement d’agents de liaison de fedpol.25
 Art. 9
 
 Obligation d’informer dans le domaine du crime organisé
@@ -582,7 +582,26 @@ commettre ou de soutenir des infractions au sens de l’art. 340bis CP.
 
 indices qui permettent de conclure à l’existence d’organisations au sens de
 l’art. 260ter, ch. 1, CP.
+
+24
+
+25
+
+8
+
+Introduit par le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches
+par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le
+1er janv. 2017 (RO 2016 4525).
+Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle
+de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des
+agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis
+le 1er janv. 2017 (RO 2016 4525).
+
+Exécution de tâches de police judiciaire au sein de l’Office fédéral de la police. O
+
 Art. 10
+
+360.1
 
 Obligation d’informer dans le domaine du trafic illicite
 de stupéfiants
@@ -591,39 +610,30 @@ de stupéfiants
 
 de poursuite pénale, notamment les ministères publics, les juges d’instruction, les
 autorités d’entraide judiciaire et les organes de la police judiciaire des cantons, qui
-sont chargées de réprimer les infractions à la LStup24.
+sont chargées de réprimer les infractions à la LStup26.
 2 Ces autorités doivent signaler conformément à l’art. 10 LOC toutes les enquêtes
 
 ouvertes sur une infraction à la LStup, ainsi que les mesures techniques de surveillance en rapport avec ces enquêtes. Si l’infraction concerne exclusivement la
 consommation ou le commerce de petites quantités de stupéfiants, le service soumis
 à l’obligation d’informer est autorisé, tout en invoquant ces circonstances, à ne
 fournir que de brèves informations.
-
-24
-
-8
-
-RS 812.121
-
-Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police. O
-
 Art. 11
-
-360.1
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 19 novembre 1997 sur les Offices centraux de police criminelle
-près l’Office fédéral de la police25 est abrogée.
-Art. 1226
+près l’Office fédéral de la police27 est abrogée.
+Art. 1228
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-25
 26
+27
+28
 
+RS 812.121
 [RO 1998 34, 2000 766 art. 125 ch. 1]
 Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de
 la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
