@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/67148/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/67150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches
-vom 30. April 1911 (Stand 1. März 2015)
+vom 30. April 1911 (Stand 1. Januar 2017)
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 in Vollziehung von Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches1),
 erlässt folgendes Gesetz:
@@ -211,7 +211,8 @@ Art. 26
 
 Vereine
 
-Zur Klage auf Auflösung eines Vereines (78) ist der Regierungsrat zuständig.
+Zur Klage auf Auflösung eines Vereines (78) ist der Regierungsrat
+zuständig.
 4
 
 210.1
@@ -225,6 +226,10 @@ Aufsichtsbehörde über die Stiftungen ist, je nach deren Bestimmung, der
 Einwohner-, Bürger-, Kirchgemeinde- oder der Regierungsrat. Hinsichtlich
 der kirchlichen Stiftungen bleibt das kantonale öffentliche Recht vorbehalten (87). Bei Kompetenzstreitigkeiten über Zuständigkeit der Aufsicht entscheidet der Regierungsrat oder, falls er selbst auf die Aufsicht Anspruch
 erhebt, das Obergericht.
+2
+
+Der Regierungsrat kann die Aufsicht über Stiftungen, die ihrer Bestimmung nach dem Kanton oder mehreren Gemeinden angehören (Art. 84
+ZGB) an die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) übertragen. *
 Art. 28
 
 Verwaltung
@@ -240,23 +245,18 @@ Abänderung von Zweck und Organisation
 1
 
 Abänderungen im Zwecke (86) oder in der Organisation (85) einer Stiftung, welche unter der Aufsicht einer Gemeinde steht, erfolgen durch Beschluss des Regierungsrates. Unterliegt die Stiftung der Aufsicht des Regierungsrates, so entscheidet über diese Abänderungen der Kantonsrat.
+1a
+
+Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) ist bei Stiftungen unter ihrer Aufsicht zuständig für die Änderungen der Organisation
+und des Zwecks. *
 2
 
-Handelt es sich um kirchliche Stiftungen, so ist die Zustimmung der zuständigen kirchlichen Behörde erforderlich.
+Handelt es sich um kirchliche Stiftungen, so ist die Zustimmung der
+zuständigen kirchlichen Behörde erforderlich.
 2.2. Familienrecht
 2.2.1. Eherecht und eheliches Güterrecht
 Art. 30 *
 
-…
-
-Art. 31 *
-
-Ungültigkeitsklage
-
-1
-
-Zuständig für die Erhebung der Ungültigkeitsklage (106) ist der Einwohnergemeinderat am Wohnsitz der Ehegatten.
-Art. 32 *
 3)
 
 …
@@ -266,6 +266,18 @@ Teilweise überholt durch Art. 1 der V über die berufliche Vorsorge vom 28. Jun
 5
 
 210.1
+Art. 31 *
+
+Ungültigkeitsklage
+
+1
+
+Zuständig für die Erhebung der Ungültigkeitsklage (106) ist der
+Einwohnergemeinderat am Wohnsitz der Ehegatten.
+Art. 32 *
+
+…
+
 Art. 33 *
 
 …
@@ -315,13 +327,13 @@ Art. 43 *
 
 …
 
+6
+
+210.1
 Art. 44 *
 
 …
 
-6
-
-210.1
 Art. 45
 
 Anfechtung der Kindesanerkennung
@@ -371,6 +383,9 @@ Art. 55 *
 
 …
 
+7
+
+210.1
 2.2.3. Kindes- und Erwachsenenschutz *
 Art. 56 *
 
@@ -380,9 +395,6 @@ Kindes- und Erwachsenenschutzbehörde
 
 Die Kindes- und Erwachsenenschutzbehörde ist die Fachbehörde im
 Sinne des Bundesrechts (440). Sie ist für den ganzen Kanton zuständig. *
-7
-
-210.1
 Art. 57 *
 
 …
@@ -425,19 +437,11 @@ Das Verwaltungsgericht ist die gerichtliche Beschwerdeinstanz (450).
 Das zuständige Gericht im Bereich der fürsorgerischen Unterbringung
 (439) wird durch das Gerichtsorganisationsgesetz4) bestimmt.
 Art. 61 *
+1
 
 Ambulante Massnahmen
 
-1
-
 Die Kindes- und Erwachsenenschutzbehörde kann ambulante Massnahmen anordnen (437).
-Art. 62 *
-1
-
-Fürsorgerische Unterbringung
-
-Die Kindes- und Erwachsenenschutzbehörde ist für die Anordnung der
-Unterbringung und die Entlassung zuständig, soweit diese nicht der Einrichtung übertragen wurde (428). Durch Verordnung kann die Zuständigkeit zur Anordnung der Unterbringung auf bestimmte Ärzte erweitert werden (429).
 
 4)
 
@@ -446,6 +450,14 @@ Unterbringung und die Entlassung zuständig, soweit diese nicht der Einrichtung 
 GDB 134.1
 
 210.1
+Art. 62 *
+
+Fürsorgerische Unterbringung
+
+1
+
+Die Kindes- und Erwachsenenschutzbehörde ist für die Anordnung der
+Unterbringung und die Entlassung zuständig, soweit diese nicht der Einrichtung übertragen wurde (428). Durch Verordnung kann die Zuständigkeit zur Anordnung der Unterbringung auf bestimmte Ärzte erweitert werden (429).
 Art. 63 *
 
 Nachbetreuung
@@ -476,8 +488,11 @@ Verantwortlichkeit
 
 1
 
-Haftet der Kanton (454) für eine Schadenverursachung durch eine Behörde, eine Kommission oder einen Angestellten eines anderen Gemeinwesens, ersetzt ihm dieses alle hierfür geleisteten Zahlungen. Im Übrigen
-gilt für den Rückgriff des Kantons und des Gemeinwesens das Haftungsgesetz5).
+Haftet der Kanton (454) für eine Schadenverursachung durch eine
+Behörde, eine Kommission oder einen Angestellten eines anderen
+Gemeinwesens, ersetzt ihm dieses alle hierfür geleisteten Zahlungen. Im
+Übrigen gilt für den Rückgriff des Kantons und des Gemeinwesens das
+Haftungsgesetz5).
 Art. 67 *
 
 Verordnung des Kantonsrats
@@ -486,6 +501,12 @@ Verordnung des Kantonsrats
 
 Der Kantonsrat regelt das Nähere durch Verordnung, insbesondere die
 Organisation, die Zuständigkeiten, die ambulanten Massnahmen, die fürsorgerische Unterbringung, die Nachbetreuung, das Verfahren, die Abgeltung der Behördenorganisation sowie die Kosten im Kindes- und Erwachsenenschutz.
+5)
+
+GDB 130.3
+9
+
+210.1
 Art. 68 *
 
 …
@@ -498,12 +519,6 @@ Art. 70 *
 
 …
 
-5)
-
-GDB 130.3
-9
-
-210.1
 2.2.4. Jugendschutz
 Art. 71 *
 
@@ -539,15 +554,6 @@ Inventar
 Die Anordnung einer Inventaraufnahme im Falle der Einsetzung eines
 Nacherben, sowie die allfällige Erbschaftsverwaltung (490) wird durch den
 Einwohnergemeinderat am Wohnsitz des Erblassers verfügt.
-Art. 76 *
-
-Letztwillige Verfügungen, Aufbewahrung
-
-1
-
-Die letztwilligen Verfügungen können im Archiv der Wohnsitzgemeinde
-des Erblassers zur Aufbewahrung übergeben werden (505). Über die Aufbewahrung weiterer Dokumente, insbesondere des Vorsorgeauftrags
-(361) und der Patientenverfügung (371) sowie über die Art der Aufbewah rung kann der Regierungsrat Ausführungsbestimmungen erlassen.
 6)
 
 7)
@@ -560,6 +566,15 @@ BG vom 5. Oktober 1984 (AS 1986 I, 122)
 BG vom 5. Oktober 1984 (AS 1986 I, 122)
 
 210.1
+Art. 76 *
+
+Letztwillige Verfügungen, Aufbewahrung
+
+1
+
+Die letztwilligen Verfügungen können im Archiv der Wohnsitzgemeinde
+des Erblassers zur Aufbewahrung übergeben werden (505). Über die Aufbewahrung weiterer Dokumente, insbesondere des Vorsorgeauftrags
+(361) und der Patientenverfügung (371) sowie über die Art der Aufbewah rung kann der Regierungsrat Ausführungsbestimmungen erlassen.
 Art. 77 *
 
 Niederlegung
@@ -592,7 +607,8 @@ Sicherung der Erbschaft
 
 1
 
-Die zur Sicherung der Erbschaft notwendigen Massnahmen (551) werden vom Einwohnergemeinderat oder in dringenden Fällen vom Einwohnergemeindepräsidenten getroffen.
+Die zur Sicherung der Erbschaft notwendigen Massnahmen (551) werden vom Einwohnergemeinderat oder in dringenden Fällen vom
+Einwohnergemeindepräsidenten getroffen.
 Art. 81
 
 Siegelung
@@ -604,6 +620,10 @@ Die Erbschaft ist ohne Verzug unter Siegel zu legen (552), wenn:
 einer der Erben die Siegelung ausdrücklich verlangt;
 2.
 ein Inventar aufzunehmen ist.
+
+11
+
+210.1
 Art. 82
 
 Beamte für die Siegelung
@@ -613,10 +633,6 @@ Beamte für die Siegelung
 Die Siegelung erfolgt durch den Einwohnergemeindepräsidenten oder
 dessen Stellvertreter unter Mitwirkung des Gemeindeschreibers. Bei Todesfällen, bei welchen eine Siegelung stattzufinden hat, haben die Erben,
 die Familie und die Hausgenossen des Erblassers dem Einwohnergemeindepräsidenten unverzüglich Mitteilung zu machen.
-
-11
-
-210.1
 Art. 83
 
 Erbschaftsinventar
@@ -655,24 +671,23 @@ Bescheinigung über Erbberechtigung
 Die Bescheinigung über Erbberechtigung (559) wird vom Gemeindeschreiber oder dem Einwohnergemeindepräsidenten auf Anordnung des
 Gemeinderates ausgestellt.
 Art. 87
+1
 
 Ausschlagung einer Erbschaft
 
-1
-
 Die Ausschlagung (570) einer Erbschaft ist dem Einwohnergemeindepräsidenten am Wohnort des Erblassers zuhanden des Gemeinderates
 zu erklären.
-Art. 88
-1
-
-Kenntnisgabe
-
-Der Einwohnergemeinderat hat von der Ausschlagung der Erbschaft
-dem überlebenden Ehegatten (574), sowie allfällig den nachfolgenden Erben (575) Kenntnis zu geben.
-
 12
 
 210.1
+Art. 88
+
+Kenntnisgabe
+
+1
+
+Der Einwohnergemeinderat hat von der Ausschlagung der Erbschaft
+dem überlebenden Ehegatten (574), sowie allfällig den nachfolgenden Erben (575) Kenntnis zu geben.
 2
 
 Er entscheidet auch über allfällige Gesuche der Erben um Fristverlängerung oder erneute Fristansetzung (576).
@@ -714,6 +729,10 @@ Erbengemeinschaft
 1
 
 Die Bestellung eines Vertreters auf Begehren eines Erben bei einer Erbengemeinschaft (602) erfolgt durch den Einwohnergemeinderat.
+
+13
+
+210.1
 Art. 92
 
 Verschiebung der Teilung, vorsorgliche Massnahmen
@@ -722,10 +741,6 @@ Verschiebung der Teilung, vorsorgliche Massnahmen
 
 Über das Begehren um Verschiebung einer Erbschaftsteilung
 (604 Abs. 2) entscheidet der Kantonsgerichtspräsident.
-
-13
-
-210.1
 2
 
 Die vorsorglichen Massnahmen auf Begehren der Miterben (604 Abs. 3)
@@ -746,11 +761,12 @@ Losbildung
 
 Können sich die Erben über die Bildung der Lose nicht einigen, so wird
 vom Einwohnergemeinderat ein Mitglied bestimmt, das die Losbildung
-vornimmt (611). Gegen diese Losbildung kann an den Einwohnergemeinderat rekurriert werden, der eine neue Losbildung anordnet, wenn
-ihm der Rekurs begründet erscheint.
+vornimmt (611). Gegen diese Losbildung kann an den Einwohnergemeinderat rekurriert werden, der eine neue Losbildung anordnet, wenn ihm der
+Rekurs begründet erscheint.
 2
 
-Gegen diesen neuen Entscheid ist der Rekurs an den Regierungsrat zulässig.
+Gegen diesen neuen Entscheid ist der Rekurs an den Regierungsrat
+zulässig.
 Art. 95
 
 Versteigerung
@@ -901,7 +917,8 @@ Die Klage auf Beseitigung von Bäumen verjährt nach zwei Jahren seit
 der Pflanzung des zu nahe stehenden Baumes.
 2
 
-Bäume, welche von Alters her oder infolge Zulassung des Nachbars näher an der Grenze stehen, werden zwar in ihrem Bestand geschützt;
+Bäume, welche von Alters her oder infolge Zulassung des Nachbars
+näher an der Grenze stehen, werden zwar in ihrem Bestand geschützt;
 wenn dieselben aber abgehen, so tritt, abgesehen von besonderen Vereinbarungen und mit Ausnahme des bestehenden Waldbodens, für die
 Neupflanzung wieder die Regel ein.
 3
@@ -995,8 +1012,7 @@ Flurgenossenschaft
 
 1
 
-Zum Zwecke von Bodenverbesserungen, wie Entwässerungen, Aufforstungen, Weganlagen, Zusammenlegungen von Wald und landwirtschaftlichen Gütern können sich die beteiligten Grundeigentümer zu einer
-Flurgenossenschaft vereinigen.
+Zum Zwecke von Bodenverbesserungen, wie Entwässerungen, Aufforstungen, Weganlagen, Zusammenlegungen von Wald und landwirtschaftlichen Gütern können sich die beteiligten Grundeigentümer zu einer Flurgenossenschaft vereinigen.
 2
 
 Wenn die Mehrheit der beteiligten Grundeigentümer, denen zugleich
@@ -1101,8 +1117,8 @@ Konstituierung, Zwangsenteignung
 Durch die Genehmigung der Statuten, des Planes und Kostenvoranschlages ist die Flurgenossenschaft gesetzlich konstituiert.
 2
 
-Die Genehmigung berechtigt die Flurgenossenschaft, die zur Ausführung des Unternehmens erforderlichen Grundstücke und Rechtsamen auf
-dem Wege der Zwangsenteignung zu erwerben und die beteiligten
+Die Genehmigung berechtigt die Flurgenossenschaft, die zur Ausführung des Unternehmens erforderlichen Grundstücke und Rechtsamen
+auf dem Wege der Zwangsenteignung zu erwerben und die beteiligten
 Grundeigentümer zur Leistung eines verhältnismässigen Beitrages anzuhalten.
 Art. 122
 
@@ -1224,7 +1240,8 @@ Betreten von Wald, Weide- und Wiesland
 
 1
 
-Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Ausübung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden ist zu ersetzen.
+Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Ausübung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden
+ist zu ersetzen.
 2
 
 Wiesland an Privatgewässern darf zur Ausübung der Fischerei nur mit
@@ -1731,7 +1748,11 @@ Justizreform (Übergangsrechtliche Anpassung von Erlassen) vom 4. Dezember 2012,
 - das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats
 und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23.
 Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
-(OGS 2014, 52 und 2015, 3)
+(OGS 2014, 52 und 2015, 3),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
+vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
+und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
+und 44)
 
 34
 
@@ -2423,6 +2444,8 @@ Fundstelle
 04.12.2014
 04.12.2014
 04.12.2014
+19.05.2016
+19.05.2016
 
 01.01.2013
 01.01.2013
@@ -2444,6 +2467,8 @@ Fundstelle
 01.03.2015
 01.03.2015
 01.03.2015
+01.01.2017
+01.01.2017
 
 Art. 64
 Art. 65
@@ -2465,6 +2490,8 @@ Art. 89 Abs. 1
 Art. 89 Abs. 3
 Art. 89 Abs. 5
 Art. 89 Abs. 6
+Art. 27 Abs. 2
+Art. 29 Abs. 1a
 
 totalrevidiert
 totalrevidiert
@@ -2486,6 +2513,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 OGS 2012, 29
 OGS 2012, 29
@@ -2507,6 +2536,8 @@ OGS 2014, 52
 OGS 2014, 52
 OGS 2014, 52
 OGS 2014, 52
+OGS 2016, 35
+OGS 2016, 35
 
 38
 
@@ -2549,6 +2580,8 @@ Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 21 Abs. 1
 Art. 23
+Art. 27 Abs. 2
+Art. 29 Abs. 1a
 Art. 30
 Art. 31
 Art. 31
@@ -2559,8 +2592,6 @@ Art. 35
 Art. 36
 Art. 37
 Art. 38
-Art. 40
-Art. 41
 
 30.04.1911
 22.09.1996
@@ -2588,6 +2619,8 @@ Art. 41
 04.12.2014
 15.03.2007
 15.10.1999
+19.05.2016
+19.05.2016
 15.10.1999
 15.10.1999
 03.05.2012
@@ -2598,8 +2631,6 @@ Art. 41
 25.08.1987
 25.08.1987
 25.08.1987
-15.03.2007
-15.03.2007
 
 01.01.1912
 15.02.1997
@@ -2627,6 +2658,8 @@ Art. 41
 01.03.2015
 01.08.2007
 01.01.2000
+01.01.2017
+01.01.2017
 01.01.2000
 01.01.2000
 01.01.2013
@@ -2637,8 +2670,6 @@ Art. 41
 01.01.1988
 01.01.1988
 01.01.1988
-01.08.2007
-01.08.2007
 
 Erstfassung
 aufgehoben
@@ -2666,11 +2697,11 @@ geändert
 geändert
 geändert
 totalrevidiert
+eingefügt
+eingefügt
 aufgehoben
 totalrevidiert
 totalrevidiert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2705,6 +2736,8 @@ OGS 2007, 13
 OGS 2014, 52
 OGS 2007, 13
 OGS 1999, 103
+OGS 2016, 35
+OGS 2016, 35
 OGS 1999, 103
 OGS 1999, 103
 OGS 2012, 29
@@ -2715,8 +2748,6 @@ OGS 1989, 27
 OGS 1989, 27
 OGS 1989, 27
 OGS 1989, 27
-OGS 2007, 13
-OGS 2007, 13
 39
 
 210.1
@@ -2731,6 +2762,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 40
+Art. 41
 Art. 42
 Art. 43
 Art. 44
@@ -2770,9 +2803,9 @@ Art. 71
 Art. 74
 Art. 76
 Art. 77
-Art. 89
-Art. 89 Abs. 1
 
+15.03.2007
+15.03.2007
 15.03.2007
 15.03.2007
 03.05.2012
@@ -2812,9 +2845,9 @@ Art. 89 Abs. 1
 25.08.1987
 03.05.2012
 21.05.2010
-21.05.2010
-08.06.1986
 
+01.08.2007
+01.08.2007
 01.08.2007
 01.08.2007
 01.01.2013
@@ -2854,24 +2887,24 @@ Art. 89 Abs. 1
 01.01.1988
 01.01.2013
 01.01.2011
-01.01.2011
-01.01.1989
 
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 totalrevidiert
 geändert
 aufgehoben
@@ -2896,9 +2929,9 @@ aufgehoben
 aufgehoben
 totalrevidiert
 totalrevidiert
-totalrevidiert
-geändert
 
+OGS 2007, 13
+OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
 OGS 2012, 29
@@ -2938,8 +2971,6 @@ OGS 1974, 87
 OGS 1989, 27
 OGS 2012, 29
 OGS 2010, 33
-OGS 2010, 33
-OGS 1986, 117
 
 40
 
@@ -2955,6 +2986,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 89
+Art. 89 Abs. 1
 Art. 89 Abs. 1
 Art. 89 Abs. 1
 Art. 89 Abs. 3
@@ -2994,9 +3027,9 @@ Art. 150
 Art. 151
 Art. 152
 Art. 153
-Art. 154
-Art. 155
 
+21.05.2010
+08.06.1986
 04.12.2012
 04.12.2014
 04.12.2012
@@ -3021,6 +3054,8 @@ Art. 155
 04.06.1972
 04.06.1972
 
+01.01.2011
+01.01.1989
 01.01.2013
 01.03.2015
 01.01.2013
@@ -3045,6 +3080,8 @@ Art. 155
 04.06.1972
 04.06.1972
 
+totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -3069,6 +3106,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 
+OGS 2010, 33
+OGS 1986, 117
 OGS 2012, 75
 OGS 2014, 52
 OGS 2012, 75
@@ -3108,8 +3147,6 @@ OGS 1973, 14
 08.06.1986
 08.06.1986
 08.06.1986
-08.06.1986
-08.06.1986
 
 04.06.1972
 04.06.1972
@@ -3126,11 +3163,7 @@ OGS 1973, 14
 01.01.1989
 01.01.1989
 01.01.1989
-01.01.1989
-01.01.1989
 
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3149,8 +3182,6 @@ aufgehoben
 
 OGS 1973, 14
 OGS 1973, 14
-OGS 1986, 117
-OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
@@ -3178,6 +3209,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 154
+Art. 155
 Art. 156
 Art. 157
 Art. 158
@@ -3205,6 +3238,8 @@ Art. 182
 08.06.1986
 08.06.1986
 08.06.1986
+08.06.1986
+08.06.1986
 24.05.1964
 15.03.2007
 15.03.2007
@@ -3220,6 +3255,8 @@ Art. 182
 15.03.2007
 26.10.2006
 
+01.01.1989
+01.01.1989
 01.01.1989
 01.01.1989
 01.01.1989
@@ -3247,6 +3284,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
 Titel geändert
 geändert
@@ -3262,6 +3301,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 
+OGS 1986, 117
+OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
