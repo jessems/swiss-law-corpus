@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/181007/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/181009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "pdf"
 ---
@@ -714,13 +714,14 @@ steuerbaren Einkünften die zu ihrer Erzielung notwendigen Aufwendungen und allg
 2. Unselbständige Erwerbstätigkeit
 Art. 28
 1 Als Berufskosten werden abgezogen:
-a) die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
+a) die notwendigen Kosten bis zu einem Maximalbetrag von 6'000
+Franken für Fahrten zwischen Wohn- und Arbeitsstätte; 40)
 b) die notwendigen Mehrkosten für Verpflegung ausserhalb der
 Wohnstätte und bei Schichtarbeit;
 c) die übrigen für die Ausübung des Berufes erforderlichen Kosten; Art. 35 Abs. 1 lit. p bleibt vorbehalten; 35)
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 17
 
@@ -730,8 +731,8 @@ Gesetz über die direkten Steuern
 
 d) … 36)
 e) … 36)
-2 Für die Berufskosten nach Abs. 1 lit. a–c werden durch den Regierungsrat Pauschalansätze festgelegt; im Falle von Abs. 1 lit. a
-und c steht den Steuerpflichtigen der Nachweis höherer Kosten offen. 35)
+2 Für die Berufskosten nach Abs. 1 lit. a - c werden durch den Regierungsrat Pauschalansätze festgelegt; im Falle von Abs. 1 lit. a
+und c steht den Steuerpflichtigen der Nachweis höherer Kosten offen. 40)
 
 3. Selbständige Erwerbstätigkeit
 Art. 29
@@ -2319,7 +2320,7 @@ der Gemeinden einschliesslich der Kirchgemeinden und der Feuerwehrpflichtersatza
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 53
 
@@ -2346,9 +2347,8 @@ einer ausländischen Konzerngesellschaft ausgerichtet wird. 31)
 2 Der Steuerabzug ist auch dann vorzunehmen, wenn der Arbeitnehmer bzw. die Arbeitnehmerin in einem andern Kanton Wohnsitz
 oder Aufenthalt hat.
 3 Der Schuldner bzw. die Schuldnerin der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
-4
-Er bzw. sie erhält eine Bezugsprovision von 3 % für rechtzeitig
-abgelieferte Quellensteuerabrechnungen.
+4 Er bzw. sie erhält eine Bezugsprovision von 2 % für rechtzeitig
+abgelieferte Quellensteuerabrechnungen. 40)
 
 Art. 106
 1
@@ -4012,7 +4012,7 @@ derjenigen Person auferlegt, die wegen Hinterziehung bestraft wird;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 89
 
@@ -4025,31 +4025,30 @@ werden, wenn sie die Strafverfolgung durch schuldhaftes Verhalten
 verursacht oder die Untersuchung wesentlich erschwert oder verzögert hat.
 
 V. Verjährung der Strafverfolgung
-Art. 209
+Art. 209 41)
 1 Die Strafverfolgung verjährt:
-a) bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter Steuerhinterziehung vier Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten
-verletzt oder die versuchte Steuerhinterziehung begangen wurden;
-b) bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf der Steuerperiode, für welche die steuerpflichtige Person
-nicht oder unvollständig veranlagt wurde oder der Steuerabzug
-an der Quelle nicht gesetzmässig erfolgte, oder zehn Jahre
-nach Ablauf des Kalenderjahres, in dem eine unrechtmässige
-Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde
-oder Vermögenswerte im Inventarverfahren verheimlicht oder
-beiseitegeschafft wurden.
-2
-Die Verjährung wird durch jede Strafverfolgungshandlung wegen
-Übertretungen und Vergehen im Sinne dieses Gesetzes gegenüber
-der steuerpflichtigen Person oder gegenüber einer der in Art. 202
-genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber der steuerpflichtigen Person wie gegenüber diesen
-andern Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr
-als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben werden.
+a) bei Verletzung von Verfahrenspflichten drei Jahre und bei versuchter Steuerhinterziehung sechs Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten
+verletzt oder die Steuern zu hinterziehen versucht wurden;
+b) bei vollendeter Steuerhinterziehung zehn Jahre nach Ablauf:
+1. der Steuerperiode, für welche die steuerpflichtige Person
+nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte (Art. 200 Abs.
+1),
+2. des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde
+(Art. 200 Abs. 1) oder Nachlasswerte im Inventarverfahren
+verheimlicht oder beiseitegeschafft wurden (Art. 203 Abs. 1–
+3).
+2 Die Verjährung tritt nicht mehr ein, wenn die zuständige Steuerbehörde vor Ablauf der Verjährungsfrist eine Verfügung erlassen
+hat.
 
 VI. Bezug und Verjährung der Bussen und Kosten
 Art. 210
-Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden nach den Art. 172-191 bezogen.
+1 Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden nach den Art. 172-191 bezogen.
 2
-Die Verjährung richtet sich nach Art. 138 und 139.
-1
+Bussen- und Kostenforderungen verjähren fünf Jahre, nachdem
+die Veranlagung rechtskräftig geworden ist. 41)
+3 Stillstand und Unterbrechung der Verjährung richten sich nach
+Art. 138 Abs. 2 und 3. 42)
+4 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des Jahres ein, in dem die Steuern rechtskräftig festgesetzt worden sind. 42)
 
 90
 
@@ -4063,7 +4062,8 @@ B. Steuervergehen
 Art. 211
 1 Wer zum Zwecke einer Steuerhinterziehung im Sinne der Art. Steuerbetrug
 200-202 gefälschte, verfälschte oder inhaltlich unwahre Urkunden
-wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe 10) bestraft.
+wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe 10) bestraft. Eine bedingte Strafe kann mit Busse bis zu
+10'000 Fr. verbunden werden 42).
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 3 Liegt eine Selbstanzeige nach Art. 200 Abs. 3 oder Art. 206a Abs.
 1 vor, so wird von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck dieser Steuerhinterziehung begangen wurden. Diese Bestimmung ist auch in den Fällen nach
@@ -4073,9 +4073,8 @@ Art. 212
 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezo- Veruntreuung
 gene Steuern zu seinem oder eines andern Nutzen verwendet, wird von
 Quellensteuern
-mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe 10) bestraft.
-2
-Liegt eine Selbstanzeige nach Art. 200 Abs. 3 oder Art. 206a Abs.
+mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe 10) bestraft. Eine bedingte Strafe kann mit Busse bis zu 10'000 Fr. verbunden werden 42) .
+2 Liegt eine Selbstanzeige nach Art. 200 Abs. 3 oder Art. 206a Abs.
 1 vor, so wird von einer Strafverfolgung wegen Veruntreuung von
 Quellensteuern und anderen Straftaten, die zum Zweck der Veruntreuung von Quellensteuern begangen wurden, abgesehen. Diese
 Bestimmung ist auch in den Fällen nach den Art. 202 Abs. 3 und
@@ -4089,19 +4088,15 @@ für die Verfolgung von Vergehen zuständigen Behörde Anzeige.
 2 Das Verfahren richtet sich nach den Vorschriften der Schweizerischen Strafprozessordnung vom 5. Oktober 2007. 39)
 1
 
-Art. 214
-Verjährung der
-Die Strafverfolgung der Steuervergehen verjährt in zehn Jahren.
-Strafverfolgung
-Die Verjährung beginnt:
-- mit dem Tag, an dem die strafbare Tätigkeit ausgeführt wird;
-- wenn die strafbare Tätigkeit zu verschiedenen Zeiten ausgeführt wird, mit dem Tag, an dem die letzte Tätigkeit ausgeführt
-wird.
+Art. 214 41)
 1
+Die Strafverfolgung der Steuervergehen verjährt 15 Jahre, nach- Verjährung der
+dem der Täter oder die Täterin die letzte strafbare Tätigkeit ausge- Strafverfolgung
+führt hat.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 91
 
@@ -4109,9 +4104,7 @@ Schaffhauser Rechtsbuch 1997
 
 Gesetz über die direkten Steuern
 
-2 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter bzw. der Täterin, dem Anstifter bzw. der Anstifterin
-oder dem Gehilfen bzw. der Gehilfin unterbrochen. Die Unterbrechung wirkt gegenüber jeder dieser Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber
-insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
+2 Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist.
 
 Vierter Teil: Schluss- und Übergangsbestimmungen
 
@@ -4147,6 +4140,7 @@ Art. 39 Abs. 2
 Aufgehoben
 Art. 41 Abs. 2
 Aufgehoben
+
 Schaffhauser Rechtsbuch 1997
 
 Gesetz über die direkten Steuern
@@ -4448,9 +4442,24 @@ S. 210).
 1. Januar 2016 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
 39) Fassung gemäss G vom 26. Oktober 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 284).
+40) Fassung gemäss G vom 11. Januar 2016, in Kraft getreten am
+1. Januar 2017 (Amtsblatt 2016, S. 59, S. 60, S. 1318).
+41) Fassung gemäss G vom 26. Oktober 2015, in Kraft getreten am
+1. Januar 2017 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 99
+
+641.100
+
+Gesetz über die direkten Steuern
+
+42) Eingefügt durch G vom 26. Oktober 2015, in Kraft getreten am
+1. Januar 2017 (Amtsblatt 2015, S. 1505, Amtsblatt 2016, S. 210).
+
+100
+
+Schaffhauser Rechtsbuch 1997
