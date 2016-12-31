@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "971.3"
 title: "Tourismusgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/971.3/versions/889/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/971.3/versions/1681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13126"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Tourismusgesetz
 
-vom 03.05.2012 (Stand 01.07.2012)
+(TG)
+
+vom 03.05.2012 (Stand 01.01.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -43,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton erhebt eine Tourismusabgabe.
 
-<sup>2</sup> Er kann Einwohnergemeinden mit eigener Destination ermächtigen, andere Abgaben wie eine Kurtaxe, eine Tourismusförderungsabgabe, eine Beherbergungsgebühr oder mehrere dieser Abgaben zu erheben.
+<sup>2</sup> Er kann Einwohnergemeinden mit eigener Destination ermächtigen, anstelle der Abgabe gemäss Absatz 1 andere Abgaben wie eine Kurtaxe, eine Tourismusförderungsabgabe, eine Beherbergungsgebühr oder mehrere dieser Abgaben zu erheben. \*
 
 ###### Art. 5 c. Kantonsrat
 
@@ -120,11 +122,11 @@ beschliesst:
 - g. Paragastronomiebetriebe (Kioske, Imbisse, Besenbeizen, Take-aways und dergleichen);
 - h. Betriebe mit gewinnorientierten touristischen Aktivitäten (Skischulen, Alpinschulen, Langlaufschulen, Gleitschirmflüge, Fischen, Trekking und dergleichen).
 
-<sup>2</sup> Der Abgabepflicht untersteht auch, wer sich zu Ferien- oder Erholungszwecken in eigenen oder dauernd gemieteten Gebäuden, Wohnungen oder Zimmern aufhält oder sich diese zur Verfügung hält und nicht im Kanton seinen steuerrechtlichen Wohnsitz hat.
+<sup>2</sup> Der Abgabepflicht unterstehen auch Eigentümer und Eigentümerinnen von Zweitwohnungen, Ferienwohnungen und Ferienhäusern, welche sich zu Ferien- und Erholungszwecken in eigenen Gebäuden, Wohnungen oder Zimmern aufhalten oder diese vermieten und diese nicht als Erstwohnsitz einer natürlichen Person gelten. \*
 
 <sup>3</sup> Abgabepflichtig sind im Weiteren auch die öffentlich zugänglichen Transportunternehmen, insbesondere Eisenbahn, Postauto- und Busbetriebe, Schifffahrtsbetriebe, Seil- und Bergbahnen.
 
-<sup>4</sup> Die Einwohnergemeinden melden den zuständigen juristischen Personen die Abgabepflichtigen in ihrer Gemeinde. Diese stellen die Liste der Abgabepflichtigen den Einwohnergemeinden und dem Volkswirtschaftsdepartement für die kantonale Datenplattform elektronisch zur Verfügung.
+<sup>4</sup> Die Einwohnergemeinden überprüfen jährlich die Liste mit den Abgabepflichtigen in ihrer Gemeinde. Die zuständigen juristischen Personen stellen anschliessend die bereinigte Liste der Abgabepflichtigen der jeweiligen Einwohnergemeinde, dem Volkswirtschaftsdepartement und der Finanzverwaltung für die kantonale Datenplattform zur Verfügung. \*
 
 ###### Art. 14 b. Ausnahmen
 
@@ -186,7 +188,7 @@ beschliesst:
 
 <sup>1</sup> Erhebt eine Gemeinde eine Beherbergungsgebühr, so wird diese für die zur Verfügungstellung von Räumlichkeiten für die Übernachtung erhoben.
 
-<sup>2</sup> Der Abgabepflicht untersteht, wer die Übernachtungsmöglichkeiten zur Verfügung stellt oder diese selber nutzt und im Kanton keinen steuerrechtlichen Wohnsitz hat.
+<sup>2</sup> Der Abgabepflicht untersteht, wer die Übernachtungsmöglichkeiten zur Verfügung stellt oder diese selber nutzt. \*
 
 <sup>3</sup> Die Berechnung erfolgt aufgrund der vorhandenen Kapazitäten. In besonderen Fällen kann eine pauschale Beherbergungsgebühr erhoben werden.
 
@@ -214,9 +216,15 @@ beschliesst:
 
 <sup>4</sup> Kommt ein Abgabepflichtiger seiner Mitwirkungspflicht nicht nach, können die mit der Erhebung der Tourismusabgabe beauftragten juristischen Personen eine Einschätzung der Abgaben vornehmen.
 
+###### Art. 22a \* Amtshilfe
+
+<sup>1</sup> Die kantonalen und kommunalen Ämter und Behörden erteilen den mit der Erhebung der Abgaben beauftragten juristischen Personen auf Ersuchen hin kostenlos alle erforderlichen Informationen zur Erhebung der Abgaben.
+
 ###### Art. 23 Schweigepflicht
 
 <sup>1</sup> Personen, die mit der Erhebung der Tourismusabgaben betraut sind, sind zur Verschwiegenheit über die Angaben der Beherberger oder Beherbergerinnen und der Gäste verpflichtet.
+
+<sup>2</sup> Die erhobenen Daten dürfen nur für die Erhebung der Tourismusabgaben verwendet werden. \*
 
 ###### Art. 24 Strafbestimmungen
 
@@ -243,7 +251,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat überprüft spätestens vier Jahre nach der Einführung der Tourismusabgaben deren Erhebung und deren Verwendung und erstattet darüber dem Kantonsrat Bericht.
 
-<sup>2</sup> Die Höhe der Tourismusabgaben gemäss Art. 3 ff. der Tourismusverordnung vom 3. Mai 2012[^8]; dürfen erst nach Vorliegen des Wirkungsberichts angepasst werden.
+<sup>2</sup> Die Höhe der Tourismusabgaben gemäss Art. 3 ff. der Tourismusverordnung vom 3. Mai 2012[^8] dürfen erst nach Vorliegen des Wirkungsberichts gemäss Absatz 1 angepasst werden. \*
+
+<sup>3</sup> Ein weiterer Wirkungsbericht ist dem Kantonsrat bis Ende 2020 vorzulegen. \*
 
 ###### Art. 29 Aufhebung bisherigen Rechts
 
@@ -260,6 +270,10 @@ beschliesst:
 
 Ursprüngliche Fundstelle: OGS 2012, 31 und 40
 
+Geändert durch:
+
+Nachtrag vom 1. Dezember 2016 (OGS 2016, 77), Botschaft und Vorlage des Regierungsrats vom 29. August 2016, Kantonsratssitzungen vom 26. Oktober und 1. Dezember 2016 (22.16.03), in Kraft rückwirkend seit 1. Januar 2017 (OGS 2017, 2)
+
 Aufgrund eines technischen Fehlers wurde per 1. Juli 2012 eine formell nicht bereinigte Fassung des Tourismusgesetzes vom 3. Mai 2012 in der GDB aufgenommen. Der Fehler wurde zwischenzeitlich (16. Oktober 2014) behoben. Massgebend ist gemäss Art. 6 des Publikationsgesetzes die im Amtsblatt vom 10. Mai 2012, S. 815 ff. (OGS 2012, 31), publizierte Fassung des Tourismusgesetzes, welche korrekt war.
 
 OGS 2012, 31
@@ -269,12 +283,28 @@ OGS 2012, 31
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.05.2012 | 01.07.2012 | Erlass | Erstfassung | OGS 2012, 31 |
+| 01.12.2016 | 01.01.2017 | Art. 4 Abs. 2 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 13 Abs. 2 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 13 Abs. 4 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 20 Abs. 2 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 22a | eingefügt | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 23 Abs. 2 | eingefügt | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 28 Abs. 2 | geändert | OGS 2016, 77 |
+| 01.12.2016 | 01.01.2017 | Art. 28 Abs. 3 | eingefügt | OGS 2016, 77 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2012 | 01.07.2012 | Erstfassung | OGS 2012, 31 |
+| Art. 4 Abs. 2 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 13 Abs. 2 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 13 Abs. 4 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 20 Abs. 2 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 22a | 01.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 77 |
+| Art. 23 Abs. 2 | 01.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 77 |
+| Art. 28 Abs. 2 | 01.12.2016 | 01.01.2017 | geändert | OGS 2016, 77 |
+| Art. 28 Abs. 3 | 01.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 77 |
 
 [^1]: GDB 101.0
 [^2]: Art. 6 ff. Bundesgesetz über die Raumplanung (SR 700); Art. 8 Baugesetz (GDB 710.1) und GDB 710.41
