@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/85503/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/85506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf-layout"
 ---
@@ -156,9 +156,11 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 ###### § 21[^9] 6. Skontoabzug
 
-<sup>1</sup> Steuerpflichtige haben Anspruch auf 1 Prozent Skontoabzug, wenn sie den für das laufende Kalenderjahr in Rechnung gestellten Steuerbetrag bis zum 1. Juli vollständig bezahlen. Für nichtperiodische Steuern wird derselbe Skontoabzug bei vollständiger Bezahlung innert 30 Tagen seit erster Rechnungsstellung gewährt.
+<sup>1</sup> Steuerpflichtige haben Anspruch auf einen Skontoabzug, wenn sie den für das laufende Kalenderjahr in Rechnung gestellten Steuerbetrag bis zum 1. Juli vollständig bezahlen. Für nichtperiodische Steuern wird derselbe Skontoabzug bei vollständiger Bezahlung innert 30 Tagen seit erster Rechnungsstellung gewährt.
 
 <sup>2</sup> Kein Skontoabzug wird gewährt bei Rechnungen für Steuernachträge aus früheren Jahren sowie für Nachsteuern, Bussen und Kosten.
+
+<sup>3</sup> Der Skontoabzug wird jährlich durch den Regierungsrat festgesetzt und im Amtsblatt publiziert.
 
 ###### § 22 7. Zinsen – a) Vergütungszinsen
 
@@ -356,7 +358,7 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom 10. Dezember 2014 (GS 24-25) und vom 9. Dezember 2015 (FHV, GS 24-60e).
+[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom 10. Dezember 2014 (GS 24-25), vom 9. Dezember 2015 (FHV, GS 24-60e) und vom 13. Dezember 2016 (GS 24-87).
 [^2]: SRSZ 172.200.
 [^3]: Überschrift und Absatz in der Fassung vom 21. Oktober 2014.
 [^4]: SR 211.231.
@@ -364,10 +366,10 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
 [^6]: Abs. 3 in der Fassung vom 9. Dezember 2015.
 [^7]: Abs. 3 in der Fassung vom 21. November 2006.
 [^8]: Abs. 2 in der Fassung vom 10. Dezember 2013.
-[^9]: Abs. 1 in der Fassung vom 10. Dezember 2014.
+[^9]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 13. Dezember 2016.
 [^10]: Neu eingefügt am 21. November 2006.
 [^11]: Neu eingefügt am 21. November 2006.
 [^12]: Neu eingefügt am 21. November 2006.
 [^13]: Abs. 1 und 2 in der Fassung vom und Abs. 3 bis 5 neu eingefügt am 22. Dezember 2009.
-[^14]: Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2818) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+[^14]: Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2818), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) und vom 13. Dezember 2016 am 1. Januar 2017 (Abl 2016 2871) in Kraft getreten.
 [^15]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
