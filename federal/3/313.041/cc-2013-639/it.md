@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Ordinanza del 20 settembre 2013 sul sistema d’informazione in materia penale dell’Ufficio federale della dogana e della sicurezza dei confini (OSIP-UDSC)"
 short: "OSIP-UDSC"
 lang: "it"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20131101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-639-20131101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-639-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’Amministrazione federale delle dogane
 313.041
 
 (OSIP-AFD)
-del 20 settembre 2013 (Stato 1° novembre 2013)
+del 20 settembre 2013 (Stato 1° gennaio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 110 capoverso 3, 112 capoverso 5 e 130 della legge
@@ -150,8 +150,7 @@ reati (luogo, data e ora del reato, genere di reato, fattispecie penale applicab
 tariffa della merce, Paese di provenienza, di spedizione, d’origine e di destinazione, luogo di destinazione);
 RS 235.11
 
-Sistema d’informazione in materia penale
-dell’Amministrazione federale delle dogane
+Sistema d’informazione in materia penale dell’AFD. O
 
 313.041
 
@@ -195,7 +194,14 @@ Principio
 1 I dati memorizzati nel sistema d’informazione possono essere consultati e trattati
 
 solo nell’ambito dello scopo (art. 4).
-2 Il sistema d’informazione è utilizzato esclusivamente dall’AFD.
+2 Il
+
+sistema d’informazione è utilizzato esclusivamente dall’AFD. Gli agenti di
+collegamento dell’Ufficio federale di polizia (fedpol) hanno accesso al sistema
+d’informazione quando adempiono all’estero compiti degli agenti di collegamento
+dell’AFD e possono trattare i pertinenti dati, se necessario per l’adempimento dei
+compiti di cui all’articolo 4 lettere a e b.5
+
 3 Un collegamento con sistemi d’informazione al di fuori dell’AFD non è ammesso.
 
 Art. 7
@@ -215,6 +221,10 @@ richiedono il consenso del consulente per la protezione dei dati dell’AFD.
 conformemente agli articoli 16 e 17.
 4 L’AFD disciplina i dettagli nel regolamento sul trattamento dei dati.
 
+5
+
+Nuovo testo giusta il n. I 1 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’AFD, in vigore dal 1° gen. 2017 (RU 2016 4525).
+
 3
 
 313.041
@@ -225,7 +235,7 @@ Diritto penale amministrativo
 Scambio di dati con altri sistemi d’informazione
 
 Lo scambio automatico di dati con i sistemi d’informazione Finanze e contabilità di
-cui all’allegato A 2 dell’ordinanza del 4 aprile 20075 sul trattamento dei dati
+cui all’allegato A 2 dell’ordinanza del 4 aprile 20076 sul trattamento dei dati
 nell’AFD è ammesso.
 Art. 9
 
@@ -252,13 +262,13 @@ lettere a, b, d–f, j e m sulla base dei dati personali (cognome, cognome e nom
 cognome e data di nascita o cognome e nome e data di nascita), della targa di controllo o del numero d’incarto.
 3 Negli incarti che non hanno aperto essi stessi, gli uffici doganali, ai fini dell’accer-
 
-tamento e del perseguimento di reati nell’ambito di competenza dell’AFD (art. 4
-lett. a), possono consultare i dati di cui all’articolo 5 lettere a, b, d–f e m sulla base
-dei dati personali (cognome, cognome e nome, cognome e data di nascita o cognome
-e nome e data di nascita) o della targa di controllo.
+tamento e del perseguimento di reati nell’ambito di competenza dell’AFD (art. 4 lett.
+a), possono consultare i dati di cui all’articolo 5 lettere a, b, d–f e m sulla base dei
+dati personali (cognome, cognome e nome, cognome e data di nascita o cognome e
+nome e data di nascita) o della targa di controllo.
 4 Gli uffici doganali possono consultare i dati:
 
-5
+6
 
 4
 
@@ -279,8 +289,7 @@ procedimento.
 
 RS 631.061
 
-Sistema d’informazione in materia penale
-dell’Amministrazione federale delle dogane
+Sistema d’informazione in materia penale dell’AFD. O
 
 Art. 11
 
@@ -316,10 +325,12 @@ Art. 13
 
 Altri servizi dell’AFD
 
-Gli altri servizi dell’AFD possono consultare i dati di cui all’articolo 5 lettere a, b,
+1 Gli altri servizi dell’AFD possono consultare i dati di cui all’articolo 5 lettere a, b,
+
 d–g e m sulla base dei dati personali (cognome, cognome e nome, cognome e data di
 nascita o cognome e nome e data di nascita) o della targa di controllo, se necessario
 per l’adempimento dei loro compiti nel quadro dell’articolo 4 lettere a e b.
+2 Il capoverso 1 si applica anche agli agenti di collegamento di fedpol quando adempiono all’estero compiti degli agenti di collegamento dell’AFD.7
 
 Sezione 5: Protezione e sicurezza dei dati
 Art. 14
@@ -329,28 +340,33 @@ Diritti delle persone interessate
 1 In caso di procedimenti penali conclusi, i diritti delle persone interessate, in parti-
 
 colare i diritti d’informazione, di rettifica e di distruzione dei dati, sono retti dalle
-disposizioni della legge del 19 giugno 19926 sulla protezione dei dati e della DPA.
+disposizioni della legge del 19 giugno 19928 sulla protezione dei dati e della DPA.
 2 In caso di procedimenti penali pendenti, tali diritti sono retti dall’articolo 36 DPA
 
 concernente il diritto di esame degli atti.
 3 In caso di domande di assistenza amministrativa, tali diritti sono retti dalle disposi-
 
-zioni della legge federale del 20 dicembre 19687 sulla procedura amministrativa,
-mentre in caso di domande di assistenza giudiziaria dalle disposizioni dell’assistenza
-in materia penale del 20 marzo 1981.
-
-6
+zioni della legge federale del 20 dicembre 19689 sulla procedura amministrativa,
 7
 
+8
+9
+
+Introdotto dal n. I 1 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da
+parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento
+dell’AFD, in vigore dal 1° gen. 2017 (RU 2016 4525).
 RS 235.1
 RS 172.021
 
 5
 
 313.041
-Art. 15
 
 Diritto penale amministrativo
+
+mentre in caso di domande di assistenza giudiziaria dalle disposizioni dell’assistenza
+in materia penale del 20 marzo 1981.
+Art. 15
 
 Rettifica dei dati
 
@@ -405,34 +421,30 @@ Archiviazione e distruzione dei dati
 
 1 Il versamento all’Archivio federale di dati del sistema d’informazione è retto dalle
 
-disposizioni della legge del 26 giugno 19988 sull’archiviazione.
+disposizioni della legge del 26 giugno 199810 sull’archiviazione.
 2 Dopo il versamento all’Archivio federale i dati vengono distrutti. I dati che non
 
 sono consegnati all’Archivio federale devono essere distrutti allo scadere del termine di conservazione.
 3 La consegna dei dati all’Archivio federale può avvenire in forma elettronica.
 
+10
+
+6
+
+RS 152.1
+
+Sistema d’informazione in materia penale dell’AFD. O
+
 Art. 18
+
+313.041
 
 Sicurezza dei dati
 
 1 Per garantire la sicurezza dei dati sono applicabili gli articoli 20 e 21 dell’ordinan-
 
-za del 14 giugno 19939 relativa alla legge federale sulla protezione dei dati e le
-
-8
-9
-
-6
-
-RS 152.1
-RS 235.11
-
-Sistema d’informazione in materia penale
-dell’Amministrazione federale delle dogane
-
-313.041
-
-disposizioni dell’ordinanza del 9 dicembre 201110 sull’informatica nell’Amministrazione federale.
+za del 14 giugno 199311 relativa alla legge federale sulla protezione dei dati e le
+disposizioni dell’ordinanza del 9 dicembre 201112 sull’informatica nell’Amministrazione federale.
 2 I dati, i programmi e la relativa documentazione devono essere protetti dal tratta-
 
 mento non autorizzato nonché dalla distruzione e dal furto. Essi devono poter essere
@@ -449,7 +461,7 @@ Art. 19
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 6 marzo 200011 sul sistema informatico dell’Amministrazione
+L’ordinanza del 6 marzo 200013 sul sistema informatico dell’Amministrazione
 federale delle dogane in materia penale è abrogata.
 Art. 20
 
@@ -470,9 +482,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2013.
 
-10
 11
+12
+13
 
+RS 235.11
 RS 172.010.58
 [RU 2000 1127, 2004 4559, 2007 1469 all. 4 n.5]
 

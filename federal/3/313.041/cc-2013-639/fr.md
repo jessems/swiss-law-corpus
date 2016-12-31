@@ -5,23 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Ordonnance du 20 septembre 2013 relative au système d’information en matière pénale de l’Office fédéral de la douane et de la sécurité des frontières (OSIP-OFDF)"
 short: "OSIP-OFDF"
 lang: "fr"
-version: "2013-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20131101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-639-20131101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-639-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-relative au système d’information en matière pénale
-de l’Administration fédérale des douanes
-
 313.041
-
+Ordonnance
+relative au système d’information en matière pénale de
+l’Administration fédérale des douanes
 (OSIP-AFD)
-du 20 septembre 2013 (Etat le 1er novembre 2013)
+du 20 septembre 2013 (Etat le 1er janvier 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 110, al. 3, 112, al. 5, et 130, de la loi du 18 mars 2005 sur
-les douanes1,
+vu les art. 110, al. 3, 112, al. 5, et 130, de la loi du 18 mars 2005 sur les douanes1,
 vu l’art. 107 de la loi fédérale du 22 mars 1974 sur le droit pénal
 administratif (DPA)2,
 vu l’art. 111 de la loi du 20 mars 1981 sur l’entraide pénale internationale3,
@@ -67,6 +64,12 @@ mation.
 2 Sur mandat de l’AFD, l’Office fédéral de l’informatique et des télécommunications
 
 (OFIT) est responsable de la mise en œuvre technique et de l’exploitation.
+Art. 3
+
+Règlement de traitement
+
+L’AFD établit un règlement de traitement au sens de l’art. 21 de l’ordonnance du
+14 juin 1993 relative à la loi fédérale sur la protection des données4.
 
 RO 2013 3361
 1
@@ -75,18 +78,14 @@ RS 631.0
 RS 313.0
 3
 RS 351.1
+4
+RS 235.11
 
 1
 
 313.041
-Art. 3
 
 Droit pénal administratif
-
-Règlement de traitement
-
-L’AFD établit un règlement de traitement au sens de l’art. 21 de l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données4.
 
 Section 2
 
@@ -128,8 +127,6 @@ Contenu du système d’information
 
 Le système d’information contient des données concernant:
 
-4
-
 2
 
 a.
@@ -160,14 +157,8 @@ e.
 
 des infractions (lieu, date et heure de l’infraction, nature de l’infraction,
 éléments constitutifs de l’infraction, genre de régime, genre de trafic, genres
-RS 235.11
+de marchandises, moyens de transport utilisés et plaques de contrôle, cachettes, désignation et numéros de tarif des marchandises, pays de provenance, d’expédition, d’origine ou de destination, lieu de destination);
 
-Système d’information en matière pénale de l’AFD
-
-313.041
-
-de marchandises, moyens de transport utilisés et plaques de contrôle, cachettes, désignation et numéros de tarif des marchandises, pays de provenance,
-d’expédition, d’origine ou de destination, lieu de destination);
 f.
 
 des objets et des moyens de preuve séquestrés;
@@ -176,6 +167,10 @@ g.
 
 des demandes d’assistance administrative et d’entraide judiciaire (autorité
 requérante, date, objet de la demande, nature des mesures);
+
+Système d’information en matière pénale de l’AFD. O
+
+313.041
 
 h.
 
@@ -212,7 +207,14 @@ Principe
 1 Les données enregistrées dans le système d’information ne peuvent être consultées
 
 et traitées que dans le cadre défini (art. 4).
-2 Le système d’information est utilisé exclusivement par l’AFD.
+2 Le
+
+système d’information est utilisé exclusivement par l’AFD. Les agents de
+liaison de l’Office fédéral de la police (fedpol) ont accès au système d’information
+lorsqu’ils accomplissent à l’étranger des tâches relevant de la compétence des agents
+de liaison de l’AFD et peuvent traiter les données s’y trouvant, pour autant que cela
+soit nécessaire à l’exécution des tâches visées à l’art. 4, let. a et b.5
+
 3 Aucune mise en réseau avec des systèmes d’information en dehors de l’AFD n’est
 
 admise.
@@ -232,6 +234,12 @@ du conseiller à la protection des données de l’AFD.
 primées conformément aux art. 16 et 17.
 4 L’AFD règle les détails dans le règlement de traitement.
 
+5
+
+Nouvelle teneur selon le ch. I 1 de l’O du 23 nov. 2016 concernant l’exécution mutuelle
+de tâches par des agents de liaison de fedpol d’une part, par des agents de liaison de
+l’AFD d’autre part, en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+
 3
 
 313.041
@@ -243,7 +251,7 @@ Echange de données avec d’autres systèmes d’information
 
 L’échange automatisé de données avec les systèmes d’information Finances et
 comptabilité visés à l’annexe A 2 de l’ordonnance du 4 avril 2007 sur le traitement
-des données personnelles dans l’Administration fédérale des douanes5 est admis.
+des données personnelles dans l’Administration fédérale des douanes6 est admis.
 Art. 9
 
 Statistique
@@ -297,13 +305,13 @@ Sections antifraude douanière et division Affaires pénales de la DGD
 
 Les sections antifraude douanière des arrondissements et la division Affaires pénales
 de la DGD peuvent consulter et traiter toutes les données.
-5
+6
 
 4
 
 RS 631.061
 
-Système d’information en matière pénale de l’AFD
+Système d’information en matière pénale de l’AFD. O
 
 Art. 12
 
@@ -334,10 +342,15 @@ Art. 13
 
 Autres services de l’AFD
 
-Les autres services de l’AFD peuvent, sur la base de l’identité (nom, assorti ou non
+1 Les autres services de l’AFD peuvent, sur la base de l’identité (nom, assorti ou non
+
 du prénom ou de la date de naissance) ou de la plaque de contrôle, consulter les
 données visées à l’art. 5, let. a, b, d à g et m, pour autant que cela soit nécessaire à
 l’exécution de leurs tâches dans le cadre défini à l’art. 4, let. a et b.
+2 L’al. 1 s’applique également aux agents de liaison de fedpol lorsqu’ils accomplis-
+
+sent à l’étranger des tâches relevant de la compétence des agents de liaison de
+l’AFD.7
 
 Section 5
 
@@ -351,16 +364,33 @@ Droits des personnes concernées
 
 rectification et à la suppression de données sont régis, pour les procédures pénales
 qui ne sont pas pendantes, par les dispositions de la loi fédérale du 19 juin 1992 sur
-la protection des données6 et par la DPA.
+la protection des données8 et par la DPA.
 2 Pour les procédures pénales pendantes, ces droits sont régis par l’art. 36 DPA sur
 
 la consultation des pièces.
 3 Pour les demandes d’assistance administrative, ces droits sont régis par les disposi-
 
-tions de la loi fédérale du 20 décembre 1968 sur la procédure administrative7, pour
+tions de la loi fédérale du 20 décembre 1968 sur la procédure administrative9, pour
 les demandes d’entraide judiciaire par celles de la loi du 20 mars 1981 sur l’entraide
 pénale internationale.
+
+7
+
+8
+9
+
+Introduit par le ch. I 1 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches
+par des agents de liaison de fedpol d’une part, par des agents de liaison de l’AFD d’autre
+part, en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+RS 235.1
+RS 172.021
+
+5
+
+313.041
 Art. 15
+
+Droit pénal administratif
 
 Rectification des données
 
@@ -370,18 +400,7 @@ ordonnance doivent être d’office rectifiées ou détruites.
 2 Le service d’assistance et de contrôle cité à l’art. 12 vérifie régulièrement l’exac-
 
 titude des données.
-6
-7
-
-RS 235.1
-RS 172.021
-
-5
-
-313.041
 Art. 16
-
-Droit pénal administratif
 
 Conservation des données
 
@@ -425,7 +444,7 @@ Archivage et destruction des données
 
 1 La remise de données du système d’information aux Archives fédérales est régie
 
-par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage8.
+par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage10.
 2 Après la remise aux Archives fédérales, les données sont détruites. Les données
 
 qui ne sont pas remises aux Archives fédérales sont détruites à l’expiration du délai
@@ -438,28 +457,22 @@ Sécurité des données
 
 1 Sont applicables à la garantie de la sécurité des données les art. 20 et 21 de
 
-l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données9
-et les dispositions de l’ordonnance du 9 décembre 2011 sur l’informatique et la
-télécommunication dans l’administration fédérale10.
-2 Les données, programmes et documentations correspondantes doivent être protégés
-
-contre tout traitement non autorisé et contre la destruction et la soustraction. Ils
-doivent pouvoir être reconstitués.
-
-8
-9
-10
+l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des don10
 
 6
 
 RS 152.1
-RS 235.11
-RS 172.010.58
 
-Système d’information en matière pénale de l’AFD
+Système d’information en matière pénale de l’AFD. O
 
 313.041
 
+nées11 et les dispositions de l’ordonnance du 9 décembre 2011 sur l’informatique et
+la télécommunication dans l’administration fédérale12.
+2 Les données, programmes et documentations correspondantes doivent être protégés
+
+contre tout traitement non autorisé et contre la destruction et la soustraction. Ils
+doivent pouvoir être reconstitués.
 3 La transmission des données doit avoir lieu sous forme chiffrée durant la totalité du
 
 processus.
@@ -478,7 +491,7 @@ Art. 19
 Abrogation d’un autre acte
 
 L’ordonnance du 6 mars 2000 relative au système d’information de l’Administration
-fédérale des douanes en matière d’affaires pénales11 est abrogée.
+fédérale des douanes en matière d’affaires pénales13 est abrogée.
 Art. 20
 
 Dispositions transitoires
@@ -501,7 +514,11 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er novembre 2013.
 
 11
+12
+13
 
+RS 235.11
+RS 172.010.58
 [RO 2000 1127, 2004 4559, 2007 1469 annexe 4 ch. 5]
 
 7
