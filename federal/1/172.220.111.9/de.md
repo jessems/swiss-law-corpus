@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH)"
 short: "PVFMH"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20130701-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ die humanitäre Hilfe
 172.220.111.9
 
 (PVFMH)
-vom 2. Dezember 2005 (Stand am 1. Juli 2013)
+vom 2. Dezember 2005 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 Absatz 1 des Bundespersonalgesetzes
@@ -64,7 +64,7 @@ Fassung gemäss Ziff. I 1 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 
 172.220.111.9
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -105,6 +105,14 @@ Zuständigkeiten
 geberentscheide sowie für die Betreuung:
 a.11 das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) für
 zivile Einsätze, einschliesslich Einsätze von Polizeipersonal, und für den zivilen Teil bei zivil-militärischen Einsätzen;
+b.
+
+das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und
+Sport (VBS) für militärische Einsätze und den militärischen Teil bei zivilmilitärischen Einsätzen; ausgenommen sind die Angehörigen der Armee, die
+Friedensförderungsdienst nach Artikel 65a Absatz 1 des Militärgesetzes
+vom 3. Februar 1995 leisten;
+
+c.12 …
 
 8
 9
@@ -113,17 +121,6 @@ zivile Einsätze, einschliesslich Einsätze von Polizeipersonal, und für den zi
 12
 
 2
-
-b.
-
-das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und
-Sport (VBS) für militärische Einsätze und den militärischen Teil bei zivilmilitärischen Einsätzen; ausgenommen sind die Angehörigen der Armee, die
-Friedensförderungsdienst nach Artikel 65a Absatz 1 des Militärgesetzes
-vom 3. Februar 1995 leisten;
-
-c.
-
-…12
 
 Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
 infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
@@ -134,7 +131,8 @@ Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 15. Juli 2010
 Aufgehoben durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 15. Juli 2010
 (AS 2010 2945).
 
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
+Personal für die Friedensförderung, die Stärkung der Menschenrechte und
+die humanitäre Hilfe. V
 
 d.
 
@@ -167,11 +165,6 @@ Geldern aus den Rahmenkrediten abzuschliessen.
 tive Einzelheiten völkerrechtliche Verträge abschliessen:
 a.13 die Politische Direktion des EDA für die zivile Friedensförderung und die
 Stärkung der Menschenrechte, einschliesslich der Entsendung von Spezialisten und Spezialistinnen bei internationalen Polizeieinsätzen;
-
-13
-14
-15
-
 b.
 
 die Direktion für Entwicklung und Zusammenarbeit des EDA nach Artikel 21 der Verordnung vom 12. Dezember 197714 über die internationale
@@ -186,11 +179,14 @@ ihren Aufgabenbereichen;
 
 d.
 
-die Eidgenössische Zollverwaltung, Oberzolldirektion, des EFD für die Einsätze von Grenzwacht- und Zollpersonal;
+die Eidgenössische Zollverwaltung, Oberzolldirektion, des EFD für die
+Einsätze von Grenzwacht- und Zollpersonal;
 
-e.
+e.15 …
 
-…15.
+13
+14
+15
 
 Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 15. Juli 2010
 (AS 2010 2945).
@@ -202,7 +198,7 @@ Aufgehoben durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 15. Juli 2010
 
 172.220.111.9
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2. Kapitel: Personalpolitik
 Art. 7
@@ -283,7 +279,8 @@ i.
 
 Angaben zu den Arbeitsverhältnissen, insbesondere Arbeitsvertrag, Stellenbeschreibung oder auf einer Personalbeurteilung beruhende Entscheide;
 
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
+Personal für die Friedensförderung, die Stärkung der Menschenrechte und
+die humanitäre Hilfe. V
 
 j.
 
@@ -335,9 +332,7 @@ Person während des Einsatzes nicht von Familienangehörigen begleitet wird. Dab
 berücksichtigt sie die Lebens- und Arbeitsbedingungen am Einsatzort sowie die
 Ausbildungsmöglichkeiten für die Kinder. Die Möglichkeit des Familiennachzuges
 wird im Arbeitsvertrag ausdrücklich erwähnt.
-2 Die zuständige Stelle kann die Anstellung auf Personen mit Schweizer Nationalität
 
-beschränken, soweit dies für die Erfüllung hoheitlicher Aufgaben notwendig ist.
 16
 17
 
@@ -349,7 +344,11 @@ MedicalService (AeD)
 
 172.220.111.9
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
+
+2 Die zuständige Stelle kann die Anstellung auf Personen mit Schweizer Nationalität
+
+beschränken, soweit dies für die Erfüllung hoheitlicher Aufgaben notwendig ist.
 
 4. Kapitel: Leistungen des Arbeitgebers
 1. Abschnitt: Lohn
@@ -395,25 +394,24 @@ Lohnerhöhungen
 oder bei der Übernahme einer höher bewerteten Funktion vornehmen.
 2 Die Lohnerhöhungen entsprechen höchstens der Lohnentwicklung der Beurtei-
 
-lungsstufe 3 nach Artikel 39 Absatz 3 BPV18. Bei Übernahme einer höher bewerteten Funktion kann die zuständige Stelle von dieser Regelung abweichen, wenn der
-Lohn im Verhältnis zum Funktionswert zu tief liegt.19
-3 Angestellte des Bundes nach Artikel 12 Absatz 2 erhalten eine Lohnerhöhung nach
-
-Absatz 2 nur dann, wenn sich der Einsatz über den Jahreswechsel erstreckt. Die
+lungsstufe 3 nach Artikel 39 Absatz 3 BPV18. Bei Übernahme einer höher bewerte-
 
 18
-19
 
 6
 
 SR 172.220.111.3
-Fassung gemäss Ziff. I 5 der V über Optimierungen im Lohnsystem des Bundespersonals
-vom 5. Nov. 2008, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
 
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
+Personal für die Friedensförderung, die Stärkung der Menschenrechte und
+die humanitäre Hilfe. V
 
 172.220.111.9
 
+ten Funktion kann die zuständige Stelle von dieser Regelung abweichen, wenn der
+Lohn im Verhältnis zum Funktionswert zu tief liegt.19
+3 Angestellte des Bundes nach Artikel 12 Absatz 2 erhalten eine Lohnerhöhung nach
+
+Absatz 2 nur dann, wenn sich der Einsatz über den Jahreswechsel erstreckt. Die
 Lohnerhöhung wird auf den 1. Januar wirksam. Vorbehalten bleibt die Zustimmung
 des Stammdepartements.
 
@@ -463,7 +461,18 @@ menten die Höhe der Gefahrenzulage fest. Diese beträgt monatlich höchstens
 3 Es erstattet dem EFD jährlich Bericht über die Höhe der pro Einsatzort gewährten
 
 Gefahrenzulagen.
+
+19
+
+Fassung gemäss Ziff. I 5 der V über Optimierungen im Lohnsystem des Bundespersonals
+vom 5. Nov. 2008, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
+
+7
+
+172.220.111.9
 Art. 20
+
+Bundesrat und Bundesverwaltung
 
 Zulagen Dritter
 
@@ -471,15 +480,6 @@ Bezahlen ein Staat, eine internationale Organisation oder Dritte Zulagen, so mus
 dies der zuständigen Stelle unverzüglich gemeldet werden. Solche anderweitigen
 Zulagen werden an die Zulagen nach dieser Verordnung und nach den Artikeln 44
 und 51 BPV20 angerechnet.
-20
-
-SR 172.220.111.3
-
-7
-
-172.220.111.9
-
-Bundespersonal
 
 3. Abschnitt: Sozialleistungen
 Art. 2121
@@ -519,7 +519,25 @@ Arbeitszeit
 
 Arbeitszeit und Dienstplan richten sich nach den Bedürfnissen des Einsatzes. Der
 Dienstplan wird am Einsatzort durch die für den Einsatz zuständige Stelle festgelegt.
+20
+21
+22
+23
+
+8
+
+SR 172.220.141.1
+Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
+infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+Noch nicht veröffentlicht.
+SR 833.1
+
+Personal für die Friedensförderung, die Stärkung der Menschenrechte und
+die humanitäre Hilfe. V
+
 Art. 24
+
+172.220.111.9
 
 Ferien
 
@@ -527,22 +545,6 @@ Ferien
 
 stände gebieten, kann die zuständige Stelle ausnahmsweise ab dem vollendeten
 50. Altersjahr eine zusätzliche Ferienwoche gewähren.
-
-21
-22
-23
-
-8
-
-Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
-infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
-Noch nicht veröffentlicht.
-SR 833.1
-
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
-
-172.220.111.9
-
 2 Mit diesem Anspruch sind die Feiertage am Einsatzort abgegolten. Die offiziellen
 Schweizer Feiertage, die auf einen Werktag fallen, können durch Freizeit kompensiert werden, sofern die dienstlichen Bedürfnisse es erlauben.
 3 Gewähren ein anderer Staat, eine internationale Organisation oder Dritte weniger
@@ -590,6 +592,11 @@ a.
 
 je zwei Arbeitstage für das Ein- und Auspacken vor Beginn und am Ende
 des Einsatzes;
+9
+
+172.220.111.9
+
+Bundesrat und Bundesverwaltung
 
 b.
 
@@ -598,12 +605,6 @@ zwei Arbeitstage für die eigene Hochzeit, einschliesslich ziviler Trauung;
 c.
 
 zwei Arbeitstage bei Geburt eines eigenen Kindes (Vater);
-
-9
-
-172.220.111.9
-
-Bundespersonal
 
 d.
 
@@ -661,11 +662,6 @@ Reisekosten
 
 weg. Diese werden nach den Artikeln 45, 46, und 47 Absatz 1 und 2 der Verordnung
 des EFD vom 6. Dezember 200124 zur Bundespersonalverordnung (VBPV) berechnet.25
-2 Übersteigen
-
-die tatsächlichen Kosten der bewilligten Reise mit dem privaten
-Motorfahrzeug, einschliesslich Übernachtungen und Mahlzeiten, die Kosten einer
-
 24
 25
 
@@ -674,12 +670,18 @@ Motorfahrzeug, einschliesslich Übernachtungen und Mahlzeiten, die Kosten einer
 SR 172.220.111.31
 Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1631).
 
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
+Personal für die Friedensförderung, die Stärkung der Menschenrechte und
+die humanitäre Hilfe. V
 
 172.220.111.9
 
+2 Übersteigen
+
+die tatsächlichen Kosten der bewilligten Reise mit dem privaten
+Motorfahrzeug, einschliesslich Übernachtungen und Mahlzeiten, die Kosten einer
 direkten Flugreise, so wird höchstens der Betrag für das Flugbillett nach Absatz 1
 ausgerichtet.
+
 3 Die zuständige Stelle übernimmt keine Reisekosten, wenn eine kostenlose Trans-
 
 portmöglichkeit zur Verfügung steht.
@@ -730,7 +732,6 @@ Ausbildungskosten der Kinder
 Kinder bis zum Höchstbetrag von 24 000 Franken pro Jahr und Kind, sofern der
 Familiennachzug an den Einsatzort ausdrücklich im Arbeitsvertrag erwähnt ist und
 eine Familienzulage nach Artikel 51 BPV26 ausgerichtet wird.27
-
 26
 27
 
@@ -741,7 +742,7 @@ Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2
 
 172.220.111.9
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2 Die Artikel 128 und 129 der Verordnung des EDA vom 20. September 200228 zur
 
@@ -763,9 +764,7 @@ Andere Entschädigungen
 schulden beschädigt, gestohlen oder geht es verloren, so kann die zuständige Stelle
 eine Entschädigung bis zu 5000 Franken ausrichten, sofern nicht die Militärversicherung, eine private Versicherung oder eine haftpflichtige Drittperson für den Schaden
 aufkommt.
-2 Gelangen private Motorfahrzeuge zum Einsatz, so gelten die Richtlinien des EFD
-
-vom 12. März 2001 für die dienstliche Benützung privater Fahrzeuge.
+2 …29
 3 Die
 
 zuständige Stelle kann Selbstständigerwerbenden während des Einsatzes
@@ -787,20 +786,24 @@ Verantwortlichkeit
 
 Die Haftung für Schäden und die strafrechtliche Verantwortlichkeit richten sich für
 Personen in militärischen Einsätzen nach dem Militärgesetz vom 3. Februar 1995
-und dem Militärstrafgesetz vom 13. Juni 192729, in den andern Einsätzen nach dem
-Verantwortlichkeitsgesetz vom 14. März 195830.
+und dem Militärstrafgesetz vom 13. Juni 192730, in den andern Einsätzen nach dem
+Verantwortlichkeitsgesetz vom 14. März 195831.
 
 28
 29
 30
+31
 
 12
 
 SR 172.220.111.343.3
+Aufgehoben durch Ziff. III 2 der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017
+(AS 2016 4507).
 SR 321.0
 SR 170.32
 
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
+Personal für die Friedensförderung, die Stärkung der Menschenrechte und
+die humanitäre Hilfe. V
 
 Art. 38
 
@@ -842,13 +845,13 @@ Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. April 199631 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird aufgehoben.
+Die Verordnung vom 24. April 199632 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird aufgehoben.
 Art. 42
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…32
+…33
 Art. 43
 
 Übergangsbestimmungen
@@ -860,9 +863,8 @@ altem Recht weiter.
 
 worden ist, unterstehen ab dem 1. Juli 2006 dem neuen Recht. Die nach dem neuen
 Recht zuständige Stelle unterbreitet diesen Personen rechtzeitig einen schriftlichen
-
-31
 32
+33
 
 [AS 1996 1343, 1999 2449, 2001 121]
 Die Änderungen können unter AS 2005 5607 konsultiert werden.
@@ -871,7 +873,7 @@ Die Änderungen können unter AS 2005 5607 konsultiert werden.
 
 172.220.111.9
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Arbeitsvertrag nach Artikel 12 und setzt für die Unterzeichnung vor dem 1. Juli
 2006 eine Frist von mindestens zwei Wochen.
@@ -888,9 +890,11 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 14
 
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
+Personal für die Friedensförderung, die Stärkung der Menschenrechte und
+die humanitäre Hilfe. V
 
 172.220.111.9
+
 Anhang 1
 (Art. 30 Abs. 3)
 
@@ -1030,7 +1034,7 @@ oder –
 
 172.220.111.9
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Anhang 2
 (Art. 14 Abs. 2)
@@ -1063,7 +1067,8 @@ Darunter fallen z.B. Wahlbeobachter/-beobachterin, Polizeiberater/-beraterin, Zo
 
 16
 
-Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
+Personal für die Friedensförderung, die Stärkung der Menschenrechte und
+die humanitäre Hilfe. V
 
 172.220.111.9
 
@@ -1073,10 +1078,8 @@ Angestellte mit entsprechender, höherer Ausbildung und Erfahrung und einsatzspe
 eines nationalen oder internationalen Teams eingesetzt werden und auf ihrem Spezialgebiet anspruchsvolle technische, wissenschaftliche, administrative oder militärische Aufgaben erfüllen. Diese können Beobachtung, Beratung, Analyse, Planung
 und Strategie, Verhandlungen mit nationalen und internationalen Behörden und
 Organisationen etc. beinhalten.
-Darunter fallen z.B. Langzeit-Wahlbeobachter/-beobachterin, Menschenrechtsbeobachter/-beobachterin, Rechtsberater/-beraterin, Koordinator/Koordinatorin Humanitäre Hilfe, Stv. Koordinator/Koordinatorin Humanitäre Hilfe, Ingenieur/Ingenieurin,
-Projektleiter/Projektleiterin, Polizeiberater/-beraterin, Polizeitrainer/-trainerin, Polizeireformer/-reformerin, Zollexperte/-expertin, Logistiker/in, Verbindungsoffizier/
--offizierin, Nachrichtenoffizier/-offizierin, Presseoffizier/-offizierin, Korea-Delegierter/-Delegierte, Militärbeobachter/-beobachterin, Militärarzt/-ärztin, Chemiker/
-Chemikerin.
+Darunter fallen z.B. Langzeit-Wahlbeobachter/-beobachterin, Menschenrechtsbeobachter/-beobachterin, Rechtsberater/-beraterin, Koordinator/Koordinatorin Humanitäre Hilfe, Stv. Koordinator/Koordinatorin Humanitäre Hilfe, Ingenieur/Ingenieurin, Projektleiter/Projektleiterin, Polizeiberater/-beraterin, Polizeitrainer/-trainerin,
+Polizeireformer/-reformerin, Zollexperte/-expertin, Logistiker/in, Verbindungsoffizier/ -offizierin, Nachrichtenoffizier/-offizierin, Presseoffizier/-offizierin, KoreaDelegierter/-Delegierte, Militärbeobachter/-beobachterin, Militärarzt/-ärztin, Chemiker/ Chemikerin.
 Funktionsband 6
 Referenz-Lohnklassen 26–29
 Angestellte mit entsprechender, höherer Ausbildung und Erfahrung, einsatzspezifischer Ausbildung und ausgewiesener Fach- und Führungskompetenz, denen sehr
@@ -1093,11 +1096,10 @@ grossen und gewichtigen Bereich innerhalb einer internationalen Organisation ode
 Mission übertragen wird, oder die als hochqualifizierte, international anerkannte
 Spezialisten/Spezialistinnen eingesetzt werden.
 Darunter fallen z. B. Sonderbeauftragter/Sonderbeauftragte des UN Generalsekretärs, Wissenschaftler/Wissenschaftlerin, Polizeiexperte/-expertin, Polizeiführer/führerin, Zollexperte/-expertin.
-
 17
 
 172.220.111.9
 
 18
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
