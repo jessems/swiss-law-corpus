@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (con all.)"
 lang: "it"
-version: "2016-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20160127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20160127-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 10 giugno 19862
 Strumenti di ratificazione depositati dalla Svizzera il 22 settembre 1987
 Entrata in vigore per la Svizzera il 1° gennaio 1988
 
-(Stato 27 gennaio 2016)
+(Stato 1° gennaio 2017)
 
 Preambolo
 Le Parti contraenti della presente Convenzione, elaborata sotto gli auspici
@@ -43,9 +43,7 @@ commerciali internazionali;
 considerando che il sistema armonizzato è destinato ad essere utilizzato per la tarificazione e le statistiche relative ai diversi modi di trasporto delle merci;
 considerando che il sistema armonizzato è destinato a essere incorporato, nella misura
 possibile, nei sistemi commerciali di designazione e di codificazione delle merci;
-considerando che il sistema armonizzato è destinato a favorire nei limiti del possibile
-la più stretta correlazione tra le statistiche del commercio d’importazione e
-d’esportazione, da un lato, e le statistiche di produzione, dall’altro;
+
 RU 1987 2686; FF 1985 III 327
 Dal testo originale francese.
 RU 1987 2685
@@ -62,6 +60,9 @@ RU 1960 307. La Svizzera ha denunciato questa Conv. con effetto dal 31 dic. 1988
 
 Tariffe doganali
 
+considerando che il sistema armonizzato è destinato a favorire nei limiti del possibile
+la più stretta correlazione tra le statistiche del commercio d’importazione e
+d’esportazione, da un lato, e le statistiche di produzione, dall’altro;
 considerando che si deve mantenere una stretta correlazione tra il sistema armonizzato
 e la classificazione tipo per il commercio internazionale (CTC1) delle Nazioni Unite;
 considerando che è opportuno rispondere alle esigenze suddette mediante una nomenclatura tariffaria e statistica combinata che possa essere utilizzata dai vari operatori del commercio internazionale;
@@ -112,7 +113,14 @@ e)
 per convenzione che istituisce il consiglio: la convenzione che istituisce un
 consiglio di cooperazione doganale, fatta a Bruxelles il 15 dicembre 19504;
 
+RS 0.631.121.2
+
+Sistema armonizzato di designazione e di codificazione delle merci
+Conv. internazionale
+
 f)
+
+0.632.11
 
 per Consiglio: il consiglio di cooperazione doganale citato al paragrafo e) che
 precede;
@@ -121,17 +129,12 @@ g)
 
 per segretario generale: il segretario generale del consiglio;
 
-RS 0.631.121.2
-
-Sistema armonizzato di designazione e di codificazione delle merci
-Conv. internazionale
-
 h)
-Art. 2
-
-0.632.11
 
 per ratifica: la ratifica propriamente detta, l’accettazione o l’approvazione.
+
+Art. 2
+
 Allegato
 
 L’allegato alla presente convenzione fa parte integrante della medesima e ogni riferimento a tale convenzione si applica anche a questo allegato.
@@ -172,15 +175,16 @@ entrare in vigore il sistema armonizzato nella propria legislazione nazionale.
 creare, all’interno della loro nomenclatura tariffaria o quelle statistiche, suddivisioni
 per la classificazione delle merci a un livello che vada oltre a quello del sistema
 armonizzato, purché tali suddivisioni vengano aggiunte e codificate a un livello al di
-là di quello del codice numerico a sei cifre che figura nell’allegato alla presente
-convenzione.
 
 3
 
 0.632.11
-Art. 4
 
 Tariffe doganali
+
+là di quello del codice numerico a sei cifre che figura nell’allegato alla presente
+convenzione.
+Art. 4
 
 Applicazione parziale da parte dei Paesi in via di sviluppo
 
@@ -218,17 +222,17 @@ ne fanno domanda un’assistenza tecnica secondo le modalità convenute di comun
 accordo, in particolare per la formazione del personale, per la trasposizione delle loro
 nomenclature attuali nel sistema armonizzato e per consigli sulle misure da prendere
 per tenere aggiornati i loro sistemi che hanno formato oggetto di una trasposizione,
-tenuto conto degli emendamenti apportati al sistema armonizzato, come pure
-sull’applicazione della presente convenzione.
 
 4
 
 Sistema armonizzato di designazione e di codificazione delle merci
 Conv. internazionale
 
-Art. 6
-
 0.632.11
+
+tenuto conto degli emendamenti apportati al sistema armonizzato, come pure
+sull’applicazione della presente convenzione.
+Art. 6
 
 Comitato del sistema armonizzato
 
@@ -275,18 +279,18 @@ formula raccomandazioni al fine di garantire un’interpretazione e un’applica
 d)
 
 riunisce e diffonde qualsiasi informazione relativa all’applicazione del sistema armonizzato;
-
-e)
-
-fornisce, d’ufficio o su domanda, informazioni o consigli su tutte le questioni
-relative alla classificazione delle merci nel sistema armonizzato alle Parti
-contraenti, agli Stati membri del consiglio, nonché alle organizzazioni inter5
+5
 
 0.632.11
 
 Tariffe doganali
 
-governative e ad altre organizzazioni intergovernative e ad altre organizzazioni internazionali che il comitato può ritenere idonee;
+e)
+
+fornisce, d’ufficio o su domanda, informazioni o consigli su tutte le questioni
+relative alla classificazione delle merci nel sistema armonizzato alle Parti
+contraenti, agli Stati membri del consiglio, nonché alle organizzazioni intergovernative e ad altre organizzazioni intergovernative e ad altre organizzazioni internazionali che il comitato può ritenere idonee;
+
 f)
 
 presenta, a ogni sessione del consiglio, rapporti sulle sue attività, comprese le
@@ -331,8 +335,6 @@ Risoluzione delle controversie
 1. Ogni controversia tra le Parti contraenti per quanto riguarda l’interpretazione o
 l’applicazione della presente convenzione viene risolta per quanto possibile tramite
 negoziati diretti tra le parti in causa.
-2. Ogni controversia che non è risolta in questo modo viene sottoposta dalle parti in
-causa al comitato del sistema armonizzato che l’esamina e formula delle raccomandazioni ai fini di una composizione della medesima.
 
 6
 
@@ -341,6 +343,8 @@ Conv. internazionale
 
 0.632.11
 
+2. Ogni controversia che non è risolta in questo modo viene sottoposta dalle parti in
+causa al comitato del sistema armonizzato che l’esamina e formula delle raccomandazioni ai fini di una composizione della medesima.
 3. Se il comitato del sistema armonizzato non può risolvere la controversia, la sottopone al consiglio il quale formula delle raccomandazioni conformemente all’articolo
 III lettera e), della convenzione che istituisce il consiglio.
 4. Le parti in causa possono convenire in anticipo di accettare le raccomandazioni del
@@ -391,14 +395,12 @@ Art. 13
 
 Entrata in vigore
 
-1.5 La presente Convenzione entra in vigore il 1° gennaio successivo al termine di
+1. La presente Convenzione entra in vigore il 1° gennaio successivo al termine di
 3 mesi, al minimo, rispetto alla data in cui almeno diciassette Stati o Unioni doganali o
 economiche, di cui al precedente articolo 11, l’hanno firmata senza riserva di ratifica,
 o hanno depositato i loro strumenti di ratifica o di adesione, ma non prima del
-1° gennaio 1988.
-2. Per ogni Stato o unione doganale o economica che firmi la presente convenzione
-senza riserva di ratifica, che la ratifichi o che vi aderisca, dopo che sia stato raggiunto
-il numero minimo richiesto al paragrafo 1 del presente articolo, la presente convenzione entra in vigore il 1° gennaio successivo al termine di dodici mesi, come minimo,
+1° gennaio 1988.5
+
 5
 
 Nuovo testo giusta l’art. 1 del Prot. d’emendamento del 24 giu. 1986, entrato in vigore per
@@ -410,6 +412,9 @@ la Svizzera dal 1° gen. 1988 (RU 1987 2699).
 
 Tariffe doganali
 
+2. Per ogni Stato o unione doganale o economica che firmi la presente convenzione
+senza riserva di ratifica, che la ratifichi o che vi aderisca, dopo che sia stato raggiunto
+il numero minimo richiesto al paragrafo 1 del presente articolo, la presente convenzione entra in vigore il 1° gennaio successivo al termine di dodici mesi, come minimo,
 e di ventiquattro mesi, come massimo, rispetto alla data in cui, senza precisare una
 data più ravvicinata, tale Stato o unione doganale o economica ha firmato la convenzione senza riserva di ratifica o ha depositato il suo strumento di ratifica o di adesione.
 Tuttavia, la data d’entrata in vigore risultante dalle disposizioni del presente paragrafo
@@ -453,6 +458,11 @@ date qui di seguito indicate:
 
 8
 
+Sistema armonizzato di designazione e di codificazione delle merci
+Conv. internazionale
+
+0.632.11
+
 a)
 
 qualora l’emendamento raccomandato venga notificato anteriormente
@@ -461,11 +471,6 @@ al’1° aprile, il 1° gennaio del secondo anno successivo alla data di tale no
 b)
 
 qualora l’emendamento raccomandato venga notificato il 1° aprile o successivamente, il 1° gennaio del terzo anno successivo alla data di tale notifica.
-
-Sistema armonizzato di designazione e di codificazione delle merci
-Conv. internazionale
-
-0.632.11
 
 5. Alla data prevista al paragrafo 4 del presente articolo, le nomenclature statistiche
 di ogni Parte contraente, nonché la sua nomenclatura tariffaria o, nel caso previsto al
@@ -521,6 +526,11 @@ c)
 
 la data in cui la presente convenzione entra in vigore conformemente
 all’articolo 13;
+9
+
+0.632.11
+
+Tariffe doganali
 
 d)
 
@@ -534,11 +544,6 @@ f)
 
 gli emendamenti alla presente convenzione raccomandati conformemente
 all’articolo 16;
-9
-
-0.632.11
-
-Tariffe doganali
 
 g)
 
@@ -573,15 +578,47 @@ Conv. internazionale
 
 0.632.11
 
-Allegato7
+Allegato
+(art. 2)
 
-Nomenclatura del Sistema armonizzato
+Nomenclatura del Sistema armonizzato7
+Gli emendamenti dell’allegato sono stati notificati dal Segretario generale dell’Organizzazione mondiale delle dogane (OMD) a Bruxelles come segue:
+19 luglio 1989
+
+entrata in vigore 1.1.1992
+
+15 luglio 1993
+
+entrata in vigore 1.1.1996
+
+1° luglio 1999
+
+entrata in vigore 1.1.2002
+
+12 luglio 2004
+
+entrata in vigore 1.1.2007
+
+8 luglio 2009
+
+entrata in vigore 1.1.2012
+
+3 luglio 2014
+
+entrata in vigore 1.1.2017
+
+22 giugno 2015
+
+entrata in vigore 1.1.2018 (alle Parti contraenti è stato chiesto di
+dare seguito alle modifiche per l’1.1.2017)
 
 7
 
-Per il testo del presente all. vedi RS 632.10 all. (non pubblicato). Delle tirature
-a parte possono essere ottenute presso l’Amministrazione federale delle Dogane,
-3003 Berna.
+L’all. non è pubblicato nella RU (RU 2016 3861). Esso è ripreso nell’all. alla L sulla tariffa
+delle dogane del 9 ott. 1986 (RS 632.10), Tariffa generale, pubblicata in Internet
+all’indirizzo www.dogana.admin.ch, e parimenti nella tariffa doganale pubblicata in virtù
+dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane, consultabile in Internet
+all’indirizzo www.tares.ch.
 
 11
 
