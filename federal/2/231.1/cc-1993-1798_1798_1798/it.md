@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Legge federale del 9 ottobre 1992 sul diritto d'autore e sui diritti di protezione affini (Legge sul diritto d'autore, LDA)"
 short: "LDA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20110101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sul diritto d’autore e sui diritti di protezione affini
 231.1
 
 (Legge sul diritto d’autore, LDA)
-del 9 ottobre 1992 (Stato 1° gennaio 2011)
+del 9 ottobre 1992 (Stato 1° gennaio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 31bis capoverso 2, 64 e 64bis della Costituzione federale1;2
+visti gli articoli 95 e 122 della Costituzione federale1;2
 visto il messaggio del Consiglio federale del 19 giugno 19893,
 decreta:
 
@@ -69,11 +69,10 @@ grafica;
 
 RU 1993 1798
 1
-[CS 1 3]. A queste disposizioni corrispondono ora agli art. 95, 122 e 123 della Cost.
-federale del 18 apr. 1999 (RS 101).
+RS 101
 2
-Nuovo testo giusta il n. 9 dell'all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen.
-2001 (RU 2000 2355; FF 1999 2427
+Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425).
 3
 FF 1989 III 413
 
@@ -159,7 +158,7 @@ legge delle opere di cui nel capoverso 1.
 
 2
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 231.1
 
@@ -292,7 +291,7 @@ Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 200
 Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2497; FF 2006 3135).
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 231.1
 
@@ -397,11 +396,10 @@ Trasferimento dei diritti
 2 Salvo patto contrario, il trasferimento di uno dei diritti contenuti nel diritto d’au-
 
 tore non implica il trasferimento di altri diritti parziali.
-3 Il
+3 Il trasferimento della proprietà di un esemplare dell’opera, anche se si tratta del-
 
-trasferimento della proprietà di un esemplare dell’opera, anche se si tratta
-dell’originale, non implica il trasferimento di facoltà d’utilizzazione inerenti al
-diritto d’autore.
+l’originale, non implica il trasferimento di facoltà d’utilizzazione inerenti al diritto
+d’autore.
 Art. 17
 
 Diritti su programmi per computer
@@ -418,7 +416,7 @@ pubblicata con il consenso dell’autore.
 
 6
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 231.1
 
@@ -440,7 +438,8 @@ qualsiasi utilizzazione da parte di un docente e dei suoi allievi a fini didatti
 
 c.
 
-la riproduzione di esemplari di opere, per informazione interna o documentazione, in imprese, amministrazioni pubbliche, istituti, commissioni o enti analoghi.
+la riproduzione di esemplari di opere, per informazione interna o documentazione, in imprese, amministrazioni pubbliche, istituti, commissioni o enti
+analoghi.
 
 2 Chi ha diritto di utilizzare l’opera per uso privato può farne allestire le riproduzioni
 occorrenti anche da un terzo, fatto salvo il capoverso 3; ai sensi del presente capoverso, per terzi si intendono anche le biblioteche, le altre istituzioni pubbliche e le
@@ -476,10 +475,10 @@ Compenso per l’uso privato
 1 Fatto salvo il capoverso 3, l’utilizzazione dell’opera nella cerchia privata (art. 19
 
 cpv. 1 lett. a) non dà diritto a compenso.
-2 La persona che riproduce opere in qualsivoglia modo, per uso privato ai sensi
+2 La persona che riproduce opere in qualsivoglia modo, per uso privato ai sensi del-
 
-dell’articolo 19 capoverso 1 lettere b o c oppure per conto di terzi secondo l’articolo
-19 capoverso 2, è tenuta a versare un compenso all’autore.
+l’articolo 19 capoverso 1 lettere b o c oppure per conto di terzi secondo l’articolo 19
+capoverso 2, è tenuta a versare un compenso all’autore.
 
 7
 8
@@ -510,9 +509,12 @@ Art. 21
 
 Decodificazione di programmi per computer
 
-1 Chi è autorizzato ad utilizzare un programma per computer può procurarsi, me-
+1 Chi
 
-diante decodificazione del codice del programma o tramite terzi, le informazioni necessarie per l’interfaccia con programmi elaborati indipendentemente.
+è autorizzato ad utilizzare un programma per computer può procurarsi,
+mediante decodificazione del codice del programma o tramite terzi, le informazioni
+necessarie per l’interfaccia con programmi elaborati indipendentemente.
+
 2 Le informazioni per l’interfaccia, ottenute mediante decodificazione del codice di
 programma, possono essere utilizzate solamente per l’elaborazione, la manutenzione
 e l’utilizzazione di programmi interoperabili, a condizione che non si pregiudichi in
@@ -557,7 +559,8 @@ i diritti di riproduzione necessari per l’utilizzazione secondo le lettere a e
 
 2 Per opera d’archivio di un organismo di diffusione si intende un’opera su supporto
 
-audio o audiovisivo, prodotta dall’organismo di diffusione stesso, sotto la sua re10
+audio o audiovisivo, prodotta dall’organismo di diffusione stesso, sotto la sua
+10
 11
 
 8
@@ -566,15 +569,14 @@ Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 20
 FF 2006 3135).
 RS 784.40
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 231.1
 
-sponsabilità redazionale e con mezzi propri, o da terzi, su suo esclusivo mandato e a
-sue spese, la cui prima diffusione risale ad almeno dieci anni. Se un’opera d’archivio
-include altre opere o parti di opere, il capoverso 1 si applica altresì all’esercizio dei
-diritti su queste opere o parti di opere per quanto queste non determinino in modo
-rilevante il carattere specifico dell’opera d’archivio.
+responsabilità redazionale e con mezzi propri, o da terzi, su suo esclusivo mandato e
+a sue spese, la cui prima diffusione risale ad almeno dieci anni. Se un’opera
+d’archivio include altre opere o parti di opere, il capoverso 1 si applica altresì
+all’esercizio dei diritti su queste opere o parti di opere per quanto queste non determinino in modo rilevante il carattere specifico dell’opera d’archivio.
 3 Se in merito ai diritti secondo il capoverso 1 e alla loro rimunerazione è stato con-
 
 cluso un accordo contrattuale prima della prima diffusione o entro i dieci anni successivi, solo le disposizioni contrattuali sono applicabili. Il capoverso 1 non si applica ai diritti degli organismi di diffusione secondo l’articolo 37. Su domanda della
@@ -589,7 +591,8 @@ Utilizzazione di opere orfane
 citati soltanto tramite società di gestione autorizzate se:
 a.
 
-l’utilizzo concerne fondi di archivi accessibili al pubblico o di archivi di organismi di diffusione;
+l’utilizzo concerne fondi di archivi accessibili al pubblico o di archivi di
+organismi di diffusione;
 
 b.
 
@@ -597,7 +600,8 @@ i titolari dei diritti sono sconosciuti o introvabili; e
 
 c.
 
-i supporti audio o audiovisivi destinati all’utilizzo sono stati fabbricati o riprodotti in Svizzera almeno dieci anni prima.
+i supporti audio o audiovisivi destinati all’utilizzo sono stati fabbricati o
+riprodotti in Svizzera almeno dieci anni prima.
 
 2 Gli utenti sono tenuti ad annunciare alle società di gestione i supporti audio o
 
@@ -715,7 +719,7 @@ Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 20
 FF 2006 3135).
 RS 784.40
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 231.1
 
@@ -735,8 +739,7 @@ tali persone la fruizione sensoriale dell’opera nella forma già pubblicata si
 dei disabili e senza scopo di lucro.
 3 L’autore ha diritto a un compenso per la riproduzione e la messa in circolazione
 
-della sua opera in una forma accessibile ai disabili sempre che non si tratti solo
-dell’allestimento di singoli esemplari.
+della sua opera in una forma accessibile ai disabili sempre che non si tratti solo dell’allestimento di singoli esemplari.
 4 Il diritto al compenso può essere esercitato soltanto da una società di gestione
 
 autorizzata.
@@ -840,12 +843,12 @@ opere audiovisive è presa in considerazione soltanto la data di morte del regis
 
 12
 
-Rettificato dalla Commissione di redazione dell’AF [art. 33 LParl – RU 1974 1051].
-Rettificato dalla Commissione di redazione dell’AF [art. 33 LParl – RU 1974 1051].
-Rettificato dalla Commissione di redazione dell’AF [art. 33 LParl – RU 1974 1051].
-Rettificato dalla Commissione di redazione dell’AF [art. 33 LParl – RU 1974 1051].
+Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 Art. 31
 
@@ -911,8 +914,8 @@ e.27 far vedere o udire la sua prestazione, o la relativa fissazione, quando è 
 26
 27
 
-Rettificato dalla Commissione di redazione dell’AF [art. 33 LParl – RU 1974 1051].
-Rettificato dalla Commissione di redazione dell’AF [art. 33 LParl – RU 1974 1051].
+Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58, cpv. 1, LParl – RS 171.10).
 Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2497; FF 2006 3135).
 Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
@@ -999,7 +1002,7 @@ RS 210
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2421; FF 2006 3135).
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 231.1
 
@@ -1105,8 +1108,7 @@ Protezione dei provvedimenti tecnici
 ti protetti non devono essere elusi.
 2 Sono considerati provvedimenti tecnici efficaci ai sensi del capoverso 1 le tecnolo-
 
-gie e i dispositivi quali i controlli relativi all’accesso e alle copie, i sistemi di criptaggio, i sistemi di distorsione e altri sistemi di trasformazione destinati e atti a
-impedire o limitare impieghi non autorizzati di opere e di altri oggetti protetti.
+gie e i dispositivi quali i controlli relativi all’accesso e alle copie, i sistemi di criptaggio, i sistemi di distorsione e altri sistemi di trasformazione destinati e atti a impedire o limitare impieghi non autorizzati di opere e di altri oggetti protetti.
 3 È vietato produrre, importare, offrire al pubblico, alienare o mettere altrimenti in
 
 circolazione, dare in locazione, lasciare in uso, pubblicizzare o possedere a scopo di
@@ -1143,7 +1145,8 @@ Osservatorio dei provvedimenti tecnici
 a.
 
 osserva gli effetti dei provvedimenti tecnici (art. 39a cpv. 2) sulle restrizioni
-del diritto d’autore disciplinate negli articoli 19–28 e riferisce sulle sue osservazioni;
+del diritto d’autore disciplinate negli articoli 19–28 e riferisce sulle sue
+osservazioni;
 
 b.
 
@@ -1155,7 +1158,7 @@ FF 2006 3135).
 Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497;
 FF 2006 3135).
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 231.1
 
@@ -1225,12 +1228,12 @@ Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° lug. 2008
 Proprietà intellettuale
 
 Capitolo 2: Autorizzazione
-Art. 41
+Art. 4139
 
 Principio
 
 Chi gestisce diritti che sottostanno alla sorveglianza della Confederazione dev’essere
-titolare di un’autorizzazione dell’Istituto federale della proprietà intellettuale39.
+titolare di un’autorizzazione dell’Istituto federale della proprietà intellettuale (IPI).
 Art. 42
 
 Condizioni
@@ -1252,7 +1255,8 @@ sono accessibili a tutti i titolari di tali diritti;
 
 d.
 
-concedono agli autori e agli artisti interpreti un diritto di partecipazione appropriato alle decisioni della società;
+concedono agli autori e agli artisti interpreti un diritto di partecipazione
+appropriato alle decisioni della società;
 
 e.
 
@@ -1284,26 +1288,24 @@ Obbligo di gestione
 
 Nei confronti dei titolari dei diritti, le società di gestione sono obbligate ad esercitare
 i diritti attinenti al loro ambito d’attività.
-
-39
-
-18
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
-
-Diritto d’autore. LF
-
 Art. 45
-
-231.1
 
 Principi della gestione
 
 1 Le società di gestione esercitano la propria attività secondo i principi di un’ammi-
 
 nistrazione sana ed economica.
+39
+
+18
+
+Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425).
+
+L sul diritto d’autore
+
+231.1
+
 2 Sono obbligate ad adempiere le loro funzioni secondo regole fisse e nel rispetto
 
 della parità di trattamento.
@@ -1359,13 +1361,6 @@ di ogni opera e di ogni prestazione. Devono intraprendere tutto quanto si può r
 
 cedere a valutazioni per determinare il reddito effettivo; le valutazioni devono essere
 fondate su criteri controllabili e adeguati.
-
-19
-
-231.1
-
-Proprietà intellettuale
-
 3 Il prodotto della gestione dev’essere ripartito tra l’avente diritto originario e gli
 
 altri aventi diritto in modo tale che un’equa parte spetti di norma all’autore e
@@ -1373,7 +1368,12 @@ all’artista interprete. È consentita un’altra ripartizione se le spese foss
 4 Il regolamento di ripartizione non infirma gli accordi contrattuali tra il titolare ori-
 
 ginario dei diritti e terzi.
+19
+
+231.1
 Art. 50
+
+Proprietà intellettuale
 
 Obbligo d’informare e di rendere conto
 
@@ -1394,10 +1394,8 @@ Art. 52
 
 Autorità di sorveglianza
 
-1 L’Istituto federale della proprietà intellettuale (autorità di sorveglianza) esercita la
-
-sorveglianza sulle società di gestione.
-2 …40
+1 L’IPI40 (autorità di sorveglianza) esercita la sorveglianza sulle società di gestione.
+2 …41
 
 Art. 53
 
@@ -1410,19 +1408,7 @@ ché adempiano i loro obblighi. Esamina e approva il loro rapporto d’attività
 3 Per esercitare le sue funzioni, può far capo a persone estranee all’amministrazione
 
 federale; esse sono tenute al segreto.
-
-40
-
-20
-
-Abrogato dal n. I della LF del 5 ott. 2007, con effetto dal 1° lug. 2008 (RU 2008 2421;
-FF 2006 3135).
-
-Diritto d’autore. LF
-
 Art. 54
-
-231.1
 
 Misure in caso di violazione degli obblighi
 
@@ -1433,6 +1419,21 @@ rispettato, prende i provvedimenti necessari.
 2 Se una società di gestione non si conforma alle decisioni, l’autorità di sorveglianza
 
 può, dopo diffida, limitare o revocare l’autorizzazione.
+
+40
+41
+
+20
+
+Nuova espr. giusta il n. 3 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425). Di detta mod. é tenuto conto in tutto il presente testo.
+Abrogato dal n. I della LF del 5 ott. 2007, con effetto dal 1° lug. 2008 (RU 2008 2421;
+FF 2006 3135).
+
+L sul diritto d’autore
+
+231.1
+
 3 L’autorità di sorveglianza può pubblicare, a spese della società di gestione, le
 
 decisioni cresciute in giudicato.
@@ -1450,7 +1451,7 @@ società di gestione (art. 46).
 2 Il Consiglio federale ne nomina i membri. Disciplina l’organizzazione e la proce-
 
 dura della Commissione arbitrale nell’ambito della legge federale del 20 dicembre
-196841 sulla procedura amministrativa.
+196842 sulla procedura amministrativa.
 3 La Commissione arbitrale decide senza ricevere istruzioni; le persone responsabili
 
 del segretariato della Commissione sono subordinate in quest’attività al presidente
@@ -1480,16 +1481,6 @@ gestione, l’altro tra i membri proposti dalle associazioni di utenti.
 
 tuisce di per sé motivo di ricusa dei membri designati per la loro competenza in
 materia.
-41
-
-RS 172.021
-
-21
-
-231.1
-
-Proprietà intellettuale
-
 Art. 58
 
 Sorveglianza amministrativa
@@ -1498,6 +1489,16 @@ Sorveglianza amministrativa
 
 strativa della Commissione arbitrale.
 2 La Commissione arbitrale fa rapporto ogni anno al Dipartimento sulla sua attività.
+
+42
+
+RS 172.021
+
+21
+
+231.1
+
+Proprietà intellettuale
 
 Art. 59
 
@@ -1547,20 +1548,16 @@ Azione d’accertamento
 Chi prova d’avere un interesse legittimo può promuovere un’azione intesa a fare
 accertare l’esistenza o l’assenza di un diritto o di un rapporto giuridico disciplinato
 dalla presente legge.
-
-22
-
-Diritto d’autore. LF
-
 Art. 62
-
-231.1
 
 Azione d’esecuzione di una prestazione
 
 1 Chi è leso o rischia di essere leso nel suo diritto d’autore o nel suo diritto affine di
 
 protezione può chiedere al giudice:
+
+22
+
 a.
 
 di proibire una lesione imminente;
@@ -1569,18 +1566,23 @@ b.
 
 di far cessare una lesione attuale;
 
-c.42 di obbligare il convenuto a indicare la provenienza e la quantità degli oggetti
-in suo possesso illecitamente fabbricati o immessi sul mercato, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
+L sul diritto d’autore
+
+231.1
+
+c.43 di obbligare il convenuto a indicare la provenienza e la quantità degli oggetti
+in suo possesso illecitamente fabbricati o immessi sul mercato, nonché i
+destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
 1bis Vi è rischio di lesione dei diritti d’autore o dei diritti di protezione affini in
-particolare nel caso degli atti di cui agli articoli 39a capoversi 1 e 3 e 39c capoversi 1 e 3.43
-2 Sono salve le azioni secondo il Codice delle obbligazioni44 volte al risarcimento,
+particolare nel caso degli atti di cui agli articoli 39a capoversi 1 e 3 e 39c capoversi 1 e 3.44
+2 Sono salve le azioni secondo il Codice delle obbligazioni45 volte al risarcimento,
 
 alla riparazione morale, nonché alla consegna dell’utile giusta le disposizioni della
 gestione d’affari senza mandato.
 3 Chi dispone di una licenza esclusiva è legittimato in proprio all’azione, sempre che
 
 il contratto di licenza non lo escluda espressamente. Tutti i titolari di una licenza
-possono intervenire nell’azione per far valere il proprio danno.45
+possono intervenire nell’azione per far valere il proprio danno.46
 Art. 63
 
 Confisca
@@ -1588,45 +1590,28 @@ Confisca
 1 Il giudice può ordinare la confisca e la realizzazione o la distruzione degli oggetti
 
 fabbricati illecitamente o delle installazioni, degli apparecchi e degli altri mezzi che
-servono prevalentemente alla loro fabbricazione.46
+servono prevalentemente alla loro fabbricazione.47
 2 Fanno eccezione le opere architettoniche già realizzate.
 
-Art. 6447
-Art. 6548
+Art. 6448
+Art. 6549
 
 Provvedimenti cautelari
 
 Chi chiede al giudice di ordinare provvedimenti cautelari può in particolare esigere
 che il giudice prenda provvedimenti per:
-a.
-42
+
 43
 44
 45
 46
 47
 48
+49
+
+a.
 
 assicurare le prove;
-Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497;
-FF 2006 3135).
-RS 220
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-Abrogato dal n. II 9 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. II 9 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
-23
-
-231.1
-
-Proprietà intellettuale
 
 b.
 
@@ -1640,16 +1625,36 @@ d.
 
 attuare a titolo provvisorio le pretese di omissione o di cessazione della turbativa.
 
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497;
+FF 2006 3135).
+RS 220
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+Abrogato dal n. II 9 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. II 9 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+23
+
+231.1
+
+Proprietà intellettuale
+
 Art. 66
 
 Pubblicazione della sentenza
 
 Su richiesta della parte vincente, il giudice può ordinare la pubblicazione della sentenza a spese della parte soccombente. Esso fissa modo ed estensione della pubblicazione.
-Art. 66a49
+Art. 66a50
 
 Trasmissione delle sentenze
 
-Le autorità giudiziarie trasmettono all’Istituto, gratuitamente e in copia integrale, le
+Le autorità giudiziarie trasmettono all’IPI, gratuitamente e in copia integrale, le
 sentenze passate in giudicato.
 
 Capitolo 2: Disposizioni penali
@@ -1659,7 +1664,7 @@ Violazione del diritto d’autore
 
 1 A querela della parte lesa, è punito con una pena detentiva fino a un anno o con
 
-una pena pecuniaria chiunque intenzionalmente e illecitamente:50
+una pena pecuniaria chiunque intenzionalmente e illecitamente:51
 a.
 
 utilizza un’opera sotto una designazione falsa o diversa da quella decisa
@@ -1690,32 +1695,35 @@ g.
 
 recita, rappresenta o esegue un’opera direttamente o mediante un procedimento qualsiasi oppure la fa vedere o udire altrove;
 
-gbis.51 mette a disposizione un’opera mediante un procedimento qualsiasi in modo
+gbis.52 mette a disposizione un’opera mediante un procedimento qualsiasi in modo
 tale che chiunque possa accedervi dal luogo e nel momento di sua scelta;
+h.
 
-49
+diffonde un’opera per radio, televisione o procedimenti analoghi, anche mediante circuiti, o la ritrasmette con impianti tecnici il cui titolare non è l’organismo di diffusione d’origine;
+
+i.53 fa vedere o udire un’opera messa a disposizione, diffusa o ritrasmessa;
+
 50
 51
+52
+53
 
 24
 
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2497; FF 2006 3135).
 Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497;
 FF 2006 3135).
+Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2497; FF 2006 3135).
 
-Diritto d’autore. LF
-
-h.
+L sul diritto d’autore
 
 231.1
 
-diffonde un’opera per radio, televisione o procedimenti analoghi, anche mediante circuiti, o la ritrasmette con impianti tecnici il cui titolare non è l’organismo di diffusione d’origine;
-
-i.52 fa vedere o udire un’opera messa a disposizione, diffusa o ritrasmessa;
-k.53 si rifiuta d’indicare all’autorità competente la provenienza e la quantità degli
+k.54 si rifiuta d’indicare all’autorità competente la provenienza e la quantità degli
 oggetti in suo possesso illecitamente fabbricati o immessi sul mercato, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali;
 l.
 
@@ -1724,7 +1732,7 @@ dà in locazione un programma per computer.
 2 Se l’autore dell’infrazione ha agito per mestiere, si procede d’ufficio. La pena è
 
 una pena detentiva fino a cinque anni o una pena pecuniaria. Con la pena detentiva è
-cumulata una pena pecuniaria.54
+cumulata una pena pecuniaria.55
 Art. 68
 
 Omissione dell’indicazione della fonte
@@ -1737,7 +1745,7 @@ Lesione di diritti di protezione affini
 
 1 A querela della parte lesa, è punito con una pena detentiva fino a un anno o con
 
-una pena pecuniaria chiunque intenzionalmente e illecitamente:55
+una pena pecuniaria chiunque intenzionalmente e illecitamente:56
 a.
 
 diffonde la prestazione di un artista interprete (prestazione) per radio, televisione o procedimenti analoghi, anche mediante circuiti;
@@ -1755,17 +1763,17 @@ d.
 
 ritrasmette la prestazione con impianti tecnici il cui titolare non è l’organismo di diffusione d’origine;
 
-e.56 fa vedere o udire una prestazione messa a disposizione, diffusa o ritrasmessa;
+e.57 fa vedere o udire una prestazione messa a disposizione, diffusa o ritrasmessa;
+ebis.58 utilizza una prestazione sotto falso nome o sotto un nome diverso dal nome
+d’arte scelto dall’artista interprete;
 
-52
-53
 54
 55
 56
+57
+58
 
-Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2497; FF 2006 3135).
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2497; FF 2006 3135).
@@ -1773,6 +1781,8 @@ Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 200
 (RU 2008 2497; FF 2006 3135).
 Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2497; FF 2006 3135).
+Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497;
+FF 2006 3135).
 
 25
 
@@ -1780,9 +1790,7 @@ Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 200
 
 Proprietà intellettuale
 
-ebis.57 utilizza una prestazione sotto falso nome o sotto un nome diverso dal nome
-d’arte scelto dall’artista interprete;
-eter.58 mette a disposizione mediante un procedimento qualsiasi una prestazione,
+eter.59 mette a disposizione mediante un procedimento qualsiasi una prestazione,
 un supporto audio o audiovisivo o un’emissione in modo tale che chiunque
 possa accedervi dal luogo e nel momento di sua scelta;
 f.
@@ -1796,22 +1804,23 @@ ritrasmette un’emissione;
 
 h.
 
-registra un’emissione su supporti audio o audiovisivi o su un supporto di dati;
+registra un’emissione su supporti audio o audiovisivi o su un supporto di
+dati;
 
 i.
 
 riproduce un’emissione registrata su un supporto audio o audiovisivo o su un
 supporto di dati o mette altrimenti in circolazione tali esemplari riprodotti;
 
-k.59 rifiuta d’indicare all’autorità competente la provenienza e la quantità dei
+k.60 rifiuta d’indicare all’autorità competente la provenienza e la quantità dei
 supporti in suo possesso sui quali è registrata una prestazione protetta ai sensi degli articoli 33, 36 o 37, illecitamente fabbricati o immessi sul mercato,
 nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti
 commerciali.
 2 Se l’autore dell’infrazione ha agito per mestiere, si procede d’ufficio. La pena è
 
 una pena detentiva fino a cinque anni o una pena pecuniaria. Con la pena detentiva è
-cumulata una pena pecuniaria.60
-Art. 69a61
+cumulata una pena pecuniaria.61
+Art. 69a62
 
 Violazione della protezione dei provvedimenti tecnici
 e delle informazioni sulla gestione dei diritti
@@ -1820,11 +1829,10 @@ e delle informazioni sulla gestione dei diritti
 
 citamente:
 
-57
-58
 59
 60
 61
+62
 
 26
 
@@ -1840,28 +1848,23 @@ produce, importa, offre al pubblico, aliena o mette altrimenti in circolazione,
 dà in locazione, lascia in uso, pubblicizza o possiede a scopo di lucro dispositivi, prodotti o componenti o fornisce servizi che:
 1. sono oggetto di un’azione promozionale, pubblicitaria o commerciale
 volta a eludere i provvedimenti tecnici efficaci,
+2. a prescindere dall’elusione dei provvedimenti tecnici efficaci, hanno
+solo una finalità o utilità commerciale limitata, o
+3. sono progettati, prodotti, adattati o forniti principalmente allo scopo di
+consentire o facilitare l’elusione dei provvedimenti tecnici efficaci;
 
 Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497;
 FF 2006 3135).
-Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497;
-FF 2006 3135).
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2497; FF 2006 3135).
 Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497;
 FF 2006 3135).
 
-Diritto d’autore. LF
-
-2.
-3.
+L sul diritto d’autore
 
 231.1
-
-a prescindere dall’elusione dei provvedimenti tecnici efficaci, hanno solo una finalità o utilità commerciale limitata, o
-sono progettati, prodotti, adattati o forniti principalmente allo scopo di
-consentire o facilitare l’elusione dei provvedimenti tecnici efficaci;
 
 c.
 
@@ -1882,7 +1885,7 @@ una pena detentiva fino a un anno o una pena pecuniaria.
 una persona che sa o che, secondo le circostanze, è tenuta a sapere che in tal modo
 commette, rende possibile, facilita o dissimula la violazione di un diritto d’autore o
 di un diritto di protezione affine.
-Art. 7062
+Art. 7063
 
 Esercizio illecito di diritti
 
@@ -1893,43 +1896,41 @@ Art. 71
 
 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 197463 sul diritto penale amministrativo si applicano alle infrazioni commesse nell’azienda, da mandatari e simili.
-
-Art. 7264
+Gli articoli 6 e 7 della legge federale del 22 marzo 197464 sul diritto penale amministrativo si applicano alle infrazioni commesse nell’azienda, da mandatari e simili.
+Art. 7265
 
 Confisca nel procedimento penale
 
 Le opere architettoniche realizzate non possono essere confiscate giusta l’articolo 69
-del Codice penale65.
-
-62
-63
-64
-65
-
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-RS 313.0
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
-RS 311.0
-
-27
-
-231.1
+del Codice penale66.
 Art. 73
-
-Proprietà intellettuale
 
 Perseguimento penale
 
 1 Il perseguimento penale spetta ai Cantoni.
-2 Le infrazioni ai sensi dell’articolo 70 sono perseguite e giudicate dall’Istituto fede-
+2 Le infrazioni ai sensi dell’articolo 70 sono perseguite e giudicate dall’IPI conformemente alla legge federale del 22 marzo 197467 sul diritto penale amministrativo.
 
-rale della proprietà intellettuale conformemente alla legge federale del 22 marzo
-197466 sul diritto penale amministrativo.
+63
+64
+65
+66
+67
 
-Capitolo 3:67 Ricorso al Tribunale amministrativo federale
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+RS 313.0
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2551; FF 2006 1).
+RS 311.0
+RS 313.0
+
+27
+
+231.1
+
+Proprietà intellettuale
+
+Capitolo 3:68 Ricorso al Tribunale amministrativo federale
 Art. 74
 1 Contro le decisioni dell’autorità di sorveglianza e della Commissione arbitrale è
 
@@ -1940,17 +1941,17 @@ soltanto se il giudice dell’istruzione del Tribunale amministrativo federale l
 d’ufficio o ad istanza di parte.
 
 Capitolo 4: Intervento dell’Amministrazione delle dogane
-Art. 7568
+Art. 7569
 
 Denuncia di merci sospette
 
 1 L’Amministrazione
 
-delle dogane è autorizzata ad avvisare i titolari dei diritti
-d’autore o dei diritti di protezione affini, nonché le società di gestione autorizzate,
-qualora si sospetti l’imminente importazione, esportazione o transito di merci la cui
-immissione sul mercato viola la legislazione in vigore in Svizzera in materia di
-diritto d’autore o di diritti di protezione affini.
+delle dogane è autorizzata ad avvisare i titolari di diritti
+d’autore o di diritti di protezione affini, nonché le società di gestione autorizzate,
+qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci la cui
+messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto
+d’autore o diritti di protezione affini.70
 
 2 In tali casi, l’Amministrazione delle dogane è autorizzata a trattenere le merci per
 
@@ -1960,56 +1961,61 @@ Art. 76
 
 Domanda d’intervento
 
-1 Il titolare di diritti d’autore o di diritti di protezione affini, il titolare di una relativa
+1 Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio
 
-licenza legittimato all’azione o una società di gestione autorizzata che abbiano indizi
-concreti per ritenere imminente l’importazione, l’esportazione o il transito di merci
-la cui immissione sul mercato viola la legislazione in vigore in Svizzera in materia di
-diritto d’autore o di diritti di protezione affini possono chiedere per scritto
-all’Amministrazione delle dogane di rifiutare lo svincolo delle merci.69
-66
-67
+doganale svizzero o l’asportazione dal territorio doganale svizzero di merci la cui
+messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto
+d’autore o diritti di protezione affini, il titolare di diritti d’autore o di diritti di protezione affini, il titolare di una licenza legittimato ad agire o una società di gestione
+autorizzata può chiedere per scritto all’Amministrazione delle dogane di negare lo
+svincolo di tali merci.71
+2 Il richiedente fornisce all’Amministrazione delle dogane le indicazioni necessarie
+
+per decidere in merito alla richiesta. Le rimette in particolare una descrizione precisa
+delle merci.72
 68
 69
+70
+71
+72
 
 28
 
-RS 313.0
 Nuovo testo giusta il n. 19 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2551; FF 2006 1).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425).
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
 231.1
 
-2 Il richiedente fornisce all’Amministrazione delle dogane le indicazioni necessarie
-
-per decidere in merito alla richiesta. Egli le rimette in particolare una descrizione
-precisa dei prodotti.
 3 L’Amministrazione
 
 delle dogane decide definitivamente sulla domanda. Può
-riscuotere un emolumento per coprire le spese amministrative.70
-Art. 7771
+riscuotere un emolumento per coprire le spese amministrative.73
+Art. 7774
 
 Ritenzione della merce
 
-1 Se, in seguito a una domanda secondo l’articolo 76 capoverso 1, ha motivi fondati
+1 Se, in seguito a una domanda d’intervento ai sensi dell’articolo 76 capoverso 1, ha
 
-di sospettare che una determinata merce destinata all’importazione, all’esportazione
-o al transito viola la legislazione in vigore in Svizzera in materia di diritto d’autore o
-di diritti di protezione affini, l’Amministrazione delle dogane lo comunica al richiedente nonché al dichiarante, detentore o proprietario della merce.
+motivi fondati di sospettare che l’introduzione nel territorio doganale svizzero o
+l’asportazione dal territorio doganale svizzero di una determinata merce violi la
+legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione
+affini, l’Amministrazione lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario di tale merce.75
 2 L’Amministrazione delle dogane trattiene la merce al massimo per dieci giorni
 
 feriali dal momento della comunicazione secondo il capoverso 1, per consentire al
 richiedente di chiedere provvedimenti cautelari.
 3 In casi motivati, può trattenere la merce per altri dieci giorni feriali al massimo.
 
-Art. 77a72
+Art. 77a76
 
 Campioni
 
@@ -2022,7 +2028,7 @@ consentirgli di ispezionare la merce ritenuta.
 
 Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della
 legislazione doganale.
-Art. 77b73
+Art. 77b77
 
 Tutela dei segreti di fabbricazione e d’affari
 
@@ -2038,24 +2044,27 @@ l’ispezione al fine di tutelare i propri segreti di fabbricazione o d’affari
 3 L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, deten-
 
 tore o proprietario, rifiutare la consegna di campioni.
-70
-71
-72
 73
+74
+75
+76
+77
 
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Nuovo testo giusta il n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Nuovo testo giusta il n. 3 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017
+(RU 2015 3631; FF 2009 7425).
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 
 29
 
 231.1
-Art. 77c74
+Art. 77c78
 
 Proprietà intellettuale
 
@@ -2071,7 +2080,7 @@ della merce nella comunicazione di cui all’articolo 77 capoverso 1.
 3 La domanda di distruzione della merce non implica un prolungamento dei termini
 
 per chiedere provvedimenti cautelari secondo l’articolo 77 capoversi 2 e 3.
-Art. 77d75
+Art. 77d79
 
 Consenso
 
@@ -2080,15 +2089,14 @@ Consenso
 proprietario.
 2 Il consenso è considerato dato se il dichiarante, detentore o proprietario non si
 
-oppone esplicitamente alla distruzione della merce entro i termini di cui
-all’articolo 77 capoversi 2 e 3.
-Art. 77e76
+oppone esplicitamente alla distruzione della merce entro i termini di cui all’articolo 77 capoversi 2 e 3.
+Art. 77e80
 
 Mezzi probatori
 
 Prima di distruggere la merce, l’Amministrazione delle dogane preleva campioni e li
 conserva come prova per un’eventuale azione per risarcimento dei danni.
-Art. 77f77
+Art. 77f81
 
 Risarcimento
 
@@ -2098,7 +2106,7 @@ del danno.
 2 Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzio-
 
 ne della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
-Art. 77g78
+Art. 77g82
 
 Spese
 
@@ -2107,28 +2115,28 @@ Spese
 decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei
 danni secondo l’articolo 77f capoverso 1.
 
-74
-75
-76
-77
 78
+79
+80
+81
+82
 
 30
 
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 
-Diritto d’autore. LF
+L sul diritto d’autore
 
-Art. 77h79
+Art. 77h83
 
 231.1
 
@@ -2156,12 +2164,12 @@ Abrogazione di leggi federali
 Sono abrogate:
 a.
 
-la legge federale del 7 dicembre 192280 concernente il diritto d’autore sulle
+la legge federale del 7 dicembre 192284 concernente il diritto d’autore sulle
 opere letterarie e artistiche;
 
 b.
 
-la legge federale del 25 settembre 194081 concernente la riscossione dei diritti d’autore.
+la legge federale del 25 settembre 194085 concernente la riscossione dei diritti d’autore.
 
 Capitolo 2: Disposizioni transitorie
 Art. 80
@@ -2177,11 +2185,11 @@ visivo o di un’emissione, lecita secondo il diritto previgente, è vietata dal
 legge, l’utilizzazione iniziata prima dell’entrata in vigore della presente legge può
 essere portata a termine.
 
-79
-80
-81
+83
+84
+85
 
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 [CS 2 801; RU 1955 885, 1028]
 [CS 2 818]
@@ -2201,7 +2209,7 @@ dell’entrata in vigore della presente legge, come pure gli atti di disposizion
 2 Salvo patto contrario, questi contratti non sono applicabili ai diritti introdotti dalla
 
 presente legge.
-Art. 81a82
+Art. 81a86
 
 Legittimazione all’azione dei titolari di licenza
 
@@ -2213,7 +2221,7 @@ Art. 82
 Autorizzazioni per la gestione di diritti d’autore
 
 Le società di gestione di diritti d’autore ammesse ad esercitare la propria attività in
-virtù della legge federale del 25 settembre 194083 concernente la riscossione dei
+virtù della legge federale del 25 settembre 194087 concernente la riscossione dei
 diritti d’autore devono chiedere una nuova autorizzazione (art. 41) entro sei mesi
 dall’entrata in vigore della presente legge.
 Art. 83
@@ -2233,16 +2241,16 @@ Art. 84
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:84 1° luglio 1993
+Data dell’entrata in vigore:88 1° luglio 1993
 Art. 74 cpv. 1: 1° gennaio 1994
 
-82
-83
-84
+86
+87
+88
 
 32
 
-Introdotto dal n. 1 dell’all alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
+Introdotto dal n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2551; FF 2006 1).
 [CS 2 818]
 DCF del 26 apr. 1993.

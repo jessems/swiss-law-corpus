@@ -4,8 +4,8 @@ sr: "231.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Bundesgesetz vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz, URG)"
 lang: "en"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20110101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20110101-en-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20170101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,14 @@ provided for information purposes only and has no legal force.
 
 Federal Act on Copyright and Related Rights
 (Copyright Act, CopA)
-of 9 October 1992 (Status as of 1 January 2011)
-
-Please note: this translation does not yet include the amendments of 1.1.2017
+of 9 October 1992 (Status as of 1 January 2017)
 
 The Federal Assembly of the Swiss Confederation,
-on the basis of Articles 31bis paragraphs 2, 64 and 64bis of the Federal Constitution1,2
-and having considered the Dispatch of the Federal Council dated 19 June 19893,
+on the basis of Articles 95 and 122 of the Federal Constitution1,2 and having
+considered the Dispatch of the Federal Council dated 19 June 19893,
 decrees:
 
-Titel 1:
+Titel 1
 
 Subject-Matter
 
@@ -37,7 +35,7 @@ the protection of authors of literary and artistic works;
 
 b.
 
-the protection of performers, producers of phonograms and audiovisual fixations and broadcasting organisations;
+the protection of performers, producers of phonograms and audio-visual fixations and broadcasting organisations;
 
 c.
 
@@ -45,8 +43,8 @@ the federal supervision of the collective rights management organisations.
 
 2 International treaties remain reserved.
 
-Titel 2:
-Chapter 1:
+Titel 2
+Chapter 1
 
 Copyright
 Works
@@ -66,11 +64,10 @@ literary, scientific and other linguistic works;
 
 AS 1993 1798
 1
-[BS 1 3]. The provisions referred to now correspond to Art. 95, 122 and 123 of the
-Federal Constitution of 18 April 1999 (SR 101).
+SR 101.
 2
-Amended by Annex No 9 of the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan. 2000 (AS 2000 2355; BBl 1999 2829).
+Amended by Annex No 3 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
 3
 BBl 1989 III 477
 
@@ -103,7 +100,7 @@ works of applied art;
 
 g.
 
-photographic, cinematographic and other visual or audiovisual works;
+photographic, cinematographic and other visual or audio-visual works;
 
 h.
 
@@ -120,7 +117,7 @@ Derivative works
 1 Derivative works are intellectual creations with an individual character that are
 
 based upon pre-existing works, whereby the individual character of the latter remains identifiable.
-2 Such works include, in particular, translations as well as audiovisual and other
+2 Such works include, in particular, translations as well as audio-visual and other
 
 adaptations.
 3 Derivative works are protected as works in their own right.
@@ -165,9 +162,9 @@ tions of the works referred to in paragraph 1.
 
 231.1
 
-Federal Act
+Copyright Act
 
-Chapter 2:
+Chapter 2
 
 Author
 
@@ -207,8 +204,8 @@ nym or a distinctive sign, the person who is the editor of the work may exercise
 copyright. Where such person is also not named, the person who has published the
 work may exercise the copyright.
 
-Chapter 3:
-Section 1:
+Chapter 3
+Section 1
 
 Scope of Copyright
 Relationship of the Author to his Work
@@ -297,18 +294,18 @@ rable variations on the work.
 
 4
 
-Amended by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since1 July 2008
+Amended by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2008
 (AS 2008 2497; BBl 2006 3389).
 Amended by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2008
 (AS 2008 2497; BBl 2006 3389).
 
 231.1
 
-Federal Act
+Copyright Act
 
 Section 2:
-Relationship between Authorship and Ownership of Copies of the
-Work
+Relationship between Authorship and Ownership of
+Copies of the Work
 Art. 12
 
 Principle of exhaustion
@@ -317,7 +314,7 @@ Principle of exhaustion
 
 such a transfer, these rights may subsequently be further transferred or the copy
 otherwise distributed.
-1bis Copies of audiovisual works may not be further transferred or rented as long as
+1bis Copies of audio-visual works may not be further transferred or rented as long as
 the author is thereby impaired in exercising his right of performance (Art. 10 para. 2
 let. c).6
 2 Where the author has transferred the rights to a computer program or has consented
@@ -396,7 +393,7 @@ author to reproduce the original in an appropriate manner.
 
 to require that copies of the plans be handed to him at his own expense.
 
-Chapter 4:
+Chapter 4
 
 Assignment of Rights; Debt Enforcement
 
@@ -426,7 +423,7 @@ The rights referred to in Article 10 paragraphs 2 and 3 and in Article 11 are su
 to debt enforcement insofar as the author has already exercised them and the work
 has already been published with the consent of the author.
 
-Chapter 5:
+Chapter 5
 
 Exceptions to Copyright
 
@@ -453,7 +450,7 @@ commissions and similar bodies for internal information or documentation.
 
 231.1
 
-Federal Act
+Copyright Act
 
 2 Persons entitled to make copies of a work for private use may also have them made
 
@@ -551,7 +548,7 @@ Use of broadcasting organisations’ archived works
 
 1 The following rights to archived works of broadcasting organisations’ under the
 
-Federal Act of 24 March 2006 on Radio and Television11 may only be asserted by
+Federal Act of 24 March 200611 on Radio and Television may only be asserted by
 the authorised collective rights management organisations, subject to paragraph 3:
 a.
 
@@ -570,7 +567,7 @@ the reproduction rights necessary to exercise the uses under letters a and b.
 
 2 A broadcasting organisations’ archived work means a work fixed on a phonogram
 
-or audiovisual fixation which was created by a broadcasting organisation under its
+or audio-visual fixation which was created by a broadcasting organisation under its
 own editorial responsibility and at its own expense or by a third party at the sole
 request and expense of the broadcasting organisation and which was first broadcast
 at least ten years previously. In the event that other works or parts of works are
@@ -594,13 +591,13 @@ SR 784.40
 
 231.1
 
-Federal Act
+Copyright Act
 
 Art. 22b12
 
 Use of orphan works
 
-1 The rights required to exploit phonograms or audiovisual fixations may only be
+1 The rights required to exploit phonograms or audio-visual fixations may only be
 
 asserted by the authorised collective rights management organisations if:
 a.
@@ -614,12 +611,12 @@ the rights holders are unknown or cannot be found; and
 
 c.
 
-the phonograms or audiovisual fixations to be exploited were produced or
+the phonograms or audio-visual fixations to be exploited were produced or
 reproduced in Switzerland at least ten years previously.
 
-2 The users are required to report the phonograms or audiovisual fixations containing
+2 The users are required to report the phonograms or audio-visual fixations contain-
 
-orphan works to the collective rights management organisations.
+ing orphan works to the collective rights management organisations.
 Art. 22c13
 
 Making available broadcast musical works
@@ -714,12 +711,14 @@ Art. 24b16
 
 Copies for broadcasting purposes
 
-1 If commercially available phonograms or audiovisual fixations are used for broad-
+1 If
 
-casting purposes by broadcasting organisations subject to the Federal Act of 24
+commercially available phonograms or audio-visual fixations are used for
+broadcasting purposes by broadcasting organisations subject to the Federal Act of 24
 March 200617 on Radio and Television, the rights of reproduction of non-theatrical
 musical works may only be asserted by an authorised collective rights management
 organisation.
+
 2 Copies produced in accordance with paragraph 1 may neither be transferred nor
 
 otherwise distributed; they must be produced by the broadcasting organisation by
@@ -753,7 +752,7 @@ Inserted by No 1 of the Federal Act of 5 Oct. 2007, in force since 1 July 2008
 
 231.1
 
-Federal Act
+Copyright Act
 
 2 Such copies of the work may only be produced and placed on the market for non-
 
@@ -806,7 +805,7 @@ articles or from radio and television reports may be reproduced, distributed, br
 the source. Where the source refers to the name of the author, the name must also be
 cited.
 
-Chapter 6:
+Chapter 6
 
 Term of Protection
 
@@ -815,6 +814,7 @@ Art. 29
 In general
 
 1 A work is protected by copyright as soon as it is created, irrespective of whether it
+
 has been fixed on a physical medium.
 11
 
@@ -854,7 +854,7 @@ joint author21.
 2 Where the individual contributions may be separated, protection for each contribu-
 
 tion expires 50 or 70 years22 respectively after the death of the respective author.
-3 In the case of films and other audiovisual works, the calculation of the term of
+3 In the case of films and other audio-visual works, the calculation of the term of
 
 protection is based solely on the date of the death of the director.
 Art. 31
@@ -903,9 +903,9 @@ Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 17
 
 231.1
 
-Federal Act
+Copyright Act
 
-Title 3:
+Title 3
 
 Related Rights
 
@@ -944,7 +944,7 @@ Moral rights of performers
 1 Performers have the right to be recognised as such when they perform a work.
 2 The protection of performers from derogatory treatment of their performances is
 
-subject to Articles 28-28l of the Swiss Civil Code31.
+subject to Articles 28–28l of the Swiss Civil Code31.
 Art. 3432
 
 Collective performance
@@ -993,7 +993,7 @@ a. the soloists;
 b. the conductor;
 c. the director;
 d. the representative of the performing group under paragraph 2.
-4 Any person who has the right to exploit a performance on an audiovisual fixation
+4 Any person who has the right to exploit a performance on an audio-visual fixation
 
 is considered to be authorised to permit third parties to make the fixed performance
 available in such a way that persons may have access to it from a place and at a time
@@ -1003,10 +1003,10 @@ individually chosen by them.
 tionship between the authorised persons under paragraphs 2 and 4 and the performers whom they represent is governed by the provisions on agency without authority.
 Art. 35
 
-Right to remuneration for the use of phonograms and audiovisual
+Right to remuneration for the use of phonograms and audio-visual
 fixations
 
-1 If commercially available phonograms or audiovisual fixations are used for the
+1 If commercially available phonograms or audio-visual fixations are used for the
 
 purpose of broadcasting, retransmission, public reception (Article 33 para. 2 let. e)
 or performance, the performers have a right to remuneration.
@@ -1021,9 +1021,9 @@ management organisations.
 right to remuneration if the state of which they are a national affords a corresponding right to Swiss nationals.
 Art. 3633
 
-Rights of phonogram and audiovisual fixation producers
+Rights of phonogram and audio-visual fixation producers
 
-A producer of phonograms and audiovisual fixations has the exclusive right:
+A producer of phonograms and audio-visual fixations has the exclusive right:
 
 33
 
@@ -1045,7 +1045,7 @@ Amended by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 20
 
 231.1
 
-Federal Act
+Copyright Act
 
 Art. 37
 
@@ -1073,12 +1073,12 @@ that persons may access them from a place and at a time individually chosen
 by them.
 Art. 38
 
-Assignment of rights, enforcement , and exceptions and limitations
-to protection
+Assignment of rights, enforcement, and exceptions and limitations to
+protection
 
 The provisions under Article 12 paragraph 1 and Article 13 as well as Chapters 4
 and 5 of the Second Title of this Act apply mutatis mutandis to the rights to which
-the performers, phonogram and audiovisual fixation producers and broadcasting
+the performers, phonogram and audio-visual fixation producers and broadcasting
 organisations are entitled.
 Art. 39
 
@@ -1086,7 +1086,7 @@ Term of protection
 
 1 Protection begins with the performance of the work or of the expression of folklore
 
-by the performers, with the publication of the phonogram or audiovisual fixation, or
+by the performers, with the publication of the phonogram or audio-visual fixation, or
 with its production if it is not published, or with the transmission of the broadcast; it
 ends after 50 years.35
 1bis The right to recognition as a performer under Article 33a paragraph 1 expires on
@@ -1113,9 +1113,9 @@ Inserted by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2
 
 Copyright
 
-Title 3a:37
-Protection of Technological Measures and Rights Management
-Information
+Title 3a37
+Protection of Technological Measures and Rights
+Management Information
 Art. 39a
 
 Protection of technological measures
@@ -1162,7 +1162,7 @@ a.
 
 monitors and reports on the effects of technological measures in accordance
 with Article 39a paragraph 2 on the exceptions and limitations regulated by
-Articles 19 – 28;
+Articles 19–28;
 
 b.
 
@@ -1188,7 +1188,7 @@ Inserted by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2
 
 231.1
 
-Federal Act
+Copyright Act
 
 2 Electronic
 
@@ -1196,7 +1196,7 @@ information that identifies works and other subject-matter or information about 
 represent such information are protected when such information:
 a.
 
-is affixed to a phonogram, audiovisual fixation or data carrier; or
+is affixed to a phonogram, audio-visual fixation or data carrier; or
 
 b.
 
@@ -1208,8 +1208,8 @@ concerning copyright and related rights has been removed or altered may not be
 copied, imported, offered, transferred or otherwise distributed or broadcast, made
 perceptible or made available in this form.
 
-Title 4:
-Chapter 1:
+Title 4
+Chapter 1
 
 Collective Rights Management Organisations
 Areas Subject to Federal Supervision
@@ -1222,7 +1222,7 @@ a.
 the management of exclusive rights for the performance and broadcasting of
 non-theatrical works of music and the production of phonograms and audiovisual fixations of such works.
 
-abis.38 the assertion of exclusive rights under Articles 22, 22a-22c and 24b;
+abis38 the assertion of exclusive rights under Articles 22, 22a–22c and 24b;
 b.39 the assertion of rights to remuneration provided for in this Act under Articles
 13, 20, 24c and 35.
 2 The Federal Council may subject other areas of collective rights management to
@@ -1232,7 +1232,7 @@ federal supervision if public interest so requires.
 
 author or his heirs is not subject to federal supervision.
 
-Chapter 2:
+Chapter 2
 
 Authorisation
 
@@ -1241,7 +1241,7 @@ Art. 41
 Principle
 
 Any person who exploits rights which are subject to federal supervision requires
-authorisation from the Swiss Federal Institute of Intellectual Property40.
+authorisation from the Swiss Federal Institute of Intellectual Property (IPI)40.
 
 38
 39
@@ -1251,9 +1251,8 @@ Inserted by No I of the Federal Act of 5 Oct. 2007, in force since 1 July 2008
 (AS 2008 2421; BBl 2006 3389).
 Amended by No I of the Federal Act of 5 Oct. 2007, in force since 1 July 2008
 (AS 2008 2421; BBl 2006 3389).
-The designation of the administrative unit was modified in conformity with Art. 16 para.
-3 of the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1). This modification has
-been made throughout the text.
+Name in accordance with Annex No 3 of the Federal Act of 21 June 2013, in force since
+1 Jan. 2017 (AS 2015 3631; BBl 2009 8533). This modification has been made throughout the text.
 
 17
 
@@ -1301,16 +1300,14 @@ Art. 43
 
 Term; publication
 
-Authorisation is granted for five years; on expiry, it may be renewed for the same
+1 Authorisation is granted for five years; on expiry, it may be renewed for the same
+
 term.
-
-1
-
 2 Notice of the granting, renewal, modification, withdrawal and non-renewal of such
 
 authorisation shall be published.
 
-Chapter 3:
+Chapter 3
 Obligations of the Collective Rights Management Organisations
 Art. 44
 
@@ -1339,7 +1336,7 @@ tive rights management organisations.
 
 231.1
 
-Federal Act
+Copyright Act
 
 Art. 46
 
@@ -1405,9 +1402,9 @@ The collective rights management organisations must provide the supervisory auth
 
 Copyright
 
-Chapter 4:
-Obligation to Provide Information to Collective Rights Management
-Organisations
+Chapter 4
+Obligation to Provide Information to Collective Rights
+Management Organisations
 Art. 51
 1 Where it may reasonably be expected, the users of works must provide the collec-
 
@@ -1418,16 +1415,17 @@ determination and application of the tariffs and for distributing the proceeds.
 collective rights management organisations are obliged to preserve trade
 secrets.
 
-Chapter 5:
+Chapter 5
 Supervision of the Collective Rights Management Organisations
-Section 1: Supervision of the Conduct of Business
+Section 1
+Supervision of the Conduct of Business
 Art. 52
 
 Supervisory authority
 
-1 The Swiss Federal Institute of Intellectual Property (supervisory authority) super-
+1 The IPI (supervisory authority) supervises the collective rights management organ-
 
-vises the collective rights management organisations.
+isations.
 2 …41
 
 Art. 53
@@ -1465,9 +1463,9 @@ Repealed by No 1 of the Federal Act of 5 Oct. 2007, with effect from 1 July 2008
 
 231.1
 
-Federal Act
+Copyright Act
 
-Section 2:
+Section 2
 
 Supervision of Tariffs
 
@@ -1552,10 +1550,11 @@ Art. 60
 Principle of equitableness
 
 1 When determining remuneration, account is taken of:
+
 a.
 
 the proceeds obtained from the use of the work, performance, phonogram or
-audiovisual fixation or broadcast, or alternatively the costs incurred in such
+audio-visual fixation or broadcast, or alternatively the costs incurred in such
 use;
 
 b.
@@ -1565,7 +1564,7 @@ the nature and quantity of the works, performances, phonograms or audiovisual fi
 c.
 
 the ratio of protected to unprotected works, performances, phonograms or
-audiovisual fixations or broadcasts as well as to other services.
+audio-visual fixations or broadcasts as well as to other services.
 
 2 Remuneration normally amounts to a maximum of ten per cent of the proceeds or
 
@@ -1576,8 +1575,8 @@ equitable remuneration conditioned upon sound financial management for the admin
 
 tariffs.
 
-Title 5:
-Chapter 1:
+Title 5
+Chapter 1
 
 Legal Protection
 Protection under Civil Law
@@ -1607,7 +1606,7 @@ to remedy an existing infringement;
 
 231.1
 
-Federal Act
+Copyright Act
 
 c.43 to require the defendant to provide information on the origin and quantity of
 items in his possession that have been unlawfully manufactured or placed on
@@ -1697,10 +1696,10 @@ Art. 66a50
 
 Notification of judgments
 
-The courts shall provide the Institute with full official copies of the final judgments
-free of charge.
+The courts shall provide the IPI with full official copies of the final judgments free
+of charge.
 
-Chapter 2:
+Chapter 2
 
 Criminal Provisions
 
@@ -1742,7 +1741,7 @@ g.
 recites, performs or presents a work or makes a work perceptible somewhere
 else either directly or with the help of any kind of medium;
 
-gbis.52makes a work available through any kind of medium in such a way that persons may access it from a place and at a time individually chosen by them;
+gbis52 makes a work available through any kind of medium in such a way that persons may access it from a place and at a time individually chosen by them;
 h.
 
 broadcasts a work by radio, television or similar means, including by wire,
@@ -1768,7 +1767,7 @@ Amended by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 20
 
 231.1
 
-Federal Act
+Copyright Act
 
 k.54 refuses to notify the authority concerned of the origin and quantity of items
 in his possession that have been unlawfully manufactured or placed on the
@@ -1782,7 +1781,7 @@ rents out a computer program.
 
 gain shall be prosecuted ex officio. The penalty is a custodial sentence not exceeding
 five years or a monetary penalty. The custodial sentence must be combined with a
-monetary penalty. 55
+monetary penalty.55
 Art. 68
 
 Omission of source
@@ -1820,9 +1819,7 @@ e.57 makes a performance of a work made available, a broadcast performance of
 a work or a retransmitted performance of a work perceptible;
 ebis.58 uses a performance of a work under a false name or under a name other
 than the artist name designated by the performer;
-eter.59 makes a performance of a work, a phonogram or audiovisual fixation or a
-broadcast available through any kind of medium in such a way that persons
-may access them from a place and at a time individually chosen by them;
+
 54
 55
 56
@@ -1832,7 +1829,7 @@ may access them from a place and at a time individually chosen by them;
 Amended by Annex No 2 of the Federal Act of 22 June 2007, in force since 1 July 2008
 (AS 2008 2251; BBl 2006 1).
 Amended by Art. 2 of the Federal Decree of 5 October 2007, in force since 1 July 2008
-(AS 2008 2497; BB1 2006 3389).
+(AS 2008 2497; BBl 2006 3389).
 Amended by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2008
 (AS 2008 2497; BB1 2006 3389).
 Amended by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2008
@@ -1846,9 +1843,12 @@ Inserted by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2
 
 Copyright
 
+eter.59 makes a performance of a work, a phonogram or audio-visual fixation or a
+broadcast available through any kind of medium in such a way that persons
+may access them from a place and at a time individually chosen by them;
 f.
 
-reproduces a phonogram or audiovisual fixation and offers, transfers or otherwise distributes the reproductions;
+reproduces a phonogram or audio-visual fixation and offers, transfers or otherwise distributes the reproductions;
 
 g.
 
@@ -1871,7 +1871,7 @@ to commercial and industrial customers.
 
 gain shall be prosecuted ex officio. The penalty is a custodial sentence not exceeding
 five years or a monetary penalty. The custodial sentence must be combined with a
-monetary penalty. 61
+monetary penalty.61
 Art. 69a62
 
 Offences relating to technical protection measures and to rightsmanagement information
@@ -1900,13 +1900,7 @@ or advertises for use, or possesses for commercial purposes devices, products or
 the goal of circumventing effective technological measures,
 2. have only a limited commercially significant purpose or use other than
 the circumvention of effective technological measures, or
-3. are primarily designed, manufactured, adapted or performed for the
-purpose of enabling or facilitating the circumvention of effective technological measures.
 
-c.
-
-removes or alters electronic rights management information on copyright
-and related rights under Article 39c paragraph 2;
 Inserted by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2008
 (AS 2008 2497; BBl 2006 3389).
 Amended by Annex No 1 of the Federal Act of 22 June 2007, in force since 1 July 2008
@@ -1918,7 +1912,17 @@ Inserted by Art. 2 of the Federal Decree of 5 Oct. 2007, in force since 1 July 2
 
 231.1
 
-Federal Act
+Copyright Act
+
+3.
+
+are primarily designed, manufactured, adapted or performed for the
+purpose of enabling or facilitating the circumvention of effective technological measures;
+
+c.
+
+removes or alters electronic rights management information on copyright
+and related rights under Article 39c paragraph 2;
 
 d.
 
@@ -1958,10 +1962,9 @@ Art. 73
 Prosecution
 
 1 Prosecution is the responsibility of the cantons.
-2 Offences under Article 70 are prosecuted and judged by the Swiss Federal Institute
+2 Offences under Article 70 are prosecuted and judged by the IPI in accordance with
 
-of Intellectual Property in accordance with the Federal Act of 22 March 1974 on
-Administrative Criminal Law67.
+the Federal Act of 22 March 197467 on Administrative Criminal Law.
 
 63
 64
@@ -1983,7 +1986,7 @@ SR 313.0
 
 Copyright
 
-Chapter 3:68 Appeals to the Federal Administrative Court
+Chapter 368 Appeals to the Federal Administrative Court
 Art. 74
 1 Appeals against decisions of the supervisory authority and the Arbitration Com-
 
@@ -1993,7 +1996,7 @@ mission may be brought before the Federal Administrative Court.
 effect if the instructing judge of the Federal Administrative Court so orders ex officio
 or in response to an application by a party.
 
-Chapter 4:
+Chapter 4
 
 Assistance Provided by the Customs Administration
 
@@ -2004,8 +2007,9 @@ Notification of suspicious goods
 1 The Customs Administration is authorised to notify the owners of copyright or
 
 related rights as well as the authorised collective rights management organisations if
-there is any suspicion of the imminent import, export or transit of goods, the distribution of which would violate legislation applicable in Switzerland on copyright or
-related rights.
+there is any suspicion that goods the distribution of which would violate legislation
+applicable in Switzerland on copyright or related rights may imminently be brought
+into or taken out of Swiss customs territory.70
 2 In such cases, the Customs Administration is authorised to withhold the goods for
 
 three working days in order that the persons entitled may file an application in
@@ -2016,21 +2020,21 @@ Application for assistance
 
 1 If owners or licensees of copyright or related rights entitled to institute proceedings
 
-or an authorised collective rights management organisation have clear indications of
-the imminent import, export or transit of goods, the distribution of which would
-violate legislation applicable in Switzerland on copyright or related rights, they may
-request the Customs Administration in writing to refuse the release of the goods.
+or an authorised collective rights management organisation have clear indications
+that goods the distribution of which would violate legislation applicable in Switzerland on copyright or related rights may imminently be brought into or taken out of
+Swiss customs territory, they may request the Customs Administration in writing to
+refuse the release of the goods.71
 2 The applicants must provide all the relevant information available to them that is
 required by the Customs Administration in order to decide on the application. In
-particular, they shall provide a precise description of the goods.70
+particular, they shall provide a precise description of the goods.
 3 The Customs Administration makes the final decision on the application. It may
 
-charge a fee to cover the administrative costs.71
-
+charge a fee to cover the administrative costs.72
 68
 69
 70
 71
+72
 
 28
 
@@ -2038,32 +2042,34 @@ Amended by Annex No 19 of the Administrative Court Act of 17 June 2005, in force
 since 1 Jan. 2007 (AS 2006 2197; BB1 2001 4202).
 Amended by Annex No I of the Federal Act of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Amended by Annex No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
+Amended by Annex No 3 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+Amended by Annex No 3 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
 Amended by Annex No I of the Federal Act of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
 
 231.1
 
-Federal Act
+Copyright Act
 
-Art. 7772
+Art. 7773
 
 Withholding of goods
 
 1 If the Customs Administration, as a result of an application under Article 76 para-
 
-graph 1, has grounds to suspect that certain goods intended for import, export or
-transit violate legislation applicable in Switzerland on copyright or related rights,
-then it shall notify the applicant and the declarant, holder or owner of the goods
-accordingly.
+graph 1, has grounds to suspect that certain goods that violate legislation applicable
+in Switzerland on copyright or related rights may be brought into or taken out of
+Swiss customs territory, then it shall notify the applicant and the declarant, holder or
+owner of the goods accordingly.74
 2 The Customs Administration shall withhold the goods for a maximum of ten
 
 working days from the time of notification pursuant to paragraph 1 so that the applicant may obtain preliminary measures.
 3 Where justified by the circumstances, it may withhold the goods for a maximum of
 ten additional working days.
 
-Art. 77a73
+Art. 77a75
 
 Samples
 
@@ -2076,7 +2082,7 @@ permit the applicant to inspect the goods being withheld.
 
 able. If samples are retained by the applicant, they are subject to the provisions of
 customs legislation.
-Art. 77b74
+Art. 77b76
 
 Safeguarding manufacturing and trade secrets
 
@@ -2091,22 +2097,16 @@ to safeguard his manufacturing or trade secrets.
 3 The Customs Administration may refuse to hand over samples on a reasoned
 
 request from the declarant, holder or owner.
-Art. 77c75
 
-Application for destruction of the goods
-
-1 When making an application under Article 76 paragraph 1, the applicant may
-
-submit a written request for the Customs Administration to destroy the goods.
-72
 73
 74
 75
+76
 
 Amended by Annex No I of the Federal Act of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Inserted by Annex No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
+Amended by Annex No 3 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
 Inserted by Annex No I of the Federal Act of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
 Inserted by Annex No I of the Federal Act of 22 June 2007, in force since 1 July 2008
@@ -2115,9 +2115,15 @@ Inserted by Annex No I of the Federal Act of 22 June 2007, in force since 1 July
 29
 
 231.1
+Art. 77c77
 
 Copyright
 
+Application for destruction of the goods
+
+1 When making an application under Article 76 paragraph 1, the applicant may
+
+submit a written request for the Customs Administration to destroy the goods.
 2 If an application for destruction is made, the Customs Administration shall notify
 
 the declarant, holder or owner of the goods accordingly as part of the notification
@@ -2125,7 +2131,7 @@ made under Article 77 paragraph 1.
 3 The application for destruction does not result in the time limits for obtaining
 
 preliminary measures under Article 77 paragraphs 2 and 3 being extended.
-Art. 77d76
+Art. 77d78
 
 Consent
 
@@ -2134,13 +2140,13 @@ Consent
 object to the destruction within the time limits given under Article 77 paragraphs 2
 and 3.
 
-Art. 77e77
+Art. 77e79
 
 Evidence
 
 Before the destruction of the goods, the Customs Administration shall remove
 samples and hold them in safekeeping as evidence in any actions for damages.
-Art. 77f78
+Art. 77f80
 
 Damages
 
@@ -2151,7 +2157,7 @@ liable for the resultant loss.
 
 tion, no claims for damages may be made against the applicant if the destruction
 later proves to be unjustified.
-Art. 77g79
+Art. 77g81
 
 Costs
 
@@ -2160,19 +2166,12 @@ Costs
 
 the court in connection with the assessment of claims for damages in accordance
 with Article 77f paragraph 1.
-Art. 77h80
 
-Accountability statement and damages
-
-1 If it is anticipated that withholding the goods may lead to a loss being incurred, the
-
-Customs Administration may make the withholding of the goods dependent on the
-applicant providing them with an accountability statement. As an alternative to this
-76
 77
 78
 79
 80
+81
 
 30
 
@@ -2189,8 +2188,16 @@ Inserted by Annex No I of the Federal Act of 22 June 2007, in force since 1 July
 
 231.1
 
-Federal Act
+Copyright Act
 
+Art. 77h82
+
+Accountability statement and damages
+
+1 If it is anticipated that withholding the goods may lead to a loss being incurred, the
+
+Customs Administration may make the withholding of the goods dependent on the
+applicant providing them with an accountability statement. As an alternative to this
 statement and where justified by the circumstances, the Customs Administration
 may request the applicant to provide appropriate security.
 2 The applicant is liable for any losses incurred from withholding the goods and
@@ -2198,8 +2205,8 @@ may request the applicant to provide appropriate security.
 from collecting the samples if preliminary measures are not ordered or prove to be
 unjustified.
 
-Title 6:
-Chapter 1:
+Title 6
+Chapter 1
 
 Final Provisions
 Implementation and Repeal of Current Legislation
@@ -2214,14 +2221,14 @@ Art. 79
 Repeal of federal legislation
 
 The following are repealed:
-a. the Federal Act of 7 December 192281 on Copyright in Literary and Artistic
+a. the Federal Act of 7 December 192283 on Copyright in Literary and Artistic
 Works.
 b.
 
-the Federal Act of 25 September 194082 on the Collection of Copyright
+the Federal Act of 25 September 194084 on the Collection of Copyright
 Royalties.
 
-Chapter 2:
+Chapter 2
 
 Transitional Provisions
 
@@ -2229,14 +2236,29 @@ Art. 80
 
 Subject-matter already protected
 
-1 This Act also applies to works, performances, phonograms and audiovisual fixa-
+1 This Act also applies to works, performances, phonograms and audio-visual fixa-
 
 tions and broadcasts created prior to its commencement.
-2 Where the use of a work, performance, phonogram, audiovisual fixation or broad-
+2 Where the use of a work, performance, phonogram, audio-visual fixation or broad-
 
 cast that is unlawful under this Act was previously permitted, it may be completed if
 begun prior to the commencement of this Act.
+
+82
+83
+84
+
+Inserted by Annex No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+[BS 2 817; AS 1955 855]
+[BS 2 834]
+
+31
+
+231.1
 Art. 81
+
+Copyright
 
 Existing contracts
 
@@ -2248,19 +2270,7 @@ effect in accordance with the previous law.
 2 Unless otherwise agreed, such contracts do not apply to rights first created by this
 
 Act.
-
-81
-82
-
-[BS 2 817; AS 1955 855]
-[BS 2 834]
-
-31
-
-231.1
-Art. 81a83
-
-Copyright
+Art. 81a85
 
 Licensees’ right of action
 
@@ -2272,7 +2282,7 @@ Art. 82
 Authorisation for the exploitation of copyright
 
 The collective rights management organisations authorised under the Federal Act of
-25 September 194084 on the Collection of Copyright Royalties must request reauthorisation (Art. 41) within six months of the commencement of this Act.
+25 September 194086 on the Collection of Copyright Royalties must request reauthorisation (Art. 41) within six months of the commencement of this Act.
 Art. 83
 
 Tariffs
@@ -2284,7 +2294,7 @@ approved under the previous law remain in force until their term of validity exp
 
 this Act; it may be claimed from the time the corresponding tariff is approved.
 
-Chapter 3:
+Chapter 3
 
 Referendum and Commencement
 
@@ -2292,12 +2302,12 @@ Art. 84
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date:85 1 July 1993
+Commencement date:87 1 July 1993
 Art. 74 para. 1: 1 January 1994.
 
-83
-84
 85
+86
+87
 
 32
 
