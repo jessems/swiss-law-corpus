@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.11"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/66761/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/66762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12985"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Verordnung
 zum Baugesetz
-vom 7. Juli 1994 (Stand 1. Januar 2016)
+vom 7. Juli 1994 (Stand 1. Januar 2017)
 Der Kantonsrat des Kantons Obwalden erlässt,
 gestützt auf Artikel 66 des Baugesetzes vom 12. Juni 1994 1),
 als Verordnung:
@@ -258,12 +258,20 @@ Art. 15
 
 1
 
-Für Änderungen des Quartierplanes gelten sinngemäss die Verfahrensvorschriften gemäss Art. 11 und folgende dieser Verordnung.
+Die Genehmigung von Änderungen an vom Regierungsrat bereits genehmigten Quartierplänen, gegen welche keine Beschwerden erhoben
+wurden und durch den Regierungsrat zu entscheiden sind, erfolgt durch
+das zuständige Departement. Ansonsten gelten für Änderungen des
+Quartierplans sinngemäss die Verfahrensvorschriften gemäss Art. 11 und
+folgende dieser Verordnung. *
 2
 
 Wird nur ein Teilbereich des ursprünglichen Quartierplanareals von einer
 Änderung erfasst, so können die davon betroffenen Grundeigentümer die
 Planänderung dem Gemeinderat einreichen.
+
+5
+
+710.11
 1.3.3. Landumlegungsverfahren
 Art. 16
 
@@ -274,9 +282,6 @@ a. Einleitung
 Der Gemeinderat bezeichnet das voraussichtliche Landumlegungsgebiet
 und orientiert die betroffenen Grundeigentümer. Danach beschliesst er
 über die Einleitung der Landumlegung.
-5
-
-710.11
 2
 
 Im Beschluss ist der Zweck der Landumlegung anzugeben und das
@@ -317,19 +322,20 @@ Jeder beteiligte Grundeigentümer soll von den in die Landumlegung einbezogenen 
 
 Grundeigentümer, deren Anteil an der Verteilungsmasse zur Bildung eines überbaubaren Grundstücks nicht ausreicht, sind mit Geld oder durch
 Anrechte auf Stockwerkeigentum zu entschädigen.
+
+6
+
+710.11
 Art. 18
-1
 
 c. Umlegungsplan
+
+1
 
 Die Neuzuteilung wird in einem vom Gemeinderat zu beschliessenden
 Umlegungsplan festgelegt. Dieser enthält auch die Neuordnung der
 grundbuchlichen Rechte. Im weiteren gibt er Auskunft über die Bewertung
 der Grundstücke, den allfälligen Wertausgleich und die zu leistenden Entschädigungen. Er legt den Schlüssel, nach dem die Kosten des Verfah rens zu verteilen sind, im Verhältnis der Vor- und Nachteile fest.
-
-6
-
-710.11
 2
 
 Für die Bewertung der Grundstücke ist der Verkehrswert im Zeitpunkt
@@ -365,6 +371,10 @@ Der Gemeinderat prüft die Einsprachen und führt eine Einigungsverhandlung durc
 3
 
 Gegen Einspracheentscheide kann beim Regierungsrat Beschwerde erhoben werden.
+
+7
+
+710.11
 1.4. Planungszonen
 Art. 20
 
@@ -381,9 +391,7 @@ Einsprache beim Gemeinderat und gegen Planungszonen des Regierungsrates sowie ge
 3
 
 Beschwerden und Einsprachen haben keine aufschiebende Wirkung.
-7
 
-710.11
 1.5. Kostentragung bei Erschliessungen
 Art. 21
 
@@ -418,6 +426,13 @@ während der Auflagefrist erhobenen Einsprachen.
 2
 
 Rechtskräftige Beitragsverfügungen sind einem vollstreckbaren gerichtlichen Urteil im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs4) gleichgestellt.
+4)
+
+8
+
+SR 281.1
+
+710.11
 3
 
 Die Gemeinden regeln durch Reglement insbesondere:
@@ -431,14 +446,6 @@ Energieversorgung sowie Abwasserbeseitigung;
 d.
 allenfalls Einzelheiten anderer Erschliessungen, wie Erstellung,
 Betrieb und Kostentragung von Fernheizanlagen, Gemeinschaftsantennen und dergleichen.
-
-4)
-
-8
-
-SR 281.1
-
-710.11
 2. Baubewilligungsverfahren
 Art. 23
 
@@ -477,10 +484,16 @@ b.
 Tiefbauten, wie Strassen, Plätze, unterirdische Bauten, Schwimmbäder;
 c.
 Steinbrüche, Kies- und andere Gruben sowie Ablagerungen und Deponien;
+
+9
+
+710.11
 d.
-Freizeit- und andere Anlagen mit erheblichen Einwirkungen auf Umwelt und Umgebung;
 e.
+
+Freizeit- und andere Anlagen mit erheblichen Einwirkungen auf Umwelt und Umgebung;
 Eingriffe in Gewässer.
+
 Art. 25
 
 b. Vereinfachtes Verfahren
@@ -494,11 +507,7 @@ können darunter fallen:
 a.
 geringfügige, aber bewilligungsrechtlich erhebliche Planänderungen
 an bereits bewilligten Vorhaben;
-9
-
-710.11
 b.
-
 bauliche bewilligungsrechtlich erhebliche Änderungen, die nach aussen nicht oder nur unwesentlich in Erscheinung treten;
 c.
 zeitlich befristete Bauten und Anlagen sowie Fahrnisbauten;
@@ -530,7 +539,12 @@ Baubaracken, Bauinstallationen und Baureklamen für die Dauer der
 Bauausführung;
 d.
 offene und geschlossene Einfriedungen bis 1.2 m Höhe;
+
+10
+
+710.11
 e.
+
 geringfügige Terrainveränderungen mit einer Aufschüttung oder Abgrabung von höchstens 0.8 m und einer veränderten Kubatur von
 höchstens 200 m³, ausgenommen an Orten, wo Schutzinteressen
 berührt werden;
@@ -539,9 +553,6 @@ der Dachneigung angepasste Solaranlagen bis zu 12 m² Fläche,
 ausgenommen in Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten Kulturobjekten;
 g. * Aussenreklamen mit einer Fläche von weniger als 1.0 m², ausgenommen in Ortsbildschutzgebieten, Umgebungsschutzgebieten oder
 an geschützten Kulturobjekten.
-10
-
-710.11
 Art. 27
 
 Baugesuch
@@ -562,7 +573,11 @@ Grunddatensatz der amtlichen Vermessung, in der Regel im Massstab 1:500, in welc
 die Grenz-, Gebäude-, Strassen- und andern Abstände, die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind sowie zusätzlich ein Auszug des nachgeführten Plans für das Grundbuch mit gleichem Ausschnitt und Massstab, datiert von der zur Ausgabe berechtigten Stelle;
 b. * die Grundrisse aller Geschosse mit Keller- und Dachgeschoss und
 die Fassaden- und Schnittpläne im Mindestmassstab 1:100; die Pläne müssen Angaben enthalten über Fassaden- und Gesamthöhe sowie Erdgeschoss- und Firstkoten in Metern über Meer oder ab Fixpunkt, die hauptsächlichsten Innen- und Aussenmasse, Art der Fundation, Geschoss- und lichte Höhe, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Energieerzeugungsanlagen und Kamine, Tankanlagen sowie den massgebenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten;
+11
+
+710.11
 c.
+
 ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem
 die Abstellflächen für Fahrzeuge, die Spielplätze und Freizeitanlagen
 sowie weitere für die Beurteilung wichtige Punkte, wie Gewässer,
@@ -578,9 +593,6 @@ Die Beilagen gemäss Buchstabe c und e können vom Gemeinderat in einem spätere
 Bei Umbauten und Erweiterungsbauten sind bestehende Bauteile
 schwarz oder grau, neue rot und abzubrechende gelb zu kennzeichnen
 oder entsprechend zu schraffieren.
-11
-
-710.11
 3
 
 Die Beilagen sind zu datieren und die Pläne mit einer Nummer zu versehen. Beilagen und Pläne sind vom Bauherrn, vom Verfasser und vom
@@ -606,6 +618,10 @@ Rechtsmittelinstanz für die Bewilligung zur vorzeitigen Entfernung zuständig.
 2
 
 Baugesuche werden während zehn Tagen unter Hinweis auf die Zonenzuordnung bzw. allfällig benötigte Sonderbewilligungen öffentlich aufgelegt und gleichzeitig im Amtsblatt bekanntgemacht. Auf die Einsprachemöglichkeit wird hingewiesen.
+
+12
+
+710.11
 Art. 30
 
 Vereinfachtes Verfahren
@@ -626,14 +642,6 @@ Dritter berühren, kann von der Einräumung der Einsprachemöglichkeit abgesehen
 
 Vorbehalten bleiben die bundesrechtlichen Vorschriften für Bauten und
 Anlagen ausserhalb der Bauzone5).
-
-5)
-
-12
-
-SR 700 (Art. 24 ff. RPG)
-
-710.11
 Art. 31
 
 Einsprachen
@@ -665,6 +673,13 @@ Die erforderlichen Bewilligungen werden nach Möglichkeit in der Baubewilligung 
 
 Die Baubewilligung kann unter Auflagen und Bedingungen erteilt werden. Auflagen können als öffentlich-rechtliche Eigentumsbeschränkung im
 Grundbuch angemerkt werden.
+
+5)
+
+SR 700 (Art. 24 ff. RPG)
+13
+
+710.11
 4
 
 Die Gemeinden behandeln das Baugesuch in der Regel innert vier Wochen nach Abschluss der öffentlichen Auflage bzw. nach Vorliegen der
@@ -689,9 +704,6 @@ Der Vorentscheid gilt nur für die darin beurteilten Sachverhalte.
 
 Die Geltungsdauer richtet sich nach Art. 35 Abs. 2 dieser Verordnung.
 
-13
-
-710.11
 3
 
 Gegenüber Dritten ist der Vorentscheid nur dann verbindlich, wenn das
@@ -726,6 +738,9 @@ die Baubewilligung.
 
 Die Fristen können auf begründetes Gesuch hin aus wichtigen Gründen
 zweimal um je ein Jahr verlängert werden.
+14
+
+710.11
 5
 
 Bei unvollendeten Bauten ist der Gemeinderat berechtigt, angemessene
@@ -749,9 +764,6 @@ Die kantonale Koordinationsstelle prüft die Gesuchsunterlagen auf
 Vollständigkeit. Sie bezeichnet den Umfang der öffentlichen Planauflage
 und leitet das Gesuch gleichzeitig an die zuständigen Amtsstellen von
 Kanton und Bund zur Stellungnahme weiter.
-14
-
-710.11
 4
 
 Der Gemeinderat führt die erforderlichen Auflageverfahren durch. Anschliessend leitet er allfällige Einsprachen mit seiner Stellungnahme an
@@ -775,6 +787,10 @@ gemeinsam.
 Der Regierungsrat bezeichnet die kantonale Koordinationsstelle und
 stellt die Verfahrenskoordination auf kantonaler und kommunaler Ebene
 mit Ausführungsbestimmungen über Verfahren, Zuständigkeit und Rechtsmittelfristen sicher oder entscheidet Verfahrensfragen und Kompetenzkonflikte im Einzelfall.
+
+15
+
+710.11
 3. Rechtsschutz
 Art. 37
 
@@ -802,10 +818,6 @@ zur Vernehmlassung zugestellt.
 2
 
 Ein weiterer Schriftenwechsel wird nur durchgeführt, wenn die Rechtsmittelinstanz oder das instruierende Departement dies anordnet.
-
-15
-
-710.11
 3
 
 Die Vorinstanz hat mit der Stellungnahme sämtliche in der Sache ergangenen Akten einzureichen.
@@ -830,16 +842,30 @@ Aufhebung bisherigen Rechts
 Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, namentlich:
 a.
 die Vollziehungsverordnung zum Baugesetz vom 18. April 1972 7);
+6)
+
+7)
+
+16
+
+Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
+können unter OGS 1995, 23 konsultiert werden
+OGS 1973, 15, OGS 1986, 23
+
+710.11
 b.
-...8)
 c.
+
+d.
+e.
+
+...8)
 die Ausführungsbestimmungen über das Verfahren für die kantonale
 Richtplanung gemäss Raumplanungsgesetz (Übergangsrecht) vom
 17. April 19849);
-d.
 ...10)
-e.
 ...11)
+
 Art. 41
 1
 
@@ -850,9 +876,7 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 12)
 2
 
 Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundes.13)
-6)
 
-7)
 8)
 
 9)
@@ -863,11 +887,6 @@ Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der Genehmigung de
 12)
 13)
 
-16
-
-Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
-können unter OGS 1995, 23 konsultiert werden
-OGS 1973, 15, OGS 1986, 23
 Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
 können unter OGS 1995, 23 konsultiert werden
 OGS 1986, 8
@@ -878,6 +897,7 @@ können unter OGS 1995, 23 konsultiert werden
 Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 20. Oktober
 1994
+17
 
 710.11
 Informationen zum Erlass
@@ -890,9 +910,13 @@ geändert durch:
 September 2011 (OGS 2011, 46)
 - Nachtrag zum Baugesetz (Umsetzung IVHB) vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS
 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und
-55), in Kraft seit 1. Januar 2016 (OGS 2015, 55)
+55), in Kraft seit 1. Januar 2016 (OGS 2015, 55),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
+vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
+und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
+und 44)
 
-17
+18
 
 710.11
 
@@ -971,6 +995,14 @@ OGS 2015, 7
 
 01.01.2016
 
+aufgehoben
+
+OGS 2015, 7
+
+19.05.2016
+
+01.01.2017
+
 Erlass
 Art. 25 Abs. 1,
 f.
@@ -988,12 +1020,13 @@ Art. 28 Abs. 1,
 b.
 Art. 28 Abs. 1,
 d.
+Art. 15 Abs. 1
 
-aufgehoben
+geändert
 
-OGS 2015, 7
+OGS 2016, 35
 
-18
+19
 
 710.11
 
@@ -1009,6 +1042,7 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 15 Abs. 1
 Art. 25 Abs. 1,
 f.
 Art. 25 Abs. 1,
@@ -1027,15 +1061,19 @@ Art. 28 Abs. 1,
 d.
 
 07.07.1994
+19.05.2016
 14.04.2011
 
 01.09.1994
+01.01.2017
 01.06.2011
 
 Erstfassung
 geändert
+geändert
 
 OGS 1995, 23
+OGS 2016, 35
 OGS 2011, 27
 
 14.04.2011
@@ -1094,4 +1132,4 @@ aufgehoben
 
 OGS 2015, 7
 
-19
+20
