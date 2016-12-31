@@ -3,123 +3,77 @@ jurisdiction: "VD"
 number: "921.11.1"
 title: "ARRÊTÉ sur la destruction des nids de chenilles processionnaires du pin"
 lang: "fr"
-version: "2005-12-07"
-source: "https://www.lexfind.ch/tolv/93170/fr"
+version: "2017-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/921.11.1?id=ff268373-e5d4-4e12-af37-47e597c7208a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18544"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 07.12.2005, entrée en vigueur le 07.12.2005 - Etat au 07.12.2005 (en vigueur)
-
 ARRÊTÉ
-sur la destruction des nids de chenilles processionnaires du pin
-(ADChP)
 
-921.11.1
+sur la destruction des nids de chenilles processionnaires du pin
+
+(ADChP)
 
 du 7 décembre 2005
 
 LE CONSEIL D'ETAT DU CANTON DE VAUD
 
-vu les articles 110 et 111 du code rural et foncier du 7 décembre 1987 A
-vu l'article 43, chiffre 3 de la loi sur les communes du 28 février 1956 B
+vu les articles 110 et 111 du code rural et foncier du 7 décembre 1987[^1]
+
+vu l'article 43, chiffre 3 de la loi sur les communes du 28 février 1956[^2]
+
 vu le préavis du Département de la sécurité et de l'environnement
+
 arrête
 
-Art. 1
-But
-1
-Tout propriétaire, locataire, usufruitier, fermier ou exploitant est tenu de procéder à l'enlèvement et à la destruction des
-nids de chenilles processionnaires du pin (Thaumetopoea pitycampa) dès leur apparition et jusqu'au 15 février de chaque
-année.
-Art. 2
-Moyen de lutte
-1
-Les nids sont coupés et détruits par le feu.
-Art. 3
-Champ d'application
-1
-Les mesures de lutte s'appliquent aux espèces arborescentes telles que les pins et les cèdres qui se trouvent :
-a. dans les endroits destinés à l'accueil du public, notamment places publiques, places de jeux, piscines, cours
-d'écoles;
-b. dans les jardins;
-c. dans les parcs.
-Art. 4
-Accès aux fonds privés
-1
-L'accès aux fonds privés pour le contrôle, l'enlèvement et la destruction des nids des chenilles processionnaires du pin doit
-être assuré.
-Art. 5
-Rôle des communes
-1
-Chargées d'appliquer le présent arrêté, les communes ont pour tâches :
-a. d'informer la population des risques liés à la présence des chenilles processionnaires du pin et des mesures de
-précaution à respecter.
-b. d'avertir tout propriétaire, locataire, usufruitier, fermier ou exploitant des travaux à réaliser et de leur fixer un
-délai d'exécution.
-2
+###### Art. 1 But[^3]
 
-A défaut d'exécution des mesures dans le délai prescrit, les communes peuvent ordonner les travaux aux frais des
-personnes citées sous lettre b.
-Art. 6
-Dispositions pénales
-1
-Les contraventions aux dispositions du présent arrêté sont passibles d'une amende jusqu'à mille francs.
-2
+<sup>1</sup> Tout propriétaire, locataire, usufruitier, fermier ou exploitant est tenu de lutter contre les chenilles processionnaires du pin (Thaumetopoeapitycampa).
 
-La poursuite des infractions a lieu conformément à la loi du 18 novembre 1969 sur les contraventions A.
+###### Art. 2 Moyen de lutte[^4]
 
-Art. 7
-Abrogation
-1
-L'arrêté du 23 janvier 1962 sur la destruction des nids de chenilles processionnaires du pin est abrogé.
-Art. 8
-Exécution et entrée en vigueur
-1
-Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent arrêté qui entre en vigueur le 7
-décembre 2005.
+<sup>1</sup> Les nids sont coupés et détruits par le feu. Cette méthode s'applique dès l'apparition des nids et jusqu'au 30 janvier de chaque année.
 
-921.11.1
+<sup>2</sup> Il est aussi possible de capturer les chenilles d'un arbre lors de la procession en utilisant un piège écologique installé avant le 30 janvier. Le contenant avec les chenilles doit être brûlé.
 
-Tableau des modifications ( ADChP )
+###### Art. 3 Champ d'application
 
-en vigueur
-Etat au 07.12.2005
+<sup>1</sup> Les mesures de lutte s'appliquent aux espèces arborescentes telles que les pins et les cèdres qui se trouvent :
 
-Arrêté sur la destruction des nids de chenilles processionnaires du
-pin (ADChP)
-du 07.12.2005
+- a. dans les endroits destinés à l'accueil du public, notamment places publiques, places de jeux, piscines, cours d'écoles;
+- b. dans les jardins;
+- c. dans les parcs.
 
-(RA/FAO 16.12.2005)
+###### Art. 4 Accès aux fonds privés
 
-ev le 07.12.2005
+<sup>1</sup> L'accès aux fonds privés pour le contrôle, l'enlèvement et la destruction des nids des chenilles processionnaires du pin doit être assuré.
 
-(RA/FAO 16.12.2005)
+###### Art. 5 Rôle des communes
 
-Tableau des commentaires (ADChP)
+<sup>1</sup> Chargées d'appliquer le présent arrêté, les communes ont pour tâches :
 
-921.11.1
-lien vers acte en vigueur
+- a. d'informer la population des risques liés à la présence des chenilles processionnaires du pin et des mesures de précaution à respecter.
+- b. d'avertir tout propriétaire, locataire, usufruitier, fermier ou exploitant des travaux à réaliser et de leur fixer un délai d'exécution.
 
-Arrêté sur la destruction des nids de chenilles processionnaires du
-pin (ADChP)
-du 07.12.2005
-Préambule
+<sup>2</sup> A défaut d'exécution des mesures dans le délai prescrit, les communes peuvent ordonner les travaux aux frais des personnes citées sous lettre b.
 
-Art. 6
+###### Art. 6 Dispositions pénales
 
-Comm. A :
+<sup>1</sup> Les contraventions aux dispositions du présent arrêté sont passibles d'une amende jusqu'à mille francs.
 
-Code rural et foncier du 08.12.1987 (RSV 211.41)
+<sup>2</sup> La poursuite des infractions a lieu conformément à la loi du 18 novembre 1969 sur les contraventions[^5] .
 
-Comm. B :
+###### Art. 7 Abrogation
 
-Loi du 28.02.1956 sur les communes (RSV 175.11)
+<sup>1</sup> L'arrêté du 23 janvier 1962 sur la destruction des nids de chenilles processionnaires du pin est abrogé.
 
-lien vers article
+###### Art. 8 Exécution et entrée en vigueur
 
-Comm. A :
+<sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent arrêté qui entre en vigueur le 7 décembre 2005.
 
-Actuellement loi du 19.05.2009 sur les contraventions (RSV 312.11)
-
-en vigueur
+[^1]: Code rural et foncier du 08.12.1987 (BLV 211.41)
+[^2]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^3]: Historique: Modif. 1 du 11.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^4]: Historique: Modif. 1 du 11.01.2017 (Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Al. 2; entrée en vigueur au 01.01.2017)
+[^5]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
