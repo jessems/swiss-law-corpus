@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45456/rm"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45458/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Lescha per promover la tgira da persunas malsaunas e
 l'assistenza da persunas attempadas e da persunas che
 basegnan tgira * (lescha per promover la tgira da persunas
 malsaunas)
-dals 02-12-1979 (versiun dals 01-01-2016)
+dals 02-12-1979 (versiun dals 01-01-2017)
 
 acceptada dal pievel ils 2 da december 19791)
 
@@ -101,32 +101,29 @@ Il chantun vegn dividì en las suandantas regiuns d'ospital:
 a) * regiun d'ospital da la Val dal Rain grischuna cun las vischnancas: Favugn,
 Flem, Tumein, Trin, Panaduz, Domat, Razén, Cuira, Churwalden,
 Tschiertschen-Praden, Haldenstein, Landquart, Trimmis, Vaz sut, Zizers,
-Fläsch, Jenins, Maiavilla, Malans, Arosa, Calfreisen, Castiel, Langwies, Lüen,
-Maladers, Molinis, Peist, St. Peter-Pagig, Vaz, Lantsch, Stussavgia, Tenna,
-Versomi;
+Fläsch, Jenins, Maiavilla, Malans, Arosa, Maladers, Vaz, Lantsch;
 b)
 regiun d'ospital da l'Engiadin'ota cun las vischnancas: Bever, Schlarigna,
 Madulain, Puntraschigna, La Punt-Chamues-ch, Samedan, San Murezzan,
 S-chanf, Segl, Silvaplauna, Zuoz;
-c) * regiun d'ospital da l'Engiadina bassa cun las vischnancas: Ardez, Guarda,
-Lavin, Susch, Tarasp, Zernez, Samignun, Ftan, Scuol, Sent, Valsot;
+c) * regiun d'ospital da l'Engiadina bassa cun las vischnancas: Zernez, Samignun,
+Scuol, Valsot;
 d) * regiun d'ospital da Tavau cun las vischnancas: Tavau, Schmitten;
+e) * regiun d'ospital da la Surselva cun las vischnancas: Breil, Mustér, Medel
+(Lucmagn), Sumvitg, Tujetsch, Trun, Falera, Glion, Laax, Mundaun, Sagogn,
+Schluein, Lumnezia, Val S. Pieder, Andiast, Sursaissa, Vuorz, Val Stussavgia;
 
 2
 
 506.000
-e) * regiun d'ospital da la Surselva cun las vischnancas: Breil, Mustér, Medel
-(Lucmagn), Sumvitg, Tujetsch, Trun, Castrisch, Falera, Glion, Laax, Ladir,
-Luven, Mundaun, Pitasch, Riein, Ruschein, Sagogn, Schluein, Schnaus,
-Sevgein, Cumbel, Duin, Degen, Lumbrein, Morissen, S. Martin, Suraua, Val
-S. Pieder, Vella, Vignogn, Vrin, Andiast, Sursaissa, Pigniu, Rueun, Siat,
-Vuorz, Valendau;
-f) * regiun d'ospital da la Mantogna/Tumleastga/Valragn/Alvra cun las
-vischnancas: Avras, Almen, Farschno, Pasqual, Pratval, Roten, Giuvaulta,
-Scharàns, Seglias, Tumegl, Valragn vitg, Nufenen, Spleia, Sufers, Andeer,
-Casti-Vargistagn, Donat, Farera, Lon, Maton, Runtgaglia, Ziràn-Reschen,
-Cazas, Flearda, Masagn, Tusaun, Tschappina, Urmagn, Mut, Alvaschagn,
-Casti, Alvagni, Brinzauls, Surava, Bravuogn, Filisur;
+f) *
+
+regiun d'ospital da la Mantogna/Tumleastga/Valragn/Alvra cun las
+vischnancas: Avras, Tumleastga, Farschno, Giuvaulta, Scharàns, Seglias,
+Valragn, Nufenen, Spleia, Sufers, Andeer, Casti-Vargistagn, Donat, Farera,
+Lon, Maton, Runtgaglia, Ziràn-Reschen, Cazas, Flearda, Masagn, Tusaun,
+Tschappina, Urmagn, Mut, Alvaschagn, Casti, Alvagni, Brinzauls, Surava,
+Bravuogn, Filisur;
 g)
 regiun d'ospital dal Surses cun las vischnancas: Beiva, Cunter, Mon, Mulegns,
 Murmarera, Riom-Parsonz, Salouf, Savognin, Sour, Stierva, Tinizong-Rona;
@@ -136,9 +133,9 @@ St. Antönien, Grüsch, Schiers, Seewis;
 i) * regiun d'ospital da la Val Müstair cun la vischnanca da Val Müstair;
 k) * regiun d'ospital dal Puschlav cun las vischnancas: Brusio, Puschlav;
 l) * regiun d'ospital da la Bregaglia cun la vischnanca da Bregaglia;
-m) regiun d'ospital da la Val Mesauc-Calanca cun las vischnancas: Lostallo,
+m) * regiun d'ospital da la Val Mesauc-Calanca cun las vischnancas: Lostallo,
 Mesauc, Soazza, Cama, Grono, Leggia, Roveredo, San Vittore, Verdabbio,
-Arvigo, Braggio, Buseno, Castaneda, Cauco, Rossa, Sta. Maria i.C., Selma.
+Calanca, Buseno, Castaneda, Rossa, Sta. Maria i.C.
 Art. 6 *
 Ospitals publics
 1
@@ -164,6 +161,7 @@ planisaziun concernent la tgira ed assistenza parzialmain staziunara e staziunar
 pazients da lunga durada e da persunas attempadas, concernent la tgira ed assistenza
 a chasa sco er concernent la cussegliaziun per mammas e per babs ston s'organisar
 en moda cunvegnenta.
+
 3
 
 506.000
@@ -873,19 +871,60 @@ obligatoricas tenor la LAMal ha l'uffizi da sanadad il dretg da verifitgar la
 vischnanca da domicil u da dimora da la persuna tractada, e quai a maun d'ina
 procedura d'invista dal register central d'abitantas e d'abitants.
 
-8. Contribuziuns a chasas da medis ed ad assegns
-d'indemnisaziun dals medis *
+8. Instituziuns da l'abitar assistì *
 Art. 29 *
 
 …
 
+Art. 29a *
+Custs da l'assistenza da basa
+1
+Las instituziuns pon metter a quint als abitants ina taxa da di per ils custs da
+l'assistenza da basa tenor l'artitgel 29c alinea 2 litera c.
+Art. 29b *
+Custs supplementars per l'abitar adattà per persunas attempadas
+1
+Las instituziuns pon metter a quint als abitants ina taxa da di per ils custs
+supplementars per l'abitar adattà per persunas attempadas tenor l'artitgel 29c alinea 2
+litera a.
+15
+
+506.000
+Art. 29c *
+Renconuschientscha
+1
+Las instituziuns pon dumandar ina renconuschientscha chantunala.
+2
+La renconuschientscha vegn concedida da l'uffizi cumpetent, sche:
+a)
+ils edifizis correspundan a las normas spezialisadas renconuschidas per
+edifizis senza obstachels;
+b)
+l'instituziun ha almain 6 unitads d'abitar per lieu da domicil;
+c)
+i stat a disposiziun als abitants ina persuna d'assistenza incumbensada da
+l'instituziun per furnir l'assistenza da basa en la dimensiun definida da la
+regenza.
+3
+Il dumber minimal tenor l'alinea 2 litera b po vegnir sutpassà, sche l'instituziun è
+colliada cun ina purschida da la tgira e da l'assistenza staziunara per pazients da
+lunga durada sco er per persunas attempadas al medem lieu.
+Art. 29d *
+Indemnisaziun da las taxas da di cun prestaziuns supplementaras
+1
+Las premissas che las taxas da di imputablas per l'assistenza da basa e ch'ils custs
+supplementars per l'abitar adattà per persunas attempadas possian vegnir
+indemnisads cun las prestaziuns supplementaras èn:
+a)
+la renconuschientscha da l'instituziun tenor l'artitgel 29c;
+b)
+la furniziun da prestaziuns da tgira, d'assistenza e da tegnairchasa tras in
+servetsch da la tgira ed assistenza a chasa u tras ina tgirunza diplomada
+renconuschida.
 Art. 30 *
 
 …
 
-15
-
-506.000
 9. Contribuziuns als servetschs da la tgira ed assistenza a chasa
 sco er a las tgirunzas diplomadas renconuschidas *
 Art. 31
@@ -906,6 +945,10 @@ La regenza fixescha la part ch'il maun public sto pajar vi da las indemnisaziuns
 ch'èn vegnidas concludidas tranter las assicuranzas da malsauns ed ils servetschs da
 la tgira ed assistenza a chasa e las tgirunzas diplomadas u ch'èn vegnidas fixadas
 uffizialmain per las prestaziuns da la tgira acuta e transitorica.
+
+16
+
+506.000
 Art. 31b *
 Custs e participaziun als custs tras ils clients
 1
@@ -944,9 +987,6 @@ a)
 las prestaziuns da tgira;
 b)
 las prestaziuns da la tgira acuta e transitorica;
-16
-
-506.000
 c)
 las prestaziuns da tegnairchasa e d'assistenza;
 d)
@@ -969,6 +1009,10 @@ domicil.
 5
 La regenza po limitar il temp, durant il qual las prestaziuns da tegnairchasa e
 d'assistenza sco er il servetsch da pasts vegnan furnids.
+
+17
+
+506.000
 Art. 31d *
 
 2. servetschs senza ina incarica da prestaziun communala e tgirunzas
@@ -1003,10 +1047,6 @@ Servetschs da la tgira ed assistenza a chasa che han ina incarica da prestaziun
 communala han da furnir tut las prestaziuns tenor l'artitgel 31c alinea 1 a persunas
 cun domicil en lur territori che basegnan tgira ed assistenza e che han il dretg da
 survegnir questas prestaziuns.
-
-17
-
-506.000
 Art. 31f *
 Reducziun da las contribuziuns
 1
@@ -1030,6 +1070,9 @@ relaschà na vegnan betg observadas;
 g) * il dumber fixà da la regenza per plazzas da scolaziun per professiuns dals
 fatgs da sanadad e socials na vegn betg mess a disposiziun.
 
+18
+
+506.000
 10. … *
 Art. 31g *
 
@@ -1059,10 +1102,6 @@ Cun coordinar, cun survegliar e cun conceder contribuziuns ad organisaziuns ed a
 persunas ch'èn activas en ils servetschs da salvament garantescha il chantun che
 persunas disgraziadas, malsaunas u en privel vegnian salvadas en moda uschè
 optimala e svelta sco pussaivel.
-
-18
-
-506.000
 Art. 33 *
 Concept da salvament
 1
@@ -1086,6 +1125,9 @@ Art. 35 *
 
 …
 
+19
+
+506.000
 Art. 36 *
 Servetschs da transport, permissiun
 1
@@ -1118,9 +1160,6 @@ La regenza po approvar l'access da regiuns d'ospital ad in post da coordinaziun
 extrachantunal, sche quai para d'esser cunvegnent per ademplir la finamira dal
 servetsch da salvament en il chantun. Ils custs correspundents van a quint dal
 chantun.
-19
-
-506.000
 Art. 39 *
 
 …
@@ -1144,7 +1183,11 @@ Custs nunincassabels
 Sch'ils custs d'in transport en cas d'urgenza e d'ambulanza sin via ch'è vegnì fatg
 d'ina organisaziun renconuschida èn nunincassabels, van els a donn e cust dal quint
 da gestiun da l'ospital da la regiun d'ospital correspundenta.
+20
+
+506.000
 2
+
 Il chantun po surpigliar ils custs nunincassabels d'acziuns da tschertga, da
 deliberaziun e da salvament da las ulteriuras organisaziuns participadas.
 Art. 43 *
@@ -1177,13 +1220,6 @@ Art. 49 *
 
 …
 
-1)
-
-20
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
-
-506.000
 Art. 49a *
 
 2. ospitals
@@ -1202,8 +1238,15 @@ contribuziuns vegnan fixadas tenor l'artitgel 11 alinea 3, vegnan ellas messas a
 a 100 pertschient. La limitaziun da temp tenor l'alinea 1 na vegn betg applitgada.
 Art. 49b *
 
+1)
+
 …
 
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+21
+
+506.000
 Art. 49c *
 3. chasas da persunas attempadas e da tgira sco er gruppas da tgira
 1
@@ -1227,11 +1270,22 @@ Entrada en vigur
 La regenza fixescha il termin che questa lescha entra en vigur. 1) Sin quest termin è
 abolida la lescha per promover la tgira da malsauns dals 25 d'october 1964. 2)
 Art. 51 *
+
+…
+
+Art. 51a *
+Ospital chantunal dal Grischun
+1
+…*
+2
+La regenza garantescha ch'i sajan represchentadas tuttas duas schlattainas tar sia
+elecziun dals commembers da la fundaziun "ospital chantunal dal Grischun".
+
 1)
 
 2)
 
-…
+22
 
 messa en vigur cun CR dals 10 da december 1979 per il 1. da schaner 1980; tar la revisiun
 parziala dals 24 da settember 1989 ch'è vegnida messa en vigur per il 1. da schaner 1990
@@ -1242,17 +1296,7 @@ l'art. 20 al. 2 revedì, sch'ils projects n'èn anc betg terminads il mument da 
 da questa disposiziun.
 CUL 1964, 537
 
-21
-
 506.000
-Art. 51a *
-Ospital chantunal dal Grischun
-1
-…*
-2
-La regenza garantescha ch'i sajan represchentadas tuttas duas schlattainas tar sia
-elecziun dals commembers da la fundaziun "ospital chantunal dal Grischun".
-
 12. … *
 Art. 52 *
 
@@ -1288,14 +1332,23 @@ repartidas sin ils ospitals somatics publics, e quai resguardond ils cas staziun
 media da la grevezza pro cas dals onns 2005 fin 2009.
 Art. 54 *
 
-1)
-
-22
-
 Disposiziuns transitoricas tar la revisiun parziala dals 31 d'avust
 20121)
 
+Art. 55 *
+
+Disposiziuns transitoricas tar la revisiun parziala dals 8 da december
+2015
+1
+En cas d'instituziuns ch'existan il mument da l'entrada en vigur da la revisiun
+parziala po la renconuschientscha er vegnir concedida, sche betg tut las pretensiuns
+tenor l'artitgel 29c alinea 2 litera a n'èn ademplidas.
+
+1)
+
 Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+23
 
 506.000
 
@@ -1363,6 +1416,8 @@ Conclus
 27-08-2010
 27-08-2010
 
+24
+
 Entrada en vigur
 01-01-1980
 01-01-1990
@@ -1555,8 +1610,6 @@ integraziun
 Publicaziun en la CUL
 -
 
-23
-
 506.000
 Conclus
 27-08-2010
@@ -1625,8 +1678,6 @@ Conclus
 16-06-2011
 31-08-2012
 31-08-2012
-
-24
 
 Entrada en vigur
 01-01-2011
@@ -1835,6 +1886,8 @@ midada
 Publicaziun en la CUL
 -
 
+25
+
 506.000
 Conclus
 31-08-2012
@@ -1883,6 +1936,19 @@ Conclus
 18-11-2014
 18-11-2014
 18-11-2014
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+
+26
 
 Entrada en vigur
 01-01-2013
@@ -1931,6 +1997,17 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Element
 Art. 5 al. 1, a)
@@ -1979,6 +2056,17 @@ Art. 31g
 Art. 31h
 Art. 31i
 Art. 31k
+Art. 5 al. 1, a)
+Art. 5 al. 1, c)
+Art. 5 al. 1, e)
+Art. 5 al. 1, f)
+Art. 5 al. 1, m)
+Titel 8.
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 29d
+Art. 55
 
 Modificaziun
 midada
@@ -2027,6 +2115,17 @@ aboliziun
 aboliziun
 aboliziun
 aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2014-031
@@ -2034,8 +2133,17 @@ Publicaziun en la CUL
 2014-031
 2014-031
 2014-031
-
-25
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 
 506.000
 
@@ -2057,14 +2165,19 @@ Art. 3 al. 5
 Art. 4
 Art. 5
 Art. 5 al. 1, a)
+Art. 5 al. 1, a)
+Art. 5 al. 1, c)
 Art. 5 al. 1, c)
 Art. 5 al. 1, d)
 Art. 5 al. 1, e)
+Art. 5 al. 1, e)
+Art. 5 al. 1, f)
 Art. 5 al. 1, f)
 Art. 5 al. 1, h)
 Art. 5 al. 1, i)
 Art. 5 al. 1, k)
 Art. 5 al. 1, l)
+Art. 5 al. 1, m)
 Art. 6
 Art. 6a
 Art. 7
@@ -2097,13 +2210,6 @@ Art. 18
 Art. 18 al. 1, a)
 Art. 18 al. 1, b)
 Art. 18 al. 1, c)
-Art. 18 al. 3
-Art. 18 al. 4
-Art. 18a
-Art. 18b
-Art. 18c
-
-26
 
 Conclus
 02-12-1979
@@ -2122,14 +2228,19 @@ Conclus
 16-06-2011
 29-08-2005
 31-08-2012
+13-06-2016
 31-08-2012
+13-06-2016
 16-06-2011
 31-08-2012
+13-06-2016
+16-06-2011
+13-06-2016
 16-06-2011
 16-06-2011
 16-06-2011
 16-06-2011
-16-06-2011
+13-06-2016
 16-06-2011
 31-08-2012
 31-08-2012
@@ -2162,11 +2273,6 @@ Conclus
 31-08-2012
 31-08-2012
 31-08-2012
-31-08-2012
-31-08-2012
-16-06-2011
-16-06-2011
-16-06-2011
 
 Entrada en vigur
 01-01-1980
@@ -2185,14 +2291,19 @@ Entrada en vigur
 01-01-2012
 01-01-2006
 01-01-2013
+01-01-2017
 01-01-2013
+01-01-2017
 01-01-2012
 01-01-2013
+01-01-2017
+01-01-2012
+01-01-2017
 01-01-2012
 01-01-2012
 01-01-2012
 01-01-2012
-01-01-2012
+01-01-2017
 01-01-2012
 01-01-2013
 01-01-2013
@@ -2225,11 +2336,6 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2013
-01-01-2013
-01-01-2013
-01-01-2012
-01-01-2012
-01-01-2012
 
 Modificaziun
 emprima versiun
@@ -2256,6 +2362,11 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
 revisiun totala
 aboliziun
 revisiun totala
@@ -2288,17 +2399,24 @@ revisiun totala
 midada
 midada
 aboliziun
-midada
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
 
 Publicaziun en la CUL
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 -
+
+27
 
 506.000
 Element
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 18a
+Art. 18b
+Art. 18c
 Art. 18d
 Art. 18e
 Art. 18e al. 2, i)
@@ -2345,7 +2463,12 @@ Art. 27
 Art. 27 al. 2
 Art. 28
 Titel 8.
+Titel 8.
 Art. 29
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 29d
 Art. 30
 Titel 9.
 Art. 31 al. 1
@@ -2355,18 +2478,15 @@ Art. 31 al. 4
 Art. 31a
 Art. 31b
 Art. 31c
-Art. 31d
-Art. 31e
-Art. 31f
-Art. 31f al. 1, d)
-Art. 31f al. 1, e)
-Art. 31f al. 1, f)
-Art. 31f al. 1, g)
-Titel 10.
-Titel 10.
-Art. 31g
+
+28
 
 Conclus
+31-08-2012
+31-08-2012
+16-06-2011
+16-06-2011
+16-06-2011
 16-06-2011
 16-06-2011
 31-08-2012
@@ -2413,7 +2533,12 @@ Conclus
 16-06-2011
 28-08-2013
 31-08-2012
+13-06-2016
 30-11-2003
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
 30-11-2003
 31-08-2012
 27-08-2010
@@ -2423,18 +2548,13 @@ Conclus
 16-06-2011
 27-08-2010
 27-08-2010
-27-08-2010
-27-08-2010
-13-06-2007
-27-08-2010
-27-08-2010
-27-08-2010
-27-08-2010
-31-08-2012
-18-11-2014
-27-08-2010
 
 Entrada en vigur
+01-01-2013
+01-01-2013
+01-01-2012
+01-01-2012
+01-01-2012
 01-01-2012
 01-01-2012
 01-01-2013
@@ -2481,7 +2601,12 @@ Entrada en vigur
 01-01-2012
 01-01-2014
 01-01-2013
+01-01-2017
 01-01-2004
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 01-01-2004
 01-01-2013
 01-01-2011
@@ -2491,18 +2616,13 @@ Entrada en vigur
 01-01-2012
 01-01-2011
 01-01-2011
-01-01-2011
-01-01-2011
-01-01-2008
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2011
-01-01-2013
-01-01-2016
-01-01-2011
 
 Modificaziun
+midada
+aboliziun
+revisiun totala
+revisiun totala
+revisiun totala
 revisiun totala
 revisiun totala
 midada
@@ -2549,35 +2669,42 @@ revisiun totala
 midada
 revisiun totala
 midada
-aboliziun
-aboliziun
-midada
-midada
-midada
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-integraziun
-midada
-midada
-integraziun
-integraziun
 midada
 aboliziun
 integraziun
+integraziun
+integraziun
+integraziun
+aboliziun
+midada
+midada
+midada
+aboliziun
+aboliziun
+revisiun totala
+revisiun totala
+revisiun totala
 
 Publicaziun en la CUL
-2014-031
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 -
-
-27
 
 506.000
 Element
+Art. 31d
+Art. 31e
+Art. 31f
+Art. 31f al. 1, d)
+Art. 31f al. 1, e)
+Art. 31f al. 1, f)
+Art. 31f al. 1, g)
+Titel 10.
+Titel 10.
+Art. 31g
 Art. 31g
 Art. 31h
 Art. 31h
@@ -2624,10 +2751,19 @@ Art. 52
 Art. 52
 Art. 53
 Art. 54
-
-28
+Art. 55
 
 Conclus
+27-08-2010
+27-08-2010
+13-06-2007
+27-08-2010
+27-08-2010
+27-08-2010
+27-08-2010
+31-08-2012
+18-11-2014
+27-08-2010
 18-11-2014
 27-08-2010
 18-11-2014
@@ -2674,8 +2810,19 @@ Conclus
 31-08-2012
 16-06-2011
 31-08-2012
+13-06-2016
 
 Entrada en vigur
+01-01-2011
+01-01-2011
+01-01-2008
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2011
+01-01-2013
+01-01-2016
+01-01-2011
 01-01-2016
 01-01-2011
 01-01-2016
@@ -2722,8 +2869,19 @@ Entrada en vigur
 01-01-2013
 01-01-2012
 01-01-2013
+01-01-2017
 
 Modificaziun
+revisiun totala
+revisiun totala
+integraziun
+midada
+midada
+integraziun
+integraziun
+midada
+aboliziun
+integraziun
 aboliziun
 integraziun
 aboliziun
@@ -2770,10 +2928,14 @@ revisiun totala
 midada dal titel
 integraziun
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2014-031
 2014-031
 2014-031
 2014-031
--
+2014-031
+2016-014
+
+29

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45456/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz über die Förderung der Krankenpflege und der
 Betreuung von betagten und pflegebedürftigen Personen *
 (Krankenpflegegesetz)
-Vom 2. Dezember 1979 (Stand 1. Januar 2016)
+Vom 2. Dezember 1979 (Stand 1. Januar 2017)
 
 Vom Volke angenommen am 2. Dezember 19791)
 
@@ -23,7 +23,8 @@ Art. 1 *
 Grundsatz
 1
 Der Kanton fördert durch die Planung der stationären Versorgung der Bevölkerung
-und die Gewährung von Beiträgen eine bedarfsgerechte, zweckmässige und wirt schaftliche medizinische Behandlung, Pflege sowie Betreuung von Kranken,
+und die Gewährung von Beiträgen eine bedarfsgerechte, zweckmässige und
+wirtschaftliche medizinische Behandlung, Pflege sowie Betreuung von Kranken,
 Langzeitpatienten und betagten Personen in der notwendigen Qualität. *
 2
 Das Recht des Patienten auf freie Spital- und Heimwahl bleibt gewährleistet.
@@ -83,18 +84,17 @@ Spitalregionen
 1
 Das Kantonsgebiet wird in folgende Spitalregionen eingeteilt:
 a) * Spitalregion Churer Rheintal mit den Gemeinden: Felsberg, Flims, Tamins,
-Trin, Bonaduz, Domat/Ems, Rhäzüns, Chur, Churwalden, Tschiertschen-Praden, Haldenstein, Landquart, Trimmis, Untervaz, Zizers, Fläsch, Jenins, Maienfeld, Malans, Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Peist, St. Peter-Pagig, Vaz/Obervaz, Lantsch/Lenz, Safien, Tenna, Versam;
+Trin, Bonaduz, Domat/Ems, Rhäzüns, Chur, Churwalden, Tschiertschen-Praden, Haldenstein, Landquart, Trimmis, Untervaz, Zizers, Fläsch, Jenins, Maienfeld, Malans, Arosa, Maladers, Vaz/Obervaz, Lantsch/Lenz;
 b)
 Spitalregion Oberengadin mit den Gemeinden: Bever, Celerina/ Schlarigna,
 Madulain, Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, S-chanf,
 Sils i.E./Segl, Silvaplana, Zuoz;
-c) * Spitalregion Engiadina bassa mit den Gemeinden: Ardez, Guarda, Lavin,
-Susch, Tarasp, Zernez, Samnaun, Ftan, Scuol, Sent, Valsot;
+c) * Spitalregion Engiadina Bassa mit den Gemeinden: Zernez, Samnaun, Scuol,
+Valsot;
 d) * Spitalregion Davos mit den Gemeinden: Davos, Schmitten;
-e) * Spitalregion Surselva mit den Gemeinden: Breil/Brigels, Disentis/Mustér, Medel (Lucmagn), Sumvitg, Tujetsch, Trun, Castrisch, Falera, Ilanz, Laax, Ladir,
-Luven, Mundaun, Pitasch, Riein, Ruschein, Sagogn, Schluein, Schnaus, Sevgein, Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin, Suraua, Vals,
-Vella, Vignogn, Vrin, Andiast, Obersaxen, Pigniu, Rueun, Siat,
-Waltensburg/Vuorz, Valendas;
+e) * Spitalregion Surselva mit den Gemeinden: Breil/Brigels, Disentis/Mustér, Medel (Lucmagn), Sumvitg, Tujetsch, Trun, Falera, Ilanz/Glion, Laax, Mundaun,
+Sagogn, Schluein, Lumnezia, Vals, Andiast, Obersaxen, Waltensburg/Vuorz,
+Safiental;
 
 2
 
@@ -102,9 +102,8 @@ Waltensburg/Vuorz, Valendas;
 f) *
 
 Spitalregion Heinzenberg/Domleschg/Hinterrhein/Albula mit den Gemeinden:
-Avers, Almens, Fürstenau, Paspels, Pratval, Rodels, Rothenbrunnen, Scharans,
-Sils i.D., Tomils, Hinterrhein, Nufenen, Splügen, Sufers, Andeer, Casti-Wergenstein, Donat, Ferrera, Lohn, Mathon, Rongellen, Zillis-Reischen, Cazis,
-Flerden, Masein, Thusis, Tschappina, Urmein, Mutten, Alvaschein, Tiefencastel, Alvaneu, Brienz/Brinzauls, Surava, Bergün/Bravuogn, Filisur;
+Avers, Domleschg, Fürstenau, Rothenbrunnen, Scharans, Sils i.D., Hinterrhein, Nufenen, Splügen, Sufers, Andeer, Casti-Wergenstein, Donat, Ferrera, Lohn, Mathon, Rongellen, Zillis-Reischen, Cazis, Flerden, Masein, Thusis,
+Tschappina, Urmein, Mutten, Alvaschein, Tiefencastel, Alvaneu, Brienz/Brinzauls, Surava, Bergün/Bravuogn, Filisur;
 g)
 Spitalregion Oberhalbstein mit den Gemeinden: Bivio, Cunter, Marmorera,
 Mon, Mulegns, Riom-Parsonz, Salouf, Savognin, Stierva, Sur, Tinizong-Rona;
@@ -113,9 +112,9 @@ Schiers, Seewis i.P.;
 i) * Spitalregion Val Müstair mit der Gemeinde Val Müstair;
 k) * Spitalregion Poschiavo mit den Gemeinden: Brusio, Poschiavo;
 l) * Spitalregion Bergell mit der Gemeinde Bregaglia;
-m) Spitalregion Mesolcina-Calanca mit den Gemeinden: Lostallo, Mesocco,
-Soazza, Cama, Grono, Leggia, Roveredo, San Vittore, Verdabbio, Arvigo,
-Braggio, Buseno, Castaneda, Cauco, Rossa, Sta. Maria i.C., Selma.
+m) * Spitalregion Mesolcina-Calanca mit den Gemeinden: Lostallo, Mesocco,
+Soazza, Cama, Grono, Leggia, Roveredo, San Vittore, Verdabbio, Calanca,
+Buseno, Castaneda, Rossa, Sta. Maria i.C.
 Art. 6 *
 Öffentliche Spitäler
 1
@@ -322,8 +321,7 @@ Art. 15 *
 Art. 16 *
 Leistungsvereinbarungen
 1
-Die Regierung vereinbart in einer Leistungsvereinbarung mit den öffentlichen
-Spitälern:
+Die Regierung vereinbart in einer Leistungsvereinbarung mit den öffentlichen Spitälern:
 a)
 die beitragsberechtigten stationären UVG-, IVG- und MVG-Pflichtleistungen;
 b)
@@ -350,8 +348,7 @@ Kantons- und Gemeindebeiträge
 1
 Die Beiträge des Kantons und der Gemeinden setzen sich zusammen:
 a) * aus dem Anteil der öffentlichen Hand an den zwischen den Krankenversicherern und den Spitälern und Geburtshäusern vereinbarten oder hoheitlich festgelegten Vergütungen für stationäre KVG-Pflichtleistungen;
-b) * aus den Beiträgen an die öffentlichen Spitäler für medizinische Leistungen
-gemäss Artikel 16 Absatz 1 Litera a, für welche die Patienten beziehungsweise
+b) * aus den Beiträgen an die öffentlichen Spitäler für medizinische Leistungen gemäss Artikel 16 Absatz 1 Litera a, für welche die Patienten beziehungsweise
 deren Versicherer aufgrund gesetzlicher Vorschriften oder eines hoheitlich
 festgelegten Tarifs keinen die betriebswirtschaftlich notwendigen Kosten deckenden Preis bezahlen;
 c) * …
@@ -425,7 +422,9 @@ Notfall- und Krankentransport
 1
 Die Regierung teilt den Gesamtkredit für den Anteil des Kantons an den Beiträgen
 des Kantons und der Gemeinden für den Notfall- und Krankentransportdienst unter
-Berücksichtigung des Rettungskonzepts sowie des Kostendeckungsgrades bei wirtschaftlicher Führung und angemessener Ausgestaltung und Organisation des Rettungsdienstes auf die Spitäler und auf die Spitalregion Mesolcina-Calanca auf.
+Berücksichtigung des Rettungskonzepts sowie des Kostendeckungsgrades bei
+wirtschaftlicher Führung und angemessener Ausgestaltung und Organisation des
+Rettungsdienstes auf die Spitäler und auf die Spitalregion Mesolcina-Calanca auf.
 Art. 18d *
 Universitäre Lehre und Forschung
 1
@@ -438,8 +437,7 @@ Art. 18e *
 Gemeinwirtschaftliche Leistungen
 1
 Die Regierung teilt den Gesamtkredit für den Anteil des Kantons an den Beiträgen
-des Kantons und der Gemeinden für gemeinwirtschaftliche Leistungen unter
-Berücksichtigung der Leistungsvereinbarungen, der bei wirtschaftlicher Führung ungedeckten Kosten der gemeinwirtschaftlichen Leistungen sowie der Einnahmen aus
+des Kantons und der Gemeinden für gemeinwirtschaftliche Leistungen unter Berücksichtigung der Leistungsvereinbarungen, der bei wirtschaftlicher Führung ungedeckten Kosten der gemeinwirtschaftlichen Leistungen sowie der Einnahmen aus
 der Behandlung von Halbprivat- und Privatpatienten und von Selbstzahlern auf die
 einzelnen Spitäler auf.
 2
@@ -728,11 +726,50 @@ Zur Überprüfung der Beitragspflicht der öffentlichen Hand an die KVG-Pflichtl
 Einwohnerregister die Niederlassungs- oder Aufenthaltsgemeinde der behandelten
 Person abzufragen.
 
-8. Beiträge an Arzthäuser und Arztwartgelder *
+8. Einrichtungen des betreuten Wohnens *
 Art. 29 *
 
 …
 
+Art. 29a *
+Kosten der Grundbetreuung
+1
+Die Einrichtungen können den Bewohnern für die Kosten der Grundbetreuung gemäss Artikel 29c Absatz 2 Litera c eine Tagestaxe verrechnen.
+Art. 29b *
+Mehrkosten für altersgerechtes Wohnen
+1
+Die Einrichtungen können den Bewohnern für die Mehrkosten der altersgerechten
+Wohnung gemäss Artikel 29c Absatz 2 Litera a eine Tagestaxe verrechnen.
+Art. 29c *
+Anerkennung
+1
+Die Einrichtungen können eine kantonale Anerkennung beantragen.
+2
+Die Anerkennung wird durch das zuständige Amt gewährt, wenn:
+a)
+die Bauten den anerkannten Fachnormen für hindernisfreie Bauten entsprechen;
+b)
+die Einrichtung mindestens sechs Wohneinheiten pro Standort umfasst;
+c)
+den Bewohnern für die Grundbetreuung eine von der Einrichtung beauftragte
+Betreuungsperson in dem von der Regierung definierten Umfang zur Verfügung steht.
+
+15
+
+506.000
+3
+
+Die Mindestzahl gemäss Absatz 2 Litera b kann unterschritten werden, wenn die
+Einrichtung an ein Angebot für die stationäre Pflege und Betreuung von Langzeitpa tienten und betagten Personen am gleichen Standort angeschlossen ist.
+Art. 29d *
+Vergütung der Tagestaxen durch Ergänzungsleistungen
+1
+Voraussetzung für die Vergütung der anrechenbaren Tagestaxen für die Grundbetreuung und die Mehrkosten der altersgerechten Wohnung durch Ergänzungsleistungen sind:
+a)
+die Anerkennung der Einrichtung gemäss Artikel 29c;
+b)
+der Bezug von pflegerischen, betreuerischen oder hauswirtschaftlichen Leistungen durch einen Dienst der häuslichen Pflege und Betreuung oder durch
+eine anerkannte Pflegefachperson.
 Art. 30 *
 
 …
@@ -755,10 +792,6 @@ Anteil der öffentlichen Hand
 1
 Die Regierung legt den Anteil der öffentlichen Hand an den zwischen den Krankenversicherern und den Diensten der häuslichen Pflege und Betreuung und den
 Pflegefachpersonen vereinbarten oder hoheitlich festgelegten Vergütungen der Leistungen der Akut- und Übergangspflege fest.
-
-15
-
-506.000
 Art. 31b *
 Kosten und Kostenbeteiligung der Klienten
 1
@@ -768,7 +801,12 @@ a)
 Pflegeleistungen;
 b)
 Leistungen der Akut- und Übergangspflege.
+
+16
+
+506.000
 2
+
 Sie legt zusätzlich für die Dienste der häuslichen Pflege und Betreuung mit kom munalem Leistungsauftrag die anerkannten Kosten und die maximale Kostenbeteiligung der Klienten fest für:
 a)
 die hauswirtschaftlichen und betreuerischen Leistungen;
@@ -808,10 +846,6 @@ Festlegung berücksichtigt die Regierung die gegenüber dem Basisjahr durch exog
 Beitragspflichtig ist die Gemeinde, in welcher der Klient seinen Wohnsitz hat.
 5
 Die Regierung kann den zeitlichen Umfang der hauswirtschaftlichen und betreuerischen Leistungen und des Mahlzeitendienstes begrenzen.
-
-16
-
-506.000
 Art. 31d *
 
 2. Dienste ohne kommunalen Leistungsauftrag und anerkannte Pflegefachpersonen
@@ -822,7 +856,12 @@ a)
 die Pflegeleistungen;
 b)
 die Leistungen der Akut- und Übergangspflege.
+
+17
+
+506.000
 2
+
 Der Beitrag des Kantons und der Gemeinden beträgt 55 Prozent beziehungsweise
 45 Prozent der pro Leistungskategorie nicht durch die obligatorische Krankenpflegeversicherung und die maximale Kostenbeteiligung der Klienten gedeckten anerkannten Kosten.
 3
@@ -856,9 +895,6 @@ f) * die von der Regierung erlassenen Vorschriften über die Betriebsführung un
 Rechnungslegung nicht eingehalten werden;
 g) * die von der Regierung festgelegte Anzahl Ausbildungsplätze für Gesundheitsund Sozialberufe nicht zur Verfügung gestellt wird.
 
-17
-
-506.000
 10. … *
 Art. 31g *
 
@@ -872,6 +908,9 @@ Art. 31i *
 
 …
 
+18
+
+506.000
 Art. 31k *
 
 …
@@ -903,11 +942,8 @@ Beteiligung wird von der Regierung festgelegt. Der festgelegte Betrag ist vom Sp
 in Rechnung zu stellen und an die Koordinationsstelle weiterzuleiten. *
 Art. 35 *
 
-18
-
 …
 
-506.000
 Art. 36 *
 Transportdienste, Bewilligung
 1
@@ -917,6 +953,10 @@ Der Notfall- und Krankentransport ausserhalb der Strasse und die Ortung, Rettung
 und Bergung von sich in Gefahr befindenden Personen obliegt den von der Regierung anerkannten privaten und öffentlichen Institutionen des Rettungswesens.
 3
 Der gewerbsmässige Transport von Kranken und Verunfallten bedarf einer Bewilligung.
+
+19
+
+506.000
 Art. 37 *
 
 …
@@ -952,10 +992,6 @@ Krankentransportes auf der Strasse uneinbringlich, so gehen diese zu Lasten der
 Betriebsrechnung des Spitals der betreffenden Spitalregion.
 2
 Der Kanton kann uneinbringliche Kosten von Such-, Bergungs- und Rettungsaktionen der übrigen beteiligten Organisationen übernehmen.
-
-19
-
-506.000
 Art. 43 *
 
 …
@@ -973,6 +1009,9 @@ Art. 46 *
 
 …
 
+20
+
+506.000
 13. Schlussbestimmungen *
 Art. 47 *
 
@@ -1001,15 +1040,8 @@ gemäss Artikel 11 Absatz 3 werden sie zu 100 Prozent angerechnet. Die zeitliche
 Beschränkung gemäss Absatz 1 findet nicht Anwendung.
 Art. 49b *
 
-1)
-
-20
-
 …
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-506.000
 Art. 49c *
 3. Alters- und Pflegeheime und Pflegegruppen
 1
@@ -1024,6 +1056,14 @@ Art. 49d *
 Art. 49e *
 1
 An Bauprojekte, welche vor Inkrafttreten der Teilrevision eine definitive Beitragszusicherung der Regierung erhalten haben, werden Investitionsbeiträge nach bisherigem Recht ausgerichtet.
+
+1)
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+21
+
+506.000
 Art. 50 *
 Inkrafttreten
 1
@@ -1041,27 +1081,13 @@ Kantonsspital Graubünden
 Die Regierung stellt sicher, dass bei den von ihr gewählten Stiftungsratsmitgliedern
 der Stiftung „Kantonsspital Graubünden“ beide Geschlechter vertreten sind.
 
-1)
-
-2)
-
-Mit RB vom 10. Dezember 1979 auf den 1. Januar 1980 in Kraft gesetzt; zur Teilrevision
-vom 24. September 1989, die auf den 1. Januar 1990 in Kraft gesetzt wurde, gehört folgende Übergangsbestimmung: Die Teilrevision wird nach der Annahme durch das Volk von der
-Regierung in Kraft gesetzt. Für Projekte, die nach dem 31. Dezember 1985 angemeldet
-worden sind und keine Bundesbeiträge mehr erhalten, gilt der revidierte Art. 20 Abs. 2, sofern die Projekte zum Zeitpunkt der Inkraftsetzung dieser Bestimmung noch nicht abgeschlossen sind.
-AGS 1964, 537
-
-21
-
-506.000
 12. … *
 Art. 52 *
 
 Übergangsbestimmungen zur Teilrevision vom 16. Juni 2011
 1. Beitragsberechtigte Leistungsangebote der Spitäler und Geburtshäuser *
 1
-Im ersten Jahr nach dem Inkrafttreten der Teilrevision gelten die Leistungen
-gemäss Artikel 6a Absatz 2 im bisherigen Rahmen als beitragsberechtigt.
+Im ersten Jahr nach dem Inkrafttreten der Teilrevision gelten die Leistungen gemäss Artikel 6a Absatz 2 im bisherigen Rahmen als beitragsberechtigt.
 2
 Die Aufteilung des vom Grossen Rat festgelegten Gesamtkredits für gemeinwirtschaftliche Leistungen auf die einzelnen Spitäler erfolgt im ersten Jahr nach dem In krafttreten der Teilrevision gemäss dem von der Regierung im Jahr 2011 angewen deten Schlüssel.
 Art. 53 *
@@ -1071,20 +1097,42 @@ Der Ausgleich der Investitionsbeiträge des Kantons an die Spitäler gemäss Art
 fortgeführt. Der Ausgleich erfolgt pro rata temporis durch eine Verrechnung mit dem
 Beitrag des Kantons für gemeinwirtschaftliche Leistungen beziehungsweise einen
 Zuschlag auf diesen Beitrag.
+
+1)
+
+2)
+
+22
+
+Mit RB vom 10. Dezember 1979 auf den 1. Januar 1980 in Kraft gesetzt; zur Teilrevision
+vom 24. September 1989, die auf den 1. Januar 1990 in Kraft gesetzt wurde, gehört folgende Übergangsbestimmung: Die Teilrevision wird nach der Annahme durch das Volk von der
+Regierung in Kraft gesetzt. Für Projekte, die nach dem 31. Dezember 1985 angemeldet
+worden sind und keine Bundesbeiträge mehr erhalten, gilt der revidierte Art. 20 Abs. 2, sofern die Projekte zum Zeitpunkt der Inkraftsetzung dieser Bestimmung noch nicht abgeschlossen sind.
+AGS 1964, 537
+
+506.000
 2
+
 Spitäler, denen in Anwendung von Artikel 49a Absatz 2 Beiträge ausgerichtet wurden, haben diese dem Kanton nach Abzug der gemäss Artikel 11 Absatz 3 berechne ten jährlichen Investitionsbeiträge zu 75 Prozent zu erstatten. Der Rückerstattungsmodus wird zwischen den Spitälern und dem Kanton vereinbart.
 3
 Die gemäss Absatz 2 rückerstatteten Investitionsbeiträge werden unter Berücksichtigung der stationären Fälle und der mittleren Fallschwere der Jahre 2005 bis 2009
 auf die öffentlichen akutsomatischen Spitäler verteilt.
 Art. 54 *
 
-1)
-
-22
-
 Übergangsbestimmungen zur Teilrevision vom 31. August 20121)
 
+Art. 55 *
+Übergangsbestimmungen zur Teilrevision vom 8. Dezember 2015
+1
+Bei Einrichtungen, die im Zeitpunkt des Inkrafttretens der Teilrevision bestehen,
+kann die Anerkennung auch gewährt werden, wenn nicht alle Anforderungen gemäss
+Artikel 29c Absatz 2 Litera a erfüllt sind.
+
+1)
+
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+23
 
 506.000
 
@@ -1152,6 +1200,8 @@ Beschluss
 27.08.2010
 27.08.2010
 
+24
+
 Inkrafttreten
 01.01.1980
 01.01.1990
@@ -1344,8 +1394,6 @@ eingefügt
 AGS Fundstelle
 -
 
-23
-
 506.000
 Beschluss
 27.08.2010
@@ -1414,8 +1462,6 @@ Beschluss
 16.06.2011
 31.08.2012
 31.08.2012
-
-24
 
 Inkrafttreten
 01.01.2011
@@ -1624,6 +1670,8 @@ geändert
 AGS Fundstelle
 -
 
+25
+
 506.000
 Beschluss
 31.08.2012
@@ -1672,6 +1720,19 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+
+26
 
 Inkrafttreten
 01.01.2013
@@ -1720,6 +1781,17 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 5 Abs. 1, a)
@@ -1768,6 +1840,17 @@ Art. 31g
 Art. 31h
 Art. 31i
 Art. 31k
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, f)
+Art. 5 Abs. 1, m)
+Titel 8.
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 29d
+Art. 55
 
 Änderung
 geändert
@@ -1816,6 +1899,17 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2014-031
@@ -1823,8 +1917,17 @@ AGS Fundstelle
 2014-031
 2014-031
 2014-031
-
-25
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 
 506.000
 
@@ -1846,14 +1949,19 @@ Art. 3 Abs. 5
 Art. 4
 Art. 5
 Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, c)
 Art. 5 Abs. 1, c)
 Art. 5 Abs. 1, d)
 Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, f)
 Art. 5 Abs. 1, f)
 Art. 5 Abs. 1, h)
 Art. 5 Abs. 1, i)
 Art. 5 Abs. 1, k)
 Art. 5 Abs. 1, l)
+Art. 5 Abs. 1, m)
 Art. 6
 Art. 6a
 Art. 7
@@ -1886,13 +1994,6 @@ Art. 18
 Art. 18 Abs. 1, a)
 Art. 18 Abs. 1, b)
 Art. 18 Abs. 1, c)
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 18a
-Art. 18b
-Art. 18c
-
-26
 
 Beschluss
 02.12.1979
@@ -1911,14 +2012,19 @@ Beschluss
 16.06.2011
 29.08.2005
 31.08.2012
+13.06.2016
 31.08.2012
+13.06.2016
 16.06.2011
 31.08.2012
+13.06.2016
+16.06.2011
+13.06.2016
 16.06.2011
 16.06.2011
 16.06.2011
 16.06.2011
-16.06.2011
+13.06.2016
 16.06.2011
 31.08.2012
 31.08.2012
@@ -1951,11 +2057,6 @@ Beschluss
 31.08.2012
 31.08.2012
 31.08.2012
-31.08.2012
-31.08.2012
-16.06.2011
-16.06.2011
-16.06.2011
 
 Inkrafttreten
 01.01.1980
@@ -1974,14 +2075,19 @@ Inkrafttreten
 01.01.2012
 01.01.2006
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2012
 01.01.2013
+01.01.2017
+01.01.2012
+01.01.2017
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
+01.01.2017
 01.01.2012
 01.01.2013
 01.01.2013
@@ -2014,11 +2120,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
 Erstfassung
@@ -2045,6 +2146,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -2077,17 +2183,24 @@ totalrevidiert
 geändert
 geändert
 aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
 
 AGS Fundstelle
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 -
+
+27
 
 506.000
 Element
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18a
+Art. 18b
+Art. 18c
 Art. 18d
 Art. 18e
 Art. 18e Abs. 2, i)
@@ -2134,7 +2247,12 @@ Art. 27
 Art. 27 Abs. 2
 Art. 28
 Titel 8.
+Titel 8.
 Art. 29
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 29d
 Art. 30
 Titel 9.
 Art. 31 Abs. 1
@@ -2144,18 +2262,15 @@ Art. 31 Abs. 4
 Art. 31a
 Art. 31b
 Art. 31c
-Art. 31d
-Art. 31e
-Art. 31f
-Art. 31f Abs. 1, d)
-Art. 31f Abs. 1, e)
-Art. 31f Abs. 1, f)
-Art. 31f Abs. 1, g)
-Titel 10.
-Titel 10.
-Art. 31g
+
+28
 
 Beschluss
+31.08.2012
+31.08.2012
+16.06.2011
+16.06.2011
+16.06.2011
 16.06.2011
 16.06.2011
 31.08.2012
@@ -2202,7 +2317,12 @@ Beschluss
 16.06.2011
 28.08.2013
 31.08.2012
+13.06.2016
 30.11.2003
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
 30.11.2003
 31.08.2012
 27.08.2010
@@ -2212,18 +2332,13 @@ Beschluss
 16.06.2011
 27.08.2010
 27.08.2010
-27.08.2010
-27.08.2010
-13.06.2007
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-31.08.2012
-18.11.2014
-27.08.2010
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2013
@@ -2270,7 +2385,12 @@ Inkrafttreten
 01.01.2012
 01.01.2014
 01.01.2013
+01.01.2017
 01.01.2004
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2004
 01.01.2013
 01.01.2011
@@ -2280,18 +2400,13 @@ Inkrafttreten
 01.01.2012
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2016
-01.01.2011
 
 Änderung
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
 totalrevidiert
 totalrevidiert
 geändert
@@ -2338,35 +2453,42 @@ totalrevidiert
 geändert
 totalrevidiert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
 
 AGS Fundstelle
-2014-031
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 -
-
-27
 
 506.000
 Element
+Art. 31d
+Art. 31e
+Art. 31f
+Art. 31f Abs. 1, d)
+Art. 31f Abs. 1, e)
+Art. 31f Abs. 1, f)
+Art. 31f Abs. 1, g)
+Titel 10.
+Titel 10.
+Art. 31g
 Art. 31g
 Art. 31h
 Art. 31h
@@ -2413,10 +2535,19 @@ Art. 52
 Art. 52
 Art. 53
 Art. 54
-
-28
+Art. 55
 
 Beschluss
+27.08.2010
+27.08.2010
+13.06.2007
+27.08.2010
+27.08.2010
+27.08.2010
+27.08.2010
+31.08.2012
+18.11.2014
+27.08.2010
 18.11.2014
 27.08.2010
 18.11.2014
@@ -2463,8 +2594,19 @@ Beschluss
 31.08.2012
 16.06.2011
 31.08.2012
+13.06.2016
 
 Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2016
+01.01.2011
 01.01.2016
 01.01.2011
 01.01.2016
@@ -2511,8 +2653,19 @@ Inkrafttreten
 01.01.2013
 01.01.2012
 01.01.2013
+01.01.2017
 
 Änderung
+totalrevidiert
+totalrevidiert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -2559,10 +2712,14 @@ totalrevidiert
 Titel geändert
 eingefügt
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2014-031
 2014-031
 2014-031
 2014-031
--
+2014-031
+2016-014
+
+29

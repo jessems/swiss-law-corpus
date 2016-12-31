@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45456/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/45458/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Legge sulla promozione della cura degli ammalati e
 dell'assistenza alle persone anziane e bisognose di cure *
 (Legge sulla cura degli ammalati)
-del 2 dicembre 1979 (stato 1 gennaio 2016)
+del 2 dicembre 1979 (stato 1 gennaio 2017)
 
 accettata dal Popolo il 2 dicembre 19791)
 
@@ -81,26 +81,26 @@ Regioni ospedaliere
 1
 Il territorio cantonale viene suddiviso nelle seguenti regioni ospedaliere:
 a) * Regione ospedaliera Churer Rheintal con i comuni: Felsberg, Flims, Tamins,
-Trin, Bonaduz, Domat/Ems, Rhäzüns, Coira, Churwalden, Tschiertschen-Praden, Haldenstein, Landquart, Trimmis, Untervaz, Zizers, Fläsch, Jenins, Maienfeld, Malans, Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Peist, St. Peter-Pagig, Vaz/Obervaz, Lantsch/Lenz, Safien, Tenna, Versam;
+Trin, Bonaduz, Domat/Ems, Rhäzüns, Coira, Churwalden, Tschiertschen-Praden, Haldenstein, Landquart, Trimmis, Untervaz, Zizers, Fläsch, Jenins, Maienfeld, Malans, Arosa, Maladers, Vaz/Obervaz, Lantsch/Lenz;
 b)
 Regione ospedaliera Oberengadin con i comuni: Bever, Celerina/Schlarigna,
 Madulain, Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, S-chanf,
 Sils i.E./Segl, Silvaplana, Zuoz;
-c) * Regione ospedaliera Engiadina bassa con i comuni: Ardez, Guarda, Lavin, Susch, Tarasp, Zernez, Samnaun, Ftan, Scuol, Sent, Valsot;
+c) * Regione ospedaliera Engiadina Bassa con i comuni: Zernez, Samnaun, Scuol,
+Valsot;
 d) * Regione ospedaliera Davos con i comuni: Davos, Schmitten;
-e) * Regione ospedaliera Surselva con i comuni: Breil/Brigels, Disentis/ Mustér,
-Medel (Lucmagn), Sumvitg, Tujetsch, Trun, Castrisch, Falera, Ilanz, Laax,
-Ladir, Luven, Mundaun, Pitasch, Riein, Ruschein, Sagogn, Schluein, Schnaus,
-Sevgein, Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin, Suraua,
-Vals, Vella, Vignogn, Vrin, Andiast, Obersaxen, Pigniu, Rueun, Siat, Waltensburg/Vuorz, Valendas;
+e) * Regione ospedaliera Surselva con i comuni: Breil/Brigels, Disentis/Mustér,
+Medel (Lucmagn), Sumvitg, Tujetsch, Trun, Falera, Ilanz/Glion, Laax, Mundaun, Sagogn, Schluein, Lumnezia, Vals, Andiast, Obersaxen,
+Waltensburg/Vuorz, Safiental;
+f) * Regione ospedaliera Heinzenberg/Domleschg/Hinterrhein/Albula con i comuni: Avers, Domleschg, Fürstenau, Rothenbrunnen, Scharans, Sils i.D., Hinterrhein, Nufenen, Splügen, Sufers, Andeer, Casti-Wergenstein, Donat, Ferrera,
+Lohn, Mathon, Rongellen, Zillis-Reischen, Cazis, Flerden, Masein, Thusis,
+Tschappina, Urmein, Mutten, Alvaschein, Tiefencastel, Alvaneu, Brienz/Brinzauls, Surava, Bergün/Bravuogn, Filisur;
 
 2
 
 506.000
-f) *
-
-Regione ospedaliera Heinzenberg/Domleschg/Hinterrhein/Albula con i comuni: Avers, Almens, Fürstenau, Paspels, Pratval, Rodels, Rothenbrunnen, Scharans, Sils i.D., Tomils, Hinterrhein, Nufenen, Splügen, Sufers, Andeer, CastiWergenstein, Donat, Ferrera, Lohn, Mathon, Rongellen, Zillis-Reischen, Cazis, Flerden, Masein, Thusis, Tschappina, Urmein, Mutten, Alvaschein, Tiefencastel, Alvaneu, Brienz/Brinzauls, Surava, Bergün/Bravuogn, Filisur;
 g)
+
 Regione ospedaliera Oberhalbstein con i comuni: Bivio, Cunter, Marmorera,
 Mon, Mulegns, Riom-Parsonz, Salouf, Savognin, Stierva, Sur, Tinizong-Rona;
 h) * Regione ospedaliera Prättigau con i comuni: Fideris, Furna, Jenaz, Klosters-Serneus, Conters i.P., Küblis, Saas i. P., Luzein, St. Antönien, Grüsch,
@@ -108,9 +108,9 @@ Schiers, Seewis i.P.;
 i) * Regione ospedaliera Val Müstair con il Comune di Val Müstair;
 k) * Regione ospedaliera Poschiavo con i comuni: Brusio, Poschiavo;
 l) * Regione ospedaliera Bregaglia con il Comune di Bregaglia;
-m) Regione ospedaliera Mesolcina-Calanca con i comuni: Lostallo, Mesocco,
-Soazza, Cama, Grono, Leggia, Roveredo, San Vittore, Verdabbio, Arvigo,
-Braggio, Buseno, Castaneda, Cauco, Rossa, Sta. Maria i.C., Selma.
+m) * Regione ospedaliera Mesolcina-Calanca con i comuni: Lostallo, Mesocco,
+Soazza, Cama, Grono, Leggia, Roveredo, San Vittore, Verdabbio, Calanca,
+Buseno, Castaneda, Rossa, Sta. Maria i.C.
 Art. 6 *
 Ospedali pubblici
 1
@@ -138,12 +138,7 @@ Se un'istituzione sostenuta dal Cantone con sussidi edilizi viene destinata ad a
 scopo, per ogni anno che manca al raggiungimento dei 25 anni dalla garanzia del
 sussidio deve essere rimborsato il quattro percento del sussidio erogato. Il Governo
 stabilisce l'importo da rimborsare.
-
-3
-
-506.000
 2
-
 Per quanto attiene alle domande di restituzione sussiste un diritto di pegno legale
 del Cantone successivo agli aggravi iscritti giusta l'articolo 836 del Codice civile
 svizzero. Il diritto di pegno dev'essere iscritto nel registro fondiario.
@@ -151,6 +146,9 @@ svizzero. Il diritto di pegno dev'essere iscritto nel registro fondiario.
 In caso di destinazioni ad altro scopo che rientrano nell'interesse del Cantone, il
 Governo può prescindere da un rimborso.
 
+3
+
+506.000
 2. Pianificazione ospedaliera ed elenco degli ospedali *
 Art. 9 *
 Pianificazione ospedaliera
@@ -188,10 +186,6 @@ essere conferiti mandati di prestazioni che superano il bisogno.
 5
 Agli ospedali non è permesso, al di fuori dei loro spazi, fornire o fare in modo che
 vengano fornite prestazioni mediche che rientrano nel mandato di prestazioni.
-
-4
-
-506.000
 Art. 10a *
 2. Requisiti per il conferimento di mandati di prestazioni
 1
@@ -205,7 +199,11 @@ infrastruttura sufficiente per adempiere il mandato di prestazioni;
 c)
 esercizio a proprio nome e per proprio conto delle capacità di trattamento e
 diagnostiche necessarie per fornire le prestazioni mediche al paziente;
+4
+
+506.000
 d)
+
 utilizzo per lo scopo previsto della parte delle tariffe destinata agli investimenti;
 e)
 partecipazione a misurazioni della qualità a livello svizzero;
@@ -245,10 +243,6 @@ Art. 10c *
 4. Disdetta del mandato di prestazioni
 1
 Il Governo e gli ospedali possono disdire per la fine di un anno il mandato di pre stazioni, nel rispetto di un termine di disdetta di dodici mesi.
-
-5
-
-506.000
 Art. 10d *
 5. Sanzioni
 1
@@ -264,7 +258,11 @@ non fornisce le prestazioni per garantire l'assistenza sanitaria prescrittegli d
 Governo in virtù dell'articolo 10b capoverso 2;
 d)
 non rispetta le disposizioni del diritto in materia di appalti pubblici.
+5
+
+506.000
 2
+
 Il Governo può inoltre stralciare l'ospedale dall'elenco degli ospedali oppure adeguare il mandato di prestazioni conferitogli.
 Art. 10e *
 Pianificazione ed elenco delle case di cura
@@ -310,9 +308,6 @@ Art. 14 *
 
 …
 
-6
-
-506.000
 Art. 15 *
 
 …
@@ -324,11 +319,15 @@ Accordi di prestazioni
 In un accordo di prestazioni con gli ospedali pubblici il Governo stabilisce:
 a)
 le prestazioni stazionarie obbligatorie LAINF, LAI e LAM aventi diritto a sussidi;
+6
+
+506.000
 b)
-il mandato nei settori della formazione universitaria e della ricerca;
 c)
-le prestazioni economicamente di interesse generale aventi diritto a sussidi;
 d)
+
+il mandato nei settori della formazione universitaria e della ricerca;
+le prestazioni economicamente di interesse generale aventi diritto a sussidi;
 le prestazioni nel settore del servizio pre-ospedaliero di soccorso e trasporto
 sanitario aventi diritto a sussidi.
 2
@@ -369,11 +368,7 @@ economicamente di interesse generale;
 g)
 dei sussidi agli ospedali psichiatrici pubblici per prestazioni economicamente
 di interesse generale;
-7
-
-506.000
 h)
-
 dei sussidi a ospedali privati ed extracantonali per garantire l'assistenza sanitaria.
 2
 I sussidi a prestazioni stazionarie vengono versati unicamente se il trattamento stazionario è indicato per motivi medici.
@@ -382,6 +377,10 @@ I sussidi per prestazioni conformemente all'articolo 16 capoverso 1 lettera a ri
 Cantone. *
 4
 …*
+
+7
+
+506.000
 Art. 18a *
 2. Ripartizione dei sussidi tra Cantone e comuni
 1
@@ -417,10 +416,6 @@ agli ospedali pubblici per prestazioni economicamente di interesse generale;
 d)
 il credito globale per i sussidi del Cantone a ospedali privati ed extracantonali
 per garantire l'assistenza sanitaria.
-
-8
-
-506.000
 Art. 18c *
 Servizio pre-ospedaliero di soccorso e trasporto sanitario
 1
@@ -434,8 +429,13 @@ Il Governo ripartisce come segue tra i singoli ospedali il credito globale per i
 a)
 ospedali nel Cantone: in particolare in considerazione dell'accordo di prestazioni, dei costi e delle prestazioni dichiarati, nonché del numero di impieghi
 dell'anno precedente;
+8
+
+506.000
 b)
+
 ospedali fuori Cantone: secondo accordo intercantonale.
+
 Art. 18e *
 Prestazioni economicamente di interesse generale
 1
@@ -473,11 +473,7 @@ nonché per le prestazioni economicamente di interesse generale se:
 a)
 l'ospedale non fornisce le prestazioni conformemente ai requisiti relativi alla
 qualità della struttura posti alla base dell'autorizzazione d'esercizio;
-9
-
-506.000
 b)
-
 l'ospedale presenta in modo incompleto, con errori o in ritardo i dati relativi
 alle spese e alle prestazioni;
 c)
@@ -494,7 +490,12 @@ Approvazione delle tariffe
 I contratti tariffali sottoposti al Governo per approvazione, oltre ai requisiti prescritti dalla Confederazione devono contenere:
 a)
 meccanismi adatti a evitare un ingiustificato aumento della quantità;
+
+9
+
+506.000
 b)
+
 una regolamentazione conforme al diritto in materia di protezione dei dati
 concernente la trasmissione agli assicuratori malattia dei dati relativi ai pazienti;
 c)
@@ -526,12 +527,7 @@ I comuni provvedono a un'offerta sufficiente per la cura e l'assistenza semistaz
 Essi mettono a punto una pianificazione del fabbisogno che corrisponda alle necessità regionali.
 3
 Il Governo può, dopo aver interpellato i comuni, definire regioni di pianificazione. *
-
-10
-
-506.000
 4
-
 Esso può far dipendere l'inserimento di un'istituzione nell'elenco delle case di cura
 dal consenso dei comuni della regione di pianificazione. *
 5
@@ -543,6 +539,10 @@ I Servizi psichiatrici dei Grigioni sono competenti per la cura e l'assistenza d
 loro malattia e del loro handicap. *
 2
 Nell'ambito dell'assistenza esterna alla clinica esse offrono sostegno a persone affette da disturbi psichici e bisognose di cure.
+
+10
+
+506.000
 Art. 21 *
 
 Sussidi agli investimenti
@@ -582,10 +582,6 @@ nel caso di gruppi di cura è assicurato il sostegno da parte di un istituto di 
 domicilio;
 d)
 è garantita una gestione aziendale appropriata ed economica.
-
-11
-
-506.000
 Art. 21b *
 Spese e partecipazione alle spese degli ospiti
 1
@@ -606,7 +602,11 @@ dell'anno precedente quello della decisione delle case per anziani e di cura e d
 unità di cura economiche con un'autorizzazione d'esercizio senza condizioni. Nella
 determinazione il Governo tiene conto delle modifiche di spesa rispetto all'anno di
 base causate da fattori esogeni e dal rincaro.
+11
+
+506.000
 3
+
 Per stabilire la partecipazione massima degli ospiti alle spese di cura è determinante l'importo massimo ammesso secondo il diritto federale.
 4
 Le case per anziani e di cura e le unità di cura aventi diritto a sussidi devono fissare
@@ -636,9 +636,6 @@ Se una persona bisognosa di cure e di assistenza stazionarie in seguito a una de
 deve versare all'ospedale l'importo risultante dalla differenza tra il contributo versato
 dall'assicuratore malattia e le spese riconosciute dal Governo per il fabbisogno di
 cura più elevato conformemente all'articolo 21b capoverso 1 lettere a – d.
-12
-
-506.000
 Art. 21d *
 Sussidi per innovazioni
 1
@@ -651,6 +648,10 @@ Sussidi ad organizzazioni
 Tenendo conto dell'interesse pubblico, il Cantone può accordare ad organizzazioni
 private di utilità pubblica attive a livello cantonale o regionale sussidi miranti alla
 promozione dell'aiuto alle persone anziane.
+
+12
+
+506.000
 Art. 21f *
 Quota dell'ente pubblico
 1
@@ -683,9 +684,6 @@ Governo nelle professioni sanitarie e sociali;
 g)
 senza garanzia di assunzione delle spese, vengono ammesse persone domiciliate fuori Cantone.
 
-13
-
-506.000
 6. Posti di formazione per scuole in campo sanitario e sociale *
 Art. 22 *
 Posti di formazione
@@ -705,7 +703,12 @@ Le prestazioni lavorative delle persone in formazione vanno di norma remunerate
 dalle istituzioni. *
 2
 Il Governo può fissare il sistema e l'ammontare della remunerazione.
+
+13
+
+506.000
 3
+
 Se le prestazioni lavorative vengono remunerate con pagamenti del salario da parte
 della scuola anziché da parte dell'istituzione, la remunerazione che avrebbe dovuto
 essere versata dall'istituzione viene trattenuta dai sussidi del Cantone all'istituzio ne. *
@@ -727,10 +730,6 @@ concedere ai comuni della loro regione ospedaliera un adeguato diritto di pronun
 …*
 3
 …*
-
-14
-
-506.000
 Art. 27 *
 Gestione e rendiconto
 1
@@ -747,11 +746,47 @@ Per esaminare l'obbligo dell'ente pubblico di versare sussidi alle prestazioni o
 richiamo, a consultare nel registro degli abitanti centralizzato il comune di residenza
 o di soggiorno della persona curata.
 
-8. Sussidi per le case dei medici e le condotte mediche *
+8. Strutture con appartamenti protetti *
 Art. 29 *
+
+14
 
 …
 
+506.000
+Art. 29a *
+Spese dell'assistenza di base
+1
+Per le spese dell'assistenza di base conformemente all'articolo 29c capoverso 2 lettera c, le strutture possono addebitare agli ospiti una tassa giornaliera.
+Art. 29b *
+Spese supplementari per appartamenti adatti agli anziani
+1
+Per le spese supplementari risultanti dall'appartamento adatto agli anziani conformemente all'articolo 29c capoverso 2 lettera a, le strutture possono addebitare agli
+ospiti una tassa giornaliera.
+Art. 29c *
+Riconoscimento
+1
+Le strutture possono chiedere un riconoscimento cantonale.
+2
+Il riconoscimento viene concesso dall'Ufficio competente, se:
+a)
+le costruzioni soddisfano le norme specifiche riconosciute per costruzioni senza ostacoli;
+b)
+la struttura comprende almeno sei unità abitative per ubicazione;
+c)
+per l'assistenza di base la struttura mette a disposizione degli ospiti nella misu ra definita dal Governo una persona incaricata dell'assistenza.
+3
+Il numero minimo di cui al capoverso 2 lettera b può non essere rispettato nei casi
+in cui la struttura sia associata a un'offerta per la cura e l'assistenza stazionarie a pa zienti lungodegenti e persone anziane sita nella medesima ubicazione.
+Art. 29d *
+Rimborso delle tasse giornaliere tramite prestazioni complementari
+1
+Per il rimborso delle tasse giornaliere computabili per l'assistenza di base e per le
+spese supplementari risultanti dall'appartamento adatto agli anziani tramite prestazioni complementari vigono i seguenti presupposti:
+a)
+riconoscimento della struttura conformemente all'articolo 29c;
+b)
+la fruizione di prestazioni di cura, di assistenza o di economia domestica tramite un servizio di cura e assistenza a domicilio o tramite un infermiere diplo mato.
 Art. 30 *
 
 …
@@ -766,17 +801,18 @@ I comuni provvedono a una sufficiente offerta di servizi di cura e assistenza a 
 I capoversi 2 e 3 dell'articolo 20 fanno stato per analogia. *
 3
 …*
+15
+
+506.000
 4
+
 …*
+
 Art. 31a *
 Quota dell'ente pubblico
 1
 Il Governo stabilisce la quota dell'ente pubblico alle retribuzioni convenute tra gli
 assicuratori malattia, i servizi di cura e assistenza a domicilio e gli infermieri diplomati o fissate dall'autorità per le prestazioni di cure acute e transitorie.
-
-15
-
-506.000
 Art. 31b *
 Spese e partecipazione alle spese degli utenti
 1
@@ -821,12 +857,13 @@ relativi alle spese e alle prestazioni derivati dal conteggio delle spese dell'a
 spesa rispetto all'anno di base causate da fattori esogeni e dal rincaro.
 4
 È tenuto a versare sussidi il comune nel quale l'utente ha il proprio domicilio civile.
-5
-Il Governo può limitare il tempo a disposizione per fornire le prestazioni di economia domestica e di assistenza, nonché del servizio pasti.
 
 16
 
 506.000
+5
+
+Il Governo può limitare il tempo a disposizione per fornire le prestazioni di economia domestica e di assistenza, nonché del servizio pasti.
 Art. 31d *
 
 b) Servizi senza mandato di prestazioni comunale e infermieri diplomati riconosciuti
@@ -876,7 +913,6 @@ f) * non vengono osservate le prescrizioni emanate dal Governo sulla gestione e
 sul rendiconto;
 g) * non viene messo a disposizione il numero di posti di formazione stabilito dal
 Governo nelle professioni sanitarie e sociali.
-
 17
 
 506.000
@@ -1110,12 +1146,18 @@ I sussidi agli investimenti da restituire conformemente al capoverso 2 vengono r
 stazionari e della gravità media per caso degli anni 2005 – 2009.
 Art. 54 *
 
+Disposizioni transitorie relative alla revisione parziale del 31 agosto
+20121)
+
+Art. 55 *
+
+Disposizioni transitorie relative alla revisione parziale dell'8 dicembre 2015
+1
+A strutture esistenti al momento dell'entrata in vigore della revisione parziale, il ri conoscimento può essere concesso anche se non sono soddisfatti tutti i requisiti conformemente all'articolo 29c capoverso 2 lettera a.
+
 1)
 
 22
-
-Disposizioni transitorie relative alla revisione parziale del 31 agosto
-20121)
 
 Le modifiche del diritto previgente non vengono indicate.
 
@@ -1705,6 +1747,17 @@ Decisione
 18.11.2014
 18.11.2014
 18.11.2014
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
 
 Entrata in vigore
 01.01.2013
@@ -1753,6 +1806,17 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Elemento
 Art. 5 cpv. 1, a)
@@ -1801,6 +1865,17 @@ Art. 31g
 Art. 31h
 Art. 31i
 Art. 31k
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, c)
+Art. 5 cpv. 1, e)
+Art. 5 cpv. 1, f)
+Art. 5 cpv. 1, m)
+Titolo 8.
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 29d
+Art. 55
 
 Cambiamento
 modifica
@@ -1849,6 +1924,17 @@ abrogazione
 abrogazione
 abrogazione
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2014-031
@@ -1856,6 +1942,17 @@ Rimando AGS
 2014-031
 2014-031
 2014-031
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 
 25
 
@@ -1879,14 +1976,19 @@ Art. 3 cpv. 5
 Art. 4
 Art. 5
 Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, c)
 Art. 5 cpv. 1, c)
 Art. 5 cpv. 1, d)
 Art. 5 cpv. 1, e)
+Art. 5 cpv. 1, e)
+Art. 5 cpv. 1, f)
 Art. 5 cpv. 1, f)
 Art. 5 cpv. 1, h)
 Art. 5 cpv. 1, i)
 Art. 5 cpv. 1, k)
 Art. 5 cpv. 1, l)
+Art. 5 cpv. 1, m)
 Art. 6
 Art. 6a
 Art. 7
@@ -1919,11 +2021,6 @@ Art. 18
 Art. 18 cpv. 1, a)
 Art. 18 cpv. 1, b)
 Art. 18 cpv. 1, c)
-Art. 18 cpv. 3
-Art. 18 cpv. 4
-Art. 18a
-Art. 18b
-Art. 18c
 
 26
 
@@ -1944,14 +2041,19 @@ Decisione
 16.06.2011
 29.08.2005
 31.08.2012
+13.06.2016
 31.08.2012
+13.06.2016
 16.06.2011
 31.08.2012
+13.06.2016
+16.06.2011
+13.06.2016
 16.06.2011
 16.06.2011
 16.06.2011
 16.06.2011
-16.06.2011
+13.06.2016
 16.06.2011
 31.08.2012
 31.08.2012
@@ -1984,11 +2086,6 @@ Decisione
 31.08.2012
 31.08.2012
 31.08.2012
-31.08.2012
-31.08.2012
-16.06.2011
-16.06.2011
-16.06.2011
 
 Entrata in vigore
 01.01.1980
@@ -2007,14 +2104,19 @@ Entrata in vigore
 01.01.2012
 01.01.2006
 01.01.2013
+01.01.2017
 01.01.2013
+01.01.2017
 01.01.2012
 01.01.2013
+01.01.2017
+01.01.2012
+01.01.2017
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
+01.01.2017
 01.01.2012
 01.01.2013
 01.01.2013
@@ -2047,11 +2149,6 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2012
-01.01.2012
-01.01.2012
 
 Cambiamento
 prima versione
@@ -2078,6 +2175,11 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 revisione totale
 abrogazione
 revisione totale
@@ -2110,17 +2212,22 @@ revisione totale
 modifica
 modifica
 abrogazione
-modifica
-abrogazione
-revisione totale
-revisione totale
-revisione totale
 
 Rimando AGS
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 -
 
 506.000
 Elemento
+Art. 18 cpv. 3
+Art. 18 cpv. 4
+Art. 18a
+Art. 18b
+Art. 18c
 Art. 18d
 Art. 18e
 Art. 18e cpv. 2, i)
@@ -2167,7 +2274,12 @@ Art. 27
 Art. 27 cpv. 2
 Art. 28
 Titolo 8.
+Titolo 8.
 Art. 29
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 29d
 Art. 30
 Titolo 9.
 Art. 31 cpv. 1
@@ -2177,18 +2289,13 @@ Art. 31 cpv. 4
 Art. 31a
 Art. 31b
 Art. 31c
-Art. 31d
-Art. 31e
-Art. 31f
-Art. 31f cpv. 1, d)
-Art. 31f cpv. 1, e)
-Art. 31f cpv. 1, f)
-Art. 31f cpv. 1, g)
-Titolo 10.
-Titolo 10.
-Art. 31g
 
 Decisione
+31.08.2012
+31.08.2012
+16.06.2011
+16.06.2011
+16.06.2011
 16.06.2011
 16.06.2011
 31.08.2012
@@ -2235,7 +2342,12 @@ Decisione
 16.06.2011
 28.08.2013
 31.08.2012
+13.06.2016
 30.11.2003
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
 30.11.2003
 31.08.2012
 27.08.2010
@@ -2245,18 +2357,13 @@ Decisione
 16.06.2011
 27.08.2010
 27.08.2010
-27.08.2010
-27.08.2010
-13.06.2007
-27.08.2010
-27.08.2010
-27.08.2010
-27.08.2010
-31.08.2012
-18.11.2014
-27.08.2010
 
 Entrata in vigore
+01.01.2013
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2013
@@ -2303,7 +2410,12 @@ Entrata in vigore
 01.01.2012
 01.01.2014
 01.01.2013
+01.01.2017
 01.01.2004
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2004
 01.01.2013
 01.01.2011
@@ -2313,18 +2425,13 @@ Entrata in vigore
 01.01.2012
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2016
-01.01.2011
 
 Cambiamento
+modifica
+abrogazione
+revisione totale
+revisione totale
+revisione totale
 revisione totale
 revisione totale
 modifica
@@ -2371,35 +2478,44 @@ revisione totale
 modifica
 revisione totale
 modifica
-abrogazione
-abrogazione
-modifica
-modifica
-modifica
-abrogazione
-abrogazione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-introduzione
-modifica
-modifica
-introduzione
-introduzione
 modifica
 abrogazione
 introduzione
+introduzione
+introduzione
+introduzione
+abrogazione
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+revisione totale
+revisione totale
+revisione totale
 
 Rimando AGS
-2014-031
+2016-014
+2016-014
+2016-014
+2016-014
+2016-014
 -
 
 27
 
 506.000
 Elemento
+Art. 31d
+Art. 31e
+Art. 31f
+Art. 31f cpv. 1, d)
+Art. 31f cpv. 1, e)
+Art. 31f cpv. 1, f)
+Art. 31f cpv. 1, g)
+Titolo 10.
+Titolo 10.
+Art. 31g
 Art. 31g
 Art. 31h
 Art. 31h
@@ -2446,10 +2562,21 @@ Art. 52
 Art. 52
 Art. 53
 Art. 54
+Art. 55
 
 28
 
 Decisione
+27.08.2010
+27.08.2010
+13.06.2007
+27.08.2010
+27.08.2010
+27.08.2010
+27.08.2010
+31.08.2012
+18.11.2014
+27.08.2010
 18.11.2014
 27.08.2010
 18.11.2014
@@ -2496,8 +2623,19 @@ Decisione
 31.08.2012
 16.06.2011
 31.08.2012
+13.06.2016
 
 Entrata in vigore
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2016
+01.01.2011
 01.01.2016
 01.01.2011
 01.01.2016
@@ -2544,8 +2682,19 @@ Entrata in vigore
 01.01.2013
 01.01.2012
 01.01.2013
+01.01.2017
 
 Cambiamento
+revisione totale
+revisione totale
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+modifica
+abrogazione
+introduzione
 abrogazione
 introduzione
 abrogazione
@@ -2592,10 +2741,12 @@ revisione totale
 modifica titolo
 introduzione
 introduzione
+introduzione
 
 Rimando AGS
 2014-031
 2014-031
 2014-031
 2014-031
--
+2014-031
+2016-014
