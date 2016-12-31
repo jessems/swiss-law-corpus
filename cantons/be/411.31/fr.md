@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/118393/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/118397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses catholiques romaines du
 canton de Berne
-du 06.06.2012 (état au 01.01.2016)
+du 06.06.2012 (état au 01.01.2017)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
@@ -31,8 +31,7 @@ de Berne sont définies en annexe.
 Art. 2
 Nom des paroisses
 1
-Chaque paroisse porte le nom par lequel elle est désignée dans le présent
-arrêté.
+Chaque paroisse porte le nom par lequel elle est désignée dans le présent arrêté.
 2
 
 Les imprimés officiels qui n’indiquent pas le nom correct doivent être adaptés.
@@ -47,8 +46,7 @@ un nom différent dans son règlement d’organisation et d’administration.
 Les paroisses de langue française dans la partie germanophone du canton et
 les paroisses de langue allemande dans la partie francophone du canton
 portent un nom dans leur propre langue. Les cures d’une minorité linguistique
-qui font partie d’une paroisse de la majorité peuvent utiliser dans leur
-correspondance officielle une traduction du nom de la paroisse.
+qui font partie d’une paroisse de la majorité peuvent utiliser dans leur correspondance officielle une traduction du nom de la paroisse.
 
 1)
 
@@ -76,19 +74,13 @@ les dispositions suivantes s’appliquent:
 a
 b
 
-Toute limite de paroisse qui traverse un immeuble doit être rectifiée. La
-limite rectifiée correspondra soit à celle d’un immeuble, soit à une limite
-naturelle (lit d’un cours d’eau, chemin, route, voie ferrée);
+Toute limite de paroisse qui traverse un immeuble doit être rectifiée. La limite rectifiée correspondra soit à celle d’un immeuble, soit à une limite naturelle (lit d’un cours d’eau, chemin, route, voie ferrée);
 Les limites tombant sous le coup de la lettre a peuvent être rectifiées par
-une décision du service compétent de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques si
+une décision du service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques si
 1. les paroisses concernées et leurs membres jouissant du droit de
-vote et directement touchés par la rectification y consentent
-expressément;
-2. les paroisses concernées renoncent à tout partage des impôts
-paroissiaux et
-3. le déplacement des limites ne modifie pas réellement la
-circonscription de paroisses au sens de l’article 1.
+vote et directement touchés par la rectification y consentent expressément;
+2. les paroisses concernées renoncent à tout partage des impôts paroissiaux et
+3. le déplacement des limites ne modifie pas réellement la circonscription de paroisses au sens de l’article 1.
 
 Art. 4
 Abrogation d’un acte législatif
@@ -105,30 +97,24 @@ A1 Annexe 1 à l'article 1: Circonscription des paroisses
 catholiques romaines
 Art. A1-1
 
-Région administrative du Jura bernois, Arrondissement
-administratif du Jura bernois
+Région administrative du Jura bernois, Arrondissement administratif du Jura bernois
 
 1
 
-1. * Paroisse de La Neuveville: Elle comprend les communes de La
-Neuveville, de Nods et de Plateau de Diesse.
+1. * Paroisse de La Neuveville: Elle comprend les communes de La Neuveville, de Nods et de Plateau de Diesse.
 
 3
 
 411.31
 
-2. * Paroisse de Malleray-Bévilard: Elle comprend les communes de
-Champoz, Court, Sorvilier et Valbirse.
-3. Paroisse de Moutier: Elle comprend les communes de Belprahon, de
-Corcelles, de Crémines, d'Eschert, de Grandval, de Moutier, de Perrefitte
-et de Roches.
+2. * Paroisse de Malleray-Bévilard: Elle comprend les communes de Champoz, Court, Sorvilier et Valbirse.
+3. Paroisse de Moutier: Elle comprend les communes de Belprahon, de Corcelles, de Crémines, d'Eschert, de Grandval, de Moutier, de Perrefitte et
+de Roches.
 4. Paroisse de Tavannes: Elle comprend les communes de Loveresse, de
 Reconvilier, de Saules, de Saicourt et de Tavannes.
 5. Paroisse de Tramelan: Elle comprend les communes de Mont-Tramelan
 et de Tramelan.
-6. Paroisse du Vallon de Saint-Imier: Elle comprend les communes de
-Corgémont, de Cormoret, de Cortébert, de Courtelary, de Renan, de
-Saint-Imier, de Sonceboz-Sombeval, de Sonvilier et de Villeret.
+6. Paroisse du Vallon de Saint-Imier: Elle comprend les communes de Corgémont, de Cormoret, de Cortébert, de Courtelary, de Renan, de SaintImier, de Sonceboz-Sombeval, de Sonvilier et de Villeret.
 Art. A1-2
 
 Région administrative du Seeland, Arrondissement administratif
@@ -142,8 +128,7 @@ de Biel/Bienne
 
 Paroisse de Bienne et environs: Elle comprend les communes de
 a
-Bellmund, Biel/Bienne, Evilard, Brügg, Ipsach, Ligerz, Nidau,
-Orpund, Port, Safnern, Sutz-Lattrigen et Twann-Tüscherz,
+Bellmund, Biel/Bienne, Evilard, Brügg, Ipsach, Ligerz, Nidau, Orpund, Port, Safnern, Sutz-Lattrigen et Twann-Tüscherz,
 b * Orvin, Péry-La Heutte, Romont (BE) et Sauge, de l'arrondissement
 administratif francophone du Jura bernois.
 Kirchgemeinde Pieterlen: Elle comprend les communes de Lengnau bei
@@ -169,15 +154,13 @@ Büren, de Radelfingen, de Rüti bei Büren, de Schüpfen, de Seedorf
 (BE), de Siselen, de Studen, de Täuffelen, de Treiten, de Tschugg,
 de Vinelz, de Walperswil, de Wengi et de Worben,
 b
-les communes de l'arrondissement administratif de Biel/Bienne
-d'Aegerten, de Mörigen, de Scheuren et de Schwadernau.
+les communes de l'arrondissement administratif de Biel/Bienne d'Aegerten, de Mörigen, de Scheuren et de Schwadernau.
 
 411.31
 Art. A1-4
 
 4
-Région administrative de l'Emmental et de la Haute-Argovie,
-Arrondissement administratif de la Haute-Argovie
+Région administrative de l'Emmental et de la Haute-Argovie, Arrondissement administratif de la Haute-Argovie
 
 1
 
@@ -185,9 +168,7 @@ Arrondissement administratif de la Haute-Argovie
 a
 le territoire de l'arrondissement administratif de la Haute-Argovie,
 b
-les communes de l'arrondissement administratif de l'Emmental
-d'Affoltern im Emmental, de Dürrenroth, de Sumiswald et de
-Trachselwald.
+les communes de l'arrondissement administratif de l'Emmental d'Affoltern im Emmental, de Dürrenroth, de Sumiswald et de Trachselwald.
 Art. A1-5
 
 Arrondissement administratif de l'Emmental
@@ -204,10 +185,8 @@ b
 la commune de l'arrondissement administratif de Berne-Mittelland de
 Bäriswil.
 12. Kirchgemeinde Utzenstorf: Elle comprend
-a * les territoires des communes d’Aefligen, d’Alchenstorf, de
-Bätterkinden, d’Ersigen, de Hellsau, de Höchstetten, de Kernenried,
-de Kirchberg, de Koppigen, de Rüdtligen-Alchenflüh, d’Utzenstorf, de
-Wiler bei Utzenstorf, de Willadingen et de Zielebach,
+a * les territoires des communes d’Aefligen, d’Alchenstorf, de Bätterkinden, d’Ersigen, de Hellsau, de Höchstetten, de Kernenried, de Kirchberg, de Koppigen, de Rüdtligen-Alchenflüh, d’Utzenstorf, de Wiler
+bei Utzenstorf, de Willadingen et de Zielebach,
 b * la commune de Fraubrunnen, de l'arrondissement administratif de
 Berne-Mittelland.
 13. Kirchgemeinde Langnau i. E.: Elle comprend les communes d'Eggiwil, de
@@ -220,58 +199,33 @@ Rüderswil, de Schangnau, de Signau, de Trub et de Trubschachen.
 
 Art. A1-6
 
-Région administrative germanophone de Berne-Mittelland,
-Arrondissement administratif de Berne-Mittelland
+Région administrative germanophone de Berne-Mittelland, Arrondissement administratif de Berne-Mittelland
 1
 14. Gesamtkirchgemeinde Bern und Umgebung (paroisse générale de Berne
 et environs):
-14.1 Kirchgemeinde Dreifaltigkeit, Bern (paroisse de la Ste-Trinité): Elle
-comprend la partie de la ville située à gauche de l'Aar, sans les territoires
-attribués aux paroisses St-Antoine, St-Maurice, St-Michel et de la SteCroix; sur la rive droite de l'Aar, le bas Kirchenfeld depuis le
-Schönaubrücke le long de la lisière nord-ouest de la forêt du Dählhölzli
-jusqu'à la Jubiläumsplatz, de là longeant la Luisenstrasse jusqu'à
-l'Englische Anlage et jusqu'à l'Aar.
+14.1 Kirchgemeinde Dreifaltigkeit, Bern (paroisse de la Ste-Trinité): Elle comprend la partie de la ville située à gauche de l'Aar, sans les territoires attribués aux paroisses St-Antoine, St-Maurice, St-Michel et de la Ste-Croix;
+sur la rive droite de l'Aar, le bas Kirchenfeld depuis le Schönaubrücke le
+long de la lisière nord-ouest de la forêt du Dählhölzli jusqu'à la Jubiläumsplatz, de là longeant la Luisenstrasse jusqu'à l'Englische Anlage et jusqu'à l'Aar.
 14.2 Kirchgemeinde St. Marien, Bern (paroisse Ste-Marie): Elle comprend la
-partie de la ville de Berne sise à droite de l'Aar, limitée au sud par le
-Nydeggbrücke,
-en
-passant
-par
-l'Alter
-Aargauerstalden
-et
-l'Ostermundigenstrasse jusqu'au débouché du Pulverweg, longeant ce
-dernier jusqu'à la Bolligenstrasse, de la Bolligenstrasse en direction du
-nord-est jusqu'au carrefour du Schermenweg, le long du Schermenweg
-en
-direction
-du
-nord-ouest
-jusqu'à
-la
-Wankdorfplatz,
-la
-Papiermühlestrasse en direction du nord jusqu'à la limite communale
-d'Ittigen, longeant cette dernière jusqu'à l'Aar.
+partie de la ville de Berne sise à droite de l'Aar, limitée au sud par le Ny deggbrücke, en passant par l'Alter Aargauerstalden et l'Ostermundigenstrasse jusqu'au débouché du Pulverweg, longeant ce dernier jusqu'à la
+Bolligenstrasse, de la Bolligenstrasse en direction du nord-est jusqu'au
+carrefour du Schermenweg, le long du Schermenweg en direction du
+nord-ouest jusqu'à la Wankdorfplatz, la Papiermühlestrasse en direction
+du nord jusqu'à la limite communale d'Ittigen, longeant cette dernière jusqu'à l'Aar.
 14.3 Kirchgemeinde St. Antonius, Bern-Bümpliz (paroisse St-Antoine): Elle
 comprend
 a
 la partie de la ville de Berne sise au sud de la ligne formée par la
-Murtenstrasse, la Bümplizstrasse (non comprise), le passage
-sousvoies de la Bümplizstrasse (ligne Berne–Neuchâtel), la ligne de
-chemin de fer Berne–Neuchâtel jusqu'à la limite communale à
-l'ouest; à l'est, le territoire limité par la forêt de Bremgarten et la
-Steigerhubelstrasse jusqu'au passage sous-voies (embranchement
-des lignes de chemin de fer Berne–Genève, Berne–Neuchâtel et
-Berne–Gürbetal/Schwarzenburg), de là longeant la voie du chemin
-de fer Gürbetal/Schwarzenburg jusqu'à l'ancienne station de
-Fischermätteli, puis le long de la forêt de Köniz jusqu'à la limite
-communale de Köniz;
+Murtenstrasse, la Bümplizstrasse (non comprise), le passage sousvoies de la Bümplizstrasse (ligne Berne–Neuchâtel), la ligne de chemin de fer Berne–Neuchâtel jusqu'à la limite communale à l'ouest; à
+l'est, le territoire limité par la forêt de Bremgarten et la Steigerhubelstrasse jusqu'au passage sous-voies (embranchement des lignes de
+chemin de fer Berne–Genève, Berne–Neuchâtel et Berne–
+Gürbetal/Schwarzenburg), de là longeant la voie du chemin de fer
+Gürbetal/Schwarzenburg jusqu'à l'ancienne station de Fischermätteli,
+puis le long de la forêt de Köniz jusqu'à la limite communale de Köniz;
 b
-également le Wangental (Niederwangen et Oberwangen,
-Thörishaus, Liebewil) de la commune de Köniz, ainsi que les
-communes de Clavaleyres, de Kriechenwil, de Laupen, de
-Münchenwiler et de Neuenegg.
+également le Wangental (Niederwangen et Oberwangen, Thörishaus, Liebewil) de la commune de Köniz, ainsi que les communes
+de Clavaleyres, de Kriechenwil, de Laupen, de Münchenwiler et de
+Neuenegg.
 
 411.31
 
@@ -282,11 +236,9 @@ comprend
 a
 la partie de la ville de Berne sise au nord de la ligne de chemin de fer
 Berne–Neuchâtel, de la limite communale à l'ouest, longeant la ligne
-de chemin de fer vers l'est jusqu'au passage sous voies de la
-Bümplizstrasse (à l'est de la gare Berne-Bümpliz-nord), le long de la
+de chemin de fer vers l'est jusqu'au passage sous voies de la Bümplizstrasse (à l'est de la gare Berne-Bümpliz-nord), le long de la
 Bümplizstrasse (y compris les numéros pairs et impairs) jusqu'à la
-Murtenstrasse, le long de celle-ci jusqu'au croisement de la
-Stöckackerstrasse;
+Murtenstrasse, le long de celle-ci jusqu'au croisement de la Stöckackerstrasse;
 b
 également les communes de Ferenbalm, de Frauenkappelen, de
 Golaten, de Gurbrü, de Mühleberg, de Wileroltigen et de Wohlen,
@@ -303,53 +255,36 @@ comprend
 a
 la commune d'Ostermundigen;
 b
-la partie de la ville de Berne qui n'appartient pas à la paroisse SteMarie et qui est séparée au sud de la paroisse St-Nicolas par
-l'Ostermundigenstrasse entre le débouché du Pulverweg et la limite
-communale;
+la partie de la ville de Berne qui n'appartient pas à la paroisse SteMarie et qui est séparée au sud de la paroisse St-Nicolas par l'Ostermundigenstrasse entre le débouché du Pulverweg et la limite communale;
 c
 les communes de Bolligen et d'Ittigen, sans le territoire attribué à la
-paroisse de la Ste-Croix (Worblaufen), avec une délimitation par
-l'autoroute A1 dès la limite communale de Berne, ainsi que la
-commune de Stettlen.
+paroisse de la Ste-Croix (Worblaufen), avec une délimitation par l'autoroute A1 dès la limite communale de Berne, ainsi que la commune
+de Stettlen.
 14.7 Kirchgemeinde St. Martin, Worb (paroisse St-Martin): Elle comprend les
 communes de Vechigen et de Worb.
 14.8 Kirchgemeinde St. Franziskus, Zollikofen (paroisse St-François): Elle
 comprend
 a * les communes de Deisswil bei Münchenbuchsee, de Diemerswil, de
-Jegenstorf,
-d’Iffwil,
-de
-Kirchlindach
-(à
-l’exception
-de
-Herrenschwanden et de Stuckishaus), de Mattstetten, de
-Moosseedorf, de Münchenbuchsee, d’Urtenen-Schönbühl, de
-Wiggiswil, de Zollikofen et de Zuzwil;
+Jegenstorf, d’Iffwil, de Kirchlindach (à l’exception de Herrenschwanden et de Stuckishaus), de Mattstetten, de Moosseedorf, de Münchenbuchsee, d’Urtenen-Schönbühl, de Wiggiswil, de Zollikofen et
+de Zuzwil;
 b * la commune de Rapperswil.
 
 7
 
 411.31
 
-14.9 Kirchgemeinde Heiligkreuz, Bern (paroisse de la Ste-Croix): Elle
-comprend
+14.9 Kirchgemeinde Heiligkreuz, Bern (paroisse de la Ste-Croix): Elle comprend
 a
 le territoire de la presqu'île de l'Enge, au nord de la ligne barrage–
 Studerstrasse–Seftausteg,
 b
-la commune de Bremgarten, le territoire de la commune d'Ittigen
-situé à l'ouest de l'autoroute A1 (Worblaufen), les localités de
-Herrenschwanden et de Stuckishaus (y compris de Halensiedlung)
-de la commune de Kirchlindach, la commune de Meikirch ainsi que
-les localités d'Üttligen et d'Oberdettigen de la commune de Wohlen.
+la commune de Bremgarten, le territoire de la commune d'Ittigen situé à l'ouest de l'autoroute A1 (Worblaufen), les localités de Herrenschwanden et de Stuckishaus (y compris de Halensiedlung) de la
+commune de Kirchlindach, la commune de Meikirch ainsi que les localités d'Üttligen et d'Oberdettigen de la commune de Wohlen.
 14.10
 Kirchgemeinde St. Josef, Köniz (paroisse St-Joseph): Elle comprend
 a
-la commune de Köniz, sans le Wangental (Niederwangen et
-Oberwangen, Thörishaus, Liebewil) attribué à la paroisse St-Antoine,
-ni la localité de Wabern et les parties de Spiegel appartenant à la
-paroisse St-Michel;
+la commune de Köniz, sans le Wangental (Niederwangen et Oberwangen, Thörishaus, Liebewil) attribué à la paroisse St-Antoine, ni la
+localité de Wabern et les parties de Spiegel appartenant à la paroisse St-Michel;
 b
 également les communes de Guggisberg, d'Oberbalm, de Rüschegg
 et de Schwarzenburg.
@@ -361,21 +296,15 @@ cette dernière dans la Seftigenstrasse;
 b
 la partie est du bas Köniz, séparée de la paroisse St-Joseph par la
 Bellevuestrasse, la Spiegelstrasse, le Chaumontweg et le chemin qui
-relie le Chaumontweg au Dählenweg, depuis le débouché de ce
-chemin sur le Dählenweg, par une ligne droite tangente au signal
-ouest du Gurten jusqu'au point de jonction avec la Gurtentalstrasse,
-de là, par cette rue en direction de l'est jusqu'à la limite de la
-commune de Kehrsatz;
+relie le Chaumontweg au Dählenweg, depuis le débouché de ce chemin sur le Dählenweg, par une ligne droite tangente au signal ouest
+du Gurten jusqu'au point de jonction avec la Gurtentalstrasse, de là,
+par cette rue en direction de l'est jusqu'à la limite de la commune de
+Kehrsatz;
 c
 les communes de Belp, de Gelterfingen, de Kaufdorf, de Kehrsatz,
 de Kirchenthurnen, de Niedermuhlern, de Rümligen, de Toffen et de
 Wald (BE).
-14.12
-Paroisse de langue française de Berne et environs: Elle englobe les
-territoires des paroisses qui composent la paroisse générale de Berne et
-environs. Elle comprend toutes les personnes de confession catholique
-romaine de langue française. Les membres de la paroisse catholique
-romaine de langue française peuvent passer dans la paroisse de leur lieu
+14.12 Paroisse de langue française de Berne et environs: Elle englobe les territoires des paroisses qui composent la paroisse générale de Berne et environs. Elle comprend toutes les personnes de confession catholique romaine de langue française. Les membres de la paroisse catholique romaine de langue française peuvent passer dans la paroisse de leur lieu
 de domicile.
 
 411.31
@@ -384,24 +313,20 @@ de domicile.
 
 2
 
-15. * Kirchgemeinde Konolfingen: Elle comprend les communes d'Arni, de
-Biglen, de Bowil, de Brenzikofen, de Freimettigen, de Grosshöchstetten,
-de Häutligen, de Herbligen, de Konolfingen, de Landiswil, de Linden, de
-Mirchel, de Niederhünigen, d'Oberdiessbach, d'Oberhünigen, d'Oberthal,
+15. * Kirchgemeinde Konolfingen: Elle comprend les communes d'Arni, de Biglen, de Bowil, de Brenzikofen, de Freimettigen, de Grosshöchstetten, de
+Häutligen, de Herbligen, de Konolfingen, de Landiswil, de Linden, de Mirchel, de Niederhünigen, d'Oberdiessbach, d'Oberhünigen, d'Oberthal,
 d'Oppligen, de Schlosswil, de Walkringen et de Zäziwil.
 16. * Kirchgemeinde Münsingen: Elle comprend les communes d'Allmendingen,
-de Kiesen, de Münsingen, de Rubigen, de Tägertschi et de Wichtrach.
+de Kiesen, de Münsingen, de Rubigen et de Wichtrach.
 Art. A1-7
 
-Région administrative germanophone de l'Oberland,
-Arrondissement administratif de Thoune
+Région administrative germanophone de l'Oberland, Arrondissement administratif de Thoune
 
 1
 
 17. Kirchgemeinde Thun: Elle comprend
 a * les communes de l'arrondissement administratif de Thoune sans les
-localités de Niederstocken et d'Oberstocken de la commune de
-Stocken-Höfen et la commune de Reutigen,
+localités de Niederstocken et d'Oberstocken de la commune de Stocken-Höfen et la commune de Reutigen,
 b
 les communes de l'arrondissement administratif de Berne-Mittelland
 de Gerzensee, de Jaberg, de Kirchdorf, de Lohnstorf, de Mühledorf
@@ -421,16 +346,12 @@ Arrondissement administratif de Frutigen et du Bas-Simmental
 1
 
 19. Kirchgemeinde Frutigen: Elle comprend les communes d'Adelboden, de
-Frutigen, de Kandergrund, de Kandersteg et de Reichenbach im
-Kandertal.
+Frutigen, de Kandergrund, de Kandersteg et de Reichenbach im Kandertal.
 20. Kirchgemeinde Spiez: Elle comprend
 a
-les communes mixtes d'Aeschi bei Spiez, de Därstetten, de
-Diemtigen, d'Erlenbach im Simmental, de Krattigen, d'Oberwil im
-Simmental, de Spiez et de Wimmis,
+les communes mixtes d'Aeschi bei Spiez, de Därstetten, de Diemtigen, d'Erlenbach im Simmental, de Krattigen, d'Oberwil im Simmental, de Spiez et de Wimmis,
 b
-les communes de l'arrondissement administratif de Thoune de
-Niederstocken, d'Oberstocken et de Reutigen.
+les communes de l'arrondissement administratif de Thoune de Niederstocken, d'Oberstocken et de Reutigen.
 
 9
 
@@ -440,11 +361,7 @@ Art. A1-10 Arrondissement administratif d'Interlaken-Oberhasli
 1
 
 21. Kirchgemeinde Interlaken: Elle comprend les communes de Beatenberg,
-de Bönigen, de Därligen, de Grindelwald, de Gsteigwiler, de
-Gündlischwand, de Habkern, d'Interlaken, d'Iseltwald, de Lauterbrunnen,
-de Leissigen, de Lütschental, de Matten bei Interlaken, de Niederried bei
-Interlaken, de Ringgenberg (BE), de Saxeten, d'Unterseen et de
-Wilderswil.
+de Bönigen, de Därligen, de Grindelwald, de Gsteigwiler, de Gündlischwand, de Habkern, d'Interlaken, d'Iseltwald, de Lauterbrunnen, de Leissigen, de Lütschental, de Matten bei Interlaken, de Niederried bei Interlaken, de Ringgenberg (BE), de Saxeten, d'Unterseen et de Wilderswil.
 22. * Kirchgemeinde Oberhasli-Brienz: Elle comprend les communes de Brienz
 (BE), de Brienzwiler, de Guttannen, de Hasliberg, de Hofstetten bei
 Brienz, d'Innertkirchen, de Meiringen, d'Oberried am Brienzersee, de
@@ -469,8 +386,7 @@ Décision
 06.11.2013
 06.11.2013
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.01.2014
 01.01.2014
@@ -517,6 +433,10 @@ vigueur
 
 01.01.2016
 
+16.11.2016
+
+01.01.2017
+
 Elément
 
 Modification
@@ -548,6 +468,7 @@ Art. A1-6 al. 1,
 14.8, a
 Art. A1-6 al. 1,
 14.8, b
+Art. A1-6 al. 2, 16.
 
 première version
 modifié
@@ -598,6 +519,10 @@ modifié
 modifié
 
 15-88
+
+modifié
+
+16-081
 
 11
 
@@ -617,8 +542,7 @@ Référence ROB
 12.11.2014
 12.11.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.01.2014
 01.01.2015
@@ -644,6 +568,7 @@ Art. A1-6 al. 1,
 Art. A1-6 al. 1,
 14.8, b
 Art. A1-6 al. 2, 15.
+Art. A1-6 al. 2, 16.
 Art. A1-6 al. 2, 16.
 Art. A1-7 al. 1,
 17., a
@@ -718,18 +643,22 @@ modifié
 
 06.11.2013
 06.11.2013
+16.11.2016
 06.11.2013
 
 01.01.2014
 01.01.2014
+01.01.2017
 01.01.2014
 
 modifié
 modifié
 modifié
+modifié
 
 13-97
 13-97
+16-081
 13-97
 
 06.11.2013

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/118393/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/118397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der römisch- katholischen Kirchgemeinden
 des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2016)
+vom 06.06.2012 (Stand 01.01.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung (KV) 1), Artikel 8 des Gesetzes
@@ -115,7 +115,7 @@ Crémines, Eschert, Grandval, Moutier, Perrefitte und Roches.
 Kirchgemeinde Tavannes umfassend die Gemeinden: Loveresse, Reconvilier, Saules, Saicourt und Tavannes.
 Kirchgemeinde Tramelan umfassend die Gemeinden: Mont-Tramelan und
 Tramelan.
-Kirchgemeinde Vallon de Saint-Imier umfassend die Gemeinden: Corgémont, Cormoret, Cortébert, Courtelary, Renan, Saint-Imier, Sonceboz-Sombeval, Sonvilier und Villeret.
+Kirchgemeinde Vallon de Saint-Imier umfassend die Gemeinden: Corgémont, Cormoret, Cortébert, Courtelary, Renan, Saint-Imier, SoncebozSombeval, Sonvilier und Villeret.
 
 4.
 5.
@@ -289,8 +289,7 @@ Konfessionsangehörigen französischer Sprache. Die Mitglieder der französisch 
 
 15. * Kirchgemeinde Konolfingen umfassend: die Gebiete der Einwohnergemeinden Arni, Biglen, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten,
 Häutligen, Herbligen, Konolfingen, Landiswil, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberhünigen Oberthal, Oppligen, Schlosswil, Walkringen und Zäziwil.
-16. * Kirchgemeinde Münsingen umfassend: die Gebiete der Einwohnergemeinden Allmendingen, Kiesen, Münsingen, Rubigen, Tägertschi und
-Wichtrach.
+16. * Kirchgemeinde Münsingen umfassend: die Gebiete der Einwohnergemeinden Allmendingen, Kiesen, Münsingen, Rubigen und Wichtrach.
 Art. A1-7
 
 Deutschsprachige Verwaltungsregion Oberland, Verwaltungskreis
@@ -413,6 +412,10 @@ Inkrafttreten
 
 01.01.2016
 
+16.11.2016
+
+01.01.2017
+
 Element
 Erlass
 Art. A1-1 Abs. 1,
@@ -443,6 +446,8 @@ Art. A1-6 Abs. 1,
 14.8, a
 Art. A1-6 Abs. 1,
 14.8, b
+Art. A1-6 Abs. 2,
+16.
 
 Änderung
 Erstfassung
@@ -504,6 +509,10 @@ geändert
 
 15-88
 
+geändert
+
+16-081
+
 411.31
 
 10
@@ -533,6 +542,8 @@ Art. A1-6 Abs. 1,
 14.8, b
 Art. A1-6 Abs. 2,
 15.
+Art. A1-6 Abs. 2,
+16.
 Art. A1-6 Abs. 2,
 16.
 Art. A1-7 Abs. 1,
@@ -643,6 +654,14 @@ geändert
 geändert
 
 13-97
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
 
 06.11.2013
 
