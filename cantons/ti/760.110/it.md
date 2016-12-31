@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.110"
 title: "Regolamento della legge cantonale di applicazione alla legislazione federale sulla circolazione stradale"
 lang: "it"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/117130/it"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/117134/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21314"
 format: "pdf"
 ---
@@ -415,7 +415,7 @@ TITOLO II
 Capitolo I
 Licenze di circolazione e targhe
 Attribuzione
-a) Persone morali
+a) persone morali
 Art. 10
 La licenza di circolazione è rilasciata alle persone morali o alle unioni di persone, solo
 se presentano l’estratto d’iscrizione nel registro di commercio o un altro atto ufficiale.
@@ -649,12 +649,13 @@ Art. 34
 misura in cui sia utilizzato dal disabile medesimo o nel periodo in cui egli è trasportato o
 accompagnato.
 2Il contrassegno deve essere apposto in modo ben visibile dietro il parabrezza del veicolo
-unitamente al disco orario. Esso è gratuito e la sua durata è iscritta sul documento. Il periodo di
-durata è determinato dalla natura dell’infermità e non supera in ogni caso i cinque anni.
+unitamente al disco orario. La sua durata è iscritta sul documento. Il periodo di durata è
+59
+determinato dalla natura dell’infermità e non supera in ogni caso i cinque anni.
 Diritti
 
-59
 60
+61
 
 1Il contrassegno di parcheggio consente al titolare di parcheggiare:
 Art. 35
@@ -665,23 +666,22 @@ c) per due ore al massimo nelle zone d’incontro, anche al di fuori delle aree 
 dagli appositi segnali o demarcazioni; nelle zone pedonali vale la stessa autorizzazione a
 condizione che siano consentite eccezioni al divieto d’accesso nella zona,
 purché non si crei pericolo o intralcio per la circolazione e non vi siano posti di parcheggio liberi
-61
+62
 senza limiti di tempo nelle immediate vicinanze.
 2Il contrassegno non è valido nelle zone di parcheggio gestite da privati.
-62
+63
 
 Revoca
-63
+64
 Art. 36
 
 In caso di abuso il permesso può essere revocato.
 
 Controllo tecnico
-64
+65
 Art. 36a Se il disabile è parimenti conducente, deve presentarsi con il proprio veicolo ad un
 controllo tecnico presso la Sezione della circolazione, Ufficio tecnico, in modo da verificare
 l’adeguatezza dell’attrezzatura speciale in relazione alla sua invalidità.
-Capitolo VI
 51
 
 Cpv. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
@@ -700,19 +700,22 @@ Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 17
 Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175; precedente modifica: BU
 2003, 361.
 59
-Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+Cpv. modificato dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 523.
 60
-Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-61
-Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-62
 Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-63
+61
 Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+62
+Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+63
+Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
 64
+Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+65
 Art. introdotto dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
 52
 
+Capitolo VI
 Manifestazioni sportive
 Richiesta
 1L’organizzazione delle manifestazioni sportive previste all’art. 2 lett. d) cifra 5 sono
@@ -743,7 +746,7 @@ circolazione, Ufficio amministrativo, entro il 30 gennaio di ogni anno in modo d
 alla stessa, in collaborazione con la Federazione ciclistica ticinese ed alla polizia stradale, di
 allestire il calendario annuale ufficiale.
 2L’iscrizione nel calendario annuale ufficiale non esenta dall’obbligo di richiedere l’autorizzazione
-65
+66
 conformemente all’art. 37 cpv. 2.
 b) Contingente
 Art. 41
@@ -756,7 +759,7 @@ d) 15 gare per cicloamatori, gentlemen e similari.
 Rifiuto dell’autorizzazione
 1L’autorizzazione é rifiutata:
 Art. 42
-66
+67
 a) se non sono ossequiate le condizioni previste dall’art. 52 cpv. 3 LCStr;
 b) se le gare sono organizzate durante il mese di luglio e agosto su strade principali.
 2La Sezione della circolazione, Ufficio amministrativo, può concedere deroghe a quanto previsto al
@@ -773,8 +776,8 @@ Art. 44
 applicazione della legge sulle imposte e tasse di circolazione dei veicoli a motore del 1° dicembre
 1992.
 2Sono esenti da tasse le manifestazioni sportive organizzate per la categoria degli scolari.
-65
 66
+67
 
 Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
@@ -803,12 +806,12 @@ Art. 47
 concernenti gli incidenti, le violazioni alla legislazione federale sulla circolazione stradale, o
 infrazioni ad altre leggi che hanno un’influenza sull’idoneità alla guida.
 2La Sezione della circolazione trasmette al Ministero pubblico ed al Magistrato dei minorenni gli
-67
-atti di loro competenza.
 68
+atti di loro competenza.
+69
 
 Procedura in materia contravvenzionale
-69
+70
 1…
 Art. 48
 2Le denunce private, pervenute alla Sezione della circolazione, Ufficio giuridico, sono trasmesse
@@ -822,7 +825,7 @@ Procedura in materia di misure amministrative
 Art. 49
 consultare gli atti e di giustificarsi oralmente o per iscritto, nei termini stabiliti dalla Sezione della
 circolazione, Ufficio giuridico.
-2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013. 70
+2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013. 71
 Capitolo II
 Medici fiduciari e periti
 Medici fiduciari
@@ -837,18 +840,18 @@ Periti
 Art. 51
 Il Consiglio di Stato designa uno o più periti chiamati a stabilire il grado di idoneità a
 condurre dei conducenti nell’ambito di un provvedimento amministrativo di sicurezza.
-67
+68
 
 Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-69
-Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 70
+Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+71
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
-68
+69
 
 Procedura
-71
+72
 Art. 52
 Per quanto riguarda la procedura, sono applicabili per analogia le norme
 sull’assunzione delle prove previste dalla legge sulla procedura amministrativa del 24 settembre
@@ -866,7 +869,7 @@ TITOLO IV
 Disposizioni finali
 Art. 55
 
-72
+73
 
 …
 
@@ -878,15 +881,15 @@ formato delle targhe del 22 novembre 1994.
 Entrata in vigore
 Art. 57
 Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-73
+74
 esecutivi del Cantone Ticino ed entra immediatamente in vigore.
 
 Pubblicato nel BU 1999, 76.
 
-71
+72
 
 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
 Art. abrogato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-73
+74
 Entrata in vigore: 5 marzo 1999 - BU 1999, 76.
-72
+73
