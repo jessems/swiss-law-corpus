@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117159/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/117161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Denkmalpflege (Denkmalpflegeverordnung, DPV)
-vom 25.10.2000 (Stand 01.01.2009)
+vom 25.10.2000 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 8. September 1999 über die Denkmalpflege1) (Denkmalpflegegesetz, DPG),
@@ -95,8 +95,7 @@ Kunstgeschichte, und "Die schweizerische Bauernhausforschung", herausgegeben von
 Die Einzelheiten der Zusammenarbeit zwischen dem Kanton und den Herausgeberinnen sind vertraglich zu regeln.
 3
 
-Der Regierungsrat setzt für die fachliche Begleitung der vom Kanton gemäss
-Vertrag zu erbringenden Leistungen Fachkommissionen ein.
+Die Erziehungsdirektion setzt für die fachliche Begleitung der vom Kanton gemäss Vertrag zu erbringenden Leistungen Fachkommissionen ein. *
 
 2 Verzeichnis der beweglichen Denkmäler
 Art. 6
@@ -583,6 +582,35 @@ Stellungnahme zu umstrittenen Fällen.
 3
 Die Fachkommissionen können zur Stellungnahme zu direktionsübergreifenden Fragen der Denkmalpflege und der Archäologie beigezogen werden.
 
+6a Vertreterinnen und Vertreter des Kantons in Organisationen *
+Art. 40a * Ernennung
+1
+Die Erziehungsdirektion ernennt die Vertreterinnen und Vertreter des Kantons
+in den Leitungsorganen von Organisationen, die sich hauptsächlich denkmalpflegerischen Aufgaben widmen.
+2
+
+Sie berücksichtigt dabei ein ausgewogenes Geschlechterverhältnis.
+
+Art. 40b * Rechtliche Stellung
+1
+Die Amtsdauer, die Altersgrenze und die Aufgaben der Vertreterinnen und
+Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter 2), soweit für die Organisationen keine anderslautenden besonderen Regelungen gelten.
+2
+
+Personen können den Kanton auch nach Erreichen der Altersgrenze nach
+dieser Verordnung vertreten, wenn eine laufende Amtszeit beendet werden soll
+oder wenn dies aus anderen Gründen angezeigt erscheint.
+
+1)
+2)
+
+BSG 152.256
+BSG 153.15
+
+13
+
+426.411
+
 7 Übergangs- und Schlussbestimmungen
 Art. 41
 Verzeichnis der beweglichen Denkmäler
@@ -592,7 +620,7 @@ beweglichen Denkmäler sind bis zum 31. Dezember 2001 zu schaffen.
 Art. 42
 Altrechtliche Unterschutzstellungen
 1
-Die Überführung des Inventars der Kunstaltertümer (Art. 39 DPG 2)) in das
+Die Überführung des Inventars der Kunstaltertümer (Art. 39 DPG 1)) in das
 Verzeichnis der unter Schutz gestellten Denkmäler (Art. 18) ist bis zum 31. Dezember 2001 abzuschliessen.
 2
 
@@ -603,21 +631,9 @@ Art. 43
 Folgende Erlasse werden geändert:
 1.
 2.
-1)
-2)
-3)
-4)
 
-Gemeindeverordnung (GV) vom 16. Dezember 1998 3):
-Bauverordnung (BauV) vom 6. März 19854):
-BSG 152.256
-BSG 426.41
-BSG 170.111
-BSG 721.1
-
-13
-
-426.411
+Gemeindeverordnung (GV) vom 16. Dezember 1998 2):
+Bauverordnung (BauV) vom 6. März 19853):
 
 Art. 44
 Aufhebung von Erlassen
@@ -645,68 +661,118 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
+1)
+2)
+3)
+
+BSG 426.41
+BSG 170.111
+BSG 721.1
+
+426.411
 Bern, 25. Oktober 2000
 
+14
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 
-426.411
+15
 
-14
+426.411
 
 Änderungstabelle - nach Beschluss
 Beschluss
 25.10.2000
 29.10.2008
 29.10.2008
+21.12.2016
+21.12.2016
+21.12.2016
+21.12.2016
 
 Inkrafttreten
 01.01.2001
 01.01.2009
 01.01.2009
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Erlass
 Art. 8 Abs. 3
 Art. 9 Abs. 3
+Art. 5 Abs. 3
+Titel 6a
+Art. 40a
+Art. 40b
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 00-113
 08-122
 08-122
-
-15
+17-002
+17-002
+17-002
+17-002
 
 426.411
+
+16
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 5 Abs. 3
 Art. 8 Abs. 3
 Art. 9 Abs. 3
+Titel 6a
+Art. 40a
+Art. 40b
 
 Beschluss
 25.10.2000
+21.12.2016
 29.10.2008
 29.10.2008
+21.12.2016
+21.12.2016
+21.12.2016
 
 Inkrafttreten
 01.01.2001
+01.01.2017
 01.01.2009
 01.01.2009
+01.01.2017
+01.01.2017
+01.01.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 00-113
+17-002
 08-122
 08-122
+17-002
+17-002
+17-002
