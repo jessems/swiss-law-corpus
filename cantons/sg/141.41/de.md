@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/79364/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/79367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Juni 2016)
+vom 4. Januar 2011 (Stand 1. Januar 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -165,9 +165,11 @@ Anhang 5
 Anhang 5
 Anhang 7
 Anhang 7
+Anhang 7
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -195,6 +197,7 @@ nGS-Fundstelle
 2016-055
 2013-016
 2016-055
+2017-008
 
 Erlassdatum
 04.01.2011
@@ -210,6 +213,7 @@ Erlassdatum
 17.05.2016
 08.10.2013
 17.05.2016
+22.11.2016
 
 Vollzugsbeginn
 01.02.2011
@@ -225,9 +229,11 @@ Vollzugsbeginn
 01.06.2016
 01.11.2013
 01.06.2016
+01.01.2017
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -255,6 +261,7 @@ nGS-Fundstelle
 2016-056
 2016-055
 2016-055
+2017-008
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -271,6 +278,7 @@ Erlassdatum
 19.04.2016
 17.05.2016
 17.05.2016
+22.11.2016
 
 4
 
@@ -288,6 +296,7 @@ Vollzugsbeginn
 01.05.2016
 01.06.2016
 01.06.2016
+01.01.2017
 
 Bestimmung
 Erlass
@@ -302,6 +311,7 @@ Anhang 2
 Anhang 3
 Anhang 3
 Anhang 5
+Anhang 7
 Anhang 7
 
 141.41
@@ -5490,18 +5500,17 @@ SJD.A.12 2
 
 Sicherheitsund Justizdepartement
 
-Entscheid
-bei Uneinigkeit
-betreffend Umfang
+Festlegung
+des Umfangs
 der Zugriffsberechtigung
 
-Art. 3 Abs. 2 der
+Art. 3 der
 Verordnung über
 die kantonale
 Einwohnerdatenplattform
 
-Leiterin oder Leiter
-des Rechtsdienstes
+Sachbearbeiterin
+oder Sachbearbeiter des Rechtsdienstes
 
 SJD.B.01.01
 
@@ -5580,8 +5589,7 @@ oder leitender
 Sachbearbeiter
 Verkehrstechnik
 
-2	Eingefügt durch Art. 5 der V über die kantonale Einwohnerdatenplattform vom 8. Oktober
-2013, nGS 2013-016 (sGS 453.11).
+2	Geändert durch Abschnitt II des Nachtrags zur V über die kantonale Einwohnerdatenplattform vom 22. November 2016, nGS 2017-008 (sGS 453.11).
 
 141.41
 
@@ -6236,16 +6244,13 @@ oder Bereichsleiter
 technischer
 Brandschutz
 
-17
-18
-
 Art. 21 der
 Vollzugsverordnung
 zum Gesetz über
 den Feuerschutz
 
-Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
-Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+17	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+18	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
