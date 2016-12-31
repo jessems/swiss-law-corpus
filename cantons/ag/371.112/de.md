@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "371.112"
 title: "Verordnung über das Bestattungswesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.112/versions/2179/show_as_json"
+version: "2017-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.112/versions/2333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Bestattungswesen
 
 (Bestattungsverordnung)
 
-Vom 11.11.2009 (Stand 01.01.2016)
+Vom 11.11.2009 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -92,7 +92,7 @@ beschliesst:
 
 ###### § 9 Zeitpunkt
 
-<sup>1</sup> Die Bestattung der Leiche darf frühestens 48 Stunden nach Todeseintritt und nach der Meldung des Todes an das zuständige Zivilstandsamt erfolgen. Davon ausgenommen sind Anordnungen des Gemeinderats gestützt auf ein amtsärztliches Zeugnis.
+<sup>1</sup> Die Bestattung der Leiche darf frühestens 48 Stunden nach Todeseintritt und nach der Meldung des Todes an das zuständige Zivilstandsamt erfolgen. Davon ausgenommen sind Anordnungen des Gemeinderats gestützt auf ein ärztliches Zeugnis des vom Kanton beauftragten Dritten[^7]. \*
 
 # 4. Aufhebung von Gräbern
 
@@ -100,7 +100,7 @@ beschliesst:
 
 <sup>1</sup> Die Grabesruhe beträgt mindestens 20 Jahre. Wird eine Urne einem Grab nachträglich beigelegt, richtet sich die Dauer der Grabesruhe nach der Erstbestattung.
 
-<sup>2</sup> Bei Erdbestattungen kann der Gemeinderat auf übereinstimmendes Begehren der nächsten Angehörigen und nach vorgängiger Zustimmung des Amtsarztes eine vorzeitige Exhumierung bewilligen, wenn dieser keine wesentlichen Interessen entgegenstehen und eine anderweitige Bestattung der Leiche gewährleistet ist.
+<sup>2</sup> Bei Erdbestattungen kann der Gemeinderat auf übereinstimmendes Begehren der nächsten Angehörigen und nach vorgängiger Zustimmung des vom Kanton beauftragten Dritten[^8] eine vorzeitige Exhumierung bewilligen, wenn dieser keine wesentlichen Interessen entgegenstehen und eine anderweitige Bestattung der Leiche gewährleistet ist. \*
 
 # 4<sup>bis</sup>. Überführung ins Ausland \*
 
@@ -129,7 +129,7 @@ beschliesst:
 
 ###### § 10c \* Ausstellung von Leichenpässen
 
-<sup>1</sup> Die gemäss Art. 70 Abs. 1 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)[^7] vom 29. April 2015 zu bezeichnende Amtsstelle ist das Zivilstandsamt, in dessen Kreis die betroffene Person verstorben ist. Für in der Gemeinde Bergdietikon Verstorbene ist das Zivilstandsamt Wettingen zuständig. \*
+<sup>1</sup> Die gemäss Art. 70 Abs. 1 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)[^9] vom 29. April 2015 zu bezeichnende Amtsstelle ist das Zivilstandsamt, in dessen Kreis die betroffene Person verstorben ist. Für in der Gemeinde Bergdietikon Verstorbene ist das Zivilstandsamt Wettingen zuständig. \*
 
 <sup>2</sup> Leichenpässe werden nur für im Kanton Aargau verstorbene Personen ausgestellt. Für Personen mit letztem Wohnsitz im Kanton Aargau, die ausserkantonal in der Schweiz verstorben sind, kann ein Leichenpass ausgestellt werden, wenn eine in Pflicht genommene Bestatterin oder ein in Pflicht genommener Bestatter das Einsargungs- und Versiegelungsprotokoll erstellt; zuständig ist das Zivilstandsamt am letzten Wohnsitz im Kanton Aargau.
 
@@ -174,6 +174,8 @@ Dr. Grünenfelder
 | 14.11.2012 | 01.01.2013 | § 10c | eingefügt | 2012/7-33 |
 | 25.10.2015 | 01.01.2016 | Ingress | geändert | 2015/6-20 |
 | 25.10.2015 | 01.01.2016 | § 10c Abs. 1 | geändert | 2015/6-20 |
+| 02.11.2016 | 01.01.2017 | § 9 Abs. 1 | geändert | 2016/7-37 |
+| 02.11.2016 | 01.01.2017 | § 10 Abs. 2 | geändert | 2016/7-37 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -182,6 +184,8 @@ Dr. Grünenfelder
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 454 |
 | Ingress | 14.11.2012 | 01.01.2013 | geändert | 2012/7-33 |
 | Ingress | 25.10.2015 | 01.01.2016 | geändert | 2015/6-20 |
+| § 9 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-37 |
+| § 10 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-37 |
 | Titel 4<sup>bis</sup>. | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
 | § 10a | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
 | § 10b | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
@@ -194,4 +198,6 @@ Dr. Grünenfelder
 [^4]: SR 818.101
 [^5]: SAR 271.200
 [^6]: SAR 301.100
-[^7]: SR 818.101.1
+[^7]: Zur Zeit: Institut für Rechtsmedizin der Kantonsspital Aarau AG
+[^8]: Zur Zeit: Institut für Rechtsmedizin der Kantonsspital Aarau AG
+[^9]: SR 818.101.1
