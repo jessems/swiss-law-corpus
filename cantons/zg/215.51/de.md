@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.51"
 title: "Verordnung über den Umgang mit gefundenen, herrenlosen und sichergestellten Gegenständen"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.51/versions/907/show_as_json"
+version: "2017-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.51/versions/1592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21158"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Umgang mit gefundenen, herrenlosen und sichergestellten Gegenständen
 
-Vom 11. Dezember 2007 (Stand 1. Januar 2008)
+Vom 11. Dezember 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -36,7 +36,7 @@ und die trotz sachdienlicher Abklärungen nicht einer berechtigten Person zugeor
 
 ###### § 3 Arten der Verwertung
 
-<sup>1</sup> Die Verwertung erfolgt durch Versteigerung oder Notverkauf durch das von der Kommandantin oder dem Kommandanten damit beauftragte Konkursamt oder Auktionshaus.
+<sup>1</sup> Die Verwertung erfolgt durch Versteigerung oder Notverkauf durch das von der Kommandantin oder dem Kommandanten damit beauftragte Handelsregister- und Konkursamt oder Auktionshaus. \*
 
 ###### § 4 Durchführung der Versteigerung
 
@@ -44,7 +44,7 @@ und die trotz sachdienlicher Abklärungen nicht einer berechtigten Person zugeor
 
 ###### § 5 Notverkauf
 
-<sup>1</sup> Gefundene oder herrenlos gewordene Gegenstände, die einen kostspieligen Unterhalt erfordern oder raschem Verderben ausgesetzt sind, verkauft das Konkursamt auf Anordnung der Kommandantin oder des Kommandanten ohne Aufschub.
+<sup>1</sup> Gefundene oder herrenlos gewordene Gegenstände, die einen kostspieligen Unterhalt erfordern oder raschem Verderben ausgesetzt sind, verkauft das Handelsregister- und Konkursamt auf Anordnung der Kommandantin oder des Kommandanten ohne Aufschub. \*
 
 ###### § 6 Erlös
 
@@ -75,12 +75,16 @@ GS 29, 535
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | GS 29, 535 |
+| 10.05.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | GS 2016/053 |
+| 10.05.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | GS 2016/053 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | GS 29, 535 |
+| § 3 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | GS 2016/053 |
+| § 5 Abs. 1 | 10.05.2016 | 01.01.2017 | geändert | GS 2016/053 |
 
 [^1]: BGS 111.1
 [^2]: SR 210
