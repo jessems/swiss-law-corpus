@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordinanza del DFI del 18 ottobre 2011 concernente le riserve nell'assicurazione sociale malattie (ORAMal-DFI)"
 short: "ORAMal-DFI"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20160101-it-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20170101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente le riserve nell’assicurazione sociale malattie
 (ORAMal-DFI)
-del 18 ottobre 2011 (Stato 1° gennaio 2016)
+del 18 ottobre 2011 (Stato 1° gennaio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 5, 11 capoverso 2 e 13 capoverso 3 dell’ordinanza del
@@ -68,7 +68,7 @@ RS 832.121
 Nuovo testo giusta l’art. 3 dell’O del DFI del 25 nov. 2015 sulle regioni di premio, in
 vigore dal 1° gen. 2016 (RU 2015 5099).
 3
-Rinvio adattato in applicazione dell’art. 12 cpv..2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
+Rinvio adattato in applicazione dell’art. 12 cpv. 2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
 
 1
 
@@ -134,8 +134,8 @@ degli assicuratori è maggiore rispetto ai rischi di un anno normale sono presta
 2
 
 RS 832.12
-Rinvio adattato in applicazione dell’art. 12 cpv..2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
-Rinvio adattato in applicazione dell’art. 12 cpv..2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
+Rinvio adattato in applicazione dell’art. 12 cpv. 2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
+Rinvio adattato in applicazione dell’art. 12 cpv. 2 dell’O del 18 giu. 2004 sulle pubblicazioni (RS 170.512).
 
 Riserve nell’assicurazione sociale malattie. O del DFI
 
@@ -202,7 +202,8 @@ Assicurazione contro le malattie e gli infortuni
 Allegato8
 (art. 8)
 
-Modulo elettronico per la determinazione delle riserve minime9
+Modulo elettronico per la determinazione
+delle riserve minime9
 
 8
 9
@@ -210,6 +211,7 @@ Modulo elettronico per la determinazione delle riserve minime9
 4
 
 Introdotto dal n. II dell’O del DFI del 5 dic. 2011 (RU 2011 6257). Nuovo testo giusta il
-n. I dell’O del DFI del 9 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 5327).
-Conformemente all’art. 5 cpv. 1 lett. c della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), il modulo elettronico non è pubblicato nella RU. Esso può essere consultato all’indirizzo: www.bag.admin.ch nella rubrica Temi > Assicurazione malattie > Assicuratori e vigilanza > Test di solvibilità LAMal
-Fa stato la versione dell’8 nov. 2013.
+n. I dell’O del DFI del 9 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4347).
+Il modulo elettronico non è pubblicato nella RU. Può essere consultato all’indirizzo
+www.bag.admin.ch nella rubrica Temi > Assicurazioni > Assicurazione malattie > Assicuratori e vigilanza > Rendiconti > Test di solvibilità LAMal.
+Fa stato la versione del 9 novembre 2016.
