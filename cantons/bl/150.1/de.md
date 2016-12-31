@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/12086/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/12087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,10 +15,9 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. August 2016)
-
+Vom 8. Juni 2000 (Stand 1. Januar 2017)
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 67 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841) sowie auf § 30, § 32 Absatz 1, § 39 Absatz 1, § 57 Absatz 4, § 59 Absatz 4, § 65 des Gesetzes vom 25. September
+gestützt auf § 67 Absatz 1 Buchstabe d der Verfassung des Kantons BaselLandschaft vom 17. Mai 19841) sowie auf § 30, § 32 Absatz 1, § 39 Absatz 1, § 57 Absatz 4, § 59 Absatz 4, § 65 des Gesetzes vom 25. September
 19972) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des
 Kantons (Personalgesetz), *
 beschliesst:
@@ -44,8 +43,8 @@ Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft *
 1
 Für die Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft bestimmt deren Anstellungsbehörde den Inhalt und das Verfahren der Anlobung. *
 
-1) SGS 100, GS 29.276
-2) SGS 150, GS 32.1008
+1) GS 29.276, SGS 100
+2) GS 32.1008, SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -117,8 +116,6 @@ GS 33.1248
 
 150.1
 
-1bis
-
 …*
 Die Übernahme der Spezialfunktion als Klassenlehrperson an den Vollzeitschulen bzw. den dualen Berufsfachschulen gemäss Absatz 1 Buchstaben c
 bis h wird mit einer bzw. mit einer halben Lektion pro Klasse angerechnet. *
@@ -130,6 +127,7 @@ durch eine Lehrperson kann mit Lektionen angerechnet werden. Der Regierungsrat r
 4
 Der Regierungsrat legt Einzelheiten über den Berufsauftrag in der Verordnung
 fest.
+1bis
 1ter
 
 § 5a *
@@ -227,8 +225,6 @@ GS 33.1248
 
 150.1
 
-4
-
 Die im ungekündigten Arbeitsverhältnis stehenden Lehrpersonen sind von der
 Regelung gemäss Absatz 2 ausgenommen.
 5
@@ -236,6 +232,7 @@ Die Absenz aufgrund bezahlten Mutterschaftsurlaubes wird für die Berechnung der
 6
 Ist die Mitarbeiterin oder der Mitarbeiter während eines ganzen Kalenderjahres arbeitsunfähig, besteht kein Ferienanspruch. Dies gilt auch bei Pensionierung oder Austritt während des Kalenderjahres, wenn die Mitarbeiterin oder der
 Mitarbeiter in diesem Kalenderjahr nie arbeitsfähig war.
+4
 
 2 Lohnwesen
 2.1 Lohnsystem
@@ -305,7 +302,7 @@ eine tieferwertige Lohnklasseneinreihung als es für die Funktion vorgesehen
 ist.
 5
 Sobald das erforderliche Fähigkeits- und Wissensniveau erreicht ist, wird die
-Mitarbeiterin oder der Mitarbeiter in die für die Funktion vorgesehene Lohnklasse eingereiht.
+Mitarbeiterin oder der Mitarbeiter in die für die Funktion vorgesehene Lohnklas se eingereiht.
 § 14 *
 Zuweisung einer Anlauf- oder Erfahrungsstufe
 1
@@ -326,7 +323,6 @@ Das Nähere regelt die Verordnung.
 Stufenanstieg
 1
 Der Anstieg in den Anlauf- oder Erfahrungsstufen erfolgt jährlich per 1. Januar, wenn die Mitarbeiterin oder der Mitarbeiter den Stellenauftrag und die Stellenanforderungen erfüllt hat.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -335,14 +331,14 @@ GS 33.1248
 
 150.1
 
-2
-
 Beginnt ein Arbeitsverhältnis vor dem 2. Juli eines Jahres erfolgt per 1. Januar des folgenden Kalenderjahres ein Anstieg in den Anlauf- oder Erfahrungsstufen nach Massgabe des Absatzes 1.
 3
 Unbezahlter Urlaub ist für die Berechnung der Erfahrungsstufen angemessen
 zu berücksichtigen.
 4
 Das Nähere regelt die Verordnung.
+2
+
 § 16 *
 Beschleunigter Stufenanstieg
 1
@@ -420,7 +416,7 @@ ausbezahlt. Die Schulleitung kann eine zeitliche Kompensation vereinbaren.
 § 22 *
 Umwandlung des Lohnes in Urlaub
 1
-Der 13. Monatslohn kann auf Begehren der Mitarbeiterin oder des Mitarbeiters durch die Anstellungsbehörde, bei Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion in Urlaub umgewandelt werden.
+Der 13. Monatslohn kann auf Begehren der Mitarbeiterin oder des Mitarbei ters durch die Anstellungsbehörde, bei Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion in Urlaub umgewandelt werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -538,17 +534,56 @@ c.
 übrige Mitglieder des Regierungsrates
 Ansatz A 3.
 2
-Den Mitgliedern des Regierungsrates wird zur Abgeltung der ordentlichen persönlichen Spesen eine nichtindexierte Jahrespauschale von CHF 15'000 ausgerichtet.
+Den Mitgliedern des Regierungsrates wird zur Abgeltung der persönlichen
+Spesen eine nichtindexierte Jahrespauschale von CHF 15'000 ausgerichtet. *
+3
+Zusätzlich zur Jahrespauschale werden die folgenden persönlichen Spesen
+wie folgt abgegolten: *
+a.
+Flugreisen ins Ausland: effektive Kosten der günstigsten Flugverbindung;
+b.
+Bahnreisen ins Ausland: effektive Kosten für Fahrten der 1. Klasse;
+c.
+Bahnreisen im Inland (ausserhalb des Tarifverbunds Nordwestschweiz):
+effektive Kosten für Fahrten der 1. Klasse, solange die Auslagen für
+Bahnreisen den doppelten Preis für ein 1-jähriges ½-Tax-Abonnement
+(Preis am 1. Januar des jeweiligen Jahres) nicht übersteigen; danach
+werden für den darüber liegenden Betrag nur noch die ½-Tax-Preise erstattet;
+d.
+auswärtige Übernachtungen: effektive Kosten.
 § 32
 Andere Sonderregelungen
 1
 Der Präsidentin oder dem Präsidenten des Kantonsgerichts werden 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt gemäss Anhang II Ziffer 2,
-Ansatz A 4.1 ausgerichtet. Zur Abgeltung der ordentlichen persönlichen Spesen wird eine nichtindexierte Jahrespauschale von CHF 5'000 ausgerichtet. *
+Ansatz A 4.1 ausgerichtet. Zur Abgeltung der persönlichen Spesen wird eine
+nichtindexierte Jahrespauschale von CHF 5'000 ausgerichtet. *
+1a
+Zusätzlich zur Jahrespauschale werden die folgenden persönlichen Spesen
+wie folgt abgegolten: *
+a.
+Flugreisen ins Ausland: effektive Kosten der günstigsten Flugverbindung;
+b.
+Bahnreisen ins Ausland: effektive Kosten für Fahrten der 1. Klasse;
+c.
+Bahnreisen im Inland (ausserhalb des Tarifverbunds Nordwestschweiz):
+effektive Kosten für Fahrten der 1. Klasse, solange die Auslagen für
+Bahnreisen den doppelten Preis für ein 1-jähriges ½-Tax-Abonnement
+(Preis am 1. Januar des jeweiligen Jahres) nicht übersteigen; danach
+werden für den darüber liegenden Betrag nur noch die ½-Tax-Preise erstattet;
+d.
+auswärtige Übernachtungen: effektive Kosten.
 1 bis
 Der Vizepräsidentin oder dem Vizepräsidenten des Kantonsgerichts werden
 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt gemäss Anhang II
 Ziffer 2, Ansatz A 4.2 ausgerichtet. *
-1 ter
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+12
+
+150.1
+
 Den Abteilungspräsidentinnen und -präsidenten des Kantonsgerichts sowie
 der Landschreiberin oder dem Landschreiber werden 12 Monatslöhne ohne
 Anspruch auf das 13. Monatsgehalt gemäss Anhang II Ziffer 2, Ansatz A 4.3
@@ -577,17 +612,7 @@ nichtoperierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 2,
 c.
 Institutsleiterinnen/Institutsleiter
 80% der Ansätze B 3,
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-12
-
-150.1
-
 d.
-
 Leitende Ärztinnen/Leitende Ärzte ohne vergütungsberechtigte Nebentätigkeit
 80% der Ansätze B 2.
 Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
@@ -602,6 +627,8 @@ Der Regierungsrat kann die Ansätze gemäss Anhang II Ziffer 2 um bis zu
 20% reduzieren.
 4
 ... *
+1 ter
+
 § 32a *
 
 Weitere vom Landrat gewählte Funktionsträgerinnen und -träger
@@ -622,7 +649,16 @@ d.
 der Ersten Staatsanwältin bzw. dem Ersten Staatsanwalt gemäss
 Anhang II Ziffer 2
 Ansatz D3,
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+13
+
+150.1
+
 e.
+
 den Leitenden Staatsanwältinnen I und den Leitenden Staatsanwälten I
 gemäss Anhang II Ziffer 2
 Ansatz D4,
@@ -646,16 +682,7 @@ gleichwertigen Funktionen geleistet wurden.
 Der Maximallohn wird in 3 degressiven Stufen von 50, 30 und 20% der Differenz zwischen Minimal- und Maximallohn erreicht.
 5
 Der Stufenanstieg wird ausschliesslich auf Beginn einer weiteren Amtsperiode gewährt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-13
-
-150.1
-
 6
-
 Der Regierungsrat kann die Umwandlung des 13. Teils des Jahresgehaltes in
 Urlaub entsprechend § 22 bewilligen. *
 2.6 Inhaberinnen und Inhaber kantonaler Nebenämter
@@ -680,7 +707,16 @@ CHF 20'000 brutto jährlich beziehen, erhalten zusätzlich eine Pauschalvergütu
 a.
 20% der Bruttoentschädigung ab einer jährlichen Bruttoentschädigung
 von CHF 20'000;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+14
+
+150.1
+
 b.
+
 25% der Bruttoentschädigung ab einer jährlichen Bruttoentschädigung
 von CHF 40'000.
 2
@@ -697,17 +733,7 @@ der Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine und
 amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang II Ziffer 2 Ansatz C 6
 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für jede
 weitere Stunde.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-14
-
-150.1
-
 1bis
-
 Die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes vom 20. Mai 19961) über die Zwangsmassnahmen im Ausländerrecht erhalten pro Fall eine pauschale Vergütung gemäss Anhang II Ziffer 2
 Ansatz C 3. *
 2
@@ -732,9 +758,20 @@ Zuschlag für Sitzungspräsidium
 Bei Übernahme des Präsidiums in einer Sitzung hat das betreffende Mitglied
 oder Ersatzmitglied des Gerichts, mit Ausnahme der Präsidentinnen und Präsidenten, Anspruch auf einen Zuschlag von 100% des Sitzungsgeldes. Präsidiert
 das betreffende Mitglied oder Ersatzmitglied mehr als einen Fall in einer Sitzung, besteht ein Anspruch auf einen Zuschlag von 200% des Sitzungsgeldes. *
-2
+1) GS 32.581, SGS 112
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+15
+
+150.1
+
 Teilen sich mehrere Mitglieder in den Vorsitz einer Sitzung, ist der Zuschlag
 durch die Präsidentin bzw. den Präsidenten entsprechend der Inanspruchnahme aufzuteilen.
+2
+
 § 37 *
 Zuschlag für Referat
 1
@@ -745,18 +782,7 @@ Zuschlag gemäss Ansatz C 9. *
 Die Mitglieder und die Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts, des Jugendgerichts sowie des Steuer- und Enteignungsgerichts, mit
 Ausnahme der Präsidentinnen und Präsidenten, haben pro Referat Anspruch
 auf einen Zuschlag von CHF 50 - 200. *
-
-1) SGS 112, GS 32.581
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-15
 3
-
 Die Geschäftsleitung des Kantonsgerichts erlässt die Kriterien, nach denen
 die Präsidentin oder der Präsident des betreffenden Gerichts die Höhe des einzelnen Referatszuschlags festzulegen hat.
 § 38
@@ -780,7 +806,16 @@ Friedensrichterinnen und Friedensrichter erhalten eine Jahresvergütung gemäss 
 Für jeden erledigten Fall erhalten sie eine Vergütung gemäss Ansatz C 4.
 3
 Jede schriftliche Entscheidbegründung wird gemäss Ansatz C 4 vergütet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+16
 2.6.2 Kommissionen
+
 § 40 *
 Vergütungen, Zuständigkeit
 1
@@ -795,15 +830,6 @@ Die Vergütungen für die Inhaberinnen bzw. Inhaber kantonaler Nebenämter
 werden vom Regierungsrat festgesetzt, soweit sie in diesem Dekret nicht geregelt sind.
 2
 Grundlage bildet das in § 9ff. festgelegte Lohnsystem.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-16
-
-150.1
-
 2.7 Verbindung mehrerer Ämter
 § 42
 Nebenfunktionen
@@ -814,8 +840,10 @@ der Funktionsbewertung ihrer Haupttätigkeit berücksichtigt worden sind, werden
 Abordnungen
 1
 Mitarbeiterinnen und Mitarbeiter, die durch den Regierungsrat in einen Verwaltungsrat abgeordnet oder mit einer anderen Vertretung beauftragt werden,
-haben die ihnen aus dieser Tätigkeit zukommenden Verwaltungsratshonorare
-an die Staatskasse abzuliefern.
+haben sämtliche ihnen aus dieser Tätigkeit zukommenden Entschädigungen
+und Vergütungen an die Staatskasse abzuliefern. *
+2
+Abordnungstätigkeit gilt als Arbeitszeit. *
 § 44
 Beschränkungen und Vergütungen
 1
@@ -823,6 +851,15 @@ Mitarbeiterinnen und Mitarbeiter, die zugleich ein kantonales Nebenamt bekleiden
 2
 Soweit die nebenamtliche Tätigkeit während der Arbeitszeit ausgeführt wird,
 ist die Vergütung für das Nebenamt auf die Hälfte zu reduzieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+17
+
+150.1
+
 2.8 Andere Formen des Lohnes und spezielle Vergütungen *
 § 45
 Naturalleistungen
@@ -839,17 +876,7 @@ Die Vergütung kann in Form einer Barentschädigung oder Reduktion der Unterrich
 Grundsatz
 1
 Den Mitarbeiterinnen und Mitarbeitern wird erstmals nach 10 Jahren und jeweils nach 5 weiteren Dienstjahren eine Treueprämie ausgerichtet. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-17
-
-150.1
-
 2
-
 Lehrjahre, Vorpraktika der Medizinstudentinnen und Medizinstudenten, Volontariate und dergleichen sowie Urlaube von mehr als 12 aufeinanderfolgenden
 Monaten werden bei der Ermittlung der anrechenbaren Jahre nicht mitgezählt.
 2bis
@@ -866,21 +893,32 @@ Umfang
 Die Treueprämie beträgt bei einer Vollzeitbeschäftigung nach
 a.
 10 Dienstjahren
-CHF 1'500,
 b.
 15 Dienstjahren
-CHF 2'000,
 c.
 20 Dienstjahren
-CHF 3'000,
 d.
 25 Dienstjahren
-CHF 4'000,
 e.
 30, 35, 40 oder 45 Dienstjahren
+
+CHF 1'500,
+CHF 2'000,
+CHF 3'000,
+CHF 4'000,
 CHF 5'000.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+18
+
+150.1
+
 Für die Berechnung der Treueprämie ist der durchschnittliche Beschäftigungsgrad während der der Fälligkeit vorausgegangenen 5 Jahre massgebend.
+2
+
 § 48 *
 
 Anspruch auf Treueprämie bei Beendigung des Arbeitsverhältnisses
@@ -899,15 +937,7 @@ wird.
 Zuständigkeit und Verfahrensregeln
 1
 Der Landrat beschliesst jährlich per 1. Januar über den Ausgleich der Teuerung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-18
 2
-
 Der Regierungsrat stellt dem Landrat nach Verhandlung mit der Arbeitsgemeinschaft der Personalverbände Antrag über die Höhe des Teuerungsausgleichs. Orientierungsgrösse für die Verhandlungen des Regierungsrats mit
 den Personalverbänden ist der gemittelte Landesindex der Konsumentenpreise
 von November des Vorjahres bis Oktober des Jahres, das dem Vollzug des
@@ -918,7 +948,16 @@ Mit dem Beschluss über den Teuerungsausgleich ermächtigt der Landrat den
 Regierungsrat, die Lohntabellen im Anhang II des Personaldekretes entsprechend zu ändern und per 1. Januar des folgenden Jahres in Kraft zu setzen.
 4
 Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter findet kein Teuerungsausgleich statt. Es erfolgt eine periodische Überprüfung. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+19
 2.11 Soziale Leistungen und Versicherungswesen
+
 § 50 *
 Berufliche Vorsorge für die Mitarbeiterinnen und Mitarbeiter
 1
@@ -929,8 +968,6 @@ die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (Pensionska
 
 Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 
-1
-
 …*
 …*
 3
@@ -938,6 +975,7 @@ Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 4
 Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz gegenüber Mitarbeitenden, die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben,
 können auf dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
+1
 2
 
 § 51
@@ -945,17 +983,6 @@ Berufliche Vorsorge für die Mitglieder des Regierungsrates
 1
 Die Sicherung der Mitglieder des Regierungsrates gegen die wirtschaftlichen
 Folgen von Nichtwiederwahl, Alter, Invalidität und Tod wird in einem besonderen Dekret geregelt
-
-1) SGS 834.1, GS 38.0281
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-19
-
-150.1
-
 § 52
 
 Abgangsentschädigung für auf Amtsperiode gewählte Mitarbeiterinnen und Mitarbeiter
@@ -971,9 +998,20 @@ dort versicherter Mitarbeiter Angehörige, für die sie bzw. er massgeblich aufz
 3
 Die an die Angehörigen aufgrund der Sozialgesetzgebung in diesem Zeitraum
 geleisteten Renten und übrigen Beiträge sind zurückzuerstatten.
-4
+1) GS 38.0281, SGS 834.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+20
+
 Wird eine Abfindungssumme ausbezahlt, so ist der ihr zugrunde liegende
 Rentenbetrag für die Anrechnung massgebend.
+4
+
 § 54
 Rückgriff des Kantons
 1
@@ -995,17 +1033,8 @@ Zu Unrecht erhaltene Leistungen sind dem Arbeitgeber innert angemessener
 Frist zurückzuerstatten.
 2
 In Härtefällen kann der Regierungsrat die Rückerstattung reduzieren oder erlassen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-20
 2.12 Geltendmachung vermögensrechtlicher Ansprüche aus dem
 Arbeitsverhältnis
-
 § 56
 Verwirkung
 1
@@ -1016,10 +1045,19 @@ Vermögensrechtliche Ansprüche des Kantons gegenüber den Mitarbeiterinnen und 
 sind innert eines Jahres, nachdem die zur Geltendmachung des Anspruches
 zuständige Amtsstelle oder die Finanzkontrolle davon Kenntnis erhalten hat,
 spätestens aber vor Ablauf von 5 Jahren seit ihrer Entstehung geltend zu machen.
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+21
+
 Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet,
 für die das Strafrecht eine längere Verjährung vorschreibt, so gilt dies auch für
 diesen.
+3
 
 3 Disziplinarverfahren
 § 57
@@ -1043,15 +1081,6 @@ Die Behörden und Amtsstellen leisten dem Untersuchungsorgan Rechtshilfe.
 4
 Die Untersuchung hat sich auch auf unverjährte Verstösse zu erstrecken, die
 nicht Gegenstand des Einleitungsbeschlusses waren.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-21
-
-150.1
-
 § 59
 Verteidigung und Verfahren
 1
@@ -1068,8 +1097,18 @@ Rechtsbeistand, Kosten
 1
 Der bzw. dem Beschuldigten können je nach Ausgang des Verfahrens die
 Kosten ihrer bzw. seiner Rechtsvertretung vergütet werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+22
+
+150.1
+
+Die Disziplinarbehörde kann der Mitarbeiterin bzw. dem Mitarbeiter die Verfahrenskosten nach Massgabe des Verschuldens ganz oder zum Teil überbinden. Wird das Verfahren eingestellt, so trägt die Mitarbeiterin bzw. der Mitarbeiter die Kosten ganz oder teilweise, wenn sie bzw. er die Untersuchung ver schuldet oder in unzulässiger Weise erschwert hat.
 2
-Die Disziplinarbehörde kann der Mitarbeiterin bzw. dem Mitarbeiter die Verfahrenskosten nach Massgabe des Verschuldens ganz oder zum Teil überbinden. Wird das Verfahren eingestellt, so trägt die Mitarbeiterin bzw. der Mitarbeiter die Kosten ganz oder teilweise, wenn sie bzw. er die Untersuchung verschuldet oder in unzulässiger Weise erschwert hat.
+
 § 62
 Entscheid der Disziplinarbehörde
 1
@@ -1088,15 +1127,6 @@ Die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter und ihre Vertreteri
 Einsicht zu nehmen. Soweit sie nicht ohnehin dem Amtsgeheimnis unterstehen, kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekanntzugeben.
 3
 Vor dem Abschluss der Untersuchung ist der Mitarbeiterin bzw. dem Mitarbeiter und ihrer Vertreterin bzw. ihrem Vertreter Gelegenheit zu ergänzender Antragsstellung einzuräumen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-22
-
 § 64
 Verhältnis der Verantwortlichkeiten zueinander
 1
@@ -1110,6 +1140,15 @@ das Strafurteil erreicht, so ist auf sie zu verzichten.
 4
 Die Urteile der Straf- und Zivilgerichte sind für die Disziplinarbehörde nicht
 verbindlich.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+23
+
 § 65
 Verfahren nach Auflösung des Arbeitsverhältnisses
 1
@@ -1137,20 +1176,19 @@ Betriebskommissionen
 Die Mitglieder der Betriebskommissionen werden in geheimer Wahl für 4 Jahre bestimmt. Wählbar sind alle Mitarbeiterinnen und Mitarbeiter eines Organisationsbereiches.
 2
 Der Regierungsrat regelt das Verfahren.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-23
-
-150.1
-
 § 68
 Personalverbände
 1
 Setzt der Regierungsrat eine Kommission oder eine Arbeitsgruppe zur Vorbereitung von personalrechtlichen Erlassen ein, ist die Arbeitsgemeinschaft der
 Personalverbände angemessen zu berücksichtigen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+24
+
+150.1
 
 5 Übergangs- und Schlussbestimmungen
 5.1 Verfahren für die Überführung vom bestehenden in den neuen Lohn
@@ -1189,6 +1227,12 @@ der Besitzstandsgarantie
 1
 Eine Erhöhung des Beschäftigungsgrades bei einer Besitzstandsgarantie des
 Lohnes führt zu keiner entsprechenden Erhöhung des Besitzstandsbetrages.
+2
+Eine Herabsetzung des Beschäftigungsgrades bei einer Besitzstandsgarantie
+führt zu einer anteilmässigen Reduzierung des Besitzstandsbetrages. Eine
+Wiedererhöhung des Beschäftigungsgrades führt zu einer entsprechenden Erhöhung des Besitzstandsbetrages, jedoch höchstens bis zum Betrag, der zum
+Zeitpunkt der Inkraftsetzung des Dekrets massgebend war.
+
 1) GS 33.17
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1197,13 +1241,8 @@ GS 33.1248
 
 150.1
 
-24
-2
+25
 
-Eine Herabsetzung des Beschäftigungsgrades bei einer Besitzstandsgarantie
-führt zu einer anteilmässigen Reduzierung des Besitzstandsbetrages. Eine
-Wiedererhöhung des Beschäftigungsgrades führt zu einer entsprechenden Erhöhung des Besitzstandsbetrages, jedoch höchstens bis zum Betrag, der zum
-Zeitpunkt der Inkraftsetzung des Dekrets massgebend war.
 § 74
 Mitteilung an die Mitarbeiterinnen und Mitarbeiter
 1
@@ -1211,20 +1250,15 @@ Die Mitteilung über die neue Lohnklasseneinreihung und Erfahrungsstufenzuweisun
 § 75
 Einspracheverfahren bei der Neueinreihung
 1
-Zur Behandlung von Einsprachen gegen die Einreihung im Rahmen der Überführung wird eine paritätische Kommission eingesetzt.
+Zur Behandlung von Einsprachen gegen die Einreihung im Rahmen der Über führung wird eine paritätische Kommission eingesetzt.
 2
 Das Nähere regelt die Verordnung.
-5.2
-
-*
-
+5.2 *
 § 76 *
-5.3
 
 …
 
-*
-
+5.3 *
 § 77 *
 
 …
@@ -1246,6 +1280,12 @@ werden per Schuljahresbeginn 2001/2002 unter dem Vorbehalt von § 79 Absätze 2 
 Inkrafttreten
 1
 Die Änderungen treten unter Vorbehalt von § 78 Absätze 2 und 3 am 1. Januar 2001 in Kraft.
+2
+Für Lehrpersonen treten die folgenden Bestimmungen erst per Schuljahresbeginn 2001/2002 in Kraft: § 5 sowie die §§ 9 bis und mit 18 des Personaldekrets.
+3
+Die Bestimmungen von § 5 sind unter Vorbehalt von § 79 Absatz 5 längstens
+bis zum Schuljahresende 2005 befristet. *
+
 1) GS 33.17, SGS 150.1
 2) GS 27.245, SGS 640.1
 
@@ -1253,17 +1293,10 @@ Die Änderungen treten unter Vorbehalt von § 78 Absätze 2 und 3 am 1. Januar 2
 
 GS 33.1248
 
-25
+26
 
 150.1
 
-2
-
-Für Lehrpersonen treten die folgenden Bestimmungen erst per Schuljahresbeginn 2001/2002 in Kraft: § 5 sowie die §§ 9 bis und mit 18 des Personaldekrets.
-3
-Die Bestimmungen von § 5 sind unter Vorbehalt von § 79 Absatz 5 längstens
-bis zum Schuljahresende 2005 befristet. *
-4
 Spätestens ab Schuljahresbeginn 2005/2006 wird § 5 durch eine umfassende
 Regelung der Erbringung der Jahresarbeitszeit durch die Lehrpersonen ersetzt. *
 5
@@ -1273,6 +1306,7 @@ Erfolgt keine Neuregelung der in § 5 verankerten Bestimmungen, treten die in
 Die Bestimmung von § 54 Buchstabe b tritt am 1. Juli 2000 in Kraft.
 7
 ... *
+4
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1280,7 +1314,7 @@ GS 33.1248
 
 150.1
 
-26
+27
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1679,7 +1713,7 @@ GS 33.1248
 
 150.1
 
-27
+28
 Beschluss
 
 Inkraft seit
@@ -2106,7 +2140,7 @@ GS 33.1248
 
 150.1
 
-28
+29
 Beschluss
 
 Inkraft seit
@@ -2497,13 +2531,120 @@ Inhalt geändert
 
 GS 2016.017
 
+16.06.2016
+
+01.01.2017
+
+§ 31 Abs. 2
+
+geändert
+
+GS 2016.022
+
+16.06.2016
+
+01.01.2017
+
+§ 31 Abs. 3
+
+eingefügt
+
+GS 2016.022
+
+16.06.2016
+
+01.01.2017
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2016.022
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
 150.1
 
-29
+30
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.06.2016
+
+01.01.2017
+
+§ 32 Abs. 1a
+
+eingefügt
+
+GS 2016.022
+
+16.06.2016
+
+01.01.2017
+
+§ 43 Abs. 1
+
+geändert
+
+GS 2016.022
+
+16.06.2016
+
+01.01.2017
+
+§ 43 Abs. 2
+
+eingefügt
+
+GS 2016.022
+
+16.06.2016
+
+01.01.2017
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2016.022
+
+14.12.2016
+
+01.01.2017
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2016.086
+
+14.12.2016
+
+01.01.2017
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2016.086
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+31
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2902,7 +3043,7 @@ GS 33.1248
 
 150.1
 
-30
+32
 Element
 
 Beschluss
@@ -3083,6 +3224,26 @@ eingefügt
 
 GS 36.68
 
+§ 31 Abs. 2
+
+16.06.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.022
+
+§ 31 Abs. 3
+
+16.06.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.022
+
 § 32 Abs. 1
 
 20.02.2003
@@ -3092,6 +3253,26 @@ GS 36.68
 geändert
 
 GS 34.871
+
+§ 32 Abs. 1
+
+16.06.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.022
+
+§ 32 Abs. 1a
+
+16.06.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.022
 
 § 32 Abs. 1 bis
 
@@ -3283,6 +3464,23 @@ geändert
 
 GS 37.57
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 37
 
 20.02.2003
@@ -3323,23 +3521,6 @@ totalrevidiert
 
 GS 38.315
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 40
 
 20.02.2003
@@ -3349,6 +3530,26 @@ Publiziert mit
 totalrevidiert
 
 GS 34.871
+
+§ 43 Abs. 1
+
+16.06.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.022
+
+§ 43 Abs. 2
+
+16.06.2016
+
+01.01.2017
+
+eingefügt
+
+GS 2016.022
 
 Titel 2.8
 
@@ -3650,6 +3851,16 @@ Name und Inhalt geändert
 
 GS 2015.059
 
+Anhang 2
+
+14.12.2016
+
+01.01.2017
+
+Name und Inhalt geändert
+
+GS 2016.086
+
 Anhang 3
 
 17.06.2010
@@ -3679,6 +3890,23 @@ Anhang 3
 Inhalt geändert
 
 GS 38.0281
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Anhang 3
 
@@ -3719,6 +3947,26 @@ Anhang 3
 Inhalt geändert
 
 GS 2016.017
+
+Anhang 3
+
+16.06.2016
+
+01.01.2017
+
+Inhalt geändert
+
+GS 2016.022
+
+Anhang 3
+
+14.12.2016
+
+01.01.2017
+
+Inhalt geändert
+
+GS 2016.086
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4397,11 +4645,7 @@ LK von bis
 
 1
 
-Finanz- und Kirchendirektion
-Kanton Basel-Landschaft
-Personalamt
-
-Lohntabelle 2016
+Lohntabelle 2017
 Anhang II zum Personaldekret (SGS 150.1)
 
 Inhalt
@@ -4438,6 +4682,7 @@ Gewährter Teuerungsausgleich
 2014
 2015
 2016
+2017
 
 100.0
 103.3
@@ -4455,6 +4700,7 @@ Gewährter Teuerungsausgleich
 112.3
 112.6
 114.1
+117.1
 117.1
 117.1
 117.1
@@ -4481,6 +4727,7 @@ Gewährter Teuerungsausgleich
 0.3%
 1.3%
 2.6%
+0.0%
 0.0%
 0.0%
 0.0%
@@ -4522,9 +4769,9 @@ Stunden pro Woche
 
 Personalamt Kanton Basel-Landschaft
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 1
@@ -4551,13 +4798,13 @@ Stufe
 
 C
 
-168'808.70
+168'808.90
 
 12'985.30
 
 71.07
 
-159'693.55
+159'693.30
 
 12'284.10
 
@@ -4565,15 +4812,15 @@ C
 
 C
 
-B
+n
 
-176'589.90
+176'590.05
 
 13'583.85
 
 74.35
 
-167'039.10
+167'038.95
 
 12'849.15
 
@@ -4583,13 +4830,13 @@ B
 
 A
 
-184'371.75
+184'371.85
 
 14'182.45
 
 77.63
 
-174'385.95
+174'385.90
 
 13'414.30
 
@@ -4599,13 +4846,13 @@ A
 
 1
 
-192'152.30
+192'152.35
 
 14'780.95
 
 80.90
 
-181'732.10
+181'732.20
 
 13'979.40
 
@@ -4615,13 +4862,13 @@ A
 
 2
 
-199'661.95
+199'661.80
 
 15'358.60
 
 84.06
 
-188'820.90
+188'821.10
 
 14'524.70
 
@@ -4631,13 +4878,13 @@ A
 
 3
 
-207'170.30
+207'170.60
 
 15'936.20
 
 87.23
 
-195'911.00
+195'911.30
 
 15'070.10
 
@@ -4647,13 +4894,13 @@ A
 
 4
 
-214'679.30
+214'679.40
 
 16'513.80
 
 90.39
 
-203'001.10
+203'000.85
 
 15'615.45
 
@@ -4663,13 +4910,13 @@ A
 
 5
 
-222'188.95
+222'188.85
 
 17'091.45
 
 93.55
 
-210'089.90
+210'089.75
 
 16'160.75
 
@@ -4679,7 +4926,7 @@ A
 
 6
 
-225'474.70
+225'474.60
 
 17'344.20
 
@@ -4701,7 +4948,7 @@ A
 
 96.32
 
-216'297.70
+216'297.90
 
 16'638.30
 
@@ -4711,13 +4958,13 @@ A
 
 8
 
-232'050.60
+232'050.65
 
 17'850.05
 
 97.70
 
-219'401.35
+219'401.65
 
 16'877.05
 
@@ -4727,13 +4974,13 @@ A
 
 9
 
-235'338.25
+235'338.35
 
 18'102.95
 
 99.09
 
-222'504.95
+222'504.75
 
 17'115.75
 
@@ -4743,13 +4990,13 @@ A
 
 10
 
-237'613.00
+237'612.70
 
 18'277.90
 
 100.04
 
-224'744.30
+224'744.00
 
 17'288.00
 
@@ -4759,13 +5006,13 @@ A
 
 11
 
-239'887.15
+239'887.05
 
 18'452.85
 
 101.00
 
-226'984.35
+226'984.55
 
 17'460.35
 
@@ -4775,13 +5022,13 @@ A
 
 12
 
-242'160.65
+242'160.75
 
 18'627.75
 
 101.96
 
-229'224.35
+229'224.45
 
 17'632.65
 
@@ -4791,13 +5038,13 @@ A
 
 13
 
-244'434.75
+244'434.45
 
 18'802.65
 
 102.92
 
-231'463.10
+231'463.05
 
 17'804.85
 
@@ -4807,13 +5054,13 @@ A
 
 14
 
-246'708.25
+246'708.15
 
 18'977.55
 
 103.87
 
-233'703.75
+233'703.60
 
 17'977.20
 
@@ -4823,13 +5070,13 @@ A
 
 15
 
-248'982.40
+248'982.50
 
 19'152.50
 
 104.83
 
-235'941.85
+235'941.55
 
 18'149.35
 
@@ -4839,13 +5086,13 @@ A
 
 16
 
-251'257.80
+251'257.50
 
 19'327.50
 
 105.79
 
-238'184.45
+238'184.70
 
 18'321.90
 
@@ -4855,13 +5102,13 @@ A
 
 17 + 18
 
-253'531.30
+253'531.20
 
 19'502.40
 
 106.75
 
-240'421.90
+240'422.00
 
 18'494.00
 
@@ -4869,13 +5116,13 @@ A
 
 19 + 20
 
-254'753.95
+254'753.85
 
 19'596.45
 
 107.26
 
-241'575.05
+241'575.10
 
 18'582.70
 
@@ -4883,7 +5130,7 @@ A
 
 21 + 22
 
-255'977.20
+255'977.15
 
 19'690.55
 
@@ -4897,13 +5144,13 @@ A
 
 23 + 24
 
-257'202.45
+257'202.40
 
 19'784.80
 
 108.29
 
-243'880.05
+243'880.00
 
 18'760.00
 
@@ -4911,13 +5158,13 @@ A
 
 25 + 26
 
-258'426.40
+258'426.35
 
 19'878.95
 
 108.81
 
-245'032.55
+245'032.45
 
 18'848.65
 
@@ -4931,7 +5178,7 @@ A
 
 109.32
 
-246'185.75
+246'185.55
 
 18'937.35
 
@@ -4941,9 +5188,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 3
@@ -4970,13 +5217,13 @@ Stufe
 
 C
 
-150'574.50
+150'574.45
 
 11'582.65
 
 63.40
 
-141'458.05
+141'458.20
 
 10'881.40
 
@@ -4986,13 +5233,13 @@ C
 
 B
 
-157'486.35
+157'486.55
 
 12'114.35
 
 66.31
 
-147'934.85
+147'934.80
 
 11'379.60
 
@@ -5002,13 +5249,13 @@ B
 
 A
 
-164'398.80
+164'398.65
 
 12'646.05
 
 69.22
 
-154'412.95
+154'412.70
 
 11'877.90
 
@@ -5018,13 +5265,13 @@ A
 
 1
 
-171'311.95
+171'312.05
 
 13'177.85
 
 72.13
 
-160'889.80
+160'889.95
 
 12'376.15
 
@@ -5034,13 +5281,13 @@ A
 
 2
 
-177'980.50
+177'980.40
 
 13'690.80
 
 74.94
 
-167'142.05
+167'142.30
 
 12'857.10
 
@@ -5050,13 +5297,13 @@ A
 
 3
 
-184'651.05
+184'651.35
 
 14'203.95
 
 77.74
 
-173'392.35
+173'392.05
 
 13'337.85
 
@@ -5066,13 +5313,13 @@ A
 
 4
 
-191'321.55
+191'321.65
 
 14'717.05
 
 80.55
 
-179'644.60
+179'644.40
 
 13'818.80
 
@@ -5082,13 +5329,13 @@ A
 
 5
 
-197'989.50
+197'989.35
 
 15'229.95
 
 83.36
 
-185'896.20
+185'896.10
 
 14'299.70
 
@@ -5098,13 +5345,13 @@ A
 
 6
 
-200'909.70
+200'909.80
 
 15'454.60
 
 84.59
 
-188'633.65
+188'633.90
 
 14'510.30
 
@@ -5114,13 +5361,13 @@ A
 
 7
 
-203'831.85
+203'831.55
 
 15'679.35
 
 85.82
 
-191'371.10
+191'371.05
 
 14'720.85
 
@@ -5130,13 +5377,13 @@ A
 
 8
 
-206'751.40
+206'751.35
 
 15'903.95
 
 87.05
 
-194'108.55
+194'108.85
 
 14'931.45
 
@@ -5146,7 +5393,7 @@ A
 
 9
 
-209'671.60
+209'671.80
 
 16'128.60
 
@@ -5162,13 +5409,13 @@ A
 
 10
 
-211'877.50
+211'877.25
 
 16'298.25
 
 89.21
 
-199'015.90
+199'015.70
 
 15'308.90
 
@@ -5178,13 +5425,13 @@ A
 
 11
 
-214'083.45
+214'083.35
 
 16'467.95
 
 90.14
 
-201'186.40
+201'186.70
 
 15'475.90
 
@@ -5194,13 +5441,13 @@ A
 
 12
 
-216'288.70
+216'288.80
 
 16'637.60
 
 91.07
 
-203'358.25
+203'358.35
 
 15'642.95
 
@@ -5210,13 +5457,13 @@ A
 
 13
 
-218'495.30
+218'495.55
 
 16'807.35
 
 91.99
 
-205'529.40
+205'529.35
 
 15'809.95
 
@@ -5226,13 +5473,13 @@ A
 
 14
 
-220'700.55
+220'700.35
 
 16'976.95
 
 92.92
 
-207'698.65
+207'698.40
 
 15'976.80
 
@@ -5248,7 +5495,7 @@ A
 
 93.85
 
-209'870.45
+209'870.70
 
 16'143.90
 
@@ -5258,13 +5505,13 @@ A
 
 16
 
-225'112.40
+225'112.55
 
 17'316.35
 
 94.78
 
-212'041.60
+212'041.70
 
 16'310.90
 
@@ -5274,13 +5521,13 @@ A
 
 17 + 18
 
-227'317.65
+227'317.35
 
 17'485.95
 
 95.71
 
-214'212.80
+214'212.70
 
 16'477.90
 
@@ -5288,13 +5535,13 @@ A
 
 19 + 20
 
-228'398.75
+228'398.95
 
 17'569.15
 
 96.16
 
-215'223.10
+215'222.80
 
 16'555.60
 
@@ -5302,13 +5549,13 @@ A
 
 21 + 22
 
-229'479.20
+229'479.25
 
 17'652.25
 
 96.62
 
-216'232.10
+216'232.25
 
 16'633.25
 
@@ -5316,7 +5563,7 @@ A
 
 23 + 24
 
-230'562.20
+230'562.15
 
 17'735.55
 
@@ -5330,13 +5577,13 @@ A
 
 25 + 26
 
-231'643.25
+231'643.10
 
 17'818.70
 
 97.53
 
-218'252.70
+218'252.45
 
 16'788.65
 
@@ -5344,13 +5591,13 @@ A
 
 27
 
-232'724.35
+232'724.05
 
 17'901.85
 
 97.98
 
-219'264.25
+219'264.50
 
 16'866.50
 
@@ -5360,9 +5607,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 5
@@ -5389,13 +5636,13 @@ Stufe
 
 C
 
-132'334.50
+132'334.80
 
 10'179.60
 
 55.72
 
-123'217.40
+123'217.25
 
 9'478.25
 
@@ -5405,13 +5652,13 @@ C
 
 B
 
-138'378.25
+138'378.50
 
 10'644.50
 
 58.26
 
-128'826.15
+128'826.10
 
 9'909.70
 
@@ -5421,13 +5668,13 @@ B
 
 A
 
-144'422.00
+144'422.20
 
 11'109.40
 
 60.81
 
-134'437.45
+134'437.55
 
 10'341.35
 
@@ -5437,13 +5684,13 @@ A
 
 1
 
-150'466.40
+150'466.55
 
 11'574.35
 
 63.35
 
-140'046.20
+140'046.40
 
 10'772.80
 
@@ -5453,13 +5700,13 @@ A
 
 2
 
-156'299.05
+156'299.00
 
 12'023.00
 
 65.81
 
-145'459.95
+145'460.25
 
 11'189.25
 
@@ -5469,13 +5716,13 @@ A
 
 3
 
-162'132.40
+162'132.10
 
 12'471.70
 
 68.26
 
-150'874.35
+150'874.10
 
 11'605.70
 
@@ -5485,13 +5732,13 @@ A
 
 4
 
-167'964.45
+167'964.55
 
 12'920.35
 
 70.72
 
-156'287.50
+156'287.30
 
 12'022.10
 
@@ -5501,13 +5748,13 @@ A
 
 5
 
-173'798.40
+173'798.30
 
 13'369.10
 
 73.18
 
-161'701.25
+161'701.15
 
 12'438.55
 
@@ -5517,13 +5764,13 @@ A
 
 6
 
-176'352.45
+176'352.15
 
 13'565.55
 
 74.25
 
-164'070.60
+164'070.40
 
 12'620.80
 
@@ -5533,13 +5780,13 @@ A
 
 7
 
-178'905.85
+178'906.00
 
 13'762.00
 
 75.33
 
-166'441.30
+166'441.60
 
 12'803.20
 
@@ -5549,13 +5796,13 @@ A
 
 8
 
-181'460.55
+181'460.50
 
 13'958.50
 
 76.40
 
-168'811.30
+168'811.50
 
 12'985.50
 
@@ -5565,13 +5812,13 @@ A
 
 9
 
-184'014.60
+184'014.35
 
 14'154.95
 
 77.48
 
-171'181.30
+171'181.40
 
 13'167.80
 
@@ -5581,13 +5828,13 @@ A
 
 10
 
-186'133.65
+186'133.35
 
 14'317.95
 
 78.37
 
-173'253.35
+173'253.60
 
 13'327.20
 
@@ -5597,13 +5844,13 @@ A
 
 11
 
-188'253.35
+188'253.65
 
 14'481.05
 
 79.26
 
-175'324.15
+175'323.85
 
 13'486.45
 
@@ -5613,13 +5860,13 @@ A
 
 12
 
-190'371.75
+190'372.00
 
 14'644.00
 
 80.15
 
-177'394.95
+177'394.75
 
 13'645.75
 
@@ -5629,13 +5876,13 @@ A
 
 13
 
-192'492.75
+192'492.95
 
 14'807.15
 
 81.05
 
-179'466.35
+179'466.30
 
 13'805.10
 
@@ -5645,13 +5892,13 @@ A
 
 14
 
-194'612.40
+194'612.60
 
 14'970.20
 
 81.94
 
-181'538.45
+181'538.50
 
 13'964.50
 
@@ -5661,13 +5908,13 @@ A
 
 15
 
-196'732.75
+196'732.90
 
 15'133.30
 
 82.83
 
-183'609.20
+183'609.40
 
 14'123.80
 
@@ -5677,13 +5924,13 @@ A
 
 16
 
-198'853.10
+198'853.20
 
 15'296.40
 
 83.72
 
-185'679.35
+185'679.65
 
 14'283.05
 
@@ -5693,13 +5940,13 @@ A
 
 17 + 18
 
-200'972.15
+200'972.20
 
 15'459.40
 
 84.62
 
-187'751.40
+187'751.20
 
 14'442.40
 
@@ -5707,13 +5954,13 @@ A
 
 19 + 20
 
-201'938.00
+201'938.10
 
 15'533.70
 
 85.02
 
-188'670.35
+188'670.30
 
 14'513.10
 
@@ -5721,13 +5968,13 @@ A
 
 21 + 22
 
-202'904.55
+202'904.65
 
 15'608.05
 
 85.43
 
-189'589.25
+189'589.40
 
 14'583.80
 
@@ -5735,13 +5982,13 @@ A
 
 23 + 24
 
-203'869.80
+203'869.90
 
 15'682.30
 
 85.84
 
-190'508.20
+190'508.50
 
 14'654.50
 
@@ -5749,13 +5996,13 @@ A
 
 25 + 26
 
-204'835.05
+204'835.15
 
 15'756.55
 
 86.24
 
-191'427.10
+191'426.95
 
 14'725.15
 
@@ -5763,13 +6010,13 @@ A
 
 27
 
-205'803.55
+205'803.65
 
 15'831.05
 
 86.65
 
-192'346.65
+192'346.70
 
 14'795.90
 
@@ -5779,9 +6026,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 7
@@ -5808,7 +6055,7 @@ Stufe
 
 C
 
-114'001.15
+114'000.90
 
 8'769.30
 
@@ -5824,13 +6071,13 @@ C
 
 B
 
-119'208.40
+119'208.70
 
 9'169.90
 
 50.19
 
-110'475.45
+110'475.30
 
 8'498.10
 
@@ -5840,13 +6087,13 @@ B
 
 A
 
-124'416.20
+124'416.50
 
 9'570.50
 
 52.38
 
-115'351.90
+115'351.60
 
 8'873.20
 
@@ -5856,13 +6103,13 @@ A
 
 1
 
-129'625.35
+129'625.60
 
 9'971.20
 
 54.58
 
-120'226.40
+120'226.60
 
 9'248.20
 
@@ -5888,13 +6135,13 @@ A
 
 3
 
-139'614.40
+139'614.15
 
 10'739.55
 
 58.78
 
-129'453.55
+129'453.35
 
 9'957.95
 
@@ -5904,13 +6151,13 @@ A
 
 4
 
-144'609.25
+144'609.40
 
 11'123.80
 
 60.89
 
-134'069.35
+134'069.65
 
 10'313.05
 
@@ -5920,13 +6167,13 @@ A
 
 5
 
-149'602.80
+149'602.70
 
 11'507.90
 
 62.99
 
-138'682.60
+138'682.70
 
 10'667.90
 
@@ -5936,13 +6183,13 @@ A
 
 6
 
-151'790.05
+151'789.95
 
 11'676.15
 
 63.91
 
-140'700.65
+140'700.95
 
 10'823.15
 
@@ -5952,13 +6199,13 @@ A
 
 7
 
-153'976.70
+153'976.55
 
 11'844.35
 
 64.83
 
-142'719.30
+142'719.20
 
 10'978.40
 
@@ -5968,13 +6215,13 @@ A
 
 8
 
-156'162.00
+156'161.85
 
 12'012.45
 
 65.75
 
-144'738.60
+144'738.75
 
 11'133.75
 
@@ -5984,13 +6231,13 @@ A
 
 9
 
-158'348.60
+158'348.45
 
 12'180.65
 
 66.67
 
-146'757.25
+146'757.00
 
 11'289.00
 
@@ -6000,13 +6247,13 @@ A
 
 10
 
-160'363.40
+160'363.45
 
 12'335.65
 
 67.52
 
-148'594.45
+148'594.55
 
 11'430.35
 
@@ -6016,13 +6263,13 @@ A
 
 11
 
-162'381.45
+162'381.70
 
 12'490.90
 
 68.37
 
-150'431.00
+150'430.80
 
 11'571.60
 
@@ -6032,13 +6279,13 @@ A
 
 12
 
-164'397.50
+164'397.35
 
 12'645.95
 
 69.22
 
-152'266.90
+152'267.05
 
 11'712.85
 
@@ -6048,13 +6295,13 @@ A
 
 13
 
-166'414.25
+166'414.30
 
 12'801.10
 
 70.07
 
-154'104.10
+154'103.95
 
 11'854.15
 
@@ -6064,13 +6311,13 @@ A
 
 14
 
-168'431.60
+168'431.90
 
 12'956.30
 
 70.92
 
-155'940.65
+155'940.85
 
 11'995.45
 
@@ -6080,13 +6327,13 @@ A
 
 15
 
-170'447.70
+170'447.55
 
 13'111.35
 
 71.76
 
-157'777.85
+157'777.75
 
 12'136.75
 
@@ -6096,13 +6343,13 @@ A
 
 16
 
-172'463.15
+172'463.20
 
 13'266.40
 
 72.61
 
-159'613.75
+159'614.00
 
 12'278.00
 
@@ -6112,13 +6359,13 @@ A
 
 17 + 18
 
-174'480.50
+174'480.80
 
 13'421.60
 
 73.46
 
-161'450.30
+161'450.25
 
 12'419.25
 
@@ -6126,13 +6373,13 @@ A
 
 19 + 20
 
-175'360.20
+175'360.25
 
 13'489.25
 
 73.83
 
-162'254.00
+162'254.30
 
 12'481.10
 
@@ -6140,13 +6387,13 @@ A
 
 21 + 22
 
-176'240.50
+176'240.35
 
 13'556.95
 
 74.20
 
-163'055.20
+163'055.10
 
 12'542.70
 
@@ -6154,13 +6401,13 @@ A
 
 23 + 24
 
-177'120.80
+177'121.10
 
 13'624.70
 
 74.57
 
-163'858.90
+163'859.15
 
 12'604.55
 
@@ -6168,13 +6415,13 @@ A
 
 25 + 26
 
-177'999.80
+177'999.90
 
 13'692.30
 
 74.94
 
-164'660.70
+164'660.60
 
 12'666.20
 
@@ -6182,13 +6429,13 @@ A
 
 27
 
-178'879.50
+178'879.35
 
 13'759.95
 
 75.31
 
-165'463.80
+165'464.00
 
 12'728.00
 
@@ -6198,9 +6445,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 9
@@ -6227,13 +6474,13 @@ Stufe
 
 C
 
-98'108.65
+98'108.40
 
 7'546.80
 
 41.31
 
-91'554.60
+91'554.45
 
 7'042.65
 
@@ -6249,7 +6496,7 @@ B
 
 43.21
 
-95'775.30
+95'775.55
 
 7'367.35
 
@@ -6259,13 +6506,13 @@ B
 
 A
 
-107'169.15
+107'169.40
 
 8'243.80
 
 45.12
 
-99'996.05
+99'996.00
 
 7'692.00
 
@@ -6275,13 +6522,13 @@ A
 
 1
 
-111'701.95
+111'701.85
 
 8'592.45
 
 47.03
 
-104'216.75
+104'216.45
 
 8'016.65
 
@@ -6291,13 +6538,13 @@ A
 
 2
 
-116'001.15
+116'000.95
 
 8'923.15
 
 48.84
 
-108'250.85
+108'251.00
 
 8'327.00
 
@@ -6307,13 +6554,13 @@ A
 
 3
 
-120'301.05
+120'301.35
 
 9'253.95
 
 50.65
 
-112'285.60
+112'285.55
 
 8'637.35
 
@@ -6323,13 +6570,13 @@ A
 
 4
 
-124'602.20
+124'602.40
 
 9'584.80
 
 52.46
 
-116'319.70
+116'319.45
 
 8'947.65
 
@@ -6339,13 +6586,13 @@ A
 
 5
 
-128'902.70
+128'902.80
 
 9'915.60
 
 54.27
 
-120'353.80
+120'354.00
 
 9'258.00
 
@@ -6355,13 +6602,13 @@ A
 
 6
 
-130'784.30
+130'784.55
 
 10'060.35
 
 55.06
 
-122'119.55
+122'119.40
 
 9'393.80
 
@@ -6371,13 +6618,13 @@ A
 
 7
 
-132'665.90
+132'665.65
 
 10'205.05
 
 55.86
 
-123'886.00
+123'886.10
 
 9'529.70
 
@@ -6387,13 +6634,13 @@ A
 
 8
 
-134'548.15
+134'548.05
 
 10'349.85
 
 56.65
 
-125'651.10
+125'650.85
 
 9'665.45
 
@@ -6403,13 +6650,13 @@ A
 
 9
 
-136'429.70
+136'429.80
 
 10'494.60
 
 57.44
 
-127'417.50
+127'417.55
 
 9'801.35
 
@@ -6419,13 +6666,13 @@ A
 
 10
 
-138'087.40
+138'087.30
 
 10'622.10
 
 58.14
 
-128'901.40
+128'901.50
 
 9'915.50
 
@@ -6435,13 +6682,13 @@ A
 
 11
 
-139'743.10
+139'742.85
 
 10'749.45
 
 58.84
 
-130'385.95
+130'386.10
 
 10'029.70
 
@@ -6451,13 +6698,13 @@ A
 
 12
 
-141'399.45
+141'399.70
 
 10'876.90
 
 59.53
 
-131'869.90
+131'870.05
 
 10'143.85
 
@@ -6467,13 +6714,13 @@ A
 
 13
 
-143'057.75
+143'057.85
 
 11'004.45
 
 60.23
 
-133'354.45
+133'354.65
 
 10'258.05
 
@@ -6483,13 +6730,13 @@ A
 
 14
 
-144'714.15
+144'714.05
 
 11'131.85
 
 60.93
 
-134'839.00
+134'839.25
 
 10'372.25
 
@@ -6499,13 +6746,13 @@ A
 
 15
 
-146'370.50
+146'370.25
 
 11'259.25
 
 61.63
 
-136'322.90
+136'323.20
 
 10'486.40
 
@@ -6515,13 +6762,13 @@ A
 
 16
 
-148'026.25
+148'026.45
 
 11'386.65
 
 62.32
 
-137'807.45
+137'807.15
 
 10'600.55
 
@@ -6531,13 +6778,13 @@ A
 
 17 + 18
 
-149'683.90
+149'683.95
 
 11'514.15
 
 63.02
 
-139'291.35
+139'291.10
 
 10'714.70
 
@@ -6545,13 +6792,13 @@ A
 
 19 + 20
 
-150'419.40
+150'419.10
 
 11'570.70
 
 63.33
 
-139'949.00
+139'948.90
 
 10'765.30
 
@@ -6559,7 +6806,7 @@ A
 
 21 + 22
 
-151'152.35
+151'152.30
 
 11'627.10
 
@@ -6573,13 +6820,13 @@ A
 
 23 + 24
 
-151'886.60
+151'886.80
 
 11'683.60
 
 63.95
 
-141'264.35
+141'264.50
 
 10'866.50
 
@@ -6587,13 +6834,13 @@ A
 
 25 + 26
 
-152'621.45
+152'621.30
 
 11'740.10
 
 64.26
 
-141'923.30
+141'923.60
 
 10'917.20
 
@@ -6601,13 +6848,13 @@ A
 
 27
 
-153'355.70
+153'355.80
 
 11'796.60
 
 64.57
 
-142'579.00
+142'578.80
 
 10'967.60
 
@@ -6617,9 +6864,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 11
@@ -6646,13 +6893,13 @@ Stufe
 
 C
 
-85'476.75
+85'476.95
 
 6'575.15
 
 35.99
 
-79'873.15
+79'873.30
 
 6'144.10
 
@@ -6662,13 +6909,13 @@ C
 
 B
 
-89'409.80
+89'410.10
 
 6'877.70
 
 37.64
 
-83'539.80
+83'539.95
 
 6'426.15
 
@@ -6678,13 +6925,13 @@ B
 
 A
 
-93'341.60
+93'341.30
 
 7'180.10
 
 39.30
 
-87'203.90
+87'204.00
 
 6'708.00
 
@@ -6694,13 +6941,13 @@ A
 
 1
 
-97'274.70
+97'274.45
 
 7'482.65
 
 40.96
 
-90'866.70
+90'866.75
 
 6'989.75
 
@@ -6710,7 +6957,7 @@ A
 
 2
 
-101'059.75
+101'060.05
 
 7'773.85
 
@@ -6726,7 +6973,7 @@ A
 
 3
 
-104'844.15
+104'844.35
 
 8'064.95
 
@@ -6742,13 +6989,13 @@ A
 
 4
 
-108'629.25
+108'629.30
 
 8'356.10
 
 45.74
 
-101'474.15
+101'474.10
 
 7'805.70
 
@@ -6758,13 +7005,13 @@ A
 
 5
 
-112'414.95
+112'414.90
 
 8'647.30
 
 47.33
 
-105'010.20
+105'010.10
 
 8'077.70
 
@@ -6774,13 +7021,13 @@ A
 
 6
 
-114'071.95
+114'071.75
 
 8'774.75
 
 48.03
 
-106'558.45
+106'558.40
 
 8'196.80
 
@@ -6790,13 +7037,13 @@ A
 
 7
 
-115'728.95
+115'729.25
 
 8'902.25
 
 48.73
 
-108'105.45
+108'105.40
 
 8'315.80
 
@@ -6806,7 +7053,7 @@ A
 
 8
 
-117'387.25
+117'387.40
 
 9'029.80
 
@@ -6822,13 +7069,13 @@ A
 
 9
 
-119'042.35
+119'042.30
 
 9'157.10
 
 50.12
 
-111'201.30
+111'201.35
 
 8'553.95
 
@@ -6838,13 +7085,13 @@ A
 
 10
 
-120'431.05
+120'431.35
 
 9'263.95
 
 50.71
 
-112'505.05
+112'505.25
 
 8'654.25
 
@@ -6860,7 +7107,7 @@ A
 
 51.29
 
-113'809.40
+113'809.15
 
 8'754.55
 
@@ -6870,13 +7117,13 @@ A
 
 12
 
-123'203.20
+123'202.95
 
 9'477.15
 
 51.87
 
-115'111.85
+115'111.75
 
 8'854.75
 
@@ -6886,13 +7133,13 @@ A
 
 13
 
-124'588.70
+124'588.75
 
 9'583.75
 
 52.46
 
-116'416.85
+116'416.95
 
 8'955.15
 
@@ -6902,13 +7149,13 @@ A
 
 14
 
-125'974.80
+125'974.55
 
 9'690.35
 
 53.04
 
-117'719.95
+117'720.20
 
 9'055.40
 
@@ -6918,13 +7165,13 @@ A
 
 15
 
-127'362.15
+127'362.30
 
 9'797.10
 
 53.62
 
-119'023.70
+119'023.45
 
 9'155.65
 
@@ -6934,13 +7181,13 @@ A
 
 16
 
-128'747.60
+128'747.45
 
 9'903.65
 
 54.21
 
-120'327.40
+120'327.35
 
 9'255.95
 
@@ -6950,13 +7197,13 @@ A
 
 17 + 18
 
-130'133.70
+130'133.90
 
 10'010.30
 
 54.79
 
-121'630.50
+121'630.60
 
 9'356.20
 
@@ -6964,13 +7211,13 @@ A
 
 19 + 20
 
-130'736.70
+130'736.45
 
 10'056.65
 
 55.04
 
-122'184.55
+122'184.40
 
 9'398.80
 
@@ -6984,7 +7231,7 @@ A
 
 55.30
 
-122'737.35
+122'737.55
 
 9'441.35
 
@@ -6992,13 +7239,13 @@ A
 
 23 + 24
 
-131'942.60
+131'942.85
 
 10'149.45
 
 55.55
 
-123'290.75
+123'290.70
 
 9'483.90
 
@@ -7006,13 +7253,13 @@ A
 
 25 + 26
 
-132'543.00
+132'542.80
 
 10'195.60
 
 55.81
 
-123'844.80
+123'844.50
 
 9'526.50
 
@@ -7020,13 +7267,13 @@ A
 
 27
 
-133'145.30
+133'145.35
 
 10'241.95
 
 56.06
 
-124'398.20
+124'398.30
 
 9'569.10
 
@@ -7036,9 +7283,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 13
@@ -7071,7 +7318,7 @@ C
 
 31.46
 
-70'055.25
+70'055.05
 
 5'388.85
 
@@ -7081,13 +7328,13 @@ C
 
 B
 
-78'128.60
+78'128.70
 
 6'009.90
 
 32.89
 
-73'251.55
+73'251.75
 
 5'634.75
 
@@ -7097,13 +7344,13 @@ B
 
 A
 
-81'548.80
+81'549.00
 
 6'273.00
 
 34.33
 
-76'445.25
+76'445.20
 
 5'880.40
 
@@ -7113,13 +7360,13 @@ A
 
 1
 
-84'967.10
+84'967.35
 
 6'535.95
 
 35.77
 
-79'642.80
+79'642.55
 
 6'126.35
 
@@ -7129,13 +7376,13 @@ A
 
 2
 
-88'267.60
+88'267.40
 
 6'789.80
 
 37.16
 
-82'727.05
+82'726.80
 
 6'363.60
 
@@ -7145,13 +7392,13 @@ A
 
 3
 
-91'566.20
+91'566.15
 
 7'043.55
 
 38.55
 
-85'810.75
+85'811.05
 
 6'600.85
 
@@ -7161,13 +7408,13 @@ A
 
 4
 
-94'865.40
+94'865.55
 
 7'297.35
 
 39.94
 
-88'895.65
+88'895.95
 
 6'838.15
 
@@ -7177,13 +7424,13 @@ A
 
 5
 
-98'165.30
+98'165.60
 
 7'551.20
 
 41.33
 
-91'979.30
+91'979.55
 
 7'075.35
 
@@ -7193,13 +7440,13 @@ A
 
 6
 
-99'611.25
+99'611.20
 
 7'662.40
 
 41.94
 
-93'329.40
+93'329.60
 
 7'179.20
 
@@ -7209,13 +7456,13 @@ A
 
 7
 
-101'055.90
+101'056.15
 
 7'773.55
 
 42.55
 
-94'678.80
+94'679.00
 
 7'283.00
 
@@ -7225,13 +7472,13 @@ A
 
 8
 
-102'499.25
+102'499.15
 
 7'884.55
 
 43.16
 
-96'030.80
+96'031.00
 
 7'387.00
 
@@ -7241,13 +7488,13 @@ A
 
 9
 
-103'944.55
+103'944.75
 
 7'995.75
 
 43.76
 
-97'382.15
+97'382.35
 
 7'490.95
 
@@ -7257,13 +7504,13 @@ A
 
 10
 
-105'153.05
+105'153.10
 
 8'088.70
 
 44.27
 
-98'482.55
+98'482.80
 
 7'575.60
 
@@ -7273,13 +7520,13 @@ A
 
 11
 
-106'361.55
+106'361.45
 
 8'181.65
 
 44.78
 
-99'584.85
+99'584.55
 
 7'660.35
 
@@ -7289,13 +7536,13 @@ A
 
 12
 
-107'571.30
+107'571.10
 
 8'274.70
 
 45.29
 
-100'685.85
+100'685.65
 
 7'745.05
 
@@ -7305,13 +7552,13 @@ A
 
 13
 
-108'779.15
+108'779.45
 
 8'367.65
 
 45.80
 
-101'786.90
+101'786.75
 
 7'829.75
 
@@ -7321,13 +7568,13 @@ A
 
 14
 
-109'988.95
+109'989.10
 
 8'460.70
 
 46.31
 
-102'889.20
+102'889.15
 
 7'914.55
 
@@ -7353,13 +7600,13 @@ A
 
 16
 
-112'407.20
+112'407.10
 
 8'646.70
 
 47.33
 
-105'091.90
+105'092.00
 
 8'084.00
 
@@ -7369,13 +7616,13 @@ A
 
 17 + 18
 
-113'614.45
+113'614.15
 
 8'739.55
 
 47.84
 
-106'192.95
+106'193.10
 
 8'168.70
 
@@ -7383,7 +7630,7 @@ A
 
 19 + 20
 
-114'146.60
+114'146.50
 
 8'780.50
 
@@ -7397,13 +7644,13 @@ A
 
 21 + 22
 
-114'678.80
+114'678.85
 
 8'821.45
 
 48.28
 
-107'187.15
+107'186.95
 
 8'245.15
 
@@ -7411,13 +7658,13 @@ A
 
 23 + 24
 
-115'209.00
+115'209.25
 
 8'862.25
 
 48.51
 
-107'685.85
+107'686.15
 
 8'283.55
 
@@ -7425,13 +7672,13 @@ A
 
 25 + 26
 
-115'741.85
+115'741.60
 
 8'903.20
 
 48.73
 
-108'183.30
+108'183.40
 
 8'321.80
 
@@ -7439,13 +7686,13 @@ A
 
 27
 
-116'273.35
+116'273.30
 
 8'944.10
 
 48.96
 
-108'681.35
+108'681.30
 
 8'360.10
 
@@ -7455,9 +7702,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 15
@@ -7484,13 +7731,13 @@ Stufe
 
 C
 
-65'835.85
+65'835.90
 
 5'064.30
 
 27.72
 
-62'088.75
+62'088.65
 
 4'776.05
 
@@ -7500,13 +7747,13 @@ C
 
 B
 
-68'830.70
+68'830.45
 
 5'294.65
 
 28.98
 
-64'904.70
+64'904.45
 
 4'992.65
 
@@ -7516,13 +7763,13 @@ B
 
 A
 
-71'824.90
+71'825.00
 
 5'525.00
 
 30.24
 
-67'721.95
+67'722.20
 
 5'209.40
 
@@ -7532,13 +7779,13 @@ A
 
 1
 
-74'819.75
+74'819.55
 
 5'755.35
 
 31.50
 
-70'539.20
+70'539.30
 
 5'426.10
 
@@ -7548,13 +7795,13 @@ A
 
 2
 
-77'709.70
+77'709.45
 
 5'977.65
 
 32.72
 
-73'257.95
+73'258.25
 
 5'635.25
 
@@ -7564,13 +7811,13 @@ A
 
 3
 
-80'600.95
+80'600.65
 
 6'200.05
 
 33.94
 
-75'976.75
+75'976.55
 
 5'844.35
 
@@ -7580,13 +7827,13 @@ A
 
 4
 
-83'490.90
+83'491.20
 
 6'422.40
 
 35.15
 
-78'695.55
+78'695.50
 
 6'053.50
 
@@ -7596,13 +7843,13 @@ A
 
 5
 
-86'380.85
+86'381.10
 
 6'644.70
 
 36.37
 
-81'413.05
+81'413.15
 
 6'262.55
 
@@ -7618,7 +7865,7 @@ A
 
 36.90
 
-82'604.15
+82'603.95
 
 6'354.15
 
@@ -7628,13 +7875,13 @@ A
 
 7
 
-88'911.75
+88'911.55
 
 6'839.35
 
 37.43
 
-83'794.65
+83'794.75
 
 6'445.75
 
@@ -7644,13 +7891,13 @@ A
 
 8
 
-90'176.85
+90'177.10
 
 6'936.70
 
 37.97
 
-84'984.45
+84'984.25
 
 6'537.25
 
@@ -7666,7 +7913,7 @@ A
 
 38.50
 
-86'174.95
+86'175.05
 
 6'628.85
 
@@ -7676,13 +7923,13 @@ A
 
 10
 
-92'447.15
+92'446.90
 
 7'111.30
 
 38.92
 
-87'077.15
+87'077.25
 
 6'698.25
 
@@ -7692,13 +7939,13 @@ A
 
 11
 
-93'451.00
+93'451.15
 
 7'188.55
 
 39.35
 
-87'980.60
+87'980.75
 
 6'767.75
 
@@ -7708,13 +7955,13 @@ A
 
 12
 
-94'455.50
+94'455.40
 
 7'265.80
 
 39.77
 
-88'885.35
+88'885.55
 
 6'837.35
 
@@ -7724,13 +7971,13 @@ A
 
 13
 
-95'458.70
+95'459.00
 
 7'343.00
 
 40.19
 
-89'788.20
+89'788.40
 
 6'906.80
 
@@ -7740,13 +7987,13 @@ A
 
 14
 
-96'463.20
+96'463.25
 
 7'420.25
 
 40.61
 
-90'691.05
+90'691.25
 
 6'976.25
 
@@ -7756,13 +8003,13 @@ A
 
 15
 
-97'467.75
+97'467.50
 
 7'497.50
 
 41.04
 
-91'595.80
+91'596.05
 
 7'045.85
 
@@ -7772,13 +8019,13 @@ A
 
 16
 
-98'471.60
+98'471.75
 
 7'574.75
 
 41.46
 
-92'498.60
+92'498.90
 
 7'115.30
 
@@ -7788,13 +8035,13 @@ A
 
 17 + 18
 
-99'476.75
+99'476.65
 
 7'652.05
 
 41.88
 
-93'400.80
+93'401.10
 
 7'184.70
 
@@ -7802,13 +8049,13 @@ A
 
 19 + 20
 
-99'943.90
+99'944.00
 
 7'688.00
 
 42.08
 
-93'842.25
+93'842.45
 
 7'218.65
 
@@ -7816,13 +8063,13 @@ A
 
 21 + 22
 
-100'411.10
+100'411.35
 
 7'723.95
 
 42.28
 
-94'283.05
+94'283.15
 
 7'252.55
 
@@ -7830,7 +8077,7 @@ A
 
 23 + 24
 
-100'877.00
+100'876.75
 
 7'759.75
 
@@ -7844,13 +8091,13 @@ A
 
 25 + 26
 
-101'344.15
+101'344.10
 
 7'795.70
 
 42.67
 
-95'163.35
+95'163.25
 
 7'320.25
 
@@ -7858,13 +8105,13 @@ A
 
 27
 
-101'811.35
+101'811.45
 
 7'831.65
 
 42.87
 
-95'603.50
+95'603.30
 
 7'354.10
 
@@ -7874,9 +8121,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 17
@@ -7903,13 +8150,13 @@ Stufe
 
 C
 
-58'803.65
+58'803.55
 
 4'523.35
 
 24.76
 
-55'952.35
+55'952.65
 
 4'304.05
 
@@ -7919,13 +8166,13 @@ C
 
 B
 
-61'469.05
+61'469.20
 
 4'728.40
 
 25.88
 
-58'500.60
+58'500.65
 
 4'500.05
 
@@ -7935,13 +8182,13 @@ B
 
 A
 
-64'135.05
+64'134.85
 
 4'933.45
 
 27.00
 
-61'048.85
+61'048.65
 
 4'696.05
 
@@ -7957,7 +8204,7 @@ A
 
 28.12
 
-63'595.15
+63'595.35
 
 4'891.95
 
@@ -7967,13 +8214,13 @@ A
 
 2
 
-69'366.10
+69'366.05
 
 5'335.85
 
 29.21
 
-66'034.05
+66'034.15
 
 5'079.55
 
@@ -7983,13 +8230,13 @@ A
 
 3
 
-71'933.65
+71'933.55
 
 5'533.35
 
 30.29
 
-68'472.25
+68'472.30
 
 5'267.10
 
@@ -7999,13 +8246,13 @@ A
 
 4
 
-74'500.55
+74'500.40
 
 5'730.80
 
 31.37
 
-70'909.85
+70'909.80
 
 5'454.60
 
@@ -8015,13 +8262,13 @@ A
 
 5
 
-77'070.70
+77'070.50
 
 5'928.50
 
 32.45
 
-73'348.70
+73'348.60
 
 5'642.20
 
@@ -8031,13 +8278,13 @@ A
 
 6
 
-78'194.25
+78'194.35
 
 6'014.95
 
 32.92
 
-74'416.25
+74'416.55
 
 5'724.35
 
@@ -8047,13 +8294,13 @@ A
 
 7
 
-79'318.45
+79'318.20
 
 6'101.40
 
 33.40
 
-75'485.10
+75'485.15
 
 5'806.55
 
@@ -8063,13 +8310,13 @@ A
 
 8
 
-80'443.95
+80'444.00
 
 6'188.00
 
 33.87
 
-76'551.40
+76'551.15
 
 5'888.55
 
@@ -8079,13 +8326,13 @@ A
 
 9
 
-81'566.85
+81'566.55
 
 6'274.35
 
 34.34
 
-77'617.70
+77'617.80
 
 5'970.60
 
@@ -8095,13 +8342,13 @@ A
 
 10
 
-82'373.80
+82'373.85
 
 6'336.45
 
 34.68
 
-78'328.10
+78'328.25
 
 6'025.25
 
@@ -8111,13 +8358,13 @@ A
 
 11
 
-83'179.45
+83'179.20
 
 6'398.40
 
 35.02
 
-79'038.55
+79'038.70
 
 6'079.90
 
@@ -8127,13 +8374,13 @@ A
 
 12
 
-83'985.10
+83'985.20
 
 6'460.40
 
 35.36
 
-79'748.95
+79'749.15
 
 6'134.55
 
@@ -8143,13 +8390,13 @@ A
 
 13
 
-84'790.80
+84'790.55
 
 6'522.35
 
 35.70
 
-80'458.10
+80'458.30
 
 6'189.10
 
@@ -8159,13 +8406,13 @@ A
 
 14
 
-85'598.35
+85'598.50
 
 6'584.50
 
 36.04
 
-81'167.85
+81'168.10
 
 6'243.70
 
@@ -8175,13 +8422,13 @@ A
 
 15
 
-86'402.75
+86'402.55
 
 6'646.35
 
 36.38
 
-81'877.00
+81'877.25
 
 6'298.25
 
@@ -8191,13 +8438,13 @@ A
 
 16
 
-87'209.70
+87'209.85
 
 6'708.45
 
 36.72
 
-82'588.10
+82'588.35
 
 6'352.95
 
@@ -8207,13 +8454,13 @@ A
 
 17 + 18
 
-88'015.35
+88'015.20
 
 6'770.40
 
 37.06
 
-83'299.80
+83'300.10
 
 6'407.70
 
@@ -8221,13 +8468,13 @@ A
 
 19 + 20
 
-88'432.35
+88'432.50
 
 6'802.50
 
 37.23
 
-83'696.20
+83'695.95
 
 6'438.15
 
@@ -8235,13 +8482,13 @@ A
 
 21 + 22
 
-88'850.60
+88'850.45
 
 6'834.65
 
 37.41
 
-84'095.80
+84'095.70
 
 6'468.90
 
@@ -8249,7 +8496,7 @@ A
 
 23 + 24
 
-89'267.60
+89'267.75
 
 6'866.75
 
@@ -8263,13 +8510,13 @@ A
 
 25 + 26
 
-89'685.90
+89'685.70
 
 6'898.90
 
 37.76
 
-84'890.50
+84'890.65
 
 6'530.05
 
@@ -8277,13 +8524,13 @@ A
 
 27
 
-90'103.50
+90'103.65
 
 6'931.05
 
 37.94
 
-85'288.85
+85'289.10
 
 6'560.70
 
@@ -8293,9 +8540,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 19
@@ -8322,7 +8569,7 @@ Stufe
 
 C
 
-53'434.95
+53'435.20
 
 4'110.40
 
@@ -8338,13 +8585,13 @@ C
 
 B
 
-55'886.70
+55'887.00
 
 4'299.00
 
 23.53
 
-53'308.85
+53'309.10
 
 4'100.70
 
@@ -8354,13 +8601,13 @@ B
 
 A
 
-58'337.15
+58'336.85
 
 4'487.45
 
 24.56
 
-55'653.75
+55'653.65
 
 4'281.05
 
@@ -8370,13 +8617,13 @@ A
 
 1
 
-60'788.85
+60'788.65
 
 4'676.05
 
 25.59
 
-57'998.65
+57'998.85
 
 4'461.45
 
@@ -8386,13 +8633,13 @@ A
 
 2
 
-63'116.40
+63'116.30
 
 4'855.10
 
 26.57
 
-60'215.50
+60'215.35
 
 4'631.95
 
@@ -8402,13 +8649,13 @@ A
 
 3
 
-65'441.40
+65'441.35
 
 5'033.95
 
 27.55
 
-62'433.65
+62'433.80
 
 4'802.60
 
@@ -8418,13 +8665,13 @@ A
 
 4
 
-67'767.00
+67'767.05
 
 5'212.85
 
 28.53
 
-64'650.50
+64'650.30
 
 4'973.10
 
@@ -8434,13 +8681,13 @@ A
 
 5
 
-70'092.60
+70'092.75
 
 5'391.75
 
 29.51
 
-66'867.35
+66'867.45
 
 5'143.65
 
@@ -8450,13 +8697,13 @@ A
 
 6
 
-71'111.25
+71'111.30
 
 5'470.10
 
 29.94
 
-67'837.75
+67'837.90
 
 5'218.30
 
@@ -8466,13 +8713,13 @@ A
 
 7
 
-72'130.55
+72'130.50
 
 5'548.50
 
 30.37
 
-68'808.15
+68'808.35
 
 5'292.95
 
@@ -8482,13 +8729,13 @@ A
 
 8
 
-73'148.60
+73'148.40
 
 5'626.80
 
 30.80
 
-69'778.55
+69'778.80
 
 5'367.60
 
@@ -8498,13 +8745,13 @@ A
 
 9
 
-74'165.95
+74'165.65
 
 5'705.05
 
 31.23
 
-70'747.70
+70'747.95
 
 5'442.15
 
@@ -8514,13 +8761,13 @@ A
 
 10
 
-74'803.65
+74'803.95
 
 5'754.15
 
 31.50
 
-71'371.85
+71'371.95
 
 5'490.15
 
@@ -8530,13 +8777,13 @@ A
 
 11
 
-75'441.35
+75'441.60
 
 5'803.20
 
 31.76
 
-71'995.40
+71'995.30
 
 5'538.10
 
@@ -8546,13 +8793,13 @@ A
 
 12
 
-76'078.45
+76'078.60
 
 5'852.20
 
 32.03
 
-72'620.25
+72'619.95
 
 5'586.15
 
@@ -8562,13 +8809,13 @@ A
 
 13
 
-76'716.15
+76'716.25
 
 5'901.25
 
 32.30
 
-73'244.45
+73'244.60
 
 5'634.20
 
@@ -8578,13 +8825,13 @@ A
 
 14
 
-77'355.15
+77'355.20
 
 5'950.40
 
 32.57
 
-73'867.35
+73'867.30
 
 5'682.10
 
@@ -8600,7 +8847,7 @@ A
 
 32.84
 
-74'490.90
+74'490.65
 
 5'730.05
 
@@ -8610,13 +8857,13 @@ A
 
 16
 
-78'629.90
+78'629.85
 
 6'048.45
 
 33.11
 
-75'115.75
+75'115.95
 
 5'778.15
 
@@ -8626,7 +8873,7 @@ A
 
 17 + 18
 
-79'268.25
+79'268.15
 
 6'097.55
 
@@ -8640,13 +8887,13 @@ A
 
 19 + 20
 
-79'649.20
+79'649.05
 
 6'126.85
 
 33.54
 
-76'100.30
+76'100.05
 
 5'853.85
 
@@ -8654,13 +8901,13 @@ A
 
 21 + 22
 
-80'031.45
+80'031.25
 
 6'156.25
 
 33.70
 
-76'462.60
+76'462.75
 
 5'881.75
 
@@ -8668,13 +8915,13 @@ A
 
 23 + 24
 
-80'412.40
+80'412.15
 
 6'185.55
 
 33.86
 
-76'824.90
+76'824.80
 
 5'909.60
 
@@ -8682,13 +8929,13 @@ A
 
 25 + 26
 
-80'792.70
+80'792.40
 
 6'214.80
 
 34.02
 
-77'186.55
+77'186.85
 
 5'937.45
 
@@ -8696,13 +8943,13 @@ A
 
 27
 
-81'173.65
+81'173.95
 
 6'244.15
 
 34.18
 
-77'547.55
+77'547.60
 
 5'965.20
 
@@ -8712,9 +8959,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 21
@@ -8741,13 +8988,13 @@ Stufe
 
 C
 
-48'798.55
+48'798.75
 
 3'753.75
 
 20.55
 
-46'808.20
+46'808.45
 
 3'600.65
 
@@ -8757,13 +9004,13 @@ C
 
 B
 
-51'057.85
+51'058.15
 
 3'927.55
 
 21.50
 
-48'990.30
+48'990.50
 
 3'768.50
 
@@ -8773,13 +9020,13 @@ B
 
 A
 
-53'318.50
+53'318.20
 
 4'101.40
 
 22.45
 
-51'173.05
+51'173.20
 
 3'936.40
 
@@ -8789,13 +9036,13 @@ A
 
 1
 
-55'578.45
+55'578.25
 
 4'275.25
 
 23.40
 
-53'355.80
+53'355.90
 
 4'104.30
 
@@ -8811,7 +9058,7 @@ A
 
 24.30
 
-55'436.25
+55'436.55
 
 4'264.35
 
@@ -8821,13 +9068,13 @@ A
 
 3
 
-59'870.60
+59'870.85
 
 4'605.45
 
 25.21
 
-57'514.75
+57'514.60
 
 4'424.20
 
@@ -8837,13 +9084,13 @@ A
 
 4
 
-62'014.75
+62'014.55
 
 4'770.35
 
 26.11
 
-59'595.80
+59'595.90
 
 4'584.30
 
@@ -8853,13 +9100,13 @@ A
 
 5
 
-64'160.80
+64'160.85
 
 4'935.45
 
 27.01
 
-61'676.25
+61'676.55
 
 4'744.35
 
@@ -8869,13 +9116,13 @@ A
 
 6
 
-65'099.70
+65'099.45
 
 5'007.65
 
 27.41
 
-62'586.80
+62'586.55
 
 4'814.35
 
@@ -8885,13 +9132,13 @@ A
 
 7
 
-66'037.90
+66'038.05
 
 5'079.85
 
 27.80
 
-63'495.45
+63'495.25
 
 4'884.25
 
@@ -8901,13 +9148,13 @@ A
 
 8
 
-66'977.40
+66'977.30
 
 5'152.10
 
 28.20
 
-64'406.65
+64'406.55
 
 4'954.35
 
@@ -8917,13 +9164,13 @@ A
 
 9
 
-67'916.30
+67'916.55
 
 5'224.35
 
 28.60
 
-65'317.80
+65'317.85
 
 5'024.45
 
@@ -8933,13 +9180,13 @@ A
 
 10
 
-68'472.25
+68'472.30
 
 5'267.10
 
 28.83
 
-65'851.30
+65'851.50
 
 5'065.50
 
@@ -8949,13 +9196,13 @@ A
 
 11
 
-69'028.90
+69'028.70
 
 5'309.90
 
 29.06
 
-66'384.10
+66'383.85
 
 5'106.45
 
@@ -8965,13 +9212,13 @@ A
 
 12
 
-69'585.50
+69'585.75
 
 5'352.75
 
 29.30
 
-66'918.85
+66'918.80
 
 5'147.60
 
@@ -8987,7 +9234,7 @@ A
 
 29.53
 
-67'452.30
+67'452.45
 
 5'188.65
 
@@ -8997,13 +9244,13 @@ A
 
 14
 
-70'698.15
+70'697.90
 
 5'438.30
 
 29.77
 
-67'986.40
+67'986.10
 
 5'229.70
 
@@ -9013,13 +9260,13 @@ A
 
 15
 
-71'254.10
+71'254.30
 
 5'481.10
 
 30.00
 
-68'520.50
+68'520.40
 
 5'270.80
 
@@ -9029,13 +9276,13 @@ A
 
 16
 
-71'810.75
+71'810.70
 
 5'523.90
 
 30.23
 
-69'054.65
+69'054.70
 
 5'311.90
 
@@ -9045,13 +9292,13 @@ A
 
 17 + 18
 
-72'366.70
+72'366.45
 
 5'566.65
 
 30.47
 
-69'588.75
+69'589.00
 
 5'353.00
 
@@ -9059,7 +9306,7 @@ A
 
 19 + 20
 
-72'694.25
+72'694.05
 
 5'591.85
 
@@ -9073,13 +9320,13 @@ A
 
 21 + 22
 
-73'021.80
+73'021.65
 
 5'617.05
 
 30.74
 
-70'177.55
+70'177.25
 
 5'398.25
 
@@ -9087,13 +9334,13 @@ A
 
 23 + 24
 
-73'348.05
+73'347.95
 
 5'642.15
 
 30.88
 
-70'471.60
+70'471.70
 
 5'420.90
 
@@ -9101,13 +9348,13 @@ A
 
 25 + 26
 
-73'675.60
+73'675.55
 
 5'667.35
 
 31.02
 
-70'764.40
+70'764.20
 
 5'443.40
 
@@ -9121,7 +9368,7 @@ A
 
 31.16
 
-71'059.15
+71'059.30
 
 5'466.10
 
@@ -9131,9 +9378,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 23
@@ -9160,13 +9407,13 @@ Stufe
 
 C
 
-44'994.80
+44'994.95
 
 3'461.15
 
 18.94
 
-43'348.10
+43'347.85
 
 3'334.45
 
@@ -9182,7 +9429,7 @@ B
 
 19.83
 
-45'396.35
+45'396.65
 
 3'492.05
 
@@ -9192,13 +9439,13 @@ B
 
 A
 
-49'217.45
+49'217.35
 
 3'785.95
 
 20.72
 
-47'445.25
+47'445.45
 
 3'649.65
 
@@ -9208,13 +9455,13 @@ A
 
 1
 
-51'329.40
+51'329.20
 
 3'948.40
 
 21.61
 
-49'496.10
+49'496.20
 
 3'807.40
 
@@ -9224,13 +9471,13 @@ A
 
 2
 
-53'350.00
+53'350.05
 
 4'103.85
 
 22.46
 
-51'465.20
+51'465.05
 
 3'958.85
 
@@ -9240,13 +9487,13 @@ A
 
 3
 
-55'371.25
+55'371.55
 
 4'259.35
 
 23.31
 
-53'434.30
+53'434.55
 
 4'110.35
 
@@ -9256,7 +9503,7 @@ A
 
 4
 
-57'392.50
+57'392.40
 
 4'414.80
 
@@ -9272,13 +9519,13 @@ A
 
 5
 
-59'412.40
+59'412.60
 
 4'570.20
 
 25.01
 
-57'371.90
+57'371.60
 
 4'413.20
 
@@ -9304,13 +9551,13 @@ A
 
 7
 
-61'181.40
+61'181.25
 
 4'706.25
 
 25.76
 
-59'095.80
+59'096.05
 
 4'545.85
 
@@ -9320,13 +9567,13 @@ A
 
 8
 
-62'064.95
+62'065.25
 
 4'774.25
 
 26.13
 
-59'956.85
+59'956.65
 
 4'612.05
 
@@ -9336,13 +9583,13 @@ A
 
 9
 
-62'950.40
+62'950.55
 
 4'842.35
 
 26.50
 
-60'819.75
+60'819.85
 
 4'678.45
 
@@ -9352,13 +9599,13 @@ A
 
 10
 
-63'461.35
+63'461.45
 
 4'881.65
 
 26.72
 
-61'307.55
+61'307.35
 
 4'715.95
 
@@ -9368,13 +9615,13 @@ A
 
 11
 
-63'970.35
+63'970.40
 
 4'920.80
 
 26.93
 
-61'794.00
+61'794.20
 
 4'753.40
 
@@ -9384,13 +9631,13 @@ A
 
 12
 
-64'481.90
+64'481.95
 
 4'960.15
 
 27.15
 
-62'283.10
+62'283.00
 
 4'791.00
 
@@ -9406,7 +9653,7 @@ A
 
 27.36
 
-62'770.20
+62'770.50
 
 4'828.50
 
@@ -9416,7 +9663,7 @@ A
 
 14
 
-65'504.45
+65'504.40
 
 5'038.80
 
@@ -9432,13 +9679,13 @@ A
 
 15
 
-66'014.10
+66'014.00
 
 5'078.00
 
 27.79
 
-63'743.80
+63'743.55
 
 4'903.35
 
@@ -9448,13 +9695,13 @@ A
 
 16
 
-66'525.05
+66'524.90
 
 5'117.30
 
 28.01
 
-64'199.40
+64'199.20
 
 4'938.40
 
@@ -9464,13 +9711,13 @@ A
 
 17 + 18
 
-66'934.30
+66'934.40
 
 5'148.80
 
 28.18
 
-64'482.55
+64'482.60
 
 4'960.20
 
@@ -9478,13 +9725,13 @@ A
 
 19 + 20
 
-67'218.10
+67'217.80
 
 5'170.60
 
 28.30
 
-64'767.00
+64'767.30
 
 4'982.10
 
@@ -9498,7 +9745,7 @@ A
 
 28.42
 
-65'051.40
+65'051.35
 
 5'003.95
 
@@ -9506,13 +9753,13 @@ A
 
 23 + 24
 
-67'786.95
+67'787.20
 
 5'214.40
 
 28.54
 
-65'334.55
+65'334.75
 
 5'025.75
 
@@ -9520,13 +9767,13 @@ A
 
 25 + 26
 
-68'070.70
+68'070.60
 
 5'236.20
 
 28.66
 
-65'617.70
+65'617.50
 
 5'047.50
 
@@ -9534,13 +9781,13 @@ A
 
 27
 
-68'355.15
+68'355.30
 
 5'258.10
 
 28.78
 
-65'902.75
+65'902.85
 
 5'069.45
 
@@ -9550,9 +9797,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 25
@@ -9579,7 +9826,7 @@ Stufe
 
 C
 
-41'871.25
+41'871.05
 
 3'220.85
 
@@ -9595,13 +9842,13 @@ C
 
 B
 
-43'866.75
+43'866.55
 
 3'374.35
 
 18.47
 
-42'549.50
+42'549.65
 
 3'273.05
 
@@ -9611,13 +9858,13 @@ B
 
 A
 
-45'862.90
+45'862.70
 
 3'527.90
 
 19.31
 
-44'495.45
+44'495.75
 
 3'422.75
 
@@ -9627,13 +9874,13 @@ A
 
 1
 
-47'859.05
+47'858.85
 
 3'681.45
 
 20.15
 
-46'441.40
+46'441.20
 
 3'572.40
 
@@ -9643,13 +9890,13 @@ A
 
 2
 
-49'781.80
+49'781.55
 
 3'829.35
 
 20.96
 
-48'319.15
+48'319.05
 
 3'716.85
 
@@ -9659,13 +9906,13 @@ A
 
 3
 
-51'704.60
+51'704.90
 
 3'977.30
 
 21.77
 
-50'195.55
+50'195.60
 
 3'861.20
 
@@ -9675,13 +9922,13 @@ A
 
 4
 
-53'627.35
+53'627.60
 
 4'125.20
 
 22.58
 
-52'072.65
+52'072.80
 
 4'005.60
 
@@ -9691,13 +9938,13 @@ A
 
 5
 
-55'550.15
+55'550.30
 
 4'273.10
 
 23.39
 
-53'949.75
+53'950.00
 
 4'150.00
 
@@ -9707,13 +9954,13 @@ A
 
 6
 
-56'392.50
+56'392.70
 
 4'337.90
 
 23.74
 
-54'772.80
+54'772.90
 
 4'213.30
 
@@ -9723,13 +9970,13 @@ A
 
 7
 
-57'234.20
+57'234.45
 
 4'402.65
 
 24.10
 
-55'595.20
+55'595.15
 
 4'276.55
 
@@ -9739,13 +9986,13 @@ A
 
 8
 
-58'076.50
+58'076.20
 
 4'467.40
 
 24.45
 
-56'416.30
+56'416.10
 
 4'339.70
 
@@ -9755,13 +10002,13 @@ A
 
 9
 
-58'917.55
+58'917.30
 
 4'532.10
 
 24.81
 
-57'237.40
+57'237.70
 
 4'402.90
 
@@ -9771,13 +10018,13 @@ A
 
 10
 
-59'383.45
+59'383.35
 
 4'567.95
 
 25.00
 
-57'680.10
+57'680.35
 
 4'436.95
 
@@ -9793,7 +10040,7 @@ A
 
 25.20
 
-58'123.50
+58'123.65
 
 4'471.05
 
@@ -9803,13 +10050,13 @@ A
 
 12
 
-60'312.05
+60'312.20
 
 4'639.40
 
 25.39
 
-58'564.95
+58'565.00
 
 4'505.00
 
@@ -9819,7 +10066,7 @@ A
 
 13
 
-60'776.00
+60'776.30
 
 4'675.10
 
@@ -9835,13 +10082,13 @@ A
 
 14
 
-61'241.90
+61'241.70
 
 4'710.90
 
 25.78
 
-59'451.70
+59'451.60
 
 4'573.20
 
@@ -9851,13 +10098,13 @@ A
 
 15
 
-61'703.95
+61'703.85
 
 4'746.45
 
 25.98
 
-59'735.45
+59'735.65
 
 4'595.05
 
@@ -9867,13 +10114,13 @@ A
 
 16
 
-61'987.70
+61'987.90
 
 4'768.30
 
 26.10
 
-60'019.25
+60'019.05
 
 4'616.85
 
@@ -9883,13 +10130,13 @@ A
 
 17 + 18
 
-62'272.15
+62'271.95
 
 4'790.15
 
 26.22
 
-60'303.05
+60'303.10
 
 4'638.70
 
@@ -9897,13 +10144,13 @@ A
 
 19 + 20
 
-62'555.90
+62'556.00
 
 4'812.00
 
 26.34
 
-60'587.45
+60'587.15
 
 4'660.55
 
@@ -9911,13 +10158,13 @@ A
 
 21 + 22
 
-62'839.70
+62'839.40
 
 4'833.80
 
 26.46
 
-60'869.95
+60'869.90
 
 4'682.30
 
@@ -9925,13 +10172,13 @@ A
 
 23 + 24
 
-63'124.15
+63'124.10
 
 4'855.70
 
 26.58
 
-61'155.00
+61'155.25
 
 4'704.25
 
@@ -9939,13 +10186,13 @@ A
 
 25 + 26
 
-63'407.25
+63'407.50
 
 4'877.50
 
 26.70
 
-61'438.15
+61'438.00
 
 4'726.00
 
@@ -9953,13 +10200,13 @@ A
 
 27
 
-63'692.35
+63'692.20
 
 4'899.40
 
 26.82
 
-61'723.25
+61'723.35
 
 4'747.95
 
@@ -9969,9 +10216,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Lohntabelle 2016
+Lohntabelle 2017
 (Anhang II zum Personaldekret)
 
 Lohnklasse 27
@@ -9998,13 +10245,13 @@ Stufe
 
 C
 
-39'436.25
+39'436.15
 
 3'033.55
 
 16.60
 
-38'478.75
+38'478.70
 
 2'959.90
 
@@ -10014,13 +10261,13 @@ C
 
 B
 
-41'346.80
+41'346.50
 
 3'180.50
 
 17.41
 
-40'357.75
+40'357.85
 
 3'104.45
 
@@ -10030,13 +10277,13 @@ B
 
 A
 
-43'259.30
+43'259.45
 
 3'327.65
 
 18.21
 
-42'239.35
+42'239.60
 
 3'249.20
 
@@ -10046,13 +10293,13 @@ A
 
 1
 
-45'169.85
+45'169.80
 
 3'474.60
 
 19.02
 
-44'118.35
+44'118.10
 
 3'393.70
 
@@ -10062,13 +10309,13 @@ A
 
 2
 
-47'014.10
+47'013.85
 
 3'616.45
 
 19.79
 
-45'932.40
+45'932.25
 
 3'533.25
 
@@ -10078,7 +10325,7 @@ A
 
 3
 
-48'859.65
+48'859.85
 
 3'758.45
 
@@ -10094,13 +10341,13 @@ A
 
 4
 
-50'703.95
+50'703.90
 
 3'900.30
 
 21.35
 
-49'561.10
+49'561.20
 
 3'812.40
 
@@ -10110,13 +10357,13 @@ A
 
 5
 
-52'546.90
+52'546.65
 
 4'042.05
 
 22.12
 
-51'375.10
+51'375.35
 
 3'951.95
 
@@ -10126,7 +10373,7 @@ A
 
 6
 
-53'355.15
+53'355.25
 
 4'104.25
 
@@ -10142,13 +10389,13 @@ A
 
 7
 
-54'163.40
+54'163.20
 
 4'166.40
 
 22.80
 
-53'005.10
+53'004.90
 
 4'077.30
 
@@ -10158,13 +10405,13 @@ A
 
 8
 
-54'969.70
+54'969.85
 
 4'228.45
 
 23.14
 
-53'822.35
+53'822.60
 
 4'140.20
 
@@ -10174,13 +10421,13 @@ A
 
 9
 
-55'777.30
+55'777.15
 
 4'290.55
 
 23.48
 
-54'636.35
+54'636.40
 
 4'202.80
 
@@ -10190,13 +10437,13 @@ A
 
 10
 
-56'197.50
+56'197.70
 
 4'322.90
 
 23.66
 
-55'022.45
+55'022.50
 
 4'232.50
 
@@ -10206,13 +10453,13 @@ A
 
 11
 
-56'619.00
+56'618.90
 
 4'355.30
 
 23.84
 
-55'387.35
+55'387.15
 
 4'260.55
 
@@ -10222,13 +10469,13 @@ A
 
 12
 
-57'037.90
+57'038.15
 
 4'387.55
 
 24.02
 
-55'670.45
+55'670.55
 
 4'282.35
 
@@ -10238,13 +10485,13 @@ A
 
 13
 
-57'444.60
+57'444.40
 
 4'418.80
 
 24.19
 
-55'955.55
+55'955.25
 
 4'304.25
 
@@ -10254,13 +10501,13 @@ A
 
 14
 
-57'728.40
+57'728.45
 
 4'440.65
 
 24.31
 
-56'238.70
+56'238.65
 
 4'326.05
 
@@ -10270,13 +10517,13 @@ A
 
 15
 
-58'012.80
+58'012.50
 
 4'462.50
 
 24.43
 
-56'523.10
+56'523.35
 
 4'347.95
 
@@ -10286,13 +10533,13 @@ A
 
 16
 
-58'296.60
+58'296.55
 
 4'484.35
 
 24.54
 
-56'806.25
+56'806.10
 
 4'369.70
 
@@ -10302,13 +10549,13 @@ A
 
 17 + 18
 
-58'581.00
+58'581.25
 
 4'506.25
 
 24.66
 
-57'090.05
+57'090.15
 
 4'391.55
 
@@ -10316,13 +10563,13 @@ A
 
 19 + 20
 
-58'863.50
+58'863.35
 
 4'527.95
 
 24.78
 
-57'373.80
+57'373.55
 
 4'413.35
 
@@ -10330,7 +10577,7 @@ A
 
 21 + 22
 
-59'147.95
+59'148.05
 
 4'549.85
 
@@ -10344,13 +10591,13 @@ A
 
 23 + 24
 
-59'431.75
+59'431.45
 
 4'571.65
 
 25.02
 
-57'942.65
+57'942.95
 
 4'457.15
 
@@ -10364,7 +10611,7 @@ A
 
 25.14
 
-58'226.45
+58'226.35
 
 4'478.95
 
@@ -10372,13 +10619,13 @@ A
 
 27
 
-59'999.95
+60'000.20
 
 4'615.40
 
 25.26
 
-58'510.90
+58'511.05
 
 4'500.85
 
@@ -10388,13 +10635,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2016
+Januar 2017
 
-Finanz- und Kirchendirektion
-Kanton Basel-Landschaft
-Personalamt
-
-Familien- und Erziehungszulagen 2016
+Familien- und Erziehungszulagen 2017
 in Fr.
 Erziehungszulage bei einer Vollzeitbeschäftigung, monatlich*
 a. bis
@@ -10453,11 +10696,7 @@ Die monatliche Ausbildungszulage beträgt pro Kind
 
 Familien- und Erziehungszulagen
 
-Januar 2016
-
-Finanz- und Kirchendirektion
-Kanton Basel-Landschaft
-Personalamt
+Januar 2017
 
 Ausnahmen vom System der Lohnklassen
 (Ansätze mit Verweis auf Anhang II, Ziffer 2, alle Werte in Fr.)
@@ -10566,7 +10805,7 @@ Vergütung von Mandaten an unselbständig Erwerbende (SGS 153.18) festgelegt.
 
 Ausnahmen
 
-Januar 2016
+Januar 2017
 
 Erlasstitel
 
@@ -10597,6 +10836,30 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+14.12.2016
+
+2016.086
+
+01.01.2017
+
+LRV 2016-373
+
+08.09.2016
+
+2016.042
+
+01.08.2017
+
+LRV 2015-429
+
+16.06.2016
+
+2016.022
+
+01.01.2017
+
+LRV 2016-085
 
 02.06.2016
 
@@ -10724,6 +10987,7 @@ wg. Bestimmungen zum Lohnwesen
 
 wg. Erziehungszulage
 
+2
 13.01.2011
 
 37.374
@@ -10748,7 +11012,6 @@ wg. Jugendanwaltschaft
 
 Sonderregelung Staatsanwaltschaft
 
-2
 12.03.2009
 
 37.85
