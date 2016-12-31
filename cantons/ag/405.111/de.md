@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/3678/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/3680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste *
-Vom 25. April 1988 (Stand 1. Januar 2016)
+Vom 25. April 1988 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60a Abs. 2 und 3 sowie 61 Abs. 2 und 3 des Schulgesetzes vom
@@ -26,8 +26,7 @@ beschliesst:
 § 1*
 Anmeldung
 1
-Gruppen bezogene schulpsychologische Anliegen bedürfen eines Auftrags der
-zuständigen Schulleitung.
+Gruppen bezogene schulpsychologische Anliegen bedürfen eines Auftrags der zuständigen Schulleitung.
 § 2*
 Dokumentations-und Aufbewahrungspflicht
 1
@@ -276,16 +275,16 @@ Gewalt erforderlich.
 2.2.5. Übertragbare Krankheiten
 § 31 * Epidemien, Massnahmen
 1
-Der Schularzt veranlasst nach Rücksprache mit dem Amtsarzt die vorgeschriebenen Massnahmen gegen übertragbare Krankheiten gemäss Bundesgesetz über die
-Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)
-vom 28. September 2012 1). *
+Die Schulärztin oder der Schularzt veranlasst nach Rücksprache mit der Kantonsärztin oder dem Kantonsarzt die vorgeschriebenen Massnahmen gegen übertragbare
+Krankheiten gemäss Bundesgesetz über die Bekämpfung übertragbarer Krankheiten
+des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1). *
 2
 …*
 § 32
 Tuberkulose
 1
-Bei einer Erkrankung an offener Tuberkulose oder bei auffällig vielen Spontan-Tuberkulinkonvertoren sind alle Schüler einzelner Klassen oder ganzer Schulen
-und deren Lehrkräfte durch den Schularzt oder einen Spezialarzt zu untersuchen.
+Bei einer Erkrankung an offener Tuberkulose oder bei auffällig vielen SpontanTuberkulinkonvertoren sind alle Schüler einzelner Klassen oder ganzer Schulen und
+deren Lehrkräfte durch den Schularzt oder einen Spezialarzt zu untersuchen.
 2
 Die Tuberkulinproben werden nach den Weisungen des kantonsärztlichen Dienstes
 vom Schularzt durchgeführt. Dieser entscheidet auf Grund der Testresultate über
@@ -337,8 +336,7 @@ werden die Schülerkarten und Bestätigungen den Eltern und bei Volljährigkeit 
 Schülerinnen und Schülern ausgehändigt. *
 § 38 * Tätigkeitsberichte
 1
-Jede Schulärztin und jeder Schularzt erstattet der Auftraggeberin oder dem Auf traggeber zuhanden des Departements Gesundheit und Soziales Bericht über die
-Tätigkeit im vergangenen Schuljahr.
+Jede Schulärztin und jeder Schularzt erstattet der Auftraggeberin oder dem Auf traggeber zuhanden des Departements Gesundheit und Soziales Bericht über die Tätigkeit im vergangenen Schuljahr.
 2
 Das Departement legt die Vorgaben für die Berichterstattung fest und wertet die
 schulärztliche Tätigkeit aus.
@@ -878,6 +876,7 @@ Beschluss
 05.12.2012
 25.10.2015
 25.10.2015
+02.11.2016
 
 Inkrafttreten
 01.08.2010
@@ -910,6 +909,7 @@ Inkrafttreten
 01.08.2013
 01.01.2016
 01.01.2016
+01.01.2017
 
 Element
 § 24
@@ -942,6 +942,7 @@ Titel 2.3.5.
 § 15b Abs. 2
 § 31 Abs. 1
 § 31 Abs. 2
+§ 31 Abs. 1
 
 Änderung
 totalrevidiert
@@ -974,6 +975,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2010 S. 83
@@ -1006,6 +1008,7 @@ AGS 2013/1-17
 AGS 2013/1-17
 AGS 2015/6-20
 AGS 2015/6-20
+AGS 2016/7-37
 
 13
 
@@ -1062,6 +1065,7 @@ Titel 2.2.3.
 § 29
 § 31
 § 31 Abs. 1
+§ 31 Abs. 1
 § 31 Abs. 2
 § 33
 § 36
@@ -1073,7 +1077,6 @@ Titel 2.2.3.
 § 39
 § 40
 Titel 2.3.2.
-§ 41
 
 14
 
@@ -1127,6 +1130,7 @@ Beschluss
 24.03.2010
 11.11.2009
 25.10.2015
+02.11.2016
 25.10.2015
 24.03.2010
 24.03.2010
@@ -1136,7 +1140,6 @@ Beschluss
 30.05.2012
 24.03.2010
 24.03.2010
-19.11.1997
 19.11.1997
 19.11.1997
 
@@ -1190,6 +1193,7 @@ Inkrafttreten
 01.08.2010
 01.01.2010
 01.01.2016
+01.01.2017
 01.01.2016
 01.08.2010
 01.08.2010
@@ -1199,7 +1203,6 @@ Inkrafttreten
 01.01.2013
 01.08.2010
 01.08.2010
-01.01.1998
 01.01.1998
 01.01.1998
 
@@ -1253,6 +1256,7 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 geändert
+geändert
 aufgehoben
 totalrevidiert
 aufgehoben
@@ -1263,7 +1267,6 @@ geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-aufgehoben
 aufgehoben
 
 AGS Fundstelle
@@ -1316,6 +1319,7 @@ AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2009 S. 418
 AGS 2015/6-20
+AGS 2016/7-37
 AGS 2015/6-20
 AGS 2010 S. 83
 AGS 2010 S. 83
@@ -1327,10 +1331,10 @@ AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 1997 S. 387
 AGS 1997 S. 387
-AGS 1997 S. 387
 
 405.111
 Element
+§ 41
 § 42
 § 42a
 Titel 2.3.3.
@@ -1365,6 +1369,7 @@ Titel 2.3.5.
 Beschluss
 19.11.1997
 19.11.1997
+19.11.1997
 24.03.2010
 24.03.2010
 24.03.2010
@@ -1395,6 +1400,7 @@ Beschluss
 19.11.1997
 
 Inkrafttreten
+01.01.1998
 01.01.1998
 01.01.1998
 01.08.2010
@@ -1428,6 +1434,7 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+aufgehoben
 eingefügt
 geändert
 totalrevidiert
@@ -1459,6 +1466,7 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+AGS 1997 S. 387
 AGS 1997 S. 387
 AGS 1997 S. 387
 AGS 2010 S. 83
