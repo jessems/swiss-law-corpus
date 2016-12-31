@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.422"
 title: "Weisung der Finanzdirektion zur Durchführung der Quellensteuer für Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/126928/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/126932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22683"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Weisung zur Quellensteuer
 Weisung der Finanzdirektion
 zur Durchführung der Quellensteuer
 für Arbeitnehmerinnen und Arbeitnehmer
-(vom 27. Juni 2013)1
+(vom 22. April 2016)1
 A. Subjektive Steuerpflicht
 Nach der Verordnung über die Quellensteuer für ausländische 1
 Arbeitnehmer (QVO I)4 unterliegen ausländische Staatsangehörige
@@ -44,7 +44,7 @@ kommen ist eine unselbstständige Erwerbstätigkeit (Arbeitsvertrag,
 Verwaltungsratsmandat etc.).
 Der Arbeitsvertrag kann auch mündlich abgeschlossen sein.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 6
 
@@ -131,13 +131,13 @@ An der Quelle zu erfassende Ersatzeinkünfte sind z. B.:
 18
 Leistungen der Arbeitgebenden, die nicht unmittelbares Entgelt für
 geleistete Arbeit darstellen (z. B. Abgangsentschädigungen, Konkurrenzverbotsabfindungen etc.),
-IV-Taggelder, IV-Renten und IV-Kapitalleistungen aus IV und beruflicher Vorsorge sowie gleichgestellter andern Vorsorgeformen,
+IV-Taggelder, IV-Renten und IV-Kapitalleistungen aus IV und beruflicher Vorsorge sowie gleichgestellten anderen Vorsorgeformen,
 Leistungen der Arbeitslosenversicherung,
 UVG-Taggelder und UVG-Teilrenten sowie an deren Stelle tretende Kapitalleistungen,
 Taggelder der Krankenkassen sowie Leistungen haftpflichtiger
 Dritter für Erwerbsausfall.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 3
 
@@ -152,7 +152,7 @@ sind insbesondere:
 – Hilflosenentschädigungen aus AHV, IV, UVG,
 – Vollrenten und Integritätsentschädigungen aus UVG,
 – Alters- und Hinterlassenenleistungen aus 2. und 3. Säule a,
-– Ordentliche und ausserordentliche Ergänzungsleistungen zur AHV,
+– ordentliche und ausserordentliche Ergänzungsleistungen zur AHV,
 IV,
 – Freizügigkeitsleistungen (Barauszahlungen) aus 2. und 3. Säule a.
 
@@ -166,7 +166,7 @@ Tarif A für alleinstehende Steuerpflichtige (ledige, getrennt lebende,
 geschiedene und verwitwete Steuerpflichtige), die nicht mit
 Kindern im gleichen Haushalt zusammenleben,
 Tarif B für in rechtlich und tatsächlich ungetrennter Ehe lebende
-Ehegatten*, bei welchen nur eine Ehegatte erwerbstätig ist,
+Ehegatten*, bei welchen nur ein Ehegatte erwerbstätig ist,
 Tarif C für in rechtlich und tatsächlich ungetrennter Ehe lebende
 Ehegatten*, bei welchen beide Ehegatten* erwerbstätig sind,
 und zwar auch dann, wenn diese Erwerbseinkünfte ergänzend ordentlich veranlagt werden,
@@ -183,9 +183,7 @@ Weisung zur Quellensteuer
 
 631.422
 
-Tarif L
-
-für Grenzgängerinnen und Grenzgänger nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur
+Tarif L für Grenzgängerinnen und Grenzgänger nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur
 Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen (DBA-D)9,
 welche die Voraussetzungen für eine Einstufung zum Tarif A
@@ -206,18 +204,19 @@ erfüllen würden.
 II. Anwendung der Tarife
 1. Doppelverdienertarif C
 Der Doppelverdienertarif (Tarif C) gelangt zur Anwendung, wenn 21
-beide Ehegatten unselbstständig erwerbstätig sind. Es kann sich dabei
-sowohl um Haupt- wie auch um Nebenerwerbseinkommen handeln.
+beide Ehegatten erwerbstätig sind. Eine Erwerbstätigkeit des anderen
+Ehegatten liegt vor, wenn dieser eine selbstständige oder unselbstständige Haupt- oder Nebenerwerbstätigkeit ausübt oder Ersatzeinkünfte
+erzielt.
 Der Tarif C gelangt auch zur Anwendung, wenn das Erwerbsein- 22
 kommen eines Ehegatten der Quellensteuer unterliegt, während das
-Erwerbseinkommen des anderen Ehegatten im ordentlichen Verfahren besteuert wird.
+Erwerbseinkommen des anderen Ehegatten im ordentlichen Verfahren besteuert bzw. im Ausland erzielt wird.
 Der Tarif C entfällt auf Begehren einer Arbeitnehmerin bzw. eines 23
 Arbeitnehmers bei einem Unterbruch in der Erwerbstätigkeit eines
 der Ehegatten von mindestens vier Monaten. Das zuständige Gemeindesteueramt hat eine entsprechende neue Tarifeinstufung zu eröffnen.
 Die Vorschriften zum Tarif C gelten auch für unselbstständig er- 24
 werbstätige Personen, die in einer eingetragenen Partnerschaft leben.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 5
 
@@ -254,7 +253,7 @@ richtet sich nach § 37 a StG sowie nach Art. 17 a–17 d QStV6.
 (Tarife L, M, N, O und P)
 28
 
-Die Tarife L, M, N, O und P für deutsche Grenzgängerinnen bzw.
+Die Tarife L, M, N, O und P für deutsche Grenzgängerinnen und
 Grenzgänger gelangen ohne Rücksicht auf die Staatsangehörigkeit zur
 Anwendung für Arbeitnehmende, die in Deutschland ansässig sind,
 ihren Arbeitsort im Kanton haben und in der Regel täglich an ihren
@@ -273,13 +272,12 @@ tarife ist, dass der Arbeitgeberin bzw. dem Arbeitgeber pro Kalenderjahr eine (v
 Formular (Gre-1 bzw. Gre-2) vorgelegt wird. Wird diese Bescheinigung nicht beigebracht, sind die ordentlichen Quellensteuertarife
 (Tarife A, B, C, D, E und H) anzuwenden.
 Grenzgängerinnen bzw. Grenzgänger, die während mehr als 60 Ta- 30
-gen im Jahr aus beruflichen bedingten Gründen verhindert sind, an
-ihren Wohnsitz in Deutschland zurückzukehren, sind nach den ordentlichen Quellensteuertarifen (Tarife A B, C, D, E und H) zu besteuern.
-Diese beruflich bedingten Nichtrückkehrtage sind mittels offiziellen
-Formulars (Gre-3) zu belegen und das Formular ist dem kantonalen
-Steueramt einzureichen. Das kantonale Steueramt erstellt in Anwendung des massgebenden Tarifs eine Neuberechnung und es werden zu
-wenig bzw. zu viel abgerechnete Quellensteuern nachgefordert bzw.
-zurückerstattet.
+gen im Jahr aus beruflich bedingten Gründen verhindert sind, an ihren
+Wohnsitz in Deutschland zurückzukehren, sind nach den ordentlichen
+Quellensteuertarifen (Tarife A, B, C, D, E und H) zu besteuern. Diese
+beruflich bedingten Nichtrückkehrtage sind mittels offiziellen Formulars (Gre-3) zu belegen, und das Formular ist dem kantonalen Steueramt einzureichen. Das kantonale Steueramt erstellt in Anwendung des
+massgebenden Tarifs eine Neuberechnung und es werden zu wenig
+bzw. zu viel abgerechnete Quellensteuern nachgefordert bzw. zurückerstattet.
 
 5. Verfahren zur Tarifeinstufung
 Der anwendbare Tarif wird vom zuständigen Gemeindesteueramt 31
@@ -289,16 +287,15 @@ steuerrechtlichen Wohnsitz oder Aufenthalt hat. Bei Arbeitnehmenden ohne steuerr
 ist in der Regel die Gemeinde zuständig, in welcher die Arbeitgeberin
 bzw. der Arbeitgeber oder der Versicherer Sitz oder Betriebsstätte hat
 (§ 23 QVO I).
-Die Tarifmitteilung erfolgt grundsätzlich ohne Berücksichtigung 32
-der Kinderabzüge (ausgenommen Tarifmitteilungen an die Arbeitslosenkassen), enthält jedoch den Hinweis, dass diese von den Arbeitgebenden gemäss den Familienzulagen, die nach dem Bundesgesetz
-über die Familienzulagen8 ausgerichtet werden, zu berücksichtigen sind.
+Die Tarifmitteilung erfolgt grundsätzlich ohne Berücksichtigung der 32
+Kinderabzüge (ausgenommen Tarifmitteilungen an die Arbeitslosenkassen), enthält jedoch den Hinweis, dass diese von den Arbeitgebenden gemäss den Familienzulagen, die nach dem Bundesgesetz über die
+Familienzulagen8 ausgerichtet werden, bzw. bei Doppelverdienenden
+gemäss Geburtsurkunden oder Ausbildungsbestätigungen zu berücksichtigen sind.
 Auf Gesuch von quellensteuerpflichtigen Arbeitnehmenden, die 33
 nach den Tarifen A, B, C und H quellensteuerpflichtig sind und die
 Unterhaltsbeiträge leisten, kann das zuständige Gemeindesteueramt
 zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge bewilligen. Dieses Gesuch ist spätestens bis Ende März des Folgejahres einzureichen
-(§ 24 QVO I). Wurden Unterhaltsbeiträge bei der Anwendung der
-Tarife berücksichtigt, so wird im Folgejahr die effektive Steuerschuld
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 7
 
@@ -306,6 +303,8 @@ Tarife berücksichtigt, so wird im Folgejahr die effektive Steuerschuld
 
 Weisung zur Quellensteuer
 
+(§ 24 QVO I). Wurden Unterhaltsbeiträge bei der Anwendung der
+Tarife berücksichtigt, so wird im Folgejahr die effektive Steuerschuld
 von quellensteuerpflichtigen Arbeitnehmenden mit den Tarifen B, C
 und H vom kantonalen Steueramt von Amtes wegen neu berechnet.
 34
@@ -316,16 +315,16 @@ Arbeitnehmenden sowie die Arbeitgebenden und die Versicherer verpflichtet, die i
 
 35
 
-Für die Berechnung der Quellensteuer von Arbeitnehmenden, die
-mehr als fünf Kinderabzüge oder Unterhaltszahlungen in der Höhe
-von mehr als fünf Kinderabzügen nachweisen, können beim kantonalen Steueramt entsprechende Zusatztariftabellen bestellt werden.
+Für die Berechnung der Quellensteuer von Arbeitnehmenden mit
+Unterhaltsleistungen gegenüber mehr als fünf Personen können beim
+kantonalen Steueramt entsprechende Zusatztariftabellen bestellt werden. Dasselbe gilt für die Berücksichtigung entsprechender Kinderabzüge.
 
 36
 
 Für den Quellensteuerabzug massgebend sind die Verhältnisse im
-Zeitpunkt der Auszahlung bzw. allenfalls Überweisung, Gutschrift
-oder Verrechnung der steuerbaren Leistung. Änderungen des Zivilstandes, der Anzahl Kinderabzüge sowie die Aufnahme oder Aufgabe
-der Erwerbstätigkeit des andern Ehegatten werden erst bei der Quellenbesteuerung des folgenden Monats entsprechend berücksichtigt.
+Zeitpunkt der Auszahlung bzw. allenfalls Überweisung, Gutschrift oder
+Verrechnung der steuerbaren Leistung. Änderungen des Zivilstandes,
+der Anzahl Kinderabzüge sowie die Aufnahme oder Aufgabe der Erwerbstätigkeit des anderen Ehegatten werden erst bei der Quellenbesteuerung des folgenden Monats entsprechend berücksichtigt.
 
 37
 
@@ -341,13 +340,11 @@ der kontrollierten Angaben der Arbeitnehmerin bzw. des Arbeitnehmers und die anw
 
 39
 
-Weist sich die Arbeitnehmerin bzw. der Arbeitnehmer über die
-persönlichen Verhältnisse nicht zuverlässig aus, wendet die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer nachstehende Tarife
-an:
+Weist sich die Arbeitnehmerin bzw. der Arbeitnehmer über die persönlichen Verhältnisse nicht zuverlässig aus, wendet die Arbeitgeberin
+bzw. der Arbeitgeber oder der Versicherer nachstehende Tarife an:
 – für Ledige sowie für Arbeitnehmende mit unbestimmtem Zivilstand den Tarif A0 mit Kirchensteuer,
-– für verheiratete Arbeitnehmende den Tarif C0 mit Kirchensteuer,
+– für verheiratete Arbeitnehmende den Tarif C0 mit Kirchensteuer.
 Es sind keine Kinderabzüge zu gewähren.
-
 8
 
 Weisung zur Quellensteuer
@@ -381,7 +378,7 @@ Monats bzw. bei vom Monatslohn abweichenden Lohnperioden ist die
 Quellensteuer anteilsmässig vom Bruttolohn eines vollen Monats zu
 berechnen.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 9
 
@@ -408,11 +405,11 @@ zu erfolgen.
 
 49
 
-Werden die Lohnzahlungen wöchentlich ausgerichtet, hat vorab
-eine Satzkorrektur mittels Hochrechnung auf 180 Stunden zu erfolgen.
-Diese Satzkorrektur kann nachträglich rückgängig gemacht werden,
-sofern in jeder Woche im entsprechenden Monat Lohnzahlungen vorgenommen werden. Unter diesen Umständen bildet die Summe der
-wöchentlichen Lohnzahlungen innerhalb eines Monats den massgebenden steuerpflichtigen Bruttolohn.
+Werden die Lohnzahlungen wöchentlich ausgerichtet, hat vorab eine
+Satzkorrektur entweder mittels Hochrechnung auf 180 Stunden oder
+mittels Hochrechnung auf 21,667 Tage zu erfolgen. Diese Satzkorrektur kann nachträglich rückgängig gemacht werden, sofern in jeder
+Woche im entsprechenden Monat Lohnzahlungen vorgenommen werden. Unter diesen Umständen bildet die Summe der wöchentlichen
+Lohnzahlungen innerhalb eines Monats den massgebenden steuerpflichtigen Bruttolohn.
 
 2. Ersatzeinkünfte
 50
@@ -437,7 +434,7 @@ Weisung zur Quellensteuer
 Richtet dagegen der Versicherer Ersatzeinkünfte aus, die nicht nach 52
 Massgabe des versicherten Verdienstes ermittelt werden, oder werden
 daneben noch Erwerbseinkünfte erzielt, so sind diese Ersatzeinkünfte
-zum Tarif D zu besteuern (vgl. Rz 25).
+zum Tarif D zu besteuern (vgl. Rz. 25).
 Kapitalabfindungen für wiederkehrende Leistungen werden unter 53
 Berücksichtigung der übrigen Einkünfte zu dem Quellensteuersatz
 berechnet, der sich ergäbe, wenn anstelle der einmaligen Leistung eine
@@ -465,7 +462,7 @@ nehmenden ein entsprechendes Antragsformular zur Verfügung.
 Allenfalls zu viel bzw. zu wenig erhobene Quellensteuern werden 58
 vom kantonalen Steueramt zinslos den Arbeitnehmenden zurückerstattet bzw. von diesen nachgefordert.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 11
 
@@ -482,7 +479,7 @@ D. Vorbehalt der Besteuerung im ordentlichen Verfahren
 60
 
 Erhält eine quellensteuerpflichtige Person die Niederlassungsbewilligung oder heiratet sie eine Person, die das Schweizer Bürgerrecht
-oder die Niederlassungsbewilligung besitzt, so wird sie vom Beginn des
+oder die Niederlassungsbewilligung besitzt, so wird sie ab Beginn des
 folgenden Monats im ordentlichen Verfahren eingeschätzt (§ 10 QVO I).
 Dies gilt auch dann, wenn der andere Ehegatte nicht erwerbstätig ist
 sowie wenn in einer bereits bestehenden Ehe der eine Ehegatte die
@@ -511,19 +508,18 @@ bzw. der steuerpflichtige Arbeitnehmer hat in diesen Fällen die Zustellung eine
 63
 
 Verfügen quellensteuerpflichtige Arbeitnehmende über weiteres
-steuerbares Einkommen, insbesondere aus selbstständiger Erwerbstätigkeit, aus beweglichem oder unbeweglichem Vermögen, aus Alimenten für sich oder für unter ihrer elterlichen Gewalt stehende Kin12
+steuerbares Einkommen, insbesondere aus selbstständiger Erwerbstätigkeit, aus beweglichem oder unbeweglichem Vermögen, aus Alimenten für sich oder für unter ihrer elterlichen Sorge stehende Kinder,
+12
 
 Weisung zur Quellensteuer
 
 631.422
 
-der, aus Verleihung oder Nutzung von Urheberrechten und Patenten,
-aus Lotterien oder lotterieähnlichen Veranstaltungen sowie Wettbewerben, aus Nutzniessung, Stiftungen, Renten, Pensionen oder erhält sie
-Kapitalleistungen aus Vorsorge, so wird für diese Einkünfte nach den
-allgemeinen Bestimmungen des Steuergesetzes eine ergänzende ordentliche Veranlagung vorgenommen (§ 93 Abs. 1 StG). Gleiches gilt für
-quellensteuerpflichtige Arbeitnehmende mit steuerbarem Vermögen.
-Die weiteren Details sind der Weisung der Finanzdirektion über die
-ergänzende Veranlagung bei der Erhebung von Quellensteuern zu entnehmen.
+aus Verleihung oder Nutzung von Urheberrechten und Patenten, aus
+Lotterien oder lotterieähnlichen Veranstaltungen sowie Wettbewerben,
+aus Nutzniessung, Stiftungen, Renten, Pensionen oder erhält sie Kapitalleistungen aus Vorsorge, so wird für diese Einkünfte nach den allgemeinen Bestimmungen des Steuergesetzes eine ergänzende ordentliche
+Veranlagung vorgenommen (§ 93 Abs. 1 StG). Gleiches gilt für quellensteuerpflichtige Arbeitnehmende mit steuerbarem Vermögen. Die
+weiteren Details sind der Weisung der Finanzdirektion über die ergänzende Veranlagung bei der Erhebung von Quellensteuern zu entnehmen.
 Betragen die dem Steuerabzug an der Quelle unterworfenen Brut- 64
 toeinkünfte einer quellensteuerpflichtigen Arbeitnehmerin bzw. eines
 quellensteuerpflichtigen Arbeitnehmers (ausgenommen Grenzgängerinnen bzw. Grenzgänger, Kurz- und Wochenaufenthalterinnen bzw.
@@ -540,14 +536,12 @@ Arbeitnehmerinnen und Arbeitnehmern entnommen werden.
 E. Steuerrückerstattung und Steuernachforderung
 I. Im innerkantonalen Verhältnis
 1. Rückerstattungen
-Ist den Arbeitgebenden bzw. den Versicherern bei der Ermittlung 65
-des steuerbaren Bruttomonatslohns oder bei der Tarifanwendung ein
-Fehler unterlaufen und haben sie deswegen einen zu hohen Quellensteuerabzug vorgenommen und an das kantonale Steueramt überwiesen, wird ihnen die zu viel bezogene Quellensteuer zurückerstattet
-(§ 145 Abs. 2 StG, § 30 QVO I). Die Arbeitgebenden bzw. die Versicherer sowie die quellensteuerpflichtigen Arbeitnehmenden können beim
-kantonalen Steueramt Rückerstattungsansprüche innert fünf Jahren
-nach Ablauf des Kalenderjahres, in welchem der Quellensteuerabzug
-erfolgt ist, geltend machen. Für Rückerstattungsansprüche, welche über
-1. 1. 14 - 83
+Liegt ein Fehler bei der Tarifeinstufung vor oder ist den Arbeit- 65
+gebenden bzw. den Versicherern bei der Ermittlung des steuerbaren
+Bruttomonatslohnes oder bei der Tarifanwendung ein Fehler unterlaufen und wurde deswegen ein zu hoher Quellensteuerabzug vorgenommen und an das kantonale Steueramt überwiesen, wird die zu viel
+bezogene Quellensteuer zurückerstattet (§ 145 Abs. 2 StG, § 30 QVO I).
+Die Arbeitgebenden bzw. die Versicherer sowie die quellensteuerpflichtigen Arbeitnehmenden können beim kantonalen Steueramt Rückerstattungsansprüche innert fünf Jahren nach Ablauf des Kalenderjahres, in welchem der Quellensteuerabzug erfolgt ist, geltend machen.
+1. 1. 17 - 95
 
 13
 
@@ -555,8 +549,8 @@ erfolgt ist, geltend machen. Für Rückerstattungsansprüche, welche über
 
 Weisung zur Quellensteuer
 
-die Frist von fünf Jahren hinausgehen, bleiben die Vorschriften zum
-Revisionsverfahren vorbehalten (§§ 155 ff. StG).
+Für Rückerstattungsansprüche, welche über die Frist von fünf Jahren
+hinausgehen, bleiben die Vorschriften zum Revisionsverfahren vorbehalten (§§ 155 ff. StG).
 66
 
 Die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer hat
@@ -578,11 +572,11 @@ StG) an das Gemeindesteueramt überweisen.
 
 Hat die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer
 den Quellensteuerabzug nicht oder ungenügend (falsche Ermittlung
-des Bruttolohnes oder falsche Tarifanwendung) vorgenommen, wird
-die zu wenig bezogene Quellensteuer nachgefordert. Das kantonale
-Steueramt kann Nachforderungen innert fünf Jahren nach Ablauf des
-Kalenderjahres, in welchem der Quellensteuerabzug erfolgt ist, geltend machen (§ 145 Abs. 1 StG, § 29 QVO I). Für Nachforderungsansprüche, welche über die Frist von fünf Jahren hinausgehen, bleiben
-die Vorschriften zum Nachsteuerverfahren vorbehalten (§§ 160 ff. StG).
+des Bruttolohnes, falsche Tarifanwendung, falsche Tarifeinstufung) vorgenommen, wird die zu wenig bezogene Quellensteuer nachgefordert.
+Das kantonale Steueramt kann Nachforderungen innert fünf Jahren
+nach Ablauf des Kalenderjahres, in welchem der Quellensteuerabzug
+erfolgt ist, geltend machen (§ 145 Abs. 1 StG, § 29 QVO I). Für Nachforderungsansprüche, welche über die Frist von fünf Jahren hinausgehen, bleiben die Vorschriften zum Nachsteuerverfahren vorbehalten
+(§§ 160 ff. StG).
 
 70
 
@@ -616,7 +610,7 @@ Arbeitsleistungen schulden, unter deren Leitung sie tätig werden und
 deren Weisungen sie zu befolgen haben.
 Die Arbeitgebenden sind verpflichtet, die Anstellung von quellen- 75
 steuerpflichtigen Arbeitnehmenden innert acht Tagen seit Stellenantritt
-dem kantonalen Steueramt zu melden (Art. 13a QStV6). Das kantonale
+dem kantonalen Steueramt zu melden (Art. 3 a QStV6). Das kantonale
 Steueramt stellt den Arbeitgebenden das erforderliche Meldeformular
 zur Verfügung. Übermittelt die Arbeitgeberin bzw. der Arbeitgeber
 oder der Versicherer die Quellensteuerabrechnungen elektronisch, so
@@ -627,7 +621,7 @@ Verrechnung der steuerbaren Leistung zu erfolgen.
 Der Steuerabzug ist ungeachtet allfälliger Lohnpfändungen oder 77
 Einsprachen etc. vorzunehmen.
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 15
 
@@ -638,35 +632,23 @@ Weisung zur Quellensteuer
 78
 
 Über die in Abzug gebrachten Quellensteuern ist eine Abrechnung
-auf dem kantonalen Abrechnungsformular zu erstellen. Verwenden
-Arbeitgebende eigene Abrechnungsformulare, so müssen sämtliche
-auf dem offiziellen Abrechnungsformular enthaltenen Angaben aufgeführt sein, namentlich:
-– AHVN13 oder Geburtsdatum,
-– Name, Vorname der quellensteuerpflichtigen Arbeitnehmerin bzw.
-des quellensteuerpflichtigen Arbeitnehmers,
-– steueranspruchsberechtigte Gemeinde,
-– steueranspruchsberechtigter Kanton,
-– Datum des Ein- und Austritts bzw. Tarifwechsels,
-– steuerbarer Bruttomonatslohn (Total der Bruttomonatslöhne pro
-einzelner Arbeitnehmerin bzw. einzelnem Arbeitnehmer bei mehrmonatigen Abrechnungsperioden),
-– satzbestimmender Bruttomonatslohn,
-– Tarif (inkl. mit oder ohne Kirchensteuer),
-– Anzahl Abzüge für Kinder,
-– in Abzug gebrachte Quellensteuern (Total der Quellensteuern pro
-einzelner Arbeitnehmerin bzw. einzelnem Arbeitnehmer bei mehrmonatigen Abrechnungsperioden und Total der gesamthaft abgerechneten Quellensteuern).
+zu erstellen. Die Quellensteuerabrechnungen sind elektronisch über
+das elektronische Lohnmeldeverfahren Quellensteuer (ELM Quellensteuer) oder über das Webportal (eQuest) vorzunehmen. In Papierform
+erstellte Abrechnungen müssen auf dem offiziellen Formular eingereicht werden. Wollen Arbeitgebende eigene, in Papierform erstellte
+Abrechnungsformulare verwenden, so müssen diese bezüglich Struktur
+und Dateninhalt dem offiziellen Formular entsprechen. Sie sind dem
+kantonalen Steueramt vorgängig zur Genehmigung zu unterbreiten.
 
 79
 
-Das kantonale Steueramt kann den Arbeitgebenden bzw. Versicherern die elektronische Abrechnung der Quellensteuer ermöglichen. Für
-die Erfassung und Aufbewahrung der elektronisch übermittelten Quellensteuerdaten durch das kantonale Steueramt gilt die Weisung der
-Finanzdirektion über die elektronische Erfassung und Aufbewahrung
-von Steuerakten sowie die Vernichtung von Papierakten (ab Steuerperiode 2007).
+Für die Erfassung und Aufbewahrung der elektronisch übermittelten Quellensteuerdaten durch das kantonale Steueramt gilt die Weisung der Finanzdirektion über die elektronische Erfassung und Aufbewahrung von Steuerakten sowie die Vernichtung von Papierakten
+(ab Steuerperiode 2007).
 
 80
 
 Versicherer, die Ersatzeinkünfte an quellensteuerpflichtige Arbeitnehmende entrichten, sind verpflichtet, über diese Empfängerinnen
 bzw. Empfänger von Ersatzeinkünften eine separate Abrechnung zu
-erstellen.
+erstellen. Für die Vornahme der Quellensteuerabrechnung gilt Randziffer 78 sinngemäss.
 
 81
 
@@ -676,17 +658,24 @@ wenn während des ganzen Jahres weniger als zehn Arbeitnehmende
 dem Quellensteuerabzug unterworfen sind, vierteljährlich zu erstellen
 (monatliche bzw. vierteljährliche Abrechnungsperiode). Die vierteljährlichen Abrechnungsperioden enden jeweils per 31. März, per 30. Juni,
 per 30. September und per 31. Dezember.
+
+82
+
+Das kantonale Steueramt kann in Einzelfällen kürzere sowie für
+Arbeitgebende bzw. Versicherer, die nur über geringe Steuerbetreffnisse abzurechnen haben, auf Gesuch hin längere, höchstens jedoch
+jährliche Abrechnungsperioden verfügen.
+
+83
+
+Die Verfügung des kantonalen Steueramtes über die massgebende
+Abrechnungsperiode gilt bis zum Zeitpunkt einer neuerlichen Verfügung, auch wenn sich die Anzahl der quellensteuerpflichtigen Arbeitnehmenden zwischenzeitlich verändert hat.
+
 16
 
 Weisung zur Quellensteuer
 
 631.422
 
-Das kantonale Steueramt kann in Einzelfällen kürzere sowie für 82
-Arbeitgebende bzw. Versicherer, die nur über geringe Steuerbetreffnisse abzurechnen haben, auf Gesuch hin längere, höchstens jedoch
-jährliche Abrechnungsperioden verfügen.
-Die Verfügung des kantonalen Steueramtes über die massgebende 83
-Abrechnungsperiode gilt bis zum Zeitpunkt einer neuerlichen Verfügung, auch wenn sich die Anzahl der quellensteuerpflichtigen Arbeitnehmenden zwischenzeitlich verändert hat.
 Das kantonale Steueramt kann den Arbeitgebenden bzw. Versiche- 84
 rern auf Gesuch hin die Bewilligung erteilen, unter Aufschub der Abrechnung auf das Ende des Kalenderjahres monatliche oder vierteljährliche Akontozahlungen zu leisten. Die Akontozahlungen haben
 95% der effektiv geschuldeten Quellensteuern zu entsprechen.
@@ -710,18 +699,16 @@ der Quellensteuern ein Verzugszins zu entrichten (§ 35 Abs. 2 QVO I).
 Sind Arbeitgebende bzw. Versicherer mit der Ablieferung der Quel- 90
 lensteuern über mehrere Abrechnungsperioden im Verzug, berechnen
 sich die Verzugszinse aufgrund der durchschnittlich pro Abrechnungsperiode geschuldeten Quellensteuerbeträge.
-1. 1. 14 - 83
+Arbeitgebende bzw. Versicherer haften ohne Rücksicht auf das 91
+Verschulden für die Entrichtung der Quellensteuer (§ 92 Abs. 3 StG).
+
+1. 1. 17 - 95
 
 17
 
 631.422
 
 Weisung zur Quellensteuer
-
-91
-
-Arbeitgebende bzw. Versicherer haften ohne Rücksicht auf das
-Verschulden für die Entrichtung der Quellensteuer (§ 92 Abs. 3 StG).
 
 92
 
@@ -765,15 +752,17 @@ einen Quellensteuerabzug nicht oder nicht richtig vornehmen, können
 mit Busse wegen vollendeter Steuerhinterziehung bestraft werden
 (§ 235 StG). Auch der Versuch zu einer Steuerhinterziehung ist strafbar (§ 236 StG).
 
+99
+
+Arbeitgebende bzw. Versicherer, die abgezogene Quellensteuern
+zum eigenen oder eines Dritten Nutzen verwenden, können sich wegen
+Veruntreuung von Quellensteuern strafbar machen (§ 262 StG).
+
 18
 
 Weisung zur Quellensteuer
 
 631.422
-
-Arbeitgebende bzw. Versicherer, die abgezogene Quellensteuern 99
-zum eigenen oder eines Dritten Nutzen verwenden, können sich wegen
-Veruntreuung von Quellensteuern strafbar machen (§ 262 StG).
 
 II. Pflichten der Gemeinden
 Die Gemeindesteuerämter nehmen die in ihren Gemeinden quel- 100
@@ -808,19 +797,17 @@ steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die
 Wochenaufenthalt im Kanton haben und in der Schweiz einer
 unselbstständigen Erwerbstätigkeit nachgehen.
 
-1. 1. 14 - 83
+Die zu registrierenden quellensteuerpflichtigen Arbeitnehmenden 103
+sind mit Familienname, Vorname (allenfalls mit Familienname und Vorname beider Ehegatten), Beruf, AHVN13 oder AHVN11, ZEMISNummer, Tarifeinstufung, Zivilstand, Konfession, eigener Adresse sowie
+mit der Adresse der Arbeitgeberin bzw. des Arbeitgebers zu erfassen.
+
+1. 1. 17 - 95
 
 19
 
 631.422
 
 Weisung zur Quellensteuer
-
-103
-
-Die zu registrierenden quellensteuerpflichtigen Arbeitnehmenden
-sind mit Familienname, Vorname (allenfalls mit Familienname und Vorname beider Ehegatten), Beruf, AHVN13 oder AHVN11, ZEMISNummer, Tarifeinstufung, Zivilstand, Konfession, eigener Adresse sowie
-mit der Adresse der Arbeitgeberin bzw. des Arbeitgebers zu erfassen.
 
 104
 
@@ -842,10 +829,9 @@ oder welche die Ehe mit einer Person, die das Schweizer Bürgerrecht
 oder die Niederlassungsbewilligung besitzt, eingehen, dem kantonalen
 Steueramt und den jeweiligen Arbeitgebenden bzw. den Versicherern
 und machen sie auf die Veranlagung dieser steuerpflichtigen Personen
-im ordentlichen Verfahren aufmerksam. Handelt es sich um eine ausserkantonale Arbeitgeberin bzw. um einen ausserkantonalen Arbeitgeber oder Versicherer, ist zusätzlich eine Kopie dieser Meldung dem
-ausserkantonalen Steueramt der Arbeitgeberin bzw. des Arbeitgebers
-oder des Versicherers zuzustellen. Dementsprechend ist bei Personen
-vorzugehen, die in eingetragener Partnerschaft leben.
+im ordentlichen Verfahren aufmerksam. Handelt es sich um eine ausserkantonale Arbeitgeberin bzw. einen ausserkantonalen Arbeitgeber
+oder Versicherer, ist zusätzlich eine Kopie dieser Meldung dem ausserkantonalen Steueramt der Arbeitgeberin bzw. des Arbeitgebers oder
+des Versicherers zuzustellen. Dementsprechend ist bei Personen vorzugehen, die in eingetragener Partnerschaft leben.
 
 107
 
@@ -863,15 +849,17 @@ Die Gemeindesteuerämter stellen quellensteuerpflichtigen Arbeitnehmenden, die g
 in eine andere Gemeinde, informieren sie die neue Wohnsitzgemeinde
 über diese Pflicht zum Versand der Steuererklärungsformulare.
 
+110
+
+Die Gemeindesteuerämter erteilen den quellensteuerpflichtigen
+Arbeitnehmenden sowie den Arbeitgebenden bzw. Versicherern die
+für die korrekte Quellenbesteuerung notwendigen Auskünfte.
+
 20
 
 Weisung zur Quellensteuer
 
 631.422
-
-Die Gemeindesteuerämter erteilen den quellensteuerpflichtigen 110
-Arbeitnehmenden sowie den Arbeitgebenden bzw. Versicherern die
-für die korrekte Quellenbesteuerung notwendigen Auskünfte.
 
 III. Pflichten des kantonalen Steueramtes
 Die Quellensteuern werden durch das kantonale Steueramt veran- 111
@@ -897,7 +885,7 @@ Folgejahres.
 Das kantonale Steueramt erstellt jährlich eine Abrechnung für 116
 Bund, Kanton und Gemeinden (§§ 36 ff. QVO I).
 
-1. 1. 14 - 83
+1. 1. 17 - 95
 
 21
 
@@ -908,12 +896,11 @@ Weisung zur Quellensteuer
 H. Schlussbestimmungen
 117
 
-Diese Weisung tritt am 1. Januar 2014 in Kraft und ersetzt die Weisung vom 30. September 2005 (ZStB IB Nr. 28/051). Sie ist in der
-Gesetzessammlung zu veröffentlichen.
+Diese Weisung tritt am 1. Januar 2017 in Kraft und ersetzt die Weisung vom 27. Juni 2013 (ZStB Nr. 28/052). Sie ist in der Gesetzessammlung zu veröffentlichen.
 
 1
 
-OS 68, 281.
+OS 71, 337.
 LS 631.1.
 3 LS 631.11.
 4 LS 631.41.
