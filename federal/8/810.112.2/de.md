@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Fortpflanzungsmedizinverordnung vom 4. Dezember 2000 (FMedV)"
 short: "FMedV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20130101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Fortpflanzungsmedizinverordnung
 810.112.2
 
 (FMedV)
-vom 4. Dezember 2000 (Stand am 1. Januar 2013)
+vom 4. Dezember 2000 (Stand am 1. Januar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 und 25 Absatz 3 des Fortpflanzungsmedizingesetzes
@@ -51,9 +51,8 @@ ausländischen Weiterbildungstitel. Zudem ist die kantonale Bewilligung zur selb
 mit Samenzellen eines Dritten beschränken, so genügt neben der kantonalen Bewilligung zur selbständigen Berufsausübung der eidgenössische Weiterbildungstitel für
 Gynäkologie und Geburtshilfe oder ein gleichwertiger anerkannter ausländischer
 Weiterbildungstitel.
-3 Bis zum Inkrafttreten des revidierten Bundesgesetzes vom 19. Dezember 18772
 
-betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen EidAS 2000 3068
+AS 2000 3068
 1
 SR 810.11
 
@@ -63,7 +62,9 @@ SR 810.11
 
 Medizin und Menschenwürde
 
-genossenschaft gelten die entsprechenden Weiterbildungstitel der FMH anstelle der
+3 Bis zum Inkrafttreten des revidierten Bundesgesetzes vom 19. Dezember 18772
+
+betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft gelten die entsprechenden Weiterbildungstitel der FMH anstelle der
 eidgenössischen Weiterbildungstitel nach den Absätzen 1 und 2.
 Art. 3
 
@@ -72,8 +73,7 @@ von Keimgut
 
 1 Wer Keimzellen oder imprägnierte Eizellen zur Konservierung entgegennimmt
 
-oder gespendete Samenzellen vermittelt, ohne selber Fortpflanzungsverfahren
-anzuwenden, benötigt einen eidgenössischen oder einen anerkannten ausländischen
+oder gespendete Samenzellen vermittelt, ohne selber Fortpflanzungsverfahren anzuwenden, benötigt einen eidgenössischen oder einen anerkannten ausländischen
 ärztlichen Weiterbildungstitel. Zudem ist die kantonale Bewilligung zur selbstständigen Berufsausübung erforderlich.
 2 Bis zum Inkrafttreten des revidierten Bundesgesetzes vom 19. Dezember 18773
 
@@ -111,20 +111,13 @@ wie gesundheitliche Risiken für die Empfängerin vermieden werden.
 
 a.
 
-welcher Unkostenbeitrag verlangt wird;
-
-b.
-
-wie eine korrekte Erfassung der Daten nach Artikel 24 des Gesetzes und
-Artikel 17 dieser Verordnung sichergestellt wird.
-
-3 Änderungen sind der Aufsichtsbehörde zu melden.
-
 2
 
 3
 
 2
+
+welcher Unkostenbeitrag verlangt wird;
 
 [BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88. AS
 2007 4031 Art. 61]. Siehe heute: das BG vom 23. Juni 2006 über die universitären Medizinalberufe (SR 811.11).
@@ -133,9 +126,15 @@ Artikel 17 dieser Verordnung sichergestellt wird.
 
 Fortpflanzungsmedizinverordnung
 
-Art. 6
+b.
 
 810.112.2
+
+wie eine korrekte Erfassung der Daten nach Artikel 24 des Gesetzes und Artikel 17 dieser Verordnung sichergestellt wird.
+
+3 Änderungen sind der Aufsichtsbehörde zu melden.
+
+Art. 6
 
 Beratung und Betreuung
 
@@ -171,11 +170,9 @@ Art. 9
 
 Bewilligung
 
-1 Die
+1 Die Bewilligung für die Anwendung von Fortpflanzungsverfahren kann auf be-
 
-Bewilligung für die Anwendung von Fortpflanzungsverfahren kann auf
-bestimmte Verfahren beschränkt werden.
-
+stimmte Verfahren beschränkt werden.
 2 Die Bewilligung kann befristet sowie mit Bedingungen und Auflagen verbunden
 
 werden.
@@ -190,19 +187,17 @@ Aufsicht
 
 1 Die Aufsichtsbehörde lässt innerhalb eines Jahres nach Erteilung der Bewilligung
 
-eine unangemeldete Inspektion durch eine sachverständige Person durchführen.
-Danach erfolgt eine unangemeldete Inspektion sooft als nötig, mindestens aber alle
-zwei Jahre.
-2 Die Aufsichtsbehörde kann eine unabhängige Expertin oder einen unabhängigen
-
-Experten beiziehen.
-
-3
+eine unangemeldete Inspektion durch eine sachverständige Person durchführen. Da3
 
 810.112.2
 
 Medizin und Menschenwürde
 
+nach erfolgt eine unangemeldete Inspektion sooft als nötig, mindestens aber alle
+zwei Jahre.
+2 Die Aufsichtsbehörde kann eine unabhängige Expertin oder einen unabhängigen
+
+Experten beiziehen.
 3 Den mit der Inspektion beauftragten Personen ist jederzeit Zugang zu den Räum-
 
 lichkeiten und Einrichtungen zu gewähren, die der Berufsausübung dienen.
@@ -227,8 +222,7 @@ die schwere oder trotz Ermahnung wiederholte Verletzung der Berufspflichten;
 
 b.
 
-schwere oder trotz Ermahnung wiederholte Widerhandlungen gegen das
-Gesetz oder diese Verordnung;
+schwere oder trotz Ermahnung wiederholte Widerhandlungen gegen das Gesetz oder diese Verordnung;
 
 c.
 
@@ -358,8 +352,7 @@ betreffend den Spender:
 1. Name und Vorname, Geburtsdatum und Geburtsort, Wohnort, Heimatort oder Staatsangehörigkeit, Beruf und Ausbildung,
 2. Datum der Samenspende,
 3. Ergebnisse der medizinischen Untersuchungen,
-4. Beschreibung der äusseren Erscheinung: Statur, Grösse, Haarfarbe,
-Augenfarbe, Hautfarbe, besondere Merkmale;
+4. Beschreibung der äusseren Erscheinung: Statur, Grösse, Haarfarbe, Augenfarbe, Hautfarbe, besondere Merkmale;
 
 b.
 
@@ -370,9 +363,7 @@ betreffend die Empfängerin der Samenspende und ihren Ehemann:
 c.
 
 betreffend das Kind, falls der behandelnden Ärztin oder dem behandelnden
-Arzt bekannt: Name und Vorname, Geburtsdatum und Geburtsort,
-Geschlecht, Wohnort; falls die Geburt nicht bekannt ist: das mutmassliche
-Geburtsdatum;
+Arzt bekannt: Name und Vorname, Geburtsdatum und Geburtsort, Geschlecht, Wohnort; falls die Geburt nicht bekannt ist: das mutmassliche Geburtsdatum;
 
 d.
 
@@ -422,11 +413,9 @@ Schuldbetreibungs- und Konkursverfahren eintragen.
 2 Die Ärztinnen und Ärzte benutzen das vom Amt auf seiner Internetseite, auf der
 
 Plattform für die sichere Zustellung oder per Post zur Verfügung gestellte elektronische Formular.
-3 Das Formular muss mit einer qualifizierten elektronischen Signatur versehen sein,
+3 Das Formular muss mit einer qualifizierten elektronischen Signatur nach Artikel 2
 
-die auf einem qualifizierten Zertifikat beruht, das durch eine anerkannte Anbieterin
-von Zertifizierungsdiensten nach dem Bundesgesetz vom 19. Dezember 200312 über
-die elektronische Signatur ausgestellt wurde.
+Buchstabe e des Bundesgesetzes vom 18. März 201612 über die elektronische Signatur versehen sein.13
 4 Eine qualifizierte elektronische Signatur ist nicht erforderlich, wenn die Identifizie-
 
 rung der Absenderin oder des Absenders und die Integrität der Übermittlung in
@@ -456,23 +445,26 @@ erwähnten Daten weitere Spenderdaten, namentlich Bilder des Spenders, aufbewahr
 10
 11
 12
+13
 
 Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6097).
 SR 272.1
 SR 943.03
+Fassung gemäss Anhang Ziff. II 8 der V vom 23. Nov. 2016 über die elektronische
+Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
 
 7
 
 810.112.2
-Art. 1813
+Art. 1814
 
 Medizin und Menschenwürde
 
 Nachführung der aufbewahrten Daten
 
 Auf Verlangen des behandelten Paares werden die im Spenderdatenregister enthaltenen Daten nachgeführt. Das Paar liefert dazu die Angaben.
-Art. 1914
+Art. 1915
 
 Datensicherheit
 
@@ -483,7 +475,7 @@ werden.
 2 Es sorgt insbesondere für den Schutz vor Feuer, Wasser, Einbruch sowie unbefug-
 
 ter Bearbeitung der Daten.
-Art. 19a15
+Art. 19a16
 
 Elektronische Datenträger
 
@@ -493,11 +485,11 @@ Form aufbewahrt. Nach der Digitalisierung wird die Papierform vernichtet.
 2 Das Amt kann diese Aufgaben einem externen Auftragnehmer übertragen, der sich
 
 in einer schriftlichen Vereinbarung verpflichtet, sämtliche Daten elektronisch zu
-erfassen, vertraulich zu behandeln und deren Sicherheit zu gewährleisten. Artikel 10a des Bundesgesetzes vom 19. Juni 199216 über den Datenschutz ist sinngemäss anwendbar.
+erfassen, vertraulich zu behandeln und deren Sicherheit zu gewährleisten. Artikel 10a des Bundesgesetzes vom 19. Juni 199217 über den Datenschutz ist sinngemäss anwendbar.
 3 Das Amt bestätigt auf Anfrage, dass die digitalisierten Dokumente dem Original in
 
 Papierform entsprechen.
-Art. 2017
+Art. 2018
 
 Archivierung und Vernichtung der Daten
 
@@ -515,11 +507,11 @@ Auskunftsgesuch
 1 Das Kind muss das Auskunftsgesuch nach Artikel 27 Absatz 1 oder 2 des Gesetzes
 
 unter Nennung der Personalien der Mutter dem Amt schriftlich einreichen.
-13
 14
 15
 16
 17
+18
 
 8
 
@@ -573,8 +565,7 @@ möglich erfolgt die Auskunftserteilung in Anwesenheit einer sozialpsychologisch
 geschulten Person.
 2 Ausnahmsweise kann die Auskunft in einer anderen Form erteilt werden, nament-
 
-lich wenn das Kind aus gesundheitlichen Gründen nicht persönlich beim Amt
-erscheinen kann.
+lich wenn das Kind aus gesundheitlichen Gründen nicht persönlich beim Amt erscheinen kann.
 Art. 24
 
 Abweisung des Gesuchs
@@ -582,7 +573,7 @@ Abweisung des Gesuchs
 1 Enthält das Spenderdatenregister keine das Kind betreffenden Daten oder sind die
 
 Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes nicht erfüllt, so teilt
-das Amt dies dem Kind unverzüglich mit.18
+das Amt dies dem Kind unverzüglich mit.19
 2 Das Amt macht das Kind auf sein Recht aufmerksam, eine beschwerdefähige Ver-
 
 fügung zu verlangen.
@@ -593,7 +584,7 @@ Datenschutz
 1 Bei jeder Kontaktnahme mit dem Samenspender oder mit dem Kind haben die
 
 beteiligten Personen und Amtsstellen strenge Vertraulichkeit zu wahren.
-18
+19
 
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6097).
@@ -611,14 +602,14 @@ Art. 26
 
 Gebühren
 
-Die Gebühren und Auslagen im Auskunftsverfahren richten sich nach der Verordnung vom 27. Oktober 199919 über die Gebühren im Zivilstandswesen.
+Die Gebühren und Auslagen im Auskunftsverfahren richten sich nach der Verordnung vom 27. Oktober 199920 über die Gebühren im Zivilstandswesen.
 
 3. Kapitel: Schlussbestimmungen
 Art. 27
 
 Änderung bisherigen Rechts
 
-...20
+…21
 Art. 28
 
 Übergangsbestimmung
@@ -636,8 +627,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-19
 20
+21
 
 10
 
@@ -647,9 +638,9 @@ Die Änderung kann unter AS 2000 3068 konsultiert werden.
 Fortpflanzungsmedizinverordnung
 
 810.112.2
-Anhang21
+Anhang22
 
-21
+22
 
 Aufgehoben durch Ziff. II der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 6097).
