@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.516"
 title: "Arrêté concernant les formatrices et formateurs d'adultes des établissements scolaires et institutions formatrices actifs dans la formation professionnelle"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58055/fr"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/58056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10985"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ dans la formation professionnelle
 
 Etat au
 er
-1 août 2013
+1 janvier 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle (LFP), du 22 février 20051);
@@ -87,16 +87,16 @@ RSN 152.513
 Qualifications et
 titre requis
 
-Art. 4 1Le FA doit pouvoir se prévaloir des qualifications professionnelles
+Art. 45) 1Le FA doit pouvoir se prévaloir des qualifications professionnelles
 définies dans le cahier des charges relatif à sa fonction.
 2
 
-Il doit également être détenteur d'un titre pédagogique reconnu par les
-instances compétentes en matière de formation d'adultes.
+Il doit également être détenteur d’un titre andragogique reconnu par les
+instances compétentes en matière de formation d’adultes.
 Charge globale
 
-Art. 5 1Les obligations des FA au bénéfice d'un poste à temps complet
-s'inscrivent dans le cadre d'une charge globale équivalant à 40 heures
+Art. 56) 1Les obligations des FA au bénéfice d’un poste à temps complet
+s’inscrivent dans le cadre d’une charge globale équivalant à 41 heures
 hebdomadaires.
 2
 
@@ -123,7 +123,7 @@ un congé compensatoire de 10 jours au maximum par année civile.
 
 Traitement
 
-Art. 9 1Le FA est mis au bénéfice des classes des traitements des membres
+Art. 97) 1Le FA est mis au bénéfice des classes des traitements des membres
 du personnel enseignant.
 2
 
@@ -131,7 +131,7 @@ Sur la base de sa spécification de fonction, le FA est colloqué sur une seule
 classe de traitement en fonction prioritairement de sa mission principale et
 ensuite de:
 a) ses titres professionnels;
-b) ses titres pédagogiques;
+b) ses titres andragogiques;
 c) son expérience professionnelle.
 3
 
@@ -156,13 +156,20 @@ Frais de
 remplacement
 
 Art. 11 Le FA fait d'office partie de la Caisse cantonale de remplacement du
-personnel des établissements d'enseignement public, du 2 octobre 19685).
-
+personnel des établissements d'enseignement public, du 2 octobre 19688).
 5)
+6)
+7)
 
 2
 
-RSN 410.423.1
+er
+
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+er
+Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1 janvier 2017
+er
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
 
 415.516
 Renvoi à d’autres
@@ -193,26 +200,28 @@ titres requis.
 Abrogation
 
 Art. 14 Le présent arrêté abroge l'arrêté concernant l'engagement des
-formateurs d'adultes dans les écoles professionnelles, du 1er décembre 19996).
+formateurs d'adultes dans les écoles professionnelles, du 1er décembre 19999).
 
 Exécution, entrée
 en vigueur et
 publication
 
-Art. 157) 1Le Département de l'éducation et de la famille est chargé de
+Art. 1510) 1Le Département de l'éducation et de la famille est chargé de
 l'application du présent arrêté qui entre en vigueur le 1er janvier 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
-7)
+8)
 
+RSN 410.423.1
 FO 1999 N° 95
+10)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+9)
 
 3
