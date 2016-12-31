@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/833/versions/1572/show_as_json"
+version: "2017-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/833/versions/1902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3496"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ergänzungsleistungsgesetz zur AHV und IV
 
-Vom 15.02.1973 (Stand 01.01.2016)
+Vom 15.02.1973 (Stand 01.01.2017)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -27,12 +27,12 @@ beschliesst:[^2]
 
 <sup>1</sup> Dieses Gesetz regelt die Ausrichtung von Leistungen nach der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 
-###### § 1a \* Heime
+###### § 1a \* Heime (Art 25a Absatz 1 ELV[^3]) \*
 
-<sup>1</sup> Als im bundesrechtlichen Sinne kantonal anerkannte Heime gelten:
+<sup>1</sup> Als im bundesrechtlichen Sinne kantonal bewilligte und anerkannte Heime gelten: \*
 
-- a. die gemäss der kantonalen Sozialhilfegesetzgebung generell anerkannten sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten Heime;
-- b. die übrigen Heime gemäss der kantonalen Sozialhilfegesetzgebung bis zum 31. Dezember 2010, sofern eine Tarifvereinbarung mit dem Kanton besteht;
+- a. \* die gemäss der kantonalen Sozialhilfegesetzgebung bewilligten bzw. generell anerkannten sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten Heime;
+- b. \* die gemäss dem Gesetz vom 29. September 2016[^4] über die Behindertenhilfe (BHG) anerkannten Heime;
 - c. die auf den kantonalen Pflegeheimlisten aufgeführten Heime;
 - d. die aufgrund interkantonaler Vereinbarungen anerkannten Heime.
 
@@ -48,13 +48,15 @@ beschliesst:[^2]
 
 ###### § 2b \* Anrechenbare Kosten in Heimen für Kinder, Jugendliche und Erwachsene
 
-<sup>1</sup> Bei Personen, die in einem Heim leben, gelten die Taxen als anrechenbare Heimkosten.
+<sup>1</sup> Bei Personen, die in einem Heim leben, gelten grundsätzlich die Taxen als anrechenbare Heimkosten. \*
+
+<sup>2</sup> In der Behindertenhilfe entsprechen die Taxen den Kosten für die nicht personalen Leistungen gemäss § 19 des Gesetzes vom 29. September 2016[^5] über die Behindertenhilfe (BHG). \*
 
 ###### § 2c \* Krankheits- und Behinderungskosten
 
 <sup>1</sup> Der Regierungsrat legt fest:
 
-- a. die Vergütungen für die einzelnen Krankheits- und Behinderungskosten,
+- a. die Vergütungen für die einzelnen Krankheits- und Behinderungskosten;
 - b. die Höchstbeträge für die zusätzlich zur jährlichen Ergänzungsleistung vergüteten Krankheits- und Behinderungskosten.
 
 <sup>2</sup> Er orientiert sich bei der Festlegung der Vergütungen gemäss Absatz 1 Buchstabe a an einer wirtschaftlichen und zweckmässigen Leistungserbringung.
@@ -120,11 +122,11 @@ beschliesst:[^2]
 
 ###### § 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden das Gesetz vom 7. März 1966[^3] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und der Landratsbeschluss vom 2. November 1972[^4] betreffend die Erhöhung der Einkommensgrenzen und der Einkommensabzüge für die Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden das Gesetz vom 7. März 1966[^6] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und der Landratsbeschluss vom 2. November 1972[^7] betreffend die Erhöhung der Einkommensgrenzen und der Einkommensabzüge für die Ausrichtung von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung aufgehoben.
 
-###### § 16 Inkrafttreten, Verordnung
+###### § 16 In-Kraft-Treten, Verordnung
 
-<sup>1</sup> Der Landrat bestimmt das Inkrafttreten dieses Gesetzes.[^5]
+<sup>1</sup> Der Landrat bestimmt das In-Kraft-Treten dieses Gesetzes.[^8]
 
 <sup>2</sup> Der Regierungsrat erlässt die Verordnung zu diesem Gesetz. \*
 
@@ -132,7 +134,7 @@ GS 25.130
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1847)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3350)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -158,6 +160,13 @@ GS 25.130
 | 09.12.2010 | 01.01.2011 | § 2a Abs. 2 | geändert | GS 37.483 |
 | 28.01.2016 | 01.01.2016 | § 13 | totalrevidiert | GS 2016.003 |
 | 28.01.2016 | 01.01.2016 | Anhang 1 | Name und Inhalt geändert | GS 2016.003 |
+| 29.09.2016 | 01.01.2017 | § 1a | Titel geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 1a Abs. 1 | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 1a Abs. 1, Bst. a. | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 1a Abs. 1, Bst. b. | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 2b Abs. 1 | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 2b Abs. 2 | eingefügt | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | Anhang 1 | Inhalt geändert | GS 2016.071 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -167,10 +176,16 @@ GS 25.130
 | Ingress | 21.06.2007 | 01.01.2008 | geändert | GS 36.268 |
 | § 1 | 21.06.2007 | 01.01.2008 | totalrevidiert | GS 36.268 |
 | § 1a | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.268 |
+| § 1a | 29.09.2016 | 01.01.2017 | Titel geändert | GS 2016.071 |
+| § 1a Abs. 1 | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
+| § 1a Abs. 1, Bst. a. | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
+| § 1a Abs. 1, Bst. b. | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
 | § 2 | 21.06.2007 | 01.01.2008 | totalrevidiert | GS 36.268 |
 | § 2a | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.268 |
 | § 2a Abs. 2 | 09.12.2010 | 01.01.2011 | geändert | GS 37.483 |
 | § 2b | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.268 |
+| § 2b Abs. 1 | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
+| § 2b Abs. 2 | 29.09.2016 | 01.01.2017 | eingefügt | GS 2016.071 |
 | § 2c | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.268 |
 | § 3 | 21.06.2007 | 01.01.2008 | aufgehoben | GS 36.268 |
 | § 4 | 11.02.1999 | 01.01.1999 | aufgehoben | GS 34.305 |
@@ -183,9 +198,13 @@ GS 25.130
 | § 14 | 25.06.2009 | 01.01.2010 | aufgehoben | GS 36.1180 |
 | § 16 Abs. 2 | 11.02.1999 | 01.01.1999 | geändert | GS 34.305 |
 | Anhang 1 | 28.01.2016 | 01.01.2016 | Name und Inhalt geändert | GS 2016.003 |
+| Anhang 1 | 29.09.2016 | 01.01.2017 | Inhalt geändert | GS 2016.071 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 20. Mai 1973 angenommen.
-[^3]: GS 23.286
-[^4]: GS 24.835
-[^5]: Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
+[^3]: SR 831.301
+[^4]: GS 2016.071, SGS 853
+[^5]: GS 2016.071, SGS 853
+[^6]: GS 23.286
+[^7]: GS 24.835
+[^8]: Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
