@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/101163/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/101168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Verordnung
 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft (LKV)
-vom 05.11.1997 (Stand 01.01.2014)
+vom 05.11.1997 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 41, 44, und 51 des Kantonalen Landwirtschaftsgesetzes
-vom 16. Juni 1997 (KLwG1)),
-auf Antrag der Volkswirtschaftsdirektion,
+gestützt auf Artikel 41, 44, 45 und 51 des Kantonalen Landwirtschaftsgesetzes
+vom 16. Juni 1997 (KLwG) 1),
+auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 
 1 Gegenstand
@@ -138,24 +138,24 @@ Art. 11 *
 Art. 12 *
 Grundsatz
 1
-Der Kanton kann Bewirtschafterinnen und Bewirtschafter von ökologischen
-Ausgleichsflächen und -objekten, die in einem genehmigten Vernetzungsprojekt als beitragsberechtigtes Element dargestellt oder beschrieben sind, mit
-Beiträgen unterstützen, soweit diese eine Voraussetzung zur Auslösung von
-Bundesbeiträgen gemäss Artikel 55 der eidgenössischen Verordnung vom 23.
-Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)1).
+Der Kanton kann Bewirtschafterinnen und Bewirtschafter von Biodiversitätsförderflächen und -objekten, die in einem genehmigten Vernetzungsprojekt als
+beitragsberechtigtes Element dargestellt oder beschrieben sind, mit Beiträgen
+unterstützen, soweit diese eine Voraussetzung zur Auslösung von Bundesbeiträgen gemäss Artikel 61 der eidgenössischen Verordnung vom 23. Oktober
+2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)1) sind. *
 2
 
-Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf Direktzahlungen nach der DZV haben.
+Die Beiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf Biodiversitätsbeiträge nach der DZV haben. *
 Art. 13 *
 Beitragsberechtigte Flächen und Objekte
 1
-Beitragsberechtigt sind Biodiversitätsförderflächen im Sinne von Artikel 61 Absatz 1 der DZV2), sofern sie *
+Beitragsberechtigt sind Biodiversitätsförderflächen und -objekte im Sinne von
+Artikel 62 Absatz 1 DZV2), sofern sie *
 a
 b
 c*
 d*
 e
-f
+f*
 
 der landwirtschaftlichen Nutzfläche angehören,
 nach den Vorgaben eines genehmigten Vernetzungsprojektes angelegt
@@ -163,15 +163,21 @@ und bewirtschaftet werden,
 …
 …
 nicht in der Bauzone liegen,
-bei der Agrardatenerhebung des laufenden Jahres als ökologische Ausgleichsflächen und -objekte angemeldet worden sind.
+bei der Agrardatenerhebung des laufenden Jahres als Biodiversitätsförderflächen oder -objekte angemeldet worden sind.
 
 Art. 14 *
 
 Vernetzungsprojekt
 1. Begriff und Inhalt
 1
-Ein Vernetzungsprojekt ist ein Vorhaben, das in einem abgegrenzten Gebiet
-die zielorientierte räumliche Verbindung und Bewirtschaftung von Biodiversitätsförderflächen gemäss der DZV festlegt. Es umfasst in der Regel mindestens das Gebiet einer Gemeinde, wobei gemeindeübergreifende Lösungen anzustreben sind. *
+Ein Vernetzungsprojekt ist ein Vorhaben, das in einem bestimmten Projektperimeter die zielorientierte räumliche Verbindung und Bewirtschaftung von Biodiversitätsförderflächen und -objekten gemäss der DZV festlegt. *
+2
+
+…*
+
+3
+
+…*
 
 1)
 2)
@@ -180,95 +186,107 @@ SR 910.13
 SR 910.13
 
 910.112
-
-4
-
-2
-
-Im Vernetzungsprojekt sind nach den Mindestanforderungen von Anhang 4
-Buchstabe B DZV der Ausgangszustand und der Sollzustand darzustellen sowie die Ziele und die Umsetzung zu beschreiben. *
-3
-
-…*
-
 4
 
 …*
 
 Art. 15 *
-2. Bewirtschaftungsregeln und Lage
 1
-Im Vernetzungsprojekt sind die besonderen Bewirtschaftungsregeln aufzuführen, die zur Förderung der im Vernetzungsprojekt bezeichneten Tier- und Pflanzenarten notwendig sind.
+…*
 2
 
-Soweit dies den Zielsetzungen nach Artikel 14 oder anderen übergeordneten
-Zielen nicht widerspricht, sind die Flächen und Objekte vorzugsweise entlang
-von Gewässern, Waldrändern oder zur Erweiterung von bestehenden ökologischen Ausgleichs- und Naturschutzflächen anzulegen.
+4
+
+2. Weisungen *
+
+…*
+
 3
 
-Das LANAT kann im Einvernehmen mit dem Amt für Gemeinden und Raumordnung (AGR) verwaltungsinterne Weisungen zum Vollzug der Mindestanforderungen an die Vernetzung erlassen. *
+Das LANAT kann verwaltungsinterne Weisungen zum Vollzug der Mindestanforderungen an die Vernetzung erlassen. *
 Art. 15a * 3. Trägerschaft
 1
-Eine Trägerschaft erarbeitet das Vernetzungsprojekt unter Einbezug der
-Gemeindebehörden, der betroffenen Bewirtschafterinnen und Bewirtschafter
-und der Öffentlichkeit.
+Das LANAT ist Träger der Vernetzungsprojekte. Es erarbeitet die Vernetzungsprojekte partnerschaftlich und unter Einbezug der Regionalen Koordinationsstellen (RKS). *
 2
 
-Das Vernetzungsprojekt ist inhaltlich auf vorhandene kantonale, regionale sowie kommunale Pläne und Konzepte abzustimmen.
+Die Vernetzungsprojekte sind inhaltlich auf vorhandene nationale und kantonale Pläne und Konzepte abzustimmen. *
 3
 
-Das LANAT kann formale Vorgaben machen zur Art der Datenerfassung, sofern dies für den effizienten Vollzug notwendig ist. *
-Art. 16 *
-4. Genehmigung und Umsetzung
+Das LANAT kann formale Vorgaben machen zur inhaltlichen Abstimmung der
+Vernetzungsprojekte auf vorhandene regionale und kommunale Pläne und
+Konzepte sowie zur Art der Datenerfassung, sofern dies für den effizienten
+Vollzug notwendig ist. *
+4
+
+Die Vernetzungsprojekte sind mittels Geodaten elektronisch zu dokumentieren. Das LANAT gibt das entsprechende Geodatenmodell vor und sorgt für die
+Erfassung und Nachführung der Geodaten in der vorgegebenen Qualität. *
+Art. 15b * 3a. Aufgaben der Regionalen Koordinationsstelle (RKS)
 1
-Die Trägerschaft reicht das Vernetzungsprojekt dem AGR sowohl in Papierform als auch elektronisch gemäss den Vorgaben des LANAT bis spätestens
-Ende Dezember vor dem Kalenderjahr, für welches erstmals Vernetzungsbeiträge beantragt werden sollen, zur Genehmigung ein. *
+Die RKS konsolidiert den Projektbericht nach Artikel 17 Absatz 1 sowie den
+Zwischen- und Schlussbericht gemäss den Vorgaben des LANAT.
 2
 
-Das AGR genehmigt das Vernetzungsprojekt, sofern alle Voraussetzungen erfüllt sind. Es konsultiert vorgängig das LANAT. *
+Sie überprüft nach Artikel 20 Absatz 4 jährlich die für Vernetzungsbeiträge
+neu angemeldeten Biodiversitätsförderflächen und –objekte gemäss den Vorgaben des LANAT.
+3
+
+Sie bestimmt die Beratungspersonen nach Artikel 17a gemäss den Vorgaben
+des LANAT.
+4
+
+Sie kann für die Erfüllung der ihr übertragenen Aufgaben jederzeit geeignete
+Fachpersonen beiziehen.
+5
+
+Die Leistungsvereinbarung zwischen der RKS und dem LANAT bezeichnet
+allfällig weitere Aufgaben der RKS.
 
 5
 
 910.112
 
+Art. 15c * 3b. Organisation der RKS
+1
+Für jeden Projektperimeter besteht eine RKS. Diese besteht aus mindestens
+sechs Personen und wird unter Berücksichtigung der unterschiedlichen Interessen ausgewogen zusammengesetzt. Eine angemessene bäuerliche Vertretung,
+der Beizug von Natur- und Landschaftsschutzfachpersonen sowie weiterer
+Betroffener sind zu gewährleisten.
+2
+
+Die RKS bezeichnet in Absprache mit dem LANAT eine für die Geschäftsführung zuständige Stelle. Diese Geschäftsstelle kann durch den regionalen Landwirtschaftsverein, die Regionalkonferenz, die Planungsregion oder durch den
+regionalen Naturpark geführt werden.
 3
 
-Die Trägerschaft begleitet die Umsetzung des Vernetzungsprojekts (Art. 17
-und 20); die Übertragung der Rechte und Pflichten auf eine andere Trägerschaft ist jederzeit ohne Bewilligung möglich.
+Das LANAT hat einen ständigen Sitz in der RKS. Dieser kann an eine geeignete Fachperson delegiert werden.
+4
+
+Das LANAT kann eine Begleitgruppe der RKS einberufen; auf Antrag von mindestens einem Drittel der RKS ist die Einberufung zwingend. Die Begleitgruppe
+besteht aus zwei Vertreterinnen und Vertretern pro RKS. Sie berät das LANAT
+beim Vollzug der Vernetzungsprojekte nach der DZV.
+Art. 15d * 3c. Finanzierung der RKS
+1
+Die Leistungsvereinbarung zwischen der RKS und dem LANAT bezeichnet
+deren jährliche Entschädigung durch das LANAT. Die Entschädigung setzt sich
+aus einem Grundbeitrag und einem variablen Beitrag zusammen. Der variable
+Beitrag richtet sich nach der Anzahl Landwirtschaftsbetriebe, die am Vernetzungs- oder Landschaftsqualitätsprojekt nach der DZV teilnehmen.
+Art. 16 *
+4. Weitergeltung von Richtplänen *
+1
+Bestehende Richtpläne, die ausschliesslich Vernetzungsprojekte nach der
+DZV zum Gegenstand haben, werden am 1. Januar 2017 ausser Kraft gesetzt. *
+2
+
+…*
+
+3
+
+…*
+
 Art. 17 *
 5. Projektdauer und Überprüfung
 1
-Das Vernetzungsprojekt ist auf acht Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft die Abteilung Naturförderung (ANF) oder eine von dieser gemäss Artikel 17a Absatz 1 beigezogene Fachorganisation oder Beratungsperson gestützt auf einen entsprechenden Bericht der Trägerschaft den Stand der
-Umsetzung und nimmt zusammen mit der Trägerschaft und dem AGR eine
-Standortbestimmung vor. *
-2
-
-Zeigt sich aufgrund der Standortbestimmung nach Absatz 1, dass die gestützt
-auf Anhang 4 Buchstabe B Ziffer 2 DZV definierten Umsetzungsziele nicht zu
-80 Prozent erreichbar sind, ändert die Trägerschaft unter Vorbehalt der Genehmigung durch das AGR das Vernetzungsprojekt auf Ende des achten Kalenderjahres ab oder hebt es auf. In begründeten Fällen kann gestützt auf Anhang 4
-Buchstabe B Ziffer 5 DZV davon abgewichen werden. Wenn keine Trägerschaft
-mehr vorhanden ist, kann auch das AGR die Aufhebung beschliessen. *
-3
-
-Wird das Vernetzungsprojekt nicht aufgehoben, besteht es während weiteren
-acht Kalenderjahren in seiner ursprünglichen oder abgeänderten Form weiter.
-Die Absätze 1 und 2 gelten sinngemäss. *
-4
-
-Geringfügige Änderungen des Vernetzungsprojekts kann das AGR jederzeit
-genehmigen; Artikel 19 Absatz 4 bleibt vorbehalten.
-5
-
-Die ANF, eine von dieser beigezogene Fachorganisation oder Beratungsperson oder das AGR kann der Trägerschaft empfehlen, geringfügige Änderungen
-des Vernetzungsprojekts während der achtjährigen Projektdauer gemäss den
-Absätzen 1 und 3 vorzunehmen, wenn dadurch die Umsetzung besser
-gewährleistet ist. *
-Art. 17a * Beizug von Fachorganisationen und Beratungspersonen
-1
-Die ANF kann für die Bestätigung der Qualität, für die Überprüfung der definierten Umsetzungsziele vor Ablauf der achtjährigen Projektdauer und für die
-einzelbetriebliche Vernetzungsberatung geeignete Fachorganisationen oder
-Beratungspersonen beiziehen, die über ein umfassendes Kompetenzprofil
-betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitischen Rahmenbedingungen verfügen. *
+Das Projekt ist auf acht Kalenderjahre anzulegen; vor Ablauf dieser Frist überprüft das LANAT gestützt auf einen entsprechenden Bericht der RKS den
+Stand der Umsetzung und nimmt zusammen mit dem Bundesamt für Landwirtschaft (BLW) eine Standortbestimmung vor. *
 
 910.112
 
@@ -276,7 +294,42 @@ betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitis
 
 2
 
-Sie beaufsichtigt die nach Absatz 1 Beigezogenen; sie empfiehlt allfällige Weiterbildungsmassnahmen und bietet zusammen mit der landwirtschaftlichen Beratung einschlägige Weiterbildungskurse und Fachexkursionen an. *
+Zeigt sich aufgrund der Standortbestimmung nach Absatz 1, dass die gestützt
+auf Anhang 4 Buchstabe B Ziffer 2 DZV definierten Umsetzungsziele nicht zu
+80 Prozent erreichbar sind, ändert das LANAT das Vernetzungsprojekt auf
+Ende des achten Kalenderjahres ab oder hebt es auf. In begründeten Fällen
+kann gestützt auf Anhang 4 Buchstabe B Ziffer 5 DZV davon abgewichen werden. *
+3
+
+Wird das Vernetzungsprojekt nicht aufgehoben, besteht es während weiteren
+acht Kalenderjahren in seiner ursprünglichen oder abgeänderten Form weiter.
+Die Absätze 1 und 2 gelten sinngemäss. *
+4
+
+Jeweils vier Jahre nach dem Umsetzungsbeginn muss die RKS gestützt auf
+Anhang 4 Buchstabe B Ziffer 4.3 DZV einen Zwischenbericht zu Handen des
+LANAT erstellen. *
+5
+
+…*
+
+Art. 17a * Beizug von Beratungspersonen *
+1
+Das
+LANAT
+kann
+für
+die
+Vernetzungsberatung
+gemäss Anhang 4 Buchstabe B Ziffer 4.2 DZV geeignete Beratungspersonen beiziehen, die über ein umfassendes Kompetenzprofil betreffend die Ziel- und
+Leitarten und deren Bedürfnisse sowie die agrarpolitischen Rahmenbedingungen verfügen. *
+2
+
+Die Auswahl der Beratungspersonen erfolgt unter Einbezug der RKS. *
+
+3
+
+Das LANAT beaufsichtigt die Beratungspersonen; es empfiehlt allfällige Weiterbildungsmassnahmen und bietet zusammen mit der landwirtschaftlichen Beratung einschlägige Weiterbildungskurse und Fachexkursionen an. *
 Art. 18 *
 Beitragshöhe
 1
@@ -285,64 +338,56 @@ Ziffer 3.2.1 DZV ausrichten; darin enthalten ist die Finanzhilfe des Bundes nach
 Artikel 61 Absatz 4 DZV.
 2
 
-Die Beiträge werden aufgrund der Verhältnisse am 1. Mai festgesetzt.
+…*
 
 Art. 19 *
 Verpflichtungsdauer und Bewirtschaftung
 1
 Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die Flächen oder
-Objekte während mindestens acht Jahren nach den Vorgaben des Vernetzungsprojekts und den Bedingungen der DZV für Biodiversitätsförderflächen zu
-bewirtschaften; Absatz 4 bleibt vorbehalten. *
+Objekte mindestens bis zum Ablauf der Umsetzungsperiode des Vernetzungsprojekts nach dessen Vorgaben und den Bedingungen der DZV für Biodiversitätsförderflächen und -objekte zu bewirtschaften; Absatz 4 bleibt vorbehalten. *
+
+7
+
+910.112
+
 2
 
-Nach Ablauf von acht Jahren können die Bewirtschafterinnen und Bewirtschafter jedes Jahr neu entscheiden, ob die Fläche oder das Objekt noch als
-Vernetzungselement bewirtschaftet werden soll. *
+Nach Ablauf der Umsetzungsperiode des Vernetzungsprojekts können die Bewirtschafterinnen und Bewirtschafter neu entscheiden, ob die Fläche oder das
+Objekt für die nächste Umsetzungsperiode als Vernetzungselement weitergeführt werden soll. *
 3
 
-Wollen Bewirtschafterinnen und Bewirtschafter Flächen oder Objekte nicht
-mehr als Vernetzungselemente bewirtschaften, teilen sie dies der Trägerschaft
-mit, damit die Mutation in der Agrardatenbank LANAT erfasst werden kann. *
+…*
+
 4
 
-Die Bewirtschafterinnen und Bewirtschafter sind auf jeden Fall berechtigt, ihre
-Flächen und Objekte während der Projektdauer gemäss Artikel 17 Absätze 1
-und 3 nach den zu Beginn dieser Dauer festgelegten Vorgaben zu bewirtschaften. Wird das Vernetzungsprojekt in Anwendung von Artikel 17 Absatz 2 abgeändert, so können die Bewirtschafterinnen und Bewirtschafter die Änderungen
-übernehmen oder auf die Vernetzungsbeiträge verzichten.
+Wirkt sich eine Reduktion der Beitragsansätze oder eine wesentliche Änderung der durch das LANAT oder das BLW festgelegten Voraussetzungen und
+Bedingungen zum Nachteil der Bewirtschafterin oder des Bewirtschafters aus,
+so kann diese oder dieser die Änderungen übernehmen oder die betroffenen
+Flächen und Objekte abmelden und auf die Vernetzungsbeiträge verzichten. *
 Art. 20 *
 Gesuch
 1
-Die Bewirtschafterinnen und Bewirtschafter haben der Trägerschaft bis zum
-1. Mai des Jahres, für welches der Vernetzungsbeitrag erstmals beantragt wird,
-ein Beitragsgesuch einzureichen. *
+Die Bewirtschafterinnen und Bewirtschafter haben dem LANAT zum Zeitpunkt
+der Stichtagserhebung des Jahres, für das der Vernetzungsbeitrag erstmals
+beantragt wird, im kantonalen Agrarinformationssystem ein elektronisches Beitragsgesuch einzureichen. *
 2
 
-Die Trägerschaft gibt den Bewirtschafterinnen und Bewirtschaftern rechtzeitig
-bekannt, unter welchen Voraussetzungen sie Vernetzungsbeiträge beziehen
-können, und stellt ihnen die Anmeldeformulare zur Verfügung.
+…*
 
-7
 3
 
-910.112
-Das Beitragsgesuch hat zu enthalten
+…*
 
-a
-
-eine von den Bewirtschafterinnen und Bewirtschaftern unterzeichnete Anmeldung,
-b
-einen Beschrieb der Flächen und Objekte, für welche der Vernetzungsbeitrag beantragt wird,
-c
-einen Beschrieb, wie die Flächen und Objekte bewirtschaftet werden sollen.
-d* …
 4
-Die Trägerschaft überprüft die Anmeldungen, erfasst die angemeldeten Flächen und Objekte gemäss Absatz 3 Buchstabe b in der Agrardatenbank LANAT
-und bestätigt dem LANAT damit, welche Flächen und Objekte Bestandteil des
-Vernetzungsprojekts sind. *
+
+Die RKS überprüft jährlich die für den Vernetzungsbeitrag neu angemeldeten
+Biodiversitätsförderflächen und -objekte und bestätigt dem LANAT, welche Flächen und Objekte Bestandteil des Vernetzungsprojekts sind. Die Überprüfung
+erfolgt durch eine Fachperson, die über ein umfassendes Kompetenzprofil
+betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitischen Rahmenbedingungen verfügt. *
 5
 
-Die ANF genehmigt die eingereichten Gesuche unter Berücksichtigung der
-Eingangsprüfung für neu angemeldete Flächen nach Artikel 20l Absatz 5. Gegenstand der Genehmigung sind insbesondere auch die schriftlich vereinbarten
-Abweichungen von den Nutzungsvorschriften nach Artikel 62 Absatz 5 DZV. *
+Das LANAT genehmigt die eingereichten Gesuche. Gegenstand der Genehmigung sind insbesondere auch die schriftlich vereinbarten Abweichungen von
+den Nutzungsvorschriften nach Artikel 62 Absatz 5 DZV1). *
 
 4.2 Landschaftsqualitätsbeiträge *
 Art. 20a *
@@ -350,6 +395,15 @@ Art. 20a *
 Der Kanton kann im Rahmen von Projekten zur Erhaltung, Förderung und
 Weiterentwicklung vielfältiger Kulturlandschaften Landschaftsqualitätsbeiträge
 ausrichten.
+
+1)
+
+SR 910.13
+
+910.112
+
+8
+
 2
 
 Die Landschaftsqualitätsbeiträge werden nur an Bewirtschafterinnen und Bewirtschafter ausgerichtet, die Anspruch auf Direktzahlungen nach der DZV haben; Voraussetzungen und Rahmenbedingungen der Beitragsausrichtung richten sich im Übrigen nach den Artikeln 63 und 64 DZV.
@@ -376,10 +430,6 @@ Art. 20f *
 
 …
 
-910.112
-
-8
-
 Art. 20g *
 
 …
@@ -400,23 +450,31 @@ Art. 20k *
 Art. 20l * Kontrollen in den Betrieben
 1
 Das LANAT ist verantwortlich für die Durchführung der öffentlich-rechtlichen
-Kontrollen gemäss Artikel 104 DZV. *
+Kontrollen gemäss Artikel 104 DZV1). *
 2
 
-Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die im
-Bereich der biologischen Qualität nach EN 45004 bzw. ISO/IEC 17020 akkreditiert sind.
+Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die
+gemäss EN 45004 bzw. ISO/IEC 17020 akkreditiert sind. *
 3
 
 Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1 sowie deren Häufigkeit nach der eidgenössischen Verordnung vom 23. Oktober
 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben
-(VKKL1)) richten. *
+(VKKL2)) richten. *
 4
 
-Erhält die Trägerschaft Kenntnis von der Nichteinhaltung kantonaler Bewirtschaftungsvorgaben, so meldet sie dies der ANF. *
+Erhält die RKS Kenntnis von der Nichteinhaltung kantonaler Bewirtschaftungsvorgaben, so meldet sie dies dem LANAT. *
 5
+1)
+2)
 
-Für neu im Rahmen von Vernetzungsprojekten angemeldete Biodiversitätsförderflächen wird von einer Fachorganisation nach Artikel 17a Absatz 1 zuerst
-eine Eingangsprüfung nach Artikel 104 Absatz 1 DZV durchgeführt. *
+…*
+SR 910.13
+SR 910.15
+
+9
+
+910.112
+
 Art. 20m * Auszahlung
 1
 Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus. *
@@ -427,19 +485,11 @@ die Vernetzungsbeiträge auf bereits im Vorjahr geförderte Flächen und Objekte
 beschränkt. *
 3
 
-Muss bei Ausrichtung der Vernetzungsbeiträge unter den neu angemeldeten
-Flächen und Objekten ausgewählt werden, so sind die Vorranggebiete nach
-dem kantonalen Landschaftsentwicklungskonzept oder nach den von den Planungsregionen erarbeiteten vergleichbaren Konzepten zu bevorzugen.
+…*
+
 4
 
-1)
-
 …*
-SR 910.15
-
-9
-
-910.112
 
 Art. 20n * Kürzung, Verweigerung, Rückforderung
 1
@@ -460,8 +510,7 @@ laufenden Projekts auf Vernetzungsbeiträge (Art. 19 Abs. 4) oder auf Landschaft
 zurückgefordert. *
 5
 
-Sofern die Trägerschaft die Einhaltung klarer Vorgaben des Vernetzungsprojekts fälschlicherweise bestätigt hat (Art. 20 Abs. 4), kann das LANAT die zuviel
-ausgezahlten Beiträge von ihr zurückfordern. *
+…*
 
 5 Landwirtschaftlicher Pflanzenschutz
 Art. 21
@@ -475,26 +524,26 @@ im Bereich der Pflanzenschutzmittel die eidgenössische Chemikalien-, Landwirtsc
 
 Den Gemeinden obliegen gegen Abgeltung nach Artikel 26b folgende Massnahmen zur Bekämpfung des Feuerbrands: *
 a
-b
-c
-d
-e
-f
 
 Information der Bevölkerung über Meldepflicht, Ansprechpersonen, Befallssituation, Massnahmen und Vorgehen zur Bekämpfung,
-Annahme und Bearbeitung von Verdachtsmeldungen,
-Entfernung und Vernichtung befallener Pflanzen oder Pflanzenteile,
-Bezeichnung von Schutzobjekten und Abschluss von Bewirtschaftungsverträgen,
-Gebietsüberwachung,
-Berichterstattung und Abrechnung über die Abgeltungen nach Artikel 26b
-an die Fachstelle für Pflanzenschutz.
 
 910.112
 
 10
 
-3
+b
+c
+d
 
+Annahme und Bearbeitung von Verdachtsmeldungen,
+Entfernung und Vernichtung befallener Pflanzen oder Pflanzenteile,
+Bezeichnung von Schutzobjekten und Abschluss von Bewirtschaftungsverträgen,
+e
+Gebietsüberwachung,
+f
+Berichterstattung und Abrechnung über die Abgeltungen nach Artikel 26b
+an die Fachstelle für Pflanzenschutz.
+3
 Das LANAT kann für einzelne Aufgaben weitere Personen und Organisationen heranziehen und diese abgelten. *
 4
 
@@ -527,22 +576,23 @@ Art. 22b * 2. Obligatorische Bekämpfungsmassnahmen
 1
 Die Fachstelle für Pflanzenschutz kann die Bekämpfung von bestimmten
 Schadorganismen auf Parzellen, von denen eine Bedrohung im Sinne von Artikel 22a ausgeht, obligatorisch erklären. *
+
+11
+
+910.112
+
 2
 
 Die Bewirtschafterinnen und Bewirtschafter von Parzellen, die vom Obligatorium nach Absatz 1 erfasst sind, müssen die entsprechenden Schadorganismen
 entfernen und vernichten; falls die Parzelle nicht bewirtschaftet wird, sind diese
 Massnahmen von den Eigentümerinnen und Eigentümern zu treffen. *
 3
-4
 
 Die Fachstelle für Pflanzenschutz setzt dafür eine angemessene Frist.
 
+4
+
 Gelten für die betroffenen Parzellen Bewirtschaftungsregeln nach der Landwirtschaftsgesetzgebung, so sind diese einzuhalten.
-
-11
-
-910.112
-
 Art. 23 *
 3. Bekämpfung des Feuerbrands
 1
@@ -576,10 +626,20 @@ b
 c
 d
 
+1)
+
 die Ausscheidung von Schutzobjekten,
 die Gebietsüberwachung,
 die Berichterstattung,
 das Gesuchs- und Abrechnungswesen.
+
+Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD)
+vom 15. April 2002 über die verbotenen Pflanzen (SR 916.205.1) Anbau- und Anpflanzverbote
+enthält, gilt das Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.
+
+910.112
+
+12
 
 Art. 24
 
@@ -595,21 +655,9 @@ und die Ersatzpflanzungen *
 An die Kosten der Prävention und Bekämpfung von Schadorganismen kann
 der Kanton Beiträge leisten, wenn *
 a
-
-1)
-
-die Massnahme besonders hohe Aufwendungen verursacht;
-
-Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD)
-vom 15. April 2002 über die verbotenen Pflanzen (SR 916.205.1) Anbau- und Anpflanzverbote
-enthält, gilt das Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.
-
-910.112
-
-12
-
 b
 
+die Massnahme besonders hohe Aufwendungen verursacht;
 besonders kostspielige gemeinschaftliche Unternehmen zur Ausführung
 gelangen oder
 c
@@ -647,6 +695,11 @@ genehmigten Kredits aus.
 Reicht der genehmigte Kredit nicht aus, sind die mit Bundesbeiträgen geförderten Flächen und Gegenstände zu bevorzugen, soweit die Ausrichtung von
 Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen
 darstellt.
+
+13
+
+910.112
+
 Art. 26b *
 
 Abgeltung für Massnahmen der Gemeinden zur Bekämpfung des
@@ -662,13 +715,7 @@ c
 je nach Umfang 50 bis 300 Franken je Baum,
 40 Franken je Strauch,
 12.50 Franken je Quadratmeter für bodendeckende Pflanzen.
-
-13
-
-910.112
-
 2
-
 Der Personalaufwand der Gemeinden für Kontrollen und Bekämpfungsmassnahmen wird je nach den Anforderungen an das eingesetzte Personal mit einem Pauschalansatz zwischen 25 und höchstens 50 Franken pro Stunde abgegolten; die Ansätze für die Vergütung von Spesen richten sich nach Artikel 6
 Absatz 1 der eidgenössischen Verordnung vom 6. Dezember 1994 über Finanzhilfen an Vergütungen nach dem Landwirtschaftsgesetz (Landwirtschaftliche Vergütungsverordnung1)).
 3
@@ -695,6 +742,14 @@ Kulturlandschaften verloren zu gehen drohen.
 2
 Soweit das kantonale Recht keine abweichenden Bestimmungen enthält, gilt
 für die Ausrichtung der Bewirtschaftungsbeiträge die bundesrechtliche Regelung gemäss DZV.
+1)
+
+SR 916.013
+
+910.112
+
+14
+
 Art. 28 *
 Beitragsberechtigte Personen
 1
@@ -705,15 +760,6 @@ Höhe der Bewirtschaftungsbeiträge *
 1
 Die Bewirtschaftungsbeiträge betragen höchstens 260 Franken je Hektare
 und Jahr. *
-
-1)
-
-SR 916.013
-
-910.112
-
-14
-
 2
 
 Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die
@@ -749,18 +795,17 @@ Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus.
 Art. 32 *
 Kontrolle der Bewirtschaftung
 1
-Das LANAT integriert die Kontrollen der Bewirtschaftung in die öffentlich-rechtlichen Kontrollen nach der Landwirtschaftsgesetzgebung des Bundes.
+Das LANAT integriert die Kontrollen der Bewirtschaftung in die öffentlichrechtlichen Kontrollen nach der Landwirtschaftsgesetzgebung des Bundes.
+
+15
+
+910.112
 
 7 Elementarschäden
 Art. 33
 1
 An Schäden, die durch nicht vorhersehbare und nicht versicherbare Naturereignisse an im Kanton Bern gelegenen Grundstücken entstanden sind, kann
 ein Beitrag von 30 bis 50 Prozent des anrechenbaren Schadens geleistet werden.
-
-15
-
-910.112
-
 2
 
 Kantonsbeiträge werden nur geleistet, wenn für den gleichen Schaden ein
@@ -793,6 +838,11 @@ Beitragsempfängerinnen und Beitragsempfänger.
 Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für
 die Geltendmachung der Direktzahlungen zugewiesenen Zugangsdaten Zugriff
 auf die von ihnen hinterlegten Betriebsdaten und die Daten der ihnen eröffneten Verfügungen haben.
+
+910.112
+
+16
+
 3
 
 Es kann für die eigenen Abteilungen sowie für folgende Stellen ein Abrufverfahren einrichten, soweit für den Vollzug dieser Verordnung übertragene oder
@@ -806,27 +856,23 @@ e
 f*
 g
 h
+i*
+k*
 
 das Amt für Gemeinden und Raumordnung,
 das Amt für Wasser und Abfall,
 die Bienenkommissarinnen und -kommissare,
 die Erhebungsstellen der Gemeinden,
 die Fondation Rurale Interjurassienne,
-die Trägerschaften von Vernetzungsprojekten,
+die RKS,
 die Kontrollorganisationen,
 die Regierungsstatthalterämter,
-
-910.112
-
-16
-
-i
-
-die Rechtsabteilung der Volkswirtschaftsdirektion.
+die Rechtsabteilung der Volkswirtschaftsdirektion,
+die vom LANAT beigezogenen Beratungspersonen für Vernetzungs- und
+Landschaftsqualitätsprojekte.
+4
 Es führt eine Liste mit den individuell festgelegten Zugriffsberechtigungen
 sämtlicher interner und externer Personen.
-4
-
 5
 
 Die Steuerverwaltung und das LANAT beschränken den Zugriff im Abrufverfahren so, dass den abrufenden Stellen sachlich höchstens diejenigen Daten
@@ -856,6 +902,14 @@ Art. 37 *
 
 …
 
+1)
+
+BSG 155.21
+
+17
+
+910.112
+
 Art. 38 *
 
 …
@@ -874,27 +928,15 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1.
 2.
-1)
-2)
+3.
+4.
 
 Verordnung vom 13. April 1983 über die ordentlichen Beiträge aus dem
 Naturschadenfonds,
 Verordnung vom 13. Oktober 1982 über Bewirtschaftungsbeiträge,
-BSG 155.21
-Aufgehoben durch Änderung vom 29. 10. 2008 der V über die Organisation und die Aufgaben
-der Bau-, Verkehrs- und Energiedirektion, BSG 152.221.191, BAG 08–125
-
-17
-
-910.112
-
-3.
-
 Verordnung vom 12. Juli 1972 über den Schutz der landwirtschaftlichen
 Kulturen vor gemeingefährlichen, schädigenden pflanzlichen und tierischen Lebewesen,
 Reglement vom 27. Dezember 1983 über die Spritzenführerprüfung.
-
-4.
 
 Art. 42
 Inkrafttreten
@@ -912,59 +954,35 @@ Gesuche um die Ausrichtung von kantonalen Umstellungsbeiträgen werden
 nach den bis zum 31. Dezember 1998 geltenden Bestimmungen beurteilt, sofern sie vor dem 1. April 1999 eingereicht worden sind und die Anerkennung
 des betroffenen Gewerbes als Kontrollbetrieb ebenfalls vor diesem Datum erfolgt ist.
 
-T2 Übergangsbestimmungen der Änderung vom 12.09.2001 *
-Art. T2-1 *
-1
-Die Beiträge nach den Artikeln 15, 15a und 20e LKV können ab dem Beitragsjahr 2001 ausgerichtet werden. Die Artikel 20 und 20k LKV bleiben vorbehalten.
-2
+T2 … *
+Art. T2-1 * …
 
-Im Beitragsjahr 2001 ist keine Voranmeldung im Sinne von Artikel 20h Absatz
-1 LKV erforderlich.
+T3 … *
+Art. T3-1 * …
+2)
 
-T3 Übergangsbestimmungen der Änderungen vom 03.09.2003 *
-Art. T3-1 *
-1
-Trägerschaften, die ökologische Ausgleichsmassnahmen nach der bis zum
-30. September 2003 geltenden Fassung der Artikel 12 ff. LKV mit Beiträgen unterstützten, werden während einer Übergangsperiode von drei Jahren vom
-LANA kostenlos beraten *
-a
-b
-
-bei der Beurteilung des Aufwertungspotenzials der bisher unterstützten
-Flächen und Objekte, welche die Qualitätsanforderungen nicht erfüllen,
-beim Abschluss von Bewirtschaftungsverträgen zur Aufwertung der biologischen Qualität der Ausgleichsflächen und -objekte.
+Aufgehoben durch Änderung vom 29. 10. 2008 der V über die Organisation und die Aufgaben
+der Bau-, Verkehrs- und Energiedirektion, BSG 152.221.191, BAG 08–125
 
 910.112
 
 18
 
-2
-
-Den Trägerschaften im Sinne von Absatz 1 kann letztmals für das Beitragsjahr 2003 der Kantonsbeitrag nach der bis zum 30. September 2003 geltenden
-Fassung der Artikel 15 und 15a LKV ausgerichtet werden.
-3
-
-Bewirtschafterinnen und Bewirtschafter, deren Bewirtschaftungsvertrag mit einer Trägerschaft im Sinne von Absatz 1 mittels eines Kantonsbeitrags nach Ziffer 2 unterstützt wird, können für das Jahr 2003 keine Vernetzungsbeiträge
-nach den Artikeln 12 ff. LKV beantragen.
-4
-
-Bewirtschafterinnen und Bewirtschaftern, deren Bewirtschaftungsverträge mit
-der Trägerschaft infolge der Änderung der Artikel 12 ff. LKV aufgelöst werden,
-wird während drei Jahren die Qualitätsbescheinigung gemäss Artikel 20h Absatz 3 LKV vom LANA kostenlos erteilt. *
-
-T4 Übergangsbestimmung der Änderung vom 18.10.2006 *
-Art. T4-1 *
-1
-Wurde mit einer Vernetzungsplanung vor dem 31. Dezember 2005 begonnen,
-so wird sie auch dann genehmigt, wenn das Vernetzungsprojekt entgegen den
-Vorschriften von Artikel 16 Absatz 1 nicht in elektronischer Form eingereicht
-worden ist.
+T4 … *
+Art. T4-1 * …
 
 T5 Übergangsbestimmung der Änderung vom 12.03.2008 *
 Art. T5-1 *
 1
 Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD) vom 15. April 2002 über die verbotenen Pflanzen 1) Anbauund Anpflanzverbote enthält, gilt das Anbau- und Anpflanzverbot nach Artikel
 23 Absatz 2 ab dem 1. Juni 2010.
+
+T6 Übergangsbestimmung der Änderung vom 14.12.2016 *
+Art. T6-1 *
+1
+Vor der Stichtagserhebung 2017 angemeldete Flächen, die bezüglich Lage
+oder Grösse den Anforderungen der damaligen Vernetzungsprojekte entsprechen, aber den Anforderungen des neuen kantonalen Vernetzungsprojekts
+nicht mehr genügen, können bis am 31. Dezember 2020 ohne Rückzahlungspflicht an einen anderen Ort verlegt oder abgemeldet werden, sofern die Bestätigung einer Beratungsperson nach Artikel 17a Absatz 1 vorliegt.
 
 A1 Anhang 1: zu Artikel 23 *
 Art. A1-1 * Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
@@ -975,6 +993,9 @@ b
 c
 d
 e
+f
+g
+
 1)
 
 Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte)
@@ -982,18 +1003,15 @@ Cotoneaster Ehrh. (Stein-, Zwergmispel)
 Crataegus L. (Weissdorn)
 Eriobotrya Lindl. (Wollmispel)
 Photinia davidiana und Photinia nussia (Stranvaesia)
-SR 916.205.1
-
-19
-f
-g
-
-910.112
 Pyracantha Roem. (Feuerdorn)
 Zierformen der Gattungen Cydonia Mill. (Quitte) und Pyrus L. (Birne)
 
+SR 916.205.1
+
+19
 Bern, 5. November 1997
 
+910.112
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
@@ -1721,6 +1739,29 @@ Beschluss
 30.04.2014
 30.04.2014
 30.04.2014
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
 
 910.112
 Inkrafttreten
@@ -1746,6 +1787,29 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Element
 Art. 20 Abs. 1
@@ -1770,6 +1834,29 @@ Art. 21 Abs. 1
 Art. 27 Abs. 1
 Art. 34 Abs. 3
 Art. 34 Abs. 3, f
+Ingress
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 1, f
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 15a Abs. 1
+Art. 15a Abs. 2
+Art. 15a Abs. 3
+Art. 15a Abs. 4
+Art. 15b
+Art. 15c
+Art. 15d
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 17 Abs. 1
 
 Änderung
 geändert
@@ -1793,6 +1880,29 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 
 BAG-Fundstelle
@@ -1818,14 +1928,220 @@ BAG-Fundstelle
 14-47
 14-47
 14-47
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
 
 910.112
+Beschluss
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
 
 24
+Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 17 Abs. 2
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 2
+Art. 17a Abs. 3
+Art. 18 Abs. 2
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 4
+Art. 20 Abs. 5
+Art. 20l Abs. 1
+Art. 20l Abs. 2
+Art. 20l Abs. 4
+Art. 20l Abs. 5
+Art. 20m Abs. 3
+Art. 20n Abs. 5
+Art. 34 Abs. 3, f
+Art. 34 Abs. 3, i
+Art. 34 Abs. 3, k
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+Titel T4
+Art. T4-1
+Titel T6
+Art. T6-1
+
+Änderung
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+17-001
+
+25
+
+910.112
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Titel 2
 Art. 2
 Art. 2a
@@ -1850,26 +2166,26 @@ Art. 11
 Titel 4
 Titel 4.1
 Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 13
+Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 1, c
 Art. 13 Abs. 1, d
+Art. 13 Abs. 1, f
 Art. 14
 Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
 Art. 14 Abs. 2
 Art. 14 Abs. 2
 Art. 14 Abs. 3
 Art. 14 Abs. 4
-Art. 15
-Art. 15 Abs. 3
-Art. 15a
-Art. 15a Abs. 3
-Art. 15a Abs. 3
-Art. 16
-Art. 16 Abs. 1
 
 Beschluss
 05.11.1997
+14.12.2016
 30.04.2014
 30.04.2014
 10.12.2008
@@ -1894,26 +2210,26 @@ Beschluss
 30.04.2014
 30.04.2014
 30.04.2014
+14.12.2016
+14.12.2016
 03.09.2003
 30.04.2014
+14.12.2016
 12.03.2008
 12.03.2008
+14.12.2016
 03.09.2003
 30.04.2014
+14.12.2016
 12.03.2008
 30.04.2014
+14.12.2016
 12.03.2008
 12.03.2008
-03.09.2003
-12.03.2008
-03.09.2003
-18.10.2006
-29.06.2011
-03.09.2003
-18.10.2006
 
 Inkrafttreten
 01.01.1998
+01.01.2017
 01.01.2014
 01.01.2014
 01.03.2009
@@ -1938,26 +2254,26 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2017
+01.01.2017
 01.10.2003
 01.01.2014
+01.01.2017
 01.06.2008
 01.06.2008
+01.01.2017
 01.10.2003
 01.01.2014
+01.01.2017
 01.06.2008
 01.01.2014
+01.01.2017
 01.06.2008
 01.06.2008
-01.10.2003
-01.06.2008
-01.10.2003
-01.01.2007
-01.08.2011
-01.10.2003
-01.01.2007
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1984,24 +2300,24 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 
 BAG-Fundstelle
 97-111
+17-001
 14-47
 14-47
 09-6
@@ -2026,49 +2342,280 @@ BAG-Fundstelle
 14-47
 14-47
 14-47
+17-001
+17-001
 03-84
 14-47
+17-001
 08-39
 08-39
+17-001
 03-84
 14-47
+17-001
 08-39
 14-47
+17-001
 08-39
 08-39
-03-84
-08-39
-03-84
-06-109
-11-64
-03-84
-06-109
 
-25
+910.112
 Element
+Art. 15
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15a
+Art. 15a Abs. 1
+Art. 15a Abs. 2
+Art. 15a Abs. 3
+Art. 15a Abs. 3
+Art. 15a Abs. 3
+Art. 15a Abs. 4
+Art. 15b
+Art. 15c
+Art. 15d
+Art. 16
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 2
+Art. 16 Abs. 2
+Art. 16 Abs. 3
 Art. 17
 Art. 17 Abs. 1
 Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
 Art. 17 Abs. 2
 Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
 Art. 17 Abs. 5
 Art. 17 Abs. 5
 Art. 17 Abs. 5
 Art. 17a
+Art. 17a
+Art. 17a Abs. 1
 Art. 17a Abs. 1
 Art. 17a Abs. 2
+Art. 17a Abs. 2
+Art. 17a Abs. 3
 Art. 18
+
+26
+Beschluss
+03.09.2003
+14.12.2016
+14.12.2016
+14.12.2016
+12.03.2008
+14.12.2016
+03.09.2003
+14.12.2016
+14.12.2016
+18.10.2006
+29.06.2011
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+14.12.2016
+03.09.2003
+14.12.2016
+18.10.2006
+12.03.2008
+29.06.2011
+14.12.2016
+29.06.2011
+14.12.2016
+14.12.2016
+03.09.2003
+29.06.2011
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+18.10.2006
+29.06.2011
+30.04.2014
+14.12.2016
+29.06.2011
+14.12.2016
+30.04.2014
+14.12.2016
+30.04.2014
+14.12.2016
+14.12.2016
+30.04.2014
+
+Inkrafttreten
+01.10.2003
+01.01.2017
+01.01.2017
+01.01.2017
+01.06.2008
+01.01.2017
+01.10.2003
+01.01.2017
+01.01.2017
+01.01.2007
+01.08.2011
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.10.2003
+01.01.2017
+01.01.2007
+01.06.2008
+01.08.2011
+01.01.2017
+01.08.2011
+01.01.2017
+01.01.2017
+01.10.2003
+01.08.2011
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2007
+01.08.2011
+01.01.2014
+01.01.2017
+01.08.2011
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2014
+
+Änderung
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+BAG-Fundstelle
+03-84
+17-001
+17-001
+17-001
+08-39
+17-001
+03-84
+17-001
+17-001
+06-109
+11-64
+17-001
+17-001
+17-001
+17-001
+17-001
+03-84
+17-001
+06-109
+08-39
+11-64
+17-001
+11-64
+17-001
+17-001
+03-84
+11-64
+14-47
+17-001
+14-47
+17-001
+14-47
+17-001
+06-109
+11-64
+14-47
+17-001
+11-64
+17-001
+14-47
+17-001
+14-47
+17-001
+17-001
+14-47
+
+27
+Element
+Art. 18 Abs. 2
 Art. 19
 Art. 19 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 19 Abs. 3
+Art. 19 Abs. 3
+Art. 19 Abs. 4
 Art. 20
 Art. 20 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
 Art. 20 Abs. 3, d
 Art. 20 Abs. 4
+Art. 20 Abs. 4
+Art. 20 Abs. 5
 Art. 20 Abs. 5
 Art. 20 Abs. 5
 Titel 4.2
@@ -2085,40 +2632,40 @@ Art. 20i
 Art. 20k
 Art. 20l
 Art. 20l Abs. 1
+Art. 20l Abs. 1
+Art. 20l Abs. 2
 Art. 20l Abs. 3
 Art. 20l Abs. 4
+Art. 20l Abs. 4
+Art. 20l Abs. 5
 Art. 20l Abs. 5
 Art. 20m
 Art. 20m Abs. 1
 Art. 20m Abs. 2
+Art. 20m Abs. 3
 
 910.112
 Beschluss
-12.03.2008
-29.06.2011
-29.06.2011
-03.09.2003
-29.06.2011
-30.04.2014
-30.04.2014
-30.04.2014
-18.10.2006
-29.06.2011
-30.04.2014
-29.06.2011
-30.04.2014
-30.04.2014
-30.04.2014
+14.12.2016
 03.09.2003
 30.04.2014
+14.12.2016
 30.04.2014
+14.12.2016
 18.10.2006
+14.12.2016
+14.12.2016
 03.09.2003
 30.04.2014
+14.12.2016
+14.12.2016
+14.12.2016
 18.10.2006
 18.10.2006
+14.12.2016
 29.06.2011
 30.04.2014
+14.12.2016
 30.04.2014
 30.04.2014
 30.04.2014
@@ -2133,39 +2680,39 @@ Beschluss
 18.10.2006
 18.10.2006
 30.04.2014
+14.12.2016
+14.12.2016
 30.04.2014
 29.06.2011
+14.12.2016
 30.04.2014
+14.12.2016
 03.09.2003
 18.10.2006
 30.04.2014
+14.12.2016
 
 Inkrafttreten
-01.06.2008
-01.08.2011
-01.08.2011
-01.10.2003
-01.08.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2007
-01.08.2011
-01.01.2014
-01.08.2011
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2017
 01.10.2003
 01.01.2014
+01.01.2017
 01.01.2014
+01.01.2017
 01.01.2007
+01.01.2017
+01.01.2017
 01.10.2003
 01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2007
 01.01.2007
+01.01.2017
 01.08.2011
 01.01.2014
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2180,29 +2727,20 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2014
+01.01.2017
+01.01.2017
 01.01.2014
 01.08.2011
+01.01.2017
 01.01.2014
+01.01.2017
 01.10.2003
 01.01.2007
 01.01.2014
+01.01.2017
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -2210,6 +2748,15 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2233,33 +2780,33 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
-08-39
-11-64
-11-64
-03-84
-11-64
-14-47
-14-47
-14-47
-06-109
-11-64
-14-47
-11-64
-14-47
-14-47
-14-47
+17-001
 03-84
 14-47
+17-001
 14-47
+17-001
 06-109
+17-001
+17-001
 03-84
 14-47
+17-001
+17-001
+17-001
 06-109
 06-109
+17-001
 11-64
 14-47
+17-001
 14-47
 14-47
 14-47
@@ -2274,12 +2821,17 @@ BAG-Fundstelle
 06-109
 06-109
 14-47
+17-001
+17-001
 14-47
 11-64
+17-001
 14-47
+17-001
 03-84
 06-109
 14-47
+17-001
 
 910.112
 Element
@@ -2289,6 +2841,7 @@ Art. 20n Abs. 1
 Art. 20n Abs. 1
 Art. 20n Abs. 3
 Art. 20n Abs. 4
+Art. 20n Abs. 5
 Art. 20n Abs. 5
 Art. 21
 Art. 21 Abs. 1
@@ -2327,9 +2880,8 @@ Art. 32
 Art. 33 Abs. 4
 Art. 34
 Art. 34 Abs. 3
-Art. 34 Abs. 3, f
 
-26
+28
 Beschluss
 30.04.2014
 03.09.2003
@@ -2338,6 +2890,7 @@ Beschluss
 30.04.2014
 30.04.2014
 18.10.2006
+14.12.2016
 12.03.2008
 30.04.2014
 12.03.2008
@@ -2375,7 +2928,6 @@ Beschluss
 22.10.2003
 29.06.2011
 30.04.2014
-30.04.2014
 
 Inkrafttreten
 01.01.2014
@@ -2385,6 +2937,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2007
+01.01.2017
 01.06.2008
 01.01.2014
 01.06.2008
@@ -2422,7 +2975,6 @@ Inkrafttreten
 01.01.2004
 01.08.2011
 01.01.2014
-01.01.2014
 
 Änderung
 aufgehoben
@@ -2432,6 +2984,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -2461,7 +3014,6 @@ aufgehoben
 geändert
 geändert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -2479,6 +3031,7 @@ BAG-Fundstelle
 14-47
 14-47
 06-109
+17-001
 08-39
 14-47
 08-39
@@ -2516,10 +3069,13 @@ BAG-Fundstelle
 03-97
 11-64
 14-47
-14-47
 
-27
+29
 Element
+Art. 34 Abs. 3, f
+Art. 34 Abs. 3, f
+Art. 34 Abs. 3, i
+Art. 34 Abs. 3, k
 Art. 34 Abs. 5
 Art. 35 Abs. 1
 Art. 35 Abs. 2
@@ -2531,20 +3087,32 @@ Art. 39
 Titel T1
 Art. T1-1
 Titel T2
+Titel T2
+Art. T2-1
 Art. T2-1
 Titel T3
+Titel T3
+Art. T3-1
 Art. T3-1
 Art. T3-1 Abs. 1
 Art. T3-1 Abs. 4
 Titel T4
+Titel T4
+Art. T4-1
 Art. T4-1
 Titel T5
 Art. T5-1
+Titel T6
+Art. T6-1
 Titel A1
 Art. A1-1
 
 910.112
 Beschluss
+30.04.2014
+14.12.2016
+14.12.2016
+14.12.2016
 18.10.2006
 18.10.2006
 18.10.2006
@@ -2556,19 +3124,31 @@ Beschluss
 27.01.1999
 27.01.1999
 12.09.2001
+14.12.2016
 12.09.2001
+14.12.2016
 03.09.2003
+14.12.2016
 03.09.2003
+14.12.2016
 22.10.2003
 22.10.2003
 18.10.2006
+14.12.2016
 18.10.2006
+14.12.2016
 12.03.2008
 12.03.2008
+14.12.2016
+14.12.2016
 12.03.2008
 12.03.2008
 
 Inkrafttreten
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2007
 01.01.2007
 01.01.2007
@@ -2580,15 +3160,23 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.05.2001
+01.01.2017
 01.05.2001
+01.01.2017
 01.10.2003
+01.01.2017
 01.10.2003
+01.01.2017
 01.01.2004
 01.01.2004
 01.01.2007
+01.01.2017
 01.01.2007
+01.01.2017
 01.06.2008
 01.06.2008
+01.01.2017
+01.01.2017
 01.06.2008
 01.06.2008
 
@@ -2596,19 +3184,31 @@ Inkrafttreten
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2617,6 +3217,10 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+14-47
+17-001
+17-001
+17-001
 06-109
 06-109
 06-109
@@ -2628,14 +3232,22 @@ BAG-Fundstelle
 99-18
 99-18
 01-69
+17-001
 01-69
+17-001
 03-84
+17-001
 03-84
+17-001
 03-97
 03-97
 06-109
+17-001
 06-109
+17-001
 08-39
 08-39
+17-001
+17-001
 08-39
 08-39
