@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.113"
 title: "Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung"
 lang: "de"
-version: "2008-10-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.113/versions/168/show_as_json"
+version: "2017-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.113/versions/1164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12844"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Arbeitszeit bei der kantonalen Verwaltung
 
-vom 19.08.2008 (Stand 01.10.2008)
+vom 19.08.2008 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -49,6 +49,10 @@ beschliesst:
 <sup>3</sup> Die Angestellten haben im Rahmen der Normalarbeitszeit je Halbtag Anspruch auf eine bezahlte Pause von 15 Minuten.
 
 <sup>4</sup> Benötigen Mitarbeitende zusätzliche Pausen, insbesondere Rauchpausen, muss während dieser Zeit ausgestempelt werden.
+
+###### Art. 3a \* Telearbeit
+
+<sup>1</sup> Die Mitarbeitenden können im Einvernehmen mit der Departementsvorsteherin bzw. dem Departementsvorsteher ihre Arbeit teilweise ausserhalb des Arbeitsplatzes leisten. Das Finanzdepartement erlässt Vollzugsrichtlinien für die Telearbeit.
 
 ###### Art. 4 Öffnungszeiten
 
@@ -199,6 +203,14 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Oktober 2008 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2008, 65 und 69
+
+Geändert durch:
+
+- Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 84)
+
 OGS 2008, 65 und 69
 
 # Änderungstabelle - Nach Beschluss
@@ -206,12 +218,14 @@ OGS 2008, 65 und 69
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.08.2008 | 01.10.2008 | Erlass | Erstfassung | OGS 2008, 65 und 69 |
+| 13.12.2016 | 01.01.2017 | Art. 3a | eingefügt | OGS 2016, 84 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.08.2008 | 01.10.2008 | Erstfassung | OGS 2008, 65 und 69 |
+| Art. 3a | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 84 |
 
 [^1]: GDB 141.11
 [^2]: Art. 13 Personalverordnung (GDB 141.11)
