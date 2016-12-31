@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.215"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/6071/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/6072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1596"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.215
 
 Pflegeverordnung (PflV)
-Vom 21. November 2012 (Stand 1. Januar 2016)
+Vom 21. November 2012 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 6 Abs. 8, 12 Abs. 3, 12c Abs. 3, 13 Abs. 4, 14a Abs. 5,
@@ -255,22 +255,22 @@ a)
 Vorliegen einer Bewilligung,
 b)
 ausgewiesener Bedarf.
+1
+
+5
+
+301.215
 2
+
 Der vom Kanton gemäss § 4 Abs. 2 lit. b PflG erlassene Richtwert ist für den Bedarfsnachweis in regionalen und lokalen Planungen zu verwenden. In begründeten
 Fällen kann eine regionale Abweichung genehmigt werden. Gründe für eine regionale Abweichung sind insbesondere:
 a)
 demographische und gesellschaftliche Entwicklung,
 b)
 Anzahl der bestehenden und geplanten Betten in stationären Pflegeeinrichtungen,
-1
-
-5
-
-301.215
 c)
-d)
-
 Substitutionseffekte von ambulanten Strukturen oder anderen Massnahmen,
+d)
 Inanspruchnahme der Infrastruktur von Personen aus anderen Planungsregionen,
 e)
 effektive Belegung der stationären Pflegeeinrichtungen unter Berücksichtigung der bereinigten Wartelisten,
@@ -313,15 +313,16 @@ erstellten Pflegeheimkonzeption.
 2
 Das Departement wird damit beauftragt, dem Regierungsrat ein Mal im Jahr über
 Änderungen der Pflegeheimliste Bericht zu erstatten.
-§ 16
-Regionalplanungsgruppe
-1
-Jede Gemeinde gehört für die Bedarfsberechnung und die Angebotsplanung im
-Langzeitbereich einer Regionalplanungsgruppe an.
 
 6
 
 301.215
+§ 16
+Regionalplanungsgruppe
+Jede Gemeinde gehört für die Bedarfsberechnung und die Angebotsplanung im
+Langzeitbereich einer Regionalplanungsgruppe an.
+1
+
 3.4. Ferienbetten
 § 17
 Betrieb von Ferienbetten
@@ -349,20 +350,15 @@ und Positionen (Pflegetarif, Pensionstaxe, Betreuungstaxe, weitere Leistungen) g
 2
 Der Pflegetarif deckt die Pflegeleistungen gemäss Art. 7 der Verordnung des EDI
 über Leistungen in der obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) vom 29. September 1995 1) ab. An den Pflegekosten
-beteiligten sich gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2) die Krankenversicherer im Rahmen von
-Art. 7a KLV, die anspruchsberechtigte Person mit der Patientenbeteiligung (§ 14a
-Abs. 1 PflG) und die zuständige Gemeinde im Rahmen der Restkosten.
+beteiligten sich gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2) die Krankenversicherer im Rahmen von Art.
+7a KLV, die anspruchsberechtigte Person mit der Patientenbeteiligung (§ 14a Abs. 1
+PflG) und die zuständige Gemeinde im Rahmen der Restkosten.
 3
 Die Pensionstaxe beinhaltet Hotellerieleistungen mit Vollpension.
 4
 Die Betreuungstaxe umfasst die Kosten für Hilfe- und Betreuungsleistungen, die
 keine KVG-Leistungen darstellen und die infolge Alter, Invalidität, Unfall oder
 Krankheit notwendig sind.
-5
-Die Restkosten gemäss der kantonalen Tarifordnung in Anhang 2 werden von der
-stationären Pflegeeinrichtung direkt mit der kantonalen Clearingstelle abgerechnet,
-die diese ihrerseits der zuständigen Gemeinde weiterverrechnet (Forderungsabtretung).
-
 1)
 2)
 
@@ -372,8 +368,12 @@ SR 832.10
 7
 
 301.215
-6
+5
 
+Die Restkosten gemäss der kantonalen Tarifordnung in Anhang 2 werden von der
+stationären Pflegeeinrichtung direkt mit der kantonalen Clearingstelle abgerechnet,
+die diese ihrerseits der zuständigen Gemeinde weiterverrechnet (Forderungsabtretung).
+6
 Die Leistungserbringer sind verpflichtet, der Clearingstelle monatlich bis zum
 Ende des jeweils folgenden Monats eine Abrechnung für alle Bewohnerinnen und
 Bewohner gemäss den Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
@@ -403,16 +403,17 @@ hatte.
 Gleiches gilt, wenn die anspruchsberechtigte Person eine der Pflegeeinrichtung
 angegliederte Einrichtung mit dem Angebot betreutes Wohnen wählt und die PflegeDienstleistungen der Pflegeeinrichtung von Anfang an in Anspruch nimmt. Die
 damit begründete Zuständigkeit bleibt auch bei einem späteren Übertritt in die Pflegeeinrichtung erhalten.
-§ 23
-Anwendungsbereich
-1
-Die Regelung gemäss § 22 kommt nur zur Anwendung, wenn sich sowohl die für
-die Ausrichtung der Restkosten zuständige Gemeinde als auch die Standortgemeinde
-der Pflegeeinrichtung im Kanton Aargau befinden.
 
 8
 
 301.215
+§ 23
+Anwendungsbereich
+Die Regelung gemäss § 22 kommt nur zur Anwendung, wenn sich sowohl die für
+die Ausrichtung der Restkosten zuständige Gemeinde als auch die Standortgemeinde
+der Pflegeeinrichtung im Kanton Aargau befinden.
+1
+
 4. Tages- oder Nachtstrukturen mit Pflegeangebot
 4.1. Bewilligungsverfahren
 § 24
@@ -447,7 +448,6 @@ sein.
 9
 
 301.215
-
 § 25
 Gesuch
 Das Gesuch stationärer Pflegeeinrichtungen um Erteilung der Bewilligung muss
@@ -589,11 +589,11 @@ Leistungserbringer ohne Leistungsvereinbarung bei der Erhebung der Patientenbete
 
 § 33
 Rechnungslegung
+1
 Die ambulanten Leistungserbringer führen eine Leistungserfassung sowie eine
 Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger
 umfasst. Für die Rechnungslegung ist das Finanzmanual 2011 des Spitex Verbands
 Schweiz massgebend. Bei Bedarf kann das Departement konkretisierende Erläuterungen dazu erlassen.
-1
 
 12
 
@@ -691,7 +691,6 @@ gegeben.
 Gemeindegremium gemäss § 14c Abs. 5 PflG
 Das Gemeindegremium setzt sich aus je einem Vertreter aus den Verbänden der
 Gemeindeammänner, der Gemeindeschreiber und der Leiter Finanzen zusammen.
-
 1
 
 1)
@@ -773,6 +772,7 @@ gegenüber den Gemeinden.
 
 § 42
 Anerkannte Tagestaxen gemäss § 2 Abs. 1 lit. a Ziff. 1 ELG-AG
+1
 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben (in
 Heimen oder Spitälern lebende Personen), wird gemäss § 2 Abs.1 lit. a Ziff. 1 ELGAG als Ausgabe eine Tagestaxe von maximal Fr. 160.– anerkannt.
 2
@@ -789,7 +789,6 @@ b)
 das aktuelle Pflegeangebot,
 c)
 das Betreutenwohl.
-1
 
 16
 
@@ -921,6 +920,8 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+10.08.2016
+10.08.2016
 
 Inkrafttreten
 01.01.2014
@@ -965,6 +966,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2017
+01.01.2017
 
 Element
 § 8 Abs. 2
@@ -1009,6 +1012,8 @@ Titel 5bis
 § 45 Abs. 2
 § 45 Abs. 6
 § 45a
+Anhang 2
+Anhang 3
 
 Änderung
 geändert
@@ -1053,6 +1058,8 @@ aufgehoben
 geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/7-24
@@ -1097,6 +1104,8 @@ AGS 2015/6-21
 AGS 2015/6-21
 AGS 2015/6-21
 AGS 2015/6-21
+AGS 2016/6-6
+AGS 2016/6-6
 
 19
 
@@ -1144,6 +1153,8 @@ Titel 6.
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 
@@ -1190,8 +1201,10 @@ Beschluss
 06.11.2013
 10.09.2014
 12.08.2015
+10.08.2016
 06.11.2013
 12.08.2015
+10.08.2016
 
 Inkrafttreten
 01.01.2016
@@ -1234,8 +1247,10 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2016
+01.01.2017
 01.01.2014
 01.01.2016
+01.01.2017
 
 Änderung
 geändert
@@ -1275,6 +1290,8 @@ aufgehoben
 geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1322,8 +1339,10 @@ AGS 2015/6-21
 AGS 2013/7-24
 AGS 2014/5-7
 AGS 2015/5-3
+AGS 2016/6-6
 AGS 2013/7-24
 AGS 2015/5-3
+AGS 2016/6-6
 
 301.215
 
@@ -1952,11 +1971,9 @@ Abteilung Gesundheitsversorgung
 
 301.215
 
-1
-
-ANHANG 2 (Stand 1. Januar 2016)
+ANHANG 2 1 (Stand 1. Januar 2017)
 Kantonale Tarifordnung für stationäre Pflegeeinrichtungen und Einrichtungen mit dem Angebot Tages- oder Nachtstrukturen
-Gültig ab 1. Januar 2016
+Gültig ab 1. Januar 2017 bis 31. Dezember 2018
 Pflegebedarfsstufe
 
 Zeitwert
@@ -1968,7 +1985,7 @@ Bewohner
 Restkosten Gemeinde
 (in Franken)
 
-Preis pro Stufe *
+Preis pro Stufe*
 (in Franken)
 
 bis 20
@@ -2013,8 +2030,8 @@ gem. Art. 7a Abs. 3 KLV
 11-k
 12-l-a
 
-1.20
-12.70
+1.60
+13.70
 21.60
 21.60
 21.60
@@ -2028,29 +2045,29 @@ gem. Art. 7a Abs. 3 KLV
 
 0.00
 0.00
-2.60
-14.00
-25.50
-37.00
-48.40
-59.90
-71.40
-82.80
-94.30
-105.80
+4.20
+16.30
+28.40
+40.50
+52.60
+64.70
+76.80
+88.90
+101.00
+113.10
 
-10.20
-30.70
-51.20
-71.60
-92.10
-112.60
-133.00
-153.50
-174.00
-194.40
-214.90
-235.40
+10.60
+31.70
+52.80
+73.90
+95.00
+116.10
+137.20
+158.30
+179.40
+200.50
+221.60
+242.70
 
 12-l-b (121) BESA
 12-l-b (122) BESA
@@ -2076,16 +2093,16 @@ ab 321
 21.60
 21.60
 
-126.20
-146.70
-167.20
-187.60
+134.20
+155.30
+176.40
+197.50
 nach Aufwand
 
-255.80
-276.30
-296.80
-317.20
+263.80
+284.90
+306.00
+327.10
 **
 
 12-l-b (126) RAI / RMC
@@ -2104,16 +2121,16 @@ nach Aufwand
 21.60
 21.60
 
-122.10
-159.00
-302.20
+129.90
+167.90
+315.60
 
-251.70
-288.60
-431.80
+259.50
+297.50
+445.20
 
-* Stundensatz von Fr. 61.40
-** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 61.40
+* Stundensatz von Fr. 63.30
+** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 63.30
 1
 
 Anhang 2 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
@@ -2123,8 +2140,8 @@ Zuschlag für die spezialisierte Leistung Demenz
 Stationäre Pflegeeinrichtungen mit einem entsprechenden spezialisierten Angebot erhalten pro an Demenz erkrankter Person und pro Tag als
 Restkosten einen zusätzlichen Betrag von Fr. 20.–, wenn folgende Voraussetzungen erfüllt sind:
 a) Vorliegen eines Fachkonzepts für die spezialisierte Pflege von an Demenz erkrankten Personen (separativ oder integrativ),
-b) Nachweis der Personalressourcen im Stellenplan im Umfang von 0.2 Stellen pro an Demenz erkrankter Person,
-c) angepasste Infrastruktur für die spezialisierte Pflege von an Demenz erkrankten Personen (separativ oder integrativ),
+b) Nachweis der Personalressourcen im Stellenplan im Umfang von 0,2 Stellen pro an Demenz erkrankter Person,
+c) angepasste Infrastruktur für die spezialisierte Pflege von an Demenz erkrankten Personen (separativ oder integrativ).
 Zuschlag für die spezialisierte Leistung Gerontopsychiatrie
 Stationäre Pflegeeinrichtungen mit einem Leistungsauftrag des Kantons für spezialisierte Leistungen der Gerontopsychiatrie erhalten pro
 Person und pro Tag als Restkosten einen zusätzlichen Betrag von Fr. 50.–.
@@ -2135,8 +2152,9 @@ Seite 2 von 2
 
 1
 
-ANHANG 3 (Stand 1. Januar 2016)
-Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2016)
+Anhang 3 (Stand 1. Januar 2017)
+Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2017)
+
 Dezentrale Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause
 Leistungsart gemäss
 
@@ -2176,7 +2194,7 @@ KLV
 
 Differenz
 
-2
+1
 
 Räumlich begrenzte Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu
 Hause
@@ -2186,41 +2204,39 @@ Normkosten /
 
 Versichererbeitrag /
 
-Differenz
-
 Stunden in Franken
 
 Stunden in Franken
-
-Maximal
 
 Art. 7 Abs. 2 lit. a
 
+90.30
+
 79.80
 
-gemäss Versicherertarif
-
-12.00
+10.50
 
 Art. 7 Abs. 2 lit. b
 
+78.50
+
 65.40
 
-gemäss Versicherertarif
-
-9.80
+13.10
 
 Art. 7 Abs. 2 lit. c
 
+67.80
+
 54.60
 
-gemäss Versicherertarif
-
-8.20
+13.20
 
 KLV
 
-2
+Differenz
+
+1
 
 Leistungserbringung durch selbständig tätige Pflegefachpersonen
 Leistungsart gemäss
@@ -2261,9 +2277,9 @@ KLV
 
 Differenz
 
-2
+1
 
-2
+1
 
 Die Differenz zwischen den Normkosten und dem Beitrag der Versicherer wird durch die anspruchsberechtigte Person und
 die Wohnsitzgemeinde getragen. Die Patientenbeteiligung beträgt 20 % des Beitrags des Versicherers, jedoch höchstens den
