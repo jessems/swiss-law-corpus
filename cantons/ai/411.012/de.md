@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/3285/de"
+version: "2017-01-01"
+source: "https://www.lexfind.ch/tolv/3286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 1
 
 411.012
@@ -45,7 +45,7 @@ deshalb innerhalb der obligatorischen Schulpflicht als ein Jahr gezählt.
 2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 23. Juni 2010, 30. März
 2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012, 20. Juni 2012, 12. März
 2013, 23. Oktober 2013, 2. Juli 2014, 17. Dezember 2014, 21. Januar 2015, 29. April 2015,
-2. September 2015, 16. Dezember 2015 und 20. Januar 2016.
+2. September 2015, 16. Dezember 2015, 20. Januar 2016 und 14. Dezember 2016.
 2 Abschnitt eingefügt durch LdsKB vom 6. Dezember 2011.
 3 Eingefügt durch LdsKB vom 6. Dezember 2011.
 4 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
@@ -53,7 +53,7 @@ deshalb innerhalb der obligatorischen Schulpflicht als ein Jahr gezählt.
 
 Begriff
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -111,19 +111,18 @@ Primarklasse über.
 2
 
 Schüler, die voraussichtlich am Ende der zweiten Einführungsklasse das Unterrichtsziel nicht erreichen werden, müssen spätestens Ende April dem Schulrat gemeldet werden.
-
-1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
-3
-
-411.012
-
 3
 
 Der Schulrat entscheidet über die weitere Beschulung der Schüler. Er kann dazu
 einen zusätzlichen Bericht des schulpsychologischen Dienstes anfordern.
+1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+3
+
+411.012
+
 4
 
 Die Einführungsklassen können nicht wiederholt werden.
@@ -183,7 +182,7 @@ orientieren.
 
 Schülerbeurteilung und Zeugnisse
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -249,7 +248,7 @@ Die Vorschulklasse kann nicht wiederholt werden.
 2 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 3 Abgeändert (Abs. 1 und 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 5
 
 411.012
@@ -311,7 +310,7 @@ Die Aufnahme in die Kleinklasse erfolgt in der Regel zu Beginn des Schulsemester
 
 Aufnahmeverfahren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -371,7 +370,7 @@ Schulische Heilpädagogin eingesetzt.
 2 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 7
 
 411.012
@@ -438,7 +437,7 @@ Privatschulen
 und die Erteilung
 von Privatunterricht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -517,7 +516,7 @@ Vorschulpflichtige Kinder
 Die Schulbehörden erfassen die Kinder ohne ausreichende Vorkenntnisse in der
 deutschen Sprache spätestens ein Jahr vor Beginn der Schulpflicht.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 9
 
 411.012
@@ -587,7 +586,7 @@ a) auf Beginn des 2. Semesters in die nächste Primarklasse überzutreten;
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -639,7 +638,7 @@ b) Nachweis der Institution über die besondere Begabung;
 2 Eingefügt durch LdsKB vom 23. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 3 Abschnitt eingefügt durch LdsKB vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 11
 
 c)
@@ -700,7 +699,7 @@ b) den Einsatz ausgebildeter Förderkräfte, Trainer, Instruktoren nachzuweisen;
 
 Aufgaben der Institution
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -764,7 +763,7 @@ Urlaubsgewährung
 Wird eine Freistellung von Unterrichtslektionen erteilt, entfällt ein weiterer Anspruch
 auf Urlaubstage nach Art. 89 Abs. 2, 4 und 5 dieses Beschlusses.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 13
 
 411.012
@@ -822,7 +821,7 @@ von der Fortbildungspflicht befreien.
 Umfang der
 Fortbildungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -880,7 +879,7 @@ visiert die Rechnungen und leitet sie den Schulkassieren zur Auszahlung weiter.
 1Abs. 1 geändert, Abs. 2 eingefügt, bisheriger Abs. 2 wird Abs. 3 und Abs. 4 aufgehoben durch LdsKB
 vom 22. Juni 2011. Abs. 1 und Abs. 2 geändert durch LdsKB vom 23. Oktober 2013.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 15
 
 411.012
@@ -934,7 +933,7 @@ b) erfüllte Fortbildungspflicht;
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -997,7 +996,7 @@ Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Ent
 1 Abgeändert (Abs. 2 und 3) durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
 2 Abgeändert (Abs. 1 und 2) durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 17
 
 411.012
@@ -1049,7 +1048,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -1078,7 +1077,7 @@ Auf Wunsch hat der Projektleiter einen ablehnenden Entscheid schriftlich zu begr
 D. Zeugnisse
 
 I. Zeugnisreglement für die Primarschule
-Art. 45
+Art. 452
 Zeugnis
 
 1
@@ -1088,9 +1087,10 @@ Sorge mündlich oder schriftlich über die Lernfortschritte in den einzelnen Fä
 Auf das Ende des Schuljahres stellen sie ein Schulzeugnis aus, in dem sie mit Worten die Schülerleistungen in den im Zeugnis aufgeführten Fächern bewerten.
 2
 
-Die Lehrkräfte der 2. bis 6. Primarklasse stellen jährlich auf den letzten Freitag im
-Januar und auf Schuljahresschluss Schulzeugnisse aus.
+Die Lehrkräfte der 2. bis 6. Primarklasse stellen jährlich auf den letzten Freitag des
+1. Schulsemesters und auf Schuljahresschluss Schulzeugnisse aus.
 3
+
 Die Zeugnisse sind vom Inhaber der elterlichen Sorge einzusehen und der Lehrkraft nach der von ihr festgesetzten Frist unterschrieben zurückzugeben.
 4
 
@@ -1102,8 +1102,9 @@ Tabellen ein. Diese sind am Ende des Schuljahres zusammen mit den Schülerlisten
 dem Schulpräsidium zuhanden des Schularchivs zu übergeben. Der Schulrat kontrolliert die Einhaltung dieses Reglements.
 
 1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
+2 Abgeändert (Abs. 2) durch LdsKB vom 14. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 19
 
 411.012
@@ -1159,7 +1160,7 @@ Rechenfertigkeit
 
 Noten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -1220,7 +1221,7 @@ des Schülers.
 2 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010) und 30. März
 2010.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 21
 
 411.012
@@ -1277,7 +1278,7 @@ mit unterschriftlicher Bestätigung oder per eingeschriebenen Brief, über die G
 Meldung an die
 Inhaber der elterlichen Sorge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -1311,14 +1312,14 @@ Geltungsbereich
 
 Diese Bestimmungen gelten für die Sekundarstufe I mit Ausnahme der 1. bis 3.
 Klassen des Gymnasiums.
-Art. 54
+Art. 542
 
 Zeugnis
 
 1
 
-Die Lehrkräfte der Sekundarstufe I stellen jährlich auf den letzten Freitag im Januar
-und auf Schuljahresschluss Schulzeugnisse aus.
+Die Lehrkräfte der Sekundarstufe I stellen jährlich auf den letzten Freitag des
+1. Schulsemesters und auf Schuljahresschluss Schulzeugnisse aus.
 2
 
 Die Zeugnisse sind vom Inhaber der elterlichen Sorge einzusehen und der Lehrkraft nach der von ihr festgesetzten Frist unterschrieben zurückzugeben.
@@ -1340,19 +1341,20 @@ Leistungsnoten
 5 = gut
 4 = genügend
 3 = ungenügend
-2 = schwach
 
 Es dürfen nur ganze oder halbe Noten erteilt werden.
 Diese sind von unten nach oben zu erteilen, z.B. 5-6,
 4-5 usw. oder Dezimalschreibweise 5.5 / 4.5 usw.
 
 1 Abgeändert durch LdsKB vom 27. Juni 2007.
+2 Abgeändert (Abs. 1) durch LdsKB vom 14. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 23
 
 411.012
 
+2 = schwach
 1 = sehr schwach
 In jedem besuchten Fach ist grundsätzlich eine Leistungsnote zu erteilen.
 2
@@ -1396,7 +1398,6 @@ pro Schulsemester schriftlich über den Leistungsstand des Schülers. Die Einsic
 4
 
 Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Lehrkraft die Inhaber der elterlichen Sorge rechtzeitig und bespricht mit ihnen die möglichen Forderungen.
-
 1 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010) und 30. März
 2010.
 
@@ -1404,7 +1405,7 @@ Information an
 die Inhaber der
 elterlichen Sorge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -1455,7 +1456,7 @@ Art. 593
 2 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 3 Abgeändert durch LdsKB vom 27. Juni 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 25
 
 411.012
@@ -1519,7 +1520,7 @@ b) ein Erfahrungselement;
 
 Aufnahmeverfahren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -1584,7 +1585,7 @@ c) für die Sekundarstufe l Niveau A (Realschule) 30 - 40 % eines Jahrganges.
 durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 2 Abgeändert (Abs. 2 lit. b und Abs. 3) sowie eingefügt (Abs. 4) durch LdsKB vom 2. September 2015.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 27
 
 411.012
@@ -1630,7 +1631,7 @@ LdsKB vom 6. Dezember 2011.
 Aufgaben und
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -1682,7 +1683,7 @@ Monats November durchzuführen.
 
 Über alle aufgenommenen Schüler, welche den zum Bestehen der Probezeit nötigen Durchschnitt nicht erreichen, erstatten die Lehrkräfte Bericht an die Aufnahme1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 29
 
 411.012
@@ -1740,7 +1741,7 @@ Die Sekundarlehrkräfte erstellen zuhanden des Schulrates einen Einteilungsvorsc
 Zuteilungen in
 die Stammklassen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -1804,7 +1805,7 @@ LdsKB vom 12. März 2013.
 2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
 LdsKB vom 12. März 2013.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 31
 
 411.012
@@ -1862,7 +1863,7 @@ Der Unterricht in den Kindergärten, der Klein- und Vorschulklassen sowie der Pr
 
 Blockzeiten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -1930,7 +1931,7 @@ verbleiben in deren Eigentum.
 Art. 78
 Bestellwesen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 33
 
 411.012
@@ -1986,7 +1987,7 @@ zu publizieren sind.
 
 Besondere Weisungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -2049,7 +2050,7 @@ Das Amt für Berufsbildung und Berufsberatung unterstützt den Berufswahlprozess
 3 Abgeändert durch LdsKB vom 21. Januar 2015.
 4 Abgeändert durch LdsKB vom 21. Januar 2015.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 35
 
 411.012
@@ -2104,7 +2105,7 @@ Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. D
 
 Urlaubstage
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -2159,7 +2160,7 @@ f) Verhinderung wegen ungangbar gewordener Schulwege.
 Die Lehrkraft ist berechtigt, in Zweifelsfällen eine schriftliche Bestätigung der Absenzursache durch den Inhaber der elterlichen Sorge oder den behandelnden Arzt
 zu verlangen. Absenzgesuche sind vorgängig an die Lehrkraft zu richten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 37
 
 411.012
@@ -2215,7 +2216,7 @@ geringes Eigenkapital bzw. die Nettoverschuldung
 
 Kriterien
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -2267,7 +2268,7 @@ Art. 99 – Art. 1031
 
 1 Aufgehoben durch LdsKB vom 25. Mai 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 39
 
 411.012
@@ -2347,7 +2348,7 @@ Interne Qualitätsentwicklung und Qualitätssicherung;
 Leitungsbereiche
 und Kompetenzen für Schulleitungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -2401,7 +2402,7 @@ Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 41
 
 411.012
@@ -2457,7 +2458,7 @@ bei der Lehrkraft.
 
 Verantwortlichkeit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 411.012
 
@@ -2482,7 +2483,7 @@ Entschädigung
 
 Die Entschädigung erfolgt gemäss Vereinbarung zwischen Schulrat und der Assistenzperson zu Lasten der Schulgemeinde.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 43
 
 411.012
