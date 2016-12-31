@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "814.11"
 title: "Verordnung über die Durchführung der Grundstückschätzung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/814.11/versions/2105/show_as_json"
+version: "2017-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/814.11/versions/2204/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16136"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Durchführung der Grundstückschätzung
 
 (VGS)
 
-vom 05.12.2000 (Stand 01.06.2016)
+vom 05.12.2000 (Stand 01.01.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -79,10 +79,10 @@ als Verordnung:[^4]
 - b) Vorbereitung und Nachbearbeitung der Schätzungen;
 - c) Organisation der Besichtigung der Schätzungsobjekte in Absprache mit dem Schätzer;
 - d) Einleitung des Schätzungsverfahrens durch Zustellung der Schätzungsanzeige;
-- e) Teilnahme an der Besichtigung der Schätzungsobjekte;
+- e)\* Teilnahme an der Besichtigung der Schätzungsobjekte und Mitwirkung bei der Wertermittlung;
 - f) Führung des Schätzungsprotokolls;
-- g) Übermittlung der erforderlichen Angaben zur Grundstückschätzung an den Fachdienst für Grundstückschätzung;
-- h)\* Eröffnung der Versicherungswerte[^11] im Auftrag der Gebäudeversicherung;
+- g)\* Erfassung der massgeblichen Schätzungswerte zur Grundstückschätzung und zur Gebäudeschätzung im elektronischen System;
+- h)\* …
 - i) Auskunftserteilung an den Eigentümer in Absprache mit dem Schätzer.
 
 # (3.) III. Verfahren
@@ -97,11 +97,12 @@ als Verordnung:[^4]
 
 - a) als Steuerwerte der Miet- und Verkehrswert des Grundstücks, bei landwirtschaftlichen Grundstücken zusätzlich der landwirtschaftliche Ertragswert;
 - b) als Gebäudeversicherungswerte der Neuwert, Zeitwert und Verkehrswert des Gebäudes;
-- c) die Belastungsgrenze bei Errichtung von Gülten.[^12]
+- c)\* …
+- d)\* die Belastungsgrenze nach dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991[^11].
 
 ###### Art. 9 Schätzungsmethode
 
-<sup>1</sup> Die Schätzungswerte werden nach den allgemein anerkannten, von den massgeblichen Berufsorganisationen empfohlenen Schätzungsregeln[^13] ermittelt.
+<sup>1</sup> Die Schätzungswerte werden nach den allgemein anerkannten, von den massgeblichen Berufsorganisationen empfohlenen Schätzungsregeln[^12] ermittelt.
 
 <sup>2</sup> Der Fachdienst für Grundstückschätzung erlässt ergänzende Richtlinien und Weisungen.
 
@@ -119,7 +120,7 @@ als Verordnung:[^4]
 
 ###### Art. 12 Ausstand
 
-<sup>1</sup> Der Ausstand richtet sich nach Art. 7 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965.[^14]
+<sup>1</sup> Der Ausstand richtet sich nach Art. 7 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965.[^13]
 
 # (4.) IV. Kosten
 
@@ -127,17 +128,17 @@ als Verordnung:[^4]
 
 <sup>1</sup> Die Gebäudeversicherung führt über den ihr im Zusammenhang mit der Durchführung der Grundstückschätzung entstehenden Aufwand eine separate Rechnung.\*
 
-<sup>2</sup> Der Staat trägt die anteilmässigen Kosten für die Schätzung der Steuerwerte[^15]. Hierzu leistet er eine jährliche Pauschalentschädigung im Rahmen des mit dem Staatsvoranschlag zur Verfügung gestellten Kredites.
+<sup>2</sup> Der Staat trägt die anteilmässigen Kosten für die Schätzung der Steuerwerte[^14]. Hierzu leistet er eine jährliche Pauschalentschädigung im Rahmen des mit dem Staatsvoranschlag zur Verfügung gestellten Kredites.
 
 ###### Art. 14 Politische Gemeinde
 
-<sup>1</sup> Die jährliche Entschädigung der Gebäudeversicherung[^16] an die politischen Gemeinden richtet sich nach dem Aufwand, der den Gemeinden für die Erfüllung der Aufgaben nach Art. 6 dieser Verordnung entsteht. Der anteilmässige Nutzen aus der Verwendung der Schätzungswerte für eigene Zwecke kann berücksichtigt werden.\*
+<sup>1</sup> Die jährliche Entschädigung der Gebäudeversicherung[^15] an die politischen Gemeinden richtet sich nach dem Aufwand, der den Gemeinden für die Erfüllung der Aufgaben nach Art. 6 dieser Verordnung entsteht. Der anteilmässige Nutzen aus der Verwendung der Schätzungswerte für eigene Zwecke kann berücksichtigt werden.\*
 
-<sup>2</sup> Ausgerichtet wird eine Pauschalentschädigung nach Massgabe der Anzahl geschätzter Grundstücke. Ausnahmsweise kann eine Entschädigung nach Aufwand ausgerichtet werden. Die Regierung legt die Ansätze auf Antrag der Gebäudeversicherung fest.\*
+<sup>2</sup> Die Entschädigung bemisst sich nach dem zeitlichen Aufwand, den der zuständige Grundbuchverwalter für die Teilnahme an der Besichtigung der Schätzungsobjekte und die Mitwirkung bei der Wertermittlung erbringt. Die Regierung legt den Stundenansatz auf Antrag der Gebäudeversicherung fest.\*
 
 ###### Art. 15 Gebühren
 
-<sup>1</sup> Die Gebühren nach Art. 12 des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November 2000[^17] fallen an die politische Gemeinde.
+<sup>1</sup> Die Gebühren nach Art. 12 des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November 2000[^16] fallen an die politische Gemeinde.
 
 # (5.) V. Schlussbestimmungen
 
@@ -145,26 +146,26 @@ als Verordnung:[^4]
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die Verordnung über die amtlichen Grundstückschätzungen vom 19. Februar 1962[^18];
-- b) die Verordnung über die Entschädigung für amtliche Grundstückschätzungen vom 6. April 1982[^19].
+- a) die Verordnung über die amtlichen Grundstückschätzungen vom 19. Februar 1962[^17];
+- b) die Verordnung über die Entschädigung für amtliche Grundstückschätzungen vom 6. April 1982[^18].
 
-###### Art. 17 [^20]
+###### Art. 17 [^19]
 
-###### Art. 18 [^21]
+###### Art. 18 [^20]
 
-###### Art. 19 [^22]
+###### Art. 19 [^21]
 
-###### Art. 20 [^23]
+###### Art. 20 [^22]
 
-###### Art. 21 [^24]
+###### Art. 21 [^23]
 
-###### Art. 22 [^25]
+###### Art. 22 [^24]
 
-###### Art. 23 [^26]
+###### Art. 23 [^25]
 
-###### Art. 24 [^27]
+###### Art. 24 [^26]
 
-###### Art. 25 [^28]
+###### Art. 25 [^27]
 
 ###### Art. 26 Vollzugsbeginn
 
@@ -184,10 +185,16 @@ nGS 36–23
 | Art. 4, Abs. 2, g) | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
 | Art. 4, Abs. 3 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
 | Art. 5, Abs. 3 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 6, Abs. 2, e) | geändert | 2017-022 | 17.01.2017 | 01.01.2017 |
+| Art. 6, Abs. 2, g) | geändert | 2017-022 | 17.01.2017 | 01.01.2017 |
 | Art. 6, Abs. 2, h) | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 6, Abs. 2, h) | aufgehoben | 2017-022 | 17.01.2017 | 01.01.2017 |
+| Art. 8, Abs. 1, c) | aufgehoben | 2017-022 | 17.01.2017 | 01.01.2017 |
+| Art. 8, Abs. 1, d) | eingefügt | 2017-022 | 17.01.2017 | 01.01.2017 |
 | Art. 13, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
 | Art. 14, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
 | Art. 14, Abs. 2 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 14, Abs. 2 | geändert | 2017-022 | 17.01.2017 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -205,6 +212,12 @@ nGS 36–23
 | 17.05.2016 | 01.06.2016 | Art. 13, Abs. 1 | geändert | 2016-055 |
 | 17.05.2016 | 01.06.2016 | Art. 14, Abs. 1 | geändert | 2016-055 |
 | 17.05.2016 | 01.06.2016 | Art. 14, Abs. 2 | geändert | 2016-055 |
+| 17.01.2017 | 01.01.2017 | Art. 6, Abs. 2, e) | geändert | 2017-022 |
+| 17.01.2017 | 01.01.2017 | Art. 6, Abs. 2, g) | geändert | 2017-022 |
+| 17.01.2017 | 01.01.2017 | Art. 6, Abs. 2, h) | aufgehoben | 2017-022 |
+| 17.01.2017 | 01.01.2017 | Art. 8, Abs. 1, c) | aufgehoben | 2017-022 |
+| 17.01.2017 | 01.01.2017 | Art. 8, Abs. 1, d) | eingefügt | 2017-022 |
+| 17.01.2017 | 01.01.2017 | Art. 14, Abs. 2 | geändert | 2017-022 |
 
 [^1]: sGS 814.1.
 [^2]: sGS 811.1.
@@ -216,15 +229,15 @@ nGS 36–23
 [^8]: Art. 2 Abs. 3 des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 [^9]: Art. 3 Abs. 3 GGS, sGS 814.1.
 [^10]: Art. 6 Abs. 2 GGS, sGS 814.1.
-[^11]: Art. 25 Abs. 2 der VV zum GVG, sGS 873.11.
-[^12]: Art. 848 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^13]: Vgl. Schweizerische Vereinigung kantonaler Grundstückbewertungsexperten und Schweizerische Schätzungsexperten-Kammer/Schweizerischer Verband der Immobilientreuhänder (Hrsg): Schätzerhandbuch, Bewertung von Immobilien, insbesondere Abschnitte C und D.
-[^14]: sGS 951.1.
-[^15]: Vgl. Art. 8 Bst. a dieser V.
-[^16]: Art. 11 GGS, sGS 814.1.
-[^17]: sGS 814.1.
-[^18]: nGS 19–11 (sGS 814.1).
-[^19]: nGS 27–31 (sGS 814.5).
+[^11]: SR 211.412.11.
+[^12]: Vgl. Schweizerische Vereinigung kantonaler Grundstückbewertungsexperten und Schweizerische Schätzungsexperten-Kammer/Schweizerischer Verband der Immobilientreuhänder (Hrsg): Schätzerhandbuch, Bewertung von Immobilien, insbesondere Abschnitte C und D.
+[^13]: sGS 951.1.
+[^14]: Vgl. Art. 8 Bst. a dieser V.
+[^15]: Art. 11 GGS, sGS 814.1.
+[^16]: sGS 814.1.
+[^17]: nGS 19–11 (sGS 814.1).
+[^18]: nGS 27–31 (sGS 814.5).
+[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -233,4 +246,3 @@ nGS 36–23
 [^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^26]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^27]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
