@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordonnance du DFI du 29 novembre 1976 concernant la remise de moyens auxiliaires par l'assurance-invalidité (OMAI)"
 short: "OMAI"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20160101-fr-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20170101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’assurance-invalidité 1
 831.232.51
 
 (OMAI2)
-du 29 novembre 1976 (Etat le 1er janvier 2016)
+du 29 novembre 1976 (Etat le 1er janvier 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 14 et 14bis du règlement du 17 janvier 1961 sur l’assurance-invalidité
@@ -239,8 +239,8 @@ Prestations de remplacement
 
 Art. 818
 
-Droit au remboursement des frais occasionnés par l’acquisition
-de moyens auxiliaires
+Droit au remboursement des frais occasionnés par l’acquisition de
+moyens auxiliaires
 
 1 Si l’assuré fait lui-même l’acquisition d’un moyen auxiliaire prévu dans la liste en
 
@@ -268,15 +268,15 @@ blis et causés par les services spéciaux de tiers dont il a besoin, en lieu et
 moyen auxiliaire, pour:
 a.
 
-Aller à son travail;
+aller à son travail;
 
 b.
 
-Exercer une activité lucrative; ou
+exercer une activité lucrative, ou
 
 c.
 
-Acquérir des aptitudes particulières qui permettent de maintenir des contacts
+acquérir des aptitudes particulières qui permettent de maintenir des contacts
 avec l’entourage.19
 
 2 Le remboursement mensuel ne doit dépasser ni le revenu mensuel de l’activité
@@ -361,8 +361,8 @@ Prothèses définitives pour les mains et les bras
 
 Exoprothèses définitives du sein
 après mammectomie ou s’il existe un syndrome de Poland ou une agénésie
-du sein. Contribution maximale par année civile: 500 francs pour un côté,
-900 francs pour deux côtés.
+du sein. Montant maximal par année civile: 500 francs pour un côté, 900
+francs pour deux côtés, TVA comprise.
 
 2
 
@@ -398,14 +398,15 @@ Orthèses cervicales
 6
 
 Mise à jour selon le ch. I des O du DFI du 21 sept. 1982 (RO 1982 1931), du 2 août 1983
-(RO 1983 1165), du 13 nov. 1985 (RO 1985 2010), du 24 nov. 1988 (RO 1988 2236),
-du 9 oct. 1992 (RO 1992 2406), du 8 janv. 1996 (RO 1996 768), le ch. II de l’O du DFI
-du 19 déc. 1996 (RO 1997 563), le ch. I des O du DFI du 16 déc. 1999 (RO 2000 616), du
-18 déc. 2000 (RO 2000 3085), du 17 nov. 2003 (RO 2003 4069), le ch. II de l’O du DFI
-du 22 nov. 2007 (RO 2007 6039), le ch. I des O du DFI du 24 nov. 2009 (RO 2009 6555),
-du 17 mars 2010 (RO 2010 1053), du 25 mai 2011 (RO 2011 2665), le ch. II des O du
-DFI du 28 nov. 2012 (RO 2012 6849), du 21 nov. 2013 (RO 2013 4521) et le ch. I de
-l’O du DFI du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4983).
+(RO 1983 1165), du 13 nov. 1985 (RO 1985 2010), du 24 nov. 1988 (RO 1988 2236), du
+9 oct. 1992 (RO 1992 2406), du 8 janv. 1996 (RO 1996 768), le ch. II de l’O du DFI du
+19 déc. 1996 (RO 1997 563), le ch. I des O du DFI du 16 déc. 1999 (RO 2000 616), du 18
+déc. 2000 (RO 2000 3085), du 17 nov. 2003 (RO 2003 4069), le ch. II de l’O du DFI du
+22 nov. 2007 (RO 2007 6039), le ch. I des O du DFI du 24 nov. 2009 (RO 2009 6555), du
+17 mars 2010 (RO 2010 1053), du 25 mai 2011 (RO 2011 2665), le ch. II des O du DFI
+du 28 nov. 2012 (RO 2012 6849), du 21 nov. 2013 (RO 2013 4521), le ch. I des O du DFI
+du 18 nov. 2015 (RO 2015 4983) et du 22 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4343).
 
 Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
 
@@ -472,7 +473,7 @@ si elles constituent un complément important de mesures médicales de réadapta
 5.06
 
 Perruques:
-contribution annuelle maximale: 1500 francs.
+montant annuel maximal: 1500 francs, TVA comprise.
 
 7
 
@@ -550,8 +551,9 @@ Appareils orthophoniques après opération du larynx
 
 Lunettes et verres de contact
 
-7.01* Lunettes,
-si elles constituent le complément important de mesures médicales de réadaptation. Contribution maximale pour la monture: 150 francs.
+7.01* Lunettes
+si elles constituent le complément important de mesures médicales de réadaptation. Le montant maximal pour la monture est de 150 francs, TVA
+comprise.
 7.02* Verres de contact
 s’ils doivent nécessairement remplacer des lunettes et constituent le complément important de mesures médicales de réadaptation.
 
@@ -608,7 +610,13 @@ versée pour une ouverture de porte de garage automatique se monte à 1500
 francs.
 10.05 Transformations de véhicules à moteur nécessitées par l’invalidité
 
+10
+
+Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
+
 11
+
+831.232.51
 
 Moyens auxiliaires pour les aveugles et les graves
 handicapés de la vue
@@ -617,12 +625,6 @@ handicapés de la vue
 11.02 Chiens-guides pour aveugles,
 lorsqu’il est établi que l’assuré saura s’occuper d’un chien-guide et que,
 grâce à celui-ci, il sera capable de se déplacer seul hors de son domicile.
-10
-
-Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
-
-831.232.51
-
 L’assurance prend en charge les frais selon la convention tarifaire avec les
 écoles de chiens-guides. La contribution mensuelle s’élève à 80 francs pour
 les frais de nourriture et à 30 francs pour les frais de vétérinaire. Si ces derniers excèdent 360 francs par année, le dépassement n’est remboursé que sur
@@ -630,12 +632,11 @@ présentation des justificatifs correspondants.
 11.03 …
 11.04 Appareils d’écoute pour supports sonores
 permettant aux aveugles et aux personnes gravement handicapées de la vue
-d’écouter des textes enregistrés sur des supports sonores. La contribution
-maximale s’élève à 200 francs. La remise a lieu sous forme de prêt.
+d’écouter des textes enregistrés sur des supports sonores. Le montant maximal est de 200 francs, TVA comprise.
 11.05* Appareils d’écoute pour supports sonores
 destinés aux aveugles et aux personnes gravement handicapées de la vue qui,
 sans ces appareils, ne pourraient exercer une activité lucrative ou accomplir
-leurs travaux habituels. La remise a lieu sous forme de prêt.
+leurs travaux habituels.
 11.06 Systèmes de lecture et d’écriture
 pour les aveugles et les personnes gravement handicapées de la vue qui ne
 peuvent lire qu’avec un tel système ou lorsque son usage facilite notablement
@@ -675,7 +676,7 @@ la manipulation d’appareils et de machines:
 l’assuré verse à l’assurance une participation aux frais d’acquisition de
 dispositifs dont les personnes valides ont également besoin en modèle standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas
 400 francs sont à la charge de l’assuré. La contribution de l’assurance à
-l’achat de piles pour les dispositifs FM se monte à 40 francs par année civile.
+l’achat de piles pour les dispositifs FM se monte à 40 francs par année civile
 13.02* Sièges, lits et supports pour la position debout adaptés à l’infirmité de manière individuelle:
 l’assuré verse à l’assurance une participation aux frais d’acquisition
 d’appareils dont les personnes valides ont également besoin en modèle
@@ -695,7 +696,13 @@ si ces mesures permettent à l’assuré de se rendre au travail, à l’école 
 lieu de formation, ou d’accomplir ses travaux habituels. La remise a lieu sous
 forme de prêt.
 
+12
+
+Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
+
 14
+
+831.232.51
 
 Moyens auxiliaires servant à développer l’autonomie personnelle
 
@@ -704,23 +711,19 @@ installations sanitaires existantes,
 lorsque les assurés ne peuvent faire seuls leur toilette sans de telles installations. La remise a lieu sous forme de prêt.
 14.02 Elévateurs pour malades,
 pour l’utilisation au domicile privé. La remise a lieu sous forme de prêt.
-12
-
-Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
-
-831.232.51
-
 14.03 Lits électriques (avec potence mais sans matelas et sans autres accessoires)
-pour l’utilisation au domicile privé des assurés qui en dépendent pour se
-coucher et se lever. La remise a lieu sous forme de prêt. Les assurés durablement grabataires sont exclus de ce droit.
-Le prix d’achat d’un lit est remboursé à concurrence de 2500 francs. La
-contribution aux frais de livraison du lit électrique s’élève à 250 francs.
+pour l’utilisation au domicile privé. La remise a lieu sous forme de prêt. Les
+assurés durablement grabataires sont exclus de ce droit.
+Le prix d’achat d’un lit est remboursé à concurrence du montant maximal de
+2500 francs, TVA comprise. Le montant maximal remboursé pour les frais
+de livraison du lit électrique est de 250 francs, TVA comprise.
 14.04 Aménagements de la demeure de l’assuré nécessités par l’invalidité:
 adaptation de la salle de bain, de la douche et des WC à l’invalidité, déplacement ou suppression de cloisons, élargissement ou remplacement de
 portes, pose de barres d’appui, mains courantes et poignées supplémentaires,
 suppression de seuils ou construction de rampes de seuils, pose
 d’installations de signalisation pour les sourds et déficients auditifs graves et
-pour les sourds-aveugles. La contribution à la pose d’installations de signalisation s’élève à 1300 francs au plus.
+pour les sourds-aveugles. Le montant maximal remboursé pour la pose
+d’installations de signalisation est de 1300 francs, TVA comprise.
 14.05 Monte-escaliers et rampes
 pour les assurés qui ne peuvent pas quitter leur logement sans un tel aménagement. Si un monte-rampes d’escalier est installé au lieu d’un monteescaliers, la contribution maximale s’élève à 8000 francs. Dans ce cas, les
 frais de réparation ne sont pas remboursés. La remise a lieu sous forme de
@@ -736,56 +739,47 @@ manière suivante: 12 500 francs pour l’achat du chien d’assistance et
 l’assurance peut être revendiquée au maximum tous les huit ans, mais une
 seule fois pour le même chien.
 
+13
+
+831.232.51
+
 15
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Moyens auxiliaires permettant à l’invalide d’établir des contacts
 avec son entourage
 
 15.01 …
-15.02 Appareils de communication électriques et électroniques,
+15.02 Appareils de communication électriques et électroniques
 pour les assurés gravement handicapés de la parole et de l’écriture qui dépendent d’un tel appareil pour entretenir des contacts quotidiens avec leur
 entourage et qui disposent des facultés intellectuelles et motrices nécessaires
 à son utilisation. La remise a lieu sous forme de prêt.
-13
-
-831.232.51
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-La contribution maximale pour les prestations nécessaires à la remise (examen, installation et entraînement à l’emploi) est de 140 francs l’heure, hors
-TVA. Elle couvre également les tâches de gestion et de logistique du fournisseur de prestations, qui ne peuvent pas être facturées à part. Pour le moyen
-auxiliaire lui-même, l’AI rembourse le prix coûtant; peut être versé en sus, au
-plus, un forfait de manutention de 190 francs, hors TVA, par remise de
-moyen auxiliaire. Pour les déplacements nécessaires, le fournisseur est
-défrayé au tarif maximal de 70 ct./km (hors TVA).
+Le montant maximal pour les prestations nécessaires à la remise (examen,
+installation et entraînement à l’emploi) est de 140 francs l’heure, hors TVA.
+Elle couvre également les tâches de gestion et de logistique du fournisseur de
+prestations, qui ne peuvent pas être facturées à part. Pour le moyen auxiliaire
+lui-même, l’AI rembourse le prix coûtant; peut être versé en sus, au plus, un
+forfait de manutention de 190 francs, hors TVA, par remise de moyen auxiliaire. Pour les déplacements nécessaires, le fournisseur est défrayé au tarif
+maximal de 70 ct./km (hors TVA).
 15.03 …
 15.04 Tourneurs de pages,
 lorsque la personne paralysée qui ne peut pas lire de livres ou de magazines
 de manière indépendante a besoin d’un tel appareil. La remise a lieu sous
 forme de prêt.
-15.05 Appareils de contrôle de l’environnement,
+15.05 Appareils de contrôle de l’environnement
 lorsque l’assuré très gravement paralysé, qui n’est ni hospitalisé, ni placé
 dans une institution spécialisée pour malades chroniques, ne peut établir des
 contacts avec son entourage qu’au moyen de ce dispositif ou lorsque ce
 dernier lui permet de se déplacer en fauteuil roulant électrique de façon
 indépendante au lieu d’habitation. La remise a lieu sous forme de prêt.
-La contribution maximale pour les prestations nécessaires à la remise (examen, installation et entraînement à l’emploi) est de 140 francs l’heure, hors
-TVA. Elle couvre également les tâches de gestion et de logistique du fournisseur de prestations, qui ne peuvent pas être facturées à part. Pour le moyen
-auxiliaire lui-même, l’AI rembourse le prix coûtant; peut être versé en sus, au
-plus, un forfait de manutention de 190 francs, hors TVA, par remise de
-moyen auxiliaire. Pour les déplacements nécessaires, le fournisseur est
-défrayé au tarif maximal de 70 ct./km (hors TVA).
-15.06 Vidéophones SIP,
-lorsqu’un assuré, totalement sourd ou gravement handicapé de l’ouïe et qui
-communique au moyen de la langue des signes, ne peut établir les contacts
-nécessaires avec son entourage d’une autre manière ou lorsqu’un tel effort ne
-peut raisonnablement être exigé de lui, et lorsqu’il dispose des facultés
-intellectuelles et motrices nécessaires à l’utilisation d’un vidéophone. La
-remise a lieu sous forme de prêt. La contribution maximale s’élève à
-1700 francs, TVA comprise.
-15.07 Contributions aux vêtements sur mesure,
-lorsque l’assuré ne peut porter des vêtements fabriqués en série en raison de
-troubles de la croissance ou de déformations du squelette.
+Le montant maximal pour les prestations nécessaires à la remise (examen,
+installation et entraînement à l’emploi) est de 140 francs l’heure, hors TVA.
+Elle couvre également les tâches de gestion et de logistique du fournisseur de
+prestations, qui ne peuvent pas être facturées à part. Pour le moyen auxiliaire
+lui-même, l’AI rembourse le prix coûtant; peut être versé en sus, au plus, un
+forfait de manutention de 190 francs, hors TVA, par remise de moyen auxiliaire. Pour les déplacements nécessaires, le fournisseur est défrayé au tarif
+maximal de 70 ct./km (hors TVA).
 
 14
 
@@ -793,7 +787,21 @@ Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
 
 831.232.51
 
-15.08 Casques de protection pour épileptiques ou hémophiles
+15.06 Vidéophones SIP
+lorsqu’un assuré, totalement sourd ou gravement handicapé de l’ouïe, qui
+communique au moyen de la langue des signes, ne peut établir les contacts
+nécessaires avec son entourage d’une autre manière ou lorsqu’un tel effort ne
+peut raisonnablement être exigé de lui, et lorsqu’il dispose des facultés
+intellectuelles et motrices nécessaires à l’utilisation d’un vidéophone. La
+remise a lieu sous forme de prêt. Le montant maximal est de 1700 francs,
+TVA comprise.
+15.07 Contributions aux vêtements sur mesure
+lorsque l’assuré ne peut porter des vêtements fabriqués en série en raison de
+troubles de la croissance ou de déformations du squelette.
+15.08 Casques de protection
+si, en raison d’une maladie (épilepsie, hémophilie, etc.), un assuré qui se
+déplace de manière autonome court un risque significativement accru de
+tomber et de se blesser à la tête.
 15.09 Coudières et genouillères de protection pour hémophiles
 15.10 Sièges spéciaux (reha) d’enfant pour la voiture pour les enfants qui ne peuvent pas contrôler la tête et le tronc:
 la participation aux frais se monte à 200 francs pour les enfants jusqu’à l’âge

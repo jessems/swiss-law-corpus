@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)"
 short: "HVI"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20160101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch die Invalidenversicherung1
 831.232.51
 
 (HVI)2
-vom 29. November 1976 (Stand am 1. Januar 2016)
+vom 29. November 1976 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 14 und 14bis der Verordnung vom 17. Januar 19613 über
@@ -338,9 +338,9 @@ Definitive Hand- und Armprothesen
 1.03
 
 Definitive Brust-Exoprothesen
-nach Mamma-Amputation oder bei Vorliegen eines Poland-Syndroms oder
-Agenesie der Mamma. Höchstbeitrag pro Kalenderjahr 500 Franken für
-einseitige und 900 Franken für beidseitige Versorgung.
+Nach Mamma-Amputation oder bei Vorliegen eines Poland-Syndroms oder
+Agenesie der Mamma. Höchstbetrag pro Kalenderjahr 500 Franken für
+einseitige und 900 Franken für beidseitige Versorgung, inklusive MWST.
 
 2
 
@@ -382,8 +382,9 @@ Ziff. II der V des EDI vom 19. Dez. 1996 (AS 1997 563), Ziff. I der V des EDI vo
 (AS 2003 4069), Ziff. II der V des EDI vom 22. Nov. 2007 (AS 2007 6039), Ziff. I der
 V des EDI vom 24. Nov. 2009 (AS 2009 6555), vom 17. März 2010 (AS 2010 1053),
 vom 25. Mai 2011 (AS 2011 2665), Ziff. II der V des EDI vom 28. Nov. 2012
-(AS 2012 6849), vom 21. Nov. 2013 (AS 2013 4521) und Ziff. I der V des EDI vom
-18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4983).
+(AS 2012 6849), vom 21. Nov. 2013 (AS 2013 4521), Ziff. I der V des EDI vom
+18. Nov. 2015 (AS 2015 4983) und vom 22. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4343).
 
 Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
@@ -402,8 +403,7 @@ Fertigungskosten,
 sofern eine Versorgung gemäss der Ziffern 4.02–4.04 nicht möglich ist. Die
 Kostenbeteiligung der versicherten Person beträgt bis zum vollendeten
 12. Altersjahr 70 Franken, ab dem vollendeten 12. Altersjahr 120 Franken.
-Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro
-Kalenderjahr.
+Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro Kalenderjahr.
 
 4.02
 
@@ -415,8 +415,7 @@ oder orthopädischen Spezialschuhen.
 Orthopädische Spezialschuhe
 Die Kostenbeteiligung der versicherten Person beträgt bis zum vollendeten
 12. Altersjahr 70 Franken, ab dem vollendeten 12. Altersjahr 120 Franken.
-Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro
-Kalenderjahr.
+Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro Kalenderjahr.
 
 4.04
 
@@ -432,8 +431,7 @@ Hilfsmittel für den Kopfbereich
 5.01
 
 Augenprothesen:
-Vergütung gemäss der Vereinbarung zwischen dem Bundesamt für
-Sozialversicherungen und den Lieferantinnen und Lieferanten von Augenprothesen. Artikel 24 Absatz 3 IVV bleibt vorbehalten.
+Vergütung gemäss der Vereinbarung zwischen dem Bundesamt für Sozialversicherungen und den Lieferantinnen und Lieferanten von Augenprothesen. Artikel 24 Absatz 3 IVV bleibt vorbehalten.
 
 5.02
 
@@ -451,20 +449,20 @@ Gesichtsepithesen
 sofern sie eine wesentliche Ergänzung medizinischer Eingliederungsmassnahmen darstellen.
 5.06
 
-Perücken:
-Jährlicher Höchstbeitrag: 1500 Franken.
+Perücken
+Jährlicher Höchstbetrag: 1500 Franken inklusive MWST.
 
-5.07
-
-Hörgeräte bei Schwerhörigkeit,
-sofern das Hörvermögen durch ein solches Gerät namhaft verbessert wird
-und die versicherte Person sich wesentlich besser mit der Umwelt verständi7
+7
 
 831.232.51
 
+5.07
+
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-gen kann. Die versicherte Person hat Anspruch auf eine Pauschalvergütung,
+Hörgeräte bei Schwerhörigkeit,
+sofern das Hörvermögen durch ein solches Gerät namhaft verbessert wird
+und die versicherte Person sich wesentlich besser mit der Umwelt verständigen kann. Die versicherte Person hat Anspruch auf eine Pauschalvergütung,
 die höchstens alle sechs Jahre beantragt werden kann; ein früherer Ersatz der
 Hörgeräte vor Ablauf dieser Frist ist möglich, wenn eine wesentliche Veränderung der Hörfähigkeit dies erfordert. Hörgeräte sind durch Fachpersonen
 abzugeben.
@@ -479,6 +477,7 @@ die den Anforderungen der Versicherung genügen und für die eine Pauschalvergü
 Für den Kauf oder die Reparatur eines Hörgerätes werden die Pauschalen
 gegen Vorlage des gesamten Rechnungsbetrages und der entsprechenden
 Belege ausgerichtet.
+
 5.07.1 Implantierte und knochenverankerte Hörgeräte
 Das Bundesamt für Sozialversicherungen legt die Beteiligung der Versicherung an externen Komponenten von implantierten und knochenverankerten
 Hörgeräten sowie Mittelohrimplantaten fest.
@@ -489,22 +488,24 @@ Die Pauschale wird gegen Vorlage des gesamten Rechnungsbetrages und der
 entsprechenden Belege ausgerichtet.
 Die Pauschale für Batteriekosten bei Cochlea-Implantaten beträgt pro Kalenderjahr 400 Franken bei monauraler Versorgung und 800 Franken bei binauraler Versorgung. Die Pauschale für Batteriekosten bei knochenverankerten Hörgeräten sowie Mittelohrimplantaten beträgt pro Kalenderjahr 60 Franken bei monauraler Versorgung und 120 Franken bei binauraler
 Versorgung.
-5.07.2* Härtefallregelung Hörgeräteversorgung
-Das Bundesamt für Sozialversicherungen legt fest, in welchen Fällen über
-der Pauschale nach Ziffer 5.07 liegende Beiträge an monaurale und binaurale Versorgungen ausgerichtet werden können.
-5.07.3 Hörgeräte für Kinder unter 18 Jahren
-Der Höchstvergütungsbetrag für die apparative Versorgung und die Nachbe8
+
+8
 
 Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 831.232.51
 
-treuung beträgt 2830 Franken bei monauraler Versorgung und 4170 Franken
-bei binauraler Versorgung, einschliesslich MWST. Die Kostenvergütung
-kann höchstens alle sechs Jahre beantragt werden; ein früherer Ersatz der
-Hörgeräte vor Ablauf dieser Frist ist möglich, wenn eine wesentliche Veränderung der Hörfähigkeit dies erfordert.
-Die Kostenvergütung wird direkt an die nach der Verordnung vom
-25. Mai 201126 über die Zulassung von Pädakustikern und Pädakustikerinnen zugelassenen Pädakustikerinnen und Pädakustiker ausgerichtet.
+5.07.2* Härtefallregelung Hörgeräteversorgung
+Das Bundesamt für Sozialversicherungen legt fest, in welchen Fällen über
+der Pauschale nach Ziffer 5.07 liegende Beiträge an monaurale und binaurale Versorgungen ausgerichtet werden können.
+5.07.3 Hörgeräte für Kinder unter 18 Jahren
+Der Höchstbetrag für die apparative Versorgung und die Nachbetreuung
+beträgt 2830 Franken bei monauraler Versorgung und 4170 Franken bei
+binauraler Versorgung, inklusive MWST. Die Kostenvergütung kann höchstens alle sechs Jahre beantragt werden; ein früherer Ersatz der Hörgeräte vor
+Ablauf dieser Frist ist möglich, wenn eine wesentliche Veränderung der
+Hörfähigkeit dies erfordert.
+Die Kostenvergütung wird direkt an die nach der Verordnung vom 25. Mai
+201126 über die Zulassung von Pädakustikern und Pädakustikerinnen zugelassenen Pädakustikerinnen und Pädakustiker ausgerichtet.
 Die Pauschale für Batteriekosten beträgt pro Kalenderjahr 60 Franken bei
 monauraler Versorgung und 120 Franken bei binauraler Versorgung.
 Die Reparaturpauschale richtet sich nach Ziff. 5.07.
@@ -521,8 +522,8 @@ Sprechhilfegeräte nach Kehlkopfoperationen
 Brillen und Kontaktlinsen
 
 7.01* Brillen,
-sofern sie eine wesentliche Ergänzung medizinischer Eingliederungsmassnahmen darstellen. Der Höchstbeitrag für das Brillengestell beträgt
-150 Franken.
+sofern sie eine wesentliche Ergänzung medizinischer Eingliederungsmassnahmen darstellen. Der Höchstbetrag für das Brillengestell beträgt
+150 Franken inklusive MWST.
 7.02* Kontaktlinsen,
 sofern sie notwendigerweise anstelle von Brillen treten und eine wesentliche
 Ergänzung medizinischer Eingliederungsmassnahmen darstellen.
@@ -536,7 +537,17 @@ Ergänzung medizinischer Eingliederungsmassnahmen darstellen.
 Rollstühle
 
 Vergütung gemäss Tarifvertrag mit dem Dachverband der Schweizerischen Handelsund Industrievereinigungen der Medizinaltechnik (FASMED) und dem SVOT.
+26
+
+SR 831.201.26
+
+9
+
+831.232.51
+
 9.01
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Rollstühle ohne motorischen Antrieb:
 Sofern anstelle eines Rollstuhls ein Kinder-Buggy abgegeben wird, beträgt
@@ -546,25 +557,13 @@ die Kostenbeteiligung für Kinder unter 30 Monaten 300 Franken. Die Abgabe erfol
 
 Elektrorollstühle:
 Für Versicherte, die einen gewöhnlichen Rollstuhl nicht bedienen und sich
-
-26
-
-SR 831.201.26
-
-9
-
-831.232.51
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 nur dank elektromotorischem Antrieb selbstständig fortbewegen können.
 Die Abgabe erfolgt leihweise.
 
 10
 
 Motorfahrzeuge und Invalidenfahrzeuge
-für Versicherte, die voraussichtlich dauernd eine existenzsichernde
-Erwerbstätigkeit ausüben und zur Überwindung des Arbeitsweges auf ein
+für Versicherte, die voraussichtlich dauernd eine existenzsichernde Erwerbstätigkeit ausüben und zur Überwindung des Arbeitsweges auf ein
 persönliches Motorfahrzeug angewiesen sind.
 
 10.01* Motorfahrräder, zwei- bis vierrädrig:
@@ -587,16 +586,11 @@ Personen
 11.02 Blindenführhunde,
 sofern die Eignung der versicherten Person erwiesen ist und sie sich dank
 dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die
-Versicherung übernimmt die Kosten gemäss Tarifvertrag mit den Führhundeschulen.
-Der Beitrag an die Futterkosten beträgt pro Monat 80 Franken, der Beitrag
-an die Tierarztkosten 30 Franken. Übersteigen die Tierarztkosten 360 Franken pro Jahr, so werden die Mehrkosten nur gegen Vorlage der entsprechenden Belege zurückerstattet.
+Versicherung übernimmt die Kosten gemäss Tarifvertrag mit den Führhundeschulen. Der Beitrag an die Futterkosten beträgt pro Monat 80 Franken,
+der Beitrag an die Tierarztkosten 30 Franken. Übersteigen die Tierarztkosten
+360 Franken pro Jahr, so werden die Mehrkosten nur gegen Vorlage der
+entsprechenden Belege zurückerstattet.
 11.03 …
-11.04 Abspielgeräte für Tonträger:
-Für Blinde und hochgradig Sehbehinderte zum Abspielen von auf Tonträger
-gesprochener Literatur. Der Höchstbeitrag beträgt 200 Franken. Die Abgabe
-erfolgt leihweise.
-11.05* Abspielgeräte für Tonträger,
-sofern sie für Blinde und hochgradig Sehbehinderte bei der Ausübung einer
 
 10
 
@@ -604,15 +598,20 @@ Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 831.232.51
 
-Erwerbstätigkeit oder einer Tätigkeit im Aufgabenbereich invaliditätsbedingt notwendig sind. Die Abgabe erfolgt leihweise.
+11.04 Abspielgeräte für Tonträger
+Für Blinde und hochgradig Sehbehinderte zum Abspielen von auf Tonträger
+gesprochener Literatur. Der Höchstbetrag beträgt 200 Franken inklusive
+MWST.
+11.05* Abspielgeräte für Tonträger
+sofern sie für Blinde und hochgradig Sehbehinderte bei der Ausübung einer
+Erwerbstätigkeit oder einer Tätigkeit im Aufgabenbereich invaliditätsbedingt notwendig sind.
 11.06 Lese- und Schreibsysteme:
 Für Blinde und hochgradig Sehbehinderte, die nur mit einem solchen System
 lesen oder dadurch mit der Umwelt erheblich leichter Kontakt aufnehmen
 können und die über die notwendigen intellektuellen Fähigkeiten zur Bedienung des Systems verfügen. Die Kosten für das Erlernen des Maschinenschreibens gehen zulasten der versicherten Person. Die Abgabe erfolgt
 leihweise.
 11.07 Lupenbrillen, Ferngläser und Filtergläser,
-Für hochgradig Sehbehinderte: sofern sie nur mit diesen Behelfen lesen
-können oder dadurch ihre visuelle Situation erheblich verbessert wird.
+Für hochgradig Sehbehinderte: sofern sie nur mit diesen Behelfen lesen können oder dadurch ihre visuelle Situation erheblich verbessert wird.
 
 12
 
@@ -624,11 +623,9 @@ Die Abgabe erfolgt leihweise.
 Die Abgabe erfolgt leihweise.
 
 13
-
-Hilfsmittel am Arbeitsplatz, im Aufgabenbereich,
-zur Schulung und Ausbildung sowie bauliche Vorkehren
-zur Überwindung des Arbeitsweges
-
+Hilfsmittel am Arbeitsplatz, im Aufgabenbereich, zur Schulung
+und Ausbildung sowie bauliche Vorkehren zur Überwindung des
+Arbeitsweges
 13.01* Invaliditätsbedingte Arbeits- und Haushaltgeräte sowie Zusatzeinrichtungen, Zusatzgeräte und Anpassungen für die Bedienung von Apparaten
 und Maschinen:
 Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
@@ -636,27 +633,23 @@ Ausführung benötigt, hat sich die versicherte Person an den Kosten zu
 beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von 400 Franken nicht übersteigen, gehen zulasten der versicherten Person. Der Beitrag
 der Versicherung für Batteriekosten bei FM-Anlagen beträgt 40 Franken pro
 Kalenderjahr.
-13.02* Der Behinderung individuell angepasste Sitz-, Liege- und Stehvorrichtungen:
-Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
-Ausführung benötigt, hat sich die versicherte Person an den Kosten zu
-beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von
-400 Franken nicht übersteigen, gehen zulasten der versicherten Person.
-13.03* Der Behinderung individuell angepasste Arbeitsflächen:
-Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
+
 11
 
 831.232.51
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
+13.02* Der Behinderung individuell angepasste Sitz-, Liege- und Stehvorrichtungen:
+Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
 Ausführung benötigt, hat sich die versicherte Person an den Kosten zu
-beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von
-400 Franken nicht übersteigen, gehen zulasten der versicherten Person.
-13.04* Invaliditätsbedingte bauliche Änderungen am Arbeitsplatz und im
-Aufgabenbereich
-13.05* Hebebühnen und Treppenlifte sowie Beseitigung oder Änderung von
-baulichen Hindernissen im und um den Wohn-, Arbeits-, Ausbildungs- und
-Schulungsbereich,
+beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von 400 Franken nicht übersteigen, gehen zulasten der versicherten Person.
+13.03* Der Behinderung individuell angepasste Arbeitsflächen:
+Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
+Ausführung benötigt, hat sich die versicherte Person an den Kosten zu
+beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von 400 Franken nicht übersteigen, gehen zulasten der versicherten Person.
+13.04* Invaliditätsbedingte bauliche Änderungen am Arbeitsplatz und im Aufgabenbereich
+13.05* Hebebühnen und Treppenlifte sowie Beseitigung oder Änderung von baulichen Hindernissen im und um den Wohn-, Arbeits-, Ausbildungs- und Schulungsbereich,
 sofern damit die Überwindung des Weges zur Arbeits-, Ausbildungs- oder
 Schulungsstätte oder die Tätigkeit im Aufgabenbereich ermöglicht wird. Die
 Abgabe erfolgt leihweise.
@@ -670,29 +663,29 @@ sofern die versicherte Person ohne einen solchen Behelf nicht zur Durchführung 
 14.02 Krankenheber:
 Zur Verwendung im privaten Wohnbereich. Die Abgabe erfolgt leihweise.
 14.03 Elektrobetten (mit Aufzugbügel, jedoch ohne Matratze und sonstiges Zubehör):
-Zur Verwendung im privaten Wohnbereich für Versicherte, die darauf
-angewiesen sind, um zu Bett zu gehen und aufzustehen. Die Abgabe erfolgt
-leihweise. Dauernd Bettlägerige sind vom Anspruch ausgeschlossen.
-Vergütet wird der Kaufpreis eines Bettes bis zum Höchstbeitrag von
-2500 Franken. Der Beitrag an die Auslieferungskosten des Elektrobettes
-beträgt 250 Franken.
-14.04 Invaliditätsbedingte bauliche Änderungen in der Wohnung:
-Anpassen von Bade-, Dusch- und WC-Räumen an die Invalidität, Versetzen
-oder Entfernen von Trennwänden, Verbreitern oder Auswechseln von Türen,
-Anbringen von Haltestangen, Handläufen und Zusatzgriffen, Entfernen von
-Türschwellen oder Erstellen von Schwellenrampen, Installation von Signalanlagen für hochgradig Schwerhörige, Gehörlose und Taubblinde.
-Der Höchstbeitrag für Signalanlagen beträgt 1300 Franken.
-14.05 Treppensteighilfen und Rampen,
-für Versicherte, die ohne einen solchen Behelf ihre Wohnstätte nicht verlassen können.
-Wird anstelle einer Treppensteighilfe ein Treppenlift eingebaut, so beträgt
-der Höchstbeitrag 8000 Franken. In diesem Fall besteht kein Anspruch auf
-Vergütung von Reparaturkosten. Die Abgabe erfolgt leihweise.
+Zur Verwendung im privaten Wohnbereich. Die Abgabe erfolgt leihweise.
+Dauernd Bettlägerige sind vom Anspruch ausgeschlossen.
+Vergütet wird der Kaufpreis eines Bettes bis zum Höchstbetrag von 2500
+Franken inklusive MWST. Der Höchstbetrag an die Auslieferungskosten des
+Elektrobetts beträgt 250 Franken inklusive MWST.
+
 12
 
 Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 831.232.51
 
+14.04 Invaliditätsbedingte bauliche Änderungen in der Wohnung:
+Anpassen von Bade-, Dusch- und WC-Räumen an die Invalidität, Versetzen
+oder Entfernen von Trennwänden, Verbreitern oder Auswechseln von Türen,
+Anbringen von Haltestangen, Handläufen und Zusatzgriffen, Entfernen von
+Türschwellen oder Erstellen von Schwellenrampen, Installation von Signalanlagen für hochgradig Schwerhörige, Gehörlose und Taubblinde. Der
+Höchstbetrag für Signalanlagen beträgt 1300 Franken inklusive MWST.
+14.05 Treppensteighilfen und Rampen,
+für Versicherte, die ohne einen solchen Behelf ihre Wohnstätte nicht verlassen können.
+Wird anstelle einer Treppensteighilfe ein Treppenlift eingebaut, so beträgt
+der Höchstbeitrag 8000 Franken. In diesem Fall besteht kein Anspruch auf
+Vergütung von Reparaturkosten. Die Abgabe erfolgt leihweise.
 14.06 Assistenzhund für körperbehinderte Personen,
 sofern die Eignung der versicherten Person als Assistenzhundhalterin erwiesen ist und sie dank dieser Hilfe eigenständiger zu Hause leben kann. Der
 Anspruch besteht nur für schwer körperbehinderte Erwachsene, die eine
@@ -707,55 +700,56 @@ Hilfsmittel für den Kontakt mit der Umwelt
 
 15.01 …
 15.02 Elektrische und elektronische Kommunikationsgeräte
-für schwer sprech- und schreibbehinderte Versicherte, die zur Pflege des
+Für schwer sprech- und schreibbehinderte Versicherte, die zur Pflege des
 täglichen Kontakts mit der Umwelt auf ein solches Gerät angewiesen sind
 und über die notwendigen intellektuellen und motorischen Fähigkeiten zur
 Bedienung eines solchen Geräts verfügen. Die Abgabe erfolgt leihweise.
-Der Höchstbeitrag für die für eine Abgabe notwendigen Dienstleistungen
+Der Höchstbetrag für die für eine Abgabe notwendigen Dienstleistungen
 (Abklärung, Installation und Gebrauchstraining) beträgt 140 Franken pro
 Stunde exklusive MWST. Darin eingeschlossen sind Administrations- und
 Backoffice-Arbeiten des Leistungserbringers; diese können nicht separat
-verrechnet werden. Für das Hilfsmittel selbst wird der Einstandspreis
-bezahlt. Pro Hilfsmittelabgabe wird zusätzlich maximal eine Handlingpauschale von 190 Franken exklusive MWST vergütet. Notwendige Reisewege des Leistungserbringers werden mit maximal 0.70 Franken/km
-(exklusive MWST) vergütet.
+verrechnet werden. Für das Hilfsmittel selbst wird der Einstandspreis bezahlt. Pro Hilfsmittelabgabe wird zusätzlich maximal eine Handlingpauschale von 190 Franken exklusive MWST vergütet. Notwendige Reisewege des
+Leistungserbringers werden mit maximal 0.70 Franken/km (exklusive
+MWST) vergütet.
 15.03 …
-15.04 Seitenwendegeräte,
-sofern eine gelähmte versicherte Person, die nicht in der Lage ist, selbstständig Bücher oder Zeitschriften zu lesen, auf einen solchen Behelf angewiesen
-ist. Die Abgabe erfolgt leihweise.
-15.05 Umweltkontrollgeräte,
-sofern eine schwerstgelähmte versicherte Person, die nicht in einem Spital
-oder einer spezialisierten Institution für Chronischkranke untergebracht ist,
-nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann oder
-sofern ihr dadurch die selbstständige Fortbewegung mit dem Elektrofahrstuhl innerhalb ihres Wohnbereichs ermöglicht wird. Die Abgabe erfolgt
-leihweise.
-Der Höchstbeitrag für die für eine Abgabe notwendigen Dienstleistungen
-(Abklärung, Installation und Gebrauchstraining) beträgt 140 Franken pro
 13
 
 831.232.51
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
+15.04 Seitenwendegeräte,
+sofern eine gelähmte versicherte Person, die nicht in der Lage ist, selbstständig Bücher oder Zeitschriften zu lesen, auf einen solchen Behelf angewiesen
+ist. Die Abgabe erfolgt leihweise.
+15.05 Umweltkontrollgeräte
+sofern eine schwerstgelähmte versicherte Person, die nicht in einem Spital
+oder einer spezialisierten Institution für Chronischkranke untergebracht ist,
+nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann oder
+sofern ihr dadurch die selbstständige Fortbewegung mit dem Elektrofahrstuhl innerhalb ihres Wohnbereichs ermöglicht wird. Die Abgabe erfolgt
+leihweise.
+Der Höchstbetrag für die für eine Abgabe notwendigen Dienstleistungen
+(Abklärung, Installation und Gebrauchstraining) beträgt 140 Franken pro
 Stunde exklusive MWST. Darin eingeschlossen sind Administrations- und
 Backoffice-Arbeiten des Leistungserbringers; diese können nicht separat
-verrechnet werden. Für das Hilfsmittel selbst wird der Einstandspreis
-bezahlt. Pro Hilfsmittelabgabe wird zusätzlich maximal eine Handlingpauschale von 190 Franken exklusive MWST vergütet. Notwendige Reisewege
-des Leistungserbringers werden mit maximal 0.70 Franken/km
-(exklusive MWST) vergütet.
-15.06 SIP-Videophones,
+verrechnet werden. Für das Hilfsmittel selbst wird der Einstandspreis bezahlt. Pro Hilfsmittelabgabe wird zusätzlich maximal eine Handlingpauschale von 190 Franken exklusive MWST vergütet. Notwendige Reisewege des
+Leistungserbringers werden mit maximal 0.70 Franken/km (exklusive
+MWST) vergütet.
+15.06 SIP-Videophones
 sofern es einer gehörlosen oder hochgradig schwerhörigen versicherten
 Person, die in Gebärdensprache kommuniziert, nicht möglich oder nicht
 zumutbar ist, die notwendigen Kontakte mit der Umwelt auf anderem Wege
 herzustellen und sie über die notwendigen intellektuellen und motorischen
 Fähigkeiten zur Bedienung eines Videophones verfügt. Die Abgabe erfolgt
-leihweise. Der Höchstbeitrag beträgt 1700 Franken inklusive MWST.
+leihweise. Der Höchstbetrag beträgt 1700 Franken inklusive MWST.
 15.07 Beiträge an massgefertigte Kleider,
 sofern die versicherte Person wegen Störungen des Wachstums oder wegen
 skelettaler Deformationen keine Serienkonfektionen tragen kann.
-15.08 Sturzhelme für Epileptiker und Hämophile
+15.08 Sturzhelme
+sofern eine versicherte Person krankheitsbedingt (Epilepsie, Hämophilie
+o.ä.) einem deutlich erhöhten Risiko für Kopfverletzungen durch Stürze bei
+der selbstständigen Fortbewegung ausgesetzt ist.
 15.09 Ellbogen- und Knieschoner für Hämophile
-15.10 Spezielle Rehab-Kinder-Autositze für Kinder
-ohne Kopf- und Rumpfkontrolle:
+15.10 Spezielle Rehab-Kinder-Autositze für Kinder ohne Kopf- und Rumpfkontrolle:
 Die Kostenbeteiligung beträgt für Kinder bis zum vollendeten zwölften
 Altersjahr, die kleiner als 150 cm sind, 200 Franken.
 
