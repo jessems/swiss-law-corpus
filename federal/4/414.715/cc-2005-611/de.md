@@ -4,8 +4,8 @@ sr: "414.715"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/611"
 title: "Verordnung des WBF vom 2. September 2005 über die Zulassung zu Fachhochschulstudien"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20150101-de-pdf-a.pdf"
+version: "2017-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20170101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ Verordnung des WBF
 
 414.715
 
-vom 2. September 2005 (Stand am 1. Januar 2015)
+vom 2. September 2005 (Stand am 1. Januar 2017)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 73 Absatz 4 des Hochschulförderungs- und
 -koordinationsgesetzes vom 30. September 20112
-und auf Artikel 3 der Verordnung vom 12. November 20143 zum Hochschulförderungs- und -koordinationsgesetz,4
+und auf Artikel 58 Absatz 1 der Verordnung vom 23. November 20163 zum
+Hochschulförderungs- und -koordinationsgesetz,4
 verordnet:
 
 Art. 15
@@ -46,14 +47,14 @@ einjährige Arbeitswelterfahrung nachweisen.
 AS 2005 4665
 1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 2
 SR 414.20
 3
 SR 414.201
 4
-Fassung gemäss Ziff. I der V des WBF vom 12. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4157).
+Fassung gemäss Ziff. I der V des WBF vom 23. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4613).
 5
 Fassung gemäss Ziff. I der V des WBF vom 12. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4157).
@@ -123,10 +124,10 @@ und Molecular Life Sciences.
 2
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 Nicht in der AS veröffentlicht. Sie können beim SBFI, Effingerstrasse 27, 3003 Bern,
-bezogen werden und unter www.bbt.admin.ch eingesehen werden.
+bezogen werden und unter www.sbfi.admin.ch eingesehen werden.
 Eingefügt durch Ziff. I der V des WBF vom 12. Nov. 2014, in Kraft vom 1. Jan. 2015 bis
 31. Dez. 2019 (AS 2014 4157).
 
